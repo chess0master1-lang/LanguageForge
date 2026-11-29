@@ -1,0 +1,203 @@
+// Procedural exercise generators. Every exercise is built from verified course entries, so the
+// expected answer and explanation always come from content — never invented at runtime.
+import { shuffle } from '../lib/dom.js';
+import { masteryStage } from './fsrs.js';
+import { cardId } from './learner.js';
+import { SCRIPTS, drillGlyph } from '../data/scripts.js';
+import { levelIndex } from '../data/courses/_make.js';
+import { alternatives } from './grading.js';
+
+export const TYPES = {
+  intro: { label: 'New word', skill: 'vocabulary' },
+  recall: { label: 'Recall (English → target)', skill: 'vocabulary' },
+  recognize: { label: 'Recognition (target → English)', skill: 'vocabulary' },
+  choose: { label: 'Meaning choice', skill: 'vocabulary' },
+  listen: { label: 'Listening: type what you hear', skill: 'listening' },
+  cloze: { label: 'Fill in the blank', skill: 'vocabulary' },
+  translate: { label: 'Translation into target', skill: 'writing' },
+  order: { label: 'Word order', skill: 'grammar' },
+  dictation: { label: 'Dictation', skill: 'listening' },
+  grammar: { label: 'Grammar drill', skill: 'grammar' },
+  conj: { label: 'Verb conjugation', skill: 'grammar' },
+  letter: { label: 'Script: name the letter', skill: 'script' },
+  letterpick: { label: 'Script: find the letter', skill: 'script' },
+  errorfix: { label: 'Error correction', skill: 'grammar' },
+  dialect: { label: 'Dialect identification', skill: 'vocabulary' },
+  minimal: { label: 'Minimal pairs', skill: 'pronunciation' },
+  speak: { label: 'Speaking', skill: 'speaking' },
+  comprehension: { label: 'Comprehension', skill: 'reading' },
+  freewrite: { label: 'Free writing', skill: 'writing' },
+  picture: { label: 'Picture description', skill: 'writing' },
+  trace: { label: 'Handwriting', skill: 'script' },
+};
+
+const lvl = l => typeof l === 'number' ? l : levelIndex(l);
+/** Split "ʿarabiyyitak fēn? — Where is your car?" into { tr, en }. */
+export function splitGloss(g) {
+  const i = String(g).indexOf(' — ');
+  return i >= 0 ? { tr: g.slice(0, i).trim(), en: g.slice(i + 3).trim() } : { tr: null, en: g };
+}
+const targetAnswers = v => [v.t, ...(v.tr ? [v.tr] : [])];
+
+export function vocabExercise(course, v, card, { rnd = Math.random, tts = false, forceType = null } = {}) {
+  const stage = masteryStage(card);
+  const base = { courseId: course.id, level: lvl(v.lvl), cardId: cardId(course.id, 'v', v.id), cardKind: 'v', cardRef: v.id, item: v, explain: v.note || '' };
+  const pool = course.vocab.filter(x => x.id !== v.id && x.pos === v.pos && x.g !== v.g);
+  const distract = shuffle(pool.length >= 3 ? pool : course.vocab.filter(x => x.id !== v.id), rnd).slice(0, 3);
+  const exHas = v.ex && v.ex[0] && v.ex[0].includes(v.t.replace(/^(el|la|los|las|le|l'|un|una|il|lo|o|a) /, ''));
+  let type = forceType;
+  if (!type) {
+    if (stage === 0) type = 'choose';
+    else if (stage === 1) type = rnd() < 0.5 ? 'recall' : 'recognize';
+    else {
+      const opts = ['recall', 'recall', 'recognize'];
+      if (tts) opts.push('listen');
+      if (exHas) opts.push('cloze');
+      type = opts[Math.floor(rnd() * opts.length)];
+    }
+  }
+  switch (type) {
+    case 'choose': {
+      const choices = shuffle([v, ...distract], rnd).map(x => x.g);
+      return { ...base, type, skill: 'vocabulary', input: 'choice', prompt: v.t, promptTl: true, sub: v.tr, choices, answer: [v.g], mode: 'gloss', audio: v.t, instruction: 'What does this mean?' };
+    }
+    case 'recall': {
+      const hint = stage <= 1 ? hintFor(v.t) : null;
+      return { ...base, type, skill: 'vocabulary', skill2: 'writing', input: 'text', prompt: v.g, instruction: `Write in ${course.name}`, hint, answer: targetAnswers(v), mode: 'target', audioAfter: v.t };
+    }
+    case 'recognize':
+      return { ...base, type, skill: 'vocabulary', skill2: 'reading', input: 'text', prompt: v.t, promptTl: true, sub: stage <= 1 ? v.tr : null, instruction: 'Type the meaning in English', answer: [v.g], mode: 'gloss', audio: v.t };
+    case 'listen':
+      return { ...base, type, skill: 'listening', input: 'text', prompt: null, audio: v.t, autoplay: true, instruction: 'Type what you hear', answer: targetAnswers(v), mode: 'target', reveal: v.g };
+    case 'cloze': {
+      const word = v.t.replace(/^(el|la|los|las|le|l'|un|una|il|lo|o|a) /, '');
+      return { ...base, type, skill: 'vocabulary', skill2: 'grammar', input: 'text', prompt: v.ex[0].replace(word, '_____'), promptTl: true, sub: v.ex[1], instruction: 'Fill in the blank', answer: [word], mode: 'target' };
+    }
+  }
+  return null;
+}
+
+function hintFor(t) {
+  const chars = [...t];
+  return chars[0] + chars.slice(1).map(c => (c === ' ' ? ' ' : '·')).join('');
+}
+
+/** Pool of verified example sentences: [target, english, translit?, source]. */
+export function sentencePool(course) {
+  const out = [];
+  const push = (t, g, src) => { if (!t || !g) return; const { tr, en } = splitGloss(g); out.push({ t, en, tr, src }); };
+  course.vocab.forEach(v => v.ex && push(v.ex[0], v.ex[1], 'vocab'));
+  course.grammar.forEach(g => (g.examples || []).forEach(([t, e]) => push(t, e, 'grammar')));
+  course.dialogues.forEach(d => d.lines.forEach(([, t, e]) => push(t, e, 'dialogue')));
+  course.texts.forEach(x => x.paras.forEach(([t, e]) => push(t, e, 'text')));
+  const seen = new Set();
+  return out.filter(s => !seen.has(s.t) && seen.add(s.t));
+}
+
+export function sentenceExercise(course, s, type, { rnd = Math.random } = {}) {
+  const base = { courseId: course.id, level: 1.5, cardId: cardId(course.id, 's', hash(s.t)), cardKind: 's', cardRef: s.t, explain: s.tr ? `Transliteration: ${s.tr}` : '' };
+  if (type === 'translate') return { ...base, type, skill: 'writing', skill2: 'grammar', input: 'text', prompt: s.en, instruction: `Translate into ${course.name}`, answer: [s.t, ...(s.tr ? [s.tr] : [])], mode: 'target', audioAfter: s.t };
+  if (type === 'dictation') return { ...base, type, skill: 'listening', input: 'text', audio: s.t, autoplay: true, instruction: 'Write the sentence you hear', answer: [s.t], mode: 'target', reveal: s.en };
+  if (type === 'order') {
+    const tokens = s.t.split(/\s+/).filter(Boolean);
+    if (tokens.length < 3) return null;
+    let sh = shuffle(tokens, rnd); let tries = 0;
+    while (sh.join(' ') === tokens.join(' ') && tries++ < 5) sh = shuffle(tokens, rnd);
+    return { ...base, type, skill: 'grammar', input: 'order', prompt: s.en, instruction: 'Put the words in order', tokens: sh, answer: [s.t], mode: 'target', audioAfter: s.t };
+  }
+  if (type === 'speak') return { ...base, type, skill: 'speaking', skill2: 'pronunciation', input: 'speak', prompt: s.t, promptTl: true, sub: s.tr || s.en, instruction: 'Listen, then say it aloud', audio: s.t, answer: [s.t], mode: 'target' };
+  return null;
+}
+
+export function grammarExercises(course, g) {
+  return (g.drills || []).map((d, i) => ({
+    courseId: course.id, type: 'grammar', skill: 'grammar', level: lvl(g.level), input: 'text', prompt: d.p, promptTl: true, instruction: g.title,
+    hint: d.h || null, answer: d.a, mode: 'target', explain: d.x || g.summary, cardId: cardId(course.id, 'g', `${g.id}#${i}`), cardKind: 'g', cardRef: `${g.id}#${i}`, grammarId: g.id,
+  }));
+}
+
+export function errorFixExercises(course, g) {
+  return (g.mistakes || []).map((m, i) => ({
+    courseId: course.id, type: 'errorfix', skill: 'grammar', skill2: 'writing', level: lvl(g.level) + 0.3, input: 'text', prompt: m.wrong, promptTl: true, instruction: 'Correct the sentence', answer: [m.right], mode: 'target', explain: m.why, grammarId: g.id,
+    cardId: cardId(course.id, 'e', `${g.id}#${i}`), cardKind: 'e', cardRef: `${g.id}#${i}`, prefill: m.wrong,
+  }));
+}
+
+export function conjugationExercise(course, verb, tense, p) {
+  const forms = verb.tenses[tense];
+  const form = forms[p];
+  const answers = form.split('/');
+  return {
+    courseId: course.id, type: 'conj', skill: 'grammar', level: tense === 'present' || tense.startsWith('present') || tense === 'Present I' ? 1 : 2, input: 'text',
+    prompt: `${verb.inf} — ${tense}`, promptTl: true, sub: `${verb.gloss} · ${course.persons[p] || `person ${p + 1}`}`, instruction: 'Conjugate', answer: answers, mode: 'target',
+    explain: `${tense}: ${forms.map((f, i) => `${course.persons[i] || i + 1} ${f.split('/')[0]}`).join(' · ')}`,
+    cardId: cardId(course.id, 'c', `${verb.inf}|${tense}|${p}`), cardKind: 'c', cardRef: `${verb.inf}|${tense}|${p}`,
+  };
+}
+
+export function letterExercise(course, idx, type = 'letter', { rnd = Math.random } = {}) {
+  const sc = SCRIPTS[course.script];
+  if (!sc || !sc.letters.length) return null;
+  const L = sc.letters[idx];
+  const glyph = drillGlyph(L);
+  const base = { courseId: course.id, level: 0.5, skill: 'script', cardId: cardId(course.id, 'l', `${course.script}:${idx}`), cardKind: 'l', cardRef: `${course.script}:${idx}`, explain: [L.n, L.t, L.ipa && `[${L.ipa}]`, L.note].filter(Boolean).join(' · ') };
+  if (type === 'letterpick') {
+    const others = shuffle(sc.letters.filter((_, i) => i !== idx), rnd).slice(0, 3).map(drillGlyph);
+    return { ...base, type, input: 'choice', instruction: `Which letter is “${L.n}” (${L.t})?`, prompt: null, choices: shuffle([glyph, ...others], rnd), choicesTl: true, answer: [glyph], mode: 'target' };
+  }
+  return { ...base, type: 'letter', input: 'text', prompt: glyph, promptTl: true, big: true, instruction: 'Name or transliterate this letter', answer: [L.n, ...L.t.split(/\s*\/\s*/), ...L.t.split(/\s*\/\s*/).map(x => x.replace(/[()]/g, ''))], mode: 'gloss' };
+}
+
+export function comprehensionExercises(course, item, kind) {
+  return (item.qs || []).map((q, i) => ({
+    courseId: course.id, type: 'comprehension', skill: kind === 'dialogue' ? 'listening' : 'reading', level: lvl(item.level), input: 'text', prompt: q.q, instruction: item.title,
+    answer: q.a, mode: 'gloss', context: item, contextKind: kind, explain: `Accepted: ${q.a.join(' / ')}`,
+  }));
+}
+
+export function minimalPairExercise(course, sound, pairIdx, rnd = Math.random) {
+  const [a, b, ga, gb] = sound.pairs[pairIdx];
+  const target = rnd() < 0.5 ? a : b;
+  return { courseId: course.id, type: 'minimal', skill: 'pronunciation', skill2: 'listening', level: 1, input: 'choice', audio: target, autoplay: true, instruction: `Which word do you hear? (${sound.name})`, choices: [a, b], choicesTl: true, choiceSubs: [ga, gb], answer: [target], mode: 'target', explain: `${a} = ${ga} · ${b} = ${gb}. ${sound.tip || ''}`, cardId: cardId(course.id, 'm', `${sound.id}#${pairIdx}`), cardKind: 'm', cardRef: `${sound.id}#${pairIdx}` };
+}
+
+export function dialectExercise(pair, row, aName, bName, rnd = Math.random) {
+  const pickA = rnd() < 0.5;
+  const word = pickA ? row.a : String(row.b).split(' ')[0];
+  return { courseId: pair.a, type: 'dialect', skill: 'vocabulary', level: 1.5, input: 'choice', prompt: word, promptTl: true, instruction: `Which variety is this word for “${row.gloss}” from?`, choices: [aName, bName], answer: [pickA ? aName : bName], mode: 'gloss', explain: `${aName}: ${row.a}${row.aTr ? ` (${row.aTr})` : ''} · ${bName}: ${row.b}` };
+}
+
+const WRITE_PROMPTS = {
+  1: ['Introduce yourself: your name, where you are from, and one thing you like.', 'Describe your family in three sentences.', 'Write what you eat for breakfast.'],
+  2: ['Describe your daily routine from morning to night.', 'Write about your last weekend.', 'Give directions from your home to a nearby shop.'],
+  3: ['Give your opinion on learning languages with apps, with two reasons.', 'Describe a memorable trip and what you learned from it.', 'Write a short message inviting a friend to dinner and suggesting two dates.'],
+};
+export const PICTURES = [
+  { scene: '☕️🥐🧑‍🍳🪑', prompt: 'A café scene: a cook, coffee, a croissant and a chair.', vocab: ['café', 'pan', 'coffee'] },
+  { scene: '🏠👨‍👩‍👧🐕🌳', prompt: 'A family outside their house with a dog and a tree.', vocab: ['family', 'house'] },
+  { scene: '🚉🚆🧳⏰', prompt: 'A train station: a train, luggage and a clock.', vocab: ['station', 'train'] },
+  { scene: '🛒🍎🥖🧀💶', prompt: 'Shopping at a market: apples, bread, cheese and money.', vocab: ['bread', 'cheese', 'money'] },
+];
+
+export function freeWriteExercise(course, levelIdx, rnd = Math.random) {
+  const band = Math.max(1, Math.min(3, Math.round(levelIdx || 1)));
+  const list = WRITE_PROMPTS[band];
+  const p = list[Math.floor(rnd() * list.length)];
+  const targets = shuffle(course.vocab.filter(v => lvl(v.lvl) <= band + 1 && v.pos !== 'phrase'), rnd).slice(0, 5);
+  return { courseId: course.id, type: 'freewrite', skill: 'writing', level: band, input: 'long', prompt: p, instruction: `Write in ${course.name}`, targets, mode: 'open', answer: [] };
+}
+
+export function pictureExercise(course, rnd = Math.random) {
+  const pic = PICTURES[Math.floor(rnd() * PICTURES.length)];
+  return { courseId: course.id, type: 'picture', skill: 'writing', skill2: 'vocabulary', level: 1.5, input: 'long', prompt: pic.prompt, scene: pic.scene, instruction: `Describe the picture in ${course.name}`, targets: [], mode: 'open', answer: [] };
+}
+
+export function hash(s) { let h = 2166136261; for (const ch of String(s)) { h ^= ch.codePointAt(0); h = Math.imul(h, 16777619); } return (h >>> 0).toString(36); }
+
+/** Check which target words a free-writing answer actually used (real, not simulated, feedback). */
+export function usedTargets(text, targets, normalizeFn) {
+  const n = normalizeFn(text);
+  return targets.map(v => { const core = normalizeFn(v.t.replace(/^(el|la|los|las|le|l'|un|une|una|il|lo|o|a) /, '')); return { v, used: !!core && n.includes(core) }; });
+}
+
+export { alternatives };

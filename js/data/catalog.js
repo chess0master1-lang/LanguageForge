@@ -1,0 +1,207 @@
+// Language & variety catalogue. Identifiers are ISO 639-3 codes (SIL registration authority).
+// Many varieties share one ISO code (e.g. all Coptic dialects are `cop`); where that is the
+// case the `variety` field distinguishes them. Glottolog codes are intentionally NOT filled in
+// by hand — they must be imported from Glottolog's published data, not typed from memory.
+//
+// tier — honesty about what exists in this app:
+//   structured : multi-unit course with grammar, dialogues, texts, pronunciation & drills
+//   starter    : core vocabulary, essential grammar and at least one text
+//   script     : writing system module + basic vocabulary only
+//   catalog    : listed for discovery; no course content yet (awaiting reliable resources)
+
+export const TIERS = {
+  structured: { label: 'Structured course', short: 'Structured', desc: 'Multi-unit curriculum with grammar, dialogues, graded texts, pronunciation and unlimited drills. Authored in-app; pending native-speaker / specialist review.' },
+  starter: { label: 'Starter course', short: 'Starter', desc: 'Core vocabulary, essential grammar and short texts. Enough to begin; not yet a full curriculum.' },
+  script: { label: 'Script & basics', short: 'Experimental', desc: 'Writing-system training and a small verified word list. Experimental.' },
+  catalog: { label: 'Awaiting resources', short: 'Catalog', desc: 'Listed so you can track it. No lessons are shown until reliable, licensed material has been integrated — nothing is fabricated to pad the count.' },
+};
+
+export const KINDS = { living: 'Living', classical: 'Classical', historical: 'Historical', liturgical: 'Liturgical', endangered: 'Endangered', dialect: 'Regional variety' };
+
+const L = (id, name, iso, family, region, script, kind, x = {}) => ({ id, name, iso, family, region, script, kind, tier: 'catalog', ...x });
+
+export const CATALOG = [
+  // ——— Arabic ———
+  L('arb', 'Modern Standard Arabic', 'arb', 'Afro-Asiatic › Semitic', 'Middle East & North Africa', 'arabic', 'living', { tier: 'starter', course: 'arb', endonym: 'العربية الفصحى', group: 'Arabic' }),
+  L('arb-classical', 'Classical Arabic', 'arb', 'Afro-Asiatic › Semitic', 'Middle East & North Africa', 'arabic', 'classical', { endonym: 'العربية الكلاسيكية', group: 'Arabic', note: 'No separate ISO code; shares `arb` with MSA.' }),
+  L('arb-quranic', 'Quranic Arabic', 'arb', 'Afro-Asiatic › Semitic', 'Middle East & North Africa', 'arabic', 'liturgical', { group: 'Arabic', note: 'Requires tajwīd and recitation-tradition sources before lessons are offered.' }),
+  L('arz', 'Egyptian Arabic', 'arz', 'Afro-Asiatic › Semitic', 'Egypt', 'arabic', 'dialect', { tier: 'structured', course: 'arz', endonym: 'مصري', group: 'Arabic', note: 'Cairene variety. A dedicated path, not MSA with Egyptian words added.' }),
+  L('aec', "Sa'idi Arabic", 'aec', 'Afro-Asiatic › Semitic', 'Upper Egypt', 'arabic', 'dialect', { group: 'Arabic' }),
+  L('apc', 'Levantine Arabic', 'apc', 'Afro-Asiatic › Semitic', 'Levant', 'arabic', 'dialect', { tier: 'starter', course: 'apc', endonym: 'شامي', group: 'Arabic', note: 'ISO merged South Levantine (ajp) into apc in 2023. Starter content follows a general urban Levantine (Damascus/Beirut-leaning) norm.' }),
+  L('apc-lb', 'Lebanese Arabic', 'apc', 'Afro-Asiatic › Semitic', 'Lebanon', 'arabic', 'dialect', { group: 'Arabic', parent: 'apc' }),
+  L('apc-sy', 'Syrian Arabic', 'apc', 'Afro-Asiatic › Semitic', 'Syria', 'arabic', 'dialect', { group: 'Arabic', parent: 'apc' }),
+  L('apc-ps', 'Palestinian Arabic', 'apc', 'Afro-Asiatic › Semitic', 'Palestine', 'arabic', 'dialect', { group: 'Arabic', parent: 'apc' }),
+  L('apc-jo', 'Jordanian Arabic', 'apc', 'Afro-Asiatic › Semitic', 'Jordan', 'arabic', 'dialect', { group: 'Arabic', parent: 'apc' }),
+  L('acm', 'Iraqi (Mesopotamian) Arabic', 'acm', 'Afro-Asiatic › Semitic', 'Iraq', 'arabic', 'dialect', { group: 'Arabic' }),
+  L('afb', 'Gulf Arabic', 'afb', 'Afro-Asiatic › Semitic', 'Arabian Gulf', 'arabic', 'dialect', { group: 'Arabic' }),
+  L('ars', 'Najdi Arabic (Saudi)', 'ars', 'Afro-Asiatic › Semitic', 'Saudi Arabia', 'arabic', 'dialect', { group: 'Arabic' }),
+  L('acw', 'Hijazi Arabic (Saudi)', 'acw', 'Afro-Asiatic › Semitic', 'Saudi Arabia', 'arabic', 'dialect', { group: 'Arabic' }),
+  L('ary', 'Moroccan Darija', 'ary', 'Afro-Asiatic › Semitic', 'Morocco', 'arabic', 'dialect', { group: 'Arabic' }),
+  L('aeb', 'Tunisian Arabic', 'aeb', 'Afro-Asiatic › Semitic', 'Tunisia', 'arabic', 'dialect', { group: 'Arabic' }),
+  L('arq', 'Algerian Arabic', 'arq', 'Afro-Asiatic › Semitic', 'Algeria', 'arabic', 'dialect', { group: 'Arabic' }),
+  L('apd', 'Sudanese Arabic', 'apd', 'Afro-Asiatic › Semitic', 'Sudan', 'arabic', 'dialect', { group: 'Arabic' }),
+  L('ayn', "Sanaani Arabic (Yemeni)", 'ayn', 'Afro-Asiatic › Semitic', 'Yemen', 'arabic', 'dialect', { group: 'Arabic' }),
+  L('acq', "Ta'izzi-Adeni Arabic (Yemeni)", 'acq', 'Afro-Asiatic › Semitic', 'Yemen', 'arabic', 'dialect', { group: 'Arabic' }),
+  L('ayl', 'Libyan Arabic', 'ayl', 'Afro-Asiatic › Semitic', 'Libya', 'arabic', 'dialect', { group: 'Arabic' }),
+
+  // ——— Coptic ——— (single ISO code `cop`)
+  L('cop-boh', 'Bohairic Coptic', 'cop', 'Afro-Asiatic › Egyptian', 'Egypt (Delta)', 'coptic', 'liturgical', { tier: 'structured', course: 'cop-boh', endonym: 'ϯⲙⲉⲧⲣⲉⲙⲛ̀ⲭⲏⲙⲓ', group: 'Coptic', note: 'Liturgical language of the Coptic Orthodox Church. Pronunciation shown in both Greco-Bohairic and reconstructed values.' }),
+  L('cop-sah', 'Sahidic Coptic', 'cop', 'Afro-Asiatic › Egyptian', 'Egypt (Upper)', 'coptic', 'classical', { tier: 'structured', course: 'cop-sah', group: 'Coptic', note: 'Classical literary dialect (Nag Hammadi, Shenoute, Sahidic New Testament). Pronunciation is reconstructed.' }),
+  L('cop-akh', 'Akhmimic Coptic', 'cop', 'Afro-Asiatic › Egyptian', 'Egypt (Upper)', 'coptic', 'historical', { group: 'Coptic' }),
+  L('cop-fay', 'Fayyumic Coptic', 'cop', 'Afro-Asiatic › Egyptian', 'Egypt (Fayyum)', 'coptic', 'historical', { group: 'Coptic' }),
+  L('cop-lyc', 'Lycopolitan Coptic', 'cop', 'Afro-Asiatic › Egyptian', 'Egypt (Middle)', 'coptic', 'historical', { group: 'Coptic', note: 'Also called Subakhmimic.' }),
+  L('cop-lit', 'Coptic liturgical reading', 'cop', 'Afro-Asiatic › Egyptian', 'Coptic Church', 'coptic', 'liturgical', { group: 'Coptic', note: 'Covered inside the Bohairic course (Liturgy unit, Pronunciation traditions panel).', alias: 'cop-boh' }),
+
+  // ——— Aramaic ———
+  L('syc', 'Classical Syriac', 'syc', 'Afro-Asiatic › Semitic › Aramaic', 'Upper Mesopotamia', 'syriac', 'liturgical', { tier: 'script', course: 'syc', endonym: 'ܠܫܢܐ ܣܘܪܝܝܐ', group: 'Aramaic' }),
+  L('arc', 'Imperial (Official) Aramaic', 'arc', 'Afro-Asiatic › Semitic › Aramaic', 'Ancient Near East', 'hebrew', 'historical', { group: 'Aramaic' }),
+  L('arc-bib', 'Biblical Aramaic', 'arc', 'Afro-Asiatic › Semitic › Aramaic', 'Ancient Near East', 'hebrew', 'historical', { group: 'Aramaic', note: 'Daniel and Ezra; shares `arc` in ISO 639-3.' }),
+  L('aii', 'Assyrian Neo-Aramaic', 'aii', 'Afro-Asiatic › Semitic › Aramaic', 'Iraq, Iran, Syria, diaspora', 'syriac', 'endangered', { group: 'Aramaic' }),
+  L('cld', 'Chaldean Neo-Aramaic', 'cld', 'Afro-Asiatic › Semitic › Aramaic', 'Iraq, diaspora', 'syriac', 'endangered', { group: 'Aramaic' }),
+  L('tru', 'Turoyo', 'tru', 'Afro-Asiatic › Semitic › Aramaic', 'Tur Abdin (Turkey), diaspora', 'syriac', 'endangered', { group: 'Aramaic' }),
+  L('amw', 'Western Neo-Aramaic', 'amw', 'Afro-Asiatic › Semitic › Aramaic', 'Maaloula region (Syria)', 'syriac', 'endangered', { group: 'Aramaic' }),
+  L('sam', 'Samaritan Aramaic', 'sam', 'Afro-Asiatic › Semitic › Aramaic', 'Levant', 'samaritan', 'liturgical', { group: 'Aramaic' }),
+  L('myz', 'Classical Mandaic', 'myz', 'Afro-Asiatic › Semitic › Aramaic', 'Iraq, Iran', 'mandaic', 'liturgical', { group: 'Aramaic' }),
+
+  // ——— Ancient & classical ———
+  L('egy', 'Ancient Egyptian (Middle Egyptian)', 'egy', 'Afro-Asiatic › Egyptian', 'Egypt', 'hieroglyphs', 'historical', { note: 'Hieroglyphic sign list module planned; Gardiner sign list must be sourced, not improvised.' }),
+  L('grc', 'Ancient Greek (Attic)', 'grc', 'Indo-European › Hellenic', 'Mediterranean', 'greek', 'classical', { tier: 'script', course: 'grc' }),
+  L('grc-koine', 'Koine Greek', 'grc', 'Indo-European › Hellenic', 'Eastern Mediterranean', 'greek', 'classical', { note: 'Uses the Greek script module.', alias: 'grc' }),
+  L('hbo', 'Biblical Hebrew', 'hbo', 'Afro-Asiatic › Semitic', 'Levant', 'hebrew', 'classical', { tier: 'script', course: 'hbo' }),
+  L('lat', 'Latin', 'lat', 'Indo-European › Italic', 'Europe', 'latin', 'classical'),
+  L('lat-eccl', 'Ecclesiastical Latin', 'lat', 'Indo-European › Italic', 'Catholic Church', 'latin', 'liturgical'),
+  L('san', 'Sanskrit', 'san', 'Indo-European › Indo-Aryan', 'South Asia', 'devanagari', 'classical'),
+  L('ang', 'Old English', 'ang', 'Indo-European › Germanic', 'England', 'latin', 'historical'),
+  L('akk', 'Akkadian', 'akk', 'Afro-Asiatic › Semitic', 'Mesopotamia', 'cuneiform', 'historical'),
+  L('sux', 'Sumerian', 'sux', 'Isolate', 'Mesopotamia', 'cuneiform', 'historical'),
+  L('gez', "Ge'ez", 'gez', 'Afro-Asiatic › Semitic', 'Ethiopia, Eritrea', 'ethiopic', 'liturgical'),
+  L('chu', 'Old Church Slavonic', 'chu', 'Indo-European › Slavic', 'Eastern Europe', 'cyrillic', 'liturgical'),
+  L('got', 'Gothic', 'got', 'Indo-European › Germanic', 'Europe', 'gothic', 'historical'),
+  L('non', 'Old Norse', 'non', 'Indo-European › Germanic', 'Scandinavia', 'latin', 'historical'),
+  L('pli', 'Pali', 'pli', 'Indo-European › Indo-Aryan', 'South & Southeast Asia', 'latin', 'liturgical'),
+  L('lzh', 'Classical Chinese', 'lzh', 'Sino-Tibetan', 'China', 'han', 'classical'),
+  L('xcl', 'Classical Armenian', 'xcl', 'Indo-European › Armenian', 'Armenia', 'armenian', 'liturgical'),
+  L('peo', 'Old Persian', 'peo', 'Indo-European › Iranian', 'Iran', 'cuneiform', 'historical'),
+  L('uga', 'Ugaritic', 'uga', 'Afro-Asiatic › Semitic', 'Levant', 'cuneiform', 'historical'),
+  L('phn', 'Phoenician', 'phn', 'Afro-Asiatic › Semitic', 'Levant', 'phoenician', 'historical'),
+  L('hit', 'Hittite', 'hit', 'Indo-European › Anatolian', 'Anatolia', 'cuneiform', 'historical'),
+
+  // ——— Modern languages ———
+  L('es', 'Spanish', 'spa', 'Indo-European › Romance', 'Spain, the Americas', 'latin', 'living', { tier: 'structured', course: 'es', endonym: 'español' }),
+  L('fr', 'French', 'fra', 'Indo-European › Romance', 'France, Canada, Africa', 'latin', 'living', { tier: 'structured', course: 'fr', endonym: 'français' }),
+  L('it', 'Italian', 'ita', 'Indo-European › Romance', 'Italy', 'latin', 'living', { tier: 'starter', course: 'it', endonym: 'italiano' }),
+  L('pt', 'Portuguese', 'por', 'Indo-European › Romance', 'Brazil, Portugal, Africa', 'latin', 'living', { tier: 'starter', course: 'pt', endonym: 'português' }),
+  L('en', 'English', 'eng', 'Indo-European › Germanic', 'Worldwide', 'latin', 'living', { endonym: 'English' }),
+  L('de', 'German', 'deu', 'Indo-European › Germanic', 'Central Europe', 'latin', 'living', { endonym: 'Deutsch' }),
+  L('nl', 'Dutch', 'nld', 'Indo-European › Germanic', 'Netherlands, Belgium', 'latin', 'living'),
+  L('sv', 'Swedish', 'swe', 'Indo-European › Germanic', 'Sweden', 'latin', 'living'),
+  L('nb', 'Norwegian (Bokmål)', 'nob', 'Indo-European › Germanic', 'Norway', 'latin', 'living'),
+  L('da', 'Danish', 'dan', 'Indo-European › Germanic', 'Denmark', 'latin', 'living'),
+  L('is', 'Icelandic', 'isl', 'Indo-European › Germanic', 'Iceland', 'latin', 'living'),
+  L('yi', 'Yiddish', 'ydd', 'Indo-European › Germanic', 'Diaspora', 'hebrew', 'endangered'),
+  L('ro', 'Romanian', 'ron', 'Indo-European › Romance', 'Romania, Moldova', 'latin', 'living'),
+  L('ca', 'Catalan', 'cat', 'Indo-European › Romance', 'Catalonia, Valencia, Andorra', 'latin', 'living'),
+  L('lad', 'Ladino (Judaeo-Spanish)', 'lad', 'Indo-European › Romance', 'Diaspora', 'latin', 'endangered'),
+  L('ru', 'Russian', 'rus', 'Indo-European › Slavic', 'Russia, Eurasia', 'cyrillic', 'living', { tier: 'script', course: 'ru' }),
+  L('uk', 'Ukrainian', 'ukr', 'Indo-European › Slavic', 'Ukraine', 'cyrillic', 'living'),
+  L('pl', 'Polish', 'pol', 'Indo-European › Slavic', 'Poland', 'latin', 'living'),
+  L('cs', 'Czech', 'ces', 'Indo-European › Slavic', 'Czechia', 'latin', 'living'),
+  L('bg', 'Bulgarian', 'bul', 'Indo-European › Slavic', 'Bulgaria', 'cyrillic', 'living'),
+  L('sr', 'Serbian', 'srp', 'Indo-European › Slavic', 'Serbia', 'cyrillic', 'living'),
+  L('hr', 'Croatian', 'hrv', 'Indo-European › Slavic', 'Croatia', 'latin', 'living'),
+  L('el', 'Greek (Modern)', 'ell', 'Indo-European › Hellenic', 'Greece, Cyprus', 'greek', 'living'),
+  L('hy', 'Armenian', 'hye', 'Indo-European › Armenian', 'Armenia', 'armenian', 'living'),
+  L('fa', 'Persian (Farsi)', 'pes', 'Indo-European › Iranian', 'Iran', 'arabic', 'living'),
+  L('ckb', 'Central Kurdish (Sorani)', 'ckb', 'Indo-European › Iranian', 'Iraq, Iran', 'arabic', 'living'),
+  L('kmr', 'Northern Kurdish (Kurmanji)', 'kmr', 'Indo-European › Iranian', 'Turkey, Syria, Iraq', 'latin', 'living'),
+  L('ps', 'Pashto', 'pbt', 'Indo-European › Iranian', 'Afghanistan, Pakistan', 'arabic', 'living'),
+  L('hi', 'Hindi', 'hin', 'Indo-European › Indo-Aryan', 'India', 'devanagari', 'living'),
+  L('ur', 'Urdu', 'urd', 'Indo-European › Indo-Aryan', 'Pakistan, India', 'arabic', 'living'),
+  L('bn', 'Bengali', 'ben', 'Indo-European › Indo-Aryan', 'Bangladesh, India', 'bengali', 'living'),
+  L('pa', 'Punjabi', 'pan', 'Indo-European › Indo-Aryan', 'India, Pakistan', 'gurmukhi', 'living'),
+  L('mr', 'Marathi', 'mar', 'Indo-European › Indo-Aryan', 'India', 'devanagari', 'living'),
+  L('ne', 'Nepali', 'npi', 'Indo-European › Indo-Aryan', 'Nepal', 'devanagari', 'living'),
+  L('si', 'Sinhala', 'sin', 'Indo-European › Indo-Aryan', 'Sri Lanka', 'sinhala', 'living'),
+  L('ta', 'Tamil', 'tam', 'Dravidian', 'India, Sri Lanka', 'tamil', 'living'),
+  L('te', 'Telugu', 'tel', 'Dravidian', 'India', 'telugu', 'living'),
+  L('kn', 'Kannada', 'kan', 'Dravidian', 'India', 'kannada', 'living'),
+  L('ml', 'Malayalam', 'mal', 'Dravidian', 'India', 'malayalam', 'living'),
+  L('he', 'Hebrew (Modern)', 'heb', 'Afro-Asiatic › Semitic', 'Israel', 'hebrew', 'living'),
+  L('am', 'Amharic', 'amh', 'Afro-Asiatic › Semitic', 'Ethiopia', 'ethiopic', 'living'),
+  L('ti', 'Tigrinya', 'tir', 'Afro-Asiatic › Semitic', 'Eritrea, Ethiopia', 'ethiopic', 'living'),
+  L('mt', 'Maltese', 'mlt', 'Afro-Asiatic › Semitic', 'Malta', 'latin', 'living'),
+  L('so', 'Somali', 'som', 'Afro-Asiatic › Cushitic', 'Horn of Africa', 'latin', 'living'),
+  L('ha', 'Hausa', 'hau', 'Afro-Asiatic › Chadic', 'West Africa', 'latin', 'living'),
+  L('kab', 'Kabyle', 'kab', 'Afro-Asiatic › Berber', 'Algeria', 'latin', 'living'),
+  L('tzm', 'Central Atlas Tamazight', 'tzm', 'Afro-Asiatic › Berber', 'Morocco', 'tifinagh', 'living'),
+  L('tr', 'Turkish', 'tur', 'Turkic', 'Türkiye', 'latin', 'living'),
+  L('az', 'Azerbaijani', 'azj', 'Turkic', 'Azerbaijan', 'latin', 'living'),
+  L('kk', 'Kazakh', 'kaz', 'Turkic', 'Kazakhstan', 'cyrillic', 'living'),
+  L('uz', 'Uzbek', 'uzn', 'Turkic', 'Uzbekistan', 'latin', 'living'),
+  L('fi', 'Finnish', 'fin', 'Uralic', 'Finland', 'latin', 'living'),
+  L('et', 'Estonian', 'est', 'Uralic', 'Estonia', 'latin', 'living'),
+  L('hu', 'Hungarian', 'hun', 'Uralic', 'Hungary', 'latin', 'living'),
+  L('ka', 'Georgian', 'kat', 'Kartvelian', 'Georgia', 'georgian', 'living'),
+  L('eu', 'Basque', 'eus', 'Isolate', 'Basque Country', 'latin', 'living'),
+  L('cy', 'Welsh', 'cym', 'Indo-European › Celtic', 'Wales', 'latin', 'living'),
+  L('ga', 'Irish', 'gle', 'Indo-European › Celtic', 'Ireland', 'latin', 'living'),
+  L('gd', 'Scottish Gaelic', 'gla', 'Indo-European › Celtic', 'Scotland', 'latin', 'endangered'),
+  L('br', 'Breton', 'bre', 'Indo-European › Celtic', 'Brittany', 'latin', 'endangered'),
+  L('lt', 'Lithuanian', 'lit', 'Indo-European › Baltic', 'Lithuania', 'latin', 'living'),
+  L('lv', 'Latvian', 'lav', 'Indo-European › Baltic', 'Latvia', 'latin', 'living'),
+  L('sq', 'Albanian', 'sqi', 'Indo-European › Albanian', 'Albania, Kosovo', 'latin', 'living'),
+  L('zh', 'Mandarin Chinese', 'cmn', 'Sino-Tibetan', 'China, Taiwan, Singapore', 'han', 'living'),
+  L('yue', 'Cantonese', 'yue', 'Sino-Tibetan', 'Guangdong, Hong Kong, Macau', 'han', 'living'),
+  L('nan', 'Hokkien (Southern Min)', 'nan', 'Sino-Tibetan', 'Fujian, Taiwan, SE Asia', 'han', 'living'),
+  L('bo', 'Tibetan', 'bod', 'Sino-Tibetan', 'Tibet', 'tibetan', 'living'),
+  L('my', 'Burmese', 'mya', 'Sino-Tibetan', 'Myanmar', 'myanmar', 'living'),
+  L('ja', 'Japanese', 'jpn', 'Japonic', 'Japan', 'japanese', 'living', { tier: 'script', course: 'ja' }),
+  L('ko', 'Korean', 'kor', 'Koreanic', 'Korea', 'hangul', 'living', { tier: 'script', course: 'ko' }),
+  L('vi', 'Vietnamese', 'vie', 'Austroasiatic', 'Vietnam', 'latin', 'living'),
+  L('km', 'Khmer', 'khm', 'Austroasiatic', 'Cambodia', 'khmer', 'living'),
+  L('th', 'Thai', 'tha', 'Kra-Dai', 'Thailand', 'thai', 'living'),
+  L('lo', 'Lao', 'lao', 'Kra-Dai', 'Laos', 'lao', 'living'),
+  L('id', 'Indonesian', 'ind', 'Austronesian', 'Indonesia', 'latin', 'living'),
+  L('ms', 'Malay', 'zsm', 'Austronesian', 'Malaysia, Brunei', 'latin', 'living'),
+  L('tl', 'Tagalog', 'tgl', 'Austronesian', 'Philippines', 'latin', 'living'),
+  L('haw', 'Hawaiian', 'haw', 'Austronesian', 'Hawaiʻi', 'latin', 'endangered'),
+  L('mi', 'Māori', 'mri', 'Austronesian', 'Aotearoa New Zealand', 'latin', 'living'),
+  L('mg', 'Malagasy', 'plt', 'Austronesian', 'Madagascar', 'latin', 'living'),
+  L('mn', 'Mongolian', 'khk', 'Mongolic', 'Mongolia', 'cyrillic', 'living'),
+  L('sw', 'Swahili', 'swh', 'Niger-Congo › Bantu', 'East Africa', 'latin', 'living'),
+  L('yo', 'Yoruba', 'yor', 'Niger-Congo', 'Nigeria, Benin', 'latin', 'living'),
+  L('ig', 'Igbo', 'ibo', 'Niger-Congo', 'Nigeria', 'latin', 'living'),
+  L('zu', 'Zulu', 'zul', 'Niger-Congo › Bantu', 'South Africa', 'latin', 'living'),
+  L('xh', 'Xhosa', 'xho', 'Niger-Congo › Bantu', 'South Africa', 'latin', 'living'),
+  L('wo', 'Wolof', 'wol', 'Niger-Congo', 'Senegal, Gambia', 'latin', 'living'),
+  L('rw', 'Kinyarwanda', 'kin', 'Niger-Congo › Bantu', 'Rwanda', 'latin', 'living'),
+  L('qu', 'Quechua (Southern)', 'quz', 'Quechuan', 'Andes', 'latin', 'living'),
+  L('gn', 'Guarani (Paraguayan)', 'gug', 'Tupian', 'Paraguay', 'latin', 'living'),
+  L('nv', 'Navajo', 'nav', 'Na-Dene', 'Southwestern United States', 'latin', 'endangered'),
+  L('chr', 'Cherokee', 'chr', 'Iroquoian', 'United States', 'cherokee', 'endangered'),
+  L('iu', 'Inuktitut', 'iku', 'Eskimo-Aleut', 'Canadian Arctic', 'syllabics', 'living'),
+  L('kl', 'Greenlandic', 'kal', 'Eskimo-Aleut', 'Greenland', 'latin', 'living'),
+  L('nah', 'Nahuatl (Central)', 'nhn', 'Uto-Aztecan', 'Mexico', 'latin', 'living'),
+  L('yua', 'Yucatec Maya', 'yua', 'Mayan', 'Mexico', 'latin', 'living'),
+  L('ase', 'American Sign Language', 'ase', 'Sign language', 'United States, Canada', 'sign', 'living', { note: 'Needs licensed video; text-only lessons would be misleading.' }),
+  L('eo', 'Esperanto', 'epo', 'Constructed', 'International', 'latin', 'living'),
+];
+
+export const byId = Object.fromEntries(CATALOG.map(l => [l.id, l]));
+
+export function facets() {
+  const uniq = k => [...new Set(CATALOG.map(l => (k === 'family' ? l.family.split(' › ')[0] : l[k])))].sort();
+  return { family: uniq('family'), script: uniq('script'), kind: Object.keys(KINDS), tier: Object.keys(TIERS) };
+}
+
+export function searchCatalog({ q = '', family = '', script = '', kind = '', tier = '' } = {}) {
+  const needle = q.trim().toLowerCase();
+  const order = { structured: 0, starter: 1, script: 2, catalog: 3 };
+  return CATALOG.filter(l =>
+    (!needle || [l.name, l.endonym, l.iso, l.region, l.family, l.group].some(v => v && String(v).toLowerCase().includes(needle))) &&
+    (!family || l.family.startsWith(family)) &&
+    (!script || l.script === script) &&
+    (!kind || l.kind === kind) &&
+    (!tier || l.tier === tier)
+  ).sort((a, b) => order[a.tier] - order[b.tier] || a.name.localeCompare(b.name));
+}

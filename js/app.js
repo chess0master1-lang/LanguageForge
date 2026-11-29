@@ -1,0 +1,78 @@
+// Shared application context (store, routing helpers, active course, UI helpers).
+import { createStore } from './core/store.js';
+import { COURSES } from './data/courses/index.js';
+import { esc, html, raw } from './lib/dom.js';
+
+export const store = createStore();
+export const S = () => store.get();
+
+export const NAV = [
+  { id: 'today', label: 'Today', icon: 'today', group: 'Learn' },
+  { id: 'path', label: 'Learning Path', icon: 'path', group: 'Learn' },
+  { id: 'practice', label: 'Practice', icon: 'practice', group: 'Learn' },
+  { id: 'conversation', label: 'Conversation', icon: 'chat', group: 'Learn' },
+  { id: 'immersion', label: 'Immersion', icon: 'book', group: 'Learn' },
+  { id: 'grammar', label: 'Grammar Academy', icon: 'grammar', group: 'Study' },
+  { id: 'vault', label: 'Vocabulary Vault', icon: 'vault', group: 'Study' },
+  { id: 'pronunciation', label: 'Pronunciation Lab', icon: 'mic', group: 'Study' },
+  { id: 'compare', label: 'Language Comparison', icon: 'compare', group: 'Study' },
+  { id: 'languages', label: 'Languages', icon: 'globe', group: 'You' },
+  { id: 'analytics', label: 'Analytics', icon: 'chart', group: 'You' },
+  { id: 'achievements', label: 'Achievements', icon: 'award', group: 'You' },
+  { id: 'settings', label: 'Settings', icon: 'settings', group: 'You' },
+];
+
+export function myCourses() {
+  const s = S();
+  return Object.entries(s.courses).filter(([id]) => COURSES[id]).map(([id, c]) => ({ id, ...c, course: COURSES[id] }));
+}
+
+export function activeCourse() {
+  const s = S();
+  const id = s.profile.active && s.courses[s.profile.active] && COURSES[s.profile.active] ? s.profile.active : myCourses().find(c => c.status !== 'paused')?.id || myCourses()[0]?.id;
+  return id ? COURSES[id] : null;
+}
+export function setActive(id) { store.update(s => { s.profile.active = id; }); }
+
+/** Interface label, optionally in the target language when progressive immersion is on. */
+export function L(text, minLevel = 1) {
+  const s = S(); const c = activeCourse();
+  if (!c || (s.profile.immersion || 0) < minLevel) return text;
+  return c.ui?.[text] || text;
+}
+
+export const go = h => { if (location.hash !== h) location.hash = h; else window.dispatchEvent(new HashChangeEvent('hashchange')); };
+
+/** Minimal markdown: **bold**, *italic*, paragraphs. Input is escaped first. */
+export function md(text) {
+  return esc(text).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/\*(.+?)\*/g, '<em>$1</em>').replace(/\n\n+/g, '</p><p>').replace(/\n/g, '<br>');
+}
+
+const openSheets = new Set();
+export function closeAllSheets() { [...openSheets].forEach(c => c()); }
+
+/** Bottom sheet / modal. Returns { el, close }. */
+export function sheet(content, { onClose, label = 'Dialog' } = {}) {
+  const root = document.getElementById('sheet-root');
+  const back = document.createElement('div'); back.className = 'sheet-backdrop';
+  const el = document.createElement('div'); el.className = 'sheet'; el.setAttribute('role', 'dialog'); el.setAttribute('aria-modal', 'true'); el.setAttribute('aria-label', label);
+  el.innerHTML = `<div class="grab"></div>${content}`;
+  const prev = document.activeElement;
+  const close = () => { if (!openSheets.delete(close)) return; back.remove(); el.remove(); document.removeEventListener('keydown', key); onClose?.(); prev?.focus?.(); };
+  openSheets.add(close);
+  const key = e => { if (e.key === 'Escape') close(); };
+  back.addEventListener('click', close);
+  document.addEventListener('keydown', key);
+  root.append(back, el);
+  setTimeout(() => (el.querySelector('[autofocus]') || el.querySelector('button, input, a'))?.focus(), 30);
+  el.querySelectorAll('[data-close]').forEach(b => b.addEventListener('click', close));
+  return { el, close };
+}
+
+export function tierTag(tier) {
+  const m = { structured: 'Structured', starter: 'Starter', script: 'Experimental', catalog: 'Awaiting resources' };
+  return html`<span class="tag ${tier}">${m[tier] || tier}</span>`;
+}
+
+export function courseHue(course) { return course?.hue ?? 20; }
+export { raw, html, esc };

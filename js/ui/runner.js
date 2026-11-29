@@ -1,0 +1,335 @@
+// Exercise runner: renders one exercise at a time, grades input, shows feedback, and reports results.
+import { html, raw, esc, icon, tl, shuffle } from '../lib/dom.js';
+import { grade, normalize, compareTranscript } from '../core/grading.js';
+import { speak, hasTTS, hasSR, recognize, canRecord, startRecording, voiceFor } from '../core/speech.js';
+import { usedTargets, TYPES } from '../core/exercises.js';
+import { SCRIPTS } from '../data/scripts.js';
+import { L, S } from '../app.js';
+import { openTutor } from './tutor-panel.js';
+
+const EXTRA_CHARS = {
+  es: 'á é í ó ú ü ñ ¿ ¡', fr: 'é è ê ë à â ç î ï ô û ù œ', it: 'à è é ì ò ù', pt: 'á â ã à ç é ê í ó ô õ ú',
+};
+export function charsFor(course) {
+  if (EXTRA_CHARS[course.id]) return EXTRA_CHARS[course.id].split(' ');
+  const sc = SCRIPTS[course.script];
+  if (!sc || !sc.letters.length || course.script === 'hangul') return [];
+  const base = sc.letters.map(l => { const c = [...l.g]; return c.length >= 2 ? c[1] : c[0]; });
+  const extra = course.script === 'arabic' ? ['ء', 'أ', 'إ', 'آ', 'ة', 'ى', 'ئ', 'ؤ', 'ّ'] : course.script === 'hebrew' ? ['ך', 'ם', 'ן', 'ף', 'ץ'] : course.script === 'greek' ? ['ς', 'ά', 'έ', 'ή', 'ί', 'ό', 'ύ', 'ώ'] : course.script === 'coptic' ? ['̀', '̄'] : [];
+  return [...base, ...extra];
+}
+
+/**
+ * @param {HTMLElement} el
+ * @param {object} o { course, items?: [], next?: () => ex, title, onAnswer(ex, result), onFinish(summary), endless, exitHref }
+ */
+export function createRunner(el, o) {
+  const course = o.course;
+  const results = [];
+  let idx = 0, ex = null, answered = false, itemStart = 0, hinted = false, current = null, recCtl = null;
+  const items = o.items ? o.items.slice() : null;
+  const tts = hasTTS(course);
+  const total = () => (items ? items.length : null);
+
+  function nextItem() {
+    if (items) return items[idx] || null;
+    return o.next();
+  }
+
+  function finish() {
+    const s = summary();
+    o.onFinish?.(s);
+  }
+
+  function summary() {
+    return {
+      total: results.length,
+      correct: results.filter(r => r.ok).length,
+      mistakes: results.filter(r => !r.ok).map(r => ({ prompt: r.ex.prompt ?? (r.ex.audio ? `(audio) ${r.ex.instruction}` : r.ex.instruction), expected: r.expected, given: r.given, explain: r.ex.explain, type: r.ex.type })),
+      newWords: results.filter(r => r.ex.type === 'choose' && r.ex.item).map(r => r.ex.item),
+      ms: results.reduce((a, r) => a + Math.min(r.ms, 60000), 0),
+      results,
+    };
+  }
+
+  function show() {
+    ex = nextItem();
+    if (!ex) return finish();
+    answered = false; hinted = false; itemStart = performance.now(); current = { given: '' };
+    render();
+  }
+
+  const typeLabel = e => TYPES[e.type]?.label || e.type;
+  const promptHTML = e => {
+    if (e.prompt == null) return '';
+    const cls = `ex-prompt ${e.big ? 'big' : ''}`;
+    return e.promptTl ? html`<div class="${cls}">${tl(e.prompt, course)}</div>` : html`<div class="${cls}">${e.prompt}</div>`;
+  };
+
+  function render() {
+    const n = total();
+    const pct = n ? Math.round((idx / n) * 100) : null;
+    const audioAvail = ex.audio && tts;
+    const vf = voiceFor(course);
+    el.innerHTML = html`
+      <div class="runner">
+        <div class="runner-top">
+          ${o.exitHref ? html`<a class="btn ghost icon sm" href="${o.exitHref}" aria-label="Exit">${icon('x')}</a>` : ''}
+          ${n ? html`<div class="bar" role="progressbar" aria-valuenow="${pct}" aria-valuemin="0" aria-valuemax="100"><i style="width:${pct}%"></i></div><span class="tiny faint">${idx + 1}/${n}</span>` : html`<div class="spacer"></div><span class="tiny faint">${results.length} done · ${results.filter(r => r.ok).length} correct</span>`}
+          <button class="btn ghost sm" data-act="ask" title="Ask the tutor about this exercise">${icon('bulb', 18)} Ask</button>
+        </div>
+        ${o.header ? raw(o.header(ex)) : ''}
+        <section class="ex" aria-live="polite">
+          <div class="ex-instr"><span>${ex.instruction || typeLabel(ex)}</span>${ex.fluency ? html`<span class="tag">Fluency</span>` : ''}${ex.diag ? html`<span class="tag">Assessment</span>` : ''}</div>
+          ${ex.scene ? html`<div style="font-size:3.4rem;letter-spacing:.2em;margin:4px 0 8px" aria-hidden="true">${ex.scene}</div>` : ''}
+          ${ex.context && ex.contextKind ? contextHTML(ex) : ''}
+          <div class="row nowrap" style="align-items:flex-start;gap:16px">
+            ${audioAvail ? html`<button class="audio-btn ${ex.prompt ? 'sm' : ''}" data-act="play" aria-label="Play audio">${icon('volume', ex.prompt ? 20 : 28)}</button>` : ''}
+            <div style="min-width:0;flex:1">${promptHTML(ex)}${ex.sub ? html`<div class="ex-sub">${ex.sub}</div>` : ''}</div>
+          </div>
+          ${ex.audio && !tts && !ex.prompt ? html`<div class="callout warn">${icon('info')}<div>No ${course.name} voice is installed on this device, so this listening item can’t play. ${course.ttsNote || ''} <button class="btn sm" data-act="skip">Skip</button></div></div>` : ''}
+          ${audioAvail && vf && !vf.exact && course.ttsNote ? html`<p class="tiny faint">Voice: ${vf.voice.name} (${vf.lang}). ${course.ttsNote}</p>` : ''}
+          ${audioAvail ? html`<div class="row" style="margin-top:6px"><button class="btn ghost sm" data-act="slow">${icon('volume', 16)} Slower</button></div>` : ''}
+          <div class="ex-body">${inputHTML(ex)}</div>
+          <div id="fb"></div>
+          <div class="ex-actions" id="acts">${actionsHTML()}</div>
+        </section>
+      </div>`;
+    wire();
+    if (ex.autoplay && tts) setTimeout(() => play(1), 250);
+    const inp = el.querySelector('.answer-input');
+    if (inp && !matchMedia('(hover: none)').matches) inp.focus();
+  }
+
+  function contextHTML(e) {
+    const item = e.context;
+    const lines = e.contextKind === 'dialogue'
+      ? item.lines.map(([sp, t]) => html`<p><strong>${sp}:</strong> ${tl(t, course)}</p>`)
+      : item.paras.map(([t]) => html`<p>${tl(t, course)}</p>`);
+    return html`<details class="disc" ${e.contextKind === 'text' || !tts ? 'open' : ''} style="margin-bottom:14px"><summary>${e.contextKind === 'dialogue' ? 'Dialogue' : 'Text'}: ${item.title}</summary>
+      ${e.contextKind === 'dialogue' && tts ? html`<button class="btn sm" data-act="play-ctx">${icon('play', 16)} Play dialogue</button>` : ''}
+      <div class="reader" style="font-size:1.05rem;margin-top:10px">${lines}</div></details>`;
+  }
+
+  function inputHTML(e) {
+    if (e.input === 'choice') {
+      return html`<div class="choices" role="group">${e.choices.map((c, i) => html`<button class="choice" data-choice="${i}"><span class="k">${i + 1}</span><span>${e.choicesTl ? tl(c, course) : c}${e.choiceSubs ? html`<small>${e.choiceSubs[i]}</small>` : ''}</span></button>`)}</div>`;
+    }
+    if (e.input === 'order') {
+      return html`<div class="tokens" id="line" aria-label="Your sentence" dir="${course.dir}"></div>
+        <div class="tokens bank" id="bank" dir="${course.dir}">${e.tokens.map((t, i) => html`<button class="tok" data-tok="${i}">${tl(t, course)}</button>`)}</div>`;
+    }
+    if (e.input === 'speak') {
+      const sr = hasSR(course), rec = canRecord();
+      return html`<div class="row">
+        ${sr ? html`<button class="btn primary lg" data-act="listen">${icon('mic')} Speak</button>` : ''}
+        ${rec ? html`<button class="btn lg" data-act="record">${icon('mic')} ${sr ? 'Record only' : 'Record'}</button>` : ''}
+        ${!sr && !rec ? html`<span class="muted small">Microphone not available here. Say it aloud, then rate yourself.</span>` : ''}
+        </div><div id="speak-out"></div>
+        ${!sr ? html`<p class="tiny faint">Automatic speech checking isn’t available for ${course.name} in this browser, so you’ll compare yourself with the model and rate honestly. No score is invented.</p>` : ''}`;
+    }
+    if (e.input === 'long') {
+      return html`${e.targets?.length ? html`<div class="row small"><span class="faint">Try to use:</span>${e.targets.map(v => html`<span class="chip">${tl(v.t, course)}</span>`)}</div>` : ''}
+        <textarea class="input answer-input" id="ans" rows="6" dir="auto" lang="${course.bcp47}" placeholder="Write here…"></textarea>${kbdHTML()}`;
+    }
+    // text
+    return html`<input class="input answer-input" id="ans" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false"
+        dir="${e.mode === 'target' ? 'auto' : 'ltr'}" lang="${e.mode === 'target' ? course.bcp47 : 'en'}" placeholder="${e.mode === 'target' ? `Type in ${course.name}${course.translit ? ' (script or transliteration)' : ''}…` : e.type === 'letter' ? 'Letter name or sound…' : 'Type in English…'}" value="${e.prefill || ''}">
+      ${e.hint ? html`<div><button class="btn ghost sm" data-act="hint">${icon('bulb', 16)} Hint</button> <span id="hint" class="muted"></span></div>` : ''}
+      ${e.mode === 'target' ? kbdHTML() : ''}`;
+  }
+
+  function kbdHTML() {
+    const chars = charsFor(course);
+    if (!chars.length) return '';
+    return html`<details class="disc" ${course.script !== 'latin' ? '' : ''}><summary class="small">Special characters</summary><div class="kbd" style="padding-bottom:12px" dir="${course.dir}">${chars.map(c => html`<button type="button" data-ch="${c}" class="${`script-${course.script}`}">${c === '̀' ? '◌̀' : c === '̄' ? '◌̄' : c === 'ّ' ? 'ـّ' : c}</button>`)}</div></details>`;
+  }
+
+  function actionsHTML() {
+    if (answered) return html`<span class="spacer"></span><button class="btn primary lg" data-act="next" id="next">${L('Continue', 2)} ${icon('arrow')}</button>`;
+    if (ex.input === 'choice') return html`<button class="btn ghost" data-act="skip">I don’t know</button>`;
+    if (ex.input === 'speak' && !hasSR(course)) return html`<span class="muted small">How did it go?</span>${selfButtons()}`;
+    if (ex.input === 'long') return html`<button class="btn ghost" data-act="skip">Skip</button><span class="spacer"></span><button class="btn primary lg" data-act="check">${L('Check', 2)}</button>`;
+    if (ex.input === 'speak') return html`<button class="btn ghost" data-act="skip">Skip</button>`;
+    return html`<button class="btn ghost" data-act="skip">I don’t know</button><span class="spacer"></span><button class="btn primary lg" data-act="check" id="check">${L('Check', 2)}</button>`;
+  }
+  const selfButtons = () => html`<button class="btn sm" data-self="1">Couldn’t</button><button class="btn sm" data-self="2">Hard</button><button class="btn sm" data-self="3">Good</button><button class="btn sm" data-self="4">Easy</button>`;
+
+  function wire() {
+    el.onclick = async e => {
+      const t = e.target.closest('button');
+      if (!t) return;
+      const act = t.dataset.act;
+      if (t.dataset.ch) { insertChar(t.dataset.ch); return; }
+      if (t.dataset.choice != null && !answered) { pickChoice(Number(t.dataset.choice)); return; }
+      if (t.dataset.tok != null && !answered) { moveToken(t); return; }
+      if (t.dataset.self && !answered) { selfRate(Number(t.dataset.self)); return; }
+      if (act === 'play') play(1);
+      if (act === 'slow') play(0.65);
+      if (act === 'play-ctx') { for (const [, line] of ex.context.lines) { if (!(await speak(line, course))) break; } }
+      if (act === 'hint') { hinted = true; el.querySelector('#hint').textContent = ex.hint; }
+      if (act === 'check') check();
+      if (act === 'skip') submit({ verdict: 'wrong', given: '' });
+      if (act === 'next') { idx++; show(); }
+      if (act === 'accept') accept();
+      if (act === 'ask') openTutor({ course, context: { prompt: ex.prompt, expected: ex.answer?.[0], given: current.given, explain: ex.explain, type: typeLabel(ex) } });
+      if (act === 'listen') doListen(t);
+      if (act === 'record') doRecord(t);
+      if (act === 'ai-feedback') aiFeedback(t);
+      if (act === 'play-target') speak(ex.audioAfter || ex.audio || ex.answer?.[0], course);
+    };
+    const inp = el.querySelector('#ans');
+    if (inp && inp.tagName === 'INPUT') inp.onkeydown = e => { if (e.key === 'Enter' && !e.isComposing) { e.preventDefault(); e.stopPropagation(); answered ? (idx++, show()) : check(); } };
+    el.onkeydown = e => {
+      if (answered && e.key === 'Enter' && e.target.tagName !== 'TEXTAREA') { e.preventDefault(); idx++; show(); }
+      if (!answered && ex.input === 'choice' && /^[1-9]$/.test(e.key)) { const i = Number(e.key) - 1; if (i < ex.choices.length) pickChoice(i); }
+    };
+    if (!el.hasAttribute('tabindex')) el.setAttribute('tabindex', '-1');
+  }
+
+  function insertChar(ch) {
+    const inp = el.querySelector('#ans'); if (!inp) return;
+    const s = inp.selectionStart ?? inp.value.length, e2 = inp.selectionEnd ?? s;
+    inp.value = inp.value.slice(0, s) + ch + inp.value.slice(e2);
+    inp.focus(); inp.setSelectionRange(s + ch.length, s + ch.length);
+  }
+
+  function play(rate) { const text = ex.audio || ex.prompt; if (text) speak(text, course, { rate }); }
+
+  function pickChoice(i) {
+    const choice = ex.choices[i];
+    const ok = normalize(choice, course.script) === normalize(ex.answer[0], course.script) || choice === ex.answer[0];
+    el.querySelectorAll('.choice').forEach((b, j) => {
+      if (ex.choices[j] === ex.answer[0]) b.classList.add('right');
+      else if (j === i) b.classList.add('wrong');
+      b.disabled = true;
+    });
+    submit({ verdict: ok ? 'correct' : 'wrong', given: choice });
+  }
+
+  function moveToken(t) {
+    const line = el.querySelector('#line'), bank = el.querySelector('#bank');
+    if (t.parentElement === bank) { const c = t.cloneNode(true); c.dataset.from = t.dataset.tok; delete c.dataset.tok; c.addEventListener('click', ev => { ev.stopPropagation(); bank.querySelector(`[data-tok="${c.dataset.from}"]`).classList.remove('used'); c.remove(); }); line.append(c); t.classList.add('used'); }
+  }
+
+  function check() {
+    if (answered) return;
+    if (ex.input === 'order') {
+      const given = [...el.querySelectorAll('#line .tok')].map(b => b.textContent.trim()).join(' ');
+      return submit({ ...grade(given, ex.answer, { mode: 'target', script: course.script }), given });
+    }
+    if (ex.input === 'long') return checkLong();
+    const given = el.querySelector('#ans')?.value || '';
+    if (!given.trim()) { el.querySelector('#ans')?.focus(); return; }
+    const r = grade(given, ex.answer, { mode: ex.mode, script: course.script, articles: course.articles });
+    submit({ ...r, given });
+  }
+
+  function checkLong() {
+    const text = el.querySelector('#ans').value.trim();
+    if (!text) return;
+    current.given = text;
+    const words = text.split(/\s+/).filter(Boolean).length;
+    const used = usedTargets(text, ex.targets || [], s => normalize(s, course.script));
+    const ai = S().ai;
+    answered = true;
+    el.querySelector('#ans').readOnly = true;
+    el.querySelector('#fb').innerHTML = html`<div class="feedback meh"><div class="body">
+      <strong>${words} words.</strong> ${used.length ? html`Target words used: ${used.filter(u => u.used).length}/${used.length} ${used.map(u => html`<span class="tag ${u.used ? 'verified' : ''}">${u.v.t}</span>`)}` : ''}
+      <p class="small" style="margin-top:8px">Free writing can’t be auto-graded reliably from fixed answers. ${ai.enabled && ai.apiKey ? 'Get AI feedback below (clearly labelled), or compare with your own knowledge and rate yourself.' : 'Rate yourself honestly — or enable the optional AI tutor in Settings for written corrections.'}</p>
+      ${ai.enabled && ai.apiKey ? html`<button class="btn sm" data-act="ai-feedback">${icon('spark', 16)} AI feedback</button><div id="ai-out" style="margin-top:10px"></div>` : ''}
+      <div class="row" style="margin-top:10px">${selfButtons()}</div></div></div>`;
+    el.querySelector('#acts').innerHTML = '';
+    el.querySelectorAll('[data-self]').forEach(b => b.onclick = () => { answered = false; selfRate(Number(b.dataset.self), true); });
+  }
+
+  async function aiFeedback(btn) {
+    btn.disabled = true; btn.textContent = 'Asking…';
+    const out = el.querySelector('#ai-out');
+    try {
+      const { askClaude, systemPrompt } = await import('../core/tutor.js');
+      const s = S();
+      const res = await askClaude({ apiKey: s.ai.apiKey, model: s.ai.model, system: systemPrompt({ course, levelLabel: 'see writing', mode: s.profile.tutorMode }),
+        messages: [{ role: 'user', content: `Task: ${ex.prompt}\n\nMy text in ${course.name}:\n${current.given}\n\nCorrect it. Give: 1) corrected version, 2) a short list of errors (spelling, grammar, vocabulary, punctuation, naturalness) with one-line explanations, 3) how a fluent speaker might phrase it. Flag anything you are unsure about.` }] });
+      out.innerHTML = html`<span class="tag ai">AI-generated — verify</span><div class="ai-note" style="margin-top:6px">${res.text}</div>`;
+    } catch (err) { out.innerHTML = html`<div class="callout warn">${err.message}</div>`; }
+    btn.remove();
+  }
+
+  async function doListen(btn) {
+    btn.disabled = true; const label = btn.innerHTML; btn.textContent = 'Listening…';
+    const out = el.querySelector('#speak-out');
+    try {
+      const r = await recognize(course);
+      const best = (r.alternatives.length ? r.alternatives : [{ transcript: r.transcript }]).map(a => compareTranscript(a.transcript, ex.answer[0], course.script)).sort((a, b) => b.accuracy - a.accuracy)[0];
+      current.given = best?.heard || '';
+      out.innerHTML = html`<div class="card flat" style="margin-top:10px"><div class="small faint">Recognised (${course.sr}):</div><div style="font-size:1.1rem">${best?.heard || '— nothing recognised —'}</div>
+        <div style="margin-top:8px">${best?.words.map(w => html`<span class="tag ${w.ok ? 'verified' : ''}" style="${w.ok ? '' : 'background:var(--bad-soft);color:var(--bad)'}">${w.w}</span> `)}</div>
+        <p class="tiny faint" style="margin-top:8px">Word match ${Math.round((best?.accuracy || 0) * 100)}%. This compares what the browser’s recogniser heard with the target words — it is intelligibility feedback, not a phoneme-level pronunciation score.</p></div>`;
+      const acc = best?.accuracy || 0;
+      submit({ verdict: acc >= 0.85 ? 'correct' : acc >= 0.6 ? 'close' : 'wrong', given: best?.heard || '', note: acc >= 0.85 ? 'Clearly understood.' : acc >= 0.6 ? 'Mostly understood — check the red words.' : 'The recogniser could not match most words.' });
+    } catch (err) { out.innerHTML = html`<div class="callout warn">${err.message}</div>`; btn.disabled = false; btn.innerHTML = label; }
+  }
+
+  async function doRecord(btn) {
+    const out = el.querySelector('#speak-out');
+    if (recCtl) {
+      const r = await recCtl.stop(); recCtl = null;
+      btn.innerHTML = `${icon('mic')} Record again`;
+      out.innerHTML = html`<div class="card flat" style="margin-top:10px"><div class="row"><span class="small faint">You (${r.duration.toFixed(1)} s)</span><audio controls src="${r.url}" style="max-width:100%"></audio></div>
+        ${tts ? html`<div class="row" style="margin-top:6px"><span class="small faint">Model</span><button class="btn sm" data-act="play">${icon('volume', 16)} Play</button><button class="btn sm" data-act="slow">Slow</button></div>` : ''}
+        <p class="tiny faint">Compare the two. Rate yourself below — LanguageForge does not invent scores it cannot measure.</p></div>`;
+      if (hasSR(course)) el.querySelector('#acts').innerHTML = html`<span class="muted small">Rate yourself:</span>${selfButtons()}`.toString();
+      return;
+    }
+    try { recCtl = await startRecording(); btn.innerHTML = `${icon('stop')} Stop`; }
+    catch { out.innerHTML = html`<div class="callout warn">${icon('info')}Microphone permission was denied or unavailable.</div>`; }
+  }
+
+  function selfRate(g, long = false) {
+    submit({ verdict: g === 1 ? 'wrong' : g === 2 ? 'close' : 'correct', given: current.given || '(self-assessed)', self: g, noSkill: true, selfRated: true, long });
+  }
+
+  function accept() {
+    const last = results[results.length - 1];
+    if (!last || last.ok) return;
+    last.ok = true; last.overridden = true;
+    o.onOverride?.(last.ex, last);
+    el.querySelector('#fb').innerHTML = html`<div class="feedback ok">${icon('check')}<div class="body"><strong>Accepted.</strong> Your answer was counted as correct. If the app’s answer list is missing a valid alternative, that’s a content gap worth reporting.</div></div>`;
+  }
+
+  function submit(r) {
+    if (answered && !r.long) return;
+    answered = true;
+    const ms = performance.now() - itemStart;
+    current.given = r.given ?? current.given;
+    const ok = r.verdict === 'correct' || r.verdict === 'accent' || r.verdict === 'close';
+    const res = { ex, ok, verdict: r.verdict, given: current.given, expected: r.expected || ex.answer?.[0], ms, hinted, self: r.self, noSkill: r.noSkill };
+    results.push(res);
+    o.onAnswer?.(ex, { verdict: r.verdict, hinted, ms, self: r.self, noSkill: r.noSkill });
+    const inp = el.querySelector('#ans'); if (inp) inp.readOnly = true;
+    if (!r.selfRated || r.long) {
+      const cls = r.verdict === 'correct' ? 'ok' : ok ? 'meh' : 'no';
+      const head = r.verdict === 'correct' ? 'Correct' : r.verdict === 'accent' ? 'Nearly — accents' : r.verdict === 'close' ? 'Accepted with a small slip' : 'Not quite';
+      const showExp = ex.input !== 'choice' || !ok;
+      const expectedText = res.expected;
+      const fb = el.querySelector('#fb');
+      if (fb && !r.long) fb.innerHTML = html`<div class="feedback ${cls}">${icon(ok ? 'check' : 'x', 22)}<div class="body">
+        <strong>${head}.</strong> ${r.note || ''}
+        ${showExp && expectedText && ex.mode !== 'open' ? html`<div class="exp">${ex.mode === 'gloss' ? expectedText : tl(expectedText, course)}</div>` : ''}
+        ${ex.reveal ? html`<div class="small muted">${ex.reveal}</div>` : ''}
+        ${ex.explain ? html`<div class="small" style="margin-top:4px">${ex.explain}</div>` : ''}
+        ${ex.item && ex.mode === 'gloss' && ex.item.tr ? html`<div class="small muted">${ex.item.tr}</div>` : ''}
+        <div class="row" style="margin-top:8px">
+          ${(ex.audioAfter || (ex.mode === 'target' && ex.answer?.[0])) && tts ? html`<button class="btn sm" data-act="play-target">${icon('volume', 16)} Hear it</button>` : ''}
+          ${!ok && ex.input === 'text' && current.given ? html`<button class="btn sm ghost" data-act="accept">My answer was right</button>` : ''}
+          <button class="btn sm ghost" data-act="ask">${icon('bulb', 16)} Why?</button>
+        </div></div></div>`;
+    }
+    el.querySelector('#acts').innerHTML = actionsHTML();
+    setTimeout(() => el.querySelector('#next')?.focus({ preventScroll: true }), 30);
+  }
+
+  show();
+  return { summary, stop: () => { try { recCtl?.stop(); } catch { /* */ } } };
+}

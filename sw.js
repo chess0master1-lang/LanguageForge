@@ -1,0 +1,58 @@
+// LanguageForge service worker — offline-first.
+// Bump VERSION whenever app files change so clients pick up the new build.
+const VERSION = 'lf-v0.1.0';
+const PRECACHE = [
+  './', 'index.html', 'manifest.webmanifest', 'css/app.css',
+  'assets/icon.svg', 'assets/icon-192.png', 'assets/icon-512.png', 'assets/apple-touch-icon.png',
+  'js/main.js', 'js/app.js', 'js/lib/dom.js',
+  'js/core/curriculum.js', 'js/core/diagnostic.js', 'js/core/exercises.js', 'js/core/fsrs.js', 'js/core/grading.js', 'js/core/learner.js',
+  'js/core/session.js', 'js/core/speech.js', 'js/core/store.js', 'js/core/tutor.js',
+  'js/data/catalog.js', 'js/data/comparisons.js', 'js/data/science.js', 'js/data/scripts.js',
+  'js/data/courses/_make.js', 'js/data/courses/index.js', 'js/data/courses/es.js', 'js/data/courses/fr.js', 'js/data/courses/arz.js', 'js/data/courses/arb.js',
+  'js/data/courses/apc.js', 'js/data/courses/cop-boh.js', 'js/data/courses/cop-sah.js', 'js/data/courses/minor.js',
+  'js/ui/charts.js', 'js/ui/record.js', 'js/ui/runner.js', 'js/ui/trace.js', 'js/ui/tutor-panel.js',
+  'js/views/achievements.js', 'js/views/add.js', 'js/views/analytics.js', 'js/views/assess.js', 'js/views/compare.js', 'js/views/conversation.js',
+  'js/views/grammar.js', 'js/views/immersion.js', 'js/views/languages.js', 'js/views/lesson.js', 'js/views/path.js', 'js/views/practice.js',
+  'js/views/pronunciation.js', 'js/views/science.js', 'js/views/settings.js', 'js/views/today.js', 'js/views/vault.js', 'js/views/welcome.js',
+];
+const FONT_CACHE = 'lf-fonts';
+
+self.addEventListener('install', e => {
+  e.waitUntil(caches.open(VERSION).then(c => c.addAll(PRECACHE)).then(() => self.skipWaiting()));
+});
+
+self.addEventListener('activate', e => {
+  e.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(k => k !== VERSION && k !== FONT_CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim()));
+});
+
+self.addEventListener('fetch', e => {
+  const req = e.request;
+  if (req.method !== 'GET') return;
+  const url = new URL(req.url);
+  // Never cache API traffic (AI tutor) — it must go to the network.
+  if (url.hostname.endsWith('anthropic.com')) return;
+  if (url.hostname === 'fonts.googleapis.com' || url.hostname === 'fonts.gstatic.com' || url.hostname === 'esm.sh') {
+    e.respondWith(caches.open(FONT_CACHE).then(async c => {
+      const hit = await c.match(req);
+      const net = fetch(req).then(r => { if (r.ok || r.type === 'opaque') c.put(req, r.clone()); return r; }).catch(() => hit);
+      return hit || net;
+    }));
+    return;
+  }
+  if (url.origin !== location.origin) return;
+  // App shell & content: network first (so updates arrive immediately) with a short timeout,
+  // falling back to the cache — which makes the app fully usable offline.
+  e.respondWith((async () => {
+    const cache = await caches.open(VERSION);
+    try {
+      const r = await Promise.race([fetch(req, { cache: 'no-cache' }), new Promise((_, rej) => setTimeout(() => rej(new Error('timeout')), 3500))]);
+      if (r.ok) cache.put(req, r.clone());
+      return r;
+    } catch {
+      const hit = await cache.match(req, { ignoreSearch: true });
+      if (hit) return hit;
+      if (req.mode === 'navigate') return (await cache.match('index.html')) || Response.error();
+      return Response.error();
+    }
+  })());
+});

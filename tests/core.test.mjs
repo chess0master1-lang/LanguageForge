@@ -1,0 +1,239 @@
+// Run: node --test tests/
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import * as F from '../js/core/fsrs.js';
+import { grade, normalize, translitFold, compareTranscript, toRating, levenshtein } from '../js/core/grading.js';
+import { generatePlan, hoursBetween, projectLevel, allocateMinutes, transfer, strandMix } from '../js/core/curriculum.js';
+import { createStore, defaultState, migrate } from '../js/core/store.js';
+import { computeStreak, updateSkill, recordAnswer, ensureCourse, retentionStats, pSuccess } from '../js/core/learner.js';
+import { buildDailyLesson, practiceGenerator, exerciseForCard, dueCards } from '../js/core/session.js';
+import { createDiagnostic } from '../js/core/diagnostic.js';
+import { COURSES } from '../js/data/courses/index.js';
+import { rng, dayKey } from '../js/lib/dom.js';
+
+const DAY = 864e5;
+
+test('FSRS: R(S,S)=0.9 and interval equals stability at 90% retention', () => {
+  assert.ok(Math.abs(F.retrievability(10, 10) - 0.9) < 1e-9);
+  assert.equal(F.nextInterval(10, 0.9), 10);
+  assert.ok(F.nextInterval(10, 0.8) > 10, 'lower target retention → longer interval');
+});
+
+test('FSRS: new card → learning steps → review; Again lapses shrink stability', () => {
+  const t0 = Date.UTC(2026, 0, 1);
+  let c = F.review(F.newCard(t0), F.Rating.Good, t0);
+  assert.equal(c.state, 'learning');
+  assert.equal(c.due - t0, 10 * 60000);
+  c = F.review(c, F.Rating.Good, c.due);
+  assert.equal(c.state, 'review');
+  const s1 = c.s;
+  const later = c.due + 1000;
+  const good = F.review(c, F.Rating.Good, later);
+  assert.ok(good.s > s1, 'successful review increases stability');
+  const again = F.review(c, F.Rating.Again, later);
+  assert.equal(again.state, 'relearning');
+  assert.equal(again.lapses, 1);
+  assert.ok(again.s <= s1, 'lapse does not increase stability');
+  const easy = F.review(c, F.Rating.Easy, later), hard = F.review(c, F.Rating.Hard, later);
+  assert.ok(easy.s > good.s && good.s > hard.s, 'Easy > Good > Hard stability');
+});
+
+test('FSRS: difficulty stays within 1..10 under repeated ratings', () => {
+  let c = F.review(F.newCard(0), 1, 0);
+  for (let i = 0; i < 50; i++) c = F.review(c, 1, c.due);
+  assert.ok(c.d <= 10 && c.d >= 1);
+  for (let i = 0; i < 50; i++) c = F.review(c, 4, c.due);
+  assert.ok(c.d <= 10 && c.d >= 1);
+});
+
+test('grading: Latin accents, articles, typos, glosses', () => {
+  assert.equal(grade('Hablo', ['hablo']).verdict, 'correct');
+  assert.equal(grade('esta', ['está']).verdict, 'accent');
+  assert.equal(grade('libro', ['el libro'], { articles: ['el', 'la'] }).verdict, 'close');
+  assert.equal(grade('trabajamso', ['trabajamos']).verdict, 'close');
+  assert.equal(grade('perro', ['pero']).verdict, 'wrong', 'single-letter minimal pair in a short word is not a typo');
+  assert.equal(grade('to eat', ['to eat'], { mode: 'gloss' }).verdict, 'correct');
+  assert.equal(grade('eat', ['to eat'], { mode: 'gloss' }).verdict, 'correct', 'leading "to" optional');
+  assert.equal(grade('home', ['house; home'], { mode: 'gloss' }).verdict, 'correct', 'alternatives split on ;');
+  assert.equal(grade('', ['x']).verdict, 'wrong');
+});
+
+test('grading: Arabic folding and transliteration acceptance', () => {
+  assert.equal(normalize('أَهْلاً', 'arabic'), normalize('اهلا', 'arabic'));
+  assert.equal(grade('إنت', ['انت'], { script: 'arabic' }).verdict, 'correct');
+  assert.equal(grade('kwayis', ['كويس', 'kwayyis'], { script: 'arabic' }).verdict, 'correct', 'doubled letters collapsed');
+  assert.equal(grade('3ala tul', ['على طول', 'ʿala ṭūl'], { script: 'arabic' }).verdict, 'correct', 'Arabizi numerals');
+  assert.equal(translitFold('ḥarām'), translitFold('haram'));
+});
+
+test('grading: Coptic ignores jinkim and supralinear strokes', () => {
+  assert.equal(grade('ⲛⲑⲟⲕ', ['ⲛ̀ⲑⲟⲕ'], { script: 'coptic' }).verdict, 'correct');
+  assert.equal(grade('ϩⲛ', ['ϩⲛ̄'], { script: 'coptic' }).verdict, 'correct');
+  assert.equal(grade('ⲡⲓⲣⲱⲙⲓ', ['ⲡⲓⲣⲱⲙⲓ'], { script: 'coptic' }).verdict, 'correct');
+});
+
+test('grading: transcript alignment and ratings', () => {
+  const r = compareTranscript('un café por favor', 'Un café, por favor.');
+  assert.equal(r.accuracy, 1);
+  assert.ok(compareTranscript('un té por favor', 'un café por favor').accuracy < 1);
+  assert.equal(toRating('wrong'), 1); assert.equal(toRating('close'), 2); assert.equal(toRating('correct'), 3); assert.equal(toRating('correct', { hinted: true }), 2);
+  assert.equal(levenshtein('kitten', 'sitting'), 3);
+});
+
+test('curriculum: hours and projection are monotonic and consistent', () => {
+  assert.ok(hoursBetween(0, 3, 1) > hoursBetween(0, 2, 1));
+  assert.ok(hoursBetween(0, 3, 2.9) > hoursBetween(0, 3, 1), 'harder language needs more hours');
+  const h = hoursBetween(1, 3, 1);
+  assert.ok(Math.abs(projectLevel(1, h, 1) - 3) < 0.01);
+});
+
+test('curriculum: 6-month plan has weeks, months, honest notes', () => {
+  const plan = generatePlan({ course: COURSES.es, startLevel: 0, targetLevel: 3, days: 182, dailyMinutes: 60, objectives: ['conversational'] });
+  assert.equal(plan.weeks.length, 26);
+  assert.ok(plan.months.length >= 6);
+  assert.ok(plan.notes.some(n => /estimates, not guarantees/i.test(n)));
+  assert.ok(plan.weeks.every(w => w.objectives.length > 0));
+  const mixSum = Object.values(plan.mix).reduce((a, b) => a + b, 0);
+  assert.ok(Math.abs(mixSum - 1) < 1e-9);
+});
+
+test('curriculum: unrealistic timelines are flagged with required minutes', () => {
+  const plan = generatePlan({ course: COURSES.arz, startLevel: 0, targetLevel: 4, days: 30, dailyMinutes: 10 });
+  assert.equal(plan.feasible, false);
+  assert.ok(plan.notes.some(n => /min\/day/.test(n) && /Realistically/.test(n)));
+});
+
+test('curriculum: transfer from a related known language reduces effort', () => {
+  assert.ok(transfer('it', [{ id: 'es', level: 5 }]).factor < 1);
+  assert.equal(transfer('ja', [{ id: 'es', level: 5 }]).factor, 1);
+  const a = generatePlan({ course: COURSES.arb, startLevel: 0, targetLevel: 3, days: 365, dailyMinutes: 30 });
+  const b = generatePlan({ course: COURSES.arb, startLevel: 0, targetLevel: 3, days: 365, dailyMinutes: 30, known: [{ id: 'arz', level: 5 }] });
+  assert.ok(b.hoursNeeded < a.hoursNeeded);
+});
+
+test('curriculum: multi-language time allocation respects focus and maintenance minimum', () => {
+  const a = allocateMinutes(60, [{ id: 'es', status: 'primary' }, { id: 'fr', status: 'secondary' }, { id: 'it', status: 'maintenance' }, { id: 'pt', status: 'paused' }]);
+  assert.equal(a.pt, undefined);
+  assert.ok(a.it >= 5);
+  assert.ok(a.es > a.fr);
+  assert.ok(Math.abs(a.es + a.fr + a.it - 60) <= 2);
+  assert.ok(strandMix(['liturgical']).input > strandMix(['liturgical']).output);
+});
+
+test('learner: Elo skill update moves toward evidence; uncertainty shrinks', () => {
+  let s = { est: 1, n: 0 };
+  for (let i = 0; i < 20; i++) s = updateSkill(s, 2, 1);
+  assert.ok(s.est > 1.8);
+  let w = { est: 3, n: 0 };
+  for (let i = 0; i < 20; i++) w = updateSkill(w, 1, 0);
+  assert.ok(w.est < 1.5);
+  assert.ok(pSuccess(3, 1) > pSuccess(1, 3));
+});
+
+test('streaks: consecutive days, rest days and freezes', () => {
+  const today = new Date(2026, 5, 10, 12); // Wed
+  const days = {};
+  const mark = off => { const d = new Date(today); d.setDate(d.getDate() - off); days[dayKey(d)] = { minutes: 10, items: 5, courses: { es: 10 } }; };
+  [0, 1, 2, 4, 5].forEach(mark); // gap at 3 days ago (Sunday)
+  assert.equal(computeStreak(days, {}, today).current, 3);
+  assert.equal(computeStreak(days, { restDays: [0] }, today).current, 5, 'Sunday rest day bridges the gap (rest days themselves are not counted)');
+  const gap = new Date(today); gap.setDate(gap.getDate() - 3);
+  assert.equal(computeStreak(days, { usedFreezes: [dayKey(gap)] }, today).current, 5, 'freeze bridges the gap');
+  assert.equal(computeStreak(days, { restDays: [0] }, today).longest, 5);
+  assert.equal(computeStreak(days, { courseId: 'fr' }, today).current, 0, 'per-language streaks are separate');
+  // not yet studied today: streak counts from yesterday
+  const d2 = { ...days }; delete d2[dayKey(today)];
+  assert.equal(computeStreak(d2, {}, today).current, 2);
+});
+
+test('store: persistence round trip, migration and API-key exclusion from backups', () => {
+  const mem = new Map(); const backing = { getItem: k => mem.get(k) ?? null, setItem: (k, v) => mem.set(k, v), removeItem: k => mem.delete(k) };
+  const st = createStore(backing);
+  st.update(s => { s.profile.name = 'Test'; s.ai.apiKey = 'sk-secret'; s.cards['es|v|hola'] = { state: 'review', s: 3 }; });
+  st.saveNow();
+  const again = createStore(backing);
+  assert.equal(again.get().profile.name, 'Test');
+  const exported = again.exportJSON();
+  assert.ok(!exported.includes('sk-secret'), 'backup must not contain the API key');
+  const other = createStore({ getItem: () => null, setItem() {}, removeItem() {} });
+  other.importJSON(exported);
+  assert.equal(other.get().cards['es|v|hola'].s, 3);
+  assert.throws(() => other.importJSON('{"hello":1}'), /not a LanguageForge backup/);
+  const m = migrate({ profile: { name: 'x' }, courses: [] });
+  assert.deepEqual(m.courses, {}); assert.equal(m.profile.dailyGoal, 30);
+});
+
+test('content: every course is internally consistent', () => {
+  for (const c of Object.values(COURSES)) {
+    const ids = new Set();
+    for (const v of c.vocab) { assert.ok(v.t && v.g, `${c.id}: vocab needs term and gloss`); assert.ok(!ids.has(v.id), `${c.id}: duplicate id ${v.id}`); ids.add(v.id); assert.ok(c.units.some(u => u.n === v.u), `${c.id}: ${v.t} in unknown unit ${v.u}`); }
+    for (const g of c.grammar) { for (const d of g.drills || []) assert.ok(d.p && d.a?.length, `${c.id}/${g.id}: drill needs prompt+answer`); for (const v of g.verbTable || []) assert.ok(c.verbs.find(x => x.inf === v)?.tenses[g.tense], `${c.id}/${g.id}: verb table ${v} ${g.tense} missing`); }
+    for (const v of c.verbs) for (const [t, forms] of Object.entries(v.tenses)) assert.equal(forms.length, c.persons.length || forms.length, `${c.id}: ${v.inf} ${t} person count`);
+    for (const d of [...c.dialogues, ...c.texts]) for (const q of d.qs || []) assert.ok(q.q && q.a.length, `${c.id}: question needs answers`);
+    for (const s of c.sounds) for (const p of s.pairs || []) assert.equal(p.length, 4, `${c.id}/${s.id}: pair needs a,b,glossA,glossB`);
+    assert.ok(c.review && c.sources.length, `${c.id}: must declare review status and sources`);
+  }
+});
+
+test('content: drill answers grade as correct against themselves (validated answers)', () => {
+  for (const c of Object.values(COURSES)) for (const g of c.grammar) for (const d of g.drills || [])
+    for (const a of d.a) assert.equal(['correct'].includes(grade(a, d.a, { script: c.script, articles: c.articles }).verdict), true, `${c.id}/${g.id}: "${a}"`);
+});
+
+test('daily lesson: composed from real content with review first, for every course', () => {
+  for (const c of Object.values(COURSES)) {
+    const s = defaultState();
+    ensureCourse(s, c.id);
+    const L = buildDailyLesson(s, c, 30, { rnd: rng(7) });
+    assert.ok(L.blocks.length >= 1, `${c.id}: lesson has blocks`);
+    for (const b of L.blocks) for (const ex of b.items) { assert.ok(ex, `${c.id}/${b.id}: null exercise`); assert.ok(ex.mode === 'open' || ex.answer.length, `${c.id}/${b.id}/${ex.type}: needs answer`); }
+  }
+});
+
+test('daily lesson adapts: due items appear in review; larger budgets yield more items', () => {
+  const c = COURSES.es; const s = defaultState(); ensureCourse(s, 'es');
+  const small = buildDailyLesson(s, c, 10, { rnd: rng(1) }), big = buildDailyLesson(s, c, 60, { rnd: rng(1) });
+  const count = l => l.blocks.reduce((a, b) => a + b.items.length, 0);
+  assert.ok(count(big) > count(small));
+  // answer the new items, then advance time: they must come back as review
+  const t0 = Date.now();
+  for (const ex of small.blocks.find(b => b.id === 'new').items) { recordAnswer(s, ex, { verdict: 'correct' }, t0); recordAnswer(s, ex, { verdict: 'correct' }, t0 + 11 * 60000); }
+  const later = buildDailyLesson(s, c, 30, { now: t0 + 30 * DAY, rnd: rng(2) });
+  assert.equal(later.blocks[0].id, 'review');
+  assert.ok(dueCards(s, 'es', t0 + 30 * DAY).length > 0);
+  assert.ok(retentionStats(s, 'es', t0 + 30 * DAY).now < 0.95);
+});
+
+test('stored cards can always be rebuilt into exercises', () => {
+  for (const c of Object.values(COURSES)) {
+    const s = defaultState(); ensureCourse(s, c.id);
+    const L = buildDailyLesson(s, c, 60, { rnd: rng(3) });
+    for (const b of L.blocks) for (const ex of b.items) if (ex.cardId) { recordAnswer(s, ex, { verdict: 'correct' }); }
+    for (const [id, card] of Object.entries(s.cards)) assert.ok(exerciseForCard(c, id, card, { tts: false }) || id.includes('|m|'), `${c.id}: cannot rebuild ${id}`);
+  }
+});
+
+test('practice generator: unlimited, varied, and respects type', () => {
+  const c = COURSES.fr; const gen = practiceGenerator(defaultState(), c, { type: 'mixed', rnd: rng(11) });
+  const xs = Array.from({ length: 200 }, gen);
+  assert.ok(xs.every(Boolean));
+  assert.ok(new Set(xs.map(x => x.type)).size >= 5, 'mixed practice covers several exercise types');
+  const conj = practiceGenerator(defaultState(), c, { type: 'conj', rnd: rng(4) });
+  assert.ok(Array.from({ length: 30 }, conj).every(x => x.type === 'conj'));
+});
+
+test('diagnostic: adapts difficulty and separates skills', () => {
+  const c = COURSES.arz;
+  const strong = createDiagnostic(c, { perSkill: 5, rnd: rng(5) });
+  for (let it = strong.next(); it; it = strong.next()) strong.answer(it, true);
+  const weak = createDiagnostic(c, { perSkill: 5, rnd: rng(5) });
+  for (let it = weak.next(); it; it = weak.next()) weak.answer(it, false);
+  const rs = strong.result(), rw = weak.result();
+  for (const k of Object.keys(rs)) assert.ok(rs[k].est > rw[k].est, `${k}: correct answers → higher estimate`);
+  assert.ok(rs.script, 'Arabic-script course measures script separately');
+  // mixed: good at vocabulary, bad at script → profile reflects it
+  const mix = createDiagnostic(c, { perSkill: 5, rnd: rng(9) });
+  for (let it = mix.next(); it; it = mix.next()) mix.answer(it, it.skill !== 'script');
+  const rm = mix.result();
+  assert.ok(rm.vocabulary.est > rm.script.est);
+});
