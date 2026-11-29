@@ -3,17 +3,15 @@
 // case the `variety` field distinguishes them. Glottolog codes are intentionally NOT filled in
 // by hand — they must be imported from Glottolog's published data, not typed from memory.
 //
-// tier — honesty about what exists in this app:
-//   structured : multi-unit course with grammar, dialogues, texts, pronunciation & drills
-//   starter    : core vocabulary, essential grammar and at least one text
-//   script     : writing system module + basic vocabulary only
-//   catalog    : listed for discovery; no course content yet (awaiting reliable resources)
+// tier — honesty about what exists in this app (enforced by tests/app.test.mjs):
+//   structured : full course — ≥5 units, ≥5 grammar topics, ≥45 entries, ≥2 texts/dialogues
+//   starter    : core course — writing system (where needed), core vocabulary, grammar, practice & placement
+//   catalog    : listed so you can plan and track it; lessons appear only once reliable material exists
 
 export const TIERS = {
-  structured: { label: 'Structured course', short: 'Structured', desc: 'Multi-unit curriculum with grammar, dialogues, graded texts, pronunciation and unlimited drills. Authored in-app; pending native-speaker / specialist review.' },
-  starter: { label: 'Starter course', short: 'Starter', desc: 'Core vocabulary, essential grammar and short texts. Enough to begin; not yet a full curriculum.' },
-  script: { label: 'Script & basics', short: 'Experimental', desc: 'Writing-system training and a small verified word list. Experimental.' },
-  catalog: { label: 'Awaiting resources', short: 'Catalog', desc: 'Listed so you can track it. No lessons are shown until reliable, licensed material has been integrated — nothing is fabricated to pad the count.' },
+  structured: { label: 'Full course', short: 'Full course', desc: 'Multi-unit curriculum with grammar, dialogues, graded texts, pronunciation, conversation scenarios, unlimited practice and an adaptive placement test. Authored in-app; pending native-speaker / specialist review.' },
+  starter: { label: 'Core course', short: 'Core course', desc: 'Writing system (where needed), core vocabulary and grammar, unlimited practice and an adaptive placement test. Being expanded toward a full course.' },
+  catalog: { label: 'Awaiting resources', short: 'Awaiting resources', desc: 'You can add it, take the self-assessment, plan your timeline and track it. Lessons appear only once reliable, licensed material is integrated — nothing is invented to pad the list.' },
 };
 
 export const KINDS = { living: 'Living', classical: 'Classical', historical: 'Historical', liturgical: 'Liturgical', endangered: 'Endangered', dialect: 'Regional variety' };
@@ -22,12 +20,12 @@ const L = (id, name, iso, family, region, script, kind, x = {}) => ({ id, name, 
 
 export const CATALOG = [
   // ——— Arabic ———
-  L('arb', 'Modern Standard Arabic', 'arb', 'Afro-Asiatic › Semitic', 'Middle East & North Africa', 'arabic', 'living', { tier: 'starter', course: 'arb', endonym: 'العربية الفصحى', group: 'Arabic' }),
+  L('arb', 'Modern Standard Arabic', 'arb', 'Afro-Asiatic › Semitic', 'Middle East & North Africa', 'arabic', 'living', { tier: 'structured', course: 'arb', endonym: 'العربية الفصحى', group: 'Arabic' }),
   L('arb-classical', 'Classical Arabic', 'arb', 'Afro-Asiatic › Semitic', 'Middle East & North Africa', 'arabic', 'classical', { endonym: 'العربية الكلاسيكية', group: 'Arabic', note: 'No separate ISO code; shares `arb` with MSA.' }),
   L('arb-quranic', 'Quranic Arabic', 'arb', 'Afro-Asiatic › Semitic', 'Middle East & North Africa', 'arabic', 'liturgical', { group: 'Arabic', note: 'Requires tajwīd and recitation-tradition sources before lessons are offered.' }),
   L('arz', 'Egyptian Arabic', 'arz', 'Afro-Asiatic › Semitic', 'Egypt', 'arabic', 'dialect', { tier: 'structured', course: 'arz', endonym: 'مصري', group: 'Arabic', note: 'Cairene variety. A dedicated path, not MSA with Egyptian words added.' }),
   L('aec', "Sa'idi Arabic", 'aec', 'Afro-Asiatic › Semitic', 'Upper Egypt', 'arabic', 'dialect', { group: 'Arabic' }),
-  L('apc', 'Levantine Arabic', 'apc', 'Afro-Asiatic › Semitic', 'Levant', 'arabic', 'dialect', { tier: 'starter', course: 'apc', endonym: 'شامي', group: 'Arabic', note: 'ISO merged South Levantine (ajp) into apc in 2023. Starter content follows a general urban Levantine (Damascus/Beirut-leaning) norm.' }),
+  L('apc', 'Levantine Arabic', 'apc', 'Afro-Asiatic › Semitic', 'Levant', 'arabic', 'dialect', { tier: 'structured', course: 'apc', endonym: 'شامي', group: 'Arabic', note: 'ISO merged South Levantine (ajp) into apc in 2023. Content follows a general urban Levantine (Damascus/Beirut-leaning) norm.' }),
   L('apc-lb', 'Lebanese Arabic', 'apc', 'Afro-Asiatic › Semitic', 'Lebanon', 'arabic', 'dialect', { group: 'Arabic', parent: 'apc' }),
   L('apc-sy', 'Syrian Arabic', 'apc', 'Afro-Asiatic › Semitic', 'Syria', 'arabic', 'dialect', { group: 'Arabic', parent: 'apc' }),
   L('apc-ps', 'Palestinian Arabic', 'apc', 'Afro-Asiatic › Semitic', 'Palestine', 'arabic', 'dialect', { group: 'Arabic', parent: 'apc' }),
@@ -53,7 +51,7 @@ export const CATALOG = [
   L('cop-lit', 'Coptic liturgical reading', 'cop', 'Afro-Asiatic › Egyptian', 'Coptic Church', 'coptic', 'liturgical', { group: 'Coptic', note: 'Covered inside the Bohairic course (Liturgy unit, Pronunciation traditions panel).', alias: 'cop-boh' }),
 
   // ——— Aramaic ———
-  L('syc', 'Classical Syriac', 'syc', 'Afro-Asiatic › Semitic › Aramaic', 'Upper Mesopotamia', 'syriac', 'liturgical', { tier: 'script', course: 'syc', endonym: 'ܠܫܢܐ ܣܘܪܝܝܐ', group: 'Aramaic' }),
+  L('syc', 'Classical Syriac', 'syc', 'Afro-Asiatic › Semitic › Aramaic', 'Upper Mesopotamia', 'syriac', 'liturgical', { tier: 'starter', course: 'syc', endonym: 'ܠܫܢܐ ܣܘܪܝܝܐ', group: 'Aramaic' }),
   L('arc', 'Imperial (Official) Aramaic', 'arc', 'Afro-Asiatic › Semitic › Aramaic', 'Ancient Near East', 'hebrew', 'historical', { group: 'Aramaic' }),
   L('arc-bib', 'Biblical Aramaic', 'arc', 'Afro-Asiatic › Semitic › Aramaic', 'Ancient Near East', 'hebrew', 'historical', { group: 'Aramaic', note: 'Daniel and Ezra; shares `arc` in ISO 639-3.' }),
   L('aii', 'Assyrian Neo-Aramaic', 'aii', 'Afro-Asiatic › Semitic › Aramaic', 'Iraq, Iran, Syria, diaspora', 'syriac', 'endangered', { group: 'Aramaic' }),
@@ -65,9 +63,9 @@ export const CATALOG = [
 
   // ——— Ancient & classical ———
   L('egy', 'Ancient Egyptian (Middle Egyptian)', 'egy', 'Afro-Asiatic › Egyptian', 'Egypt', 'hieroglyphs', 'historical', { note: 'Hieroglyphic sign list module planned; Gardiner sign list must be sourced, not improvised.' }),
-  L('grc', 'Ancient Greek (Attic)', 'grc', 'Indo-European › Hellenic', 'Mediterranean', 'greek', 'classical', { tier: 'script', course: 'grc' }),
+  L('grc', 'Ancient Greek (Attic)', 'grc', 'Indo-European › Hellenic', 'Mediterranean', 'greek', 'classical', { tier: 'starter', course: 'grc' }),
   L('grc-koine', 'Koine Greek', 'grc', 'Indo-European › Hellenic', 'Eastern Mediterranean', 'greek', 'classical', { note: 'Uses the Greek script module.', alias: 'grc' }),
-  L('hbo', 'Biblical Hebrew', 'hbo', 'Afro-Asiatic › Semitic', 'Levant', 'hebrew', 'classical', { tier: 'script', course: 'hbo' }),
+  L('hbo', 'Biblical Hebrew', 'hbo', 'Afro-Asiatic › Semitic', 'Levant', 'hebrew', 'classical', { tier: 'starter', course: 'hbo' }),
   L('lat', 'Latin', 'lat', 'Indo-European › Italic', 'Europe', 'latin', 'classical'),
   L('lat-eccl', 'Ecclesiastical Latin', 'lat', 'Indo-European › Italic', 'Catholic Church', 'latin', 'liturgical'),
   L('san', 'Sanskrit', 'san', 'Indo-European › Indo-Aryan', 'South Asia', 'devanagari', 'classical'),
@@ -89,8 +87,8 @@ export const CATALOG = [
   // ——— Modern languages ———
   L('es', 'Spanish', 'spa', 'Indo-European › Romance', 'Spain, the Americas', 'latin', 'living', { tier: 'structured', course: 'es', endonym: 'español' }),
   L('fr', 'French', 'fra', 'Indo-European › Romance', 'France, Canada, Africa', 'latin', 'living', { tier: 'structured', course: 'fr', endonym: 'français' }),
-  L('it', 'Italian', 'ita', 'Indo-European › Romance', 'Italy', 'latin', 'living', { tier: 'starter', course: 'it', endonym: 'italiano' }),
-  L('pt', 'Portuguese', 'por', 'Indo-European › Romance', 'Brazil, Portugal, Africa', 'latin', 'living', { tier: 'starter', course: 'pt', endonym: 'português' }),
+  L('it', 'Italian', 'ita', 'Indo-European › Romance', 'Italy', 'latin', 'living', { tier: 'structured', course: 'it', endonym: 'italiano' }),
+  L('pt', 'Portuguese', 'por', 'Indo-European › Romance', 'Brazil, Portugal, Africa', 'latin', 'living', { tier: 'structured', course: 'pt', endonym: 'português' }),
   L('en', 'English', 'eng', 'Indo-European › Germanic', 'Worldwide', 'latin', 'living', { endonym: 'English' }),
   L('de', 'German', 'deu', 'Indo-European › Germanic', 'Central Europe', 'latin', 'living', { endonym: 'Deutsch' }),
   L('nl', 'Dutch', 'nld', 'Indo-European › Germanic', 'Netherlands, Belgium', 'latin', 'living'),
@@ -102,7 +100,7 @@ export const CATALOG = [
   L('ro', 'Romanian', 'ron', 'Indo-European › Romance', 'Romania, Moldova', 'latin', 'living'),
   L('ca', 'Catalan', 'cat', 'Indo-European › Romance', 'Catalonia, Valencia, Andorra', 'latin', 'living'),
   L('lad', 'Ladino (Judaeo-Spanish)', 'lad', 'Indo-European › Romance', 'Diaspora', 'latin', 'endangered'),
-  L('ru', 'Russian', 'rus', 'Indo-European › Slavic', 'Russia, Eurasia', 'cyrillic', 'living', { tier: 'script', course: 'ru' }),
+  L('ru', 'Russian', 'rus', 'Indo-European › Slavic', 'Russia, Eurasia', 'cyrillic', 'living', { tier: 'starter', course: 'ru' }),
   L('uk', 'Ukrainian', 'ukr', 'Indo-European › Slavic', 'Ukraine', 'cyrillic', 'living'),
   L('pl', 'Polish', 'pol', 'Indo-European › Slavic', 'Poland', 'latin', 'living'),
   L('cs', 'Czech', 'ces', 'Indo-European › Slavic', 'Czechia', 'latin', 'living'),
@@ -155,8 +153,8 @@ export const CATALOG = [
   L('nan', 'Hokkien (Southern Min)', 'nan', 'Sino-Tibetan', 'Fujian, Taiwan, SE Asia', 'han', 'living'),
   L('bo', 'Tibetan', 'bod', 'Sino-Tibetan', 'Tibet', 'tibetan', 'living'),
   L('my', 'Burmese', 'mya', 'Sino-Tibetan', 'Myanmar', 'myanmar', 'living'),
-  L('ja', 'Japanese', 'jpn', 'Japonic', 'Japan', 'japanese', 'living', { tier: 'script', course: 'ja' }),
-  L('ko', 'Korean', 'kor', 'Koreanic', 'Korea', 'hangul', 'living', { tier: 'script', course: 'ko' }),
+  L('ja', 'Japanese', 'jpn', 'Japonic', 'Japan', 'japanese', 'living', { tier: 'starter', course: 'ja' }),
+  L('ko', 'Korean', 'kor', 'Koreanic', 'Korea', 'hangul', 'living', { tier: 'starter', course: 'ko' }),
   L('vi', 'Vietnamese', 'vie', 'Austroasiatic', 'Vietnam', 'latin', 'living'),
   L('km', 'Khmer', 'khm', 'Austroasiatic', 'Cambodia', 'khmer', 'living'),
   L('th', 'Thai', 'tha', 'Kra-Dai', 'Thailand', 'thai', 'living'),

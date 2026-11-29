@@ -1,14 +1,14 @@
 import { html, icon } from '../lib/dom.js';
 import { store, S, activeCourse } from '../app.js';
 import { COURSES, levelLabel } from '../data/courses/index.js';
-import { generatePlan, TIMELINES, OBJECTIVES } from '../core/curriculum.js';
+import { generatePlan, TIMELINES, OBJECTIVES, levelTimeline, fmtDays } from '../core/curriculum.js';
 import { overall, cardId, weakest, SKILL_LABEL } from '../core/learner.js';
 import { currentUnit } from '../core/session.js';
 import { toast } from '../lib/dom.js';
 
 export default function path(el, [courseId]) {
   const course = COURSES[courseId] || activeCourse();
-  if (!course) { el.innerHTML = html`<div class="page narrow"><div class="card empty"><a class="btn primary" href="#/languages">Add a language</a></div></div>`; return; }
+  if (!course) { el.innerHTML = html`<div class="page narrow"><div class="card empty"><a class="btn primary" href="#/library">Add a language</a></div></div>`; return; }
   const s = S();
   const cs = s.courses[course.id];
   if (!cs?.path) {
@@ -44,7 +44,8 @@ export default function path(el, [courseId]) {
         <p class="tiny faint" style="margin-top:8px">${o.n < 20 ? 'Not enough evidence to compare reliably yet.' : delta > 0.3 ? 'Ahead of plan.' : delta < -0.3 ? 'Behind plan — the schedule below has been recalculated.' : 'On plan.'}</p></div>
       <div class="card"><div class="stat"><div class="v">${now.feasible ? 'Realistic' : levelLabel(course, now.projected)}</div><div class="k">${now.feasible ? `target ${levelLabel(course, p.target)} still reachable` : `projected by the end (target ${levelLabel(course, p.target)})`}</div></div></div>
     </div>
-    <div class="card" style="margin-top:16px"><h3>Recalculated estimate</h3><ul class="small" style="margin:8px 0 0;padding-left:18px">${now.notes.map(n => html`<li style="margin-bottom:4px">${n}</li>`)}</ul></div>
+    <div class="card" style="margin-top:16px"><h3>Recalculated estimate</h3><ul class="small" style="margin:8px 0 0;padding-left:18px">${now.notes.map(n => html`<li style="margin-bottom:4px">${n}</li>`)}</ul>
+      <div class="table-wrap" style="margin-top:12px"><table class="t"><thead><tr><th>Time to each level</th><th>At ${p.minutes} min/day</th></tr></thead><tbody>${levelTimeline(course.id, o.est, p.minutes, s.profile.known).map(r => html`<tr ${r.to === p.target ? 'style="font-weight:650"' : ''}><td>${levelLabel(course, r.from)} → ${levelLabel(course, r.to)}${r.partial ? ' (from now)' : ''}</td><td>${fmtDays(r.days)}</td></tr>`)}</tbody></table></div></div>
 
     <div class="grid pgrid" style="grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:20px;margin-top:20px">
       <div><div class="section-title" style="margin-top:0"><h2>Curriculum map</h2><button class="btn sm" id="accel" title="Move on to the next unit now">Accelerate ${icon('arrow', 16)}</button></div>

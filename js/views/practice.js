@@ -21,7 +21,7 @@ const GROUPS = [
 
 export default function practice(el, [courseId, type]) {
   const course = COURSES[courseId] || activeCourse();
-  if (!course) { el.innerHTML = html`<div class="page narrow"><div class="card empty"><p>Add a language first.</p><a class="btn primary" href="#/languages">Languages</a></div></div>`; return; }
+  if (!course) { el.innerHTML = html`<div class="page narrow"><div class="card empty"><p>Add a language first.</p><a class="btn primary" href="#/library">Open the Language Library</a></div></div>`; return; }
   if (type) return runPractice(el, course, type, {});
   const tts = hasTTS(course), sr = hasSR(course);
   const opt = { cat: '', grammarId: '', level: '', length: '20' };

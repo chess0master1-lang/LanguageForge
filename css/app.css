@@ -348,3 +348,5 @@ details.disc[open] summary::after { content: '–'; }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: 1ms !important; transition-duration: 1ms !important; } }
 :root[data-motion="reduce"] *, :root[data-motion="reduce"] *::before, :root[data-motion="reduce"] *::after { animation-duration: 1ms !important; transition-duration: 1ms !important; }
 @media print { .sidebar, .tabbar, .fab { display: none; } }
+
+@media (max-width: 599px) { .tier-desc { display: none; } }

@@ -6,6 +6,7 @@ import { dueCards, currentUnit } from '../core/session.js';
 import { levelLabel } from '../data/courses/index.js';
 import { heatmap, ring } from '../ui/charts.js';
 import { byId } from '../data/catalog.js';
+import { nextLevelText } from './languages.js';
 
 export default function today(el) {
   const s = S();
@@ -22,7 +23,7 @@ export default function today(el) {
   if (!mine.length) {
     el.innerHTML = html`<div class="page"><div class="hero"><div class="eyebrow">${new Date().toLocaleDateString(undefined, { weekday: 'long', month: 'long', day: 'numeric' })}</div>
       <h1 style="margin-top:6px">${greet}${s.profile.name ? `, ${s.profile.name}` : ''}.</h1><p class="sub">Add a language to get your first personalised lesson.</p>
-      <div class="row" style="margin-top:20px"><a class="btn primary lg" href="#/languages">${icon('plus')} Add a language</a></div></div></div>`;
+      <div class="row" style="margin-top:20px"><a class="btn primary lg" href="#/library">${icon('plus')} Open the Language Library</a></div></div></div>`;
     return;
   }
 
@@ -44,7 +45,7 @@ export default function today(el) {
       </div>
     </section>
 
-    <div class="section-title"><h2>Today’s plan</h2><a class="small" href="#/languages">Manage languages</a></div>
+    <div class="section-title"><h2>Today’s plan</h2><a class="small" href="#/languages">My languages</a></div>
     <div class="card" style="padding:6px 20px">${mine.map(c => {
       const mins = alloc[c.id] || 0;
       const done = (d.courses?.[c.id] || 0);
@@ -55,7 +56,8 @@ export default function today(el) {
       return html`<div class="plan-row">
         <div style="min-width:0">
           <div class="row" style="gap:8px"><span style="width:10px;height:10px;border-radius:3px;background:hsl(${c.course.hue} 55% 48%)"></span><strong>${c.course.name}</strong><span class="tag">${STATUS[c.status]?.label}</span><span class="tiny faint">${levelLabel(c.course, o.est)}${o.n < 8 ? ' (provisional)' : ''}</span></div>
-          <div class="small muted" style="margin-top:4px">${c.status === 'maintenance' || c.status === 'mastered' ? 'Maintenance session: reviews + one input text.' : `Unit ${u.n}: ${u.title}`} · ${mins} min${dueN ? ` · ${dueN} due` : ''}${weak.length ? ` · extra focus: ${weak.map(w => SKILL_LABEL[w].toLowerCase()).join(', ')}` : ''}</div>
+          <div class="small" style="margin-top:4px;font-weight:600">${nextLevelText(c.id, o.est, mins, s.profile.known, c.course)}</div>
+          <div class="small muted" style="margin-top:2px">${c.status === 'maintenance' || c.status === 'mastered' ? 'Maintenance session: reviews + one input text.' : `Unit ${u.n}: ${u.title}`} · ${mins} min${dueN ? ` · ${dueN} due` : ''}${weak.length ? ` · extra focus: ${weak.map(w => SKILL_LABEL[w].toLowerCase()).join(', ')}` : ''}</div>
           ${!c.path ? html`<div class="tiny" style="margin-top:4px"><a href="#/add/${c.course.catalogId}/path">Set a learning path</a> for timeline-based targets.</div>` : ''}
           <div class="bar" style="margin-top:10px;max-width:420px"><i style="width:${Math.min(100, (done / Math.max(1, mins)) * 100)}%"></i></div>
         </div>

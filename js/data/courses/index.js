@@ -6,8 +6,31 @@ import apc from './apc.js';
 import copBoh from './cop-boh.js';
 import copSah from './cop-sah.js';
 import { it, pt, syc, grc, hbo, ru, ja, ko } from './minor.js';
+import { makeCourse } from './_make.js';
+import { EXT_MODERN } from './ext-modern.js';
+import { EXT_SEMITIC } from './ext-semitic.js';
 
-export const COURSES = Object.fromEntries([es, fr, arz, arb, apc, copBoh, copSah, it, pt, syc, grc, hbo, ru, ja, ko].map(c => [c.id, c]));
+const EXT = { ...EXT_MODERN, ...EXT_SEMITIC };
+
+/** Merge an extension (more units, words, grammar, texts…) into a built course and rebuild its indexes. */
+export function extend(course, x) {
+  if (!x) return course;
+  const verbs = course.verbs.map(v => {
+    const more = (x.verbs || []).find(m => m.inf === v.inf);
+    return more ? { ...v, tenses: { ...v.tenses, ...more.tenses } } : v;
+  });
+  for (const m of x.verbs || []) if (!verbs.some(v => v.inf === m.inf)) verbs.push(m);
+  const cat = k => [...(course[k] || []), ...(x[k] || [])];
+  return makeCourse({
+    ...course, ...(x.meta || {}),
+    units: cat('units'), vocab: cat('vocab'), grammar: cat('grammar'), dialogues: cat('dialogues'), texts: cat('texts'),
+    sounds: cat('sounds'), scenarios: cat('scenarios'), sources: cat('sources'), verbs,
+    ui: { ...(course.ui || {}), ...(x.ui || {}) },
+  });
+}
+
+const BASE = [es, fr, arz, arb, apc, copBoh, copSah, it, pt, syc, grc, hbo, ru, ja, ko];
+export const COURSES = Object.fromEntries(BASE.map(c => [c.id, extend(c, EXT[c.id])]));
 export const getCourse = id => COURSES[id] || null;
 export { LEVELS, TEXT_LEVELS, levelIndex, lookupWord } from './_make.js';
 

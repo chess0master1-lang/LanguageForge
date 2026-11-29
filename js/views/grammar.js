@@ -17,7 +17,7 @@ function mastery(state, course, g) {
 
 export default function grammar(el, [courseId, gid]) {
   const course = COURSES[courseId] || activeCourse();
-  if (!course) { el.innerHTML = html`<div class="page narrow"><div class="card empty"><a class="btn primary" href="#/languages">Add a language</a></div></div>`; return; }
+  if (!course) { el.innerHTML = html`<div class="page narrow"><div class="card empty"><a class="btn primary" href="#/library">Add a language</a></div></div>`; return; }
   if (gid) return topic(el, course, course.grammar.find(g => g.id === gid));
   const s = S();
   const byLevel = LEVELS.map(L => [L, course.grammar.filter(g => g.level === L)]).filter(([, list]) => list.length);

@@ -44,9 +44,43 @@ export function transfer(courseId, known = []) {
   return best;
 }
 
+// How much of a language's difficulty factor applies at each level. Category-IV languages are not
+// three times harder at A1 (the script is a one-off cost); the gap widens toward professional levels,
+// which is where the FSI totals are measured.
+const DIFF_WEIGHT = [0, 0.45, 0.6, 0.75, 0.9, 1, 1];
+
 export function hoursBetween(from, to, factor) {
-  const interp = x => { const i = Math.floor(x), f = x - i; return i >= 6 ? CUM_HOURS[6] : CUM_HOURS[i] + f * (CUM_HOURS[i + 1] - CUM_HOURS[i]); };
-  return Math.max(0, (interp(Math.min(6, to)) - interp(Math.max(0, from))) * factor);
+  from = Math.max(0, Math.min(6, from)); to = Math.max(0, Math.min(6, to));
+  if (to <= from) return 0;
+  let h = 0;
+  for (let i = Math.floor(from); i < Math.ceil(to); i++) {
+    const a = Math.max(from, i), b = Math.min(to, i + 1);
+    const seg = (CUM_HOURS[i + 1] - CUM_HOURS[i]) * (b - a);
+    h += seg * (1 + (factor - 1) * DIFF_WEIGHT[i + 1]);
+  }
+  return h;
+}
+
+/**
+ * Plain-language time to each next level, e.g. A1 → A2 ≈ 30 days at 30 min/day.
+ * Returns [{ from, to, hours, days }] from the learner's current level up to C2.
+ */
+export function levelTimeline(courseId, from = 0, minutes = 30, known = []) {
+  const factor = difficulty(courseId).factor * transfer(courseId, known).factor;
+  const out = [];
+  let cur = Math.max(0, from);
+  for (let lv = Math.floor(cur) + 1; lv <= 6; lv++) {
+    const hours = hoursBetween(cur, lv, factor);
+    out.push({ from: lv - 1, to: lv, partial: cur > lv - 1, hours, days: Math.max(1, Math.ceil((hours * 60) / minutes)) });
+    cur = lv;
+  }
+  return out;
+}
+
+export function fmtDays(days) {
+  if (days < 60) return `${days} days`;
+  if (days < 730) return `${Math.round(days / 30.4)} months`;
+  return `${(days / 365).toFixed(1)} years`;
 }
 
 /** Highest level reachable with `hours` from `from`. */
@@ -110,7 +144,8 @@ export function generatePlan({ course, startLevel = 0, targetLevel = 3, days = n
   const L = i => levelLabel(course, i);
   const LP = x => { const f = x - Math.floor(x); return f > 0.12 && Math.floor(x) < 6 ? `${levelLabel(course, Math.floor(x))} (≈${Math.round(f * 100)}% of the way to ${levelLabel(course, Math.floor(x) + 1)})` : levelLabel(course, Math.round(x)); };
 
-  notes.push(`Estimated effort from ${L(startLevel)} to ${L(targetLevel)}: about ${Math.round(hoursNeeded)} hours of focused study (difficulty ×${diff.factor} — ${diff.basis}${tr.why ? `; ×${tr.factor.toFixed(2)} transfer from ${tr.from} (${tr.why})` : ''}).`);
+  const daysAt = Math.ceil((hoursNeeded * 60) / dailyMinutes);
+  notes.push(`${L(startLevel)} → ${L(targetLevel)}: about ${daysAt} days at ${dailyMinutes} min/day if you study every day (≈${Math.round(hoursNeeded)} hours).${tr.why ? ` Shortened because you already know a related language (${tr.why}).` : ''}`);
   if (days) {
     notes.push(`At ${dailyMinutes} min/day over ${totalDays} days (assuming ~${Math.round(adherence * 100)}% of days studied) you have ≈${Math.round(hoursAvailable)} hours.`);
     if (!feasible) {

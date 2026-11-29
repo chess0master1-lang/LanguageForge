@@ -1,6 +1,6 @@
 # LanguageForge — development progress
 
-_Last updated: 2026-11-29 · version 0.1.0_
+_Last updated: 2026-11-29 · version 0.2.0_
 
 This document records what is built, what is verified, what is limited, and what comes next. It is deliberately candid: nothing listed as "done" is a placeholder.
 
@@ -27,7 +27,10 @@ This document records what is built, what is verified, what is limited, and what
 | Area | Status | Notes |
 |---|---|---|
 | Language library | ✅ | 155 languages/varieties, searchable by name, endonym, ISO code, region, family, script, type, support tier. Tiers are enforced by tests against real content. |
-| Courses | ✅ partial content | Structured: Spanish, French, Egyptian Arabic, Bohairic Coptic, Sahidic Coptic. Starter: MSA, Levantine, Italian, Portuguese. Experimental script modules: Classical Syriac, Ancient Greek, Biblical Hebrew, Russian, Japanese (hiragana), Korean (Hangul). |
+| Courses | ✅ partial content | **Full courses (9):** Spanish (12 units, A1–B1), French (10), Egyptian Arabic (10), Modern Standard Arabic (8), Levantine Arabic (5), Bohairic Coptic (7), Sahidic Coptic (6), Italian (6), Portuguese (6). **Core courses (6):** Classical Syriac, Ancient Greek, Biblical Hebrew, Russian, Japanese, Korean. No tier is labelled experimental. 140 more languages can be added and tracked but have no lessons. |
+| Language Library | ✅ | Dedicated page: browse every language grouped by family/region/support/A–Z, filter, tick several and add them at once. Languages without lessons are *tracked* (self-assessment, time estimates, daily-minutes setting). |
+| Diagnostics for every language | ✅ | Adaptive placement test for every course language; a can-do self-assessment (listening, reading, speaking, writing, + script; textual variant for classical languages) for **every** catalogue language. Self-report never overrides measured evidence. |
+| Time to next level | ✅ | Plain figures everywhere (My languages, Today, path setup, Learning Path, catalogue pages), e.g. “A1 → A2 ≈ 7 months at 30 min/day”, with a full per-level table. |
 | Onboarding & add-language flow | ✅ | Start from scratch / placement / manual per-skill levels / resume (skip units) / improve / focus on weaknesses. |
 | Adaptive diagnostic | ✅ | Separate staircase per skill (vocabulary, grammar, reading, listening*, writing, script). Ceiling flag when the learner exceeds authored content. Speaking is explicitly reported as not machine-measured. |
 | Learning paths | ✅ | 30 d → 24 m, custom, self-paced; daily minutes; 11 objectives; weekly objectives, monthly milestones, realistic feasibility notes with required minutes/day; recalculated from measured level; "Accelerate" skips ahead. |
@@ -52,7 +55,7 @@ This document records what is built, what is verified, what is limited, and what
 
 ## Verified (2026-11-29)
 
-**Automated: `node --test tests/` → 31 tests, 31 pass.** Coverage:
+**Automated: `node --test tests/` → 33 tests, 33 pass.** (v0.2 adds: no experimental tier, a diagnostic for every catalogue language, per-level timeline maths.) Coverage:
 - FSRS invariants (R(S,S)=0.9, interval monotonicity, Easy>Good>Hard, lapse behaviour, difficulty bounds).
 - Grading: accents, articles, typos (incl. transpositions), gloss alternatives, Arabic folding, Arabizi/transliteration, Coptic marks, transcript alignment.
 - Curriculum: hour monotonicity, plan structure, infeasible-timeline warnings, transfer, multi-language allocation, strand mix.
@@ -73,13 +76,18 @@ Bugs found and fixed during verification: Enter key skipped the feedback screen;
 - Coptic pronunciation: Greco-Bohairic values are given; Old Bohairic values vary in the literature and are deliberately not specified letter-by-letter.
 - Egyptian Arabic has no standard orthography; common conventions are used.
 - No native-speaker audio yet; audio is device TTS (synthetic) and is labelled as such. Coptic/Syriac/ancient languages have no audio at all.
-- Authored content currently reaches about A2–B1 for the structured modern courses. Plans beyond that say so explicitly.
+- Authored content currently reaches about A2–B1 (Spanish, French, Egyptian Arabic) and lower for the other courses. **No language can yet be taken to C2 inside the app alone**; plans beyond authored content say so explicitly.
+- Time estimates use Cambridge guided-learning hours with a language-difficulty factor that grows with level (the FSI gap is concentrated at higher levels). They are averages, not promises.
 - Glottolog codes are not filled in (they must be imported from Glottolog data, not typed).
 - Open conversation, free-writing correction and AI tutoring require the optional, user-paid Anthropic API key.
 
 ## Deployment
 
 See `README.md`. The app must be served over HTTPS (or `localhost`) for the service worker, microphone and speech features.
+
+## Route to C2 (what it takes)
+
+C2 requires several thousand hours and roughly 5,000+ word families, extensive authentic reading and listening, and production with feedback. To get there inside LanguageForge without inventing content, each language needs: (1) licensed sentence/audio corpora integrated (Tatoeba, Common Voice, Coptic Scriptorium, Wiktionary/Kaikki), (2) B2–C2 grammar and texts written or reviewed by specialists, (3) graded authentic material with rights cleared, and (4) the optional AI partner for open production practice. This is the work plan below, language by language.
 
 ## Next steps (prioritised)
 

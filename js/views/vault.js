@@ -10,7 +10,7 @@ import { recorder } from '../ui/record.js';
 
 export default function vault(el, [courseId]) {
   const course = COURSES[courseId] || activeCourse();
-  if (!course) { el.innerHTML = html`<div class="page narrow"><div class="card empty"><a class="btn primary" href="#/languages">Add a language</a></div></div>`; return; }
+  if (!course) { el.innerHTML = html`<div class="page narrow"><div class="card empty"><a class="btn primary" href="#/library">Add a language</a></div></div>`; return; }
   const f = { q: '', cat: '', stage: '', scope: 'learned', sel: new Set() };
   const cats = [...new Set(course.vocab.map(v => v.cat))].sort();
   const draw = () => {

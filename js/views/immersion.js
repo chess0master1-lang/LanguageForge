@@ -10,7 +10,7 @@ import { recorder } from '../ui/record.js';
 
 export default function immersion(el, [courseId, kind, id]) {
   const course = COURSES[courseId] || activeCourse();
-  if (!course) { el.innerHTML = html`<div class="page narrow"><div class="card empty"><a class="btn primary" href="#/languages">Add a language</a></div></div>`; return; }
+  if (!course) { el.innerHTML = html`<div class="page narrow"><div class="card empty"><a class="btn primary" href="#/library">Add a language</a></div></div>`; return; }
   if (kind) return reader(el, course, kind, id);
   const items = [...course.texts.map(t => ({ ...t, k: 'text' })), ...course.dialogues.map(d => ({ ...d, k: 'dialogue', kind: 'Dialogue', source: 'Original (LanguageForge)', license: 'Original work' }))];
   const imm = S().profile.immersion || 0;

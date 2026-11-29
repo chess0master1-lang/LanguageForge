@@ -8,6 +8,8 @@ import { CATALOG, TIERS, searchCatalog } from '../js/data/catalog.js';
 import { PAIRS } from '../js/data/comparisons.js';
 import { METHODS, REFS } from '../js/data/science.js';
 import { tl, esc, html } from '../js/lib/dom.js';
+import { candoSkills } from '../js/data/cando.js';
+import { levelTimeline, fmtDays } from '../js/core/curriculum.js';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
 const walk = d => readdirSync(d).flatMap(f => { const p = join(d, f); return statSync(p).isDirectory() ? walk(p) : [p]; });
@@ -57,7 +59,8 @@ test('honesty: catalog tiers match real content; no course without content claim
     if (l.tier === 'starter') assert.ok(c.vocab.length >= 20 && c.grammar.length >= 1, `${l.id}: starter course too thin`);
   }
   assert.ok(CATALOG.length > 150, 'catalog breadth');
-  assert.ok(Object.keys(TIERS).length === 4);
+  assert.deepEqual(Object.keys(TIERS), ['structured', 'starter', 'catalog'], 'no experimental tier');
+  assert.ok(!JSON.stringify(TIERS).toLowerCase().includes('experimental'));
   assert.ok(searchCatalog({ q: 'coptic' }).length >= 6);
   assert.ok(searchCatalog({ q: 'arz' }).some(l => l.id === 'arz'), 'search by ISO code');
 });
@@ -78,4 +81,21 @@ test('comparisons: pairs reference real courses and produce vocabulary rows', ()
 
 test('learning science: every cited reference exists', () => {
   for (const m of METHODS) for (const r of m.refs) assert.ok(REFS[r], `${m.id} cites missing ${r}`);
+});
+
+test('every language offers an optional diagnostic', () => {
+  for (const l of CATALOG) {
+    const c = COURSES[l.course || l.alias];
+    const sk = candoSkills(l, c);
+    assert.ok(sk.length >= 3 && sk.every(([, list]) => list.length === 6), `${l.id}: self-assessment`);
+  }
+});
+
+test('next-level timeline: plain days per level, harder languages take longer', () => {
+  const es = levelTimeline('es', 1, 30), ar = levelTimeline('arz', 1, 30);
+  assert.equal(es[0].from, 1); assert.equal(es[0].to, 2); assert.equal(es.length, 5);
+  assert.ok(ar[0].days > es[0].days);
+  assert.ok(levelTimeline('es', 1, 60)[0].days < es[0].days, 'more minutes → fewer days');
+  assert.ok(levelTimeline('es', 1.5, 30)[0].partial);
+  assert.equal(fmtDays(30), '30 days'); assert.match(fmtDays(200), /months/);
 });

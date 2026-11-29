@@ -2,13 +2,14 @@ import { html, icon, tl } from '../lib/dom.js';
 import { store, S, go, tierTag, setActive } from '../app.js';
 import { byId, TIERS, KINDS } from '../data/catalog.js';
 import { COURSES, levelLabel } from '../data/courses/index.js';
-import { TIMELINES, DAILY, OBJECTIVES, generatePlan, allocateMinutes } from '../core/curriculum.js';
+import { TIMELINES, DAILY, OBJECTIVES, generatePlan, allocateMinutes, levelTimeline, fmtDays } from '../core/curriculum.js';
 import { ensureCourse, blankSkills, SKILLS, SKILL_LABEL, overall } from '../core/learner.js';
 import { SCRIPTS } from '../data/scripts.js';
 
 const MODES = [
   ['scratch', 'Start from the beginning', 'Begin at the first unit.'],
   ['placement', 'Take a placement assessment', 'Adaptive test of each skill separately (~10 min).'],
+  ['self', 'Quick self-assessment', '“I can…” statements for each skill (~2 min). Optional.'],
   ['manual', 'Set my level manually', 'Choose a level for each skill yourself.'],
   ['resume', 'Resume previous studies', 'Tell us where you got to; earlier units are skipped but still reviewable.'],
   ['improve', 'Improve a language I know', 'Placement plus a plan focused on gaps (e.g. you speak but can’t read).'],
@@ -30,7 +31,7 @@ export default function add(el, [catId, step]) {
   let mode = 'scratch';
   const draw = () => {
     el.innerHTML = html`<div class="page narrow">
-      <a class="btn ghost sm" href="#/languages">${icon('back', 16)} Languages</a>
+      <a class="btn ghost sm" href="#/library">${icon('back', 16)} Language Library</a>
       <div class="hero" style="--hue:${course.hue};margin-top:12px">
         <span class="emblem" aria-hidden="true"></span>
         <div class="row">${tierTag(cat.tier)}<span class="tag">${KINDS[cat.kind]}</span><span class="tag">ISO ${cat.iso}</span></div>
@@ -42,7 +43,7 @@ export default function add(el, [catId, step]) {
       </div>
       ${cat.alias ? html`<div class="callout" style="margin-top:14px">${icon('info')}<div>${cat.note}</div></div>` : ''}
       <div class="callout" style="margin-top:14px">${icon('info')}<div><strong>Content status.</strong> ${course.review}</div></div>
-      ${existing ? html`<div class="card" style="margin-top:18px"><h3>You’re studying ${course.name}</h3><div class="row" style="margin-top:12px"><a class="btn primary" href="#/today" data-act="activate">Go to Today</a><a class="btn" href="#/add/${catId}/path">Edit plan</a><a class="btn" href="#/assess/${course.id}/placement">Re-assess</a></div></div>`
+      ${existing ? html`<div class="card" style="margin-top:18px"><h3>You’re studying ${course.name}</h3><div class="row" style="margin-top:12px"><a class="btn primary" href="#/today" data-act="activate">Go to Today</a><a class="btn" href="#/add/${catId}/path">Edit plan</a><a class="btn" href="#/assess/${course.id}/placement">Placement test</a><a class="btn" href="#/selfassess/${catId}">Self-assess</a></div></div>`
       : html`<h2 style="margin:28px 0 12px">How would you like to start?</h2>
       <div class="optgrid" style="grid-template-columns:repeat(auto-fill,minmax(220px,1fr))">${MODES.map(([k, t, d]) => html`<button class="opt" data-mode="${k}" aria-pressed="${k === mode}"><strong>${t}</strong><span>${d}</span></button>`)}</div>
       <div class="row" style="margin-top:20px"><span class="spacer"></span><button class="btn primary lg" data-act="go">Continue ${icon('arrow')}</button></div>`}
@@ -56,6 +57,7 @@ export default function add(el, [catId, step]) {
         store.update(s => { ensureCourse(s, course.id).start = mode; s.profile.active = course.id; if (mode === 'improve') s.courses[course.id].improve = true; });
         if (mode === 'scratch') go(`#/add/${catId}/path`);
         else if (mode === 'placement' || mode === 'improve') go(`#/assess/${course.id}/placement`);
+        else if (mode === 'self') go(`#/selfassess/${catId}`);
         else go(`#/add/${catId}/${mode}`);
       }
     };
@@ -64,19 +66,24 @@ export default function add(el, [catId, step]) {
 }
 
 function catalogOnly(el, cat) {
-  const watching = (S().profile.watch || []).includes(cat.id);
+  const tracked = !!S().tracked?.[cat.id];
+  const t = levelTimeline(cat.id, 0, 15, S().profile.known);
   el.innerHTML = html`<div class="page narrow">
-    <a class="btn ghost sm" href="#/languages">${icon('back', 16)} Languages</a>
+    <a class="btn ghost sm" href="#/library">${icon('back', 16)} Language Library</a>
     <div class="card pad-lg" style="margin-top:12px">
       <div class="row">${tierTag(cat.tier)}<span class="tag">${KINDS[cat.kind]}</span><span class="tag">ISO ${cat.iso}</span></div>
       <h1 style="margin-top:10px">${cat.name}</h1>
       <p class="muted" style="margin-top:6px">${cat.family} · ${cat.region} · script: ${cat.script}</p>
       ${cat.note ? html`<p>${cat.note}</p>` : ''}
       <div class="callout" style="margin-top:14px">${icon('info')}<div>${TIERS.catalog.desc} When a course is added, it will be built from licensed dictionaries, grammars and corpora with source attribution.</div></div>
-      <div class="row" style="margin-top:18px"><button class="btn ${watching ? '' : 'primary'}" id="watch">${watching ? 'Watching — remove' : 'Notify me in-app when content is added'}</button></div>
+      <h3 style="margin-top:18px">Estimated time per level at 15 min/day</h3>
+      <div class="table-wrap" style="margin-top:8px"><table class="t"><thead><tr><th>Level</th><th>Time</th></tr></thead><tbody>${t.map(r => html`<tr><td>${CEFR[r.from]} → ${CEFR[r.to]}</td><td>${fmtDays(r.days)}</td></tr>`)}</tbody></table></div>
+      <p class="tiny faint">General estimate for an English-speaking learner with a complete course; actual time varies.</p>
+      <div class="row" style="margin-top:18px">${tracked ? html`<a class="btn" href="#/languages">In My languages</a>` : html`<button class="btn primary" id="track">Add to My languages (tracking)</button>`}<a class="btn" href="#/selfassess/${cat.id}">Optional self-assessment</a></div>
     </div></div>`;
-  el.querySelector('#watch').onclick = () => { store.update(s => { const w = new Set(s.profile.watch || []); w.has(cat.id) ? w.delete(cat.id) : w.add(cat.id); s.profile.watch = [...w]; }); catalogOnly(el, cat); };
+  el.querySelector('#track')?.addEventListener('click', () => { store.update(s => { s.tracked = s.tracked || {}; s.tracked[cat.id] = { added: Date.now(), minutes: 15, levels: null }; }); catalogOnly(el, cat); });
 }
+const CEFR = ['Pre-A1', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 
 function skillsFor(course) {
   const textual = course.framework === 'textual';
@@ -151,6 +158,8 @@ export function pathSetup(el, course) {
       <div class="card" style="margin-top:16px;border-color:${plan.feasible ? 'var(--line)' : 'var(--warn)'}">
         <div class="row between"><h3>Realistic estimate</h3><span class="tag ${plan.feasible ? 'verified' : 'starter'}">${plan.feasible ? 'On track' : `Projected: ${levelLabel(course, plan.projected)}`}</span></div>
         <ul class="small" style="margin:10px 0 0;padding-left:18px">${plan.notes.map(n => html`<li style="margin-bottom:6px">${n}</li>`)}</ul>
+        <div class="table-wrap" style="margin-top:12px"><table class="t"><thead><tr><th>Next levels</th><th>At ${p.minutes} min/day</th><th>Hours</th></tr></thead><tbody>
+          ${levelTimeline(course.id, start, p.minutes, known).map(r => html`<tr ${r.to === p.target ? 'style="font-weight:650"' : ''}><td>${levelLabel(course, r.from)} → ${levelLabel(course, r.to)}${r.partial ? ' (from where you are now)' : ''}</td><td>${fmtDays(r.days)}</td><td class="faint">${Math.round(r.hours)}</td></tr>`)}</tbody></table></div>
         <div class="legend" style="margin-top:10px">Daily mix: ${Object.entries(plan.mix).map(([k, v]) => html`<span><i class="s-${k}"></i>${({ input: 'Input', output: 'Output', language: 'Language study', fluency: 'Fluency' })[k]} ${Math.round(v * 100)}%</span>`)}</div>
       </div>
       <div class="row" style="margin-top:18px"><span class="spacer"></span><button class="btn primary lg" id="save">Save path & start ${icon('arrow')}</button></div>

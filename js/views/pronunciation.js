@@ -26,7 +26,7 @@ export function mouth(place = '') {
 
 export default function pronunciation(el, [courseId]) {
   const course = COURSES[courseId] || activeCourse();
-  if (!course) { el.innerHTML = html`<div class="page narrow"><div class="card empty"><a class="btn primary" href="#/languages">Add a language</a></div></div>`; return; }
+  if (!course) { el.innerHTML = html`<div class="page narrow"><div class="card empty"><a class="btn primary" href="#/library">Add a language</a></div></div>`; return; }
   const tts = hasTTS(course), sr = hasSR(course), rec = canRecord();
   const vf = voiceFor(course);
   let rate = 1, ctl = null;

@@ -7,6 +7,8 @@ export const store = createStore();
 export const S = () => store.get();
 
 export const NAV = [
+  { id: 'library', label: 'Language Library', icon: 'search', group: 'Languages' },
+  { id: 'languages', label: 'My languages', icon: 'globe', group: 'Languages' },
   { id: 'today', label: 'Today', icon: 'today', group: 'Learn' },
   { id: 'path', label: 'Learning Path', icon: 'path', group: 'Learn' },
   { id: 'practice', label: 'Practice', icon: 'practice', group: 'Learn' },
@@ -16,7 +18,6 @@ export const NAV = [
   { id: 'vault', label: 'Vocabulary Vault', icon: 'vault', group: 'Study' },
   { id: 'pronunciation', label: 'Pronunciation Lab', icon: 'mic', group: 'Study' },
   { id: 'compare', label: 'Language Comparison', icon: 'compare', group: 'Study' },
-  { id: 'languages', label: 'Languages', icon: 'globe', group: 'You' },
   { id: 'analytics', label: 'Analytics', icon: 'chart', group: 'You' },
   { id: 'achievements', label: 'Achievements', icon: 'award', group: 'You' },
   { id: 'settings', label: 'Settings', icon: 'settings', group: 'You' },
@@ -70,7 +71,7 @@ export function sheet(content, { onClose, label = 'Dialog' } = {}) {
 }
 
 export function tierTag(tier) {
-  const m = { structured: 'Structured', starter: 'Starter', script: 'Experimental', catalog: 'Awaiting resources' };
+  const m = { structured: 'Full course', starter: 'Core course', catalog: 'Awaiting resources' };
   return html`<span class="tag ${tier}">${m[tier] || tier}</span>`;
 }
 

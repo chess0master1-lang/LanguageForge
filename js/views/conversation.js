@@ -16,7 +16,7 @@ export function matchGroups(input, groups, course) {
 
 export default function conversation(el) {
   const course = activeCourse();
-  if (!course) { el.innerHTML = html`<div class="page narrow"><div class="card empty"><p>Add a language first.</p><a class="btn primary" href="#/languages">Languages</a></div></div>`; return; }
+  if (!course) { el.innerHTML = html`<div class="page narrow"><div class="card empty"><p>Add a language first.</p><a class="btn primary" href="#/library">Open the Language Library</a></div></div>`; return; }
   const s = S();
   const ai = s.ai.enabled && s.ai.apiKey;
   let corr = s.profile.correction || 'significant';

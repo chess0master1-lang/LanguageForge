@@ -56,7 +56,7 @@ export default function welcome(el) {
       if (b.dataset.act === 'finish') {
         const cm = Number(el.querySelector('#cm').value); if (cm >= 5) minutes = cm;
         store.update(s => { s.profile.name = name.trim(); s.profile.known = known; s.profile.dailyGoal = minutes; s.profile.onboarded = true; });
-        go('#/languages');
+        go('#/library');
       }
     };
     el.onchange = e => {
