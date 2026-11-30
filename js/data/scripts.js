@@ -221,6 +221,13 @@ export const SCRIPTS = {
     signs: ''.split(' ').filter(Boolean),
     extras: [],
   },
+  odia: {
+    id: 'odia', name: 'Odia script', dir: 'ltr',
+    intro: 'A rounded abugida with a curved top stroke. Each consonant carries an inherent “a” (pronounced close to “ɔ”); vowel signs change it and ୍ removes it. ଯ is read “ja”, ୟ “ya”.',
+    letters: abc('ଅ a|ଆ ā|ଇ i|ଈ ī|ଉ u|ଊ ū|ଋ r̥|ଏ e|ଐ ai|ଓ o|ଔ au|କ ka|ଖ kha|ଗ ga|ଘ gha|ଙ ṅa|ଚ ca|ଛ cha|ଜ ja|ଝ jha|ଞ ña|ଟ ṭa|ଠ ṭha|ଡ ḍa|ଢ ḍha|ଣ ṇa|ତ ta|ଥ tha|ଦ da|ଧ dha|ନ na|ପ pa|ଫ pha|ବ ba|ଭ bha|ମ ma|ଯ ja|ୟ ya|ର ra|ଲ la|ଳ ḷa|ୱ wa|ଶ śa|ଷ ṣa|ସ sa|ହ ha'),
+    signs: 'ା ି ୀ ୁ ୂ ୃ େ ୈ ୋ ୌ ଂ ଃ ଁ ୍'.split(' ').filter(Boolean),
+    extras: [],
+  },
   latin: { id: 'latin', name: 'Latin alphabet', dir: 'ltr', intro: 'Latin-script languages: the script module focuses on language-specific letters and diacritics.', letters: [], extras: [] },
 };
 
