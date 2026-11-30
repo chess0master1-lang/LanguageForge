@@ -253,7 +253,7 @@ export const CATALOG = [
   L('dz', 'Dzongkha', 'dzo', 'Sino-Tibetan', 'Bhutan', 'tibetan', 'living'),
   L('ee', 'Ewe', 'ewe', 'Niger-Congo › Gbe', 'Ghana, Togo', 'latin', 'living'),
   L('fon', 'Fon', 'fon', 'Niger-Congo › Gbe', 'Benin', 'latin', 'living'),
-  L('fur', 'Friulian', 'fur', 'Indo-European › Romance', 'Friuli (Italy)', 'latin', 'living'),
+  L('fur', 'Friulian', 'fur', 'Indo-European › Romance', 'Friuli (Italy)', 'latin', 'living', { tier: 'structured', course: 'fur', endonym: 'Furlan' }),
   L('hne', 'Chhattisgarhi', 'hne', 'Indo-European › Indo-Aryan', 'Chhattisgarh (India)', 'devanagari', 'living'),
   L('kac', 'Kachin (Jingpho)', 'kac', 'Sino-Tibetan', 'Kachin State (Myanmar)', 'latin', 'living'),
   L('kam', 'Kamba', 'kam', 'Niger-Congo › Bantu', 'Kenya', 'latin', 'living'),
