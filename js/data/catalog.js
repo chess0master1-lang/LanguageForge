@@ -202,7 +202,7 @@ export const CATALOG = [
   L('sn', 'Shona', 'sna', 'Niger-Congo › Bantu', 'Zimbabwe', 'latin', 'living', { endonym: 'chiShona' , tier: 'structured', course: 'sn' }),
   L('ny', 'Chichewa', 'nya', 'Niger-Congo › Bantu', 'Malawi, Zambia, Mozambique', 'latin', 'living', { endonym: 'Chichewa' , tier: 'structured', course: 'ny' }),
   L('wo', 'Wolof', 'wol', 'Niger-Congo', 'Senegal, Gambia', 'latin', 'living'),
-  L('rw', 'Kinyarwanda', 'kin', 'Niger-Congo › Bantu', 'Rwanda', 'latin', 'living'),
+  L('rw', 'Kinyarwanda', 'kin', 'Niger-Congo › Bantu', 'Rwanda', 'latin', 'living', { tier: 'structured', course: 'rw', endonym: 'Ikinyarwanda' }),
   L('qu', 'Quechua (Southern)', 'quz', 'Quechuan', 'Andes', 'latin', 'living', { tier: 'structured', course: 'qu' }),
   L('gn', 'Guarani (Paraguayan)', 'gug', 'Tupian', 'Paraguay', 'latin', 'living', { tier: 'structured', course: 'gn', endonym: 'Avañe’ẽ' }),
   L('nv', 'Navajo', 'nav', 'Na-Dene', 'Southwestern United States', 'latin', 'endangered'),
