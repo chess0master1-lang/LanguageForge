@@ -70,7 +70,7 @@ export const CATALOG = [
   L('grc', 'Ancient Greek (Attic)', 'grc', 'Indo-European › Hellenic', 'Mediterranean', 'greek', 'classical', { tier: 'starter', course: 'grc' }),
   L('grc-koine', 'Koine Greek', 'grc', 'Indo-European › Hellenic', 'Eastern Mediterranean', 'greek', 'classical', { note: 'Uses the Greek script module.', alias: 'grc' }),
   L('hbo', 'Biblical Hebrew', 'hbo', 'Afro-Asiatic › Semitic', 'Levant', 'hebrew', 'classical', { tier: 'starter', course: 'hbo' }),
-  L('lat', 'Latin', 'lat', 'Indo-European › Italic', 'Europe', 'latin', 'classical'),
+  L('lat', 'Latin', 'lat', 'Indo-European › Italic', 'Europe', 'latin', 'classical', { tier: 'structured', course: 'lat' }),
   L('lat-eccl', 'Ecclesiastical Latin', 'lat', 'Indo-European › Italic', 'Catholic Church', 'latin', 'liturgical'),
   L('san', 'Sanskrit', 'san', 'Indo-European › Indo-Aryan', 'South Asia', 'devanagari', 'classical'),
   L('ang', 'Old English', 'ang', 'Indo-European › Germanic', 'England', 'latin', 'historical'),
@@ -97,13 +97,14 @@ export const CATALOG = [
   L('gl', 'Galician', 'glg', 'Indo-European › Romance', 'Galicia (Spain)', 'latin', 'living', { endonym: 'galego' , tier: 'structured', course: 'gl' }),
   L('en', 'English', 'eng', 'Indo-European › Germanic', 'Worldwide', 'latin', 'living', { endonym: 'English' }),
   L('de', 'German', 'deu', 'Indo-European › Germanic', 'Central Europe', 'latin', 'living', { tier: 'structured', course: 'de', endonym: 'Deutsch' }),
+  L('lb', 'Luxembourgish', 'ltz', 'Indo-European › Germanic', 'Luxembourg', 'latin', 'living', { endonym: 'Lëtzebuergesch' , tier: 'structured', course: 'lb' }),
   L('nl', 'Dutch', 'nld', 'Indo-European › Germanic', 'Netherlands, Belgium', 'latin', 'living', { tier: 'structured', course: 'nl', endonym: 'Nederlands' }),
   L('af', 'Afrikaans', 'afr', 'Indo-European › Germanic', 'South Africa, Namibia', 'latin', 'living', { endonym: 'Afrikaans' , tier: 'structured', course: 'af' }),
   L('sv', 'Swedish', 'swe', 'Indo-European › Germanic', 'Sweden', 'latin', 'living', { tier: 'structured', course: 'sv' }),
   L('nb', 'Norwegian (Bokmål)', 'nob', 'Indo-European › Germanic', 'Norway', 'latin', 'living', { tier: 'structured', course: 'nb' }),
   L('da', 'Danish', 'dan', 'Indo-European › Germanic', 'Denmark', 'latin', 'living', { tier: 'structured', course: 'da' }),
   L('is', 'Icelandic', 'isl', 'Indo-European › Germanic', 'Iceland', 'latin', 'living', { tier: 'structured', course: 'is' }),
-  L('yi', 'Yiddish', 'ydd', 'Indo-European › Germanic', 'Diaspora', 'hebrew', 'endangered'),
+  L('yi', 'Yiddish', 'ydd', 'Indo-European › Germanic', 'Diaspora', 'hebrew', 'endangered', { tier: 'structured', course: 'yi' }),
   L('ro', 'Romanian', 'ron', 'Indo-European › Romance', 'Romania, Moldova', 'latin', 'living', { tier: 'structured', course: 'ro' }),
   L('ca', 'Catalan', 'cat', 'Indo-European › Romance', 'Catalonia, Valencia, Andorra', 'latin', 'living', { tier: 'structured', course: 'ca' }),
   L('lad', 'Ladino (Judaeo-Spanish)', 'lad', 'Indo-European › Romance', 'Diaspora', 'latin', 'endangered'),
@@ -201,7 +202,7 @@ export const CATALOG = [
   L('nah', 'Nahuatl (Central)', 'nhn', 'Uto-Aztecan', 'Mexico', 'latin', 'living'),
   L('yua', 'Yucatec Maya', 'yua', 'Mayan', 'Mexico', 'latin', 'living'),
   L('ase', 'American Sign Language', 'ase', 'Sign language', 'United States, Canada', 'sign', 'living', { note: 'Needs licensed video; text-only lessons would be misleading.' }),
-  L('eo', 'Esperanto', 'epo', 'Constructed', 'International', 'latin', 'living'),
+  L('eo', 'Esperanto', 'epo', 'Constructed', 'International', 'latin', 'living', { tier: 'structured', course: 'eo' }),
 ];
 
 export const byId = Object.fromEntries(CATALOG.map(l => [l.id, l]));
