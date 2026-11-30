@@ -286,6 +286,8 @@ export function createRunner(el, o) {
     el.querySelector('#ans').readOnly = true;
     el.querySelector('#fb').innerHTML = html`<div class="feedback meh"><div class="body">
       <strong>${words} words.</strong> ${used.length ? html`Target words used: ${used.filter(u => u.used).length}/${used.length} ${used.map(u => html`<span class="tag ${u.used ? 'verified' : ''}">${u.v.t}</span>`)}` : ''}
+      ${ex.rubric ? html`<details style="margin-top:8px"><summary>C2 checklist: did your text do this?</summary><ul style="margin:6px 0 0;padding-left:18px">${ex.rubric.map(x => html`<li>${x}</li>`)}</ul></details>` : ''}
+      ${ex.model ? html`<details style="margin-top:8px"><summary>Model answer (one good version, not the only one)</summary><p lang="${course.bcp47}" dir="${course.dir}" style="margin:6px 0">${ex.model[0]}</p>${ex.model[1] ? html`<p class="small muted">${ex.model[1]}</p>` : ''}</details>` : ''}
       <p class="small" style="margin-top:8px">Free writing can’t be auto-graded reliably from fixed answers. ${ai.enabled && ai.apiKey ? 'Get AI feedback below (clearly labelled), or compare with your own knowledge and rate yourself.' : 'Rate yourself honestly — or enable the optional AI tutor in Settings for written corrections.'}</p>
       ${ai.enabled && ai.apiKey ? html`<button class="btn sm" data-act="ai-feedback">${icon('spark', 16)} AI feedback</button><div id="ai-out" style="margin-top:10px"></div>` : ''}
       <div class="row" style="margin-top:10px">${selfButtons()}</div></div></div>`;
@@ -390,7 +392,7 @@ export function createRunner(el, o) {
       </div>
       ${ex.connectors?.length ? html`<p class="small" style="margin-top:6px">Connectors used: ${usedConn.length ? usedConn.map(c => html`<span class="tag verified">${c}</span> `) : 'none yet. Try one next time.'}</p>` : ''}
       <details class="small" style="margin-top:6px" open><summary>Rate yourself against the CEFR description</summary>
-        <ul style="margin:6px 0 0;padding-left:18px">${(TALK_RUBRIC[Math.max(2, Math.min(5, ex.level))] || []).map(x => html`<li>${x}</li>`)}</ul></details>
+        <ul style="margin:6px 0 0;padding-left:18px">${(ex.rubric || TALK_RUBRIC[Math.max(2, Math.min(5, ex.level))] || []).map(x => html`<li>${x}</li>`)}</ul></details>
       ${S().ai.enabled && S().ai.apiKey && transcript ? html`<div class="row" style="margin-top:8px"><button class="btn" data-act="ai-feedback">${icon('spark', 16)} AI feedback on the transcript</button></div><div id="ai-out"></div>` : ''}
     </div>`.toString();
     el.querySelector('#acts').innerHTML = html`<span class="muted small">Did you meet the description?</span>${selfButtons()}`.toString();

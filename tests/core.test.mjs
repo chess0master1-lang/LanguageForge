@@ -341,3 +341,25 @@ test('exercises: distractors match the answer in kind and length', async () => {
     assert.equal(new Set(d.map(x => x.g)).size, 3);
   }
 });
+
+test('C2: authored writing tasks are well formed and reach learners with a model answer and rubric', async () => {
+  const X = await import('../js/core/exercises.js');
+  const LV = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+  for (const c of Object.values(COURSES)) for (const w of c.writing || []) {
+    assert.ok(LV.includes(w.level), `${c.id}: writing task level ${w.level}`);
+    assert.ok(w.prompt && w.prompt.length > 20, `${c.id}: writing prompt`);
+    assert.ok(Array.isArray(w.model) && w.model[0] && w.model[0].length > 80, `${c.id}: writing model answer`);
+    assert.ok(Array.isArray(w.use), `${c.id}: writing use list`);
+  }
+  const withC2 = Object.values(COURSES).find(c => (c.writing || []).some(w => w.level === 'C2'));
+  if (withC2) {
+    let got = null;
+    for (let i = 0; i < 40 && !got; i++) { const ex = X.freeWriteExercise(withC2, 6); if (ex.model) got = ex; }
+    assert.ok(got, 'a C2 learner gets an authored task');
+    assert.equal(got.level, 6);
+    assert.ok(got.rubric && got.rubric.length >= 4);
+  }
+  const talk = X.talkExercise(Object.values(COURSES)[0], 6);
+  assert.equal(talk.seconds, 150);
+  assert.ok(talk.rubric && talk.rubric.length >= 4);
+});

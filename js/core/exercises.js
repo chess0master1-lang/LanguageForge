@@ -248,14 +248,18 @@ export const TALK_TOPICS = {
   2: ['Describe your typical day.', 'Talk about your family and friends.', 'Describe the town where you live.', 'Talk about a recent trip.'],
   3: ['Describe a film or book you liked and why.', 'Talk about your plans for the next year.', 'Compare life in the city and the countryside.', 'Describe a problem you solved.'],
   4: ['Give your opinion on remote work, with arguments for and against.', 'Explain how technology has changed the way people learn.', 'Argue whether cities should ban cars from their centres.', 'Describe a cultural difference you have noticed and explain it.'],
+  6: ['Without preparation, defend a position you actually disagree with, then explain where its argument breaks down.', 'Explain an idiom or joke from this language and the culture behind it, as you would to a curious friend.', 'Summarise a long article or podcast you know, then question one of its assumptions.', 'Talk about a turning point in your life, moving from a light, humorous tone to a serious one.'],
   5: ['Present a balanced argument on a social issue in your country, then conclude.', 'Explain a complex process from your work or studies to a non-specialist.', 'Discuss the advantages and risks of artificial intelligence in education.', 'Tell a story with suspense, using varied tenses and connectors.'],
 };
 export function talkExercise(course, level, { rnd = Math.random } = {}) {
-  const band = Math.max(2, Math.min(5, Math.round(level)));
+  const band = Math.max(2, Math.min(6, Math.round(level)));
   const list = TALK_TOPICS[band];
-  const connectors = course.vocab.filter(v => !v.sentence && (v.cat === 'academic' || v.cat === 'opinion') && levelIndex(v.lvl) >= Math.min(4, band)).map(v => v.t).slice(0, 14);
+  const cats = band >= 6 ? ['academic', 'opinion', 'idiom'] : ['academic', 'opinion'];
+  const pool = course.vocab.filter(v => !v.sentence && cats.includes(v.cat) && levelIndex(v.lvl) >= Math.min(4, band));
+  const connectors = (band >= 6 ? [...pool.filter(v => levelIndex(v.lvl) >= 6), ...pool.filter(v => levelIndex(v.lvl) < 6)] : pool).map(v => v.t).slice(0, 14);
+  const seconds = band >= 6 ? 150 : band >= 4 ? 90 : 60;
   return { courseId: course.id, level: band, cardId: null, type: 'talk', skill: 'speaking', skill2: 'pronunciation', input: 'speak', speakMode: 'talk', prompt: list[Math.floor(rnd() * list.length)],
-    instruction: `Speak for ${band >= 4 ? 90 : 60} seconds in ${course.name}`, answer: [], mode: 'open', seconds: band >= 4 ? 90 : 60, connectors };
+    instruction: `Speak for ${seconds} seconds in ${course.name}`, answer: [], mode: 'open', seconds, connectors, rubric: band >= 6 ? C2_TALK_RUBRIC : null };
 }
 
 export function grammarExercises(course, g) {
@@ -320,7 +324,13 @@ const WRITE_PROMPTS = {
   1: ['Introduce yourself: your name, where you are from, and one thing you like.', 'Describe your family in three sentences.', 'Write what you eat for breakfast.'],
   2: ['Describe your daily routine from morning to night.', 'Write about your last weekend.', 'Give directions from your home to a nearby shop.'],
   3: ['Give your opinion on learning languages with apps, with two reasons.', 'Describe a memorable trip and what you learned from it.', 'Write a short message inviting a friend to dinner and suggesting two dates.'],
+  4: ['Write a formal email complaining about a delayed order and asking for a specific solution (120–180 words).', 'Argue for or against a four-day working week, with advantages, disadvantages and a conclusion (150–200 words).', 'Review a film, book or series you know well: plot in two sentences, then your evaluation (150 words).'],
+  5: ['Write a balanced essay on whether social media does more harm than good. Use concession (although…, admittedly…) and a clear conclusion (200–250 words).', 'Summarise a long article you read recently for a colleague, then give your critical view (200 words).', 'Write a cover letter for a job you would like, matching your experience to the requirements (200–250 words).'],
+  6: ['Write an opinion column for a quality newspaper on a controversial local issue. Use irony or a rhetorical question at least once and end with a memorable sentence (300–400 words).', 'Rewrite the same short story twice, first in a colloquial register and then in a formal literary one (2 × 120 words).', 'Write a critical review of an essay, film or policy that summarises its argument fairly before taking it apart point by point (300–400 words).'],
 };
+// What C2 writing and speaking look like (CEFR 2020 descriptors, paraphrased), shown as self-assessment rubrics.
+export const C2_WRITING_RUBRIC = ['The text is clear, smoothly flowing and well structured, with a logical order that helps the reader find the main points.', 'Register and tone suit the reader and purpose, and stay consistent.', 'Nuance is precise: hedging, emphasis, concession and irony are used deliberately.', 'Idiomatic and colloquial expressions appear where they fit, with awareness of connotation.', 'Errors are rare and do not distract.'];
+export const C2_TALK_RUBRIC = ['I spoke spontaneously and at length with natural flow, hardly ever searching for words.', 'I conveyed finer shades of meaning precisely (hedging, emphasis, concession, irony).', 'I used idiomatic and colloquial expressions naturally and changed register where needed.', 'When I made a slip I reformulated so smoothly that a listener would hardly notice.'];
 export const PICTURES = [
   { scene: '☕️🥐🧑‍🍳🪑', prompt: 'A café scene: a cook, coffee, a croissant and a chair.', vocab: ['café', 'pan', 'coffee'] },
   { scene: '🏠👨‍👩‍👧🐕🌳', prompt: 'A family outside their house with a dog and a tree.', vocab: ['family', 'house'] },
@@ -329,11 +339,22 @@ export const PICTURES = [
 ];
 
 export function freeWriteExercise(course, levelIdx, rnd = Math.random) {
-  const band = Math.max(1, Math.min(3, Math.round(levelIdx || 1)));
+  const band = Math.max(1, Math.min(6, Math.round(levelIdx || 1)));
+  // Authored tasks for this course at the learner's level (or the closest below) come first: they carry
+  // their own requirements, words to use and a model answer.
+  const tasks = (course.writing || []).filter(w => levelIndex(w.level) <= band && levelIndex(w.level) >= band - 1);
+  if (tasks.length && rnd() < 0.75) {
+    const top = Math.max(...tasks.map(w => levelIndex(w.level)));
+    const pool = tasks.filter(w => levelIndex(w.level) === top);
+    const w = pool[Math.floor(rnd() * pool.length)];
+    const targets = (w.use || []).map(t => course.vocab.find(v => v.t === t) || { t, g: '' });
+    return { courseId: course.id, type: 'freewrite', skill: 'writing', level: levelIndex(w.level), input: 'long', prompt: w.prompt, sub: w.sub, instruction: `Write in ${course.name}`, targets, mode: 'open', answer: [],
+      model: w.model, rubric: levelIndex(w.level) >= 6 ? C2_WRITING_RUBRIC : null, writingId: w.id || null };
+  }
   const list = WRITE_PROMPTS[band];
   const p = list[Math.floor(rnd() * list.length)];
-  const targets = shuffle(course.vocab.filter(v => lvl(v.lvl) <= band + 1 && v.pos !== 'phrase'), rnd).slice(0, 5);
-  return { courseId: course.id, type: 'freewrite', skill: 'writing', level: band, input: 'long', prompt: p, instruction: `Write in ${course.name}`, targets, mode: 'open', answer: [] };
+  const targets = shuffle(course.vocab.filter(v => !v.sentence && lvl(v.lvl) <= band + 1 && lvl(v.lvl) >= band - 2 && v.pos !== 'phrase'), rnd).slice(0, band >= 5 ? 6 : 5);
+  return { courseId: course.id, type: 'freewrite', skill: 'writing', level: band, input: 'long', prompt: p, instruction: `Write in ${course.name}`, targets, mode: 'open', answer: [], rubric: band >= 6 ? C2_WRITING_RUBRIC : null };
 }
 
 export function pictureExercise(course, rnd = Math.random) {

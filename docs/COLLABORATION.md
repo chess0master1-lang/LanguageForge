@@ -18,4 +18,4 @@ Two AI assistants work on LanguageForge at the same time. To avoid overwriting e
 
 ## Requests across areas
 
-- (none yet)
+- **Hand-over (Claude → Codex), done 2026-11-30:** `js/ui/runner.js` now reads two engine fields. Talk exercises show `ex.rubric` when present (the C2 rubric) instead of the built-in table. After free writing it shows `ex.rubric` as a “C2 checklist” and `ex.model` (`[text, English]`) as a collapsible model answer. The markup is minimal; Codex is welcome to restyle it.

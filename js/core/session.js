@@ -167,7 +167,8 @@ export function buildDailyLesson(state, course, minutes, { tts = false, sr = fal
     const e = X.sentenceExercise(course, s, t, opts) || X.sentenceExercise(course, s, 'translate', opts);
     if (e) outItems.push(e);
   });
-  if (!textual && minutes >= 30) outItems.push(X.freeWriteExercise(course, cs.skills.writing.est || 1, rnd));
+  const writeLevel = Math.max(cs.skills.writing.est || 1, levelIndex(unit.level) - 0.5);
+  if (!textual && (minutes >= 30 || (minutes >= 20 && writeLevel >= 4.5))) outItems.push(X.freeWriteExercise(course, writeLevel, rnd));
   if (outItems.length) blocks.push({ id: 'output', title: textual ? 'Construction' : 'Speak & write', strand: 'output', objective: textual ? 'Build correct sentences from their parts.' : 'Produce your own sentences — the strand most apps skip.', items: outItems });
 
   // 6b. Speaking — every lesson: shadow native audio, say known sentences from English, reply out loud in role-plays,

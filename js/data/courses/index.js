@@ -131,7 +131,7 @@ export function extend(course, x) {
   return makeCourse({
     ...course, ...(x.meta || {}),
     units: cat('units'), vocab: cat('vocab'), grammar: cat('grammar'), dialogues: cat('dialogues'), texts: cat('texts'),
-    sounds: cat('sounds'), scenarios: cat('scenarios'), sources: cat('sources'), verbs,
+    sounds: cat('sounds'), scenarios: cat('scenarios'), sources: cat('sources'), writing: cat('writing'), verbs,
     ui: { ...(course.ui || {}), ...(x.ui || {}) },
   });
 }
