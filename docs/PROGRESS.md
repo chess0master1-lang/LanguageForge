@@ -119,7 +119,8 @@ Frequency word lists with Wiktionary look-up and a concordance of real example s
 - **Lessons**: missed items come back once later in the same lesson, and the hint opens after two misses in a row. A targeted block aims at your most frequent recent error type. Real sentences are introduced i+1 (one new word, most frequent first), with that word tagged **New**. New material is throttled when reviews pile up, and a closing *Consolidate* block retrieves today's new items in a harder format.
 - **Path**: unit progress is mastery-based, from the average FSRS stage. A unit counts as *mastered* when 80% of its items are solid.
 - **Content ceiling**: each language shows the highest level it has graded material for ("Material to C1"). Mid-size Tatoeba languages (10k+ pairs) now get larger B1–C1 bands.
-- Honest comparison with Rosetta Stone and Duolingo: [`COMPARISON.md`](COMPARISON.md).
+- **Russian and Egyptian Arabic now reach C1.** Russian gets units 7–13 covering aspect, motion verbs, dative/instrumental, бы/чтобы/который, participles, formal register and particles. Egyptian Arabic gets units 13–16 covering habitual past and conditionals, reported speech and connectors, idioms and proverbs, and media register mixing. Both have graded texts up to C1 and are pending native-speaker review.
+- Honest comparison with Duolingo Max, Rosetta Stone, Babbel, Busuu, Pimsleur, Memrise, LingQ and Anki, including the intelligence of answer checking and adaptivity: [`COMPARISON.md`](COMPARISON.md).
 
 ## Route to C2 (what it takes)
 

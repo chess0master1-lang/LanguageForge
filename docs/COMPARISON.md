@@ -1,43 +1,80 @@
-# LanguageForge vs Rosetta Stone and Duolingo (premium tiers): an honest audit
+# LanguageForge compared with other language apps: an honest audit
 
-Last reviewed: 2026-11-29. This compares what LanguageForge actually ships against what those products publicly offer. No claims below are about their internal data.
+Last reviewed: 2026-11-29. Competitor features are taken from what those products publicly describe, rounded and hedged ("about"). Their internal models and data are not known here. Features change often, so check the apps themselves before relying on a detail.
 
-**Short answer: LanguageForge does not beat them in every aspect for every language.** It is ahead in several areas, level in some, and behind in a few that need paid recordings, trained speech models or human authors. These are listed so nobody is misled.
+**Bottom line:**
+- LanguageForge does **not** beat Duolingo Max (premium), Rosetta Stone or every other app in every aspect for every language.
+- It leads on language breadth, price, privacy, transparency, explanation of errors and advanced self-study tools.
+- It is behind on recorded audio, speech scoring, large-scale learner modelling and human-reviewed content. Closing those gaps needs money, people or models that a free, local-only app cannot honestly claim to have.
 
-## Where LanguageForge is ahead
+## 1. Feature-by-feature
 
-| Area | LanguageForge |
+✔ = strong · ◐ = partial / limited · ✖ = absent
+
+| Aspect | LanguageForge | Duolingo Max | Rosetta Stone | Babbel | Busuu | Pimsleur | Memrise | LingQ | Anki (FSRS) |
+|---|---|---|---|---|---|---|---|---|---|
+| Languages offered | ✔ 313 studiable, incl. classical & liturgical | ◐ about 40 | ◐ about 25 | ◐ about 14 | ◐ about 14 | ✔ about 50 (audio) | ◐ about 20 | ✔ 40+ | ✔ any (user decks) |
+| Full courses to C1 | ◐ es, fr, ru, arz (authored units). 57 more with sentence material to C1 | ◐ a few large courses reach about B2 | ◐ mostly to about B1–B2 | ◐ some to B2/C1 | ◐ to B2 | ◐ conversational, about B1 | ◐ | ✔ through imported native content | ✖ no course |
+| Price | ✔ free, no ads | ✖ subscription | ✖ subscription / lifetime | ✖ subscription | ✖ subscription | ✖ subscription | ◐ freemium | ◐ freemium | ✔ free (iOS paid) |
+| Privacy / offline | ✔ no account, data on device, works offline | ◐ account, some offline | ◐ account, offline download | ◐ account | ◐ account | ◐ offline audio | ◐ account | ◐ account | ✔ local |
+| Native audio | ◐ Tatoeba recordings where they exist, device TTS otherwise | ✔ recorded/synthetic for every item | ✔ recorded for every item | ✔ recorded | ✔ recorded | ✔ studio audio | ✔ native video clips | ✔ with imported content | ◐ deck-dependent |
+| Pronunciation scoring | ◐ browser speech recognition, where supported | ✔ speech grading | ✔ TruAccent | ◐ speech recognition | ◐ | ✖ (self-check) | ◐ | ✖ | ✖ |
+| Grammar explanations | ✔ every unit, with drills and common mistakes | ◐ short tips; Max explains answers | ✖ implicit only (immersion) | ✔ | ✔ | ✖ mostly implicit | ◐ | ◐ | ✖ |
+| AI conversation | ◐ optional, your own API key | ✔ Roleplay and Video Call included | ✖ | ◐ | ◐ | ◐ newer AI features | ✔ AI chat | ◐ | ✖ |
+| Human feedback | ✖ | ✖ | ◐ Live Lessons (plan-dependent) | ◐ Babbel Live (extra cost) | ✔ community corrections | ✖ | ✖ | ◐ tutors (paid) | ✖ |
+| Reading & authentic input | ✔ graded texts, real sentences, Wikipedia at B2+ | ◐ stories | ◐ | ◐ | ◐ | ✖ | ◐ | ✔ core feature | ◐ |
+| Several languages at once | ✔ daily time split with warnings | ◐ switch courses | ◐ | ◐ | ◐ | ◐ | ◐ | ✔ | ✔ |
+| Gamification / social | ◐ streaks, XP, achievements; no leagues | ✔ leagues, friends, quests | ◐ | ◐ | ◐ | ✖ | ◐ | ◐ | ✖ |
+| Source transparency | ✔ every sentence shows source and licence | ✖ | ✖ | ✖ | ✖ | ✖ | ✖ | ◐ | n/a |
+| Native mobile app | ◐ installable PWA (iPhone and Android) | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ | ✔ |
+
+## 2. Intelligence compared
+
+"Intelligence" here means how well the app judges your answer, understands your weaknesses and adapts what comes next.
+
+| Capability | LanguageForge | Duolingo Max | Rosetta Stone | Babbel | Busuu | Anki (FSRS) |
+|---|---|---|---|---|---|---|
+| Accepts correct paraphrases | ✔ English answers graded on meaning (synonyms, contractions, word overlap). Target-language answers accept listed alternatives and optional pronouns | ✔ large hand-curated answer lists | ◐ mostly multiple choice | ◐ typed answers with typo tolerance | ◐ | ✖ self-graded |
+| Tells you *what kind* of mistake | ✔ word-by-word diff naming verb form, article, word order, missing/extra word, accent, typo, negation | ✔ Explain My Answer (generative AI, in Max) | ✖ right/wrong | ◐ highlights errors | ◐ | ✖ |
+| Explains *why* in prose | ◐ grammar notes and common-mistake explanations. Free-form explanations need the optional AI key | ✔ (Max) | ✖ | ◐ | ✔ via human corrections | ✖ |
+| Spaced repetition | ✔ FSRS-4.5 (state of the art for memory scheduling) | ✔ own model, trained on millions of learners | ◐ | ✔ Review Manager | ◐ | ✔ FSRS |
+| Adapts to your weak areas | ✔ remediation block from your error profile; skill estimates per skill | ✔ difficulty personalisation from large-scale data | ◐ | ◐ | ◐ | ✖ |
+| New-material sequencing | ✔ i+1: sentences with one new word, most frequent first; throttled when reviews pile up | ✔ curated path | ✔ curated path | ✔ curated path | ✔ curated path | ✖ |
+| Placement | ✔ adaptive diagnostic for every language | ✔ | ✔ | ✔ | ✔ | ✖ |
+| Learns from all users | ✖ by design, since nothing leaves your device | ✔ its main advantage | ◐ | ◐ | ◐ | ✖ |
+| Open-ended production feedback | ◐ AI tutor with your own key, otherwise model answers | ✔ | ✖ | ◐ | ✔ humans | ✖ |
+
+**Honest summary of intelligence:**
+- LanguageForge's answer checker gives more *specific* feedback than Rosetta Stone, Babbel or Anki, and comparable categories to Duolingo, without needing a server.
+- Duolingo Max is smarter in two ways LanguageForge cannot match offline:
+  - generative explanations of any answer, and
+  - difficulty models trained on data from millions of learners.
+- With an API key, LanguageForge's AI tutor narrows the first gap. The second is a deliberate trade-off for privacy.
+
+## 3. Where LanguageForge is clearly ahead
+
+- **Breadth.** Coptic (Bohairic, Sahidic), Classical Syriac, Gothic, Church Slavonic, Biblical Hebrew, Koine Greek, Egyptian and Levantine Arabic and hundreds of smaller languages. No major commercial app offers these.
+- **Cost and privacy.** Free, no ads, no account, offline.
+- **Transparency.**
+  - Every sentence has a source and licence.
+  - Difficulty bands are labelled as estimates.
+  - Each language shows the highest level it has material for.
+- **Advanced self-study.** C-tests, Wikipedia reading, Wiktionary lookups, frequency lists and concordances.
+
+## 4. Where it is behind, and why
+
+| Gap | Why it is not closed yet |
 |---|---|
-| Language coverage | 313 studiable languages and varieties (living, classical, liturgical, endangered), including Coptic (Bohairic and Sahidic), Classical Syriac, Gothic, Church Slavonic, Biblical Hebrew and Koine Greek. Rosetta Stone lists about 25, Duolingo about 40. |
-| Several languages at once | Daily minutes are split across every language you study, with a warning when you spread yourself too thin. |
-| Price and privacy | Free, no ads, no account. Progress stays on your device. Works offline as a PWA. |
-| Answer feedback | The checker aligns your answer word by word and names the error: wrong verb form, article, word order, missing or extra word, accent, typo, negation. Optional pronouns are accepted in pro-drop languages. English answers are graded on meaning, so paraphrases are accepted. |
-| Adaptive lessons | Each lesson re-queues missed items, adds a targeted block for your most frequent recent error type, introduces real sentences i+1 (one new word at a time, most frequent first), reduces new material when reviews pile up, and ends with a harder retrieval of the day's new items. |
-| Scheduling | FSRS-4.5, a modern spaced-repetition algorithm. |
-| Transparency | Every sentence shows its source and licence. Course tiers and the highest level with graded material ("Material to C1") are stated per language. Sentence difficulty bands are labelled as estimates. |
-| Advanced learners | Wikipedia reading, Wiktionary lookups, C-tests, grammar reference and corpus tools (frequency lists, concordance) for B2 and above. |
-| Time to next level | A plain estimate per language ("A1 → A2 = N days at M min/day") from published guided-learning-hour figures. |
+| Recorded audio for every item | Recordings cost money or volunteer time. LanguageForge uses only licensed Tatoeba recordings and otherwise falls back to device TTS. |
+| Pronunciation scoring | Needs trained acoustic models. Browser speech recognition is uneven and missing for many languages. |
+| Expert-reviewed content in every language | Authored units are written for LanguageForge and marked "pending native-speaker review". Sentence-course bands are automatic estimates. |
+| Learner modelling at scale | Requires collecting usage data, which LanguageForge does not do. |
+| Human feedback | No community or tutors. |
 
-## Where it is level or partly behind
+## 5. What would close the remaining gaps
 
-| Area | Gap |
-|---|---|
-| Structured, authored curricula | Full hand-built courses exist for the major languages, some reaching C1. Most others are sentence courses built from Tatoeba with estimated bands. They are real, human-translated sentences, but they have not been reviewed by a teacher the way commercial courses are. |
-| Gamification | Streaks, XP and achievements exist. There are no leagues, friends or social features, by design, because no data leaves the device. |
-| AI conversation | Optional. It needs your own API key, whereas Duolingo Max includes it in the subscription. Without a key, conversation practice uses scripted dialogues. |
-
-## Where it is behind
-
-| Area | Why it cannot be closed honestly right now |
-|---|---|
-| Native audio for every item | Native recordings come from Tatoeba, with a licence per recording. They cover only part of the sentences in some languages and none in many. Everything else uses the device's text-to-speech, which is missing or poor for many languages. Professional voice talent costs money. |
-| Pronunciation scoring | Rosetta Stone's TruAccent and Duolingo's speech grading use trained acoustic models. LanguageForge compares the browser's speech-recognition transcript with the target, which is only available in some browsers and languages. |
-| Expert review of every course | Commercial courses are written and tested by paid teams. Producing reviewed C1–C2 material for 300+ languages needs human experts and licensed texts. |
-| Native mobile apps | LanguageForge is an installable PWA. It works on iPhone and Android, but it is not a native app. |
-
-## What would close the remaining gaps
-
-1. Licensed or volunteer native recordings, per language, with a licence on each.
-2. An open, on-device speech model (for example a Whisper-class model run in WebAssembly) for pronunciation feedback without a server.
-3. Teacher review of the sentence-course bands and authored units, language by language.
+1. Volunteer or licensed native recordings per language, each with its licence.
+2. An on-device speech model (Whisper-class, WebAssembly) for pronunciation feedback without a server.
+3. Teacher review of authored units and sentence bands, language by language.
 4. More openly licensed graded readers and dialogues at B2–C2.
+5. Optional, opt-in sharing of anonymous error statistics to improve the checker. This only makes sense if users ask for it.
