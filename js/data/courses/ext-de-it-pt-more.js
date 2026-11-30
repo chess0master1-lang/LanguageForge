@@ -24,8 +24,8 @@ const de = {
     V('um … zu', 'in order to', 'conj', 'grammar', 19, {}), V('versuchen', 'to try', 'v', 'essentials', 19, {}), V('vergessen', 'to forget', 'v', 'essentials', 19, {}),
     V('vorhaben', 'to plan; to intend', 'v', 'plans', 19, {}), V('es ist wichtig', 'it is important', 'phrase', 'opinion', 19, {}), V('werden', 'will (future auxiliary); to become', 'v', 'grammar', 19, { id: 'werden-future' }),
     V('wegen', 'because of (+ genitive)', 'prep', 'grammar', 20, {}), V('trotz', 'despite (+ genitive)', 'prep', 'grammar', 20, {}), V('während', 'during (+ genitive)', 'prep', 'grammar', 20, {}),
-    V('ob', 'whether; if', 'conj', 'grammar', 20, {}), V('Wissen Sie, …?', 'Do you know …? (formal)', 'phrase', 'grammar', 20, {}), V('das Wetter', 'weather', 'n', 'weather', 20, { gen: 'n' }),
-    V('nachdem', 'after (conjunction)', 'conj', 'grammar', 21, {}), V('bevor', 'before (conjunction)', 'conj', 'grammar', 21, {}), V('schon', 'already', 'adv', 'time', 21, {}),
+    V('Wissen Sie, …?', 'Do you know …? (formal)', 'phrase', 'grammar', 20, {}), V('das Wetter', 'weather', 'n', 'weather', 20, { gen: 'n' }),
+    V('nachdem', 'after (conjunction)', 'conj', 'grammar', 21, {}), V('bevor', 'before (conjunction)', 'conj', 'grammar', 21, {}),
     V('abfahren', 'to depart', 'v', 'travel', 21, {}), V('ankommen', 'to arrive', 'v', 'travel', 21, {}),
   ],
   grammar: [
