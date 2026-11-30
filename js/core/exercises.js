@@ -9,6 +9,9 @@ import { alternatives } from './grading.js';
 
 export const TYPES = {
   intro: { label: 'New word', skill: 'vocabulary' },
+  sayit: { label: 'Speaking: say it from English', skill: 'speaking' },
+  respond: { label: 'Speaking: reply out loud', skill: 'speaking' },
+  talk: { label: 'Speaking: talk for a minute', skill: 'speaking' },
   recall: { label: 'Recall (English → target)', skill: 'vocabulary' },
   recognize: { label: 'Recognition (target → English)', skill: 'vocabulary' },
   choose: { label: 'Meaning choice', skill: 'vocabulary' },
@@ -194,6 +197,47 @@ export function sentenceExercise(course, s, type, { rnd = Math.random } = {}) {
   }
   if (type === 'speak') return { ...base, type, skill: 'speaking', skill2: 'pronunciation', input: 'speak', prompt: s.t, promptTl: true, sub: s.tr || s.en, instruction: 'Listen, then say it aloud', audio: s.t, answer: [s.t], mode: 'target' };
   return null;
+}
+
+/**
+ * Speaking exercises.
+ *  shadow  – listen to a native/synthetic model and repeat it (pronunciation, rhythm)
+ *  produce – see English, say the sentence in the target language from memory (graded on the recogniser transcript)
+ */
+export function speakingExercise(course, s, mode, { rnd = Math.random } = {}) {
+  if (mode === 'shadow') { const e = sentenceExercise(course, s, 'speak', { rnd }); return e && { ...e, speakMode: 'shadow', instruction: 'Listen, then say it aloud (shadowing)', autoplay: true }; }
+  const base = { courseId: course.id, level: 2, cardId: null, explain: s.tr ? `Transliteration: ${s.tr}` : '', audioUrl: null, credit: audioCredit(s) };
+  return { ...base, type: 'sayit', speakMode: 'produce', skill: 'speaking', skill2: 'grammar', input: 'speak', prompt: splitGloss(s.en).en, instruction: `Say it in ${course.name}, out loud`, answer: [s.t, ...(s.alts || [])], mode: 'target', audioAfter: s.t, nativeUrl: audioUrlOf(s) };
+}
+
+/** Role-play turns from an authored dialogue: the app speaks one part, the learner replies out loud as the other. */
+export function dialogueResponses(course, d, { role = null } = {}) {
+  const lines = d.lines || [];
+  const speakers = [...new Set(lines.map(l => l[0]))];
+  const me = role || speakers[1] || speakers[0];
+  const out = [];
+  for (let i = 1; i < lines.length; i++) {
+    const [sp, t, en] = lines[i]; const [psp, pt, pen] = lines[i - 1];
+    if (sp !== me || psp === me) continue;
+    out.push({ courseId: course.id, level: 2, cardId: null, type: 'respond', speakMode: 'respond', skill: 'speaking', skill2: 'listening', input: 'speak',
+      prompt: pt, promptTl: true, sub: pen, audio: pt, autoplay: true, instruction: `Reply out loud as ${me}: ${splitGloss(en).en}`, answer: [t], mode: 'target', audioAfter: t, explain: `Dialogue: ${d.title}` });
+  }
+  return out;
+}
+
+/** A timed monologue task for B1+ (prompts are in English; the learner speaks in the target language). */
+export const TALK_TOPICS = {
+  2: ['Describe your typical day.', 'Talk about your family and friends.', 'Describe the town where you live.', 'Talk about a recent trip.'],
+  3: ['Describe a film or book you liked and why.', 'Talk about your plans for the next year.', 'Compare life in the city and the countryside.', 'Describe a problem you solved.'],
+  4: ['Give your opinion on remote work, with arguments for and against.', 'Explain how technology has changed the way people learn.', 'Argue whether cities should ban cars from their centres.', 'Describe a cultural difference you have noticed and explain it.'],
+  5: ['Present a balanced argument on a social issue in your country, then conclude.', 'Explain a complex process from your work or studies to a non-specialist.', 'Discuss the advantages and risks of artificial intelligence in education.', 'Tell a story with suspense, using varied tenses and connectors.'],
+};
+export function talkExercise(course, level, { rnd = Math.random } = {}) {
+  const band = Math.max(2, Math.min(5, Math.round(level)));
+  const list = TALK_TOPICS[band];
+  const connectors = course.vocab.filter(v => !v.sentence && (v.cat === 'academic' || v.cat === 'opinion') && levelIndex(v.lvl) >= Math.min(4, band)).map(v => v.t).slice(0, 14);
+  return { courseId: course.id, level: band, cardId: null, type: 'talk', skill: 'speaking', skill2: 'pronunciation', input: 'speak', speakMode: 'talk', prompt: list[Math.floor(rnd() * list.length)],
+    instruction: `Speak for ${band >= 4 ? 90 : 60} seconds in ${course.name}`, answer: [], mode: 'open', seconds: band >= 4 ? 90 : 60, connectors };
 }
 
 export function grammarExercises(course, g) {

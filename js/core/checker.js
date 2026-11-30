@@ -165,6 +165,27 @@ export function analyseTarget(input, expected, course) {
   return { verdict, errors, diff, note, category: main?.type, cost };
 }
 
+/**
+ * Grade a spoken/typed *reply* in a conversation, where many answers are possible.
+ * Scores word overlap (F1) with the closest model reply; never claims more precision than that.
+ */
+export function checkResponse(input, models, course) {
+  const toks = s => (course?.charTokens ? [...normalize(s, course.script)].filter(ch => /\p{L}/u.test(ch)) : normalize(s, course?.script).split(/\s+/).filter(Boolean));
+  const giv = toks(input);
+  if (!giv.length) return { verdict: 'wrong', note: 'Nothing was recognised.', score: 0 };
+  let best = { score: 0, expected: models[0] };
+  for (const m of models) {
+    const exp = toks(m); if (!exp.length) continue;
+    const pool = [...exp]; let hit = 0;
+    for (const w of giv) { const i = pool.indexOf(w); if (i >= 0) { hit++; pool.splice(i, 1); } }
+    const p = hit / giv.length, r = hit / exp.length, f1 = p + r ? (2 * p * r) / (p + r) : 0;
+    if (f1 > best.score) best = { score: f1, expected: m };
+  }
+  const verdict = best.score >= 0.6 ? 'correct' : best.score >= 0.35 ? 'close' : 'wrong';
+  const note = verdict === 'correct' ? 'A good reply: close to a model answer.' : verdict === 'close' ? 'Understandable reply. Compare it with the model to make it more complete.' : 'Your reply is quite different from the model. Other replies can be valid; check that yours answers the question.';
+  return { verdict, note: `${note} (Overlap with the closest model reply: ${Math.round(best.score * 100)}%. Many replies are possible.)`, expected: best.expected, score: best.score };
+}
+
 /** Best analysis over all accepted answers. */
 export function checkTarget(input, accepted, course) {
   let best = null;

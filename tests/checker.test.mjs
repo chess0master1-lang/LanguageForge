@@ -69,3 +69,11 @@ test('Target: suffixing languages treat a different ending as an inflection erro
   assert.equal(r.verdict, 'wrong'); assert.equal(r.category, 'inflection');
   assert.equal(T('Mañana voy a viajar con mi hermano a Sevila', ['Mañana voy a viajar con mi hermano a Sevilla']).verdict, 'close');
 });
+
+test('Spoken replies: overlap with model replies, honest about many valid answers', async () => {
+  const { checkResponse } = await import('../js/core/checker.js');
+  const r = checkResponse('me llamo Alex mucho gusto', ['Me llamo Alex. Mucho gusto.'], es);
+  assert.equal(r.verdict, 'correct');
+  assert.equal(checkResponse('quiero pizza', ['Me llamo Alex. Mucho gusto.'], es).verdict, 'wrong');
+  assert.match(r.note, /Many replies are possible/);
+});

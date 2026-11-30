@@ -287,3 +287,16 @@ test('saved reading words: introduced in lessons, stored with context, rebuilt f
   assert.ok(ex && ex.cardKind === 'p');
   assert.ok(!buildDailyLesson(s, c, 30, { rnd: rng(5) }).blocks.find(x => x.id === 'personal')?.items.some(x => x.cardRef === 'ley'));
 });
+
+test('speaking: every lesson has a speaking block; produce, respond and (B1+) talk items', async () => {
+  const c = COURSES.es; const s = defaultState(); ensureCourse(s, 'es');
+  const L = buildDailyLesson(s, c, 30, { rnd: rng(4) });
+  const sp = L.blocks.find(b => b.id === 'speaking');
+  assert.ok(sp, 'speaking block');
+  assert.ok(sp.items.some(x => x.speakMode === 'produce'));
+  assert.ok(sp.items.some(x => x.speakMode === 'respond'));
+  assert.ok(sp.items.every(x => x.input === 'speak'));
+  for (const k of Object.keys(s.courses.es.skills)) s.courses.es.skills[k].est = 4;
+  const L2 = buildDailyLesson(s, c, 30, { rnd: rng(4) });
+  assert.ok(L2.blocks.find(b => b.id === 'speaking').items.some(x => x.speakMode === 'talk'));
+});

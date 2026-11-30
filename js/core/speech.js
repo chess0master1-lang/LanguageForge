@@ -56,6 +56,21 @@ export function recognize(course, { timeout = 8000 } = {}) {
   });
 }
 
+/** Continuous recognition until stopWhen() resolves. Returns the concatenated final transcript. */
+export function recognizeLong(course, { stopWhen } = {}) {
+  return new Promise((resolve, reject) => {
+    if (!hasSR(course)) return reject(new Error('Speech recognition is not available for this language in this browser.'));
+    const rec = new SR();
+    rec.lang = course.sr; rec.interimResults = false; rec.continuous = true; rec.maxAlternatives = 1;
+    const parts = []; let stopped = false;
+    rec.onresult = e => { for (let i = e.resultIndex; i < e.results.length; i++) if (e.results[i].isFinal) parts.push(e.results[i][0].transcript); };
+    rec.onerror = e => { if (e.error === 'not-allowed') { stopped = true; reject(new Error('Microphone permission was denied.')); } };
+    rec.onend = () => { if (!stopped) { try { rec.start(); } catch { /* restart after silence */ } } else resolve({ transcript: parts.join(' ').trim() }); };
+    try { rec.start(); } catch (err) { reject(err); return; }
+    Promise.resolve(stopWhen?.()).then(() => { stopped = true; try { rec.stop(); } catch { resolve({ transcript: parts.join(' ').trim() }); } });
+  });
+}
+
 export const canRecord = () => typeof navigator !== 'undefined' && !!navigator.mediaDevices?.getUserMedia && typeof MediaRecorder !== 'undefined';
 
 /** Record from the microphone. Returns a controller; stop() resolves to { url, blob, duration, envelope, voicedRatio }. */

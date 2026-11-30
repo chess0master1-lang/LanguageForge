@@ -170,6 +170,24 @@ export function buildDailyLesson(state, course, minutes, { tts = false, sr = fal
   if (!textual && minutes >= 30) outItems.push(X.freeWriteExercise(course, cs.skills.writing.est || 1, rnd));
   if (outItems.length) blocks.push({ id: 'output', title: textual ? 'Construction' : 'Speak & write', strand: 'output', objective: textual ? 'Build correct sentences from their parts.' : 'Produce your own sentences — the strand most apps skip.', items: outItems });
 
+  // 6b. Speaking — every lesson: shadow native audio, say known sentences from English, reply out loud in role-plays,
+  //     and (B1+) a timed talk. Graded on the browser's recogniser where available; otherwise record + compare + self-rate.
+  if (!textual) {
+    const lvl = overall(cs.skills, course.framework).est;
+    const sp = [];
+    const metSents = course.vocab.filter(v => v.sentence && state.cards[cardId(course.id, 'v', v.id)] && state.cards[cardId(course.id, 'v', v.id)].state !== 'new');
+    const poolS = X.sentencePool(course).filter(s => s.t.split(/\s+/).length <= (lvl >= 3 ? 16 : 9));
+    const asS = v => ({ t: v.t, en: v.en?.[0] ?? v.g, alts: v.alts, audio: v.audio, tr: v.tr });
+    const known = shuffle(metSents.length >= 3 ? metSents.map(asS) : poolS, rnd);
+    const nSay = Math.max(2, Math.round(total * 0.08)), nShadow = Math.max(1, Math.round(total * 0.05));
+    known.slice(0, nShadow).forEach(s => { const e = X.speakingExercise(course, s, 'shadow', opts); if (e) sp.push(e); });
+    known.slice(nShadow, nShadow + nSay).forEach(s => { const e = X.speakingExercise(course, s, 'produce', opts); if (e) sp.push(e); });
+    const dlg = course.dialogues.filter(d => levelIndex(d.level || unit.level) <= levelIndex(unit.level) + 1).sort((a, b) => (cs.seen[a.id] || 0) - (cs.seen[b.id] || 0))[0];
+    if (dlg) sp.push(...X.dialogueResponses(course, dlg).slice(0, 3));
+    if (lvl >= 2.5 && minutes >= 20) sp.push(X.talkExercise(course, lvl, opts));
+    if (sp.length) blocks.push({ id: 'speaking', title: 'Speaking', strand: 'output', objective: 'Say things out loud from memory, reply in conversation and build fluency. Speaking is trained every day, not left for later.', items: sp });
+  }
+
   // 7. Fluency — fast recognition of well-known items.
   const known = Object.entries(state.cards).filter(([, c]) => c.courseId === course.id && c.kind === 'v' && masteryStage(c) >= 2 && c.due > now);
   if (known.length >= 4 && mix.fluency > 0.1) {
