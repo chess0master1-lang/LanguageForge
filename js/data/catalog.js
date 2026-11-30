@@ -179,6 +179,7 @@ export const CATALOG = [
   L('lo', 'Lao', 'lao', 'Kra-Dai', 'Laos', 'lao', 'living'),
   L('id', 'Indonesian', 'ind', 'Austronesian', 'Indonesia', 'latin', 'living', { tier: 'structured', course: 'id' }),
   L('jv', 'Javanese', 'jav', 'Austronesian › Malayo-Polynesian', 'Java (Indonesia)', 'latin', 'living', { endonym: 'basa Jawa' , tier: 'structured', course: 'jv' }),
+  L('su', 'Sundanese', 'sun', 'Austronesian › Malayo-Polynesian', 'West Java (Indonesia)', 'latin', 'living', { endonym: 'basa Sunda' , tier: 'structured', course: 'su' }),
   L('ms', 'Malay', 'zsm', 'Austronesian', 'Malaysia, Brunei', 'latin', 'living', { tier: 'structured', course: 'ms' }),
   L('tl', 'Tagalog', 'tgl', 'Austronesian', 'Philippines', 'latin', 'living', { tier: 'structured', course: 'tl' }),
   L('ceb', 'Cebuano', 'ceb', 'Austronesian › Philippine', 'Visayas, Mindanao (Philippines)', 'latin', 'living', { endonym: 'Sinugbuanong Binisaya' , tier: 'structured', course: 'ceb' }),
