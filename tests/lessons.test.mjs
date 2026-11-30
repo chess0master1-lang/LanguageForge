@@ -129,12 +129,13 @@ test('packs: every sentence lands in exactly one unit, and chunking is stable', 
   assert.deepEqual(again.map(ch => ch.rows.map(r => r[0])), chunks.map(ch => ch.rows.map(r => r[0])));
 });
 
+// Lingua Franca Nova stands in for a sentence-only course (Toki Pona got a written course on 30 November).
 test('migration: a skip saved under the old one-unit-per-band numbering keeps its meaning', async () => {
-  const s = migrate({ courses: { tok: { skipUnits: 2 }, es: { skipUnits: 102 }, fr: { skipUnits: 5 } } });
-  assert.equal(s.courses.tok.legacySkip, 2); assert.equal(s.courses.tok.skipUnits, undefined); assert.equal(s.courses.tok.unitScheme, 2);
-  assert.equal(migrate(s).courses.tok.legacySkip, 2, 'migration runs once');
-  const tok = await loadCourse('tok');
-  const cu = currentUnit(s, tok);
+  const s = migrate({ courses: { lfn: { skipUnits: 2 }, es: { skipUnits: 102 }, fr: { skipUnits: 5 } } });
+  assert.equal(s.courses.lfn.legacySkip, 2); assert.equal(s.courses.lfn.skipUnits, undefined); assert.equal(s.courses.lfn.unitScheme, 2);
+  assert.equal(migrate(s).courses.lfn.legacySkip, 2, 'migration runs once');
+  const lfn = await loadCourse('lfn');
+  const cu = currentUnit(s, lfn);
   assert.equal(cu.section, 'B1', 'old skip of two bands now starts at B1');
   const es = await loadCourse('es');
   const cue = currentUnit(s, es);
@@ -142,8 +143,8 @@ test('migration: a skip saved under the old one-unit-per-band numbering keeps it
   const fr = COURSES.fr;
   const sk = Ls.skippedUnits(s, fr);
   assert.ok([...sk].every(n => n <= 5) && sk.size >= 4, 'authored-unit skips keep their unit numbers');
-  const st2 = fresh(); ensureCourse(st2, 'tok');
-  assert.equal(st2.courses.tok.unitScheme, 2, 'new courses use the new numbering');
+  const st2 = fresh(); ensureCourse(st2, 'lfn');
+  assert.equal(st2.courses.lfn.unitScheme, 2, 'new courses use the new numbering');
 });
 
 test('feedback: wrong answers are explained from verb tables, genders and glosses, never invented', async () => {
