@@ -8,7 +8,7 @@ import { createStore, defaultState, migrate } from '../js/core/store.js';
 import { computeStreak, updateSkill, recordAnswer, ensureCourse, retentionStats, pSuccess } from '../js/core/learner.js';
 import { buildDailyLesson, practiceGenerator, exerciseForCard, dueCards } from '../js/core/session.js';
 import { createDiagnostic } from '../js/core/diagnostic.js';
-import { COURSES } from '../js/data/courses/index.js';
+import { COURSES, levelIndex } from '../js/data/courses/index.js';
 import { rng, dayKey } from '../js/lib/dom.js';
 
 const DAY = 864e5;
@@ -303,6 +303,15 @@ test('speaking: every lesson has a speaking block; produce, respond and (B1+) ta
   for (const k of Object.keys(s.courses.es.skills)) s.courses.es.skills[k].est = 4;
   const L2 = buildDailyLesson(s, c, 30, { rnd: rng(4) });
   assert.ok(L2.blocks.find(b => b.id === 'speaking').items.some(x => x.speakMode === 'talk'));
+});
+
+test('lessons: reading and listening input stays near the learner’s level (no A1 dialogues for a learner placed at C2)', async () => {
+  for (const [id, placed, min] of [['es', 6, 5], ['fr', 6, 5], ['hi', 6, 5], ['es', 3, 2]]) {
+    const s = defaultState(); ensureCourse(s, id); const cs = s.courses[id]; cs.placed = placed;
+    for (const k of Object.keys(cs.skills)) cs.skills[k].est = placed - 0.2;
+    const b = buildDailyLesson(s, COURSES[id], 30, { rnd: rng(3) }).blocks.find(x => x.id === 'input');
+    assert.ok(b && levelIndex(b.context.d.level) >= min, `${id} placed ${placed}: input at ${b?.context?.d?.level}`);
+  }
 });
 
 test('speaking at C2: one line of the course’s C2 reading to recite, without a review card', async () => {

@@ -145,10 +145,13 @@ export function buildDailyLesson(state, course, minutes, { tts = false, sr = fal
     if (items.length) blocks.push({ id: 'grammar', title: `Grammar: ${g.title}`, strand: 'language', objective: g.summary, grammarId: g.id, items });
   }
 
-  // 5. Meaning-focused input — a dialogue or text near the current level.
-  const input = [...course.dialogues.map(d => ({ d, k: 'dialogue' })), ...course.texts.map(d => ({ d, k: 'text' }))]
-    .filter(({ d }) => levelIndex(d.level) <= levelIndex(unit.level) + 1)
-    .sort((a, b) => (cs.seen[a.d.id] || 0) - (cs.seen[b.d.id] || 0))[0];
+  // 5. Meaning-focused input — a dialogue or text near the current level: within one level of the unit when there is
+  //    one (so a learner placed at C2 does not read A1 dialogues first), the least-read first, then the closest in level.
+  const ul = levelIndex(unit.level);
+  const allInput = [...course.dialogues.map(d => ({ d, k: 'dialogue' })), ...course.texts.map(d => ({ d, k: 'text' }))].filter(({ d }) => levelIndex(d.level) <= ul + 1);
+  const nearInput = allInput.filter(({ d }) => levelIndex(d.level) >= ul - 1);
+  const input = (nearInput.length ? nearInput : allInput)
+    .sort((a, b) => (cs.seen[a.d.id] || 0) - (cs.seen[b.d.id] || 0) || Math.abs(levelIndex(a.d.level) - ul) - Math.abs(levelIndex(b.d.level) - ul))[0];
   if (!input && mix.input > 0.1) {
     // Sentence courses: meaning-focused input from real sentences you have already met (native audio first).
     const met = course.vocab.filter(v => v.sentence && state.cards[cardId(course.id, 'v', v.id)] && state.cards[cardId(course.id, 'v', v.id)].state !== 'new');
