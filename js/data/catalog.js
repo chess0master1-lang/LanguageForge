@@ -110,6 +110,7 @@ export const CATALOG = [
   L('cs', 'Czech', 'ces', 'Indo-European › Slavic', 'Czechia', 'latin', 'living', { tier: 'structured', course: 'cs' }),
   L('sk', 'Slovak', 'slk', 'Indo-European › Slavic', 'Slovakia', 'latin', 'living', { endonym: 'slovenčina' , tier: 'structured', course: 'sk' }),
   L('bg', 'Bulgarian', 'bul', 'Indo-European › Slavic', 'Bulgaria', 'cyrillic', 'living', { tier: 'structured', course: 'bg' }),
+  L('mk', 'Macedonian', 'mkd', 'Indo-European › Slavic', 'North Macedonia', 'cyrillic', 'living', { endonym: 'македонски' , tier: 'structured', course: 'mk' }),
   L('sr', 'Serbian', 'srp', 'Indo-European › Slavic', 'Serbia', 'cyrillic', 'living', { tier: 'structured', course: 'sr' }),
   L('hr', 'Croatian', 'hrv', 'Indo-European › Slavic', 'Croatia', 'latin', 'living', { tier: 'structured', course: 'hr' }),
   L('el', 'Greek (Modern)', 'ell', 'Indo-European › Hellenic', 'Greece, Cyprus', 'greek', 'living', { tier: 'structured', course: 'el', endonym: 'Ελληνικά' }),
