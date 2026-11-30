@@ -123,7 +123,7 @@ export const CATALOG = [
   L('hy', 'Armenian', 'hye', 'Indo-European › Armenian', 'Armenia', 'armenian', 'living', { tier: 'structured', course: 'hy' }),
   L('fa', 'Persian (Farsi)', 'pes', 'Indo-European › Iranian', 'Iran', 'arabic', 'living', { tier: 'structured', course: 'fa' }),
   L('tg', 'Tajik', 'tgk', 'Indo-European › Iranian', 'Tajikistan', 'cyrillic', 'living', { endonym: 'тоҷикӣ' , tier: 'structured', course: 'tg' }),
-  L('ckb', 'Central Kurdish (Sorani)', 'ckb', 'Indo-European › Iranian', 'Iraq, Iran', 'arabic', 'living'),
+  L('ckb', 'Central Kurdish (Sorani)', 'ckb', 'Indo-European › Iranian', 'Iraq, Iran', 'arabic', 'living', { tier: 'structured', course: 'ckb' }),
   L('kmr', 'Northern Kurdish (Kurmanji)', 'kmr', 'Indo-European › Iranian', 'Turkey, Syria, Iraq', 'latin', 'living', { tier: 'structured', course: 'kmr' }),
   L('ps', 'Pashto', 'pbt', 'Indo-European › Iranian', 'Afghanistan, Pakistan', 'arabic', 'living', { tier: 'structured', course: 'ps' }),
   L('hi', 'Hindi', 'hin', 'Indo-European › Indo-Aryan', 'India', 'devanagari', 'living', { tier: 'structured', course: 'hi' }),

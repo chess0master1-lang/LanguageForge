@@ -26,6 +26,7 @@ const ARABIC_SCRIPT_EXTRA = {
   ur: 'پ چ ژ گ ٹ ڈ ڑ ں ھ ے ی ک',
   ps: 'پ چ ژ گ ټ ډ ړ ښ ږ ځ څ ڼ ۍ ې ی ک',
   pa: '',
+  ckb: 'پ چ ژ گ ڤ ڕ ڵ ۆ ێ ە ی ک ھ',
   ug: 'ە ې ى ۆ ۈ ۇ ڭ ۋ ئ گ پ چ ژ ك ھ',
 };
 export function charsFor(course) {
