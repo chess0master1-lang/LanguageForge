@@ -38,7 +38,7 @@ export const CATALOG = [
   L('afb', 'Gulf Arabic', 'afb', 'Afro-Asiatic › Semitic', 'Arabian Gulf', 'arabic', 'dialect', { group: 'Arabic' }),
   L('ars', 'Najdi Arabic (Saudi)', 'ars', 'Afro-Asiatic › Semitic', 'Saudi Arabia', 'arabic', 'dialect', { group: 'Arabic' }),
   L('acw', 'Hijazi Arabic (Saudi)', 'acw', 'Afro-Asiatic › Semitic', 'Saudi Arabia', 'arabic', 'dialect', { group: 'Arabic' }),
-  L('ary', 'Moroccan Darija', 'ary', 'Afro-Asiatic › Semitic', 'Morocco', 'arabic', 'dialect', { group: 'Arabic' }),
+  L('ary', 'Moroccan Darija', 'ary', 'Afro-Asiatic › Semitic', 'Morocco', 'arabic', 'dialect', { group: 'Arabic', tier: 'structured', course: 'ary', endonym: 'الدارجة', note: 'Urban central variety (Casablanca–Rabat). Written units currently reach B1; Tatoeba sentences continue after them.' }),
   L('aeb', 'Tunisian Arabic', 'aeb', 'Afro-Asiatic › Semitic', 'Tunisia', 'arabic', 'dialect', { group: 'Arabic' }),
   L('arq', 'Algerian Arabic', 'arq', 'Afro-Asiatic › Semitic', 'Algeria', 'arabic', 'dialect', { group: 'Arabic' }),
   L('apd', 'Sudanese Arabic', 'apd', 'Afro-Asiatic › Semitic', 'Sudan', 'arabic', 'dialect', { group: 'Arabic' }),
