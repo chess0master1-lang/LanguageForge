@@ -324,7 +324,7 @@ export function buildUnitLesson(state, course, lessonId, opts = {}) {
       if (g) {
         const verb = course.verbs.find(v => g.verbTable?.includes(v.inf));
         const conj = verb ? [0, 1, 2].map(p => verb.tenses[g.tense]?.[p] != null ? X.conjugationExercise(course, verb, g.tense, p) : null) : [];
-        block('grammar', `Grammar: ${g.title}`, 'language', g.summary, [...X.grammarExercises(course, g), ...X.errorFixExercises(course, g), ...conj], { grammarId: g.id });
+        block('grammar', `Grammar: ${g.title}`, 'language', g.summary, [...X.grammarExercises(course, g), ...X.errorFixExercises(course, g), ...conj], { grammarId: g.id, intro: { kind: 'grammar', g } });
       }
       break;
     }

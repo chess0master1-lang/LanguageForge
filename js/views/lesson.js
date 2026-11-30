@@ -1,5 +1,5 @@
-import { html, icon, tl, fmtMin, dayKey } from '../lib/dom.js';
-import { store, S, go, myCourses } from '../app.js';
+import { html, raw, icon, tl, fmtMin, dayKey } from '../lib/dom.js';
+import { store, S, go, myCourses, md } from '../app.js';
 import { COURSES, levelLabel } from '../data/courses/index.js';
 import { buildDailyLesson, dueCards, exerciseForCard, practiceGenerator } from '../core/session.js';
 import { allocateMinutes } from '../core/curriculum.js';
@@ -77,6 +77,7 @@ export default function lesson(el, [courseId, mode]) {
         ${v.ex ? html`<div class="small">${tl(v.ex[0], course)} <span class="muted">— ${v.ex[1]}</span></div>` : ''}
         ${v.note ? html`<div class="tiny muted">${v.note}</div>` : ''}
         ${v.dial ? html`<div class="tiny faint">${Object.entries(v.dial).map(([k, x]) => `${k}: ${x}`).join(' · ')}</div>` : ''}</div>`)}</div>`
+      : b.intro.kind === 'grammar' ? grammarIntro(b.intro.g)
       : html`<div class="letter-grid">${b.intro.idx.map(i => { const L = SCRIPTS[course.script].letters[i]; const g = drillGlyph(L); const f = SCRIPTS[course.script].cursive ? joiningForms(g, !L.nonJoin) : null; return html`<div class="letter" style="cursor:default"><span class="g ${`script-${course.script}`}" dir="${course.dir}">${L.g}</span><span class="n">${L.n} · ${L.t}${L.ipa ? ` [${L.ipa}]` : ''}</span>
         ${f ? html`<div class="${`script-${course.script}`}" dir="rtl" style="margin-top:4px;font-size:1.25rem;letter-spacing:.35em" title="isolated · initial · medial · final (read right to left)">${[f.isolated, f.initial, f.medial, f.final].filter(Boolean).join(' ')}</div><div class="tiny faint">${L.nonJoin ? 'does not join to the left' : 'alone · start · middle · end ←'}</div>` : ''}${L.note ? html`<div class="tiny faint">${L.note}</div>` : ''}</div>`; })}</div>`}
       <p class="tiny faint" style="margin-top:14px">Look these over, then retrieve them from memory. Recognition comes first; typing from memory follows as they stabilise.</p>
@@ -93,6 +94,15 @@ export default function lesson(el, [courseId, mode]) {
       }
       const b2 = e.target.closest('[data-say]'); if (!b2) return; if (b2.dataset.url) new Audio(b2.dataset.url).play().catch(() => speak(b2.dataset.say, course)); else speak(b2.dataset.say, course); };
     el.querySelector('#go').onclick = () => { all.ms += Math.min(5 * 60000, Date.now() - introStart); el.onclick = null; runBlock(b); };
+  }
+
+  // Unit grammar lessons open with the explanation (as in Grammar Academy), then the drills.
+  function grammarIntro(g) {
+    return html`<div class="card md">${(g.body || []).map(p => html`<p>${raw(md(p))}</p>`)}</div>
+      ${g.table ? html`<h3 style="margin:16px 0 8px">${g.table.title}</h3><div class="table-wrap"><table class="t"><thead><tr>${g.table.cols.map(c => html`<th>${c}</th>`)}</tr></thead><tbody>${g.table.rows.map(r => html`<tr>${r.map(c => html`<td>${tl(c, course)}</td>`)}</tr>`)}</tbody></table></div>` : ''}
+      ${g.examples?.length ? html`<h3 style="margin:16px 0 8px">Examples</h3><div class="stack">${g.examples.map(([t, e]) => html`<div class="intro-card"><div class="row between"><span class="t">${tl(t, course)}</span>${opts.tts ? html`<button class="btn ghost icon sm" data-say="${t}" data-url="" aria-label="Play">${icon('volume', 18)}</button>` : ''}</div><div class="small muted">${e}</div></div>`)}</div>` : ''}
+      ${g.mistakes?.length ? html`<h3 style="margin:16px 0 8px">Common mistakes</h3><div class="stack">${g.mistakes.map(m => html`<div class="card flat small"><s class="muted">${m.wrong}</s> → <strong>${m.right}</strong><div class="tiny faint">${m.why}</div></div>`)}</div>` : ''}
+      <p class="tiny faint" style="margin-top:10px"><a href="#/grammar/${course.id}/${g.id}">Full topic in Grammar Academy</a></p>`;
   }
 
   function runBlock(b) {
