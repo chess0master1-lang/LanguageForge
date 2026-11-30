@@ -40,17 +40,17 @@ Last reviewed: 2026-11-30. Duolingo facts come from its help pages (“What is S
 
 | | LanguageForge | Duolingo (third-party estimates) |
 |---|---|---|
-| Courses | 305 studiable courses for 318 catalogue languages, all from English | About 40 languages; about 260–280 courses counting every source language (about 40 from English) |
-| Units | 40,915 (of them 1,753 written units in 119 written courses) | Spanish from English about 230–250; most courses fewer |
-| Lessons | 521,634 | Spanish from English about 5,000–6,750 |
+| Courses | 318 studiable courses for 331 catalogue languages, all from English | About 40 languages; about 260–280 courses counting every source language (about 40 from English) |
+| Units | 42,308 (of them 3,147 written units in 148 written courses) | Spanish from English about 230–250; most courses fewer |
+| Lessons | 532,378 | Spanish from English about 5,000–6,750 |
 | Courses with 1,000+ units | 13 (Spanish, French, German, Italian, Portuguese, Russian, Turkish, Ukrainian, Hebrew, Hungarian, Esperanto, Berber, Japanese) | none |
 | Courses with 250+ units | 51 | a handful of the largest |
 
 How the counts are made, so they can be checked: a unit is either a written unit (new words, grammar, dialogue, role-play, reading, writing) or 25 real sentences from Tatoeba at one difficulty band. Every unit has lessons for learning (5 sentences or 6 words each), words in context, listening, speaking, a hands-free audio lesson where audio is possible, writing, reading, review and a unit test; written units add grammar, dialogue and role-play lessons. `courseOutline()` in `js/core/lessons.js` produces the numbers. Duolingo publishes no unit or lesson totals; the figures are community counts and reviews.
 
-What the numbers do not say: sentence units are ordered by an automatic difficulty estimate, not by a teacher; the sentences are human translations but not reviewed for teaching; and the thinnest courses (Hawaiian 6 units, Navajo 7, Zulu 19, Haitian Creole 23, Scottish Gaelic 39, Guarani 39) are much smaller than Duolingo’s courses for the same languages, because Tatoeba has few English-linked sentences for them.
+What the numbers do not say: sentence units are ordered by an automatic difficulty estimate, not by a teacher; the sentences are human translations but not reviewed for teaching; and the thinnest of Duolingo’s languages here (Navajo 15 units, Hawaiian 35, Zulu 36, Haitian Creole 40, Guarani 62, Scottish Gaelic 62) are probably still smaller than Duolingo’s courses for the same languages, because Tatoeba has few English-linked sentences for them. Written units added on 30 November raised them from Navajo 7, Hawaiian 6, Zulu 19, Haitian Creole 23, Guarani 39 and Scottish Gaelic 39.
 
-Duolingo’s languages, LanguageForge units / lessons: Spanish 1,149 / 14,831 · French 1,145 / 14,786 · German 1,145 / 14,773 · Italian 1,144 / 14,764 · Russian 1,143 / 14,762 · Portuguese 1,143 / 14,753 · Turkish 1,136 / 14,699 · Hebrew 1,136 / 14,691 · Ukrainian 1,136 / 14,691 · Hungarian 1,134 / 14,677 · Esperanto 1,134 / 14,677 · Japanese 1,074 / 13,861 · Dutch 819 / 10,558 · Finnish 814 / 10,518 · Polish 579 / 7,440 · Czech 576 / 7,411 · Latin 536 / 6,908 · Arabic 421 / 5,388 · Greek 417 / 5,345 · Swedish 416 / 5,331 · Danish 415 / 5,325 · Romanian 415 / 5,322 · Klingon 400 / 5,200 · Mandarin 394 / 5,015 · Yiddish 367 / 4,700 · Indonesian 353 / 4,519 · Vietnamese 333 / 4,265 · Korean 295 / 3,731 · Hindi 277 / 3,526 · Norwegian 265 / 3,366 · Catalan 142 / 1,771 · Swahili 117 / 1,456 · Irish 103 / 1,267 · Welsh 82 / 990 · Guarani 39 / 505 · Scottish Gaelic 39 / 503 · Haitian Creole 23 / 221 · Zulu 19 / 169 · Navajo 7 / 81 · Hawaiian 6 / 72.
+Duolingo’s languages, LanguageForge units / lessons: Spanish 1,155 / 14,877 · French 1,151 / 14,833 · German 1,149 / 14,805 · Italian 1,149 / 14,804 · Portuguese 1,148 / 14,793 · Russian 1,147 / 14,794 · Ukrainian 1,145 / 14,763 · Turkish 1,144 / 14,763 · Hebrew 1,143 / 14,747 · Hungarian 1,142 / 14,741 · Esperanto 1,141 / 14,733 · Japanese 1,078 / 13,894 · Dutch 826 / 10,614 · Finnish 822 / 10,582 · Polish 586 / 7,496 · Czech 583 / 7,467 · Latin 543 / 6,963 · Arabic 427 / 5,436 · Greek 425 / 5,409 · Swedish 424 / 5,395 · Danish 423 / 5,389 · Romanian 423 / 5,386 · Mandarin 402 / 5,079 · Klingon 400 / 5,200 · Yiddish 374 / 4,755 · Indonesian 361 / 4,583 · Vietnamese 342 / 4,337 · Korean 300 / 3,771 · Hindi 284 / 3,582 · Norwegian 273 / 3,430 · Catalan 157 / 1,888 · Swahili 132 / 1,571 · Irish 118 / 1,383 · Welsh 97 / 1,106 · Scottish Gaelic 62 / 686 · Guarani 62 / 678 · Haitian Creole 40 / 355 · Zulu 36 / 300 · Hawaiian 35 / 297 · Navajo 15 / 143.
 
 ## The 98 complete zero-to-C1 routes
 
@@ -64,6 +64,8 @@ Modern Standard Arabic, Egyptian Arabic, Latin, Spanish, French, Haitian Creole,
 
 It does **not** mean professional review: all authored content is new and awaits native speakers. Sa'idi Arabic, Levantine Arabic, Bhojpuri, Turkmen, Uyghur, Lao, Tok Pisin, Xhosa and Chichewa have written units to C1 but little extra open reading, so they are labelled course-only. Most of the remaining 229 or so languages have too little open, licensed material to reach C1 honestly.
 
+New on 30 November: written A1–C1 courses for Scottish Gaelic, Hawaiian, Guarani, Māori, Breton, Kinyarwanda, Kirundi, Wolof, Lingala, Twi, Setswana, Sesotho, Sepedi, siSwati, Samoan, Tongan, Fijian, Hmong, Tetum, Ilocano, Hiligaynon, Nigerian Pidgin, Papiamento, Jamaican Patois, Mauritian Creole, Antillean Creole, Krio and Cape Verdean Creole, and an A1–A2 course for Navajo. They are new and thinner than the older written courses (15–30 written units each, with little open reading), so they are not counted as complete routes yet.
+
 ## C2 material (68 languages)
 
 Afrikaans, Albanian, Azerbaijani, Belarusian, Bengali, Bulgarian, Cantonese, Catalan, Croatian, Czech, Danish, Dutch, Egyptian Arabic, Esperanto, Estonian, Finnish, French, Galician, German, Greek, Haitian Creole, Hebrew, Hindi, Hungarian, Icelandic, Indonesian, Irish, Italian, Japanese, Javanese, Kazakh, Korean, Latin, Latvian, Levantine Arabic, Lithuanian, Macedonian, Malay, Mandarin Chinese, Marathi, Modern Standard Arabic, Nepali, Norwegian, Persian, Polish, Portuguese, Punjabi, Romanian, Russian, Serbian, Slovak, Slovenian, Spanish, Sundanese, Swahili, Swedish, Tagalog, Tajik, Tamil, Thai, Tok Pisin, Turkish, Ukrainian, Urdu, Uzbek, Vietnamese, Welsh, Yiddish.
@@ -73,10 +75,10 @@ Each has C2 units (register, irony and idiom; formal or literary style), a C2 di
 ## Still missing: languages over 200,000 speakers without a written course
 
 These still have only sentence practice, a self-study route, or nothing yet. They need either more open material or an author with stronger knowledge of the language, so they have not been written yet rather than written badly:
-- Africa: Oromo, Fula, Kinyarwanda / Kirundi, Akan (Twi), Tigrinya, Wolof, Lingala, Tswana, Sesotho, Luganda, Kabyle, Tachelhit
-- Asia: Hokkien, Wu (Shanghainese), Hakka, Sindhi, Maithili, Santali, Konkani, Manipuri, Kashmiri, Tibetan, Ilocano, Hiligaynon, Minangkabau
-- Americas: Guarani, Aymara, Nahuatl
-- Europe: Chechen, Chuvash, Breton, Occitan
+- Africa: Oromo, Fula, Tigrinya, Luganda, Kabyle, Tachelhit
+- Asia: Hokkien, Wu (Shanghainese), Hakka, Sindhi, Maithili, Santali, Konkani, Manipuri, Kashmiri, Tibetan, Minangkabau
+- Americas: Aymara, Nahuatl
+- Europe: Chechen, Chuvash, Occitan
 
 ## Other apps, briefly
 
