@@ -161,6 +161,10 @@ test('store: persistence round trip, migration and API-key exclusion from backup
   assert.throws(() => other.importJSON('{"hello":1}'), /not a LanguageForge backup/);
   const m = migrate({ profile: { name: 'x' }, courses: [] });
   assert.deepEqual(m.courses, {}); assert.equal(m.profile.dailyGoal, 30);
+  const r = migrate({ courses: { slk: { level: 2 } }, tracked: { slv: 20 }, cards: { 'slk|v|dom': { s: 4, courseId: 'slk' } }, log: [{ c: 'slk', card: 'slk|v|dom' }], custom: { 'slk:words': [1] } });
+  assert.deepEqual(r.courses, { sk: { level: 2 } }); assert.deepEqual(r.tracked, { sl: 20 });
+  assert.equal(r.cards['sk|v|dom'].s, 4); assert.equal(r.cards['sk|v|dom'].courseId, 'sk'); assert.equal(r.cards['slk|v|dom'], undefined);
+  assert.equal(r.log[0].c, 'sk'); assert.equal(r.log[0].card, 'sk|v|dom'); assert.deepEqual(r.custom, { 'sk:words': [1] });
 });
 
 test('content: every course is internally consistent', () => {

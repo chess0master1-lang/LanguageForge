@@ -36,8 +36,31 @@ export function migrate(raw) {
   const s = { ...base, ...raw, profile: { ...base.profile, ...(raw.profile || {}) }, ai: { ...base.ai, ...(raw.ai || {}) }, streak: { ...base.streak, ...(raw.streak || {}) } };
   for (const k of ['courses', 'cards', 'days', 'achievements', 'decks', 'custom', 'tracked', 'reading']) if (typeof s[k] !== 'object' || Array.isArray(s[k]) || !s[k]) s[k] = {};
   for (const k of ['log', 'assessments', 'conversations']) if (!Array.isArray(s[k])) s[k] = [];
+  renameCourseIds(s);
   s.version = SCHEMA;
   return s;
+}
+
+// Languages that were first studied under an automatic pack id and later got a full course
+// under their usual code. Progress moves to the new id; nothing is lost.
+export const RENAMED_COURSES = { slk: 'sk', mkd: 'mk', afr: 'af', bel: 'be', glg: 'gl', slv: 'sl', guj: 'gu', bos: 'bs' };
+function renameCourseIds(s) {
+  const to = id => RENAMED_COURSES[id];
+  for (const k of ['courses', 'tracked']) {
+    for (const from of Object.keys(s[k])) if (to(from) && !(to(from) in s[k])) { s[k][to(from)] = s[k][from]; delete s[k][from]; }
+  }
+  for (const key of Object.keys(s.cards)) {
+    const [cid, ...rest] = key.split('|');
+    if (!to(cid)) continue;
+    const nk = [to(cid), ...rest].join('|');
+    if (!(nk in s.cards)) s.cards[nk] = { ...s.cards[key], courseId: to(cid) };
+    delete s.cards[key];
+  }
+  for (const key of Object.keys(s.custom)) {
+    const i = key.indexOf(':'); const cid = i > 0 ? key.slice(0, i) : '';
+    if (to(cid) && !((to(cid) + key.slice(i)) in s.custom)) { s.custom[to(cid) + key.slice(i)] = s.custom[key]; delete s.custom[key]; }
+  }
+  for (const e of s.log) if (e && to(e.c)) { e.c = to(e.c); if (typeof e.card === 'string') e.card = e.card.replace(/^[^|]+/, to); }
 }
 
 export function createStore(store = storage()) {
