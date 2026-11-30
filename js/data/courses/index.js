@@ -125,6 +125,7 @@ import { EXT_C2_F } from './ext-c2-f.js';
 import { EXT_C2_G } from './ext-c2-g.js';
 import { EXT_C2_H } from './ext-c2-h.js';
 import { EXT_C2_I } from './ext-c2-i.js';
+import { EXT_C2_J } from './ext-c2-j.js';
 
 const EXT = { ...EXT_MODERN, ...EXT_SEMITIC };
 
@@ -146,7 +147,7 @@ export function extend(course, x) {
 }
 
 const BASE = [c_mt, c_ba, c_qu, c_ny, c_nds, c_bho, c_tpi, c_fy, c_yue, c_ckb, c_sn, c_ug, c_lo, c_tk, c_su, c_lb, c_yi, c_lat, c_eo, c_as, c_or, c_km, c_mg, c_si, c_mn, c_tt, c_ky, c_kmr, c_ga, c_eu, c_cy, c_tg, c_ht, c_ig, c_ceb, c_so, c_xh, c_zu, c_my, c_ps, c_yo, c_am, c_jv, c_ml, c_kn, c_gu, c_te, c_kk, c_uz, c_sl, c_sq, c_ka, c_gl, c_is, c_be, c_af, c_ne, c_ha, c_mk, c_pa, c_ta, c_et, c_hy, c_lv, c_az, c_lt, c_ca, c_mr, c_hr, c_sk, c_ms, c_bg, c_sr, c_tl, c_th, c_nb, c_da, c_fi, c_hu, c_he, c_cs, c_ro, c_sv, c_sw, c_uk, c_fa, c_vi, c_id, c_ur, c_bn, c_hi, es, fr, de, zh, tr, nl, pl, el, arz, arb, apc, copBoh, copSah, it, pt, syc, grc, hbo, ru, ja, ko];
-export const COURSES = Object.fromEntries(BASE.map(c => [c.id, [EXT[c.id], EXT_ADVANCED[c.id], EXT_C1[c.id], EXT_CJK_RU[c.id], EXT_RU_ARZ_C1[c.id], EXT_C1B[c.id], EXT_JA_KO_C1[c.id], EXT_APC_C1[c.id], EXT_SPEAKING[c.id], EXT_SPEAKING2[c.id], EXT_SPEAKING3[c.id], EXT_C2_A[c.id], EXT_C2_B[c.id], EXT_C2_C[c.id], EXT_C2_D[c.id], EXT_C2_E[c.id], EXT_C2_F[c.id], EXT_C2_G[c.id], EXT_C2_H[c.id], EXT_C2_I[c.id]].reduce((acc, x) => extend(acc, x), c)]));
+export const COURSES = Object.fromEntries(BASE.map(c => [c.id, [EXT[c.id], EXT_ADVANCED[c.id], EXT_C1[c.id], EXT_CJK_RU[c.id], EXT_RU_ARZ_C1[c.id], EXT_C1B[c.id], EXT_JA_KO_C1[c.id], EXT_APC_C1[c.id], EXT_SPEAKING[c.id], EXT_SPEAKING2[c.id], EXT_SPEAKING3[c.id], EXT_C2_A[c.id], EXT_C2_B[c.id], EXT_C2_C[c.id], EXT_C2_D[c.id], EXT_C2_E[c.id], EXT_C2_F[c.id], EXT_C2_G[c.id], EXT_C2_H[c.id], EXT_C2_I[c.id], EXT_C2_J[c.id]].reduce((acc, x) => extend(acc, x), c)]));
 export const getCourse = id => COURSES[id] || null;
 export { LEVELS, TEXT_LEVELS, levelIndex, lookupWord } from './_make.js';
 
