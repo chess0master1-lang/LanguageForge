@@ -111,7 +111,7 @@ export const CATALOG = [
   L('bg', 'Bulgarian', 'bul', 'Indo-European › Slavic', 'Bulgaria', 'cyrillic', 'living'),
   L('sr', 'Serbian', 'srp', 'Indo-European › Slavic', 'Serbia', 'cyrillic', 'living'),
   L('hr', 'Croatian', 'hrv', 'Indo-European › Slavic', 'Croatia', 'latin', 'living'),
-  L('el', 'Greek (Modern)', 'ell', 'Indo-European › Hellenic', 'Greece, Cyprus', 'greek', 'living'),
+  L('el', 'Greek (Modern)', 'ell', 'Indo-European › Hellenic', 'Greece, Cyprus', 'greek', 'living', { tier: 'structured', course: 'el', endonym: 'Ελληνικά' }),
   L('hy', 'Armenian', 'hye', 'Indo-European › Armenian', 'Armenia', 'armenian', 'living'),
   L('fa', 'Persian (Farsi)', 'pes', 'Indo-European › Iranian', 'Iran', 'arabic', 'living'),
   L('ckb', 'Central Kurdish (Sorani)', 'ckb', 'Indo-European › Iranian', 'Iraq, Iran', 'arabic', 'living'),
