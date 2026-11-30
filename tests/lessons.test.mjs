@@ -237,3 +237,16 @@ test('jump test: 20 hint-free questions from earlier sections; 80% moves the lea
   assert.equal(Ls.nextLesson(st, c).unit, outline.sections[i].units[0].unit.n, 'after passing, the next lesson is the first of the section');
   assert.equal(Ls.buildJumpTest(st, c, 0).jump, null, 'no test for the first section');
 });
+
+test('lessons: every lesson of every written course builds real, null-free exercises', () => {
+  const st = fresh();
+  let n = 0;
+  // Written units only: other tests load big sentence packs into COURSES, whose units are checked separately.
+  for (const c of Object.values(COURSES)) for (const u of c.units.filter(x => !x.corpus)) for (const l of Ls.unitLessons(c, u)) {
+    if (l.kind === 'audio') continue;
+    const items = Ls.buildUnitLesson(st, c, l.id, { tts: true }).blocks.flatMap(b => b.items);
+    assert.ok(items.length && items.every(Boolean), `${c.id} ${l.id} (${l.title})`);
+    n++;
+  }
+  assert.ok(n > 9000, `${n} lessons`);
+});

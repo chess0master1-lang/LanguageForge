@@ -36,7 +36,11 @@ function index(course) {
   const share = (list, kind) => {
     const out = new Map();
     const byLevel = {};
-    for (const x of list || []) (byLevel[x.level] = byLevel[x.level] || []).push(x);
+    for (const x of list || []) {
+      // Material tied to a unit (dialogues with u:) goes to that unit; the rest is shared over the units of its level.
+      if (x.u != null && course.units.some(u => u.n === x.u && !u.corpus)) { if (!out.has(x.u)) out.set(x.u, []); out.get(x.u).push(x); continue; }
+      (byLevel[x.level] = byLevel[x.level] || []).push(x);
+    }
     for (const [lvl, xs] of Object.entries(byLevel)) {
       const us = unitsAt(lvl);
       if (!us.length) continue;
@@ -240,7 +244,12 @@ export function buildUnitLesson(state, course, lessonId, opts = {}) {
   const isCorpus = sentences.length && !words.length;
   const pool = isCorpus ? sentences : words;
   const examples = words.filter(v => v.ex).map(v => ({ t: v.ex[0], en: v.ex[1], tr: null, lvl: levelIndex(v.lvl || 'A1') }));
-  const speakable = isCorpus ? sentences.map(asSentence) : [...examples, ...course.grammar.filter(g => g.u === unit.n).flatMap(g => (g.examples || []).map(([t, e]) => ({ t, en: X.splitGloss(e).en, tr: X.splitGloss(e).tr })))];
+  const fromGloss = (t, e) => ({ t, en: X.splitGloss(e).en, tr: X.splitGloss(e).tr, lvl: levelIndex(unit.level) });
+  // Speaking material: the unit's example sentences, grammar examples and dialogue lines; the words themselves if
+  // nothing longer exists.
+  let speakable = isCorpus ? sentences.map(asSentence) : [...examples, ...course.grammar.filter(g => g.u === unit.n).flatMap(g => (g.examples || []).map(([t, e]) => fromGloss(t, e))),
+    ...(ix.dialogues.get(unit.n) || []).flatMap(d => d.lines.map(([, t, e]) => fromGloss(t, e)))];
+  if (!speakable.length) speakable = words.map(v => ({ t: v.t, en: String(v.g).split(';')[0], tr: v.tr || null, lvl: levelIndex(v.lvl || unit.level) }));
 
   switch (lesson.kind) {
     case 'audio': break; // played by the audio view (js/views/audio.js), not as exercises
