@@ -34,7 +34,7 @@ export const CATALOG = [
   L('apc-sy', 'Syrian Arabic', 'apc', 'Afro-Asiatic › Semitic', 'Syria', 'arabic', 'dialect', { group: 'Arabic', parent: 'apc' }),
   L('apc-ps', 'Palestinian Arabic', 'apc', 'Afro-Asiatic › Semitic', 'Palestine', 'arabic', 'dialect', { group: 'Arabic', parent: 'apc' }),
   L('apc-jo', 'Jordanian Arabic', 'apc', 'Afro-Asiatic › Semitic', 'Jordan', 'arabic', 'dialect', { group: 'Arabic', parent: 'apc' }),
-  L('acm', 'Iraqi (Mesopotamian) Arabic', 'acm', 'Afro-Asiatic › Semitic', 'Iraq', 'arabic', 'dialect', { group: 'Arabic' }),
+  L('acm', 'Iraqi (Mesopotamian) Arabic', 'acm', 'Afro-Asiatic › Semitic', 'Iraq', 'arabic', 'dialect', { group: 'Arabic', tier: 'structured', course: 'acm', endonym: 'عراقي', note: 'Baghdadi variety (Muslim gilit). Starts at A1; written units currently reach B1.' }),
   L('afb', 'Gulf Arabic', 'afb', 'Afro-Asiatic › Semitic', 'Arabian Gulf', 'arabic', 'dialect', { group: 'Arabic' }),
   L('ars', 'Najdi Arabic (Saudi)', 'ars', 'Afro-Asiatic › Semitic', 'Saudi Arabia', 'arabic', 'dialect', { group: 'Arabic' }),
   L('acw', 'Hijazi Arabic (Saudi)', 'acw', 'Afro-Asiatic › Semitic', 'Saudi Arabia', 'arabic', 'dialect', { group: 'Arabic' }),
