@@ -322,3 +322,9 @@ test('streak: state, milestones, automatic freeze and calendar reminder', async 
   assert.equal(earnFreezes(s, now), 1);
   assert.match(reminderICS({ hour: 7, minute: 30 }), /DTSTART:\d{8}T073000[\s\S]*RRULE:FREQ=DAILY/);
 });
+
+test('store: every renamed course id points at a real catalog entry', async () => {
+  const { RENAMED_COURSES } = await import('../js/core/store.js');
+  const { byId } = await import('../js/data/catalog.js');
+  for (const [from, to] of Object.entries(RENAMED_COURSES)) assert.ok(byId[to] && byId[to].tier === 'structured', `${from} → ${to} has no structured course`);
+});

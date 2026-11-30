@@ -43,7 +43,7 @@ export function migrate(raw) {
 
 // Languages that were first studied under an automatic pack id and later got a full course
 // under their usual code. Progress moves to the new id; nothing is lost.
-export const RENAMED_COURSES = { slk: 'sk', mkd: 'mk', afr: 'af', bel: 'be', glg: 'gl', slv: 'sl', guj: 'gu', bos: 'bs' };
+export const RENAMED_COURSES = { slk: 'sk', mkd: 'mk', afr: 'af', bel: 'be', glg: 'gl', slv: 'sl', guj: 'gu', jav: 'jv' };
 function renameCourseIds(s) {
   const to = id => RENAMED_COURSES[id];
   for (const k of ['courses', 'tracked']) {
