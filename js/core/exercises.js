@@ -266,7 +266,7 @@ export function talkExercise(course, level, { rnd = Math.random } = {}) {
   if (c2Texts.length && rnd() < 0.5) {
     const t = c2Texts[Math.floor(rnd() * c2Texts.length)], kind = t.kind || '';
     basedOn = t.title;
-    prompt = /fiction|story/i.test(kind)
+    prompt = /fiction|story|novel/i.test(kind)
       ? `Retell the story “${t.title}” in your own words from another character’s point of view, then say what it made you think about.`
       : /poem|verse|letter|song|classic/i.test(kind)
         ? `Explain in your own words what “${t.title}” says and how it says it (images, figures of speech, word order), then say whether it still speaks to people today.`
