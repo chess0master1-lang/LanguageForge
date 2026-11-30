@@ -186,6 +186,7 @@ export const CATALOG = [
   L('ms', 'Malay', 'zsm', 'Austronesian', 'Malaysia, Brunei', 'latin', 'living', { tier: 'structured', course: 'ms' }),
   L('tl', 'Tagalog', 'tgl', 'Austronesian', 'Philippines', 'latin', 'living', { tier: 'structured', course: 'tl' }),
   L('ceb', 'Cebuano', 'ceb', 'Austronesian › Philippine', 'Visayas, Mindanao (Philippines)', 'latin', 'living', { endonym: 'Sinugbuanong Binisaya' , tier: 'structured', course: 'ceb' }),
+  L('tpi', 'Tok Pisin', 'tpi', 'Creole › English-based', 'Papua New Guinea', 'latin', 'living', { endonym: 'Tok Pisin' , tier: 'structured', course: 'tpi' }),
   L('haw', 'Hawaiian', 'haw', 'Austronesian', 'Hawaiʻi', 'latin', 'endangered'),
   L('mi', 'Māori', 'mri', 'Austronesian', 'Aotearoa New Zealand', 'latin', 'living'),
   L('mg', 'Malagasy', 'plt', 'Austronesian', 'Madagascar', 'latin', 'living', { tier: 'structured', course: 'mg' }),
