@@ -14,7 +14,7 @@ Last reviewed: 2026-11-30. Competitor features are taken from what those product
 | # | Metric | LanguageForge | Duolingo Max | Winner |
 |---|---|---|---|---|
 | 1 | Languages you can study | 313, incl. classical, liturgical and endangered | about 40 | **LanguageForge** |
-| 2 | Courses with written lessons to C1 | 51 languages (list below), plus 9 more with a self-study route | a few large courses reach about B2 | **LanguageForge** |
+| 2 | Courses with written lessons to C1 | 72 languages with a complete route (list below), 3 more course-only, 8 more with a self-study route | a few large courses reach about B2 | **LanguageForge** |
 | 3 | Price | Free, no ads | Subscription | **LanguageForge** |
 | 4 | Privacy and offline use | No account. Data stays on the device. Works offline | Account; partly offline | **LanguageForge** |
 | 5 | Grammar teaching | Every unit has explanations, drills and common mistakes, up to C1 | Short tips; Max explains individual answers | **LanguageForge** |
@@ -32,9 +32,9 @@ Last reviewed: 2026-11-30. Competitor features are taken from what those product
 
 **Total: LanguageForge 9 wins, 2 ties, Duolingo 5 wins.** Speaking (#9) is counted as a LanguageForge win on structured practice volume only. On spoken interaction and scoring (#12, #13), Duolingo wins.
 
-## The 51 complete zero-to-C1 routes
+## The 72 complete zero-to-C1 routes
 
-Modern Standard Arabic, Egyptian Arabic, Spanish, French, Italian, Portuguese, German, Dutch, Afrikaans, Swedish, Norwegian, Danish, Romanian, Catalan, Russian, Ukrainian, Polish, Czech, Slovak, Bulgarian, Macedonian, Serbian, Croatian, Greek, Armenian, Persian, Hindi, Urdu, Bengali, Punjabi, Marathi, Nepali, Tamil, Hebrew, Hausa, Turkish, Azerbaijani, Finnish, Estonian, Hungarian, Lithuanian, Latvian, Mandarin, Japanese, Korean, Vietnamese, Thai, Indonesian, Malay, Tagalog and Swahili.
+Modern Standard Arabic, Egyptian Arabic, Spanish, French, Italian, Portuguese, Galician, German, Dutch, Afrikaans, Swedish, Norwegian, Danish, Icelandic, Romanian, Catalan, Russian, Ukrainian, Belarusian, Polish, Czech, Slovak, Slovenian, Bulgarian, Macedonian, Serbian, Croatian, Greek, Armenian, Georgian, Albanian, Persian, Pashto, Hindi, Urdu, Bengali, Punjabi, Gujarati, Marathi, Nepali, Tamil, Telugu, Kannada, Malayalam, Hebrew, Amharic, Somali, Hausa, Yoruba, Igbo, Zulu, Swahili, Turkish, Azerbaijani, Kazakh, Uzbek, Finnish, Estonian, Hungarian, Lithuanian, Latvian, Mandarin, Japanese, Korean, Burmese, Vietnamese, Thai, Indonesian, Javanese, Malay, Tagalog and Cebuano.
 
 “Complete” means four things are all in place:
 - written units from A1 to C1
@@ -42,7 +42,7 @@ Modern Standard Arabic, Egyptian Arabic, Spanish, French, Italian, Portuguese, G
 - reading material: a sizeable Wikipedia or a graded C1 sentence band
 - a real sentence pack
 
-It does **not** mean professional review: all authored content is new and awaits native speakers. Levantine Arabic has written units to C1 but little extra reading. Most of the remaining 250 or so languages have too little open, licensed material to reach C1 honestly.
+It does **not** mean professional review: all authored content is new and awaits native speakers. Levantine Arabic, Sa'idi Arabic and Xhosa have written units to C1 but little extra reading, so they are labelled course-only. Most of the remaining 230 or so languages have too little open, licensed material to reach C1 honestly.
 
 ## Other apps, briefly
 
