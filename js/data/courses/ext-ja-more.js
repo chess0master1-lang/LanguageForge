@@ -1,0 +1,70 @@
+// Japanese units 14–18: existence and the polite past, な-adjectives and comparisons, wanting and counters,
+// permission / prohibition and ～ている, and giving and receiving. Written in kana with spaces between phrases, as in
+// the rest of the beginner course; romaji uses ō / ū for long vowels.
+// Authored for LanguageForge (original examples); pending native-speaker review.
+import { V } from './_make.js';
+
+const ja = {
+  units: [
+    { n: 14, level: 'A1', title: 'There is: いる / ある, and the past', goal: 'Say where people and things are and talk about the past politely.', can: ['Use います for people and animals, あります for things', 'Say X に Y が あります', 'Use ました and ませんでした'] },
+    { n: 15, level: 'A2', title: 'な-adjectives and comparisons', goal: 'Describe things with な-adjectives and compare them.', can: ['Use きれいな, しずかな, ゆうめいな', 'Compare with A は B より …', 'Say the most with いちばん'] },
+    { n: 16, level: 'A2', title: 'Wanting & counting', goal: 'Say what you want and count things.', can: ['Use ～たい (want to do) and ほしい (want a thing)', 'Count with ひとつ, ふたつ…', 'Count people and long objects: ～にん, ～ほん'] },
+    { n: 17, level: 'B1', title: 'May I…? Must not… and ～ている', goal: 'Ask permission, state rules and describe ongoing states.', can: ['Ask ～ても いいですか', 'Say ～ては いけません', 'Use ～ています for actions in progress and states'] },
+    { n: 18, level: 'B1', title: 'Giving & receiving', goal: 'Talk about gifts and favours.', can: ['Use あげる, くれる, もらう', 'Thank with ～て くれて ありがとう', 'Ask for favours with ～て もらえますか'] },
+  ],
+  vocab: [
+    V('います', 'there is; is (people, animals)', 'v', 'grammar', 14, { tr: 'imasu' }), V('あります', 'there is; is (things, plants)', 'v', 'grammar', 14, { tr: 'arimasu' }),
+    V('つくえ', 'desk', 'n', 'home', 14, { tr: 'tsukue' }),
+    V('うえ', 'on; above', 'n', 'grammar', 14, { tr: 'ue' }), V('した', 'under; below', 'n', 'grammar', 14, { tr: 'shita' }), V('なか', 'inside', 'n', 'grammar', 14, { tr: 'naka' }),
+    V('ました', 'did (polite past ending)', 'part', 'grammar', 14, { tr: 'mashita' }), V('ませんでした', 'did not (polite past negative)', 'part', 'grammar', 14, { tr: 'masen deshita' }),
+    V('きれい', 'pretty; clean (な-adjective)', 'adj', 'essentials', 15, { tr: 'kirei' }), V('しずか', 'quiet (な-adjective)', 'adj', 'essentials', 15, { tr: 'shizuka' }),
+    V('ゆうめい', 'famous (な-adjective)', 'adj', 'essentials', 15, { tr: 'yūmei' }), V('べんり', 'convenient (な-adjective)', 'adj', 'essentials', 15, { tr: 'benri' }),
+    V('げんき', 'healthy; lively (な-adjective)', 'adj', 'essentials', 15, { tr: 'genki' }), V('より', 'than', 'part', 'grammar', 15, { tr: 'yori' }),
+    V('ほう', 'side; the one that … (in comparisons)', 'n', 'grammar', 15, { tr: 'hō' }), V('いちばん', 'the most; number one', 'adv', 'grammar', 15, { tr: 'ichiban' }),
+    V('ほしい', 'want (a thing)', 'adj', 'grammar', 16, { tr: 'hoshii' }), V('たい', 'want to (verb stem + たい)', 'part', 'grammar', 16, { tr: '-tai' }),
+    V('ひとつ', 'one (thing)', 'num', 'numbers', 16, { tr: 'hitotsu' }), V('ふたつ', 'two (things)', 'num', 'numbers', 16, { tr: 'futatsu' }), V('みっつ', 'three (things)', 'num', 'numbers', 16, { tr: 'mittsu' }),
+    V('ひとり', 'one person', 'num', 'numbers', 16, { tr: 'hitori' }), V('ふたり', 'two people', 'num', 'numbers', 16, { tr: 'futari' }), V('さんにん', 'three people', 'num', 'numbers', 16, { tr: 'sannin' }),
+    V('いっぽん', 'one (long thin object)', 'num', 'numbers', 16, { tr: 'ippon' }), V('いくつ', 'how many (things)', 'adv', 'numbers', 16, { tr: 'ikutsu' }),
+    V('しゃしん', 'photo', 'n', 'leisure', 17, { tr: 'shashin' }), V('とる', 'to take (a photo)', 'v', 'leisure', 17, { tr: 'toru' }), V('すう', 'to smoke', 'v', 'health', 17, { tr: 'sū' }),
+    V('すんで います', 'live (be living)', 'phrase', 'home', 17, { tr: 'sunde imasu' }), V('けっこん して います', 'be married', 'phrase', 'family', 17, { tr: 'kekkon shite imasu' }),
+    V('しって います', 'know (be knowing)', 'phrase', 'essentials', 17, { tr: 'shitte imasu' }), V('だめ', 'no good; not allowed', 'adj', 'essentials', 17, { tr: 'dame' }),
+    V('あげる', 'to give (to someone else)', 'v', 'social', 18, { tr: 'ageru' }), V('くれる', 'to give (to me / my group)', 'v', 'social', 18, { tr: 'kureru' }),
+    V('もらう', 'to receive', 'v', 'social', 18, { tr: 'morau' }), V('プレゼント', 'present; gift', 'n', 'social', 18, { tr: 'purezento' }), V('たんじょうび', 'birthday', 'n', 'social', 18, { tr: 'tanjōbi' }),
+    V('てつだう', 'to help', 'v', 'social', 18, { tr: 'tetsudau' }), V('おしえる', 'to teach; to tell', 'v', 'social', 18, { tr: 'oshieru' }),
+  ],
+  grammar: [
+    { id: 'ja-iru-aru-past', u: 14, level: 'A1', title: 'いる / ある and the polite past', summary: 'People and animals います, things あります: つくえの うえに ほんが あります. Past: ～ました / ～ませんでした.',
+      body: ['**います** (iru) for living things that move — people, animals; **あります** (aru) for objects and plants.', 'Location sentences: **place に thing が あります**: *つくえの うえに ほんが あります* (there is a book on the desk). Or **thing は place に あります**: *ほんは つくえの うえに あります* (the book is on the desk).', '**Polite past**: change ～ます to **～ました**, ～ません to **～ませんでした**: *いきました* (went), *たべませんでした* (did not eat). です becomes でした.'],
+      examples: [['こうえんに いぬが います。', 'kōen ni inu ga imasu — There is a dog in the park.'], ['きのう ともだちと えいがを みました。', 'kinō tomodachi to eiga o mimashita — Yesterday I watched a film with a friend.'], ['あさごはんを たべませんでした。', 'asagohan o tabemasen deshita — I didn’t eat breakfast.']],
+      mistakes: [{ wrong: 'いぬが あります', right: 'いぬが います', why: 'Animals take います.' }],
+      drills: [{ p: 'There is a cat: ねこが ___', a: ['います', 'imasu'] }, { p: 'There is a book: ほんが ___', a: ['あります', 'arimasu'] }, { p: 'went (polite): いき___', a: ['ました', 'mashita'] }, { p: 'did not eat (polite): たべ___', a: ['ませんでした', 'masen deshita', 'masendeshita'] }] },
+    { id: 'ja-na-adj-compare', u: 15, level: 'A2', title: 'な-adjectives and comparisons', summary: 'きれいな へや (a pretty room); A は B より ～です; A と B と どちらが ～ですか — A の ほうが ～です; いちばん.',
+      body: ['**な-adjectives** take な before a noun: *しずかな まち* (a quiet town), *ゆうめいな ひと*. At the end of a sentence use です: *この まちは しずかです*. Negative: *しずかじゃ ありません*. Note: *きれい* and *きらい* end in い but are な-adjectives.', '**Comparing two**: *A は B より 大きいです* (A is bigger than B). Question: *A と B と どちらが いいですか* — answer *A の ほうが いいです*.', '**Superlative**: *いちばん*: *にほんで いちばん たかい やま* (the highest mountain in Japan).'],
+      examples: [['この へやは あの へやより しずかです。', 'kono heya wa ano heya yori shizuka desu — This room is quieter than that room.'], ['ふじさんは にほんで いちばん たかい やまです。', 'Fujisan wa Nihon de ichiban takai yama desu — Mount Fuji is the highest mountain in Japan.']],
+      mistakes: [{ wrong: 'きれい へや', right: 'きれいな へや', why: 'な-adjectives need な before a noun.' }, { wrong: 'きれくない', right: 'きれいじゃ ない', why: 'きれい is a な-adjective, so its negative is じゃ ない.' }],
+      drills: [{ p: 'a quiet town: しずか___ まち', a: ['な', 'na'] }, { p: 'A is bigger than B: A は B ___ おおきいです', a: ['より', 'yori'] }, { p: 'the most: ___', a: ['いちばん', 'ichiban'] }] },
+    { id: 'ja-tai-counters', u: 16, level: 'A2', title: 'Wanting (～たい, ほしい) and counters', summary: 'stem + たい = want to do (たべたい); thing が ほしい = want a thing; counters: ～つ, ～にん, ～ほん.',
+      body: ['**～たい**: verb ます-stem + たい: *たべます → たべたい* (want to eat), *いきたいです* (I want to go). It conjugates like an い-adjective: *たべたくない* (don’t want to eat).', '**ほしい**: *thing が ほしい*: *あたらしい くるまが ほしいです* (I want a new car). Both are used for the speaker; for others use *～たがって います*.', '**Counters**: general things *ひとつ, ふたつ, みっつ, よっつ, いつつ…*; people *ひとり, ふたり, さんにん, よにん*; long thin objects *いっぽん, にほん, さんぼん*; flat objects *いちまい, にまい*. The counter follows the noun and particle: *りんごを ふたつ ください*.'],
+      examples: [['なつやすみに おきなわへ いきたいです。', 'natsuyasumi ni Okinawa e ikitai desu — I want to go to Okinawa in the summer holidays.'], ['ビールを にほん ください。', 'bīru o nihon kudasai — Two bottles of beer, please.'], ['きょうだいは ふたり います。', 'kyōdai wa futari imasu — I have two siblings.']],
+      mistakes: [{ wrong: 'にひと', right: 'ふたり', why: '“Two people” is irregular: ふたり.' }],
+      drills: [{ p: 'want to eat: たべ___', a: ['たい', 'tai'] }, { p: 'two people: ___', a: ['ふたり', 'futari'] }, { p: 'one thing: ___', a: ['ひとつ', 'hitotsu'] }, { p: 'I want a car: くるまが ___ です', a: ['ほしい', 'hoshii'] }] },
+    { id: 'ja-temo-tewa-teiru', u: 17, level: 'B1', title: 'Permission, prohibition and ～ている', summary: '～ても いいですか (may I…?); ～ては いけません (must not); ～ています for ongoing actions and resulting states.',
+      body: ['**Permission**: て-form + **も いいですか**: *しゃしんを とっても いいですか* (may I take a photo?). Answer: *ええ、いいですよ* / *すみません、ちょっと…*.', '**Prohibition**: て-form + **は いけません**: *ここで たばこを すっては いけません* (you must not smoke here). Casual: *～ちゃ だめ*.', '**～ています**: an action in progress (*いま ごはんを たべて います* — I’m eating now) or a lasting state after a change: *けっこん して います* (be married), *とうきょうに すんで います* (live in Tokyo), *しって います* (know).'],
+      examples: [['ここで しゃしんを とっても いいですか。', 'koko de shashin o totte mo ii desu ka — May I take photos here?'], ['あねは おおさかに すんで います。', 'ane wa Ōsaka ni sunde imasu — My older sister lives in Osaka.']],
+      mistakes: [{ wrong: 'けっこん します (to mean “I am married”)', right: 'けっこん して います', why: 'A lasting state uses ～ています; けっこん します means “will marry”.' }],
+      drills: [{ p: 'May I take (a photo)? とって ___ いいですか', a: ['も', 'mo'] }, { p: 'You must not smoke: すって ___ いけません', a: ['は', 'wa', 'ha'] }, { p: 'I live in Tokyo: とうきょうに すんで ___', a: ['います', 'imasu'] }] },
+    { id: 'ja-giving-receiving', u: 18, level: 'B1', title: 'Giving and receiving: あげる, くれる, もらう', summary: 'I give → あげる; someone gives me → くれる; I receive → もらう. With the て-form they describe favours.',
+      body: ['**あげる**: giving away from the speaker’s side: *わたしは ともだちに ほんを あげました*.', '**くれる**: someone gives **to me or my group**: *ともだちが わたしに ほんを くれました*.', '**もらう**: receiving: *わたしは ともだちに / から ほんを もらいました*.', 'With **て-form** they describe favours: *てつだって くれて ありがとう* (thanks for helping me), *しゅくだいを おしえて もらいました* (I got someone to explain the homework), *～て もらえますか* (could you … for me?).'],
+      examples: [['たんじょうびに ははが とけいを くれました。', 'tanjōbi ni haha ga tokei o kuremashita — My mother gave me a watch for my birthday.'], ['ちょっと てつだって もらえますか。', 'chotto tetsudatte moraemasu ka — Could you help me a bit?']],
+      mistakes: [{ wrong: 'ともだちが わたしに ほんを あげました', right: 'ともだちが わたしに ほんを くれました', why: 'Giving to me uses くれる.' }],
+      drills: [{ p: 'My friend gave me a book: ともだちが ほんを ___', a: ['くれました', 'kuremashita'] }, { p: 'I received a book: ほんを ___', a: ['もらいました', 'moraimashita'] }, { p: 'Thanks for helping me: てつだって ___ ありがとう', a: ['くれて', 'kurete'] }] },
+  ],
+  dialogues: [
+    { u: 14, level: 'A1', title: 'Where is it?', lines: [['A', 'すみません、トイレは どこに ありますか。', 'sumimasen, toire wa doko ni arimasu ka — Excuse me, where is the toilet?'], ['B', 'エレベーターの となりに あります。', 'erebētā no tonari ni arimasu — It’s next to the lift.'], ['A', 'ありがとう ございます。', 'arigatō gozaimasu — Thank you very much.']],
+      qs: [{ q: 'Where is the toilet?', a: ['next to the lift', 'next to the elevator', 'beside the lift', 'beside the elevator'] }] },
+    { u: 17, level: 'B1', title: 'At the museum', lines: [['A', 'ここで しゃしんを とっても いいですか。', 'koko de shashin o totte mo ii desu ka — May I take photos here?'], ['B', 'すみません、なかでは とっては いけません。', 'sumimasen, naka de wa totte wa ikemasen — Sorry, you must not take photos inside.'], ['A', 'そとは いいですか。', 'soto wa ii desu ka — Is it OK outside?'], ['B', 'ええ、そとは だいじょうぶです。', 'ee, soto wa daijōbu desu — Yes, outside is fine.']],
+      qs: [{ q: 'Can A take photos inside?', a: ['no', 'not inside'] }, { q: 'Where can A take photos?', a: ['outside', 'soto'] }] },
+  ],
+};
+
+export const EXT_JA_MORE = { ja };
