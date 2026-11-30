@@ -12,7 +12,7 @@ const CAT = {
   1.0: ['es', 'fr', 'it', 'pt', 'nl', 'ro', 'ca', 'sv', 'nb', 'da'],
   1.25: ['de', 'id', 'ms', 'sw'],
   1.6: ['ru', 'uk', 'pl', 'cs', 'el', 'he', 'tr', 'fa', 'hi', 'ur', 'bn', 'vi', 'th', 'fi', 'hu', 'hy', 'ka', 'am', 'tl'],
-  2.9: ['arb', 'arz', 'apc', 'acm', 'ary', 'aeb', 'afb', 'zh', 'yue', 'ja', 'ko'],
+  2.9: ['arb', 'arz', 'apc', 'acm', 'ary', 'aeb', 'afb', 'acw', 'ars', 'zh', 'yue', 'ja', 'ko'],
 };
 export function difficulty(courseId) {
   for (const [f, ids] of Object.entries(CAT)) if (ids.includes(courseId)) return { factor: Number(f), basis: 'FSI category (English-speaking learner)' };
@@ -22,9 +22,9 @@ export function difficulty(courseId) {
 
 const FAMILIES = [
   { ids: ['es', 'fr', 'it', 'pt', 'ro', 'ca'], factor: 0.7, why: 'shared Romance vocabulary and grammar' },
-  { ids: ['arz', 'arb', 'apc', 'acm', 'ary', 'aeb', 'afb'], factor: 0.6, why: 'shared Arabic roots, morphology and script' },
+  { ids: ['arz', 'arb', 'apc', 'acm', 'ary', 'aeb', 'afb', 'acw', 'ars'], factor: 0.6, why: 'shared Arabic roots, morphology and script' },
   { ids: ['cop-boh', 'cop-sah'], factor: 0.5, why: 'dialects of one language with parallel grammar' },
-  { ids: ['arb', 'arz', 'apc', 'acm', 'ary', 'aeb', 'afb', 'hbo', 'syc'], factor: 0.85, why: 'Semitic root-and-pattern morphology' },
+  { ids: ['arb', 'arz', 'apc', 'acm', 'ary', 'aeb', 'afb', 'acw', 'ars', 'hbo', 'syc'], factor: 0.85, why: 'Semitic root-and-pattern morphology' },
   { ids: ['grc', 'cop-boh', 'cop-sah'], factor: 0.9, why: 'Coptic’s Greek-derived alphabet and many Greek loanwords' },
 ];
 
