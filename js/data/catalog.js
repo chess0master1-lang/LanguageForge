@@ -208,6 +208,7 @@ export const CATALOG = [
   L('tw', 'Twi (Akan)', 'twi', 'Niger-Congo › Kwa', 'Ghana', 'latin', 'living', { tier: 'structured', course: 'tw', endonym: 'Twi' }),
   L('tn', 'Setswana', 'tsn', 'Niger-Congo › Bantu', 'Botswana, South Africa', 'latin', 'living', { tier: 'structured', course: 'tn', endonym: 'Setswana' }),
   L('st', 'Sesotho', 'sot', 'Niger-Congo › Bantu', 'Lesotho, South Africa', 'latin', 'living', { tier: 'structured', course: 'st', endonym: 'Sesotho' }),
+  L('nso', 'Sepedi (Northern Sotho)', 'nso', 'Niger-Congo › Bantu', 'South Africa', 'latin', 'living', { tier: 'structured', course: 'nso', endonym: 'Sepedi' }),
   L('rw', 'Kinyarwanda', 'kin', 'Niger-Congo › Bantu', 'Rwanda', 'latin', 'living', { tier: 'structured', course: 'rw', endonym: 'Ikinyarwanda' }),
   L('qu', 'Quechua (Southern)', 'quz', 'Quechuan', 'Andes', 'latin', 'living', { tier: 'structured', course: 'qu' }),
   L('gn', 'Guarani (Paraguayan)', 'gug', 'Tupian', 'Paraguay', 'latin', 'living', { tier: 'structured', course: 'gn', endonym: 'Avañe’ẽ' }),
