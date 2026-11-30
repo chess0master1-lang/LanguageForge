@@ -41,7 +41,7 @@ export function recordAnswer(state, ex, result, now = Date.now()) {
   const correct = result.verdict === 'correct' || result.verdict === 'accent' || result.verdict === 'close';
   const outcome = result.verdict === 'correct' ? 1 : correct ? 0.7 : 0;
   if (ex.cardId) {
-    const prev = state.cards[ex.cardId] || { ...newCard(now), courseId: ex.courseId, kind: ex.cardKind, ref: ex.cardRef };
+    const prev = state.cards[ex.cardId] || { ...newCard(now), courseId: ex.courseId, kind: ex.cardKind, ref: ex.cardRef, ...(ex.cardExtra || {}) };
     const fast = result.ms && result.ms < 3500 && prev.state === 'review';
     const g = result.self ?? toRating(result.verdict, { hinted: result.hinted, fast });
     state.cards[ex.cardId] = { ...review(prev, g, now), courseId: ex.courseId, kind: ex.cardKind, ref: ex.cardRef };

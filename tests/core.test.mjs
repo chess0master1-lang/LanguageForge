@@ -270,3 +270,20 @@ test('lessons: remediation block targets the most frequent recent error and cons
   s.courses.es.errors = [{ t: now, cat: 'inflection' }];
   assert.ok(!buildDailyLesson(s, c, 30, { rnd: rng(3), now }).blocks.some(b => b.id === 'remedial'));
 });
+
+test('saved reading words: introduced in lessons, stored with context, rebuilt for review', () => {
+  const c = COURSES.es; const s = defaultState(); ensureCourse(s, 'es');
+  s.custom['es:words'] = [{ t: 'desarrollo', g: 'development', ctx: 'El desarrollo económico fue rápido.', src: 'Wiktionary' }, { t: 'ley', g: 'law', form: 'leyes', ctx: 'Las leyes cambiaron en 1990.' }];
+  const L = buildDailyLesson(s, c, 30, { rnd: rng(5) });
+  const b = L.blocks.find(x => x.id === 'personal');
+  assert.ok(b, 'personal block');
+  const cloze = b.items.find(x => x.type === 'cloze' && x.cardRef === 'ley');
+  assert.ok(cloze && cloze.prompt.includes('_____') && cloze.answer.includes('leyes'));
+  recordAnswer(s, cloze, { verdict: 'correct', ms: 3000 });
+  const card = s.cards[cloze.cardId];
+  assert.equal(card.p.ctx, 'Las leyes cambiaron en 1990.');
+  card.due = 0; card.state = 'review';
+  const ex = exerciseForCard(c, cloze.cardId, card, { rnd: rng(1) });
+  assert.ok(ex && ex.cardKind === 'p');
+  assert.ok(!buildDailyLesson(s, c, 30, { rnd: rng(5) }).blocks.find(x => x.id === 'personal')?.items.some(x => x.cardRef === 'ley'));
+});

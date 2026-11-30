@@ -1,5 +1,5 @@
 import { html, icon, tl, toast } from '../lib/dom.js';
-import { store, S, go, tierTag, ceilingTag } from '../app.js';
+import { store, S, go, tierTag, ceilingTag, readinessTag, c1Readiness } from '../app.js';
 import { CATALOG, TIERS, KINDS, facets, searchCatalog } from '../data/catalog.js';
 import { COURSES } from '../data/courses/index.js';
 import { ensureCourse } from '../core/learner.js';
@@ -54,7 +54,7 @@ export default function library(el) {
           return html`<label class="list-item" style="cursor:pointer">
             <input type="checkbox" data-pick="${l.id}" ${sel.has(l.id) || mine ? 'checked' : ''} ${mine ? 'disabled' : ''} aria-label="Select ${l.name}" style="width:20px;height:20px;flex:none">
             <span style="width:36px;text-align:center;font-size:1.4rem;color:hsl(${c?.hue ?? 30} 50% 45%)" class="${`script-${l.script}`}" aria-hidden="true">${c?.emblem || l.name[0]}</span>
-            <span style="flex:1;min-width:0"><span class="row" style="gap:8px"><strong>${l.name}</strong>${l.endonym ? html`<span class="muted small">${tl(l.endonym, { script: l.script, dir: RTL.includes(l.script) ? 'rtl' : 'ltr' })}</span>` : ''}${tierTag(l.tier)}${ceilingTag(l)}${l.via ? html`<span class="tag">via ${l.via}</span>` : ''}${l.pack && (packByCode[l.pack]?.n || 0) < 300 ? html`<span class="tag">Phrasebook-size</span>` : ''}${mine ? html`<span class="tag verified">Added</span>` : ''}</span>
+            <span style="flex:1;min-width:0"><span class="row" style="gap:8px"><strong>${l.name}</strong>${l.endonym ? html`<span class="muted small">${tl(l.endonym, { script: l.script, dir: RTL.includes(l.script) ? 'rtl' : 'ltr' })}</span>` : ''}${tierTag(l.tier)}${ceilingTag(l)}${readinessTag(l)}${l.via ? html`<span class="tag">via ${l.via}</span>` : ''}${l.pack && (packByCode[l.pack]?.n || 0) < 300 ? html`<span class="tag">Phrasebook-size</span>` : ''}${mine ? html`<span class="tag verified">Added</span>` : ''}</span>
               <span class="tiny faint">${l.region} · ${KINDS[l.kind]} · ISO <code>${l.iso}</code>${l.glottocode ? html` · <a href="https://glottolog.org/resource/languoid/id/${l.glottocode}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${l.glottocode}</a>` : ''}${l.pack ? ` · ${(packByCode[l.pack]?.n || 0).toLocaleString()} Tatoeba sentences${packByCode[l.pack]?.audio ? `, ${packByCode[l.pack].audio} with native audio` : ''}` : ''}${l.note ? ` · ${l.note}` : ''}</span></span>
             <a class="btn ghost sm" href="#/add/${l.id}" title="Details">${icon('info', 16)}</a></label>`;
         })}</div>`)}

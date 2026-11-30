@@ -1,5 +1,5 @@
 import { html, icon, toast } from '../lib/dom.js';
-import { store, S, go, myCourses, tierTag, ceilingTag, setActive } from '../app.js';
+import { store, S, go, myCourses, tierTag, ceilingTag, readinessTag, c1Readiness, setActive } from '../app.js';
 import { CATALOG, byId } from '../data/catalog.js';
 import { levelLabel } from '../data/courses/index.js';
 import { STATUS, allocateMinutes, levelTimeline, fmtDays } from '../core/curriculum.js';
@@ -32,10 +32,11 @@ export default function languages(el) {
         const mins = alloc[c.id] || 0;
         return html`<div class="lang-card" style="--hue:${c.course.hue}">
           <span class="emblem ${`script-${c.course.script}`}" aria-hidden="true">${c.course.emblem}</span>
-          <div class="row">${tierTag(cat?.tier || 'starter')}${ceilingTag(cat || { id: c.id })}</div>
+          <div class="row">${tierTag(cat?.tier || 'starter')}${ceilingTag(cat || { id: c.id })}${readinessTag(cat)}</div>
           <h3>${c.course.name}</h3>
           <div class="meta">${levelLabel(c.course, o.est)}${o.n < 8 ? ' (provisional)' : ''} · ${mins} min/day · ${dueCards(s, c.id).length} due</div>
           <div class="small" style="font-weight:600">${nextLevelText(c.id, o.est, mins || c.path?.minutes, s.profile.known, c.course)}</div>
+          ${(() => { const r = c1Readiness(cat); return r ? html`<details class="tiny"><summary class="faint">What this app offers on the way to C1</summary><ul style="margin:6px 0 0;padding-left:16px">${r.checks.map(x => html`<li>${x.ok === 'yes' ? '✓' : x.ok === 'part' ? '◐' : '✗'} ${x.label}</li>`)}</ul>${r.verdict === 'partial' ? html`<p class="faint" style="margin-top:4px">Open material in this language isn’t yet enough to reach C1 from this app alone.</p>` : ''}</details>` : ''; })()}
           <div class="row" style="gap:6px"><a class="btn sm" href="#/assess/${c.id}/placement">Placement test</a><a class="btn sm" href="#/selfassess/${cat?.id || c.id}">Self-assess</a><a class="btn sm" href="#/add/${cat?.id || c.id}/path">Plan</a></div>
           <div class="row" style="margin-top:auto">
             <select class="input" style="min-height:36px;padding:4px 10px;font-size:.85rem;max-width:180px" data-status="${c.id}" aria-label="Focus for ${c.course.name}">${Object.entries(STATUS).map(([k, v]) => html`<option value="${k}" ${c.status === k ? 'selected' : ''}>${v.label}</option>`)}</select>

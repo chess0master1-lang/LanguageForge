@@ -128,3 +128,12 @@ test('content ceiling: honest highest level with graded material', async () => {
   assert.ok(['B2', 'C1'].includes(contentCeiling(byId.fr)));
   assert.equal(contentCeiling({ id: 'nonexistent' }), null);
 });
+
+test('C1 readiness is honest: authored courses complete, big corpora self-study, small ones partial', async () => {
+  const { c1Readiness } = await import('../js/app.js');
+  const { byId } = await import('../js/data/catalog.js');
+  assert.equal(c1Readiness(byId.es).verdict, 'full');
+  assert.equal(c1Readiness(byId.de).verdict, 'selfstudy');
+  const small = Object.values(byId).find(l => l.pack && l.tier === 'corpus' && c1Readiness(l).bands.C1 === 0);
+  assert.equal(c1Readiness(small).verdict, 'partial');
+});

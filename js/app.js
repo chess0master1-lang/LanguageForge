@@ -3,6 +3,7 @@ import { createStore } from './core/store.js';
 import { COURSES } from './data/courses/index.js';
 import { EXTRA_PACKS } from './data/catalog.js';
 import { packByCode } from './data/pack-index.js';
+import { wikiCode, wikiArticles } from './core/web.js';
 import { esc, html, raw } from './lib/dom.js';
 
 export const store = createStore();
@@ -94,6 +95,41 @@ export function contentCeiling(l) {
   }
   return best < 0 ? null : CEFR[best];
 }
+/**
+ * Honest C1 readiness for a catalogue entry: what this app offers on the way to C1 in that language.
+ *  full       authored units to C1 + plenty of authentic reading (or graded C1 material where no Wikipedia exists)
+ *  selfstudy  no authored C1 units, but large B2/C1 graded sentence bands + a sizeable Wikipedia + grammar reference
+ *  partial    some advanced material, not enough to reach C1 from this app alone
+ */
+export function c1Readiness(l) {
+  if (!l) return null;
+  const c = COURSES[l.course || l.id];
+  let authored = -1;
+  if (c) for (const u of c.units || []) if (u.n < 100 && CEFR.includes(u.level)) authored = Math.max(authored, CEFR.indexOf(u.level));
+  const bands = { A1: 0, A2: 0, B1: 0, B2: 0, C1: 0 };
+  for (const code of [l.pack, ...(EXTRA_PACKS[l.id] || [])].filter(Boolean)) for (const [k, n] of Object.entries(packByCode[code]?.bands || {})) bands[k] += n;
+  const wiki = wikiCode({ id: l.course || l.id, catalogId: l.id });
+  const articles = wikiArticles(wiki);
+  const audio = l.pack ? packByCode[l.pack]?.audio || 0 : 0;
+  const checks = [
+    { k: 'grammar', ok: authored >= 3 ? (authored >= 4 ? 'yes' : 'part') : 'no', label: authored >= 0 ? `Authored units to ${CEFR[authored]}` : 'No authored units (sentence course + grammar reference)' },
+    { k: 'graded', ok: bands.B2 >= 300 && bands.C1 >= 300 ? 'yes' : bands.B2 + bands.C1 >= 300 ? 'part' : 'no', label: `${(bands.B2 + bands.C1).toLocaleString()} graded B2–C1 sentences` },
+    { k: 'reading', ok: articles >= 50000 ? 'yes' : articles >= 10000 ? 'part' : 'no', label: wiki ? `Wikipedia: ${articles.toLocaleString()} articles for authentic reading` : 'No Wikipedia for authentic reading' },
+    { k: 'audio', ok: audio >= 1000 ? 'yes' : audio > 0 ? 'part' : 'no', label: audio ? `${audio.toLocaleString()} native recordings` : 'No native recordings (device voice if available)' },
+  ];
+  const ok = k => checks.find(x => x.k === k).ok;
+  let verdict = 'partial';
+  if (authored >= 4 && (ok('reading') !== 'no' || bands.C1 >= 300)) verdict = 'full';
+  else if (ok('graded') === 'yes' && (ok('reading') !== 'no' || authored >= 3)) verdict = 'selfstudy';
+  return { verdict, checks, authored: authored >= 0 ? CEFR[authored] : null, articles, bands };
+}
+export const READINESS_LABEL = { full: 'C1 route: complete', selfstudy: 'C1 route: self-study', partial: '' };
+export function readinessTag(l) {
+  const r = c1Readiness(l);
+  if (!r || r.verdict === 'partial') return '';
+  return html`<span class="tag ${r.verdict === 'full' ? 'verified' : ''}" title="${r.checks.map(c => `${c.ok === 'yes' ? '✓' : c.ok === 'part' ? '◐' : '✗'} ${c.label}`).join(' · ')}">${READINESS_LABEL[r.verdict]}</span>`;
+}
+
 export function ceilingTag(l) {
   const c = contentCeiling(l);
   return c ? html`<span class="tag" title="Highest level with graded material in this app (sentence bands are estimates)">Material to ${c}</span>` : '';

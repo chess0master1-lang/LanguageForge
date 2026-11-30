@@ -145,6 +145,22 @@ export function vocabExercise(course, v, card, { rnd = Math.random, tts = false,
   return null;
 }
 
+/**
+ * Exercises for words the learner saved while reading authentic text (Wikipedia, Immersion).
+ * p = { t: dictionary form, g: gloss, form?: form seen in the text, ctx?: the sentence it came from, src? }
+ */
+export function personalExercise(course, p, type, pool = [], rnd = Math.random) {
+  const g = String(p.g || '').slice(0, 140);
+  const form = p.form || p.t;
+  const base = { courseId: course.id, level: 4, cardId: cardId(course.id, 'p', hash(p.t)), cardKind: 'p', cardRef: p.t,
+    cardExtra: { p: { t: p.t, g: p.g, form: p.form || null, ctx: p.ctx || null, src: p.src || null } }, explain: p.ctx ? `From your reading: ${p.ctx}` : (p.src ? `Source: ${p.src}` : '') };
+  const blankable = p.ctx && p.ctx.includes(form);
+  if (type === 'cloze' && blankable) return { ...base, type: 'cloze', skill: 'vocabulary', skill2: 'reading', input: 'text', prompt: p.ctx.replace(form, '_____'), promptTl: true, sub: g, instruction: 'Fill the gap: a sentence from your own reading', answer: [form, p.t], mode: 'target', audioAfter: p.ctx };
+  const others = shuffle(pool.filter(x => x && x.t !== p.t && x.g && String(x.g).slice(0, 140) !== g), rnd).slice(0, 3).map(x => String(x.g).slice(0, 140));
+  if (type === 'recall' || others.length < 2) return { ...base, type: 'recall', skill: 'vocabulary', skill2: 'writing', input: 'text', prompt: g, instruction: `Write the ${course.name} word`, hint: hintFor(p.t), answer: [p.t, form], mode: 'target', audioAfter: p.t };
+  return { ...base, type: 'choose', skill: 'vocabulary', input: 'choice', prompt: form, promptTl: true, choices: shuffle([g, ...others], rnd), answer: [g], mode: 'gloss', audio: form, instruction: 'What does this mean?' };
+}
+
 function hintFor(t) {
   const chars = [...t];
   return chars[0] + chars.slice(1).map(c => (c === ' ' ? ' ' : '·')).join('');

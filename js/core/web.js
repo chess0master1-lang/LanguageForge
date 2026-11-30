@@ -4,6 +4,7 @@
 // Plus a C-test generator (Klein-Braley & Raatz, 1984) for advanced proficiency evidence.
 import { byId, CATALOG } from '../data/catalog.js';
 import { packByCode } from '../data/pack-index.js';
+import { WIKI_ARTICLES } from '../data/wiki-stats.js';
 
 const WIKI = { cmn: 'zh', lzh: 'zh-classical', yue: 'zh-yue', wuu: 'wuu', nan: 'zh-min-nan', nob: 'no', nno: 'nn', lvs: 'lv', zsm: 'ms', zlm: 'ms', swh: 'sw', pes: 'fa', ara: 'ar', arb: 'ar', ekk: 'et', khk: 'mn', uzn: 'uz', azj: 'az', npi: 'ne', pbt: 'ps', gug: 'gn', quz: 'qu', ydd: 'yi', plt: 'mg', kmr: 'ku', ckb: 'ckb', cop: null, syc: null, hbo: null, egy: null, akk: null, sux: null, epo: 'eo' };
 
@@ -12,10 +13,12 @@ export function wikiCode(course) {
   const cat = byId[course?.catalogId] || byId[course?.id] || CATALOG.find(l => l.course === course?.id);
   const iso = cat?.pack || cat?.iso || course?.packCode;
   if (!iso) return null;
-  if (iso in WIKI) return WIKI[iso];
+  if (iso in WIKI) return WIKI[iso] && WIKI[iso] in WIKI_ARTICLES ? WIKI[iso] : null;
   if (course?.id?.startsWith('cop')) return null;
-  return packByCode[iso]?.p1 || (iso.length === 2 ? iso : iso);
+  const code = packByCode[iso]?.p1 || iso;
+  return code in WIKI_ARTICLES ? code : null; // only Wikipedias that actually exist
 }
+export const wikiArticles = code => (code && WIKI_ARTICLES[code]) || 0;
 
 async function getJSON(url) {
   const r = await fetch(url, { headers: { 'Api-User-Agent': 'LanguageForge/0.3 (personal learning app)' } });
@@ -24,12 +27,45 @@ async function getJSON(url) {
 }
 
 /** Fetch an article as plain paragraphs. topic → search; otherwise a random article with substantial text. */
-export async function fetchArticle(wiki, { topic = '', minChars = 1200 } = {}) {
+/**
+ * Candidate articles (title + introduction) for choosing one at the learner's level.
+ * With seed words (frequent words the learner knows), searches for substantial articles containing them:
+ * this works even on Wikipedias dominated by short bot-made stubs. Falls back to random sampling.
+ */
+export async function fetchCandidates(wiki, n = 10, seeds = []) {
+  if (!wiki) throw new Error('There is no Wikipedia in this language.');
+  const api = `https://${wiki}.wikipedia.org/w/api.php?format=json&origin=*`;
+  const titles = new Set();
+  const pool = seeds.filter(Boolean);
+  for (let round = 0; round < 3 && titles.size < n && pool.length; round++) {
+    const q = [pool[Math.floor(Math.random() * pool.length)], pool[Math.floor(Math.random() * pool.length)]].join(' ');
+    const r = await getJSON(`${api}&action=query&list=search&srlimit=30&srprop=wordcount&srsearch=${encodeURIComponent(q)}&sroffset=${Math.floor(Math.random() * 60)}`);
+    for (const h of r.query?.search || []) if ((h.wordcount || 0) >= 400) titles.add(h.title);
+  }
+  if (titles.size < 3) {
+    const r = await getJSON(`${api}&action=query&generator=random&grnnamespace=0&grnlimit=20&prop=info`);
+    for (const p of Object.values(r.query?.pages || {})) if ((p.length || 0) > 4000) titles.add(p.title);
+  }
+  const list = [...titles].sort(() => Math.random() - 0.5).slice(0, Math.min(20, n * 2));
+  if (!list.length) return [];
+  const e = await getJSON(`${api}&action=query&prop=extracts&exintro=1&explaintext=1&exlimit=max&titles=${encodeURIComponent(list.join('|'))}`);
+  return Object.values(e.query?.pages || {}).map(p => ({ title: p.title, intro: (p.extract || '').trim() })).filter(p => p.intro.length > 120).slice(0, n);
+}
+
+/** Share of word tokens in `text` that are in `known` (a Set of normalised words). */
+export function textCoverage(text, known, { charTokens = false, norm = w => w.toLowerCase() } = {}) {
+  const toks = charTokens ? [...text].filter(ch => /\p{L}/u.test(ch)) : (text.match(/[\p{L}\p{M}'’-]+/gu) || []);
+  if (!toks.length) return 0;
+  return toks.filter(w => known.has(norm(w))).length / toks.length;
+}
+
+export async function fetchArticle(wiki, { topic = '', title: fixedTitle = '', minChars = 1200 } = {}) {
   if (!wiki) throw new Error('There is no Wikipedia in this language.');
   const api = `https://${wiki}.wikipedia.org/w/api.php?format=json&origin=*`;
   for (let attempt = 0; attempt < 6; attempt++) {
     let title;
-    if (topic) {
+    if (fixedTitle) title = fixedTitle;
+    else if (topic) {
       const s = await getJSON(`${api}&action=query&list=search&srlimit=10&srsearch=${encodeURIComponent(topic)}`);
       const hits = s.query?.search || [];
       if (!hits.length) throw new Error('No article found for that topic.');
@@ -41,7 +77,7 @@ export async function fetchArticle(wiki, { topic = '', minChars = 1200 } = {}) {
     const e = await getJSON(`${api}&action=query&prop=extracts&explaintext=1&exsectionformat=plain&redirects=1&titles=${encodeURIComponent(title)}`);
     const page = Object.values(e.query.pages)[0];
     const text = (page.extract || '').trim();
-    if (text.length >= minChars || (topic && text.length > 300)) {
+    if (text.length >= minChars || ((topic || fixedTitle) && text.length > 300)) {
       const paragraphs = text.split(/\n+/).map(p => p.trim()).filter(p => p.length > 40 && !/^=+/.test(p)).slice(0, 40);
       return { title: page.title, paragraphs, url: `https://${wiki}.wikipedia.org/wiki/${encodeURIComponent(page.title.replace(/ /g, '_'))}`, wiki };
     }

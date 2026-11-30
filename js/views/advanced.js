@@ -1,7 +1,8 @@
 import { html, icon, tl, toast, dayKey, fmtMin } from '../lib/dom.js';
 import { store, S, activeCourse, sheet } from '../app.js';
 import { COURSES, levelLabel } from '../data/courses/index.js';
-import { wikiCode, fetchArticle, wiktionary, wiktionaryCodes, makeCTest, scoreCTest } from '../core/web.js';
+import { wikiCode, fetchArticle, fetchCandidates, textCoverage, wiktionary, wiktionaryCodes, makeCTest, scoreCTest } from '../core/web.js';
+import { knownTokens, normWord } from '../core/session.js';
 import { overall, updateSkill, addStudyTime, ensureCourse } from '../core/learner.js';
 import { levelTimeline, fmtDays } from '../core/curriculum.js';
 import { hasTTS, speak } from '../core/speech.js';
@@ -38,9 +39,26 @@ export default function advanced(el, [courseId]) {
 
       <div class="section-title"><h2>Authentic reading</h2><span class="small muted">${wiki ? `Wikipedia (${wiki}) · CC BY-SA 4.0` : 'No Wikipedia exists in this language'}</span></div>
       ${wiki ? html`<form id="tf" class="row nowrap"><input class="input" id="topic" placeholder="Topic (in ${course.name} or English) — or leave empty for a random article"><button class="btn primary">${icon('book')} Get article</button></form>
+        <div class="row" style="margin-top:8px"><button class="btn" id="atlevel">${icon('spark', 16)} Find one at my level</button><span class="tiny faint">Finds substantial articles, scores each by how many of its words you know or are very frequent, then opens the best fit. This is an estimate.</span></div>
         <div id="art" style="margin-top:14px">${article ? articleHTML() : html`<p class="muted small">Tap any word in the article for its Wiktionary definition, then save it. Your reading volume is logged when you press “Finished reading”.</p>`}</div>`
       : html`<div class="callout">${icon('info')}<div>There is no Wikipedia edition in ${course.name}. Use the C1 real-sentence band in Practice and the texts in Immersion; for historical languages, read primary texts (e.g. Wikisource editions).</div></div>`}
     </div>`;
+    el.querySelector('#atlevel')?.addEventListener('click', async () => {
+      const out = el.querySelector('#art'); out.innerHTML = '<p class="muted">Scoring articles against your vocabulary…</p>';
+      try {
+        const s = S(); const est = overall(s.courses[course.id].skills, course.framework).est;
+        const known = knownTokens(s, course);
+        const freq = course.words || course.meta?.words || [];
+        const topN = est >= 4 ? 2000 : est >= 3 ? 1200 : 600; // frequent words a learner at this level very likely knows
+        freq.slice(0, topN).forEach(w => known.add(normWord(course, Array.isArray(w) ? w[0] : w)));
+        const seeds = freq.slice(40, Math.min(freq.length, topN)).map(w => (Array.isArray(w) ? w[0] : w)).filter(w => [...w].length >= (course.charTokens ? 2 : 4));
+        const cands = (await fetchCandidates(wiki, 10, seeds)).map(c => ({ ...c, cov: textCoverage(c.intro, known, { charTokens: course.charTokens, norm: w => normWord(course, w) }) })).sort((a, b) => b.cov - a.cov);
+        if (!cands.length) throw new Error('No suitable articles came back. Try again.');
+        // B2 and below: the easiest. C1+: a stretch (the median candidate).
+        const pick = est >= 5 ? cands[Math.floor(cands.length / 2)] : cands[0];
+        article = await fetchArticle(wiki, { title: pick.title }); article.coverage = pick.cov; t0 = Date.now(); draw();
+      } catch (err) { out.innerHTML = html`<div class="callout warn">${icon('info')}<div>${err.message}</div></div>`.toString(); }
+    });
     el.querySelector('#tf')?.addEventListener('submit', async e => {
       e.preventDefault();
       const out = el.querySelector('#art'); out.innerHTML = '<p class="muted">Loading…</p>';
@@ -53,13 +71,13 @@ export default function advanced(el, [courseId]) {
     const words = article.paragraphs.join(' ').split(/\s+/).length;
     return html`<div class="card">
       <div class="row between"><h3>${article.title}</h3><a class="small" href="${article.url}" target="_blank" rel="noopener">Source · CC BY-SA 4.0</a></div>
-      <p class="tiny faint">${words.toLocaleString()} words · authentic text (not graded)</p>
+      <p class="tiny faint">${words.toLocaleString()} words · authentic text (not graded)${article.coverage != null ? ` · estimated coverage ${Math.round(article.coverage * 100)}% of words known or very frequent` : ''}</p>
       <div class="reader" dir="${course.dir}" lang="${course.bcp47}" style="font-size:1.1rem;margin-top:10px">${article.paragraphs.map(p => html`<p class="${`script-${course.script}`}">${tokens(p).map(t => /^\s+$/.test(t) || !/\p{L}/u.test(t) ? t : html`<span class="w" data-w="${t}" tabindex="0">${t}</span>`)}</p>`)}</div>
       <div class="row" style="margin-top:14px"><button class="btn primary" data-a="done">${icon('check', 18)} Finished reading</button><button class="btn" data-a="ctest">C-test from this article</button><button class="btn" data-a="summary">Write a summary</button>${hasTTS(course) ? html`<button class="btn ghost" data-a="tts">${icon('volume', 18)} Read aloud</button>` : ''}</div>
       <div id="task" style="margin-top:14px"></div></div>`;
   }
   el.onclick = async e => {
-    const w = e.target.closest('[data-w]'); if (w) return define(w.dataset.w);
+    const w = e.target.closest('[data-w]'); if (w) return define(w.dataset.w, sentenceOf(w));
     const a = e.target.closest('[data-a]')?.dataset.a; if (!a) return;
     if (a === 'done') {
       const words = article.paragraphs.join(' ').split(/\s+/).length; const mins = Math.min(120, (Date.now() - t0) / 60000);
@@ -70,9 +88,17 @@ export default function advanced(el, [courseId]) {
     if (a === 'ctest') ctest();
     if (a === 'summary') summary();
   };
-  el.onkeydown = e => { const w = e.target.closest('[data-w]'); if (w && e.key === 'Enter') define(w.dataset.w); };
+  el.onkeydown = e => { const w = e.target.closest('[data-w]'); if (w && e.key === 'Enter') define(w.dataset.w, sentenceOf(w)); };
 
-  async function define(word) {
+  /** The sentence of the article that contains the tapped word (kept with the saved word for in-context review). */
+  function sentenceOf(w) {
+    const para = w.closest('p')?.textContent || '';
+    const sents = para.split(/(?<=[.!?。！？])\s*/u);
+    const hit = sents.find(s => s.includes(w.dataset.w)) || '';
+    return hit.length > 280 ? hit.slice(0, 280) + '…' : hit.trim();
+  }
+
+  async function define(word, ctx = '') {
     const clean = word.replace(/[^\p{L}\p{M}'’-]/gu, '');
     const { el: sh, close } = sheet(html`<div class="row between"><h2>${tl(clean, course)}</h2><button class="btn ghost icon sm" data-close>${icon('x')}</button></div><div id="def"><p class="muted">Looking up Wiktionary…</p></div>`.toString(), { label: 'Definition' });
     const res = await wiktionary(clean, wiktionaryCodes(course));
@@ -81,7 +107,7 @@ export default function advanced(el, [courseId]) {
     box.innerHTML = html`${res.entries.map(en => html`<p style="margin-top:8px"><span class="tag">${en.pos}</span></p><ol class="small">${en.defs.map(d => html`<li>${d}</li>`)}</ol>`)}
       <p class="tiny faint">Wiktionary (${res.lang || 'entry'}) · CC BY-SA · <a href="${res.url}" target="_blank" rel="noopener">open</a></p>
       <div class="row" style="margin-top:10px"><button class="btn primary" id="save">Save to my vault</button></div>`.toString();
-    sh.querySelector('#save').onclick = () => { store.update(s => { const k = `${course.id}:words`; (s.custom[k] = s.custom[k] || []).push({ t: res.word, g: res.entries[0].defs[0], src: 'Wiktionary', added: Date.now() }); }); toast('Saved to your vault.'); close(); };
+    sh.querySelector('#save').onclick = () => { store.update(s => { const k = `${course.id}:words`; (s.custom[k] = s.custom[k] || []).push({ t: res.word, g: res.entries[0].defs[0], form: clean !== res.word ? clean : undefined, ctx: ctx && ctx.includes(clean) ? ctx : undefined, src: `Wiktionary · ${article?.title ? `Wikipedia: ${article.title}` : ''}`, added: Date.now() }); }); toast('Saved. It will come up in your lessons for spaced review.'); close(); };
   }
 
   function ctest() {

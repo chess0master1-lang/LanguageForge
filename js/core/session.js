@@ -47,6 +47,12 @@ export function exerciseForCard(course, id, card, opts) {
   if (kind === 'c') { const [inf, tense, p] = ref.split('|'); const verb = course.verbs.find(v => v.inf === inf); return verb && verb.tenses[tense] ? X.conjugationExercise(course, verb, tense, Number(p)) : null; }
   if (kind === 'l') { const idx = Number(ref.split(':')[1]); return X.letterExercise(course, idx, Math.random() < 0.5 ? 'letter' : 'letterpick'); }
   if (kind === 's') { const s = X.sentencePool(course).find(x => x.t === card.ref || X.hash(x.t) === ref); return s ? X.sentenceExercise(course, s, 'translate') : null; }
+  if (kind === 'p') {
+    if (!card?.p) return null;
+    const st = masteryStage(card);
+    const type = st <= 1 ? 'choose' : card.p.ctx && opts.rnd?.() < 0.5 ? 'cloze' : (card.p.ctx ? 'cloze' : 'recall');
+    return X.personalExercise(course, card.p, st >= 3 && opts.rnd?.() < 0.5 ? 'recall' : type, course.vocab.filter(v => !v.sentence), opts.rnd);
+  }
   if (kind === 'm') { const [sid, i] = ref.split('#'); const s = course.sounds.find(x => x.id === sid); return s && opts.tts ? X.minimalPairExercise(course, s, Number(i)) : null; }
   return null;
 }
@@ -71,6 +77,15 @@ export function buildDailyLesson(state, course, minutes, { tts = false, sr = fal
   const reviewN = Math.min(due.length, Math.round(total * 0.35));
   const reviewItems = due.slice(0, reviewN).map(([id, c]) => exerciseForCard(course, id, c, opts)).filter(Boolean);
   if (reviewItems.length) blocks.push({ id: 'review', title: 'Spaced review', strand: 'language', objective: `Retrieve ${reviewItems.length} items that are due before they fade.`, items: shuffle(reviewItems, rnd) });
+
+  // 1a. Words you saved from authentic reading enter spaced review (first meeting: meaning, then the gap in their own sentence).
+  const personal = state.custom?.[`${course.id}:words`] || [];
+  const freshP = personal.filter(p => p?.t && p.g && !state.cards[cardId(course.id, 'p', X.hash(p.t))]).slice(0, Math.max(2, Math.round(total * 0.1)));
+  if (freshP.length) {
+    const pool = [...personal, ...course.vocab.filter(v => !v.sentence)];
+    const items = freshP.flatMap(p => [X.personalExercise(course, p, 'choose', pool, rnd), p.ctx ? X.personalExercise(course, p, 'cloze', pool, rnd) : null]).filter(Boolean);
+    blocks.push({ id: 'personal', title: 'Your saved words', strand: 'language', objective: `${freshP.length} words you saved while reading now enter spaced review.`, items });
+  }
 
   // 1b. Targeted remediation: the learner's most frequent recent error type gets its own short block.
   const remedial = remediationItems(state, course, opts, rnd, now);
@@ -170,12 +185,20 @@ const tokenKey = (course, t) => X.sentTokens(course, t).map(w => normalize(w.rep
  * i+1 sequencing for real sentences: prefer sentences that add exactly ONE word you have not met yet,
  * choosing high-frequency new words first (comprehensible input with minimal new load).
  */
-export function iPlusOne(state, course, candidates) {
+/** Normalised word forms the learner has met (from course items and saved words). */
+export function knownTokens(state, course) {
   const known = new Set();
   for (const v of course.vocab) {
     const c = state.cards[cardId(course.id, 'v', v.id)];
     if (c && c.state !== 'new') tokenKey(course, v.t).forEach(w => known.add(w));
   }
+  for (const c of Object.values(state.cards)) if (c.courseId === course.id && c.kind === 'p' && c.p) tokenKey(course, c.p.form || c.p.t).forEach(w => known.add(w));
+  return known;
+}
+export const normWord = (course, w) => normalize(w.replace(/[\p{P}\p{S}]/gu, ''), course.script);
+
+export function iPlusOne(state, course, candidates) {
+  const known = knownTokens(state, course);
   const rank = new Map((course.words || course.meta?.words || []).map((w, i) => [normalize(Array.isArray(w) ? w[0] : w, course.script), i]));
   const scored = candidates.map(v => {
     if (!v.sentence) return { v, score: 0, unknown: [] };
