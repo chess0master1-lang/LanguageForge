@@ -24,7 +24,9 @@ export async function loadPackData(code) {
 
 /** Convert pack rows into vocabulary-like “sentence entries” the whole engine understands. */
 export function sentenceEntries(pack, unitBase = 0) {
-  return pack.s.map(([sid, t, en, band, audio, alts, morph, src]) => ({
+  // Within each band, introduce shorter (simpler) sentences first for a gentle ramp.
+  const order = pack.s.map((r, i) => [r, i]).sort((a, b) => BANDS.indexOf(a[0][3]) - BANDS.indexOf(b[0][3]) || a[0][1].length - b[0][1].length || a[1] - b[1]).map(x => x[0]);
+  return order.map(([sid, t, en, band, audio, alts, morph, src]) => ({
     id: `s${sid}`, t, g: en.join('; '), pos: 'sentence', cat: `sentences ${band}`, u: unitBase + BANDS.indexOf(band) + 1, lvl: band,
     sentence: true, en, audio: audio || null, alts: alts || [], tatoeba: src ? null : sid, morph: morph || null, src: src || null,
   }));

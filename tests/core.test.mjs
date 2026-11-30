@@ -237,3 +237,10 @@ test('diagnostic: adapts difficulty and separates skills', () => {
   const rm = mix.result();
   assert.ok(rm.vocabulary.est > rm.script.est);
 });
+
+import { currentUnit } from '../js/core/session.js';
+test('script-first courses start on the alphabet unit until letters are learned', () => {
+  const s = defaultState(); ensureCourse(s, 'cop-boh');
+  assert.equal(currentUnit(s, COURSES['cop-boh']).n, 1);
+  assert.equal(currentUnit(s, COURSES.es).n, 1);
+});

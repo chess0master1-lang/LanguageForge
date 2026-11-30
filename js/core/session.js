@@ -15,6 +15,12 @@ export function currentUnit(state, course) {
     if (cs.skipUnits && u.n <= cs.skipUnits) continue;
     if (cs.placed != null && levelIndex(u.level) < Math.floor(cs.placed)) continue;
     const words = course.vocab.filter(v => v.u === u.n);
+    if (!words.length) {
+      // A unit without vocabulary (e.g. “Alphabet”) stays current until the script letters are learned.
+      const letters = SCRIPTS[course.script]?.letters || [];
+      if (course.script !== 'latin' && letters.length && u === course.units[0] && letters.some((_, i) => masteryStage(state.cards[cardId(course.id, 'l', `${course.script}:${i}`)]) < 2)) return u;
+      continue;
+    }
     const seen = words.filter(v => state.cards[cardId(course.id, 'v', v.id)]).length;
     if (seen < words.length) return u;
   }
