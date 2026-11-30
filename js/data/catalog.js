@@ -152,7 +152,7 @@ export const CATALOG = [
   L('lt', 'Lithuanian', 'lit', 'Indo-European › Baltic', 'Lithuania', 'latin', 'living'),
   L('lv', 'Latvian', 'lav', 'Indo-European › Baltic', 'Latvia', 'latin', 'living'),
   L('sq', 'Albanian', 'sqi', 'Indo-European › Albanian', 'Albania, Kosovo', 'latin', 'living'),
-  L('zh', 'Mandarin Chinese', 'cmn', 'Sino-Tibetan', 'China, Taiwan, Singapore', 'han', 'living'),
+  L('zh', 'Mandarin Chinese', 'cmn', 'Sino-Tibetan', 'China, Taiwan, Singapore', 'han', 'living', { tier: 'structured', course: 'zh', endonym: '中文' }),
   L('yue', 'Cantonese', 'yue', 'Sino-Tibetan', 'Guangdong, Hong Kong, Macau', 'han', 'living'),
   L('nan', 'Hokkien (Southern Min)', 'nan', 'Sino-Tibetan', 'Fujian, Taiwan, SE Asia', 'han', 'living'),
   L('bo', 'Tibetan', 'bod', 'Sino-Tibetan', 'Tibet', 'tibetan', 'living'),
