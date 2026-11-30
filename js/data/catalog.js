@@ -194,6 +194,7 @@ export const CATALOG = [
   L('ig', 'Igbo', 'ibo', 'Niger-Congo', 'Nigeria', 'latin', 'living', { tier: 'structured', course: 'ig' }),
   L('zu', 'Zulu', 'zul', 'Niger-Congo › Bantu', 'South Africa', 'latin', 'living', { tier: 'structured', course: 'zu' }),
   L('xh', 'Xhosa', 'xho', 'Niger-Congo › Bantu', 'South Africa', 'latin', 'living', { tier: 'structured', course: 'xh' }),
+  L('sn', 'Shona', 'sna', 'Niger-Congo › Bantu', 'Zimbabwe', 'latin', 'living', { endonym: 'chiShona' , tier: 'structured', course: 'sn' }),
   L('wo', 'Wolof', 'wol', 'Niger-Congo', 'Senegal, Gambia', 'latin', 'living'),
   L('rw', 'Kinyarwanda', 'kin', 'Niger-Congo › Bantu', 'Rwanda', 'latin', 'living'),
   L('qu', 'Quechua (Southern)', 'quz', 'Quechuan', 'Andes', 'latin', 'living'),
