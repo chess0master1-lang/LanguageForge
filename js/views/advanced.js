@@ -23,7 +23,7 @@ export default function advanced(el, [courseId]) {
     const month = dayKey().slice(0, 7);
     const monthWords = rs.months?.[month] || 0;
     const target = s.profile.readingTarget || MONTH_TARGET;
-    const tl0 = levelTimeline(course.id, Math.max(o.est, 0), cs.path?.minutes || 30, s.profile.known).filter(r => r.to >= 4);
+    const tl0 = levelTimeline(course.id, Math.max(o.est, 0), cs.path?.minutes || 30, s.profile.known);
     el.innerHTML = html`<div class="page">
       <div class="page-head"><div><div class="eyebrow">${course.name}</div><h1 style="margin-top:6px">Advanced Lab · B2 → C2</h1>
         <p>C1 and C2 are built on volume: thousands of hours of authentic reading and listening, plus precise production with feedback. This lab gives you unlimited authentic text with a dictionary, C-tests to measure progress, and summary writing.</p></div></div>
@@ -33,7 +33,7 @@ export default function advanced(el, [courseId]) {
         <div class="card"><div class="stat"><div class="v">${rs.words.toLocaleString()}</div><div class="k">authentic words read in total · ${rs.articles} articles</div></div></div>
       </div>
       <div class="card" style="margin-top:16px"><h3>Your route to C2</h3>
-        ${tl0.length ? html`<div class="table-wrap" style="margin-top:8px"><table class="t"><thead><tr><th>Level</th><th>At ${cs.path?.minutes || 30} min/day</th><th>What gets you there</th></tr></thead><tbody>${tl0.map(r => html`<tr><td>${levelLabel(course, r.from)} → ${levelLabel(course, r.to)}</td><td>${fmtDays(r.days)}</td><td class="small">${r.to <= 4 ? 'Real-sentence bands B1–B2, graded texts, conversation; start extensive reading here.' : r.to === 5 ? 'Daily authentic reading with dictionary, C-tests monthly, summary writing, debates with a partner.' : 'Very large volumes of authentic input (literature, academic text, media), stylistic writing with expert feedback, native-level discussion.'}</td></tr>`)}</tbody></table></div>` : html`<p class="muted">You are at the top of the scale.</p>`}
+        ${tl0.length ? html`<div class="table-wrap" style="margin-top:8px"><table class="t"><thead><tr><th>Level</th><th>At ${cs.path?.minutes || 30} min/day</th><th>What gets you there</th></tr></thead><tbody>${tl0.map(r => html`<tr><td>${levelLabel(course, r.from)} → ${levelLabel(course, r.to)}</td><td>${fmtDays(r.days)}</td><td class="small">${r.to <= 2 ? 'Daily lessons: authored units and A1–A2 sentence bands, script, core grammar, spaced review.' : r.to === 3 ? 'B1 sentences, graded stories and dialogues, conversation scenarios, timed speaking.' : r.to === 4 ? 'B2 sentence band, opinion texts, start extensive reading here; C-tests to track progress.' : r.to === 5 ? 'Daily authentic reading with dictionary, C-tests monthly, summary writing, debates with a partner.' : 'Very large volumes of authentic input (literature, academic text, media), stylistic writing with expert feedback, native-level discussion.'}</td></tr>`)}</tbody></table></div>` : html`<p class="muted">You are at the top of the scale.</p>`}
         <p class="tiny faint" style="margin-top:8px">Honest note: no app alone has been shown to produce C2. LanguageForge supplies unlimited authentic input, measurement and structured practice; C2 also needs extensive real-world use. The optional AI partner adds open-ended discussion and writing correction.</p></div>
 
       <div class="section-title"><h2>Authentic reading</h2><span class="small muted">${wiki ? `Wikipedia (${wiki}) · CC BY-SA 4.0` : 'No Wikipedia exists in this language'}</span></div>

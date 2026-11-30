@@ -79,8 +79,11 @@ async function route() {
   if (!s.profile.onboarded && r !== 'welcome' && r !== 'science') { go('#/welcome'); return; }
   const token = ++renderToken;
   closeAllSheets();
+  renderShell(r === 'lesson' || r === 'add' || r === 'assess' ? '' : r); // draw navigation immediately
   // Load sentence packs for the learner's languages and for the language this route is about.
+  const slow = setTimeout(() => { const m = document.getElementById('main'); if (m && token === renderToken) m.innerHTML = '<div class="page narrow"><p class="muted" style="padding:40px 0">Loading language data…</p></div>'; }, 250);
   try { const { ensureCourses } = await import('./data/packs.js'); await ensureCourses([...Object.keys(s.courses), s.profile.active, params[0]]); } catch (e) { console.warn(e); }
+  clearTimeout(slow);
   if (token !== renderToken) return;
   try { cleanup?.(); } catch { /* */ }
   cleanup = null;

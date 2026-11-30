@@ -61,13 +61,18 @@ export default function library(el) {
       ${!results.length ? html`<p class="muted">No match. Try fewer filters.</p>` : ''}
       <div style="height:80px"></div>
     </div>
-    ${sel.size ? html`<div style="position:fixed;left:50%;transform:translateX(-50%);bottom:calc(84px + env(safe-area-inset-bottom));z-index:45;width:min(560px,calc(100% - 32px))" class="card row between"><span><strong>${sel.size}</strong> selected</span><span class="row"><button class="btn ghost sm" data-a="clear">Clear</button><button class="btn primary" data-a="add">Add to my languages ${icon('arrow', 18)}</button></span></div>` : ''}`;
+    <div id="lib-bar"></div>`;
+    drawBar();
     const q = el.querySelector('#q'); q.oninput = () => { f.q = q.value; const p = q.selectionStart; draw(); const n = el.querySelector('#q'); n.focus(); n.setSelectionRange(p, p); };
   };
+  function drawBar() {
+    const bar = el.querySelector('#lib-bar'); if (!bar) return;
+    bar.innerHTML = sel.size ? html`<div style="position:fixed;left:50%;transform:translateX(-50%);bottom:calc(84px + env(safe-area-inset-bottom));z-index:45;width:min(560px,calc(100% - 32px))" class="card row between"><span><strong>${sel.size}</strong> selected</span><span class="row"><button class="btn ghost sm" data-a="clear">Clear</button><button class="btn primary" data-a="add">Add to my languages ${icon('arrow', 18)}</button></span></div>`.toString() : '';
+  }
   el.onchange = e => {
     const t = e.target;
     if (t.dataset.f) { f[t.dataset.f] = t.value; draw(); }
-    if (t.dataset.pick) { t.checked ? sel.add(t.dataset.pick) : sel.delete(t.dataset.pick); draw(); }
+    if (t.dataset.pick) { t.checked ? sel.add(t.dataset.pick) : sel.delete(t.dataset.pick); drawBar(); }
   };
   el.onclick = e => {
     const b = e.target.closest('button'); if (!b) return;
