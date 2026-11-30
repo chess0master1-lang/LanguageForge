@@ -7,11 +7,13 @@ import { levelLabel } from '../data/courses/index.js';
 import { heatmap, ring } from '../ui/charts.js';
 import { byId } from '../data/catalog.js';
 import { nextLevelText } from './languages.js';
+import { streakState, reminderICS } from '../core/streak.js';
 
 export default function today(el) {
   const s = S();
   const mine = myCourses().filter(c => c.status !== 'paused');
   const streak = computeStreak(s.days, { restDays: s.profile.restDays, usedFreezes: s.streak.used });
+  const ss = streakState(s);
   const d = s.days[dayKey()] || { minutes: 0, items: 0, courses: {} };
   const alloc = allocateMinutes(s.profile.dailyGoal, mine);
   const due = mine.reduce((a, c) => a + dueCards(s, c.id).length, 0);
@@ -38,10 +40,25 @@ export default function today(el) {
         <div aria-label="Daily goal progress">${ring(pct, 'of daily goal', 76)}</div>
       </div>
       <div class="statline">
-        <div class="stat"><div class="v">${streak.current}</div><div class="k">day streak ${streak.studiedToday ? '· today ✓' : ''}</div></div>
         <div class="stat"><div class="v">${fmtMin(d.minutes)}</div><div class="k">of ${s.profile.dailyGoal} min today</div></div>
         <div class="stat"><div class="v">${due}</div><div class="k">reviews due</div></div>
         <div class="stat"><div class="v">${streak.longest}</div><div class="k">longest streak</div></div>
+      </div>
+    </section>
+
+    <section class="streak-card ${ss.studiedToday ? 'lit' : ss.urgent ? 'urgent' : ss.atRisk ? 'risk' : ''}" aria-label="Daily streak">
+      <div class="streak-main">
+        <span class="streak-flame" aria-hidden="true">${icon('flame', 44)}</span>
+        <div><div class="streak-num">${ss.current}<span> day${ss.current === 1 ? '' : 's'}</span></div>
+          <div class="streak-msg">${ss.studiedToday ? 'Streak safe today. See you tomorrow!' : ss.current === 0 ? 'Start a streak today: one lesson is enough.' : ss.urgent ? `Your ${ss.current}-day streak ends at midnight. A 5-minute lesson saves it.` : `Do one lesson today to keep your ${ss.current}-day streak.`}</div></div>
+        ${!ss.studiedToday && first ? html`<a class="btn ${ss.atRisk ? 'primary' : ''} lg streak-cta" href="#/lesson/${first.id}/quick" data-act="${first.id}">${icon('flame', 18)} 5-minute lesson</a>` : ''}
+      </div>
+      <div class="streak-week" role="list" aria-label="This week">${ss.week.map(w => html`<span role="listitem" class="sw ${w.studied ? 'done' : w.freeze ? 'freeze' : w.rest ? 'rest' : ''} ${w.today ? 'today' : ''}" title="${w.k}${w.studied ? ': studied' : w.freeze ? ': protected by a streak freeze' : w.rest ? ': rest day' : ''}"><i>${w.studied ? icon('check', 14) : w.freeze ? '❄' : ''}</i><b>${w.label}</b></span>`)}</div>
+      <div class="streak-foot">
+        <div style="flex:1;min-width:180px"><div class="tiny faint">Next milestone: ${ss.next} days (${ss.toNext} to go)</div><div class="bar" style="margin-top:6px"><i style="width:${Math.round(ss.progress * 100)}%"></i></div></div>
+        <span class="tag" title="Earn one for every 7 days in a row (max 3). Used automatically if you miss a day.">❄ ${ss.freezes} streak freeze${ss.freezes === 1 ? '' : 's'}</span>
+        <span class="tag">Best ${ss.longest}</span>
+        <button class="btn ghost sm" id="remind">${icon('calendar', 16)} Daily reminder</button>
       </div>
     </section>
 
@@ -79,6 +96,14 @@ export default function today(el) {
     ${(s.profile.watch || []).length ? html`<p class="tiny faint" style="margin-top:14px">Watching for new content: ${(s.profile.watch || []).map(id => byId[id]?.name).filter(Boolean).join(', ')}.</p>` : ''}
   </div>`;
   el.querySelectorAll('[data-act]').forEach(a => a.addEventListener('click', () => setActive(a.dataset.act)));
+  el.querySelector('#remind')?.addEventListener('click', () => {
+    const t = prompt('Remind me every day at (24h, e.g. 19:00):', s.profile.reminderTime || '19:00'); if (!t) return;
+    const m = /^(\d{1,2})[:.h]?(\d{2})?$/.exec(t.trim()); if (!m) return;
+    const hour = Math.min(23, Number(m[1])), minute = Math.min(59, Number(m[2] || 0));
+    store.update(st => { st.profile.reminderTime = `${String(hour).padStart(2, '0')}:${String(minute).padStart(2, '0')}`; });
+    const blob = new Blob([reminderICS({ hour, minute, minutes: s.profile.dailyGoal })], { type: 'text/calendar' });
+    const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'languageforge-daily-reminder.ics'; a.click();
+  });
   el.querySelector('[data-goal]')?.addEventListener('click', e => { store.update(st => { st.profile.dailyGoal = Number(e.currentTarget.dataset.goal); }); today(el); });
   el.querySelector('[data-pause]')?.addEventListener('click', e => { const ids = e.currentTarget.dataset.pause.split(',').filter(Boolean); store.update(st => { ids.forEach(id => { if (st.courses[id]) st.courses[id].status = 'paused'; }); }); today(el); });
 }

@@ -9,6 +9,7 @@ import { createRunner } from '../ui/runner.js';
 import { recorder, celebrate } from '../ui/record.js';
 import { SCRIPTS, joiningForms } from '../data/scripts.js';
 import { fmtMorph } from '../core/exercises.js';
+import { streakState, MILESTONES, earnFreezes } from '../core/streak.js';
 
 const STRAND = { language: 'Language-focused learning', input: 'Meaning-focused input', output: 'Meaning-focused output', fluency: 'Fluency development' };
 
@@ -18,7 +19,8 @@ export default function lesson(el, [courseId, mode]) {
   store.update(s => ensureCourse(s, courseId));
   const s0 = S();
   const before = snapshot(courseId);
-  const minutes = allocateMinutes(s0.profile.dailyGoal, myCourses().filter(c => c.status !== 'paused'))[courseId] || s0.courses[courseId]?.path?.minutes || 15;
+  const streakBefore = streakState(s0);
+  const minutes = mode === 'quick' ? 5 : allocateMinutes(s0.profile.dailyGoal, myCourses().filter(c => c.status !== 'paused'))[courseId] || s0.courses[courseId]?.path?.minutes || 15;
   const opts = { tts: hasTTS(course), sr: hasSR(course) };
   let plan;
   if (mode === 'review') {
@@ -91,6 +93,10 @@ export default function lesson(el, [courseId, mode]) {
   function finish() {
     store.update(s => { const k = dayKey(); s.days[k] = s.days[k] || { minutes: 0, items: 0, correct: 0, courses: {}, lessons: 0 }; s.days[k].lessons++; s.courses[courseId].lessons++; });
     celebrate();
+    let earned = 0; store.update(st => { earned = earnFreezes(st); });
+    const sa = streakState(S());
+    const extended = !streakBefore.studiedToday && sa.studiedToday;
+    const milestone = extended && MILESTONES.includes(sa.current);
     const after = snapshot(courseId);
     const s = S();
     const cs = s.courses[courseId];
@@ -103,6 +109,7 @@ export default function lesson(el, [courseId, mode]) {
     el.innerHTML = html`<div class="page narrow">
       <div class="hero" style="--hue:${course.hue}"><div class="eyebrow">${course.name} · lesson complete</div>
         <h1 style="margin-top:6px">${all.total ? Math.round((all.correct / all.total) * 100) : 0}% accuracy across ${all.total} items</h1>
+        ${extended ? html`<div class="streak-banner ${milestone ? 'milestone' : ''}">${icon('flame', 28)}<div><strong>${milestone ? `${sa.current}-day milestone!` : `Streak extended: ${sa.current} day${sa.current === 1 ? '' : 's'}`}</strong><div class="small">${milestone ? 'A real habit. Keep it going.' : `${sa.toNext} more to the ${sa.next}-day milestone.`}${earned ? ` You earned a streak freeze (${sa.freezes} available).` : ''}</div></div></div>` : ''}
         <p class="sub">${fmtMin(all.ms / 60000)} of focused practice. ${all.mistakes.length ? 'The items you missed are scheduled to come back soon — that’s the system working.' : 'Clean run.'}</p></div>
       <div class="grid g2" style="margin-top:16px">
         <div class="card"><h3>Now in long-term review</h3><p class="muted small">${mastered.length ? `${mastered.length} item${mastered.length > 1 ? 's' : ''} graduated from short-term learning.` : 'None graduated yet — items move to long-term review after a successful delayed recall.'}</p></div>

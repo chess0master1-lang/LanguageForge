@@ -360,3 +360,34 @@ details.disc[open] summary::after { content: '–'; }
 .dw-missing { border: 1.5px dashed var(--bad); color: var(--bad); }
 .dw-inflection, .dw-article, .dw-order { background: var(--warn-soft); color: var(--warn); }
 .dw-typo, .dw-accent { background: var(--warn-soft); color: var(--warn); text-decoration: underline wavy; }
+
+/* ——— Streak ——— */
+.streak-card { margin-top: 16px; border-radius: var(--r-3); padding: 18px 20px; background: var(--surface, var(--bg-2, #fff)); border: 1px solid var(--line, rgba(0,0,0,.08)); }
+.streak-card.lit { background: linear-gradient(135deg, var(--accent-soft), transparent 70%); border-color: var(--accent); }
+.streak-card.risk { border-color: var(--warn); }
+.streak-card.urgent { border-color: var(--bad); background: linear-gradient(135deg, var(--bad-soft), transparent 70%); }
+.streak-main { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+.streak-flame { color: var(--ink-3, #999); display: inline-flex; }
+.streak-card.lit .streak-flame, .streak-chip.lit svg { color: var(--accent); }
+.streak-card.urgent .streak-flame, .streak-chip.risk svg { color: var(--bad); }
+.streak-num { font-size: 2.4rem; font-weight: 800; line-height: 1; }
+.streak-num span { font-size: 1rem; font-weight: 600; margin-left: 4px; color: var(--ink-2); }
+.streak-msg { margin-top: 4px; color: var(--ink-2); }
+.streak-cta { margin-left: auto; }
+.streak-week { display: flex; gap: 8px; margin-top: 14px; flex-wrap: wrap; }
+.sw { display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: .75rem; color: var(--ink-2); }
+.sw i { width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; border: 2px solid var(--line, rgba(0,0,0,.15)); font-style: normal; }
+.sw.done i { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+.sw.freeze i { border-color: #5b9bd5; color: #5b9bd5; }
+.sw.rest i { border-style: dashed; }
+.sw.today b { color: var(--ink); font-weight: 800; }
+.sw.today i { box-shadow: 0 0 0 3px var(--accent-soft); }
+.streak-foot { display: flex; align-items: center; gap: 10px; margin-top: 14px; flex-wrap: wrap; }
+.streak-chip { display: flex; align-items: center; gap: 6px; margin: 0 10px 14px; padding: 8px 12px; border-radius: 999px; text-decoration: none; color: var(--ink); border: 1px solid var(--line, rgba(0,0,0,.1)); font-size: .9rem; }
+.streak-chip svg { color: var(--ink-3, #999); }
+.streak-chip span { color: var(--ink-2); font-size: .8rem; }
+.streak-chip.risk { border-color: var(--warn); }
+.streak-banner { display: flex; gap: 12px; align-items: center; margin-top: 12px; padding: 12px 14px; border-radius: var(--r-2, 12px); background: var(--accent-soft); color: var(--ink); }
+.streak-banner svg { color: var(--accent); }
+.streak-banner.milestone { background: var(--accent); color: var(--on-accent); }
+.streak-banner.milestone svg { color: var(--on-accent); }

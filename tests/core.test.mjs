@@ -300,3 +300,21 @@ test('speaking: every lesson has a speaking block; produce, respond and (B1+) ta
   const L2 = buildDailyLesson(s, c, 30, { rnd: rng(4) });
   assert.ok(L2.blocks.find(b => b.id === 'speaking').items.some(x => x.speakMode === 'talk'));
 });
+
+test('streak: state, milestones, automatic freeze and calendar reminder', async () => {
+  const { streakState, autoFreeze, earnFreezes, reminderICS } = await import('../js/core/streak.js');
+  const s = defaultState();
+  const now = new Date('2026-06-10T20:00:00');
+  for (let i = 2; i <= 9; i++) { const d = new Date(now); d.setDate(d.getDate() - i); s.days[dayKey(d)] = { minutes: 10, items: 5, courses: {} }; }
+  // yesterday missed: at risk / broken without a freeze
+  assert.equal(streakState(s, now).current, 0);
+  s.streak.freezes = 1;
+  assert.equal(autoFreeze(s, now), true);
+  const st = streakState(s, now);
+  assert.equal(st.current, 8); assert.equal(st.atRisk, true); assert.equal(st.urgent, true); assert.equal(st.next, 14);
+  assert.equal(s.streak.freezes, 0);
+  assert.equal(autoFreeze(s, now), false, 'not twice');
+  s.days[dayKey(now)] = { minutes: 5, items: 3, courses: {} };
+  assert.equal(earnFreezes(s, now), 1);
+  assert.match(reminderICS({ hour: 7, minute: 30 }), /DTSTART:\d{8}T073000[\s\S]*RRULE:FREQ=DAILY/);
+});

@@ -1,6 +1,7 @@
 // Boot, shell rendering and hash router.
 import { store, S, NAV, L, go, sheet, activeCourse, myCourses, setActive, closeAllSheets } from './app.js';
 import { html, raw, icon, toast } from './lib/dom.js';
+import { streakState, autoFreeze, earnFreezes } from './core/streak.js';
 
 const VIEWS = {
   welcome: () => import('./views/welcome.js'),
@@ -42,6 +43,7 @@ function renderShell(route) {
   const active = activeCourse();
   document.getElementById('sidebar').innerHTML = html`
     <a class="brand" href="#/today">${raw(BRAND)}<span class="brand-name">LanguageForge</span></a>
+    ${courses.length ? (() => { const ss = streakState(S()); return html`<a class="streak-chip ${ss.studiedToday ? 'lit' : ss.atRisk ? 'risk' : ''}" href="#/today" title="${ss.studiedToday ? 'Streak safe today' : 'Do a lesson today to keep your streak'}">${icon('flame', 18)}<strong>${ss.current}</strong><span>${ss.studiedToday ? 'day streak ✓' : ss.atRisk ? 'at risk today' : 'day streak'}</span></a>`; })() : ''}
     ${courses.length ? html`<div class="lang-switch"><label class="sr-only" for="lang-switch">Active language</label>
       <select id="lang-switch" class="input">${courses.map(c => html`<option value="${c.id}" ${active?.id === c.id ? 'selected' : ''}>${c.course.name}</option>`)}</select></div>` : ''}
     ${groups.map(g => html`<div class="nav-group eyebrow">${g}</div><nav class="nav">${NAV.filter(n => n.group === g).map(n => html`<a href="#/${n.id}" ${route === n.id ? 'aria-current="page"' : ''}>${icon(n.icon)}<span title="${n.label}">${L(n.label)}</span></a>`)}</nav>`)}
@@ -102,6 +104,9 @@ async function route() {
     main.innerHTML = html`<div class="page narrow"><div class="card"><h2>Something went wrong</h2><p class="muted">This page failed to load: ${e.message}. Your progress is safe.</p><a class="btn" href="#/today">Back to Today</a></div></div>`.toString();
   }
 }
+
+// Streak upkeep on launch: earn freezes, and use one automatically for a missed day.
+{ let used = false; store.update(st => { earnFreezes(st); used = autoFreeze(st); }); if (used) setTimeout(() => toast('A streak freeze covered yesterday: your streak is safe.'), 600); }
 
 window.addEventListener('hashchange', route);
 store.subscribe(() => applyPrefs());
