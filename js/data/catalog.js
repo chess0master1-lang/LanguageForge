@@ -91,6 +91,7 @@ export const CATALOG = [
   // ——— Modern languages ———
   L('es', 'Spanish', 'spa', 'Indo-European › Romance', 'Spain, the Americas', 'latin', 'living', { tier: 'structured', course: 'es', endonym: 'español' }),
   L('fr', 'French', 'fra', 'Indo-European › Romance', 'France, Canada, Africa', 'latin', 'living', { tier: 'structured', course: 'fr', endonym: 'français' }),
+  L('ht', 'Haitian Creole', 'hat', 'Creole › French-based', 'Haiti', 'latin', 'living', { endonym: 'Kreyòl ayisyen' , tier: 'structured', course: 'ht' }),
   L('it', 'Italian', 'ita', 'Indo-European › Romance', 'Italy', 'latin', 'living', { tier: 'structured', course: 'it', endonym: 'italiano' }),
   L('pt', 'Portuguese', 'por', 'Indo-European › Romance', 'Brazil, Portugal, Africa', 'latin', 'living', { tier: 'structured', course: 'pt', endonym: 'português' }),
   L('gl', 'Galician', 'glg', 'Indo-European › Romance', 'Galicia (Spain)', 'latin', 'living', { endonym: 'galego' , tier: 'structured', course: 'gl' }),
@@ -120,6 +121,7 @@ export const CATALOG = [
   L('el', 'Greek (Modern)', 'ell', 'Indo-European › Hellenic', 'Greece, Cyprus', 'greek', 'living', { tier: 'structured', course: 'el', endonym: 'Ελληνικά' }),
   L('hy', 'Armenian', 'hye', 'Indo-European › Armenian', 'Armenia', 'armenian', 'living', { tier: 'structured', course: 'hy' }),
   L('fa', 'Persian (Farsi)', 'pes', 'Indo-European › Iranian', 'Iran', 'arabic', 'living', { tier: 'structured', course: 'fa' }),
+  L('tg', 'Tajik', 'tgk', 'Indo-European › Iranian', 'Tajikistan', 'cyrillic', 'living', { endonym: 'тоҷикӣ' , tier: 'structured', course: 'tg' }),
   L('ckb', 'Central Kurdish (Sorani)', 'ckb', 'Indo-European › Iranian', 'Iraq, Iran', 'arabic', 'living'),
   L('kmr', 'Northern Kurdish (Kurmanji)', 'kmr', 'Indo-European › Iranian', 'Turkey, Syria, Iraq', 'latin', 'living'),
   L('ps', 'Pashto', 'pbt', 'Indo-European › Iranian', 'Afghanistan, Pakistan', 'arabic', 'living', { tier: 'structured', course: 'ps' }),
