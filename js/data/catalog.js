@@ -153,7 +153,7 @@ export const CATALOG = [
   L('he', 'Hebrew (Modern)', 'heb', 'Afro-Asiatic › Semitic', 'Israel', 'hebrew', 'living', { tier: 'structured', course: 'he' }),
   L('am', 'Amharic', 'amh', 'Afro-Asiatic › Semitic', 'Ethiopia', 'ethiopic', 'living', { tier: 'structured', course: 'am' }),
   L('om', 'Oromo', 'orm', 'Afro-Asiatic › Cushitic', 'Ethiopia, Kenya', 'latin', 'living', { tier: 'structured', course: 'om', endonym: 'Afaan Oromoo' }),
-  L('ti', 'Tigrinya', 'tir', 'Afro-Asiatic › Semitic', 'Eritrea, Ethiopia', 'ethiopic', 'living'),
+  L('ti', 'Tigrinya', 'tir', 'Afro-Asiatic › Semitic', 'Eritrea, Ethiopia', 'ethiopic', 'living', { tier: 'structured', course: 'ti', endonym: 'ትግርኛ' }),
   L('mt', 'Maltese', 'mlt', 'Afro-Asiatic › Semitic', 'Malta', 'latin', 'living', { tier: 'structured', course: 'mt' }),
   L('so', 'Somali', 'som', 'Afro-Asiatic › Cushitic', 'Horn of Africa', 'latin', 'living', { tier: 'structured', course: 'so' }),
   L('ha', 'Hausa', 'hau', 'Afro-Asiatic › Chadic', 'West Africa', 'latin', 'living', { tier: 'structured', course: 'ha' }),
