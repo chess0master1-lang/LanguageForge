@@ -364,6 +364,26 @@ test('C2: authored writing tasks are well formed and reach learners with a model
   assert.ok(talk.rubric && talk.rubric.length >= 4);
 });
 
+test('C2 writing: some tasks are mediation tasks built on the course’s own C2 reading', async () => {
+  const X = await import('../js/core/exercises.js');
+  const es = COURSES.es;
+  let based = 0, authored = 0, kinds = new Set();
+  for (let i = 0; i < 200; i++) {
+    const w = X.freeWriteExercise(es, 6);
+    if (w.basedOn) {
+      based++;
+      assert.ok(es.texts.some(t => t.title === w.basedOn && t.level === 'C2'), 'based on a C2 reading');
+      assert.ok(w.prompt.includes(w.basedOn) && w.rubric && w.rubric.length >= 4);
+      kinds.add(w.prompt.split(' ')[2]);
+    }
+    if (w.model) authored++;
+  }
+  assert.ok(based > 20 && based < 90, `mediation writing tasks: ${based}/200`);
+  assert.ok(authored > 80, `authored tasks still come first: ${authored}/200`);
+  assert.ok(kinds.size >= 2, 'reviews, commentaries and replies');
+  for (let i = 0; i < 40; i++) assert.equal(X.freeWriteExercise(es, 5).basedOn, undefined, 'no mediation writing below C2');
+});
+
 test('writing: target phrases count when inflected, but unrelated words do not', async () => {
   const { usedTargets } = await import('../js/core/exercises.js');
   const { normalize } = await import('../js/core/grading.js');

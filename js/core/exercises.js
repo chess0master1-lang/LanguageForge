@@ -357,7 +357,22 @@ export function freeWriteExercise(course, levelIdx, rnd = Math.random) {
   // Authored tasks for this course at the learner's level (or the closest below) come first: they carry
   // their own requirements, words to use and a model answer.
   const tasks = (course.writing || []).filter(w => levelIndex(w.level) <= band && levelIndex(w.level) >= band - 1);
-  if (tasks.length && rnd() < 0.75) {
+  const r = rnd();
+  // At C2, a quarter of writing tasks are mediation tasks built on the course's own C2 reading, as in the talks:
+  // review a story, comment on a poem or classical text, or answer a column by arguing the opposite case.
+  const c2Texts = band >= 6 ? (course.texts || []).filter(t => t.level === 'C2') : [];
+  if (c2Texts.length && r >= 0.6 && r < 0.85) {
+    const t = c2Texts[Math.floor(rnd() * c2Texts.length)], kind = t.kind || '';
+    const prompt = /fiction|story|novel/i.test(kind)
+      ? `Write a short review of “${t.title}” for a literary magazine (150–200 words): summarise it without giving the ending away, then say what makes it work and who should read it.`
+      : /poem|verse|letter|song|classic|couplet/i.test(kind)
+        ? `Write a commentary on “${t.title}” (150–200 words): what it says, how it says it (images, figures of speech, word order), and whether it still speaks to readers today.`
+        : `Write a reply to the column “${t.title}” for the same newspaper (150–200 words): summarise its argument fairly, then argue the opposite case.`;
+    const targets = shuffle(course.vocab.filter(v => !v.sentence && v.lvl === 'C2' && v.cat === 'academic'), rnd).slice(0, 4);
+    return { courseId: course.id, type: 'freewrite', skill: 'writing', level: 6, input: 'long', prompt, sub: 'Re-read the text in Immersion first. Quote it once, exactly; put everything else in your own words.',
+      instruction: `Write in ${course.name}`, targets, mode: 'open', answer: [], rubric: C2_WRITING_RUBRIC, basedOn: t.title };
+  }
+  if (tasks.length && (band >= 6 && c2Texts.length ? r < 0.6 : r < 0.75)) {
     const top = Math.max(...tasks.map(w => levelIndex(w.level)));
     const pool = tasks.filter(w => levelIndex(w.level) === top);
     const w = pool[Math.floor(rnd() * pool.length)];
