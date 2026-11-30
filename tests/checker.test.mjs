@@ -62,3 +62,10 @@ test('Target: a wrong article or case form is wrong, not close (German, Spanish)
   assert.equal(T('el casa es grande', ['la casa es grande']).verdict, 'wrong');
   assert.equal(T('Ich möchte einen Kaffee', ['Ich möchte einen Kaffee.'], de).verdict, 'correct');
 });
+
+test('Target: suffixing languages treat a different ending as an inflection error', () => {
+  const tr = COURSES.tr;
+  const r = T('Okulda gidiyorum', ['Okula gidiyorum'], tr);
+  assert.equal(r.verdict, 'wrong'); assert.equal(r.category, 'inflection');
+  assert.equal(T('Mañana voy a viajar con mi hermano a Sevila', ['Mañana voy a viajar con mi hermano a Sevilla']).verdict, 'close');
+});

@@ -136,7 +136,7 @@ export const CATALOG = [
   L('ha', 'Hausa', 'hau', 'Afro-Asiatic › Chadic', 'West Africa', 'latin', 'living'),
   L('kab', 'Kabyle', 'kab', 'Afro-Asiatic › Berber', 'Algeria', 'latin', 'living'),
   L('tzm', 'Central Atlas Tamazight', 'tzm', 'Afro-Asiatic › Berber', 'Morocco', 'tifinagh', 'living'),
-  L('tr', 'Turkish', 'tur', 'Turkic', 'Türkiye', 'latin', 'living'),
+  L('tr', 'Turkish', 'tur', 'Turkic', 'Türkiye', 'latin', 'living', { tier: 'structured', course: 'tr', endonym: 'Türkçe' }),
   L('az', 'Azerbaijani', 'azj', 'Turkic', 'Azerbaijan', 'latin', 'living'),
   L('kk', 'Kazakh', 'kaz', 'Turkic', 'Kazakhstan', 'cyrillic', 'living'),
   L('uz', 'Uzbek', 'uzn', 'Turkic', 'Uzbekistan', 'latin', 'living'),

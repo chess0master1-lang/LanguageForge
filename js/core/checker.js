@@ -103,16 +103,20 @@ export function alignTokens(exp, giv) {
   return ops;
 }
 
+const SUFFIXING = new Set(['tr', 'fi', 'hu', 'et', 'ko', 'ja', 'az', 'uz', 'kk', 'tt', 'ba', 'eu', 'ta', 'te', 'kn', 'ml', 'mn', 'qu']);
+
 function classifySub(e, g, course) {
   if (stripMarks(e) === stripMarks(g)) return 'accent';
   const articles = (course?.articles || []).map(a => normalize(a, course.script));
   if (articles.includes(e) && articles.includes(g)) return 'article';
   const d = levenshtein(e, g), len = Math.max([...e].length, [...g].length);
   // A “typo” that produces another real word (pero → perro) is a genuine error, not a slip.
-  const realWord = course?.index?.has?.(g) || (course?.words || []).some(w => w[0] === g);
+  const realWord = course?.index?.has?.(g) || (course?.words || course?.meta?.words || []).some(w => (Array.isArray(w) ? w[0] : w) === g);
   const elen = [...e].length;
-  if (elen >= 5 && d <= (elen >= 9 ? 2 : 1) && !realWord) return 'typo';
   let common = 0; while (common < e.length && common < g.length && e[common] === g[common]) common++;
+  // Suffixing languages: same stem, different ending (okula → okulda) is a wrong case/person ending, not a slip.
+  if (SUFFIXING.has(course?.id) && common >= 3 && common >= Math.max(e.length, g.length) - 4 && e.length !== g.length) return 'inflection';
+  if (elen >= 5 && d <= (elen >= 9 ? 2 : 1) && !realWord) return 'typo';
   if (common >= 3 && common >= Math.min(e.length, g.length) - 4) return 'inflection';
   return 'word';
 }
@@ -190,8 +194,8 @@ export function smartGrade(input, ex, course) {
   if (t.verdict === 'correct') return { ...base, verdict: 'correct', expected: t.expected, note: t.note, diff: t.diff };
   const rank = { correct: 0, accent: 1, close: 2, wrong: 3 };
   let verdict = rank[base.verdict] <= rank[t.verdict] ? base.verdict : t.verdict;
-  // A wrong article/case form (ein → einen, el → la) is a grammar error, not a near miss.
+  // A wrong article/case form (ein → einen, el → la) or ending (okula → okulda) is a grammar error, not a near miss.
   // (Leaving an article out of a single vocabulary answer stays lenient via grade().)
-  if (verdict === 'close' && t.errors?.some(e => e.type === 'article')) verdict = 'wrong';
+  if (verdict === 'close' && t.errors?.some(e => e.type === 'article' || e.type === 'inflection')) verdict = 'wrong';
   return { verdict, expected: t.expected || base.expected, note: t.note || base.note, diff: t.diff, category: verdict === 'wrong' ? t.category || 'word' : t.category, errors: t.errors };
 }
