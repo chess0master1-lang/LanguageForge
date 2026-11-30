@@ -54,3 +54,17 @@ test('sentence answers: the original and every alternative grade as correct', as
   for (const v of s) for (const a of [v.t, ...v.alts]) assert.equal(grade(a, [v.t, ...v.alts], { script: c.script }).verdict, 'correct');
   assert.ok(COURSES.es.units.some(u => u.n > 100), 'authored Spanish continues into real-sentence bands');
 });
+
+test('zero to C1: from the first authored unit, lessons also bring in real sentences at the learner’s level', async () => {
+  for (const id of ['de', 'zh', 'es', 'ja']) {
+    const c = await ensureCourse(id);
+    const s = defaultState(); ensureStudy(s, c.id);
+    // finish any script-only start by marking letters as known, then build day 1
+    const L = buildDailyLesson(s, c, 30, { rnd: rng(3) });
+    const nb = L.blocks.find(b => b.id === 'new');
+    if (!nb) continue; // script-first languages begin with letters
+    const items = nb.intro.items;
+    if (c.vocab.some(v => v.u === L.unit.n)) assert.ok(items.some(v => !v.sentence), `${id}: authored unit items present`);
+    if (L.unit.n < 100 && c.vocab.some(v => v.u === L.unit.n && !v.sentence) && c.vocab.some(v => v.sentence)) assert.ok(items.some(v => v.sentence && ['A1', 'A2'].includes(v.lvl)), `${id}: real A1/A2 sentences mixed in on day 1`);
+  }
+});

@@ -114,7 +114,21 @@ export function buildDailyLesson(state, course, minutes, { tts = false, sr = fal
   let candidates = inUnit.length ? inUnit : unseen.filter(v => !saved.includes(v));
   let newWords = {};
   if (candidates.some(v => v.sentence)) ({ list: candidates, newWords } = iPlusOne(state, course, candidates));
-  const fresh = [...saved, ...candidates].slice(0, newN);
+  // From zero to C1: while working through authored units, also bring in real graded sentences at or below
+  // the current unit's level (about 40% of new items), so vocabulary grows into the thousands along the way
+  // instead of waiting until every authored unit is finished.
+  let mixed = [];
+  if (unit.n < 100 && !unit.corpus && inUnit.length) { // not during script-only units
+    const ul = levelIndex(unit.level);
+    const pool = unseen.filter(v => v.sentence && v.u >= 100 && levelIndex(v.lvl) <= Math.max(ul, levelIndex('A1')) && !saved.includes(v));
+    if (pool.length) {
+      const r = iPlusOne(state, course, pool.slice(0, 400));
+      const k = Math.max(1, Math.round(newN * 0.4));
+      mixed = r.list.slice(0, k); Object.assign(newWords, r.newWords);
+    }
+  }
+  const authoredN = Math.max(0, newN - mixed.length);
+  const fresh = [...saved, ...candidates.slice(0, authoredN), ...mixed].slice(0, newN);
   if (fresh.length) blocks.push({ id: 'new', title: `New: ${unit.title}`, strand: 'language', objective: unit.goal, intro: { kind: 'vocab', items: fresh, newWords },
     items: fresh.map(v => X.vocabExercise(course, v, null, { ...opts, forceType: 'choose' })) });
 
