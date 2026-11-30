@@ -24,21 +24,21 @@ const fr = topic('fr', 32, { cat: 'shopping', title: 'Au marché: shopping', can
   words: [['le magasin', 'shop'], ['le marché', 'market'], ['le prix', 'price'], ['bon marché', 'cheap', null, 'adj'], ['la caisse', 'till; checkout'], ['payer', 'to pay', null, 'v'], ['par carte', 'by card', null, 'adv'], ['en espèces', 'in cash', null, 'adv'], ['le ticket de caisse', 'receipt'], ['les soldes', 'the sales'], ['le sac', 'bag']],
   sum: 'Je voudrais … (I’d like); C’est combien ? / Ça coûte combien ? (how much?); C’est trop cher; Vous avez quelque chose de moins cher ?; Je peux payer par carte ?',
   body: ['**Asking politely**: *Je voudrais un kilo de pommes*, *Il me faudrait une taille plus grande*.', '**Prices**: *C’est combien ?* *Ça fait combien ?* (what does it come to?) *C’est trop cher*, *moins cher* (cheaper).', '**Paying**: *Je peux payer par carte ?* *en espèces* (cash); *Vous voulez le ticket ?* (the receipt?)'],
-  ex: [['Je voudrais un kilo de pommes, s’il vous plaît. — Voilà, ça fait trois euros.', 'I’d like a kilo of apples, please. — Here you are, that’s three euros.'], ['Je peux payer par carte ?', 'Can I pay by card?']],
+  ex: [['Je voudrais un kilo de pommes, s’il vous plaît. — Voilà, ça fait trois euros.', 'I’d like a kilo of apples, please. Here you are, that’s three euros.'], ['Je peux payer par carte ?', 'Can I pay by card?']],
   drills: [{ p: 'How much is it?: C’est ___ ?', a: ['combien'] }, { p: 'too expensive: trop ___', a: ['cher'] }, { p: 'I’d like a coffee: Je ___ un café', a: ['voudrais'] }] });
 
 const it = topic('it', 29, { cat: 'shopping', title: 'Al mercato: shopping', can: ['Say vorrei …', 'Ask Quanto costa?', 'Pay con la carta or in contanti'],
   words: [['il negozio', 'shop'], ['il mercato', 'market'], ['il prezzo', 'price'], ['economico', 'cheap; inexpensive', null, 'adj'], ['la cassa', 'till; checkout'], ['pagare', 'to pay', null, 'v'], ['con la carta', 'by card', null, 'adv'], ['in contanti', 'in cash', null, 'adv'], ['lo scontrino', 'receipt'], ['i saldi', 'the sales'], ['il sacchetto', 'bag']],
   sum: 'Vorrei … (I’d like); Quanto costa? / Quanto costano? (how much?); È troppo caro; Avete qualcosa di più economico?; Posso pagare con la carta?',
   body: ['**Asking politely**: *Vorrei un chilo di mele*, *Mi dà due etti di prosciutto?*', '**Prices**: *Quanto costa?* (one thing), *Quanto costano?* (several), *Quant’è?* (what do I owe?); *troppo caro*, *più economico*.', '**Paying**: *Posso pagare con la carta?* *in contanti*; keep the *scontrino* (receipt).'],
-  ex: [['Vorrei un chilo di mele, per favore. — Ecco, sono tre euro.', 'I’d like a kilo of apples, please. — Here you are, that’s three euros.'], ['Posso pagare con la carta?', 'Can I pay by card?']],
+  ex: [['Vorrei un chilo di mele, per favore. — Ecco, sono tre euro.', 'I’d like a kilo of apples, please. Here you are, that’s three euros.'], ['Posso pagare con la carta?', 'Can I pay by card?']],
   drills: [{ p: 'How much does it cost?: Quanto ___?', a: ['costa'] }, { p: 'too expensive: troppo ___', a: ['caro'] }, { p: 'I’d like a coffee: ___ un caffè', a: ['vorrei', 'Vorrei'] }] });
 
 const pt = topic('pt', 28, { cat: 'shopping', title: 'Na feira: shopping', can: ['Say eu queria …', 'Ask Quanto custa?', 'Pay com cartão or em dinheiro'],
   words: [['a loja', 'shop'], ['a feira', 'street market'], ['o preço', 'price'], ['barato', 'cheap', null, 'adj'], ['o caixa', 'till; checkout'], ['pagar', 'to pay', null, 'v'], ['com cartão', 'by card', null, 'adv'], ['em dinheiro', 'in cash', null, 'adv'], ['o recibo', 'receipt'], ['a promoção', 'special offer; sale'], ['a sacola', 'bag (Brazil)']],
   sum: 'Eu queria … (I’d like — the polite imperfect); Quanto custa? / Quanto é? (how much?); Está muito caro; Tem algo mais barato?; Posso pagar com cartão?',
   body: ['**Asking politely**: *Eu queria um quilo de maçãs*, *Me vê dois pães?* (Brazil, informal).', '**Prices**: *Quanto custa?* *Quanto é?* *Está muito caro*, *mais barato*.', '**Paying**: *Posso pagar com cartão?* *em dinheiro*; in Brazil many people also pay by *Pix*. Bag: *sacola* (Brazil), *saco* (Portugal).'],
-  ex: [['Eu queria um quilo de maçãs, por favor. — Aqui está, são três reais.', 'I’d like a kilo of apples, please. — Here you are, that’s three reais.'], ['Posso pagar com cartão?', 'Can I pay by card?']],
+  ex: [['Eu queria um quilo de maçãs, por favor. — Aqui está, são três reais.', 'I’d like a kilo of apples, please. Here you are, that’s three reais.'], ['Posso pagar com cartão?', 'Can I pay by card?']],
   drills: [{ p: 'How much does it cost?: Quanto ___?', a: ['custa'] }, { p: 'cheap: ___', a: ['barato'] }, { p: 'I’d like a coffee: Eu ___ um café', a: ['queria'] }] });
 
 const el = topic('el', 25, { cat: 'shopping', title: 'Στη λαϊκή: shopping', can: ['Say θα ήθελα …', 'Ask Πόσο κάνει;', 'Pay με κάρτα or μετρητά'],
@@ -73,7 +73,7 @@ const vi = topic('vi', 23, { cat: 'family', title: 'Gia đình tôi: family', ca
   words: [['bố', 'father (north)'], ['mẹ', 'mother'], ['anh trai', 'older brother'], ['chị gái', 'older sister'], ['em trai', 'younger brother'], ['em gái', 'younger sister'], ['ông', 'grandfather'], ['bà', 'grandmother'], ['con trai', 'son'], ['con gái', 'daughter'], ['vợ', 'wife'], ['chồng', 'husband']],
   sum: 'siblings by age: anh / chị (older), em (younger) + trai (male) / gái (female); family words double as pronouns (anh, chị, em, ông, bà) chosen by age; Gia đình bạn có mấy người?',
   body: ['**Siblings by age**: *anh trai, chị gái* (older), *em trai, em gái* (younger).', '**Family words as pronouns**: you address people as *anh, chị, em, ông, bà* depending on their age relative to you.', '**How many?** *Gia đình bạn có mấy người?* — *Gia đình tôi có bốn người*. Father is *bố* in the north, *ba* in the south.'],
-  ex: [['Gia đình bạn có mấy người? — Gia đình tôi có bốn người.', 'How many people are in your family? — There are four of us.'], ['Tôi có một anh trai và một em gái.', 'I have an older brother and a younger sister.']],
+  ex: [['Gia đình bạn có mấy người? — Gia đình tôi có bốn người.', 'How many people are in your family? There are four of us.'], ['Tôi có một anh trai và một em gái.', 'I have an older brother and a younger sister.']],
   drills: [{ p: 'older brother: anh ___', a: ['trai'] }, { p: 'younger sister: em ___', a: ['gái', 'gai'] }, { p: 'family: gia ___', a: ['đình', 'dinh'] }] });
 
 const ja = topic('ja', 26, { cat: 'weather', title: 'てんきと きせつ: weather', can: ['Say あつい, さむい, あめが ふって います', 'Name the seasons', 'Say あしたは あめでしょう'],
