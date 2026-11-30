@@ -1,11 +1,11 @@
 // Exercise runner: renders one exercise at a time, grades input, shows feedback, and reports results.
-import { html, raw, esc, icon, tl, shuffle } from '../lib/dom.js';
+import { html, raw, esc, icon, tl, shuffle, toast } from '../lib/dom.js';
 import { grade, normalize, compareTranscript } from '../core/grading.js';
 import { smartGrade, checkResponse } from '../core/checker.js';
 import { speak, hasTTS, hasSR, recognize, recognizeLong, canRecord, startRecording, pauseStats, voiceFor } from '../core/speech.js';
 import { usedTargets, TYPES } from '../core/exercises.js';
 import { SCRIPTS } from '../data/scripts.js';
-import { L, S } from '../app.js';
+import { L, S, store } from '../app.js';
 import { openTutor } from './tutor-panel.js';
 
 // Short self-check descriptions per level (paraphrased summaries of CEFR spoken-production expectations).
@@ -40,8 +40,13 @@ export function createRunner(el, o) {
   const tts = hasTTS(course);
   const total = () => (items ? items.length : null);
 
+  // “Can’t speak / can’t listen now”: skip those items for an hour (like being on a bus), without penalty.
+  const paused = kind => { const p = S().profile; return (kind === 'speak' ? p.noSpeakUntil : p.noAudioUntil) > Date.now(); };
+  const needsAudio = e => !e.prompt && (e.audio || e.audioUrl) || e.type === 'listen' || e.type === 'dictation';
+  const skippable = e => e && ((e.input === 'speak' && paused('speak')) || (needsAudio(e) && paused('audio')));
   function nextItem() {
-    if (items) return items[idx] || null;
+    if (items) { while (skippable(items[idx])) idx++; return items[idx] || null; }
+    for (let i = 0; i < 20; i++) { const e = o.next(); if (!skippable(e)) return e; }
     return o.next();
   }
 
@@ -167,9 +172,10 @@ export function createRunner(el, o) {
   function actionsHTML() {
     if (answered) return html`<span class="spacer"></span><button class="btn primary lg" data-act="next" id="next">${L('Continue', 2)} ${icon('arrow')}</button>`;
     if (ex.input === 'choice') return html`<button class="btn ghost" data-act="skip">I don’t know</button>`;
-    if (ex.input === 'speak' && !hasSR(course)) return html`<span class="muted small">How did it go?</span>${selfButtons()}`;
+    if (ex.input === 'speak' && !hasSR(course)) return html`<button class="btn ghost sm" data-act="no-speak">Can’t speak now</button><span class="muted small">How did it go?</span>${selfButtons()}`;
     if (ex.input === 'long') return html`<button class="btn ghost" data-act="skip">Skip</button><span class="spacer"></span><button class="btn primary lg" data-act="check">${L('Check', 2)}</button>`;
-    if (ex.input === 'speak') return html`<button class="btn ghost" data-act="skip">Skip</button>`;
+    if (ex.input === 'speak') return html`<button class="btn ghost" data-act="skip">Skip</button><button class="btn ghost sm" data-act="no-speak">Can’t speak now</button>`;
+    if (needsAudio(ex)) return html`<button class="btn ghost" data-act="skip">I don’t know</button><button class="btn ghost sm" data-act="no-audio">Can’t listen now</button><span class="spacer"></span><button class="btn primary lg" data-act="check" id="check">${L('Check', 2)}</button>`;
     return html`<button class="btn ghost" data-act="skip">I don’t know</button><span class="spacer"></span><button class="btn primary lg" data-act="check" id="check">${L('Check', 2)}</button>`;
   }
   const selfButtons = () => html`<button class="btn sm" data-self="1">Couldn’t</button><button class="btn sm" data-self="2">Hard</button><button class="btn sm" data-self="3">Good</button><button class="btn sm" data-self="4">Easy</button>`;
@@ -194,6 +200,12 @@ export function createRunner(el, o) {
       if (act === 'ask') openTutor({ course, context: { prompt: ex.prompt, expected: ex.answer?.[0], given: current.given, explain: ex.explain, type: typeLabel(ex) } });
       if (act === 'listen') doListen(t);
       if (act === 'talk') doTalk(t);
+      if (act === 'no-speak' || act === 'no-audio') {
+        const until = Date.now() + 60 * 60 * 1000;
+        store.update(st => { st.profile[act === 'no-speak' ? 'noSpeakUntil' : 'noAudioUntil'] = until; });
+        toast(act === 'no-speak' ? 'Speaking items paused for an hour. No penalty.' : 'Listening items paused for an hour. No penalty.');
+        idx++; show();
+      }
       if (act === 'record') doRecord(t);
       if (act === 'ai-feedback') aiFeedback(t);
       if (act === 'play-target') { if (ex.audioUrl) play(1); else speak(ex.audioAfter || ex.audio || ex.answer?.[0], course); }
