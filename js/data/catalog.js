@@ -206,6 +206,8 @@ export const CATALOG = [
   L('wo', 'Wolof', 'wol', 'Niger-Congo', 'Senegal, Gambia', 'latin', 'living', { tier: 'structured', course: 'wo', endonym: 'Wolof' }),
   L('ln', 'Lingala', 'lin', 'Niger-Congo › Bantu', 'DR Congo, Republic of the Congo', 'latin', 'living', { tier: 'structured', course: 'ln', endonym: 'Lingála' }),
   L('tw', 'Twi (Akan)', 'twi', 'Niger-Congo › Kwa', 'Ghana', 'latin', 'living', { tier: 'structured', course: 'tw', endonym: 'Twi' }),
+  L('tn', 'Setswana', 'tsn', 'Niger-Congo › Bantu', 'Botswana, South Africa', 'latin', 'living', { tier: 'structured', course: 'tn', endonym: 'Setswana' }),
+  L('st', 'Sesotho', 'sot', 'Niger-Congo › Bantu', 'Lesotho, South Africa', 'latin', 'living', { tier: 'structured', course: 'st', endonym: 'Sesotho' }),
   L('rw', 'Kinyarwanda', 'kin', 'Niger-Congo › Bantu', 'Rwanda', 'latin', 'living', { tier: 'structured', course: 'rw', endonym: 'Ikinyarwanda' }),
   L('qu', 'Quechua (Southern)', 'quz', 'Quechuan', 'Andes', 'latin', 'living', { tier: 'structured', course: 'qu' }),
   L('gn', 'Guarani (Paraguayan)', 'gug', 'Tupian', 'Paraguay', 'latin', 'living', { tier: 'structured', course: 'gn', endonym: 'Avañe’ẽ' }),
