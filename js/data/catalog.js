@@ -167,7 +167,7 @@ export const CATALOG = [
   L('eu', 'Basque', 'eus', 'Isolate', 'Basque Country', 'latin', 'living', { tier: 'structured', course: 'eu' }),
   L('cy', 'Welsh', 'cym', 'Indo-European › Celtic', 'Wales', 'latin', 'living', { tier: 'structured', course: 'cy' }),
   L('ga', 'Irish', 'gle', 'Indo-European › Celtic', 'Ireland', 'latin', 'living', { tier: 'structured', course: 'ga' }),
-  L('gd', 'Scottish Gaelic', 'gla', 'Indo-European › Celtic', 'Scotland', 'latin', 'endangered'),
+  L('gd', 'Scottish Gaelic', 'gla', 'Indo-European › Celtic', 'Scotland', 'latin', 'endangered', { tier: 'structured', course: 'gd', endonym: 'Gàidhlig' }),
   L('br', 'Breton', 'bre', 'Indo-European › Celtic', 'Brittany', 'latin', 'endangered'),
   L('lt', 'Lithuanian', 'lit', 'Indo-European › Baltic', 'Lithuania', 'latin', 'living', { tier: 'structured', course: 'lt' }),
   L('lv', 'Latvian', 'lav', 'Indo-European › Baltic', 'Latvia', 'latin', 'living', { tier: 'structured', course: 'lv' }),
