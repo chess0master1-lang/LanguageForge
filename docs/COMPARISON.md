@@ -1,36 +1,39 @@
-# LanguageForge compared with Duolingo Max (and other apps): an honest scorecard
+# LanguageForge compared with Duolingo’s paid tiers (and other apps): an honest scorecard
 
-Last reviewed: 2026-11-30. Competitor features are taken from what those products publicly describe, rounded and hedged ("about"). Their internal models and data are not known here, and features change often.
+Last reviewed: 2026-11-30. Duolingo facts come from its help pages (“What is Super Duolingo”, “What is Duolingo Max”), its 2026 shareholder letters and press coverage of its April 2026 B2 release; prices come from third-party reviews and change often. Duolingo’s internal models and data are not known here.
 
-**Verdict: LanguageForge does not beat Duolingo Max on every metric.** It wins clearly on 9 of the 16 metrics below, roughly ties on 2, and loses on 5. The five losses need things a free, offline, account-free app cannot honestly claim:
-- recorded audio for every item
-- trained speech scoring on every device
-- push notifications and social leagues (both need a server)
-- an AI partner included in the price
-- paid teams reviewing every course
+**Verdict: LanguageForge does not beat Duolingo’s paid tiers overall.** Across the 24 features below it wins 9, ties 4 and loses 11. It wins on breadth, price, privacy, explicit grammar, advanced reading and writing practice, and transparency. Duolingo wins on how much material each course has, audio, speech, conversation, feedback on free answers, personalisation, measurement, reviewed content and habit features. Two things changed in 2026 and both favour Duolingo: Video Call is moving from Max into Super (new Super subscribers first, all Super subscribers by the end of 2026), and B2 content became free in nine languages.
 
-## Scorecard: LanguageForge vs Duolingo Max
+## Scorecard: LanguageForge vs Super Duolingo / Duolingo Max
 
-| # | Metric | LanguageForge | Duolingo Max | Winner |
+| # | Feature | LanguageForge | Duolingo (Super / Max) | Winner |
 |---|---|---|---|---|
-| 1 | Languages you can study | 313, incl. classical, liturgical and endangered | about 40 | **LanguageForge** |
-| 2 | Courses with written lessons to C1 | 98 languages with a complete route (list below), 10 more course-only, 3 more with a self-study route; C2 units for 68 of them | a few large courses reach about B2 | **LanguageForge** |
-| 3 | Price | Free, no ads | Subscription | **LanguageForge** |
-| 4 | Privacy and offline use | No account. Data stays on the device. Works offline | Account; partly offline | **LanguageForge** |
-| 5 | Grammar teaching | Every unit has explanations, drills and common mistakes, up to C1 (C2 for 68 languages: register, irony, literary and formal style) | Short tips; Max explains individual answers | **LanguageForge** |
-| 6 | Reading volume at B2–C2 | Graded texts, thousands of real sentences, Wikipedia matched to your level, saved words reviewed in context; short public-domain classics with original translations for 61 languages | Stories; limited advanced reading | **LanguageForge** |
-| 7 | Answer checking: naming the error | Word-by-word diagnosis (verb form, ending, article/case, order, missing/extra word, accent, negation); paraphrases accepted | Large answer lists; Max gives generative explanations | **Tie** (LanguageForge names the error type for free; Max writes fuller prose explanations) |
-| 8 | Adaptivity | FSRS scheduling, error-targeted remediation, i+1 sentences, load balancing, mastery-based path | Large-scale learner models trained on millions of users | **Tie** (Duolingo has more data; LanguageForge explains what it does) |
-| 9 | Speaking practice volume | Every lesson: say-it-from-English, role-plays A1–C2, shadowing, timed talks with fluency measures (150-second C2 talks, half of them built on the course’s own C2 reading) | Speaking exercises; Max Roleplay and Video Call | **LanguageForge** on structured volume (but see #12 and #13) |
-| 10 | Daily streak and habit | Streak card, milestones, automatic freezes, 5-minute rescue lesson, calendar reminder, badge | Streaks, freezes, push notifications, leagues, friends | **Duolingo** (push notifications and social features need a server) |
-| 11 | Native audio for every item | Recorded audio where licensed (Tatoeba); device voice elsewhere | Audio for every item | **Duolingo** |
-| 12 | Pronunciation and speech scoring | Browser speech recognition (Chrome/Edge); record and compare elsewhere | Trained speech grading on all platforms | **Duolingo** |
-| 13 | Open AI conversation | Optional, with your own API key | Included in Max | **Duolingo** |
-| 14 | Content review | Authored for LanguageForge; marked “pending native-speaker review” | Paid teams and testing | **Duolingo** |
-| 15 | Source transparency | Every sentence shows its source and licence; C1 readiness stated per language | Not shown | **LanguageForge** |
-| 16 | Several languages at once | Daily time is split across languages, with warnings when spread too thin | Switch between courses | **LanguageForge** |
+| 1 | Price | Free, no ads | Free tier with ads; Super about $60–84/year, Max about $168/year (third-party figures) | **LanguageForge** |
+| 2 | Privacy and account | No account; data stays on the device | Account; progress stored on Duolingo’s servers | **LanguageForge** |
+| 3 | Apps and offline | Installable web app, fully offline; no app-store app | Native iOS and Android apps and web; Max features mobile-only | **Tie** (offline vs polish) |
+| 4 | Languages | 313, incl. classical, liturgical and endangered (most are sentence practice only) | About 40 | **LanguageForge** |
+| 5 | Amount of material per course | Spanish: 18 written units, 191 taught words, 93 grammar drills, 9 dialogues, 8 role-plays, 8 texts, plus 8,000 real sentences; small languages far less | Large courses run to hundreds of units and thousands of lessons | **Duolingo**, by a wide margin |
+| 6 | Highest level taught | Written units to C1 in 98 languages, C2 units in 68 (thin; see #5) | B2, free since April 2026 in 9 languages; no C1/C2 courses | **LanguageForge** on ceiling only |
+| 7 | Content review | Authored for LanguageForge; all pending native-speaker review | Paid teams and testing (some newer courses built with AI) | **Duolingo** |
+| 8 | Grammar teaching | Every unit has explanations, drills and common mistakes, up to C1/C2 | Short tips; Explain My Answer explains individual answers | **LanguageForge** |
+| 9 | Advanced reading | Graded texts, Wikipedia matched to your level, saved words reviewed in context, public-domain classics for 61 languages | Stories, Advanced Stories (B2) | **LanguageForge** on volume beyond B2 |
+| 10 | Listening and audio | Native recordings only where Tatoeba has them (all 8,000 Spanish sentences; 28 of 304 packs have any audio); device voice elsewhere | Audio for every item; DuoRadio listening episodes | **Duolingo** |
+| 11 | Speaking practice | Every lesson: say-it-from-English, scripted role-plays A1–C2, shadowing, timed talks, C2 recitation | Speaking exercises; Video Call with Lily (now coming to Super); Roleplay (Max) | **Tie** (more structured drills here; a real conversation partner there) |
+| 12 | Pronunciation and speech scoring | Browser speech recognition where supported: word-level match and pause counts, no sound-level scoring | Trained speech grading on all platforms | **Duolingo** |
+| 13 | Conversation partner | Only with your own Anthropic API key (pay per use), text, any language | Video Call (voice) included; Roleplay in Max; about 6 languages | **Duolingo** |
+| 14 | Writing practice | Free writing with target words, model answers, C2 rubrics and mediation tasks | Mostly typed translation | **LanguageForge** |
+| 15 | Answer checking | Rule-based: names the error (ending/case, article, accent, order, missing or extra word); English answers checked by word overlap | Large answer lists; generative explanations | **Tie** |
+| 16 | Feedback on free speech and writing | Counts target phrases and shows a model; cannot judge correctness without the optional AI key | AI feedback reports after Roleplay and Video Call | **Duolingo** |
+| 17 | Personalisation | FSRS scheduling, per-skill estimates, error-targeted remediation, i+1 sentences; not validated on real learners | Models trained on millions of learners; personalised practice | **Duolingo**, narrowly (more transparent here) |
+| 18 | Placement and progress measurement | Adaptive per-skill placement up to C2; uncalibrated | Duolingo Score, aligned to CEFR | **Duolingo** |
+| 19 | Habit and social features | Streak card, milestones, automatic freezes, rescue lesson, calendar reminder | Streaks, push notifications, leagues, friends, quests | **Duolingo** |
+| 20 | Evidence that it works | None yet | Published efficacy studies | **Duolingo** |
+| 21 | Source transparency | Every sentence shows its source and licence; readiness stated per language | Not shown | **LanguageForge** |
+| 22 | Several languages at once | Daily time split across languages, with warnings | Switch between courses | **LanguageForge** |
+| 23 | Family sharing | Not needed (free) | Family plan for up to 6 | **Tie** in effect |
+| 24 | Non-language subjects | None | Math, music, chess | **Duolingo** |
 
-**Total: LanguageForge 9 wins, 2 ties, Duolingo 5 wins.** Speaking (#9) is counted as a LanguageForge win on structured practice volume only. On spoken interaction and scoring (#12, #13), Duolingo wins.
+**Total: LanguageForge 9, ties 4 (rows 3, 11, 15, 23), Duolingo 11.**
 
 ## The 98 complete zero-to-C1 routes
 
@@ -71,8 +74,10 @@ These still have only sentence practice, a self-study route, or nothing yet. The
 
 ## What would close the remaining gaps
 
-1. **Audio:** volunteer or licensed native recordings, each with its licence.
-2. **Speech scoring:** an on-device speech model (Whisper-class, WebAssembly) for pronunciation feedback without a server.
-3. **Content review:** native-speaker review of every authored course, language by language.
-4. **Reminders and social features:** an optional, opt-in sync service (privacy-preserving) for push reminders and friends.
-5. **AI partner:** a free on-device language model for conversation practice, once browsers can run one well enough.
+1. **Volume:** many more written units, words and drills per course; even Spanish is a small fraction of a large Duolingo course.
+2. **Audio:** volunteer or licensed native recordings, each with its licence.
+3. **Speech scoring:** an on-device speech model (Whisper-class, WebAssembly) for pronunciation feedback without a server.
+4. **Content review:** native-speaker review of every authored course, language by language.
+5. **Reminders and social features:** an optional, opt-in sync service (privacy-preserving) for push reminders and friends.
+6. **AI partner:** a free on-device language model for conversation practice, once browsers can run one well enough.
+7. **Evidence:** a fair test against Duolingo on independent proficiency measures after equal study time.
