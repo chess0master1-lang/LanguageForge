@@ -14,10 +14,10 @@ Last reviewed: 2026-11-30. Competitor features are taken from what those product
 | # | Metric | LanguageForge | Duolingo Max | Winner |
 |---|---|---|---|---|
 | 1 | Languages you can study | 313, incl. classical, liturgical and endangered | about 40 | **LanguageForge** |
-| 2 | Courses with written lessons to C1 | 98 languages with a complete route (list below), 10 more course-only, 3 more with a self-study route; C2 units for 35 of them | a few large courses reach about B2 | **LanguageForge** |
+| 2 | Courses with written lessons to C1 | 98 languages with a complete route (list below), 10 more course-only, 3 more with a self-study route; C2 units for 39 of them | a few large courses reach about B2 | **LanguageForge** |
 | 3 | Price | Free, no ads | Subscription | **LanguageForge** |
 | 4 | Privacy and offline use | No account. Data stays on the device. Works offline | Account; partly offline | **LanguageForge** |
-| 5 | Grammar teaching | Every unit has explanations, drills and common mistakes, up to C1 (C2 for 35 languages: register, irony, literary and formal style) | Short tips; Max explains individual answers | **LanguageForge** |
+| 5 | Grammar teaching | Every unit has explanations, drills and common mistakes, up to C1 (C2 for 39 languages: register, irony, literary and formal style) | Short tips; Max explains individual answers | **LanguageForge** |
 | 6 | Reading volume at B2–C2 | Graded texts, thousands of real sentences, Wikipedia matched to your level, saved words reviewed in context | Stories; limited advanced reading | **LanguageForge** |
 | 7 | Answer checking: naming the error | Word-by-word diagnosis (verb form, ending, article/case, order, missing/extra word, accent, negation); paraphrases accepted | Large answer lists; Max gives generative explanations | **Tie** (LanguageForge names the error type for free; Max writes fuller prose explanations) |
 | 8 | Adaptivity | FSRS scheduling, error-targeted remediation, i+1 sentences, load balancing, mastery-based path | Large-scale learner models trained on millions of users | **Tie** (Duolingo has more data; LanguageForge explains what it does) |
@@ -44,9 +44,9 @@ Modern Standard Arabic, Egyptian Arabic, Latin, Spanish, French, Haitian Creole,
 
 It does **not** mean professional review: all authored content is new and awaits native speakers. Sa'idi Arabic, Levantine Arabic, Bhojpuri, Turkmen, Uyghur, Lao, Tok Pisin, Xhosa and Chichewa have written units to C1 but little extra open reading, so they are labelled course-only. Most of the remaining 229 or so languages have too little open, licensed material to reach C1 honestly.
 
-## C2 material (35 languages)
+## C2 material (39 languages)
 
-Bengali, Catalan, Czech, Danish, Dutch, Egyptian Arabic, Finnish, French, German, Greek, Hebrew, Hindi, Hungarian, Indonesian, Italian, Japanese, Korean, Malay, Mandarin Chinese, Modern Standard Arabic, Norwegian, Persian, Polish, Portuguese, Romanian, Russian, Spanish, Swahili, Swedish, Tagalog, Thai, Turkish, Ukrainian, Urdu, Vietnamese.
+Afrikaans, Bengali, Catalan, Croatian, Czech, Danish, Dutch, Egyptian Arabic, Esperanto, Finnish, French, German, Greek, Hebrew, Hindi, Hungarian, Indonesian, Italian, Japanese, Korean, Malay, Mandarin Chinese, Modern Standard Arabic, Norwegian, Persian, Polish, Portuguese, Romanian, Russian, Slovak, Spanish, Swahili, Swedish, Tagalog, Thai, Turkish, Ukrainian, Urdu, Vietnamese.
 
 Each has C2 units (register, irony and idiom; formal or literary style), a C2 dialogue and role-play, an essay or column and a short story with inference questions, and two writing tasks with model answers. Lessons for C2 learners add 150-second talks and writing with C2 self-assessment rubrics. This is structured practice towards C2, not a promise of reaching it.
 
