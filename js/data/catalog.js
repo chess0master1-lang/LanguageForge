@@ -204,7 +204,7 @@ export const CATALOG = [
   L('wo', 'Wolof', 'wol', 'Niger-Congo', 'Senegal, Gambia', 'latin', 'living'),
   L('rw', 'Kinyarwanda', 'kin', 'Niger-Congo › Bantu', 'Rwanda', 'latin', 'living'),
   L('qu', 'Quechua (Southern)', 'quz', 'Quechuan', 'Andes', 'latin', 'living', { tier: 'structured', course: 'qu' }),
-  L('gn', 'Guarani (Paraguayan)', 'gug', 'Tupian', 'Paraguay', 'latin', 'living'),
+  L('gn', 'Guarani (Paraguayan)', 'gug', 'Tupian', 'Paraguay', 'latin', 'living', { tier: 'structured', course: 'gn', endonym: 'Avañe’ẽ' }),
   L('nv', 'Navajo', 'nav', 'Na-Dene', 'Southwestern United States', 'latin', 'endangered'),
   L('chr', 'Cherokee', 'chr', 'Iroquoian', 'United States', 'cherokee', 'endangered'),
   L('iu', 'Inuktitut', 'iku', 'Eskimo-Aleut', 'Canadian Arctic', 'syllabics', 'living'),
