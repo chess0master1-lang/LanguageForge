@@ -6,6 +6,7 @@ import { COURSES } from '../data/courses/index.js';
 import { ensureCourse } from '../core/learner.js';
 import { courseOutline, courseProgress, lessonsDone, skippedUnits, unitComplete, KIND_SKILL } from '../core/lessons.js';
 import { mistakeList, mistakeStats, mistakeDue, MASTER_STREAK } from '../core/mistakes.js';
+import { weeklyReport, reportLines, recommendations } from '../core/report.js';
 
 const PAGE = 30;
 const KIND_ICON = { learn: 'book', words: 'vault', listen: 'volume', speak: 'mic', write: 'pen', read: 'book', review: 'practice', test: 'award', grammar: 'grammar', dialogue: 'chat', roleplay: 'chat', letters: 'pen' };
@@ -34,6 +35,9 @@ export default function course(el, [courseId, focus]) {
         <div class="card"><div class="stat"><div class="v">${ms.open}</div><div class="k">mistakes in your notebook · ${ms.fixed} fixed</div></div>
           ${ms.due ? html`<a class="btn sm primary" style="margin-top:10px" href="#/lesson/${c.id}/mistakes">Fix ${ms.due} now</a>` : html`<p class="tiny faint" style="margin-top:8px">${ms.open ? 'Partly fixed items come back tomorrow.' : 'Anything you get wrong is noted here and comes back until you get it right on separate days.'}</p>`}</div>
       </div>
+      ${(() => { const recs = recommendations(s, c); const rep = weeklyReport(s, c); return html`<div class="grid g2" style="margin-top:16px">
+        <div class="card"><h3>Recommended for you</h3>${recs.length ? html`<div class="stack" style="margin-top:8px">${recs.map(r => html`<a class="card flat" style="text-decoration:none;color:inherit;padding:10px 12px" href="${r.href}"><strong>${r.label}</strong><div class="tiny faint">${r.why}</div></a>`)}</div>` : html`<p class="small muted">You have finished every lesson in this course.</p>`}</div>
+        <div class="card"><h3>Your week</h3><ul class="small" style="margin:8px 0 0;padding-left:18px">${reportLines(rep).map(l => html`<li style="margin-bottom:4px">${l}</li>`)}</ul>${rep.level ? html`<p class="tiny faint" style="margin-top:6px">Current estimate: about ${rep.level.label} (an internal estimate from your answers, not a certificate).</p>` : ''}</div></div>`; })()}
       ${ms.open ? notebook(s, c, ms, focus === 'mistakes') : ''}
       <div class="section-title"><h2>Sections</h2><span class="small muted">Lessons can be done in any order; the Continue button follows the path.</span></div>
       <div class="stack" id="sections">${outline.sections.map((sec, i) => { const ps = prog.sections[i]; return html`<details class="card" data-sec="${i}" ${i === openSec ? 'open' : ''}>

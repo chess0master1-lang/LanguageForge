@@ -9,6 +9,7 @@ import * as X from './exercises.js';
 import { normalize, stripMarks } from './grading.js';
 import { orderedUnits, skippedUnits, unitBelowLearner, unitItems } from './lessons.js';
 import { mistakeItems } from './mistakes.js';
+import { paceFactor } from './report.js';
 
 const ITEMS_PER_MIN = 2.2;
 
@@ -120,6 +121,8 @@ export function buildDailyLesson(state, course, minutes, { tts = false, sr = fal
   // Load balancing: when reviews pile up, introduce fewer new items so the backlog cannot snowball.
   let newN = Math.max(3, Math.min(20, Math.round(minutes / 3)));
   if (due.length > newN * 4) newN = Math.max(2, Math.round(newN / 2));
+  // Personal pace: fewer new items while recent accuracy is low, a few more while it is very high.
+  newN = Math.max(2, Math.round(newN * paceFactor(state, course.id, now)));
   let candidates = inUnit.length ? inUnit : unseen.filter(v => !saved.includes(v));
   let newWords = {};
   if (candidates.some(v => v.sentence)) ({ list: candidates, newWords } = iPlusOne(state, course, candidates));

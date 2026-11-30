@@ -173,3 +173,25 @@ test('placement: simulated learners are placed within a level of their true abil
     for (const [skill, r] of Object.entries(d.result())) assert.ok(Math.abs(r.est - ability) <= 1, `${skill}: true ${ability}, estimated ${r.est.toFixed(2)}`);
   }
 });
+
+test('report: weekly report, recommendations and personal pace come from the learner’s own activity', async () => {
+  const { weeklyReport, reportLines, recommendations, paceFactor } = await import('../js/core/report.js');
+  const c = COURSES.es;
+  const st = fresh(); ensureCourse(st, 'es');
+  const now = Date.parse('2026-11-30T18:00:00');
+  assert.match(reportLines(weeklyReport(st, c, now))[0], /No practice/);
+  const lesson = Ls.buildUnitLesson(st, c, Ls.nextLesson(st, c).id, {});
+  const items = lesson.blocks[0].items;
+  items.forEach((ex, i) => recordAnswer(st, ex, { verdict: i % 4 === 0 ? 'wrong' : 'correct', given: 'x' }, now - 3600e3 + i * 1000));
+  Ls.markLessonDone(st, 'es', lesson.lesson.id, 0.75, now - 1000);
+  const r = weeklyReport(st, c, now);
+  assert.equal(r.week.items, items.length); assert.equal(r.lessonsThisWeek, 1);
+  assert.ok(r.mistakes.open > 0 && r.newThisWeek > 0);
+  const lines = reportLines(r).join(' ');
+  assert.match(lines, /answers/); assert.match(lines, /Mistake notebook/);
+  const recs = recommendations(st, c, now);
+  assert.ok(recs.some(x => /mistake/i.test(x.label)) && recs[0].href.startsWith('#/lesson/es/U'));
+  assert.equal(paceFactor(fresh(), 'es', now), 1, 'no evidence: normal pace');
+  const slow = fresh(); for (let i = 0; i < 40; i++) slow.log.push({ t: now - i * 1000, c: 'es', ok: i % 2 });
+  assert.equal(paceFactor(slow, 'es', now), 0.5, 'struggling: half the new material');
+});
