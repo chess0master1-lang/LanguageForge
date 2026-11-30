@@ -269,7 +269,7 @@ export const CATALOG = [
   L('mni', 'Meitei (Manipuri)', 'mni', 'Sino-Tibetan', 'Manipur (India)', 'bengali', 'living', { note: 'FLORES text is in Bengali script; Meitei Mayek is also official.' }),
   L('mos', 'Mooré (Mossi)', 'mos', 'Niger-Congo › Gur', 'Burkina Faso', 'latin', 'living'),
   L('sg', 'Sango', 'sag', 'Creole › Ngbandi-based', 'Central African Republic', 'latin', 'living'),
-  L('scn', 'Sicilian', 'scn', 'Indo-European › Romance', 'Sicily (Italy)', 'latin', 'living'),
+  L('scn', 'Sicilian', 'scn', 'Indo-European › Romance', 'Sicily (Italy)', 'latin', 'living', { tier: 'structured', course: 'scn', endonym: 'Sicilianu' }),
   L('shn', 'Shan', 'shn', 'Kra-Dai › Tai', 'Shan State (Myanmar)', 'myanmar', 'living'),
   L('sd', 'Sindhi', 'snd', 'Indo-European › Indo-Aryan', 'Sindh (Pakistan), India', 'arabic', 'living'),
   L('sc', 'Sardinian', 'srd', 'Indo-European › Romance', 'Sardinia (Italy)', 'latin', 'living'),
