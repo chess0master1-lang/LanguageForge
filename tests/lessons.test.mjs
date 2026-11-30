@@ -220,3 +220,20 @@ test('social: XP, daily quests, weekly goal and friend codes work offline and re
   assert.throws(() => S.parseFriendCode('LF1.@@@'), /damaged/);
   assert.equal(S.leaderboard(other, new Date('2026-12-14T12:00:00'))[1].xp, 0, 'an old code counts 0 in a later week');
 });
+
+test('jump test: 20 hint-free questions from earlier sections; 80% moves the learner to the section', async () => {
+  const c = await loadCourse('es');
+  const st = fresh(); ensureCourse(st, 'es');
+  const outline = Ls.courseOutline(c);
+  const i = outline.sections.findIndex(s => s.part === 1 && s.level === 'A2');
+  const t = Ls.buildJumpTest(st, c, i, { tts: true });
+  const items = t.blocks[0].items;
+  assert.ok(items.length >= 20 && items.every(e => e && e.test && !e.hint));
+  const earlier = new Set(outline.sections.slice(0, i).flatMap(s => s.units.flatMap(u => Ls.unitItems(c, u.unit.n).map(v => v.id))));
+  assert.ok(items.filter(e => e.cardRef && e.cardKind === 'v').every(e => earlier.has(e.cardRef)), 'only material from before the section');
+  assert.equal(Ls.markJump(st, c, t.jump, 0.7), false);
+  assert.notEqual(Ls.nextLesson(st, c).unit, outline.sections[i].units[0].unit.n);
+  assert.equal(Ls.markJump(st, c, t.jump, 0.85), true);
+  assert.equal(Ls.nextLesson(st, c).unit, outline.sections[i].units[0].unit.n, 'after passing, the next lesson is the first of the section');
+  assert.equal(Ls.buildJumpTest(st, c, 0).jump, null, 'no test for the first section');
+});

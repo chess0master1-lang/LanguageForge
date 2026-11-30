@@ -344,6 +344,48 @@ export function buildUnitLesson(state, course, lessonId, opts = {}) {
   const all = courseOutline(course);
   let next = null;
   for (const sec of all.sections) for (const u of sec.units) { const i = u.lessons.findIndex(l => l.id === lessonId); if (i >= 0) next = u.lessons[i + 1] || null; }
-  if (!next) { const ui = course.units.findIndex(u => u.n === unit.n); for (const u of course.units.slice(ui + 1)) { const ls = unitLessons(course, u); if (ls.length) { next = ls[0]; break; } } }
+  if (!next) { const order = orderedUnits(course); const ui = order.findIndex(u => u.n === unit.n); for (const u of order.slice(ui + 1)) { const ls = unitLessons(course, u); if (ls.length) { next = ls[0]; break; } } }
   return { blocks, lesson, unit, next };
+}
+
+/**
+ * “Jump here” test for section i: 20 questions without hints, 12 from the section just before it and 8 from all
+ * earlier ones, plus up to 4 grammar items from earlier written units. Scoring 80% or more skips everything before
+ * the section (see markJump).
+ */
+export const JUMP_PASS = 0.8;
+export function buildJumpTest(state, course, sectionIndex, opts = {}) {
+  const outline = courseOutline(course);
+  const sec = outline.sections[sectionIndex];
+  if (!sec || sectionIndex < 1) return { blocks: [], jump: null };
+  const before = outline.sections.slice(0, sectionIndex);
+  const prev = before[before.length - 1];
+  const rnd = seeded(`${course.id}|jump|${sectionIndex}|${Math.floor((opts.now ?? Date.now()) / 864e5)}`);
+  const o = { ...opts, rnd };
+  const pool = secs => shuffled(secs.flatMap(s => s.units.flatMap(u => unitItems(course, u.unit.n))), rnd);
+  const older = before.slice(0, -1);
+  const seen = new Set();
+  const picked = [...pool([prev]).slice(0, 12), ...pool(older.length ? older : [prev])].filter(v => !seen.has(v.id) && seen.add(v.id)).slice(0, 20);
+  const typesS = ['recall', 'cloze', 'choosetl', 'order', 'listen'], typesW = ['recall', 'choose', 'recognize', 'recall', 'listen'];
+  const ex = picked.map((v, i) => { const t = (v.sentence ? typesS : typesW)[i % 5]; return forced(course, state, v, t === 'listen' && !opts.tts && !v.audio ? 'recall' : t, o); });
+  const unitNs = new Set(before.flatMap(s => s.units.map(u => u.unit.n)));
+  const gram = shuffled(course.grammar.filter(g => unitNs.has(g.u)), rnd).slice(0, 4).map(g => shuffled(X.grammarExercises(course, g), rnd)[0]);
+  const items = [...ex, ...gram].filter(Boolean).map(e => ({ ...e, hint: null, test: true }));
+  const lastUnit = prev.units[prev.units.length - 1].unit.n;
+  return {
+    blocks: items.length ? [{ id: 'test', title: `Jump to ${sec.name}`, strand: 'language', objective: `${items.length} questions on everything before ${sec.name}, without hints. Score ${Math.round(JUMP_PASS * 100)}% or more to start there.`, items }] : [],
+    jump: { sectionIndex, name: sec.name, lastUnit },
+  };
+}
+/** Record a jump test; on a pass, skip everything before the section. Returns true when passed. */
+export function markJump(state, course, jump, score, now = Date.now()) {
+  const cs = ensureCourse(state, course.id);
+  cs.jumps = cs.jumps || {};
+  cs.jumps[jump.sectionIndex] = { t: now, score: Math.round(score * 100) / 100 };
+  if (score < JUMP_PASS) return false;
+  const order = orderedUnits(course);
+  const cur = cs.skipUnits ? order.findIndex(u => u.n === cs.skipUnits) : -1;
+  if (order.findIndex(u => u.n === jump.lastUnit) > cur) cs.skipUnits = jump.lastUnit;
+  cs.unitScheme = 2;
+  return true;
 }

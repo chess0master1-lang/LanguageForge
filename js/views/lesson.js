@@ -10,7 +10,7 @@ import { recorder, celebrate } from '../ui/record.js';
 import { SCRIPTS, joiningForms, drillGlyph } from '../data/scripts.js';
 import { fmtMorph } from '../core/exercises.js';
 import { streakState, MILESTONES, earnFreezes } from '../core/streak.js';
-import { buildUnitLesson, markLessonDone } from '../core/lessons.js';
+import { buildUnitLesson, markLessonDone, buildJumpTest, markJump, JUMP_PASS } from '../core/lessons.js';
 import { mistakeItems, mistakeStats } from '../core/mistakes.js';
 
 const STRAND = { language: 'Language-focused learning', input: 'Meaning-focused input', output: 'Meaning-focused output', fluency: 'Fluency development' };
@@ -26,10 +26,12 @@ export default function lesson(el, [courseId, mode]) {
   const opts = { tts: hasTTS(course), sr: hasSR(course) };
   // Unit lessons (#/lesson/<course>/U<lesson id>) come from the course map; “mistakes” runs the mistake notebook.
   const unitLessonId = typeof mode === 'string' && mode.startsWith('U') ? mode.slice(1) : null;
-  const exitHref = unitLessonId || mode === 'mistakes' ? `#/course/${courseId}` : '#/today';
+  const jumpIndex = typeof mode === 'string' && /^J\d+$/.test(mode) ? Number(mode.slice(1)) : null;
+  const exitHref = unitLessonId || jumpIndex != null || mode === 'mistakes' ? `#/course/${courseId}` : '#/today';
   let plan;
   if (unitLessonId && /\.audio$/.test(unitLessonId)) { go(`#/audio/${courseId}/${unitLessonId}`); return; }
-  if (unitLessonId) plan = buildUnitLesson(s0, course, unitLessonId, opts);
+  if (jumpIndex != null) plan = buildJumpTest(s0, course, jumpIndex, opts);
+  else if (unitLessonId) plan = buildUnitLesson(s0, course, unitLessonId, opts);
   else if (mode === 'mistakes') {
     const items = mistakeItems(s0, course, 20, Date.now(), opts);
     plan = { blocks: items.length ? [{ id: 'mistakes', title: 'Fix your mistakes', strand: 'language', objective: `${items.length} item${items.length > 1 ? 's' : ''} you got wrong before. Each comes back until you get it right three times on separate days.`, items }] : [], unit: null };
@@ -111,10 +113,10 @@ export default function lesson(el, [courseId, mode]) {
 
   function finish() {
     const score = all.total ? all.correct / all.total : 0;
-    let lessonRec = null;
-    store.update(s => { const k = dayKey(); s.days[k] = s.days[k] || { minutes: 0, items: 0, correct: 0, courses: {}, lessons: 0 }; s.days[k].lessons++; s.courses[courseId].lessons++; if (unitLessonId) lessonRec = markLessonDone(s, courseId, unitLessonId, score); });
+    let lessonRec = null, jumped = false;
+    store.update(s => { const k = dayKey(); s.days[k] = s.days[k] || { minutes: 0, items: 0, correct: 0, courses: {}, lessons: 0 }; s.days[k].lessons++; s.courses[courseId].lessons++; if (unitLessonId) lessonRec = markLessonDone(s, courseId, unitLessonId, score); if (plan.jump) jumped = markJump(s, course, plan.jump, score); });
     const isTest = plan.lesson?.kind === 'test';
-    const nextHref = unitLessonId ? (isTest && score < 0.8 ? `#/lesson/${courseId}/U${unitLessonId}` : plan.next ? `#/lesson/${courseId}/U${plan.next.id}` : null) : null;
+    const nextHref = plan.jump ? (jumped ? `#/course/${courseId}` : `#/lesson/${courseId}/J${plan.jump.sectionIndex}`) : unitLessonId ? (isTest && score < 0.8 ? `#/lesson/${courseId}/U${unitLessonId}` : plan.next ? `#/lesson/${courseId}/U${plan.next.id}` : null) : null;
     const msNow = mistakeStats(S(), courseId);
     celebrate();
     let earned = 0; store.update(st => { earned = earnFreezes(st); });
@@ -135,6 +137,7 @@ export default function lesson(el, [courseId, mode]) {
         <h1 style="margin-top:6px">${all.total ? Math.round((all.correct / all.total) * 100) : 0}% accuracy across ${all.total} items</h1>
         ${extended ? html`<div class="streak-banner ${milestone ? 'milestone' : ''}">${icon('flame', 28)}<div><strong>${milestone ? `${sa.current}-day milestone!` : `Streak extended: ${sa.current} day${sa.current === 1 ? '' : 's'}`}</strong><div class="small">${milestone ? 'A real habit. Keep it going.' : `${sa.toNext} more to the ${sa.next}-day milestone.`}${earned ? ` You earned a streak freeze (${sa.freezes} available).` : ''}</div></div></div>` : ''}
         <p class="sub">${fmtMin(all.ms / 60000)} of focused practice. ${all.mistakes.length ? 'The items you missed are scheduled to come back soon — that’s the system working.' : 'Clean run.'}</p></div>
+      ${plan.jump ? html`<div class="card" style="margin-top:16px"><h3>${jumped ? `You start at ${plan.jump.name}` : `Not yet: ${Math.round(score * 100)}%`}</h3><p class="small muted">${jumped ? 'Everything before it is marked as known. Those items stay in Practice and the Vault, and anything you get wrong later comes back through the mistake notebook.' : `You need ${Math.round(JUMP_PASS * 100)}% to jump. The mistakes below are now in your notebook; review them and try again, or keep going unit by unit.`}</p><div class="row" style="margin-top:8px"><a class="btn sm" href="#/course/${courseId}">Course map</a></div></div>` : ''}
       ${unitLessonId && plan.lesson ? html`<div class="card" style="margin-top:16px"><h3>${plan.lesson.title} · ${plan.unit.title}</h3>
         <p class="small muted">${isTest ? (score >= 0.8 ? `Unit test passed with ${Math.round(score * 100)}%. The unit is complete.` : `Unit test: ${Math.round(score * 100)}%. Score 80% or more to complete the unit — review the mistakes below and try again.`) : `Lesson done${lessonRec?.n > 1 ? ` (${lessonRec.n} times, best ${Math.round((lessonRec.best || 0) * 100)}%)` : ''}.`}${plan.next ? ` Next: ${plan.next.title}.` : ''}</p>
         <div class="row" style="margin-top:8px"><a class="btn sm" href="#/course/${courseId}">Course map</a></div></div>` : ''}
@@ -151,7 +154,7 @@ export default function lesson(el, [courseId, mode]) {
       <div class="card" style="margin-top:16px"><h3>Areas to improve & recommended practice</h3>
         <p class="small muted">${weak.length ? `Weakest measured skills: ${weak.map(k => SKILL_LABEL[k]).join(', ')}.` : 'Not enough evidence yet to identify weak skills.'}</p>
         <div class="row" style="margin-top:8px">${recs.map(r => html`<a class="btn sm" href="#/practice/${courseId}/${r.type}">${r.label}</a>`)}</div></div>
-      <div class="row" style="margin-top:20px"><a class="btn" href="#/today">Back to Today</a><span class="spacer"></span><a class="btn" href="#/practice/${courseId}/mixed">Free practice</a><button class="btn primary lg" id="more">${nextHref ? (isTest && score < 0.8 ? 'Retake the test' : 'Next lesson') : 'Keep going'} ${icon('arrow')}</button></div>
+      <div class="row" style="margin-top:20px"><a class="btn" href="#/today">Back to Today</a><span class="spacer"></span><a class="btn" href="#/practice/${courseId}/mixed">Free practice</a><button class="btn primary lg" id="more">${plan.jump ? (jumped ? 'Course map' : 'Retake the test') : nextHref ? (isTest && score < 0.8 ? 'Retake the test' : 'Next lesson') : 'Keep going'} ${icon('arrow')}</button></div>
     </div>`;
     el.querySelector('#more').onclick = () => go(nextHref || `#/lesson/${courseId}/more-${Date.now()}`);
   }

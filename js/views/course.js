@@ -63,7 +63,7 @@ export default function course(el, [courseId, focus]) {
       });
       const more = from + PAGE < sec.units.length;
       body.insertAdjacentHTML('beforeend', html`${rows}${more ? html`<button class="btn sm" data-more="${from + PAGE}">Show ${Math.min(PAGE, sec.units.length - from - PAGE)} more units (${sec.units.length - from - PAGE} left)</button>` : ''}
-        ${from === 0 && Number(det.dataset.sec) > 0 ? html`<div class="row" style="margin-top:8px"><button class="btn sm ghost" data-skipto="${det.dataset.sec}">Skip to this section</button><span class="tiny faint">Marks earlier sections as known. Their items stay available in Practice and the Vault.</span></div>` : ''}`.toString());
+        ${from === 0 && Number(det.dataset.sec) > 0 ? html`<div class="row" style="margin-top:8px;flex-wrap:wrap"><a class="btn sm" href="#/lesson/${c.id}/J${det.dataset.sec}">Test out to here</a><button class="btn sm ghost" data-skipto="${det.dataset.sec}">Skip without a test</button><span class="tiny faint">A 20-question test on everything before this section; 80% moves you here. Skipped items stay in Practice and the Vault.</span></div>` : ''}`.toString());
       det.dataset.filled = '1';
     };
     el.querySelectorAll('details[data-sec]').forEach(det => {
