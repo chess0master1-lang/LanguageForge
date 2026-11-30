@@ -378,3 +378,13 @@ test('writing: target phrases count when inflected, but unrelated words do not',
   assert.equal(used['verosímil'], false);
   assert.equal(usedTargets('我觉得这个观点不无道理。', [{ t: '不无' }], s => s)[0].used, true);
 });
+
+test('C2 talks sometimes ask the learner to retell or rebut the course’s own C2 reading', async () => {
+  const X = await import('../js/core/exercises.js');
+  const es = COURSES.es;
+  const prompts = new Set();
+  let based = 0;
+  for (let i = 0; i < 60; i++) { const t = X.talkExercise(es, 6); prompts.add(t.prompt); if (t.basedOn) { based++; assert.ok(es.texts.some(x => x.title === t.basedOn && x.level === 'C2')); assert.ok(t.prompt.includes(t.basedOn)); } }
+  assert.ok(based > 5 && based < 55, `mediation talks: ${based}/60`);
+  assert.ok(X.talkExercise(es, 4).basedOn === null, 'no mediation talks below C2');
+});
