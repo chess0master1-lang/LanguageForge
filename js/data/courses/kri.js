@@ -19,7 +19,7 @@ export default makeCourse({
     { n: 7, level: "B1", title: "Negation and obligation", goal: "Say what you don’t do and what you must do.", can: ["Use nɔ: A nɔ no", "Use fɔ (must)"] },
     { n: 8, level: "B1", title: "Relative clauses and comparison", goal: "Add detail and compare.", can: ["Use we (who, which)", "Use pas (more than)"] },
     { n: 9, level: "B2", title: "Conditionals", goal: "Hypotheses and stories.", can: ["Use if … go …"] },
-    { n: 10, level: "C1", title: "Formal Krio and proverbs", goal: "Follow news and argue.", can: ["Use bɔt, so, ilɛk, bɔt (about)", "Explain proverbs"] },
+    { n: 10, level: "C1", title: "Formal Krio and proverbs", goal: "Follow news and argue.", can: ["Use bɔt (but), so, ilɛk se, pan (about)", "Explain proverbs"] },
     { n: 11, level: "A2", title: "Mi famili: family", goal: "Introduce your family and talk about relatives.", can: ["Say Dis na mi mama", "Ask Omɔs pikin yu gɛt?"] },
     { n: 12, level: "A2", title: "A nɔ wɛl: health", goal: "Say what hurts and that you are ill.", can: ["Say A nɔ wɛl", "Say Mi ed de at mi"] },
     { n: 13, level: "A2", title: "Wok ɛn wɛda: work and weather", goal: "Say what you do for work and talk about the weather.", can: ["Ask Wetin yu de du fɔ wok?", "Say Ren de kam, Sɔn de at"] },
