@@ -42,7 +42,7 @@ export function openTutor({ course, context = null, initial = '' } = {}) {
   const refOut = el.querySelector('#ref-out');
   const runRef = q => {
     const hits = referenceAnswer(course, q || context?.expected || context?.prompt || '');
-    refOut.innerHTML = hits.length ? html`${hits.map(h => html`<div class="card flat"><div class="row between"><strong>${h.kind === 'vocab' ? tl(h.title, course) : h.title}</strong><span class="tag verified">${h.kind === 'grammar' ? 'Grammar' : h.kind === 'vocab' ? 'Word' : 'Comparison'}</span></div>
+    refOut.innerHTML = hits.length ? html`${hits.map(h => html`<div class="card flat"><div class="row between"><strong>${h.kind === 'vocab' || h.kind === 'sentence' ? tl(h.title, course) : h.title}</strong><span class="tag verified">${h.kind === 'grammar' ? 'Grammar' : h.kind === 'vocab' ? 'Word' : h.kind === 'sentence' ? 'Example sentence' : 'Comparison'}</span></div>
       <div class="small" style="margin-top:4px">${h.text}</div>
       ${h.kind === 'grammar' ? html`<a class="btn sm" style="margin-top:8px" href="#/grammar/${course.id}/${h.id}" data-close>Open lesson</a>` : ''}</div>`)}`.toString()
       : html`<p class="muted small">No matching verified content. ${aiOn ? 'Try the AI tutor tab (answers are labelled AI-generated).' : 'Nothing is invented to fill the gap.'}</p>`.toString();
