@@ -105,10 +105,10 @@ function bandReader(el, course, band) {
   const draw = () => {
     const rows = all.slice(page * per, page * per + per);
     el.innerHTML = html`<div class="page narrow"><a class="btn ghost sm" href="#/immersion">${icon('back', 16)} Immersion</a>
-      <h1 style="margin:10px 0 4px">${course.name} · ${band} sentences</h1><p class="small muted">Read each sentence, guess its meaning, then reveal. Sentences and translations: Tatoeba contributors (CC BY 2.0 FR). Level is an automatic estimate.</p>
+      <h1 style="margin:10px 0 4px">${course.name} · ${band} sentences</h1><p class="small muted">Read each sentence, guess its meaning, then reveal. The source and licence are shown under each sentence. Level is an automatic estimate.</p>
       <div class="card" style="margin-top:14px">${rows.map(v => html`<div class="list-item" style="align-items:flex-start;flex-direction:column;gap:4px">
         <div class="row nowrap" style="width:100%">${v.audio || hasTTS(course) ? html`<button class="btn ghost icon sm" data-play="${v.id}" aria-label="Play">${icon('volume', 16)}</button>` : ''}<span class="${`script-${course.script}`}" dir="${course.dir}" style="font-size:1.15rem;flex:1">${v.t}</span><button class="btn sm ghost" data-rev="${v.id}">${shown.has(v.id) ? 'Hide' : 'Meaning'}</button></div>
-        ${shown.has(v.id) ? html`<div class="small muted" style="padding-left:44px">${v.en.join(' · ')}</div>` : ''}${v.audio ? html`<div class="tiny faint" style="padding-left:44px">Audio: ${v.audio[1]} · ${v.audio[2]}</div>` : ''}</div>`)}</div>
+        ${shown.has(v.id) ? html`<div class="small muted" style="padding-left:44px">${v.en.join(' · ')}</div>` : ''}<div class="tiny faint" style="padding-left:44px">${v.src ? v.src : `Tatoeba #${v.tatoeba} · CC BY 2.0 FR`}${v.audio ? ` · Audio: ${v.audio[1]} (${v.audio[2]})` : ''}</div></div>`)}</div>
       <div class="row" style="margin-top:14px"><button class="btn" data-pg="-1" ${page ? '' : 'disabled'}>Previous</button><span class="small faint">${page * per + 1}–${Math.min(all.length, page * per + per)} of ${all.length}</span><button class="btn" data-pg="1" ${(page + 1) * per >= all.length ? 'disabled' : ''}>Next</button><span class="spacer"></span><a class="btn primary" href="#/practice/${course.id}/vocab">Practise these</a></div></div>`;
   };
   el.onclick = e => {

@@ -4791,16 +4791,16 @@
 "name": "Koine Greek (STEPBible Statistical Restoration GNT)",
 "script": "greek",
 "dir": "ltr",
-"totalPairs": 7907,
+"totalPairs": 7875,
 "audioCount": 0,
 "bands": {
 "A1": 3,
-"A2": 133,
-"B1": 848,
+"A2": 136,
+"B1": 846,
 "B2": 1000,
-"C1": 487
+"C1": 483
 },
-"selected": 2471
+"selected": 2468
 },
 {
 "code": "bib_syc",
@@ -4839,16 +4839,16 @@
 "name": "Gothic (Wulfila Bible)",
 "script": "gothic",
 "dir": "ltr",
-"totalPairs": 3476,
+"totalPairs": 3205,
 "audioCount": 0,
 "bands": {
 "A1": 7,
-"A2": 99,
-"B1": 617,
+"A2": 110,
+"B1": 637,
 "B2": 1000,
-"C1": 327
+"C1": 259
 },
-"selected": 2050
+"selected": 2013
 },
 {
 "code": "bib_chu",

@@ -52,7 +52,7 @@ for code, name, title, script, direction, lic in TEXTS:
     rnd = random.Random(7)
     pairs = []
     for key, t in src.items():
-        if key not in eng or '....' in t or '…' in t:
+        if key not in eng or '....' in t or '…' in t or t.count('·') >= 2 or (code == 'bib_got' and '(' in t):
             continue
         t = clean(t, code)
         if not t:
