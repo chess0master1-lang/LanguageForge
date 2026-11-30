@@ -255,7 +255,7 @@ export function buildUnitLesson(state, course, lessonId, opts = {}) {
       const slice = pool.slice((lesson.k - 1) * size, lesson.k * size);
       const types = isCorpus ? ['choose', 'order', 'listen', 'recall'] : ['choose', 'recognize', 'listen', 'recall'];
       const ex = types.flatMap(t => slice.map(v => forced(course, state, v, t === 'listen' && !opts.tts && !v.audio ? (isCorpus ? 'cloze' : 'recall') : t, o)));
-      block('new', lesson.title, 'language', isCorpus ? 'Meet five real sentences, then understand, rebuild, hear and recall each one.' : 'Meet the new words, then recognise, hear and recall each one.', ex, { intro: { kind: 'vocab', items: slice } });
+      block('new', lesson.title, 'language', isCorpus ? 'Meet five real sentences, then understand, rebuild, hear and recall each one.' : 'Meet the new words, then recognise, hear and recall each one.', ex, { intro: { kind: 'vocab', items: slice, newWords: Object.fromEntries(slice.filter(v => v.nw).map(v => [v.id, v.nw])), lookup: true } });
       break;
     }
     case 'words': {

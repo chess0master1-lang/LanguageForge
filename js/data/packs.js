@@ -43,8 +43,9 @@ export function chunkPack(pack) {
     parts.forEach((part, k) => {
       const toks = new Set(part.flatMap(r => tokensOf(r[1], pack.charTokens)));
       const fresh = [...toks].filter(t => !seen.has(t) && rank.has(t) && t.length > (pack.charTokens ? 0 : 1)).sort((a, b) => rank.get(a) - rank.get(b)).slice(0, 3);
-      toks.forEach(t => seen.add(t));
-      chunks.push({ band, k: k + 1, rows: part, keywords: fresh });
+      // Words each sentence brings in for the first time in the course (shown as “New” when it is introduced).
+      const newIn = part.map(r => { const out = []; for (const t of tokensOf(r[1], pack.charTokens)) if (!seen.has(t) && !out.includes(t)) { out.push(t); seen.add(t); } return out.filter(t => t.length > (pack.charTokens ? 0 : 1)).slice(0, 6); });
+      chunks.push({ band, k: k + 1, rows: part, keywords: fresh, newIn });
     });
   }
   chunkCache.set(pack, chunks);
@@ -53,9 +54,10 @@ export function chunkPack(pack) {
 
 /** Convert pack rows into vocabulary-like “sentence entries” the whole engine understands. */
 export function sentenceEntries(pack, unitBase = 0) {
-  return chunkPack(pack).flatMap((c, i) => c.rows.map(([sid, t, en, band, audio, alts, morph, src]) => ({
+  return chunkPack(pack).flatMap((c, i) => c.rows.map(([sid, t, en, band, audio, alts, morph, src], j) => ({
     id: `s${sid}`, t, g: en.join('; '), pos: 'sentence', cat: `sentences ${band}`, u: unitBase + i + 1, lvl: band,
     sentence: true, en, audio: audio || null, alts: alts || [], tatoeba: src ? null : sid, morph: morph || null, src: src || null,
+    nw: c.newIn[j]?.length ? c.newIn[j] : null,
   })));
 }
 

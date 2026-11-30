@@ -68,7 +68,7 @@ export default function lesson(el, [courseId, mode]) {
         <div class="row between"><span class="t">${tl(v.t, course)}</span>${v.audio || opts.tts ? html`<button class="btn ghost icon sm" data-say="${v.t}" data-url="${v.audio ? `https://tatoeba.org/audio/download/${v.audio[0]}` : ''}" aria-label="Play">${icon('volume', 18)}</button>` : ''}</div>
         ${v.tr ? html`<div class="muted">${v.tr}</div>` : ''}
         <div><strong>${v.sentence ? v.en.join(' · ') : v.g}</strong> ${v.sentence ? '' : html`<span class="tiny faint">${v.pos}${v.gen ? ` · ${v.gen}` : ''}${v.reg ? ` · ${v.reg}` : ''}</span>`}</div>
-        ${b.intro.newWords?.[v.id]?.length ? html`<div class="tiny"><span class="tag">New</span> ${b.intro.newWords[v.id].slice(0, 4).map(w => tl(w, course)).reduce((acc, x, i) => i ? html`${acc}, ${x}` : x, '')}</div>` : ''}
+        ${b.intro.newWords?.[v.id]?.length ? html`<div class="tiny"><span class="tag">New</span> ${b.intro.lookup ? html`${b.intro.newWords[v.id].slice(0, 6).map(w => html`<button class="btn ghost sm" data-def="${w}" title="Look up in Wiktionary">${tl(w, course)}</button> `)}<span class="faint">tap a word for its dictionary entry</span><div class="def-out small" hidden></div>` : b.intro.newWords[v.id].slice(0, 4).map(w => tl(w, course)).reduce((acc, x, i) => i ? html`${acc}, ${x}` : x, '')}</div>` : ''}
         ${v.audio ? html`<div class="tiny faint">Native audio: ${v.audio[1]} · ${v.audio[2]}</div>` : ''}
         ${v.tatoeba ? html`<div class="tiny faint">Tatoeba #${v.tatoeba} · CC BY 2.0 FR</div>` : ''}${v.src ? html`<div class="tiny faint">${v.src} · Coptic SCRIPTORIUM</div>` : ''}
         ${v.morph ? html`<details class="tiny"><summary class="faint">Word structure</summary>${fmtMorph(v.morph, 12)}</details>` : ''}
@@ -80,7 +80,16 @@ export default function lesson(el, [courseId, mode]) {
       <p class="tiny faint" style="margin-top:14px">Look these over, then retrieve them from memory. Recognition comes first; typing from memory follows as they stabilise.</p>
       <div class="row" style="margin-top:16px"><a class="btn ghost" href="${exitHref}">Exit</a><span class="spacer"></span><button class="btn primary lg" id="go">Practise these ${icon('arrow')}</button></div></div>`;
     el.innerHTML = page;
-    el.onclick = e => { const b2 = e.target.closest('[data-say]'); if (!b2) return; if (b2.dataset.url) new Audio(b2.dataset.url).play().catch(() => speak(b2.dataset.say, course)); else speak(b2.dataset.say, course); };
+    el.onclick = async e => {
+      const d = e.target.closest('[data-def]');
+      if (d) {
+        const out = d.parentElement.querySelector('.def-out'); out.hidden = false; out.textContent = 'Looking up…';
+        const { wiktionary, wiktionaryCodes } = await import('../core/web.js');
+        const res = await wiktionary(d.dataset.def, wiktionaryCodes(course)).catch(() => null);
+        out.innerHTML = res ? html`<strong>${res.word}</strong> ${res.entries.slice(0, 2).map(x => html`<span class="faint">${x.pos}</span> ${x.defs.slice(0, 2).join('; ')} `)}<a href="${res.url}" target="_blank" rel="noopener">Wiktionary</a>`.toString() : 'No Wiktionary entry found for this form (it may be an inflected form). The sentence translation above still applies.';
+        return;
+      }
+      const b2 = e.target.closest('[data-say]'); if (!b2) return; if (b2.dataset.url) new Audio(b2.dataset.url).play().catch(() => speak(b2.dataset.say, course)); else speak(b2.dataset.say, course); };
     el.querySelector('#go').onclick = () => { all.ms += Math.min(5 * 60000, Date.now() - introStart); el.onclick = null; runBlock(b); };
   }
 
