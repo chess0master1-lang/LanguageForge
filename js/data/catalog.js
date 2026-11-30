@@ -94,7 +94,7 @@ export const CATALOG = [
   L('it', 'Italian', 'ita', 'Indo-European › Romance', 'Italy', 'latin', 'living', { tier: 'structured', course: 'it', endonym: 'italiano' }),
   L('pt', 'Portuguese', 'por', 'Indo-European › Romance', 'Brazil, Portugal, Africa', 'latin', 'living', { tier: 'structured', course: 'pt', endonym: 'português' }),
   L('en', 'English', 'eng', 'Indo-European › Germanic', 'Worldwide', 'latin', 'living', { endonym: 'English' }),
-  L('de', 'German', 'deu', 'Indo-European › Germanic', 'Central Europe', 'latin', 'living', { endonym: 'Deutsch' }),
+  L('de', 'German', 'deu', 'Indo-European › Germanic', 'Central Europe', 'latin', 'living', { tier: 'structured', course: 'de', endonym: 'Deutsch' }),
   L('nl', 'Dutch', 'nld', 'Indo-European › Germanic', 'Netherlands, Belgium', 'latin', 'living'),
   L('sv', 'Swedish', 'swe', 'Indo-European › Germanic', 'Sweden', 'latin', 'living'),
   L('nb', 'Norwegian (Bokmål)', 'nob', 'Indo-European › Germanic', 'Norway', 'latin', 'living'),

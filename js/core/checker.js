@@ -189,6 +189,9 @@ export function smartGrade(input, ex, course) {
   if (!t) return base;
   if (t.verdict === 'correct') return { ...base, verdict: 'correct', expected: t.expected, note: t.note, diff: t.diff };
   const rank = { correct: 0, accent: 1, close: 2, wrong: 3 };
-  const verdict = rank[base.verdict] <= rank[t.verdict] ? base.verdict : t.verdict;
+  let verdict = rank[base.verdict] <= rank[t.verdict] ? base.verdict : t.verdict;
+  // A wrong article/case form (ein → einen, el → la) is a grammar error, not a near miss.
+  // (Leaving an article out of a single vocabulary answer stays lenient via grade().)
+  if (verdict === 'close' && t.errors?.some(e => e.type === 'article')) verdict = 'wrong';
   return { verdict, expected: t.expected || base.expected, note: t.note || base.note, diff: t.diff, category: verdict === 'wrong' ? t.category || 'word' : t.category, errors: t.errors };
 }

@@ -54,3 +54,11 @@ test('Target: other scripts and languages', () => {
   assert.ok(['inflection', 'typo', 'word'].includes(r.category));
   assert.ok(r.diff.length >= 3);
 });
+
+test('Target: a wrong article or case form is wrong, not close (German, Spanish)', async () => {
+  const de = COURSES.de;
+  const r = T('Ich möchte ein Kaffee', ['Ich möchte einen Kaffee'], de);
+  assert.equal(r.verdict, 'wrong'); assert.equal(r.category, 'article');
+  assert.equal(T('el casa es grande', ['la casa es grande']).verdict, 'wrong');
+  assert.equal(T('Ich möchte einen Kaffee', ['Ich möchte einen Kaffee.'], de).verdict, 'correct');
+});
