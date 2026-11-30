@@ -91,8 +91,10 @@ export function buildDailyLesson(state, course, minutes, { tts = false, sr = fal
   const remedial = remediationItems(state, course, opts, rnd, now);
   if (remedial.items.length) blocks.push({ id: 'remedial', title: `Targeted practice: ${remedial.label}`, strand: 'language', objective: `Your recent answers show ${remedial.count} errors with ${remedial.label}. These items aim straight at that.`, items: remedial.items });
 
-  // 2. Script (for non-Latin scripts until every letter is solid).
-  if (hasScript) {
+  // 2. Script (for non-Latin scripts until every letter is solid). Learners placed at A2 or above, or who skipped
+  // units, already read the script (the placement test is written in it), so lesson time goes to the level instead.
+  const readsScript = (cs.placed != null && Math.floor(cs.placed) >= 2) || (cs.skipUnits || 0) > 0;
+  if (hasScript && !readsScript) {
     const letters = SCRIPTS[course.script].letters;
     const weakLetters = letters.map((_, i) => i).filter(i => masteryStage(state.cards[cardId(course.id, 'l', `${course.script}:${i}`)]) < 3);
     if (weakLetters.length) {

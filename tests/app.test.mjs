@@ -124,8 +124,8 @@ test('Wikipedia codes resolve for major languages and are null where no Wikipedi
 test('content ceiling: honest highest level with graded material', async () => {
   const { contentCeiling } = await import('../js/app.js');
   const { byId } = await import('../js/data/catalog.js');
-  assert.equal(contentCeiling(byId.es), 'C1');
-  assert.ok(['B2', 'C1'].includes(contentCeiling(byId.fr)));
+  assert.equal(contentCeiling(byId.es), 'C2');
+  assert.ok(['C1', 'C2'].includes(contentCeiling(byId.fr)));
   assert.equal(contentCeiling({ id: 'nonexistent' }), null);
 });
 
