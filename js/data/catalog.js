@@ -272,7 +272,7 @@ export const CATALOG = [
   L('scn', 'Sicilian', 'scn', 'Indo-European › Romance', 'Sicily (Italy)', 'latin', 'living', { tier: 'structured', course: 'scn', endonym: 'Sicilianu' }),
   L('shn', 'Shan', 'shn', 'Kra-Dai › Tai', 'Shan State (Myanmar)', 'myanmar', 'living'),
   L('sd', 'Sindhi', 'snd', 'Indo-European › Indo-Aryan', 'Sindh (Pakistan), India', 'arabic', 'living', { tier: 'structured', course: 'sd', endonym: 'سنڌي' }),
-  L('sc', 'Sardinian', 'srd', 'Indo-European › Romance', 'Sardinia (Italy)', 'latin', 'living'),
+  L('sc', 'Sardinian', 'srd', 'Indo-European › Romance', 'Sardinia (Italy)', 'latin', 'living', { tier: 'structured', course: 'sc', endonym: 'Sardu' }),
   L('taq', 'Tamasheq', 'taq', 'Afro-Asiatic › Berber', 'Mali, Niger', 'latin', 'living'),
   L('ts', 'Xitsonga', 'tso', 'Niger-Congo › Bantu', 'South Africa, Mozambique', 'latin', 'living', { tier: 'structured', course: 'ts', endonym: 'Xitsonga' }),
 ];
@@ -330,7 +330,7 @@ for (const p of FLORES_PACKS) {
 }
 // Written A1–C1 courses (30 November) for languages that entered the catalogue through a sentence pack:
 // the pack's sentence units still follow the written units, but the entry is now a full course.
-for (const id of ['nno', 'bos', 'ina', 'ido', 'sco', 'ast', 'war', 'tok', 'ile']) if (byId[id]) { byId[id].tier = 'structured'; byId[id].course = id; }
+for (const id of ['nno', 'bos', 'ina', 'ido', 'sco', 'ast', 'war', 'tok', 'ile', 'vec']) if (byId[id]) { byId[id].tier = 'structured'; byId[id].course = id; }
 
 // ——— Sub-varieties studied through a closely related course (clearly labelled “via …”) ———
 const VIA = {
