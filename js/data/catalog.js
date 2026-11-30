@@ -274,7 +274,7 @@ export const CATALOG = [
   L('sd', 'Sindhi', 'snd', 'Indo-European › Indo-Aryan', 'Sindh (Pakistan), India', 'arabic', 'living'),
   L('sc', 'Sardinian', 'srd', 'Indo-European › Romance', 'Sardinia (Italy)', 'latin', 'living'),
   L('taq', 'Tamasheq', 'taq', 'Afro-Asiatic › Berber', 'Mali, Niger', 'latin', 'living'),
-  L('ts', 'Xitsonga', 'tso', 'Niger-Congo › Bantu', 'South Africa, Mozambique', 'latin', 'living'),
+  L('ts', 'Xitsonga', 'tso', 'Niger-Congo › Bantu', 'South Africa, Mozambique', 'latin', 'living', { tier: 'structured', course: 'ts', endonym: 'Xitsonga' }),
 ];
 
 export const byId = Object.fromEntries(CATALOG.map(l => [l.id, l]));
@@ -330,7 +330,7 @@ for (const p of FLORES_PACKS) {
 }
 // Written A1–C1 courses (30 November) for languages that entered the catalogue through a sentence pack:
 // the pack's sentence units still follow the written units, but the entry is now a full course.
-for (const id of ['nno', 'bos', 'ina', 'ido', 'sco', 'ast']) if (byId[id]) { byId[id].tier = 'structured'; byId[id].course = id; }
+for (const id of ['nno', 'bos', 'ina', 'ido', 'sco', 'ast', 'war']) if (byId[id]) { byId[id].tier = 'structured'; byId[id].course = id; }
 
 // ——— Sub-varieties studied through a closely related course (clearly labelled “via …”) ———
 const VIA = {
