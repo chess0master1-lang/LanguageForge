@@ -64,6 +64,8 @@ export default function analytics(el, [courseId]) {
         ${cs.path ? html`<p class="small muted">Path target: ${levelLabel(course, cs.path.target)} · <a href="#/path">view plan</a></p>` : ''}
         <p class="tiny faint">Based on published guided-learning-hour estimates adjusted for language difficulty; individual variation is large.</p>`}</div>
       <div class="card"><h3>Can you actually do it?</h3><ul class="small" style="margin:8px 0 0;padding-left:18px">
+        <li>Authentic words read (Advanced Lab): <strong>${(s.reading?.[course.id]?.words || 0).toLocaleString()}</strong> in ${s.reading?.[course.id]?.articles || 0} articles</li>
+        <li>C-tests: <strong>${s.assessments.filter(a => a.courseId === course.id && a.kind === 'c-test').map(a => `${Math.round(a.score * 100)}%`).slice(-6).join(' → ') || 'none yet'}</strong></li>
         <li>Conversations completed: <strong>${convs.length}</strong>${convs.length ? ` (${convs.filter(c => c.mode === 'guided').reduce((a, c) => a + (c.comm || 0), 0)} guided turns communicated)` : ''}</li>
         <li>Texts read with full comprehension: <strong>${reads}</strong></li>
         <li>Timed speaking sessions: <strong>${speaking}</strong></li>

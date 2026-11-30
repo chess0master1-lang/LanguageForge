@@ -11,6 +11,7 @@ import { recorder } from '../ui/record.js';
 export default function immersion(el, [courseId, kind, id]) {
   const course = COURSES[courseId] || activeCourse();
   if (!course) { el.innerHTML = html`<div class="page narrow"><div class="card empty"><a class="btn primary" href="#/library">Add a language</a></div></div>`; return; }
+  if (kind === 'band') return bandReader(el, course, id);
   if (kind) return reader(el, course, kind, id);
   const items = [...course.texts.map(t => ({ ...t, k: 'text' })), ...course.dialogues.map(d => ({ ...d, k: 'dialogue', kind: 'Dialogue', source: 'Original (LanguageForge)', license: 'Original work' }))];
   const imm = S().profile.immersion || 0;
@@ -18,6 +19,8 @@ export default function immersion(el, [courseId, kind, id]) {
     <div class="page-head"><div><h1>Immersion</h1><p>Level-appropriate reading and listening. Tap any word for its meaning, pronunciation and grammar, and save it to your reviews in one tap.</p></div></div>
     <div class="card" style="margin-bottom:18px"><div class="setting"><div class="txt"><strong>Progressive interface immersion</strong><small>Gradually replaces navigation and buttons with ${course.name}${course.ui && Object.keys(course.ui).length ? '' : ' (no interface translation authored for this language yet)'}.</small></div>
       <div class="seg">${['Off', 'Navigation', '+ Buttons', 'Maximum'].map((l, i) => html`<button data-imm="${i}" aria-pressed="${imm === i}">${l}</button>`)}</div></div></div>
+    ${course.vocab.some(v => v.sentence) ? html`<h2 style="margin:6px 0 12px">Real sentences by level <span class="tag verified">Tatoeba</span></h2><div class="grid auto" style="margin-bottom:22px">${['A1', 'A2', 'B1', 'B2', 'C1'].map(b => { const n = course.vocab.filter(v => v.sentence && v.lvl === b).length; return n ? html`<a class="lang-card" style="--hue:${course.hue};min-height:120px" href="#/immersion/${course.id}/band/${b}"><span class="tag">${b}</span><h3>Read ${b} sentences</h3><div class="meta">${n} human-translated sentences · ${course.vocab.filter(v => v.sentence && v.lvl === b && v.audio).length} with native audio</div></a>` : ''; })}</div>` : ''}
+    <div class="callout" style="margin-bottom:18px">${icon('spark')}<div>Ready for authentic text? The <a href="#/advanced/${course.id}">Advanced Lab</a> opens real Wikipedia articles in ${course.name} with tap-to-define.</div></div>
     ${items.length ? html`<div class="grid auto">${items.map(t => html`<a class="lang-card" style="--hue:${course.hue}" href="#/immersion/${course.id}/${t.k}/${t.id}">
       <div class="row"><span class="tag">${t.level}</span><span class="tag">${t.kind}</span></div><h3>${t.title}</h3>
       <div class="meta">${(t.paras || t.lines).length} ${t.k === 'text' ? 'paragraphs' : 'lines'} · ${t.qs?.length || 0} questions</div>
@@ -94,4 +97,24 @@ export function wordSheet(course, word, onChange) {
   el.querySelector('[data-a=say]')?.addEventListener('click', () => speak(v.t, course));
   el.querySelector('[data-a=save]')?.addEventListener('click', () => { store.update(s => { s.cards[id] = { ...newCard(), courseId: course.id, kind: 'v', ref: v.id, saved: true }; }); close(); onChange?.(); });
   el.querySelector('#cw')?.addEventListener('submit', e => { e.preventDefault(); const g = el.querySelector('#cw-g').value.trim(); if (!g) return; store.update(s => { const k = `${course.id}:words`; (s.custom[k] = s.custom[k] || []).push({ t: word, g, added: Date.now() }); }); close(); });
+}
+
+function bandReader(el, course, band) {
+  const all = course.vocab.filter(v => v.sentence && v.lvl === band);
+  let page = 0; const per = 25; let shown = new Set();
+  const draw = () => {
+    const rows = all.slice(page * per, page * per + per);
+    el.innerHTML = html`<div class="page narrow"><a class="btn ghost sm" href="#/immersion">${icon('back', 16)} Immersion</a>
+      <h1 style="margin:10px 0 4px">${course.name} · ${band} sentences</h1><p class="small muted">Read each sentence, guess its meaning, then reveal. Sentences and translations: Tatoeba contributors (CC BY 2.0 FR). Level is an automatic estimate.</p>
+      <div class="card" style="margin-top:14px">${rows.map(v => html`<div class="list-item" style="align-items:flex-start;flex-direction:column;gap:4px">
+        <div class="row nowrap" style="width:100%">${v.audio || hasTTS(course) ? html`<button class="btn ghost icon sm" data-play="${v.id}" aria-label="Play">${icon('volume', 16)}</button>` : ''}<span class="${`script-${course.script}`}" dir="${course.dir}" style="font-size:1.15rem;flex:1">${v.t}</span><button class="btn sm ghost" data-rev="${v.id}">${shown.has(v.id) ? 'Hide' : 'Meaning'}</button></div>
+        ${shown.has(v.id) ? html`<div class="small muted" style="padding-left:44px">${v.en.join(' · ')}</div>` : ''}${v.audio ? html`<div class="tiny faint" style="padding-left:44px">Audio: ${v.audio[1]} · ${v.audio[2]}</div>` : ''}</div>`)}</div>
+      <div class="row" style="margin-top:14px"><button class="btn" data-pg="-1" ${page ? '' : 'disabled'}>Previous</button><span class="small faint">${page * per + 1}–${Math.min(all.length, page * per + per)} of ${all.length}</span><button class="btn" data-pg="1" ${(page + 1) * per >= all.length ? 'disabled' : ''}>Next</button><span class="spacer"></span><a class="btn primary" href="#/practice/${course.id}/vocab">Practise these</a></div></div>`;
+  };
+  el.onclick = e => {
+    const r = e.target.closest('[data-rev]'); if (r) { shown.has(r.dataset.rev) ? shown.delete(r.dataset.rev) : shown.add(r.dataset.rev); draw(); return; }
+    const p = e.target.closest('[data-play]'); if (p) { const v = course.byVocabId[p.dataset.play]; if (v.audio) new Audio(`https://tatoeba.org/audio/download/${v.audio[0]}`).play().catch(() => speak(v.t, course)); else speak(v.t, course); return; }
+    const g = e.target.closest('[data-pg]'); if (g) { page += Number(g.dataset.pg); draw(); window.scrollTo(0, 0); }
+  };
+  draw();
 }

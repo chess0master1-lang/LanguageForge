@@ -6,6 +6,8 @@ A personal, evidence-informed language education platform that runs entirely in 
 - FSRS spaced repetition, adaptive placement, personalised timelines, daily lessons balanced across Nation's Four Strands, unlimited practice, grammar academy, immersion reader, pronunciation lab, comparison lab, analytics with uncertainty.
 - Local-first and offline. No account, no server, no recurring costs. Optional AI tutor uses **your own** Anthropic API key.
 
+Sentence courses for 296 languages are built from [Tatoeba](https://tatoeba.org) (CC BY 2.0 FR); see [`docs/DATA.md`](docs/DATA.md) for every data source and licence.
+
 See [`docs/PROGRESS.md`](docs/PROGRESS.md) for exact status, verification results and content limitations.
 
 ## Run locally

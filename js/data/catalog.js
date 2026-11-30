@@ -6,15 +6,18 @@
 // tier — honesty about what exists in this app (enforced by tests/app.test.mjs):
 //   structured : full course — ≥5 units, ≥5 grammar topics, ≥45 entries, ≥2 texts/dialogues
 //   starter    : core course — writing system (where needed), core vocabulary, grammar, practice & placement
+//   corpus     : sentence course built from Tatoeba's human-translated sentences (CC BY 2.0 FR)
 //   catalog    : listed so you can plan and track it; lessons appear only once reliable material exists
+import { PACKS, packByCode } from './pack-index.js';
 
 export const TIERS = {
   structured: { label: 'Full course', short: 'Full course', desc: 'Multi-unit curriculum with grammar, dialogues, graded texts, pronunciation, conversation scenarios, unlimited practice and an adaptive placement test. Authored in-app; pending native-speaker / specialist review.' },
   starter: { label: 'Core course', short: 'Core course', desc: 'Writing system (where needed), core vocabulary and grammar, unlimited practice and an adaptive placement test. Being expanded toward a full course.' },
+  corpus: { label: 'Sentence course', short: 'Sentence course', desc: 'Built from Tatoeba’s human-translated sentences (CC BY 2.0 FR): graded sentence bands from A1 upward, native-speaker audio where recorded, unlimited practice, a placement test, and authentic Wikipedia reading with dictionary lookup for advanced levels. No authored grammar lessons yet.' },
   catalog: { label: 'Awaiting resources', short: 'Awaiting resources', desc: 'You can add it, take the self-assessment, plan your timeline and track it. Lessons appear only once reliable, licensed material is integrated — nothing is invented to pad the list.' },
 };
 
-export const KINDS = { living: 'Living', classical: 'Classical', historical: 'Historical', liturgical: 'Liturgical', endangered: 'Endangered', dialect: 'Regional variety' };
+export const KINDS = { living: 'Living', classical: 'Classical', historical: 'Historical', liturgical: 'Liturgical', endangered: 'Endangered', dialect: 'Regional variety', constructed: 'Constructed' };
 
 const L = (id, name, iso, family, region, script, kind, x = {}) => ({ id, name, iso, family, region, script, kind, tier: 'catalog', ...x });
 
@@ -186,6 +189,7 @@ export const CATALOG = [
 ];
 
 export const byId = Object.fromEntries(CATALOG.map(l => [l.id, l]));
+// (pack languages are appended below)
 
 export function facets() {
   const uniq = k => [...new Set(CATALOG.map(l => (k === 'family' ? l.family.split(' › ')[0] : l[k])))].sort();
@@ -194,7 +198,7 @@ export function facets() {
 
 export function searchCatalog({ q = '', family = '', script = '', kind = '', tier = '' } = {}) {
   const needle = q.trim().toLowerCase();
-  const order = { structured: 0, starter: 1, script: 2, catalog: 3 };
+  const order = { structured: 0, starter: 1, corpus: 2, catalog: 3 };
   return CATALOG.filter(l =>
     (!needle || [l.name, l.endonym, l.iso, l.region, l.family, l.group].some(v => v && String(v).toLowerCase().includes(needle))) &&
     (!family || l.family.startsWith(family)) &&
@@ -202,4 +206,43 @@ export function searchCatalog({ q = '', family = '', script = '', kind = '', tie
     (!kind || l.kind === kind) &&
     (!tier || l.tier === tier)
   ).sort((a, b) => order[a.tier] - order[b.tier] || a.name.localeCompare(b.name));
+}
+
+// ——— Attach Tatoeba sentence packs and list every pack language ———
+const PACK_ALIAS = { ydd: 'yid', azj: 'aze', uzn: 'uzb', lav: 'lvs', khk: 'mon', quz: 'que', gug: 'grn', arb: 'ara', plt: 'mlg', pbt: 'pus', iku: 'ike', nhn: 'nah' };
+const usedPacks = new Set();
+for (const l of CATALOG) {
+  const code = PACK_ALIAS[l.iso] || l.iso;
+  if (l.alias || l.parent || usedPacks.has(code) || !packByCode[code]) continue;
+  l.pack = code; usedPacks.add(code);
+  if (l.tier === 'catalog') { l.tier = 'corpus'; l.course = l.id; }
+}
+const TYPE_KIND = { L: 'living', E: 'historical', H: 'historical', A: 'historical', C: 'constructed' };
+for (const p of PACKS) {
+  if (usedPacks.has(p.code)) continue;
+  const id = byId[p.code] ? `tt-${p.code}` : p.code;
+  const entry = L(id, p.name, p.code, p.type === 'C' ? 'Constructed' : 'Not yet classified here', 'See Glottolog / Ethnologue', p.script, TYPE_KIND[p.type] || 'living', { tier: 'corpus', pack: p.code, course: id, auto: true });
+  CATALOG.push(entry); byId[id] = entry; usedPacks.add(p.code);
+}
+
+// ——— Sub-varieties studied through a closely related course (clearly labelled “via …”) ———
+const VIA = {
+  'arb-classical': ['arb', 'Studied through the Modern Standard Arabic course (shared grammar and script); Classical-specific texts are not yet integrated.'],
+  'arb-quranic': ['arb', 'Studied through the Modern Standard Arabic course; tajwīd and Qurʾānic vocabulary are not yet integrated.'],
+  'apc-lb': ['apc', 'Studied through the general Levantine course; Lebanese-specific forms are noted where known.'],
+  'apc-sy': ['apc', 'Studied through the general Levantine course (Damascus-leaning).'],
+  'apc-ps': ['apc', 'Studied through the general Levantine course; Palestinian differences are noted where known.'],
+  'apc-jo': ['apc', 'Studied through the general Levantine course; Jordanian differences are noted where known.'],
+  aec: ['arz', 'Studied through the Cairene Egyptian course; Saʿīdi differences (e.g. ج as [ɟ]/[d͡ʒ], ق as [g]) are not covered.'],
+  'cop-akh': ['cop-sah', 'Studied through the Sahidic course (closest literary dialect); Akhmimic orthography differs.'],
+  'cop-fay': ['cop-sah', 'Studied through the Sahidic course; Fayyumic lambdacism (l for r) is not covered.'],
+  'cop-lyc': ['cop-sah', 'Studied through the Sahidic course; Lycopolitan differences are not covered.'],
+  'cop-lit': ['cop-boh', 'Liturgical reading is part of the Bohairic course.'],
+  'grc-koine': ['grc', 'Studied through the Ancient Greek course (Koine texts included).'],
+  'lat-eccl': ['lat', 'Studied through the Latin sentence course; ecclesiastical pronunciation is not covered.'],
+};
+for (const [id, [target, note]] of Object.entries(VIA)) {
+  const l = byId[id], t = byId[target] || CATALOG.find(x => x.course === target);
+  if (!l || !t || t.tier === 'catalog') continue;
+  l.course = t.course || t.id; l.via = t.name; l.tier = t.tier; l.note = note; delete l.alias;
 }

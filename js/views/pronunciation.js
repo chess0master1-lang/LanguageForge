@@ -37,9 +37,12 @@ export default function pronunciation(el, [courseId]) {
       <div class="card flat"><strong>Automatic checking</strong><p class="small muted">${sr ? `Browser recognition for ${course.sr}: checks whether your words are understood (intelligibility). It does not measure individual phonemes.` : 'Not supported for this language here — so no score is shown. Compare recordings by ear.'}</p></div>
       <div class="card flat"><strong>Your recordings</strong><p class="small muted">${rec ? 'Stay on this device; nothing is uploaded.' : 'Microphone recording isn’t available in this browser.'}</p></div>
     </div>
-    ${tts ? html`<div class="card row" style="margin-bottom:18px"><label for="rate" class="label">Playback speed</label><input type="range" id="rate" min="0.5" max="1.2" step="0.05" value="1" style="flex:1;max-width:320px"><span id="rate-v" class="small">1.00×</span>
+    ${tts || course.vocab.some(v => v.audio) ? html`<div class="card row" style="margin-bottom:18px"><label for="rate" class="label">Playback speed</label><input type="range" id="rate" min="0.5" max="1.2" step="0.05" value="1" style="flex:1;max-width:320px"><span id="rate-v" class="small">1.00×</span>
       ${course.sounds.some(s => s.pairs?.length) ? html`<span class="spacer"></span><button class="btn primary" data-a="quiz">${icon('practice')} Minimal-pair test</button>` : ''}</div>` : ''}
     <div id="quiz"></div>
+    ${(() => { const nat = course.vocab.filter(v => v.audio).slice(0, 12); return nat.length ? html`<div class="section-title"><h2>Native-speaker recordings</h2><span class="small muted">${course.vocab.filter(v => v.audio).length} sentences recorded by Tatoeba contributors</span></div>
+      <div class="stack">${nat.map(v => html`<div class="card flat"><div class="row nowrap"><button class="btn sm" data-native="${v.id}" aria-label="Play recording">${icon('play', 14)}</button><span class="${`script-${course.script}`}" dir="${course.dir}" style="flex:1">${v.t}</span>${rec ? html`<button class="btn sm ghost" data-rec="${v.t}">${icon('mic', 14)} Shadow</button>` : ''}</div><div class="tiny faint" style="margin-top:4px">${v.en[0]} · ${v.audio[1]} (${v.audio[2]})</div><div class="rec-out"></div></div>`)}</div>
+      <p class="tiny faint" style="margin-top:6px">Real human recordings with their licences. They follow the speed slider.</p>` : ''; })()}
     ${course.traditions ? html`<div class="section-title"><h2>Pronunciation traditions</h2></div><div class="grid g3">${course.traditions.map(t => html`<div class="card"><span class="tag ${t.status.startsWith('Living') ? 'verified' : 'starter'}">${t.status}</span><h3 style="margin-top:8px">${t.name}</h3><p class="small muted" style="margin-top:6px">${t.desc}</p></div>`)}</div>` : ''}
     <div class="section-title"><h2>Sounds</h2><span class="small muted">${course.sounds.length} focus sound${course.sounds.length === 1 ? '' : 's'}</span></div>
     ${course.sounds.length ? html`<div class="stack-lg">${course.sounds.map(s => html`<div class="card"><div class="sound-grid">
@@ -57,6 +60,7 @@ export default function pronunciation(el, [courseId]) {
   el.oninput = e => { if (e.target.id === 'rate') { rate = Number(e.target.value); el.querySelector('#rate-v').textContent = `${rate.toFixed(2)}×`; } };
   el.onclick = async e => {
     const say = e.target.closest('[data-say]'); if (say) { speak(say.dataset.say, course, { rate }); return; }
+    const nat = e.target.closest('[data-native]'); if (nat) { const v = course.byVocabId[nat.dataset.native]; const a = new Audio(`https://tatoeba.org/audio/download/${v.audio[0]}`); a.playbackRate = rate; a.play().catch(() => {}); return; }
     const r = e.target.closest('[data-rec]');
     if (r) {
       const out = r.closest('.card').querySelector('.rec-out');

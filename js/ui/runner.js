@@ -69,7 +69,7 @@ export function createRunner(el, o) {
   function render() {
     const n = total();
     const pct = n ? Math.round((idx / n) * 100) : null;
-    const audioAvail = ex.audio && tts;
+    const audioAvail = !!ex.audioUrl || (ex.audio && tts);
     const vf = voiceFor(course);
     el.innerHTML = html`
       <div class="runner">
@@ -87,8 +87,9 @@ export function createRunner(el, o) {
             ${audioAvail ? html`<button class="audio-btn ${ex.prompt ? 'sm' : ''}" data-act="play" aria-label="Play audio">${icon('volume', ex.prompt ? 20 : 28)}</button>` : ''}
             <div style="min-width:0;flex:1">${promptHTML(ex)}${ex.sub ? html`<div class="ex-sub">${ex.sub}</div>` : ''}</div>
           </div>
-          ${ex.audio && !tts && !ex.prompt ? html`<div class="callout warn">${icon('info')}<div>No ${course.name} voice is installed on this device, so this listening item can’t play. ${course.ttsNote || ''} <button class="btn sm" data-act="skip">Skip</button></div></div>` : ''}
-          ${audioAvail && vf && !vf.exact && course.ttsNote ? html`<p class="tiny faint">Voice: ${vf.voice.name} (${vf.lang}). ${course.ttsNote}</p>` : ''}
+          ${ex.audio && !tts && !ex.audioUrl && !ex.prompt ? html`<div class="callout warn">${icon('info')}<div>No ${course.name} voice is installed on this device, so this listening item can’t play. ${course.ttsNote || ''} <button class="btn sm" data-act="skip">Skip</button></div></div>` : ''}
+          ${ex.credit ? html`<p class="tiny faint">${ex.credit}</p>` : ''}
+          ${audioAvail && !ex.audioUrl && vf && !vf.exact && course.ttsNote ? html`<p class="tiny faint">Voice: ${vf.voice.name} (${vf.lang}). ${course.ttsNote}</p>` : ''}
           ${audioAvail ? html`<div class="row" style="margin-top:6px"><button class="btn ghost sm" data-act="slow">${icon('volume', 16)} Slower</button></div>` : ''}
           <div class="ex-body">${inputHTML(ex)}</div>
           <div id="fb"></div>
@@ -96,7 +97,7 @@ export function createRunner(el, o) {
         </section>
       </div>`;
     wire();
-    if (ex.autoplay && tts) setTimeout(() => play(1), 250);
+    if (ex.autoplay && audioAvail) setTimeout(() => play(1), 250);
     const inp = el.querySelector('.answer-input');
     if (inp && !matchMedia('(hover: none)').matches) inp.focus();
   }
@@ -176,7 +177,7 @@ export function createRunner(el, o) {
       if (act === 'listen') doListen(t);
       if (act === 'record') doRecord(t);
       if (act === 'ai-feedback') aiFeedback(t);
-      if (act === 'play-target') speak(ex.audioAfter || ex.audio || ex.answer?.[0], course);
+      if (act === 'play-target') { if (ex.audioUrl) play(1); else speak(ex.audioAfter || ex.audio || ex.answer?.[0], course); }
     };
     const inp = el.querySelector('#ans');
     if (inp && inp.tagName === 'INPUT') inp.onkeydown = e => { if (e.key === 'Enter' && !e.isComposing) { e.preventDefault(); e.stopPropagation(); answered ? (idx++, show()) : check(); } };
@@ -194,7 +195,14 @@ export function createRunner(el, o) {
     inp.focus(); inp.setSelectionRange(s + ch.length, s + ch.length);
   }
 
-  function play(rate) { const text = ex.audio || ex.prompt; if (text) speak(text, course, { rate }); }
+  let audioEl = null;
+  function play(rate) {
+    if (ex.audioUrl) {
+      try { audioEl?.pause(); audioEl = new Audio(ex.audioUrl); audioEl.playbackRate = rate; audioEl.play().catch(() => { const t = ex.audio || ex.prompt; if (t && tts) speak(t, course, { rate }); }); } catch { /* */ }
+      return;
+    }
+    const text = ex.audio || ex.prompt; if (text) speak(text, course, { rate });
+  }
 
   function pickChoice(i) {
     const choice = ex.choices[i];
@@ -215,7 +223,7 @@ export function createRunner(el, o) {
   function check() {
     if (answered) return;
     if (ex.input === 'order') {
-      const given = [...el.querySelectorAll('#line .tok')].map(b => b.textContent.trim()).join(' ');
+      const given = [...el.querySelectorAll('#line .tok')].map(b => b.textContent.trim()).join(ex.joiner ?? ' ');
       return submit({ ...grade(given, ex.answer, { mode: 'target', script: course.script }), given });
     }
     if (ex.input === 'long') return checkLong();
@@ -321,7 +329,7 @@ export function createRunner(el, o) {
         ${ex.explain ? html`<div class="small" style="margin-top:4px">${ex.explain}</div>` : ''}
         ${ex.item && ex.mode === 'gloss' && ex.item.tr ? html`<div class="small muted">${ex.item.tr}</div>` : ''}
         <div class="row" style="margin-top:8px">
-          ${(ex.audioAfter || (ex.mode === 'target' && ex.answer?.[0])) && tts ? html`<button class="btn sm" data-act="play-target">${icon('volume', 16)} Hear it</button>` : ''}
+          ${(ex.audioAfter || (ex.mode === 'target' && ex.answer?.[0])) && (tts || ex.audioUrl) ? html`<button class="btn sm" data-act="play-target">${icon('volume', 16)} Hear it</button>` : ''}
           ${!ok && ex.input === 'text' && current.given ? html`<button class="btn sm ghost" data-act="accept">My answer was right</button>` : ''}
           <button class="btn sm ghost" data-act="ask">${icon('bulb', 16)} Why?</button>
         </div></div></div>`;

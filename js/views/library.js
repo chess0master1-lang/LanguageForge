@@ -3,10 +3,11 @@ import { store, S, go, tierTag } from '../app.js';
 import { CATALOG, TIERS, KINDS, facets, searchCatalog } from '../data/catalog.js';
 import { COURSES } from '../data/courses/index.js';
 import { ensureCourse } from '../core/learner.js';
+import { packByCode } from '../data/pack-index.js';
 
 const RTL = ['arabic', 'syriac', 'hebrew'];
 export const courseFor = l => COURSES[l.course || l.alias] || null;
-export function isMine(s, l) { const c = courseFor(l); return c ? !!s.courses[c.id] : !!s.tracked?.[l.id]; }
+export function isMine(s, l) { const cid = courseFor(l)?.id || (l.pack ? l.course : null); return cid ? !!s.courses[cid] : !!s.tracked?.[l.id]; }
 
 /** Add catalogue entries to “my languages”: courses get a study record, others are tracked. */
 export function addLanguages(ids) {
@@ -15,8 +16,8 @@ export function addLanguages(ids) {
     const hasPrimary = Object.values(s.courses).some(c => c.status === 'primary');
     for (const id of ids) {
       const l = CATALOG.find(x => x.id === id); if (!l || isMine(s, l)) continue;
-      const c = courseFor(l);
-      if (c) { const cs = ensureCourse(s, c.id); cs.status = !hasPrimary && added === 0 ? 'primary' : 'secondary'; if (!s.profile.active) s.profile.active = c.id; }
+      const cid = courseFor(l)?.id || (l.pack ? l.course : null);
+      if (cid) { const cs = ensureCourse(s, cid); cs.status = !hasPrimary && added === 0 ? 'primary' : 'secondary'; if (!s.profile.active) s.profile.active = cid; }
       else { s.tracked = s.tracked || {}; s.tracked[l.id] = { added: Date.now(), minutes: 15, levels: null }; }
       added++;
     }
@@ -53,8 +54,8 @@ export default function library(el) {
           return html`<label class="list-item" style="cursor:pointer">
             <input type="checkbox" data-pick="${l.id}" ${sel.has(l.id) || mine ? 'checked' : ''} ${mine ? 'disabled' : ''} aria-label="Select ${l.name}" style="width:20px;height:20px;flex:none">
             <span style="width:36px;text-align:center;font-size:1.4rem;color:hsl(${c?.hue ?? 30} 50% 45%)" class="${`script-${l.script}`}" aria-hidden="true">${c?.emblem || l.name[0]}</span>
-            <span style="flex:1;min-width:0"><span class="row" style="gap:8px"><strong>${l.name}</strong>${l.endonym ? html`<span class="muted small">${tl(l.endonym, { script: l.script, dir: RTL.includes(l.script) ? 'rtl' : 'ltr' })}</span>` : ''}${tierTag(l.tier)}${mine ? html`<span class="tag verified">Added</span>` : ''}</span>
-              <span class="tiny faint">${l.region} · ${KINDS[l.kind]} · ISO <code>${l.iso}</code>${l.note ? ` · ${l.note}` : ''}</span></span>
+            <span style="flex:1;min-width:0"><span class="row" style="gap:8px"><strong>${l.name}</strong>${l.endonym ? html`<span class="muted small">${tl(l.endonym, { script: l.script, dir: RTL.includes(l.script) ? 'rtl' : 'ltr' })}</span>` : ''}${tierTag(l.tier)}${l.via ? html`<span class="tag">via ${l.via}</span>` : ''}${l.pack && (packByCode[l.pack]?.n || 0) < 300 ? html`<span class="tag">Phrasebook-size</span>` : ''}${mine ? html`<span class="tag verified">Added</span>` : ''}</span>
+              <span class="tiny faint">${l.region} · ${KINDS[l.kind]} · ISO <code>${l.iso}</code>${l.pack ? ` · ${(packByCode[l.pack]?.n || 0).toLocaleString()} Tatoeba sentences${packByCode[l.pack]?.audio ? `, ${packByCode[l.pack].audio} with native audio` : ''}` : ''}${l.note ? ` · ${l.note}` : ''}</span></span>
             <a class="btn ghost sm" href="#/add/${l.id}" title="Details">${icon('info', 16)}</a></label>`;
         })}</div>`)}
       ${!results.length ? html`<p class="muted">No match. Try fewer filters.</p>` : ''}

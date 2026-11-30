@@ -63,7 +63,8 @@ export default function settings(el) {
         <div class="setting"><div class="txt"><strong>Voices on this device</strong><small>${Object.values(COURSES).map(c => `${c.name}: ${voiceFor(c) ? voiceFor(c).lang : c.tts.length ? 'none installed' : 'not supported'}`).join(' · ')}</small></div></div>
         <div class="setting"><div class="txt"><strong style="color:var(--bad)">Reset all progress</strong><small>Deletes all learning data on this device. Export first if unsure.</small></div><button class="btn sm danger" id="reset">Reset…</button></div>
       </div>
-      <p class="tiny faint" style="margin-top:18px">LanguageForge v0.1 · local-first PWA · <a href="#/science">How it teaches</a> · <a href="docs/PROGRESS.md" target="_blank" rel="noopener">Development progress</a></p>
+      <p class="tiny faint" style="margin-top:18px">Sentences for 296 languages: <a href="https://tatoeba.org" target="_blank" rel="noopener">Tatoeba</a> contributors, CC BY 2.0 FR. Native audio: individual Tatoeba contributors under the licence shown with each recording. Authentic reading: Wikipedia, and definitions: Wiktionary (CC BY-SA 4.0). <a href="docs/DATA.md" target="_blank" rel="noopener">Data sources & licences</a>.</p>
+      <p class="tiny faint">LanguageForge v0.3 · local-first PWA · <a href="#/science">How it teaches</a> · <a href="docs/PROGRESS.md" target="_blank" rel="noopener">Development progress</a></p>
     </div>`;
   };
   el.onchange = e => {

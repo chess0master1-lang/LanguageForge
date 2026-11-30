@@ -8,6 +8,7 @@ const VIEWS = {
   lesson: () => import('./views/lesson.js'),
   languages: () => import('./views/languages.js'),
   library: () => import('./views/library.js'),
+  advanced: () => import('./views/advanced.js'),
   selfassess: () => import('./views/selfassess.js'),
   add: () => import('./views/add.js'),
   path: () => import('./views/path.js'),
@@ -78,6 +79,9 @@ async function route() {
   if (!s.profile.onboarded && r !== 'welcome' && r !== 'science') { go('#/welcome'); return; }
   const token = ++renderToken;
   closeAllSheets();
+  // Load sentence packs for the learner's languages and for the language this route is about.
+  try { const { ensureCourses } = await import('./data/packs.js'); await ensureCourses([...Object.keys(s.courses), s.profile.active, params[0]]); } catch (e) { console.warn(e); }
+  if (token !== renderToken) return;
   try { cleanup?.(); } catch { /* */ }
   cleanup = null;
   try { window.speechSynthesis?.cancel(); } catch { /* */ }

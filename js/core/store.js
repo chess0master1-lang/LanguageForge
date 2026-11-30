@@ -19,6 +19,7 @@ export function defaultState(now = Date.now()) {
     decks: {},
     custom: {},
     tracked: {},
+    reading: {},
     streak: { freezes: 1, used: [] },
   };
 }
@@ -33,7 +34,7 @@ export function migrate(raw) {
   const base = defaultState(raw?.createdAt);
   if (!raw || typeof raw !== 'object') return base;
   const s = { ...base, ...raw, profile: { ...base.profile, ...(raw.profile || {}) }, ai: { ...base.ai, ...(raw.ai || {}) }, streak: { ...base.streak, ...(raw.streak || {}) } };
-  for (const k of ['courses', 'cards', 'days', 'achievements', 'decks', 'custom', 'tracked']) if (typeof s[k] !== 'object' || Array.isArray(s[k]) || !s[k]) s[k] = {};
+  for (const k of ['courses', 'cards', 'days', 'achievements', 'decks', 'custom', 'tracked', 'reading']) if (typeof s[k] !== 'object' || Array.isArray(s[k]) || !s[k]) s[k] = {};
   for (const k of ['log', 'assessments', 'conversations']) if (!Array.isArray(s[k])) s[k] = [];
   s.version = SCHEMA;
   return s;

@@ -14,6 +14,7 @@ export const NAV = [
   { id: 'practice', label: 'Practice', icon: 'practice', group: 'Learn' },
   { id: 'conversation', label: 'Conversation', icon: 'chat', group: 'Learn' },
   { id: 'immersion', label: 'Immersion', icon: 'book', group: 'Learn' },
+  { id: 'advanced', label: 'Advanced Lab (B2→C2)', icon: 'spark', group: 'Learn' },
   { id: 'grammar', label: 'Grammar Academy', icon: 'grammar', group: 'Study' },
   { id: 'vault', label: 'Vocabulary Vault', icon: 'vault', group: 'Study' },
   { id: 'pronunciation', label: 'Pronunciation Lab', icon: 'mic', group: 'Study' },

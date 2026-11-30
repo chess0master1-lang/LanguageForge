@@ -1,0 +1,106 @@
+// Authentic material from Wikimedia (read live in the browser; CC BY-SA 4.0):
+//  - Wikipedia articles for C1–C2 extensive reading
+//  - Wiktionary definitions for tap-to-define in any language
+// Plus a C-test generator (Klein-Braley & Raatz, 1984) for advanced proficiency evidence.
+import { byId, CATALOG } from '../data/catalog.js';
+import { packByCode } from '../data/pack-index.js';
+
+const WIKI = { cmn: 'zh', lzh: 'zh-classical', yue: 'zh-yue', wuu: 'wuu', nan: 'zh-min-nan', nob: 'no', nno: 'nn', lvs: 'lv', zsm: 'ms', zlm: 'ms', swh: 'sw', pes: 'fa', ara: 'ar', arb: 'ar', ekk: 'et', khk: 'mn', uzn: 'uz', azj: 'az', npi: 'ne', pbt: 'ps', gug: 'gn', quz: 'qu', ydd: 'yi', plt: 'mg', kmr: 'ku', ckb: 'ckb', cop: null, syc: null, hbo: null, egy: null, akk: null, sux: null, epo: 'eo' };
+
+/** Wikipedia language code for a course/catalogue id, or null when there is no Wikipedia. */
+export function wikiCode(course) {
+  const cat = byId[course?.catalogId] || byId[course?.id] || CATALOG.find(l => l.course === course?.id);
+  const iso = cat?.pack || cat?.iso || course?.packCode;
+  if (!iso) return null;
+  if (iso in WIKI) return WIKI[iso];
+  if (course?.id?.startsWith('cop')) return null;
+  return packByCode[iso]?.p1 || (iso.length === 2 ? iso : iso);
+}
+
+async function getJSON(url) {
+  const r = await fetch(url, { headers: { 'Api-User-Agent': 'LanguageForge/0.3 (personal learning app)' } });
+  if (!r.ok) throw new Error(`HTTP ${r.status}`);
+  return r.json();
+}
+
+/** Fetch an article as plain paragraphs. topic → search; otherwise a random article with substantial text. */
+export async function fetchArticle(wiki, { topic = '', minChars = 1200 } = {}) {
+  if (!wiki) throw new Error('There is no Wikipedia in this language.');
+  const api = `https://${wiki}.wikipedia.org/w/api.php?format=json&origin=*`;
+  for (let attempt = 0; attempt < 6; attempt++) {
+    let title;
+    if (topic) {
+      const s = await getJSON(`${api}&action=query&list=search&srlimit=10&srsearch=${encodeURIComponent(topic)}`);
+      const hits = s.query?.search || [];
+      if (!hits.length) throw new Error('No article found for that topic.');
+      title = hits[Math.min(attempt, hits.length - 1)].title;
+    } else {
+      const r = await getJSON(`${api}&action=query&list=random&rnnamespace=0&rnlimit=1`);
+      title = r.query.random[0].title;
+    }
+    const e = await getJSON(`${api}&action=query&prop=extracts&explaintext=1&exsectionformat=plain&redirects=1&titles=${encodeURIComponent(title)}`);
+    const page = Object.values(e.query.pages)[0];
+    const text = (page.extract || '').trim();
+    if (text.length >= minChars || (topic && text.length > 300)) {
+      const paragraphs = text.split(/\n+/).map(p => p.trim()).filter(p => p.length > 40 && !/^=+/.test(p)).slice(0, 40);
+      return { title: page.title, paragraphs, url: `https://${wiki}.wikipedia.org/wiki/${encodeURIComponent(page.title.replace(/ /g, '_'))}`, wiki };
+    }
+  }
+  throw new Error('Could not find a long enough article — try a topic.');
+}
+
+const stripTags = h => String(h).replace(/<[^>]+>/g, '').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').trim();
+
+/** Wiktionary definitions for `word` in the language (any of `codes`). */
+export async function wiktionary(word, codes) {
+  const tries = [...new Set([word, word.toLowerCase()])];
+  for (const w of tries) {
+    try {
+      const r = await fetch(`https://en.wiktionary.org/api/rest_v1/page/definition/${encodeURIComponent(w)}?redirect=true`);
+      if (!r.ok) continue;
+      const data = await r.json();
+      const key = codes.find(c => data[c]);
+      if (!key) continue;
+      return { word: w, lang: data[key][0]?.language, entries: data[key].map(e => ({ pos: e.partOfSpeech, defs: (e.definitions || []).map(d => stripTags(d.definition)).filter(Boolean).slice(0, 4) })).filter(e => e.defs.length), url: `https://en.wiktionary.org/wiki/${encodeURIComponent(w)}` };
+    } catch { /* try next */ }
+  }
+  return null;
+}
+
+export function wiktionaryCodes(course) {
+  const cat = byId[course?.catalogId] || byId[course?.id];
+  const iso = cat?.pack || cat?.iso;
+  return [wikiCode(course), packByCode[iso]?.p1, iso, cat?.iso, course?.bcp47?.split('-')[0]].filter(Boolean);
+}
+
+/**
+ * C-test: keep the first sentence intact, then delete the second half of every second word.
+ * Returns { parts: [{ text } | { keep, answer }], blanks }.
+ */
+export function makeCTest(text, { maxBlanks = 20, charTokens = false } = {}) {
+  const sentences = text.match(/[^.!?。！？]+[.!?。！？]?/gu) || [text];
+  const first = sentences.shift() || '';
+  const rest = sentences.join('');
+  const parts = [{ text: first }];
+  let blanks = 0, i = 0;
+  const tokens = charTokens ? [...rest] : rest.split(/(\s+)/);
+  for (const tok of tokens) {
+    const word = tok.match(/^([\p{L}\p{M}'’-]+)([^\p{L}\p{M}]*)$/u);
+    if (!word || /^\s+$/.test(tok) || blanks >= maxBlanks) { parts.push({ text: tok }); continue; }
+    i++;
+    const w = word[1];
+    if (i % 2 === 0 && [...w].length >= 2) {
+      const chars = [...w]; const keep = Math.ceil(chars.length / 2);
+      parts.push({ keep: chars.slice(0, keep).join(''), answer: chars.slice(keep).join('') });
+      if (word[2]) parts.push({ text: word[2] });
+      blanks++;
+    } else parts.push({ text: tok });
+  }
+  return { parts, blanks };
+}
+
+export function scoreCTest(parts, answers) {
+  let ok = 0, n = 0;
+  parts.forEach((p, i) => { if (p.answer != null) { n++; if ((answers[i] || '').trim().toLowerCase() === p.answer.toLowerCase()) ok++; } });
+  return { ok, n, pct: n ? ok / n : 0 };
+}

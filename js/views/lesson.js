@@ -52,9 +52,11 @@ export default function lesson(el, [courseId, mode]) {
     introStart = Date.now();
     const page = html`<div class="page narrow">${header(b)}
       ${b.intro.kind === 'vocab' ? html`<div class="stack">${b.intro.items.map(v => html`<div class="intro-card">
-        <div class="row between"><span class="t">${tl(v.t, course)}</span>${opts.tts ? html`<button class="btn ghost icon sm" data-say="${v.t}" aria-label="Play">${icon('volume', 18)}</button>` : ''}</div>
+        <div class="row between"><span class="t">${tl(v.t, course)}</span>${v.audio || opts.tts ? html`<button class="btn ghost icon sm" data-say="${v.t}" data-url="${v.audio ? `https://tatoeba.org/audio/download/${v.audio[0]}` : ''}" aria-label="Play">${icon('volume', 18)}</button>` : ''}</div>
         ${v.tr ? html`<div class="muted">${v.tr}</div>` : ''}
-        <div><strong>${v.g}</strong> <span class="tiny faint">${v.pos}${v.gen ? ` · ${v.gen}` : ''}${v.reg ? ` · ${v.reg}` : ''}</span></div>
+        <div><strong>${v.sentence ? v.en.join(' · ') : v.g}</strong> ${v.sentence ? '' : html`<span class="tiny faint">${v.pos}${v.gen ? ` · ${v.gen}` : ''}${v.reg ? ` · ${v.reg}` : ''}</span>`}</div>
+        ${v.audio ? html`<div class="tiny faint">Native audio: ${v.audio[1]} · ${v.audio[2]}</div>` : ''}
+        ${v.tatoeba ? html`<div class="tiny faint">Tatoeba #${v.tatoeba} · CC BY 2.0 FR</div>` : ''}
         ${v.ex ? html`<div class="small">${tl(v.ex[0], course)} <span class="muted">— ${v.ex[1]}</span></div>` : ''}
         ${v.note ? html`<div class="tiny muted">${v.note}</div>` : ''}
         ${v.dial ? html`<div class="tiny faint">${Object.entries(v.dial).map(([k, x]) => `${k}: ${x}`).join(' · ')}</div>` : ''}</div>`)}</div>`
@@ -63,7 +65,7 @@ export default function lesson(el, [courseId, mode]) {
       <p class="tiny faint" style="margin-top:14px">Look these over, then retrieve them from memory. Recognition comes first; typing from memory follows as they stabilise.</p>
       <div class="row" style="margin-top:16px"><a class="btn ghost" href="#/today">Exit</a><span class="spacer"></span><button class="btn primary lg" id="go">Practise these ${icon('arrow')}</button></div></div>`;
     el.innerHTML = page;
-    el.onclick = e => { const b2 = e.target.closest('[data-say]'); if (b2) speak(b2.dataset.say, course); };
+    el.onclick = e => { const b2 = e.target.closest('[data-say]'); if (!b2) return; if (b2.dataset.url) new Audio(b2.dataset.url).play().catch(() => speak(b2.dataset.say, course)); else speak(b2.dataset.say, course); };
     el.querySelector('#go').onclick = () => { all.ms += Math.min(5 * 60000, Date.now() - introStart); el.onclick = null; runBlock(b); };
   }
 

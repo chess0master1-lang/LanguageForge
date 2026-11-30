@@ -1,0 +1,4742 @@
+{
+"generated": "Tatoeba exports of 2026-11-28",
+"license": "CC BY 2.0 FR",
+"packs": [
+{
+"code": "rus",
+"name": "Russian",
+"script": "cyrillic",
+"dir": "ltr",
+"totalPairs": 718748,
+"audioCount": 4000,
+"bands": {
+"A1": 900,
+"A2": 900,
+"B1": 900,
+"B2": 800,
+"C1": 500
+},
+"selected": 4000
+},
+{
+"code": "tur",
+"name": "Turkish",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 660639,
+"audioCount": 141,
+"bands": {
+"A1": 900,
+"A2": 900,
+"B1": 900,
+"B2": 800,
+"C1": 500
+},
+"selected": 4000
+},
+{
+"code": "ita",
+"name": "Italian",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 656492,
+"audioCount": 1591,
+"bands": {
+"A1": 900,
+"A2": 900,
+"B1": 900,
+"B2": 800,
+"C1": 500
+},
+"selected": 4000
+},
+{
+"code": "deu",
+"name": "German",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 498483,
+"audioCount": 4000,
+"bands": {
+"A1": 900,
+"A2": 900,
+"B1": 900,
+"B2": 800,
+"C1": 500
+},
+"selected": 4000
+},
+{
+"code": "epo",
+"name": "Esperanto",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 391116,
+"audioCount": 4000,
+"bands": {
+"A1": 900,
+"A2": 900,
+"B1": 900,
+"B2": 800,
+"C1": 500
+},
+"selected": 4000
+},
+{
+"code": "fra",
+"name": "French",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 380716,
+"audioCount": 4000,
+"bands": {
+"A1": 900,
+"A2": 900,
+"B1": 900,
+"B2": 800,
+"C1": 500
+},
+"selected": 4000
+},
+{
+"code": "ber",
+"name": "Berber (Tatoeba collective)",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 332368,
+"audioCount": 2879,
+"bands": {
+"A1": 900,
+"A2": 900,
+"B1": 900,
+"B2": 800,
+"C1": 500
+},
+"selected": 4000
+},
+{
+"code": "por",
+"name": "Portuguese",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 281624,
+"audioCount": 4000,
+"bands": {
+"A1": 900,
+"A2": 900,
+"B1": 900,
+"B2": 800,
+"C1": 500
+},
+"selected": 4000
+},
+{
+"code": "spa",
+"name": "Spanish",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 262010,
+"audioCount": 4000,
+"bands": {
+"A1": 900,
+"A2": 900,
+"B1": 900,
+"B2": 800,
+"C1": 500
+},
+"selected": 4000
+},
+{
+"code": "jpn",
+"name": "Japanese",
+"script": "japanese",
+"dir": "ltr",
+"totalPairs": 232837,
+"audioCount": 1294,
+"bands": {
+"A1": 900,
+"A2": 900,
+"B1": 900,
+"B2": 800,
+"C1": 500
+},
+"selected": 4000
+},
+{
+"code": "ukr",
+"name": "Ukrainian",
+"script": "cyrillic",
+"dir": "ltr",
+"totalPairs": 182712,
+"audioCount": 22,
+"bands": {
+"A1": 900,
+"A2": 900,
+"B1": 900,
+"B2": 800,
+"C1": 500
+},
+"selected": 4000
+},
+{
+"code": "heb",
+"name": "Hebrew",
+"script": "hebrew",
+"dir": "rtl",
+"totalPairs": 173478,
+"audioCount": 19,
+"bands": {
+"A1": 900,
+"A2": 900,
+"B1": 900,
+"B2": 800,
+"C1": 500
+},
+"selected": 4000
+},
+{
+"code": "hun",
+"name": "Hungarian",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 171059,
+"audioCount": 3534,
+"bands": {
+"A1": 900,
+"A2": 900,
+"B1": 900,
+"B2": 800,
+"C1": 500
+},
+"selected": 4000
+},
+{
+"code": "nld",
+"name": "Dutch",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 148695,
+"audioCount": 4000,
+"bands": {
+"A1": 900,
+"A2": 900,
+"B1": 900,
+"B2": 800,
+"C1": 500
+},
+"selected": 4000
+},
+{
+"code": "kab",
+"name": "Kabyle",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 129302,
+"audioCount": 4000,
+"bands": {
+"A1": 900,
+"A2": 900,
+"B1": 900,
+"B2": 800,
+"C1": 500
+},
+"selected": 4000
+},
+{
+"code": "fin",
+"name": "Finnish",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 96711,
+"audioCount": 3241,
+"bands": {
+"A1": 900,
+"A2": 900,
+"B1": 900,
+"B2": 800,
+"C1": 500
+},
+"selected": 4000
+},
+{
+"code": "mar",
+"name": "Marathi",
+"script": "devanagari",
+"dir": "ltr",
+"totalPairs": 87736,
+"audioCount": 1833,
+"bands": {
+"A1": 900,
+"A2": 900,
+"B1": 900,
+"B2": 800,
+"C1": 500
+},
+"selected": 4000
+},
+{
+"code": "pol",
+"name": "Polish",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 78635,
+"audioCount": 3417,
+"bands": {
+"A1": 900,
+"A2": 900,
+"B1": 900,
+"B2": 800,
+"C1": 500
+},
+"selected": 4000
+},
+{
+"code": "mkd",
+"name": "Macedonian",
+"script": "cyrillic",
+"dir": "ltr",
+"totalPairs": 77824,
+"audioCount": 0,
+"bands": {
+"A1": 900,
+"A2": 900,
+"B1": 900,
+"B2": 800,
+"C1": 500
+},
+"selected": 4000
+},
+{
+"code": "ces",
+"name": "Czech",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 69463,
+"audioCount": 265,
+"bands": {
+"A1": 900,
+"A2": 900,
+"B1": 900,
+"B2": 800,
+"C1": 500
+},
+"selected": 4000
+},
+{
+"code": "cmn",
+"name": "Mandarin Chinese",
+"script": "han",
+"dir": "ltr",
+"totalPairs": 66231,
+"audioCount": 59,
+"bands": {
+"A1": 900,
+"A2": 900,
+"B1": 900,
+"B2": 800,
+"C1": 481
+},
+"selected": 3981
+},
+{
+"code": "ara",
+"name": "Arabic (Standard)",
+"script": "arabic",
+"dir": "rtl",
+"totalPairs": 46775,
+"audioCount": 0,
+"bands": {
+"A1": 900,
+"A2": 900,
+"B1": 900,
+"B2": 800,
+"C1": 500
+},
+"selected": 4000
+},
+{
+"code": "dan",
+"name": "Danish",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 44455,
+"audioCount": 0,
+"bands": {
+"A1": 900,
+"A2": 900,
+"B1": 900,
+"B2": 800,
+"C1": 500
+},
+"selected": 4000
+},
+{
+"code": "lat",
+"name": "Latin",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 40910,
+"audioCount": 0,
+"bands": {
+"A1": 900,
+"A2": 900,
+"B1": 900,
+"B2": 800,
+"C1": 500
+},
+"selected": 4000
+},
+{
+"code": "tok",
+"name": "Toki Pona",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 39434,
+"audioCount": 1128,
+"bands": {
+"A1": 900,
+"A2": 900,
+"B1": 900,
+"B2": 800,
+"C1": 500
+},
+"selected": 4000
+},
+{
+"code": "swe",
+"name": "Swedish",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 38830,
+"audioCount": 0,
+"bands": {
+"A1": 900,
+"A2": 900,
+"B1": 900,
+"B2": 800,
+"C1": 500
+},
+"selected": 4000
+},
+{
+"code": "tgl",
+"name": "Tagalog",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 38228,
+"audioCount": 0,
+"bands": {
+"A1": 900,
+"A2": 900,
+"B1": 900,
+"B2": 800,
+"C1": 500
+},
+"selected": 4000
+},
+{
+"code": "hye",
+"name": "Armenian",
+"script": "armenian",
+"dir": "ltr",
+"totalPairs": 33484,
+"audioCount": 0,
+"bands": {
+"A1": 900,
+"A2": 900,
+"B1": 900,
+"B2": 800,
+"C1": 500
+},
+"selected": 4000
+},
+{
+"code": "tlh",
+"name": "Klingon",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 33303,
+"audioCount": 76,
+"bands": {
+"A1": 900,
+"A2": 900,
+"B1": 900,
+"B2": 800,
+"C1": 500
+},
+"selected": 4000
+},
+{
+"code": "srp",
+"name": "Serbian",
+"script": "cyrillic",
+"dir": "ltr",
+"totalPairs": 32920,
+"audioCount": 0,
+"bands": {
+"A1": 900,
+"A2": 900,
+"B1": 900,
+"B2": 800,
+"C1": 500
+},
+"selected": 4000
+},
+{
+"code": "ron",
+"name": "Romanian",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 32244,
+"audioCount": 0,
+"bands": {
+"A1": 900,
+"A2": 900,
+"B1": 900,
+"B2": 800,
+"C1": 500
+},
+"selected": 4000
+},
+{
+"code": "ell",
+"name": "Modern Greek (1453-)",
+"script": "greek",
+"dir": "ltr",
+"totalPairs": 30868,
+"audioCount": 0,
+"bands": {
+"A1": 900,
+"A2": 900,
+"B1": 900,
+"B2": 800,
+"C1": 500
+},
+"selected": 4000
+},
+{
+"code": "lfn",
+"name": "Lingua Franca Nova",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 29800,
+"audioCount": 298,
+"bands": {
+"A1": 900,
+"A2": 900,
+"B1": 900,
+"B2": 800,
+"C1": 500
+},
+"selected": 4000
+},
+{
+"code": "yid",
+"name": "Yiddish",
+"script": "hebrew",
+"dir": "rtl",
+"totalPairs": 26357,
+"audioCount": 0,
+"bands": {
+"A1": 900,
+"A2": 900,
+"B1": 900,
+"B2": 800,
+"C1": 398
+},
+"selected": 3898
+},
+{
+"code": "ina",
+"name": "Interlingua (IALA)",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 25260,
+"audioCount": 0,
+"bands": {
+"A1": 900,
+"A2": 900,
+"B1": 900,
+"B2": 800,
+"C1": 500
+},
+"selected": 4000
+},
+{
+"code": "slk",
+"name": "Slovak",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 23698,
+"audioCount": 0,
+"bands": {
+"A1": 900,
+"A2": 900,
+"B1": 900,
+"B2": 800,
+"C1": 500
+},
+"selected": 4000
+},
+{
+"code": "vie",
+"name": "Vietnamese",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 22189,
+"audioCount": 0,
+"bands": {
+"A1": 900,
+"A2": 900,
+"B1": 900,
+"B2": 800,
+"C1": 395
+},
+"selected": 3895
+},
+{
+"code": "ind",
+"name": "Indonesian",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 22176,
+"audioCount": 0,
+"bands": {
+"A1": 900,
+"A2": 900,
+"B1": 900,
+"B2": 800,
+"C1": 54
+},
+"selected": 3554
+},
+{
+"code": "hau",
+"name": "Hausa",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 21829,
+"audioCount": 0,
+"bands": {
+"A1": 900,
+"A2": 900,
+"B1": 900,
+"B2": 800,
+"C1": 500
+},
+"selected": 4000
+},
+{
+"code": "shi",
+"name": "Tachelhit",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 20576,
+"audioCount": 0,
+"bands": {
+"A1": 900,
+"A2": 900,
+"B1": 900,
+"B2": 800,
+"C1": 500
+},
+"selected": 4000
+},
+{
+"code": "bul",
+"name": "Bulgarian",
+"script": "cyrillic",
+"dir": "ltr",
+"totalPairs": 19258,
+"audioCount": 0,
+"bands": {
+"A1": 900,
+"A2": 900,
+"B1": 900,
+"B2": 800,
+"C1": 500
+},
+"selected": 4000
+},
+{
+"code": "lvs",
+"name": "Standard Latvian",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 15933,
+"audioCount": 0,
+"bands": {
+"A1": 900,
+"A2": 900,
+"B1": 900,
+"B2": 800,
+"C1": 500
+},
+"selected": 4000
+},
+{
+"code": "zgh",
+"name": "Standard Moroccan Tamazight",
+"script": "tifinagh",
+"dir": "ltr",
+"totalPairs": 14966,
+"audioCount": 0,
+"bands": {
+"A1": 900,
+"A2": 900,
+"B1": 900,
+"B2": 800,
+"C1": 25
+},
+"selected": 3525
+},
+{
+"code": "asm",
+"name": "Assamese",
+"script": "bengali",
+"dir": "ltr",
+"totalPairs": 14321,
+"audioCount": 0,
+"bands": {
+"A1": 900,
+"A2": 900,
+"B1": 900,
+"B2": 800,
+"C1": 500
+},
+"selected": 4000
+},
+{
+"code": "nob",
+"name": "Norwegian Bokmål",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 14221,
+"audioCount": 0,
+"bands": {
+"A1": 900,
+"A2": 900,
+"B1": 900,
+"B2": 800,
+"C1": 117
+},
+"selected": 3617
+},
+{
+"code": "hin",
+"name": "Hindi",
+"script": "devanagari",
+"dir": "ltr",
+"totalPairs": 13290,
+"audioCount": 0,
+"bands": {
+"A1": 900,
+"A2": 900,
+"B1": 900,
+"B2": 800,
+"C1": 422
+},
+"selected": 3922
+},
+{
+"code": "tat",
+"name": "Tatar",
+"script": "cyrillic",
+"dir": "ltr",
+"totalPairs": 13122,
+"audioCount": 0,
+"bands": {
+"A1": 372,
+"A2": 900,
+"B1": 900,
+"B2": 800,
+"C1": 500
+},
+"selected": 3472
+},
+{
+"code": "jbo",
+"name": "Lojban",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 12815,
+"audioCount": 0,
+"bands": {
+"A1": 900,
+"A2": 900,
+"B1": 900,
+"B2": 800,
+"C1": 149
+},
+"selected": 3649
+},
+{
+"code": "ckb",
+"name": "Central Kurdish",
+"script": "arabic",
+"dir": "rtl",
+"totalPairs": 11942,
+"audioCount": 0,
+"bands": {
+"A1": 828,
+"A2": 900,
+"B1": 900,
+"B2": 800,
+"C1": 2
+},
+"selected": 3430
+},
+{
+"code": "aze",
+"name": "Azerbaijani",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 11083,
+"audioCount": 0,
+"bands": {
+"A1": 900,
+"A2": 900,
+"B1": 900,
+"B2": 800,
+"C1": 500
+},
+"selected": 4000
+},
+{
+"code": "nno",
+"name": "Norwegian Nynorsk",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 10954,
+"audioCount": 0,
+"bands": {
+"A1": 900,
+"A2": 900,
+"B1": 900,
+"B2": 800,
+"C1": 15
+},
+"selected": 3515
+},
+{
+"code": "isl",
+"name": "Icelandic",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 10805,
+"audioCount": 0,
+"bands": {
+"A1": 900,
+"A2": 900,
+"B1": 900,
+"B2": 800,
+"C1": 54
+},
+"selected": 3554
+},
+{
+"code": "kor",
+"name": "Korean",
+"script": "hangul",
+"dir": "ltr",
+"totalPairs": 10706,
+"audioCount": 0,
+"bands": {
+"A1": 565,
+"A2": 900,
+"B1": 900,
+"B2": 800,
+"C1": 500
+},
+"selected": 3665
+},
+{
+"code": "tig",
+"name": "Tigre",
+"script": "ethiopic",
+"dir": "ltr",
+"totalPairs": 10535,
+"audioCount": 0,
+"bands": {
+"A1": 839,
+"A2": 900,
+"B1": 900,
+"B2": 800,
+"C1": 500
+},
+"selected": 3939
+},
+{
+"code": "ido",
+"name": "Ido",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 9857,
+"audioCount": 100,
+"bands": {
+"A1": 900,
+"A2": 900,
+"B1": 900,
+"B2": 800,
+"C1": 13
+},
+"selected": 3513
+},
+{
+"code": "gos",
+"name": "Gronings",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 9260,
+"audioCount": 0,
+"bands": {
+"A1": 900,
+"A2": 900,
+"B1": 900,
+"B2": 800,
+"C1": 28
+},
+"selected": 3528
+},
+{
+"code": "ben",
+"name": "Bengali",
+"script": "bengali",
+"dir": "ltr",
+"totalPairs": 8738,
+"audioCount": 0,
+"bands": {
+"A1": 900,
+"A2": 900,
+"B1": 900,
+"B2": 800,
+"C1": 405
+},
+"selected": 3905
+},
+{
+"code": "lit",
+"name": "Lithuanian",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 8674,
+"audioCount": 0,
+"bands": {
+"A1": 759,
+"A2": 900,
+"B1": 900,
+"B2": 800,
+"C1": 500
+},
+"selected": 3859
+},
+{
+"code": "bel",
+"name": "Belarusian",
+"script": "cyrillic",
+"dir": "ltr",
+"totalPairs": 8444,
+"audioCount": 0,
+"bands": {
+"A1": 900,
+"A2": 900,
+"B1": 900,
+"B2": 800,
+"C1": 500
+},
+"selected": 4000
+},
+{
+"code": "pes",
+"name": "Persian",
+"script": "arabic",
+"dir": "rtl",
+"totalPairs": 8277,
+"audioCount": 0,
+"bands": {
+"A1": 426,
+"A2": 900,
+"B1": 900,
+"B2": 800,
+"C1": 500
+},
+"selected": 3526
+},
+{
+"code": "ile",
+"name": "Interlingue",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 7230,
+"audioCount": 0,
+"bands": {
+"A1": 900,
+"A2": 900,
+"B1": 900,
+"B2": 388,
+"C1": 4
+},
+"selected": 3092
+},
+{
+"code": "yue",
+"name": "Cantonese",
+"script": "han",
+"dir": "ltr",
+"totalPairs": 7038,
+"audioCount": 1636,
+"bands": {
+"A1": 900,
+"A2": 900,
+"B1": 900,
+"B2": 149,
+"C1": 500
+},
+"selected": 3349
+},
+{
+"code": "tuk",
+"name": "Turkmen",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 6457,
+"audioCount": 0,
+"bands": {
+"A1": 396,
+"A2": 900,
+"B1": 900,
+"B2": 800,
+"C1": 3
+},
+"selected": 2999
+},
+{
+"code": "nds",
+"name": "Low German",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 6114,
+"audioCount": 0,
+"bands": {
+"A1": 900,
+"A2": 900,
+"B1": 900,
+"B2": 800,
+"C1": 19
+},
+"selected": 3519
+},
+{
+"code": "vol",
+"name": "Volapük",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 5693,
+"audioCount": 0,
+"bands": {
+"A1": 900,
+"A2": 900,
+"B1": 900,
+"B2": 7,
+"C1": 1
+},
+"selected": 2708
+},
+{
+"code": "sat",
+"name": "Santali",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 5642,
+"audioCount": 25,
+"bands": {
+"A1": 900,
+"A2": 900,
+"B1": 900,
+"B2": 7,
+"C1": 2
+},
+"selected": 2709
+},
+{
+"code": "est",
+"name": "Estonian",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 5378,
+"audioCount": 0,
+"bands": {
+"A1": 900,
+"A2": 900,
+"B1": 900,
+"B2": 800,
+"C1": 4
+},
+"selected": 3504
+},
+{
+"code": "tha",
+"name": "Thai",
+"script": "thai",
+"dir": "ltr",
+"totalPairs": 4822,
+"audioCount": 669,
+"bands": {
+"A1": 900,
+"A2": 900,
+"B1": 900,
+"B2": 506,
+"C1": 77
+},
+"selected": 3283
+},
+{
+"code": "oci",
+"name": "Occitan (post 1500)",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 4556,
+"audioCount": 0,
+"bands": {
+"A1": 473,
+"A2": 900,
+"B1": 900,
+"B2": 800,
+"C1": 500
+},
+"selected": 3573
+},
+{
+"code": "swh",
+"name": "Swahili",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 4354,
+"audioCount": 0,
+"bands": {
+"A1": 205,
+"A2": 575,
+"B1": 900,
+"B2": 800,
+"C1": 91
+},
+"selected": 2571
+},
+{
+"code": "cat",
+"name": "Catalan",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 4346,
+"audioCount": 111,
+"bands": {
+"A1": 502,
+"A2": 900,
+"B1": 900,
+"B2": 800,
+"C1": 51
+},
+"selected": 3153
+},
+{
+"code": "run",
+"name": "Rundi",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 4089,
+"audioCount": 0,
+"bands": {
+"A1": 812,
+"A2": 900,
+"B1": 900,
+"B2": 118,
+"C1": 0
+},
+"selected": 2730
+},
+{
+"code": "zsm",
+"name": "Malay",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 4049,
+"audioCount": 0,
+"bands": {
+"A1": 558,
+"A2": 900,
+"B1": 900,
+"B2": 586,
+"C1": 38
+},
+"selected": 2982
+},
+{
+"code": "uig",
+"name": "Uighur",
+"script": "arabic",
+"dir": "rtl",
+"totalPairs": 3957,
+"audioCount": 0,
+"bands": {
+"A1": 308,
+"A2": 836,
+"B1": 900,
+"B2": 800,
+"C1": 10
+},
+"selected": 2854
+},
+{
+"code": "tir",
+"name": "Tigrinya",
+"script": "ethiopic",
+"dir": "ltr",
+"totalPairs": 3953,
+"audioCount": 0,
+"bands": {
+"A1": 50,
+"A2": 216,
+"B1": 900,
+"B2": 800,
+"C1": 89
+},
+"selected": 2055
+},
+{
+"code": "cbk",
+"name": "Chavacano",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 3916,
+"audioCount": 0,
+"bands": {
+"A1": 900,
+"A2": 900,
+"B1": 604,
+"B2": 44,
+"C1": 9
+},
+"selected": 2457
+},
+{
+"code": "cor",
+"name": "Cornish",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 3866,
+"audioCount": 0,
+"bands": {
+"A1": 900,
+"A2": 900,
+"B1": 17,
+"B2": 2,
+"C1": 0
+},
+"selected": 1819
+},
+{
+"code": "rhg",
+"name": "Rohingya",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 3848,
+"audioCount": 0,
+"bands": {
+"A1": 83,
+"A2": 460,
+"B1": 900,
+"B2": 800,
+"C1": 216
+},
+"selected": 2459
+},
+{
+"code": "knc",
+"name": "Central Kanuri",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 3798,
+"audioCount": 0,
+"bands": {
+"A1": 44,
+"A2": 234,
+"B1": 900,
+"B2": 800,
+"C1": 151
+},
+"selected": 2129
+},
+{
+"code": "npi",
+"name": "Nepali (individual language)",
+"script": "devanagari",
+"dir": "ltr",
+"totalPairs": 3644,
+"audioCount": 0,
+"bands": {
+"A1": 547,
+"A2": 900,
+"B1": 900,
+"B2": 791,
+"C1": 148
+},
+"selected": 3286
+},
+{
+"code": "afr",
+"name": "Afrikaans",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 3461,
+"audioCount": 0,
+"bands": {
+"A1": 900,
+"A2": 900,
+"B1": 900,
+"B2": 68,
+"C1": 12
+},
+"selected": 2780
+},
+{
+"code": "hrv",
+"name": "Croatian",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 3324,
+"audioCount": 0,
+"bands": {
+"A1": 457,
+"A2": 900,
+"B1": 774,
+"B2": 800,
+"C1": 5
+},
+"selected": 2936
+},
+{
+"code": "kat",
+"name": "Georgian",
+"script": "georgian",
+"dir": "ltr",
+"totalPairs": 2873,
+"audioCount": 0,
+"bands": {
+"A1": 522,
+"A2": 900,
+"B1": 875,
+"B2": 535,
+"C1": 3
+},
+"selected": 2835
+},
+{
+"code": "nus",
+"name": "Nuer",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 2635,
+"audioCount": 0,
+"bands": {
+"A1": 774,
+"A2": 900,
+"B1": 471,
+"B2": 93,
+"C1": 10
+},
+"selected": 2248
+},
+{
+"code": "mon",
+"name": "Mongolian",
+"script": "cyrillic",
+"dir": "ltr",
+"totalPairs": 2563,
+"audioCount": 0,
+"bands": {
+"A1": 676,
+"A2": 890,
+"B1": 900,
+"B2": 7,
+"C1": 3
+},
+"selected": 2476
+},
+{
+"code": "kzj",
+"name": "kzj",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 2508,
+"audioCount": 0,
+"bands": {
+"A1": 312,
+"A2": 732,
+"B1": 900,
+"B2": 391,
+"C1": 73
+},
+"selected": 2408
+},
+{
+"code": "slv",
+"name": "Slovenian",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 2462,
+"audioCount": 0,
+"bands": {
+"A1": 714,
+"A2": 856,
+"B1": 878,
+"B2": 8,
+"C1": 4
+},
+"selected": 2460
+},
+{
+"code": "glg",
+"name": "Galician",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 2454,
+"audioCount": 0,
+"bands": {
+"A1": 185,
+"A2": 540,
+"B1": 672,
+"B2": 800,
+"C1": 35
+},
+"selected": 2232
+},
+{
+"code": "gle",
+"name": "Irish",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 2452,
+"audioCount": 0,
+"bands": {
+"A1": 775,
+"A2": 900,
+"B1": 479,
+"B2": 24,
+"C1": 4
+},
+"selected": 2182
+},
+{
+"code": "urd",
+"name": "Urdu",
+"script": "arabic",
+"dir": "rtl",
+"totalPairs": 2433,
+"audioCount": 0,
+"bands": {
+"A1": 352,
+"A2": 900,
+"B1": 880,
+"B2": 95,
+"C1": 20
+},
+"selected": 2247
+},
+{
+"code": "kha",
+"name": "Khasi",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 2427,
+"audioCount": 0,
+"bands": {
+"A1": 900,
+"A2": 900,
+"B1": 382,
+"B2": 118,
+"C1": 7
+},
+"selected": 2307
+},
+{
+"code": "lad",
+"name": "Ladino",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 2231,
+"audioCount": 0,
+"bands": {
+"A1": 820,
+"A2": 900,
+"B1": 271,
+"B2": 10,
+"C1": 3
+},
+"selected": 2004
+},
+{
+"code": "eus",
+"name": "Basque",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 2207,
+"audioCount": 0,
+"bands": {
+"A1": 343,
+"A2": 589,
+"B1": 659,
+"B2": 600,
+"C1": 4
+},
+"selected": 2195
+},
+{
+"code": "dtp",
+"name": "Kadazan Dusun",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 2161,
+"audioCount": 0,
+"bands": {
+"A1": 711,
+"A2": 871,
+"B1": 535,
+"B2": 33,
+"C1": 8
+},
+"selected": 2158
+},
+{
+"code": "hoc",
+"name": "Ho",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 2117,
+"audioCount": 0,
+"bands": {
+"A1": 457,
+"A2": 886,
+"B1": 699,
+"B2": 33,
+"C1": 15
+},
+"selected": 2090
+},
+{
+"code": "ilo",
+"name": "Iloko",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 2095,
+"audioCount": 0,
+"bands": {
+"A1": 328,
+"A2": 767,
+"B1": 900,
+"B2": 37,
+"C1": 8
+},
+"selected": 2040
+},
+{
+"code": "kmr",
+"name": "Northern Kurdish",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 1987,
+"audioCount": 0,
+"bands": {
+"A1": 457,
+"A2": 519,
+"B1": 629,
+"B2": 379,
+"C1": 3
+},
+"selected": 1987
+},
+{
+"code": "arq",
+"name": "Algerian Arabic",
+"script": "arabic",
+"dir": "rtl",
+"totalPairs": 1769,
+"audioCount": 0,
+"bands": {
+"A1": 292,
+"A2": 602,
+"B1": 836,
+"B2": 35,
+"C1": 4
+},
+"selected": 1769
+},
+{
+"code": "isv",
+"name": "Interslavic",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 1716,
+"audioCount": 0,
+"bands": {
+"A1": 241,
+"A2": 615,
+"B1": 849,
+"B2": 7,
+"C1": 4
+},
+"selected": 1716
+},
+{
+"code": "hrx",
+"name": "Hunsrik",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 1635,
+"audioCount": 0,
+"bands": {
+"A1": 677,
+"A2": 870,
+"B1": 83,
+"B2": 4,
+"C1": 1
+},
+"selected": 1635
+},
+{
+"code": "cym",
+"name": "Welsh",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 1633,
+"audioCount": 0,
+"bands": {
+"A1": 459,
+"A2": 812,
+"B1": 315,
+"B2": 36,
+"C1": 11
+},
+"selected": 1633
+},
+{
+"code": "war",
+"name": "Waray (Philippines)",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 1631,
+"audioCount": 0,
+"bands": {
+"A1": 242,
+"A2": 743,
+"B1": 612,
+"B2": 24,
+"C1": 9
+},
+"selected": 1630
+},
+{
+"code": "lij",
+"name": "Ligurian",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 1590,
+"audioCount": 0,
+"bands": {
+"A1": 494,
+"A2": 900,
+"B1": 155,
+"B2": 20,
+"C1": 3
+},
+"selected": 1572
+},
+{
+"code": "zlm",
+"name": "Malay (individual language)",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 1524,
+"audioCount": 0,
+"bands": {
+"A1": 420,
+"A2": 895,
+"B1": 187,
+"B2": 22,
+"C1": 0
+},
+"selected": 1524
+},
+{
+"code": "grc",
+"name": "Ancient Greek (to 1453)",
+"script": "greek",
+"dir": "ltr",
+"totalPairs": 1514,
+"audioCount": 0,
+"bands": {
+"A1": 365,
+"A2": 431,
+"B1": 680,
+"B2": 22,
+"C1": 14
+},
+"selected": 1512
+},
+{
+"code": "pam",
+"name": "Pampanga",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 1466,
+"audioCount": 0,
+"bands": {
+"A1": 394,
+"A2": 900,
+"B1": 67,
+"B2": 3,
+"C1": 0
+},
+"selected": 1364
+},
+{
+"code": "arz",
+"name": "Egyptian Arabic",
+"script": "arabic",
+"dir": "rtl",
+"totalPairs": 1344,
+"audioCount": 0,
+"bands": {
+"A1": 264,
+"A2": 631,
+"B1": 441,
+"B2": 5,
+"C1": 3
+},
+"selected": 1344
+},
+{
+"code": "khm",
+"name": "Khmer",
+"script": "khmer",
+"dir": "ltr",
+"totalPairs": 1311,
+"audioCount": 0,
+"bands": {
+"A1": 786,
+"A2": 328,
+"B1": 124,
+"B2": 57,
+"C1": 16
+},
+"selected": 1311
+},
+{
+"code": "wuu",
+"name": "Wu Chinese",
+"script": "han",
+"dir": "ltr",
+"totalPairs": 1226,
+"audioCount": 0,
+"bands": {
+"A1": 397,
+"A2": 668,
+"B1": 136,
+"B2": 23,
+"C1": 2
+},
+"selected": 1226
+},
+{
+"code": "sqi",
+"name": "Albanian",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 1211,
+"audioCount": 0,
+"bands": {
+"A1": 199,
+"A2": 532,
+"B1": 410,
+"B2": 54,
+"C1": 16
+},
+"selected": 1211
+},
+{
+"code": "bzt",
+"name": "Brithenig",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 1135,
+"audioCount": 0,
+"bands": {
+"A1": 556,
+"A2": 558,
+"B1": 15,
+"B2": 5,
+"C1": 1
+},
+"selected": 1135
+},
+{
+"code": "hsb",
+"name": "Upper Sorbian",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 1105,
+"audioCount": 0,
+"bands": {
+"A1": 386,
+"A2": 512,
+"B1": 197,
+"B2": 4,
+"C1": 5
+},
+"selected": 1104
+},
+{
+"code": "rif",
+"name": "Tarifit",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 1037,
+"audioCount": 0,
+"bands": {
+"A1": 213,
+"A2": 372,
+"B1": 449,
+"B2": 3,
+"C1": 0
+},
+"selected": 1037
+},
+{
+"code": "enm",
+"name": "Middle English (1100-1500)",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 1021,
+"audioCount": 0,
+"bands": {
+"A1": 294,
+"A2": 635,
+"B1": 49,
+"B2": 26,
+"C1": 9
+},
+"selected": 1013
+},
+{
+"code": "grn",
+"name": "Guarani",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 964,
+"audioCount": 0,
+"bands": {
+"A1": 248,
+"A2": 330,
+"B1": 380,
+"B2": 5,
+"C1": 0
+},
+"selected": 963
+},
+{
+"code": "gla",
+"name": "Scottish Gaelic",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 943,
+"audioCount": 0,
+"bands": {
+"A1": 331,
+"A2": 495,
+"B1": 92,
+"B2": 23,
+"C1": 2
+},
+"selected": 943
+},
+{
+"code": "ltz",
+"name": "Luxembourgish",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 904,
+"audioCount": 0,
+"bands": {
+"A1": 466,
+"A2": 404,
+"B1": 29,
+"B2": 3,
+"C1": 2
+},
+"selected": 904
+},
+{
+"code": "rom",
+"name": "Romany",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 867,
+"audioCount": 0,
+"bands": {
+"A1": 354,
+"A2": 439,
+"B1": 72,
+"B2": 2,
+"C1": 0
+},
+"selected": 867
+},
+{
+"code": "ota",
+"name": "Ottoman Turkish (1500-1928)",
+"script": "arabic",
+"dir": "rtl",
+"totalPairs": 866,
+"audioCount": 0,
+"bands": {
+"A1": 2,
+"A2": 60,
+"B1": 120,
+"B2": 679,
+"C1": 2
+},
+"selected": 863
+},
+{
+"code": "ang",
+"name": "Old English (ca. 450-1100)",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 848,
+"audioCount": 0,
+"bands": {
+"A1": 253,
+"A2": 533,
+"B1": 30,
+"B2": 17,
+"C1": 11
+},
+"selected": 844
+},
+{
+"code": "mal",
+"name": "Malayalam",
+"script": "malayalam",
+"dir": "ltr",
+"totalPairs": 825,
+"audioCount": 0,
+"bands": {
+"A1": 80,
+"A2": 137,
+"B1": 211,
+"B2": 278,
+"C1": 119
+},
+"selected": 825
+},
+{
+"code": "nst",
+"name": "Tase Naga",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 793,
+"audioCount": 0,
+"bands": {
+"A1": 417,
+"A2": 302,
+"B1": 59,
+"B2": 13,
+"C1": 2
+},
+"selected": 793
+},
+{
+"code": "ceb",
+"name": "Cebuano",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 789,
+"audioCount": 0,
+"bands": {
+"A1": 193,
+"A2": 283,
+"B1": 293,
+"B2": 13,
+"C1": 7
+},
+"selected": 789
+},
+{
+"code": "zza",
+"name": "Zaza",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 737,
+"audioCount": 0,
+"bands": {
+"A1": 204,
+"A2": 444,
+"B1": 88,
+"B2": 1,
+"C1": 0
+},
+"selected": 737
+},
+{
+"code": "dsb",
+"name": "Lower Sorbian",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 714,
+"audioCount": 0,
+"bands": {
+"A1": 248,
+"A2": 420,
+"B1": 33,
+"B2": 4,
+"C1": 7
+},
+"selected": 712
+},
+{
+"code": "mlt",
+"name": "Maltese",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 646,
+"audioCount": 0,
+"bands": {
+"A1": 331,
+"A2": 307,
+"B1": 5,
+"B2": 1,
+"C1": 1
+},
+"selected": 645
+},
+{
+"code": "kaz",
+"name": "Kazakh",
+"script": "cyrillic",
+"dir": "ltr",
+"totalPairs": 629,
+"audioCount": 0,
+"bands": {
+"A1": 56,
+"A2": 138,
+"B1": 187,
+"B2": 247,
+"C1": 1
+},
+"selected": 629
+},
+{
+"code": "prg",
+"name": "Prussian",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 621,
+"audioCount": 0,
+"bands": {
+"A1": 125,
+"A2": 219,
+"B1": 269,
+"B2": 8,
+"C1": 0
+},
+"selected": 621
+},
+{
+"code": "bos",
+"name": "Bosnian",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 611,
+"audioCount": 0,
+"bands": {
+"A1": 194,
+"A2": 377,
+"B1": 35,
+"B2": 4,
+"C1": 1
+},
+"selected": 611
+},
+{
+"code": "pau",
+"name": "Palauan",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 601,
+"audioCount": 0,
+"bands": {
+"A1": 208,
+"A2": 250,
+"B1": 102,
+"B2": 38,
+"C1": 3
+},
+"selected": 601
+},
+{
+"code": "jav",
+"name": "Javanese",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 594,
+"audioCount": 0,
+"bands": {
+"A1": 176,
+"A2": 383,
+"B1": 28,
+"B2": 5,
+"C1": 2
+},
+"selected": 594
+},
+{
+"code": "bre",
+"name": "Breton",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 582,
+"audioCount": 0,
+"bands": {
+"A1": 128,
+"A2": 216,
+"B1": 177,
+"B2": 60,
+"C1": 1
+},
+"selected": 582
+},
+{
+"code": "sun",
+"name": "Sundanese",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 576,
+"audioCount": 0,
+"bands": {
+"A1": 136,
+"A2": 386,
+"B1": 42,
+"B2": 9,
+"C1": 3
+},
+"selected": 576
+},
+{
+"code": "uzb",
+"name": "Uzbek",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 576,
+"audioCount": 0,
+"bands": {
+"A1": 144,
+"A2": 342,
+"B1": 89,
+"B2": 0,
+"C1": 0
+},
+"selected": 575
+},
+{
+"code": "tam",
+"name": "Tamil",
+"script": "tamil",
+"dir": "ltr",
+"totalPairs": 564,
+"audioCount": 0,
+"bands": {
+"A1": 154,
+"A2": 92,
+"B1": 124,
+"B2": 134,
+"C1": 60
+},
+"selected": 564
+},
+{
+"code": "izh",
+"name": "Ingrian",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 546,
+"audioCount": 0,
+"bands": {
+"A1": 431,
+"A2": 111,
+"B1": 4,
+"B2": 0,
+"C1": 0
+},
+"selected": 546
+},
+{
+"code": "que",
+"name": "Quechua",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 536,
+"audioCount": 0,
+"bands": {
+"A1": 287,
+"A2": 235,
+"B1": 11,
+"B2": 2,
+"C1": 0
+},
+"selected": 535
+},
+{
+"code": "lug",
+"name": "Ganda",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 516,
+"audioCount": 0,
+"bands": {
+"A1": 408,
+"A2": 108,
+"B1": 0,
+"B2": 0,
+"C1": 0
+},
+"selected": 516
+},
+{
+"code": "lzh",
+"name": "Literary Chinese",
+"script": "han",
+"dir": "ltr",
+"totalPairs": 513,
+"audioCount": 0,
+"bands": {
+"A1": 217,
+"A2": 250,
+"B1": 29,
+"B2": 14,
+"C1": 3
+},
+"selected": 513
+},
+{
+"code": "mya",
+"name": "Burmese",
+"script": "myanmar",
+"dir": "ltr",
+"totalPairs": 502,
+"audioCount": 0,
+"bands": {
+"A1": 238,
+"A2": 124,
+"B1": 101,
+"B2": 36,
+"C1": 3
+},
+"selected": 502
+},
+{
+"code": "mus",
+"name": "Creek",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 498,
+"audioCount": 0,
+"bands": {
+"A1": 127,
+"A2": 355,
+"B1": 5,
+"B2": 4,
+"C1": 7
+},
+"selected": 498
+},
+{
+"code": "nov",
+"name": "Novial",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 495,
+"audioCount": 0,
+"bands": {
+"A1": 266,
+"A2": 213,
+"B1": 12,
+"B2": 4,
+"C1": 0
+},
+"selected": 495
+},
+{
+"code": "mri",
+"name": "Maori",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 489,
+"audioCount": 0,
+"bands": {
+"A1": 143,
+"A2": 180,
+"B1": 110,
+"B2": 50,
+"C1": 6
+},
+"selected": 489
+},
+{
+"code": "udm",
+"name": "Udmurt",
+"script": "cyrillic",
+"dir": "ltr",
+"totalPairs": 489,
+"audioCount": 0,
+"bands": {
+"A1": 145,
+"A2": 169,
+"B1": 175,
+"B2": 0,
+"C1": 0
+},
+"selected": 489
+},
+{
+"code": "nan",
+"name": "Min Nan Chinese",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 488,
+"audioCount": 0,
+"bands": {
+"A1": 467,
+"A2": 18,
+"B1": 0,
+"B2": 3,
+"C1": 0
+},
+"selected": 488
+},
+{
+"code": "avk",
+"name": "Kotava",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 409,
+"audioCount": 0,
+"bands": {
+"A1": 53,
+"A2": 103,
+"B1": 195,
+"B2": 57,
+"C1": 1
+},
+"selected": 409
+},
+{
+"code": "chv",
+"name": "Chuvash",
+"script": "cyrillic",
+"dir": "ltr",
+"totalPairs": 401,
+"audioCount": 0,
+"bands": {
+"A1": 85,
+"A2": 223,
+"B1": 93,
+"B2": 0,
+"C1": 0
+},
+"selected": 401
+},
+{
+"code": "fao",
+"name": "Faroese",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 395,
+"audioCount": 0,
+"bands": {
+"A1": 181,
+"A2": 192,
+"B1": 14,
+"B2": 4,
+"C1": 2
+},
+"selected": 393
+},
+{
+"code": "gsw",
+"name": "Swiss German",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 383,
+"audioCount": 0,
+"bands": {
+"A1": 232,
+"A2": 136,
+"B1": 15,
+"B2": 0,
+"C1": 0
+},
+"selected": 383
+},
+{
+"code": "xmf",
+"name": "Mingrelian",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 376,
+"audioCount": 0,
+"bands": {
+"A1": 29,
+"A2": 127,
+"B1": 220,
+"B2": 0,
+"C1": 0
+},
+"selected": 376
+},
+{
+"code": "ori",
+"name": "Oriya (macrolanguage)",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 367,
+"audioCount": 0,
+"bands": {
+"A1": 306,
+"A2": 22,
+"B1": 14,
+"B2": 18,
+"C1": 7
+},
+"selected": 367
+},
+{
+"code": "fry",
+"name": "Western Frisian",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 360,
+"audioCount": 0,
+"bands": {
+"A1": 160,
+"A2": 166,
+"B1": 22,
+"B2": 4,
+"C1": 7
+},
+"selected": 359
+},
+{
+"code": "got",
+"name": "Gothic",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 357,
+"audioCount": 0,
+"bands": {
+"A1": 268,
+"A2": 78,
+"B1": 10,
+"B2": 1,
+"C1": 0
+},
+"selected": 357
+},
+{
+"code": "tmr",
+"name": "Jewish Babylonian Aramaic (ca. 200-1200 CE)",
+"script": "hebrew",
+"dir": "rtl",
+"totalPairs": 339,
+"audioCount": 0,
+"bands": {
+"A1": 158,
+"A2": 71,
+"B1": 48,
+"B2": 42,
+"C1": 20
+},
+"selected": 339
+},
+{
+"code": "hbo",
+"name": "Ancient Hebrew",
+"script": "hebrew",
+"dir": "rtl",
+"totalPairs": 334,
+"audioCount": 0,
+"bands": {
+"A1": 55,
+"A2": 39,
+"B1": 83,
+"B2": 59,
+"C1": 95
+},
+"selected": 331
+},
+{
+"code": "non",
+"name": "Old Norse",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 333,
+"audioCount": 0,
+"bands": {
+"A1": 252,
+"A2": 67,
+"B1": 10,
+"B2": 2,
+"C1": 1
+},
+"selected": 332
+},
+{
+"code": "orv",
+"name": "Old Russian",
+"script": "cyrillic",
+"dir": "ltr",
+"totalPairs": 331,
+"audioCount": 0,
+"bands": {
+"A1": 87,
+"A2": 224,
+"B1": 19,
+"B2": 0,
+"C1": 0
+},
+"selected": 330
+},
+{
+"code": "tel",
+"name": "Telugu",
+"script": "telugu",
+"dir": "ltr",
+"totalPairs": 314,
+"audioCount": 0,
+"bands": {
+"A1": 47,
+"A2": 81,
+"B1": 94,
+"B2": 83,
+"C1": 9
+},
+"selected": 314
+},
+{
+"code": "kan",
+"name": "Kannada",
+"script": "kannada",
+"dir": "ltr",
+"totalPairs": 299,
+"audioCount": 0,
+"bands": {
+"A1": 62,
+"A2": 66,
+"B1": 85,
+"B2": 69,
+"C1": 17
+},
+"selected": 299
+},
+{
+"code": "mhr",
+"name": "Eastern Mari",
+"script": "cyrillic",
+"dir": "ltr",
+"totalPairs": 298,
+"audioCount": 0,
+"bands": {
+"A1": 67,
+"A2": 85,
+"B1": 75,
+"B2": 70,
+"C1": 1
+},
+"selected": 298
+},
+{
+"code": "tzl",
+"name": "Talossan",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 292,
+"audioCount": 0,
+"bands": {
+"A1": 281,
+"A2": 8,
+"B1": 3,
+"B2": 0,
+"C1": 0
+},
+"selected": 292
+},
+{
+"code": "frr",
+"name": "Northern Frisian",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 287,
+"audioCount": 0,
+"bands": {
+"A1": 79,
+"A2": 103,
+"B1": 105,
+"B2": 0,
+"C1": 0
+},
+"selected": 287
+},
+{
+"code": "shy",
+"name": "Tachawit",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 286,
+"audioCount": 0,
+"bands": {
+"A1": 80,
+"A2": 200,
+"B1": 6,
+"B2": 0,
+"C1": 0
+},
+"selected": 286
+},
+{
+"code": "pms",
+"name": "Piemontese",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 281,
+"audioCount": 0,
+"bands": {
+"A1": 57,
+"A2": 175,
+"B1": 25,
+"B2": 20,
+"C1": 4
+},
+"selected": 281
+},
+{
+"code": "xal",
+"name": "Kalmyk",
+"script": "cyrillic",
+"dir": "ltr",
+"totalPairs": 279,
+"audioCount": 0,
+"bands": {
+"A1": 59,
+"A2": 201,
+"B1": 18,
+"B2": 1,
+"C1": 0
+},
+"selected": 279
+},
+{
+"code": "max",
+"name": "North Moluccan Malay",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 278,
+"audioCount": 0,
+"bands": {
+"A1": 194,
+"A2": 58,
+"B1": 21,
+"B2": 3,
+"C1": 2
+},
+"selected": 278
+},
+{
+"code": "qya",
+"name": "Quenya",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 278,
+"audioCount": 0,
+"bands": {
+"A1": 263,
+"A2": 7,
+"B1": 6,
+"B2": 0,
+"C1": 0
+},
+"selected": 276
+},
+{
+"code": "tgk",
+"name": "Tajik",
+"script": "cyrillic",
+"dir": "ltr",
+"totalPairs": 262,
+"audioCount": 0,
+"bands": {
+"A1": 212,
+"A2": 46,
+"B1": 4,
+"B2": 0,
+"C1": 0
+},
+"selected": 262
+},
+{
+"code": "ajp",
+"name": "ajp",
+"script": "arabic",
+"dir": "rtl",
+"totalPairs": 259,
+"audioCount": 0,
+"bands": {
+"A1": 215,
+"A2": 33,
+"B1": 9,
+"B2": 1,
+"C1": 1
+},
+"selected": 259
+},
+{
+"code": "tum",
+"name": "Tumbuka",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 254,
+"audioCount": 0,
+"bands": {
+"A1": 116,
+"A2": 123,
+"B1": 10,
+"B2": 5,
+"C1": 0
+},
+"selected": 254
+},
+{
+"code": "awa",
+"name": "Awadhi",
+"script": "devanagari",
+"dir": "ltr",
+"totalPairs": 253,
+"audioCount": 0,
+"bands": {
+"A1": 136,
+"A2": 80,
+"B1": 26,
+"B2": 11,
+"C1": 0
+},
+"selected": 253
+},
+{
+"code": "afh",
+"name": "Afrihili",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 250,
+"audioCount": 0,
+"bands": {
+"A1": 245,
+"A2": 2,
+"B1": 3,
+"B2": 0,
+"C1": 0
+},
+"selected": 250
+},
+{
+"code": "ast",
+"name": "Asturian",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 250,
+"audioCount": 0,
+"bands": {
+"A1": 54,
+"A2": 165,
+"B1": 23,
+"B2": 5,
+"C1": 2
+},
+"selected": 249
+},
+{
+"code": "vep",
+"name": "Veps",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 236,
+"audioCount": 0,
+"bands": {
+"A1": 139,
+"A2": 94,
+"B1": 2,
+"B2": 0,
+"C1": 1
+},
+"selected": 236
+},
+{
+"code": "kas",
+"name": "Kashmiri",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 231,
+"audioCount": 0,
+"bands": {
+"A1": 195,
+"A2": 30,
+"B1": 6,
+"B2": 0,
+"C1": 0
+},
+"selected": 231
+},
+{
+"code": "amh",
+"name": "Amharic",
+"script": "ethiopic",
+"dir": "ltr",
+"totalPairs": 225,
+"audioCount": 0,
+"bands": {
+"A1": 223,
+"A2": 1,
+"B1": 1,
+"B2": 0,
+"C1": 0
+},
+"selected": 225
+},
+{
+"code": "lao",
+"name": "Lao",
+"script": "lao",
+"dir": "ltr",
+"totalPairs": 225,
+"audioCount": 0,
+"bands": {
+"A1": 39,
+"A2": 70,
+"B1": 60,
+"B2": 38,
+"C1": 15
+},
+"selected": 222
+},
+{
+"code": "sjn",
+"name": "Sindarin",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 225,
+"audioCount": 0,
+"bands": {
+"A1": 219,
+"A2": 3,
+"B1": 3,
+"B2": 0,
+"C1": 0
+},
+"selected": 225
+},
+{
+"code": "xho",
+"name": "Xhosa",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 225,
+"audioCount": 0,
+"bands": {
+"A1": 208,
+"A2": 15,
+"B1": 2,
+"B2": 0,
+"C1": 0
+},
+"selected": 225
+},
+{
+"code": "ava",
+"name": "Avaric",
+"script": "cyrillic",
+"dir": "ltr",
+"totalPairs": 217,
+"audioCount": 0,
+"bands": {
+"A1": 15,
+"A2": 152,
+"B1": 46,
+"B2": 3,
+"C1": 1
+},
+"selected": 217
+},
+{
+"code": "arn",
+"name": "Mapudungun",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 215,
+"audioCount": 0,
+"bands": {
+"A1": 133,
+"A2": 78,
+"B1": 4,
+"B2": 0,
+"C1": 0
+},
+"selected": 215
+},
+{
+"code": "ltg",
+"name": "Latgalian",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 211,
+"audioCount": 0,
+"bands": {
+"A1": 61,
+"A2": 137,
+"B1": 6,
+"B2": 4,
+"C1": 3
+},
+"selected": 211
+},
+{
+"code": "szl",
+"name": "Silesian",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 204,
+"audioCount": 0,
+"bands": {
+"A1": 96,
+"A2": 104,
+"B1": 3,
+"B2": 1,
+"C1": 0
+},
+"selected": 204
+},
+{
+"code": "cha",
+"name": "Chamorro",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 197,
+"audioCount": 0,
+"bands": {
+"A1": 128,
+"A2": 61,
+"B1": 5,
+"B2": 1,
+"C1": 2
+},
+"selected": 197
+},
+{
+"code": "kir",
+"name": "Kirghiz",
+"script": "cyrillic",
+"dir": "ltr",
+"totalPairs": 195,
+"audioCount": 0,
+"bands": {
+"A1": 106,
+"A2": 89,
+"B1": 0,
+"B2": 0,
+"C1": 0
+},
+"selected": 195
+},
+{
+"code": "ldn",
+"name": "Láadan",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 192,
+"audioCount": 0,
+"bands": {
+"A1": 178,
+"A2": 11,
+"B1": 3,
+"B2": 0,
+"C1": 0
+},
+"selected": 192
+},
+{
+"code": "ain",
+"name": "Ainu (Japan)",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 191,
+"audioCount": 0,
+"bands": {
+"A1": 169,
+"A2": 18,
+"B1": 4,
+"B2": 0,
+"C1": 0
+},
+"selected": 191
+},
+{
+"code": "ttq",
+"name": "Tawallammat Tamajaq",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 189,
+"audioCount": 0,
+"bands": {
+"A1": 74,
+"A2": 76,
+"B1": 36,
+"B2": 3,
+"C1": 0
+},
+"selected": 189
+},
+{
+"code": "gcf",
+"name": "Guadeloupean Creole French",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 166,
+"audioCount": 0,
+"bands": {
+"A1": 81,
+"A2": 77,
+"B1": 8,
+"B2": 0,
+"C1": 0
+},
+"selected": 166
+},
+{
+"code": "sme",
+"name": "Northern Sami",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 162,
+"audioCount": 0,
+"bands": {
+"A1": 160,
+"A2": 2,
+"B1": 0,
+"B2": 0,
+"C1": 0
+},
+"selected": 162
+},
+{
+"code": "krc",
+"name": "Karachay-Balkar",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 153,
+"audioCount": 0,
+"bands": {
+"A1": 95,
+"A2": 50,
+"B1": 4,
+"B2": 2,
+"C1": 1
+},
+"selected": 152
+},
+{
+"code": "csb",
+"name": "Kashubian",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 152,
+"audioCount": 0,
+"bands": {
+"A1": 39,
+"A2": 103,
+"B1": 10,
+"B2": 0,
+"C1": 0
+},
+"selected": 152
+},
+{
+"code": "hat",
+"name": "Haitian",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 149,
+"audioCount": 0,
+"bands": {
+"A1": 126,
+"A2": 16,
+"B1": 5,
+"B2": 1,
+"C1": 1
+},
+"selected": 149
+},
+{
+"code": "stq",
+"name": "Saterfriesisch",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 147,
+"audioCount": 0,
+"bands": {
+"A1": 129,
+"A2": 14,
+"B1": 3,
+"B2": 1,
+"C1": 0
+},
+"selected": 147
+},
+{
+"code": "guj",
+"name": "Gujarati",
+"script": "gujarati",
+"dir": "ltr",
+"totalPairs": 142,
+"audioCount": 0,
+"bands": {
+"A1": 64,
+"A2": 34,
+"B1": 23,
+"B2": 19,
+"C1": 2
+},
+"selected": 142
+},
+{
+"code": "apc",
+"name": "Levantine Arabic",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 134,
+"audioCount": 0,
+"bands": {
+"A1": 109,
+"A2": 16,
+"B1": 9,
+"B2": 0,
+"C1": 0
+},
+"selected": 134
+},
+{
+"code": "san",
+"name": "Sanskrit",
+"script": "devanagari",
+"dir": "ltr",
+"totalPairs": 134,
+"audioCount": 0,
+"bands": {
+"A1": 92,
+"A2": 29,
+"B1": 8,
+"B2": 2,
+"C1": 3
+},
+"selected": 134
+},
+{
+"code": "bar",
+"name": "Bavarian",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 129,
+"audioCount": 0,
+"bands": {
+"A1": 58,
+"A2": 48,
+"B1": 21,
+"B2": 2,
+"C1": 0
+},
+"selected": 129
+},
+{
+"code": "krl",
+"name": "Karelian",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 128,
+"audioCount": 0,
+"bands": {
+"A1": 122,
+"A2": 1,
+"B1": 4,
+"B2": 0,
+"C1": 1
+},
+"selected": 128
+},
+{
+"code": "sah",
+"name": "Yakut",
+"script": "cyrillic",
+"dir": "ltr",
+"totalPairs": 128,
+"audioCount": 0,
+"bands": {
+"A1": 29,
+"A2": 24,
+"B1": 75,
+"B2": 0,
+"C1": 0
+},
+"selected": 128
+},
+{
+"code": "rue",
+"name": "Rusyn",
+"script": "cyrillic",
+"dir": "ltr",
+"totalPairs": 117,
+"audioCount": 0,
+"bands": {
+"A1": 113,
+"A2": 3,
+"B1": 0,
+"B2": 0,
+"C1": 0
+},
+"selected": 116
+},
+{
+"code": "haw",
+"name": "Hawaiian",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 115,
+"audioCount": 0,
+"bands": {
+"A1": 105,
+"A2": 9,
+"B1": 1,
+"B2": 0,
+"C1": 0
+},
+"selected": 115
+},
+{
+"code": "nav",
+"name": "Navajo",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 115,
+"audioCount": 0,
+"bands": {
+"A1": 108,
+"A2": 4,
+"B1": 2,
+"B2": 1,
+"C1": 0
+},
+"selected": 115
+},
+{
+"code": "fkv",
+"name": "Kven Finnish",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 114,
+"audioCount": 0,
+"bands": {
+"A1": 73,
+"A2": 23,
+"B1": 7,
+"B2": 2,
+"C1": 3
+},
+"selected": 108
+},
+{
+"code": "oji",
+"name": "Ojibwa",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 112,
+"audioCount": 0,
+"bands": {
+"A1": 112,
+"A2": 0,
+"B1": 0,
+"B2": 0,
+"C1": 0
+},
+"selected": 112
+},
+{
+"code": "nog",
+"name": "Nogai",
+"script": "cyrillic",
+"dir": "ltr",
+"totalPairs": 110,
+"audioCount": 0,
+"bands": {
+"A1": 98,
+"A2": 12,
+"B1": 0,
+"B2": 0,
+"C1": 0
+},
+"selected": 110
+},
+{
+"code": "liv",
+"name": "Liv",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 109,
+"audioCount": 0,
+"bands": {
+"A1": 106,
+"A2": 2,
+"B1": 1,
+"B2": 0,
+"C1": 0
+},
+"selected": 109
+},
+{
+"code": "bal",
+"name": "Baluchi",
+"script": "arabic",
+"dir": "rtl",
+"totalPairs": 108,
+"audioCount": 0,
+"bands": {
+"A1": 71,
+"A2": 25,
+"B1": 11,
+"B2": 1,
+"C1": 0
+},
+"selected": 108
+},
+{
+"code": "mwl",
+"name": "Mirandese",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 106,
+"audioCount": 0,
+"bands": {
+"A1": 88,
+"A2": 13,
+"B1": 2,
+"B2": 3,
+"C1": 0
+},
+"selected": 106
+},
+{
+"code": "kal",
+"name": "Kalaallisut",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 103,
+"audioCount": 0,
+"bands": {
+"A1": 102,
+"A2": 1,
+"B1": 0,
+"B2": 0,
+"C1": 0
+},
+"selected": 103
+},
+{
+"code": "arg",
+"name": "Aragonese",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 99,
+"audioCount": 0,
+"bands": {
+"A1": 96,
+"A2": 1,
+"B1": 1,
+"B2": 0,
+"C1": 1
+},
+"selected": 99
+},
+{
+"code": "cho",
+"name": "Choctaw",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 99,
+"audioCount": 0,
+"bands": {
+"A1": 87,
+"A2": 9,
+"B1": 3,
+"B2": 0,
+"C1": 0
+},
+"selected": 99
+},
+{
+"code": "pan",
+"name": "Panjabi",
+"script": "gurmukhi",
+"dir": "ltr",
+"totalPairs": 99,
+"audioCount": 0,
+"bands": {
+"A1": 20,
+"A2": 24,
+"B1": 25,
+"B2": 23,
+"C1": 7
+},
+"selected": 99
+},
+{
+"code": "mik",
+"name": "Mikasuki",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 95,
+"audioCount": 0,
+"bands": {
+"A1": 93,
+"A2": 1,
+"B1": 1,
+"B2": 0,
+"C1": 0
+},
+"selected": 95
+},
+{
+"code": "sco",
+"name": "Scots",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 87,
+"audioCount": 0,
+"bands": {
+"A1": 36,
+"A2": 31,
+"B1": 14,
+"B2": 5,
+"C1": 1
+},
+"selected": 87
+},
+{
+"code": "som",
+"name": "Somali",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 87,
+"audioCount": 0,
+"bands": {
+"A1": 71,
+"A2": 12,
+"B1": 2,
+"B2": 2,
+"C1": 0
+},
+"selected": 87
+},
+{
+"code": "mww",
+"name": "Hmong Daw",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 86,
+"audioCount": 0,
+"bands": {
+"A1": 63,
+"A2": 19,
+"B1": 4,
+"B2": 0,
+"C1": 0
+},
+"selected": 86
+},
+{
+"code": "zul",
+"name": "Zulu",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 86,
+"audioCount": 0,
+"bands": {
+"A1": 74,
+"A2": 6,
+"B1": 4,
+"B2": 2,
+"C1": 0
+},
+"selected": 86
+},
+{
+"code": "pap",
+"name": "Papiamento",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 84,
+"audioCount": 0,
+"bands": {
+"A1": 77,
+"A2": 3,
+"B1": 4,
+"B2": 0,
+"C1": 0
+},
+"selected": 84
+},
+{
+"code": "bak",
+"name": "Bashkir",
+"script": "cyrillic",
+"dir": "ltr",
+"totalPairs": 83,
+"audioCount": 0,
+"bands": {
+"A1": 40,
+"A2": 43,
+"B1": 0,
+"B2": 0,
+"C1": 0
+},
+"selected": 83
+},
+{
+"code": "tpn",
+"name": "Tupinambá",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 82,
+"audioCount": 0,
+"bands": {
+"A1": 75,
+"A2": 5,
+"B1": 1,
+"B2": 0,
+"C1": 0
+},
+"selected": 81
+},
+{
+"code": "tpi",
+"name": "Tok Pisin",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 81,
+"audioCount": 0,
+"bands": {
+"A1": 71,
+"A2": 6,
+"B1": 3,
+"B2": 1,
+"C1": 0
+},
+"selected": 81
+},
+{
+"code": "afb",
+"name": "Gulf Arabic",
+"script": "arabic",
+"dir": "rtl",
+"totalPairs": 80,
+"audioCount": 0,
+"bands": {
+"A1": 73,
+"A2": 6,
+"B1": 1,
+"B2": 0,
+"C1": 0
+},
+"selected": 80
+},
+{
+"code": "nah",
+"name": "nah",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 80,
+"audioCount": 0,
+"bands": {
+"A1": 49,
+"A2": 29,
+"B1": 0,
+"B2": 1,
+"C1": 1
+},
+"selected": 80
+},
+{
+"code": "alt",
+"name": "Southern Altai",
+"script": "cyrillic",
+"dir": "ltr",
+"totalPairs": 78,
+"audioCount": 0,
+"bands": {
+"A1": 16,
+"A2": 35,
+"B1": 26,
+"B2": 0,
+"C1": 0
+},
+"selected": 77
+},
+{
+"code": "smo",
+"name": "Samoan",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 76,
+"audioCount": 0,
+"bands": {
+"A1": 68,
+"A2": 5,
+"B1": 3,
+"B2": 0,
+"C1": 0
+},
+"selected": 76
+},
+{
+"code": "myv",
+"name": "Erzya",
+"script": "cyrillic",
+"dir": "ltr",
+"totalPairs": 70,
+"audioCount": 0,
+"bands": {
+"A1": 67,
+"A2": 2,
+"B1": 1,
+"B2": 0,
+"C1": 0
+},
+"selected": 70
+},
+{
+"code": "oss",
+"name": "Iron Ossetic",
+"script": "cyrillic",
+"dir": "ltr",
+"totalPairs": 69,
+"audioCount": 0,
+"bands": {
+"A1": 12,
+"A2": 22,
+"B1": 33,
+"B2": 2,
+"C1": 0
+},
+"selected": 69
+},
+{
+"code": "sin",
+"name": "Sinhala",
+"script": "sinhala",
+"dir": "ltr",
+"totalPairs": 69,
+"audioCount": 0,
+"bands": {
+"A1": 41,
+"A2": 15,
+"B1": 10,
+"B2": 3,
+"C1": 0
+},
+"selected": 69
+},
+{
+"code": "sux",
+"name": "Sumerian",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 69,
+"audioCount": 0,
+"bands": {
+"A1": 61,
+"A2": 5,
+"B1": 3,
+"B2": 0,
+"C1": 0
+},
+"selected": 69
+},
+{
+"code": "ext",
+"name": "Extremaduran",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 68,
+"audioCount": 0,
+"bands": {
+"A1": 66,
+"A2": 1,
+"B1": 0,
+"B2": 0,
+"C1": 1
+},
+"selected": 68
+},
+{
+"code": "ary",
+"name": "Moroccan Arabic",
+"script": "arabic",
+"dir": "rtl",
+"totalPairs": 67,
+"audioCount": 0,
+"bands": {
+"A1": 59,
+"A2": 8,
+"B1": 0,
+"B2": 0,
+"C1": 0
+},
+"selected": 67
+},
+{
+"code": "swg",
+"name": "Swabian",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 67,
+"audioCount": 0,
+"bands": {
+"A1": 2,
+"A2": 23,
+"B1": 41,
+"B2": 1,
+"C1": 0
+},
+"selected": 67
+},
+{
+"code": "vec",
+"name": "Venetian",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 67,
+"audioCount": 0,
+"bands": {
+"A1": 27,
+"A2": 29,
+"B1": 10,
+"B2": 1,
+"C1": 0
+},
+"selected": 67
+},
+{
+"code": "bvy",
+"name": "Baybayanon",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 64,
+"audioCount": 0,
+"bands": {
+"A1": 47,
+"A2": 11,
+"B1": 5,
+"B2": 1,
+"C1": 0
+},
+"selected": 64
+},
+{
+"code": "sdh",
+"name": "Southern Kurdish",
+"script": "arabic",
+"dir": "rtl",
+"totalPairs": 64,
+"audioCount": 0,
+"bands": {
+"A1": 32,
+"A2": 32,
+"B1": 0,
+"B2": 0,
+"C1": 0
+},
+"selected": 64
+},
+{
+"code": "egl",
+"name": "Emilian",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 62,
+"audioCount": 0,
+"bands": {
+"A1": 61,
+"A2": 0,
+"B1": 0,
+"B2": 0,
+"C1": 0
+},
+"selected": 61
+},
+{
+"code": "dws",
+"name": "Dutton World Speedwords",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 61,
+"audioCount": 0,
+"bands": {
+"A1": 53,
+"A2": 7,
+"B1": 1,
+"B2": 0,
+"C1": 0
+},
+"selected": 61
+},
+{
+"code": "mlg",
+"name": "Malagasy",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 60,
+"audioCount": 0,
+"bands": {
+"A1": 56,
+"A2": 2,
+"B1": 2,
+"B2": 0,
+"C1": 0
+},
+"selected": 60
+},
+{
+"code": "moh",
+"name": "Mohawk",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 60,
+"audioCount": 0,
+"bands": {
+"A1": 51,
+"A2": 8,
+"B1": 1,
+"B2": 0,
+"C1": 0
+},
+"selected": 60
+},
+{
+"code": "tet",
+"name": "Tetum",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 60,
+"audioCount": 0,
+"bands": {
+"A1": 55,
+"A2": 1,
+"B1": 2,
+"B2": 0,
+"C1": 0
+},
+"selected": 58
+},
+{
+"code": "cycl",
+"name": "cycl",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 59,
+"audioCount": 0,
+"bands": {
+"A1": 37,
+"A2": 13,
+"B1": 6,
+"B2": 3,
+"C1": 0
+},
+"selected": 59
+},
+{
+"code": "yor",
+"name": "Yoruba",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 58,
+"audioCount": 0,
+"bands": {
+"A1": 51,
+"A2": 4,
+"B1": 2,
+"B2": 1,
+"C1": 0
+},
+"selected": 58
+},
+{
+"code": "bjn",
+"name": "Banjar",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 57,
+"audioCount": 0,
+"bands": {
+"A1": 56,
+"A2": 0,
+"B1": 1,
+"B2": 0,
+"C1": 0
+},
+"selected": 57
+},
+{
+"code": "hak",
+"name": "Hakka Chinese",
+"script": "han",
+"dir": "ltr",
+"totalPairs": 57,
+"audioCount": 0,
+"bands": {
+"A1": 45,
+"A2": 11,
+"B1": 0,
+"B2": 1,
+"C1": 0
+},
+"selected": 57
+},
+{
+"code": "toi",
+"name": "Tonga (Zambia)",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 57,
+"audioCount": 0,
+"bands": {
+"A1": 46,
+"A2": 11,
+"B1": 0,
+"B2": 0,
+"C1": 0
+},
+"selected": 57
+},
+{
+"code": "div",
+"name": "Dhivehi",
+"script": "thaana",
+"dir": "rtl",
+"totalPairs": 56,
+"audioCount": 0,
+"bands": {
+"A1": 3,
+"A2": 5,
+"B1": 19,
+"B2": 13,
+"C1": 15
+},
+"selected": 55
+},
+{
+"code": "pag",
+"name": "Pangasinan",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 56,
+"audioCount": 0,
+"bands": {
+"A1": 40,
+"A2": 14,
+"B1": 1,
+"B2": 0,
+"C1": 1
+},
+"selected": 56
+},
+{
+"code": "iba",
+"name": "Iban",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 53,
+"audioCount": 0,
+"bands": {
+"A1": 41,
+"A2": 7,
+"B1": 1,
+"B2": 0,
+"C1": 3
+},
+"selected": 52
+},
+{
+"code": "sma",
+"name": "Southern Sami",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 53,
+"audioCount": 0,
+"bands": {
+"A1": 53,
+"A2": 0,
+"B1": 0,
+"B2": 0,
+"C1": 0
+},
+"selected": 53
+},
+{
+"code": "srn",
+"name": "Sranan Tongo",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 53,
+"audioCount": 0,
+"bands": {
+"A1": 19,
+"A2": 13,
+"B1": 12,
+"B2": 9,
+"C1": 0
+},
+"selected": 53
+},
+{
+"code": "njo",
+"name": "Ao Naga",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 52,
+"audioCount": 0,
+"bands": {
+"A1": 28,
+"A2": 10,
+"B1": 13,
+"B2": 1,
+"C1": 0
+},
+"selected": 52
+},
+{
+"code": "tts",
+"name": "Northeastern Thai",
+"script": "thai",
+"dir": "ltr",
+"totalPairs": 52,
+"audioCount": 0,
+"bands": {
+"A1": 51,
+"A2": 1,
+"B1": 0,
+"B2": 0,
+"C1": 0
+},
+"selected": 52
+},
+{
+"code": "wln",
+"name": "Walloon",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 52,
+"audioCount": 0,
+"bands": {
+"A1": 38,
+"A2": 8,
+"B1": 3,
+"B2": 2,
+"C1": 0
+},
+"selected": 51
+},
+{
+"code": "bfz",
+"name": "Mahasu Pahari",
+"script": "devanagari",
+"dir": "ltr",
+"totalPairs": 51,
+"audioCount": 0,
+"bands": {
+"A1": 49,
+"A2": 2,
+"B1": 0,
+"B2": 0,
+"C1": 0
+},
+"selected": 51
+},
+{
+"code": "iii",
+"name": "Sichuan Yi",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 51,
+"audioCount": 0,
+"bands": {
+"A1": 51,
+"A2": 0,
+"B1": 0,
+"B2": 0,
+"C1": 0
+},
+"selected": 51
+},
+{
+"code": "pdc",
+"name": "Pennsylvania German",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 51,
+"audioCount": 0,
+"bands": {
+"A1": 37,
+"A2": 9,
+"B1": 2,
+"B2": 3,
+"C1": 0
+},
+"selected": 51
+},
+{
+"code": "kaa",
+"name": "Kara-Kalpak",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 49,
+"audioCount": 0,
+"bands": {
+"A1": 46,
+"A2": 2,
+"B1": 1,
+"B2": 0,
+"C1": 0
+},
+"selected": 49
+},
+{
+"code": "ike",
+"name": "Eastern Canadian Inuktitut",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 48,
+"audioCount": 0,
+"bands": {
+"A1": 48,
+"A2": 0,
+"B1": 0,
+"B2": 0,
+"C1": 0
+},
+"selected": 48
+},
+{
+"code": "jpa",
+"name": "Jewish Palestinian Aramaic",
+"script": "hebrew",
+"dir": "rtl",
+"totalPairs": 48,
+"audioCount": 0,
+"bands": {
+"A1": 18,
+"A2": 8,
+"B1": 5,
+"B2": 9,
+"C1": 8
+},
+"selected": 48
+},
+{
+"code": "crh",
+"name": "Crimean Tatar",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 47,
+"audioCount": 0,
+"bands": {
+"A1": 19,
+"A2": 27,
+"B1": 0,
+"B2": 1,
+"C1": 0
+},
+"selected": 47
+},
+{
+"code": "lin",
+"name": "Lingala",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 46,
+"audioCount": 0,
+"bands": {
+"A1": 1,
+"A2": 4,
+"B1": 37,
+"B2": 3,
+"C1": 1
+},
+"selected": 46
+},
+{
+"code": "sgs",
+"name": "Samogitian",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 46,
+"audioCount": 0,
+"bands": {
+"A1": 46,
+"A2": 0,
+"B1": 0,
+"B2": 0,
+"C1": 0
+},
+"selected": 46
+},
+{
+"code": "tly",
+"name": "Talysh",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 45,
+"audioCount": 0,
+"bands": {
+"A1": 44,
+"A2": 0,
+"B1": 1,
+"B2": 0,
+"C1": 0
+},
+"selected": 45
+},
+{
+"code": "bho",
+"name": "Bhojpuri",
+"script": "devanagari",
+"dir": "ltr",
+"totalPairs": 44,
+"audioCount": 0,
+"bands": {
+"A1": 10,
+"A2": 13,
+"B1": 9,
+"B2": 11,
+"C1": 1
+},
+"selected": 44
+},
+{
+"code": "pal",
+"name": "Pahlavi",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 44,
+"audioCount": 0,
+"bands": {
+"A1": 29,
+"A2": 6,
+"B1": 4,
+"B2": 2,
+"C1": 2
+},
+"selected": 43
+},
+{
+"code": "roh",
+"name": "Romansh",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 44,
+"audioCount": 0,
+"bands": {
+"A1": 33,
+"A2": 6,
+"B1": 1,
+"B2": 1,
+"C1": 3
+},
+"selected": 44
+},
+{
+"code": "sna",
+"name": "Shona",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 44,
+"audioCount": 0,
+"bands": {
+"A1": 44,
+"A2": 0,
+"B1": 0,
+"B2": 0,
+"C1": 0
+},
+"selected": 44
+},
+{
+"code": "ibo",
+"name": "Igbo",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 43,
+"audioCount": 0,
+"bands": {
+"A1": 29,
+"A2": 11,
+"B1": 3,
+"B2": 0,
+"C1": 0
+},
+"selected": 43
+},
+{
+"code": "bod",
+"name": "Tibetan",
+"script": "tibetan",
+"dir": "ltr",
+"totalPairs": 42,
+"audioCount": 0,
+"bands": {
+"A1": 11,
+"A2": 16,
+"B1": 5,
+"B2": 9,
+"C1": 1
+},
+"selected": 42
+},
+{
+"code": "chr",
+"name": "Cherokee",
+"script": "cherokee",
+"dir": "ltr",
+"totalPairs": 42,
+"audioCount": 0,
+"bands": {
+"A1": 42,
+"A2": 0,
+"B1": 0,
+"B2": 0,
+"C1": 0
+},
+"selected": 42
+},
+{
+"code": "shs",
+"name": "Shuswap",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 41,
+"audioCount": 0,
+"bands": {
+"A1": 38,
+"A2": 2,
+"B1": 0,
+"B2": 1,
+"C1": 0
+},
+"selected": 41
+},
+{
+"code": "bua",
+"name": "Buriat",
+"script": "cyrillic",
+"dir": "ltr",
+"totalPairs": 40,
+"audioCount": 0,
+"bands": {
+"A1": 17,
+"A2": 23,
+"B1": 0,
+"B2": 0,
+"C1": 0
+},
+"selected": 40
+},
+{
+"code": "crk",
+"name": "Plains Cree",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 40,
+"audioCount": 0,
+"bands": {
+"A1": 40,
+"A2": 0,
+"B1": 0,
+"B2": 0,
+"C1": 0
+},
+"selected": 40
+},
+{
+"code": "lzz",
+"name": "Laz",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 39,
+"audioCount": 0,
+"bands": {
+"A1": 38,
+"A2": 0,
+"B1": 1,
+"B2": 0,
+"C1": 0
+},
+"selected": 39
+},
+{
+"code": "fij",
+"name": "Fijian",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 38,
+"audioCount": 0,
+"bands": {
+"A1": 37,
+"A2": 0,
+"B1": 1,
+"B2": 0,
+"C1": 0
+},
+"selected": 38
+},
+{
+"code": "min",
+"name": "Minangkabau",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 38,
+"audioCount": 0,
+"bands": {
+"A1": 31,
+"A2": 2,
+"B1": 4,
+"B2": 1,
+"C1": 0
+},
+"selected": 38
+},
+{
+"code": "ngu",
+"name": "Guerrero Nahuatl",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 38,
+"audioCount": 0,
+"bands": {
+"A1": 35,
+"A2": 3,
+"B1": 0,
+"B2": 0,
+"C1": 0
+},
+"selected": 38
+},
+{
+"code": "pus",
+"name": "Pushto",
+"script": "arabic",
+"dir": "rtl",
+"totalPairs": 38,
+"audioCount": 0,
+"bands": {
+"A1": 21,
+"A2": 5,
+"B1": 9,
+"B2": 2,
+"C1": 1
+},
+"selected": 38
+},
+{
+"code": "gbm",
+"name": "Garhwali",
+"script": "devanagari",
+"dir": "ltr",
+"totalPairs": 36,
+"audioCount": 0,
+"bands": {
+"A1": 24,
+"A2": 11,
+"B1": 1,
+"B2": 0,
+"C1": 0
+},
+"selected": 36
+},
+{
+"code": "fuv",
+"name": "Nigerian Fulfulde",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 35,
+"audioCount": 0,
+"bands": {
+"A1": 35,
+"A2": 0,
+"B1": 0,
+"B2": 0,
+"C1": 0
+},
+"selected": 35
+},
+{
+"code": "tsn",
+"name": "Tswana",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 35,
+"audioCount": 0,
+"bands": {
+"A1": 14,
+"A2": 9,
+"B1": 9,
+"B2": 3,
+"C1": 0
+},
+"selected": 35
+},
+{
+"code": "hif",
+"name": "Fiji Hindi",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 34,
+"audioCount": 0,
+"bands": {
+"A1": 28,
+"A2": 3,
+"B1": 2,
+"B2": 1,
+"C1": 0
+},
+"selected": 34
+},
+{
+"code": "hyw",
+"name": "Western Armenian",
+"script": "armenian",
+"dir": "ltr",
+"totalPairs": 34,
+"audioCount": 0,
+"bands": {
+"A1": 34,
+"A2": 0,
+"B1": 0,
+"B2": 0,
+"C1": 0
+},
+"selected": 34
+},
+{
+"code": "pnb",
+"name": "Western Panjabi",
+"script": "arabic",
+"dir": "rtl",
+"totalPairs": 34,
+"audioCount": 0,
+"bands": {
+"A1": 25,
+"A2": 7,
+"B1": 2,
+"B2": 0,
+"C1": 0
+},
+"selected": 34
+},
+{
+"code": "mgm",
+"name": "Mambae",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 33,
+"audioCount": 0,
+"bands": {
+"A1": 20,
+"A2": 9,
+"B1": 1,
+"B2": 3,
+"C1": 0
+},
+"selected": 33
+},
+{
+"code": "ppl",
+"name": "Central American Nawat",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 33,
+"audioCount": 0,
+"bands": {
+"A1": 29,
+"A2": 3,
+"B1": 1,
+"B2": 0,
+"C1": 0
+},
+"selected": 33
+},
+{
+"code": "rap",
+"name": "Rapanui",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 33,
+"audioCount": 0,
+"bands": {
+"A1": 31,
+"A2": 0,
+"B1": 2,
+"B2": 0,
+"C1": 0
+},
+"selected": 33
+},
+{
+"code": "drt",
+"name": "Drents",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 31,
+"audioCount": 0,
+"bands": {
+"A1": 25,
+"A2": 5,
+"B1": 1,
+"B2": 0,
+"C1": 0
+},
+"selected": 31
+},
+{
+"code": "glv",
+"name": "Manx",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 31,
+"audioCount": 0,
+"bands": {
+"A1": 31,
+"A2": 0,
+"B1": 0,
+"B2": 0,
+"C1": 0
+},
+"selected": 31
+},
+{
+"code": "tyv",
+"name": "Tuvinian",
+"script": "cyrillic",
+"dir": "ltr",
+"totalPairs": 31,
+"audioCount": 0,
+"bands": {
+"A1": 31,
+"A2": 0,
+"B1": 0,
+"B2": 0,
+"C1": 0
+},
+"selected": 31
+},
+{
+"code": "abk",
+"name": "Abkhazian",
+"script": "cyrillic",
+"dir": "ltr",
+"totalPairs": 30,
+"audioCount": 0,
+"bands": {
+"A1": 29,
+"A2": 1,
+"B1": 0,
+"B2": 0,
+"C1": 0
+},
+"selected": 30
+},
+{
+"code": "bis",
+"name": "Bislama",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 30,
+"audioCount": 0,
+"bands": {
+"A1": 28,
+"A2": 2,
+"B1": 0,
+"B2": 0,
+"C1": 0
+},
+"selected": 30
+},
+{
+"code": "cay",
+"name": "Cayuga",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 30,
+"audioCount": 0,
+"bands": {
+"A1": 29,
+"A2": 0,
+"B1": 1,
+"B2": 0,
+"C1": 0
+},
+"selected": 30
+},
+{
+"code": "nya",
+"name": "Chichewa",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 30,
+"audioCount": 0,
+"bands": {
+"A1": 29,
+"A2": 1,
+"B1": 0,
+"B2": 0,
+"C1": 0
+},
+"selected": 30
+},
+{
+"code": "umb",
+"name": "Umbundu",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 30,
+"audioCount": 0,
+"bands": {
+"A1": 29,
+"A2": 0,
+"B1": 0,
+"B2": 0,
+"C1": 1
+},
+"selected": 30
+}
+]
+}

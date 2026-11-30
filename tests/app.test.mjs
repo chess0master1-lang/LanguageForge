@@ -53,13 +53,16 @@ test('security: template helper escapes interpolated content', () => {
 test('honesty: catalog tiers match real content; no course without content claims a course tier', () => {
   for (const l of CATALOG) {
     if (l.tier === 'catalog') { assert.ok(!l.course, `${l.id}: catalog-only entry must not reference a course`); continue; }
+    if (l.via) { assert.ok(CATALOG.some(t => (t.course || t.id) === l.course && !t.via), `${l.id}: via target exists`); continue; }
+    if (l.tier === 'corpus') { assert.ok(l.pack && existsSync(join(root, 'data', 'packs', `${l.pack}.json`)), `${l.id}: sentence course needs its pack`); continue; }
     const c = COURSES[l.course];
     assert.ok(c, `${l.id}: tier ${l.tier} but no course module`);
     if (l.tier === 'structured') assert.ok(c.units.length >= 5 && c.grammar.length >= 5 && c.vocab.length >= 45 && (c.dialogues.length + c.texts.length) >= 2, `${l.id}: structured course is too thin`);
     if (l.tier === 'starter') assert.ok(c.vocab.length >= 20 && c.grammar.length >= 1, `${l.id}: starter course too thin`);
   }
-  assert.ok(CATALOG.length > 150, 'catalog breadth');
-  assert.deepEqual(Object.keys(TIERS), ['structured', 'starter', 'catalog'], 'no experimental tier');
+  assert.ok(CATALOG.length > 260, 'catalog breadth');
+  assert.ok(CATALOG.filter(l => l.tier !== 'catalog').length > 200, 'over 200 studiable languages');
+  assert.deepEqual(Object.keys(TIERS), ['structured', 'starter', 'corpus', 'catalog'], 'no experimental tier');
   assert.ok(!JSON.stringify(TIERS).toLowerCase().includes('experimental'));
   assert.ok(searchCatalog({ q: 'coptic' }).length >= 6);
   assert.ok(searchCatalog({ q: 'arz' }).some(l => l.id === 'arz'), 'search by ISO code');
@@ -98,4 +101,22 @@ test('next-level timeline: plain days per level, harder languages take longer', 
   assert.ok(levelTimeline('es', 1, 60)[0].days < es[0].days, 'more minutes → fewer days');
   assert.ok(levelTimeline('es', 1.5, 30)[0].partial);
   assert.equal(fmtDays(30), '30 days'); assert.match(fmtDays(200), /months/);
+});
+
+import { makeCTest, scoreCTest, wikiCode } from '../js/core/web.js';
+test('C-test: first sentence intact, every second word half-deleted, scoring exact', () => {
+  const t = 'El sol sale por el este. Los niños juegan en el parque cada tarde con sus amigos del barrio.';
+  const { parts, blanks } = makeCTest(t);
+  assert.equal(parts[0].text, 'El sol sale por el este.');
+  assert.ok(blanks >= 4);
+  for (const p of parts) if (p.answer != null) assert.ok(p.keep.length >= p.answer.length && p.answer.length >= 1);
+  const ans = Object.fromEntries(parts.map((p, i) => [i, p.answer]).filter(([, a]) => a != null));
+  assert.equal(scoreCTest(parts, ans).pct, 1);
+  assert.equal(scoreCTest(parts, {}).pct, 0);
+});
+test('Wikipedia codes resolve for major languages and are null where no Wikipedia exists', () => {
+  assert.equal(wikiCode(COURSES.es), 'es');
+  assert.equal(wikiCode(COURSES.arz), 'arz');
+  assert.equal(wikiCode(COURSES.arb), 'ar');
+  assert.equal(wikiCode(COURSES['cop-boh']), null);
 });

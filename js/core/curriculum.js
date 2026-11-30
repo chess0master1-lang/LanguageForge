@@ -177,7 +177,7 @@ export function generatePlan({ course, startLevel = 0, targetLevel = 3, days = n
       week: w, start: startDate + (w - 1) * 7 * 864e5, level: lv,
       unit: beyond ? null : unit?.n,
       objectives: beyond
-        ? [`Authored lessons for ${course.name} currently stop at ${L(lastAuthored)}. Use Immersion, Conversation and outside materials; the plan will update as content is added.`]
+        ? [`Authored units for ${course.name} end at ${L(lastAuthored)}. Continue with the real-sentence bands (Practice, Immersion) and the Advanced Lab — authentic reading, C-tests and summary writing — plus conversation with real speakers.`]
         : [unit ? `Unit ${unit.n}: ${unit.title} — ${unit.goal}` : 'Consolidate and review', ...(unit?.can?.slice(0, 2) || [])],
       targets: { vocab: Math.round(interpolate(VOCAB_TARGET, lv)), minutes: Math.round(7 * dailyMinutes) },
       focusUnits: focus.map(u => u.n),
