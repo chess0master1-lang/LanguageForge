@@ -115,12 +115,23 @@ function freqList(el, course) {
       <h1 style="margin:10px 0 4px">${course.name}: most frequent words</h1>
       <p class="muted small">Ranked by frequency in the course corpus (${course.packCode?.startsWith('cop_') ? 'Coptic SCRIPTORIUM lemmas' : 'Tatoeba sentences'}). A small set of very frequent words covers most of everyday text — learn these first. ✓ = appears in a sentence you have in long-term review.</p>
       <div class="table-wrap" style="margin-top:12px"><table class="t"><thead><tr><th>#</th><th>Word</th><th>Example</th><th></th></tr></thead><tbody>
-      ${rows.map(([w, c, ex], i) => { const exv = typeof ex === 'number' ? sentences[ex] : null; return html`<tr><td class="faint">${page * per + i + 1}</td><td><strong>${tl(w, course)}</strong> ${known.has(w.toLowerCase()) ? '✓' : ''}${typeof ex === 'string' ? html` <span class="tag">${ex}</span>` : ''}</td><td class="small">${exv ? html`${tl(exv.t, course)}<div class="faint">${exv.en[0]}</div>` : ''}</td><td><button class="btn sm ghost" data-def="${w}">Define</button></td></tr>`; })}</tbody></table></div>
+      ${rows.map(([w, c, ex], i) => { const exv = typeof ex === 'number' ? sentences[ex] : null; return html`<tr><td class="faint">${page * per + i + 1}</td><td><strong>${tl(w, course)}</strong> ${known.has(w.toLowerCase()) ? '✓' : ''}${typeof ex === 'string' ? html` <span class="tag">${ex}</span>` : ''}</td><td class="small">${exv ? html`${tl(exv.t, course)}<div class="faint">${exv.en[0]}</div>` : ''}</td><td class="row nowrap"><button class="btn sm ghost" data-def="${w}">Define</button><button class="btn sm ghost" data-kwic="${w}">Examples</button></td></tr>`; })}</tbody></table></div>
       <div class="row" style="margin-top:12px"><button class="btn" data-pg="-1" ${page ? '' : 'disabled'}>Previous</button><span class="small faint">${page * per + 1}–${Math.min(words.length, page * per + per)} of ${words.length}</span><button class="btn" data-pg="1" ${(page + 1) * per >= words.length ? 'disabled' : ''}>Next</button></div></div>`.toString();
   };
   el.onclick = async e => {
     if (e.target.closest('[data-back]')) { vault(el, [course.id]); return; }
     const g = e.target.closest('[data-pg]'); if (g) { page += Number(g.dataset.pg); draw(); window.scrollTo(0, 0); return; }
+    const k = e.target.closest('[data-kwic]');
+    if (k) {
+      const w = k.dataset.kwic.toLowerCase();
+      const esc = w.replace(/[.*+?^${}()|[\]\\]/g, ch => '\\' + ch);
+      const re = course.charTokens ? null : new RegExp('(^|[^\\p{L}])' + esc + '([^\\p{L}]|$)', 'iu');
+      const hits = sentences.filter(v => (re ? re.test(v.t) : v.t.includes(w))).slice(0, 25);
+      sheet(html`<div class="row between"><h2>“${tl(k.dataset.kwic, course)}” in context</h2><button class="btn ghost icon sm" data-close>${icon('x')}</button></div>
+        <p class="tiny faint">${hits.length} real sentence${hits.length === 1 ? '' : 's'} from the course corpus.</p>
+        <div class="stack" style="margin-top:8px">${hits.map(v => html`<div class="card flat"><div>${tl(v.t, course)}</div><div class="small muted">${v.en[0]}</div>${v.audio ? html`<button class="btn sm ghost" data-au="${v.audio[0]}">${icon('volume', 14)} Native audio</button>` : ''}</div>`)}</div>`.toString(), { label: 'Examples' }).el.addEventListener('click', ev => { const au = ev.target.closest('[data-au]'); if (au) new Audio(`https://tatoeba.org/audio/download/${au.dataset.au}`).play().catch(() => {}); });
+      return;
+    }
     const d = e.target.closest('[data-def]'); if (!d) return;
     const { wiktionary, wiktionaryCodes } = await import('../core/web.js');
     const { el: sh } = sheet(html`<div class="row between"><h2>${tl(d.dataset.def, course)}</h2><button class="btn ghost icon sm" data-close>${icon('x')}</button></div><div id="def" class="small"><p class="muted">Looking up Wiktionary…</p></div>`.toString(), { label: 'Definition' });
