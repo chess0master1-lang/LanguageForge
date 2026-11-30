@@ -305,6 +305,22 @@ test('speaking: every lesson has a speaking block; produce, respond and (B1+) ta
   assert.ok(L2.blocks.find(b => b.id === 'speaking').items.some(x => x.speakMode === 'talk'));
 });
 
+test('speaking at C2: one line of the course’s C2 reading to recite, without a review card', async () => {
+  for (const id of ['es', 'ja', 'arb']) {
+    const c = COURSES[id]; const s = defaultState(); ensureCourse(s, id);
+    const cs = s.courses[id]; cs.placed = 6; for (const k of Object.keys(cs.skills)) cs.skills[k].est = 5.8;
+    const sp = buildDailyLesson(s, c, 30, { rnd: rng(7) }).blocks.find(b => b.id === 'speaking');
+    const r = sp.items.filter(x => x.recite);
+    assert.equal(r.length, 1, `${id}: one recitation item`);
+    assert.ok(c.texts.some(t => t.title === r[0].recite && t.level === 'C2'), `${id}: from a C2 reading`);
+    assert.equal(r[0].cardId, null, `${id}: no review card`);
+    assert.ok(!r[0].prompt.includes(' / '), `${id}: verse line breaks are read as pauses`);
+  }
+  const c = COURSES.es; const s = defaultState(); ensureCourse(s, 'es');
+  for (const k of Object.keys(s.courses.es.skills)) s.courses.es.skills[k].est = 3;
+  assert.ok(!buildDailyLesson(s, c, 30, { rnd: rng(7) }).blocks.find(b => b.id === 'speaking').items.some(x => x.recite), 'not below C2');
+});
+
 test('streak: state, milestones, automatic freeze and calendar reminder', async () => {
   const { streakState, autoFreeze, earnFreezes, reminderICS } = await import('../js/core/streak.js');
   const s = defaultState();

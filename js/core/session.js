@@ -192,6 +192,21 @@ export function buildDailyLesson(state, course, minutes, { tts = false, sr = fal
       .sort((a, b) => (cs.seen[`sp:${a.d.id}`] || 0) - (cs.seen[`sp:${b.d.id}`] || 0) || levelIndex(b.d.level || 'A1') - levelIndex(a.d.level || 'A1'))[0];
     if (rp) sp.push(...(rp.k === 'd' ? X.dialogueResponses(course, rp.d) : X.scenarioResponses(course, rp.d)).slice(0, 3).map(x => ({ ...x, seenKey: `sp:${rp.d.id}` })));
     if (lvl >= 2.5 && minutes >= 20) sp.push(X.talkExercise(course, lvl, opts));
+    // C2: recite a line of the course's own C2 reading (a classic where there is one) after the model voice, for
+    // rhythm and prosody. It is practice, not vocabulary, so it creates no review card.
+    if (lvl >= 5.5) {
+      const sep = /arab/i.test(course.script || '') ? '، ' : ', ';
+      const spoken = t => t.replace(/([,،;:.!?])?\s*\/\s*/g, (m, p) => (p ? p + ' ' : sep));
+      const lines = (course.texts || []).filter(t => t.level === 'C2')
+        .flatMap(t => t.paras.map(p => ({ title: t.title, t: spoken(p[0]), g: p[p.length - 1], pd: /public domain/i.test(t.license || '') })))
+        .filter(x => x.t.length <= 160 && x.t.split(/\s+/).length <= 26);
+      const pool = lines.some(x => x.pd) ? lines.filter(x => x.pd) : lines;
+      if (pool.length) {
+        const x = pool[Math.floor(rnd() * pool.length)], { tr, en } = X.splitGloss(x.g);
+        const e = X.speakingExercise(course, { t: x.t, en, tr: tr || undefined }, 'shadow', opts);
+        if (e) sp.push({ ...e, cardId: null, cardKind: null, cardRef: null, recite: x.title, instruction: `Listen, then read it aloud: a line from “${x.title}”` });
+      }
+    }
     if (sp.length) blocks.push({ id: 'speaking', title: 'Speaking', strand: 'output', objective: 'Say things out loud from memory, reply in conversation and build fluency. Speaking is trained every day, not left for later.', items: sp });
   }
 
