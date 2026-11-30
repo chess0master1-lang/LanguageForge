@@ -14,7 +14,7 @@ Last reviewed: 2026-11-29. Competitor features are taken from what those product
 | Aspect | LanguageForge | Duolingo Max | Rosetta Stone | Babbel | Busuu | Pimsleur | Memrise | LingQ | Anki (FSRS) |
 |---|---|---|---|---|---|---|---|---|---|
 | Languages offered | ✔ 313 studiable, incl. classical & liturgical | ◐ about 40 | ◐ about 25 | ◐ about 14 | ◐ about 14 | ✔ about 50 (audio) | ◐ about 20 | ✔ 40+ | ✔ any (user decks) |
-| Full courses to C1 | ◐ es, fr, it, pt, ru, arb, arz (authored units). Over 50 more with sentence material to C1 | ◐ a few large courses reach about B2 | ◐ mostly to about B1–B2 | ◐ some to B2/C1 | ◐ to B2 | ◐ conversational, about B1 | ◐ | ✔ through imported native content | ✖ no course |
+| Full courses to C1 | ◐ 13 languages with written units A1–C1 plus graded sentences and Wikipedia (es, fr, de, it, pt, nl, ru, tr, zh, ja, ko, arb, arz); 34 more with a self-study route | ◐ a few large courses reach about B2 | ◐ mostly to about B1–B2 | ◐ some to B2/C1 | ◐ to B2 | ◐ conversational, about B1 | ◐ | ✔ through imported native content | ✖ no course |
 | Price | ✔ free, no ads | ✖ subscription | ✖ subscription / lifetime | ✖ subscription | ✖ subscription | ✖ subscription | ◐ freemium | ◐ freemium | ✔ free (iOS paid) |
 | Privacy / offline | ✔ no account, data on device, works offline | ◐ account, some offline | ◐ account, offline download | ◐ account | ◐ account | ◐ offline audio | ◐ account | ◐ account | ✔ local |
 | Native audio | ◐ Tatoeba recordings where they exist, device TTS otherwise | ✔ recorded/synthetic for every item | ✔ recorded for every item | ✔ recorded | ✔ recorded | ✔ studio audio | ✔ native video clips | ✔ with imported content | ◐ deck-dependent |

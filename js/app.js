@@ -99,6 +99,7 @@ export function contentCeiling(l) {
  * Honest C1 readiness for a catalogue entry: what this app offers on the way to C1 in that language.
  *  full       authored units to C1 + plenty of authentic reading (or graded C1 material where no Wikipedia exists)
  *  selfstudy  no authored C1 units, but large B2/C1 graded sentence bands + a sizeable Wikipedia + grammar reference
+ *  course     authored units to C1, but little extra reading or graded sentences beyond them
  *  partial    some advanced material, not enough to reach C1 from this app alone
  */
 export function c1Readiness(l) {
@@ -120,10 +121,11 @@ export function c1Readiness(l) {
   const ok = k => checks.find(x => x.k === k).ok;
   let verdict = 'partial';
   if (authored >= 4 && (ok('reading') !== 'no' || bands.C1 >= 300)) verdict = 'full';
+  else if (authored >= 4) verdict = 'course';
   else if (ok('graded') === 'yes' && (ok('reading') !== 'no' || authored >= 3)) verdict = 'selfstudy';
   return { verdict, checks, authored: authored >= 0 ? CEFR[authored] : null, articles, bands };
 }
-export const READINESS_LABEL = { full: 'C1 route: complete', selfstudy: 'C1 route: self-study', partial: '' };
+export const READINESS_LABEL = { full: 'C1 route: complete', course: 'C1 route: course only', selfstudy: 'C1 route: self-study', partial: '' };
 export function readinessTag(l) {
   const r = c1Readiness(l);
   if (!r || r.verdict === 'partial') return '';

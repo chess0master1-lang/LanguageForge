@@ -8,6 +8,7 @@ import copSah from './cop-sah.js';
 import de from './de.js';
 import zh from './zh.js';
 import tr from './tr.js';
+import nl from './nl.js';
 import { it, pt, syc, grc, hbo, ru, ja, ko } from './minor.js';
 import { makeCourse } from './_make.js';
 import { EXT_MODERN } from './ext-modern.js';
@@ -39,7 +40,7 @@ export function extend(course, x) {
   });
 }
 
-const BASE = [es, fr, de, zh, tr, arz, arb, apc, copBoh, copSah, it, pt, syc, grc, hbo, ru, ja, ko];
+const BASE = [es, fr, de, zh, tr, nl, arz, arb, apc, copBoh, copSah, it, pt, syc, grc, hbo, ru, ja, ko];
 export const COURSES = Object.fromEntries(BASE.map(c => [c.id, [EXT[c.id], EXT_ADVANCED[c.id], EXT_C1[c.id], EXT_CJK_RU[c.id], EXT_RU_ARZ_C1[c.id], EXT_C1B[c.id], EXT_JA_KO_C1[c.id], EXT_APC_C1[c.id]].reduce((acc, x) => extend(acc, x), c)]));
 export const getCourse = id => COURSES[id] || null;
 export { LEVELS, TEXT_LEVELS, levelIndex, lookupWord } from './_make.js';
