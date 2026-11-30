@@ -48,7 +48,13 @@ export function recordAnswer(state, ex, result, now = Date.now()) {
   }
   if (ex.skill && course.skills[ex.skill] && !result.noSkill) course.skills[ex.skill] = updateSkill(course.skills[ex.skill], ex.level ?? 1, outcome);
   if (ex.skill2 && course.skills[ex.skill2] && !result.noSkill) course.skills[ex.skill2] = updateSkill(course.skills[ex.skill2], ex.level ?? 1, outcome);
-  state.log.push({ t: now, c: ex.courseId, type: ex.type, skill: ex.skill, ok: correct ? 1 : 0, v: result.verdict, card: ex.cardId || null, ms: result.ms || 0 });
+  state.log.push({ t: now, c: ex.courseId, type: ex.type, skill: ex.skill, ok: correct ? 1 : 0, v: result.verdict, card: ex.cardId || null, ms: result.ms || 0, cat: result.category || null });
+  // Error-pattern memory (last 150 diagnosed errors) used for targeted remediation.
+  if (result.category && result.verdict !== 'correct') {
+    course.errors = course.errors || [];
+    course.errors.push({ t: now, cat: result.category, ref: ex.cardRef || null, grammarId: ex.grammarId || null, given: String(result.given || '').slice(0, 80) });
+    if (course.errors.length > 150) course.errors = course.errors.slice(-150);
+  }
   const d = dayKey(now);
   const day = state.days[d] || (state.days[d] = { minutes: 0, items: 0, correct: 0, courses: {}, lessons: 0 });
   day.items++; if (correct) day.correct++;
@@ -163,3 +169,11 @@ export function checkAchievements(state, extra) {
   for (const a of ACHIEVEMENTS) if (!state.achievements[a.id] && a.test(state, extra)) { state.achievements[a.id] = Date.now(); fresh.push(a); }
   return fresh;
 }
+
+/** Most frequent recent error categories (last 30 days), e.g. [['inflection', 7], ['article', 3]]. */
+export function errorProfile(course, now = Date.now()) {
+  const counts = {};
+  for (const e of course?.errors || []) if (now - e.t < 30 * 864e5) counts[e.cat] = (counts[e.cat] || 0) + 1;
+  return Object.entries(counts).sort((a, b) => b[1] - a[1]);
+}
+export const ERROR_LABEL = { inflection: 'word endings (verb/adjective forms)', article: 'articles and gender', order: 'word order', missing: 'missing words', extra: 'extra words', word: 'word choice', typo: 'spelling', accent: 'accents and diacritics', negation: 'negation', meaning: 'meaning', paraphrase: 'close paraphrases' };

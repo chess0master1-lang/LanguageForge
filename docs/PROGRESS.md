@@ -114,6 +114,13 @@ Verse-aligned scripture packs (original language + CC0 Berean Standard Bible Eng
 ### This session’s other additions
 Frequency word lists with Wiktionary look-up and a concordance of real example sentences; offline status + “download all packs”; a spread-thin warning with one-click fixes; simplest-first sentence ordering; alphabet units that stay current until the script is learned; reference tutor that returns labelled real example sentences; 8,000-sentence packs for the ~35 largest languages.
 
+### Smarter lessons and answer checking
+- **Answer checker** (`js/core/checker.js`): word-by-word alignment names the error (verb form, article, word order, missing/extra word, accent, typo) and shows a colour-coded diff. English answers are graded on meaning, accepting contractions, synonyms and paraphrase, while rejecting negation flips. Optional subject pronouns are accepted in pro-drop languages. Typo tolerance applies only to longer words that are not themselves real words, so *pero/perro* is not waved through.
+- **Lessons**: missed items come back once later in the same lesson, and the hint opens after two misses in a row. A targeted block aims at your most frequent recent error type. Real sentences are introduced i+1 (one new word, most frequent first), with that word tagged **New**. New material is throttled when reviews pile up, and a closing *Consolidate* block retrieves today's new items in a harder format.
+- **Path**: unit progress is mastery-based, from the average FSRS stage. A unit counts as *mastered* when 80% of its items are solid.
+- **Content ceiling**: each language shows the highest level it has graded material for ("Material to C1"). Mid-size Tatoeba languages (10k+ pairs) now get larger B1–C1 bands.
+- Honest comparison with Rosetta Stone and Duolingo: [`COMPARISON.md`](COMPARISON.md).
+
 ## Route to C2 (what it takes)
 
 C2 requires several thousand hours and roughly 5,000+ word families, extensive authentic reading and listening, and production with feedback. To get there inside LanguageForge without inventing content, each language needs: (1) licensed sentence/audio corpora integrated (Tatoeba, Common Voice, Coptic Scriptorium, Wiktionary/Kaikki), (2) B2–C2 grammar and texts written or reviewed by specialists, (3) graded authentic material with rights cleared, and (4) the optional AI partner for open production practice. This is the work plan below, language by language.

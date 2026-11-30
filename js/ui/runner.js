@@ -27,7 +27,7 @@ export function charsFor(course) {
 export function createRunner(el, o) {
   const course = o.course;
   const results = [];
-  let idx = 0, ex = null, answered = false, itemStart = 0, hinted = false, current = null, recCtl = null;
+  let idx = 0, ex = null, answered = false, itemStart = 0, hinted = false, current = null, recCtl = null, wrongStreak = 0;
   const items = o.items ? o.items.slice() : null;
   const tts = hasTTS(course);
   const total = () => (items ? items.length : null);
@@ -101,6 +101,8 @@ export function createRunner(el, o) {
     if (ex.autoplay && audioAvail) { const mine = ex; setTimeout(() => { if (ex === mine && !answered) play(1); }, 250); }
     const inp = el.querySelector('.answer-input');
     if (inp && !matchMedia('(hover: none)').matches) inp.focus();
+    // Adaptive support: after two misses in a row, open the hint straight away.
+    if (wrongStreak >= 2 && ex.hint) { hinted = true; const h = el.querySelector('#hint'); if (h) h.textContent = ex.hint; }
   }
 
   function contextHTML(e) {
@@ -316,7 +318,15 @@ export function createRunner(el, o) {
     const ok = r.verdict === 'correct' || r.verdict === 'accent' || r.verdict === 'close';
     const res = { ex, ok, verdict: r.verdict, given: current.given, expected: r.expected || ex.answer?.[0], ms, hinted, self: r.self, noSkill: r.noSkill, category: r.category };
     results.push(res);
-    o.onAnswer?.(ex, { verdict: r.verdict, hinted, ms, self: r.self, noSkill: r.noSkill, category: r.category, given: current.given });
+    o.onAnswer?.(ex, { verdict: r.verdict, hinted, ms, self: r.self, noSkill: r.noSkill || ex.retry, category: r.category, given: current.given });
+    wrongStreak = ok ? 0 : wrongStreak + 1;
+    // Mistakes come back once at the end of the block (successive relearning), without re-scoring the card.
+    if (!ok && items && o.requeue !== false && !ex.retry && !r.selfRated && ex.input !== 'long' && ex.input !== 'speak' && !ex.diag) {
+      const again = { ...ex, retry: true, cardId: null, instruction: `Try again · ${ex.instruction || ''}` };
+      if (again.choices) again.choices = shuffle(again.choices);
+      if (again.tokens) again.tokens = shuffle(again.tokens);
+      items.push(again);
+    }
     const inp = el.querySelector('#ans'); if (inp) inp.readOnly = true;
     if (!r.selfRated || r.long) {
       const cls = r.verdict === 'correct' ? 'ok' : ok ? 'meh' : 'no';

@@ -1,5 +1,5 @@
 import { html, icon, toast } from '../lib/dom.js';
-import { store, S, go, myCourses, tierTag, setActive } from '../app.js';
+import { store, S, go, myCourses, tierTag, ceilingTag, setActive } from '../app.js';
 import { CATALOG, byId } from '../data/catalog.js';
 import { levelLabel } from '../data/courses/index.js';
 import { STATUS, allocateMinutes, levelTimeline, fmtDays } from '../core/curriculum.js';
@@ -32,7 +32,7 @@ export default function languages(el) {
         const mins = alloc[c.id] || 0;
         return html`<div class="lang-card" style="--hue:${c.course.hue}">
           <span class="emblem ${`script-${c.course.script}`}" aria-hidden="true">${c.course.emblem}</span>
-          <div class="row">${tierTag(cat?.tier || 'starter')}</div>
+          <div class="row">${tierTag(cat?.tier || 'starter')}${ceilingTag(cat || { id: c.id })}</div>
           <h3>${c.course.name}</h3>
           <div class="meta">${levelLabel(c.course, o.est)}${o.n < 8 ? ' (provisional)' : ''} · ${mins} min/day · ${dueCards(s, c.id).length} due</div>
           <div class="small" style="font-weight:600">${nextLevelText(c.id, o.est, mins || c.path?.minutes, s.profile.known, c.course)}</div>

@@ -113,7 +113,9 @@ for fname in sorted(os.listdir(os.path.join(SRC, 'sent'))):
         pools[band].append(sid)
     chosen = []
     # Large corpora get bigger packs, weighted toward the advanced bands.
-    quota = {'A1': 900, 'A2': 1500, 'B1': 2000, 'B2': 2000, 'C1': 1600} if len(links) >= 50000 else QUOTA
+    # Mid-size corpora (>=10k pairs) get larger B1-C1 bands. Quotas only ever grow, so existing sentences (and learners' cards) are kept.
+    quota = ({'A1': 900, 'A2': 1500, 'B1': 2000, 'B2': 2000, 'C1': 1600} if len(links) >= 50000
+             else {'A1': 900, 'A2': 1200, 'B1': 1500, 'B2': 1500, 'C1': 1000} if len(links) >= 10000 else QUOTA)
     for b in BANDS:
         pool = pools[b]
         rnd.shuffle(pool)

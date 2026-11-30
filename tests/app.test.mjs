@@ -120,3 +120,11 @@ test('Wikipedia codes resolve for major languages and are null where no Wikipedi
   assert.equal(wikiCode(COURSES.arb), 'ar');
   assert.equal(wikiCode(COURSES['cop-boh']), null);
 });
+
+test('content ceiling: honest highest level with graded material', async () => {
+  const { contentCeiling } = await import('../js/app.js');
+  const { byId } = await import('../js/data/catalog.js');
+  assert.equal(contentCeiling(byId.es), 'C1');
+  assert.ok(['B2', 'C1'].includes(contentCeiling(byId.fr)));
+  assert.equal(contentCeiling({ id: 'nonexistent' }), null);
+});

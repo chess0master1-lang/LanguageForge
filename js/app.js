@@ -1,6 +1,8 @@
 // Shared application context (store, routing helpers, active course, UI helpers).
 import { createStore } from './core/store.js';
 import { COURSES } from './data/courses/index.js';
+import { EXTRA_PACKS } from './data/catalog.js';
+import { packByCode } from './data/pack-index.js';
 import { esc, html, raw } from './lib/dom.js';
 
 export const store = createStore();
@@ -72,8 +74,29 @@ export function sheet(content, { onClose, label = 'Dialog' } = {}) {
 }
 
 export function tierTag(tier) {
-  const m = { structured: 'Full course', starter: 'Core course', catalog: 'Awaiting resources' };
+  const m = { structured: 'Full course', starter: 'Core course', corpus: 'Sentence course', catalog: 'Awaiting resources' };
   return html`<span class="tag ${tier}">${m[tier] || tier}</span>`;
+}
+
+const CEFR = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
+/**
+ * Highest CEFR level this app has graded material for, from authored units/texts and pack bands
+ * (a band counts once it holds at least 150 sentences). Pack bands are estimates from length and word frequency.
+ */
+export function contentCeiling(l) {
+  if (!l) return null;
+  let best = -1;
+  const c = COURSES[l.course || l.id];
+  if (c) for (const u of [...(c.units || []), ...(c.texts || [])]) if ((u.n == null || u.n < 100) && CEFR.includes(u.level)) best = Math.max(best, CEFR.indexOf(u.level));
+  for (const code of [l.pack, ...(EXTRA_PACKS[l.id] || [])].filter(Boolean)) {
+    const b = packByCode[code]?.bands || {};
+    for (const [k, n] of Object.entries(b)) if (n >= 150) best = Math.max(best, CEFR.indexOf(k));
+  }
+  return best < 0 ? null : CEFR[best];
+}
+export function ceilingTag(l) {
+  const c = contentCeiling(l);
+  return c ? html`<span class="tag" title="Highest level with graded material in this app (sentence bands are estimates)">Material to ${c}</span>` : '';
 }
 
 export function courseHue(course) { return course?.hue ?? 20; }

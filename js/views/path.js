@@ -1,3 +1,4 @@
+import { masteryStage } from '../core/fsrs.js';
 import { html, icon } from '../lib/dom.js';
 import { store, S, activeCourse } from '../app.js';
 import { COURSES, levelLabel } from '../data/courses/index.js';
@@ -25,12 +26,17 @@ export default function path(el, [courseId]) {
   const expected = original.weeks[wk - 1]?.level ?? p.startLevel;
   const delta = o.est - expected;
   const unit = currentUnit(s, course);
+  // Unit progress is mastery-based: average FSRS mastery stage (0-4) of the unit's items, not just "seen".
   const unitState = u => {
     const words = course.vocab.filter(v => v.u === u.n);
-    const seen = words.filter(v => { const c = s.cards[cardId(course.id, 'v', v.id)]; return c && c.state !== 'new'; }).length;
+    const cards = words.map(v => s.cards[cardId(course.id, 'v', v.id)]);
+    const seen = cards.filter(c => c && c.state !== 'new').length;
+    const solid = cards.filter(c => masteryStage(c) >= 3).length;
+    const pct = words.length ? cards.reduce((a, c) => a + masteryStage(c), 0) / (4 * words.length) : 0;
+    const label = `${seen}/${words.length} started · ${solid} solid · ${Math.round(pct * 100)}% mastery`;
     if (cs.skipUnits && u.n <= cs.skipUnits) return { cls: 'done', label: 'Skipped (placed above)', pct: 1 };
-    if (u.n === unit.n) return { cls: 'now', label: `${seen}/${words.length} words started`, pct: words.length ? seen / words.length : 0 };
-    return words.length && seen === words.length ? { cls: 'done', label: 'All words started', pct: 1 } : { cls: '', label: `${seen}/${words.length} words`, pct: words.length ? seen / words.length : 0 };
+    if (u.n === unit.n) return { cls: 'now', label, pct };
+    return words.length && solid >= 0.8 * words.length ? { cls: 'done', label: `Mastered · ${label}`, pct } : { cls: '', label, pct };
   };
   el.innerHTML = html`<div class="page">
     <div class="page-head"><div><div class="eyebrow">${course.name}</div><h1 style="margin-top:6px">Learning Path</h1>

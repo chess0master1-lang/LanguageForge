@@ -9,7 +9,7 @@ A personal, evidence-informed language education platform that runs entirely in 
 
 Sentence courses for 296 languages are built from [Tatoeba](https://tatoeba.org) (CC BY 2.0 FR); see [`docs/DATA.md`](docs/DATA.md) for every data source and licence.
 
-See [`docs/PROGRESS.md`](docs/PROGRESS.md) for exact status, verification results and content limitations.
+See [`docs/PROGRESS.md`](docs/PROGRESS.md) for exact status, verification results and content limitations. An honest comparison with Rosetta Stone and Duolingo is in [`docs/COMPARISON.md`](docs/COMPARISON.md).
 
 ## Run locally
 

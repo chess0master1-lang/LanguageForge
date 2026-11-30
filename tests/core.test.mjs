@@ -244,3 +244,29 @@ test('script-first courses start on the alphabet unit until letters are learned'
   assert.equal(currentUnit(s, COURSES['cop-boh']).n, 1);
   assert.equal(currentUnit(s, COURSES.es).n, 1);
 });
+
+test('lessons: i+1 ordering prefers sentences with exactly one unknown word', async () => {
+  const { iPlusOne } = await import('../js/core/session.js');
+  const mk = (id, t) => ({ id, t, en: ['x'], sentence: true, alts: [] });
+  const course = { id: 'zz', script: 'latin', charTokens: false, vocab: [mk('a', 'el perro come'), mk('b', 'el gato come carne rápido'), mk('c', 'el perro duerme'), mk('d', 'el perro come')], words: [] };
+  const state = { cards: { 'zz|v|a': { state: 'review' } } };
+  const { list, newWords } = iPlusOne(state, course, course.vocab.slice(1));
+  assert.equal(list[0].id, 'c');
+  assert.deepEqual(newWords.c, ['duerme']);
+  assert.equal(list.at(-1).id, 'b');
+});
+
+test('lessons: remediation block targets the most frequent recent error and consolidation follows new items', () => {
+  const c = COURSES.es; const s = defaultState(); ensureCourse(s, 'es');
+  const now = Date.now();
+  s.courses.es.errors = Array.from({ length: 5 }, (_, i) => ({ t: now - i * 1000, cat: 'inflection', ref: null }));
+  const L = buildDailyLesson(s, c, 30, { rnd: rng(3), now });
+  const rem = L.blocks.find(b => b.id === 'remedial');
+  assert.ok(rem && rem.items.length >= 2, 'remedial block present');
+  assert.match(rem.title, /word endings/);
+  const cons = L.blocks.find(b => b.id === 'consolidate');
+  assert.ok(cons && cons.items.every(x => x.type === 'recall' || x.type === 'order' || x.type === 'cloze' || x.type === 'choosetl'));
+  assert.ok(L.blocks.findIndex(b => b.id === 'consolidate') > L.blocks.findIndex(b => b.id === 'new'));
+  s.courses.es.errors = [{ t: now, cat: 'inflection' }];
+  assert.ok(!buildDailyLesson(s, c, 30, { rnd: rng(3), now }).blocks.some(b => b.id === 'remedial'));
+});

@@ -6,6 +6,7 @@ import { strandMix } from './curriculum.js';
 import { SCRIPTS } from '../data/scripts.js';
 import { levelIndex } from '../data/courses/_make.js';
 import * as X from './exercises.js';
+import { normalize, stripMarks } from './grading.js';
 
 const ITEMS_PER_MIN = 2.2;
 
@@ -71,6 +72,10 @@ export function buildDailyLesson(state, course, minutes, { tts = false, sr = fal
   const reviewItems = due.slice(0, reviewN).map(([id, c]) => exerciseForCard(course, id, c, opts)).filter(Boolean);
   if (reviewItems.length) blocks.push({ id: 'review', title: 'Spaced review', strand: 'language', objective: `Retrieve ${reviewItems.length} items that are due before they fade.`, items: shuffle(reviewItems, rnd) });
 
+  // 1b. Targeted remediation: the learner's most frequent recent error type gets its own short block.
+  const remedial = remediationItems(state, course, opts, rnd, now);
+  if (remedial.items.length) blocks.push({ id: 'remedial', title: `Targeted practice: ${remedial.label}`, strand: 'language', objective: `Your recent answers show ${remedial.count} errors with ${remedial.label}. These items aim straight at that.`, items: remedial.items });
+
   // 2. Script (for non-Latin scripts until every letter is solid).
   if (hasScript) {
     const letters = SCRIPTS[course.script].letters;
@@ -88,9 +93,14 @@ export function buildDailyLesson(state, course, minutes, { tts = false, sr = fal
   const unseen = course.vocab.filter(isUnseen);
   const saved = unseen.filter(v => state.cards[cardId(course.id, 'v', v.id)]?.saved); // words saved from Immersion come first
   const inUnit = unseen.filter(v => v.u === unit.n && !saved.includes(v));
-  const newN = Math.max(3, Math.min(20, Math.round(minutes / 3)));
-  const fresh = [...saved, ...(inUnit.length ? inUnit : unseen.filter(v => !saved.includes(v)))].slice(0, newN);
-  if (fresh.length) blocks.push({ id: 'new', title: `New: ${unit.title}`, strand: 'language', objective: unit.goal, intro: { kind: 'vocab', items: fresh },
+  // Load balancing: when reviews pile up, introduce fewer new items so the backlog cannot snowball.
+  let newN = Math.max(3, Math.min(20, Math.round(minutes / 3)));
+  if (due.length > newN * 4) newN = Math.max(2, Math.round(newN / 2));
+  let candidates = inUnit.length ? inUnit : unseen.filter(v => !saved.includes(v));
+  let newWords = {};
+  if (candidates.some(v => v.sentence)) ({ list: candidates, newWords } = iPlusOne(state, course, candidates));
+  const fresh = [...saved, ...candidates].slice(0, newN);
+  if (fresh.length) blocks.push({ id: 'new', title: `New: ${unit.title}`, strand: 'language', objective: unit.goal, intro: { kind: 'vocab', items: fresh, newWords },
     items: fresh.map(v => X.vocabExercise(course, v, null, { ...opts, forceType: 'choose' })) });
 
   // 4. Grammar — the current unit's topic.
@@ -139,8 +149,84 @@ export function buildDailyLesson(state, course, minutes, { tts = false, sr = fal
     if (items.length) blocks.push({ id: 'fluency', title: 'Fluency sprint', strand: 'fluency', objective: 'Answer known items quickly to build automaticity (not scheduled — no penalty).', timed: true, items });
   }
 
+  // 8. Consolidation: a second, harder retrieval of today's new items after a delay (spacing within the session).
+  if (fresh.length >= 2) {
+    const items = fresh.slice(0, Math.max(3, Math.round(total * 0.15))).map(v => {
+      const toks = v.sentence ? X.sentTokens(course, v.t).length : 0;
+      const forceType = v.sentence ? (toks >= 3 ? (toks <= 12 ? 'order' : 'cloze') : 'choosetl') : 'recall';
+      return X.vocabExercise(course, v, null, { ...opts, forceType });
+    }).filter(Boolean).map(x => ({ ...x, consolidate: true }));
+    if (items.length) blocks.push({ id: 'consolidate', title: 'Consolidate today’s new material', strand: 'language', objective: 'Retrieve what you met earlier, harder this time and from memory.', items });
+  }
+
   const count = blocks.reduce((a, b) => a + b.items.length, 0);
   return { blocks, unit, mix, estMinutes: Math.round(count / ITEMS_PER_MIN), courseId: course.id };
+}
+
+// ——— helpers ———
+const tokenKey = (course, t) => X.sentTokens(course, t).map(w => normalize(w.replace(/[\p{P}\p{S}]/gu, ''), course.script)).filter(w => w && /\p{L}/u.test(w));
+
+/**
+ * i+1 sequencing for real sentences: prefer sentences that add exactly ONE word you have not met yet,
+ * choosing high-frequency new words first (comprehensible input with minimal new load).
+ */
+export function iPlusOne(state, course, candidates) {
+  const known = new Set();
+  for (const v of course.vocab) {
+    const c = state.cards[cardId(course.id, 'v', v.id)];
+    if (c && c.state !== 'new') tokenKey(course, v.t).forEach(w => known.add(w));
+  }
+  const rank = new Map((course.words || course.meta?.words || []).map((w, i) => [normalize(Array.isArray(w) ? w[0] : w, course.script), i]));
+  const scored = candidates.map(v => {
+    if (!v.sentence) return { v, score: 0, unknown: [] };
+    const unknown = [...new Set(tokenKey(course, v.t).filter(w => !known.has(w)))];
+    const n = unknown.length;
+    const base = n === 1 ? 0 : n === 0 ? 1 : n === 2 ? 2 : 3 + n;
+    const freq = unknown.reduce((a, w) => a + Math.min(5000, rank.get(w) ?? 5000), 0) / Math.max(1, n);
+    return { v, score: base * 10000 + freq + v.t.length, unknown };
+  }).sort((a, b) => a.score - b.score);
+  return { list: scored.map(x => x.v), newWords: Object.fromEntries(scored.slice(0, 30).map(x => [x.v.id, x.unknown])) };
+}
+
+const REMEDY = {
+  inflection: 'word endings', article: 'articles and gender', order: 'word order', missing: 'complete sentences', extra: 'complete sentences',
+  word: 'word choice', accent: 'accents', typo: 'spelling', negation: 'negation', meaning: 'meaning',
+};
+/** Build a short block aimed at the learner's most frequent recent error category. */
+export function remediationItems(state, course, opts, rnd = Math.random, now = Date.now()) {
+  const cs = state.courses[course.id];
+  const recent = (cs?.errors || []).filter(e => now - e.t < 21 * 864e5);
+  const counts = {};
+  recent.forEach(e => { if (e.cat) counts[e.cat] = (counts[e.cat] || 0) + 1; });
+  const [cat, count] = Object.entries(counts).filter(([c]) => c !== 'paraphrase').sort((a, b) => b[1] - a[1])[0] || [];
+  if (!cat || count < 3) return { items: [] };
+  const items = [];
+  // 1) the very items that went wrong, retried in a production format
+  recent.filter(e => e.cat === cat).slice(-3).forEach(e => {
+    const v = e.ref && course.byVocabId[e.ref];
+    if (v) { const x = X.vocabExercise(course, v, state.cards[cardId(course.id, 'v', v.id)], { ...opts, forceType: v.sentence ? 'order' : 'recall' }); if (x) items.push({ ...x, cardId: null }); }
+  });
+  // 2) targeted generators
+  const words = s => s.t.split(/\s+/).length;
+  const pool = X.sentencePool(course).filter(s => words(s) >= 3 && words(s) <= 10);
+  if (cat === 'inflection' && course.verbs.length) {
+    for (let i = 0; i < 4; i++) {
+      const v = course.verbs[Math.floor(rnd() * course.verbs.length)];
+      const tenses = Object.keys(v.tenses || {}); if (!tenses.length) continue;
+      const t = tenses[Math.floor(rnd() * tenses.length)];
+      items.push(X.conjugationExercise(course, v, t, Math.floor(rnd() * v.tenses[t].length)));
+    }
+  } else if (cat === 'article') {
+    const g = course.grammar.find(x => /gender|article/i.test(`${x.id} ${x.title}`) && (x.drills || []).length);
+    if (g) items.push(...X.grammarExercises(course, g).slice(0, 4));
+  } else if (cat === 'order' || cat === 'missing' || cat === 'extra' || cat === 'inflection') {
+    items.push(...shuffle(pool, rnd).slice(0, 4).map(s => X.sentenceExercise(course, s, cat === 'order' ? 'order' : 'translate', opts)).filter(Boolean));
+  } else if (cat === 'accent' || cat === 'typo') {
+    items.push(...shuffle(course.vocab.filter(v => !v.sentence && (cat === 'typo' || stripMarks(v.t) !== v.t)), rnd).slice(0, 4).map(v => X.vocabExercise(course, v, null, { ...opts, forceType: 'recall' })));
+  } else {
+    items.push(...shuffle(course.vocab, rnd).slice(0, 4).map(v => X.vocabExercise(course, v, state.cards[cardId(course.id, 'v', v.id)], { ...opts, forceType: 'choose' })));
+  }
+  return { items: items.filter(Boolean).slice(0, 6).map(x => ({ ...x, remedial: true })), label: REMEDY[cat] || cat, count, cat };
 }
 
 /** Unlimited practice: returns a next() generator over the chosen exercise type/topic. */
