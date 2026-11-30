@@ -97,7 +97,7 @@ export function createRunner(el, o) {
         </section>
       </div>`;
     wire();
-    if (ex.autoplay && audioAvail) setTimeout(() => play(1), 250);
+    if (ex.autoplay && audioAvail) { const mine = ex; setTimeout(() => { if (ex === mine && !answered) play(1); }, 250); }
     const inp = el.querySelector('.answer-input');
     if (inp && !matchMedia('(hover: none)').matches) inp.focus();
   }
@@ -197,6 +197,7 @@ export function createRunner(el, o) {
 
   let audioEl = null;
   function play(rate) {
+    if (!ex) return;
     if (ex.audioUrl) {
       try { audioEl?.pause(); audioEl = new Audio(ex.audioUrl); audioEl.playbackRate = rate; audioEl.play().catch(() => { const t = ex.audio || ex.prompt; if (t && tts) speak(t, course, { rate }); }); } catch { /* */ }
       return;

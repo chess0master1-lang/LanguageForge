@@ -86,6 +86,7 @@ export default function advanced(el, [courseId]) {
 
   function ctest() {
     const box = el.querySelector('#task');
+    if (course.charTokens) { box.innerHTML = html`<div class="callout">${icon('info')}<div>C-tests delete half of every second <em>word</em>, so they need a script that separates words with spaces. They aren’t meaningful for ${course.name}; use the C1 sentence band, summary writing and reading volume as your advanced evidence instead.</div></div>`.toString(); return; }
     const text = article.paragraphs.find(p => p.split(/\s+/).length >= 70) || article.paragraphs.slice(0, 3).join(' ');
     const { parts, blanks } = makeCTest(text, { charTokens: course.charTokens });
     box.innerHTML = html`<div class="card flat"><h3>C-test</h3><p class="small muted">The second half of every second word is missing. Complete each word. ${blanks} gaps. C-tests are an established general-proficiency format (Klein-Braley & Raatz, 1984) — useful for tracking progress at B2–C2.</p>

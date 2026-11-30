@@ -10,7 +10,8 @@ import { pSuccess } from './learner.js';
 export function itemBank(course, { tts = false } = {}) {
   const bank = [];
   const add = (skill, ex) => ex && bank.push({ ...ex, skill, diag: true, cardId: null });
-  course.vocab.forEach(v => add('vocabulary', X.vocabExercise(course, v, { state: 'review', s: 20 }, { forceType: 'recognize' })));
+  // Sentence entries are measured with typed gap-fills (no 25% guessing as with multiple choice).
+  course.vocab.forEach(v => add('vocabulary', X.vocabExercise(course, v, { state: 'review', s: 20 }, { forceType: v.sentence ? 'cloze' : 'recognize' })));
   course.grammar.forEach(g => X.grammarExercises(course, g).forEach(e => add('grammar', e)));
   course.grammar.forEach(g => X.errorFixExercises(course, g).forEach(e => add('writing', e)));
   course.dialogues.forEach(d => X.comprehensionExercises(course, d, 'dialogue').forEach(e => add(tts ? 'listening' : 'reading', { ...e, listen: tts })));
