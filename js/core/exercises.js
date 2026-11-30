@@ -225,6 +225,12 @@ export function dialogueResponses(course, d, { role = null } = {}) {
   return out;
 }
 
+/** Role-play turns from a guided scenario: the app says its line, the learner answers out loud; graded against the model reply. */
+export function scenarioResponses(course, sc) {
+  return (sc.turns || []).map(t => ({ courseId: course.id, level: 2, cardId: null, type: 'respond', speakMode: 'respond', skill: 'speaking', skill2: 'listening', input: 'speak',
+    prompt: t.bot[0], promptTl: true, sub: splitGloss(t.bot[1]).en, audio: t.bot[0], autoplay: true, instruction: `Reply out loud. Goal: ${sc.goal}`, answer: [t.model[0]], mode: 'target', audioAfter: t.model[0], explain: `Scenario: ${sc.title}` }));
+}
+
 /** A timed monologue task for B1+ (prompts are in English; the learner speaks in the target language). */
 export const TALK_TOPICS = {
   2: ['Describe your typical day.', 'Talk about your family and friends.', 'Describe the town where you live.', 'Talk about a recent trip.'],

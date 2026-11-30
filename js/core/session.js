@@ -182,8 +182,12 @@ export function buildDailyLesson(state, course, minutes, { tts = false, sr = fal
     const nSay = Math.max(2, Math.round(total * 0.08)), nShadow = Math.max(1, Math.round(total * 0.05));
     known.slice(0, nShadow).forEach(s => { const e = X.speakingExercise(course, s, 'shadow', opts); if (e) sp.push(e); });
     known.slice(nShadow, nShadow + nSay).forEach(s => { const e = X.speakingExercise(course, s, 'produce', opts); if (e) sp.push(e); });
-    const dlg = course.dialogues.filter(d => levelIndex(d.level || unit.level) <= levelIndex(unit.level) + 1).sort((a, b) => (cs.seen[a.id] || 0) - (cs.seen[b.id] || 0))[0];
-    if (dlg) sp.push(...X.dialogueResponses(course, dlg).slice(0, 3));
+    // Role-play at the learner's level: the higher of the current unit and the speaking estimate.
+    const spLevel = Math.max(levelIndex(unit.level), Math.round(cs.skills.speaking?.est ?? 0));
+    const near = x => levelIndex(x.level || 'A1') <= spLevel + 1;
+    const rp = [...course.dialogues.filter(near).map(d => ({ d, k: 'd' })), ...course.scenarios.filter(near).map(d => ({ d, k: 's' }))]
+      .sort((a, b) => (cs.seen[`sp:${a.d.id}`] || 0) - (cs.seen[`sp:${b.d.id}`] || 0) || levelIndex(b.d.level || 'A1') - levelIndex(a.d.level || 'A1'))[0];
+    if (rp) sp.push(...(rp.k === 'd' ? X.dialogueResponses(course, rp.d) : X.scenarioResponses(course, rp.d)).slice(0, 3).map(x => ({ ...x, seenKey: `sp:${rp.d.id}` })));
     if (lvl >= 2.5 && minutes >= 20) sp.push(X.talkExercise(course, lvl, opts));
     if (sp.length) blocks.push({ id: 'speaking', title: 'Speaking', strand: 'output', objective: 'Say things out loud from memory, reply in conversation and build fluency. Speaking is trained every day, not left for later.', items: sp });
   }

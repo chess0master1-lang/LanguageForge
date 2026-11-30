@@ -82,7 +82,7 @@ export default function lesson(el, [courseId, mode]) {
       onFinish: sm => {
         all.total += sm.total; all.correct += sm.correct; all.ms += sm.ms; all.mistakes.push(...sm.mistakes);
         if (b.id === 'new') all.newWords.push(...b.intro.items);
-        store.update(s => { addStudyTime(s, courseId, sm.ms / 60000); if (b.context) s.courses[courseId].seen[b.context.d.id] = (s.courses[courseId].seen[b.context.d.id] || 0) + 1; });
+        store.update(s => { addStudyTime(s, courseId, sm.ms / 60000); if (b.context) s.courses[courseId].seen[b.context.d.id] = (s.courses[courseId].seen[b.context.d.id] || 0) + 1; const sk = b.items.find(x => x.seenKey)?.seenKey; if (sk) s.courses[courseId].seen[sk] = (s.courses[courseId].seen[sk] || 0) + 1; });
         bi++; nextBlock();
       },
     });

@@ -99,7 +99,7 @@ export function contentCeiling(l) {
  * Honest C1 readiness for a catalogue entry: what this app offers on the way to C1 in that language.
  *  full       authored units to C1 + plenty of authentic reading (or graded C1 material where no Wikipedia exists)
  *  selfstudy  no authored C1 units, but large B2/C1 graded sentence bands + a sizeable Wikipedia + grammar reference
- *  course     authored units to C1, but little extra reading or graded sentences beyond them
+ *  course     authored units to C1, but speaking role-plays or extra reading don’t yet cover every level
  *  partial    some advanced material, not enough to reach C1 from this app alone
  */
 export function c1Readiness(l) {
@@ -112,20 +112,23 @@ export function c1Readiness(l) {
   const wiki = wikiCode({ id: l.course || l.id, catalogId: l.id });
   const articles = wikiArticles(wiki);
   const audio = l.pack ? packByCode[l.pack]?.audio || 0 : 0;
+  const rpLevels = new Set([...(c?.dialogues || []), ...(c?.scenarios || [])].map(d => d.level).filter(x => CEFR.includes(x)));
+  const rpTop = Math.max(-1, ...[...rpLevels].map(x => CEFR.indexOf(x)));
   const checks = [
     { k: 'grammar', ok: authored >= 3 ? (authored >= 4 ? 'yes' : 'part') : 'no', label: authored >= 0 ? `Authored units to ${CEFR[authored]}` : 'No authored units (sentence course + grammar reference)' },
     { k: 'graded', ok: bands.B2 >= 300 && bands.C1 >= 300 ? 'yes' : bands.B2 + bands.C1 >= 300 ? 'part' : 'no', label: `${(bands.B2 + bands.C1).toLocaleString()} graded B2–C1 sentences` },
     { k: 'reading', ok: articles >= 50000 ? 'yes' : articles >= 10000 ? 'part' : 'no', label: wiki ? `Wikipedia: ${articles.toLocaleString()} articles for authentic reading` : 'No Wikipedia for authentic reading' },
+    { k: 'speaking', ok: ['A1', 'A2', 'B1', 'B2', 'C1'].every(x => rpLevels.has(x)) ? 'yes' : rpTop >= 2 ? 'part' : 'no', label: rpTop >= 0 ? `Speaking role-plays up to ${CEFR[rpTop]} (plus daily say-it and timed talks)` : 'No authored role-plays (say-it and timed talks only)' },
     { k: 'audio', ok: audio >= 1000 ? 'yes' : audio > 0 ? 'part' : 'no', label: audio ? `${audio.toLocaleString()} native recordings` : 'No native recordings (device voice if available)' },
   ];
   const ok = k => checks.find(x => x.k === k).ok;
   let verdict = 'partial';
-  if (authored >= 4 && (ok('reading') !== 'no' || bands.C1 >= 300)) verdict = 'full';
+  if (authored >= 4 && ok('speaking') === 'yes' && (ok('reading') !== 'no' || bands.C1 >= 300)) verdict = 'full';
   else if (authored >= 4) verdict = 'course';
   else if (ok('graded') === 'yes' && (ok('reading') !== 'no' || authored >= 3)) verdict = 'selfstudy';
   return { verdict, checks, authored: authored >= 0 ? CEFR[authored] : null, articles, bands };
 }
-export const READINESS_LABEL = { full: 'C1 route: complete', course: 'C1 route: course only', selfstudy: 'C1 route: self-study', partial: '' };
+export const READINESS_LABEL = { full: 'C1 route: complete (speaking, reading, writing)', course: 'C1 route: reading & writing', selfstudy: 'C1 route: self-study', partial: '' };
 export function readinessTag(l) {
   const r = c1Readiness(l);
   if (!r || r.verdict === 'partial') return '';
