@@ -153,6 +153,7 @@ export const CATALOG = [
   L('kk', 'Kazakh', 'kaz', 'Turkic', 'Kazakhstan', 'cyrillic', 'living', { tier: 'structured', course: 'kk' }),
   L('ky', 'Kyrgyz', 'kir', 'Turkic', 'Kyrgyzstan', 'cyrillic', 'living', { endonym: 'кыргызча' , tier: 'structured', course: 'ky' }),
   L('tt', 'Tatar', 'tat', 'Turkic', 'Tatarstan (Russia)', 'cyrillic', 'living', { endonym: 'татар теле' , tier: 'structured', course: 'tt' }),
+  L('tk', 'Turkmen', 'tuk', 'Turkic', 'Turkmenistan', 'latin', 'living', { endonym: 'türkmen dili' , tier: 'structured', course: 'tk' }),
   L('uz', 'Uzbek', 'uzn', 'Turkic', 'Uzbekistan', 'latin', 'living', { tier: 'structured', course: 'uz' }),
   L('fi', 'Finnish', 'fin', 'Uralic', 'Finland', 'latin', 'living', { tier: 'structured', course: 'fi' }),
   L('et', 'Estonian', 'est', 'Uralic', 'Estonia', 'latin', 'living', { tier: 'structured', course: 'et' }),
