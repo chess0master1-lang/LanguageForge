@@ -2,7 +2,7 @@
 
 Last reviewed: 2026-11-30. Duolingo facts come from its help pages (“What is Super Duolingo”, “What is Duolingo Max”), its 2026 shareholder letters and press coverage of its April 2026 B2 release; prices come from third-party reviews and change often. Duolingo’s internal models and data are not known here.
 
-**Verdict: LanguageForge does not beat Duolingo’s paid tiers overall.** Across the 24 features below it wins 9, ties 4 and loses 11. It wins on breadth, price, privacy, explicit grammar, advanced reading and writing practice, and transparency. Duolingo wins on how much material each course has, audio, speech, conversation, feedback on free answers, personalisation, measurement, reviewed content and habit features. Two things changed in 2026 and both favour Duolingo: Video Call is moving from Max into Super (new Super subscribers first, all Super subscribers by the end of 2026), and B2 content became free in nine languages.
+**Verdict: LanguageForge does not beat Duolingo’s paid tiers overall.** Across the 25 features below it wins 10, ties 5 and loses 10. It wins on breadth, price, privacy, the number of units and lessons, explicit grammar, advanced reading and writing practice, and transparency. Duolingo wins on audio, speech, conversation, feedback on free answers, personalisation, measurement, reviewed content, habit features and evidence. On 30 November 2026 LanguageForge passed Duolingo on course, unit and lesson counts (see the next section), but most of its units are built automatically from a sentence corpus, while Duolingo’s are written and tested by staff. Two things changed in 2026 and both favour Duolingo: Video Call is moving from Max into Super (new Super subscribers first, all Super subscribers by the end of 2026), and B2 content became free in nine languages.
 
 ## Scorecard: LanguageForge vs Super Duolingo / Duolingo Max
 
@@ -12,28 +12,45 @@ Last reviewed: 2026-11-30. Duolingo facts come from its help pages (“What is S
 | 2 | Privacy and account | No account; data stays on the device | Account; progress stored on Duolingo’s servers | **LanguageForge** |
 | 3 | Apps and offline | Installable web app, fully offline; no app-store app | Native iOS and Android apps and web; Max features mobile-only | **Tie** (offline vs polish) |
 | 4 | Languages | 313, incl. classical, liturgical and endangered (most are sentence practice only) | About 40 | **LanguageForge** |
-| 5 | Amount of material per course | Spanish: 18 written units, 191 taught words, 93 grammar drills, 9 dialogues, 8 role-plays, 8 texts, plus 8,000 real sentences; small languages far less | Large courses run to hundreds of units and thousands of lessons | **Duolingo**, by a wide margin |
+| 5 | Amount of material per course | Spanish: 1,138 units and 14,741 lessons (18 written units plus 1,120 units of 25 real sentences each, 28,000 sentences); 50 courses have 250+ units; small languages far less (see below) | Large courses about 230–250 units and 5,000–6,750 lessons (third-party estimates) | **LanguageForge** on count; Duolingo’s lessons are hand-made |
 | 6 | Highest level taught | Written units to C1 in 98 languages, C2 units in 68 (thin; see #5) | B2, free since April 2026 in 9 languages; no C1/C2 courses | **LanguageForge** on ceiling only |
 | 7 | Content review | Authored for LanguageForge; all pending native-speaker review | Paid teams and testing (some newer courses built with AI) | **Duolingo** |
 | 8 | Grammar teaching | Every unit has explanations, drills and common mistakes, up to C1/C2 | Short tips; Explain My Answer explains individual answers | **LanguageForge** |
 | 9 | Advanced reading | Graded texts, Wikipedia matched to your level, saved words reviewed in context, public-domain classics for 61 languages | Stories, Advanced Stories (B2) | **LanguageForge** on volume beyond B2 |
-| 10 | Listening and audio | Native recordings only where Tatoeba has them (all 8,000 Spanish sentences; 28 of 304 packs have any audio); device voice elsewhere | Audio for every item; DuoRadio listening episodes | **Duolingo** |
+| 10 | Listening and audio | Native recordings only where Tatoeba has them (all 28,000 Spanish sentences, 14,725 German, 9,065 Russian; 28 of 304 packs have any); device voice elsewhere; a hands-free audio lesson in every unit | Audio for every item; DuoRadio listening episodes | **Duolingo** |
 | 11 | Speaking practice | Every lesson: say-it-from-English, scripted role-plays A1–C2, shadowing, timed talks, C2 recitation | Speaking exercises; Video Call with Lily (now coming to Super); Roleplay (Max) | **Tie** (more structured drills here; a real conversation partner there) |
 | 12 | Pronunciation and speech scoring | Browser speech recognition where supported: word-level match and pause counts, no sound-level scoring | Trained speech grading on all platforms | **Duolingo** |
 | 13 | Conversation partner | Only with your own Anthropic API key (pay per use), text, any language | Video Call (voice) included; Roleplay in Max; about 6 languages | **Duolingo** |
 | 14 | Writing practice | Free writing with target words, model answers, C2 rubrics and mediation tasks | Mostly typed translation | **LanguageForge** |
-| 15 | Answer checking | Rule-based: names the error (ending/case, article, accent, order, missing or extra word); English answers checked by word overlap | Large answer lists; generative explanations | **Tie** |
+| 15 | Answer checking and explanations | Rule-based: names the error (ending/case, article, accent, order, missing or extra word) and explains it from the course’s own data (which person or tense a wrong verb form is, the noun’s gender, what a wrongly chosen option means, the grammar topic) | Large answer lists; generative explanations (Explain My Answer) | **Tie** |
 | 16 | Feedback on free speech and writing | Counts target phrases and shows a model; cannot judge correctness without the optional AI key | AI feedback reports after Roleplay and Video Call | **Duolingo** |
-| 17 | Personalisation | FSRS scheduling, per-skill estimates, error-targeted remediation, i+1 sentences; not validated on real learners | Models trained on millions of learners; personalised practice | **Duolingo**, narrowly (more transparent here) |
-| 18 | Placement and progress measurement | Adaptive per-skill placement up to C2; uncalibrated | Duolingo Score, aligned to CEFR | **Duolingo** |
-| 19 | Habit and social features | Streak card, milestones, automatic freezes, rescue lesson, calendar reminder | Streaks, push notifications, leagues, friends, quests | **Duolingo** |
+| 17 | Personalisation | FSRS scheduling, per-skill estimates, error-targeted remediation, i+1 sentences, new-material pace set by recent accuracy, recommendations aimed at the weakest skill; not validated on real learners | Models trained on millions of learners; personalised practice | **Duolingo**, narrowly (more transparent here) |
+| 18 | Placement and progress measurement | Bayesian adaptive placement per skill up to C1/C2 (tested only on simulated learners), weekly progress report; uncalibrated | Duolingo Score, aligned to CEFR | **Duolingo** |
+| 19 | Habit and social features | Streak card, milestones, automatic freezes, rescue lesson, calendar reminder, XP, three daily quests, weekly goal, friend codes with a private weekly leaderboard (no server: codes are swapped by message and not verified) | Streaks, push notifications, leagues with strangers, friends, quests | **Duolingo** |
 | 20 | Evidence that it works | None yet | Published efficacy studies | **Duolingo** |
 | 21 | Source transparency | Every sentence shows its source and licence; readiness stated per language | Not shown | **LanguageForge** |
 | 22 | Several languages at once | Daily time split across languages, with warnings | Switch between courses | **LanguageForge** |
 | 23 | Family sharing | Not needed (free) | Family plan for up to 6 | **Tie** in effect |
 | 24 | Non-language subjects | None | Math, music, chess | **Duolingo** |
+| 25 | Reviewing your mistakes | Free mistake notebook: every miss comes back in lessons and practice until right three times in a row on two different days, with what you answered and why it was wrong | Mistakes review in the Practice Hub (Super) | **Tie** |
 
-**Total: LanguageForge 9, ties 4 (rows 3, 11, 15, 23), Duolingo 11.**
+**Total: LanguageForge 10, ties 5 (rows 3, 11, 15, 23, 25), Duolingo 10.**
+
+## Courses, units and lessons (counted 2026-11-30)
+
+| | LanguageForge | Duolingo (third-party estimates) |
+|---|---|---|
+| Courses | 300 studiable courses for 313 catalogue languages, all from English | About 40 languages; about 260–280 courses counting every source language (about 40 from English) |
+| Units | 40,379 | Spanish from English about 230–250; most courses fewer |
+| Lessons | 517,510 | Spanish from English about 5,000–6,750 |
+| Courses with 1,000+ units | 13 (Spanish, French, German, Italian, Portuguese, Russian, Turkish, Ukrainian, Hebrew, Hungarian, Esperanto, Berber, Japanese) | none |
+| Courses with 250+ units | 50 | a handful of the largest |
+
+How the counts are made, so they can be checked: a unit is either a written unit (new words, grammar, dialogue, role-play, reading, writing) or 25 real sentences from Tatoeba at one difficulty band. Every unit has lessons for learning (5 sentences or 6 words each), words in context, listening, speaking, a hands-free audio lesson where audio is possible, writing, reading, review and a unit test; written units add grammar, dialogue and role-play lessons. `courseOutline()` in `js/core/lessons.js` produces the numbers. Duolingo publishes no unit or lesson totals; the figures are community counts and reviews.
+
+What the numbers do not say: sentence units are ordered by an automatic difficulty estimate, not by a teacher; the sentences are human translations but not reviewed for teaching; and the thinnest courses (Hawaiian 6 units, Navajo 7, Zulu 16, Haitian Creole 20, Scottish Gaelic 39, Guarani 39) are much smaller than Duolingo’s courses for the same languages, because Tatoeba has few English-linked sentences for them.
+
+Duolingo’s languages, LanguageForge units / lessons: Spanish 1,138 / 14,741 · French 1,135 / 14,705 · German 1,136 / 14,704 · Italian 1,134 / 14,689 · Portuguese 1,134 / 14,685 · Russian 1,135 / 14,700 · Turkish 1,133 / 14,675 · Ukrainian 1,131 / 14,654 · Hebrew 1,131 / 14,653 · Hungarian 1,131 / 14,653 · Esperanto 1,131 / 14,655 · Japanese 1,065 / 13,788 · Dutch 813 / 10,512 · Finnish 810 / 10,487 · Polish 573 / 7,394 · Czech 571 / 7,373 · Latin 534 / 6,894 · Arabic 415 / 5,339 · Greek 413 / 5,315 · Swedish 411 / 5,293 · Danish 411 / 5,294 · Romanian 411 / 5,292 · Klingon 400 / 5,200 · Mandarin 386 / 4,954 · Yiddish 363 / 4,672 · Indonesian 349 / 4,489 · Vietnamese 330 / 4,242 · Korean 287 / 3,670 · Hindi 272 / 3,489 · Norwegian 260 / 3,329 · Catalan 137 / 1,734 · Swahili 113 / 1,425 · Irish 99 / 1,237 · Welsh 78 / 960 · Scottish Gaelic 39 / 503 · Guarani 39 / 505 · Haitian Creole 20 / 200 · Zulu 16 / 148 · Navajo 7 / 81 · Hawaiian 6 / 72.
 
 ## The 98 complete zero-to-C1 routes
 
@@ -74,7 +91,7 @@ These still have only sentence practice, a self-study route, or nothing yet. The
 
 ## What would close the remaining gaps
 
-1. **Volume:** many more written units, words and drills per course; even Spanish is a small fraction of a large Duolingo course.
+1. **Volume where it is thin:** the smallest courses need more open, licensed sentences or recordings (other parallel corpora, openly licensed Bible translations) or more written units; the large courses now have more units than Duolingo’s but need teacher-ordered, reviewed lessons.
 2. **Audio:** volunteer or licensed native recordings, each with its licence.
 3. **Speech scoring:** an on-device speech model (Whisper-class, WebAssembly) for pronunciation feedback without a server.
 4. **Content review:** native-speaker review of every authored course, language by language.

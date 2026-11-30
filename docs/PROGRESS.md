@@ -1,8 +1,19 @@
 # LanguageForge — development progress
 
-_Last updated: 2026-11-29 · version 0.3.0_
+_Last updated: 2026-11-30_
 
 This document records what is built, what is verified, what is limited, and what comes next. It is deliberately candid: nothing listed as "done" is a placeholder.
+
+## 2026-11-30 — sections, units and lessons; mistakes; feedback; placement; habit
+
+- **Bigger packs.** Sentence packs were rebuilt from the local Tatoeba export with larger quotas: 561,512 → 970,466 sentences across 304 packs. Every sentence that was already in a pack is still there with the same text and band, so existing review cards stay valid. The 13 biggest languages have 26,000–28,000 sentences each.
+- **Course structure** (`js/core/lessons.js`). Every course is now sections → units → lessons. Sentence packs are split into units of about 25 sentences per difficulty band, named after the most frequent words they introduce. Each unit has lessons: learn (5 sentences or 6 words each), words in context, listening, speaking, a hands-free audio lesson, writing (with free writing), reading, review (with the learner’s mistakes) and a unit test (80% completes the unit). Written units add a lesson per grammar topic, dialogue, role-play and text. Totals: 300 courses, 40,379 units, 517,510 lessons; Spanish 1,138 units and 14,741 lessons. New views: course map (`#/course/<id>`), unit lessons (`#/lesson/<id>/U<lesson>`), audio lessons (`#/audio/…`).
+- **Mistake notebook** (`js/core/mistakes.js`). Every miss is stored with what was answered; it comes back in daily lessons, unit reviews and practice until answered correctly three times in a row on at least two different days (a new miss resets it). Shown on the course map and Today.
+- **Feedback** (`js/core/feedback.js`). Wrong answers are explained from the course’s own data: which person or tense a wrong verb form is, the noun’s gender behind an article, what a wrongly chosen option means, which grammar topic to review, and how often the item was missed.
+- **Placement** (`js/core/diagnostic.js`). Bayesian adaptive estimate per skill with a balanced sample of items per level; simulated learners are placed within about 0.6 of a level after six items per skill (real learners: not yet measured).
+- **Progress and personalisation** (`js/core/report.js`). Weekly report, recommendations aimed at the weakest skill, new-material pace set by recent accuracy.
+- **Habit and social** (`js/core/social.js`, `#/social`). XP from real activity, three daily quests, weekly goal, friend codes and a private weekly leaderboard, all without a server (codes are self-reported).
+- **Not done:** the thinnest courses (fewer than 30 English-linked Tatoeba sentences, or only a few hundred) cannot grow without new open data; downloading more corpora needs the owner’s go-ahead. Sentence units are ordered automatically, not by a teacher.
 
 ## Architecture
 
