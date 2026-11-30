@@ -13,6 +13,7 @@ This document records what is built, what is verified, what is limited, and what
 - **Placement** (`js/core/diagnostic.js`). Bayesian adaptive estimate per skill with a balanced sample of items per level; simulated learners are placed within about 0.6 of a level after six items per skill (real learners: not yet measured).
 - **Progress and personalisation** (`js/core/report.js`). Weekly report, recommendations aimed at the weakest skill, new-material pace set by recent accuracy.
 - **Habit and social** (`js/core/social.js`, `#/social`). XP from real activity, three daily quests, weekly goal, friend codes and a private weekly leaderboard, all without a server (codes are self-reported).
+- **More written content (same day):** Egyptian Arabic units 18–41 (A1–C1, everyday topics, storytelling, complaints, social media, discourse particles, regional accents); Levantine units 14–25; new written courses for Iraqi, Moroccan, Tunisian and Gulf Arabic (A1–B1 each, from scratch, with real reference grammars cited); Classical Syriac units 4–11 (grammar with Peshitta examples); Sahidic units 8–12 and Bohairic units 9–13 (possessives, existence, optative, conjunctive, circumstantial). Unit grammar lessons now open with the explanation. Totals: 302 courses, 40,465 units, 518,270 lessons.
 - **Not done:** the thinnest courses (fewer than 30 English-linked Tatoeba sentences, or only a few hundred) cannot grow without new open data; downloading more corpora needs the owner’s go-ahead. Sentence units are ordered automatically, not by a teacher.
 
 ## Architecture

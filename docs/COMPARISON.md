@@ -40,9 +40,9 @@ Last reviewed: 2026-11-30. Duolingo facts come from its help pages (“What is S
 
 | | LanguageForge | Duolingo (third-party estimates) |
 |---|---|---|
-| Courses | 300 studiable courses for 313 catalogue languages, all from English | About 40 languages; about 260–280 courses counting every source language (about 40 from English) |
-| Units | 40,379 | Spanish from English about 230–250; most courses fewer |
-| Lessons | 517,510 | Spanish from English about 5,000–6,750 |
+| Courses | 302 studiable courses for 315 catalogue languages, all from English | About 40 languages; about 260–280 courses counting every source language (about 40 from English) |
+| Units | 40,465 | Spanish from English about 230–250; most courses fewer |
+| Lessons | 518,270 | Spanish from English about 5,000–6,750 |
 | Courses with 1,000+ units | 13 (Spanish, French, German, Italian, Portuguese, Russian, Turkish, Ukrainian, Hebrew, Hungarian, Esperanto, Berber, Japanese) | none |
 | Courses with 250+ units | 50 | a handful of the largest |
 
