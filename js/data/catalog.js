@@ -100,7 +100,7 @@ export const CATALOG = [
   L('sv', 'Swedish', 'swe', 'Indo-European › Germanic', 'Sweden', 'latin', 'living', { tier: 'structured', course: 'sv' }),
   L('nb', 'Norwegian (Bokmål)', 'nob', 'Indo-European › Germanic', 'Norway', 'latin', 'living', { tier: 'structured', course: 'nb' }),
   L('da', 'Danish', 'dan', 'Indo-European › Germanic', 'Denmark', 'latin', 'living', { tier: 'structured', course: 'da' }),
-  L('is', 'Icelandic', 'isl', 'Indo-European › Germanic', 'Iceland', 'latin', 'living'),
+  L('is', 'Icelandic', 'isl', 'Indo-European › Germanic', 'Iceland', 'latin', 'living', { tier: 'structured', course: 'is' }),
   L('yi', 'Yiddish', 'ydd', 'Indo-European › Germanic', 'Diaspora', 'hebrew', 'endangered'),
   L('ro', 'Romanian', 'ron', 'Indo-European › Romance', 'Romania, Moldova', 'latin', 'living', { tier: 'structured', course: 'ro' }),
   L('ca', 'Catalan', 'cat', 'Indo-European › Romance', 'Catalonia, Valencia, Andorra', 'latin', 'living', { tier: 'structured', course: 'ca' }),
