@@ -376,33 +376,80 @@ export function pictureExercise(course, rnd = Math.random) {
 export function hash(s) { let h = 2166136261; for (const ch of String(s)) { h ^= ch.codePointAt(0); h = Math.imul(h, 16777619); } return (h >>> 0).toString(36); }
 
 /** Check which target words a free-writing answer actually used (real, not simulated, feedback). */
-// Did the learner use each target word or phrase? Exact matches count, and so do inflected forms: every word of
-// the target may appear with a different ending (daban abasto for no dar abasto), in order, with at most two
-// words in between (me tomó el pelo). Scripts written without spaces keep plain substring matching.
+// Did the learner use each target word or phrase? Exact matches count, and so do inflected forms:
+//  • in order: every word may take a different ending (daban abasto for no dar abasto), with at most two words in
+//    between (me tomó el pelo); in a phrase, one- and two-letter words only need their first letter (a prol do);
+//  • in any order within a short window, for fronted or separable verbs (mache kein Hehl daraus): every content word
+//    must appear, but one may change its stem (pūš miglu acīs for pūst miglu acīs, hutia chumvi for kutia chumvi)
+//    and, in phrases with three or more content words, one may instead be missing (šla rakom žvižgat, στον κόσμο μου);
+//  • a single long word may carry a prefix (نگردیده for گردیدن).
+// Scripts written without spaces use substring matching; Korean grammar patterns may change their ending (-기 마련이고).
 const NO_SPACES = /[฀-໿က-႟ក-៿぀-ヿ㐀-鿿가-힯]/;
+const PLACEHOLDERS = new Set(['etwas', 'jemand', 'jemandem', 'jemanden', 'iets', 'iemand', 'något', 'någon', 'noe', 'noen', 'noget', 'nogen', 'qualcosa', 'qualcuno', 'algo', 'alguien', 'quelque', 'chose', 'coś', 'ktoś', 'něco', 'někoho', 'niečo', 'niekoho', 'что-то', 'кого-то', 'щось', 'когось', 'someone', 'something']);
 const stemOf = w => w.length <= 4 ? w.slice(0, Math.max(2, w.length - 1)) : w.slice(0, Math.ceil(w.length * 0.6));
 export function usedTargets(text, targets, normalizeFn) {
   const n = normalizeFn(text);
   const toks = n.split(/[^\p{L}\p{M}\p{N}'’-]+/u).filter(Boolean);
-  const inflected = core => {
-    const words = core.split(/\s+/).filter(Boolean);
-    if (!words.length || NO_SPACES.test(core)) return false;
-    const stems = words.map(stemOf);
+  // A "bent" form keeps the start of the word (з'їла for з'їсти) or, for a Bantu ku- infinitive, its root (hufa for kufa).
+  const kuRoot = (t, w) => w.startsWith('ku') && w.length >= 4 && t.endsWith(w.slice(2));
+  const ordered = words => {
+    const exact = (t, w) => t.startsWith(words.length > 1 && w.length <= 2 ? w[0] : stemOf(w));
+    const canBend = words.length > 1 && words.some(w => w.length >= 4);
+    const bendable = (t, w) => w.length >= 3 && (t[0] === w[0] || kuRoot(t, w));
     for (let i = 0; i < toks.length; i++) {
-      if (!toks[i].startsWith(stems[0])) continue;
+      let bent = false, anchor = 0;
+      const take = (t, w, allowBend) => {
+        if (exact(t, w)) { anchor += w.length; return true; }
+        if (allowBend && canBend && !bent && bendable(t, w)) { bent = true; return true; }
+        return false;
+      };
+      if (!take(toks[i], words[0], true)) continue;
       let pos = i, ok = true;
-      for (let k = 1; k < stems.length && ok; k++) {
+      for (let k = 1; k < words.length && ok; k++) {
         let found = -1;
-        for (let j = pos + 1; j <= pos + 3 && j < toks.length; j++) if (toks[j].startsWith(stems[k])) { found = j; break; }
+        for (let j = pos + 1; j <= pos + 3 && j < toks.length; j++) if (take(toks[j], words[k], false)) { found = j; break; }
+        if (found < 0) for (let j = pos + 1; j <= pos + 3 && j < toks.length; j++) if (take(toks[j], words[k], true)) { found = j; break; }
         if (found < 0) ok = false; else pos = found;
       }
-      if (ok) return true;
+      if (ok && (!bent || anchor >= 4)) return true;
     }
     return false;
   };
+  // Three-letter words must appear whole; longer ones by stem. The matched words must include one of four letters or
+  // more and add up to six letters, so a pair of short function words (per … tal) never counts on its own.
+  const scattered = words => {
+    const content = words.filter(w => w.length >= 3 && !PLACEHOLDERS.has(w));
+    if (content.length < 2) return false;
+    const hit = (t, w) => w.length === 3 ? t === w : t.startsWith(stemOf(w));
+    const bentForm = (t, w) => w.length >= 4 && (t.startsWith(w.slice(0, 2)) || (w.length >= 5 && t.includes(w.slice(2))) || kuRoot(t, w));
+    for (let i = 0; i < toks.length; i++) {
+      const win = toks.slice(i, i + words.length + 5);
+      let miss = 0, bent = 0, letters = 0, long = false;
+      for (const w of content) {
+        if (win.some(t => hit(t, w))) { letters += w.length; long ||= w.length >= 4; continue; }
+        if (!bent && win.some(t => bentForm(t, w))) bent++; else miss++;
+      }
+      if (letters >= 6 && long && (content.length >= 3 ? miss + bent <= 1 : miss === 0 && bent <= 1)) return true;
+    }
+    return false;
+  };
+  const prefixed = w => stemOf(w).length >= 4 && toks.some(t => t.includes(stemOf(w)));
+  // Without spaces: a Korean pattern may change its ending (-기 마련이고), and a verb–object idiom may take an
+  // object of one or two characters in the middle (放佢飛機 for 放飛機).
+  const noSpaceForms = core => {
+    const strip = s => s.replace(/(이다|다)$/, '');
+    if ([strip(core), strip(core.split(/\s+/).at(-1))].some(x => x !== core && x.length >= 2 && n.includes(x))) return true;
+    if (core.length < 3 || /\s/.test(core)) return false;
+    const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    return new RegExp(esc(core[0]) + '[^\\s，。、！？「」]{1,2}' + esc(core.slice(1))).test(n);
+  };
   return targets.map(v => {
     const core = normalizeFn(String(v.t).replace(/^-/, '').replace(/^(el|la|los|las|le|l'|un|une|una|il|lo|o|a|å|at|to) /, ''));
-    return { v, used: !!core && (n.includes(core) || inflected(core)) };
+    if (!core) return { v, used: false };
+    if (n.includes(core)) return { v, used: true };
+    if (NO_SPACES.test(core)) return { v, used: noSpaceForms(core) };
+    const words = core.split(/\s+/).filter(Boolean);
+    return { v, used: ordered(words) || scattered(words) || (words.length === 1 && prefixed(words[0])) };
   });
 }
 

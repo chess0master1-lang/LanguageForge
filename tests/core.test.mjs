@@ -379,6 +379,32 @@ test('writing: target phrases count when inflected, but unrelated words do not',
   assert.equal(usedTargets('我觉得这个观点不无道理。', [{ t: '不无' }], s => s)[0].used, true);
 });
 
+test('writing: stem changes, fronted verbs, missing small words and separable idioms still count', async () => {
+  const { usedTargets } = await import('../js/core/exercises.js');
+  const { normalize } = await import('../js/core/grading.js');
+  const one = (text, t, script = 'latin') => usedTargets(text, [{ t }], s => normalize(s, script))[0].used;
+  assert.equal(one('Viņi mums vienkārši pūš miglu acīs.', 'pūst miglu acīs'), true, 'stem change');
+  assert.equal(one('Ich mache kein Hehl daraus: ich liebe Kuchen.', 'kein Hehl aus etwas machen'), true, 'fronted verb, placeholder');
+  assert.equal(one('Sindsdien kijk ik in het buitenland eerst de kat uit de boom.', 'de kat uit de boom kijken'), true, 'separated verb');
+  assert.equal(one('Na pola poti je najina samozavest šla rakom žvižgat.', 'iti rakom žvižgat'), true, 'suppletive verb');
+  assert.equal(one('Mama na vyshyvtsi sobaku z’yila.', 'sobaku z’yisty'), true, 'apostrophe and stem change');
+  assert.equal(one('Wengi hufa moyo wanapogundua ukweli.', 'kufa moyo'), true, 'Bantu habitual for ku- infinitive');
+  assert.equal(usedTargets('我朋友話我成日放佢飛機。', [{ t: '放飛機' }], s => s)[0].used, true, 'separable verb–object');
+  assert.equal(usedTargets('갈등이 생기기 마련이고', [{ t: '-기 마련이다' }], s => s)[0].used, true, 'Korean ending');
+  assert.equal(one('Ho faig per tu, tal com et vaig dir.', 'per tal de'), false, 'scattered small words do not count');
+  assert.equal(one('Hi ha massa sal a la sopa.', 'posar sal'), false, 'one shared word is not enough');
+});
+
+test('C2 writing tasks: every target is taught in the course and used in the model answer', async () => {
+  const { usedTargets } = await import('../js/core/exercises.js');
+  const { normalize } = await import('../js/core/grading.js');
+  for (const c of Object.values(COURSES)) for (const w of c.writing || []) {
+    const vocab = new Map(c.vocab.map(v => [v.t, v]));
+    for (const t of w.use) assert.ok(vocab.has(t), `${c.id} ${w.id}: “${t}” is not in the vocabulary`);
+    for (const r of usedTargets(w.model[0], w.use.map(t => vocab.get(t)), s => normalize(s, c.script))) assert.ok(r.used, `${c.id} ${w.id}: the model does not use “${r.v.t}”`);
+  }
+});
+
 test('C2 talks sometimes ask the learner to retell or rebut the course’s own C2 reading', async () => {
   const X = await import('../js/core/exercises.js');
   const es = COURSES.es;

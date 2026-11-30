@@ -10,7 +10,7 @@ const vi = {
   vocab: [
     V('nước đổ đầu vịt', 'like water off a duck’s back', 'phrase', 'idiom', 11), V('ăn cháo đá bát', 'to bite the hand that feeds you (lit. eat the porridge, kick the bowl)', 'phrase', 'idiom', 11),
     V('được voi đòi tiên', 'give an inch and they take a mile (lit. get an elephant, ask for a fairy)', 'phrase', 'idiom', 11), V('mất bò mới lo làm chuồng', 'to shut the stable door after the horse has bolted', 'phrase', 'idiom', 11),
-    V('nói gần nói xa', 'to beat about the bush; to hint', 'phrase', 'idiom', 11), V('căn cứ vào', 'on the basis of; under', 'phrase', 'academic', 11, { reg: 'formal' }),
+    V('nói gần nói xa', 'to beat about the bush; to hint', 'phrase', 'idiom', 11), V('hơn nữa', 'moreover; what is more', 'phrase', 'academic', 11), V('căn cứ vào', 'on the basis of; under', 'phrase', 'academic', 11, { reg: 'formal' }),
     V('nhằm', 'in order to; aimed at (formal)', 'conj', 'academic', 11, { reg: 'formal' }), V('kính gửi', 'to; dear (formal letter opening)', 'phrase', 'academic', 11, { reg: 'formal' }),
     V('trân trọng', 'respectfully (formal closing)', 'adv', 'academic', 11, { reg: 'formal' }), V('đề nghị', 'to request; to propose (formal)', 'v', 'academic', 11, { reg: 'formal' }),
     V('hỗ trợ', 'to support; to assist (formal)', 'v', 'academic', 11), V('qua đời', 'to pass away (respectful)', 'v', 'academic', 11),
