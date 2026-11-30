@@ -78,6 +78,22 @@ export function buildCorpusCourse(cat, pack, meta = packByCode[pack.code] || {})
   const p1 = pack.code.startsWith('bib_') ? '' : (meta.p1 || '');
   const first = pack.s.find(r => r[3] === 'A1')?.[1] || pack.s[0]?.[1] || cat.name;
   const emblem = pack.script === 'latin' ? cat.name[0] : ([...first].find(ch => /\p{L}/u.test(ch)) || cat.name[0]);
+  if (pack.code.startsWith('flo_')) {
+    // A reading course built only from FLORES-200: real professional translations, but news/encyclopaedia style
+    // from about B1 upward, so it is labelled as such and gives no beginner lessons.
+    const tag = pack.bcp47 || cat.iso;
+    return makeCourse({
+      id: cat.id, catalogId: cat.id, name: cat.name, variety: `${cat.name} — reading course from FLORES-200`, corpus: true,
+      script: pack.script, dir: pack.dir, bcp47: tag, tts: [tag], sr: null,
+      hue: hueOf(pack.code), emblem, framework: 'cefr', translit: false, charTokens: pack.charTokens,
+      review: `Built from ${pack.s.length.toLocaleString()} sentences that professional translators rendered from English Wikinews, Wikijunior and Wikivoyage for the FLORES-200 benchmark (CC BY-SA 4.0). They are mostly news and encyclopaedia style (about B1–C1); difficulty bands are automatic estimates. No beginner lessons or authored grammar yet — use the tutor, Advanced Lab and reference grammars.`,
+      sources: [{ title: 'FLORES-200 (NLLB Team, Meta AI, 2022)', use: `${pack.s.length.toLocaleString()} ${cat.name}–English sentence pairs. Licence CC BY-SA 4.0; the pack is shared under the same licence.` }],
+      units: unitsFor(pack, 0, 'Reading '),
+      vocab: sentenceEntries(pack, 0),
+      grammar: [], dialogues: [], texts: [], scenarios: [], sounds: [], verbs: [], persons: [],
+      words: pack.words, packCode: pack.code,
+    });
+  }
   return makeCourse({
     id: cat.id, catalogId: cat.id, name: cat.name, variety: `${cat.name} — sentences from Tatoeba`, corpus: true,
     script: pack.script, dir: pack.dir, bcp47: p1 || (pack.code.startsWith('bib_') ? cat.iso : pack.code), tts: [p1, pack.code].filter(Boolean), sr: textual ? null : (p1 || null),
@@ -115,7 +131,7 @@ export async function ensureCourse(id) {
     try {
       const xp = await loadPackData(extra);
       const after = Math.max(200, Math.ceil((Math.max(...COURSES[courseId].units.map(u => u.n)) + 1) / 100) * 100);
-      COURSES[courseId] = extend(COURSES[courseId], { units: unitsFor(xp, after, 'Scripture readings '), vocab: sentenceEntries(xp, after), sources: [{ title: xp.source, use: `${xp.s.length.toLocaleString()} verses (${xp.license}), aligned with English.` }] });
+      COURSES[courseId] = extend(COURSES[courseId], { units: unitsFor(xp, after, `${xp.part || 'Scripture readings'} `), vocab: sentenceEntries(xp, after), sources: [{ title: xp.source, use: xp.note || `${xp.s.length.toLocaleString()} verses (${xp.license}), aligned with English.` }] });
     } catch (e) { console.warn('extra pack failed', extra, e); }
   }
   loaded.add(pf.cat.id);

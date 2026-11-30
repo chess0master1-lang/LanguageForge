@@ -27,6 +27,26 @@ test('every pack has real, translated sentences with valid bands and audio licen
   }
 });
 
+test('FLORES-200 reading packs: aligned, attributed, banded and attached to a catalogue language', async () => {
+  const { FLORES_PACKS } = await import('../js/data/pack-index.js');
+  const { EXTRA_PACKS } = await import('../js/data/catalog.js');
+  assert.ok(FLORES_PACKS.length >= 100, `${FLORES_PACKS.length} FLORES packs`);
+  for (const meta of FLORES_PACKS) {
+    const pack = await loadPackData(meta.code);
+    assert.equal(pack.license, 'CC BY-SA 4.0', `${meta.code}: licence recorded`);
+    assert.ok(pack.s.length >= 1500, `${meta.code}: ${pack.s.length} sentences`);
+    for (const [id, t, en, band, , , , src] of pack.s) {
+      assert.ok(Number.isInteger(id) && id >= 960000000 && t && en.length === 1 && en[0], `${meta.code}/${id}: text + English`);
+      assert.ok(['B1', 'B2', 'C1'].includes(band), `${meta.code}/${id}: band`);
+      assert.ok(src.startsWith('FLORES-200 ') && src.includes('CC BY-SA 4.0'), `${meta.code}/${id}: source line`);
+    }
+    const l = CATALOG.find(x => x.id === meta.id);
+    assert.ok(l && (l.pack === meta.code || (EXTRA_PACKS[l.id] || []).includes(meta.code)), `${meta.code}: attached to ${meta.id}`);
+  }
+  const zu = await ensureCourse('zu');
+  assert.ok(zu.units.filter(u => u.part === 'Reading').length >= 70, 'Zulu gains FLORES reading units');
+});
+
 test('every studiable language builds a course with lessons, practice and a placement test', async () => {
   const ids = CATALOG.filter(l => l.pack && !l.alias && !l.parent).map(l => l.id);
   assert.ok(ids.length >= 200, `${ids.length} pack languages`);

@@ -8,7 +8,7 @@
 //   starter    : core course — writing system (where needed), core vocabulary, grammar, practice & placement
 //   corpus     : sentence course built from Tatoeba's human-translated sentences (CC BY 2.0 FR)
 //   catalog    : listed so you can plan and track it; lessons appear only once reliable material exists
-import { PACKS, packByCode } from './pack-index.js';
+import { PACKS, packByCode, FLORES_PACKS } from './pack-index.js';
 import { GLOTTO } from './glotto.js';
 
 export const TIERS = {
@@ -239,6 +239,42 @@ export const CATALOG = [
   L('yua', 'Yucatec Maya', 'yua', 'Mayan', 'Mexico', 'latin', 'living'),
   L('ase', 'American Sign Language', 'ase', 'Sign language', 'United States, Canada', 'sign', 'living', { note: 'Needs licensed video; text-only lessons would be misleading.' }),
   L('eo', 'Esperanto', 'epo', 'Constructed', 'International', 'latin', 'living', { tier: 'structured', course: 'eo' }),
+  // ——— Languages added 2026-11-30 with FLORES-200 reading courses only (no authored lessons yet) ———
+  L('ace', 'Acehnese', 'ace', 'Austronesian › Malayo-Polynesian', 'Aceh (Indonesia)', 'latin', 'living'),
+  L('ay', 'Aymara', 'ayr', 'Aymaran', 'Bolivia, Peru, Chile', 'latin', 'living'),
+  L('azb', 'South Azerbaijani', 'azb', 'Turkic', 'Iran', 'arabic', 'living'),
+  L('bm', 'Bambara', 'bam', 'Niger-Congo › Mande', 'Mali', 'latin', 'living'),
+  L('ban', 'Balinese', 'ban', 'Austronesian › Malayo-Polynesian', 'Bali (Indonesia)', 'latin', 'living'),
+  L('bem', 'Bemba', 'bem', 'Niger-Congo › Bantu', 'Zambia', 'latin', 'living'),
+  L('bug', 'Buginese', 'bug', 'Austronesian › Malayo-Polynesian', 'South Sulawesi (Indonesia)', 'latin', 'living'),
+  L('cjk', 'Chokwe', 'cjk', 'Niger-Congo › Bantu', 'Angola, DR Congo', 'latin', 'living'),
+  L('dik', 'Dinka (Southwestern)', 'dik', 'Nilo-Saharan › Nilotic', 'South Sudan', 'latin', 'living'),
+  L('dyu', 'Dyula', 'dyu', 'Niger-Congo › Mande', 'Côte d’Ivoire, Burkina Faso', 'latin', 'living'),
+  L('dz', 'Dzongkha', 'dzo', 'Sino-Tibetan', 'Bhutan', 'tibetan', 'living'),
+  L('ee', 'Ewe', 'ewe', 'Niger-Congo › Gbe', 'Ghana, Togo', 'latin', 'living'),
+  L('fon', 'Fon', 'fon', 'Niger-Congo › Gbe', 'Benin', 'latin', 'living'),
+  L('fur', 'Friulian', 'fur', 'Indo-European › Romance', 'Friuli (Italy)', 'latin', 'living'),
+  L('hne', 'Chhattisgarhi', 'hne', 'Indo-European › Indo-Aryan', 'Chhattisgarh (India)', 'devanagari', 'living'),
+  L('kac', 'Kachin (Jingpho)', 'kac', 'Sino-Tibetan', 'Kachin State (Myanmar)', 'latin', 'living'),
+  L('kam', 'Kamba', 'kam', 'Niger-Congo › Bantu', 'Kenya', 'latin', 'living'),
+  L('kbp', 'Kabiyè', 'kbp', 'Niger-Congo › Gur', 'Togo', 'latin', 'living'),
+  L('ki', 'Kikuyu', 'kik', 'Niger-Congo › Bantu', 'Kenya', 'latin', 'living'),
+  L('kmb', 'Kimbundu', 'kmb', 'Niger-Congo › Bantu', 'Angola', 'latin', 'living'),
+  L('kg', 'Kikongo', 'kon', 'Niger-Congo › Bantu', 'DR Congo, Angola, Republic of the Congo', 'latin', 'living'),
+  L('lmo', 'Lombard', 'lmo', 'Indo-European › Romance', 'Lombardy (Italy), Ticino (Switzerland)', 'latin', 'living'),
+  L('lua', 'Tshiluba (Luba-Kasai)', 'lua', 'Niger-Congo › Bantu', 'DR Congo', 'latin', 'living'),
+  L('luo', 'Dholuo', 'luo', 'Nilo-Saharan › Nilotic', 'Kenya, Tanzania', 'latin', 'living'),
+  L('lus', 'Mizo', 'lus', 'Sino-Tibetan', 'Mizoram (India)', 'latin', 'living'),
+  L('mag', 'Magahi', 'mag', 'Indo-European › Indo-Aryan', 'Bihar (India)', 'devanagari', 'living'),
+  L('mni', 'Meitei (Manipuri)', 'mni', 'Sino-Tibetan', 'Manipur (India)', 'bengali', 'living', { note: 'FLORES text is in Bengali script; Meitei Mayek is also official.' }),
+  L('mos', 'Mooré (Mossi)', 'mos', 'Niger-Congo › Gur', 'Burkina Faso', 'latin', 'living'),
+  L('sg', 'Sango', 'sag', 'Creole › Ngbandi-based', 'Central African Republic', 'latin', 'living'),
+  L('scn', 'Sicilian', 'scn', 'Indo-European › Romance', 'Sicily (Italy)', 'latin', 'living'),
+  L('shn', 'Shan', 'shn', 'Kra-Dai › Tai', 'Shan State (Myanmar)', 'myanmar', 'living'),
+  L('sd', 'Sindhi', 'snd', 'Indo-European › Indo-Aryan', 'Sindh (Pakistan), India', 'arabic', 'living'),
+  L('sc', 'Sardinian', 'srd', 'Indo-European › Romance', 'Sardinia (Italy)', 'latin', 'living'),
+  L('taq', 'Tamasheq', 'taq', 'Afro-Asiatic › Berber', 'Mali, Niger', 'latin', 'living'),
+  L('ts', 'Xitsonga', 'tso', 'Niger-Congo › Bantu', 'South Africa, Mozambique', 'latin', 'living'),
 ];
 
 export const byId = Object.fromEntries(CATALOG.map(l => [l.id, l]));
@@ -281,6 +317,16 @@ for (const p of PACKS) {
   const id = byId[p.code] ? `tt-${p.code}` : p.code;
   const entry = L(id, p.name, p.code, p.type === 'C' ? 'Constructed' : 'Not yet classified here', 'See Glottolog / Ethnologue', p.script, TYPE_KIND[p.type] || 'living', { tier: 'corpus', pack: p.code, course: id, auto: true });
   CATALOG.push(entry); byId[id] = entry; usedPacks.add(p.code);
+}
+// FLORES-200 reading packs (CC BY-SA 4.0): they extend a language that already has a course or a Tatoeba pack,
+// and become the course itself for a catalogue language that had nothing to study yet. Runs after the loop above
+// so languages that exist only through a Tatoeba pack are attached too.
+for (const p of FLORES_PACKS) {
+  const l = CATALOG.find(x => x.id === p.id);
+  if (!l) continue;
+  usedPacks.add(p.code);
+  if (l.pack || l.course) (EXTRA_PACKS[l.id] ||= []).push(p.code);
+  else { l.pack = p.code; l.tier = 'corpus'; l.course = l.id; }
 }
 
 // ——— Sub-varieties studied through a closely related course (clearly labelled “via …”) ———
