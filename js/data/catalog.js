@@ -39,7 +39,7 @@ export const CATALOG = [
   L('ars', 'Najdi Arabic (Saudi)', 'ars', 'Afro-Asiatic › Semitic', 'Saudi Arabia', 'arabic', 'dialect', { group: 'Arabic' }),
   L('acw', 'Hijazi Arabic (Saudi)', 'acw', 'Afro-Asiatic › Semitic', 'Saudi Arabia', 'arabic', 'dialect', { group: 'Arabic' }),
   L('ary', 'Moroccan Darija', 'ary', 'Afro-Asiatic › Semitic', 'Morocco', 'arabic', 'dialect', { group: 'Arabic', tier: 'structured', course: 'ary', endonym: 'الدارجة', note: 'Urban central variety (Casablanca–Rabat). Written units currently reach B1; Tatoeba sentences continue after them.' }),
-  L('aeb', 'Tunisian Arabic', 'aeb', 'Afro-Asiatic › Semitic', 'Tunisia', 'arabic', 'dialect', { group: 'Arabic' }),
+  L('aeb', 'Tunisian Arabic', 'aeb', 'Afro-Asiatic › Semitic', 'Tunisia', 'arabic', 'dialect', { group: 'Arabic', tier: 'structured', course: 'aeb', endonym: 'تونسي', note: 'Tunis variety. Written units currently reach B1.' }),
   L('arq', 'Algerian Arabic', 'arq', 'Afro-Asiatic › Semitic', 'Algeria', 'arabic', 'dialect', { group: 'Arabic' }),
   L('apd', 'Sudanese Arabic', 'apd', 'Afro-Asiatic › Semitic', 'Sudan', 'arabic', 'dialect', { group: 'Arabic' }),
   L('ayn', "Sanaani Arabic (Yemeni)", 'ayn', 'Afro-Asiatic › Semitic', 'Yemen', 'arabic', 'dialect', { group: 'Arabic' }),
