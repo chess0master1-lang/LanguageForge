@@ -13,6 +13,8 @@ export function joiningForms(ch, joinsLeft = true) {
 }
 
 const row = (g, n, t, ipa, x = {}) => ({ g, n, t, ipa, ...x });
+// Compact form: 'glyph value|glyph value|…' (the value may contain spaces).
+const abc = str => str.split('|').map(x => { const i = x.indexOf(' '); const g = x.slice(0, i), t = x.slice(i + 1); return row(g, t, t, ''); });
 
 export const SCRIPTS = {
   arabic: {
@@ -118,6 +120,105 @@ export const SCRIPTS = {
     intro: 'An abugida: each consonant carries an inherent vowel “a”, changed with vowel signs. Used for Hindi, Marathi, Nepali and Sanskrit. IAST transliteration.',
     letters: 'अ a|आ ā|इ i|ई ī|उ u|ऊ ū|ऋ ṛ|ए e|ऐ ai|ओ o|औ au|क ka|ख kha|ग ga|घ gha|ङ ṅa|च ca|छ cha|ज ja|झ jha|ञ ña|ट ṭa|ठ ṭha|ड ḍa|ढ ḍha|ण ṇa|त ta|थ tha|द da|ध dha|न na|प pa|फ pha|ब ba|भ bha|म ma|य ya|र ra|ल la|व va|श śa|ष ṣa|स sa|ह ha'
       .split('|').map(s => { const [g, t] = s.split(' '); return row(g, t, t, ''); }),
+    signs: 'ा ि ी ु ू ृ े ै ो ौ ं ः ँ ्'.split(' '),
+    extras: [],
+  },
+  georgian: {
+    id: 'georgian', name: 'Georgian alphabet (Mkhedruli)', dir: 'ltr',
+    intro: '33 letters, no capitals, written as pronounced. Ejectives are marked with an apostrophe: კ k’, პ p’, ტ t’, წ ts’, ჭ ch’, ყ q’.',
+    letters: abc('ა a|ბ b|გ g|დ d|ე e|ვ v|ზ z|თ t|ი i|კ k\'|ლ l|მ m|ნ n|ო o|პ p\'|ჟ zh|რ r|ს s|ტ t\'|უ u|ფ p|ქ k|ღ gh|ყ q\'|შ sh|ჩ ch|ც ts|ძ dz|წ ts\'|ჭ ch\'|ხ kh|ჯ j|ჰ h'),
+    signs: ''.split(' ').filter(Boolean),
+    extras: [],
+  },
+  armenian: {
+    id: 'armenian', name: 'Armenian alphabet', dir: 'ltr',
+    intro: '38 letters (Mesrop Mashtots, 405 AD), shown as capital + small letter. Values are Eastern Armenian; Western Armenian swaps several voiced and voiceless stops. ու = u, և = yev.',
+    letters: abc('Աա a|Բբ b|Գգ g|Դդ d|Եե e / ye|Զզ z|Էէ e|Ըը ə|Թթ tʰ|Ժժ zh|Իի i|Լլ l|Խխ kh|Ծծ ts|Կկ k|Հհ h|Ձձ dz|Ղղ gh|Ճճ ch|Մմ m|Յյ y|Նն n|Շշ sh|Ոո o / vo|Չչ chʰ|Պպ p|Ջջ j|Ռռ ṙ|Սս s|Վվ v|Տտ t|Րր r|Ցց tsʰ|Ււ w|Փփ pʰ|Քք kʰ|Օօ o|Ֆֆ f'),
+    signs: ''.split(' ').filter(Boolean),
+    extras: [],
+  },
+  thai: {
+    id: 'thai', name: 'Thai consonants', dir: 'ltr',
+    intro: '44 consonants in three tone classes (mid, high, low); vowels are signs written before, after, above or below the consonant, and four tone marks sit above it. ฃ and ฅ are obsolete. Values are initial sounds.',
+    letters: abc('ก k|ข kh|ฃ kh|ค kh|ฅ kh|ฆ kh|ง ng|จ ch|ฉ ch|ช ch|ซ s|ฌ ch|ญ y|ฎ d|ฏ t|ฐ th|ฑ th|ฒ th|ณ n|ด d|ต t|ถ th|ท th|ธ th|น n|บ b|ป p|ผ ph|ฝ f|พ ph|ฟ f|ภ ph|ม m|ย y|ร r|ล l|ว w|ศ s|ษ s|ส s|ห h|ฬ l|อ ʔ / o|ฮ h'),
+    signs: 'ะ ั า ำ ิ ี ึ ื ุ ู เ แ โ ใ ไ ็ ่ ้ ๊ ๋ ์ ๆ'.split(' ').filter(Boolean),
+    extras: [],
+  },
+  bengali: {
+    id: 'bengali', name: 'Bengali–Assamese script', dir: 'ltr',
+    intro: 'An abugida: each consonant carries an inherent vowel (ô in Bengali), changed with vowel signs; ্ removes it and joins consonants into conjuncts.',
+    letters: abc('অ ô|আ a|ই i|ঈ ī|উ u|ঊ ū|ঋ ri|এ e|ঐ oi|ও o|ঔ ou|ক kô|খ khô|গ gô|ঘ ghô|ঙ ṅô|চ cô|ছ chô|জ jô|ঝ jhô|ঞ ñô|ট ṭô|ঠ ṭhô|ড ḍô|ঢ ḍhô|ণ ṇô|ত tô|থ thô|দ dô|ধ dhô|ন nô|প pô|ফ phô|ব bô|ভ bhô|ম mô|য jô|র rô|ল lô|শ śô|ষ ṣô|স sô|হ hô|ড় ṛô|ঢ় ṛhô|য় yô|ৎ t'),
+    signs: 'া ি ী ু ূ ৃ ে ৈ ো ৌ ্ ং ঃ ঁ'.split(' ').filter(Boolean),
+    extras: [],
+  },
+  gurmukhi: {
+    id: 'gurmukhi', name: 'Gurmukhi', dir: 'ltr',
+    intro: 'The script of Punjabi in India: 35 traditional letters starting with the vowel bearers ੳ ਅ ੲ. Tone in Punjabi is often written with ਘ ਝ ਢ ਧ ਭ and ਹ.',
+    letters: abc('ੳ u-bearer|ਅ a|ੲ i-bearer|ਸ sa|ਹ ha|ਕ ka|ਖ kha|ਗ ga|ਘ gha|ਙ ṅa|ਚ ca|ਛ cha|ਜ ja|ਝ jha|ਞ ña|ਟ ṭa|ਠ ṭha|ਡ ḍa|ਢ ḍha|ਣ ṇa|ਤ ta|ਥ tha|ਦ da|ਧ dha|ਨ na|ਪ pa|ਫ pha|ਬ ba|ਭ bha|ਮ ma|ਯ ya|ਰ ra|ਲ la|ਵ va|ੜ ṛa|ਆ ā|ਇ i|ਈ ī|ਉ u|ਊ ū|ਏ e|ਐ ai|ਓ o|ਔ au'),
+    signs: 'ਾ ਿ ੀ ੁ ੂ ੇ ੈ ੋ ੌ ੰ ਂ ੱ ਼ ੍'.split(' ').filter(Boolean),
+    extras: [],
+  },
+  gujarati: {
+    id: 'gujarati', name: 'Gujarati script', dir: 'ltr',
+    intro: 'An abugida related to Devanagari but without the top line. Each consonant carries an inherent “a”, changed with vowel signs.',
+    letters: abc('અ a|આ ā|ઇ i|ઈ ī|ઉ u|ઊ ū|ઋ r̥|એ e|ઐ ai|ઓ o|ઔ au|ક ka|ખ kha|ગ ga|ઘ gha|ઙ ṅa|ચ ca|છ cha|જ ja|ઝ jha|ઞ ña|ટ ṭa|ઠ ṭha|ડ ḍa|ઢ ḍha|ણ ṇa|ત ta|થ tha|દ da|ધ dha|ન na|પ pa|ફ pha|બ ba|ભ bha|મ ma|ય ya|ર ra|લ la|વ va|શ śa|ષ ṣa|સ sa|હ ha|ળ ḷa'),
+    signs: 'ા િ ી ુ ૂ ૃ ે ૈ ો ૌ ં ઃ ઁ ્'.split(' ').filter(Boolean),
+    extras: [],
+  },
+  tamil: {
+    id: 'tamil', name: 'Tamil script', dir: 'ltr',
+    intro: '12 vowels, 18 consonants and the āytam ஃ, plus Grantha letters (ஜ ஷ ஸ ஹ) for loanwords. ் (puḷḷi) removes the inherent vowel.',
+    letters: abc('அ a|ஆ ā|இ i|ஈ ī|உ u|ஊ ū|எ e|ஏ ē|ஐ ai|ஒ o|ஓ ō|ஔ au|ஃ ḵ|க ka|ங ṅa|ச ca|ஞ ña|ட ṭa|ண ṇa|த ta|ந na|ப pa|ம ma|ய ya|ர ra|ல la|வ va|ழ ḻa|ள ḷa|ற ṟa|ன ṉa|ஜ ja|ஷ ṣa|ஸ sa|ஹ ha'),
+    signs: 'ா ி ீ ு ூ ெ ே ை ொ ோ ௌ ்'.split(' ').filter(Boolean),
+    extras: [],
+  },
+  telugu: {
+    id: 'telugu', name: 'Telugu script', dir: 'ltr',
+    intro: 'A rounded abugida. Each consonant carries an inherent “a”; vowel signs change it and ్ removes it.',
+    letters: abc('అ a|ఆ ā|ఇ i|ఈ ī|ఉ u|ఊ ū|ఋ r̥|ఎ e|ఏ ē|ఐ ai|ఒ o|ఓ ō|ఔ au|క ka|ఖ kha|గ ga|ఘ gha|ఙ ṅa|చ ca|ఛ cha|జ ja|ఝ jha|ఞ ña|ట ṭa|ఠ ṭha|డ ḍa|ఢ ḍha|ణ ṇa|త ta|థ tha|ద da|ధ dha|న na|ప pa|ఫ pha|బ ba|భ bha|మ ma|య ya|ర ra|ల la|వ va|శ śa|ష ṣa|స sa|హ ha|ళ ḷa|ఱ ṟa'),
+    signs: 'ా ి ీ ు ూ ృ ె ే ై ొ ో ౌ ం ః ్'.split(' ').filter(Boolean),
+    extras: [],
+  },
+  kannada: {
+    id: 'kannada', name: 'Kannada script', dir: 'ltr',
+    intro: 'Closely related to Telugu script. Each consonant carries an inherent “a”; vowel signs change it and ್ removes it.',
+    letters: abc('ಅ a|ಆ ā|ಇ i|ಈ ī|ಉ u|ಊ ū|ಋ r̥|ಎ e|ಏ ē|ಐ ai|ಒ o|ಓ ō|ಔ au|ಕ ka|ಖ kha|ಗ ga|ಘ gha|ಙ ṅa|ಚ ca|ಛ cha|ಜ ja|ಝ jha|ಞ ña|ಟ ṭa|ಠ ṭha|ಡ ḍa|ಢ ḍha|ಣ ṇa|ತ ta|ಥ tha|ದ da|ಧ dha|ನ na|ಪ pa|ಫ pha|ಬ ba|ಭ bha|ಮ ma|ಯ ya|ರ ra|ಲ la|ವ va|ಶ śa|ಷ ṣa|ಸ sa|ಹ ha|ಳ ḷa'),
+    signs: 'ಾ ಿ ೀ ು ೂ ೃ ೆ ೇ ೈ ೊ ೋ ೌ ಂ ಃ ್'.split(' ').filter(Boolean),
+    extras: [],
+  },
+  malayalam: {
+    id: 'malayalam', name: 'Malayalam script', dir: 'ltr',
+    intro: 'An abugida with many conjuncts. ് (candrakkala) removes the inherent vowel; chillu letters (ൻ ർ ൽ ൾ ൺ) are consonants with no vowel.',
+    letters: abc('അ a|ആ ā|ഇ i|ഈ ī|ഉ u|ഊ ū|ഋ r̥|എ e|ഏ ē|ഐ ai|ഒ o|ഓ ō|ഔ au|ക ka|ഖ kha|ഗ ga|ഘ gha|ങ ṅa|ച ca|ഛ cha|ജ ja|ഝ jha|ഞ ña|ട ṭa|ഠ ṭha|ഡ ḍa|ഢ ḍha|ണ ṇa|ത ta|ഥ tha|ദ da|ധ dha|ന na|പ pa|ഫ pha|ബ ba|ഭ bha|മ ma|യ ya|ര ra|ല la|വ va|ശ śa|ഷ ṣa|സ sa|ഹ ha|ള ḷa|ഴ ḻa|റ ṟa'),
+    signs: 'ാ ി ീ ു ൂ ൃ െ േ ൈ ൊ ോ ൌ ം ഃ ് ൻ ർ ൽ ൾ ൺ'.split(' ').filter(Boolean),
+    extras: [],
+  },
+  sinhala: {
+    id: 'sinhala', name: 'Sinhala script', dir: 'ltr',
+    intro: 'A rounded abugida. The core letters write native words; aspirated letters (ඛ ඝ ඡ ඨ ඪ ථ ධ ඵ භ ශ ෂ) appear mainly in Sanskrit and Pali loans. ් (hal kirīma) removes the vowel.',
+    letters: abc('අ a|ආ ā|ඇ æ|ඈ ǣ|ඉ i|ඊ ī|උ u|ඌ ū|එ e|ඒ ē|ඔ o|ඕ ō|ක ka|ග ga|ඟ ňga|ච ca|ජ ja|ට ṭa|ඩ ḍa|ණ ṇa|ත ta|ද da|න na|ප pa|බ ba|ම ma|ය ya|ර ra|ල la|ව va|ස sa|හ ha|ළ ḷa|ෆ fa|ඛ kha|ඝ gha|ඡ cha|ඨ ṭha|ඪ ḍha|ථ tha|ධ dha|ඵ pha|භ bha|ශ śa|ෂ ṣa'),
+    signs: 'ා ැ ෑ ි ී ු ූ ෙ ේ ෛ ො ෝ ෞ ං ඃ ්'.split(' ').filter(Boolean),
+    extras: [],
+  },
+  khmer: {
+    id: 'khmer', name: 'Khmer consonants', dir: 'ltr',
+    intro: '33 consonants in two series: first-series letters carry an inherent “a”, second-series letters an inherent “o”, and the series changes how every following vowel sign is read.',
+    letters: abc('ក ka|ខ kha|គ ko|ឃ kho|ង ngo|ច ca|ឆ cha|ជ co|ឈ cho|ញ nho|ដ da|ឋ tha|ឌ do|ឍ tho|ណ na|ត ta|ថ tha|ទ to|ធ tho|ន no|ប ba|ផ pha|ព po|ភ pho|ម mo|យ yo|រ ro|ល lo|វ vo|ស sa|ហ ha|ឡ la|អ ʔa'),
+    signs: 'ា ិ ី ឹ ឺ ុ ូ ួ ើ ឿ ៀ េ ែ ៃ ោ ៅ ំ ះ ់ ៉ ៊ ្'.split(' ').filter(Boolean),
+    extras: [],
+  },
+  myanmar: {
+    id: 'myanmar', name: 'Myanmar (Burmese) consonants', dir: 'ltr',
+    intro: '33 consonants with an inherent “a”; vowels and tones are written with signs around the consonant, and medials (ျ ြ ွ ှ) add y, r, w or breathiness.',
+    letters: abc('က ka|ခ kha|ဂ ga|ဃ gha|င nga|စ sa|ဆ hsa|ဇ za|ဈ zha|ည nya|ဋ ta|ဌ hta|ဍ da|ဎ dha|ဏ na|တ ta|ထ hta|ဒ da|ဓ dha|န na|ပ pa|ဖ hpa|ဗ ba|ဘ ba|မ ma|ယ ya|ရ ya / ra|လ la|ဝ wa|သ tha|ဟ ha|ဠ la|အ a'),
+    signs: 'ာ ါ ိ ီ ု ူ ေ ဲ ံ ့ း ် ျ ြ ွ ှ'.split(' ').filter(Boolean),
+    extras: [],
+  },
+  ethiopic: {
+    id: 'ethiopic', name: 'Ethiopic (Ge’ez) syllabary', dir: 'ltr',
+    intro: 'Each sign is a consonant plus vowel. This module covers the 33 base (first-order) signs and the seven orders of ለ: lä, lu, li, la, le, lə, lo; every consonant changes shape the same way.',
+    letters: abc('ሀ hä|ለ lä|ሐ ḥä|መ mä|ሠ śä|ረ rä|ሰ sä|ሸ šä|ቀ qä|በ bä|ተ tä|ቸ čä|ኀ ḫä|ነ nä|ኘ ñä|አ ʾä|ከ kä|ኸ xä|ወ wä|ዐ ʿä|ዘ zä|ዠ žä|የ yä|ደ dä|ጀ ǧä|ገ gä|ጠ ṭä|ጨ č̣ä|ጰ p̣ä|ጸ ṣä|ፀ ṣ́ä|ፈ fä|ፐ pä|ሉ lu|ሊ li|ላ la|ሌ le|ል lə|ሎ lo'),
+    signs: ''.split(' ').filter(Boolean),
     extras: [],
   },
   latin: { id: 'latin', name: 'Latin alphabet', dir: 'ltr', intro: 'Latin-script languages: the script module focuses on language-specific letters and diacritics.', letters: [], extras: [] },
@@ -126,5 +227,6 @@ export const SCRIPTS = {
 /** Lowercase/base glyph for drills (Coptic & Greek pairs → lowercase). */
 export function drillGlyph(letter) {
   const chars = [...letter.g];
-  return chars.length >= 2 ? chars[1] : chars[0];
+  // Only true case pairs (Αα, Ⲁⲁ, Աա) are split; a base letter with a combining mark (য়, ড়) stays whole.
+  return chars.length === 2 && chars[0] !== chars[1] && chars[0].toLowerCase() === chars[1] ? chars[1] : letter.g;
 }

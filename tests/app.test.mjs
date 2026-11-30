@@ -143,3 +143,17 @@ test('C1 readiness is honest: authored courses complete, big corpora self-study,
   const small = Object.values(byId).find(l => l.pack && l.tier === 'corpus' && c1Readiness(l).bands.C1 === 0);
   assert.equal(c1Readiness(small).verdict, 'partial');
 });
+
+test('scripts: every non-Latin course has a letter module, and glyphs are drill-safe', async () => {
+  const { SCRIPTS, drillGlyph } = await import('../js/data/scripts.js');
+  const exempt = new Set(['latin', 'han']); // Chinese characters are taught through vocabulary, not an alphabet module
+  for (const c of Object.values(COURSES)) {
+    if (exempt.has(c.script)) continue;
+    assert.ok(SCRIPTS[c.script]?.letters.length, `${c.id}: no letter module for script ${c.script}`);
+  }
+  for (const [id, sc] of Object.entries(SCRIPTS)) for (const L of sc.letters) {
+    assert.ok(L.g && L.t, `${id}: letter without glyph or value`);
+    const d = drillGlyph(L);
+    assert.ok(d && !/^\p{M}/u.test(d), `${id}: drill glyph ${L.g} starts with a combining mark`);
+  }
+});

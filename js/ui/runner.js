@@ -4,7 +4,7 @@ import { grade, normalize, compareTranscript } from '../core/grading.js';
 import { smartGrade, checkResponse } from '../core/checker.js';
 import { speak, hasTTS, hasSR, recognize, recognizeLong, canRecord, startRecording, pauseStats, voiceFor } from '../core/speech.js';
 import { usedTargets, TYPES } from '../core/exercises.js';
-import { SCRIPTS } from '../data/scripts.js';
+import { SCRIPTS, drillGlyph } from '../data/scripts.js';
 import { L, S, store } from '../app.js';
 import { openTutor } from './tutor-panel.js';
 
@@ -23,7 +23,7 @@ export function charsFor(course) {
   if (EXTRA_CHARS[course.id]) return EXTRA_CHARS[course.id].split(' ');
   const sc = SCRIPTS[course.script];
   if (!sc || !sc.letters.length || course.script === 'hangul') return [];
-  const base = sc.letters.map(l => { const c = [...l.g]; return c.length >= 2 ? c[1] : c[0]; });
+  const base = [...sc.letters.map(drillGlyph), ...(sc.signs || [])];
   const extra = course.script === 'arabic' ? ['ء', 'أ', 'إ', 'آ', 'ة', 'ى', 'ئ', 'ؤ', 'ّ'] : course.script === 'hebrew' ? ['ך', 'ם', 'ן', 'ף', 'ץ'] : course.script === 'greek' ? ['ς', 'ά', 'έ', 'ή', 'ί', 'ό', 'ύ', 'ώ'] : course.script === 'coptic' ? ['̀', '̄'] : [];
   return [...base, ...extra];
 }
