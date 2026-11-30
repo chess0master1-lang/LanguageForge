@@ -41,7 +41,7 @@ export const CATALOG = [
   L('ary', 'Moroccan Darija', 'ary', 'Afro-Asiatic › Semitic', 'Morocco', 'arabic', 'dialect', { group: 'Arabic', tier: 'structured', course: 'ary', endonym: 'الدارجة', note: 'Urban central variety (Casablanca–Rabat). Written units currently reach B1; Tatoeba sentences continue after them.' }),
   L('aeb', 'Tunisian Arabic', 'aeb', 'Afro-Asiatic › Semitic', 'Tunisia', 'arabic', 'dialect', { group: 'Arabic', tier: 'structured', course: 'aeb', endonym: 'تونسي', note: 'Tunis variety. Written units currently reach B1.' }),
   L('arq', 'Algerian Arabic', 'arq', 'Afro-Asiatic › Semitic', 'Algeria', 'arabic', 'dialect', { group: 'Arabic' }),
-  L('apd', 'Sudanese Arabic', 'apd', 'Afro-Asiatic › Semitic', 'Sudan', 'arabic', 'dialect', { group: 'Arabic' }),
+  L('apd', 'Sudanese Arabic', 'apd', 'Afro-Asiatic › Semitic', 'Sudan', 'arabic', 'dialect', { group: 'Arabic', tier: 'structured', course: 'apd', endonym: 'سوداني', note: 'Khartoum variety. Written units cover A1–A2 essentials.' }),
   L('ayn', "Sanaani Arabic (Yemeni)", 'ayn', 'Afro-Asiatic › Semitic', 'Yemen', 'arabic', 'dialect', { group: 'Arabic' }),
   L('acq', "Ta'izzi-Adeni Arabic (Yemeni)", 'acq', 'Afro-Asiatic › Semitic', 'Yemen', 'arabic', 'dialect', { group: 'Arabic' }),
   L('ayl', 'Libyan Arabic', 'ayl', 'Afro-Asiatic › Semitic', 'Libya', 'arabic', 'dialect', { group: 'Arabic' }),
