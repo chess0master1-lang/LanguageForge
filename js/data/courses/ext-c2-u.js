@@ -1,0 +1,84 @@
+// C2 for Albanian (unit 11): the optative in blessings and set phrases, the admirative for hearsay and irony, gjoja and
+// sipas for distance, idioms and proverbs, and switching register. Authored for LanguageForge (original examples and
+// texts); pending native-speaker review.
+import { V } from './_make.js';
+
+const sq = {
+  units: [
+    { n: 11, level: 'C2', title: 'Nuance and style: wishes, distance and idioms', goal: 'Use blessings and wishes naturally, report and doubt claims, use idioms and proverbs, and write polished formal Albanian.', can: ['Use the optative in blessings and set phrases: Rrofsh!, Ju bëftë mirë!, qoftë … qoftë …', 'Report and doubt with the admirative, gjoja and sipas: ministri paska dhënë dorëheqjen; ai qenka gjeni!', 'Use idioms and proverbs such as me një gur dy zogj and Gjuha s’ka kockë, por kockën e thyen'] },
+  ],
+  vocab: [
+    V('me një gur dy zogj', 'two birds with one stone', 'phrase', 'idiom', 11), V('gjuha s’ka kockë, por kockën e thyen', 'words can hurt (proverb: the tongue has no bone, but it breaks bones)', 'phrase', 'idiom', 11),
+    V('ujku qimen e ndërron, por zakonin s’e harron', 'a leopard can’t change its spots (proverb: the wolf changes its fur, not its habits)', 'phrase', 'idiom', 11), V('me mish e me shpirt', 'heart and soul; wholeheartedly', 'phrase', 'idiom', 11),
+    V('punë e madhe', 'big deal (ironic)', 'phrase', 'idiom', 11, { reg: 'informal' }), V('mbaj gojën mbyllur', 'to keep one’s mouth shut', 'phrase', 'idiom', 11),
+    V('besa', 'word of honour; a sacred promise', 'n', 'idiom', 11, { gen: 'f' }), V('amanet', 'sacred trust; a last request', 'n', 'idiom', 11, { gen: 'm' }),
+    V('rrofsh', 'thank you (lit. may you live long)', 'phrase', 'idiom', 11), V('ju bëftë mirë', 'enjoy your meal (lit. may it do you good)', 'phrase', 'idiom', 11),
+    V('gjoja', 'supposedly; allegedly', 'adv', 'academic', 11), V('sipas', 'according to', 'prep', 'academic', 11),
+    V('me sa duket', 'apparently', 'phrase', 'academic', 11), V('pavarësisht nga', 'regardless of; despite', 'phrase', 'academic', 11, { reg: 'formal' }),
+    V('nga njëra anë', 'on the one hand', 'phrase', 'academic', 11), V('nga ana tjetër', 'on the other hand', 'phrase', 'academic', 11),
+    V('si rrjedhim', 'as a result; consequently', 'phrase', 'academic', 11, { reg: 'formal' }), V('gjithsesi', 'anyway; still; nevertheless', 'adv', 'academic', 11),
+    V('thashetheme', 'gossip; rumours (pl.)', 'n', 'academic', 11),
+  ],
+  grammar: [
+    { id: 'sq-c2-optative', u: 11, level: 'C2', title: 'The optative: blessings, curses and “whether … or …”', summary: 'The optative mood expresses wishes, blessings and curses: Rrofsh! (thanks; lit. may you live long), Ju bëftë mirë! (enjoy your meal), Paç fat! (good luck), U bëfsh njëqind vjeç! (may you live to a hundred). Its 3rd person qoftë also builds “whether … or …”: qoftë në qytet, qoftë në fshat.',
+      body: ['**Forms** add *-fsh* / *-ftë* (2nd / 3rd person singular) to the aorist stem: *rroj → rrofsh, rroftë*; *jam → qofsh, qoftë*; *kam → paç, pastë*; *bëj → bëfsh, bëftë*. The 2nd person plural ends in *-fshi*: *rrofshi*.',
+        '**Everyday blessings**: *Rrofsh!* / *Rrofshi!* (thanks!), *Të lumtë!* (well done!), *Ju bëftë mirë!* (enjoy your meal), *U bëfsh njëqind vjeç!* (on birthdays), *Paç fat!* (good luck!).',
+        '**Curses** use the same mood, so learners should recognise them: *Të marrtë djalli!* (the devil take you!). They are strong; use them only in jest with people you know well.',
+        '**qoftë … qoftë …** means “whether … or …” in formal writing: *Qoftë në qytet, qoftë në fshat, problemi është i njëjtë* (whether in town or in the village, the problem is the same).'],
+      examples: [['Rrofsh, më ndihmove shumë!', 'Thank you so much, you helped me a lot!'], ['Ju bëftë mirë! Faleminderit, gjithashtu!', 'Enjoy your meal! Thank you, same to you!'], ['Qoftë në qytet, qoftë në fshat, të rinjtë largohen.', 'Whether in town or in the village, young people are leaving.']],
+      drills: [{ p: 'Thanks (lit. may you live long), to one person: ___!', a: ['Rrofsh', 'rrofsh'] }, { p: '“Enjoy your meal”: Ju ___ mirë!', a: ['bëftë', 'befte'] }, { p: '“Good luck”: ___ fat!', a: ['Paç', 'paç', 'Pac'] }, { p: '“Whether in town or in the village”: ___ në qytet, qoftë në fshat', a: ['Qoftë', 'qoftë'] }],
+      mistakes: [{ wrong: 'Ju bën mirë! (wishing someone a good meal)', right: 'Ju bëftë mirë!', why: 'A wish needs the optative; bën is the indicative and states a fact (it does you good).' }] },
+    { id: 'sq-c2-distance', u: 11, level: 'C2', title: 'Distance and irony: the admirative in news, gjoja and sipas', summary: 'At C2 the admirative is used not only for surprise but to report what you have not witnessed: Ministri paska dhënë dorëheqjen (the minister has apparently resigned). With gjoja (supposedly) and sipas (according to) a writer keeps a claim at arm’s length; with irony the admirative signals disbelief: Ai qenka gjeni! (so he’s a genius, is he!).',
+      body: ['**Forms**: present admirative = shortened participle + *-ka*: *qenë → qenka*, *pasur → paska*, *ardhur → ardhka*, *punuar → punuaka*; the 3rd person plural adds *-n*: *qenkan*. Perfect admirative = *paska / qenka* + participle: *paska dhënë*, *qenka larguar*.',
+        '**Reporting**: the admirative presents information as discovered or heard, not witnessed: *Sipas medias, ministri paska dhënë dorëheqjen* (according to the media, the minister has apparently resigned).',
+        '**gjoja** (supposedly) and **me sa duket** (apparently) add distance with the ordinary indicative: *Ai gjoja është i sëmurë* (he’s supposedly ill).',
+        '**Irony**: *Ai qenka gjeni!* (so he’s a genius, is he!), *Paske mësuar të gatuash!* (well, look at you, you’ve learned to cook!).'],
+      examples: [['Sipas medias, ministri paska dhënë dorëheqjen.', 'According to the media, the minister has apparently resigned.'], ['Ai gjoja është i sëmurë, por e pashë në plazh.', 'He’s supposedly ill, but I saw him at the beach.'], ['Ai qenka gjeni!', 'So he’s a genius, is he!']],
+      drills: [{ p: 'Admirative present of jam (he): Ai ___ gjeni!', a: ['qenka'] }, { p: 'Admirative perfect, “has apparently resigned”: ministri ___ dhënë dorëheqjen', a: ['paska'] }, { p: '“Supposedly”: Ai ___ është i sëmurë', a: ['gjoja'] }, { p: '“According to the media”: ___ medias', a: ['Sipas', 'sipas'] }],
+      mistakes: [{ wrong: 'Ai qenka gjeni! (meant as a sincere compliment)', right: 'Ai është gjeni!', why: 'With a claim you sincerely accept, the admirative sounds surprised or ironic; use the indicative.' }] },
+  ],
+  dialogues: [
+    { level: 'C2', title: 'Kushëriri me fat', lines: [
+      ['A', 'E dëgjove? Kushëriri ynë gjoja paska fituar lotarinë!', 'Did you hear? Our cousin has supposedly won the lottery!'],
+      ['B', 'Punë e madhe! Luan çdo javë prej njëzet vjetësh. Ai qenka gjeni!', 'Big deal! He’s played every week for twenty years. So he’s a genius, is he!'],
+      ['A', 'Mos u tall. Sipas tezes, me paratë do t’u blejë një shtëpi prindërve.', 'Don’t mock. According to our aunt, he’s going to buy his parents a house with the money.'],
+      ['B', 'Rroftë! Me një gur dy zogj: u pasurua dhe u bë djalë i mirë.', 'Good for him! Two birds with one stone: he got rich and became a good son.'],
+      ['A', 'Gjithsesi, mos ia përmend kur të vijë. Gjuha s’ka kockë, por kockën e thyen.', 'Anyway, don’t mention it when he comes. Words can hurt.'],
+      ['B', 'Mirë, do ta mbaj gojën mbyllur. Por po të më ftojë për darkë, s’do ta refuzoj!', 'Fine, I’ll keep my mouth shut. But if he invites me to dinner, I won’t say no!']],
+      qs: [{ q: 'What is the rumour about the cousin?', a: ['he won the lottery'] }, { q: 'Why is B sarcastic?', a: ['he has played every week for twenty years'] }, { q: 'What will the cousin do with the money, according to the aunt?', a: ['buy his parents a house'] }, { q: 'What does A ask B to do?', a: ['not mention it when he comes', 'keep quiet'] }] },
+  ],
+  scenarios: [
+    { title: 'Debat televiziv: pse largohen të rinjtë?', level: 'C2', setting: 'A TV debate in Tirana about why so many young people emigrate.', goal: 'Argue with evidence, answer a claim you doubt, propose a solution and close politely.',
+      turns: [
+        { bot: ['Pse largohen kaq shumë të rinj nga vendi?', 'Why are so many young people leaving the country?'], kw: [['nga njëra anë', 'pagat', 'nga ana tjetër', 'besimin']], model: ['Nga njëra anë, pagat janë të ulëta. Nga ana tjetër, shumë të rinj kanë humbur besimin se gjërat do të ndryshojnë.', 'On the one hand, wages are low. On the other hand, many young people have lost faith that things will change.'] },
+        { bot: ['Por gjoja ekonomia po rritet çdo vit.', 'But supposedly the economy is growing every year.'], kw: [['pavarësisht nga', 'sipas', 'rritja', 'xhepat']], model: ['Pavarësisht nga shifrat, rritja nuk ndihet në xhepat e njerëzve. Sipas shumë familjeve, jetesa po shtrenjtohet.', 'Whatever the figures say, the growth isn’t felt in people’s pockets. According to many families, the cost of living is rising.'] },
+        { bot: ['Çfarë propozoni konkretisht?', 'What exactly do you propose?'], kw: [['propozoj', 'bursa', 'si rrjedhim', 'kthehen']], model: ['Propozoj bursa për ata që studiojnë jashtë dhe kthehen për të punuar këtu. Si rrjedhim, vendi do të fitojë në vend që të humbasë.', 'I propose scholarships for those who study abroad and come back to work here. As a result, the country would gain instead of losing.'] },
+        { bot: ['Faleminderit për pjesëmarrjen.', 'Thank you for taking part.'], kw: [['faleminderit', 'rrofshi', 'shpresoj', 'qëndruar']], model: ['Faleminderit, rrofshi! Shpresoj që të rinjtë të gjejnë arsye për të qëndruar.', 'Thank you very much! I hope young people find reasons to stay.'] },
+      ] },
+  ],
+  texts: [
+    { title: 'Një kafe, dy orë', level: 'C2', kind: 'Column', source: 'Original (LanguageForge)', license: 'Original work',
+      paras: [['Kush vjen për herë të parë në Tiranë, habitet: kafenetë qenkan plot në çdo orë të ditës.', 'Anyone who comes to Tirana for the first time is surprised: the cafés, it turns out, are full at every hour of the day.'],
+        ['Për shqiptarin, kafeja nuk është pije, por ritual. “Të pimë një kafe?” do të thotë: “Kam kohë për ty.” Një kafe zgjat lehtë dy orë.', 'For Albanians, coffee is not a drink but a ritual. “Shall we have a coffee?” means: “I have time for you.” One coffee easily lasts two hours.'],
+        ['Të huajt shpesh pyesin: “Po kur punojnë këta njerëz?” Pyetja është e drejtë. Nga njëra anë, shumë marrëveshje bëhen pikërisht në kafe. Nga ana tjetër, kafeja shpesh fsheh papunësinë.', 'Foreigners often ask: “But when do these people work?” It is a fair question. On the one hand, many deals are made precisely in cafés. On the other hand, the café often hides unemployment.'],
+        ['Gjithsesi, do të ishte gabim ta shohësh kafenë vetëm si humbje kohe. Aty lindin miqësi, projekte e madje edhe parti politike.', 'Still, it would be wrong to see the café only as a waste of time. Friendships, projects and even political parties are born there.'],
+        ['Pra, herën tjetër kur dikush t’ju ftojë për kafe, mos e shikoni orën. Shikoni njeriun.', 'So next time someone invites you for coffee, don’t look at your watch. Look at the person.']],
+      qs: [{ q: 'What surprises first-time visitors to Tirana?', a: ['the cafés are full at every hour'] }, { q: 'What does “Shall we have a coffee?” really mean?', a: ['I have time for you'] }, { q: 'What two sides of café culture does the writer describe?', a: ['deals are made there, but it also hides unemployment'] }, { q: 'What is the writer’s advice?', a: ['don’t look at your watch, look at the person'] }] },
+    { title: 'Besa', level: 'C2', kind: 'Short fiction', source: 'Original (LanguageForge)', license: 'Original work',
+      paras: [['Gjyshi im kishte vetëm një pasuri: fjalën e dhënë. “Burri e mban fjalën,” thoshte, “edhe kur i kushton.”', 'My grandfather had only one treasure: his given word. “A man keeps his word,” he used to say, “even when it costs him.”'],
+        ['Një dimër, fqinji i kërkoi hua disa dele për të kaluar vitin. Gjyshi ia dha pa letër, pa dëshmitarë, vetëm me një shtrëngim dore.', 'One winter the neighbour asked to borrow some sheep to get through the year. Grandfather gave them to him without paper, without witnesses, with only a handshake.'],
+        ['Kaluan vite. Fqinji vdiq, dhe të gjithë menduan se delet ishin humbur përgjithmonë.', 'Years passed. The neighbour died, and everyone thought the sheep were lost for ever.'],
+        ['Por një mëngjes, i biri i fqinjit trokiti në derë me një tufë dele. “Babai më la amanet,” tha. “Besa nuk vdes.”', 'But one morning the neighbour’s son knocked at the door with a flock of sheep. “My father left it to me as a sacred trust,” he said. “A promise does not die.”']],
+      qs: [{ q: 'What was the grandfather’s only treasure?', a: ['his given word'] }, { q: 'How did he lend the sheep?', a: ['without paper or witnesses, with a handshake'] }, { q: 'What did everyone think after the neighbour died?', a: ['the sheep were lost for ever'] }, { q: 'Why did the son return the sheep?', a: ['his father left it to him as a sacred trust', 'besa does not die'] }] },
+  ],
+  writing: [
+    { id: 'sq-c2-column', level: 'C2', prompt: 'Write a short column (150–200 words): is it better to study abroad or at home?', sub: 'Weigh both sides (nga njëra anë / nga ana tjetër), report a view with sipas or gjoja, use an idiom or proverb, and end with a clear position.', use: ['nga njëra anë', 'nga ana tjetër', 'sipas', 'gjithsesi'],
+      model: ['Çdo verë, mijëra maturantë shqiptarë përballen me të njëjtën pyetje: të studiojnë jashtë apo në atdhe? Sipas shumë prindërve, një diplomë e huaj hap më shumë dyer. Nga njëra anë, kjo është e vërtetë: universitetet e mëdha ofrojnë laboratorë, biblioteka dhe kontakte që këtu mungojnë. Për më tepër, studenti mëson një gjuhë të huaj dhe bëhet më i pavarur. Nga ana tjetër, studimet jashtë kushtojnë shtrenjtë, dhe shumë të rinj nuk kthehen më. Si rrjedhim, vendi humbet pikërisht ata që do ta ndryshonin. Gjithsesi, nuk mendoj se zgjedhja duhet të jetë bardhë e zi. Një vit shkëmbimi jashtë, gjatë studimeve në atdhe, mund t’i bashkojë të dyja anët. Kështu, me një gur vriten dy zogj: studenti e njeh botën, por rrënjët i mbeten këtu.',
+        'Every summer, thousands of Albanian school-leavers face the same question: study abroad or at home? According to many parents, a foreign degree opens more doors. On the one hand, this is true: big universities offer laboratories, libraries and contacts that are missing here. Moreover, the student learns a foreign language and becomes more independent. On the other hand, studying abroad is expensive, and many young people never come back. As a result, the country loses precisely those who would change it. Still, I don’t think the choice has to be black and white. An exchange year abroad, during studies at home, can bring the two sides together. That way two birds are killed with one stone: the student gets to know the world, but their roots stay here.'] },
+    { id: 'sq-c2-registers', level: 'C2', prompt: 'Write the same news twice (about 80 words each): a formal notice from the municipality, then a message to a friend.', sub: 'Rruga e Durrësit is closed to traffic from 1 to 5 December for asphalting; buses go via Rruga e Kavajës. Version 1 is formal (Njoftim, ju njofton se, si rrjedhim, kërkojmë ndjesë); version 2 is informal, with the admirative and gjoja. Keep the facts identical.', use: ['si rrjedhim', 'gjithsesi', 'gjoja'],
+      model: ['1) Njoftim: Bashkia ju njofton se Rruga e Durrësit do të mbyllet për qarkullim nga data 1 deri më 5 dhjetor, për shkak të punimeve për asfaltimin. Si rrjedhim, autobusët do të kalojnë përmes Rrugës së Kavajës. Kërkojmë ndjesë për shqetësimin dhe ju falënderojmë për mirëkuptimin. Bashkia  2) Ç’kemi! E ke dëgjuar? Rrugën e Durrësit e mbyllkan nga 1 deri më 5 dhjetor, gjoja për asfaltim. Si rrjedhim, autobusi do të shkojë nga Rruga e Kavajës dhe unë do të vonohem çdo ditë. Gjithsesi, po të jetë vërtet asfalt i ri, s’ankohem. Shihemi për kafe?',
+        '1) Notice: The Municipality informs you that Rruga e Durrësit will be closed to traffic from 1 to 5 December for asphalting works. As a result, buses will run via Rruga e Kavajës. We apologise for the disruption and thank you for your understanding. The Municipality  2) What’s up! Have you heard? Apparently they’re closing Rruga e Durrësit from 1 to 5 December, supposedly for asphalting. So the bus will go via Rruga e Kavajës and I’ll be late every day. Still, if it really is new asphalt, I won’t complain. Coffee sometime?'] },
+  ],
+};
+
+export const EXT_C2_U = { sq };
