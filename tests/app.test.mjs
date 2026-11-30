@@ -157,3 +157,27 @@ test('scripts: every non-Latin course has a letter module, and glyphs are drill-
     assert.ok(d && !/^\p{M}/u.test(d), `${id}: drill glyph ${L.g} starts with a combining mark`);
   }
 });
+
+test('C2 courses are complete: grammar with drills, dialogue, role-play, two readings, two writing tasks', () => {
+  const c2 = Object.values(COURSES).filter(c => c.units.some(u => u.level === 'C2' && u.n < 100));
+  assert.ok(c2.length >= 60, `C2 courses: ${c2.length}`);
+  for (const c of c2) {
+    const lv = x => x.level === 'C2';
+    const g = c.grammar.filter(lv);
+    assert.ok(g.length >= 2 && g.every(x => (x.drills || []).length && (x.mistakes || []).length), `${c.id}: C2 grammar with drills and mistakes`);
+    assert.ok(c.dialogues.some(lv), `${c.id}: C2 dialogue`);
+    assert.ok((c.scenarios || []).some(lv), `${c.id}: C2 role-play`);
+    assert.ok((c.texts || []).filter(lv).length >= 2, `${c.id}: two C2 readings`);
+    assert.ok((c.writing || []).filter(lv).length >= 2, `${c.id}: two C2 writing tasks`);
+    assert.ok(c.vocab.filter(v => v.lvl === 'C2').length >= 10, `${c.id}: C2 vocabulary`);
+  }
+});
+
+test('C2 classics: public-domain texts carry a source, a licence and questions', () => {
+  for (const c of Object.values(COURSES)) for (const t of c.texts || []) {
+    if (!/public domain/i.test(t.license || '')) continue;
+    assert.ok((t.source || '').length > 10, `${c.id} ${t.title}: source names the work`);
+    if (t.level === 'C2') assert.ok((t.qs || []).length >= 3, `${c.id} ${t.title}: questions`);
+    assert.ok(t.paras.every(p => p.length >= 2 && p[0] && p[p.length - 1]), `${c.id} ${t.title}: every line has a translation`);
+  }
+});
