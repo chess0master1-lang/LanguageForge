@@ -2,7 +2,7 @@
 
 A personal, evidence-informed language education platform that runs entirely in the browser and installs on iPhone, iPad and desktop as a Progressive Web App.
 
-- **299 studiable languages:** 9 authored full courses (Spanish, French, Egyptian Arabic, MSA, Levantine, Bohairic & Sahidic Coptic, Italian, Portuguese), 6 authored core courses (Syriac, Ancient Greek, Biblical Hebrew, Russian, Japanese, Korean), and sentence courses for 284 more languages built from Tatoeba — plus a 344-entry library with honest support labels.
+- **313 studiable languages:** 9 authored full courses (Spanish, French, Egyptian Arabic, MSA, Levantine, Bohairic & Sahidic Coptic, Italian, Portuguese), 6 authored core courses (Syriac, Ancient Greek, Biblical Hebrew, Russian, Japanese, Korean), and sentence courses for ~285 more languages built from Tatoeba, Coptic SCRIPTORIUM and public-domain scripture, plus 13 sub-varieties via a related course — in a 344-entry library with honest support labels (31 still await reliable open data).
 - **Advanced Lab (B2→C2):** authentic Wikipedia reading in any language with Wiktionary tap-to-define, C-tests, summary writing and a reading-volume log.
 - FSRS spaced repetition, adaptive placement, personalised timelines, daily lessons balanced across Nation's Four Strands, unlimited practice, grammar academy, immersion reader, pronunciation lab, comparison lab, analytics with uncertainty.
 - Local-first and offline. No account, no server, no recurring costs. Optional AI tutor uses **your own** Anthropic API key.
