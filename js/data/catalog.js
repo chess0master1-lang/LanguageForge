@@ -72,7 +72,7 @@ export const CATALOG = [
   L('hbo', 'Biblical Hebrew', 'hbo', 'Afro-Asiatic › Semitic', 'Levant', 'hebrew', 'classical', { tier: 'starter', course: 'hbo' }),
   L('lat', 'Latin', 'lat', 'Indo-European › Italic', 'Europe', 'latin', 'classical', { tier: 'structured', course: 'lat' }),
   L('lat-eccl', 'Ecclesiastical Latin', 'lat', 'Indo-European › Italic', 'Catholic Church', 'latin', 'liturgical'),
-  L('san', 'Sanskrit', 'san', 'Indo-European › Indo-Aryan', 'South Asia', 'devanagari', 'classical'),
+  L('san', 'Sanskrit', 'san', 'Indo-European › Indo-Aryan', 'South Asia', 'devanagari', 'classical', { tier: 'structured', course: 'san', endonym: 'संस्कृतम्' }),
   L('ang', 'Old English', 'ang', 'Indo-European › Germanic', 'England', 'latin', 'historical'),
   L('akk', 'Akkadian', 'akk', 'Afro-Asiatic › Semitic', 'Mesopotamia', 'cuneiform', 'historical'),
   L('sux', 'Sumerian', 'sux', 'Isolate', 'Mesopotamia', 'cuneiform', 'historical'),
