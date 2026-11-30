@@ -1,0 +1,80 @@
+// C2 for Cantonese (unit 11): sentence-final particles for nuance, slang and idioms, Hong Kong code-mixing, and formal
+// written Chinese for letters. Lines carry Jyutping like the rest of the course.
+// Authored for LanguageForge (original examples and texts); pending native-speaker review.
+import { V } from './_make.js';
+
+const yue = {
+  units: [
+    { n: 11, level: 'C2', title: 'Particles, slang and register', goal: 'Shade meaning with sentence-final particles, use slang and code-mixing naturally, and switch to written Chinese for formal letters.', can: ['Use sentence-final particles for nuance: 喎, 咩, 囉, 嘛, 㗎, 咋', 'Use slang and idioms: 炒魷魚, 放飛機, 擺烏龍, 食死貓, 水過鴨背', 'Write formal complaints in written Chinese: 敬啟者, 本人, 貴公司, 懇請, 此致'] },
+  ],
+  vocab: [
+    V('炒魷魚', 'to be fired (lit. to fry squid)', 'phrase', 'idiom', 11, { tr: 'caau2 jau4 jyu2', reg: 'informal' }), V('放飛機', 'to stand someone up (lit. to fly a plane)', 'phrase', 'idiom', 11, { tr: 'fong3 fei1 gei1', reg: 'informal' }),
+    V('食檸檬', 'to be turned down (lit. to eat a lemon)', 'phrase', 'idiom', 11, { tr: 'sik6 ning4 mung1', reg: 'informal' }), V('擺烏龍', 'to make a silly mistake; a mix-up', 'phrase', 'idiom', 11, { tr: 'baai2 wu1 lung2' }),
+    V('食死貓', 'to take the blame unfairly (lit. to eat a dead cat)', 'phrase', 'idiom', 11, { tr: 'sik6 sei2 maau1', reg: 'informal' }), V('水過鴨背', 'in one ear and out the other (lit. water over a duck’s back)', 'phrase', 'idiom', 11, { tr: 'seoi2 gwo3 aap3 bui3' }),
+    V('講真', 'honestly; to be honest', 'phrase', 'opinion', 11, { tr: 'gong2 zan1' }), V('喎', 'particle: reporting what was said; mild surprise', 'part', 'opinion', 11, { tr: 'wo3' }),
+    V('咩', 'particle: surprised question (really?)', 'part', 'opinion', 11, { tr: 'me1' }), V('囉', 'particle: obviousness; resignation', 'part', 'opinion', 11, { tr: 'lo1' }),
+    V('咋', 'particle: only; just', 'part', 'opinion', 11, { tr: 'zaa3' }), V('敬啟者', 'Dear Sir or Madam (formal letter opening)', 'phrase', 'academic', 11, { tr: 'ging3 kai2 ze2', reg: 'formal' }),
+    V('此致', 'closing formula of a formal letter (followed by the recipient)', 'phrase', 'academic', 11, { tr: 'ci2 zi3', reg: 'formal' }),
+  ],
+  grammar: [
+    { id: 'yue-c2-particles', u: 11, level: 'C2', title: 'Sentence-final particles for nuance', summary: 'Cantonese colours almost every spoken sentence with a final particle: 喎 (reporting or noticing), 咩 (surprised question), 囉 (obviousness, resignation), 嘛 (as you know), 㗎 (explaining, asserting), 咋 (only). Choosing the right one is a C2 skill.',
+      body: ['**喎 wo3** reports what someone said or marks something just noticed: *佢話唔嚟喎* (he says he’s not coming), *好靚喎!* (oh, that’s pretty!).',
+        '**咩 me1** turns a statement into a surprised question: *你唔知咩?* (you didn’t know?!). **㗎 gaa3** explains or insists: *佢係老師嚟㗎* (he IS a teacher, you know).',
+        '**囉 lo1** marks the obvious or resignation: *唔得就算囉* (if not, so be it). **嘛 maa3** = as you know: *我講咗俾你聽嘛* (I told you, didn’t I). **咋 zaa3** = only: *三蚊咋!* (only three dollars!).',
+        'Particles combine: *㗎嘛 gaa3 maa3*, *㗎喎 gaa3 wo3*. Formal written Chinese drops them all.'],
+      examples: [['佢話今日唔嚟喎。', 'keoi5 waa6 gam1 jat6 m4 lei4 wo3. — He says he isn’t coming today (so I heard).'], ['你唔知咩？我講咗俾你聽㗎嘛。', 'nei5 m4 zi1 me1? ngo5 gong2 zo2 bei2 nei5 teng1 gaa3 maa3. — You didn’t know? I told you, didn’t I.'], ['唔得就算囉。', 'm4 dak1 zau6 syun3 lo1. — If it doesn’t work, so be it.'], ['三蚊咋！', 'saam1 man1 zaa3! — Only three dollars!']],
+      drills: [{ p: 'Reporting: 佢話唔嚟___。', a: ['喎', 'wo3', 'wo'] }, { p: 'Surprised question: 你唔知___？', a: ['咩', 'me1', 'me'] }, { p: 'Only three dollars: 三蚊___！', a: ['咋', 'zaa3', 'zaa'] }, { p: 'So be it: 唔得就算___。', a: ['囉', 'lo1', 'lo'] }],
+      mistakes: [{ wrong: '佢話唔嚟咩。(meaning “he says he isn’t coming”)', right: '佢話唔嚟喎。', why: '*咩* makes a surprised question; to report what someone said, use *喎*.' }] },
+    { id: 'yue-c2-slang', u: 11, level: 'C2', title: 'Slang, code-mixing and formal written Chinese', summary: 'Hong Kong Cantonese is rich in slang (炒魷魚, 放飛機, 擺烏龍, 食死貓) and mixes in English words (present, check, deadline). Formal letters switch completely to written Chinese: 敬啟者, 本人, 貴公司, 懇請, 此致.',
+      body: ['**Slang**: *炒魷魚* (to be fired), *放飛機* (to stand someone up), *食檸檬* (to be turned down), *擺烏龍* (a silly mix-up), *食死貓* (to take the blame unfairly), *水過鴨背* (in one ear, out the other).',
+        '**Code-mixing**: English verbs and nouns slot into Cantonese grammar: *聽日要present*, *check晒啲email*, *個deadline好趕*. It is normal in offices and among young people, but not in formal writing.',
+        '**Formal written Chinese** (書面語) for letters: *敬啟者* (Dear Sir or Madam), *本人* (I), *貴公司* (your company), *惟* (however), *懇請* (I earnestly request), *此致* + recipient. Spoken words such as 咗, 嘢, 佢哋 and all particles are replaced.'],
+      examples: [['佢遲到三次，結果俾老闆炒咗魷魚。', 'keoi5 ci4 dou3 saam1 ci3, git3 gwo2 bei2 lou5 baan2 caau2 zo2 jau4 jyu2. — He was late three times and ended up getting fired by the boss.'], ['我聽日要present，今晚要check晒啲slides。', 'ngo5 ting1 jat6 jiu3 present, gam1 maan5 jiu3 check saai3 di1 slides. — I have to present tomorrow, so tonight I need to check all the slides.'], ['敬啟者：本人現就上月賬單一事提出投訴。', 'ging3 kai2 ze2: bun2 jan4 jin6 zau6 soeng6 jyut6 zoeng3 daan1 jat1 si6 tai4 ceot1 tau4 sou3. — Dear Sir or Madam, I hereby lodge a complaint regarding last month’s bill.']],
+      drills: [{ p: 'Got fired: 俾老闆炒咗___', a: ['魷魚', 'jau4 jyu2', 'jauyu'] }, { p: 'Stood me up: 佢放我___', a: ['飛機', 'fei1 gei1', 'feigei'] }, { p: 'Formal letter opening: ___：', a: ['敬啟者', 'ging3 kai2 ze2'] }, { p: 'Took the blame unfairly: 食___', a: ['死貓', 'sei2 maau1'] }],
+      mistakes: [{ wrong: '敬啟者：你哋寄錯咗嘢俾我喎。', right: '敬啟者：貴公司寄錯貨品予本人。', why: 'Formal letters use written Chinese; spoken words and particles such as 咗, 嘢 and 喎 do not belong there.' }] },
+  ],
+  dialogues: [
+    { level: 'C2', title: '飲茶', lines: [
+      ['A', '聽講阿明俾公司炒咗魷魚喎。', 'teng1 gong2 aa3 ming4 bei2 gung1 si1 caau2 zo2 jau4 jyu2 wo3. — I hear Ming got fired by his company.'],
+      ['B', '吓？唔係掛！佢咁勤力㗎。', 'haa2? m4 hai6 gwaa3! keoi5 gam3 kan4 lik6 gaa3. — What? Surely not! He’s so hard-working.'],
+      ['A', '講真，佢係食死貓。個項目擺烏龍，其實係經理嘅錯。', 'gong2 zan1, keoi5 hai6 sik6 sei2 maau1. go3 hong6 muk6 baai2 wu1 lung2, kei4 sat6 hai6 ging1 lei5 ge3 co3. — Honestly, he took the blame. The project mix-up was actually the manager’s fault.'],
+      ['B', '咁佢點算呀？', 'gam2 keoi5 dim2 syun3 aa3? — So what’s he going to do?'],
+      ['A', '佢話休息下先，去旅行囉。', 'keoi5 waa6 jau1 sik1 haa5 sin1, heoi3 leoi5 hang4 lo1. — He says he’ll take a break first and go travelling, that’s all.'],
+      ['B', '都好嘅。下次飲茶叫埋佢，唔好俾佢放我哋飛機就得。', 'dou1 hou2 ge3. haa6 ci3 jam2 caa4 giu3 maai4 keoi5, m4 hou2 bei2 keoi5 fong3 ngo5 dei6 fei1 gei1 zau6 dak1. — That’s not bad either. Invite him to yum cha next time; just don’t let him stand us up.']],
+      qs: [{ q: 'What happened to Ming?', a: ['he was fired'] }, { q: 'Whose fault was the mix-up really?', a: ['the manager’s'] }, { q: 'What does "食死貓" mean here?', a: ['he took the blame unfairly'] }, { q: 'What is B’s condition?', a: ['that he doesn’t stand them up'] }] },
+  ],
+  scenarios: [
+    { title: 'A leak from upstairs', level: 'C2', setting: 'The management office of a residential building in Hong Kong. Water has been leaking into your bathroom from the flat upstairs for two weeks.', goal: 'Be polite but firm, keep a neutral register and get the office to act.',
+      turns: [
+        { bot: ['你好，有咩可以幫到你？', 'nei5 hou2, jau5 me1 ho2 ji5 bong1 dou2 nei5? — Hello, how can I help you?'], kw: [['漏水', '樓上', '禮拜', '浴室', 'lau6 seoi2']], model: ['你好。我屋企浴室天花漏水，已經兩個禮拜，應該係樓上啲水管有問題。', 'nei5 hou2. ngo5 uk1 kei2 juk6 sat1 tin1 faa1 lau6 seoi2, ji5 ging1 loeng5 go3 lai5 baai3, jing1 goi1 hai6 lau4 soeng6 di1 seoi2 gun2 jau5 man6 tai4. — Hello. My bathroom ceiling has been leaking for two weeks; it must be a pipe problem upstairs.'] },
+        { bot: ['我哋都話咗俾樓上知㗎喇。', 'ngo5 dei6 dou1 waa6 zo2 bei2 lau4 soeng6 zi1 gaa3 laa3. — We’ve already told the people upstairs.'], kw: [['明白', '但係', '講真', '冇人']], model: ['明白，但係講真，到而家都冇人嚟睇過。', 'ming4 baak6, daan6 hai6 gong2 zan1, dou3 ji4 gaa1 dou1 mou5 jan4 lei4 tai2 gwo3. — I understand, but honestly, nobody has come to look so far.'] },
+        { bot: ['咁你想我哋點做？', 'gam2 nei5 soeng2 ngo5 dei6 dim2 zou6? — So what would you like us to do?'], kw: [['師傅', '聽日', '安排', '書面', '投訴']], model: ['可唔可以聽日安排師傅上去檢查？我亦會寫封書面投訴俾管理處。', 'ho2 m4 ho2 ji5 ting1 jat6 on1 paai4 si1 fu2 soeng5 heoi3 gim2 caa4? ngo5 jik6 wui5 se2 fung1 syu1 min6 tau4 sou3 bei2 gun2 lei5 cyu3. — Could you arrange for a technician to go up and check tomorrow? I’ll also send a written complaint to the management office.'] },
+        { bot: ['好，我哋聽日朝早安排。', 'hou2, ngo5 dei6 ting1 jat6 ziu1 zou2 on1 paai4. — All right, we’ll arrange it tomorrow morning.'], kw: [['唔該', '多謝', '麻煩晒']], model: ['唔該晒，麻煩晒你。', 'm4 goi1 saai3, maa4 faan4 saai3 nei5. — Thanks so much, sorry for all the trouble.'] },
+      ] },
+  ],
+  texts: [
+    { title: '茶餐廳', level: 'C2', kind: 'Column', source: 'Original (LanguageForge)', license: 'Original work',
+      paras: [['香港人嘅生活節奏快到不得了，但係喺茶餐廳，你會發覺時間有另一種計法。', 'hoeng1 gong2 jan4 ge3 sang1 wut6 zit3 zau3 faai3 dou3 bat1 dak1 liu5, daan6 hai6 hai2 caa4 caan1 teng1, nei5 wui5 faat3 gok3 si4 gaan3 jau5 ling6 jat1 zung2 gai3 faat3. — Hong Kong life moves incredibly fast, but in a cha chaan teng you find that time is counted differently.'],
+        ['伙計落單快過你諗嘢：「凍檸茶少甜，走冰！」佢哋有自己一套暗語，外人聽到一頭霧水。', 'fo2 gai3 lok6 daan1 faai3 gwo3 nei5 nam2 je5: "dung3 ning4 caa4 siu2 tim4, zau2 bing1!" keoi5 dei6 jau5 zi6 gei2 jat1 tou3 am3 jyu5, ngoi6 jan4 teng1 dou2 jat1 tau4 mou6 seoi2. — The waiters take your order faster than you can think: "Iced lemon tea, less sweet, no ice!" They have their own code, and outsiders are left completely baffled.'],
+        ['有人話茶餐廳又嘈又迫，服務態度麻麻。講真，佢哋都冇講錯。', 'jau5 jan4 waa6 caa4 caan1 teng1 jau6 cou4 jau6 bik1, fuk6 mou6 taai3 dou6 maa4 maa2. gong2 zan1, keoi5 dei6 dou1 mou5 gong2 co3. — Some say cha chaan tengs are noisy and cramped and the service is so-so. Honestly, they’re not wrong.'],
+        ['但係喺呢度，老闆同地盤工人食同一碟乾炒牛河，冇人理你係邊個。呢種平等，喺香港好少見。', 'daan6 hai6 hai2 ni1 dou6, lou5 baan2 tung4 dei6 pun2 gung1 jan4 sik6 tung4 jat1 dip6 gon1 caau2 ngau4 ho2, mou5 jan4 lei5 nei5 hai6 bin1 go3. ni1 zung2 ping4 dang2, hai2 hoeng1 gong2 hou2 siu2 gin3. — But here the boss and the construction worker eat the same plate of dry-fried beef noodles, and nobody cares who you are. That kind of equality is rare in Hong Kong.'],
+        ['我寫呢篇文嘅時候，伙計問咗三次我仲要唔要嘢。佢嘅意思係：埋單啦。', 'ngo5 se2 ni1 pin1 man2 ge3 si4 hau6, fo2 gai3 man6 zo2 saam1 ci3 ngo5 zung6 jiu3 m4 jiu3 je5. keoi5 ge3 ji3 si1 hai6: maai4 daan1 laa1. — While I was writing this piece, the waiter asked me three times whether I wanted anything else. What he meant was: pay the bill, please.']],
+      qs: [{ q: 'What does "走冰" mean?', a: ['no ice'] }, { q: 'What criticisms are mentioned?', a: ['noisy, cramped and so-so service'] }, { q: 'What does the writer value in cha chaan tengs?', a: ['equality', 'everyone eats the same food'] }, { q: 'What did the waiter really mean?', a: ['pay the bill', 'time to leave'] }] },
+    { title: '叮叮', level: 'C2', kind: 'Short fiction', source: 'Original (LanguageForge)', license: 'Original work',
+      paras: [['婆婆每日坐叮叮去街市，坐咗五十年，永遠坐上層第一排。', 'po4 po2 mui5 jat6 co5 ding1 ding1 heoi3 gaai1 si5, co5 zo2 ng5 sap6 nin4, wing5 jyun5 co5 soeng6 cang4 dai6 jat1 paai4. — Grandma took the tram to the market every day for fifty years, always in the front row of the upper deck.'],
+        ['我哋叫佢搭地鐵，快啲嘛。佢話：「快去邊度呀？」', 'ngo5 dei6 giu3 keoi5 daap3 dei6 tit3, faai3 di1 maa3. keoi5 waa6: "faai3 heoi3 bin1 dou6 aa3?" — We told her to take the MTR, since it’s faster. She said: "Faster to go where?"'],
+        ['婆婆走咗之後，有一日我搭叮叮，上層第一排啱啱空出嚟。', 'po4 po2 zau2 zo2 zi1 hau6, jau5 jat1 jat6 ngo5 daap3 ding1 ding1, soeng6 cang4 dai6 jat1 paai4 ngaam1 ngaam1 hung1 ceot1 lei4. — After Grandma passed away, one day I took the tram, and the front row of the upper deck had just become free.'],
+        ['我坐低，望住窗外啲招牌慢慢退後，第一次明白佢講乜：唔係每樣嘢都要趕。', 'ngo5 co5 dai1, mong6 zyu6 coeng1 ngoi6 di1 ziu1 paai4 maan6 maan2 teoi3 hau6, dai6 jat1 ci3 ming4 baak6 keoi5 gong2 mat1: m4 hai6 mui5 joeng6 je5 dou1 jiu3 gon2. — I sat down, watched the shop signs outside slowly slip backwards, and for the first time understood what she meant: not everything has to be rushed.']],
+      qs: [{ q: 'Where did Grandma always sit?', a: ['the front row of the upper deck'] }, { q: 'Why didn’t she take the MTR?', a: ['she saw no need to hurry', 'faster to go where?'] }, { q: 'What does "走咗" mean here?', a: ['passed away', 'died'] }, { q: 'What did the narrator understand?', a: ['not everything has to be rushed'] }] },
+  ],
+  writing: [
+    { id: 'yue-c2-column', level: 'C2', prompt: 'Write a column (400–600 characters) in spoken Cantonese about an everyday habit in Hong Kong or your own city, with humour.', sub: 'Use sentence-final particles (喎, 咩, 囉, 嘛, 㗎), at least two slang idioms (炒魷魚, 放飛機, 擺烏龍, 食死貓), some natural code-mixing and a punchline.', use: ['講真', '擺烏龍', '放飛機', '水過鴨背'],
+      model: ['香港人最鍾意做嘅運動，唔係行山，係排隊。新餐廳開張排，限量波鞋排，連派免費口罩都排到轉角。講真，有時連排咩都唔知，見到條龍咪排先囉。外國朋友覺得好奇怪：「你哋唔驚浪費時間咩？」但係佢哋唔明，排隊喺香港係一種信任。條龍越長，啲嘢一定越好食，呢個係常識嘛。當然，都有擺烏龍嘅時候。有次我同朋友排咗兩個鐘，排到先發覺原來係人哋拍廣告。我朋友即刻話要走，話我成日放佢飛機，今次輪到佢放我。我同佢講咗幾多次唔好咁衝動，佢都係水過鴨背。結果我自己一個排完，攞咗一包試食餅乾。好食㗎，不過唔值兩個鐘囉。',
+        'The favourite sport of Hong Kong people isn’t hiking; it’s queueing. People queue when a new restaurant opens, for limited-edition trainers, and even free face masks draw a queue round the corner. Honestly, sometimes you don’t even know what you’re queueing for; you see a line and you join it first. Foreign friends find it very strange: "Aren’t you afraid of wasting time?" But they don’t understand that in Hong Kong queueing is a form of trust. The longer the line, the better the food must be; that’s common sense, isn’t it. Of course, there are mix-ups too. Once a friend and I queued for two hours and only at the front discovered that someone was filming an advert. My friend immediately said he was leaving, that I always stand him up and that this time it was his turn to stand me up. I’ve told him many times not to be so impulsive, but it goes in one ear and out the other. In the end I finished the queue on my own and got a packet of sample biscuits. They were tasty, but not worth two hours.'] },
+    { id: 'yue-c2-register', level: 'C2', prompt: 'Write the same complaint twice: a voice-message text to a friend in spoken Cantonese (about 150 characters), then a formal complaint letter in written Chinese (about 200 characters) to an online shop.', sub: 'You received the wrong phone model and the shop has ignored you for a week. Version 1 uses spoken Cantonese with particles (喎, 囉, 㗎); version 2 uses written Chinese (敬啟者, 本人, 貴公司, 懇請, 此致). Keep the facts identical.', use: ['擺烏龍', '敬啟者', '此致'],
+      model: ['1) 嘩，真係激死！我喺網上買部新手機，佢寄錯型號嚟喎：我要黑色嗰隻，佢寄咗白色嘅舊款。我send咗三個email，成個禮拜都冇人覆。擺烏龍唔緊要，但係唔理人就過分囉。我今晚寫封正式投訴信俾佢哋。 2) 敬啟者：本人於本月三日在貴公司網店訂購黑色新款手機一部（訂單編號：58214），惟收到之貨品為白色舊款，與訂單不符。本人已先後三次以電郵聯絡貴公司，惟一星期以來未獲任何回覆。懇請貴公司盡快更換正確貨品，並就延誤作出解釋。此致 貴公司客戶服務部',
+        '1) Wow, I’m furious! I bought a new phone online and they sent the wrong model: I wanted the black one, they sent an old white model. I’ve sent three emails and nobody has replied all week. A mix-up is fine, but ignoring people is going too far. I’m writing them a formal complaint letter tonight. 2) Dear Sir or Madam, On the 3rd of this month I ordered a new black mobile phone from your company’s online shop (order no. 58214); however, the item received was an old white model, which does not match the order. I have contacted your company three times by email but in a week have received no reply. I earnestly request that you replace the item with the correct one as soon as possible and explain the delay. Yours faithfully, to the Customer Service Department'] },
+  ],
+};
+
+export const EXT_C2_O = { yue };
