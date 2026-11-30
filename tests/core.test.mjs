@@ -328,3 +328,16 @@ test('store: every renamed course id points at a real catalog entry', async () =
   const { byId } = await import('../js/data/catalog.js');
   for (const [from, to] of Object.entries(RENAMED_COURSES)) assert.ok(byId[to] && byId[to].tier === 'structured', `${from} → ${to} has no structured course`);
 });
+
+test('exercises: distractors match the answer in kind and length', async () => {
+  const { pickDistractors } = await import('../js/core/exercises.js');
+  const target = { id: 'w1', g: 'hello', pos: 'interj' };
+  const items = [target, { id: 'w2', g: 'thank you', pos: 'interj' }, { id: 's1', g: 'He is leaving for Leningrad tonight.', sentence: true }, { id: 's2', g: 'Don’t talk to me about that, please.', sentence: true },
+    { id: 'w3', g: 'house', pos: 'n' }, { id: 'w4', g: 'book', pos: 'n' }, { id: 'w5', g: 'water', pos: 'n' }];
+  for (let i = 0; i < 20; i++) {
+    const d = pickDistractors(items, target, Math.random, 3, { tiers: [x => !x.sentence && x.pos === target.pos, x => !x.sentence] });
+    assert.equal(d.length, 3);
+    assert.ok(d.every(x => !x.sentence), 'no sentence distractors for a word while words are available');
+    assert.equal(new Set(d.map(x => x.g)).size, 3);
+  }
+});

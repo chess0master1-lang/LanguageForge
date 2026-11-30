@@ -65,14 +65,27 @@ export function fmtMorph(morph, max = 6) {
   return morph.filter(w => w[1].length > 1 || w[1][0]?.[1]).slice(0, max).map(([surf, parts]) => `${surf} = ${parts.map(([f, lem, pos]) => `${f} (${pos}${lem ? `, ${lem}` : ''})`).join(' + ')}`).join('; ');
 }
 
+// Distractors that look like the answer: same kind (word vs sentence), same part of speech when possible,
+// and a similar length, so the right option cannot be spotted by its shape alone.
+export function pickDistractors(items, target, rnd = Math.random, n = 3, { text = x => x.g, tiers = [] } = {}) {
+  const goal = (text(target) || '').length;
+  const seen = new Set([text(target)]);
+  const out = [];
+  for (const ok of [...tiers, () => true]) {
+    if (out.length >= n) break;
+    const cand = items.filter(x => x !== target && x.id !== target.id && ok(x) && !seen.has(text(x)));
+    const near = shuffle(cand, rnd).sort((a, b) => Math.abs((text(a) || '').length - goal) - Math.abs((text(b) || '').length - goal)).slice(0, 10);
+    for (const x of shuffle(near, rnd)) { if (out.length >= n) break; if (seen.has(text(x))) continue; seen.add(text(x)); out.push(x); }
+  }
+  return out;
+}
+
 function sentenceExercise2(course, v, card, stage, { rnd = Math.random, tts = false, forceType = null }) {
   const morph = fmtMorph(v.morph);
   const base = { courseId: course.id, level: lvl(v.lvl), cardId: cardId(course.id, 'v', v.id), cardKind: 'v', cardRef: v.id, item: v, audioUrl: audioUrlOf(v), credit: audioCredit(v) || (v.src ? `Source: ${v.src} · Coptic SCRIPTORIUM` : null), explain: `Translation${v.en.length > 1 ? 's' : ''}: ${v.en.join(' · ')}${v.alts?.length ? ` — also accepted: ${v.alts.join(' / ')}` : ''}${morph ? ` · Word structure: ${morph}` : ''}` };
   const hasAudio = !!base.audioUrl || tts;
   const toks = sentTokens(course, v.t);
-  const sameBand = course.vocab.filter(x => x.sentence && x.lvl === v.lvl && x.id !== v.id);
-  const pool = (sameBand.length >= 3 ? sameBand : course.vocab.filter(x => x.id !== v.id && x.sentence));
-  const distract = shuffle(pool, rnd).slice(0, 3);
+  const distract = pickDistractors(course.vocab, v, rnd, 3, { text: x => x.en?.[0] ?? x.g, tiers: [x => x.sentence && x.lvl === v.lvl, x => x.sentence] });
   let type = forceType;
   if (!type || ['recognize', 'cloze'].includes(type) && toks.length < 3) {
     const opts = stage === 0 ? ['choose'] : stage === 1 ? [toks.length >= 3 && toks.length <= 12 ? 'order' : 'choosetl', 'choosetl']
@@ -113,8 +126,7 @@ export function vocabExercise(course, v, card, { rnd = Math.random, tts = false,
   const stage = masteryStage(card);
   if (v.sentence) return sentenceExercise2(course, v, card, stage, { rnd, tts, forceType });
   const base = { courseId: course.id, level: lvl(v.lvl), cardId: cardId(course.id, 'v', v.id), cardKind: 'v', cardRef: v.id, item: v, explain: v.note || '' };
-  const pool = course.vocab.filter(x => x.id !== v.id && x.pos === v.pos && x.g !== v.g);
-  const distract = shuffle(pool.length >= 3 ? pool : course.vocab.filter(x => x.id !== v.id), rnd).slice(0, 3);
+  const distract = pickDistractors(course.vocab, v, rnd, 3, { tiers: [x => !x.sentence && x.pos === v.pos, x => !x.sentence] });
   const exHas = v.ex && v.ex[0] && v.ex[0].includes(v.t.replace(/^(el|la|los|las|le|l'|un|una|il|lo|o|a) /, ''));
   let type = forceType;
   if (!type) {
