@@ -112,11 +112,13 @@ for fname in sorted(os.listdir(os.path.join(SRC, 'sent'))):
         else: band = 'C1'
         pools[band].append(sid)
     chosen = []
+    # Large corpora get bigger packs, weighted toward the advanced bands.
+    quota = {'A1': 900, 'A2': 1500, 'B1': 2000, 'B2': 2000, 'C1': 1600} if len(links) >= 50000 else QUOTA
     for b in BANDS:
         pool = pools[b]
         rnd.shuffle(pool)
         pool.sort(key=lambda s: 0 if s in audio else 1)  # prefer native audio, stable within groups
-        for sid in pool[:QUOTA[b]]:
+        for sid in pool[:quota[b]]:
             chosen.append((b, sid))
     rows = []
     for b, sid in chosen:

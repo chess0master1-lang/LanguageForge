@@ -8,15 +8,15 @@
 "script": "cyrillic",
 "dir": "ltr",
 "totalPairs": 718748,
-"audioCount": 4000,
+"audioCount": 7544,
 "bands": {
 "A1": 900,
-"A2": 900,
-"B1": 900,
-"B2": 800,
-"C1": 500
+"A2": 1500,
+"B1": 2000,
+"B2": 2000,
+"C1": 1600
 },
-"selected": 4000
+"selected": 8000
 },
 {
 "code": "tur",
@@ -27,12 +27,12 @@
 "audioCount": 141,
 "bands": {
 "A1": 900,
-"A2": 900,
-"B1": 900,
-"B2": 800,
-"C1": 500
+"A2": 1500,
+"B1": 2000,
+"B2": 2000,
+"C1": 1600
 },
-"selected": 4000
+"selected": 8000
 },
 {
 "code": "ita",
@@ -43,12 +43,12 @@
 "audioCount": 1591,
 "bands": {
 "A1": 900,
-"A2": 900,
-"B1": 900,
-"B2": 800,
-"C1": 500
+"A2": 1500,
+"B1": 2000,
+"B2": 2000,
+"C1": 1600
 },
-"selected": 4000
+"selected": 8000
 },
 {
 "code": "deu",
@@ -56,15 +56,15 @@
 "script": "latin",
 "dir": "ltr",
 "totalPairs": 498483,
-"audioCount": 4000,
+"audioCount": 7981,
 "bands": {
 "A1": 900,
-"A2": 900,
-"B1": 900,
-"B2": 800,
-"C1": 500
+"A2": 1500,
+"B1": 2000,
+"B2": 2000,
+"C1": 1600
 },
-"selected": 4000
+"selected": 8000
 },
 {
 "code": "epo",
@@ -72,15 +72,15 @@
 "script": "latin",
 "dir": "ltr",
 "totalPairs": 391116,
-"audioCount": 4000,
+"audioCount": 8000,
 "bands": {
 "A1": 900,
-"A2": 900,
-"B1": 900,
-"B2": 800,
-"C1": 500
+"A2": 1500,
+"B1": 2000,
+"B2": 2000,
+"C1": 1600
 },
-"selected": 4000
+"selected": 8000
 },
 {
 "code": "fra",
@@ -88,15 +88,15 @@
 "script": "latin",
 "dir": "ltr",
 "totalPairs": 380716,
-"audioCount": 4000,
+"audioCount": 6269,
 "bands": {
 "A1": 900,
-"A2": 900,
-"B1": 900,
-"B2": 800,
-"C1": 500
+"A2": 1500,
+"B1": 2000,
+"B2": 2000,
+"C1": 1600
 },
-"selected": 4000
+"selected": 8000
 },
 {
 "code": "ber",
@@ -104,15 +104,15 @@
 "script": "latin",
 "dir": "ltr",
 "totalPairs": 332368,
-"audioCount": 2879,
+"audioCount": 4100,
 "bands": {
 "A1": 900,
-"A2": 900,
-"B1": 900,
-"B2": 800,
-"C1": 500
+"A2": 1500,
+"B1": 2000,
+"B2": 2000,
+"C1": 1600
 },
-"selected": 4000
+"selected": 8000
 },
 {
 "code": "por",
@@ -120,15 +120,15 @@
 "script": "latin",
 "dir": "ltr",
 "totalPairs": 281624,
-"audioCount": 4000,
+"audioCount": 6566,
 "bands": {
 "A1": 900,
-"A2": 900,
-"B1": 900,
-"B2": 800,
-"C1": 500
+"A2": 1500,
+"B1": 2000,
+"B2": 2000,
+"C1": 1600
 },
-"selected": 4000
+"selected": 8000
 },
 {
 "code": "spa",
@@ -136,15 +136,15 @@
 "script": "latin",
 "dir": "ltr",
 "totalPairs": 262010,
-"audioCount": 4000,
+"audioCount": 8000,
 "bands": {
 "A1": 900,
-"A2": 900,
-"B1": 900,
-"B2": 800,
-"C1": 500
+"A2": 1500,
+"B1": 2000,
+"B2": 2000,
+"C1": 1600
 },
-"selected": 4000
+"selected": 8000
 },
 {
 "code": "jpn",
@@ -155,12 +155,12 @@
 "audioCount": 1294,
 "bands": {
 "A1": 900,
-"A2": 900,
-"B1": 900,
-"B2": 800,
-"C1": 500
+"A2": 1500,
+"B1": 2000,
+"B2": 2000,
+"C1": 1600
 },
-"selected": 4000
+"selected": 8000
 },
 {
 "code": "ukr",
@@ -171,12 +171,12 @@
 "audioCount": 22,
 "bands": {
 "A1": 900,
-"A2": 900,
-"B1": 900,
-"B2": 800,
-"C1": 500
+"A2": 1500,
+"B1": 2000,
+"B2": 2000,
+"C1": 1600
 },
-"selected": 4000
+"selected": 8000
 },
 {
 "code": "heb",
@@ -187,12 +187,12 @@
 "audioCount": 19,
 "bands": {
 "A1": 900,
-"A2": 900,
-"B1": 900,
-"B2": 800,
-"C1": 500
+"A2": 1500,
+"B1": 2000,
+"B2": 2000,
+"C1": 1600
 },
-"selected": 4000
+"selected": 8000
 },
 {
 "code": "hun",
@@ -200,15 +200,15 @@
 "script": "latin",
 "dir": "ltr",
 "totalPairs": 171059,
-"audioCount": 3534,
+"audioCount": 4770,
 "bands": {
 "A1": 900,
-"A2": 900,
-"B1": 900,
-"B2": 800,
-"C1": 500
+"A2": 1500,
+"B1": 2000,
+"B2": 2000,
+"C1": 1600
 },
-"selected": 4000
+"selected": 8000
 },
 {
 "code": "nld",
@@ -216,15 +216,15 @@
 "script": "latin",
 "dir": "ltr",
 "totalPairs": 148695,
-"audioCount": 4000,
+"audioCount": 5812,
 "bands": {
 "A1": 900,
-"A2": 900,
-"B1": 900,
-"B2": 800,
-"C1": 500
+"A2": 1500,
+"B1": 2000,
+"B2": 2000,
+"C1": 1600
 },
-"selected": 4000
+"selected": 8000
 },
 {
 "code": "kab",
@@ -232,15 +232,15 @@
 "script": "latin",
 "dir": "ltr",
 "totalPairs": 129302,
-"audioCount": 4000,
+"audioCount": 8000,
 "bands": {
 "A1": 900,
-"A2": 900,
-"B1": 900,
-"B2": 800,
-"C1": 500
+"A2": 1500,
+"B1": 2000,
+"B2": 2000,
+"C1": 1600
 },
-"selected": 4000
+"selected": 8000
 },
 {
 "code": "fin",
@@ -248,15 +248,15 @@
 "script": "latin",
 "dir": "ltr",
 "totalPairs": 96711,
-"audioCount": 3241,
+"audioCount": 4086,
 "bands": {
 "A1": 900,
-"A2": 900,
-"B1": 900,
-"B2": 800,
-"C1": 500
+"A2": 1500,
+"B1": 2000,
+"B2": 2000,
+"C1": 1600
 },
-"selected": 4000
+"selected": 8000
 },
 {
 "code": "mar",
@@ -267,12 +267,12 @@
 "audioCount": 1833,
 "bands": {
 "A1": 900,
-"A2": 900,
-"B1": 900,
-"B2": 800,
-"C1": 500
+"A2": 1500,
+"B1": 2000,
+"B2": 2000,
+"C1": 1600
 },
-"selected": 4000
+"selected": 8000
 },
 {
 "code": "pol",
@@ -280,15 +280,15 @@
 "script": "latin",
 "dir": "ltr",
 "totalPairs": 78635,
-"audioCount": 3417,
+"audioCount": 3456,
 "bands": {
 "A1": 900,
-"A2": 900,
-"B1": 900,
-"B2": 800,
-"C1": 500
+"A2": 1500,
+"B1": 2000,
+"B2": 2000,
+"C1": 1600
 },
-"selected": 4000
+"selected": 8000
 },
 {
 "code": "mkd",
@@ -299,12 +299,12 @@
 "audioCount": 0,
 "bands": {
 "A1": 900,
-"A2": 900,
-"B1": 900,
-"B2": 800,
-"C1": 500
+"A2": 1500,
+"B1": 2000,
+"B2": 2000,
+"C1": 1600
 },
-"selected": 4000
+"selected": 8000
 },
 {
 "code": "ces",
@@ -315,12 +315,12 @@
 "audioCount": 265,
 "bands": {
 "A1": 900,
-"A2": 900,
-"B1": 900,
-"B2": 800,
-"C1": 500
+"A2": 1500,
+"B1": 2000,
+"B2": 2000,
+"C1": 1600
 },
-"selected": 4000
+"selected": 8000
 },
 {
 "code": "cmn",
@@ -331,12 +331,12 @@
 "audioCount": 59,
 "bands": {
 "A1": 900,
-"A2": 900,
-"B1": 900,
-"B2": 800,
+"A2": 1500,
+"B1": 2000,
+"B2": 1289,
 "C1": 481
 },
-"selected": 3981
+"selected": 6170
 },
 {
 "code": "ara",
