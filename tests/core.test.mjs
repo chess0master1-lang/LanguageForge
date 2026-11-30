@@ -363,3 +363,18 @@ test('C2: authored writing tasks are well formed and reach learners with a model
   assert.equal(talk.seconds, 150);
   assert.ok(talk.rubric && talk.rubric.length >= 4);
 });
+
+test('writing: target phrases count when inflected, but unrelated words do not', async () => {
+  const { usedTargets } = await import('../js/core/exercises.js');
+  const { normalize } = await import('../js/core/grading.js');
+  const norm = s => normalize(s, 'latin');
+  const t = ['no dar abasto', 'echar balones fuera', 'tomar el pelo', 'paliar', 'verosímil'].map(x => ({ t: x }));
+  const r = usedTargets('En taquilla no daban abasto y la chica estaba echando balones fuera. Me tomó un poco el pelo.', t, norm);
+  const used = Object.fromEntries(r.map(x => [x.v.t, x.used]));
+  assert.equal(used['no dar abasto'], true);
+  assert.equal(used['echar balones fuera'], true);
+  assert.equal(used['tomar el pelo'], true);
+  assert.equal(used.paliar, false);
+  assert.equal(used['verosímil'], false);
+  assert.equal(usedTargets('我觉得这个观点不无道理。', [{ t: '不无' }], s => s)[0].used, true);
+});

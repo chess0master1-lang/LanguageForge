@@ -365,9 +365,34 @@ export function pictureExercise(course, rnd = Math.random) {
 export function hash(s) { let h = 2166136261; for (const ch of String(s)) { h ^= ch.codePointAt(0); h = Math.imul(h, 16777619); } return (h >>> 0).toString(36); }
 
 /** Check which target words a free-writing answer actually used (real, not simulated, feedback). */
+// Did the learner use each target word or phrase? Exact matches count, and so do inflected forms: every word of
+// the target may appear with a different ending (daban abasto for no dar abasto), in order, with at most two
+// words in between (me tomó el pelo). Scripts written without spaces keep plain substring matching.
+const NO_SPACES = /[฀-໿က-႟ក-៿぀-ヿ㐀-鿿가-힯]/;
+const stemOf = w => w.length <= 4 ? w.slice(0, Math.max(2, w.length - 1)) : w.slice(0, Math.ceil(w.length * 0.6));
 export function usedTargets(text, targets, normalizeFn) {
   const n = normalizeFn(text);
-  return targets.map(v => { const core = normalizeFn(v.t.replace(/^(el|la|los|las|le|l'|un|une|una|il|lo|o|a) /, '')); return { v, used: !!core && n.includes(core) }; });
+  const toks = n.split(/[^\p{L}\p{M}\p{N}'’-]+/u).filter(Boolean);
+  const inflected = core => {
+    const words = core.split(/\s+/).filter(Boolean);
+    if (!words.length || NO_SPACES.test(core)) return false;
+    const stems = words.map(stemOf);
+    for (let i = 0; i < toks.length; i++) {
+      if (!toks[i].startsWith(stems[0])) continue;
+      let pos = i, ok = true;
+      for (let k = 1; k < stems.length && ok; k++) {
+        let found = -1;
+        for (let j = pos + 1; j <= pos + 3 && j < toks.length; j++) if (toks[j].startsWith(stems[k])) { found = j; break; }
+        if (found < 0) ok = false; else pos = found;
+      }
+      if (ok) return true;
+    }
+    return false;
+  };
+  return targets.map(v => {
+    const core = normalizeFn(String(v.t).replace(/^-/, '').replace(/^(el|la|los|las|le|l'|un|une|una|il|lo|o|a|å|at|to) /, ''));
+    return { v, used: !!core && (n.includes(core) || inflected(core)) };
+  });
 }
 
 export { alternatives };
