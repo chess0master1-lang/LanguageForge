@@ -96,6 +96,8 @@ export const CATALOG = [
   L('pap', 'Papiamento', 'pap', 'Creole › Iberian-based', 'Curaçao, Aruba, Bonaire', 'latin', 'living', { tier: 'structured', course: 'pap', endonym: 'Papiamentu' }),
   L('jam', 'Jamaican Patois', 'jam', 'Creole › English-based', 'Jamaica', 'latin', 'living', { tier: 'structured', course: 'jam', endonym: 'Patwa' }),
   L('mfe', 'Mauritian Creole', 'mfe', 'Creole › French-based', 'Mauritius', 'latin', 'living', { tier: 'structured', course: 'mfe', endonym: 'Kreol Morisien' }),
+  L('gcf', 'Antillean Creole', 'gcf', 'Creole › French-based', 'Guadeloupe, Martinique', 'latin', 'living', { tier: 'structured', course: 'gcf', endonym: 'Kréyòl' }),
+  L('kri', 'Krio', 'kri', 'Creole › English-based', 'Sierra Leone', 'latin', 'living', { tier: 'structured', course: 'kri', endonym: 'Krio' }),
   L('it', 'Italian', 'ita', 'Indo-European › Romance', 'Italy', 'latin', 'living', { tier: 'structured', course: 'it', endonym: 'italiano' }),
   L('pt', 'Portuguese', 'por', 'Indo-European › Romance', 'Brazil, Portugal, Africa', 'latin', 'living', { tier: 'structured', course: 'pt', endonym: 'português' }),
   L('gl', 'Galician', 'glg', 'Indo-European › Romance', 'Galicia (Spain)', 'latin', 'living', { endonym: 'galego' , tier: 'structured', course: 'gl' }),
