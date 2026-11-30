@@ -92,6 +92,8 @@ export const CATALOG = [
   L('es', 'Spanish', 'spa', 'Indo-European › Romance', 'Spain, the Americas', 'latin', 'living', { tier: 'structured', course: 'es', endonym: 'español' }),
   L('fr', 'French', 'fra', 'Indo-European › Romance', 'France, Canada, Africa', 'latin', 'living', { tier: 'structured', course: 'fr', endonym: 'français' }),
   L('ht', 'Haitian Creole', 'hat', 'Creole › French-based', 'Haiti', 'latin', 'living', { endonym: 'Kreyòl ayisyen' , tier: 'structured', course: 'ht' }),
+  L('pcm', 'Nigerian Pidgin', 'pcm', 'Creole › English-based', 'Nigeria', 'latin', 'living', { tier: 'structured', course: 'pcm', endonym: 'Naijá' }),
+  L('pap', 'Papiamento', 'pap', 'Creole › Iberian-based', 'Curaçao, Aruba, Bonaire', 'latin', 'living', { tier: 'structured', course: 'pap', endonym: 'Papiamentu' }),
   L('it', 'Italian', 'ita', 'Indo-European › Romance', 'Italy', 'latin', 'living', { tier: 'structured', course: 'it', endonym: 'italiano' }),
   L('pt', 'Portuguese', 'por', 'Indo-European › Romance', 'Brazil, Portugal, Africa', 'latin', 'living', { tier: 'structured', course: 'pt', endonym: 'português' }),
   L('gl', 'Galician', 'glg', 'Indo-European › Romance', 'Galicia (Spain)', 'latin', 'living', { endonym: 'galego' , tier: 'structured', course: 'gl' }),
