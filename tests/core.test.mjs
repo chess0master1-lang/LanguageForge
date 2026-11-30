@@ -323,6 +323,15 @@ test('lessons: reading and listening input stays near the learner’s level (no 
   }
 });
 
+test('practice: a chosen maximum level applies to sentences and readings, not only words', async () => {
+  const X = await import('../js/core/exercises.js');
+  const lvOf = new Map(X.sentencePool(COURSES.es).map(x => [x.t, x.lvl]));
+  const g = practiceGenerator(defaultState(), COURSES.es, { type: 'translate', level: 1, rnd: rng(9) });
+  for (let i = 0; i < 25; i++) { const l = lvOf.get(g().answer[0]); assert.ok(l == null || l <= 1, `sentence level ${l} above A1`); }
+  const c = practiceGenerator(defaultState(), COURSES.es, { type: 'comprehension', level: 2, rnd: rng(9) });
+  for (let i = 0; i < 10; i++) assert.ok(c(), 'comprehension items still come');
+});
+
 test('speaking at C2: one line of the course’s C2 reading to recite, without a review card', async () => {
   for (const id of ['es', 'ja', 'arb']) {
     const c = COURSES[id]; const s = defaultState(); ensureCourse(s, id);

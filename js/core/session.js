@@ -317,7 +317,10 @@ export function practiceGenerator(state, course, { type = 'mixed', cat = '', gra
   const opts = { tts, rnd };
   let vocab = course.vocab.filter(v => (!cat || v.cat === cat) && (!reg || v.reg === reg || (reg === 'idiom' && v.cat === 'idiom') || (reg === 'slang' && v.cat === 'slang')) && (level == null || levelIndex(v.lvl) <= level + 0.5));
   if (!vocab.length) vocab = course.vocab;
-  const pool = X.sentencePool(course).filter(s => level == null || true);
+  // A chosen maximum level applies to sentences and readings as well as words (falling back to everything if too few).
+  const upTo = (arr, lv) => { if (level == null) return arr; const f = arr.filter(x => { const l = lv(x); return l == null || l <= level + 0.5; }); return f.length >= 5 ? f : arr; };
+  const pool = upTo(X.sentencePool(course), s => s.lvl);
+  const readings = upTo([...course.dialogues.map(d => [d, 'dialogue']), ...course.texts.map(t => [t, 'text'])].filter(([d]) => d.qs?.length), ([d]) => levelIndex(d.level));
   const grammars = course.grammar.filter(g => !grammarId || g.id === grammarId);
   const letters = SCRIPTS[course.script]?.letters || [];
   const verbs = course.verbs;
@@ -338,7 +341,7 @@ export function practiceGenerator(state, course, { type = 'mixed', cat = '', gra
     conj: () => { if (!verbs.length) return null; const v = pick(verbs); const t = pick(Object.keys(v.tenses)); return X.conjugationExercise(course, v, t, Math.floor(rnd() * v.tenses[t].length)); },
     letter: () => letters.length && course.script !== 'latin' ? X.letterExercise(course, Math.floor(rnd() * letters.length), rnd() < 0.5 ? 'letter' : 'letterpick', opts) : null,
     minimal: () => { const s = course.sounds.filter(x => x.pairs?.length); if (!tts || !s.length) return null; const so = pick(s); return X.minimalPairExercise(course, so, Math.floor(rnd() * so.pairs.length), rnd); },
-    comprehension: () => { const items = [...course.dialogues.map(d => [d, 'dialogue']), ...course.texts.map(t => [t, 'text'])].filter(([d]) => d.qs?.length); if (!items.length) return null; const [d, k] = pick(items); return pick(X.comprehensionExercises(course, d, k)); },
+    comprehension: () => { if (!readings.length) return null; const [d, k] = pick(readings); return pick(X.comprehensionExercises(course, d, k)); },
     freewrite: () => X.freeWriteExercise(course, level ?? 1, rnd),
     picture: () => X.pictureExercise(course, rnd),
     dialect: () => { if (!pair) return null; const rows = pair.vocab(); if (!rows.length) return null; return X.dialectExercise(pair, pick(rows), pair.aName, pair.bName, rnd); },
