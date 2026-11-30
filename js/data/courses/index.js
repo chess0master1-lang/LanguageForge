@@ -20,6 +20,8 @@ import c_vi from './vi.js';
 import c_fa from './fa.js';
 import c_uk from './uk.js';
 import c_sw from './sw.js';
+import c_sv from './sv.js';
+import c_ro from './ro.js';
 import { makeCourse } from './_make.js';
 import { EXT_MODERN } from './ext-modern.js';
 import { EXT_SEMITIC } from './ext-semitic.js';
@@ -53,7 +55,7 @@ export function extend(course, x) {
   });
 }
 
-const BASE = [c_sw, c_uk, c_fa, c_vi, c_id, c_ur, c_bn, c_hi, es, fr, de, zh, tr, nl, pl, el, arz, arb, apc, copBoh, copSah, it, pt, syc, grc, hbo, ru, ja, ko];
+const BASE = [c_ro, c_sv, c_sw, c_uk, c_fa, c_vi, c_id, c_ur, c_bn, c_hi, es, fr, de, zh, tr, nl, pl, el, arz, arb, apc, copBoh, copSah, it, pt, syc, grc, hbo, ru, ja, ko];
 export const COURSES = Object.fromEntries(BASE.map(c => [c.id, [EXT[c.id], EXT_ADVANCED[c.id], EXT_C1[c.id], EXT_CJK_RU[c.id], EXT_RU_ARZ_C1[c.id], EXT_C1B[c.id], EXT_JA_KO_C1[c.id], EXT_APC_C1[c.id], EXT_SPEAKING[c.id], EXT_SPEAKING2[c.id], EXT_SPEAKING3[c.id]].reduce((acc, x) => extend(acc, x), c)]));
 export const getCourse = id => COURSES[id] || null;
 export { LEVELS, TEXT_LEVELS, levelIndex, lookupWord } from './_make.js';
