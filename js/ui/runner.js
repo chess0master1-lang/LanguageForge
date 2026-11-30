@@ -1,6 +1,7 @@
 // Exercise runner: renders one exercise at a time, grades input, shows feedback, and reports results.
 import { html, raw, esc, icon, tl, shuffle } from '../lib/dom.js';
 import { grade, normalize, compareTranscript } from '../core/grading.js';
+import { smartGrade } from '../core/checker.js';
 import { speak, hasTTS, hasSR, recognize, canRecord, startRecording, voiceFor } from '../core/speech.js';
 import { usedTargets, TYPES } from '../core/exercises.js';
 import { SCRIPTS } from '../data/scripts.js';
@@ -225,12 +226,12 @@ export function createRunner(el, o) {
     if (answered) return;
     if (ex.input === 'order') {
       const given = [...el.querySelectorAll('#line .tok')].map(b => b.textContent.trim()).join(ex.joiner ?? ' ');
-      return submit({ ...grade(given, ex.answer, { mode: 'target', script: course.script }), given });
+      return submit({ ...smartGrade(given, ex, course), given });
     }
     if (ex.input === 'long') return checkLong();
     const given = el.querySelector('#ans')?.value || '';
     if (!given.trim()) { el.querySelector('#ans')?.focus(); return; }
-    const r = grade(given, ex.answer, { mode: ex.mode, script: course.script, articles: course.articles });
+    const r = smartGrade(given, ex, course);
     submit({ ...r, given });
   }
 
@@ -313,9 +314,9 @@ export function createRunner(el, o) {
     const ms = performance.now() - itemStart;
     current.given = r.given ?? current.given;
     const ok = r.verdict === 'correct' || r.verdict === 'accent' || r.verdict === 'close';
-    const res = { ex, ok, verdict: r.verdict, given: current.given, expected: r.expected || ex.answer?.[0], ms, hinted, self: r.self, noSkill: r.noSkill };
+    const res = { ex, ok, verdict: r.verdict, given: current.given, expected: r.expected || ex.answer?.[0], ms, hinted, self: r.self, noSkill: r.noSkill, category: r.category };
     results.push(res);
-    o.onAnswer?.(ex, { verdict: r.verdict, hinted, ms, self: r.self, noSkill: r.noSkill });
+    o.onAnswer?.(ex, { verdict: r.verdict, hinted, ms, self: r.self, noSkill: r.noSkill, category: r.category, given: current.given });
     const inp = el.querySelector('#ans'); if (inp) inp.readOnly = true;
     if (!r.selfRated || r.long) {
       const cls = r.verdict === 'correct' ? 'ok' : ok ? 'meh' : 'no';
@@ -325,6 +326,7 @@ export function createRunner(el, o) {
       const fb = el.querySelector('#fb');
       if (fb && !r.long) fb.innerHTML = html`<div class="feedback ${cls}">${icon(ok ? 'check' : 'x', 22)}<div class="body">
         <strong>${head}.</strong> ${r.note || ''}
+        ${r.diff && r.diff.some(d => d.kind !== 'ok') ? html`<div class="diff" dir="${course.dir}" lang="${course.bcp47}" aria-label="Your answer, word by word">${r.diff.map(d => html`<span class="dw dw-${d.kind}" title="${d.kind === 'missing' ? 'missing' : d.fix ? `→ ${d.fix}` : d.kind}">${d.t}</span> `)}</div>` : ''}
         ${showExp && expectedText && ex.mode !== 'open' ? html`<div class="exp">${ex.mode === 'gloss' ? expectedText : tl(expectedText, course)}</div>` : ''}
         ${ex.reveal ? html`<div class="small muted">${ex.reveal}</div>` : ''}
         ${ex.explain ? html`<div class="small" style="margin-top:4px">${ex.explain}</div>` : ''}

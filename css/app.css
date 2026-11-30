@@ -350,3 +350,13 @@ details.disc[open] summary::after { content: '–'; }
 @media print { .sidebar, .tabbar, .fab { display: none; } }
 
 @media (max-width: 599px) { .tier-desc { display: none; } }
+
+/* Word-by-word answer diagnosis */
+.diff { margin: 8px 0 4px; line-height: 2.1; font-size: 1.02rem; }
+.dw { padding: 2px 6px; border-radius: 6px; }
+.dw-ok { background: var(--good-soft); color: var(--good); }
+.dw-word, .dw-extra { background: var(--bad-soft); color: var(--bad); }
+.dw-extra { text-decoration: line-through; }
+.dw-missing { border: 1.5px dashed var(--bad); color: var(--bad); }
+.dw-inflection, .dw-article, .dw-order { background: var(--warn-soft); color: var(--warn); }
+.dw-typo, .dw-accent { background: var(--warn-soft); color: var(--warn); text-decoration: underline wavy; }

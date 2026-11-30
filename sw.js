@@ -5,7 +5,7 @@ const PRECACHE = [
   './', 'index.html', 'manifest.webmanifest', 'css/app.css',
   'assets/icon.svg', 'assets/icon-192.png', 'assets/icon-512.png', 'assets/apple-touch-icon.png',
   'js/main.js', 'js/app.js', 'js/lib/dom.js',
-  'js/core/curriculum.js', 'js/core/diagnostic.js', 'js/core/exercises.js', 'js/core/fsrs.js', 'js/core/grading.js', 'js/core/learner.js',
+  'js/core/checker.js', 'js/core/curriculum.js', 'js/core/diagnostic.js', 'js/core/exercises.js', 'js/core/fsrs.js', 'js/core/grading.js', 'js/core/learner.js',
   'js/core/session.js', 'js/core/speech.js', 'js/core/store.js', 'js/core/tutor.js',
   'js/data/catalog.js', 'js/data/comparisons.js', 'js/data/science.js', 'js/data/scripts.js',
   'js/data/courses/_make.js', 'js/data/courses/index.js', 'js/data/courses/es.js', 'js/data/courses/fr.js', 'js/data/courses/arz.js', 'js/data/courses/arb.js',
