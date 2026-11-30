@@ -31,8 +31,11 @@ const chunkCache = new WeakMap();
 const tokensOf = (text, chars) => chars ? [...text.toLowerCase()].filter(ch => /\p{L}/u.test(ch)) : (text.toLowerCase().match(/[\p{L}\p{M}'’-]+/gu) || []);
 export function chunkPack(pack) {
   if (chunkCache.has(pack)) return chunkCache.get(pack);
-  const order = pack.s.map((r, i) => [r, i]).sort((a, b) => BANDS.indexOf(a[0][3]) - BANDS.indexOf(b[0][3]) || a[0][1].length - b[0][1].length || a[1] - b[1]).map(x => x[0]);
   const rank = new Map((pack.words || []).map((w, i) => [w[0], i]));
+  // Within a band, sentences made only of frequent words come first (the rarest word decides), with a small
+  // penalty for length, so learners meet the most useful words early and few new words per sentence.
+  const ease = r => { const ts = tokensOf(r[1], pack.charTokens); const mx = ts.reduce((m, t) => Math.max(m, rank.get(t) ?? 1e5), 0); return Math.log(1 + mx) + 0.15 * ts.length; };
+  const order = pack.s.map((r, i) => [r, i, ease(r)]).sort((a, b) => BANDS.indexOf(a[0][3]) - BANDS.indexOf(b[0][3]) || a[2] - b[2] || a[1] - b[1]).map(x => x[0]);
   const seen = new Set();
   const chunks = [];
   for (const band of BANDS) {
