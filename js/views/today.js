@@ -1,5 +1,5 @@
 import { html, icon, fmtMin, dayKey } from '../lib/dom.js';
-import { S, myCourses, go, setActive } from '../app.js';
+import { S, store, myCourses, go, setActive } from '../app.js';
 import { allocateMinutes, STATUS } from '../core/curriculum.js';
 import { computeStreak, overall, retentionStats, SKILL_LABEL, weakest } from '../core/learner.js';
 import { dueCards, currentUnit } from '../core/session.js';
@@ -45,6 +45,8 @@ export default function today(el) {
       </div>
     </section>
 
+    ${(() => { const thin = mine.filter(c => (alloc[c.id] || 0) < 8); return thin.length >= 2 ? html`<div class="callout warn" style="margin-top:16px">${icon('info')}<div><strong>Your time is spread thin.</strong> ${s.profile.dailyGoal} min/day across ${mine.length} languages gives ${thin.length} of them under 8 minutes a day, which is why their timelines are long. Progress is faster if you raise your daily time or pause some languages for now (you can resume any time — nothing is lost).
+      <div class="row" style="margin-top:8px"><button class="btn sm" data-goal="${Math.min(240, s.profile.dailyGoal + 30)}">Raise to ${Math.min(240, s.profile.dailyGoal + 30)} min/day</button><button class="btn sm" data-pause="${thin.filter(c => c.status !== 'primary').map(c => c.id).join(',')}">Pause the ${thin.filter(c => c.status !== 'primary').length} smallest</button></div></div></div>` : ''; })()}
     <div class="section-title"><h2>Today’s plan</h2><a class="small" href="#/languages">My languages</a></div>
     <div class="card" style="padding:6px 20px">${mine.map(c => {
       const mins = alloc[c.id] || 0;
@@ -77,4 +79,6 @@ export default function today(el) {
     ${(s.profile.watch || []).length ? html`<p class="tiny faint" style="margin-top:14px">Watching for new content: ${(s.profile.watch || []).map(id => byId[id]?.name).filter(Boolean).join(', ')}.</p>` : ''}
   </div>`;
   el.querySelectorAll('[data-act]').forEach(a => a.addEventListener('click', () => setActive(a.dataset.act)));
+  el.querySelector('[data-goal]')?.addEventListener('click', e => { store.update(st => { st.profile.dailyGoal = Number(e.currentTarget.dataset.goal); }); today(el); });
+  el.querySelector('[data-pause]')?.addEventListener('click', e => { const ids = e.currentTarget.dataset.pause.split(',').filter(Boolean); store.update(st => { ids.forEach(id => { if (st.courses[id]) st.courses[id].status = 'paused'; }); }); today(el); });
 }

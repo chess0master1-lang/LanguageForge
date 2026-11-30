@@ -1,6 +1,6 @@
 // LanguageForge service worker — offline-first.
 // Bump VERSION whenever app files change so clients pick up the new build.
-const VERSION = 'lf-v0.4.0';
+const VERSION = 'lf-v0.4.1';
 const PRECACHE = [
   './', 'index.html', 'manifest.webmanifest', 'css/app.css',
   'assets/icon.svg', 'assets/icon-192.png', 'assets/icon-512.png', 'assets/apple-touch-icon.png',
@@ -46,7 +46,7 @@ self.addEventListener('fetch', e => {
   e.respondWith((async () => {
     const cache = await caches.open(VERSION);
     try {
-      const r = await Promise.race([fetch(req, { cache: 'no-cache' }), new Promise((_, rej) => setTimeout(() => rej(new Error('timeout')), 3500))]);
+      const r = await Promise.race([fetch(req, { cache: 'no-cache' }), new Promise((_, rej) => setTimeout(() => rej(new Error('timeout')), 6000))]);
       if (r.ok) cache.put(req, r.clone());
       return r;
     } catch {
