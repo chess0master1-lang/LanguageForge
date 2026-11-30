@@ -1,6 +1,6 @@
 // LanguageForge service worker — offline-first.
 // Bump VERSION whenever app files change so clients pick up the new build.
-const VERSION = 'lf-v0.10.176';
+const VERSION = 'lf-v0.10.177';
 const PRECACHE = [
   './', 'index.html', 'manifest.webmanifest', 'css/app.css',
   'assets/icon.svg', 'assets/icon-192.png', 'assets/icon-512.png', 'assets/apple-touch-icon.png',

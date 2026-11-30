@@ -52,7 +52,7 @@ function renderShell(route) {
     ${groups.map(g => html`<div class="nav-group eyebrow">${g}</div><nav class="nav">${NAV.filter(n => n.group === g).map(n => html`<a href="#/${n.id}" ${route === n.id ? 'aria-current="page"' : ''}>${icon(n.icon)}<span title="${n.label}">${L(n.label)}</span></a>`)}</nav>`)}
     <div class="side-foot"><a href="#/science">How LanguageForge teaches</a><br><span>Local-first · your data stays on this device</span></div>`;
   // [route, short label, icon, full label used for immersion translation]
-  const tabs = [['today', 'Today', 'today', 'Today'], ['path', 'Path', 'path', 'Learning Path'], ['practice', 'Practice', 'practice', 'Practice'], ['conversation', 'Talk', 'chat', 'Conversation']];
+  const tabs = [['today', 'Today', 'today', 'Today'], ['course', 'Course', 'path', 'Course map'], ['practice', 'Practice', 'practice', 'Practice'], ['conversation', 'Talk', 'chat', 'Conversation']];
   const tabLabel = (short, full) => { const t = L(full); return t === full ? short : t; };
   document.getElementById('tabbar').innerHTML = html`${tabs.map(([id, label, ic, full]) => html`<a href="#/${id}" ${route === id ? 'aria-current="page"' : ''}>${icon(ic, 22)}<span>${tabLabel(label, full)}</span></a>`)}
     <button type="button" id="more-btn" ${!tabs.some(t => t[0] === route) ? 'aria-current="page"' : ''}>${icon('more', 22)}<span>More</span></button>`;
