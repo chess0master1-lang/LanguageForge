@@ -8,6 +8,7 @@ LanguageForge only ships original content or openly licensed data, with attribut
 |---|---|---|---|
 | Authored courses (vocabulary, grammar, dialogues, stories) | Written for LanguageForge | Project content | `js/data/courses/` |
 | Sentence packs for 296 languages | [Tatoeba](https://tatoeba.org) per-language exports of 2026-11-28 (sentences + English links) | **CC BY 2.0 FR** — sentences by Tatoeba contributors | `data/packs/*.json` |
+| Glottocodes, language families, countries | [Glottolog](https://glottolog.org) languoid table (2025 release) | **CC BY 4.0** — Hammarström, Forkel, Haspelmath & Bank, *Glottolog*, Max Planck Institute for Evolutionary Anthropology | `js/data/glotto.js` |
 | Language names, ISO 639-1 equivalents, language type | [SIL ISO 639-3 code table](https://iso639-3.sil.org) | Free to use per SIL terms | `js/data/pack-index.js` |
 
 Each sentence keeps its Tatoeba ID (`s[i][0]`), so attribution to the individual sentence page (`https://tatoeba.org/sentences/show/<id>`) is always possible.

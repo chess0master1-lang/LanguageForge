@@ -1,7 +1,7 @@
 // Language & variety catalogue. Identifiers are ISO 639-3 codes (SIL registration authority).
 // Many varieties share one ISO code (e.g. all Coptic dialects are `cop`); where that is the
 // case the `variety` field distinguishes them. Glottolog codes are intentionally NOT filled in
-// by hand — they must be imported from Glottolog's published data, not typed from memory.
+// by hand — they are imported from Glottolog's published data (js/data/glotto.js).
 //
 // tier — honesty about what exists in this app (enforced by tests/app.test.mjs):
 //   structured : full course — ≥5 units, ≥5 grammar topics, ≥45 entries, ≥2 texts/dialogues
@@ -9,6 +9,7 @@
 //   corpus     : sentence course built from Tatoeba's human-translated sentences (CC BY 2.0 FR)
 //   catalog    : listed so you can plan and track it; lessons appear only once reliable material exists
 import { PACKS, packByCode } from './pack-index.js';
+import { GLOTTO } from './glotto.js';
 
 export const TIERS = {
   structured: { label: 'Full course', short: 'Full course', desc: 'Multi-unit curriculum with grammar, dialogues, graded texts, pronunciation, conversation scenarios, unlimited practice and an adaptive placement test. Authored in-app; pending native-speaker / specialist review.' },
@@ -245,4 +246,17 @@ for (const [id, [target, note]] of Object.entries(VIA)) {
   const l = byId[id], t = byId[target] || CATALOG.find(x => x.course === target);
   if (!l || !t || t.tier === 'catalog') continue;
   l.course = t.course || t.id; l.via = t.name; l.tier = t.tier; l.note = note; delete l.alias;
+}
+
+// ——— Glottolog identifiers, families and countries (Glottolog, CC BY 4.0) ———
+let regionNames = null;
+try { regionNames = new Intl.DisplayNames(['en'], { type: 'region' }); } catch { /* older engines */ }
+for (const l of CATALOG) {
+  const g = GLOTTO[l.iso];
+  if (!g) continue;
+  l.glottocode = g[0];
+  if (l.auto) {
+    if (l.kind !== 'constructed') l.family = g[1];
+    if (g[2].length) l.region = g[2].map(c => { try { return regionNames?.of(c) || c; } catch { return c; } }).join(', ');
+  }
 }

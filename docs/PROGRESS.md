@@ -1,6 +1,6 @@
 # LanguageForge — development progress
 
-_Last updated: 2026-11-29 · version 0.2.0_
+_Last updated: 2026-11-29 · version 0.3.0_
 
 This document records what is built, what is verified, what is limited, and what comes next. It is deliberately candid: nothing listed as "done" is a placeholder.
 
@@ -84,6 +84,26 @@ Bugs found and fixed during verification: Enter key skipped the feedback screen;
 ## Deployment
 
 See `README.md`. The app must be served over HTTPS (or `localhost`) for the service worker, microphone and speech features.
+
+
+## v0.3 — every language with real data is studiable
+
+| Area | Status | Notes |
+|---|---|---|
+| Sentence courses | ✅ | **284 languages** get a full sentence course built from Tatoeba (CC BY 2.0 FR): up to 4,000 human-translated sentences per language in five estimated bands (A1–C1), alternative wordings accepted, native-speaker audio linked where a licensed recording exists. Small corpora (<300 sentences) are labelled *Phrasebook-size*. |
+| Authored courses + corpus | ✅ | Spanish, French, Italian, Portuguese, MSA, Egyptian/Levantine Arabic, Russian, Japanese, Korean, Ancient Greek, Biblical Hebrew etc. continue into real-sentence bands after their authored units. |
+| Library | ✅ | 344 entries; **312 studiable** (9 full, 6 core, 284 sentence courses, 13 sub-varieties via a related course); 32 remain “awaiting resources” because no reliable open data exists (e.g. Akkadian, Hittite, Turoyo, several Arabic dialects). Glottocodes, families and countries from Glottolog (CC BY 4.0). |
+| Advanced Lab (B2→C2) | ✅ | Authentic Wikipedia reading in the learner’s language (any of ~300 Wikipedias), Wiktionary tap-to-define with save-to-vault, C-tests built from authentic text (tracked as advanced evidence), summary writing (AI feedback optional), monthly reading-volume target. |
+| Grammar for every language | ✅ | Languages without authored grammar show the English Wikipedia reference article on their grammar, sectioned, with attribution. |
+| Comparison of any two languages | ✅ | Parallel sentences for any pair of the 296 pack languages (joined on the shared English source sentence). |
+| Native audio | ✅ | Lessons, practice (listening, dictation, shadowing), Immersion band reader and Pronunciation Lab use Tatoeba recordings with per-recording credit and licence. |
+
+**Automated: 38 tests pass**, including one that builds a course for **every** pack language and runs a daily lesson, 25 practice items, card rebuilding and a placement test for each.
+
+### Honest limits (unchanged in principle)
+- Sentence-course bands are automatic estimates. Tatoeba sentences are short; C1-band sentences are long sentences, not C1 discourse.
+- C1–C2 work relies on authentic Wikipedia text (encyclopaedic register only), C-tests and the optional AI partner. Literature, academic writing, media listening and expert feedback are still needed for C2.
+- Sentence courses have no authored grammar lessons; the grammar reference is descriptive, not a teaching sequence.
 
 ## Route to C2 (what it takes)
 
