@@ -133,12 +133,12 @@ test('C1 readiness is honest: authored courses complete, big corpora self-study,
   const { c1Readiness } = await import('../js/app.js');
   const { byId } = await import('../js/data/catalog.js');
   assert.equal(c1Readiness(byId.es).verdict, 'full');
-  assert.equal(c1Readiness(byId.de).verdict, 'course');
-  assert.equal(c1Readiness(byId.nl).verdict, 'course');
+  assert.equal(c1Readiness(byId.de).verdict, 'full');
+  assert.equal(c1Readiness(byId.nl).verdict, 'full');
   assert.equal(c1Readiness(byId.ru).verdict, 'full');
   assert.equal(c1Readiness(byId.arz).verdict, 'full');
   assert.equal(c1Readiness(byId.el).verdict, 'full');
-  assert.equal(c1Readiness(byId.pl).verdict, 'course');
+  assert.equal(c1Readiness(byId.pl).verdict, 'full');
   assert.equal(c1Readiness(byId.sv).verdict, 'selfstudy');
   const small = Object.values(byId).find(l => l.pack && l.tier === 'corpus' && c1Readiness(l).bands.C1 === 0);
   assert.equal(c1Readiness(small).verdict, 'partial');
