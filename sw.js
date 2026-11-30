@@ -1,6 +1,6 @@
 // LanguageForge service worker — offline-first.
 // Bump VERSION whenever app files change so clients pick up the new build.
-const VERSION = 'lf-v0.10.207';
+const VERSION = 'lf-v0.10.208';
 const PRECACHE = [
   './', 'index.html', 'manifest.webmanifest', 'css/app.css',
   'assets/icon.svg', 'assets/icon-192.png', 'assets/icon-512.png', 'assets/apple-touch-icon.png',
@@ -19,7 +19,9 @@ const PRECACHE = [
 const FONT_CACHE = 'lf-fonts';
 
 self.addEventListener('install', e => {
-  e.waitUntil(caches.open(VERSION).then(c => c.addAll(PRECACHE)).then(() => self.skipWaiting()));
+  // cache: 'reload' bypasses the browser's HTTP cache, so a new version never stores a stale copy of a file
+  // (GitHub Pages lets browsers keep files for 10 minutes) next to fresh ones.
+  e.waitUntil(caches.open(VERSION).then(c => c.addAll(PRECACHE.map(u => new Request(u, { cache: 'reload' })))).then(() => self.skipWaiting()));
 });
 
 self.addEventListener('activate', e => {
