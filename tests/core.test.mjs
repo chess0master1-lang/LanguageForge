@@ -413,4 +413,7 @@ test('C2 talks sometimes ask the learner to retell or rebut the course’s own C
   for (let i = 0; i < 60; i++) { const t = X.talkExercise(es, 6); prompts.add(t.prompt); if (t.basedOn) { based++; assert.ok(es.texts.some(x => x.title === t.basedOn && x.level === 'C2')); assert.ok(t.prompt.includes(t.basedOn)); } }
   assert.ok(based > 5 && based < 55, `mediation talks: ${based}/60`);
   assert.ok(X.talkExercise(es, 4).basedOn === null, 'no mediation talks below C2');
+  const lat = COURSES.lat, poemTalks = new Set();
+  for (let i = 0; i < 80; i++) { const t = X.talkExercise(lat, 6); if (t.basedOn) poemTalks.add(t.prompt.split('”')[1]); }
+  assert.ok([...poemTalks].every(p => p.includes('says and how it says it')), 'poems and classical letters are explained, not rebutted');
 });

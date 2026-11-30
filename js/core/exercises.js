@@ -259,15 +259,18 @@ export function talkExercise(course, level, { rnd = Math.random } = {}) {
   const connectors = (band >= 6 ? [...pool.filter(v => levelIndex(v.lvl) >= 6), ...pool.filter(v => levelIndex(v.lvl) < 6)] : pool).map(v => v.t).slice(0, 14);
   const seconds = band >= 6 ? 150 : band >= 4 ? 90 : 60;
   // At C2, half the talks are mediation tasks built on the course's own C2 reading: retell a story from another
-  // point of view, or summarise a column and argue against it. Reading feeds speaking, as C2 descriptors expect.
+  // point of view, explain a poem or classical text and say whether it still speaks to us, or summarise a column and
+  // argue against it. Reading feeds speaking, as C2 descriptors expect.
   const c2Texts = band >= 6 ? (course.texts || []).filter(t => t.level === 'C2') : [];
   let prompt = list[Math.floor(rnd() * list.length)], basedOn = null;
   if (c2Texts.length && rnd() < 0.5) {
-    const t = c2Texts[Math.floor(rnd() * c2Texts.length)];
+    const t = c2Texts[Math.floor(rnd() * c2Texts.length)], kind = t.kind || '';
     basedOn = t.title;
-    prompt = /fiction|story/i.test(t.kind || '')
+    prompt = /fiction|story/i.test(kind)
       ? `Retell the story “${t.title}” in your own words from another character’s point of view, then say what it made you think about.`
-      : `Summarise “${t.title}” for a friend who has not read it, then argue against its main point.`;
+      : /poem|verse|letter|song|classic/i.test(kind)
+        ? `Explain in your own words what “${t.title}” says and how it says it (images, figures of speech, word order), then say whether it still speaks to people today.`
+        : `Summarise “${t.title}” for a friend who has not read it, then argue against its main point.`;
   }
   return { courseId: course.id, level: band, cardId: null, type: 'talk', skill: 'speaking', skill2: 'pronunciation', input: 'speak', speakMode: 'talk', prompt,
     instruction: `Speak for ${seconds} seconds in ${course.name}`, answer: [], mode: 'open', seconds, connectors, rubric: band >= 6 ? C2_TALK_RUBRIC : null, basedOn };
