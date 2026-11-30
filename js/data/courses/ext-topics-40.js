@@ -1,0 +1,96 @@
+// Thirteen everyday-topic units for Esperanto (family to celebrations).
+// Words and constructions are standard (Fundamento and common usage); authored for LanguageForge (original examples); pending review.
+import { V } from "./_make.js";
+
+function topics(id, list) {
+  const out = { units: [], vocab: [], grammar: [], dialogues: [] };
+  for (const s of list) {
+    out.units.push({ n: s.n, level: "A2", title: s.title, goal: s.goal, can: s.can });
+    out.vocab.push(...s.words.map(([t, g, pos]) => V(t, g, pos || "n", s.cat, s.n)));
+    out.grammar.push({ id: `${id}-topic-${s.key}`, u: s.n, level: "A2", title: s.gtitle, summary: s.sum, body: s.body, examples: s.ex, drills: s.drills });
+  }
+  return out;
+}
+
+const eo = topics("eo", [
+  { n: 22, key: "family", cat: "family", title: "Mia familio: family", gtitle: "Family and relationships", goal: "Introduce your family.", can: ["Say Jen mia patrino", "Say Mi havas du fratojn"],
+    words: [["familio", "family"], ["avo", "grandfather"], ["filo", "son"], ["gepatroj", "parents"], ["avino", "grandmother"], ["filino", "daughter"], ["edzino", "wife"]],
+    sum: "Jen mia patrino (here is my mother); Mi havas du fratojn (I have two brothers); -in- = female: patro → patrino; ge- = both: gepatroj (parents).",
+    body: ["**-in-** makes the female form: *patro → patrino*, *frato → fratino*, *edzo → edzino*.", "**ge-** means both sexes together: *gepatroj* (parents), *gefratoj* (brothers and sisters).", "**Objects take -n**: *Mi havas du fratojn kaj unu fratinon*."],
+    ex: [["Jen mia patrino kaj mia patro.", "Here are my mother and my father."], ["Mi havas du fratojn kaj unu fratinon.", "I have two brothers and one sister."]],
+    drills: [{ p: "mother: ___", a: ["patrino"] }, { p: "parents: ___", a: ["gepatroj"] }, { p: "sister: ___", a: ["fratino"] }] },
+  { n: 23, key: "directions", cat: "travel", title: "Kie estas …? Directions", gtitle: "Asking the way", goal: "Ask the way and follow directions.", can: ["Ask Kie estas la stacidomo?", "Say Iru rekte, poste dekstren"],
+    words: [["dekstre", "on the right", "adv"], ["maldekstre", "on the left", "adv"], ["rekte", "straight on", "adv"], ["strato", "street"], ["angulo", "corner"], ["ponto", "bridge"], ["malproksime", "far away", "adv"]],
+    sum: "Kie estas la stacidomo? (where is the station?); Iru rekte, poste turniĝu dekstren (go straight on, then turn right); -n shows direction: dekstre (on the right), dekstren (to the right).",
+    body: ["**Where?**: *Kie estas la stacidomo?*, *Ĉu ĝi estas malproksime?* (is it far?).", "**Direction -n**: *dekstre* (on the right) → *dekstren* (to the right); *hejme* (at home) → *hejmen* (home, homeward).", "**mal-** makes the opposite: *proksime* (near) → *malproksime* (far), *dekstre* → *maldekstre*."],
+    ex: [["Pardonu, kie estas la stacidomo?", "Excuse me, where is the station?"], ["Iru rekte kaj turniĝu maldekstren ĉe la angulo.", "Go straight on and turn left at the corner."]],
+    drills: [{ p: "street: ___", a: ["strato"] }, { p: "on the right: ___", a: ["dekstre"] }, { p: "far away: ___", a: ["malproksime"] }] },
+  { n: 24, key: "school", cat: "school", title: "En la lernejo: school", gtitle: "At school", goal: "Talk about school, lessons and exams.", can: ["Say Mi estas lernanto", "Say Morgaŭ ni havos ekzamenon"],
+    words: [["lernejo", "school"], ["instrui", "to teach", "v"], ["lernanto", "pupil"], ["klasĉambro", "classroom"], ["leciono", "lesson"], ["ekzameno", "exam"], ["hejmtasko", "homework"]],
+    sum: "lerni → lernejo (school), lernanto (pupil); instrui → instruisto (teacher); Morgaŭ ni havos ekzamenon (tomorrow we’ll have an exam).",
+    body: ["**Suffixes build the vocabulary**: *-ej-* place (*lernejo*), *-ist-* professional (*instruisto*), *-ant-* someone doing it (*lernanto*).", "**Compounds**: *hejmtasko* = *hejmo* (home) + *tasko* (task); *klasĉambro* = *klaso* + *ĉambro*.", "**Future** in *-os*: *Morgaŭ ni havos ekzamenon*."],
+    ex: [["Mia frato estas lernanto en tiu lernejo.", "My brother is a pupil at that school."], ["Morgaŭ ni havos ekzamenon.", "Tomorrow we’ll have an exam."]],
+    drills: [{ p: "school: ___", a: ["lernejo"] }, { p: "teacher: ___", a: ["instruisto"] }, { p: "exam: ___", a: ["ekzameno"] }] },
+  { n: 25, key: "nature", cat: "nature", title: "La naturo: nature", gtitle: "Nature and the outdoors", goal: "Talk about the countryside, plants and animals.", can: ["Say Ni promenis en la arbaro", "Use -ar- for groups"],
+    words: [["naturo", "nature"], ["arbo", "tree"], ["arbaro", "forest"], ["floro", "flower"], ["rivero", "river"], ["monto", "mountain"], ["maro", "sea"], ["besto", "animal"], ["birdo", "bird"]],
+    sum: "arbo → arbaro (-ar- = a group: forest); Ni promenis en la arbaro (we walked in the forest); ĉe la maro (at the seaside).",
+    body: ["**-ar-** makes a collection: *arbo → arbaro* (forest), *vorto → vortaro* (dictionary).", "**Past -is**: *Ni promenis en la arbaro apud la rivero*.", "**Places**: *ĉe la maro* (at the seaside), *en la montoj* (in the mountains)."],
+    ex: [["Ni promenis en la arbaro apud la rivero.", "We walked in the forest by the river."], ["Somere ni ferias ĉe la maro.", "In summer we go on holiday at the seaside."]],
+    drills: [{ p: "tree: ___", a: ["arbo"] }, { p: "forest: ___", a: ["arbaro"] }, { p: "sea: ___", a: ["maro"] }] },
+  { n: 26, key: "colours", cat: "colours", title: "Koloroj: colours", gtitle: "Colours", goal: "Name colours and describe things.", can: ["Say La ĉielo estas blua", "Make colours agree: ruĝaj floroj"],
+    words: [["koloro", "colour"], ["ruĝa", "red", "adj"], ["blua", "blue", "adj"], ["verda", "green", "adj"], ["flava", "yellow", "adj"], ["nigra", "black", "adj"], ["blanka", "white", "adj"], ["griza", "grey", "adj"]],
+    sum: "Kiu koloro? (which colour?); ruĝa floro, ruĝaj floroj (red flower, red flowers); Mi vidas ruĝan floron (I see a red flower); hel- light, malhel- dark.",
+    body: ["**Agreement**: adjectives take *-j* and *-n* like their noun: *ruĝa floro*, *ruĝaj floroj*, *Mi vidas ruĝan floron*.", "**Shades**: *helblua* (light blue), *malhelverda* (dark green).", "**Favourite**: *Mia plej ŝatata koloro estas …*"],
+    ex: [["Mia plej ŝatata koloro estas verda.", "My favourite colour is green."], ["Ŝi havas nigran katon kaj blankan hundon.", "She has a black cat and a white dog."]],
+    drills: [{ p: "red: ___", a: ["ruĝa", "ruga"] }, { p: "black: ___", a: ["nigra"] }, { p: "colour: ___", a: ["koloro"] }] },
+  { n: 27, key: "numbers", cat: "numbers", title: "Nombroj: numbers and age", gtitle: "Numbers and age", goal: "Count, say your age and use ordinals.", can: ["Count unu, du, tri …", "Say Mi havas dudek jarojn"],
+    words: [["kvar", "four", "num"], ["kvin", "five", "num"], ["ses", "six", "num"], ["sep", "seven", "num"], ["ok", "eight", "num"], ["naŭ", "nine", "num"], ["dek", "ten", "num"], ["cent", "hundred", "num"], ["mil", "thousand", "num"]],
+    sum: "unu, du, tri, kvar, kvin, ses, sep, ok, naŭ, dek; dek tri (13), dudek (20), cent (100), mil (1000); Mi havas dudek jarojn (I’m twenty).",
+    body: ["**Building numbers**: *dek tri* (13), *tridek* (30), *tridek kvin* (35), *ducent* (200).", "**Age**: *Kiom da jaroj vi havas?* — *Mi havas dudek jarojn*.", "**Ordinals** add *-a*: *unua* (first), *dua* (second), *tria* (third)."],
+    ex: [["Mi havas dudek kvin jarojn.", "I’m twenty-five."], ["Ŝi loĝas en la tria domo.", "She lives in the third house."]],
+    drills: [{ p: "ten: ___", a: ["dek"] }, { p: "hundred: ___", a: ["cent"] }, { p: "thousand: ___", a: ["mil"] }] },
+  { n: 28, key: "people", cat: "people", title: "Kia li estas? Describing people", gtitle: "Describing people", goal: "Describe what people look like and are like.", can: ["Ask Kia ŝi estas?", "Use mal- opposites: alta, malalta"],
+    words: [["alta", "tall", "adj"], ["malalta", "short", "adj"], ["juna", "young", "adj"], ["maljuna", "old (of people)", "adj"], ["hararo", "hair (on the head)"], ["barbo", "beard"], ["gaja", "cheerful", "adj"]],
+    sum: "Kia ŝi estas? (what is she like?); Li estas alta kaj havas barbon (he is tall and has a beard); mal- = opposite: juna/maljuna.",
+    body: ["**What … like?**: *Kia ŝi estas?* — *Ŝi estas alta kaj gaja*.", "**mal-** opposites: *alta/malalta*, *juna/maljuna*.", "**-ar-** again: *haro* (a hair) → *hararo* (head of hair)."],
+    ex: [["Mia avo estas maljuna sed tre gaja.", "My grandfather is old but very cheerful."], ["Ŝi havas longan nigran hararon.", "She has long black hair."]],
+    drills: [{ p: "tall: ___", a: ["alta"] }, { p: "young: ___", a: ["juna"] }, { p: "old (person): ___", a: ["maljuna"] }] },
+  { n: 29, key: "travel", cat: "travel", title: "Vojaĝi: getting around", gtitle: "Getting around: tickets and timetables", goal: "Buy a ticket and ask when trains and buses leave.", can: ["Say Unu bileton al Berlino, mi petas", "Ask Kiam foriras la trajno?"],
+    words: [["vojaĝi", "to travel", "v"], ["trajno", "train"], ["buso", "bus"], ["bileto", "ticket"], ["flughaveno", "airport"], ["aviadilo", "aeroplane"], ["stacidomo", "station"]],
+    sum: "Unu bileton al Berlino, mi petas (one ticket to Berlin, please); Kiam foriras la trajno? (when does the train leave?); al = to.",
+    body: ["**Asking for things** takes *-n*: *Unu bileton, mi petas*.", "**Word building**: *flughaveno* = *flugo* (flight) + *haveno* (harbour); *aviadilo* = *avio* + *-il-* (tool).", "**Times**: *Kiam foriras la trajno al Varsovio?*"],
+    ex: [["Unu bileton al Berlino, mi petas.", "One ticket to Berlin, please."], ["Kiam foriras la trajno al Varsovio?", "When does the train to Warsaw leave?"]],
+    drills: [{ p: "ticket: ___", a: ["bileto"] }, { p: "train: ___", a: ["trajno"] }, { p: "airport: ___", a: ["flughaveno"] }] },
+  { n: 30, key: "body", cat: "health", title: "La korpo: the body", gtitle: "The body and what hurts", goal: "Name parts of the body and say what hurts.", can: ["Say Mia piedo doloras", "Say Lavu viajn manojn"],
+    words: [["korpo", "body"], ["mano", "hand"], ["piedo", "foot"], ["brako", "arm"], ["kruro", "leg"], ["okulo", "eye"], ["orelo", "ear"], ["nazo", "nose"]],
+    sum: "Mia piedo doloras (my foot hurts); Lavu viajn manojn (wash your hands); doloras = hurts.",
+    body: ["**What hurts**: *Mia* + body part + *doloras*: *Mia piedo doloras*, *Mia dento doloras*.", "**Plural object**: *Lavu viajn manojn* (both *viajn* and *manojn* take *-jn*).", "**Arms and legs**: *brako* (arm), *kruro* (leg); *mano* is only the hand, *piedo* only the foot."],
+    ex: [["Mia dento doloras.", "My tooth hurts."], ["Lavu viajn manojn antaŭ la manĝo.", "Wash your hands before the meal."]],
+    drills: [{ p: "hand: ___", a: ["mano"] }, { p: "foot: ___", a: ["piedo"] }, { p: "ear: ___", a: ["orelo"] }] },
+  { n: 31, key: "restaurant", cat: "food", title: "En la restoracio: eating out", gtitle: "Eating out", goal: "Ask for the menu, order, say the food is good and pay.", can: ["Say La menuon, mi petas", "Say Estas tre bongusta!", "Say La kalkulon, mi petas"],
+    words: [["restoracio", "restaurant"], ["menuo", "menu"], ["kelnero", "waiter"], ["kalkulo", "bill; calculation"], ["bongusta", "tasty", "adj"], ["supo", "soup"]],
+    sum: "La menuon, mi petas (the menu, please); Mi prenos supon (I’ll have soup); Estas tre bongusta! (it’s very tasty!); La kalkulon, mi petas (the bill, please).",
+    body: ["**Asking**: noun with *-n* + *mi petas*: *La menuon, mi petas*, *La kalkulon, mi petas*.", "**Ordering**: *Mi prenos* + dish: *Mi prenos supon*.", "**Praise**: *bon-* + *gusta*: *bongusta* (tasty)."],
+    ex: [["Kelnero, la menuon, mi petas.", "Waiter, the menu, please."], ["La supo estas tre bongusta.", "The soup is very tasty."]],
+    drills: [{ p: "menu: ___", a: ["menuo"] }, { p: "waiter: ___", a: ["kelnero"] }, { p: "tasty: ___", a: ["bongusta"] }] },
+  { n: 32, key: "emergency", cat: "health", title: "Helpon! Emergencies", gtitle: "Emergencies", goal: "Call for help, phone the police and say you are lost.", can: ["Say Helpon!", "Say Voku la policon!", "Say Mi perdiĝis"],
+    words: [["helpo", "help"], ["polico", "police"], ["ambulanco", "ambulance"], ["fajro", "fire"], ["akcidento", "accident"], ["perdiĝi", "to get lost", "v"]],
+    sum: "Helpon! (help!); Voku la policon! (call the police!); Okazis akcidento (there’s been an accident); Mi perdiĝis (I’m lost).",
+    body: ["**Help!** is an object: *Helpon!*", "**Calling**: *Voku la policon!*, *Voku ambulancon!*", "**-iĝ-** makes “become / get”: *perdi* (lose) → *perdiĝi* (get lost): *Mi perdiĝis*."],
+    ex: [["Helpon! Mi perdiĝis.", "Help! I’m lost."], ["Okazis akcidento, voku ambulancon!", "There’s been an accident; call an ambulance!"]],
+    drills: [{ p: "police: ___", a: ["polico"] }, { p: "fire: ___", a: ["fajro"] }, { p: "accident: ___", a: ["akcidento"] }] },
+  { n: 33, key: "phone", cat: "technology", title: "Telefono kaj interreto: phone and internet", gtitle: "Phone and internet", goal: "Exchange numbers and emails and talk about going online.", can: ["Ask Kio estas via telefonnumero?", "Say Mi sendos al vi retpoŝton"],
+    words: [["telefono", "telephone"], ["poŝtelefono", "mobile phone"], ["retpoŝto", "email"], ["retejo", "website"], ["mesaĝo", "message"], ["interreto", "the internet"]],
+    sum: "Kio estas via telefonnumero? (what’s your phone number?); Mi sendos al vi retpoŝton (I’ll send you an email); ret- = net: retpoŝto, retejo.",
+    body: ["**ret-** (net) builds internet words: *retpoŝto* (email), *retejo* (website), *retumi* (to surf the web).", "**poŝ-** (pocket): *poŝtelefono* (mobile phone).", "**Sending**: *Mi sendos al vi mesaĝon*."],
+    ex: [["Mi sendos al vi mesaĝon morgaŭ.", "I’ll send you a message tomorrow."], ["Kio estas via retpoŝta adreso?", "What’s your email address?"]],
+    drills: [{ p: "email: ___", a: ["retpoŝto", "retposxto", "retposto"] }, { p: "website: ___", a: ["retejo"] }, { p: "message: ___", a: ["mesaĝo", "mesago"] }] },
+  { n: 34, key: "celebrations", cat: "culture", title: "Festoj: celebrations", gtitle: "Celebrations", goal: "Give good wishes and talk about festivals.", can: ["Say Feliĉan naskiĝtagon!", "Talk about the Universala Kongreso"],
+    words: [["festo", "party; festival"], ["naskiĝtago", "birthday"], ["donaco", "gift"], ["Kristnasko", "Christmas"], ["kongreso", "congress"]],
+    sum: "Feliĉan naskiĝtagon! (happy birthday!); Ĝojan Kristnaskon! (merry Christmas!); Zamenhof Day is 15 December; the Universala Kongreso meets every summer.",
+    body: ["**Wishes take -n**: *Feliĉan naskiĝtagon!*, *Ĝojan Kristnaskon!*, *Bonan novan jaron!*", "**Zamenhof-Tago**: 15 December, the birthday of L. L. Zamenhof, who published Esperanto in 1887.", "**Universala Kongreso**: an international congress held every summer in a different country."],
+    ex: [["Feliĉan naskiĝtagon!", "Happy birthday!"], ["Ĉiun someron esperantistoj el multaj landoj kunvenas ĉe la Universala Kongreso.", "Every summer Esperantists from many countries meet at the World Congress."]],
+    drills: [{ p: "birthday: ___", a: ["naskiĝtago", "naskigxtago", "naskigtago"] }, { p: "gift: ___", a: ["donaco"] }, { p: "party, festival: ___", a: ["festo"] }] },
+]);
+
+export const EXT_TOPICS_40 = { eo };
