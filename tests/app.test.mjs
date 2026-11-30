@@ -139,7 +139,8 @@ test('C1 readiness is honest: authored courses complete, big corpora self-study,
   assert.equal(c1Readiness(byId.arz).verdict, 'full');
   assert.equal(c1Readiness(byId.el).verdict, 'full');
   assert.equal(c1Readiness(byId.pl).verdict, 'full');
-  assert.equal(c1Readiness(byId.ina).verdict, 'selfstudy');
+  assert.equal(c1Readiness(byId.ina).verdict, 'full'); // written A1–C1 course since 30 November
+  assert.equal(c1Readiness(byId.shi).verdict, 'selfstudy');
   const small = Object.values(byId).find(l => l.pack && l.tier === 'corpus' && c1Readiness(l).bands.C1 === 0);
   assert.equal(c1Readiness(small).verdict, 'partial');
 });
