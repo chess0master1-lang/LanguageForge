@@ -39,7 +39,7 @@ export default makeCourse({
   grammar: [
     { id: 'greetings-sw', u: 1, title: 'Greetings and introductions', summary: 'Habari? — Nzuri. Shikamoo — Marahaba. Jina langu ni …',
       body: ['Greetings matter: *Habari (gani)?* — *Nzuri*; *Hujambo?* — *Sijambo*; to an elder, *Shikamoo* — *Marahaba*.', 'Names: *Jina langu ni Amina* (my name is Amina); *Jina lako ni nani?* (what is your name?).', 'Origin: *Ninatoka Kanada* (I come from Canada).'],
-      examples: [['Habari za asubuhi? — Nzuri, asante.', 'How’s the morning? — Good, thank you.'], ['Jina langu ni Sam. Ninatoka Uingereza.', 'My name is Sam. I come from England.']],
+      examples: [['Habari za asubuhi? — Nzuri, asante.', 'How’s the morning? / Good, thank you.'], ['Jina langu ni Sam. Ninatoka Uingereza.', 'My name is Sam. I come from England.']],
       drills: [{ p: 'Habari? — ___ (good)', a: ['nzuri', 'Nzuri'] }, { p: 'Jina ___ ni Sam. (my)', a: ['langu'] }, { p: 'Reply to Shikamoo: ___', a: ['marahaba', 'Marahaba'] }] },
     { id: 'noun-classes', u: 2, title: 'Noun classes m-/wa- and ki-/vi-', summary: 'Nouns belong to classes with matching prefixes: mtu → watu, kitabu → vitabu. Adjectives agree: watoto wazuri.',
       body: ['Class 1/2 (people): **m- / wa-**: *mtu / watu, mtoto / watoto*.', 'Class 7/8 (many objects): **ki- / vi-**: *kitabu / vitabu, kiti / viti*.', 'Adjectives take the class prefix: *mtoto mzuri, watoto wazuri, kitabu kizuri, vitabu vizuri*. Class 9/10 (n-) nouns often don’t change: *nyumba nzuri*.'],

@@ -38,7 +38,7 @@ export default makeCourse({
   grammar: [
     { id: 'intro-id', u: 1, title: 'Introductions and polite address', summary: 'No verb “to be” is needed: Saya guru (I am a teacher). Use Bapak / Ibu / Anda politely.',
       body: ['Indonesian has no verb conjugation and usually no “to be”: *Saya mahasiswa* (I am a student). **adalah** appears in formal definitions: *Jakarta adalah ibu kota Indonesia*.', 'Polite “you”: **Bapak** (to a man), **Ibu** (to a woman), **Anda** (neutral, formal); **kamu** with friends.', 'Names: *Nama saya Sari*.'],
-      examples: [['Selamat pagi, Bu. Nama saya Tom. Saya dari Kanada.', 'Good morning, ma’am. My name is Tom. I’m from Canada.'], ['Apa kabar? — Baik, terima kasih.', 'How are you? — Fine, thank you.']],
+      examples: [['Selamat pagi, Bu. Nama saya Tom. Saya dari Kanada.', 'Good morning, ma’am. My name is Tom. I’m from Canada.'], ['Apa kabar? — Baik, terima kasih.', 'How are you? / Fine, thank you.']],
       drills: [{ p: '___ saya Sari. (name)', a: ['nama', 'Nama'] }, { p: 'Saya ___ Kanada. (from)', a: ['dari'] }, { p: 'Polite to a woman: ___', a: ['Ibu', 'ibu', 'Bu'] }] },
     { id: 'ini-ada', u: 2, title: 'ini / itu, ada and possession', summary: 'Possessor follows the noun: rumah saya (my house); -nya = his/her/the. ada = there is.',
       body: ['Demonstratives follow the noun: *buku ini* (this book), *rumah itu* (that house).', 'Possession: owner after the noun: *mobil saya, rumah Budi*. **-ku, -mu, -nya** are short forms: *bukuku, rumahnya*.', '**ada**: *Ada kopi?* (Is there coffee?) / *Saya ada dua adik* (colloquial: I have two younger siblings; formal: *Saya mempunyai*).'],
@@ -51,7 +51,7 @@ export default makeCourse({
       drills: [{ p: '___ harganya? (how much)', a: ['berapa', 'Berapa'] }, { p: '20: dua ___', a: ['puluh'] }, { p: '1000: ___', a: ['seribu'] }] },
     { id: 'aspect-id', u: 4, title: 'Time without tenses; di / ke / dari', summary: 'Verbs don’t change: time words and sudah / sedang / akan / belum show time. di = at, ke = to, dari = from.',
       body: ['*Saya makan* can mean I eat / I’m eating / I ate. Add **sudah** (already), **sedang** (in progress), **akan** (will), **belum** (not yet), or a time word: *Kemarin saya ke pasar*.', 'Location: **di** (at/in), **ke** (to), **dari** (from): *di rumah, ke kantor, dari Bandung*.'],
-      examples: [['Saya sedang bekerja di kantor.', 'I’m working at the office.'], ['Sudah makan? — Belum.', 'Have you eaten? — Not yet.']],
+      examples: [['Saya sedang bekerja di kantor.', 'I’m working at the office.'], ['Sudah makan? — Belum.', 'Have you eaten? / Not yet.']],
       drills: [{ p: 'Saya ___ makan. (already)', a: ['sudah'] }, { p: 'Saya pergi ___ pasar. (to)', a: ['ke'] }, { p: 'Not yet: ___', a: ['belum'] }] },
     { id: 'negation-id', u: 5, level: 'A2', title: 'tidak vs bukan; question words', summary: 'tidak negates verbs and adjectives; bukan negates nouns. Question words: apa, siapa, di mana, kapan, kenapa, bagaimana.',
       body: ['**tidak** (colloquial *nggak*): *Saya tidak lapar*. **bukan**: *Itu bukan buku saya*. Tag: *…, bukan?* (…, isn’t it?).', 'Questions: *apa* (what), *siapa* (who), *di mana* (where), *ke mana* (where to), *kapan* (when), *kenapa / mengapa* (why), *bagaimana* (how), *berapa* (how many). Formal yes/no: *Apakah …?*'],

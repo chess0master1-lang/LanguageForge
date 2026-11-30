@@ -395,6 +395,17 @@ test('writing: stem changes, fronted verbs, missing small words and separable id
   assert.equal(one('Hi ha massa sal a la sopa.', 'posar sal'), false, 'one shared word is not enough');
 });
 
+test('glosses: Latin-script courses never use the “transliteration — English” separator', () => {
+  // splitGloss() reads the part before “ — ” as a transliteration, so an English gloss like “How are you? — Fine”
+  // would show its question as if it were a romanisation.
+  for (const c of Object.values(COURSES)) {
+    if (c.script && c.script !== 'latin') continue;
+    const glosses = [...c.dialogues.flatMap(d => d.lines.map(l => l[l.length - 1])), ...(c.texts || []).flatMap(t => t.paras.map(p => p[p.length - 1])),
+      ...c.grammar.flatMap(g => (g.examples || []).map(e => e[1])), ...(c.scenarios || []).flatMap(s => s.turns.flatMap(t => [t.bot[1], t.model[1]]))];
+    for (const g of glosses) assert.ok(!String(g).includes(' — '), `${c.id}: “${String(g).slice(0, 60)}” would be split as a transliteration`);
+  }
+});
+
 test('C2 writing tasks: every target is taught in the course and used in the model answer', async () => {
   const { usedTargets } = await import('../js/core/exercises.js');
   const { normalize } = await import('../js/core/grading.js');
