@@ -19,12 +19,20 @@ const TALK_RUBRIC = {
 const EXTRA_CHARS = {
   es: 'á é í ó ú ü ñ ¿ ¡', fr: 'é è ê ë à â ç î ï ô û ù œ', it: 'à è é ì ò ù', pt: 'á â ã à ç é ê í ó ô õ ú',
 };
+// Letters that Persian, Urdu and Pashto add to the Arabic alphabet.
+const ARABIC_SCRIPT_EXTRA = {
+  fa: 'پ چ ژ گ ی ک',
+  tg: '',
+  ur: 'پ چ ژ گ ٹ ڈ ڑ ں ھ ے ی ک',
+  ps: 'پ چ ژ گ ټ ډ ړ ښ ږ ځ څ ڼ ۍ ې ی ک',
+  pa: '',
+};
 export function charsFor(course) {
   if (EXTRA_CHARS[course.id]) return EXTRA_CHARS[course.id].split(' ');
   const sc = SCRIPTS[course.script];
   if (!sc || !sc.letters.length || course.script === 'hangul') return [];
   const base = [...sc.letters.map(drillGlyph), ...(sc.signs || [])];
-  const extra = course.script === 'arabic' ? ['ء', 'أ', 'إ', 'آ', 'ة', 'ى', 'ئ', 'ؤ', 'ّ'] : course.script === 'hebrew' ? ['ך', 'ם', 'ן', 'ף', 'ץ'] : course.script === 'greek' ? ['ς', 'ά', 'έ', 'ή', 'ί', 'ό', 'ύ', 'ώ'] : course.script === 'coptic' ? ['̀', '̄'] : [];
+  const extra = course.script === 'arabic' ? ['ء', 'أ', 'إ', 'آ', 'ة', 'ى', 'ئ', 'ؤ', 'ّ', ...(ARABIC_SCRIPT_EXTRA[course.id] || '').split(' ').filter(Boolean)] : course.script === 'hebrew' ? ['ך', 'ם', 'ן', 'ף', 'ץ'] : course.script === 'greek' ? ['ς', 'ά', 'έ', 'ή', 'ί', 'ό', 'ύ', 'ώ'] : course.script === 'coptic' ? ['̀', '̄'] : [];
   return [...base, ...extra];
 }
 
