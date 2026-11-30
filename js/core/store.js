@@ -7,7 +7,7 @@ export const SCHEMA = 1;
 export function defaultState(now = Date.now()) {
   return {
     version: SCHEMA, createdAt: now,
-    profile: { name: '', known: [], theme: 'system', reducedMotion: false, fontScale: 1, immersion: 0, restDays: [], dailyGoal: 30, onboarded: false, correction: 'significant', tutorMode: 'patient', reminderTime: '08:00' },
+    profile: { name: '', known: [], theme: 'system', reducedMotion: false, fontScale: 1, immersion: 0, restDays: [], dailyGoal: 30, onboarded: false, correction: 'significant', tutorMode: 'patient', reminderTime: '08:00', weeklyXP: 250 },
     ai: { enabled: false, apiKey: '', model: 'claude-opus-5-5' },
     courses: {},
     cards: {},
@@ -21,6 +21,7 @@ export function defaultState(now = Date.now()) {
     tracked: {},
     reading: {},
     streak: { freezes: 1, used: [] },
+    friends: {},
   };
 }
 
@@ -34,7 +35,7 @@ export function migrate(raw) {
   const base = defaultState(raw?.createdAt);
   if (!raw || typeof raw !== 'object') return base;
   const s = { ...base, ...raw, profile: { ...base.profile, ...(raw.profile || {}) }, ai: { ...base.ai, ...(raw.ai || {}) }, streak: { ...base.streak, ...(raw.streak || {}) } };
-  for (const k of ['courses', 'cards', 'days', 'achievements', 'decks', 'custom', 'tracked', 'reading']) if (typeof s[k] !== 'object' || Array.isArray(s[k]) || !s[k]) s[k] = {};
+  for (const k of ['courses', 'cards', 'days', 'achievements', 'decks', 'custom', 'tracked', 'reading', 'friends']) if (typeof s[k] !== 'object' || Array.isArray(s[k]) || !s[k]) s[k] = {};
   for (const k of ['log', 'assessments', 'conversations']) if (!Array.isArray(s[k])) s[k] = [];
   renameCourseIds(s);
   // 2026-11-30: sentence courses went from one unit per difficulty band to units of about 25 sentences. A skip saved

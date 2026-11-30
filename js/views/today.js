@@ -4,6 +4,7 @@ import { allocateMinutes, STATUS } from '../core/curriculum.js';
 import { computeStreak, overall, retentionStats, SKILL_LABEL, weakest } from '../core/learner.js';
 import { dueCards, currentUnit } from '../core/session.js';
 import { mistakeStats } from '../core/mistakes.js';
+import { dailyQuests, weeklyGoal, xpToday } from '../core/social.js';
 import { levelLabel } from '../data/courses/index.js';
 import { heatmap, ring } from '../ui/charts.js';
 import { byId } from '../data/catalog.js';
@@ -62,6 +63,8 @@ export default function today(el) {
         <button class="btn ghost sm" id="remind">${icon('calendar', 16)} Daily reminder</button>
       </div>
     </section>
+    ${(() => { const q = dailyQuests(s), wg = weeklyGoal(s); return html`<a class="card" href="#/social" style="display:block;margin-top:16px;text-decoration:none;color:inherit"><div class="row between"><strong>Daily quests: ${q.filter(x => x.done).length}/3</strong><span class="small muted">${xpToday(s)} XP today · ${wg.xp}/${wg.goal} this week</span></div>
+      <div class="row" style="gap:10px;margin-top:8px;flex-wrap:wrap">${q.map(x => html`<span class="chip ${x.done ? 'on' : ''}">${x.done ? icon('check', 14) : ''} ${x.title} (${x.value}/${x.goal})</span>`)}</div></a>`; })()}
 
     ${(() => { const thin = mine.filter(c => (alloc[c.id] || 0) < 8); return thin.length >= 2 ? html`<div class="callout warn" style="margin-top:16px">${icon('info')}<div><strong>Your time is spread thin.</strong> ${s.profile.dailyGoal} min/day across ${mine.length} languages gives ${thin.length} of them under 8 minutes a day, which is why their timelines are long. Progress is faster if you raise your daily time or pause some languages for now (you can resume any time — nothing is lost).
       <div class="row" style="margin-top:8px"><button class="btn sm" data-goal="${Math.min(240, s.profile.dailyGoal + 30)}">Raise to ${Math.min(240, s.profile.dailyGoal + 30)} min/day</button><button class="btn sm" data-pause="${thin.filter(c => c.status !== 'primary').map(c => c.id).join(',')}">Pause the ${thin.filter(c => c.status !== 'primary').length} smallest</button></div></div></div>` : ''; })()}

@@ -24,6 +24,7 @@ export const NAV = [
   { id: 'pronunciation', label: 'Pronunciation Lab', icon: 'mic', group: 'Study' },
   { id: 'compare', label: 'Language Comparison', icon: 'compare', group: 'Study' },
   { id: 'analytics', label: 'Analytics', icon: 'chart', group: 'You' },
+  { id: 'social', label: 'Quests & friends', icon: 'award', group: 'You' },
   { id: 'achievements', label: 'Achievements', icon: 'award', group: 'You' },
   { id: 'settings', label: 'Settings', icon: 'settings', group: 'You' },
 ];

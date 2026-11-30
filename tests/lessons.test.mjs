@@ -195,3 +195,28 @@ test('report: weekly report, recommendations and personal pace come from the lea
   const slow = fresh(); for (let i = 0; i < 40; i++) slow.log.push({ t: now - i * 1000, c: 'es', ok: i % 2 });
   assert.equal(paceFactor(slow, 'es', now), 0.5, 'struggling: half the new material');
 });
+
+test('social: XP, daily quests, weekly goal and friend codes work offline and reject bad codes', async () => {
+  const S = await import('../js/core/social.js');
+  const st = migrate({ profile: { name: 'Ana' } }); ensureCourse(st, 'es');
+  const now = new Date('2026-11-30T15:00:00');
+  assert.equal(S.xpToday(st, now), 0);
+  const q1 = S.dailyQuests(st, now), q2 = S.dailyQuests(st, now);
+  assert.equal(q1.length, 3); assert.deepEqual(q1.map(q => q.id), q2.map(q => q.id), 'same quests all day');
+  const lesson = Ls.buildUnitLesson(st, COURSES.es, Ls.nextLesson(st, COURSES.es).id, {});
+  lesson.blocks[0].items.slice(0, 10).forEach((ex, i) => recordAnswer(st, ex, { verdict: 'correct' }, now.getTime() - 60e3 + i));
+  Ls.markLessonDone(st, 'es', lesson.lesson.id, 1, now.getTime());
+  assert.equal(S.xpToday(st, now), 10 * S.XP.correct + S.XP.lesson);
+  assert.equal(S.weeklyGoal(st, now).xp, 15);
+  const code = S.friendCode(st, { es: 'Spanish' }, now);
+  assert.match(code, /^LF1\./);
+  const f = S.parseFriendCode(code);
+  assert.equal(f.name, 'Ana'); assert.equal(f.xp, 15); assert.equal(f.langs[0][0], 'Spanish'); assert.match(f.langs[0][1], /^(Pre-A1|A1|A2)$/);
+  const other = migrate({ profile: { name: 'Ben' } });
+  S.addFriend(other, code);
+  const board = S.leaderboard(other, now);
+  assert.equal(board[0].name, 'Ana'); assert.equal(board[0].xp, 15); assert.equal(board[1].me, true);
+  assert.throws(() => S.parseFriendCode('hello'), /Not a LanguageForge/);
+  assert.throws(() => S.parseFriendCode('LF1.@@@'), /damaged/);
+  assert.equal(S.leaderboard(other, new Date('2026-12-14T12:00:00'))[1].xp, 0, 'an old code counts 0 in a later week');
+});
