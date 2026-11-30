@@ -191,7 +191,7 @@ export const CATALOG = [
   L('ceb', 'Cebuano', 'ceb', 'Austronesian › Philippine', 'Visayas, Mindanao (Philippines)', 'latin', 'living', { endonym: 'Sinugbuanong Binisaya' , tier: 'structured', course: 'ceb' }),
   L('tpi', 'Tok Pisin', 'tpi', 'Creole › English-based', 'Papua New Guinea', 'latin', 'living', { endonym: 'Tok Pisin' , tier: 'structured', course: 'tpi' }),
   L('haw', 'Hawaiian', 'haw', 'Austronesian', 'Hawaiʻi', 'latin', 'endangered', { tier: 'structured', course: 'haw', endonym: 'ʻŌlelo Hawaiʻi' }),
-  L('mi', 'Māori', 'mri', 'Austronesian', 'Aotearoa New Zealand', 'latin', 'living'),
+  L('mi', 'Māori', 'mri', 'Austronesian', 'Aotearoa New Zealand', 'latin', 'living', { tier: 'structured', course: 'mi', endonym: 'Te reo Māori' }),
   L('mg', 'Malagasy', 'plt', 'Austronesian', 'Madagascar', 'latin', 'living', { tier: 'structured', course: 'mg' }),
   L('mn', 'Mongolian', 'khk', 'Mongolic', 'Mongolia', 'cyrillic', 'living', { tier: 'structured', course: 'mn' }),
   L('sw', 'Swahili', 'swh', 'Niger-Congo › Bantu', 'East Africa', 'latin', 'living', { tier: 'structured', course: 'sw' }),
