@@ -11,7 +11,7 @@
   --shadow-1: 0 1px 2px rgba(40, 30, 10, .06), 0 1px 1px rgba(40, 30, 10, .04);
   --shadow-2: 0 8px 28px -12px rgba(40, 30, 10, .22), 0 2px 6px rgba(40, 30, 10, .05);
   --r-1: 10px; --r-2: 16px; --r-3: 24px;
-  --font-ui: 'Inter', 'Noto Sans Coptic', 'Noto Sans Syriac', 'Noto Naskh Arabic', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-ui: 'Inter', 'Noto Sans Coptic', 'Noto Sans Syriac', 'Noto Naskh Arabic', 'Noto Sans Gothic', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
   --font-display: 'Fraunces', 'Iowan Old Style', 'Palatino Linotype', Georgia, serif;
   --fs: 1;
   --side: 252px;

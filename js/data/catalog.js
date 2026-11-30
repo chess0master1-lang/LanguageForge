@@ -77,7 +77,7 @@ export const CATALOG = [
   L('akk', 'Akkadian', 'akk', 'Afro-Asiatic › Semitic', 'Mesopotamia', 'cuneiform', 'historical'),
   L('sux', 'Sumerian', 'sux', 'Isolate', 'Mesopotamia', 'cuneiform', 'historical'),
   L('gez', "Ge'ez", 'gez', 'Afro-Asiatic › Semitic', 'Ethiopia, Eritrea', 'ethiopic', 'liturgical'),
-  L('chu', 'Old Church Slavonic', 'chu', 'Indo-European › Slavic', 'Eastern Europe', 'cyrillic', 'liturgical'),
+  L('chu', 'Old Church Slavonic', 'chu', 'Indo-European › Slavic', 'Eastern Europe', 'cyrillic', 'liturgical', { note: 'Studied through Church Slavonic of the Elizabeth Bible (1751) — the later liturgical recension, not the 9th–11th-century Old Church Slavonic canon.' }),
   L('got', 'Gothic', 'got', 'Indo-European › Germanic', 'Europe', 'gothic', 'historical'),
   L('non', 'Old Norse', 'non', 'Indo-European › Germanic', 'Scandinavia', 'latin', 'historical'),
   L('pli', 'Pali', 'pli', 'Indo-European › Indo-Aryan', 'South & Southeast Asia', 'latin', 'liturgical'),
@@ -212,8 +212,11 @@ export function searchCatalog({ q = '', family = '', script = '', kind = '', tie
 // ——— Attach Tatoeba sentence packs and list every pack language ———
 const PACK_ALIAS = { ydd: 'yid', azj: 'aze', uzn: 'uzb', lav: 'lvs', khk: 'mon', quz: 'que', gug: 'grn', arb: 'ara', plt: 'mlg', pbt: 'pus', iku: 'ike', nhn: 'nah' };
 const usedPacks = new Set();
-const PACK_BY_ID = { 'cop-boh': 'cop_boh', 'cop-sah': 'cop_sah' }; // Coptic SCRIPTORIUM packs
-for (const [id, code] of Object.entries(PACK_BY_ID)) { const l = CATALOG.find(x => x.id === id); if (l && packByCode[code]) { l.pack = code; usedPacks.add(code); } }
+const PACK_BY_ID = { 'cop-boh': 'cop_boh', 'cop-sah': 'cop_sah', chu: 'bib_chu' }; // Coptic SCRIPTORIUM / scripture packs
+// Additional scripture packs (verse-aligned with the CC0 BSB English) that extend a language's course.
+export const EXTRA_PACKS = { hbo: ['bib_hbo'], grc: ['bib_grc'], syc: ['bib_syc'], lat: ['bib_lat'], got: ['bib_got'] };
+for (const [id, code] of Object.entries(PACK_BY_ID)) { const l = CATALOG.find(x => x.id === id); if (l && packByCode[code]) { l.pack = code; usedPacks.add(code); if (l.tier === 'catalog') { l.tier = 'corpus'; l.course = l.id; } } }
+for (const codes of Object.values(EXTRA_PACKS)) codes.forEach(c => usedPacks.add(c));
 for (const l of CATALOG) {
   const code = PACK_ALIAS[l.iso] || l.iso;
   if (l.pack || l.alias || l.parent || usedPacks.has(code) || !packByCode[code]) continue;

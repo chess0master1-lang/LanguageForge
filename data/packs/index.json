@@ -4769,6 +4769,102 @@
 "C1": 500
 },
 "selected": 4000
+},
+{
+"code": "bib_hbo",
+"name": "Biblical Hebrew (Westminster Leningrad Codex)",
+"script": "hebrew",
+"dir": "rtl",
+"totalPairs": 23011,
+"audioCount": 0,
+"bands": {
+"A1": 144,
+"A2": 124,
+"B1": 417,
+"B2": 1000,
+"C1": 54
+},
+"selected": 1739
+},
+{
+"code": "bib_grc",
+"name": "Koine Greek (STEPBible Statistical Restoration GNT)",
+"script": "greek",
+"dir": "ltr",
+"totalPairs": 7907,
+"audioCount": 0,
+"bands": {
+"A1": 3,
+"A2": 133,
+"B1": 848,
+"B2": 1000,
+"C1": 487
+},
+"selected": 2471
+},
+{
+"code": "bib_syc",
+"name": "Classical Syriac (Peshitta)",
+"script": "syriac",
+"dir": "rtl",
+"totalPairs": 7940,
+"audioCount": 0,
+"bands": {
+"A1": 11,
+"A2": 216,
+"B1": 1100,
+"B2": 1000,
+"C1": 101
+},
+"selected": 2428
+},
+{
+"code": "bib_lat",
+"name": "Latin (Clementine Vulgate)",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 30282,
+"audioCount": 0,
+"bands": {
+"A1": 49,
+"A2": 424,
+"B1": 1100,
+"B2": 1000,
+"C1": 500
+},
+"selected": 3073
+},
+{
+"code": "bib_got",
+"name": "Gothic (Wulfila Bible)",
+"script": "gothic",
+"dir": "ltr",
+"totalPairs": 3476,
+"audioCount": 0,
+"bands": {
+"A1": 7,
+"A2": 99,
+"B1": 617,
+"B2": 1000,
+"C1": 327
+},
+"selected": 2050
+},
+{
+"code": "bib_chu",
+"name": "Church Slavonic (Elizabeth Bible)",
+"script": "cyrillic",
+"dir": "ltr",
+"totalPairs": 30261,
+"audioCount": 0,
+"bands": {
+"A1": 127,
+"A2": 294,
+"B1": 1100,
+"B2": 1000,
+"C1": 500
+},
+"selected": 3021
 }
 ]
 }

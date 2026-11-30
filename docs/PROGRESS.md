@@ -108,6 +108,12 @@ See `README.md`. The app must be served over HTTPS (or `localhost`) for the serv
 ### Coptic from real texts
 Bohairic and Sahidic now continue past the authored units into **3,496 / 4,000 real sentences** from Coptic SCRIPTORIUM (Bible books, Shenoute, Apophthegmata Patrum, saints’ lives…), each with its English translation and an expert-annotated **word-structure breakdown** (morphemes, lemmas, parts of speech) shown in feedback. Built by `scripts/coptic/build_coptic.py`; licences checked per corpus (see DATA.md).
 
+### Classical & liturgical languages from original texts
+Verse-aligned scripture packs (original language + CC0 Berean Standard Bible English) now extend **Biblical Hebrew** (WLC), **Koine Greek** (STEPBible GNT, CC BY 4.0), **Classical Syriac** (Peshitta — the course grows from ~30 to 2,460 entries), **Latin** (Clementine Vulgate), **Gothic** (Wulfila) and make **Church Slavonic** studiable (Elizabeth Bible, labelled as the later recension). Built by `scripts/bible/build_bible.py`.
+
+### This session’s other additions
+Frequency word lists with Wiktionary look-up and a concordance of real example sentences; offline status + “download all packs”; a spread-thin warning with one-click fixes; simplest-first sentence ordering; alphabet units that stay current until the script is learned; reference tutor that returns labelled real example sentences; 8,000-sentence packs for the ~35 largest languages.
+
 ## Route to C2 (what it takes)
 
 C2 requires several thousand hours and roughly 5,000+ word families, extensive authentic reading and listening, and production with feedback. To get there inside LanguageForge without inventing content, each language needs: (1) licensed sentence/audio corpora integrated (Tatoeba, Common Voice, Coptic Scriptorium, Wiktionary/Kaikki), (2) B2–C2 grammar and texts written or reviewed by specialists, (3) graded authentic material with rights cleared, and (4) the optional AI partner for open production practice. This is the work plan below, language by language.

@@ -3,7 +3,7 @@
 import { makeCourse } from './courses/_make.js';
 import { COURSES, extend } from './courses/index.js';
 import { packByCode } from './pack-index.js';
-import { CATALOG, byId } from './catalog.js';
+import { CATALOG, byId, EXTRA_PACKS } from './catalog.js';
 
 export const BANDS = ['A1', 'A2', 'B1', 'B2', 'C1'];
 const BAND_TITLE = {
@@ -41,15 +41,15 @@ function unitsFor(pack, base, prefix) {
 }
 
 export function buildCorpusCourse(cat, pack, meta = packByCode[pack.code] || {}) {
-  const textual = TEXTUAL.has(pack.code) || ['historical'].includes(cat?.kind);
-  const p1 = meta.p1 || '';
+  const textual = pack.textual || TEXTUAL.has(pack.code) || ['historical', 'liturgical'].includes(cat?.kind);
+  const p1 = pack.code.startsWith('bib_') ? '' : (meta.p1 || '');
   const first = pack.s.find(r => r[3] === 'A1')?.[1] || pack.s[0]?.[1] || cat.name;
   const emblem = pack.script === 'latin' ? cat.name[0] : ([...first].find(ch => /\p{L}/u.test(ch)) || cat.name[0]);
   return makeCourse({
     id: cat.id, catalogId: cat.id, name: cat.name, variety: `${cat.name} — sentences from Tatoeba`, corpus: true,
-    script: pack.script, dir: pack.dir, bcp47: p1 || pack.code, tts: [p1, pack.code].filter(Boolean), sr: textual ? null : (p1 || null),
+    script: pack.script, dir: pack.dir, bcp47: p1 || (pack.code.startsWith('bib_') ? cat.iso : pack.code), tts: [p1, pack.code].filter(Boolean), sr: textual ? null : (p1 || null),
     hue: hueOf(pack.code), emblem, framework: textual ? 'textual' : 'cefr', translit: false, charTokens: pack.charTokens,
-    review: `${pack.code === 'cmn' ? 'Note: Tatoeba Mandarin mixes Simplified and Traditional characters as contributors wrote them. ' : ''}Built from ${pack.s.length.toLocaleString()} human-translated sentences contributed to Tatoeba (CC BY 2.0 FR). Difficulty bands are automatic estimates from sentence length and word frequency. No authored grammar lessons yet — use the tutor, Advanced Lab and reference grammars.`,
+    review: pack.code.startsWith('bib_') ? `Built from ${pack.s.length.toLocaleString()} verses of ${pack.source.split(' via')[0]} (${pack.license}), each aligned with the Berean Standard Bible (CC0). Difficulty bands are automatic estimates.` : `${pack.code === 'cmn' ? 'Note: Tatoeba Mandarin mixes Simplified and Traditional characters as contributors wrote them. ' : ''}Built from ${pack.s.length.toLocaleString()} human-translated sentences contributed to Tatoeba (CC BY 2.0 FR). Difficulty bands are automatic estimates from sentence length and word frequency. No authored grammar lessons yet — use the tutor, Advanced Lab and reference grammars.`,
     sources: [{ title: 'Tatoeba — collaborative sentence corpus (tatoeba.org)', use: `${pack.totalPairs.toLocaleString()} ${cat.name}–English pairs available; ${pack.s.length.toLocaleString()} selected. Licence CC BY 2.0 FR; audio licences per recording.` }],
     units: unitsFor(pack, 0, 'Band '),
     vocab: sentenceEntries(pack, 0),
@@ -61,7 +61,7 @@ export function buildCorpusCourse(cat, pack, meta = packByCode[pack.code] || {})
 /** Which pack (if any) belongs to a course or catalogue id. */
 export function packFor(id) {
   const cat = byId[id] || CATALOG.find(l => l.course === id);
-  return cat?.pack ? { cat, code: cat.pack } : null;
+  return cat?.pack || EXTRA_PACKS[cat?.id] ? { cat, code: cat.pack || null } : null;
 }
 
 const loaded = new Set();
@@ -69,13 +69,20 @@ const loaded = new Set();
 export async function ensureCourse(id) {
   const pf = packFor(id);
   if (!pf || loaded.has(pf.cat.id)) return COURSES[pf?.cat.course || id] || null;
-  const pack = await loadPackData(pf.code);
+  const pack = pf.code ? await loadPackData(pf.code) : null;
   const courseId = pf.cat.course || pf.cat.id;
-  if (COURSES[courseId] && !COURSES[courseId].corpus) {
+  if (!pack) { /* authored course with scripture packs only */ }
+  else if (COURSES[courseId] && !COURSES[courseId].corpus) {
     // Authored course: continue into real-sentence bands after the authored units.
     COURSES[courseId] = extend(COURSES[courseId], { units: unitsFor(pack, 100, 'Real sentences '), vocab: sentenceEntries(pack, 100), sources: [{ title: pack.source || 'Tatoeba — collaborative sentence corpus (tatoeba.org)', use: `${pack.s.length.toLocaleString()} graded real sentences (${pack.license || 'CC BY 2.0 FR'}) continue the course after the authored units.` }], meta: { packCode: pack.code, words: pack.words } });
   } else {
     COURSES[courseId] = buildCorpusCourse(pf.cat, pack);
+  }
+  for (const extra of EXTRA_PACKS[pf.cat.id] || []) {
+    try {
+      const xp = await loadPackData(extra);
+      COURSES[courseId] = extend(COURSES[courseId], { units: unitsFor(xp, 200, 'Scripture readings '), vocab: sentenceEntries(xp, 200), sources: [{ title: xp.source, use: `${xp.s.length.toLocaleString()} verses (${xp.license}), aligned with English.` }] });
+    } catch (e) { console.warn('extra pack failed', extra, e); }
   }
   loaded.add(pf.cat.id);
   return COURSES[courseId];
