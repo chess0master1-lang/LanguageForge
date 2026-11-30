@@ -12,7 +12,7 @@ Last reviewed: 2026-11-30. Duolingo facts come from its help pages (“What is S
 | 2 | Privacy and account | No account; data stays on the device | Account; progress stored on Duolingo’s servers | **LanguageForge** |
 | 3 | Apps and offline | Installable web app, fully offline; no app-store app | Native iOS and Android apps and web; Max features mobile-only | **Tie** (offline vs polish) |
 | 4 | Languages | 313, incl. classical, liturgical and endangered (most are sentence practice only) | About 40 | **LanguageForge** |
-| 5 | Amount of material per course | Spanish: 1,138 units and 14,741 lessons (18 written units plus 1,120 units of 25 real sentences each, 28,000 sentences); 50 courses have 250+ units; small languages far less (see below) | Large courses about 230–250 units and 5,000–6,750 lessons (third-party estimates) | **LanguageForge** on count; Duolingo’s lessons are hand-made |
+| 5 | Amount of material per course | Spanish: 1,144 units and 14,794 lessons (24 written units plus 1,120 units of 25 real sentences each, 28,000 sentences); 50 courses have 250+ units; small languages far less (see below) | Large courses about 230–250 units and 5,000–6,750 lessons (third-party estimates) | **LanguageForge** on count; Duolingo’s lessons are hand-made |
 | 6 | Highest level taught | Written units to C1 in 98 languages, C2 units in 68 (thin; see #5) | B2, free since April 2026 in 9 languages; no C1/C2 courses | **LanguageForge** on ceiling only |
 | 7 | Content review | Authored for LanguageForge; all pending native-speaker review | Paid teams and testing (some newer courses built with AI) | **Duolingo** |
 | 8 | Grammar teaching | Every unit has explanations, drills and common mistakes, up to C1/C2 | Short tips; Explain My Answer explains individual answers | **LanguageForge** |
@@ -40,9 +40,9 @@ Last reviewed: 2026-11-30. Duolingo facts come from its help pages (“What is S
 
 | | LanguageForge | Duolingo (third-party estimates) |
 |---|---|---|
-| Courses | 302 studiable courses for 315 catalogue languages, all from English | About 40 languages; about 260–280 courses counting every source language (about 40 from English) |
-| Units | 40,465 | Spanish from English about 230–250; most courses fewer |
-| Lessons | 518,270 | Spanish from English about 5,000–6,750 |
+| Courses | 305 studiable courses for 318 catalogue languages, all from English | About 40 languages; about 260–280 courses counting every source language (about 40 from English) |
+| Units | 40,546 | Spanish from English about 230–250; most courses fewer |
+| Lessons | 518,934 | Spanish from English about 5,000–6,750 |
 | Courses with 1,000+ units | 13 (Spanish, French, German, Italian, Portuguese, Russian, Turkish, Ukrainian, Hebrew, Hungarian, Esperanto, Berber, Japanese) | none |
 | Courses with 250+ units | 50 | a handful of the largest |
 
@@ -50,7 +50,7 @@ How the counts are made, so they can be checked: a unit is either a written unit
 
 What the numbers do not say: sentence units are ordered by an automatic difficulty estimate, not by a teacher; the sentences are human translations but not reviewed for teaching; and the thinnest courses (Hawaiian 6 units, Navajo 7, Zulu 16, Haitian Creole 20, Scottish Gaelic 39, Guarani 39) are much smaller than Duolingo’s courses for the same languages, because Tatoeba has few English-linked sentences for them.
 
-Duolingo’s languages, LanguageForge units / lessons: Spanish 1,138 / 14,741 · French 1,135 / 14,705 · German 1,136 / 14,704 · Italian 1,134 / 14,689 · Portuguese 1,134 / 14,685 · Russian 1,135 / 14,700 · Turkish 1,133 / 14,675 · Ukrainian 1,131 / 14,654 · Hebrew 1,131 / 14,653 · Hungarian 1,131 / 14,653 · Esperanto 1,131 / 14,655 · Japanese 1,065 / 13,788 · Dutch 813 / 10,512 · Finnish 810 / 10,487 · Polish 573 / 7,394 · Czech 571 / 7,373 · Latin 534 / 6,894 · Arabic 415 / 5,339 · Greek 413 / 5,315 · Swedish 411 / 5,293 · Danish 411 / 5,294 · Romanian 411 / 5,292 · Klingon 400 / 5,200 · Mandarin 386 / 4,954 · Yiddish 363 / 4,672 · Indonesian 349 / 4,489 · Vietnamese 330 / 4,242 · Korean 287 / 3,670 · Hindi 272 / 3,489 · Norwegian 260 / 3,329 · Catalan 137 / 1,734 · Swahili 113 / 1,425 · Irish 99 / 1,237 · Welsh 78 / 960 · Scottish Gaelic 39 / 503 · Guarani 39 / 505 · Haitian Creole 20 / 200 · Zulu 16 / 148 · Navajo 7 / 81 · Hawaiian 6 / 72.
+Duolingo’s languages, LanguageForge units / lessons: Spanish 1,144 / 14,794 · French 1,141 / 14,756 · German 1,141 / 14,743 · Russian 1,140 / 14,740 · Italian 1,139 / 14,728 · Portuguese 1,139 / 14,724 · Hebrew 1,134 / 14,676 · Turkish 1,133 / 14,675 · Ukrainian 1,131 / 14,654 · Hungarian 1,131 / 14,653 · Esperanto 1,131 / 14,655 · Japanese 1,070 / 13,830 · Dutch 816 / 10,536 · Finnish 810 / 10,487 · Polish 573 / 7,394 · Czech 571 / 7,373 · Latin 534 / 6,894 · Arabic 419 / 5,372 · Swedish 414 / 5,316 · Greek 413 / 5,315 · Danish 411 / 5,294 · Romanian 411 / 5,292 · Klingon 400 / 5,200 · Mandarin 390 / 4,984 · Yiddish 363 / 4,672 · Indonesian 351 / 4,504 · Vietnamese 330 / 4,242 · Korean 291 / 3,701 · Hindi 275 / 3,511 · Norwegian 260 / 3,329 · Catalan 137 / 1,734 · Swahili 113 / 1,425 · Irish 99 / 1,237 · Welsh 78 / 960 · Scottish Gaelic 39 / 503 · Guarani 39 / 505 · Haitian Creole 20 / 200 · Zulu 16 / 148 · Navajo 7 / 81 · Hawaiian 6 / 72.
 
 ## The 98 complete zero-to-C1 routes
 
