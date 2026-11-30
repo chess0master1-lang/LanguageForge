@@ -9,7 +9,7 @@ import { mistakeList, mistakeStats, mistakeDue, MASTER_STREAK } from '../core/mi
 import { weeklyReport, reportLines, recommendations } from '../core/report.js';
 
 const PAGE = 30;
-const KIND_ICON = { learn: 'book', words: 'vault', listen: 'volume', speak: 'mic', write: 'pen', read: 'book', review: 'practice', test: 'award', grammar: 'grammar', dialogue: 'chat', roleplay: 'chat', letters: 'pen' };
+const KIND_ICON = { audio: 'volume', learn: 'book', words: 'vault', listen: 'volume', speak: 'mic', write: 'pen', read: 'book', review: 'practice', test: 'award', grammar: 'grammar', dialogue: 'chat', roleplay: 'chat', letters: 'pen' };
 
 export default function course(el, [courseId, focus]) {
   const c = COURSES[courseId] || activeCourse();
@@ -58,7 +58,7 @@ export default function course(el, [courseId, focus]) {
         return html`<div class="unit-node ${complete || sk ? 'done' : isNow ? 'now' : ''}" style="margin-bottom:10px"><div class="unit-dot">${complete ? icon('check', 20) : (unit.k || unit.n)}</div>
           <div style="min-width:0;flex:1"><div class="row between"><strong>${unit.title}</strong><span class="tiny faint">${sk ? 'Skipped (placed above) · ' : ''}${d}/${lessons.length}</span></div>
           <p class="small muted" style="margin:4px 0">${unit.goal}</p>
-          <div class="row" style="flex-wrap:wrap;gap:6px;margin-top:6px">${lessons.map(l => html`<a class="chip ${done[l.id] ? 'on' : ''}" href="#/lesson/${c.id}/U${l.id}" title="${l.title} · ${KIND_SKILL[l.kind] || ''}">${done[l.id] ? icon('check', 14) : icon(KIND_ICON[l.kind] || 'book', 14)} ${l.title.length > 34 ? `${l.title.slice(0, 32)}…` : l.title}</a>`)}</div>
+          <div class="row" style="flex-wrap:wrap;gap:6px;margin-top:6px">${lessons.map(l => html`<a class="chip ${done[l.id] ? 'on' : ''}" href="${l.kind === 'audio' ? `#/audio/${c.id}/${l.id}` : `#/lesson/${c.id}/U${l.id}`}" title="${l.title} · ${KIND_SKILL[l.kind] || ''}">${done[l.id] ? icon('check', 14) : icon(KIND_ICON[l.kind] || 'book', 14)} ${l.title.length > 34 ? `${l.title.slice(0, 32)}…` : l.title}</a>`)}</div>
           <div class="row" style="margin-top:8px"><a class="btn sm ${isNow ? 'primary' : ''}" href="#/lesson/${c.id}/U${nextL.id}">${d ? 'Continue' : 'Start'} ${icon('arrow', 14)}</a></div></div></div>`;
       });
       const more = from + PAGE < sec.units.length;

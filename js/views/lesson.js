@@ -28,6 +28,7 @@ export default function lesson(el, [courseId, mode]) {
   const unitLessonId = typeof mode === 'string' && mode.startsWith('U') ? mode.slice(1) : null;
   const exitHref = unitLessonId || mode === 'mistakes' ? `#/course/${courseId}` : '#/today';
   let plan;
+  if (unitLessonId && /\.audio$/.test(unitLessonId)) { go(`#/audio/${courseId}/${unitLessonId}`); return; }
   if (unitLessonId) plan = buildUnitLesson(s0, course, unitLessonId, opts);
   else if (mode === 'mistakes') {
     const items = mistakeItems(s0, course, 20, Date.now(), opts);

@@ -35,7 +35,7 @@ test('lessons: every lesson of a Spanish unit builds non-empty, null-free exerci
   const c = COURSES.es;
   const st = fresh();
   const unit = Ls.orderedUnits(c)[0];
-  for (const l of Ls.unitLessons(c, unit)) {
+  for (const l of Ls.unitLessons(c, unit).filter(x => x.kind !== 'audio')) {
     const b = Ls.buildUnitLesson(st, c, l.id, { tts: true });
     const items = b.blocks.flatMap(x => x.items);
     assert.ok(items.length > 0, l.id);
@@ -106,9 +106,9 @@ test('packs: big sentence packs become many units in band order, and unit lesson
   assert.ok(o.lessons > 10000, `Spanish has ${o.lessons} lessons`);
   const u = sentenceUnits[5];
   const kinds = Ls.unitLessons(c, u).map(l => l.kind);
-  for (const k of ['learn', 'words', 'listen', 'speak', 'write', 'read', 'review', 'test']) assert.ok(kinds.includes(k), k);
+  for (const k of ['learn', 'words', 'listen', 'speak', 'audio', 'write', 'read', 'review', 'test']) assert.ok(kinds.includes(k), k);
   const st = fresh();
-  for (const l of Ls.unitLessons(c, u)) {
+  for (const l of Ls.unitLessons(c, u).filter(x => x.kind !== 'audio')) {
     const items = Ls.buildUnitLesson(st, c, l.id, {}).blocks.flatMap(b => b.items);
     assert.ok(items.length && items.every(Boolean), l.id);
   }

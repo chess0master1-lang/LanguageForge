@@ -15,6 +15,7 @@ const VIEWS = {
   path: () => import('./views/path.js'),
   course: () => import('./views/course.js'),
   social: () => import('./views/social.js'),
+  audio: () => import('./views/audio.js'),
   practice: () => import('./views/practice.js'),
   conversation: () => import('./views/conversation.js'),
   immersion: () => import('./views/immersion.js'),

@@ -92,8 +92,11 @@ export function skippedUnits(state, course) {
 }
 
 // ---- lesson outlines ---------------------------------------------------------------------------------------------
-const KIND_TITLE = { learn: 'Learn', words: 'Words in context', listen: 'Listening', speak: 'Speaking', write: 'Writing', read: 'Reading', review: 'Review', test: 'Unit test', grammar: 'Grammar', dialogue: 'Dialogue', roleplay: 'Role-play', letters: 'Letters' };
-export const KIND_SKILL = { learn: 'vocabulary', words: 'vocabulary', listen: 'listening', speak: 'speaking', write: 'writing', read: 'reading', review: 'mixed', test: 'mixed', grammar: 'grammar', dialogue: 'listening', roleplay: 'speaking', letters: 'script' };
+const KIND_TITLE = { learn: 'Learn', words: 'Words in context', listen: 'Listening', speak: 'Speaking', write: 'Writing', read: 'Reading', review: 'Review', test: 'Unit test', grammar: 'Grammar', dialogue: 'Dialogue', roleplay: 'Role-play', letters: 'Letters', audio: 'Audio lesson (hands-free)' };
+export const KIND_SKILL = { learn: 'vocabulary', words: 'vocabulary', listen: 'listening', speak: 'speaking', write: 'writing', read: 'reading', review: 'mixed', test: 'mixed', grammar: 'grammar', dialogue: 'listening', roleplay: 'speaking', letters: 'script', audio: 'listening' };
+
+// A hands-free audio lesson needs native recordings or a language the device can be asked to speak.
+const hasAudio = (course, items) => !!(course.tts?.length || items.some(v => v.audio));
 
 /** The lessons of one unit, as descriptors { id, unit, kind, k, title }. */
 export function unitLessons(course, unit) {
@@ -113,7 +116,7 @@ export function unitLessons(course, unit) {
   if (sentences.length && !words.length) {
     const n = Math.ceil(sentences.length / LEARN_SENTENCES);
     for (let k = 1; k <= n; k++) add('learn', k, `Learn ${k} of ${n}`);
-    add('words'); add('listen'); add('speak'); add('write'); add('read'); add('review'); add('test');
+    add('words'); add('listen'); add('speak'); if (hasAudio(course, items)) add('audio'); add('write'); add('read'); add('review'); add('test');
     return L;
   }
   const n = Math.ceil(words.length / LEARN_WORDS);
@@ -125,6 +128,7 @@ export function unitLessons(course, unit) {
   (ix.scenarios.get(unit.n) || []).forEach((sc, i) => add('roleplay', i + 1, `Role-play: ${sc.title}`));
   (ix.texts.get(unit.n) || []).forEach((t, i) => add('read', i + 1, `Reading: ${t.title}`));
   add('speak');
+  if (hasAudio(course, items)) add('audio');
   add('write', 0, (ix.writing.get(unit.n) || []).length ? `Writing: ${(ix.writing.get(unit.n))[0].prompt.slice(0, 60)}…` : 'Writing');
   add('review'); add('test');
   return L;
@@ -239,6 +243,7 @@ export function buildUnitLesson(state, course, lessonId, opts = {}) {
   const speakable = isCorpus ? sentences.map(asSentence) : [...examples, ...course.grammar.filter(g => g.u === unit.n).flatMap(g => (g.examples || []).map(([t, e]) => ({ t, en: X.splitGloss(e).en, tr: X.splitGloss(e).tr })))];
 
   switch (lesson.kind) {
+    case 'audio': break; // played by the audio view (js/views/audio.js), not as exercises
     case 'letters': {
       const letters = SCRIPTS[course.script]?.letters || [];
       const idx = [...Array(letters.length).keys()].slice((lesson.k - 1) * LETTERS_PER_LESSON, lesson.k * LETTERS_PER_LESSON);
