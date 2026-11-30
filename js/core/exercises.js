@@ -184,12 +184,14 @@ function hintFor(t) {
 /** Pool of verified example sentences: [target, english, translit?, source]. */
 export function sentencePool(course) {
   const out = [];
-  const push = (t, g, src) => { if (!t || !g) return; const { tr, en } = splitGloss(g); out.push({ t, en, tr, src }); };
-  course.vocab.forEach(v => v.ex && push(v.ex[0], v.ex[1], 'vocab'));
-  course.vocab.forEach(v => v.sentence && out.push({ t: v.t, en: v.en[0], tr: null, src: 'tatoeba', alts: v.alts, audio: v.audio }));
-  course.grammar.forEach(g => (g.examples || []).forEach(([t, e]) => push(t, e, 'grammar')));
-  course.dialogues.forEach(d => d.lines.forEach(([, t, e]) => push(t, e, 'dialogue')));
-  course.texts.forEach(x => x.paras.forEach(([t, e]) => push(t, e, 'text')));
+  // Each sentence carries the level of the material it comes from (lvl), so lessons can stay near the learner's level.
+  const L = l => (l ? lvl(l) : null);
+  const push = (t, g, src, level) => { if (!t || !g) return; const { tr, en } = splitGloss(g); out.push({ t, en, tr, src, lvl: L(level) }); };
+  course.vocab.forEach(v => v.ex && push(v.ex[0], v.ex[1], 'vocab', v.lvl));
+  course.vocab.forEach(v => v.sentence && out.push({ t: v.t, en: v.en[0], tr: null, src: 'tatoeba', alts: v.alts, audio: v.audio, lvl: L(v.lvl) }));
+  course.grammar.forEach(g => (g.examples || []).forEach(([t, e]) => push(t, e, 'grammar', g.level)));
+  course.dialogues.forEach(d => d.lines.forEach(([, t, e]) => push(t, e, 'dialogue', d.level)));
+  course.texts.forEach(x => x.paras.forEach(([t, e]) => push(t, e, 'text', x.level)));
   const seen = new Set();
   return out.filter(s => !seen.has(s.t) && seen.add(s.t));
 }

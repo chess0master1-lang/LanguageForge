@@ -312,6 +312,15 @@ test('lessons: reading and listening input stays near the learner’s level (no 
     const b = buildDailyLesson(s, COURSES[id], 30, { rnd: rng(3) }).blocks.find(x => x.id === 'input');
     assert.ok(b && levelIndex(b.context.d.level) >= min, `${id} placed ${placed}: input at ${b?.context?.d?.level}`);
   }
+  // Output and speaking sentences: from two levels below the unit to one above.
+  const X = await import('../js/core/exercises.js');
+  const lvOf = new Map(X.sentencePool(COURSES.es).map(x => [x.t, x.lvl]));
+  for (const [placed, lo, hi] of [[6, 4, 6], [2, 1, 3]]) {
+    const s = defaultState(); ensureCourse(s, 'es'); const cs = s.courses.es; cs.placed = placed;
+    for (const k of Object.keys(cs.skills)) cs.skills[k].est = placed - 0.2;
+    const items = buildDailyLesson(s, COURSES.es, 30, { rnd: rng(5) }).blocks.flatMap(b => b.items).filter(x => ['translate', 'order', 'sayit', 'speak'].includes(x.type) && !x.recite);
+    for (const x of items) { const l = lvOf.get(String(x.answer?.[0])); if (l != null) assert.ok(l >= lo && l <= hi, `placed ${placed}: “${x.answer[0]}” is level ${l}`); }
+  }
 });
 
 test('speaking at C2: one line of the course’s C2 reading to recite, without a review card', async () => {

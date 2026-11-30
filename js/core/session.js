@@ -162,8 +162,11 @@ export function buildDailyLesson(state, course, minutes, { tts = false, sr = fal
   if (input && mix.input > 0.1) blocks.push({ id: 'input', title: input.k === 'dialogue' ? `Listen: ${input.d.title}` : `Read: ${input.d.title}`, strand: 'input', objective: 'Understand connected language in context, then answer questions.', context: input,
     items: X.comprehensionExercises(course, input.d, input.k) });
 
-  // 6. Meaning-focused output — translate, order, speak, write.
-  const pool = X.sentencePool(course).filter(s => s.t.split(/\s+/).length <= 9);
+  // 6. Meaning-focused output — translate, order, speak, write. Sentences from two levels below the unit to one above,
+  //    when there are enough of them (this keeps “Estoy en casa.” out of a C2 lesson and C2 idioms out of an A2 one),
+  //    and a little longer at C1+.
+  const nearLevel = arr => { const near = arr.filter(s => s.lvl == null || (s.lvl >= ul - 2 && s.lvl <= ul + 1)); return near.length >= 6 ? near : arr; };
+  const pool = nearLevel(X.sentencePool(course).filter(s => s.t.split(/\s+/).length <= (ul >= 5 ? 14 : 9)));
   const outN = Math.max(2, Math.round(total * mix.output * 0.6));
   const outItems = [];
   const sents = shuffle(pool, rnd).slice(0, outN);
@@ -182,7 +185,7 @@ export function buildDailyLesson(state, course, minutes, { tts = false, sr = fal
     const lvl = overall(cs.skills, course.framework).est;
     const sp = [];
     const metSents = course.vocab.filter(v => v.sentence && state.cards[cardId(course.id, 'v', v.id)] && state.cards[cardId(course.id, 'v', v.id)].state !== 'new');
-    const poolS = X.sentencePool(course).filter(s => s.t.split(/\s+/).length <= (lvl >= 3 ? 16 : 9));
+    const poolS = nearLevel(X.sentencePool(course).filter(s => s.t.split(/\s+/).length <= (lvl >= 3 ? 16 : 9)));
     const asS = v => ({ t: v.t, en: v.en?.[0] ?? v.g, alts: v.alts, audio: v.audio, tr: v.tr });
     const known = shuffle(metSents.length >= 3 ? metSents.map(asS) : poolS, rnd);
     const nSay = Math.max(2, Math.round(total * 0.08)), nShadow = Math.max(1, Math.round(total * 0.05));
