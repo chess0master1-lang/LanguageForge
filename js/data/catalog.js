@@ -328,6 +328,9 @@ for (const p of FLORES_PACKS) {
   if (l.pack || l.course) (EXTRA_PACKS[l.id] ||= []).push(p.code);
   else { l.pack = p.code; l.tier = 'corpus'; l.course = l.id; }
 }
+// Written A1–C1 courses (30 November) for languages that entered the catalogue through a sentence pack:
+// the pack's sentence units still follow the written units, but the entry is now a full course.
+for (const id of ['nno', 'bos', 'ina', 'ido', 'sco', 'ast']) if (byId[id]) { byId[id].tier = 'structured'; byId[id].course = id; }
 
 // ——— Sub-varieties studied through a closely related course (clearly labelled “via …”) ———
 const VIA = {
