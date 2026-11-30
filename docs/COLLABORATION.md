@@ -1,0 +1,21 @@
+# Who edits what
+
+Two AI assistants work on LanguageForge at the same time. To avoid overwriting each other, each one owns a separate set of files.
+
+| Area | Owner | Files |
+|---|---|---|
+| User interface: layout, styling, navigation, page design, accessibility of the views | **Codex** | `css/`, `index.html`, `js/views/`, `js/ui/`, `assets/` |
+| Functionality and content: learning engine, scheduling, checking, lessons, courses, catalog, data, tests, documentation | **Claude** | `js/core/`, `js/data/`, `js/lib/`, `scripts/`, `tests/`, `docs/` |
+| Shared: needs a quick hand-over | either, one at a time | `sw.js` (precache list and `VERSION`), `js/app.js`, `js/main.js`, `manifest.webmanifest`, `README.md` |
+
+## Rules
+
+1. Only edit files in your own area. If a change needs a file in the other area, write the request in the next section instead of making the edit.
+2. `sw.js`: `scripts/add_course.py` adds course files and bumps `VERSION`. A UI change that adds a new file must add it to `PRECACHE` too; the test `offline: service worker precaches every app file` checks this.
+3. Before committing, run `node --test tests/core.test.mjs tests/app.test.mjs tests/checker.test.mjs`. The full suite (`node --test tests/`) takes several minutes.
+4. Pull before you start, and commit small, focused changes. End commit messages with the assistant’s own co-author line.
+5. Content honesty rules stay the same for both: no invented translations or citations, and authored content stays marked “pending native-speaker review”.
+
+## Requests across areas
+
+- (none yet)

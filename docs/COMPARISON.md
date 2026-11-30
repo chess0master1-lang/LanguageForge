@@ -14,7 +14,7 @@ Last reviewed: 2026-11-30. Competitor features are taken from what those product
 | # | Metric | LanguageForge | Duolingo Max | Winner |
 |---|---|---|---|---|
 | 1 | Languages you can study | 313, incl. classical, liturgical and endangered | about 40 | **LanguageForge** |
-| 2 | Courses with written lessons to C1 | 97 languages with a complete route (list below), 9 more course-only, 3 more with a self-study route | a few large courses reach about B2 | **LanguageForge** |
+| 2 | Courses with written lessons to C1 | 98 languages with a complete route (list below), 10 more course-only, 3 more with a self-study route | a few large courses reach about B2 | **LanguageForge** |
 | 3 | Price | Free, no ads | Subscription | **LanguageForge** |
 | 4 | Privacy and offline use | No account. Data stays on the device. Works offline | Account; partly offline | **LanguageForge** |
 | 5 | Grammar teaching | Every unit has explanations, drills and common mistakes, up to C1 | Short tips; Max explains individual answers | **LanguageForge** |
@@ -32,9 +32,9 @@ Last reviewed: 2026-11-30. Competitor features are taken from what those product
 
 **Total: LanguageForge 9 wins, 2 ties, Duolingo 5 wins.** Speaking (#9) is counted as a LanguageForge win on structured practice volume only. On spoken interaction and scoring (#12, #13), Duolingo wins.
 
-## The 97 complete zero-to-C1 routes
+## The 98 complete zero-to-C1 routes
 
-Modern Standard Arabic, Egyptian Arabic, Latin, Spanish, French, Haitian Creole, Italian, Portuguese, Galician, German, Luxembourgish, Dutch, West Frisian, Low German, Afrikaans, Swedish, Norwegian, Danish, Icelandic, Yiddish, Romanian, Catalan, Russian, Ukrainian, Belarusian, Polish, Czech, Slovak, Slovenian, Bulgarian, Macedonian, Serbian, Croatian, Greek, Armenian, Persian, Tajik, Central Kurdish (Sorani), Kurdish (Kurmanji), Pashto, Hindi, Urdu, Bengali, Punjabi, Gujarati, Odia, Assamese, Marathi, Nepali, Sinhala, Tamil, Telugu, Kannada, Malayalam, Hebrew, Amharic, Somali, Hausa, Turkish, Azerbaijani, Kazakh, Kyrgyz, Tatar, Uzbek, Finnish, Estonian, Hungarian, Georgian, Basque, Welsh, Irish, Lithuanian, Latvian, Albanian, Mandarin, Cantonese, Burmese, Japanese, Korean, Vietnamese, Khmer, Thai, Indonesian, Javanese, Sundanese, Malay, Tagalog, Cebuano, Malagasy, Mongolian, Swahili, Yoruba, Igbo, Zulu, Shona, Quechua and Esperanto.
+Modern Standard Arabic, Egyptian Arabic, Latin, Spanish, French, Haitian Creole, Italian, Portuguese, Galician, German, Luxembourgish, Dutch, West Frisian, Low German, Afrikaans, Swedish, Norwegian, Danish, Icelandic, Yiddish, Romanian, Catalan, Russian, Ukrainian, Belarusian, Polish, Czech, Slovak, Slovenian, Bulgarian, Macedonian, Serbian, Croatian, Greek, Armenian, Persian, Tajik, Central Kurdish (Sorani), Kurdish (Kurmanji), Pashto, Hindi, Urdu, Bengali, Punjabi, Gujarati, Odia, Assamese, Marathi, Nepali, Sinhala, Tamil, Telugu, Kannada, Malayalam, Hebrew, Amharic, Somali, Hausa, Turkish, Azerbaijani, Kazakh, Kyrgyz, Tatar, Bashkir, Uzbek, Finnish, Estonian, Hungarian, Georgian, Basque, Welsh, Irish, Lithuanian, Latvian, Albanian, Mandarin, Cantonese, Burmese, Japanese, Korean, Vietnamese, Khmer, Thai, Indonesian, Javanese, Sundanese, Malay, Tagalog, Cebuano, Malagasy, Mongolian, Swahili, Yoruba, Igbo, Zulu, Shona, Quechua and Esperanto.
 
 “Complete” means four things are all in place:
 - written units from A1 to C1
@@ -42,7 +42,15 @@ Modern Standard Arabic, Egyptian Arabic, Latin, Spanish, French, Haitian Creole,
 - reading material: a sizeable Wikipedia or a graded C1 sentence band
 - a real sentence pack
 
-It does **not** mean professional review: all authored content is new and awaits native speakers. Sa'idi Arabic, Levantine Arabic, Bhojpuri, Turkmen, Uyghur, Lao, Tok Pisin, Xhosa and Chichewa have written units to C1 but little extra open reading, so they are labelled course-only. Most of the remaining 231 or so languages have too little open, licensed material to reach C1 honestly.
+It does **not** mean professional review: all authored content is new and awaits native speakers. Sa'idi Arabic, Levantine Arabic, Bhojpuri, Turkmen, Uyghur, Lao, Tok Pisin, Xhosa and Chichewa have written units to C1 but little extra open reading, so they are labelled course-only. Most of the remaining 229 or so languages have too little open, licensed material to reach C1 honestly.
+
+## Still missing: languages over 200,000 speakers without a written course
+
+These still have only sentence practice, a self-study route, or nothing yet. They need either more open material or an author with stronger knowledge of the language, so they have not been written yet rather than written badly:
+- Africa: Oromo, Fula, Kinyarwanda / Kirundi, Akan (Twi), Tigrinya, Wolof, Lingala, Tswana, Sesotho, Luganda, Kabyle, Tachelhit
+- Asia: Hokkien, Wu (Shanghainese), Hakka, Sindhi, Maithili, Santali, Konkani, Manipuri, Kashmiri, Tibetan, Ilocano, Hiligaynon, Minangkabau
+- Americas: Guarani, Aymara, Nahuatl
+- Europe: Chechen, Chuvash, Breton, Occitan
 
 ## Other apps, briefly
 
