@@ -106,7 +106,7 @@ export const CATALOG = [
   L('lad', 'Ladino (Judaeo-Spanish)', 'lad', 'Indo-European › Romance', 'Diaspora', 'latin', 'endangered'),
   L('ru', 'Russian', 'rus', 'Indo-European › Slavic', 'Russia, Eurasia', 'cyrillic', 'living', { tier: 'structured', course: 'ru' }),
   L('uk', 'Ukrainian', 'ukr', 'Indo-European › Slavic', 'Ukraine', 'cyrillic', 'living'),
-  L('pl', 'Polish', 'pol', 'Indo-European › Slavic', 'Poland', 'latin', 'living'),
+  L('pl', 'Polish', 'pol', 'Indo-European › Slavic', 'Poland', 'latin', 'living', { tier: 'structured', course: 'pl', endonym: 'polski' }),
   L('cs', 'Czech', 'ces', 'Indo-European › Slavic', 'Czechia', 'latin', 'living'),
   L('bg', 'Bulgarian', 'bul', 'Indo-European › Slavic', 'Bulgaria', 'cyrillic', 'living'),
   L('sr', 'Serbian', 'srp', 'Indo-European › Slavic', 'Serbia', 'cyrillic', 'living'),
