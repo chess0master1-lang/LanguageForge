@@ -56,8 +56,15 @@ export function sentTokens(course, text) {
 }
 
 /** Exercises for real sentences (Tatoeba). Meaning first, then rebuilding, listening, gap-fill and recall. */
+/** “ⲁⲥⲕⲁⲁϥ = ⲁ (AUX) + ⲥ (PRON, ⲛⲧⲟⲥ) + ⲕⲁⲁ (VERB, ⲕⲱ) + ϥ (PRON, ⲛⲧⲟϥ)” from Coptic SCRIPTORIUM annotations. */
+export function fmtMorph(morph, max = 6) {
+  if (!morph) return '';
+  return morph.filter(w => w[1].length > 1 || w[1][0]?.[1]).slice(0, max).map(([surf, parts]) => `${surf} = ${parts.map(([f, lem, pos]) => `${f} (${pos}${lem ? `, ${lem}` : ''})`).join(' + ')}`).join('; ');
+}
+
 function sentenceExercise2(course, v, card, stage, { rnd = Math.random, tts = false, forceType = null }) {
-  const base = { courseId: course.id, level: lvl(v.lvl), cardId: cardId(course.id, 'v', v.id), cardKind: 'v', cardRef: v.id, item: v, audioUrl: audioUrlOf(v), credit: audioCredit(v), explain: `Translation${v.en.length > 1 ? 's' : ''}: ${v.en.join(' · ')}${v.alts?.length ? ` — also accepted: ${v.alts.join(' / ')}` : ''}` };
+  const morph = fmtMorph(v.morph);
+  const base = { courseId: course.id, level: lvl(v.lvl), cardId: cardId(course.id, 'v', v.id), cardKind: 'v', cardRef: v.id, item: v, audioUrl: audioUrlOf(v), credit: audioCredit(v) || (v.src ? `Source: ${v.src} · Coptic SCRIPTORIUM` : null), explain: `Translation${v.en.length > 1 ? 's' : ''}: ${v.en.join(' · ')}${v.alts?.length ? ` — also accepted: ${v.alts.join(' / ')}` : ''}${morph ? ` · Word structure: ${morph}` : ''}` };
   const hasAudio = !!base.audioUrl || tts;
   const toks = sentTokens(course, v.t);
   const sameBand = course.vocab.filter(x => x.sentence && x.lvl === v.lvl && x.id !== v.id);

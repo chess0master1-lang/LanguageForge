@@ -4737,6 +4737,38 @@
 "C1": 1
 },
 "selected": 30
+},
+{
+"code": "cop_boh",
+"name": "Bohairic Coptic",
+"script": "coptic",
+"dir": "ltr",
+"totalPairs": 24138,
+"audioCount": 0,
+"bands": {
+"A1": 196,
+"A2": 900,
+"B1": 1000,
+"B2": 900,
+"C1": 500
+},
+"selected": 3496
+},
+{
+"code": "cop_sah",
+"name": "Sahidic Coptic",
+"script": "coptic",
+"dir": "ltr",
+"totalPairs": 11149,
+"audioCount": 0,
+"bands": {
+"A1": 700,
+"A2": 900,
+"B1": 1000,
+"B2": 900,
+"C1": 500
+},
+"selected": 4000
 }
 ]
 }

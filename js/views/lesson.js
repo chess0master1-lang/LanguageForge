@@ -8,6 +8,7 @@ import { hasTTS, hasSR, speak } from '../core/speech.js';
 import { createRunner } from '../ui/runner.js';
 import { recorder, celebrate } from '../ui/record.js';
 import { SCRIPTS, joiningForms } from '../data/scripts.js';
+import { fmtMorph } from '../core/exercises.js';
 
 const STRAND = { language: 'Language-focused learning', input: 'Meaning-focused input', output: 'Meaning-focused output', fluency: 'Fluency development' };
 
@@ -56,7 +57,8 @@ export default function lesson(el, [courseId, mode]) {
         ${v.tr ? html`<div class="muted">${v.tr}</div>` : ''}
         <div><strong>${v.sentence ? v.en.join(' · ') : v.g}</strong> ${v.sentence ? '' : html`<span class="tiny faint">${v.pos}${v.gen ? ` · ${v.gen}` : ''}${v.reg ? ` · ${v.reg}` : ''}</span>`}</div>
         ${v.audio ? html`<div class="tiny faint">Native audio: ${v.audio[1]} · ${v.audio[2]}</div>` : ''}
-        ${v.tatoeba ? html`<div class="tiny faint">Tatoeba #${v.tatoeba} · CC BY 2.0 FR</div>` : ''}
+        ${v.tatoeba ? html`<div class="tiny faint">Tatoeba #${v.tatoeba} · CC BY 2.0 FR</div>` : ''}${v.src ? html`<div class="tiny faint">${v.src} · Coptic SCRIPTORIUM</div>` : ''}
+        ${v.morph ? html`<details class="tiny"><summary class="faint">Word structure</summary>${fmtMorph(v.morph, 12)}</details>` : ''}
         ${v.ex ? html`<div class="small">${tl(v.ex[0], course)} <span class="muted">— ${v.ex[1]}</span></div>` : ''}
         ${v.note ? html`<div class="tiny muted">${v.note}</div>` : ''}
         ${v.dial ? html`<div class="tiny faint">${Object.entries(v.dial).map(([k, x]) => `${k}: ${x}`).join(' · ')}</div>` : ''}</div>`)}</div>`

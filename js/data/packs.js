@@ -24,9 +24,9 @@ export async function loadPackData(code) {
 
 /** Convert pack rows into vocabulary-like “sentence entries” the whole engine understands. */
 export function sentenceEntries(pack, unitBase = 0) {
-  return pack.s.map(([sid, t, en, band, audio, alts]) => ({
+  return pack.s.map(([sid, t, en, band, audio, alts, morph, src]) => ({
     id: `s${sid}`, t, g: en.join('; '), pos: 'sentence', cat: `sentences ${band}`, u: unitBase + BANDS.indexOf(band) + 1, lvl: band,
-    sentence: true, en, audio: audio || null, alts: alts || [], tatoeba: sid,
+    sentence: true, en, audio: audio || null, alts: alts || [], tatoeba: src ? null : sid, morph: morph || null, src: src || null,
   }));
 }
 
@@ -71,7 +71,7 @@ export async function ensureCourse(id) {
   const courseId = pf.cat.course || pf.cat.id;
   if (COURSES[courseId] && !COURSES[courseId].corpus) {
     // Authored course: continue into real-sentence bands after the authored units.
-    COURSES[courseId] = extend(COURSES[courseId], { units: unitsFor(pack, 100, 'Real sentences '), vocab: sentenceEntries(pack, 100), sources: [{ title: 'Tatoeba — collaborative sentence corpus (tatoeba.org)', use: `${pack.s.length.toLocaleString()} graded real sentences (CC BY 2.0 FR) continue the course after the authored units.` }], meta: { packCode: pack.code, words: pack.words } });
+    COURSES[courseId] = extend(COURSES[courseId], { units: unitsFor(pack, 100, 'Real sentences '), vocab: sentenceEntries(pack, 100), sources: [{ title: pack.source || 'Tatoeba — collaborative sentence corpus (tatoeba.org)', use: `${pack.s.length.toLocaleString()} graded real sentences (${pack.license || 'CC BY 2.0 FR'}) continue the course after the authored units.` }], meta: { packCode: pack.code, words: pack.words } });
   } else {
     COURSES[courseId] = buildCorpusCourse(pf.cat, pack);
   }

@@ -212,9 +212,11 @@ export function searchCatalog({ q = '', family = '', script = '', kind = '', tie
 // ——— Attach Tatoeba sentence packs and list every pack language ———
 const PACK_ALIAS = { ydd: 'yid', azj: 'aze', uzn: 'uzb', lav: 'lvs', khk: 'mon', quz: 'que', gug: 'grn', arb: 'ara', plt: 'mlg', pbt: 'pus', iku: 'ike', nhn: 'nah' };
 const usedPacks = new Set();
+const PACK_BY_ID = { 'cop-boh': 'cop_boh', 'cop-sah': 'cop_sah' }; // Coptic SCRIPTORIUM packs
+for (const [id, code] of Object.entries(PACK_BY_ID)) { const l = CATALOG.find(x => x.id === id); if (l && packByCode[code]) { l.pack = code; usedPacks.add(code); } }
 for (const l of CATALOG) {
   const code = PACK_ALIAS[l.iso] || l.iso;
-  if (l.alias || l.parent || usedPacks.has(code) || !packByCode[code]) continue;
+  if (l.pack || l.alias || l.parent || usedPacks.has(code) || !packByCode[code]) continue;
   l.pack = code; usedPacks.add(code);
   if (l.tier === 'catalog') { l.tier = 'corpus'; l.course = l.id; }
 }
