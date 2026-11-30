@@ -2,6 +2,7 @@
 import { html, raw, esc, icon, tl, shuffle, toast } from '../lib/dom.js';
 import { grade, normalize, compareTranscript } from '../core/grading.js';
 import { smartGrade, checkResponse } from '../core/checker.js';
+import { explainMistake } from '../core/feedback.js';
 import { speak, hasTTS, hasSR, recognize, recognizeLong, canRecord, startRecording, pauseStats, voiceFor } from '../core/speech.js';
 import { usedTargets, TYPES } from '../core/exercises.js';
 import { SCRIPTS, drillGlyph } from '../data/scripts.js';
@@ -435,9 +436,12 @@ export function createRunner(el, o) {
       const showExp = ex.input !== 'choice' || !ok;
       const expectedText = res.expected;
       const fb = el.querySelector('#fb');
+      // Why it was wrong, from the course's own data and the learner's history (js/core/feedback.js).
+      let more = { lines: [], grammar: null };
+      if (r.verdict !== 'correct' && !ex.diag) { try { more = explainMistake(course, ex, { ...r, given: current.given, expected: expectedText }, S()); } catch (e) { console.warn(e); } }
       if (fb && !r.long) fb.innerHTML = html`<div class="feedback ${cls}">${icon(ok ? 'check' : 'x', 22)}<div class="body">
         <strong>${head}.</strong> ${r.note || ''}
-        ${r.diff && r.diff.some(d => d.kind !== 'ok') ? html`<div class="diff" dir="${course.dir}" lang="${course.bcp47}" aria-label="Your answer, word by word">${r.diff.map(d => html`<span class="dw dw-${d.kind}" title="${d.kind === 'missing' ? 'missing' : d.fix ? `→ ${d.fix}` : d.kind}">${d.t}</span> `)}</div>` : ''}
+        ${more.lines.length ? html`<ul class="small" style="margin:6px 0 0;padding-left:18px">${more.lines.map(l => html`<li>${l}</li>`)}</ul>` : ''}        ${r.diff && r.diff.some(d => d.kind !== 'ok') ? html`<div class="diff" dir="${course.dir}" lang="${course.bcp47}" aria-label="Your answer, word by word">${r.diff.map(d => html`<span class="dw dw-${d.kind}" title="${d.kind === 'missing' ? 'missing' : d.fix ? `→ ${d.fix}` : d.kind}">${d.t}</span> `)}</div>` : ''}
         ${showExp && expectedText && ex.mode !== 'open' ? html`<div class="exp">${ex.mode === 'gloss' ? expectedText : tl(expectedText, course)}</div>` : ''}
         ${ex.reveal ? html`<div class="small muted">${ex.reveal}</div>` : ''}
         ${ex.explain ? html`<div class="small" style="margin-top:4px">${ex.explain}</div>` : ''}

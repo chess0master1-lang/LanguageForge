@@ -7,17 +7,31 @@ import { SCRIPTS } from '../data/scripts.js';
 import * as X from './exercises.js';
 import { pSuccess } from './learner.js';
 
-export function itemBank(course, { tts = false } = {}) {
+// Up to `n` items per level, spread evenly (courses can hold tens of thousands of sentences; the test needs a
+// balanced sample from every level, not all of them).
+function perLevel(list, levelOf, n, rnd) {
+  const by = new Map();
+  for (const x of list) { const l = levelOf(x); if (!by.has(l)) by.set(l, []); by.get(l).push(x); }
+  return [...by.values()].flatMap(xs => (xs.length <= n ? xs : shuffle(xs, rnd).slice(0, n)));
+}
+
+export function itemBank(course, { tts = false, rnd = Math.random } = {}) {
   const bank = [];
   const add = (skill, ex) => ex && bank.push({ ...ex, skill, diag: true, cardId: null });
   // Sentence entries are measured with typed gap-fills (no 25% guessing as with multiple choice).
-  course.vocab.forEach(v => add('vocabulary', X.vocabExercise(course, v, { state: 'review', s: 20 }, { forceType: v.sentence ? 'cloze' : 'recognize' })));
+  const words = course.vocab.filter(v => !v.sentence), sents = course.vocab.filter(v => v.sentence);
+  [...perLevel(words, v => v.lvl, 60, rnd), ...perLevel(sents, v => v.lvl, 30, rnd)].forEach(v => add('vocabulary', X.vocabExercise(course, v, { state: 'review', s: 20 }, { forceType: v.sentence ? 'cloze' : 'recognize', rnd })));
+  // Real sentences also measure reading (meaning of a whole sentence) and listening (dictation) at every band.
+  perLevel(sents, v => v.lvl, 12, rnd).forEach(v => add('reading', X.vocabExercise(course, v, { state: 'review', s: 20 }, { forceType: 'choose', rnd })));
+  if (tts) perLevel(sents, v => v.lvl, 8, rnd).forEach(v => add('listening', X.vocabExercise(course, v, { state: 'review', s: 20 }, { forceType: 'listen', tts, rnd })));
   course.grammar.forEach(g => X.grammarExercises(course, g).forEach(e => add('grammar', e)));
   course.grammar.forEach(g => X.errorFixExercises(course, g).forEach(e => add('writing', e)));
   course.dialogues.forEach(d => X.comprehensionExercises(course, d, 'dialogue').forEach(e => add(tts ? 'listening' : 'reading', { ...e, listen: tts })));
   course.texts.forEach(t => X.comprehensionExercises(course, t, 'text').forEach(e => add('reading', e)));
-  X.sentencePool(course).forEach(s => add('writing', { ...X.sentenceExercise(course, s, 'translate'), level: s.src === 'text' ? 2 : 1.5 }));
-  if (tts) X.sentencePool(course).slice(0, 30).forEach(s => add('listening', { ...X.sentenceExercise(course, s, 'dictation'), level: 1.8 }));
+  const pool = X.sentencePool(course);
+  // Translation items carry the level of the material they come from (sentence bands, unit levels).
+  perLevel(pool, s => s.lvl ?? 0, 25, rnd).forEach(s => add('writing', { ...X.sentenceExercise(course, s, 'translate', { rnd }), level: s.lvl ?? (s.src === 'text' ? 2 : 1.5) }));
+  if (tts) perLevel(pool.filter(s => !s.lvl || s.lvl <= 2), s => s.lvl ?? 0, 15, rnd).forEach(s => add('listening', { ...X.sentenceExercise(course, s, 'dictation', { rnd }), level: s.lvl ?? 1.8 }));
   const sc = SCRIPTS[course.script];
   if (sc?.letters?.length && course.script !== 'latin') sc.letters.forEach((_, i) => add('script', X.letterExercise(course, i, 'letter')));
   return bank;
@@ -25,11 +39,19 @@ export function itemBank(course, { tts = false } = {}) {
 
 export function skillsIn(bank) { return [...new Set(bank.map(b => b.skill))]; }
 
+// Bayesian adaptive testing: each skill keeps a posterior over ability (0–6) on a grid. Every answer multiplies it by
+// the item's response curve (the same curve the learner model uses, with a 25% guessing floor for multiple choice),
+// the estimate is the posterior mean, and the next item is the one most informative at that estimate.
+const GRID = Array.from({ length: 121 }, (_, i) => i * 0.05);
+function prior(mu, sd = 1.6) { const w = GRID.map(t => Math.exp(-0.5 * ((t - mu) / sd) ** 2)); const z = w.reduce((a, b) => a + b, 0); return w.map(x => x / z); }
+const pItem = (theta, item) => { const p = pSuccess(theta, item.level ?? 1); return item.input === 'choice' ? 0.25 + 0.75 * p : p; };
+function moments(post) { const m = post.reduce((a, w, i) => a + w * GRID[i], 0); const v = post.reduce((a, w, i) => a + w * (GRID[i] - m) ** 2, 0); return { mean: m, sd: Math.sqrt(v) }; }
+
 /** Create a diagnostic run. selfLevels: { skill: 0..6 } starting guesses. */
 export function createDiagnostic(course, { selfLevels = {}, perSkill = 5, tts = false, skills = null, exclude = new Set(), rnd = Math.random } = {}) {
-  const bank = shuffle(itemBank(course, { tts }).filter(b => !exclude.has(b.prompt)), rnd);
+  const bank = shuffle(itemBank(course, { tts, rnd }).filter(b => !exclude.has(b.prompt)), rnd);
   const list = (skills || skillsIn(bank)).filter(s => bank.some(b => b.skill === s));
-  const state = Object.fromEntries(list.map(s => [s, { est: selfLevels[s] ?? 1, asked: 0, correct: 0, history: [] }]));
+  const state = Object.fromEntries(list.map(s => [s, { est: selfLevels[s] ?? 1.5, sd: 1.6, post: prior(selfLevels[s] ?? 1.5), asked: 0, correct: 0, history: [] }]));
   const used = new Set();
   const maxLevel = Math.max(...bank.map(b => b.level ?? 1), 1);
   let i = 0;
@@ -43,7 +65,9 @@ export function createDiagnostic(course, { selfLevels = {}, perSkill = 5, tts = 
         const st = state[s];
         const avail = bank.filter(b => b.skill === s && !used.has(b));
         if (st.asked >= perSkill || !avail.length) continue;
-        avail.sort((a, b) => Math.abs((a.level ?? 1) - st.est) - Math.abs((b.level ?? 1) - st.est));
+        // Most informative item: success probability closest to one half at the current estimate.
+        const info = b => Math.abs(pItem(st.est, b) - (b.input === 'choice' ? 0.625 : 0.5));
+        avail.sort((a, b) => info(a) - info(b));
         const item = avail[0];
         used.add(item);
         i = (i + k + 1) % list.length;
@@ -54,9 +78,12 @@ export function createDiagnostic(course, { selfLevels = {}, perSkill = 5, tts = 
     answer(item, correct) {
       const st = state[item.skill];
       const lv = item.level ?? 1;
-      const p = pSuccess(st.est, lv);
-      const k = 1.1 / Math.sqrt(1 + st.asked / 2);
-      st.est = Math.max(0, Math.min(6, st.est + k * ((correct ? 1 : 0) - p)));
+      const like = GRID.map(t => { const p = pItem(t, item); return correct ? p : 1 - p; });
+      const post = st.post.map((w, i) => w * like[i]);
+      const z = post.reduce((a, b) => a + b, 0) || 1;
+      st.post = post.map(w => w / z);
+      const m = moments(st.post);
+      st.est = m.mean; st.sd = m.sd;
       st.asked++; if (correct) st.correct++;
       st.history.push({ lv, correct });
     },
@@ -64,7 +91,7 @@ export function createDiagnostic(course, { selfLevels = {}, perSkill = 5, tts = 
       return Object.fromEntries(list.map(s => {
         const st = state[s];
         const topCorrect = st.history.filter(h => h.correct && h.lv >= maxLevel - 0.01).length;
-        return [s, { est: st.est, n: st.asked, accuracy: st.asked ? st.correct / st.asked : 0, ceiling: topCorrect >= 2 && st.correct === st.asked }];
+        return [s, { est: st.est, sd: st.sd, n: st.asked, accuracy: st.asked ? st.correct / st.asked : 0, ceiling: topCorrect >= 2 && st.correct === st.asked }];
       }));
     },
   };

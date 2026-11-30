@@ -145,3 +145,31 @@ test('migration: a skip saved under the old one-unit-per-band numbering keeps it
   const st2 = fresh(); ensureCourse(st2, 'tok');
   assert.equal(st2.courses.tok.unitScheme, 2, 'new courses use the new numbering');
 });
+
+test('feedback: wrong answers are explained from verb tables, genders and glosses, never invented', async () => {
+  const { smartGrade } = await import('../js/core/checker.js');
+  const { explainMistake } = await import('../js/core/feedback.js');
+  const c = COURSES.es;
+  const why = (exp, giv) => { const ex = { courseId: 'es', input: 'text', mode: 'target', answer: [exp], type: 'recall' }; const r = smartGrade(giv, ex, c); return explainMistake(c, ex, { ...r, given: giv, expected: exp }).lines.join(' '); };
+  assert.match(why('Nosotros hablamos español.', 'Nosotros hablo español.'), /yo form of hablar.*nosotros.*hablamos/);
+  assert.match(why('Ayer hablé con ella.', 'Ayer hablo con ella.'), /present.*preterite.*hablé/);
+  assert.match(why('La casa es grande.', 'El casa es grande.'), /feminine.*“la”/);
+  const v = c.vocab.find(x => x.t === 'la madre'), w = c.vocab.find(x => x.t === 'el padre');
+  assert.deepEqual(explainMistake(c, { courseId: 'es', input: 'choice', mode: 'gloss', prompt: v.t, type: 'choose' }, { verdict: 'wrong', given: w.g }).lines, [`You chose “${w.g}”: that would be “el padre”.`]);
+  assert.deepEqual(explainMistake(c, { courseId: 'es', input: 'text', mode: 'target', answer: ['x'] }, { verdict: 'correct', given: 'x' }).lines, []);
+});
+
+test('placement: simulated learners are placed within a level of their true ability, quickly, on a 28,000-sentence course', async () => {
+  const { createDiagnostic, itemBank } = await import('../js/core/diagnostic.js');
+  const c = await loadCourse('es');
+  const t = Date.now();
+  const bank = itemBank(c, { tts: true });
+  assert.ok(Date.now() - t < 3000, 'item bank builds in under 3 s');
+  assert.ok(bank.length < 2000, `bank is a sample (${bank.length} items), not every sentence`);
+  for (const lvl of [1, 2, 3, 4, 5]) assert.ok(bank.some(b => b.skill === 'vocabulary' && Math.round(b.level) === lvl), `vocabulary items at level ${lvl}`);
+  for (const ability of [1, 2, 3, 4]) {
+    const d = createDiagnostic(c, { perSkill: 6, tts: true });
+    let it; while ((it = d.next())) d.answer(it, (it.level ?? 1) <= ability + 0.3);
+    for (const [skill, r] of Object.entries(d.result())) assert.ok(Math.abs(r.est - ability) <= 1, `${skill}: true ${ability}, estimated ${r.est.toFixed(2)}`);
+  }
+});
