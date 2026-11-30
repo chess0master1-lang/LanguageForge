@@ -149,6 +149,12 @@ export const ACHIEVEMENTS = [
   { id: 'talker', title: 'First conversation', desc: 'Completed a conversation scenario.', test: s => s.conversations.length > 0 },
   { id: 'polyglot', title: 'Multilingual', desc: 'Actively studying three or more languages.', test: s => Object.values(s.courses).filter(c => c.status !== 'paused').length >= 3 },
   { id: 'assessed', title: 'Measured, not guessed', desc: 'Completed a placement or monthly assessment.', test: s => s.assessments.length > 0 },
+  { id: 'read-10k', title: '10,000 authentic words', desc: 'Read 10,000 words of authentic text in the Advanced Lab.', test: s => Object.values(s.reading || {}).reduce((a, r) => a + (r.words || 0), 0) >= 10000 },
+  { id: 'read-100k', title: '100,000 authentic words', desc: 'A serious extensive-reading milestone on the road to C1–C2.', test: s => Object.values(s.reading || {}).reduce((a, r) => a + (r.words || 0), 0) >= 100000 },
+  { id: 'ctest', title: 'First C-test', desc: 'Took a C-test built from authentic text.', test: s => s.assessments.some(a => a.kind === 'c-test') },
+  { id: 'ctest-80', title: 'C-test 80%+', desc: 'Scored at least 80% on a C-test — strong advanced evidence.', test: s => s.assessments.some(a => a.kind === 'c-test' && a.score >= 0.8) },
+  { id: 'sentences-500', title: '500 real sentences', desc: '500 Tatoeba sentences have reached long-term review.', test: s => Object.values(s.cards).filter(c => /^s\d+$/.test(String(c.ref || '')) && c.state === 'review').length >= 500 },
+  { id: 'five-langs', title: 'Five languages', desc: 'Studying five or more languages at once.', test: s => Object.values(s.courses).filter(c => c.status !== 'paused').length >= 5 },
   { id: 'accuracy', title: 'Accurate under pressure', desc: '90%+ accuracy over 100 consecutive answers.', test: s => { const l = s.log.slice(-100); return l.length === 100 && l.filter(x => x.ok).length >= 90; } },
 ];
 

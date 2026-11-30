@@ -47,7 +47,7 @@ export function buildCorpusCourse(cat, pack, meta = packByCode[pack.code] || {})
     id: cat.id, catalogId: cat.id, name: cat.name, variety: `${cat.name} — sentences from Tatoeba`, corpus: true,
     script: pack.script, dir: pack.dir, bcp47: p1 || pack.code, tts: [p1, pack.code].filter(Boolean), sr: textual ? null : (p1 || null),
     hue: hueOf(pack.code), emblem, framework: textual ? 'textual' : 'cefr', translit: false, charTokens: pack.charTokens,
-    review: `Built from ${pack.s.length.toLocaleString()} human-translated sentences contributed to Tatoeba (CC BY 2.0 FR). Difficulty bands are automatic estimates from sentence length and word frequency. No authored grammar lessons yet — use the tutor, Advanced Lab and reference grammars.`,
+    review: `${pack.code === 'cmn' ? 'Note: Tatoeba Mandarin mixes Simplified and Traditional characters as contributors wrote them. ' : ''}Built from ${pack.s.length.toLocaleString()} human-translated sentences contributed to Tatoeba (CC BY 2.0 FR). Difficulty bands are automatic estimates from sentence length and word frequency. No authored grammar lessons yet — use the tutor, Advanced Lab and reference grammars.`,
     sources: [{ title: 'Tatoeba — collaborative sentence corpus (tatoeba.org)', use: `${pack.totalPairs.toLocaleString()} ${cat.name}–English pairs available; ${pack.s.length.toLocaleString()} selected. Licence CC BY 2.0 FR; audio licences per recording.` }],
     units: unitsFor(pack, 0, 'Band '),
     vocab: sentenceEntries(pack, 0),
