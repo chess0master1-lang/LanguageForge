@@ -5,6 +5,7 @@ import { COURSES, levelLabel } from '../data/courses/index.js';
 import { generatePlan, TIMELINES, OBJECTIVES, levelTimeline, fmtDays } from '../core/curriculum.js';
 import { overall, cardId, weakest, SKILL_LABEL } from '../core/learner.js';
 import { currentUnit } from '../core/session.js';
+import { courseProgress, orderedUnits, unitItems, skippedUnits } from '../core/lessons.js';
 import { toast } from '../lib/dom.js';
 
 export default function path(el, [courseId]) {
@@ -27,14 +28,16 @@ export default function path(el, [courseId]) {
   const delta = o.est - expected;
   const unit = currentUnit(s, course);
   // Unit progress is mastery-based: average FSRS mastery stage (0-4) of the unit's items, not just "seen".
+  const prog = courseProgress(s, course);
+  const skipped = skippedUnits(s, course);
   const unitState = u => {
-    const words = course.vocab.filter(v => v.u === u.n);
+    const words = unitItems(course, u.n);
     const cards = words.map(v => s.cards[cardId(course.id, 'v', v.id)]);
     const seen = cards.filter(c => c && c.state !== 'new').length;
     const solid = cards.filter(c => masteryStage(c) >= 3).length;
     const pct = words.length ? cards.reduce((a, c) => a + masteryStage(c), 0) / (4 * words.length) : 0;
     const label = `${seen}/${words.length} started · ${solid} solid · ${Math.round(pct * 100)}% mastery`;
-    if (cs.skipUnits && u.n <= cs.skipUnits) return { cls: 'done', label: 'Skipped (placed above)', pct: 1 };
+    if (skipped.has(u.n)) return { cls: 'done', label: 'Skipped (placed above)', pct: 1 };
     if (u.n === unit.n) return { cls: 'now', label, pct };
     return words.length && solid >= 0.8 * words.length ? { cls: 'done', label: `Mastered · ${label}`, pct } : { cls: '', label, pct };
   };
@@ -55,7 +58,10 @@ export default function path(el, [courseId]) {
 
     <div class="grid pgrid" style="grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:20px;margin-top:20px">
       <div><div class="section-title" style="margin-top:0"><h2>Curriculum map</h2><button class="btn sm" id="accel" title="Move on to the next unit now">Accelerate ${icon('arrow', 16)}</button></div>
-        <div class="map">${course.units.map(u => { const st = unitState(u); return html`<div class="unit-node ${st.cls}"><div class="unit-dot">${st.cls === 'done' ? icon('check', 22) : u.n}</div>
+        <div class="card flat" style="margin-bottom:12px"><div class="row between"><strong>${prog.units.toLocaleString()} units · ${prog.lessons.toLocaleString()} lessons</strong><a class="btn sm primary" href="#/course/${course.id}">Open course map ${icon('arrow', 14)}</a></div>
+          <div class="table-wrap" style="margin-top:8px"><table class="t"><thead><tr><th>Section</th><th>Units</th><th>Lessons done</th></tr></thead><tbody>${prog.sections.map(x => html`<tr><td>${x.name}</td><td>${x.unitsDone ? `${x.unitsDone}/` : ''}${x.units}</td><td>${x.lessonsDone}/${x.lessons}</td></tr>`)}</tbody></table></div></div>
+        <p class="small muted">Current unit and the next few:</p>
+        <div class="map">${(() => { const order = orderedUnits(course); const i = Math.max(0, order.indexOf(unit)); return order.slice(Math.max(0, i - 1), i + 5); })().map(u => { const st = unitState(u); return html`<div class="unit-node ${st.cls}"><div class="unit-dot">${st.cls === 'done' ? icon('check', 22) : (u.k || u.n)}</div>
           <div><div class="row"><strong>${u.title}</strong><span class="tag">${u.level}</span></div><p class="small muted" style="margin:4px 0">${u.goal}</p>
           <ul class="tiny faint" style="margin:0;padding-left:16px">${u.can.map(c => html`<li>${c}</li>`)}</ul>
           <div class="bar good" style="margin-top:8px;max-width:220px"><i style="width:${st.pct * 100}%"></i></div><span class="tiny faint">${st.label}</span></div></div>`; })}</div>
@@ -70,9 +76,11 @@ export default function path(el, [courseId]) {
     ${weakest(cs.skills).length ? html`<div class="callout" style="margin-top:20px">${icon('bulb')}<div>Daily lessons currently give extra time to: <strong>${weakest(cs.skills).map(k => SKILL_LABEL[k]).join(', ')}</strong> (your weakest measured skills).</div></div>` : ''}
   </div>`;
   el.querySelector('#accel').onclick = () => {
-    if (unit.n >= course.units[course.units.length - 1].n) { toast('You’re on the last authored unit.'); return; }
-    store.update(st => { st.courses[course.id].skipUnits = unit.n; });
-    toast(`Moved ahead to unit ${unit.n + 1}. Unit ${unit.n} stays available in Practice.`);
+    const order = orderedUnits(course);
+    const nextU = order[order.indexOf(unit) + 1];
+    if (!nextU) { toast('You’re on the last unit.'); return; }
+    store.update(st => { st.courses[course.id].skipUnits = unit.n; st.courses[course.id].unitScheme = 2; });
+    toast(`Moved ahead to ${nextU.title}. ${unit.title} stays available in Practice.`);
     path(el, [course.id]);
   };
 }

@@ -7,15 +7,16 @@ import { SCRIPTS } from '../data/scripts.js';
 import { levelIndex } from '../data/courses/_make.js';
 import * as X from './exercises.js';
 import { normalize, stripMarks } from './grading.js';
+import { orderedUnits, skippedUnits, unitBelowLearner, unitItems } from './lessons.js';
+import { mistakeItems } from './mistakes.js';
 
 const ITEMS_PER_MIN = 2.2;
 
 export function currentUnit(state, course) {
-  const cs = state.courses[course.id] || {};
-  for (const u of course.units) {
-    if (cs.skipUnits && u.n <= cs.skipUnits) continue;
-    if (cs.placed != null && levelIndex(u.level) < Math.floor(cs.placed)) continue;
-    const words = course.vocab.filter(v => v.u === u.n);
+  const skipped = skippedUnits(state, course);
+  for (const u of orderedUnits(course)) {
+    if (unitBelowLearner(state, course, u, skipped)) continue;
+    const words = unitItems(course, u.n);
     if (!words.length) {
       // A unit without vocabulary (e.g. “Alphabet”) stays current until the script letters are learned.
       const letters = SCRIPTS[course.script]?.letters || [];
@@ -25,7 +26,8 @@ export function currentUnit(state, course) {
     const seen = words.filter(v => state.cards[cardId(course.id, 'v', v.id)]).length;
     if (seen < words.length) return u;
   }
-  return course.units[course.units.length - 1];
+  const order = orderedUnits(course);
+  return order[order.length - 1];
 }
 
 export function dueCards(state, courseId, now = Date.now()) {
@@ -78,6 +80,11 @@ export function buildDailyLesson(state, course, minutes, { tts = false, sr = fal
   const reviewItems = due.slice(0, reviewN).map(([id, c]) => exerciseForCard(course, id, c, opts)).filter(Boolean);
   if (reviewItems.length) blocks.push({ id: 'review', title: 'Spaced review', strand: 'language', objective: `Retrieve ${reviewItems.length} items that are due before they fade.`, items: shuffle(reviewItems, rnd) });
 
+  // 1. Mistake notebook — everything answered wrongly comes back until it is right on separate days.
+  const inReview = new Set(reviewItems.map(e => e.cardId));
+  const mist = mistakeItems(state, course, Math.max(4, Math.round(total * 0.15)) + inReview.size, now, opts).filter(e => !inReview.has(e.cardId)).slice(0, Math.max(4, Math.round(total * 0.15)));
+  if (mist.length) blocks.push({ id: 'mistakes', title: 'Fix your mistakes', strand: 'language', objective: `${mist.length} item${mist.length > 1 ? 's' : ''} you got wrong before. Each comes back until you get it right three times on separate days.`, items: mist });
+
   // 1a. Words you saved from authentic reading enter spaced review (first meeting: meaning, then the gap in their own sentence).
   const personal = state.custom?.[`${course.id}:words`] || [];
   const freshP = personal.filter(p => p?.t && p.g && !state.cards[cardId(course.id, 'p', X.hash(p.t))]).slice(0, Math.max(2, Math.round(total * 0.1)));
@@ -93,7 +100,7 @@ export function buildDailyLesson(state, course, minutes, { tts = false, sr = fal
 
   // 2. Script (for non-Latin scripts until every letter is solid). Learners placed at A2 or above, or who skipped
   // units, already read the script (the placement test is written in it), so lesson time goes to the level instead.
-  const readsScript = (cs.placed != null && Math.floor(cs.placed) >= 2) || (cs.skipUnits || 0) > 0;
+  const readsScript = (cs.placed != null && Math.floor(cs.placed) >= 2) || (cs.skipUnits || 0) > 0 || (cs.legacySkip || 0) > 0;
   if (hasScript && !readsScript) {
     const letters = SCRIPTS[course.script].letters;
     const weakLetters = letters.map((_, i) => i).filter(i => masteryStage(state.cards[cardId(course.id, 'l', `${course.script}:${i}`)]) < 3);
@@ -344,9 +351,10 @@ export function practiceGenerator(state, course, { type = 'mixed', cat = '', gra
     comprehension: () => { if (!readings.length) return null; const [d, k] = pick(readings); return pick(X.comprehensionExercises(course, d, k)); },
     freewrite: () => X.freeWriteExercise(course, level ?? 1, rnd),
     picture: () => X.pictureExercise(course, rnd),
+    mistakes: () => { const m = mistakeItems(state, course, 8, Date.now(), opts); return m.length ? pick(m) : null; },
     dialect: () => { if (!pair) return null; const rows = pair.vocab(); if (!rows.length) return null; return X.dialectExercise(pair, pick(rows), pair.aName, pair.bName, rnd); },
   };
-  const mixed = ['vocab', 'vocab', 'recall', 'translate', 'order', 'grammar', 'conj', 'cloze', 'comprehension', 'errorfix', ...(tts ? ['listen', 'dictation'] : []), ...(letters.length && course.script !== 'latin' ? ['letter'] : [])];
+  const mixed = ['vocab', 'vocab', 'recall', 'translate', 'order', 'grammar', 'conj', 'cloze', 'comprehension', 'errorfix', ...(tts ? ['listen', 'dictation'] : []), ...(letters.length && course.script !== 'latin' ? ['letter'] : []), ...(Object.keys(state.courses[course.id]?.mistakes || {}).length ? ['mistakes', 'mistakes'] : [])];
   return function next() {
     for (let tries = 0; tries < 30; tries++) {
       const key = type === 'mixed' ? pick(mixed) : type;

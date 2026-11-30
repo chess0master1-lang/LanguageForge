@@ -13,6 +13,7 @@ export const NAV = [
   { id: 'library', label: 'Language Library', icon: 'search', group: 'Languages' },
   { id: 'languages', label: 'My languages', icon: 'globe', group: 'Languages' },
   { id: 'today', label: 'Today', icon: 'today', group: 'Learn' },
+  { id: 'course', label: 'Course map', icon: 'path', group: 'Learn' },
   { id: 'path', label: 'Learning Path', icon: 'path', group: 'Learn' },
   { id: 'practice', label: 'Practice', icon: 'practice', group: 'Learn' },
   { id: 'conversation', label: 'Conversation', icon: 'chat', group: 'Learn' },
@@ -88,7 +89,7 @@ export function contentCeiling(l) {
   if (!l) return null;
   let best = -1;
   const c = COURSES[l.course || l.id];
-  if (c) for (const u of [...(c.units || []), ...(c.texts || [])]) if ((u.n == null || u.n < 100) && CEFR.includes(u.level)) best = Math.max(best, CEFR.indexOf(u.level));
+  if (c) for (const u of [...(c.units || []), ...(c.texts || [])]) if ((u.n == null || (u.n < 100 && !u.corpus)) && CEFR.includes(u.level)) best = Math.max(best, CEFR.indexOf(u.level));
   for (const code of [l.pack, ...(EXTRA_PACKS[l.id] || [])].filter(Boolean)) {
     const b = packByCode[code]?.bands || {};
     for (const [k, n] of Object.entries(b)) if (n >= 150) best = Math.max(best, CEFR.indexOf(k));
@@ -106,7 +107,7 @@ export function c1Readiness(l) {
   if (!l) return null;
   const c = COURSES[l.course || l.id];
   let authored = -1;
-  if (c) for (const u of c.units || []) if (u.n < 100 && CEFR.includes(u.level)) authored = Math.max(authored, CEFR.indexOf(u.level));
+  if (c) for (const u of c.units || []) if (u.n < 100 && !u.corpus && CEFR.includes(u.level)) authored = Math.max(authored, CEFR.indexOf(u.level));
   const bands = { A1: 0, A2: 0, B1: 0, B2: 0, C1: 0 };
   for (const code of [l.pack, ...(EXTRA_PACKS[l.id] || [])].filter(Boolean)) for (const [k, n] of Object.entries(packByCode[code]?.bands || {})) bands[k] += n;
   const wiki = wikiCode({ id: l.course || l.id, catalogId: l.id });

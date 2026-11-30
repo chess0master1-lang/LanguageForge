@@ -1,0 +1,147 @@
+// Course structure (sections → units → lessons), unit lessons, the mistake notebook and the skip migration.
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
+import { join, dirname } from 'node:path';
+import { COURSES } from '../js/data/courses/index.js';
+import { recordAnswer, ensureCourse } from '../js/core/learner.js';
+import { migrate } from '../js/core/store.js';
+import { buildDailyLesson, currentUnit, practiceGenerator } from '../js/core/session.js';
+import * as Ls from '../js/core/lessons.js';
+import * as M from '../js/core/mistakes.js';
+import { setPackFetcher, ensureCourse as loadCourse, chunkPack, UNIT_SIZE } from '../js/data/packs.js';
+
+const root = join(dirname(fileURLToPath(import.meta.url)), '..');
+setPackFetcher(async p => JSON.parse(readFileSync(join(root, p), 'utf8')));
+const fresh = () => ({ cards: {}, courses: {}, log: [], days: {} });
+const DAY = 864e5;
+
+test('lessons: every authored unit has learn, speaking, writing, review and test lessons', () => {
+  for (const id of ['es', 'fr', 'ru', 'arb', 'arz', 'ja']) {
+    const c = COURSES[id];
+    const o = Ls.courseOutline(c);
+    assert.ok(o.units >= c.units.length - 1, id);
+    for (const sec of o.sections) for (const { unit, lessons } of sec.units) {
+      if (!Ls.unitItems(c, unit.n).length) continue;
+      const kinds = new Set(lessons.map(l => l.kind));
+      for (const k of ['learn', 'speak', 'write', 'review', 'test']) assert.ok(kinds.has(k), `${id} unit ${unit.n} lacks ${k}`);
+      assert.equal(new Set(lessons.map(l => l.id)).size, lessons.length, 'lesson ids are unique');
+    }
+  }
+});
+
+test('lessons: every lesson of a Spanish unit builds non-empty, null-free exercises, and the same id gives the same lesson', () => {
+  const c = COURSES.es;
+  const st = fresh();
+  const unit = Ls.orderedUnits(c)[0];
+  for (const l of Ls.unitLessons(c, unit)) {
+    const b = Ls.buildUnitLesson(st, c, l.id, { tts: true });
+    const items = b.blocks.flatMap(x => x.items);
+    assert.ok(items.length > 0, l.id);
+    assert.ok(items.every(Boolean), `${l.id} has null items`);
+    const again = Ls.buildUnitLesson(st, c, l.id, { tts: true });
+    assert.deepEqual(again.blocks.flatMap(x => x.items).map(e => e.prompt), items.map(e => e.prompt), `${l.id} is not deterministic`);
+  }
+});
+
+test('lessons: completion, unit tests and next lesson', () => {
+  const c = COURSES.es;
+  const st = fresh(); ensureCourse(st, 'es');
+  const first = Ls.nextLesson(st, c);
+  assert.equal(first.kind, 'learn');
+  Ls.markLessonDone(st, 'es', first.id, 0.9);
+  assert.notEqual(Ls.nextLesson(st, c).id, first.id);
+  const unit = c.units.find(u => u.n === first.unit);
+  const test1 = Ls.unitLessons(c, unit).find(l => l.kind === 'test');
+  Ls.markLessonDone(st, 'es', test1.id, 0.6);
+  assert.equal(Ls.unitComplete(st, c, unit), false, 'a failed test does not complete the unit');
+  Ls.markLessonDone(st, 'es', test1.id, 0.85);
+  assert.equal(Ls.unitComplete(st, c, unit), true);
+  assert.notEqual(Ls.nextLesson(st, c).unit, unit.n, 'the next lesson moves past a completed unit');
+  const p = Ls.courseProgress(st, c);
+  assert.equal(p.unitsDone, 1); assert.equal(p.lessonsDone, 2);
+});
+
+test('mistakes: a miss is noted and comes back until right three times on two different days', () => {
+  const c = COURSES.es;
+  const st = fresh(); ensureCourse(st, 'es');
+  const ex = Ls.buildUnitLesson(st, c, Ls.nextLesson(st, c).id, {}).blocks[0].items[0];
+  const t0 = Date.parse('2026-11-30T10:00:00');
+  recordAnswer(st, ex, { verdict: 'wrong', given: 'nope', category: 'word' }, t0);
+  assert.equal(M.mistakeStats(st, 'es', t0).open, 1);
+  const items = M.mistakeItems(st, c, 5, t0);
+  assert.equal(items.length, 1); assert.equal(items[0].cardId, ex.cardId); assert.match(items[0].explain, /nope/);
+  recordAnswer(st, items[0], { verdict: 'correct' }, t0 + 60e3);
+  assert.equal(M.mistakeItems(st, c, 5, t0 + 120e3).length, 0, 'right once today: back tomorrow, not again today');
+  const d2 = M.mistakeItems(st, c, 5, t0 + DAY);
+  assert.equal(d2.length, 1); assert.equal(d2[0].type, 'recall', 'second attempt asks for production');
+  recordAnswer(st, d2[0], { verdict: 'correct' }, t0 + DAY);
+  recordAnswer(st, d2[0], { verdict: 'wrong', given: 'x' }, t0 + 2 * DAY);
+  assert.equal(st.courses.es.mistakes[ex.cardId].streak, 0, 'a new miss resets progress');
+  for (const k of [2, 3, 4]) recordAnswer(st, ex, { verdict: 'correct' }, t0 + k * DAY + 3600e3);
+  assert.equal(M.mistakeStats(st, 'es', t0 + 5 * DAY).open, 0);
+  assert.equal(M.mistakeStats(st, 'es', t0 + 5 * DAY).fixed, 1);
+  recordAnswer(st, ex, { verdict: 'correct', hinted: true }, t0);
+  assert.equal(M.mistakeStats(st, 'es', t0).open, 0, 'correct answers alone never create entries');
+});
+
+test('mistakes: the daily lesson and practice include a "fix your mistakes" part', () => {
+  const c = COURSES.es;
+  const st = fresh(); ensureCourse(st, 'es');
+  const ex = Ls.buildUnitLesson(st, c, Ls.nextLesson(st, c).id, {}).blocks[0].items[2];
+  recordAnswer(st, ex, { verdict: 'wrong', given: 'zz' });
+  const plan = buildDailyLesson(st, c, 15, {});
+  assert.ok(plan.blocks.some(b => b.id === 'mistakes' && b.items.some(e => e.cardId === ex.cardId)));
+  const next = practiceGenerator(st, c, { type: 'mistakes' });
+  assert.equal(next().cardId, ex.cardId);
+});
+
+test('packs: big sentence packs become many units in band order, and unit lessons cover every skill', async () => {
+  const c = await loadCourse('es');
+  const sentenceUnits = c.units.filter(u => u.corpus);
+  assert.ok(sentenceUnits.length >= 1000, `Spanish has ${sentenceUnits.length} sentence units`);
+  assert.ok(sentenceUnits.every(u => u.size >= 10 && u.size < 2 * UNIT_SIZE));
+  const o = Ls.courseOutline(c);
+  assert.ok(o.lessons > 10000, `Spanish has ${o.lessons} lessons`);
+  const u = sentenceUnits[5];
+  const kinds = Ls.unitLessons(c, u).map(l => l.kind);
+  for (const k of ['learn', 'words', 'listen', 'speak', 'write', 'read', 'review', 'test']) assert.ok(kinds.includes(k), k);
+  const st = fresh();
+  for (const l of Ls.unitLessons(c, u)) {
+    const items = Ls.buildUnitLesson(st, c, l.id, {}).blocks.flatMap(b => b.items);
+    assert.ok(items.length && items.every(Boolean), l.id);
+  }
+  // Order: authored levels first, then real sentences A1 → C1.
+  const order = Ls.orderedUnits(c);
+  const firstSentence = order.findIndex(x => x.corpus);
+  assert.ok(order.slice(0, firstSentence).every(x => !x.corpus));
+  const bands = order.filter(x => x.corpus && x.part === 'Real sentences').map(x => x.section);
+  assert.deepEqual([...new Set(bands)], ['A1', 'A2', 'B1', 'B2', 'C1']);
+});
+
+test('packs: every sentence lands in exactly one unit, and chunking is stable', async () => {
+  const pack = JSON.parse(readFileSync(join(root, 'data/packs/tok.json'), 'utf8'));
+  const chunks = chunkPack(pack);
+  assert.equal(chunks.reduce((a, ch) => a + ch.rows.length, 0), pack.s.length);
+  assert.equal(new Set(chunks.flatMap(ch => ch.rows.map(r => r[0]))).size, pack.s.length);
+  const again = chunkPack(JSON.parse(readFileSync(join(root, 'data/packs/tok.json'), 'utf8')));
+  assert.deepEqual(again.map(ch => ch.rows.map(r => r[0])), chunks.map(ch => ch.rows.map(r => r[0])));
+});
+
+test('migration: a skip saved under the old one-unit-per-band numbering keeps its meaning', async () => {
+  const s = migrate({ courses: { tok: { skipUnits: 2 }, es: { skipUnits: 102 }, fr: { skipUnits: 5 } } });
+  assert.equal(s.courses.tok.legacySkip, 2); assert.equal(s.courses.tok.skipUnits, undefined); assert.equal(s.courses.tok.unitScheme, 2);
+  assert.equal(migrate(s).courses.tok.legacySkip, 2, 'migration runs once');
+  const tok = await loadCourse('tok');
+  const cu = currentUnit(s, tok);
+  assert.equal(cu.section, 'B1', 'old skip of two bands now starts at B1');
+  const es = await loadCourse('es');
+  const cue = currentUnit(s, es);
+  assert.ok(cue.corpus && cue.section === 'B1', 'authored course: old 102 skips authored units and two sentence bands');
+  const fr = COURSES.fr;
+  const sk = Ls.skippedUnits(s, fr);
+  assert.ok([...sk].every(n => n <= 5) && sk.size >= 4, 'authored-unit skips keep their unit numbers');
+  const st2 = fresh(); ensureCourse(st2, 'tok');
+  assert.equal(st2.courses.tok.unitScheme, 2, 'new courses use the new numbering');
+});

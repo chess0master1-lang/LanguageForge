@@ -1,10 +1,15 @@
 """Write js/data/pack-index.js from data/packs/index.json + the SIL ISO 639-3 table.
-Usage: python -I scripts/tatoeba/make_index.py <iso-639-3.tab>"""
-import json, sys
+Usage: python -I scripts/tatoeba/make_index.py [iso-639-3.tab]
+Without the table, ISO codes, types and scopes are kept from the existing js/data/pack-index.js."""
+import json, re, sys
 idx = json.load(open('data/packs/index.json', encoding='utf8'))
 iso = {}
-for line in list(open(sys.argv[1], encoding='utf8'))[1:]:
-    p = line.rstrip('\n').split('\t'); iso[p[0]] = {'part1': p[3], 'type': p[5], 'scope': p[4]}
+if len(sys.argv) > 1:
+    for line in list(open(sys.argv[1], encoding='utf8'))[1:]:
+        p = line.rstrip('\n').split('\t'); iso[p[0]] = {'part1': p[3], 'type': p[5], 'scope': p[4]}
+else:
+    old = json.loads(re.search(r'export const PACKS = (\[.*?\]);\n', open('js/data/pack-index.js', encoding='utf8').read(), re.S).group(1))
+    iso = {p['code']: {'part1': p['p1'], 'type': p['type'], 'scope': p['scope']} for p in old}
 out = []
 for p in idx['packs']:
     i = iso.get(p['code'], {})

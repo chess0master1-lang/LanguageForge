@@ -22,21 +22,49 @@ export async function loadPackData(code) {
   return cache.get(code);
 }
 
+// A pack is organised like a full course: each difficulty band is a section, each section is split into units of
+// about UNIT_SIZE real sentences (shorter sentences first), and each unit is named after the most frequent words it
+// introduces for the first time. Lessons inside a unit are built by js/core/lessons.js.
+export const UNIT_SIZE = 25;
+const MIN_UNIT = 10;
+const chunkCache = new WeakMap();
+const tokensOf = (text, chars) => chars ? [...text.toLowerCase()].filter(ch => /\p{L}/u.test(ch)) : (text.toLowerCase().match(/[\p{L}\p{M}'’-]+/gu) || []);
+export function chunkPack(pack) {
+  if (chunkCache.has(pack)) return chunkCache.get(pack);
+  const order = pack.s.map((r, i) => [r, i]).sort((a, b) => BANDS.indexOf(a[0][3]) - BANDS.indexOf(b[0][3]) || a[0][1].length - b[0][1].length || a[1] - b[1]).map(x => x[0]);
+  const rank = new Map((pack.words || []).map((w, i) => [w[0], i]));
+  const seen = new Set();
+  const chunks = [];
+  for (const band of BANDS) {
+    const rows = order.filter(r => r[3] === band);
+    const parts = [];
+    for (let i = 0; i < rows.length; i += UNIT_SIZE) parts.push(rows.slice(i, i + UNIT_SIZE));
+    if (parts.length > 1 && parts[parts.length - 1].length < MIN_UNIT) parts[parts.length - 2].push(...parts.pop());
+    parts.forEach((part, k) => {
+      const toks = new Set(part.flatMap(r => tokensOf(r[1], pack.charTokens)));
+      const fresh = [...toks].filter(t => !seen.has(t) && rank.has(t) && t.length > (pack.charTokens ? 0 : 1)).sort((a, b) => rank.get(a) - rank.get(b)).slice(0, 3);
+      toks.forEach(t => seen.add(t));
+      chunks.push({ band, k: k + 1, rows: part, keywords: fresh });
+    });
+  }
+  chunkCache.set(pack, chunks);
+  return chunks;
+}
+
 /** Convert pack rows into vocabulary-like “sentence entries” the whole engine understands. */
 export function sentenceEntries(pack, unitBase = 0) {
-  // Within each band, introduce shorter (simpler) sentences first for a gentle ramp.
-  const order = pack.s.map((r, i) => [r, i]).sort((a, b) => BANDS.indexOf(a[0][3]) - BANDS.indexOf(b[0][3]) || a[0][1].length - b[0][1].length || a[1] - b[1]).map(x => x[0]);
-  return order.map(([sid, t, en, band, audio, alts, morph, src]) => ({
-    id: `s${sid}`, t, g: en.join('; '), pos: 'sentence', cat: `sentences ${band}`, u: unitBase + BANDS.indexOf(band) + 1, lvl: band,
+  return chunkPack(pack).flatMap((c, i) => c.rows.map(([sid, t, en, band, audio, alts, morph, src]) => ({
+    id: `s${sid}`, t, g: en.join('; '), pos: 'sentence', cat: `sentences ${band}`, u: unitBase + i + 1, lvl: band,
     sentence: true, en, audio: audio || null, alts: alts || [], tatoeba: src ? null : sid, morph: morph || null, src: src || null,
-  }));
+  })));
 }
 
 function unitsFor(pack, base, prefix) {
-  return BANDS.filter(b => pack.bands[b] > 0).map((b, i) => ({
-    n: base + BANDS.indexOf(b) + 1, level: b, title: `${prefix}${b}: ${BAND_TITLE[b]}`,
-    goal: `Understand and produce ${pack.bands[b]} real sentences at about ${b} difficulty (automatic estimate).`,
-    can: ['Recognise the meaning', 'Rebuild the sentence', 'Recall it from English'], corpus: true,
+  return chunkPack(pack).map((c, i) => ({
+    n: base + i + 1, level: c.band, section: c.band, part: prefix.trim(), k: c.k, size: c.rows.length,
+    title: `${prefix}${c.band} · Unit ${c.k}${c.keywords.length ? `: ${c.keywords.join(' · ')}` : ''}`,
+    goal: `Understand, say and write ${c.rows.length} real sentences at about ${c.band} difficulty (${BAND_TITLE[c.band].toLowerCase()}; automatic estimate).`,
+    can: ['Recognise the meaning', 'Rebuild and recall each sentence', 'Hear, say and write it', ...(c.keywords.length ? [`Use ${c.keywords.join(', ')} in context`] : [])], corpus: true,
   }));
 }
 
@@ -81,7 +109,8 @@ export async function ensureCourse(id) {
   for (const extra of EXTRA_PACKS[pf.cat.id] || []) {
     try {
       const xp = await loadPackData(extra);
-      COURSES[courseId] = extend(COURSES[courseId], { units: unitsFor(xp, 200, 'Scripture readings '), vocab: sentenceEntries(xp, 200), sources: [{ title: xp.source, use: `${xp.s.length.toLocaleString()} verses (${xp.license}), aligned with English.` }] });
+      const after = Math.max(200, Math.ceil((Math.max(...COURSES[courseId].units.map(u => u.n)) + 1) / 100) * 100);
+      COURSES[courseId] = extend(COURSES[courseId], { units: unitsFor(xp, after, 'Scripture readings '), vocab: sentenceEntries(xp, after), sources: [{ title: xp.source, use: `${xp.s.length.toLocaleString()} verses (${xp.license}), aligned with English.` }] });
     } catch (e) { console.warn('extra pack failed', extra, e); }
   }
   loaded.add(pf.cat.id);

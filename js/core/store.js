@@ -37,6 +37,13 @@ export function migrate(raw) {
   for (const k of ['courses', 'cards', 'days', 'achievements', 'decks', 'custom', 'tracked', 'reading']) if (typeof s[k] !== 'object' || Array.isArray(s[k]) || !s[k]) s[k] = {};
   for (const k of ['log', 'assessments', 'conversations']) if (!Array.isArray(s[k])) s[k] = [];
   renameCourseIds(s);
+  // 2026-11-30: sentence courses went from one unit per difficulty band to units of about 25 sentences. A skip saved
+  // under the old numbering is kept as `legacySkip` and interpreted by lessons.js skippedUnits().
+  for (const cs of Object.values(s.courses)) {
+    if (!cs || typeof cs !== 'object' || cs.unitScheme === 2) continue;
+    if (cs.skipUnits) { cs.legacySkip = cs.skipUnits; delete cs.skipUnits; }
+    cs.unitScheme = 2;
+  }
   s.version = SCHEMA;
   return s;
 }

@@ -1,6 +1,6 @@
 """Build LanguageForge sentence packs from Tatoeba exports.
 
-Usage:  python -I scripts/tatoeba/build_packs.py <download_dir> <out_dir>
+Usage:  python -I scripts/tatoeba/build_packs.py <download_dir> <out_dir> [code,code,…]
 
 <download_dir> must contain (from https://downloads.tatoeba.org/exports/per_language/):
   sent/<code>.tsv.bz2    (<code>_sentences.tsv.bz2:  id, lang, text)
@@ -15,6 +15,8 @@ import bz2, json, os, random, re, sys, unicodedata
 from collections import Counter, defaultdict
 
 SRC, OUT = sys.argv[1], sys.argv[2]
+# Optional third argument: a comma-separated list of codes to build (default: every language).
+ONLY = set(sys.argv[3].split(',')) if len(sys.argv) > 3 and sys.argv[3] else None
 os.makedirs(OUT, exist_ok=True)
 CHAR_LANGS = {'cmn', 'yue', 'wuu', 'lzh', 'jpn', 'tha', 'lao', 'khm', 'mya', 'bod', 'hak', 'nan', 'gan', 'hsn', 'cjy', 'dzo'}
 BANDS = ['A1', 'A2', 'B1', 'B2', 'C1']
@@ -64,7 +66,7 @@ counts = dict(l.split('\t') for l in open(os.path.join(SRC, 'counts.tsv'), encod
 index = []
 for fname in sorted(os.listdir(os.path.join(SRC, 'sent'))):
     code = fname.split('.')[0]
-    if code == 'eng' or int(counts.get(code, 0)) < 30:
+    if code == 'eng' or int(counts.get(code, 0)) < 30 or (ONLY and code not in ONLY):
         continue
     rnd = random.Random(42)
     sents = {p[0]: p[2].strip() for p in read_bz(os.path.join(SRC, 'sent', fname)) if len(p) >= 3 and p[2].strip()}
@@ -114,8 +116,14 @@ for fname in sorted(os.listdir(os.path.join(SRC, 'sent'))):
     chosen = []
     # Large corpora get bigger packs, weighted toward the advanced bands.
     # Mid-size corpora (>=10k pairs) get larger B1-C1 bands. Quotas only ever grow, so existing sentences (and learners' cards) are kept.
-    quota = ({'A1': 900, 'A2': 1500, 'B1': 2000, 'B2': 2000, 'C1': 1600} if len(links) >= 50000
-             else {'A1': 900, 'A2': 1200, 'B1': 1500, 'B2': 1500, 'C1': 1000} if len(links) >= 10000 else QUOTA)
+    # 2026-11-30: tiers raised so large corpora give full courses (hundreds of units). Every tier is at least the
+    # previous one, and selection is a seeded prefix, so every sentence in an older pack stays in the new one.
+    n_links = len(links)
+    quota = ({'A1': 3000, 'A2': 5000, 'B1': 7000, 'B2': 7000, 'C1': 6000} if n_links >= 150000
+             else {'A1': 2200, 'A2': 3800, 'B1': 5000, 'B2': 5000, 'C1': 4000} if n_links >= 80000
+             else {'A1': 1500, 'A2': 2500, 'B1': 3500, 'B2': 3500, 'C1': 3000} if n_links >= 50000
+             else {'A1': 1200, 'A2': 2000, 'B1': 2600, 'B2': 2600, 'C1': 1600} if n_links >= 20000
+             else {'A1': 1000, 'A2': 1500, 'B1': 1800, 'B2': 1800, 'C1': 1200} if n_links >= 10000 else QUOTA)
     for b in BANDS:
         pool = pools[b]
         rnd.shuffle(pool)

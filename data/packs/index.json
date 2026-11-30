@@ -8,15 +8,15 @@
 "script": "cyrillic",
 "dir": "ltr",
 "totalPairs": 718748,
-"audioCount": 7544,
+"audioCount": 9065,
 "bands": {
-"A1": 900,
-"A2": 1500,
-"B1": 2000,
-"B2": 2000,
-"C1": 1600
+"A1": 3000,
+"A2": 5000,
+"B1": 7000,
+"B2": 7000,
+"C1": 6000
 },
-"selected": 8000
+"selected": 28000
 },
 {
 "code": "tur",
@@ -26,13 +26,13 @@
 "totalPairs": 660639,
 "audioCount": 141,
 "bands": {
-"A1": 900,
-"A2": 1500,
-"B1": 2000,
-"B2": 2000,
-"C1": 1600
+"A1": 3000,
+"A2": 5000,
+"B1": 7000,
+"B2": 7000,
+"C1": 6000
 },
-"selected": 8000
+"selected": 28000
 },
 {
 "code": "ita",
@@ -42,13 +42,13 @@
 "totalPairs": 656492,
 "audioCount": 1591,
 "bands": {
-"A1": 900,
-"A2": 1500,
-"B1": 2000,
-"B2": 2000,
-"C1": 1600
+"A1": 3000,
+"A2": 5000,
+"B1": 7000,
+"B2": 7000,
+"C1": 6000
 },
-"selected": 8000
+"selected": 28000
 },
 {
 "code": "deu",
@@ -56,15 +56,15 @@
 "script": "latin",
 "dir": "ltr",
 "totalPairs": 498483,
-"audioCount": 7981,
+"audioCount": 14725,
 "bands": {
-"A1": 900,
-"A2": 1500,
-"B1": 2000,
-"B2": 2000,
-"C1": 1600
+"A1": 3000,
+"A2": 5000,
+"B1": 7000,
+"B2": 7000,
+"C1": 6000
 },
-"selected": 8000
+"selected": 28000
 },
 {
 "code": "epo",
@@ -72,15 +72,15 @@
 "script": "latin",
 "dir": "ltr",
 "totalPairs": 391116,
-"audioCount": 8000,
+"audioCount": 28000,
 "bands": {
-"A1": 900,
-"A2": 1500,
-"B1": 2000,
-"B2": 2000,
-"C1": 1600
+"A1": 3000,
+"A2": 5000,
+"B1": 7000,
+"B2": 7000,
+"C1": 6000
 },
-"selected": 8000
+"selected": 28000
 },
 {
 "code": "fra",
@@ -88,15 +88,15 @@
 "script": "latin",
 "dir": "ltr",
 "totalPairs": 380716,
-"audioCount": 6269,
+"audioCount": 7546,
 "bands": {
-"A1": 900,
-"A2": 1500,
-"B1": 2000,
-"B2": 2000,
-"C1": 1600
+"A1": 3000,
+"A2": 5000,
+"B1": 7000,
+"B2": 7000,
+"C1": 6000
 },
-"selected": 8000
+"selected": 28000
 },
 {
 "code": "ber",
@@ -104,15 +104,15 @@
 "script": "latin",
 "dir": "ltr",
 "totalPairs": 332368,
-"audioCount": 4100,
+"audioCount": 4234,
 "bands": {
-"A1": 900,
-"A2": 1500,
-"B1": 2000,
-"B2": 2000,
-"C1": 1600
+"A1": 3000,
+"A2": 5000,
+"B1": 7000,
+"B2": 7000,
+"C1": 6000
 },
-"selected": 8000
+"selected": 28000
 },
 {
 "code": "por",
@@ -120,15 +120,15 @@
 "script": "latin",
 "dir": "ltr",
 "totalPairs": 281624,
-"audioCount": 6566,
+"audioCount": 7877,
 "bands": {
-"A1": 900,
-"A2": 1500,
-"B1": 2000,
-"B2": 2000,
-"C1": 1600
+"A1": 3000,
+"A2": 5000,
+"B1": 7000,
+"B2": 7000,
+"C1": 6000
 },
-"selected": 8000
+"selected": 28000
 },
 {
 "code": "spa",
@@ -136,15 +136,15 @@
 "script": "latin",
 "dir": "ltr",
 "totalPairs": 262010,
-"audioCount": 8000,
+"audioCount": 28000,
 "bands": {
-"A1": 900,
-"A2": 1500,
-"B1": 2000,
-"B2": 2000,
-"C1": 1600
+"A1": 3000,
+"A2": 5000,
+"B1": 7000,
+"B2": 7000,
+"C1": 6000
 },
-"selected": 8000
+"selected": 28000
 },
 {
 "code": "jpn",
@@ -154,13 +154,13 @@
 "totalPairs": 232837,
 "audioCount": 1294,
 "bands": {
-"A1": 900,
-"A2": 1500,
-"B1": 2000,
-"B2": 2000,
-"C1": 1600
+"A1": 3000,
+"A2": 5000,
+"B1": 7000,
+"B2": 7000,
+"C1": 4285
 },
-"selected": 8000
+"selected": 26285
 },
 {
 "code": "ukr",
@@ -170,13 +170,13 @@
 "totalPairs": 182712,
 "audioCount": 22,
 "bands": {
-"A1": 900,
-"A2": 1500,
-"B1": 2000,
-"B2": 2000,
-"C1": 1600
+"A1": 3000,
+"A2": 5000,
+"B1": 7000,
+"B2": 7000,
+"C1": 6000
 },
-"selected": 8000
+"selected": 28000
 },
 {
 "code": "heb",
@@ -186,13 +186,13 @@
 "totalPairs": 173478,
 "audioCount": 19,
 "bands": {
-"A1": 900,
-"A2": 1500,
-"B1": 2000,
-"B2": 2000,
-"C1": 1600
+"A1": 3000,
+"A2": 5000,
+"B1": 7000,
+"B2": 7000,
+"C1": 6000
 },
-"selected": 8000
+"selected": 28000
 },
 {
 "code": "hun",
@@ -200,15 +200,15 @@
 "script": "latin",
 "dir": "ltr",
 "totalPairs": 171059,
-"audioCount": 4770,
+"audioCount": 4978,
 "bands": {
-"A1": 900,
-"A2": 1500,
-"B1": 2000,
-"B2": 2000,
-"C1": 1600
+"A1": 3000,
+"A2": 5000,
+"B1": 7000,
+"B2": 7000,
+"C1": 6000
 },
-"selected": 8000
+"selected": 28000
 },
 {
 "code": "nld",
@@ -216,15 +216,15 @@
 "script": "latin",
 "dir": "ltr",
 "totalPairs": 148695,
-"audioCount": 5812,
+"audioCount": 8046,
 "bands": {
-"A1": 900,
-"A2": 1500,
-"B1": 2000,
-"B2": 2000,
-"C1": 1600
+"A1": 2200,
+"A2": 3800,
+"B1": 5000,
+"B2": 5000,
+"C1": 4000
 },
-"selected": 8000
+"selected": 20000
 },
 {
 "code": "kab",
@@ -232,15 +232,15 @@
 "script": "latin",
 "dir": "ltr",
 "totalPairs": 129302,
-"audioCount": 8000,
+"audioCount": 14760,
 "bands": {
-"A1": 900,
-"A2": 1500,
-"B1": 2000,
-"B2": 2000,
-"C1": 1600
+"A1": 2200,
+"A2": 3800,
+"B1": 5000,
+"B2": 5000,
+"C1": 4000
 },
-"selected": 8000
+"selected": 20000
 },
 {
 "code": "fin",
@@ -250,13 +250,13 @@
 "totalPairs": 96711,
 "audioCount": 4086,
 "bands": {
-"A1": 900,
-"A2": 1500,
-"B1": 2000,
-"B2": 2000,
-"C1": 1600
+"A1": 2200,
+"A2": 3800,
+"B1": 5000,
+"B2": 5000,
+"C1": 4000
 },
-"selected": 8000
+"selected": 20000
 },
 {
 "code": "mar",
@@ -264,15 +264,15 @@
 "script": "devanagari",
 "dir": "ltr",
 "totalPairs": 87736,
-"audioCount": 1833,
+"audioCount": 2326,
 "bands": {
-"A1": 900,
-"A2": 1500,
-"B1": 2000,
-"B2": 2000,
-"C1": 1600
+"A1": 2200,
+"A2": 3800,
+"B1": 5000,
+"B2": 5000,
+"C1": 2127
 },
-"selected": 8000
+"selected": 18127
 },
 {
 "code": "pol",
@@ -282,13 +282,13 @@
 "totalPairs": 78635,
 "audioCount": 3456,
 "bands": {
-"A1": 900,
-"A2": 1500,
-"B1": 2000,
-"B2": 2000,
-"C1": 1600
+"A1": 1500,
+"A2": 2500,
+"B1": 3500,
+"B2": 3500,
+"C1": 3000
 },
-"selected": 8000
+"selected": 14000
 },
 {
 "code": "mkd",
@@ -298,13 +298,13 @@
 "totalPairs": 77824,
 "audioCount": 0,
 "bands": {
-"A1": 900,
-"A2": 1500,
-"B1": 2000,
-"B2": 2000,
-"C1": 1600
+"A1": 1500,
+"A2": 2500,
+"B1": 3500,
+"B2": 3500,
+"C1": 3000
 },
-"selected": 8000
+"selected": 14000
 },
 {
 "code": "ces",
@@ -314,13 +314,13 @@
 "totalPairs": 69463,
 "audioCount": 265,
 "bands": {
-"A1": 900,
-"A2": 1500,
-"B1": 2000,
-"B2": 2000,
-"C1": 1600
+"A1": 1500,
+"A2": 2500,
+"B1": 3500,
+"B2": 3500,
+"C1": 3000
 },
-"selected": 8000
+"selected": 14000
 },
 {
 "code": "cmn",
@@ -330,13 +330,13 @@
 "totalPairs": 66231,
 "audioCount": 59,
 "bands": {
-"A1": 900,
-"A2": 1500,
-"B1": 2000,
+"A1": 1500,
+"A2": 2500,
+"B1": 3500,
 "B2": 1289,
 "C1": 481
 },
-"selected": 6170
+"selected": 9270
 },
 {
 "code": "ara",
@@ -346,13 +346,13 @@
 "totalPairs": 46775,
 "audioCount": 0,
 "bands": {
-"A1": 900,
-"A2": 1200,
-"B1": 1500,
-"B2": 1500,
-"C1": 1000
+"A1": 1200,
+"A2": 2000,
+"B1": 2600,
+"B2": 2600,
+"C1": 1600
 },
-"selected": 6100
+"selected": 10000
 },
 {
 "code": "dan",
@@ -362,13 +362,13 @@
 "totalPairs": 44455,
 "audioCount": 0,
 "bands": {
-"A1": 900,
-"A2": 1200,
-"B1": 1500,
-"B2": 1500,
-"C1": 1000
+"A1": 1200,
+"A2": 2000,
+"B1": 2600,
+"B2": 2600,
+"C1": 1600
 },
-"selected": 6100
+"selected": 10000
 },
 {
 "code": "lat",
@@ -378,13 +378,13 @@
 "totalPairs": 40910,
 "audioCount": 0,
 "bands": {
-"A1": 900,
-"A2": 1200,
-"B1": 1500,
-"B2": 1500,
-"C1": 1000
+"A1": 1200,
+"A2": 2000,
+"B1": 2600,
+"B2": 2600,
+"C1": 1600
 },
-"selected": 6100
+"selected": 10000
 },
 {
 "code": "tok",
@@ -394,13 +394,13 @@
 "totalPairs": 39434,
 "audioCount": 1128,
 "bands": {
-"A1": 900,
-"A2": 1200,
-"B1": 1500,
-"B2": 1500,
+"A1": 1200,
+"A2": 2000,
+"B1": 2600,
+"B2": 2600,
 "C1": 796
 },
-"selected": 5896
+"selected": 9196
 },
 {
 "code": "swe",
@@ -410,13 +410,13 @@
 "totalPairs": 38830,
 "audioCount": 0,
 "bands": {
-"A1": 900,
-"A2": 1200,
-"B1": 1500,
-"B2": 1500,
-"C1": 1000
+"A1": 1200,
+"A2": 2000,
+"B1": 2600,
+"B2": 2600,
+"C1": 1600
 },
-"selected": 6100
+"selected": 10000
 },
 {
 "code": "tgl",
@@ -426,13 +426,13 @@
 "totalPairs": 38228,
 "audioCount": 0,
 "bands": {
-"A1": 900,
-"A2": 1200,
-"B1": 1500,
-"B2": 1500,
-"C1": 1000
+"A1": 1200,
+"A2": 2000,
+"B1": 2600,
+"B2": 2600,
+"C1": 1600
 },
-"selected": 6100
+"selected": 10000
 },
 {
 "code": "hye",
@@ -442,13 +442,13 @@
 "totalPairs": 33484,
 "audioCount": 0,
 "bands": {
-"A1": 900,
-"A2": 1200,
-"B1": 1500,
-"B2": 1500,
-"C1": 1000
+"A1": 1200,
+"A2": 2000,
+"B1": 2600,
+"B2": 2600,
+"C1": 1600
 },
-"selected": 6100
+"selected": 10000
 },
 {
 "code": "tlh",
@@ -458,13 +458,13 @@
 "totalPairs": 33303,
 "audioCount": 76,
 "bands": {
-"A1": 900,
-"A2": 1200,
-"B1": 1500,
-"B2": 1500,
-"C1": 1000
+"A1": 1200,
+"A2": 2000,
+"B1": 2600,
+"B2": 2600,
+"C1": 1600
 },
-"selected": 6100
+"selected": 10000
 },
 {
 "code": "srp",
@@ -474,13 +474,13 @@
 "totalPairs": 32920,
 "audioCount": 0,
 "bands": {
-"A1": 900,
-"A2": 1200,
-"B1": 1500,
-"B2": 1500,
-"C1": 1000
+"A1": 1200,
+"A2": 2000,
+"B1": 2600,
+"B2": 2600,
+"C1": 1600
 },
-"selected": 6100
+"selected": 10000
 },
 {
 "code": "ron",
@@ -490,13 +490,13 @@
 "totalPairs": 32244,
 "audioCount": 0,
 "bands": {
-"A1": 900,
-"A2": 1200,
-"B1": 1500,
-"B2": 1500,
-"C1": 1000
+"A1": 1200,
+"A2": 2000,
+"B1": 2600,
+"B2": 2600,
+"C1": 1600
 },
-"selected": 6100
+"selected": 10000
 },
 {
 "code": "ell",
@@ -506,13 +506,45 @@
 "totalPairs": 30868,
 "audioCount": 0,
 "bands": {
-"A1": 900,
-"A2": 1200,
-"B1": 1500,
-"B2": 1500,
-"C1": 1000
+"A1": 1200,
+"A2": 2000,
+"B1": 2600,
+"B2": 2600,
+"C1": 1600
 },
-"selected": 6100
+"selected": 10000
+},
+{
+"code": "bib_lat",
+"name": "Latin (Clementine Vulgate)",
+"script": "latin",
+"dir": "ltr",
+"totalPairs": 30282,
+"audioCount": 0,
+"bands": {
+"A1": 49,
+"A2": 424,
+"B1": 1100,
+"B2": 1000,
+"C1": 500
+},
+"selected": 3073
+},
+{
+"code": "bib_chu",
+"name": "Church Slavonic (Elizabeth Bible)",
+"script": "cyrillic",
+"dir": "ltr",
+"totalPairs": 30261,
+"audioCount": 0,
+"bands": {
+"A1": 127,
+"A2": 294,
+"B1": 1100,
+"B2": 1000,
+"C1": 500
+},
+"selected": 3021
 },
 {
 "code": "lfn",
@@ -522,13 +554,13 @@
 "totalPairs": 29800,
 "audioCount": 298,
 "bands": {
-"A1": 900,
-"A2": 1200,
-"B1": 1500,
-"B2": 1500,
-"C1": 1000
+"A1": 1200,
+"A2": 2000,
+"B1": 2600,
+"B2": 2600,
+"C1": 1600
 },
-"selected": 6100
+"selected": 10000
 },
 {
 "code": "yid",
@@ -538,13 +570,13 @@
 "totalPairs": 26357,
 "audioCount": 0,
 "bands": {
-"A1": 900,
-"A2": 1200,
-"B1": 1500,
-"B2": 1500,
+"A1": 1200,
+"A2": 2000,
+"B1": 2600,
+"B2": 2600,
 "C1": 398
 },
-"selected": 5498
+"selected": 8798
 },
 {
 "code": "ina",
@@ -554,13 +586,29 @@
 "totalPairs": 25260,
 "audioCount": 0,
 "bands": {
-"A1": 900,
-"A2": 1200,
-"B1": 1500,
-"B2": 1500,
-"C1": 1000
+"A1": 1200,
+"A2": 2000,
+"B1": 2600,
+"B2": 2600,
+"C1": 1600
 },
-"selected": 6100
+"selected": 10000
+},
+{
+"code": "cop_boh",
+"name": "Bohairic Coptic",
+"script": "coptic",
+"dir": "ltr",
+"totalPairs": 24138,
+"audioCount": 0,
+"bands": {
+"A1": 196,
+"A2": 900,
+"B1": 1000,
+"B2": 900,
+"C1": 500
+},
+"selected": 3496
 },
 {
 "code": "slk",
@@ -570,13 +618,29 @@
 "totalPairs": 23698,
 "audioCount": 0,
 "bands": {
-"A1": 900,
-"A2": 1200,
-"B1": 1500,
-"B2": 1500,
-"C1": 1000
+"A1": 1200,
+"A2": 2000,
+"B1": 2600,
+"B2": 2600,
+"C1": 1600
 },
-"selected": 6100
+"selected": 10000
+},
+{
+"code": "bib_hbo",
+"name": "Biblical Hebrew (Westminster Leningrad Codex)",
+"script": "hebrew",
+"dir": "rtl",
+"totalPairs": 23011,
+"audioCount": 0,
+"bands": {
+"A1": 144,
+"A2": 124,
+"B1": 417,
+"B2": 1000,
+"C1": 54
+},
+"selected": 1739
 },
 {
 "code": "vie",
@@ -586,13 +650,13 @@
 "totalPairs": 22189,
 "audioCount": 0,
 "bands": {
-"A1": 900,
-"A2": 1200,
-"B1": 1500,
-"B2": 1500,
+"A1": 1200,
+"A2": 2000,
+"B1": 2600,
+"B2": 1778,
 "C1": 395
 },
-"selected": 5495
+"selected": 7973
 },
 {
 "code": "ind",
@@ -602,13 +666,13 @@
 "totalPairs": 22176,
 "audioCount": 0,
 "bands": {
-"A1": 900,
-"A2": 1200,
-"B1": 1500,
-"B2": 1500,
+"A1": 1200,
+"A2": 2000,
+"B1": 2600,
+"B2": 2600,
 "C1": 54
 },
-"selected": 5154
+"selected": 8454
 },
 {
 "code": "hau",
@@ -618,13 +682,13 @@
 "totalPairs": 21829,
 "audioCount": 0,
 "bands": {
-"A1": 900,
-"A2": 1200,
-"B1": 1500,
-"B2": 1500,
+"A1": 1200,
+"A2": 2000,
+"B1": 2600,
+"B2": 2600,
 "C1": 695
 },
-"selected": 5795
+"selected": 9095
 },
 {
 "code": "shi",
@@ -634,13 +698,13 @@
 "totalPairs": 20576,
 "audioCount": 0,
 "bands": {
-"A1": 900,
-"A2": 1200,
-"B1": 1500,
-"B2": 1500,
+"A1": 1200,
+"A2": 2000,
+"B1": 2600,
+"B2": 2600,
 "C1": 619
 },
-"selected": 5719
+"selected": 9019
 },
 {
 "code": "bul",
@@ -650,13 +714,13 @@
 "totalPairs": 19258,
 "audioCount": 0,
 "bands": {
-"A1": 900,
-"A2": 1200,
-"B1": 1500,
-"B2": 1500,
-"C1": 1000
+"A1": 1000,
+"A2": 1500,
+"B1": 1800,
+"B2": 1800,
+"C1": 1200
 },
-"selected": 6100
+"selected": 7300
 },
 {
 "code": "lvs",
@@ -666,13 +730,13 @@
 "totalPairs": 15933,
 "audioCount": 0,
 "bands": {
-"A1": 900,
-"A2": 1200,
-"B1": 1500,
-"B2": 1500,
-"C1": 1000
+"A1": 1000,
+"A2": 1500,
+"B1": 1800,
+"B2": 1800,
+"C1": 1200
 },
-"selected": 6100
+"selected": 7300
 },
 {
 "code": "zgh",
@@ -682,13 +746,13 @@
 "totalPairs": 14966,
 "audioCount": 0,
 "bands": {
-"A1": 900,
-"A2": 1200,
-"B1": 1500,
-"B2": 1500,
+"A1": 1000,
+"A2": 1500,
+"B1": 1800,
+"B2": 1800,
 "C1": 25
 },
-"selected": 5125
+"selected": 6125
 },
 {
 "code": "asm",
@@ -698,13 +762,13 @@
 "totalPairs": 14321,
 "audioCount": 0,
 "bands": {
-"A1": 900,
-"A2": 1200,
-"B1": 1500,
-"B2": 1500,
-"C1": 1000
+"A1": 1000,
+"A2": 1500,
+"B1": 1800,
+"B2": 1800,
+"C1": 1200
 },
-"selected": 6100
+"selected": 7300
 },
 {
 "code": "nob",
@@ -714,13 +778,13 @@
 "totalPairs": 14221,
 "audioCount": 0,
 "bands": {
-"A1": 900,
-"A2": 1200,
-"B1": 1500,
-"B2": 1500,
+"A1": 1000,
+"A2": 1500,
+"B1": 1800,
+"B2": 1800,
 "C1": 117
 },
-"selected": 5217
+"selected": 6217
 },
 {
 "code": "hin",
@@ -730,13 +794,13 @@
 "totalPairs": 13290,
 "audioCount": 0,
 "bands": {
-"A1": 900,
-"A2": 1200,
-"B1": 1500,
-"B2": 1500,
+"A1": 1000,
+"A2": 1500,
+"B1": 1800,
+"B2": 1800,
 "C1": 422
 },
-"selected": 5522
+"selected": 6522
 },
 {
 "code": "tat",
@@ -747,12 +811,12 @@
 "audioCount": 0,
 "bands": {
 "A1": 372,
-"A2": 1200,
-"B1": 1500,
-"B2": 1500,
-"C1": 1000
+"A2": 1259,
+"B1": 1800,
+"B2": 1800,
+"C1": 1200
 },
-"selected": 5572
+"selected": 6431
 },
 {
 "code": "jbo",
@@ -762,13 +826,13 @@
 "totalPairs": 12815,
 "audioCount": 0,
 "bands": {
-"A1": 900,
-"A2": 1200,
-"B1": 1500,
+"A1": 1000,
+"A2": 1500,
+"B1": 1800,
 "B2": 1378,
 "C1": 149
 },
-"selected": 5127
+"selected": 5827
 },
 {
 "code": "ckb",
@@ -779,12 +843,28 @@
 "audioCount": 0,
 "bands": {
 "A1": 828,
-"A2": 1200,
-"B1": 1500,
-"B2": 1500,
+"A2": 1500,
+"B1": 1800,
+"B2": 1800,
 "C1": 2
 },
-"selected": 5030
+"selected": 5930
+},
+{
+"code": "cop_sah",
+"name": "Sahidic Coptic",
+"script": "coptic",
+"dir": "ltr",
+"totalPairs": 11149,
+"audioCount": 0,
+"bands": {
+"A1": 700,
+"A2": 900,
+"B1": 1000,
+"B2": 900,
+"C1": 500
+},
+"selected": 4000
 },
 {
 "code": "aze",
@@ -794,13 +874,13 @@
 "totalPairs": 11083,
 "audioCount": 0,
 "bands": {
-"A1": 900,
-"A2": 1200,
-"B1": 1500,
-"B2": 1500,
-"C1": 1000
+"A1": 1000,
+"A2": 1500,
+"B1": 1800,
+"B2": 1800,
+"C1": 1037
 },
-"selected": 6100
+"selected": 7137
 },
 {
 "code": "nno",
@@ -810,13 +890,13 @@
 "totalPairs": 10954,
 "audioCount": 0,
 "bands": {
-"A1": 900,
-"A2": 1200,
-"B1": 1500,
+"A1": 1000,
+"A2": 1500,
+"B1": 1800,
 "B2": 983,
 "C1": 15
 },
-"selected": 4598
+"selected": 5298
 },
 {
 "code": "isl",
@@ -826,13 +906,13 @@
 "totalPairs": 10805,
 "audioCount": 0,
 "bands": {
-"A1": 900,
-"A2": 1200,
-"B1": 1500,
-"B2": 1500,
+"A1": 979,
+"A2": 1500,
+"B1": 1800,
+"B2": 1800,
 "C1": 54
 },
-"selected": 5154
+"selected": 6133
 },
 {
 "code": "kor",
@@ -843,12 +923,12 @@
 "audioCount": 0,
 "bands": {
 "A1": 565,
-"A2": 1200,
-"B1": 1500,
-"B2": 1500,
-"C1": 1000
+"A2": 1474,
+"B1": 1800,
+"B2": 1800,
+"C1": 1200
 },
-"selected": 5765
+"selected": 6839
 },
 {
 "code": "tig",
@@ -859,12 +939,12 @@
 "audioCount": 0,
 "bands": {
 "A1": 839,
-"A2": 1200,
-"B1": 1500,
-"B2": 1500,
-"C1": 1000
+"A2": 1411,
+"B1": 1704,
+"B2": 1800,
+"C1": 1200
 },
-"selected": 6039
+"selected": 6954
 },
 {
 "code": "ido",
@@ -961,6 +1041,38 @@
 "C1": 500
 },
 "selected": 3526
+},
+{
+"code": "bib_syc",
+"name": "Classical Syriac (Peshitta)",
+"script": "syriac",
+"dir": "rtl",
+"totalPairs": 7940,
+"audioCount": 0,
+"bands": {
+"A1": 11,
+"A2": 216,
+"B1": 1100,
+"B2": 1000,
+"C1": 101
+},
+"selected": 2428
+},
+{
+"code": "bib_grc",
+"name": "Koine Greek (STEPBible Statistical Restoration GNT)",
+"script": "greek",
+"dir": "ltr",
+"totalPairs": 7875,
+"audioCount": 0,
+"bands": {
+"A1": 3,
+"A2": 136,
+"B1": 846,
+"B2": 1000,
+"C1": 483
+},
+"selected": 2468
 },
 {
 "code": "ile",
@@ -1313,6 +1425,22 @@
 "C1": 5
 },
 "selected": 2936
+},
+{
+"code": "bib_got",
+"name": "Gothic (Wulfila Bible)",
+"script": "gothic",
+"dir": "ltr",
+"totalPairs": 3205,
+"audioCount": 0,
+"bands": {
+"A1": 7,
+"A2": 110,
+"B1": 637,
+"B2": 1000,
+"C1": 259
+},
+"selected": 2013
 },
 {
 "code": "kat",
@@ -4737,134 +4865,6 @@
 "C1": 1
 },
 "selected": 30
-},
-{
-"code": "cop_boh",
-"name": "Bohairic Coptic",
-"script": "coptic",
-"dir": "ltr",
-"totalPairs": 24138,
-"audioCount": 0,
-"bands": {
-"A1": 196,
-"A2": 900,
-"B1": 1000,
-"B2": 900,
-"C1": 500
-},
-"selected": 3496
-},
-{
-"code": "cop_sah",
-"name": "Sahidic Coptic",
-"script": "coptic",
-"dir": "ltr",
-"totalPairs": 11149,
-"audioCount": 0,
-"bands": {
-"A1": 700,
-"A2": 900,
-"B1": 1000,
-"B2": 900,
-"C1": 500
-},
-"selected": 4000
-},
-{
-"code": "bib_hbo",
-"name": "Biblical Hebrew (Westminster Leningrad Codex)",
-"script": "hebrew",
-"dir": "rtl",
-"totalPairs": 23011,
-"audioCount": 0,
-"bands": {
-"A1": 144,
-"A2": 124,
-"B1": 417,
-"B2": 1000,
-"C1": 54
-},
-"selected": 1739
-},
-{
-"code": "bib_grc",
-"name": "Koine Greek (STEPBible Statistical Restoration GNT)",
-"script": "greek",
-"dir": "ltr",
-"totalPairs": 7875,
-"audioCount": 0,
-"bands": {
-"A1": 3,
-"A2": 136,
-"B1": 846,
-"B2": 1000,
-"C1": 483
-},
-"selected": 2468
-},
-{
-"code": "bib_syc",
-"name": "Classical Syriac (Peshitta)",
-"script": "syriac",
-"dir": "rtl",
-"totalPairs": 7940,
-"audioCount": 0,
-"bands": {
-"A1": 11,
-"A2": 216,
-"B1": 1100,
-"B2": 1000,
-"C1": 101
-},
-"selected": 2428
-},
-{
-"code": "bib_lat",
-"name": "Latin (Clementine Vulgate)",
-"script": "latin",
-"dir": "ltr",
-"totalPairs": 30282,
-"audioCount": 0,
-"bands": {
-"A1": 49,
-"A2": 424,
-"B1": 1100,
-"B2": 1000,
-"C1": 500
-},
-"selected": 3073
-},
-{
-"code": "bib_got",
-"name": "Gothic (Wulfila Bible)",
-"script": "gothic",
-"dir": "ltr",
-"totalPairs": 3205,
-"audioCount": 0,
-"bands": {
-"A1": 7,
-"A2": 110,
-"B1": 637,
-"B2": 1000,
-"C1": 259
-},
-"selected": 2013
-},
-{
-"code": "bib_chu",
-"name": "Church Slavonic (Elizabeth Bible)",
-"script": "cyrillic",
-"dir": "ltr",
-"totalPairs": 30261,
-"audioCount": 0,
-"bands": {
-"A1": 127,
-"A2": 294,
-"B1": 1100,
-"B2": 1000,
-"C1": 500
-},
-"selected": 3021
 }
 ]
 }

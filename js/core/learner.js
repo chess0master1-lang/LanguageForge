@@ -3,6 +3,7 @@
 import { review, newCard, currentR, masteryStage } from './fsrs.js';
 import { toRating } from './grading.js';
 import { dayKey } from '../lib/dom.js';
+import { noteOutcome } from './mistakes.js';
 
 export const SKILLS = ['vocabulary', 'grammar', 'reading', 'listening', 'writing', 'speaking', 'pronunciation', 'script'];
 export const SKILL_LABEL = { vocabulary: 'Vocabulary', grammar: 'Grammar', reading: 'Reading', listening: 'Listening', writing: 'Writing', speaking: 'Speaking', pronunciation: 'Pronunciation', script: 'Script' };
@@ -24,7 +25,7 @@ export function evidenceLabel(skill) { return skill.n < 8 ? 'insufficient eviden
 
 export function ensureCourse(state, courseId, opts = {}) {
   if (!state.courses[courseId]) {
-    state.courses[courseId] = { status: 'primary', addedAt: Date.now(), start: 'scratch', path: null, skills: blankSkills(opts.level ?? 0), minutes: 0, seen: {}, focus: [], lessons: 0, ...opts.extra };
+    state.courses[courseId] = { status: 'primary', addedAt: Date.now(), start: 'scratch', path: null, skills: blankSkills(opts.level ?? 0), minutes: 0, seen: {}, focus: [], lessons: 0, unitScheme: 2, ...opts.extra };
   }
   return state.courses[courseId];
 }
@@ -55,6 +56,8 @@ export function recordAnswer(state, ex, result, now = Date.now()) {
     course.errors.push({ t: now, cat: result.category, ref: ex.cardRef || null, grammarId: ex.grammarId || null, given: String(result.given || '').slice(0, 80) });
     if (course.errors.length > 150) course.errors = course.errors.slice(-150);
   }
+  // Mistake notebook: misses are written down and come back until fixed (see mistakes.js).
+  if (!ex.diag) noteOutcome(course, ex, result, now);
   const d = dayKey(now);
   const day = state.days[d] || (state.days[d] = { minutes: 0, items: 0, correct: 0, courses: {}, lessons: 0 });
   day.items++; if (correct) day.correct++;

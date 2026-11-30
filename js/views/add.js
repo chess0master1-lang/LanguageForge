@@ -5,6 +5,7 @@ import { COURSES, levelLabel } from '../data/courses/index.js';
 import { TIMELINES, DAILY, OBJECTIVES, generatePlan, allocateMinutes, levelTimeline, fmtDays } from '../core/curriculum.js';
 import { ensureCourse, blankSkills, SKILLS, SKILL_LABEL, overall } from '../core/learner.js';
 import { SCRIPTS } from '../data/scripts.js';
+import { orderedUnits } from '../core/lessons.js';
 
 const MODES = [
   ['scratch', 'Start from the beginning', 'Begin at the first unit.'],
@@ -104,14 +105,21 @@ function manual(el, course) {
   };
 }
 
+// Authored units one by one; sentence units (hundreds) only at the end of each section.
+function resumePoints(course) {
+  const order = orderedUnits(course);
+  return order.filter((u, i) => !u.corpus || !order[i + 1] || order[i + 1].section !== u.section || order[i + 1].part !== u.part)
+    .map(u => [u, u.corpus ? `End of ${u.part || 'Sentences'} ${u.section} (${u.title})` : `Unit ${u.n}: ${u.title}`]);
+}
+
 function resume(el, course) {
   el.innerHTML = html`<div class="page narrow"><h1>Where did you get to?</h1><p class="muted" style="margin-top:8px">Choose the last unit you finished elsewhere. Earlier units are skipped for new material but stay available in Practice, the Vault and Grammar Academy. A short check of skipped content will appear in your reviews.</p>
-    <div class="card list" style="margin-top:16px;padding:6px 16px">${course.units.map(u => html`<label class="list-item"><input type="radio" name="u" value="${u.n}"> <span><strong>Unit ${u.n}: ${u.title}</strong><br><span class="small muted">${u.level} · ${u.goal}</span></span></label>`)}</div>
+    <div class="card list" style="margin-top:16px;padding:6px 16px">${resumePoints(course).map(([u, label]) => html`<label class="list-item"><input type="radio" name="u" value="${u.n}"> <span><strong>${label}</strong><br><span class="small muted">${u.level} · ${u.goal}</span></span></label>`)}</div>
     <div class="row" style="margin-top:18px"><span class="spacer"></span><button class="btn primary lg" id="ok">Continue ${icon('arrow')}</button></div></div>`;
   el.querySelector('#ok').onclick = () => {
     const n = Number(el.querySelector('input[name=u]:checked')?.value || 0);
     const u = course.units.find(x => x.n === n);
-    store.update(s => { const cs = ensureCourse(s, course.id); cs.skipUnits = n; const lv = u ? ['Pre-A1', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'].indexOf(u.level) : 0; Object.keys(cs.skills).forEach(k => { cs.skills[k] = { est: Math.max(cs.skills[k].est, lv * 0.9), n: 2 }; }); });
+    store.update(s => { const cs = ensureCourse(s, course.id); cs.skipUnits = n; cs.unitScheme = 2; const lv = u ? ['Pre-A1', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'].indexOf(u.level) : 0; Object.keys(cs.skills).forEach(k => { cs.skills[k] = { est: Math.max(cs.skills[k].est, lv * 0.9), n: 2 }; }); });
     go(`#/add/${course.catalogId}/path`);
   };
 }
