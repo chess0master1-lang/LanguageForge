@@ -228,6 +228,13 @@ export const SCRIPTS = {
     signs: 'ା ି ୀ ୁ ୂ ୃ େ ୈ ୋ ୌ ଂ ଃ ଁ ୍'.split(' ').filter(Boolean),
     extras: [],
   },
+  assamese: {
+    id: 'assamese', name: 'Assamese script', dir: 'ltr',
+    intro: 'The Bengali–Assamese script with two Assamese letters: ৰ (r) and ৱ (w). Values show Assamese pronunciation: চ/ছ = s, জ/ঝ/য = z, শ/ষ/স = x (as in Scottish loch).',
+    letters: abc('অ o|আ a|ই i|ঈ i|উ u|ঊ u|ঋ ri|এ e|ঐ oi|ও ü|ঔ ou|ক ko|খ kho|গ go|ঘ gho|ঙ ngo|চ so|ছ so|জ zo|ঝ zo|ঞ nyo|ট to|ঠ tho|ড do|ঢ dho|ণ no|ত to|থ tho|দ do|ধ dho|ন no|প po|ফ pho|ব bo|ভ bho|ম mo|য zo|ৰ ro|ল lo|ৱ wo|শ xo|ষ xo|স xo|হ ho|ড় ro|ঢ় rho|য় yo|ৎ t'),
+    signs: 'া ি ী ু ূ ৃ ে ৈ ো ৌ ্ ং ঃ ঁ'.split(' ').filter(Boolean),
+    extras: [],
+  },
   latin: { id: 'latin', name: 'Latin alphabet', dir: 'ltr', intro: 'Latin-script languages: the script module focuses on language-specific letters and diacritics.', letters: [], extras: [] },
 };
 

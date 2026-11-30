@@ -131,6 +131,7 @@ export const CATALOG = [
   L('pa', 'Punjabi', 'pan', 'Indo-European › Indo-Aryan', 'India, Pakistan', 'gurmukhi', 'living', { tier: 'structured', course: 'pa' }),
   L('gu', 'Gujarati', 'guj', 'Indo-European › Indo-Aryan', 'Gujarat (India), diaspora', 'gujarati', 'living', { endonym: 'ગુજરાતી' , tier: 'structured', course: 'gu' }),
   L('or', 'Odia', 'ori', 'Indo-European › Indo-Aryan', 'Odisha (India)', 'odia', 'living', { endonym: 'ଓଡ଼ିଆ' , tier: 'structured', course: 'or' }),
+  L('as', 'Assamese', 'asm', 'Indo-European › Indo-Aryan', 'Assam (India)', 'assamese', 'living', { endonym: 'অসমীয়া' , tier: 'structured', course: 'as' }),
   L('mr', 'Marathi', 'mar', 'Indo-European › Indo-Aryan', 'India', 'devanagari', 'living', { tier: 'structured', course: 'mr' }),
   L('ne', 'Nepali', 'npi', 'Indo-European › Indo-Aryan', 'Nepal', 'devanagari', 'living', { tier: 'structured', course: 'ne' }),
   L('si', 'Sinhala', 'sin', 'Indo-European › Indo-Aryan', 'Sri Lanka', 'sinhala', 'living', { tier: 'structured', course: 'si' }),
