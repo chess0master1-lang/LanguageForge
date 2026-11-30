@@ -10,7 +10,7 @@ const PRECACHE = [
   'js/data/catalog.js', 'js/data/comparisons.js', 'js/data/science.js', 'js/data/scripts.js',
   'js/data/courses/_make.js', 'js/data/courses/index.js', 'js/data/courses/es.js', 'js/data/courses/fr.js', 'js/data/courses/arz.js', 'js/data/courses/arb.js',
   'js/data/courses/apc.js', 'js/data/courses/cop-boh.js', 'js/data/courses/cop-sah.js', 'js/data/courses/minor.js',
-  'js/data/courses/ext-modern.js', 'js/data/courses/ext-semitic.js', 'js/data/cando.js', 'js/data/pack-index.js', 'js/data/glotto.js', 'js/data/packs.js', 'js/core/web.js', 'js/views/advanced.js', 'js/views/library.js', 'js/views/selfassess.js',
+  'js/data/courses/ext-modern.js', 'js/data/courses/ext-semitic.js', 'js/data/courses/ext-advanced.js', 'js/data/cando.js', 'js/data/pack-index.js', 'js/data/glotto.js', 'js/data/packs.js', 'js/core/web.js', 'js/views/advanced.js', 'js/views/library.js', 'js/views/selfassess.js',
   'js/ui/charts.js', 'js/ui/record.js', 'js/ui/runner.js', 'js/ui/trace.js', 'js/ui/tutor-panel.js',
   'js/views/achievements.js', 'js/views/add.js', 'js/views/analytics.js', 'js/views/assess.js', 'js/views/compare.js', 'js/views/conversation.js',
   'js/views/grammar.js', 'js/views/immersion.js', 'js/views/languages.js', 'js/views/lesson.js', 'js/views/path.js', 'js/views/practice.js',
