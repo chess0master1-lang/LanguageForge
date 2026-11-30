@@ -177,7 +177,7 @@ export const CATALOG = [
   L('vi', 'Vietnamese', 'vie', 'Austroasiatic', 'Vietnam', 'latin', 'living', { tier: 'structured', course: 'vi' }),
   L('km', 'Khmer', 'khm', 'Austroasiatic', 'Cambodia', 'khmer', 'living', { tier: 'structured', course: 'km' }),
   L('th', 'Thai', 'tha', 'Kra-Dai', 'Thailand', 'thai', 'living', { tier: 'structured', course: 'th' }),
-  L('lo', 'Lao', 'lao', 'Kra-Dai', 'Laos', 'lao', 'living'),
+  L('lo', 'Lao', 'lao', 'Kra-Dai', 'Laos', 'lao', 'living', { tier: 'structured', course: 'lo' }),
   L('id', 'Indonesian', 'ind', 'Austronesian', 'Indonesia', 'latin', 'living', { tier: 'structured', course: 'id' }),
   L('jv', 'Javanese', 'jav', 'Austronesian › Malayo-Polynesian', 'Java (Indonesia)', 'latin', 'living', { endonym: 'basa Jawa' , tier: 'structured', course: 'jv' }),
   L('su', 'Sundanese', 'sun', 'Austronesian › Malayo-Polynesian', 'West Java (Indonesia)', 'latin', 'living', { endonym: 'basa Sunda' , tier: 'structured', course: 'su' }),

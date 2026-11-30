@@ -235,6 +235,13 @@ export const SCRIPTS = {
     signs: 'া ি ী ু ূ ৃ ে ৈ ো ৌ ্ ং ঃ ঁ'.split(' ').filter(Boolean),
     extras: [],
   },
+  lao: {
+    id: 'lao', name: 'Lao consonants', dir: 'ltr',
+    intro: '27 consonants in three tone classes (high, mid, low), close cousins of the Thai letters. Vowels are signs written around the consonant, and tone marks sit above it. Values are initial sounds.',
+    letters: abc('ກ k|ຂ kh|ຄ kh|ງ ng|ຈ ch|ສ s|ຊ x|ຍ ny|ດ d|ຕ t|ຖ th|ທ th|ນ n|ບ b|ປ p|ຜ ph|ຝ f|ພ ph|ຟ f|ມ m|ຢ y|ຣ r|ລ l|ວ v|ຫ h|ອ ʔ / o|ຮ h'),
+    signs: 'ະ ັ າ ຳ ິ ີ ຶ ື ຸ ູ ົ ຼ ຽ ເ ແ ໂ ໃ ໄ ່ ້ ໊ ໋ ໍ'.split(' ').filter(Boolean),
+    extras: [],
+  },
   latin: { id: 'latin', name: 'Latin alphabet', dir: 'ltr', intro: 'Latin-script languages: the script module focuses on language-specific letters and diacritics.', letters: [], extras: [] },
 };
 
