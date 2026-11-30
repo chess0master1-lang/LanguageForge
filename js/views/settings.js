@@ -60,6 +60,7 @@ export default function settings(el) {
         <div class="setting"><div class="txt"><strong>Import backup</strong><small>Replaces current progress on this device.</small></div><label class="btn sm">${icon('upload', 16)} Import<input type="file" id="imp" accept="application/json,.json" hidden></label></div>
         <div class="setting"><div class="txt"><strong>Sync</strong><small>There is no cloud sync server (to avoid accounts and recurring costs). To sync, export here and import on the other device — e.g. via iCloud Drive or AirDrop.</small></div></div>
         <div class="setting"><div class="txt"><strong>Offline</strong><small>${sw}. All lessons, content and progress work offline; fonts are cached after first use. AI features need a connection.</small></div></div>
+        <div class="setting"><div class="txt"><strong>Language packs offline</strong><small id="packstat">Checking…</small></div><button class="btn sm" id="dlpacks">${icon('download', 16)} Download all</button></div>
         <div class="setting"><div class="txt"><strong>Voices on this device</strong><small>${Object.values(COURSES).map(c => `${c.name}: ${voiceFor(c) ? voiceFor(c).lang : c.tts.length ? 'none installed' : 'not supported'}`).join(' · ')}</small></div></div>
         <div class="setting"><div class="txt"><strong style="color:var(--bad)">Reset all progress</strong><small>Deletes all learning data on this device. Export first if unsure.</small></div><button class="btn sm danger" id="reset">Reset…</button></div>
       </div>
@@ -67,6 +68,15 @@ export default function settings(el) {
       <p class="tiny faint">LanguageForge v0.3 · local-first PWA · <a href="#/science">How it teaches</a> · <a href="docs/PROGRESS.md" target="_blank" rel="noopener">Development progress</a></p>
     </div>`;
   };
+  const packStatus = async () => {
+    const box = el.querySelector('#packstat'); if (!box) return;
+    const { packFor } = await import('../data/packs.js');
+    const codes = [...new Set(Object.keys(S().courses).map(id => packFor(id)?.code).filter(Boolean))];
+    if (!codes.length || typeof caches === 'undefined') { box.textContent = codes.length ? 'Offline storage not available in this browser.' : 'None of your languages use a downloadable pack.'; return; }
+    const have = await Promise.all(codes.map(c => caches.match(`data/packs/${c}.json`, { ignoreSearch: true }).then(Boolean).catch(() => false)));
+    box.textContent = `${have.filter(Boolean).length} of ${codes.length} packs for your languages are stored on this device. Native-speaker audio streams from Tatoeba and needs a connection.`;
+  };
+  setTimeout(packStatus, 50);
   el.onchange = e => {
     const t = e.target;
     if (t.dataset.p) store.update(s => { s.profile[t.dataset.p] = t.type === 'checkbox' ? t.checked : isNaN(Number(t.value)) ? t.value : Number(t.value); });
@@ -85,6 +95,14 @@ export default function settings(el) {
     if (b.id === 'exp') { const blob = new Blob([store.exportJSON()], { type: 'application/json' }); const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = `languageforge-backup-${new Date().toISOString().slice(0, 10)}.json`; a.click(); }
     if (b.id === 'reset' && confirm('Permanently delete all LanguageForge progress on this device? This cannot be undone.')) { store.reset(); toast('Progress reset.'); go('#/welcome'); }
     if (b.id === 'ics') downloadICS(S().profile.reminderTime);
+    if (b.id === 'dlpacks') {
+      b.disabled = true; b.textContent = 'Downloading…';
+      const { packFor } = await import('../data/packs.js');
+      const codes = [...new Set(Object.keys(S().courses).map(id => packFor(id)?.code).filter(Boolean))];
+      const cache = typeof caches !== 'undefined' ? await caches.open('lf-packs') : null;
+      for (const c of codes) { try { const r = await fetch(`data/packs/${c}.json`); if (r.ok && cache) await cache.put(`data/packs/${c}.json`, r); } catch { /* offline */ } }
+      toast(`${codes.length} pack${codes.length === 1 ? '' : 's'} saved for offline use.`); b.disabled = false; b.textContent = 'Download all'; packStatus();
+    }
     if (b.id === 'ai-save' || b.id === 'ai-test') {
       const key = el.querySelector('#ai-key').value.trim();
       store.update(s => { s.ai.enabled = el.querySelector('#ai-on').checked; s.ai.apiKey = key; s.ai.model = el.querySelector('#ai-model').value; });
