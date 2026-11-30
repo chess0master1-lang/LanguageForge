@@ -99,6 +99,7 @@ export const CATALOG = [
   L('de', 'German', 'deu', 'Indo-European › Germanic', 'Central Europe', 'latin', 'living', { tier: 'structured', course: 'de', endonym: 'Deutsch' }),
   L('lb', 'Luxembourgish', 'ltz', 'Indo-European › Germanic', 'Luxembourg', 'latin', 'living', { endonym: 'Lëtzebuergesch' , tier: 'structured', course: 'lb' }),
   L('nl', 'Dutch', 'nld', 'Indo-European › Germanic', 'Netherlands, Belgium', 'latin', 'living', { tier: 'structured', course: 'nl', endonym: 'Nederlands' }),
+  L('fy', 'West Frisian', 'fry', 'Indo-European › Germanic', 'Fryslân (Netherlands)', 'latin', 'living', { endonym: 'Frysk' , tier: 'structured', course: 'fy' }),
   L('af', 'Afrikaans', 'afr', 'Indo-European › Germanic', 'South Africa, Namibia', 'latin', 'living', { endonym: 'Afrikaans' , tier: 'structured', course: 'af' }),
   L('sv', 'Swedish', 'swe', 'Indo-European › Germanic', 'Sweden', 'latin', 'living', { tier: 'structured', course: 'sv' }),
   L('nb', 'Norwegian (Bokmål)', 'nob', 'Indo-European › Germanic', 'Norway', 'latin', 'living', { tier: 'structured', course: 'nb' }),
