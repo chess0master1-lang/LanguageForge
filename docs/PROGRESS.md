@@ -120,6 +120,7 @@ Frequency word lists with Wiktionary look-up and a concordance of real example s
 - **Path**: unit progress is mastery-based, from the average FSRS stage. A unit counts as *mastered* when 80% of its items are solid.
 - **Content ceiling**: each language shows the highest level it has graded material for ("Material to C1"). Mid-size Tatoeba languages (10k+ pairs) now get larger B1–C1 bands.
 - **Russian and Egyptian Arabic now reach C1.** Russian gets units 7–13 covering aspect, motion verbs, dative/instrumental, бы/чтобы/который, participles, formal register and particles. Egyptian Arabic gets units 13–16 covering habitual past and conditionals, reported speech and connectors, idioms and proverbs, and media register mixing. Both have graded texts up to C1 and are pending native-speaker review.
+- **Italian, Portuguese and Modern Standard Arabic now reach C1.** Italian gets units 10–12 (periodo ipotetico, passive/si passivante/passato remoto, concordanza dei tempi). Portuguese gets units 10–12 (imperfect subjunctive, passive and formal connectors, clitic placement/mesoclisis/personal infinitive, with European and Brazilian texts). MSA gets units 12–14 (conditionals idhā/in/law, maṣdar, passive/ḥāl/exception, formal argument). Each has a B2 and a C1 text and is pending native-speaker review.
 - Honest comparison with Duolingo Max, Rosetta Stone, Babbel, Busuu, Pimsleur, Memrise, LingQ and Anki, including the intelligence of answer checking and adaptivity: [`COMPARISON.md`](COMPARISON.md).
 
 ## Route to C2 (what it takes)

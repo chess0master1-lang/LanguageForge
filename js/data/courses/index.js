@@ -13,6 +13,7 @@ import { EXT_ADVANCED } from './ext-advanced.js';
 import { EXT_C1 } from './ext-c1.js';
 import { EXT_CJK_RU } from './ext-cjk-ru.js';
 import { EXT_RU_ARZ_C1 } from './ext-ru-arz-c1.js';
+import { EXT_C1B } from './ext-c1b.js';
 
 const EXT = { ...EXT_MODERN, ...EXT_SEMITIC };
 
@@ -34,7 +35,7 @@ export function extend(course, x) {
 }
 
 const BASE = [es, fr, arz, arb, apc, copBoh, copSah, it, pt, syc, grc, hbo, ru, ja, ko];
-export const COURSES = Object.fromEntries(BASE.map(c => [c.id, [EXT[c.id], EXT_ADVANCED[c.id], EXT_C1[c.id], EXT_CJK_RU[c.id], EXT_RU_ARZ_C1[c.id]].reduce((acc, x) => extend(acc, x), c)]));
+export const COURSES = Object.fromEntries(BASE.map(c => [c.id, [EXT[c.id], EXT_ADVANCED[c.id], EXT_C1[c.id], EXT_CJK_RU[c.id], EXT_RU_ARZ_C1[c.id], EXT_C1B[c.id]].reduce((acc, x) => extend(acc, x), c)]));
 export const getCourse = id => COURSES[id] || null;
 export { LEVELS, TEXT_LEVELS, levelIndex, lookupWord } from './_make.js';
 
