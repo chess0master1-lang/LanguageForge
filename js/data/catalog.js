@@ -226,7 +226,7 @@ export const CATALOG = [
   L('rn', 'Kirundi', 'run', 'Niger-Congo › Bantu', 'Burundi', 'latin', 'living', { tier: 'structured', course: 'rn', endonym: 'Ikirundi' }),
   L('qu', 'Quechua (Southern)', 'quz', 'Quechuan', 'Andes', 'latin', 'living', { tier: 'structured', course: 'qu' }),
   L('gn', 'Guarani (Paraguayan)', 'gug', 'Tupian', 'Paraguay', 'latin', 'living', { tier: 'structured', course: 'gn', endonym: 'Avañe’ẽ' }),
-  L('nv', 'Navajo', 'nav', 'Na-Dene', 'Southwestern United States', 'latin', 'endangered'),
+  L('nv', 'Navajo', 'nav', 'Na-Dene', 'Southwestern United States', 'latin', 'endangered', { tier: 'structured', course: 'nv', endonym: 'Diné bizaad', note: 'Written units cover A1–A2 phrases and vocabulary; Tatoeba sentences continue after them.' }),
   L('chr', 'Cherokee', 'chr', 'Iroquoian', 'United States', 'cherokee', 'endangered'),
   L('iu', 'Inuktitut', 'iku', 'Eskimo-Aleut', 'Canadian Arctic', 'syllabics', 'living'),
   L('kl', 'Greenlandic', 'kal', 'Eskimo-Aleut', 'Greenland', 'latin', 'living'),
