@@ -104,3 +104,28 @@ export function scoreCTest(parts, answers) {
   parts.forEach((p, i) => { if (p.answer != null) { n++; if ((answers[i] || '').trim().toLowerCase() === p.answer.toLowerCase()) ok++; } });
   return { ok, n, pct: n ? ok / n : 0 };
 }
+
+/** English Wikipedia reference article on a language's grammar (e.g. "German grammar"), as sections. */
+export async function grammarReference(languageName) {
+  const api = 'https://en.wikipedia.org/w/api.php?format=json&origin=*';
+  const base = languageName.replace(/\s*\(.*?\)\s*/g, '').replace(/ — .*$/, '').trim();
+  const queries = [`${base} grammar`, `${base} language`];
+  for (const q of queries) {
+    const s = await getJSON(`${api}&action=query&list=search&srlimit=5&srsearch=${encodeURIComponent(q)}`);
+    const hit = (s.query?.search || []).find(h => h.title.toLowerCase().includes(base.toLowerCase().split(' ')[0]) && (q.endsWith('grammar') ? /grammar|morphology|syntax/i.test(h.title) : true));
+    if (!hit) continue;
+    const e = await getJSON(`${api}&action=query&prop=extracts&explaintext=1&exsectionformat=wiki&redirects=1&titles=${encodeURIComponent(hit.title)}`);
+    const page = Object.values(e.query.pages)[0];
+    const sections = [];
+    let cur = { title: 'Overview', paras: [] };
+    for (const line of (page.extract || '').split(/\n/)) {
+      const h = line.match(/^(=+)\s*(.+?)\s*=+$/);
+      if (h) { if (cur.paras.length) sections.push(cur); cur = { title: h[2], level: h[1].length, paras: [] }; }
+      else if (line.trim().length > 30) cur.paras.push(line.trim());
+    }
+    if (cur.paras.length) sections.push(cur);
+    const drop = /^(See also|References|Notes|Further reading|External links|Bibliography|Sources|Citations)$/i;
+    return { title: page.title, url: `https://en.wikipedia.org/wiki/${encodeURIComponent(page.title.replace(/ /g, '_'))}`, sections: sections.filter(x => !drop.test(x.title)) };
+  }
+  return null;
+}

@@ -43,7 +43,15 @@ export const audioUrlOf = v => (v?.audio ? `https://tatoeba.org/audio/download/$
 const audioCredit = v => (v?.audio ? `Native audio: ${v.audio[1]} · ${v.audio[2]} · via Tatoeba` : null);
 
 export function sentTokens(course, text) {
-  if (course.charTokens) return [...text].filter(ch => /\S/u.test(ch));
+  if (course.charTokens) {
+    // One tile per character, but keep Latin words/numbers whole and attach punctuation to the previous tile.
+    const out = [];
+    for (const m of text.matchAll(/[A-Za-z0-9'’]+|\p{L}\p{M}*|[^\s]/gu)) {
+      const t = m[0];
+      if (/^[\p{P}\p{S}]+$/u.test(t) && out.length) out[out.length - 1] += t; else out.push(t);
+    }
+    return out;
+  }
   return text.split(/\s+/).filter(Boolean);
 }
 

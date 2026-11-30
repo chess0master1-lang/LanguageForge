@@ -24,12 +24,13 @@ export default function practice(el, [courseId, type]) {
   if (!course) { el.innerHTML = html`<div class="page narrow"><div class="card empty"><p>Add a language first.</p><a class="btn primary" href="#/library">Open the Language Library</a></div></div>`; return; }
   if (type) return runPractice(el, course, type, {});
   const tts = hasTTS(course), sr = hasSR(course);
+  const native = course.vocab.some(v => v.audio);
   const opt = { cat: '', grammarId: '', level: '', length: '20' };
   const cats = [...new Set(course.vocab.map(v => v.cat))].sort();
   const regs = new Set(course.vocab.map(v => v.reg).filter(Boolean));
   const pairs = PAIRS.filter(p => (p.a === course.id || p.b === course.id) && p.b && p.vocab().length);
   const avail = k => ({
-    listen: tts, dictation: tts, minimal: tts && course.sounds.some(s => s.pairs?.length), shadow: tts, speak: course.vocab.length > 0,
+    listen: tts || native, dictation: tts || native, minimal: tts && course.sounds.some(s => s.pairs?.length), shadow: tts || native, speak: course.vocab.length > 0,
     letter: course.script !== 'latin' && SCRIPTS[course.script]?.letters.length, trace: SCRIPTS[course.script]?.letters.length && course.script !== 'latin',
     conj: course.verbs.length, grammar: course.grammar.some(g => g.drills?.length), errorfix: course.grammar.some(g => g.mistakes?.length),
     comprehension: course.dialogues.length + course.texts.length, speed: course.texts.length, idiom: course.vocab.some(v => v.cat === 'idiom' || v.reg === 'idiom'),
@@ -44,7 +45,7 @@ export default function practice(el, [courseId, type]) {
       <div class="grid g4">
         <div class="field"><label for="p-cat">Topic</label><select id="p-cat" class="input"><option value="">All topics</option>${cats.map(c => html`<option>${c}</option>`)}</select></div>
         <div class="field"><label for="p-g">Grammar concept</label><select id="p-g" class="input"><option value="">All grammar</option>${course.grammar.map(g => html`<option value="${g.id}">${g.title}</option>`)}</select></div>
-        <div class="field"><label for="p-l">Difficulty (max level)</label><select id="p-l" class="input"><option value="">Any</option>${[1, 2, 3].map(i => html`<option value="${i}">${levelLabel(course, i)}</option>`)}</select></div>
+        <div class="field"><label for="p-l">Difficulty (max level)</label><select id="p-l" class="input"><option value="">Any</option>${[1, 2, 3, 4, 5].map(i => html`<option value="${i}">${levelLabel(course, i)}</option>`)}</select></div>
         <div class="field"><label for="p-n">Session length</label><select id="p-n" class="input"><option value="10">10 items</option><option value="20" selected>20 items</option><option value="50">50 items</option><option value="0">Unlimited</option></select></div>
       </div>
       ${!tts ? html`<p class="tiny faint">No ${course.name} voice on this device — listening-based exercises are unavailable. ${course.ttsNote || 'On iPhone: Settings → Accessibility → Spoken Content → Voices to add one.'}</p>` : ''}
@@ -92,7 +93,10 @@ function runPractice(el, course, type, o) {
 }
 
 function shadow(el, course) {
-  const lines = shuffle([...course.dialogues.flatMap(d => d.lines.map(l => l[1])), ...course.vocab.filter(v => v.ex).map(v => v.ex[0])]).slice(0, 12);
+  const nativeV = shuffle(course.vocab.filter(v => v.audio)).slice(0, 12);
+  const urls = Object.fromEntries(nativeV.map(v => [v.t, `https://tatoeba.org/audio/download/${v.audio[0]}`]));
+  const lines = nativeV.length ? nativeV.map(v => v.t) : shuffle([...course.dialogues.flatMap(d => d.lines.map(l => l[1])), ...course.vocab.filter(v => v.ex).map(v => v.ex[0])]).slice(0, 12);
+  const say = (t, rate = 1) => { if (urls[t]) { const a = new Audio(urls[t]); a.playbackRate = rate; return a.play().catch(() => speak(t, course, { rate })); } return speak(t, course, { rate }); };
   let i = 0, ctl = null;
   const draw = () => {
     const t = lines[i];
@@ -105,10 +109,10 @@ function shadow(el, course) {
   };
   el.onclick = async e => {
     const a = e.target.closest('[data-a]')?.dataset.a; if (!a) return;
-    if (a === 'play') speak(lines[i], course); if (a === 'slow') speak(lines[i], course, { rate: 0.7 });
+    if (a === 'play') say(lines[i]); if (a === 'slow') say(lines[i], 0.7);
     if (a === 'rec') {
       const b = el.querySelector('[data-a=rec]');
-      if (!ctl) { try { speak(lines[i], course); ctl = await startRecording(); b.innerHTML = `${icon('stop')} Stop`; } catch { el.querySelector('#out').textContent = 'Microphone unavailable.'; } }
+      if (!ctl) { try { say(lines[i]); ctl = await startRecording(); b.innerHTML = `${icon('stop')} Stop`; } catch { el.querySelector('#out').textContent = 'Microphone unavailable.'; } }
       else { const r = await ctl.stop(); ctl = null; b.innerHTML = `${icon('mic')} Record again`; el.querySelector('#out').innerHTML = html`<audio controls src="${r.url}"></audio> <span class="tiny faint">${r.duration.toFixed(1)} s</span>`; store.update(s => addStudyTime(s, course.id, r.duration / 60 + 0.2)); }
     }
     if (a === 'next') { i = (i + 1) % lines.length; draw(); }

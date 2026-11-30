@@ -27,8 +27,19 @@ export default function grammar(el, [courseId, gid]) {
       <div class="grid auto">${list.map(g => { const m = mastery(s, course, g); return html`<a class="card" style="text-decoration:none;color:inherit" href="#/grammar/${course.id}/${g.id}">
         <h3>${g.title}</h3><p class="small muted" style="margin-top:6px">${g.summary}</p>
         ${m ? html`<div class="row" style="margin-top:10px"><div class="bar good" style="flex:1"><i style="width:${Math.round(m.pct * 100)}%"></i></div><span class="tiny faint">${m.seen}/${m.n} practised</span></div>` : ''}</a>`; })}</div>`)
-      : html`<div class="card empty"><p>No grammar topics have been authored for ${course.name} yet.</p></div>`}
+      : html`<div class="callout">${icon('info')}<div>No grammar lessons have been authored for ${course.name} yet. Below is the English Wikipedia reference article on its grammar (CC BY-SA 4.0) — a real description by many contributors, not generated text. Practise with the real-sentence drills, and ask the tutor about anything unclear.</div></div><div id="gref" style="margin-top:14px"><p class="muted">Loading reference…</p></div>`}
   </div>`;
+  if (!byLevel.length) loadReference(el.querySelector('#gref'), course);
+}
+
+async function loadReference(box, course) {
+  try {
+    const { grammarReference } = await import('../core/web.js');
+    const ref = await grammarReference(course.name);
+    if (!ref) { box.innerHTML = '<p class="muted">No reference article found.</p>'; return; }
+    box.innerHTML = html`<div class="card"><div class="row between"><h2>${ref.title}</h2><a class="small" href="${ref.url}" target="_blank" rel="noopener">Wikipedia · CC BY-SA 4.0</a></div>
+      ${ref.sections.map((sec, i) => html`<details class="disc" style="margin-top:10px" ${i === 0 ? 'open' : ''}><summary>${sec.title}</summary>${sec.paras.map(p => html`<p class="small">${p}</p>`)}</details>`)}</div>`.toString();
+  } catch (e) { box.innerHTML = html`<div class="callout warn">${icon('info')}<div>Couldn’t load the reference (${e.message}). It needs a connection.</div></div>`.toString(); }
 }
 
 function verbTable(course, verb, tense) {

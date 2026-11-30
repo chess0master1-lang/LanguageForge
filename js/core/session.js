@@ -102,6 +102,13 @@ export function buildDailyLesson(state, course, minutes, { tts = false, sr = fal
   const input = [...course.dialogues.map(d => ({ d, k: 'dialogue' })), ...course.texts.map(d => ({ d, k: 'text' }))]
     .filter(({ d }) => levelIndex(d.level) <= levelIndex(unit.level) + 1)
     .sort((a, b) => (cs.seen[a.d.id] || 0) - (cs.seen[b.d.id] || 0))[0];
+  if (!input && mix.input > 0.1) {
+    // Sentence courses: meaning-focused input from real sentences you have already met (native audio first).
+    const met = course.vocab.filter(v => v.sentence && state.cards[cardId(course.id, 'v', v.id)] && state.cards[cardId(course.id, 'v', v.id)].state !== 'new');
+    const src = (met.length >= 4 ? met : course.vocab.filter(v => v.sentence && v.u === unit.n)).sort((a, b) => (b.audio ? 1 : 0) - (a.audio ? 1 : 0));
+    const pickIn = shuffle(src.slice(0, 40), rnd).slice(0, Math.max(3, Math.round(total * mix.input * 0.4)));
+    if (pickIn.length) blocks.push({ id: 'input', title: 'Listen & understand', strand: 'input', objective: 'Understand real sentences by ear and on the page.', items: pickIn.map(v => ({ ...X.vocabExercise(course, v, state.cards[cardId(course.id, 'v', v.id)], { ...opts, forceType: (v.audio || tts) ? 'listen' : 'choose' }), cardId: null })) });
+  }
   if (input && mix.input > 0.1) blocks.push({ id: 'input', title: input.k === 'dialogue' ? `Listen: ${input.d.title}` : `Read: ${input.d.title}`, strand: 'input', objective: 'Understand connected language in context, then answer questions.', context: input,
     items: X.comprehensionExercises(course, input.d, input.k) });
 
@@ -145,11 +152,11 @@ export function practiceGenerator(state, course, { type = 'mixed', cat = '', gra
     vocab: () => { const v = pick(vocab); return X.vocabExercise(course, v, state.cards[cardId(course.id, 'v', v.id)], opts); },
     recall: () => X.vocabExercise(course, pick(vocab), null, { ...opts, forceType: 'recall' }),
     recognize: () => X.vocabExercise(course, pick(vocab), null, { ...opts, forceType: 'recognize' }),
-    listen: () => tts ? X.vocabExercise(course, pick(vocab), null, { ...opts, forceType: 'listen' }) : null,
+    listen: () => { const c = tts ? vocab : vocab.filter(v => v.audio); return c.length ? X.vocabExercise(course, pick(c), null, { ...opts, forceType: 'listen' }) : null; },
     cloze: () => { const c = vocab.filter(v => v.ex && v.ex[0].includes(v.t.replace(/^(el|la|le|l'|un|una|il|lo|o|a) /, ''))); return c.length ? X.vocabExercise(course, pick(c), null, { ...opts, forceType: 'cloze' }) : null; },
     translate: () => pool.length ? X.sentenceExercise(course, pick(pool), 'translate', opts) : null,
     order: () => { const p = pool.filter(s => s.t.split(/\s+/).length >= 3); return p.length ? X.sentenceExercise(course, pick(p), 'order', opts) : null; },
-    dictation: () => tts && pool.length ? X.sentenceExercise(course, pick(pool), 'dictation', opts) : null,
+    dictation: () => { const c = tts ? pool : pool.filter(s => s.audio); return c.length ? X.sentenceExercise(course, pick(c), 'dictation', opts) : null; },
     speak: () => pool.length ? X.sentenceExercise(course, pick(pool), 'speak', opts) : null,
     grammar: () => { const all = grammars.flatMap(g => X.grammarExercises(course, g)); return all.length ? pick(all) : null; },
     errorfix: () => { const all = grammars.flatMap(g => X.errorFixExercises(course, g)); return all.length ? pick(all) : null; },

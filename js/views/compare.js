@@ -3,19 +3,47 @@ import { S } from '../app.js';
 import { COURSES } from '../data/courses/index.js';
 import { PAIRS, pairById } from '../data/comparisons.js';
 import { dialectExercise } from '../core/exercises.js';
+import { PACKS, packByCode } from '../data/pack-index.js';
+import { CATALOG } from '../data/catalog.js';
+import { loadPackData } from '../data/packs.js';
 import { createRunner } from '../ui/runner.js';
 
 const nameOf = (id, fallback) => COURSES[id]?.name || fallback || id;
 
-export default function compare(el, [pairId]) {
+export default function compare(el, [pairId, a, b]) {
+  if (pairId === 'parallel') return parallel(el, a, b);
   if (pairId && pairById[pairId]) return detail(el, pairById[pairId]);
   const known = new Set([...S().profile.known.map(k => k.id), ...Object.keys(S().courses)]);
+  const packLangs = PACKS.map(p => ({ code: p.code, name: CATALOG.find(l => l.pack === p.code)?.name || p.name })).sort((x, y) => x.name.localeCompare(y.name));
   el.innerHTML = html`<div class="page">
     <div class="page-head"><div><h1>Language Comparison</h1><p>Side-by-side differences in vocabulary, grammar, pronunciation and writing — plus what genuinely transfers and the false friends that don’t.</p></div></div>
+    <div class="card" style="margin-bottom:18px"><h3>Compare any two languages</h3><p class="small muted" style="margin-top:4px">Shows the same sentence in both languages wherever Tatoeba volunteers translated the same English sentence into each — real parallel data for ${PACKS.length} languages.</p>
+      <form id="par" class="row" style="margin-top:10px"><select class="input" id="pa" style="max-width:240px">${packLangs.map(l => html`<option value="${l.code}" ${l.code === 'arz' ? 'selected' : ''}>${l.name}</option>`)}</select><span class="faint">vs</span><select class="input" id="pb" style="max-width:240px">${packLangs.map(l => html`<option value="${l.code}" ${l.code === 'ara' ? 'selected' : ''}>${l.name}</option>`)}</select><button class="btn primary">Compare</button></form></div>
+    <h2 style="margin-bottom:12px">Curated comparisons</h2>
     <div class="grid auto">${PAIRS.map(p => { const rel = known.has(p.a) || known.has(p.b); return html`<a class="lang-card" style="--hue:${COURSES[p.a]?.hue}" href="#/compare/${p.id}">
       ${rel ? html`<span class="tag verified">Relevant to you</span>` : ''}<h3>${p.title}</h3>
       <div class="meta">${p.vocab().length} vocabulary pairs · ${p.grammar.length} grammar contrasts · ${p.falseFriends.length} false friends</div></a>`; })}</div>
   </div>`;
+  el.querySelector('#par').onsubmit = e => { e.preventDefault(); location.hash = `#/compare/parallel/${el.querySelector('#pa').value}/${el.querySelector('#pb').value}`; };
+}
+
+async function parallel(el, a, b) {
+  el.innerHTML = '<div class="page"><p class="muted">Loading both sentence packs…</p></div>';
+  const nameOf2 = c => CATALOG.find(l => l.pack === c)?.name || packByCode[c]?.name || c;
+  try {
+    const [pa, pb] = await Promise.all([loadPackData(a), loadPackData(b)]);
+    const mapB = new Map(); for (const r of pb.s) for (const en of r[2]) if (!mapB.has(en)) mapB.set(en, r);
+    const rows = [];
+    for (const r of pa.s) for (const en of r[2]) { const m = mapB.get(en); if (m) { rows.push({ en, a: r, b: m }); break; } }
+    rows.sort((x, y) => x.en.length - y.en.length);
+    const dirA = pa.dir, dirB = pb.dir;
+    el.innerHTML = html`<div class="page"><a class="btn ghost sm" href="#/compare">${icon('back', 16)} Comparisons</a>
+      <h1 style="margin:12px 0 6px">${nameOf2(a)} vs ${nameOf2(b)}</h1>
+      <p class="muted">${rows.length} parallel sentences found in the two packs (same English source sentence). Sentences: Tatoeba contributors, CC BY 2.0 FR.</p>
+      ${rows.length ? html`<div class="table-wrap" style="margin-top:14px"><table class="t"><thead><tr><th>English</th><th>${nameOf2(a)}</th><th>${nameOf2(b)}</th></tr></thead><tbody>
+        ${rows.slice(0, 150).map(r => html`<tr><td class="small muted">${r.en}</td><td><bdi dir="${dirA}" class="${`script-${pa.script}`}">${r.a[1]}</bdi></td><td><bdi dir="${dirB}" class="${`script-${pb.script}`}">${r.b[1]}</bdi></td></tr>`)}</tbody></table></div>`
+      : html`<div class="card empty"><p>No shared sentences between these two packs. Try a language with a larger pack.</p></div>`}</div>`.toString();
+  } catch (e) { el.innerHTML = html`<div class="page"><div class="callout warn">${e.message}</div></div>`.toString(); }
 }
 
 function table(cols, rows, course) {
