@@ -1,0 +1,57 @@
+import { V } from './_make.js';
+
+// Hindi B2 → C1 depth: reported speech, participles, connectors, argument structure, hedging and emphasis particles,
+// with a C1 opinion text. Authored for LanguageForge (original examples); awaiting native-speaker review.
+export const EXT_DEPTH_HI = {
+  hi: {
+    units: [
+      { n: 24, level: 'B2', title: 'उसने कहा कि…: reported speech', goal: 'Report what people said and asked.', can: ['Use कि after कहना, बताना, पूछना', 'Report yes/no questions with क्या'] },
+      { n: 25, level: 'B2', title: 'रोता हुआ बच्चा: participles', goal: 'Describe with participles and “while …”.', can: ['Use -ता हुआ and -आ हुआ', 'Say “while doing” with -ते हुए'] },
+      { n: 26, level: 'B2', title: 'हालाँकि, ताकि, के बावजूद: connectors', goal: 'Link ideas: concession, purpose and contrast.', can: ['Use हालाँकि … फिर भी', 'Use ताकि with the subjunctive', 'Use के बावजूद and बल्कि'] },
+      { n: 27, level: 'C1', title: 'Argument and essay structure', goal: 'Structure an argument in speech and writing.', can: ['Use एक ओर … दूसरी ओर', 'Use मेरे विचार में, निष्कर्ष में'] },
+      { n: 28, level: 'C1', title: 'शायद, माना जाता है: hedging and presumption', goal: 'Express degrees of certainty.', can: ['Use the presumptive: वह घर पर होगा', 'Use हो सकता है कि + subjunctive', 'Use माना जाता है कि'] },
+      { n: 29, level: 'C1', title: 'ही, भी, तो: emphasis', goal: 'Shift emphasis with particles.', can: ['Use ही for “only, exactly”', 'Use भी for “also, even”', 'Use तो for contrast and topic'] },
+    ],
+    vocab: [
+      V('बताना', 'to tell', 'v', 'essentials', 24, { tr: 'batānā' }), V('पूछना', 'to ask', 'v', 'essentials', 24, { tr: 'pūchnā' }), V('जवाब', 'answer; reply', 'n', 'essentials', 24, { tr: 'javāb' }), V('ख़बर', 'news', 'n', 'academic', 24, { tr: 'khabar' }),
+      V('रोना', 'to cry', 'v', 'emotions', 25, { tr: 'ronā' }), V('पत्र', 'letter', 'n', 'academic', 25, { tr: 'patr' }), V('बंद', 'closed', 'adj', 'essentials', 25, { tr: 'band' }), V('खुला', 'open', 'adj', 'essentials', 25, { tr: 'khulā' }), V('दौड़ना', 'to run', 'v', 'leisure', 25, { tr: 'dauṛnā' }),
+      V('हालाँकि', 'although', 'conj', 'academic', 26, { tr: 'hālā̃ki' }), V('फिर भी', 'even so; still', 'adv', 'academic', 26, { tr: 'phir bhī' }), V('ताकि', 'so that', 'conj', 'academic', 26, { tr: 'tāki' }), V('बल्कि', 'but rather', 'conj', 'academic', 26, { tr: 'balki' }),
+      V('विचार', 'thought; view', 'n', 'academic', 27, { tr: 'vicār' }), V('निष्कर्ष', 'conclusion', 'n', 'academic', 27, { tr: 'niṣkarṣ' }), V('तर्क', 'argument; reasoning', 'n', 'academic', 27, { tr: 'tark' }), V('उदाहरण', 'example', 'n', 'academic', 27, { tr: 'udāharaṇ' }), V('अंततः', 'finally; ultimately', 'adv', 'academic', 27, { tr: 'antataḥ' }),
+      V('संभवतः', 'probably', 'adv', 'academic', 28, { tr: 'sambhavataḥ' }), V('अनुमान', 'estimate; guess', 'n', 'academic', 28, { tr: 'anumān' }), V('संभावना', 'possibility', 'n', 'academic', 28, { tr: 'sambhāvanā' }), V('निश्चित', 'certain', 'adj', 'academic', 28, { tr: 'niścit' }),
+      V('ख़ास तौर पर', 'especially', 'adv', 'academic', 29, { tr: 'khās taur par' }), V('बिलकुल', 'absolutely; quite', 'adv', 'essentials', 29, { tr: 'bilkul' }), V('सिर्फ़', 'only', 'adv', 'essentials', 29, { tr: 'sirf' }),
+    ],
+    grammar: [
+      { id: 'hi-depth-reported', u: 24, level: 'B2', title: 'Reported speech with कि', summary: 'उसने कहा कि वह कल आएगा (he said he would come tomorrow); Hindi keeps the tense of the original words.',
+        body: ['**कि** introduces what was said, told or asked: *उसने कहा कि …*, *उसने बताया कि …*.', '**Tense stays** as in the original speech: he said “I will come” → *उसने कहा कि वह आएगा* (literally “he said that he will come”).', '**Yes/no questions** take *क्या* after *कि*: *उसने पूछा कि क्या मैं हिंदी बोलता हूँ*.'],
+        examples: [['उसने कहा कि वह कल आएगा।', 'usne kahā ki vah kal āegā. — He said that he would come tomorrow.'], ['मुझे नहीं पता कि वह कहाँ रहती है।', 'mujhe nahī̃ patā ki vah kahā̃ rahtī hai. — I don’t know where she lives.'], ['उसने पूछा कि क्या मैं हिंदी बोलता हूँ।', 'usne pūchā ki kyā ma͠i hindī boltā hū̃. — He asked whether I speak Hindi.']],
+        drills: [{ p: 'He said that he will come: उसने कहा ___ वह आएगा', a: ['कि', 'ki'] }, { p: 'to ask: ___', a: ['पूछना', 'pūchnā', 'puchna'] }, { p: 'to tell: ___', a: ['बताना', 'batānā', 'batana'] }],
+        mistakes: [{ wrong: 'उसने कहा कि वह कल आता।', right: 'उसने कहा कि वह कल आएगा।', why: 'Keep the tense of the original words; Hindi does not shift tenses back.' }] },
+      { id: 'hi-depth-participles', u: 25, level: 'B2', title: 'Participles: -ता हुआ, -आ हुआ, -ते हुए', summary: 'रोता हुआ बच्चा (the crying child); लिखा हुआ पत्र (a written letter); घर जाते हुए (on the way home).',
+        body: ['**Ongoing**: verb stem + *-ता हुआ / -ती हुई / -ते हुए*, agreeing like an adjective: *रोता हुआ बच्चा*, *रोती हुई लड़की*.', '**Completed**: perfective + *हुआ*: *लिखा हुआ पत्र* (a letter that has been written), *बंद किया हुआ दरवाज़ा*.', '**While doing**: *-ते हुए* as an adverb: *घर जाते हुए*; repeated *-ते-ते* or *-े-े* for duration: *बैठे-बैठे* (while sitting there).'],
+        examples: [['मैंने रोते हुए बच्चे को देखा।', 'ma͠ine rote hue bacce ko dekhā. — I saw the crying child.'], ['घर जाते हुए मैंने दूध ख़रीदा।', 'ghar jāte hue ma͠ine dūdh kharīdā. — On my way home I bought milk.'], ['यह पत्र हाथ से लिखा हुआ है।', 'yah patr hāth se likhā huā hai. — This letter is handwritten.']],
+        drills: [{ p: 'the crying child: रोता ___ बच्चा', a: ['हुआ', 'huā', 'hua'] }, { p: 'on the way home: घर ___ हुए', a: ['जाते', 'jāte', 'jate'] }] },
+      { id: 'hi-depth-connectors', u: 26, level: 'B2', title: 'Concession, purpose and contrast', summary: 'हालाँकि … फिर भी (although … still); ताकि + subjunctive (so that); के बावजूद (despite); बल्कि (but rather).',
+        body: ['**Although**: *हालाँकि …, फिर भी …*: *हालाँकि बारिश हो रही थी, फिर भी हम घूमने गए*.', '**So that**: *ताकि* + subjunctive: *ताकि समय पर पहुँच सकूँ*.', '**Despite**: noun + *के बावजूद*; **not … but rather**: *नहीं … बल्कि …*.'],
+        examples: [['हालाँकि बारिश हो रही थी, फिर भी हम घूमने गए।', 'hālā̃ki bāriś ho rahī thī, phir bhī ham ghūmne gae. — Although it was raining, we still went out.'], ['मैं जल्दी उठता हूँ ताकि समय पर पहुँच सकूँ।', 'ma͠i jaldī uṭhtā hū̃ tāki samay par pahũc sakū̃. — I get up early so that I can arrive on time.'], ['बारिश के बावजूद मैच हुआ।', 'bāriś ke bāvajūd maic huā. — Despite the rain, the match took place.']],
+        drills: [{ p: 'although: ___', a: ['हालाँकि', 'hālā̃ki', 'halanki'] }, { p: 'so that: ___', a: ['ताकि', 'tāki', 'taki'] }, { p: 'despite the rain: बारिश के ___', a: ['बावजूद', 'bāvajūd', 'bavajud'] }],
+        mistakes: [{ wrong: 'मैं जल्दी उठता हूँ ताकि समय पर पहुँचता हूँ।', right: 'मैं जल्दी उठता हूँ ताकि समय पर पहुँच सकूँ।', why: 'ताकि takes the subjunctive, not the present.' }] },
+      { id: 'hi-depth-argument', u: 27, level: 'C1', title: 'Structuring an argument', summary: 'सबसे पहले, दूसरी बात, एक ओर … दूसरी ओर, मेरे विचार में, निष्कर्ष में.',
+        body: ['**Ordering points**: *सबसे पहले* (first of all), *दूसरी बात यह है कि* (secondly), *अंततः* (finally).', '**Balancing**: *एक ओर … दूसरी ओर …* (on the one hand … on the other).', '**Positioning**: *मेरे विचार में* (in my view), *उदाहरण के लिए* (for example), *निष्कर्ष में* (in conclusion).'],
+        examples: [['एक ओर शहर में नौकरियाँ हैं, दूसरी ओर जीवन महँगा है।', 'ek or śahar mẽ naukriyā̃ ha͠i, dūsrī or jīvan mahãgā hai. — On the one hand there are jobs in the city; on the other, life is expensive.'], ['मेरे विचार में शिक्षा सबसे महत्वपूर्ण है।', 'mere vicār mẽ śikṣā sabse mahatvapūrṇ hai. — In my view, education matters most.']],
+        drills: [{ p: 'in my view: मेरे ___ में', a: ['विचार', 'vicār', 'vichar'] }, { p: 'conclusion: ___', a: ['निष्कर्ष', 'niṣkarṣ', 'nishkarsh'] }] },
+      { id: 'hi-depth-hedging', u: 28, level: 'C1', title: 'Hedging and the presumptive', summary: 'वह घर पर होगा (he must be at home); हो सकता है कि वह देर से आए (he may come late); माना जाता है कि … (it is believed that …).',
+        body: ['**Presumptive**: future of *होना* to guess about now: *वह घर पर होगा*, *वे थके होंगे* (they must be tired).', '**Possibility**: *हो सकता है कि* + subjunctive: *हो सकता है कि वह देर से आए*.', '**Distance in formal writing**: *माना जाता है कि*, *ऐसा लगता है कि*, *संभवतः*.'],
+        examples: [['वह इस समय दफ़्तर में होगा।', 'vah is samay daftar mẽ hogā. — He must be at the office right now.'], ['माना जाता है कि यह मंदिर हज़ार साल पुराना है।', 'mānā jātā hai ki yah mandir hazār sāl purānā hai. — The temple is believed to be a thousand years old.']],
+        drills: [{ p: 'it is believed that: माना ___ है कि', a: ['जाता', 'jātā', 'jata'] }, { p: 'probably (formal): ___', a: ['संभवतः', 'sambhavataḥ', 'sambhavatah'] }] },
+      { id: 'hi-depth-emphasis', u: 29, level: 'C1', title: 'Emphasis with ही, भी, तो', summary: 'मैं ही जाऊँगा (I’ll be the one to go); आज ही (this very day); तुम भी! (you too!); मैं तो नहीं जाऊँगा (as for me, I won’t go).',
+        body: ['**ही** marks “exactly, only, the very”: *मैं ही जाऊँगा*, *आज ही*, *यही* (this very one).', '**भी** adds “also, even”: *वह भी आया* (he came too), *एक बार भी नहीं* (not even once).', '**तो** sets a topic or contrast: *मैं तो नहीं जाऊँगा* (as for me, I won’t go); after an imperative it softens or urges: *बैठो तो*.'],
+        examples: [['यह काम आज ही करना है।', 'yah kām āj hī karnā hai. — This has to be done today itself.'], ['मैं तो नहीं जाऊँगा, तुम चाहो तो जाओ।', 'ma͠i to nahī̃ jāū̃gā, tum cāho to jāo. — I’m not going; you go if you like.']],
+        drills: [{ p: 'this very day: आज ___', a: ['ही', 'hī', 'hi'] }, { p: 'not even once: एक बार ___ नहीं', a: ['भी', 'bhī', 'bhi'] }] },
+    ],
+    texts: [
+      { title: 'ऑनलाइन पढ़ाई: एक राय', level: 'C1', kind: 'Opinion', source: 'Original (LanguageForge)', license: 'Original work',
+        paras: [['एक ओर ऑनलाइन पढ़ाई ने गाँवों तक शिक्षा पहुँचाई है, दूसरी ओर हर घर में अच्छा इंटरनेट नहीं है।', 'ek or ŏnlāin paṛhāī ne gā̃võ tak śikṣā pahũcāī hai, dūsrī or har ghar mẽ acchā iṇṭarneṭ nahī̃ hai. — On the one hand online learning has brought education to villages; on the other, not every home has good internet.'], ['हालाँकि वीडियो से बहुत कुछ सीखा जा सकता है, फिर भी शिक्षक की जगह कोई नहीं ले सकता।', 'hālā̃ki vīḍiyo se bahut kuch sīkhā jā saktā hai, phir bhī śikṣak kī jagah koī nahī̃ le saktā. — Although a lot can be learned from videos, nothing can take a teacher’s place.'], ['मेरे विचार में सबसे अच्छा तरीका दोनों का मेल है।', 'mere vicār mẽ sabse acchā tarīkā donõ kā mel hai. — In my view, the best approach is a mix of the two.']],
+        qs: [{ q: 'What does the writer think is the best approach?', a: ['a mix of the two', 'a mix', 'both', 'combining both'] }] },
+    ],
+  },
+};
