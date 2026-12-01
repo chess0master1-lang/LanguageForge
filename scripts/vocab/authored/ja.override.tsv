@@ -1,0 +1,21 @@
+# ja: grammar particles whose dictionary glosses lead with archaic or English-side senses. Authored for LanguageForge,
+# awaiting native-speaker review. These replace the dictionary entries for the listed words only. Columns: word, pos, gloss.
+は	particle	topic marker (as for …; marks what the sentence is about)
+が	particle	subject marker; but (between clauses)
+の	particle	's, of (links nouns: 私の本 = my book); the one (that …)
+を	particle	object marker (marks the direct object)
+に	particle	to, at, in (destination, time, place of existence); by (agent)
+で	particle	at, in (place of an action); by, with (means)
+と	particle	and (between nouns); with (together with); quoting marker
+も	particle	also, too; even
+か	particle	question marker (sentence-final); or (between nouns)
+よ	particle	sentence-final emphasis (you know!, I tell you)
+ね	particle	sentence-final: isn't it?, right? (seeks agreement)
+へ	particle	to, towards (direction)
+から	particle	from; because, so
+まで	particle	until, up to, as far as
+た	aux	past-tense ending (食べた = ate)
+て	aux	connective verb ending (and, -ing; used with いる, ください …)
+だ	verb	is, am, are (plain copula)
+です	verb	is, am, are (polite copula)
+ます	aux	polite verb ending

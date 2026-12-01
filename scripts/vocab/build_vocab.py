@@ -126,7 +126,10 @@ def gloss_rank(gloss, ranks):
 SKIP_POS = {'name', 'proper noun', 'character', 'symbol', 'punct', 'romanization', 'abbrev', 'suffix', 'prefix', 'infix', 'affix', 'interfix'}
 
 
-LETTER_NAME = re.compile(r'name of the [^)]*?(letter|character|digraph)|^(\([^)]*\) )?(the )?[a-z -]*letter\b', re.I)
+LETTER_NAME = re.compile(r'name of the [^)]*?(letter|character|digraph)|^(\([^)]*\) )?(the )?[a-z -]*letter\b'
+                         r'|^(\([^)]*\) )?(the |a )?(hiragana|katakana) (syllable|letter|character)'
+                         r'|\((Greek|Latin|Cyrillic|Hebrew|Arabic) letter\)'
+                         r'|^[㐀-鿿豈-﫿]+(:|$)', re.I)   # “mu (Greek letter)”; a bare hanja/kanji spelling “割:” is a homograph   # “The hiragana syllable が”
 
 
 def clean(g):
@@ -187,8 +190,8 @@ def gloss_for(word, d):
         lemma_entries = [e for e in lemma_entries if e[0] not in ('noun', 'name', '')]
     if len(word) <= 4:   # function words first: على “on” before the verb “to climb”
         FUNC = ('prep', 'postp', 'pron', 'conj', 'particle', 'det', 'article')
-        lemma_entries.sort(key=lambda e: 0 if e[0] in FUNC else 1)
-    lemma_entries.sort(key=lambda e: 2 if SPELLING_OF.match(clean(e[1].split(' | ')[0])) and e[0] not in ('prep', 'postp', 'pron', 'conj', 'particle', 'det', 'article') else 1 if USAGE_NOTE.match(clean(e[1].split(' | ')[0])) or '(And not)' in e[1] else 0)
+        lemma_entries.sort(key=lambda e: 0 if e[0] in ('particle', 'postp', 'suffix') else 1 if e[0] in FUNC else 2)   # Japanese の: particle before pronoun
+    lemma_entries.sort(key=lambda e: 2 if SPELLING_OF.match(clean(e[1].split(' | ')[0])) and e[0] not in ('prep', 'postp', 'pron', 'conj', 'particle', 'det', 'article') else 1 if (USAGE_NOTE.match(clean(e[1].split(' | ')[0])) and e[0] not in ('particle', 'postp', 'suffix')) or '(And not)' in e[1] else 0)   # a particle's “indicates …” is its meaning
     form_entries = [e for e in entries if e[2] and not all(MISSPELL.match(clean(g)) for g in e[1].split(' | '))]
     # one meaning per part of speech first (so على gives “on” as well as the verb), then further senses
     glosses, seen_pos = [], set()
@@ -215,7 +218,8 @@ def gloss_for(word, d):
             what = fg[0] if len(set(fg)) == 1 else 'a form of'
             note = f'{what} — {lemma}: {lg}'
             FUNC_POS = ('prep', 'postp', 'pron', 'conj', 'particle', 'det', 'article')
-            if glosses and len(word) <= 4 and form_entries[0][0] in FUNC_POS and lemma_entries and lemma_entries[0][0] not in FUNC_POS:
+            be_have = len(word) <= 4 and re.match(r'(to )?(be|have)\b', lg, re.I)   # French est “is”, a “has” before “east”, “she”
+            if glosses and (be_have or len(word) <= 4 and form_entries[0][0] in FUNC_POS and lemma_entries and lemma_entries[0][0] not in FUNC_POS):
                 glosses = [note, 'also ' + glosses[0]]   # short function word first: Darija ديال “of” before a rare noun sense
             else:
                 glosses = [glosses[0], 'also ' + note] if glosses else [note]   # e.g. Russian том: “volume; also a form of тот”
@@ -272,6 +276,10 @@ def main():
         added = [w for w in authored if not w.startswith('#') and w not in own]
         for w in added: own[w] = authored[w]
         if added: used.append(AUTHORED['name'])
+        # authored overrides (scripts/vocab/authored/<id>.override.tsv): replace poor dictionary glosses for listed words
+        override = load_dict(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'authored', cid + '.override.tsv'))
+        for w in [w for w in override if not w.startswith('#')]: own[w] = override[w]
+        if override and AUTHORED['name'] not in used: used.append(AUTHORED['name'])
         d = defaultdict(list, {k: list(v) for k, v in own.items()})
         if cid in FALLBACK:
             fb, label = FALLBACK[cid]
