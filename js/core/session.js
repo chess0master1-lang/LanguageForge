@@ -186,7 +186,7 @@ export function buildDailyLesson(state, course, minutes, { tts = false, sr = fal
     if (e) outItems.push(e);
   });
   const writeLevel = Math.max(cs.skills.writing.est || 1, levelIndex(unit.level) - 0.5);
-  if (!textual && minutes >= 15) outItems.push(X.freeWriteExercise(course, writeLevel, rnd));
+  if (!textual && minutes >= 15) outItems.push(X.freeWriteExercise(course, writeLevel, rnd, cs.production || null));
   if (outItems.length) blocks.push({ id: 'output', title: textual ? 'Construction' : 'Speak & write', strand: 'output', objective: textual ? 'Build correct sentences from their parts.' : 'Produce your own sentences — the strand most apps skip.', items: outItems });
 
   // 6b. Speaking — every lesson: shadow native audio, say known sentences from English, reply out loud in role-plays,
@@ -207,7 +207,7 @@ export function buildDailyLesson(state, course, minutes, { tts = false, sr = fal
     const rp = [...course.dialogues.filter(near).map(d => ({ d, k: 'd' })), ...course.scenarios.filter(near).map(d => ({ d, k: 's' }))]
       .sort((a, b) => (cs.seen[`sp:${a.d.id}`] || 0) - (cs.seen[`sp:${b.d.id}`] || 0) || levelIndex(b.d.level || 'A1') - levelIndex(a.d.level || 'A1'))[0];
     if (rp) sp.push(...(rp.k === 'd' ? X.dialogueResponses(course, rp.d) : X.scenarioResponses(course, rp.d)).slice(0, 3).map(x => ({ ...x, seenKey: `sp:${rp.d.id}` })));
-    if (minutes >= 15) sp.push(X.talkExercise(course, Math.max(1, lvl), opts));
+    if (minutes >= 15) sp.push(X.talkExercise(course, Math.max(1, lvl), { ...opts, done: cs.production || null }));
     // C2: recite a line of the course's own C2 reading (a classic where there is one) after the model voice, for
     // rhythm and prosody. It is practice, not vocabulary, so it creates no review card.
     if (lvl >= 5.5) {
@@ -352,7 +352,9 @@ export function practiceGenerator(state, course, { type = 'mixed', cat = '', gra
     letter: () => letters.length && course.script !== 'latin' ? X.letterExercise(course, Math.floor(rnd() * letters.length), rnd() < 0.5 ? 'letter' : 'letterpick', opts) : null,
     minimal: () => { const s = course.sounds.filter(x => x.pairs?.length); if (!tts || !s.length) return null; const so = pick(s); return X.minimalPairExercise(course, so, Math.floor(rnd() * so.pairs.length), rnd); },
     comprehension: () => { if (!readings.length) return null; const [d, k] = pick(readings); return pick(X.comprehensionExercises(course, d, k)); },
-    freewrite: () => X.freeWriteExercise(course, level ?? 1, rnd),
+    // Free writing and timed talks default to the learner's measured level and prefer path tasks not done yet.
+    freewrite: () => X.freeWriteExercise(course, level ?? Math.max(1, Math.round(state.courses[course.id]?.skills?.writing?.est || 1)), rnd, state.courses[course.id]?.production || null),
+    talk: () => X.talkExercise(course, level ?? Math.max(1, Math.round(state.courses[course.id]?.skills?.speaking?.est || 1)), { ...opts, done: state.courses[course.id]?.production || null }),
     picture: () => X.pictureExercise(course, rnd),
     mistakes: () => { const m = mistakeItems(state, course, 8, Date.now(), opts); return m.length ? pick(m) : null; },
     dialect: () => { if (!pair) return null; const rows = pair.vocab(); if (!rows.length) return null; return X.dialectExercise(pair, pick(rows), pair.aName, pair.bName, rnd); },

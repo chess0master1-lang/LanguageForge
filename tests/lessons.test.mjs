@@ -270,3 +270,19 @@ test('A1–C1 writing and speaking path: every modern course gets a planned task
     assert.ok(s.prompt && s.seconds >= 30 && s.rubric?.length >= 3, `${c.id} ${LEVELS[band - 1]}: speaking task with checklist`);
   }
 });
+
+test('writing and speaking path: done tasks are recorded and the next task is a new one', async () => {
+  const X = await import('../js/core/exercises.js');
+  const { WRITING_PATH } = await import('../js/data/skill-path.js');
+  const { defaultState } = await import('../js/core/store.js');
+  const c = COURSES.es, s = defaultState(); ensureCourse(s, 'es');
+  const first = X.freeWriteExercise(c, 3, () => 0.99);
+  assert.match(first.writingId, /^wp-b1-/);
+  recordAnswer(s, first, { verdict: 'correct', self: 3 });
+  assert.ok(s.courses.es.production[first.writingId], 'task recorded');
+  for (let i = 0; i < 20; i++) {
+    const next = X.freeWriteExercise(c, 3, Math.random, s.courses.es.production);
+    if (next.writingId?.startsWith('wp-')) assert.notEqual(next.writingId, first.writingId, 'a done task is not offered again while others remain');
+  }
+  assert.ok(WRITING_PATH.some(t => t.id === first.writingId));
+});

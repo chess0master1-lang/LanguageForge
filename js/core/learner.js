@@ -49,6 +49,13 @@ export function recordAnswer(state, ex, result, now = Date.now()) {
   }
   if (ex.skill && course.skills[ex.skill] && !result.noSkill) course.skills[ex.skill] = updateSkill(course.skills[ex.skill], ex.level ?? 1, outcome);
   if (ex.skill2 && course.skills[ex.skill2] && !result.noSkill) course.skills[ex.skill2] = updateSkill(course.skills[ex.skill2], ex.level ?? 1, outcome);
+  // Writing and speaking path: remember which A1–C1 tasks were done (and the best self-rating) so lessons offer new ones.
+  const pid = ex.writingId || ex.taskId;
+  if (pid && /^(wp|sp)-/.test(pid)) {
+    course.production = course.production || {};
+    const prev = course.production[pid];
+    course.production[pid] = { t: now, n: (prev?.n || 0) + 1, best: Math.max(prev?.best ?? 0, outcome) };
+  }
   state.log.push({ t: now, c: ex.courseId, type: ex.type, skill: ex.skill, ok: correct ? 1 : 0, v: result.verdict, card: ex.cardId || null, ms: result.ms || 0, cat: result.category || null });
   // Error-pattern memory (last 150 diagnosed errors) used for targeted remediation.
   if (result.category && result.verdict !== 'correct') {
@@ -180,3 +187,12 @@ export function errorProfile(course, now = Date.now()) {
   return Object.entries(counts).sort((a, b) => b[1] - a[1]);
 }
 export const ERROR_LABEL = { inflection: 'word endings (verb/adjective forms)', article: 'articles and gender', order: 'word order', missing: 'missing words', extra: 'extra words', word: 'word choice', typo: 'spelling', accent: 'accents and diacritics', negation: 'negation', meaning: 'meaning', paraphrase: 'close paraphrases' };
+
+/** Progress through the shared A1–C1 writing and speaking path for one course's learner state. */
+export function productionProgress(cs, WRITING_PATH, SPEAKING_PATH, LEVELS) {
+  const done = cs?.production || {};
+  return LEVELS.map(L => {
+    const w = WRITING_PATH.filter(t => t.level === L), sp = SPEAKING_PATH.filter(t => t.level === L);
+    return { level: L, writing: { done: w.filter(t => done[t.id]).length, total: w.length }, speaking: { done: sp.filter(t => done[t.id]).length, total: sp.length } };
+  });
+}

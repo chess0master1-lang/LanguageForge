@@ -3,7 +3,8 @@ import { html, icon } from '../lib/dom.js';
 import { store, S, activeCourse } from '../app.js';
 import { COURSES, levelLabel } from '../data/courses/index.js';
 import { generatePlan, TIMELINES, OBJECTIVES, levelTimeline, fmtDays } from '../core/curriculum.js';
-import { overall, cardId, weakest, SKILL_LABEL } from '../core/learner.js';
+import { overall, cardId, weakest, SKILL_LABEL, productionProgress } from '../core/learner.js';
+import { WRITING_PATH, SPEAKING_PATH, LEVELS } from '../data/skill-path.js';
 import { currentUnit } from '../core/session.js';
 import { courseProgress, orderedUnits, unitItems, skippedUnits } from '../core/lessons.js';
 import { toast } from '../lib/dom.js';
@@ -55,6 +56,10 @@ export default function path(el, [courseId]) {
     </div>
     <div class="card" style="margin-top:16px"><h3>Recalculated estimate</h3><ul class="small" style="margin:8px 0 0;padding-left:18px">${now.notes.map(n => html`<li style="margin-bottom:4px">${n}</li>`)}</ul>
       <div class="table-wrap" style="margin-top:12px"><table class="t"><thead><tr><th>Time to each level</th><th>At ${p.minutes} min/day</th></tr></thead><tbody>${levelTimeline(course.id, o.est, p.minutes, s.profile.known).map(r => html`<tr ${r.to === p.target ? 'style="font-weight:650"' : ''}><td>${levelLabel(course, r.from)} → ${levelLabel(course, r.to)}${r.partial ? ' (from now)' : ''}</td><td>${fmtDays(r.days)}</td></tr>`)}</tbody></table></div></div>
+
+    ${course.framework !== 'textual' ? html`<div class="card" style="margin-top:16px"><div class="row between"><h3>Writing &amp; speaking path, A1–C1</h3><div class="row"><a class="btn sm" href="#/practice/${course.id}/freewrite">${icon('pen', 14)} Write a task</a><a class="btn sm" href="#/practice/${course.id}/talk">${icon('mic', 14)} Give a talk</a></div></div>
+      <p class="small muted" style="margin:6px 0 10px">${WRITING_PATH.length} writing and ${SPEAKING_PATH.length} speaking tasks, each with a plan and a CEFR checklist. Lessons give you ones you haven’t done yet at your level; the optional AI tutor can check them against the checklist.</p>
+      <div class="table-wrap"><table class="t"><thead><tr><th>Level</th><th>Writing tasks done</th><th>Speaking tasks done</th></tr></thead><tbody>${productionProgress(cs, WRITING_PATH, SPEAKING_PATH, LEVELS).map(r => html`<tr><td>${r.level}</td><td>${r.writing.done}/${r.writing.total}</td><td>${r.speaking.done}/${r.speaking.total}</td></tr>`)}</tbody></table></div></div>` : ''}
 
     <div class="grid pgrid" style="grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:20px;margin-top:20px">
       <div><div class="section-title" style="margin-top:0"><h2>Curriculum map</h2><button class="btn sm" id="accel" title="Move on to the next unit now">Accelerate ${icon('arrow', 16)}</button></div>

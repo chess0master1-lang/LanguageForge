@@ -254,13 +254,15 @@ export const TALK_TOPICS = {
   6: ['Without preparation, defend a position you actually disagree with, then explain where its argument breaks down.', 'Explain an idiom or joke from this language and the culture behind it, as you would to a curious friend.', 'Summarise a long article or podcast you know, then question one of its assumptions.', 'Talk about a turning point in your life, moving from a light, humorous tone to a serious one.'],
   5: ['Present a balanced argument on a social issue in your country, then conclude.', 'Explain a complex process from your work or studies to a non-specialist.', 'Discuss the advantages and risks of artificial intelligence in education.', 'Tell a story with suspense, using varied tenses and connectors.'],
 };
-export function talkExercise(course, level, { rnd = Math.random } = {}) {
+export function talkExercise(course, level, { rnd = Math.random, done = null } = {}) {
   const band = Math.max(1, Math.min(6, Math.round(level)));
   // A1–C1: the shared speaking path (a task, a plan and a CEFR self-check), so every course has a graded speaking
   // syllabus from the first unit. C2 keeps its own topics and mediation tasks below.
   if (band <= 5) {
     const L = LEVELS[band - 1];
-    const pool = SPEAKING_PATH.filter(t => t.level === L);
+    const all = SPEAKING_PATH.filter(t => t.level === L);
+    const fresh = done ? all.filter(t => !done[t.id]) : all;
+    const pool = fresh.length ? fresh : all;
     const t = pool[Math.floor(rnd() * pool.length)];
     const connectors = band >= 3 ? course.vocab.filter(v => !v.sentence && ['academic', 'opinion'].includes(v.cat) && levelIndex(v.lvl) <= band + 1).map(v => v.t).slice(0, 12) : [];
     return { courseId: course.id, level: band, cardId: null, type: 'talk', skill: 'speaking', skill2: 'pronunciation', input: 'speak', speakMode: 'talk', prompt: t.prompt,
@@ -366,7 +368,7 @@ export const PICTURES = [
   { scene: '🛒🍎🥖🧀💶', prompt: 'Shopping at a market: apples, bread, cheese and money.', vocab: ['bread', 'cheese', 'money'] },
 ];
 
-export function freeWriteExercise(course, levelIdx, rnd = Math.random) {
+export function freeWriteExercise(course, levelIdx, rnd = Math.random, done = null) {
   const band = Math.max(1, Math.min(6, Math.round(levelIdx || 1)));
   // Authored tasks for this course at the learner's level (or the closest below) come first: they carry
   // their own requirements, words to use and a model answer.
@@ -398,7 +400,9 @@ export function freeWriteExercise(course, levelIdx, rnd = Math.random) {
   // A1–C1: the shared writing path (a genre, a word range, a plan and a CEFR self-check) for every course.
   if (band <= 5) {
     const L = LEVELS[band - 1];
-    const pool = WRITING_PATH.filter(t => t.level === L);
+    const all = WRITING_PATH.filter(t => t.level === L);
+    const fresh = done ? all.filter(t => !done[t.id]) : all;
+    const pool = fresh.length ? fresh : all;
     const t = pool[Math.floor(rnd() * pool.length)];
     const targets = shuffle(course.vocab.filter(v => !v.sentence && lvl(v.lvl) <= band + 1 && lvl(v.lvl) >= band - 2 && v.pos !== 'phrase'), rnd).slice(0, band >= 4 ? 6 : 5);
     return { courseId: course.id, type: 'freewrite', skill: 'writing', level: band, input: 'long', prompt: `${t.genre}: ${t.prompt} (${t.words[0]}–${t.words[1]} words)`,
