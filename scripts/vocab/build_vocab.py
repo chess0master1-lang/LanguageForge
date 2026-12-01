@@ -181,7 +181,7 @@ def roman_target(g, d):
 
 PREFER = {}          # word → English headwords it is listed as a translation of (translation tables)
 TRANS_GLOSSES = set()   # glosses that came from the translation tables themselves: never promoted
-RANK_BY_TRANS = {'arb'}   # checked for unvocalised Arabic homographs (حرب “war”, not “to be enraged”)
+RANK_BY_TRANS = {'arb', 'fa', 'ur'}   # checked: unvocalised Arabic homographs (حرب “war”), Persian, Urdu; not Hebrew (חג, הן got worse)
 RESOLVED_ALT = set()   # glosses that came from an “X form of Y” pointer
 ALT_OF = re.compile(r'^(\([^)]*\) )?((nuqtaless|alternative|archaic|obsolete|dated|nonstandard|informal|uncommon|less common|rare|eye[- ]dialect) )?'
                     r'(form|spelling|variant) of (\S+)\s*(\([^)]*\))?\s*$', re.I)

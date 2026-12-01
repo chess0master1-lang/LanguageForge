@@ -297,6 +297,22 @@ native-speaker review) for very common words whose dictionary entry leads with a
 *või* “or” and others. After every rebuild, a sweep builds the first core-words, listening, dictation and reading lessons
 of all 175 courses (758 lessons, 13,945 exercises) and checks that each has a prompt and non-empty answers.
 
+**Exercises on core words.**
+- Multiple-choice options show each gloss's first sense, with the full gloss after answering. Options must differ in
+  meaning, so Turkish *mu* and *mı* can't both appear as "Used to form interrogatives".
+- "Type the meaning" accepts the senses a learner would type: *est* accepts "to be", "be" or "east", where before only
+  the whole dictionary line counted.
+- Words glossed only "a form of — être: to be" are never asked as "write it in French", because several forms would fit.
+- Swahili concords show their stem's meaning: *ya* = "n class inflected form of -a — -a: of".
+
+**Homographs in Arabic, Persian and Urdu.** Senses rank first when they start with an English word that the word is listed
+as translating in Wiktionary's translation tables, with the same part of speech. Examples: MSA وقت “time” (not “to time”),
+حركة “movement”, خط “line”. Hebrew was tried and left out, because some common words got worse (חג, הן).
+
+**More dictation.** Uyghur gained 60 recordings from THUYG-20 (Apache 2.0), converted to Arabic script with the corpus's
+own letter table. A Faroese corpus (SLR125, CC BY 4.0, 28 GB of long recordings with TextGrid transcripts) is a candidate
+for later.
+
 **Correction.** The FLEURS `ar_eg` clips had been attached to the Egyptian Arabic course, but their transcripts are MSA (FLORES `arb`) read by speakers from Egypt: 17 of 60 contain MSA markers and none contain Egyptian ones. They now belong to the Modern Standard Arabic course (`lis_arb`), and Egyptian Arabic has no native sentence audio.
 
 **Still missing (honest list).** About 65 courses still have no native sentence-level listening: most Arabic

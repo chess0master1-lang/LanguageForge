@@ -98,6 +98,19 @@ export function briefGloss(g) {
   return x.length > 70 ? x.slice(0, 67).trimEnd() + '…' : x;
 }
 
+// Cached per item: distractor picking calls these for every word of the course (28,000 in large courses) per exercise.
+const briefCache = new WeakMap(), keyCache = new WeakMap();
+function briefOf(x) {
+  let b = briefCache.get(x);
+  if (b === undefined) { b = String(x.cat || '').startsWith('core words') ? briefGloss(x.g) : x.g; briefCache.set(x, b); }
+  return b;
+}
+function meaningKeyOf(x) {
+  let k = keyCache.get(x);
+  if (k === undefined) { k = String(briefOf(x) ?? '').replace(/^[^\s:]+:\s*/, '').toLowerCase(); keyCache.set(x, k); }
+  return k;
+}
+
 export function pickDistractors(items, target, rnd = Math.random, n = 3, { text = x => x.g, tiers = [] } = {}) {
   const goal = (text(target) || '').length;
   const seen = new Set([text(target)]);
@@ -161,9 +174,9 @@ export function vocabExercise(course, v, card, { rnd = Math.random, tts = false,
   const base = { courseId: course.id, level: lvl(v.lvl), cardId: cardId(course.id, 'v', v.id), cardKind: 'v', cardRef: v.id, item: v, explain: v.note || '' };
   // Core words carry long dictionary glosses (“third-person singular … of être — être: to be; also east”): multiple-choice
   // options show just the first sense, the same way for the answer and the distractors; the word card keeps the full gloss.
-  const brief = x => (String(x.cat || '').startsWith('core words') ? briefGloss(x.g) : x.g);
+  const brief = briefOf;
   // options must differ in meaning, not just in a “lemma:” prefix (Turkish mu vs mı: both “Used to form interrogatives”)
-  const meaningKey = x => brief(x).replace(/^[^\s:]+:\s*/, '').toLowerCase();
+  const meaningKey = meaningKeyOf;
   const distract = pickDistractors(course.vocab, v, rnd, 3, { text: meaningKey, tiers: [x => !x.sentence && x.pos === v.pos, x => !x.sentence] });
   const exHas = v.ex && v.ex[0] && v.ex[0].includes(v.t.replace(/^(el|la|los|las|le|l'|un|una|il|lo|o|a) /, ''));
   const native = localAudio(v) ? audioUrlOf(v) : null;   // e.g. Lingua Libre word recordings (core words)
