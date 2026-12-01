@@ -124,7 +124,7 @@ test('UD spoken-corpus packs: real sentences with the treebank English, CC BY-SA
   for (const meta of ud) {
     const pack = await loadPackData(meta.code);
     assert.equal(pack.license, 'CC BY-SA 4.0', `${meta.code}: licence`);
-    assert.ok(pack.s.length >= 1000, `${meta.code}: ${pack.s.length} sentences`);
+    assert.ok(pack.s.length >= 500, `${meta.code}: ${pack.s.length} sentences`);
     for (const [id, t, en, band, , , , src] of pack.s) {
       assert.ok(Number.isInteger(id) && id >= 985000000 && t && en[0], `${meta.code}/${id}: text + English`);
       assert.ok(['A1', 'A2', 'B1', 'B2', 'C1'].includes(band), `${meta.code}/${id}: band`);

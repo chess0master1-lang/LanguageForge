@@ -256,7 +256,7 @@ learn / listen / audio / review / test lessons (`js/core/exercises.js`, `lessons
 and backs off on HTTP 429, as Wikimedia asks. Core words with a recording play it in “What does this mean?”,
 “Type the meaning” and “Type what you hear”, but never in “Write in …”, where it would give the answer away.
 
-**Nigerian Pidgin** gained the UD_Naija-NSC spoken corpus (see the vocabulary section).
+**Nigerian Pidgin** gained the UD_Naija-NSC spoken corpus (see the vocabulary section). **Breton** gained 841 treebank sentences with English (UD_Breton-KEB, CC BY-SA 4.0; `build_ud.py` now also reads the `text[eng]` field), lifting it to about 400 B2–C1 sentences. Western Armenian and Scottish Gaelic treebanks were checked too but ship no English, so they were not used.
 
 **Still missing (honest list).** About 65 courses still have no native sentence-level listening: most Arabic
 dialects, Latin, Ancient Greek, Sanskrit, the Caribbean and Atlantic creoles, Frisian, Low German, Yiddish, Kurmanji,

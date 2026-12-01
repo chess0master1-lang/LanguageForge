@@ -2,7 +2,7 @@
 
 Usage:  python -I scripts/corpus/build_ud.py <out_dir> <code> <catalogue_id> <name> <bcp47> <source> <part> <conllu>...
 
-Every sentence needs a `# text_en =` comment (the English translation shipped with the treebank). The sentence text is
+Every sentence needs a `# text_en =` (or `# text[eng] =`) comment (the English translation shipped with the treebank). The sentence text is
 `# text_orthographic` when present (punctuated standard spelling), else `# text`. Only sentences of 3–35 words are kept.
 Bands are estimates from sentence length and word rank: the easiest 15% are A1, then 20% A2, 25% B1, 25% B2, 15% C1.
 
@@ -43,7 +43,7 @@ pairs, seen = [], set()
 for path in FILES:
     for m in sentences(path):
         t = m.get('text_orthographic') or m.get('text', '')
-        e = m.get('text_en', '')
+        e = m.get('text_en') or m.get('text[eng]', '')   # both conventions for the English translation
         n = len(tokens(t))
         if not e or not (3 <= n <= 35) or t.lower() in seen: continue
         if FRAGMENT.search(t) or FRAGMENT.search(e): continue   # cut-off words in speech ("ch-...")
@@ -66,7 +66,7 @@ pack = {
     'code': CODE, 'name': NAME, 'script': 'Latn', 'dir': 'ltr', 'charTokens': False, 'bcp47': BCP47,
     'totalPairs': len(pairs), 'audioCount': 0, 'bands': {b: sum(1 for r in rows if r[3] == b) for b in BANDS},
     'source': SOURCE, 'license': LICENSE, 'part': PART,
-    'note': f'{len(rows):,} real spoken sentences with the English translations shipped in the treebank ({SOURCE}). Bands are automatic estimates.',
+    'note': f'{len(rows):,} real sentences with the English translations shipped in the treebank ({SOURCE}). Bands are automatic estimates.',
     's': rows, 'words': words[:2000],
 }
 os.makedirs(OUT, exist_ok=True)
