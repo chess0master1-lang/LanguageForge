@@ -320,13 +320,16 @@ def main():
                     if lt not in ex or score < ex[lt][0]: ex[lt] = (score, text, '; '.join(en)[:160])
         for (label, w), (t, en) in EXAMPLES.items():
             if not label and w not in ex: ex[w] = (999, t, en)
+        cs = Counter(script_of(w) for w in (list(known)[:300] or [w for w, _ in freq.most_common(300)]) if script_of(w))   # taught words first: Levantine packs mix in Arabizi
+        corpus_script = cs.most_common(1)[0][0] if cs else ''
         words = []
         for w, n in freq.most_common():
             if len(words) >= MAX_WORDS: break
             if n < 2 or w in known: continue
             if unicodedata.category(w[0])[0] == 'M': continue          # a bare vowel sign or tone mark (Burmese း)
             if not seg and mid[w] and upper[w] > 0.6 * mid[w]: continue   # mostly capitalised mid-sentence → a name
-            if sfreq[w] >= 8 and with_name[w] >= 0.9 * sfreq[w]: continue   # Arabic سامي, Hebrew תום, Thai ทอม: Tatoeba names
+            if sfreq[w] >= 3 and with_name[w] >= 0.9 * sfreq[w]: continue   # Arabic سامي, Hebrew תום, Thai ทอม: Tatoeba names
+            if corpus_script and corpus_script != 'LATIN' and script_of(w) == 'LATIN': continue   # English “mouse” inside Arabic text
             if not seg and len(w) < 2 and not w.isalpha(): continue
             if seg and w.isascii(): continue   # Latin letters inside Chinese / Japanese / Thai text are not words of the language
             # own dictionary first; a related language’s labelled entry only for longer words (short function words are false friends)
