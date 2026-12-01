@@ -137,6 +137,7 @@ def script_of(word):
     return ''
 
 
+ABBREV = re.compile(r'^(\([^)]*\) )?(initialism|abbreviation|acronym|clipping|contraction) of\b', re.I)
 USAGE_NOTE = re.compile(r'(only used|used|the \w+ (direct|indirect|subject|object)|the inanimate|indicates)\b', re.I)
 
 
@@ -144,7 +145,8 @@ def gloss_for(word, d):
     entries = d.get(word) or d.get(word.lower()) or []
     exact = [e for e in entries if len(e) < 4]
     entries = exact or entries                       # an exact headword beats a case-folded / unvocalised alias
-    entries = [e for e in entries if e[0] not in SKIP_POS and not LETTER_NAME.search(clean(e[1].split(' | ')[0]))]
+    entries = [e for e in entries if e[0] not in SKIP_POS and not LETTER_NAME.search(clean(e[1].split(' | ')[0]))
+               and not ABBREV.match(clean(e[1].split(' | ')[0]))]
     if not entries: return None
     lemma_entries = [e for e in entries if not e[2]]
     # short function words (в, में, de…): rare noun senses such as abbreviations or onomatopoeia go last
@@ -233,11 +235,13 @@ def main():
         for w, n in freq.most_common():
             if len(words) >= MAX_WORDS: break
             if n < 2 or w in known: continue
+            if unicodedata.category(w[0])[0] == 'M': continue          # a bare vowel sign or tone mark (Burmese း)
             if not seg and mid[w] and upper[w] > 0.6 * mid[w]: continue   # mostly capitalised mid-sentence → a name
             if not seg and len(w) < 2 and not w.isalpha(): continue
             g = gloss_for(w, d)
             if not g: continue
             gloss, pos, lemma = g
+            if ABBREV.match(gloss) or (seg and len(w) == 1 and pos in ('', 'letter')): continue
             words.append([w, gloss, pos, n, ex[w][1], ex[w][2], lemma or ''])
         corpus_words = len(words)
         if len(words) < DICT_TARGET:
