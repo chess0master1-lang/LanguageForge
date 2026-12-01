@@ -25,3 +25,18 @@
 い	fragment	(part of an adjective or verb ending, not a word on its own)
 った	fragment	(part of a past-tense verb ending, not a word on its own)
 っ	fragment	(small tsu: doubles the next consonant)
+り	fragment	(part of a word split by segmentation, not a word on its own)
+き	fragment	(part of a word split by segmentation, e.g. 好き, 大きい)
+す	fragment	(part of a verb ending, e.g. です, ます)
+ま	fragment	(part of a word split by segmentation)
+つ	fragment	(part of a word split by segmentation)
+え	fragment	(part of a word split by segmentation)
+さい	fragment	(part of ください, please)
+なけ	fragment	(part of なければ, if not / must)
+せ	fragment	(part of a verb ending)
+ー	fragment	(long-vowel mark in katakana words, not a word)
+がい	fragment	(part of a word split by segmentation)
+け	fragment	(part of a word split by segmentation)
+たち	aux	plural suffix for people (私たち = we, 子供たち = children)
+よう	noun	way, manner; like, so that (〜ように); also (greeting) hey
+もの	noun	thing, object; (at the end of a sentence) because, you see
