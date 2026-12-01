@@ -287,7 +287,7 @@ export function createRunner(el, o) {
     el.querySelector('#ans').readOnly = true;
     el.querySelector('#fb').innerHTML = html`<div class="feedback meh"><div class="body">
       <strong>${words} words.</strong> ${used.length ? html`Target words used: ${used.filter(u => u.used).length}/${used.length} ${used.map(u => html`<span class="tag ${u.used ? 'verified' : ''}">${u.v.t}</span>`)}` : ''}
-      ${ex.rubric ? html`<details style="margin-top:8px"><summary>C2 checklist: did your text do this?</summary><ul style="margin:6px 0 0;padding-left:18px">${ex.rubric.map(x => html`<li>${x}</li>`)}</ul></details>` : ''}
+      ${ex.rubric ? html`<details style="margin-top:8px"><summary>${ex.rubricLabel || 'C2 checklist'}: did your text do this?</summary><ul style="margin:6px 0 0;padding-left:18px">${ex.rubric.map(x => html`<li>${x}</li>`)}</ul></details>` : ''}
       ${ex.model ? html`<details style="margin-top:8px"><summary>Model answer (one good version, not the only one)</summary><p lang="${course.bcp47}" dir="${course.dir}" style="margin:6px 0">${ex.model[0]}</p>${ex.model[1] ? html`<p class="small muted">${ex.model[1]}</p>` : ''}</details>` : ''}
       <p class="small" style="margin-top:8px">Free writing can’t be auto-graded reliably from fixed answers. ${ai.enabled && ai.apiKey ? 'Get AI feedback below (clearly labelled), or compare with your own knowledge and rate yourself.' : 'Rate yourself honestly — or enable the optional AI tutor in Settings for written corrections.'}</p>
       ${ai.enabled && ai.apiKey ? html`<button class="btn sm" data-act="ai-feedback">${icon('spark', 16)} AI feedback</button><div id="ai-out" style="margin-top:10px"></div>` : ''}

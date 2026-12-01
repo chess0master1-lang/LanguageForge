@@ -6,6 +6,7 @@ import { cardId } from './learner.js';
 import { SCRIPTS, drillGlyph } from '../data/scripts.js';
 import { levelIndex } from '../data/courses/_make.js';
 import { alternatives } from './grading.js';
+import { LEVELS, WRITING_PATH, SPEAKING_PATH, TALK_SECONDS, writingRubric, speakingRubric, WRITING_CHECKLIST } from '../data/skill-path.js';
 
 export const TYPES = {
   intro: { label: 'New word', skill: 'vocabulary' },
@@ -254,7 +255,18 @@ export const TALK_TOPICS = {
   5: ['Present a balanced argument on a social issue in your country, then conclude.', 'Explain a complex process from your work or studies to a non-specialist.', 'Discuss the advantages and risks of artificial intelligence in education.', 'Tell a story with suspense, using varied tenses and connectors.'],
 };
 export function talkExercise(course, level, { rnd = Math.random } = {}) {
-  const band = Math.max(2, Math.min(6, Math.round(level)));
+  const band = Math.max(1, Math.min(6, Math.round(level)));
+  // A1–C1: the shared speaking path (a task, a plan and a CEFR self-check), so every course has a graded speaking
+  // syllabus from the first unit. C2 keeps its own topics and mediation tasks below.
+  if (band <= 5) {
+    const L = LEVELS[band - 1];
+    const pool = SPEAKING_PATH.filter(t => t.level === L);
+    const t = pool[Math.floor(rnd() * pool.length)];
+    const connectors = band >= 3 ? course.vocab.filter(v => !v.sentence && ['academic', 'opinion'].includes(v.cat) && levelIndex(v.lvl) <= band + 1).map(v => v.t).slice(0, 12) : [];
+    return { courseId: course.id, level: band, cardId: null, type: 'talk', skill: 'speaking', skill2: 'pronunciation', input: 'speak', speakMode: 'talk', prompt: t.prompt,
+      sub: `Plan: ${t.plan.join(' → ')}`, instruction: `Speak for ${TALK_SECONDS[L]} seconds in ${course.name}`, answer: [], mode: 'open', seconds: TALK_SECONDS[L], connectors,
+      rubric: speakingRubric(t), rubricLabel: `${L} checklist`, taskId: t.id, basedOn: null };
+  }
   const list = TALK_TOPICS[band];
   const cats = band >= 6 ? ['academic', 'opinion', 'idiom'] : ['academic', 'opinion'];
   const pool = course.vocab.filter(v => !v.sentence && cats.includes(v.cat) && levelIndex(v.lvl) >= Math.min(4, band));
@@ -379,8 +391,18 @@ export function freeWriteExercise(course, levelIdx, rnd = Math.random) {
     const pool = tasks.filter(w => levelIndex(w.level) === top);
     const w = pool[Math.floor(rnd() * pool.length)];
     const targets = (w.use || []).map(t => course.vocab.find(v => v.t === t) || { t, g: '' });
-    return { courseId: course.id, type: 'freewrite', skill: 'writing', level: levelIndex(w.level), input: 'long', prompt: w.prompt, sub: w.sub, instruction: `Write in ${course.name}`, targets, mode: 'open', answer: [],
-      model: w.model, rubric: levelIndex(w.level) >= 6 ? C2_WRITING_RUBRIC : null, writingId: w.id || null };
+    const wl = levelIndex(w.level);
+    return { courseId: course.id, type: 'freewrite', skill: 'writing', level: wl, input: 'long', prompt: w.prompt, sub: w.sub, instruction: `Write in ${course.name}`, targets, mode: 'open', answer: [],
+      model: w.model, rubric: wl >= 6 ? C2_WRITING_RUBRIC : WRITING_CHECKLIST[LEVELS[Math.max(1, wl) - 1]] || null, rubricLabel: `${wl >= 6 ? 'C2' : LEVELS[Math.max(1, wl) - 1]} checklist`, writingId: w.id || null };
+  }
+  // A1–C1: the shared writing path (a genre, a word range, a plan and a CEFR self-check) for every course.
+  if (band <= 5) {
+    const L = LEVELS[band - 1];
+    const pool = WRITING_PATH.filter(t => t.level === L);
+    const t = pool[Math.floor(rnd() * pool.length)];
+    const targets = shuffle(course.vocab.filter(v => !v.sentence && lvl(v.lvl) <= band + 1 && lvl(v.lvl) >= band - 2 && v.pos !== 'phrase'), rnd).slice(0, band >= 4 ? 6 : 5);
+    return { courseId: course.id, type: 'freewrite', skill: 'writing', level: band, input: 'long', prompt: `${t.genre}: ${t.prompt} (${t.words[0]}–${t.words[1]} words)`,
+      sub: `Plan: ${t.plan.join(' → ')}`, instruction: `Write in ${course.name}`, targets, mode: 'open', answer: [], rubric: writingRubric(t), rubricLabel: `${L} checklist`, writingId: t.id, words: t.words };
   }
   const list = WRITE_PROMPTS[band];
   const p = list[Math.floor(rnd() * list.length)];

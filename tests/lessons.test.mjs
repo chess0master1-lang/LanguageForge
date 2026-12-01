@@ -251,3 +251,22 @@ test('lessons: every lesson of every written course builds real, null-free exerc
   }
   assert.ok(n > 9000, `${n} lessons`);
 });
+
+test('A1–C1 writing and speaking path: every modern course gets a planned task with a checklist at each level', async () => {
+  const X = await import('../js/core/exercises.js');
+  const { WRITING_PATH, SPEAKING_PATH, LEVELS } = await import('../js/data/skill-path.js');
+  for (const L of LEVELS) {
+    assert.ok(WRITING_PATH.filter(t => t.level === L).length >= 10, `${L}: writing tasks`);
+    assert.ok(SPEAKING_PATH.filter(t => t.level === L).length >= 10, `${L}: speaking tasks`);
+  }
+  assert.equal(new Set([...WRITING_PATH, ...SPEAKING_PATH].map(t => t.id)).size, WRITING_PATH.length + SPEAKING_PATH.length, 'task ids unique');
+  const modern = Object.values(COURSES).filter(c => c.framework !== 'textual');
+  assert.ok(modern.length >= 150, `${modern.length} modern courses`);
+  for (const c of modern) for (let band = 1; band <= 5; band++) {
+    const rnd = (() => { let x = band; return () => (x = (x * 9301 + 49297) % 233280) / 233280; })();
+    const w = X.freeWriteExercise(c, band, rnd);
+    assert.ok(w.prompt && w.rubric?.length >= 3 && w.rubricLabel, `${c.id} ${LEVELS[band - 1]}: writing task with checklist`);
+    const s = X.talkExercise(c, band, { rnd });
+    assert.ok(s.prompt && s.seconds >= 30 && s.rubric?.length >= 3, `${c.id} ${LEVELS[band - 1]}: speaking task with checklist`);
+  }
+});

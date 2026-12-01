@@ -186,11 +186,11 @@ export function buildDailyLesson(state, course, minutes, { tts = false, sr = fal
     if (e) outItems.push(e);
   });
   const writeLevel = Math.max(cs.skills.writing.est || 1, levelIndex(unit.level) - 0.5);
-  if (!textual && (minutes >= 30 || (minutes >= 20 && writeLevel >= 4.5))) outItems.push(X.freeWriteExercise(course, writeLevel, rnd));
+  if (!textual && minutes >= 15) outItems.push(X.freeWriteExercise(course, writeLevel, rnd));
   if (outItems.length) blocks.push({ id: 'output', title: textual ? 'Construction' : 'Speak & write', strand: 'output', objective: textual ? 'Build correct sentences from their parts.' : 'Produce your own sentences — the strand most apps skip.', items: outItems });
 
   // 6b. Speaking — every lesson: shadow native audio, say known sentences from English, reply out loud in role-plays,
-  //     and (B1+) a timed talk. Graded on the browser's recogniser where available; otherwise record + compare + self-rate.
+  //     and a timed talk from the shared A1–C1 speaking path. Graded on the browser's recogniser where available; otherwise record + compare + self-rate.
   if (!textual) {
     const lvl = overall(cs.skills, course.framework).est;
     const sp = [];
@@ -207,7 +207,7 @@ export function buildDailyLesson(state, course, minutes, { tts = false, sr = fal
     const rp = [...course.dialogues.filter(near).map(d => ({ d, k: 'd' })), ...course.scenarios.filter(near).map(d => ({ d, k: 's' }))]
       .sort((a, b) => (cs.seen[`sp:${a.d.id}`] || 0) - (cs.seen[`sp:${b.d.id}`] || 0) || levelIndex(b.d.level || 'A1') - levelIndex(a.d.level || 'A1'))[0];
     if (rp) sp.push(...(rp.k === 'd' ? X.dialogueResponses(course, rp.d) : X.scenarioResponses(course, rp.d)).slice(0, 3).map(x => ({ ...x, seenKey: `sp:${rp.d.id}` })));
-    if (lvl >= 2.5 && minutes >= 20) sp.push(X.talkExercise(course, lvl, opts));
+    if (minutes >= 15) sp.push(X.talkExercise(course, Math.max(1, lvl), opts));
     // C2: recite a line of the course's own C2 reading (a classic where there is one) after the model voice, for
     // rhythm and prosody. It is practice, not vocabulary, so it creates no review card.
     if (lvl >= 5.5) {

@@ -282,7 +282,9 @@ export function buildUnitLesson(state, course, lessonId, opts = {}) {
     case 'speak': {
       const src = shuffled(speakable, rnd).slice(0, 10);
       const ex = src.map((s, i) => X.speakingExercise(course, s, i % 2 ? 'produce' : 'shadow', o));
-      block('speaking', 'Speaking', 'output', 'Shadow the model voice, then say sentences from English, out loud.', ex);
+      // Every speaking lesson ends with a timed talk from the shared A1–C1 speaking path at the unit's level.
+      if (course.framework !== 'textual') ex.push(X.talkExercise(course, levelIndex(unit.level), { rnd }));
+      block('speaking', 'Speaking', 'output', 'Shadow the model voice, say sentences from English, then talk freely on a set task.', ex);
       break;
     }
     case 'write': {
@@ -292,7 +294,7 @@ export function buildUnitLesson(state, course, lessonId, opts = {}) {
       const fw = X.freeWriteExercise(course, lvl, rnd);
       const task = (ix.writing.get(unit.n) || [])[0];
       const targets = isCorpus ? sentences.slice(0, 40).flatMap(v => v.t.split(/\s+/)).filter(w => w.length > 3).slice(0, 4).map(t => ({ t: t.replace(/[.,!?;:¿¡"“”«»]/g, ''), g: '' })) : words.slice(0, 5);
-      const free = task ? { ...fw, prompt: task.prompt, sub: task.sub, model: task.model, targets: (task.use || []).map(t => course.vocab.find(v => v.t === t) || { t, g: '' }) } : { ...fw, targets };
+      const free = task ? { ...fw, prompt: task.prompt, sub: task.sub, model: task.model, rubric: (fw.rubric || []).filter(r => !r.endsWith(': done.')), targets: (task.use || []).map(t => course.vocab.find(v => v.t === t) || { t, g: '' }) } : { ...fw, targets };
       block('writing', lesson.title, 'output', 'Write each sentence from English, then write freely using this unit’s words.', [...ex, free]);
       break;
     }
