@@ -43,7 +43,7 @@ Columns: written units (authored A1–C1 lessons), core words (glossed, frequenc
 | Samoan (`sm`) | 29 | 1,121 | 2,082 | 1,705 |  |  |  |  | core words <2,500; no native audio |
 | Scots (`sco`) | 17 | 3,703 | 87 | 6 |  |  |  |  | little B2–C1 reading; no native audio |
 | South Levantine Arabic (`ajp`) | 13 | 3,188 | 259 | 2 |  |  |  | 20 | little B2–C1 reading; word audio only |
-| Twi (Akan) (`tw`) | 29 | 1,655 | 2,009 | 1,707 |  |  |  |  | core words <2,500; no native audio |
+| Twi (Akan) (`tw`) | 29 | 1,654 | 2,009 | 1,707 |  |  |  |  | core words <2,500; no native audio |
 | Waray (Philippines) (`war`) | 17 | 2,061 | 3,638 | 1,739 |  |  |  |  | core words <2,500; no native audio |
 | West Frisian (`fy`) | 24 | 3,247 | 359 | 11 |  |  |  |  | little B2–C1 reading; no native audio |
 | Western Armenian (`hyw`) | 17 | 5,000 | 34 | 0 |  |  |  |  | little B2–C1 reading; no native audio |
@@ -61,7 +61,7 @@ Columns: written units (authored A1–C1 lessons), core words (glossed, frequenc
 | Ilocano (`ilo`) | 29 | 3,693 | 4,048 | 1,751 |  |  |  |  | no native audio |
 | Interlingua (IALA) (`ina`) | 17 | 4,180 | 10,000 | 4,200 |  |  |  |  | no native audio |
 | Interlingue (`ile`) | 17 | 5,000 | 3,092 | 392 |  |  |  |  | no native audio |
-| Javanese (`jv`) | 24 | 2,220 | 2,602 | 1,713 | 60 |  |  |  | core words <2,500 |
+| Javanese (`jv`) | 24 | 2,135 | 2,602 | 1,713 | 60 |  |  |  | core words <2,500 |
 | Kinyarwanda (`rw`) | 30 | 4,282 | 2,008 | 1,706 |  |  |  | 20 | word audio only |
 | Latin (`lat`) | 24 | 5,000 | 13,073 | 5,700 |  |  |  | 5 | word audio only |
 | Lingala (`ln`) | 30 | 1,895 | 2,054 | 1,710 | 60 |  |  |  | core words <2,500 |
