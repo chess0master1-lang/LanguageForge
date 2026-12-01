@@ -126,6 +126,8 @@ def clean(g):
     g = g.replace('_((', ' (').replace('))', ')')                    # Swahili “class_((IX))” -> “class (IX)”
     g = re.sub(r'\{\{[^}]*\}\}', '', g)
     g = re.sub(r'^(\[[^\]]*\]\s*;?\s*)+', '', g)                         # leading usage tags like “[with prepositional]”
+    # drop parts written in rare scripts (PanLex lists some English expressions in Deseret)
+    g = '; '.join(x for x in g.split('; ') if not any(ord(ch) > 0xFFFF for ch in x))
     return re.sub(r'\s+', ' ', g).strip(' ;')
 
 
@@ -251,12 +253,17 @@ def main():
             sample = list(known)[:300] or [w for w, _ in freq.most_common(300)] or list(own)[:300]
             scripts = Counter(script_of(w) for w in sample if script_of(w))
             main_script = scripts.most_common(1)[0][0] if scripts else ''
+            alphabet = {ch for w2 in list(freq)[:20000] + list(known) for ch in w2.lower()} | set("'’-")
             cand = []
             for w, entries in own.items():
                 if w in have or ' ' in w or any(ch.isdigit() for ch in w) or (w != w.lower() and w.lower() in own): continue
                 if main_script and script_of(w) != main_script: continue
+                # only letters the language’s own texts use (drops phonetic transcriptions and OCR slips)
+                if len(alphabet) > 25 and any(ch not in alphabet for ch in w.lower()): continue
                 lemmas = [e for e in entries if not e[2] and (e[0] in CONTENT_POS or not e[0])]
                 if not lemmas: continue
+                first = clean(lemmas[0][1].split(' | ')[0])
+                if re.match(r'^[A-Z][a-z]+(?:[ ;,][A-Z][a-z]+)*$', first): continue   # proper names (Angola, Estonia)
                 r = gloss_rank(lemmas[0][1], ranks)
                 if r is not None: cand.append((r, w))
             for r, w in sorted(cand)[:DICT_TARGET - len(words)]:

@@ -43,8 +43,10 @@ export function splitGloss(g) {
 }
 const targetAnswers = v => [v.t, ...(v.tr ? [v.tr] : [])];
 
-export const audioUrlOf = v => (v?.audio ? `https://tatoeba.org/audio/download/${v.audio[0]}` : null);
-const audioCredit = v => (v?.audio ? `Native audio: ${v.audio[1]} · ${v.audio[2]} · via Tatoeba` : null);
+// Sentence audio: Tatoeba recordings by id, or bundled files (FLEURS native-speaker readings, data/audio/…).
+const localAudio = v => typeof v?.audio?.[0] === 'string' && v.audio[0].startsWith('data/');
+export const audioUrlOf = v => (v?.audio ? (localAudio(v) ? v.audio[0] : `https://tatoeba.org/audio/download/${v.audio[0]}`) : null);
+const audioCredit = v => (v?.audio ? (localAudio(v) ? `Native audio: ${v.audio[1]} · ${v.audio[2]} · FLEURS (Google)` : `Native audio: ${v.audio[1]} · ${v.audio[2]} · via Tatoeba`) : null);
 
 export function sentTokens(course, text) {
   if (course.charTokens) {

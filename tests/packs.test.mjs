@@ -30,8 +30,8 @@ test('every pack has real, translated sentences with valid bands and audio licen
 test('FLORES-200 reading packs: aligned, attributed, banded and attached to a catalogue language', async () => {
   const { FLORES_PACKS } = await import('../js/data/pack-index.js');
   const { EXTRA_PACKS } = await import('../js/data/catalog.js');
-  assert.ok(FLORES_PACKS.length >= 100, `${FLORES_PACKS.length} FLORES packs`);
-  for (const meta of FLORES_PACKS) {
+  assert.ok(FLORES_PACKS.filter(p => p.src !== 'fleurs').length >= 100, `${FLORES_PACKS.length} FLORES packs`);
+  for (const meta of FLORES_PACKS.filter(p => p.src !== 'fleurs')) {
     const pack = await loadPackData(meta.code);
     assert.equal(pack.license, 'CC BY-SA 4.0', `${meta.code}: licence recorded`);
     assert.ok(pack.s.length >= 1500, `${meta.code}: ${pack.s.length} sentences`);
@@ -45,6 +45,33 @@ test('FLORES-200 reading packs: aligned, attributed, banded and attached to a ca
   }
   const zu = await ensureCourse('zu');
   assert.ok(zu.units.filter(u => u.part === 'Reading').length >= 70, 'Zulu gains FLORES reading units');
+});
+
+test('FLEURS listening packs: native audio on disk, English, CC BY 4.0, attached to their course', async () => {
+  const { FLORES_PACKS } = await import('../js/data/pack-index.js');
+  const { EXTRA_PACKS } = await import('../js/data/catalog.js');
+  const { existsSync } = await import('node:fs');
+  const listen = FLORES_PACKS.filter(p => p.src === 'fleurs');
+  for (const meta of listen) {
+    const pack = await loadPackData(meta.code);
+    assert.equal(pack.license, 'CC BY 4.0', `${meta.code}: licence`);
+    assert.ok(pack.s.length >= 20, `${meta.code}: ${pack.s.length} clips`);
+    for (const [id, t, en, band, audio] of pack.s) {
+      assert.ok(Number.isInteger(id) && t && en[0], `${meta.code}/${id}: text + English`);
+      assert.ok(['B1', 'B2', 'C1'].includes(band), `${meta.code}/${id}: band`);
+      assert.ok(audio && audio[0].startsWith('data/audio/fleurs/') && audio[2] === 'CC BY 4.0', `${meta.code}/${id}: audio + licence`);
+      assert.ok(existsSync(new URL('../' + audio[0], import.meta.url)), `${meta.code}/${id}: audio file exists`);
+    }
+    const l = CATALOG.find(x => x.id === meta.id);
+    assert.ok(l && (EXTRA_PACKS[l.id] || []).includes(meta.code), `${meta.code}: attached to ${meta.id}`);
+  }
+  if (listen.some(p => p.id === 'hi')) {
+    const hi = await ensureCourse('hi');
+    const clip = hi.vocab.find(v => v.sentence && v.audio?.[0]?.startsWith('data/audio/'));
+    assert.ok(clip, 'Hindi gains native listening clips');
+    const { audioUrlOf } = await import('../js/core/exercises.js');
+    assert.equal(audioUrlOf(clip), clip.audio[0]);
+  }
 });
 
 test('every studiable language builds a course with lessons, practice and a placement test', async () => {

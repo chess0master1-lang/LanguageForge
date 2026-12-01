@@ -210,3 +210,17 @@ Known limits: glosses are dictionary senses, not context-checked, so the first s
 secondary one; frequency bands are automatic estimates; names in non-Latin scripts can slip through.
 Also fixed: the pack builders split Indic words at vowel signs (`[\w]` excludes combining marks); the word lists
 of the 39 affected Indic-script packs were recounted (`scripts/vocab/fix_pack_words.py`).
+
+## Native listening for 97 courses (2026-12-01)
+
+`scripts/listening/build_fleurs.py` streams the FLEURS test split (Google, CC BY 4.0; native speakers reading
+FLORES sentences) from the Hugging Face mirror and keeps 60 recordings per language. Each recording is a distinct
+sentence with an English FLEURS transcript, converted to 16 kHz mono MP3 at 20 kbit/s. Clips live in
+`data/audio/fleurs/<course>/`, packs in `data/packs/lis_<course>.json`, indexed through `listen-index.json` into
+`FLORES_PACKS` with `src: 'fleurs'`. They attach as “Listening” units to 97 courses, and `audioUrlOf` plays bundled
+`data/` paths and credits FLEURS. Total size is about 145 MB.
+
+The core-vocabulary builder also gained quality filters: letter-name, initialism and usage-note glosses are demoted
+or dropped; Wiktionary link markup is cleaned; names are judged by mid-sentence capitalisation; and dictionary
+top-up words must use only letters found in the language’s own texts, which removes phonetic transcriptions and
+rare-script glosses. Some typos from older dictionaries in PanLex (seen in Shona) remain.
