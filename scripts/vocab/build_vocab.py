@@ -203,6 +203,7 @@ def main():
     out_dir = sys.argv[3] if len(sys.argv) > 3 else 'data/vocab'
     trans_dir = sys.argv[4] if len(sys.argv) > 4 else None
     panlex_dir = sys.argv[5] if len(sys.argv) > 5 else None   # PanLex (CC0) meanings joined to English, for thin languages
+    autsh_dir = sys.argv[6] if len(sys.argv) > 6 else None    # Autshumato word lists (CTexT, NWU; CC BY 2.5 ZA), South African languages
     os.makedirs(out_dir, exist_ok=True)
     courses = json.load(open(courses_path, encoding='utf-8'))
     index = []
@@ -213,6 +214,8 @@ def main():
         own = load_dict(os.path.join(wikt_dir, cid + '.tsv'))
         if trans_dir: load_dict(os.path.join(trans_dir, cid + '.tsv'), '', own)   # English-Wiktionary translation tables
         if panlex_dir: load_dict(os.path.join(panlex_dir, 'joined_' + cid + '.tsv'), '', own)
+        autsh_file = os.path.join(autsh_dir, 'joined_' + cid + '.tsv') if autsh_dir else ''
+        if autsh_file and os.path.exists(autsh_file): load_dict(autsh_file, '', own)
         d = defaultdict(list, {k: list(v) for k, v in own.items()})
         if cid in FALLBACK:
             fb, label = FALLBACK[cid]
@@ -288,7 +291,7 @@ def main():
             row.insert(3, next(b for lim, b in BANDS if i < lim))
             row.append(ROMAN.get(row[0], ''))
         out = {'id': cid, 'source': 'Word frequencies from the app’s sentence packs; meanings from English Wiktionary (entries and translation tables, via kaikki.org / wiktextract) and, for languages Wiktionary covers thinly, PanLex (Hugging Face mirror cointegrated/panlex-meanings)',
-               'license': 'Wiktionary text CC BY-SA 4.0 and GFDL; PanLex data CC0 1.0 as published in its snapshots; example sentences keep their pack licences (Tatoeba CC BY 2.0 FR, FLORES-200 / NLLB-Seed CC BY-SA 4.0)',
+               'license': 'Wiktionary text CC BY-SA 4.0 and GFDL; PanLex data CC0 1.0 as published in its snapshots; example sentences keep their pack licences (Tatoeba CC BY 2.0 FR, FLORES-200 / NLLB-Seed CC BY-SA 4.0)' + ('; Autshumato Multilingual Word and Phrase Translations (CTexT, North-West University, via SADiLaR) CC BY 2.5 South Africa' if autsh_file and os.path.exists(autsh_file) else ''),
                'fields': ['word', 'gloss', 'pos', 'band', 'freq (0 = ranked by dictionary, not corpus)', 'example', 'exampleEn', 'lemma', 'romanisation'], 'words': words}
         with open(os.path.join(out_dir, cid + '.json'), 'w', encoding='utf-8') as f: json.dump(out, f, ensure_ascii=False, separators=(',', ':'))
         index.append({'id': cid, 'n': len(words), 'corpus': corpus_words, 'dict': len(own), 'tokens': sum(freq.values())})

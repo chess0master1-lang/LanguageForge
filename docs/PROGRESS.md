@@ -202,8 +202,8 @@ headwords, most basic meanings first (`freq = 0` in the data). Close relatives f
 (e.g. “(Hindi)” for Bhojpuri, “(MSA)” for Arabic dialects). Nothing is guessed: a word with no dictionary entry is
 left out.
 
-Measured (after the quality filters of the same day): 676,354 glossed words across the 175 courses; median 5,000 per course; 110 courses ≥ 4,000, 137 ≥ 2,500.
-Still thin (< 1,000): Sudanese, Najdi, Libyan and Iraqi Arabic, Krio, Nigerian Pidgin, Xitsonga, Sepedi,
+Measured (after the quality filters of the same day, and with the Autshumato word lists from SADiLaR, CC BY 2.5 ZA, for Xitsonga, Sepedi, Setswana, siSwati, Sesotho, Xhosa and Zulu): 699,166 glossed words across the 175 courses; median 5,000 per course; 117 courses ≥ 4,000, 142 ≥ 2,500.
+Still thin (< 1,000): Sudanese, Najdi, Libyan, Iraqi and Tunisian Arabic, Gulf Arabic, Krio, Nigerian Pidgin,
 Minangkabau, Antillean Creole and Hmong; Toki Pona needs none (its ~130-word lexicon is taught in full).
 
 Known limits: glosses are dictionary senses, not context-checked, so the first sense shown is sometimes a
