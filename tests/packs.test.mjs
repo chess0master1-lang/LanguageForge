@@ -38,7 +38,7 @@ test('FLORES-200 reading packs: aligned, attributed, banded and attached to a ca
     for (const [id, t, en, band, , , , src] of pack.s) {
       assert.ok(Number.isInteger(id) && id >= 960000000 && t && en.length === 1 && en[0], `${meta.code}/${id}: text + English`);
       assert.ok(['B1', 'B2', 'C1'].includes(band), `${meta.code}/${id}: band`);
-      assert.ok(src.startsWith('FLORES-200 ') && src.includes('CC BY-SA 4.0'), `${meta.code}/${id}: source line`);
+      assert.ok((src.startsWith('FLORES-200 ') || src.startsWith('NLLB-Seed ')) && src.includes('CC BY-SA 4.0'), `${meta.code}/${id}: source line`);
     }
     const l = CATALOG.find(x => x.id === meta.id);
     assert.ok(l && (l.pack === meta.code || (EXTRA_PACKS[l.id] || []).includes(meta.code)), `${meta.code}: attached to ${meta.id}`);

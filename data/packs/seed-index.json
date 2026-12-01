@@ -1,0 +1,499 @@
+{
+"source": "NLLB-Seed (2022 release), downloaded 2026-11-30 from dl.fbaipublicfiles.com",
+"license": "CC BY-SA 4.0",
+"packs": [
+{
+"code": "seed_ace",
+"id": "ace",
+"flores": "ace_Latn",
+"name": "Acehnese",
+"script": "latin",
+"dir": "ltr",
+"bcp47": "ace",
+"n": 6169,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 926,
+"B2": 2467,
+"C1": 2776
+}
+},
+{
+"code": "seed_bam",
+"id": "bm",
+"flores": "bam_Latn",
+"name": "Bambara",
+"script": "latin",
+"dir": "ltr",
+"bcp47": "bm",
+"n": 6180,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 927,
+"B2": 2472,
+"C1": 2781
+}
+},
+{
+"code": "seed_ban",
+"id": "ban",
+"flores": "ban_Latn",
+"name": "Balinese",
+"script": "latin",
+"dir": "ltr",
+"bcp47": "ban",
+"n": 6162,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 925,
+"B2": 2465,
+"C1": 2772
+}
+},
+{
+"code": "seed_bho",
+"id": "bho",
+"flores": "bho_Deva",
+"name": "Bhojpuri",
+"script": "devanagari",
+"dir": "ltr",
+"bcp47": "bho",
+"n": 6187,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 929,
+"B2": 2474,
+"C1": 2784
+}
+},
+{
+"code": "seed_bjn",
+"id": "bjn",
+"flores": "bjn_Latn",
+"name": "Banjar",
+"script": "latin",
+"dir": "ltr",
+"bcp47": "bjn",
+"n": 6174,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 927,
+"B2": 2469,
+"C1": 2778
+}
+},
+{
+"code": "seed_bug",
+"id": "bug",
+"flores": "bug_Latn",
+"name": "Buginese",
+"script": "latin",
+"dir": "ltr",
+"bcp47": "bug",
+"n": 6164,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 925,
+"B2": 2466,
+"C1": 2773
+}
+},
+{
+"code": "seed_crh",
+"id": "crh",
+"flores": "crh_Latn",
+"name": "Crimean Tatar",
+"script": "latin",
+"dir": "ltr",
+"bcp47": "crh",
+"n": 6179,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 927,
+"B2": 2472,
+"C1": 2780
+}
+},
+{
+"code": "seed_dik",
+"id": "dik",
+"flores": "dik_Latn",
+"name": "Dinka (Southwestern)",
+"script": "latin",
+"dir": "ltr",
+"bcp47": "dik",
+"n": 6159,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 924,
+"B2": 2464,
+"C1": 2771
+}
+},
+{
+"code": "seed_dzo",
+"id": "dz",
+"flores": "dzo_Tibt",
+"name": "Dzongkha",
+"script": "tibetan",
+"dir": "ltr",
+"bcp47": "dz",
+"n": 6138,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 921,
+"B2": 2455,
+"C1": 2762
+}
+},
+{
+"code": "seed_fur",
+"id": "fur",
+"flores": "fur_Latn",
+"name": "Friulian",
+"script": "latin",
+"dir": "ltr",
+"bcp47": "fur",
+"n": 6173,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 926,
+"B2": 2470,
+"C1": 2777
+}
+},
+{
+"code": "seed_fuv",
+"id": "fuv",
+"flores": "fuv_Latn",
+"name": "Nigerian Fulfulde",
+"script": "latin",
+"dir": "ltr",
+"bcp47": "fuv",
+"n": 6184,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 928,
+"B2": 2474,
+"C1": 2782
+}
+},
+{
+"code": "seed_grn",
+"id": "gn",
+"flores": "grn_Latn",
+"name": "Guarani (Paraguayan)",
+"script": "latin",
+"dir": "ltr",
+"bcp47": "grn",
+"n": 6175,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 927,
+"B2": 2470,
+"C1": 2778
+}
+},
+{
+"code": "seed_hne",
+"id": "hne",
+"flores": "hne_Deva",
+"name": "Chhattisgarhi",
+"script": "devanagari",
+"dir": "ltr",
+"bcp47": "hne",
+"n": 6187,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 929,
+"B2": 2474,
+"C1": 2784
+}
+},
+{
+"code": "seed_knc",
+"id": "knc",
+"flores": "knc_Latn",
+"name": "Central Kanuri",
+"script": "latin",
+"dir": "ltr",
+"bcp47": "knc",
+"n": 6171,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 926,
+"B2": 2469,
+"C1": 2776
+}
+},
+{
+"code": "seed_lij",
+"id": "lij",
+"flores": "lij_Latn",
+"name": "Ligurian",
+"script": "latin",
+"dir": "ltr",
+"bcp47": "lij",
+"n": 6166,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 925,
+"B2": 2467,
+"C1": 2774
+}
+},
+{
+"code": "seed_lmo",
+"id": "lmo",
+"flores": "lmo_Latn",
+"name": "Lombard",
+"script": "latin",
+"dir": "ltr",
+"bcp47": "lmo",
+"n": 6180,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 927,
+"B2": 2472,
+"C1": 2781
+}
+},
+{
+"code": "seed_ltg",
+"id": "ltg",
+"flores": "ltg_Latn",
+"name": "Latgalian",
+"script": "latin",
+"dir": "ltr",
+"bcp47": "ltg",
+"n": 6181,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 928,
+"B2": 2472,
+"C1": 2781
+}
+},
+{
+"code": "seed_mag",
+"id": "mag",
+"flores": "mag_Deva",
+"name": "Magahi",
+"script": "devanagari",
+"dir": "ltr",
+"bcp47": "mag",
+"n": 6187,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 929,
+"B2": 2474,
+"C1": 2784
+}
+},
+{
+"code": "seed_mni",
+"id": "mni",
+"flores": "mni_Beng",
+"name": "Meitei (Manipuri)",
+"script": "bengali",
+"dir": "ltr",
+"bcp47": "mni",
+"n": 5652,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 848,
+"B2": 2261,
+"C1": 2543
+}
+},
+{
+"code": "seed_mri",
+"id": "mi",
+"flores": "mri_Latn",
+"name": "Māori",
+"script": "latin",
+"dir": "ltr",
+"bcp47": "mri",
+"n": 6181,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 928,
+"B2": 2472,
+"C1": 2781
+}
+},
+{
+"code": "seed_nus",
+"id": "nus",
+"flores": "nus_Latn",
+"name": "Nuer",
+"script": "latin",
+"dir": "ltr",
+"bcp47": "nus",
+"n": 6154,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 924,
+"B2": 2461,
+"C1": 2769
+}
+},
+{
+"code": "seed_pbt",
+"id": "ps",
+"flores": "pbt_Arab",
+"name": "Pashto",
+"script": "arabic",
+"dir": "rtl",
+"bcp47": "pbt",
+"n": 6187,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 929,
+"B2": 2474,
+"C1": 2784
+}
+},
+{
+"code": "seed_scn",
+"id": "scn",
+"flores": "scn_Latn",
+"name": "Sicilian",
+"script": "latin",
+"dir": "ltr",
+"bcp47": "scn",
+"n": 6173,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 926,
+"B2": 2470,
+"C1": 2777
+}
+},
+{
+"code": "seed_shn",
+"id": "shn",
+"flores": "shn_Mymr",
+"name": "Shan",
+"script": "myanmar",
+"dir": "ltr",
+"bcp47": "shn",
+"n": 6063,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 910,
+"B2": 2425,
+"C1": 2728
+}
+},
+{
+"code": "seed_srd",
+"id": "sc",
+"flores": "srd_Latn",
+"name": "Sardinian",
+"script": "latin",
+"dir": "ltr",
+"bcp47": "sc",
+"n": 6156,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 924,
+"B2": 2462,
+"C1": 2770
+}
+},
+{
+"code": "seed_szl",
+"id": "szl",
+"flores": "szl_Latn",
+"name": "Silesian",
+"script": "latin",
+"dir": "ltr",
+"bcp47": "szl",
+"n": 6175,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 927,
+"B2": 2470,
+"C1": 2778
+}
+},
+{
+"code": "seed_taq",
+"id": "taq",
+"flores": "taq_Latn",
+"name": "Tamasheq",
+"script": "latin",
+"dir": "ltr",
+"bcp47": "taq",
+"n": 6186,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 928,
+"B2": 2475,
+"C1": 2783
+}
+},
+{
+"code": "seed_tzm",
+"id": "tzm",
+"flores": "tzm_Tfng",
+"name": "Central Atlas Tamazight",
+"script": "tifinagh",
+"dir": "ltr",
+"bcp47": "tzm",
+"n": 6190,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 929,
+"B2": 2476,
+"C1": 2785
+}
+},
+{
+"code": "seed_vec",
+"id": "vec",
+"flores": "vec_Latn",
+"name": "Venetian",
+"script": "latin",
+"dir": "ltr",
+"bcp47": "vec",
+"n": 6177,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 927,
+"B2": 2471,
+"C1": 2779
+}
+}
+]
+}
