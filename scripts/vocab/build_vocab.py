@@ -166,7 +166,9 @@ NAME_SENSE = re.compile(r'^(\([^)]*\) )?(an? )((male|female|unisex|common) )*(gi
 ROMAN_OF = re.compile(r'^(\([^)]*\) )?romani[sz]ation of (\S+)', re.I)
 MISSPELL = re.compile(r'^(\([^)]*\) )?((common |rare |deliberate )?misspelling of\b|n/a\b)', re.I)   # a misspelling is not a meaning to learn
 SPELLING_OF = re.compile(r'^(\([^)]*\) )?(obsolete|archaic|dated|nonstandard|alternative|rare|eye[- ]dialect) (spelling|form) of\b', re.I)
-USAGE_NOTE = re.compile(r'(only used|used|the \w+ (direct|indirect|subject|object)|the inanimate|indicates)\b', re.I)
+USAGE_NOTE = re.compile(r'(only used|used|the \w+ (direct|indirect|subject|object)|the inanimate|indicates|denotes|denoting|expresses)\b', re.I)
+# characters who appear in thousands of Tatoeba sentences; a token found almost only alongside one of them in the English is that name
+TATOEBA_NAMES = re.compile(r'\b(Tom|Mary|John|Alice|Sami|Layla|Fadil|Mennad|Baya|Ziri|Rima|Yanni|Dania|Skura|Salima|Rami|Ken|Jim|Mike|Bob|Jack)\b')
 
 
 def roman_target(g, d):
@@ -190,7 +192,8 @@ def gloss_for(word, d):
         lemma_entries = [e for e in lemma_entries if e[0] not in ('noun', 'name', '')]
     if len(word) <= 4:   # function words first: على “on” before the verb “to climb”
         FUNC = ('prep', 'postp', 'pron', 'conj', 'particle', 'det', 'article')
-        lemma_entries.sort(key=lambda e: 0 if e[0] in ('particle', 'postp', 'suffix') else 1 if e[0] in FUNC else 2)   # Japanese の: particle before pronoun
+        latin = any('LATIN' in unicodedata.name(ch, '') for ch in word)
+        lemma_entries.sort(key=lambda e: 0 if e[0] in ('particle', 'postp', 'suffix') and not latin else 1 if e[0] in FUNC else 2)   # Japanese の: particle first (not Spanish que)   # Japanese の: particle before pronoun
     lemma_entries.sort(key=lambda e: 2 if SPELLING_OF.match(clean(e[1].split(' | ')[0])) and e[0] not in ('prep', 'postp', 'pron', 'conj', 'particle', 'det', 'article') else 1 if (USAGE_NOTE.match(clean(e[1].split(' | ')[0])) and e[0] not in ('particle', 'postp', 'suffix')) or '(And not)' in e[1] else 0)   # a particle's “indicates …” is its meaning
     form_entries = [e for e in entries if e[2] and not all(MISSPELL.match(clean(g)) for g in e[1].split(' | '))]
     # one meaning per part of speech first (so على gives “on” as well as the verb), then further senses
@@ -293,6 +296,7 @@ def main():
         maxlen = min(6, max((len(h) for h in heads), default=1)) if seg else 0
         known = {k.lower() for k in c.get('known', [])}
         freq, upper, mid, ex = Counter(), Counter(), Counter(), {}
+        sfreq, with_name = Counter(), Counter()   # sentences containing a token, and those whose English names a Tatoeba character
         for code in c['packs']:
             p = os.path.join('data', 'packs', code + '.json')
             if not os.path.exists(p): continue
@@ -300,6 +304,10 @@ def main():
             for row in pack['s']:
                 text, en, band = row[1], row[2], row[3]
                 toks = segment(text, heads, maxlen) if seg else word_tokens(text)
+                named = bool(en) and bool(TATOEBA_NAMES.search(' '.join(en)))
+                for lt in {t if seg else t.lower() for t in toks}:
+                    sfreq[lt] += 1
+                    if named: with_name[lt] += 1
                 for k, t in enumerate(toks):
                     if any(ch.isdigit() for ch in t): continue
                     lt = t if seg else t.lower()
@@ -318,6 +326,7 @@ def main():
             if n < 2 or w in known: continue
             if unicodedata.category(w[0])[0] == 'M': continue          # a bare vowel sign or tone mark (Burmese း)
             if not seg and mid[w] and upper[w] > 0.6 * mid[w]: continue   # mostly capitalised mid-sentence → a name
+            if sfreq[w] >= 8 and with_name[w] >= 0.9 * sfreq[w]: continue   # Arabic سامي, Hebrew תום, Thai ทอม: Tatoeba names
             if not seg and len(w) < 2 and not w.isalpha(): continue
             if seg and w.isascii(): continue   # Latin letters inside Chinese / Japanese / Thai text are not words of the language
             # own dictionary first; a related language’s labelled entry only for longer words (short function words are false friends)
