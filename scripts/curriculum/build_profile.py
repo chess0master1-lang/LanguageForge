@@ -62,8 +62,14 @@ def read(path):
     return list(csv.DictReader(open(path, encoding='utf-8')))
 
 
-wals_lang = {r['Glottocode']: r for r in read(os.path.join(TYPO, 'wals_languages.csv')) if r.get('Glottocode')}
-wals_iso = {r['ISO639P3code']: r for r in read(os.path.join(TYPO, 'wals_languages.csv')) if r.get('ISO639P3code')}
+_wl = read(os.path.join(TYPO, 'wals_languages.csv'))
+_nvals = {}
+for r in read(os.path.join(TYPO, 'wals_values.csv')): _nvals[r['Language_ID']] = _nvals.get(r['Language_ID'], 0) + 1
+# several WALS entries can share a Glottocode (Spanish and Canary Islands Spanish are both stan1288): keep the best-described one
+wals_lang, wals_iso = {}, {}
+for r in sorted(_wl, key=lambda r: _nvals.get(r['ID'], 0)):
+    if r.get('Glottocode'): wals_lang[r['Glottocode']] = r
+    if r.get('ISO639P3code'): wals_iso[r['ISO639P3code']] = r
 wals_codes = {r['ID']: r['Name'] for r in read(os.path.join(TYPO, 'wals_codes.csv'))}
 wals_vals = {}
 for r in read(os.path.join(TYPO, 'wals_values.csv')):

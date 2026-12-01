@@ -291,13 +291,14 @@ async function addGenerated(courseId, catId) {
     add.sources.push({ title: 'Pronunciation — English Wiktionary IPA via kaikki.org', use: `${units.length} “Sounds” units (${sounds.license}).` });
   }
   const comp = [];
+  let cn = 0;   // comprehension units numbered after the units added above
   if (belebele?.passages?.length) {
     const byLevel = {};
     for (const t of belebele.passages) (byLevel[t.level] ||= []).push(t);
     for (const level of ['B1', 'B2', 'C1']) {
       const ps = byLevel[level] || [];
       for (let k = 0; k < ps.length; k += 3) {
-        const n = base + add.units.length + 1;
+        const n = base + (++cn);
         const chunk = ps.slice(k, k + 3);
         add.units.push({ n, level, section: level, part: 'Comprehension', k: k / 3 + 1, size: chunk.reduce((s, t) => s + t.qs.length, 0), corpus: true, generated: true,
           title: `Comprehension ${level} · ${chunk[0].title}`, goal: `Read ${chunk.length} passages in ${course.name} and answer ${chunk.reduce((s, t) => s + t.qs.length, 0)} multiple-choice questions written in ${course.name} (Belebele, CC BY-SA 4.0).`,
@@ -305,7 +306,7 @@ async function addGenerated(courseId, catId) {
         for (const t of chunk) comp.push({ ...t, u: n });
       }
     }
-    base += add.units.filter(u => u.part === 'Comprehension').length;
+    base += cn;
     add.sources.push({ title: 'Belebele reading comprehension (Meta AI, 2023)', use: `${belebele.n} FLORES passages with ${belebele.questions} questions in the language (${belebele.license}).` });
   }
   const pu = profileUnit(profile, course, base + 1);

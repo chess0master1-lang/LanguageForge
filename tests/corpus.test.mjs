@@ -146,3 +146,11 @@ test('Everyday units: MASSIVE utterances by situation with their English, gramma
   assert.ok(eu.length >= 15 && eu.every(u => u.generated && u.corpus), 'Swahili Everyday units');
   assert.ok(sw.vocab.some(v => String(v.cat).startsWith('everyday') && v.sentence && v.en?.[0]), 'utterances are sentence entries with English');
 });
+
+test('every course keeps unit numbers unique after all generated units are attached', async () => {
+  for (const id of ['sw', 'zu', 'es', 'ja', 'arb', 'kri']) {
+    const c = await ensureCourse(id);
+    const ns = c.units.map(u => u.n);
+    assert.equal(new Set(ns).size, ns.length, `${id}: duplicate unit numbers`);
+  }
+});
