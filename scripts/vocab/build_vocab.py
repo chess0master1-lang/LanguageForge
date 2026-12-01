@@ -237,8 +237,18 @@ def gloss_for(word, d):
     lemma_entries.sort(key=lambda e: 2 if SPELLING_OF.match(clean(e[1].split(' | ')[0])) and e[0] not in ('prep', 'postp', 'pron', 'conj', 'particle', 'det', 'article') else 1 if (USAGE_NOTE.match(clean(e[1].split(' | ')[0])) and e[0] not in ('particle', 'postp', 'suffix')) or '(And not)' in e[1] else 0)   # a particle's “indicates …” is its meaning
     heads = PREFER.get(word) or PREFER.get(strip_vowel_marks(word) or word)
     if heads:   # dictionary senses that match an English word this word translates come first
-        backed = lambda e: e[1] not in TRANS_GLOSSES and any(re.search(r'(^|\W)' + re.escape(h) + r'($|\W)', clean(e[1].split(' | ')[0]).lower()) for h in heads)
-        lemma_entries.sort(key=lambda e: 0 if backed(e) else 1)
+        # a sense that STARTS with the English word (وقت “time (…)”), not one that merely mentions it (“… especially time”)
+        starts = lambda g, pos: any(p == pos and re.match(r'(to |a |an |the )?' + re.escape(h) + r'($|\W)', clean(g).lower()) for h, p in heads)   # same part of speech: وقت noun “time”, not verb “to time”
+        def lead(e):   # that sense first within its entry
+            if e[1] in TRANS_GLOSSES: return e
+            gs = e[1].split(' | ')
+            hit = [g for g in gs if starts(g, e[0])]
+            return ((e[0], ' | '.join(hit + [g for g in gs if g not in hit])) + tuple(e[2:])) if hit else e
+        lemma_entries = [lead(e) for e in lemma_entries]
+        # a verbal noun is stored as “verbal noun of وَقَتَ | time”: when its sense matches, it is a meaning, not just a form
+        promoted = [lead((e[0], e[1], [])) for e in entries if e[2] and e[1] not in TRANS_GLOSSES and any(starts(g, e[0]) for g in e[1].split(' | '))]
+        lemma_entries = promoted + lemma_entries
+        lemma_entries.sort(key=lambda e: 0 if e[1] not in TRANS_GLOSSES and starts(e[1].split(' | ')[0], e[0]) else 1)
     form_entries = [e for e in entries if e[2] and not all(MISSPELL.match(clean(g)) for g in e[1].split(' | '))]
     # one meaning per part of speech first (so على gives “on” as well as the verb), then further senses
     glosses, seen_pos = [], set()
@@ -319,9 +329,9 @@ def main():
                 TRANS_GLOSSES.add(q[2])
                 head = q[2].split(' (')[0].split(';')[0].strip().lower()
                 if 2 <= len(head) <= 40:
-                    PREFER.setdefault(q[0], set()).add(head)
+                    PREFER.setdefault(q[0], set()).add((head, q[1]))
                     bare = strip_vowel_marks(q[0])
-                    if bare and bare != q[0]: PREFER.setdefault(bare, set()).add(head)
+                    if bare and bare != q[0]: PREFER.setdefault(bare, set()).add((head, q[1]))
         used = ['Wiktionary'] if own else []
         n0 = len(own)
         if panlex_dir: load_dict(os.path.join(panlex_dir, 'joined_' + cid + '.tsv'), '', own)

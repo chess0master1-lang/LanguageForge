@@ -162,7 +162,9 @@ export function vocabExercise(course, v, card, { rnd = Math.random, tts = false,
   // Core words carry long dictionary glosses (“third-person singular … of être — être: to be; also east”): multiple-choice
   // options show just the first sense, the same way for the answer and the distractors; the word card keeps the full gloss.
   const brief = x => (String(x.cat || '').startsWith('core words') ? briefGloss(x.g) : x.g);
-  const distract = pickDistractors(course.vocab, v, rnd, 3, { text: brief, tiers: [x => !x.sentence && x.pos === v.pos, x => !x.sentence] });
+  // options must differ in meaning, not just in a “lemma:” prefix (Turkish mu vs mı: both “Used to form interrogatives”)
+  const meaningKey = x => brief(x).replace(/^[^\s:]+:\s*/, '').toLowerCase();
+  const distract = pickDistractors(course.vocab, v, rnd, 3, { text: meaningKey, tiers: [x => !x.sentence && x.pos === v.pos, x => !x.sentence] });
   const exHas = v.ex && v.ex[0] && v.ex[0].includes(v.t.replace(/^(el|la|los|las|le|l'|un|una|il|lo|o|a) /, ''));
   const native = localAudio(v) ? audioUrlOf(v) : null;   // e.g. Lingua Libre word recordings (core words)
   const heard = native ? { audioUrl: native, credit: audioCredit(v) } : {};   // only where hearing the word does not give the answer away
