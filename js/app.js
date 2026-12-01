@@ -113,7 +113,8 @@ export function c1Readiness(l) {
   for (const code of [l.pack, ...(EXTRA_PACKS[l.id] || [])].filter(Boolean)) for (const [k, n] of Object.entries(packByCode[code]?.bands || {})) bands[k] += n;
   const wiki = wikiCode({ id: l.course || l.id, catalogId: l.id });
   const articles = wikiArticles(wiki);
-  const audio = l.pack ? packByCode[l.pack]?.audio || 0 : 0;
+  // native recordings in every attached pack (Tatoeba audio, FLEURS listening, OpenSLR dictation), not only the main pack
+  const audio = [l.pack, ...(EXTRA_PACKS[l.id] || [])].filter(Boolean).reduce((s, code) => s + (packByCode[code]?.audio || 0), 0);
   const rpLevels = new Set([...(c?.dialogues || []), ...(c?.scenarios || [])].map(d => d.level).filter(x => CEFR.includes(x)));
   const rpTop = Math.max(-1, ...[...rpLevels].map(x => CEFR.indexOf(x)));
   const checks = [

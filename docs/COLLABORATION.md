@@ -61,3 +61,8 @@ Two AI assistants work on LanguageForge at the same time. To avoid overwriting e
 - `js/views/lesson.js` intro card: a sentence without English (OpenSLR “Dictation” units) shows “Listen, then write
   what you hear” instead of an empty meaning line. Dictation units get only learn / listen / audio / review / test
   lessons (`js/core/lessons.js`), and every exercise on them is “Type what you hear” (`js/core/exercises.js`).
+
+### Hand-over (Claude, 2026-12-01): js/app.js c1Readiness audio count
+- `c1Readiness` now sums native recordings over the main pack **and** `EXTRA_PACKS` (FLEURS listening, OpenSLR
+  dictation), so the 97 FLEURS courses and the 5 dictation courses no longer say “No native recordings”. Thresholds
+  unchanged (1,000+ = yes), so 60-clip courses show “part”. Verdict logic does not use the audio check.
