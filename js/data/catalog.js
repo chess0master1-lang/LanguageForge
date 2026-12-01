@@ -44,7 +44,8 @@ export const CATALOG = [
   L('apd', 'Sudanese Arabic', 'apd', 'Afro-Asiatic › Semitic', 'Sudan', 'arabic', 'dialect', { group: 'Arabic', tier: 'structured', course: 'apd', endonym: 'سوداني', note: 'Khartoum variety. Written units cover A1–A2 essentials.' }),
   L('ayn', "Sanaani Arabic (Yemeni)", 'ayn', 'Afro-Asiatic › Semitic', 'Yemen', 'arabic', 'dialect', { group: 'Arabic' }),
   L('acq', "Ta'izzi-Adeni Arabic (Yemeni)", 'acq', 'Afro-Asiatic › Semitic', 'Yemen', 'arabic', 'dialect', { group: 'Arabic' }),
-  L('ayl', 'Libyan Arabic', 'ayl', 'Afro-Asiatic › Semitic', 'Libya', 'arabic', 'dialect', { group: 'Arabic' }),
+  L('ayl', 'Libyan Arabic', 'ayl', 'Afro-Asiatic › Semitic', 'Libya', 'arabic', 'dialect', { group: 'Arabic', tier: 'structured', course: 'ayl', endonym: 'ليبي' }),
+  L('ajp', 'South Levantine Arabic', 'ajp', 'Afro-Asiatic › Semitic', 'Palestine, Jordan', 'arabic', 'dialect', { group: 'Arabic', tier: 'structured', course: 'ajp', endonym: 'فلسطيني / أردني' }),
 
   // ——— Coptic ——— (single ISO code `cop`)
   L('cop-boh', 'Bohairic Coptic', 'cop', 'Afro-Asiatic › Egyptian', 'Egypt (Delta)', 'coptic', 'liturgical', { tier: 'structured', course: 'cop-boh', endonym: 'ϯⲙⲉⲧⲣⲉⲙⲛ̀ⲭⲏⲙⲓ', group: 'Coptic', note: 'Liturgical language of the Coptic Orthodox Church. Pronunciation shown in both Greco-Bohairic and reconstructed values.' }),
