@@ -132,6 +132,8 @@ LETTER_NAME = re.compile(r'name of the [^)]*?(letter|character|digraph)|^(\([^)]
 def clean(g):
     g = re.sub(r'\[\[(?:[^\]|]*\|)?([^\]]*)\]\]', r'\1', g)          # [[target|text]] -> text
     g = re.sub(r'\[\[[^\]]*$', '', g).replace(']]', '')               # a link cut off by truncation
+    g = re.sub(r'\[\[([^\][]*)\]', r'\1', g).replace('[[', '')          # half-closed links: “to go [[forward],”
+    g = re.sub(r'<[^>]*(>|$)', '', g)                                   # HTML tags and tags cut off (“10<s”)
     g = g.replace('_((', ' (').replace('))', ')')                    # Swahili “class_((IX))” -> “class (IX)”
     g = re.sub(r'\{\{[^}]*\}\}', '', g)
     g = re.sub(r'^(\[[^\]]*\]\s*;?\s*)+', '', g)                         # leading usage tags like “[with prepositional]”
@@ -157,9 +159,19 @@ def script_of(word):
 
 
 ABBREV = re.compile(r'^(\([^)]*\) )?(initialism|abbreviation|acronym|clipping|contraction) of\b', re.I)
+NAME_SENSE = re.compile(r'^(\([^)]*\) )?(an? )((male|female|unisex|common) )*(given name|surname|place name|placename)\b', re.I)   # “A female given name.” (not “surname, family name”)
+ROMAN_OF = re.compile(r'^(\([^)]*\) )?romani[sz]ation of (\S+)', re.I)
 MISSPELL = re.compile(r'^(\([^)]*\) )?((common |rare |deliberate )?misspelling of\b|n/a\b)', re.I)   # a misspelling is not a meaning to learn
 SPELLING_OF = re.compile(r'^(\([^)]*\) )?(obsolete|archaic|dated|nonstandard|alternative|rare|eye[- ]dialect) (spelling|form) of\b', re.I)
 USAGE_NOTE = re.compile(r'(only used|used|the \w+ (direct|indirect|subject|object)|the inanimate|indicates)\b', re.I)
+
+
+def roman_target(g, d):
+    """“romanization of ꦩꦠꦼꦤꦶ” → that word's meaning when the dictionary has it, else nothing."""
+    m = ROMAN_OF.match(g)
+    if not m: return g
+    t = [e for e in d.get(m.group(2).strip(';,.'), []) if not ROMAN_OF.match(clean(e[1].split(' | ')[0]))]
+    return clean(t[0][1].split(' | ')[0]) if t else None
 
 
 def gloss_for(word, d):
@@ -182,7 +194,9 @@ def gloss_for(word, d):
     glosses, seen_pos = [], set()
     for rnd in (0, 1):
         for e in lemma_entries:
-            gs = [clean(g) for g in e[1].split(' | ') if clean(g) and not LETTER_NAME.search(clean(g)) and not MISSPELL.match(clean(g))]
+            gs = [clean(g) for g in e[1].split(' | ') if clean(g) and not LETTER_NAME.search(clean(g)) and not MISSPELL.match(clean(g)) and not NAME_SENSE.match(clean(g))]
+            gs = [roman_target(x, d) for x in gs]
+            gs = [x for x in gs if x]
             gs.sort(key=lambda x: 2 if SPELLING_OF.match(x) else 1 if USAGE_NOTE.match(x) or '(And not)' in x else 0)   # meanings before usage notes and spelling variants
             if not gs: continue
             if rnd == 0 and e[0] not in seen_pos: seen_pos.add(e[0]); g = gs[0]
@@ -207,6 +221,7 @@ def gloss_for(word, d):
                 glosses = [glosses[0], 'also ' + note] if glosses else [note]   # e.g. Russian том: “volume; also a form of тот”
         elif not glosses: glosses = fg[:1]
         if not lemma_entries: pos = form_entries[0][0]
+    glosses = [x for x in glosses if len(word) > 2 or x.strip(' .').lower() != word.lower()]   # “n = N”: a letter, not a meaning (cognates like Pidgin “people” stay)
     if not glosses: return None
     text = '; '.join(glosses[:2])
     if len(text) > 120: text = text[:117].rstrip() + '…'
