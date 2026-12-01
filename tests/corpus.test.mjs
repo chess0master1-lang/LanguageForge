@@ -50,3 +50,61 @@ test('pattern units: real sentences selected by English cues, levelled, attached
   assert.ok(ex && ex.answer[0] === v.en[0], 'sentence exercise on a pattern sentence');
   assert.equal(patternUnits(null, 400).units.length, 0);
 });
+
+test('generated units: topic vocabulary from the dictionary and a WALS/Grambank profile, labelled and attached', async () => {
+  const { loadGenerated, topicUnits, profileUnit } = await import('../js/data/packs.js');
+  const tdir = new URL('../data/topics/', import.meta.url), pdir = new URL('../data/profile/', import.meta.url);
+  assert.ok(readdirSync(tdir).length >= 150, 'topic files'); assert.ok(readdirSync(pdir).length >= 200, 'profile files');
+  for (const f of readdirSync(tdir).slice(0, 40)) {
+    const d = JSON.parse(readFileSync(new URL(f, tdir), 'utf8'));
+    for (const u of d.units) assert.ok(u.words.length >= 8 && u.words.every(w => w.t && w.g), `${f}/${u.id}`);
+  }
+  for (const f of readdirSync(pdir).slice(0, 60)) {
+    const d = JSON.parse(readFileSync(new URL(f, pdir), 'utf8'));
+    assert.equal(d.license, 'CC BY 4.0', f); assert.ok(d.facts.length >= 4 && d.facts.every(x => x.src && x.feature && x.value && x.ref), f);
+  }
+  const sw = await ensureCourse('sw');
+  assert.ok(sw.units.filter(u => u.part === 'Topics').length >= 15, 'Swahili topic units');
+  const prof = sw.units.find(u => u.part === 'Profile');
+  assert.ok(prof && sw.grammar.some(g => g.u === prof.n && /WALS/.test(g.summary)), 'profile unit with its grammar topic');
+  assert.equal(topicUnits(null, 500).units.length, 0); assert.equal(profileUnit(null, sw, 1), null);
+});
+
+test('Forms units: Wiktionary paradigms of frequent words, part of speech consistent with the course word, drills answerable', async () => {
+  const { paradigmUnits } = await import('../js/data/packs.js');
+  const pdir = new URL('../data/paradigms/', import.meta.url);
+  const files = readdirSync(pdir).filter(f => f.endsWith('.json'));
+  assert.ok(files.length >= 120, `${files.length} languages with paradigms`);
+  for (const f of files.slice(0, 50)) {
+    const d = JSON.parse(readFileSync(new URL(f, pdir), 'utf8'));
+    assert.match(d.license, /CC BY-SA/, f);
+    for (const u of d.units) for (const w of u.words) {
+      assert.ok(w.forms.length >= 3 && w.forms.every(([lab, fs]) => lab && fs.length && fs.every(x => x && x !== '-')), `${f}/${u.id}/${w.w}`);
+      assert.equal(w.pos, u.pos, `${f}/${u.id}/${w.w}: unit part of speech`);
+    }
+  }
+  const es = await ensureCourse('es');
+  const forms = es.units.filter(u => u.part === 'Forms');
+  assert.ok(forms.length >= 8, 'Spanish Forms units');
+  const g = es.grammar.find(x => x.u === forms[0].n);
+  assert.ok(g && g.drills.length >= 3 && g.drills.every(d => d.a.length), 'drills with recorded answers');
+  assert.equal(paradigmUnits(null, 600).units.length, 0);
+});
+
+test('Sounds units: IPA of frequent words as Wiktionary records it, read-the-transcription drills', async () => {
+  const { soundUnits } = await import('../js/data/packs.js');
+  const sdir = new URL('../data/pronunciation/', import.meta.url);
+  const files = readdirSync(sdir).filter(f => f.endsWith('.json'));
+  assert.ok(files.length >= 120, `${files.length} languages with Sounds units`);
+  for (const f of files.slice(0, 50)) {
+    const d = JSON.parse(readFileSync(new URL(f, sdir), 'utf8'));
+    assert.match(d.license, /CC BY-SA/, f);
+    for (const u of d.units) assert.ok(u.words.length >= 1 && u.words.every(w => w.w && w.ipa[0]?.[0]), `${f}/${u.id}`);
+  }
+  const es = await ensureCourse('es');
+  const su = es.units.filter(u => u.part === 'Sounds');
+  assert.ok(su.length >= 2 && su.every(u => u.generated), 'Spanish Sounds units');
+  const g = es.grammar.find(x => x.u === su[0].n);
+  assert.ok(g && g.drills.length >= 4 && g.drills.every(d => d.a[0]), 'IPA drills answered by the word');
+  assert.equal(soundUnits(null, 700).units.length, 0);
+});

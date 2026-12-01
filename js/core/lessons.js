@@ -110,6 +110,9 @@ export function unitLessons(course, unit) {
   const add = (kind, k, title) => L.push({ id: `${unit.n}.${kind}${k ? `.${k}` : ''}`, unit: unit.n, kind, k: k || 0, title: title || KIND_TITLE[kind] });
   const sentences = items.filter(v => v.sentence), words = items.filter(v => !v.sentence);
   if (!items.length) {
+    // a unit that is only grammar (the generated “How <language> works” profile): its topics are its lessons
+    const gs = course.grammar.filter(g => g.u === unit.n);
+    if (gs.length) { gs.forEach((g, i) => add('grammar', i + 1, g.title)); return L; }
     const letters = SCRIPTS[course.script]?.letters || [];
     if (course.script !== 'latin' && letters.length && unit === course.units[0]) {
       for (let k = 1; k <= Math.ceil(letters.length / LETTERS_PER_LESSON); k++) add('letters', k, `Letters ${k}: ${letters.slice((k - 1) * LETTERS_PER_LESSON, k * LETTERS_PER_LESSON).map(l => l.g).join(' ')}`);

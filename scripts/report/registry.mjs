@@ -54,7 +54,8 @@ for (const l of CATALOG) {
   r.wordRecordings = existsSync(new URL(`data/audio/ll/${l.id}.json`, root)) ? Object.keys(JSON.parse(readFileSync(new URL(`data/audio/ll/${l.id}.json`, root), 'utf8'))).length : 0;
   const rd = c1Readiness(l);
   r.wikipediaArticles = rd?.articles || 0;
-  r.texts = course?.texts?.length || 0; r.corpusTexts = course?.corpusTexts || 0; r.patternUnits = course?.patternUnits || 0;
+  r.texts = course?.texts?.length || 0; r.corpusTexts = course?.corpusTexts || 0; r.patternUnits = course?.patternUnits || 0; r.topicUnits = course ? course.units.filter(u => u.part === 'Topics').length : 0; r.formUnits = course ? course.units.filter(u => u.part === 'Forms').length : 0; r.soundUnits = course ? course.units.filter(u => u.part === 'Sounds').length : 0; r.profileFacts = course ? (course.units.find(u => u.part === 'Profile')?.size || 0) : 0;
+  r.generatedUnits = r.patternUnits + r.topicUnits + r.formUnits + r.soundUnits + (r.profileFacts ? 1 : 0) + r.corpusTexts;
   const outline = course ? Ls.courseOutline(course) : null;
   r.units = outline?.units ?? 0; r.lessons = outline?.lessons ?? 0;
   r.storageMB = +((bytes + size(`data/vocab/${l.id}.json`) + size(`data/dict/${l.id}.json`) + dirSize(`data/audio/fleurs/${l.id}`) + dirSize(`data/audio/openslr/${l.id}`) + dirSize(`data/audio/ll/${l.id}`)) / 1e6).toFixed(1);
@@ -109,8 +110,11 @@ for (const l of CATALOG) {
   }
   r.gaps = gaps;
   // status ladder (docs/MISSION.md); the top two rungs are never granted by software
+  // a generated pathway: no authored lessons, but a levelled sequence built from verified data (profile, topic and pattern
+  // units at A1–B1, core words, reading) that a learner can follow from zero; below “curriculum under development”, never above
+  const genPath = course && !r.authoredTo && r.profileFacts > 0 && r.topicUnits >= 10 && r.patternUnits >= 10 && r.coreWords >= 2500 && r.skills.reading === 'yes';
   r.status = !course ? 'not started'
-    : !r.authoredTo ? 'resources acquired'
+    : !r.authoredTo ? (genPath ? 'generated pathway' : 'resources acquired')
     : CEFR.indexOf(r.authoredTo) < 4 ? 'curriculum under development'
     : gaps.length ? 'partially functional'
     : 'technically validated';   // curriculum complete + passes tests and the lesson sweep (run before this report)
@@ -119,15 +123,15 @@ for (const l of CATALOG) {
 }
 const real = rows.filter(r => r.status !== 'via');
 const count = f => real.filter(f).length;
-const order = ['not started', 'resources acquired', 'curriculum under development', 'partially functional', 'curriculum complete', 'technically validated', 'linguistically reviewed', 'educationally validated'];
+const order = ['not started', 'resources acquired', 'generated pathway', 'curriculum under development', 'partially functional', 'curriculum complete', 'technically validated', 'linguistically reviewed', 'educationally validated'];
 const summary = {
   generated: new Date().toISOString().slice(0, 10), languages: real.length, viaEntries: rows.length - real.length,
   depthFailures: count(r => r.gaps?.some(g => /^(A1|A2|B1|B2|C1):/.test(g))),
   benchmarkMedianUnits: (() => { const u = real.filter(r => r.writtenUnits).map(r => r.writtenUnits).sort((a, b) => a - b); return u[u.length >> 1] || 0; })(),
   byStatus: Object.fromEntries(order.map(s => [s, count(r => r.status === s)])),
-  target200: { withCourse: count(r => r.status !== 'not started'), writtenToC1: count(r => ['partially functional', 'technically validated'].includes(r.status)) },
+  target200: { withCourse: count(r => r.status !== 'not started'), generatedPathway: count(r => r.status === 'generated pathway'), writtenToC1: count(r => ['partially functional', 'technically validated'].includes(r.status)) },
   majorWithC2Units: count(r => r.major && r.unitsByLevel.C2 > 0), majorLanguages: count(r => r.major),
-  patternUnits: real.reduce((s, r) => s + (r.patternUnits || 0), 0), readingPassages: real.reduce((s, r) => s + (r.corpusTexts || 0), 0),
+  patternUnits: real.reduce((s, r) => s + (r.patternUnits || 0), 0), readingPassages: real.reduce((s, r) => s + (r.corpusTexts || 0), 0), topicUnits: real.reduce((s, r) => s + (r.topicUnits || 0), 0), formUnits: real.reduce((s, r) => s + (r.formUnits || 0), 0), soundUnits: real.reduce((s, r) => s + (r.soundUnits || 0), 0), profiles: count(r => r.profileFacts > 0), generatedUnits: real.reduce((s, r) => s + (r.generatedUnits || 0), 0),
   skills: Object.fromEntries(['speaking', 'listening', 'reading', 'writing', 'grammar', 'vocabulary'].map(k => [k, count(r => r.skills?.[k] === 'yes')])),
   storageMB: +real.reduce((s, r) => s + (+r.storageMB || 0), 0).toFixed(0), shared,
 };
@@ -139,11 +143,12 @@ const md = [`# Language registry and curriculum audit`, '',
   ...order.map(s => `- ${s}: **${summary.byStatus[s]}**`),
   `- Major languages with any C2 units: **${summary.majorWithC2Units} of ${summary.majorLanguages}**`,
   `- Skill readiness (✓ across languages): speaking ${summary.skills.speaking}, listening ${summary.skills.listening}, reading ${summary.skills.reading}, writing ${summary.skills.writing}, grammar ${summary.skills.grammar}, vocabulary ${summary.skills.vocabulary}`,
+  `- Generated from verified data (counted apart from authored lessons): ${summary.patternUnits.toLocaleString('en')} pattern units, ${summary.topicUnits.toLocaleString('en')} topic units, ${summary.readingPassages.toLocaleString('en')} reading passages, ${summary.formUnits.toLocaleString('en')} forms units, ${summary.soundUnits.toLocaleString('en')} sounds units, ${summary.profiles} language profiles (WALS/Grambank)`,
   `- Shared writing/speaking task path: ${shared.writingTasks} writing and ${shared.speakingTasks} speaking tasks, A1–C1, with rubrics (every course)`,
   `- Storage attributable to language data: **${(summary.storageMB / 1000).toFixed(2)} GB** of the 150 GB ceiling`, '',
-  '| Language | Target | Status | Written units (A1/A2/B1/B2/C1/C2) | Pattern units | Units · lessons | Words (taught + core) | Sentences (B2–C1) | Audio | Spk Lis Rd Wr Gr Vo | MB | Largest gaps |',
+  '| Language | Target | Status | Written units (A1/A2/B1/B2/C1/C2) | Generated (patterns/topics/passages/profile) | Units · lessons | Words (taught + core) | Sentences (B2–C1) | Audio | Spk Lis Rd Wr Gr Vo | MB | Largest gaps |',
   '|---|---|---|---|---:|---:|---:|---:|---|---|---:|---|',
-  ...real.sort((a, b) => order.indexOf(a.status) - order.indexOf(b.status) || a.name.localeCompare(b.name)).map(r => `| ${r.name} (\`${r.id}\`) | ${r.target} | ${r.status} | ${CEFR.map(L => r.unitsByLevel[L]).join('/')} | ${r.patternUnits} | ${r.units} · ${r.lessons.toLocaleString('en')} | ${(r.taughtWords + r.coreWords).toLocaleString('en')} | ${r.sentences.toLocaleString('en')} (${r.upperSentences.toLocaleString('en')}) | ${[r.fleursClips && `${r.fleursClips} FLEURS`, r.dictationClips && `${r.dictationClips} dictation`, r.tatoebaAudio && `${r.tatoebaAudio.toLocaleString('en')} Tatoeba`, r.wordRecordings && `${r.wordRecordings} words`].filter(Boolean).join(', ') || '—'} | ${['speaking', 'listening', 'reading', 'writing', 'grammar', 'vocabulary'].map(k => yn(r.skills[k])).join(' ')} | ${r.storageMB} | ${r.gaps.join('; ') || '—'} |`),
+  ...real.sort((a, b) => order.indexOf(a.status) - order.indexOf(b.status) || a.name.localeCompare(b.name)).map(r => `| ${r.name} (\`${r.id}\`) | ${r.target} | ${r.status} | ${CEFR.map(L => r.unitsByLevel[L]).join('/')} | ${r.patternUnits}/${r.topicUnits}/${r.corpusTexts}/${r.profileFacts ? 1 : 0} | ${r.units} · ${r.lessons.toLocaleString('en')} | ${(r.taughtWords + r.coreWords).toLocaleString('en')} | ${r.sentences.toLocaleString('en')} (${r.upperSentences.toLocaleString('en')}) | ${[r.fleursClips && `${r.fleursClips} FLEURS`, r.dictationClips && `${r.dictationClips} dictation`, r.tatoebaAudio && `${r.tatoebaAudio.toLocaleString('en')} Tatoeba`, r.wordRecordings && `${r.wordRecordings} words`].filter(Boolean).join(', ') || '—'} | ${['speaking', 'listening', 'reading', 'writing', 'grammar', 'vocabulary'].map(k => yn(r.skills[k])).join(' ')} | ${r.storageMB} | ${r.gaps.join('; ') || '—'} |`),
   '', '## Varieties studied through a related course', '', ...rows.filter(r => r.status === 'via').map(r => `- ${r.name} (\`${r.id}\`) → ${r.via}`), ''];
 writeFileSync(new URL('docs/REGISTRY.md', root), md.join('\n'));
 console.log(JSON.stringify(summary, null, 1));

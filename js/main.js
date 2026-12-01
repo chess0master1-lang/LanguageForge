@@ -25,6 +25,7 @@ const VIEWS = {
   compare: () => import('./views/compare.js'),
   analytics: () => import('./views/analytics.js'),
   status: () => import('./views/status.js'),
+  exam: () => import('./views/exam.js'),
   achievements: () => import('./views/achievements.js'),
   settings: () => import('./views/settings.js'),
   science: () => import('./views/science.js'),

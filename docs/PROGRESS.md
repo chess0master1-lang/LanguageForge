@@ -330,6 +330,35 @@ are not downloaded or embedded (YouTube's terms forbid downloading), and only th
 gives every course, including the 45 without bundled native audio, a route to unlimited native listening at every
 level. It is not graded or checked like the bundled packs.
 
+## Curriculum production pipeline, version 1 (2 December, early)
+
+Per the owner's directive, course material is now produced by scripts from verified data, for every language that has
+the data, and attached to courses in a fixed prerequisite order (`docs/COMPETENCIES.md`). Everything generated is
+labelled in the app and counted apart from authored lessons in the registry; it never raises a language's status.
+
+| Generator | Source (licence) | Output |
+|---|---|---|
+| `scripts/curriculum/build_profile.py` | WALS + Grambank CLDF tables (CC BY 4.0), matched by Glottocode | “How *language* works”: ~40 typological facts (word order, adpositions, gender, case, plural, articles, tense, negation, questions, pronouns, sounds) with a grammar lesson and drills — 235 languages |
+| `scripts/curriculum/build_topics.py` | English topic lists → course dictionary (Wiktionary, CC BY-SA) → pack examples | 3,528 Topic units (23 topics, A1–C1), 57,346 words — 173 courses |
+| `scripts/vocab/extract_forms.py` + `scripts/curriculum/build_paradigms.py` | Wiktionary inflection tables (CC BY-SA / GFDL), headwords among the course's core words | 1,558 “Forms” units: 10,559 verbs, nouns, adjectives and pronouns with their recorded forms and produce-the-form drills — 141 courses |
+| `scripts/corpus/build_patterns.py` | the course's translated sentences | 3,756 Pattern units (28 patterns, A1–C1) |
+| `scripts/corpus/build_texts.py` | FLORES-200 by source article | 11,370 reading passages with comprehension checks |
+
+**Independent level examinations** (`js/core/exam.js`, `#/exam/<course>/<level>`): for A1–C1, a paper drawn only from
+sentences the learner has never studied, with sections for reading, listening (where audio exists), writing, speaking and
+grammar (cloze on unseen pattern sentences); pass mark 80% in every section; a retake draws a different paper; answers
+never feed the review scheduler. A pass is recorded as LanguageForge's own estimate and labelled as not accredited.
+Course pages link the five levels.
+
+What the pipeline cannot produce honestly, and therefore does not: prose grammar explanations in a language I have no
+reliable source for, dialogues and role-plays in the language, and native audio where no open corpus exists. Those remain
+authored or blocked (see `docs/BLOCKERS.md`).
+
+**English from zero.** The owner asked for a complete A0–C2 English pathway. The app's interface and every explanation
+are in English, so a learner with no English cannot use it; an A0–B2 English course would need the interface and
+instruction in the learner's own language. That is a product decision beyond this pipeline and is recorded as a
+limitation, not hidden.
+
 ## English course and Commons word audio (1 December, late night)
 
 - **English (C1–C2)**: 12 units, 120 words with plain-English paraphrases, 24 grammar topics with drills and common

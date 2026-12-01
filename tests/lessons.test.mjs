@@ -99,7 +99,7 @@ test('mistakes: the daily lesson and practice include a "fix your mistakes" part
 
 test('packs: big sentence packs become many units in band order, and unit lessons cover every skill', async () => {
   const c = await loadCourse('es');
-  const sentenceUnits = c.units.filter(u => u.corpus);
+  const sentenceUnits = c.units.filter(u => u.corpus && !u.generated);   // sentence-pack units; generated units are checked in corpus.test.mjs
   assert.ok(sentenceUnits.length >= 1000, `Spanish has ${sentenceUnits.length} sentence units`);
   assert.ok(sentenceUnits.every(u => u.size >= 10 && u.size < 2 * UNIT_SIZE));
   const o = Ls.courseOutline(c);

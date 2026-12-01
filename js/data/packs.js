@@ -179,7 +179,7 @@ export function patternUnits(data, base) {
   const units = [], vocab = [];
   (data?.patterns || []).forEach((p, i) => {
     const n = base + i + 1;
-    units.push({ n, level: p.level, section: p.level, part: 'Patterns', k: i + 1, size: p.rows.length, corpus: true, pattern: p.id,
+    units.push({ n, level: p.level, section: p.level, part: 'Patterns', k: i + 1, size: p.rows.length, corpus: true, generated: true, pattern: p.id,
       title: `Patterns ${p.level} · ${p.name}`,
       goal: `${p.about} Then practise the ${p.rows.length} sentences. (Pattern units are built from the course’s real sentences by their English cue words; the guidance is inductive, not a grammar explanation.)`,
       can: ['Notice how the pattern is marked', 'Understand each sentence', 'Rebuild, say and write it'] });
@@ -198,6 +198,98 @@ async function addPatterns(courseId, catId) {
   const { units, vocab } = patternUnits(data, base);
   COURSES[courseId] = extend(course, { units, vocab, sources: [{ title: 'Pattern units — built from the course’s own sentence packs', use: `${units.length} units of real sentences grouped by grammatical pattern (${data.method}).` }], meta: { patternUnits: units.length } });
   COURSES[courseId].patternUnits = units.length;
+}
+// Generated units built from verified data by scripts/curriculum/* (docs/MISSION.md §1): topic vocabulary
+// (data/topics/<id>.json, from the course dictionary) and a “How <language> works” profile unit (data/profile/<id>.json,
+// WALS + Grambank, CC BY 4.0). Labelled as generated; the registry counts them apart from authored lessons.
+const genCache = new Map();
+export async function loadGenerated(kind, id) {
+  const k = `${kind}/${id}`;
+  if (!genCache.has(k)) genCache.set(k, fetcher(`data/${kind}/${id}.json`).catch(() => null));
+  return genCache.get(k);
+}
+export function topicUnits(data, base) {
+  const units = [], vocab = [];
+  (data?.units || []).forEach((t, i) => {
+    const n = base + i + 1;
+    units.push({ n, level: t.level, section: t.level, part: 'Topics', k: i + 1, size: t.words.length, corpus: true, generated: true, topic: t.id,
+      title: `Topics ${t.level} · ${t.title}`, goal: `Learn ${t.words.length} words for “${t.title.toLowerCase()}”. (Built from the course dictionary — Wiktionary translation tables and core-word meanings — with real example sentences where the sentence packs have one.)`,
+      can: ['Recognise each word', 'Recall and write it', 'Use it in a sentence'] });
+    for (const w of t.words) vocab.push({ id: `tp${t.id}${vocab.length}`, t: w.t, g: w.g, pos: w.pos || 'word', cat: `topics ${t.level}`, u: n, lvl: t.level, ex: w.ex || null, src: 'Wiktionary (CC BY-SA)', ...(w.tr ? { tr: w.tr } : {}) });
+  });
+  return { units, vocab };
+}
+export function profileUnit(data, course, n) {
+  if (!data?.facts?.length) return null;
+  const sample = course.vocab.find(v => v.sentence && v.en?.[0] && v.t.length < 60);
+  const body = data.facts.filter(f => f.src === 'WALS').map(f => `**${f.feature}**: ${f.value}. ${f.why}`);
+  const gb = data.facts.filter(f => f.src === 'Grambank').map(f => `${f.feature} — ${f.value}`);
+  if (gb.length) body.push('Grambank also records: ' + gb.join('; ') + '.');
+  body.push(`Source: ${data.source} (${data.license}); values are quoted as the databases code them for ${data.name}, which may describe one variety.`);
+  const unit = { n, level: 'A1', section: 'A1', part: 'Profile', k: 1, size: data.facts.length, corpus: true, generated: true, profile: true,
+    title: `How ${course.name} works`, goal: `Before the first lesson: the ${data.facts.length} facts about ${course.name}’s word order, nouns, verbs and sounds that linguists have recorded, so that nothing in the course comes as a surprise.`,
+    can: ['Say what the basic word order is', 'Know whether nouns have gender, case and plural marking', 'Know how tense, negation and questions are marked'] };
+  const grammar = { id: `${course.id}-profile`, u: n, level: 'A1', title: `How ${course.name} works`, summary: `${data.facts.length} typological facts from WALS and Grambank (CC BY 4.0).`, body,
+    examples: sample ? [[sample.t, sample.en[0]]] : [], drills: [...data.facts.filter(f => f.src === 'WALS'), ...data.facts.filter(f => f.src === 'Grambank')].slice(0, 6).map(f => ({ p: f.src === 'WALS' ? `${course.name}: ${f.feature.toLowerCase()}?` : `${course.name}: ${f.feature} (yes/no)`, a: [f.value], x: f.why || f.ref })) };
+  return { unit, grammar };
+}
+export function paradigmUnits(data, base) {
+  const units = [], grammar = [];
+  (data?.units || []).forEach((p, i) => {
+    const n = base + i + 1;
+    const posName = { verb: 'verbs', noun: 'nouns', adj: 'adjectives', pron: 'pronouns', det: 'determiners' }[p.pos] || p.pos;
+    units.push({ n, level: p.level, section: p.level, part: 'Forms', k: i + 1, size: p.words.length, corpus: true, generated: true, paradigm: p.id,
+      title: `Forms ${p.level} · ${posName} ${p.id.replace(/\D/g, '')}: ${p.words.slice(0, 3).map(w => w.w).join(' · ')}`,
+      goal: `The inflection tables of ${p.words.length} frequent ${posName}, as English Wiktionary records them, with drills that ask for a form from its description.`,
+      can: ['Read an inflection table', 'Produce a form from its description', 'Recognise forms in real sentences'] });
+    for (const w of p.words) {
+      grammar.push({ id: `forms-${p.id}-${w.w}`, u: n, level: p.level, title: `${w.w}${w.ipa ? ` /${w.ipa.replace(/^\/|\/$/g, '')}/` : ''} — forms`, summary: `${w.forms.length} recorded forms of ${w.w} (${p.pos}).`,
+        body: [w.forms.map(([lab, fs]) => `**${lab}**: ${fs.join(' / ')}`).join('; ') + '.', 'Source: English Wiktionary (CC BY-SA 4.0 / GFDL), via kaikki.org. The table is shown as recorded; variants are separated by “/”.'],
+        examples: [], drills: w.forms.slice(0, 6).map(([lab, fs]) => ({ p: `${w.w} — ${lab} → ?`, a: fs, x: `${lab}: ${fs.join(' / ')}` })) });
+    }
+  });
+  return { units, grammar };
+}
+export function soundUnits(data, base) {
+  const units = [], grammar = [];
+  (data?.units || []).forEach((p, i) => {
+    const n = base + i + 1;
+    units.push({ n, level: p.level, section: p.level, part: 'Sounds', k: i + 1, size: p.words.length, corpus: true, generated: true, sounds: p.id,
+      title: `Sounds ${p.level} · ${p.words.slice(0, 3).map(w => w.w).join(' · ')}`,
+      goal: `How ${p.words.length} of the most frequent words are pronounced, in IPA as English Wiktionary records them; read a transcription and give the word.`,
+      can: ['Read an IPA transcription', 'Hear the difference between similar sounds', 'Say frequent words accurately'] });
+    grammar.push({ id: `sounds-${p.id}`, u: n, level: p.level, title: `Pronunciation: ${p.words.slice(0, 3).map(w => w.w).join(', ')} …`, summary: `IPA for ${p.words.length} frequent words (English Wiktionary, CC BY-SA 4.0 / GFDL).`,
+      body: [p.words.map(w => `**${w.w}** ${w.ipa.map(([i, t]) => `${i}${t.length ? ` (${t.join(', ')})` : ''}`).join(', ')} — ${w.g}`).join('; '), 'Transcriptions are shown as recorded; where two are given they are regional or standard/colloquial variants.'],
+      examples: [], drills: p.words.slice(0, 8).map(w => ({ p: `${w.ipa[0][0]} → which word?`, a: [w.w], x: `${w.w}: ${w.g}` })) });
+  });
+  return { units, grammar };
+}
+async function addGenerated(courseId, catId) {
+  const course = COURSES[courseId];
+  if (!course || course.generated) return;
+  const [topics, profile, paradigms, sounds] = await Promise.all([loadGenerated('topics', catId), loadGenerated('profile', catId), loadGenerated('paradigms', catId), loadGenerated('pronunciation', catId)]);
+  let base = Math.max(500, Math.ceil((Math.max(0, ...course.units.map(u => u.n)) + 1) / 100) * 100);
+  const add = { units: [], vocab: [], grammar: [], sources: [] };
+  if (topics?.units?.length) {
+    const { units, vocab } = topicUnits(topics, base);
+    add.units.push(...units); add.vocab.push(...vocab); base += units.length;
+    add.sources.push({ title: 'Topic vocabulary — built from the course dictionary', use: `${units.length} topic units, ${vocab.length} words. ${topics.source}.` });
+  }
+  if (paradigms?.units?.length) {
+    const { units, grammar } = paradigmUnits(paradigms, base);
+    add.units.push(...units); add.grammar.push(...grammar); base += units.length;
+    add.sources.push({ title: 'Inflection tables — English Wiktionary via kaikki.org', use: `${units.length} “Forms” units, ${grammar.length} words with their recorded forms and drills (${paradigms.license}).` });
+  }
+  if (sounds?.units?.length) {
+    const { units, grammar } = soundUnits(sounds, base);
+    add.units.push(...units); add.grammar.push(...grammar); base += units.length;
+    add.sources.push({ title: 'Pronunciation — English Wiktionary IPA via kaikki.org', use: `${units.length} “Sounds” units (${sounds.license}).` });
+  }
+  const pu = profileUnit(profile, course, base + 1);
+  if (pu) { add.units.push(pu.unit); add.grammar.push(pu.grammar); add.sources.push({ title: 'How the language works — WALS and Grambank', use: `${profile.facts.length} typological facts (${profile.license}).` }); }
+  if (!add.units.length) return;
+  COURSES[courseId] = extend(course, { ...add, meta: { generated: add.units.length } });
+  COURSES[courseId].generated = add.units.length;
 }
 export function vocabUnits(data, base) {
   const units = [], vocab = [];
@@ -246,7 +338,7 @@ export async function ensureCourse(id) {
   if (!pf) {
     const cat = byId[id] || CATALOG.find(l => l.course === id);
     const courseId = cat?.course || cat?.id || id;
-    if (cat && !loaded.has(cat.id) && COURSES[courseId]) { loaded.add(cat.id); await addCoreWords(courseId, cat.id); await addTexts(courseId, cat.id); await addPatterns(courseId, cat.id); }
+    if (cat && !loaded.has(cat.id) && COURSES[courseId]) { loaded.add(cat.id); await addCoreWords(courseId, cat.id); await addTexts(courseId, cat.id); await addPatterns(courseId, cat.id); await addGenerated(courseId, cat.id); }
     return COURSES[courseId] || null;
   }
   if (loaded.has(pf.cat.id)) return COURSES[pf.cat.course || id] || null;
@@ -269,6 +361,7 @@ export async function ensureCourse(id) {
   await addCoreWords(courseId, pf.cat.id);
   await addTexts(courseId, pf.cat.id);
   await addPatterns(courseId, pf.cat.id);
+  await addGenerated(courseId, pf.cat.id);
   loaded.add(pf.cat.id);
   return COURSES[courseId];
 }
