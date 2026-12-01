@@ -187,8 +187,21 @@ ALT_OF = re.compile(r'^(\([^)]*\) )?((nuqtaless|alternative|archaic|obsolete|dat
                     r'(form|spelling|variant) of (\S+)\s*(\([^)]*\))?\s*$', re.I)
 
 
+INFLECTED_OF = re.compile(r'^(.{0,60}?\binflected form of) (-?\w+)\s*$')
+
+
 def alt_target(g, d):
-    """“nuqtaless form of तरफ़” (nothing else) → “तरफ़: side, direction” when the dictionary has that word's meaning."""
+    """“nuqtaless form of तरफ़” (nothing else) → “तरफ़: side, direction” when the dictionary has that word's meaning.
+    “mi class (IV) inflected form of -ako” → “mi class (IV) inflected form of -ako — -ako: your”."""
+    mi = INFLECTED_OF.match(g)
+    if mi:
+        for e in d.get(mi.group(2), []):
+            if e[0] in SKIP_POS - {'suffix', 'prefix'}: continue
+            first = clean(e[1].split(' | ')[0])
+            # a stem like -a is both “of” and a verb ending: never attach a grammatical-ending sense as the meaning
+            if first and not INFLECTED_OF.match(first) and not ALT_OF.match(first) and not re.search(r'\b(ending|suffix|affix|marker|inflection)\b', first, re.I):
+                return f'{g} — {mi.group(2)}: {first}'
+        return g
     m = ALT_OF.match(g)
     if not m: return g
     target = m.group(5).strip(';,.')
@@ -243,8 +256,9 @@ def gloss_for(word, d):
     lemma, pos = None, (lemma_entries or entries)[0][0]
     if form_entries:
         lemma = form_entries[0][2][0]
-        base = [e for e in d.get(lemma, []) if len(e) < 4 and not e[2] and e[0] not in SKIP_POS] or \
-               [e for e in d.get(lemma, []) if not e[2] and e[0] not in SKIP_POS]
+        stem_ok = SKIP_POS - {'suffix', 'prefix'}   # a lemma may be a stem: Swahili yako → -ako “your”
+        base = [e for e in d.get(lemma, []) if len(e) < 4 and not e[2] and e[0] not in stem_ok] or \
+               [e for e in d.get(lemma, []) if not e[2] and e[0] not in stem_ok]
         fg = [clean(g) for e in form_entries for g in e[1].split(' | ') if clean(g) and not MISSPELL.match(clean(g))]
         if base:
             lg = clean(base[0][1].split(' | ')[0])

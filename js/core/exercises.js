@@ -166,17 +166,20 @@ export function vocabExercise(course, v, card, { rnd = Math.random, tts = false,
   const exHas = v.ex && v.ex[0] && v.ex[0].includes(v.t.replace(/^(el|la|los|las|le|l'|un|una|il|lo|o|a) /, ''));
   const native = localAudio(v) ? audioUrlOf(v) : null;   // e.g. Lingua Libre word recordings (core words)
   const heard = native ? { audioUrl: native, credit: audioCredit(v) } : {};   // only where hearing the word does not give the answer away
+  // “a form of — être: to be” names no single form, so writing the word from it would be guesswork (sommes? suis? est?)
+  const vague = /^a form of\b/.test(String(v.g || ''));
   let type = forceType;
   if (!type) {
     if (stage === 0) type = 'choose';
-    else if (stage === 1) type = rnd() < 0.5 ? 'recall' : 'recognize';
+    else if (stage === 1) type = rnd() < 0.5 && !vague ? 'recall' : 'recognize';
     else {
-      const opts = ['recall', 'recall', 'recognize'];
+      const opts = vague ? ['recognize', 'recognize'] : ['recall', 'recall', 'recognize'];
       if (tts || native) opts.push('listen');
       if (exHas) opts.push('cloze');
       type = opts[Math.floor(rnd() * opts.length)];
     }
   }
+  if (type === 'recall' && vague) type = 'recognize';   // also when a lesson asks for recall explicitly
   switch (type) {
     case 'choose': {
       const choices = shuffle([v, ...distract], rnd).map(brief);
