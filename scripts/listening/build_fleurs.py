@@ -14,7 +14,7 @@ import io, json, os, subprocess, sys, tarfile, urllib.request
 
 BASE = 'https://huggingface.co/datasets/google/fleurs/resolve/main/data/'
 # FLEURS config -> course id in the catalogue
-CONFIGS = {'af_za': 'af', 'am_et': 'am', 'ar_eg': 'arz', 'as_in': 'as', 'ast_es': 'ast', 'az_az': 'az', 'be_by': 'be',
+CONFIGS = {'af_za': 'af', 'am_et': 'am', 'ar_eg': 'arb', 'as_in': 'as', 'ast_es': 'ast', 'az_az': 'az', 'be_by': 'be',
            'bg_bg': 'bg', 'bn_in': 'bn', 'bs_ba': 'bos', 'ca_es': 'ca', 'ceb_ph': 'ceb', 'ckb_iq': 'ckb', 'cmn_hans_cn': 'zh',
            'cs_cz': 'cs', 'cy_gb': 'cy', 'da_dk': 'da', 'de_de': 'de', 'el_gr': 'el', 'es_419': 'es', 'et_ee': 'et',
            'fa_ir': 'fa', 'fi_fi': 'fi', 'fil_ph': 'tl', 'fr_fr': 'fr', 'ga_ie': 'ga', 'gl_es': 'gl', 'gu_in': 'gu',
