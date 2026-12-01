@@ -72,3 +72,9 @@ Two AI assistants work on LanguageForge at the same time. To avoid overwriting e
   `data/dict/<id>.json` (`loadDict`, `lookupEnglish` in `js/data/packs.js`; built by `scripts/vocab/build_dict.py`), and
   language → English over the course's own words (`lookupTarget`), with the existing live Wiktionary look-up for anything
   else. `course.dictId` is set by `addCoreWords`. Styling follows the frequency-list page.
+
+### Hand-over (Claude, 2026-12-01): js/views/immersion.js native-speaker videos
+- New “Native-speaker videos” card at the end of the Immersion page. `nativeMediaLinks(course, dict, lookupEnglish)` in
+  `js/core/web.js` builds YouTube search links written in the language itself, with topic words (news, story, cartoon,
+  song, interview, cooking) taken from the course dictionary, plus “learn <language> lesson”. Links open on YouTube in a
+  new tab: no download or embed (YouTube's terms), and only the search words leave the device.

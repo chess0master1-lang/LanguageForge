@@ -26,9 +26,15 @@ export default function immersion(el, [courseId, kind, id]) {
       <div class="meta">${(t.paras || t.lines).length} ${t.k === 'text' ? 'paragraphs' : 'lines'} · ${t.qs?.length || 0} questions</div>
       <div class="tiny faint" style="margin-top:auto">${t.source} · ${t.license}</div></a>`)}</div>`
     : html`<div class="card empty"><p>No reading or listening texts have been authored for ${course.name} yet.</p></div>`}
+    <div class="card" id="native-media" style="margin-top:22px"><h2 style="margin:0 0 6px">Native-speaker videos</h2><p class="small muted">Searches on YouTube written in ${course.name}, so the results are real native content. They open on YouTube; nothing is downloaded, and nothing about you is sent except the search words.</p><div class="grid auto" id="media-links"></div></div>
     <div class="callout" style="margin-top:20px">${icon('info')}<div>Every text lists its source and licence. Only original, public-domain or openly licensed material is included. News, podcasts, audiobooks and songs require licensed sources and are not bundled; integrating openly licensed corpora (e.g. Tatoeba sentences, CC BY 2.0 FR) is on the roadmap.</div></div>
   </div>`;
   el.onclick = e => { const b = e.target.closest('[data-imm]'); if (b) { store.update(s => { s.profile.immersion = Number(b.dataset.imm); }); location.reload(); } };
+  Promise.all([import('../data/packs.js'), import('../core/web.js')]).then(async ([P, W]) => {
+    const dict = await P.loadDict(course.dictId || course.id);
+    const box = el.querySelector('#media-links'); if (!box) return;
+    box.innerHTML = W.nativeMediaLinks(course, dict, P.lookupEnglish).map(m => html`<a class="lang-card" style="--hue:${course.hue}" href="${m.url}" target="_blank" rel="noopener"><h3>${m.label}${m.word ? html` · ${tl(m.word, course)}` : ''}</h3><div class="meta">${m.why}</div><div class="tiny faint" style="margin-top:auto">Opens a YouTube search</div></a>`).join('');
+  });
 }
 
 function tokens(text) { return text.split(/(\s+|[.,!?;:¡¿«»"“”()·،؛؟]+)/u).filter(x => x !== ''); }

@@ -165,3 +165,27 @@ export async function grammarReference(languageName) {
   }
   return null;
 }
+
+// ——— Native-speaker media: YouTube searches written in the language itself ———
+// No video is downloaded or embedded: each link opens a YouTube search, so the results are current, native and always
+// available, and nothing about the learner is sent except the search words. Topic words come from the course's
+// English → language dictionary (data/dict/<id>.json); without one, the searches fall back to the English language name.
+const MEDIA_TOPICS = [
+  ['news', 'News', 'Current events, read and spoken by native speakers (B1–C1)'],
+  ['story', 'Stories', 'Stories and folk tales; easy ones first'],
+  ['cartoon', 'Cartoons', 'Children’s programmes: slow, clear speech (A2–B1)'],
+  ['song', 'Songs', 'Music with lyrics to read along'],
+  ['interview', 'Interviews', 'Natural conversation at normal speed (B2–C1)'],
+  ['cooking', 'Cooking', 'Everyday vocabulary with pictures to follow'],
+];
+export function nativeMediaLinks(course, dict, lookupEnglish) {
+  const yt = q => `https://www.youtube.com/results?search_query=${encodeURIComponent(q)}`;
+  const out = [];
+  for (const [en, label, why] of MEDIA_TOPICS) {
+    const w = dict && lookupEnglish ? lookupEnglish(dict, en).find(x => x.en === en)?.rows?.[0]?.[0] : null;
+    const native = w && w.toLowerCase() !== en;
+    out.push({ label, why, word: native ? w : null, url: yt(native ? `${w} ${course.name}` : `${course.name} language ${en}`) });
+  }
+  out.push({ label: 'Lessons in English', why: `Teachers explaining ${course.name} grammar and pronunciation`, word: null, url: yt(`learn ${course.name} lesson`) });
+  return out;
+}

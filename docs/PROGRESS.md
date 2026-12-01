@@ -323,6 +323,13 @@ for later.
 
 The files total 68 MB and load only when searched.
 
+**Native-speaker videos for every course.** The Immersion page lists YouTube searches written in the language itself,
+using the course dictionary's words for news, story, cartoon, song, interview and cooking (Swahili habari, hadithi,
+katuni…), plus lessons in English. Courses without those words in the dictionary fall back to English searches. Videos
+are not downloaded or embedded (YouTube's terms forbid downloading), and only the search words leave the device. This
+gives every course, including the 45 without bundled native audio, a route to unlimited native listening at every
+level. It is not graded or checked like the bundled packs.
+
 **Correction.** The FLEURS `ar_eg` clips had been attached to the Egyptian Arabic course, but their transcripts are MSA (FLORES `arb`) read by speakers from Egypt: 17 of 60 contain MSA markers and none contain Egyptian ones. They now belong to the Modern Standard Arabic course (`lis_arb`), and Egyptian Arabic has no native sentence audio.
 
 **Still missing (honest list).** About 65 courses still have no native sentence-level listening: most Arabic

@@ -114,3 +114,13 @@ test('every course has an English → language dictionary, and both lookup direc
   assert.equal(lookupTarget(course, 'casa')[0].t, 'casa');
   assert.ok(lookupTarget(course, 'cancion').some(v => v.t === 'canción'), 'accent-insensitive');
 });
+
+test('native-speaker media: YouTube searches written in the language, English fallback when no word is known', async () => {
+  const { loadDict, lookupEnglish } = await import('../js/data/packs.js');
+  const { nativeMediaLinks } = await import('../js/core/web.js');
+  const sw = nativeMediaLinks({ name: 'Swahili' }, await loadDict('sw'), lookupEnglish);
+  assert.ok(sw.length >= 6 && sw.every(m => m.url.startsWith('https://www.youtube.com/results?search_query=')));
+  assert.equal(sw.find(m => m.label === 'News').word, 'habari');
+  const none = nativeMediaLinks({ name: 'Krio' }, null, lookupEnglish);
+  assert.match(decodeURIComponent(none[0].url), /Krio language news/);
+});
