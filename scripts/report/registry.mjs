@@ -54,7 +54,7 @@ for (const l of CATALOG) {
   r.wordRecordings = existsSync(new URL(`data/audio/ll/${l.id}.json`, root)) ? Object.keys(JSON.parse(readFileSync(new URL(`data/audio/ll/${l.id}.json`, root), 'utf8'))).length : 0;
   const rd = c1Readiness(l);
   r.wikipediaArticles = rd?.articles || 0;
-  r.texts = course?.texts?.length || 0;
+  r.texts = course?.texts?.length || 0; r.corpusTexts = course?.corpusTexts || 0; r.patternUnits = course?.patternUnits || 0;
   const outline = course ? Ls.courseOutline(course) : null;
   r.units = outline?.units ?? 0; r.lessons = outline?.lessons ?? 0;
   r.storageMB = +((bytes + size(`data/vocab/${l.id}.json`) + size(`data/dict/${l.id}.json`) + dirSize(`data/audio/fleurs/${l.id}`) + dirSize(`data/audio/openslr/${l.id}`) + dirSize(`data/audio/ll/${l.id}`)) / 1e6).toFixed(1);
@@ -67,8 +67,34 @@ for (const l of CATALOG) {
     grammar: r.authoredTo === 'C1' || r.authoredTo === 'C2' ? 'yes' : r.grammarTopics ? 'part' : 'no',
     vocabulary: r.coreWords + r.taughtWords >= 2500 ? 'yes' : r.coreWords + r.taughtWords >= 1000 ? 'part' : 'no',
   };
+  // Depth per level (docs/MISSION.md §5 benchmarks are far above this; these are the minimum for a level to count as
+  // taught rather than merely present). Measured from what each unit actually contains.
+  const DEPTH = { A1: [6, 5], A2: [6, 5], B1: [6, 5], B2: [4, 3], C1: [4, 3] };   // [written units, grammar topics]
+  const byLevel = L => ({
+    units: authored.filter(u => u.level === L),
+    grammar: (course?.grammar || []).filter(g => (g.level || course.units.find(u => u.n === g.u)?.level) === L).length,
+    rolePlays: [...(course?.dialogues || []), ...(course?.scenarios || [])].filter(d => d.level === L).length,
+    texts: (course?.texts || []).filter(t => t.level === L).length,
+  });
+  r.depth = {};
+  const depthGaps = [];
+  if (course && r.authoredTo) {
+    for (const L of Object.keys(DEPTH)) {
+      const d = byLevel(L);
+      const thin = d.units.filter(u => course.vocab.filter(v => v.u === u.n && !v.sentence).length < 6 && !(course.grammar || []).some(g => g.u === u.n)).length;
+      r.depth[L] = { units: d.units.length, grammar: d.grammar, rolePlays: d.rolePlays, texts: d.texts, thinUnits: thin };
+      const need = [];
+      if (d.units.length < DEPTH[L][0]) need.push(`${d.units.length}/${DEPTH[L][0]} units`);
+      if (d.grammar < DEPTH[L][1]) need.push(`${d.grammar}/${DEPTH[L][1]} grammar topics`);
+      if (!d.rolePlays) need.push('no role-play');
+      if (L !== 'A1' && !d.texts && !(L === 'A2' && d.rolePlays)) need.push('no reading text');   // A2: a written dialogue counts
+      if (thin) need.push(`${thin} thin unit${thin > 1 ? 's' : ''}`);
+      if (need.length) depthGaps.push(`${L}: ${need.join(', ')}`);
+    }
+  }
+  r.benchmark = { units: +(r.writtenUnits / 280).toFixed(3), lessons: +((r.lessons || 0) / 2800).toFixed(3) };   // share of the §5 planning table
   // deficiencies, largest first
-  const gaps = [];
+  const gaps = [...depthGaps];
   if (!course) gaps.push('no course or sentence pack');
   else {
     if (!r.authoredTo) gaps.push('no written lessons (sentence course only)');
@@ -96,9 +122,12 @@ const count = f => real.filter(f).length;
 const order = ['not started', 'resources acquired', 'curriculum under development', 'partially functional', 'curriculum complete', 'technically validated', 'linguistically reviewed', 'educationally validated'];
 const summary = {
   generated: new Date().toISOString().slice(0, 10), languages: real.length, viaEntries: rows.length - real.length,
+  depthFailures: count(r => r.gaps?.some(g => /^(A1|A2|B1|B2|C1):/.test(g))),
+  benchmarkMedianUnits: (() => { const u = real.filter(r => r.writtenUnits).map(r => r.writtenUnits).sort((a, b) => a - b); return u[u.length >> 1] || 0; })(),
   byStatus: Object.fromEntries(order.map(s => [s, count(r => r.status === s)])),
   target200: { withCourse: count(r => r.status !== 'not started'), writtenToC1: count(r => ['partially functional', 'technically validated'].includes(r.status)) },
   majorWithC2Units: count(r => r.major && r.unitsByLevel.C2 > 0), majorLanguages: count(r => r.major),
+  patternUnits: real.reduce((s, r) => s + (r.patternUnits || 0), 0), readingPassages: real.reduce((s, r) => s + (r.corpusTexts || 0), 0),
   skills: Object.fromEntries(['speaking', 'listening', 'reading', 'writing', 'grammar', 'vocabulary'].map(k => [k, count(r => r.skills?.[k] === 'yes')])),
   storageMB: +real.reduce((s, r) => s + (+r.storageMB || 0), 0).toFixed(0), shared,
 };
@@ -112,9 +141,9 @@ const md = [`# Language registry and curriculum audit`, '',
   `- Skill readiness (✓ across languages): speaking ${summary.skills.speaking}, listening ${summary.skills.listening}, reading ${summary.skills.reading}, writing ${summary.skills.writing}, grammar ${summary.skills.grammar}, vocabulary ${summary.skills.vocabulary}`,
   `- Shared writing/speaking task path: ${shared.writingTasks} writing and ${shared.speakingTasks} speaking tasks, A1–C1, with rubrics (every course)`,
   `- Storage attributable to language data: **${(summary.storageMB / 1000).toFixed(2)} GB** of the 150 GB ceiling`, '',
-  '| Language | Target | Status | Written units (A1/A2/B1/B2/C1/C2) | Units · lessons | Words (taught + core) | Sentences (B2–C1) | Audio | Spk Lis Rd Wr Gr Vo | MB | Largest gaps |',
-  '|---|---|---|---|---:|---:|---:|---|---|---:|---|',
-  ...real.sort((a, b) => order.indexOf(a.status) - order.indexOf(b.status) || a.name.localeCompare(b.name)).map(r => `| ${r.name} (\`${r.id}\`) | ${r.target} | ${r.status} | ${CEFR.map(L => r.unitsByLevel[L]).join('/')} | ${r.units} · ${r.lessons.toLocaleString('en')} | ${(r.taughtWords + r.coreWords).toLocaleString('en')} | ${r.sentences.toLocaleString('en')} (${r.upperSentences.toLocaleString('en')}) | ${[r.fleursClips && `${r.fleursClips} FLEURS`, r.dictationClips && `${r.dictationClips} dictation`, r.tatoebaAudio && `${r.tatoebaAudio.toLocaleString('en')} Tatoeba`, r.wordRecordings && `${r.wordRecordings} words`].filter(Boolean).join(', ') || '—'} | ${['speaking', 'listening', 'reading', 'writing', 'grammar', 'vocabulary'].map(k => yn(r.skills[k])).join(' ')} | ${r.storageMB} | ${r.gaps.join('; ') || '—'} |`),
+  '| Language | Target | Status | Written units (A1/A2/B1/B2/C1/C2) | Pattern units | Units · lessons | Words (taught + core) | Sentences (B2–C1) | Audio | Spk Lis Rd Wr Gr Vo | MB | Largest gaps |',
+  '|---|---|---|---|---:|---:|---:|---:|---|---|---:|---|',
+  ...real.sort((a, b) => order.indexOf(a.status) - order.indexOf(b.status) || a.name.localeCompare(b.name)).map(r => `| ${r.name} (\`${r.id}\`) | ${r.target} | ${r.status} | ${CEFR.map(L => r.unitsByLevel[L]).join('/')} | ${r.patternUnits} | ${r.units} · ${r.lessons.toLocaleString('en')} | ${(r.taughtWords + r.coreWords).toLocaleString('en')} | ${r.sentences.toLocaleString('en')} (${r.upperSentences.toLocaleString('en')}) | ${[r.fleursClips && `${r.fleursClips} FLEURS`, r.dictationClips && `${r.dictationClips} dictation`, r.tatoebaAudio && `${r.tatoebaAudio.toLocaleString('en')} Tatoeba`, r.wordRecordings && `${r.wordRecordings} words`].filter(Boolean).join(', ') || '—'} | ${['speaking', 'listening', 'reading', 'writing', 'grammar', 'vocabulary'].map(k => yn(r.skills[k])).join(' ')} | ${r.storageMB} | ${r.gaps.join('; ') || '—'} |`),
   '', '## Varieties studied through a related course', '', ...rows.filter(r => r.status === 'via').map(r => `- ${r.name} (\`${r.id}\`) → ${r.via}`), ''];
 writeFileSync(new URL('docs/REGISTRY.md', root), md.join('\n'));
 console.log(JSON.stringify(summary, null, 1));

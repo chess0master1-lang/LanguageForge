@@ -330,6 +330,25 @@ are not downloaded or embedded (YouTube's terms forbid downloading), and only th
 gives every course, including the 45 without bundled native audio, a route to unlimited native listening at every
 level. It is not graded or checked like the bundled packs.
 
+## Depth audit, reading passages, pattern units (1 December, night)
+
+**The audit now measures depth.** For each level A1–C1 a language needs a minimum of written units and grammar topics
+(A1/A2/B1: 6 units, 5 topics; B2/C1: 4 and 3), a role-play, a reading text (A2: a dialogue counts) and no thin units
+(fewer than 6 words and no grammar). Under that rule **no language is “technically validated”**: 175 are “partially
+functional”, 179 have depth failures somewhere, and the median written course is 25 units against the 280-unit planning
+table. That is the honest baseline; the earlier 98 came from a presence check.
+
+**FLORES reading for every language that has it.** 39 more FLORES packs (the major languages had been skipped because
+they already had many units): 190 packs now. `scripts/corpus/build_texts.py` regroups each pack's sentences by source
+article into 11,370 short passages (3–8 translated sentences, median band as level, two comprehension checks), attached to
+written units of the same level as “Reading: …” lessons and listed in Immersion.
+
+**Pattern units.** `scripts/corpus/build_patterns.py` selects real translated sentences by English cue words for 28
+grammatical and functional patterns (negation, questions, past, conditionals, reported speech, passive, concession,
+hedging…), levelled A1–C1: 3,756 units with 103,799 sentences across 162 courses, as “Patterns” units with the usual
+sentence exercises and English guidance on what to notice. They are inductive practice, labelled as such, and the registry
+counts them separately from authored lessons.
+
 ## Mission, registry and status dashboard (1 December, evening)
 
 The owner's directive is now `docs/MISSION.md` (read it first in every session). `scripts/report/registry.mjs` audits

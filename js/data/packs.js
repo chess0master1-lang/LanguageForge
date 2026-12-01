@@ -142,6 +142,63 @@ export function lookupTarget(course, q, max = 20) {
   const starts = words.filter(v => !exact.includes(v) && (fold(v.t).startsWith(k) || fold(v.tr).startsWith(k)));
   return [...exact, ...starts].slice(0, max);
 }
+// Graded reading passages (data/texts/<id>.json, scripts/corpus/build_texts.py): consecutive FLORES-200 sentences of one
+// source article with English, as course texts. Each passage joins a written unit of its level, so it becomes a
+// “Reading: …” lesson with comprehension checks; without written units it is still read from Immersion.
+const textsCache = new Map();
+export async function loadTexts(id) {
+  if (!textsCache.has(id)) textsCache.set(id, fetcher(`data/texts/${id}.json`).catch(() => null));
+  return textsCache.get(id);
+}
+async function addTexts(courseId, catId) {
+  const course = COURSES[courseId];
+  if (!course || course.corpusTexts) return;
+  const data = await loadTexts(catId);
+  if (!data?.texts?.length) return;
+  const have = new Set(course.texts.map(t => t.id));
+  const byLevel = {};
+  for (const u of course.units.filter(u => u.n < 100 && !u.corpus)) (byLevel[u.level] ||= []).push(u.n);
+  const counter = {};
+  const texts = data.texts.filter(t => !have.has(t.id)).map(t => {
+    const units = byLevel[t.level] || [];
+    const u = units.length ? units[(counter[t.level] = (counter[t.level] || 0) + 1) % units.length] : undefined;
+    return { ...t, ...(u ? { u } : {}) };
+  });
+  COURSES[courseId] = extend(course, { texts, sources: [{ title: data.source, use: `${texts.length} short passages (${data.license}) with English, as reading lessons and in Immersion.` }], meta: { corpusTexts: texts.length } });
+  COURSES[courseId].corpusTexts = texts.length;
+}
+// Pattern units (data/patterns/<id>.json, scripts/corpus/build_patterns.py): real translated sentences grouped by a
+// grammatical or functional pattern, with English guidance on what to notice. Inductive practice from comprehensible
+// input, labelled as such; not authored grammar explanations (the registry counts them separately).
+const patternsCache = new Map();
+export async function loadPatterns(id) {
+  if (!patternsCache.has(id)) patternsCache.set(id, fetcher(`data/patterns/${id}.json`).catch(() => null));
+  return patternsCache.get(id);
+}
+export function patternUnits(data, base) {
+  const units = [], vocab = [];
+  (data?.patterns || []).forEach((p, i) => {
+    const n = base + i + 1;
+    units.push({ n, level: p.level, section: p.level, part: 'Patterns', k: i + 1, size: p.rows.length, corpus: true, pattern: p.id,
+      title: `Patterns ${p.level} · ${p.name}`,
+      goal: `${p.about} Then practise the ${p.rows.length} sentences. (Pattern units are built from the course’s real sentences by their English cue words; the guidance is inductive, not a grammar explanation.)`,
+      can: ['Notice how the pattern is marked', 'Understand each sentence', 'Rebuild, say and write it'] });
+    for (const [sid, t, en, band, audio, alts, morph, src] of p.rows) {
+      vocab.push({ id: `p${p.id}${sid}`, t, g: en.join('; '), pos: 'sentence', cat: `patterns ${p.level}`, u: n, lvl: p.level, sentence: true, en, audio: audio || null, alts: alts || [], tatoeba: src ? null : sid, morph: morph || null, src: src || null });
+    }
+  });
+  return { units, vocab };
+}
+async function addPatterns(courseId, catId) {
+  const course = COURSES[courseId];
+  if (!course || course.patternUnits != null) return;
+  const data = await loadPatterns(catId);
+  if (!data?.patterns?.length) return;
+  const base = Math.max(400, Math.ceil((Math.max(0, ...course.units.map(u => u.n)) + 1) / 100) * 100);
+  const { units, vocab } = patternUnits(data, base);
+  COURSES[courseId] = extend(course, { units, vocab, sources: [{ title: 'Pattern units — built from the course’s own sentence packs', use: `${units.length} units of real sentences grouped by grammatical pattern (${data.method}).` }], meta: { patternUnits: units.length } });
+  COURSES[courseId].patternUnits = units.length;
+}
 export function vocabUnits(data, base) {
   const units = [], vocab = [];
   const rows = data?.words || [];
@@ -189,7 +246,7 @@ export async function ensureCourse(id) {
   if (!pf) {
     const cat = byId[id] || CATALOG.find(l => l.course === id);
     const courseId = cat?.course || cat?.id || id;
-    if (cat && !loaded.has(cat.id) && COURSES[courseId]) { loaded.add(cat.id); await addCoreWords(courseId, cat.id); }
+    if (cat && !loaded.has(cat.id) && COURSES[courseId]) { loaded.add(cat.id); await addCoreWords(courseId, cat.id); await addTexts(courseId, cat.id); await addPatterns(courseId, cat.id); }
     return COURSES[courseId] || null;
   }
   if (loaded.has(pf.cat.id)) return COURSES[pf.cat.course || id] || null;
@@ -210,6 +267,8 @@ export async function ensureCourse(id) {
     } catch (e) { console.warn('extra pack failed', extra, e); }
   }
   await addCoreWords(courseId, pf.cat.id);
+  await addTexts(courseId, pf.cat.id);
+  await addPatterns(courseId, pf.cat.id);
   loaded.add(pf.cat.id);
   return COURSES[courseId];
 }

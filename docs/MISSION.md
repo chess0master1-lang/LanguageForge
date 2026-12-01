@@ -61,3 +61,27 @@ The last two require native speakers and real learners; software alone cannot gr
 Report measured coverage, never “you can reach C1 here”. Distinguish curriculum completeness, technical testing,
 linguistic validation and real-world effectiveness. When something cannot be done, write down what was tried, the
 exact limitation and the remaining work.
+
+## Standing authorization (owner, 1 December 2026, evening)
+
+Every task that advances this mission is already authorized within the financial (free only), legal (verified
+licences), storage (≤ 150 GB; 0.7 GB used, so quality is not to be sacrificed for a small footprint) and technical
+constraints. Do not ask which task to do next; proceed from one milestone to the next, committing meaningful
+improvements with passing regression tests, and resume unfinished work at the start of every session.
+
+Order of execution:
+1. Deepen the languages written to C1 that still have measured gaps until every applicable competency through C1 is covered.
+2. Re-audit the languages classified as written to C1 with an audit that measures educational depth, not the presence of content.
+3. Finish C2 pathways for every major language, including English.
+4. Build beginner-to-C1 curricula for the languages that have only sentence packs and dictionaries.
+5. Complete the languages not yet started.
+6. Reconcile every registry discrepancy.
+7. Expand beyond the current catalogue toward 1,000+ languages, acquiring legitimate resources.
+8. Extend every language to the highest level its reliable resources support.
+9. Complete speaking, listening, reading, writing, pronunciation, grammar and independent examination systems.
+10. Audit, test, validate and correct, continuously.
+
+Rules added: one inaccessible resource (for example Common Voice needing an account) must not halt work on other
+languages; keep the list of genuine blockers that need the owner in `docs/BLOCKERS.md` and keep going. Challenge the
+audit itself: passing software tests never shows that a person can reach C1, and a language is not complete because
+the audit finds no gaps.

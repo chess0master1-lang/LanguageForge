@@ -26,6 +26,13 @@ PAUSE = 25   # seconds between downloads: Wikimedia allows about two quick reque
 API = 'https://commons.wikimedia.org/w/api.php'
 UA = {'User-Agent': 'LanguageForge-data-build/1.0 (open-source language-learning app; Lingua Libre word audio)'}
 CTX = ssl.create_default_context()
+# Other Commons pronunciation sets (not Lingua Libre): course → (category, filename regex whose group 1 is the word).
+# Speaker comes from the file's Artist field. Licence is checked per file as for Lingua Libre.
+OTHER_CATS = {
+    'lat': ('Category:Latin pronunciation', r'^File:La-(?:cls|ecc|vul)-(.+)\.(?:ogg|oga|wav|mp3|flac)$'),
+    'wo': ('Category:Wolof pronunciation', r'^File:Wo-(.+)\.(?:ogg|oga|wav|mp3|flac)$'),
+    'grc': ('Category:Ancient Greek pronunciation', r'^File:Grc-([^,]+)\.(?:ogg|oga|wav|mp3|flac)$'),
+}
 TITLE = re.compile(r'^File:LL-Q\d+ \([^)]*\)-([^-]+)-(.+)\.(wav|ogg|oga|flac|mp3|webm)$', re.I)
 OK_LICENCE = re.compile(r'^(CC0|Public domain|CC BY(-SA)? \d\.\d)', re.I)
 
@@ -44,10 +51,10 @@ def api(**params):
     raise RuntimeError('Commons API failed')
 
 
-def members(code):
+def members(code, category=None):
     out, cont = [], {}
     while True:
-        d = api(action='query', list='categorymembers', cmtitle=f'Category:Lingua Libre pronunciation-{code}', cmtype='file', cmlimit=500, **cont)
+        d = api(action='query', list='categorymembers', cmtitle=category or f'Category:Lingua Libre pronunciation-{code}', cmtype='file', cmlimit=500, **cont)
         out += [m['title'] for m in d['query']['categorymembers']]
         if 'continue' not in d: return out
         cont = {'cmcontinue': d['continue']['cmcontinue']}
@@ -92,10 +99,12 @@ def build(cid, code):
     want_lc = {}
     for w in words: want_lc.setdefault(w.lower(), w)
     cands = {}   # vocab word -> [(speaker, title)]
-    for t in members(code):
-        m = TITLE.match(t)
+    other = OTHER_CATS.get(cid)
+    title_re = re.compile(other[1], re.I) if other else TITLE
+    for t in members(code, other[0] if other else None):
+        m = title_re.match(t)
         if not m: continue
-        speaker, word = m.group(1), m.group(2).strip()
+        speaker, word = (m.group(1), m.group(2).strip()) if not other else ('', m.group(1).strip())
         w = want.get(word) or want_lc.get(word.lower())
         if w: cands.setdefault(w, []).append((speaker, t))
     by_speaker = Counter(s for lst in cands.values() for s, _ in lst)
@@ -115,10 +124,11 @@ def build(cid, code):
     for i, w in enumerate(order):
         url, lic, artist = info.get(pick[w], (None, '', ''))
         if not url or not OK_LICENCE.match(lic): continue
-        speaker = TITLE.match(pick[w]).group(1)
+        speaker = (artist or 'Commons contributor')[:60] if other else TITLE.match(pick[w]).group(1)
         jobs.append((w, url, f'{out_dir}/{i}.mp3', speaker, lic))
     ok = [os.path.exists(j[2]) and os.path.getsize(j[2]) > 500 or fetch(j[1], j[2]) for j in jobs]   # one at a time
-    amap = {w: [path, speaker, lic, 'Lingua Libre (Wikimedia Commons)'] for (w, _, path, speaker, lic), good in zip(jobs, ok) if good}
+    credit = f'{other[0].split(":")[1]} (Wikimedia Commons)' if other else 'Lingua Libre (Wikimedia Commons)'
+    amap = {w: [path, speaker, lic, credit] for (w, _, path, speaker, lic), good in zip(jobs, ok) if good}
     with open(f'data/audio/ll/{cid}.json', 'w', encoding='utf-8') as f:
         json.dump(amap, f, ensure_ascii=False, separators=(',', ':'))
     print(cid, code, 'matched', len(pick), 'licensed', len(jobs), 'saved', len(amap), flush=True)
@@ -128,6 +138,6 @@ if __name__ == '__main__':
     todo = sys.argv[1:] or list(COURSES)
     for cid in todo:
         try:
-            build(cid, COURSES[cid])
+            build(cid, COURSES.get(cid, cid))
         except Exception as e:   # keep going: one course's failure should not stop the others
             print(cid, 'FAILED', repr(e), flush=True)

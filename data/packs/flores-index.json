@@ -2568,6 +2568,669 @@
 "B2": 802,
 "C1": 901
 }
+},
+{
+"code": "flo_acq",
+"id": "acq",
+"flores": "acq_Arab",
+"name": "Ta'izzi-Adeni Arabic (Yemeni)",
+"script": "arabic",
+"dir": "rtl",
+"bcp47": "acq",
+"n": 2009,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 302,
+"B2": 803,
+"C1": 904
+}
+},
+{
+"code": "flo_spa",
+"id": "es",
+"flores": "spa_Latn",
+"name": "Spanish",
+"script": "latin",
+"dir": "ltr",
+"bcp47": "spa",
+"n": 2008,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 302,
+"B2": 803,
+"C1": 903
+}
+},
+{
+"code": "flo_fra",
+"id": "fr",
+"flores": "fra_Latn",
+"name": "French",
+"script": "latin",
+"dir": "ltr",
+"bcp47": "fra",
+"n": 2008,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 302,
+"B2": 803,
+"C1": 903
+}
+},
+{
+"code": "flo_ita",
+"id": "it",
+"flores": "ita_Latn",
+"name": "Italian",
+"script": "latin",
+"dir": "ltr",
+"bcp47": "ita",
+"n": 2008,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 302,
+"B2": 803,
+"C1": 903
+}
+},
+{
+"code": "flo_por",
+"id": "pt",
+"flores": "por_Latn",
+"name": "Portuguese",
+"script": "latin",
+"dir": "ltr",
+"bcp47": "por",
+"n": 2009,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 302,
+"B2": 803,
+"C1": 904
+}
+},
+{
+"code": "flo_deu",
+"id": "de",
+"flores": "deu_Latn",
+"name": "German",
+"script": "latin",
+"dir": "ltr",
+"bcp47": "deu",
+"n": 2006,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 301,
+"B2": 803,
+"C1": 902
+}
+},
+{
+"code": "flo_nld",
+"id": "nl",
+"flores": "nld_Latn",
+"name": "Dutch",
+"script": "latin",
+"dir": "ltr",
+"bcp47": "nld",
+"n": 2009,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 302,
+"B2": 803,
+"C1": 904
+}
+},
+{
+"code": "flo_swe",
+"id": "sv",
+"flores": "swe_Latn",
+"name": "Swedish",
+"script": "latin",
+"dir": "ltr",
+"bcp47": "swe",
+"n": 2009,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 302,
+"B2": 803,
+"C1": 904
+}
+},
+{
+"code": "flo_dan",
+"id": "da",
+"flores": "dan_Latn",
+"name": "Danish",
+"script": "latin",
+"dir": "ltr",
+"bcp47": "dan",
+"n": 2009,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 302,
+"B2": 803,
+"C1": 904
+}
+},
+{
+"code": "flo_ydd",
+"id": "yi",
+"flores": "ydd_Hebr",
+"name": "Yiddish",
+"script": "hebrew",
+"dir": "rtl",
+"bcp47": "ydd",
+"n": 2008,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 302,
+"B2": 803,
+"C1": 903
+}
+},
+{
+"code": "flo_ron",
+"id": "ro",
+"flores": "ron_Latn",
+"name": "Romanian",
+"script": "latin",
+"dir": "ltr",
+"bcp47": "ron",
+"n": 2009,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 302,
+"B2": 803,
+"C1": 904
+}
+},
+{
+"code": "flo_rus",
+"id": "ru",
+"flores": "rus_Cyrl",
+"name": "Russian",
+"script": "cyrillic",
+"dir": "ltr",
+"bcp47": "rus",
+"n": 2009,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 302,
+"B2": 803,
+"C1": 904
+}
+},
+{
+"code": "flo_ukr",
+"id": "uk",
+"flores": "ukr_Cyrl",
+"name": "Ukrainian",
+"script": "cyrillic",
+"dir": "ltr",
+"bcp47": "ukr",
+"n": 2009,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 302,
+"B2": 803,
+"C1": 904
+}
+},
+{
+"code": "flo_pol",
+"id": "pl",
+"flores": "pol_Latn",
+"name": "Polish",
+"script": "latin",
+"dir": "ltr",
+"bcp47": "pol",
+"n": 2009,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 302,
+"B2": 803,
+"C1": 904
+}
+},
+{
+"code": "flo_ces",
+"id": "cs",
+"flores": "ces_Latn",
+"name": "Czech",
+"script": "latin",
+"dir": "ltr",
+"bcp47": "ces",
+"n": 2009,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 302,
+"B2": 803,
+"C1": 904
+}
+},
+{
+"code": "flo_slk",
+"id": "sk",
+"flores": "slk_Latn",
+"name": "Slovak",
+"script": "latin",
+"dir": "ltr",
+"bcp47": "slk",
+"n": 2009,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 302,
+"B2": 803,
+"C1": 904
+}
+},
+{
+"code": "flo_bul",
+"id": "bg",
+"flores": "bul_Cyrl",
+"name": "Bulgarian",
+"script": "cyrillic",
+"dir": "ltr",
+"bcp47": "bul",
+"n": 2009,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 302,
+"B2": 803,
+"C1": 904
+}
+},
+{
+"code": "flo_mkd",
+"id": "mk",
+"flores": "mkd_Cyrl",
+"name": "Macedonian",
+"script": "cyrillic",
+"dir": "ltr",
+"bcp47": "mkd",
+"n": 2009,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 302,
+"B2": 803,
+"C1": 904
+}
+},
+{
+"code": "flo_srp",
+"id": "sr",
+"flores": "srp_Cyrl",
+"name": "Serbian",
+"script": "cyrillic",
+"dir": "ltr",
+"bcp47": "srp",
+"n": 2009,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 302,
+"B2": 803,
+"C1": 904
+}
+},
+{
+"code": "flo_ell",
+"id": "el",
+"flores": "ell_Grek",
+"name": "Greek (Modern)",
+"script": "greek",
+"dir": "ltr",
+"bcp47": "ell",
+"n": 2007,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 302,
+"B2": 802,
+"C1": 903
+}
+},
+{
+"code": "flo_hye",
+"id": "hy",
+"flores": "hye_Armn",
+"name": "Armenian",
+"script": "armenian",
+"dir": "ltr",
+"bcp47": "hye",
+"n": 2008,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 302,
+"B2": 803,
+"C1": 903
+}
+},
+{
+"code": "flo_asm",
+"id": "as",
+"flores": "asm_Beng",
+"name": "Assamese",
+"script": "assamese",
+"dir": "ltr",
+"bcp47": "asm",
+"n": 2009,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 302,
+"B2": 803,
+"C1": 904
+}
+},
+{
+"code": "flo_mar",
+"id": "mr",
+"flores": "mar_Deva",
+"name": "Marathi",
+"script": "devanagari",
+"dir": "ltr",
+"bcp47": "mar",
+"n": 2009,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 302,
+"B2": 803,
+"C1": 904
+}
+},
+{
+"code": "flo_heb",
+"id": "he",
+"flores": "heb_Hebr",
+"name": "Hebrew (Modern)",
+"script": "hebrew",
+"dir": "rtl",
+"bcp47": "heb",
+"n": 2009,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 302,
+"B2": 803,
+"C1": 904
+}
+},
+{
+"code": "flo_hau",
+"id": "ha",
+"flores": "hau_Latn",
+"name": "Hausa",
+"script": "latin",
+"dir": "ltr",
+"bcp47": "hau",
+"n": 2009,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 302,
+"B2": 803,
+"C1": 904
+}
+},
+{
+"code": "flo_kab",
+"id": "kab",
+"flores": "kab_Latn",
+"name": "Kabyle",
+"script": "latin",
+"dir": "ltr",
+"bcp47": "kab",
+"n": 2009,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 302,
+"B2": 803,
+"C1": 904
+}
+},
+{
+"code": "flo_tur",
+"id": "tr",
+"flores": "tur_Latn",
+"name": "Turkish",
+"script": "latin",
+"dir": "ltr",
+"bcp47": "tur",
+"n": 2009,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 302,
+"B2": 803,
+"C1": 904
+}
+},
+{
+"code": "flo_azj",
+"id": "az",
+"flores": "azj_Latn",
+"name": "Azerbaijani",
+"script": "latin",
+"dir": "ltr",
+"bcp47": "azj",
+"n": 2009,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 302,
+"B2": 803,
+"C1": 904
+}
+},
+{
+"code": "flo_fin",
+"id": "fi",
+"flores": "fin_Latn",
+"name": "Finnish",
+"script": "latin",
+"dir": "ltr",
+"bcp47": "fin",
+"n": 2009,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 302,
+"B2": 803,
+"C1": 904
+}
+},
+{
+"code": "flo_hun",
+"id": "hu",
+"flores": "hun_Latn",
+"name": "Hungarian",
+"script": "latin",
+"dir": "ltr",
+"bcp47": "hun",
+"n": 2009,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 302,
+"B2": 803,
+"C1": 904
+}
+},
+{
+"code": "flo_lvs",
+"id": "lv",
+"flores": "lvs_Latn",
+"name": "Latvian",
+"script": "latin",
+"dir": "ltr",
+"bcp47": "lvs",
+"n": 2009,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 302,
+"B2": 803,
+"C1": 904
+}
+},
+{
+"code": "flo_jpn",
+"id": "ja",
+"flores": "jpn_Jpan",
+"name": "Japanese",
+"script": "japanese",
+"dir": "ltr",
+"bcp47": "jpn",
+"n": 2009,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 302,
+"B2": 803,
+"C1": 904
+}
+},
+{
+"code": "flo_kor",
+"id": "ko",
+"flores": "kor_Hang",
+"name": "Korean",
+"script": "hangul",
+"dir": "ltr",
+"bcp47": "kor",
+"n": 2009,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 302,
+"B2": 803,
+"C1": 904
+}
+},
+{
+"code": "flo_vie",
+"id": "vi",
+"flores": "vie_Latn",
+"name": "Vietnamese",
+"script": "latin",
+"dir": "ltr",
+"bcp47": "vie",
+"n": 2009,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 302,
+"B2": 803,
+"C1": 904
+}
+},
+{
+"code": "flo_ind",
+"id": "id",
+"flores": "ind_Latn",
+"name": "Indonesian",
+"script": "latin",
+"dir": "ltr",
+"bcp47": "ind",
+"n": 2009,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 302,
+"B2": 803,
+"C1": 904
+}
+},
+{
+"code": "flo_tgl",
+"id": "tl",
+"flores": "tgl_Latn",
+"name": "Tagalog",
+"script": "latin",
+"dir": "ltr",
+"bcp47": "tgl",
+"n": 2006,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 301,
+"B2": 803,
+"C1": 902
+}
+},
+{
+"code": "flo_epo",
+"id": "eo",
+"flores": "epo_Latn",
+"name": "Esperanto",
+"script": "latin",
+"dir": "ltr",
+"bcp47": "epo",
+"n": 2009,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 302,
+"B2": 803,
+"C1": 904
+}
+},
+{
+"code": "flo_sat",
+"id": "sat",
+"flores": "sat_Olck",
+"name": "Santali",
+"script": "latin",
+"dir": "ltr",
+"bcp47": "sat",
+"n": 2007,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 302,
+"B2": 802,
+"C1": 903
+}
+},
+{
+"code": "flo_kas",
+"id": "kas",
+"flores": "kas_Arab",
+"name": "Kashmiri",
+"script": "latin",
+"dir": "ltr",
+"bcp47": "kas",
+"n": 2009,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 302,
+"B2": 803,
+"C1": 904
+}
 }
 ]
 }
