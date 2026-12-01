@@ -75,3 +75,18 @@ test('every native word recording referenced by a core-word list exists, with sp
   }
   assert.ok(n >= 50, `${n} word recordings`);
 });
+
+test('core-word multiple choice shows short first senses, consistently for answer and options', async () => {
+  const { vocabExercise, briefGloss } = await import('../js/core/exercises.js');
+  assert.equal(briefGloss('third-person singular present indicative of être — être: to be; also east'), 'être: to be');
+  assert.equal(briefGloss('house; home'), 'house');
+  const data = { words: [
+    ['est', 'third-person singular present indicative of être — être: to be; also east', 'verb', 'A1', 9, '', '', '', ''],
+    ['chat', 'cat; chat (online)', 'noun', 'A1', 8, '', '', '', ''], ['eau', 'water', 'noun', 'A1', 7, '', '', '', ''],
+    ['pain', 'bread; also loaf', 'noun', 'A1', 6, '', '', '', ''], ['lait', 'milk', 'noun', 'A1', 5, '', '', '', '']] };
+  const { vocab } = vocabUnits(data, 300);
+  const ex = vocabExercise({ id: 'fr', name: 'French', vocab }, vocab[0], null, { forceType: 'choose' });
+  assert.deepEqual(ex.answer, ['être: to be']);
+  assert.ok(ex.choices.includes('être: to be') && ex.choices.every(c => c.length <= 70), 'short options');
+  assert.match(ex.explain, /also east/, 'full gloss still shown after answering');
+});

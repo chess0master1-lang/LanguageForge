@@ -73,6 +73,13 @@ export function fmtMorph(morph, max = 6) {
 
 // Distractors that look like the answer: same kind (word vs sentence), same part of speech when possible,
 // and a similar length, so the right option cannot be spotted by its shape alone.
+/** First sense of a dictionary gloss, for multiple-choice options: “a form of — être: to be; also east” → “être: to be”. */
+export function briefGloss(g) {
+  let x = String(g || '').split(/; also |; /)[0];
+  if (x.includes(' — ')) x = x.split(' — ').pop();
+  return x.length > 70 ? x.slice(0, 67).trimEnd() + '…' : x;
+}
+
 export function pickDistractors(items, target, rnd = Math.random, n = 3, { text = x => x.g, tiers = [] } = {}) {
   const goal = (text(target) || '').length;
   const seen = new Set([text(target)]);
@@ -134,7 +141,10 @@ export function vocabExercise(course, v, card, { rnd = Math.random, tts = false,
   const stage = masteryStage(card);
   if (v.sentence) return sentenceExercise2(course, v, card, stage, { rnd, tts, forceType });
   const base = { courseId: course.id, level: lvl(v.lvl), cardId: cardId(course.id, 'v', v.id), cardKind: 'v', cardRef: v.id, item: v, explain: v.note || '' };
-  const distract = pickDistractors(course.vocab, v, rnd, 3, { tiers: [x => !x.sentence && x.pos === v.pos, x => !x.sentence] });
+  // Core words carry long dictionary glosses (“third-person singular … of être — être: to be; also east”): multiple-choice
+  // options show just the first sense, the same way for the answer and the distractors; the word card keeps the full gloss.
+  const brief = x => (String(x.cat || '').startsWith('core words') ? briefGloss(x.g) : x.g);
+  const distract = pickDistractors(course.vocab, v, rnd, 3, { text: brief, tiers: [x => !x.sentence && x.pos === v.pos, x => !x.sentence] });
   const exHas = v.ex && v.ex[0] && v.ex[0].includes(v.t.replace(/^(el|la|los|las|le|l'|un|una|il|lo|o|a) /, ''));
   const native = localAudio(v) ? audioUrlOf(v) : null;   // e.g. Lingua Libre word recordings (core words)
   const heard = native ? { audioUrl: native, credit: audioCredit(v) } : {};   // only where hearing the word does not give the answer away
@@ -151,8 +161,8 @@ export function vocabExercise(course, v, card, { rnd = Math.random, tts = false,
   }
   switch (type) {
     case 'choose': {
-      const choices = shuffle([v, ...distract], rnd).map(x => x.g);
-      return { ...base, type, skill: 'vocabulary', input: 'choice', prompt: v.t, promptTl: true, sub: v.tr, choices, answer: [v.g], mode: 'gloss', audio: v.t, instruction: 'What does this mean?', ...heard };
+      const choices = shuffle([v, ...distract], rnd).map(brief);
+      return { ...base, type, skill: 'vocabulary', input: 'choice', prompt: v.t, promptTl: true, sub: v.tr, choices, answer: [brief(v)], mode: 'gloss', audio: v.t, instruction: 'What does this mean?', ...(brief(v) !== v.g ? { explain: `Meaning: ${v.g}` } : {}), ...heard };
     }
     case 'recall': {
       const hint = stage <= 1 ? hintFor(v.t) : null;
