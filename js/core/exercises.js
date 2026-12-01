@@ -73,6 +73,24 @@ export function fmtMorph(morph, max = 6) {
 
 // Distractors that look like the answer: same kind (word vs sentence), same part of speech when possible,
 // and a similar length, so the right option cannot be spotted by its shape alone.
+/**
+ * Accepted English answers for a word's meaning: the full gloss first (the reference), then each sense cleaned of what a
+ * learner would not type: “third-person … of être — être: to be; also east” → “to be”, “be”, “east”;
+ * “wind (movement of air)” → “wind”.
+ */
+export function meaningAnswers(g) {
+  const out = [String(g || '')];
+  for (let a of String(g || '').split(/\s*[;/|]\s*/)) {
+    a = a.replace(/^also\s+/i, '');
+    if (a.includes(' — ')) a = a.split(' — ').pop();
+    const m = a.match(/^[^\s:]+:\s*(.+)$/);
+    if (m) a = m[1];
+    a = a.replace(/\s*\([^)]*\)/g, '').replace(/[.…]+$/, '').trim();
+    if (a && a.split(/\s+/).length <= 8) { out.push(a); if (/^to\s+\S/.test(a)) out.push(a.slice(3)); }
+  }
+  return [...new Set(out.filter(Boolean))];
+}
+
 /** First sense of a dictionary gloss, for multiple-choice options: “a form of — être: to be; also east” → “être: to be”. */
 export function briefGloss(g) {
   let x = String(g || '').split(/; also |; /)[0];
@@ -169,7 +187,7 @@ export function vocabExercise(course, v, card, { rnd = Math.random, tts = false,
       return { ...base, type, skill: 'vocabulary', skill2: 'writing', input: 'text', prompt: v.g, instruction: `Write in ${course.name}`, hint, answer: targetAnswers(v), mode: 'target', audioAfter: v.t };
     }
     case 'recognize':
-      return { ...base, type, skill: 'vocabulary', skill2: 'reading', input: 'text', prompt: v.t, promptTl: true, sub: stage <= 1 ? v.tr : null, instruction: 'Type the meaning in English', answer: [v.g], mode: 'gloss', audio: v.t, ...heard };
+      return { ...base, type, skill: 'vocabulary', skill2: 'reading', input: 'text', prompt: v.t, promptTl: true, sub: stage <= 1 ? v.tr : null, instruction: 'Type the meaning in English', answer: meaningAnswers(v.g), mode: 'gloss', audio: v.t, ...heard };
     case 'listen':
       return { ...base, type, skill: 'listening', input: 'text', prompt: null, audio: v.t, autoplay: true, instruction: 'Type what you hear', answer: targetAnswers(v), mode: 'target', reveal: v.g, ...heard };
     case 'cloze': {

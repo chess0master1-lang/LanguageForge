@@ -90,3 +90,12 @@ test('core-word multiple choice shows short first senses, consistently for answe
   assert.ok(ex.choices.includes('être: to be') && ex.choices.every(c => c.length <= 70), 'short options');
   assert.match(ex.explain, /also east/, 'full gloss still shown after answering');
 });
+
+test('typing a word’s meaning accepts the senses a learner would type, not only the full dictionary gloss', async () => {
+  const { meaningAnswers } = await import('../js/core/exercises.js');
+  const { checkMeaning } = await import('../js/core/checker.js');
+  const est = meaningAnswers('third-person singular present indicative of être — être: to be; also east');
+  for (const t of ['to be', 'be', 'east']) assert.equal(checkMeaning(t, est).verdict, 'correct', t);
+  assert.equal(checkMeaning('blue', est).verdict, 'wrong');
+  assert.equal(checkMeaning('wind', meaningAnswers('wind (movement of air)')).verdict, 'correct');
+});
