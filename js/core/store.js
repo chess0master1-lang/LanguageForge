@@ -8,7 +8,7 @@ export function defaultState(now = Date.now()) {
   return {
     version: SCHEMA, createdAt: now,
     profile: { name: '', known: [], theme: 'system', reducedMotion: false, fontScale: 1, immersion: 0, restDays: [], dailyGoal: 30, onboarded: false, correction: 'significant', tutorMode: 'patient', reminderTime: '08:00', weeklyXP: 250 },
-    ai: { enabled: false, apiKey: '', model: 'claude-opus-5-5' },
+    ai: { enabled: false, provider: 'local', apiKey: '', model: 'claude-opus-5-5', localModel: 'Qwen2.5-7B-Instruct-q4f16_1-MLC' },
     courses: {},
     cards: {},
     log: [],

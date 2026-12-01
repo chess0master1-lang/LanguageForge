@@ -4,6 +4,7 @@ import { MODES } from '../core/tutor.js';
 import { DAILY } from '../core/curriculum.js';
 import { COURSES } from '../data/courses/index.js';
 import { voiceFor } from '../core/speech.js';
+import { LOCAL_MODELS, localSupported } from '../core/localai.js';
 
 const MODELS = [['claude-opus-5-5', 'Claude Opus 5.5 — most capable (default)'], ['claude-sonnet-5-5', 'Claude Sonnet 5.5 — faster, lower cost'], ['claude-haiku-5-5', 'Claude Haiku 5.5 — fastest, lowest cost']];
 
@@ -43,12 +44,16 @@ export default function settings(el) {
 
       <h2 style="margin:26px 0 10px">AI tutor <span class="tag ai">optional</span></h2>
       <div class="card">
-        <p class="small">LanguageForge works fully without AI. If you want open conversation, free-writing corrections and a chat tutor, you can connect <strong>your own</strong> Anthropic API key.</p>
+        <p class="small">LanguageForge works fully without AI. For open conversation, corrections of your writing and talks, and a chat tutor, choose either a <strong>free on-device model</strong> (runs in this browser, private, no key; a one-time download of several GB and a computer with a recent GPU work best) or <strong>your own</strong> Anthropic API key (strongest, especially for smaller languages).</p>
         <ul class="small muted" style="padding-left:18px"><li>The key is stored only in this browser’s local storage and sent only to Anthropic’s API. It is never included in backups.</li>
           <li><strong>Usage is billed to your Anthropic account.</strong> Nothing is called unless you use an AI feature.</li>
           <li>AI answers are always labelled. They can be wrong, especially for Coptic, Aramaic and other low-resource languages.</li>
           <li>Keep keys private — anyone with access to this device and browser profile could read it.</li></ul>
         <div class="setting"><div class="txt"><strong>Enable AI features</strong></div><label class="switch"><input type="checkbox" id="ai-on" ${s.ai.enabled ? 'checked' : ''} aria-label="Enable AI"><span></span></label></div>
+        <div class="field" style="margin-top:8px"><label for="ai-provider">AI source</label><select class="input" id="ai-provider"><option value="local" ${s.ai.provider === 'local' ? 'selected' : ''}>On this device — free and private (WebGPU)</option><option value="claude" ${s.ai.provider !== 'local' ? 'selected' : ''}>Claude — your own Anthropic API key (billed to you)</option></select></div>
+        <div class="field" style="margin-top:8px"><label for="ai-local">On-device model</label><select class="input" id="ai-local">${LOCAL_MODELS.map(m => html`<option value="${m.id}" ${s.ai.localModel === m.id ? 'selected' : ''}>${m.label}</option>`)}</select>
+          <p class="tiny faint" style="margin-top:6px">${localSupported() ? 'WebGPU is available in this browser.' : 'This browser has no WebGPU, so the on-device model can’t run here. Try current Chrome or Edge on a computer, or use an API key.'} Open models are good in widely used languages and noticeably weaker in low-resource ones; answers are labelled AI-generated.</p>
+          <div class="row" style="margin-top:6px"><button class="btn" id="ai-local-load">Download &amp; test on-device model</button><span id="ai-local-res" class="small"></span></div></div>
         <div class="field" style="margin-top:8px"><label for="ai-key">Anthropic API key</label><input class="input" id="ai-key" type="password" autocomplete="off" placeholder="sk-ant-…" value="${s.ai.apiKey}"></div>
         <div class="field" style="margin-top:10px"><label for="ai-model">Model</label><select class="input" id="ai-model">${MODELS.map(([k, l]) => html`<option value="${k}" ${s.ai.model === k ? 'selected' : ''}>${l}</option>`)}</select></div>
         <div class="row" style="margin-top:12px"><button class="btn primary" id="ai-save">Save</button><button class="btn" id="ai-test">Test connection</button><span id="ai-res" class="small"></span></div>
@@ -103,12 +108,24 @@ export default function settings(el) {
       for (const c of codes) { try { const r = await fetch(`data/packs/${c}.json`); if (r.ok && cache) await cache.put(`data/packs/${c}.json`, r); } catch { /* offline */ } }
       toast(`${codes.length} pack${codes.length === 1 ? '' : 's'} saved for offline use.`); b.disabled = false; b.textContent = 'Download all'; packStatus();
     }
+    if (b.id === 'ai-local-load') {
+      const model = el.querySelector('#ai-local').value;
+      store.update(s => { s.ai.localModel = model; });
+      const out = el.querySelector('#ai-local-res'); b.disabled = true;
+      try {
+        const { askLocal } = await import('../core/localai.js');
+        const r = await askLocal({ model, system: 'Reply with the single word OK.', messages: [{ role: 'user', content: 'ping' }], maxTokens: 10, onProgress: p => { out.textContent = `${Math.round((p.progress || 0) * 100)}% · ${p.text.slice(0, 60)}`; } });
+        out.textContent = `Ready on this device ✓ (${r.text.slice(0, 20)})`;
+      } catch (err) { out.textContent = err.message; }
+      b.disabled = false;
+      return;
+    }
     if (b.id === 'ai-save' || b.id === 'ai-test') {
       const key = el.querySelector('#ai-key').value.trim();
-      store.update(s => { s.ai.enabled = el.querySelector('#ai-on').checked; s.ai.apiKey = key; s.ai.model = el.querySelector('#ai-model').value; });
+      store.update(s => { s.ai.enabled = el.querySelector('#ai-on').checked; s.ai.apiKey = key; s.ai.model = el.querySelector('#ai-model').value; s.ai.provider = el.querySelector('#ai-provider').value; s.ai.localModel = el.querySelector('#ai-local').value; });
       if (b.id === 'ai-save') { toast('AI settings saved.'); return; }
       const out = el.querySelector('#ai-res'); out.textContent = 'Testing…';
-      try { const { askClaude } = await import('../core/tutor.js'); const r = await askClaude({ apiKey: key, model: S().ai.model, system: 'Reply with the single word OK.', messages: [{ role: 'user', content: 'ping' }], maxTokens: 2000 }); out.textContent = `Connected ✓ (${r.text.slice(0, 20)})`; }
+      try { const { askAI } = await import('../core/tutor.js'); const r = await askAI(S().ai, { system: 'Reply with the single word OK.', messages: [{ role: 'user', content: 'ping' }], maxTokens: 2000 }); out.textContent = `Connected ✓ (${r.text.slice(0, 20)})`; }
       catch (err) { out.textContent = err.message; }
     }
   };

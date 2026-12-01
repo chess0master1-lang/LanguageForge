@@ -286,3 +286,11 @@ test('writing and speaking path: done tasks are recorded and the next task is a 
   }
   assert.ok(WRITING_PATH.some(t => t.id === first.writingId));
 });
+
+test('AI routing: on-device or own key, and a clear error without WebGPU', async () => {
+  const { aiReady, askAI } = await import('../js/core/tutor.js');
+  assert.equal(aiReady({ enabled: true, provider: 'local', localModel: 'Qwen2.5-7B-Instruct-q4f16_1-MLC' }), true);
+  assert.equal(aiReady({ enabled: true, provider: 'claude', apiKey: '' }), false);
+  assert.equal(aiReady({ enabled: false, provider: 'local', localModel: 'x' }), false);
+  await assert.rejects(askAI({ enabled: true, provider: 'local', localModel: 'Qwen2.5-7B-Instruct-q4f16_1-MLC' }, { system: 's', messages: [{ role: 'user', content: 'hi' }] }), /WebGPU/);
+});

@@ -1,4 +1,5 @@
 import { html, icon, tl, toast, dayKey, fmtMin } from '../lib/dom.js';
+import { aiReady } from '../core/tutor.js';
 import { store, S, activeCourse, sheet } from '../app.js';
 import { COURSES, levelLabel } from '../data/courses/index.js';
 import { wikiCode, fetchArticle, fetchCandidates, textCoverage, wiktionary, wiktionaryCodes, makeCTest, scoreCTest } from '../core/web.js';
@@ -134,7 +135,7 @@ export default function advanced(el, [courseId]) {
 
   function summary() {
     const box = el.querySelector('#task');
-    const ai = S().ai.enabled && S().ai.apiKey;
+    const ai = aiReady(S().ai);
     box.innerHTML = html`<div class="card flat"><h3>Summary writing</h3><p class="small muted">Summarise the article in ${course.name} in 80–150 words, in your own words. This trains the precise, condensed production that C1–C2 requires.</p>
       <textarea class="input" id="sum" rows="7" dir="auto" lang="${course.bcp47}"></textarea>
       <div class="row" style="margin-top:10px"><span id="wc" class="tiny faint">0 words</span><span class="spacer"></span>${ai ? html`<button class="btn" id="aifb">${icon('spark', 16)} AI feedback</button>` : ''}<button class="btn primary" id="savesum">Save</button></div><div id="sres"></div></div>`.toString();
@@ -144,8 +145,8 @@ export default function advanced(el, [courseId]) {
     box.querySelector('#aifb')?.addEventListener('click', async ev => {
       ev.target.disabled = true; const out = box.querySelector('#sres'); out.textContent = 'Asking…';
       try {
-        const { askClaude, systemPrompt } = await import('../core/tutor.js');
-        const res = await askClaude({ apiKey: S().ai.apiKey, model: S().ai.model, system: systemPrompt({ course, levelLabel: 'C1–C2 candidate', mode: 'strict' }), effort: 'medium',
+        const { askAI, systemPrompt } = await import('../core/tutor.js');
+        const res = await askAI(S().ai, { system: systemPrompt({ course, levelLabel: 'C1–C2 candidate', mode: 'strict' }), effort: 'medium',
           messages: [{ role: 'user', content: `Source article (first part):\n${article.paragraphs.slice(0, 6).join('\n')}\n\nMy summary in ${course.name}:\n${ta.value}\n\nAssess it as a C1–C2 examiner would: accuracy to the source, grammar, vocabulary range and precision, cohesion, register. Give a corrected version and 3 concrete improvements. Flag anything you are unsure about.` }] });
         out.innerHTML = html`<span class="tag ai">AI-generated — verify</span><div class="ai-note" style="margin-top:6px">${res.text}</div>`.toString();
       } catch (err) { out.textContent = err.message; }

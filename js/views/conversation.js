@@ -4,7 +4,7 @@ import { levelLabel } from '../data/courses/index.js';
 import { normalize, translitFold, isLatin } from '../core/grading.js';
 import { hasTTS, hasSR, speak, recognize } from '../core/speech.js';
 import { overall, addStudyTime, ensureCourse } from '../core/learner.js';
-import { askClaude, systemPrompt } from '../core/tutor.js';
+import { askAI, aiReady, systemPrompt } from '../core/tutor.js';
 
 const CORR = [['every', 'Correct every mistake'], ['significant', 'Correct significant mistakes'], ['after', 'Corrections after the conversation'], ['immersion', 'Full immersion (no interruptions)']];
 const AI_SCENARIOS = ['Introducing myself', 'Ordering food', 'Meeting new people', 'Talking with friends', 'Making a telephone call', 'Asking for directions', 'Shopping', 'Travelling', 'Discussing politics and history', 'An academic discussion', 'A job interview', 'A friendly debate', 'Telling a story', 'Discussing personal interests', 'Talking with family members', 'A professional meeting'];
@@ -18,7 +18,7 @@ export default function conversation(el) {
   const course = activeCourse();
   if (!course) { el.innerHTML = html`<div class="page narrow"><div class="card empty"><p>Add a language first.</p><a class="btn primary" href="#/library">Open the Language Library</a></div></div>`; return; }
   const s = S();
-  const ai = s.ai.enabled && s.ai.apiKey;
+  const ai = aiReady(s.ai);
   let corr = s.profile.correction || 'significant';
   const custom = s.custom[`${course.id}:scenarios`] || [];
   const draw = () => {
@@ -31,7 +31,7 @@ export default function conversation(el) {
       <h2 style="margin:30px 0 12px">Open conversation <span class="tag ai">AI partner</span></h2>
       ${ai ? html`<div class="grid auto">${[...AI_SCENARIOS, ...custom].map(t => html`<button class="opt" data-ai="${t}"><strong>${t}</strong><span>Adapts to ${levelLabel(course, overall(s.courses[course.id]?.skills || {}, course.framework).est || 1)}</span></button>`)}</div>
         <form id="cust" class="row nowrap" style="margin-top:14px"><input class="input" id="cust-t" placeholder="Create a custom scenario, e.g. “Negotiating rent with a landlord in Alexandria”"><button class="btn">${icon('plus')} Add</button></form>`
-      : html`<div class="callout">${icon('info')}<div>Open-ended conversation needs a conversation partner that can respond to anything you say. LanguageForge doesn’t fake this: it is available only with the optional AI tutor (your own Anthropic API key, Settings → AI tutor). Without it, use the guided scenarios above — their model answers are verified.</div></div>`}
+      : html`<div class="callout">${icon('info')}<div>Open-ended conversation needs a conversation partner that can respond to anything you say. LanguageForge doesn’t fake this: it is available only with the optional AI tutor (the free on-device model or your own Anthropic API key, Settings → AI tutor). Without it, use the guided scenarios above — their model answers are verified.</div></div>`}
     </div>`;
     el.onclick = e => {
       const b = e.target.closest('button'); if (!b) return;
@@ -141,7 +141,7 @@ function aiChat(el, course, topic, corr) {
     if (text) msgs.push({ role: 'user', content: text });
     draw(true);
     try {
-      const r = await askClaude({ apiKey: S().ai.apiKey, model: S().ai.model, system: sys, messages: msgs.length ? msgs : [{ role: 'user', content: '(Start the conversation in character.)' }], maxTokens: 4000 });
+      const r = await askAI(S().ai, { system: sys, messages: msgs.length ? msgs : [{ role: 'user', content: '(Start the conversation in character.)' }], maxTokens: 4000 });
       if (!msgs.length) msgs.push({ role: 'user', content: '(Start the conversation in character.)' });
       msgs.push({ role: 'assistant', content: r.text });
       const main = r.text.split('\n').filter(l => !/^(✎|EN:)/.test(l.trim())).join(' ');
@@ -159,7 +159,7 @@ function aiChat(el, course, topic, corr) {
       store.update(st => { addStudyTime(st, course.id, (Date.now() - t0) / 60000); st.conversations.push({ t: Date.now(), courseId: course.id, scenario: topic, mode: 'ai', turns: msgs.filter(m => m.role === 'user').length }); });
       try {
         const transcript = msgs.map(m => `${m.role === 'user' ? 'LEARNER' : 'PARTNER'}: ${m.content}`).join('\n');
-        const r = await askClaude({ apiKey: S().ai.apiKey, model: S().ai.model, system: systemPrompt({ course, levelLabel: lvl, mode: 'strict' }),
+        const r = await askAI(S().ai, { system: systemPrompt({ course, levelLabel: lvl, mode: 'strict' }),
           messages: [{ role: 'user', content: `Here is a practice conversation.\n\n${transcript}\n\nWrite a concise report on the LEARNER's messages with these headings: Grammar, Vocabulary, Naturalness, Comprehension, Communication effectiveness, Pronunciation (say it can't be judged from text). Then "How a fluent speaker would say it": rewrite 3–5 of the learner's sentences naturally. Finish with 2 specific practice recommendations. Be accurate; flag uncertainty.` }], effort: 'medium' });
         el.querySelector('#report').innerHTML = html`<div class="card" style="margin-top:14px"><span class="tag ai">AI-generated report — verify</span><div class="md" style="margin-top:8px"><p>${raw(md(r.text))}</p></div></div>`.toString();
       } catch (err) { el.querySelector('#report').innerHTML = html`<div class="callout warn">${err.message}</div>`.toString(); }

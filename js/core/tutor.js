@@ -89,3 +89,15 @@ export async function askClaude({ apiKey, model = 'claude-opus-5-5', system, mes
   const text = res.content.filter(b => b.type === 'text').map(b => b.text).join('\n').trim();
   return { text: text || '(no text returned)', usage: res.usage, truncated: res.stop_reason === 'max_tokens' };
 }
+
+/** Is an AI backend configured? Cloud needs the learner's key; on-device needs a chosen model (and WebGPU at call time). */
+export const aiReady = ai => !!ai?.enabled && (ai.provider === 'local' ? !!ai.localModel : !!ai.apiKey);
+
+/** One entry point for every AI feature: the learner's own Claude key, or the optional on-device model. */
+export async function askAI(ai, { system, messages, maxTokens = 8000, effort = 'low', onProgress = null }) {
+  if (ai?.provider === 'local') {
+    const { askLocal } = await import('./localai.js');
+    return askLocal({ model: ai.localModel, system, messages, maxTokens: Math.min(maxTokens, 2000), onProgress });
+  }
+  return askClaude({ apiKey: ai?.apiKey, model: ai?.model, system, messages, maxTokens, effort });
+}

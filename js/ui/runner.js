@@ -1,5 +1,6 @@
 // Exercise runner: renders one exercise at a time, grades input, shows feedback, and reports results.
 import { html, raw, esc, icon, tl, shuffle, toast } from '../lib/dom.js';
+import { aiReady } from '../core/tutor.js';
 import { grade, normalize, compareTranscript } from '../core/grading.js';
 import { smartGrade, checkResponse } from '../core/checker.js';
 import { explainMistake } from '../core/feedback.js';
@@ -219,6 +220,7 @@ export function createRunner(el, o) {
       }
       if (act === 'record') doRecord(t);
       if (act === 'ai-feedback') aiFeedback(t);
+      if (act === 'ai-model') aiModel(t);
       if (act === 'play-target') { if (ex.audioUrl) play(1); else speak(ex.audioAfter || ex.audio || ex.answer?.[0], course); }
     };
     const inp = el.querySelector('#ans');
@@ -289,20 +291,40 @@ export function createRunner(el, o) {
       <strong>${words} words.</strong> ${used.length ? html`Target words used: ${used.filter(u => u.used).length}/${used.length} ${used.map(u => html`<span class="tag ${u.used ? 'verified' : ''}">${u.v.t}</span>`)}` : ''}
       ${ex.rubric ? html`<details style="margin-top:8px"><summary>${ex.rubricLabel || 'C2 checklist'}: did your text do this?</summary><ul style="margin:6px 0 0;padding-left:18px">${ex.rubric.map(x => html`<li>${x}</li>`)}</ul></details>` : ''}
       ${ex.model ? html`<details style="margin-top:8px"><summary>Model answer (one good version, not the only one)</summary><p lang="${course.bcp47}" dir="${course.dir}" style="margin:6px 0">${ex.model[0]}</p>${ex.model[1] ? html`<p class="small muted">${ex.model[1]}</p>` : ''}</details>` : ''}
-      <p class="small" style="margin-top:8px">Free writing can’t be auto-graded reliably from fixed answers. ${ai.enabled && ai.apiKey ? 'Get AI feedback below (clearly labelled), or compare with your own knowledge and rate yourself.' : 'Rate yourself honestly — or enable the optional AI tutor in Settings for written corrections.'}</p>
-      ${ai.enabled && ai.apiKey ? html`<button class="btn sm" data-act="ai-feedback">${icon('spark', 16)} AI feedback</button><div id="ai-out" style="margin-top:10px"></div>` : ''}
+      <p class="small" style="margin-top:8px">Free writing can’t be auto-graded reliably from fixed answers. ${aiReady(ai) ? 'Get AI feedback below (clearly labelled), or compare with your own knowledge and rate yourself.' : 'Rate yourself honestly — or enable the optional AI tutor in Settings for written corrections.'}</p>
+      ${aiReady(ai) ? html`<button class="btn sm" data-act="ai-feedback">${icon('spark', 16)} AI feedback</button>${ex.model ? '' : html` <button class="btn sm" data-act="ai-model">${icon('spark', 16)} Model answer (AI)</button>`}<div id="ai-out" style="margin-top:10px"></div>` : ''}
       <div class="row" style="margin-top:10px">${selfButtons()}</div></div></div>`;
     el.querySelector('#acts').innerHTML = '';
     el.querySelectorAll('[data-self]').forEach(b => b.onclick = () => { answered = false; selfRate(Number(b.dataset.self), true); });
+  }
+
+  // A model answer for a writing task or talk at the task's level, written by the AI in the course language, for
+  // courses with no authored model. Labelled AI-generated like every AI answer.
+  async function aiModel(btn) {
+    btn.disabled = true; btn.textContent = 'Writing…';
+    const out = el.querySelector('#ai-out');
+    try {
+      const { askAI, systemPrompt } = await import('../core/tutor.js');
+      const s = S();
+      const lvl = ex.rubricLabel ? ex.rubricLabel.split(' ')[0] : 'the learner’s level';
+      const kind = ex.type === 'talk' ? `a natural spoken answer of about ${ex.seconds} seconds (as a transcript)` : `a model text${ex.words ? ` of ${ex.words[0]}–${ex.words[1]} words` : ''}`;
+      const res = await askAI(s.ai, { system: systemPrompt({ course, levelLabel: lvl, mode: s.profile.tutorMode }), maxTokens: 1500,
+        messages: [{ role: 'user', content: `Task: ${ex.prompt}${ex.sub ? `
+${ex.sub}` : ''}
+
+Write ${kind} in ${course.name} at CEFR ${lvl}, as a strong learner at that level would, following the plan. Then give an English translation, and list three useful expressions from it with their meaning. Do not write above ${lvl}.` }] });
+      out.innerHTML = html`<span class="tag ai">AI-generated — verify</span><div class="ai-note" style="margin-top:6px" lang="${course.bcp47}">${res.text}</div>`;
+    } catch (err) { out.innerHTML = html`<div class="callout warn">${err.message}</div>`; }
+    btn.remove();
   }
 
   async function aiFeedback(btn) {
     btn.disabled = true; btn.textContent = 'Asking…';
     const out = el.querySelector('#ai-out');
     try {
-      const { askClaude, systemPrompt } = await import('../core/tutor.js');
+      const { askAI, systemPrompt } = await import('../core/tutor.js');
       const s = S();
-      const res = await askClaude({ apiKey: s.ai.apiKey, model: s.ai.model, system: systemPrompt({ course, levelLabel: 'see writing', mode: s.profile.tutorMode }),
+      const res = await askAI(s.ai, { system: systemPrompt({ course, levelLabel: 'see writing', mode: s.profile.tutorMode }),
         messages: [{ role: 'user', content: `Task: ${ex.prompt}\n\nMy text in ${course.name}:\n${current.given}\n\nCorrect it. Give: 1) corrected version, 2) a short list of errors (spelling, grammar, vocabulary, punctuation, naturalness) with one-line explanations, 3) how a fluent speaker might phrase it${ex.rubric?.length ? `, 4) for each point of this ${ex.rubricLabel || 'checklist'}, whether my text meets it (yes / partly / no, one line each):\n- ${ex.rubric.join('\n- ')}\n5) the CEFR level my text shows now, with one reason, and 6) the two things to practise next to reach ${ex.rubricLabel ? ex.rubricLabel.split(' ')[0] : 'the next level'}` : ''}. Flag anything you are unsure about.` }] });
       out.innerHTML = html`<span class="tag ai">AI-generated — verify</span><div class="ai-note" style="margin-top:6px">${res.text}</div>`;
     } catch (err) { out.innerHTML = html`<div class="callout warn">${err.message}</div>`; }
@@ -394,7 +416,7 @@ export function createRunner(el, o) {
       ${ex.connectors?.length ? html`<p class="small" style="margin-top:6px">Connectors used: ${usedConn.length ? usedConn.map(c => html`<span class="tag verified">${c}</span> `) : 'none yet. Try one next time.'}</p>` : ''}
       <details class="small" style="margin-top:6px" open><summary>Rate yourself against the CEFR description</summary>
         <ul style="margin:6px 0 0;padding-left:18px">${(ex.rubric || TALK_RUBRIC[Math.max(2, Math.min(5, ex.level))] || []).map(x => html`<li>${x}</li>`)}</ul></details>
-      ${S().ai.enabled && S().ai.apiKey && transcript ? html`<div class="row" style="margin-top:8px"><button class="btn" data-act="ai-feedback">${icon('spark', 16)} AI feedback on the transcript</button></div><div id="ai-out"></div>` : ''}
+      ${aiReady(S().ai) ? html`<div class="row" style="margin-top:8px">${transcript ? html`<button class="btn" data-act="ai-feedback">${icon('spark', 16)} AI feedback on the transcript</button>` : ''}<button class="btn" data-act="ai-model">${icon('spark', 16)} Model talk (AI)</button></div><div id="ai-out"></div>` : ''}
     </div>`.toString();
     el.querySelector('#acts').innerHTML = html`<span class="muted small">Did you meet the description?</span>${selfButtons()}`.toString();
     delete btn.dataset.running; delete btn.dataset.stop; btn.innerHTML = `${icon('mic')} Try again`;
