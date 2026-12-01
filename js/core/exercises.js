@@ -43,6 +43,9 @@ export function splitGloss(g) {
 }
 const targetAnswers = v => [v.t, ...(v.tr ? [v.tr] : [])];
 
+/** A source line: Coptic SCRIPTORIUM ids get their project name; full attributions (FLORES, NLLB-Seed, Wiktionary…) are shown as they are. */
+export const srcLine = src => (/·|CC BY|CC0|Wiktionary|PanLex/.test(src) ? src : `${src} · Coptic SCRIPTORIUM`);
+
 // Sentence audio: Tatoeba recordings by id, or bundled files (FLEURS native-speaker readings, data/audio/…).
 const localAudio = v => typeof v?.audio?.[0] === 'string' && v.audio[0].startsWith('data/');
 export const audioUrlOf = v => (v?.audio ? (localAudio(v) ? v.audio[0] : `https://tatoeba.org/audio/download/${v.audio[0]}`) : null);
@@ -85,7 +88,7 @@ export function pickDistractors(items, target, rnd = Math.random, n = 3, { text 
 
 function sentenceExercise2(course, v, card, stage, { rnd = Math.random, tts = false, forceType = null }) {
   const morph = fmtMorph(v.morph);
-  const base = { courseId: course.id, level: lvl(v.lvl), cardId: cardId(course.id, 'v', v.id), cardKind: 'v', cardRef: v.id, item: v, audioUrl: audioUrlOf(v), credit: audioCredit(v) || (v.src ? `Source: ${v.src} · Coptic SCRIPTORIUM` : null), explain: `Translation${v.en.length > 1 ? 's' : ''}: ${v.en.join(' · ')}${v.alts?.length ? ` — also accepted: ${v.alts.join(' / ')}` : ''}${morph ? ` · Word structure: ${morph}` : ''}` };
+  const base = { courseId: course.id, level: lvl(v.lvl), cardId: cardId(course.id, 'v', v.id), cardKind: 'v', cardRef: v.id, item: v, audioUrl: audioUrlOf(v), credit: audioCredit(v) || (v.src ? `Source: ${srcLine(v.src)}` : null), explain: `Translation${v.en.length > 1 ? 's' : ''}: ${v.en.join(' · ')}${v.alts?.length ? ` — also accepted: ${v.alts.join(' / ')}` : ''}${morph ? ` · Word structure: ${morph}` : ''}` };
   const hasAudio = !!base.audioUrl || tts;
   const toks = sentTokens(course, v.t);
   const distract = pickDistractors(course.vocab, v, rnd, 3, { text: x => x.en?.[0] ?? x.g, tiers: [x => x.sentence && x.lvl === v.lvl, x => x.sentence] });

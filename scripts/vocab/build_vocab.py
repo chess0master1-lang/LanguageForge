@@ -131,6 +131,14 @@ def clean(g):
     return re.sub(r'\s+', ' ', g).strip(' ;')
 
 
+TONE_MARKS = {'\u0300', '\u0301', '\u0302', '\u0304', '\u030c', '\u030b', '\u030f'}   # grave, acute, circumflex, macron, caron…
+
+
+def tone_key(w):
+    """A comparison key that ignores tone marks (Igbo gịnị̄ = gịnị) but keeps letters such as ị, ñ, ö."""
+    return unicodedata.normalize('NFC', ''.join(ch for ch in unicodedata.normalize('NFD', w.lower()) if ch not in TONE_MARKS))
+
+
 def script_of(word):
     for ch in word:
         if unicodedata.category(ch)[0] == 'L':
@@ -249,6 +257,7 @@ def main():
         if len(words) < DICT_TARGET:
             # Top up with the language’s own dictionary headwords, most basic English meanings first (freq = 0).
             have = {r[0] for r in words} | known
+            have_keys = {tone_key(x) for x in have}
             # the course's script, from its taught words or its corpus, so stray English/other-script entries are skipped
             sample = list(known)[:300] or [w for w, _ in freq.most_common(300)] or list(own)[:300]
             scripts = Counter(script_of(w) for w in sample if script_of(w))
@@ -256,7 +265,8 @@ def main():
             alphabet = {ch for w2 in list(freq)[:20000] + list(known) for ch in w2.lower()} | set("'’-")
             cand = []
             for w, entries in own.items():
-                if w in have or ' ' in w or any(ch.isdigit() for ch in w) or (w != w.lower() and w.lower() in own): continue
+                if w in have or ' ' in w or w[:1] == '-' or any(ch.isdigit() for ch in w) or (w != w.lower() and w.lower() in own): continue
+                if tone_key(w) in have_keys: continue   # same word as one already listed, differing only in tone marks
                 if main_script and script_of(w) != main_script: continue
                 # only letters the language’s own texts use (drops phonetic transcriptions and OCR slips)
                 if len(alphabet) > 25 and any(ch not in alphabet for ch in w.lower()): continue
@@ -266,9 +276,12 @@ def main():
                 if re.match(r'^[A-Z][a-z]+(?:[ ;,][A-Z][a-z]+)*$', first): continue   # proper names (Angola, Estonia)
                 r = gloss_rank(lemmas[0][1], ranks)
                 if r is not None: cand.append((r, w))
-            for r, w in sorted(cand)[:DICT_TARGET - len(words)]:
+            for r, w in sorted(cand):
+                if len(words) >= DICT_TARGET: break
+                if tone_key(w) in have_keys: continue
                 g = gloss_for(w, own)
                 if not g: continue
+                have_keys.add(tone_key(w))
                 e = EXAMPLES.get(('', w))
                 words.append([w, g[0], g[1], 0, e[0] if e else '', e[1] if e else '', g[2] or ''])
         for i, row in enumerate(words):

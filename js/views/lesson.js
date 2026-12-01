@@ -8,7 +8,7 @@ import { hasTTS, hasSR, speak } from '../core/speech.js';
 import { createRunner } from '../ui/runner.js';
 import { recorder, celebrate } from '../ui/record.js';
 import { SCRIPTS, joiningForms, drillGlyph } from '../data/scripts.js';
-import { fmtMorph } from '../core/exercises.js';
+import { fmtMorph, srcLine } from '../core/exercises.js';
 import { streakState, MILESTONES, earnFreezes } from '../core/streak.js';
 import { buildUnitLesson, markLessonDone, buildJumpTest, markJump, JUMP_PASS } from '../core/lessons.js';
 import { mistakeItems, mistakeStats } from '../core/mistakes.js';
@@ -72,7 +72,7 @@ export default function lesson(el, [courseId, mode]) {
         <div><strong>${v.sentence ? v.en.join(' · ') : v.g}</strong> ${v.sentence ? '' : html`<span class="tiny faint">${v.pos}${v.gen ? ` · ${v.gen}` : ''}${v.reg ? ` · ${v.reg}` : ''}</span>`}</div>
         ${b.intro.newWords?.[v.id]?.length ? html`<div class="tiny"><span class="tag">New</span> ${b.intro.lookup ? html`${b.intro.newWords[v.id].slice(0, 6).map(w => html`<button class="btn ghost sm" data-def="${w}" title="Look up in Wiktionary">${tl(w, course)}</button> `)}<span class="faint">tap a word for its dictionary entry</span><div class="def-out small" hidden></div>` : b.intro.newWords[v.id].slice(0, 4).map(w => tl(w, course)).reduce((acc, x, i) => i ? html`${acc}, ${x}` : x, '')}</div>` : ''}
         ${v.audio ? html`<div class="tiny faint">Native audio: ${v.audio[1]} · ${v.audio[2]}</div>` : ''}
-        ${v.tatoeba ? html`<div class="tiny faint">Tatoeba #${v.tatoeba} · CC BY 2.0 FR</div>` : ''}${v.src ? html`<div class="tiny faint">${v.src} · Coptic SCRIPTORIUM</div>` : ''}
+        ${v.tatoeba ? html`<div class="tiny faint">Tatoeba #${v.tatoeba} · CC BY 2.0 FR</div>` : ''}${v.src ? html`<div class="tiny faint">${srcLine(v.src)}</div>` : ''}
         ${v.morph ? html`<details class="tiny"><summary class="faint">Word structure</summary>${fmtMorph(v.morph, 12)}</details>` : ''}
         ${v.ex ? html`<div class="small">${tl(v.ex[0], course)} <span class="muted">— ${v.ex[1]}</span></div>` : ''}
         ${v.note ? html`<div class="tiny muted">${v.note}</div>` : ''}

@@ -41,3 +41,11 @@ Two AI assistants work on LanguageForge at the same time. To avoid overwriting e
 - **Hand-over (Claude → Codex), done 2026-11-30:** `js/ui/runner.js` `aiFeedback` (writing and talk transcripts): when the exercise has a checklist, the AI request now lists it and asks, after the correction, whether each point is met, the CEFR level the text shows and the two things to practise next to reach the task's level.
 - **Hand-over (Claude → Codex), done 2026-11-30:** `js/views/path.js` shows a “Writing & speaking path, A1–C1” card (per-level counts of done tasks from `productionProgress` in `js/core/learner.js`, links to `#/practice/<id>/freewrite` and the new `#/practice/<id>/talk` generator). Done tasks are recorded in `state.courses[id].production` by `recordAnswer`.
 - **Hand-over (Claude → Codex), done 2026-11-30: on-device AI.** New `js/core/localai.js` runs an open model in the browser with WebLLM 0.2.79 (WebGPU; Qwen 2.5 7B default, Gemma 2 9B, Llama 3.1 8B, Qwen 2.5 3B). `js/core/tutor.js` adds `aiReady(ai)` and `askAI(ai, {...})`, which route to the on-device model (`s.ai.provider === 'local'`, the new default) or the learner's Claude key. Every AI call site now uses them: `js/ui/runner.js`, `js/ui/tutor-panel.js`, `js/views/advanced.js`, `js/views/conversation.js`, `js/views/settings.js` (new “AI source” and “On-device model” fields and a “Download & test on-device model” button with progress). `js/ui/runner.js` also adds “Model answer (AI)” for writing tasks without an authored model and “Model talk (AI)” for timed talks.
+
+### Hand-over (Claude, 2026-12-01): js/views/lesson.js source line
+- `js/views/lesson.js` line ~75: the source line under a word card now uses `srcLine(v.src)` (new export in
+  `js/core/exercises.js`). Before, every `src` got “· Coptic SCRIPTORIUM” appended, so FLORES / NLLB-Seed sentences
+  and the new Wiktionary core words were mislabelled. Coptic ids still get the project name.
+- New content the views now show without changes: “Core words” units (frequency-ranked words with Wiktionary /
+  PanLex meanings and example sentences, from `data/vocab/<id>.json` via `js/data/packs.js`) and “Listening” units
+  (FLEURS native recordings, `data/packs/lis_<id>.json`, audio in `data/audio/fleurs/`).
