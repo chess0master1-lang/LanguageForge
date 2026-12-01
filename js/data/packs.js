@@ -175,16 +175,16 @@ export async function loadPatterns(id) {
   if (!patternsCache.has(id)) patternsCache.set(id, fetcher(`data/patterns/${id}.json`).catch(() => null));
   return patternsCache.get(id);
 }
-export function patternUnits(data, base) {
+export function patternUnits(data, base, part = 'Patterns') {
   const units = [], vocab = [];
   (data?.patterns || []).forEach((p, i) => {
     const n = base + i + 1;
-    units.push({ n, level: p.level, section: p.level, part: 'Patterns', k: i + 1, size: p.rows.length, corpus: true, generated: true, pattern: p.id,
-      title: `Patterns ${p.level} · ${p.name}`,
+    units.push({ n, level: p.level, section: p.level, part, k: i + 1, size: p.rows.length, corpus: true, generated: true, pattern: p.id,
+      title: `${part} ${p.level} · ${p.name}`,
       goal: `${p.about} Then practise the ${p.rows.length} sentences. (Pattern units are built from the course’s real sentences by their English cue words; the guidance is inductive, not a grammar explanation.)`,
       can: ['Notice how the pattern is marked', 'Understand each sentence', 'Rebuild, say and write it'] });
     for (const [sid, t, en, band, audio, alts, morph, src] of p.rows) {
-      vocab.push({ id: `p${p.id}${sid}`, t, g: en.join('; '), pos: 'sentence', cat: `patterns ${p.level}`, u: n, lvl: p.level, sentence: true, en, audio: audio || null, alts: alts || [], tatoeba: src ? null : sid, morph: morph || null, src: src || null });
+      vocab.push({ id: `p${p.id}${sid}`, t, g: en.join('; '), pos: 'sentence', cat: `${part.toLowerCase()} ${p.level}`, u: n, lvl: p.level, sentence: true, en, audio: audio || null, alts: alts || [], tatoeba: src ? null : sid, morph: morph || null, src: src || null });
     }
   });
   return { units, vocab };
@@ -267,9 +267,14 @@ export function soundUnits(data, base) {
 async function addGenerated(courseId, catId) {
   const course = COURSES[courseId];
   if (!course || course.generated) return;
-  const [topics, profile, paradigms, sounds] = await Promise.all([loadGenerated('topics', catId), loadGenerated('profile', catId), loadGenerated('paradigms', catId), loadGenerated('pronunciation', catId)]);
+  const [topics, profile, paradigms, sounds, belebele, everyday] = await Promise.all([loadGenerated('topics', catId), loadGenerated('profile', catId), loadGenerated('paradigms', catId), loadGenerated('pronunciation', catId), loadGenerated('belebele', catId), loadGenerated('everyday', catId)]);
   let base = Math.max(500, Math.ceil((Math.max(0, ...course.units.map(u => u.n)) + 1) / 100) * 100);
   const add = { units: [], vocab: [], grammar: [], sources: [] };
+  if (everyday?.patterns?.length) {   // MASSIVE (CC BY 4.0): everyday requests by situation, with English
+    const { units, vocab } = patternUnits(everyday, base, 'Everyday');
+    add.units.push(...units); add.vocab.push(...vocab); base += units.length;
+    add.sources.push({ title: 'Everyday requests — MASSIVE (Amazon, 2022)', use: `${units.length} situations, ${vocab.length} localised utterances with English (${everyday.license}).` });
+  }
   if (topics?.units?.length) {
     const { units, vocab } = topicUnits(topics, base);
     add.units.push(...units); add.vocab.push(...vocab); base += units.length;
@@ -285,11 +290,30 @@ async function addGenerated(courseId, catId) {
     add.units.push(...units); add.grammar.push(...grammar); base += units.length;
     add.sources.push({ title: 'Pronunciation — English Wiktionary IPA via kaikki.org', use: `${units.length} “Sounds” units (${sounds.license}).` });
   }
+  const comp = [];
+  if (belebele?.passages?.length) {
+    const byLevel = {};
+    for (const t of belebele.passages) (byLevel[t.level] ||= []).push(t);
+    for (const level of ['B1', 'B2', 'C1']) {
+      const ps = byLevel[level] || [];
+      for (let k = 0; k < ps.length; k += 3) {
+        const n = base + add.units.length + 1;
+        const chunk = ps.slice(k, k + 3);
+        add.units.push({ n, level, section: level, part: 'Comprehension', k: k / 3 + 1, size: chunk.reduce((s, t) => s + t.qs.length, 0), corpus: true, generated: true,
+          title: `Comprehension ${level} · ${chunk[0].title}`, goal: `Read ${chunk.length} passages in ${course.name} and answer ${chunk.reduce((s, t) => s + t.qs.length, 0)} multiple-choice questions written in ${course.name} (Belebele, CC BY-SA 4.0).`,
+          can: ['Understand a short passage without translation', 'Find the detail a question asks for', 'Reject distractors'] });
+        for (const t of chunk) comp.push({ ...t, u: n });
+      }
+    }
+    base += add.units.filter(u => u.part === 'Comprehension').length;
+    add.sources.push({ title: 'Belebele reading comprehension (Meta AI, 2023)', use: `${belebele.n} FLORES passages with ${belebele.questions} questions in the language (${belebele.license}).` });
+  }
   const pu = profileUnit(profile, course, base + 1);
   if (pu) { add.units.push(pu.unit); add.grammar.push(pu.grammar); add.sources.push({ title: 'How the language works — WALS and Grambank', use: `${profile.facts.length} typological facts (${profile.license}).` }); }
   if (!add.units.length) return;
   COURSES[courseId] = extend(course, { ...add, meta: { generated: add.units.length } });
   COURSES[courseId].generated = add.units.length;
+  if (comp.length) COURSES[courseId].comprehension = [...(course.comprehension || []), ...comp];
 }
 export function vocabUnits(data, base) {
   const units = [], vocab = [];

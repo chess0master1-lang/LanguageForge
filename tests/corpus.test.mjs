@@ -108,3 +108,41 @@ test('Sounds units: IPA of frequent words as Wiktionary records it, read-the-tra
   assert.ok(g && g.drills.length >= 4 && g.drills.every(d => d.a[0]), 'IPA drills answered by the word');
   assert.equal(soundUnits(null, 700).units.length, 0);
 });
+
+test('Comprehension units: Belebele passages with four-option questions in the language, as lessons and in exams', async () => {
+  const { mcqComprehension } = await import('../js/core/exercises.js');
+  const { buildExam } = await import('../js/core/exam.js');
+  const { defaultState } = await import('../js/core/store.js');
+  const { ensureCourse: ensureStudy } = await import('../js/core/learner.js');
+  const bdir = new URL('../data/belebele/', import.meta.url);
+  const files = readdirSync(bdir).filter(f => f.endsWith('.json'));
+  assert.ok(files.length >= 100, `${files.length} languages with Belebele`);
+  for (const f of files.slice(0, 40)) {
+    const d = JSON.parse(readFileSync(new URL(f, bdir), 'utf8'));
+    assert.equal(d.license, 'CC BY-SA 4.0', f);
+    for (const p of d.passages.slice(0, 50)) for (const q of p.qs) assert.ok(q.q && q.choices.length === 4 && q.choices.includes(q.a), `${f}/${p.id}`);
+  }
+  const sw = await ensureCourse('sw');
+  const cu = sw.units.filter(u => u.part === 'Comprehension');
+  assert.ok(cu.length >= 50 && sw.comprehension.length >= 150, 'Swahili comprehension units and passages');
+  const items = mcqComprehension(sw, sw.comprehension[0]);
+  assert.ok(items.length && items.every(e => e.type === 'choose' && e.choicesTl && e.context?.paras?.[0]?.[0] && e.cardId === null));
+  const st = defaultState(); ensureStudy(st, 'sw');
+  const ex = buildExam(sw, st, 'B2');
+  assert.ok(ex.sections.some(s => s.skill === 'comprehension' && s.items.length >= 2), 'exam has a comprehension section');
+});
+
+test('Everyday units: MASSIVE utterances by situation with their English, grammatical ones only, A1–A2', async () => {
+  const edir = new URL('../data/everyday/', import.meta.url);
+  const files = readdirSync(edir).filter(f => f.endsWith('.json'));
+  assert.ok(files.length >= 45, `${files.length} languages with Everyday units`);
+  for (const f of files) {
+    const d = JSON.parse(readFileSync(new URL(f, edir), 'utf8'));
+    assert.equal(d.license, 'CC BY 4.0', f);
+    for (const p of d.patterns) assert.ok(['A1', 'A2'].includes(p.level) && p.rows.length >= 8 && p.rows.every(r => r[1] && r[2][0] && /MASSIVE/.test(r[7])), `${f}/${p.id}`);
+  }
+  const sw = await ensureCourse('sw');
+  const eu = sw.units.filter(u => u.part === 'Everyday');
+  assert.ok(eu.length >= 15 && eu.every(u => u.generated && u.corpus), 'Swahili Everyday units');
+  assert.ok(sw.vocab.some(v => String(v.cat).startsWith('everyday') && v.sentence && v.en?.[0]), 'utterances are sentence entries with English');
+});

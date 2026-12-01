@@ -386,6 +386,15 @@ export function letterExercise(course, idx, type = 'letter', { rnd = Math.random
   return { ...base, type: 'letter', input: 'text', prompt: glyph, promptTl: true, big: true, instruction: 'Name or transliterate this letter', answer: [L.n, ...L.t.split(/\s*\/\s*/), ...L.t.split(/\s*\/\s*/).map(x => x.replace(/[()]/g, ''))], mode: 'gloss' };
 }
 
+/** Multiple-choice comprehension in the language itself (Belebele passages): question and four options are in the language. */
+export function mcqComprehension(course, passage, rnd = Math.random) {
+  const ctx = { title: passage.title, level: passage.level, kind: 'Passage', paras: [[passage.text, '']], source: 'Belebele (Meta AI) · CC BY-SA 4.0', license: 'CC BY-SA 4.0' };
+  return passage.qs.map((q, i) => ({
+    courseId: course.id, type: 'choose', skill: 'reading', level: lvl(passage.level), input: 'choice', prompt: q.q, promptTl: true, instruction: 'Read the passage, then choose the answer',
+    choices: shuffle(q.choices, rnd), choicesTl: true, answer: [q.a], mode: 'target', context: ctx, contextKind: 'text', cardId: null, explain: `Passage: ${passage.title}`, belebele: `${passage.id}.${i}`,
+  }));
+}
+
 export function comprehensionExercises(course, item, kind) {
   return (item.qs || []).map((q, i) => ({
     courseId: course.id, type: 'comprehension', skill: kind === 'dialogue' ? 'listening' : 'reading', level: lvl(item.level), input: 'text', prompt: q.q, instruction: item.title,

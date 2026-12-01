@@ -37,6 +37,10 @@ export function buildExam(course, state, level, { attempt = 1, tts = false } = {
   if (listenPool.length >= 4) sections.push({ skill: 'listening', items: listenPool.map(v => X.vocabExercise(course, v, card, { forceType: 'listen', tts, rnd })) });
   sections.push({ skill: 'writing', items: take(EXAM_SIZE.writing, EXAM_SIZE.reading).map(v => X.vocabExercise(course, v, card, { forceType: 'recall', rnd })) });
   sections.push({ skill: 'speaking', items: take(EXAM_SIZE.speaking, EXAM_SIZE.reading + EXAM_SIZE.writing).map(v => X.speakingExercise(course, { t: v.t, en: v.en[0], alts: v.alts, audio: v.audio, tr: v.tr }, 'produce', { rnd })).filter(Boolean) });
+  // reading comprehension in the language (Belebele passages not yet opened: the lesson-done record names them)
+  const done = new Set(Object.keys(state.courses?.[course.id]?.lessonsDone || {}));
+  const unseenPassages = shuffle((course.comprehension || []).filter(t => t.level === level && !done.has(`${t.u}.read.${t.id}`)), rnd).slice(0, 2);
+  if (unseenPassages.length) sections.push({ skill: 'comprehension', items: unseenPassages.flatMap(t => X.mcqComprehension(course, t, rnd)).slice(0, 8) });
   // grammar: cloze on unseen pattern-unit sentences of the level (the learner must supply a word the pattern depends on)
   const patt = pool.filter(v => String(v.cat || '').startsWith('patterns')).slice(0, EXAM_SIZE.grammar);
   const grammar = patt.map(v => X.vocabExercise(course, v, card, { forceType: 'cloze', rnd })).filter(e => e && e.type === 'cloze');

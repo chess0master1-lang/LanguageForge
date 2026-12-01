@@ -330,6 +330,34 @@ are not downloaded or embedded (YouTube's terms forbid downloading), and only th
 gives every course, including the 45 without bundled native audio, a route to unlimited native listening at every
 level. It is not graded or checked like the bundled packs.
 
+## Everyday spoken requests: MASSIVE (2 December)
+
+MASSIVE (Amazon, CC BY 4.0) has 16,500 everyday utterances — alarms, weather, transport, ordering food, calendar,
+small talk — localised by native speakers in 51 locales, with the same ids across languages, so each has its English.
+Kept where annotators rated the grammar ≥ 3 of 4: 900 “Everyday” units, 27,000 utterances, for 50 courses (A1–A2),
+each unit one situation with the usual sentence exercises. This is the closest open resource to spoken functional language
+for beginners; it is not a dialogue, and the registry counts it with the generated units.
+
+## Reading comprehension in the language: Belebele (2 December)
+
+Belebele (Meta AI, CC BY-SA 4.0) gives FLORES passages with four-option questions written in the language itself —
+no translation, the way a real reading examination works. Built for 113 catalogue languages: 54,650 passage groups,
+100,512 questions, as “Comprehension” units (B1–C1, three passages per unit, each passage a lesson) and as the
+“comprehension” section of the level examinations, drawn from passages the learner has not opened.
+
+## The pipeline over every catalogue language (2 December)
+
+One more Wiktionary pass (`scripts/vocab/extract_language.py`) covered the 184 languages that had only sentence packs:
+154 got dictionary entries, 160 translation tables, 131 inflection sets, 141 IPA sets. After the rebuild, 335 of 359
+courses have core words, dictionaries hold 1.03 million English entries, and the generated units stand at 5,869
+patterns, 4,854 topics, 2,452 forms, 770 sounds, 11,370 passages and 235 profiles (25,547 units in all). Tests 108/108;
+sweep of 359 courses, 50,446 exercises, 0 problems.
+
+**Honest reading of the registry rungs.** Only 2 pack-only languages qualify as a “generated pathway” (profile, ≥10 topic
+and ≥10 pattern units, ≥2,500 core words, B2–C1 reading). Of the other 176: 57 have ≥1,000 core words, 82 have ≥500
+real sentences, 15 have ≥2,500 core words. The bar stays where it is; most of these languages are thin because their
+open resources are thin (small Tatoeba packs, little Wiktionary coverage), which is the next resource-acquisition task.
+
 ## Curriculum production pipeline, version 1 (2 December, early)
 
 Per the owner's directive, course material is now produced by scripts from verified data, for every language that has
