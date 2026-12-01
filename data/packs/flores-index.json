@@ -2415,6 +2415,40 @@
 "B2": 803,
 "C1": 902
 }
+},
+{
+"code": "flo_quy",
+"id": "qu",
+"flores": "quy_Latn",
+"name": "Quechua (Southern)",
+"script": "latin",
+"dir": "ltr",
+"bcp47": "quy",
+"n": 2008,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 302,
+"B2": 803,
+"C1": 903
+}
+},
+{
+"code": "flo_yue",
+"id": "yue",
+"flores": "yue_Hant",
+"name": "Cantonese",
+"script": "han",
+"dir": "ltr",
+"bcp47": "yue",
+"n": 2009,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 302,
+"B2": 803,
+"C1": 904
+}
 }
 ]
 }

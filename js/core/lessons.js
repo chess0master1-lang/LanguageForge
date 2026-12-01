@@ -120,6 +120,8 @@ export function unitLessons(course, unit) {
   if (sentences.length && !words.length) {
     const n = Math.ceil(sentences.length / LEARN_SENTENCES);
     for (let k = 1; k <= n; k++) add('learn', k, `Learn ${k} of ${n}`);
+    // Dictation-only units (native recordings without English): listening lessons only.
+    if (sentences.every(v => !v.en?.[0])) { add('listen'); if (hasAudio(course, items)) add('audio'); add('review'); add('test'); return L; }
     add('words'); add('listen'); add('speak'); if (hasAudio(course, items)) add('audio'); add('write'); add('read'); add('review'); add('test');
     return L;
   }
@@ -247,7 +249,7 @@ export function buildUnitLesson(state, course, lessonId, opts = {}) {
   const fromGloss = (t, e) => ({ t, en: X.splitGloss(e).en, tr: X.splitGloss(e).tr, lvl: levelIndex(unit.level) });
   // Speaking material: the unit's example sentences, grammar examples and dialogue lines; the words themselves if
   // nothing longer exists.
-  let speakable = isCorpus ? sentences.map(asSentence) : [...examples, ...course.grammar.filter(g => g.u === unit.n).flatMap(g => (g.examples || []).map(([t, e]) => fromGloss(t, e))),
+  let speakable = isCorpus ? sentences.filter(v => v.en?.[0]).map(asSentence) : [...examples, ...course.grammar.filter(g => g.u === unit.n).flatMap(g => (g.examples || []).map(([t, e]) => fromGloss(t, e))),
     ...(ix.dialogues.get(unit.n) || []).flatMap(d => d.lines.map(([, t, e]) => fromGloss(t, e)))];
   if (!speakable.length) speakable = words.map(v => ({ t: v.t, en: String(v.g).split(';')[0], tr: v.tr || null, lvl: levelIndex(v.lvl || unit.level) }));
 
@@ -288,7 +290,7 @@ export function buildUnitLesson(state, course, lessonId, opts = {}) {
       break;
     }
     case 'write': {
-      const src = shuffled(isCorpus ? sentences.map(asSentence) : speakable, rnd).slice(0, 8);
+      const src = shuffled(isCorpus ? sentences.filter(v => v.en?.[0]).map(asSentence) : speakable, rnd).slice(0, 8);
       const ex = src.map(s => X.sentenceExercise(course, s, 'translate', o));
       const lvl = levelIndex(unit.level);
       const fw = X.freeWriteExercise(course, lvl, rnd);

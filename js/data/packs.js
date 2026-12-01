@@ -68,7 +68,8 @@ function unitsFor(pack, base, prefix) {
   return chunkPack(pack).map((c, i) => ({
     n: base + i + 1, level: c.band, section: c.band, part: prefix.trim(), k: c.k, size: c.rows.length,
     title: `${prefix}${c.band} · Unit ${c.k}${c.keywords.length ? `: ${c.keywords.join(' · ')}` : ''}`,
-    goal: `Understand, say and write ${c.rows.length} real sentences at about ${c.band} difficulty (${BAND_TITLE[c.band].toLowerCase()}; automatic estimate).`,
+    goal: pack.part === 'Dictation' ? `Listen to ${c.rows.length} native-speaker recordings at about ${c.band} difficulty and write what you hear (the source has no English translations).`
+      : `Understand, say and write ${c.rows.length} real sentences at about ${c.band} difficulty (${BAND_TITLE[c.band].toLowerCase()}; automatic estimate).`,
     can: ['Recognise the meaning', 'Rebuild and recall each sentence', 'Hear, say and write it', ...(c.keywords.length ? [`Use ${c.keywords.join(', ')} in context`] : [])], corpus: true,
   }));
 }
@@ -128,9 +129,9 @@ export function vocabUnits(data, base) {
         title: `Core words ${band} · ${k + 1}: ${part.slice(0, 3).map(([r]) => r[0]).join(' · ')}`,
         goal: `Learn ${part.length} of the most frequent words in real ${band}-level text (frequency band is an automatic estimate).`,
         can: ['Recognise each word and its meaning', 'Understand it in a real sentence', 'Recall and write it'] });
-      for (const [[w, g, pos, b, freq, ex, exEn, lemma, tr], i] of part) {
+      for (const [[w, g, pos, b, freq, ex, exEn, lemma, tr, au], i] of part) {
         vocab.push({ id: `cw${i}`, t: w, g, pos: pos || 'word', cat: `core words ${b}`, u: n, lvl: b, freq,
-          ex: ex ? [ex, exEn] : null, lemma: lemma || null, src: data.credit || 'Wiktionary (CC BY-SA)', ...(tr ? { tr } : {}) });
+          ex: ex ? [ex, exEn] : null, lemma: lemma || null, src: data.credit || 'Wiktionary (CC BY-SA)', ...(tr ? { tr } : {}), ...(au ? { audio: au } : {}) });
       }
     }
   }

@@ -49,3 +49,15 @@ Two AI assistants work on LanguageForge at the same time. To avoid overwriting e
 - New content the views now show without changes: “Core words” units (frequency-ranked words with Wiktionary /
   PanLex meanings and example sentences, from `data/vocab/<id>.json` via `js/data/packs.js`) and “Listening” units
   (FLEURS native recordings, `data/packs/lis_<id>.json`, audio in `data/audio/fleurs/`).
+
+### Hand-over (Claude, 2026-12-01): js/views/lesson.js word-card audio
+- `js/views/lesson.js` line ~70: the play button on a word/sentence card now takes its URL from `audioUrlOf(v)`
+  (`js/core/exercises.js`) instead of always building a Tatoeba URL. Local recordings (FLEURS clips in
+  `data/audio/fleurs/`, Lingua Libre words in `data/audio/ll/`) were getting broken Tatoeba links before. The
+  credit line also shows the source (`v.audio[3]`) when there is one.
+- `js/core/exercises.js` `vocabExercise`: core words that carry a native Lingua Libre recording play it in
+  “What does this mean?”, “Type the meaning” and “Type what you hear”. It is never attached to “Write in …”,
+  where the play button would give the answer away. No runner change was needed (`ex.audioUrl` path).
+- `js/views/lesson.js` intro card: a sentence without English (OpenSLR “Dictation” units) shows “Listen, then write
+  what you hear” instead of an empty meaning line. Dictation units get only learn / listen / audio / review / test
+  lessons (`js/core/lessons.js`), and every exercise on them is “Type what you hear” (`js/core/exercises.js`).

@@ -224,3 +224,44 @@ The core-vocabulary builder also gained quality filters: letter-name, initialism
 or dropped; Wiktionary link markup is cleaned; names are judged by mid-sentence capitalisation; and dictionary
 top-up words must use only letters found in the language’s own texts, which removes phonetic transcriptions and
 rare-script glosses. Some typos from older dictionaries in PanLex (seen in Shona) remain.
+
+## Closing reading and listening gaps (2026-12-01, later)
+
+**Southern Quechua and Cantonese now have real B1–C1 text.** `flo_quy` (Ayacucho, the Southern Quechua of the `qu`
+course) and `flo_yue` add about 2,000 professionally translated FLORES-200 sentences each. Quechua had 535 real
+sentences before, and Cantonese had 649 at B2–C1.
+
+**Arabic varieties: built and measured, not shipped (owner's decision pending).** On 30 November the owner chose to
+write the Arabic dialects as courses rather than use FLORES dialect text. FLORES packs for MSA, Egyptian, Iraqi,
+Tunisian, South and North Levantine and Moroccan, plus NLLB-Seed Egyptian, were built and checked but are not in the
+app. Measurements, for that decision:
+- FLORES Najdi: 67% of lines are identical to the MSA line, so it is unusable as Najdi.
+- NLLB-Seed Moroccan: 1% of sentences contain Darija markers (ديال, دابا, بزاف, غادي…) and 39% contain MSA markers,
+  so it is MSA.
+- The other dialect sets differ from MSA in 31% (Iraqi) to 63% (Moroccan) of words per sentence. FLORES Moroccan
+  has 60% Darija markers and 2% MSA markers; Egyptian (FLORES and Seed) has about 50% Egyptian markers. They are
+  formal written news and encyclopaedia text. Adding them would give each course 80 B1–C1 reading units and raise its
+  core words (for example Moroccan 67 → 3,425).
+
+**Dictation (native read speech, transcript only).** `scripts/listening/build_openslr.py` takes 60 clips each from
+Google’s crowdsourced OpenSLR corpora (CC BY-SA 4.0): Sesotho and Setswana (SLR32), Sinhala (SLR30), Sundanese (SLR44)
+and Basque (SLR76). Clips are spread across speakers. The SLR32 corpora mix in English prompts, so a sentence is kept
+only if more of its words are found in the language’s FLORES text than in English. These sources have no English
+translations, so nothing is invented: the rows carry `en: []`. The exercise engine treats them as “Type what you
+hear” only, keeps them out of translation, speaking-prompt and placement pools, and gives their units only
+learn / listen / audio / review / test lessons (`js/core/exercises.js`, `lessons.js`, `session.js`, `diagnostic.js`).
+
+**Native word recordings.** `scripts/listening/build_lingualibre.py` matches Lingua Libre recordings on Wikimedia Commons
+(per-file CC0 / CC BY / CC BY-SA, checked on Commons) to core words. It downloads Commons’ transcoded MP3s one at a time
+and backs off on HTTP 429, as Wikimedia asks. Core words with a recording play it in “What does this mean?”,
+“Type the meaning” and “Type what you hear”, but never in “Write in …”, where it would give the answer away.
+
+**Nigerian Pidgin** gained the UD_Naija-NSC spoken corpus (see the vocabulary section).
+
+**Still missing (honest list).** About 65 courses still have no native sentence-level listening: most Arabic
+dialects, Latin, Ancient Greek, Sanskrit, the Caribbean and Atlantic creoles, Frisian, Low German, Yiddish, Kurmanji,
+Tatar, Bashkir, Turkmen, Uyghur, Scottish Gaelic, Breton, Albanian, Tigrinya, Malagasy, Kinyarwanda, Kirundi, Quechua,
+Guarani, Nahuatl, the Pacific languages and others. The largest open source that would cover many of them is Mozilla
+Common Voice (CC0). Its downloads now need an account and acceptance of its terms, so getting it is a decision for the
+project owner. Learners in those courses get device text-to-speech where a voice exists, and word recordings where
+Lingua Libre has them.

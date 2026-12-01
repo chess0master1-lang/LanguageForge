@@ -15,7 +15,7 @@ for p in idx['packs']:
     i = iso.get(p['code'], {})
     out.append({'code': p['code'], 'name': p['name'], 'script': p['script'], 'dir': p['dir'], 'n': p['selected'], 'total': p['totalPairs'], 'audio': p['audioCount'], 'bands': p['bands'], 'p1': i.get('part1', ''), 'type': i.get('type', ''), 'scope': i.get('scope', '')})
 flo = []
-for fname, label, src in (('flores-index.json', 'FLORES reading', 'flores'), ('seed-index.json', 'Wikipedia reading', 'seed'), ('listen-index.json', 'FLEURS listening', 'fleurs'), ('corpus-index.json', 'Spoken corpus', 'ud')):
+for fname, label, src in (('flores-index.json', 'FLORES reading', 'flores'), ('seed-index.json', 'Wikipedia reading', 'seed'), ('listen-index.json', 'FLEURS listening', 'fleurs'), ('corpus-index.json', 'Spoken corpus', 'ud'), ('dictation-index.json', 'Dictation', 'openslr')):
     try:
         fidx = json.load(open(f'data/packs/{fname}', encoding='utf8'))
     except FileNotFoundError:

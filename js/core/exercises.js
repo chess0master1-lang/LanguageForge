@@ -49,7 +49,7 @@ export const srcLine = src => (/·|CC BY|CC0|Wiktionary|PanLex/.test(src) ? src 
 // Sentence audio: Tatoeba recordings by id, or bundled files (FLEURS native-speaker readings, data/audio/…).
 const localAudio = v => typeof v?.audio?.[0] === 'string' && v.audio[0].startsWith('data/');
 export const audioUrlOf = v => (v?.audio ? (localAudio(v) ? v.audio[0] : `https://tatoeba.org/audio/download/${v.audio[0]}`) : null);
-const audioCredit = v => (v?.audio ? (localAudio(v) ? `Native audio: ${v.audio[1]} · ${v.audio[2]} · FLEURS (Google)` : `Native audio: ${v.audio[1]} · ${v.audio[2]} · via Tatoeba`) : null);
+const audioCredit = v => (v?.audio ? (localAudio(v) ? `Native audio: ${v.audio[1]} · ${v.audio[2]} · ${v.audio[3] || 'FLEURS (Google)'}` : `Native audio: ${v.audio[1]} · ${v.audio[2]} · via Tatoeba`) : null);
 
 export function sentTokens(course, text) {
   if (course.charTokens) {
@@ -90,8 +90,10 @@ function sentenceExercise2(course, v, card, stage, { rnd = Math.random, tts = fa
   const morph = fmtMorph(v.morph);
   const base = { courseId: course.id, level: lvl(v.lvl), cardId: cardId(course.id, 'v', v.id), cardKind: 'v', cardRef: v.id, item: v, audioUrl: audioUrlOf(v), credit: audioCredit(v) || (v.src ? `Source: ${srcLine(v.src)}` : null), explain: `Translation${v.en.length > 1 ? 's' : ''}: ${v.en.join(' · ')}${v.alts?.length ? ` — also accepted: ${v.alts.join(' / ')}` : ''}${morph ? ` · Word structure: ${morph}` : ''}` };
   const hasAudio = !!base.audioUrl || tts;
+  // Dictation-only sentences (native recordings whose source has no English translation): listening practice only.
+  if (!v.en?.[0]) return base.audioUrl ? { ...base, explain: 'The source has no English translation for this recording: listen and write what you hear.', type: 'listen', skill: 'listening', input: 'text', prompt: null, audio: v.t, autoplay: true, instruction: 'Type what you hear', answer: [v.t, ...(v.alts || [])], mode: 'target' } : null;
   const toks = sentTokens(course, v.t);
-  const distract = pickDistractors(course.vocab, v, rnd, 3, { text: x => x.en?.[0] ?? x.g, tiers: [x => x.sentence && x.lvl === v.lvl, x => x.sentence] });
+  const distract = pickDistractors(course.vocab, v, rnd, 3, { text: x => x.en?.[0] ?? x.g, tiers: [x => x.sentence && x.en?.[0] && x.lvl === v.lvl, x => x.sentence && x.en?.[0]] });
   let type = forceType;
   if (!type || ['recognize', 'cloze'].includes(type) && toks.length < 3) {
     const opts = stage === 0 ? ['choose'] : stage === 1 ? [toks.length >= 3 && toks.length <= 12 ? 'order' : 'choosetl', 'choosetl']
@@ -134,13 +136,15 @@ export function vocabExercise(course, v, card, { rnd = Math.random, tts = false,
   const base = { courseId: course.id, level: lvl(v.lvl), cardId: cardId(course.id, 'v', v.id), cardKind: 'v', cardRef: v.id, item: v, explain: v.note || '' };
   const distract = pickDistractors(course.vocab, v, rnd, 3, { tiers: [x => !x.sentence && x.pos === v.pos, x => !x.sentence] });
   const exHas = v.ex && v.ex[0] && v.ex[0].includes(v.t.replace(/^(el|la|los|las|le|l'|un|una|il|lo|o|a) /, ''));
+  const native = localAudio(v) ? audioUrlOf(v) : null;   // e.g. Lingua Libre word recordings (core words)
+  const heard = native ? { audioUrl: native, credit: audioCredit(v) } : {};   // only where hearing the word does not give the answer away
   let type = forceType;
   if (!type) {
     if (stage === 0) type = 'choose';
     else if (stage === 1) type = rnd() < 0.5 ? 'recall' : 'recognize';
     else {
       const opts = ['recall', 'recall', 'recognize'];
-      if (tts) opts.push('listen');
+      if (tts || native) opts.push('listen');
       if (exHas) opts.push('cloze');
       type = opts[Math.floor(rnd() * opts.length)];
     }
@@ -148,16 +152,16 @@ export function vocabExercise(course, v, card, { rnd = Math.random, tts = false,
   switch (type) {
     case 'choose': {
       const choices = shuffle([v, ...distract], rnd).map(x => x.g);
-      return { ...base, type, skill: 'vocabulary', input: 'choice', prompt: v.t, promptTl: true, sub: v.tr, choices, answer: [v.g], mode: 'gloss', audio: v.t, instruction: 'What does this mean?' };
+      return { ...base, type, skill: 'vocabulary', input: 'choice', prompt: v.t, promptTl: true, sub: v.tr, choices, answer: [v.g], mode: 'gloss', audio: v.t, instruction: 'What does this mean?', ...heard };
     }
     case 'recall': {
       const hint = stage <= 1 ? hintFor(v.t) : null;
       return { ...base, type, skill: 'vocabulary', skill2: 'writing', input: 'text', prompt: v.g, instruction: `Write in ${course.name}`, hint, answer: targetAnswers(v), mode: 'target', audioAfter: v.t };
     }
     case 'recognize':
-      return { ...base, type, skill: 'vocabulary', skill2: 'reading', input: 'text', prompt: v.t, promptTl: true, sub: stage <= 1 ? v.tr : null, instruction: 'Type the meaning in English', answer: [v.g], mode: 'gloss', audio: v.t };
+      return { ...base, type, skill: 'vocabulary', skill2: 'reading', input: 'text', prompt: v.t, promptTl: true, sub: stage <= 1 ? v.tr : null, instruction: 'Type the meaning in English', answer: [v.g], mode: 'gloss', audio: v.t, ...heard };
     case 'listen':
-      return { ...base, type, skill: 'listening', input: 'text', prompt: null, audio: v.t, autoplay: true, instruction: 'Type what you hear', answer: targetAnswers(v), mode: 'target', reveal: v.g };
+      return { ...base, type, skill: 'listening', input: 'text', prompt: null, audio: v.t, autoplay: true, instruction: 'Type what you hear', answer: targetAnswers(v), mode: 'target', reveal: v.g, ...heard };
     case 'cloze': {
       const word = v.t.replace(/^(el|la|los|las|le|l'|un|una|il|lo|o|a) /, '');
       return { ...base, type, skill: 'vocabulary', skill2: 'grammar', input: 'text', prompt: v.ex[0].replace(word, '_____'), promptTl: true, sub: v.ex[1], instruction: 'Fill in the blank', answer: [word], mode: 'target' };
@@ -194,7 +198,7 @@ export function sentencePool(course) {
   const L = l => (l ? lvl(l) : null);
   const push = (t, g, src, level) => { if (!t || !g) return; const { tr, en } = splitGloss(g); out.push({ t, en, tr, src, lvl: L(level) }); };
   course.vocab.forEach(v => v.ex && push(v.ex[0], v.ex[1], 'vocab', v.lvl));
-  course.vocab.forEach(v => v.sentence && out.push({ t: v.t, en: v.en[0], tr: null, src: 'tatoeba', alts: v.alts, audio: v.audio, lvl: L(v.lvl) }));
+  course.vocab.forEach(v => v.sentence && v.en?.[0] && out.push({ t: v.t, en: v.en[0], tr: null, src: 'tatoeba', alts: v.alts, audio: v.audio, lvl: L(v.lvl) }));
   course.grammar.forEach(g => (g.examples || []).forEach(([t, e]) => push(t, e, 'grammar', g.level)));
   course.dialogues.forEach(d => d.lines.forEach(([, t, e]) => push(t, e, 'dialogue', d.level)));
   course.texts.forEach(x => x.paras.forEach(([t, e]) => push(t, e, 'text', x.level)));

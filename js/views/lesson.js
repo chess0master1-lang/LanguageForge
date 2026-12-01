@@ -8,7 +8,7 @@ import { hasTTS, hasSR, speak } from '../core/speech.js';
 import { createRunner } from '../ui/runner.js';
 import { recorder, celebrate } from '../ui/record.js';
 import { SCRIPTS, joiningForms, drillGlyph } from '../data/scripts.js';
-import { fmtMorph, srcLine } from '../core/exercises.js';
+import { fmtMorph, srcLine, audioUrlOf } from '../core/exercises.js';
 import { streakState, MILESTONES, earnFreezes } from '../core/streak.js';
 import { buildUnitLesson, markLessonDone, buildJumpTest, markJump, JUMP_PASS } from '../core/lessons.js';
 import { mistakeItems, mistakeStats } from '../core/mistakes.js';
@@ -67,11 +67,11 @@ export default function lesson(el, [courseId, mode]) {
     introStart = Date.now();
     const page = html`<div class="page narrow">${header(b)}
       ${b.intro.kind === 'vocab' ? html`<div class="stack">${b.intro.items.map(v => html`<div class="intro-card">
-        <div class="row between"><span class="t">${tl(v.t, course)}</span>${v.audio || opts.tts ? html`<button class="btn ghost icon sm" data-say="${v.t}" data-url="${v.audio ? `https://tatoeba.org/audio/download/${v.audio[0]}` : ''}" aria-label="Play">${icon('volume', 18)}</button>` : ''}</div>
+        <div class="row between"><span class="t">${tl(v.t, course)}</span>${v.audio || opts.tts ? html`<button class="btn ghost icon sm" data-say="${v.t}" data-url="${audioUrlOf(v) || ''}" aria-label="Play">${icon('volume', 18)}</button>` : ''}</div>
         ${v.tr ? html`<div class="muted">${v.tr}</div>` : ''}
-        <div><strong>${v.sentence ? v.en.join(' · ') : v.g}</strong> ${v.sentence ? '' : html`<span class="tiny faint">${v.pos}${v.gen ? ` · ${v.gen}` : ''}${v.reg ? ` · ${v.reg}` : ''}</span>`}</div>
+        <div><strong>${v.sentence ? (v.en.join(' · ') || 'Listen, then write what you hear (no English translation in the source)') : v.g}</strong> ${v.sentence ? '' : html`<span class="tiny faint">${v.pos}${v.gen ? ` · ${v.gen}` : ''}${v.reg ? ` · ${v.reg}` : ''}</span>`}</div>
         ${b.intro.newWords?.[v.id]?.length ? html`<div class="tiny"><span class="tag">New</span> ${b.intro.lookup ? html`${b.intro.newWords[v.id].slice(0, 6).map(w => html`<button class="btn ghost sm" data-def="${w}" title="Look up in Wiktionary">${tl(w, course)}</button> `)}<span class="faint">tap a word for its dictionary entry</span><div class="def-out small" hidden></div>` : b.intro.newWords[v.id].slice(0, 4).map(w => tl(w, course)).reduce((acc, x, i) => i ? html`${acc}, ${x}` : x, '')}</div>` : ''}
-        ${v.audio ? html`<div class="tiny faint">Native audio: ${v.audio[1]} · ${v.audio[2]}</div>` : ''}
+        ${v.audio ? html`<div class="tiny faint">Native audio: ${v.audio[1]} · ${v.audio[2]}${v.audio[3] ? ` · ${v.audio[3]}` : ''}</div>` : ''}
         ${v.tatoeba ? html`<div class="tiny faint">Tatoeba #${v.tatoeba} · CC BY 2.0 FR</div>` : ''}${v.src ? html`<div class="tiny faint">${srcLine(v.src)}</div>` : ''}
         ${v.morph ? html`<details class="tiny"><summary class="faint">Word structure</summary>${fmtMorph(v.morph, 12)}</details>` : ''}
         ${v.ex ? html`<div class="small">${tl(v.ex[0], course)} <span class="muted">— ${v.ex[1]}</span></div>` : ''}

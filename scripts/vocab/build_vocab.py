@@ -176,7 +176,7 @@ def gloss_for(word, d):
     if len(word) <= 4:   # function words first: على “on” before the verb “to climb”
         FUNC = ('prep', 'postp', 'pron', 'conj', 'particle', 'det', 'article')
         lemma_entries.sort(key=lambda e: 0 if e[0] in FUNC else 1)
-    lemma_entries.sort(key=lambda e: 2 if SPELLING_OF.match(clean(e[1].split(' | ')[0])) else 1 if USAGE_NOTE.match(clean(e[1].split(' | ')[0])) or '(And not)' in e[1] else 0)
+    lemma_entries.sort(key=lambda e: 2 if SPELLING_OF.match(clean(e[1].split(' | ')[0])) and e[0] not in ('prep', 'postp', 'pron', 'conj', 'particle', 'det', 'article') else 1 if USAGE_NOTE.match(clean(e[1].split(' | ')[0])) or '(And not)' in e[1] else 0)
     form_entries = [e for e in entries if e[2] and not all(MISSPELL.match(clean(g)) for g in e[1].split(' | '))]
     # one meaning per part of speech first (so على gives “on” as well as the verb), then further senses
     glosses, seen_pos = [], set()
@@ -200,7 +200,11 @@ def gloss_for(word, d):
             # one inflection → name it; several (e.g. Hindi है = 2nd and 3rd person) → don't single one out
             what = fg[0] if len(set(fg)) == 1 else 'a form of'
             note = f'{what} — {lemma}: {lg}'
-            glosses = [glosses[0], 'also ' + note] if glosses else [note]   # e.g. Russian том: “volume; also a form of тот”
+            FUNC_POS = ('prep', 'postp', 'pron', 'conj', 'particle', 'det', 'article')
+            if glosses and len(word) <= 4 and form_entries[0][0] in FUNC_POS and lemma_entries and lemma_entries[0][0] not in FUNC_POS:
+                glosses = [note, 'also ' + glosses[0]]   # short function word first: Darija ديال “of” before a rare noun sense
+            else:
+                glosses = [glosses[0], 'also ' + note] if glosses else [note]   # e.g. Russian том: “volume; also a form of тот”
         elif not glosses: glosses = fg[:1]
         if not lemma_entries: pos = form_entries[0][0]
     if not glosses: return None
@@ -277,7 +281,7 @@ def main():
                         mid[lt] += 1
                         if t[:1].isupper() and t[:1] != t[:1].lower(): upper[lt] += 1
                     # keep the shortest sentence (by characters) as the example, preferring 20–90 characters
-                    score = abs(len(text) - 45) + (0 if 12 <= len(text) <= 120 else 200)
+                    score = abs(len(text) - 45) + (0 if 12 <= len(text) <= 120 else 200) + (0 if en else 1000)   # dictation rows have no English
                     if lt not in ex or score < ex[lt][0]: ex[lt] = (score, text, '; '.join(en)[:160])
         for (label, w), (t, en) in EXAMPLES.items():
             if not label and w not in ex: ex[w] = (999, t, en)
@@ -328,6 +332,11 @@ def main():
         for i, row in enumerate(words):
             row.insert(3, next(b for lim, b in BANDS if i < lim))
             row.append(ROMAN.get(row[0], ''))
+        # native word recordings (scripts/listening/build_lingualibre.py): [path, speaker, licence, source] as a 10th field
+        amap_path = os.path.join('data', 'audio', 'll', cid + '.json')
+        amap = json.load(open(amap_path, encoding='utf-8')) if os.path.exists(amap_path) else {}
+        if amap:
+            for row in words: row.append(amap.get(row[0]))
         srcs = {'Wiktionary': {'short': 'CC BY-SA 4.0', 'source': 'English Wiktionary (entries and translation tables, via kaikki.org / wiktextract)', 'license': 'Wiktionary text CC BY-SA 4.0 and GFDL'},
                 'PanLex': {'short': 'CC0', 'source': 'PanLex (Hugging Face mirror cointegrated/panlex-meanings)', 'license': 'PanLex data CC0 1.0 as published in its snapshots'},
                 AUTHORED['name']: AUTHORED, **({extra['name']: extra} if extra else {})}
@@ -337,7 +346,7 @@ def main():
                             + ['example sentences keep their pack licences (Tatoeba CC BY 2.0 FR, FLORES-200 / NLLB-Seed / UD CC BY-SA 4.0)'])
         if cid in FALLBACK: source += f'; some longer words carry a labelled meaning from {FALLBACK[cid][1]} Wiktionary'
         out = {'id': cid, 'source': source, 'license': license, 'credit': credit,
-               'fields': ['word', 'gloss', 'pos', 'band', 'freq (0 = ranked by dictionary, not corpus)', 'example', 'exampleEn', 'lemma', 'romanisation'], 'words': words}
+               'fields': ['word', 'gloss', 'pos', 'band', 'freq (0 = ranked by dictionary, not corpus)', 'example', 'exampleEn', 'lemma', 'romanisation'] + (['audio [path, speaker, licence, source]'] if amap else []), 'words': words}
         write_json(os.path.join(out_dir, cid + '.json'), out)
         index.append({'id': cid, 'n': len(words), 'corpus': corpus_words, 'dict': len(own), 'tokens': sum(freq.values())})
         print(cid, len(words), 'corpus', corpus_words, 'dict', len(own), flush=True)

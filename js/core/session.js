@@ -194,7 +194,7 @@ export function buildDailyLesson(state, course, minutes, { tts = false, sr = fal
   if (!textual) {
     const lvl = overall(cs.skills, course.framework).est;
     const sp = [];
-    const metSents = course.vocab.filter(v => v.sentence && state.cards[cardId(course.id, 'v', v.id)] && state.cards[cardId(course.id, 'v', v.id)].state !== 'new');
+    const metSents = course.vocab.filter(v => v.sentence && v.en?.[0] && state.cards[cardId(course.id, 'v', v.id)] && state.cards[cardId(course.id, 'v', v.id)].state !== 'new');
     const poolS = nearLevel(X.sentencePool(course).filter(s => s.t.split(/\s+/).length <= (lvl >= 3 ? 16 : 9)));
     const asS = v => ({ t: v.t, en: v.en?.[0] ?? v.g, alts: v.alts, audio: v.audio, tr: v.tr });
     const known = shuffle(metSents.length >= 3 ? metSents.map(asS) : poolS, rnd);

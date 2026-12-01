@@ -41,3 +41,21 @@ test('every built word list has glossed words with valid bands and adds Core wor
     assert.ok(lesson, `${id}: a lesson builds`);
   }
 });
+
+test('native word recordings play where they do not give the answer away', async () => {
+  const { vocabExercise } = await import('../js/core/exercises.js');
+  const data = { credit: 'Wiktionary (CC BY-SA 4.0)', words: [
+    ['etxe', 'house', 'noun', 'A1', 10, '', '', '', '', ['data/audio/ll/eu/0.mp3', 'Speaker', 'CC BY-SA 4.0', 'Lingua Libre (Wikimedia Commons)']],
+    ['ur', 'water', 'noun', 'A1', 9, '', '', '', ''], ['su', 'fire', 'noun', 'A1', 8, '', '', '', ''], ['lur', 'earth', 'noun', 'A1', 7, '', '', '', '']] };
+  const { vocab } = vocabUnits(data, 300);
+  const v = vocab[0];
+  assert.deepEqual(v.audio?.[0], 'data/audio/ll/eu/0.mp3', 'audio carried onto the word');
+  assert.ok(!vocab[1].audio, 'no audio field without a recording');
+  const course = { id: 'eu', name: 'Basque', vocab };
+  for (const type of ['choose', 'recognize', 'listen']) {
+    const ex = vocabExercise(course, v, null, { forceType: type });
+    assert.equal(ex.audioUrl, 'data/audio/ll/eu/0.mp3', `${type}: native recording`);
+    assert.match(ex.credit, /Lingua Libre/, `${type}: credited`);
+  }
+  assert.ok(!vocabExercise(course, v, null, { forceType: 'recall' }).audioUrl, 'recall: no play button that would give the answer away');
+});
