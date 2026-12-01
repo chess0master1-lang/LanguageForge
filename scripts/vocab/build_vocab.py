@@ -375,7 +375,8 @@ def main():
             if sfreq[w] >= 3 and with_name[w] >= 0.9 * sfreq[w]: continue   # Arabic سامي, Hebrew תום, Thai ทอม: Tatoeba names
             if corpus_script and corpus_script != 'LATIN' and script_of(w) == 'LATIN': continue   # English “mouse” inside Arabic text
             if not seg and len(w) < 2 and not w.isalpha(): continue
-            if seg and w.isascii(): continue   # Latin letters inside Chinese / Japanese / Thai text are not words of the language
+            if seg and w.isascii(): continue
+            if cid in ('th', 'km') and len(w) == 1 and w not in {'ณ'}: continue   # a lone Thai/Khmer consonant is a segmentation fragment   # Latin letters inside Chinese / Japanese / Thai text are not words of the language
             # own dictionary first; a related language’s labelled entry only for longer words (short function words are false friends)
             g = gloss_for(w, own) or (gloss_for(w, d) if cid in FALLBACK and len(w) >= 4 else None)
             if not g: continue
