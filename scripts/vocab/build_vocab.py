@@ -87,7 +87,8 @@ FALLBACK = {'bho': ('hi', 'Hindi'), 'mai': ('hi', 'Hindi'), 'pnb': ('ur', 'Urdu'
             'acm': ('arb', 'MSA'), 'ars': ('arb', 'MSA'), 'acw': ('arb', 'MSA'), 'apd': ('arb', 'MSA'), 'ayl': ('arb', 'MSA'),
             'afb': ('arb', 'MSA'), 'ajp': ('arb', 'MSA'), 'apc': ('arb', 'MSA'), 'aeb': ('arb', 'MSA'), 'ary': ('arb', 'MSA'), 'arz': ('arb', 'MSA'),
             'hyw': ('hy', 'Eastern Armenian'), 'nno': ('nb', 'Bokmål'), 'scn': ('it', 'Italian'), 'vec': ('it', 'Italian'),
-            'fur': ('it', 'Italian'), 'sc': ('it', 'Italian'), 'ast': ('es', 'Spanish')}
+            'fur': ('it', 'Italian'), 'sc': ('it', 'Italian'), 'ast': ('es', 'Spanish'),
+            'min': ('id', 'Indonesian'), 'gcf': ('fr', 'French'), 'mfe': ('fr', 'French'), 'kea': ('pt', 'Portuguese'), 'war': ('tl', 'Tagalog')}
 DICT_TARGET = 5000   # courses with fewer corpus words are topped up with their own dictionary headwords to this size
 CONTENT_POS = {'noun', 'verb', 'adj', 'adv', 'pron', 'prep', 'conj', 'num', 'intj', 'particle', 'postp', 'det', 'phrase'}
 EN_STOP = {'to', 'a', 'an', 'the', 'of', 'or', 'and', 'in', 'on', 'one', 'who', 'that', 'which', 'with', 'for', 'be', 'is', 'it',
@@ -251,7 +252,8 @@ def main():
             if unicodedata.category(w[0])[0] == 'M': continue          # a bare vowel sign or tone mark (Burmese း)
             if not seg and mid[w] and upper[w] > 0.6 * mid[w]: continue   # mostly capitalised mid-sentence → a name
             if not seg and len(w) < 2 and not w.isalpha(): continue
-            g = gloss_for(w, d)
+            # own dictionary first; a related language’s labelled entry only for longer words (short function words are false friends)
+            g = gloss_for(w, own) or (gloss_for(w, d) if cid in FALLBACK and len(w) >= 4 else None)
             if not g: continue
             gloss, pos, lemma = g
             if ABBREV.match(gloss) or (seg and len(w) == 1 and pos in ('', 'letter')): continue
