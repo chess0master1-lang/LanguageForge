@@ -1,0 +1,43 @@
+// Core vocabulary: frequency-ranked words with Wiktionary meanings and real example sentences (data/vocab/*.json).
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync, existsSync } from 'node:fs';
+import { setPackFetcher, ensureCourse, vocabUnits } from '../js/data/packs.js';
+import { COURSES } from '../js/data/courses/index.js';
+import { defaultState } from '../js/core/store.js';
+import { ensureCourse as ensureStudy } from '../js/core/learner.js';
+import { buildDailyLesson } from '../js/core/session.js';
+
+setPackFetcher(async path => JSON.parse(readFileSync(new URL('../' + path, import.meta.url), 'utf8')));
+const INDEX = existsSync(new URL('../data/vocab/index.json', import.meta.url))
+  ? JSON.parse(readFileSync(new URL('../data/vocab/index.json', import.meta.url), 'utf8')) : [];
+
+test('vocabUnits groups words into banded units with examples', () => {
+  const data = { words: [['casa', 'house', 'noun', 'A1', 9, 'Mi casa es tuya.', 'My house is yours.', ''], ['perro', 'dog', 'noun', 'A1', 5, '', '', ''], ['empero', 'however', 'adv', 'C1', 2, '', '', '']] };
+  const { units, vocab } = vocabUnits(data, 300);
+  assert.equal(units.length, 2);
+  assert.deepEqual(units.map(u => u.level), ['A1', 'C1']);
+  assert.equal(vocab[0].u, 301);
+  assert.deepEqual(vocab[0].ex, ['Mi casa es tuya.', 'My house is yours.']);
+  assert.equal(vocab[1].ex, null);
+});
+
+test('every built word list has glossed words with valid bands and adds Core words units to its course', async () => {
+  assert.ok(INDEX.length >= 150, `expected word lists for most courses, found ${INDEX.length}`);
+  for (const { id } of INDEX) {
+    const data = JSON.parse(readFileSync(new URL(`../data/vocab/${id}.json`, import.meta.url), 'utf8'));
+    for (const r of data.words.slice(0, 50)) {
+      assert.ok(r[0] && r[1], `${id}: word and gloss`);
+      assert.ok(['A1', 'A2', 'B1', 'B2', 'C1'].includes(r[3]), `${id}: band ${r[3]}`);
+    }
+  }
+  for (const id of ['es', 'hi', 'sw', 'zh'].filter(id => INDEX.some(x => x.id === id))) {
+    const course = await ensureCourse(id);
+    assert.ok(course.units.some(u => u.part === 'Core words'), `${id}: core word units`);
+    const state = defaultState();
+    ensureStudy(state, course.id, { level: 'A1' });
+    state.profile.active = course.id;
+    const lesson = buildDailyLesson(state, course, 10);
+    assert.ok(lesson, `${id}: a lesson builds`);
+  }
+});

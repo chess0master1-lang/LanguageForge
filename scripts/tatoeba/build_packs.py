@@ -21,7 +21,8 @@ os.makedirs(OUT, exist_ok=True)
 CHAR_LANGS = {'cmn', 'yue', 'wuu', 'lzh', 'jpn', 'tha', 'lao', 'khm', 'mya', 'bod', 'hak', 'nan', 'gan', 'hsn', 'cjy', 'dzo'}
 BANDS = ['A1', 'A2', 'B1', 'B2', 'C1']
 QUOTA = {'A1': 900, 'A2': 900, 'B1': 900, 'B2': 800, 'C1': 500}
-WORD = re.compile(r"[\w'’-]+", re.UNICODE)
+# Letters plus combining marks (Devanagari matras, Thai vowels…), so words are not split at vowel signs.
+WORD = re.compile(r"(?:[^\W\d_]|[̀-ͯ҃-҉֑-ׇؐ-ًؚ-ٰٟۖ-ܑۭܰ-݊ऀ-ःऺ-ॏ॑-ॗॢॣঁ-ঃ়-ৗৢৣਁ-ਃ਼-ੑੰੱઁ-ઃ઼-્ଁ-ଃ଼-ୗஂா-்ௗఀ-ఄా-ౖಁ-ಃ಼-ೖഀ-ഃ഻-ൗඁ-ඃ්-ෟัิ-ฺ็-๎ັິ-ຼ່-ໍཱ༹༘༙༵༷-྄ါ-ှၖ-ၙ឴-៓ᩕ-᩿᷀-᷿‌‍⃐-⃿︠-︯'’-])+", re.UNICODE)
 
 names = {}
 with open(os.path.join(SRC, 'iso6393.tab'), encoding='utf8') as f:

@@ -1,0 +1,276 @@
+"""Build frequency-ranked core vocabulary for every course from the sentence packs already in the app.
+
+    python scripts/vocab/build_vocab.py <courses.json> <wiktionary-extract-dir> [out-dir=data/vocab] [translation-tables-dir] [panlex-dir]
+
+* courses.json — produced by scripts/vocab/courses.mjs: [{id, name, packs: [...], chars, known: [...]}, ...]
+* wiktionary-extract-dir — one <id>.tsv per course: headword \t pos \t gloss | gloss \t form-of lemmas
+  (streamed from the kaikki.org English-Wiktionary extract; Wiktionary text is CC BY-SA 4.0 / GFDL).
+
+For each course: count word frequencies in its real sentences (Tatoeba, FLORES-200, NLLB-Seed, scripture packs),
+drop numbers, names and words the authored course already teaches, look each word up in Wiktionary (following
+“form of” links to the lemma), and keep up to MAX_WORDS glossed words with the shortest real example sentence and
+its English translation. Bands are estimates from frequency rank. Nothing is invented: words without a dictionary
+entry are left out rather than guessed.
+"""
+import json, os, re, sys, unicodedata
+from collections import Counter, defaultdict
+
+MAX_WORDS = 5000
+BANDS = [(500, 'A1'), (1200, 'A2'), (2500, 'B1'), (4000, 'B2'), (10 ** 9, 'C1')]
+SEG_LANGS = {'zh', 'yue', 'ja', 'nan', 'th', 'lo', 'km', 'my', 'bo', 'dz', 'lzh', 'wuu', 'hak'}
+
+
+def is_word_char(ch):
+    cat = unicodedata.category(ch)
+    return cat[0] in 'LM' or ch in "'’-‌‍"
+
+
+def word_tokens(text):
+    out, cur = [], []
+    for ch in text:
+        if is_word_char(ch): cur.append(ch)
+        elif cur: out.append(''.join(cur)); cur = []
+    if cur: out.append(''.join(cur))
+    return [t.strip("'’-") for t in out if t.strip("'’-")]
+
+
+def segment(text, heads, maxlen):
+    """Greedy longest match against dictionary headwords, for scripts written without spaces."""
+    out, i, n = [], 0, len(text)
+    while i < n:
+        ch = text[i]
+        if not unicodedata.category(ch)[0] in 'LM': i += 1; continue
+        for L in range(min(maxlen, n - i), 0, -1):
+            w = text[i:i + L]
+            if L == 1 or w in heads:
+                out.append(w); i += L; break
+    return out
+
+
+EXAMPLES = {}   # (label, headword) -> [example, English] from Wiktionary usage examples
+ROMAN = {}      # headword -> romanisation given in the translation tables
+
+
+def load_dict(path, label='', d=None):
+    """Load an extract. A label (e.g. 'Hindi') marks glosses taken from a related language's dictionary."""
+    d = d if d is not None else defaultdict(list)
+    if not os.path.exists(path): return d
+    with open(path, encoding='utf-8') as f:
+        for line in f:
+            p = line.rstrip('\n').split('\t')
+            if len(p) < 3: continue
+            w, pos, gl = p[0], p[1], p[2]
+            if label: gl = ' | '.join(f'({label}) {g}' for g in gl.split(' | '))
+            forms = p[3].split(',') if len(p) > 3 and p[3] else []
+            if len(p) > 4 and ' ⟶ ' in p[4] and (label, w) not in EXAMPLES: EXAMPLES[(label, w)] = p[4].split(' ⟶ ', 1)
+            if len(p) > 5 and p[5] and not label: ROMAN.setdefault(w, p[5])
+            d[w].append((pos, gl, forms))
+            # aliases (marked with a 4th field) are used only when the exact headword has no entry of its own
+            bare = strip_vowel_marks(w)                 # unvocalised Arabic/Hebrew text matches vocalised headwords as an equal
+            if bare and bare != w: d[bare].append((pos, gl, forms))
+            alias = {w.lower()} - {w, bare}
+            if w[:1] == '-' and len(w) > 2: alias.add(w.lstrip('-'))   # verb stems listed as -root
+            for a in alias:
+                if a: d[a].append((pos, gl, forms, 'alias'))
+    return d
+
+
+VOWEL_MARKS = re.compile('[֑-ׇً-ْٰۡܰ-݊]')   # Hebrew niqqud, Arabic/Syriac harakat
+
+
+def strip_vowel_marks(w):
+    return VOWEL_MARKS.sub('', w)
+
+
+# Related-language dictionaries used (and labelled) when a course’s own Wiktionary coverage is thin.
+FALLBACK = {'bho': ('hi', 'Hindi'), 'mai': ('hi', 'Hindi'), 'pnb': ('ur', 'Urdu'), 'yue': ('zh', 'Mandarin'), 'nan': ('zh', 'Mandarin'),
+            'acm': ('arb', 'MSA'), 'ars': ('arb', 'MSA'), 'acw': ('arb', 'MSA'), 'apd': ('arb', 'MSA'), 'ayl': ('arb', 'MSA'),
+            'afb': ('arb', 'MSA'), 'ajp': ('arb', 'MSA'), 'apc': ('arb', 'MSA'), 'aeb': ('arb', 'MSA'), 'ary': ('arb', 'MSA'), 'arz': ('arb', 'MSA'),
+            'hyw': ('hy', 'Eastern Armenian'), 'nno': ('nb', 'Bokmål'), 'scn': ('it', 'Italian'), 'vec': ('it', 'Italian'),
+            'fur': ('it', 'Italian'), 'sc': ('it', 'Italian'), 'ast': ('es', 'Spanish')}
+DICT_TARGET = 5000   # courses with fewer corpus words are topped up with their own dictionary headwords to this size
+CONTENT_POS = {'noun', 'verb', 'adj', 'adv', 'pron', 'prep', 'conj', 'num', 'intj', 'particle', 'postp', 'det', 'phrase'}
+EN_STOP = {'to', 'a', 'an', 'the', 'of', 'or', 'and', 'in', 'on', 'one', 'who', 'that', 'which', 'with', 'for', 'be', 'is', 'it',
+           'by', 'as', 'at', 'from', 'something', 'someone', 'used', 'form', 'plural', 'singular', 'alternative', 'spelling',
+           'obsolete', 'archaic', 'dialectal', 'any', 'some', 'person', 'thing', 'kind', 'type'}
+
+
+def english_ranks():
+    """Rank English words by frequency in the English side of the largest sentence packs."""
+    freq = Counter()
+    for code in ['spa', 'fra', 'deu', 'ita', 'por', 'rus', 'tur', 'jpn', 'nld', 'pol']:
+        p = os.path.join('data', 'packs', code + '.json')
+        if not os.path.exists(p): continue
+        for row in json.load(open(p, encoding='utf-8'))['s']:
+            for en in row[2]: freq.update(re.findall(r'[a-z]+', en.lower()))
+    return {w: i for i, (w, _) in enumerate(freq.most_common())}
+
+
+def gloss_rank(gloss, ranks):
+    """Lower = more basic meaning: the commonest content word of the first gloss, penalising long definitions."""
+    g = re.sub(r'\([^)]*\)', ' ', gloss.split(' | ')[0].split(';')[0]).lower()
+    words = [w for w in re.findall(r'[a-z]+', g) if w not in EN_STOP]
+    if not words: return None
+    return min(ranks.get(w, 10 ** 6) for w in words[:3]) + 400 * max(0, len(words) - 4)
+
+
+SKIP_POS = {'name', 'proper noun', 'character', 'symbol', 'punct', 'romanization', 'abbrev', 'suffix', 'prefix', 'infix', 'affix', 'interfix'}
+
+
+LETTER_NAME = re.compile(r'name of the [^)]*?(letter|character|digraph)|^(\([^)]*\) )?(the )?[a-z -]*letter\b', re.I)
+
+
+def clean(g):
+    g = re.sub(r'\[\[(?:[^\]|]*\|)?([^\]]*)\]\]', r'\1', g)          # [[target|text]] -> text
+    g = re.sub(r'\[\[[^\]]*$', '', g).replace(']]', '')               # a link cut off by truncation
+    g = g.replace('_((', ' (').replace('))', ')')                    # Swahili “class_((IX))” -> “class (IX)”
+    g = re.sub(r'\{\{[^}]*\}\}', '', g)
+    g = re.sub(r'^(\[[^\]]*\]\s*;?\s*)+', '', g)                         # leading usage tags like “[with prepositional]”
+    return re.sub(r'\s+', ' ', g).strip(' ;')
+
+
+def script_of(word):
+    for ch in word:
+        if unicodedata.category(ch)[0] == 'L':
+            name = unicodedata.name(ch, '')
+            return 'CJK' if name.startswith(('CJK', 'HIRAGANA', 'KATAKANA')) else name.split(' ')[0]
+    return ''
+
+
+USAGE_NOTE = re.compile(r'(only used|used|the \w+ (direct|indirect|subject|object)|the inanimate|indicates)\b', re.I)
+
+
+def gloss_for(word, d):
+    entries = d.get(word) or d.get(word.lower()) or []
+    exact = [e for e in entries if len(e) < 4]
+    entries = exact or entries                       # an exact headword beats a case-folded / unvocalised alias
+    entries = [e for e in entries if e[0] not in SKIP_POS and not LETTER_NAME.search(clean(e[1].split(' | ')[0]))]
+    if not entries: return None
+    lemma_entries = [e for e in entries if not e[2]]
+    # short function words (в, में, de…): rare noun senses such as abbreviations or onomatopoeia go last
+    if len(word) <= 3 and any(e[0] not in ('noun', 'name', '') for e in lemma_entries):
+        lemma_entries = [e for e in lemma_entries if e[0] not in ('noun', 'name', '')]
+    if len(word) <= 4:   # function words first: على “on” before the verb “to climb”
+        FUNC = ('prep', 'postp', 'pron', 'conj', 'particle', 'det', 'article')
+        lemma_entries.sort(key=lambda e: 0 if e[0] in FUNC else 1)
+    lemma_entries.sort(key=lambda e: 1 if USAGE_NOTE.match(clean(e[1].split(' | ')[0])) or '(And not)' in e[1] else 0)
+    form_entries = [e for e in entries if e[2]]
+    # one meaning per part of speech first (so على gives “on” as well as the verb), then further senses
+    glosses, seen_pos = [], set()
+    for rnd in (0, 1):
+        for e in lemma_entries:
+            gs = [clean(g) for g in e[1].split(' | ') if clean(g) and not LETTER_NAME.search(clean(g))]
+            gs.sort(key=lambda x: 1 if USAGE_NOTE.match(x) or '(And not)' in x else 0)   # meanings before usage notes
+            if not gs: continue
+            if rnd == 0 and e[0] not in seen_pos: seen_pos.add(e[0]); g = gs[0]
+            elif rnd == 1: g = next((x for x in gs if x not in glosses), None)
+            else: continue
+            if g and g.lower() not in {x.lower() for x in glosses}: glosses.append(g)
+    lemma, pos = None, (lemma_entries or entries)[0][0]
+    if form_entries:
+        lemma = form_entries[0][2][0]
+        base = [e for e in d.get(lemma, []) if len(e) < 4 and not e[2] and e[0] not in SKIP_POS] or \
+               [e for e in d.get(lemma, []) if not e[2] and e[0] not in SKIP_POS]
+        fg = [clean(g) for e in form_entries for g in e[1].split(' | ') if clean(g)]
+        if base:
+            lg = clean(base[0][1].split(' | ')[0])
+            # one inflection → name it; several (e.g. Hindi है = 2nd and 3rd person) → don't single one out
+            what = fg[0] if len(set(fg)) == 1 else 'a form of'
+            note = f'{what} — {lemma}: {lg}'
+            glosses = [glosses[0], 'also ' + note] if glosses else [note]   # e.g. Russian том: “volume; also a form of тот”
+        elif not glosses: glosses = fg[:1]
+        if not lemma_entries: pos = form_entries[0][0]
+    if not glosses: return None
+    text = '; '.join(glosses[:2])
+    if len(text) > 120: text = text[:117].rstrip() + '…'
+    return text, pos, lemma if not lemma_entries else None
+
+
+def main():
+    courses_path, wikt_dir = sys.argv[1], sys.argv[2]
+    out_dir = sys.argv[3] if len(sys.argv) > 3 else 'data/vocab'
+    trans_dir = sys.argv[4] if len(sys.argv) > 4 else None
+    panlex_dir = sys.argv[5] if len(sys.argv) > 5 else None   # PanLex (CC0) meanings joined to English, for thin languages
+    os.makedirs(out_dir, exist_ok=True)
+    courses = json.load(open(courses_path, encoding='utf-8'))
+    index = []
+    ranks = english_ranks()
+    for c in courses:
+        cid = c['id']
+        EXAMPLES.clear(); ROMAN.clear()
+        own = load_dict(os.path.join(wikt_dir, cid + '.tsv'))
+        if trans_dir: load_dict(os.path.join(trans_dir, cid + '.tsv'), '', own)   # English-Wiktionary translation tables
+        if panlex_dir: load_dict(os.path.join(panlex_dir, 'joined_' + cid + '.tsv'), '', own)
+        d = defaultdict(list, {k: list(v) for k, v in own.items()})
+        if cid in FALLBACK:
+            fb, label = FALLBACK[cid]
+            load_dict(os.path.join(wikt_dir, fb + '.tsv'), label, d)
+        seg =cid in SEG_LANGS or c.get('chars')
+        heads = set(d.keys()) if seg else None
+        maxlen = min(6, max((len(h) for h in heads), default=1)) if seg else 0
+        known = {k.lower() for k in c.get('known', [])}
+        freq, upper, mid, ex = Counter(), Counter(), Counter(), {}
+        for code in c['packs']:
+            p = os.path.join('data', 'packs', code + '.json')
+            if not os.path.exists(p): continue
+            pack = json.load(open(p, encoding='utf-8'))
+            for row in pack['s']:
+                text, en, band = row[1], row[2], row[3]
+                toks = segment(text, heads, maxlen) if seg else word_tokens(text)
+                for k, t in enumerate(toks):
+                    if any(ch.isdigit() for ch in t): continue
+                    lt = t if seg else t.lower()
+                    freq[lt] += 1
+                    if not seg and k > 0:
+                        mid[lt] += 1
+                        if t[:1].isupper() and t[:1] != t[:1].lower(): upper[lt] += 1
+                    # keep the shortest sentence (by characters) as the example, preferring 20–90 characters
+                    score = abs(len(text) - 45) + (0 if 12 <= len(text) <= 120 else 200)
+                    if lt not in ex or score < ex[lt][0]: ex[lt] = (score, text, '; '.join(en)[:160])
+        for (label, w), (t, en) in EXAMPLES.items():
+            if not label and w not in ex: ex[w] = (999, t, en)
+        words = []
+        for w, n in freq.most_common():
+            if len(words) >= MAX_WORDS: break
+            if n < 2 or w in known: continue
+            if not seg and mid[w] and upper[w] > 0.6 * mid[w]: continue   # mostly capitalised mid-sentence → a name
+            if not seg and len(w) < 2 and not w.isalpha(): continue
+            g = gloss_for(w, d)
+            if not g: continue
+            gloss, pos, lemma = g
+            words.append([w, gloss, pos, n, ex[w][1], ex[w][2], lemma or ''])
+        corpus_words = len(words)
+        if len(words) < DICT_TARGET:
+            # Top up with the language’s own dictionary headwords, most basic English meanings first (freq = 0).
+            have = {r[0] for r in words} | known
+            # the course's script, from its taught words or its corpus, so stray English/other-script entries are skipped
+            sample = list(known)[:300] or [w for w, _ in freq.most_common(300)] or list(own)[:300]
+            scripts = Counter(script_of(w) for w in sample if script_of(w))
+            main_script = scripts.most_common(1)[0][0] if scripts else ''
+            cand = []
+            for w, entries in own.items():
+                if w in have or ' ' in w or any(ch.isdigit() for ch in w) or (w != w.lower() and w.lower() in own): continue
+                if main_script and script_of(w) != main_script: continue
+                lemmas = [e for e in entries if not e[2] and (e[0] in CONTENT_POS or not e[0])]
+                if not lemmas: continue
+                r = gloss_rank(lemmas[0][1], ranks)
+                if r is not None: cand.append((r, w))
+            for r, w in sorted(cand)[:DICT_TARGET - len(words)]:
+                g = gloss_for(w, own)
+                if not g: continue
+                e = EXAMPLES.get(('', w))
+                words.append([w, g[0], g[1], 0, e[0] if e else '', e[1] if e else '', g[2] or ''])
+        for i, row in enumerate(words):
+            row.insert(3, next(b for lim, b in BANDS if i < lim))
+            row.append(ROMAN.get(row[0], ''))
+        out = {'id': cid, 'source': 'Word frequencies from the app’s sentence packs; meanings from English Wiktionary (entries and translation tables, via kaikki.org / wiktextract) and, for languages Wiktionary covers thinly, PanLex (Hugging Face mirror cointegrated/panlex-meanings)',
+               'license': 'Wiktionary text CC BY-SA 4.0 and GFDL; PanLex data CC0 1.0 as published in its snapshots; example sentences keep their pack licences (Tatoeba CC BY 2.0 FR, FLORES-200 / NLLB-Seed CC BY-SA 4.0)',
+               'fields': ['word', 'gloss', 'pos', 'band', 'freq (0 = ranked by dictionary, not corpus)', 'example', 'exampleEn', 'lemma', 'romanisation'], 'words': words}
+        with open(os.path.join(out_dir, cid + '.json'), 'w', encoding='utf-8') as f: json.dump(out, f, ensure_ascii=False, separators=(',', ':'))
+        index.append({'id': cid, 'n': len(words), 'corpus': corpus_words, 'dict': len(own), 'tokens': sum(freq.values())})
+        print(cid, len(words), 'corpus', corpus_words, 'dict', len(own), flush=True)
+    with open(os.path.join(out_dir, 'index.json'), 'w', encoding='utf-8') as f: json.dump(index, f, ensure_ascii=False)
+
+
+if __name__ == '__main__':
+    main()

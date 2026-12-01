@@ -19,7 +19,8 @@ from collections import Counter
 SRC, OUT, SPEC = sys.argv[1], sys.argv[2], sys.argv[3]
 os.makedirs(OUT, exist_ok=True)
 BANDS = ['A1', 'A2', 'B1', 'B2', 'C1']
-WORD = re.compile(r"[\w'’-]+", re.UNICODE)
+# Letters plus combining marks (Devanagari matras, Thai vowels…), so words are not split at vowel signs.
+WORD = re.compile(r"(?:[^\W\d_]|[̀-ͯ҃-҉֑-ׇؐ-ًؚ-ٰٟۖ-ܑۭܰ-݊ऀ-ःऺ-ॏ॑-ॗॢॣঁ-ঃ়-ৗৢৣਁ-ਃ਼-ੑੰੱઁ-ઃ઼-્ଁ-ଃ଼-ୗஂா-்ௗఀ-ఄా-ౖಁ-ಃ಼-ೖഀ-ഃ഻-ൗඁ-ඃ්-ෟัิ-ฺ็-๎ັິ-ຼ່-ໍཱ༹༘༙༵༷-྄ါ-ှၖ-ၙ឴-៓ᩕ-᩿᷀-᷿‌‍⃐-⃿︠-︯'’-])+", re.UNICODE)
 BASE = {'dev': 960_000_000, 'devtest': 960_001_000}
 
 

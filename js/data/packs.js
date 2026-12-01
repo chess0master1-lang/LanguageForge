@@ -107,6 +107,48 @@ export function buildCorpusCourse(cat, pack, meta = packByCode[pack.code] || {})
   });
 }
 
+// Core vocabulary (data/vocab/<id>.json, built by scripts/vocab/build_vocab.py): the most frequent words in the
+// course’s real sentences, each with an English-Wiktionary meaning and a real example sentence. Words the authored
+// course already teaches are left out, so these units extend it towards the several thousand words C1 needs.
+export const VOCAB_UNIT = 25;
+const vocabCache = new Map();
+export async function loadVocabData(id) {
+  if (!vocabCache.has(id)) vocabCache.set(id, fetcher(`data/vocab/${id}.json`).catch(() => null));
+  return vocabCache.get(id);
+}
+export function vocabUnits(data, base) {
+  const units = [], vocab = [];
+  const rows = data?.words || [];
+  for (const band of BANDS) {
+    const inBand = rows.map((r, i) => [r, i]).filter(([r]) => r[3] === band);
+    for (let k = 0; k * VOCAB_UNIT < inBand.length; k++) {
+      const part = inBand.slice(k * VOCAB_UNIT, (k + 1) * VOCAB_UNIT);
+      const n = base + units.length + 1;
+      units.push({ n, level: band, section: band, part: 'Core words', k: k + 1, size: part.length, corpus: true,
+        title: `Core words ${band} · ${k + 1}: ${part.slice(0, 3).map(([r]) => r[0]).join(' · ')}`,
+        goal: `Learn ${part.length} of the most frequent words in real ${band}-level text (frequency band is an automatic estimate).`,
+        can: ['Recognise each word and its meaning', 'Understand it in a real sentence', 'Recall and write it'] });
+      for (const [[w, g, pos, b, freq, ex, exEn, lemma, tr], i] of part) {
+        vocab.push({ id: `cw${i}`, t: w, g, pos: pos || 'word', cat: `core words ${b}`, u: n, lvl: b, freq,
+          ex: ex ? [ex, exEn] : null, lemma: lemma || null, src: 'Wiktionary (CC BY-SA)', ...(tr ? { tr } : {}) });
+      }
+    }
+  }
+  return { units, vocab };
+}
+async function addCoreWords(courseId, catId) {
+  const course = COURSES[courseId];
+  if (!course || course.coreWords) return;
+  const data = await loadVocabData(catId);
+  if (!data?.words?.length) return;
+  const have = new Set(course.vocab.filter(v => !v.sentence).map(v => String(v.t).toLowerCase()));
+  data.words = data.words.filter(r => !have.has(String(r[0]).toLowerCase()));
+  const base = Math.max(300, Math.ceil((Math.max(0, ...course.units.map(u => u.n)) + 1) / 100) * 100);
+  const { units, vocab } = vocabUnits(data, base);
+  COURSES[courseId] = extend(course, { units, vocab, sources: [{ title: 'Core vocabulary — English Wiktionary via kaikki.org', use: `${vocab.length.toLocaleString()} frequent words from the course’s real sentences, with Wiktionary meanings (CC BY-SA 4.0 / GFDL) and real example sentences.` }], meta: { coreWords: vocab.length } });
+  COURSES[courseId].coreWords = vocab.length;
+}
+
 /** Which pack (if any) belongs to a course or catalogue id. */
 export function packFor(id) {
   const cat = byId[id] || CATALOG.find(l => l.course === id);
@@ -117,7 +159,13 @@ const loaded = new Set();
 /** Make sure the course for `id` (catalogue or course id) exists, loading its pack if needed. */
 export async function ensureCourse(id) {
   const pf = packFor(id);
-  if (!pf || loaded.has(pf.cat.id)) return COURSES[pf?.cat.course || id] || null;
+  if (!pf) {
+    const cat = byId[id] || CATALOG.find(l => l.course === id);
+    const courseId = cat?.course || cat?.id || id;
+    if (cat && !loaded.has(cat.id) && COURSES[courseId]) { loaded.add(cat.id); await addCoreWords(courseId, cat.id); }
+    return COURSES[courseId] || null;
+  }
+  if (loaded.has(pf.cat.id)) return COURSES[pf.cat.course || id] || null;
   const pack = pf.code ? await loadPackData(pf.code) : null;
   const courseId = pf.cat.course || pf.cat.id;
   if (!pack) { /* authored course with scripture packs only */ }
@@ -134,6 +182,7 @@ export async function ensureCourse(id) {
       COURSES[courseId] = extend(COURSES[courseId], { units: unitsFor(xp, after, `${xp.part || 'Scripture readings'} `), vocab: sentenceEntries(xp, after), sources: [{ title: xp.source, use: xp.note || `${xp.s.length.toLocaleString()} verses (${xp.license}), aligned with English.` }] });
     } catch (e) { console.warn('extra pack failed', extra, e); }
   }
+  await addCoreWords(courseId, pf.cat.id);
   loaded.add(pf.cat.id);
   return COURSES[courseId];
 }

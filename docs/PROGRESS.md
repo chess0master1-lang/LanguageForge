@@ -186,3 +186,27 @@ What this does **not** do: C1 needs several thousand word families plus extensiv
 therefore still cannot be said to take a learner from zero to C1 on its own; the next priority is
 vocabulary breadth (frequency-ranked words drawn from the openly licensed corpora already in the app, with
 real example sentences) and listening material for the thin courses.
+
+## Core vocabulary for all 175 courses (2026-12-01)
+
+Every course now loads a **Core words** section after its authored units (`data/vocab/<id>.json`, built by
+`scripts/vocab/build_vocab.py`; loaded and turned into units by `js/data/packs.js`). Words are ranked by frequency in
+the course’s own real sentences (Tatoeba, FLORES-200, NLLB-Seed, scripture packs). Meanings come from English
+Wiktionary (entries plus translation tables, streamed from the kaikki.org wiktextract dump, CC BY-SA 4.0 / GFDL).
+For languages Wiktionary covers thinly, meanings come from PanLex (CC0 snapshot, Hugging Face mirror
+`cointegrated/panlex-meanings`; PanLex’s own licence page also mentions CC BY-NC-SA, so commercial use should be
+checked with PanLex). Each word has a real example sentence when the corpus or Wiktionary provides one, a lemma
+link for inflected forms, and a romanisation where the translation tables give one. Words the authored course
+already teaches are skipped. Courses short of corpus words are topped up to 5,000 with their own dictionary
+headwords, most basic meanings first (`freq = 0` in the data). Close relatives fill gaps only with labelled glosses
+(e.g. “(Hindi)” for Bhojpuri, “(MSA)” for Arabic dialects). Nothing is guessed: a word with no dictionary entry is
+left out.
+
+Measured: 702,355 glossed words across the 175 courses; median 4,981 per course; 116 courses ≥ 4,000, 147 ≥ 2,500.
+Still thin (< 1,000): Sudanese, Najdi, Libyan and Iraqi Arabic, Krio, Nigerian Pidgin, Xitsonga, Sepedi,
+Minangkabau, Antillean Creole and Hmong; Toki Pona needs none (its ~130-word lexicon is taught in full).
+
+Known limits: glosses are dictionary senses, not context-checked, so the first sense shown is sometimes a
+secondary one; frequency bands are automatic estimates; names in non-Latin scripts can slip through.
+Also fixed: the pack builders split Indic words at vowel signs (`[\w]` excludes combining marks); the word lists
+of the 39 affected Indic-script packs were recounted (`scripts/vocab/fix_pack_words.py`).
