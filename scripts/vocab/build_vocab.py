@@ -12,7 +12,7 @@ drop numbers, names and words the authored course already teaches, look each wor
 its English translation. Bands are estimates from frequency rank. Nothing is invented: words without a dictionary
 entry are left out rather than guessed.
 """
-import json, os, re, sys, unicodedata
+import json, os, re, sys, time, unicodedata
 from collections import Counter, defaultdict
 
 MAX_WORDS = 5000
@@ -49,6 +49,11 @@ def segment(text, heads, maxlen):
 
 EXAMPLES = {}   # (label, headword) -> [example, English] from Wiktionary usage examples
 ROMAN = {}      # headword -> romanisation given in the translation tables
+
+
+AUTSHUMATO = {'name': 'Autshumato', 'short': 'CC BY 2.5 ZA',
+              'source': 'Autshumato Multilingual Word and Phrase Translations (CTexT, North-West University, via SADiLaR)',
+              'license': 'Autshumato word lists CC BY 2.5 South Africa'}
 
 
 def load_dict(path, label='', d=None):
@@ -149,6 +154,8 @@ def script_of(word):
 
 
 ABBREV = re.compile(r'^(\([^)]*\) )?(initialism|abbreviation|acronym|clipping|contraction) of\b', re.I)
+MISSPELL = re.compile(r'^(\([^)]*\) )?((common |rare |deliberate )?misspelling of\b|n/a\b)', re.I)   # a misspelling is not a meaning to learn
+SPELLING_OF = re.compile(r'^(\([^)]*\) )?(obsolete|archaic|dated|nonstandard|alternative|rare|eye[- ]dialect) (spelling|form) of\b', re.I)
 USAGE_NOTE = re.compile(r'(only used|used|the \w+ (direct|indirect|subject|object)|the inanimate|indicates)\b', re.I)
 
 
@@ -166,14 +173,14 @@ def gloss_for(word, d):
     if len(word) <= 4:   # function words first: على “on” before the verb “to climb”
         FUNC = ('prep', 'postp', 'pron', 'conj', 'particle', 'det', 'article')
         lemma_entries.sort(key=lambda e: 0 if e[0] in FUNC else 1)
-    lemma_entries.sort(key=lambda e: 1 if USAGE_NOTE.match(clean(e[1].split(' | ')[0])) or '(And not)' in e[1] else 0)
-    form_entries = [e for e in entries if e[2]]
+    lemma_entries.sort(key=lambda e: 2 if SPELLING_OF.match(clean(e[1].split(' | ')[0])) else 1 if USAGE_NOTE.match(clean(e[1].split(' | ')[0])) or '(And not)' in e[1] else 0)
+    form_entries = [e for e in entries if e[2] and not all(MISSPELL.match(clean(g)) for g in e[1].split(' | '))]
     # one meaning per part of speech first (so على gives “on” as well as the verb), then further senses
     glosses, seen_pos = [], set()
     for rnd in (0, 1):
         for e in lemma_entries:
-            gs = [clean(g) for g in e[1].split(' | ') if clean(g) and not LETTER_NAME.search(clean(g))]
-            gs.sort(key=lambda x: 1 if USAGE_NOTE.match(x) or '(And not)' in x else 0)   # meanings before usage notes
+            gs = [clean(g) for g in e[1].split(' | ') if clean(g) and not LETTER_NAME.search(clean(g)) and not MISSPELL.match(clean(g))]
+            gs.sort(key=lambda x: 2 if SPELLING_OF.match(x) else 1 if USAGE_NOTE.match(x) or '(And not)' in x else 0)   # meanings before usage notes and spelling variants
             if not gs: continue
             if rnd == 0 and e[0] not in seen_pos: seen_pos.add(e[0]); g = gs[0]
             elif rnd == 1: g = next((x for x in gs if x not in glosses), None)
@@ -184,7 +191,7 @@ def gloss_for(word, d):
         lemma = form_entries[0][2][0]
         base = [e for e in d.get(lemma, []) if len(e) < 4 and not e[2] and e[0] not in SKIP_POS] or \
                [e for e in d.get(lemma, []) if not e[2] and e[0] not in SKIP_POS]
-        fg = [clean(g) for e in form_entries for g in e[1].split(' | ') if clean(g)]
+        fg = [clean(g) for e in form_entries for g in e[1].split(' | ') if clean(g) and not MISSPELL.match(clean(g))]
         if base:
             lg = clean(base[0][1].split(' | ')[0])
             # one inflection → name it; several (e.g. Hindi है = 2nd and 3rd person) → don't single one out
@@ -197,6 +204,18 @@ def gloss_for(word, d):
     text = '; '.join(glosses[:2])
     if len(text) > 120: text = text[:117].rstrip() + '…'
     return text, pos, lemma if not lemma_entries else None
+
+
+def write_json(path, obj):
+    """Write via a temp file and retry: on Windows a reader (dev server, virus scanner) can briefly lock the target."""
+    tmp = path + '.tmp'
+    with open(tmp, 'w', encoding='utf-8') as f: json.dump(obj, f, ensure_ascii=False, separators=(',', ':'))
+    for attempt in range(20):
+        try:
+            os.replace(tmp, path); return
+        except OSError:
+            time.sleep(0.5)
+    raise OSError(f'could not replace {path}')
 
 
 def main():
@@ -214,9 +233,18 @@ def main():
         EXAMPLES.clear(); ROMAN.clear()
         own = load_dict(os.path.join(wikt_dir, cid + '.tsv'))
         if trans_dir: load_dict(os.path.join(trans_dir, cid + '.tsv'), '', own)   # English-Wiktionary translation tables
+        used = ['Wiktionary'] if own else []
+        n0 = len(own)
         if panlex_dir: load_dict(os.path.join(panlex_dir, 'joined_' + cid + '.tsv'), '', own)
+        if len(own) > n0: used.append('PanLex')
+        # extra word lists: joined_<id>.tsv, credited by joined_<id>.credit.json {name, source, license} (default: Autshumato)
         autsh_file = os.path.join(autsh_dir, 'joined_' + cid + '.tsv') if autsh_dir else ''
-        if autsh_file and os.path.exists(autsh_file): load_dict(autsh_file, '', own)
+        extra = None
+        if autsh_file and os.path.exists(autsh_file):
+            load_dict(autsh_file, '', own)
+            cred = autsh_file[:-4] + '.credit.json'
+            extra = json.load(open(cred, encoding='utf-8')) if os.path.exists(cred) else AUTSHUMATO
+            used.append(extra['name'])
         d = defaultdict(list, {k: list(v) for k, v in own.items()})
         if cid in FALLBACK:
             fb, label = FALLBACK[cid]
@@ -292,13 +320,20 @@ def main():
         for i, row in enumerate(words):
             row.insert(3, next(b for lim, b in BANDS if i < lim))
             row.append(ROMAN.get(row[0], ''))
-        out = {'id': cid, 'source': 'Word frequencies from the app’s sentence packs; meanings from English Wiktionary (entries and translation tables, via kaikki.org / wiktextract) and, for languages Wiktionary covers thinly, PanLex (Hugging Face mirror cointegrated/panlex-meanings)',
-               'license': 'Wiktionary text CC BY-SA 4.0 and GFDL; PanLex data CC0 1.0 as published in its snapshots; example sentences keep their pack licences (Tatoeba CC BY 2.0 FR, FLORES-200 / NLLB-Seed CC BY-SA 4.0)' + ('; Autshumato Multilingual Word and Phrase Translations (CTexT, North-West University, via SADiLaR) CC BY 2.5 South Africa' if autsh_file and os.path.exists(autsh_file) else ''),
+        lic = {'Wiktionary': 'CC BY-SA 4.0', 'PanLex': 'CC0'}
+        credit = ' · '.join(used) + ' (' + ' / '.join(dict.fromkeys(lic.get(u, extra['short'] if extra and u == extra['name'] else '') for u in used)) + ')' if used else ''
+        source = 'Word frequencies from the app’s sentence packs; meanings from ' + '; '.join(
+            {'Wiktionary': 'English Wiktionary (entries and translation tables, via kaikki.org / wiktextract)',
+             'PanLex': 'PanLex (Hugging Face mirror cointegrated/panlex-meanings)'}.get(u, extra['source'] if extra else u) for u in used)
+        license = '; '.join([{'Wiktionary': 'Wiktionary text CC BY-SA 4.0 and GFDL', 'PanLex': 'PanLex data CC0 1.0 as published in its snapshots'}.get(u, extra['license'] if extra else '') for u in used]
+                            + ['example sentences keep their pack licences (Tatoeba CC BY 2.0 FR, FLORES-200 / NLLB-Seed CC BY-SA 4.0)'])
+        if cid in FALLBACK: source += f'; some longer words carry a labelled meaning from {FALLBACK[cid][1]} Wiktionary'
+        out = {'id': cid, 'source': source, 'license': license, 'credit': credit,
                'fields': ['word', 'gloss', 'pos', 'band', 'freq (0 = ranked by dictionary, not corpus)', 'example', 'exampleEn', 'lemma', 'romanisation'], 'words': words}
-        with open(os.path.join(out_dir, cid + '.json'), 'w', encoding='utf-8') as f: json.dump(out, f, ensure_ascii=False, separators=(',', ':'))
+        write_json(os.path.join(out_dir, cid + '.json'), out)
         index.append({'id': cid, 'n': len(words), 'corpus': corpus_words, 'dict': len(own), 'tokens': sum(freq.values())})
         print(cid, len(words), 'corpus', corpus_words, 'dict', len(own), flush=True)
-    with open(os.path.join(out_dir, 'index.json'), 'w', encoding='utf-8') as f: json.dump(index, f, ensure_ascii=False)
+    write_json(os.path.join(out_dir, 'index.json'), index)
 
 
 if __name__ == '__main__':

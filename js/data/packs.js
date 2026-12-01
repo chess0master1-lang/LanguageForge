@@ -108,7 +108,7 @@ export function buildCorpusCourse(cat, pack, meta = packByCode[pack.code] || {})
 }
 
 // Core vocabulary (data/vocab/<id>.json, built by scripts/vocab/build_vocab.py): the most frequent words in the
-// course’s real sentences, each with an English-Wiktionary meaning and a real example sentence. Words the authored
+// course’s real sentences, each with a dictionary meaning (credited per file: Wiktionary, PanLex, …) and a real example sentence. Words the authored
 // course already teaches are left out, so these units extend it towards the several thousand words C1 needs.
 export const VOCAB_UNIT = 25;
 const vocabCache = new Map();
@@ -130,7 +130,7 @@ export function vocabUnits(data, base) {
         can: ['Recognise each word and its meaning', 'Understand it in a real sentence', 'Recall and write it'] });
       for (const [[w, g, pos, b, freq, ex, exEn, lemma, tr], i] of part) {
         vocab.push({ id: `cw${i}`, t: w, g, pos: pos || 'word', cat: `core words ${b}`, u: n, lvl: b, freq,
-          ex: ex ? [ex, exEn] : null, lemma: lemma || null, src: 'Wiktionary (CC BY-SA)', ...(tr ? { tr } : {}) });
+          ex: ex ? [ex, exEn] : null, lemma: lemma || null, src: data.credit || 'Wiktionary (CC BY-SA)', ...(tr ? { tr } : {}) });
       }
     }
   }
@@ -145,7 +145,7 @@ async function addCoreWords(courseId, catId) {
   data.words = data.words.filter(r => !have.has(String(r[0]).toLowerCase()));
   const base = Math.max(300, Math.ceil((Math.max(0, ...course.units.map(u => u.n)) + 1) / 100) * 100);
   const { units, vocab } = vocabUnits(data, base);
-  COURSES[courseId] = extend(course, { units, vocab, sources: [{ title: 'Core vocabulary — English Wiktionary via kaikki.org', use: `${vocab.length.toLocaleString()} frequent words from the course’s real sentences, with Wiktionary meanings (CC BY-SA 4.0 / GFDL) and real example sentences.` }], meta: { coreWords: vocab.length } });
+  COURSES[courseId] = extend(course, { units, vocab, sources: [{ title: `Core vocabulary — ${data.credit || 'English Wiktionary via kaikki.org'}`, use: `${vocab.length.toLocaleString()} frequent words. ${data.source || 'Meanings from English Wiktionary'}. Licences: ${data.license || 'CC BY-SA 4.0 / GFDL'}.` }], meta: { coreWords: vocab.length } });
   COURSES[courseId].coreWords = vocab.length;
 }
 
