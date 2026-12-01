@@ -179,6 +179,29 @@ def roman_target(g, d):
     return clean(t[0][1].split(' | ')[0]) if t else None
 
 
+RESOLVED_ALT = set()   # glosses that came from an “X form of Y” pointer
+ALT_OF = re.compile(r'^(\([^)]*\) )?((nuqtaless|alternative|archaic|obsolete|dated|nonstandard|informal|uncommon|less common|rare|eye[- ]dialect) )?'
+                    r'(form|spelling|variant) of (\S+)\s*(\([^)]*\))?\s*$', re.I)
+
+
+def alt_target(g, d):
+    """“nuqtaless form of तरफ़” (nothing else) → “तरफ़: side, direction” when the dictionary has that word's meaning."""
+    m = ALT_OF.match(g)
+    if not m: return g
+    target = m.group(5).strip(';,.')
+    nfd = unicodedata.normalize('NFD', target)
+    # tone marks sit on vowels (and syllabic r): cȑći → crći keeps the letter ć; Arabic شابّ → شاب drops every mark
+    tone_free = unicodedata.normalize('NFC', ''.join(ch for i, ch in enumerate(nfd) if not (unicodedata.category(ch) == 'Mn' and i and nfd[i - 1] in 'aeiouAEIOUrR')))
+    plain = unicodedata.normalize('NFC', ''.join(ch for ch in nfd if unicodedata.category(ch) != 'Mn'))
+    for e in d.get(target, []) or d.get(tone_free, []) or d.get(plain, []):
+        if e[0] in SKIP_POS: continue
+        first = clean(e[1].split(' | ')[0])
+        if first and not ALT_OF.match(first) and not SPELLING_OF.match(first):
+            RESOLVED_ALT.add(f'{target}: {first}')
+            return f'{target}: {first}'
+    return g
+
+
 def gloss_for(word, d):
     entries = d.get(word) or d.get(word.lower()) or []
     exact = [e for e in entries if len(e) < 4]
@@ -201,7 +224,7 @@ def gloss_for(word, d):
     for rnd in (0, 1):
         for e in lemma_entries:
             gs = [clean(g) for g in e[1].split(' | ') if clean(g) and not LETTER_NAME.search(clean(g)) and not MISSPELL.match(clean(g)) and not NAME_SENSE.match(clean(g))]
-            gs = [roman_target(x, d) for x in gs]
+            gs = [alt_target(roman_target(x, d) or '', d) for x in gs]
             gs = [x for x in gs if x]
             gs.sort(key=lambda x: 2 if SPELLING_OF.match(x) else 1 if USAGE_NOTE.match(x) or '(And not)' in x else 0)   # meanings before usage notes and spelling variants
             if not gs: continue
@@ -222,7 +245,8 @@ def gloss_for(word, d):
             note = f'{what} — {lemma}: {lg}'
             FUNC_POS = ('prep', 'postp', 'pron', 'conj', 'particle', 'det', 'article')
             be_have = len(word) <= 4 and re.match(r'(to )?(be|have)\b', lg, re.I)   # French est “is”, a “has” before “east”, “she”
-            if glosses and (be_have or len(word) <= 4 and form_entries[0][0] in FUNC_POS and lemma_entries and lemma_entries[0][0] not in FUNC_POS):
+            alt_only = glosses and (SPELLING_OF.match(glosses[0]) or ALT_OF.match(glosses[0]) or glosses[0] in RESOLVED_ALT)   # German mir: “dative of ich” before “alternative form of wir”
+            if glosses and (be_have or alt_only or len(word) <= 4 and form_entries[0][0] in FUNC_POS and lemma_entries and lemma_entries[0][0] not in FUNC_POS):
                 glosses = [note, 'also ' + glosses[0]]   # short function word first: Darija ديال “of” before a rare noun sense
             else:
                 glosses = [glosses[0], 'also ' + note] if glosses else [note]   # e.g. Russian том: “volume; also a form of тот”
