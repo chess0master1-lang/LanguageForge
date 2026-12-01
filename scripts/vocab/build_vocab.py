@@ -51,6 +51,9 @@ EXAMPLES = {}   # (label, headword) -> [example, English] from Wiktionary usage 
 ROMAN = {}      # headword -> romanisation given in the translation tables
 
 
+AUTHORED = {'name': 'LanguageForge', 'short': 'authored, awaiting native-speaker review',
+            'source': 'a short list authored for LanguageForge (scripts/vocab/authored), awaiting native-speaker review, for words no open dictionary covers',
+            'license': 'LanguageForge authored glosses (original work, awaiting native-speaker review)'}
 AUTSHUMATO = {'name': 'Autshumato', 'short': 'CC BY 2.5 ZA',
               'source': 'Autshumato Multilingual Word and Phrase Translations (CTexT, North-West University, via SADiLaR)',
               'license': 'Autshumato word lists CC BY 2.5 South Africa'}
@@ -245,6 +248,11 @@ def main():
             cred = autsh_file[:-4] + '.credit.json'
             extra = json.load(open(cred, encoding='utf-8')) if os.path.exists(cred) else AUTSHUMATO
             used.append(extra['name'])
+        # authored lists (scripts/vocab/authored/<id>.tsv, awaiting native-speaker review): only words with no entry of their own
+        authored = load_dict(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'authored', cid + '.tsv'))
+        added = [w for w in authored if not w.startswith('#') and w not in own]
+        for w in added: own[w] = authored[w]
+        if added: used.append(AUTHORED['name'])
         d = defaultdict(list, {k: list(v) for k, v in own.items()})
         if cid in FALLBACK:
             fb, label = FALLBACK[cid]
@@ -320,13 +328,13 @@ def main():
         for i, row in enumerate(words):
             row.insert(3, next(b for lim, b in BANDS if i < lim))
             row.append(ROMAN.get(row[0], ''))
-        lic = {'Wiktionary': 'CC BY-SA 4.0', 'PanLex': 'CC0'}
-        credit = ' · '.join(used) + ' (' + ' / '.join(dict.fromkeys(lic.get(u, extra['short'] if extra and u == extra['name'] else '') for u in used)) + ')' if used else ''
-        source = 'Word frequencies from the app’s sentence packs; meanings from ' + '; '.join(
-            {'Wiktionary': 'English Wiktionary (entries and translation tables, via kaikki.org / wiktextract)',
-             'PanLex': 'PanLex (Hugging Face mirror cointegrated/panlex-meanings)'}.get(u, extra['source'] if extra else u) for u in used)
-        license = '; '.join([{'Wiktionary': 'Wiktionary text CC BY-SA 4.0 and GFDL', 'PanLex': 'PanLex data CC0 1.0 as published in its snapshots'}.get(u, extra['license'] if extra else '') for u in used]
-                            + ['example sentences keep their pack licences (Tatoeba CC BY 2.0 FR, FLORES-200 / NLLB-Seed CC BY-SA 4.0)'])
+        srcs = {'Wiktionary': {'short': 'CC BY-SA 4.0', 'source': 'English Wiktionary (entries and translation tables, via kaikki.org / wiktextract)', 'license': 'Wiktionary text CC BY-SA 4.0 and GFDL'},
+                'PanLex': {'short': 'CC0', 'source': 'PanLex (Hugging Face mirror cointegrated/panlex-meanings)', 'license': 'PanLex data CC0 1.0 as published in its snapshots'},
+                AUTHORED['name']: AUTHORED, **({extra['name']: extra} if extra else {})}
+        credit = ' · '.join(used) + ' (' + ' / '.join(dict.fromkeys(srcs[u]['short'] for u in used)) + ')' if used else ''
+        source = 'Word frequencies from the app’s sentence packs; meanings from ' + '; '.join(srcs[u]['source'] for u in used)
+        license = '; '.join([srcs[u]['license'] for u in used]
+                            + ['example sentences keep their pack licences (Tatoeba CC BY 2.0 FR, FLORES-200 / NLLB-Seed / UD CC BY-SA 4.0)'])
         if cid in FALLBACK: source += f'; some longer words carry a labelled meaning from {FALLBACK[cid][1]} Wiktionary'
         out = {'id': cid, 'source': source, 'license': license, 'credit': credit,
                'fields': ['word', 'gloss', 'pos', 'band', 'freq (0 = ranked by dictionary, not corpus)', 'example', 'exampleEn', 'lemma', 'romanisation'], 'words': words}

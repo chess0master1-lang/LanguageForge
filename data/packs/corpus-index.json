@@ -1,0 +1,21 @@
+{
+"source": "Universal Dependencies treebanks with English translations",
+"packs": [
+{
+"code": "ud_pcm",
+"id": "pcm",
+"name": "Nigerian Pidgin",
+"script": "Latn",
+"dir": "ltr",
+"bcp47": "pcm",
+"n": 7878,
+"bands": {
+"A1": 1182,
+"A2": 1576,
+"B1": 1969,
+"B2": 1970,
+"C1": 1181
+}
+}
+]
+}

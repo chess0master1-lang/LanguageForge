@@ -1,0 +1,264 @@
+# Nigerian Pidgin (Naija) core words: authored for LanguageForge, awaiting native-speaker review.
+# Used only for words with no dictionary entry of their own. Columns: word, pos, gloss.
+dey	verb	be (somewhere), exist, live; is …-ing (progressive marker: I dey go = I am going)
+de	verb	be, is …-ing (spelling of dey)
+wey	pron	who, which, that (introduces a relative clause)
+na	verb	it is, it's (identifies or focuses: na me = it's me)
+sey	conj	that (introduces what is said or thought); say
+say	conj	that (introduces what is said or thought); say
+go	verb	go; will (future marker: I go come = I will come)
+don	particle	already, has/have (completed action: I don chop = I have eaten)
+con	particle	then, came to (marks the next event in a story)
+bin	particle	was, did (past marker)
+make	conj	let, so that, should (make we go = let's go)
+meh	conj	let, so that (spoken form of make)
+wan	verb	want to; be about to
+wetin	pron	what
+naim	particle	that's (what/who), so then (from na im)
+no	particle	not, don't (I no know = I don't know); no
+never	particle	not yet, haven't, didn't
+fit	verb	can, be able to
+suppose	verb	should, be supposed to
+o	particle	(sentence-final emphasis, like "oh" or "you know")
+sha	particle	anyway, though, just (softening particle)
+toh	particle	well, okay then (discourse marker)
+abeg	intj	please
+mtschew	intj	(teeth-sucking sound of annoyance or disapproval)
+ehen	intj	yes, exactly; I see
+eh	intj	eh, oh (hesitation or surprise)
+ehm	intj	um (hesitation)
+aha	intj	aha
+okay	intj	okay
+pikin	noun	child
+oga	noun	boss, master; sir
+sabi	verb	know, know how to
+wahala	noun	trouble, problem, fuss
+yarn	verb	talk, chat; tell
+chop	verb	eat; spend; food
+carry	verb	carry, take, bring
+reach	verb	reach, arrive at, get to; be enough
+enter	verb	enter, go into; get into (a vehicle)
+finish	verb	finish, end; be used up
+pass	verb	pass; more than (e big pass me = it's bigger than me)
+plenty	adj	many, a lot of, plenty
+small	adj	small; a little, a bit
+suffer	verb	suffer; hardship
+born	verb	give birth to; be born
+collect	verb	take, receive, collect
+motor	noun	car, vehicle
+mama	noun	mother, mum
+papa	noun	father, dad
+guy	noun	guy, man; friend
+babe	noun	girl, girlfriend
+banga	noun	banga (palm-nut soup)
+dem	pron	they, them; (after a noun) and others, plural marker
+una	pron	you (plural), your (plural)
+im	pron	he, she, it; his, her, its
+e	pron	he, she, it
+i	pron	I
+me	pron	me; I
+my	det	my
+you	pron	you
+your	det	your
+we	pron	we
+us	pron	us
+our	det	our
+she	pron	she
+her	pron	her
+deir	det	their
+dere	adv	there
+dis	det	this
+dat	det	that
+dese	det	these
+dose	det	those
+di	det	the
+anoder	det	another
+oder	det	other
+anyting	pron	anything
+everyting	pron	everything
+someting	pron	something
+noting	pron	nothing
+ting	noun	thing
+tings	noun	things
+tin	noun	thing
+everybody	pron	everybody, everyone
+for	prep	for; in, at, on (general preposition: for village = in the village)
+to	prep	to
+and	conj	and
+but	conj	but
+so	conj	so; so that
+because	conj	because
+if	conj	if
+like	prep	like; about, around (like eight years = about eight)
+as	conj	as
+when	conj	when
+how	adv	how
+where	adv	where
+why	adv	why
+which	det	which
+who	pron	who
+all	det	all
+even	adv	even
+still	adv	still
+just	adv	just
+now	adv	now
+again	adv	again
+too	adv	too, also; very
+before	conj	before
+after	conj	after
+very	adv	very
+only	adv	only
+also	adv	also
+here	adv	here
+today	adv	today
+tomorrow	adv	tomorrow
+maybe	adv	maybe
+since	conj	since
+once	adv	once
+till	conj	until
+well	adv	well
+yes	intj	yes
+get	verb	have, get; there is
+know	verb	know
+talk	verb	talk, say, speak
+tell	verb	tell
+see	verb	see
+come	verb	come; then (marks the next event)
+take	verb	take; use, with (take knife cut am = cut it with a knife)
+put	verb	put
+give	verb	give
+call	verb	call
+buy	verb	buy
+use	verb	use
+look	verb	look
+start	verb	start
+help	verb	help
+hear	verb	hear; understand (a language)
+want	verb	want
+follow	verb	follow; go with, accompany
+pay	verb	pay
+happen	verb	happen
+bring	verb	bring
+stay	verb	stay, live
+play	verb	play
+ask	verb	ask
+learn	verb	learn
+eat	verb	eat
+meet	verb	meet; find (someone somewhere)
+leave	verb	leave; stop, leave alone
+begin	verb	begin
+sleep	verb	sleep
+cook	verb	cook
+kill	verb	kill
+find	verb	find; look for
+write	verb	write
+show	verb	show
+teach	verb	teach
+change	verb	change
+open	verb	open
+turn	verb	turn; become
+must	verb	must
+love	verb	love
+speak	verb	speak
+understand	verb	understand
+sell	verb	sell
+pray	verb	pray
+remember	verb	remember
+run	verb	run
+die	verb	die
+wait	verb	wait
+watch	verb	watch
+marry	verb	marry
+fall	verb	fall
+cut	verb	cut
+read	verb	read
+wash	verb	wash
+check	verb	check
+forget	verb	forget
+sit	verb	sit
+grow	verb	grow, grow up
+drink	verb	drink
+boil	verb	boil
+pour	verb	pour
+become	verb	become
+people	noun	people
+money	noun	money
+god	noun	God
+work	noun	work, job
+school	noun	school
+time	noun	time
+man	noun	man
+house	noun	house, home
+life	noun	life
+place	noun	place
+food	noun	food
+name	noun	name
+hand	noun	hand
+country	noun	country
+woman	noun	woman
+women	noun	women
+men	noun	men
+water	noun	water
+year	noun	year
+years	noun	years
+pepper	noun	pepper, chilli
+problem	noun	problem
+matter	noun	matter, issue
+market	noun	market
+children	noun	children
+way	noun	way
+girl	noun	girl
+boy	noun	boy
+body	noun	body
+morning	noun	morning
+government	noun	government
+church	noun	church
+side	noun	side
+ground	noun	ground, floor
+oil	noun	oil
+animal	noun	animal
+number	noun	number
+story	noun	story
+fish	noun	fish
+king	noun	king
+head	noun	head
+road	noun	road
+fire	noun	fire
+sister	noun	sister
+brother	noun	brother
+power	noun	power; electricity
+light	noun	light; electricity
+month	noun	month
+leaf	noun	leaf, leafy vegetable
+rice	noun	rice
+shop	noun	shop
+friend	noun	friend
+village	noun	village; hometown
+soup	noun	soup, stew
+fact	noun	fact
+two	num	two
+three	num	three
+four	num	four
+five	num	five
+six	num	six
+seven	num	seven
+eight	num	eight
+twenty	num	twenty
+fifty	num	fifty
+hundred	num	hundred
+thousand	num	thousand
+first	adj	first
+good	adj	good
+big	adj	big
+bad	adj	bad
+different	adj	different
+better	adj	better
+last	adj	last
+easy	adj	easy
+old	adj	old
+same	adj	same
+every	det	every
+much	adj	much
+many	adj	many
+own	adj	own
+next	adj	next

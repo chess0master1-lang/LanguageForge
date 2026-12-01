@@ -30,8 +30,8 @@ test('every pack has real, translated sentences with valid bands and audio licen
 test('FLORES-200 reading packs: aligned, attributed, banded and attached to a catalogue language', async () => {
   const { FLORES_PACKS } = await import('../js/data/pack-index.js');
   const { EXTRA_PACKS } = await import('../js/data/catalog.js');
-  assert.ok(FLORES_PACKS.filter(p => p.src !== 'fleurs').length >= 100, `${FLORES_PACKS.length} FLORES packs`);
-  for (const meta of FLORES_PACKS.filter(p => p.src !== 'fleurs')) {
+  assert.ok(FLORES_PACKS.filter(p => p.src === 'flores' || p.src === 'seed').length >= 100, `${FLORES_PACKS.length} FLORES packs`);
+  for (const meta of FLORES_PACKS.filter(p => p.src === 'flores' || p.src === 'seed')) {
     const pack = await loadPackData(meta.code);
     assert.equal(pack.license, 'CC BY-SA 4.0', `${meta.code}: licence recorded`);
     assert.ok(pack.s.length >= 1500, `${meta.code}: ${pack.s.length} sentences`);
@@ -114,4 +114,25 @@ test('zero to C1: from the first authored unit, lessons also bring in real sente
     if (c.vocab.some(v => v.u === L.unit.n)) assert.ok(items.some(v => !v.sentence), `${id}: authored unit items present`);
     if (L.unit.n < 100 && c.vocab.some(v => v.u === L.unit.n && !v.sentence) && c.vocab.some(v => v.sentence)) assert.ok(items.some(v => v.sentence && ['A1', 'A2'].includes(v.lvl)), `${id}: real A1/A2 sentences mixed in on day 1`);
   }
+});
+
+test('UD spoken-corpus packs: real sentences with the treebank English, CC BY-SA 4.0, A1–C1, attached', async () => {
+  const { FLORES_PACKS } = await import('../js/data/pack-index.js');
+  const { EXTRA_PACKS } = await import('../js/data/catalog.js');
+  const ud = FLORES_PACKS.filter(p => p.src === 'ud');
+  assert.ok(ud.some(p => p.code === 'ud_pcm'), 'Nigerian Pidgin spoken corpus indexed');
+  for (const meta of ud) {
+    const pack = await loadPackData(meta.code);
+    assert.equal(pack.license, 'CC BY-SA 4.0', `${meta.code}: licence`);
+    assert.ok(pack.s.length >= 1000, `${meta.code}: ${pack.s.length} sentences`);
+    for (const [id, t, en, band, , , , src] of pack.s) {
+      assert.ok(Number.isInteger(id) && id >= 985000000 && t && en[0], `${meta.code}/${id}: text + English`);
+      assert.ok(['A1', 'A2', 'B1', 'B2', 'C1'].includes(band), `${meta.code}/${id}: band`);
+      assert.ok(src.includes('CC BY-SA 4.0'), `${meta.code}/${id}: source line`);
+    }
+    const l = CATALOG.find(x => x.id === meta.id);
+    assert.ok(l && (l.pack === meta.code || (EXTRA_PACKS[l.id] || []).includes(meta.code)), `${meta.code}: attached to ${meta.id}`);
+  }
+  const pcm = await ensureCourse('pcm');
+  assert.ok(pcm.units.filter(u => u.part === 'Spoken Naija').length >= 50, 'Nigerian Pidgin gains spoken-corpus units');
 });
