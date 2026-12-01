@@ -258,6 +258,18 @@ and backs off on HTTP 429, as Wikimedia asks. Core words with a recording play i
 
 **Nigerian Pidgin** gained the UD_Naija-NSC spoken corpus (see the vocabulary section). **Breton** gained 841 treebank sentences with English (UD_Breton-KEB, CC BY-SA 4.0; `build_ud.py` now also reads the `text[eng]` field), lifting it to about 400 B2–C1 sentences. Western Armenian and Scottish Gaelic treebanks were checked too but ship no English, so they were not used. **MorisienMT** (Mauritian Creole–English, labelled MIT) was checked and **rejected**: it contains Bible passages and extracts from *Animal Farm* that the label cannot license, and some pairs are misaligned.
 
+**Chinese, Cantonese, Japanese and Korean core words corrected.** The first Mandarin extract had lost the main senses of
+common words. 有 was “alternative form of 又”, and Simplified forms such as 对 and 什么 had no entry, so meanings came
+from English-side translation tables (很 “be”, 什么 “pardon”). Mandarin was re-extracted from kaikki’s Chinese file:
+- senses tagged as other varieties, Classical or obsolete are skipped;
+- Simplified soft-redirect pages take their Traditional entry;
+- pinyin comes with every entry, so 4,965 of the 5,000 Mandarin core words now show it.
+
+Translation tables are no longer used for Chinese, Cantonese or Japanese. Short authored override lists (awaiting
+native-speaker review, `scripts/vocab/authored/<id>.override.tsv`) fix the grammar words whose dictionary entries lead
+with a rare reading: Japanese particles, Chinese 他/和/就/都/會, Cantonese 咗/係/喺/冇, and Korean particles and
+contractions such as 나는 and 거야. Japanese verb-ending fragments from segmentation (れ, る, った) are marked and left out.
+
 **Correction.** The FLEURS `ar_eg` clips had been attached to the Egyptian Arabic course, but their transcripts are MSA (FLORES `arb`) read by speakers from Egypt: 17 of 60 contain MSA markers and none contain Egyptian ones. They now belong to the Modern Standard Arabic course (`lis_arb`), and Egyptian Arabic has no native sentence audio.
 
 **Still missing (honest list).** About 65 courses still have no native sentence-level listening: most Arabic

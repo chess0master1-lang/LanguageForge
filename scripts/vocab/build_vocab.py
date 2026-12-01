@@ -123,7 +123,7 @@ def gloss_rank(gloss, ranks):
     return min(ranks.get(w, 10 ** 6) for w in words[:3]) + 400 * max(0, len(words) - 4)
 
 
-SKIP_POS = {'name', 'proper noun', 'character', 'symbol', 'punct', 'romanization', 'abbrev', 'suffix', 'prefix', 'infix', 'affix', 'interfix'}
+SKIP_POS = {'fragment', 'name', 'proper noun', 'character', 'symbol', 'punct', 'romanization', 'abbrev', 'suffix', 'prefix', 'infix', 'affix', 'interfix'}
 
 
 LETTER_NAME = re.compile(r'name of the [^)]*?(letter|character|digraph)|^(\([^)]*\) )?(the )?[a-z -]*letter\b'
@@ -258,7 +258,9 @@ def main():
         cid = c['id']
         EXAMPLES.clear(); ROMAN.clear()
         own = load_dict(os.path.join(wikt_dir, cid + '.tsv'))
-        if trans_dir: load_dict(os.path.join(trans_dir, cid + '.tsv'), '', own)   # English-Wiktionary translation tables
+        # English-Wiktionary translation tables; not for Chinese / Japanese, whose own entries are rich and whose
+        # table rows lead with English-side senses (用 “in (indicating language)”)
+        if trans_dir and cid not in ('zh', 'yue', 'ja'): load_dict(os.path.join(trans_dir, cid + '.tsv'), '', own)
         used = ['Wiktionary'] if own else []
         n0 = len(own)
         if panlex_dir: load_dict(os.path.join(panlex_dir, 'joined_' + cid + '.tsv'), '', own)
@@ -280,6 +282,8 @@ def main():
         override = load_dict(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'authored', cid + '.override.tsv'))
         for w in [w for w in override if not w.startswith('#')]: own[w] = override[w]
         if override and AUTHORED['name'] not in used: used.append(AUTHORED['name'])
+        if cid in ('zh', 'yue'):   # Chinese single-character words are tagged “character” in Wiktionary: they are words here
+            for k in own: own[k] = [(('hanzi',) + e[1:]) if e[0] == 'character' else e for e in own[k]]
         d = defaultdict(list, {k: list(v) for k, v in own.items()})
         if cid in FALLBACK:
             fb, label = FALLBACK[cid]
@@ -315,6 +319,7 @@ def main():
             if unicodedata.category(w[0])[0] == 'M': continue          # a bare vowel sign or tone mark (Burmese း)
             if not seg and mid[w] and upper[w] > 0.6 * mid[w]: continue   # mostly capitalised mid-sentence → a name
             if not seg and len(w) < 2 and not w.isalpha(): continue
+            if seg and w.isascii(): continue   # Latin letters inside Chinese / Japanese / Thai text are not words of the language
             # own dictionary first; a related language’s labelled entry only for longer words (short function words are false friends)
             g = gloss_for(w, own) or (gloss_for(w, d) if cid in FALLBACK and len(w) >= 4 else None)
             if not g: continue
