@@ -24,6 +24,7 @@ const VIEWS = {
   pronunciation: () => import('./views/pronunciation.js'),
   compare: () => import('./views/compare.js'),
   analytics: () => import('./views/analytics.js'),
+  status: () => import('./views/status.js'),
   achievements: () => import('./views/achievements.js'),
   settings: () => import('./views/settings.js'),
   science: () => import('./views/science.js'),
@@ -50,7 +51,7 @@ function renderShell(route) {
     ${courses.length ? html`<div class="lang-switch"><label class="sr-only" for="lang-switch">Active language</label>
       <select id="lang-switch" class="input">${courses.map(c => html`<option value="${c.id}" ${active?.id === c.id ? 'selected' : ''}>${c.course.name}</option>`)}</select></div>` : ''}
     ${groups.map(g => html`<div class="nav-group eyebrow">${g}</div><nav class="nav">${NAV.filter(n => n.group === g).map(n => html`<a href="#/${n.id}" ${route === n.id ? 'aria-current="page"' : ''}>${icon(n.icon)}<span title="${n.label}">${L(n.label)}</span></a>`)}</nav>`)}
-    <div class="side-foot"><a href="#/science">How LanguageForge teaches</a><br><span>Local-first · your data stays on this device</span></div>`;
+    <div class="side-foot"><a href="#/science">How LanguageForge teaches</a> · <a href="#/status">Language status</a><br><span>Local-first · your data stays on this device</span></div>`;
   // [route, short label, icon, full label used for immersion translation]
   const tabs = [['today', 'Today', 'today', 'Today'], ['course', 'Course', 'path', 'Course map'], ['practice', 'Practice', 'practice', 'Practice'], ['conversation', 'Talk', 'chat', 'Conversation']];
   const tabLabel = (short, full) => { const t = L(full); return t === full ? short : t; };

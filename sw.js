@@ -1,6 +1,6 @@
 // LanguageForge service worker — offline-first.
 // Bump VERSION whenever app files change so clients pick up the new build.
-const VERSION = 'lf-v0.10.528';
+const VERSION = 'lf-v0.10.529';
 const PRECACHE = [
   './', 'index.html', 'manifest.webmanifest', 'css/app.css',
   'assets/icon.svg', 'assets/icon-192.png', 'assets/icon-512.png', 'assets/apple-touch-icon.png',
@@ -14,7 +14,7 @@ const PRECACHE = [
   'js/ui/charts.js', 'js/ui/record.js', 'js/ui/runner.js', 'js/ui/trace.js', 'js/ui/tutor-panel.js',
   'js/views/achievements.js', 'js/views/add.js', 'js/views/analytics.js', 'js/views/assess.js', 'js/views/compare.js', 'js/views/conversation.js',
   'js/views/grammar.js', 'js/views/immersion.js', 'js/views/languages.js', 'js/views/lesson.js', 'js/views/path.js', 'js/views/course.js', 'js/views/social.js', 'js/views/audio.js', 'js/views/practice.js',
-  'js/views/pronunciation.js', 'js/views/science.js', 'js/views/settings.js', 'js/views/today.js', 'js/views/vault.js', 'js/views/welcome.js',
+  'js/views/pronunciation.js', 'js/views/science.js', 'js/views/status.js', 'js/views/settings.js', 'js/views/today.js', 'js/views/vault.js', 'js/views/welcome.js',
 ];
 const FONT_CACHE = 'lf-fonts';
 

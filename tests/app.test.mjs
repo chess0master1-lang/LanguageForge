@@ -182,3 +182,17 @@ test('C2 classics: public-domain texts carry a source, a licence and questions',
     assert.ok(t.paras.every(p => p.length >= 2 && p[0] && p[p.length - 1]), `${c.id} ${t.title}: every line has a translation`);
   }
 });
+
+test('language registry: every catalogue language audited, honest statuses, storage under the ceiling', async () => {
+  const { readFileSync, existsSync } = await import('node:fs');
+  const p = new URL('../data/registry.json', import.meta.url);
+  assert.ok(existsSync(p), 'data/registry.json exists (node scripts/report/registry.mjs)');
+  const reg = JSON.parse(readFileSync(p, 'utf8'));
+  const { CATALOG } = await import('../js/data/catalog.js');
+  assert.equal(reg.languages.length, CATALOG.length, 'one row per catalogue entry');
+  assert.ok(reg.summary.languages >= 200, 'registry covers at least 200 languages');
+  assert.equal(reg.summary.byStatus['linguistically reviewed'], 0, 'software never grants human validation');
+  assert.equal(reg.summary.byStatus['educationally validated'], 0);
+  assert.ok(reg.summary.storageMB < 150000, 'under the 150 GB ceiling');
+  for (const l of reg.languages) if (l.status !== 'via') assert.ok(Array.isArray(l.gaps) && typeof l.status === 'string', l.id);
+});

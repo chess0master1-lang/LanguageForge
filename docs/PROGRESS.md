@@ -330,6 +330,16 @@ are not downloaded or embedded (YouTube's terms forbid downloading), and only th
 gives every course, including the 45 without bundled native audio, a route to unlimited native listening at every
 level. It is not graded or checked like the bundled packs.
 
+## Mission, registry and status dashboard (1 December, evening)
+
+The owner's directive is now `docs/MISSION.md` (read it first in every session). `scripts/report/registry.mjs` audits
+**every** catalogue language, not only the 175 that pass the C1 material check, and writes `data/registry.json` plus
+`docs/REGISTRY.md`; the app shows the same data at `#/status`. First run: 379 languages (plus 13 varieties studied through
+a related course); 22 not started, 177 with only a sentence pack or dictionary, 5 with written lessons below C1, 77
+written to C1 with measured gaps, 98 written to C1 with no measured gap and passing the tests and lesson sweep
+(“technically validated”); 0 linguistically reviewed or educationally validated, because those need people. Major
+languages with C2 units: 24 of 25 (English has no course: it is the interface language). Language data on disk: 0.7 GB.
+
 **Correction.** The FLEURS `ar_eg` clips had been attached to the Egyptian Arabic course, but their transcripts are MSA (FLORES `arb`) read by speakers from Egypt: 17 of 60 contain MSA markers and none contain Egyptian ones. They now belong to the Modern Standard Arabic course (`lis_arb`), and Egyptian Arabic has no native sentence audio.
 
 **Still missing (honest list).** About 65 courses still have no native sentence-level listening: most Arabic
