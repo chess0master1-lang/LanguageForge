@@ -330,6 +330,18 @@ are not downloaded or embedded (YouTube's terms forbid downloading), and only th
 gives every course, including the 45 without bundled native audio, a route to unlimited native listening at every
 level. It is not graded or checked like the bundled packs.
 
+## English course and Commons word audio (1 December, late night)
+
+- **English (C1–C2)**: 12 units, 120 words with plain-English paraphrases, 24 grammar topics with drills and common
+  mistakes, 6 original texts, 5 dialogues, 4 role-plays, 6 writing tasks with model answers. C1–C2 only, because the
+  app's interface is English; the catalogue says so. All 25 major languages now have C2 units (1–2 each; far from the
+  70-unit planning benchmark).
+- **Word recordings** from Wikimedia Commons pronunciation sets (licence checked per file): Latin 20, Wolof 20, Ancient
+  Greek 4. `build_lingualibre.py` now handles any Commons category.
+- **Next, in mission order**: B1–B2 written units and grammar topics for the ~150 courses whose depth audit fails there
+  (the largest deficiency), then the 178 pack-only languages. Both are authoring work per language, batch by batch, with
+  the depth builder pattern in `js/data/courses/_depth.js`.
+
 ## Depth audit, reading passages, pattern units (1 December, night)
 
 **The audit now measures depth.** For each level A1–C1 a language needs a minimum of written units and grammar topics
