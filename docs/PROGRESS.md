@@ -167,3 +167,22 @@ C2 requires several thousand hours and roughly 5,000+ word families, extensive a
 5. Optional cloud sync (e.g. user-owned storage) without accounts.
 6. Stroke-order data (KanjiVG CC BY-SA) for kana/kanji; Hangul syllable composition keyboard.
 7. Playwright end-to-end tests for touch interactions and offline mode on WebKit.
+
+## B2–C1 depth pass (2026-11-30 → 12-01)
+
+Every one of the 175 courses that passes the C1 material check now has at least four written B2–C1 units
+(was: median 2). The new units come from `js/data/courses/ext-depth-*.js`, built with the shared
+`_depth.js` builder: connectors (concession, purpose, contrast), structuring an argument, hedging and
+hearsay (including evidentials such as Quechua -si/-chá, Turkish -miş, Basque omen, Tagalog daw), polite
+disagreement, often reported speech, and a C1 opinion text. All examples are original and marked as
+awaiting native-speaker review.
+
+Measured after the pass (175 courses): written B2–C1 units min 4 / median 6 / max 14; taught words
+min 60 / median 141 / max 563; Tatoeba sentences median 789 (30 courses ≥ 10,000; 92 courses < 1,000);
+FLORES/NLLB-Seed reading sentences median 2,007.
+
+What this does **not** do: C1 needs several thousand word families plus extensive listening. Taught vocabulary
+(median 141 words) is still far short of that, and 92 courses have under 1,000 corpus sentences. The app
+therefore still cannot be said to take a learner from zero to C1 on its own; the next priority is
+vocabulary breadth (frequency-ranked words drawn from the openly licensed corpora already in the app, with
+real example sentences) and listening material for the thin courses.
