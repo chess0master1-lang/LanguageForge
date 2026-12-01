@@ -59,3 +59,19 @@ test('native word recordings play where they do not give the answer away', async
   }
   assert.ok(!vocabExercise(course, v, null, { forceType: 'recall' }).audioUrl, 'recall: no play button that would give the answer away');
 });
+
+test('every native word recording referenced by a core-word list exists, with speaker and licence', () => {
+  const ids = INDEX ? JSON.parse(readFileSync(new URL('../data/vocab/index.json', import.meta.url), 'utf8')).map(x => x.id) : [];
+  let n = 0;
+  for (const id of ids) {
+    const data = JSON.parse(readFileSync(new URL(`../data/vocab/${id}.json`, import.meta.url), 'utf8'));
+    for (const r of data.words) {
+      const au = r[9];
+      if (!au) continue;
+      n++;
+      assert.ok(existsSync(new URL('../' + au[0], import.meta.url)), `${id}/${r[0]}: ${au[0]} exists`);
+      assert.ok(au[1] && /^(CC0|CC BY|Public domain)/i.test(au[2]), `${id}/${r[0]}: speaker and open licence`);
+    }
+  }
+  assert.ok(n >= 50, `${n} word recordings`);
+});
