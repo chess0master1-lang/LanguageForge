@@ -303,7 +303,7 @@ export function createRunner(el, o) {
       const { askClaude, systemPrompt } = await import('../core/tutor.js');
       const s = S();
       const res = await askClaude({ apiKey: s.ai.apiKey, model: s.ai.model, system: systemPrompt({ course, levelLabel: 'see writing', mode: s.profile.tutorMode }),
-        messages: [{ role: 'user', content: `Task: ${ex.prompt}\n\nMy text in ${course.name}:\n${current.given}\n\nCorrect it. Give: 1) corrected version, 2) a short list of errors (spelling, grammar, vocabulary, punctuation, naturalness) with one-line explanations, 3) how a fluent speaker might phrase it. Flag anything you are unsure about.` }] });
+        messages: [{ role: 'user', content: `Task: ${ex.prompt}\n\nMy text in ${course.name}:\n${current.given}\n\nCorrect it. Give: 1) corrected version, 2) a short list of errors (spelling, grammar, vocabulary, punctuation, naturalness) with one-line explanations, 3) how a fluent speaker might phrase it${ex.rubric?.length ? `, 4) for each point of this ${ex.rubricLabel || 'checklist'}, whether my text meets it (yes / partly / no, one line each):\n- ${ex.rubric.join('\n- ')}\n5) the CEFR level my text shows now, with one reason, and 6) the two things to practise next to reach ${ex.rubricLabel ? ex.rubricLabel.split(' ')[0] : 'the next level'}` : ''}. Flag anything you are unsure about.` }] });
       out.innerHTML = html`<span class="tag ai">AI-generated — verify</span><div class="ai-note" style="margin-top:6px">${res.text}</div>`;
     } catch (err) { out.innerHTML = html`<div class="callout warn">${err.message}</div>`; }
     btn.remove();
