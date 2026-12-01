@@ -49,7 +49,7 @@ for f in sorted(os.listdir(FORMS)):
         # the paradigm must belong to the word the learner knows: Arabic على is a preposition (not the verb عَلَا), Swahili hizi
         # “these” (not the verb -hizi). Core-word POS comes from the course dictionary; '' and 'word' are unknown.
         if cp and cp not in ('word', e['pos']) and not (cp in ('noun', 'name') and e['pos'] == 'noun'): continue
-        if e['pos'] == 'verb' and e['w'] in core_gloss and not re.search(r'(^|; |\) )to \w', core_gloss[e['w']]): continue   # the learner's word is not a verb (Swahili hizi “these”, tuna “we have”)
+        if e['pos'] == 'verb' and e['w'] in core_gloss and not re.match(r'(\([^)]*\) )?to \w', core_gloss[e['w']]): continue   # the FIRST sense must be a verb sense   # the learner's word is not a verb (Swahili hizi “these”, tuna “we have”)
         non_latin = any(ord(ch) > 0x24F for ch in e['w'])
         forms = []
         for form, tags in e['forms']:
