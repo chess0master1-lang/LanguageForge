@@ -117,6 +117,31 @@ export async function loadVocabData(id) {
   if (!vocabCache.has(id)) vocabCache.set(id, fetcher(`data/vocab/${id}.json`).catch(() => null));
   return vocabCache.get(id);
 }
+// English → language dictionary (data/dict/<id>.json, scripts/vocab/build_dict.py): Wiktionary translation tables plus the
+// course's core-word meanings. Loaded only when the learner searches it.
+const dictCache = new Map();
+export async function loadDict(id) {
+  if (!dictCache.has(id)) dictCache.set(id, fetcher(`data/dict/${id}.json`).catch(() => null));
+  return dictCache.get(id);
+}
+const fold = s => String(s || '').toLowerCase().normalize('NFD').replace(/\p{M}/gu, '').trim();
+/** English query → [{ en, rows: [[word, pos, sense, romanisation], …] }]: the exact entry first, then entries starting with it. */
+export function lookupEnglish(dict, q, max = 12) {
+  const k = fold(q).replace(/^(to|a|an|the)\s+/, '');
+  if (!dict?.en || !k) return [];
+  const keys = Object.keys(dict.en);
+  const hits = [k in dict.en ? k : null, ...keys.filter(x => x !== k && x.startsWith(k)).sort((a, b) => a.length - b.length)].filter(Boolean);
+  return hits.slice(0, max).map(en => ({ en, rows: dict.en[en] }));
+}
+/** Word in the language → the course's own entries (authored and core words), exact and accent-insensitive first. */
+export function lookupTarget(course, q, max = 20) {
+  const k = fold(q);
+  if (!k) return [];
+  const words = course.vocab.filter(v => !v.sentence);
+  const exact = words.filter(v => fold(v.t) === k || fold(v.tr) === k);
+  const starts = words.filter(v => !exact.includes(v) && (fold(v.t).startsWith(k) || fold(v.tr).startsWith(k)));
+  return [...exact, ...starts].slice(0, max);
+}
 export function vocabUnits(data, base) {
   const units = [], vocab = [];
   const rows = data?.words || [];
@@ -148,6 +173,7 @@ async function addCoreWords(courseId, catId) {
   const { units, vocab } = vocabUnits(data, base);
   COURSES[courseId] = extend(course, { units, vocab, sources: [{ title: `Core vocabulary — ${data.credit || 'English Wiktionary via kaikki.org'}`, use: `${vocab.length.toLocaleString()} frequent words. ${data.source || 'Meanings from English Wiktionary'}. Licences: ${data.license || 'CC BY-SA 4.0 / GFDL'}.` }], meta: { coreWords: vocab.length } });
   COURSES[courseId].coreWords = vocab.length;
+  COURSES[courseId].dictId = catId;   // data/dict/<catId>.json: the English → language dictionary
 }
 
 /** Which pack (if any) belongs to a course or catalogue id. */

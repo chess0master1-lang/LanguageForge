@@ -99,3 +99,18 @@ test('typing a word’s meaning accepts the senses a learner would type, not onl
   assert.equal(checkMeaning('blue', est).verdict, 'wrong');
   assert.equal(checkMeaning('wind', meaningAnswers('wind (movement of air)')).verdict, 'correct');
 });
+
+test('every course has an English → language dictionary, and both lookup directions work', async () => {
+  const { loadDict, lookupEnglish, lookupTarget } = await import('../js/data/packs.js');
+  const ids = JSON.parse(readFileSync(new URL('../data/vocab/index.json', import.meta.url), 'utf8')).map(x => x.id);
+  for (const id of ids) assert.ok(existsSync(new URL(`../data/dict/${id}.json`, import.meta.url)), `${id}: dictionary file`);
+  const es = await loadDict('es');
+  assert.ok(es.n >= 5000 && /CC BY-SA/.test(es.license), 'Spanish dictionary size and licence');
+  assert.equal(lookupEnglish(es, 'water')[0].rows[0][0], 'agua');
+  assert.equal(lookupEnglish(es, 'to eat')[0].rows[0][0], 'comer');
+  const hi = await loadDict('hi');
+  assert.equal(lookupEnglish(hi, 'water')[0].rows[0][0], 'पानी', 'taught word first');
+  const course = await ensureCourse('es');
+  assert.equal(lookupTarget(course, 'casa')[0].t, 'casa');
+  assert.ok(lookupTarget(course, 'cancion').some(v => v.t === 'canción'), 'accent-insensitive');
+});

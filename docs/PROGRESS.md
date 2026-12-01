@@ -314,6 +314,15 @@ with the corpus's own letter table converting to Arabic script. Its archive puts
 the stream didn't finish in today's session, so the pack is **not shipped yet**. Run the script to add it. A Faroese corpus (SLR125, CC BY 4.0, 28 GB of long recordings with TextGrid transcripts) is a candidate
 for later.
 
+**A dictionary for every course.** The Vocabulary Vault has a **Dictionary** button.
+- **English → language:** for all 175 courses, 6,000 English entries each with up to 3 words. Built from Wiktionary
+  translation tables plus the course's own core-word meanings. Words the course teaches come first, then words whose
+  main meaning it is (Hindi water → पानी; French water → eau, not pleurer).
+- **Language → English:** searches all the course's words, accent-insensitive, and looks anything else up live on
+  Wiktionary.
+
+The files total 68 MB and load only when searched.
+
 **Correction.** The FLEURS `ar_eg` clips had been attached to the Egyptian Arabic course, but their transcripts are MSA (FLORES `arb`) read by speakers from Egypt: 17 of 60 contain MSA markers and none contain Egyptian ones. They now belong to the Modern Standard Arabic course (`lis_arb`), and Egyptian Arabic has no native sentence audio.
 
 **Still missing (honest list).** About 65 courses still have no native sentence-level listening: most Arabic

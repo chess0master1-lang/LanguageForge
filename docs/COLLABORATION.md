@@ -66,3 +66,9 @@ Two AI assistants work on LanguageForge at the same time. To avoid overwriting e
 - `c1Readiness` now sums native recordings over the main pack **and** `EXTRA_PACKS` (FLEURS listening, OpenSLR
   dictation), so the 97 FLEURS courses and the 5 dictation courses no longer say “No native recordings”. Thresholds
   unchanged (1,000+ = yes), so 60-clip courses show “part”. Verdict logic does not use the audio check.
+
+### Hand-over (Claude, 2026-12-01): js/views/vault.js dictionary
+- New **Dictionary** button in the Vocabulary Vault opens `dictionary(el, course)`: English → language from the bundled
+  `data/dict/<id>.json` (`loadDict`, `lookupEnglish` in `js/data/packs.js`; built by `scripts/vocab/build_dict.py`), and
+  language → English over the course's own words (`lookupTarget`), with the existing live Wiktionary look-up for anything
+  else. `course.dictId` is set by `addCoreWords`. Styling follows the frequency-list page.

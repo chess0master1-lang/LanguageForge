@@ -29,7 +29,7 @@ export default function vault(el, [courseId]) {
     const personal = s.custom[`${course.id}:words`] || [];
     el.innerHTML = html`<div class="page">
       <div class="page-head"><div><h1>Vocabulary Vault</h1><p>Everything you’ve learned in ${course.name}, with its memory state and next review. ${learned} of ${course.vocab.length} course entries learned.</p></div>
-        <div class="row">${course.words?.length ? html`<button class="btn sm" data-a="freq">Frequency list</button>` : ''}<button class="btn sm" data-a="csv">${icon('download', 16)} Export CSV</button></div></div>
+        <div class="row"><button class="btn sm primary" data-a="dict">${icon('search', 16)} Dictionary</button>${course.words?.length ? html`<button class="btn sm" data-a="freq">Frequency list</button>` : ''}<button class="btn sm" data-a="csv">${icon('download', 16)} Export CSV</button></div></div>
       <div class="card flat stack" style="margin-bottom:14px">
         <div class="row nowrap"><span class="faint">${icon('search')}</span><input class="input" id="q" placeholder="Search words, meanings, transliteration…" value="${f.q}"></div>
         <div class="row"><div class="seg"><button data-scope="learned" aria-pressed="${f.scope === 'learned'}">Learned</button><button data-scope="all" aria-pressed="${f.scope === 'all'}">Whole course glossary</button></div>
@@ -69,8 +69,47 @@ export default function vault(el, [courseId]) {
     if (b.dataset.delp) { store.update(s => { s.custom[`${course.id}:words`].splice(Number(b.dataset.delp), 1); }); draw(); }
     if (b.dataset.a === 'csv') exportCSV(course);
     if (b.dataset.a === 'freq') freqList(el, course);
+    if (b.dataset.a === 'dict') dictionary(el, course);
   };
   draw();
+}
+
+/** Two-way dictionary: English → the language (bundled, data/dict/<id>.json) and the language → English (the course's words,
+ *  with a live Wiktionary look-up for anything else). */
+function dictionary(el, course) {
+  let q = '', dict = null, status = 'Loading the dictionary…';
+  import('../data/packs.js').then(async P => {
+    dict = await P.loadDict(course.dictId || course.id);
+    status = dict ? `${dict.n.toLocaleString()} English entries · ${dict.source} · ${dict.license}` : 'No English → ' + course.name + ' dictionary file for this course yet; the search below still covers the course’s own words.';
+    draw(P);
+  });
+  const draw = P => {
+    const en = P && dict ? P.lookupEnglish(dict, q) : [];
+    const tgt = P && q ? P.lookupTarget(course, q) : [];
+    el.innerHTML = html`<div class="page narrow"><button class="btn ghost sm" data-back>${icon('back', 16)} Vault</button>
+      <h1 style="margin:10px 0 4px">${course.name} dictionary</h1>
+      <p class="muted small">Type an English word to find it in ${course.name}, or a ${course.name} word to find its meaning.</p>
+      <div class="row nowrap" style="margin:12px 0"><span class="faint">${icon('search')}</span><input class="input" id="dq" placeholder="e.g. house, to eat, beautiful" value="${q}" autocomplete="off"></div>
+      ${q ? html`
+        <h3>English → ${course.name}</h3>
+        ${en.length ? html`<div class="stack">${en.map(x => html`<div class="card flat"><strong>${x.en}</strong><div class="row" style="margin-top:6px">${x.rows.map(([w, pos, sense, rom]) => html`<button class="btn sm ghost" data-def="${w}" title="${sense || pos || ''}">${tl(w, course)}${rom ? html` <span class="tiny faint">${rom}</span>` : ''}${pos ? html` <span class="tiny faint">${pos}</span>` : ''}</button>`)}</div></div>`)}</div>` : html`<p class="small muted">No English entry starts with “${q}”.</p>`}
+        <h3 style="margin-top:16px">${course.name} → English</h3>
+        ${tgt.length ? html`<div class="stack">${tgt.map(v => html`<div class="card flat"><strong>${tl(v.t, course)}</strong>${v.tr ? html` <span class="tiny faint">${v.tr}</span>` : ''}<div class="small">${v.g}</div></div>`)}</div>` : ''}
+        <button class="btn sm" data-def="${q}">Look up “${q}” on Wiktionary</button>` : ''}
+      <p class="tiny faint" style="margin-top:16px">${status} Tap a word to see its full Wiktionary entry.</p></div>`.toString();
+    const inp = el.querySelector('#dq');
+    inp.oninput = () => { q = inp.value; const p = inp.selectionStart; draw(P); const n = el.querySelector('#dq'); n.focus(); n.setSelectionRange(p, p); };
+    if (document.activeElement === document.body) inp.focus();
+  };
+  el.onclick = async e => {
+    if (e.target.closest('[data-back]')) { vault(el, [course.id]); return; }
+    const d = e.target.closest('[data-def]'); if (!d) return;
+    const { wiktionary, wiktionaryCodes } = await import('../core/web.js');
+    const { el: sh } = sheet(html`<div class="row between"><h2>${tl(d.dataset.def, course)}</h2><button class="btn ghost icon sm" data-close>${icon('x')}</button></div><div id="def" class="small"><p class="muted">Looking up Wiktionary…</p></div>`.toString(), { label: 'Definition' });
+    const res = await wiktionary(d.dataset.def, wiktionaryCodes(course));
+    sh.querySelector('#def').innerHTML = res ? html`${res.entries.map(en => html`<p><span class="tag">${en.pos}</span></p><ol>${en.defs.map(x => html`<li>${x}</li>`)}</ol>`)}<p class="tiny faint">Wiktionary · CC BY-SA · <a href="${res.url}" target="_blank" rel="noopener">open</a></p>`.toString() : '<p class="muted">No Wiktionary entry found for this form.</p>';
+  };
+  draw(null);
 }
 
 function detail(course, v) {
