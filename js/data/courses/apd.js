@@ -3,11 +3,11 @@ import { makeCourse, V } from './_make.js';
 // Sudanese Arabic (Khartoum). Spelling follows common informal usage in Arabic script.
 // Transliteration: ʾ glottal stop, ʿ ʿayn, ḥ, kh, gh, sh, j (ج), g (ق in everyday words); ē, ō long vowels.
 // Authored for LanguageForge (original examples and dialogues); awaiting review by a native Sudanese speaker.
-// Scope is deliberately A1–A2: essentials and the grammar points that are stable in Khartoum speech.
+// Base file: A1–A2 essentials; B1–C1 continue in ext-apd-c1.js.
 export default makeCourse({
   id: 'apd', catalogId: 'apd', name: 'Sudanese Arabic', variety: 'Khartoum Sudanese Arabic',
   script: 'arabic', dir: 'rtl', bcp47: 'ar-SD', tts: ['ar-SD', 'ar'], sr: 'ar-SD', hue: 48, emblem: 'س', translit: true,
-  review: 'Authored for LanguageForge; awaiting review by a native Sudanese speaker. Written units cover A1–A2 essentials only.',
+  review: 'Authored for LanguageForge; awaiting review by a native Sudanese speaker. Written units now run A1–C1 (B1–C1 added 30 November in ext-apd-c1.js); the higher levels are the least certain part.',
   ttsNote: 'Few devices have a Sudanese voice; audio usually falls back to another Arabic voice. Treat it as approximate.',
   sources: [{ title: 'Hillelson — Sudan Arabic: English–Arabic Vocabulary (1925, public domain)', use: 'Lexical reference' }, { title: 'Persson & Persson — Sudanese Colloquial Arabic for Beginners (SIL, 1979)', use: 'Course reference' }, { title: 'Original dialogues', use: 'Written for this app' }],
   persons: ['ana', 'inta', 'inti', 'hu', 'hi', 'niḥna', 'intu', 'hum'],

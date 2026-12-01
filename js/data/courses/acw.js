@@ -3,11 +3,11 @@ import { makeCourse, V } from './_make.js';
 // Hijazi Arabic (urban Jeddah / Mecca / Medina). Spelling follows common informal usage in Arabic script.
 // Transliteration: ʾ glottal stop, ʿ ʿayn, ḥ, kh, gh, sh, g (ق in everyday words); ē, ō long vowels.
 // Authored for LanguageForge (original examples and dialogues); awaiting review by a native Hijazi speaker.
-// Scope is deliberately A1–A2: essentials and the grammar points that are stable across urban Hijazi.
+// Base file: A1–A2 essentials; B1–C1 continue in ext-acw-c1.js.
 export default makeCourse({
   id: 'acw', catalogId: 'acw', name: 'Hijazi Arabic', variety: 'Urban Hijazi Arabic (Jeddah, Mecca, Medina)',
   script: 'arabic', dir: 'rtl', bcp47: 'ar-SA', tts: ['ar-SA', 'ar'], sr: 'ar-SA', hue: 140, emblem: 'ح', translit: true,
-  review: 'Authored for LanguageForge; awaiting review by a native Hijazi speaker. Written units cover A1–A2 essentials only.',
+  review: 'Authored for LanguageForge; awaiting review by a native Hijazi speaker. Written units now run A1–C1 (B1–C1 added 30 November in ext-acw-c1.js); the higher levels are the least certain part.',
   ttsNote: 'Saudi Arabic voices, where available, are not specifically Hijazi; treat device audio as approximate.',
   sources: [{ title: 'Omar — Saudi Arabic: Urban Hijazi Dialect, Basic Course (Foreign Service Institute, 1975)', use: 'Course reference' }, { title: 'Original dialogues', use: 'Written for this app' }],
   persons: ['ana', 'inta', 'inti', 'huwa', 'hiya', 'iḥna', 'intu', 'humma'],

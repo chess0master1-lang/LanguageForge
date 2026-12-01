@@ -3,11 +3,11 @@ import { makeCourse, V } from './_make.js';
 // Najdi Arabic (urban Riyadh). Spelling follows common informal usage in Arabic script.
 // Transliteration: ʾ glottal stop, ʿ ʿayn, ḥ, kh, gh, sh, g (ق), ch (feminine -ich in traditional speech); ē, ō long vowels.
 // Authored for LanguageForge (original examples and dialogues); awaiting review by a native Najdi speaker.
-// Scope is deliberately A1–A2: essentials and the grammar points that are stable in urban Riyadh speech.
+// Base file: A1–A2 essentials; B1–C1 continue in ext-ars-c1.js.
 export default makeCourse({
   id: 'ars', catalogId: 'ars', name: 'Najdi Arabic', variety: 'Urban Najdi Arabic (Riyadh)',
   script: 'arabic', dir: 'rtl', bcp47: 'ar-SA', tts: ['ar-SA', 'ar'], sr: 'ar-SA', hue: 30, emblem: 'ن', translit: true,
-  review: 'Authored for LanguageForge; awaiting review by a native Najdi speaker. Written units cover A1–A2 essentials only. Younger urban speakers often use -ik where older or rural speakers say -ich / -ts.',
+  review: 'Authored for LanguageForge; awaiting review by a native Najdi speaker. Written units now run A1–C1 (B1–C1 added 30 November in ext-ars-c1.js); the higher levels are the least certain part. Younger urban speakers often use -ik where older or rural speakers say -ich / -ts.',
   ttsNote: 'Saudi Arabic voices, where available, are not specifically Najdi; treat device audio as approximate.',
   sources: [{ title: 'Ingham — Najdi Arabic: Central Arabian (John Benjamins, 1994)', use: 'Grammar reference' }, { title: 'Original dialogues', use: 'Written for this app' }],
   persons: ['ana', 'inta', 'inti', 'hu', 'hi', 'iḥna', 'intum', 'hum'],
