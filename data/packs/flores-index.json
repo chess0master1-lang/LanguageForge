@@ -2449,6 +2449,125 @@
 "B2": 803,
 "C1": 904
 }
+},
+{
+"code": "flo_arb",
+"id": "arb",
+"flores": "arb_Arab",
+"name": "Modern Standard Arabic",
+"script": "arabic",
+"dir": "rtl",
+"bcp47": "arb",
+"n": 2009,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 302,
+"B2": 803,
+"C1": 904
+}
+},
+{
+"code": "flo_arz",
+"id": "arz",
+"flores": "arz_Arab",
+"name": "Egyptian Arabic",
+"script": "arabic",
+"dir": "rtl",
+"bcp47": "arz",
+"n": 2009,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 302,
+"B2": 803,
+"C1": 904
+}
+},
+{
+"code": "flo_acm",
+"id": "acm",
+"flores": "acm_Arab",
+"name": "Iraqi (Mesopotamian) Arabic",
+"script": "arabic",
+"dir": "rtl",
+"bcp47": "acm",
+"n": 2009,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 302,
+"B2": 803,
+"C1": 904
+}
+},
+{
+"code": "flo_aeb",
+"id": "aeb",
+"flores": "aeb_Arab",
+"name": "Tunisian Arabic",
+"script": "arabic",
+"dir": "rtl",
+"bcp47": "aeb",
+"n": 2009,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 302,
+"B2": 803,
+"C1": 904
+}
+},
+{
+"code": "flo_ajp",
+"id": "ajp",
+"flores": "ajp_Arab",
+"name": "South Levantine Arabic",
+"script": "arabic",
+"dir": "rtl",
+"bcp47": "ajp",
+"n": 2009,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 302,
+"B2": 803,
+"C1": 904
+}
+},
+{
+"code": "flo_apc",
+"id": "apc",
+"flores": "apc_Arab",
+"name": "Levantine Arabic",
+"script": "arabic",
+"dir": "rtl",
+"bcp47": "apc",
+"n": 2009,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 302,
+"B2": 803,
+"C1": 904
+}
+},
+{
+"code": "flo_ary",
+"id": "ary",
+"flores": "ary_Arab",
+"name": "Moroccan Darija",
+"script": "arabic",
+"dir": "rtl",
+"bcp47": "ary",
+"n": 2004,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 301,
+"B2": 802,
+"C1": 901
+}
 }
 ]
 }

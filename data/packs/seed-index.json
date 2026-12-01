@@ -494,6 +494,23 @@
 "B2": 2471,
 "C1": 2779
 }
+},
+{
+"code": "seed_arz",
+"id": "arz",
+"flores": "arz_Arab",
+"name": "Egyptian Arabic",
+"script": "arabic",
+"dir": "rtl",
+"bcp47": "arz",
+"n": 6190,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 929,
+"B2": 2476,
+"C1": 2785
+}
 }
 ]
 }

@@ -231,17 +231,17 @@ rare-script glosses. Some typos from older dictionaries in PanLex (seen in Shona
 course) and `flo_yue` add about 2,000 professionally translated FLORES-200 sentences each. Quechua had 535 real
 sentences before, and Cantonese had 649 at B2–C1.
 
-**Arabic varieties: built and measured, not shipped (owner's decision pending).** On 30 November the owner chose to
-write the Arabic dialects as courses rather than use FLORES dialect text. FLORES packs for MSA, Egyptian, Iraqi,
-Tunisian, South and North Levantine and Moroccan, plus NLLB-Seed Egyptian, were built and checked but are not in the
-app. Measurements, for that decision:
+**Arabic varieties: shipped on the owner's approval (1 December).** On 30 November the owner had chosen authored
+dialect courses over FLORES dialect text. After seeing these measurements, the owner approved shipping FLORES packs
+for MSA, Egyptian, Iraqi, Tunisian, South and North Levantine and Moroccan, plus NLLB-Seed Egyptian. Each course gains
+80 B1–C1 reading units, and core words rose (Iraqi 308 → 1,352, Tunisian 759 → 2,068); courses under 1,000 core words
+fell from 11 to 9. Najdi stays without FLORES text. The measurements:
 - FLORES Najdi: 67% of lines are identical to the MSA line, so it is unusable as Najdi.
 - NLLB-Seed Moroccan: 1% of sentences contain Darija markers (ديال, دابا, بزاف, غادي…) and 39% contain MSA markers,
   so it is MSA.
 - The other dialect sets differ from MSA in 31% (Iraqi) to 63% (Moroccan) of words per sentence. FLORES Moroccan
   has 60% Darija markers and 2% MSA markers; Egyptian (FLORES and Seed) has about 50% Egyptian markers. They are
-  formal written news and encyclopaedia text. Adding them would give each course 80 B1–C1 reading units and raise its
-  core words (for example Moroccan 67 → 3,425).
+  formal written news and encyclopaedia text; each pack's note says so.
 
 **Dictation (native read speech, transcript only).** `scripts/listening/build_openslr.py` takes 60 clips each from
 Google’s crowdsourced OpenSLR corpora (CC BY-SA 4.0): Sesotho and Setswana (SLR32), Sinhala (SLR30), Sundanese (SLR44)
