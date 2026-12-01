@@ -3,16 +3,16 @@
 Generated 2026-12-01 by `scripts/report/registry.mjs` from the shipped data. Statuses follow the ladder in docs/MISSION.md; the two top rungs need native speakers and real learners, so no language holds them yet. **No language is claimed to take a learner to a certified level.**
 
 - Catalogue languages: **379** (plus 13 varieties studied through a related course)
-- not started: **21**
+- not started: **20**
 - resources acquired: **178**
 - curriculum under development: **5**
-- partially functional: **174**
+- partially functional: **175**
 - curriculum complete: **0**
 - technically validated: **1**
 - linguistically reviewed: **0**
 - educationally validated: **0**
-- Major languages with any C2 units: **24 of 25**
-- Skill readiness (✓ across languages): speaking 175, listening 109, reading 226, writing 358, grammar 175, vocabulary 144
+- Major languages with any C2 units: **25 of 25**
+- Skill readiness (✓ across languages): speaking 175, listening 109, reading 226, writing 359, grammar 176, vocabulary 144
 - Shared writing/speaking task path: 60 writing and 50 speaking tasks, A1–C1, with rubrics (every course)
 - Storage attributable to language data: **0.74 GB** of the 150 GB ceiling
 
@@ -26,7 +26,6 @@ Generated 2026-12-01 by `scripts/report/registry.mjs` from the shipped data. Sta
 | Chaldean Neo-Aramaic (`cld`) | C1 | not started | 0/0/0/0/0/0 | 0 | 0 · 0 | 0 | 0 (0) | — | ✗ ✗ ✗ ✗ ✗ ✗ | 0 | no course or sentence pack |
 | Classical Armenian (`xcl`) | C1 | not started | 0/0/0/0/0/0 | 0 | 0 · 0 | 0 | 0 (0) | — | ✗ ✗ ✗ ✗ ✗ ✗ | 0 | no course or sentence pack |
 | Classical Mandaic (`myz`) | C1 | not started | 0/0/0/0/0/0 | 0 | 0 · 0 | 0 | 0 (0) | — | ✗ ✗ ✗ ✗ ✗ ✗ | 0 | no course or sentence pack |
-| English (`en`) | C2 | not started | 0/0/0/0/0/0 | 0 | 0 · 0 | 0 | 0 (0) | — | ✗ ✗ ✗ ✗ ✗ ✗ | 0 | no course or sentence pack |
 | Ge'ez (`gez`) | C1 | not started | 0/0/0/0/0/0 | 0 | 0 · 0 | 0 | 0 (0) | — | ✗ ✗ ✗ ✗ ✗ ✗ | 0 | no course or sentence pack |
 | Hittite (`hit`) | C1 reading (historical: no modern conversational target) | not started | 0/0/0/0/0/0 | 0 | 0 · 0 | 0 | 0 (0) | — | ✗ ✗ ✗ ✗ ✗ ✗ | 0 | no course or sentence pack |
 | Imperial (Official) Aramaic (`arc`) | C1 reading (historical: no modern conversational target) | not started | 0/0/0/0/0/0 | 0 | 0 · 0 | 0 | 0 (0) | — | ✗ ✗ ✗ ✗ ✗ ✗ | 0 | no course or sentence pack |
@@ -253,6 +252,7 @@ Generated 2026-12-01 by `scripts/report/registry.mjs` from the shipped data. Sta
 | Danish (`da`) | C2 | partially functional | 7/11/2/4/4/1 | 28 | 740 · 8,954 | 5,181 | 12,009 (5,907) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 4.9 | B1: 2/6 units, 2/5 grammar topics |
 | Dutch (`nl`) | C2 | partially functional | 7/11/3/4/5/1 | 28 | 1142 · 14,174 | 5,196 | 22,009 (10,707) | 60 FLEURS, 8,046 Tatoeba | ✓ ✓ ✓ ✓ ✓ ✓ | 6 | B1: 3/6 units, 3/5 grammar topics |
 | Egyptian Arabic (`arz`) | C1 | partially functional | 6/13/12/8/5/1 | 27 | 646 · 7,750 | 5,289 | 9,543 (6,976) | — | ✓ ✗ ✓ ✓ ✓ ✓ | 5.4 | no native audio |
+| English (`en`) | C2 | partially functional | 0/0/0/0/6/6 | 0 | 12 · 123 | 120 | 0 (0) | — | ◐ ✗ ✗ ✓ ✓ ✗ | 0 | A1: 0/6 units, 0/5 grammar topics, no role-play; A2: 0/6 units, 0/5 grammar topics, no role-play, no reading text; B1: 0/6 units, 0/5 grammar topics, no role-play, no reading text; B2: 0/4 units, 0/3 grammar topics, no role-play, no reading text; 120 glossed words (< 2,500); little B2–C1 reading; no native audio; role-plays not at every level; no dictionary file |
 | Estonian (`et`) | C1 | partially functional | 7/12/2/2/4/1 | 27 | 479 · 5,555 | 5,178 | 5,513 (2,511) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 3.7 | B1: 2/6 units, 2/5 grammar topics; B2: 2/4 units, 2/3 grammar topics |
 | Faroese (`fao`) | C1 | partially functional | 4/5/2/2/4/0 | 21 | 336 · 3,747 | 5,075 | 2,401 (1,712) | — | ✓ ✗ ✓ ✓ ✓ ✓ | 1.9 | A1: 4/6 units, 4/5 grammar topics; A2: 5/6 units; B1: 2/6 units, 2/5 grammar topics; B2: 2/4 units, 2/3 grammar topics; no native audio |
 | Fijian (`fj`) | C1 | partially functional | 7/14/2/2/4/0 | 19 | 174 · 2,034 | 1,219 | 2,045 (1,705) | 1 words | ✓ ◐ ✓ ✓ ✓ ◐ | 1 | B1: 2/6 units, 2/5 grammar topics; B2: 2/4 units, 2/3 grammar topics; 1,219 glossed words (< 2,500); word recordings only |
@@ -299,7 +299,7 @@ Generated 2026-12-01 by `scripts/report/registry.mjs` from the shipped data. Sta
 | Krio (`kri`) | C1 | partially functional | 4/12/2/2/4/0 | 0 | 33 · 265 | 307 | 0 (0) | — | ✓ ✗ ✗ ✓ ✓ ✗ | 0 | A1: 4/6 units, 4/5 grammar topics; B1: 2/6 units, 2/5 grammar topics, no reading text; B2: 2/4 units, 2/3 grammar topics, no reading text; 307 glossed words (< 2,500); little B2–C1 reading; no native audio |
 | Kyrgyz (`ky`) | C1 | partially functional | 6/10/2/2/4/0 | 21 | 336 · 3,717 | 5,133 | 2,203 (1,706) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 3.8 | B1: 2/6 units, 2/5 grammar topics; B2: 2/4 units, 2/3 grammar topics |
 | Lao (`lo`) | C1 | partially functional | 6/10/2/2/4/0 | 21 | 339 · 3,746 | 5,124 | 2,231 (1,760) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 4.3 | B1: 2/6 units, 2/5 grammar topics; B2: 2/4 units, 2/3 grammar topics |
-| Latin (`lat`) | C1 | partially functional | 4/10/3/2/4/1 | 27 | 774 · 9,362 | 5,147 | 13,073 (5,700) | 5 words | ✓ ◐ ✓ ✓ ✓ ✓ | 3.8 | A1: 4/6 units, 4/5 grammar topics; B1: 3/6 units, 3/5 grammar topics, no reading text; B2: 2/4 units, 2/3 grammar topics; word recordings only |
+| Latin (`lat`) | C1 | partially functional | 4/10/3/2/4/1 | 27 | 774 · 9,362 | 5,147 | 13,073 (5,700) | 20 words | ✓ ◐ ✓ ✓ ✓ ✓ | 3.9 | A1: 4/6 units, 4/5 grammar topics; B1: 3/6 units, 3/5 grammar topics, no reading text; B2: 2/4 units, 2/3 grammar topics; word recordings only |
 | Latvian (`lv`) | C1 | partially functional | 7/11/2/2/4/1 | 28 | 630 · 7,536 | 5,174 | 9,309 (4,707) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 4.6 | B1: 2/6 units, 2/5 grammar topics; B2: 2/4 units, 2/3 grammar topics |
 | Levantine Arabic (`apc`) | C1 | partially functional | 9/11/6/2/2/1 | 20 | 288 · 3,228 | 4,051 | 2,143 (1,707) | 4 words | ✓ ◐ ✓ ✓ ✓ ✓ | 1.8 | B2: 2/4 units, 2/3 grammar topics; C1: 2/4 units, 2/3 grammar topics; word recordings only |
 | Libyan Arabic (`ayl`) | C1 | partially functional | 4/3/2/2/2/0 | 0 | 20 · 169 | 231 | 0 (0) | — | ✓ ✗ ✗ ✓ ✓ ✗ | 0 | A1: 4/6 units, 4/5 grammar topics; A2: 3/6 units, 3/5 grammar topics; B1: 2/6 units, 2/5 grammar topics, no reading text; B2: 2/4 units, 2/3 grammar topics, no reading text; C1: 2/4 units, 2/3 grammar topics; 231 glossed words (< 2,500); little B2–C1 reading; no native audio |

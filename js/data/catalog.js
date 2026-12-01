@@ -103,7 +103,7 @@ export const CATALOG = [
   L('it', 'Italian', 'ita', 'Indo-European › Romance', 'Italy', 'latin', 'living', { tier: 'structured', course: 'it', endonym: 'italiano' }),
   L('pt', 'Portuguese', 'por', 'Indo-European › Romance', 'Brazil, Portugal, Africa', 'latin', 'living', { tier: 'structured', course: 'pt', endonym: 'português' }),
   L('gl', 'Galician', 'glg', 'Indo-European › Romance', 'Galicia (Spain)', 'latin', 'living', { endonym: 'galego' , tier: 'structured', course: 'gl' }),
-  L('en', 'English', 'eng', 'Indo-European › Germanic', 'Worldwide', 'latin', 'living', { endonym: 'English' }),
+  L('en', 'English', 'eng', 'Indo-European › Germanic', 'Worldwide', 'latin', 'living', { endonym: 'English', tier: 'structured', course: 'en', note: 'C1–C2 only: the app’s interface is English, so beginners cannot use it to learn English. Register, hedging, rhetoric, precision and editing for advanced learners.' }),
   L('de', 'German', 'deu', 'Indo-European › Germanic', 'Central Europe', 'latin', 'living', { tier: 'structured', course: 'de', endonym: 'Deutsch' }),
   L('lb', 'Luxembourgish', 'ltz', 'Indo-European › Germanic', 'Luxembourg', 'latin', 'living', { endonym: 'Lëtzebuergesch' , tier: 'structured', course: 'lb' }),
   L('nl', 'Dutch', 'nld', 'Indo-European › Germanic', 'Netherlands, Belgium', 'latin', 'living', { tier: 'structured', course: 'nl', endonym: 'Nederlands' }),
