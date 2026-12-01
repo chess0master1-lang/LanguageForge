@@ -179,6 +179,9 @@ def roman_target(g, d):
     return clean(t[0][1].split(' | ')[0]) if t else None
 
 
+PREFER = {}          # word → English headwords it is listed as a translation of (translation tables)
+TRANS_GLOSSES = set()   # glosses that came from the translation tables themselves: never promoted
+RANK_BY_TRANS = {'arb'}   # checked for unvocalised Arabic homographs (حرب “war”, not “to be enraged”)
 RESOLVED_ALT = set()   # glosses that came from an “X form of Y” pointer
 ALT_OF = re.compile(r'^(\([^)]*\) )?((nuqtaless|alternative|archaic|obsolete|dated|nonstandard|informal|uncommon|less common|rare|eye[- ]dialect) )?'
                     r'(form|spelling|variant) of (\S+)\s*(\([^)]*\))?\s*$', re.I)
@@ -211,13 +214,18 @@ def gloss_for(word, d):
     if not entries: return None
     lemma_entries = [e for e in entries if not e[2]]
     # short function words (в, में, de…): rare noun senses such as abbreviations or onomatopoeia go last
-    if len(word) <= 3 and any(e[0] not in ('noun', 'name', '') for e in lemma_entries):
+    # (not in Arabic or Hebrew script, where unvocalised three-letter words are mostly ordinary nouns: حرب “war”)
+    if len(word) <= 3 and script_of(word) not in ('ARABIC', 'HEBREW') and any(e[0] not in ('noun', 'name', '') for e in lemma_entries):
         lemma_entries = [e for e in lemma_entries if e[0] not in ('noun', 'name', '')]
     if len(word) <= 4:   # function words first: على “on” before the verb “to climb”
         FUNC = ('prep', 'postp', 'pron', 'conj', 'particle', 'det', 'article')
         latin = any('LATIN' in unicodedata.name(ch, '') for ch in word)
         lemma_entries.sort(key=lambda e: 0 if e[0] in ('particle', 'postp', 'suffix') and not latin else 1 if e[0] in FUNC else 2)   # Japanese の: particle first (not Spanish que)   # Japanese の: particle before pronoun
     lemma_entries.sort(key=lambda e: 2 if SPELLING_OF.match(clean(e[1].split(' | ')[0])) and e[0] not in ('prep', 'postp', 'pron', 'conj', 'particle', 'det', 'article') else 1 if (USAGE_NOTE.match(clean(e[1].split(' | ')[0])) and e[0] not in ('particle', 'postp', 'suffix')) or '(And not)' in e[1] else 0)   # a particle's “indicates …” is its meaning
+    heads = PREFER.get(word) or PREFER.get(strip_vowel_marks(word) or word)
+    if heads:   # dictionary senses that match an English word this word translates come first
+        backed = lambda e: e[1] not in TRANS_GLOSSES and any(re.search(r'(^|\W)' + re.escape(h) + r'($|\W)', clean(e[1].split(' | ')[0]).lower()) for h in heads)
+        lemma_entries.sort(key=lambda e: 0 if backed(e) else 1)
     form_entries = [e for e in entries if e[2] and not all(MISSPELL.match(clean(g)) for g in e[1].split(' | '))]
     # one meaning per part of speech first (so على gives “on” as well as the verb), then further senses
     glosses, seen_pos = [], set()
@@ -288,6 +296,18 @@ def main():
         # English-Wiktionary translation tables; not for Chinese / Japanese, whose own entries are rich and whose
         # table rows lead with English-side senses (用 “in (indicating language)”)
         if trans_dir and cid not in ('zh', 'yue', 'ja'): load_dict(os.path.join(trans_dir, cid + '.tsv'), '', own)
+        PREFER.clear(); TRANS_GLOSSES.clear()
+        tpath = os.path.join(trans_dir, cid + '.tsv') if trans_dir else ''
+        if cid in RANK_BY_TRANS and tpath and os.path.exists(tpath):
+            for line in open(tpath, encoding='utf-8'):
+                q = line.rstrip('\n').split('\t')
+                if len(q) < 3 or not q[2]: continue
+                TRANS_GLOSSES.add(q[2])
+                head = q[2].split(' (')[0].split(';')[0].strip().lower()
+                if 2 <= len(head) <= 40:
+                    PREFER.setdefault(q[0], set()).add(head)
+                    bare = strip_vowel_marks(q[0])
+                    if bare and bare != q[0]: PREFER.setdefault(bare, set()).add(head)
         used = ['Wiktionary'] if own else []
         n0 = len(own)
         if panlex_dir: load_dict(os.path.join(panlex_dir, 'joined_' + cid + '.tsv'), '', own)

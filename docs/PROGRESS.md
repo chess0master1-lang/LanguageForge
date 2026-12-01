@@ -270,6 +270,23 @@ native-speaker review, `scripts/vocab/authored/<id>.override.tsv`) fix the gramm
 with a rare reading: Japanese particles, Chinese 他/和/就/都/會, Cantonese 咗/係/喺/冇, and Korean particles and
 contractions such as 나는 and 거야. Japanese verb-ending fragments from segmentation (れ, る, った) are marked and left out.
 
+**Top-word audit across all 175 courses.** Each course's most frequent core words were read, plus random samples at
+A1–A2 in a dozen large languages. The general fixes in `build_vocab.py`:
+- A token that appears almost only in sentences whose English names a Tatoeba character (Tom, Mary, Sami, Layla, Fadil…)
+  is treated as that name.
+- Latin tokens are skipped in non-Latin courses, with the script taken from the course's taught words.
+- Kana-syllable, “(Greek letter)” and bare hanja/kanji-spelling senses are dropped.
+- “denotes …” / “expresses …” senses rank after plain meanings.
+- Short forms of “to be” / “to have” lead (French *est* “is”, not “east”).
+- “X form of Y” pointers resolve to Y's meaning, even when Y is written with tone marks or vowel signs (bare pointers
+  314 → 182).
+
+About 35 courses also have a short authored override file (`scripts/vocab/authored/<id>.override.tsv`, awaiting
+native-speaker review) for very common words whose dictionary entry leads with a wrong or rare sense: Persian است “is”
+(not “bone”), Serbo-Croatian/Czech *je* “is”, Indonesian *bisa* “can” (not “venom”), Kyrgyz *болот* “will be”, Estonian
+*või* “or” and others. After every rebuild, a sweep builds the first core-words, listening, dictation and reading lessons
+of all 175 courses (758 lessons, 13,945 exercises) and checks that each has a prompt and non-empty answers.
+
 **Correction.** The FLEURS `ar_eg` clips had been attached to the Egyptian Arabic course, but their transcripts are MSA (FLORES `arb`) read by speakers from Egypt: 17 of 60 contain MSA markers and none contain Egyptian ones. They now belong to the Modern Standard Arabic course (`lis_arb`), and Egyptian Arabic has no native sentence audio.
 
 **Still missing (honest list).** About 65 courses still have no native sentence-level listening: most Arabic
