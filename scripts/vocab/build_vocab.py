@@ -219,7 +219,7 @@ def gloss_for(word, d):
         lemma_entries = [e for e in lemma_entries if e[0] not in ('noun', 'name', '')]
     if len(word) <= 4:   # function words first: على “on” before the verb “to climb”
         FUNC = ('prep', 'postp', 'pron', 'conj', 'particle', 'det', 'article')
-        latin = any('LATIN' in unicodedata.name(ch, '') for ch in word)
+        latin = script_of(word) not in ('CJK', 'HANGUL')   # particle-first is for Japanese / Korean / Chinese particles only
         lemma_entries.sort(key=lambda e: 0 if e[0] in ('particle', 'postp', 'suffix') and not latin else 1 if e[0] in FUNC else 2)   # Japanese の: particle first (not Spanish que)   # Japanese の: particle before pronoun
     lemma_entries.sort(key=lambda e: 2 if SPELLING_OF.match(clean(e[1].split(' | ')[0])) and e[0] not in ('prep', 'postp', 'pron', 'conj', 'particle', 'det', 'article') else 1 if (USAGE_NOTE.match(clean(e[1].split(' | ')[0])) and e[0] not in ('particle', 'postp', 'suffix')) or '(And not)' in e[1] else 0)   # a particle's “indicates …” is its meaning
     heads = PREFER.get(word) or PREFER.get(strip_vowel_marks(word) or word)

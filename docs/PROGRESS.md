@@ -270,6 +270,16 @@ native-speaker review, `scripts/vocab/authored/<id>.override.tsv`) fix the gramm
 with a rare reading: Japanese particles, Chinese 他/和/就/都/會, Cantonese 咗/係/喺/冇, and Korean particles and
 contractions such as 나는 and 거야. Japanese verb-ending fragments from segmentation (れ, る, った) are marked and left out.
 
+**Dictionary re-extracted for 160 languages.** The first English-Wiktionary extract had lost entries. Where a page has
+two etymologies with the same part of speech, one was dropped: Arabic حرب “war”, Hebrew טוב “good”, Russian деньги
+“money” (shown as “genitive singular”), French poulet “chicken” (shown as slang “copper”). That affected 12% of Hebrew's
+top 2,000 words. Every course language was re-extracted in one pass over kaikki's raw dump with every etymology kept
+(senses tagged obsolete or archaic skipped). Each new file was accepted only if its headwords covered at least half of
+the old file's. 160 languages passed and were merged in front of the old rows. Twelve kept their old file, either
+because the dump files them under another code (Hokkien, Western Armenian, Western Panjabi…) or because they fell just
+under the bar (Afrikaans 50%, Javanese 48%). Chinese and Arabic had been re-extracted from their own kaikki files
+earlier. Total core words: 699,054 (median 5,000).
+
 **Top-word audit across all 175 courses.** Each course's most frequent core words were read, plus random samples at
 A1–A2 in a dozen large languages. The general fixes in `build_vocab.py`:
 - A token that appears almost only in sentences whose English names a Tatoeba character (Tom, Mary, Sami, Layla, Fadil…)
