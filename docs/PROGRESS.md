@@ -309,8 +309,9 @@ of all 175 courses (758 lessons, 13,945 exercises) and checks that each has a pr
 as translating in Wiktionary's translation tables, with the same part of speech. Examples: MSA وقت “time” (not “to time”),
 حركة “movement”, خط “line”. Hebrew was tried and left out, because some common words got worse (חג, הן).
 
-**More dictation.** Uyghur gained 60 recordings from THUYG-20 (Apache 2.0), converted to Arabic script with the corpus's
-own letter table. A Faroese corpus (SLR125, CC BY 4.0, 28 GB of long recordings with TextGrid transcripts) is a candidate
+**More dictation (next step).** `scripts/listening/build_thuyg.py` builds a Uyghur dictation pack from THUYG-20 (Apache 2.0),
+with the corpus's own letter table converting to Arabic script. Its archive puts 2 GB of audio before the transcripts, and
+the stream didn't finish in today's session, so the pack is **not shipped yet**. Run the script to add it. A Faroese corpus (SLR125, CC BY 4.0, 28 GB of long recordings with TextGrid transcripts) is a candidate
 for later.
 
 **Correction.** The FLEURS `ar_eg` clips had been attached to the Egyptian Arabic course, but their transcripts are MSA (FLORES `arb`) read by speakers from Egypt: 17 of 60 contain MSA markers and none contain Egyptian ones. They now belong to the Modern Standard Arabic course (`lis_arb`), and Egyptian Arabic has no native sentence audio.
