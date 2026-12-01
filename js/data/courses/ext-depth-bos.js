@@ -1,0 +1,40 @@
+import { depthBlock } from './_depth.js';
+
+// Bosnian B2 → C1 depth (reported speech, connectors, argument, hedging, disagreement) with a C1 opinion text.
+// Original examples authored for LanguageForge; awaiting native-speaker review.
+export const EXT_DEPTH_BOS = depthBlock('bos', 14, {
+  pre: [{ key: 'reported', level: 'B2', title: 'Rekao je da…: reported speech', goal: 'Report statements and questions.', can: ['Use da for statements', 'Report yes/no questions with da li'],
+    words: [['pitati', 'to ask', 'v'], ['objasniti', 'to explain', 'v'], ['vijest', 'piece of news', 'n']],
+    summary: 'Rekao je da će doći sutra (he said he would come tomorrow); Pitala je da li govorim bosanski (she asked whether I speak Bosnian).',
+    body: ['**da** introduces statements, and the tense stays as in the original words: “I’ll come” → *Rekao je da će doći*.', '**Yes/no questions** take *da li* (also *je li*); question words stay: *Ne znam gdje živi*.', '**Requests**: *da* + present: *Rekla mi je da sačekam* (she told me to wait).'],
+    ex: [['Rekao je da će doći sutra.', 'He said that he would come tomorrow.'], ['Pitala je da li govorim bosanski.', 'She asked whether I speak Bosnian.'], ['Ne znam gdje živi.', 'I don’t know where he lives.']],
+    drills: [['whether: da ___', ['li']], ['He said that…: Rekao je ___ …', ['da']]] }],
+  conn: { label: 'Iako, uprkos, da bih', can: ['Use iako and uprkos + dative', 'Use da / da bi for purpose', 'Use zato, naprotiv, osim toga'],
+    words: [ ['uprkos', 'despite (+ dative)', 'prep'], ['naprotiv', 'on the contrary', 'adv'],],
+    summary: 'Iako je padala kiša, išli smo u šetnju (although it rained, we went for a walk); Uprkos kiši, utakmica je održana (despite the rain the match was held).',
+    body: ['**Although**: *iako / mada*; **despite**: *uprkos* + dative (*uprkos kiši*).', '**Purpose**: *da* + present or *da bi* + conditional: *Ustajem rano da ne bih zakasnio*.', '**Linking**: *zato* (that is why), *naprotiv* (on the contrary), *osim toga* (moreover).'],
+    ex: [['Iako je padala kiša, išli smo u šetnju.', 'Although it was raining, we went for a walk.'], ['Uprkos kiši, utakmica je održana.', 'Despite the rain, the match was held.'], ['Ustajem rano da ne bih zakasnio.', 'I get up early so as not to be late.']],
+    drills: [['although: ___', ['iako', 'mada']], ['despite the rain: uprkos ___', ['kiši']]] },
+  arg: { can: ['Use s jedne strane … s druge strane', 'Use po mom mišljenju, dakle, ukratko'],
+    words: [['s jedne strane', 'on the one hand', 'phrase'], ['s druge strane', 'on the other hand', 'phrase'], ['po mom mišljenju', 'in my opinion', 'phrase'], ['ukratko', 'in short', 'adv']],
+    summary: 'Prvo, drugo; s jedne strane … s druge strane; po mom mišljenju; dakle; ukratko.',
+    body: ['**Ordering**: *prvo, drugo, osim toga, na kraju* (finally).', '**Balancing**: *s jedne strane …, s druge strane …*.', '**Positioning**: *po mom mišljenju* (in my opinion), *na primjer*, *dakle* (so), *ukratko* (in short).'],
+    ex: [['S jedne strane veliki grad nudi posao, s druge strane život je tamo skup.', 'On the one hand a big city offers work; on the other, life there is expensive.'], ['Po mom mišljenju obrazovanje je najvažnije.', 'In my opinion, education matters most.']],
+    drills: [['in short: ___', ['ukratko']], ['for example: na ___', ['primjer']]] },
+  hedge: { label: 'Vjerovatno, navodno, čini se', can: ['Use vjerovatno, valjda', 'Use navodno, čini se da and smatra se da'],
+    words: [['vjerovatno', 'probably', 'adv'], ['navodno', 'reportedly; allegedly', 'adv'], ['smatra se', 'it is considered', 'phrase']],
+    summary: 'Vjerovatno (probably), valjda (I suppose); Navodno je vrlo bogat (he is reportedly very rich); Čini se da … (it seems that …).',
+    body: ['**Probability**: *sigurno* (surely), *vjerovatno* (probably), *valjda* (I suppose), *možda* (perhaps).', '**Hearsay**: *navodno* (reportedly, allegedly).', '**Formal distance**: *čini se da …*, *smatra se da …*.'],
+    ex: [['Čini se da će sastanak biti odgođen.', 'It seems the meeting will be postponed.'], ['Smatra se da je ova džamija stara hiljadu godina.', 'This mosque is considered to be a thousand years old.']],
+    drills: [['probably: ___', ['vjerovatno']], ['reportedly: ___', ['navodno']]] },
+  dis: { label: 'Doduše … ali', can: ['Concede with doduše … ali', 'Disagree with ne slažem se u potpunosti'],
+    words: [['doduše', 'admittedly', 'adv'], ['slagati se', 'to agree', 'v'], ['prigovor', 'objection', 'n']],
+    summary: 'Doduše, skupo je, ali se isplati (admittedly it’s expensive, but it pays off); Ne slažem se u potpunosti s vama (I don’t entirely agree with you).',
+    body: ['**Concede, then counter**: *Doduše …, ali …*, *Imate pravo, međutim …*.', '**Disagree politely**: *Ne slažem se u potpunosti s vama*, *Ja to vidim malo drugačije*.', '**Steer the discussion**: *Vratimo se na temu*.'],
+    ex: [['Doduše, skupo je, ali se isplati.', 'Admittedly it’s expensive, but it pays off.'], ['Ne slažem se u potpunosti s vama.', 'I don’t entirely agree with you.']],
+    drills: [['admittedly: ___', ['doduše']], ['I don’t agree: Ne ___ se', ['slažem']]] },
+  text: { title: 'Nastava na daljinu: mišljenje', paras: [
+    ['S jedne strane, nastava na daljinu dala je učenicima na selu nove mogućnosti, s druge strane, nema svaka kuća dobar internet.', 'On the one hand, distance teaching gave village pupils new opportunities; on the other, not every house has good internet.'],
+    ['Iako se iz videa može mnogo naučiti, učitelja ništa ne može zamijeniti.', 'Although much can be learned from videos, nothing can replace a teacher.'],
+    ['Po mom mišljenju, dakle, najbolje je kombinovati oboje.', 'In my opinion, then, it is best to combine both.']] },
+});
