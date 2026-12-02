@@ -498,6 +498,11 @@ export const EXT_ADV_LB = advBlock('lb', 25, [
     "opgehuewen",
     "lifted, cancelled (participle)",
     "v"
+   ],
+   [
+    "D’Ausgangsspär",
+    "the curfew",
+    "n"
    ]
   ],
   "grammar": {
@@ -1130,6 +1135,11 @@ export const EXT_ADV_LB = advBlock('lb', 25, [
     "Dir",
     "you (polite, one or more people)",
     "pron"
+   ],
+   [
+    "Är",
+    "your (polite, feminine and plural)",
+    "det"
    ],
    [
     "Äre",
