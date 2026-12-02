@@ -235,6 +235,13 @@ export const SCRIPTS = {
     signs: 'া ি ী ু ূ ৃ ে ৈ ো ৌ ্ ং ঃ ঁ'.split(' ').filter(Boolean),
     extras: [],
   },
+  tifinagh: {
+    id: 'tifinagh', name: 'Tifinagh (IRCAM)', dir: 'ltr',
+    intro: 'Neo-Tifinagh as standardised by IRCAM in Morocco for Standard Moroccan Tamazight: 33 letters written left to right, one letter for each sound, with no capital letters. The small mark ⵯ after ⴳ or ⴽ marks a rounded (labialised) consonant. Values follow the IRCAM Latin transcription.',
+    letters: abc('ⴰ a|ⴱ b|ⴳ g|ⴳⵯ gʷ|ⴷ d|ⴹ ḍ|ⴻ e|ⴼ f|ⴽ k|ⴽⵯ kʷ|ⵀ h|ⵃ ḥ|ⵄ ɛ|ⵅ x|ⵇ q|ⵉ i|ⵊ j|ⵍ l|ⵎ m|ⵏ n|ⵓ u|ⵔ r|ⵕ ṛ|ⵖ ɣ|ⵙ s|ⵚ ṣ|ⵛ c (š)|ⵜ t|ⵟ ṭ|ⵡ w|ⵢ y|ⵣ z|ⵥ ẓ'),
+    signs: ['ⵯ'],
+    extras: [],
+  },
   lao: {
     id: 'lao', name: 'Lao consonants', dir: 'ltr',
     intro: '27 consonants in three tone classes (high, mid, low), close cousins of the Thai letters. Vowels are signs written around the consonant, and tone marks sit above it. Values are initial sounds.',
