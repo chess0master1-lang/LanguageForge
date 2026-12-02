@@ -465,7 +465,7 @@ export const EXT_ADV_SN = advBlock('sn', 24, [
      "Apia is the capital of Samoa. The town is on the island of Upolu and has a population of just under 40,000."
     ],
     [
-     "Apia rakatangwa kumakore ekuma 1850 uye ndiro raiva guta hombe rinozivikanwa reSamoa kutangira muna 1959. Chiteshi chengarava chaiva nzvimbo yekumisirikidzana kwengarava dzemugungwa muna1889 apo ngarava nomwe dzeku Germany, neUS, uye Britain dzakaramba kusiya chiteshi chengarava.",
+     "Apia rakatangwa kumakore ekuma 1850 uye ndiro raiva guta hombe rinozivikanwa reSamoa kutangira muna 1959. Chiteshi chengarava chaiva nzvimbo yekumisirikidzana kwengarava dzemugungwa muna 1889 apo ngarava nomwe dzeku Germany, neUS, uye Britain dzakaramba kusiya chiteshi chengarava.",
      "Apia was founded in the 1850s and has been the official capital of Samoa since 1959. The harbour was the site of a naval standoff in 1889, when seven ships from Germany, the US and Britain refused to leave the harbour."
     ],
     [
