@@ -24,7 +24,7 @@ export function gapsFor(course, id) {
   const authored = course.units.filter(u => u.n < 100 && !u.corpus);
   const levelOf = g => g.level || course.units.find(u => u.n === g.u)?.level;
   const out = {};
-  const levels = MAJOR.has(id) ? ['B1', 'B2', 'C1', 'C2'] : ['B1', 'B2', 'C1'];
+  const levels = MAJOR.has(id) ? ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'] : ['A1', 'A2', 'B1', 'B2', 'C1'];
   for (const L of levels) {
     const [nu, ng] = DEPTH[L] || [4, 3];
     const units = authored.filter(u => u.level === L).length;
@@ -58,7 +58,8 @@ export function buildBrief(id) {
   for (const L of ['A1', 'A2', 'B1', 'B2', 'C1', 'C2']) existing[L] = { units: course.units.filter(u => u.level === L && !u.corpus).map(u => `${u.title} — ${(u.can || []).join('; ')}`), grammar: course.grammar.filter(g => !g.intro && levelOf(g) === L).map(g => g.title) };
   const profile = existsSync(new URL(`data/profile/${id}.json`, root)) ? JSON.parse(readFileSync(new URL(`data/profile/${id}.json`, root), 'utf8')).facts.filter(f => f.src === 'WALS').map(f => `${f.feature}: ${f.value}`) : [];
   // attested sentences by band from the course's packs (foundation: beginner bands, plus everyday utterances and topic examples)
-  const bands = foundation ? ['A1', 'A2', 'B1'] : ['B1', 'B2', 'C1'];
+  const lowGap = !foundation && sections.some(x => x.level === 'A1' || x.level === 'A2');
+  const bands = foundation ? ['A1', 'A2', 'B1'] : lowGap ? ['A1', 'A2', 'B1', 'B2', 'C1'] : ['B1', 'B2', 'C1'];
   const codes = [...new Set([l.pack, ...(EXTRA_PACKS[id] || [])].filter(Boolean))];
   const byBand = Object.fromEntries(bands.map(b => [b, []]));
   let charTokens = false, dir = course.dir, bcp47 = null;
@@ -83,7 +84,7 @@ export function buildBrief(id) {
   const patterns = {};
   if (existsSync(new URL(`data/patterns/${id}.json`, root))) for (const p of JSON.parse(readFileSync(new URL(`data/patterns/${id}.json`, root), 'utf8')).patterns) if (bands.includes(p.level) || (foundation && p.level === 'A1')) patterns[`${p.name} (${p.level})`] = p.rows.slice(0, 8).map(r => [r[1], r[2][0]]);
   // core words at the brief's levels
-  const wordBands = foundation ? ['A1', 'A2'] : ['B1', 'B2', 'C1'];
+  const wordBands = foundation ? ['A1', 'A2'] : lowGap ? ['A1', 'A2', 'B1', 'B2', 'C1'] : ['B1', 'B2', 'C1'];
   const words = existsSync(new URL(`data/vocab/${id}.json`, root)) ? JSON.parse(readFileSync(new URL(`data/vocab/${id}.json`, root), 'utf8')).words.filter(w => wordBands.includes(w[3])).slice(0, foundation ? 220 : 160).map(w => [w[0], String(w[1]).split(' — ')[0].slice(0, 60), w[2], w[3]]) : [];
   const sample = course.dialogues.find(d => d.level === 'B1' || d.level === 'A2') || course.dialogues[0];
   return { id, name: course.name, script: course.script, dir: dir || 'ltr', bcp47: bcp47 || l.iso, translit: !!course.translit, charTokens: charTokens || !!course.charTokens, major: MAJOR.has(id), foundation, first, gaps, sections, existing, profile, sentences, patterns, words, sample: sample ? { title: sample.title, lines: sample.lines.slice(0, 4) } : null, corpusSize: Object.values(byBand).reduce((s, a) => s + a.length, 0) };
@@ -131,10 +132,10 @@ ${transl}
 "dialogue" is required in every section; "text" is required in at least one section per level at B2 and above (and wherever the plan says so); "writing" is required in exactly one section per level; "mistake" is required in every C2 section and optional below C2. Keep each section's words to things the dialogue and examples actually use.
 
 ## Already taught (do not repeat)
-${b.foundation ? '(nothing: this is a new course)' : ['A2', 'B1', 'B2', 'C1', 'C2'].map(L => `### ${L}\nUnits: ${b.existing[L].units.join(' | ') || '—'}\nGrammar topics: ${b.existing[L].grammar.join(' | ') || '—'}`).join('\n')}
+${b.foundation ? '(nothing: this is a new course)' : ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'].map(L => `### ${L}\nUnits: ${b.existing[L].units.join(' | ') || '—'}\nGrammar topics: ${b.existing[L].grammar.join(' | ') || '—'}`).join('\n')}
 
 ## Competency menu (choose from here)
-${Object.entries(b.foundation ? MENU_FOUNDATION : MENU).filter(([L]) => b.sections.some(s => s.level === L)).map(([L, m]) => `${L}: ${m.join(' · ')}`).join('\n')}
+${Object.entries(b.foundation ? MENU_FOUNDATION : { ...MENU_FOUNDATION, ...MENU }).filter(([L]) => b.sections.some(s => s.level === L)).map(([L, m]) => `${L}: ${m.join(' · ')}`).join('\n')}
 
 ## Documented features of ${b.name} (WALS; cite as evidence, never contradict)
 ${b.profile.length ? b.profile.map(f => `- ${f}`).join('\n') : '- (no typological profile available; rely on the attested sentences only)'}

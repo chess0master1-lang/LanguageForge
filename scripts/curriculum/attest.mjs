@@ -153,9 +153,10 @@ export function validate(id, sections, course, brief) {
 }
 
 /** Write the data-only extension file and register it (index.js import + chain, sw.js precache + VERSION). */
-export function install(id, sections, first, brief, report) {
+export function install(id, sections, first, brief, report, block = 1) {
   if (brief?.foundation) return installFoundation(id, sections, brief, report);
-  const NAME = `EXT_ADV_${id.toUpperCase().replace(/-/g, '_')}`, stem = `ext-adv-${id}`;
+  // block 2, 3 … are further blocks for a course that already has one (for example an A1 gap found later)
+  const NAME = `EXT_ADV_${id.toUpperCase().replace(/-/g, '_')}${block > 1 ? `_${block}` : ''}`, stem = `ext-adv-${id}${block > 1 ? `-${block}` : ''}`;
   const file = `import { advBlock } from './_adv.js';\n\n// ${COURSES[id].name} B1–C2 depth block: ${sections.length} units produced by the curriculum factory (scripts/curriculum/factory.mjs),\n// every target-language string attested against the course's licensed corpora (scripts/curriculum/attest.mjs).\n// Model-assisted authoring; awaiting native-speaker review.\nexport const ${NAME} = advBlock('${id}', ${first}, ${JSON.stringify(sections, null, 1)});\n`;
   writeFileSync(new URL(`js/data/courses/${stem}.js`, root), file);
   const ip = new URL('js/data/courses/index.js', root);
@@ -226,6 +227,7 @@ export default makeCourse({
 if (process.argv[1] && /attest\.mjs$/.test(process.argv[1])) {
   const [id, path] = process.argv.slice(2);
   const doInstall = process.argv.includes('--install');
+  const bi = process.argv.indexOf('--block'), block = bi > 0 ? +process.argv[bi + 1] : 1;
   const brief = buildBrief(id);
   let course = COURSES[id] || (brief.foundation ? { id, name: brief.name, script: brief.script, dir: brief.dir, translit: brief.translit, charTokens: brief.charTokens, articles: [], verbs: [], vocab: [], grammar: [], dialogues: [], texts: [], scenarios: [] } : null);
   if (!course) { console.error(`no authored course or sentence pack for ${id}`); process.exit(2); }
@@ -233,7 +235,7 @@ if (process.argv[1] && /attest\.mjs$/.test(process.argv[1])) {
   try { sections = readJson(path); } catch (e) { console.error(`${id}: sections.json unreadable: ${e.message}`); process.exit(2); }
   // Re-checking a block that is already installed: judge it against the course WITHOUT that block (its own unit range),
   // with the plan it was installed under, so corrections can be re-validated and reinstalled in place.
-  const installed = new URL(`js/data/courses/ext-adv-${id}.js`, root);
+  const installed = new URL(`js/data/courses/ext-adv-${id}${block > 1 ? `-${block}` : ''}.js`, root);
   if (existsSync(installed)) {
     const m = readFileSync(installed, 'utf8').match(/advBlock\('[^']+', (\d+), /);
     if (m) {
@@ -249,6 +251,6 @@ if (process.argv[1] && /attest\.mjs$/.test(process.argv[1])) {
   console.log(`${id}: ${r.ok ? 'PASS' : 'FAIL'} — ${r.sections} sections, ${r.words} words, ${Math.round((r.attested || 0) * 100)}% attested (${Math.round((r.verbatim || 0) * 100)}% verbatim), ${r.dropped.length} words already taught dropped, ${r.errors.length} errors, ${r.warnings.length} warnings`);
   for (const e of r.errors.slice(0, 25)) console.log('  ✗', e);
   for (const w of r.warnings.slice(0, 10)) console.log('  ·', w);
-  if (r.ok && doInstall) { const stem = install(id, sections, brief.first, brief, r); console.log(`  installed js/data/courses/${stem}.js (units ${brief.first}–${brief.first + sections.length - 1}${brief.foundation ? ', new base course' : ''})`); }
+  if (r.ok && doInstall) { const stem = install(id, sections, brief.first, brief, r, block); console.log(`  installed js/data/courses/${stem}.js (units ${brief.first}–${brief.first + sections.length - 1}${brief.foundation ? ', new base course' : ''})`); }
   process.exit(r.ok ? 0 : 1);
 }

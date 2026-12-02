@@ -21,7 +21,7 @@ test('brief: measured gaps, attested material and a prompt that forbids inventio
   for (const id of ['sw', 'hi', 'zh']) {
     const b = buildBrief(id);
     assert.ok(b.first > 10 && b.first < 100, `${id}: first unit ${b.first}`);
-    assert.ok(b.sections.every(s => ['B1', 'B2', 'C1', 'C2'].includes(s.level) && s.units > 0));
+    assert.ok(b.sections.every(s => ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'].includes(s.level) && s.units > 0));
     assert.ok(b.sentences.B1.length >= 20 && b.sentences.B2.length >= 20, `${id}: attested sentences`);
     const p = promptFor(b);
     assert.ok(/No invented language/.test(p) && /sections\.json/.test(p) && p.includes(b.sentences.B1[0][0]));
