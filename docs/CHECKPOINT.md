@@ -3,23 +3,21 @@
 Read this first in every session, after docs/MISSION.md. It says exactly where work stands and what to do next.
 Update it whenever a batch finishes or a session may end.
 
-## State (2 December 2026, evening)
+## State (2 December 2026, night; commit 6d9f7b75)
 
-- Registry (`node scripts/report/registry.mjs`): 359 catalogue languages with data; 7 technically validated
-  (eo, es, fr, de, it, hi, sw), 169 partially functional, 2 generated pathway, 176 resources acquired, 20 not started.
-  0 linguistically reviewed, 0 educationally validated (need humans; docs/BLOCKERS.md).
-- Curriculum factory in production (AGENTS.md "How work is done"). Installed model-assisted depth blocks: sw, fr, de,
-  es, hi, ja, it (43 units). Each passed `attest.mjs` with 100% of target-language tokens attested.
-- Reserved examination material in every pack (about 156,000 sentences held back from lessons).
-- Storage: under 1 GB of the 200 GB ceiling.
+- Registry: 9 technically validated (eo, es, fr, de, it, hi, sw, ca, lat or similar; see docs/REGISTRY.md), 167 partially
+  functional, 175 resources acquired; 72 model-assisted units in 12 courses; 0 human-validated.
+- Installed factory blocks: sw fr de es hi ja it ca ht lat pap (depth) and lfn (new A1–A2 foundation course).
+- Codex hit its usage limit at about 19:00 (resets 20:56); the factory now stops a batch on a usage limit. Authoring
+  continues with Claude subagents (Agent tool), each given PROMPT.md and told to loop write → gate → fix.
 
-## In flight (scratch directory `<scratchpad>/factory`, one sub-directory per course)
+## In flight
 
-- Codex batch A (20 majors: it pt ja ko zh tr fa nl el pl sv nb da uk he vi th id arb ru), 3 workers, `--no-install`.
-- Codex batch B (118 further partially functional courses, list in `factory/batchB-codex.txt`), 2 workers.
-- Codex foundation run for Lingua Franca Nova (`lfn`, first pack-only language in foundation mode: A1×6 + A2×6).
-- Claude subagents: apc, ary, grc, acm, aeb, lat, san, ht, pap.
-- Results accumulate in `factory/results.jsonl`; each passing course has `sections.json` + `report.json`.
+- Claude subagents authoring: apc ary grc acm aeb san ko pt zh tr el ru arb he.
+- Briefs ready, not yet started: pl sv nb da uk vi th id nl fa (scratchpad/factory/<id>/PROMPT.md).
+- After 20:56: Codex batch B can resume, detached, with
+  `node scripts/curriculum/factory.mjs @<scratchpad>/factory/batchB-codex.txt --workers 2 --dir <scratchpad>/factory --no-install`;
+  courses already installed get no plan from `brief.mjs` and are skipped.
 
 ## Next actions, in order
 
