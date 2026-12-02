@@ -35,6 +35,10 @@ docs/BLOCKERS.md. Nothing here lowers an audit standard or claims a learner reac
 - [x] Reserved assessment material: a tenth of every sentence band (a fifth of small bands) and every sixth Belebele
   passage are held back from all lessons; examinations draw from them first; short papers (12–19 items) are labelled;
   the registry flags levels with fewer than 12 reserved sentences.
+- [ ] Levels without an independent paper (whole-catalogue simulation, 2 December: 359 courses walked, 0 empty lessons,
+  0 failed papers, but 142 courses have a level with fewer than 12 unseen sentences: A1 13, A2 60, B1 82, B2 92, C1 69).
+  Fix by acquiring licensed sentences for those levels (Tatoeba growth, OPUS, FLORES where missing) or by authoring
+  attested examination items in a factory "reserve" mode; never by reusing studied material.
 - [ ] Reserved A1 material for tiny-corpus languages (Classical Syriac has 11 A1 sentences): a factory "reserve" mode
   authoring attested A1–A2 examination sentences, flagged model-assisted; or more licensed beginner text.
 
