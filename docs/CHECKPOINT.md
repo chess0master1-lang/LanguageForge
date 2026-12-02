@@ -3,21 +3,23 @@
 Read this first in every session, after docs/MISSION.md. It says exactly where work stands and what to do next.
 Update it whenever a batch finishes or a session may end.
 
-## State (2 December 2026, 11:50)
+## State (2 December 2026, evening)
 
-- Registry: 61 technically validated (24 of the 25 majors; English is the one missing, it needs instruction in the
-  learner's own language), 116 partially functional, 566 model-assisted units in 82 courses.
-- Every installed block is js/data/courses/ext-adv-<id>.js (second blocks: ext-adv-<id>-2.js); lfn.js is the first
-  foundation-mode course.
-- Usage limits: Claude subagents and Codex both hit 5-hour limits during the day; both reset around 11:40.
+- Registry: 69 technically validated (24 of 25 majors; English needs instruction in the learner's language),
+  108 partially functional, 10 curriculum under development (new foundation courses: lfn ber shi zgh gos sat and others),
+  170 resources acquired; 840 model-assisted units in 115 courses; 0 human-validated.
+- Gate (attest.mjs) now also requires 60% of grammar examples and 30% of all strings to be verbatim corpus sentences.
+  Commit only through a run with "fail 0" (scratch helper ship.sh does this).
+- Codex: usage limit reached repeatedly (about 6 to 10 courses per window); batch E (46 courses, factory/batchE-codex.txt)
+  waits for the limit and skips courses that already have a passing block.
 
 ## In flight
 
-- Claude subagents: as or kab ti bho. Briefs ready, not started: om ba (factory dirs exist).
-- Codex: foundation batch (factory/batchD-foundation.txt, 24 pack-only languages), started 11:45, --no-install.
+- Claude subagents: pa bos nno ina tok ido (factory dirs under the old scratchpad path below).
+- Remaining partially functional courses with enough corpus: the rest of factory/batchE-codex.txt (Claude agents work it
+  from the end, Codex from the front). Courses with no corpus (ars acw apd ayl jam kri mfe hil to and similar) need
+  resource acquisition, not the factory.
 - Factory dirs: C:/Users/chess/AppData/Local/Temp/claude/7167be6a35e9a50d/eaeb4de2-2b37-4085-8632-3218f9187427/scratchpad/factory
-- Remaining partially functional courses without a block: run the registry and list status "partially functional"
-  minus js/data/courses/ext-adv-*.js; write briefs with brief.mjs and author them the same way.
 
 ## Next actions, in order
 
