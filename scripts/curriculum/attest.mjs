@@ -233,6 +233,10 @@ if (process.argv[1] && /attest\.mjs$/.test(process.argv[1])) {
   if (!course) { console.error(`no authored course or sentence pack for ${id}`); process.exit(2); }
   let sections;
   try { sections = readJson(path); } catch (e) { console.error(`${id}: sections.json unreadable: ${e.message}`); process.exit(2); }
+  // A block is judged against the plan it was authored for (the brief.json beside it); gaps found later get their own
+  // block. Unit numbers still come from the course as it is now, so blocks never collide.
+  const savedBrief = `${dirname(path)}/brief.json`;
+  if (existsSync(savedBrief)) { try { const b0 = readJson(savedBrief); if (Array.isArray(b0.sections) && b0.sections.length && !brief.foundation) brief.sections = b0.sections; } catch { /* fall back to the current plan */ } }
   // Re-checking a block that is already installed: judge it against the course WITHOUT that block (its own unit range),
   // with the plan it was installed under, so corrections can be re-validated and reinstalled in place.
   const installed = new URL(`js/data/courses/ext-adv-${id}${block > 1 ? `-${block}` : ''}.js`, root);
