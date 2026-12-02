@@ -3,23 +3,21 @@
 Read this first in every session, after docs/MISSION.md. It says exactly where work stands and what to do next.
 Update it whenever a batch finishes or a session may end.
 
-## State (2 December 2026, 07:05)
+## State (2 December 2026, 11:50)
 
-- Registry (last run): 25 technically validated (19 of the 25 majors), 152 partially functional; since then Arabic,
-  Persian, Luxembourgish, Yiddish, Turkish A1 and Indonesian A1–A2 blocks were installed. Re-run the registry.
-- Installed factory blocks (js/data/courses/ext-adv-*.js): sw fr de es hi ja it ca ht lat pap aeb pt ary da ko nl sv
-  nb uk lfn(+lfn.js foundation) ro tr(+tr-2) zh gl af id(+id-2) vi el is ru th acm arb fa lb yi.
-- Codex usage limit hit twice (resets 11:45 on 2 December); the factory stops a batch cleanly on the limit.
-- Whole-catalogue journey simulation (docs/SIMULATION-ALL.md): 359 courses, 0 empty lessons, 0 errors, 0 failed
-  papers; 142 courses lack enough unseen sentences for a paper at some level (backlog §2).
+- Registry: 61 technically validated (24 of the 25 majors; English is the one missing, it needs instruction in the
+  learner's own language), 116 partially functional, 566 model-assisted units in 82 courses.
+- Every installed block is js/data/courses/ext-adv-<id>.js (second blocks: ext-adv-<id>-2.js); lfn.js is the first
+  foundation-mode course.
+- Usage limits: Claude subagents and Codex both hit 5-hour limits during the day; both reset around 11:40.
 
 ## In flight
 
-- Claude subagents: ajp ur bn mr ta cs hu pl he (factory dirs under the old scratchpad:
-  C:/Users/chess/AppData/Local/Temp/claude/7167be6a35e9a50d/eaeb4de2-2b37-4085-8632-3218f9187427/scratchpad/factory).
-- Briefs ready, not started: te fi. Foundation briefs ready (24 pack-only languages, list in
-  factory/batchD-foundation.txt). Codex batch C remainder: apc grc san (+ pl he if the Claude agents fail).
-- After 11:45: resume Codex with batchD-foundation.txt, then the remaining partially functional courses (factory/next.txt).
+- Claude subagents: as or kab ti bho. Briefs ready, not started: om ba (factory dirs exist).
+- Codex: foundation batch (factory/batchD-foundation.txt, 24 pack-only languages), started 11:45, --no-install.
+- Factory dirs: C:/Users/chess/AppData/Local/Temp/claude/7167be6a35e9a50d/eaeb4de2-2b37-4085-8632-3218f9187427/scratchpad/factory
+- Remaining partially functional courses without a block: run the registry and list status "partially functional"
+  minus js/data/courses/ext-adv-*.js; write briefs with brief.mjs and author them the same way.
 
 ## Next actions, in order
 
