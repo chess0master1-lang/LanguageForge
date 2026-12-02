@@ -705,6 +705,7 @@ export const EXT_ADV_FAO = advBlock('fao', 18, [
    "sub": "Says where the town is; uses one weak adjective after tann (tann høga konan); uses a possessive after the noun (býur mín).",
    "use": [
     "sjógvin",
+    "oyggjar",
     "fegin"
    ],
    "model": [
