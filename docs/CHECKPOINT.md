@@ -3,21 +3,23 @@
 Read this first in every session, after docs/MISSION.md. It says exactly where work stands and what to do next.
 Update it whenever a batch finishes or a session may end.
 
-## State (2 December 2026, night; commit 6d9f7b75)
+## State (2 December 2026, 07:05)
 
-- Registry: 9 technically validated (eo, es, fr, de, it, hi, sw, ca, lat or similar; see docs/REGISTRY.md), 167 partially
-  functional, 175 resources acquired; 72 model-assisted units in 12 courses; 0 human-validated.
-- Installed factory blocks: sw fr de es hi ja it ca ht lat pap (depth) and lfn (new A1–A2 foundation course).
-- Codex hit its usage limit at about 19:00 (resets 20:56); the factory now stops a batch on a usage limit. Authoring
-  continues with Claude subagents (Agent tool), each given PROMPT.md and told to loop write → gate → fix.
+- Registry (last run): 25 technically validated (19 of the 25 majors), 152 partially functional; since then Arabic,
+  Persian, Luxembourgish, Yiddish, Turkish A1 and Indonesian A1–A2 blocks were installed. Re-run the registry.
+- Installed factory blocks (js/data/courses/ext-adv-*.js): sw fr de es hi ja it ca ht lat pap aeb pt ary da ko nl sv
+  nb uk lfn(+lfn.js foundation) ro tr(+tr-2) zh gl af id(+id-2) vi el is ru th acm arb fa lb yi.
+- Codex usage limit hit twice (resets 11:45 on 2 December); the factory stops a batch cleanly on the limit.
+- Whole-catalogue journey simulation (docs/SIMULATION-ALL.md): 359 courses, 0 empty lessons, 0 errors, 0 failed
+  papers; 142 courses lack enough unseen sentences for a paper at some level (backlog §2).
 
 ## In flight
 
-- Claude subagents authoring: apc ary grc acm aeb san ko pt zh tr el ru arb he.
-- Briefs ready, not yet started: pl sv nb da uk vi th id nl fa (scratchpad/factory/<id>/PROMPT.md).
-- After 20:56: Codex batch B can resume, detached, with
-  `node scripts/curriculum/factory.mjs @<scratchpad>/factory/batchB-codex.txt --workers 2 --dir <scratchpad>/factory --no-install`;
-  courses already installed get no plan from `brief.mjs` and are skipped.
+- Claude subagents: ajp ur bn mr ta cs hu pl he (factory dirs under the old scratchpad:
+  C:/Users/chess/AppData/Local/Temp/claude/7167be6a35e9a50d/eaeb4de2-2b37-4085-8632-3218f9187427/scratchpad/factory).
+- Briefs ready, not started: te fi. Foundation briefs ready (24 pack-only languages, list in
+  factory/batchD-foundation.txt). Codex batch C remainder: apc grc san (+ pl he if the Claude agents fail).
+- After 11:45: resume Codex with batchD-foundation.txt, then the remaining partially functional courses (factory/next.txt).
 
 ## Next actions, in order
 
