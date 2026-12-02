@@ -89,3 +89,10 @@ Two AI assistants work on LanguageForge at the same time. To avoid overwriting e
 
 ### Hand-over (Claude, 2 Dec): js/views/exam.js, js/views/course.js, js/main.js
 - New route `#/exam/<course>/<level>` (`js/views/exam.js`, precached): an independent level examination built by `js/core/exam.js` from sentences the learner has not studied, one section per skill, pass mark 80% per section, results stored in `state.courses[id].exams`, never touching cards. The course page shows a “Level examinations” card with A1–C1 links (passed levels highlighted).
+
+### Hand-over (Claude, 2 Dec): js/views/grammar.js explanation lessons
+
+Generated units now carry an explanation entry in `course.grammar` flagged `intro: true` (built in `js/data/packs.js`:
+`patternIntro`, `topicIntro`, `comprehensionIntro`). Grammar Academy lists the authored topics as before (`!g.intro`) and
+the explanations in a collapsed "Unit explanations" section per level. Topic pages (`#/grammar/<course>/<id>`) open
+either kind unchanged. `js/views/lesson.js` was not touched: the explanation renders through the existing `grammarIntro`.

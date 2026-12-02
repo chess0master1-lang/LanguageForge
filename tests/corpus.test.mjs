@@ -154,3 +154,30 @@ test('every course keeps unit numbers unique after all generated units are attac
     assert.equal(new Set(ns).size, ns.length, `${id}: duplicate unit numbers`);
   }
 });
+
+test('instruction precedes assessment: generated units open with an explanation lesson and follow a teaching order', async () => {
+  const Ls = await import('../js/core/lessons.js');
+  const { defaultState } = await import('../js/core/store.js');
+  for (const id of ['es', 'sw', 'zh', 'kri']) {
+    const c = await ensureCourse(id);
+    const ordered = Ls.orderedUnits(c);
+    const corpus = ordered.filter(u => u.corpus && !/^Scripture/.test(u.part || ''));
+    if (corpus.some(u => u.part === 'Profile')) assert.equal(corpus[0]?.part, 'Profile', `${id}: pathway starts with the language profile`);
+    const a1 = corpus.filter(u => u.section === 'A1').map(u => u.part);
+    const present = ['Topics', 'Everyday', 'Patterns', 'Forms', 'Core words', 'Real sentences', 'Comprehension'].filter(k => a1.includes(k)).map(k => a1.indexOf(k));
+    assert.deepEqual(present, [...present].sort((x, y) => x - y), `${id}: teaching order within A1: ${[...new Set(a1)].join(',')}`);
+    assert.ok(present.length >= 2, `${id}: at least two generated kinds at A1`);
+    const ids = new Set();
+    for (const u of ordered.filter(x => x.generated)) {
+      const ls = Ls.unitLessons(c, u);
+      assert.ok(ls.length && ls[0].kind === 'grammar', `${id} unit ${u.n} (${u.part}) first lesson is an explanation, got ${ls[0]?.kind}`);
+      for (const l of ls) { assert.ok(!ids.has(l.id), `${id}: duplicate lesson id ${l.id}`); ids.add(l.id); }
+    }
+    // the explanation lesson renders with a body built from the unit's own data and verified facts
+    const topic = ordered.find(u => u.part === 'Topics' || u.part === 'Patterns');
+    const g = c.grammar.find(x => x.u === topic.n && x.intro);
+    assert.ok(g && g.body.length >= 2 && g.examples && g.drills.length >= 2, `${id}: topic intro has body, examples and drills`);
+    const L = Ls.buildUnitLesson(defaultState(), c, Ls.unitLessons(c, topic)[0].id, { tts: true });
+    assert.ok(L.blocks.some(b => b.intro?.g?.intro), `${id}: intro lesson carries its explanation`);
+  }
+});

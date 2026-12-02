@@ -330,6 +330,33 @@ are not downloaded or embedded (YouTube's terms forbid downloading), and only th
 gives every course, including the 45 without bundled native audio, a route to unlimited native listening at every
 level. It is not graded or checked like the bundled packs.
 
+## Teach before test: explanation lessons and teaching order (2 December)
+
+Every generated unit now opens with an explanation lesson before any practice (docs/MISSION.md, curriculum factory):
+Patterns and Everyday units explain the construction or situation, quote the language's documented features from WALS
+for that construction (negation, questions, tense, possession, adpositions, imperatives…), show worked examples and
+give two guided drills; Topics units present the word set with the language's noun or verb facts (gender, plural,
+articles, person marking) and examples from real sentences; Comprehension units open with a reading strategy and two
+guided questions on the first passage; Forms, Sounds and Profile units were already explanation-first. The entries live
+in `course.grammar` flagged `intro` and are counted apart from authored grammar topics everywhere (registry, depth audit,
+Grammar Academy, which lists them collapsed as “Unit explanations”, 230 for Spanish).
+
+Within each level the generated pathway now follows a teaching order — language profile → topic words → everyday
+situations → patterns → forms → sounds → core words → real sentences → reading → comprehension → listening — instead
+of the order the data happened to be attached in.
+
+Audit: the registry measures instruction-before-assessment (share of units whose first lesson teaches; a depth gap
+“assess before teaching” when any unit of a level starts with a test), explained generated units, and where each
+generated pathway starts. Result: 359/359 courses at 100%, 33,401/33,401 generated units explained, 230 pathways begin
+with the profile. Statuses unchanged (175 partially functional, 2 generated pathway, 1 technically validated): an
+explanation makes a unit teachable, not a language complete.
+
+Validation: tests 112/112 (new: explanation-first and teaching-order test over es/sw/zh/kri); sweep of 359 courses,
+3,580 first lessons, 54,724 exercises, 0 problems; `scripts/report/simulate.mjs` walks the first authored and generated
+units of the 13 named courses as a software learner and sits the A1/A2 examinations (docs/SIMULATION.md) — this proves
+the pathway runs end to end, not that anyone learns (Classical Syriac has too few A1 sentences left unseen after the walk for an A1 paper, which is the reserved-assessment-material item on the backlog). Checked in the app: Spanish “Words: Numbers 1–20” and “Reading
+strategy” lessons render and their drills run. docs/BACKLOG.md holds the prioritised list that follows.
+
 ## Everyday spoken requests: MASSIVE (2 December)
 
 MASSIVE (Amazon, CC BY 4.0) has 16,500 everyday utterances — alarms, weather, transport, ordering food, calendar,

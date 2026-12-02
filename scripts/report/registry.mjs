@@ -33,7 +33,7 @@ for (const l of CATALOG) {
   r.unitsByLevel = Object.fromEntries(CEFR.map(L => [L, authored.filter(u => u.level === L).length]));
   r.writtenUnits = authored.length;
   r.authoredTo = authored.length ? CEFR[Math.max(...authored.map(u => CEFR.indexOf(u.level)).filter(i => i >= 0))] : null;
-  r.grammarTopics = course?.grammar?.length || 0;
+  r.grammarTopics = course ? course.grammar.filter(g => !g.intro).length : 0;   // explanation lessons of generated units are counted apart (explainedGeneratedUnits)
   r.taughtWords = course ? course.vocab.filter(v => !v.sentence && !String(v.cat || '').startsWith('core words')).length : 0;
   r.coreWords = vocabIndex[l.id] ?? 0;
   r.dictionary = existsSync(new URL(`data/dict/${l.id}.json`, root));
@@ -58,6 +58,18 @@ for (const l of CATALOG) {
   r.generatedUnits = r.patternUnits + r.topicUnits + r.formUnits + r.soundUnits + r.everydayUnits + r.comprehensionUnits + (r.profileFacts ? 1 : 0) + r.corpusTexts;
   const outline = course ? Ls.courseOutline(course) : null;
   r.units = outline?.units ?? 0; r.lessons = outline?.lessons ?? 0;
+  // Instruction precedes assessment: share of units whose first lesson teaches (new words, letters or an explanation)
+  // rather than tests; and whether the ordered pathway starts from orientation/vocabulary, not from a test or exam.
+  if (course) {
+    const ordered = Ls.orderedUnits(course);
+    let teachFirst = 0, assessed = 0;
+    for (const u of ordered) { const ls = Ls.unitLessons(course, u); if (!ls.length) continue; assessed++; if (['learn', 'grammar', 'letters', 'read'].includes(ls[0].kind) && !(ls[0].kind === 'read' && u.part === 'Comprehension' && !course.grammar.some(g => g.u === u.n && g.intro))) teachFirst++; }
+    r.instructionFirst = assessed ? +(teachFirst / assessed).toFixed(3) : 0;
+    r.explainedGeneratedUnits = course.units.filter(u => u.generated && course.grammar.some(g => g.u === u.n)).length;
+    r.generatedUnitsTotal = course.units.filter(u => u.generated).length;
+    const firstCorpus = ordered.find(u => u.corpus && !/^Scripture/.test(u.part || ''));
+    r.pathwayStart = firstCorpus ? firstCorpus.part : null;
+  }
   r.storageMB = +((bytes + size(`data/vocab/${l.id}.json`) + size(`data/dict/${l.id}.json`) + dirSize(`data/audio/fleurs/${l.id}`) + dirSize(`data/audio/openslr/${l.id}`) + dirSize(`data/audio/ll/${l.id}`)) / 1e6).toFixed(1);
   // skills
   r.skills = {
@@ -73,7 +85,7 @@ for (const l of CATALOG) {
   const DEPTH = { A1: [6, 5], A2: [6, 5], B1: [6, 5], B2: [4, 3], C1: [4, 3] };   // [written units, grammar topics]
   const byLevel = L => ({
     units: authored.filter(u => u.level === L),
-    grammar: (course?.grammar || []).filter(g => (g.level || course.units.find(u => u.n === g.u)?.level) === L).length,
+    grammar: (course?.grammar || []).filter(g => !g.intro && (g.level || course.units.find(u => u.n === g.u)?.level) === L).length,
     rolePlays: [...(course?.dialogues || []), ...(course?.scenarios || [])].filter(d => d.level === L).length,
     texts: (course?.texts || []).filter(t => t.level === L).length,
   });
@@ -90,6 +102,8 @@ for (const l of CATALOG) {
       if (!d.rolePlays) need.push('no role-play');
       if (L !== 'A1' && !d.texts && !(L === 'A2' && d.rolePlays)) need.push('no reading text');   // A2: a written dialogue counts
       if (thin) need.push(`${thin} thin unit${thin > 1 ? 's' : ''}`);
+      const untaught = d.units.filter(u => { const ls = Ls.unitLessons(course, u); return ls.length && !['learn', 'grammar', 'letters'].includes(ls[0].kind); }).length;
+      if (untaught) need.push(`${untaught} unit${untaught > 1 ? 's' : ''} assess before teaching`);
       if (need.length) depthGaps.push(`${L}: ${need.join(', ')}`);
     }
   }
@@ -133,6 +147,7 @@ const summary = {
   majorWithC2Units: count(r => r.major && r.unitsByLevel.C2 > 0), majorLanguages: count(r => r.major),
   patternUnits: real.reduce((s, r) => s + (r.patternUnits || 0), 0), readingPassages: real.reduce((s, r) => s + (r.corpusTexts || 0), 0), topicUnits: real.reduce((s, r) => s + (r.topicUnits || 0), 0), formUnits: real.reduce((s, r) => s + (r.formUnits || 0), 0), soundUnits: real.reduce((s, r) => s + (r.soundUnits || 0), 0), everydayUnits: real.reduce((s, r) => s + (r.everydayUnits || 0), 0), comprehensionUnits: real.reduce((s, r) => s + (r.comprehensionUnits || 0), 0), profiles: count(r => r.profileFacts > 0), generatedUnits: real.reduce((s, r) => s + (r.generatedUnits || 0), 0),
   skills: Object.fromEntries(['speaking', 'listening', 'reading', 'writing', 'grammar', 'vocabulary'].map(k => [k, count(r => r.skills?.[k] === 'yes')])),
+  instructionFirstMin: Math.min(...real.filter(r => r.instructionFirst != null).map(r => r.instructionFirst)), explainedGeneratedUnits: real.reduce((s, r) => s + (r.explainedGeneratedUnits || 0), 0), generatedUnitsTotal: real.reduce((s, r) => s + (r.generatedUnitsTotal || 0), 0), pathwaysStartingWithProfile: count(r => r.pathwayStart === 'Profile'),
   storageMB: +real.reduce((s, r) => s + (+r.storageMB || 0), 0).toFixed(0), shared,
 };
 writeFileSync(new URL('data/registry.json', root), JSON.stringify({ summary, languages: rows }));
@@ -144,6 +159,7 @@ const md = [`# Language registry and curriculum audit`, '',
   `- Major languages with any C2 units: **${summary.majorWithC2Units} of ${summary.majorLanguages}**`,
   `- Skill readiness (✓ across languages): speaking ${summary.skills.speaking}, listening ${summary.skills.listening}, reading ${summary.skills.reading}, writing ${summary.skills.writing}, grammar ${summary.skills.grammar}, vocabulary ${summary.skills.vocabulary}`,
   `- Generated from verified data (counted apart from authored lessons): ${summary.patternUnits.toLocaleString('en')} pattern units, ${summary.topicUnits.toLocaleString('en')} topic units, ${summary.readingPassages.toLocaleString('en')} reading passages, ${summary.formUnits.toLocaleString('en')} forms units, ${summary.soundUnits.toLocaleString('en')} sounds units, ${summary.everydayUnits.toLocaleString('en')} everyday units, ${summary.comprehensionUnits.toLocaleString('en')} comprehension units, ${summary.profiles} language profiles (WALS/Grambank)`,
+  `- Instruction before assessment: every unit's first lesson teaches in ${count(r => r.instructionFirst === 1)} of ${count(r => r.instructionFirst != null)} courses (lowest share ${Math.round(summary.instructionFirstMin * 100)}%); ${summary.explainedGeneratedUnits.toLocaleString('en')} of ${summary.generatedUnitsTotal.toLocaleString('en')} generated units open with an explanation lesson; ${summary.pathwaysStartingWithProfile} generated pathways begin with the language profile`,
   `- Shared writing/speaking task path: ${shared.writingTasks} writing and ${shared.speakingTasks} speaking tasks, A1–C1, with rubrics (every course)`,
   `- Storage attributable to language data: **${(summary.storageMB / 1000).toFixed(2)} GB** of the 150 GB ceiling`, '',
   '| Language | Target | Status | Written units (A1/A2/B1/B2/C1/C2) | Generated (patterns/topics/passages/profile) | Units · lessons | Words (taught + core) | Sentences (B2–C1) | Audio | Spk Lis Rd Wr Gr Vo | MB | Largest gaps |',

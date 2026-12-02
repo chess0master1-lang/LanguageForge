@@ -59,11 +59,16 @@ export function unitItems(course, n) { return index(course).byUnit.get(n) || [];
 // Authored units are taught level by level (extension units written later for a lower level slot in at that level),
 // then the real-sentence units (already in band order), then scripture readings.
 const partOf = u => (!u.corpus ? 0 : /^Scripture/.test(u.part || '') ? 2 : 1);
+// Within a level, generated and corpus units follow a teaching order: orientation → vocabulary → spoken requests →
+// patterns → forms → sounds → frequency words → real sentences → reading → comprehension → listening.
+const KIND_ORDER = ['Profile', 'Topics', 'Everyday', 'Patterns', 'Forms', 'Sounds', 'Core words', 'Real sentences', 'Reading', 'Wikipedia reading', 'Spoken corpus', 'Spoken Naija', 'Breton treebank', 'Comprehension', 'Listening', 'Dictation'];
+const kindRank = u => { const i = KIND_ORDER.indexOf(u.part || ''); return i < 0 ? 50 : i; };
+const corpusLevel = u => (u.part === 'Profile' ? -1 : levelIndex(u.section || u.level));
 const orderCache = new WeakMap();
 export function orderedUnits(course) {
   let list = orderCache.get(course);
   if (!list) {
-    list = course.units.map((u, i) => [u, i]).sort((a, b) => partOf(a[0]) - partOf(b[0]) || (a[0].corpus ? 0 : levelIndex(a[0].level) - levelIndex(b[0].level)) || a[1] - b[1]).map(x => x[0]);
+    list = course.units.map((u, i) => [u, i]).sort((a, b) => partOf(a[0]) - partOf(b[0]) || (a[0].corpus ? corpusLevel(a[0]) - corpusLevel(b[0]) || kindRank(a[0]) - kindRank(b[0]) : levelIndex(a[0].level) - levelIndex(b[0].level)) || a[1] - b[1]).map(x => x[0]);
     orderCache.set(course, list);
   }
   return list;
@@ -110,7 +115,7 @@ export function unitLessons(course, unit) {
   const add = (kind, k, title) => L.push({ id: `${unit.n}.${kind}${k ? `.${k}` : ''}`, unit: unit.n, kind, k: k || 0, title: title || KIND_TITLE[kind] });
   const sentences = items.filter(v => v.sentence), words = items.filter(v => !v.sentence);
   if (!items.length) {
-    if (unit.part === 'Comprehension') { (course.comprehension || []).filter(t => t.u === unit.n).forEach((t, i) => add('read', i + 1, `Passage: ${t.title}`)); if (L.length) { add('test'); return L; } }
+    if (unit.part === 'Comprehension') { course.grammar.filter(g => g.u === unit.n && g.intro).forEach((g, i) => add('grammar', i + 1, g.title)); (course.comprehension || []).filter(t => t.u === unit.n).forEach((t, i) => add('read', i + 1, `Passage: ${t.title}`)); if (L.length) { add('test'); return L; } }
     // a unit that is only grammar (the generated “How <language> works” profile): its topics are its lessons
     const gs = course.grammar.filter(g => g.u === unit.n);
     if (gs.length) { gs.forEach((g, i) => add('grammar', i + 1, g.title)); return L; }
@@ -121,6 +126,9 @@ export function unitLessons(course, unit) {
     }
     return L;
   }
+  // generated units carry an explanation (a grammar entry on the unit): it is taught before anything is practised
+  const intro = course.grammar.filter(g => g.u === unit.n && g.intro);
+  intro.forEach((g, i) => add('grammar', i + 1, g.title));
   if (sentences.length && !words.length) {
     const n = Math.ceil(sentences.length / LEARN_SENTENCES);
     for (let k = 1; k <= n; k++) add('learn', k, `Learn ${k} of ${n}`);
@@ -133,7 +141,7 @@ export function unitLessons(course, unit) {
   // Titles name the first words: in the language for Latin-script courses, by meaning otherwise (mixed-direction titles read badly).
   const name = v => (course.script === 'latin' ? v.t : String(v.g || v.t).split(/[;(]/)[0].trim());
   for (let k = 1; k <= n; k++) add('learn', k, `New words ${k} of ${n}: ${words.slice((k - 1) * LEARN_WORDS, k * LEARN_WORDS).slice(0, 3).map(name).join(', ')}…`);
-  course.grammar.filter(g => g.u === unit.n).forEach((g, i) => add('grammar', i + 1, `Grammar: ${g.title}`));
+  course.grammar.filter(g => g.u === unit.n && !g.intro).forEach((g, i) => add('grammar', intro.length + i + 1, `Grammar: ${g.title}`));
   (ix.dialogues.get(unit.n) || []).forEach((d, i) => add('dialogue', i + 1, `Dialogue: ${d.title}`));
   (ix.scenarios.get(unit.n) || []).forEach((sc, i) => add('roleplay', i + 1, `Role-play: ${sc.title}`));
   (ix.texts.get(unit.n) || []).forEach((t, i) => add('read', i + 1, `Reading: ${t.title}`));
@@ -337,7 +345,10 @@ export function buildUnitLesson(state, course, lessonId, opts = {}) {
       if (g) {
         const verb = course.verbs.find(v => g.verbTable?.includes(v.inf));
         const conj = verb ? [0, 1, 2].map(p => verb.tenses[g.tense]?.[p] != null ? X.conjugationExercise(course, verb, g.tense, p) : null) : [];
-        block('grammar', `Grammar: ${g.title}`, 'language', g.summary, [...X.grammarExercises(course, g), ...X.errorFixExercises(course, g), ...conj], { grammarId: g.id, intro: { kind: 'grammar', g } });
+        const items = [...X.grammarExercises(course, g), ...X.errorFixExercises(course, g), ...conj];
+        // a reading-strategy explanation (Comprehension units) is followed by two guided questions on its first passage
+        if (!items.length && g.intro && unit.part === 'Comprehension') { const t = (course.comprehension || []).find(x => x.u === unit.n); if (t) items.push(...X.mcqComprehension(course, t, rnd).slice(0, 2).map(e => ({ ...e, hint: 'Find the sentence the question refers to before choosing.' }))); }
+        block('grammar', g.intro ? g.title : `Grammar: ${g.title}`, 'language', g.summary, items, { grammarId: g.id, intro: { kind: 'grammar', g } });
       }
       break;
     }

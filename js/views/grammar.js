@@ -20,7 +20,9 @@ export default function grammar(el, [courseId, gid]) {
   if (!course) { el.innerHTML = html`<div class="page narrow"><div class="card empty"><a class="btn primary" href="#/library">Add a language</a></div></div>`; return; }
   if (gid) return topic(el, course, course.grammar.find(g => g.id === gid));
   const s = S();
-  const byLevel = LEVELS.map(L => [L, course.grammar.filter(g => g.level === L)]).filter(([, list]) => list.length);
+  const byLevel = LEVELS.map(L => [L, course.grammar.filter(g => g.level === L && !g.intro)]).filter(([, list]) => list.length);
+  // explanation lessons of generated units (patterns, topics, situations, reading strategy) are listed apart, collapsed
+  const intros = LEVELS.map(L => [L, course.grammar.filter(g => g.level === L && g.intro)]).filter(([, list]) => list.length);
   el.innerHTML = html`<div class="page">
     <div class="page-head"><div><h1>Grammar Academy</h1><p>Every topic is open — no locked lessons. Each has a clear explanation, examples, common mistakes, exceptions, comparisons with languages you know, and practice.</p></div><span class="small muted">${course.name}</span></div>
     ${byLevel.length ? byLevel.map(([L, list]) => html`<div class="section-title"><h2>${L}</h2><span class="small muted">${list.length} topic${list.length > 1 ? 's' : ''}</span></div>
@@ -28,6 +30,8 @@ export default function grammar(el, [courseId, gid]) {
         <h3>${g.title}</h3><p class="small muted" style="margin-top:6px">${g.summary}</p>
         ${m ? html`<div class="row" style="margin-top:10px"><div class="bar good" style="flex:1"><i style="width:${Math.round(m.pct * 100)}%"></i></div><span class="tiny faint">${m.seen}/${m.n} practised</span></div>` : ''}</a>`; })}</div>`)
       : html`<div class="callout">${icon('info')}<div>No grammar lessons have been authored for ${course.name} yet. Below is the English Wikipedia reference article on its grammar (CC BY-SA 4.0) — a real description by many contributors, not generated text. Practise with the real-sentence drills, and ask the tutor about anything unclear.</div></div><div id="gref" style="margin-top:14px"><p class="muted">Loading reference…</p></div>`}
+    ${intros.length ? html`<div class="section-title" style="margin-top:24px"><h2>Unit explanations</h2><span class="small muted">${intros.reduce((n, [, l]) => n + l.length, 0)} generated from verified data</span></div><p class="small muted">Each generated unit (patterns, word sets, everyday situations, reading passages) opens with one of these: the construction or word set, the language’s documented features from WALS, and worked examples. Awaiting native-speaker review.</p>
+      ${intros.map(([L, list]) => html`<details style="margin-top:8px"><summary>${L} · ${list.length}</summary><div class="grid auto" style="margin-top:8px">${list.map(g => html`<a class="card" style="text-decoration:none;color:inherit" href="#/grammar/${course.id}/${g.id}"><h3>${g.title}</h3><p class="small muted" style="margin-top:6px">${g.summary}</p></a>`)}</div></details>`)}` : ''}
   </div>`;
   if (!byLevel.length) loadReference(el.querySelector('#gref'), course);
 }

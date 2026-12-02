@@ -175,6 +175,33 @@ export async function loadPatterns(id) {
   if (!patternsCache.has(id)) patternsCache.set(id, fetcher(`data/patterns/${id}.json`).catch(() => null));
   return patternsCache.get(id);
 }
+// Instructional layer for generated units: an explanation lesson built from the unit's own data and the language's
+// verified typological facts (WALS/Grambank profile), taught before the practice lessons.
+const FACTS_FOR = { neg: ['Negation', 'Negative and verb'], yesno: ['Yes/no questions'], wh: ['Question words'], have: ['Having', 'Possessor and noun'], past: ['Past tense', 'Tense/aspect affixes'], future: ['Future tense'], passive: ['Passive'], relative: ['Relative clause and noun'], place: ['Prepositions or postpositions'], please: ['Imperative', 'Prohibitive'], want: ['Basic word order'], habit: ['Basic word order'], compare: ['Adjective and noun'], perfect: ['Past tense', 'Perfective / imperfective'], time: ['Basic word order'], report: ['Basic word order'], cond: ['Basic word order'] };
+const factLines = (facts, labels) => (facts || []).filter(f => f.src === 'WALS' && labels.includes(f.feature)).map(f => `**${f.feature}** in this language (WALS): ${f.value}. ${f.why || ''}`.trim());
+export function patternIntro(course, p, n, facts, part = 'Patterns') {
+  const rows = p.rows.slice(0, 3);
+  const body = [p.about, ...factLines(facts, FACTS_FOR[p.id] || ['Basic word order']),
+    part === 'Everyday' ? 'These are things people actually say; learn them as whole phrases first, then notice which words change (times, places, things).' : 'Read each example against its English and find the word, ending or word order that carries the pattern; then practise the whole set in the lessons that follow.'];
+  return { id: `${part.toLowerCase()}-intro-${p.id}-${n}`, u: n, level: p.level, intro: true, title: `${part === 'Everyday' ? 'Situation' : 'Pattern'}: ${p.name}`, summary: p.about.split('. ')[0] + '.', body, examples: rows.map(r => [r[1], r[2][0]]),
+    drills: rows.slice(0, 2).map(r => ({ p: `Say it in ${course.name}: ${r[2][0]}`, a: [r[1], ...(r[5] || [])], x: r[1] })) };
+}
+export function topicIntro(course, t, n, facts) {
+  const nouns = t.words.filter(w => /noun/.test(w.pos || '')).length, verbs = t.words.filter(w => /verb/.test(w.pos || '')).length;
+  const labels = verbs > nouns ? ['Person marking on the verb', 'Pronoun subjects', 'Tense/aspect affixes'] : ['Grammatical genders', 'Plural marking', 'Definite article', 'Indefinite article'];
+  const ex = t.words.filter(w => w.ex).slice(0, 3);
+  const body = [`${t.words.length} words for ${t.title.toLowerCase()}: ${t.words.slice(0, 8).map(w => `${w.t} (${w.g})`).join(', ')}…`, ...factLines(facts, labels),
+    ex.length ? 'The examples below are real sentences that use these words; find the word in each before you practise.' : 'Learn the words first; the sentence units of this level show them in use.'];
+  return { id: `topics-intro-${t.id}-${n}`, u: n, level: t.level, intro: true, title: `Words: ${t.title}`, summary: `${t.words.length} words for ${t.title.toLowerCase()}, with how this language treats ${verbs > nouns ? 'verbs' : 'nouns'}.`, body, examples: ex.map(w => [w.ex[0], w.ex[1]]),
+    drills: t.words.slice(0, 3).map(w => ({ p: `${w.g} → ${course.name}?`, a: [w.t], x: `${w.t}: ${w.g}` })) };
+}
+export function comprehensionIntro(course, level, chunk, n) {
+  const first = chunk[0].text.split(/(?<=[.!?。！？])\s+/)[0] || chunk[0].text.slice(0, 120);
+  const body = [`${chunk.length} passages at about ${level} (${chunk.map(t => t.title).join('; ')}), each followed by questions written in ${course.name} with four options.`,
+    'Read the whole passage once without stopping; then read the question and find the sentence it refers to; reject options that contradict the passage before choosing. Nothing is translated: this is how a reading examination works.',
+    'Source: Belebele (Meta AI, CC BY-SA 4.0), built on FLORES-200 passages from Wikinews, Wikijunior and Wikivoyage.'];
+  return { id: `comprehension-intro-${n}`, u: n, level, intro: true, title: `Reading strategy: ${chunk[0].title}`, summary: `How to work through ${chunk.length} ${level} passages and their questions.`, body, examples: [[first, '']], drills: [] };
+}
 export function patternUnits(data, base, part = 'Patterns') {
   const units = [], vocab = [];
   (data?.patterns || []).forEach((p, i) => {
@@ -192,11 +219,12 @@ export function patternUnits(data, base, part = 'Patterns') {
 async function addPatterns(courseId, catId) {
   const course = COURSES[courseId];
   if (!course || course.patternUnits != null) return;
-  const data = await loadPatterns(catId);
+  const [data, profile] = await Promise.all([loadPatterns(catId), loadGenerated('profile', catId)]);
   if (!data?.patterns?.length) return;
   const base = Math.max(400, Math.ceil((Math.max(0, ...course.units.map(u => u.n)) + 1) / 100) * 100);
   const { units, vocab } = patternUnits(data, base);
-  COURSES[courseId] = extend(course, { units, vocab, sources: [{ title: 'Pattern units — built from the course’s own sentence packs', use: `${units.length} units of real sentences grouped by grammatical pattern (${data.method}).` }], meta: { patternUnits: units.length } });
+  const grammar = data.patterns.map((p, i) => patternIntro(course, p, units[i].n, profile?.facts));
+  COURSES[courseId] = extend(course, { units, vocab, grammar, sources: [{ title: 'Pattern units — built from the course’s own sentence packs', use: `${units.length} units of real sentences grouped by grammatical pattern (${data.method}).` }], meta: { patternUnits: units.length } });
   COURSES[courseId].patternUnits = units.length;
 }
 // Generated units built from verified data by scripts/curriculum/* (docs/MISSION.md §1): topic vocabulary
@@ -272,12 +300,12 @@ async function addGenerated(courseId, catId) {
   const add = { units: [], vocab: [], grammar: [], sources: [] };
   if (everyday?.patterns?.length) {   // MASSIVE (CC BY 4.0): everyday requests by situation, with English
     const { units, vocab } = patternUnits(everyday, base, 'Everyday');
-    add.units.push(...units); add.vocab.push(...vocab); base += units.length;
+    add.units.push(...units); add.vocab.push(...vocab); add.grammar.push(...everyday.patterns.map((p, i) => patternIntro(course, p, units[i].n, profile?.facts, 'Everyday'))); base += units.length;
     add.sources.push({ title: 'Everyday requests — MASSIVE (Amazon, 2022)', use: `${units.length} situations, ${vocab.length} localised utterances with English (${everyday.license}).` });
   }
   if (topics?.units?.length) {
     const { units, vocab } = topicUnits(topics, base);
-    add.units.push(...units); add.vocab.push(...vocab); base += units.length;
+    add.units.push(...units); add.vocab.push(...vocab); add.grammar.push(...topics.units.map((t, i) => topicIntro(course, t, units[i].n, profile?.facts))); base += units.length;
     add.sources.push({ title: 'Topic vocabulary — built from the course dictionary', use: `${units.length} topic units, ${vocab.length} words. ${topics.source}.` });
   }
   if (paradigms?.units?.length) {
@@ -304,6 +332,7 @@ async function addGenerated(courseId, catId) {
           title: `Comprehension ${level} · ${chunk[0].title}`, goal: `Read ${chunk.length} passages in ${course.name} and answer ${chunk.reduce((s, t) => s + t.qs.length, 0)} multiple-choice questions written in ${course.name} (Belebele, CC BY-SA 4.0).`,
           can: ['Understand a short passage without translation', 'Find the detail a question asks for', 'Reject distractors'] });
         for (const t of chunk) comp.push({ ...t, u: n });
+        add.grammar.push(comprehensionIntro(course, level, chunk, n));
       }
     }
     base += cn;
