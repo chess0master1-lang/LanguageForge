@@ -527,6 +527,7 @@ export const EXT_ADV_TT = advBlock('tt', 25, [
    "prompt": "A friend missed a meeting. Write a short message telling them what three or four people said or asked there.",
    "sub": "At least one … дип әйтте, one verbal noun with -уын / -вын + әйтте, and one reported question with … дип сорады or … сорады.",
    "use": [
+    "мәшгуль",
     "дип",
     "сорады"
    ],
