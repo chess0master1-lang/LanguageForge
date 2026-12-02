@@ -27,6 +27,8 @@ async function one(id) {
   mkdirSync(wd, { recursive: true });
   const b = await run('node', ['scripts/curriculum/brief.mjs', id, wd], { timeout: 180000 });
   if (b.code !== 0) return log({ id, stage: 'brief', ok: false, err: (b.err || b.out).slice(-400) });
+  // another agent (for example a Claude subagent) may already have authored a passing block here: do not duplicate it
+  if (existsSync(`${wd}/report.json`) && existsSync(`${wd}/sections.json`)) { try { if (JSON.parse(readFileSync(`${wd}/report.json`, 'utf8')).ok) return log({ id, stage: 'skip', ok: true, skipped: 'a passing sections.json already exists' }); } catch { /* re-author */ } }
   const brief = JSON.parse(readFileSync(`${wd}/brief.json`, 'utf8'));
   if (!brief.sections.length) return log({ id, stage: 'brief', ok: true, skipped: 'no B1–C2 gaps measured' });
   let prompt = readFileSync(`${wd}/PROMPT.md`, 'utf8');
