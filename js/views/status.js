@@ -27,7 +27,7 @@ export default async function status(el) {
         <span><strong>${s.languages}</strong> languages · <strong>${s.target200.withCourse}</strong> with a course or sentence pack · <strong>${s.target200.writtenToC1}</strong> written to C1</span>
         <span>Major languages with C2 units: <strong>${s.majorWithC2Units}/${s.majorLanguages}</strong></span>
         <span>Skills ready (✓): ${SKILLS.map(k => `${k} ${s.skills[k]}`).join(' · ')}</span>
-        <span>Language data on disk: <strong>${(s.storageMB / 1000).toFixed(2)} GB</strong> of the 150 GB ceiling</span>
+        <span>Language data on disk: <strong>${(s.storageMB / 1000).toFixed(2)} GB</strong> of the 200 GB ceiling</span>
         <span>Generated from verified data: ${(s.generatedUnits || 0).toLocaleString()} units (${(s.patternUnits || 0).toLocaleString()} patterns, ${(s.topicUnits || 0).toLocaleString()} topics, ${(s.readingPassages || 0).toLocaleString()} passages, ${s.profiles || 0} profiles)</span>
         <span>Shared A1–C1 task path: ${s.shared.writingTasks} writing, ${s.shared.speakingTasks} speaking tasks</span></div></div>
       <div class="card flat" style="margin-bottom:14px"><div class="row">

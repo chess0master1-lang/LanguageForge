@@ -34,6 +34,8 @@ async function one(id) {
     const t0 = Date.now();
     const c = await run('codex', ['exec', '--skip-git-repo-check', '--ephemeral', '--color', 'never', '-s', 'workspace-write', '-C', wd, '-o', `${wd}/last.txt`, '-'], { cwd: wd, input: prompt, timeout: TIMEOUT });
     writeFileSync(`${wd}/codex-${attempt}.log`, c.out + '\n' + c.err);
+    // bounded failure: a usage limit stops the whole batch (the remaining courses go to another authoring agent)
+    if (/usage limit|rate limit|quota exceeded/i.test(c.out + c.err)) { STOP = true; return log({ id, stage: 'author', attempt, ok: false, limit: true, err: 'codex usage limit: batch stopped; resume later or author with Claude subagents' }); }
     if (!existsSync(`${wd}/sections.json`)) { log({ id, stage: 'author', attempt, ok: false, minutes: +((Date.now() - t0) / 60000).toFixed(1), err: (c.err || c.out).slice(-300) }); continue; }
     const a = await run('node', ['scripts/curriculum/attest.mjs', id, `${wd}/sections.json`, ...(INSTALL ? ['--install'] : [])], { timeout: 300000 });
     const report = existsSync(`${wd}/report.json`) ? JSON.parse(readFileSync(`${wd}/report.json`, 'utf8')) : null;
@@ -44,6 +46,6 @@ async function one(id) {
 }
 
 mkdirSync(DIR, { recursive: true });
-let next = 0;
-await Promise.all(Array.from({ length: Math.min(WORKERS, ids.length) }, async () => { while (next < ids.length) { const id = ids[next++]; try { await one(id); } catch (e) { log({ id, stage: 'driver', ok: false, err: String(e).slice(0, 300) }); } } }));
+let next = 0, STOP = false;
+await Promise.all(Array.from({ length: Math.min(WORKERS, ids.length) }, async () => { while (next < ids.length && !STOP) { const id = ids[next++]; try { await one(id); } catch (e) { log({ id, stage: 'driver', ok: false, err: String(e).slice(0, 300) }); } } }));
 console.log('factory done');

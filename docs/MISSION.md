@@ -1,6 +1,142 @@
-# LanguageForge mission (owner's directive, 1 December 2026)
+# LanguageForge mission
 
-This file is the standing instruction for every development session. Read it before doing anything else.
+This file is the standing instruction for every development session. Read it before doing anything else. The
+**Ultimate mission directive** (2 December 2026) below supersedes earlier priorities wherever they conflict; the
+earlier directives that follow it remain in force where they do not.
+
+## Ultimate mission directive (owner, 2 December 2026)
+
+**1. Objective.** LanguageForge is to be the most comprehensive, effective and educationally complete language-learning
+platform possible: a complete language-education ecosystem. A user creates an account, picks virtually any language,
+starts from zero and progresses toward genuine near-native mastery with LanguageForge as the sole platform, in speaking,
+listening, reading, writing, pronunciation, vocabulary, grammar, cultural understanding and natural communication.
+C1 is not the final objective; C2 is not necessarily the final objective; complete mastery is. LanguageForge must
+substantially outperform Duolingo, Super Duolingo, Duolingo Max and Rosetta Stone Premium in every meaningful aspect:
+identify their weaknesses and build superior alternatives.
+
+**2. No artificial limitations.** If unit numbering, lesson schemas, data structures, the authoring pipeline, the
+assessment system or any component restricts the educational mission or cannot scale to thousands of languages,
+redesign or replace it. Preserve existing user data, working features and unrelated projects while restructuring.
+
+**3. Resources.** Use the internet and public knowledge extensively: complete dictionaries, reference grammars,
+textbooks, university and government courses, OER, public-domain literature, linguistic research, native recordings,
+speech and pronunciation datasets, phonetic and morphological databases, corpora, frequency dictionaries, educational
+video, podcasts, audiobooks, authentic media, graded readers, exam-preparation material, open translation, speech and
+language models, and language-specific archives. Investigate individual languages and dialects, not only multilingual
+databases. When one resource fails, find alternatives; do not conclude impossibility after a first failure. Respect
+copyright, licences, access restrictions, privacy and platform terms; link or embed where redistribution is not
+permitted.
+
+**4. Storage.** Ceiling raised to **200 GB** total (models, databases, downloads, caches and temporary files included).
+It is a ceiling, not a target: keep the footprint as low as reasonably achievable without compromising the mission
+(compression, deduplication, quantization, shared resources, optional language packs, efficient databases, authorised
+streaming, dynamic generation). The app stays free with no mandatory paid APIs or services. An iPhone user is never
+required to download the whole library.
+
+**5. Coverage.** At least 1,000 languages and dialects wherever reliable resources exist, with no arbitrary upper limit
+(1,500 or more if achievable): major, regional, minority, dialects, historical, endangered, Indigenous and liturgical.
+Instruction follows each language's own writing system, phonology, morphology, syntax, vocabulary, dialects, cultural
+conventions, registers, pronunciation, idiom and (where relevant) history; never a translated English curriculum.
+Historical and liturgical languages get the most complete evidence-based pathway, without invented modern conversation.
+A catalogue entry is not language support.
+
+**6. Progression.** A0, A1, A2, B1, B2, C1, C2, then **Native-like Mastery**: an internal pathway beyond CEFR (never
+presented as an official level, never promised as a guaranteed outcome) covering rhythm and intonation, accent
+refinement, spontaneous conversation, thinking in the language, idiom, slang and colloquial speech, regional variation,
+humour and sarcasm, implicature, cultural reference, social convention, professional and academic discourse, literary
+comprehension, rhetoric, native-like writing and stylistic distinction.
+
+**7. Everything needed for mastery** (language school, tutor, pronunciation coach, grammar academy, immersion platform,
+dictionary, exam centre, personal assistant):
+- *Speaking*: interactive conversation, role-play, spontaneous speech, storytelling, interviews, debates, presentations,
+  everyday and professional communication, corrective feedback, pronunciation analysis, accent coaching, fluency
+  measurement, phrasing correction. Learners regularly produce original language, not only repetition.
+- *Listening*: clear beginner audio to native speed, multiple speakers, regional accents, dictation, interviews,
+  podcasts, educational video, audiobooks, authentic media, fast informal speech.
+- *Reading*: letters and first sentences to authentic advanced text (graded readers, stories, articles, essays,
+  literature, academic and professional documents, argumentation) with contextual vocabulary, grammatical analysis,
+  comprehension and interpretation.
+- *Writing*: writing systems and handwriting, sentences, messages, journaling, formal correspondence, essays, creative,
+  academic and professional writing, argumentation, style; feedback on grammar, vocabulary, clarity, naturalness,
+  organisation, register and idiom.
+- *Grammar*: language-specific academies teaching every significant concept progressively, including irregularities,
+  exceptions, advanced constructions, contextual use and near-synonymous structures. Pattern collections are not grammar.
+- *Vocabulary*: everyday, academic, professional, literary, colloquial and specialised; collocations, expressions,
+  senses, synonyms and antonyms, word formation, idiom, register; prioritised by frequency, usefulness, goals and
+  weaknesses.
+- *Pronunciation*: the full sound system where documented: phonetics, minimal pairs, articulation, stress, rhythm,
+  tone, intonation, connected speech, accent refinement, a selectable target accent where resources allow.
+- *Culture*: references, etiquette, humour, politeness, social expectations, history, regional difference,
+  conversational convention; no culture or dialect presented as monolithic.
+
+**8. Efficiency.** Minimise the realistic time to mastery, not time in the app. Use evidence-informed methods (spaced
+repetition, active recall, retrieval practice, comprehensible input, extensive reading, deliberate practice,
+interleaving, corrective feedback, adaptive difficulty, task-based learning, progressive immersion, contextual learning,
+mastery-based progression, phonetic discrimination, frequency-based instruction, productive practice) and a personal
+learner model of what each learner knows, remembers, struggles with and should learn next. Keep optional diagnostics and
+customisable paths; unlimited progress beyond daily goals; no forced repetition of mastered material; no unrealistic
+timelines or overstated evidence.
+
+**9. Competitors.** Recurring, documented comparison with Duolingo, Duolingo Max, Super Duolingo and Rosetta Stone
+Premium (legitimate public information and authorised access) across curriculum completeness, languages, dialects,
+teaching effectiveness, speaking, pronunciation feedback, listening, reading, writing, grammar, vocabulary, immersion,
+personalisation, adaptivity, efficiency, engagement, motivation, accessibility, mobile, reliability, performance, ease
+of use, progress tracking, assessment quality, certification preparation, retention and overall experience. Keep a
+benchmark of behind, comparable and superior; every deficiency becomes a task. Counts of languages, units or features
+never prove superiority; functionality, educational quality, usability testing and learner outcomes do.
+
+**10. Autonomous production.** Use and improve the production infrastructure aggressively: resource discovery and
+acquisition, knowledge extraction, curriculum construction, explanation authoring, lesson, exercise, conversation and
+assessment generation, linguistic validation, auditing, missing-competency detection, targeted remediation. Use parallel
+agents, batch processing, Codex, local models and deterministic algorithms; depend on no single model or method; bounded
+retries and fallbacks for failing agents; stalled commands never halt development; production is resumable across
+sessions. Generated content is grounded in language-specific evidence and validated.
+
+**11. Quality control.** No fabricated rules, unreliable translations, misleading pronunciation guidance, wrong
+assessments, meaningless exercises, broken resources, placeholders or inflated counts. Audit each language for
+prerequisites, accuracy, progression, instruction before assessment, productive practice, vocabulary breadth and depth,
+grammar completeness, speaking, listening, reading, writing, pronunciation, cultural accuracy, assessment reliability,
+independent exam material, advanced depth and mobile function. Challenge the audits; never weaken a test because the app
+fails it. Keep curriculum completeness, software function, linguistic validation, assessment validity and human outcomes
+separate; build the infrastructure for native review and learner trials and document what is unverified.
+
+**12. Complete journeys.** Test as a brand-new learner: fresh account, zero knowledge, every level, every kind of
+activity and exam; find missing instruction, broken progressions, missing competencies and anything learned elsewhere;
+fix them; repeat across diverse languages and then the whole catalogue, on desktop and mobile (iPhone-compatible).
+Simulations are never presented as proof of fluency.
+
+**13. Certification and real proficiency.** Prepare for recognised examinations where applicable (research the real
+requirements); independent assessments on unfamiliar material and realistic tasks, each skill separately; advanced
+evaluations of spontaneous speech, authentic listening, sophisticated reading, extended writing and natural expression;
+blinded native-speaker evaluation where appropriate. Internal certificates are clearly labelled and never presented as
+accredited.
+
+**14. Persistence.** Keep this directive here and in the repository's agent instructions (CLAUDE.md, AGENTS.md); keep a
+current backlog (docs/BACKLOG.md), competency registry (docs/REGISTRY.md, docs/COMPETENCIES.md), resource manifest
+(docs/DATA.md), competitive benchmark (docs/COMPARISON.md), blocker registry (docs/BLOCKERS.md) and checkpoint
+(docs/CHECKPOINT.md). Every session starts by identifying the most significant unresolved deficiency. Do not ask the
+owner to choose between mandatory tasks; do not stop at a milestone or a commit; save an exact checkpoint if a session is
+interrupted. Ask the owner only for credentials, permissions, money, human review or decisions outside these
+capabilities.
+
+**15. Priorities until comprehensive pathways exist:** (1) complete beginner-to-advanced curricula; (2) linguistic
+accuracy and depth; (3) speaking, listening, reading and writing mastery; (4) advanced pronunciation and natural
+communication; (5) independent proficiency assessment; (6) resource acquisition; (7) scalable language-specific
+production; (8) personalised efficiency; (9) expansion toward 1,000+ languages; (10) near-native mastery pathways. Then
+improve the rest of the platform to meet the competitive objectives, never neglecting usability, accessibility,
+privacy, security and reliability.
+
+**16. Success** is not a count of languages, lessons, sentences, tests or dictionaries, an interface or a chatbot. It is
+a comprehensive, accurate, coherent, efficient pathway through which a person can pursue genuine mastery without another
+platform filling essential gaps, substantially better than the leading competitors, with every reasonably addressable
+deficiency resolved. Do not fabricate success, inflate progress or settle for superficial completeness; exhaust every
+legitimate, feasible approach before declaring a requirement unachievable. Implement, test, improve, continue.
+
+---
+
+# Earlier directives (still in force where not superseded)
+
+## Directive of 1 December 2026
 
 ## The one objective
 
@@ -26,7 +162,7 @@ core mission is fulfilled.
 ## Hard constraints
 
 - No mandatory paid APIs, subscriptions or services.
-- Total storage attributable to LanguageForge ≤ **150 GB** (hard ceiling); aim well below 50 GB.
+- Total storage attributable to LanguageForge ≤ **200 GB** (hard ceiling, raised from 150 GB on 2 December 2026); aim as low as reasonably achievable.
 - Full iPhone compatibility.
 - No fabricated linguistic information; no placeholder content; no misleading proficiency claims.
 - No unauthorised acquisition: verify licences and redistribution rights; YouTube is linked or embedded, never
@@ -66,7 +202,7 @@ exact limitation and the remaining work.
 ## Standing authorization (owner, 1 December 2026, evening)
 
 Every task that advances this mission is already authorized within the financial (free only), legal (verified
-licences), storage (≤ 150 GB; 0.7 GB used, so quality is not to be sacrificed for a small footprint) and technical
+licences), storage (≤ 200 GB since 2 December; 0.7 GB used at the time, so quality is not to be sacrificed for a small footprint) and technical
 constraints. Do not ask which task to do next; proceed from one milestone to the next, committing meaningful
 improvements with passing regression tests, and resume unfinished work at the start of every session.
 
@@ -116,5 +252,5 @@ test, commit, continue. Ask only for credentials, permissions, money or decision
 session limit interrupts, leave an exact continuation checkpoint and update persistent instructions. Reports emphasise
 complete curricula delivered, competencies resolved and measurable educational progress, not generators or tests.
 Constraints unchanged: 1,000+ pathways, C1 minimum where achievable, C2 where resources support it, zero mandatory
-costs, ≤150 GB, iPhone compatibility, scientifically grounded methods, no fabricated linguistic information, no inflated
+costs, ≤200 GB, iPhone compatibility, scientifically grounded methods, no fabricated linguistic information, no inflated
 lesson counts, no weakened audits, no unrelated or cosmetic work.

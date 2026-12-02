@@ -36,49 +36,71 @@ export function gapsFor(course, id) {
   return out;
 }
 
+const MENU_FOUNDATION = {
+  A1: ['Greetings, introductions and names', 'Numbers, prices and shopping', 'Family and people', 'Food, drink and ordering', 'Places, directions and transport', 'Time, days and daily routine', 'Likes, wants and needs', 'Describing things (colours, sizes, qualities)', 'Weather and seasons', 'Work, study and nationality', 'Asking simple questions', 'Yes, no and negation'],
+  A2: ['Past events and experiences', 'Plans and the future', 'Health and the body', 'Travel and accommodation', 'House and home', 'Invitations and arrangements', 'Comparing and preferences', 'Giving reasons and explanations', 'Instructions and requests', 'Describing people and places', 'Feelings and opinions', 'Telephone, messages and letters'],
+};
+
+/** A pack-only catalogue language gets a foundation brief: A1 ×6 and A2 ×6 units built from its attested material. */
+export const isFoundation = id => !COURSES[id] && !!CATALOG.find(x => x.id === id && x.pack);
+
 export function buildBrief(id) {
   const l = CATALOG.find(x => x.id === id);
-  const course = COURSES[id];
-  if (!l || !course) throw new Error(`no authored course for ${id}`);
-  const gaps = gapsFor(course, id);
-  const sections = Object.entries(gaps).map(([L, g]) => ({ level: L, units: Math.max(g.need.units, g.need.grammar, (g.need.rolePlay || g.need.text) ? 1 : 0), rolePlay: g.need.rolePlay, text: g.need.text })).filter(s => s.units > 0);
-  const first = Math.max(...course.units.filter(u => u.n < 100).map(u => u.n)) + 1;
+  const foundation = isFoundation(id);
+  const course = COURSES[id] || (foundation ? { name: l.name, script: l.script, translit: l.script !== 'latin', units: [], vocab: [], grammar: [], dialogues: [], texts: [], scenarios: [] } : null);
+  if (!l || !course) throw new Error(`no authored course or sentence pack for ${id}`);
+  const gaps = foundation ? {} : gapsFor(course, id);
+  const sections = foundation ? [{ level: 'A1', units: 6, rolePlay: true, text: false }, { level: 'A2', units: 6, rolePlay: true, text: true }]
+    : Object.entries(gaps).map(([L, g]) => ({ level: L, units: Math.max(g.need.units, g.need.grammar, (g.need.rolePlay || g.need.text) ? 1 : 0), rolePlay: g.need.rolePlay, text: g.need.text })).filter(s => s.units > 0);
+  const first = foundation ? 1 : Math.max(...course.units.filter(u => u.n < 100).map(u => u.n)) + 1;
   const levelOf = g => g.level || course.units.find(u => u.n === g.u)?.level;
   const existing = {};
-  for (const L of ['A2', 'B1', 'B2', 'C1', 'C2']) existing[L] = { units: course.units.filter(u => u.level === L && !u.corpus).map(u => `${u.title} — ${(u.can || []).join('; ')}`), grammar: course.grammar.filter(g => !g.intro && levelOf(g) === L).map(g => g.title) };
+  for (const L of ['A1', 'A2', 'B1', 'B2', 'C1', 'C2']) existing[L] = { units: course.units.filter(u => u.level === L && !u.corpus).map(u => `${u.title} — ${(u.can || []).join('; ')}`), grammar: course.grammar.filter(g => !g.intro && levelOf(g) === L).map(g => g.title) };
   const profile = existsSync(new URL(`data/profile/${id}.json`, root)) ? JSON.parse(readFileSync(new URL(`data/profile/${id}.json`, root), 'utf8')).facts.filter(f => f.src === 'WALS').map(f => `${f.feature}: ${f.value}`) : [];
-  // attested sentences by band from the course's packs
+  // attested sentences by band from the course's packs (foundation: beginner bands, plus everyday utterances and topic examples)
+  const bands = foundation ? ['A1', 'A2', 'B1'] : ['B1', 'B2', 'C1'];
   const codes = [...new Set([l.pack, ...(EXTRA_PACKS[id] || [])].filter(Boolean))];
-  const byBand = { B1: [], B2: [], C1: [] };
-  let charTokens = false;
+  const byBand = Object.fromEntries(bands.map(b => [b, []]));
+  let charTokens = false, dir = course.dir, bcp47 = null;
   for (const code of codes) {
     const path = new URL(`data/packs/${code}.json`, root);
     if (!existsSync(path)) continue;
     const meta = packByCode[code] || {};
     if (meta.src === 'fleurs' || meta.src === 'openslr') continue;
     const p = JSON.parse(readFileSync(path, 'utf8'));
-    charTokens ||= !!p.charTokens;
+    charTokens ||= !!p.charTokens; dir ||= p.dir; bcp47 ||= p.bcp47;
     for (const [sid, t, en, band, , , , src] of p.s) if (byBand[band] && en?.[0]) byBand[band].push([t, en[0], src || `Tatoeba #${sid} · CC BY 2.0 FR`]);
   }
+  if (foundation) {
+    const ev = new URL(`data/everyday/${id}.json`, root);
+    if (existsSync(ev)) for (const p of JSON.parse(readFileSync(ev, 'utf8')).patterns) for (const r of p.rows) if (byBand[r[3]]) byBand[r[3]].push([r[1], r[2][0], 'MASSIVE · CC BY 4.0']);
+    const tp = new URL(`data/topics/${id}.json`, root);
+    if (existsSync(tp)) for (const u of JSON.parse(readFileSync(tp, 'utf8')).units) for (const w of u.words) if (w.ex && byBand[u.level]) byBand[u.level].push([w.ex[0], w.ex[1], 'core-word example']);
+  }
   const pick = (arr, n) => { const a = [...arr].sort((x, y) => x[0].length - y[0].length); const step = Math.max(1, Math.floor(a.length / n)); const out = []; for (let i = 0; i < a.length && out.length < n; i += step) out.push(a[i]); return out; };
-  const sentences = Object.fromEntries(Object.entries(byBand).map(([b, a]) => [b, pick(a, 70)]));
+  const sentences = Object.fromEntries(Object.entries(byBand).map(([b, a]) => [b, pick(a, foundation ? 90 : 70)]));
   // sentences by construction (pattern units)
   const patterns = {};
-  if (existsSync(new URL(`data/patterns/${id}.json`, root))) for (const p of JSON.parse(readFileSync(new URL(`data/patterns/${id}.json`, root), 'utf8')).patterns) if (['B1', 'B2', 'C1'].includes(p.level)) patterns[`${p.name} (${p.level})`] = p.rows.slice(0, 8).map(r => [r[1], r[2][0]]);
-  // core words at B1–C1
-  const words = existsSync(new URL(`data/vocab/${id}.json`, root)) ? JSON.parse(readFileSync(new URL(`data/vocab/${id}.json`, root), 'utf8')).words.filter(w => ['B1', 'B2', 'C1'].includes(w[3])).slice(0, 160).map(w => [w[0], String(w[1]).split(' — ')[0].slice(0, 60), w[2], w[3]]) : [];
+  if (existsSync(new URL(`data/patterns/${id}.json`, root))) for (const p of JSON.parse(readFileSync(new URL(`data/patterns/${id}.json`, root), 'utf8')).patterns) if (bands.includes(p.level) || (foundation && p.level === 'A1')) patterns[`${p.name} (${p.level})`] = p.rows.slice(0, 8).map(r => [r[1], r[2][0]]);
+  // core words at the brief's levels
+  const wordBands = foundation ? ['A1', 'A2'] : ['B1', 'B2', 'C1'];
+  const words = existsSync(new URL(`data/vocab/${id}.json`, root)) ? JSON.parse(readFileSync(new URL(`data/vocab/${id}.json`, root), 'utf8')).words.filter(w => wordBands.includes(w[3])).slice(0, foundation ? 220 : 160).map(w => [w[0], String(w[1]).split(' — ')[0].slice(0, 60), w[2], w[3]]) : [];
   const sample = course.dialogues.find(d => d.level === 'B1' || d.level === 'A2') || course.dialogues[0];
-  return { id, name: course.name, script: course.script, dir: course.dir, translit: !!course.translit, charTokens: charTokens || !!course.charTokens, major: MAJOR.has(id), first, gaps, sections, existing, profile, sentences, patterns, words, sample: sample ? { title: sample.title, lines: sample.lines.slice(0, 4) } : null, corpusSize: Object.values(byBand).reduce((s, a) => s + a.length, 0) };
+  return { id, name: course.name, script: course.script, dir: dir || 'ltr', bcp47: bcp47 || l.iso, translit: !!course.translit, charTokens: charTokens || !!course.charTokens, major: MAJOR.has(id), foundation, first, gaps, sections, existing, profile, sentences, patterns, words, sample: sample ? { title: sample.title, lines: sample.lines.slice(0, 4) } : null, corpusSize: Object.values(byBand).reduce((s, a) => s + a.length, 0) };
 }
 
 export function promptFor(b) {
   const total = b.sections.reduce((s, x) => s + x.units, 0);
   const plan = b.sections.map(s => `- ${s.level}: ${s.units} unit${s.units > 1 ? 's' : ''}${s.rolePlay ? ' (one must include a dialogue: this level has no role-play yet)' : ''}${s.text ? ' (one must include a reading text: this level has none yet)' : ''}`).join('\n');
   const transl = b.translit ? `\nThis course is transliterated: every word entry gives a transliteration as its 4th element, and every example/dialogue/text gloss is written "transliteration — English" with exactly one " — ".` : `\nThis course uses Latin script: glosses are plain English and never contain " — ".`;
-  return `# Authoring brief: ${b.name} (\`${b.id}\`) — B1–C2 depth block
+  const intro = b.foundation
+    ? `You are writing the first ${total} units of a brand-new ${b.name} course for LanguageForge, a free language-learning app: a complete beginner's foundation (A1, then A2). The learner knows nothing yet. Each unit teaches one everyday competency with its words, one grammar point explained from the attested sentences, and a short dialogue. Unit 1 must start from greetings and names; order the A1 units from the most basic.`
+    : `You are writing ${total} new units for the ${b.name} course of LanguageForge, a free language-learning app. The learner has finished the existing A1–${b.existing.B1.units.length ? 'B1' : 'A2'} units listed below and needs genuinely advanced instruction.`;
+  const composeNote = b.foundation ? `\nIf the attested lists hold few beginner sentences (this happens for languages whose corpus is news text), build short beginner sentences only from the core words and from word forms that occur in the attested sentences, keep them minimal (3–6 words), and prefer quoting an attested sentence whenever one fits. Never guess at an inflection you have not seen in the attested material.` : '';
+  return `# Authoring brief: ${b.name} (\`${b.id}\`) — ${b.foundation ? 'A1–A2 foundation course' : 'B1–C2 depth block'}
 
-You are writing ${total} new units for the ${b.name} course of LanguageForge, a free language-learning app. The learner has finished the existing A1–${b.existing.B1.units.length ? 'B1' : 'A2'} units listed below and needs genuinely advanced instruction. Write a file named \`sections.json\` in the current directory: a JSON array of ${total} section objects in this order:
-${plan}
+${intro} Write a file named \`sections.json\` in the current directory: a JSON array of ${total} section objects in this order:
+${plan}${composeNote}
 
 ## Absolute rules (the file is rejected by an automatic gate if broken)
 1. **No invented language.** Every ${b.name} sentence you write must be a sentence from the "Attested sentences" lists below (you may quote them exactly, and you should prefer them), or built only from words that occur in those sentences and in the "Core words" list, inflected in ways the attested sentences show. The gate checks every token of every ${b.name} string against the course corpora; strings with unknown tokens fail the file. Do not transliterate English, do not coin words, do not guess at forms.
@@ -106,13 +128,13 @@ ${transl}
   "writing": { "prompt": "<task in English, 80–150 words expected>", "sub": "<what a good answer contains>", "use": ["<2–3 ${b.name} words from this unit's words list>"], "model": ["<model answer in ${b.name}, 4–6 sentences built from attested material>", "<one-line English note on what the model does well>"] }
 }
 \`\`\`
-"dialogue" is required in every section; "text" is required in at least one section per level at B2 and above (and wherever the plan says so); "writing" is required in exactly one section per level; "mistake" is optional. Keep each section's words to things the dialogue and examples actually use.
+"dialogue" is required in every section; "text" is required in at least one section per level at B2 and above (and wherever the plan says so); "writing" is required in exactly one section per level; "mistake" is required in every C2 section and optional below C2. Keep each section's words to things the dialogue and examples actually use.
 
 ## Already taught (do not repeat)
-${['A2', 'B1', 'B2', 'C1', 'C2'].map(L => `### ${L}\nUnits: ${b.existing[L].units.join(' | ') || '—'}\nGrammar topics: ${b.existing[L].grammar.join(' | ') || '—'}`).join('\n')}
+${b.foundation ? '(nothing: this is a new course)' : ['A2', 'B1', 'B2', 'C1', 'C2'].map(L => `### ${L}\nUnits: ${b.existing[L].units.join(' | ') || '—'}\nGrammar topics: ${b.existing[L].grammar.join(' | ') || '—'}`).join('\n')}
 
 ## Competency menu (choose from here)
-${Object.entries(MENU).filter(([L]) => b.sections.some(s => s.level === L)).map(([L, m]) => `${L}: ${m.join(' · ')}`).join('\n')}
+${Object.entries(b.foundation ? MENU_FOUNDATION : MENU).filter(([L]) => b.sections.some(s => s.level === L)).map(([L, m]) => `${L}: ${m.join(' · ')}`).join('\n')}
 
 ## Documented features of ${b.name} (WALS; cite as evidence, never contradict)
 ${b.profile.length ? b.profile.map(f => `- ${f}`).join('\n') : '- (no typological profile available; rely on the attested sentences only)'}
@@ -123,7 +145,7 @@ ${Object.entries(b.sentences).map(([L, a]) => `### ${L}\n${a.map(([t, e, src]) =
 ## Attested sentences by construction
 ${Object.entries(b.patterns).map(([k, rows]) => `### ${k}\n${rows.map(([t, e]) => `- ${t} — ${e}`).join('\n')}`).join('\n') || '(none)'}
 
-## Core words at B1–C1 (word · gloss · pos · level)
+## Core words at ${b.foundation ? 'A1–A2' : 'B1–C1'} (word · gloss · pos · level)
 ${b.words.map(w => w.join(' · ')).join('\n') || '(none)'}
 
 ## Style sample from the existing course

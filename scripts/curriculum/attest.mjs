@@ -18,9 +18,10 @@ const { COURSES } = await import(new URL('js/data/courses/index.js', root));
 const { packByCode } = await import(new URL('js/data/pack-index.js', root));
 const { grade, normalize } = await import(new URL('js/core/grading.js', root));
 const { usedTargets } = await import(new URL('js/core/exercises.js', root));
-const { buildBrief } = await import(new URL('brief.mjs', import.meta.url));
+const { buildBrief, isFoundation } = await import(new URL('brief.mjs', import.meta.url));
+import { spawnSync } from 'node:child_process';
 
-const LEVELS = ['B1', 'B2', 'C1', 'C2'];
+const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 const MIN = { words: 8, body: 3, ex: 3, drills: 4, lines: 5, paras: 2, tokenShare: 0.9, stringShare: 0.6 };
 const tokensOf = (text, chars) => chars ? [...String(text).toLowerCase().normalize('NFC')].filter(ch => /\p{L}/u.test(ch)) : (String(text).toLowerCase().normalize('NFC').match(/[\p{L}\p{M}'’-]+/gu) || []).map(t => t.replace(/^[-'’]+|[-'’]+$/g, '')).filter(Boolean);
 const bigrams = chars => { const out = []; for (let i = 0; i + 1 < chars.length; i++) out.push(chars[i] + chars[i + 1]); return out.length ? out : chars; };
@@ -28,11 +29,13 @@ const readJson = p => JSON.parse(readFileSync(p, 'utf8'));
 const walk = (x, f) => { if (typeof x === 'string') f(x); else if (Array.isArray(x)) x.forEach(y => walk(y, f)); else if (x && typeof x === 'object') Object.values(x).forEach(y => walk(y, f)); };
 
 /** Every target-language token (or character bigram for unspaced scripts) the course's licensed data attests. */
-export function corpusTokens(id, course) {
+const CHAR_SCRIPTS = new Set(['han', 'japanese', 'thai', 'khmer', 'myanmar', 'lao']);
+export function corpusTokens(id, course, charTokens) {
   const l = CATALOG.find(x => x.id === id);
-  const chars = !!course.charTokens;
-  const set = new Set();
-  const addText = t => { const ts = tokensOf(t, chars); (chars ? bigrams(ts) : ts).forEach(x => set.add(x)); };
+  const chars = charTokens != null ? !!charTokens : !!course.charTokens || CHAR_SCRIPTS.has(course.script);
+  const set = new Set(), whole = new Set();
+  const norm = t => String(t).toLowerCase().normalize('NFC').replace(/[^\p{L}\p{M}\p{N}]+/gu, ' ').trim();
+  const addText = t => { const ts = tokensOf(t, chars); (chars ? bigrams(ts) : ts).forEach(x => set.add(x)); whole.add(norm(t)); };
   const codes = [...new Set([l?.pack, ...(EXTRA_PACKS[id] || [])].filter(Boolean))];
   for (const code of codes) {
     const p = new URL(`data/packs/${code}.json`, root);
@@ -55,7 +58,7 @@ export function corpusTokens(id, course) {
   for (const d of course.dialogues) d.lines.forEach(ln => addText(ln[1]));
   for (const t of course.texts) (t.paras || []).forEach(p => addText(p[0]));
   for (const v of course.verbs || []) Object.values(v.tenses || {}).forEach(fs => fs.forEach(f => String(f).split('/').forEach(addText)));
-  return { set, chars };
+  return { set, chars, whole, norm };
 }
 
 /** Share of attested tokens in a target-language string, with the unknown tokens. */
@@ -69,7 +72,7 @@ export function attestString(s, corpus) {
 
 export function validate(id, sections, course, brief) {
   const errors = [], warnings = [], dropped = [];
-  const corpus = corpusTokens(id, course);
+  const corpus = corpusTokens(id, course, brief.charTokens || course.charTokens || undefined);
   const latin = course.script === 'latin';
   const taught = new Set(course.vocab.filter(v => !v.sentence).map(v => String(v.t).toLowerCase()));
   const existingGrammar = new Set(course.grammar.map(g => g.title.toLowerCase()));
@@ -101,6 +104,7 @@ export function validate(id, sections, course, brief) {
     if (s.words.length < MIN.words) errors.push(`${at}: only ${s.words.length} usable words (min ${MIN.words})`);
     const g = s.grammar;
     if (!g || !g.title || !g.summary || !Array.isArray(g.body) || g.body.length < MIN.body || !Array.isArray(g.ex) || g.ex.length < MIN.ex || !Array.isArray(g.drills) || g.drills.length < MIN.drills) errors.push(`${at}: grammar needs title, summary, ≥${MIN.body} body paragraphs, ≥${MIN.ex} examples, ≥${MIN.drills} drills`);
+    else if (s.level === 'C2' && !g.mistake) errors.push(`${at}: C2 grammar needs a "mistake" [wrong, right, why] (tests/app.test.mjs: C2 courses are complete)`);
     else {
       if (existingGrammar.has(g.title.toLowerCase())) errors.push(`${at}: grammar topic already taught: ${g.title}`);
       g.ex.forEach(e => { if (!Array.isArray(e) || !e[0] || !e[1]) errors.push(`${at}: example needs [target, gloss]`); else { strings.push([`${at} example`, e[0]]); if (latin && / — /.test(e[1])) errors.push(`${at}: Latin-script gloss with “ — ”`); if (!latin && course.translit && !/ — /.test(e[1])) warnings.push(`${at}: transliterated course: example gloss should read “translit — English”`); } });
@@ -142,13 +146,15 @@ export function validate(id, sections, course, brief) {
     if (a.share < MIN.stringShare) failing.push(`${where}: ${Math.round(a.share * 100)}% attested — “${s}” unknown: ${a.unknown.join(' ')}`);
   }
   const share = tokens ? 1 - unknownTokens / tokens : 1;
+  const verbatim = strings.length ? strings.filter(([, s]) => corpus.whole.has(corpus.norm(s))).length / strings.length : 0;
   if (share < MIN.tokenShare) errors.push(`attestation: only ${Math.round(share * 100)}% of ${tokens} tokens are attested (min ${MIN.tokenShare * 100}%)`);
   errors.push(...failing.map(f => `attestation: ${f}`));
-  return { ok: errors.length === 0, errors, warnings, dropped, attested: +share.toFixed(3), tokens, sections: sections.length, words: sections.reduce((n, s) => n + s.words.length, 0) };
+  return { ok: errors.length === 0, errors, warnings, dropped, attested: +share.toFixed(3), verbatim: +verbatim.toFixed(3), tokens, sections: sections.length, words: sections.reduce((n, s) => n + s.words.length, 0) };
 }
 
 /** Write the data-only extension file and register it (index.js import + chain, sw.js precache + VERSION). */
-export function install(id, sections, first) {
+export function install(id, sections, first, brief, report) {
+  if (brief?.foundation) return installFoundation(id, sections, brief, report);
   const NAME = `EXT_ADV_${id.toUpperCase().replace(/-/g, '_')}`, stem = `ext-adv-${id}`;
   const file = `import { advBlock } from './_adv.js';\n\n// ${COURSES[id].name} B1–C2 depth block: ${sections.length} units produced by the curriculum factory (scripts/curriculum/factory.mjs),\n// every target-language string attested against the course's licensed corpora (scripts/curriculum/attest.mjs).\n// Model-assisted authoring; awaiting native-speaker review.\nexport const ${NAME} = advBlock('${id}', ${first}, ${JSON.stringify(sections, null, 1)});\n`;
   writeFileSync(new URL(`js/data/courses/${stem}.js`, root), file);
@@ -176,19 +182,73 @@ export function install(id, sections, first) {
   return stem;
 }
 
+/** A new base course for a pack-only language: makeCourse over the foundation block, registered with scripts/add_course.py. */
+export function installFoundation(id, sections, brief, report) {
+  const l = CATALOG.find(x => x.id === id);
+  const first = sections[0]?.dialogue?.lines?.[0]?.[1] || brief.name;
+  const emblem = brief.script === 'latin' ? brief.name[0] : ([...first].find(ch => /\p{L}/u.test(ch)) || brief.name[0]);
+  const hue = [...id].reduce((a, c) => (a * 31 + c.charCodeAt(0)) % 360, 7);
+  const vb = report?.verbatim != null ? `${Math.round(report.verbatim * 100)}% of its sentences are quoted verbatim from the corpora, the rest composed from attested words` : 'composed from attested words';
+  const file = `import { makeCourse } from './_make.js';
+import { advBlock } from './_adv.js';
+
+// ${brief.name} A1–A2 foundation course: ${sections.length} units produced by the curriculum factory (scripts/curriculum/factory.mjs)
+// from the language's licensed corpora; every target-language string attested by scripts/curriculum/attest.mjs (${vb}).
+// Model-assisted authoring; awaiting native-speaker review.
+const b = advBlock('${id}', 1, ${JSON.stringify(sections, null, 1)})['${id}'];
+export default makeCourse({
+  id: '${id}', catalogId: '${id}', name: ${JSON.stringify(brief.name)}, variety: ${JSON.stringify(`${brief.name} — foundation course built from attested corpus material`)},
+  script: '${brief.script}', dir: '${brief.dir}', bcp47: ${JSON.stringify(brief.bcp47)}, tts: [${JSON.stringify(brief.bcp47)}], sr: ${JSON.stringify(brief.bcp47)}, hue: ${hue}, emblem: ${JSON.stringify(emblem)}, translit: ${brief.translit}, charTokens: ${brief.charTokens},
+  review: 'Model-assisted authoring from the language’s licensed corpora, every word and sentence attested there (${vb}); awaiting native-speaker review. Report any error from the item menu.',
+  sources: b.sources, persons: [],
+  units: b.units, vocab: b.vocab, grammar: b.grammar, dialogues: b.dialogues, texts: b.texts, scenarios: b.scenarios || [], writing: b.writing || [],
+});
+`;
+  writeFileSync(new URL(`js/data/courses/${id}.js`, root), file);
+  const r = spawnSync('python', ['-I', 'scripts/add_course.py', id], { cwd: root, encoding: 'utf8' });
+  if (r.status !== 0) {
+    // pack-based catalogue entries (no L() line) are marked structured through the id list in catalog.js instead
+    if (!/catalog entry .* not found/.test(r.stdout + r.stderr)) throw new Error(`add_course.py failed: ${r.stderr || r.stdout}`);
+    const cp = new URL('js/data/catalog.js', root);
+    let c = readFileSync(cp, 'utf8');
+    const m = c.match(/for \(const id of \[([^\]]*)\]\) if \(byId\[id\]\) \{ byId\[id\]\.tier = 'structured'/);
+    if (!m) throw new Error('catalog.js structured-id list not found');
+    if (!m[1].includes(`'${id}'`)) c = c.replace(m[0], m[0].replace(m[1], `${m[1]}, '${id}'`));
+    writeFileSync(cp, c);
+    const sp = new URL('sw.js', root);
+    let t = readFileSync(sp, 'utf8');
+    if (!t.includes(`'js/data/courses/${id}.js'`)) t = t.replace("'js/data/courses/el.js',", `'js/data/courses/el.js', 'js/data/courses/${id}.js',`).replace(/const VERSION = '(.*?)(\d+)'/, (x, a, n) => `const VERSION = '${a}${+n + 1}'`);
+    writeFileSync(sp, t);
+  }
+  return id;
+}
+
 if (process.argv[1] && /attest\.mjs$/.test(process.argv[1])) {
   const [id, path] = process.argv.slice(2);
   const doInstall = process.argv.includes('--install');
-  const course = COURSES[id];
-  if (!course) { console.error(`no authored course ${id}`); process.exit(2); }
   const brief = buildBrief(id);
+  let course = COURSES[id] || (brief.foundation ? { id, name: brief.name, script: brief.script, dir: brief.dir, translit: brief.translit, charTokens: brief.charTokens, articles: [], verbs: [], vocab: [], grammar: [], dialogues: [], texts: [], scenarios: [] } : null);
+  if (!course) { console.error(`no authored course or sentence pack for ${id}`); process.exit(2); }
   let sections;
   try { sections = readJson(path); } catch (e) { console.error(`${id}: sections.json unreadable: ${e.message}`); process.exit(2); }
+  // Re-checking a block that is already installed: judge it against the course WITHOUT that block (its own unit range),
+  // with the plan it was installed under, so corrections can be re-validated and reinstalled in place.
+  const installed = new URL(`js/data/courses/ext-adv-${id}.js`, root);
+  if (existsSync(installed)) {
+    const m = readFileSync(installed, 'utf8').match(/advBlock\('[^']+', (\d+), /);
+    if (m) {
+      const first = +m[1], lastN = first + sections.length - 1, inBlock = n => n >= first && n <= lastN;
+      course = { ...course, units: course.units.filter(u => !inBlock(u.n)), vocab: course.vocab.filter(v => !inBlock(v.u)), grammar: course.grammar.filter(g => !inBlock(g.u)), dialogues: course.dialogues.filter(d => !inBlock(d.u)), texts: course.texts.filter(t => !inBlock(t.u)), scenarios: (course.scenarios || []).filter(s => !inBlock(s.u)) };
+      const plan = {}; for (const s of sections) plan[s.level] = (plan[s.level] || 0) + 1;
+      brief.sections = Object.entries(plan).map(([level, units]) => ({ level, units, rolePlay: false, text: false }));
+      brief.first = first;
+    }
+  }
   const r = validate(id, sections, course, brief);
   writeFileSync(`${dirname(path)}/report.json`, JSON.stringify({ id, ...r, first: brief.first }, null, 1));
-  console.log(`${id}: ${r.ok ? 'PASS' : 'FAIL'} — ${r.sections} sections, ${r.words} words, ${Math.round((r.attested || 0) * 100)}% attested, ${r.dropped.length} words already taught dropped, ${r.errors.length} errors, ${r.warnings.length} warnings`);
+  console.log(`${id}: ${r.ok ? 'PASS' : 'FAIL'} — ${r.sections} sections, ${r.words} words, ${Math.round((r.attested || 0) * 100)}% attested (${Math.round((r.verbatim || 0) * 100)}% verbatim), ${r.dropped.length} words already taught dropped, ${r.errors.length} errors, ${r.warnings.length} warnings`);
   for (const e of r.errors.slice(0, 25)) console.log('  ✗', e);
   for (const w of r.warnings.slice(0, 10)) console.log('  ·', w);
-  if (r.ok && doInstall) { const stem = install(id, sections, brief.first); console.log(`  installed js/data/courses/${stem}.js (units ${brief.first}–${brief.first + sections.length - 1})`); }
+  if (r.ok && doInstall) { const stem = install(id, sections, brief.first, brief, r); console.log(`  installed js/data/courses/${stem}.js (units ${brief.first}–${brief.first + sections.length - 1}${brief.foundation ? ', new base course' : ''})`); }
   process.exit(r.ok ? 0 : 1);
 }

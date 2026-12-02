@@ -4,7 +4,53 @@ Last reviewed: 2026-11-30. Duolingo facts come from its help pages (“What is S
 
 **Verdict: LanguageForge does not beat Duolingo’s paid tiers overall.** Across the 25 features below it wins 10, ties 5 and loses 10. It wins on breadth, price, privacy, the number of units and lessons, explicit grammar, advanced reading and writing practice, and transparency. Duolingo wins on audio, speech, conversation, feedback on free answers, personalisation, measurement, reviewed content, habit features and evidence. On 30 November 2026 LanguageForge passed Duolingo on course, unit and lesson counts (see the next section), but most of its units are built automatically from a sentence corpus, while Duolingo’s are written and tested by staff. Two things changed in 2026 and both favour Duolingo: Video Call is moving from Max into Super (new Super subscribers first, all Super subscribers by the end of 2026), and B2 content became free in nine languages.
 
-## Scorecard: LanguageForge vs Super Duolingo / Duolingo Max
+## Competitive benchmark, 2 December 2026 (Ultimate directive §9)
+
+Sources: Duolingo's Q1 and Q3 2026 shareholder letters (SEC filings), Duolingo's blog (B2 courses, Explain My Answer,
+Video Call, Duolingo Score), Rosetta Stone's product and price pages (Chat Missions, Sapphire), and press or third-party
+reviews where marked. Items no source confirmed are marked "not confirmed". Counts of languages, units or features
+never decide a row; what a learner can actually do does.
+
+Competitor facts that change the picture since 30 November:
+- **Duolingo Max is being retired** (Q3 2026 letter): its Video Call, Roleplay and Explain My Answer moved to Super or
+  the free tier. The top tier to beat is Super Duolingo.
+- **Duolingo's ceiling is B2**, in 9 languages only (since 22 April 2026); the 148 AI-built courses of 2025 stop at
+  A1–A2. No Duolingo course teaches C1.
+- **Rosetta Stone** teaches 25 languages for $159 a year with no free tier, uses TruAccent speech scoring, added 25
+  scripted AI "Chat Missions" in August 2026, and by design gives no grammar explanations. Reviewers place its consumer
+  ceiling around A2 (third-party).
+- Neither publishes the accuracy of its pronunciation scoring; neither confirms open-ended writing feedback; almost all
+  efficacy evidence is vendor-authored or vendor-funded, measures beginner reading and listening, and shows nothing
+  independent for B1–B2.
+
+| Area | LanguageForge (2 Dec 2026) | Duolingo (free / Super) | Rosetta Stone | Standing | Task if behind |
+|---|---|---|---|---|---|
+| Price and access | Free, no ads, no account, offline | Free with Energy limits; Super about $84–96/yr (third-party); offline needs Super | $159/yr, no free tier | **Ahead** | — |
+| Languages with a structured course | 176 with written units (7 pass the depth audit), 359 with data | about 40 languages, 280+ course pairs (third-party) | 25 | **Ahead on breadth only** | depth for every course (BACKLOG §2) |
+| Highest level taught | Written units to C1 in 176 courses, C2 in 68; depth audit met in 7 | B2 in 9 languages; A1–A2 elsewhere | about A2 (third-party) | **Ahead on paper; depth still thin in most courses** | factory over the 169 partially functional courses |
+| Grammar instruction | Explanation before every unit's practice, drills, common mistakes, A1–C2 | Short tips; Explain My Answer for 7 languages | None by design | **Ahead** | — |
+| Content review | Authored or model-assisted, every factory string attested in licensed corpora; no native review yet | Paid teams plus AI generation, with reported quality incidents | Paid teams | **Behind** | native-review workflow (BLOCKERS) |
+| Speaking: guided production | Say-it, role-plays A1–C2, timed talks, shadowing | Speak-to-answer exercises doubled in 2026 | TruAccent in every lesson | **Comparable** | — |
+| Pronunciation scoring | Browser speech recognition, word-level match only | Undocumented speech grading | TruAccent (reviewers' strongest feature) | **Behind** | on-device phoneme scoring (BACKLOG §5) |
+| Free conversation partner | Only with the learner's own API key | Video Call (voice AI) in Super, 8 languages | 25 scripted Chat Missions | **Behind** | free on-device model (BACKLOG §5) |
+| Listening | Native audio where open corpora have it (FLEURS, Tatoeba, OpenSLR, Commons); synthetic speech elsewhere | Recorded audio, DuoRadio | Native audio | **Behind for most languages** | more speech corpora (BACKLOG §3) |
+| Reading | Graded texts, FLORES passages, Belebele comprehension in the language, Wikipedia, classics | Stories, Advanced Stories | Short texts | **Ahead** | — |
+| Writing | Writing tasks A1–C2 with models and rubrics; no correctness feedback without an API key | Translation typing; no open writing feedback confirmed | Not confirmed | **Ahead on tasks, behind on feedback** | on-device writing feedback (BACKLOG §5) |
+| Independent examinations | Per-skill papers per level on reserved material never shown in lessons | Duolingo Score (progress, not certification); end-of-unit mastery checks | None in the consumer app | **Ahead on design; uncalibrated** | calibration with human learners (BLOCKERS) |
+| Personalisation | FSRS, per-skill estimates, error-targeted remediation, i+1 sentences | Adaptive, details unpublished | Studio practice generator | **Comparable** | — |
+| Placement | Adaptive per-skill diagnostic to C2, untested on people | Placement test, details not confirmed | Not confirmed | **Comparable, unvalidated** | learner trials |
+| Instruction for non-English speakers | English interface only | Many instruction languages | Immersion (no instruction language) | **Behind** | multilingual instruction (BACKLOG §4) |
+| Native mobile apps | Installable web app (iPhone-compatible), no app-store app | Native iOS, Android | Native iOS, Android | **Behind on polish** | after curriculum priorities |
+| Motivation and habit | Streaks, freezes, quests, private leaderboard | Mature gamification (criticised as backfiring) | Light | **Comparable** | — |
+| Evidence of learning | None yet | Vendor studies, beginner receptive skills | One commissioned study, one null result | **Behind** | learner-trial infrastructure (BACKLOG §8) |
+
+Summary: LanguageForge leads on price, privacy, breadth, explicit grammar, advanced reading and examination design, and
+on the ceiling it attempts (C1–C2 where competitors stop at A2–B2). It is behind on native review, pronunciation
+scoring, a free conversation partner, native audio coverage, writing feedback, instruction in languages other than
+English, native apps, and evidence. It does not yet beat Super Duolingo overall: in most of its courses the advanced
+material is still thin, and none of it has been checked by native speakers or tested on learners.
+
+## Earlier scorecard (30 November 2026): LanguageForge vs Super Duolingo / Duolingo Max
 
 | # | Feature | LanguageForge | Duolingo (Super / Max) | Winner |
 |---|---|---|---|---|

@@ -32,6 +32,7 @@ for (const l of CATALOG) {
   const authored = course ? course.units.filter(u => u.n < 100 && !u.corpus) : [];
   r.unitsByLevel = Object.fromEntries(CEFR.map(L => [L, authored.filter(u => u.level === L).length]));
   r.writtenUnits = authored.length;
+  r.modelAssistedUnits = authored.filter(u => u.authoring === 'model-assisted').length;   // curriculum factory output, corpus-attested, awaiting native review
   r.authoredTo = authored.length ? CEFR[Math.max(...authored.map(u => CEFR.indexOf(u.level)).filter(i => i >= 0))] : null;
   r.grammarTopics = course ? course.grammar.filter(g => !g.intro).length : 0;   // explanation lessons of generated units are counted apart (explainedGeneratedUnits)
   r.taughtWords = course ? course.vocab.filter(v => !v.sentence && !String(v.cat || '').startsWith('core words')).length : 0;
@@ -97,7 +98,9 @@ for (const l of CATALOG) {
   if (course && r.authoredTo) {
     for (const L of Object.keys(DEPTH)) {
       const d = byLevel(L);
-      const thin = d.units.filter(u => course.vocab.filter(v => v.u === u.n && !v.sentence).length < 6 && !(course.grammar || []).some(g => g.u === u.n)).length;
+      // a unit is thin when it teaches fewer than 6 items: words, a grammar topic, or (writing-system units) letters
+      const letterUnit = u => Ls.unitLessons(course, u).some(l => l.kind === 'letters');
+      const thin = d.units.filter(u => course.vocab.filter(v => v.u === u.n && !v.sentence).length < 6 && !(course.grammar || []).some(g => g.u === u.n) && !letterUnit(u)).length;
       r.depth[L] = { units: d.units.length, grammar: d.grammar, rolePlays: d.rolePlays, texts: d.texts, thinUnits: thin };
       const need = [];
       if (d.units.length < DEPTH[L][0]) need.push(`${d.units.length}/${DEPTH[L][0]} units`);
@@ -151,6 +154,7 @@ const summary = {
   majorWithC2Units: count(r => r.major && r.unitsByLevel.C2 > 0), majorLanguages: count(r => r.major),
   patternUnits: real.reduce((s, r) => s + (r.patternUnits || 0), 0), readingPassages: real.reduce((s, r) => s + (r.corpusTexts || 0), 0), topicUnits: real.reduce((s, r) => s + (r.topicUnits || 0), 0), formUnits: real.reduce((s, r) => s + (r.formUnits || 0), 0), soundUnits: real.reduce((s, r) => s + (r.soundUnits || 0), 0), everydayUnits: real.reduce((s, r) => s + (r.everydayUnits || 0), 0), comprehensionUnits: real.reduce((s, r) => s + (r.comprehensionUnits || 0), 0), profiles: count(r => r.profileFacts > 0), generatedUnits: real.reduce((s, r) => s + (r.generatedUnits || 0), 0),
   skills: Object.fromEntries(['speaking', 'listening', 'reading', 'writing', 'grammar', 'vocabulary'].map(k => [k, count(r => r.skills?.[k] === 'yes')])),
+  modelAssistedUnits: real.reduce((s, r) => s + (r.modelAssistedUnits || 0), 0), coursesWithModelAssisted: count(r => r.modelAssistedUnits > 0),
   examReady: count(r => r.reserved && ['A1', 'A2', 'B1', 'B2', 'C1'].every(L => (r.reserved[L] || 0) >= 20)), examShort: count(r => r.reserved && ['A1', 'A2', 'B1', 'B2', 'C1'].every(L => (r.reserved[L] || 0) >= 12)), reservedSentences: real.reduce((s, r) => s + Object.values(r.reserved || {}).reduce((a, b) => a + b, 0), 0),
   instructionFirstMin: Math.min(...real.filter(r => r.instructionFirst != null).map(r => r.instructionFirst)), explainedGeneratedUnits: real.reduce((s, r) => s + (r.explainedGeneratedUnits || 0), 0), generatedUnitsTotal: real.reduce((s, r) => s + (r.generatedUnitsTotal || 0), 0), pathwaysStartingWithProfile: count(r => r.pathwayStart === 'Profile'),
   storageMB: +real.reduce((s, r) => s + (+r.storageMB || 0), 0).toFixed(0), shared,
@@ -165,9 +169,10 @@ const md = [`# Language registry and curriculum audit`, '',
   `- Skill readiness (✓ across languages): speaking ${summary.skills.speaking}, listening ${summary.skills.listening}, reading ${summary.skills.reading}, writing ${summary.skills.writing}, grammar ${summary.skills.grammar}, vocabulary ${summary.skills.vocabulary}`,
   `- Generated from verified data (counted apart from authored lessons): ${summary.patternUnits.toLocaleString('en')} pattern units, ${summary.topicUnits.toLocaleString('en')} topic units, ${summary.readingPassages.toLocaleString('en')} reading passages, ${summary.formUnits.toLocaleString('en')} forms units, ${summary.soundUnits.toLocaleString('en')} sounds units, ${summary.everydayUnits.toLocaleString('en')} everyday units, ${summary.comprehensionUnits.toLocaleString('en')} comprehension units, ${summary.profiles} language profiles (WALS/Grambank)`,
   `- Instruction before assessment: every unit's first lesson teaches in ${count(r => r.instructionFirst === 1)} of ${count(r => r.instructionFirst != null)} courses (lowest share ${Math.round(summary.instructionFirstMin * 100)}%); ${summary.explainedGeneratedUnits.toLocaleString('en')} of ${summary.generatedUnitsTotal.toLocaleString('en')} generated units open with an explanation lesson; ${summary.pathwaysStartingWithProfile} generated pathways begin with the language profile`,
+  `- Model-assisted units (curriculum factory, every string attested in licensed corpora, awaiting native-speaker review): ${summary.modelAssistedUnits.toLocaleString('en')} in ${summary.coursesWithModelAssisted} courses`,
   `- Reserved examination material (never shown in lessons): ${summary.reservedSentences.toLocaleString('en')} sentences; full A1–C1 papers possible in ${summary.examReady} courses, at least short papers in ${summary.examShort}`,
   `- Shared writing/speaking task path: ${shared.writingTasks} writing and ${shared.speakingTasks} speaking tasks, A1–C1, with rubrics (every course)`,
-  `- Storage attributable to language data: **${(summary.storageMB / 1000).toFixed(2)} GB** of the 150 GB ceiling`, '',
+  `- Storage attributable to language data: **${(summary.storageMB / 1000).toFixed(2)} GB** of the 200 GB ceiling`, '',
   '| Language | Target | Status | Written units (A1/A2/B1/B2/C1/C2) | Generated (patterns/topics/passages/profile) | Units · lessons | Words (taught + core) | Sentences (B2–C1) | Audio | Spk Lis Rd Wr Gr Vo | MB | Largest gaps |',
   '|---|---|---|---|---:|---:|---:|---:|---|---|---:|---|',
   ...real.sort((a, b) => order.indexOf(a.status) - order.indexOf(b.status) || a.name.localeCompare(b.name)).map(r => `| ${r.name} (\`${r.id}\`) | ${r.target} | ${r.status} | ${CEFR.map(L => r.unitsByLevel[L]).join('/')} | ${r.patternUnits}/${r.topicUnits}/${r.corpusTexts}/${r.profileFacts ? 1 : 0} | ${r.units} · ${r.lessons.toLocaleString('en')} | ${(r.taughtWords + r.coreWords).toLocaleString('en')} | ${r.sentences.toLocaleString('en')} (${r.upperSentences.toLocaleString('en')}) | ${[r.fleursClips && `${r.fleursClips} FLEURS`, r.dictationClips && `${r.dictationClips} dictation`, r.tatoebaAudio && `${r.tatoebaAudio.toLocaleString('en')} Tatoeba`, r.wordRecordings && `${r.wordRecordings} words`].filter(Boolean).join(', ') || '—'} | ${['speaking', 'listening', 'reading', 'writing', 'grammar', 'vocabulary'].map(k => yn(r.skills[k])).join(' ')} | ${r.storageMB} | ${r.gaps.join('; ') || '—'} |`),

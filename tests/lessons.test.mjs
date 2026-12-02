@@ -131,13 +131,14 @@ test('packs: every sentence lands in exactly one unit, and chunking is stable', 
   assert.deepEqual(again.map(ch => ch.rows.map(r => r[0])), chunks.map(ch => ch.rows.map(r => r[0])));
 });
 
-// Lingua Franca Nova stands in for a sentence-only course (Toki Pona got a written course on 30 November).
+// Klingon stands in for a sentence-only course (Toki Pona got a written course on 30 November, Lingua Franca Nova a
+// factory foundation course on 2 December).
 test('migration: a skip saved under the old one-unit-per-band numbering keeps its meaning', async () => {
-  const s = migrate({ courses: { lfn: { skipUnits: 2 }, es: { skipUnits: 102 }, fr: { skipUnits: 5 } } });
-  assert.equal(s.courses.lfn.legacySkip, 2); assert.equal(s.courses.lfn.skipUnits, undefined); assert.equal(s.courses.lfn.unitScheme, 2);
-  assert.equal(migrate(s).courses.lfn.legacySkip, 2, 'migration runs once');
-  const lfn = await loadCourse('lfn');
-  const cu = currentUnit(s, lfn);
+  const s = migrate({ courses: { tlh: { skipUnits: 2 }, es: { skipUnits: 102 }, fr: { skipUnits: 5 } } });
+  assert.equal(s.courses.tlh.legacySkip, 2); assert.equal(s.courses.tlh.skipUnits, undefined); assert.equal(s.courses.tlh.unitScheme, 2);
+  assert.equal(migrate(s).courses.tlh.legacySkip, 2, 'migration runs once');
+  const tlh = await loadCourse('tlh');
+  const cu = currentUnit(s, tlh);
   assert.equal(cu.section, 'B1', 'old skip of two bands now starts at B1');
   const es = await loadCourse('es');
   const cue = currentUnit(s, es);
@@ -145,8 +146,8 @@ test('migration: a skip saved under the old one-unit-per-band numbering keeps it
   const fr = COURSES.fr;
   const sk = Ls.skippedUnits(s, fr);
   assert.ok([...sk].every(n => n <= 5) && sk.size >= 4, 'authored-unit skips keep their unit numbers');
-  const st2 = fresh(); ensureCourse(st2, 'lfn');
-  assert.equal(st2.courses.lfn.unitScheme, 2, 'new courses use the new numbering');
+  const st2 = fresh(); ensureCourse(st2, 'tlh');
+  assert.equal(st2.courses.tlh.unitScheme, 2, 'new courses use the new numbering');
 });
 
 test('feedback: wrong answers are explained from verb tables, genders and glosses, never invented', async () => {

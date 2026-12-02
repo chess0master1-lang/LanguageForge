@@ -60,25 +60,43 @@ docs/BLOCKERS.md. Nothing here lowers an audit standard or claims a learner reac
 - [ ] Speech: VoxPopuli (CC0, 16 EU languages) for sentence audio; Mozilla Common Voice once the account blocker is
   cleared; open TTS models (Piper, MMS-TTS) for synthetic audio, always labelled synthetic.
 
-## 4. Multilingual instruction architecture (product scope, needs the owner's decision)
+## 4. Multilingual instruction (authorised by the Ultimate directive, 2 December: in scope now)
 
-- The interface, glosses and explanations are English. A learner with no English cannot start.
-- Design: an `instruction language` setting; UI strings extracted to a table and translated (start with Spanish, French,
-  Arabic, Mandarin, Hindi, Russian, Portuguese); glosses from the course's dictionary pivoted through English to the
-  instruction language where a verified translation exists, otherwise shown in English and flagged; explanations
-  (WALS facts, pattern descriptions) templated so they can be translated once per instruction language; onboarding in
-  the instruction language ("I speak Spanish and want to learn English").
-- First concrete step once approved: Spanish-medium English A0–A2 using the English course vocabulary and the Spanish
-  dictionary as the pivot.
+- The interface, glosses and explanations are English. A learner with no English cannot start: this is the largest
+  structural gap for English A0–B2 and for every learner whose first language is not English.
+- Build: an `instruction language` setting; UI strings extracted to a table and translated (Spanish, French, Arabic,
+  Mandarin, Hindi, Russian, Portuguese first); glosses pivoted through the course dictionaries to the instruction
+  language where a verified translation exists, otherwise shown in English and flagged; explanations templated so they
+  can be translated once per instruction language; onboarding in the instruction language.
+- First pathway: Spanish-medium English A0–A2 (factory foundation mode with Spanish as the instruction language,
+  attested against the English–Spanish Tatoeba pairs).
 
-## 5. Model-assisted authoring with validation (not started)
+## 5. Free conversation partner, writing feedback and pronunciation scoring (no API key)
 
-- Draft grammar explanations, dialogues and role-plays per competency from verified references (the WALS/Grambank
-  profile, treebank sentences, dictionary entries) with a local or free model; keep only drafts whose every target-
-  language sentence is attested in a licensed corpus or built from attested forms; mark all of it "awaiting native-speaker
-  review"; never publish a draft that fails the attestation check. No paid API.
+Duolingo wins today on speech scoring, conversation and free-writing feedback (docs/COMPARISON.md). Free alternatives:
+- On-device language model in the browser (WebLLM / transformers.js, open-licence weights, optional download, cached
+  per device) for role-play conversation and writing feedback; falls back to the existing rule-based checker; never
+  required on iPhone; clearly labelled as machine feedback.
+- On-device speech recognition (Whisper via transformers.js, optional) for dictation of free speech and word-level
+  pronunciation comparison against native recordings; phoneme-level scoring where an open phoneme recogniser covers the
+  language (for example wav2vec2 phoneme models), documented per language.
+- Model-assisted authoring with validation is done (curriculum factory, section 2).
 
-## 6. Continuous validation
+## 6. Native-like Mastery pathway and certification preparation
+
+- Internal "Native-like Mastery" level after C2 (never presented as CEFR): rhythm and intonation, connected speech,
+  idiom and slang, regional variation, humour and implicature, cultural reference, literary and academic style. Built per
+  language from attested corpora (subtitles where licensed, literature, Wiktionary idiom and register labels).
+- Certification preparation for majors: research each recognised examination's format (DELE, DELF/DALF, Goethe,
+  TestDaF, CILS/CELI, CAPLE, HSK, JLPT, TOPIK, TORFL, YDS, Hindi certifications, etc.) and add realistic mock papers on
+  reserved material, each skill separately. Internal certificates only, clearly labelled.
+
+## 7. Competitive benchmark
+
+- Refresh docs/COMPARISON.md against Duolingo, Super Duolingo, Duolingo Max and Rosetta Stone Premium from current public
+  sources; every "behind" becomes a task in this backlog.
+
+## 8. Continuous validation
 
 - [x] Tests (111 → 112), sweep of every lesson of every course, registry audit, simulation.
 - [ ] Duplicate and misclassification audit: same sentence in two units, word taught twice at different levels, passage
