@@ -105,8 +105,8 @@ export const EXT_ADV_PAP = advBlock('pap', 32, [
      "The US Navy also said they would investigate the incident."
     ],
     [
-     "Hopi paleontólogo di awendia ta kere ku un grupo di dinosouro a sobrebibí i ta bibu awe.",
-     "Many paleontologists today believe that one group of dinosaurs survived and is alive today."
+     "Hopi paleontólogo di awendia ta kere ku un grupo di dinosouro a sobrebibí i ta bibu awe. Nos ta yama nan para.",
+     "Many paleontologists today believe that one group of dinosaurs survived and is alive today. We call them birds."
     ],
     [
      "E komisario di komersio i industria di AU Albert Muchanga a anunsiá ku Benin lo djòin.",
@@ -123,10 +123,9 @@ export const EXT_ADV_PAP = advBlock('pap', 32, [
    ],
    "drills": [
     [
-     "Say in Papiamento: Police said that the case is serious.",
+     "Say in Papiamento: Scientists said the explosion caused by the collision was massive.",
      [
-      "Polis a bisa ku e kaso ta serio.",
-      "Polis a bisa ku e kaso aki ta serio."
+      "Sientífikonan a bisa ku e eksploshon kausá pa e dalmentu tabata hopi grandi."
      ]
     ],
     [
@@ -136,9 +135,9 @@ export const EXT_ADV_PAP = advBlock('pap', 32, [
      ]
     ],
     [
-     "Say in Papiamento: Many paleontologists today believe that one group of dinosaurs survived.",
+     "Say in Papiamento: Police said that the body appeared to have been there for about a day.",
      [
-      "Hopi paleontólogo di awendia ta kere ku un grupo di dinosouro a sobrebibí."
+      "Polis a bisa ku ta parse ku e kurpa tabata ei pa mas o ménos un dia."
      ]
     ],
     [
@@ -401,16 +400,15 @@ export const EXT_ADV_PAP = advBlock('pap', 32, [
      ]
     ],
     [
-     "Say in Papiamento: Before The Simpsons, Simon had worked on several shows.",
+     "Say in Papiamento: Before The Simpsons, Simon had worked on several shows in various positions.",
      [
-      "Promé ku the Simpsons Simon a traha na vários show.",
       "Promé ku the Simpsons Simon a traha na vários show den diferente funshon."
      ]
     ],
     [
-     "Say in Papiamento: Passengers were given water while they waited.",
+     "Say in Papiamento: Passengers were given water while they waited in 90-degree (F) heat.",
      [
-      "A duna e pasaheronan awa miéntras ku nan tabata warda."
+      "A duna e pasaheronan awa miéntras ku nan tabata warda den un kalor di 90 grado (F)."
      ]
     ],
     [
@@ -420,9 +418,9 @@ export const EXT_ADV_PAP = advBlock('pap', 32, [
      ]
     ],
     [
-     "Say in Papiamento: The pencil was a good friend to many people when it came out.",
+     "Say in Papiamento: Thus, the pencil was a good friend to many people when it came out.",
      [
-      "E pòtlot tabata un bon amigu di hopi hende ora el a sali."
+      "E pòtlot tabata un bon amigu di hopi hende ora el a sali, pues."
      ]
     ],
     [
@@ -617,8 +615,8 @@ export const EXT_ADV_PAP = advBlock('pap', 32, [
      "The steel needle floats on top of the water because of surface tension."
     ],
     [
-     "Tin hopi playa, pa motibu ku Auckland ta partí den dos haf.",
-     "There are many beaches, because Auckland is split into two harbours."
+     "Tin hopi playa, pa motibu ku Auckland ta partí den dos haf. Esunnan mas popular ta den tres área.",
+     "There are many beaches, because Auckland is split into two harbours. The most popular ones are in three areas."
     ],
     [
      "Piská ta muri hopi bia dor di e konsentrashon haltu di materia tóksiko den awa.",
@@ -657,21 +655,21 @@ export const EXT_ADV_PAP = advBlock('pap', 32, [
      ]
     ],
     [
-     "Say in Papiamento: This means that you can visit the historic city for two full days.",
+     "Say in Papiamento: This means that you can visit the historic city for two full days while at night you return and sleep on the ship.",
      [
-      "Esaki ta nifiká ku bo por bishitá e siudat históriko pa dos dia kompleto."
+      "Esaki ta nifiká ku bo por bishitá e siudat históriko pa dos dia kompleto miéntras ku anochi bo ta regresá i drumi riba e barku."
      ]
     ],
     [
-     "Say in Papiamento: There are many beaches, because Auckland is split into two harbours.",
+     "Say in Papiamento: There are many beaches, because Auckland is split into two harbours. The most popular ones are in three areas.",
      [
-      "Tin hopi playa, pa motibu ku Auckland ta partí den dos haf."
+      "Tin hopi playa, pa motibu ku Auckland ta partí den dos haf. Esunnan mas popular ta den tres área."
      ]
     ],
     [
-     "Say in Papiamento: Most deaths happen as a result of fatigue.",
+     "Say in Papiamento: Most deaths happen as a result of fatigue from trying to swim back against the current, which may be impossible.",
      [
-      "Mayoria di morto ta sosedé komo resultado di kansansio."
+      "Mayoria di morto ta sosedé komo resultado di kansansio dor di purba landa bèk kontra e koriente, ku por ta imposibel."
      ]
     ]
    ],
@@ -892,16 +890,16 @@ export const EXT_ADV_PAP = advBlock('pap', 32, [
      "Boomerang throwing is a popular skill that many tourists want to acquire."
     ],
     [
-     "E promé transportashon konosí tabata kanamentu.",
-     "The first known transportation was walking."
+     "E promé transportashon konosí tabata kanamentu, hende a kuminsá kana règt dos mion aña pasá ku e aparishon di e Homo Erectus (hende para riba su kurpa).",
+     "The first known transportation was walking: humans began walking upright two million years ago with the emergence of Homo erectus (upright human)."
     ],
     [
      "For di binimentu pa e kapital katalan, Vidal a hunga 49 partido pa e klup.",
      "Since moving to the Catalan capital, Vidal had played 49 games for the club."
     ],
     [
-     "Pa komprondé e Templarnan mester komprondé e konteksto ku a motivá e kreashon di e órden.",
-     "To understand the Templars one must understand the context that prompted the creation of the order."
+     "Nos ta yama e proseso aki formashon di sorto, loke solamente ta nifiká e formashon di un sorto nobo. Formashon di sorto ta un konsekuensha inevitabel i un parti masha importante di evolushon.",
+     "We call this process speciation, which just means the formation of a new species. Speciation is an unavoidable consequence and a very important part of evolution."
     ],
     [
      "Nos ta yama e proseso aki formashon di sorto, loke solamente ta nifiká e formashon di un sorto nobo.",
@@ -916,15 +914,15 @@ export const EXT_ADV_PAP = advBlock('pap', 32, [
      ]
     ],
     [
-     "Say in Papiamento: Boomerang throwing is a popular skill.",
+     "Say in Papiamento: Boomerang throwing is a popular skill that many tourists want to acquire.",
      [
-      "Tiramentu di un boomerang ta un abilidat popular."
+      "Tiramentu di un boomerang ta un abilidat popular ku hopi turista ke atkirí."
      ]
     ],
     [
-     "Say in Papiamento: The first known transportation was walking.",
+     "Use the -mentu noun from deskubri (to discover): The find also grants insight into the evolution of feathers in birds.",
      [
-      "E promé transportashon konosí tabata kanamentu."
+      "E deskubrimentu tambe ta duna bista riba e evolushon di pluma serka para."
      ]
     ],
     [
@@ -934,9 +932,9 @@ export const EXT_ADV_PAP = advBlock('pap', 32, [
      ]
     ],
     [
-     "Say in Papiamento: Dr. Damadian completed the construction of the first MRI scanner.",
+     "Use the -mentu noun from bini (to come): Since moving to the Catalan capital, Vidal had played 49 games for the club.",
      [
-      "Dr. Damadian a kompletá e konstrukshon di e promé scanner di MRI."
+      "For di binimentu pa e kapital katalan, Vidal a hunga 49 partido pa e klup."
      ]
     ],
     [
