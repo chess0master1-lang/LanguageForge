@@ -16,8 +16,10 @@ docs/BLOCKERS.md. Nothing here lowers an audit standard or claims a learner reac
   a depth gap "assess before teaching" when any unit of a level starts with a test.
 - [x] Learner simulation (`scripts/report/simulate.mjs`, docs/SIMULATION.md) over the 13 named courses.
 - [ ] Simulation over the whole catalogue (first units of every course, A1 exam) as a nightly regression.
-- [ ] Explanations for Core words and Real sentences units (frequency band, what the band covers, how to read a corpus
-  sentence) and for Listening/Dictation units (what to listen for, how dictation is scored).
+- [ ] Explanations for Core words, Real sentences and Listening/Dictation units. Their first lesson already presents
+  the material before practice (the "learn" lesson shows each word or sentence with its meaning, source and word
+  structure), so they pass the instruction-first audit; a short orientation (what a frequency band is, how to read a
+  corpus sentence, how dictation is scored) would still help and is cheap.
 
 ## 2. Genuinely advanced B1–C2 (next)
 
