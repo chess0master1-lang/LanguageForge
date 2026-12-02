@@ -105,6 +105,7 @@ ${plan}${composeNote}
 
 ## Absolute rules (the file is rejected by an automatic gate if broken)
 1. **No invented language.** Every ${b.name} sentence you write must be a sentence from the "Attested sentences" lists below (you may quote them exactly, and you should prefer them), or built only from words that occur in those sentences and in the "Core words" list, inflected in ways the attested sentences show. The gate checks every token of every ${b.name} string against the course corpora; strings with unknown tokens fail the file. Do not transliterate English, do not coin words, do not guess at forms.
+1b. **Quote, do not compose, where it matters.** At least 60% of your grammar examples ("ex") and at least 30% of all ${b.name} strings must be attested sentences quoted exactly; the gate rejects the file otherwise. Composed sentences (built from attested words) are allowed in dialogues and texts, but token attestation cannot prove a composed sentence is grammatical.
 2. **No fabricated grammar.** State only rules that the attested sentences demonstrate or that the "Documented features" list states. Quote evidence: each grammar body paragraph should point at an example. If you are unsure of a rule, leave it out.
 3. **Use the plan's levels and quantities exactly**; pick topics from the competency menu that the course does not already teach (see "Already taught"); never repeat a taught topic.
 4. **Teach before testing**: body paragraphs explain in plain English for an adult learner, with the ${b.name} form in bold where it matters; drills come after.

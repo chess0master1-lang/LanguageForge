@@ -22,7 +22,7 @@ const { buildBrief, isFoundation } = await import(new URL('brief.mjs', import.me
 import { spawnSync } from 'node:child_process';
 
 const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
-const MIN = { words: 8, body: 3, ex: 3, drills: 4, lines: 5, paras: 2, tokenShare: 0.9, stringShare: 0.6 };
+const MIN = { words: 8, body: 3, ex: 3, drills: 4, lines: 5, paras: 2, tokenShare: 0.9, stringShare: 0.6, exVerbatim: 0.6, verbatim: 0.3 };
 const tokensOf = (text, chars) => chars ? [...String(text).toLowerCase().normalize('NFC')].filter(ch => /\p{L}/u.test(ch)) : (String(text).toLowerCase().normalize('NFC').match(/[\p{L}\p{M}'’-]+/gu) || []).map(t => t.replace(/^[-'’]+|[-'’]+$/g, '')).filter(Boolean);
 const bigrams = chars => { const out = []; for (let i = 0; i + 1 < chars.length; i++) out.push(chars[i] + chars[i + 1]); return out.length ? out : chars; };
 const readJson = p => JSON.parse(readFileSync(p, 'utf8'));
@@ -147,6 +147,12 @@ export function validate(id, sections, course, brief) {
   }
   const share = tokens ? 1 - unknownTokens / tokens : 1;
   const verbatim = strings.length ? strings.filter(([, s]) => corpus.whole.has(corpus.norm(s))).length / strings.length : 0;
+  // Grammar examples teach the rule, so most of them must be real corpus sentences, not sentences composed from attested
+  // words (token attestation cannot show that a composed sentence is grammatical). Dialogues and texts may compose more.
+  const exStrings = strings.filter(([w]) => / example$/.test(w));
+  const exVerbatim = exStrings.length ? exStrings.filter(([, s]) => corpus.whole.has(corpus.norm(s))).length / exStrings.length : 1;
+  if (exVerbatim < MIN.exVerbatim) errors.push(`attestation: only ${Math.round(exVerbatim * 100)}% of grammar examples are verbatim corpus sentences (min ${MIN.exVerbatim * 100}%); quote attested sentences as examples`);
+  if (verbatim < MIN.verbatim) errors.push(`attestation: only ${Math.round(verbatim * 100)}% of all target-language strings are verbatim corpus sentences (min ${MIN.verbatim * 100}%)`);
   if (share < MIN.tokenShare) errors.push(`attestation: only ${Math.round(share * 100)}% of ${tokens} tokens are attested (min ${MIN.tokenShare * 100}%)`);
   errors.push(...failing.map(f => `attestation: ${f}`));
   return { ok: errors.length === 0, errors, warnings, dropped, attested: +share.toFixed(3), verbatim: +verbatim.toFixed(3), tokens, sections: sections.length, words: sections.reduce((n, s) => n + s.words.length, 0) };
