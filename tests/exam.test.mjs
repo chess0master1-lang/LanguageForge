@@ -39,3 +39,25 @@ test('exam: scoring per skill with the pass mark, recorded on the course without
   assert.equal(state.courses.es.exams.length, 1);
   assert.equal(Object.keys(state.cards).length, 0, 'no cards created');
 });
+
+test('exam: reserved sentences and passages are never in a lesson and keep a paper available after everything is studied', async () => {
+  const Ls = await import('../js/core/lessons.js');
+  const { reservedByLevel } = await import('../js/core/exam.js');
+  for (const id of ['es', 'sw']) {
+    const course = await ensureCourse(id);
+    const reserved = course.vocab.filter(v => v.reserved);
+    assert.ok(reserved.length >= 60, `${id}: ${reserved.length} reserved sentences`);
+    assert.ok(reserved.every(v => v.u === -1 && v.sentence && v.en?.[0]), `${id}: reserved entries belong to no unit`);
+    for (const u of course.units) assert.ok(!Ls.unitItems(course, u.n).some(v => v.reserved), `${id}: unit ${u.n} shows reserved material`);
+    const by = reservedByLevel(course);
+    for (const L of ['A1', 'A2', 'B1', 'B2']) assert.ok(by[L] >= 12, `${id}: ${L} has ${by[L]} reserved sentences`);
+    // a learner who has studied every unit sentence of the level still gets a paper, drawn from the reserve
+    const state = defaultState(); ensureStudy(state, id);
+    for (const v of course.vocab) if (v.sentence && !v.reserved && v.lvl === 'A2') state.cards[cardId(id, 'v', v.id)] = { state: 'review' };
+    const ex = buildExam(course, state, 'A2');
+    assert.ok(ex && ex.reserved >= 12, `${id}: paper from reserved material`);
+    assert.ok(ex.items.every(e => !e.item || e.item.reserved || !state.cards[cardId(id, 'v', e.item.id)]), `${id}: no studied sentence in the paper`);
+    const rp = (course.comprehension || []).filter(t => t.reserved);
+    if (course.comprehension?.length) { assert.ok(rp.length >= 2 && rp.every(t => t.u === -1), `${id}: reserved passages`); assert.ok(!course.units.some(u => (course.comprehension || []).some(t => t.u === u.n && t.reserved)), `${id}: reserved passage in a unit`); }
+  }
+});

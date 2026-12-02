@@ -19,7 +19,7 @@ export function itemBank(course, { tts = false, rnd = Math.random } = {}) {
   const bank = [];
   const add = (skill, ex) => ex && bank.push({ ...ex, skill, diag: true, cardId: null });
   // Sentence entries are measured with typed gap-fills (no 25% guessing as with multiple choice).
-  const words = course.vocab.filter(v => !v.sentence), sents = course.vocab.filter(v => v.sentence && v.en?.[0]);
+  const words = course.vocab.filter(v => !v.sentence), sents = course.vocab.filter(v => v.sentence && !v.reserved && v.en?.[0]);
   [...perLevel(words, v => v.lvl, 60, rnd), ...perLevel(sents, v => v.lvl, 30, rnd)].forEach(v => add('vocabulary', X.vocabExercise(course, v, { state: 'review', s: 20 }, { forceType: v.sentence ? 'cloze' : 'recognize', rnd })));
   // Real sentences also measure reading (meaning of a whole sentence) and listening (dictation) at every band.
   perLevel(sents, v => v.lvl, 12, rnd).forEach(v => add('reading', X.vocabExercise(course, v, { state: 'review', s: 20 }, { forceType: 'choose', rnd })));

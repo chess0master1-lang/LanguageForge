@@ -123,8 +123,10 @@ test('packs: big sentence packs become many units in band order, and unit lesson
 test('packs: every sentence lands in exactly one unit, and chunking is stable', async () => {
   const pack = JSON.parse(readFileSync(join(root, 'data/packs/tok.json'), 'utf8'));
   const chunks = chunkPack(pack);
-  assert.equal(chunks.reduce((a, ch) => a + ch.rows.length, 0), pack.s.length);
-  assert.equal(new Set(chunks.flatMap(ch => ch.rows.map(r => r[0]))).size, pack.s.length);
+  // every sentence is either in exactly one unit or held back for examinations (chunks.reserved), never both
+  assert.equal(chunks.reduce((a, ch) => a + ch.rows.length, 0) + chunks.reserved.length, pack.s.length);
+  assert.equal(new Set([...chunks.flatMap(ch => ch.rows.map(r => r[0])), ...chunks.reserved.map(([r]) => r[0])]).size, pack.s.length);
+  assert.ok(chunks.reserved.length >= 20, 'a tenth of each band is reserved');
   const again = chunkPack(JSON.parse(readFileSync(join(root, 'data/packs/tok.json'), 'utf8')));
   assert.deepEqual(again.map(ch => ch.rows.map(r => r[0])), chunks.map(ch => ch.rows.map(r => r[0])));
 });

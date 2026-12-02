@@ -29,6 +29,8 @@ export const UNIT_SIZE = 25;
 const MIN_UNIT = 10;
 const chunkCache = new WeakMap();
 const tokensOf = (text, chars) => chars ? [...text.toLowerCase()].filter(ch => /\p{L}/u.test(ch)) : (text.toLowerCase().match(/[\p{L}\p{M}'’-]+/gu) || []);
+/** Sentences of a band held back for examinations: a tenth (at least 20) of a large band, a fifth of a small one, none when the band is tiny. */
+export const reserveCount = n => (n >= 80 ? Math.max(20, Math.floor(n * 0.1)) : n >= 20 ? Math.floor(n * 0.2) : 0);
 export function chunkPack(pack) {
   if (chunkCache.has(pack)) return chunkCache.get(pack);
   const rank = new Map((pack.words || []).map((w, i) => [w[0], i]));
@@ -38,8 +40,14 @@ export function chunkPack(pack) {
   const order = pack.s.map((r, i) => [r, i, ease(r)]).sort((a, b) => BANDS.indexOf(a[0][3]) - BANDS.indexOf(b[0][3]) || a[2] - b[2] || a[1] - b[1]).map(x => x[0]);
   const seen = new Set();
   const chunks = [];
+  chunks.reserved = [];   // held back from every lesson: the examinations draw from these first (docs/MISSION.md)
   for (const band of BANDS) {
-    const rows = order.filter(r => r[3] === band);
+    const all = order.filter(r => r[3] === band);
+    const nres = reserveCount(all.length);
+    const step = nres ? all.length / nres : 0;
+    const keep = new Set(); for (let i = 0; i < nres; i++) keep.add(Math.floor(i * step + step / 2));   // systematic sample across the difficulty range
+    const rows = all.filter((r, i) => !keep.has(i));
+    chunks.reserved.push(...all.filter((r, i) => keep.has(i)).map(r => [r, band]));
     const parts = [];
     for (let i = 0; i < rows.length; i += UNIT_SIZE) parts.push(rows.slice(i, i + UNIT_SIZE));
     if (parts.length > 1 && parts[parts.length - 1].length < MIN_UNIT) parts[parts.length - 2].push(...parts.pop());
@@ -57,11 +65,13 @@ export function chunkPack(pack) {
 
 /** Convert pack rows into vocabulary-like “sentence entries” the whole engine understands. */
 export function sentenceEntries(pack, unitBase = 0) {
-  return chunkPack(pack).flatMap((c, i) => c.rows.map(([sid, t, en, band, audio, alts, morph, src], j) => ({
-    id: `s${sid}`, t, g: en.join('; '), pos: 'sentence', cat: `sentences ${band}`, u: unitBase + i + 1, lvl: band,
-    sentence: true, en, audio: audio || null, alts: alts || [], tatoeba: src ? null : sid, morph: morph || null, src: src || null,
-    nw: c.newIn[j]?.length ? c.newIn[j] : null,
-  })));
+  const chunks = chunkPack(pack);
+  const entry = ([sid, t, en, band, audio, alts, morph, src]) => ({ id: `s${sid}`, t, g: en.join('; '), pos: 'sentence', cat: `sentences ${band}`, lvl: band, sentence: true, en, audio: audio || null, alts: alts || [], tatoeba: src ? null : sid, morph: morph || null, src: src || null });
+  return [
+    ...chunks.flatMap((c, i) => c.rows.map((r, j) => ({ ...entry(r), u: unitBase + i + 1, nw: c.newIn[j]?.length ? c.newIn[j] : null }))),
+    // reserved sentences belong to no unit (u: -1): never shown in a lesson, drawn by the level examinations
+    ...chunks.reserved.map(([r]) => ({ ...entry(r), u: -1, reserved: true })),
+  ];
 }
 
 function unitsFor(pack, base, prefix) {
@@ -324,7 +334,11 @@ async function addGenerated(courseId, catId) {
     const byLevel = {};
     for (const t of belebele.passages) (byLevel[t.level] ||= []).push(t);
     for (const level of ['B1', 'B2', 'C1']) {
-      const ps = byLevel[level] || [];
+      const all = byLevel[level] || [];
+      // every sixth passage (at least two when there are six or more) is reserved for the level examination
+      const nres = all.length >= 6 ? Math.max(2, Math.floor(all.length / 6)) : 0;
+      const ps = []; let taken = 0;
+      all.forEach((t, i) => { if (taken < nres && i % 6 === 5) { comp.push({ ...t, u: -1, reserved: true }); taken++; } else ps.push(t); });
       for (let k = 0; k < ps.length; k += 3) {
         const n = base + (++cn);
         const chunk = ps.slice(k, k + 3);

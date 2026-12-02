@@ -56,6 +56,9 @@ for (const l of CATALOG) {
   r.wikipediaArticles = rd?.articles || 0;
   r.texts = course?.texts?.length || 0; r.corpusTexts = course?.corpusTexts || 0; r.patternUnits = course?.patternUnits || 0; r.topicUnits = course ? course.units.filter(u => u.part === 'Topics').length : 0; r.formUnits = course ? course.units.filter(u => u.part === 'Forms').length : 0; r.soundUnits = course ? course.units.filter(u => u.part === 'Sounds').length : 0; r.everydayUnits = course ? course.units.filter(u => u.part === 'Everyday').length : 0; r.comprehensionUnits = course ? course.units.filter(u => u.part === 'Comprehension').length : 0; r.profileFacts = course ? (course.units.find(u => u.part === 'Profile')?.size || 0) : 0;
   r.generatedUnits = r.patternUnits + r.topicUnits + r.formUnits + r.soundUnits + r.everydayUnits + r.comprehensionUnits + (r.profileFacts ? 1 : 0) + r.corpusTexts;
+  // Reserved examination material: sentences (and comprehension passages) no lesson shows, per level
+  r.reserved = course ? Object.fromEntries(CEFR.slice(0, 5).map(L => [L, course.vocab.filter(v => v.reserved && v.lvl === L).length])) : {};
+  r.reservedPassages = course ? (course.comprehension || []).filter(t => t.reserved).length : 0;
   const outline = course ? Ls.courseOutline(course) : null;
   r.units = outline?.units ?? 0; r.lessons = outline?.lessons ?? 0;
   // Instruction precedes assessment: share of units whose first lesson teaches (new words, letters or an explanation)
@@ -104,6 +107,7 @@ for (const l of CATALOG) {
       if (thin) need.push(`${thin} thin unit${thin > 1 ? 's' : ''}`);
       const untaught = d.units.filter(u => { const ls = Ls.unitLessons(course, u); return ls.length && !['learn', 'grammar', 'letters'].includes(ls[0].kind); }).length;
       if (untaught) need.push(`${untaught} unit${untaught > 1 ? 's' : ''} assess before teaching`);
+      if ((r.reserved[L] || 0) < 12) need.push(`${r.reserved[L] || 0} reserved exam sentences`);   // an independent paper needs at least 12 (js/core/exam.js EXAM_MIN)
       if (need.length) depthGaps.push(`${L}: ${need.join(', ')}`);
     }
   }
@@ -147,6 +151,7 @@ const summary = {
   majorWithC2Units: count(r => r.major && r.unitsByLevel.C2 > 0), majorLanguages: count(r => r.major),
   patternUnits: real.reduce((s, r) => s + (r.patternUnits || 0), 0), readingPassages: real.reduce((s, r) => s + (r.corpusTexts || 0), 0), topicUnits: real.reduce((s, r) => s + (r.topicUnits || 0), 0), formUnits: real.reduce((s, r) => s + (r.formUnits || 0), 0), soundUnits: real.reduce((s, r) => s + (r.soundUnits || 0), 0), everydayUnits: real.reduce((s, r) => s + (r.everydayUnits || 0), 0), comprehensionUnits: real.reduce((s, r) => s + (r.comprehensionUnits || 0), 0), profiles: count(r => r.profileFacts > 0), generatedUnits: real.reduce((s, r) => s + (r.generatedUnits || 0), 0),
   skills: Object.fromEntries(['speaking', 'listening', 'reading', 'writing', 'grammar', 'vocabulary'].map(k => [k, count(r => r.skills?.[k] === 'yes')])),
+  examReady: count(r => r.reserved && ['A1', 'A2', 'B1', 'B2', 'C1'].every(L => (r.reserved[L] || 0) >= 20)), examShort: count(r => r.reserved && ['A1', 'A2', 'B1', 'B2', 'C1'].every(L => (r.reserved[L] || 0) >= 12)), reservedSentences: real.reduce((s, r) => s + Object.values(r.reserved || {}).reduce((a, b) => a + b, 0), 0),
   instructionFirstMin: Math.min(...real.filter(r => r.instructionFirst != null).map(r => r.instructionFirst)), explainedGeneratedUnits: real.reduce((s, r) => s + (r.explainedGeneratedUnits || 0), 0), generatedUnitsTotal: real.reduce((s, r) => s + (r.generatedUnitsTotal || 0), 0), pathwaysStartingWithProfile: count(r => r.pathwayStart === 'Profile'),
   storageMB: +real.reduce((s, r) => s + (+r.storageMB || 0), 0).toFixed(0), shared,
 };
@@ -160,6 +165,7 @@ const md = [`# Language registry and curriculum audit`, '',
   `- Skill readiness (✓ across languages): speaking ${summary.skills.speaking}, listening ${summary.skills.listening}, reading ${summary.skills.reading}, writing ${summary.skills.writing}, grammar ${summary.skills.grammar}, vocabulary ${summary.skills.vocabulary}`,
   `- Generated from verified data (counted apart from authored lessons): ${summary.patternUnits.toLocaleString('en')} pattern units, ${summary.topicUnits.toLocaleString('en')} topic units, ${summary.readingPassages.toLocaleString('en')} reading passages, ${summary.formUnits.toLocaleString('en')} forms units, ${summary.soundUnits.toLocaleString('en')} sounds units, ${summary.everydayUnits.toLocaleString('en')} everyday units, ${summary.comprehensionUnits.toLocaleString('en')} comprehension units, ${summary.profiles} language profiles (WALS/Grambank)`,
   `- Instruction before assessment: every unit's first lesson teaches in ${count(r => r.instructionFirst === 1)} of ${count(r => r.instructionFirst != null)} courses (lowest share ${Math.round(summary.instructionFirstMin * 100)}%); ${summary.explainedGeneratedUnits.toLocaleString('en')} of ${summary.generatedUnitsTotal.toLocaleString('en')} generated units open with an explanation lesson; ${summary.pathwaysStartingWithProfile} generated pathways begin with the language profile`,
+  `- Reserved examination material (never shown in lessons): ${summary.reservedSentences.toLocaleString('en')} sentences; full A1–C1 papers possible in ${summary.examReady} courses, at least short papers in ${summary.examShort}`,
   `- Shared writing/speaking task path: ${shared.writingTasks} writing and ${shared.speakingTasks} speaking tasks, A1–C1, with rubrics (every course)`,
   `- Storage attributable to language data: **${(summary.storageMB / 1000).toFixed(2)} GB** of the 150 GB ceiling`, '',
   '| Language | Target | Status | Written units (A1/A2/B1/B2/C1/C2) | Generated (patterns/topics/passages/profile) | Units · lessons | Words (taught + core) | Sentences (B2–C1) | Audio | Spk Lis Rd Wr Gr Vo | MB | Largest gaps |',

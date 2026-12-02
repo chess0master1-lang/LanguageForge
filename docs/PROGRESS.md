@@ -330,6 +330,42 @@ are not downloaded or embedded (YouTube's terms forbid downloading), and only th
 gives every course, including the 45 without bundled native audio, a route to unlimited native listening at every
 level. It is not graded or checked like the bundled packs.
 
+## Curriculum factory and reserved examinations (2 December, evening)
+
+Owner's permanent authorization recorded in docs/MISSION.md: the metric is complete curricula, not infrastructure.
+
+**Curriculum factory (model-assisted authoring with validation).** `scripts/curriculum/brief.mjs` measures a course's
+B1–C2 gaps against the depth audit and writes an authoring brief: topics already taught, a competency menu, the
+language's WALS features, attested sentences from the course's licensed corpora (by level and by construction) and
+core words. An authoring agent — Codex CLI (`codex exec`, sandboxed to the brief's directory) or a Claude subagent —
+writes `sections.json` (data only; no model-written code is ever imported). `scripts/curriculum/attest.mjs` is the
+gate: structure and quantities against the plan, every token of every target-language string attested in the course's
+corpora (sentence packs, core words, dictionary, topic/paradigm/pattern/everyday data, FLORES and Belebele text, the
+existing course), drills that grade against themselves, taught words dropped, writing targets used in the model answer;
+on PASS and `--install` it writes `js/data/courses/ext-adv-<id>.js` through `_adv.js` and registers it.
+`scripts/curriculum/factory.mjs` drives batches with parallel workers and one retry that feeds the gate's errors back.
+Units carry `authoring: 'model-assisted'`; like all authored content they await native-speaker review. The gate proves
+every word and sentence is attested in licensed material; it cannot prove a grammar explanation is right, which is why
+the review flag stays.
+
+First blocks installed: Swahili (4 units, B1 obligation; C1 certainty, cohesion, narrative), French (6 units, B1 real
+conditions → C2 journalistic and specialist registers), German (6 units, B2 concession and deduction → C2 rhetoric),
+each 100% attested at the first or second gate run. Codex batches over the 20 majors and 118 further courses, and Claude
+subagents over Spanish, Hindi, Levantine, Darija, Iraqi, Tunisian, Ancient Greek and Latin, are running; results are
+recorded as they install.
+
+**Reserved examination material.** A tenth of every sentence band (a fifth of small bands; a systematic sample across
+difficulty) and every sixth Belebele passage are held back from all lessons (`u: -1, reserved: true`). Examinations
+draw from the reserve first, so a learner who has studied everything still sits an unseen paper; a paper with 12–19
+items is labelled a short paper. The registry reports reserved sentences per level and flags levels with fewer than 12.
+Classical Syriac A1 stays flagged: the Peshitta has 11 A1-band verses, so A1 examination material needs more licensed
+beginner text or a factory reserve mode (docs/BACKLOG.md).
+
+**Whole-journey simulation.** `scripts/report/simulate.mjs` now walks every authored unit and the first generated units
+of each level, sits each level's paper after finishing the level, and reports skills practised per level, rising item
+length, teach-first units and reserved material (docs/SIMULATION.md; `all` writes docs/SIMULATION-ALL.md). Software
+only; not evidence of learning.
+
 ## Teach before test: explanation lessons and teaching order (2 December)
 
 Every generated unit now opens with an explanation lesson before any practice (docs/MISSION.md, curriculum factory):

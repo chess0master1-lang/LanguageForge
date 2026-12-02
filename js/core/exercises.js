@@ -244,7 +244,7 @@ export function sentencePool(course) {
   const L = l => (l ? lvl(l) : null);
   const push = (t, g, src, level) => { if (!t || !g) return; const { tr, en } = splitGloss(g); out.push({ t, en, tr, src, lvl: L(level) }); };
   course.vocab.forEach(v => v.ex && push(v.ex[0], v.ex[1], 'vocab', v.lvl));
-  course.vocab.forEach(v => v.sentence && v.en?.[0] && out.push({ t: v.t, en: v.en[0], tr: null, src: 'tatoeba', alts: v.alts, audio: v.audio, lvl: L(v.lvl) }));
+  course.vocab.forEach(v => v.sentence && !v.reserved && v.en?.[0] && out.push({ t: v.t, en: v.en[0], tr: null, src: 'tatoeba', alts: v.alts, audio: v.audio, lvl: L(v.lvl) }));
   course.grammar.forEach(g => (g.examples || []).forEach(([t, e]) => push(t, e, 'grammar', g.level)));
   course.dialogues.forEach(d => d.lines.forEach(([, t, e]) => push(t, e, 'dialogue', d.level)));
   course.texts.forEach(x => x.paras.forEach(([t, e]) => push(t, e, 'text', x.level)));

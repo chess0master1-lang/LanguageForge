@@ -86,3 +86,35 @@ Rules added: one inaccessible resource (for example Common Voice needing an acco
 languages; keep the list of genuine blockers that need the owner in `docs/BLOCKERS.md` and keep going. Challenge the
 audit itself: passing software tests never shows that a person can reach C1, and a language is not complete because
 the audit finds no gaps.
+
+## Permanent authorization and execution priorities (owner, 2 December 2026)
+
+Permanent authorization to proceed through every remaining milestone in docs/BACKLOG.md and this file without
+requesting confirmation for routine development. Infrastructure is built; the primary performance metric from now on
+is the number of genuinely comprehensive, validated beginner-to-C1 or C2 curricula. Immediate priorities, in order:
+
+1. Resolve the B1–C2 instructional deficiencies in all 175 partially functional courses.
+2. Complete comprehensive A0–C2 pathways for all 25 major languages.
+3. Resolve missing beginner instruction, grammar explanations, dialogues and advanced material.
+4. Fix insufficient reserved assessment material (including Classical Syriac).
+5. Transform every resource-only language into a structured, comprehensive course.
+6. Complete multilingual instruction so learners need not already understand English.
+7. Resolve missing speaking, listening, pronunciation, reading and writing instruction.
+8. Expand the catalogue toward 1,000+ languages wherever reliable resources exist.
+
+Method: parallel agents (Codex CLI and Claude subagents), automated resource acquisition, batch processing and
+validated model-assisted authoring. Never spend a session hand-authoring a few units when a reliable system can produce
+hundreds; improve the factory only to resolve a demonstrated educational bottleneck. Research and acquire legitimate
+material (open textbooks, dictionaries, university courses, grammars, educational video, literature, audio datasets,
+linguistic research) whenever existing resources are insufficient. Expand the learner simulation to entire A0–C1/C2
+journeys and verify, per language: prerequisite coverage, language-specific instruction, practice across all four
+skills, progressive difficulty, advanced productive abilities, independent examinations on reserved material,
+alignment with proficiency frameworks, and progression through the actual app. Software simulation is never proof of
+human fluency; educational and linguistic validation stay separate requirements. Do not ask whether to continue, which
+language next, whether to acquire a free legal resource, or stop after a commit; identify the next deficiency, resolve,
+test, commit, continue. Ask only for credentials, permissions, money or decisions that cannot be made safely alone. If a
+session limit interrupts, leave an exact continuation checkpoint and update persistent instructions. Reports emphasise
+complete curricula delivered, competencies resolved and measurable educational progress, not generators or tests.
+Constraints unchanged: 1,000+ pathways, C1 minimum where achievable, C2 where resources support it, zero mandatory
+costs, ≤150 GB, iPhone compatibility, scientifically grounded methods, no fabricated linguistic information, no inflated
+lesson counts, no weakened audits, no unrelated or cosmetic work.

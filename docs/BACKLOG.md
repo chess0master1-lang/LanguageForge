@@ -15,13 +15,28 @@ docs/BLOCKERS.md. Nothing here lowers an audit standard or claims a learner reac
 - [x] Audit metrics: share of units whose first lesson teaches, generated units with an explanation, pathway start;
   a depth gap "assess before teaching" when any unit of a level starts with a test.
 - [x] Learner simulation (`scripts/report/simulate.mjs`, docs/SIMULATION.md) over the 13 named courses.
-- [ ] Simulation over the whole catalogue (first units of every course, A1 exam) as a nightly regression.
+- [x] Simulation walks whole journeys (every authored unit + first generated units per level, a paper after each level);
+  `node scripts/report/simulate.mjs all` writes docs/SIMULATION-ALL.md for the catalogue.
 - [ ] Explanations for Core words, Real sentences and Listening/Dictation units. Their first lesson already presents
   the material before practice (the "learn" lesson shows each word or sentence with its meaning, source and word
   structure), so they pass the instruction-first audit; a short orientation (what a frequency band is, how to read a
   corpus sentence, how dictation is scored) would still help and is cheap.
 
-## 2. Genuinely advanced B1–C2 (next)
+## 2. Genuinely advanced B1–C2 (in progress: the curriculum factory)
+
+- [x] Curriculum factory: `scripts/curriculum/brief.mjs` (measured gaps, attested sentences by level and construction,
+  core words, competency menu, already-taught list) → authoring agent (Codex CLI `codex exec`, or a Claude subagent)
+  writes `sections.json` → `scripts/curriculum/attest.mjs` gate (structure, every target-language token attested against
+  the course's licensed corpora, drills self-grade, taught words dropped) → `js/data/courses/ext-adv-<id>.js` installed
+  through `_adv.js`. Units carry `authoring: 'model-assisted'` and await native-speaker review. First block: Swahili
+  (4 units, 100% attested).
+- [ ] Run the factory over the 175 partially functional courses (batch A: 20 majors; batch B: the rest), review the
+  gate reports, install, re-audit.
+- [x] Reserved assessment material: a tenth of every sentence band (a fifth of small bands) and every sixth Belebele
+  passage are held back from all lessons; examinations draw from them first; short papers (12–19 items) are labelled;
+  the registry flags levels with fewer than 12 reserved sentences.
+- [ ] Reserved A1 material for tiny-corpus languages (Classical Syriac has 11 A1 sentences): a factory "reserve" mode
+  authoring attested A1–A2 examination sentences, flagged model-assisted; or more licensed beginner text.
 
 - [ ] Authored grammar topics with explanations for the ~150 courses whose B1–B2 depth audit fails: generate candidate
   topics from UD treebank statistics (clause types, subordinators, aspect/mood markers that appear only at B1+) and
@@ -30,9 +45,6 @@ docs/BLOCKERS.md. Nothing here lowers an audit standard or claims a learner reac
   ask for summary, argument and register shift, scored with the shared rubrics.
 - [ ] C2 pathways for all 25 majors (English done at C1–C2): academic/literary register, idiom and collocation sets
   from Wiktionary usage examples, long-form listening where native audio exists.
-- [ ] Reserved assessment material: hold back a fixed share of every pack's B1–C1 sentences and Belebele passages from
-  lessons so examinations draw only from material never shown (currently "unseen by this learner", which a learner who
-  studies everything exhausts).
 
 ## 3. Resources for the 176 thin languages
 
