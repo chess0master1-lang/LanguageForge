@@ -1293,7 +1293,7 @@ export const EXT_ADV_GN = advBlock('gn', 34, [
     ],
     [
      "B",
-     "Héẽ. Ha nde, reñe'ẽkuaa Ingyaterrañe'ẽ?",
+     "Héẽ. Ha nde, reñe'ẽkuaa Ingyaterrañe'ẽme?",
      "Yes. And you, can you speak English?"
     ],
     [
@@ -1485,8 +1485,8 @@ export const EXT_ADV_GN = advBlock('gn', 34, [
     ],
     [
      "A",
-     "Avave nohendumo'ãi. Che ru nohendumo'ãi.",
-     "No one would listen. My father would not listen."
+     "Avave nohendumo'ãi.",
+     "No one would listen."
     ],
     [
      "B",
@@ -1495,8 +1495,8 @@ export const EXT_ADV_GN = advBlock('gn', 34, [
     ],
     [
      "A",
-     "Ha'e oñe'ẽ chéve imitãramóicha.",
-     "He talks to me as if I were a child."
+     "Che ru nohendumo'ãi.",
+     "My father would not listen."
     ],
     [
      "B",
