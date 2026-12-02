@@ -7,16 +7,16 @@ Generated 2026-12-02 by `scripts/report/registry.mjs` from the shipped data. Sta
 - resources acquired: **175**
 - generated pathway: **2**
 - curriculum under development: **5**
-- partially functional: **139**
+- partially functional: **135**
 - curriculum complete: **0**
-- technically validated: **38**
+- technically validated: **42**
 - linguistically reviewed: **0**
 - educationally validated: **0**
 - Major languages with any C2 units: **25 of 25**
 - Skill readiness (✓ across languages): speaking 176, listening 109, reading 226, writing 359, grammar 177, vocabulary 170
 - Generated from verified data (counted apart from authored lessons): 5,869 pattern units, 4,854 topic units, 11,370 reading passages, 2,457 forms units, 770 sounds units, 900 everyday units, 15,327 comprehension units, 230 language profiles (WALS/Grambank)
 - Instruction before assessment: every unit's first lesson teaches in 359 of 359 courses (lowest share 100%); 30,407 of 30,407 generated units open with an explanation lesson; 230 generated pathways begin with the language profile
-- Model-assisted units (curriculum factory, every string attested in licensed corpora, awaiting native-speaker review): 333 in 48 courses
+- Model-assisted units (curriculum factory, every string attested in licensed corpora, awaiting native-speaker review): 359 in 52 courses
 - Reserved examination material (never shown in lessons): 156,140 sentences; full A1–C1 papers possible in 116 courses, at least short papers in 119
 - Shared writing/speaking task path: 60 writing and 50 speaking tasks, A1–C1, with rubrics (every course)
 - Storage attributable to language data: **0.77 GB** of the 200 GB ceiling
@@ -249,7 +249,6 @@ Generated 2026-12-02 by `scripts/report/registry.mjs` from the shipped data. Sta
 | Crimean Tatar (`crh`) | C1 | partially functional | 4/5/2/2/4/0 | 25/22/60/1 | 561 · 6,534 | 4,922 | 8,234 (6,959) | — | ✓ ✗ ✓ ✓ ✓ ✓ | 4.2 | A1: 4/6 units, 0 reserved exam sentences; A2: 5/6 units, 5 reserved exam sentences; B1: 2/6 units, 2/5 grammar topics; B2: 2/4 units, 2/3 grammar topics; no native audio |
 | Egyptian Arabic (`arz`) | C1 | partially functional | 6/13/12/8/5/1 | 27/24/60/1 | 788 · 8,282 | 5,608 | 9,543 (6,976) | — | ✓ ✗ ✓ ✓ ✓ ✓ | 5.4 | no native audio |
 | English (`en`) | C2 | partially functional | 0/0/0/0/6/6 | 0/0/0/1 | 13 · 124 | 120 | 0 (0) | — | ◐ ✗ ✗ ✓ ✓ ✗ | 0 | A1: 0/6 units, 1/5 grammar topics, no role-play, 0 reserved exam sentences; A2: 0/6 units, 0/5 grammar topics, no role-play, no reading text, 0 reserved exam sentences; B1: 0/6 units, 0/5 grammar topics, no role-play, no reading text, 0 reserved exam sentences; B2: 0/4 units, 0/3 grammar topics, no role-play, no reading text, 0 reserved exam sentences; C1: 0 reserved exam sentences; 120 glossed words (< 2,500); little B2–C1 reading; no native audio; role-plays not at every level |
-| Estonian (`et`) | C1 | partially functional | 7/12/2/2/4/1 | 27/24/60/0 | 638 · 6,323 | 5,605 | 5,513 (2,511) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 3.7 | B1: 2/6 units, 2/5 grammar topics; B2: 2/4 units, 2/3 grammar topics |
 | Faroese (`fao`) | C1 | partially functional | 4/5/2/2/4/0 | 21/23/60/1 | 369 · 3,971 | 5,476 | 2,401 (1,712) | — | ✓ ✗ ✓ ✓ ✓ ✓ | 1.9 | A1: 4/6 units; A2: 5/6 units; B1: 2/6 units, 2/5 grammar topics; B2: 2/4 units, 2/3 grammar topics; no native audio |
 | Fijian (`fj`) | C1 | partially functional | 7/14/2/2/4/0 | 19/12/60/1 | 183 · 2,059 | 1,394 | 2,045 (1,705) | 1 words | ✓ ◐ ✓ ✓ ✓ ◐ | 1 | A1: 7 reserved exam sentences; A2: 0 reserved exam sentences; B1: 2/6 units, 2/5 grammar topics; B2: 2/4 units, 2/3 grammar topics; 1,394 glossed words (< 2,500); word recordings only |
 | Friulian (`fur`) | C1 | partially functional | 4/5/2/2/4/0 | 24/20/60/0 | 506 · 5,983 | 3,692 | 8,182 (6,954) | — | ✓ ✗ ✓ ✓ ✓ ✓ | 4.1 | A1: 4/6 units, 0 reserved exam sentences; A2: 5/6 units, 0 reserved exam sentences; B1: 2/6 units; B2: 2/4 units, 2/3 grammar topics; no native audio |
@@ -301,7 +300,6 @@ Generated 2026-12-02 by `scripts/report/registry.mjs` from the shipped data. Sta
 | Māori (`mi`) | C1 | partially functional | 7/16/4/2/4/0 | 26/25/54/1 | 744 · 7,719 | 5,557 | 8,679 (7,016) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 6.9 | B1: 4/6 units, 4/5 grammar topics; B2: 2/4 units |
 | Mauritian Creole (`mfe`) | C1 | partially functional | 7/14/4/2/4/0 | 0/23/0/0 | 195 · 1,807 | 3,823 | 0 (0) | — | ✓ ✗ ✗ ✓ ✓ ✓ | 0.3 | A1: 0 reserved exam sentences; A2: 0 reserved exam sentences; B1: 4/6 units, no reading text, 0 reserved exam sentences; B2: 2/4 units, no reading text, 0 reserved exam sentences; C1: 0 reserved exam sentences; little B2–C1 reading; no native audio |
 | Minangkabau (`min`) | C1 | partially functional | 5/10/2/2/4/0 | 19/12/60/1 | 188 · 2,124 | 1,554 | 2,046 (1,707) | 20 words | ✓ ◐ ✓ ✓ ✓ ◐ | 1.3 | A1: 5/6 units, 6 reserved exam sentences; A2: 0 reserved exam sentences; B1: 2/6 units, 3/5 grammar topics; B2: 2/4 units, 2/3 grammar topics; 1,554 glossed words (< 2,500); word recordings only |
-| Modern Standard Arabic (`arb`) | C2 | partially functional | 5/12/6/4/4/4 | 28/23/60/1 | 897 · 9,710 | 5,738 | 12,009 (5,907) | 60 FLEURS, 20 words | ✓ ✓ ✓ ✓ ✓ ✓ | 5.2 | A1: 5/6 units |
 | Mongolian (`mn`) | C1 | partially functional | 6/10/2/2/4/0 | 26/22/60/1 | 611 · 6,041 | 5,526 | 4,485 (1,717) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 4.2 | B1: 2/6 units, 2/5 grammar topics; B2: 2/4 units, 2/3 grammar topics |
 | Moroccan Darija (`ary`) | C1 | partially functional | 4/12/6/4/4/0 | 21/19/60/1 | 446 · 3,991 | 4,215 | 2,071 (1,703) | 20 words | ✓ ◐ ✓ ✓ ✓ ✓ | 1.8 | A1: 4/6 units, 11 reserved exam sentences; A2: 0 reserved exam sentences; word recordings only |
 | Nahuatl (Central) (`nah`) | C1 | partially functional | 5/6/2/2/4/0 | 2/11/0/0 | 238 · 2,321 | 5,232 | 80 (2) | — | ✓ ✗ ✗ ✓ ✓ ✓ | 0.5 | A1: 5/6 units, 9 reserved exam sentences; A2: 5 reserved exam sentences; B1: 2/6 units, 2/5 grammar topics, no reading text, 0 reserved exam sentences; B2: 2/4 units, no reading text, 0 reserved exam sentences; C1: no reading text, 0 reserved exam sentences; little B2–C1 reading; no native audio |
@@ -331,7 +329,6 @@ Generated 2026-12-02 by `scripts/report/registry.mjs` from the shipped data. Sta
 | Sindhi (`sd`) | C1 | partially functional | 4/5/2/2/4/0 | 19/13/60/1 | 362 · 3,166 | 2,321 | 2,009 (1,707) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ◐ | 2.7 | A1: 4/6 units, 0 reserved exam sentences; A2: 5/6 units, 0 reserved exam sentences; B1: 2/6 units; B2: 2/4 units, 2/3 grammar topics; 2,321 glossed words (< 2,500) |
 | Sinhala (`si`) | C1 | partially functional | 6/10/2/2/4/0 | 19/19/60/1 | 381 · 3,373 | 2,867 | 2,077 (1,709) | 60 dictation | ✓ ✓ ✓ ✓ ✓ ✓ | 2.9 | A1: 8 reserved exam sentences; A2: 0 reserved exam sentences; B1: 2/6 units, 2/5 grammar topics; B2: 2/4 units, 2/3 grammar topics |
 | siSwati (`ss`) | C1 | partially functional | 7/13/2/2/4/0 | 19/24/60/1 | 483 · 4,388 | 5,460 | 2,007 (1,705) | — | ✓ ✗ ✓ ✓ ✓ ✓ | 1.4 | A1: 0 reserved exam sentences; A2: 0 reserved exam sentences; B1: 2/6 units, 2/5 grammar topics; B2: 2/4 units, 2/3 grammar topics; no native audio |
-| Slovak (`sk`) | C1 | partially functional | 7/12/2/3/4/1 | 28/24/60/0 | 872 · 9,377 | 5,610 | 12,009 (5,907) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 4.7 | B1: 2/6 units, 2/5 grammar topics; B2: 3/4 units |
 | Slovenian (`sl`) | C1 | partially functional | 7/10/2/3/4/1 | 24/24/60/1 | 615 · 6,063 | 5,593 | 4,469 (1,719) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 3.4 | B1: 2/6 units, 2/5 grammar topics; B2: 3/4 units |
 | Somali (`so`) | C1 | partially functional | 6/10/2/2/4/0 | 20/19/58/1 | 374 · 3,304 | 2,424 | 2,095 (1,708) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ◐ | 2.6 | A2: 0 reserved exam sentences; B1: 2/6 units; B2: 2/4 units; 2,424 glossed words (< 2,500) |
 | South Levantine Arabic (`ajp`) | C1 | partially functional | 4/3/6/4/4/0 | 20/25/60/0 | 326 · 3,523 | 4,495 | 2,268 (1,709) | 20 words | ✓ ◐ ✓ ✓ ✓ ✓ | 2 | A1: 4/6 units; A2: 3/6 units, 6 reserved exam sentences; word recordings only |
@@ -339,9 +336,8 @@ Generated 2026-12-02 by `scripts/report/registry.mjs` from the shipped data. Sta
 | Sundanese (`su`) | C1 | partially functional | 6/9/2/2/4/1 | 22/14/60/1 | 423 · 3,869 | 3,410 | 2,584 (1,718) | 60 dictation, 20 words | ✓ ✓ ✓ ✓ ✓ ✓ | 2.2 | B1: 2/6 units, 2/5 grammar topics; B2: 2/4 units, 2/3 grammar topics |
 | Tagalog (`tl`) | C1 | partially functional | 5/12/2/2/4/1 | 28/22/60/1 | 885 · 9,594 | 5,555 | 12,006 (5,905) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 5.5 | A1: 5/6 units; B1: 2/6 units; B2: 2/4 units, 2/3 grammar topics |
 | Tajik (`tg`) | C1 | partially functional | 6/10/2/2/4/1 | 21/23/60/1 | 511 · 4,685 | 5,548 | 2,270 (1,706) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 4.1 | A2: 9 reserved exam sentences; B1: 2/6 units; B2: 2/4 units |
-| Tamil (`ta`) | C1 | partially functional | 6/11/2/2/4/1 | 21/24/60/1 | 539 · 5,066 | 5,542 | 2,572 (1,900) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 4.6 | B1: 2/6 units, 2/5 grammar topics; B2: 2/4 units, 2/3 grammar topics |
 | Tatar (`tt`) | C1 | partially functional | 6/10/2/2/4/0 | 28/21/60/1 | 512 · 6,057 | 3,345 | 8,440 (4,707) | 20 words | ✓ ◐ ✓ ✓ ✓ ✓ | 2.7 | B1: 2/6 units, 2/5 grammar topics; B2: 2/4 units, 2/3 grammar topics; word recordings only |
-| Telugu (`te`) | C1 | partially functional | 6/10/2/2/4/0 | 21/22/60/1 | 517 · 4,858 | 5,497 | 2,323 (1,799) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 4.2 | A1: 9 reserved exam sentences; B1: 2/6 units; B2: 2/4 units, 2/3 grammar topics |
+| Telugu (`te`) | C1 | partially functional | 6/10/6/4/4/0 | 21/22/60/1 | 523 · 4,912 | 5,575 | 2,323 (1,799) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 4.2 | A1: 9 reserved exam sentences |
 | Tetum (`tet`) | C1 | partially functional | 7/14/2/2/4/0 | 0/17/0/1 | 132 · 1,171 | 2,249 | 58 (0) | — | ✓ ✗ ✗ ✓ ✓ ◐ | 0.2 | A1: 11 reserved exam sentences; A2: 0 reserved exam sentences; B1: 2/6 units, 3/5 grammar topics, no reading text, 0 reserved exam sentences; B2: 2/4 units, 2/3 grammar topics, no reading text, 0 reserved exam sentences; C1: 0 reserved exam sentences; 2,249 glossed words (< 2,500); little B2–C1 reading; no native audio |
 | Tigrinya (`ti`) | C1 | partially functional | 5/10/2/2/4/0 | 26/24/60/1 | 518 · 4,981 | 4,240 | 4,064 (2,596) | — | ✓ ✗ ✓ ✓ ✓ ✓ | 2.1 | A1: 5/6 units, 10 reserved exam sentences; B1: 2/6 units; B2: 2/4 units; no native audio |
 | Tok Pisin (`tpi`) | C1 | partially functional | 5/10/2/2/4/1 | 20/20/57/1 | 268 · 2,919 | 3,447 | 2,086 (1,705) | — | ✓ ✗ ✓ ✓ ✓ ✓ | 1.3 | A1: 5/6 units; A2: 0 reserved exam sentences; B1: 2/6 units, 2/5 grammar topics; B2: 2/4 units; no native audio |
@@ -373,6 +369,7 @@ Generated 2026-12-02 by `scripts/report/registry.mjs` from the shipped data. Sta
 | Danish (`da`) | C2 | technically validated | 7/11/6/4/4/4 | 28/23/60/1 | 897 · 9,700 | 5,680 | 12,009 (5,907) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 4.9 | — |
 | Dutch (`nl`) | C2 | technically validated | 7/11/6/4/5/4 | 28/23/57/1 | 1257 · 14,380 | 5,665 | 22,009 (10,707) | 60 FLEURS, 8,046 Tatoeba | ✓ ✓ ✓ ✓ ✓ ✓ | 6 | — |
 | Esperanto (`eo`) | C1 | technically validated | 7/24/9/5/5/1 | 28/24/58/0 | 1402 · 17,246 | 5,779 | 30,009 (14,707) | 28,000 Tatoeba | ✓ ✓ ✓ ✓ ✓ ✓ | 6.1 | — |
+| Estonian (`et`) | C1 | technically validated | 7/13/6/4/4/1 | 27/24/60/0 | 645 · 6,378 | 5,691 | 5,513 (2,511) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 3.7 | — |
 | Finnish (`fi`) | C1 | technically validated | 6/12/6/4/4/1 | 28/20/60/1 | 1251 · 14,314 | 5,573 | 22,009 (10,707) | 60 FLEURS, 4,086 Tatoeba | ✓ ✓ ✓ ✓ ✓ ✓ | 6.7 | — |
 | French (`fr`) | C2 | technically validated | 8/12/6/4/4/4 | 28/21/60/1 | 1543 · 18,137 | 5,675 | 30,008 (14,706) | 60 FLEURS, 7,546 Tatoeba | ✓ ✓ ✓ ✓ ✓ ✓ | 7.6 | — |
 | Galician (`gl`) | C1 | technically validated | 6/10/6/4/4/1 | 26/24/60/1 | 457 · 5,046 | 5,642 | 4,241 (2,542) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 4 | — |
@@ -388,15 +385,18 @@ Generated 2026-12-02 by `scripts/report/registry.mjs` from the shipped data. Sta
 | Luxembourgish (`lb`) | C1 | technically validated | 6/10/6/4/4/0 | 22/25/59/0 | 405 · 4,380 | 5,638 | 2,911 (1,710) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 3.1 | — |
 | Mandarin Chinese (`zh`) | C2 | technically validated | 7/15/6/4/4/4 | 28/21/0/1 | 650 · 7,589 | 5,663 | 9,270 (1,770) | 60 FLEURS, 59 Tatoeba | ✓ ✓ ✓ ✓ ✓ ✓ | 5 | — |
 | Marathi (`mr`) | C1 | technically validated | 6/11/6/4/4/1 | 28/22/60/1 | 1166 · 13,188 | 5,600 | 20,136 (8,834) | 60 FLEURS, 2,326 Tatoeba | ✓ ✓ ✓ ✓ ✓ ✓ | 8.5 | — |
+| Modern Standard Arabic (`arb`) | C2 | technically validated | 6/12/6/4/4/4 | 28/23/60/1 | 898 · 9,718 | 5,751 | 12,009 (5,907) | 60 FLEURS, 20 words | ✓ ✓ ✓ ✓ ✓ ✓ | 5.2 | — |
 | Norwegian (Bokmål) (`nb`) | C2 | technically validated | 7/12/6/4/4/4 | 28/24/60/0 | 761 · 7,940 | 5,709 | 8,226 (3,624) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 4.7 | — |
 | Persian (Farsi) (`fa`) | C2 | technically validated | 7/12/6/4/4/4 | 27/23/60/1 | 663 · 6,658 | 5,687 | 5,535 (3,007) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 4.9 | — |
 | Polish (`pl`) | C2 | technically validated | 7/12/6/4/5/4 | 28/20/60/1 | 1038 · 11,553 | 5,616 | 16,009 (8,207) | 60 FLEURS, 3,456 Tatoeba | ✓ ✓ ✓ ✓ ✓ ✓ | 5.3 | — |
 | Portuguese (`pt`) | C2 | technically validated | 7/10/6/4/4/4 | 28/23/60/1 | 1544 · 18,126 | 5,692 | 30,009 (14,707) | 60 FLEURS, 7,877 Tatoeba | ✓ ✓ ✓ ✓ ✓ ✓ | 7.7 | — |
 | Romanian (`ro`) | C1 | technically validated | 7/11/6/4/4/1 | 28/24/60/1 | 895 · 9,686 | 5,648 | 12,009 (5,907) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 4.8 | — |
 | Russian (`ru`) | C2 | technically validated | 7/8/6/4/4/4 | 28/22/60/1 | 1540 · 18,102 | 5,677 | 30,009 (14,707) | 60 FLEURS, 9,065 Tatoeba | ✓ ✓ ✓ ✓ ✓ ✓ | 10 | — |
+| Slovak (`sk`) | C1 | technically validated | 7/13/6/4/4/1 | 28/24/60/0 | 878 · 9,428 | 5,680 | 12,009 (5,907) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 4.7 | — |
 | Spanish (`es`) | C2 | technically validated | 8/13/7/4/4/4 | 28/21/60/1 | 1544 · 18,170 | 5,728 | 30,008 (14,706) | 60 FLEURS, 28,000 Tatoeba | ✓ ✓ ✓ ✓ ✓ ✓ | 7.8 | — |
 | Swahili (`sw`) | C1 | technically validated | 7/22/11/5/4/1 | 27/23/60/1 | 643 · 6,294 | 5,721 | 4,580 (2,598) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 3.9 | — |
 | Swedish (`sv`) | C2 | technically validated | 6/12/6/4/4/4 | 28/23/60/1 | 899 · 9,692 | 5,657 | 12,009 (5,907) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 4.9 | — |
+| Tamil (`ta`) | C1 | technically validated | 6/11/6/4/4/1 | 21/24/60/1 | 545 · 5,127 | 5,621 | 2,572 (1,900) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 4.6 | — |
 | Thai (`th`) | C2 | technically validated | 6/11/6/4/4/4 | 25/24/57/1 | 638 · 6,417 | 5,709 | 5,292 (2,290) | 60 FLEURS, 669 Tatoeba | ✓ ✓ ✓ ✓ ✓ ✓ | 5 | — |
 | Turkish (`tr`) | C2 | technically validated | 6/12/6/4/4/4 | 28/23/60/1 | 1545 · 18,135 | 5,678 | 30,009 (14,707) | 60 FLEURS, 141 Tatoeba | ✓ ✓ ✓ ✓ ✓ ✓ | 6.7 | — |
 | Ukrainian (`uk`) | C2 | technically validated | 7/13/6/4/4/4 | 28/24/60/1 | 1528 · 17,879 | 5,727 | 30,009 (14,707) | 60 FLEURS, 22 Tatoeba | ✓ ✓ ✓ ✓ ✓ ✓ | 8.9 | — |
