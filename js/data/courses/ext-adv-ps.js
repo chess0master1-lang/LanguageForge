@@ -91,19 +91,23 @@ export const EXT_ADV_PS = advBlock('ps', 25, [
    "title": "Getting there and staying: په … کې، د … لپاره",
    "summary": "Use په … کې for transport and د … لپاره for how long: یوه کوټه د دوو شپو لپاره غواړم (I would like a room for two nights).",
    "body": [
-    "**By bus, by plane**: Pashto says you travel *in* the vehicle, with the same frame **په … کې** that you use for places: *زه په بس کې کابل ته ځم* (I go to Kabul by bus), *موږ په الوتکه کې کندهار ته لاړو* (we went to Kandahar by plane). The destination still takes **ته**: *کابل ته*.",
+    "**By bus, by car**: Pashto says you travel *in* the vehicle, with the same frame **په … کې** that you use for places: *ایا ته به دا خوش کړی چه په بس کی ولاړ سۍ؟* (would you prefer going by bus?), a corpus sentence written with the informal spelling *کی* for *کې*, and *په خپل موټر کې سوریدل* (getting into your own car). The destination takes **ته**: *یو ورځ به سويډن ته ولاړ سم* (one day I will go to Sweden), *زه په بس کې کابل ته ځم* (I go to Kabul by bus).",
     "**For how long**: **د … لپاره** (for) wraps around a length of time. After a number the noun takes its plural oblique form, so *شپه* (night) becomes **شپو**: *یوه کوټه د دوو شپو لپاره غواړم* (I would like a room for two nights). One night is *د یوې شپې*: *د یوې شپې کرایه څومره ده؟* (how much is one night?).",
     "**Near and far**: **نږدې** (near) and **لرې** (far) describe distance, and the starting point takes **له … څخه**: *هوټل له هوایي ډګر څخه لرې دی؟* (is the hotel far from the airport?) — *نه، نږدې دی* (no, it is near).",
-    "**Buying the ticket**: *اخیستل* (to buy, take) is transitive, so in the past the buyer is in the ergative and the verb agrees with the ticket: *تا ټکټ واخیست؟* (did you buy the ticket?) — *هو، پرون مې واخیست* (yes, I bought it yesterday), where the clitic **مې** stands for *I*."
+    "**Buying the ticket**: *اخیستل* (to buy, take) is transitive. Travel advice in the corpus uses its passive subjunctive: *… نو ښه سلا ده چې ټکټونه څو ورځې وړاندې واخستل شي* (so it is advisable that tickets be bought a few days in advance). In the simple past the buyer is in the ergative and the verb agrees with the ticket: *تا ټکټ واخیست؟* (did you buy the ticket?) — *هو، پرون مې واخیست* (yes, I bought it yesterday), where the clitic **مې** stands for *I*."
    ],
    "ex": [
     [
-     "زه په بس کې کابل ته ځم.",
-     "za pə bas ke kābul ta dzəm — I go to Kabul by bus."
+     "ایا ته به دا خوش کړی چه په بس کی ولاړ سۍ؟",
+     "āyā tə ba dā xwaš kṛe ča pə bas ki wlāṛ səy? — Would you prefer going by bus?"
     ],
     [
-     "موږ په الوتکه کې کندهار ته لاړو.",
-     "muẓ̌ pə alwətəka ke kandahār ta lāṛu — We went to Kandahar by plane."
+     "په خپل موټر کې سوریدل او په یو اوږد سفر باندي وتل د خپلی سادګۍ سره یو بیل خوند لري",
+     "pə xpəl moṭar ke swaredəl aw pə yaw uẓ̌d safar bānde watəl də xpəle sādagəy sara yaw bel xwand lari — Getting into your own car and setting off on a long journey has an appeal of its own in its simplicity."
+    ],
+    [
+     "زه امید لرم چه یو ورځ به سويډن ته ولاړ سم.",
+     "za umed laram ča yaw wradz ba swiḍan ta wlāṛ səm — I hope I will go to Sweden one day."
     ],
     [
      "یوه کوټه د دوو شپو لپاره غواړم.",
@@ -114,8 +118,8 @@ export const EXT_ADV_PS = advBlock('ps', 25, [
      "hoṭal la hawāyi ḍagar tsxa lire day? — Is the hotel far from the airport?"
     ],
     [
-     "تا ټکټ واخیست؟ هو، پرون مې واخیست.",
-     "tā ṭikaṭ wāxist? ho, parūn me wāxist — Did you buy the ticket? Yes, I bought it yesterday."
+     "ځکه چې د اولسوالیو تر منځه چلېدونکي بسونه ډېری وخت ډک وي، نو ښه سلا ده چې ټکټونه څو ورځې وړاندې واخستل شي.",
+     "dzəka če də uləswālyo tər mandza čaledunki basuna ḍeray waxt ḍak wi, no ṣ̌a salā da če ṭikaṭuna tso wradze wṛānde wāxistəl ši — As the buses between districts are often full, it is advisable to buy tickets a few days in advance."
     ]
    ],
    "drills": [
@@ -144,9 +148,9 @@ export const EXT_ADV_PS = advBlock('ps', 25, [
      ]
     ],
     [
-     "I bought it yesterday: پرون مې ___",
+     "Ticket (the word in ټکټونه, tickets): ___",
      [
-      "واخیست"
+      "ټکټ"
      ]
     ]
    ]
@@ -356,9 +360,9 @@ export const EXT_ADV_PS = advBlock('ps', 25, [
    "title": "Telling a story in order: لومړی، بیا، وروسته",
    "summary": "Link past events with لومړی (first), بیا (then), وروسته (after) and په پای کې (finally): لومړی مې ډوډۍ وخوړه، بیا کار ته لاړم (first I ate, then I went to work).",
    "body": [
-    "**Sequence words** open each step: **لومړی** (first), **بیا** (then), **په پای کې** (finally). *لومړی مې ډوډۍ وخوړه، بیا کار ته لاړم* (first I ate, then I went to work). The two past patterns sit side by side: *وخوړه* is transitive (the doer is the clitic *مې* and the verb agrees with feminine *ډوډۍ*), while *لاړم* is intransitive and agrees with *I*.",
+    "**Sequence words** open each step: **لومړی** (first), **بیا** (then), **په پای کې** (finally). *لومړی مې ډوډۍ وخوړه، بیا کار ته لاړم* (first I ate, then I went to work). The two past patterns sit side by side: *وخوړه* is transitive (the doer is the clitic *مې* and the verb agrees with feminine *ډوډۍ*), while *لاړم* is intransitive and agrees with *I*. **وروسته بیا** (later on, then) moves a plan forward: *… نو وروسته بیا کولای شې چې خپله ویبپاڼه جوړه کړې* (… then later on you can make your own website).",
     "**After something**: **له … وروسته** wraps around a noun: *له ډوډۍ وروسته موږ چکر ته لاړو* (after the meal we went for a walk). The corpus uses the same frame with a date: *له ۱۷۹۰ کال وروسته* (after 1790).",
-    "**When**: **کله چې** + a past verb sets the time for the next event: *کله چې کور ته ورسېدو، باران پیل شو* (when we got home, it started to rain).",
+    "**When**: **کله چې** + a past verb sets the time for the next event: *کله چې رسمی مامور راورسید، هغه مهال اپارتمان کې چاودنه وشوه* (when the official arrived, the apartment exploded); in the same way *کله چې کور ته ورسېدو، باران پیل شو* (when we got home, it started to rain). The corpus sentence adds **هغه مهال** (at that moment) to stress the timing.",
     "**Before doing something**: **مخکې له دې چې** is followed by the subjunctive, not the past: *مخکې له دې چې کور ته لاړ شم، بازار ته لاړم* (before going home, I went to the bazaar). The corpus has the same pattern in *مخکې له دې چې وچې ته کډه وکړي* (before migrating onto land)."
    ],
    "ex": [
@@ -371,16 +375,20 @@ export const EXT_ADV_PS = advBlock('ps', 25, [
      "la ḍoḍəy wrusta muẓ̌ čakar ta lāṛu — After the meal we went for a walk."
     ],
     [
-     "کله چې کور ته ورسېدو، باران پیل شو.",
-     "kala če kor ta wraseedu, bārān pəyl šo — When we got home, it started to rain."
+     "قمري واټنونه له ۱۷۹۰ کال وروسته د عامې ګټې اخیستنې وړ وګرځېدل.",
+     "qamari wāṭənuna la 1790 kāl wrusta də āme gaṭe axistəne waṛ wəgərdzedəl — Lunar distances came into general use after 1790."
     ],
     [
-     "مخکې له دې چې کور ته لاړ شم، بازار ته لاړم.",
-     "məxke la de če kor ta lāṛ šəm, bāzār ta lāṛəm — Before going home, I went to the bazaar."
+     "کله چې رسمی مامور راورسید ، هغه مهال اپارتمان کې چاودنه وشوه.",
+     "kala če rasmi māmur rāwrasid, hağa mahāl apārtmān ke čāwdana wəšwa — When the official arrived, the apartment exploded."
     ],
     [
-     "په پای کې ټول کور ته راغلل.",
-     "pə pāy ke ṭol kor ta rāğləl — In the end everyone came home."
+     "په ځمکه باندې ژوند له اوبو څخه پيل شو او مخکې له دې چې وچې ته کډه وکړي، هلته درې ملیارده کلونو لپاره پاتې شو.",
+     "pə dzməka bānde žwand la obo tsxa pil šo aw məxke la de če wəče ta kaḍa wəkṛi, halta dre milyārda kaluno lpāra pāte šo — Life on Earth began in the water and stayed there for three billion years before moving onto land."
+    ],
+    [
+     "کله چې په انترنیت کې د سمونې او بڼې جوړونې سره راحته شوې نو وروسته بیا کولای شې چې خپله ویبپاڼه جوړه کړې",
+     "kala če pə inṭarneṭ ke də samawəne aw baṇe joṛawəne sara rāhata šwe no wrusta byā kawəlāy še če xpəla webpāṇa joṛa kṛe — Once you are comfortable with editing and formatting on the internet, later on you can make your own website."
     ]
    ],
    "drills": [
@@ -391,27 +399,27 @@ export const EXT_ADV_PS = advBlock('ps', 25, [
      ]
     ],
     [
-     "finally: په ___ کې",
-     [
-      "پای"
-     ]
-    ],
-    [
      "after the meal: له ډوډۍ ___",
      [
       "وروسته"
      ]
     ],
     [
-     "when we got home: ___ چې کور ته ورسېدو",
+     "when we got home: کله ___ کور ته ورسېدو",
      [
-      "کله"
+      "چې"
      ]
     ],
     [
      "before going home: ___ له دې چې کور ته لاړ شم",
      [
       "مخکې"
+     ]
+    ],
+    [
+     "in the evening, after work: ___ له کار وروسته",
+     [
+      "ماښام"
      ]
     ]
    ]
@@ -600,7 +608,7 @@ export const EXT_ADV_PS = advBlock('ps', 25, [
    "summary": "Report what someone said with وویل چې and keep their original tense: احمد وویل چې سبا به کابل ته ولاړ شي (Ahmad said he would go to Kabul tomorrow).",
    "body": [
     "**Said that**: **وویل** (said) is the past of *ویل* (to say). It is transitive, so the speaker is in the ergative (oblique) form: *هغه وویل* (he said), **هغې** *وویل* (she said), *ما وویل* (I said). The reported words follow **چې**: *احمد وویل چې سبا به کابل ته ولاړ شي*.",
-    "**No change of tense**: Pashto keeps the tense of the original words and changes only the person. Ahmad said *سبا به ولاړ شم* (I will go tomorrow), and the report keeps **به**: *… چې سبا به کابل ته ولاړ شي*. The corpus does the same: *قاضي بلیک ته وویل … چې هغه به زندان ته استول کیږي* (the judge told Blake he was going to be sent to jail).",
+    "**No change of tense**: Pashto keeps the tense of the original words and changes only the person. Ahmad said *سبا به ولاړ شم* (I will go tomorrow), and the report keeps **به**: *… چې سبا به کابل ته ولاړ شي*. The corpus does the same: *… وویل چې د سونامی هیڅ نښه نشته* keeps the present *نشته* (there is no …) where English says *there was no sign*, and *بحري ځواک هم ویلي چې پیښه څیړي* keeps the present *څیړي* (is investigating). **ویلي** is the perfect (has said), common in news reports.",
     "**Said to someone**: the listener takes **ته**, as in *قاضي بلیک ته وویل* (the judge told Blake). With a pronoun, use **ورته** (to him / her): *ډاکټر ورته وویل چې باید درمل وخوري* (the doctor told him he must take medicine).",
     "**Reported questions**: use *پوښتنه وکړه* (asked) and keep the question word: *ما ترې پوښتنه وکړه چې چېرته اوسېږي* (I asked him where he lives). **ترې** means *from him / her*."
    ],
@@ -610,20 +618,24 @@ export const EXT_ADV_PS = advBlock('ps', 25, [
      "aḥmad wəwayəl če sabā ba kābul ta wlāṛ ši — Ahmad said he would go to Kabul tomorrow."
     ],
     [
-     "هغې وویل چې ناروغه ده.",
-     "hağe wəwayəl če nāroğa da — She said she was ill."
-    ],
-    [
-     "ډاکټر ورته وویل چې باید درمل وخوري.",
-     "ḍākṭar wərta wəwayəl če bāyad darmal wəxwri — The doctor told him he must take medicine."
-    ],
-    [
      "ما ترې پوښتنه وکړه چې چېرته اوسېږي.",
      "mā tre puṣ̌tana wəkṛa če čerta oseẓ̌i — I asked him where he lives."
     ],
     [
      "هغه وویل چې جوړه نجونې لولو او نانا څو اونۍ مخکې زیږیدلې وې.",
      "hağa wəwayəl če joṛa njune lulu aw nānā tso uṇəy məxke zeẓ̌edəle we — He said that twin girls, Lulu and Nana, had been born a few weeks earlier."
+    ],
+    [
+     "قاضي بلیک ته وویل چې \" دا تقریباً حتمي ده\" چې هغه به زندان ته استول کیږي.",
+     "qāzi blek ta wəwayəl če \"dā taqriban hatmi da\" če hağa ba zindān ta astawəl keẓ̌i — The judge told Blake it was “almost inevitable” that he would be sent to prison."
+    ],
+    [
+     "همدارنګه د سونامي اړوند د خبرولو مرکز (Pacific Tsunami Warning Center) وویل چې د سونامی هیڅ نښه نشته.",
+     "hamdārang də sunāmi aṛwand də xabarawəlo markaz (Pacific Tsunami Warning Center) wəwayəl če də sunāmi hets nəṣ̌a nəšta — The Pacific Tsunami Warning Center also said that there was no sign of a tsunami."
+    ],
+    [
+     "د امریکا د متحده آیالاتو بحري ځواک هم ویلي چې پیښه څیړي.",
+     "də amrikā də mutahida āyālāto bahri dzwāk ham wayəli če peṣ̌a tsəṛi — The US Navy also said that it was investigating the incident."
     ]
    ],
    "drills": [
@@ -646,9 +658,9 @@ export const EXT_ADV_PS = advBlock('ps', 25, [
      ]
     ],
     [
-     "the doctor told him: ډاکټر ___ وویل",
+     "the judge told Blake: قاضي بلیک ___ وویل",
      [
-      "ورته"
+      "ته"
      ]
     ],
     [
@@ -787,8 +799,8 @@ export const EXT_ADV_PS = advBlock('ps', 25, [
    "summary": "Talk about experiences with the perfect, a participle plus the present of “to be”: ما کندهار دوه ځله لیدلی دی (I have seen Kandahar twice).",
    "body": [
     "**Forming the perfect**: the past participle in **-لی** + the present of *to be*: **لیدلی دی** (has seen), **تللی یم** (I have gone). The course already used it in *دا تر ټولو ښکلی ښار دی چې ما لیدلی* (this is the most beautiful city I have seen).",
-    "**Transitive verbs** keep the ergative: the doer is oblique (*ما*, *تا*, *هغې*) and the participle agrees with the object. *ما کندهار دوه ځله لیدلی دی* has a masculine object; a feminine object gives **لیدلې**, as in the corpus sentence *دا هغه ودانۍ وه چې Caillié ليدلې وه* (this was the building Caillié had seen), agreeing with feminine *ودانۍ*.",
-    "**Intransitive verbs** agree with the subject: *زه تر اوسه نه یم تللی* (I haven’t gone yet). In the negative **نه** comes before the form of *to be*: *هغې دا فلم نه دی لیدلی* (she hasn’t seen this film).",
+    "**Transitive verbs** keep the ergative: the doer is oblique (*ما*, *تا*, *هغې*) and the participle agrees with the object. *ما کندهار دوه ځله لیدلی دی* (I have seen Kandahar twice) has a masculine object; a feminine object gives **لیدلې**, as in the corpus sentence *دا هغه ودانۍ وه چې Caillié ليدلې وه* (this was the building Caillié had seen), agreeing with feminine *ودانۍ*; a masculine plural object gives **کړي دي**: *بهایم … ډېر سفرونه ترسره کړي دي* (Behaim has made many journeys).",
+    "**Intransitive verbs** agree with the subject: *زه تر اوسه نه یم تللی* (I haven’t gone yet). In the negative **نه** comes before the form of *to be*: *هغې دا فلم نه دی لیدلی* (she hasn’t seen this film), and in the corpus *میاشتې تیرې شوې، مګر هیڅ ځواک نه دی راغلی* (months passed, but no force has come).",
     "**Ever, never, yet**: ask *ایا تا کله …؟* (have you ever …?); answer with **دوه ځله** (twice), **هېڅکله … نه** (never) or **تر اوسه نه** (not yet), as in the course dialogue *نه، تر اوسه نه* (no, not yet)."
    ],
    "ex": [
@@ -797,24 +809,28 @@ export const EXT_ADV_PS = advBlock('ps', 25, [
      "āyā tā kala kandahār lidəlay day? — Have you ever seen Kandahar?"
     ],
     [
-     "هو، ما کندهار دوه ځله لیدلی دی.",
-     "ho, mā kandahār dwa dzəla lidəlay day — Yes, I have seen Kandahar twice."
-    ],
-    [
      "ما تر اوسه په الوتکه کې سفر نه دی کړی.",
      "mā tər osa pə alwətəka ke safar na day kaṛay — I haven’t travelled by plane yet."
     ],
     [
-     "هغې دا فلم نه دی لیدلی.",
-     "hağe dā film na day lidəlay — She hasn’t seen this film."
-    ],
-    [
-     "ما هېڅکله دا فلم نه دی لیدلی.",
-     "mā hečkala dā film na day lidəlay — I have never seen this film."
-    ],
-    [
      "دا هغه ودانۍ وه چې Caillié ليدلې وه.",
      "dā hağa wadānəy wa če Caillié lidəle wa — This would have been the building that Caillié saw."
+    ],
+    [
+     "دا تر ټولو ښکلی ښار دی چې ما لیدلی.",
+     "dā tər ṭolo ṣ̌kəlay ṣ̌ār day če mā lidəlay — This is the most beautiful city I have seen."
+    ],
+    [
+     "بهایم (Behaim) د کرې له جوړولو وړاندې ډېر سفرونه ترسره کړي دي.",
+     "behāym (Behaim) də kare la joṛawəlo wṛānde ḍer safaruna tərsara kṛi di — Before constructing the globe, Behaim had travelled extensively (literally: has made many journeys)."
+    ],
+    [
+     "میاشتې تیرې شوې، مګر هیڅ ځواک نه دی راغلی.",
+     "miyāšte tere šwe, magar hets dzwāk na day rāğəlay — Months passed, but no reinforcements arrived (literally: no force has come)."
+    ],
+    [
+     "نه، تر اوسه نه.",
+     "na, tər osa na — No, not yet."
     ]
    ],
    "drills": [
@@ -844,9 +860,15 @@ export const EXT_ADV_PS = advBlock('ps', 25, [
      ]
     ],
     [
-     "I haven’t gone yet: زه تر اوسه نه یم ___",
+     "experience (noun): ___",
      [
-      "تللی"
+      "تجربه"
+     ]
+    ],
+    [
+     "building (a feminine noun, so لیدلې agrees with it): ___",
+     [
+      "ودانۍ"
      ]
     ]
    ]
@@ -866,8 +888,8 @@ export const EXT_ADV_PS = advBlock('ps', 25, [
     ],
     [
      "A",
-     "نه، زه تر اوسه نه یم تللی.",
-     "na, za tər osa na yəm tləlay — No, I haven’t been yet."
+     "نه، تر اوسه نه.",
+     "na, tər osa na — No, not yet."
     ],
     [
      "B",
@@ -978,9 +1000,9 @@ export const EXT_ADV_PS = advBlock('ps', 25, [
    "title": "Habits and change: اکثرا، تل، پخوا به",
    "summary": "Describe habits with frequency words and the present, and past habits with به + the imperfective past: پخوا به موږ په کلي کې اوسېدو (we used to live in a village).",
    "body": [
-    "**How often**: frequency words usually come early in the sentence, before the place words and the verb: *زه اکثرا په بس کې کار ته ځم* (I often go to work by bus), *ځینې وختونه له خپل ملګري سره سینما ته ځم* (sometimes I go to the cinema with my friend). The corpus has *ځینې وختونه له کروي مثلثونو څخه هم ګټه اخیستل کېږي* (sometimes spherical triangles are used).",
-    "**Always, usually, every week**: **تل** (always), **معمولا** (usually) and **هره اونۍ** (every week) work the same way with the ordinary present: *هغه تل په خپل وخت کار ته راځي* (he always comes to work on time), *زه هره اونۍ خپل پلار ته ټیلیفون کوم* (I phone my father every week).",
-    "**Used to**: for past habits Pashto puts **به** before the imperfective past: *پخوا به موږ په کلي کې اوسېدو* (we used to live in a village). Here *به* marks repetition in the past, not the future; the corpus shows it in *له دې کبله به دوی ریاضیات، فزیک … مطالعه کول* (thus they studied mathematics, physics …).",
+    "**How often**: frequency words usually come early in the sentence, before the place words and the verb: *زه اکثرا په بس کې کار ته ځم* (I often go to work by bus), *د دې کولو لپاره، تاریخ پوهان اکثرا جغرافیه ته مخه کوي* (to do this, historians often turn to geography). **اکثرا** is also written **اکثراً**: *دا کورنۍ اکثراً … واک ترلاسه کوي* (these families often gain power …). **ځینې وختونه** (sometimes) opens the sentence: *ځینې وختونه له کروي مثلثونو څخه هم ګټه اخیستل کېږي* (sometimes spherical triangles are used).",
+    "**Always, usually, every week**: **تل** (always), **معمولا** (usually) and **هره اونۍ** (every week) work the same way with the ordinary present: *هغه تل په خپل وخت کار ته راځي* (he always comes to work on time), *زه هره اونۍ خپل پلار ته ټیلیفون کوم* (I phone my father every week). A plain present already describes a daily routine: *سهار چای څښم او په بس کې کار ته ځم* (in the morning I drink tea and go to work by bus).",
+    "**Used to**: for past habits Pashto puts **به** before the imperfective past: *پخوا به موږ په کلي کې اوسېدو* (we used to live in a village). Here *به* marks repetition in the past, not the future; the corpus shows it in *له دې کبله به دوی ریاضیات، فزیک، کېمیا، بیولوژي او میخانیک مطالعه کول* (thus they would study mathematics, physics, chemistry, biology and mechanics).",
     "**Then and now**: contrast **پخوا** (formerly) with **اوس** (now): *پخوا به موږ په کلي کې اوسېدو، اوس په ښار کې ژوند کوو* (we used to live in a village; now we live in the city)."
    ],
    "ex": [
@@ -989,20 +1011,28 @@ export const EXT_ADV_PS = advBlock('ps', 25, [
      "za aksaran pə bas ke kār ta dzəm — I often go to work by bus."
     ],
     [
-     "ځینې وختونه له خپل ملګري سره سینما ته ځم.",
-     "dzine waxtuna la xpəl malgari sara sinamā ta dzəm — Sometimes I go to the cinema with my friend."
-    ],
-    [
-     "هغه تل په خپل وخت کار ته راځي.",
-     "hağa təl pə xpəl waxt kār ta rādzi — He always comes to work on time."
-    ],
-    [
-     "زه هره اونۍ خپل پلار ته ټیلیفون کوم.",
-     "za hara uṇəy xpəl plār ta ṭelifun kawəm — I phone my father every week."
-    ],
-    [
      "پخوا به موږ په کلي کې اوسېدو، اوس په ښار کې ژوند کوو.",
      "pəxwā ba muẓ̌ pə kəli ke osedu, os pə ṣ̌ār ke žwand kawu — We used to live in a village; now we live in the city."
+    ],
+    [
+     "سهار چای څښم او په بس کې کار ته ځم.",
+     "sahār čāy tsṣ̌əm aw pə bas ke kār ta dzəm — In the morning I drink tea and go to work by bus."
+    ],
+    [
+     "د دې کولو لپاره، تاریخ پوهان اکثرا جغرافیه ته مخه کوي.",
+     "də de kawəlo lpāra, tārix pohān aksaran jağrāfiya ta məxa kawi — To do this, historians often turn to geography."
+    ],
+    [
+     "دا کورنۍ اکثراً د خپلو زیاتو شتمنیو له لارې واک ترلاسه کوي.",
+     "dā kornəy aksaran də xpəlo ziyāto šətmanyo la lāre wāk tərlāsa kawi — These families often gain power through their increased wealth."
+    ],
+    [
+     "ځینې وختونه له کروي مثلثونو څخه هم ګټه اخیستل کېږي.",
+     "dzine waxtuna la karawi musalasuno tsxa ham gaṭa axistəl keẓ̌i — Sometimes spherical triangles are used."
+    ],
+    [
+     "له دې کبله به دوی ریاضیات، فزیک، کېمیا، بیولوژي او میخانیک مطالعه کول.",
+     "la de kabala ba duy riyāziyāt, fizik, kimyā, biyoloži aw mixānik mutālaʿa kawəl — Thus they would study mathematics, physics, chemistry, biology and mechanics."
     ]
    ],
    "drills": [
@@ -1034,6 +1064,12 @@ export const EXT_ADV_PS = advBlock('ps', 25, [
      "formerly (the opposite of اوس): ___",
      [
       "پخوا"
+     ]
+    ],
+    [
+     "now (the opposite of پخوا): ___",
+     [
+      "اوس"
      ]
     ]
    ]
@@ -1172,7 +1208,7 @@ export const EXT_ADV_PS = advBlock('ps', 25, [
    "summary": "Turn adjectives into nouns with -والی, -توب and -تیا: زیات (much) gives زیاتوالی (increase), as in د نفوس زیاتوالی (population growth).",
    "body": [
     "**-والی** turns an adjective into a masculine abstract noun: *زیات* (much, more) → **زیاتوالی** (increase), *لوړ* (high) → **لوړوالی** (height, rise), *ورته* (similar) → **ورته والی** (similarity), *نابرابر* (unequal) → **نابرابروالی** (inequality). Corpus: *په هرصورت، نابرابروالی د پخوا په پرتله خورا لوړ شو* (however, inequality became even greater than before).",
-    "**-توب** and **-تیا** make other abstract nouns: *یوازې* (alone) → **یوازېتوب** (loneliness), as in the course dialogue *د یوازېتوب په اړه څه؟*; *اړ* (in need) → **اړتیا** (need), as in the corpus *د معالج باغونو اړتیا او علاقه* (the need for and interest in therapeutic gardens). *کم* (little) gives **کمښت** (shortage).",
+    "**-توب** and **-تیا** make other abstract nouns: *یوازې* (alone) → **یوازېتوب** (loneliness), as in the course dialogue *د یوازېتوب په اړه څه؟*; *ماشوم* (child) → **ماشومتوب** (childhood): *د ژبې زده کړه معمولاً د انسان په ماشومتوب کې په ډیر شدت سره پیښیږي* (language learning normally happens most intensively in childhood). *اړ* (in need) → **اړتیا** (need); what is needed takes **ته**: *د ستورو او سیارو د جوړښت ژورې پوهې ته اړتیا ده* (a deeper understanding of how stars and planets form is needed). *کم* (little) gives **کمښت** (shortage).",
     "**Why nominalise?** An abstract noun turns a whole statement into the subject of a new sentence, which is typical of written Pashto. *د ښارونو نفوس زیات شوی دی* (the cities’ population has grown) becomes *د نفوس زیاتوالی نوې ننګونې رامنځته کړې دي* (population growth has created new challenges). What grows is linked with **د**: *د کرایې زیاتوالی* (the increase in rent).",
     "**Agreement**: each noun keeps its own gender. Nouns in *-والی* are masculine: *نابرابروالی هم لوړ شوی دی* (inequality has also risen). *ننګونه* is feminine, so its plural takes feminine agreement: *ننګونې … رامنځته کړې دي*."
    ],
@@ -1190,12 +1226,20 @@ export const EXT_ADV_PS = advBlock('ps', 25, [
      "də koruno kamṣ̌t aw də kirāye lwaṛwālay dwa loye stunze di — The shortage of houses and high rents are two big problems."
     ],
     [
-     "د ښار او کلي ترمنځ نابرابروالی هم لوړ شوی دی.",
-     "də ṣ̌ār aw kəli tərmandz nābarābarwālay ham lwaṛ šəway day — Inequality between town and village has also grown."
+     "په وروستي کلونو کې د معالج باغونو اړتیا او علاقه په ګړندۍ توګه وده کوي.",
+     "pə wrusti kaluno ke də muʿālij bāğuno aṛtyā aw alāqa pə gaṛandəy toga wada kawi — In recent years the need for and interest in therapeutic gardens have been growing rapidly."
     ],
     [
-     "په وروستي کلونو کې د معالج باغونو اړتیا او علاقه په ګړندۍ توګه وده کوي.",
-     "pə wrusti kaluno ke də muʿālij bāğuno aṛtyā aw alāqa pə gaṛandəy toga wada kawi — In recent years the need and interest of therapeutic gardens have been increasingly rising."
+     "دې په موثریت کې نور ډراماتیک زیاتوالی تولید کړی.",
+     "de pə muasiriyat ke nor ḍrāmāṭik ziyātwālay tawlid kaṛay — This produced further dramatic increases in efficiency."
+    ],
+    [
+     "د ستورو او سیارو د جوړښت ژورې پوهې ته اړتیا ده.",
+     "də storo aw sayyāro də joṛəṣ̌t žawre pohe ta aṛtyā da — A deeper understanding of the formation of stars and planets is needed."
+    ],
+    [
+     "د ژبې زده کړه معمولاً د انسان په ماشومتوب کې په ډیر شدت سره پیښیږي.",
+     "də žəbe zda kṛa maʿmulan də insān pə māšumtob ke pə ḍer šiddat sara peṣ̌eẓ̌i — Language learning normally happens most intensively in human childhood."
     ]
    ],
    "drills": [
@@ -1227,6 +1271,18 @@ export const EXT_ADV_PS = advBlock('ps', 25, [
      "shortage (from کم): ___",
      [
       "کمښت"
+     ]
+    ],
+    [
+     "childhood (ماشوم + -توب): ___",
+     [
+      "ماشومتوب"
+     ]
+    ],
+    [
+     "population (the word in د نفوس زیاتوالی): ___",
+     [
+      "نفوس"
      ]
     ]
    ]
@@ -1413,8 +1469,8 @@ export const EXT_ADV_PS = advBlock('ps', 25, [
    "summary": "Report advice with سپارښتنه وکړه چې + باید, requests with له … وغوښتل چې, and thoughts with فکر کاوه چې: مدیر له موږ وغوښتل چې پروژه بشپړه کړو (the manager asked us to finish the project).",
    "body": [
     "**Advice**: **سپارښتنه وکړه** (recommended) + **چې** + **باید** and the subjunctive: *ډاکټر سپارښتنه وکړه چې باید ډېرې اوبه وڅښئ* (the doctor recommended that you drink plenty of water). The corpus has *… سپارښتنه يې وکړه چې د اوبو دا بند بايد له منځه يوړل شي* (he recommended that the dam should be torn down).",
-    "**Requests**: **له** + the person + **وغوښتل** (asked, wanted) + **چې** + the subjunctive: *مدیر له موږ وغوښتل چې پروژه تر جمعې پورې بشپړه کړو* (the manager asked us to finish the project by Friday). The subjunctive (*بشپړه کړو*, *مرسته وکړم*) shows that the action was wanted, not yet done.",
-    "**Thoughts**: the imperfective past **فکر کاوه** (was thinking, thought) reports a belief that may have turned out wrong: *ما فکر کاوه چې ته به نه راځې* (I thought you weren’t going to come). As with reported speech, the original tense stays: *به نه راځې* is what the speaker thought at the time.",
+    "**Requests**: **له** + the person + **وغوښتل** (asked, wanted) + **چې** + the subjunctive: *مدیر له موږ وغوښتل چې پروژه تر جمعې پورې بشپړه کړو* (the manager asked us to finish the project by Friday), *هغې له ما وغوښتل چې ورسره مرسته وکړم* (she asked me to help her). The subjunctive (*بشپړه کړو*, *مرسته وکړم*) shows that the action was wanted, not yet done. To ask someone *for* something, use the noun **غوښتنه** (request): *له USSR څخه يې د ملاتړ لپاره د مشورې غوښتنه وکړه* (he asked the USSR for advice on support).",
+    "**Thoughts**: the imperfective past **فکر کاوه** (was thinking, thought) reports a belief that may have turned out wrong: *ما فکر کاوه چې ته به نه راځې* (I thought you weren’t going to come). As with reported speech, the original tense stays: in the corpus *ما هیڅکله فکر نه کولو چې دغه به په فېلم کې ښودل کېږي* (I never thought this would be shown in the film) keeps *به*. For a general opinion, use the impersonal **داسې فکر کېږي چې** (it is thought that): *داسې فکر کېږي چې نباتات له حیواناتو او فنجیانو سره په لرې ډول تړاو لري*.",
     "**Reported disagreement**: *له … سره مخالفت څرګند کړ* (expressed disagreement with): *بل کتونکي له دې نظر سره مخالفت څرګند کړ* (another observer disagreed with this view). The doer is in the ergative, as with every transitive past."
    ],
    "ex": [
@@ -1427,16 +1483,24 @@ export const EXT_ADV_PS = advBlock('ps', 25, [
      "mudir la muẓ̌ wəğuṣ̌təl če proža tər jume pore bašpəṛa kṛu — The manager asked us to finish the project by Friday."
     ],
     [
-     "ما فکر کاوه چې ته به نه راځې.",
-     "mā fikr kāwə če ta ba na rādze — I thought you weren’t going to come."
-    ],
-    [
-     "هغې له ما وغوښتل چې ورسره مرسته وکړم.",
-     "hağe la mā wəğuṣ̌təl če warsara marasta wəkṛəm — She asked me to help her."
-    ],
-    [
      "بل کتونکي له دې نظر سره مخالفت څرګند کړ او سپارښتنه يې وکړه چې د اوبو دا بند بايد له منځه يوړل شي.",
      "bəl katunki la de nazar sara muxālifat tsərgand kaṛ aw spāṛəṣ̌tana ye wəkṛa če də obo dā band bāyad la mandza yowṛəl ši — Another observer disagreed and he recommended that the dam should be torn down."
+    ],
+    [
+     "ناصر دا شرطونه ونه منل او له USSR څخه يې د ملاتړ لپاره د مشورې غوښتنه وکړه.",
+     "nāsir dā šartuna wəna manəl aw la USSR tsxa ye də malātaṛ lpāra də mašware ğuṣ̌tana wəkṛa — Nasser did not accept these conditions and asked the USSR for advice on support."
+    ],
+    [
+     "ما هیڅکله فکر نه کولو چې دغه به په فېلم کې ښودل کېږي.",
+     "mā hetskala fikr na kawəlo če dağa ba pə film ke ṣ̌odəl keẓ̌i — I never thought this would be shown in the film."
+    ],
+    [
+     "اي. او. ویلسن دا هم وویل چې ممکن تکامل پر ډلو هم اغېز وکړي.",
+     "i. o. wilsan dā ham wəwayəl če mumkin takāmul par ḍalo ham ağez wəkṛi — E. O. Wilson also argued that evolution may act on groups too."
+    ],
+    [
+     "داسې فکر کېږي چې نباتات له حیواناتو او فنجیانو سره په لرې ډول تړاو لري.",
+     "dāse fikr keẓ̌i če nabātāt la haywānāto aw fanjiyāno sara pə lire ḍawl taṛāw lari — Plants are thought to be distantly related to animals and fungi."
     ]
    ],
    "drills": [
