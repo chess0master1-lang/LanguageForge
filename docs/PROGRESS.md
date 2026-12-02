@@ -330,6 +330,30 @@ are not downloaded or embedded (YouTube's terms forbid downloading), and only th
 gives every course, including the 45 without bundled native audio, a route to unlimited native listening at every
 level. It is not graded or checked like the bundled packs.
 
+## Curriculum factory in production: 23 of 25 major languages pass the depth audit (2 December)
+
+The factory ran all day with Codex (until its usage limit) and Claude subagents in parallel, each authoring from a brief
+of attested material and looping write → gate → fix until `attest.mjs` passed. Installed B1–C2 (and missing A1–A2)
+blocks, every target-language string attested in the course's licensed corpora, model-assisted and awaiting native
+review:
+
+- Major languages: Spanish, French, German, Italian, Portuguese, Japanese, Korean, Mandarin, Russian, Ukrainian, Polish,
+  Dutch, Swedish, Norwegian, Danish, Greek, Hebrew, Hindi, Turkish (+A1), Persian, Arabic, Vietnamese, Thai, Indonesian
+  (+A1–A2).
+- Others: Swahili, Catalan, Galician, Romanian, Afrikaans, Icelandic, Luxembourgish, Yiddish, Latin, Haitian Creole,
+  Papiamento, Tunisian, Moroccan, Iraqi and South Levantine Arabic, Urdu, Bengali, Marathi, Tamil, Czech, Slovak,
+  Hungarian, Finnish, Bulgarian, Croatian.
+- Lingua Franca Nova went from a sentence pack to a written A1–C1 course (foundation mode: 12 units; depth: 14 units).
+
+Measured result (registry): technically validated courses 1 → 38 in two days (9 this morning); 23 of the 25 major
+languages now pass the depth audit A1–C1 with C2 units; 333 model-assisted units in 48 courses; partially functional
+175 → 139. Still short among the majors: Arabic (one A1 unit, in progress) and English (A0–B2 needs instruction in the
+learner's own language, backlog §4). Whole-catalogue journey simulation: 359 courses walked, 0 empty lessons, 0 errors,
+0 failed papers; 142 courses lack enough unseen sentences for a paper at some level.
+
+What this does not show: that the explanations are correct (native review), that learners learn (trials), or that the
+corpora themselves are error-free — agents found and avoided several corpus errors, now a backlog item.
+
 ## Curriculum factory and reserved examinations (2 December, evening)
 
 Owner's permanent authorization recorded in docs/MISSION.md: the metric is complete curricula, not infrastructure.

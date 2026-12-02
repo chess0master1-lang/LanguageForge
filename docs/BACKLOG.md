@@ -102,6 +102,14 @@ Duolingo wins today on speech scoring, conversation and free-writing feedback (d
 
 ## 8. Continuous validation
 
+- [ ] Corpus error screening. Authoring agents found errors inside the licensed corpora the gate attests against: a
+  Czech case error (Musím ji pomoci for jí), Tamil spelling slips, Urdu misspellings, a Hebrew sentence whose English
+  translation does not match. Attestation proves a string occurs in the corpus, not that it is correct. Build a screen:
+  open spell-check dictionaries (Hunspell, LibreOffice; check each licence), Wiktionary inflection tables (already
+  extracted for 131+ languages) and translation-length/back-dictionary checks, flagging suspect corpus sentences so lessons
+  and the gate skip them until reviewed.
+
+
 - [x] Tests (111 → 112), sweep of every lesson of every course, registry audit, simulation.
 - [ ] Duplicate and misclassification audit: same sentence in two units, word taught twice at different levels, passage
   level disagreeing with its sentence bands.
