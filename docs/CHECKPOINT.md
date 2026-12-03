@@ -6,7 +6,7 @@ Update it whenever a batch finishes or a session may end.
 ## State (3 December 2026, later)
 
 - Matrix (languages covering the cell; A1 register covered by design): culture A1–C1 146/155/163/155/130; register
-  A2–C1 139/124/112/42 (was 94/59/47/38 before register situation tasks); writing A1–C1 109/111/159/156/127; listening A1–B1 23/26/24 (Tatoeba audio is
+  A2–C1 149/141/130/42 (was 94/59/47/38 before register situation tasks; C1 register is mostly unattested: deferred with reasons); writing A1–C1 109/111/159/156/127; listening A1–B1 23/26/24 (Tatoeba audio is
   fully used: 28 languages; more needs Common Voice, owner blocker); pronunciation A2–C1 168/130/112/98 after the IPA rebuild (was C1 57; top
   3,000 words; IPA now 8,000 words + taught words, lang_code bug fixed, in C:/Users/chess/LanguageForge-data/ipa (old: ipa-3k-old);
   9 stale prosody files from leaked homographs removed).
@@ -20,8 +20,9 @@ Update it whenever a batch finishes or a session may end.
 ## In flight (3 December 2026, later)
 
 Scratch root S = C:/Users/chess/AppData/Local/Temp/claude/0b418fb2f1290b1f/eaeb4de2-2b37-4085-8632-3218f9187427/scratchpad
-- Cell-gap blocks: briefs S/factory2/<id>, order S/cells-ids.txt; done through af/is/be; agents ne ha mk pa ta · et hy
-  lv az lt; next: ca mr hr sk ms bg sr tl th nb da fi hu he cs ro sv sw uk fa vi id ur bn hi es fr de zh tr nl pl el arz arb apc. Install: `node scripts/curriculum/attest.mjs <id> S/factory2/<id>/sections.json --install --block auto`.
+- Cell-gap queue S/cells-ids.txt is done (all major languages). Next: register-gap queue S/regqueue.ids (114 ids; done
+  through tg, line 30), briefs in S/reg2/<id>; agents report no-evidence levels, which are deferred via S/defer.mjs.
+  Thin corpora parked: en ayl hyw kri (0 attested sentences in the brief). ln needs a C1 non-register unit with writing.
 - Register situation backfill (S/sit/<id>): done for all 102 languages with ext-adv register units; rerun
   `node scripts/curriculum/situations.mjs list <id>` after new blocks. C1 register (42) is now the largest register gap.
 - Register pass done for 85 languages (S/regpass). Culture queue S/culture-rest.txt is exhausted except minority-in-

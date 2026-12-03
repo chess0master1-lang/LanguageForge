@@ -4,6 +4,16 @@ _Last updated: 2026-12-03_
 
 This document records what is built, what is verified, what is limited, and what comes next. It is deliberately candid: nothing listed as "done" is a placeholder.
 
+## 2026-12-03 (evening) — cell blocks for the major languages; honest register deferrals
+
+- Cell blocks installed for 60+ courses (incl. es fr de zh tr nl pl el arz arb fi hu he cs ro vi id ur bn hi uk fa sw).
+  Register A2–C1 139/124/112/42 → 149/141/130/42; writing C1 → 153.
+- brief.mjs: register counts as taught only where the level has a held-back register task (registry's test), so
+  "Academic writing" titles no longer hide a missing register unit. Agents now stop rather than present number,
+  person, gender, impersonal wording or unmarked variants as register; such levels are deferred with the reason in
+  data/register-deferred.json (C1 register is mostly unattested in the corpora: that cell stays open).
+- packs.js vocabUnits: a core-words tail under 10 words joins the previous unit.
+
 ## 2026-12-03 (later) — register assessment from depth blocks
 
 - Register units in depth blocks now carry situation tasks (`situations`: prompt, 2–4 criteria, attested model and
