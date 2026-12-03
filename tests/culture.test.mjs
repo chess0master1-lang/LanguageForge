@@ -96,3 +96,9 @@ test('culture gate --merge: an already installed unit cannot be merged again; in
   assert.match(r.stdout, /already installed/);
   assert.equal(readFileSync('data/culture-units/fr.json', 'utf8'), inst);
 });
+
+test('phrasebook sign tables with swapped columns contribute the target, never the English word', async () => {
+  const { phrasebookTargets } = await import('../scripts/curriculum/culture_attest.mjs');
+  const src = { phrasebook: { phrases: [{ en: 'AUKI', t: 'Open' }, { en: 'OPEN', t: 'Foshlit' }, { en: 'Hello', t: 'Bonjour' }] } };
+  assert.deepEqual(phrasebookTargets(src), ['AUKI', 'Foshlit', 'Bonjour']);
+});

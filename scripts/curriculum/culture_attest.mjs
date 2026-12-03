@@ -29,10 +29,16 @@ export function sourceText(src) {
   return norm(parts.join(' \n '));
 }
 
+// Wikivoyage sign tables ("OPEN / AUKI") are extracted with the columns swapped: the target sits in `en` in capitals and
+// the English word in `t`. Such a row contributes its capitalised target, never the English word.
+const SIGN_EN = new Set(['open', 'closed', 'entrance', 'exit', 'push', 'pull', 'toilet', 'toilets', 'men', 'women', 'forbidden', 'no entry']);
+export const swappedRow = p => !!(p.en && p.t && p.en === p.en.toUpperCase() && p.en !== p.en.toLowerCase() && SIGN_EN.has(p.t.trim().toLowerCase()));
+export const phrasebookTargets = src => (src.phrasebook?.phrases || []).map(p => swappedRow(p) ? p.en : p.t).filter(Boolean);
+
 export function validateCulture(id, doc, src, course) {
   const errors = [], warnings = [];
   const text = sourceText(src);
-  const phrasebook = new Set((src.phrasebook?.phrases || []).map(p => norm(p.t)));
+  const phrasebook = new Set(phrasebookTargets(src).map(norm));
   const tokens = course ? corpusTokens(id, course) : null;
   const quoted = (q, at) => { if (!q || norm(q).length < 20) errors.push(`${at}: quote missing or under 20 characters`); else if (!text.includes(norm(q))) errors.push(`${at}: quote not found verbatim in the source: “${String(q).slice(0, 80)}”`); };
   // paraphrase fidelity: most content words of a point come from its own quote, and every name or term the point
