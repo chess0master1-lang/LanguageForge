@@ -255,7 +255,8 @@ if (process.argv[1] && /(^|[\\/])attest\.mjs$/.test(process.argv[1])) {
   // Re-checking a block that is already installed: judge it against the course WITHOUT that block (its own unit range),
   // with the plan it was installed under, so corrections can be re-validated and reinstalled in place.
   const installed = new URL(`js/data/courses/ext-adv-${id}${block > 1 ? `-${block}` : ''}.js`, root);
-  if (!auto && existsSync(installed)) {
+  // only when --block <n> names the installed block being re-checked; a new block (no flag, or auto) is judged against the whole course
+  if (!auto && bi > 0 && existsSync(installed)) {
     const m = readFileSync(installed, 'utf8').match(/advBlock\('[^']+', (\d+), /);
     if (m) {
       const first = +m[1], lastN = first + sections.length - 1, inBlock = n => n >= first && n <= lastN;
