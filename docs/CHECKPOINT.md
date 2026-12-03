@@ -3,19 +3,18 @@
 Read this first in every session, after docs/MISSION.md. It says exactly where work stands and what to do next.
 Update it whenever a batch finishes or a session may end.
 
-## State (2 December 2026, evening)
+## State (2 December 2026, night)
 
-- Registry: 69 technically validated (24 of 25 majors; English needs instruction in the learner's language),
-  108 partially functional, 10 curriculum under development (new foundation courses: lfn ber shi zgh gos sat and others),
-  170 resources acquired; 840 model-assisted units in 115 courses; 0 human-validated.
-- Gate (attest.mjs) now also requires 60% of grammar examples and 30% of all strings to be verbatim corpus sentences.
-  Commit only through `node scripts/dev/ship.mjs "<msg>" <paths>` (full suite, quiet, own paths only).
-- Codex: usage limit reached repeatedly (about 6 to 10 courses per window); batch E (46 courses, factory/batchE-codex.txt)
-  waits for the limit and skips courses that already have a passing block.
+- Registry: 75 technically validated, 102 partially functional, 10 under development, 170 resources acquired;
+  1,108 model-assisted units in 149 courses; 0 human-validated.
+- **A0–C1 level × skill matrix** (registry `matrix`): 0 of 359 languages complete. Gaps by cell are listed in
+  docs/BACKLOG.md §0 (culture/register assessment missing everywhere; recorded-audio listening assessment, A1/C1
+  writing with model answers, pronunciation beyond A1).
+- Gate (attest.mjs) requires 60% of grammar examples and 30% of all strings verbatim from the corpus.
 
 ## In flight
 
-- Claude subagents: pa bos nno ina tok ido (factory dirs under the old scratchpad path below).
+- Codex batch E (factory/batchE-codex.txt): remaining courses; skips any with a passing block.
 - Remaining partially functional courses with enough corpus: the rest of factory/batchE-codex.txt (Claude agents work it
   from the end, Codex from the front). Courses with no corpus (ars acw apd ayl jam kri mfe hil to and similar) need
   resource acquisition, not the factory.
@@ -23,6 +22,9 @@ Update it whenever a batch finishes or a session may end.
 
 ## Next actions, in order
 
+0. Close A0–C1 matrix cells (BACKLOG §0), largest first: situational-judgement assessment for culture and register in
+   exam.js plus factory competencies for them; reserved recorded-audio listening; A1/C1 writing with model answers.
+   Re-run `node scripts/report/registry.mjs` and compare `summary.matrixCells`.
 1. `node scripts/curriculum/install_pending.mjs <scratchpad>/factory` → installs every passing block not yet in the app.
    Then `node --test tests/`, `node scripts/report/registry.mjs`, commit (own paths only).
 2. For courses whose gate failed twice: read `report.json`, re-run with a Claude subagent given PROMPT.md plus the

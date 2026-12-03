@@ -6,9 +6,17 @@ docs/BLOCKERS.md. Nothing here lowers an audit standard or claims a learner reac
 
 ## 0. A0–C1 completion across all skills (owner's directive, 2 December night: top priority)
 
-- [ ] Level × skill audit in the registry: for each language and each of A0, A1, A2, B1, B2, C1, measure speaking,
-  listening, reading, writing, grammar, vocabulary, pronunciation, culture and register coverage; a language counts as
-  A0–C1 complete only when every applicable cell is covered with instruction, practice and assessment.
+- [x] Level × skill audit in the registry (`r.matrix`, REGISTRY.md matrix table). First run, 2 December: **0 of 359**
+  languages A0–C1 complete. Weakest cells (languages covered): culture 0 at every level and register 0 from A2 (no
+  assessment exists); listening 15–99 (assessment needs ≥4 reserved sentences with recorded audio); writing A1 26 and
+  C1 23 (no course writing task with a model answer); pronunciation B1 1, B2 24, C1 45 (no level-specific prosody
+  instruction).
+- [ ] Culture and register: instruction units per level (factory competencies) and an assessment item type (situational
+  judgement: choose the appropriate reply or form) in exam.js.
+- [ ] Listening assessment: reserve recorded sentences (Tatoeba audio, FLEURS) per level; TTS-only listening stays
+  practice, not assessment.
+- [ ] Writing with model answers at A1 and C1 for every course (factory plans one per level).
+- [ ] Pronunciation beyond A1: stress, rhythm and intonation lessons per level from documented phonology only.
 - [ ] A0 for every course: script, sound system, survival phrases before A1 (letters and Sounds units exist for many;
   measure and fill the rest).
 - [ ] Factory "skill gap" mode: briefs that plan the missing cells (pronunciation, culture, register, listening

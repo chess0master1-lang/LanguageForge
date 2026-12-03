@@ -13,6 +13,7 @@ const { packByCode } = await import(new URL('js/data/pack-index.js', root));
 const P = await import(new URL('js/data/packs.js', root));
 const Ls = await import(new URL('js/core/lessons.js', root));
 const SP = await import(new URL('js/data/skill-path.js', root));
+const { SCRIPTS } = await import(new URL('js/data/scripts.js', root));
 P.setPackFetcher(async p => JSON.parse(readFileSync(new URL(p, root), 'utf8')));
 
 const CEFR = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
@@ -21,6 +22,59 @@ const vocabIndex = Object.fromEntries(existsSync(new URL('data/vocab/index.json'
 const size = p => { try { return statSync(new URL(p, root)).size; } catch { return 0; } };
 const dirSize = p => { try { return readdirSync(new URL(p, root)).reduce((s, f) => s + size(p + '/' + f), 0); } catch { return 0; } };
 const shared = { writingTasks: SP.WRITING_PATH.length, speakingTasks: SP.SPEAKING_PATH.length };
+
+const SKILLS = ['speaking', 'listening', 'reading', 'writing', 'grammar', 'vocabulary', 'pronunciation', 'culture', 'register'];
+const RX = {
+  pronunciation: /pronunciation|intonation|stress|rhythm|tones?\b|accent|sounds?\b/i,
+  culture: /cultur|custom|etiquette|tradition|festival|holiday|polite|manners|society|history/i,
+  register: /formal|informal|polite|honorific|register|respect|academic|professional|business|official/i,
+};
+function levelSkillMatrix(course, l, r, bandN, bandAudio, fleurs, dictation) {
+  const unitLevel = n => course.units.find(u => u.n === n)?.level;
+  const lv = x => x.level || unitLevel(x.u);
+  const vocabByLevel = {};
+  const vf = new URL(`data/vocab/${l.id}.json`, root);
+  if (existsSync(vf)) for (const w of JSON.parse(readFileSync(vf, 'utf8')).words) vocabByLevel[w[3]] = (vocabByLevel[w[3]] || 0) + 1;
+  const titled = (L, rx) => [...course.units.filter(u => u.level === L && rx.test(`${u.title} ${(u.can || []).join(' ')}`)),
+    ...course.grammar.filter(g => lv(g) === L && rx.test(g.title || '')), ...(course.texts || []).filter(t => lv(t) === L && rx.test(t.title || ''))].length;
+  const cell = (i, p, a) => ({ i: !!i, p: !!p, a: !!a, ok: !!(i && p && a) });
+  const out = {};
+  const letters = course.script !== 'latin' && (SCRIPTS[course.script]?.letters || []).length > 0;
+  const sounds = (r.soundUnits || 0) > 0 || existsSync(new URL(`data/pronunciation/${l.id}.json`, root));
+  const audio = (r.wordRecordings || 0) > 0 || r.tatoebaAudio > 0 || fleurs > 0 || dictation > 0;
+  const survival = course.units.some(u => u.level === 'A1' && /greet|hello|introduc|name|everyday|survival/i.test(`${u.title} ${(u.can || []).join(' ')} ${u.part || ''}`));
+  // A0: script, sounds and survival phrases before A1
+  out.A0 = {
+    script: course.script === 'latin' ? cell(sounds, sounds, sounds) : cell(letters, letters, letters),
+    pronunciation: cell(sounds, audio, sounds && audio),
+    vocabulary: cell(survival, survival, (r.reserved.A1 || 0) >= 12),
+  };
+  for (const L of ['A1', 'A2', 'B1', 'B2', 'C1']) {
+    const g = course.grammar.filter(x => !x.intro && lv(x) === L);
+    const dl = [...(course.dialogues || []), ...(course.scenarios || [])].filter(d => d.level === L).length;
+    const tx = (course.texts || []).filter(t => lv(t) === L).length + (course.comprehension || []).filter(t => !t.reserved && t.level === L).length;
+    const wr = (course.writing || []).filter(w => lv(w) === L && w.model).length;
+    const words = course.vocab.filter(v => !v.sentence && !v.reserved && (v.lvl === L || unitLevel(v.u) === L)).length + (vocabByLevel[L] || 0);
+    const reserved = r.reserved[L] || 0, exam = reserved >= 12;
+    const resAudio = course.vocab.filter(v => v.reserved && v.lvl === L && v.audio).length;
+    const spk = SP.SPEAKING_PATH.some(t => t.level === L), wrp = SP.WRITING_PATH.some(t => t.level === L);
+    const regTasks = SP.WRITING_PATH.some(t => t.level === L && t.focus.some(f => RX.register.test(f)));
+    out[L] = {
+      speaking: cell(dl, spk, exam),
+      listening: cell(dl, (bandAudio[L] || 0) >= 20 || ((L === 'B1' || L === 'B2' || L === 'C1') && fleurs > 0) || dictation > 0, resAudio >= 4),
+      reading: cell(tx, (bandN[L] || 0) >= 100, exam),
+      writing: cell(wr, wrp, exam),
+      grammar: cell(g.length, g.some(x => (x.drills || []).length), exam),
+      vocabulary: cell(words >= 50, words >= 50, exam),
+      pronunciation: cell(L === 'A1' ? sounds : titled(L, RX.pronunciation), audio, exam && audio),
+      culture: cell(titled(L, RX.culture), dl && titled(L, RX.culture), false),   // no culture assessment exists yet
+      register: L === 'A1' ? cell(true, true, true) : cell(titled(L, RX.register), regTasks, false),   // A1: one neutral register; no register assessment exists yet
+    };
+  }
+  const cells = Object.entries(out).flatMap(([L, row]) => Object.entries(row).map(([k, c]) => [L, k, c]));
+  const missing = cells.filter(([, , c]) => !c.ok).map(([L, k, c]) => `${L} ${k} (${['i', 'p', 'a'].filter(x => !c[x]).join('')})`);
+  return { cells: out, covered: cells.length - missing.length, total: cells.length, complete: missing.length === 0, missing };
+}
 
 const rows = [];
 for (const l of CATALOG) {
@@ -42,6 +96,7 @@ for (const l of CATALOG) {
   r.rolePlayLevels = course ? [...new Set([...(course.dialogues || []), ...(course.scenarios || [])].map(d => d.level))].filter(x => CEFR.includes(x)).sort() : [];
   const codes = [...new Set([l.pack, ...(EXTRA_PACKS[l.id] || [])].filter(Boolean))];
   let sentences = 0, upper = 0, fleurs = 0, dictation = 0, tatAudio = 0, bytes = 0;
+  const bandN = {}, bandAudio = {};
   for (const code of codes) {
     const path = `data/packs/${code}.json`;
     if (!existsSync(new URL(path, root))) continue;
@@ -49,7 +104,7 @@ for (const l of CATALOG) {
     const meta = packByCode[code] || {}, p = JSON.parse(readFileSync(new URL(path, root), 'utf8'));
     if (meta.src === 'fleurs') { fleurs += p.s.length; continue; }
     if (meta.src === 'openslr') { dictation += p.s.length; continue; }
-    for (const s of p.s) { if (!s[2]?.[0]) continue; sentences++; if (s[3] === 'B2' || s[3] === 'C1') upper++; if (s[4]) tatAudio++; }
+    for (const s of p.s) { if (!s[2]?.[0]) continue; sentences++; if (s[3] === 'B2' || s[3] === 'C1') upper++; if (s[4]) tatAudio++; bandN[s[3]] = (bandN[s[3]] || 0) + 1; if (s[4]) bandAudio[s[3]] = (bandAudio[s[3]] || 0) + 1; }
   }
   Object.assign(r, { sentences, upperSentences: upper, fleursClips: fleurs, dictationClips: dictation, tatoebaAudio: tatAudio });
   r.wordRecordings = existsSync(new URL(`data/audio/ll/${l.id}.json`, root)) ? Object.keys(JSON.parse(readFileSync(new URL(`data/audio/ll/${l.id}.json`, root), 'utf8'))).length : 0;
@@ -114,6 +169,10 @@ for (const l of CATALOG) {
       if (need.length) depthGaps.push(`${L}: ${need.join(', ')}`);
     }
   }
+  // A0–C1 level × skill matrix (docs/MISSION.md A0–C1 completion directive, docs/BACKLOG.md §0). Each cell records
+  // instruction (i), practice (p) and assessment (a) found in shipped data; a cell is covered only with all three.
+  // Signals are deliberately strict: shared, language-independent tasks count as practice, never as instruction.
+  if (course) r.matrix = levelSkillMatrix(course, l, r, bandN, bandAudio, fleurs, dictation);
   r.benchmark = { units: +(r.writtenUnits / 280).toFixed(3), lessons: +((r.lessons || 0) / 2800).toFixed(3) };   // share of the §5 planning table
   // deficiencies, largest first
   const gaps = [...depthGaps];
@@ -157,6 +216,8 @@ const summary = {
   modelAssistedUnits: real.reduce((s, r) => s + (r.modelAssistedUnits || 0), 0), coursesWithModelAssisted: count(r => r.modelAssistedUnits > 0),
   examReady: count(r => r.reserved && ['A1', 'A2', 'B1', 'B2', 'C1'].every(L => (r.reserved[L] || 0) >= 20)), examShort: count(r => r.reserved && ['A1', 'A2', 'B1', 'B2', 'C1'].every(L => (r.reserved[L] || 0) >= 12)), reservedSentences: real.reduce((s, r) => s + Object.values(r.reserved || {}).reduce((a, b) => a + b, 0), 0),
   instructionFirstMin: Math.min(...real.filter(r => r.instructionFirst != null).map(r => r.instructionFirst)), explainedGeneratedUnits: real.reduce((s, r) => s + (r.explainedGeneratedUnits || 0), 0), generatedUnitsTotal: real.reduce((s, r) => s + (r.generatedUnitsTotal || 0), 0), pathwaysStartingWithProfile: count(r => r.pathwayStart === 'Profile'),
+  a0c1Complete: count(r => r.matrix?.complete),
+  matrixCells: Object.fromEntries(['A0', 'A1', 'A2', 'B1', 'B2', 'C1'].map(L => [L, Object.fromEntries([...new Set(real.flatMap(r => Object.keys(r.matrix?.cells?.[L] || {})))].map(k => [k, count(r => r.matrix?.cells?.[L]?.[k]?.ok)]))])),
   storageMB: +real.reduce((s, r) => s + (+r.storageMB || 0), 0).toFixed(0), shared,
 };
 writeFileSync(new URL('data/registry.json', root), JSON.stringify({ summary, languages: rows }));
@@ -172,10 +233,15 @@ const md = [`# Language registry and curriculum audit`, '',
   `- Model-assisted units (curriculum factory, every string attested in licensed corpora, awaiting native-speaker review): ${summary.modelAssistedUnits.toLocaleString('en')} in ${summary.coursesWithModelAssisted} courses`,
   `- Reserved examination material (never shown in lessons): ${summary.reservedSentences.toLocaleString('en')} sentences; full A1–C1 papers possible in ${summary.examReady} courses, at least short papers in ${summary.examShort}`,
   `- Shared writing/speaking task path: ${shared.writingTasks} writing and ${shared.speakingTasks} speaking tasks, A1–C1, with rubrics (every course)`,
-  `- Storage attributable to language data: **${(summary.storageMB / 1000).toFixed(2)} GB** of the 200 GB ceiling`, '',
-  '| Language | Target | Status | Written units (A1/A2/B1/B2/C1/C2) | Generated (patterns/topics/passages/profile) | Units · lessons | Words (taught + core) | Sentences (B2–C1) | Audio | Spk Lis Rd Wr Gr Vo | MB | Largest gaps |',
-  '|---|---|---|---|---:|---:|---:|---:|---|---|---:|---|',
-  ...real.sort((a, b) => order.indexOf(a.status) - order.indexOf(b.status) || a.name.localeCompare(b.name)).map(r => `| ${r.name} (\`${r.id}\`) | ${r.target} | ${r.status} | ${CEFR.map(L => r.unitsByLevel[L]).join('/')} | ${r.patternUnits}/${r.topicUnits}/${r.corpusTexts}/${r.profileFacts ? 1 : 0} | ${r.units} · ${r.lessons.toLocaleString('en')} | ${(r.taughtWords + r.coreWords).toLocaleString('en')} | ${r.sentences.toLocaleString('en')} (${r.upperSentences.toLocaleString('en')}) | ${[r.fleursClips && `${r.fleursClips} FLEURS`, r.dictationClips && `${r.dictationClips} dictation`, r.tatoebaAudio && `${r.tatoebaAudio.toLocaleString('en')} Tatoeba`, r.wordRecordings && `${r.wordRecordings} words`].filter(Boolean).join(', ') || '—'} | ${['speaking', 'listening', 'reading', 'writing', 'grammar', 'vocabulary'].map(k => yn(r.skills[k])).join(' ')} | ${r.storageMB} | ${r.gaps.join('; ') || '—'} |`),
+  `- Storage attributable to language data: **${(summary.storageMB / 1000).toFixed(2)} GB** of the 200 GB ceiling`,
+  `- **A0–C1 complete across every level and skill (instruction, practice and assessment in every cell): ${summary.a0c1Complete} of ${summary.languages}**`, '',
+  '## A0–C1 level × skill matrix (languages with the cell covered)', '',
+  'A cell is covered only when the shipped data has instruction (i), practice (p) and assessment (a) for that skill at that level. Culture and register have no assessment in the app yet, so no language covers them: that is a measured deficiency, not a rounding.', '',
+  `| Level | ${[...new Set(Object.values(summary.matrixCells).flatMap(Object.keys))].join(' | ')} |`, `|---|${[...new Set(Object.values(summary.matrixCells).flatMap(Object.keys))].map(() => '---:').join('|')}|`,
+  ...Object.entries(summary.matrixCells).map(([L, row]) => `| ${L} | ${[...new Set(Object.values(summary.matrixCells).flatMap(Object.keys))].map(k => k in row ? row[k] : '—').join(' | ')} |`), '',
+  '| Language | Target | Status | Written units (A1/A2/B1/B2/C1/C2) | Generated (patterns/topics/passages/profile) | Units · lessons | Words (taught + core) | Sentences (B2–C1) | Audio | Spk Lis Rd Wr Gr Vo | MB | A0–C1 cells | Largest gaps |',
+  '|---|---|---|---|---:|---:|---:|---:|---|---|---:|---:|---|',
+  ...real.sort((a, b) => order.indexOf(a.status) - order.indexOf(b.status) || a.name.localeCompare(b.name)).map(r => `| ${r.name} (\`${r.id}\`) | ${r.target} | ${r.status} | ${CEFR.map(L => r.unitsByLevel[L]).join('/')} | ${r.patternUnits}/${r.topicUnits}/${r.corpusTexts}/${r.profileFacts ? 1 : 0} | ${r.units} · ${r.lessons.toLocaleString('en')} | ${(r.taughtWords + r.coreWords).toLocaleString('en')} | ${r.sentences.toLocaleString('en')} (${r.upperSentences.toLocaleString('en')}) | ${[r.fleursClips && `${r.fleursClips} FLEURS`, r.dictationClips && `${r.dictationClips} dictation`, r.tatoebaAudio && `${r.tatoebaAudio.toLocaleString('en')} Tatoeba`, r.wordRecordings && `${r.wordRecordings} words`].filter(Boolean).join(', ') || '—'} | ${['speaking', 'listening', 'reading', 'writing', 'grammar', 'vocabulary'].map(k => yn(r.skills[k])).join(' ')} | ${r.storageMB} | ${r.matrix ? `${r.matrix.covered}/${r.matrix.total}` : '—'} | ${r.gaps.join('; ') || '—'} |`),
   '', '## Varieties studied through a related course', '', ...rows.filter(r => r.status === 'via').map(r => `- ${r.name} (\`${r.id}\`) → ${r.via}`), ''];
 writeFileSync(new URL('docs/REGISTRY.md', root), md.join('\n'));
 console.log(JSON.stringify(summary, null, 1));
