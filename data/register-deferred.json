@@ -133,9 +133,10 @@
   },
   "bos": {
     "levels": [
+      "B1",
       "C1"
     ],
-    "reason": "A2-C1: the only polite forms are already taught at the ti/vi unit; vi in travel advice addresses a generic reader with no ti contrast."
+    "reason": "A2-C1: the only polite forms are already taught at the ti/vi unit; vi in travel advice addresses a generic reader with no ti contrast. B1: consolidation attempt rested only on impersonal versus direct wording or on question/command grammar, which is not a register contrast."
   },
   "rn": {
     "levels": [
@@ -185,5 +186,61 @@
       "C1"
     ],
     "reason": "C1: no second-person address in the C1 sentences; formal connectors already taught."
+  },
+  "tw": {
+    "levels": [
+      "C1"
+    ],
+    "reason": "C1: consolidation attempt rested only on impersonal versus direct wording or on question/command grammar, which is not a register contrast."
+  },
+  "nb": {
+    "levels": [
+      "C2"
+    ],
+    "reason": "C2: consolidation attempt rested only on impersonal versus direct wording or on question/command grammar, which is not a register contrast."
+  },
+  "da": {
+    "levels": [
+      "C1"
+    ],
+    "reason": "C1: consolidation attempt rested only on impersonal versus direct wording or on question/command grammar, which is not a register contrast."
+  },
+  "fur": {
+    "levels": [
+      "C1"
+    ],
+    "reason": "C1: consolidation attempt rested only on impersonal versus direct wording or on question/command grammar, which is not a register contrast."
+  },
+  "crh": {
+    "levels": [
+      "C1"
+    ],
+    "reason": "C1: consolidation attempt rested only on impersonal versus direct wording or on question/command grammar, which is not a register contrast."
+  },
+  "ts": {
+    "levels": [
+      "C1"
+    ],
+    "reason": "C1: consolidation attempt rested only on impersonal versus direct wording or on question/command grammar, which is not a register contrast."
+  },
+  "tok": {
+    "levels": [
+      "C1"
+    ],
+    "reason": "C1: consolidation attempt rested only on impersonal versus direct wording or on question/command grammar, which is not a register contrast."
+  },
+  "vec": {
+    "levels": [
+      "B2",
+      "C1"
+    ],
+    "reason": "B2/C1: consolidation attempt rested on impersonal norms versus advice to you, or on command/duty grammar, not on a register contrast."
+  },
+  "kea": {
+    "levels": [
+      "B2",
+      "C1"
+    ],
+    "reason": "B2/C1: consolidation attempt rested on impersonal norms versus advice to you, or on command/duty grammar, not on a register contrast."
   }
 }
