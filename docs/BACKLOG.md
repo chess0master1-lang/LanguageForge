@@ -27,6 +27,8 @@ docs/BLOCKERS.md. Nothing here lowers an audit standard or claims a learner reac
   instruction) rather than only unit and grammar counts.
 - [ ] Remaining partially functional courses: finish their depth blocks (Claude agents and Codex batch E).
 - [ ] Pack-only languages: foundation (A1–A2) then depth (B1–C1) blocks, as done for Lingua Franca Nova.
+- [ ] Corpus too thin for cell-gap blocks (agents stopped rather than invent, 3 Dec): gcf (166 sentences, none B2+),
+  mfe and jam (no attested sentences), nv (115, almost all A1; polysynthetic). Need licensed text/sentence sources first.
 - [ ] Languages without a corpus (Najdi, Hijazi, Sudanese, Libyan Arabic, Jamaican, Krio, Mauritian, Hiligaynon,
   Tongan and others): acquire licensed text first; state the limit until then.
 
