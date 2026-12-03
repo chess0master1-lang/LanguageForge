@@ -12,13 +12,16 @@ Update it whenever a batch finishes or a session may end.
   writing with model answers, pronunciation beyond A1).
 - Gate (attest.mjs) requires 60% of grammar examples and 30% of all strings verbatim from the corpus.
 
-## In flight
+## In flight (3 December 2026, early morning)
 
-- Codex batch E (factory/batchE-codex.txt): remaining courses; skips any with a passing block.
-- Remaining partially functional courses with enough corpus: the rest of factory/batchE-codex.txt (Claude agents work it
-  from the end, Codex from the front). Courses with no corpus (ars acw apd ayl jam kri mfe hil to and similar) need
-  resource acquisition, not the factory.
-- Factory dirs: C:/Users/chess/AppData/Local/Temp/claude/7167be6a35e9a50d/eaeb4de2-2b37-4085-8632-3218f9187427/scratchpad/factory
+Scratch root S = C:/Users/chess/AppData/Local/Temp/claude/0b418fb2f1290b1f/eaeb4de2-2b37-4085-8632-3218f9187427/scratchpad
+- Cell-gap blocks (writing with model answers, register units): briefs in S/factory2/<id> (list S/cells-ids.txt, 187
+  courses). Codex hit its limit after sat, gos. Claude agents: fur crh fao sc · vec ile tok bm · sd war ts scn · ast lfn hyw.
+  Install a passing dir with `node scripts/curriculum/attest.mjs <id> S/factory2/<id>/sections.json --install --block auto`.
+- Culture units: briefs S/culture/<id>/CULTURE.md (226 languages); installed: fr. Agents: es de it pt zh · ja ko ru arb hi
+  · tr fa nl el pl · sv nb da uk he. Install with `node scripts/curriculum/culture_attest.mjs <id> S/culture/<id>/culture.json --install`.
+  Batch with Codex when its limit resets: `node scripts/curriculum/factory.mjs @ids --kind culture --dir S/culture`.
+- IPA source for `build_prosody.mjs` kept outside the repo: C:/Users/chess/LanguageForge-data/ipa.
 
 ## Next actions, in order
 

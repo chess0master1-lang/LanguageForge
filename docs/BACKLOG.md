@@ -11,12 +11,16 @@ docs/BLOCKERS.md. Nothing here lowers an audit standard or claims a learner reac
   assessment exists); listening 15–99 (assessment needs ≥4 reserved sentences with recorded audio); writing A1 26 and
   C1 23 (no course writing task with a model answer); pronunciation B1 1, B2 24, C1 45 (no level-specific prosody
   instruction).
-- [ ] Culture and register: instruction units per level (factory competencies) and an assessment item type (situational
-  judgement: choose the appropriate reply or form) in exam.js.
-- [ ] Listening assessment: reserve recorded sentences (Tatoeba audio, FLEURS) per level; TTS-only listening stays
-  practice, not assessment.
+- [~] Culture and register: Wikivoyage data (226 languages), quote-anchored gate (culture_attest.mjs), units with
+  checks, phrases and situation tasks; the last task of each unit is held back for the exam (self-scored production).
+  Installed: fr. Remaining: author the other 225 (agents/Codex `--kind culture`); register beyond tu/vous-type address
+  needs better sources (B2/C1 register cells stay open where the source is silent).
+- [x] Listening assessment from reserved recordings (Tatoeba audio, FLEURS by length at B2/C1, OpenSLR); TTS only as
+  labelled practice estimate. Remaining: A1–B1 listening needs more recorded sentences (Common Voice, LinguaLibre).
 - [ ] Writing with model answers at A1 and C1 for every course (factory plans one per level).
-- [ ] Pronunciation beyond A1: stress, rhythm and intonation lessons per level from documented phonology only.
+- [~] Pronunciation A2–C1 units (stress statistics from Wiktionary IPA, WALS facts, shadowing, held-back stress items in
+  exams) for 150 languages. Open: rhythm/connected speech data, question-vs-statement listening kind (UI), and the
+  IPA extraction bug (scripts/vocab/extract_ipa.py takes the first lang_code in a line, leaking English homographs).
 - [ ] A0 for every course: script, sound system, survival phrases before A1 (letters and Sounds units exist for many;
   measure and fill the rest).
 - [ ] Factory "skill gap" mode: briefs that plan the missing cells (pronunciation, culture, register, listening
