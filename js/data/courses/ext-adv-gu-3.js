@@ -1,0 +1,312 @@
+import { advBlock } from './_adv.js';
+
+// Gujarati B1–C2 depth block: 1 units produced by the curriculum factory (scripts/curriculum/factory.mjs),
+// every target-language string attested against the course's licensed corpora (scripts/curriculum/attest.mjs).
+// Model-assisted authoring; awaiting native-speaker review.
+export const EXT_ADV_GU_3 = advBlock('gu', 36, [
+ {
+  "level": "C1",
+  "title": "Informal and polite register under pressure: friend, stranger and interview",
+  "goal": "Choose between the informal તું / તને forms for a friend and the polite તમે / તમને forms for strangers and interviewees, and switch between them within one task.",
+  "can": [
+   "Ask a friend તારુ નામ શું છે? and a stranger તમારુ નામ શું છે?",
+   "Use the informal તને (હું તને પ્રેમ કરુ છુ) against the polite તમને (કેટલાક બાળકો તમને વાર્તા કહેશે)",
+   "Ask a longer polite question such as તમે નાના હતા ત્યારે …? and switch within one task"
+  ],
+  "words": [
+   [
+    "તને",
+    "you (informal, object)",
+    "pron"
+   ],
+   [
+    "તમને",
+    "you (polite, object)",
+    "pron"
+   ],
+   [
+    "દિલગીર",
+    "sorry",
+    "adj"
+   ],
+   [
+    "પ્રેમ",
+    "love",
+    "n"
+   ],
+   [
+    "કરુ",
+    "I do",
+    "v"
+   ],
+   [
+    "સંબંધ",
+    "relationship",
+    "n"
+   ],
+   [
+    "વાર્તા",
+    "story",
+    "n"
+   ],
+   [
+    "બાળકો",
+    "children",
+    "n"
+   ],
+   [
+    "કહેશે",
+    "will tell",
+    "v"
+   ],
+   [
+    "ત્યારે",
+    "then; when",
+    "adv"
+   ],
+   [
+    "કેવો",
+    "how (of a masculine noun)",
+    "adj"
+   ],
+   [
+    "નાના",
+    "small; young",
+    "adj"
+   ]
+  ],
+  "grammar": {
+   "title": "Informal તું and polite તમે in longer sentences",
+   "summary": "A friend gets તારુ નામ શું છે? and હું તને પ્રેમ કરુ છુ.; a stranger or interviewee gets તમારુ નામ શું છે? and તમે નાના હતા ત્યારે … કેવો હતો?",
+   "body": [
+    "The course teaches the pair **તું / તારુ / તારી** for one person you know and **તમે / તમારુ / તમારી** for the polite 'you'. With a friend: **તારુ નામ શું છે?** and **તુ ક્યાં રહે છે?** With a stranger: **તમારુ નામ શું છે?** and **તમે તુર્કીમાં ક્યાં રહો છો?** The verb changes too: **રહે છે** against **રહો છો**.",
+    "The pair also shows in the object. In **હું તને પ્રેમ કરુ છુ.** (I love you) and **ખુબ દિલગીર છું, હું તને વધુ નહિ કહું.** (I'm sorry I can't tell you more) the sentence has **તને**, while **થોડા પૈસા માટે કેટલાક બાળકો તમને વાર્તા કહેશે.** (For a few pennies some children will tell you the story) has **તમને**. Both mean 'you'.",
+    "A harder, more formal question stays in the polite register throughout: **તમે નાના હતા ત્યારે તમારા પિતા સાથે તમારો સંબંધ કેવો હતો?** (What was your relationship with your father like when you were a kid?). Here **તમે**, **તમારા** and **તમારો** all stay polite. Compare **તું સારો સહોદર છો.** (informal, to one person) with **તમે સારા ભાઈ-બહેન છો.** (polite).",
+    "In one task you may turn from one listener to another: ask the friend with **તું / તારી**, the interviewee with **તમે / તમારી**. Use the informal forms only with friends and family; with strangers, older people and in interviews use the polite forms."
+   ],
+   "ex": [
+    [
+     "તારુ નામ શું છે?",
+     "What is your name? (informal, to a friend)"
+    ],
+    [
+     "તમારુ નામ શું છે?",
+     "What is your name? (polite)"
+    ],
+    [
+     "તમે તુર્કીમાં ક્યાં રહો છો?",
+     "Where in Turkey do you live? (polite)"
+    ],
+    [
+     "હું તને પ્રેમ કરુ છુ.",
+     "I love you. (informal object તને)"
+    ],
+    [
+     "થોડા પૈસા માટે કેટલાક બાળકો તમને વાર્તા કહેશે.",
+     "For a few pennies some children will tell you the story. (polite object તમને)"
+    ],
+    [
+     "તમે નાના હતા ત્યારે તમારા પિતા સાથે તમારો સંબંધ કેવો હતો?",
+     "What was your relationship with your father like when you were a kid?"
+    ]
+   ],
+   "drills": [
+    [
+     "Ask a friend: What is your name?",
+     [
+      "તારુ નામ શું છે?"
+     ]
+    ],
+    [
+     "Ask a stranger: What is your name?",
+     [
+      "તમારુ નામ શું છે?"
+     ]
+    ],
+    [
+     "Ask politely: Where in Turkey do you live?",
+     [
+      "તમે તુર્કીમાં ક્યાં રહો છો?"
+     ]
+    ],
+    [
+     "Say informally: I love you.",
+     [
+      "હું તને પ્રેમ કરુ છુ."
+     ]
+    ],
+    [
+     "Say to a polite 'you': For a few pennies some children will tell you the story.",
+     [
+      "થોડા પૈસા માટે કેટલાક બાળકો તમને વાર્તા કહેશે."
+     ]
+    ],
+    [
+     "Ask politely: What was your relationship with your father like when you were a kid?",
+     [
+      "તમે નાના હતા ત્યારે તમારા પિતા સાથે તમારો સંબંધ કેવો હતો?"
+     ]
+    ]
+   ]
+  },
+  "dialogue": {
+   "title": "A friend and an interview",
+   "lines": [
+    [
+     "A",
+     "તારુ નામ શું છે?",
+     "What is your name? (informal, to a friend)"
+    ],
+    [
+     "B",
+     "તું સારો સહોદર છો.",
+     "You're a good sibling. (informal, to one person)"
+    ],
+    [
+     "A",
+     "તમારુ નામ શું છે?",
+     "What is your name? (polite)"
+    ],
+    [
+     "B",
+     "તમે સારા ભાઈ-બહેન છો.",
+     "You're a good sibling. (polite)"
+    ],
+    [
+     "A",
+     "તારી ઉમર કેટલી છે?",
+     "What is your age? (informal)"
+    ],
+    [
+     "B",
+     "તમારી શાળા ક્યાં છે?",
+     "Where is your school? (polite)"
+    ]
+   ],
+   "qs": [
+    {
+     "q": "Which line is a polite question about a person's name?",
+     "a": [
+      "તમારુ નામ શું છે?",
+      "What is your name (polite)"
+     ]
+    },
+    {
+     "q": "Which line is informal and says 'You're a good sibling'?",
+     "a": [
+      "તું સારો સહોદર છો",
+      "the one with તું"
+     ]
+    }
+   ]
+  },
+  "text": {
+   "title": "તું and તમે",
+   "kind": "Article",
+   "paras": [
+    [
+     "તારુ નામ શું છે? તુ ક્યાં રહે છે?",
+     "What is your name? (informal, to a friend) Where do you live? (informal)"
+    ],
+    [
+     "તમારુ નામ શું છે? તમે તુર્કીમાં ક્યાં રહો છો?",
+     "What is your name? (polite) Where in Turkey do you live? (polite)"
+    ],
+    [
+     "તમે નાના હતા ત્યારે તમારા પિતા સાથે તમારો સંબંધ કેવો હતો?",
+     "What was your relationship with your father like when you were a kid?"
+    ]
+   ],
+   "qs": [
+    {
+     "q": "Which paragraph is addressed to a friend?",
+     "a": [
+      "the first"
+     ]
+    },
+    {
+     "q": "Which paragraph is a polite interview question?",
+     "a": [
+      "the third"
+     ]
+    }
+   ]
+  },
+  "writing": {
+   "prompt": "Write a short scene with two parts. First ask a friend his name, his age and how you love him, using the informal forms. Then ask an interviewee politely where she lives and where her school is. Keep the two registers apart.",
+   "sub": "A good answer uses તારુ, તારી and તને for the friend and તમારુ, તમે and તમારી for the interviewee.",
+   "use": [
+    "તને",
+    "પ્રેમ"
+   ],
+   "model": [
+    "તારુ નામ શું છે? તારી ઉમર કેટલી છે? હું તને પ્રેમ કરુ છુ. તમે તુર્કીમાં ક્યાં રહો છો? તમારી શાળા ક્યાં છે?",
+    "The model keeps the friend informal with તારુ, તારી and તને and the interviewee polite with તમે and તમારી."
+   ]
+  },
+  "situations": [
+   {
+    "prompt": "You meet a school friend and ask what his name is. Use the informal form.",
+    "criteria": [
+     "Uses તારુ",
+     "Uses informal તું forms"
+    ],
+    "model": [
+     "તારુ નામ શું છે?",
+     "What is your name? (informal, to a friend)"
+    ],
+    "evidence": [
+     "તારુ નામ શું છે?",
+     "What is your name? (informal, to a friend)"
+    ]
+   },
+   {
+    "prompt": "You interview an older stranger and ask politely what her name is.",
+    "criteria": [
+     "Uses તમારુ",
+     "Uses polite તમે forms"
+    ],
+    "model": [
+     "તમારુ નામ શું છે?",
+     "What is your name? (polite)"
+    ],
+    "evidence": [
+     "તમારુ નામ શું છે?",
+     "What is your name? (polite)"
+    ]
+   },
+   {
+    "prompt": "You are interviewing an adult and ask what his relationship with his father was like when he was a child. Stay polite throughout.",
+    "criteria": [
+     "Uses તમે",
+     "Uses તમારા and તમારો",
+     "Does not use તું"
+    ],
+    "model": [
+     "તમે નાના હતા ત્યારે તમારા પિતા સાથે તમારો સંબંધ કેવો હતો?",
+     "What was your relationship with your father like when you were a kid?"
+    ],
+    "evidence": [
+     "તમે નાના હતા ત્યારે તમારા પિતા સાથે તમારો સંબંધ કેવો હતો?",
+     "What was your relationship with your father like when you were a kid?"
+    ]
+   },
+   {
+    "prompt": "You speak first to a friend, then to a stranger. Ask the friend informally where he lives, then ask the stranger politely where in Turkey she lives.",
+    "criteria": [
+     "Uses તુ ક્યાં રહે છે for the friend",
+     "Uses તમે … રહો છો for the stranger",
+     "Switches register inside one task"
+    ],
+    "model": [
+     "તુ ક્યાં રહે છે? તમે તુર્કીમાં ક્યાં રહો છો?",
+     "Where do you live? (informal) Where in Turkey do you live? (polite)"
+    ],
+    "evidence": [
+     "તુ ક્યાં રહે છે? તમે તુર્કીમાં ક્યાં રહો છો?",
+     "Where do you live? (informal) Where in Turkey do you live? (polite)"
+    ]
+   }
+  ]
+ }
+]);
