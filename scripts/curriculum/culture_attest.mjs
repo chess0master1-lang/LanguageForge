@@ -34,6 +34,21 @@ export function validateCulture(id, doc, src, course) {
   const phrasebook = new Set((src.phrasebook?.phrases || []).map(p => norm(p.t)));
   const tokens = course ? corpusTokens(id, course) : null;
   const quoted = (q, at) => { if (!q || norm(q).length < 20) errors.push(`${at}: quote missing or under 20 characters`); else if (!text.includes(norm(q))) errors.push(`${at}: quote not found verbatim in the source: “${String(q).slice(0, 80)}”`); };
+  // paraphrase fidelity: most content words of a point come from its own quote, and every name or term the point
+  // introduces (capitalised or non-ASCII words, numbers) appears in the quote: a point may restate, never add
+  const STOP = new Set('about after also because before being between both could does doing each from have having here into just like more most much must need only other over same should some such than that their them then there these they this those through under very what when where which while will with would your learners learner people person someone something usually often generally'.split(' '));
+  const words = s => (String(s || '').toLowerCase().match(/[\p{L}\p{N}'’-]+/gu) || []).map(w => w.replace(/['’]s$/, ''));
+  const faithful = (t, q, at) => {
+    if (!t || !q) return;
+    const qw = new Set(words(q)), stem = w => w.slice(0, 5);
+    const qs = new Set([...qw].map(stem));
+    const content = words(t).filter(w => w.length >= 4 && !STOP.has(w));
+    const shared = content.filter(w => qw.has(w) || qs.has(stem(w))).length;
+    if (content.length >= 3 && shared / content.length < 0.5) errors.push(`${at}: text says more than its quote (${shared}/${content.length} content words from the quote)`);
+    const terms = (String(t).match(/(?<!^|[.!?:]\s)\b[\p{Lu}][\p{L}'’-]+|[\p{L}]*[^\x00-\x7F\p{P}\s][\p{L}]*|\b\d[\d.,]*\b/gu) || []).filter(x => !/^(I|English)$/.test(x));
+    const missing = terms.filter(x => !norm(q).includes(norm(x)));
+    if (missing.length) errors.push(`${at}: names or terms not in its quote: ${[...new Set(missing)].slice(0, 5).join(', ')}`);
+  };
   const target = (t, at) => {
     if (!t) return errors.push(`${at}: empty target string`);
     if (phrasebook.has(norm(t))) return;
@@ -49,7 +64,7 @@ export function validateCulture(id, doc, src, course) {
     if (u.kind === 'register' && u.level === 'A1') errors.push(`${at}: register units start at A2`);
     if (!u.title || u.title.length < 8) errors.push(`${at}: title`);
     if (!Array.isArray(u.points) || u.points.length < 3) errors.push(`${at}: needs ≥3 points`);
-    (u.points || []).forEach((p, k) => { if (!p.text || p.text.length < 30) errors.push(`${at} point ${k + 1}: text under 30 characters`); quoted(p.quote, `${at} point ${k + 1}`); });
+    (u.points || []).forEach((p, k) => { if (!p.text || p.text.length < 30) errors.push(`${at} point ${k + 1}: text under 30 characters`); quoted(p.quote, `${at} point ${k + 1}`); faithful(p.text, p.quote, `${at} point ${k + 1}`); });
     (u.phrases || []).forEach((p, k) => { if (!Array.isArray(p) || !p[1]) errors.push(`${at} phrase ${k + 1}: [target, english]`); else target(p[0], `${at} phrase ${k + 1}`); });
     if (u.kind === 'register' && (u.phrases || []).length < 4) errors.push(`${at}: register units need ≥4 contrasting attested phrases`);
     if (!Array.isArray(u.tasks) || u.tasks.length < 2) errors.push(`${at}: needs ≥2 situation tasks (the last is held back for assessment)`);

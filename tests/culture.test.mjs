@@ -67,3 +67,11 @@ test('exam: a level with held-back culture/register situations gets production s
   const r = scoreExam(e, e.items.map(ex => ({ ex, ok: true })));
   assert.ok(r.bySkill.culture.selfScored && r.passed);
 });
+
+test('culture gate: a point that says more than its quote (new facts, names) fails', () => {
+  const u = unit('A1', 'culture');
+  u.points[0] = point('Greet the shopkeeper in Paris with a kiss on both cheeks and bring flowers or chocolates as a small gift.', 'it is customary to greet the shopkeeper before asking for anything');
+  const r = validateCulture('fr', { units: [u] }, SRC, COURSES.fr);
+  assert.ok(r.errors.some(e => /names or terms not in its quote: Paris/.test(e)), r.errors.join(' | '));
+  assert.ok(r.errors.some(e => /says more than its quote/.test(e)), r.errors.join(' | '));
+});
