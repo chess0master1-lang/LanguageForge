@@ -101,8 +101,17 @@ if (import.meta.url === `file:///${process.argv[1].replace(/\\/g, '/').replace(/
   const srcPath = new URL(`data/culture/${id}.json`, root);
   if (!existsSync(srcPath)) { console.error(`${id}: no data/culture/${id}.json`); process.exit(2); }
   const src = JSON.parse(readFileSync(srcPath, 'utf8'));
-  const doc = JSON.parse(readFileSync(path, 'utf8'));
+  let doc = JSON.parse(readFileSync(path, 'utf8'));
+  // --merge: the file holds only new units for a language that already has installed ones; the new units are judged on
+  // their own (the installed ones passed earlier), may not repeat an installed level+kind+title, and install appends them
+  const merge = process.argv.includes('--merge');
+  const instPath = new URL(`data/culture-units/${id}.json`, root);
+  if (merge && !existsSync(instPath)) { console.error(`${id}: --merge needs installed units`); process.exit(2); }
+  if (merge && !(doc.units || []).length) { console.log(`${id}: nothing to merge`); process.exit(0); }
+  const installed = merge ? JSON.parse(readFileSync(instPath, 'utf8')).units : [];
   const r = validateCulture(id, doc, src, COURSES[id] || null);
+  for (const u of doc.units || []) if (installed.some(v => v.level === u.level && v.kind === u.kind && v.title === u.title)) { r.errors.push(`${u.level} ${u.kind} “${u.title}” is already installed`); r.ok = false; }
+  if (merge) { r.warnings = []; doc = { ...doc, units: [...installed, ...doc.units] }; }
   writeFileSync(path.replace(/[^\\/]+$/, 'culture-report.json'), JSON.stringify(r, null, 1));
   console.log(`${id}: ${r.ok ? 'PASS' : 'FAIL'} — ${r.units} units, ${r.errors.length} errors, ${r.warnings.length} warnings`);
   for (const e of r.errors.slice(0, 25)) console.log('  ✗', e);

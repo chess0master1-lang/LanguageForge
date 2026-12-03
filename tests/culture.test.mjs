@@ -83,3 +83,16 @@ test('culture gate: a register unit whose quotes say nothing about register fail
   assert.ok(r.errors.some(e => /no point quotes the source on register/.test(e)), r.errors.join(' | '));
   assert.ok(validateCulture('fr', { units: [unit('A2', 'register')] }, SRC, COURSES.fr).ok);
 });
+
+test('culture gate --merge: an already installed unit cannot be merged again; installed data is untouched', async () => {
+  const { spawnSync } = await import('node:child_process');
+  const { readFileSync, writeFileSync, mkdtempSync } = await import('node:fs');
+  const { tmpdir } = await import('node:os');
+  const inst = readFileSync('data/culture-units/fr.json', 'utf8');
+  const file = `${mkdtempSync(`${tmpdir()}/lf-merge-`)}/culture.json`;
+  writeFileSync(file, JSON.stringify({ units: [JSON.parse(inst).units[0]] }));
+  const r = spawnSync(process.execPath, ['scripts/curriculum/culture_attest.mjs', 'fr', file, '--merge', '--install'], { encoding: 'utf8' });
+  assert.equal(r.status, 1, r.stdout);
+  assert.match(r.stdout, /already installed/);
+  assert.equal(readFileSync('data/culture-units/fr.json', 'utf8'), inst);
+});

@@ -37,6 +37,18 @@ ${phrases.join('\n') || '(none)'}
 ## ATTESTED SENTENCES (course corpus)
 ${sentences.join('\n') || '(none)'}
 `;
+// --register-pass: the language already has installed units; ask only for the register levels it still lacks (B1–C1)
+let out = md;
+if (process.argv.includes('--register-pass')) {
+  const inst = JSON.parse(readFileSync(new URL(`data/culture-units/${id}.json`, root), 'utf8')).units;
+  const missing = ['B1', 'B2', 'C1'].filter(L => !inst.some(u => u.kind === 'register' && u.level === L));
+  const pass = [
+    '## THIS IS A REGISTER PASS',
+    'The language already has these installed units (do not rewrite or repeat them):',
+    ...inst.map(u => `- ${u.level} ${u.kind}: ${u.title}`), '',
+    `Write ONLY new register units, at the levels still missing: ${missing.join(', ')}. Each must teach a register situation different from the installed ones (B1 service encounters, strangers and elders; B2 workplace, officials, written requests; C1 shifting registers, colloquial versus formal speech), with points quoting the source on address, politeness or titles. A level the source cannot support gets no unit; { "units": [] } is a valid answer. Check with --merge added to the gate command.`, '', ''].join('\n');
+  out = md.replace('## Rules', pass + '## Rules');
+}
 mkdirSync(dir, { recursive: true });
-writeFileSync(`${dir}/CULTURE.md`, md);
+writeFileSync(`${dir}/CULTURE.md`, out);
 console.log(`${id}: ${paras.length} source paragraphs, ${phrases.length} phrases, ${sentences.length} sentences → ${dir}/CULTURE.md (${Math.round(md.length / 1000)} kB)`);
