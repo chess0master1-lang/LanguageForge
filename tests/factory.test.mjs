@@ -88,8 +88,9 @@ test('builder: a depth block yields units, words, grammar with drills, dialogues
 test('register deferral: a course listed in data/register-deferred.json gets no register plan, others keep it', async () => {
   const { REGISTER_DEFERRED } = await import('../scripts/curriculum/brief.mjs');
   for (const id of Object.keys(REGISTER_DEFERRED)) {
-    assert.ok(REGISTER_DEFERRED[id].length > 20, `${id}: deferral needs a recorded reason`);
-    if (COURSES[id]) for (const g of Object.values(gapsFor(COURSES[id], id))) assert.equal(g.need.register, false, id);
+    const d = REGISTER_DEFERRED[id], reason = typeof d === 'string' ? d : d.reason;
+    assert.ok(reason?.length > 20, `${id}: deferral needs a recorded reason`);
+    if (COURSES[id]) for (const [L, g] of Object.entries(gapsFor(COURSES[id], id))) if (typeof d === 'string' || d.levels.includes(L)) assert.equal(g.need.register, false, `${id} ${L}`);
   }
 });
 
