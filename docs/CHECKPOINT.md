@@ -7,9 +7,9 @@ Update it whenever a batch finishes or a session may end.
 
 - Matrix (languages covering the cell; A1 register covered by design): culture A1–C1 146/155/163/155/130; register
   A2–C1 94/59/47/38 (was 74/16/5/0); writing A1–C1 109/111/159/156/127; listening A1–B1 23/26/24 (Tatoeba audio is
-  fully used: 28 languages; more needs Common Voice, owner blocker); pronunciation C1 57 (IPA covered only the top
-  3,000 words; re-extraction to 8,000 with the lang_code bug fixed is running → C:/Users/chess/LanguageForge-data/ipa-8k,
-  then copy over .../ipa and rerun scripts/curriculum/build_prosody.mjs).
+  fully used: 28 languages; more needs Common Voice, owner blocker); pronunciation A2–C1 168/130/112/98 after the IPA rebuild (was C1 57; top
+  3,000 words; IPA now 8,000 words + taught words, lang_code bug fixed, in C:/Users/chess/LanguageForge-data/ipa (old: ipa-3k-old);
+  9 stale prosody files from leaked homographs removed).
 - Gates: culture_attest requires register quotes on address/politeness, reads swapped sign-table rows as their target,
   and --merge appends new units (register pass); data/register-deferred.json defers register for corpora without a
   register contrast (tpi fy yue ckb sn).

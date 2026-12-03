@@ -1,8 +1,19 @@
 # LanguageForge — development progress
 
-_Last updated: 2026-11-30_
+_Last updated: 2026-12-03_
 
 This document records what is built, what is verified, what is limited, and what comes next. It is deliberately candid: nothing listed as "done" is a placeholder.
+
+## 2026-12-03 — culture, register and pronunciation cells
+
+- Culture units (Wikivoyage, quote-anchored) for ~170 languages; register B1–C1 pass: matrix register A2–C1 94/59/47/38
+  (was 74/16/5/0). Culture gate: register units must quote address/politeness; swapped sign-table rows read correctly;
+  --merge for added units. Misattributed sets removed (Bashkir taught Russian customs).
+- Cell-gap blocks (writing with model answers, register) for ~60 more courses; register deferred where the corpus
+  shows no contrast (data/register-deferred.json); transliterations taken from Wiktionary where data/dict has them.
+- IPA extractor fixed (entry lang_code; 8,000 words + taught words; ISO 639-3→Wiktionary codes): C1 pronunciation
+  57 → 98 languages; stale stress drills built from leaked homographs removed.
+- Still blocked: A1–B1 recorded listening (Common Voice needs the owner's account); thin corpora listed in BACKLOG.
 
 ## 2026-11-30 — sections, units and lessons; mistakes; feedback; placement; habit
 
