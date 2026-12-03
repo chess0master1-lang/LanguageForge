@@ -11,7 +11,7 @@ Update it whenever a batch finishes or a session may end.
 - Culture gate (culture_attest.mjs): verbatim quotes, fidelity, and (new) a register unit must quote the source on
   address/politeness/titles; 11 mislabelled register units were relabelled culture. Briefs now spread register A2–C1.
 - 141 languages have culture units (data/culture-units). Skipped for no usable source: san shi ber br min nah nv haw
-  hmn ts tt ug zgh abk ava bo bua csb yua zza sgs xal yi arg ban bjn fon lad mni (country-wide text only, or none). Thin corpora (no cell blocks): gcf mfe jam nv hil to tet hmn.
+  hmn ts tt ug zgh abk ava ba bo bua csb yua zza sgs xal yi arg ban bjn fon lad mni (country-wide text only, or none). Thin corpora (no cell blocks): gcf mfe jam nv hil to tet hmn.
 
 ## In flight (3 December 2026)
 
