@@ -3,24 +3,25 @@
 Read this first in every session, after docs/MISSION.md. It says exactly where work stands and what to do next.
 Update it whenever a batch finishes or a session may end.
 
-## State (2 December 2026, night)
+## State (3 December 2026)
 
-- Registry: 75 technically validated, 102 partially functional, 10 under development, 170 resources acquired;
-  1,108 model-assisted units in 149 courses; 0 human-validated.
-- **A0–C1 level × skill matrix** (registry `matrix`): 0 of 359 languages complete. Gaps by cell are listed in
-  docs/BACKLOG.md §0 (culture/register assessment missing everywhere; recorded-audio listening assessment, A1/C1
-  writing with model answers, pronunciation beyond A1).
-- Gate (attest.mjs) requires 60% of grammar examples and 30% of all strings verbatim from the corpus.
+- Registry: 1,108+ model-assisted units; 0 human-validated. Matrix (languages covering the cell; A1 register is
+  covered by design): culture A1–C1 114/122/126/120/109, register A2–C1 74/16/5/0 (the weakest cells), listening
+  A1–B1 23/26/24, pronunciation C1 57. Re-run the registry after each install batch (figures above predate ~35 sets).
+- Culture gate (culture_attest.mjs): verbatim quotes, fidelity, and (new) a register unit must quote the source on
+  address/politeness/titles; 11 mislabelled register units were relabelled culture. Briefs now spread register A2–C1.
+- 141 languages have culture units (data/culture-units). Skipped for no usable source: san shi ber br min nah nv haw
+  hmn ts tt ug zgh abk ava bo bua csb yua zza sgs xal yi arg ban bjn fon lad mni (country-wide text only, or none). Thin corpora (no cell blocks): gcf mfe jam nv hil to tet hmn.
 
-## In flight (3 December 2026, early morning)
+## In flight (3 December 2026)
 
 Scratch root S = C:/Users/chess/AppData/Local/Temp/claude/0b418fb2f1290b1f/eaeb4de2-2b37-4085-8632-3218f9187427/scratchpad
-- Cell-gap blocks (writing with model answers, register units): briefs in S/factory2/<id> (list S/cells-ids.txt, 187
-  courses). Codex hit its limit after sat, gos. Claude agents: fur crh fao sc · vec ile tok bm · sd war ts scn · ast lfn hyw.
-  Install a passing dir with `node scripts/curriculum/attest.mjs <id> S/factory2/<id>/sections.json --install --block auto`.
-- Culture units: briefs S/culture/<id>/CULTURE.md (226 languages); installed: fr. Agents: es de it pt zh · ja ko ru arb hi
-  · tr fa nl el pl · sv nb da uk he. Install with `node scripts/curriculum/culture_attest.mjs <id> S/culture/<id>/culture.json --install`.
-  Batch with Codex when its limit resets: `node scripts/curriculum/factory.mjs @ids --kind culture --dir S/culture`.
+- Cell-gap blocks: briefs S/factory2/<id> (order S/cells-ids.txt). Agents: wo rw br mi gn · haw gd mt ary aeb ·
+  afb acm apd ars acw. Done through nso/sm. Install: `node scripts/curriculum/attest.mjs <id> S/factory2/<id>/sections.json --install --block auto`.
+- Culture: agents yo yue zgh zu abk · arq ava ay bar bem · bis bo bua cbk cha · crk csb div dyu dz. Remaining queue
+  S/culture-rest.txt (skip apc-*, index, _failures, _skipped; yi arg ban bjn have no source text). Install:
+  `node scripts/curriculum/culture_attest.mjs <id> S/culture/<id>/culture.json --install`.
+- Then a register pass B1–C1 for languages whose source has register content (phrasebook register: 40 languages).
 - IPA source for `build_prosody.mjs` kept outside the repo: C:/Users/chess/LanguageForge-data/ipa.
 
 ## Next actions, in order
