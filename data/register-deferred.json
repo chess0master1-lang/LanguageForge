@@ -242,5 +242,83 @@
       "C1"
     ],
     "reason": "B2/C1: consolidation attempt rested on impersonal norms versus advice to you, or on command/duty grammar, not on a register contrast."
+  },
+  "nan": {
+    "levels": [
+      "C1"
+    ],
+    "reason": "No attested C1 sentences in the corpus to carry a register unit."
+  },
+  "nah": {
+    "levels": [
+      "C1"
+    ],
+    "reason": "Only one attested literary sentence at this level; no register contrast in the corpus."
+  },
+  "om": {
+    "levels": [
+      "C1"
+    ],
+    "reason": "Politeness and title-versus-name contrasts occur only inside long news or reported-speech sentences; no short attested sentence can serve as a situation model answer."
+  },
+  "st": {
+    "levels": [
+      "C1"
+    ],
+    "reason": "Politeness and title-versus-name contrasts occur only inside long news or reported-speech sentences; no short attested sentence can serve as a situation model answer."
+  },
+  "tn": {
+    "levels": [
+      "C1"
+    ],
+    "reason": "Politeness and title-versus-name contrasts occur only inside long news or reported-speech sentences; no short attested sentence can serve as a situation model answer."
+  },
+  "fj": {
+    "levels": [
+      "C1"
+    ],
+    "reason": "The corpus shows titles only where news reports identify people (title + name vs a bare name); no attested sentence shows a title chosen for politeness or address."
+  },
+  "sm": {
+    "levels": [
+      "C1"
+    ],
+    "reason": "The corpus shows titles only where news reports identify people (title + name vs a bare name); no attested sentence shows a title chosen for politeness or address."
+  },
+  "wo": {
+    "levels": [
+      "C1"
+    ],
+    "reason": "The corpus shows titles only where news reports identify people (title + name vs a bare name); no attested sentence shows a title chosen for politeness or address."
+  },
+  "rw": {
+    "levels": [
+      "C1"
+    ],
+    "reason": "Only written advice with ugomba (duty) vs bare commands and titles in news reports are attested; duty grammar and news identification are not a register contrast."
+  },
+  "gn": {
+    "levels": [
+      "C1"
+    ],
+    "reason": "The attested contrast is reportative -háicha vs a named speaker with he'i (evidentiality), not register."
+  },
+  "gd": {
+    "levels": [
+      "C1"
+    ],
+    "reason": "Attested sibh/thu advice sentences do not show politeness (sibh addresses the public, i.e. number); titles occur only in news identification."
+  },
+  "ba": {
+    "levels": [
+      "C1"
+    ],
+    "reason": "Polite -ығыҙ forms are attested at C1 only without a familiar counterpart; the remaining contrast is official reporting wording, not address register."
+  },
+  "qu": {
+    "levels": [
+      "C1"
+    ],
+    "reason": "No attested C1 sentence uses the taught allichu polite request; titles appear only in news identification."
   }
 }
