@@ -4,6 +4,16 @@ _Last updated: 2026-12-03_
 
 This document records what is built, what is verified, what is limited, and what comes next. It is deliberately candid: nothing listed as "done" is a placeholder.
 
+## 2026-12-03 (later) — register assessment from depth blocks
+
+- Register units in depth blocks now carry situation tasks (`situations`: prompt, 2–4 criteria, attested model and
+  evidence sharing a word); the last is held back for the level exam (js/data/courses/_adv.js, js/core/exam.js). The gate
+  and brief require them; `scripts/curriculum/situations.mjs` backfilled 94 languages' installed register units
+  (units marking only number, or teaching grammar under a register-like title, skipped).
+- Register A2–C1: 94/59/47/38 → 139/124/112/42. Cell blocks added: km mg si tt my yo tg ht ig ceb so xh zu ps am jv ml
+  kn gu te kk uz sl sq ka gl is be af. Register deferred (only number or distribution evidence): xh zu B2, ps B1–B2, is B2.
+- tests/scripts.test.mjs: every script must pass `node --check` (registry.mjs had shipped with a syntax error).
+
 ## 2026-12-03 — culture, register and pronunciation cells
 
 - Culture units (Wikivoyage, quote-anchored) for ~170 languages; register B1–C1 pass: matrix register A2–C1 94/59/47/38
