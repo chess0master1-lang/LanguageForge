@@ -4,6 +4,13 @@ _Last updated: 2026-12-03_
 
 This document records what is built, what is verified, what is limited, and what comes next. It is deliberately candid: nothing listed as "done" is a placeholder.
 
+## 2026-12-03 (night) — register consolidation across the queue
+
+- Register queue (114 languages) finished: consolidation units (C1, some C2) applying taught address and politeness contrasts to new
+  attested sentences, each with a held-back switching task. Register A2–C1 now 155/150/138/107 (C1 was 42).
+- Deferred with reasons where the corpus offers no register evidence: news titles that only identify people (fj sm wo),
+  duty grammar (rw), evidentials (gn), number (gd), no attested sentences (nan nah), long news sentences only (om st tn).
+
 ## 2026-12-03 (evening) — cell blocks for the major languages; honest register deferrals
 
 - Cell blocks installed for 60+ courses (incl. es fr de zh tr nl pl el arz arb fi hu he cs ro vi id ur bn hi uk fa sw).
