@@ -84,3 +84,11 @@ test('builder: a depth block yields units, words, grammar with drills, dialogues
   assert.equal(block.texts.length, 1); assert.ok(block.texts[0].source && block.texts[0].license);
   assert.equal(block.writing.length, 1); assert.equal(block.writing[0].u, 61);
 });
+
+test('register deferral: a course listed in data/register-deferred.json gets no register plan, others keep it', async () => {
+  const { REGISTER_DEFERRED } = await import('../scripts/curriculum/brief.mjs');
+  for (const id of Object.keys(REGISTER_DEFERRED)) {
+    assert.ok(REGISTER_DEFERRED[id].length > 20, `${id}: deferral needs a recorded reason`);
+    if (COURSES[id]) for (const g of Object.values(gapsFor(COURSES[id], id))) assert.equal(g.need.register, false, id);
+  }
+});

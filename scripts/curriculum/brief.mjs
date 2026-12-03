@@ -20,6 +20,10 @@ const MENU = {
   C2: ['Literary and journalistic style', 'Dialect, variety and historical layers of the language', 'Humour, wordplay and allusion', 'Specialist registers (law, science, administration)', 'Rhetoric and public speaking', 'Mediation between registers and audiences'],
 };
 
+// courses whose corpus shows no register contrast: the register requirement is deferred (the register cell stays open
+// in the matrix) until a source with attested formal/informal forms is acquired; reasons in data/register-deferred.json
+const DEFER_PATH = new URL('data/register-deferred.json', root);
+export const REGISTER_DEFERRED = existsSync(DEFER_PATH) ? JSON.parse(readFileSync(DEFER_PATH, 'utf8')) : {};
 export const REGISTER_RX = /formal|informal|polite|honorific|register|respect|academic|professional|business|official/i;
 
 export function gapsFor(course, id) {
@@ -37,7 +41,7 @@ export function gapsFor(course, id) {
     // explicit register instruction (formal/informal/professional address) from A2 (scripts/report/registry.mjs)
     const writing = (course.writing || []).filter(w => levelOf(w) === L && w.model).length;
     const register = L !== 'A1' && [...authored.filter(u => u.level === L).map(u => `${u.title} ${(u.can || []).join(' ')}`), ...course.grammar.filter(g => levelOf(g) === L).map(g => g.title || '')].some(t => REGISTER_RX.test(t));
-    out[L] = { have: { units, grammar, rolePlays, texts, writing }, need: { units: Math.max(0, nu - units), grammar: Math.max(0, ng - grammar), rolePlay: rolePlays === 0, text: texts === 0, writing: writing === 0, register: L !== 'A1' && !register } };
+    out[L] = { have: { units, grammar, rolePlays, texts, writing }, need: { units: Math.max(0, nu - units), grammar: Math.max(0, ng - grammar), rolePlay: rolePlays === 0, text: texts === 0, writing: writing === 0, register: L !== 'A1' && !register && !REGISTER_DEFERRED[id] } };
   }
   return out;
 }
