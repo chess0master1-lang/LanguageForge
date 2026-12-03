@@ -3,26 +3,27 @@
 Read this first in every session, after docs/MISSION.md. It says exactly where work stands and what to do next.
 Update it whenever a batch finishes or a session may end.
 
-## State (3 December 2026)
+## State (3 December 2026, later)
 
-- Registry: 1,108+ model-assisted units; 0 human-validated. Matrix (languages covering the cell; A1 register is
-  covered by design): culture A1–C1 114/122/126/120/109, register A2–C1 74/16/5/0 (the weakest cells), listening
-  A1–B1 23/26/24, pronunciation C1 57. Re-run the registry after each install batch (figures above predate ~35 sets).
-- Culture gate (culture_attest.mjs): verbatim quotes, fidelity, and (new) a register unit must quote the source on
-  address/politeness/titles; 11 mislabelled register units were relabelled culture. Briefs now spread register A2–C1.
-- 141 languages have culture units (data/culture-units). Skipped for no usable source: san shi ber br min nah nv haw
-  hmn ts tt ug zgh abk ava ba bo bua csb yua zza sgs xal yi arg ban bjn fon lad mni (country-wide text only, or none). Thin corpora (no cell blocks): gcf mfe jam nv hil to tet hmn.
+- Matrix (languages covering the cell; A1 register covered by design): culture A1–C1 146/155/163/155/130; register
+  A2–C1 94/59/47/38 (was 74/16/5/0); writing A1–C1 109/111/159/156/127; listening A1–B1 23/26/24 (Tatoeba audio is
+  fully used: 28 languages; more needs Common Voice, owner blocker); pronunciation C1 57 (IPA covered only the top
+  3,000 words; re-extraction to 8,000 with the lang_code bug fixed is running → C:/Users/chess/LanguageForge-data/ipa-8k,
+  then copy over .../ipa and rerun scripts/curriculum/build_prosody.mjs).
+- Gates: culture_attest requires register quotes on address/politeness, reads swapped sign-table rows as their target,
+  and --merge appends new units (register pass); data/register-deferred.json defers register for corpora without a
+  register contrast (tpi fy yue ckb sn).
+- ~170 languages have culture units. No usable culture source: san shi ber br min nah nv haw hmn ts tt ug zgh abk ava
+  ba bo bua csb yua zza sgs xal yi arg ban bjn fon lad mni (Bashkir set removed: it taught Russian customs).
+  Thin corpora (no cell blocks): gcf mfe jam nv hil to tet hmn afb haw aeb apd ars acw; yue/ckb need transliteration.
 
-## In flight (3 December 2026)
+## In flight (3 December 2026, later)
 
 Scratch root S = C:/Users/chess/AppData/Local/Temp/claude/0b418fb2f1290b1f/eaeb4de2-2b37-4085-8632-3218f9187427/scratchpad
-- Cell-gap blocks: briefs S/factory2/<id> (order S/cells-ids.txt). Agents: wo rw br mi gn · haw gd mt ary aeb ·
-  afb acm apd ars acw. Done through nso/sm. Install: `node scripts/curriculum/attest.mjs <id> S/factory2/<id>/sections.json --install --block auto`.
-- Culture: agents yo yue zgh zu abk · arq ava ay bar bem · bis bo bua cbk cha · crk csb div dyu dz. Remaining queue
-  S/culture-rest.txt (skip apc-*, index, _failures, _skipped; yi arg ban bjn have no source text). Install:
-  `node scripts/curriculum/culture_attest.mjs <id> S/culture/<id>/culture.json --install`.
-- Then a register pass B1–C1 for languages whose source has register content (phrasebook register: 40 languages).
-- IPA source for `build_prosody.mjs` kept outside the repo: C:/Users/chess/LanguageForge-data/ipa.
+- Cell-gap blocks: briefs S/factory2/<id>, order S/cells-ids.txt; agents ug lo tk su lb · yi lat eo as or; next after
+  or: km mg si mn tt ky kmr ga eu cy … Install: `node scripts/curriculum/attest.mjs <id> S/factory2/<id>/sections.json --install --block auto`.
+- Register pass done for 85 languages (S/regpass). Culture queue S/culture-rest.txt is exhausted except minority-in-
+  country sources (skip).
 
 ## Next actions, in order
 

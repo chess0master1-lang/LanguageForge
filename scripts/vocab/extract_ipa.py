@@ -1,14 +1,15 @@
 """IPA transcriptions (and Commons audio file names) for every course's core words, from kaikki's raw Wiktionary dump.
 
-Usage: python -I scripts/vocab/extract_ipa.py <courses.json> <out_dir>
+Usage: python -I scripts/vocab/extract_ipa.py <courses.json> <out_dir> [top_n=8000]
 One stream over https://kaikki.org/dictionary/raw-wiktextract-data.jsonl.gz. For each course language, every entry whose
 headword is a core or taught word contributes its `sounds` (IPA strings with their tags, e.g. UK/US, and any Commons
 audio file name). Output: <out_dir>/<id>.jsonl lines {"w", "ipa": [[ipa, tags], …], "audio": [file names]}.
 Licence CC BY-SA 4.0 / GFDL. Used by scripts/curriculum/build_sounds.py for the “Sounds” reference unit.
 """
-import gzip, json, os, ssl, sys, urllib.request
+import gzip, json, os, re, ssl, sys, urllib.request
 
 COURSES, OUT = sys.argv[1], sys.argv[2]
+TOP = int(sys.argv[3]) if len(sys.argv) > 3 else 8000   # frequency ranks covered: 8,000 reaches the C1 band
 URL = 'https://kaikki.org/dictionary/raw-wiktextract-data.jsonl.gz'
 CODE = {'lat': 'la', 'san': 'sa', 'fao': 'fo', 'ina': 'ia', 'ido': 'io', 'ile': 'ie', 'nno': 'nn', 'hr': 'sh', 'sr': 'sh', 'bos': 'sh',
         'hmn': 'mww', 'nah': 'nhn', 'grc': 'grc', 'arb': 'ar', 'zh': 'zh', 'yue': 'yue'}
@@ -17,10 +18,13 @@ want, code_to = {}, {}
 for c in courses:
     cid = c['id']
     vp = f'data/vocab/{cid}.json'
-    words = {r[0] for r in json.load(open(vp, encoding='utf-8'))['words'][:3000]} if os.path.exists(vp) else set()
+    data = json.load(open(vp, encoding='utf-8')) if os.path.exists(vp) else {}
+    rows = data.get('words', []) if isinstance(data, dict) else []
+    words = {r[0] for r in rows[:TOP] if isinstance(r, list) and r}
     words |= set(c.get('known', []))
     want[cid] = words
     code_to.setdefault(CODE.get(cid, cid), []).append(cid)
+WANT, LC = {c.encode() for c in code_to}, re.compile(rb'"lang_code": "([^"]+)"')
 os.makedirs(OUT, exist_ok=True)
 files = {cid: open(os.path.join(OUT, cid + '.jsonl'), 'w', encoding='utf-8') for cid in want}
 seen = {cid: set() for cid in want}
@@ -31,11 +35,12 @@ with urllib.request.urlopen(req, context=ssl.create_default_context(), timeout=9
         n += 1
         if n % 1000000 == 0: print(n, kept, flush=True)
         if b'"sounds"' not in raw or b'"lang_code": "' not in raw: continue
-        i = raw.find(b'"lang_code": "') + 14
-        targets = code_to.get(raw[i: raw.find(b'"', i)].decode('utf-8', 'ignore'))
-        if not targets: continue
+        # the entry's own lang_code, not the first one in the line (translations and descendants carry theirs too)
+        if not WANT.intersection(LC.findall(raw)): continue
         try: e = json.loads(raw)
         except ValueError: continue
+        targets = code_to.get(e.get('lang_code', ''))
+        if not targets: continue
         w = e.get('word', '')
         ipa = [[s['ipa'], [t for t in s.get('tags', []) if t not in ('IPA',)]] for s in e.get('sounds', []) if s.get('ipa')]
         audio = [s['audio'] for s in e.get('sounds', []) if s.get('audio')]
