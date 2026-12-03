@@ -370,7 +370,39 @@ export const EXT_ADV_WO_2 = advBlock('wo', 37, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are writing a news announcement that Beijing will host the opening and closing ceremonies of the games, with the place as subject.",
+    "criteria": [
+     "Puts the place first as the subject",
+     "Uses the announcement future form after the subject"
+    ],
+    "model": [
+     "Pékin dina dalal feet ubbité bi ak tëjbi, dina dalal itam jongaante indoor ice.",
+     "Beijing will host the opening and closing ceremonies and the indoor ice events."
+    ],
+    "evidence": [
+     "Pékin dina dalal feet ubbité bi ak tëjbi, dina dalal itam jongaante indoor ice.",
+     "Beijing will host the opening and closing ceremonies and the indoor ice events."
+    ]
+   },
+   {
+    "prompt": "You are writing an official notice that the results of the analysis will be posted on a public website by the people responsible.",
+    "criteria": [
+     "Uses the announcement future form for a group",
+     "Says the results will be posted publicly"
+    ],
+    "model": [
+     "Faram facce ci lu tukke ci pexe yi dinañu ko siixal ci dalub web askan wi.",
+     "The result of plotting analysis will be posted to a public website."
+    ],
+    "evidence": [
+     "Faram facce ci lu tukke ci pexe yi dinañu ko siixal ci dalub web askan wi.",
+     "The result of plotting analysis will be posted to a public website."
+    ]
+   }
+  ]
  },
  {
   "level": "B1",
@@ -551,7 +583,39 @@ export const EXT_ADV_WO_2 = advBlock('wo', 37, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are writing a guidebook sentence telling the reader that in all cases they must book by phone directly with the airline.",
+    "criteria": [
+     "Uses the written-advice phrase for you must",
+     "Mentions booking by phone with the airline"
+    ],
+    "model": [
+     "Ak lu meenti xéw, danga wara jap palas ci ropalaan bi ak téléfon.",
+     "In all cases, you must book by phone directly with the airline."
+    ],
+    "evidence": [
+     "Ak lu meenti xéw, danga wara jap palas ci ropalaan bi ak téléfon.",
+     "In all cases, you must book by phone directly with the airline."
+    ]
+   },
+   {
+    "prompt": "You are writing a guidebook sentence advising the reader to take advice from authorities, obey all signs and heed safety warnings, with short written commands.",
+    "criteria": [
+     "Uses short written commands ending in -l",
+     "Includes taking advice and obeying signs"
+    ],
+    "model": [
+     "Ba léegi, jëllël digal njiit yin, nangul bepp gindikaay, ak bàyyil xel ci yëgle yu am kaaraange.",
+     "Still, take advice from authorities, obey all signs, and pay close attention to safety warnings."
+    ],
+    "evidence": [
+     "Ba léegi, jëllël digal njiit yin, nangul bepp gindikaay, ak bàyyil xel ci yëgle yu am kaaraange.",
+     "Still, take advice from authorities, obey all signs, and pay close attention to safety warnings."
+    ]
+   }
+  ]
  },
  {
   "level": "B2",
@@ -727,7 +791,39 @@ export const EXT_ADV_WO_2 = advBlock('wo', 37, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are writing a news report quoting Mr Costello on nuclear power, naming him with his title before the name.",
+    "criteria": [
+     "Puts the title before the name",
+     "Follows the name with the reporting verb"
+    ],
+    "model": [
+     "Sëñ Costelloo wax na ni su defar puwaar nikeleyeer nekkee lu baax ci koom-koom bi, Ostaraali war na wey diko jëfandikoo.",
+     "Mr Costello said that when nuclear power generation becomes economically viable, Australia should pursue its use."
+    ],
+    "evidence": [
+     "Sëñ Costelloo wax na ni su defar puwaar nikeleyeer nekkee lu baax ci koom-koom bi, Ostaraali war na wey diko jëfandikoo.",
+     "Mr Costello said that when nuclear power generation becomes economically viable, Australia should pursue its use."
+    ]
+   },
+   {
+    "prompt": "You are explaining to a newcomer how coworkers address each other in a business setting.",
+    "criteria": [
+     "Mentions family names or job titles",
+     "Does not mention given names"
+    ],
+    "model": [
+     "West moy yere liggéeykay bignuy gena jefandiko, ci sen biir, nàttangoo yi dagnuy woote ci seen sànt wala ci sen turu liggéey.",
+     "Suits are standard business attire, and coworkers call each other by their family names or by job titles."
+    ],
+    "evidence": [
+     "West moy yere liggéeykay bignuy gena jefandiko, ci sen biir, nàttangoo yi dagnuy woote ci seen sànt wala ci sen turu liggéey.",
+     "Suits are standard business attire, and coworkers call each other by their family names or by job titles."
+    ]
+   }
+  ]
  },
  {
   "level": "C1",

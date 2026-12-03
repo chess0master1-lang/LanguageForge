@@ -225,7 +225,39 @@ export const EXT_ADV_TI_2 = advBlock('ti', 32, [
     "ብኽብረትካ ቅሩብ ተጸበ። ብኽብረትካ በቲ ሳዕስዒት ተዘናጋዕ። ብኽብረትካ ብዛዕባኡ ከምዝፈልጥ ግበረኒ። እታ ኣውቶቡስ ጠሪሳ ደው ክሳዕ እትብል፡ በጃኹም ኮፍ በሉ።",
     "The model keeps every request polite, using ብኽብረትካ for one man and በጃኹም for a group."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are asking one man you do not know well to wait a moment. Make it a polite request.",
+    "criteria": [
+     "Opens with the polite word for please ending in the man's -ካ",
+     "Asks him to wait a minute"
+    ],
+    "model": [
+     "ብኽብረትካ ቅሩብ ተጸበ።",
+     "Please wait a minute."
+    ],
+    "evidence": [
+     "ብኽብረትካ ቅሩብ ተጸበ።",
+     "Please wait a minute."
+    ]
+   },
+   {
+    "prompt": "You are on a bus and asking several passengers to stay seated until it stops.",
+    "criteria": [
+     "Uses the plural polite word for please",
+     "Uses a plural command to remain seated"
+    ],
+    "model": [
+     "እታ ኣውቶቡስ ጠሪሳ ደው ክሳዕ እትብል፡ በጃኹም ኮፍ በሉ።",
+     "Please remain seated until the bus stops completely."
+    ],
+    "evidence": [
+     "እታ ኣውቶቡስ ጠሪሳ ደው ክሳዕ እትብል፡ በጃኹም ኮፍ በሉ።",
+     "Please remain seated until the bus stops completely."
+    ]
+   }
+  ]
  },
  {
   "level": "B1",
@@ -428,7 +460,39 @@ export const EXT_ADV_TI_2 = advBlock('ti', 32, [
     "መምህረይ፡ ሚስ ሊ እያ። ንኽብሪ ኣቶ ስሚዝ ድማ ናይ ምፍናው በዓል ተኻዪዱ። ኣቶ ብሮክ፡ ቅኑዕ ሰብ ይመስል። ዳን ሓድሽ ሓሳብ ኣምጺኡ።",
     "The model uses titles for the teacher and the two men and a bare name for the friend."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are telling a friend about a farewell party held for a man called Smith, speaking respectfully about him.",
+    "criteria": [
+     "Uses the title for Mr before the name",
+     "Says the party was in his honour"
+    ],
+    "model": [
+     "ንኽብሪ ኣቶ ስሚዝ ድማ ናይ ምፍናው በዓል ተኻዪዱ።",
+     "A farewell party was held in honor of Mr Smith."
+    ],
+    "evidence": [
+     "ንኽብሪ ኣቶ ስሚዝ ድማ ናይ ምፍናው በዓል ተኻዪዱ።",
+     "A farewell party was held in honor of Mr Smith."
+    ]
+   },
+   {
+    "prompt": "You are mentioning to a friend that your close friend Dan has come up with a new idea; use the ordinary way of naming someone close.",
+    "criteria": [
+     "Names the person with no title",
+     "Says he came up with a new idea"
+    ],
+    "model": [
+     "ዳን ሓድሽ ሓሳብ ኣምጺኡ።",
+     "Dan came up with a new idea."
+    ],
+    "evidence": [
+     "ዳን ሓድሽ ሓሳብ ኣምጺኡ።",
+     "Dan came up with a new idea."
+    ]
+   }
+  ]
  },
  {
   "level": "B2",
@@ -671,7 +735,39 @@ export const EXT_ADV_TI_2 = advBlock('ti', 32, [
     "ብመሰረት ኤጀንሲ ኒዩክለር ጃፓን ራድዮኣክቲቭ ሲስየምን ኣዮዲንን ኣብቲ ፋብሪካ ከምዘለው ተረጋጊፁ። እቲ መንግስቲ ቀረጽ ክውስኽ ምዃኑ ኣዋጅ ኣቕሪቡ። ኦፍ፡ ቀሪቡ ነይሩ። ሂወት ከምዚ እዩ።",
     "The model reports formally with named sources, then ends with two short informal reactions."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are writing a formal news report that the Japan nuclear agency identified radioactive substances at a plant; give the source of the news.",
+    "criteria": [
+     "Opens with the formal phrase for according to",
+     "Names the agency as the source"
+    ],
+    "model": [
+     "ብመሰረት ኤጀንሲ ኒዩክለር ጃፓን ራድዮኣክቲቭ ሲስየምን ኣዮዲንን ኣብቲ ፋብሪካ ከምዘለው ተረጋጊፁ።",
+     "According to Japan's nuclear agency, radioactive caesium and iodine has been identified at the plant."
+    ],
+    "evidence": [
+     "ብመሰረት ኤጀንሲ ኒዩክለር ጃፓን ራድዮኣክቲቭ ሲስየምን ኣዮዲንን ኣብቲ ፋብሪካ ከምዘለው ተረጋጊፁ።",
+     "According to Japan's nuclear agency, radioactive caesium and iodine has been identified at the plant."
+    ]
+   },
+   {
+    "prompt": "A friend nearly missed a bus and you react casually to say that it was close.",
+    "criteria": [
+     "Uses a short informal reaction",
+     "Gives no source for the news"
+    ],
+    "model": [
+     "ኦፍ፡ ቀሪቡ ነይሩ።",
+     "Whew, that was close."
+    ],
+    "evidence": [
+     "ኦፍ፡ ቀሪቡ ነይሩ።",
+     "Whew, that was close."
+    ]
+   }
+  ]
  },
  {
   "level": "C1",

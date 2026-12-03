@@ -376,7 +376,39 @@ export const EXT_ADV_SS_2 = advBlock('ss', 36, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are warning a single visitor directly that small-town bars here are not always good places to hang out.",
+    "criteria": [
+     "Opens with a bare warning command",
+     "Speaks directly to the reader about the bars"
+    ],
+    "model": [
+     "Caphela: tindzawo tetjwala letincane lapha atisikahle kumuntfu losivakashi kutsi acitse sikhatsi khona.",
+     "Beware: small-town bars here are not always good places for the out-of-state visitor to hang out."
+    ],
+    "evidence": [
+     "Caphela: tindzawo tetjwala letincane lapha atisikahle kumuntfu losivakashi kutsi acitse sikhatsi khona.",
+     "Beware: small-town bars here are not always good places for the out-of-state visitor to hang out."
+    ]
+   },
+   {
+    "prompt": "You are writing a formal notice that urges travellers to be aware of the risk of severe weather affecting their area.",
+    "criteria": [
+     "Makes the travellers the subject rather than addressing a single you",
+     "Uses the formal word for are urged"
+    ],
+    "model": [
+     "Tivakashi tikhutsatwa kakhulu kutsi tinake bungoti besimo selitulu lesishubile lesitsintsa lendzawo yekuvakasha ngoba singaphatamisa emalungiselelo eluvakasho.",
+     "Travellers are strongly advised to be aware of any risk of severe weather affecting their area as they may affect any travel plans."
+    ],
+    "evidence": [
+     "Tivakashi tikhutsatwa kakhulu kutsi tinake bungoti besimo selitulu lesishubile lesitsintsa lendzawo yekuvakasha ngoba singaphatamisa emalungiselelo eluvakasho.",
+     "Travellers are strongly advised to be aware of any risk of severe weather affecting their area as they may affect any travel plans."
+    ]
+   }
+  ]
  },
  {
   "level": "B1",
@@ -567,7 +599,39 @@ export const EXT_ADV_SS_2 = advBlock('ss', 36, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are writing a formal report that a memorial event was scheduled for a later date and you end by giving the source as the authorities.",
+    "criteria": [
+     "Ends the statement with the source phrase meaning according to",
+     "Names the authorities as the source"
+    ],
+    "model": [
+     "Umbutsano lohleliwe wesikhumbuto bowuhlelelwe lilanga leliseta, ngekusho kwetiphatsimandla.",
+     "A formal anniversary event was scheduled for a later date, officials said."
+    ],
+    "evidence": [
+     "Umbutsano lohleliwe wesikhumbuto bowuhlelelwe lilanga leliseta, ngekusho kwetiphatsimandla.",
+     "A formal anniversary event was scheduled for a later date, officials said."
+    ]
+   },
+   {
+    "prompt": "You are giving a plain report that police said the body appeared to have been there for about a day.",
+    "criteria": [
+     "Just says who spoke, with no formal source phrase",
+     "Reports what the police said"
+    ],
+    "model": [
+     "Emaphoyisa atsi lomtimba kubonakala shengatsi bowulapho cishe lilanga linye.",
+     "Police said that the body appeared to have been there for about a day."
+    ],
+    "evidence": [
+     "Emaphoyisa atsi lomtimba kubonakala shengatsi bowulapho cishe lilanga linye.",
+     "Police said that the body appeared to have been there for about a day."
+    ]
+   }
+  ]
  },
  {
   "level": "B2",

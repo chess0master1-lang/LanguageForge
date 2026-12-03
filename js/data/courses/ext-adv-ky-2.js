@@ -416,7 +416,39 @@ export const EXT_ADV_KY_2 = advBlock('ky', 32, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are at an airport and ask an older stranger when they will travel to Germany.",
+    "criteria": [
+     "Uses the polite verb ending -сыз",
+     "Does not use -сың"
+    ],
+    "model": [
+     "Германияга качан барасыз?",
+     "When will you go to Germany?"
+    ],
+    "evidence": [
+     "Германияга качан барасыз?",
+     "When will you go to Germany?"
+    ]
+   },
+   {
+    "prompt": "You ask your close friend, a classmate, whether they have a house.",
+    "criteria": [
+     "Uses сенин and the informal ending -үң",
+     "Does not use сиздин or -үңүз"
+    ],
+    "model": [
+     "Сенин үйүң барбы?",
+     "Do you have a house?"
+    ],
+    "evidence": [
+     "Сенин үйүң барбы?",
+     "Do you have a house?"
+    ]
+   }
+  ]
  },
  {
   "level": "B1",
@@ -625,7 +657,39 @@ export const EXT_ADV_KY_2 = advBlock('ky', 32, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are a travel agent writing advice to a customer you do not know, telling them they must book by phone.",
+    "criteria": [
+     "Uses the polite ending -уңуз with керек",
+     "Does not use the informal -уң"
+    ],
+    "model": [
+     "Сиз орун ээлеп коюшуңуз керек.",
+     "You must book a seat."
+    ],
+    "evidence": [
+     "Сиз орун ээлеп коюшуңуз керек.",
+     "You must book a seat."
+    ]
+   },
+   {
+    "prompt": "You tell your younger brother that he has to wake up early tomorrow morning.",
+    "criteria": [
+     "Uses the informal ending -уң with керек",
+     "Does not use -уңуз"
+    ],
+    "model": [
+     "Эртең менен эрте ойгонушуң керек.",
+     "You have to wake up early tomorrow morning."
+    ],
+    "evidence": [
+     "Эртең менен эрте ойгонушуң керек.",
+     "You have to wake up early tomorrow morning."
+    ]
+   }
+  ]
  },
  {
   "level": "C1",

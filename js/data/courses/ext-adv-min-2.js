@@ -192,7 +192,39 @@ export const EXT_ADV_MIN_2 = advBlock('min', 32, [
     "Ang talaik pai karajo. maaf bana yo. Den sangko ang sedang flu. Buliah ndak wak bukak jendela?",
     "The model uses ang and den between friends, apologises with maaf, and ends with a polite question."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "A close colleague of your own age arrives late again. Make a friendly remark to them that they were late.",
+    "criteria": [
+     "Addresses the colleague with the informal word for you",
+     "Says they were late for work"
+    ],
+    "model": [
+     "Ang talaik pai karajo.",
+     "You were late for work."
+    ],
+    "evidence": [
+     "Ang talaik pai karajo.",
+     "You were late for work."
+    ]
+   },
+   {
+    "prompt": "You are writing a guide for visitors you do not know, warning them they will get wet at the waterfall bridge and trails.",
+    "criteria": [
+     "Addresses the reader with the polite pronoun rather than the informal one",
+     "Says the reader is guaranteed to get wet"
+    ],
+    "model": [
+     "Dunsanak dijamin akan basah jikok manyubarangi jambatan atau bajalan di sapanjang jalan nan bakelok-kelok di dakek aia tajun.",
+     "You are guaranteed to get wet if you cross the bridge or walk along the trails winding near the Falls."
+    ],
+    "evidence": [
+     "Dunsanak dijamin akan basah jikok manyubarangi jambatan atau bajalan di sapanjang jalan nan bakelok-kelok di dakek aia tajun.",
+     "You are guaranteed to get wet if you cross the bridge or walk along the trails winding near the Falls."
+    ]
+   }
+  ]
  },
  {
   "level": "B1",
@@ -387,7 +419,39 @@ export const EXT_ADV_MIN_2 = advBlock('min', 32, [
     "Acara ulang taun rasmi dijadwalan untuak tanggal barikuiknyo, kecek patugeh. Ang ko sedang bagarah ato serius katiko mangecek an ko? Sabananyo.",
     "The model puts the official source at the end of a formal sentence and then switches to a direct question to a friend."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "A friend has just said something startling. Ask them directly whether they are joking or serious.",
+    "criteria": [
+     "Addresses the friend with the informal word for you",
+     "Asks joking or serious in one question"
+    ],
+    "model": [
+     "Ang ko sedang bagarah ato serius katiko mangecek an ko?",
+     "Are you joking or are you serious when you say this?"
+    ],
+    "evidence": [
+     "Ang ko sedang bagarah ato serius katiko mangecek an ko?",
+     "Are you joking or are you serious when you say this?"
+    ]
+   },
+   {
+    "prompt": "You are writing an official news report that an anniversary event has been scheduled for a later date, and you name the source at the end.",
+    "criteria": [
+     "Uses the formal word for the event",
+     "Ends by naming the speaker with the reporting word"
+    ],
+    "model": [
+     "Acara ulang taun rasmi dijadwalan untuak tanggal barikuiknyo, kecek patugeh.",
+     "A formal anniversary event was scheduled for a later date, officials said."
+    ],
+    "evidence": [
+     "Acara ulang taun rasmi dijadwalan untuak tanggal barikuiknyo, kecek patugeh.",
+     "A formal anniversary event was scheduled for a later date, officials said."
+    ]
+   }
+  ]
  },
  {
   "level": "B2",
@@ -620,7 +684,39 @@ export const EXT_ADV_MIN_2 = advBlock('min', 32, [
     "Sabab kamatiannyo diumuman dek kanker saluran ampadu intrahepatik. Plu buruang, atau labiah sahnyo avian influenza, bisa manular ka buruang jo mamalia. Awak hanyo bisa mangiro-ngiro ka jadi apo papan ketik ko jikok tibo sasuatu nan labih baru.",
     "The model keeps an impersonal tone: a di- announcement, a formal rewording, and a general awak remark."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are writing a formal article and want to give the technical name of bird flu right after the everyday name.",
+    "criteria": [
+     "Gives the plain term first",
+     "Introduces the formal name with the formal restatement phrase"
+    ],
+    "model": [
+     "Plu buruang, atau labiah sahnyo avian influenza, bisa manular ka buruang jo mamalia.",
+     "Bird flu, or more formally avian influenza, can infect both birds and mammals."
+    ],
+    "evidence": [
+     "Plu buruang, atau labiah sahnyo avian influenza, bisa manular ka buruang jo mamalia.",
+     "Bird flu, or more formally avian influenza, can infect both birds and mammals."
+    ]
+   },
+   {
+    "prompt": "In a formal piece of writing, say impersonally that people in general can only wonder what the keyboard will become.",
+    "criteria": [
+     "Uses the impersonal word for one or people in general",
+     "Does not address the reader directly"
+    ],
+    "model": [
+     "Awak hanyo bisa mangiro-ngiro ka jadi apo papan ketik ko jikok tibo sasuatu nan labih baru.",
+     "One can only wonder what the keyboard will become when something newer comes along."
+    ],
+    "evidence": [
+     "Awak hanyo bisa mangiro-ngiro ka jadi apo papan ketik ko jikok tibo sasuatu nan labih baru.",
+     "One can only wonder what the keyboard will become when something newer comes along."
+    ]
+   }
+  ]
  },
  {
   "level": "C1",
@@ -854,6 +950,38 @@ export const EXT_ADV_MIN_2 = advBlock('min', 32, [
     "Tolong diingek karano dunsanak mangunjuangi pandan pakuburan massal, baitu juo jo situs nan maimpun jumlah populasi dunia nan hampia indak tahituang. Dalam satiok situasi, dunsanak paralu mamasan malalui talepon langsuang ka maskapai. Biasonyo surek izin harus dipasan talabiah daulu. Dunsanak mungkin mambutuhannyo kalau nio bamalam di Sirena.",
     "The model opens politely with tolong, states an obligation, then hedges with mungkin, addressing dunsanak throughout."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are writing courteous travel advice to a reader you do not know, asking them to bear in mind that they are visiting a mass grave site.",
+    "criteria": [
+     "Opens with the polite request word",
+     "Addresses the reader with the polite pronoun"
+    ],
+    "model": [
+     "Tolong diingek karano dunsanak mangunjuangi pandan pakuburan massal, baitu juo jo situs nan maimpun jumlah populasi dunia nan hampia indak tahituang.",
+     "Please remember that you are essentially visiting a mass grave site, as well as a site that has an almost incalculable meaning to a significant portion of the world's population."
+    ],
+    "evidence": [
+     "Tolong diingek karano dunsanak mangunjuangi pandan pakuburan massal, baitu juo jo situs nan maimpun jumlah populasi dunia nan hampia indak tahituang.",
+     "Please remember that you are essentially visiting a mass grave site, as well as a site that has an almost incalculable meaning to a significant portion of the world's population."
+    ]
+   },
+   {
+    "prompt": "In formal travel advice to the reader, state that in every case they must book by phone directly with the airline.",
+    "criteria": [
+     "Addresses the reader with the polite pronoun",
+     "States the obligation with the formal word for must"
+    ],
+    "model": [
+     "Dalam satiok situasi, dunsanak paralu mamasan malalui talepon langsuang ka maskapai.",
+     "In all cases, you must book by phone directly with the airline."
+    ],
+    "evidence": [
+     "Dalam satiok situasi, dunsanak paralu mamasan malalui talepon langsuang ka maskapai.",
+     "In all cases, you must book by phone directly with the airline."
+    ]
+   }
+  ]
  }
 ]);

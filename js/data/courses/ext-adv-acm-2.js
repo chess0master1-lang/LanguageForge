@@ -658,7 +658,41 @@ export const EXT_ADV_ACM_2 = advBlock('acm', 31, [
     "واجهت مشاكل هوايه بالرحلة. غالباً ما تصير مشاكل بالرحلة. والعديد من الناس يتأخرون أحياناً. وأنا همين تأخرت.",
     "The model uses هوايه for many in the first sentence and العديد for many people, and closes with همين for also."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are talking with a neighbour and say, in everyday speech, that the pencil was a good friend to many people when it came out.",
+    "criteria": [
+     "Uses هواية for many",
+     "Says it was a good friend to many people",
+     "Does not use العديد"
+    ],
+    "model": [
+     "وبعدين، كان القلم الرصاص صديق جيد لهواية من الناس لمن ظهر.",
+     "Thus, the pencil was a good friend to many people when it came out."
+    ],
+    "evidence": [
+     "وبعدين، كان القلم الرصاص صديق جيد لهواية من الناس لمن ظهر.",
+     "Thus, the pencil was a good friend to many people when it came out."
+    ]
+   },
+   {
+    "prompt": "You are writing a news feature saying that travelling to Walt Disney World is a major pilgrimage for many American families.",
+    "criteria": [
+     "Uses العديد for many",
+     "Follows it with من and a plural noun",
+     "Does not use هواية"
+    ],
+    "model": [
+     "يعد السفر إلى عالم والت ديزني رحلة رئيسية مقدسة للعديد من العائلات الأمريكية.",
+     "Traveling to Walt Disney World represents a major pilgrimage for many American families."
+    ],
+    "evidence": [
+     "يعد السفر إلى عالم والت ديزني رحلة رئيسية مقدسة للعديد من العائلات الأمريكية.",
+     "Traveling to Walt Disney World represents a major pilgrimage for many American families."
+    ]
+   }
+  ]
  },
  {
   "level": "B1",
@@ -851,7 +885,41 @@ export const EXT_ADV_ACM_2 = advBlock('acm', 31, [
     }
    ]
   },
-  "writing": null
+  "writing": null,
+  "situations": [
+   {
+    "prompt": "You are telling a friend over tea, in everyday speech, that the police said they suspect a militant of responsibility for the attack.",
+    "criteria": [
+     "Uses كَال with a feminine ending for police",
+     "Joins the report with إن plus a pronoun",
+     "Does not use صرح"
+    ],
+    "model": [
+     "وكَالت الشرطة إنها تشتبه بمسؤولية أحد مقاتلي داعش عن الهجوم.",
+     "Police said they suspect an alleged Daesh (ISIL) militant of responsibility for the attack."
+    ],
+    "evidence": [
+     "وكَالت الشرطة إنها تشتبه بمسؤولية أحد مقاتلي داعش عن الهجوم.",
+     "Police said they suspect an alleged Daesh (ISIL) militant of responsibility for the attack."
+    ]
+   },
+   {
+    "prompt": "You are writing an official news report: the emergency management office stated that no damage was reported in the nation.",
+    "criteria": [
+     "Uses صرح for stated",
+     "Joins the report with أن",
+     "Does not use كَال"
+    ],
+    "model": [
+     "صرح مكتب إدارة الطوارئ بشمال ماريانا أنه ما تم الإبلاغ عن أي أضرار بالبلاد.",
+     "The Northern Marianas emergency management office said that there were no damages reported in the nation."
+    ],
+    "evidence": [
+     "صرح مكتب إدارة الطوارئ بشمال ماريانا أنه ما تم الإبلاغ عن أي أضرار بالبلاد.",
+     "The Northern Marianas emergency management office said that there were no damages reported in the nation."
+    ]
+   }
+  ]
  },
  {
   "level": "B2",
@@ -1043,6 +1111,40 @@ export const EXT_ADV_ACM_2 = advBlock('acm', 31, [
     }
    ]
   },
-  "writing": null
+  "writing": null,
+  "situations": [
+   {
+    "prompt": "You are retelling something in speech and want to open a sentence with despite that, noting that eighty percent of goods were taxed through tariffs.",
+    "criteria": [
+     "Opens with وبالرغم من هالشي",
+     "Does not use ذلك",
+     "Mentions the tariffs on goods"
+    ],
+    "model": [
+     "وبالرغم من هالشي، تُفرض ضرائب على ثمانين بالمية من صادرتنا من البضائع عبر تعريفات جمركية بدول أمريكا الوسطى.",
+     "Yet eighty percent of our goods were taxed through tariffs in Central American countries."
+    ],
+    "evidence": [
+     "وبالرغم من هالشي، تُفرض ضرائب على ثمانين بالمية من صادرتنا من البضائع عبر تعريفات جمركية بدول أمريكا الوسطى.",
+     "Yet eighty percent of our goods were taxed through tariffs in Central American countries."
+    ]
+   },
+   {
+    "prompt": "You are writing a formal report and open a sentence with despite that, noting that Spanish is widely used in public transport.",
+    "criteria": [
+     "Opens with وبالرغم من ذلك",
+     "Does not use هالشي",
+     "Mentions Spanish in public transport"
+    ],
+    "model": [
+     "وبالرغم من ذلك، الإسبانية شائعة الاستخدام بالمواصلات العامة ومرافق أخرى.",
+     "Yet, Spanish is also widely used in public transport and other facilities."
+    ],
+    "evidence": [
+     "وبالرغم من ذلك، الإسبانية شائعة الاستخدام بالمواصلات العامة ومرافق أخرى.",
+     "Yet, Spanish is also widely used in public transport and other facilities."
+    ]
+   }
+  ]
  }
 ]);

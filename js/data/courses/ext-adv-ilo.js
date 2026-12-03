@@ -274,7 +274,39 @@ export const EXT_ADV_ILO = advBlock('ilo', 30, [
     "Komustaka? Pangngaasim ta agan-annadka. Iserram man daydiay ridaw. Yalaannak man iti kape. Sangabaso man a danum, pangngaasim. Agyamanak unay!",
     "The model mixes pangngaasim ta with the softener man and ends politely with thanks."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are asking a stranger politely to be quiet in a library.",
+    "criteria": [
+     "Opens with the polite opener for please",
+     "Names the person who should act with the you ending"
+    ],
+    "model": [
+     "Pangngaasim ta agulimekka.",
+     "Please be quiet."
+    ],
+    "evidence": [
+     "Pangngaasim ta agulimekka.",
+     "Please be quiet."
+    ]
+   },
+   {
+    "prompt": "You are at a table and ask politely for a glass of water, using the softening word.",
+    "criteria": [
+     "Asks for the water as a noun phrase",
+     "Uses the softening word and the polite word"
+    ],
+    "model": [
+     "Sangabaso man a danum, pangngaasim.",
+     "A glass of water, please."
+    ],
+    "evidence": [
+     "Sangabaso man a danum, pangngaasim.",
+     "A glass of water, please."
+    ]
+   }
+  ]
  },
  {
   "level": "B1",

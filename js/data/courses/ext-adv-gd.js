@@ -424,7 +424,41 @@ export const EXT_ADV_GD = advBlock('gd', 41, [
     "Halò. Tha mi toilichte ur coinneachadh, a Thàmais. Tha mi ag obair ann am banca. Tha mi ag aontachadh ribh. Tha mi duilich.",
     "Uses ur and ribh consistently and keeps to short sentences quoted from the course."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You meet an elderly stranger who has just arrived at a gathering. Ask whether the stranger was there yesterday's event, in the form that shows respect.",
+    "criteria": [
+     "Uses sibh, not thu",
+     "Asks with An robh",
+     "Asks whether they were there"
+    ],
+    "model": [
+     "An robh sibh ann?",
+     "Were you there?"
+    ],
+    "evidence": [
+     "An robh sibh ann?",
+     "Were you there?"
+    ]
+   },
+   {
+    "prompt": "You are talking with a close friend and want to ask whether the friend was happy.",
+    "criteria": [
+     "Uses thu, not sibh",
+     "Asks with An robh",
+     "Asks about being happy"
+    ],
+    "model": [
+     "An robh thu toilichte?",
+     "Were you happy?"
+    ],
+    "evidence": [
+     "An robh thu toilichte?",
+     "Were you happy?"
+    ]
+   }
+  ]
  },
  {
   "level": "B1",
@@ -656,7 +690,41 @@ export const EXT_ADV_GD = advBlock('gd', 41, [
     "An urrainn dhuibh bruidhinn nas maille? Innsibh dhuinn cò às a thàining sibh. Tha mi duilich. Thalla dhachaigh.",
     "Keeps the polite forms for the group and the bare verb for the single friend."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You meet a group of visitors you do not know. Ask them where they came from by telling them to tell you.",
+    "criteria": [
+     "Uses the -ibh command form",
+     "Uses sibh in the clause about coming",
+     "Asks where they came from"
+    ],
+    "model": [
+     "Innsibh dhuinn cò às a thàining sibh.",
+     "Tell us where you came from."
+    ],
+    "evidence": [
+     "Innsibh dhuinn cò às a thàining sibh.",
+     "Tell us where you came from."
+    ]
+   },
+   {
+    "prompt": "You are talking to a stranger who speaks too fast. Politely ask whether they can talk more slowly.",
+    "criteria": [
+     "Uses dhuibh, not dhut",
+     "Asks with An urrainn",
+     "Mentions talking more slowly"
+    ],
+    "model": [
+     "An urrainn dhuibh bruidhinn nas maille?",
+     "Can you talk more slowly?"
+    ],
+    "evidence": [
+     "An urrainn dhuibh bruidhinn nas maille?",
+     "Can you talk more slowly?"
+    ]
+   }
+  ]
  },
  {
   "level": "B2",
@@ -847,7 +915,41 @@ export const EXT_ADV_GD = advBlock('gd', 41, [
     "Halò. Tha mi toilichte ur coinneachadh, a Thàmais. Tha mi ag obair ann an oifis. Tha mi ro thrang aig m' obair. Tha mi ag aontachadh ribh. Innsibh dhuinn cò às a thàining sibh.",
     "Keeps sibh forms (ur, ribh, innsibh) and uses the vocative a Thàmais."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "At your first meeting at work, you greet a new colleague called Tom in the polite professional way and say you are pleased to meet him.",
+    "criteria": [
+     "Uses ur for your",
+     "Uses the vocative a before the name",
+     "Says you are pleased to meet"
+    ],
+    "model": [
+     "Tha mi toilichte ur coinneachadh, a Thàmais.",
+     "Pleased to meet you, Tom."
+    ],
+    "evidence": [
+     "Tha mi toilichte ur coinneachadh, a Thàmais.",
+     "Pleased to meet you, Tom."
+    ]
+   },
+   {
+    "prompt": "In a business meeting, a senior colleague you do not know well makes a point. Tell the colleague you agree, in the professional register.",
+    "criteria": [
+     "Uses ribh, the polite form",
+     "Does not use riut",
+     "States agreement with Tha mi ag aontachadh"
+    ],
+    "model": [
+     "Tha mi ag aontachadh ribh.",
+     "I agree with you."
+    ],
+    "evidence": [
+     "Tha mi ag aontachadh ribh.",
+     "I agree with you."
+    ]
+   }
+  ]
  },
  {
   "level": "C1",

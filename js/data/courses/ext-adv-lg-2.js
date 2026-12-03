@@ -197,7 +197,39 @@ export const EXT_ADV_LG_2 = advBlock('lg', 32, [
     "Mbeeko kye nkubuza? Genda masso. Osobola okufumba? Kandabe. Webale buli kimu. Nzikiriza.",
     "The model opens politely, uses one bare command, asks a question and closes with thanks."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You want to ask someone a question and would like to check first that it is all right, rather than just asking.",
+    "criteria": [
+     "Asks permission with a question first",
+     "Does not use a bare command"
+    ],
+    "model": [
+     "Mbeeko kye nkubuza?",
+     "Can I ask you something?"
+    ],
+    "evidence": [
+     "Mbeeko kye nkubuza?",
+     "Can I ask you something?"
+    ]
+   },
+   {
+    "prompt": "You want to ask someone whether they are able to cook, as a gentle request rather than an order.",
+    "criteria": [
+     "Phrases the request as a question about ability",
+     "Uses the ability word with an oku- verb"
+    ],
+    "model": [
+     "Osobola okufumba?",
+     "Can you cook?"
+    ],
+    "evidence": [
+     "Osobola okufumba?",
+     "Can you cook?"
+    ]
+   }
+  ]
  },
  {
   "level": "B1",
@@ -404,7 +436,39 @@ export const EXT_ADV_LG_2 = advBlock('lg', 32, [
     "Mu buli mbeera yonna, oteekeddwa okubukinga buteerevu n'abennyonyi ng'okozesa essimu. Otekedwa okulonda enyonyi ekutambuza mu kibiina kyazo nobwegendereza. Linda akatono! Tobeera na nsonyi!",
     "The model gives two pieces of formal advice and then two short informal commands."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are writing a notice for travellers telling them that in every case they must book by phone directly with the airline.",
+    "criteria": [
+     "Uses the formal word for you must",
+     "Follows it with an oku- verb"
+    ],
+    "model": [
+     "Mu buli mbeera yonna, oteekeddwa okubukinga buteerevu n'abennyonyi ng'okozesa essimu.",
+     "In all cases, you must book by phone directly with the airline."
+    ],
+    "evidence": [
+     "Mu buli mbeera yonna, oteekeddwa okubukinga buteerevu n'abennyonyi ng'okozesa essimu.",
+     "In all cases, you must book by phone directly with the airline."
+    ]
+   },
+   {
+    "prompt": "A close friend is hesitating to speak up. Encourage them with a short direct command.",
+    "criteria": [
+     "Uses a short command with no helping verb",
+     "Uses the negative form to tell them not to be shy"
+    ],
+    "model": [
+     "Tobeera na nsonyi!",
+     "Don't be shy!"
+    ],
+    "evidence": [
+     "Tobeera na nsonyi!",
+     "Don't be shy!"
+    ]
+   }
+  ]
  },
  {
   "level": "B2",
@@ -639,7 +703,39 @@ export const EXT_ADV_LG_2 = advBlock('lg', 32, [
     "Abalwadde abamu balabika bafunye ekiwuka mu ddwaliro, omusawo Moll bwalowooza, ate nga ekitono babiri baali bakola mu ddwaliro. Enkola y'emirimu y'Abajapaani ey'obuwangwa egoberera ebitiibwa n'ebikolwa mu butongole okusinga abava Ebugwanjuba gye bamanyidde. Gwe asinga. Nkwagaliza ekisinga.",
     "The model keeps the formal sentences first, with a titled speaker, and ends with two friendly lines."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are writing a report quoting a doctor named Moll about patients who may have caught a bug in the hospital.",
+    "criteria": [
+     "Puts the title for doctor before the name",
+     "Reports what the doctor thinks"
+    ],
+    "model": [
+     "Abalwadde abamu balabika bafunye ekiwuka mu ddwaliro, omusawo Moll bwalowooza, ate nga ekitono babiri baali bakola mu ddwaliro.",
+     "Some patients might have contracted the bug in the hospital, Dr. Moll thinks, and at least two were hospital health workers."
+    ],
+    "evidence": [
+     "Abalwadde abamu balabika bafunye ekiwuka mu ddwaliro, omusawo Moll bwalowooza, ate nga ekitono babiri baali bakola mu ddwaliro.",
+     "Some patients might have contracted the bug in the hospital, Dr. Moll thinks, and at least two were hospital health workers."
+    ]
+   },
+   {
+    "prompt": "You are saying warmly to a friend that you wish them the best, in short friendly talk.",
+    "criteria": [
+     "Keeps the sentence short",
+     "Wishes them the best"
+    ],
+    "model": [
+     "Nkwagaliza ekisinga.",
+     "I wish you the best!"
+    ],
+    "evidence": [
+     "Nkwagaliza ekisinga.",
+     "I wish you the best!"
+    ]
+   }
+  ]
  },
  {
   "level": "C1",

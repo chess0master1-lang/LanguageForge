@@ -275,7 +275,41 @@ export const EXT_ADV_LO = advBlock('lo', 25, [
     "ສະບາຍດີ! ຂ້ອຍຫຍຸ້ງຫຼາຍມື້ນີ້. ເຈົ້າໄປຫ້ອງການໄປສະນີແລະສົ່ງຈົດໝາຍນີ້ໃຫ້ຂ້ອຍໄດ້ບໍ? ຂ້ອຍຂໍເບີໂທລະສັບໝູ່ເຈົ້າແດ່. ຂ້ອຍຈະສົ່ງຂໍ້ຄວາມຫາເຈົ້າຄືນນີ້. ພວກເຮົາຈະລົມກັນພາຍຫຼັງ.",
     "The model gives a reason before the favour, uses ຂໍ … ແດ່ for the polite request and closes with a clear time."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are meeting someone new and politely ask whether you may have their phone number.",
+    "criteria": [
+     "Uses ຂໍ before the thing asked for",
+     "Ends the request with ແດ່",
+     "Mentions the phone number"
+    ],
+    "model": [
+     "ຂ້ອຍຂໍເບີໂທລະສັບເຈົ້າແດ່",
+     "May I have your phone number?"
+    ],
+    "evidence": [
+     "ຂ້ອຍຂໍເບີໂທລະສັບເຈົ້າແດ່",
+     "May I have your phone number?"
+    ]
+   },
+   {
+    "prompt": "You are in a hurry and politely ask someone to hurry up.",
+    "criteria": [
+     "Uses ກະຣຸນາ for please",
+     "Ends with ແດ່ to soften the request",
+     "Asks the person to hurry"
+    ],
+    "model": [
+     "ກະຣຸນາຮີບຮ້ອນແດ່",
+     "Please hurry."
+    ],
+    "evidence": [
+     "ກະຣຸນາຮີບຮ້ອນແດ່",
+     "Please hurry."
+    ]
+   }
+  ]
  },
  {
   "level": "B1",

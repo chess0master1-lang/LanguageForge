@@ -374,7 +374,39 @@ export const EXT_ADV_ZU_2 = advBlock('zu', 52, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You work at a shop counter and a customer you have never met comes in; greet them and offer your help.",
+    "criteria": [
+     "Greets with Sawubona",
+     "Offers help with Ngingakusiza"
+    ],
+    "model": [
+     "Sawubona. Ngingakusiza?",
+     "Hello. Can I help you?"
+    ],
+    "evidence": [
+     "Sawubona. Ngingakusiza?",
+     "Hello. Can I help you?"
+    ]
+   },
+   {
+    "prompt": "You are a host welcoming visitors who have just arrived at an event.",
+    "criteria": [
+     "Uses the welcoming word Umbingelelo",
+     "Does not use blunt wena talk"
+    ],
+    "model": [
+     "Umbingelelo!",
+     "Welcome."
+    ],
+    "evidence": [
+     "Umbingelelo!",
+     "Welcome."
+    ]
+   }
+  ]
  },
  {
   "level": "B2",

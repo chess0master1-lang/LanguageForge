@@ -266,7 +266,39 @@ export const EXT_ADV_SQ = advBlock('sq', 25, [
     "Mirëmëngjes, Tom. Eja në shtëpi. Të lutem hape dritaren. Le të pastrojmë tavolinën. Më telefono, të lutem. Mos u shqetëso. Ditën e mirë!",
     "Each sentence is one clear instruction, softened with të lutem and closed with a reassurance."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You ask one acquaintance to open the window, softening the request.",
+    "criteria": [
+     "Adds the softener të lutem",
+     "Uses the singular imperative hape"
+    ],
+    "model": [
+     "Të lutem hape dritaren.",
+     "Please open the window."
+    ],
+    "evidence": [
+     "Të lutem hape dritaren.",
+     "Please open the window."
+    ]
+   },
+   {
+    "prompt": "You ask a friend on the phone to call you back, politely.",
+    "criteria": [
+     "Uses the imperative with më in front",
+     "Ends with të lutem"
+    ],
+    "model": [
+     "Më telefono, të lutem.",
+     "Call me, please."
+    ],
+    "evidence": [
+     "Më telefono, të lutem.",
+     "Call me, please."
+    ]
+   }
+  ]
  },
  {
   "level": "B1",

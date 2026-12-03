@@ -598,7 +598,39 @@ export const EXT_ADV_SO_2 = advBlock('so', 32, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "Talking to a friend, you ask what someone just said.",
+    "criteria": [
+     "Uses the plain everyday question form with sheegay",
+     "Asks what he said"
+    ],
+    "model": [
+     "Muxuu sheegay?",
+     "What did he say?"
+    ],
+    "evidence": [
+     "Muxuu sheegay?",
+     "What did he say?"
+    ]
+   },
+   {
+    "prompt": "You are writing a report and must say that Mr Costello stated that when nuclear power generation becomes economically viable, Australia should pursue its use.",
+    "criteria": [
+     "Places the title Mudane before the name",
+     "Introduces the statement with wuxuu yiri"
+    ],
+    "model": [
+     "Mudane Costello wuxuu yiri awooda soo saarida nukliyeerka ay noqoneyso dhaqaale ahaan guuleysan kara, Australia waa in ay bilowda isticmaalidiisa.",
+     "Mr Costello said that when nuclear power generation becomes economically viable, Australia should pursue its use."
+    ],
+    "evidence": [
+     "Mudane Costello wuxuu yiri awooda soo saarida nukliyeerka ay noqoneyso dhaqaale ahaan guuleysan kara, Australia waa in ay bilowda isticmaalidiisa.",
+     "Mr Costello said that when nuclear power generation becomes economically viable, Australia should pursue its use."
+    ]
+   }
+  ]
  },
  {
   "level": "B2",
@@ -800,7 +832,39 @@ export const EXT_ADV_SO_2 = advBlock('so', 32, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are with a friend at the same moment and tell them to stay home.",
+    "criteria": [
+     "Uses a short direct spoken order",
+     "Does not use the written waa in construction"
+    ],
+    "model": [
+     "Gurigaada joog.",
+     "Stay home."
+    ],
+    "evidence": [
+     "Gurigaada joog.",
+     "Stay home."
+    ]
+   },
+   {
+    "prompt": "You are writing a notice for all readers saying that permits must be reserved in advance and that a permit is needed to stay overnight at Sirena.",
+    "criteria": [
+     "States each requirement with waa in",
+     "Addresses any reader rather than giving a one-person spoken order"
+    ],
+    "model": [
+     "Ogolaansha waa in codsadaa mar hore. Waa in aad fasax u heysata in aad habeen joogto Sirena.",
+     "Permits must be reserved in advance. You must have a permit to stay overnight at Sirena."
+    ],
+    "evidence": [
+     "Ogolaansha waa in codsadaa mar hore. Waa in aad fasax u heysata in aad habeen joogto Sirena.",
+     "Permits must be reserved in advance. You must have a permit to stay overnight at Sirena."
+    ]
+   }
+  ]
  },
  {
   "level": "C1",

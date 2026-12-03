@@ -412,7 +412,39 @@ export const EXT_ADV_CEB_2 = advBlock('ceb', 32, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "A visitor you have just met comes into your home office and is still standing. Politely invite them to take a seat.",
+    "criteria": [
+     "Includes the politeness word palihog",
+     "Asks them to sit (lingkod) rather than barking a bare order"
+    ],
+    "model": [
+     "Palihog lingkod.",
+     "Please sit down."
+    ],
+    "evidence": [
+     "Palihog lingkod.",
+     "Please sit down."
+    ]
+   },
+   {
+    "prompt": "Your friend is walking away slowly and you are in a hurry. Ask them courteously to come quickly.",
+    "criteria": [
+     "Includes the softener intawon",
+     "Asks them to hurry (pagdali) in a courteous, not blunt, way"
+    ],
+    "model": [
+     "Pagdali intawon.",
+     "Please come quickly."
+    ],
+    "evidence": [
+     "Pagdali intawon.",
+     "Please come quickly."
+    ]
+   }
+  ]
  },
  {
   "level": "B1",
@@ -577,7 +609,39 @@ export const EXT_ADV_CEB_2 = advBlock('ceb', 32, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "Chatting with a friend, you pass on that Tom said Mary is very tired.",
+    "criteria": [
+     "Uses the plain reporting form nag-ingon nga",
+     "Names Tom with si and says Mary is very tired"
+    ],
+    "model": [
+     "Si Tom nag-ingon nga gikapoy kaayo si Mary.",
+     "Tom said Mary is very tired."
+    ],
+    "evidence": [
+     "Si Tom nag-ingon nga gikapoy kaayo si Mary.",
+     "Tom said Mary is very tired."
+    ]
+   },
+   {
+    "prompt": "You are writing a news bulletin and must report that Nigeria had earlier announced its plan to join the AfCFTA.",
+    "criteria": [
+     "Uses the official announcing verb form gipahibalo, not nag-ingon",
+     "Marks the country with sa and follows with nga for the plan"
+    ],
+    "model": [
+     "Kaniadto gipahibalo sa Nigeria nga naglaraw kini nga moapil sa AfCFTA sa semana nga mosangput sa summit.",
+     "Nigeria previously announced it planned to join the AfCFTA in the week leading up to the summit."
+    ],
+    "evidence": [
+     "Kaniadto gipahibalo sa Nigeria nga naglaraw kini nga moapil sa AfCFTA sa semana nga mosangput sa summit.",
+     "Nigeria previously announced it planned to join the AfCFTA in the week leading up to the summit."
+    ]
+   }
+  ]
  },
  {
   "level": "B2",
@@ -798,7 +862,39 @@ export const EXT_ADV_CEB_2 = advBlock('ceb', 32, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "Talking with a friend, you promise emphatically that you will certainly do the thing they asked.",
+    "criteria": [
+     "Uses the spoken emphasis particle gyud",
+     "Promises to do it (buhaton ko)"
+    ],
+    "model": [
+     "Buhaton ko gyud na.",
+     "I'll do it for sure."
+    ],
+    "evidence": [
+     "Buhaton ko gyud na.",
+     "I'll do it for sure."
+    ]
+   },
+   {
+    "prompt": "You are writing a formal report and must state that international sanctions mean new aircraft cannot be purchased.",
+    "criteria": [
+     "Uses the written nga pattern with nagpasabut nga",
+     "Has no spoken particles such as oy, gyud or raba"
+    ],
+    "model": [
+     "Ang mga internasyonal nga silot nagpasabut nga dili mapalit ang bag-ong mga eroplano.",
+     "International sanctions have meant that new aircraft cannot be purchased."
+    ],
+    "evidence": [
+     "Ang mga internasyonal nga silot nagpasabut nga dili mapalit ang bag-ong mga eroplano.",
+     "International sanctions have meant that new aircraft cannot be purchased."
+    ]
+   }
+  ]
  },
  {
   "level": "C1",

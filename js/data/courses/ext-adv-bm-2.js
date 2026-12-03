@@ -207,7 +207,39 @@ export const EXT_ADV_BM_2 = advBlock('bm', 27, [
     "I kan k'i ka pɔnyin sɔrɔ pankuru kulu sugandi ɲamajɔla. Cogoya bɛɛ la, i kan ka tike maralikɛ dirɛkiteman nin pankuruso ye u ka nɛgɛjuru sifa fɛ. N'i jɔgilila i kɛ tɔ ka dɛmɛlikɛ, i be sekana kɔw tɔw juguya dɔrɔn ne. Dugukolo kan latitidi ka kan ka labaara ni kɔlɔsi ye.",
     "The model addresses one person with i three times and ends with an impersonal rule."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are advising a customer directly, with no special polite pronoun, to choose their frequent-flyer airline carefully.",
+    "criteria": [
+     "Addresses the reader with i",
+     "Gives the advice with kan"
+    ],
+    "model": [
+     "I kan k'i ka pɔnyin sɔrɔ pankuru kulu sugandi ɲamajɔla.",
+     "You should choose your Frequent Flyer airline in an alliance carefully."
+    ],
+    "evidence": [
+     "I kan k'i ka pɔnyin sɔrɔ pankuru kulu sugandi ɲamajɔla.",
+     "You should choose your Frequent Flyer airline in an alliance carefully."
+    ]
+   },
+   {
+    "prompt": "In a general statement of a rule, say that geographic latitude must be used with care, without mentioning the reader.",
+    "criteria": [
+     "The subject is the thing, not you",
+     "No pronoun i"
+    ],
+    "model": [
+     "Dugukolo kan latitidi ka kan ka labaara ni kɔlɔsi ye.",
+     "Geographic latitude must be used with care."
+    ],
+    "evidence": [
+     "Dugukolo kan latitidi ka kan ka labaara ni kɔlɔsi ye.",
+     "Geographic latitude must be used with care."
+    ]
+   }
+  ]
  },
  {
   "level": "B1",
@@ -417,7 +449,39 @@ export const EXT_ADV_BM_2 = advBlock('bm', 27, [
     "Ka sabukɛ b2 yɛ hali, b kan ka kɛ hali. Ka sabukɛ gɛrɛnsaba yɛ izosɛli yɛ, a = b). Sariyaberew yɛ politikiw yɛ, ka sabu kɛ politikimɔgɔw dɛ yɛ u dan. Kabini o tuma na Sini jamana sɔrɔ yiriwara siyɛn 90.",
     "The model gives two formal reasons, one plainer reason with sabu and one time-based result."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "In formal written reasoning, give the reason that b squared is even and conclude that b must be even.",
+    "criteria": [
+     "Opens the reason clause with Ka sabukɛ",
+     "Ends with the conclusion b kan ka kɛ hali"
+    ],
+    "model": [
+     "Ka sabukɛ b2 yɛ hali, b kan ka kɛ hali.",
+     "Since b2 is even, b must be even."
+    ],
+    "evidence": [
+     "Ka sabukɛ b2 yɛ hali, b kan ka kɛ hali.",
+     "Since b2 is even, b must be even."
+    ]
+   },
+   {
+    "prompt": "In a plainer general statement, say that laws are politics because politicians create them.",
+    "criteria": [
+     "Uses the plain reason word sabu",
+     "Does not use Ka sabukɛ"
+    ],
+    "model": [
+     "Sariyaberew yɛ politikiw yɛ, ka sabu kɛ politikimɔgɔw dɛ yɛ u dan.",
+     "Laws are politics, because politicians create them."
+    ],
+    "evidence": [
+     "Sariyaberew yɛ politikiw yɛ, ka sabu kɛ politikimɔgɔw dɛ yɛ u dan.",
+     "Laws are politics, because politicians create them."
+    ]
+   }
+  ]
  },
  {
   "level": "B2",

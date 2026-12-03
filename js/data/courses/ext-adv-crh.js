@@ -1310,7 +1310,39 @@ export const EXT_ADV_CRH = advBlock('crh', 18, [
     "Ne de olsa, doğrudan uçaq şirketinde telefon vastasınen ayırtmaq kerek. Uçaq şirketiñizni diqqatnen saylamalısıñız. Çantalarıñıznı iç bir vaqıt közden qaçırmañız. Amma er alda, reberlerniñ tevsiyelerini diñleñiz, bütün işaretlerge riayet etiñiz ve telükesizlik tenbilerine diqqatli oluñız.",
     "The model moves from obligation (kerek) to advice (-malısıñız) to direct instructions (-ñız, -mañız)."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are advising a traveller you address politely on how to choose an airline carefully if they fly often.",
+    "criteria": [
+     "Uses the -malı form with a person ending (saylamalısıñız)",
+     "Uses the polite possessive uçaq şirketiñizni"
+    ],
+    "model": [
+     "Bir ittifaqta sıq-sıq uçqan yolcular içün uçaq şirketiñizni diqqatnen saylamalısıñız.",
+     "You should choose your Frequent Flyer airline in an alliance carefully."
+    ],
+    "evidence": [
+     "Bir ittifaqta sıq-sıq uçqan yolcular içün uçaq şirketiñizni diqqatnen saylamalısıñız.",
+     "You should choose your Frequent Flyer airline in an alliance carefully."
+    ]
+   },
+   {
+    "prompt": "In a technical text, state what must be done to represent an operation (the line must be extended) without naming anyone who does it.",
+    "criteria": [
+     "Uses a passive verb with -malı and no person ending",
+     "Addresses nobody"
+    ],
+    "model": [
+     "Böyle bir ameliyatnı köstermek içün sızıq uzatılmalı.",
+     "To represent such an operation, the line must be extended."
+    ],
+    "evidence": [
+     "Böyle bir ameliyatnı köstermek içün sızıq uzatılmalı.",
+     "To represent such an operation, the line must be extended."
+    ]
+   }
+  ]
  },
  {
   "level": "B1",

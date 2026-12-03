@@ -397,7 +397,39 @@ export const EXT_ADV_MT_2 = advBlock('mt', 32, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You meet a close friend and greet them casually.",
+    "criteria": [
+     "Uses the casual greeting Aw",
+     "Does not use the polite evening greeting"
+    ],
+    "model": [
+     "Aw.",
+     "Hi."
+    ],
+    "evidence": [
+     "Aw.",
+     "Hi."
+    ]
+   },
+   {
+    "prompt": "A stranger offers you a second helping of food and you do not want it. Decline politely.",
+    "criteria": [
+     "Uses the polite refusal Le, grazzi",
+     "Does not use a blunt expression such as Ħallini"
+    ],
+    "model": [
+     "Le, grazzi.",
+     "No, thank you."
+    ],
+    "evidence": [
+     "Le, grazzi.",
+     "No, thank you."
+    ]
+   }
+  ]
  },
  {
   "level": "B1",
@@ -742,7 +774,39 @@ export const EXT_ADV_MT_2 = advBlock('mt', 32, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "In everyday talk you tell a friend that he eats cheese.",
+    "criteria": [
+     "Uses the short everyday pronoun hu",
+     "States that he eats cheese"
+    ],
+    "model": [
+     "Hu jiekol il-ġobon.",
+     "He eats cheese."
+    ],
+    "evidence": [
+     "Hu jiekol il-ġobon.",
+     "He eats cheese."
+    ]
+   },
+   {
+    "prompt": "You are writing a formal report and must state, with a contrasting connective, that the driver sustained serious head injuries.",
+    "criteria": [
+     "Opens with the formal connective Madankollu, not imma",
+     "States that the driver had serious injuries to the head"
+    ],
+    "model": [
+     "Madankollu, is-sewwieq ġarrab feriti serji f'rasu.",
+     "However, the driver sustained serious injuries to the head."
+    ],
+    "evidence": [
+     "Madankollu, is-sewwieq ġarrab feriti serji f'rasu.",
+     "However, the driver sustained serious injuries to the head."
+    ]
+   }
+  ]
  },
  {
   "level": "C1",

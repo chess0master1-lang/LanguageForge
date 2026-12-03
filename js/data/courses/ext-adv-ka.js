@@ -1529,7 +1529,39 @@ export const EXT_ADV_KA = advBlock('ka', 26, [
     "გამარჯობათ! როგორ ბრძანდებით? ჩემი სახელია ჯეიმსი. ინგლისურად ლაპარაკობთ? გთხოვთ გააგრძელოთ ეს ვიზა. გთხოვთ მაჩვენოთ ის დოკუმენტები.",
     "The model never slips into შენ forms: the greeting, the question and both requests all use the polite -თ forms."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You meet an elderly stranger at a gathering and ask how they are.",
+    "criteria": [
+     "Uses the respectful verb ბრძანდებით",
+     "Does not use the informal ხარ"
+    ],
+    "model": [
+     "როგორ ბრძანდებით?",
+     "How are you? (polite)"
+    ],
+    "evidence": [
+     "როგორ ბრძანდებით?",
+     "How are you? (polite)"
+    ]
+   },
+   {
+    "prompt": "You are a waiter asking a guest whom you do not know whether they want to place an order.",
+    "criteria": [
+     "Uses the courtesy verb გნებავთ",
+     "Uses the -თ plural/polite ending"
+    ],
+    "model": [
+     "გნებავთ რომ შეუკვეთოთ?",
+     "Would you like to order?"
+    ],
+    "evidence": [
+     "გნებავთ რომ შეუკვეთოთ?",
+     "Would you like to order?"
+    ]
+   }
+  ]
  },
  {
   "level": "B2",

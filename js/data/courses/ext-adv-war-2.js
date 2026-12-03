@@ -482,7 +482,39 @@ export const EXT_ADV_WAR_2 = advBlock('war', 27, [
     "Alayon tagda ini nga lugar nga may bug-os nga dignidad, solemnidad ngan pagtahod nga kaangayan hini. Ayaw pag-intrimis mahitungod han Holocaust o mga Nazi. Ayaw hingalimot ha pagdugang han sobra nga mga baraydan han dugang nga mga visa, mga buhis ha paglarga, transportasyon ha tuna, ngan iba pa, para ha mga lugar nga aadto ha gawas han Africa. Ayaw pag-alang paglapis hit imo kalugaringon nga mga marka, pero hinumdumi nga an naka-print nga mga marka hin pag-bow aada para ha panmusika nga mga rason, salit sadang gud hira tahuron. Tawága it' im' amáy yana dayon. Abrehi't suga. Waray ko nakikit'an.",
     "The model moves from a polite notice to direct everyday commands and keeps the two registers distinct."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are writing a notice at a memorial site asking visitors to behave respectfully and not to joke about the Holocaust or Nazis.",
+    "criteria": [
+     "Opens the polite written request with Alayon",
+     "Includes a prohibition with Ayaw"
+    ],
+    "model": [
+     "Alayon tagda ini nga lugar nga may bug-os nga dignidad, solemnidad ngan pagtahod nga kaangayan hini. Ayaw pag-intrimis mahitungod han Holocaust o mga Nazi.",
+     "Please treat the site with all of the dignity, solemnity and respect it deserves. Do not make jokes about the Holocaust or Nazis."
+    ],
+    "evidence": [
+     "Alayon tagda ini nga lugar nga may bug-os nga dignidad, solemnidad ngan pagtahod nga kaangayan hini. Ayaw pag-intrimis mahitungod han Holocaust o mga Nazi.",
+     "Please treat the site with all of the dignity, solemnity and respect it deserves. Do not make jokes about the Holocaust or Nazis."
+    ]
+   },
+   {
+    "prompt": "In everyday spoken talk, tell a family member that someone should call their father as soon as possible.",
+    "criteria": [
+     "Short spoken command with no opening polite word",
+     "Uses the command form Tawága"
+    ],
+    "model": [
+     "Tawága it' im' amáy yana dayon.",
+     "You should call your father as soon as possible."
+    ],
+    "evidence": [
+     "Tawága it' im' amáy yana dayon.",
+     "You should call your father as soon as possible."
+    ]
+   }
+  ]
  },
  {
   "level": "B2",

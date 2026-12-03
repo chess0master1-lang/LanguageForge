@@ -453,7 +453,39 @@ export const EXT_ADV_OC = advBlock('oc', 24, [
     "Cafè, se vos plai. Dos cafès, se vos plai. Soi en vacanças. Siás en vacanças ? Atuda lo lum, se te plai. Te prègui.",
     "Uses vos with the waiter and tu with the friend."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are ordering at a cafe counter and want a coffee from the person serving you, a stranger.",
+    "criteria": [
+     "Names the coffee",
+     "Uses the polite softener for strangers"
+    ],
+    "model": [
+     "Cafè, se vos plai.",
+     "Coffee, please."
+    ],
+    "evidence": [
+     "Cafè, se vos plai.",
+     "Coffee, please."
+    ]
+   },
+   {
+    "prompt": "You are with a close friend who is next to the light switch and you want them to turn the light off, politely.",
+    "criteria": [
+     "Gives the request about the light",
+     "Uses the softener for a friend, not the one for strangers"
+    ],
+    "model": [
+     "Atuda lo lum, se te plai.",
+     "Turn off the light, please."
+    ],
+    "evidence": [
+     "Atuda lo lum, se te plai.",
+     "Turn off the light, please."
+    ]
+   }
+  ]
  },
  {
   "level": "B1",
@@ -1267,7 +1299,39 @@ export const EXT_ADV_OC = advBlock('oc', 24, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are a clerk speaking to a customer you do not know and want to tell them not to hesitate to complain.",
+    "criteria": [
+     "Uses the command ending used with strangers or several people",
+     "Tells them not to hesitate"
+    ],
+    "model": [
+     "Esitetz pas de vos plànher.",
+     "Don't hesitate to complain."
+    ],
+    "evidence": [
+     "Esitetz pas de vos plànher.",
+     "Don't hesitate to complain."
+    ]
+   },
+   {
+    "prompt": "You are with a close friend at the machine and want to tell them to take a ticket.",
+    "criteria": [
+     "Uses the bare command to one person you know well",
+     "Mentions the ticket"
+    ],
+    "model": [
+     "Pren un tiquet.",
+     "Take a ticket."
+    ],
+    "evidence": [
+     "Pren un tiquet.",
+     "Take a ticket."
+    ]
+   }
+  ]
  },
  {
   "level": "B2",
@@ -1702,7 +1766,39 @@ export const EXT_ADV_OC = advBlock('oc', 24, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are writing a news report and want to open with the source of the information about an apartment explosion caused by a gas leak.",
+    "criteria": [
+     "Opens by naming the source of the report",
+     "Gives the cause of the explosion"
+    ],
+    "model": [
+     "Segon los rapòrts, un apartament de Macbeth Street explosèt per encausa d’un escapament de gas.",
+     "According to reports, an apartment on Macbeth Street exploded due to a gas leak."
+    ],
+    "evidence": [
+     "Segon los rapòrts, un apartament de Macbeth Street explosèt per encausa d’un escapament de gas.",
+     "According to reports, an apartment on Macbeth Street exploded due to a gas leak."
+    ]
+   },
+   {
+    "prompt": "A friend offers you more food at the table and you politely refuse in short everyday speech.",
+    "criteria": [
+     "Refuses politely",
+     "Says you are full"
+    ],
+    "model": [
+     "Non mercés, soi plen.",
+     "No thank you, I’m full."
+    ],
+    "evidence": [
+     "Non mercés, soi plen.",
+     "No thank you, I’m full."
+    ]
+   }
+  ]
  },
  {
   "level": "C1",

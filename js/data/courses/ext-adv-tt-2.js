@@ -430,7 +430,39 @@ export const EXT_ADV_TT_2 = advBlock('tt', 32, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You meet an elderly stranger on a bus who looks tired and you want to tell them they should eat more.",
+    "criteria": [
+     "Uses the polite pronoun form (сезгә)",
+     "Does not use сиңа"
+    ],
+    "model": [
+     "Сезгә күбрәк ашарга кирәк.",
+     "You should eat more."
+    ],
+    "evidence": [
+     "Сезгә күбрәк ашарга кирәк.",
+     "You should eat more."
+    ]
+   },
+   {
+    "prompt": "At a conference you ask a visiting professor whether they are able to translate a text for you.",
+    "criteria": [
+     "Uses сез with the verb ending -сыз",
+     "Does not use син or -сың"
+    ],
+    "model": [
+     "Сез моны тәрҗемә итә аласызмы?",
+     "Can you translate this?"
+    ],
+    "evidence": [
+     "Сез моны тәрҗемә итә аласызмы?",
+     "Can you translate this?"
+    ]
+   }
+  ]
  },
  {
   "level": "C1",

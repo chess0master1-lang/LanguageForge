@@ -12,7 +12,10 @@ COURSES, OUT = sys.argv[1], sys.argv[2]
 TOP = int(sys.argv[3]) if len(sys.argv) > 3 else 8000   # frequency ranks covered: 8,000 reaches the C1 band
 URL = 'https://kaikki.org/dictionary/raw-wiktextract-data.jsonl.gz'
 CODE = {'lat': 'la', 'san': 'sa', 'fao': 'fo', 'ina': 'ia', 'ido': 'io', 'ile': 'ie', 'nno': 'nn', 'hr': 'sh', 'sr': 'sh', 'bos': 'sh',
-        'hmn': 'mww', 'nah': 'nhn', 'grc': 'grc', 'arb': 'ar', 'zh': 'zh', 'yue': 'yue'}
+        'hmn': 'mww', 'nah': 'nhn', 'grc': 'grc', 'arb': 'ar', 'zh': 'zh', 'yue': 'yue',
+        # ISO 639-3 course ids whose Wiktionary language code is two letters
+        'abk': 'ab', 'arg': 'an', 'ava': 'av', 'bis': 'bi', 'cha': 'ch', 'chu': 'cu', 'chv': 'cv', 'cor': 'kw', 'div': 'dv',
+        'glv': 'gv', 'kas': 'ks', 'lua': 'lu', 'oji': 'oj', 'oss': 'os', 'roh': 'rm', 'sme': 'se', 'wln': 'wa'}
 courses = json.load(open(COURSES, encoding='utf-8'))
 want, code_to = {}, {}
 for c in courses:

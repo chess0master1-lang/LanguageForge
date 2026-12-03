@@ -353,7 +353,41 @@ export const EXT_ADV_GN_2 = advBlock('gn', 42, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are a guest in someone's home and are thirsty. Politely ask your host to give you something to drink.",
+    "criteria": [
+     "Uses the polite ending -mi plus -kena on the command",
+     "Includes chéve (to me) to say who receives",
+     "Asks for something to drink"
+    ],
+    "model": [
+     "Eme'ẽmíkena chéve che ha'umirã.",
+     "Please give me something to drink."
+    ],
+    "evidence": [
+     "Eme'ẽmíkena chéve che ha'umirã.",
+     "Please give me something to drink."
+    ]
+   },
+   {
+    "prompt": "You are at a front door and want to ask whether a visitor's host, a man you do not know, is in. Greet politely and ask for him by his title and name, Freeman.",
+    "criteria": [
+     "Greets with Maitei",
+     "Uses the title Karai before the name",
+     "Asks whether he is in with oĩpa"
+    ],
+    "model": [
+     "Maitei, oĩpa Karai Freeman?",
+     "Hello, is Mr Freeman in?"
+    ],
+    "evidence": [
+     "Maitei, oĩpa Karai Freeman?",
+     "Hello, is Mr Freeman in?"
+    ]
+   }
+  ]
  },
  {
   "level": "B2",
@@ -539,7 +573,41 @@ export const EXT_ADV_GN_2 = advBlock('gn', 42, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are writing a news item and want to say that, according to the news, a handcuffed prisoner asked someone for a cigarette on a train. Report it in news style.",
+    "criteria": [
+     "Uses Marandu he'iháicha to mark the second-hand source",
+     "Does not use the spoken he'i alone",
+     "Reports the prisoner asking for a cigarette"
+    ],
+    "model": [
+     "Marandu he'iháicha, ova aja peteĩ tren-gui ambuépe Boston-pe, pe prisionero ojepokuáva ojerure peteĩ cigarrillo Bogart-pe.",
+     "While changing trains in Boston, the handcuffed prisoner reportedly asked Bogart for a cigarette."
+    ],
+    "evidence": [
+     "Marandu he'iháicha, ova aja peteĩ tren-gui ambuépe Boston-pe, pe prisionero ojepokuáva ojerure peteĩ cigarrillo Bogart-pe.",
+     "While changing trains in Boston, the handcuffed prisoner reportedly asked Bogart for a cigarette."
+    ]
+   },
+   {
+    "prompt": "In an academic report, state that a study of this topic was carried out by Jacob L. Moreno, using the impersonal written style rather than speech.",
+    "criteria": [
+     "Uses the passive ojesareko",
+     "Names Jacob L. Moreno as the researcher",
+     "Uses kuri to place it in the past"
+    ],
+    "model": [
+     "Kóva rehe ojesareko kuri Jacob L. Moreno.",
+     "This was studied by Jacob L. Moreno."
+    ],
+    "evidence": [
+     "Kóva rehe ojesareko kuri Jacob L. Moreno.",
+     "This was studied by Jacob L. Moreno."
+    ]
+   }
+  ]
  },
  {
   "level": "C1",

@@ -445,7 +445,41 @@ export const EXT_ADV_LB_2 = advBlock('lb', 31, [
     "Wéi ass deng Telefonsnummer? Wéi heescht deng Frëndin? Wéi ass Är Telefonsnummer? Wéi ass Är E-Mail-Adress?",
     "Model: deng is for the friend, Är for the person addressed with Dir."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are at a hotel desk and ask a guest you address as Dir what his phone number is.",
+    "criteria": [
+     "Uses the formal Är",
+     "Does not use deng",
+     "Asks for the phone number"
+    ],
+    "model": [
+     "Wéi ass Är Telefonsnummer?",
+     "What's your phone number?"
+    ],
+    "evidence": [
+     "Wéi ass Är Telefonsnummer?",
+     "What's your phone number?"
+    ]
+   },
+   {
+    "prompt": "You are with a close friend you call du and ask for her phone number.",
+    "criteria": [
+     "Uses the informal deng",
+     "Does not use Är",
+     "Asks for the phone number"
+    ],
+    "model": [
+     "Wéi ass deng Telefonsnummer?",
+     "What's your phone number?"
+    ],
+    "evidence": [
+     "Wéi ass deng Telefonsnummer?",
+     "What's your phone number?"
+    ]
+   }
+  ]
  },
  {
   "level": "B1",
@@ -637,7 +671,41 @@ export const EXT_ADV_LB_2 = advBlock('lb', 31, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You work in a shop and offer to help an older customer you address formally.",
+    "criteria": [
+     "Uses the formal Iech",
+     "Does not use dir or dech",
+     "Offers help with Kann ech"
+    ],
+    "model": [
+     "Kann ech Iech hëllefen?",
+     "Can I help you?"
+    ],
+    "evidence": [
+     "Kann ech Iech hëllefen?",
+     "Can I help you?"
+    ]
+   },
+   {
+    "prompt": "You want to ask a close friend something. Ask permission in the informal register.",
+    "criteria": [
+     "Uses the informal dech",
+     "Does not use Iech",
+     "Asks if you can ask something"
+    ],
+    "model": [
+     "Kann ech dech eppes froen?",
+     "Can I ask you something?"
+    ],
+    "evidence": [
+     "Kann ech dech eppes froen?",
+     "Can I ask you something?"
+    ]
+   }
+  ]
  },
  {
   "level": "C1",

@@ -461,7 +461,39 @@ export const EXT_ADV_TG_2 = advBlock('tg', 33, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You meet an adult you have never spoken to, a colleague of your teacher, at a school event. Greet them by asking how they are.",
+    "criteria": [
+     "Uses the polite pronoun Шумо, not ту",
+     "Asks how the person is (чӣ хел)"
+    ],
+    "model": [
+     "Шумо чӣ хел?",
+     "How are you? (polite)"
+    ],
+    "evidence": [
+     "Ту чӣ хел?",
+     "How are you? (informal)"
+    ]
+   },
+   {
+    "prompt": "Your closest childhood friend is next to you and you want to know how old they are.",
+    "criteria": [
+     "Uses the informal pronoun ту",
+     "Uses the -ӣ verb ending that goes with ту (солаӣ), not -ед"
+    ],
+    "model": [
+     "Ту чанд солаӣ?",
+     "How old are you? (informal)"
+    ],
+    "evidence": [
+     "Шумо чанд солаед?",
+     "How old are you? (polite)"
+    ]
+   }
+  ]
  },
  {
   "level": "B2",
@@ -694,7 +726,39 @@ export const EXT_ADV_TG_2 = advBlock('tg', 33, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are writing an official, encyclopaedia-style entry and must state that Belmopan is the capital of Belize.",
+    "criteria": [
+     "Uses the formal word мебошад for \"is\", not аст",
+     "States that Belmopan is the capital of Belize"
+    ],
+    "model": [
+     "Белмопан пойтахти Белиз мебошад.",
+     "Belmopan is the capital of Belize."
+    ],
+    "evidence": [
+     "Прага пойтахти Ҷумҳурии Чехия аст.",
+     "Prague is the capital of the Czech Republic."
+    ]
+   },
+   {
+    "prompt": "In casual conversation with a friend you say that Prague is the capital of the Czech Republic.",
+    "criteria": [
+     "Uses the everyday word аст for \"is\", not мебошад",
+     "States that Prague is the capital of the Czech Republic"
+    ],
+    "model": [
+     "Прага пойтахти Ҷумҳурии Чехия аст.",
+     "Prague is the capital of the Czech Republic."
+    ],
+    "evidence": [
+     "Белмопан пойтахти Белиз мебошад.",
+     "Belmopan is the capital of Belize."
+    ]
+   }
+  ]
  },
  {
   "level": "C1",

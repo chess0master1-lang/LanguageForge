@@ -202,7 +202,39 @@ export const EXT_ADV_VEC_2 = advBlock('vec', 27, [
     "Podaresselo indicarme n'ostaria bona par magnar? Ndóe xeło el marcà? Par favor, dime come vago a'l aeroporto.",
     "The model asks a longer request first, a direct question second and a courteous command last."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are with a friend at a table and want to offer them a glass of wine, using the short direct question form.",
+    "criteria": [
+     "Short direct question with vołito",
+     "Followed by the infinitive bévar"
+    ],
+    "model": [
+     "Vołito bévar un got de vin?",
+     "Do you want to drink a glass of wine?"
+    ],
+    "evidence": [
+     "Vołito bévar un got de vin?",
+     "Do you want to drink a glass of wine?"
+    ]
+   },
+   {
+    "prompt": "You stop a stranger in the street and need directions to the airport. Ask courteously.",
+    "criteria": [
+     "Includes the courtesy marker Par favor",
+     "Uses the command dime"
+    ],
+    "model": [
+     "Par favor, dime come vago a'l aeroporto.",
+     "Please tell me how to get to the airport."
+    ],
+    "evidence": [
+     "Par favor, dime come vago a'l aeroporto.",
+     "Please tell me how to get to the airport."
+    ]
+   }
+  ]
  },
  {
   "level": "B1",
@@ -407,7 +439,39 @@ export const EXT_ADV_VEC_2 = advBlock('vec', 27, [
     "In ogni caso ti ga da prenotar par tełefono diretamente co ła compagnia. Te dovarisi scegliar el to programa aereo Frequent Flyer atentamente. El termine latitùdene giografica ga da eser doparà co atension.",
     "The model gives two direct instructions to the traveller and one impersonal instruction."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You write travel advice addressed directly to one traveller: in all cases they must book by phone directly with the airline.",
+    "criteria": [
+     "Addresses the reader with ti ga da",
+     "Uses prenotar with the infinitive"
+    ],
+    "model": [
+     "In ogni caso ti ga da prenotar par tełefono diretamente co ła compagnia.",
+     "In all cases, you must book by phone directly with the airline."
+    ],
+    "evidence": [
+     "In ogni caso ti ga da prenotar par tełefono diretamente co ła compagnia.",
+     "In all cases, you must book by phone directly with the airline."
+    ]
+   },
+   {
+    "prompt": "In a reference text, state impersonally that the line must be extended to represent such an operation.",
+    "criteria": [
+     "Uses se ga da with an infinitive",
+     "Nobody is addressed"
+    ],
+    "model": [
+     "Pa rapresentar na operasión del genere se ga da slongar ła riga.",
+     "To represent such an operation, the line must be extended."
+    ],
+    "evidence": [
+     "Pa rapresentar na operasión del genere se ga da slongar ła riga.",
+     "To represent such an operation, the line must be extended."
+    ]
+   }
+  ]
  },
  {
   "level": "C1",

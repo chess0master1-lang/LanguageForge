@@ -1701,7 +1701,39 @@ export const EXT_ADV_KRI = advBlock('kri', 25, [
     "Wi tim win! Di chɔp swit pas! Na tru se i dia, bɔt i wɔt am. Dɛn se dis chɔch dɔn ol wan tawzin ia.",
     "The model moves from two informal exclamations to a measured concession and a reported statement."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "Your team has just won and you shout to your friends in a lively, feeling-filled reaction.",
+    "criteria": [
+     "Uses a short one-clause exclamation",
+     "Says the team won"
+    ],
+    "model": [
+     "Wi tim win!",
+     "Our team won!"
+    ],
+    "evidence": [
+     "Wi tim win!",
+     "Our team won!"
+    ]
+   },
+   {
+    "prompt": "You are writing a measured essay sentence that weighs two sides: something is expensive, but it is worth it.",
+    "criteria": [
+     "Opens by granting the first side",
+     "Contrasts it with the second side using a but-word"
+    ],
+    "model": [
+     "Na tru se i dia, bɔt i wɔt am.",
+     "It’s true it’s expensive, but it’s worth it."
+    ],
+    "evidence": [
+     "Na tru se i dia, bɔt i wɔt am.",
+     "It’s true it’s expensive, but it’s worth it."
+    ]
+   }
+  ]
  },
  {
   "level": "C1",

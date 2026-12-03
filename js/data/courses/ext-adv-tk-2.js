@@ -441,7 +441,41 @@ export const EXT_ADV_TK_2 = advBlock('tk', 32, [
     "Sen nireden? Men saňa düzgüni düşündirip bilmeýärin. Siz nireden? Men size düzgüni düşündirip bilmeýärin. Siziň üçin hiç hili umyt ýok.",
     "Model: the friend sentences use sen and saňa, the polite sentences use siz, size and siziň, and the two sets never mix."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You meet an older stranger at the bus station and ask where the stranger is from. Use the polite form.",
+    "criteria": [
+     "Uses siz",
+     "Does not use sen",
+     "Asks where from"
+    ],
+    "model": [
+     "Siz nireden?",
+     "Where are you from? (polite)"
+    ],
+    "evidence": [
+     "Siz nireden?",
+     "Where are you from? (polite)"
+    ]
+   },
+   {
+    "prompt": "You are speaking with a close friend and tell him that you cannot explain the rule to him.",
+    "criteria": [
+     "Uses saňa, the informal form",
+     "Does not use size",
+     "Says you cannot explain the rule"
+    ],
+    "model": [
+     "Men saňa düzgüni düşündirip bilmeýärin.",
+     "I can’t explain the rule to you. (informal)"
+    ],
+    "evidence": [
+     "Men saňa düzgüni düşündirip bilmeýärin.",
+     "I can’t explain the rule to you. (informal)"
+    ]
+   }
+  ]
  },
  {
   "level": "B1",
@@ -659,7 +693,41 @@ export const EXT_ADV_TK_2 = advBlock('tk', 32, [
     "Seniň teoriýaň näme? Isleýän zadyň näme? Sen haçan geldiň? Siziň teoriýäňyz näme? Isleýän zadyňyz näme? Siz haçan geldiňiz?",
     "Model: the first three questions use the informal -ň ending, the last three repeat them with -ňyz and -ňiz."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "An official you do not know asks you to wait. You ask the official, politely, when he came.",
+    "criteria": [
+     "Uses the polite past ending -ňiz",
+     "Uses siz",
+     "Asks when"
+    ],
+    "model": [
+     "Siz haçan geldiňiz?",
+     "When did you come? (polite)"
+    ],
+    "evidence": [
+     "Siz haçan geldiňiz?",
+     "When did you come? (polite)"
+    ]
+   },
+   {
+    "prompt": "You ask a close friend what he wants, using the informal ending.",
+    "criteria": [
+     "Uses the informal ending -ň",
+     "Does not use -ňyz",
+     "Asks what he wants"
+    ],
+    "model": [
+     "Isleýän zadyň näme?",
+     "What is it that you want? (informal)"
+    ],
+    "evidence": [
+     "Isleýän zadyň näme?",
+     "What is it that you want? (informal)"
+    ]
+   }
+  ]
  },
  {
   "level": "B2",
@@ -912,7 +980,41 @@ export const EXT_ADV_TK_2 = advBlock('tk', 32, [
     "Bagyşlaň, men düşünemok. Biraz haýalrak gaýtalap bilersiňizmi? Haýyşt, gapyny açyp bilermisiñiz? Sen gelip kömek edip bilýäñmi? Bagyşla!",
     "Model: the first three sentences are polite, the last two are informal, and Haýyşt softens the request."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are speaking to a stranger and want to excuse yourself, saying you do not understand, then politely ask the stranger to repeat it slower.",
+    "criteria": [
+     "Opens with the polite Bagyşlaň",
+     "Uses the polite -ersiňizmi question",
+     "Asks for repetition more slowly"
+    ],
+    "model": [
+     "Bagyşlaň, men düşünemok. Biraz haýalrak gaýtalap bilersiňizmi?",
+     "I’m sorry, I do not understand. Can you repeat it a little slower? (polite)"
+    ],
+    "evidence": [
+     "Bagyşlaň, men düşünemok. Biraz haýalrak gaýtalap bilersiňizmi?",
+     "I’m sorry, I do not understand. Can you repeat it a little slower? (polite)"
+    ]
+   },
+   {
+    "prompt": "You ask a close friend whether he could come and help you.",
+    "criteria": [
+     "Uses sen",
+     "Uses the informal ending -ýäñmi",
+     "Asks for help"
+    ],
+    "model": [
+     "Sen gelip kömek edip bilýäñmi?",
+     "Could you come and help? (informal)"
+    ],
+    "evidence": [
+     "Sen gelip kömek edip bilýäñmi?",
+     "Could you come and help? (informal)"
+    ]
+   }
+  ]
  },
  {
   "level": "C1",

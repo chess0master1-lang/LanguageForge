@@ -393,7 +393,39 @@ export const EXT_ADV_KMR_2 = advBlock('kmr', 32, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You stop a stranger in the street and want to know the time.",
+    "criteria": [
+     "Opens with Biborin",
+     "Asks as a question rather than a bare command"
+    ],
+    "model": [
+     "Biborin, saet çi ye?",
+     "Excuse me, what time is it?"
+    ],
+    "evidence": [
+     "Biborin, saet çi ye?",
+     "Excuse me, what time is it?"
+    ]
+   },
+   {
+    "prompt": "You ask a colleague you do not know well to do something for you, and you phrase it as a courteous question.",
+    "criteria": [
+     "Uses ji kerema xwe",
+     "Asks with dikarî rather than giving a bare command"
+    ],
+    "model": [
+     "Ji kerema xwe tu dikarî vê ji bo min bikî?",
+     "Can you please do this for me?"
+    ],
+    "evidence": [
+     "Ji kerema xwe tu dikarî vê ji bo min bikî?",
+     "Can you please do this for me?"
+    ]
+   }
+  ]
  },
  {
   "level": "C1",

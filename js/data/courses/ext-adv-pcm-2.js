@@ -201,7 +201,39 @@ export const EXT_ADV_PCM_2 = advBlock('pcm', 33, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "A shopkeeper, a woman you do not know, says you cannot stay. Reply that if so you are leaving, respectfully but firmly.",
+    "criteria": [
+     "Addresses her with the respectful word for a woman",
+     "States that you are not staying"
+    ],
+    "model": [
+     "Naim I say toh madam, if na so, I no stay again o.",
+     "Then I said, \"well, ma'am, if that's so, I'm not staying anymore.\""
+    ],
+    "evidence": [
+     "Naim I say toh madam, if na so, I no stay again o.",
+     "Then I said, \"well, ma'am, if that's so, I'm not staying anymore.\""
+    ]
+   },
+   {
+    "prompt": "You are helping carry things and want to offer to take the bread, put as a question to the other person.",
+    "criteria": [
+     "Starts with the word for offering to do something yourself",
+     "Ends with the little word that makes it sound like a question"
+    ],
+    "model": [
+     "Or mey I carry di bread ma.",
+     "Or should I take the bread, right."
+    ],
+    "evidence": [
+     "Or mey I carry di bread ma.",
+     "Or should I take the bread, right."
+    ]
+   }
+  ]
  },
  {
   "level": "B2",
@@ -427,7 +459,39 @@ export const EXT_ADV_PCM_2 = advBlock('pcm', 33, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are a radio presenter closing the news bulletin and telling your listeners that this was the news brought to them today.",
+    "criteria": [
+     "Opens with the presenter's opening word",
+     "Uses the group word for the listeners"
+    ],
+    "model": [
+     "Allright ehm and dat na di informate we don bring for una again today.",
+     "Alright, um... and that's the news we brought your way again today."
+    ],
+    "evidence": [
+     "Allright ehm and dat na di informate we don bring for una again today.",
+     "Alright, um... and that's the news we brought your way again today."
+    ]
+   },
+   {
+    "prompt": "You are reporting at a distance, as news, that an attack reportedly happened in the parliament building.",
+    "criteria": [
+     "Uses the phrase that marks news as reported",
+     "Names the place of the attack"
+    ],
+    "model": [
+     "Di ISIS attack, dem talk sey na for inside parliament building o.",
+     "The ISIS attack reportedly happened in the parliament building."
+    ],
+    "evidence": [
+     "Di ISIS attack, dem talk sey na for inside parliament building o.",
+     "The ISIS attack reportedly happened in the parliament building."
+    ]
+   }
+  ]
  },
  {
   "level": "C1",

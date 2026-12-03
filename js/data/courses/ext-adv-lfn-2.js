@@ -628,6 +628,38 @@ export const EXT_ADV_LFN_2 = advBlock('lfn', 27, [
     "Me no pensa ce acel es un bon investi. Lasa ce me responda a tu. Permete ce me contradise tu. Cisa tu es coreta.",
     "The model states an opinion, asks to answer with lasa, asks to contradict with permete and ends by conceding."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are chatting with a close friend who is struggling with something small. Offer, in everyday speech, to fix their tie for them.",
+    "criteria": [
+     "Uses the everyday verb lasa (not permete)",
+     "Says the speaker will adjust the tie"
+    ],
+    "model": [
+     "Lasa me ajusta tua cravata.",
+     "Let me adjust your tie."
+    ],
+    "evidence": [
+     "Lasa me ajusta tua cravata.",
+     "Let me adjust your tie."
+    ]
+   },
+   {
+    "prompt": "In a courteous formal debate you want to politely signal that you are about to disagree with the other person.",
+    "criteria": [
+     "Uses the more formal verb permete with a ce clause",
+     "Says the speaker will contradict the listener"
+    ],
+    "model": [
+     "Permete ce me contradise tu.",
+     "Allow me to contradict you."
+    ],
+    "evidence": [
+     "Permete ce me contradise tu.",
+     "Allow me to contradict you."
+    ]
+   }
+  ]
  }
 ]);

@@ -465,7 +465,39 @@ export const EXT_ADV_NAN = advBlock('nan', 23, [
     "失禮，先生，請問，郵局佇佗位？我是學生，今仔日我欲去郵局，毋過我揣無路。先生講：「對毋住，我毋知影。」我閣問小姐，小姐講郵局佇銀行邊仔。好，多謝！我是學生，我毋知影，再會！",
     "Opens politely, states the problem, quotes the reply, and closes with thanks."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You stop a stranger in the street and need to find out where the bank is.",
+    "criteria": [
+     "Opens with the polite opener 請問",
+     "Then asks where the bank is"
+    ],
+    "model": [
+     "請問，銀行佇佗位？",
+     "Excuse me, where is the bank?"
+    ],
+    "evidence": [
+     "請問，銀行佇佗位？",
+     "Excuse me, where is the bank?"
+    ]
+   },
+   {
+    "prompt": "You witness a road accident and must tell someone at once to call the police.",
+    "criteria": [
+     "Bare urgent command with 緊",
+     "No polite opener 請"
+    ],
+    "model": [
+     "出車禍矣，緊叫警察！",
+     "There's been a crash; call the police, quick!"
+    ],
+    "evidence": [
+     "出車禍矣，緊叫警察！",
+     "There’s been a crash; call the police, quick!"
+    ]
+   }
+  ]
  },
  {
   "level": "B1",
@@ -1273,7 +1305,39 @@ export const EXT_ADV_NAN = advBlock('nan', 23, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "A friend calls out to you and you answer casually with a one-word call that you are on your way.",
+    "criteria": [
+     "Short casual call, no subject",
+     "Uses the call 來啦"
+    ],
+    "model": [
+     "來啦！",
+     "Coming!"
+    ],
+    "evidence": [
+     "來啦！",
+     "Coming!"
+    ]
+   },
+   {
+    "prompt": "In a formal speech, state with a full sentence and connector that although many young people speak Mandarin, Taiwanese is still very much alive.",
+    "criteria": [
+     "Full sentence with the connector 雖然",
+     "Contrasts Mandarin and Taiwanese"
+    ],
+    "model": [
+     "雖然真濟少年人講華語，台語嘛閣真活。",
+     "Although many young people speak Mandarin, Taiwanese is still very much alive."
+    ],
+    "evidence": [
+     "雖然真濟少年人講華語，台語嘛閣真活。",
+     "Although many young people speak Mandarin, Taiwanese is still very much alive."
+    ]
+   }
+  ]
  },
  {
   "level": "B2",
@@ -1459,7 +1523,39 @@ export const EXT_ADV_NAN = advBlock('nan', 23, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "At a formal gathering you tell the group, cautiously, that the meeting is likely to be rescheduled.",
+    "criteria": [
+     "Uses the soft opener 敢若",
+     "Ends with 矣 marking the new situation"
+    ],
+    "model": [
+     "敢若會議欲改期矣。",
+     "It seems the meeting is going to be rescheduled."
+    ],
+    "evidence": [
+     "敢若會議欲改期矣。",
+     "It seems the meeting is going to be rescheduled."
+    ]
+   },
+   {
+    "prompt": "In a polite formal meeting you do not share a colleague's view. Disagree with a softener rather than a blunt one-word verdict.",
+    "criteria": [
+     "Uses a softener (無啥) to disagree",
+     "Says the speaker does not really agree"
+    ],
+    "model": [
+     "我無啥同意。",
+     "I don’t really agree."
+    ],
+    "evidence": [
+     "我無啥同意。",
+     "I don’t really agree."
+    ]
+   }
+  ]
  },
  {
   "level": "B2",

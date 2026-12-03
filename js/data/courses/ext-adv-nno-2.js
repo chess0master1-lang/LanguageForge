@@ -397,7 +397,39 @@ export const EXT_ADV_NNO_2 = advBlock('nno', 27, [
     "Vær høflege! Kan nokon seia meg kva som skjer? Du burde sova. Tak deg ein dusj. Du treng ikkje å gjera det her.",
     "The model contrasts commands, a polite question and advice."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are playing a board game with friends and need someone to roll. Give a short, direct order.",
+    "criteria": [
+     "Bare imperative with no softener",
+     "Tells the listener to throw the dice"
+    ],
+    "model": [
+     "Kast terningane.",
+     "Throw the dice."
+    ],
+    "evidence": [
+     "Kast terningane.",
+     "Throw the dice."
+    ]
+   },
+   {
+    "prompt": "Something odd is going on in a room and you politely ask whoever is there to explain, as a question to anyone.",
+    "criteria": [
+     "Polite request as a question with kan",
+     "Asks someone to tell you what is going on"
+    ],
+    "model": [
+     "Kan nokon seia meg kva som skjer?",
+     "Can somebody tell me what's going on?"
+    ],
+    "evidence": [
+     "Kan nokon seia meg kva som skjer?",
+     "Can somebody tell me what's going on?"
+    ]
+   }
+  ]
  },
  {
   "level": "C1",

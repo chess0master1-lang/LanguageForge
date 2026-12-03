@@ -428,7 +428,41 @@ export const EXT_ADV_OR_2 = advBlock('or', 32, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "At a border check you politely ask a traveller to show his passport.",
+    "criteria": [
+     "Uses ଦୟାକରି",
+     "Uses the polite command ending -ନ୍ତୁ",
+     "Asks for the passport"
+    ],
+    "model": [
+     "ଦୟାକରି ପାସ୍ପୋର୍ଟ ଦେଖାନ୍ତୁ।",
+     "Passport, please. (polite)"
+    ],
+    "evidence": [
+     "ଦୟାକରି ପାସ୍ପୋର୍ଟ ଦେଖାନ୍ତୁ।",
+     "Passport, please. (polite)"
+    ]
+   },
+   {
+    "prompt": "You tell your younger brother to wash up using the plain command.",
+    "criteria": [
+     "Uses the plain command ending -ଅ",
+     "Does not use -ନ୍ତୁ",
+     "Tells him to wash up"
+    ],
+    "model": [
+     "ଧୋଇଦିଅ",
+     "Wash up. (plain command)"
+    ],
+    "evidence": [
+     "ଧୋଇଦିଅ",
+     "Wash up. (plain command)"
+    ]
+   }
+  ]
  },
  {
   "level": "B2",
@@ -623,7 +657,41 @@ export const EXT_ADV_OR_2 = advBlock('or', 32, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are writing a news report on a respected man who died in Osaka on Tuesday, using the respectful ending.",
+    "criteria": [
+     "Uses the respectful ending -ଲେ",
+     "Does not use -ଲା",
+     "Says he died in Osaka on Tuesday"
+    ],
+    "model": [
+     "ମଙ୍ଗଳବାର ଦିନ ସେ ଓସାକାରେ ମୃତ୍ୟୁବରଣ କଲେ।",
+     "He died in Osaka on Tuesday. (respectful)"
+    ],
+    "evidence": [
+     "ମଙ୍ଗଳବାର ଦିନ ସେ ଓସାକାରେ ମୃତ୍ୟୁବରଣ କଲେ।",
+     "He died in Osaka on Tuesday. (respectful)"
+    ]
+   },
+   {
+    "prompt": "You report in plain speech that he said he was not impressed.",
+    "criteria": [
+     "Uses the plain ending -ଲା",
+     "Does not use -ଲେ",
+     "Says he was not impressed"
+    ],
+    "model": [
+     "ସେ କହିଲା ଯେ ସେ ପ୍ରଭାବିତ ହୋଇନଥିଲା |",
+     "He said that he wasn't impressed. (plain)"
+    ],
+    "evidence": [
+     "ସେ କହିଲା ଯେ ସେ ପ୍ରଭାବିତ ହୋଇନଥିଲା |",
+     "He said that he wasn't impressed. (plain)"
+    ]
+   }
+  ]
  },
  {
   "level": "C1",

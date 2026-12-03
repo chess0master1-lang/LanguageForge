@@ -707,7 +707,41 @@ export const EXT_ADV_YI_2 = advBlock('yi', 48, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "A guest enters your office. Softly tell the guest to sit down, using the polite softener.",
+    "criteria": [
+     "Starts with the softener זײַ אַזוי גוט",
+     "Gives the command to sit",
+     "Does not use the bare command alone"
+    ],
+    "model": [
+     "זײַ אַזוי גוט, זעץ זיך אַוועק!",
+     "Please sit down!"
+    ],
+    "evidence": [
+     "זײַ אַזוי גוט, זעץ זיך אַוועק!",
+     "Please sit down!"
+    ]
+   },
+   {
+    "prompt": "You see someone's item at a table and want to take it. Ask in the most cautious way whether the person minds.",
+    "criteria": [
+     "Asks a question with אויב",
+     "Uses וואָלט",
+     "Asks whether the person minds if you take this"
+    ],
+    "model": [
+     "צי וואָלט דיך געאַרט, אויב איך וואָלט דאָס גענומען?",
+     "Do you mind if I take this?"
+    ],
+    "evidence": [
+     "צי וואָלט דיך געאַרט, אויב איך וואָלט דאָס גענומען?",
+     "Do you mind if I take this?"
+    ]
+   }
+  ]
  },
  {
   "level": "B2",
@@ -930,6 +964,40 @@ export const EXT_ADV_YI_2 = advBlock('yi', 48, [
     "בײַ נאַכט טאָר מען נישט אַרײַנגיין אין שלאָס. מע קען נישט איבערשאַצן איר פֿעיִקייט. מ׳האָט געגעבן טאָמען אַ שטראָף. דאָס איז אַן אַרבעט וואָס מע מוז טאָן.",
     "The model states a rule, an ability, an event and an obligation without addressing anyone, always with מען, מע or מ׳."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are writing a castle notice that states a rule: it is forbidden to enter at night. Use the impersonal register.",
+    "criteria": [
+     "Uses מען for one",
+     "Does not address a person directly",
+     "States the ban on entering at night"
+    ],
+    "model": [
+     "בײַ נאַכט טאָר מען נישט אַרײַנגיין אין שלאָס.",
+     "You can't go in the castle at night."
+    ],
+    "evidence": [
+     "בײַ נאַכט טאָר מען נישט אַרײַנגיין אין שלאָס.",
+     "You can't go in the castle at night."
+    ]
+   },
+   {
+    "prompt": "You are writing a report that says Tom was fined, without naming who fined him.",
+    "criteria": [
+     "Uses מ׳ as impersonal subject",
+     "Leaves the doer out",
+     "States that Tom was fined"
+    ],
+    "model": [
+     "מ׳האָט געגעבן טאָמען אַ שטראָף.",
+     "Tom was fined."
+    ],
+    "evidence": [
+     "מ׳האָט געגעבן טאָמען אַ שטראָף.",
+     "Tom was fined."
+    ]
+   }
+  ]
  }
 ]);

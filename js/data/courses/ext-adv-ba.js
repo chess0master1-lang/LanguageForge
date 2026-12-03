@@ -644,7 +644,41 @@ export const EXT_ADV_BA = advBlock('ba', 15, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are writing a sign for visitors to a historic site, telling them politely not to deface the site by scratching graffiti.",
+    "criteria": [
+     "Uses the polite prohibitive ending -ғыҙ",
+     "Includes the negative -ма-",
+     "Says not to deface the site"
+    ],
+    "model": [
+     "Ҡоролмаларға билдәләр ҡуйып йәки граффити сыймаҡлап, был урынды боҙмағыҙ.",
+     "Do not deface the site by marking or scratching graffiti into structures."
+    ],
+    "evidence": [
+     "Ҡоролмаларға билдәләр ҡуйып йәки граффити сыймаҡлап, был урынды боҙмағыҙ.",
+     "Do not deface the site by marking or scratching graffiti into structures."
+    ]
+   },
+   {
+    "prompt": "You tell a close friend, who is hurrying around, not to rush.",
+    "criteria": [
+     "Uses the bare verb stem with -ма",
+     "Does not add the polite ending",
+     "Says not to rush"
+    ],
+    "model": [
+     "Ашыҡма.",
+     "Don't rush."
+    ],
+    "evidence": [
+     "Ашыҡма.",
+     "Don't rush."
+    ]
+   }
+  ]
  },
  {
   "level": "A2",

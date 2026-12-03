@@ -413,7 +413,39 @@ export const EXT_ADV_IG_2 = advBlock('ig', 32, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are at a meeting with someone you do not know well and need them to pass you a pen. Ask courteously.",
+    "criteria": [
+     "Opens with the politeness word Biko",
+     "Names the thing wanted (the pen)"
+    ],
+    "model": [
+     "Biko nyefee m mkpịsị akwụkwọ ahụ.",
+     "Please hand that pen to me."
+    ],
+    "evidence": [
+     "Biko nyefee m mkpịsị akwụkwọ ahụ.",
+     "Please hand that pen to me."
+    ]
+   },
+   {
+    "prompt": "A child is about to run into the road and you must stop them at once.",
+    "criteria": [
+     "Uses a one-word plain command",
+     "Does not add a politeness word"
+    ],
+    "model": [
+     "Kwụsị!",
+     "Stop!"
+    ],
+    "evidence": [
+     "Kwụsị!",
+     "Stop!"
+    ]
+   }
+  ]
  },
  {
   "level": "B1",
@@ -577,7 +609,39 @@ export const EXT_ADV_IG_2 = advBlock('ig', 32, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You meet your friend Tom in the street and greet him in a friendly everyday way.",
+    "criteria": [
+     "Greets Tom by name",
+     "Uses the short friendly greeting Kedu, not a title or news style"
+    ],
+    "model": [
+     "Tom Kedu.",
+     "Hello, Tom."
+    ],
+    "evidence": [
+     "Tom Kedu.",
+     "Hello, Tom."
+    ]
+   },
+   {
+    "prompt": "You are writing a sign for visitors to a historic site telling every reader not to deface the structures by marking or scratching graffiti.",
+    "criteria": [
+     "Uses the negative form with -la (Emebila)",
+     "Addresses all readers, not one person with a spoken order"
+    ],
+    "model": [
+     "Emebila saịtị ahụ site n'ise akara maọbụ ịkanye grafiti n'ime ihe ndi owuwu.",
+     "Do not deface the site by marking or scratching graffiti into structures."
+    ],
+    "evidence": [
+     "Emebila saịtị ahụ site n'ise akara maọbụ ịkanye grafiti n'ime ihe ndi owuwu.",
+     "Do not deface the site by marking or scratching graffiti into structures."
+    ]
+   }
+  ]
  },
  {
   "level": "B2",
@@ -770,7 +834,39 @@ export const EXT_ADV_IG_2 = advBlock('ig', 32, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "A friend is about to touch something dangerous and you say one word to halt them.",
+    "criteria": [
+     "Uses a one-word plain command",
+     "Does not use the formal ekwesịrị construction"
+    ],
+    "model": [
+     "Kwụsị!",
+     "Stop!"
+    ],
+    "evidence": [
+     "Kwụsị!",
+     "Stop!"
+    ]
+   },
+   {
+    "prompt": "You are writing a manual for many readers and the first step is that the light switch must be turned off or the cable disconnected.",
+    "criteria": [
+     "Opens with the ordering word Nke mbụ",
+     "Uses ekwesịrị followed by an ị-infinitive rather than a bare command"
+    ],
+    "model": [
+     "Nke mbụ, ekwesịrị ịgbanyụ ihe ngbanye ọkụ ma ọ bụ na-ewepụrụ ihe eriri ọkụ ya",
+     "First, the switch for the light fixture needs to be turned off or the cable disconnected."
+    ],
+    "evidence": [
+     "Nke mbụ, ekwesịrị ịgbanyụ ihe ngbanye ọkụ ma ọ bụ na-ewepụrụ ihe eriri ọkụ ya",
+     "First, the switch for the light fixture needs to be turned off or the cable disconnected."
+    ]
+   }
+  ]
  },
  {
   "level": "C1",

@@ -401,7 +401,39 @@ export const EXT_ADV_OM_2 = advBlock('om', 32, [
     "Suufiin uffannaa beekamaa hojiiti, namoonni waliin hojjetan immoo walii walii isaanii maqaa maatiitiin yookaan gita hojii isaaniitiin wal waamu. Obbo Kosteloon kan jedhan yeroo humna Niwukilaarii maddisiisuun karaa dinagdee danda’amu, Awustiraaliyaan faayidaa isaa argachuu qabdi. Ani gara hojiiwwan koo hundaatti Wiixatan deebi’a jedheen yaada,” jedhe Aariyaas dubbii isaa keessatti.",
     "The model names people by title, family name and role, and quotes a named speaker."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are writing a formal report quoting a man named Costello, whom you refer to respectfully, on Australia and nuclear power.",
+    "criteria": [
+     "Uses the title for Mr before the family name",
+     "Reports his statement with the reporting phrase"
+    ],
+    "model": [
+     "Obbo Kosteloon kan jedhan yeroo humna Niwukilaarii maddisiisuun karaa dinagdee danda’amu, Awustiraaliyaan faayidaa isaa argachuu qabdi.",
+     "Mr Costello said that when nuclear power generation becomes economically viable, Australia should pursue its use."
+    ],
+    "evidence": [
+     "Obbo Kosteloon kan jedhan yeroo humna Niwukilaarii maddisiisuun karaa dinagdee danda’amu, Awustiraaliyaan faayidaa isaa argachuu qabdi.",
+     "Mr Costello said that when nuclear power generation becomes economically viable, Australia should pursue its use."
+    ]
+   },
+   {
+    "prompt": "A new employee asks how coworkers address each other at a Japanese-style office. Explain the professional way of naming one another.",
+    "criteria": [
+     "Mentions family names or job titles",
+     "Does not use given names"
+    ],
+    "model": [
+     "Suufiin uffannaa beekamaa hojiiti, namoonni waliin hojjetan immoo walii walii isaanii maqaa maatiitiin yookaan gita hojii isaaniitiin wal waamu.",
+     "Suits are standard business attire, and coworkers call each other by their family names or by job titles."
+    ],
+    "evidence": [
+     "Suufiin uffannaa beekamaa hojiiti, namoonni waliin hojjetan immoo walii walii isaanii maqaa maatiitiin yookaan gita hojii isaaniitiin wal waamu.",
+     "Suits are standard business attire, and coworkers call each other by their family names or by job titles."
+    ]
+   }
+  ]
  },
  {
   "level": "B2",
@@ -642,7 +674,39 @@ export const EXT_ADV_OM_2 = advBlock('om', 32, [
     "Tayfonichi gara Chaayinti kudhaa tokko kph’dhaan akka deemu eegama. Sababiin du’aatii isaa akka beeksifametti kansaari tuubboo afuuffee fincaanii isa mudateefiidha. Balaliisichi adda kan baafame akka Hogganaa Iskuudiren Diilookrit Paataavee akka ta’e adda baafamee ture. Ani namootni na deggeruuf fedha qaban jiraachuusaaniif nan gammada.",
     "The model keeps three formal impersonal lines and then ends with one personal sentence."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are writing a formal weather report stating, without naming any speaker, that a typhoon is expected to move toward China.",
+    "criteria": [
+     "Uses the impersonal verb for is expected",
+     "Names no personal speaker"
+    ],
+    "model": [
+     "Tayfonichi gara Chaayinti kudhaa tokko kph’dhaan akka deemu eegama.",
+     "The typhoon is estimated to be moving toward China at eleven kph."
+    ],
+    "evidence": [
+     "Tayfonichi gara Chaayinti kudhaa tokko kph’dhaan akka deemu eegama.",
+     "The typhoon is estimated to be moving toward China at eleven kph."
+    ]
+   },
+   {
+    "prompt": "You are talking about yourself to a friend and say that you are glad there are people willing to support you.",
+    "criteria": [
+     "Speaks in the first person with the word for I",
+     "Uses a first-person verb"
+    ],
+    "model": [
+     "Ani namootni na deggeruuf fedha qaban jiraachuusaaniif nan gammada.",
+     "I am happy that there are people willing to support me."
+    ],
+    "evidence": [
+     "Ani namootni na deggeruuf fedha qaban jiraachuusaaniif nan gammada.",
+     "I am happy that there are people willing to support me."
+    ]
+   }
+  ]
  },
  {
   "level": "C1",

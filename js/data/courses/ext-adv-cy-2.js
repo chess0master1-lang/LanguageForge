@@ -422,7 +422,39 @@ export const EXT_ADV_CY_2 = advBlock('cy', 52, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You meet an older stranger at a reception and ask how they are.",
+    "criteria": [
+     "Uses the polite pronoun chi",
+     "Uses the verb form dych, not wyt"
+    ],
+    "model": [
+     "Sut dych chi?",
+     "How are you?"
+    ],
+    "evidence": [
+     "Sut dych chi?",
+     "How are you?"
+    ]
+   },
+   {
+    "prompt": "You ask a friend your own age whether they speak English.",
+    "criteria": [
+     "Uses the informal pronoun ti",
+     "Uses wyt, not ydych"
+    ],
+    "model": [
+     "Wyt ti'n siarad Saesneg?",
+     "Do you speak English?"
+    ],
+    "evidence": [
+     "Wyt ti'n siarad Saesneg?",
+     "Do you speak English?"
+    ]
+   }
+  ]
  },
  {
   "level": "B1",
@@ -604,7 +636,39 @@ export const EXT_ADV_CY_2 = advBlock('cy', 52, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You tell your younger brother that he should listen to his imam.",
+    "criteria": [
+     "Uses dylet ti",
+     "Uses dy, not eich"
+    ],
+    "model": [
+     "Dylet ti wrando ar dy imâm.",
+     "You should listen to your imam."
+    ],
+    "evidence": [
+     "Dylet ti wrando ar dy imâm.",
+     "You should listen to your imam."
+    ]
+   },
+   {
+    "prompt": "You advise a respected elderly visitor that he should listen to his imam.",
+    "criteria": [
+     "Uses dylech chi",
+     "Uses eich, not dy"
+    ],
+    "model": [
+     "Dylech chi wrando ar eich imâm.",
+     "You should listen to your imam."
+    ],
+    "evidence": [
+     "Dylech chi wrando ar eich imâm.",
+     "You should listen to your imam."
+    ]
+   }
+  ]
  },
  {
   "level": "B2",
@@ -790,6 +854,38 @@ export const EXT_ADV_CY_2 = advBlock('cy', 52, [
     "Esgusodwch fi, ond o ble ydych chi'n dod? Ydych chi'n siarad Cymraeg? Sut dych chi? Dw i'n hoffi garddio.",
     "The model asks politely with ydych chi, uses the short form dych chi once, and ends with the spoken dw i'n."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You write a careful, formal note to a stranger asking whether they want to go to space.",
+    "criteria": [
+     "Uses the full form ydych",
+     "Does not shorten to dych or dach"
+    ],
+    "model": [
+     "Ydych chi eisiau mynd i'r gofod?",
+     "Do you want to go to space?"
+    ],
+    "evidence": [
+     "Ydych chi eisiau mynd i'r gofod?",
+     "Do you want to go to space?"
+    ]
+   },
+   {
+    "prompt": "You are chatting casually and tell a friend that you own a book, using the relaxed spoken pattern.",
+    "criteria": [
+     "Uses the spoken construction with gen i",
+     "Does not use gennyf"
+    ],
+    "model": [
+     "Mae llyfr gen i.",
+     "I have a book."
+    ],
+    "evidence": [
+     "Mae llyfr gen i.",
+     "I have a book."
+    ]
+   }
+  ]
  }
 ]);

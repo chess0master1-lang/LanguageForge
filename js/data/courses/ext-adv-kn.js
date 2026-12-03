@@ -523,7 +523,39 @@ export const EXT_ADV_KN = advBlock('kn', 25, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "Chatting casually with a friend outside a house, you ask whether the two of you can go inside.",
+    "criteria": [
+     "Uses the spoken question particle -ಆ",
+     "Uses ಹೋಗಬಹುದಾ"
+    ],
+    "model": [
+     "ನಾವು ಒಳಗಡೆ ಹೋಗಬಹುದಾ?",
+     "Can we go inside?"
+    ],
+    "evidence": [
+     "ನಾವು ಒಳಗಡೆ ಹೋಗಬಹುದಾ?",
+     "Can we go inside?"
+    ]
+   },
+   {
+    "prompt": "In a formal setting you ask an official for permission to put an object down here.",
+    "criteria": [
+     "Uses the more formal question particle -ಏ",
+     "Uses ಇಡಬಹುದೇ"
+    ],
+    "model": [
+     "ನಾನು ಅದನ್ನು ಇಲ್ಲಿ ಇಡಬಹುದೇ?",
+     "May I put it here?"
+    ],
+    "evidence": [
+     "ನಾನು ಅದನ್ನು ಇಲ್ಲಿ ಇಡಬಹುದೇ?",
+     "May I put it here?"
+    ]
+   }
+  ]
  },
  {
   "level": "B1",

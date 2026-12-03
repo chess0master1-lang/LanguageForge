@@ -753,7 +753,41 @@ export const EXT_ADV_MN = advBlock('mn', 25, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are writing a news report that officials said a formal anniversary event was scheduled for a later date. Use the formal news pattern.",
+    "criteria": [
+     "Uses хэмээн, not гэж",
+     "Ends with the narrative past хэлэв",
+     "Reports the later anniversary event"
+    ],
+    "model": [
+     "Албан ёсны ойн арга хэмжээг хожмын өдөр товлосон хэмээн албаны хүн хэлэв.",
+     "A formal anniversary event was scheduled for a later date, officials said."
+    ],
+    "evidence": [
+     "Албан ёсны ойн арга хэмжээг хожмын өдөр товлосон хэмээн албаны хүн хэлэв.",
+     "A formal anniversary event was scheduled for a later date, officials said."
+    ]
+   },
+   {
+    "prompt": "You tell a friend in everyday speech that he said he would come at once.",
+    "criteria": [
+     "Uses гэж after the reported words",
+     "Ends with the verb хэлсэн",
+     "Reports that he will come"
+    ],
+    "model": [
+     "Тэр нэг удаа ирнэ гэж хэлсэн.",
+     "He said he would come at once."
+    ],
+    "evidence": [
+     "Тэр нэг удаа ирнэ гэж хэлсэн.",
+     "He said he would come at once."
+    ]
+   }
+  ]
  },
  {
   "level": "B1",

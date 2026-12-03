@@ -964,7 +964,39 @@ export const EXT_ADV_FA = advBlock('fa', 29, [
     "می خواستم مستقل کار کنم، برای همین شرکت رو ترک کردم. کار مستقل خیلی سخت است، ولی من تسلیم نمی‌شوم چون چیزی دارم که ارزش جنگیدن دارد. من بلند پروازی دارم، به همین دلیل سخت کار می کنم. این تصمیم درست بود، زیرا حالا خوشحالم. من قویاً به آن اعتقاد دارم.",
     "Each reason and consequence sits in its own verb-final clause, and the opinion is closed with a firm statement of belief."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You write a formal report explaining that a woman was in trouble because she had lost her passport.",
+    "criteria": [
+     "Uses the formal written reason word زیرا",
+     "Does not use the spoken رو"
+    ],
+    "model": [
+     "او مشکل داشت زیرا گذرنامه اش را گم کرده بود.",
+     "She was in trouble because she had lost her passport."
+    ],
+    "evidence": [
+     "او مشکل داشت زیرا گذرنامه اش را گم کرده بود.",
+     "She was in trouble because she had lost her passport."
+    ]
+   },
+   {
+    "prompt": "Chatting with a friend, you explain that you left the firm because you wanted to work independently.",
+    "criteria": [
+     "Uses the spoken consequence phrase برای همین",
+     "Uses spoken رو for the object"
+    ],
+    "model": [
+     "می خواستم مستقل کار کنم، برای همین شرکت رو ترک کردم.",
+     "I wanted to work independently, so I left the firm."
+    ],
+    "evidence": [
+     "می خواستم مستقل کار کنم، برای همین شرکت رو ترک کردم.",
+     "I wanted to work independently, so I left the firm."
+    ]
+   }
+  ]
  },
  {
   "level": "B2",

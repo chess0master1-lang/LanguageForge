@@ -444,7 +444,39 @@ export const EXT_ADV_GA = advBlock('ga', 47, [
     "Gabh mo leithscéal. Lorg an focal seo san fhoclóir, le do thoil. Cuir masc ort, le do thoil. Meas tú an bhféadfainn labhairt leat, go príobháideach, le do thoil?",
     "The model apologises first, softens two commands with le do thoil and ends with an bhféadfainn."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are a shop assistant asking a customer you do not know to put on a mask.",
+    "criteria": [
+     "Adds le do thoil",
+     "Does not give a bare command"
+    ],
+    "model": [
+     "Cuir masc ort, le do thoil.",
+     "Please wear a mask."
+    ],
+    "evidence": [
+     "Cuir masc ort, le do thoil.",
+     "Please wear a mask."
+    ]
+   },
+   {
+    "prompt": "You want a private word with your manager and ask as politely as possible.",
+    "criteria": [
+     "Uses the question with an bhféadfainn",
+     "Includes le do thoil"
+    ],
+    "model": [
+     "Meas tú an bhféadfainn labhairt leat, go príobháideach, le do thoil?",
+     "Could I speak to you, in private, please?"
+    ],
+    "evidence": [
+     "Meas tú an bhféadfainn labhairt leat, go príobháideach, le do thoil?",
+     "Could I speak to you, in private, please?"
+    ]
+   }
+  ]
  },
  {
   "level": "B1",

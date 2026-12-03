@@ -396,7 +396,39 @@ export const EXT_ADV_GOS = advBlock('gos', 13, [
     "Schrief asjeblieft mit n pen. Beantwoord mien vroagen. Proat mit mie! Lain mie asjeblieft dien mes. Nait schraaien asjeblieft.",
     "The compact model contrasts requests with an explicit please and direct instructions."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are at a neighbour's house and want to borrow their knife. Ask in a considerate way.",
+    "criteria": [
+     "Includes the explicit politeness word asjeblieft",
+     "Names the action, recipient and object (lend me your knife)"
+    ],
+    "model": [
+     "Lain mie asjeblieft dien mes.",
+     "Please lend me your knife."
+    ],
+    "evidence": [
+     "Lain mie asjeblieft dien mes.",
+     "Please lend me your knife."
+    ]
+   },
+   {
+    "prompt": "A child next to you is upset and about to burst into tears. Ask them, in considerate wording, not to cry.",
+    "criteria": [
+     "Includes asjeblieft",
+     "Expresses a negative request not to cry"
+    ],
+    "model": [
+     "Nait schraaien asjeblieft.",
+     "Please don't cry."
+    ],
+    "evidence": [
+     "Nait schraaien asjeblieft.",
+     "Please don't cry."
+    ]
+   }
+  ]
  },
  {
   "level": "B1",
@@ -1068,7 +1100,39 @@ export const EXT_ADV_GOS = advBlock('gos', 13, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are arranging an appointment with a service provider whose proposed date does not suit you. Ask them to propose another date.",
+    "criteria": [
+     "Phrased as a question requesting a suggestion",
+     "Asks for another date"
+    ],
+    "model": [
+     "Kinst doe n aander doatum veurstellen?",
+     "Could you suggest another date?"
+    ],
+    "evidence": [
+     "Kinst doe n aander doatum veurstellen?",
+     "Could you suggest another date?"
+    ]
+   },
+   {
+    "prompt": "A friend is hesitating about a dish they have not tasted. Give them direct, plain advice to try it.",
+    "criteria": [
+     "A direct statement of advice, not a question",
+     "Uses most (should) with the verb to try"
+    ],
+    "model": [
+     "Most t perbaaiern.",
+     "You should try it."
+    ],
+    "evidence": [
+     "Most t perbaaiern.",
+     "You should try it."
+    ]
+   }
+  ]
  },
  {
   "level": "B1",
@@ -2188,7 +2252,39 @@ export const EXT_ADV_GOS = advBlock('gos', 13, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "In a careful professional discussion someone makes a claim you doubt. State a measured reservation about your own certainty rather than dismissing the idea.",
+    "criteria": [
+     "Locates the doubt in the speaker's certainty (not sure)",
+     "Does not call the idea absurd"
+    ],
+    "model": [
+     "k Wait nait zeker of dat apmoal woar is.",
+     "I'm not sure if all of that is true."
+    ],
+    "evidence": [
+     "k Wait nait zeker of dat apmoal woar is.",
+     "I'm not sure if all of that is true."
+    ]
+   },
+   {
+    "prompt": "In a casual chat with a friend they suggest something you find ridiculous. Reject it bluntly.",
+    "criteria": [
+     "Uses the explicit, strong rejection calling it absurd",
+     "Informal and direct, no hedging"
+    ],
+    "model": [
+     "Mor dat is ja absörd.",
+     "But that's absurd though."
+    ],
+    "evidence": [
+     "Mor dat is ja absörd.",
+     "But that's absurd though."
+    ]
+   }
+  ]
  },
  {
   "level": "C1",
@@ -2944,6 +3040,38 @@ export const EXT_ADV_GOS = advBlock('gos', 13, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "In an everyday conversation you need to borrow something small from an acquaintance. Make the conversational request, naming the object and the person.",
+    "criteria": [
+     "Explicit politeness word asjeblieft",
+     "Names recipient (me) and object"
+    ],
+    "model": [
+     "Lain mie asjeblieft dien mes.",
+     "Please lend me your knife."
+    ],
+    "evidence": [
+     "Lain mie asjeblieft dien mes.",
+     "Please lend me your knife."
+    ]
+   },
+   {
+    "prompt": "You are writing the copyright notice for a booklet. State a precisely delimited restriction on reproducing its contents.",
+    "criteria": [
+     "Impersonal wording covering any manner of reproduction",
+     "Includes the condition of absent written permission (zunder schriftelke toustemmen)"
+    ],
+    "model": [
+     "Der mag niks oet dit boukje overnomen worden, op wat veur menaaier din ook, zunder schriftelke toustemmen van de schriefster of schriever.",
+     "Nothing from this booklet may be reproduced in any form without written permission from the author."
+    ],
+    "evidence": [
+     "Der mag niks oet dit boukje overnomen worden, op wat veur menaaier din ook, zunder schriftelke toustemmen van de schriefster of schriever.",
+     "Nothing from this booklet may be reproduced in any form without written permission from the author."
+    ]
+   }
+  ]
  }
 ]);

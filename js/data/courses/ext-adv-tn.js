@@ -269,7 +269,39 @@ export const EXT_ADV_TN = advBlock('tn', 30, [
     "Dumela, wetsho. Ke a leboga, ke ka rata jalo. Go siame. Ke tla leka go tla morago ga tiro. Ke na le tsala e e buang Setswana, o a nthusa. Nna le letsatsi le le monate, wetsho.",
     "The model greets, accepts politely, sets a time with ke tla leka go and ends with a set wish."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "A host asks where you would like to travel, and you answer politely rather than bluntly saying you want to go to Gaborone.",
+    "criteria": [
+     "Uses the polite phrase meaning I could like",
+     "Names Gaborone"
+    ],
+    "model": [
+     "Ke ka rata go ya kwa Gaborone.",
+     "I'd like to go to Gaborone."
+    ],
+    "evidence": [
+     "Ke ka rata go ya kwa Gaborone.",
+     "I'd like to go to Gaborone."
+    ]
+   },
+   {
+    "prompt": "You need help from a neighbour and want to ask for it politely.",
+    "criteria": [
+     "Uses the polite phrase meaning I ask for",
+     "Includes your (the neighbour's) help"
+    ],
+    "model": [
+     "Ke kopa thuso ya gago.",
+     "I need your help."
+    ],
+    "evidence": [
+     "Ke kopa thuso ya gago.",
+     "I need your help."
+    ]
+   }
+  ]
  },
  {
   "level": "B1",

@@ -1133,7 +1133,39 @@ export const EXT_ADV_SR = advBlock('sr', 29, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You approach a hotel employee you have never met to tell them your group has a serious problem.",
+    "criteria": [
+     "Opens with the formal Izvinite",
+     "Does not use informal Izvini"
+    ],
+    "model": [
+     "Izvinite, imamo ozbiljan problem.",
+     "Excuse me, we have a serious problem."
+    ],
+    "evidence": [
+     "Izvinite, imamo ozbiljan problem.",
+     "Excuse me, we have a serious problem."
+    ]
+   },
+   {
+    "prompt": "You and your friends are stuck at a station and ask a stranger politely for a hand.",
+    "criteria": [
+     "Uses Možete li da with the -ete ending",
+     "Does not use a bare command"
+    ],
+    "model": [
+     "Možete li da nam pomognete?",
+     "Can you give us a hand?"
+    ],
+    "evidence": [
+     "Možete li da nam pomognete?",
+     "Can you give us a hand?"
+    ]
+   }
+  ]
  },
  {
   "level": "B2",

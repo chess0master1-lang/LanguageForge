@@ -402,7 +402,39 @@ export const EXT_ADV_EU_2 = advBlock('eu', 32, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You ask a close childhood friend, whom you address informally, to lend you their book.",
+    "criteria": [
+     "Uses the informal verb form -k (iezadak)",
+     "Uses hire, not zure"
+    ],
+    "model": [
+     "Utz iezadak, mesedez, hire liburua.",
+     "Please lend me your book."
+    ],
+    "evidence": [
+     "Utz iezadak, mesedez, hire liburua.",
+     "Please lend me your book."
+    ]
+   },
+   {
+    "prompt": "You ask a new neighbour you address politely to lend you their book.",
+    "criteria": [
+     "Uses the polite verb form iezadazu",
+     "Uses zure, not hire"
+    ],
+    "model": [
+     "Utz iezadazu, mesedez, zure liburua.",
+     "Please lend me your book."
+    ],
+    "evidence": [
+     "Utz iezadazu, mesedez, zure liburua.",
+     "Please lend me your book."
+    ]
+   }
+  ]
  },
  {
   "level": "B1",
@@ -588,7 +620,39 @@ export const EXT_ADV_EU_2 = advBlock('eu', 32, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are in a public building and need a stranger to open the door for you.",
+    "criteria": [
+     "Includes mesedez",
+     "Asks as a question with -ke rather than a bare command"
+    ],
+    "model": [
+     "Irekiko zenuke, mesedez, atea?",
+     "Would you please open the door?"
+    ],
+    "evidence": [
+     "Irekiko zenuke, mesedez, atea?",
+     "Would you please open the door?"
+    ]
+   },
+   {
+    "prompt": "You stop a passer-by in the street and want to find the library.",
+    "criteria": [
+     "Opens with barkatu to get attention",
+     "Asks where the library is"
+    ],
+    "model": [
+     "Barkatu, non dago liburutegia?",
+     "Excuse me, where is the library?"
+    ],
+    "evidence": [
+     "Barkatu, non dago liburutegia?",
+     "Excuse me, where is the library?"
+    ]
+   }
+  ]
  },
  {
   "level": "C1",

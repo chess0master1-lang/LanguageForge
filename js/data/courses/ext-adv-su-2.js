@@ -458,7 +458,41 @@ export const EXT_ADV_SU_2 = advBlock('su', 32, [
     "Inya téh kasohor ku sakuriling dunya. Anjeunna pupus di Osaka dinten Salasa. Maranéhna geus siap.",
     "Model: inya and maranéhna are the informal pronouns, anjeunna the polite one."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You talk to a friend of your own age and tell him that he should bear that in mind.",
+    "criteria": [
+     "Uses the informal manéh",
+     "Does not use anjeun",
+     "Says he should bear it in mind"
+    ],
+    "model": [
+     "Manéh kudu paham itu.",
+     "You should bear that in mind."
+    ],
+    "evidence": [
+     "Manéh kudu paham itu.",
+     "You should bear that in mind."
+    ]
+   },
+   {
+    "prompt": "You speak respectfully about an elderly man who died, saying he died in Osaka on Tuesday.",
+    "criteria": [
+     "Uses the polite anjeunna",
+     "Does not use inya",
+     "Says he died in Osaka on Tuesday"
+    ],
+    "model": [
+     "Anjeunna pupus di Osaka dinten Salasa.",
+     "He died in Osaka on Tuesday."
+    ],
+    "evidence": [
+     "Anjeunna pupus di Osaka dinten Salasa.",
+     "He died in Osaka on Tuesday."
+    ]
+   }
+  ]
  },
  {
   "level": "B2",
@@ -699,7 +733,41 @@ export const EXT_ADV_SU_2 = advBlock('su', 32, [
     "Jalur cai Inlandia tiasa janten tema anu sae kanggo liburan. Anjeunna henteu netepkeun angka pikeun pemotongan éta, nyarios bahwa éta bade didamel dumasar tina hasil ekonomi Tiongkok. Inya teu boga cekap pangalaman.",
     "Model: tiasa and henteu are the polite forms, teu in the last sentence is the everyday form."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are with a friend and tell him he can figure it out later, in everyday speech.",
+    "criteria": [
+     "Uses bisa for can",
+     "Does not use tiasa",
+     "Says he can figure it out later"
+    ],
+    "model": [
+     "Manéh bisa mikirkeun engké.",
+     "You can figure it out later."
+    ],
+    "evidence": [
+     "Manéh bisa mikirkeun engké.",
+     "You can figure it out later."
+    ]
+   },
+   {
+    "prompt": "You are writing polite travel copy and say that inland waterways can be a good theme for a holiday.",
+    "criteria": [
+     "Uses tiasa for can",
+     "Does not use bisa",
+     "Mentions inland waterways and holiday"
+    ],
+    "model": [
+     "Jalur cai Inlandia tiasa janten tema anu sae kanggo liburan.",
+     "Inland waterways can be a good theme to base a holiday around."
+    ],
+    "evidence": [
+     "Jalur cai Inlandia tiasa janten tema anu sae kanggo liburan.",
+     "Inland waterways can be a good theme to base a holiday around."
+    ]
+   }
+  ]
  },
  {
   "level": "C1",

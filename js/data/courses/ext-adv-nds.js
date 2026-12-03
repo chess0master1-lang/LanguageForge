@@ -781,7 +781,41 @@ export const EXT_ADV_NDS = advBlock('nds', 15, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are speaking to an older stranger at your door and ask what the stranger is doing. Use the polite form of you.",
+    "criteria": [
+     "Uses the capital-letter polite Se",
+     "Uses the plural verb form doot",
+     "Asks what the person is doing"
+    ],
+    "model": [
+     "Wat doot Se?",
+     "What are you doing?"
+    ],
+    "evidence": [
+     "Wat doot Se?",
+     "What are you doing?"
+    ]
+   },
+   {
+    "prompt": "You are talking to a friend and ask whether the friend can help you.",
+    "criteria": [
+     "Uses the informal du",
+     "Uses mi for to me",
+     "Asks whether the friend can help"
+    ],
+    "model": [
+     "Kannst du mi helpen?",
+     "Can you help me?"
+    ],
+    "evidence": [
+     "Kannst du mi helpen?",
+     "Can you help me?"
+    ]
+   }
+  ]
  },
  {
   "level": "A2",
@@ -1804,7 +1838,41 @@ export const EXT_ADV_NDS = advBlock('nds', 15, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You phone an office and ask whether a man you do not know well, Mr Johnson, is in.",
+    "criteria": [
+     "Uses Herr before the surname",
+     "Does not use a first name",
+     "Asks whether he is in"
+    ],
+    "model": [
+     "Is Herr Johnson dor?",
+     "Is Mr Johnson in?"
+    ],
+    "evidence": [
+     "Is Herr Johnson dor?",
+     "Is Mr Johnson in?"
+    ]
+   },
+   {
+    "prompt": "You meet your friend Mike in the morning and greet him with his first name.",
+    "criteria": [
+     "Greets with Goden Morgen",
+     "Uses the first name Mike",
+     "Does not use Herr"
+    ],
+    "model": [
+     "Goden Morgen, Mike.",
+     "Good morning, Mike."
+    ],
+    "evidence": [
+     "Goden Morgen, Mike.",
+     "Good morning, Mike."
+    ]
+   }
+  ]
  },
  {
   "level": "B1",
@@ -2443,7 +2511,41 @@ export const EXT_ADV_NDS = advBlock('nds', 15, [
     "Kunnst du mi den Weg na ’n Haven wiesen? Velen Dank! Wees bedankt för dien Hülp. Dree Beer un en Tequila harr ik geern. Bedankt!",
     "The model separates a softened request, formal thanks, a polite order and everyday thanks in five attested sentences."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You stop a passer-by and ask in a softened way whether the person could show you the way to the port.",
+    "criteria": [
+     "Uses the softer Kunnst du",
+     "Includes mi for to me",
+     "Asks about the way to the port"
+    ],
+    "model": [
+     "Kunnst du mi den Weg na ’n Haven wiesen?",
+     "Could you show me the way to the port?"
+    ],
+    "evidence": [
+     "Kunnst du mi den Weg na ’n Haven wiesen?",
+     "Could you show me the way to the port?"
+    ]
+   },
+   {
+    "prompt": "You are giving a formal speech at an event and want to say that you are highly honoured that the president is present today.",
+    "criteria": [
+     "Uses a full clause with dat",
+     "Uses the word Ehr for honour",
+     "Mentions the president"
+    ],
+    "model": [
+     "Dat is för mi en grote Ehr, dat vondaag de Präsident dor is.",
+     "I am highly honored by the presence of the president."
+    ],
+    "evidence": [
+     "Dat is för mi en grote Ehr, dat vondaag de Präsident dor is.",
+     "I am highly honored by the presence of the president."
+    ]
+   }
+  ]
  },
  {
   "level": "C1",

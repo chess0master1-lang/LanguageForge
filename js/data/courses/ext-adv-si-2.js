@@ -462,7 +462,41 @@ export const EXT_ADV_SI_2 = advBlock('si', 32, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are writing a formal letter and say that you help him, using the written register.",
+    "criteria": [
+     "Uses the written verb ending -මි",
+     "Uses මම, not මං",
+     "Says you help him"
+    ],
+    "model": [
+     "මම ඔහුට උදවු කරමි.",
+     "I help him."
+    ],
+    "evidence": [
+     "මම ඔහුට උදවු කරමි.",
+     "I help him."
+    ]
+   },
+   {
+    "prompt": "You are chatting with a friend and tell a mutual friend in spoken style that you help him.",
+    "criteria": [
+     "Uses the spoken verb ending -නවා",
+     "Uses the short spoken pronoun මං",
+     "Says you help him"
+    ],
+    "model": [
+     "මං ඔහුට උදවු කරනවා.",
+     "I help him."
+    ],
+    "evidence": [
+     "මං ඔහුට උදවු කරනවා.",
+     "I help him."
+    ]
+   }
+  ]
  },
  {
   "level": "C1",

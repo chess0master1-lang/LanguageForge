@@ -441,7 +441,39 @@ export const EXT_ADV_KEA = advBlock('kea', 30, [
     "Juiz fla Blake ma éra “kuazi inivitável” ki el sa baba pa kadia. Sr. Costello fla ma oras ki jerason di inerjia nukliar bira ekonomikamenti viável, Austrália debe buska se uzu. Danielle Lantagne, un peritu di ONU pa kel duénsa, fla ma kel surtu foi provavelmenti kauzadu pa forsas di manutenson di pas. “Nos tudu nu staba sinplismenti en stadu di xoki”, mai fla.",
     "The model reports two titled speakers formally and ends with a first-person quotation."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are writing a formal news report that a man called Costello, with the title Mr, said Australia should pursue nuclear power once it is economically viable.",
+    "criteria": [
+     "Puts the title before the name",
+     "Reports the speech with the formal reporting phrase"
+    ],
+    "model": [
+     "Sr. Costello fla ma oras ki jerason di inerjia nukliar bira ekonomikamenti viável, Austrália debe buska se uzu.",
+     "Mr Costello said that when nuclear power generation becomes economically viable, Australia should pursue its use."
+    ],
+    "evidence": [
+     "Sr. Costello fla ma oras ki jerason di inerjia nukliar bira ekonomikamenti viável, Austrália debe buska se uzu.",
+     "Mr Costello said that when nuclear power generation becomes economically viable, Australia should pursue its use."
+    ]
+   },
+   {
+    "prompt": "You are quoting, in the speaker's own first-person words in quotation marks, a person called Arias saying he expects to return to his duties on Monday.",
+    "criteria": [
+     "Quotes the speaker's own words in the first person",
+     "Marks the quote with quotation marks and names the speaker"
+    ],
+    "model": [
+     "“N ta spera volta pa tudu nhas funson na sigunda-fera”, Arias fla nun diklarason.",
+     "I expect to return to all my duties on Monday,\" Arias said in a statement."
+    ],
+    "evidence": [
+     "“N ta spera volta pa tudu nhas funson na sigunda-fera”, Arias fla nun diklarason.",
+     "I expect to return to all my duties on Monday,\" Arias said in a statement."
+    ]
+   }
+  ]
  },
  {
   "level": "B1",
@@ -1247,7 +1279,39 @@ export const EXT_ADV_KEA = advBlock('kea', 30, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are writing a travel guide and tell the reader directly that in every case they must book by phone with the airline.",
+    "criteria": [
+     "Addresses the reader directly with the word for you",
+     "Uses the word for must"
+    ],
+    "model": [
+     "Na tudu kazu, bu debe faze rizerva pa tilifoni diretamenti ku konpanhia aériu.",
+     "In all cases, you must book by phone directly with the airline."
+    ],
+    "evidence": [
+     "Na tudu kazu, bu debe faze rizerva pa tilifoni diretamenti ku konpanhia aériu.",
+     "In all cases, you must book by phone directly with the airline."
+    ]
+   },
+   {
+    "prompt": "You are writing general advice about anyone who plans to visit a country that could be considered a war zone, without addressing the reader directly.",
+    "criteria": [
+     "Speaks of anyone in general rather than the reader",
+     "Uses the word for should or must"
+    ],
+    "model": [
+     "Kualker algen ki sa ta plania un vizita a un país ki pode ser konsideradu un zona di géra debe resebe formason prufisional.",
+     "Anyone planning a visit to a country that could be considered a war zone should get professional training."
+    ],
+    "evidence": [
+     "Kualker algen ki sa ta plania un vizita a un país ki pode ser konsideradu un zona di géra debe resebe formason prufisional.",
+     "Anyone planning a visit to a country that could be considered a war zone should get professional training."
+    ]
+   }
+  ]
  },
  {
   "level": "B2",

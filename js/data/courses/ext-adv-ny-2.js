@@ -204,7 +204,41 @@ export const EXT_ADV_NY_2 = advBlock('ny', 32, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You meet an elderly stranger at the clinic and ask how old he is. Speak politely.",
+    "criteria": [
+     "Uses the polite prefix mu-",
+     "Does not use iwe or u-",
+     "Asks how old"
+    ],
+    "model": [
+     "Muli ndi zaka zingati?",
+     "How old are you?"
+    ],
+    "evidence": [
+     "Muli ndi zaka zingati?",
+     "How old are you?"
+    ]
+   },
+   {
+    "prompt": "You are talking to a young child and ask whether the child sees the elephant too.",
+    "criteria": [
+     "Uses the informal iwe",
+     "Uses the subject prefix u-",
+     "Asks about seeing the elephant"
+    ],
+    "model": [
+     "Kodi iweso ukuwona njovu?",
+     "Do you see the elephant, too?"
+    ],
+    "evidence": [
+     "Kodi iweso ukuwona njovu?",
+     "Do you see the elephant, too?"
+    ]
+   }
+  ]
  },
  {
   "level": "B2",
@@ -433,7 +467,41 @@ export const EXT_ADV_NY_2 = advBlock('ny', 32, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are writing a news report that the trade commissioner Muchanga announced that Benin was to join the AU. Use the news style for a named person.",
+    "criteria": [
+     "Puts a before the name",
+     "Uses the matching prefix a- on the verb",
+     "Reports the announcement with kuti"
+    ],
+    "model": [
+     "A Muchanga omwe ndimkulu woyang'anira za malonda ndi mafakitale ku AU adalengeza kuti Benin ilowa mu AU.",
+     "AU trade and industry commissioner Albert Muchanga announced Benin was to join."
+    ],
+    "evidence": [
+     "A Muchanga omwe ndimkulu woyang'anira za malonda ndi mafakitale ku AU adalengeza kuti Benin ilowa mu AU.",
+     "AU trade and industry commissioner Albert Muchanga announced Benin was to join."
+    ]
+   },
+   {
+    "prompt": "You are in a conversation with a friend and say, in plain everyday speech, that you want to sleep.",
+    "criteria": [
+     "Uses a direct first-person statement",
+     "Does not use a news frame",
+     "Says you want to sleep"
+    ],
+    "model": [
+     "Ndifuna kugona.",
+     "I want to sleep."
+    ],
+    "evidence": [
+     "Ndifuna kugona.",
+     "I want to sleep."
+    ]
+   }
+  ]
  },
  {
   "level": "C1",

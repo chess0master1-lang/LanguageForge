@@ -438,7 +438,39 @@ export const EXT_ADV_PAP_2 = advBlock('pap', 36, [
     "Bon tardi. Bonbini. Mi por haña bo number di telefòn? Por fabor. Masha danki. Di nada.",
     "The model opens with a time-of-day greeting, makes a polite request and closes with thanks and the reply."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You meet a customer in a shop in the afternoon and want to greet them in a more careful way that names the time of day.",
+    "criteria": [
+     "Names the time of day in the greeting",
+     "Does not use the short casual greeting"
+    ],
+    "model": [
+     "Bon tardi.",
+     "Good afternoon."
+    ],
+    "evidence": [
+     "Bon tardi.",
+     "Good afternoon."
+    ]
+   },
+   {
+    "prompt": "A friend meets you in the street and you want to give a short, easy hello.",
+    "criteria": [
+     "Uses the short easy greeting",
+     "Does not name a time of day"
+    ],
+    "model": [
+     "Halo.",
+     "Hi."
+    ],
+    "evidence": [
+     "Halo.",
+     "Hi."
+    ]
+   }
+  ]
  },
  {
   "level": "B1",
@@ -630,7 +662,39 @@ export const EXT_ADV_PAP_2 = advBlock('pap', 36, [
     "Sr. Costello a bisa ku ora produkshon di energia nuklear bira ekonómikamente faktibel, Australia mester aspirá su uso. Dr. Moll ta pensa, ku algun pashènt lo por kontraé e vírùs na hòspital, i por lo ménos dos tabata empleado di salubridat di e hospital. A planea un evento di aniversario formal pa un fecha mas lat, ofisialnan a bisa. Mi por haña bo number?",
     "The model gives each speaker a title, ends a report with the officials and closes with an informal question."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are writing a formal news report that a man called Costello, with the title Mr, said Australia should pursue nuclear power once viable.",
+    "criteria": [
+     "Puts the title for Mr before the name",
+     "Reports the statement with the formal speech verb"
+    ],
+    "model": [
+     "Sr. Costello a bisa ku ora produkshon di energia nuklear bira ekonómikamente faktibel, Australia mester aspirá su uso.",
+     "Mr Costello said that when nuclear power generation becomes economically viable, Australia should pursue its use."
+    ],
+    "evidence": [
+     "Sr. Costello a bisa ku ora produkshon di energia nuklear bira ekonómikamente faktibel, Australia mester aspirá su uso.",
+     "Mr Costello said that when nuclear power generation becomes economically viable, Australia should pursue its use."
+    ]
+   },
+   {
+    "prompt": "You are reporting that a formal anniversary event was scheduled for a later date and you name the source as a group of officials at the end.",
+    "criteria": [
+     "Names the officials as the group at the end",
+     "Says the event was scheduled for a later date"
+    ],
+    "model": [
+     "A planea un evento di aniversario formal pa un fecha mas lat, ofisialnan a bisa.",
+     "A formal anniversary event was scheduled for a later date, officials said."
+    ],
+    "evidence": [
+     "A planea un evento di aniversario formal pa un fecha mas lat, ofisialnan a bisa.",
+     "A formal anniversary event was scheduled for a later date, officials said."
+    ]
+   }
+  ]
  },
  {
   "level": "B2",
@@ -857,7 +921,39 @@ export const EXT_ADV_PAP_2 = advBlock('pap', 36, [
     "A anunsiá ku e kousa di morto tabata kanser intrahepátiko di tubu di hal. A identifiká e piloto komo Lider di Eskuadron Dilokrit Pattavee. Den tur e kasonan, bo mester buk via telefòn direktamente ku e kompania di aviashon. Mi ta kontentu ku tin hende ku ke sostené mi.",
     "The model gives two impersonal announcements, one piece of advice to bo and one personal sentence."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are writing a formal announcement of the cause of death, naming no one who announced it.",
+    "criteria": [
+     "Starts with the verb and names no one",
+     "Uses the announcement verb"
+    ],
+    "model": [
+     "A anunsiá ku e kousa di morto tabata kanser intrahepátiko di tubu di hal.",
+     "The cause of death was announced as intrahepatic bile duct cancer."
+    ],
+    "evidence": [
+     "A anunsiá ku e kousa di morto tabata kanser intrahepátiko di tubu di hal.",
+     "The cause of death was announced as intrahepatic bile duct cancer."
+    ]
+   },
+   {
+    "prompt": "You are telling a friend about yourself that you are happy there are people willing to support you.",
+    "criteria": [
+     "Speaks in the first person",
+     "Uses the word for I"
+    ],
+    "model": [
+     "Mi ta kontentu ku tin hende ku ke sostené mi.",
+     "I am happy that there are people willing to support me."
+    ],
+    "evidence": [
+     "Mi ta kontentu ku tin hende ku ke sostené mi.",
+     "I am happy that there are people willing to support me."
+    ]
+   }
+  ]
  },
  {
   "level": "C1",

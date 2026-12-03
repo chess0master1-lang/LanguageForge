@@ -2865,6 +2865,38 @@ export const EXT_ADV_LFN = advBlock('lfn', 13, [
     "Cisa tu es coreta, ma me no acorda con tu. Me no pensa ce acel es un bon investi. Tua argumenta no es cualce convinsente. Considera la fatos. No person es perfeta, e nos pote ariva a un acorda pos du oras de discute.",
     "The model concedes, disagrees in two strengths, rejects the argument and closes by proposing a way to agree."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "A colleague proposes an investment you doubt. Disagree as gently as possible by softening your own claim, not attacking theirs.",
+    "criteria": [
+     "Negates the speaker's own thinking verb (me no pensa)",
+     "Does not directly call the claim wrong"
+    ],
+    "model": [
+     "Me no pensa ce acel es un bon investi.",
+     "I don't think that that's a good investment."
+    ],
+    "evidence": [
+     "Me no pensa ce acel es un bon investi.",
+     "I don't think that that's a good investment."
+    ]
+   },
+   {
+    "prompt": "In a debate someone makes an argument you find completely unconvincing. Reject it firmly.",
+    "criteria": [
+     "Uses cualce after no for 'not at all'",
+     "Addresses the listener's argument directly"
+    ],
+    "model": [
+     "Tua argumenta no es cualce convinsente.",
+     "Your argument isn't convincing at all."
+    ],
+    "evidence": [
+     "Tua argumenta no es cualce convinsente.",
+     "Your argument isn't convincing at all."
+    ]
+   }
+  ]
  }
 ]);

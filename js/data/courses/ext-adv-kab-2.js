@@ -216,7 +216,39 @@ export const EXT_ADV_KAB_2 = advBlock('kab', 28, [
     "Tzemreḍ ad truḥeḍ. Tzemrem ad tṛuḥem. Tzemremt ad tṛuḥemt. Ilaq ad teččeḍ. Atiki, ttxil-m. Di leɛnaya-nwen xedmem-t.",
     "The model gives the one-person, group and feminine-group forms and two polite requests."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are at a station counter and want to buy a ticket from the clerk, whom you do not know. Ask for it.",
+    "criteria": [
+     "Names the ticket",
+     "Adds the polite word after the thing asked for"
+    ],
+    "model": [
+     "Atiki, ttxil-m.",
+     "Ticket, please."
+    ],
+    "evidence": [
+     "Atiki, ttxil-m.",
+     "Ticket, please."
+    ]
+   },
+   {
+    "prompt": "Two neighbours are standing near you and you want to ask them politely to do something for you.",
+    "criteria": [
+     "Uses the polite wording for a request to several people",
+     "Uses a plural command form"
+    ],
+    "model": [
+     "Di leɛnaya-nwen xedmem-t.",
+     "Please do that."
+    ],
+    "evidence": [
+     "Di leɛnaya-nwen xedmem-t.",
+     "Please do that."
+    ]
+   }
+  ]
  },
  {
   "level": "B1",
@@ -408,7 +440,41 @@ export const EXT_ADV_KAB_2 = advBlock('kab', 28, [
     "Ad tesweḍ cwiṭ n lqahwa? Ad tedduḍ yid-i ɣer tḥanut? Zemreɣ ad fakkeɣ? Rju. Ɣiwel ugar!",
     "The model moves from polite questions to short commands."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "A guest has just arrived at your home. Offer them some coffee in a courteous way.",
+    "criteria": [
+     "Uses a question with ad rather than a bare command",
+     "Uses a second person verb",
+     "Mentions coffee"
+    ],
+    "model": [
+     "Ad tesweḍ cwiṭ n lqahwa?",
+     "Would you like some coffee?"
+    ],
+    "evidence": [
+     "Ad tesweḍ cwiṭ n lqahwa?",
+     "Would you like some coffee?"
+    ]
+   },
+   {
+    "prompt": "You are heading to the shop and want to invite a colleague to join you, as an invitation rather than an order.",
+    "criteria": [
+     "Phrases it as a question with ad",
+     "Uses a second person verb",
+     "Mentions the shop"
+    ],
+    "model": [
+     "Ad tedduḍ yid-i ɣer tḥanut?",
+     "Will you come to the shop with me?"
+    ],
+    "evidence": [
+     "Ad tedduḍ yid-i ɣer tḥanut?",
+     "Will you come to the shop with me?"
+    ]
+   }
+  ]
  },
  {
   "level": "B2",
@@ -632,7 +698,39 @@ export const EXT_ADV_KAB_2 = advBlock('kab', 28, [
     "Ata wayen i d-tessutreḍ. Eǧǧ-iyi ad k-t-id awiɣ. Ǧǧemt-iyi ad akent-t-id awiɣ. Tfehmem kullec? Ur telluẓeḍ ara?",
     "The model hands over, offers to one and to several people, and checks understanding."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You work at a counter and a customer has been waiting for what they ordered. Hand it over.",
+    "criteria": [
+     "Says here is the order",
+     "Uses the service wording rather than a command"
+    ],
+    "model": [
+     "Ata wayen i d-tessutreḍ.",
+     "Here's your order."
+    ],
+    "evidence": [
+     "Ata wayen i d-tessutreḍ.",
+     "Here's your order."
+    ]
+   },
+   {
+    "prompt": "You are serving a customer and want to offer to fetch the item for them.",
+    "criteria": [
+     "Starts the offer with the service word",
+     "Offers to get it for the customer"
+    ],
+    "model": [
+     "Eǧǧ-iyi ad k-t-id awiɣ.",
+     "Let me get that for you."
+    ],
+    "evidence": [
+     "Eǧǧ-iyi ad k-t-id awiɣ.",
+     "Let me get that for you."
+    ]
+   }
+  ]
  },
  {
   "level": "C1",

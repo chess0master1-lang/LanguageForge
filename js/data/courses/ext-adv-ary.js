@@ -1573,7 +1573,41 @@ export const EXT_ADV_ARY = advBlock('ary', 24, [
     "ويستلر غالية ولكن معروفة بسباب الألعاب الأولمبية الشتوية نتاع 2010. واخا أن كاع الدول كانت اسكندنافية، فراه كانو اختلافات كبيره بِين الناس و الملوك و العادات و التاريخ. والغريب أنه باين أن خدمة لبورطابل أقوى هنا من بزاف ديال المناطق الأخرى. وواخا هكاك، خود النصيحة من السلطات، وتبع كاع الإشارات. تيخرجو القروش ولكن قليل فين تيهاجمو البشر.",
     "Alternates advantage and drawback, uses واخا أن with a ف- answer, points back to the whole argument with وواخا هكاك, and keeps ولكن for simple contrast."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are chatting with a friend and want to concede a point in speech: although all the countries were Scandinavian, there were big differences.",
+    "criteria": [
+     "Uses واخا أن in speech",
+     "Introduces the main clause with ف-",
+     "Says there were big differences"
+    ],
+    "model": [
+     "واخّا أن كاع الدول كانت اسكندنافية، فراه كانو اختلافات كبيره بِين الناس و الملوك و العادات و التاريخ.",
+     "Though all the countries were Scandinavian, there were big differences between the people, the kings, the customs and the history."
+    ],
+    "evidence": [
+     "واخّا أن كاع الدول كانت اسكندنافية، فراه كانو اختلافات كبيره بِين الناس و الملوك و العادات و التاريخ.",
+     "Though all the countries were Scandinavian, there were big differences between the people, the kings, the customs and the history."
+    ]
+   },
+   {
+    "prompt": "You are writing a news report saying the authorities still do not know a man's name, although they know he is from the Uighur ethnic group. Use the written connector.",
+    "criteria": [
+     "Uses بالرغم من أنهم, not واخا",
+     "Says the authorities do not know his name",
+     "Says they know his ethnic group"
+    ],
+    "model": [
+     "ومعرفاتش السلطات سميتو حتى دابا، بالرغم من أنهم كيعرفو أنه من مجموعة الإيغور العرقية.",
+     "The authorities still do not know his name, although they know he is from the Uighur ethnic group."
+    ],
+    "evidence": [
+     "ومعرفاتش السلطات سميتو حتى دابا، بالرغم من أنهم كيعرفو أنه من مجموعة الإيغور العرقية.",
+     "The authorities still do not know his name, although they know he is from the Uighur ethnic group."
+    ]
+   }
+  ]
  },
  {
   "level": "C1",

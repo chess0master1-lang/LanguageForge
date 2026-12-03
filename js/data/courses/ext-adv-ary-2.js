@@ -852,7 +852,41 @@ export const EXT_ADV_ARY_2 = advBlock('ary', 31, [
     "اسمح لي! هل تعرفني؟ هل يمكنك مساعدتي؟ عندي مشكلة. ما عنديش الفلوس. هل أنت وحدك؟ أين هو؟",
     "Keeps the formal هل and اسمح لي and adds the problem and the missing money."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are at a government office and need help from an official you do not know. Ask whether the official can help you, in the formal register.",
+    "criteria": [
+     "Uses هل, not واش",
+     "Uses يمكنك for you can",
+     "Asks for help with مساعدتي"
+    ],
+    "model": [
+     "هل يمكنك مساعدتي؟",
+     "Can you help me?"
+    ],
+    "evidence": [
+     "هل يمكنك مساعدتي؟",
+     "Can you help me?"
+    ]
+   },
+   {
+    "prompt": "You are chatting with a friend and want to ask whether the friend speaks Arabic.",
+    "criteria": [
+     "Uses واش to open the question",
+     "Does not use هل",
+     "Asks about speaking Arabic"
+    ],
+    "model": [
+     "واش كتعرف العربية؟",
+     "Do you speak Arabic?"
+    ],
+    "evidence": [
+     "واش كتعرف العربية؟",
+     "Do you speak Arabic?"
+    ]
+   }
+  ]
  },
  {
   "level": "B1",
@@ -1037,6 +1071,40 @@ export const EXT_ADV_ARY_2 = advBlock('ary', 31, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are talking with a friend and give your opinion in everyday speech: you ought to let Tom go.",
+    "criteria": [
+     "Opens with كيبان لي",
+     "Does not use في نظري",
+     "Says you ought to let Tom go"
+    ],
+    "model": [
+     "كيبان لي، خاصّك تخلّي توم يمشي.",
+     "In my opinion, you ought to let Tom go."
+    ],
+    "evidence": [
+     "كيبان لي، خاصّك تخلّي توم يمشي.",
+     "In my opinion, you ought to let Tom go."
+    ]
+   },
+   {
+    "prompt": "You are writing a formal letter to a manager and give your opinion that Tom should be let go.",
+    "criteria": [
+     "Opens with في نظري",
+     "Does not use كيبان لي",
+     "Says you ought to let Tom go"
+    ],
+    "model": [
+     "في نظري، خاصّك تخلّي توم يمشي.",
+     "In my opinion, you ought to let Tom go."
+    ],
+    "evidence": [
+     "في نظري، خاصّك تخلّي توم يمشي.",
+     "In my opinion, you ought to let Tom go."
+    ]
+   }
+  ]
  }
 ]);

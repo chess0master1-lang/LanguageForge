@@ -181,7 +181,39 @@ export const EXT_ADV_CRH_2 = advBlock('crh', 27, [
     "Qarnıñ aşıqtımı? Qızımnı kördiñizmi? Qaideni sizge añlatıp olamayım. Saña qaideni añlatıp olamayım.",
     "Shows an informal question, a polite question and both ways of saying 'to you'."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are talking to a close friend your own age and want to tell them you cannot explain the rule to them.",
+    "criteria": [
+     "Uses the informal form saña",
+     "Says the speaker cannot explain the rule"
+    ],
+    "model": [
+     "Saña qaideni añlatıp olamayım.",
+     "I can't explain the rule to you (informal)."
+    ],
+    "evidence": [
+     "Saña qaideni añlatıp olamayım.",
+     "I can't explain the rule to you (informal)."
+    ]
+   },
+   {
+    "prompt": "You are speaking to an older person you have just met and want to tell them you cannot explain the rule to them.",
+    "criteria": [
+     "Uses the polite form sizge",
+     "Says the speaker cannot explain the rule"
+    ],
+    "model": [
+     "Qaideni sizge añlatıp olamayım.",
+     "I can't explain the rule to you (polite)."
+    ],
+    "evidence": [
+     "Qaideni sizge añlatıp olamayım.",
+     "I can't explain the rule to you (polite)."
+    ]
+   }
+  ]
  },
  {
   "level": "B2",
@@ -391,7 +423,39 @@ export const EXT_ADV_CRH_2 = advBlock('crh', 27, [
     "Tenniste olğanı kibi, eñ yahşı hususiyetleriñizni meydanğa çıqarmaq içün sizge yahşı raqip ya da ortaq kerek. Amma er alda, reberlerniñ tevsiyelerini diñleñiz, bütün işaretlerge riayet etiñiz ve telükesizlik tenbilerine diqqatli oluñız. Ava limanı yanında ya da insanlar toplaşqan yerde dronnı uçurmaq, regionıñıznıñ qanunları yasaq etmese de, aman-aman er vaqıt yaramay bir fikirdir.",
     "Combines sizge ... kerek, polite commands and polite possessives."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You advise a person you address politely that, to bring out their best in a game like tennis, they need a good opponent or partner.",
+    "criteria": [
+     "Uses polite sizge with kerek",
+     "Uses the polite possessive ending -ñız (hususiyetleriñizni)"
+    ],
+    "model": [
+     "Tenniste olğanı kibi, eñ yahşı hususiyetleriñizni meydanğa çıqarmaq içün sizge yahşı raqip ya da ortaq kerek.",
+     "As in tennis, you need a good opponent or partner to bring out the best in you."
+    ],
+    "evidence": [
+     "Tenniste olğanı kibi, eñ yahşı hususiyetleriñizni meydanğa çıqarmaq içün sizge yahşı raqip ya da ortaq kerek.",
+     "As in tennis, you need a good opponent or partner to bring out the best in you."
+    ]
+   },
+   {
+    "prompt": "A small child you know well comes to you at lunchtime. Ask them in the familiar way whether they are hungry.",
+    "criteria": [
+     "Informal short question with the -ñ ending",
+     "No polite -ñız and no sizge"
+    ],
+    "model": [
+     "Qarnıñ aşıqtımı?",
+     "Are you hungry? (informal)"
+    ],
+    "evidence": [
+     "Qarnıñ aşıqtımı?",
+     "Are you hungry? (informal)"
+    ]
+   }
+  ]
  },
  {
   "level": "C1",

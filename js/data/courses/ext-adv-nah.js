@@ -429,7 +429,39 @@ export const EXT_ADV_NAH = advBlock('nah', 20, [
     "¡Niltze, nicniuh! ¿Quen tica? Xinechpohpolhuiā, ahmō niccaqui. Ma occepa xitlato. Tlazohcamati! Ma cualli tōnalli! Nonotoca Xochitl.",
     "Opens, apologises, asks for repetition and closes politely."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "A seller speaks to you quickly in Nahuatl and you cannot follow. Apologise politely and say you do not understand.",
+    "criteria": [
+     "Opens with the apology verb Xinechpohpolhuiā",
+     "Gives the reason that you do not understand"
+    ],
+    "model": [
+     "Xinechpohpolhuiā, ahmō niccaqui.",
+     "I’m sorry, I don’t understand."
+    ],
+    "evidence": [
+     "Xinechpohpolhuiā, ahmō niccaqui.",
+     "I’m sorry, I don’t understand."
+    ]
+   },
+   {
+    "prompt": "Someone has just told you a price, but you missed it. Ask them politely to say it once more.",
+    "criteria": [
+     "Uses the softener Ma",
+     "Includes occepa for again"
+    ],
+    "model": [
+     "Ma occepa xitlato.",
+     "Please say that again."
+    ],
+    "evidence": [
+     "Ma occepa xitlato.",
+     "Please say that again."
+    ]
+   }
+  ]
  },
  {
   "level": "B1",
@@ -1184,7 +1216,39 @@ export const EXT_ADV_NAH = advBlock('nah', 20, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You want to say, with affection and respect, that a beloved person is your heart.",
+    "criteria": [
+     "Uses the respectful pronoun yehhuātzin",
+     "Says the person is your heart"
+    ],
+    "model": [
+     "Yehhuātzin noyōllō.",
+     "He is my heart."
+    ],
+    "evidence": [
+     "Yehhuātzin noyōllō.",
+     "He is my heart."
+    ]
+   },
+   {
+    "prompt": "In ordinary reporting, with no special honour, say that a man found you a good job.",
+    "criteria": [
+     "Uses the plain pronoun yehhuātl, not -tzin",
+     "States that he found you a good job"
+    ],
+    "model": [
+     "Yehhuātl nopampa cualli tequitl oquināmic.",
+     "He found me a good job."
+    ],
+    "evidence": [
+     "Yehhuātl nopampa cualli tequitl oquināmic.",
+     "He found me a good job."
+    ]
+   }
+  ]
  },
  {
   "level": "B2",
@@ -1601,7 +1665,39 @@ export const EXT_ADV_NAH = advBlock('nah', 20, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You write a news item reporting that a virus has killed at least 17 people around Wuhan and infected nearly 600 others.",
+    "criteria": [
+     "Reports facts and figures in news style",
+     "Includes the numbers 17 and 600"
+    ],
+    "model": [
+     "In tlakokolistli omiktik 17 (Kaxtolme) tlakaj, nochintin ipan uan inauak Wuhan, uan tekokolij 600 miak.",
+     "The virus has killed at least 17 people, all in and around Wuhan, and infected nearly 600 others."
+    ],
+    "evidence": [
+     "In tlakokolistli omiktik 17 (Kaxtolme) tlakaj, nochintin ipan uan inauak Wuhan, uan tekokolij 600 miak.",
+     "The virus has killed at least 17 people, all in and around Wuhan, and infected nearly 600 others."
+    ]
+   },
+   {
+    "prompt": "In a personal message, say briefly and directly that you felt great sadness.",
+    "criteria": [
+     "Short direct personal statement",
+     "Uses the k-spelling (senka)"
+    ],
+    "model": [
+     "Nimomachilik senka tlaokoya",
+     "I felt a lot of sadness."
+    ],
+    "evidence": [
+     "Nimomachilik senka tlaokoya",
+     "I felt a lot of sadness."
+    ]
+   }
+  ]
  },
  {
   "level": "C1",

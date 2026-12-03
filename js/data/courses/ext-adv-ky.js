@@ -1586,6 +1586,38 @@ export const EXT_ADV_KY = advBlock('ky', 25, [
     "Кош келиңиздер! Бүгүн мектепте эмнени үйрөндүңүздөр? Сиздерге эрежени түшүндүрө албайм, бирок түшүнүшүңүздөрдү каалайм. Рахмат!",
     "Every pronoun and ending stays in the polite plural, so the register never slips."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are talking to a stranger and ask whether they saw your daughter.",
+    "criteria": [
+     "Uses the polite singular ending -ңүзбү",
+     "Does not use -ңбү"
+    ],
+    "model": [
+     "Кызымды көрдүңүзбү?",
+     "Did you see my daughter?"
+    ],
+    "evidence": [
+     "Кызымды көрдүңүзбү?",
+     "Did you see my daughter?"
+    ]
+   },
+   {
+    "prompt": "You tell a person you have to treat politely that they are an adult now.",
+    "criteria": [
+     "Uses сиз with -сиз",
+     "Does not use сен or -сиң"
+    ],
+    "model": [
+     "Сиз азыр чоң кишисиз.",
+     "Now you're an adult."
+    ],
+    "evidence": [
+     "Сиз азыр чоң кишисиз.",
+     "Now you're an adult."
+    ]
+   }
+  ]
  }
 ]);

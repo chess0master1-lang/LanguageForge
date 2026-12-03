@@ -437,7 +437,39 @@ export const EXT_ADV_NL = advBlock('nl', 32, [
     "Geachte heer, mevrouw, ik heb gisteren bij u een telefoon gekocht. De telefoon is kapot. Kunt u hem repareren? Zo niet, dan zou ik graag mijn geld terug willen. Stuur me alstublieft een terugbetaling.",
     "The model names the product and time, states the fault with kapot, asks for a repair first and politely requests a refund as the alternative."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are in a shop and politely ask to swap a shirt you bought yesterday.",
+    "criteria": [
+     "Opens with Ik zou graag",
+     "Puts the infinitive at the very end"
+    ],
+    "model": [
+     "Ik zou graag dit hemd, dat ik gisteren gekocht heb, ruilen.",
+     "I would like to exchange this shirt that I bought yesterday."
+    ],
+    "evidence": [
+     "Ik zou graag dit hemd, dat ik gisteren gekocht heb, ruilen.",
+     "I would like to exchange this shirt that I bought yesterday."
+    ]
+   },
+   {
+    "prompt": "You write to a company and politely ask them to send you a refund.",
+    "criteria": [
+     "Includes the polite word alstublieft",
+     "Uses the written imperative Stuur"
+    ],
+    "model": [
+     "Stuur me alstublieft een terugbetaling.",
+     "Please send me a refund."
+    ],
+    "evidence": [
+     "Stuur me alstublieft een terugbetaling.",
+     "Please send me a refund."
+    ]
+   }
+  ]
  },
  {
   "level": "B1",

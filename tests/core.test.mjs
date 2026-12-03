@@ -391,7 +391,8 @@ test('C2: authored writing tasks are well formed and reach learners with a model
   for (const c of Object.values(COURSES)) for (const w of c.writing || []) {
     assert.ok(LV.includes(w.level), `${c.id}: writing task level ${w.level}`);
     assert.ok(w.prompt && w.prompt.length > 20, `${c.id}: writing prompt`);
-    assert.ok(Array.isArray(w.model) && w.model[0] && w.model[0].length > 80, `${c.id}: writing model answer`);
+    if (w.culture) assert.ok(Array.isArray(w.model) && w.model[0] && w.model[1] && Array.isArray(w.criteria) && w.criteria.length >= 2 && w.explain, `${c.id}: situation task ${w.id} needs model [target, gloss], ≥2 criteria and its evidence`);   // short situational answers, scored by criteria
+    else assert.ok(Array.isArray(w.model) && w.model[0] && w.model[0].length > 80, `${c.id}: writing model answer`);
     assert.ok(Array.isArray(w.use), `${c.id}: writing use list`);
   }
   const withC2 = Object.values(COURSES).find(c => (c.writing || []).some(w => w.level === 'C2'));

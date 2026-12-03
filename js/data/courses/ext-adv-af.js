@@ -677,7 +677,39 @@ export const EXT_ADV_AF = advBlock('af', 29, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are at a service desk and need a stranger employee's help, and you want to ask in the most softened way.",
+    "criteria": [
+     "Uses Ek wonder of",
+     "Includes dalk to soften the request"
+    ],
+    "model": [
+     "Ek wonder of jy my dalk sal kan help.",
+     "I wonder if you might be able to help me."
+    ],
+    "evidence": [
+     "Ek wonder of jy my dalk sal kan help.",
+     "I wonder if you might be able to help me."
+    ]
+   },
+   {
+    "prompt": "At the post office counter you tell the clerk, courteously, that you want to send a package to Canada.",
+    "criteria": [
+     "Uses the sal graag ... wil frame",
+     "Puts the main verb pos at the end"
+    ],
+    "model": [
+     "Ek sal graag hierdie pakkie na Kanada toe wil pos.",
+     "I'd like to mail this package to Canada."
+    ],
+    "evidence": [
+     "Ek sal graag hierdie pakkie na Kanada toe wil pos.",
+     "I'd like to mail this package to Canada."
+    ]
+   }
+  ]
  },
  {
   "level": "B1",

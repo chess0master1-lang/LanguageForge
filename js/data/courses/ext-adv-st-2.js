@@ -369,7 +369,39 @@ export const EXT_ADV_ST_2 = advBlock('st', 36, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are writing a news report that quotes a man called Costello on nuclear power, introducing him with the title for Mr.",
+    "criteria": [
+     "Puts the title before the name",
+     "Reports his statement with the speaking verb"
+    ],
+    "model": [
+     "Mong Costello o itse ha phehlo ya nyutlelia e ba le kgonahalo ho tsa moruo, Australia e tlameha ho latela tshebediso ya yona.",
+     "Mr Costello said that when nuclear power generation becomes economically viable, Australia should pursue its use."
+    ],
+    "evidence": [
+     "Mong Costello o itse ha phehlo ya nyutlelia e ba le kgonahalo ho tsa moruo, Australia e tlameha ho latela tshebediso ya yona.",
+     "Mr Costello said that when nuclear power generation becomes economically viable, Australia should pursue its use."
+    ]
+   },
+   {
+    "prompt": "You are reporting in a news piece that Pittman suggested conditions would not improve until next week, using the bare surname with no title.",
+    "criteria": [
+     "Uses the surname alone with no title",
+     "Reports what Pittman suggested"
+    ],
+    "model": [
+     "Pittman o hlahisitse hore maemo a keke a ntlafala ho fihlela ka nako e itseng bekeng e tlang.",
+     "Pittman suggested that conditions wouldn't improve until sometime next week."
+    ],
+    "evidence": [
+     "Pittman o hlahisitse hore maemo a keke a ntlafala ho fihlela ka nako e itseng bekeng e tlang.",
+     "Pittman suggested that conditions wouldn't improve until sometime next week."
+    ]
+   }
+  ]
  },
  {
   "level": "B1",
@@ -541,7 +573,39 @@ export const EXT_ADV_ST_2 = advBlock('st', 36, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are writing travel advice that tells the reader in a measured way that in all cases they should book by phone directly with the airline.",
+    "criteria": [
+     "Gives the advice with the measured should pattern",
+     "Mentions booking by phone with the airline"
+    ],
+    "model": [
+     "Memong ohle, o lokela ho etsa tokisetso ka mohala ka ho tobileng le sefofane.",
+     "In all cases, you must book by phone directly with the airline."
+    ],
+    "evidence": [
+     "Memong ohle, o lokela ho etsa tokisetso ka mohala ka ho tobileng le sefofane.",
+     "In all cases, you must book by phone directly with the airline."
+    ]
+   },
+   {
+    "prompt": "You are writing a warning in a guide that small-town bars are often not good places for a visitor, opening with a direct command.",
+    "criteria": [
+     "Opens with a bare command verb",
+     "Warns about the small-town bars"
+    ],
+    "model": [
+     "Hlokomela: dibare tsa ditoropo tse nyenyane mona ha se hangata e le dibaka tse ntle bakeng sa moeti ya tswang kantle ya batlang ho phomola.",
+     "Beware: small-town bars here are not always good places for the out-of-state visitor to hang out."
+    ],
+    "evidence": [
+     "Hlokomela: dibare tsa ditoropo tse nyenyane mona ha se hangata e le dibaka tse ntle bakeng sa moeti ya tswang kantle ya batlang ho phomola.",
+     "Beware: small-town bars here are not always good places for the out-of-state visitor to hang out."
+    ]
+   }
+  ]
  },
  {
   "level": "B2",
@@ -760,7 +824,39 @@ export const EXT_ADV_ST_2 = advBlock('st', 36, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are writing a practical tip for travellers, speaking straight to the reader, that in Singapore they can buy almost anything after arriving.",
+    "criteria": [
+     "Speaks directly to the reader with the you can pattern",
+     "Says almost anything can be bought on arrival"
+    ],
+    "model": [
+     "Singapore ka kakaretso ke sebaka se sireletsehileng haholo seo o ka bang ho sona mme se bonolo haholo ho tsamaya ho sona, mme o ka reka hoo e ka bang ntho e nngwe le e nngwe kamorao ha ho fihla.",
+     "Singapore is generally an extremely safe place to be and very easy to navigate, and you can buy almost anything after arriving."
+    ],
+    "evidence": [
+     "Singapore ka kakaretso ke sebaka se sireletsehileng haholo seo o ka bang ho sona mme se bonolo haholo ho tsamaya ho sona, mme o ka reka hoo e ka bang ntho e nngwe le e nngwe kamorao ha ho fihla.",
+     "Singapore is generally an extremely safe place to be and very easy to navigate, and you can buy almost anything after arriving."
+    ]
+   },
+   {
+    "prompt": "You are writing a general reflection, impersonally and not addressed to the reader, that one can only wonder what will happen to the keyboard.",
+    "criteria": [
+     "Uses the impersonal word for a person as the subject",
+     "Does not address the reader directly"
+    ],
+    "model": [
+     "Motho a ka ipotsa hore ho tla etsahalang ka keyboard ha ho se ho fihla ntho e nngwe e ntjha.",
+     "One can only wonder what the keyboard will become when something newer comes along."
+    ],
+    "evidence": [
+     "Motho a ka ipotsa hore ho tla etsahalang ka keyboard ha ho se ho fihla ntho e nngwe e ntjha.",
+     "One can only wonder what the keyboard will become when something newer comes along."
+    ]
+   }
+  ]
  },
  {
   "level": "C1",

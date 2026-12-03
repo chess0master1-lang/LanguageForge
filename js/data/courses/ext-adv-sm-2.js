@@ -369,7 +369,39 @@ export const EXT_ADV_SM_2 = advBlock('sm', 37, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are writing a news report that a man called Costello, with the title Mr, said Australia should pursue nuclear power once viable.",
+    "criteria": [
+     "Puts the title before the name",
+     "Uses the reporting verb phrase for said"
+    ],
+    "model": [
+     "Na fai mai Mr Costello afai e fa’atupulaia le tamaoaiga o augatupulaga o le malosiaga fa’aniukilia, e tatau ia Ausetalia ona tulimata’I lona fa’aaogaina.",
+     "Mr Costello said that when nuclear power generation becomes economically viable, Australia should pursue its use."
+    ],
+    "evidence": [
+     "Na fai mai Mr Costello afai e fa’atupulaia le tamaoaiga o augatupulaga o le malosiaga fa’aniukilia, e tatau ia Ausetalia ona tulimata’I lona fa’aaogaina.",
+     "Mr Costello said that when nuclear power generation becomes economically viable, Australia should pursue its use."
+    ]
+   },
+   {
+    "prompt": "You are reporting that Pittman suggested conditions would not improve until next week, naming him with no title or role.",
+    "criteria": [
+     "Uses the bare name with no title or role",
+     "Reports the forecast about conditions"
+    ],
+    "model": [
+     "Na fautua mai Pittman e fa’apea o ia tulaga e lē mafai ona suia seia iai se taimi o le vaiaso fou.",
+     "Pittman suggested that conditions wouldn't improve until sometime next week."
+    ],
+    "evidence": [
+     "Na fautua mai Pittman e fa’apea o ia tulaga e lē mafai ona suia seia iai se taimi o le vaiaso fou.",
+     "Pittman suggested that conditions wouldn't improve until sometime next week."
+    ]
+   }
+  ]
  },
  {
   "level": "B1",
@@ -555,7 +587,39 @@ export const EXT_ADV_SM_2 = advBlock('sm', 37, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are writing travel guide advice, in measured wording, that in all cases the traveller must book directly by phone with the airline.",
+    "criteria": [
+     "Uses the measured advice pattern for must",
+     "Mentions booking by phone with the airline"
+    ],
+    "model": [
+     "I malaga uma, e tatau ona faia lou avanoa e ala i le fesoota’i sa’o i le telefoni a le kamupanī vaalele.",
+     "In all cases, you must book by phone directly with the airline."
+    ],
+    "evidence": [
+     "I malaga uma, e tatau ona faia lou avanoa e ala i le fesoota’i sa’o i le telefoni a le kamupanī vaalele.",
+     "In all cases, you must book by phone directly with the airline."
+    ]
+   },
+   {
+    "prompt": "You are writing a short guide warning with a bare command that small-town bars are not always good places for visitors.",
+    "criteria": [
+     "Opens with a bare command word",
+     "Warns about small-town bars"
+    ],
+    "model": [
+     "Fa’aeteete: o pa laiti i le taulaga iinei e le o taimi uma e lelei ai mo tafaoga a tagata asiasi mai i isi nofoaga.",
+     "Beware: small-town bars here are not always good places for the out-of-state visitor to hang out."
+    ],
+    "evidence": [
+     "Fa’aeteete: o pa laiti i le taulaga iinei e le o taimi uma e lelei ai mo tafaoga a tagata asiasi mai i isi nofoaga.",
+     "Beware: small-town bars here are not always good places for the out-of-state visitor to hang out."
+    ]
+   }
+  ]
  },
  {
   "level": "B2",
@@ -753,7 +817,39 @@ export const EXT_ADV_SM_2 = advBlock('sm', 37, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are writing a tip speaking straight to the reader that they will get wet if they cross the bridge near the Falls.",
+    "criteria": [
+     "Addresses the reader directly with the you form",
+     "Says they are sure to get wet"
+    ],
+    "model": [
+     "E mautinoa lou sūsū pe a e kolosi le auala laupapa pe savali i tafāala ta’amilomilo i autafa o afu.",
+     "You are guaranteed to get wet if you cross the bridge or walk along the trails winding near the Falls."
+    ],
+    "evidence": [
+     "E mautinoa lou sūsū pe a e kolosi le auala laupapa pe savali i tafāala ta’amilomilo i autafa o afu.",
+     "You are guaranteed to get wet if you cross the bridge or walk along the trails winding near the Falls."
+    ]
+   },
+   {
+    "prompt": "You are writing a general statement about anyone planning a visit to a war zone, without addressing the reader.",
+    "criteria": [
+     "Uses the impersonal phrase for anyone",
+     "Does not address the reader as you"
+    ],
+    "model": [
+     "So o se tasi lava e fuafua e asiasi i se atunuu e ta’ua o le nofoaga o taua e tatau ona sa’ili ni toleniga fa’apōlofesa.",
+     "Anyone planning a visit to a country that could be considered a war zone should get professional training."
+    ],
+    "evidence": [
+     "So o se tasi lava e fuafua e asiasi i se atunuu e ta’ua o le nofoaga o taua e tatau ona sa’ili ni toleniga fa’apōlofesa.",
+     "Anyone planning a visit to a country that could be considered a war zone should get professional training."
+    ]
+   }
+  ]
  },
  {
   "level": "C1",

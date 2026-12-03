@@ -369,7 +369,39 @@ export const EXT_ADV_RW_2 = advBlock('rw', 38, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are writing a news announcement that Beijing will host the opening and closing ceremonies, with the place as subject.",
+    "criteria": [
+     "Puts the place first as the subject",
+     "Uses the announcement future form for it will host"
+    ],
+    "model": [
+     "Beijing izakira ibirori bifungura n’ibisoza n’ibitaramo byo gutangiza ibyo bikorwa.",
+     "Beijing will host the opening and closing ceremonies and the indoor ice events."
+    ],
+    "evidence": [
+     "Beijing izakira ibirori bifungura n’ibisoza n’ibitaramo byo gutangiza ibyo bikorwa.",
+     "Beijing will host the opening and closing ceremonies and the indoor ice events."
+    ]
+   },
+   {
+    "prompt": "You are writing an official notice that the results of an analysis will be announced on a public website.",
+    "criteria": [
+     "Uses the announcement future form with the prefix for things",
+     "Says the results will be posted publicly"
+    ],
+    "model": [
+     "Ibyavuye mu isesengura ry’uko ibintu byagenze bizatangazwa ku rubuga rusange.",
+     "The result of plotting analysis will be posted to a public website."
+    ],
+    "evidence": [
+     "Ibyavuye mu isesengura ry’uko ibintu byagenze bizatangazwa ku rubuga rusange.",
+     "The result of plotting analysis will be posted to a public website."
+    ]
+   }
+  ]
  },
  {
   "level": "B1",
@@ -560,7 +592,39 @@ export const EXT_ADV_RW_2 = advBlock('rw', 38, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are writing a guidebook sentence telling the reader that in all cases they must book by phone directly with the airline.",
+    "criteria": [
+     "Uses the written-advice word for you must",
+     "Mentions phoning the airline"
+    ],
+    "model": [
+     "Mu buryo bwose, ugomba gufata umwanya uhita uterefona sosiyete y’indege.",
+     "In all cases, you must book by phone directly with the airline."
+    ],
+    "evidence": [
+     "Mu buryo bwose, ugomba gufata umwanya uhita uterefona sosiyete y’indege.",
+     "In all cases, you must book by phone directly with the airline."
+    ]
+   },
+   {
+    "prompt": "You are writing a guidebook warning to one reader not to sleep on a mattress or mat on the ground where the local animals are unknown.",
+    "criteria": [
+     "Uses the warning form for do not",
+     "Mentions not sleeping on the ground"
+    ],
+    "model": [
+     "Ntukaryame ku mufariso cyangwa itapi hasi ahantu utazi inyamanswa zaho.",
+     "Do not sleep on a mattress or pad on the ground in areas where you do not know the local fauna."
+    ],
+    "evidence": [
+     "Ntukaryame ku mufariso cyangwa itapi hasi ahantu utazi inyamanswa zaho.",
+     "Do not sleep on a mattress or pad on the ground in areas where you do not know the local fauna."
+    ]
+   }
+  ]
  },
  {
   "level": "B2",
@@ -741,7 +805,39 @@ export const EXT_ADV_RW_2 = advBlock('rw', 38, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are writing a news report quoting Mr Costello on nuclear power, naming him with his title before the name.",
+    "criteria": [
+     "Puts the title before the name",
+     "Follows the name with the reporting verb"
+    ],
+    "model": [
+     "Bwana Costello yavuze ko ikoreshwa rya nikeleyeli riramutse ryongeye ubukungu, Ositaraliya igomba kuyikoresha.",
+     "Mr Costello said that when nuclear power generation becomes economically viable, Australia should pursue its use."
+    ],
+    "evidence": [
+     "Bwana Costello yavuze ko ikoreshwa rya nikeleyeli riramutse ryongeye ubukungu, Ositaraliya igomba kuyikoresha.",
+     "Mr Costello said that when nuclear power generation becomes economically viable, Australia should pursue its use."
+    ]
+   },
+   {
+    "prompt": "You are writing a news report naming Albert Muchanga with his official post before the announcement about Benin.",
+    "criteria": [
+     "Names the person followed by the job as a descriptive phrase",
+     "Uses the verb for announced"
+    ],
+    "model": [
+     "Albert Muchanga, Komiseri w’ubucuruzi n’inganda wa AU yatangaje ko Bene yagomba kwinjiramo.",
+     "AU trade and industry commissioner Albert Muchanga announced Benin was to join."
+    ],
+    "evidence": [
+     "Albert Muchanga, Komiseri w’ubucuruzi n’inganda wa AU yatangaje ko Bene yagomba kwinjiramo.",
+     "AU trade and industry commissioner Albert Muchanga announced Benin was to join."
+    ]
+   }
+  ]
  },
  {
   "level": "C1",

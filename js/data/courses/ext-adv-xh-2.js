@@ -386,7 +386,39 @@ export const EXT_ADV_XH_2 = advBlock('xh', 32, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You call a company and want to reach a senior man whom you address by his title, Mr Johnson.",
+    "criteria": [
+     "Names the person with the title Mnumzana",
+     "Ends with nceda (please)"
+    ],
+    "model": [
+     "Molo. Ndingathetha noMnumzana Johnson, nceda?",
+     "Hello. May I speak to Mr Johnson, please?"
+    ],
+    "evidence": [
+     "Molo. Ndingathetha noMnumzana Johnson, nceda?",
+     "Hello. May I speak to Mr Johnson, please?"
+    ]
+   },
+   {
+    "prompt": "You want a quick word with a close friend who has just walked into the room.",
+    "criteria": [
+     "Uses the short plain form with nawe",
+     "Does not add a title or nceda"
+    ],
+    "model": [
+     "Ndingathetha nawe?",
+     "May I speak with you?"
+    ],
+    "evidence": [
+     "Ndingathetha nawe?",
+     "May I speak with you?"
+    ]
+   }
+  ]
  },
  {
   "level": "C1",

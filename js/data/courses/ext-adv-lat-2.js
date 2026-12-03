@@ -638,7 +638,41 @@ export const EXT_ADV_LAT_2 = advBlock('lat', 30, [
     "Ave. Cerevisiam velim, quaeso. Cenam non volo. Domum conducere velim. Domi manere malo. Gratias tibi ago!",
     "The model orders with velim and quaeso, states a refusal with volo, and gives a preference with malo."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are at a tavern and order a beer from the keeper, in a courteous way.",
+    "criteria": [
+     "Uses velim rather than volo",
+     "Adds quaeso",
+     "Orders a beer"
+    ],
+    "model": [
+     "Cerevisiam velim, quaeso.",
+     "A beer, please."
+    ],
+    "evidence": [
+     "Cerevisiam velim, quaeso.",
+     "A beer, please."
+    ]
+   },
+   {
+    "prompt": "You tell a friend bluntly what you want: that you want to know the facts.",
+    "criteria": [
+     "Uses volo",
+     "Does not use velim",
+     "Says you want to know the facts"
+    ],
+    "model": [
+     "Volo scire facta.",
+     "I want to know the facts."
+    ],
+    "evidence": [
+     "Volo scire facta.",
+     "I want to know the facts."
+    ]
+   }
+  ]
  },
  {
   "level": "B1",
@@ -844,7 +878,41 @@ export const EXT_ADV_LAT_2 = advBlock('lat', 30, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You ask a stranger to tell you something, as a courteous request.",
+    "criteria": [
+     "Uses the imperative dic",
+     "Adds quaeso after the command",
+     "Includes mihi"
+    ],
+    "model": [
+     "Dic mihi, quaeso.",
+     "Please, tell me."
+    ],
+    "evidence": [
+     "Dic mihi, quaeso.",
+     "Please, tell me."
+    ]
+   },
+   {
+    "prompt": "You are a child at a table and ask very courteously whether you may eat this apple.",
+    "criteria": [
+     "Uses licetne",
+     "Includes mihi",
+     "Mentions the apple"
+    ],
+    "model": [
+     "Licetne mihi hoc malum edere?",
+     "May I eat this apple?"
+    ],
+    "evidence": [
+     "Licetne mihi hoc malum edere?",
+     "May I eat this apple?"
+    ]
+   }
+  ]
  },
  {
   "level": "B2",
@@ -1039,7 +1107,41 @@ export const EXT_ADV_LAT_2 = advBlock('lat', 30, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You begin a formal address and politely ask permission to explain.",
+    "criteria": [
+     "Uses liceat",
+     "Includes mihi",
+     "Uses the infinitive explicare"
+    ],
+    "model": [
+     "Liceat mihi explicare.",
+     "Allow me to explain."
+    ],
+    "evidence": [
+     "Liceat mihi explicare.",
+     "Allow me to explain."
+    ]
+   },
+   {
+    "prompt": "You ask someone formally to do you a favour, using the courtesy question.",
+    "criteria": [
+     "Uses quaero",
+     "Uses faciasne",
+     "Includes mihi pergratum"
+    ],
+    "model": [
+     "Quaero, faciasne mihi pergratum?",
+     "Would you do me a favor?"
+    ],
+    "evidence": [
+     "Quaero, faciasne mihi pergratum?",
+     "Would you do me a favor?"
+    ]
+   }
+  ]
  },
  {
   "level": "C1",

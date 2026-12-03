@@ -561,7 +561,39 @@ export const EXT_ADV_NSO_2 = advBlock('nso', 36, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are writing a formal report giving the source of the news about radioactive substances found at a plant: the nuclear agency of Japan.",
+    "criteria": [
+     "Opens with the formal phrase for according to",
+     "Names the agency as the source"
+    ],
+    "model": [
+     "Go ya ka mokgahlo wa dithuthupi wa Japan, mahlasedi a caesium le iodine a hweditšwe feketoring.",
+     "According to Japan's nuclear agency, radioactive caesium and iodine has been identified at the plant."
+    ],
+    "evidence": [
+     "Go ya ka mokgahlo wa dithuthupi wa Japan, mahlasedi a caesium le iodine a hweditšwe feketoring.",
+     "According to Japan's nuclear agency, radioactive caesium and iodine has been identified at the plant."
+    ]
+   },
+   {
+    "prompt": "You are giving a plain, short report of what the police said about a body, simply naming who spoke.",
+    "criteria": [
+     "Names the police as the speaker",
+     "Uses the plain reporting verb rather than a formal source phrase"
+    ],
+    "model": [
+     "Maphodisa a rile mmele o bonagetše o be o le fao bakeng sa tekano ya letšatši.",
+     "Police said that the body appeared to have been there for about a day."
+    ],
+    "evidence": [
+     "Maphodisa a rile mmele o bonagetše o be o le fao bakeng sa tekano ya letšatši.",
+     "Police said that the body appeared to have been there for about a day."
+    ]
+   }
+  ]
  },
  {
   "level": "B2",

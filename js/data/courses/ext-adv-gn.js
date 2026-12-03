@@ -468,7 +468,41 @@ export const EXT_ADV_GN = advBlock('gn', 34, [
     "Maitei, Tom. Eikemíkena ko'ãga. Eme'ẽmíkena chéve che ha'umirã. Ani epoko che rehe. Ejumíkena javete ko'ẽrõ. Aguyje!",
     "The model softens every command with -mi and -kena and uses ani for the prohibition."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "A guest has arrived at your door. Politely invite the guest to come in right now.",
+    "criteria": [
+     "Uses the polite ending -mi plus -kena on the verb for enter",
+     "Includes ko'ãga for now",
+     "Does not use the bare command"
+    ],
+    "model": [
+     "Eikemíkena ko'ãga.",
+     "Please enter now."
+    ],
+    "evidence": [
+     "Eikemíkena ko'ãga.",
+     "Please enter now."
+    ]
+   },
+   {
+    "prompt": "You are asking a new colleague, very politely, to arrive on time for the meeting.",
+    "criteria": [
+     "Uses the polite ending -mi plus -kena on the verb for come",
+     "Includes javete for on time",
+     "Does not use the bare command"
+    ],
+    "model": [
+     "Ejumíkena javete.",
+     "Please come on time."
+    ],
+    "evidence": [
+     "Ejumíkena javete.",
+     "Please come on time."
+    ]
+   }
+  ]
  },
  {
   "level": "B1",

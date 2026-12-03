@@ -396,7 +396,39 @@ export const EXT_ADV_SAT = advBlock('sat', 13, [
     "ᱮᱞᱮᱱ, ᱟᱢ ᱥᱟᱶ ᱧᱟᱯᱟᱢ ᱠᱟᱛᱮ ᱵᱮᱥ ᱤᱧ ᱵᱩᱡᱷᱟᱹᱣ ᱠᱮᱜᱼᱟ ᱾ ᱫᱟᱭᱟᱠᱟᱛᱮ ᱛᱟᱦᱮᱸᱱ ᱢᱮ ᱾ ᱫᱮᱞᱟ ᱴᱤᱵᱷᱤ ᱵᱚᱱ ᱧᱮᱞ ᱞᱮᱜᱮ ᱾ ᱟᱢ ᱥᱟᱶ ᱨᱚᱯᱚᱲ ᱫᱚ ᱥᱟᱹᱨᱤ ᱜᱮ ᱟᱞᱜᱟ ᱜᱮᱭᱟ ᱾",
     "The short Santali model combines a courteous meeting formula, please, a shared proposal, and a friendly compliment."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "A guest is getting ready to leave, but you would like them to remain a little longer. Courteously ask them to stay.",
+    "criteria": [
+     "Includes the word for please (ᱫᱟᱭᱟᱠᱟᱛᱮ)",
+     "Asks the listener to stay, with the imperative ending ᱢᱮ"
+    ],
+    "model": [
+     "ᱫᱟᱭᱟᱠᱟᱛᱮ ᱛᱟᱦᱮᱸᱱ ᱢᱮ ᱾",
+     "Please stay."
+    ],
+    "evidence": [
+     "ᱫᱟᱭᱟᱠᱟᱛᱮ ᱛᱟᱦᱮᱸᱱ ᱢᱮ ᱾",
+     "Please stay."
+    ]
+   },
+   {
+    "prompt": "You and a friend are relaxing at home in the evening. Suggest that the two of you do something together: watch television.",
+    "criteria": [
+     "Opens with the invitation word ᱫᱮᱞᱟ",
+     "Proposes watching TV for speaker and listener together"
+    ],
+    "model": [
+     "ᱫᱮᱞᱟ ᱴᱤᱵᱷᱤ ᱵᱚᱱ ᱧᱮᱞ ᱞᱮᱜᱮ ᱾",
+     "Let's watch TV."
+    ],
+    "evidence": [
+     "ᱫᱮᱞᱟ ᱴᱤᱵᱷᱤ ᱵᱚᱱ ᱧᱮᱞ ᱞᱮᱜᱮ ᱾",
+     "Let's watch TV."
+    ]
+   }
+  ]
  },
  {
   "level": "B1",
@@ -574,7 +606,39 @@ export const EXT_ADV_SAT = advBlock('sat', 13, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "Someone is doing something near you that you want ended, and you wish to ask in a softened, courteous way.",
+    "criteria": [
+     "Includes the softening word ᱫᱟᱭᱟᱠᱟᱛᱮ (please)",
+     "Asks the listener to stop"
+    ],
+    "model": [
+     "ᱫᱟᱭᱟᱠᱟᱛᱮ ᱵᱚᱱᱫᱟᱜ ᱢᱮ ᱾",
+     "Please stop."
+    ],
+    "evidence": [
+     "ᱫᱟᱭᱟᱠᱟᱛᱮ ᱵᱚᱱᱫᱟᱜ ᱢᱮ ᱾",
+     "Please stop."
+    ]
+   },
+   {
+    "prompt": "You are handling a booking and need to give a direct service instruction to the other person: the appointment is to be called off.",
+    "criteria": [
+     "States the instruction directly, without a softening word",
+     "Tells the listener to cancel the appointment"
+    ],
+    "model": [
+     "ᱵᱟᱦᱟᱞ ᱨᱚᱫᱽ ᱢᱮ ᱾",
+     "Cancel the appointment."
+    ],
+    "evidence": [
+     "ᱵᱟᱦᱟᱞ ᱨᱚᱫᱽ ᱢᱮ ᱾",
+     "Cancel the appointment."
+    ]
+   }
+  ]
  },
  {
   "level": "B1",
@@ -2173,7 +2237,39 @@ export const EXT_ADV_SAT = advBlock('sat', 13, [
     "ᱥᱩᱴ ᱫᱚ ᱥᱴᱟᱱᱰᱟᱨᱰ ᱵᱤᱡᱽᱱᱮᱥ ᱠᱟᱱᱟ, ᱟᱨ ᱠᱟᱹᱢᱤᱭᱟᱹ ᱠᱚᱫᱚ ᱚᱠᱚ ᱚᱲᱟᱜ ᱧᱩᱛᱩᱢ ᱛᱮᱠᱚ ᱦᱚᱯᱚᱦᱚᱜᱼᱟ ᱟᱨᱵᱟᱝ ᱪᱟᱹᱠᱨᱤ ᱧᱩᱛᱩᱢ ᱛᱮ᱾ ᱮᱞᱮᱱ, ᱟᱢ ᱥᱟᱶ ᱧᱟᱯᱟᱢ ᱠᱟᱛᱮ ᱵᱮᱥ ᱤᱧ ᱵᱩᱡᱷᱟᱹᱣ ᱠᱮᱜᱼᱟ ᱾ ᱤᱧ ᱢᱟᱦᱮᱛᱟ ᱧᱮᱞ ᱪᱷᱚᱭᱤᱧ ᱢᱮ ᱾ ᱤᱧ ᱩᱭᱦᱟᱹᱨ ᱪᱷᱚᱣᱤᱧ ᱢᱮ ᱾ ᱤᱧ ᱪᱟᱞᱟᱣ ᱪᱷᱚ ᱞᱟᱹᱜᱤᱫ ᱟᱢᱟᱜ ᱦᱮᱥᱤᱭᱟᱹᱨ ᱞᱟᱹᱠᱛᱤ ᱠᱟᱱᱟ ᱾ ᱟᱢ ᱪᱟᱞᱟᱣ ᱫᱟᱲᱮᱭᱟᱜᱼᱟᱢ ᱾",
     "The six-sentence model places the professional-address convention before a personal greeting and a scheduling and permission exchange."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "In a work meeting a colleague asks for your decision on a proposal. You need a moment, so briefly ask for time to think.",
+    "criteria": [
+     "Uses the short direct request with ᱪᱷᱚᱣᱤᱧ ᱢᱮ",
+     "Says the speaker wants to think"
+    ],
+    "model": [
+     "ᱤᱧ ᱩᱭᱦᱟᱹᱨ ᱪᱷᱚᱣᱤᱧ ᱢᱮ ᱾",
+     "Let me think."
+    ],
+    "evidence": [
+     "ᱤᱧ ᱩᱭᱦᱟᱹᱨ ᱪᱷᱚᱣᱤᱧ ᱢᱮ ᱾",
+     "Let me think."
+    ]
+   },
+   {
+    "prompt": "You must leave a professional meeting early and need the other person's permission. Ask for it with deference to their say.",
+    "criteria": [
+     "Asks for permission to go",
+     "Includes the wording that invokes the listener's permission (ᱦᱮᱥᱤᱭᱟᱹᱨ)"
+    ],
+    "model": [
+     "ᱤᱧ ᱪᱟᱞᱟᱣ ᱪᱷᱚ ᱞᱟᱹᱜᱤᱫ ᱟᱢᱟᱜ ᱦᱮᱥᱤᱭᱟᱹᱨ ᱞᱟᱹᱠᱛᱤ ᱠᱟᱱᱟ ᱾",
+     "Allow me to go."
+    ],
+    "evidence": [
+     "ᱤᱧ ᱪᱟᱞᱟᱣ ᱪᱷᱚ ᱞᱟᱹᱜᱤᱫ ᱟᱢᱟᱜ ᱦᱮᱥᱤᱭᱟᱹᱨ ᱞᱟᱹᱠᱛᱤ ᱠᱟᱱᱟ ᱾",
+     "Allow me to go."
+    ]
+   }
+  ]
  },
  {
   "level": "C1",
@@ -2889,6 +2985,38 @@ export const EXT_ADV_SAT = advBlock('sat', 13, [
     "ᱫᱟᱭᱟᱠᱟᱛᱮ ᱥᱟᱭᱤᱴ ᱫᱚ ᱡᱚᱛᱚ ᱞᱮᱠᱟᱱ ᱥᱚᱱᱢᱟᱱ, ᱚᱱᱛᱚᱨ ᱟᱨ ᱥᱟᱶᱛᱮ ᱢᱟᱹᱱ ᱨᱮᱭᱟᱜ ᱦᱚᱠᱫᱟᱨ ᱢᱮᱱᱟᱜ ᱟᱠᱟᱫ ᱛᱟᱭᱟ᱾ ᱦᱳᱞᱠᱳᱥᱴ ᱵᱟᱝᱢᱟ ᱱᱟᱡᱤᱠᱚ ᱪᱮᱛᱟᱱ ᱨᱮ ᱟᱞᱚ ᱵᱚ ᱵᱷᱚᱲᱚᱠ ᱢᱟ᱾ ᱱᱚᱨᱚᱢ ᱨᱚᱲ ᱢᱮ ᱾ ᱤᱧ ᱦᱚᱲ ᱠᱚ ᱠᱷᱟᱹᱞᱤ ᱱᱤᱱᱟᱹᱜ ᱤᱧ ᱢᱮᱛᱟ ᱠᱚ ᱠᱟᱱᱟ ᱡᱮ ᱟᱯᱮ ᱟᱞᱮ ᱥᱟᱞᱟᱜ ᱱᱚᱠᱟ ᱜᱮ ᱵᱮᱵᱷᱟᱨ ᱯᱮ ᱡᱮᱞᱠᱟ ᱟᱞᱮ ᱟᱞᱮ ᱥᱟᱶ ᱞᱮ ᱠᱚᱨᱟᱣᱮᱫᱟ᱾ ᱩᱱᱤ ᱟᱨᱦᱚᱸ ᱢᱮᱱ ᱠᱮᱜᱼᱟᱭ ᱡᱮ \"ᱮᱱᱦᱚᱸ, ᱩᱱᱠᱩ ᱚᱱᱟ ᱫᱟᱭᱤᱛᱭᱚ ᱠᱚ ᱵᱟᱝ ᱮᱢ ᱞᱟᱹᱠᱛᱤ ᱠᱟᱛᱷᱟ ᱡᱟᱦᱟᱸ ᱩᱱᱠᱩᱣᱟᱜ ᱵᱤᱠᱟᱥ ᱪᱚᱨᱚᱱ, ᱫᱟᱭᱤᱛᱭᱚ ᱟᱨ ᱫᱟᱲᱮ ᱠᱚᱨᱮ ᱠᱷᱚᱱ ᱰᱷᱮᱨ ᱦᱩᱭᱩᱜ-ᱟI\"",
     "The five-sentence model contrasts a public instruction and a personal appeal, then clearly attributes a qualification about responsibility."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "At a quiet public gathering someone is being disruptive. Politely ask them to stop, with an explicit softener.",
+    "criteria": [
+     "Includes ᱫᱟᱭᱟᱠᱟᱛᱮ (please)",
+     "Asks the listener to stop"
+    ],
+    "model": [
+     "ᱫᱟᱭᱟᱠᱟᱛᱮ ᱵᱚᱱᱫᱟᱜ ᱢᱮ ᱾",
+     "Please stop."
+    ],
+    "evidence": [
+     "ᱫᱟᱭᱟᱠᱟᱛᱮ ᱵᱚᱱᱫᱟᱜ ᱢᱮ ᱾",
+     "Please stop."
+    ]
+   },
+   {
+    "prompt": "A person beside you is talking too loudly. Give a brief, plain personal instruction about how to speak, with no softener.",
+    "criteria": [
+     "Short and direct, without ᱫᱟᱭᱟᱠᱟᱛᱮ",
+     "Tells the listener to speak softly"
+    ],
+    "model": [
+     "ᱱᱚᱨᱚᱢ ᱨᱚᱲ ᱢᱮ ᱾",
+     "Speak softly."
+    ],
+    "evidence": [
+     "ᱱᱚᱨᱚᱢ ᱨᱚᱲ ᱢᱮ ᱾",
+     "Speak softly."
+    ]
+   }
+  ]
  }
 ]);

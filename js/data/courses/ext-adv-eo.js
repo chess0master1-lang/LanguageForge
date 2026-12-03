@@ -457,7 +457,41 @@ export const EXT_ADV_EO = advBlock('eo', 52, [
     "Toĉjo ĉiam estas okupita. Toĉjo finfine trovis Manjon. Viziti Toĉjon estis tre amuze. Mi skribis leteron al Manjo. Tomo, bonvolu veni ĉi tien.",
     "The model keeps the pet form Toĉjo for casual statements and uses the full name Tomo for the polite request."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You ask your colleague Tom, politely and with his full name, to come over to where you are.",
+    "criteria": [
+     "Uses the full name Tomo, not the pet form",
+     "Uses bonvolu with an infinitive",
+     "Asks him to come here"
+    ],
+    "model": [
+     "Tomo, bonvolu veni ĉi tien.",
+     "Tom, could you come in here, please?"
+    ],
+    "evidence": [
+     "Tomo, bonvolu veni ĉi tien.",
+     "Tom, could you come in here, please?"
+    ]
+   },
+   {
+    "prompt": "You chat casually about your close relative Tom and say he is always busy, using the pet form of his name.",
+    "criteria": [
+     "Uses the pet form Toĉjo",
+     "Does not use Tomo",
+     "Says he is always busy"
+    ],
+    "model": [
+     "Toĉjo ĉiam estas okupita.",
+     "Tom is always busy."
+    ],
+    "evidence": [
+     "Toĉjo ĉiam estas okupita.",
+     "Tom is always busy."
+    ]
+   }
+  ]
  },
  {
   "level": "B1",
@@ -701,7 +735,41 @@ export const EXT_ADV_EO = advBlock('eo', 52, [
     "Tomo, bonvolu veni ĉi tien. Mi ŝatus, ke vi vespermanĝu kun mi. Mi volas rumon. Bonvolu doni al mi ĉi tiun plumon. Dankon.",
     "The model combines bonvolu and ŝatus for politeness with a plain volas statement."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "At a shop you politely express that you would like a car, rather than stating a plain demand.",
+    "criteria": [
+     "Uses ŝatus, not volas",
+     "Includes the infinitive havi",
+     "Mentions the car"
+    ],
+    "model": [
+     "Mi ŝatus havi aŭtomobilon.",
+     "I wish I had a car."
+    ],
+    "evidence": [
+     "Mi ŝatus havi aŭtomobilon.",
+     "I wish I had a car."
+    ]
+   },
+   {
+    "prompt": "You hand over a pen request to a clerk and politely ask the clerk to give it to you.",
+    "criteria": [
+     "Begins with bonvolu",
+     "Follows with an infinitive",
+     "Asks for this pen"
+    ],
+    "model": [
+     "Bonvolu doni al mi ĉi tiun plumon.",
+     "Please give me this pen."
+    ],
+    "evidence": [
+     "Bonvolu doni al mi ĉi tiun plumon.",
+     "Please give me this pen."
+    ]
+   }
+  ]
  },
  {
   "level": "B2",
@@ -903,7 +971,41 @@ export const EXT_ADV_EO = advBlock('eo', 52, [
     "Ĉu vi permesas al mi preterpasi vin? Permesu al mi preni vian mantelon. Mi estus honorata. Bonvolu atendi. Neniam igu atendi sinjorinon.",
     "The model uses the formal permesu al mi and a permission question, the conditional estus, and ends with the sinjorino rule."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "At a party you offer to help a guest by taking her coat, in the formal way.",
+    "criteria": [
+     "Uses permesu with al mi",
+     "Does not use lasu min",
+     "Mentions the coat"
+    ],
+    "model": [
+     "Permesu al mi preni vian mantelon.",
+     "Let me take your coat."
+    ],
+    "evidence": [
+     "Permesu al mi preni vian mantelon.",
+     "Let me take your coat."
+    ]
+   },
+   {
+    "prompt": "You are annoyed and bluntly demand to be let in.",
+    "criteria": [
+     "Uses the blunt lasu with min",
+     "Does not use permesu",
+     "Says to let you in"
+    ],
+    "model": [
+     "Lasu min eniri.",
+     "Let me in."
+    ],
+    "evidence": [
+     "Lasu min eniri.",
+     "Let me in."
+    ]
+   }
+  ]
  },
  {
   "level": "C1",

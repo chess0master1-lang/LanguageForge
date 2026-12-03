@@ -460,7 +460,41 @@ export const EXT_ADV_AS_2 = advBlock('as', 32, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You meet an elderly stranger and ask politely how he is.",
+    "criteria": [
+     "Uses the formal আপুনি",
+     "Uses the verb ending আছে",
+     "Does not use তই or তুমি"
+    ],
+    "model": [
+     "আপুনি ভালে আছে নে?",
+     "How are you? (formal)"
+    ],
+    "evidence": [
+     "আপুনি ভালে আছে নে?",
+     "How are you? (formal)"
+    ]
+   },
+   {
+    "prompt": "You ask your very close childhood friend how he is, in the most intimate form.",
+    "criteria": [
+     "Uses the intimate pronoun তই",
+     "Uses the verb ending -নে after আছ",
+     "Does not use আপুনি"
+    ],
+    "model": [
+     "তই ভালে আছনে?",
+     "How are you? (intimate)"
+    ],
+    "evidence": [
+     "তই ভালে আছনে?",
+     "How are you? (intimate)"
+    ]
+   }
+  ]
  },
  {
   "level": "B2",
@@ -667,7 +701,41 @@ export const EXT_ADV_AS_2 = advBlock('as', 32, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You say of a respected woman that she is an artist in a sense, with the respectful pronoun and classifier.",
+    "criteria": [
+     "Uses the respectful তেওঁ",
+     "Uses the classifier এগৰাকী",
+     "Says she is an artist"
+    ],
+    "model": [
+     "এটা অৰ্থত তেওঁ এগৰাকী শিল্পী।",
+     "He is an artist in a sense. (respectful)"
+    ],
+    "evidence": [
+     "এটা অৰ্থত তেওঁ এগৰাকী শিল্পী।",
+     "He is an artist in a sense. (respectful)"
+    ]
+   },
+   {
+    "prompt": "You wish a formal guest great success in a written note.",
+    "criteria": [
+     "Uses আপোনাৰ",
+     "Does not use তোমাক",
+     "Wishes great success"
+    ],
+    "model": [
+     "আপোনাৰ অপাৰ সফলতাৰ কামনা কৰিলোঁ।",
+     "I wish you great success. (formal)"
+    ],
+    "evidence": [
+     "আপোনাৰ অপাৰ সফলতাৰ কামনা কৰিলোঁ।",
+     "I wish you great success. (formal)"
+    ]
+   }
+  ]
  },
  {
   "level": "C1",

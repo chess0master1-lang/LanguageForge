@@ -491,7 +491,39 @@ export const EXT_ADV_SCN_2 = advBlock('scn', 27, [
     "Si lu fattu è veru, di sìcutu l’idea è vera; sannunca, chista è fausa. Si lu valuri è cchiù granni di unu, lu gràficu nun àvi nuḍḍu asintotu. Si cunfirmatu, la scuperta chiue la circata di ottu anni d’Allen pî Musashi. Sti reguli sunnu boni pi qualsiasi nùmmaru x riali o complicatu, sinunè specificatu a n’autra manera.",
     "The model gives full conditions, a short participle condition and an exception with sinunè."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You write first-aid advice speaking directly to the reader: if they get hurt while trying to help, they may only make matters worse.",
+    "criteria": [
+     "Addresses the reader directly (inusi)",
+     "Opens the condition with Si"
+    ],
+    "model": [
+     "Si inusi struppija circannu di succùrriri, fa addivintari li cosi ancora peju.",
+     "If you get hurt trying to help, you may only serve to make matters worse."
+    ],
+    "evidence": [
+     "Si inusi struppija circannu di succùrriri, fa addivintari li cosi ancora peju.",
+     "If you get hurt trying to help, you may only serve to make matters worse."
+    ]
+   },
+   {
+    "prompt": "In a formal mathematical text, state impersonally that if the degree is higher than one, the graph has no asymptote.",
+    "criteria": [
+     "Si followed by a full clause about a thing",
+     "Nobody is addressed"
+    ],
+    "model": [
+     "Si lu valuri è cchiù granni di unu, lu gràficu nun àvi nuḍḍu asintotu.",
+     "If the degree is higher than one, the graph does not have any asymptote."
+    ],
+    "evidence": [
+     "Si lu valuri è cchiù granni di unu, lu gràficu nun àvi nuḍḍu asintotu.",
+     "If the degree is higher than one, the graph does not have any asymptote."
+    ]
+   }
+  ]
  },
  {
   "level": "B2",
@@ -728,7 +760,39 @@ export const EXT_ADV_SCN_2 = advBlock('scn', 27, [
     "I rapprisintanti da Société francisi èranu prisenti, ma Broca un c’era. Comunqui, l’autista appi firìti gravi ntâ testa. Cumunca, chistu era un casu sìmplici e cumuni di mala identificazzioni. Tuttavia, è difficili addifinìri lu mètudu ‘n manera banali. Com'è gghiè, la rilazziuni non è liniari ntà l'armali ca notunu o vulunu.",
     "The model moves between sentences with initial adverbs and keeps ma for a contrast within a sentence."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "In a written report, open a contrasting sentence with a sentence-initial adverb to say that the driver suffered serious head injuries.",
+    "criteria": [
+     "Starts the sentence with the adverb Comunqui and a comma",
+     "The following clause is an ordinary statement"
+    ],
+    "model": [
+     "Comunqui, l’autista appi firìti gravi ntâ testa.",
+     "However, the driver sustained serious injuries to the head."
+    ],
+    "evidence": [
+     "Comunqui, l’autista appi firìti gravi ntâ testa.",
+     "However, the driver sustained serious injuries to the head."
+    ]
+   },
+   {
+    "prompt": "State within a single sentence that representatives of the French Société were present, though Broca was not.",
+    "criteria": [
+     "Joins two clauses with the plain conjunction ma",
+     "No sentence-initial adverb"
+    ],
+    "model": [
+     "I rapprisintanti da Société francisi èranu prisenti, ma Broca un c’era.",
+     "Representatives from the French Société were present, though not Broca."
+    ],
+    "evidence": [
+     "I rapprisintanti da Société francisi èranu prisenti, ma Broca un c’era.",
+     "Representatives from the French Société were present, though not Broca."
+    ]
+   }
+  ]
  },
  {
   "level": "C1",

@@ -486,7 +486,41 @@ export const EXT_ADV_UG_2 = advBlock('ug', 32, [
     "ساڭا بىر كىتاب بەردىم. سىزگە بىر كىتاب بەردىم. سىلەرگە بىر كىتاب بەردىم. ئالما ياخشى كۆرەمسەن؟ ئالما ياخشى كۆرەمسىز؟",
     "Model: the same sentence appears once for each register, and the question is asked in the informal and the polite form."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are in a shop and ask an elderly customer you do not know whether the customer likes apples. Use the polite form.",
+    "criteria": [
+     "Uses the polite ending -مسىز",
+     "Does not use -مسەن",
+     "Asks about liking apples"
+    ],
+    "model": [
+     "ئالما ياخشى كۆرەمسىز؟",
+     "Do you like apples? (polite)"
+    ],
+    "evidence": [
+     "ئالما ياخشى كۆرەمسىز؟",
+     "Do you like apples? (polite)"
+    ]
+   },
+   {
+    "prompt": "You are with your closest friend and ask whether he likes apples.",
+    "criteria": [
+     "Uses the informal ending -مسەن",
+     "Does not use -مسىز",
+     "Asks about liking apples"
+    ],
+    "model": [
+     "ئالما ياخشى كۆرەمسەن؟",
+     "Do you like apples? (informal)"
+    ],
+    "evidence": [
+     "ئالما ياخشى كۆرەمسەن؟",
+     "Do you like apples? (informal)"
+    ]
+   }
+  ]
  },
  {
   "level": "B1",
@@ -723,7 +757,41 @@ export const EXT_ADV_UG_2 = advBlock('ug', 32, [
     "كەيپىياتىڭ ياخشىمۇ؟ ئۆيدىكىلىرىڭ قانداقراق؟ تۇرمۇشۇڭ قانداقراق؟ كەيپىياتىڭىز ياخشىمۇ؟ ئۆيدىكىلىرىڭىز قانداقراق؟",
     "Model: the first three questions are informal for a friend, the last two are the polite versions for a stranger."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You greet an older neighbour you do not know well and ask how her family is, using the polite ending.",
+    "criteria": [
+     "Uses the polite possessive -ىڭىز",
+     "Does not use the informal -ىڭ",
+     "Asks how the family is"
+    ],
+    "model": [
+     "ئۆيدىكىلىرىڭىز قانداقراق؟",
+     "How is your family? (polite)"
+    ],
+    "evidence": [
+     "ئۆيدىكىلىرىڭىز قانداقراق؟",
+     "How is your family? (polite)"
+    ]
+   },
+   {
+    "prompt": "You ask a close friend whether he is in a good mood, using the informal ending.",
+    "criteria": [
+     "Uses the informal possessive -ىڭ",
+     "Does not use -ىڭىز",
+     "Asks about his mood"
+    ],
+    "model": [
+     "كەيپىياتىڭ ياخشىمۇ؟",
+     "Are you in a good mood? (informal)"
+    ],
+    "evidence": [
+     "كەيپىياتىڭ ياخشىمۇ؟",
+     "Are you in a good mood? (informal)"
+    ]
+   }
+  ]
  },
  {
   "level": "B2",
@@ -980,7 +1048,41 @@ export const EXT_ADV_UG_2 = advBlock('ug', 32, [
     "ياخشىمۇسىز، ئوگاۋا ئەپەندىم بولامسىز؟ مەن سىمىس خانىمنى تونۇغىلى توققۇز يىل بولدى. ۋايت ئەپەندى كانادىغا بارغان. مۇساجان بىر قىزىقلا ئادەم.",
     "Model: a polite greeting to a titled man, two formal sentences with ئەپەندى and خانىم, and one friendly sentence with a -جان name."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You meet a man at the office whom you have not met and ask politely whether he is Mr Ogawa.",
+    "criteria": [
+     "Uses the title ئەپەندىم",
+     "Uses the polite ending -مسىز",
+     "Greets with ياخشىمۇسىز"
+    ],
+    "model": [
+     "ياخشىمۇسىز، ئوگاۋا ئەپەندىم بولامسىز؟",
+     "Hello, are you Mr Ogawa?"
+    ],
+    "evidence": [
+     "ياخشىمۇسىز، ئوگاۋا ئەپەندىم بولامسىز؟",
+     "Hello, are you Mr Ogawa?"
+    ]
+   },
+   {
+    "prompt": "You are among friends and call out to your friend Emet that you need more meat. Use the familiar form of his name.",
+    "criteria": [
+     "Uses the familiar suffix -جان",
+     "Does not add a title",
+     "Says that more meat is needed"
+    ],
+    "model": [
+     "ئەمەتجان، بىزگە كۆپرەك گۆش لازىم!",
+     "Emet, we need more meat!"
+    ],
+    "evidence": [
+     "ئەمەتجان، بىزگە كۆپرەك گۆش لازىم!",
+     "Emet, we need more meat!"
+    ]
+   }
+  ]
  },
  {
   "level": "C1",

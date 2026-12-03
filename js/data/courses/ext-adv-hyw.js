@@ -811,7 +811,40 @@ export const EXT_ADV_HYW = advBlock('hyw', 18, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You did not catch what a person said and want to ask them courteously to repeat it.",
+    "criteria": [
+     "Includes the polite word հաճիս",
+     "Asks whether the listener can repeat it, with կրնա՞ս"
+    ],
+    "model": [
+     "Հաճիս ատիկա կրնա՞ս կրկնել։",
+     "Say that again, please."
+    ],
+    "evidence": [
+     "Հաճիս ատիկա կրնա՞ս կրկնել։",
+     "Say that again, please."
+    ]
+   },
+   {
+    "prompt": "You are carrying heavy bags and need someone to let you in. Give a short, bare instruction with no softener.",
+    "criteria": [
+     "A short direct command",
+     "No polite word հաճիս",
+     "Tells the listener to open the door"
+    ],
+    "model": [
+     "Դուռը բաց։",
+     "Open the door."
+    ],
+    "evidence": [
+     "Դուռը բաց։",
+     "Open the door."
+    ]
+   }
+  ]
  },
  {
   "level": "B1",

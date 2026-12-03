@@ -270,7 +270,39 @@ export const EXT_ADV_XH = advBlock('xh', 25, [
     "Molo. Enkosi kakhulu ngeleta yakho. Ndiziva ngcono namhlanje. Ndilapha iintsuku ezimbalwa. Bendifuna ukubuza nokuba ndingahlala na nawe iintsuku ezimbalwa. Nceda unditsalele ngelinye ixesha.",
     "The model thanks, reports, asks softly with bendifuna ukubuza and ends with a polite nceda request."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are on the phone and politely ask the person who answered to tell you to ring back at another time.",
+    "criteria": [
+     "Opens the request with nceda",
+     "Includes the object ndi inside the verb"
+    ],
+    "model": [
+     "Nceda unditsalele ngelinye ixesha.",
+     "Please phone later."
+    ],
+    "evidence": [
+     "Nceda unditsalele ngelinye ixesha.",
+     "Please phone later."
+    ]
+   },
+   {
+    "prompt": "You are the person answering a call and politely ask the caller to wait on the line.",
+    "criteria": [
+     "Uses the khawu- opener",
+     "Uses a verb ending in -e"
+    ],
+    "model": [
+     "Khawubambe njalo.",
+     "Hold the line."
+    ],
+    "evidence": [
+     "Khawubambe njalo.",
+     "Hold the line."
+    ]
+   }
+  ]
  },
  {
   "level": "B1",

@@ -477,7 +477,41 @@ export const EXT_ADV_MN_2 = advBlock('mn', 32, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are talking to an elderly stranger and ask politely where he is.",
+    "criteria": [
+     "Uses the polite та",
+     "Does not use чи",
+     "Asks where he is"
+    ],
+    "model": [
+     "Та хаана байна вэ?",
+     "Where are you? (polite)"
+    ],
+    "evidence": [
+     "Та хаана байна вэ?",
+     "Where are you? (polite)"
+    ]
+   },
+   {
+    "prompt": "You ask a close friend whether he has money.",
+    "criteria": [
+     "Uses the familiar form чамд",
+     "Does not use танд",
+     "Asks about having money"
+    ],
+    "model": [
+     "Чамд мөнгө байна уу?",
+     "Do you have money? (informal)"
+    ],
+    "evidence": [
+     "Чамд мөнгө байна уу?",
+     "Do you have money? (informal)"
+    ]
+   }
+  ]
  },
  {
   "level": "C1",

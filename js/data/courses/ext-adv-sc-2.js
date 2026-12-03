@@ -175,7 +175,39 @@ export const EXT_ADV_SC_2 = advBlock('sc', 27, [
     "In cada casu, depes prenotare pro telèfonu deretu cun sa cumpangia. Pro controllare sa vìtima, in antis depes esaminare s’iscena pro garantire sa seguresa tua. Pro pagos soddos carchi pitzinnu t’at a contare s’istòria.",
     "Speaks directly to one person with depes, ti and tua."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are instructing one trainee directly: tell them that to check a victim they must first survey the scene to be safe.",
+    "criteria": [
+     "Addresses one person with depes",
+     "Uses the matching possessive tua after its noun"
+    ],
+    "model": [
+     "Pro controllare sa vìtima, in antis depes esaminare s’iscena pro garantire sa seguresa tua.",
+     "To Check the victim, you must first survey the scene to ensure your safety."
+    ],
+    "evidence": [
+     "Pro controllare sa vìtima, in antis depes esaminare s’iscena pro garantire sa seguresa tua.",
+     "To Check the victim, you must first survey the scene to ensure your safety."
+    ]
+   },
+   {
+    "prompt": "In a general statement about a group of professionals, say what they must do, addressing nobody.",
+    "criteria": [
+     "Third-person plural verb depent",
+     "No ti or tua; nobody addressed"
+    ],
+    "model": [
+     "Sos ingegneris genèticos depent isolare su gene chi bolent insertare in s’organismu retzidore.",
+     "Genetic engineers must isolate the gene they wish to insert into the host organism."
+    ],
+    "evidence": [
+     "Sos ingegneris genèticos depent isolare su gene chi bolent insertare in s’organismu retzidore.",
+     "Genetic engineers must isolate the gene they wish to insert into the host organism."
+    ]
+   }
+  ]
  },
  {
   "level": "B1",
@@ -368,7 +400,39 @@ export const EXT_ADV_SC_2 = advBlock('sc', 27, [
     "Sa latitùdine geogràfica tocat de l’usare cun coidadu. Pro rapresentare custa operatzione, sa lìnia depet èssere estèndida. Dias dèpere seberare cun atentzione sa cumpangia aèrea Frequent Flyer in un’alleàntzia.",
     "Gives two formal obligations and one piece of softer advice."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "In a formal written text, state that a line has to be extended to represent an operation, naming the thing rather than a person.",
+    "criteria": [
+     "The line (a thing) is the subject",
+     "Uses depet èssere plus the agreeing feminine participle"
+    ],
+    "model": [
+     "Pro rapresentare custa operatzione, sa lìnia depet èssere estèndida.",
+     "To represent such an operation, the line must be extended."
+    ],
+    "evidence": [
+     "Pro rapresentare custa operatzione, sa lìnia depet èssere estèndida.",
+     "To represent such an operation, the line must be extended."
+    ]
+   },
+   {
+    "prompt": "You give advice to one reader on how to choose a frequent-flyer airline carefully, in a softer, personal tone.",
+    "criteria": [
+     "Advice to one reader with dias dèpere",
+     "Does not make the thing that must be done the subject"
+    ],
+    "model": [
+     "Dias dèpere seberare cun atentzione sa cumpangia aèrea Frequent Flyer in un’alleàntzia.",
+     "You should choose your Frequent Flyer airline in an alliance carefully."
+    ],
+    "evidence": [
+     "Dias dèpere seberare cun atentzione sa cumpangia aèrea Frequent Flyer in un’alleàntzia.",
+     "You should choose your Frequent Flyer airline in an alliance carefully."
+    ]
+   }
+  ]
  },
  {
   "level": "B2",
@@ -588,7 +652,39 @@ export const EXT_ADV_SC_2 = advBlock('sc', 27, [
     "Controlla s’eticheta pro sas istrutziones pretzisas de primu agiudu pro cussu velenu ispetzìficu. Pensa a sos percursos de iscì comente percursos sìmiles a sos escursionìsticos. Intende·ti lìberu de marcare sos sinnos tuos cun su lapis, ma ammenta chi sos sinnos de inchinu imprentados nche sunt in cue pro una resone musicale, tando a su sòlitu tocat de los rispetare. Segundu sa matessi lìnia, sos òmines sunt obligados a bestire cun pantalones chi coberrent sos benujos.",
     "Gives informal imperatives with tuos, then a formal requirement."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "Give friendly informal advice to one person about reading the label on a poison container for first aid instructions.",
+    "criteria": [
+     "A bare imperative with no subject",
+     "Mentions checking the label (s’eticheta)"
+    ],
+    "model": [
+     "Controlla s’eticheta pro sas istrutziones pretzisas de primu agiudu pro cussu velenu ispetzìficu.",
+     "Check the label for specific first aid instructions for that specific poison."
+    ],
+    "evidence": [
+     "Controlla s’eticheta pro sas istrutziones pretzisas de primu agiudu pro cussu velenu ispetzìficu.",
+     "Check the label for specific first aid instructions for that specific poison."
+    ]
+   },
+   {
+    "prompt": "In a formal notice, state a dress requirement for men (trousers covering the knees) without addressing anyone.",
+    "criteria": [
+     "Requirement about a group in the third person",
+     "Uses sunt obligados with the plural participle"
+    ],
+    "model": [
+     "Segundu sa matessi lìnia, sos òmines sunt obligados a bestire cun pantalones chi coberrent sos benujos.",
+     "Along the same line, men are required to wear trousers covering the knees."
+    ],
+    "evidence": [
+     "Segundu sa matessi lìnia, sos òmines sunt obligados a bestire cun pantalones chi coberrent sos benujos.",
+     "Along the same line, men are required to wear trousers covering the knees."
+    ]
+   }
+  ]
  },
  {
   "level": "C1",

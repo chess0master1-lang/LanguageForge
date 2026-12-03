@@ -221,7 +221,39 @@ export const EXT_ADV_TS_2 = advBlock('ts', 27, [
     "Loko u swi tsakela u nga ringeta ku n’wana tijuzi leti endliweke hi mihandzu yo hambanahambana. Loko u vaviseka u karhi u ringeta ku pfuna, u nga endla xiyimo xi nyanya ngopfu. Ku vhakela ndhawu leyi ku nga hlanganisiwa na riendzo ra xikepe ra kuya eka tiva. Milawu yo xupula ya matiko yi tiyisekise leswaku swihaha mpfuka leswi ntswha a swi nge xaviwi.",
     "The model speaks to the reader with u nga and then states general possibilities impersonally."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You write a first-aid guide speaking straight to the reader, warning that if they get hurt while trying to help they may only make matters worse.",
+    "criteria": [
+     "Addresses the reader with u",
+     "Uses u nga with the verb endla"
+    ],
+    "model": [
+     "Loko u vaviseka u karhi u ringeta ku pfuna, u nga endla xiyimo xi nyanya ngopfu.",
+     "If you get hurt trying to help, you may only serve to make matters worse."
+    ],
+    "evidence": [
+     "Loko u vaviseka u karhi u ringeta ku pfuna, u nga endla xiyimo xi nyanya ngopfu.",
+     "If you get hurt trying to help, you may only serve to make matters worse."
+    ]
+   },
+   {
+    "prompt": "In an impersonal travel report, state that a visit to a site can be combined with a boat trip to the lake, naming no doer.",
+    "criteria": [
+     "Subject is the verb noun ku vhakela",
+     "Uses the passive ku nga ...-iwa"
+    ],
+    "model": [
+     "Ku vhakela ndhawu leyi ku nga hlanganisiwa na riendzo ra xikepe ra kuya eka tiva.",
+     "A visit to the site can be conveniently combined with a boat trip to the lake."
+    ],
+    "evidence": [
+     "Ku vhakela ndhawu leyi ku nga hlanganisiwa na riendzo ra xikepe ra kuya eka tiva.",
+     "A visit to the site can be conveniently combined with a boat trip to the lake."
+    ]
+   }
+  ]
  },
  {
   "level": "B1",
@@ -468,7 +500,39 @@ export const EXT_ADV_TS_2 = advBlock('ts', 27, [
     "Hi kombela u tsundzuka leswaku u endzela ndhawu ya masirha, naswona I ndhawu leyi vulaka swo tala eka vanhu vo tala ngopfu va misava. Tivonele: tibara leti kumekaka emadorobeni lamatsongo a ti hlayisekanga eka vaendzi. Hambiswiritano, swi tekele enhlokweni switsundzuxo leswi vuriwaka hi vafumi, yingisa mimfungho hinkwayo naswona xalamukela swilemukiso swa vuhlayiseki. Naswona, tiyiseka leswaku u vitana r hi ndlela leyi hambaneke na rr: caro yi vula loyi a rhandzekaka tanihi carro yi vula golonyi. Tiyiseka leswaku loko u fika ematini swilo hinkwaswo swi ta va erivaleni. U ta kuna van’wana lava hayikaka swikepe naswona va ta avelana vuxokoxoko bya vona na wena.",
     "The model moves from a polite request to a warning and then to direct advice."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "In a guidebook, politely ask visitors to remember that they are visiting a mass grave site.",
+    "criteria": [
+     "Opens with the polite Hi kombela u",
+     "Uses tsundzuka leswaku"
+    ],
+    "model": [
+     "Hi kombela u tsundzuka leswaku u endzela ndhawu ya masirha, naswona I ndhawu leyi vulaka swo tala eka vanhu vo tala ngopfu va misava.",
+     "Please remember that you are essentially visiting a mass grave site, as well as a site that has an almost incalculable meaning to a significant portion of the world."
+    ],
+    "evidence": [
+     "Hi kombela u tsundzuka leswaku u endzela ndhawu ya masirha, naswona I ndhawu leyi vulaka swo tala eka vanhu vo tala ngopfu va misava.",
+     "Please remember that you are essentially visiting a mass grave site, as well as a site that has an almost incalculable meaning to a significant portion of the world."
+    ]
+   },
+   {
+    "prompt": "In a language guide, give plain direct advice with a bare command: make sure to pronounce r and rr differently.",
+    "criteria": [
+     "Uses a bare command (tiyiseka) with no Hi kombela",
+     "Gives the r versus rr advice"
+    ],
+    "model": [
+     "Naswona, tiyiseka leswaku u vitana r hi ndlela leyi hambaneke na rr: caro yi vula loyi a rhandzekaka tanihi carro yi vula golonyi.",
+     "Also, make sure to pronounce r and rr differently: caro means dear, whereas carro means chariot."
+    ],
+    "evidence": [
+     "Naswona, tiyiseka leswaku u vitana r hi ndlela leyi hambaneke na rr: caro yi vula loyi a rhandzekaka tanihi carro yi vula golonyi.",
+     "Also, make sure to pronounce r and rr differently: caro means dear, whereas carro means chariot."
+    ]
+   }
+  ]
  },
  {
   "level": "B2",
@@ -694,7 +758,39 @@ export const EXT_ADV_TS_2 = advBlock('ts', 27, [
     "Ku ringanyetiwa leswaku xidzedze xi tshinela eChayina hi khume n’we kph. Ku pfumeriwa leswaku i nkarhi vuntlhanu laha vanhu va xiyeke leswi tiyisisiweke leswaku i swilo swa Mars leswi weleke emisaveni. Haswimbirhi golufu na rugby ku hleriwe leswaku swi vuyela eka Mintlangu Ya Olimpiki. Maphorisa ma vule leswaku ntsumbu a wu languteka wu ve kwalaho kwalomu ka siku. Nkul Costello u vule leswaku loko ku humesiwa ka matimba ya nyutliya ku tirha kahle hi tlhelo ikhonomi, Australia ri fanele ku sungula ku ma tirhisa.",
     "The model keeps impersonal reports and named-source reports apart."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "In a news report, state impersonally that a typhoon is estimated to be moving toward China at eleven kph, with no named source.",
+    "criteria": [
+     "Uses the impersonal passive Ku ringanyetiwa leswaku",
+     "No named speaker"
+    ],
+    "model": [
+     "Ku ringanyetiwa leswaku xidzedze xi tshinela eChayina hi khume n’we kph.",
+     "The typhoon is estimated to be moving toward China at eleven kph."
+    ],
+    "evidence": [
+     "Ku ringanyetiwa leswaku xidzedze xi tshinela eChayina hi khume n’we kph.",
+     "The typhoon is estimated to be moving toward China at eleven kph."
+    ]
+   },
+   {
+    "prompt": "In a news report, attribute a statement to a named source: the police said the body appeared to have been there for about a day.",
+    "criteria": [
+     "Names the source (Maphorisa)",
+     "Uses ma vule leswaku"
+    ],
+    "model": [
+     "Maphorisa ma vule leswaku ntsumbu a wu languteka wu ve kwalaho kwalomu ka siku.",
+     "Police said that the body appeared to have been there for about a day."
+    ],
+    "evidence": [
+     "Maphorisa ma vule leswaku ntsumbu a wu languteka wu ve kwalaho kwalomu ka siku.",
+     "Police said that the body appeared to have been there for about a day."
+    ]
+   }
+  ]
  },
  {
   "level": "C1",

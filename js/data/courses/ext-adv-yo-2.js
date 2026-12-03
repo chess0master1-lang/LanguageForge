@@ -388,7 +388,39 @@ export const EXT_ADV_YO_2 = advBlock('yo', 32, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You greet your grandfather's elderly friend when you meet him early in the morning.",
+    "criteria": [
+     "Greets with the ẹ form",
+     "Does not use the short informal greeting"
+    ],
+    "model": [
+     "Ẹ káǎrọ̀.",
+     "Good morning."
+    ],
+    "evidence": [
+     "Ẹ káǎrọ̀.",
+     "Good morning."
+    ]
+   },
+   {
+    "prompt": "You greet your classmate of the same age early in the morning on the way to school.",
+    "criteria": [
+     "Uses the short greeting without ẹ",
+     "Does not add the respectful ẹ"
+    ],
+    "model": [
+     "Káǎrọ̀.",
+     "Good morning."
+    ],
+    "evidence": [
+     "Káǎrọ̀.",
+     "Good morning."
+    ]
+   }
+  ]
  },
  {
   "level": "B2",
@@ -601,7 +633,39 @@ export const EXT_ADV_YO_2 = advBlock('yo', 32, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are a news reader and state that the cause of a death was formally announced as bile duct cancer.",
+    "criteria": [
+     "Uses the announcing verb kéde pé",
+     "Uses the impersonal subject wọn"
+    ],
+    "model": [
+     "Jẹjẹrẹ òróòro ni wọn kéde pé ó fa ikú náà.",
+     "The cause of death was announced as intrahepatic bile duct cancer."
+    ],
+    "evidence": [
+     "Jẹjẹrẹ òróòro ni wọn kéde pé ó fa ikú náà.",
+     "The cause of death was announced as intrahepatic bile duct cancer."
+    ]
+   },
+   {
+    "prompt": "You report in plain wording that the police said the body seemed to have been there for about a day.",
+    "criteria": [
+     "Uses the plain reporting verb sọ pé",
+     "Names the police (àwọn ọlọ́pàá) as the speaker"
+    ],
+    "model": [
+     "Àwọn ọlọ́pàá sọ pé ó dàbí ẹni wípé ara náà ti wà níbẹ̀ fún bí i ọjọ́ kan.",
+     "Police said that the body appeared to have been there for about a day."
+    ],
+    "evidence": [
+     "Àwọn ọlọ́pàá sọ pé ó dàbí ẹni wípé ara náà ti wà níbẹ̀ fún bí i ọjọ́ kan.",
+     "Police said that the body appeared to have been there for about a day."
+    ]
+   }
+  ]
  },
  {
   "level": "C1",

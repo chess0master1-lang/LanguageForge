@@ -1379,6 +1379,40 @@ export const EXT_ADV_LB = advBlock('lb', 25, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You ask two colleagues you address politely whether they know a certain man.",
+    "criteria": [
+     "Uses the polite Dir",
+     "Uses the verb form kennt",
+     "Asks about knowing that man"
+    ],
+    "model": [
+     "Kennt Dir dee Mann?",
+     "Do you know that man? (polite)"
+    ],
+    "evidence": [
+     "Kennt Dir dee Mann?",
+     "Do you know that man? (polite)"
+    ]
+   },
+   {
+    "prompt": "You ask a close friend, whom you call du, when his birthday is.",
+    "criteria": [
+     "Uses the informal pronoun du",
+     "Uses the verb form hues",
+     "Asks when his birthday is"
+    ],
+    "model": [
+     "Wéini hues du Gebuertsdag?",
+     "When is your birthday? (to a friend)"
+    ],
+    "evidence": [
+     "Wéini hues du Gebuertsdag?",
+     "When is your birthday? (to a friend)"
+    ]
+   }
+  ]
  }
 ]);

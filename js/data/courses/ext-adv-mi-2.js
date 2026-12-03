@@ -546,7 +546,41 @@ export const EXT_ADV_MI_2 = advBlock('mi', 39, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are writing a news report. An official body, the Pacific Tsunami Warning Center, has announced there is no tsunami indication. Report this in the formal register of news writing.",
+    "criteria": [
+     "Uses i kī to report the statement",
+     "Names the organisation without the particle a",
+     "Reports the content as a clause, not as a request to pass on a message"
+    ],
+    "model": [
+     "Me te mea hoki, i kī te Pacific Tsunami Warning Center kāore he tohu Tai Āniwhaniwha.",
+     "Also the Pacific Tsunami Warning Center said that there was no Tsunami indication."
+    ],
+    "evidence": [
+     "Me te mea hoki, i kī te Pacific Tsunami Warning Center kāore he tohu Tai Āniwhaniwha.",
+     "Also the Pacific Tsunami Warning Center said that there was no Tsunami indication."
+    ]
+   },
+   {
+    "prompt": "You are writing an essay and want to quote a named thinker, Russell, who said that an axiom did not really belong to logic. Report his statement in formal written style.",
+    "criteria": [
+     "Uses i kī for the report",
+     "Puts a before the named person",
+     "Introduces the reported content in formal written style"
+    ],
+    "model": [
+     "Ahakoa rā, i kī a Russell, ehara tēnei tāpiritanga i te take o te arotau.",
+     "Even Russell said that this axiom did not really belong to logic."
+    ],
+    "evidence": [
+     "Ahakoa rā, i kī a Russell, ehara tēnei tāpiritanga i te take o te arotau.",
+     "Even Russell said that this axiom did not really belong to logic."
+    ]
+   }
+  ]
  },
  {
   "level": "B2",
@@ -727,7 +761,41 @@ export const EXT_ADV_MI_2 = advBlock('mi', 39, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are writing a formal report on a road accident. Open a sentence with a contrast: the driver, however, was seriously hurt in the head.",
+    "criteria": [
+     "Opens the sentence with Heoi anō",
+     "Keeps the formal written pattern, not the spoken tonu",
+     "Mentions the driver's serious head injuries"
+    ],
+    "model": [
+     "Heoi anō, i pāngia te kaitaraiwa e ngā whara kino ki te upoko.",
+     "However, the driver sustained serious injuries to the head."
+    ],
+    "evidence": [
+     "Heoi anō, i pāngia te kaitaraiwa e ngā whara kino ki te upoko.",
+     "However, the driver sustained serious injuries to the head."
+    ]
+   },
+   {
+    "prompt": "You are chatting with a neighbour and tell her that your grandson is still a baby. Use everyday spoken wording, not a formal sentence opener.",
+    "criteria": [
+     "Uses tonu after the word for baby to mean still",
+     "Does not open with Heoi anō or Ahakoa rā",
+     "Mentions your grandson"
+    ],
+    "model": [
+     "He pēpi tonu tāku mokopuna.",
+     "My grandson is still a baby."
+    ],
+    "evidence": [
+     "He pēpi tonu tāku mokopuna.",
+     "My grandson is still a baby."
+    ]
+   }
+  ]
  },
  {
   "level": "C1",

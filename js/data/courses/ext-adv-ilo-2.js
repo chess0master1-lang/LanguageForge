@@ -600,7 +600,39 @@ export const EXT_ADV_ILO_2 = advBlock('ilo', 37, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are writing a news report that the governor's office gave the number of injured who were police officers; name the source.",
+    "criteria": [
+     "Uses the reporting verb for said",
+     "Names the governor's office as the source"
+    ],
+    "model": [
+     "Imbaga ti opisina ti gobernador a sangapulo ket siyam kadagiti nadangran ket opisial ti polis.",
+     "The governor's office said nineteen of the injured were police officers."
+    ],
+    "evidence": [
+     "Imbaga ti opisina ti gobernador a sangapulo ket siyam kadagiti nadangran ket opisial ti polis.",
+     "The governor's office said nineteen of the injured were police officers."
+    ]
+   },
+   {
+    "prompt": "You are chatting with a friend who says they do not follow a thing; reply briefly in everyday speech that you do not understand.",
+    "criteria": [
+     "Gives a very short remark",
+     "Says you do not understand"
+    ],
+    "model": [
+     "Diak maawatan.",
+     "I don't understand."
+    ],
+    "evidence": [
+     "Diak maawatan.",
+     "I don't understand."
+    ]
+   }
+  ]
  },
  {
   "level": "C1",

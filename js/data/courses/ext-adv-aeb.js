@@ -531,7 +531,41 @@ export const EXT_ADV_AEB = advBlock('aeb', 24, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are writing a formal piece about golf for a magazine. Describe the player who wins as the one who takes the fewest strokes to complete the course.",
+    "criteria": [
+     "Uses the formal relative الذي, not اللي",
+     "Describes the player as the one who takes the fewest strokes",
+     "Says he wins"
+    ],
+    "model": [
+     "اللاعب الذي يعمل أقل الضربات، والا التلويحات بالمضرب، باش يكمّل الدورة يربح.",
+     "The player who takes the fewest strokes, or swings of the club, to complete the course wins."
+    ],
+    "evidence": [
+     "اللاعب الذي يعمل أقل الضربات، والا التلويحات بالمضرب، باش يكمّل الدورة يربح.",
+     "The player who takes the fewest strokes, or swings of the club, to complete the course wins."
+    ]
+   },
+   {
+    "prompt": "You are speaking to a tour group and want to say that visitors who do not have much time would do better to spend their time elsewhere.",
+    "criteria": [
+     "Uses spoken اللي, not الذي",
+     "Refers to the visitors with a pronoun ending inside the clause",
+     "Says they would do better to spend their time elsewhere"
+    ],
+    "model": [
+     "من المستحسن يعديو الزوار اللي ماعندهمش برشا وقت وقتهم في بلاصة أخرى.",
+     "Visitors who do not have much time would do better to spend their time somewhere else."
+    ],
+    "evidence": [
+     "من المستحسن يعديو الزوار اللي ماعندهمش برشا وقت وقتهم في بلاصة أخرى.",
+     "Visitors who do not have much time would do better to spend their time somewhere else."
+    ]
+   }
+  ]
  },
  {
   "level": "B1",

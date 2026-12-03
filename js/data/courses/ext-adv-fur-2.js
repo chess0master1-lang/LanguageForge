@@ -194,7 +194,39 @@ export const EXT_ADV_FUR_2 = advBlock('fur', 27, [
     "Par controlâ la vitime, tu âs prime di analizâ la sene par garantî la tô sigurece. Dut câs si scuen prenotâ il biliet par telefon dret cu la compagnie di svol Si varès di sielzi cun atenzion il program fedeltât cuntune compagnie di svol che e fâs part di une aleance. Graciis! Mandi!",
     "Mixes a direct tu instruction with general si rules."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are coaching one first-aid learner directly. Tell that person what they must do first at the scene.",
+    "criteria": [
+     "Addresses the learner directly with the clitic tu and a second-person verb",
+     "Uses the matching possessive tô for their safety"
+    ],
+    "model": [
+     "Par controlâ la vitime, tu âs prime di analizâ la sene par garantî la tô sigurece.",
+     "To Check the victim, you must first survey the scene to ensure your safety."
+    ],
+    "evidence": [
+     "Par controlâ la vitime, tu âs prime di analizâ la sene par garantî la tô sigurece.",
+     "To Check the victim, you must first survey the scene to ensure your safety."
+    ]
+   },
+   {
+    "prompt": "You are writing a general travel notice that applies to anyone and addresses nobody in particular: tickets must be booked by phone directly with the airline.",
+    "criteria": [
+     "Uses impersonal si, with no tu",
+     "States the rule for anyone, about booking the ticket by phone"
+    ],
+    "model": [
+     "Dut câs si scuen prenotâ il biliet par telefon dret cu la compagnie di svol",
+     "In all cases, you must book by phone directly with the airline."
+    ],
+    "evidence": [
+     "Dut câs si scuen prenotâ il biliet par telefon dret cu la compagnie di svol",
+     "In all cases, you must book by phone directly with the airline."
+    ]
+   }
+  ]
  },
  {
   "level": "B1",
@@ -385,7 +417,39 @@ export const EXT_ADV_FUR_2 = advBlock('fur', 27, [
     "La latitudin gjeografiche e à di jessi doprade cun sintiment. Si à di sielzi tra azions vantazosis ma che a si escludin une cun chê altre. Par controlâ la vitime, tu âs prime di analizâ la sene par garantî la tô sigurece.",
     "Gives a formal rule, a general rule and a direct instruction."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are writing a formal technical text and must state that a line has to be extended, speaking about the thing, not a person.",
+    "criteria": [
+     "Subject is the line, not an addressed person",
+     "Uses à di jessi plus the agreeing feminine participle"
+    ],
+    "model": [
+     "Par rapresentâ cheste operazion, la linee à di jessi estese.",
+     "To represent such an operation, the line must be extended."
+    ],
+    "evidence": [
+     "Par rapresentâ cheste operazion, la linee à di jessi estese.",
+     "To represent such an operation, the line must be extended."
+    ]
+   },
+   {
+    "prompt": "You are talking informally to one reader and telling them what they must do before checking a victim.",
+    "criteria": [
+     "Speaks to one person with tu",
+     "Uses tu âs prime di, not à di jessi"
+    ],
+    "model": [
+     "Par controlâ la vitime, tu âs prime di analizâ la sene par garantî la tô sigurece.",
+     "To Check the victim, you must first survey the scene to ensure your safety."
+    ],
+    "evidence": [
+     "Par controlâ la vitime, tu âs prime di analizâ la sene par garantî la tô sigurece.",
+     "To Check the victim, you must first survey the scene to ensure your safety."
+    ]
+   }
+  ]
  },
  {
   "level": "B2",
@@ -590,7 +654,40 @@ export const EXT_ADV_FUR_2 = advBlock('fur', 27, [
     "Se tu vivis intune citât cuntune culture di bevi varie, va in bar e pub intai cuartîrs che no tu frecuentis. Tirâ sù une tende intune proprietât privade o intune citât di cualsisei dimension al pues atrai cun facilitât atenzions no voludis. Par dî il vêr, un etnograf al pierdarà simpri cualchi aspiet parcè che al no à il don da onisience.",
     "Moves from direct tu advice to general, impersonal statements."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are giving friendly advice to one friend who lives in a city with a varied drinking culture: encourage them to visit bars in neighbourhoods they do not usually go to.",
+    "criteria": [
+     "Uses informal tu twice",
+     "Gives a direct command with va"
+    ],
+    "model": [
+     "Se tu vivis intune citât cuntune culture di bevi varie, va in bar e pub intai cuartîrs che no tu frecuentis.",
+     "If you live in a city with a varied drinking culture, go to bars or pubs in neighborhoods you don't frequent."
+    ],
+    "evidence": [
+     "Se tu vivis intune citât cuntune culture di bevi varie, va in bar e pub intai cuartîrs che no tu frecuentis.",
+     "If you live in a city with a varied drinking culture, go to bars or pubs in neighborhoods you don't frequent."
+    ]
+   },
+   {
+    "prompt": "In a formal descriptive text, state that specialists use a term in a formal sense for a group of insects, addressing nobody.",
+    "criteria": [
+     "Descriptive passive ven doprât",
+     "Names the register (in sens formâl)",
+     "No tu or command"
+    ],
+    "model": [
+     "Il tiermin pudiese al ven doprât dai entomolics in sens formâl par chest grup di insets.",
+     "The term bug is used by entomologists in a formal sense for this group of insects."
+    ],
+    "evidence": [
+     "Il tiermin pudiese al ven doprât dai entomolics in sens formâl par chest grup di insets.",
+     "The term bug is used by entomologists in a formal sense for this group of insects."
+    ]
+   }
+  ]
  },
  {
   "level": "C1",

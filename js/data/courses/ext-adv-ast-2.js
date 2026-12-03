@@ -200,7 +200,39 @@ export const EXT_ADV_AST_2 = advBlock('ast', 27, [
     "¿Apetezte venir al baile? ¿Vinisti equí con daquién? Lo siento, nun pues quedar. Tengo que escribir esto.",
     "It invites with apetezte, asks a friendly question and refuses with Lo siento and a reason."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You want to ask a friend whether they would like to come to a dance, as a gentle question rather than an order.",
+    "criteria": [
+     "Uses the softened invitation apetezte",
+     "Phrased as a question about what the friend wants"
+    ],
+    "model": [
+     "¿Apetezte venir al baile?",
+     "How would you like to go to a dance?"
+    ],
+    "evidence": [
+     "¿Apetezte venir al baile?",
+     "How would you like to go to a dance?"
+    ]
+   },
+   {
+    "prompt": "A friend asks you to stay, but you cannot. Decline politely, opening with an apology.",
+    "criteria": [
+     "Opens with Lo siento",
+     "Then gives the refusal that you cannot stay"
+    ],
+    "model": [
+     "Lo siento, nun pues quedar.",
+     "I'm sorry, I can't stay."
+    ],
+    "evidence": [
+     "Lo siento, nun pues quedar.",
+     "I'm sorry, I can't stay."
+    ]
+   }
+  ]
  },
  {
   "level": "B2",
@@ -433,7 +465,39 @@ export const EXT_ADV_AST_2 = advBlock('ast', 27, [
     "Si quies viaxar alredor del mundu nel Hemisferiu Sur, hai menos opciones de vuelos y destinos porque nun hai rutes tresoceániques. Además, asegúrate de pronunciar r y rr de manera distinta: caro quier dicir querío y carro significa carru. Atopáronse restos de sistemes d’alcantarelláu nes cases de les ciudaes minoiques de Creta y Santorini. Sicasí, el conductor llevó firíes graves na cabeza.",
     "The first two sentences address the reader with tú forms and Además; the last two are impersonal and use Sicasí."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "In a friendly informal text addressed directly to the reader, say that coffee is one of the most traded goods and they can probably find many types in their home region.",
+    "criteria": [
+     "Addresses the reader with a tú form (puedes)",
+     "Uses the possessive to for their region"
+    ],
+    "model": [
+     "El café ye ún de los bienes más comerciales, puedes topalo de munchos tipos na to rexón.",
+     "Coffee is one of the world's most traded commodities, and you can probably find many types in your home region."
+    ],
+    "evidence": [
+     "El café ye ún de los bienes más comerciales, puedes topalo de munchos tipos na to rexón.",
+     "Coffee is one of the world's most traded commodities, and you can probably find many types in your home region."
+    ]
+   },
+   {
+    "prompt": "In a formal archaeological report, state impersonally that remains of sewage systems were found in the houses of Minoan cities.",
+    "criteria": [
+     "Uses se with the verb, naming no one",
+     "No tú form"
+    ],
+    "model": [
+     "Atopáronse restos de sistemes d’alcantarelláu nes cases de les ciudaes minoiques de Creta y Santorini.",
+     "Remains of sewage systems have been found in the houses of the Minoan cities of Crete and Santorini in Greece."
+    ],
+    "evidence": [
+     "Atopáronse restos de sistemes d’alcantarelláu nes cases de les ciudaes minoiques de Creta y Santorini.",
+     "Remains of sewage systems have been found in the houses of the Minoan cities of Crete and Santorini in Greece."
+    ]
+   }
+  ]
  },
  {
   "level": "C1",

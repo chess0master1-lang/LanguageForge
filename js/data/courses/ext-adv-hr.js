@@ -1153,7 +1153,39 @@ export const EXT_ADV_HR = advBlock('hr', 29, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "At a hotel reception you ask a staff member whether they have vacant rooms.",
+    "criteria": [
+     "Uses the polite vi form ending in -te",
+     "Puts the verb first, followed by li"
+    ],
+    "model": [
+     "Imate li slobodnih soba?",
+     "Do you have any vacancies?"
+    ],
+    "evidence": [
+     "Imate li slobodnih soba?",
+     "Do you have any vacancies?"
+    ]
+   },
+   {
+    "prompt": "You ask a travel agent to send you a brochure.",
+    "criteria": [
+     "Uses Možete li",
+     "Places mi after li"
+    ],
+    "model": [
+     "Možete li mi poslati brošuru?",
+     "Could you send me a brochure?"
+    ],
+    "evidence": [
+     "Možete li mi poslati brošuru?",
+     "Could you send me a brochure?"
+    ]
+   }
+  ]
  },
  {
   "level": "B2",

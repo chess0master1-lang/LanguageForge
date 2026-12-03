@@ -424,7 +424,39 @@ export const EXT_ADV_BOS_2 = advBlock('bos', 27, [
     "Policija je saopštila da sumnja u navodnog Daesh (ISIL) militanta odgovornog za napad. Policijski inspektor Chandra Shekhar Solanki izjavio je da su se optuženi pojavili na sudu pokrivenih lica. Danielle Lantagne, UN-ov ekspert za ovu bolest, rekla je da su izbijanje bolesti vjerovatno uzrokovali pripadnici mirovnih snaga. Pazite da se tkanina ne ugrije previše (što može uzrokovati skupljanje ili, u ekstremnim slučajevima, progorijevanje). Znaš li kako radi ova mašina?",
     "The model moves from official wording to plain wording, written advice and a casual question."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are writing an official announcement reporting that the police stated they suspect an alleged militant of responsibility for an attack.",
+    "criteria": [
+     "Uses the official verb saopštila with da",
+     "Reports the statement in the third person"
+    ],
+    "model": [
+     "Policija je saopštila da sumnja u navodnog Daesh (ISIL) militanta odgovornog za napad.",
+     "Police said they suspect an alleged Daesh (ISIL) militant of responsibility for the attack."
+    ],
+    "evidence": [
+     "Policija je saopštila da sumnja u navodnog Daesh (ISIL) militanta odgovornog za napad.",
+     "Police said they suspect an alleged Daesh (ISIL) militant of responsibility for the attack."
+    ]
+   },
+   {
+    "prompt": "Friends are chatting and you ask a friend whether they know how this machine works.",
+    "criteria": [
+     "Spoken question to one friend with the ti form (-š)",
+     "Asks about how the machine works"
+    ],
+    "model": [
+     "Znaš li kako radi ova mašina?",
+     "Do you know how this machine works?"
+    ],
+    "evidence": [
+     "Znaš li kako radi ova mašina?",
+     "Do you know how this machine works?"
+    ]
+   }
+  ]
  },
  {
   "level": "C1",

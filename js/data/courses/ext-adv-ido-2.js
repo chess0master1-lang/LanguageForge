@@ -213,7 +213,39 @@ export const EXT_ADV_IDO_2 = advBlock('ido', 27, [
     "Pardonez a me, ube esas l'acensili? Ka vu povus adportar altra varma toalo a me? Ka tu povus helpar me? Me povas explikar. Vu laboras tro multe. Voluntez repozar kelke.",
     "The model uses vu for the stranger, tu for the friend and ends with the polite voluntez."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You ask a close friend whether they can help you.",
+    "criteria": [
+     "Uses the casual pronoun tu",
+     "Question opens with Ka"
+    ],
+    "model": [
+     "Ka tu povus helpar me?",
+     "Can you help me?"
+    ],
+    "evidence": [
+     "Ka tu povus helpar me?",
+     "Can you help me?"
+    ]
+   },
+   {
+    "prompt": "At a hotel you ask a staff member you do not know whether they could bring you another hot towel.",
+    "criteria": [
+     "Uses vu for the person not known well",
+     "Asks for another hot towel"
+    ],
+    "model": [
+     "Ka vu povus adportar altra varma toalo a me?",
+     "Could you bring me another hot towel?"
+    ],
+    "evidence": [
+     "Ka vu povus adportar altra varma toalo a me?",
+     "Could you bring me another hot towel?"
+    ]
+   }
+  ]
  },
  {
   "level": "B1",
@@ -430,7 +462,39 @@ export const EXT_ADV_IDO_2 = advBlock('ido', 27, [
     "Me prizus se tu ne irus. Ni devas restar hike. Cesez regardar me tale. Vu devas manjar plusa. Ne parolez tante rapide!",
     "The model moves from a gentle wish to advice and then to blunt commands."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "Someone keeps staring at you and you want it to stop. Give a blunt order.",
+    "criteria": [
+     "Blunt command with -ez",
+     "Tells the listener to stop looking at you"
+    ],
+    "model": [
+     "Cesez regardar me tale.",
+     "Stop looking at me like that."
+    ],
+    "evidence": [
+     "Cesez regardar me tale.",
+     "Stop looking at me like that."
+    ]
+   },
+   {
+    "prompt": "You would prefer that a friend not go, and you want to say so as a wish rather than a demand.",
+    "criteria": [
+     "Uses the -us form (prizus)",
+     "States the wish that the listener not go"
+    ],
+    "model": [
+     "Me prizus se tu ne irus.",
+     "I'd like it if you didn't go."
+    ],
+    "evidence": [
+     "Me prizus se tu ne irus.",
+     "I'd like it if you didn't go."
+    ]
+   }
+  ]
  },
  {
   "level": "B2",
@@ -657,7 +721,39 @@ export const EXT_ADV_IDO_2 = advBlock('ido', 27, [
     "Ka tu darfas trinkar biro? Cesez molestar me! Me tedesas da tradukar! Ne expozez vua pelo al sunradiaco tre longe. Omnu es responsanta pro sua agi.",
     "The model shows the casual register first and the notice register last."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are annoyed by someone bothering you at work and speak in a bare, angry command.",
+    "criteria": [
+     "Bare command with -ez",
+     "Tells the listener to stop bothering you"
+    ],
+    "model": [
+     "Cesez molestar me!",
+     "Stop bothering me!"
+    ],
+    "evidence": [
+     "Cesez molestar me!",
+     "Stop bothering me!"
+    ]
+   },
+   {
+    "prompt": "You write a printed sun-safety warning that tells readers not to expose their skin to the sun for too long.",
+    "criteria": [
+     "Negative -ez command with Ne",
+     "Uses the possessive vua and no tu"
+    ],
+    "model": [
+     "Ne expozez vua pelo al sunradiaco tre longe.",
+     "Don't expose your skin to the sun for too long."
+    ],
+    "evidence": [
+     "Ne expozez vua pelo al sunradiaco tre longe.",
+     "Don't expose your skin to the sun for too long."
+    ]
+   }
+  ]
  },
  {
   "level": "C1",

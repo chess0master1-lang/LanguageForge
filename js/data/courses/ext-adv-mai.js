@@ -472,7 +472,39 @@ export const EXT_ADV_MAI = advBlock('mai', 24, [
     "ओ कहलथि जे ओ एकटा WiFi डोर बेलक निर्माण केलथि। पुलिस कहलथि की हुनका संदेह अछि जे हमलाक लेल कथित दाएश (ISIL) आतंकवादी जिम्मेदार अछि। जज ब्लेक सँ कहलथि जे ई \"लगभग अनिवार्य\" छल आ हुनका जेल पठाओल जा रहल अछि। ओकर नाम अखनो अधिकारी सभक लेल अज्ञात अछि, ओना ओ जानैत छथि कि ओ उइघुर जातीय समूहक सदस्य अछि।",
     "The model reports three polite statements with कहलथि and one plain statement about a name, so both registers appear."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are reporting what a respected person said about building a WiFi door bell.",
+    "criteria": [
+     "Uses the polite speaking verb ending for a person given respect",
+     "Reports that the person built the door bell"
+    ],
+    "model": [
+     "ओ कहलथि जे ओ एकटा WiFi डोर बेलक निर्माण केलथि।",
+     "He built a WiFi door bell, he said."
+    ],
+    "evidence": [
+     "ओ कहलथि जे ओ एकटा WiFi डोर बेलक निर्माण केलथि।",
+     "He built a WiFi door bell, he said."
+    ]
+   },
+   {
+    "prompt": "You are reporting a statement by an emergency management office that no damage was reported in the nation.",
+    "criteria": [
+     "Uses the plain speaking verb ending suitable for an office",
+     "Reports that there was no damage"
+    ],
+    "model": [
+     "मारियानाक उत्तरी आपात प्रबंधन कार्यालय कहलक जे देश मे कोनो क्षतिक नहि अछि।",
+     "The Northern Marianas emergency management office said that there were no damages reported in the nation."
+    ],
+    "evidence": [
+     "मारियानाक उत्तरी आपात प्रबंधन कार्यालय कहलक जे देश मे कोनो क्षतिक नहि अछि।",
+     "The Northern Marianas emergency management office said that there were no damages reported in the nation."
+    ]
+   }
+  ]
  },
  {
   "level": "B1",
@@ -1339,7 +1371,39 @@ export const EXT_ADV_MAI = advBlock('mai', 24, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are writing a notice for travellers, telling the reader politely that in all cases they must book tickets by phone directly with the airline.",
+    "criteria": [
+     "Addresses the reader with the polite pronoun",
+     "Ends with the polite command"
+    ],
+    "model": [
+     "सभ मामिला मे अहां एयरलाइन कें निश्चित रूप सँ सोझे फोन कए टिकट बुक करू।",
+     "In all cases, you must book by phone directly with the airline."
+    ],
+    "evidence": [
+     "सभ मामिला मे अहां एयरलाइन कें निश्चित रूप सँ सोझे फोन कए टिकट बुक करू।",
+     "In all cases, you must book by phone directly with the airline."
+    ]
+   },
+   {
+    "prompt": "You are writing a notice at a heritage site asking visitors politely not to deface the structures by scratching graffiti.",
+    "criteria": [
+     "Uses the negative word before the verb",
+     "Ends with the polite command"
+    ],
+    "model": [
+     "निशान आदि सँ वा संरचना पर नोच-खरोंच कए स्थान कें विकृत नहि करू।",
+     "Do not deface the site by marking or scratching graffiti into structures."
+    ],
+    "evidence": [
+     "निशान आदि सँ वा संरचना पर नोच-खरोंच कए स्थान कें विकृत नहि करू।",
+     "Do not deface the site by marking or scratching graffiti into structures."
+    ]
+   }
+  ]
  },
  {
   "level": "B2",

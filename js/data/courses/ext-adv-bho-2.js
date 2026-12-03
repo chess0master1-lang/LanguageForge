@@ -445,7 +445,41 @@ export const EXT_ADV_BHO_2 = advBlock('bho', 32, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are talking with a close friend and ask what his name is, using the informal form of your.",
+    "criteria": [
+     "Uses तोहार",
+     "Does not use राउर",
+     "Asks for the name"
+    ],
+    "model": [
+     "तोहार नाव का ह?",
+     "What is your name?"
+    ],
+    "evidence": [
+     "तोहार नाव का ह?",
+     "What is your name?"
+    ]
+   },
+   {
+    "prompt": "You are speaking to an elderly woman you respect and ask whether Mary is her daughter.",
+    "criteria": [
+     "Uses the respectful राउर",
+     "Does not use तोहार",
+     "Asks whether Mary is her daughter"
+    ],
+    "model": [
+     "मैरी राउर धिया हइ का ?",
+     "Is Mary your daughter?"
+    ],
+    "evidence": [
+     "मैरी राउर धिया हइ का ?",
+     "Is Mary your daughter?"
+    ]
+   }
+  ]
  },
  {
   "level": "C1",

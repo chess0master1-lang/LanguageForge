@@ -435,7 +435,39 @@ export const EXT_ADV_MY_2 = advBlock('my', 32, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You meet an older stranger at a conference and ask what their name is.",
+    "criteria": [
+     "Uses the polite pronoun ခင်ဗျား",
+     "Does not use မင်း or နင်"
+    ],
+    "model": [
+     "ခင်ဗျား နာမည် ဘယ်လို ခေါ်သလဲ။",
+     "What is your name?"
+    ],
+    "evidence": [
+     "ခင်ဗျား နာမည် ဘယ်လို ခေါ်သလဲ။",
+     "What is your name?"
+    ]
+   },
+   {
+    "prompt": "You politely ask a stranger to speak more slowly because you do not follow.",
+    "criteria": [
+     "Uses the polite opener ကျေးဇူးပြုပြီး",
+     "Ends with the polite particle ပါ"
+    ],
+    "model": [
+     "ကျေးဇူးပြုပြီး ဖြည်းဖြည်း ပြောပေးပါ။",
+     "Please speak more slowly."
+    ],
+    "evidence": [
+     "ကျေးဇူးပြုပြီး ဖြည်းဖြည်း ပြောပေးပါ။",
+     "Please speak more slowly."
+    ]
+   }
+  ]
  },
  {
   "level": "C1",

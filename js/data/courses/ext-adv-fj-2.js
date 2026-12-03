@@ -349,7 +349,39 @@ export const EXT_ADV_FJ_2 = advBlock('fj', 37, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are writing a news report that Mr Costello said nuclear power should be pursued once it is viable, naming him with his title.",
+    "criteria": [
+     "Puts the title before the name",
+     "Uses the reporting verb with o before the name"
+    ],
+    "model": [
+     "E tukuna o Mr Costello ni sa rawa ni yaco na ivakatagedegede vinaka ni veivoli na kaukauwa vakarautaki, e dodonu me na vakayagataka o Ositerelia.",
+     "Mr Costello said that when nuclear power generation becomes economically viable, Australia should pursue its use."
+    ],
+    "evidence": [
+     "E tukuna o Mr Costello ni sa rawa ni yaco na ivakatagedegede vinaka ni veivoli na kaukauwa vakarautaki, e dodonu me na vakayagataka o Ositerelia.",
+     "Mr Costello said that when nuclear power generation becomes economically viable, Australia should pursue its use."
+    ]
+   },
+   {
+    "prompt": "You are reporting that Pittman suggested conditions would not improve until next week, naming him with no title.",
+    "criteria": [
+     "Uses the bare name with no title",
+     "Reports the forecast about conditions"
+    ],
+    "model": [
+     "E vakaraitaka o Pittman ni ituvaki oqo ena sega ni vinaka me yacova na macawa ka tarava.",
+     "Pittman suggested that conditions wouldn't improve until sometime next week."
+    ],
+    "evidence": [
+     "E vakaraitaka o Pittman ni ituvaki oqo ena sega ni vinaka me yacova na macawa ka tarava.",
+     "Pittman suggested that conditions wouldn't improve until sometime next week."
+    ]
+   }
+  ]
  },
  {
   "level": "B1",
@@ -535,7 +567,39 @@ export const EXT_ADV_FJ_2 = advBlock('fj', 37, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are writing guide text advising in a measured way that the reader should choose their frequent flyer airline carefully.",
+    "criteria": [
+     "Uses the measured advice pattern for should",
+     "Mentions choosing the airline carefully"
+    ],
+    "model": [
+     "Mo na digitaka vakamatau na nomu kabani ni waqavuka mo vuka kina ka biuta kina nomu Frequent Flyer.",
+     "You should choose your Frequent Flyer airline in an alliance carefully."
+    ],
+    "evidence": [
+     "Mo na digitaka vakamatau na nomu kabani ni waqavuka mo vuka kina ka biuta kina nomu Frequent Flyer.",
+     "You should choose your Frequent Flyer airline in an alliance carefully."
+    ]
+   },
+   {
+    "prompt": "You are writing a notice that forbids visitors from defacing the site with graffiti.",
+    "criteria": [
+     "Uses the prohibition phrase",
+     "Names defacing the site or structures"
+    ],
+    "model": [
+     "Kua ni vakacacana vanua qori se volavola e lalaga.",
+     "Do not deface the site by marking or scratching graffiti into structures."
+    ],
+    "evidence": [
+     "Kua ni vakacacana vanua qori se volavola e lalaga.",
+     "Do not deface the site by marking or scratching graffiti into structures."
+    ]
+   }
+  ]
  },
  {
   "level": "B2",
@@ -754,7 +818,39 @@ export const EXT_ADV_FJ_2 = advBlock('fj', 37, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are writing a tip speaking straight to the reader, warning that they will get wet if they cross the bridge near the Falls.",
+    "criteria": [
+     "Addresses the reader with the word for you",
+     "Says they are guaranteed to get wet"
+    ],
+    "model": [
+     "O na suasua ke o takosova na wavu se muria na gaunisala volekata na Baranisavu.",
+     "You are guaranteed to get wet if you cross the bridge or walk along the trails winding near the Falls."
+    ],
+    "evidence": [
+     "O na suasua ke o takosova na wavu se muria na gaunisala volekata na Baranisavu.",
+     "You are guaranteed to get wet if you cross the bridge or walk along the trails winding near the Falls."
+    ]
+   },
+   {
+    "prompt": "You are writing a general statement about anyone planning a visit to a war zone, not addressing the reader directly.",
+    "criteria": [
+     "Uses the impersonal word for one or anyone",
+     "Does not address the reader as you"
+    ],
+    "model": [
+     "Ke dua e nanuma tiko me sikova e dua na matanitu e caka tiko kina na veivaluvaluti me na terenitaki rawa vei ira na kenadau.",
+     "Anyone planning a visit to a country that could be considered a war zone should get professional training."
+    ],
+    "evidence": [
+     "Ke dua e nanuma tiko me sikova e dua na matanitu e caka tiko kina na veivaluvaluti me na terenitaki rawa vei ira na kenadau.",
+     "Anyone planning a visit to a country that could be considered a war zone should get professional training."
+    ]
+   }
+  ]
  },
  {
   "level": "C1",

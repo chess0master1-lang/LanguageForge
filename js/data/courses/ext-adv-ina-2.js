@@ -410,7 +410,39 @@ export const EXT_ADV_INA_2 = advBlock('ina', 27, [
     "Pote tu te presentar? Effortia te al maximo, per favor. Esque io poterea haber un quitantia, per favor? Tu deberea dormir. Tace!",
     "The model moves from a polite question to a request and advice and ends with a blunt command."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are with someone close and want them to hold you, using a short bare order.",
+    "criteria": [
+     "Bare command with the verb stem",
+     "No per favor"
+    ],
+    "model": [
+     "Imbracia me.",
+     "Hug me."
+    ],
+    "evidence": [
+     "Imbracia me.",
+     "Hug me."
+    ]
+   },
+   {
+    "prompt": "In a shop you ask the clerk in a careful, polite way whether you can have a receipt.",
+    "criteria": [
+     "Uses the careful -rea form (poterea)",
+     "Includes per favor"
+    ],
+    "model": [
+     "Esque io poterea haber un quitantia, per favor?",
+     "I'd like a receipt, please."
+    ],
+    "evidence": [
+     "Esque io poterea haber un quitantia, per favor?",
+     "I'd like a receipt, please."
+    ]
+   }
+  ]
  },
  {
   "level": "B2",
@@ -631,7 +663,39 @@ export const EXT_ADV_INA_2 = advBlock('ina', 27, [
     "Vamos parlar de racismo. Tu ha besonio de distraher te. Esque vos prefere vider le television subtitulate o duplate? Nos restituera vostre pecunia. Esque io poterea haber un quitantia, per favor?",
     "The model begins casually and ends with service wording."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You suggest to a friend that the two of you talk about racism.",
+    "criteria": [
+     "Invites with vamos",
+     "Proposes talking about racism together"
+    ],
+    "model": [
+     "Vamos parlar de racismo.",
+     "Let's talk about racism."
+    ],
+    "evidence": [
+     "Vamos parlar de racismo.",
+     "Let's talk about racism."
+    ]
+   },
+   {
+    "prompt": "At a service counter you politely ask whether you could have a receipt.",
+    "criteria": [
+     "Careful request with -rea",
+     "Includes per favor"
+    ],
+    "model": [
+     "Esque io poterea haber un quitantia, per favor?",
+     "I'd like a receipt, please."
+    ],
+    "evidence": [
+     "Esque io poterea haber un quitantia, per favor?",
+     "I'd like a receipt, please."
+    ]
+   }
+  ]
  },
  {
   "level": "C1",

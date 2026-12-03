@@ -197,7 +197,39 @@ export const EXT_ADV_TOK_2 = advBlock('tok', 27, [
     "jan Ton o, mi open lon sina. mi ken ala ken awen? sina pi wan taso o toki tawa mi. mije o, esun ni li pana ala e pan soweli.",
     "The model calls a person by name, asks permission, asks for privacy and then addresses a man politely."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You work at a stall and a man asks for a burger. Politely address him by his title and tell him you do not sell burgers here.",
+    "criteria": [
+     "Calls the man with the title mije followed by o",
+     "Says burgers are not sold here"
+    ],
+    "model": [
+     "mije o, esun ni li pana ala e pan soweli.",
+     "Sir, we don't sell burgers here."
+    ],
+    "evidence": [
+     "mije o, esun ni li pana ala e pan soweli.",
+     "Sir, we don't sell burgers here."
+    ]
+   },
+   {
+    "prompt": "You are giving a talk and want to ask the person in charge whether you may carry on speaking.",
+    "criteria": [
+     "Asks permission with the ken ala ken pattern",
+     "Verb awen between the repeated ken"
+    ],
+    "model": [
+     "mi ken ala ken awen?",
+     "May I continue?"
+    ],
+    "evidence": [
+     "mi ken ala ken awen?",
+     "May I continue?"
+    ]
+   }
+  ]
  },
  {
   "level": "B1",
@@ -394,7 +426,39 @@ export const EXT_ADV_TOK_2 = advBlock('tok', 27, [
     "mi ken ala ken pali e pona tawa sina? o pana e pona tawa mi tawa kama sona e toki Epanja. sina wile e ni, la mi seli e moku tawa sina. tenpo ale la sina ken toki tawa mi.",
     "The model offers help, asks for help, makes a conditional offer and ends with an open invitation."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "A customer looks lost in your shop. Politely offer your help as a question.",
+    "criteria": [
+     "Uses the offer question ken ala ken",
+     "Offers to help the listener"
+    ],
+    "model": [
+     "mi ken ala ken pali e pona tawa sina?",
+     "Can I help you?"
+    ],
+    "evidence": [
+     "mi ken ala ken pali e pona tawa sina?",
+     "Can I help you?"
+    ]
+   },
+   {
+    "prompt": "You want a friend to help you learn Spanish. Make a direct request.",
+    "criteria": [
+     "Begins the request with o",
+     "Names the helper's action and the help for the speaker"
+    ],
+    "model": [
+     "o pana e pona tawa mi tawa kama sona e toki Epanja.",
+     "Please help me learn Spanish."
+    ],
+    "evidence": [
+     "o pana e pona tawa mi tawa kama sona e toki Epanja.",
+     "Please help me learn Spanish."
+    ]
+   }
+  ]
  },
  {
   "level": "B2",
@@ -609,7 +673,39 @@ export const EXT_ADV_TOK_2 = advBlock('tok', 27, [
     "ona li toki e ni: kulupu lawa li wile kama jo e mani lon nasin ante. mi pilin ala e ni: jan Ton li sona e ni: seme li kama? mi sona ala e ni: tan seme la sina pana ala e sitelen toki tawa mi.",
     "The model gives one formal report and two informal first-person statements."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "In a formal report, state what the administration argues: that it must look for other sources of revenue.",
+    "criteria": [
+     "Uses the frame toki e ni with a colon",
+     "Subject is a third party (ona), not the speaker"
+    ],
+    "model": [
+     "ona li toki e ni: kulupu lawa li wile kama jo e mani lon nasin ante.",
+     "He argues that the administration must look for alternative sources of revenue."
+    ],
+    "evidence": [
+     "ona li toki e ni: kulupu lawa li wile kama jo e mani lon nasin ante.",
+     "He argues that the administration must look for alternative sources of revenue."
+    ]
+   },
+   {
+    "prompt": "Speaking for yourself, in personal informal talk, say you do not know why a friend did not send you a letter.",
+    "criteria": [
+     "Uses the first-person frame mi sona ala e ni",
+     "Follows the colon with the question about the reason"
+    ],
+    "model": [
+     "mi sona ala e ni: tan seme la sina pana ala e sitelen toki tawa mi.",
+     "I do not know what reason there was why you did not send me a letter."
+    ],
+    "evidence": [
+     "mi sona ala e ni: tan seme la sina pana ala e sitelen toki tawa mi.",
+     "I do not know what reason there was why you did not send me a letter."
+    ]
+   }
+  ]
  },
  {
   "level": "C1",

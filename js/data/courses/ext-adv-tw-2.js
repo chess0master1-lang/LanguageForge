@@ -339,7 +339,39 @@ export const EXT_ADV_TW_2 = advBlock('tw', 37, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are writing a news report naming a UN expert on a disease, Danielle Lantagne, and giving her role in a clause before what she stated.",
+    "criteria": [
+     "Names the person first and then the role clause",
+     "Reports what she stated about the outbreak"
+    ],
+    "model": [
+     "Danielle Langtagne, a ɔyɛ UN yare no mu ɔbenfo kae se, ɛda adi sɛ, banbɔfo no na ɛde yare no bae.",
+     "Danielle Lantagne, a UN expert on the disease, stated the outbreak was likely caused by the peacekeepers."
+    ],
+    "evidence": [
+     "Danielle Langtagne, a ɔyɛ UN yare no mu ɔbenfo kae se, ɛda adi sɛ, banbɔfo no na ɛde yare no bae.",
+     "Danielle Lantagne, a UN expert on the disease, stated the outbreak was likely caused by the peacekeepers."
+    ]
+   },
+   {
+    "prompt": "You are reporting that Pittman suggested conditions would not improve until next week, naming him with no role added.",
+    "criteria": [
+     "Uses the bare name with no role",
+     "Reports the forecast about conditions"
+    ],
+    "model": [
+     "Pittman kaa sɛ saa tebea wei ntumi ntu mpɔn nkɔsi nnawɔtwe a edi hɔ baabi.",
+     "Pittman suggested that conditions wouldn't improve until sometime next week."
+    ],
+    "evidence": [
+     "Pittman kaa sɛ saa tebea wei ntumi ntu mpɔn nkɔsi nnawɔtwe a edi hɔ baabi.",
+     "Pittman suggested that conditions wouldn't improve until sometime next week."
+    ]
+   }
+  ]
  },
  {
   "level": "B2",
@@ -541,7 +573,39 @@ export const EXT_ADV_TW_2 = advBlock('tw', 37, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are writing a tip speaking straight to the reader, that they can probably find many types of coffee in their home region.",
+    "criteria": [
+     "Addresses the reader directly with the you prefix",
+     "Says many types can be found at home"
+    ],
+    "model": [
+     "Kɔfe yɛ nneɛma a wodi ho dwa wɔ wiase paa no mu baako, na wobetumi anya emu ahorow ahorow wɔ mpɔtam a wofi no.",
+     "Coffee is one of the world's most traded commodities, and you can probably find many types in your home region."
+    ],
+    "evidence": [
+     "Kɔfe yɛ nneɛma a wodi ho dwa wɔ wiase paa no mu baako, na wobetumi anya emu ahorow ahorow wɔ mpɔtam a wofi no.",
+     "Coffee is one of the world's most traded commodities, and you can probably find many types in your home region."
+    ]
+   },
+   {
+    "prompt": "You are writing general guide text, not addressed to the reader, that travellers may meet animal pests they do not know from home.",
+    "criteria": [
+     "Uses the group noun for travellers as the subject",
+     "Does not address the reader as you"
+    ],
+    "model": [
+     "Akwantufo betumi ahyia mmoa a wɔsɛe ade a wonhuu bi da wɔ mpɔtam a wofi.",
+     "Travellers may encounter animal pests that they are not familiar with in their home regions."
+    ],
+    "evidence": [
+     "Akwantufo betumi ahyia mmoa a wɔsɛe ade a wonhuu bi da wɔ mpɔtam a wofi.",
+     "Travellers may encounter animal pests that they are not familiar with in their home regions."
+    ]
+   }
+  ]
  },
  {
   "level": "C1",

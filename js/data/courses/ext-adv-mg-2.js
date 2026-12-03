@@ -421,7 +421,41 @@ export const EXT_ADV_MG_2 = advBlock('mg', 32, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "A respected elder arrives at your door. Invite the elder in courteously, with the respectful address word.",
+    "criteria": [
+     "Uses Mandrosoa",
+     "Adds the respectful address tompoko",
+     "Invites the person to come in"
+    ],
+    "model": [
+     "Mandrosoa tompoko ô!",
+     "Come in!"
+    ],
+    "evidence": [
+     "Mandrosoa tompoko ô!",
+     "Come in!"
+    ]
+   },
+   {
+    "prompt": "You accidentally bump into a stranger on the street and apologise politely.",
+    "criteria": [
+     "Uses the polite word azafady",
+     "Does not use a bare command",
+     "Expresses an apology"
+    ],
+    "model": [
+     "Azafady...",
+     "Sorry..."
+    ],
+    "evidence": [
+     "Azafady...",
+     "Sorry..."
+    ]
+   }
+  ]
  },
  {
   "level": "C1",

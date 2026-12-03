@@ -367,7 +367,40 @@ export const EXT_ADV_FAO_2 = advBlock('fao', 27, [
     "Dryssa sukur á tá tær eru bakaðar. Spill ikki staðin við at merkja ella skava veggjakrutl á bygningar. Fyrst má avbrótarin til ljósútgerðina brótast av ella leidningurin takast úr.",
     "Gives an informal command, a negative command and a formal obligation."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "A friend of yours is overdoing it at work. Tell them in a plain, direct way not to work too hard.",
+    "criteria": [
+     "Bare imperative with no subject",
+     "Uses ikki for the negative command"
+    ],
+    "model": [
+     "Ikki arbeiða ov hart!",
+     "Don't work too hard!"
+    ],
+    "evidence": [
+     "Ikki arbeiða ov hart!",
+     "Don't work too hard!"
+    ]
+   },
+   {
+    "prompt": "You are writing a formal written instruction in which nobody is addressed: first the switch for the light fixture needs to be turned off or the cable disconnected.",
+    "criteria": [
+     "A thing is the subject",
+     "Uses má to say what needs to be done",
+     "No imperative"
+    ],
+    "model": [
+     "Fyrst má avbrótarin til ljósútgerðina brótast av ella leidningurin takast úr.",
+     "First, the switch for the light fixture needs to be turned off or the cable disconnected."
+    ],
+    "evidence": [
+     "Fyrst má avbrótarin til ljósútgerðina brótast av ella leidningurin takast úr.",
+     "First, the switch for the light fixture needs to be turned off or the cable disconnected."
+    ]
+   }
+  ]
  },
  {
   "level": "B2",
@@ -587,7 +620,39 @@ export const EXT_ADV_FAO_2 = advBlock('fao', 27, [
     "Fyri at kanna tann løstaða, mást tú meta um støðuna, fyri at tryggja tær tín egna tryggleika. Ger og hav við tær avrit av tínum tryggingarbrævi og samskiftisupplýsingum hjá tínum tryggjara. Ferðafólk verða staðiliga mæld til, at vera vitandi um vandar fyri harðveðri í teirra økjum, tí at teir kunnu ávirka ferðaætlanir.",
     "Gives direct advice with tær, tín and tínum, then a formal statement."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are giving informal, direct advice to one person: tell them to make and carry copies of their insurance policy and their insurer's contact details.",
+    "criteria": [
+     "Addresses one person directly with tær and the possessive tínum",
+     "Uses an informal imperative"
+    ],
+    "model": [
+     "Ger og hav við tær avrit av tínum tryggingarbrævi og samskiftisupplýsingum hjá tínum tryggjara.",
+     "Make and carry copies of your policy and your insurer's contact details with you."
+    ],
+    "evidence": [
+     "Ger og hav við tær avrit av tínum tryggingarbrævi og samskiftisupplýsingum hjá tínum tryggjara.",
+     "Make and carry copies of your policy and your insurer's contact details with you."
+    ]
+   },
+   {
+    "prompt": "In a formal advisory notice, say that travellers are strongly advised to be aware of the risk of severe weather in their area, speaking about them in the third person.",
+    "criteria": [
+     "Third-person subject (travellers), nobody addressed as tú",
+     "Uses the possessive teirra"
+    ],
+    "model": [
+     "Ferðafólk verða staðiliga mæld til, at vera vitandi um vandar fyri harðveðri í teirra økjum, tí at teir kunnu ávirka ferðaætlanir.",
+     "Travellers are strongly advised to be aware of any risk of severe weather affecting their area as they may affect any travel plans."
+    ],
+    "evidence": [
+     "Ferðafólk verða staðiliga mæld til, at vera vitandi um vandar fyri harðveðri í teirra økjum, tí at teir kunnu ávirka ferðaætlanir.",
+     "Travellers are strongly advised to be aware of any risk of severe weather affecting their area as they may affect any travel plans."
+    ]
+   }
+  ]
  },
  {
   "level": "C1",

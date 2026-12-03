@@ -609,7 +609,39 @@ export const EXT_ADV_RN_2 = advBlock('rn', 36, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are writing a formal job notice stating the age limit for applicants, speaking about them as a group rather than to a listener.",
+    "criteria": [
+     "Speaks about the applicants in the third person",
+     "Uses the formal verb for must"
+    ],
+    "model": [
+     "Abarondera akazi babwirizwa kuba munsi y'imyaka mirongo itatu.",
+     "Applicants must be under thirty years old."
+    ],
+    "evidence": [
+     "Abarondera akazi babwirizwa kuba munsi y'imyaka mirongo itatu.",
+     "Applicants must be under thirty years old."
+    ]
+   },
+   {
+    "prompt": "You are chatting with a friend about your job and say in short, personal speech that you really love it.",
+    "criteria": [
+     "Keeps it short and personal",
+     "Says you love your work"
+    ],
+    "model": [
+     "Ndakunda akazi kanje pe.",
+     "I really love my work."
+    ],
+    "evidence": [
+     "Ndakunda akazi kanje pe.",
+     "I really love my work."
+    ]
+   }
+  ]
  },
  {
   "level": "C1",

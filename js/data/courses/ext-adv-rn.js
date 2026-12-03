@@ -915,7 +915,39 @@ export const EXT_ADV_RN = advBlock('rn', 29, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You need to squeeze past a group of people and want to excuse yourself politely to them.",
+    "criteria": [
+     "Starts with the polite prefix used with several people or respected persons",
+     "Asks to be excused"
+    ],
+    "model": [
+     "Nimumbabarire!",
+     "Please excuse me."
+    ],
+    "evidence": [
+     "Nimumbabarire!",
+     "Please excuse me."
+    ]
+   },
+   {
+    "prompt": "You want to ask one person politely to do something, softening it with the phrase for I ask you.",
+    "criteria": [
+     "Starts with the softening phrase meaning I ask you",
+     "Asks the person to do that"
+    ],
+    "model": [
+     "Ndagusavye ubigire!",
+     "Please do that."
+    ],
+    "evidence": [
+     "Ndagusavye ubigire!",
+     "Please do that."
+    ]
+   }
+  ]
  },
  {
   "level": "B1",

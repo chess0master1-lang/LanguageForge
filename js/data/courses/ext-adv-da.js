@@ -890,7 +890,39 @@ export const EXT_ADV_DA = advBlock('da', 30, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You ask a neighbour courteously to take your dog out for a walk.",
+    "criteria": [
+     "Uses the softening frame Har du noget imod at",
+     "Follows it with an infinitive"
+    ],
+    "model": [
+     "Har du noget imod at lufte hunden?",
+     "Would you mind walking the dog?"
+    ],
+    "evidence": [
+     "Har du noget imod at lufte hunden?",
+     "Would you mind walking the dog?"
+    ]
+   },
+   {
+    "prompt": "At a shop counter you are angry and tell the manager firmly that you are there to complain.",
+    "criteria": [
+     "States the purpose of complaining directly",
+     "Does not use a softening request frame"
+    ],
+    "model": [
+     "Jeg er her for at klage.",
+     "I'm here to make a complaint."
+    ],
+    "evidence": [
+     "Jeg er her for at klage.",
+     "I'm here to make a complaint."
+    ]
+   }
+  ]
  },
  {
   "level": "C2",

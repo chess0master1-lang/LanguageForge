@@ -220,7 +220,39 @@ export const EXT_ADV_ID = advBlock('id', 30, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are in an office and politely ask a senior person you do not know whether they have received a reply yet.",
+    "criteria": [
+     "Uses the respectful pronoun Anda",
+     "Uses the -kah question form"
+    ],
+    "model": [
+     "Sudahkah Anda mendapat balasan?",
+     "Have you had a reply?"
+    ],
+    "evidence": [
+     "Sudahkah Anda mendapat balasan?",
+     "Have you had a reply?"
+    ]
+   },
+   {
+    "prompt": "You chat casually with someone and ask whether the two of you have met before, in everyday speech.",
+    "criteria": [
+     "Starts with the everyday question word Apa",
+     "Keeps pernah after the subject"
+    ],
+    "model": [
+     "Apa kita pernah bertemu sebelumnya?",
+     "Have we met before?"
+    ],
+    "evidence": [
+     "Apa kita pernah bertemu sebelumnya?",
+     "Have we met before?"
+    ]
+   }
+  ]
  },
  {
   "level": "B1",

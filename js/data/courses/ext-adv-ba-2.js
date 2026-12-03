@@ -212,7 +212,41 @@ export const EXT_ADV_BA_2 = advBlock('ba', 27, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are a clerk talking to a customer you have never met, and you need to say that you cannot explain the rule to the customer. Use the polite form of you.",
+    "criteria": [
+     "Uses the polite һеҙгә, not һиңә",
+     "Says you cannot explain",
+     "Mentions the rule"
+    ],
+    "model": [
+     "Һеҙгә ҡағиҙәне аңлата алмайым.",
+     "I can't explain the rule to you."
+    ],
+    "evidence": [
+     "Һеҙгә ҡағиҙәне аңлата алмайым.",
+     "I can't explain the rule to you."
+    ]
+   },
+   {
+    "prompt": "You are speaking to a close friend whose name is Emily and you say who she is, using the familiar form of you.",
+    "criteria": [
+     "Uses the familiar һин",
+     "Does not use һеҙ",
+     "Names Emily"
+    ],
+    "model": [
+     "Һин – Эмили.",
+     "You're Emily."
+    ],
+    "evidence": [
+     "Һин – Эмили.",
+     "You're Emily."
+    ]
+   }
+  ]
  },
  {
   "level": "B2",
@@ -448,7 +482,41 @@ export const EXT_ADV_BA_2 = advBlock('ba', 27, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are writing an official report on a death and announce the cause in the official register, without naming a speaker.",
+    "criteria": [
+     "Uses the passive иғлан ителде",
+     "Does not use мин or һин",
+     "States that the cause of death was announced"
+    ],
+    "model": [
+     "Үлем сәбәбе-эстәге үт юлынның яман шеше ауылыуы тип иғлан ителде.",
+     "The cause of death was announced as intrahepatic bile duct cancer."
+    ],
+    "evidence": [
+     "Үлем сәбәбе-эстәге үт юлынның яман шеше ауылыуы тип иғлан ителде.",
+     "The cause of death was announced as intrahepatic bile duct cancer."
+    ]
+   },
+   {
+    "prompt": "You are chatting with a friend and want to ask where the friend's father works, in everyday speech.",
+    "criteria": [
+     "Uses the familiar possessive -ың",
+     "Uses an active verb",
+     "Asks where"
+    ],
+    "model": [
+     "Атайың ҡайҙа эшләй?",
+     "Where does your father work?"
+    ],
+    "evidence": [
+     "Атайың ҡайҙа эшләй?",
+     "Where does your father work?"
+    ]
+   }
+  ]
  },
  {
   "level": "C1",

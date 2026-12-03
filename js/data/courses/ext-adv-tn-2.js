@@ -360,7 +360,39 @@ export const EXT_ADV_TN_2 = advBlock('tn', 37, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are writing a news report quoting a man called Costello, introducing him with a title, about nuclear power becoming viable.",
+    "criteria": [
+     "Puts the title before the name",
+     "Uses the reporting verb a re"
+    ],
+    "model": [
+     "Rre Costello a re fa go dirwa ga maatla a nuklea go siamela itsholelo, Australia e tshwanetse go latelela tiriso ya one.",
+     "Mr Costello said that when nuclear power generation becomes economically viable, Australia should pursue its use."
+    ],
+    "evidence": [
+     "Rre Costello a re fa go dirwa ga maatla a nuklea go siamela itsholelo, Australia e tshwanetse go latelela tiriso ya one.",
+     "Mr Costello said that when nuclear power generation becomes economically viable, Australia should pursue its use."
+    ]
+   },
+   {
+    "prompt": "You are reporting that Pittman suggested conditions would not improve until next week, naming him by surname alone.",
+    "criteria": [
+     "Uses the bare surname with no title",
+     "Reports the forecast about conditions"
+    ],
+    "model": [
+     "Go ya ka Pittman, maemo ga a na go tokafala fitlhela nako nngwe mo bekeng e e latelang.",
+     "Pittman suggested that conditions wouldn't improve until sometime next week."
+    ],
+    "evidence": [
+     "Go ya ka Pittman, maemo ga a na go tokafala fitlhela nako nngwe mo bekeng e e latelang.",
+     "Pittman suggested that conditions wouldn't improve until sometime next week."
+    ]
+   }
+  ]
  },
  {
   "level": "B2",
@@ -574,7 +606,39 @@ export const EXT_ADV_TN_2 = advBlock('tn', 37, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are writing a practical tip speaking straight to the traveller, that in this zone they can cross borders without passport control again.",
+    "criteria": [
+     "Addresses the reader directly with the word for you",
+     "Says borders can be crossed without checkpoints"
+    ],
+    "model": [
+     "Fa fela o nna mo lefelong leno, o ka kgona go tshela melelwane kwa ntle ga go feta mo mafelong a tshireletso a go tlhola dipaseporoto gape.",
+     "As long as you stay in this zone, you can generally cross borders without going through passport control checkpoints again."
+    ],
+    "evidence": [
+     "Fa fela o nna mo lefelong leno, o ka kgona go tshela melelwane kwa ntle ga go feta mo mafelong a tshireletso a go tlhola dipaseporoto gape.",
+     "As long as you stay in this zone, you can generally cross borders without going through passport control checkpoints again."
+    ]
+   },
+   {
+    "prompt": "You are writing a general statement, impersonally and not to the reader, that to understand the Templars one must understand the context.",
+    "criteria": [
+     "Uses the impersonal word for a person as the subject",
+     "Does not address the reader as you"
+    ],
+    "model": [
+     "Go tlhaloganya kgolagano ya baruti ba pele ba ba neng ba itsewe jaaka Templars, motho o tshwanetse go tlhaloganya diemo tse di gwetlhileng go re go tlhamiwe kgolagano ya teng.",
+     "To understand the Templars one must understand the context that prompted the creation of the order."
+    ],
+    "evidence": [
+     "Go tlhaloganya kgolagano ya baruti ba pele ba ba neng ba itsewe jaaka Templars, motho o tshwanetse go tlhaloganya diemo tse di gwetlhileng go re go tlhamiwe kgolagano ya teng.",
+     "To understand the Templars one must understand the context that prompted the creation of the order."
+    ]
+   }
+  ]
  },
  {
   "level": "C1",

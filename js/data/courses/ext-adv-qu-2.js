@@ -188,7 +188,41 @@ export const EXT_ADV_QU_2 = advBlock('qu', 32, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You meet a stranger on the street and need help. Ask the stranger politely whether they could help you.",
+    "criteria": [
+     "Uses allichu",
+     "Turns the request into a -man ... -chu question",
+     "Asks for help"
+    ],
+    "model": [
+     "Allichu yanapawankikumanchu?",
+     "Could you please help me?"
+    ],
+    "evidence": [
+     "Allichu yanapawankikumanchu?",
+     "Could you please help me?"
+    ]
+   },
+   {
+    "prompt": "A close friend of yours is about to fall in an emergency. Call out a brief plain command for help to your friend.",
+    "criteria": [
+     "Uses the plain command ending -way",
+     "Does not use allichu",
+     "Asks for help"
+    ],
+    "model": [
+     "Yanapaway!",
+     "Please help me."
+    ],
+    "evidence": [
+     "Yanapaway!",
+     "Please help me."
+    ]
+   }
+  ]
  },
  {
   "level": "B1",
@@ -389,7 +423,41 @@ export const EXT_ADV_QU_2 = advBlock('qu', 32, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are telling a newcomer that a man you respect, Huayllacahua, is a carpenter. Show respect with a title before his name.",
+    "criteria": [
+     "Puts Tayta before the name",
+     "Says he is a carpenter",
+     "Uses the reported form of the statement"
+    ],
+    "model": [
+     "Tayta Wayllaqawaqa karpintirus.",
+     "I've heard that Mr. Huayllacahua is a carpenter."
+    ],
+    "evidence": [
+     "Tayta Wayllaqawaqa karpintirus.",
+     "I've heard that Mr. Huayllacahua is a carpenter."
+    ]
+   },
+   {
+    "prompt": "You are speaking with a classmate you know well and ask for the name of this one person.",
+    "criteria": [
+     "Uses the possessive -yki for one person",
+     "Asks with imataq",
+     "Asks for a name"
+    ],
+    "model": [
+     "Imataq sutiyki?",
+     "What is your name?"
+    ],
+    "evidence": [
+     "Imataq sutiyki?",
+     "What is your name?"
+    ]
+   }
+  ]
  },
  {
   "level": "B2",
@@ -622,7 +690,41 @@ export const EXT_ADV_QU_2 = advBlock('qu', 32, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are writing a news item reporting that the US Navy said it was investigating the incident. Use the official reporting frame with nispa.",
+    "criteria": [
+     "Names the source first",
+     "Closes the quotation with nispa",
+     "Uses a speech verb for the report"
+    ],
+    "model": [
+     "La Marina nisqapi wallakuna estados Unidos suyumanta willakamunku chay sasachakuytaqa kuskichkanku nispa.",
+     "The US Navy also said they were investigating the incident."
+    ],
+    "evidence": [
+     "La Marina nisqapi wallakuna estados Unidos suyumanta willakamunku chay sasachakuytaqa kuskichkanku nispa.",
+     "The US Navy also said they were investigating the incident."
+    ]
+   },
+   {
+    "prompt": "You are chatting with a friend and want to ask where the friend's mother is, in everyday talk.",
+    "criteria": [
+     "Uses a direct question with -taq",
+     "Uses the possessive -yki",
+     "Asks where"
+    ],
+    "model": [
+     "Maypitaq mamayki kashan?",
+     "Where is your mother?"
+    ],
+    "evidence": [
+     "Maypitaq mamayki kashan?",
+     "Where is your mother?"
+    ]
+   }
+  ]
  },
  {
   "level": "C1",

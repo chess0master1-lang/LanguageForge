@@ -213,7 +213,39 @@ export const EXT_ADV_ILE_2 = advBlock('ile', 27, [
     "Tu es un ver amíco. Esque tu parla Ido? Avisa me ca tu besona auxilie. Vu es un heróe in mi ocules. Ples avisar me ca vu besona auxilie.",
     "The model keeps tu for the friend and vu with ples for the respected person."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are chatting with a close friend and ask whether they speak Ido.",
+    "criteria": [
+     "Uses informal tu",
+     "Question opens with esque"
+    ],
+    "model": [
+     "Esque tu parla Ido?",
+     "Do you speak Ido?"
+    ],
+    "evidence": [
+     "Esque tu parla Ido?",
+     "Do you speak Ido?"
+    ]
+   },
+   {
+    "prompt": "You are addressing someone you greatly respect and ask whether they are able to count to ten.",
+    "criteria": [
+     "Uses the respectful Vu",
+     "Question opens with esque"
+    ],
+    "model": [
+     "Esque Vu pote numerar til deci?",
+     "Are you able to count to ten?"
+    ],
+    "evidence": [
+     "Esque Vu pote numerar til deci?",
+     "Are you able to count to ten?"
+    ]
+   }
+  ]
  },
  {
   "level": "B1",
@@ -418,7 +450,39 @@ export const EXT_ADV_ILE_2 = advBlock('ile', 27, [
     "Pardon, yo ne posset audir te. Ples dar me un cap-cussine e un lett-covritura. Ples ne marchar sur li herbe. Da me un motive.",
     "The model apologises, makes two polite requests and ends with a direct command."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "Informally, tell someone to give you a reason, with a short bare command.",
+    "criteria": [
+     "Plain command form da",
+     "Does not use ples"
+    ],
+    "model": [
+     "Da me un motive.",
+     "Give me a reason."
+    ],
+    "evidence": [
+     "Da me un motive.",
+     "Give me a reason."
+    ]
+   },
+   {
+    "prompt": "At a hotel desk, ask the staff politely for a pillow and a blanket.",
+    "criteria": [
+     "Uses ples before the infinitive",
+     "Infinitive dar replaces the command da"
+    ],
+    "model": [
+     "Ples dar me un cap-cussine e un lett-covritura.",
+     "Please give me a pillow and a blanket."
+    ],
+    "evidence": [
+     "Ples dar me un cap-cussine e un lett-covritura.",
+     "Please give me a pillow and a blanket."
+    ]
+   }
+  ]
  },
  {
   "level": "B2",
@@ -662,7 +726,39 @@ export const EXT_ADV_ILE_2 = advBlock('ile', 27, [
     "Mi nómine es Cyril; yo es pleset incontrar te. Yo pensa que Tom es senil. Bigotteríe ne es tolerat ci. Li carne de porc es prohibit in li islam.",
     "The model uses the personal voice for the introduction and opinion, then the impersonal voice for two rules."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You meet someone new at a party and introduce yourself in a personal, informal voice.",
+    "criteria": [
+     "Personal voice with yo and te",
+     "States your name and that you are pleased to meet them"
+    ],
+    "model": [
+     "Mi nómine es Cyril; yo es pleset incontrar te.",
+     "My name's Cyril; pleased to meet you!"
+    ],
+    "evidence": [
+     "Mi nómine es Cyril; yo es pleset incontrar te.",
+     "My name's Cyril; pleased to meet you!"
+    ]
+   },
+   {
+    "prompt": "You post a notice for a venue stating impersonally that bigotry is not accepted there.",
+    "criteria": [
+     "Impersonal es plus the -t participle (tolerat)",
+     "No yo or te"
+    ],
+    "model": [
+     "Bigotteríe ne es tolerat ci.",
+     "Bigotry is not tolerated here."
+    ],
+    "evidence": [
+     "Bigotteríe ne es tolerat ci.",
+     "Bigotry is not tolerated here."
+    ]
+   }
+  ]
  },
  {
   "level": "C1",

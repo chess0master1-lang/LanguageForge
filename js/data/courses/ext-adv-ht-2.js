@@ -624,7 +624,39 @@ export const EXT_ADV_HT_2 = advBlock('ht', 52, [
      ]
     }
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are at a market stall and ask the seller to give you one of the items.",
+    "criteria": [
+     "Uses tanpri",
+     "Makes a spoken request"
+    ],
+    "model": [
+     "Tanpri ban m youn.",
+     "Please give me one."
+    ],
+    "evidence": [
+     "Tanpri ban m youn.",
+     "Please give me one."
+    ]
+   },
+   {
+    "prompt": "You write a public notice asking visitors to treat a memorial site with respect.",
+    "criteria": [
+     "Opens with souple (written please)",
+     "Uses trete sit la"
+    ],
+    "model": [
+     "Souple trete sit la avèk tout diyite, gravite epi respè li merite.",
+     "Please treat the site with all of the dignity, solemnity and respect it deserves."
+    ],
+    "evidence": [
+     "Souple trete sit la avèk tout diyite, gravite epi respè li merite. Pa fè blag sou Holocauste oswa Nazis yo.",
+     "Please treat the site with all of the dignity, solemnity and respect it deserves. Do not make jokes about the Holocaust or Nazis."
+    ]
+   }
+  ]
  },
  {
   "level": "B2",
@@ -858,6 +890,38 @@ export const EXT_ADV_HT_2 = advBlock('ht', 52, [
     "Dabò, ou dwe fèmen entèriptè a. Ou dwe debranche kab la. Anpoul la dwe alò ranplase. Ou dwe pridan pandan ranplasman anpoul la.",
     "The model keeps the formal ou dwe pattern throughout and orders the steps with Dabò and alò."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You tell the person standing beside you, whom you know, to shut the door.",
+    "criteria": [
+     "Uses a bare verb command",
+     "Does not use ou dwe"
+    ],
+    "model": [
+     "Fèmen pòt sa a!",
+     "Close that door!"
+    ],
+    "evidence": [
+     "Fèmen pòt sa a!",
+     "Close that door!"
+    ]
+   },
+   {
+    "prompt": "You write the first step of a printed manual for changing a light bulb: the power must be switched off.",
+    "criteria": [
+     "Opens with a sequence word (dabò)",
+     "Uses ou dwe"
+    ],
+    "model": [
+     "Dabò, ou dwe fèmen entèriptè aparèy ekleraj la oswa debranche kab la.",
+     "First, the switch for the light fixture needs to be turned off or the cable disconnected."
+    ],
+    "evidence": [
+     "Dabò, ou dwe fèmen entèriptè aparèy ekleraj la oswa debranche kab la.",
+     "First, the switch for the light fixture needs to be turned off or the cable disconnected."
+    ]
+   }
+  ]
  }
 ]);

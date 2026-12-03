@@ -56,5 +56,11 @@
       "B2"
     ],
     "reason": "At B1-B2 the corpus offers only personal versus impersonal (passive) phrasing, not an attested address or politeness contrast; plural تاسو as polite address is not shown."
+  },
+  "is": {
+    "levels": [
+      "B2"
+    ],
+    "reason": "At B2 the corpus offers only singular -ðu versus plural -ið imperatives; plural address is not a polite singular in modern Icelandic usage shown by the corpus, so this is number, not register."
   }
 }

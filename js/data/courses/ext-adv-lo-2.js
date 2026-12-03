@@ -507,7 +507,41 @@ export const EXT_ADV_LO_2 = advBlock('lo', 32, [
     "ຂ້ອຍຍັງຕ້ອງເວົ້າກັບທ່ານ. ເຮົາກໍາລັງເຮັດວຽກສໍາລັບທ່ານ. ຂ້ອຍຮູ້ວ່ານີ້ສໍາຄັນສໍາລັບທ່ານ. ກະລຸນາອ່ານຈາກໜ້າ 50 ເຖິງໜ້າ 100 ໃນປື້ມຫົວນີ້.",
     "Model: ທ່ານ replaces ເຈົ້າ after ກັບ and ສໍາລັບ in each sentence, and the last sentence is a polite request with ກະລຸນາ."
    ]
-  }
+  },
+  "situations": [
+   {
+    "prompt": "You are at a government office and ask an older official, whom you address respectfully, what his age is.",
+    "criteria": [
+     "Uses the respectful ທ່ານ",
+     "Does not use ເຈົ້າ",
+     "Asks about age"
+    ],
+    "model": [
+     "ທ່ານອາຍຸເທົ່າໃດ?",
+     "What is your age? (respectful)"
+    ],
+    "evidence": [
+     "ທ່ານອາຍຸເທົ່າໃດ?",
+     "What is your age? (respectful)"
+    ]
+   },
+   {
+    "prompt": "You ask a younger neighbour, who is your equal in standing, what his age is.",
+    "criteria": [
+     "Uses the plain ເຈົ້າ",
+     "Does not use ທ່ານ",
+     "Asks about age"
+    ],
+    "model": [
+     "ເຈົ້າອາຍຸເທົ່າໃດ?",
+     "What is your age? (plain)"
+    ],
+    "evidence": [
+     "ເຈົ້າອາຍຸເທົ່າໃດ?",
+     "What is your age? (plain)"
+    ]
+   }
+  ]
  },
  {
   "level": "C1",
