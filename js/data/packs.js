@@ -416,8 +416,10 @@ export function vocabUnits(data, base) {
   const rows = data?.words || [];
   for (const band of BANDS) {
     const inBand = rows.map((r, i) => [r, i]).filter(([r]) => r[3] === band);
-    for (let k = 0; k * VOCAB_UNIT < inBand.length; k++) {
-      const part = inBand.slice(k * VOCAB_UNIT, (k + 1) * VOCAB_UNIT);
+    // a short tail (fewer than 10 words, e.g. once a course teaches more of the band itself) joins the previous unit
+    const chunks = Math.max(1, Math.ceil(inBand.length / VOCAB_UNIT) - (inBand.length > VOCAB_UNIT && inBand.length % VOCAB_UNIT > 0 && inBand.length % VOCAB_UNIT < 10 ? 1 : 0));
+    for (let k = 0; k < chunks && inBand.length; k++) {
+      const part = inBand.slice(k * VOCAB_UNIT, k === chunks - 1 ? inBand.length : (k + 1) * VOCAB_UNIT);
       const n = base + units.length + 1;
       units.push({ n, level: band, section: band, part: 'Core words', k: k + 1, size: part.length, corpus: true,
         title: `Core words ${band} · ${k + 1}: ${part.slice(0, 3).map(([r]) => r[0]).join(' · ')}`,

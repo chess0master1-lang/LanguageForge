@@ -28,6 +28,9 @@ export const REGISTER_DEFERRED = existsSync(DEFER_PATH) ? JSON.parse(readFileSyn
 export const registerDeferred = (id, L) => { const d = REGISTER_DEFERRED[id]; return !!d && (typeof d === 'string' || (d.levels || []).includes(L)); };
 export const REGISTER_RX = /formal|informal|polite|honorific|register|respect|academic|professional|business|official/i;
 
+const CU = {};
+export const cultureRegister = id => CU[id] ||= new Set((() => { const p = new URL(`data/culture-units/${id}.json`, root); return existsSync(p) ? JSON.parse(readFileSync(p, 'utf8')).units.filter(u => u.kind === 'register' && (u.tasks || []).length).map(u => u.level) : []; })());
+
 export function gapsFor(course, id) {
   const authored = course.units.filter(u => u.n < 100 && !u.corpus);
   const levelOf = g => g.level || course.units.find(u => u.n === g.u)?.level;
@@ -42,7 +45,9 @@ export function gapsFor(course, id) {
     // A0–C1 matrix cells the factory can fill from attested material: writing with a model answer at every level, and
     // explicit register instruction (formal/informal/professional address) from A2 (scripts/report/registry.mjs)
     const writing = (course.writing || []).filter(w => levelOf(w) === L && w.model).length;
-    const register = L !== 'A1' && [...authored.filter(u => u.level === L).map(u => `${u.title} ${(u.can || []).join(' ')}`), ...course.grammar.filter(g => levelOf(g) === L).map(g => g.title || '')].some(t => REGISTER_RX.test(t));
+    // register counts as taught only where the level has a held-back register situation task (the registry's assessment
+    // test): a depth-block register unit with situations, or a culture-unit register set; a title alone is not enough
+    const register = L !== 'A1' && ((course.writing || []).some(w => w.culture === 'register' && w.reserved && w.level === L) || cultureRegister(id).has(L));
     out[L] = { have: { units, grammar, rolePlays, texts, writing }, need: { units: Math.max(0, nu - units), grammar: Math.max(0, ng - grammar), rolePlay: rolePlays === 0, text: texts === 0, writing: writing === 0, register: L !== 'A1' && !register && !registerDeferred(id, L) } };
   }
   return out;

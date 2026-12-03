@@ -45,7 +45,8 @@ test('culture units: instruction with sources, checks, phrases, practice task in
   const held = cu.writing.filter(w => w.reserved);
   assert.equal(held.length, 1); assert.equal(held[0].u, -1);
   const course = { ...COURSES.fr, writing: [...(COURSES.fr.writing || []), ...cu.writing] };
-  assert.deepEqual(heldBackSituations(course, 'A2').map(w => w.id), held.map(w => w.id));
+  const own = (COURSES.fr.writing || []).filter(w => w.reserved && w.culture && w.level === 'A2').map(w => w.id);   // depth-block register tasks already in the course
+  assert.deepEqual(heldBackSituations(course, 'A2').map(w => w.id), [...own, ...held.map(w => w.id)]);
   for (let i = 0; i < 40; i++) assert.notEqual(freeWriteExercise(course, 2, () => i / 40).prompt, held[0].prompt, 'held-back task never offered as practice');
   const ch = cultureChecks(course, cu.grammar[0], () => 0.3);
   assert.equal(ch.length, 1); assert.ok(ch[0].choices.includes(ch[0].answer[0]) && /Source/.test(ch[0].explain));

@@ -27,9 +27,10 @@
   },
   "kmr": {
     "levels": [
-      "B2"
+      "B2",
+      "C1"
     ],
-    "reason": "tu/hûn mark number, not politeness (WALS: no politeness distinction); one contrast only: plain imperative vs ji kerema xwe/biborin (3 Dec 2026)."
+    "reason": "tu/hûn mark number, not politeness (WALS: no politeness distinction); one contrast only: plain imperative vs ji kerema xwe/biborin (3 Dec 2026). C1: only formal connectors (herweha, wekî din) with no plain counterpart; no address forms."
   },
   "ga": {
     "levels": [
@@ -52,15 +53,162 @@
   },
   "ps": {
     "levels": [
+      "A2",
       "B1",
-      "B2"
+      "B2",
+      "C1"
     ],
-    "reason": "At B1-B2 the corpus offers only personal versus impersonal (passive) phrasing, not an attested address or politeness contrast; plural تاسو as polite address is not shown."
+    "reason": "At B1-B2 the corpus offers only personal versus impersonal (passive) phrasing, not an attested address or politeness contrast; plural تاسو as polite address is not shown. A2/C1: no تاسو sentences and no polite/plain contrast; C1 offers only connectors and hedging."
   },
   "is": {
     "levels": [
       "B2"
     ],
     "reason": "At B2 the corpus offers only singular -ðu versus plural -ið imperatives; plural address is not a polite singular in modern Icelandic usage shown by the corpus, so this is number, not register."
+  },
+  "ajp": {
+    "levels": [
+      "A2",
+      "B1",
+      "B2",
+      "C1"
+    ],
+    "reason": "The corpus shows only lone لو سمحت without a plain counterpart, titles only in news prose, and address forms that mark gender and number (خليك/خليكِ/خليكُم), not register."
+  },
+  "apc": {
+    "levels": [
+      "A2",
+      "B1",
+      "B2"
+    ],
+    "reason": "The corpus sentences (mostly romanised chat) show no polite address form: no حضرتك, titles or polite-request phrases, and no address contrast beyond the bare -ak/-ek suffixes, which mark gender."
+  },
+  "fao": {
+    "levels": [
+      "A2",
+      "C1"
+    ],
+    "reason": "The attested sentences show who is addressed (one person or several, person, impersonal wording) but never mark a form as formal, polite or colloquial; teaching that as register would be invented."
+  },
+  "scn": {
+    "levels": [
+      "A2",
+      "C1"
+    ],
+    "reason": "The attested sentences show who is addressed (one person or several, person, impersonal wording) but never mark a form as formal, polite or colloquial; teaching that as register would be invented."
+  },
+  "sd": {
+    "levels": [
+      "A2",
+      "B1",
+      "B2",
+      "C1"
+    ],
+    "reason": "The attested sentences show who is addressed (one person or several, person, impersonal wording) but never mark a form as formal, polite or colloquial; teaching that as register would be invented. تون is not attested beside توهان."
+  },
+  "pnb": {
+    "levels": [
+      "A2",
+      "B1",
+      "B2",
+      "C1"
+    ],
+    "reason": "The attested sentences show who is addressed (one person or several, person, impersonal wording) but never mark a form as formal, polite or colloquial; teaching that as register would be invented. تو/تسی appear only as renderings of the same English sentence, without a politeness marking."
+  },
+  "sco": {
+    "levels": [
+      "A2",
+      "B1",
+      "B2",
+      "C1"
+    ],
+    "reason": "The attested sentences show who is addressed (one person or several, person, impersonal wording) but never mark a form as formal, polite or colloquial; teaching that as register would be invented. Variant spellings (ye/you, A/Ah/I) are not shown to differ in register."
+  },
+  "pcm": {
+    "levels": [
+      "B1",
+      "C1"
+    ],
+    "reason": "B1-C1: only isolated titles (Sir, Doctor + name) with no plain counterpart; madam/oga/abeg already taught at A1-A2."
+  },
+  "tw": {
+    "levels": [
+      "B1",
+      "C1"
+    ],
+    "reason": "B1-C1: only Owura before names with no contrast pair; title register already taught at A2."
+  },
+  "mt": {
+    "levels": [
+      "B1",
+      "C1"
+    ],
+    "reason": "B1-C1: no further politeness contrast in the corpus beyond those taught at A1-B2."
+  },
+  "lo": {
+    "levels": [
+      "B1",
+      "C1"
+    ],
+    "reason": "B1-C1: the only contrasts (ເຈົ້າ/ທ່ານ, ບອກວ່າ/ກ່າວວ່າ) are already taught at B2 and C1-style units; nothing new is attested."
+  },
+  "tg": {
+    "levels": [
+      "B1",
+      "C1"
+    ],
+    "reason": "B1-C1: the only contrasts (намоед/кунед, мебошад/аст) are already taught at B2/C2; ака appears in no sentence."
+  },
+  "ina": {
+    "levels": [
+      "A2",
+      "C1"
+    ],
+    "reason": "A2/C1: tu/vos pairs share one gloss with nothing marking politeness; no sentence shows polite address to one person."
+  },
+  "bos": {
+    "levels": [
+      "A2",
+      "B1",
+      "C1"
+    ],
+    "reason": "A2-C1: the only polite forms are already taught at the ti/vi unit; vi in travel advice addresses a generic reader with no ti contrast."
+  },
+  "rn": {
+    "levels": [
+      "A2",
+      "C1"
+    ],
+    "reason": "A2/C1: plural mu- is not shown used to one person; C1 sentences are news text without politeness words or titles."
+  },
+  "ln": {
+    "levels": [
+      "A2",
+      "B1",
+      "B2",
+      "C1"
+    ],
+    "reason": "A2-C1: news and travel text with no politeness contrast; bino is only the plural; M. Reid has no bare-name contrast."
+  },
+  "he": {
+    "levels": [
+      "C1",
+      "C2"
+    ],
+    "reason": "C1-C2: only formal connectors with no plain counterpart; Hebrew has no pronoun politeness distinction; no C2 sentences."
+  },
+  "ht": {
+    "levels": [
+      "A2",
+      "C1"
+    ],
+    "reason": "A2/C1: no corpus sentence uses tanpri or souple outside the taught B1 unit; C1 is data and news text."
+  },
+  "ast": {
+    "levels": [
+      "B1",
+      "C1"
+    ],
+    "reason": "B1/C1: impersonal or narrative sentences only; vos fiais is plural; formal Asturian already taught."
   }
 }
