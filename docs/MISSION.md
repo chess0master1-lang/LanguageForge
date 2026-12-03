@@ -4,6 +4,32 @@ This file is the standing instruction for every development session. Read it bef
 **Ultimate mission directive** (2 December 2026) below supersedes earlier priorities wherever they conflict; the
 earlier directives that follow it remain in force where they do not.
 
+## A0–C1 completion directive (owner, 2 December 2026, night)
+
+Immediate priority: every language with sufficient reliable resources gets a comprehensive, uninterrupted pathway from
+zero knowledge to genuine C1, across all skills. C1 is the minimum target wherever realistically achievable; C2 and
+near-native mastery remain the ultimate objectives.
+
+- **Levels:** A0 (absolute beginner: script, sounds, survival phrases), A1, A2, B1, B2, C1 — every one, in order.
+- **Skills at every level:** speaking and spontaneous conversation; listening and native-speed comprehension; reading;
+  writing and original composition; grammar, syntax and morphology; vocabulary, idioms and expressions; pronunciation,
+  accent, rhythm and intonation; cultural understanding and natural communication; formal, informal, academic and
+  professional registers where appropriate. Instruction, guided practice, independent practice and assessment for each.
+- **Never assume untaught knowledge:** a learner must never meet something the app has not taught or given the chance
+  to master.
+- **Per-language procedure:** audit every level and skill; identify every missing competency; acquire legitimate
+  resources; author instruction; provide practice; build independent assessments; test the whole A0–C1 path in the app;
+  fix every deficiency; validate accuracy and coverage; repeat until rigorous completion requirements are met.
+- **Not complete** because of C1 lessons, exercise counts, a dictionary or passing tests. Strong reading with weak
+  speaking, rich vocabulary with weak grammar, or advanced lessons without beginner instruction are all incomplete.
+- **Order:** first complete A0–C1 for every existing language with sufficient resources (not only majors); then expand
+  toward 1,000+ languages while extending majors and well-documented languages to C2 and near-native. Preserve existing
+  advanced content. For thinly documented languages, exhaust alternatives, state the limits, and give the highest
+  reliable coverage possible.
+- **Unchanged:** no weakened audits, no fabricated linguistic information, no inflated statistics; software validation,
+  curriculum completeness, linguistic review and human proficiency stay separate; storage up to 200 GB; parallel agents,
+  automated production, persistent queues; checkpoint and resume; no unrelated features.
+
 ## Ultimate mission directive (owner, 2 December 2026)
 
 **1. Objective.** LanguageForge is to be the most comprehensive, effective and educationally complete language-learning

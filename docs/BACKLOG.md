@@ -4,6 +4,20 @@ Prioritised work for the curriculum factory (docs/MISSION.md). Items are in exec
 block is always the one being worked. Checkpoints are recorded in docs/PROGRESS.md; things only the owner can do are in
 docs/BLOCKERS.md. Nothing here lowers an audit standard or claims a learner reaches a level.
 
+## 0. A0–C1 completion across all skills (owner's directive, 2 December night: top priority)
+
+- [ ] Level × skill audit in the registry: for each language and each of A0, A1, A2, B1, B2, C1, measure speaking,
+  listening, reading, writing, grammar, vocabulary, pronunciation, culture and register coverage; a language counts as
+  A0–C1 complete only when every applicable cell is covered with instruction, practice and assessment.
+- [ ] A0 for every course: script, sound system, survival phrases before A1 (letters and Sounds units exist for many;
+  measure and fill the rest).
+- [ ] Factory "skill gap" mode: briefs that plan the missing cells (pronunciation, culture, register, listening
+  instruction) rather than only unit and grammar counts.
+- [ ] Remaining partially functional courses: finish their depth blocks (Claude agents and Codex batch E).
+- [ ] Pack-only languages: foundation (A1–A2) then depth (B1–C1) blocks, as done for Lingua Franca Nova.
+- [ ] Languages without a corpus (Najdi, Hijazi, Sudanese, Libyan Arabic, Jamaican, Krio, Mauritian, Hiligaynon,
+  Tongan and others): acquire licensed text first; state the limit until then.
+
 ## 1. Teach before test (in progress, 2 December)
 
 - [x] Explanation lesson first in every generated unit: Patterns and Everyday (the pattern's description, the language's
