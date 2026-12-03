@@ -19,6 +19,7 @@ const root = new URL('../../', import.meta.url);
 const { COURSES } = await import(new URL('js/data/courses/index.js', root));
 const { corpusTokens, attestString } = await import(new URL('attest.mjs', import.meta.url));
 const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1'];
+const REGISTER_QUOTE = /formal|informal|polite|politeness|courteous|honorific|honou?r|address|title|surname|family name|first name|suffix|\bMrs?\b|\bMs\b|\bsir\b|madam|elder|older|senior|superior|boss|stranger|plural|\bvous\b|\bsie\b|usted|familiar/i;
 const norm = s => String(s || '').replace(/\s+/g, ' ').trim().toLowerCase();
 
 export function sourceText(src) {
@@ -67,6 +68,8 @@ export function validateCulture(id, doc, src, course) {
     (u.points || []).forEach((p, k) => { if (!p.text || p.text.length < 30) errors.push(`${at} point ${k + 1}: text under 30 characters`); quoted(p.quote, `${at} point ${k + 1}`); faithful(p.text, p.quote, `${at} point ${k + 1}`); });
     (u.phrases || []).forEach((p, k) => { if (!Array.isArray(p) || !p[1]) errors.push(`${at} phrase ${k + 1}: [target, english]`); else target(p[0], `${at} phrase ${k + 1}`); });
     if (u.kind === 'register' && (u.phrases || []).length < 4) errors.push(`${at}: register units need ≥4 contrasting attested phrases`);
+    // a register unit teaches register: at least one of its quotes must be about forms of address or politeness levels
+    if (u.kind === 'register' && !(u.points || []).some(p => REGISTER_QUOTE.test(p.quote || ''))) errors.push(`${at}: no point quotes the source on register (formal/informal address, politeness, titles); label it culture instead`);
     if (!Array.isArray(u.tasks) || u.tasks.length < 2) errors.push(`${at}: needs ≥2 situation tasks (the last is held back for assessment)`);
     (u.tasks || []).forEach((t, k) => {
       if (!t.prompt || t.prompt.length < 40) errors.push(`${at} task ${k + 1}: prompt under 40 characters`);

@@ -75,3 +75,11 @@ test('culture gate: a point that says more than its quote (new facts, names) fai
   assert.ok(r.errors.some(e => /names or terms not in its quote: Paris/.test(e)), r.errors.join(' | '));
   assert.ok(r.errors.some(e => /says more than its quote/.test(e)), r.errors.join(' | '));
 });
+
+test('culture gate: a register unit whose quotes say nothing about register fails and must be labelled culture', () => {
+  const u = unit('A2', 'register');
+  u.points = [u.points[0], point('Being on time matters for business meetings, less so for dinners at home.', 'Punctuality matters for business meetings but less so for dinners at home'), u.points[0]];
+  const r = validateCulture('fr', { units: [u] }, SRC, COURSES.fr);
+  assert.ok(r.errors.some(e => /no point quotes the source on register/.test(e)), r.errors.join(' | '));
+  assert.ok(validateCulture('fr', { units: [unit('A2', 'register')] }, SRC, COURSES.fr).ok);
+});
