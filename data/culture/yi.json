@@ -1,0 +1,1177 @@
+{
+ "id": "yi",
+ "name": "Yiddish",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": null,
+ "countries": [],
+ "phrasebook": {
+  "title": "Yiddish phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Yiddish_phrasebook",
+  "rev": 5091818,
+  "pronunciation": [
+   "Yiddish has several dialects which differ in their vowel sounds and certain vocabulary items. Words of European origin are spelled out phonemically. On the other hand, words of Semitic (Hebrew and Aramaic) origin are written just as in the original Hebrew or Aramaic, without vowels. In many cases, you must learn how to pronounce these words in Yiddish on a word-by-word basis; you cannot necessarily work it out from their spelling, and they are mostly pronounced differently from Israeli Hebrew.",
+   "א shtumer alef: silent; used before ו vov and י yud when they are vowels; e.g. איר (ir) you subj.",
+   "אַ pasekh alef: father",
+   "אָ komets aleph: own",
+   "ב beys: like bear",
+   "בֿ veys: like volume; only used in words of Hebrew or Aramaic origin",
+   "ג giml: like gone",
+   "ד daled: like dog",
+   "ה hey: like harp",
+   "ו vov: like or or tune",
+   "וּ melupm vov: used in place of ו vov when it appears beside װ tsvey vovn",
+   "װ tsvey vovn: like violin",
+   "ױ vov yud: like boy",
+   "ז zayin: like zebra",
+   "ח khes: like the Scottish Gaelic loch, German ach, or as in חנוכּה (khanuke); used only in words of Hebraic or Aramaic origin",
+   "ט tes: like tuck",
+   "י yud: like yet (as a consonant) or internet (as a vowel)",
+   "יִ khirek yud: used beside another vowel instead of י yud, to show that it is to be pronounced separately; e.g. ייִדיש (yidish) Yiddish",
+   "ײ tsvey yudn: like bay",
+   "ײַ pasekh tsvey yudn: like pie",
+   "כּ kof: like keep; used only in words of Hebraic or Aramaic origin",
+   "כ ך khof: like loch",
+   "ל lamed: like leave",
+   "מ ם mem: like mother",
+   "נ ן nun: like never",
+   "ס samekh: like some",
+   "ע ayin: like set",
+   "פּ pey: like upon",
+   "פֿ ף fey: like free",
+   "צ ץ tsadek: like boots",
+   "ק kuf: like coo, but further back in the throat",
+   "ר reysh: voiced gargle as in French, can be pronounced as root",
+   "ש shin: like shoe",
+   "שׂ sin: like seem; only used in words of Hebrew or Aramaic origin",
+   "תּ tof: like teeth; only used in words of Hebrew or Aramaic origin",
+   "ת sof: like smooth; only used in words of Hebrew or Aramaic origin"
+  ],
+  "register": [],
+  "phrases": [
+   {
+    "en": "Hello.",
+    "t": "שלום־עליכם (sholem-aleykhem)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello",
+    "t": "עליכם־שלום (aleykhem-sholem)",
+    "pron": null,
+    "note": "in response to a \"Hello\"",
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "װאָס מאַכסטו? (Vos makhstu?) (informal) / װאָס מאַכט איר? (Vos makht ir?) (formal)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Fine, thank you.",
+    "t": "גוט, אַ דאַנק (Gut, a dank) גאָט צו דאַנקן (Got tsu danken) ברוך השם (Borukh Hashem)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "װי הײסטו? (Vi heystu? [informal])/ װי הײסט איר?(Vi heyst ir? [formal])",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "My name is ______.",
+    "t": "איך הײס (Ikh heys ______.)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Nice to meet you.",
+    "t": "עס פֿרײַט מיר זיך צו קענען אײַך (Es frayt mir zikh tsu kenen aykh [formal]) עס פֿרײַט מיר זיך צו טרעפֿן דיך (Es frayt mir zikh tsu trefen dikh.)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please.",
+    "t": "זײַט אַזױ גוט (Zayt azoy gut.)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you.",
+    "t": "אַ דאַנק (A dank.)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "You're welcome",
+    "t": "נישטאָ פֿאַרװאָס (nishto farvos)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes.",
+    "t": "יאָ (yo)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No.",
+    "t": "נײן (neyn)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "ענטשולדיק (Entshuldik!)",
+    "pron": null,
+    "note": "getting attention",
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "זײַט זשע מוחל (Zayt zhe moykhl! )",
+    "pron": null,
+    "note": "begging pardon",
+    "section": "Basics"
+   },
+   {
+    "en": "I'm sorry.",
+    "t": "Zayt mir moykhl (formal) זײַ מיר מוחל (Zay mir moykhl [informal].)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "זײַ געזונט (Zay gezunt) אַ גרוס אין דער הײם (A grus in der heym.)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "אַ גוטן (A gutn.)",
+    "pron": null,
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "I can't speak Yiddish [well].",
+    "t": "(איך רעד נישט קײן אידיש (גוט (Ikh red nisht keyn Yidish (gut).)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak English?",
+    "t": "רעדסטו ענגליש Redstu English? (informal)/ רעדט איר ענגליש Redt ir English? (formal)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Is there someone here who speaks English?",
+    "t": "איז עס דאָ עמעץ װאָס רעדט ענגליש Iz es do emetz vos redt English?",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Help!",
+    "t": "הילף Hilf! גװאַלד Gvald!",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning.",
+    "t": "גוטן מאָרגן Gutn morgn.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good evening.",
+    "t": "גוטן אָװענט Gutn ovent.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night",
+    "t": "אַ גוטע נאַכט A gute nakht.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand.",
+    "t": "איך פֿאַרשטײ נישט (ikh farshtey nisht)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where is the toilet?",
+    "t": "װוּ איז דער באָדצימער/דער װאַנעצימער Vu iz der bodtsimer?/ der vanetsimer?",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Leave me alone.",
+    "t": "Lozt mir aleyn!",
+    "pron": ".",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Don't touch me!",
+    "t": "Rirt mikh nisht on!",
+    "pron": "!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'll call the police.",
+    "t": "Ikh vet telefonirn di politsey.",
+    "pron": ".",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Police!",
+    "t": "Politsey!",
+    "pron": "!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Stop! Thief!",
+    "t": "Hert oys! Gazlen!",
+    "pron": "! !",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need your help.",
+    "t": "Ikh darf dayne hilf hobn.",
+    "pron": ".",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "It's an emergency.",
+    "t": "Es iz a noytfal.",
+    "pron": ".",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm lost.",
+    "t": "Ikh bin farblondzhet.",
+    "pron": ".",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my bag.",
+    "t": "Ikh hob mayne tash farlirt.",
+    "pron": ".",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my wallet.",
+    "t": "Ikh hob mayn tayster farlirt.",
+    "pron": ".",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm sick.",
+    "t": "Ikh bin krank.",
+    "pron": ".",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I've been injured.",
+    "t": "Ikh hob a veytik.",
+    "pron": ".",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need a doctor.",
+    "t": "Ikh darf a doktor zen.",
+    "pron": ".",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Can I use your phone?",
+    "t": "Meg ikh dayn telefon banitsn?",
+    "pron": "?",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Can I use your cell phone?",
+    "t": "Meg ikh dayne tselke banitsn?",
+    "pron": "?",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "1,000,000,000",
+    "t": "(American: bilyon)",
+    "pron": "milyard",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000,000,000",
+    "t": "(American: trilyon)",
+    "pron": "bilyon",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "number _____",
+    "t": "()",
+    "pron": null,
+    "note": "train, bus, etc.",
+    "section": "Numbers"
+   },
+   {
+    "en": "less",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "...the youth hostel?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Watch for the _____.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "intersection",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Do you have any rooms available?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Does the room come with...",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bedsheets?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a TV?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "May I see the room first?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have anything quieter?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cleaner?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I will stay for _____ night(s).",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you suggest another hotel?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have a safe?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...lockers?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Is breakfast/supper included?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Please clean my room.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you wake me at _____?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I want to check out.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you accept American/Australian/Canadian dollars?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept euros?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept credit cards?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change money for me?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get money changed?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change a traveler's check for me?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get a traveler's check changed?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "What is the exchange rate?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where is an automatic teller machine (ATM)?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "A table for one person/two people, please.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look at the menu, please?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look in the kitchen?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a house specialty?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a local specialty?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I'm a vegetarian.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat pork.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat beef.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can you make it \"lite\", please?",
+    "t": "()",
+    "pron": null,
+    "note": "less oil/butter/lard",
+    "section": "Eating"
+   },
+   {
+    "en": "fixed-price meal",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "à la carte",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": "()",
+    "pron": null,
+    "note": "meal",
+    "section": "Eating"
+   },
+   {
+    "en": "I want a dish containing _____.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "chicken",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "ham",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "sausage",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salad",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) vegetables",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) fruit",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "toast",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beans",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a glass of _____?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a cup of _____?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a bottle of _____?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beer",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have some _____?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Excuse me, waiter?",
+    "t": "()",
+    "pron": null,
+    "note": "getting attention of server",
+    "section": "Eating"
+   },
+   {
+    "en": "I'm finished.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "It was delicious.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Please clear the plates.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "The check, please.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Do you serve alcohol?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Is there table service?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A beer/two beers, please.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A glass of red/white wine, please.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A pint, please.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A bottle, please.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "_____ (hard liquor) and _____ (mixer), please.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "vodka",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "rum",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "club soda",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "tonic water",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "orange juice",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Coke",
+    "t": "()",
+    "pron": null,
+    "note": "soda",
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have any bar snacks?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "One more, please.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Another round, please.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "When is closing time?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have this in my size?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "How much is this?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "That's too expensive.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Would you take _____?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I can't afford it.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I don't want it.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "You're cheating me.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I'm not interested.",
+    "t": "(..)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Can I have a bag?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Do you ship (overseas)?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...toothpaste.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a toothbrush.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...tampons.",
+    "t": ". ()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...shampoo.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...pain reliever.",
+    "t": "()",
+    "pron": null,
+    "note": "e.g., aspirin or ibuprofen",
+    "section": "Shopping"
+   },
+   {
+    "en": "...cold medicine.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...stomach medicine.",
+    "t": "... ()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a razor.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an umbrella.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...sunblock lotion.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a postcard.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...postage stamps.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...batteries.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...writing paper.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a pen.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language books.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language magazines.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-language newspaper.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-English dictionary.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Can I get insurance?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "I haven't done anything wrong.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "It was a misunderstanding.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Where are you taking me?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Am I under arrest?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I am an American/Australian/British/Canadian citizen.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to the American/Australian/British/Canadian embassy/consulate.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to a lawyer.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Can I just pay a fine now?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

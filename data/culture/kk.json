@@ -1,0 +1,2527 @@
+{
+ "id": "kk",
+ "name": "Kazakh",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "kk",
+ "countries": [
+  {
+   "name": "Kazakhstan",
+   "iso2": "KZ",
+   "share": 64,
+   "cldrStatus": "official",
+   "url": "https://en.wikivoyage.org/wiki/Kazakhstan",
+   "rev": 5427681,
+   "respect": [
+    "Kazakh people have more pride than most Westerners would expect. Therefore, insulting or negative comments about Kazakhstan or local Kazakh people will often result in arguments and possible threats of physical violence. It is not recommended to get into an argument with locals, as Kazakhstan is a nation where physical power is part of the local culture, and can occasionally lead to a fatal last argument. Likewise, Kazakhstan is also a Muslim country, so it is best to not insult or make jokes about religion.",
+    "Do not associate the country with Borat. Kazakhs believe the films misrepresents and defames the country, and are quite tired of hearing Borat jokes and comments. That aside, the catchphrase \"Very nice\" was used in its tourism promotion campaign."
+   ],
+   "talk": [
+    "Kazakh and Russian are the two official languages of Kazakhstan. Of the two, Russian is the more useful language.",
+    "Kazakh is a Turkic language and shares a high degree of mutual intelligibility with Kyrgyz.",
+    "Kazakhs are very proud of their native language; demonstrating interest in or speaking a few words of Kazakh will be met with jovial, delighted reactions!",
+    "Many people under age 25 will know some English, as will many customs officials and airport staff.",
+    "It is difficult to get around the country without some Russian or Kazakh language skills; though, within the more modernized cities, it is easier. Have your place of residence written on a card and get a taxi if you get lost (you might be somewhat overcharged by the taxi, but it is better than being lost)."
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Kazakh phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Kazakh_phrasebook",
+  "rev": 5380806,
+  "pronunciation": [
+   "The Kazakh Cyrillic Alphabet has 42 letters and is an expanded version of the Russian Cyrillic Alphabet. It used in for the written Kazakh language in Kazakhstan, Russia, and Mongolia. Kazakhs in China use an older Arabic script used by all Kazakhs before 1927.",
+   "А а Ә ә Б б В в Г г Ғ ғ Д д Е е Ё ё Ж ж З з И и Й й К к Қ қ Л л М м Н н Ң ң О о Ө ө П п Р р Сс Т т У у Ұ ұ Ү ү Ф ф Х х Һ һ Ц ц Ч ч Ш ш Щ щ Ъ ъ Ы ы І і Ь ь Э э Ю ю Я я",
+   "The following letters are only used for Russian words that have been introduced into the Kazakh Language: Э э Ё ё Ю ю Я я Ф ф В в Ц ц Ч ч Ш ш Ь ь Ъ ъ",
+   "А а: like the \"u\" in \"but\"",
+   "Ә ә: like the \"a\" in \"class\"",
+   "Е е: like \"ye\" in \"yet\" or the \"ie\" in \"miedo\"",
+   "Ё ё: like \"yo\" in \"yonder\" or the \"io\" in \"frio\"",
+   "И и: like \"ee\" in \"need\"",
+   "О о: like \"o\" in \"open\"",
+   "Ө ө: like \"u\" in \"burn\"",
+   "У у: like \"oo\" in \"pool\"",
+   "Ұ ұ: like \"u\" in \"bull\"",
+   "Ү ү: like \"u\" in \"tune\"",
+   "Ы ы: unique sound, like \"uh\"",
+   "І і: like \"i\" in \"bin\"",
+   "Э э: like \"e\" in \"bet\"",
+   "Ю ю: like you or Yugoslavia",
+   "Я я: like \"ya\" in \"yard\"",
+   "Б б: like \"b\" in \"bat\"",
+   "В в: like \"v\" in \"voice\"",
+   "Г г: like \"g\" in \"grant\"",
+   "Ғ ғ: like French \"r\"",
+   "Д д: like \"d\" in \"dog\"",
+   "Ж ж: like \"zh\" in \"measure\"",
+   "З з: like \"z\" in \"zoom\"",
+   "Й й: like \"i\" in \"time\", changes vowel sounds",
+   "К к: like \"k\" in \"keep\"",
+   "Қ қ: qh, unique sound, guttural \"kh\"",
+   "Л л: like \"l\" in \"lamp\"",
+   "М м: like \"m\" in \"make\"",
+   "Н н: like \"n\" in \"note\"",
+   "Ң ң: like \"ng\" in \"long\"",
+   "П п: like \"p\" in \"pass\"",
+   "Р р: rolled \"r\" in \"room\"",
+   "С с: like \"s\" in \"set\"",
+   "Т т: like \"t\" in \"take\"",
+   "Ф ф: like \"f\" in \"flash\"",
+   "Х х: kh, unique sound, like \"ch\" in \"Bach\"",
+   "Һ һ: like \"h\" in \"hotel\"",
+   "Ц ц: like \"ts\" in \"cats\"",
+   "Ч ч: like \"ch\" in \"check\"",
+   "Ш ш: like \"sh\" in \"shop\"",
+   "Щ щ: like \"shch\" in \"cash-check\"",
+   "These are for Russian words only. These used to be vowels (pronounced like the unstressed vowels above), but aren't any more. They indicate whether the preceding consonant is hard or soft.",
+   "Ъ ъ: hard sign (very rarely used since 1918) - used to distinguish between the phrases like:",
+   "съёмка (syooh-mkah) - making a film",
+   "Сёмка (soh-mkah) - Simon",
+   "Ь ь: soft sign",
+   "полька (PAUL-kah) - a female Polish",
+   "полка (POW-kah) - a shelf"
+  ],
+  "register": [],
+  "phrases": [
+   {
+    "en": "OPEN",
+    "t": "Ашық",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "CLOSED",
+    "t": "Жабық",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "ENTRANCE",
+    "t": "Кіру",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "EXIT",
+    "t": "Шығу",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "PUSH",
+    "t": "Итеру керек/Итеріңіз",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "PULL",
+    "t": "Тарту керек/Тартыңыз",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "TOILET",
+    "t": "Дәретхана/Әжетхана",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "MEN",
+    "t": "Еркек адамдар/Еркектер",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "WOMEN",
+    "t": "Әйел адамдар/Әйелдер",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "NO ENTRANCE",
+    "t": "Жол жоқ",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "[ENTRY] FORBIDDEN",
+    "t": "Кіруге тыйым салынады/Кіруге болмайды",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "NO SMOKING",
+    "t": "Темекі шекпеңіз/Темекі шешуге болмайды",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "DANGER - NO ENTRY!",
+    "t": "Қауіпті! - Кірмеңіз!/Жол жоқ!",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "Сәлеметсіз бе?/Амансыз ба? (Sah-lem-met-siz-be?/Amansyz ba?)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "Сәлем. (Sah-lem.)",
+    "pron": null,
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "What's up?",
+    "t": "Не хабар? (Nay khabar?)",
+    "pron": null,
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "Қалыңыз қалай?/Қалайсыз? (Qaly-ngyz-qalai?/Qalaisyz?)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Fine, thank you.",
+    "t": "Рақмет, жақсы. (Raq-met, zhaq-sy.)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "Сіздің атыңыз/есіміңіз кім? (Siz-ding at-ungiz/Esim-ing-iz kem?)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "My name is ______.",
+    "t": "Менің атым/есімім ______. (Meninq-atym/esimim _____.)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Nice to meet you.",
+    "t": "Сізбен танысқаныма қуаныштымын. (Siz-ben-tany-sqany-ma-quanu-shty-myn.)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please.",
+    "t": "Өтінем.",
+    "pron": "oht-en-am",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you.",
+    "t": "Рақмет. (Raq-met.)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "You're welcome.",
+    "t": "Оқасы жоқ. (Oq-as-y zhoq)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes.",
+    "t": "Иә. (Ee-ah.)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No.",
+    "t": "Жоқ. (Zhoq.)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Кешіріңіз/Ғапу етіңіз. (Keshiringiz/Ghapu etingiz)",
+    "pron": null,
+    "note": "getting attention",
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Кешіріңіз. (Keshiringiz)",
+    "pron": null,
+    "note": "begging pardon",
+    "section": "Basics"
+   },
+   {
+    "en": "I'm sorry.",
+    "t": "Мені Кешіріңіз. (Meni kesh-ir-ing-iz)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye.",
+    "t": "Сау болыңыз. (Sau-bolyngyz)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I can't speak Kazakh [well].",
+    "t": "Мен қазақша [жақсы] сөйлей алмаймын. [Men qazaqsha [zhaqsy] soilei almaimyn)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak English?",
+    "t": "Сіз ағылшынша сөйлейсіз бе? (Siz-aghyl-shyn-sha-soi-lei-siz-be?)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Is there someone here who speaks English?",
+    "t": "Осында ағылшынша сөйлейтін адам бар ма? (Osynda aghl-shyn-sha soileitin adam bar ma?)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Help!",
+    "t": "Көмектесіңіз!",
+    "pron": "Komektesingiz!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Look out!",
+    "t": "Қара! (Qhar-a!)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning.",
+    "t": "Қайырлы таң. (Qai-yr-ly tang.)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good evening.",
+    "t": "Кеш жарық. (Kesh-zharyq.)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night.",
+    "t": "Қайырлы түн. (Qai-yr-ly toon.)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand.",
+    "t": "Мен түсінбеймін. (Men toors-sin-bei-min.)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where is the toilet?",
+    "t": "Дәретхана қайда екен?",
+    "pron": "?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Leave me alone.",
+    "t": "мені мазаламаңыз.",
+    "pron": ".",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Don't touch me!",
+    "t": "тиіспеңіз мені/қолыңды тарт!",
+    "pron": "!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'll call the police.",
+    "t": "Мен полицияны шақырамын.",
+    "pron": ".",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Police!",
+    "t": "Полиция!",
+    "pron": "!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Stop! Thief!",
+    "t": "Тоқтат! Ұры!",
+    "pron": "Toqhtet! !",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need your help.",
+    "t": "Маған көмек керек.",
+    "pron": ".",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "It's an emergency.",
+    "t": "Бұл төтенше жағдай.",
+    "pron": ".",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm lost.",
+    "t": "Мен адасып кеттім.",
+    "pron": ".",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my bag.",
+    "t": "Мен сөмкемді жоғалтып алдым.",
+    "pron": ".",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my wallet.",
+    "t": "Мен әмияанымды жоғалтып алдым.",
+    "pron": ".",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm sick.",
+    "t": "Мен ауырып тұрмын.",
+    "pron": ".",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I've been injured.",
+    "t": "Мен жараландым.",
+    "pron": ".",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need a doctor.",
+    "t": "Маған дәрігер керек.",
+    "pron": ".",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Can I use your phone?",
+    "t": "Сіздің телефоныңызды пайдалансам бола ма?",
+    "pron": "?",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "1",
+    "t": "бір - bır",
+    "pron": "beer",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2",
+    "t": "екі - ekı",
+    "pron": "eh-kee",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "3",
+    "t": "үш - üş",
+    "pron": "oosh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "4",
+    "t": "төрт - tört",
+    "pron": "tow-rt",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "5",
+    "t": "бес - bes",
+    "pron": "bes",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "6",
+    "t": "алты - alty",
+    "pron": "al-ty",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "7",
+    "t": "жеті - jetı",
+    "pron": "je-tee",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "8",
+    "t": "сегіз - segız",
+    "pron": "sye-geez",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "9",
+    "t": "тоғыз - toğyz",
+    "pron": "to-ghyz",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10",
+    "t": "он - on",
+    "pron": "ohn",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "11",
+    "t": "он бір - on bır",
+    "pron": "ohn-beer",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "12",
+    "t": "он екі - on ekı",
+    "pron": "ohn-eh-kee",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "13",
+    "t": "он үш - on üş",
+    "pron": "ohn-oosh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "14",
+    "t": "он төрт - on tört",
+    "pron": "ohn-tow-rt",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "15",
+    "t": "он бес - on bes",
+    "pron": "ohn-bes",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "16",
+    "t": "он алты - on alty",
+    "pron": "ogn-al-ty",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "17",
+    "t": "он жеті - on jetı",
+    "pron": "ohn-je-tee",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "18",
+    "t": "он сегіз - on segız",
+    "pron": "ohn-sye-geez",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "19",
+    "t": "он тоғыз - on toğyz",
+    "pron": "ohn-to-ghyz",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "20",
+    "t": "жиырма - jiyrma",
+    "pron": "ji-yrma",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "21",
+    "t": "жиырма бір - jiyrma bır",
+    "pron": "ji-yrma-beer",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "30",
+    "t": "отыз - otyz",
+    "pron": "ot-hoosh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "40",
+    "t": "қырық - qyryq",
+    "pron": "qyryq",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "50",
+    "t": "елу - elu",
+    "pron": "eloo",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "60",
+    "t": "алпыс - alpys",
+    "pron": "alpys",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "70",
+    "t": "жетпіс - jetpıs",
+    "pron": "jetpees",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "80",
+    "t": "сексен - seksen",
+    "pron": "sye-gsehn",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "90",
+    "t": "тоқсан - toqsan",
+    "pron": "to-qsahn",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100",
+    "t": "жүз - jüz",
+    "pron": "jooz",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "200",
+    "t": "екі жүз - ekı jüz",
+    "pron": "eh-kee jooz",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "300",
+    "t": "үш жүз - üş jüz",
+    "pron": "oosh jooz",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000",
+    "t": "мың - myn",
+    "pron": "myn",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2,000",
+    "t": "екі мың - ekı myn",
+    "pron": "eh-kee myn",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000",
+    "t": "миллион - million",
+    "pron": "mee-lee-on",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000,000",
+    "t": "миллиард - milliard",
+    "pron": "mee-lee-art",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000,000,000",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "number _____",
+    "t": "нөмір()",
+    "pron": null,
+    "note": "train, bus, etc.",
+    "section": "Numbers"
+   },
+   {
+    "en": "half",
+    "t": "жартысы()",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "less",
+    "t": "кіші()",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "more",
+    "t": "көп()",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "now",
+    "t": "қазір()",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "later",
+    "t": "кеш()",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "before",
+    "t": "бұрын()",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "morning",
+    "t": "таң()",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "afternoon",
+    "t": "түстен кейін()",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "evening",
+    "t": "кеш()",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "night",
+    "t": "түн ()",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "one o'clock AM",
+    "t": "сағат бір болды / түнгі бір сағат (literally \"night one hour\")",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "six o'clock AM",
+    "t": "сағат алты / таңғы алты сағат (literally \"morning six hour\")",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "noon",
+    "t": "түс ()",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "one o'clock PM",
+    "t": "сағат он үш (13) /түскі бір сағат (literally \"noon one hour\")",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "five o'clock PM",
+    "t": "сағат он жеті (17) /кешкі бес сағат (literally \"evening two hour\")",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "midnight",
+    "t": "түн ортасы ()",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "_____ minute",
+    "t": "минут",
+    "pron": "min-uht/",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ hour",
+    "t": "сағат",
+    "pron": "sa-ghat",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ day",
+    "t": "күн",
+    "pron": "kun",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ week",
+    "t": "апта/жұма",
+    "pron": "ap-ta/ zhuh-ma",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ month",
+    "t": "ай",
+    "pron": "ei",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ year",
+    "t": "жыл",
+    "pron": "zhil",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "today",
+    "t": "бүгін()",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "yesterday",
+    "t": "кеше()",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "tomorrow",
+    "t": "ертең()",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "this week",
+    "t": "осы аптада()",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "last week",
+    "t": "өткен аптада()",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "next week",
+    "t": "келесі аптада()",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Sunday",
+    "t": "жексенбі",
+    "pron": "jek-sen-bi",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Monday",
+    "t": "дүйсенбі",
+    "pron": "dui-sen-bi",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Tuesday",
+    "t": "сейсенбі",
+    "pron": "sei-sen-bi",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Wednesday",
+    "t": "сәрсенбі",
+    "pron": "sahr-sen-bi",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Thursday",
+    "t": "бейсенбі",
+    "pron": "bei-sen-bi",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Friday",
+    "t": "жұма",
+    "pron": "juma",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Saturday",
+    "t": "сенбі",
+    "pron": "sen-bi",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "January",
+    "t": "Қаңтар",
+    "pron": "qang-tar",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "February",
+    "t": "Ақпан",
+    "pron": "aq-pan",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "March",
+    "t": "Наурыз",
+    "pron": "naw-ryz",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "April",
+    "t": "Сәуір",
+    "pron": "sah-wir",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "May",
+    "t": "Мамыр",
+    "pron": "mah-myr",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "June",
+    "t": "Маусым",
+    "pron": "maw-sym",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "July",
+    "t": "Шілде",
+    "pron": "shil-deh",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "August",
+    "t": "Тамыз",
+    "pron": "tamyz",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "September",
+    "t": "Қыркүйек",
+    "pron": "qyrku-yek",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "October",
+    "t": "Қазан",
+    "pron": "qazan",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "November",
+    "t": "Қараша",
+    "pron": "qara-sha",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "December",
+    "t": "Желтоқсан",
+    "pron": "jeltoq-san",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "black",
+    "t": "қара",
+    "pron": "qah-rah",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "white",
+    "t": "ақ",
+    "pron": "aq",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "gray",
+    "t": "сұр",
+    "pron": "sur",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "red",
+    "t": "қызыл",
+    "pron": "kyr-zyl",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "blue",
+    "t": "көк",
+    "pron": "kohkh",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "yellow",
+    "t": "сары",
+    "pron": "sary",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "green",
+    "t": "жасыл",
+    "pron": "jas-yl",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "orange",
+    "t": "сарғылт",
+    "pron": "sar-ghylt",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "purple",
+    "t": "күлгін",
+    "pron": "kouhl-gin",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "brown",
+    "t": "қоңыр",
+    "pron": "qong-ir",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "How much is a ticket to _____?",
+    "t": "_____ дейінгі билет қанша тұрады?",
+    "pron": "deyingi bilet qansha turadi",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "One ticket to _____, please.",
+    "t": "_____ дейінгі бір билет бересіз бе?",
+    "pron": "deyingi bir bilet beresiz be",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where does this train/bus go?",
+    "t": "Осы автобус/пойыз қайда барады?",
+    "pron": "Osy avtobus/poyiz qayda baradi",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where is the train/bus to _____?",
+    "t": "_____дейінгі баратын автобус/пойыз қайда?",
+    "pron": "deyingi baratyn avtobus/poyiz qayda",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Does this train/bus stop in _____?",
+    "t": "Осы автобус/пойыз _____ тоқтай ма",
+    "pron": "Osy avtobus/poyiz_____ toqtay ma",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "When does the train/bus for _____ leave?",
+    "t": "_____ дейінгі баратын автобус/пойыз қашан шығады?",
+    "pron": "deyingi baratyn avtobus/poyiz qashan shyghady",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "When will this train/bus arrive in _____?",
+    "t": "Осы автобус/пойыз _____да қашан келеді?",
+    "pron": "Osy avtobus/poyiz _____ da qashan keledi",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "How do I get to _____?",
+    "t": "_________ға/ге/қа/ке/на/не қалай барамын?",
+    "pron": "_________ga qalay baramyn?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the train station?",
+    "t": "бекет/вокзал",
+    "pron": "beket",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the bus station?",
+    "t": "автобус бекеті",
+    "pron": "avtobus beketi",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the airport?",
+    "t": "әуежай",
+    "pron": "euezhai",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...downtown?",
+    "t": "орталық",
+    "pron": "ortalyq",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...square?",
+    "t": "алаң",
+    "pron": "alan",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the youth hostel?",
+    "t": "хостел ()",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the _____ hotel?",
+    "t": "қонақ үй ()",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the American/Canadian/Australian/British consulate?",
+    "t": "Америка/Аустралия/Британия консулдік/кіші елшілігі ()",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Where are there a lot of...",
+    "t": "_____дың көпшілігі қайда? ()",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...hotels?",
+    "t": "мейманханалар/қонақ үйлер",
+    "pron": "meymanhanalar/konaq yuiler",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...restaurants?",
+    "t": "мейрамханалар/ ресторан",
+    "pron": "meyramhanalar / restoran",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...bars?",
+    "t": "барлар",
+    "pron": "bar",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...sites to see?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Can you show me on the map?",
+    "t": "Маған картадан көрсете аласыз ба?",
+    "pron": "Magan kartadan kyorsete alasyz ba?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "street",
+    "t": "көше",
+    "pron": "kyoshe",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn left.",
+    "t": "солға бұрылыңыз",
+    "pron": "solga byurylynyz",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn right.",
+    "t": "оңға бұрылыңыз",
+    "pron": "onga byurylynyz",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "left",
+    "t": "сол",
+    "pron": "sol",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "right",
+    "t": "оң",
+    "pron": "ong",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "straight ahead",
+    "t": "тура жүріңіз",
+    "pron": "tura zhyuriniz",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "towards the _____",
+    "t": "____ қарсы ()",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "past the _____",
+    "t": "_____ жетпей ()",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "before the _____",
+    "t": "_____ дейін ()",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Watch for the _____.",
+    "t": "____ еріңіз ()",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "intersection",
+    "t": "қиылыс",
+    "pron": "qhiul-us",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "north",
+    "t": "солтүстік",
+    "pron": "sol-tus-te-k",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "south",
+    "t": "оңтүстік",
+    "pron": "ong-tus-te-k",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "east",
+    "t": "шығыс",
+    "pron": "shu-ghus",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "west",
+    "t": "батыс",
+    "pron": "ba-tus",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "uphill",
+    "t": "жоғары жүріңіз",
+    "pron": "zhogary zhyuriniz",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "downhill",
+    "t": "төмен жүріңіз",
+    "pron": "tyomen zhyuriniz",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Taxi!",
+    "t": "такси",
+    "pron": "takh-se",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me to _____, please.",
+    "t": "Мені __________ ға жеткізіп салыңызшы, өтінем. ()",
+    "pron": null,
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "How much does it cost to get to _____?",
+    "t": "_________ ға дейін қанша шығады? ()",
+    "pron": null,
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me there, please.",
+    "t": "Сонда жеткізіп салыңызшы, өтінем. ()",
+    "pron": null,
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Do you have any vacant rooms?",
+    "t": "сіздерде бос нөмір бар ма? ()",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "How much is a room for one person/two people?",
+    "t": "Бір кісілік/ екі кісілік бөлме қанша тұрады? ()",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Does the room come with...",
+    "t": "Нөмірде ______ бар ма? ()",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bedsheets?",
+    "t": "төсек орын ()",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a bathroom?",
+    "t": "ванна ()",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a telephone?",
+    "t": "телефон ()",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a TV?",
+    "t": "телевизор ()",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "May I see the room first?",
+    "t": "Алдымен бөлмені көрсем бола ма? ()",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have anything quieter?",
+    "t": "Сіздерде сәл тыныш бөлме бар ма?()",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bigger?",
+    "t": "үлкенірек? ()",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cleaner?",
+    "t": "тазалау? ()",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cheaper?",
+    "t": "арзандау? ()",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "Жарайды, бұл бөлмені алайын. ()",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I will stay for _____ night(s).",
+    "t": "Мен мұнда ______ түн боламын. ()",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you suggest another hotel?",
+    "t": "Маған басқа бір қонақ үй үсына аласыз ба? ()",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have a safe?",
+    "t": "Сәл қауіпсіз бөлме бар ма? ()",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...lockers?",
+    "t": "Сейф бар ма? ()",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Is breakfast/supper included?",
+    "t": "Таңғы ас/ кешкі ас бағаға сыйған ба? ()",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "What time is breakfast/supper?",
+    "t": "Таңғы ас/ кешкі ас неше сағатта? ()",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Please clean my room.",
+    "t": "Менің бөлмемді тазалаңызшы. ()",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you wake me at _____?",
+    "t": "Мені ________ сағатта оята аласыз ба? ()",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I want to check out.",
+    "t": "Мен төлемімді төлеп шыққым келеді. ()",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you accept American/Australian/Canadian dollars?",
+    "t": "Америкалық/ Австралиялық/ Канадалық доллармен төлем істесем бола ма? ()",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept British pounds?",
+    "t": "Британия паундсымен төлем істесем бола ма? ()",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept euros?",
+    "t": "Евромен төлем істесем бола ма? ()",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept credit cards?",
+    "t": "Кредит картпен төлем істесем бола ма? ()",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change money for me?",
+    "t": "Сіз маған ақша алмастрып бересіз бе?()",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get money changed?",
+    "t": "Мен ақша қайда алмастыра алам? ()",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change a traveler's check for me?",
+    "t": "Сіз маған туристик чек алмастрып бересіз бе? ()",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get a traveler's check changed?",
+    "t": "Туристик чекти кайда ауыстырсам болады? ()",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "What is the exchange rate?",
+    "t": "Ақша алмастыру құны қанша тұр? ()",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where is an automatic teller machine (ATM)?",
+    "t": "Банкомат қайда екенін білесіз бе? ()",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "A table for one person/two people, please.",
+    "t": "Бір адам/ екі адамға арналған стол қажет, өтінем. ()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Bring the menu, please?",
+    "t": "Ас мәзірін беріңізші. ()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look in the kitchen?",
+    "t": "Асханаға қарасам бола ма? ()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a house specialty?",
+    "t": "Ас мәзіріндегі ең жақсы тағам қайсысы? ()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a local specialty?",
+    "t": "Өлкеңіздегі ең жақсы тағам қайсысы? ()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I'm a vegetarian.",
+    "t": "Мен ет жемеймін. ()",
+    "pron": null,
+    "note": "I don't eat meat.",
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat pork.",
+    "t": "Мен доңыз етін жемеймін. ()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat beef.",
+    "t": "Мен сиыр етін жемеймін. ()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I only eat halal food.",
+    "t": "Мен халал тамақ ғана жеймін.()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can you make it \"lite\", please?",
+    "t": "Бұның майын азайтып бере аласыз ба? ()",
+    "pron": null,
+    "note": "less oil/butter/lard",
+    "section": "Eating"
+   },
+   {
+    "en": "fixed-price meal",
+    "t": "Барлық тағам түрін бір бағамен алу ()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "à la carte",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "breakfast",
+    "t": "таңғы ас ()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "lunch",
+    "t": "түскі ас ()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": "шай (тағам) ()",
+    "pron": null,
+    "note": "meal",
+    "section": "Eating"
+   },
+   {
+    "en": "supper",
+    "t": "кешкі ас ()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want _____.",
+    "t": "Мен __________алғым келеді. ()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want a dish containing _____.",
+    "t": "Мен ________ы бар тағам алғым келеді. ()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "chicken",
+    "t": "тауық еті ()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beef",
+    "t": "сиыр еті ()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "fish",
+    "t": "балық ()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "ham",
+    "t": "ветчина ()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "sausage",
+    "t": "шұжық ()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "cheese",
+    "t": "ірімшік ()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "eggs",
+    "t": "жұмыртқа ()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salad",
+    "t": "салат ()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) vegetables",
+    "t": "( ) көкініс ()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) fruit",
+    "t": "( ) жеміс ()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "bread",
+    "t": "нан ()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "toast",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "noodles",
+    "t": "кеспе ()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "rice",
+    "t": "күріш ()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beans",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a glass of _____?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a cup of _____?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a bottle of _____?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "coffee",
+    "t": "кофе ()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": "шай ()",
+    "pron": null,
+    "note": "drink",
+    "section": "Eating"
+   },
+   {
+    "en": "juice",
+    "t": "шырын ()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(bubbly) water",
+    "t": "минералды су ()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(still) water",
+    "t": "су ()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beer",
+    "t": "сыра ()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "red/white wine",
+    "t": "қызыл/ақ шарап ()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have some _____?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salt",
+    "t": "тұз ()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "black pepper",
+    "t": "қара бұрыш ()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "butter",
+    "t": "сары май ()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Excuse me, waiter?",
+    "t": "()",
+    "pron": null,
+    "note": "getting attention of server",
+    "section": "Eating"
+   },
+   {
+    "en": "I'm finished.",
+    "t": "Мен болдым. ()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "It was delicious.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Please clear the plates.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "The check, please.",
+    "t": "Есеп-шот беріңізші? ()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Do you serve alcohol?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Is there table service?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A beer/two beers, please.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A glass of red/white wine, please.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A pint, please.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A bottle, please.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "_____ (hard liquor) and _____ (mixer), please.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "whiskey",
+    "t": "виски ()",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "vodka",
+    "t": "водка ()",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "cognac",
+    "t": "коньяк ()",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "rum",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "water",
+    "t": "су ()",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "club soda",
+    "t": "минералды су ()",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "tonic water",
+    "t": "газбен су ()",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "orange juice",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Coke",
+    "t": "()",
+    "pron": null,
+    "note": "soda",
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have any bar snacks?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "One more, please.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Another round, please.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "When is closing time?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Cheers!",
+    "t": "денсаулык! ()",
+    "pron": null,
+    "note": "To health!",
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have this in my size?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "How much is this?",
+    "t": "мынау қанша? ()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "That's too expensive.",
+    "t": "Мынау өте қымбат. ()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Would you take _____?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "expensive",
+    "t": "өте қымбат ()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "cheap",
+    "t": "арзан ()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I can't afford it.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I don't want it.",
+    "t": "қаламаймын ()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "You're cheating me.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I'm not interested.",
+    "t": "қызықтырмады (..)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Can I have a bag?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Do you ship (overseas)?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I need...",
+    "t": "Маған... керек ()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...toothpaste.",
+    "t": "тіс пастасы/тістің борын ()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a toothbrush.",
+    "t": "тіс щеткасы ()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...tampons.",
+    "t": "тампон/мақта тамғыш ()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...soap.",
+    "t": "сабын ()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...shampoo.",
+    "t": "шампунь ()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...pain reliever.",
+    "t": "()",
+    "pron": null,
+    "note": "e.g., aspirin or ibuprofen",
+    "section": "Shopping"
+   },
+   {
+    "en": "...cold medicine.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...stomach medicine.",
+    "t": "... ()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a razor.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an umbrella.",
+    "t": "қол шатыр ()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...sunblock lotion.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a postcard.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...postage stamps.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...batteries.",
+    "t": "батарея ()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...writing paper.",
+    "t": "қағаз ()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a pen.",
+    "t": "қалам ()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language books.",
+    "t": "ағылшын тілдегі кітап ()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language magazines.",
+    "t": "ағылшын тілдегі журнал ()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-language newspaper.",
+    "t": "ағылшын тілдегі газет ()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-English dictionary.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I want to rent a car.",
+    "t": "Мен көлік жалға алғым келеді ()",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Can I get insurance?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "stop",
+    "t": "Тоқта ()",
+    "pron": null,
+    "note": "on a street sign",
+    "section": "Driving"
+   },
+   {
+    "en": "one way",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "yield",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "no parking",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "speed limit",
+    "t": "жылдамдық шектеу ()",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "gas (petrol) station",
+    "t": "жанармай бекеті ()",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "petrol",
+    "t": "жанармай ()",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "diesel",
+    "t": "дизель ()",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "I haven't done anything wrong.",
+    "t": "Мен еш жамандық жасағам жоқ. ()",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "It was a misunderstanding.",
+    "t": "Бір түсінбеүшілік болыпты. ()",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Where are you taking me?",
+    "t": "Мені қайда алып бірасыз? ()",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Am I under arrest?",
+    "t": "Мені тұтқынға алдыңыз ба? ()",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I am an American/Australian/British/Canadian citizen.",
+    "t": "Мен Америка/ Австралия/ Англия/ Канада азаматымын. ()",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to the American/Australian/British/Canadian embassy/consulate.",
+    "t": "Мен Америка/ Австралия/ Англия/ Канада елшілігіне сөйлескім(/хабарласқым) келеді. ()",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to a lawyer.",
+    "t": "Мен заңгермен сөйлескім келеді. ()",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Can I just pay a fine now?",
+    "t": "Мен қазір айыппұл төлей алам ба? ()",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

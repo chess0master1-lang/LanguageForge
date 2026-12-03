@@ -1,0 +1,2823 @@
+{
+ "id": "yue",
+ "name": "Cantonese",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "yue",
+ "countries": [
+  {
+   "name": "Hong Kong",
+   "iso2": "HK",
+   "share": 90,
+   "cldrStatus": null,
+   "url": "https://en.wikivoyage.org/wiki/Hong_Kong",
+   "rev": 5445777,
+   "respect": [
+    "See the Respect section of the China article for more details.",
+    "Hong Kong is a fast-paced society where the phrase \"mm goi\" (唔該), which literally means \"I should not (bother you)\", is used pervasively in a situation that you would say \"Excuse me\" or \"Thank you\".",
+    "mm goi mentality extends to a way that they don't want to bother anyone as long as possible. When you get a cough, always cover your mouth with the inner side of your elbow, as that area of your arm does not frequently come in contact with other people, thus avoiding the spread of pathogens. When having a fever, wear a mask. Spitting and littering, an offence subject to a penalty of $3,000, is considered rude because it disturbs others. Hong Kong is noisy due to its huge population density but adding more noises, which will certainly disturb others too, is not welcome. Speaking vociferously over the phone on the bus, for example, will be viewed as egocentric and boorish.",
+    "When entering people's homes, always be sure to remove your shoes before you do so.",
+    "Hong Kong follows the British tradition in that queue jumping is taboo and you may easily get into an argument or be denied service if you do so. Everyone wants to go orderly and speedily on their way with the least disturbance. Even if an arriving bus is empty, and there are only two people waiting in line, they are expected to enter the bus in order of queue. Jumping a queue in order to ask a question is not tolerated either.",
+    "When smoking in front of a non-smoker, always ask for permission. Many smokers will just walk away to smoke, even in a place where smoking is legally allowed.",
+    "Unlike public transport in some large cities where it is common to see passengers eat or drink, such behaviour is strictly prohibited in all areas of MTR stations, train compartments (except intercity trains), and most buses. This is due to concerns about maintaining cleanliness of public facilities. If someone asks you to stop consuming or even dispose of your food when you're eating it, obey the request and reply politely, and you'll always be out of trouble.",
+    "It is considered strange to strike up pleasantries with a stranger unless they are pregnant, disabled or senior citizens who are obviously in need. Saying \"good morning\" to a person you don't know at a bus stop will probably be viewed with suspicion.",
+    "Like their mainland Chinese counterparts, saving face is a part of Hong Kong culture. Mistakes are usually not pointed out directly in order to avoid causing embarrassment, and it is generally considered poor taste to brag about your achievements or flaunt your wealth in the face of your less well-to-do peers.",
+    "Naming customs and modes of address are generally the same as in mainland China, the main difference being that the names and titles are pronounced in Cantonese instead of Mandarin. Some upper class married women add their husband's surname in front of their surname, as in the examples of Carrie Lam and Anson Chan. Formally they should be referred to their husband's surname, though using both surnames is common in unofficial usages.",
+    "Hong Kong's society contains various religions. Many world religions are practised freely in Hong Kong, no severe religious conflict is visible. People can easily find out this feature when walking in the city. They probably see Christian missionaries, churches, or Chinese folk religion temples, and schools, universities (e.g. Hong Kong Baptist University), hospitals or other public services operated by Christian churches (and also, many schools are of Buddhism, but other religions like Islam, Judaism and Eastern Orthodoxy are not common). These schools and hospitals do not require students and patients to share the same religious faith.",
+    "Discussing religion with most of the religious or irreligious people is usually not a problem.",
+    "Contemporary Hong Kong is, for the most part, rather secular in daily life, though you are expected to dress and behave in a respectful manner when visiting places of worship. As in many other parts of Asia, swastikas are used in Hong Kong as a religious symbol for Buddhists, as well as for the Hindu minority, and have no connection with Nazism or anti-Semitism whatsoever.",
+    "When visiting Chinese temples, take off your hat. Avoid pointing at the statues of deities with your index finger. Use your thumb or an up-facing open palm instead.",
+    "It is common for both strangers and acquaintances who are Christian to ask you to come to their church, although offence will not usually be taken if you decline. The major denomination of Christianity is Protestantism and Catholic.",
+    "Some traditional beliefs can be observed everywhere. Many buildings are influenced by the principles of Fengshui which refer to a decoration style that blends the Five Elements (gold, wood, water, fire, earth) together, which will turn out to bring you luck, fortune, better health, good examination results, good relationships, and even a baby boy, according to their believers.",
+    "Some prohibitions may not be noticed if you cannot speak Cantonese.",
+    "Many buildings skip floor numbers with a 4 in them; this includes the 14th and 24th floors (which phonetically mean \"you must die\" and \"you die easily\") and even the entire 40s range (so the 50th floor would be directly above the 39th floor). They love the numbers 18 (you will get rich), 369 (liveliness, longevity, lasting), 28 (easy to get rich), and 168 (get rich forever). This also extends to the licence plate numbers on their cars; 1358 is avoided as it phonetically means \"you will never prosper\", while numbers like 2328 (easy to procreate and prosper) are highly sought after.",
+    "When visiting your friends in Hong Kong, never give them a clock as a gift because \"giving a clock\" (送鍾) phonetically means \"attending one's funeral\" (送終). No pears will be served in a wedding party because \"sharing a pear\" (分梨) sounds like \"separation\" (分離).",
+    "When you give or receive a business card, always do it with both hands and with a slight dip of your head or you may be seen as either disrespectful or ignorant. Welcoming someone should also be done with a slight dip of the head and with a customary firm handshake, but there is no need to bow.",
+    "When the thermometer hits 30 °C, expect to see many local people wearing warm clothing - this is to protect against the harsh air-conditioning often found on public transport and in places like cinemas and shopping malls. This is actually wise, since the extreme change in temperatures can make people feel ill.",
+    "In contrast, when the temperature starts to go under 20 °C, people start wearing very warm clothing to protect themselves from the 'cold'.",
+    "Hong Kong women are known for their fairly conservative dress code, although wearing halter-necks and sleeveless tops is not uncommon and acceptable, while teenagers and young adults can very frequently be seen wearing hot pants or short shorts. Public nudity including topless sunbathing is prohibited, even on the beach.",
+    "The dress code for men, especially tourists, is less conservative than it used to be. Even in 5-star hotels, smart casual is usually acceptable; although you might want to make your own enquiries in advance before dining in those places. Tourists from colder climates sometimes assume that wearing shorts in the tropics is a sensible idea, but hairy knees can look out of place in urban Hong Kong.",
+    "Hong Kong has significant cultural differences from mainland China due to its heritage and the Sino-Hong Kong relationship is a contentious and complicated issue. Some locals consider the mannerisms of mainland Chinese to be crude and uncivilised, and are grateful for what they consider to be the civilising influence of British colonial rule in Hong Kong. Meanwhile, some mainland Chinese criticise Hongkongers for what is perceived as a lack of ethnic solidarity and patriotism, along with arrogance rooted in its history of British colonial rule. Some Hongkongers also feel that China is wiping out Hong Kong's unique culture and attempting to impose Chinese culture on them. Generally speaking, it is best not to get into a discussion about mainland Chinese with local Hong Kong people.",
+    "In the 2020s the controversial National Security Law and other national security legislations were imposed and made advocacy or discussion of certain \"red line\" topics illegal. Discussion on some political subjects can be touchy. Also, political opinions can be polarised. Some locals may be offended if you imply that Hong Kong is/is not part of China. As a general rule, it's best to just stay clear of the topic unless you know your listener well. And generally it's a good idea to use terms like “mainland China” (中國大陸/中國内地/大陸/内地) to avoid irritating anyone.",
+    "Hong Kong people are somewhat free to criticise their government, as long as their criticism does not touch what the government calls \"red line\" issues. High-profile foreign critics are denied entry. National security education is now mandatory in schools and universities. A handful of websites are blocked but there's no widespread internet censorship. The Hong Kong Public Library initiated a campaign to censor and remove deemed subversive books. Media organisations that criticise the government face legal and economic pressure from authorities.",
+    "Local political parties were broadly split between pro-Beijing and pro-democracy camps, with the latter dismantled after the National Security Law. While many desire universal suffrage, a right that Beijing has promised but refused to grant, some also try not to offend the mainland as Hong Kong's prosperity largely depends on further economic integration with China. The differences can also be observed on many topics such as the Tiananmen Massacre in 1989 and democracy in China. In Hong Kong, where information has traditionally been freely circulated and people are well read, political opinions are extremely polarised. Generally, the older generation is split, while the younger generation is overwhelmingly pro-democracy and/or pro-independence.",
+    "A desire for stronger autonomy or even independence has been growing since the Umbrella Protests of 2014 by those increasingly frustrated by Beijing's reluctance to allow democratic reforms. Since the 2019 protests, all pro-independence and almost all pro-democratic lawmakers have been disqualified and expelled from the legislature, with many of them jailed under the National Security Law or fled overseas."
+   ],
+   "talk": [
+    "The official languages of Hong Kong Special Administrative Region are Chinese and English. However, the variety (dialect) is not determined in law.",
+    "Cantonese is the main language spoken by local Chinese residents. The Hong Kong variant is mostly the same as in Guangzhou across the border, but tends to incorporate some English words and slang, which frequently sounds strange to other Cantonese speakers (like \"我唔sure得唔得\", means \"I am not sure if it's okay\"). News broadcasts are in standard Cantonese.",
+    "Like all Chinese languages, Cantonese is a tonal language and not easy for foreigners to master, although learning a few simple greetings will get you acquainted with locals much more easily. Most locals have no idea how to read Romanised Cantonese, so stick to Chinese characters for written communication.",
+    "Hong Kong's Basic Law states that both English and Chinese are the official languages of Hong Kong. The definition of what the Chinese language actually is, however, is not clear and is rather political. People with a strong local identity would say it is the Cantonese language, whereas people with a stronger sense of Chinese nationalism would say it is Standard Chinese (Mandarin), with Cantonese being just a local dialect. In practice, Cantonese remains the dominant language and the medium of instruction in local schools, though Mandarin is making inroads.",
+    "Just one Cantonese word that will go a very long way in and around Hong Kong. Learn this word and you can use it to say please, thank you and excuse me. M̀h'gōi rhymes with boy and should be said with a cheery high tone rising at the end. Give it a go.",
+    "English is a common second language, and is spoken fluently by most white-collar professionals and business people. However, English proficiency tends to be more limited among the average working class person, particularly outside the main tourist areas. While many people can understand written English pretty well, they may not necessarily be comfortable speaking it. Government offices are required by law to provide services in English.",
+    "There are three terrestrial English language TV stations: TVB Pearl, ViuTVsix, and HKIBC. English-language films in cinemas are almost always shown with the original soundtrack and Chinese subtitles, though children's films, especially animations, are often dubbed into Cantonese. English in Hong Kong generally follows British spelling and vocabulary choices.",
+    "English street names are seldom used among local people and taxi drivers. Even a local who speaks English fluently may not know the English name. Before you go anywhere, ask hotel staff to write down the street names using Chinese characters.",
+    "Most locals are not fluent in Mandarin, but can understand it to some degree. Mandarin has been compulsory in all government schools since the handover, and with the huge influx of mainland tourists, people in the tourist industry will often speak Mandarin. Most shops in the main tourist areas, as well as all government offices, will have Mandarin-speaking staff on duty. The use of Mandarin is a touchy issue, and some locals may refuse to speak Mandarin for political reasons. Even locals who speak Mandarin usually have a better command of English. If you don't speak Cantonese, it's generally better to try English first.",
+    "Hong Kong and Taiwan continue to use traditional Chinese characters, and not the simplified Chinese characters used in the mainland. Hong Kong may use simplified form for tourists or in quick hand-writing.",
+    "Some of Hong Kong's older residents may speak other dialects such as Hakka, Teochew and Shanghainese, but they are generally able to speak Cantonese as well. You may also hear other languages among Hong Kong's non-Chinese minorities, but people in these groups generally know English, and often Cantonese as well.",
+    "Hong Kong has a large non-Chinese population. Many South Asians live in Hong Kong. They may speak Hindi, Urdu, Vietnamese, Punjabi, Indonesian, or Thai, et al.",
+    "Hong Kong Sign Language (HKSL, 香港手語) is the language of the deaf community. It is mutually intelligible with Macau Sign Language, and more distantly related to Chinese Sign Language used in the mainland, not mutually intelligible with it."
+   ]
+  },
+  {
+   "name": "Macao",
+   "iso2": "MO",
+   "share": 86,
+   "cldrStatus": "de_facto_official",
+   "url": "https://en.wikivoyage.org/wiki/Macau",
+   "rev": 5445122,
+   "respect": [
+    "Social etiquette in Macau is very similar to neighbouring Hong Kong.",
+    "People in Macau are generally friendly to foreigners (given the fact that Macau had hundreds of years of Portuguese colonial rule, the locals, even the older population are used to living side by side with Westerners). However, do not assume the locals speak English (or Portuguese); a few essential Cantonese phrases are always helpful.",
+    "Politics is in general not as sensitive an issue in Macau as it is in Hong Kong; there is no active Macau independence movement, and most residents have welcomed the \"One Country, Two Systems\" arrangement. Similarly, the use of Mandarin is not as politically charged in Macau as it is in Hong Kong. Unlike in Hong Kong, locals in Macau have largely fully embraced the \"Chinese\" identity.",
+    "Binge-drinking or drunken behavior is not tolerated in Macau.",
+    "Just as in Hong Kong, people meeting for the first time greet each other with a firm handshake. When giving and receiving business cards, be sure to do so with both hands and a slight dip of the head. Giving or receiving a business card with only one hand is regarded to be very rude.",
+    "Contemporary Macau is largely secular in daily life, with religion playing almost no role in people's work or political affiliations. That said, most of the ethnic Chinese majority still follows a mix of Buddhism and traditional Chinese folk religions to some extent. When visiting Chinese temples, basic respect should be shown. For instance, you should not point at the statues of deities using your index finger as it is considered to be very rude; use your thumb or an up-facing open palm instead. However, taking photos is usually allowed and you don't need to ask for permission as long as there isn't a no-photography sign posted.",
+    "As a legacy of Portuguese rule, Roman Catholicism is practised by a significant minority, including most of the ethnic Macanese community, and there are numerous churches catering to them. The Roman Catholic church is allowed to operate freely in Macau.",
+    "The Falun Gong religion is allowed in Macau, and its followers occasionally stage protests against the Chinese government."
+   ],
+   "talk": [
+    "One of the oddities of Macau is that some Cantonese names and words that are pronounced with what in English is a \"W\" sound, and that in Hong Kong are transliterated with a \"W\", are transliterated with a \"V\" instead, such as in Cheoc Van (which in Hong Kong would be Chuk Wan). This can also be seen in the surname Vong (in Hong Kong Wong). No doubt Portuguese pronunciation has had an influence on this choice of transliteration. To complicate things further, this has not been done consistently so there are both Vongs and Wongs in Macau - both written with the same Chinese character.",
+    "Macau's official languages are Cantonese and Portuguese.",
+    "Cantonese is the main language spoken in Macau. The variant of Cantonese spoken in Macau is similar to that of Hong Kong and Guangzhou, but has some unique local slang. Nevertheless, if you are fluent in standard Cantonese, this should not pose too much of a challenge. News broadcasts will be in standard Cantonese.",
+    "Mandarin is becoming more widely spoken, having been compulsory in all government schools since the handover, and is the second most useful language in the territory after Cantonese — most locals are able to comprehend it to some degree, and all government offices are able to provide services in Mandarin. Most people schooled after 1999, as well as staff working at major hotels and tourist attractions, will be reasonably competent in Mandarin. However, many older people have difficulties speaking Mandarin (a prominent example is former Chief Executive Fernando Chui's Cantonese-peppered Mandarin).",
+    "English is spoken by most front-line staff in the tourism industry. Nearly all museums and casinos have some staff with excellent English, as do many hotels, shops and restaurants, especially the up-market ones. However, English proficiency among the general population tends to be somewhat lower than in Hong Kong, though higher than in mainland China. It is useful to keep your hotel's name card for taxi drivers.",
+    "Speakers of Portuguese will not find it very useful when trying to communicate with local residents as only a small minority (about 2.3% of the population) is conversant in it, but it helps a lot in understanding place names and signs. As Portuguese continues to be an official language of the SAR, government offices are required by law to have Portuguese-speaking staff on duty. The Macanese community traditionally spoke a Portuguese-based creole known as patuá, but it is now moribund with only a handful of elderly native speakers left.",
+    "All government signs in Macau are bilingual in traditional Chinese and Portuguese, and many tourist signs are also in English. Under the \"one country two systems\" policy, Macau continues to use traditional Chinese characters and not the simplified Chinese characters used in Mainland China."
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Cantonese phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Cantonese_phrasebook",
+  "rev": 5445750,
+  "pronunciation": [
+   "Like other Chinese languages, Cantonese is written using Chinese characters but employs its own \"unique\" pronunciation for those characters.",
+   "The pronunciations given in this guidebook use the Yale Romanization system. Unlike in Mandarin, there is no widely-used Romanization system for Cantonese, and native speakers almost never learn those that do exist. Since most locals will have no idea how to read Romanized Cantonese, stick to Chinese characters for written communication.",
+   "Unless otherwise indicated, pronunciation between the Cantonese of Hong Kong and Macau is identical to that of Guangzhou.",
+   "Like Mandarin, Cantonese distinguish between aspirated and unaspirated consonants, not unvoiced and voiced as in English, and lacks voiced consonants. Aspirated sounds are pronounced with a distinctive puff of air as they are pronounced in English when at the beginning of a word, while unaspirated sounds are pronounced without the puff, as in English when found in clusters. However, Cantonese lacks the \"tongue rolling\" (pinyin zh, ch, sh, r) initial consonants that are found in Mandarin.",
+   "Unlike Mandarin, Cantonese retains all the final consonants (m, n, ŋ, p, t, and k) of Middle Chinese. The final consonants p, t, and k are unreleased. This means that they are virtually silent and you hear no \"puff of air\" at the end of the syllable.",
+   "Cantonese is a tonal language. This means that the same syllable, pronounced in a different tone, has a different meaning. To complicate this, there may be more than one character pronounced as the same syllable with the same tone. In this case, context usually helps resolve the ambiguity. This may sound daunting, but is in fact is better than say, English, where there are a great deal of words that are spoken identically (eg. their, there, they're) and have nothing but context to help determine which one it is. Cantonese has context and tone to help distinguish words.",
+   "Different variations of the Cantonese language have a different number of tones, from as few as six to as many as ten or more. The larger numbers involve distinctions that modern linguists don't consider tonal, so to get by, you only need to distinguish between the following six tones:",
+   "The tonal pronunciation of Cantonese is by far the most difficult aspect of the often daunting language. The very minor initial difficulty in learning the tones is sometimes more than made up for by simple grammar, and absence of almost all plurals, genders, tenses and other conjugations that make many other world languages seem difficult by comparison."
+  ],
+  "register": [
+   "All Chinese languages, in general, use the same set of characters in formal writing, based on standard Mandarin. A Cantonese speaker and a Mandarin speaker cannot talk to each other, but either can generally read what the other writes. However, there can be significant differences when the \"dialects\" are written in colloquial form. For example in Cantonese as used in Hong Kong, more informal phrasings are used in everyday speech than what would be written. So some extra characters are sometimes used in addition to the common characters to represent the spoken language and other colloquial words. For reading most writing in Cantonese-speaking areas, use the Chinese phrasebook.",
+   "In Cantonese there are some characters which most Chinese speakers will not understand or even be able to guess. For example, 佢 啲 嘢 俾 係 系 means 'he, of, thing, give, to be, at (a place)'. And some words like 士多啤梨 for 'strawberry' are also unfamiliar. However, these words are not used in formal writing and rarely used outside Hong Kong and Macao."
+  ],
+  "phrases": [
+   {
+    "en": "To be or not to be",
+    "t": "係 haih, 唔係 mh'haih",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "To have or not have / there is or is not",
+    "t": "有 yáuh, 冇 móuh",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "To be right or wrong",
+    "t": "啱 āam, 唔啱 mh'āam",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "你好. Néih hóu.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "喂。 Wái.",
+    "pron": null,
+    "note": "only on the telephone",
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "你好吗？/你好嗎？ Néih hóu ma? (formal) / 食饱未？/食飽未？ Sihk báau meih? (colloquial, lit. \"Have you eaten?\")",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "How are you recently?",
+    "t": "你最近点呀？/你最近點呀？ Néih jeui gáhn dím a?",
+    "pron": null,
+    "note": "more popular in daily usage",
+    "section": "Basics"
+   },
+   {
+    "en": "Not bad.",
+    "t": "几好。/幾好。 Géi hóu.",
+    "pron": "No need to say \"thank you\" after answering \"fine\" in Cantonese",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "你叫咩名呀？ Léih giu mē mèhng a?",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name (formal, literally means \"How do I address you\")?",
+    "t": "请问点称呼？/請問點稱呼？ Chíngmahn dím chīngfū?",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "My name is ______.",
+    "t": "我叫______。 Ngóh giu ______.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Nice to meet you.",
+    "t": "幸会。/幸會。 Hahng'wúih.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please.",
+    "t": "请。/請。 Chéng.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you.",
+    "t": "唔该。/唔該。 M̀h'gōi.",
+    "pron": null,
+    "note": "when someone helps you",
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you.",
+    "t": "多谢。/多謝。 Dōjeh.",
+    "pron": null,
+    "note": "when someone gives you a gift",
+    "section": "Basics"
+   },
+   {
+    "en": "You're welcome.",
+    "t": "唔使客气。/唔使客氣。 M̀h'sái haak-hei.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "唔好意思. M̀h'hóu yisi",
+    "pron": null,
+    "note": "getting attention",
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "唔該 or 唔該借借. M̀h'gōi * or * M̀h'gōi jeje.",
+    "pron": null,
+    "note": "to get past",
+    "section": "Basics"
+   },
+   {
+    "en": "Sorry.",
+    "t": "对唔住。/對唔住。 Deui-m̀h-jyuh. (In Hong Kong, it's more common to use the English word \"sorry\" instead)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "再见。/再見。 Joigin. (In Hong Kong, \"bye bye\" is more commonly used instead)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I can't speak Cantonese.",
+    "t": "我唔识讲广东话。/我唔識講廣東話。 Ngóh m̀h'sīk góng Gwóngdōngwá.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me, do you speak English?",
+    "t": "请问你识唔识讲英文呀？/請問你識唔識講英文呀？ Chíngmahn léih sīk-m̀h-sīk góng Yīngmán a?",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Is there someone here who speaks English?",
+    "t": "请问有冇人识讲英文呀？/請問有冇人識講英文呀？ Chíngmahn yáuhmóh yàhn sīk góng Yīngmán a?",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Help!",
+    "t": "救命呀！ Gau mehng ā!",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Look out!",
+    "t": "小心！ Síusām!",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning.",
+    "t": "早晨。 Jóusàhn.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night.",
+    "t": "晚安 Mán ngōn (formal) / 早抖 Jóu táu (colloquial)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand.",
+    "t": "我听唔明。/我聽唔明。 Ngóh tēng m̀h'mìhng. (when listening) / 我睇唔明。/我睇唔明。 Ngóh tái m̀h'mìhng. (when reading)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where is the toilet?",
+    "t": "厕所喺边度？/廁所喺邊度？ Chi só hái bīndouh?",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Leave me alone.",
+    "t": "唔好搞我。 M̀h'hóu gáau ngóh.",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Don't touch me!",
+    "t": "唔好掂我! M̀h'hóu dihm ngóh!",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'll call the police.",
+    "t": "我会叫警察。/我會叫警察。 Ngóh wúih giu gíngchaat. (差佬 chāai lóu is in colloquial speech and this word is not vulgar.)",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Police!",
+    "t": "警察! Gíngchaat! (In Malaysia, the word \"mata\", which means \"eyes\" in Malay, is often used instead.)",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Stop! Thief!",
+    "t": "咪走！贼仔！/咪走！賊仔！...Máih jáu! Chaahkjái!",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Please help me.",
+    "t": "唔该帮我。/唔該幫我。M̀h'gōi bōng ngóh.",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "It's an emergency.",
+    "t": "好紧急。/好緊急。 Hóu gán'gāp.",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm lost.",
+    "t": "我荡失路。/我蕩失路。 Ngóh dohngsāt louh.",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my bag.",
+    "t": "我唔见咗个袋。/我唔見咗個袋。 Ngóh m̀h'gin jó go doih.",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I dropped my wallet.",
+    "t": "我跌咗个银包。/我跌咗個銀包。Ngóh dit jó go ngàhn bāau.",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I don't feel well.",
+    "t": "我唔舒服。 Ngóh m̀h syūfuhk.",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm sick.",
+    "t": "我病咗。 Ngóh behng jó.",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I've been injured.",
+    "t": "我受咗伤。/我受咗傷。 Ngóh sauh jó sēung.",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Please call a doctor.",
+    "t": "唔该帮我叫医生。/唔該幫我叫醫生。 M̀h'gōi bōng ngóh giu yīsāng.",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Can I use your phone?",
+    "t": "可唔可以借部电话用呀？/可唔可以借部電話用呀？ Hó-m̀h-hó'yi je go dihnwáh yuhng a？",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "0",
+    "t": "零 lìhng",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1",
+    "t": "一 yāt",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2",
+    "t": "二 yih (两/兩 léuhng is used before counter words when informal speech)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "3",
+    "t": "三 sāam",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "4",
+    "t": "四 sei",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "5",
+    "t": "五 ńgh",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "6",
+    "t": "六 luhk",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "7",
+    "t": "七 chāt",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "8",
+    "t": "八 baat",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "9",
+    "t": "九 gáu",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10",
+    "t": "十 sahp",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "11",
+    "t": "十一 sahpyāt",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "12",
+    "t": "十二 sahpyih",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "13",
+    "t": "十三 sahpsāam",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "14",
+    "t": "十四 sahpsei",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "15",
+    "t": "十五 sahpńgh",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "16",
+    "t": "十六 sahpluhk",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "17",
+    "t": "十七 sahpchāt",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "18",
+    "t": "十八 sahpbaat",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "19",
+    "t": "十九 sahpgáu",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "20",
+    "t": "二十 yihsahp",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "21",
+    "t": "二十一 yihsahpyāt",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "22",
+    "t": "二十二 yihsahpyih",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "23",
+    "t": "二十三 yihsahpsāam",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "30",
+    "t": "三十 sāamsahp",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "40",
+    "t": "四十 seisahp",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "50",
+    "t": "五十 ńghsahp",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "60",
+    "t": "六十 luhksahp",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "70",
+    "t": "七十 chātsahp",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "80",
+    "t": "八十 baatsahp",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "90",
+    "t": "九十 gáusahp",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100",
+    "t": "一百 yātbaak",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "200",
+    "t": "二百 yihbaak",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "300",
+    "t": "三百 sāambaak",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1000",
+    "t": "一千 yātchīn",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2000",
+    "t": "二千 yihchīn",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10,000",
+    "t": "一万/一萬 yātmaahn",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100,000",
+    "t": "十万/十萬 sahpmaahn",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000",
+    "t": "一百万/一百萬 yātbaakmaahn",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10,000,000",
+    "t": "一千万/一千萬 yātchīnmaahn",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100,000,000",
+    "t": "一亿/一億 yātyīk",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000,000",
+    "t": "十亿/十億 sahpyīk",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10,000,000,000",
+    "t": "一百亿/一百億 yātbaakyīk",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100,000,000,000",
+    "t": "一千亿/一千億 yātchīnyīk",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000,000,000",
+    "t": "一兆 yātsiuh",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "number _____",
+    "t": "_____号/_____號 houh",
+    "pron": null,
+    "note": "train, bus, etc.",
+    "section": "Numbers"
+   },
+   {
+    "en": "half",
+    "t": "半 bun",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "less",
+    "t": "少 síu",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "more",
+    "t": "多 dō",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "now",
+    "t": "而家 yīgā (colloquial) / 现在/現在 yihnjoih (formal)",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "late",
+    "t": "迟/遲 chìh",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "early",
+    "t": "早 jóu",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "morning",
+    "t": "朝早 jīujóu",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "noon",
+    "t": "晏昼/晏晝 ngaanjau",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "afternoon",
+    "t": "下昼/下晝 hahjau / 晏昼/晏晝 ngaanjau",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "night",
+    "t": "夜晚 yeh máahn",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "midnight",
+    "t": "半夜 bun yeh",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "1:00",
+    "t": "一点/一點 yāt dím",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "2:00",
+    "t": "两点/兩點 léuhng dím",
+    "pron": "not 二點",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "2:05",
+    "t": "两点一/兩點一 léuhng dím yāt / 两点踏一/兩點踏一 léuhng dím daahp yāt / 两点五分/兩點五分 léuhng dím ńgh fān",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "2:10",
+    "t": "两点二/兩點二 léuhng dím yih / 两点踏二/兩點踏二 léuhng dím daahp yih / 两点十分/兩點十分 léuhng dím sahp fān",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "2:15",
+    "t": "两点三/兩點三 léuhng dím sāam / 两点踏三/兩點踏三 léuhng dím daahp sāam / 两点五十五/分兩點十五分 léuhng dím sahp ńgh fān",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "2:30",
+    "t": "两点半/兩點半 léuhng dím bun / 两点三十分/兩點三十分 léuhng dím sāam sahp fān",
+    "pron": "not 两点六/兩點六 / 两点踏六/兩點踏六",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "2:45",
+    "t": "两点九/兩點九 léuhng dím gáu / 两点踏九/兩點踏九 léuhng dím daahp gáu / 两点四十五分/兩點四十五分 léuhng dím sei sahp ńgh fān",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "2:50",
+    "t": "两点十/兩點十 léuhng dím sahp / 两点踏十/兩點踏十 léuhng dím daahp sahp / 两点五十分/兩點五十分 léuhng dím ńgh sahp fān",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "2:55",
+    "t": "两点踏十一/兩點踏十一 léuhng dím daahp sahpyāt / 兩點五十五分 léuhng dím ńgh sahp ńgh fān",
+    "pron": "not 两点十一/兩點十一",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "2:57",
+    "t": "两点五十七分/兩點五十七分 léuhng dím ńgh sahp chāt fān",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "3:00",
+    "t": "三点/三點 sāam dím",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "_____ minute",
+    "t": "_____ 分钟/_____ 分鐘 _____ fānjūng",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ hour",
+    "t": "_____ 个钟/_____ 個鐘 _____ gor jūng",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ day",
+    "t": "_____ 日 yaht",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ week",
+    "t": "_____ 个礼拜/_____ 個禮拜 _____ gor láihbaai (colloquial) / _____ 个星期/_____ 個星期 _____ gor sēngkèi (formal)",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ month",
+    "t": "_____ 个月/_____ 個月 _____ gor yuht",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ year",
+    "t": "_____ 年_____ nìhn",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "today",
+    "t": "今日 gām yaht",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "yesterday",
+    "t": "寻日/尋日 chàhm yaht / 琴日 kàhm yaht",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "tomorrow",
+    "t": "听日/聽日 tēngyaht",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "the day before last",
+    "t": "前日 chìhn yaht",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "the day after tomorrow",
+    "t": "後日 hauh yaht",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "this week",
+    "t": "今個禮拜 gām go láihbaai",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "last week",
+    "t": "上個禮拜 seuhng go láihbaai",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "next week",
+    "t": "下個禮拜 hah go láihbaai",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Sunday",
+    "t": "禮拜日 láihbaai yaht / 星期日 sīngkèi yaht",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Monday",
+    "t": "禮拜一 láihbaai yāt / 星期一 sīngkèi yāt",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Tuesday",
+    "t": "禮拜二 láihbaai yih / 星期二 sīngkèi yih",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Wednesday",
+    "t": "禮拜三 láihbaai sāam / 星期三 sīngkèi sāam",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Thursday",
+    "t": "禮拜四 láihbaai sei / 星期四 sīngkèi sei",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Friday",
+    "t": "禮拜五 láihbaai ńgh / 星期五 sīngkèi ńgh",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Saturday",
+    "t": "禮拜六 láihbaai luhk / 星期六 singkèi luhk",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "January",
+    "t": "一月 yāt'yuht",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "February",
+    "t": "二月 yih'yuht",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "March",
+    "t": "三月 sāam'yuht",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "April",
+    "t": "四月 seiyuht",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "May",
+    "t": "五月 ńgh'yuht",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "June",
+    "t": "六月 luhk'yuht",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "July",
+    "t": "七月 chāt'yuht",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "August",
+    "t": "八月 baat'yuht",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "September",
+    "t": "九月 gáuyuht",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "October",
+    "t": "十月 sahpyuht",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "November",
+    "t": "十一月 sahpyāt'yuht",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "December",
+    "t": "十二月 sahpyih'yuht",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "black",
+    "t": "黑色 hāk sīk",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "white",
+    "t": "白色 baahk sīk",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "gray",
+    "t": "灰色 fūi sīk",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "red",
+    "t": "红色/紅色 hùhng sīk",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "blue",
+    "t": "蓝色/藍色 làahm̀ sīk",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "yellow",
+    "t": "黄色/黃色 wòhng sīk",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "green",
+    "t": "绿色/綠色 luhk sīk",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "orange",
+    "t": "橙色 chàahng sīk",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "purple",
+    "t": "紫色 jí sīk",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "brown",
+    "t": "啡色 fē sīk",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "bus",
+    "t": "巴士 bā sí",
+    "pron": null,
+    "note": null,
+    "section": "Bus, train and metro"
+   },
+   {
+    "en": "MTR",
+    "t": "港鐵 góng tit",
+    "pron": null,
+    "note": null,
+    "section": "Bus, train and metro"
+   },
+   {
+    "en": "train",
+    "t": "火車 fó chē",
+    "pron": null,
+    "note": null,
+    "section": "Bus, train and metro"
+   },
+   {
+    "en": "metro / subway",
+    "t": "地鐵 dei tit",
+    "pron": null,
+    "note": null,
+    "section": "Bus, train and metro"
+   },
+   {
+    "en": "tram / streetcar",
+    "t": "電車 dihn chē or 叮叮車 dīng dīng chē",
+    "pron": null,
+    "note": null,
+    "section": "Bus, train and metro"
+   },
+   {
+    "en": "light rail",
+    "t": "輕鐵 hīng tit",
+    "pron": null,
+    "note": null,
+    "section": "Bus, train and metro"
+   },
+   {
+    "en": "high-speed train",
+    "t": "高鐵 gōu tit",
+    "pron": null,
+    "note": null,
+    "section": "Bus, train and metro"
+   },
+   {
+    "en": "How much is a ticket to _____?",
+    "t": "去_____張飛要幾多錢嘎? Heui _____ jēung fēi yiu géidō chín gah?",
+    "pron": null,
+    "note": null,
+    "section": "Bus, train and metro"
+   },
+   {
+    "en": "One ticket to _____, please.",
+    "t": "一張飛去_____, 唔該. Yāt jēung fēi heui _____, m̀h'gōi.",
+    "pron": null,
+    "note": null,
+    "section": "Bus, train and metro"
+   },
+   {
+    "en": "Where does this train/metro/bus go?",
+    "t": "呢 [班火車/班地鐵/架巴士] 去邊度嘎? Nī [bāan fóchē]/[bāan deitit]/[ga bāsí] heui bīndouh gah?",
+    "pron": null,
+    "note": null,
+    "section": "Bus, train and metro"
+   },
+   {
+    "en": "Where is the train/metro/bus to _____?",
+    "t": "去_____ [班火車/班地鐵/架巴士] 喺邊度搭嘎? Heui _____ [bāan fóchē]/[bāan deitit]/[ga bāsí] hái bīndouh daap gah?",
+    "pron": null,
+    "note": null,
+    "section": "Bus, train and metro"
+   },
+   {
+    "en": "Does this train/metro/bus stop in _____?",
+    "t": "呢[班火車/班地鐵/架巴士]停唔停_____嘎? Nī [bāan fóchē]/[bāan deitit]/[ga bāsí] tìhng-m̀h- tìhng _____ gah?",
+    "pron": null,
+    "note": null,
+    "section": "Bus, train and metro"
+   },
+   {
+    "en": "When does the train/metro/bus for _____ leave?",
+    "t": "去_____[班火車/班地鐵/架巴士]幾點走嘎? Heui _____ [bāan fóchē]/[bāan deitit]/[ga bāsí] géidím jáu gah?",
+    "pron": null,
+    "note": null,
+    "section": "Bus, train and metro"
+   },
+   {
+    "en": "When will this train/metro/bus arrive in _____?",
+    "t": "[班火車/班地鐵/架巴士]會幾點去到_____嘎? [Bāan fóchē]/[bāan deitit]/[Ga bāsí] wúih géidím heuidou _____ gah?",
+    "pron": null,
+    "note": null,
+    "section": "Bus, train and metro"
+   },
+   {
+    "en": "How do I get to _____?",
+    "t": "请问你点去_____呀？/請問你點去_____呀？ chéng mahn néih dím heui _____ a?",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "the train station",
+    "t": "火车站/火車站 fóchē jaahm",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "the metro/subway station",
+    "t": "地铁站/地鐵站 deitit jaahm",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "the bus station?",
+    "t": "巴士站 bāsí jaahm",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "the airport?",
+    "t": "机场/機場 gēi chèuhng / 飞机场/飛機場 fēi gēi chèuhng",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "downtown?",
+    "t": "市区/市區 síh'kēui",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "the youth hostel?",
+    "t": "青年旅舍 chīngnìhn léuihséh",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "the _____ hotel?",
+    "t": "_____ 酒店 _____ jáudim",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "the American/Canadian/Australian/British consulate",
+    "t": "美国/加拿大/澳州/英国 领事馆？ / 美國/加拿大/澳州/英國 領事館？ Méihgwok/Gānàhdaaih/Oujāu/Yīng'gwok líhngsihgún",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Where are there a lot of_____?",
+    "t": "边度有好多_____呀？ / 邊度有好多_____呀？ Bīndouh yáuh hóudō _____ a?",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "restaurants",
+    "t": "餐厅/餐廳 chāantēng",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "bars",
+    "t": "酒吧 jáubā",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "sites to see",
+    "t": "景点/景點 gíngdím",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Can you show me on the map?",
+    "t": "可唔可以喺张地图度指俾我睇呀？ / 可唔可以喺張地圖度指俾我睇呀？ Hó-m̀h-hó'yi hái jēung deihtòuh douh jí béi ngóh tái a?",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "street",
+    "t": "街 gāai",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn left.",
+    "t": "转左/轉左 Jyun jó.",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn right.",
+    "t": "转右/轉右 Jyun yauh.",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "left",
+    "t": "左 jó",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "right",
+    "t": "右 yauh",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "straight ahead",
+    "t": "直行 jihk'hàahng",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "towards the _____",
+    "t": "去_____ heui _____",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "past the _____",
+    "t": "过咗_____/過咗_____ gwojó _____",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "before the _____",
+    "t": "_____之前 jīchìhn",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "in front of the _____",
+    "t": "_____前便 _____ chìhn bihn",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "behind the _____",
+    "t": "_____後便 _____ hauh bihn",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Watch for the _____.",
+    "t": "睇住_____. Táijyuh _____.",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "intersection",
+    "t": "十字路口 sahpjihlouh'háu",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "inside",
+    "t": "入便 yahp bihn / 入面 yahp mihn / 里便/裡便 léuih bihn",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "outside",
+    "t": "出便 chēut bihn",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "north",
+    "t": "北面 bākmihn",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "south",
+    "t": "南面 nàahm'mihn",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "east",
+    "t": "东面/東面 dūngmihn",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "west",
+    "t": "西面 sāimihn",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "uphill",
+    "t": "上山 séuhngsāan",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "downhill",
+    "t": "落山 lohksāan",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Taxi!",
+    "t": "的士! Dīksíh!",
+    "pron": null,
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me to _____, please.",
+    "t": "載我去_____, 唔該. Joi ngóh heui _____, m̀h'gōi.",
+    "pron": null,
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "How much does it cost to get to _____?",
+    "t": "去_____要幾多錢嘎? Heui _____ yiu géidō chín gah?",
+    "pron": null,
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me there, please.",
+    "t": "載我去嗰度, 唔該. Joi ngóh heui gódouh, m̀h'gōi",
+    "pron": null,
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Do you have any rooms available?",
+    "t": "你哋有無空房呀? Néihdeih yáuh-móuh hūngfóng a?",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "How much is a room for one person/two people?",
+    "t": "單人房/雙人房 要幾多錢呀? Dāanyàhnfóng/Sēungyàhnfóng yiu géidō chín a?",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Does the room come with _____?",
+    "t": "間房有無_____嘎? Gāan fóng yáuh-móuh _____ gah?",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "bedsheets",
+    "t": "床襟 chòhngkám",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "a bathroom",
+    "t": "浴室 yuhksāt",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "a telephone",
+    "t": "電話 dihnwah",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "a TV",
+    "t": "電視 dihnsih",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "May I see the room first?",
+    "t": "可唔可以睇下間房先呀? Hó-m̀h-hó'yi tái-háh gāan fóng sīn a?",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have anything _____?",
+    "t": "有無間房會_____嘎? Yáuh-móuh gāan fóng húi _____ gah?",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "quieter",
+    "t": "靜啲 jihngdī",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "bigger",
+    "t": "大啲 daaihdī",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "cleaner",
+    "t": "乾淨啲 gōnjehngdī",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "cheaper",
+    "t": "平啲 pèhngdī",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "好, 我要呢間. Hóu, ngóh yiu nī gāan.",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I will stay for _____ night(s).",
+    "t": "我會喺度住_____晚. Ngóh húi háidouh jyuh _____ máahn.",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you suggest another hotel?",
+    "t": "你可唔可以介紹第二間酒店俾我呀? Néih hó-m̀h-hó'yi gaaisiuh daihyih gāan jáudim béi ngóh a?",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have a _____?",
+    "t": "你哋有無_____嘎? Néihdeih yáuh-móuh _____ gah?",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "safe",
+    "t": "夾萬 gaapmaahn",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "lockers",
+    "t": "儲物櫃 chyúhmahtgwaih",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Is breakfast/supper included?",
+    "t": "包唔包 早餐/晚餐 嘎? Bāau-m̀h-bāau jóuchāan/máahnchāan gah?",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "What time is breakfast/supper?",
+    "t": "幾點有 早餐/晚餐 嘎? Géidím yáuh jóuchāan/máahnchāan gah?",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Please clean my room.",
+    "t": "唔該幫我執下間房. M̀h'gōi bōng ngóh jāp-háh gāan fóng.",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you wake me at _____?",
+    "t": "可唔可以_____叫醒我呀? Hó-m̀h-hó'yi _____ giuséng ngóh a?",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I want to check out.",
+    "t": "我想退房. Ngóh séung teuifóng.",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you accept American/Australian/Canadian dollars?",
+    "t": "你哋收唔收 美/澳/加 元嘎? Néihdeih sāu-m̀h-sāu Méih/Ou/Gā yùhn gah?",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept British pounds?",
+    "t": "你哋收唔收英鎊嘎? Néihdeih sāu-m̀h-sāu Yīngbohng gah?",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept credit cards?",
+    "t": "你哋收唔收信用卡嘎? Néihdeih sāu-m̀h-sāu sun-yoong-caht gah?",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change money for me?",
+    "t": "可唔可以幫我唱錢呀? Hó-m̀h-hó'yi bōng ngóh cheung chín a?",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get money changed?",
+    "t": "我可以去邊度唱錢呀? Ngóh hó'yi heui bīndouh cheung chín a?",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change a traveler's check for me?",
+    "t": "可唔可以幫我唱張旅行支票呀? Hó-m̀h-hó'yi bōng ngóh cheung jēung léuih'hàhng jīpiu a?",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get a traveler's check changed?",
+    "t": "我可以去邊度唱張旅行支票呀? Ngóh hó'yi heui bīndouh cheung jēung léuih'hàhng jīpiu a?",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "What is the exchange rate?",
+    "t": "匯率係幾多呀? Wuihléut haih géidō a?",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where is an automatic teller machine (ATM)?",
+    "t": "邊度有櫃員機呀? Bīndouh yáuh gwai'hyùhn'gēi a?",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where is the bank?",
+    "t": "邊度有銀行? Bīndouh yáuh nganhong?",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "pan-fried",
+    "t": "煎 jīn",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "stir-fried or scrambled",
+    "t": "炒 cháau",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "boiled",
+    "t": "煮 jyú",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "deep-fried",
+    "t": "炸 ja",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "simmered",
+    "t": "炆 mān",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "stewed",
+    "t": "燉 dahn",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "baked",
+    "t": "焗 guhk",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "steamed",
+    "t": "蒸 jīng",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "A table for one person/two people, please.",
+    "t": "一張 一人枱/二人枱, 唔該。 Yāt jēung yātyàhntói/yihyàhntói, m̀h'gōi.",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look at the menu, please?",
+    "t": "俾張餐牌我睇, 唔該。 Béi jēung chāanpáai ngóh tái, m̀h'gōi.",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look in the kitchen?",
+    "t": "可唔可以睇吓廚房呀？ Hó-m̀h-hó'yi tái-háh chyùhfóng a?",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a house specialty?",
+    "t": "有乜嘢嘢食出名嘎？ Yáuh mātyéh yéhsihk chēutméng gah?",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a local specialty?",
+    "t": "有無本地嘢食嘎？ Yáuh-móuh búndeih yéhsihk gah?",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I'm a vegetarian.",
+    "t": "我食齋。 Ngóh sihk jāai.",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat pork.",
+    "t": "我唔食豬肉。 Ngóh m̀h'sihk jyū yuhk.",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat beef.",
+    "t": "我唔食牛肉。 Ngóh m̀h sihk ngàuh yuhk.",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I only eat halal food.",
+    "t": "我食清真。 Ngóh sihk chīng jān.",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can you make it \"lite\"r, please?",
+    "t": "做啲清啲嘢食，唔該！",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "fixed-price meal",
+    "t": "套餐 tou chāan",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "à la carte",
+    "t": "跟餐牌 gān chāan páai",
+    "pron": "means \"as on the menu\"",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "breakfast",
+    "t": "早餐 jóu chāan",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "lunch",
+    "t": "午餐 ńgh chāan",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": "下午茶 hah-ńgh-chàh",
+    "pron": null,
+    "note": "meal",
+    "section": "Eating"
+   },
+   {
+    "en": "supper",
+    "t": "晚餐 máahnchāan",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want _____.",
+    "t": "我想要_____. Ngóh séung yiu _____.",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want a dish containing _____.",
+    "t": "我要帶 _____ 嘅嘢食. Ngóh yiu daai _____ ge jè sik. (example: 帶檸檬嘅紅豆冰 red-bean ice with lemon)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "chicken",
+    "t": "雞/鸡 gāi",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "duck",
+    "t": "鴨/鸭 ngaap",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "goose",
+    "t": "鵝/鹅 ngó",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beef",
+    "t": "牛肉 ngàuh yuhk",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "pork",
+    "t": "豬肉/猪肉 jyū yuhk",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "mutton",
+    "t": "羊肉 yèuhng yuhk",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "fish",
+    "t": "魚/鱼 yùh",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "ham",
+    "t": "火腿 fótéui",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "sausage",
+    "t": "香腸 hēungchéuhng",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Chinese sausage",
+    "t": "臘腸/腊肠 laahp chéung",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "cheese",
+    "t": "芝士 jīsí",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "eggs",
+    "t": "蛋 dáan",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salad",
+    "t": "沙律 sāléut",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) vegetables",
+    "t": "(新鮮) 菜 (sānsīn) choi",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) fruit",
+    "t": "(新鮮)生果 (sānsīn) sāang'gwó",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "bread",
+    "t": "麵包/面包 mihnbāau / 羅啲 lòh dī (in Malaysia, from Malay \"roti\")",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "toast",
+    "t": "多士 dōsí (Hong Kong) / 方包 fōng bāau (Guangzhou)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "noodles",
+    "t": "麵/面 mihn",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "cooked rice",
+    "t": "飯/饭 faahn",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "raw rice",
+    "t": "米 máih",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "congee/rice porridge",
+    "t": "粥 jūk",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beans",
+    "t": "豆 dauh",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a glass/cup of _____?",
+    "t": "可唔可以俾杯_____我呀? Hó-m̀h-hó'yi béi būi _____ ngóh a?",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a bottle of _____?",
+    "t": "可唔可以俾樽_____我呀? Hó-m̀h-hó'yi béi jēun _____ ngóh a?",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "coffee",
+    "t": "咖啡 gafē / go bī (in Malaysia, from Malay \"kopi\")",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": "茶 chàh",
+    "pron": null,
+    "note": "drink",
+    "section": "Eating"
+   },
+   {
+    "en": "juice",
+    "t": "果汁 gwójāp",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "bubbly water",
+    "t": "有氣水/有气水 yáuh'hei séui",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "water",
+    "t": "水 séui",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "milk",
+    "t": "奶 náaih",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beer",
+    "t": "啤酒 bējáu",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "red/white wine",
+    "t": "紅/红 / 白 酒 hùhng/baahk jáu",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have some _____?",
+    "t": "可唔可以俾啲_____我呀? Hó-m̀h-hó'yi béi dī _____ ngóh a?",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salt",
+    "t": "鹽/盐 yìhm",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "pepper",
+    "t": "胡椒粉 wùhjīufán",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "sugar",
+    "t": "糖 tòhng",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "soy sauce",
+    "t": "豉油 sihyàuh",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "oyster sauce",
+    "t": "蠔油/蚝油 hòuh yàuh",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "butter",
+    "t": "牛油 ngàuhyàuh",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Excuse me, waiter?",
+    "t": "侍應唔該. Sihying m̀h'gōi.",
+    "pron": null,
+    "note": "getting attention of server",
+    "section": "Eating"
+   },
+   {
+    "en": "I'm finished.",
+    "t": "食完嘅喇. Sihkyùhn gela.",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "delicious",
+    "t": "好食 hóusihk",
+    "pron": null,
+    "note": "eating",
+    "section": "Eating"
+   },
+   {
+    "en": "delicious",
+    "t": "好飲/好饮 hóuyám",
+    "pron": null,
+    "note": "drinking",
+    "section": "Eating"
+   },
+   {
+    "en": "Please clear the plates.",
+    "t": "唔該幫我清下張枱. M̀h' gōi bōng ngóh chīng-háh jēung tói.",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "The check, please.",
+    "t": "唔該, 埋單。/唔该, 埋单。 M̀h'gōi, màaihdāan.",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Do you serve alcohol?",
+    "t": "你哋有無酒飲嘎? Néihdeih yáuh-móuh jáu yám gah?",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Is there table service?",
+    "t": "有無侍應埋枱嘎? Yáuh-móuh sihying màai tói gah?",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A beer/two beers, please.",
+    "t": "一/兩杯 啤酒, 唔該. Yāt/léuhng būi bējáu, m̀h'gōi.",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A glass of red/white wine, please.",
+    "t": "一杯 紅/白 酒, 唔該. Yāt būi hùhng/baahk jáu, m̀h'gōi.",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A pint, please.",
+    "t": "一 pint, 唔該. Yāt pint, m̀h'gōi.",
+    "pron": "\"品脫 bán'tyut\" is the corresponding word for \"pint\", but no one will use it in bars.",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A bottle, please.",
+    "t": "一樽, 唔該. Yāt jēun, m̀h'gōi.",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "_____ (hard liquor) and _____ (mixer), please.",
+    "t": "_____同_____, 唔該. _____ tùhng _____, m̀h'gōi.",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "whiskey",
+    "t": "威士忌 wāisigéi",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "vodka",
+    "t": "伏特加 fuhkdahkgā",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "rum",
+    "t": "冧酒 lāmjáu",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "water",
+    "t": "水 séui",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "club soda",
+    "t": "梳打水 sōdá séui",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "tonic water",
+    "t": "湯力水 tōnglihk séui",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "orange juice",
+    "t": "橙汁 cháangjāp",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Coke",
+    "t": "可樂 hólohk",
+    "pron": null,
+    "note": "soda",
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have any bar snacks?",
+    "t": "你哋有無小食嘎? Néihdeih yáuh-móuh síusihk gah?",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "One more (cup/bottle), please.",
+    "t": "要多一 杯/樽, 唔該. Yiu dō yāt būi/jēun, m̀h'gōi.",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "When is closing time?",
+    "t": "幾點柵門嘎? Géidím sāanmùhn gaa?",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Cheers!",
+    "t": "飲杯! Yámbūi! (Hong Kong & Guangzhou) / 飲勝! yám sing (Malaysia & Singapore)",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have this in my size?",
+    "t": "呢件有無我個碼呀? Nī gihn yáuh-móuh ngóh go má a?",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "How much?",
+    "t": "幾多錢呀? Géidō chín a? / 幾錢呀 Géi chín a?",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "That's too expensive.",
+    "t": "太貴啦. Taai gwai la.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Would you take _____?",
+    "t": "收唔收_____嘎? Sāu-m̀h-sāu _____ gah?",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "expensive",
+    "t": "貴 gwai",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "cheap",
+    "t": "平 pèhng",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I can't afford it.",
+    "t": "我俾唔起. Ngóh béi m̀h héi.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I don't want it.",
+    "t": "我唔要. Ngóh m̀h yiu.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "You're cheating me.",
+    "t": "你呃緊我嘅. Néih āk gán ngóh gé.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I'm not interested.",
+    "t": "我無興趣. Ngóh móuh hing cheui.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "好, 我要呢件. Hóu, ngóh yiu nī gihn.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Can I have a bag?",
+    "t": "可唔可以俾個袋我呀? Hó-m̀h-hó'yi béi go dói ngóh a?",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Do you ship (overseas)?",
+    "t": "你哋送唔送貨(去外國)嘎? Néihdeih sung-m̀h-sung fo (heui ngoihgwok) gah?",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I need...",
+    "t": "我要... Ngóh yiu...",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...toothpaste.",
+    "t": "...牙膏. ngàh gōu.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a toothbrush.",
+    "t": "...牙刷. ngàh chaat.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...tampons.",
+    "t": "...衛生巾. waihsāng'gān.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...soap.",
+    "t": "...番挸. fāan'gáan.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...shampoo.",
+    "t": "...洗頭水. sái'tàuhséui.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...pain reliever.",
+    "t": "...止痛藥. jí'tung yeuhk.",
+    "pron": null,
+    "note": "e.g., aspirin or ibuprofen",
+    "section": "Shopping"
+   },
+   {
+    "en": "...cold medicine.",
+    "t": "...感冒藥. gám'mouh yeuhk.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...stomach medicine.",
+    "t": "...胃藥. waih yeuhk.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a razor.",
+    "t": "...剃鬚刀. taisōudōu.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an umbrella.",
+    "t": "...遮. jē.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...sunblock lotion.",
+    "t": "...太陽油. taaiyèuhngyàuh.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a postcard.",
+    "t": "...名信片. mìhngseunpín.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...postage stamps.",
+    "t": "...郵票. yàuhpiu.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...batteries.",
+    "t": "...電池. dihnchìh.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...writing paper.",
+    "t": "...信紙. seunjí.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a pen.",
+    "t": "...筆. bāt.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a pencil.",
+    "t": "...鉛筆. yùnbāt.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...mobile phone.",
+    "t": "... 手提電話. sáutài dihnwah.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language books.",
+    "t": "...英文書. Yīngmàhn syū.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language magazines.",
+    "t": "...英文雜誌. Yīngmàhn jaahpji.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-language newspaper.",
+    "t": "...英文報紙. Yīngmàhn boují.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-English dictionary.",
+    "t": "...英英字典. Yīngyīng jihdín.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I want to rent a car.",
+    "t": "我想租車. Ngóh séung jōu chē.",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Can I get insurance?",
+    "t": "邊度可以買保險嘎? Bīndouh hó'yi máaih bóu hím gah?",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "stop",
+    "t": "停 tìhng",
+    "pron": null,
+    "note": "on a street sign",
+    "section": "Driving"
+   },
+   {
+    "en": "one way",
+    "t": "單程路 dāanchìhnglouh",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "yield",
+    "t": "讓 yeuhng",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "no parking",
+    "t": "不准泊車 bātjéun paakchē",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "speed limit",
+    "t": "速度限制 chūkdouh haahnjai",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "gas (petrol) station",
+    "t": "油站 yàuhjaahm",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "petrol",
+    "t": "汽油 heiyàuh",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "diesel",
+    "t": "柴油 chàaihyàuh",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "I haven't done anything wrong.",
+    "t": "我無做錯野. Ngóh móuh jouh cho yéh.",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "It was a misunderstanding.",
+    "t": "件事係誤會. Ginh sih haih ngh-wuih.",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I am not guilty",
+    "t": "我係冤枉㗎！ngóh hai yūn wong gaa!",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Where are you taking me?",
+    "t": "你帶我去邊? Néih daai ngóh heui bīn.",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Am I under arrest?",
+    "t": "我係唔係俾人拉左呀? Ngóh haih-m̀-haih béi yàhn lāai jó a?",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I am an American/Australian/British/Canadian citizen.",
+    "t": "我係 美國/澳州/英國/加拿大 公民. Ngóh haih Méihgwok/Oujāu/Yīng'gwok/Gānàhdaaih gūngmàhn.",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to the American/Australian/British/Canadian embassy/consulate.",
+    "t": "我要搵 美國/澳州/英國/加拿大 大使館/領事館. Ngóh yiu wán Méihgwok/Oujāu/Yīng'gwok/Gānàhdaaih daaihsigún/líhngsihgún.",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to a lawyer.",
+    "t": "我要搵律師. Ngóh yiu wán leuht sī.",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Can I just pay a fine now?",
+    "t": "可唔可以就咁罰錢呀? Hó-m̀h-hó-yi jauh gám faht chín ya?",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

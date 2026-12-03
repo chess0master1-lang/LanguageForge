@@ -1,0 +1,61 @@
+{
+ "id": "ny",
+ "name": "Chichewa",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "ny",
+ "countries": [
+  {
+   "name": "Malawi",
+   "iso2": "MW",
+   "share": 63,
+   "cldrStatus": "official",
+   "url": "https://en.wikivoyage.org/wiki/Malawi",
+   "rev": 5430993,
+   "respect": [
+    "Malawi has both patriarchal and matriarchal ethnicities and cultures. In the cities, men tend to be more respected than women, but the reverse might be true in the rural villages depending on ethnicity. Whites tend to be well-respected, a holdover from colonial times, but this is largely a Malawian's way of being courteous. Accept their hospitality. They are an exceptionally friendly people.",
+    "Malawians, especially those from very rural areas where they don't see many whites, can be quite curious when they do come upon a white traveller. To a Western mindset, this might be interpreted as unnecessarily staring at you or talking about you in front of you. Be prepared to be greeted by kids yelling mzungu, mzungu! and to answer lots of questions about yourself. Even relatively mundane items like mechanical pencils can draw a crowd of onlookers.",
+    "Malawians are in general extremely courteous, and a part of that courtesy is shaking hands, speaking softly, and referring to travellers and others with respect. Malawians avoid rudeness. It is common for Malawi men to hold hands when they've gathered together to chat, and this shouldn't be given a sexual interpretation when it is encountered.",
+    "Culturally, women should not wear shorts or mini-skirts, especially when travelling outside the lodge or camp. A woman in shorts or a short skirt is considered to be provocative, as well as rude. Many female visitors wear wraps that are available in the stores and markets of major cities. These are generally made of bright, colored patterns and can be extremely attractive. Low-cut tops on women, while discouraged, are not nearly as provocative. Men in the cities tend to wear slacks and not shorts, as shorts are generally worn only by school-age children, so when a man wears shorts it can be viewed by Malawians as rather silly.",
+    "Finally, when meeting a Malawian — even to ask a question — you should always say hello and ask how they are. Properly greeting a Malawian is very important. They are uncomfortable with the Western notion of simply \"getting to the point.\" Courtesy is a must, at all times, because not to be courteous is to show disrespect."
+   ],
+   "talk": [
+    "The only official language of Malawi is English. There is no official declared national language of the country, but instead, there are regional languages that are used widely which are Chichewa and Chitumbuka. English is widely spoken in urban areas and by the well-educated upper class, though outside of that, a few words in Chichewa and Chitumbuka will go a long way. Chichewa and Chitumbuka are the first languages of the majority of the population, and knowing both the languages will get you by in most of Malawi though in some very remote areas, learning the local tongue might be essential. Locals always appreciate any attempts by foreigners to speak Chichewa and Chitumbuka, and learning at least a few basic greetings would do well to ingratiate yourself to the locals. Chitumbuka is the first and second language for many people in the north of the country as well as central region of the country. Chiyao is spoken by the Yao people who live mostly in the Mangochi District. A multi-cultural country, Malawi has over a dozen indigenous ethnic groups, each with its own distinct language. However, even in those areas, many younger people will be multilingual in the local language with Chichewa and Chitumbuka."
+   ]
+  },
+  {
+   "name": "Zambia",
+   "iso2": "ZM",
+   "share": 19,
+   "cldrStatus": null,
+   "url": "https://en.wikivoyage.org/wiki/Zambia",
+   "rev": 5433271,
+   "respect": [
+    "Zambians follow a strict patriarchal society – men are afforded more respect than women, and older men are respected more than younger men. However, you might find that a white person, of either gender and any age, is granted the most respect of all. A holdover from colonial times, this might make a traveller uncomfortable, but this is largely a Zambian's way of being courteous. Accept their hospitality.",
+    "Zambians are a curious people. To a Western mindset, this might be interpreted as unnecessarily staring at you or talking about you in front of you. Be prepared to be greeted by kids yelling mzungu, mzungu! (literally, white man) and answer lots of questions about yourself.",
+    "Zambians love to shake hands, and you should oblige them. However, Zambians often like to hold hands for the duration of a conversation. This should not be interpreted as anything sexual; they are merely trying to \"connect\" with you. If you feel uncomfortable, simply pull your hand away. If you wish to be courteous or show respect then holding your right wrist or elbow with your left hand as you shake is acceptable. Do not expect a firm handshake as this is considered aggressive, likewise do not be too firm in yours.",
+    "Eye contact is also considered aggressive and disrespectful, you can make eye contact but do not hold it, slide your eyes away, but do not face away.",
+    "Women should not wear shorts or mini-skirts, especially as they travel away from Lusaka – thighs, to Zambian men, are huge turn-ons. Low-cut tops, while discouraged, are not nearly as provocative.",
+    "Pointing with the index finger should not be done, it is considered vulgar.",
+    "Finally, when meeting a Zambian – even to ask a question – you should always say hello and ask how they are. Properly greeting a Zambian is very important. They are uncomfortable with the Western notion of simply \"getting to the point.\" Enquiries about children are generally welcome and are a good way to break the ice."
+   ],
+   "talk": [
+    "Thanks to its former colonial status, English is Zambia's official language and the language most often spoken in schools, on the radio, in government offices, etc. However, there are over 70 different Bantu languages (including dialects) spoken throughout the country, the most important of which are:",
+    "Bemba, spoken in the Copperbelt and the north;",
+    "Nyanja, spoken in Lusaka;",
+    "Tumbuka, spoken in the Muchinga and Eastern provinces;",
+    "Tonga, spoken in the south and Livingstone;",
+    "Lozi, which spoken in Western province; and",
+    "Chewa, spoken in parts of Eastern Province",
+    "Lunda and Kaonde, which are spoken in Northwestern Province.",
+    "Many urban Zambians will speak at least passable English. As you move into the rural areas, though, expect communication to become more difficult. Nevertheless, do not be surprised to find a rural Zambian who speaks flawless English.",
+    "The most important thing to remember when speaking to Zambians is to greet them. When you first approach a Zambian, always begin by asking, \"How are you?\" even if you do not care. They will consider you very respectful. Sport, especially football (soccer) is a very good conversation topic with men; church is a good topic with either gender.",
+    "Wherever you happen to be in Zambia, it is a good idea to learn the local way of exchanging greetings, asking for something politely, and thanking someone. These simple phrases will help make life easier."
+   ]
+  }
+ ],
+ "phrasebook": null,
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

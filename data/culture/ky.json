@@ -1,0 +1,282 @@
+{
+ "id": "ky",
+ "name": "Kyrgyz",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "ky",
+ "countries": [
+  {
+   "name": "Kyrgyzstan",
+   "iso2": "KG",
+   "share": 48,
+   "cldrStatus": "official",
+   "url": "https://en.wikivoyage.org/wiki/Kyrgyzstan",
+   "rev": 5430280,
+   "respect": [
+    "Western norms of respect are standard. Though nominally a Muslim country the Kyrgyz people are highly westernized. No special dress codes are in effect. Although standards of dress in Bishkek are Western and often revealing, in the south of the country women should dress more conservatively or risk attracting unwanted male attention. Evenings can be charged as alcohol intoxication can be quite prevalent at this time. Proceed with caution."
+   ],
+   "talk": [
+    "The official languages of Kyrgyzstan are Russian and Kyrgyz, which is closely related to Uzbek, Kazakh, and Turkish. Kyrgyz is more common in rural areas whereas Russian is the urban language of choice, and it's not uncommon to meet ethnic Kyrgyz people in Bishkek who cannot speak Kyrgyz. English, while becoming more popular, is still rarely spoken, so in order to effectively communicate one must at the very least learn a few basic words (yes, no, please, thank you, etc.) in Russian or Kyrgyz, depending on the location. If you are lost completely, try to ask young people, especially students.",
+    "Like most of the rest of the former Soviet Union, Kyrgyzstan uses the Cyrillic alphabet, which can present a problem for Western travellers. However, the characters are not too hard to learn and once that is done you'll find that many of the words are familiar. For example, \"ресторан\" transliterated into the Latin alphabet is \"restoran,\" which means \"restaurant.\" But be careful as Cyrillic is used for Kyrgyz as well as Russian.",
+    "One interesting minority language is Dungan. A Chinese dialect influenced by Turkic languages and Russian, it is spoken by the descendants of Muslim Chinese (Hui) rebels who fled from the Qing China to the Russian Empire in the late 1870s, after the defeat of the Muslim rebellion. Kyrgyzstan's Dungans live in a few villages, and are also active in commerce and restaurant business throughout the country. The Dungan language has an official writing system based on the Cyrillic alphabet (instead of using Chinese characters), but, in practice, is written fairly rarely."
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Kyrgyz phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Kyrgyz_phrasebook",
+  "rev": 5207082,
+  "pronunciation": [],
+  "register": [],
+  "phrases": [
+   {
+    "en": "Hello.",
+    "t": "Salamatsyzby. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "Salam. ()",
+    "pron": null,
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "Kandaisiz?",
+    "pron": "?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Fine, thank you.",
+    "t": "Jakshuh, rakhmat. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "Atyngyz kim?",
+    "pron": "?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "My name is ______.",
+    "t": "Menim atem______.",
+    "pron": "_____.",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Nice to meet you.",
+    "t": "Siz menen tanyshkanyma kubanychtumun. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please.",
+    "t": "Suranych/Otunuch. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you.",
+    "t": "Rakhmat. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "You're welcome.",
+    "t": "Echteke emes. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes.",
+    "t": "Ooba. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No.",
+    "t": "Jok. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Ozor dilerem. ()",
+    "pron": null,
+    "note": "getting attention",
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Kecheraysis. ()",
+    "pron": null,
+    "note": "begging pardon",
+    "section": "Basics"
+   },
+   {
+    "en": "I'm sorry.",
+    "t": "Korushkoncho. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "Jakshuh Kalgula. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Help!",
+    "t": "Jardam Bergulay!",
+    "pron": "!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning.",
+    "t": "Kutmanduu tangyngyz menen. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good evening.",
+    "t": "Kutmanduu kechingiz menen. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand.",
+    "t": "Men tushunbaym. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where is the toilet?",
+    "t": "Tualet kaida?",
+    "pron": "?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "one",
+    "t": "бир (bir)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "two",
+    "t": "Eki",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "three",
+    "t": "ooch",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "four",
+    "t": "turt",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "five",
+    "t": "Besh",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "six",
+    "t": "Altuh",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "seven",
+    "t": "жети (..jeti.)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "eight",
+    "t": "сегиз (segiz)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "nine",
+    "t": "toguz",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "ten",
+    "t": "On",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "twenty",
+    "t": "jyirma",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "Money",
+    "t": "Ackcha",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Worth/Price",
+    "t": "Baa",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Pay",
+    "t": "To'lo'",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

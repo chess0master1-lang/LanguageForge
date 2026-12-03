@@ -1,0 +1,2749 @@
+{
+ "id": "apc-lb",
+ "name": "Lebanese Arabic",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "apc",
+ "countries": [
+  {
+   "name": "Lebanon",
+   "iso2": "LB",
+   "share": 100,
+   "cldrStatus": null,
+   "url": "https://en.wikivoyage.org/wiki/Lebanon",
+   "rev": 5440499,
+   "respect": [
+    "Lebanon is a country of many different religious sects, so it is wise to respect the religious differences of the Lebanese population. It is recommended to wear modest clothing when visiting religious sites (churches, mosques, etc.) and when visiting rural towns and villages. Sectarian attitudes, although widespread during the war, have largely decreased, especially in the wake of the recent financial crisis, which has seen large sectors of Lebanese society come together in unity. However it has not fully disappeared in areas such as the South.",
+    "Even in Beirut, some areas (notably the Shi’a-majority southern suburbs) are more conservative than others, thus visitors should bear that in mind when exploring the city. Overall, however, clothing considered 'western' is largely acceptable, with a large number of Lebanese women not wearing hijab in stark contrast to neighbouring Syria, and with a huge cosmetics, plastic surgery, and beauty industry. But to hedge your bets, keep your dress generally modest. Bear in mind, however, that as open and western as Beirut is, this is not Europe; \"topless\" at any beach, whether private or public, is not recommended at all.",
+    "In Tripoli, especially in the old city, it is recommended that women dress conservatively. The same applies on most traditional \"souks\" in the country. In general, Lebanese are accustomed to different lifestyles and some do not take offense easily, especially with matters related to dress. The Lebanese are people accustomed to diversity and are therefore quicker to accept different lifestyles, though not all Lebanese are so open-minded.",
+    "The Lebanese are indirect communicators. They are tempered by the need to save face and they will avoid saying anything that could be construed as critical, judgmental, or offensive. This said, the Lebanese value transparency and openness and they take words at face value.",
+    "The Lebanese value sincerity and openness. Expect a Lebanese person to do exactly what they say they will do. To them, their word is their bond. Don't say something if you don't mean it. Don't say \"next time\" if there isn't going to be a \"next time\".",
+    "The Lebanese respect their elders. You are expected to act politely around someone older than you, and it would be seen as rude if you attempt to challenge someone older than you.",
+    "Never beckon a Lebanese person directly, even if they have done something wrong in your opinion. The Lebanese are quite sensitive to being beckoned directly, and it is considered very rude manners.",
+    "If a Lebanese person asks you for a favour, try to follow through with it. It's completely normal for the Lebanese to try to help each other out as much as possible. Being reluctant to accept favours is considered extremely rude.",
+    "Lebanon has been facing a large-scale, multi-dimensional economic crisis since 2019, resulting in the majority of citizens losing their life savings due to banks' refusal to allow withdrawals. Furthermore, a failed \"Revolution\" (Thawra) in October 2019 has caused the country to unite against the government.",
+    "Discussing politics is not a social faux pas; in fact, the Lebanese may delight you with conversations about how hapless their government is."
+   ],
+   "talk": [
+    "The official and national language of Lebanon is Arabic. The local vernacular is Lebanese Arabic, which is closely related to the Arabic spoken in Syria, Jordan, among Israeli Arabs, and in Palestine.",
+    "Know that Modern Standard Arabic is rarely spoken in everyday conversations, and among younger Lebanese it may not be even understood. However, most Lebanese people have knowledge in MSA, so if you wish to improve your Arabic skills, you shouldn't have any problems. You're not expected to know the local dialect, which makes use of code-switching between Arabic, French and English and uses the Latin alphabet, but if you make an attempt to learn a few words of the local vernacular, you will impress the locals!",
+    "French is widely spoken, a reminder of the country's colonial heritage. Note that older Lebanese people know more of French than English, and it is often used in schooling and popular culture in Lebanon. A Francophone shouldn’t have trouble using French in Lebanon.",
+    "English is widely spoken by the younger generation, especially in major cities such as Beirut where it is also a major foreign language.",
+    "Street and place signs are in both Arabic (first) and French (second)."
+   ]
+  },
+  {
+   "name": "Palestine",
+   "iso2": "PS",
+   "share": 87,
+   "cldrStatus": null,
+   "url": "https://en.wikivoyage.org/wiki/Palestinian_territories",
+   "rev": 5347700,
+   "respect": [
+    "Because of the association of Jewish symbols with the Israeli occupation (Israeli military equipment often prominently features a menorah or the Star of David), wearing or displaying such symbols, which the Palestinians see as hostile, is not going to win you any friends. Women should dress conservatively and men should also avoid shorts.",
+    "That said, most Palestinians are religiously tolerant, and the Christian minority for the most part lives peacefully with their Muslim neighbours. It is common for Christians to have Muslim friends and vice versa. Like other Middle Eastern people, Palestinians have a tradition of hospitality, and will do their best to make you feel welcome as a visitor."
+   ],
+   "talk": [
+    "The main language of communication is the Palestinian variety of Arabic. Many people will also be familiar with standard Arabic and/or the Egyptian variety of Arabic as both are widely used in media throughout the Middle East."
+   ]
+  },
+  {
+   "name": "Syria",
+   "iso2": "SY",
+   "share": 85,
+   "cldrStatus": null,
+   "url": "https://en.wikivoyage.org/wiki/Syria",
+   "rev": 5438920,
+   "respect": [
+    "Syria is a majority Muslim country with long-established Christian, Jewish and Yazidi minorities. However, the Jewish community is down to only a handful of individuals in Damascus, with the vast majority having immigrated to Israel. Historically, religious groups lived in harmony, and religion was primarily considered personal. It was inappropriate to ask someone about their faith unless you knew them well. However, this has changed since the start of the Syrian Civil War.",
+    "Syrians are indirect communicators. They are tempered by the need to save face and they will avoid saying anything that could be construed as critical, judgmental, or offensive.",
+    "Syrians often ask people personal questions. Some of the questions they may ask may be too personal in other parts of the world. Try not to be fazed or bothered by this because Syrians aren't trying to interrogate or corner you; this is how people get to know each other.",
+    "Syrians tend to be affectionate to children. In Syria, it's perfectly normal for both men and women to interact with a stranger's child.",
+    "Syrians tend to speak loudly in groups. They also use aggressive body language and raise their voices in conversations; to most visitors, this implies that Syrians are an argumentative bunch, but Syrians tend to use emotions to convey interest in a conversation. What may seem like a shouting match in public may actually be a simple, friendly discussion!",
+    "Never beckon a Syrian person directly, even if they have done something wrong in your opinion. Syrians are quite sensitive to being beckoned directly, and it is considered very rude manners.",
+    "Don't comment people's English skills. Many Syrians can speak English, usually as a second language. Making condescending statements such as \"You speak very good English\" is extremely rude.",
+    "Do not swear or use obscenities in the presence of women.",
+    "Do not tell dirty jokes. As is the case throughout the Arab world, such humor is not appreciated in Syria.",
+    "It's common for Syrians to turn up to a place unannounced. When this happens, stop what you are doing and attend to your guests.",
+    "Never show the soles of your feet to others. This is considered very disrespectful, unless you are in the company of friends.",
+    "Don't spit in public or in the direction of others, even when obviously done without malice. It is extremely rude.",
+    "In some areas, male and female visitors can wear whatever attire they would normally wear in their home countries. Contrary to what some Westerners may believe, it is possible for women to wear T-shirts and it is not necessary to wear long-sleeved tops unless visiting a religious site. Head covers are recommended when visiting Muslim religious sites. Dress as you would normally dress in the West to visit Christian religious sites, avoid wearing shorts at churches. Many local women dress in Western attire, especially in Christian neighbourhoods. Shorts are common for both men and women. Be mindful of your environment, in some areas it is wise to dress in more modest clothing.",
+    "Women who wish to attract less attention should wear shirts that reach the elbow, and have no revealing cleavage. T-shirts and jeans are acceptable attire in Damascus.",
+    "If you are of European ancestry, most Syrians assume that you are a practising Christian. Most Syrians will also be puzzled by a suggestion that you are an atheist, due to the strong influence religion has in Syrian social and cultural life. The coastal areas are much more progressive when dealing with religion and the same applies to areas of Damascus most frequented by Western tourists such as Bab Tuma, the Christian Quarter. The further you travel east, the more conservative people are. In order to avoid any protracted philosophical discussions, it is best to avoid identifying as an atheist or non practising Christian.",
+    "Avoid talking about Israel. Israel's occupation of the Golan Heights is considered illegal by the vast majority of Syrians, and many Syrians express negative sentiments toward Israel because of its occupation of Arab territories and ongoing deadly attacks on Palestinians and other Arabs and Muslims. Unless you have a heart for prolonged discussions, avoid debates on Israel.",
+    "Be cautious when talking about politics or the civil war. A political comment heard by the wrong person can land you in hot water – the armed factions may have strong views on the issues. Millions of Syrians have fled their country, and some have lost their loved ones in the war. Offer sympathy when the opportunity arises; Syrians will appreciate the gesture."
+   ],
+   "talk": [
+    "Arabic is the official language. It is always a good idea to know some words (\"hello,\" \"thank you,\" etc.). A surprising number of people speak at least (very) rudimentary English. Learning basic numbers in Arabic to negotiate taxi fares would be worth your while.",
+    "Personnel working with foreign tourists (like tourist hotels, restaurants, tour guides, etc.) generally communicate reasonably well in English.",
+    "Educated senior citizens usually speak French, a legacy of French colonial rule in Syria.",
+    "Syria is also a multi-ethnic country, so in some areas, you might hear other languages such as Kurdish, Armenian and Aramaic.",
+    "Due to the general lack of ability by the public to communicate in English beyond basic phrases, Syria is a great place to force yourself to learn Arabic through immersion, should you wish to improve your Arabic skill."
+   ]
+  },
+  {
+   "name": "Jordan",
+   "iso2": "JO",
+   "share": 66,
+   "cldrStatus": null,
+   "url": "https://en.wikivoyage.org/wiki/Jordan",
+   "rev": 5435230,
+   "respect": [
+    "Jordan is a majority-Muslim country with a large Christian minority. It is one of the most liberal nations in the region and very hospitable to tourists, and locals will be happy to help you if asked.",
+    "Women may wear regular clothing without harassment in any part of Jordan. Western fashions are popular among young Jordanian women. However, modest clothing should be worn in religious and old historical sites.",
+    "Jordanians understand that visitors are usually not aware of Jordanian culture and customs, and will be tolerant of most cultural blunders. However, some blunders will be met with universal disapproval.",
+    "The Jordanian royal family is highly popular and enjoys strong support. They are protected by lese-majesté laws; therefore, it is illegal to publicly criticise, shame, or insult them. This being said, the monarchy has a rather forgiving approach to those convicted of lese-majesté.",
+    "Avoid discussing Israel. Like their counterparts in the Arab world, many Jordanians express feelings of hatred, anger, and bitterness towards Israel. Jordan has a large Palestinian population, many of whom are refugees.",
+    "Although Islam is the dominant religion, Jordan is, to a large and significant extent, tolerant of other faiths. You won't offend a Jordanian by discussing religion; it's a popular conversational topic. You should, however, bear the following in mind during your stay:",
+    "During Ramadan, you should avoid smoking, drinking, eating, or chewing in public.",
+    "Try not to discuss religion from an agnostic or atheistic point of view; even highly educated Jordanians may be puzzled by the suggestion that you might not believe in God.",
+    "Religious conversion is highly controversial in Jordan. Jordanian Muslims who have converted to other faiths are ostracised by society.",
+    "The use of illicit substances is a very taboo topic in Jordan. Cannabis, in all forms, is illegal. Your guide may tolerate you talking about it, but it will definitely make them uncomfortable.",
+    "Alcohol is tolerated, but only in a relatively small number of bars/restaurants. If you order beer, it will be non-alcoholic beer unless you're at a specific restaurant that serves alcohol. Don't talk about getting intoxicated in public.",
+    "Cigarettes are everywhere in Jordan. It's a place where there are still \"smoking\" and \"non-smoking\" areas in restaurants.",
+    "Shisha (flavored tobacco) is extremely common and a common pastime in Jordan. Visiting a shisha lounge with friends can be a fun experience.",
+    "Taking a photo of a landmark or vista is generally okay, even if (relatively) far away people are in it, but do not photograph people without asking their permission. Photographing women in particular can result in harassment by police. Do not photograph police under any circumstances.",
+    "Ramadan is the 9th and holiest month in the Islamic calendar and lasts 29–30 days. Muslims fast every day for its duration and most restaurants will be closed until the fast breaks at dusk. Nothing (including water and cigarettes) is supposed to pass through the lips from dawn to sunset. Non-Muslims are exempt from this, but should still refrain from eating or drinking in public as this is considered very impolite. Working hours are decreased as well in the corporate world. Exact dates of Ramadan depend on local astronomical observations and may vary somewhat from country to country. Ramadan concludes with the festival of Eid al-Fitr, which may last several days, usually three in most countries.",
+    "18 February – 19 March 2026 (1447 AH)",
+    "8 February – 8 March 2027 (1448 AH)",
+    "28 January – 25 February 2028 (1449 AH)",
+    "16 January – 12 February 2029 (1450 AH)",
+    "If you're planning to travel to Jordan during Ramadan, consider reading Travelling during Ramadan.",
+    "During Ramadan, and particularly on the Eid al-Fitr holiday, schedules will change. Many restaurants, particularly those outside Amman, are closed during the daylight hours of Ramadan, only opening at sunset. This does not affect major restaurants near tourist destinations, however. Also, during Eid al-Fitr it is impossible to get a servees (minibus) in the late afternoon or evening in many parts of the country. Plan in advance if you are taking a servees to an outlying area; you may need to get a taxi back. However, JETT and Trust International Transport usually add more buses to their schedules during this time period, especially those going from Amman to Aqaba.",
+    "Some holidays are based on the Gregorian calendar:",
+    "Religious holidays are based on the Islamic calendar, which has 11 days fewer than the Gregorian one. Therefore, they fall on different Gregorian dates every year. The important holidays are:",
+    "Jordanians have a notable issue with standing in queues for service. Often those near the rear of a queue will try to sidle forwards and pass those in front of them. Rather than objecting to this tactic, the people being passed will often employ this same trick themselves on those in front of them. The end result is often a raucous crowd jostling for service at the kiosk in question.",
+    "No one, including the person manning the kiosk, is happy when this situation develops, and often tensions in the jostling crowd seem high enough that violent disagreements feel moments away. However, there is no violence and the sense is that Jordanians recognise common distinct limits as to what was reasonable jostling.",
+    "Nonetheless, due to this common Jordanian phenomenon, several strategies are suggested:",
+    "Arrive early, allow for time, and be patient. Since a degenerate queue is rarely an efficient, allow in your travel plans for the fact that it will invariably take longer than expected to deal with any service booth arrangements, whether that means customs, buying tickets, waiting to get on a bus, etc.",
+    "Don't get upset about the queue or get caught up in the emotions of the crowd. You will keep moving forward, even if a few people sneak in front of you. No one in the crowd is entirely unreasonable, and you will not keep getting pushed back indefinitely. Often, at most, you will end up being served at the kiosk three or four turns later than expected. Just try to relax and take it in stride.",
+    "Avoid the queue entirely when possible. Often, kiosks handle groups in bursts, such as a customs kiosk that deals with a busload of people at a time. In these cases, if you do not start already at the front of the line, find a comfortable spot away from the crowd, and wait for the rest of the group to make their fractious way through before you. Then, make your way up to the kiosk once it's clear. The advantage of being last is that often the kiosk attendant will appreciate your patience and be happy to deal with you now that they do not have a clamoring crowd jostling for their attention."
+   ],
+   "talk": [
+    "The national language of Jordan is Arabic.",
+    "The local vernacular is Jordanian Arabic. If you don't know the local dialect, don't worry; Modern Standard Arabic is learned by everyone.",
+    "English is widely spoken throughout the country. Almost all university-level classes are held in English, and it is the de facto language of banking and commerce. If you don't know any Arabic, don't worry, as you can get around easily communicating in only English.",
+    "French and German are the two most popular foreign languages. This said, do not expect to find speakers of the two languages outside Amman.",
+    "You might encounter speakers of Caucasian languages as Jordan is home to a large number of immigrants from the Caucasus."
+   ]
+  },
+  {
+   "name": "Israel",
+   "iso2": "IL",
+   "share": 17,
+   "cldrStatus": null,
+   "url": "https://en.wikivoyage.org/wiki/Israel",
+   "rev": 5444594,
+   "respect": [
+    "The country as a whole has a Western-oriented outlook on life. Strangers will be more than happy to assist you, help you with anything you need, inquire about you and your background, and give you advice on anything. If you manage to make some friends here, they will do their best to take care of you here.",
+    "There's no way to sugarcoat it, so let's cut to the chase: yes, Israelis in general are direct communicators. This style of communication (known as 'dugriut') is a feature of the Israeli cultural ethos and can be construed as rude, abrupt, or confrontational in many parts of the world. Try not to be offended or annoyed by the way Israelis speak to you; in most cases, Israelis rarely intend to offend you in any way, shape, or form. Directness and honesty are often valued over projections of niceness.",
+    "Because it's a society that thrives on transparent communication, it's not uncommon for subordinates to disagree with their superiors. It's perfectly normal, and is expected. Loud and heated debates and arguments are socially acceptable and should not be taken as a sign of hostility. Israelis are typically careful not to be perceived as a fraier, often translated as \"sucker\", meaning someone who pays too much, stands in line quietly as others jostle past, and is generally taken advantage of instead of standing up for himself.",
+    "In religious settings, appropriate attitudes and prohibitions should be in order. Entry to most religious sites will be refused to those who aren't dressed appropriately (e.g. wearing shorts, short skirts, tank tops, and so on). When visiting a synagogue or the prayers section of the Western Wall, men should cover their heads. If you don't have a head covering, a kiosk by the door of the site you are visiting may provide you with one. Mosques will also require you to take off your shoes before entry. Outside locations significant to religion, dress is very casual and free. Israeli women dress to impress. Similar to other Mediterranean countries, business wear is not accepted, and locals in most business sectors, including finance, do not wear business wear but business casual.",
+    "On Holocaust Remembrance Day, when the commemoration air raid siren sounds, you will notice that people will stop whatever they are doing and stand silently for 2 minutes. Drivers will also stop their vehicles and get out with the passengers to stand and observe the 2 minutes of silence. Be sure to follow suit.",
+    "Most Israelis will be happy to talk to foreigners about the conflict, especially because of the feeling that your home country does not present the conflict properly and does not understand its complexity. However, try to listen and not argue. Israelis live the conflict, and expressing disagreement with their words may lead to angry reactions. In general, with most Jewish Israelis, expressing sympathy or understanding for the Palestinian struggle will not be accepted, since it has many victims on the Israeli side. Among other things, try to use the term Palestinian Authority rather than the State of Palestine, because most Israelis do not recognize Palestine as a state.",
+    "Many are familiar with the closed, devout Jewish communities with traditional dress that are found in large numbers in Brooklyn and North London. In Israel, they can be seen mainly in Jerusalem, where they make up half of all Jews. These populations are more likely to expect you to behave according to their lifestyle in Israel, and will be less tolerant of foreigners than in English-speaking countries. Especially if you are in their neighborhoods — the entire area north of Jaffa Street in Jerusalem, for example – it is recommended not to enter in shorts or sleeveless shirts (especially for women). During the Jewish Sabbath, it is forbidden to enter their neighborhoods by vehicle at all, and it is recommended not to take pictures there. However, if you are not Jewish, you can be considered a Shabbat goy: that is, they will ask you for help in doing things that Jews are forbidden to do on Shabbat.",
+    "Israeli politics is a sensitive subject, and the government is a major point of contention, mainly between upper-middle-class liberal secularists and generally lower-class Orthodox Jews regarding the nature of the State of Israel and the balance between Jewish law and democratic values. Talking about politics is therefore very emotional among Israelis. In general, older people are more enthusiastic about talking about domestic politics than younger people, who often shy away from it."
+   ],
+   "talk": [
+    "The official language of Israel is Hebrew, a language that was revived in the early 20th century, after having had a status similar to that of Latin among Catholics for over 2,000 years. Because the modern language is relatively new, it has no regional dialects. Hebrew is a relatively difficult language to learn and it is not necessary to learn it to get by.",
+    "Nevertheless, here are some words and phrases worth knowing in Hebrew:",
+    "Shalom - Hello",
+    "Toda - Thank you. or \"Toda Raba\" for Thank you very much.",
+    "\"Ani Lo Medaber (Medaberet for women) Ivrit\" - I don't speak Hebrew.",
+    "Israel has a significant Arab minority, comprising 20% ​​of the population. Some areas have Arab majorities; in the cities of Nazareth and Kafr Kanna, the entire population is Arab. Most Arabs speak a dialect similar to that of Syria, Lebanon, Jordan, and the West Bank, with the exception of the Bedouins in the Negev Desert who speak a dialect similar to the population in the Sinai Peninsula.",
+    "English is the most popular foreign language, and Israelis learn it in school from a young age. Almost everyone you meet on the street will be able to communicate with you in English. The main exception is Hasidic (\"Haredi\") Jews, who rarely learn English. English proficiency varies greatly; most university-educated Israelis can speak fairly good English, while working-class Israelis usually only speak basic English. But in general, almost everywhere in Israel there will be an English speaker nearby, who can help if the service provider does not know English. Most street and road signs (and many others) have English, in addition to Hebrew and Arabic names.",
+    "Mass immigration from the former Soviet Union since the 1990s brought a large number of immigrants who speak Russian, and it is the most widely spoken non-official language in Israel. There are approximately 1 million Russian speakers in Israel."
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Lebanese Arabic phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Lebanese_Arabic_phrasebook",
+  "rev": 4980558,
+  "pronunciation": [
+   "For some Arabic sounds, there is no easy transliteration (and no single agreed transliteration). The pronunciation guide shown below is case-sensitive; for example, 'th' is a different sound to 'Th' and 'TH'. Note that there is no such thing as a diphthong in Arabic; instead, some consonants map to English diphthongs. ____________________________________________________________________________________________________________________",
+   "a: like 'a' in \"apple\"",
+   "i: like 'ee' in \"cheese\"",
+   "u: like 'oo' in \"too\"",
+   "o: like 'o' in \"more\"",
+   "e: like 'e' in \"bed\"",
+   "é: like 'ai' in \"claire\"",
+   "b: like 'b' in \"bed\"",
+   "t: like 't' in \"top\"",
+   "j: like 's' in \"pleasure\"",
+   "kh: like 'ch' in Scottish \"loch\" (or German \"nach\")",
+   "d: like 'd' in \"mad\"",
+   "r: like 'r' in \"row\"",
+   "z: like 'z' in \"haze\"",
+   "s: like 's' in \"sing\"",
+   "sh: like 'sh' in \"sheep\"",
+   "f: like 'f' in \"fun\"",
+   "k: like 'k' in \"kitten\"",
+   "l: like 'l' in \"love\"",
+   "m: like 'm' in \"mother\"",
+   "n: like 'n' in \"nice\"",
+   "h: like 'h' in \"help\"",
+   "w: like 'w' in \"weight\"",
+   "y: like 'y' in \"yes\"",
+   "The following 3 consonants are pronounced by rounding the mouth as you say them. You can get an approximate effect by accentuating them in the following pronunciations.",
+   "S: like 's' in \"sorry\"",
+   "D: like 'd' in \"dot\"",
+   "T: like 't' in \"taught\"",
+   "The following consonant is almost never pronounced in the Lebanese Arabic dialect but replaced with a glottal stop, which can also be represented by an apostrophe.",
+   "q: in regular Arabic: like 'c' in \"call\" (with the back of the throat)",
+   "gh: like a French or German letter \"r\"",
+   "The following consonant (called \"ha\", which will be represented by the number 7), is similar to English \"h\" but stronger. It is pronounced deep in the throat, like the sound you make when breathing on a pair of glasses to clean them.",
+   "7: a little like a mixture of \"h\" and \"kh\"",
+   "2: a glottal stop (IPA: ʔ), or the constriction of the throat as between the syllables uh-oh, but in Arabic this is often found in strange places such as the beginning of a word. Known in Arabic as hamza ء",
+   "The following consonant (called \"ayn\", which will be represented by the number 3), is very difficult to say. In English, the only time you will use the throat muscles used to say this letter is when you are throwing up; if that's how it feels, you're probably doing it right.",
+   "3: like the sound represented by \"aargh\""
+  ],
+  "register": [],
+  "phrases": [
+   {
+    "en": "Hello.",
+    "t": "mar7aba",
+    "pron": null,
+    "note": null,
+    "section": "Basics (Kalimét Asesiyé)"
+   },
+   {
+    "en": "Welcome!",
+    "t": "ahla w sahla (Lebanese people also use the French (bienvenue) or the English terms or they say just \"ahlan\"",
+    "pron": null,
+    "note": null,
+    "section": "Basics (Kalimét Asesiyé)"
+   },
+   {
+    "en": "How are you?",
+    "t": "kifak (male), kifik (female)",
+    "pron": null,
+    "note": null,
+    "section": "Basics (Kalimét Asesiyé)"
+   },
+   {
+    "en": "(I'm) fine.",
+    "t": "Mni7 (Male) - Mni7a (Female)(Lebanese people also say l 7amdella, literally: \"thank God\")",
+    "pron": null,
+    "note": null,
+    "section": "Basics (Kalimét Asesiyé)"
+   },
+   {
+    "en": "Well",
+    "t": "bikher, tamem",
+    "pron": null,
+    "note": "health",
+    "section": "Basics (Kalimét Asesiyé)"
+   },
+   {
+    "en": "Good",
+    "t": "mni7(m) mni7a(f)",
+    "pron": null,
+    "note": null,
+    "section": "Basics (Kalimét Asesiyé)"
+   },
+   {
+    "en": "Excellent",
+    "t": "be jannin (it's excellent) or bjannin (I'm excellent)",
+    "pron": null,
+    "note": null,
+    "section": "Basics (Kalimét Asesiyé)"
+   },
+   {
+    "en": "And you?",
+    "t": "w enta (male), w enté (female)",
+    "pron": null,
+    "note": null,
+    "section": "Basics (Kalimét Asesiyé)"
+   },
+   {
+    "en": "Blessed",
+    "t": "l 7amdella",
+    "pron": null,
+    "note": null,
+    "section": "Basics (Kalimét Asesiyé)"
+   },
+   {
+    "en": "What is your name?",
+    "t": "shoo esmak? (m), shoo esmik? (f)",
+    "pron": null,
+    "note": null,
+    "section": "Basics (Kalimét Asesiyé)"
+   },
+   {
+    "en": "My name is ______.",
+    "t": "esmé ______.",
+    "pron": null,
+    "note": null,
+    "section": "Basics (Kalimét Asesiyé)"
+   },
+   {
+    "en": "Nice to meet you.",
+    "t": "Tsharrafna",
+    "pron": null,
+    "note": null,
+    "section": "Basics (Kalimét Asesiyé)"
+   },
+   {
+    "en": "How old are you?",
+    "t": "addé 3omrak? (m) addé 3omrik? (f)",
+    "pron": null,
+    "note": null,
+    "section": "Basics (Kalimét Asesiyé)"
+   },
+   {
+    "en": "Please.",
+    "t": "Eza bet reed (m), eza bet reedeh (f) (literally: if you please). Also, 3mol ma3roof (m), 3mele ma3roff (f). Proper: La-w sama7et (m), la-w sama7teh (f) (literally: only if you allow it) (Lebanese people use also the English term: please)",
+    "pron": null,
+    "note": null,
+    "section": "Basics (Kalimét Asesiyé)"
+   },
+   {
+    "en": "Thank you.",
+    "t": "shookran (Arabic) yeslamo (Arabic) merci (French) they also use the English expression but pronounce it \"tank you, sank you, or tanx\"",
+    "pron": null,
+    "note": null,
+    "section": "Basics (Kalimét Asesiyé)"
+   },
+   {
+    "en": "You're welcome",
+    "t": "tekram (male) tekramé (female)",
+    "pron": null,
+    "note": null,
+    "section": "Basics (Kalimét Asesiyé)"
+   },
+   {
+    "en": "Welcome (welcoming someone).",
+    "t": "ahla w sahla (it will be enough to say just \"ahla\")",
+    "pron": null,
+    "note": null,
+    "section": "Basics (Kalimét Asesiyé)"
+   },
+   {
+    "en": "If God wills",
+    "t": "eza alla rad",
+    "pron": null,
+    "note": "or used as 'hopefully'",
+    "section": "Basics (Kalimét Asesiyé)"
+   },
+   {
+    "en": "Really?",
+    "t": "Walla or 3anjad",
+    "pron": null,
+    "note": null,
+    "section": "Basics (Kalimét Asesiyé)"
+   },
+   {
+    "en": "Yes.",
+    "t": "eh or na3am",
+    "pron": null,
+    "note": null,
+    "section": "Basics (Kalimét Asesiyé)"
+   },
+   {
+    "en": "No.",
+    "t": "la2",
+    "pron": null,
+    "note": null,
+    "section": "Basics (Kalimét Asesiyé)"
+   },
+   {
+    "en": "Maybe",
+    "t": "yemkin",
+    "pron": null,
+    "note": null,
+    "section": "Basics (Kalimét Asesiyé)"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "ma twekhezne",
+    "pron": null,
+    "note": "getting attention",
+    "section": "Basics (Kalimét Asesiyé)"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "\"pardon\" (French is used here)",
+    "pron": null,
+    "note": "begging pardon",
+    "section": "Basics (Kalimét Asesiyé)"
+   },
+   {
+    "en": "I'm sorry.",
+    "t": "\"sorry\" (English is used here) or Be3tezeer (I excuse myself)",
+    "pron": null,
+    "note": null,
+    "section": "Basics (Kalimét Asesiyé)"
+   },
+   {
+    "en": "Goodbye",
+    "t": "(formal) Ma3el salémé",
+    "pron": null,
+    "note": "Go with peace",
+    "section": "Basics (Kalimét Asesiyé)"
+   },
+   {
+    "en": "Goodbye",
+    "t": "\"bye\" (English is used here)",
+    "pron": null,
+    "note": "informal",
+    "section": "Basics (Kalimét Asesiyé)"
+   },
+   {
+    "en": "I don't speak Arabic [well].",
+    "t": "ma be7ké 3arabé [mni7]",
+    "pron": null,
+    "note": null,
+    "section": "Basics (Kalimét Asesiyé)"
+   },
+   {
+    "en": "Do you speak English?",
+    "t": "bte7ké englize? or you can just say it in English",
+    "pron": null,
+    "note": null,
+    "section": "Basics (Kalimét Asesiyé)"
+   },
+   {
+    "en": "Is there someone here who speaks English?",
+    "t": "fi 7adan hon bye7ke inglize?",
+    "pron": null,
+    "note": null,
+    "section": "Basics (Kalimét Asesiyé)"
+   },
+   {
+    "en": "Help me!",
+    "t": "se3dooné",
+    "pron": null,
+    "note": null,
+    "section": "Basics (Kalimét Asesiyé)"
+   },
+   {
+    "en": "Okay",
+    "t": "tayib/okay/meshe",
+    "pron": null,
+    "note": null,
+    "section": "Basics (Kalimét Asesiyé)"
+   },
+   {
+    "en": "Look out!",
+    "t": "oo3a or ntebih (male) ntebhé (female)",
+    "pron": null,
+    "note": null,
+    "section": "Basics (Kalimét Asesiyé)"
+   },
+   {
+    "en": "For sure/Of course!",
+    "t": "akeed!",
+    "pron": null,
+    "note": null,
+    "section": "Basics (Kalimét Asesiyé)"
+   },
+   {
+    "en": "Good morning.",
+    "t": "Saba7 l kher - bonjour (French)",
+    "pron": null,
+    "note": null,
+    "section": "Basics (Kalimét Asesiyé)"
+   },
+   {
+    "en": "Good evening.",
+    "t": "masa l kher - bonsoir (French)",
+    "pron": null,
+    "note": null,
+    "section": "Basics (Kalimét Asesiyé)"
+   },
+   {
+    "en": "Good night.",
+    "t": "\"bonne nuit\" (French) - tesba7 3ala kher (male) tesba7é 3ala kher (female)",
+    "pron": null,
+    "note": null,
+    "section": "Basics (Kalimét Asesiyé)"
+   },
+   {
+    "en": "I don't know.",
+    "t": "ma ba3rif",
+    "pron": null,
+    "note": null,
+    "section": "Basics (Kalimét Asesiyé)"
+   },
+   {
+    "en": "Where is the toilet (bathroom)?",
+    "t": "wen l \"toilette?\" (French is used here)",
+    "pron": null,
+    "note": null,
+    "section": "Basics (Kalimét Asesiyé)"
+   },
+   {
+    "en": "Where is the restroom (in a restaurant)?",
+    "t": "wen l 7emmém?",
+    "pron": null,
+    "note": null,
+    "section": "Basics (Kalimét Asesiyé)"
+   },
+   {
+    "en": "I",
+    "t": "ana",
+    "pron": null,
+    "note": null,
+    "section": "Basics (Kalimét Asesiyé)"
+   },
+   {
+    "en": "You",
+    "t": "enta(m), enté(f)",
+    "pron": null,
+    "note": null,
+    "section": "Basics (Kalimét Asesiyé)"
+   },
+   {
+    "en": "I understand",
+    "t": "ana befham. (Though it may be more useful to say: I understood Fhemet)",
+    "pron": null,
+    "note": null,
+    "section": "Basics (Kalimét Asesiyé)"
+   },
+   {
+    "en": "I do not understand",
+    "t": "ana ma befham. (Though it may be more useful to say I did not understand: Ma fhemet)",
+    "pron": null,
+    "note": null,
+    "section": "Basics (Kalimét Asesiyé)"
+   },
+   {
+    "en": "Sweetheart",
+    "t": "7abibé(m) 7abibté(f) 7abibé is commonly used for females also",
+    "pron": null,
+    "note": null,
+    "section": "Basics (Kalimét Asesiyé)"
+   },
+   {
+    "en": "You're the prettiest of them all",
+    "t": "enta ajmal men l kell (male) enté ajmal men l kell (female)",
+    "pron": null,
+    "note": null,
+    "section": "Basics (Kalimét Asesiyé)"
+   },
+   {
+    "en": "Where are you from?",
+    "t": "men wen enta? (male) men wen enté (female)",
+    "pron": null,
+    "note": null,
+    "section": "Basics (Kalimét Asesiyé)"
+   },
+   {
+    "en": "Leave me alone.",
+    "t": "7el 3anné (aggressive) or Trekné",
+    "pron": null,
+    "note": "addressing a male",
+    "section": "Problems"
+   },
+   {
+    "en": "Stop it",
+    "t": "Khalas!",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Don't touch me!",
+    "t": "ma tde2 fiyyé",
+    "pron": null,
+    "note": "addressing a male",
+    "section": "Problems"
+   },
+   {
+    "en": "I'll call the police.",
+    "t": "ra7 de2 lal darak",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Police!",
+    "t": "Bolice!",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Stop!",
+    "t": "wa22if!",
+    "pron": null,
+    "note": "addressing a male",
+    "section": "Problems"
+   },
+   {
+    "en": "I need help.",
+    "t": "baddé moosé3adé",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "It's an emergency.",
+    "t": "7alé tar2a",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I got lost/I'm lost.",
+    "t": "do3ot/dayi3",
+    "pron": null,
+    "note": "male",
+    "section": "Problems"
+   },
+   {
+    "en": "I got lost/I'm lost",
+    "t": "do3ot/day3a",
+    "pron": null,
+    "note": "female",
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my purse/bag.",
+    "t": "dayya3et jezdéné/shanté",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my wallet.",
+    "t": "dayya3et ma7fazteh",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm sick.",
+    "t": "marid or sakhin",
+    "pron": null,
+    "note": "male",
+    "section": "Problems"
+   },
+   {
+    "en": "I've been injured.",
+    "t": "mensab",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I want a doctor.",
+    "t": "baddé 7akim",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Can I use your phone?",
+    "t": "fiyyé esta3mil telephonak?(male) fiyyé esta3mil telephonik? (female)",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "1",
+    "t": "wa7ad",
+    "pron": null,
+    "note": null,
+    "section": "Numbers (Ar2am)"
+   },
+   {
+    "en": "2",
+    "t": "tnén",
+    "pron": null,
+    "note": null,
+    "section": "Numbers (Ar2am)"
+   },
+   {
+    "en": "3",
+    "t": "tlété",
+    "pron": null,
+    "note": null,
+    "section": "Numbers (Ar2am)"
+   },
+   {
+    "en": "4",
+    "t": "arb3a",
+    "pron": null,
+    "note": null,
+    "section": "Numbers (Ar2am)"
+   },
+   {
+    "en": "5",
+    "t": "khamsé",
+    "pron": null,
+    "note": null,
+    "section": "Numbers (Ar2am)"
+   },
+   {
+    "en": "6",
+    "t": "setté",
+    "pron": null,
+    "note": null,
+    "section": "Numbers (Ar2am)"
+   },
+   {
+    "en": "7",
+    "t": "sab3a",
+    "pron": null,
+    "note": null,
+    "section": "Numbers (Ar2am)"
+   },
+   {
+    "en": "8",
+    "t": "tméné",
+    "pron": null,
+    "note": null,
+    "section": "Numbers (Ar2am)"
+   },
+   {
+    "en": "9",
+    "t": "tes3a",
+    "pron": null,
+    "note": null,
+    "section": "Numbers (Ar2am)"
+   },
+   {
+    "en": "10",
+    "t": "3ashra",
+    "pron": null,
+    "note": null,
+    "section": "Numbers (Ar2am)"
+   },
+   {
+    "en": "11",
+    "t": "7da3sh",
+    "pron": null,
+    "note": null,
+    "section": "Numbers (Ar2am)"
+   },
+   {
+    "en": "12",
+    "t": "tna3sh",
+    "pron": null,
+    "note": null,
+    "section": "Numbers (Ar2am)"
+   },
+   {
+    "en": "13",
+    "t": "tlatta3sh",
+    "pron": null,
+    "note": null,
+    "section": "Numbers (Ar2am)"
+   },
+   {
+    "en": "14",
+    "t": "arba3ta3sh",
+    "pron": null,
+    "note": null,
+    "section": "Numbers (Ar2am)"
+   },
+   {
+    "en": "15",
+    "t": "khamesta3sh",
+    "pron": null,
+    "note": null,
+    "section": "Numbers (Ar2am)"
+   },
+   {
+    "en": "16",
+    "t": "setta3sh",
+    "pron": null,
+    "note": null,
+    "section": "Numbers (Ar2am)"
+   },
+   {
+    "en": "17",
+    "t": "sabeta3sh",
+    "pron": null,
+    "note": null,
+    "section": "Numbers (Ar2am)"
+   },
+   {
+    "en": "18",
+    "t": "tmanta3sh",
+    "pron": null,
+    "note": null,
+    "section": "Numbers (Ar2am)"
+   },
+   {
+    "en": "19",
+    "t": "tese3ta3sh",
+    "pron": null,
+    "note": null,
+    "section": "Numbers (Ar2am)"
+   },
+   {
+    "en": "20",
+    "t": "3eshrin",
+    "pron": null,
+    "note": null,
+    "section": "Numbers (Ar2am)"
+   },
+   {
+    "en": "21",
+    "t": "wa7da w 3eshreen",
+    "pron": null,
+    "note": null,
+    "section": "Numbers (Ar2am)"
+   },
+   {
+    "en": "22",
+    "t": "tnén w 3eshreen",
+    "pron": null,
+    "note": null,
+    "section": "Numbers (Ar2am)"
+   },
+   {
+    "en": "23",
+    "t": "tléta w 3eshreen",
+    "pron": null,
+    "note": null,
+    "section": "Numbers (Ar2am)"
+   },
+   {
+    "en": "30",
+    "t": "tléteen",
+    "pron": null,
+    "note": null,
+    "section": "Numbers (Ar2am)"
+   },
+   {
+    "en": "40",
+    "t": "arb3een",
+    "pron": null,
+    "note": null,
+    "section": "Numbers (Ar2am)"
+   },
+   {
+    "en": "50",
+    "t": "khamseen",
+    "pron": null,
+    "note": null,
+    "section": "Numbers (Ar2am)"
+   },
+   {
+    "en": "60",
+    "t": "setteen",
+    "pron": null,
+    "note": null,
+    "section": "Numbers (Ar2am)"
+   },
+   {
+    "en": "70",
+    "t": "sab3een",
+    "pron": null,
+    "note": null,
+    "section": "Numbers (Ar2am)"
+   },
+   {
+    "en": "80",
+    "t": "tméneen",
+    "pron": null,
+    "note": null,
+    "section": "Numbers (Ar2am)"
+   },
+   {
+    "en": "90",
+    "t": "tes3een",
+    "pron": null,
+    "note": null,
+    "section": "Numbers (Ar2am)"
+   },
+   {
+    "en": "100",
+    "t": "miyyé",
+    "pron": null,
+    "note": null,
+    "section": "Numbers (Ar2am)"
+   },
+   {
+    "en": "200",
+    "t": "mitén",
+    "pron": null,
+    "note": null,
+    "section": "Numbers (Ar2am)"
+   },
+   {
+    "en": "300",
+    "t": "tlet miyyé",
+    "pron": null,
+    "note": null,
+    "section": "Numbers (Ar2am)"
+   },
+   {
+    "en": "1,000",
+    "t": "alf",
+    "pron": null,
+    "note": null,
+    "section": "Numbers (Ar2am)"
+   },
+   {
+    "en": "2,000",
+    "t": "alfén",
+    "pron": null,
+    "note": null,
+    "section": "Numbers (Ar2am)"
+   },
+   {
+    "en": "1,000,000",
+    "t": "malyon",
+    "pron": null,
+    "note": null,
+    "section": "Numbers (Ar2am)"
+   },
+   {
+    "en": "1,000,000,000",
+    "t": "melyar",
+    "pron": null,
+    "note": null,
+    "section": "Numbers (Ar2am)"
+   },
+   {
+    "en": "1,000,000,000,000",
+    "t": "alf melyar",
+    "pron": null,
+    "note": null,
+    "section": "Numbers (Ar2am)"
+   },
+   {
+    "en": "number _____",
+    "t": "nomra _____ (train, bus)",
+    "pron": null,
+    "note": "train, bus, etc.",
+    "section": "Numbers (Ar2am)"
+   },
+   {
+    "en": "half",
+    "t": "nos",
+    "pron": null,
+    "note": null,
+    "section": "Numbers (Ar2am)"
+   },
+   {
+    "en": "less",
+    "t": "a2all",
+    "pron": null,
+    "note": null,
+    "section": "Numbers (Ar2am)"
+   },
+   {
+    "en": "more",
+    "t": "ba3ed, 2aktar",
+    "pron": null,
+    "note": null,
+    "section": "Numbers (Ar2am)"
+   },
+   {
+    "en": "now",
+    "t": "halla2",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "later",
+    "t": "ba3dén",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "before",
+    "t": "abel",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "morning",
+    "t": "sobo7",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "afternoon",
+    "t": "ba3d l dohor",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "evening",
+    "t": "masa, 3ashiyé",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "night/nights",
+    "t": "laylé/layélé",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "What time is it?",
+    "t": "addé l sé3a",
+    "pron": null,
+    "note": null,
+    "section": "Clock time (Wa2et)"
+   },
+   {
+    "en": "one o'clock AM",
+    "t": "sé3a we7dé l sobo7 or you c say 3abukra instead of sobo7",
+    "pron": null,
+    "note": null,
+    "section": "Clock time (Wa2et)"
+   },
+   {
+    "en": "two o'clock AM",
+    "t": "sé3a tentén sobo7 / 3abukra",
+    "pron": null,
+    "note": null,
+    "section": "Clock time (Wa2et)"
+   },
+   {
+    "en": "noon",
+    "t": "se3a tna3sh l dohor",
+    "pron": null,
+    "note": null,
+    "section": "Clock time (Wa2et)"
+   },
+   {
+    "en": "one o'clock PM",
+    "t": "se3a we7dé ba3d l dohor",
+    "pron": null,
+    "note": null,
+    "section": "Clock time (Wa2et)"
+   },
+   {
+    "en": "two o'clock PM",
+    "t": "se3a tentén ba3d l dohor",
+    "pron": null,
+    "note": null,
+    "section": "Clock time (Wa2et)"
+   },
+   {
+    "en": "midnight",
+    "t": "noss léil",
+    "pron": null,
+    "note": null,
+    "section": "Clock time (Wa2et)"
+   },
+   {
+    "en": "_____ minute",
+    "t": "d2i2a (one minute), d2i2ten (2 min), _____ d2eyi2 (____ min for 3 to 10) ____ di2a (____ min for 11 and above)",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ hour",
+    "t": "se3a (one hour), se3ten (2 hrs), _____ se3at (____ hrs for 3 to 10) ____ se3a(____ hrs for 11 and above)",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ day",
+    "t": "nhar (one day), nharén (2 days), _____ tiyyem (____ days for 3 to 10) ____ yom (____ days for 11 and above)",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ week",
+    "t": "jem3a (one week), jeme3ten (2 weeks), _____ jmé3 (____ weeks for 3 to 10) ____ jem3a (____ weeks for 11 and above)",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ month",
+    "t": "shaher(one month), shahren(2 months), _____ tesh-hor(____ months for 3 to 10) ____ shaher (____ months for 11 and above)",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ year",
+    "t": "sené (one yr), sentéin(2 yrs), _____ snin (____ yrs for 3 to 10) ____ sené (____ yrs for 11 and above)",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "today",
+    "t": "lyom",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "yesterday",
+    "t": "mberi7",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "tomorrow",
+    "t": "bookra",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "this week",
+    "t": "hal jem3a",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "last week",
+    "t": "jem3it l madyé",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "next week",
+    "t": "jem3it l jéyé",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Sunday",
+    "t": "a7ad",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Monday",
+    "t": "tanén",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Tuesday",
+    "t": "taléta",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Wednesday",
+    "t": "ereba3a",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Thursday",
+    "t": "khamis",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Friday",
+    "t": "jem3a",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Saturday",
+    "t": "sabet",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "January",
+    "t": "kénoon l téné",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "February",
+    "t": "shbat",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "March",
+    "t": "adar",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "April",
+    "t": "nisén",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "May",
+    "t": "ayyar",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "June",
+    "t": "7zeiran",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "July",
+    "t": "tammooz",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "August",
+    "t": "ab",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "September",
+    "t": "aylool",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "October",
+    "t": "teshrin l awwal",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "November",
+    "t": "teshrin l téné",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "December",
+    "t": "kénoon l awwal",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "black",
+    "t": "aswad (masculine) sawda (feminine)",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "white",
+    "t": "abyad(masculine) bayda (feminine)",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "gray",
+    "t": "rmédé (masculine) rmediyyé (feminine)",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "red",
+    "t": "a7mar (masculine) 7amra (feminine)",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "blue",
+    "t": "azra2 (masculine) zar2a (feminine)",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "yellow",
+    "t": "asfar (masculine) safra (feminine)",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "green",
+    "t": "akhdar (masculine) khadra (feminine)",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "orange",
+    "t": "berd2ane",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "purple",
+    "t": "leilaké",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "brown",
+    "t": "benné (masculine) benniyyé (feminine)",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "How much is a ticket to _____?",
+    "t": "b2addésh l tiket la...",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "One ticket to _____, please.",
+    "t": "tiket we7dé la______, éza bet reed...",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where does this train/bus go?",
+    "t": "la wen bi rou7 hal tren/bus?...",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where is the train/bus to _____?",
+    "t": "wayno l tren/bus?...",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Does this train/bus stop in _____?",
+    "t": "biwa22if l tren/bus bi_____ shi?",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "When does the train/bus for _____ leave?",
+    "t": "Emteen l tren/bus la ______ byémshé....?",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "When will this train/bus arrive?",
+    "t": "Emteen byoowsal hal tren/bus?",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where are you going?",
+    "t": "la wen rayi7 (enta)? (male) la wen ray7a (enté)? (female)",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "How do I get to _____?",
+    "t": "keef boosal 3ala _____?",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the train station?",
+    "t": "...m7atet l train?",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the bus station?",
+    "t": "...m7atet l bus?",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the airport?",
+    "t": "...l matar?",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...downtown?",
+    "t": "...downtown(English used)?",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the youth hostel?",
+    "t": "...the youth hostel?",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the _____ hotel?",
+    "t": "...l _____ hotel?",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the American/Canadian/Australian/British embassy?",
+    "t": "safara amerkiyyé/canadiyyé/australiyyé/britaniyyé",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Where are there a lot of...",
+    "t": "wen fi ktir...",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...hotels?",
+    "t": "...hotels?",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...restaurants?",
+    "t": "...mata3im?",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...bars?",
+    "t": "...pubs? (\"bar\" refers to a less innocent type of place)",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...places to see?",
+    "t": "...ma7allét ta shoufa?",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...tourist attractions?",
+    "t": "...ma7allét siyé7iyyé?",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Can you show me on the map?",
+    "t": "feek tfarjiné 3al kharita",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Where is the airport?",
+    "t": "wen l matar?",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "street",
+    "t": "taree2 or shéri3",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn left.",
+    "t": "khod shmél",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn right.",
+    "t": "khod yameen",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "left",
+    "t": "shmél",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "right",
+    "t": "yameen",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "straight ahead/infront",
+    "t": "deghré/eddém",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "towards the _____",
+    "t": "sob l _____",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "past the _____",
+    "t": "ba3d l _____",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "before the _____",
+    "t": "abel l _____",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Watch out for the _____.",
+    "t": "ntebih (male) ntebhé (female) la l _____.",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "intersection",
+    "t": "ta2atoo3",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "north",
+    "t": "shmél",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "south",
+    "t": "jnoub",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "east",
+    "t": "share2",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "west",
+    "t": "ghareb",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "up",
+    "t": "fo2",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "down",
+    "t": "ta7et",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Car rental agency",
+    "t": "Sherkit te2jir siyarat",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "passport",
+    "t": "jawéz safar (passport with a silent \"t\" as pronounced in French is also widely used)",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Taxi!",
+    "t": "\"Taxi!\" (English)",
+    "pron": null,
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Shared taxi",
+    "t": "Service (French pronunciation)",
+    "pron": null,
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me to _____, please.",
+    "t": "khedne 3ala ____, 3mol ma3rouf",
+    "pron": null,
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "How much does it cost to get to _____?",
+    "t": "adde l towsile 3a ____?",
+    "pron": null,
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me there, please.",
+    "t": "khedne la honik, 3mol ma3rouf",
+    "pron": null,
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Do you have any rooms available?",
+    "t": "fi oowad fadyé?",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "How much is a room for one person/two people?",
+    "t": "addé l ooda la shakhs/la shaksein?",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Does the room come with...",
+    "t": "btejé l ooda ma3...",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bedsheets?",
+    "t": "...couvre-lits?",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a bathroom?",
+    "t": "...7emmém",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a telephone?",
+    "t": "... telephone?",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a TV?",
+    "t": "... Television?",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "May I see the room first?",
+    "t": "finé shoof l ooda bel awal?",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have anything quieter?",
+    "t": "fi 3endkoon shi arwa2?",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bigger?",
+    "t": "akbar",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cleaner?",
+    "t": "...andaf?",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cheaper?",
+    "t": "...arkhas?",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "OK, ra7 ékheda",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I will stay for _____ night(s).",
+    "t": "ra7 eb2a_____ layélé.",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you suggest another hotel?",
+    "t": "btonsa7ne bi hotel téné?",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have a safe?",
+    "t": "3endkoon khazné?",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "What time is breakfast/supper?",
+    "t": "ayya se3a l terwi2a/l 3asha?",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Please clean my room.",
+    "t": "please naddeflé l ooda.",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you wake me at _____?",
+    "t": "fik (male) fiké (female) twa3iné 3al_____?",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I want to check out.",
+    "t": "baddé a3mol check out.",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you accept American/Australian/Canadian dollars?",
+    "t": "bte2balo bi american/australian/canadian dollars?",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept British pounds?",
+    "t": "bte2balo bel pound l britane?",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept credit cards?",
+    "t": "bte2balo credit card?",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change money for me?",
+    "t": "fik tsarrefle masare?",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get money changed?",
+    "t": "wen fine sarrif masare?",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change a traveler's check for me?",
+    "t": "fik tsarrefle traveler's check?",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get a traveler's check changed?",
+    "t": "wen fine sarrif traveler's check?",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "What is the exchange rate?",
+    "t": "What is the exchange rate?",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where is an automatic teller machine (ATM)?",
+    "t": "wen fi ATM?",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "A table for one person/two people, please.",
+    "t": "tawlé la shakhes/shakhsen please",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look at the menu, please?",
+    "t": "finé shoof l menu please?'",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look in the kitchen?",
+    "t": "fine shoof el matbakh?",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a house specialty?",
+    "t": "Is there a house specialty?",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a local specialty?",
+    "t": "Is there a local specialty?",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I'm a vegetarian.",
+    "t": "ana nabété (male) ana nabétiyyé (female)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat pork.",
+    "t": "ma bekool khanzeer",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat beef.",
+    "t": "ma bekool la7em ba2er",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I only eat kosher food.",
+    "t": "bekool akel kosher w bas (Halal)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can you make it \"lite\", please?",
+    "t": "fik ta3mela \"lite\" please? zet/zebde/dism alil",
+    "pron": null,
+    "note": "less oil/butter/lard",
+    "section": "Eating"
+   },
+   {
+    "en": "fixed-price meal",
+    "t": "fixed-price meal",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "à la carte",
+    "t": "à la carte",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "breakfast",
+    "t": "terwi2a",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "lunch",
+    "t": "ghada",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": "shay",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "brunch",
+    "t": "3asrouniyyé",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "supper",
+    "t": "3asha",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want _____.",
+    "t": "baddé",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want a dish containing _____.",
+    "t": "baddé sa7en fiyo....",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "chicken",
+    "t": "djéj",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "meat",
+    "t": "la7mé",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "fish",
+    "t": "samak",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "ham",
+    "t": "jambon",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "sausage",
+    "t": "m2éni2",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "cheese",
+    "t": "jebné",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "eggs",
+    "t": "bayd",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salad",
+    "t": "salata",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) vegetables",
+    "t": "khodra (taza)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) fruit",
+    "t": "fweke (taza)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "bread",
+    "t": "khebez",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "toast",
+    "t": "toast",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "noodles",
+    "t": "sh3ayriye",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "rice",
+    "t": "rez",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beans",
+    "t": "fasolya",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a glass of _____?",
+    "t": "3mol ma3rouf/iza bit reed baddé kebbeyit...",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a cup of _____?",
+    "t": "3mol ma3rouf/iza bit reed baddé fenjen...",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a bottle of _____?",
+    "t": "3mol ma3rouf/iza bit reed baddé anninit...",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "coffee",
+    "t": "ahwe",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": "shay",
+    "pron": null,
+    "note": "drink",
+    "section": "Eating"
+   },
+   {
+    "en": "juice",
+    "t": "3aseer",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(carbonated) water",
+    "t": "muy (ghaziyyé)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "water",
+    "t": "muy",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beer",
+    "t": "beera",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "red/white wine",
+    "t": "nbeed a7mar/abyad",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I take some _____?",
+    "t": "please finé ekhood...",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salt",
+    "t": "mele7",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "black pepper",
+    "t": "bhar aswad",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "butter",
+    "t": "zebdé",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Excuse me, waiter?",
+    "t": "3afwan",
+    "pron": null,
+    "note": "getting attention of server",
+    "section": "Eating"
+   },
+   {
+    "en": "I'm finished.",
+    "t": "khallaset",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "It was delicious.",
+    "t": "kenit taybé",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Please clear the plates.",
+    "t": "3mol ma3rouf, sheel el s7oun.",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "The check, please.",
+    "t": "l 7seb iza bit reed",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Do you serve alcohol?",
+    "t": "3endak alcohol?",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Is there table service?",
+    "t": "fi khedmit tawlet?",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A beer/two beers, please.",
+    "t": "we7dé bira/tnen bira,iza btrid",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A glass of red/white wine, please.",
+    "t": "Kes nbeed a7mar/abyad please",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A pint, please.",
+    "t": "A pint, please.",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A bottle, please.",
+    "t": "anniné please",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "_____ (hard liquor) and _____ (mixer), please.",
+    "t": "_____ and _____, please.",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "whiskey",
+    "t": "whiskey",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "vodka",
+    "t": "vodka",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "rum",
+    "t": "rum",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "water",
+    "t": "may",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "club soda",
+    "t": "club soda",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "tonic water",
+    "t": "tonic water",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "orange juice",
+    "t": "3asir laymoon",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Coke",
+    "t": "coke",
+    "pron": null,
+    "note": "soda",
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have any bar snacks?",
+    "t": "3endkoon bar snacks?",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "One more, please.",
+    "t": "wa7ad téné please",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Another round, please.",
+    "t": "round tényé please",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "When is closing time?",
+    "t": "ayya se3a betsakro?",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have this in my size?",
+    "t": "fi menna 3a 2yesé?",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "How much is this?",
+    "t": "bi addé hay?",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "That's too expensive.",
+    "t": "hayda kteer ghalé",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Would you take _____?",
+    "t": "btekhdo....",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "expensive",
+    "t": "ghalé (masculine) ghalyé (feminine)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "cheap",
+    "t": "rkhees (masculine) rkheesa (feminine)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I can't afford it.",
+    "t": "ma ma3e 7a22a",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I don't want it.",
+    "t": "Ma baddé yéha",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "You're cheating me.",
+    "t": "3am testelemné (addressing a male) 3am testelminé (female)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I'm not interested.",
+    "t": "manné mehtamm (male) manné mehtammé (female)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "tayeb ra7 2ekheda",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Can I have a bag?",
+    "t": "finé ekhood kees?",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Do you ship (overseas)?",
+    "t": "btesh7ano douwalé?",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I need...",
+    "t": "3ayiz (male) 3ayzé (female)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...toothpaste.",
+    "t": "m3ajoon snen",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a toothbrush.",
+    "t": "fersheyit snen",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...tampons.",
+    "t": "...tampons.",
+    "pron": "it is recommended to say the brand...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...soap.",
+    "t": "saboon",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...shampoo.",
+    "t": "shampoo",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...pain reliever.",
+    "t": "dawa lal waj3a.",
+    "pron": null,
+    "note": "e.g., aspirin or ibuprofen",
+    "section": "Shopping"
+   },
+   {
+    "en": "...cold medicine.",
+    "t": "dawa lal rashe7",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...stomach medicine.",
+    "t": "dawa lal me3dé",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a razor.",
+    "t": "shafrit 7le2a",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an umbrella.",
+    "t": "shamsiyyé",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...sunblock lotion.",
+    "t": "creme lal shames",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a postcard.",
+    "t": "bita2a baridiyyé",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...postage stamps.",
+    "t": "tawabi3 barid",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...batteries.",
+    "t": "battariyyét",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...writing paper.",
+    "t": "wara2 mketib",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a pen.",
+    "t": "alam",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language books.",
+    "t": "kutob bil engleezeh",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language magazines.",
+    "t": "majallét bil engleezeh",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-language newspaper.",
+    "t": "jareedé bil engleezeh",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-English dictionary.",
+    "t": "amoos engleezeh",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I want to rent a car.",
+    "t": "baddé esta2jir siyyara",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Can I get insurance?",
+    "t": "finé ekhood assurance (French pronunciation)?",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "stop",
+    "t": "w2af",
+    "pron": null,
+    "note": "on a street sign",
+    "section": "Driving"
+   },
+   {
+    "en": "one way",
+    "t": "sens unique (French), or can be said in English",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "yield",
+    "t": "yield",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "no parking",
+    "t": "mamnoo3 l woo2oof",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "speed limit",
+    "t": "sir3a al koswa (classical Arabic)",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "gas (petrol) station",
+    "t": "m7attit benzeen",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "petrol",
+    "t": "benzeen",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "diesel",
+    "t": "mézoot",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "I haven't done anything wrong.",
+    "t": "ma 3melet shi ghalat",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "It was a misunderstanding.",
+    "t": "ken sou2 taféhoom",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Where are you taking me?",
+    "t": "wen ékhdinné",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Am I under arrest?",
+    "t": "ana maw2oof? (male) ana maw2oofé (female)",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I am an American/Australian/British/Canadian citizen.",
+    "t": "ana moowatin (male) moowatné (female) amerkené/australé/britané/canadé",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to the American/Australian/British/Canadian embassy/consulate.",
+    "t": "baddé e7ké ma3 l safara/l2onsliye l amerkiyyé/l australiyyé/l britaniyyé/l canadiyyé/...",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to a lawyer.",
+    "t": "baddé e7ké moo7amé",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Can I just pay a fine now?",
+    "t": "fiyyé bass edfa3 gharamé/zabet halla2?",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "How do you say _____?",
+    "t": "Keef be oulo...?",
+    "pron": null,
+    "note": null,
+    "section": "Asking about language"
+   },
+   {
+    "en": "What is this/that called?",
+    "t": "Shoo hayda?/shoo esmo hayda?",
+    "pron": null,
+    "note": null,
+    "section": "Asking about language"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

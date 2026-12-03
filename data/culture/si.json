@@ -1,0 +1,3883 @@
+{
+ "id": "si",
+ "name": "Sinhala",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "si",
+ "countries": [
+  {
+   "name": "Sri Lanka",
+   "iso2": "LK",
+   "share": 68,
+   "cldrStatus": "official",
+   "url": "https://en.wikivoyage.org/wiki/Sri_Lanka",
+   "rev": 5384453,
+   "respect": [
+    "There are several customs that, especially for Western travellers, will take a bit of getting used to.",
+    "It is customary to remove shoes and wear respectful attire (i.e., no miniskirts, tank tops, short pants) when visiting temples. It is also the custom to remove shoes before entering a home, though this is not as strictly followed as in places such as Japan.",
+    "Never touch or pat Buddhist monks, including younger monks and children who practice at a temple.",
+    "Do not display tattoos that depict the Buddha. They can be regarded as highly insulting in Sri Lanka, even if acceptable in other Buddhist regions. Arrest and deportation are realistic scenarios, although this last happened in 2014.",
+    "Do not turn your back to a Buddha statue while within a reasonable distance. This includes posing for photos, where you should not make arm or body contact with the statue. It is advisable to photograph a Buddha statue with all persons facing towards it (as observing it), rather than posing alongside.",
+    "Public nudity is illegal in Sri Lanka – nude or topless sunbathing and skinny dipping should be avoided, except in the private beach resorts which allow it.",
+    "Although much latitude is given to tourists, it is more polite to use your right hand when handing money and small objects, etc. Of course you can use both hands for something big or heavy.",
+    "Be respectful to monks/elderly/disabled. There's no particular etiquette, but do what you'd normally do like giving them a seat on a crowded bus. Likewise, show respect to the poverty-stricken individuals who roam the streets of large cities",
+    "It is highly controversial to discuss politics, particularly the Sinhalese/Tamil divide or the LTTE. The 26-year civil war which ended in 2009 saw thousands of attacks throughout the country, including suicide bombings and massacres which have killed scores of politicians and civilians on both sides.",
+    "No photography of sensitive locations (inside and outside), and inside of shopping malls and tea factories (outside OK). Be especially careful in Fort, Colombo (except on the beach). If soldiers are guarding something, it probably shouldn't be photographed. Don't rely on signs alone, as sometimes they are old or missing. For example, one end of a bridge may have a \"No Photography\" sign, but not the other.",
+    "Seemingly innocuous public displays of affection between lovers such as kissing and/or hugging may be culturally frowned upon as it is considered to be private behaviour, but it is acceptable in functions and establishments designated for adults such as nightclubs, casinos and beach parties. Much lenience is given to foreigners and holding hands and public affection between parents and their children is not frowned upon."
+   ],
+   "talk": [
+    "Sinhala, spoken by the majority Sinhalese, and Tamil, spoken by the minority Tamils, are Sri Lanka's two official languages. English is commonly used in most cities, especially Colombo, Kandy and Galle, and by government and tourism officials – signage is also almost always trilingual. But while most of the people in Colombo can speak English, don't expect everyone, everywhere, to speak it fluently. In tourist areas you will have no problem with English. Most people in rural villages, however, cannot speak any English, beyond a few simple words.",
+    "Sinhala language The greeting in Sinhala is āyubōvan. It means \"May you live longer\"; 'Thank you' is sthūthiyi and \"how are you\" is kohomədə.",
+    "Tamil language: The greeting in Tamil is vanakkam; 'Thank you' is nandri.",
+    "Sinhala script is curvy while Tamil script is blocky with lots of straight lines. They are easy to distinguish between. Note that Sinhala is the language, while Sinhalese refers to the majority ethnic group.",
+    "Given the history of sectarian tensions, language is a sensitive issue in Sri Lanka, and some Tamils may find it offensive to be addressed in Sinhala."
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Sinhala phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Sinhala_phrasebook",
+  "rev": 5320554,
+  "pronunciation": [
+   "The Sinhala alphabet consist of vowels, consonants and diacritics. If a vowel sound occurs at the beginning of a word, the corresponding vowel letter is used. Vowel sounds that come after a consonant sound are usually denoted by the consonant letter + the necessary diacritic/s. An attempt has been made below to transliterate the Sinhala vowels and consonants with reasonable accuracy using Roman characters and some other signs.",
+   "As discussed under the heading Diacritics, if the first consonant of a word is followed by the vowel 'a', as in ක(ka), ග(ga), න(na) the 'a' sound might be pronounced as 'a' or as 'ə', in most cases it is pronounced as 'a'. It is difficult to know which one, except through usage. Eg. ක at the beginning of a word is mostly 'ka', but might also be a 'kə'. But nearly all subsequent consonants in the middle of a word that are accompanied by the vowel 'a' is pronounced as 'ə'. This gives the typical mumbling sound when sinhala is spoken. If the last consonant is accompanied by the vowel 'a', the 'a' sound is written using an 'ā', though in effect it is a short 'a' sound. Eg. ක as the last letter of a word is almost always pronounced 'kə', while 'ka' is written 'කා', though pronounced as a short 'ka'. Though this helps to resolve the ambiguity between 'a' and 'ə' at the end of a word, it creates another ambiguity when it comes to the ending 'ā' sound, as it can be a short 'a' or a long 'ā' as mentioned further below. essentially a 'කා' might be a short 'ka' or a long 'kā'. But that is not too bad, as the pronunciation difference between the real 'ā' and an 'a' as the last vowel is minimal. The 'ā' sound, though pronounced distinctly as a long sound at the beginning or in the middle of a word, at the end of the words are never pronounced as long 'ā' sounds, anyway.",
+   "අ - a: short version of the following; like 'u' in \"cut\" in some pronunciations",
+   "ආ - ā: close to 'a' in \"father”",
+   "ඇ - A: short version of the following",
+   "ඈ - Ā: like 'a' in \"bad”",
+   "ඉ - i: like 'y' in \"happy\"",
+   "ඊ - ī: like 'ee' in \"feel\" (long version of the preceding)",
+   "එ - e: like 'e' in \"bed\"",
+   "ඒ - ē: like 'a' in \"table\" in pronunciations without the diphthong (long version of the preceding)",
+   "ඔ - o: close ‘o’ sound; short version of the following",
+   "ඕ - ō: long close ‘o’ sound; like 'o' in \"note\" in pronunciations without the diphthong",
+   "උ - u: close to 'u' in \"put\" (short version of the following)",
+   "ඌ - ū: like 'u' in \"flute\"",
+   "ඓ - ai: like 'i' in \"like\" (NOT like 'ai' in \"wait\")",
+   "ඖ - au: like 'ow' in \"how\" (NOT like ‘au’ in \"automatic\")",
+   "ඍ - ru/ri: many pronounce it like 'ri' in \"ridge\"",
+   "ඎ - rū/rī: many pronounce it like 'ree' in \"reel\"",
+   "අං - aNG: nasal sound like 'un' in \"uncle\"",
+   "අඃ - aH: guttural sound like 'ah' in \"aha!\" (NOT like 'ah' in \"ah!\")",
+   "ක - k: like 'k' in \"kite\"",
+   "ඛ - K: somewhat close to ‘ckh' in \"blackhead\" (aspirated version of the preceding – often reduced to ‘k’ in everyday speech)",
+   "ග - g: like 'g' in \"gum\"",
+   "ඝ - G: somewhat close to 'g h' in \"big hat\" (aspirated version of the preceding – often reduced to ‘g’ in everyday speech)",
+   "ච - ch: like 'ch' in \"chat\"",
+   "ඡ - CH: somewhat close to 'ch h' in \"church hymn\" (aspirated version of the preceding – often reduced to ‘ch’ in everyday speech)",
+   "ජ - j: like 'j' in \"jam\"",
+   "ඣ - J: somewhat close to 'dge h' in \"judge him\" (aspirated version of the preceding – used only in writing some words of Pali origin)",
+   "ට - t: retroflex ‘t’; somewhat close to 't' in \"cat\"",
+   "ඨ - T: somewhat close to 't h' in \"cat hops\" (aspirated version of the preceding – often reduced to ‘t’ in everyday speech)",
+   "ඩ - d: retroflex ‘d’; somewhat close to 'd' in \"bad\"",
+   "ඪ - D: somewhat close to 'd H' in \"Mad Hatter\" (aspirated version of the preceding – often reduced to ‘d’ in everyday speech)",
+   "ත - th: dental ‘t’; somewhat close to 'th' in \"thin\"",
+   "ථ - TH: somewhat close to ‘th h’ in “bath house” (aspirated version of the preceding – often reduced to ‘th’ in everyday speech)",
+   "ද - dh: dental ‘d’; somewhat close to 'th' in \"this\"",
+   "ධ - DH: somewhat close to 'th h' in \"with him\" (aspirated version of the preceding – often reduced to ‘dh’ in everyday speech)",
+   "ප - p: like 'p' in \"tap\"",
+   "ඵ - P: somewhat close to 'p h' in \"top hat\" (aspirated version of the preceding – often reduced to ‘p’ in everyday speech)",
+   "බ - b: like 'b' in \"cab\"",
+   "භ - B: somewhat close to 'b h' in \"grab him\" (aspirated version of the preceding – often reduced to ‘b’ in everyday speech)",
+   "ම - m: like 'm' in \"him\"",
+   "ය - y: like 'y' in \"yard\"",
+   "ර - r: like 'r' in \"red\"",
+   "ව - v: approximant ‘v’; somewhat close to 'v' in \"van\"",
+   "ස - s: like 's' in \"side\"",
+   "ශ / ෂ - sh: like 'sh' in \"cash\" (both Sinhala letters are pronounced alike today, but they are not interchangeable)",
+   "න / ණ - n: like 'n' in \"can\" (both Sinhala letters are pronounced alike today, but they are not interchangeable)",
+   "ල / ළ - l: like 'l' in \"lake\" (both Sinhala letters are pronounced alike today, but they are not interchangeable)",
+   "හ - h: like 'h' in \"hat\"",
+   "ෆ - f: like 'f' in \"fan\" (a letter to transcribe foreign words as the sound does not occur in Sinhala)",
+   "ඟ - NG: nasal sound like 'ng' in \"singer\"",
+   "ඬ - ND: nasal sound somewhat close to 'n d' in \"can do\"",
+   "ඳ - NDH: nasal sound somewhat close to 'n th' in \"can they\"",
+   "ඹ - MB: nasal sound somewhat close to 'mb' in \"tomboy\"",
+   "ඤ / ඥ - GN: nasal sound somewhat close to 'ny' in \"canyon\" (both Sinhala letters are pronounced alike today, but they are not interchangeable)",
+   "The ‘z’ sound, which is not found in Sinhala, is sometimes written 'zස' when transcribing foreign words. Similarly, some people tend to opt for 'fප' to denote the 'f' sound instead of using the letter 'ෆ'.",
+   "All stand-alone Sinhala consonant letters have the corresponding consonant sound + the inherent vowel sound ‘a’(see above) in them. However, in some syllables this inherent vowel sound is reduced to a schwa (i.e. the sound of 'a' in \"about\" or 'o' in “carrot”) and this transliteration will use the symbol 'ə' instead of 'a' to indicate this. When some other vowel sound is attached to a consonant sound – or when there is no vowel sound attached to it – marks called diacritics are added to the consonant letter to denote the combination – or to show the lack of an attached vowel sound. Here are some examples of how such diacritics are used.",
+   "As can be seen above, the diacritics differ between these two letters when there is no attached vowel sound as ‘ම්’/'ක්'; as well as for the vowel sounds in ‘මු’/කු and ‘මූ’/'කූ'. The other letters also follow either of these two patterns. Only the letter 'ර - ra/rə' has the completely erratic 'රු - ru'/'රූ - rū', which are not to be confused with 'රැ - rA'/'රෑ - rĀ'.",
+   "Even when some words appear in writing with a long 'ā' sound at their end, it tends to be pronounced 'a' in everyday speech. For example, 'මිනිහා - minihā (man)' becomes 'මිනිහ - miniha' and 'දෙනවා - dhenəvā (give)' becomes 'දෙනව - dhenəva'. Similarly, in some words the long ‘ē’ sound at the end tends to turn into the short ‘e’ in speech. For example, 'මගේ – magē (my/mine)’ becomes ‘මගෙ – mage’ and ‘කරත්තේ – karaththē (cart)’ becomes ‘කරත්තෙ – karaththe’. In the phrases below, the colloquial short patterns have mostly been given to facilitate pronunciation. (However, this is rarely done in actual writing. It may be found in dialogue transcription in some novels.)",
+   "There is a special letter that is used in some words to denote the sound ‘lu’: 'ළු - lu'",
+   "The nasalized sound found in ‘මං’ or ‘කං’ occurs with other diacritics too, like in 'කෝං – kōNG' or 'මුං - muNG'.",
+   "A vowel or a consonant with an attached vowel sound can stand alone as a syllable; or it can combine with a consonant having no attached vowel sound to make up a syllable together: 'අම්·මා - am·mā (mother)', 'බ·ලා·පො·රොත්·තු·ව - ba·lā·po·roth·thu·və (hope)'",
+   "As may be clear from the above point, when a double consonant occurs, each one of them has to be pronounced separately (i.e. it has to be geminated) since they belong to two separate syllables, like in ‘එන්·න - en·nə’ (come).",
+   "Sinhala is a rhotic language, so the letter ‘r’ should be pronounced even when it stands alone as 'ර් - r'.",
+   "In certain words, some consonant combinations fuse into one character",
+   "For certain consonants, the following diacritic can add the sound '-ra/-rə': 'ක්‍ර - kra/krə', ප්‍ර - pra/prə etc. It can be combined with some other diacritics to denote the corresponding sounds: 'ක්‍රි - kri', 'ක්‍රෝ - krō' etc. So the ‘Sri’ in Sri Lanka, which actually should be pronounced ‘shrī' though most people do not, is written ‘ශ්‍රී’.",
+   "The sound '-ya/yə' is often combined with the preceding consonant if that consonant has no attached vowel sound: 'ව්‍ය - vya/vyə', 'ද්‍ය - dhya/dhyə' etc. Some other diacritics can also be added to this combination, like 'ව්‍යූ - ‘vyū'.",
+   "Some consonant letters are written in an attached manner in some words, like 'ක්‍ෂ - ksha'."
+  ],
+  "register": [
+   "A marked difference exists between the spoken and written forms of Sinhala. The simpler spoken variety is found even in informal writing, e.g. in letters among friends. One is likely to hear the written form only in formal announcements and speeches - or in TV/radio newscasts.",
+   "The verb forms කන්න (kannə), බොන්න (bonnə) and so on may often be heard pronounced කන්ඩ (kandə), බොන්ඩ (bondə) and so on. In fact this latter colloquial pattern is more prevalent in the informal speech of many Sri Lankans today, However, the former pattern, which has been used throughout this phrasebook, still sounds a bit more polished. Also, some people may even pronounce those verb forms කන්ට (kantə), බොන්ට (bontə) and so on, though this pattern is becoming less common.",
+   "When making a request, the expression for ‘please’ is almost always left out in everyday speech and the tone of voice as well as a friendly smile will convey the politeness. The request can be made more polite by turning it into a question.",
+   "මට වතුර ටිකක් දෙනවද? (matə vathurə tikak dhenəvadhə?): Will you give me some water? (more polite than the first - more suitable for a request with 'please' in English)",
+   "මට වතුර ටිකක් දෙන්න පුළුවන්ද? (matə vathurə tikak dhennə puluvandhə?): Can you give me some water? (even more polite than the second)"
+  ],
+  "phrases": [
+   {
+    "en": "Open",
+    "t": "විවෘතයි",
+    "pron": "vivruthayi",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Closed",
+    "t": "වසා ඇත",
+    "pron": "vasā Athə",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Entrance",
+    "t": "ඇතුල්වීම",
+    "pron": "Athulvīmə",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Exit",
+    "t": "පිටවීම",
+    "pron": "pitə vīmə",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Push",
+    "t": "තල්ලු කරන්න",
+    "pron": "thallu kərannə",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Pull",
+    "t": "අදින්න",
+    "pron": "adhinnə",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Toilet",
+    "t": "වැසිකිළිය",
+    "pron": "vAsikiliyə",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Men",
+    "t": "පිරිමි",
+    "pron": "pirimi",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Women",
+    "t": "ගැහැණු",
+    "pron": "gAhAnu",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Prohibited, Forbidden",
+    "t": "තහනම්",
+    "pron": "thahanam",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No Entry",
+    "t": "ඇතුල්වීම තහනම්",
+    "pron": "Athulvīmə thahanam",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No Smoking",
+    "t": "දුම්බීම තහනම්",
+    "pron": "dhumbīmə thahanam",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Danger",
+    "t": "අන්ත්‍රාවයි",
+    "pron": "anthrāvayi",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "ආයුබෝවන්.",
+    "pron": "āyubōvan.",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "හලෝ.",
+    "pron": "halō.",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "කොහොමද?",
+    "pron": "kohomədə?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Fine, thank you.",
+    "t": "හොඳින් ඉන්නව, ස්තූතියි. / හොඳයි, ස්තූතියි.",
+    "pron": "hoNDHin innəva, sthūthiyi. / hoNDHayi, sthūthiyi.",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "ඔයාගෙ නම මොකක්ද?",
+    "pron": "oyāge namə mokakdə?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "My name is ______.",
+    "t": "මගෙ නම ______.",
+    "pron": "mage namə _____ .",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Nice to meet you.",
+    "t": "හමුවීම ගැන සන්තෝසයි.",
+    "pron": "hamuvīmə gAnə santhōsayi.",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please.",
+    "t": "කරුණාකරල.",
+    "pron": "kalunākərəla.",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you.",
+    "t": "ස්තූතියි.",
+    "pron": "sthūthiyi.",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "You're welcome.",
+    "t": "සුළු දෙයක්.",
+    "pron": "sulu deyak.",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes.",
+    "t": "ඔව්.",
+    "pron": "ovu.",
+    "note": "agreeing that something is so",
+    "section": "Basics"
+   },
+   {
+    "en": "Yes.",
+    "t": "හා. – This is actually pronounced in a nasalized manner.",
+    "pron": "hā.",
+    "note": "agreeing to act as requested or accept what is being offered",
+    "section": "Basics"
+   },
+   {
+    "en": "No.",
+    "t": "නෑ.",
+    "pron": "nĀ.",
+    "note": "denying that something is so",
+    "section": "Basics"
+   },
+   {
+    "en": "No.",
+    "t": "බෑ.",
+    "pron": "bĀ.",
+    "note": "refusing to act as requested",
+    "section": "Basics"
+   },
+   {
+    "en": "No.",
+    "t": "එපා.",
+    "pron": "epā.",
+    "note": "refusing to accept what is being offered",
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "මහත්තය. - gentleman",
+    "pron": "mahaththəya.",
+    "note": "getting attention from a man",
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "නෝන. - lady",
+    "pron": "nōna.",
+    "note": "getting attention from a woman",
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "හාමුදුරුවනේ. - venerable monk",
+    "pron": "hāmudhuruvənē.",
+    "note": "getting attention from a Buddhist monk",
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "සමාවෙන්න.",
+    "pron": "samāvennə.",
+    "note": "begging pardon",
+    "section": "Basics"
+   },
+   {
+    "en": "I'm sorry.",
+    "t": "කණගාටුයි.",
+    "pron": "kanəgātuyi.",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "ආයුබෝවන්.",
+    "pron": "āyubōvan.",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "ගිහින් එන්නම්.",
+    "pron": "gihin ennam.",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "I can't speak Sinhala/English [well].",
+    "t": "මට [හොඳට] සිංහල/ඉංග්‍රීසි කතා කරන්න බෑ.",
+    "pron": "matə [hoNDHətə] sinhələ/iNGgrīsi kathā kərannə bĀ.",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak English?",
+    "t": "ඔයා ඉංග්‍රීසි කතා කරනවද?",
+    "pron": "oyā iNGgrīsi kathā kərənəvadhə",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Is there someone here who speaks English?",
+    "t": "ඉංග්‍රීසි කතා කරන කවුරු හරි මෙහෙ ඉන්නවද?",
+    "pron": "iNGgrīsi kathā kərənə kavuru hari mehe innəvadə?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Help!",
+    "t": "උදව් කරන්න!",
+    "pron": "udavu kərannə!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Look out!",
+    "t": "බලාගෙනයි!",
+    "pron": "balāgenayi!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning.",
+    "t": "සුබ උදෑසනක්. / ආයුබෝවන්.",
+    "pron": "subə udhĀsənak. / āyubōvan,",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good evening.",
+    "t": "සුබ සැන්දෑවක්. / ආයුබෝවන්.",
+    "pron": "subə sAndhĀvak. / āyubōvan.",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night.",
+    "t": "සුබ රාත්‍රියක්.",
+    "pron": "subə rāthriyak.",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night",
+    "t": "සුබ නින්දක්.",
+    "pron": "subə nindhak.",
+    "note": "to sleep",
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand.",
+    "t": "මට තේරෙන්නෙ නෑ.",
+    "pron": "matə thērenne nĀ.",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where is the toilet?",
+    "t": "වැසිකිළිය කොහෙද?",
+    "pron": "vAsikiliyə kohedhə?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "______ and ______",
+    "t": "______යි ______යි - the ending '-yi' becomes '-uyi' when added to a consonant with no attached vowel sound.",
+    "pron": "______yi ______yi",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "______ or ______",
+    "t": "______ හරි ______ හරි",
+    "pron": "______ hari ______ hari",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Leave me alone.",
+    "t": "මට පාඩුවෙ ඉන්න දෙන්න.",
+    "pron": "matə pāduve innə dennə.",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Don't touch me!",
+    "t": "මාව අල්ලන්න එපා!",
+    "pron": "māvə allannə epāǃ",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'll call the police.",
+    "t": "මම පොලීසියට කතා කරනව.",
+    "pron": "mamə polīsiyətə kathā kərənəva.",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Police!",
+    "t": "පොලිස්!",
+    "pron": "polis!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Stop! Thief!",
+    "t": "අල්ලන්න! හොරෙක්!",
+    "pron": "allannəǃ horek!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need your help.",
+    "t": "මට ඔයාගේ උදව් ඕනැ.",
+    "pron": "matə oyāge udhavu ōnA.",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "It's an emergency.",
+    "t": "මේක හදිස්සියක්.",
+    "pron": "mēkə hadhissiyak.",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm lost.",
+    "t": "මම අතරමං වෙලා.",
+    "pron": "mamə athərəmaNG velā.",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my bag.",
+    "t": "මගෙ බෑග් එක නැති උනා.",
+    "pron": "mage bĀg ekə nAthi unā.",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my wallet.",
+    "t": "මගෙ මුදල් පසුම්බිය නැති උනා.",
+    "pron": "mahe mudhal pasumbiyə nAthi unā.",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm sick.",
+    "t": "මට සනීප නෑ.",
+    "pron": "matə sanīpa nĀ.",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I've been injured.",
+    "t": "මට තුවාලයි.",
+    "pron": "matə thuvālayi.",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I was bitten by a dog.",
+    "t": "මාව බල්ලෙක් කෑව.",
+    "pron": "māvə ballel kĀva.",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I was bitten by a snake.",
+    "t": "මාව සර්පයෙක් කෑව.",
+    "pron": "māvə sarpəyek kĀva.",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I was stung by bees/wasps/hornets.",
+    "t": "මට මීමැස්සො/බඹරු/දෙබරු ඇන්න.",
+    "pron": "matə mīmAsso/baMBəru/dhebəru Anna.",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need a doctor.",
+    "t": "මට දොස්තර කෙනෙක් හම්බ වෙන්න ඕනැ.",
+    "pron": "matə dhosthərə kenek hambə vennə ōnA.",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Can I use your phone?",
+    "t": "මට ඔයාගෙ ෆෝන් එක පාවිච්චි කරන්න පුළුවන්ද?",
+    "pron": "matə oyāge fōn ekə pāvichchi kərannə puluvandhə.",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "1",
+    "t": "එක",
+    "pron": "ekə",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2",
+    "t": "දෙක",
+    "pron": "dhekə",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "3",
+    "t": "තුන",
+    "pron": "thunə",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "4",
+    "t": "හතර",
+    "pron": "hathərə",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "5",
+    "t": "පහ",
+    "pron": "paha",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "6",
+    "t": "හය",
+    "pron": "hayə",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "7",
+    "t": "හත",
+    "pron": "hathə",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "8",
+    "t": "අට",
+    "pron": "atə",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "9",
+    "t": "නමය",
+    "pron": "naməyə",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10",
+    "t": "දහය",
+    "pron": "dhahayə",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "11",
+    "t": "එකොළහ",
+    "pron": "ekolaha",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "12",
+    "t": "දොළහ",
+    "pron": "dholaha",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "13",
+    "t": "දහ තුන",
+    "pron": "dhaha thunə",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "14",
+    "t": "දාහතර",
+    "pron": "dhāhathərə",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "15",
+    "t": "පහළොව",
+    "pron": "pahalovə",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "16",
+    "t": "දාසය",
+    "pron": "dhāsəyə",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "17",
+    "t": "දාහත",
+    "pron": "dhāhathə",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "18",
+    "t": "දහ අට",
+    "pron": "dhaha atə",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "19",
+    "t": "දහ නමය",
+    "pron": "dhaha naməyə",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "20",
+    "t": "විස්ස",
+    "pron": "vissə",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "21",
+    "t": "විසි එක",
+    "pron": "visi ekə",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "22",
+    "t": "විසි දෙක",
+    "pron": "visi dhekə",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "23",
+    "t": "විසි තුන",
+    "pron": "visi thunə",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "30",
+    "t": "තිහ",
+    "pron": "thihə",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "31",
+    "t": "තිස් එක",
+    "pron": "this ekə",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "40",
+    "t": "හතළිහ",
+    "pron": "hathəlihə",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "41",
+    "t": "හතළිස් එක",
+    "pron": "hathəlis ekə",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "50",
+    "t": "පනහ",
+    "pron": "panaha",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "51",
+    "t": "පනස් එක",
+    "pron": "panas ekə",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "60",
+    "t": "හැට",
+    "pron": "hAtə",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "61",
+    "t": "හැට එක",
+    "pron": "hAtə ekə",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "70",
+    "t": "හැත්තෑව",
+    "pron": "hAththĀvə",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "71",
+    "t": "හැත්තැ එක",
+    "pron": "hAththA ekə",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "80",
+    "t": "අසූව",
+    "pron": "asūvə",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "81",
+    "t": "අසූ එක",
+    "pron": "asū ekə",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "90",
+    "t": "අනූව",
+    "pron": "anūvə",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "91",
+    "t": "අනූ එක",
+    "pron": "anū ekə",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100",
+    "t": "සීය",
+    "pron": "sīyə",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "101",
+    "t": "එකසිය එක",
+    "pron": "ekəsiyə ekə",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "200",
+    "t": "දෙසීය",
+    "pron": "dhesīyə",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "201",
+    "t": "දෙසිය එක",
+    "pron": "dhesiyə ekə",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "300",
+    "t": "තුන් සීය",
+    "pron": "thun sīyə",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "301",
+    "t": "තුන් සිය එක",
+    "pron": "thun siyə ekə",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "400",
+    "t": "හාර සීය",
+    "pron": "hārə sīyə",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "500",
+    "t": "පන් සීය",
+    "pron": "pan sīyə",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "600",
+    "t": "හය සීය",
+    "pron": "hayə sīyə",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "700",
+    "t": "හත් සීය",
+    "pron": "hath sīyə",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "800",
+    "t": "අට සීය",
+    "pron": "atə sīyə",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "900",
+    "t": "නම සීය",
+    "pron": "namə sīyə",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1000",
+    "t": "දාහ",
+    "pron": "dhāha",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1001",
+    "t": "එක් දාස් එක",
+    "pron": "ek dhās ekə",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2000",
+    "t": "දෙදාහ",
+    "pron": "dhedhāha",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2001",
+    "t": "දෙදාස් එක",
+    "pron": "dhedhās ekə",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "3000",
+    "t": "තුන් දාහ",
+    "pron": "thun dhāha",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10,000",
+    "t": "දහ දාහ",
+    "pron": "dhaha dhāha",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "11,000",
+    "t": "එකොළොස් දාහ",
+    "pron": "ekolos dhāha",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "12,000",
+    "t": "දොළොස් දාහ",
+    "pron": "dholos dhāha",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "13,000",
+    "t": "දහ තුන් දාහ",
+    "pron": "dhaha thun dhāha",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "14,000",
+    "t": "දාහතර දාහ",
+    "pron": "dhāhathərə dhāha",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "15,000",
+    "t": "පාළොස් දාහ",
+    "pron": "pālos dhāha",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "16,000",
+    "t": "දාසය දාහ",
+    "pron": "dhāsəyə dhāha",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "17,000",
+    "t": "දාහත් දාහ",
+    "pron": "dhāhath dhāha",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "18,000",
+    "t": "දහ අට දාහ",
+    "pron": "dhaha atə dhāha",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "19,000",
+    "t": "දහ නම දාහ",
+    "pron": "dhaha namə dhāha",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "20,000",
+    "t": "විසි දාහ",
+    "pron": "visi dhāha",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "21,000",
+    "t": "විසි එක් දාහ",
+    "pron": "visi ek dhāha",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "30,000",
+    "t": "තිස් දාහ",
+    "pron": "this dhāha",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100,000",
+    "t": "ලක්ෂය",
+    "pron": "lakshəyə",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100,001",
+    "t": "එක් ලක්ෂ එක",
+    "pron": "ek lakshə ekə",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000",
+    "t": "දස ලක්ෂය / මිලියනය",
+    "pron": "dhasə lakshəyə / miliyənəyə",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2,000,000",
+    "t": "විසි ලක්ෂය / මිලියන දෙක",
+    "pron": "visi lakshəyə / miliyənə dhekə",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10,000,000",
+    "t": "කෝටිය / මිලියන දහය",
+    "pron": "kōtiyə / miliyənə dhahayə",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "11,000,000",
+    "t": "එක් කෝටි දස ලක්ෂය / මිලියන එකොළහ",
+    "pron": "ek kōti dhasə lakshəyə / miliyənə ekolaha",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000,000",
+    "t": "සිය කෝටිය / බිලියනය",
+    "pron": "siyə kōtiyə / biliyənəyə",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000,000,000",
+    "t": "ට්‍රිලියනය",
+    "pron": "triliyənəyə",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "number _____",
+    "t": "අංක _____",
+    "pron": "aNGkə _____",
+    "note": "train, bus, etc.",
+    "section": "Numbers"
+   },
+   {
+    "en": "one stamp",
+    "t": "මුද්දරයක්",
+    "pron": "mudhdhərəyak",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "two/three... stamps",
+    "t": "මුද්දර දෙකක්/තුනක්",
+    "pron": "mudhdhərə dhekak/thunak...",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "ten rupees",
+    "t": "රුපියල් දහයක්",
+    "pron": "rupiyal dhahayak",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "one kilo of _____",
+    "t": "_____ කිලෝ එකක්",
+    "pron": "_____ kilō ekak",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "two kilos of _____",
+    "t": "_____ කිලෝ දෙකක්",
+    "pron": "_____ kilō dhekak",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100 grams of _____",
+    "t": "_____ ග්‍රෑම් සීයක්",
+    "pron": "_____ grĀm sīyak",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "250 grams of _____",
+    "t": "_____ ග්‍රෑම් දෙසිය පනහක්",
+    "pron": "_____ grĀm dhesiyə panahak",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "500 grams of _____",
+    "t": "_____ ග්‍රෑම් පන් සීයක්",
+    "pron": "_____ grĀm pan sīyak",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "half",
+    "t": "බාගයක්",
+    "pron": "bāgəyak",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "less",
+    "t": "අඩුවෙන්",
+    "pron": "aduven",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "more",
+    "t": "වැඩියෙන්",
+    "pron": "vAdiyen",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "now",
+    "t": "දැන්",
+    "pron": "dhAn",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "later",
+    "t": "පස්සෙ",
+    "pron": "passe",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "before",
+    "t": "කලින්",
+    "pron": "kalin",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "morning",
+    "t": "උදේ",
+    "pron": "udhē",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "afternoon",
+    "t": "දවල්",
+    "pron": "dhaval",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "evening",
+    "t": "හවස",
+    "pron": "havəsə",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "night",
+    "t": "රෑ",
+    "pron": "rĀ",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "1.00 a.m.",
+    "t": "පෙරවරු එක",
+    "pron": "perəvəru ekə",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "2.00 a.m.",
+    "t": "පෙරවරු දෙක",
+    "pron": "perəvəru dhekə",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "noon",
+    "t": "මධ්‍යහනය",
+    "pron": "maDHyahanəyə",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "1.00 p.m.",
+    "t": "පස්වරු එක",
+    "pron": "pasvaru ekə",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "2.00 p.m.",
+    "t": "පස්වරු දෙක",
+    "pron": "pasvaru dekə",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "midnight",
+    "t": "මධ්‍යම රාත්‍රිය",
+    "pron": "maDHyəmə rāthriyə",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "at 8.00 in the morning",
+    "t": "උදේ අටට",
+    "pron": "udhē Atətə",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "at 9.30 in the morning",
+    "t": "උදේ නමය හමාරට",
+    "pron": "udhē naməyə hamārətə",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "at 2.15 in the afternoon",
+    "t": "දවල් දෙකයි කාලට",
+    "pron": "dhaval dhekayi kālətə",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "at 6.20 in the evening",
+    "t": "හවස හයයි විස්සට",
+    "pron": "havəsə hayayi vissətə",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "at 10.45 at night",
+    "t": "රෑ දහයයි හතළිස් පහට",
+    "pron": "rĀ dhahayayi hathəlis pahatə",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "_____ minute",
+    "t": "විනාඩි/මිනිත්තු _____ක්",
+    "pron": "vinādi / miniththu _____k",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ hour",
+    "t": "පැය _____ක්",
+    "pron": "pAyə ____k",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ day",
+    "t": "දවස් _____ක්",
+    "pron": "dhavas _____k",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ week",
+    "t": "සති _____ක්",
+    "pron": "sathi _____k",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ month",
+    "t": "මාස _____ක්",
+    "pron": "māsə _____k",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ year",
+    "t": "අවුරුදු _____ක්",
+    "pron": "avurudhu _____k",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "today",
+    "t": "අද",
+    "pron": "adhə",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "yesterday",
+    "t": "ඊයෙ",
+    "pron": "īye",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "the day before yesterday",
+    "t": "පෙරේද",
+    "pron": "perēdha",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "tomorrow",
+    "t": "හෙට",
+    "pron": "hetə",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "the day after tomorrow",
+    "t": "අනිද්ද",
+    "pron": "anidhdha",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "this week",
+    "t": "මේ සතියෙ",
+    "pron": "mē sathiye",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "last week",
+    "t": "ගිය සතියෙ",
+    "pron": "giyə sathiye",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "next week",
+    "t": "ලබන සතියෙ / එන සතියෙ",
+    "pron": "labənə sathiye / enə sathiye",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Sunday",
+    "t": "ඉරිදා***",
+    "pron": "iridha",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Monday",
+    "t": "සඳුදා***",
+    "pron": "saNDHudha",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Tuesday",
+    "t": "අඟහරුවාදා***",
+    "pron": "aNGaharuvādha",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Wednesday",
+    "t": "බදාදා***",
+    "pron": "badhādha",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Thursday",
+    "t": "බ්‍රහස්පතින්දා***",
+    "pron": "brahaspəthindha",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Friday",
+    "t": "සිකුරාදා***",
+    "pron": "sikurādha",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Saturday",
+    "t": "සෙනසුරාදා***",
+    "pron": "senəsurādha",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "January",
+    "t": "ජනවාරි",
+    "pron": "janəvāri",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "February",
+    "t": "පෙබරවාරි",
+    "pron": "pebərəvāri",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "March",
+    "t": "මාර්තු",
+    "pron": "mārthu",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "April",
+    "t": "අප්‍රේල්",
+    "pron": "aprēl",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "May",
+    "t": "මැයි",
+    "pron": "mAyi",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "June",
+    "t": "ජූනි",
+    "pron": "jūni",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "July",
+    "t": "ජූලි",
+    "pron": "jūli",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "August",
+    "t": "අගෝස්තු",
+    "pron": "agōsthu",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "September",
+    "t": "සැප්තැම්බර්",
+    "pron": "sApthAmbər",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "October",
+    "t": "ඔක්තෝබර්",
+    "pron": "okthōbər",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "November",
+    "t": "නොවැම්බර්",
+    "pron": "novAmbər",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "December",
+    "t": "දෙසැම්බර්",
+    "pron": "dhesAmbər",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "10.30 a.m.",
+    "t": "පෙ.ව. 10.30",
+    "pron": null,
+    "note": null,
+    "section": "Writing time and date"
+   },
+   {
+    "en": "2.00 p.m.",
+    "t": "ප.ව. 2.00",
+    "pron": null,
+    "note": null,
+    "section": "Writing time and date"
+   },
+   {
+    "en": "5 March 2011",
+    "t": "2011 මාර්තු 5 (2011.03.05)",
+    "pron": null,
+    "note": "March 5, 2011",
+    "section": "Writing time and date"
+   },
+   {
+    "en": "black",
+    "t": "කළු",
+    "pron": "kalu",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "white",
+    "t": "සුදු",
+    "pron": "sudu",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "gray",
+    "t": "අළු",
+    "pron": "alu",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "red",
+    "t": "රතු",
+    "pron": "rathu",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "blue",
+    "t": "නිල්",
+    "pron": "nil",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "yellow",
+    "t": "කහ",
+    "pron": "kaha",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "green",
+    "t": "කොළ",
+    "pron": "kolə",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "orange",
+    "t": "තැඹිලි",
+    "pron": "thAMBili",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "purple",
+    "t": "දම්",
+    "pron": "dham",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "brown",
+    "t": "දුඹුරු",
+    "pron": "dhuMBuru",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "How much is a ticket to _____?",
+    "t": "_____ට ටිකට් එකක් කීයද?",
+    "pron": "_____tə tikət ekak kīyədhə?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "One/Two ticket(s) to _____, please.",
+    "t": "_____ට ටිකට් එකක්/දෙකක් දෙනවද?",
+    "pron": "_____tə tikət ekak/dekak dhenəvadhə?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where does this train/bus go?",
+    "t": "මේ (කෝච්චිය)/(බස් එක) යන්නෙ කොහාටද?",
+    "pron": "mē (kōchchiyə)/(bas ekə) yanne kohātədhə?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where is the train/bus to _____?",
+    "t": "_____ යන (කෝච්චිය)/(බස් එක) කොහෙද?",
+    "pron": "_____ yanə (kōchchiyə)/(bas ekə) kohedhə?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Does this train/bus stop in _____?",
+    "t": "මේ (කෝච්චිය)/(බස් එක) _____ නතර කරනවද?",
+    "pron": "mē (kōchchiyə)/(bas ekə) _____ nathərə kərənəvadhə?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "When does the train/bus for _____ leave?",
+    "t": "_____ යන (කෝච්චිය)/(බස් එක) පිටත් වෙන්නෙ කීයටද?",
+    "pron": "_____ yanə (kōchchiyə)/(bas ekə) pitath venne kīyətədhə?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "When will this train/bus arrive in _____?",
+    "t": "මේ (කෝච්චිය)/(බස් එක) _____ යන කොට කීය වෙයිද?",
+    "pron": "mē (kōchchiyə)/(bas ekə) _____ yanə kotə kīyə veyidhə?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "How do I get to _____?",
+    "t": "______ට යන්නෙ කොහොමද?",
+    "pron": "_____tə yanne kohomədhə?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the train station?",
+    "t": "දුම්රියපොළ...? / ස්ටේෂන් එක...? – more common",
+    "pron": "dhumriyəpolə?... / stēshən ekə?...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the bus station?",
+    "t": "බස් නැවතුම්පොළ...? / බස් ස්ටෑන්ඩ් එක...? – more common",
+    "pron": "bas nAvəthumpolə...? / bas stĀnd ekə...?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the airport?",
+    "t": "ගුවන් තොටුපොළ...? / එයා පෝට් එක...? – more common",
+    "pron": "guvan thotupolə...? / eyā pōt ekə...?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...downtown?",
+    "t": "කඩ සාප්පු තියන හරිය...?",
+    "pron": "kadə sāppu thiyənə hariyə...?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the market?",
+    "t": "මාකට් එක...?",
+    "pron": "mākət ekə...?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the supermarket?",
+    "t": "සුපර්මාකට් එක...?",
+    "pron": "supə(r)mākət ekə...?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the bank?",
+    "t": "බැංකුව...?",
+    "pron": "bANGkuvə...?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the youth hostel?",
+    "t": "ගෙස්ට් හවුස් එක...? – Inexpensive lodges are called ‘guest houses’. Real youth hostels are hard to find in Sri Lanka.",
+    "pron": "gest havus ekə...?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the _____ hotel?",
+    "t": "_____ හෝටලේ...? – Be aware that simple restaurants are also referred to as ‘hotels’.",
+    "pron": "_____ hōtəlē...?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the American/Canadian/Australian/British consulate?",
+    "t": "ඇමරිකාවෙ/කැනඩාවෙ/ඕස්ට්‍රේලියාවෙ/බ්‍රිතාන්‍ය තානාපති කාර්යාලය...?",
+    "pron": "Amərikāve/kAnədāve/ōstrēliyāve/brithānyə thānāpəthi kāryāləyə...?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Where are there a lot of...",
+    "t": "ගොඩක්...තියෙන්නෙ කොහෙද?",
+    "pron": "godak...thiyenne kohedhə?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...hotels?",
+    "t": "...හෝටල්...?",
+    "pron": "...hōtal...?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...restaurants?",
+    "t": "...රෙස්ටොරන්ට්...?",
+    "pron": "...restorənt...?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...bars?",
+    "t": "...බාර්...?",
+    "pron": "...bār...?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...sites to see?",
+    "t": "...බලන්න වටින තැන්...?",
+    "pron": "...balannə vatinə thAn...?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Can you show me on the map?",
+    "t": "මට සිතියමේ පෙන්නන්න පුළුවන්ද?",
+    "pron": "matə sithiyəmē pennannə puluvandhə?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "street",
+    "t": "පාර",
+    "pron": "pārə",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn left.",
+    "t": "වමට හැරෙන්න.",
+    "pron": "vamətə hArennə.",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn right.",
+    "t": "දකුණට හැරෙන්න.",
+    "pron": "dhakunətə hArennə.",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "left",
+    "t": "වම් පැත්තෙ",
+    "pron": "vam pAththe",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "right",
+    "t": "දකුණු පැත්තෙ",
+    "pron": "dhakunu pAththe",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "straight ahead",
+    "t": "කෙළින්ම",
+    "pron": "kelinmə",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "towards the _____",
+    "t": "_____ පැත්තට",
+    "pron": "_____ pAththətə",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "past the _____",
+    "t": "_____ට පස්සෙ",
+    "pron": "_____tə passe",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "before the _____",
+    "t": "_____ට කලින්",
+    "pron": "_____tə kalin",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Watch for the _____.",
+    "t": "_____ බලාගෙන යන්න.",
+    "pron": "_____ balāgenə yannə.",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "intersection",
+    "t": "හංදිය",
+    "pron": "haNGdhiyə",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "north",
+    "t": "උතුරට",
+    "pron": "uthurətə",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "south",
+    "t": "දකුණට",
+    "pron": "dhakunətə",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "east",
+    "t": "නැගෙනහිරට",
+    "pron": "nAgenəhirətə",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "west",
+    "t": "බස්නාහිරට",
+    "pron": "basnāhirətə",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "uphill",
+    "t": "කන්ද උඩහට",
+    "pron": "kandhə udəhatə",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "downhill",
+    "t": "කන්ද පහළට",
+    "pron": "kandhə pahalətə",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Taxi!",
+    "t": "ටැක්සි!",
+    "pron": "tAksi!",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "I want to take a three-wheeler taxi.",
+    "t": "මට ත්‍රී වීලර් එකක යන්න ඕනැ.",
+    "pron": "matə thrī vīlər ekəkə yannə ōnA.",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me to _____, please.",
+    "t": "මාව _____ට ගෙනියනවද?",
+    "pron": "māvə _____tə geniyənəvadhə?",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "How much does it cost to get to _____?",
+    "t": "_____ට යන්න කීයක් වෙනවද?",
+    "pron": "_____tə yannə kīyak venəvadhə?",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "That's too much. Can't you reduce it?",
+    "t": "ගාන වැඩියි. අඩු කරන්න බැරිද?",
+    "pron": "gānə vAdiyi. adu kərannə bAridhə?",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "I'll give you _____ rupees.",
+    "t": "රුපියල් _____ක් දෙන්නම්.",
+    "pron": "rupiyal _____k dhennam.",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me there, please.",
+    "t": "මාව එහාට ගෙනියනවද?",
+    "pron": "māvə ehātə geniyənəvadhə?",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Do you have any rooms available?",
+    "t": "ඔයාල ළඟ කාමර තියනවද?",
+    "pron": "oyāla laNGə kāmərə thiyənəvadhə?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "How much is a room for one person/two people?",
+    "t": "(එක් කෙනෙකුට)/(දෙන්නෙකුට) කාමරයක් කීයද?",
+    "pron": "(ek kenekutə)/(dennekutə) kāmərəyak kīyədhə?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Does the room come with...",
+    "t": "කාමරේ...තියනවද?",
+    "pron": "kāmərē...thiyənəvadhə?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bedsheets?",
+    "t": "...ඇඳ ඇතිරිලි...?",
+    "pron": "...ANDHə Athirili...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...towels?",
+    "t": "...තුවා...?",
+    "pron": "...thuvā...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...pillows?",
+    "t": "...කොට්ට...?",
+    "pron": "...kottə...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a bathroom?",
+    "t": "...නාන කාමරයක්...?",
+    "pron": "...nānə kāmərəyak...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a telephone?",
+    "t": "...ටෙලිෆෝන් එකක්...?",
+    "pron": "...telifōn ekak...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a TV?",
+    "t": "...ටී. වී. එකක්...?",
+    "pron": "...tī. vī. ekak...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...air conditioning?",
+    "t": "...ඒ. සී....?",
+    "pron": "...ē. sī....",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a mosquito net?",
+    "t": "...මදුරු දැලක්...?",
+    "pron": "...madhuru dhAlak...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "May I see the room first?",
+    "t": "මට කාමරේ කලින් බලන්න පුළුවන්ද?",
+    "pron": "matə kāmərē kalin balannə puluvandhə?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have anything quieter?",
+    "t": "මීට වඩා (සද්ද අඩු) එකක් තියනදද?",
+    "pron": "mītə vadā (sadhdhə adu) ekak thiyənəvadhə?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bigger?",
+    "t": "...ලොකු...?",
+    "pron": "...loku...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cleaner?",
+    "t": "...පිරිසිදු...?",
+    "pron": "...pirisidu...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cheaper?",
+    "t": "...ලාබ...?",
+    "pron": "...lābə...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "හරි, මම මේක ගන්නව.",
+    "pron": "hari, mamə mēkə gannəva.",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I will stay for _____ night(s).",
+    "t": "මම රෑ _____ක් නවතිනව.",
+    "pron": "mamə rĀ _____k navəthinəva.",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you suggest another hotel?",
+    "t": "වෙන හෝටලයක් කියන්න පුළුවන්ද?",
+    "pron": "venə hōtətəyak kiyannə puluvandhə?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have a safe?",
+    "t": "ඔයාල ළඟ (සේප්පුවක්) තියනවද?",
+    "pron": "oyāla laNGə (sēppuvak) thiyənəvadhə?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...lockers?",
+    "t": "...ලොකර්...?",
+    "pron": "...lokər...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Is breakfast/supper included?",
+    "t": "(උදේ කෑම) / (රෑ කෑම) මිළට ඇතුළත්ද?",
+    "pron": "(udhē kĀmə)/(rĀ kĀmə) milətə Athulathdhə?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "What time is breakfast/supper?",
+    "t": "(උදේ කෑම) / (රෑ කෑම) තියෙන්නෙ කීයටද?",
+    "pron": "(udhē kĀmə)/(rĀ kĀmə) thiyenne kīyətədhə?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Please clean my room.",
+    "t": "මගෙ කාමරේ සුද්ද කරනවද?",
+    "pron": "mage kāmərē sudhdhə kərənəvadhə?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can I have another _____?",
+    "t": "මට තව _____ ගන්න පුළුවන්ද?",
+    "pron": "matə thavə _____ gannə puluvandhə?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...towel?",
+    "t": "...තුවායක්...?",
+    "pron": "...thuvāyak...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...pillow?",
+    "t": "...කොට්ටයක්...?",
+    "pron": "...kottəyak...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...blanket?",
+    "t": "...පොරවනයක්...?",
+    "pron": "...porəvənəyak...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you wake me at _____?",
+    "t": "මාව _____ට ඇහැරවන්න පුළුවන්ද?",
+    "pron": "māvə _____tə ĀhĀrəvannə puluvandhə?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I want to check out.",
+    "t": "මට බිල ගෙවල යන්න ඕනැ.",
+    "pron": "matə bilə gevəla yannə ōnA.",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you accept American/Australian/Canadian dollars?",
+    "t": "ඔයාල ඇමරිකාවෙ/කැනඩාවෙ/ඕස්ට්‍රේලියාවෙ ඩොලර් ගන්නවද?",
+    "pron": "oyāla Amərikāve/kAnədāve/ōstrēliyāve dolər gannəvadhə?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept British pounds?",
+    "t": "ඔයාල බ්‍රිතාන්‍ය පවුම් ගන්නවද?",
+    "pron": "oyāla brithānyə pavum gannəvadhə?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept credit cards?",
+    "t": "ඔයාල ක්‍රෙඩිට් කාඩ් ගන්නවද?",
+    "pron": "oyāla kredit kād gannəvadhə?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change money for me?",
+    "t": "මට සල්ලි මාරු කරල දෙන්න පුළුවන්ද?",
+    "pron": "matə salli māru kərəla dhennə puluvandhə?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get money changed?",
+    "t": "මට සල්ලි මාරු කර ගන්න පුළුවන් කොහෙන්ද?",
+    "pron": "matə salli māru kərə gannə puluvan kohendhə?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change a traveler's check for me?",
+    "t": "මට ට්‍රැවලර්ස් චෙක් එකක් මාරු කරල දෙන්න පුළුවන්ද?",
+    "pron": "matə travələ(r)s chek ekak māru kərəla dhennə puluvandhə?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get a traveler's check changed?",
+    "t": "මට ට්‍රැවලර්ස් චෙක් එකක් මාරු කර ගන්න පුළුවන් කොහෙන්ද?",
+    "pron": "matə travələ(r)s chek ekak māru kərə gannə puluvan kohendhə?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "What is the exchange rate?",
+    "t": "මාරු කරන රේට් එක මොකක්ද?",
+    "pron": "māru kərənə rēt ekə mokakdhə?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where is an automatic teller machine (ATM)?",
+    "t": "සල්ලි ගන්න මැෂිමක් (ඒ. ටී. එම්. එකක්) තියෙන්නෙ කොහෙද?",
+    "pron": "salli gannə mAshimak (ā. tī. em. ekak) thiyenne kohedhə?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Sri Lankan rupees",
+    "t": "(ලංකාවෙ) රුපියල්",
+    "pron": "(lankāve) rupiyal",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "A table for one person/two people, please.",
+    "t": "(එක් කෙනෙකුට)/(දෙන්නෙකුට) මේසයක් තියනවද?",
+    "pron": "(ek kenekutə)/(dhennekutə) mēsəyak thiyənəvadhə?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look at the menu, please?",
+    "t": "මට මෙනූ එක බලන්න පුළුවන්ද?",
+    "pron": "matə menū ekə balannə puluvandhə?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look in the kitchen?",
+    "t": "මට කුස්සිය බලන්න පුළුවන්ද?",
+    "pron": "matə kussiyə balannə puluvandhə?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a house specialty?",
+    "t": "මෙහෙ විශේෂ කෑමක් තියනවද?",
+    "pron": "mehe vishēshə kĀmak thiyənəvadhə?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a local specialty?",
+    "t": "මේ පළාතේ විශේෂ කෑමක් තියනවද?",
+    "pron": "mē palāthe vishēshə kĀmak thiyənəvadhə?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I'm a vegetarian.",
+    "t": "මම මස් මාළු කන්නෙ නෑ.",
+    "pron": "mamə mas mālu kanne nĀ.",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat pork.",
+    "t": "මම ඌරු මස් කන්නෙ නෑ.",
+    "pron": "mamə ūru mas kanne nĀ.",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat beef.",
+    "t": "මම හරක් මස් කන්නෙ නෑ.",
+    "pron": "mamə harak mas kanne nĀ.",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I only eat kosher/halal food.",
+    "t": "මම කන්නෙ කොෂර්/හලාල් කෑම විතරයි.",
+    "pron": "mamə kanne koshər/halāl kĀmə vithərayi.",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can you make it \"lite\", please?",
+    "t": "මේක තෙල් අඩුව හදන්න පුළුවන්ද?",
+    "pron": "mēkə thel aduvə hadhannə puluvanthə?",
+    "note": "less oil/butter/lard",
+    "section": "Eating"
+   },
+   {
+    "en": "fixed-price meal",
+    "t": "සෙට් මෙනූ එක",
+    "pron": "set menū ekə",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "à la carte",
+    "t": "මෙනූ එකෙන්",
+    "pron": "menū eken",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "breakfast",
+    "t": "උදේ කෑම",
+    "pron": "udhē kĀmə",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "lunch",
+    "t": "දවල් කෑම",
+    "pron": "dhaval kĀmə",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": "තේ බොන්න කන කෑම",
+    "pron": "thē bonnə kanə kĀmə",
+    "note": "meal",
+    "section": "Eating"
+   },
+   {
+    "en": "dinner",
+    "t": "රෑ කෑම",
+    "pron": "rĀ kĀmə",
+    "note": "supper",
+    "section": "Eating"
+   },
+   {
+    "en": "I want _____.",
+    "t": "මට _____ ඕනැ.",
+    "pron": "matə _____ ōnA.",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want a dish containing _____.",
+    "t": "මට _____ තියන කෑමක් ඕනැ.",
+    "pron": "matə _____ thiyənə kĀmak ōnA.",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want a dish without _____.",
+    "t": "මට _____ නැති කෑමක් ඕනැ.",
+    "pron": "matə _____ nAthi kĀmak ōnA.",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have some _____?",
+    "t": "මට _____ ටිකක් ගන්න පුළුවන්ද?",
+    "pron": "matə _____ tikak gannə puluvandhə?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "chicken",
+    "t": "කුකුල් මස්",
+    "pron": "kukul mas",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beef",
+    "t": "හරක් මස්",
+    "pron": "harak mas",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "fish",
+    "t": "මාළු",
+    "pron": "mālu",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "dried fish",
+    "t": "කරවල",
+    "pron": "karəvələ",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "ham",
+    "t": "හැම්",
+    "pron": "hAm",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "sausage",
+    "t": "සොසේජ්",
+    "pron": "sosēj",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "cheese",
+    "t": "චීස්",
+    "pron": "chīs",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "eggs",
+    "t": "බිත්තර",
+    "pron": "biththərə",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salad",
+    "t": "සැලඩ්",
+    "pron": "sAləd",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "soup",
+    "t": "සුප්",
+    "pron": "sup",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) vegetables",
+    "t": "(අළුත්) එළවලු",
+    "pron": "(aluth) eləvəlu",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) fruit",
+    "t": "(අළුත්) පළතුරු",
+    "pron": "(aluth) paləthuru",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "bread",
+    "t": "පාන්",
+    "pron": "pān",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "toast",
+    "t": "ටෝස්ට්",
+    "pron": "tōst",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "butter",
+    "t": "බටර්",
+    "pron": "batər",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "jam",
+    "t": "ජෑම්",
+    "pron": "jĀm",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "noodles",
+    "t": "නූඩ්ල්ස්",
+    "pron": "nūdls",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "string hoppers",
+    "t": "ඉඳි ආප්ප – steamed noodles",
+    "pron": "iNDHi āppə",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "hoppers",
+    "t": "ආප්ප – a bowl-shaped crêpe with a soft middle and crispy edge",
+    "pron": "āppə",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "pol roti",
+    "t": "පොල් රොටී – a type of unleavened bread with scraped coconut and spices",
+    "pron": "pol rotī",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "pittu",
+    "t": "පිට්ටු – steamed cylinders of ground rice and scraped coconut",
+    "pron": "pittu",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "chickpeas",
+    "t": "කඩල",
+    "pron": "kadələ",
+    "note": "garbanzo",
+    "section": "Eating"
+   },
+   {
+    "en": "cowpeas",
+    "t": "කව්පි",
+    "pron": "kavupi",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "green gram",
+    "t": "මුං ඇට",
+    "pron": "muNG Atə",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "rice",
+    "t": "බත්",
+    "pron": "bath",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "dhal",
+    "t": "පරිප්පු",
+    "pron": "parippu",
+    "note": "lentils",
+    "section": "Eating"
+   },
+   {
+    "en": "beans",
+    "t": "බෝංචි",
+    "pron": "bōNGchi",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "potatoes",
+    "t": "අර්තාපල් /අල",
+    "pron": "arthāpal / alə",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tomatoes",
+    "t": "තක්කලි",
+    "pron": "thakkali",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "pumpkin",
+    "t": "වට්ටක්ක",
+    "pron": "vattakka",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "ladies' fingers",
+    "t": "බණ්ඩක්ක",
+    "pron": "bandakka",
+    "note": "okra",
+    "section": "Eating"
+   },
+   {
+    "en": "brinjal",
+    "t": "වම්බටු",
+    "pron": "vambatu",
+    "note": "aubergine/eggplant",
+    "section": "Eating"
+   },
+   {
+    "en": "Thai eggplant",
+    "t": "තලන බටු",
+    "pron": "thalənə batu",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "wild eggplant",
+    "t": "තිබ්බටු",
+    "pron": "thibbatu",
+    "note": "turkey berry",
+    "section": "Eating"
+   },
+   {
+    "en": "banana flower",
+    "t": "කෙසෙල් මුව",
+    "pron": "kesel muvə",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "jakfruit (jackfruit",
+    "t": "කොස්",
+    "pron": "kos",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "snake gourd",
+    "t": "පතෝල",
+    "pron": "pathōlə",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "bitter gourd",
+    "t": "කරවිල",
+    "pron": "karəvilə",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "cucumber",
+    "t": "කැකිරි/පිපිඥ්ඥ",
+    "pron": "kAkiri/pipiGNGNa",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "leeks",
+    "t": "ලීක්ස්",
+    "pron": "līks",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "carrot",
+    "t": "කැරට්",
+    "pron": "kArət",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "cabbage",
+    "t": "ගෝව",
+    "pron": "gōva",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "radish",
+    "t": "රාබු",
+    "pron": "rābu",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beetroot",
+    "t": "බීට් රූට්",
+    "pron": "bīt rūt",
+    "note": "beet",
+    "section": "Eating"
+   },
+   {
+    "en": "capsicum",
+    "t": "මාළු මිරිස්",
+    "pron": "mālu miris",
+    "note": "green pepper",
+    "section": "Eating"
+   },
+   {
+    "en": "spinach",
+    "t": "නිවිති",
+    "pron": "nivithi",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Indian pennywort",
+    "t": "ගොටු කොළ",
+    "pron": "gotu kolə",
+    "note": "centella",
+    "section": "Eating"
+   },
+   {
+    "en": "vegetable mallum",
+    "t": "කොළ මැල්ලුම් – shredded leafy vegetable mixed with scraped coconut and spices",
+    "pron": "kolə mAllum",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "cooked",
+    "t": "උයපු",
+    "pron": "uyəpu",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "fried",
+    "t": "බැදපු",
+    "pron": "bAdhəpu",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tempered",
+    "t": "තෙම්පරාදු කරපු",
+    "pron": "thempərādhu kərəpu",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "coconut",
+    "t": "පොල්",
+    "pron": "pol",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "scraped coconut",
+    "t": "ගාපු පොල්",
+    "pron": "gāpu pol",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "coconut sambol",
+    "t": "පොල් සම්බෝල – scraped coconut mixed with ground chilli (chili), onion etc.",
+    "pron": "pol sambōlə",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "coconut milk",
+    "t": "පොල් කිරි",
+    "pron": "pol kiri",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "coconut oil",
+    "t": "පොල් තෙල්",
+    "pron": "pol thel",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "chilli",
+    "t": "මිරිස්",
+    "pron": "miris",
+    "note": "chili",
+    "section": "Eating"
+   },
+   {
+    "en": "black pepper",
+    "t": "ගම් මිරිස්",
+    "pron": "gam miris",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salt",
+    "t": "ලුනු",
+    "pron": "lunu",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "onions",
+    "t": "ලූනු",
+    "pron": "lūnu",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "garlic",
+    "t": "සුදු ලූනු",
+    "pron": "sudu lūnu",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "cumin",
+    "t": "සූදුරු",
+    "pron": "sūdhuru",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "fennel",
+    "t": "මාදුරු",
+    "pron": "mādhuru",
+    "note": "sweet cumin",
+    "section": "Eating"
+   },
+   {
+    "en": "fenugreek",
+    "t": "උළු හාල්",
+    "pron": "ulu hāl",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "curry leaves",
+    "t": "කරපිංච",
+    "pron": "karəpiNGcha",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "cardamom",
+    "t": "කරදමුංගු",
+    "pron": "karədhəmuNGgu",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "cloves",
+    "t": "කරාබුනැටි",
+    "pron": "karābunAti",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "nutmeg",
+    "t": "සාදික්ක",
+    "pron": "sādhikka",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "mace",
+    "t": "වසාවාසි",
+    "pron": "vasāvāsi",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "ginger",
+    "t": "ඉඟුරු",
+    "pron": "iNGuru",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "turmeric",
+    "t": "කහ",
+    "pron": "kaha",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "mustard",
+    "t": "අබ",
+    "pron": "abə",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "coriander",
+    "t": "කොත්තමල්ලි",
+    "pron": "koththəmalli",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "cinnamon",
+    "t": "කුරුඳු",
+    "pron": "kuruNDHu",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tamarind",
+    "t": "සියඹල",
+    "pron": "siyəMBəla",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "gamboge",
+    "t": "ගොරක",
+    "pron": "gorəkə",
+    "note": "gambooge, Malabar tamarind",
+    "section": "Eating"
+   },
+   {
+    "en": "lemongrass",
+    "t": "සේර",
+    "pron": "sērə",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "screwpine",
+    "t": "රම්පෙ",
+    "pron": "rampe",
+    "note": "fragrant pandanus",
+    "section": "Eating"
+   },
+   {
+    "en": "rice and curry",
+    "t": "බතුයි වෑංජනයි – typical Sri Lankan rice served with a number of other dishes called curries, some of which can be quite spicy",
+    "pron": "bathuyi vĀNGjənayi",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "rice with _____",
+    "t": "_____ එක්ක බත්",
+    "pron": "_____ ekkə bath",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "...fish curry",
+    "t": "මාළු වෑංජනයක්...",
+    "pron": "mālu vĀNGjənəyak...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "...chicken curry",
+    "t": "කුකුල් මස් වෑංජනයක්...",
+    "pron": "kukul mas vĀNGjənəyak...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "...beef curry",
+    "t": "හරක් මස් වෑංජනයක්...",
+    "pron": "harak mas vĀNGjənəyak...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "...pork curry",
+    "t": "ඌරු මස් වෑංජනයක්...",
+    "pron": "ūru mas vĀNGjənəyak...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "...crab curry",
+    "t": "කකුළුවො වෑංජනයක්...",
+    "pron": "kakuluvo vĀNGjənəyak...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "...prawn (shrimp) curry",
+    "t": "ඉස්සො වෑංජනයක්...",
+    "pron": "isso vĀNGjənəyak...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "...dhal (lentil) curry",
+    "t": "පරිප්පු වෑංජනයක්...",
+    "pron": "parippu vĀNGjənəyak...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "...vegetable curries",
+    "t": "එළවලු වෑංජන...",
+    "pron": "eləvəlu vĀNGjənə...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "fried rice",
+    "t": "ෆ්‍රයිඩ් රයිස් – stir-fried rice mixed with minced vegetables, eggs and meat",
+    "pron": "frayid rayis",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "yellow rice",
+    "t": "කහ බත් – rice stir-fried with turmeric, onion, curry leaves etc.",
+    "pron": "kaha bath",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "biriyani",
+    "t": "බුරියානි – rice stir-fried with turmeric and other spices, mixed with meat or fish",
+    "pron": "buriyāni",
+    "note": "biryani, buriyani",
+    "section": "Eating"
+   },
+   {
+    "en": "lamprais",
+    "t": "ලම්ප්‍රයිස් – rice boiled in stock, served with a special curry and meatballs",
+    "pron": "lamprayis",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "naan",
+    "t": "නාන් – a type of unleavened bread",
+    "pron": "kōpi",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "godamba roti",
+    "t": "ගෝදම්බ රොටී – a type of oily unleavened bread",
+    "pron": "gōdhambə rotī",
+    "note": "paratha",
+    "section": "Eating"
+   },
+   {
+    "en": "kottu",
+    "t": "කොත්තු – unleavened bread shredded and mixed with stir-fried vegetables and, optionally, meat or fish",
+    "pron": "koththu",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "thosai",
+    "t": "තෝසෙ – a pancake of ground rice, lentils and spices",
+    "pron": "thōse",
+    "note": "dosa",
+    "section": "Eating"
+   },
+   {
+    "en": "vadei",
+    "t": "වඩේ – deep-fried balls or rings of ground lentils and spices",
+    "pron": "vadē",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can you make it less spicy, please?",
+    "t": "මේක සැර අඩුවට හදන්න පුළුවන්ද?",
+    "pron": "mēkə sArə aduvətə hadhannə puluvandhə?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a glass of _____?",
+    "t": "මට _____ වීදුරුවක් ගන්න පුළුවන්ද?",
+    "pron": "matə _____ vīdhuruvak gannə puluvandhə?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a cup of _____?",
+    "t": "මට _____ කෝප්පයක් ගන්න පුළුවන්ද?",
+    "pron": "matə _____ kōppəyak gannə puluvandhə?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a bottle of _____?",
+    "t": "මට _____ බෝතලයක් ගන්න පුළුවන්ද?",
+    "pron": "matə _____ bōthələyak gannə puluvandhə?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "coffee",
+    "t": "කෝපි",
+    "pron": "kōpi",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": "තේ",
+    "pron": "thē",
+    "note": "drink",
+    "section": "Eating"
+   },
+   {
+    "en": "sugar",
+    "t": "සීනි",
+    "pron": "sīni",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "milk",
+    "t": "කිරි",
+    "pron": "kiri",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "faluda",
+    "t": "ෆලූඩා*** – a milkshake with rose syrup, vaniila ice cream, basil seeds etc.",
+    "pron": "falūda",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "fruit juice",
+    "t": "පළතුරු යුෂ",
+    "pron": "paləthuru yushə",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "king coconut / king coconut water",
+    "t": "තැඹිලි / තැඹිලි වතුර – an orange-colored coconut known for the liquid inside",
+    "pron": "thAMBili / thAMBili vathurə",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(bubbly) water",
+    "t": "සෝඩා***",
+    "pron": "sōda",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "water",
+    "t": "වතුර",
+    "pron": "vathurə",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beer",
+    "t": "බියර්",
+    "pron": "biyər",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "red/white wine",
+    "t": "රතු/සුදු වයින්",
+    "pron": "rathu/sudhu vayin",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Excuse me, waiter?",
+    "t": "පොඩ්ඩක් එනවද?",
+    "pron": "poddak enəvadhə?",
+    "note": "getting attention of server",
+    "section": "Eating"
+   },
+   {
+    "en": "What’s there for dessert?",
+    "t": "අතුරුපසට මොනවද තියෙන්නෙ?",
+    "pron": "athurupasətə monəvadhə thiyenne?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I have the dessert now?",
+    "t": "මට දැන් අතුරුපස ගන්න පුළුවන්ද?",
+    "pron": "matə dhAN athurupasə gannə puluvandhə?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "curd and treacle",
+    "t": "කිරි පැණි - typical Sri Lankan dessert of buffalo-milk yogurt with syrup made from the sap of palm-tree flowers",
+    "pron": "kiri pAni",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "fruit",
+    "t": "පළතුරු",
+    "pron": "paləthuru",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "fruit salad",
+    "t": "ෆ්රුට් සැලඩ්",
+    "pron": "frut sAləd",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "banana",
+    "t": "කෙසෙල්",
+    "pron": "kesel",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "mango",
+    "t": "අඹ",
+    "pron": "aMBə",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "pineapple",
+    "t": "අන්නාසි",
+    "pron": "annāsi",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "watermelon",
+    "t": "පැණි කොමඩු",
+    "pron": "pAni komədu",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "papaya",
+    "t": "පැපොල්",
+    "pron": "pApol",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "orange",
+    "t": "දොඩම්",
+    "pron": "dhodam",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "apple",
+    "t": "ඇපල්",
+    "pron": "Apəl",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "grapes",
+    "t": "මිදි",
+    "pron": "midhi",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "custard apple",
+    "t": "වැලි අනෝද",
+    "pron": "vAli anōdha",
+    "note": "sugar apple, sweetsop",
+    "section": "Eating"
+   },
+   {
+    "en": "soursop",
+    "t": "කටු අනෝද",
+    "pron": "katu anōdha",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "mangosteen",
+    "t": "මැංගුස්ටින්",
+    "pron": "mANGgustin",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "rambutan",
+    "t": "රඹුටන් – a small, lychee-like fruit",
+    "pron": "raMButan",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(ripe) jakfruit (jackfruit",
+    "t": "වරක – a large fruit with a spiky skin",
+    "pron": "varəka",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "durian",
+    "t": "දූරියන් – a fruit with a spiky skin and peculiar smell",
+    "pron": "dhūriyan",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I'm finished.",
+    "t": "මම කාල ඉවරයි.",
+    "pron": "mamə kāla ivərayi.",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "It was delicious.",
+    "t": "කෑම රසට තිබුන.",
+    "pron": "kĀmə rasətə thibuna.",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Please clear the plates.",
+    "t": "පිඟන් අරන් යනවද?",
+    "pron": "piNGan aran yanəvadhə?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "The bill (check), please.",
+    "t": "බිල ගේනවද?",
+    "pron": "bilə gēnəvadhə?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Do you serve alcohol?",
+    "t": "සැර බීම තියනවද?",
+    "pron": "sĀrə bīmə thiyənəvadhə?",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Is there table service?",
+    "t": "මේසෙට ගෙනත් දෙනවද?",
+    "pron": "mēsetə genath dhenəvadhə?",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A beer/two beers, please.",
+    "t": "බියර් එකක්/දෙකක් දෙනවද?",
+    "pron": "biyər ekak/dekak denəvadhə?",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A glass of red/white wine, please.",
+    "t": "රතු/සුදු වයින් වීදුරුවක් දෙනවද?",
+    "pron": "rathu/sudu vayin vīdhuruvak denəvadhə?",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A pint, please.",
+    "t": "පයින්ට් එකක් දෙනවද?",
+    "pron": "payint ekak dhenəvadhə?",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A bottle, please.",
+    "t": "බෝතලයක් දෙනවද?",
+    "pron": "bōthələyak dhenəvadhə?",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "_____ (hard liquor) and _____ (mixer), please.",
+    "t": "_____ එක්ක _____ දෙනවද?",
+    "pron": "mixer / hard liquor / _____(mixer) ekkə _____(hard liquor) dhenəvadhə?",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "whiskey",
+    "t": "විස්කි",
+    "pron": "viski",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "vodka",
+    "t": "වොඩ්කා***",
+    "pron": "vodka",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "rum",
+    "t": "රම්",
+    "pron": "ram",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "arrack",
+    "t": "අරක්කු – typical Sri Lankan distilled alcoholic drink made from the fermented sap of the coconut flower",
+    "pron": "arakku",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "water",
+    "t": "වතුර",
+    "pron": "vathurə",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "club soda",
+    "t": "සෝඩා***",
+    "pron": "sōda",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "tonic water",
+    "t": "ටොනික්",
+    "pron": "tonik",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "orange juice",
+    "t": "දොඩම් යුෂ",
+    "pron": "dhodam yushə",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Coke",
+    "t": "කොකා කෝලා***",
+    "pron": "kokā kōla",
+    "note": "soda",
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have any bar snacks?",
+    "t": "බයිට් මොනව හරි තියනවද?",
+    "pron": "bayit monəva hari thiyənəvadhə?",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "One more, please.",
+    "t": "තව එකක් දෙනවද?",
+    "pron": "thavə ekak dhenəvadhə?",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Another round, please.",
+    "t": "තව රවුමක් දෙනවද?",
+    "pron": "thavə ravumak dhenəvadhə?",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "When is closing time?",
+    "t": "වහන්නෙ කීයටද?",
+    "pron": "vahanne kīyətədhə?",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Cheers!",
+    "t": "චියර්ස්!",
+    "pron": "chiyə(r)s!",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have...?",
+    "t": "...තියනවද?",
+    "pron": "...thiyənəvadhə?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Do you have this in my size?",
+    "t": "මේකෙ මගෙ සයිස් එක තියනවද?",
+    "pron": "mēke mage sayis ekə thiyənəvadhə?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "How much is this?",
+    "t": "මේක කීයද?",
+    "pron": "mēkə kīyədhə?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "That's too expensive.",
+    "t": "ගනං වැඩියි.",
+    "pron": "ganaNG vAdiyi.",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Would you take _____?",
+    "t": "ඔයා _____ ගන්න කැමතිද?",
+    "pron": "oyā _____ gannə kAməthidhə?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "expensive",
+    "t": "ගනං",
+    "pron": "ganaNG",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "cheap",
+    "t": "ලාබයි",
+    "pron": "lābayi",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I can't afford it.",
+    "t": "මට මේක ගන්න සල්ලි නෑ.",
+    "pron": "matə mēkə gannə salli nĀ.",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I don't want it.",
+    "t": "මට මේක එපා.",
+    "pron": "matə mēkə epā.",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "You're cheating me.",
+    "t": "ඔයා මාව රවට්ටනව.",
+    "pron": "oyā māvə ravattənəva.",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I'm not interested.",
+    "t": "මම කැමැති නෑ. (mamə kAməthi nĀ.)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "හරි, මම මේක ගන්නව.",
+    "pron": "hari, mamə mēkə gannəva.",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Can I have a bag?",
+    "t": "මට බෑග් එකක් දෙන්න පුළුවන්ද?",
+    "pron": "matə bĀg ekak dhennə puluvandhə?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Do you ship overseas?",
+    "t": "ඔයාල පිටරටට එවනවද?",
+    "pron": "oyāla pitəratətə evənəvadhə?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I need...",
+    "t": "මට...ඕනැ.",
+    "pron": "matə...ōnA.",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...toothpaste.",
+    "t": "...ටූත්පේස්ට්...",
+    "pron": "...tūthpēst...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a toothbrush.",
+    "t": "...දත් බුරුසුවක්...",
+    "pron": "...dhath burusuvak...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...sanitary pads (sanitary towels, sanitary napkins).",
+    "t": "...සනීපාරක්ෂක තුවා...",
+    "pron": "...sanīpārakshəkə thuvā...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...soap.",
+    "t": "...සබන්...",
+    "pron": "...saban...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...shampoo.",
+    "t": "...ෂැම්පු...",
+    "pron": "shAmpu...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...pain reliever.",
+    "t": "...කැක්කුම්වලට බේතක්...",
+    "pron": "...kAkkumvələtə bēthak...",
+    "note": "e.g., aspirin or ibuprofen",
+    "section": "Shopping"
+   },
+   {
+    "en": "...cold medicine.",
+    "t": "...හෙම්බිරිස්සාවට බේතක්...",
+    "pron": "...hembirissāvətə bēthak...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...stomach medicine.",
+    "t": "...බඩේ අමාරුවට බේතක්...",
+    "pron": "...badē amāruvətə bēthak...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a razor.",
+    "t": "...රේසර් එකක්...",
+    "pron": "...rēsər ekak...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an umbrella.",
+    "t": "...කුඩයක්...",
+    "pron": "...kudəyak...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...sunblock lotion.",
+    "t": "...අව්වෙන් ආරක්ෂාවට ක්‍රීම්...",
+    "pron": "...avuven ārakshāvətə krīm...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a mosquito repellent.",
+    "t": "...මදුරුවො නොඑන්න යමක්...",
+    "pron": "...madhuruvo no-ennə yamak...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a postcard.",
+    "t": "...පොස්ට්කාඩ් එකක්...",
+    "pron": "...pōstkād ekak...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...postage stamps.",
+    "t": "...මුද්දර...",
+    "pron": "...mudhdhərə...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...batteries.",
+    "t": "...බැට්රි...",
+    "pron": "...bAtri...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a SIM card.",
+    "t": "...සිම් එකක්...",
+    "pron": "...sim ekak...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a memory card.",
+    "t": "...මෙමරි කාඩ් එකක්...",
+    "pron": "...meməri kād ekak...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...writing paper.",
+    "t": "...ලියුම් ලියන කඩදාසි...",
+    "pron": "...liyum liyənə kadədhāsi...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a pen.",
+    "t": "...පෑනක්...",
+    "pron": "...pĀnak...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language books.",
+    "t": "...ඉංග්‍රීසි පොත්...",
+    "pron": "...iNGgrīsi poth...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language magazines.",
+    "t": "...ඉංග්‍රීසි සඟරා...",
+    "pron": "...iNGgrīsi saNGərā...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-language newspaper.",
+    "t": "...ඉංග්‍රීසි පත්තරයක්...",
+    "pron": "...iNGgrīsi paththərəyak...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a Sinhala-English dictionary.",
+    "t": "...සිංහල-ඉංග්‍රීසි ශබ්දකෝෂයක්...",
+    "pron": "...siNGhələ-iNGgrīsi shabdhəkōshəyak...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I want to rent a car.",
+    "t": "මට කාර් එකක් කුළියට ගන්න ඕනැ.",
+    "pron": "matə kār ekak kuliyətə gannə ōnA.",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Can I get insurance?",
+    "t": "මට රක්ෂණයක් ගන්න පුළුවන්ද?",
+    "pron": "matə rakshənəyak gannə puluvandhə?",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "stop",
+    "t": "නවතිනු",
+    "pron": "navəthinu",
+    "note": "on a street sign",
+    "section": "Driving"
+   },
+   {
+    "en": "one way",
+    "t": "එක් අතකට පමණයි",
+    "pron": "ek athəkətə pamənayi",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "give way",
+    "t": "මාර්ගය ඉඩ දෙන්න",
+    "pron": "mārgəyə idə dhennə",
+    "note": "yield",
+    "section": "Driving"
+   },
+   {
+    "en": "no parking",
+    "t": "වාහන නැවැත්වීම තහනම්",
+    "pron": "vāhanə nAvAthvīmə thahanam",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "speed limit",
+    "t": "වේග සීමාව",
+    "pron": "vēgə sīmāvə",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "petrol station",
+    "t": "පිරවුම් හල",
+    "pron": "pirəvum halə",
+    "note": "gas station",
+    "section": "Driving"
+   },
+   {
+    "en": "petrol",
+    "t": "පෙට්‍රල්",
+    "pron": "petrəl",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "diesel",
+    "t": "ඩීසල්",
+    "pron": "dīsəl",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "I haven't done anything wrong.",
+    "t": "මම කිසි වැරැද්දක් කරල නෑ.",
+    "pron": "mamə kisi vArAdhdhak kərəla nĀ.",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "It was a misunderstanding.",
+    "t": "ඒක වැරදි වැටහීමක්.",
+    "pron": "ēkə vArədhi vAtəhīmak.",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Where are you taking me?",
+    "t": "ඔයා මාව කොහෙද අරන් යන්නෙ?",
+    "pron": "oyā māvə kohedhə aran yanne?",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Am I under arrest?",
+    "t": "මාව අත්අඩංගුවට අරගනද?",
+    "pron": "māvə ath-adaNGguvətə arəgənədhə?",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I am an American/Australian/British/Canadian citizen.",
+    "t": "මම ඇමරිකාවෙ/ඕස්ට්‍රේලියාවෙ/බ්‍රිතාන්‍ය/කැනඩාවේ පුරවැසියෙක්.",
+    "pron": "mamə Amərikāve/kAnədāve/ōstrēliyāve/brithānyə purəvAsiyek.",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to the American/Australian/British/Canadian embassy/consulate.",
+    "t": "මට ඇමරිකාවෙ/කැනඩාවෙ/ඕස්ට්‍රේලියාවෙ/බ්‍රිතාන්‍ය තානාපති කාර්යාලයට කතා කරන්න ඕනැ.",
+    "pron": "matə Amərikāve/kAnədāve/ōstrēliyāve/brithānyə thānāpəthi kāryāləyətə kathā kərannə ōnA.",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to a lawyer.",
+    "t": "මට නීතිඥයෙකුට කතා කරන්න ඕනැ.",
+    "pron": "matə nīthiGNəyekutə kathā kərannə ōnA.",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Can I just pay a fine now?",
+    "t": "මට දැන් දඩයක් ගෙවල දාන්න පුළුවන්ද?",
+    "pron": "matə dhAn dhadəyak gevəla dhānnə puluvandhə?",
+    "note": null,
+    "section": "Authority"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

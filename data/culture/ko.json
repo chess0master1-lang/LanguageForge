@@ -1,0 +1,3491 @@
+{
+ "id": "ko",
+ "name": "Korean",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "ko",
+ "countries": [
+  {
+   "name": "South Korea",
+   "iso2": "KR",
+   "share": 100,
+   "cldrStatus": "official",
+   "url": "https://en.wikivoyage.org/wiki/South_Korea",
+   "rev": 5446669,
+   "respect": [
+    "Korean names follow the East Asian order of family name followed by given name. Someone called 홍길동 (Hong Gil Dong) has the family name Hong and the given name Gil Dong. Koreans often, but not always, preserve their East Asian name order in English. However, many Koreans have an English nickname (which may simply be the initials of their given Korean name); when using it, they will use the Western name order.",
+    "When addressing other people, Koreans generally use the other person's family and given name + -ssi (씨) for most situations. Addressing someone by just their given name is only done when addressing children of elementary school age or younger, and very close friends. Using just the family name is generally not done in Korea, as Koreans consider it to be condescending, since it implies that you are talking down to someone of a lower social status. (It would also be confusing, since nearly half of all Koreans have one of the three most common family names: Kim, Lee, or Park.)",
+    "Ssi is the default suffix, but others you might encounter are:",
+    "-nim (님) — People above you, from bosses up to deities, as well as customers",
+    "-gakha (각하) — Foreign politicians and diplomats",
+    "-a/-ya (아/야) — Close friends, and junior family members",
+    "-gun (군) — Young boys",
+    "-yang (양) — Young girls",
+    "To avoid being overly formal or familiar, stick with full name + -ssi unless the person tells you otherwise.",
+    "In business settings, -ssi is often substituted with a job position/title, with the suffix -nim added to the back to the job position/title for people in a senior position to you. Often, the name is dropped altogether, so an employee may simply address his company's president as sajang-nim (사장님 \"Honored Mr./Ms. President\").",
+    "In English, it's okay to use just the family name, or family name plus initials of their given name. However, it's more proper to use their job title (even if it's a mouthful) than \"Mr./Miss\". Our example Hong Gil Dong from before might be called General Manager Hong, or General Manager G.D. Hong, or Mr. Hong if he's a low-level employee without a title.",
+    "If unsure how to call someone, feel free to ask; even Koreans can get confused by it. They may also mix up the order of your name, referring to you as Mr. John or President Mary. (If your given name is Kim, to avoid confusion you may want to go by Kimberly/Kimball. If you're a Lee, you should perhaps use a different name.)",
+    "Coming from a land of strict Confucian hierarchy and etiquette, Koreans are regarded as reserved and well-mannered. As a visitor, you will not be expected to know every nuance, but making an effort will certainly be appreciated. The further you are away from metropolitan areas the more conservative the people are. Nevertheless, most South Koreans are welcoming towards foreign tourists, and as long as you show a modicum of respect towards their culture, will do their best to make your visit a pleasant one. American visitors can expect a particularly warm welcome, as most South Koreans admire American culture.",
+    "Much like their neighbours, Koreans place a solid emphasis on \"saving face\", thus, Koreans are generally indirect communicators. That being said, they tend to be a bit more straightforward and assertive than people in other East Asian countries. A \"yes\" doesn't mean \"yes\"; you have to read between the lines to figure out what someone means.",
+    "Gestures and facial expressions are not commonly used when conversing, giving some the impression that Koreans are \"stern\".",
+    "Personal appearance is very important. Korean women and men generally pay very close attention to their physical appearance. To get the most amount of respect, dress smartly and conservatively and groom yourself well.",
+    "Koreans bow to each other to show their respect when they meet. They may also shake hands. (When shaking hands, particularly with someone older, support your right arm with your left hand.) However, with people you know well, a quick nod of the head and a simple \"Annyeonghaseyo\" (안녕하세요, \"Hello\") should suffice.",
+    "It is very important to remove your shoes when entering many places in Korea. You are always expected to take off your shoes in someone's home. It is also required in many good restaurants (especially family-run ones), smaller hospitals, medical clinics and dentists. Leave your shoes by the front door; indoor slippers may be provided.",
+    "It's common for Koreans to ask you personal questions. If you feel a question is too personal, answer indirectly.",
+    "Koreans respect their elders and authority figures. If anyone in a position of authority (policeman, your superiors at work, a teacher) requests you to do something, you are expected to respect them and do it. In public transportation, you are always expected to give up your seat to someone older than you (the phrase \"실례합니다, 여기 앉으시겠습니까?\" Sillyehabnida, yeogi ahnzusigetsupnikka?, which means, \"Excuse me, would you like this seat?\", might come in handy). Remember to compose yourself and behave maturely around those much older than you; elders and authority figures generally don't take kindly to being spoken to or addressed inappropriately.",
+    "When picking something up or taking something from somebody older, always use two hands. If you have to use one hand, you can support your right arm with your left hand.",
+    "South Korean households often have strict rules about recycling: for example, one bin may be for paper only and another in the kitchen may be for food/drink containers. Each district in Korea has its own unique recycling scheme. Garbage bags must be purchased from a supermarket and must be of the type designated for your local community.",
+    "Never pour your own drink when dining with Koreans, but always take the initiative to pour for others. When dining with Koreans, the oldest or most senior should always eat first.",
+    "It is common to hear people talking loudly in restaurants as a sign of being happy and enjoying the food.",
+    "Do not be surprised or taken aback if your Korean counterpart subtly denies praise or compliments coming from you. Koreans believe that denying a compliment shows humility and modesty. If you compliment a Korean, expect them to say \"anieyo\" (아니에요, \"No\"), \"geureon malsseum maseyo\" (그런 말씀 마세요, \"Please don't say that\"), or a variation thereof. Don't say \"thank you\" to a compliment, as that will come off as arrogant.",
+    "Pride in the nation forms one of the key pillars of Korean culture. Saying what you like about the country might get you on someone's good side, while criticism of the country by a foreigner is likely to elicit a hostile response from Koreans.",
+    "Koreans are neither Chinese nor Japanese; they are a separate people with a unique culture, and will be deeply offended if you confuse them for anything else.",
+    "Avoid talking about North Korea. Relations between the two Koreas are incredibly tense: praising or talking positively about North Korea will engender strong reactions from people. On the other hand, do not criticize North Korea either, as its people are ultimately still considered fellow Koreans, and you are a foreigner.",
+    "There is significant ongoing friction with Japan because of the country's wars with and occupation by Japan, especially with the status of comfort women. Most Koreans do not, however, resent ordinary Japanese visitors (or indeed people who have been to Japan) as long as they are respectful enough about the issues.",
+    "Cultural and historiographical disputes with China can be a sensitive issue, and South Koreans often accuse China of appropriating Korean history and culture, such as cuisine and clothes. This is further complicated by the fact that China today has territory that was part of historical Korean kingdoms, and a large ethnic Korean minority. Protests about these are generally less vocal than contemporary issues with Japan however.",
+    "Business cards (명함 myeongham) in particular are treated very respectfully and formally. How you treat someone's business card is seen as representing how you will treat the person. Make sure to pack more than you'll need, as not having a business card to present is a serious faux pas. There's a lot of nuanced etiquette, but here are some basics:",
+    "When presenting a business card, orient it so it's readable by the person you're giving it to, and use both hands to present or receive one. Juniors give their cards to seniors first; people of equal rank can exchange simultaneously using your right hand to give yours and left hand to receive theirs. Take the time to read the card and confirm their name and job title. (Korean business cards are often bilingual, sometimes on opposite sides of the card.)",
+    "You can ask permission to write notes on the back of a card if you need to. It's disrespectful to fold a card or place it in your back pocket (where you'll sit on it!). Instead, you should arrange cards on the table (in order of seniority) to help you remember who's who. When it's time to leave, then you can pack the cards in a nice case to keep them pristine; if you don't have one, hold on to them until you're out of sight before pocketing them.",
+    "Given the long history of unwanted intervention in Korea by foreign nations, Koreans are understandably rather sensitive about political discussions. You should avoid discussing the following topics since they are never going to achieve anything but getting you onto someone's bad side:",
+    "Japan's annexation and brutal colonization of Korea until 1945. In particular, do not display the Rising Sun Flag, such as on your t-shirt or badge on your backpack; this is equivalent to displaying the Nazi flag in the West.",
+    "Japan's lack of sufficient recognition and apology over the sexual enslavement of Korean \"comfort women\" during World War II",
+    "Japan's recurring territorial claims over the South Korean-ruled island of Dokdo",
+    "The Korean war and anything to do with North Korea",
+    "Misconduct of American soldiers in South Korea",
+    "Any deference of the South Korean military towards the United States military",
+    "Any international sporting controversies where South Korean athletes are involved",
+    "Do not refer to the sea east of South Korea as the \"Sea of Japan\" (even though this is by far the most accepted name internationally). Always refer to it as the \"East Sea\" (동해 Donghae).",
+    "Domestic politics — Korean politics is bitterly divided between left and right. Many of the ideological issues are however quite different from those you may be familiar with in your home country, and Koreans generally do not take kindly to foreigners commenting about their domestic politics, even if your views happen to align with theirs.",
+    "Should your hosts bring these topics up, it is best to just listen and avoid any debates.",
+    "Religion in South Korea has changed a great deal over time, with today's main religions, Buddhism and Christianity, having been oppressed over the past centuries. Today just under half of Koreans state that they have no religious affiliation. There are practically no tensions at all between the different groups, with religion being usually regarded as a personal choice.",
+    "Buddhism was historically the main religion in Korea (albeit often suppressed in favor of Confucianism), and Buddhist temples are major tourist attractions throughout the country. As in India, China, and other countries there are Buddhist swastikas representing good luck on display at religious buildings. You will notice they are drawn in reverse to the one used in Nazi Germany, and they in no way represent antisemitism. When visiting Buddhist temples you should be respectful by not making too much noise, eating or drinking. You'll sometimes face fake monks in the streets playing their wooden bells for donation, but this practice was abolished a very long ago by the most Buddhism communities, meaning that those monks will probably be a scam.",
+    "South Korea has a high proportion of Christians (18% of the population are Protestant and 11% are Roman Catholic) and dozens of churches can be found in absolutely every major city. Protestants in South Korea tend to be strongly conservative and frequently highly evangelical, sending a large number of missionaries abroad (rivaling the United States in this regard). Catholics often combine elements of Buddhism, Confucianism and Korean shamanism into their faith. South Korea is also home to a myriad of new religions based on Christianity (such as the Unification Church), which may be deemed as controversial sects or cults or as apostasy or a heresy by others. It is common for both strangers and acquaintances to ask you to come to their church, although offense will not usually be taken if you decline.",
+    "Korean Shamanism, also known as Muism, is the indigenous religion of the Korean people since ancient times. Although it is professed by less than 1% of South Koreans today, its practices and beliefs are known to most and to some extent still practiced by many people, having been incorporated into both Christian and Buddhist rituals.",
+    "Confucianism was often promoted as the state ideology during Korea's history, and although it is not as strictly adhered to as in the past, the majority of Koreans will be familiar with its teachings and practices, and even today government officials are still required to sit Confucian examinations.",
+    "While smoking in South Korea is not quite as popular as in Japan or China, many Korean men and an increasing number of South Korean women smoke, and it's fairly cheap compared to much of Europe and America. A pack of twenty costs around ₩5,000 and cigarettes can be bought from all convenience stores. Koreans favor mild cigarettes (around 6 mg tar) so Korean-made cigarettes may taste bland and flavorless compared to those from America or Europe, and even the South Korean-produced Western cigarettes are much lighter than the originals (e.g., full-strength Marlboro Reds in South Korea have only 8 mg tar, the same as Marlboro Lights in the U.S.). If you prefer your own brand, buy them at duty-free when you enter the country.",
+    "Smoking is forbidden in public buildings, public transport and restaurants. Various establishments will tacitly allow smoking despite the ban, although they will never explicitly tell you that you can smoke, for fear of legal repercussions. Smoking in public is also banned, but this is largely unenforced and designated smoking areas are sparse.",
+    "Dedicated smoking rooms can be found around transport hubs and other large buildings.",
+    "Female smokers may give a negative impression to some Koreans, as smoking is not considered feminine here."
+   ],
+   "talk": [
+    "South Koreans speak Korean, and knowing a few words of this will come in very handy. The language is rather drastically different from any Western language in its grammar, and pronunciation is rather difficult for the English speaker to get right (though not tonal). Depending on which part of the country you go to, different dialects are spoken, though standard Korean, which is based on the Seoul dialect, is understood and spoken by almost everyone. Most notably among the dialects, the Gyeongsang dialect spoken around Busan and Daegu is considered to be rather rough and aggressive compared to standard Korean, and the Jeju dialect spoken on Jeju Island is known for being almost incomprehensible to speakers of standard Korean.",
+    "Despite over 80 years of separation, the Korean language is fundamentally the same in the North and South. The main differences are the large number of English words that South Koreans have borrowed, whereas North Korean uses indigenous or Russian-derived words instead. Descriptions of political and social structures are also entirely different as a direct result of their different ideological directions.",
+    "The Korean writing system is deceptively simple. Although it looks at first glance to be as complex as Chinese or Japanese, it is a unique and simple alphabetic writing system called hangul (한글 hangeul) where letters are stacked up into blocks that represent syllables. It was designed by a committee and looks like simple lines, boxes, and little circles, but it is remarkably consistent, logical, and quick to pick up. A royal document from 1446 describing hangul said that \"A wise man can acquaint himself with them before the morning is over; a stupid man can learn them in the space of ten days.\"",
+    "Learning to read hangul before you arrive in Korea will make traveling easier, as many signs and menus are written in hangul only. Furthermore, the Korean words for many common products are often English loan words, but will be written in hangul, such as 주스 (juseu, \"juice\") or 컴퓨터 (keompyuteo, \"computer\"). If you can read hangul, you'll find surviving in Korea surprisingly easy.",
+    "Korean words can sometimes be written with much more complex Chinese characters, known as hanja (한자, 漢字) in Korean; these were largely abolished in 1968, but occasionally appear in restaurant menus, signs and advertising as an aesthetic choice, and a few basic characters are still widely understood. Nowadays, hanja are mainly used for disambiguation if the meaning is ambiguous when written in hangul; in such instances, the hanja is usually written in parentheses next to the hangul. Hanja are also used to mark Korean chess pieces, country names in some newspaper headlines, and personal names in some legal documents.",
+    "The transliteration of Korean words in Roman letters can be quite inconsistent, and adjacent signs for the same place such as Gwangalli and Kwanganri are common. In 2000, the government standardized the Revised Romanization system also used in Wikivoyage, but you will frequently encounter older McCune–Reischauer spellings and just plain weird spellings. Notably, words beginning with g, d, b, j may be spelled with k, t, p, ch instead, and the vowels eo and eu may be spelled o and u. The letters l, r and n also get swapped often, and the vowels i and u are sometimes written as ee and oo respectively. In foreign words imported into Korean, f turns into p, so a cup of keopi (\"coffee\") or a round of golpeu (\"golf\").",
+    "Most South Koreans will have learned some level of English at school, and many younger adults can work with the basics. Increased tourism from around East Asia means that basic English is the common way to communicate in shops and restaurants. However, it is less common to find locals conversant in English, and you may have difficulty with advanced queries even in hotels and airports. Generally reading and writing comes much easier.",
+    "A typical experience for Western travelers in South Korea is to be approached by children interested in practicing their English skills. They will often take a picture of you for their school class as proof that they really talked to you.",
+    "Older folks may also still speak some Japanese. The city of Busan, being a short trip from Fukuoka in Japan, has more Japanese speakers per capita, and the dialect in Busan is more similar to Japanese in the same way that the Japanese dialect in Fukuoka also has a strong Korean influence. However, many Koreans (especially older ones) still resent the Japanese for the atrocities committed during the occupation, so you should always try English first, and only use Japanese as a last resort. Thanks to the Korean Wave (hallyu) of Korean pop music and soap operas throughout East Asia, many shopkeepers in touristy areas speak some Japanese, Mandarin, or Cantonese.",
+    "Korean Sign Language (한국 수화 언어 Hanguk Suhwa Eoneo, or just 수화 suhwa, \"signing\") is an official language of South Korea since 2016, equal in status with spoken Korean. It is mutually intelligible with Japanese and Taiwanese Sign Languages, but not with Chinese Sign Language, Auslan, American Sign Language, or others."
+   ]
+  },
+  {
+   "name": "North Korea",
+   "iso2": "KP",
+   "share": 88,
+   "cldrStatus": "official",
+   "url": "https://en.wikivoyage.org/wiki/North_Korea",
+   "rev": 5437240,
+   "respect": [
+    "North and South Koreans share a common culture; you may find the various respect tips in the South Korea article to be of help.",
+    "Your tour guide in North Korea is your best friend. They will do their best to explain the rules and what is expected from you. If a guide tells you not to do something, listen to them. If you're not sure about something, ask. That said, you should refrain from discussing sensitive subjects such as politics, economic systems, and human rights.",
+    "Any time you engage in unbecoming conduct, your guide will be blamed for being unable to control you, and they will be penalised for your misbehaviour. Always think before you act, and think before you speak; future tourists could face restrictions on what they can do in the country because of your behaviour. In short, you have other people than yourself to consider when it comes to your behaviour.",
+    "Consider giving small gifts like cigarettes, skin creams, and so on to your guides. This will garner respect from the guides and depending on how well you conduct yourself, they may even take you to places and events in North Korea they wouldn't usually go to.",
+    "Although there are many terrific photo opportunities in North Korea, the DPRK has stringent photography laws. This largely depends on what guide you've been assigned. Do not take photographs of anything of strategic importance (i.e. places with soldiers/police officers, etc.), photographs that negatively portray the country, and things you've been told not to photograph. The North Korean authorities take these rules very seriously.",
+    "The government of the DPRK — in particular the leaders Kim Il-sung, Kim Jong-il and Kim Jong-un — are, at least publicly, very highly revered in North Korean culture. While slavish devotion is not expected from tourists, any form of disrespect — such as criticisms or insults — towards the Kim dynasty, the Workers' Party of Korea, the North Korean government, Songun, and Juche is taken very seriously and severely punished. Keep your personal views about them to yourself.",
+    "Do not crumple, desecrate, inappropriately use, tamper with, or mishandle anything — this applies to newspapers, books, stamps, postcards, political posters, and money — bearing the names and images of the North Korean government, Kim Il-Sung, Kim Jong-Il, and Kim Jong-un. This is tantamount to treason, for which you can be severely punished.",
+    "It is advisable to refer to North Korea as the Democratic People's Republic of Korea (DPRK), the official name for the country.",
+    "For self-explanatory reasons, avoid praising South Korea, as doing so would attract unwanted attention from the North Korean authorities, and may invite more trouble than what it's worth. For similar reasons, avoid praising the United States and Japan – both countries are considered adversaries of North Korea. With North Korea adopting an anti-reunification policy in early 2024, what was politically correct has become the greatest incorrectness in North Korea.",
+    "Most, if not all, tour groups to the DPRK are asked to solemnly bow and lay flowers on one or two occasions in front of statues of Kim Il-sung and Kim Jong-il when visiting monuments of national importance. If you are not prepared to do this, you should not visit North Korea. When photographing statues, especially Mansudae, you are required to get the entire statue in the picture. Formal dress is also expected at important monuments such as Mansudae or visiting the Kumsusang Memorial Palace.",
+    "North Korea is officially atheist. The regime promotes a national philosophy of self-reliance called Juche (주체) which some would categorize as a quasi-religion that pervades all aspects of life in the country. As a tourist, you will not be expected to observe this, although you must always be respectful towards symbols of Juche which are often the images of past and present leaders Kim Il-sung, Kim Jong-il and Kim Jong-un.",
+    "Other religions such as Christianity and Buddhism are vigorously suppressed in practice with severe punishment being given to followers. You should refrain from any religious discussions during your time in North Korea, and be aware that any form of religious proselytizing is dealt with very seriously by the regime, with foreign missionaries having previously been sentenced to life imprisonment in labor camps. With this in mind, be careful of performing even personal religious rituals or bringing religious items into the country and preferably do not do so at all."
+   ],
+   "talk": [
+    "The official language is Korean. North Koreans are quite picky about referring to Korean as chosŏn-mal (조선말), not hangugeo (both mean \"Korean language\", but the names of Korea refer to different historic periods). The language is rather drastically different from any Western language in its grammar, and while the language isn't tonal, its pronunciation is rather difficult for the English speaker to get right. It has various dialects; standard North Korean (문화어 munhwaŏ) is ostensibly based on the Pyong'an dialect spoken in Pyongyang, but in reality is still deeply rooted in the Seoul dialect which was the standard before Korea was split.",
+    "Despite decades of separation, the Korean language in both North Korea and South Korea is fundamentally the same. The main differences are around the large amount of English words that South Korean has borrowed, whereas North Korean uses indigenous or Russian derived words instead. Descriptions of political and social structures are also completely different as a direct result of the different ideological directions of both countries; the most significant example is that words referring to the ruling Kim family are always bolded in North Korea.",
+    "The Korean writing system is deceptively simple. Although it looks at first glance to be as complex as Chinese or Japanese, it is a unique and simple alphabetic writing system called chosŏn'gŭl (조선글) by North Koreans, and hangul (한글 hangeul) by the rest of the world, where letters are stacked up into blocks that represent syllables. It was designed by a committee and looks like simple lines, boxes and little circles, but it is remarkably consistent, logical and quick to pick up. A document from 1446 describing hangul said that \"A wise man can acquaint himself with them before the morning is over; a stupid man can learn them in the space of ten days.\"",
+    "Essentially all sources for learning Korean abroad will teach South Korean, which does have slightly different usage: some letters have different names, the sorting order is different, and there are some minor differences in pronunciation and spelling.",
+    "North Korea completely abolished Chinese hanja characters in the late 1940s and uses the chosŏn'gŭl alphabet exclusively, though you may still encounter Chinese characters in historical sites such as Buddhist temples.",
+    "North Korea uses its own unique system for romanization of Korean, which is mostly similar to the older McCune–Reischauer system. In South Korea and the rest of the world, Revised Romanization is more common.",
+    "Most guides will speak fairly decent English (some better than others) and will translate for you. Some guides can also speak Mandarin, German, Russian, Japanese and Spanish.",
+    "There is no law preventing citizens of the DPRK from interacting with tourists, although locals are often discouraged from speaking with foreigners and language can prove to be an additional barrier. A visit to the DPRK around their holidays may give you more of a chance to interact with the locals.",
+    "North Korea has its own sign language, which is not mutually intelligible with Korean Sign Language as used in South Korea; it's unclear if it's related to any other sign languages, or how widespread it is."
+   ]
+  },
+  {
+   "name": "China",
+   "iso2": "CN",
+   "share": 0.15,
+   "cldrStatus": "official_regional",
+   "url": "https://en.wikivoyage.org/wiki/China",
+   "rev": 5446887,
+   "respect": [
+    "Names can be a complicated matter in China. Except for certain ethnic minorities, names always follow the East Asian naming order of family name followed by given name; this is usually done in English as well. Someone called 陈晓明 (Chén Xiǎomíng) therefore has the surname \"Chen\" and the given name \"Xiaoming\". Many Chinese acquire English names, which may have no relation to their Chinese name (and are sometimes quite unusual words or non-words). When using their English name, they will likely switch their name to Western name order (given name followed by family name).",
+    "It's usually okay to address adult friends and children by given names, although using their full name is also common. In formal situations, the default is to address people using their family names with a title, or their full names with a title if necessary to disambiguate. Occupational titles are even used outside the workplace, so a teacher may be called \"Teacher Zhang\" (张老师 Zhāng Lǎoshī) even outside the classroom, and a manager or business owner may be called \"Boss Huang\" (黄老板 Huáng Lǎobǎn). Generic titles of varying commonness include Xiānshēng (先生, \"Mr.\" or \"Sir\"), Tàitai (太太, \"Madam\" or \"Mrs.\"), and Nǚshì (女士, \"Ms.\"). The informal prefixes Lǎo- (老, \"Old\" or \"Elder\") and Xiǎo- (小, \"Young\" or \"Little\") are also commonly used, but you should avoid calling someone these unless you know the person well.",
+    "The title \"comrade\" (同志) is rarely used nowadays.",
+    "Buddhist monks and nuns are customarily assessed as Shīfu (师父), while Taoist priests are customarily addressed as Dàozhǎng (道长).",
+    "While the title Xiǎojiě (小姐) is commonly used in Taiwan, Malaysia and Singapore as an equivalent for the English \"Miss\", it is a euphemism for \"prostitute\" in mainland China and hence should be avoided.",
+    "Names for familial relationships (e.g. big sister, uncle) are frequently used for acquaintances and even strangers based on their age relative to you. It will usually be clear from context, but generally when someone refers to another person as \"Brother Zhang\" or \"Aunt Zhang\", even in English, they probably don't mean a family member.",
+    "Ethnic minorities often have their own naming conventions and modes of address, which can sometimes be very different from those of the Han majority. The foolproof method is therefore to ask how somebody would like to be addressed.",
+    "Foreigners are still a rare breed in most parts of China, which means that how you interact with people there may well shape their impression of your country or even of foreigners in general. Follow the law, be polite, and try to leave a good impression as it affects the general reputation of foreigners in China.",
+    "Unlike Japan and South Korea where bowing is extremely common, in China the practice did not survive into the modern era, and is now only used in certain formal occasions such as marriage ceremonies, funerals, religious rituals, and by students greeting teachers in school. Give a soft handshake when greeting someone, which can be accompanied by a slight bow.",
+    "Buddhist monks and nuns should be greeted by placing your palms together at chest level with your thumb and fingers pointing upwards (similar to the Thai wai), and bowing your head slightly while saying Ēmìtuófó (阿弥陀佛).",
+    "Personal space more or less does not exist in China. Elevators and buses can get very crowded. It's common and acceptable for someone to come in close contact with you or to bump into you and say nothing. Don't get mad, as they'll be surprised and most likely won't even understand why you're offended.",
+    "Important items such as business cards or important papers are given and received with both hands.",
+    "Business cards in particular are treated very respectfully and formally. How you treat someone's business card is seen as representing how you will treat the person. When accepting a business card, use both hands to pick it up by the corners, give a slight bow of your head, and take the time to read the card and confirm how to pronounce the person's name. It's disrespectful to write on a card, fold it, or place it in your back pocket (where you'll sit on it!); a nice case to keep cards pristine is preferable to a pocket.",
+    "Smoking is increasingly less common amongst younger Chinese, but is still highly prevalent, especially among men. \"No smoking\" signs are routinely ignored in some places, and it's not unusual for someone to smoke in an elevator or even in the hospital. Some cities now forbid smoking in most restaurants, but enforcement varies. Beijing has one of the nation's strictest smoking laws: you are not allowed to smoke anywhere with a roof; again, enforcement is patchy. Western restaurants seem to be the only ones who consistently enforce the ban. Masks would be a good idea for long distance bus trips.",
+    "If you smoke, it's always considered polite to offer a cigarette to those you meet. This rule applies almost exclusively to men, but under certain circumstances, such as a club, it's okay to offer cigarettes to women.",
+    "In homes and some other buildings, slippers or sandals are worn indoors. If your hosts are wearing slippers at home, and especially if there is carpet on the floor, remove your shoes and ask for a pair of slippers before you enter, even if your host says you don't have to.",
+    "Saving face is an important concept in Chinese culture, and this concept extends beyond the individual to one's family (including extended family), and even the country. Pointing out mistakes directly may cause embarrassment. If you have to, call the person to one side and tell them in private.",
+    "Humility is highly valued in traditional Chinese culture, and bragging about your achievements is in general not well received. It is also customary to politely turn down any compliments you receive from others; do not say \"thank you\" to a compliment as that will come across as arrogant.",
+    "Chinese people sometimes criticize their own country, but you are highly advised not to do it yourself, as the same things being said by a foreigner tend not to be received so well.",
+    "The elderly are traditionally treated with special respect in Chinese society. When riding in public transport, you are expected to give up your seat for elderly passengers; failure to do so would invite scorn from your fellow passengers, and could result in you being publicly shamed on social media.",
+    "Swastikas have been used in Buddhist temples since the 5th century to represent Dharma, universal harmony, and the balance of opposites. Like the case for other Asian countries, it does not represent Nazism.",
+    "When visiting temples, do not point at the statues of deities with your index finger, as this is very rude. Use your thumb or an up-facing open palm instead. Do not step on the doorstep when entering the temple; always be sure to step over it. At temples that have three doors, always enter using the right door and exit using the left door (facing inward).",
+    "Outside of a business context, casual clothes are acceptable at most places, including expensive restaurants. Temples generally expect visitors to be dressed modestly. Sleeveless or low-cut tops are uncommon and may stand out. At the beach or the pool, conservative swimsuits are much more common than bikinis. However, women can generally dress more freely in China than in Japan or South Korea.",
+    "In rural areas, it is normal for shrines and tombstones erected for the deceased to be near the roadside. Do not take pictures of graveyards or tombstones. Doing so will provoke significant hostility if you are caught as it is believed to bring misfortune to a community, and can result in your immediate expulsion from the area.",
+    "When visiting someone's home, a small gift is always welcome. Wine, fruit, or some trinket from your native country are common. When receiving a gift, it is generally rude to open it in front of the person who gave it to you unless (s)he specifically tells you to do so. Wait until the person has left and open it in private.",
+    "Some items are not given as gifts because of cultural associations. Some things to watch out for: black and white are important colors in funerals, scissors or knives may insinuate you want to cut off your relationship with someone, and many people see mirrors as bad luck. Other taboos are based on homophones: the word \"four\" (四 sì) sounds like \"death\" (死 sǐ), \"pear\" (梨 lí) and \"umbrella\" (伞 sǎn) sound like \"separation\" (离 lí, 散sàn), and \"giving a clock\" (送钟 sòng zhōng) is a homophone for \"attending a funeral\" (送终 sòng zhōng). These gift taboos and others vary by region and generation, so it's a good idea to consult a local for advice, or at least search the Internet for lists of taboo gifts before you purchase one.",
+    "Monetary gifts should always be placed in a red envelope (红包 hóngbāo), and never be given on their own.",
+    "Eating is very important in Chinese culture, and dining out is a widespread way to honor guests and deepen relationships. Seating at a formal dinner follows a specific order, with the host or most senior person at the center. Don't pick up your chopsticks until the most senior person at the table has done so. Table manner varies from different places among different people in different scenarios. Sometimes you can see Chinese spit on a restaurant floor, pick their tooth in front of you, and yell whilst dining, but it's not always welcome. Follow what other people do.",
+    "Hosts tend to order more food than you can eat because it's considered shameful if they can't stuff their guests. Although it varies regionally, finishing your plate generally means you're still hungry and may prompt your hosts to order more food, but leaving too much can imply you didn't like a dish; leaving an appropriate amount of food on your plate is a bit of a balancing act.",
+    "When offered a drink, you're expected to take it or your friends will keep pushing you. Excuses such as \"I'm on medication\" are better than \"I don't feel like drinking\". Toasts are common, and it's generally considered rude to turn down a toast (although you can take small sips with each toast).",
+    "China has a strong drinking culture, especially in business, and turning down alcohol can sometimes cause offense. However, foreigners may be given some slack on this. If the hard baijiu is too much for you, consider opting for a beer instead.",
+    "While splitting the bill is beginning to be accepted by young people, treating is still the norm, especially when the parties are in obviously different social classes. Men are expected to treat women, elders to juniors, rich to poor, hosts to guests, working class to non-income class (students). Friends of the same class will usually prefer to take turns treating rather than split the bill.",
+    "It is common to see Chinese competing intensely to pay the bill. You are expected to fight back and say \"It's my turn, you treat me next time.\" That being said, Chinese tend to be very tolerant towards foreigners. If you feel like going Dutch, try it. They tend to believe that \"all foreigners prefer to go Dutch\".",
+    "For your safety, it's best if you avoid getting involved in any political activity, and avoid discussing politics with Chinese people. Most Chinese are passive about their country's politics and reluctant to talk about it, and in most cases, will change the topic of discussion.",
+    "Most Chinese are ashamed that their country was forced into unequal treaties with Japan and the Western powers over the past two centuries, and are proud of the progress made by their government in the 21st century in restoring China's status as a great power. Many Chinese are also aware of alternative Western views, but you should tread lightly if you choose to discuss these.",
+    "Supporting the independence movements of Tibet, Xinjiang, Taiwan or Hong Kong is illegal, so you should avoid discussing them. Most Chinese people support their government's position on these issues, and trying to advocate for these movements is going to do nothing more than getting you into the bad books of your hosts.",
+    "Do not suggest that Hong Kong and Taiwan are not part of China. Be sure to use the term \"mainland\" (大陆 dàlù) or \"mainland China\" (中国大陆 zhōngguó dàlù) instead of just \"China\" (中国 zhōngguó) if you are looking to exclude Hong Kong, Macau and Taiwan. It is also a common practice in China to refer to Taiwan as \"Taiwan Province\" (台湾省), and Hong Kong and Macau as \"Hong Kong, China\" (中国香港) and \"Macau, China\" (中国澳门).",
+    "Allegations of Uyghur genocide and slavery are sensitive issues that are best not discussed with locals. These are regarded by most Chinese as false allegations that were made up by Western governments for geopolitical reasons.",
+    "Avoid discussing any of the territorial disputes China is involved in, as many Chinese have strong feelings about these issues. If you are drawn into any such discussions, it is best to stay neutral.",
+    "Japan and its role in World War II and other wars with China is a sensitive and emotive issue that is best avoided. Do not display the Rising Sun Flag as that is strongly associated with Japanese imperialism, and is the equivalent of what the Nazi flag symbolizes in the West. To a lesser extent, historical and cultural disputes with both Koreas are also sensitive.",
+    "Avoid displaying Japanese cultural symbols like clothing in places where the Japanese military committed war crimes, particularly Nanjing, and in times of strained Sino-Japanese relations.",
+    "Thanks to China's recent development, the Chinese government enjoys strong support among its people despite its authoritarian nature. Common Western views that \"they have all been brainwashed\" or \"they are just too afraid to speak up\" oversimplify things. Do not bring up the Social Credit System as portrayed in Western media, as this may lead locals to think that you are naive.",
+    "On the other hand, there are always dissidents ranging from anti-revisionist communists (who see reform and opening up policies as capitalist backsliding) to pro-democracy activists who oppose the Communist Party, but they generally remain low-profile unless there is a major incident that puts them in the spotlight.",
+    "Many Chinese have a strong sense of ethnic nationalism. Tread particularly carefully if you are of Chinese ethnicity, even if you were born and raised overseas, as you may still be expected to align your political views with that of the Chinese government, and doing otherwise could result in you being labelled a \"race traitor\".",
+    "The relationships among China's ethnic minorities, and between minorities and the central government, vary widely between different minority groups, and often within those specific minorities. As a tourist, you are generally advised not to discuss these with the locals. Keep in mind that being proud of their minority language and culture does not in and of itself imply wanting independence from China. To a similar extent, this is also true for the Cantonese language and culture in Guangdong.",
+    "Owing to China's censorship, even private discussions frequently resort to highly oblique, ambiguous, and abbreviated terminology, even after censorship on that particular topic loosens.",
+    "Chinese people are sometimes puzzled when foreign visitors complain that Chinese people are rude. Many of them feel that really it's foreigners who tend to be rude. What's actually going on is that China has a different set of customs and values from common Western cultures — some Chinese behavior can be jarring to foreigners, and vice versa. People in China are friendly without being polite (unlike countries like the UK, where people can be polite without being friendly). Generally speaking, younger well-educated Chinese, particularly those from the major cities, are more likely to behave in a way that conforms more closely to Western cultural norms.",
+    "Chinese often ignore rules they don't feel like following, including laws. Among many other things, this includes dangerous and negligent driving (see Driving in China) such as driving on the wrong side of the street, excessive speeding, not using headlights at night, not using turn signals, and jaywalking.",
+    "Spitting is common everywhere, including in shops, supermarkets, restaurants, on buses and even in hospitals. Traditional Chinese medicine believes it is unhealthy to swallow phlegm. Although the government has made great efforts to reduce this habit in light of the SARS epidemic as well as the Olympics, it still persists to varying degrees.",
+    "Many Chinese do not cover their mouths when they sneeze. Picking one's nose in public is common.",
+    "As many parts of China are ethnically rather homogeneous, people who are visibly foreign will often elicit calls of \"hello\" or \"wàiguórén\" (外国人 \"foreigner\"); you may also hear lǎowài (老外), a colloquial equivalent. These calls are ubiquitous outside of the big cities (and are not uncommon even there); these calls will come from just about anyone, of any age, and are even more likely from children and can occur many times in any given day.",
+    "Similarly, it's rather common that someone may come up and stare at you as if they're watching the TV. The staring usually originates out of sheer curiosity, almost never out of hostility.",
+    "Many Chinese have loud conversations in public, and it may be one of the first things you notice upon arrival. China is rooted in a community-based culture, and noise means life; loud speech usually doesn't mean the speaker is angry or engaged in an argument (although obviously it can). You may want to bring earplugs for long bus or train rides.",
+    "A fairly recent phenomenon particular to China is air rage: groups of passengers being verbally and physically aggressive towards airline staff whenever there is a delay (which is often). This is generally done in order to leverage better compensation from the airline. A similar phenomenon also occur at hospitals, thus the reason why major hospitals also have security checks.",
+    "The concept of waiting in line has not fully been adopted in China. You'll have to learn to be more assertive to get what you want, and even push and shove as others do. If you're trying to catch a taxi, expect other people to move further down the road to catch one before you.",
+    "Be careful when standing behind people on an escalator, since many people have a look-see as soon as they get off — even when the escalator behind them is fully packed. Department stores have staff to try to prevent this behavior.",
+    "People love to use elevators whenever possible, especially in large family groups. Be extra patient if you want to go around a shopping mall with a baby buggy or luggage."
+   ],
+   "talk": [
+    "The official language of China is Standard Mandarin, known in Chinese as Pǔtōnghuà (普通话, \"common speech\"), which is based on the Beijing dialect; Chinese in general is known as Zhōngwén (中文). Standard Mandarin is the main language for government and media, as well as the national lingua franca. While the official language is standardized, local pronunciation of Mandarin does vary by region. Unless otherwise noted, all terms, spellings and pronunciations in this guide are in Standard Mandarin. While national media is broadcast in Mandarin, each area often has its own local media that broadcasts in the local language.",
+    "Chinese is written using Chinese characters (汉字, hànzì, lit. \"Han characters\"). Unlike an alphabet that represents individual sounds without any inherent meaning, each Chinese character represents a meaningful syllable: a specific word or part of a word. Although they look impenetrable at first, there is some method to the madness: most characters are composed from base components combined with other characters (often giving clues to both pronunciation and general meaning). The same characters are used in Japan and Korea with usually similar meanings, albeit different pronunciations. However, since the 1950s mainland China has used simplified characters, such as 龟 instead of 龜, in an attempt to eradicate illiteracy. Hong Kong, Macau, Taiwan, and many overseas Chinese still use the traditional characters, which are also sometimes used on the mainland as an aesthetic choice. As a result, a word like \"bank\" will be written 銀行 as often as 银行. The simplification was fairly systematic, and you may deduce at least some of the simplifications on your own just from seeing them frequently. Cursive forms of Chinese characters, often used for effect in logos, range from \"looks familiar if you squint\" to \"impenetrable scribbles\".",
+    "The standard way of romanizing Mandarin is pinyin (汉语拼音 hànyǔ pīnyīn). It's a fairly logical system, although it has a few idiosyncrasies, including using some letters in ways that are different from English (such as q which is similar to English \"ch\" and x which is like English \"sh\"). Mandarin is also tonal, meaning each syllable has to be pronounced with the correct tone — high, rising, falling-rising, falling, or neutral — to be understood; tones are marked in pinyin using diacritics that graphically mimic the tones patterns (as in mā, má, mǎ, mà, and ma). With just a few hours of practice, you can learn to pronounce Mandarin words accurately using pinyin. However, as Chinese has many homophones, pinyin is useful for pronunciation but not practical for communicating meaning; for something like a street address, you need to use Chinese characters.",
+    "Although Chinese is written nearly the same across the country, spoken Chinese has a huge array of dialects, of which Standard Mandarin is just one. Verbally, Chinese dialects are as different from each other as English and Dutch, or French and Italian — related, but not mutually intelligible. Two people who speak different Chinese dialects read and write the same, but they would pronounce the written text differently, and can't carry on a conversation with each other. However, thanks to heavy emphasis in the education system, most people can comfortably carry on a conversation in Standard Mandarin, though sometimes with a strong accent. In some areas, younger people are more likely to speak Mandarin than dialects, due to previous education policies that prohibited the use of dialects in school.",
+    "A variety of (mainly northern) dialects closely related to the standard are classified as Mandarin and account for the majority of China's population. Other large groups of dialects include Wu (spoken in Shanghai, Zhejiang and southern Jiangsu) and Yue (Guangdong), which includes Cantonese (spoken in much of Guangdong, Hong Kong and Macau). The Min (Fujian) group includes Minnan (Hokkien, spoken in South Fujian and in Taiwan), Fuzhou dialect (Foochow or Hokchiu, spoken around Fuzhou), Teochew (Chiuchow, spoken in Chaoshan) and Hainanese (spoken in the island province Hainan). Hakka is spoken in several parts of southern China but is more related to northern dialects. Like Mandarin, these are all tonal languages.",
+    "Most Chinese are bilingual or even trilingual, speaking Mandarin as well as regional or local dialects. Some who are older or less educated may speak only the local dialect. While you can easily get by in most of China speaking Mandarin, learning a bit of the local dialect is always appreciated, and may get you preferential treatment in shops and restaurants.",
+    "Besides dialects of Chinese, various regions also have ethnic minority languages. The west has Turkic languages such as Uyghur, Kyrgyz, and Kazakh as well as other languages such as Tibetan; the north and northeast has Manchu, Mongolian, and Korean; the south has many other ethnic minorities who speak their own languages. However, except for some older folks, Mandarin is generally usable in these regions and many people are bilingual. In areas with large ethnic minority populations, the relevant ethnic minority language is sometimes co-official with Mandarin, and you may see bilingual road signs.",
+    "Chinese Sign Language (CSL or ZGS, 中国手语 Zhōngguó Shǒuyǔ) is the dominant sign language. There is an official version of CSL standardized by the government. There are also two regional dialects, Southern (from Shanghai) and Northern (from Beijing), used by the deaf community in daily communication; these and official CSL are largely mutually intelligible. CSL is not mutually intelligible with Hong Kong, Taiwanese, or Malaysian Sign Languages, nor with any others. Tibetan Sign Language (藏语手语 Zàng yǔ shǒuyǔ) is an independent sign language used in Tibet, not mutually intelligible with any others; it too is standardized by the government based on existing regional sign languages.",
+    "Chinese students study English from primary school to high school, and are required to pass an English test in order to graduate from university. However, the focus is mainly on formal grammar and writing, with less emphasis on reading, and even less on speaking or listening. While a few simple greetings are widely understood, it is generally rare to find locals who are conversant in English.",
+    "Staff at airports, hotels, and popular tourist attractions can sometimes speak basic to conversational English. As China's tourism industry primarily caters to the domestic market, outside major cities with large expatriate communities like Beijing, Shanghai and Shenzhen, even staff at hotels and tourist attractions may not be conversant in English.",
+    "The lengthy border lockdown and a decline in the number of Western expats has resulted in a general decline in English proficiency after the COVID pandemic. Some Chinese may use translation apps to bridge the language barrier, and you are also advised to do the same (while ensuring that the app is not blocked in China).",
+    "When using English, simplify and speak slowly. Chinese grammar is much simpler than English, as verbs, pronouns, and other words essentially don't inflect at all. Although it sounds abrupt in English, simple declarative sentences like \"Give me two beers\" are quite similar to Chinese, and thus more readily understood than roundabout constructions like \"Could we have a pair of beers please?\".",
+    "While English signage or menus are increasingly widespread in China, especially at or near tourist attractions, they are often written in incorrect English. Such signage can be difficult to read, but as \"Chinglish\" follows certain rules, it can usually be deciphered. Oftentimes, translations are simply a word-by-word equivalent of a Chinese expression which, like a word puzzle, can sometimes be pieced together with some thought, but in other cases may be utterly baffling.",
+    "Many cities have an English Corner, an informal gathering for practicing oral English, which can be a good way to meet locals. They're often held at schools and colleges on Friday afternoons, and on Sundays in public parks, English schools, and bookstores, and universities. Topics often include cultural activities like holidays and festivals from English speaking countries, such as Halloween, Thanksgiving, and Christmas. However, these have been progressively disappearing over the past decade due to the prolific rise of language exchange over the internet in China, and have all but disappeared in smaller cities.",
+    "Although not as widespread as English, some other foreign languages are of use in China. Korean is spoken as a native language by the ethnic Korean minority in the north east of the country, while Mongolian is the native language of the ethnic Mongol community in Inner Mongolia. Japanese is spoken by some professionals in international businesses. German is a popular language for engineering professionals. Russian is often spoken by residents of the towns on the Russian border. Arabic is commonly studied by Muslim religious leaders."
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Korean phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Korean_phrasebook",
+  "rev": 5431135,
+  "pronunciation": [
+   "The good news is that unlike Chinese, Korean is not tonal, so you don't need to worry about changing your pitch to get the meaning right. The bad news is that Korean has a few too many vowels for comfort and small distinctions between many consonants, so pronouncing things exactly right is still a bit of a challenge.",
+   "This phrasebook uses the Revised Romanization of Korean, which is overwhelmingly the most popular system in South Korea. The McCune-Reischauer romanization, used in North Korea and older South Korean texts, is noted in parentheses when different.",
+   "Korean vowels can be short or long, but this is not indicated in writing and the distinction rarely if ever affects meaning. (example: 밤 bam, pronounced short means \"night\", pronounced long means \"chestnut\")",
+   "a ㅏ: like 'a' in \"father\"",
+   "o ㅗ: like 'o' in \"tone\"",
+   "eo (ŏ) ㅓ: like the \"uh\" in \"lust\"",
+   "u ㅜ: A low sound of \"oo\" as in \"hoop\". \"woo\" (Korean does not distinguish between \"oo\" and \"woo\").",
+   "eu (ŭ) ㅡ: like 'i' in \"cousin\", \"dozen\". Like the Turkish \"ı\", Polish \"y\" or Russian \"ы\". Kind of similar to the French \"eu\", but as a clearer, purer vowel sound.",
+   "i ㅣ: like the 'i' in \"ship\" (short) OR the 'ee' in \"sheep\" (long)",
+   "e ㅔ: like the 'e' in \"bed\"",
+   "ae ㅐ: similar to the \"a\" in \"hand\", \"valve\", \"gas\", and \"can\"",
+   "note: ㅐ ae is now virtually identically pronounced as ㅔ e. Only rare words are unconsciously pronounced differently like they were half a century ago (\"애\", or \"child\" is one such remnant).",
+   "Korean has two standalone diphthongs:",
+   "oe ㅚ: like 'we' in 'west' (it used to be a different sound, now pronounced the same as ㅞ shown below)",
+   "ui ㅢ: like 'ŭ' + 'i'",
+   "In addition, most vowels can be modified by prefixing them with 'y' or 'w':",
+   "wa ㅘ: like 'wa' sound in \"suave\"",
+   "wae ㅙ: like 'wa' in \"wagon\". Some would argue there is virtually no difference anymore from ㅞ.",
+   "wo ㅝ: like 'wuh' sound in \"wonder\"",
+   "wi ㅟ: like \"we\" or 'e' in \"she\" with rounded lips",
+   "we ㅞ: like 'we' in \"west\"",
+   "ya ㅑ: like 'ya' in \"yard\"",
+   "yo ㅛ: like 'yo' in \"yosemite\" or \"New York\". Not like \"yaw\" or \"yoke\".",
+   "yeo (yŏ) ㅕ: like 'you' in \"young\"",
+   "yu ㅠ: like \"you\"",
+   "ye ㅖ: like 'ye' in \"yes\"",
+   "yae ㅒ: like 'ye' in \"yes\"; it has virtually assimiliated to be the same as 'ㅖ'",
+   "to summarize the assimilated vowel diphthongs mentioned above,",
+   "ㅙ = ㅚ = ㅞ = 'we' in \"west\" ㅖ = ㅒ = 'ye' in \"yes\"",
+   "Most Korean consonants come in three versions, namely unaspirated (without a puff of air), aspirated (with a puff of air) and tensed (stressed). Unaspirated consonants exist in English too, but never alone: compare the sound of 'p' in \"pot\" (aspirated) and \"spot\" (unaspirated). Many English speakers find it helpful to pronounce an imperceptible little \"m\" in front to 'stop' the puff. Tensing isn't really found in English, but pronouncing the consonant quick and hard is a reasonable substitute.",
+   "b (p) ㅂ: like 'p' in \"spit\" (unaspirated)",
+   "p (p', ph) ㅍ: like 'p' in \"pig\" (aspirated)",
+   "pp ㅃ: tensed 'p', like 'p' in \"petit\" in French",
+   "d (t) ㄷ: like 't' in \"stab\" (unaspirated)",
+   "t (t', th) ㅌ: like 't' in \"top\" (aspirated)",
+   "tt ㄸ: tensed 't'",
+   "g (k) ㄱ: like 'k' in \"skate\" (unaspirated)",
+   "k (k', k) ㅋ: like 'c' in \"cat\" (aspirated)",
+   "kk ㄲ: tensed 'k'",
+   "j (ch) ㅈ: like 'g' in \"gin\" (unaspirated)",
+   "ch (ch') ㅊ: like 'ch' in \"chin\" (aspirated). Usually pronounced as a light aspirated 't' as a final consonant",
+   "jj ㅉ: tensed 'j'",
+   "s ㅅ: like 's' in \"soon\", 'sh' before i or any \"y\" diphthong. Usually pronounced as a very light 't' as a final consonant",
+   "ss ㅆ: tensed 's', 's' in 'sea', never 'sh'",
+   "Standalone consonants:",
+   "n ㄴ: like 'n' in \"nice\"",
+   "m ㅁ: like 'm' in \"mother\"",
+   "l ㄹ: somewhere between 'l', 'r' and 'n', original sound is 'r' or 'l'. and 'n' sound occurs through initial consonant mutation.",
+   "h ㅎ: like 'h' in \"help\"",
+   "ng ㅇ: like 'ng' in \"sing\". Unpronounced (placeholder) when at the start of a syllable.",
+   "While the rules above are usually correct for the first consonant, those in the middle of a word are usually (but not always) voiced, which means that ㅂㄷㅈㄱ turn into English \"b\", \"d\", \"j\" and \"k\". The best rule of thumb is to concentrate on remembering that the first consonant is \"special\" and the rest are more or less as in English: bibimbap (비빔밥) is pronounced \"pee-bim-bap\", not \"bee-bim-bap\" or \"p'ee-bim-bap\". Also, if one syllable ends with a consonant other than \"ng\" and is immediately followed by one that starts with a vowel, similar to liaison in French, the final consonant of the first syllable is instead pronounced as if it were the initial consonant of the second syllable. If a syllable ends with \"h\" and is preceded by a syllable that ends in a consonant, the \"h\" is dropped, and the ending consonant of the previous syllable is pronounced as if it were the initial consonant of the second syllable.",
+   "The aspirated spellings with \"h\" are used only in the official North Korean orthography.",
+   "Native Korean words can end only in vowels or the consonants k, l, m, n, ng, p or t, and any words imported into Korean are shoehorned to fit this pattern, usually by padding any errant consonants with the vowel eu (ㅡ). For example, any English word ending in \"t\" will be pronounced as teu (트) in Korean, eg. Baeteumaen (배트맨) for \"Batman\". In addition, the English sound \"f\" is turned into p and has that vowel tacked on, so \"golf\" becomes golpeu (골프)."
+  ],
+  "register": [
+   "There are no articles, genders, or declensions. It has extensive verb conjugations indicating tense and honorific level. There is a handy, universal plural form, but it is very often omitted.",
+   "Depending on the relation to the person you have conversation with, it's necessary to find the correct level of formality and politeness. If the person is considered to be higher in the hierarchy, a very polite and formal form has to be used, while this person will use a more \"vernacular\" form to address you as a lower person. Koreans often ask very personal questions (about your age, occupation, family status etc.) in order to find out which form they should use when talking to you. This phrasebook assumes the highest formality level in most cases. Not only are words conjugated according to 6 existing levels of formality (but 2 are becoming unused), but a few words will also be replaced with different words altogether. Extremely formal places will often use some Chinese postal words as well.",
+   "While Chinese characters are seldom written, many words themselves are simply Chinese loan words written as they are pronounced — not according to the Mandarin pronunciation, but according to the standardized Korean pronunciation of those same characters used in Chinese. Like Greek and Latin words in English, Chinese words are often found in the more formal and less vernacular sciences, and even more so with 19th-century new Chinese words coined by the Japanese, and used in both Korea and China. Japanese, Vietnamese, and Chinese speakers may find some familiarity with some of these overlapping Chinese terms, although pronunciations are different and Koreans only write out sounds and not the original Chinese characters. Although not nearly as much as Cantonese, Korean pronunciation of Chinese words retains more medieval Chinese pronunciations of the Tang dynasty some 1300 years ago, than the Northeast dialect-influenced modern Mandarin."
+  ],
+  "phrases": [
+   {
+    "en": "Open",
+    "t": "열림",
+    "pron": "yeollim",
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "Closed",
+    "t": "닫힘",
+    "pron": "dachim",
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "Entrance",
+    "t": "입구 (入口)",
+    "pron": "ipgu",
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "Exit",
+    "t": "출구 (出口)",
+    "pron": "chulgu",
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "Push",
+    "t": "미시오",
+    "pron": "misio",
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "Pull",
+    "t": "당기시오",
+    "pron": "danggisio",
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "Toilet",
+    "t": "화장실 (化粧室)",
+    "pron": "hwajangsil",
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "Men",
+    "t": "남 (男)",
+    "pron": "nam",
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "Women",
+    "t": "여/녀 (女)",
+    "pron": "yeo/nyeo",
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "Forbidden",
+    "t": "금지 (禁止)",
+    "pron": "geumji",
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "Hello.",
+    "t": "안녕하십니까. Common in North Korea, Yanbian, provincial South Korea.",
+    "pron": "annyeonghasimnikka",
+    "note": "formal",
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "안녕하세요. Common in South Korea. to older people or to the people to meet first",
+    "pron": "annyeonghaseyo",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "안녕. to your friend or younger people",
+    "pron": "annyeong",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "여보세요. when you answer the phone.",
+    "pron": "yeoboseyo",
+    "note": "on the phone",
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "어떻게 지내십니까?",
+    "pron": "eotteoke jinaesimnikka?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Fine, thank you.",
+    "t": "잘 지냅니다, 감사합니다.",
+    "pron": "jal jinaemnida, gamsahamnida",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "성함이 어떻게 되세요?",
+    "pron": "seonghami eotteoke doeseyo?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "My name is ______.",
+    "t": "제 이름은 ______입니다.",
+    "pron": "je ireumeun ____imnida",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Nice to meet you.",
+    "t": "만나서 반갑습니다.",
+    "pron": "mannaseo ban-gapseumnida",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please.",
+    "t": "부탁합니다.",
+    "pron": "butakamnida",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you.",
+    "t": "감사합니다.",
+    "pron": "gamsahamnida",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "You're welcome.",
+    "t": "천만입니다.",
+    "pron": "cheonmanimnida",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes.",
+    "t": "예/네.",
+    "pron": "ye/ne",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No.",
+    "t": "아니요.",
+    "pron": "aniyo",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "실례합니다.",
+    "pron": "sill(y)e hamnida",
+    "note": "getting attention",
+    "section": "Basics"
+   },
+   {
+    "en": "I'm sorry.",
+    "t": "죄송합니다. or 미안해",
+    "pron": "joesonghamnida / mianhae",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "안녕히 가십시오/계십시오.. The former expression is used by the person staying (e.g. the host), the latter by the person leaving (e.g. a guest).",
+    "pron": "annyeonghi gasipsio/gyesipsio",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "안녕.",
+    "pron": "annyeong",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "Is there someone here who speaks English?",
+    "t": "여기에 영어를 하시는 분 계십니까?",
+    "pron": "yeogie yeong-eoreul hasineun bun gyesimnikka?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please speak slowly.",
+    "t": "천천히 말해 주십시오.",
+    "pron": "cheoncheonhi malhae jusipsio",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please say it again.",
+    "t": "다시 한번 말해 주십시오.",
+    "pron": "dasi hanbeon malhae jusipsio",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I can't speak {language} [well].",
+    "t": "저는 {언어를} [잘] 못합니다.",
+    "pron": "jeoneun {eoneoreul} [jal] motamnida",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I can't speak English [well].",
+    "t": "저는 영어를 [잘] 못합니다.",
+    "pron": "jeoneun yeong-eoreul [jal] motamnida",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak {language}?",
+    "t": "____를 하십니까?",
+    "pron": "____reul hasimnikka?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "English",
+    "t": "영어",
+    "pron": "Yeong-eo",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "German",
+    "t": "독일어",
+    "pron": "Dogireo",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "French",
+    "t": "프랑스어",
+    "pron": "Peurangseueo",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Korean",
+    "t": "한국어 (formal in South Korea) / 한국말 (colloquial in South Korea) / 조선말 (in North Korea and Yanbian)",
+    "pron": "Han-gugeo / Hangug-mal / Joseon-mal",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Chinese",
+    "t": "중국어 / 중국말",
+    "pron": "Junggugeo / Junggugmal",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Japanese",
+    "t": "일본어",
+    "pron": "Ilboneo",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes, a little.",
+    "t": "네, 조금만요.",
+    "pron": "ne, jogeummanyo",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Help!",
+    "t": "도와주십시오!, 도와주세요!",
+    "pron": "dowajusipsio! / dowajuseyo!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Look out!",
+    "t": "조심하십시오!, 조심하세요!",
+    "pron": "josimhasipsio! / josimhaseyo!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning.",
+    "t": "좋은 아침입니다.",
+    "pron": "jo-eun achimimnida",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good evening.",
+    "t": "좋은 저녁입니다.",
+    "pron": "jo-eun jeonyeogimnida",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night.",
+    "t": "좋은 밤입니다.",
+    "pron": "jo-eun bamimnida",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night",
+    "t": "안녕히 주무십시오.",
+    "pron": "annyeonghi jumusipsio",
+    "note": "to sleep",
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand.",
+    "t": "이해가 안 갑니다.",
+    "pron": "ihaega an gamnida",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where is the toilet?",
+    "t": "화장실이 어디에 있습니까?",
+    "pron": "hwajangsiri eodie itseumnikka?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What?",
+    "t": "무엇입니까?",
+    "pron": "mueosimnikka?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where?",
+    "t": "어디입니까?",
+    "pron": "eodiimnikka?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Who?",
+    "t": "누구입니까?",
+    "pron": "nuguimnikka?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "When?",
+    "t": "언제입니까?",
+    "pron": "eonjeimnikka?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Which?",
+    "t": "어느 것입니까?",
+    "pron": "eoneu geosimnikka?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "How much?",
+    "t": "얼마나요?",
+    "pron": "eolmanayo?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "How do you say _____ in Korean?",
+    "t": "_____은 한국말로 어떻게 말합니까?",
+    "pron": "____eun Han-gungmallo eotteoke malhamnikka?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is this/that called?",
+    "t": "이것은/저것은 무엇이라고 부릅니까?",
+    "pron": "igeoseun/jeogeoseun mueosirago bureumnikka?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Leave me alone.",
+    "t": "혼자 내버려 두십시오.",
+    "pron": "honja naebeoryeo dusipsio",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Don't touch me!",
+    "t": "만지지 마십시오!, 만지지 마! (manjiji ma!, informal)",
+    "pron": "manjiji masipsio!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'll call the police.",
+    "t": "경찰을 부르겠습니다!",
+    "pron": "gyeongchareul bureugetseumnida!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Police!",
+    "t": "경찰!",
+    "pron": "gyeongchal!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Stop! Thief!",
+    "t": "서라! 도둑이야!",
+    "pron": "seora! dodugiya!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need your help.",
+    "t": "당신의 도움이 필요합니다.",
+    "pron": "dangsinui doumi piryohamnida",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "It's an emergency.",
+    "t": "응급 상황입니다.",
+    "pron": "eunggeup sanghwang-imnida",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm lost.",
+    "t": "길을 잃었습니다.",
+    "pron": "gireul ireotseumnida",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my bag.",
+    "t": "가방을 잃었습니다.",
+    "pron": "gabang-eul ireotseumnida",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my wallet.",
+    "t": "지갑을 잃었습니다.",
+    "pron": "jigabeul ireotseumnida",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm sick.",
+    "t": "아픕니다.",
+    "pron": "apeumnida",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I've been injured.",
+    "t": "상처를 입었습니다.",
+    "pron": "sangcheoreul ibeotseumnida",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need a doctor.",
+    "t": "의사가 필요합니다.",
+    "pron": "uisaga piryohamnida",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Can I use your phone?",
+    "t": "당신의 전화기를 사용해도 되겠습니까? (dangsinui jeonhwagireul sayonghaedo doegetseumnikka?)",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "0",
+    "t": "공 (gong) / 영 (yeong)",
+    "pron": null,
+    "note": null,
+    "section": "Sino-Korean numbers"
+   },
+   {
+    "en": "1",
+    "t": "일 (il)",
+    "pron": null,
+    "note": null,
+    "section": "Sino-Korean numbers"
+   },
+   {
+    "en": "2",
+    "t": "이 (i)",
+    "pron": null,
+    "note": null,
+    "section": "Sino-Korean numbers"
+   },
+   {
+    "en": "3",
+    "t": "삼 (sam)",
+    "pron": null,
+    "note": null,
+    "section": "Sino-Korean numbers"
+   },
+   {
+    "en": "4",
+    "t": "사 (sa)",
+    "pron": null,
+    "note": null,
+    "section": "Sino-Korean numbers"
+   },
+   {
+    "en": "5",
+    "t": "오 (o)",
+    "pron": null,
+    "note": null,
+    "section": "Sino-Korean numbers"
+   },
+   {
+    "en": "6",
+    "t": "육 (yuk)",
+    "pron": null,
+    "note": null,
+    "section": "Sino-Korean numbers"
+   },
+   {
+    "en": "7",
+    "t": "칠 (chil)",
+    "pron": null,
+    "note": null,
+    "section": "Sino-Korean numbers"
+   },
+   {
+    "en": "8",
+    "t": "팔 (pal)",
+    "pron": null,
+    "note": null,
+    "section": "Sino-Korean numbers"
+   },
+   {
+    "en": "9",
+    "t": "구 (gu)",
+    "pron": null,
+    "note": null,
+    "section": "Sino-Korean numbers"
+   },
+   {
+    "en": "10",
+    "t": "십 (sip)",
+    "pron": null,
+    "note": null,
+    "section": "Sino-Korean numbers"
+   },
+   {
+    "en": "11",
+    "t": "십일 (sibil)",
+    "pron": null,
+    "note": null,
+    "section": "Sino-Korean numbers"
+   },
+   {
+    "en": "12",
+    "t": "십이 (sibi)",
+    "pron": null,
+    "note": null,
+    "section": "Sino-Korean numbers"
+   },
+   {
+    "en": "13",
+    "t": "십삼 (sipsam)",
+    "pron": null,
+    "note": null,
+    "section": "Sino-Korean numbers"
+   },
+   {
+    "en": "14",
+    "t": "십사 (sipsa)",
+    "pron": null,
+    "note": null,
+    "section": "Sino-Korean numbers"
+   },
+   {
+    "en": "15",
+    "t": "십오 (sibo)",
+    "pron": null,
+    "note": null,
+    "section": "Sino-Korean numbers"
+   },
+   {
+    "en": "16",
+    "t": "십육 (simnyuk)",
+    "pron": null,
+    "note": null,
+    "section": "Sino-Korean numbers"
+   },
+   {
+    "en": "17",
+    "t": "십칠 (sipchil)",
+    "pron": null,
+    "note": null,
+    "section": "Sino-Korean numbers"
+   },
+   {
+    "en": "18",
+    "t": "십팔 (sippal)",
+    "pron": null,
+    "note": null,
+    "section": "Sino-Korean numbers"
+   },
+   {
+    "en": "19",
+    "t": "십구 (sipgu)",
+    "pron": null,
+    "note": null,
+    "section": "Sino-Korean numbers"
+   },
+   {
+    "en": "20",
+    "t": "이십 (isip)",
+    "pron": null,
+    "note": null,
+    "section": "Sino-Korean numbers"
+   },
+   {
+    "en": "21",
+    "t": "이십일 (isibil)",
+    "pron": null,
+    "note": null,
+    "section": "Sino-Korean numbers"
+   },
+   {
+    "en": "22",
+    "t": "이십이 (isibi)",
+    "pron": null,
+    "note": null,
+    "section": "Sino-Korean numbers"
+   },
+   {
+    "en": "23",
+    "t": "이십삼 (isipsam)",
+    "pron": null,
+    "note": null,
+    "section": "Sino-Korean numbers"
+   },
+   {
+    "en": "30",
+    "t": "삼십 (samsip)",
+    "pron": null,
+    "note": null,
+    "section": "Sino-Korean numbers"
+   },
+   {
+    "en": "40",
+    "t": "사십 (sasip)",
+    "pron": null,
+    "note": null,
+    "section": "Sino-Korean numbers"
+   },
+   {
+    "en": "50",
+    "t": "오십 (osip)",
+    "pron": null,
+    "note": null,
+    "section": "Sino-Korean numbers"
+   },
+   {
+    "en": "60",
+    "t": "육십 (yuksip)",
+    "pron": null,
+    "note": null,
+    "section": "Sino-Korean numbers"
+   },
+   {
+    "en": "70",
+    "t": "칠십 (chilsip)",
+    "pron": null,
+    "note": null,
+    "section": "Sino-Korean numbers"
+   },
+   {
+    "en": "80",
+    "t": "팔십 (palsip)",
+    "pron": null,
+    "note": null,
+    "section": "Sino-Korean numbers"
+   },
+   {
+    "en": "90",
+    "t": "구십 (gusip)",
+    "pron": null,
+    "note": null,
+    "section": "Sino-Korean numbers"
+   },
+   {
+    "en": "100",
+    "t": "백 (baek)",
+    "pron": null,
+    "note": null,
+    "section": "Sino-Korean numbers"
+   },
+   {
+    "en": "200",
+    "t": "이백 (ibaek)",
+    "pron": null,
+    "note": null,
+    "section": "Sino-Korean numbers"
+   },
+   {
+    "en": "300",
+    "t": "삼백 (sambaek)",
+    "pron": null,
+    "note": null,
+    "section": "Sino-Korean numbers"
+   },
+   {
+    "en": "1,000",
+    "t": "천 (cheon)",
+    "pron": null,
+    "note": null,
+    "section": "Sino-Korean numbers"
+   },
+   {
+    "en": "2,000",
+    "t": "이천 (icheon)",
+    "pron": null,
+    "note": null,
+    "section": "Sino-Korean numbers"
+   },
+   {
+    "en": "10,000",
+    "t": "만 (man)",
+    "pron": null,
+    "note": null,
+    "section": "Sino-Korean numbers"
+   },
+   {
+    "en": "100,000",
+    "t": "십만 (simman)",
+    "pron": null,
+    "note": null,
+    "section": "Sino-Korean numbers"
+   },
+   {
+    "en": "1,000,000",
+    "t": "백만 (baengman)",
+    "pron": null,
+    "note": "one million",
+    "section": "Sino-Korean numbers"
+   },
+   {
+    "en": "10,000,000",
+    "t": "천만 (cheonman)",
+    "pron": null,
+    "note": null,
+    "section": "Sino-Korean numbers"
+   },
+   {
+    "en": "100,000,000",
+    "t": "억 (eok)",
+    "pron": null,
+    "note": null,
+    "section": "Sino-Korean numbers"
+   },
+   {
+    "en": "1,000,000,000",
+    "t": "십억 (sibeok)",
+    "pron": null,
+    "note": "one billion",
+    "section": "Sino-Korean numbers"
+   },
+   {
+    "en": "10,000,000,000",
+    "t": "백억 (baegeok)",
+    "pron": null,
+    "note": null,
+    "section": "Sino-Korean numbers"
+   },
+   {
+    "en": "100,000,000,000",
+    "t": "천억 (cheoneok)",
+    "pron": null,
+    "note": null,
+    "section": "Sino-Korean numbers"
+   },
+   {
+    "en": "1,000,000,000,000",
+    "t": "조 (jo)",
+    "pron": null,
+    "note": "one trillion",
+    "section": "Sino-Korean numbers"
+   },
+   {
+    "en": "10,000,000,000,000",
+    "t": "십조 (sipjo)",
+    "pron": null,
+    "note": null,
+    "section": "Sino-Korean numbers"
+   },
+   {
+    "en": "100,000,000,000,000",
+    "t": "백조 (baekjo)",
+    "pron": null,
+    "note": null,
+    "section": "Sino-Korean numbers"
+   },
+   {
+    "en": "1,000,000,000,000,000",
+    "t": "천조 (cheonjo)",
+    "pron": null,
+    "note": null,
+    "section": "Sino-Korean numbers"
+   },
+   {
+    "en": "10,000,000,000,000,000",
+    "t": "경 (gyeong)",
+    "pron": null,
+    "note": null,
+    "section": "Sino-Korean numbers"
+   },
+   {
+    "en": "number _____",
+    "t": "_____ 번 (열차, 버스, etc.)",
+    "pron": "beon (yeolcha, beoseu, etc.)",
+    "note": "train, bus, etc.",
+    "section": "Sino-Korean numbers"
+   },
+   {
+    "en": "half",
+    "t": "반",
+    "pron": "ban",
+    "note": null,
+    "section": "Sino-Korean numbers"
+   },
+   {
+    "en": "less",
+    "t": "덜",
+    "pron": "deol",
+    "note": null,
+    "section": "Sino-Korean numbers"
+   },
+   {
+    "en": "more",
+    "t": "더",
+    "pron": "deo",
+    "note": null,
+    "section": "Sino-Korean numbers"
+   },
+   {
+    "en": "objects",
+    "t": "개 -gae",
+    "pron": null,
+    "note": "apples, sweets",
+    "section": "Native Korean numbers"
+   },
+   {
+    "en": "people",
+    "t": "명 -myeong, 분 -bun (polite)",
+    "pron": null,
+    "note": null,
+    "section": "Native Korean numbers"
+   },
+   {
+    "en": "flat paper-like objects",
+    "t": "장 -jang",
+    "pron": null,
+    "note": "papers, tickets, pages",
+    "section": "Native Korean numbers"
+   },
+   {
+    "en": "bottles",
+    "t": "병 -byeong",
+    "pron": null,
+    "note": "or other glass or ceramic containers for liquid with a narrow mouth",
+    "section": "Native Korean numbers"
+   },
+   {
+    "en": "cups, glasses",
+    "t": "잔 -jan",
+    "pron": null,
+    "note": null,
+    "section": "Native Korean numbers"
+   },
+   {
+    "en": "animals",
+    "t": "마리 -mari",
+    "pron": null,
+    "note": null,
+    "section": "Native Korean numbers"
+   },
+   {
+    "en": "times",
+    "t": "번 -beon",
+    "pron": null,
+    "note": null,
+    "section": "Native Korean numbers"
+   },
+   {
+    "en": "machines",
+    "t": "대 -dae",
+    "pron": null,
+    "note": "cars, computers",
+    "section": "Native Korean numbers"
+   },
+   {
+    "en": "long objects",
+    "t": "자루 -jaru",
+    "pron": null,
+    "note": "pens, rifles",
+    "section": "Native Korean numbers"
+   },
+   {
+    "en": "books",
+    "t": "권 -gwon",
+    "pron": null,
+    "note": null,
+    "section": "Native Korean numbers"
+   },
+   {
+    "en": "small boxes",
+    "t": "갑 -gap",
+    "pron": null,
+    "note": "cigarettes, etc.",
+    "section": "Native Korean numbers"
+   },
+   {
+    "en": "large boxes",
+    "t": "상자 -sangja",
+    "pron": null,
+    "note": null,
+    "section": "Native Korean numbers"
+   },
+   {
+    "en": "trees",
+    "t": "그루 -geuru",
+    "pron": null,
+    "note": null,
+    "section": "Native Korean numbers"
+   },
+   {
+    "en": "letters, telegrams, phone calls, e-mails",
+    "t": "통 -tong",
+    "pron": null,
+    "note": null,
+    "section": "Native Korean numbers"
+   },
+   {
+    "en": "boats",
+    "t": "척 -cheok",
+    "pron": null,
+    "note": null,
+    "section": "Native Korean numbers"
+   },
+   {
+    "en": "bunches of things such as flowers",
+    "t": "송이 -song-i",
+    "pron": null,
+    "note": null,
+    "section": "Native Korean numbers"
+   },
+   {
+    "en": "years",
+    "t": "살 -sal",
+    "pron": null,
+    "note": "age",
+    "section": "Native Korean numbers"
+   },
+   {
+    "en": "1",
+    "t": "하나 (hana)",
+    "pron": null,
+    "note": null,
+    "section": "Native Korean numbers"
+   },
+   {
+    "en": "2",
+    "t": "둘 (dul)",
+    "pron": null,
+    "note": null,
+    "section": "Native Korean numbers"
+   },
+   {
+    "en": "3",
+    "t": "셋 (set)",
+    "pron": null,
+    "note": null,
+    "section": "Native Korean numbers"
+   },
+   {
+    "en": "4",
+    "t": "넷 (net)",
+    "pron": null,
+    "note": null,
+    "section": "Native Korean numbers"
+   },
+   {
+    "en": "5",
+    "t": "다섯 (daseot)",
+    "pron": null,
+    "note": null,
+    "section": "Native Korean numbers"
+   },
+   {
+    "en": "6",
+    "t": "여섯 (yeoseot)",
+    "pron": null,
+    "note": null,
+    "section": "Native Korean numbers"
+   },
+   {
+    "en": "7",
+    "t": "일곱 (ilgop)",
+    "pron": null,
+    "note": null,
+    "section": "Native Korean numbers"
+   },
+   {
+    "en": "8",
+    "t": "여덟 (yeodeol)",
+    "pron": null,
+    "note": null,
+    "section": "Native Korean numbers"
+   },
+   {
+    "en": "9",
+    "t": "아홉 (ahop)",
+    "pron": null,
+    "note": null,
+    "section": "Native Korean numbers"
+   },
+   {
+    "en": "10",
+    "t": "열 (yeol)",
+    "pron": null,
+    "note": null,
+    "section": "Native Korean numbers"
+   },
+   {
+    "en": "11",
+    "t": "열하나 (yeolhana)",
+    "pron": null,
+    "note": null,
+    "section": "Native Korean numbers"
+   },
+   {
+    "en": "20",
+    "t": "스물 (seumul)",
+    "pron": null,
+    "note": null,
+    "section": "Native Korean numbers"
+   },
+   {
+    "en": "30",
+    "t": "서른 (seoreun)",
+    "pron": null,
+    "note": null,
+    "section": "Native Korean numbers"
+   },
+   {
+    "en": "40",
+    "t": "마흔 (maheun)",
+    "pron": null,
+    "note": null,
+    "section": "Native Korean numbers"
+   },
+   {
+    "en": "50",
+    "t": "쉰 (swin)",
+    "pron": null,
+    "note": null,
+    "section": "Native Korean numbers"
+   },
+   {
+    "en": "60",
+    "t": "예순 (yesun)",
+    "pron": null,
+    "note": null,
+    "section": "Native Korean numbers"
+   },
+   {
+    "en": "70",
+    "t": "일흔 (ilheun)",
+    "pron": null,
+    "note": null,
+    "section": "Native Korean numbers"
+   },
+   {
+    "en": "80",
+    "t": "여든 (yeodeun)",
+    "pron": null,
+    "note": null,
+    "section": "Native Korean numbers"
+   },
+   {
+    "en": "90",
+    "t": "아흔 (aheun)",
+    "pron": null,
+    "note": null,
+    "section": "Native Korean numbers"
+   },
+   {
+    "en": "now",
+    "t": "지금",
+    "pron": "jigeum",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "later",
+    "t": "나중에",
+    "pron": "najung-e",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "before",
+    "t": "전에",
+    "pron": "jeone",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "after",
+    "t": "후에",
+    "pron": "hue",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "morning",
+    "t": "아침",
+    "pron": "achim",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "afternoon",
+    "t": "오후",
+    "pron": "ohu",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "evening",
+    "t": "저녁",
+    "pron": "jeonyeok",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "night",
+    "t": "밤",
+    "pron": "bam",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "dawn",
+    "t": "새벽",
+    "pron": "saebyeok",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "one o'clock AM",
+    "t": "오전 한 시",
+    "pron": "ojeon han si",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock AM",
+    "t": "오전 두 시",
+    "pron": "ojeon du si",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "noon",
+    "t": "정오",
+    "pron": "jeong-o",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "one o'clock PM",
+    "t": "오후 한 시",
+    "pron": "ohu han si",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock PM",
+    "t": "오후 두 시",
+    "pron": "ohu du si",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "midnight",
+    "t": "자정",
+    "pron": "jajeong",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "_____ minute",
+    "t": "_____ 분",
+    "pron": "___ bun",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ hour",
+    "t": "_____ 시간",
+    "pron": "___ sigan",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ day",
+    "t": "_____ 일",
+    "pron": "___ il",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ week",
+    "t": "_____ 주 / _____ 주일",
+    "pron": "___ ju / ___ ju-il",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ month",
+    "t": "_____ 달 / _____ 개월 Note: 달 is used with native Korean numbers, while 개월 is used with Sino-Korean numbers",
+    "pron": "___ dal / ___ gaewol",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ year",
+    "t": "_____ 년 / _____ 해 Note: 년 is used with Sino-Korean numbers, while 해 is used with native Korean numbers",
+    "pron": "___ nyeon / ___ hae",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "1 day",
+    "t": "하루",
+    "pron": "ha-ru",
+    "note": null,
+    "section": "Number of days"
+   },
+   {
+    "en": "2 days",
+    "t": "이틀",
+    "pron": "i-teul",
+    "note": null,
+    "section": "Number of days"
+   },
+   {
+    "en": "3 days",
+    "t": "사흘",
+    "pron": "sa-heul",
+    "note": null,
+    "section": "Number of days"
+   },
+   {
+    "en": "4 days",
+    "t": "나흘",
+    "pron": "na-heul",
+    "note": null,
+    "section": "Number of days"
+   },
+   {
+    "en": "5 days",
+    "t": "닷새",
+    "pron": "dat-sae",
+    "note": null,
+    "section": "Number of days"
+   },
+   {
+    "en": "6 days",
+    "t": "엿새",
+    "pron": "yeot-sae",
+    "note": null,
+    "section": "Number of days"
+   },
+   {
+    "en": "7 days",
+    "t": "이레",
+    "pron": "i-re",
+    "note": null,
+    "section": "Number of days"
+   },
+   {
+    "en": "8 days",
+    "t": "여드레",
+    "pron": "yeo-deu-re",
+    "note": null,
+    "section": "Number of days"
+   },
+   {
+    "en": "9 days",
+    "t": "아흐레",
+    "pron": "a-heu-re",
+    "note": null,
+    "section": "Number of days"
+   },
+   {
+    "en": "10 days",
+    "t": "열흘",
+    "pron": "yeo-reul",
+    "note": null,
+    "section": "Number of days"
+   },
+   {
+    "en": "15 days",
+    "t": "보름",
+    "pron": "bo-reum",
+    "note": null,
+    "section": "Number of days"
+   },
+   {
+    "en": "30 days",
+    "t": "그믐",
+    "pron": "geu-meum",
+    "note": null,
+    "section": "Number of days"
+   },
+   {
+    "en": "today",
+    "t": "오늘",
+    "pron": "oneul",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "yesterday",
+    "t": "어제",
+    "pron": "eoje",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "tomorrow",
+    "t": "내일",
+    "pron": "naeil",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "the day before yesterday",
+    "t": "그저께",
+    "pron": "geujeokke",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "the day after tomorrow",
+    "t": "모레",
+    "pron": "more",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "this week",
+    "t": "이번 주",
+    "pron": "ibeon ju",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "last week",
+    "t": "지난 주",
+    "pron": "jinan ju",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "next week",
+    "t": "다음 주",
+    "pron": "da-eum ju",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Sunday",
+    "t": "일요일",
+    "pron": "iryoil",
+    "note": null,
+    "section": "Days of the week"
+   },
+   {
+    "en": "Monday",
+    "t": "월요일",
+    "pron": "woryoil",
+    "note": null,
+    "section": "Days of the week"
+   },
+   {
+    "en": "Tuesday",
+    "t": "화요일",
+    "pron": "hwayoil",
+    "note": null,
+    "section": "Days of the week"
+   },
+   {
+    "en": "Wednesday",
+    "t": "수요일",
+    "pron": "suyoil",
+    "note": null,
+    "section": "Days of the week"
+   },
+   {
+    "en": "Thursday",
+    "t": "목요일",
+    "pron": "mogyoil",
+    "note": null,
+    "section": "Days of the week"
+   },
+   {
+    "en": "Friday",
+    "t": "금요일",
+    "pron": "geumyoil",
+    "note": null,
+    "section": "Days of the week"
+   },
+   {
+    "en": "Saturday",
+    "t": "토요일",
+    "pron": "toyoil",
+    "note": null,
+    "section": "Days of the week"
+   },
+   {
+    "en": "First day of the month",
+    "t": "1일",
+    "pron": "i-ril",
+    "note": null,
+    "section": "Days of the month"
+   },
+   {
+    "en": "Second day of the month",
+    "t": "2일",
+    "pron": "i-il",
+    "note": null,
+    "section": "Days of the month"
+   },
+   {
+    "en": "Third day of the month",
+    "t": "3일",
+    "pron": "sa-mil",
+    "note": null,
+    "section": "Days of the month"
+   },
+   {
+    "en": "Fourth day of the month",
+    "t": "4일",
+    "pron": "sa-il",
+    "note": null,
+    "section": "Days of the month"
+   },
+   {
+    "en": "January",
+    "t": "1월 (일월) irol",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "February",
+    "t": "2월 (이월) iwol",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "March",
+    "t": "3월 (삼월) samwol",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "April",
+    "t": "4월 (사월) sawol",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "May",
+    "t": "5월 (오월) owol",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "June*",
+    "t": "6월 (유월) yuwol",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "July",
+    "t": "7월 (칠월) chirwol",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "August",
+    "t": "8월 (팔월) parwol",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "September",
+    "t": "9월 (구월) guwol",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "October*",
+    "t": "10월 (시월) siwol",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "November",
+    "t": "11월 (십일월) sibirwol",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "December",
+    "t": "12월 (십이월) sibiwol",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "black",
+    "t": "검은색",
+    "pron": "geomeunsaek",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "white",
+    "t": "흰색",
+    "pron": "huinsaek",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "gray",
+    "t": "회색",
+    "pron": "hoesaek",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "red",
+    "t": "빨간색 / 붉은색",
+    "pron": "ppalgansaek / bulgeunsaek",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "blue",
+    "t": "파란색 / 푸른색",
+    "pron": "paransaek / pureunsaek",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "yellow",
+    "t": "노란색",
+    "pron": "noransaek",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "green",
+    "t": "초록색",
+    "pron": "choroksaek",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "orange",
+    "t": "주황색",
+    "pron": "juhwangsaek",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "purple",
+    "t": "자주색",
+    "pron": "jajusaek",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "brown",
+    "t": "갈색",
+    "pron": "galsaek",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "gold",
+    "t": "금색",
+    "pron": "geumsaek",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "silver",
+    "t": "은색",
+    "pron": "eunsaek",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "How much is a ticket to _____?",
+    "t": "_____로 가는 표가 얼마입니까?",
+    "pron": "_____ro ganeun pyoga eolmaimnikka?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "One ticket to _____, please.",
+    "t": "_____로 가는 표 한 장이요.",
+    "pron": "_____ro ganeun pyo han jang-iyo",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where does this train/bus go?",
+    "t": "이 기차/버스는 어디로 갑니까?",
+    "pron": "i gicha/beoseu-neun eodiro gamnikka?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where is the train/bus to _____?",
+    "t": "_____에 가는 기차/버스는 어디에 있습니까?",
+    "pron": "_____e ganeun gicha/beoseuneun eodi-e itseumnikka?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Does this train/bus stop in _____?",
+    "t": "이 기차/버스는 _____에 섭니까?",
+    "pron": "i gicha/beoseu-neun _____e seomnikka?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "When does the train/bus for _____ leave?",
+    "t": "_____에 가는 기차/버스는 언제 출발합니까?",
+    "pron": "_____e ganeun gicha/beoseu-neun eonje chulbalhamnikka?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "When will this train/bus arrive in _____?",
+    "t": "이 기차/버스는 _____에 언제 도착합니까?",
+    "pron": "i gicha/beoseu-neun _____e eonje dochakamnikka?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "How do I get to _____?",
+    "t": "_____에 가려면 어떻게 해야 합니까?",
+    "pron": "____e garyeomyeon eotteoke haeya hamnikka?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the train station?",
+    "t": "기차역...?",
+    "pron": "gichayeok...?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the bus station?",
+    "t": "버스 정류장...?",
+    "pron": "beoseu jeongnyujang...?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the airport?",
+    "t": "공항...?",
+    "pron": "gonghang...?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...downtown?",
+    "t": "시내...?",
+    "pron": "sinae...?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the youth hostel?",
+    "t": "유스 호스텔...?",
+    "pron": "yuseu hoseutel...?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the _____ hotel?",
+    "t": "_____ 호텔...?",
+    "pron": "____ hotel...?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the American/Canadian/Australian/British consulate?",
+    "t": "미국/캐나다/호주/영국 영사관...?",
+    "pron": "miguk/kaenada/hoju/yeongguk yeongsagwan...?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Where are there a lot of...",
+    "t": "...이 많은 곳은 어디에 있습니까?",
+    "pron": "...i maneun goseun eodie itseumnikka?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...hotels?",
+    "t": "호텔...?",
+    "pron": "hotel...?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...restaurants?",
+    "t": "식당...?",
+    "pron": "sikdang...？",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...bars?",
+    "t": "술집...?",
+    "pron": "suljip...？",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...sites to see?",
+    "t": "볼거리들...?",
+    "pron": "bolgeorideul...？",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Is it far from here?",
+    "t": "여기서 멉니까?",
+    "pron": "yeogiseo meomnikka?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Can you show me on the map?",
+    "t": "지도에 보여 주시겠습니까?",
+    "pron": "...jido-e boyeo jusigetseumnikka?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "street",
+    "t": "길",
+    "pron": "gil",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn left.",
+    "t": "왼쪽으로 도십시오.",
+    "pron": "oenjjogeuro dosipsio",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn right.",
+    "t": "오른쪽으로 도십시오.",
+    "pron": "oreunjjogeuro dosipsio",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "left",
+    "t": "왼쪽",
+    "pron": "oenjjok",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "right",
+    "t": "오른쪽",
+    "pron": "oreunjjok",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "straight ahead",
+    "t": "곧장 가십시오.",
+    "pron": "gotjang gasipsio",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "towards the _____",
+    "t": "_____를 향해.",
+    "pron": "_____reul hyanghae",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "past the _____",
+    "t": "_____를 지나.",
+    "pron": "_____reul jina",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "before the _____",
+    "t": "_____ 전에.",
+    "pron": "_____ jeone",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Watch for the _____.",
+    "t": "_____를 기다리십시오.",
+    "pron": "_____reul gidarisipsio",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "intersection",
+    "t": "교차로",
+    "pron": "gyocharo",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "highway",
+    "t": "고속도로",
+    "pron": "gosokdoro",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "3-way crossing",
+    "t": "삼거리",
+    "pron": "samgeori",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "4-way crossing",
+    "t": "사거리",
+    "pron": "sageori",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "5-way crossing",
+    "t": "오거리",
+    "pron": "ogeori",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "north",
+    "t": "북",
+    "pron": "buk",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "south",
+    "t": "남",
+    "pron": "nam",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "east",
+    "t": "동",
+    "pron": "dong",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "west",
+    "t": "서",
+    "pron": "seo",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "uphill",
+    "t": "오르막길",
+    "pron": "oreumakgil",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "downhill",
+    "t": "내리막길",
+    "pron": "naerimakgil",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Taxi!",
+    "t": "택시!",
+    "pron": "taeksi!",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me to _____, please.",
+    "t": "_____로 데려가 주십시오., _____로 가 주세요.",
+    "pron": "____ro deryeoga jusipsio / ____ro ga juseyo.",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "How much does it cost to get to _____?",
+    "t": "_____까지는 (요금이) 얼마입니까?",
+    "pron": "____kkajineun (yogeumi) eolmaimnikka?",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me there, please.",
+    "t": "저기에 데려가 주십시오.",
+    "pron": "jeogie deryeoga jusipsio'.",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Do you have any rooms available?",
+    "t": "방 있습니까?",
+    "pron": "bang itseumnikka?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "How much is a room for one person/two people?",
+    "t": "한 사람/두 사람당 방이 얼마입니까?",
+    "pron": "han saram/du saram-dang bang-i eolmaimnikka?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Does the room come with...",
+    "t": "그 방에는...이/가 있습니까?",
+    "pron": "geu bang-eneun ...i/ga itseumnikka?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bedsheets?",
+    "t": "침대보, 침대 시트",
+    "pron": "chimdaebo / chimdae siteu",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a bathroom?",
+    "t": "화장실",
+    "pron": "hwajangsil",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a telephone?",
+    "t": "전화기",
+    "pron": "jeonhwagi",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a TV?",
+    "t": "티비",
+    "pron": "tibi",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "May I see the room first?",
+    "t": "방을 먼저 봐도 되겠습니까?",
+    "pron": "bang-eul meonjeo bwado doegetseumnikka?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have anything...",
+    "t": "... 방 있습니까?",
+    "pron": "...bang itseumnikka?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...quieter?",
+    "t": "더 조용한...",
+    "pron": "deo joyonghan...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bigger?",
+    "t": "더 큰...",
+    "pron": "deo keun...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...larger?",
+    "t": "더 넓은...",
+    "pron": "deo neolbeun...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cleaner?",
+    "t": "더 깨끗한...",
+    "pron": "deo kkaekkeutan...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cheaper?",
+    "t": "더 싼...",
+    "pron": "deo ssan...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "좋습니다, 그것으로 하겠습니다.",
+    "pron": "joseumnida, geugeoseuro hagetseumnida",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I will stay for _____ night(s).",
+    "t": "_____ 밤 묵겠습니다.",
+    "pron": "_____ bam mukgetseumnida",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you suggest another hotel?",
+    "t": "다른 호텔을 권해 주시겠습니까?",
+    "pron": "dareun hotereul gwonhae jusigetseumnikka?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have a safe?",
+    "t": "금고 있습니까?",
+    "pron": "geumgo itseumnikka?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...lockers?",
+    "t": "...자물쇠?",
+    "pron": "...jamulsoe?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Is breakfast/supper included?",
+    "t": "아침식사/저녁식사 가 됩니까?",
+    "pron": "achimsiksa/jeonyeoksiksa ga doemnika?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "What time is breakfast/supper?",
+    "t": "아침식사/저녁식사 는 몇 시입니까?",
+    "pron": "achimsiksa/jeonyeoksiksa neun myeot siimnikka?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Please clean my room.",
+    "t": "방을 청소해 주십시오.",
+    "pron": "bang-eul cheongsohae jusipsio",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you wake me at _____?",
+    "t": "_____ 시에 깨워주시겠습니까?",
+    "pron": "_____ si-e kkaewojusigetseumnikka?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I want to check out.",
+    "t": "체크 아웃하고 싶습니다.",
+    "pron": "chekeu autago sipseumnida",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you accept American/Australian/Canadian dollars?",
+    "t": "미국/오스트레일리아/캐나다 달러 받으십니까?",
+    "pron": "miguk/oseuteureillia/kaenada dalleo badeusimnikka?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept British pounds?",
+    "t": "영국 파운드 받으십니까?",
+    "pron": "yeongguk paundeu badeusimnikka?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept credit cards?",
+    "t": "신용 카드 받으십니까?",
+    "pron": "sinyong kadeu badeusimnikka?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change money for me?",
+    "t": "환전해 주시겠습니까?",
+    "pron": "hwanjeonhae jusigetseumnikka?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get money changed?",
+    "t": "어디에서 환전할 수 있습니까?",
+    "pron": "eodieseo hwanjeonhal su itseumnikka?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change a traveler's check for me?",
+    "t": "여행자 수표를 현금으로 바꿔주시겠습니까?",
+    "pron": "yeohaengja supyoreul hyeon-geumeuro bakkwojusigetseumnikka?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get a traveler's check changed?",
+    "t": "어디에서 여행자 수표를 현금으로 바꿀 수 있습니까?",
+    "pron": "eodieseo yeohaengja supyoreul hyeon-geumeuro bakkul su itseumnikka?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "What is the exchange rate?",
+    "t": "환율이 얼마입니까?",
+    "pron": "hwanyuri eolmaimnikka?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where is an automatic teller machine (ATM)?",
+    "t": "현금 자동 지급기가 어디에 있습니까?",
+    "pron": "hyeon-geum jadong jigeupgiga eodie itseumnikka?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "A table for one person/two people, please.",
+    "t": "한 사람/두 사람 테이블 부탁합니다.",
+    "pron": "han saram/du saram teibeul butakamnida",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look at the menu, please?",
+    "t": "메뉴를 봐도 되겠습니까?",
+    "pron": "menyureul bwado doegetseumnikka?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look in the kitchen?",
+    "t": "부엌을 봐도 되겠습니까?",
+    "pron": "bueokeul bwado doegetseumnikka?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a house specialty?",
+    "t": "이 집의 추천 요리가 있습니까?",
+    "pron": "i jibui chucheon yoriga itseumnikka?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a local specialty?",
+    "t": "이 지역의 대표 요리가 있습니까?",
+    "pron": "i jiyeogui daepyo yoriga itseumnikka?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I'm a vegetarian.",
+    "t": "저는 채식주의자입니다.",
+    "pron": "jeoneun chaesikjuuijaimnida",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Because of this, I don't eat the following.",
+    "t": "저는 그래서 이런 것이 들어간 음식을 먹지 않습니다.",
+    "pron": "jeoneun geuraeseo ireon geosi deureogan eumsigeul meokji anseumnida",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat pork.",
+    "t": "저는 돼지고기를 먹지 않습니다.",
+    "pron": "jeoneun dwaejigogireul meokji anseumnida",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat beef.",
+    "t": "저는 소고기를 먹지 않습니다.",
+    "pron": "jeoneun sogogireul meokji anseumnida",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I only eat kosher food.",
+    "t": "저는 코셔 음식만 먹습니다.",
+    "pron": "jeoneun Kosyeo eumsingman meokseumnida",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can you make it \"lite\", please?",
+    "t": "...",
+    "pron": "..",
+    "note": "less oil/butter/lard",
+    "section": "Eating"
+   },
+   {
+    "en": "fixed-price meal",
+    "t": "정가 음식",
+    "pron": "jeongga eumsik",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "à la carte",
+    "t": "...",
+    "pron": "..",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "breakfast",
+    "t": "아침 식사",
+    "pron": "achim siksa",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "lunch",
+    "t": "점심 식사",
+    "pron": "jeomsim siksa",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": "차",
+    "pron": "cha",
+    "note": "meal",
+    "section": "Eating"
+   },
+   {
+    "en": "supper",
+    "t": "저녁 식사",
+    "pron": "jeonyeok siksa",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want _____.",
+    "t": "저는 _____을 원합니다.",
+    "pron": "jeoneun _____eul wonhamnida",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want a dish containing _____.",
+    "t": "저는 _____[이/가] 들어간 요리를 먹고 싶습니다.",
+    "pron": "jeoneun ____[i/ga] deureogan yorireul meokgo sipseumnida",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "meat",
+    "t": "고기",
+    "pron": "gogi",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beef",
+    "t": "소고기",
+    "pron": "sogogi",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "pork",
+    "t": "돼지고기",
+    "pron": "dwaejigogi",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "ham/spam",
+    "t": "햄",
+    "pron": "haem",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "bacon",
+    "t": "베이컨/삼겹살[",
+    "pron": "beikeon/samgyeopsal",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "sausage",
+    "t": "소시지",
+    "pron": "sosiji",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "chicken",
+    "t": "닭고기/치킨",
+    "pron": "dakgogi/chikin",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "eggs",
+    "t": "달걀/계란",
+    "pron": "dalgyal/gyeran",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "seafood",
+    "t": "해물",
+    "pron": "haemul",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "fish",
+    "t": "생선",
+    "pron": "saengseon",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "shrimp/prawn",
+    "t": "새우",
+    "pron": "sae-u",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "clam/shellfish",
+    "t": "조개",
+    "pron": "jogae",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "crab meat",
+    "t": "게살",
+    "pron": "gesal",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "squid/cuttlefish",
+    "t": "오징어",
+    "pron": "ojing-eo",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "baby octopus",
+    "t": "꼴뚜기",
+    "pron": "kkolttugi",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "dairy products",
+    "t": "유제품",
+    "pron": "yujepum",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "milk",
+    "t": "우유",
+    "pron": "uyu",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "cream",
+    "t": "크림",
+    "pron": "keurim",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "cheese",
+    "t": "치즈",
+    "pron": "chijeu",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "butter",
+    "t": "버터",
+    "pron": "beoteo",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "yogurt",
+    "t": "요구르트",
+    "pron": "yogureuteu",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "mayonnaise",
+    "t": "마요네즈",
+    "pron": "mayonejeu",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "broth",
+    "t": "국물",
+    "pron": "gungmul",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) vegetables",
+    "t": "(신선한) 야채",
+    "pron": "(sinseonhan) yachae",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) fruit",
+    "t": "(신선한) 과일",
+    "pron": "(sinseonhan) gwa-il",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salad",
+    "t": "샐러드",
+    "pron": "saelleodeu",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "bread",
+    "t": "빵",
+    "pron": "ppang",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "toast",
+    "t": "토스트",
+    "pron": "toseuteu",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "noodles",
+    "t": "국수",
+    "pron": "guksu",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "rice",
+    "t": "밥",
+    "pron": "bap",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beans",
+    "t": "콩",
+    "pron": "kong",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a glass of _____?",
+    "t": "_____ 한 잔 주시겠습니까?",
+    "pron": "____ han jan jusigetseumnikka?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a cup of _____?",
+    "t": "_____ 한 컵 주시겠습니까?",
+    "pron": "____ han keop jusigetseumnikka?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a bottle of _____?",
+    "t": "_____ 한 병 주시겠습니까?",
+    "pron": "____ han byeong jusigetseumnikka?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "coffee",
+    "t": "커피",
+    "pron": "keopi",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": "차",
+    "pron": "cha",
+    "note": "drink",
+    "section": "Eating"
+   },
+   {
+    "en": "juice",
+    "t": "주스",
+    "pron": "juseu",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(sparkling) water",
+    "t": "탄산수",
+    "pron": "tansansu",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "water",
+    "t": "물",
+    "pron": "mul",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beer",
+    "t": "맥주",
+    "pron": "maekju",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "red/white wine",
+    "t": "레드/화이트 와인, 적/백 포도주",
+    "pron": "redeu/hwaiteu wain / jeok/baek podoju",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have some _____?",
+    "t": "_____을/를 좀 주시겠습니까?",
+    "pron": "____eul/reul jom jusigetseumnikka?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salt",
+    "t": "소금",
+    "pron": "sogeum",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "black pepper",
+    "t": "후추",
+    "pron": "huchu",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "seasoning/sauce",
+    "t": "양념/소스",
+    "pron": "yangnyeom/soseu",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Excuse me, waiter?",
+    "t": "여기요? (Literally, this means \"Here.\" )",
+    "pron": "yeogiyo?",
+    "note": "getting attention of server",
+    "section": "Eating"
+   },
+   {
+    "en": "",
+    "t": "잘 먹겠습니다",
+    "pron": "jal meokgetseumnida",
+    "note": "when starting a meal",
+    "section": "Eating"
+   },
+   {
+    "en": "I'm finished.",
+    "t": "다 먹었습니다.",
+    "pron": "da meogeotseumnida",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "It was delicious.",
+    "t": "맛있었습니다.",
+    "pron": "masisseotseumnida",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Please clear the plates.",
+    "t": "접시를 치워주십시오.",
+    "pron": "jeopsireul chiwojusipsio",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "The check, please.",
+    "t": "계산서 부탁합니다.",
+    "pron": "gyesanseo butakamnida",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Do you serve alcohol?",
+    "t": "술 팔립니까?",
+    "pron": "sul pallimnikka?",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Is there table service?",
+    "t": "테이블로 갖다주십니까?",
+    "pron": "teibeul-ro gattajusimnikka?",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A beer/two beers, please.",
+    "t": "맥주 한/두 병 부탁합니다.",
+    "pron": "maekju han/du byeong butakamnida",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A glass of red/white wine, please.",
+    "t": "적/백 포도주 한 잔 부탁합니다.",
+    "pron": "jeok/baek podoju han jan butakamnida",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "One liter, please.",
+    "t": "일 리터 부탁합니다.",
+    "pron": "il-riteo butakamnida.",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A bottle, please.",
+    "t": "한 병 부탁합니다.",
+    "pron": "han byeong butakamnida",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "_____ (hard liquor) and _____ (mixer), please.",
+    "t": "...",
+    "pron": "..",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "whiskey",
+    "t": "위스키",
+    "pron": "wiseuki",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "vodka",
+    "t": "보드카",
+    "pron": "bodeuka",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "rum",
+    "t": "럼",
+    "pron": "reom",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "water",
+    "t": "물",
+    "pron": "mul",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "club soda",
+    "t": "탄산수",
+    "pron": "tansansu",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "tonic water",
+    "t": "탄산 음료",
+    "pron": "tansan eumnyo",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "orange juice",
+    "t": "오렌지 주스",
+    "pron": "orenji juseu",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Coke",
+    "t": "콜라",
+    "pron": "kolla",
+    "note": "soda",
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have any bar snacks?",
+    "t": "안주 있습니까?",
+    "pron": "anju isseumnikka?",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "One more, please.",
+    "t": "한 개 더 부탁합니다.",
+    "pron": "han gae deo butakamnida",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Another round, please.",
+    "t": "한 잔 더 주세요.",
+    "pron": "han jan deo juseyo",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "When is closing time?",
+    "t": "언제 닫으십니까?",
+    "pron": "eonje dadeusimnikka?",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have this in my size?",
+    "t": "이것으로 제 사이즈와 맞는 것 있습니까?",
+    "pron": "igeoseuro je saijeuwa manneun geot itseumnikka?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "How much is this?",
+    "t": "이것은 얼마입니까?",
+    "pron": "igeoseun eolmaimnikka?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "That's too expensive.",
+    "t": "너무 비쌉니다.",
+    "pron": "neomu bissamnida",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Would you take _____?",
+    "t": "_____ 받으십니까?, _____도 됩니까?",
+    "pron": "_____ badeusimnikka? / _____do doemnikka?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "expensive",
+    "t": "비싼",
+    "pron": "bissan",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "cheap",
+    "t": "싼",
+    "pron": "ssan",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I can't afford it.",
+    "t": "그것을 살 여유가 없습니다.",
+    "pron": "geugeoseul sal yeoyuga eopseumnida",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I don't want it.",
+    "t": "그것을 원하지 않습니다.",
+    "pron": "geugeoseul wonhaji anseumnida",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "You're cheating me.",
+    "t": "속이지 마세요.",
+    "pron": "sogiji maseyo",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I'm not interested.",
+    "t": "관심 없습니다.",
+    "pron": "gwansim eopseumnida.",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "좋습니다, 사겠습니다.",
+    "pron": "joseumnida, sagetseumnida",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Can I have a bag?",
+    "t": "가방을 살 수 있습니까?",
+    "pron": "gabang-eul sal su itseumnikka?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Do you ship (overseas)?",
+    "t": "(해외로) 발송합니까?",
+    "pron": "(hae-oero) balsonghamnikka?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I need...",
+    "t": "저는...이 필요합니다",
+    "pron": "jeoneun ...i piryohamnida",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...toothpaste.",
+    "t": "...치약.",
+    "pron": "...chiyak",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a toothbrush.",
+    "t": "...칫솔.",
+    "pron": "...chitsol",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...tampons.",
+    "t": "...탐폰.",
+    "pron": "...tampon",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...soap.",
+    "t": "...비누.",
+    "pron": "...binu",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...shampoo.",
+    "t": "...샴푸.",
+    "pron": "...syampu",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...pain reliever.",
+    "t": "...진통제.",
+    "pron": "아스피린 or 항 염증제 / ...jintongje. (aseupirin or hang yeomjeungje)",
+    "note": "e.g., aspirin or ibuprofen",
+    "section": "Shopping"
+   },
+   {
+    "en": "...cold medicine.",
+    "t": "...감기약.",
+    "pron": "...gamgiyak",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...stomach medicine.",
+    "t": "...위약.",
+    "pron": "...wiyak",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a razor.",
+    "t": "...면도기.",
+    "pron": "...myeondogi",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an umbrella.",
+    "t": "...우산.",
+    "pron": "...usan",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...sunblock lotion.",
+    "t": "...햇볕 차단 로션.",
+    "pron": "...haeppyeot chadan rosyeon",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a postcard.",
+    "t": "...우편엽서.",
+    "pron": "...upyeonnyeopseo",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...postage stamps.",
+    "t": "...우표.",
+    "pron": "...upyo",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...batteries.",
+    "t": "...전지. / 배터리",
+    "pron": "...jeonji / ...baeteori",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...writing paper.",
+    "t": "...편지지.",
+    "pron": "...pyonjiji",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a pen.",
+    "t": "...펜.",
+    "pron": "...pen",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language books.",
+    "t": "...영자 책.,...영어로 된 책.",
+    "pron": "...yeongja chaek / ...yeong-eoro doen chaek",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language magazines.",
+    "t": "...영자 잡지.,...영어 잡지.",
+    "pron": "...yeongja japji / ...yeong-eo japji",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-language newspaper.",
+    "t": "...영자 신문.,...영어 신문.",
+    "pron": "...yeongja sinmun / ...yeong-eo sinmun",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-English dictionary.",
+    "t": "...영영 사전.",
+    "pron": "...yeong-yeong sajeon",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I want to rent a car.",
+    "t": "차를 빌리고 싶습니다.",
+    "pron": "chareul billigo sipseumnida",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Can I get insurance?",
+    "t": "보험을 들 수 있습니까?",
+    "pron": "boheomeul deul su isseumnikka?",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "stop",
+    "t": "정지",
+    "pron": "jeongji",
+    "note": "on a street sign",
+    "section": "Driving"
+   },
+   {
+    "en": "one way",
+    "t": "일방 통행",
+    "pron": "ilbang tonghaeng",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "yield",
+    "t": "양보",
+    "pron": "yangbo",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "danger",
+    "t": "위험",
+    "pron": "wiheom",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "no parking",
+    "t": "주차 금지",
+    "pron": "jucha geumji",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "speed limit",
+    "t": "속도 제한",
+    "pron": "sokdo jehan",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Children Protection Zone",
+    "t": "어린이 보호구역, 어린이보호 (eoriniboho, usually on signs)",
+    "pron": "eorini bohoguyeok",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "___ kilometers per hour",
+    "t": "시속 ___킬로미터",
+    "pron": "sisok ___killomiteo",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "gas (petrol) station",
+    "t": "주유소",
+    "pron": "juyuso",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "petrol",
+    "t": "휘발유",
+    "pron": "hwiballyu",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "diesel",
+    "t": "디젤유",
+    "pron": "dijellyu",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "I haven't done anything wrong.",
+    "t": "저는 잘못한 것이 없습니다.",
+    "pron": "jeoneun jalmotan geosi eopseumnida",
+    "note": null,
+    "section": "Authorities"
+   },
+   {
+    "en": "It was a misunderstanding.",
+    "t": "그것은 오해였습니다.",
+    "pron": "geugeoseun ohaeyeotseumnida",
+    "note": null,
+    "section": "Authorities"
+   },
+   {
+    "en": "Where are you taking me?",
+    "t": "저를 어디로 데려가십니까?",
+    "pron": "jeoreul eodiro deryeogasimnikka?",
+    "note": null,
+    "section": "Authorities"
+   },
+   {
+    "en": "Am I under arrest?",
+    "t": "저는 체포됩니까?",
+    "pron": "jeoneun chepodoemnikka?",
+    "note": null,
+    "section": "Authorities"
+   },
+   {
+    "en": "I am an American/Australian/British/Canadian citizen.",
+    "t": "저는 미국/호주/영국/캐나다 국민입니다.",
+    "pron": "jeoneun miguk/hoju/yeongguk/kaenada gungminimnida",
+    "note": null,
+    "section": "Authorities"
+   },
+   {
+    "en": "I want to talk to the American/Australian/British/Canadian embassy/consulate.",
+    "t": "미국/호주/영국/캐나다 대사관/영사관 에 이야기하고 싶습니다.",
+    "pron": "miguk/hoju/yeongguk/kaenada daesagwan/yeongsagwan e iyagihago sipseumnida",
+    "note": null,
+    "section": "Authorities"
+   },
+   {
+    "en": "I want to talk to a lawyer.",
+    "t": "변호사에게 이야기하고 싶습니다.",
+    "pron": "byeonhosa-ege iyagihago sipseumnida",
+    "note": null,
+    "section": "Authorities"
+   },
+   {
+    "en": "Can I just pay a fine now?",
+    "t": "지금 벌금을 내도 되겠습니까?",
+    "pron": "jigeum beolgeumeul naedo doegetseumnikka?",
+    "note": null,
+    "section": "Authorities"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

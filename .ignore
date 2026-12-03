@@ -18,3 +18,4 @@ scratch/
 node_modules/
 **/__pycache__/
 *.pyc
+data/culture/_cache/

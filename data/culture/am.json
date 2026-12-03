@@ -1,0 +1,1103 @@
+{
+ "id": "am",
+ "name": "Amharic",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "am",
+ "countries": [
+  {
+   "name": "Ethiopia",
+   "iso2": "ET",
+   "share": 33,
+   "cldrStatus": "official",
+   "url": "https://en.wikivoyage.org/wiki/Ethiopia",
+   "rev": 5436152,
+   "respect": [
+    "Ramadan is the 9th and holiest month in the Islamic calendar and lasts 29–30 days. Muslims fast every day for its duration and most restaurants will be closed until the fast breaks at dusk. Nothing (including water and cigarettes) is supposed to pass through the lips from dawn to sunset. Non-Muslims are exempt from this, but should still refrain from eating or drinking in public as this is considered very impolite. Working hours are decreased as well in the corporate world. Exact dates of Ramadan depend on local astronomical observations and may vary somewhat from country to country. Ramadan concludes with the festival of Eid al-Fitr, which may last several days, usually three in most countries.",
+    "18 February – 19 March 2026 (1447 AH)",
+    "8 February – 8 March 2027 (1448 AH)",
+    "28 January – 25 February 2028 (1449 AH)",
+    "16 January – 12 February 2029 (1450 AH)",
+    "If you're planning to travel to Ethiopia during Ramadan, consider reading Travelling during Ramadan.",
+    "Ethiopians are very proud of their culture, identity, and country. Avoid criticizing their cultural lifestyle, especially their brand of Christianity (Ethiopian Orthodox). Avoid all contentious religious discussion, or you may risk all good will and hospitality you could have been afforded. Rather than argue about the merits of Orthodoxy or Islam, it's best to ask friends to explain their customs, festivals and beliefs and to listen with respect.",
+    "The Ethiopians' relationship with the Westerners is generally free of racial animosity. However, there is considerable suspicion and even xenophobia toward foreigners in the countryside. Ethiopians can be short-fused if they feel they are not treated as equals.",
+    "It is a sign of respect for men to avoid eye contact with women. If you are a foreign man, maintaining a formal distance from women will be seen as good manners. If you meet a woman who is with a man, ask the man's permission before talking to her. Likewise, if you're a foreign woman in public with a man, don't be upset if Ethiopian men address all questions to him. They will do this not to slight you but to show respect. This will be the case on public transport and in restaurants.",
+    "It is very important to remove your shoes when entering a home."
+   ],
+   "talk": [
+    "Amharic is the first official language and lingua franca of Ethiopia. It is a Semitic language related to Hebrew and Arabic, and if you know either one you'll recognize some cognates. In all parts of the country, everyone speaks Amharic to some extent, no matter what their first language may be. The language is written in the Ge'ez script.",
+    "In big cities, many people under 40 speak some English. (English is the primary foreign language taught in schools and both the British Council and the EU have helped in providing textbooks.) In rural areas, find local school children to translate for you for a fee that could be next to nothing. (Ethiopians have a distinct way of speaking English. Because it is heavily accented, it might be a bit difficult to understand it at the beginning. However, when you get used to the way they pronounce some English words, it will become fairly understandable.) Older Ethiopians, especially those from the Tigray region or Eritrea (which was once a state of Ethiopia), may speak Italian, while other elders may speak Russian or Cuban-accented Spanish due to the influence of the former Derg regime.",
+    "In the Tigray region of north Ethiopia, Tigrinya, the lingua franca of neighbouring Eritrea, is the primary language, also written in Ge'ez. In the middle highlands regions Oromifa or Afaan, Oromo is widely spoken. Oromo uses a Latin alphabet. In the southern part of the country Wolayttattuwa is widely spoken. In the Ogaden region of Eastern Ethiopia, located mostly in Somali regional state (near the border with Somalia and Somaliland), Somali is common, and is written in a Latin alphabet; Arabic is also common, with a Yemeni influence. Towards the border with Djibouti, French becomes slightly more common."
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Amharic phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Amharic_phrasebook",
+  "rev": 5210444,
+  "pronunciation": [
+   "ህ h as in hat",
+   "ል l as in lamp",
+   "ሕ h as in hat",
+   "ም m as in mat",
+   "ሥ s as in six",
+   "ረ r as in rabbit",
+   "ስ s as in six",
+   "ሽ sh as in ash",
+   "ቅ k pronounced at the back of the throat",
+   "ብ b as in bat",
+   "ት t as in track",
+   "ች ch as in chat",
+   "ኅ h as in hat",
+   "ን n as in night",
+   "ኝ ny as in canyon",
+   "ክ k as in dock",
+   "ኽ h as in hat",
+   "ው w as in whale",
+   "ዕ i pronounced at the back of throat",
+   "ዝ z as in zebra",
+   "ዥ zh as in pleasure",
+   "ይ y as in yoke",
+   "ድ d as in dog",
+   "ጅ j as in jaguar",
+   "ግ g as in goat",
+   "ጥ t pronounced by stressing",
+   "ጭ ch pronounced by stressing",
+   "ጵ p pronounced by stressing",
+   "ጽ sound between t and s",
+   "ፅ sound between t and s",
+   "ፈ f as in fat",
+   "ፕ p as in pencil",
+   "ቭ v as in vase",
+   "ኧ e as in commander",
+   "ኡ u as in Uzbek",
+   "ኢ i as in inject",
+   "አ a as in father",
+   "ኤ e as in beg",
+   "እ i as in see, but further back in the mouth",
+   "ኦ o as in orange",
+   "As in Japanese, Arabic or Hebrew, Amharic vowels are not written separately; vowels are marks attached to consonants. See this."
+  ],
+  "register": [],
+  "phrases": [
+   {
+    "en": "Hello.",
+    "t": "Tena yistilign.",
+    "pron": "ጤና ይስጥልኝ",
+    "note": "formal",
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "Selam.",
+    "pron": "ሰላም",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "Hi.",
+    "pron": "ሃይ",
+    "note": "informal between friends",
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "Dehina newot?",
+    "pron": "ደህና ነዎት?",
+    "note": "respectful to elder",
+    "section": "Basics"
+   },
+   {
+    "en": "How are you",
+    "t": "Endemin-neh?",
+    "pron": "እንደምን ነህ?",
+    "note": "informal, to a man",
+    "section": "Basics"
+   },
+   {
+    "en": "How are you",
+    "t": "Endemin-nesh?",
+    "pron": "እንደምን ነሽ?",
+    "note": "informal, to a woman",
+    "section": "Basics"
+   },
+   {
+    "en": "Fine, thank you.",
+    "t": "Dehna Negn.",
+    "pron": "ደህና ነኝ",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "Simeh man naw?",
+    "pron": "ስምህ ማን ነው?",
+    "note": "to a man",
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "Simish man naw?",
+    "pron": "ስምሽ ማን ነው?",
+    "note": "to a woman",
+    "section": "Basics"
+   },
+   {
+    "en": "My name is ______.",
+    "t": "Sime ______ yibalal.",
+    "pron": "ስሜ _____ ይባላል",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Pleased to meet you.",
+    "t": "siletewaweqin dess bilognal.",
+    "pron": "ስለተዋወቅን ደስ ብሎኛል",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please.",
+    "t": "Ebakih.",
+    "pron": "to a man / እባክህ",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please.",
+    "t": "Ebakish.",
+    "pron": "to a woman / እባክሽ",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you (very much).",
+    "t": "(Betam) ahmesugenalew.",
+    "pron": "(በጣም) አመሰግናለሁ",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "You're welcome.",
+    "t": "Minem Aydelem.",
+    "pron": "meaning 'no problem' 'ምንም አይደለም",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes.",
+    "t": "awo.",
+    "pron": "አዎ",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No.",
+    "t": "aye; aydelem.",
+    "pron": "አይ አይደለም",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "OK.",
+    "t": "ishi",
+    "pron": "እሺ",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Yiqirta.",
+    "pron": "ይቅርታ",
+    "note": "getting attention",
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me. Do you have a minute",
+    "t": "Yiqirta, anda gazay (ይቅርታ፣ አንድ ጊዜ)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Yiqirta.",
+    "pron": "ይቅርታ",
+    "note": "begging pardon",
+    "section": "Basics"
+   },
+   {
+    "en": "I'm sorry.",
+    "t": "Yiqirta.",
+    "pron": "ይቅርታ",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "Dehna hun. (ደህና ሁን)",
+    "pron": "to a man",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "Dehna hugni. (ደህና ሁኚ)",
+    "pron": "to a woman",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "Ciao. (ቻው)",
+    "pron": "Taken from Italian",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "I can't speak Amharic [well].",
+    "t": "[ ].",
+    "pron": "[ ]",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak English?",
+    "t": "Englizegna tichilaleh?",
+    "pron": "to a man / እንግሊዘኛ ትችላለህ?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak English?",
+    "t": "Englizegna tichiyalesh?",
+    "pron": "to a woman / እንግሊዘኛ ትችያለሽ?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Is there someone here who speaks English?",
+    "t": "Englizegna yemichel sew ale?",
+    "pron": "እንግሊዘኛ የሚችል ሰው አለ ?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Help!",
+    "t": "!",
+    "pron": "!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Look out!",
+    "t": "!",
+    "pron": "!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning.",
+    "t": "Dehna aderk: Dehna aderu",
+    "pron": "to a young man / ደህና አደርክ? / Elderly man/ more formal / ደህና አደሩ?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning.",
+    "t": "Dehna adersh:Dehna aderu",
+    "pron": "to a woman / ደህና አደርሽ? / Elderly woman/ more formal / ደህና አደሩ?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning.",
+    "t": "Dehna aderachu",
+    "pron": "more than one person / ደህና አደራቹ?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good evening.",
+    "t": "Dehna ameshachu",
+    "pron": "more than one person / ደህና አመሻቹ?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night.",
+    "t": "Dehna eder.",
+    "pron": "pronounced Denadur / to a man / ደህና እደር",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night.",
+    "t": "Dehna ederee.",
+    "pron": "pronounced Denaduree / to a woman / ደህና እደሪ",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night",
+    "t": ". ()",
+    "pron": null,
+    "note": "to sleep",
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand.",
+    "t": "Algebagnem.",
+    "pron": "አልገባኝም",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where is the toilet?",
+    "t": "Metatebiya bet yet new?",
+    "pron": "መታጠቢያ ቤት የት ነው?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "0",
+    "t": "ዜሮ",
+    "pron": "Zeh-Roh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1",
+    "t": "አንድ",
+    "pron": "And",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2",
+    "t": "ሁለት",
+    "pron": "Hoo-luht",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "3",
+    "t": "ሶስት",
+    "pron": "Sohst",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "4",
+    "t": "አራት",
+    "pron": "Uh-Raat",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "5",
+    "t": "አምስት",
+    "pron": "Uhm-mist",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "6",
+    "t": "ስድስት",
+    "pron": "Sid-dist",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "7",
+    "t": "ሰባት",
+    "pron": "Sih-baht",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "8",
+    "t": "ስምንት",
+    "pron": "Sih-mehnt",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "9",
+    "t": "ዘጠኝ",
+    "pron": "Zat-ayn",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10",
+    "t": "አስር",
+    "pron": "Ah-sir",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "11",
+    "t": "Asra-and (አስራ አንድ)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "12",
+    "t": "Asra-hoolet (አስራ ሁለት)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "20",
+    "t": "Haya (ሀያ)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "21",
+    "t": "Haya-and (ሀያ አንድ)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "30",
+    "t": "Selasa (ሰላሳ)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "40",
+    "t": "Arba (አርባ)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "50",
+    "t": "Hamsa (ሀምሳ)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "60",
+    "t": "Silsa (ስልሳ)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "70",
+    "t": "Seba (ሰባ)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "80",
+    "t": "Semanya (ሰማንያ)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "90",
+    "t": "ZeTena (ዘጠና)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100",
+    "t": "Meto (መቶ)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "200",
+    "t": "Hoolet-meto (ሁለት መቶ)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "300",
+    "t": "Sost-meto (ሶስት መቶ)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1000",
+    "t": "Shee (ሺህ)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2000",
+    "t": "Hoolet-shee (ሁለት ሺህ)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "7am",
+    "t": "1 se'at ke tewatu (1 አንድ ሰዓት ከጠዋቱ)",
+    "pron": "o'clock in the morning",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "8am",
+    "t": "2 se'at ke tewatu (2 አንድ ሰዓት ከጠዋቱ)",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "9am",
+    "t": "3 se'at ke tewatu (3 አንድ ሰዓት ከጠዋቱ)",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "10am",
+    "t": "4 se'at ke tewatu (4 አንድ ሰዓት ከጠዋቱ)",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "11am",
+    "t": "5 se'at ke tewatu (5 አንድ ሰዓት ከጠዋቱ)",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "12am",
+    "t": "6 se'at ke tewatu (6 አንድ ሰዓት ከጠዋቱ)",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "1pm",
+    "t": "7 se'at ke tewatu (7 አንድ ሰዓት ከጠዋቱ)",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "2pm",
+    "t": "8 se'at ke tewatu (8 አንድ ሰዓት ከጠዋቱ)",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "3pm",
+    "t": "9 se'at ke tewatu (9 አንድ ሰዓት ከጠዋቱ)",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "4pm",
+    "t": "10 se'at ke tewatu (10 አንድ ሰዓት ከጠዋቱ)",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "5pm",
+    "t": "11 se'at ke tewatu (11 አንድ ሰዓት ከጠዋቱ)",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "6pm",
+    "t": "12 se'at ke tewatu (12 አንድ ሰዓት ከጠዋቱ)",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "7pm",
+    "t": "1 se'at ke'mishitu (1 አንድ ሰዓት ከምሽቱ)",
+    "pron": "o'clock in the evening",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "8pm",
+    "t": "2 se'at ke'mishtu (2 አንድ ሰዓት ከምሽቱ)",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "9pm",
+    "t": "3 se'at ke'mishtu (3 አንድ ሰዓት ከምሽቱ)",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "10pm",
+    "t": "4 se'at ke'mishtu (4 አንድ ሰዓት ከምሽቱ)",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "11pm",
+    "t": "5 se'at ke'mishtu = 11pm",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "12am",
+    "t": "6 se'at ke'lelitu (6 ስድስት ሰዓት ከለሊቱ)",
+    "pron": "o'clock in the night",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "1am",
+    "t": "7 se'at ke'lelitu (7 ስድስት ሰዓት ከለሊቱ)",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "2am",
+    "t": "8 se'at ke'lelitu (8 ስድስት ሰዓት ከለሊቱ)",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "3am",
+    "t": "9 se'at ke'lelitu (9 ስድስት ሰዓት ከለሊቱ)",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "4am",
+    "t": "10 se'at ke'lelitu (10 ስድስት ሰዓት ከለሊቱ)",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "5am",
+    "t": "11 se'at ke'lelitu (11 ስድስት ሰዓት ከለሊቱ)",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "6am",
+    "t": "12 se'at ke'lelitu (12 ስድስት ሰዓት ከለሊቱ)",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "Sunday",
+    "t": "Ehood (እሁድ)",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Monday",
+    "t": "Segno (ሰኞ)",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Tuesday",
+    "t": "Maksegno (ማክሰኞ)",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Wednesday",
+    "t": "Erob (እሮብ)",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Thursday",
+    "t": "Hamoos (ሐሙስ)",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Friday",
+    "t": "Arb (አርብ)",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Saturday",
+    "t": "Qdame (ቅዳሜ)",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "January",
+    "t": "Tir (ጥር)",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "February",
+    "t": "Yekatit (የካቲት)",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "March",
+    "t": "Megabit (መጋቢት)",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "April",
+    "t": "Miyaziya (ሚያዚያ)",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "May",
+    "t": "Ginbot (ግንቦት)",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "June",
+    "t": "Senay (ሰኔ)",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "July",
+    "t": "Hamle (ሐምሌ)",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "August",
+    "t": "Nehasie (ነሐሴ)",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "September",
+    "t": "Meskerem (መስከረም)",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "October",
+    "t": "Tikimt (ጥቅምት)",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "November",
+    "t": "Hidar (ህዳር)",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "December",
+    "t": "Tahisas (ታኅሣሥ)",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "Black",
+    "t": "Tiqoor (ጥቁር)",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "White",
+    "t": "NeCH (ነጭ)",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Red",
+    "t": "Qey (ቀይ)",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Blue",
+    "t": "Semayawi (ሰማያዊ)",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Green",
+    "t": "Arengwade (አረንጓዴ)",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Yellow",
+    "t": "BiCHa (ቢጫ)",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Brown",
+    "t": "Buna'aynet/Buna'ma (ቡና ዓይነት/ቡናማ)",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Purple",
+    "t": "WeynTej (ወይንጠጅ)",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Pink",
+    "t": "Rose (ሮዝ)",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Orange",
+    "t": "Bertukan (ብርቱካን)",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Baby blue",
+    "t": "Wuhama semayawi (ውሃማ ሰማያዊ)",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Dark blue",
+    "t": "DemaQ semayawi (ደማቅ ሰማያዊ)",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Right",
+    "t": "Qegn (ቀኝ)",
+    "pron": null,
+    "note": null,
+    "section": "Directions (አቅጣጫ)"
+   },
+   {
+    "en": "Left",
+    "t": "G'ra (ግራ)",
+    "pron": null,
+    "note": null,
+    "section": "Directions (አቅጣጫ)"
+   },
+   {
+    "en": "Straight ahead",
+    "t": "QeTita menged (ቀጥታ መንገድ)",
+    "pron": null,
+    "note": null,
+    "section": "Directions (አቅጣጫ)"
+   },
+   {
+    "en": "Opposite",
+    "t": "TeQarani/Feet'lefeet (ተቃራኒ/ፊት ለፊት)",
+    "pron": null,
+    "note": null,
+    "section": "Directions (አቅጣጫ)"
+   },
+   {
+    "en": "Adjacent",
+    "t": "ATegeb/Gon (አጠገብ/ጎን)",
+    "pron": null,
+    "note": null,
+    "section": "Directions (አቅጣጫ)"
+   },
+   {
+    "en": "Turn left",
+    "t": "wede g'ra...",
+    "pron": null,
+    "note": null,
+    "section": "Directions (አቅጣጫ)"
+   },
+   {
+    "en": "Turn right",
+    "t": "wede Qegn...",
+    "pron": null,
+    "note": null,
+    "section": "Directions (አቅጣጫ)"
+   },
+   {
+    "en": "to a man",
+    "t": "taTef (ታጠፍ)",
+    "pron": null,
+    "note": null,
+    "section": "Directions (አቅጣጫ)"
+   },
+   {
+    "en": "to a woman",
+    "t": "taTefi (ታጠፊ)",
+    "pron": null,
+    "note": null,
+    "section": "Directions (አቅጣጫ)"
+   },
+   {
+    "en": "to more than one person or to an elderly",
+    "t": "taTefu (ታጠፉ)",
+    "pron": null,
+    "note": null,
+    "section": "Directions (አቅጣጫ)"
+   },
+   {
+    "en": "How much?",
+    "t": "Sint new? (ስንት ነው)",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "fifty cents",
+    "t": "hamsa santim (ሀምሳ ሳንቲም)",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "money",
+    "t": "genzeb (ገንዘብ)",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Bread",
+    "t": "dabo (ዳቦ)",
+    "pron": null,
+    "note": "Ethiopian",
+    "section": "Eating"
+   },
+   {
+    "en": "Curry",
+    "t": "wet (ወጥ)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Meat",
+    "t": "siga (ስጋ)",
+    "pron": null,
+    "note": "red",
+    "section": "Eating"
+   },
+   {
+    "en": "Chicken",
+    "t": "doro (ዶሮ)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Vegetable",
+    "t": "ataklt (አታክልት)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Spicy",
+    "t": "qmemama kemem (ቅመማማ ቅመም)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Mild",
+    "t": "aletcha (አልጫ)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Coffee shop",
+    "t": "bunna bet (ቡና ቤት)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I am a vegetarian",
+    "t": "Siga albuelam (literally, \"I don't eat meat\") (ስጋ አልበላም)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "coffee with milk",
+    "t": "Buna b'Wetet (ቡና በወተት)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

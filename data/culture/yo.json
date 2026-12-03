@@ -1,0 +1,596 @@
+{
+ "id": "yo",
+ "name": "Yoruba",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "yo",
+ "countries": [
+  {
+   "name": "Nigeria",
+   "iso2": "NG",
+   "share": 13,
+   "cldrStatus": "official",
+   "url": "https://en.wikivoyage.org/wiki/Nigeria",
+   "rev": 5391926,
+   "respect": [
+    "Ramadan is the 9th and holiest month in the Islamic calendar and lasts 29–30 days. Muslims fast every day for its duration and most restaurants will be closed until the fast breaks at dusk. Nothing (including water and cigarettes) is supposed to pass through the lips from dawn to sunset. Non-Muslims are exempt from this, but should still refrain from eating or drinking in public as this is considered very impolite. Working hours are decreased as well in the corporate world. Exact dates of Ramadan depend on local astronomical observations and may vary somewhat from country to country. Ramadan concludes with the festival of Eid al-Fitr, which may last several days, usually three in most countries.",
+    "18 February – 19 March 2026 (1447 AH)",
+    "8 February – 8 March 2027 (1448 AH)",
+    "28 January – 25 February 2028 (1449 AH)",
+    "16 January – 12 February 2029 (1450 AH)",
+    "If you're planning to travel to Nigeria during Ramadan, consider reading Travelling during Ramadan.",
+    "Respect for elders is a part of Nigerian culture. If someone in a position of authority (policeman, teacher, someone older than you, and the like) tells you to do something, respect them and do it. There's absolutely nothing wrong with disagreeing with someone older than you so long as you do it respectfully and tactfully.",
+    "Some of the country's languages have different ways for someone to address someone older than themselves. Handing things over to people, especially adults and people older than you, with your left hand is considered an insult.",
+    "You don't cross or jump over someone's legs if they are sitting with the legs extended out. It's considered bad luck.",
+    "Avoid shaking hands with elders and older people in non-Igbo villages. It's disrespectful to do that. Bowing down a little and kneeling or genuflecting for women or prostrating by men (especially among the Yoruba) is the normal thing to do. You may not need to do it either, but just show some form of respect when greeting older people. You can get away with not doing that in big cities or urban areas; they are less traditional there.",
+    "When entering a house in the predominantly Muslim north, you have to let them know in advance that you are visiting so that the women can prepare (cover themselves up). Some Islamic customs require women to cover their hair and bodies to other men and this is practised in the North. Knock on the door and wait to be answered before going in. They will ask you to wait while the women are informed. Wait patiently."
+   ],
+   "talk": [
+    "Like British and Australian English, Nigerian English is non-rhotic, meaning that the 'r' sound is only pronounced if it comes before a vowel. Therefore, words like \"start\" are pronounced as \"staht\", and words like \"paper\" as \"pay-pah\".",
+    "Vowels in the middle of words are not usually pronounced (e.g. \"medicine\" is pronounced as \"med-sin\").",
+    "More than 500 languages are spoken in the country, making Nigeria one of the most linguistically diverse countries in the world. As impressive as that may sound, many of the country's languages are endangered, and many Nigerians are semi-literate or illiterate in their native languages.",
+    "The official and most widely spoken language is English and it serves as the 'lingua franca' of the country. Yet, it's not widely spoken in rural areas, and many Nigerians struggle with it; in 2015, it was reported that over 60% of Nigerian school students received a failing grade in English in Nigeria's most important school leaving examination.",
+    "Nigerian Pidgin, a pidgin derived from English, is mostly used in informal conversations.",
+    "Hausa is the second most spoken language in Nigeria, given that the Hausa make up 30-40% of the population of the country.",
+    "Yoruba is spoken by nearly 42 million Nigerians and you are likely to find a Yoruba speaker in Southwestern Nigeria."
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Yoruba phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Yoruba_phrasebook",
+  "rev": 5307634,
+  "pronunciation": [
+   "A a - [ah] like in the Spanish alphabet E e – [a] like “a” in skate Ẹ ẹ - [eh] like the first “e” elephant (dot written underneath the vowel to get the new sound: E / e + ̣: E / é) I i – [ee] like in sweet O o – [o] like “o” in sofa Ọ ọ - [or] like the first “o” in octopus (dot written underneath the vowel to get the new sound: O / o + ̣: O / O) U u – [u] like “u” in blue",
+   "B: like boy (IPA: b)",
+   "D: like do (IPA: d)",
+   "F: like fin (IPA: f)",
+   "G: like go (IPA: ɡ)",
+   "Gb: the g and b of go and bed at the same time (IPA: ɡ͡b)",
+   "H: like hello (IPA: h)",
+   "J: somewhat like geek (IPA: ɟ)",
+   "K: like skit (IPA: k)",
+   "L: light L (higher-pitched, non-dental), like British light (IPA: l)",
+   "M: like milk (IPA: m)",
+   "N: like nose (IPA: n)",
+   "P: the k and p of skit and spin at the same time (IPA: k͡p)",
+   "R: rolled/trilled R (IPA: r)",
+   "S: like seem (IPA: s)",
+   "Ṣ: like ship (IPA: ʃ)",
+   "T: like still (IPA: t)",
+   "W: like will (IPA: w)",
+   "Y: like yacht (IPA: j)"
+  ],
+  "register": [],
+  "phrases": [
+   {
+    "en": "Hello?",
+    "t": "Ẹ ǹlẹ́ o?",
+    "pron": null,
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "Bawo ni?",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Fine, thank you.",
+    "t": "Daadaa ni, Ẹ se.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "Ki ni Orúkọ rẹ?",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your names?",
+    "t": "Kí ni Orúkọ yin? (plural but also used for politeness towards elders)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "My name is Eseosa.",
+    "t": "Orúko mi n jẹ Eseosa. / Orúko mi ni Eseosa.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Nice to meet you.",
+    "t": "Inu mi dùn lati mọ̀ ọ́.",
+    "pron": null,
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "Nice to meet you.",
+    "t": "Inu mi dùn lati mọ̀ yín",
+    "pron": null,
+    "note": "plural/honorific",
+    "section": "Basics"
+   },
+   {
+    "en": "Please.",
+    "t": "(é) Ẹ jọ̀ọ́, jowo/ Ẹ dákun",
+    "pron": "note: [e] is plural in Yoruba but also used in respect to elders",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you.",
+    "t": "ẹ ṣe / o ṣe (note: [o] is singular and used amongst friends.)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "You're welcome.",
+    "t": "Kò si nnkan kan.",
+    "pron": "ko to ope",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes.",
+    "t": "bẹ́ẹ̀ni",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No.",
+    "t": "bẹ́ẹ̀ ko / ó ti / ra ra",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Ẹ jọ̀wọ́",
+    "pron": null,
+    "note": "getting attention",
+    "section": "Basics"
+   },
+   {
+    "en": "Don't be annoyed.",
+    "t": "Ẹ ma bínú",
+    "pron": "literally: \"Don't be angry.\"",
+    "note": "begging pardon",
+    "section": "Basics"
+   },
+   {
+    "en": "I'm sorry.",
+    "t": "(E) jè bù rẹ́/ E ma binu",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "O dabọ̀, Odigba",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I can't speak Yoruba [well]",
+    "t": "N kò lè sọ Yorùbá [daradara] / N kò le gboo èdè Yorùbá [daradara]",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I speak Yoruba a little bit",
+    "t": "Mo gbọ èdè Yorùbá díẹ̀",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak English?",
+    "t": "Se o le sèdè oyinbo /gẹ̀ẹ́sì?",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Is there someone here who speaks English?",
+    "t": "Sé énikéni wà nibi ti o lè sọ òyìnbó?",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Help!",
+    "t": "ẹgbà mi o! / ran mi lọwọ!",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Look out!",
+    "t": "(E) wo bẹ̀ yẹn!",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning.",
+    "t": "ku àárọ̀ (singular) = Ẹ káàrọ̀ (plural and used to show respect to elder ones)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good evening.",
+    "t": "ku ìrọ̀lẹ́ /Kaalẹ (singular)= Ẹ ku ìrọ̀lẹ́/ Ẹ Kaalẹ (plural and used to show respect to elder ones)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night.",
+    "t": "O dàárọ̀ (dismissal at night to bed)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand.",
+    "t": "Kò ye mi.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I understand.",
+    "t": "O ye mi.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I have a question.",
+    "t": "Mo ni ìbéèrè",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where is the toilet?",
+    "t": "Nibo ni ilé ìgbọ̀nsẹ̀ wà?",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Leave me alone",
+    "t": "Fi mi silẹ",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Don't touch me!",
+    "t": "Ma ṣe fi ọwọ kan mi!",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Police!",
+    "t": "Olopa",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Stop! Thief!",
+    "t": "Duro! Olè!",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "It's an emergency",
+    "t": "Pajawiri ni",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm lost",
+    "t": "mo sonu",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my bag",
+    "t": "Mo padanu apo mi",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my wallet",
+    "t": "Apamọwọ mi ti sọnu",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm sick",
+    "t": "Mo ṣaisan",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I've been injured",
+    "t": "Mo ti farapa",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need a doctor",
+    "t": "Mo nilo onisegun kan",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Can I use your phone?",
+    "t": "Ṣe mo le lo Ero-ibanisoro/Ago rẹ",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Red",
+    "t": "Pupa",
+    "pron": null,
+    "note": null,
+    "section": "Colors (Awo)"
+   },
+   {
+    "en": "Blue",
+    "t": "Aro",
+    "pron": null,
+    "note": null,
+    "section": "Colors (Awo)"
+   },
+   {
+    "en": "Silver",
+    "t": "Awo fadaka",
+    "pron": null,
+    "note": null,
+    "section": "Colors (Awo)"
+   },
+   {
+    "en": "White",
+    "t": "Funfun",
+    "pron": null,
+    "note": null,
+    "section": "Colors (Awo)"
+   },
+   {
+    "en": "Black",
+    "t": "dudu",
+    "pron": null,
+    "note": null,
+    "section": "Colors (Awo)"
+   },
+   {
+    "en": "Yellow",
+    "t": "ofee fee",
+    "pron": null,
+    "note": null,
+    "section": "Colors (Awo)"
+   },
+   {
+    "en": "head",
+    "t": "ori",
+    "pron": null,
+    "note": null,
+    "section": "Parts Of the Body"
+   },
+   {
+    "en": "face",
+    "t": "oju",
+    "pron": null,
+    "note": null,
+    "section": "Parts Of the Body"
+   },
+   {
+    "en": "eyes",
+    "t": "eyin oju",
+    "pron": null,
+    "note": null,
+    "section": "Parts Of the Body"
+   },
+   {
+    "en": "ears",
+    "t": "eti",
+    "pron": null,
+    "note": null,
+    "section": "Parts Of the Body"
+   },
+   {
+    "en": "nose",
+    "t": "imu",
+    "pron": null,
+    "note": null,
+    "section": "Parts Of the Body"
+   },
+   {
+    "en": "throat",
+    "t": "onafun",
+    "pron": null,
+    "note": null,
+    "section": "Parts Of the Body"
+   },
+   {
+    "en": "chin",
+    "t": "agbon",
+    "pron": null,
+    "note": null,
+    "section": "Parts Of the Body"
+   },
+   {
+    "en": "neck",
+    "t": "orun",
+    "pron": null,
+    "note": null,
+    "section": "Parts Of the Body"
+   },
+   {
+    "en": "shoulders",
+    "t": "ejika",
+    "pron": null,
+    "note": null,
+    "section": "Parts Of the Body"
+   },
+   {
+    "en": "chest",
+    "t": "aya",
+    "pron": null,
+    "note": null,
+    "section": "Parts Of the Body"
+   },
+   {
+    "en": "waist",
+    "t": "ibadi",
+    "pron": null,
+    "note": null,
+    "section": "Parts Of the Body"
+   },
+   {
+    "en": "arms",
+    "t": "apa",
+    "pron": null,
+    "note": null,
+    "section": "Parts Of the Body"
+   },
+   {
+    "en": "wrists",
+    "t": "orun owo",
+    "pron": null,
+    "note": null,
+    "section": "Parts Of the Body"
+   },
+   {
+    "en": "Father",
+    "t": "bàbá.",
+    "pron": null,
+    "note": null,
+    "section": "Family"
+   },
+   {
+    "en": "Mother",
+    "t": "ìyá/Iye.",
+    "pron": null,
+    "note": null,
+    "section": "Family"
+   },
+   {
+    "en": "Grandfather",
+    "t": "bàbá bàbá, babanla, babala",
+    "pron": null,
+    "note": null,
+    "section": "Family"
+   },
+   {
+    "en": "Grandmother",
+    "t": "ìyá ìyá/iyala, Iya agba",
+    "pron": null,
+    "note": null,
+    "section": "Family"
+   },
+   {
+    "en": "Child",
+    "t": "omo.",
+    "pron": null,
+    "note": null,
+    "section": "Family"
+   },
+   {
+    "en": "Child",
+    "t": "omo okunrin.",
+    "pron": null,
+    "note": "male",
+    "section": "Family"
+   },
+   {
+    "en": "Child",
+    "t": "omo obinrin.",
+    "pron": null,
+    "note": "female",
+    "section": "Family"
+   },
+   {
+    "en": "Husband",
+    "t": "oko",
+    "pron": null,
+    "note": null,
+    "section": "Family"
+   },
+   {
+    "en": "Wife",
+    "t": "ìyàwó, Aya",
+    "pron": null,
+    "note": null,
+    "section": "Family"
+   },
+   {
+    "en": "Sister",
+    "t": "aburo/egbon obinrin.",
+    "pron": null,
+    "note": null,
+    "section": "Family"
+   },
+   {
+    "en": "Brother",
+    "t": "aburo/egbon okunrin.",
+    "pron": null,
+    "note": null,
+    "section": "Family"
+   },
+   {
+    "en": "Cousin",
+    "t": "ara.",
+    "pron": null,
+    "note": null,
+    "section": "Family"
+   },
+   {
+    "en": "Cousin",
+    "t": "arakunrin.",
+    "pron": null,
+    "note": "male",
+    "section": "Family"
+   },
+   {
+    "en": "Cousin",
+    "t": "arabinrin.",
+    "pron": null,
+    "note": "female",
+    "section": "Family"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

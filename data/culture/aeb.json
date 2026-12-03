@@ -1,0 +1,1897 @@
+{
+ "id": "aeb",
+ "name": "Tunisian Arabic",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "aeb",
+ "countries": [
+  {
+   "name": "Tunisia",
+   "iso2": "TN",
+   "share": 90,
+   "cldrStatus": null,
+   "url": "https://en.wikivoyage.org/wiki/Tunisia",
+   "rev": 5428277,
+   "respect": [
+    "Tunisia is a Muslim-majority country, and one should be mindful of the dress code depending on the region. Whilst a lot of skin (even topless) is tolerated on beaches and within hotel complexes, a modest amount of exposed skin may be frowned upon outside these areas. That said, the country is also home to long-established Christian and Jewish minorities who are free to practice their religions, but may not proselytize to Muslims.",
+    "Be aware that the further south one travels, the more conservative Tunisia becomes. While most women wear western-style clothing in the Capital (which is a mix of Mediterranean, European and Middle Eastern cultures), Southern Tunisia is more conservative and far more traditional.",
+    "Ramadan is the 9th and holiest month in the Islamic calendar and lasts 29–30 days. Muslims fast every day for its duration and most restaurants will be closed until the fast breaks at dusk. Nothing (including water and cigarettes) is supposed to pass through the lips from dawn to sunset. Non-Muslims are exempt from this, but should still refrain from eating or drinking in public as this is considered very impolite. Working hours are decreased as well in the corporate world. Exact dates of Ramadan depend on local astronomical observations and may vary somewhat from country to country. Ramadan concludes with the festival of Eid al-Fitr, which may last several days, usually three in most countries.",
+    "18 February – 19 March 2026 (1447 AH)",
+    "8 February – 8 March 2027 (1448 AH)",
+    "28 January – 25 February 2028 (1449 AH)",
+    "16 January – 12 February 2029 (1450 AH)",
+    "If you're planning to travel to Tunisia during Ramadan, consider reading Travelling during Ramadan.",
+    "At least one Tunisian tourist website says that after the revolution the 2011 Ramadan was more strictly observed, and the same for the following years. For three days at the end of July 2012, the vast majority of shops were closed during the day, although the Tunis medina was mostly open. Virtually all of the restaurants were closed. Beyond a few tourists drinking coke, not a single person was eating or drinking during the day, even at the touristy cafes at Sidi Bou Said.",
+    "In Tunis, on the Ave Habib Bourgiba, all of the cafes had their tables put away until after iftar (the breaking of the fast) at sunset, around 19:30. After that many people were out, and you could order food at some cafes, and coffee and desserts at others. Just before the iftar, Ave Habib Bourgiba is completely devoid of life and other-wordly. At smaller cafes, like 3 Etoiles on Rue Mustapha M'Barek, you can see families and men sitting around tables full of food, waiting for sunset.",
+    "At night, though, the medina comes alive - huge crowds are out and throng the street, which is definitely something to experience! Shops and supermarkets are often open till midnight.",
+    "Be prepared for a somewhat unique experience if you choose to visit Tunisia during Ramadan. During the daylight hours, eat and drink (even water), very discreetly. Buy bread and focaccia from the street vendors in the evening for lunch the next day, or find one of the local shops that is still open to buy something to tide you over. Virtually no one drinks alcohol, and your best bet (at least in Tunis) might be the Hotel Africa."
+   ],
+   "talk": [
+    "Arabic is the official language of Tunisia.",
+    "Tunisian Arabic (also known as Tounsi), the local vernacular, is spoken natively by almost everyone. It is most closely related to Maltese and has loanwords from French, Turkish, Italian, and so on. Tunisian Arabic is used primarily in informal and spoken communication and is not typically used for formal or written communication. If you don't know the local dialect, do not despair; all Tunisians learn Modern Standard Arabic at school, so you should have no problems communicating in major cities.",
+    "As is the case in Morocco and Algeria, French is widely spoken and is a second language for a lot of Tunisians. The language is held in high regard; French is used in many avenues such as business, government, and commerce. French is often used to transliterate Arabic words. For example, the name \"Yusuf\" is transliterated as \"Youssef\".",
+    "English is seldom spoken and is mainly spoken in tourist areas. Code-switching is a common practice in Tunisia."
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Tunisian Arabic phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Tunisian_Arabic_phrasebook",
+  "rev": 5294047,
+  "pronunciation": [
+   "There are several differences in pronunciation between Standard and Tunisian Arabic. Nunation does not exist in Tunisian Arabic, and short vowels are frequently omitted, especially if they would occur as the final element of an open syllable, which was probably encouraged by the Berber substratum.",
+   "However, there are some more specific characteristics related to Tunisian Arabic like the phenomenon of metathesis.",
+   "Metathesis is the shift of the position of the first vowel of the word. It occurs when the unconjugated verb or unsuffixed noun begins with CCVC, where C is an ungeminated consonant and V is a short vowel When a suffix is added to this kind of noun or when the verb is conjugated, the first vowel changes of position and the verb or noun begins with CVCC.",
+   "For example:",
+   "(he) wrote in Tunisian Arabic becomes كتب ktib and (she) wrote in Tunisian Arabic becomes كتبت kitbit.",
+   "some stuff in Tunisian Arabic becomes دبش dbaš and my stuff in Tunisian Arabic becomes دبشي dabšī.",
+   "Stress is not phonologically distinctive and is determined by the word's syllable structure. Hence,",
+   "it falls on the ultimate syllable if it is doubly closed: سروال sirwāl (trousers). Otherwise, it falls on the penultimate syllable, if there is one: جريدة jarīda (newspaper). Stress falls on all the word if there is only one syllable within it: مرا mṛa (woman). Affixes are treated as part of the word: نكتبولكم niktbūlkum (we write to you).",
+   "For example:",
+   "جابت jābit (She brought). ما جابتش mā jābitš (She did not bring).",
+   "Assimilation is a phonological process in Tunisian Arabic.",
+   "The possible assimilations are:",
+   "/ttˤ/ > /tˤː/ /tˤt/ > /tˤː/ /χh/ > /χː/ /χʁ/ > /χː/ /tɡ/ > /dɡ/ /fd/ > /vd/ /ħh/ > /ħː/ /nl/ > /lː/ /sd/ > /zd/ /td/ > /dː/ /dt/ > /tː/ /ln/ > /nː/ /hʕ/ > /ħː/ /tð/ > /dð/ /hħ/ > /ħː/ /nr/ > /rː/ /nf/ > /mf/ /qk/ > /qː/ /kq/ > /qː/ /lr/ > /rː/ /ndn/ > /nː/ /ħʕ/ > /ħː/ /ʁh/ > /χː/ /ʕh/ > /ħː/ /ʃd/ > /ʒd/ /fC/1 > /vC/1 /bC/2 > /pC/2 /nb/ > /mb/ /ʕħ/ > /ħː/ /tz/ > /d͡z/ /tʒ/ > /d͡ʒ/ ^1 Only if C is a voiced consonant.",
+   "^2 Only if C is a voiceless consonant.",
+   "Tunisian Arabic qāf has [q] and [ɡ] as reflexes in respectively sedentary and nomadic varieties: he said is [qɑːl] instead of [ɡɑːl]). However, some words have the same form [ɡ] whatever the dialect: cow is always [baɡra] (the /g/ deriving from an originally Arabic [q]), and a specific species of date is always [digla] (the /g/ deriving from an originally Semitic [q] - e.g. Aramaic: /diqla/: date tree). Sometimes, substituting [g] by [q] can change the meaning of a words For example, garn means \"horn\" and qarn means \"century\".",
+   "Interdental fricatives are also maintained for several situations, except in the Sahil dialect.[258]",
+   "Furthermore, Tunisian Arabic merged /dˤ/ ⟨ض⟩ with /ðˤ/",
+   "Consonant phonemes of Tunisian Arabic",
+   "Labial Interdental Dental/Alveolar Palatal Velar Uvular Pharyngeal Glottal plain emphatic plain emphatic plain emphatic Nasal m m (mˤ) ṃ n n (nˤ) ṇ stop voiceless (p) p t t tˤ ṭ k k q q (ʔ) voiced b b (bˤ) ḅ d d ɡ g Affricate voiceless (t͡s) ts (t͡ʃ) tš voiced (d͡z) dz Fricative voiceless f f θ s s sˤ ṣ ʃ š χ x ħ ḥ h h voiced (v) v ð ð ðˤ ḍ z z (zˤ) ẓ ʒ j ʁ ġ ʕ ʿ Trill r r rˤ ṛ Approximant l l ɫ ḷ j y w w",
+   "Phonetic notes:",
+   "The emphatic consonants /mˤ, nˤ, bˤ, zˤ/ rarely occur, and most of them are found in words of non-Arabic etymology.",
+   "/baːb/ [bɛːb] \"door\" and /bˤaːbˤa/ [ˈbˤɑːbˤɑ] \"Father\" /ɡaːz/ [ɡɛːz] \"petrol\" and /ɡaːzˤ/ [ɡɑːzˤ] \"gas\" These emphatic consonants occur before or after the vowels /a/ and /aː/.",
+   "/p/ and /v/ are found in words of non-Arabic etymology and are usually replaced by /b/, like in ḅāḅūr and ḅāla. However, they are preserved in some words, like pīsīn and talvza.",
+   "/t͡ʃ/ and /d͡z/ are rarely used, for example tšīša, dzīṛa and dzāyir.",
+   "The glottal stop /ʔ/ is usually dropped but tends to occur in the learned register, in loans from Standard Arabic, often in maṣdar (verbal noun) forms at the onset of the word but also in other words like /biːʔa/ \"environment\" and /jisʔal/ \"he asks\", though many (mainly less educated) speakers substitute /ʔ/ for /h/ in the latter word.",
+   "Like in Standard Arabic, shadda \"gemination\" is very likely to occur in Tunisian. For example, haddad هدد meaning to threaten.[254] Vowels Edit There are two primary analyses of Tunisian vowels:",
+   "Three vowel qualities, /a, i, u/ and a large number of emphatic consonants, namely /tˤ, sˤ, ðˤ, rˤ, lˤ, zˤ, nˤ, mˤ, bˤ/. /a/ has distinct allophones near guttural (emphatic, uvular and pharyngeal) consonants ([ɐ]) and near non-guttural consonants ([æ]).",
+   "Four vowel qualities, /æ, ɐ, i, u/, and only the three phonemic emphatic consonants /tˤ, sˤ, ðˤ/. The other emphatic consonants are allophones found in the environment of /ɐ/.",
+   "It is more likely that the first analysis is the accurate one, as the same phenomenon happens for [u] and [i] in Algerian and Moroccan Arabic that are also Maghrebi Arabic dialects.",
+   "Regardless of the analysis, Hilalian influence has provided the additional vowels /eː/ and /oː/ to the Sahil and southeastern dialects. These two long vowels are reflexes of the diphthongs /aj/ and /aw/.",
+   "Tunisian Arabic vowels. It is unclear if the vowels written a are allophones or phonemic. Front Back unrounded rounded short long long short long Close ɪ i iː ī (yː) ü u u uː ū Open-mid oral eː ā (œː) ë (ʊː) ʊ (oː) o nasal (ɛ̃) iñ (ɔ̃) uñ Open (ɑ̃) añ oral æ a ɐ a ɐː ā By assuming that pharyngealisation is a property of consonants, most dialects have three vowel qualities /a, i, u/, all also distinguished for length, as in Standard Arabic.",
+   "The length distinction is suspended at the end of the word. A final vowel is realised long in accent-bearing words of one syllable (For example, جاء jā [ʒeː] he came), otherwise short.",
+   "In non-pharyngealised environments, the open vowel /a/ is [e] in stressed syllables and [æ] or [ɛ] in unstressed syllables. In pharyngealised environments, the open vowel is [ɑ].",
+   "/ɔː/ and nasal vowels are rare in native words, for most of the varieties of Tunisian and mainly for the Tunis dialect, like منقوبة mañqūba and لنڨار lañgār and mainly occur in French loans.",
+   "Unlike other Maghrebi dialects, short u and i are reduced to [o] and [e] when written between two consonants unless when they are in stressed syllables.",
+   "Tunisian Arabic has a very different syllable structure from Standard Arabic like all other Northwest African varieties.",
+   "For example, Standard Arabic book is كتاب /kitaːb/, while in Tunisian Arabic it is ktāb.",
+   "The syllable nucleus may contain a short or long vowel, and at the end of the syllable, in the coda, it may have up to three consonants ما دخلتش (/ma dχaltʃ/ I did not enter). Standard Arabic can have no more than two consonants in this position.",
+   "Word-internal syllables are generally heavy in that they either have a long vowel in the nucleus or consonant in the coda.",
+   "Non-final syllables composed of just a consonant and a short vowel (light syllables) are very rare, generally in loans from Standard Arabic. Short vowels in this position have generally been lost (Syncope), resulting in the many initial CC clusters. For example, جواب /ʒawaːb/ reply is a loan from Standard Arabic, but the same word has the natural development /ʒwaːb/, which is the usual word for letter.",
+   "As well as those characteristics, Tunisian Arabic is also known for differently pronouncing words according to their orthography and position within a text. This phenomenon is known as pronunciation simplification and has four rules:",
+   "[iː] and [ɪ], at the end of a word, are pronounced [i] and [uː]. Also, [u] is pronounced [u] and [aː]. [ɛː], [a] and [æ] are pronounced [æ].",
+   "For example, yībdā is practically pronounced as [jiːbdæ]",
+   "If a word finishes with a vowel and the next word begins with a short vowel, the short vowel and the space between the two words are not pronounced (Elision).",
+   "The phenomenon is seen clearly when Arabic texts are compared to their Latin phonemic transliteration in several works.",
+   "If a word begins with two successive consonants, an epenthetic [ɪ] is added at the beginning.",
+   "A sequence of three consonants, not followed by a vowel, is broken up with an epenthetic [ɪ] before the third consonant. For example: يكتب yiktib, يكتبوا yiktbū.",
+   "For Arabic Script, see Arabic phrasebook and Arabic Script."
+  ],
+  "register": [],
+  "phrases": [
+   {
+    "en": "OPEN",
+    "t": "محلول",
+    "pron": "maḥlūl",
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "CLOSED",
+    "t": "مسكر",
+    "pron": "imsaker",
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "ENTRANCE",
+    "t": "دخلة",
+    "pron": "daxla",
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "EXIT",
+    "t": "خرجة",
+    "pron": "xarja",
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "PUSH",
+    "t": "دز",
+    "pron": "dez",
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "PULL",
+    "t": "إجبد",
+    "pron": "ijbid",
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "TOILET",
+    "t": "ميحاض",
+    "pron": "mīḥāḍ",
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "MEN",
+    "t": "راجل",
+    "pron": "rajel",
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "WOMEN",
+    "t": "مرة",
+    "pron": "imra",
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "FORBIDDEN",
+    "t": "ممنوع",
+    "pron": "mamnūԑ",
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "Hello.",
+    "t": "عالسلامة.",
+    "pron": "ԑa- is-slāma",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "أهلا.",
+    "pron": "ahlā",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "اش حالك? / شنحولك?",
+    "pron": "āš ḥālik? / šnaḥwālik?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Fine, thank you.",
+    "t": "لاباس، يعيشك.",
+    "pron": "lābās, yԑayšik",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "شنوة إسمك?",
+    "pron": "šnuwwa ismik?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "My name is ______.",
+    "t": "... إسمي.",
+    "pron": "ismī _____ .",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Nice to meet you.",
+    "t": "تشرفنا.",
+    "pron": "tšarrafnā",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please.",
+    "t": "أمان.",
+    "pron": "aṃān",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you.",
+    "t": "يعيشك.",
+    "pron": "yԑayšik",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "You're welcome.",
+    "t": "؛مرحبا.",
+    "pron": "marḥbā",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes.",
+    "t": "إيه. ( īh / aīh )",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No.",
+    "t": "لا.",
+    "pron": "lā",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "سامحني.",
+    "pron": "sāmaḥnī",
+    "note": "getting attention",
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "سامحني.",
+    "pron": "sāmaḥnī",
+    "note": "begging pardon",
+    "section": "Basics"
+   },
+   {
+    "en": "I'm sorry.",
+    "t": "سامحني.",
+    "pron": "sāmaḥnī",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "بالسلامة.",
+    "pron": "b- is-slāma",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "فيلمان.",
+    "pron": "fīlamān",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "I can't speak Tunisian Arabic [well].",
+    "t": "ما ناحكيش?????? [بالڨدا].",
+    "pron": "ānā mā naḥkīš tounsi?????? [ b- il-gdā ]",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I can't speak Arabic [well].",
+    "t": "ما ناحكيش?????? [بالڨدا].",
+    "pron": "ānā mā naḥkīš arabiya?????? [ b- il-gdā ]",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak English?",
+    "t": "تحكي إنڨليزي?",
+    "pron": "taḥkī inglīzī?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Is there someone here who speaks English?",
+    "t": "فمة شكون يحكي إنڨليزي هوني?",
+    "pron": "famma škūn yaḥkī inglīzī hūnī?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Help!",
+    "t": "إجريولي!",
+    "pron": "ijrīwli !",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Look out!",
+    "t": "رد بالك!",
+    "pron": "rud bālik !",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning.",
+    "t": "صباح الخير.",
+    "pron": "ṣbāḥ il-xīr",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good evening.",
+    "t": "مسا الخير.",
+    "pron": "msā il-xīr",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night.",
+    "t": "ليلتك زينة.",
+    "pron": "līltik zīna",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night",
+    "t": "تصبح على خير.",
+    "pron": "tuṣbaḥ ԑlā xīr",
+    "note": "to sleep",
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand.",
+    "t": "ما فهمتش.",
+    "pron": "mā fhimtiš",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where is the toilet?",
+    "t": "وين الميحاض?",
+    "pron": "wīn il-mīḥāḍ?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Leave me alone.",
+    "t": "خليني وحدي.",
+    "pron": "xallīnī waḥdī.",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Don't touch me!",
+    "t": "ما تمسنيش!",
+    "pron": "mā tmisnīš!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'll call the police.",
+    "t": "تو نكلم البوليسية.",
+    "pron": "taw nkallem il-būlīsiyya.",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Police!",
+    "t": "حاكم! / بوليس!",
+    "pron": "ḥākim ! / būlīs !",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Stop! Thief!",
+    "t": "شدوه! سارق!",
+    "pron": "šiddũh! sāraq!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need your help.",
+    "t": "حاجتي بيك.",
+    "pron": "ḥājtī bīk.",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "It's an emergency.",
+    "t": "راهي حالة مستعجلة.",
+    "pron": "rāhī ḥāla mustaԑjla.",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm lost.",
+    "t": "انا ضعت.",
+    "pron": "ānā ḍuԑt.",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my bag.",
+    "t": "ضيعت ألساك متاعي.",
+    "pron": "ḍayyaԑt is-sāk mtāԑī.",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my wallet.",
+    "t": "ضيعت مكتوبي.",
+    "pron": "ḍayyaԑt maktūbi.",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm sick.",
+    "t": "انا مريضة.",
+    "pron": "ānā mrīḍa.",
+    "note": "fem.",
+    "section": "Problems"
+   },
+   {
+    "en": "I've been injured.",
+    "t": "انا مجروحة.",
+    "pron": "ānā majrūḥa.",
+    "note": "fem.",
+    "section": "Problems"
+   },
+   {
+    "en": "I'm sick.",
+    "t": "انا مريض.",
+    "pron": "ānā mrīḍ.",
+    "note": "mas.",
+    "section": "Problems"
+   },
+   {
+    "en": "I've been injured.",
+    "t": "انا مجروح.",
+    "pron": "ānā majrūḥ.",
+    "note": "mas.",
+    "section": "Problems"
+   },
+   {
+    "en": "I need a doctor.",
+    "t": "حاجتي بطبيب.",
+    "pron": "ḥājtī b- ṭbīb.",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Can I use your phone?",
+    "t": "تنجم تسلفني تليفونك?",
+    "pron": "tnajjam tsallafnī talīfūnik?",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "black",
+    "t": "أكحل",
+    "pron": "akḥal",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "white",
+    "t": "أبيض",
+    "pron": "abyaḍ",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "gray",
+    "t": "رمادي",
+    "pron": "rmādī",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "red",
+    "t": "أحمر",
+    "pron": "aḥmar",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "blue",
+    "t": "أزرق",
+    "pron": "azraq",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "yellow",
+    "t": "أصفر",
+    "pron": "aṣfar",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "green",
+    "t": "أخضر",
+    "pron": "axḍar",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "orange",
+    "t": "مشماشي",
+    "pron": "mišmāšī",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "purple",
+    "t": "خزامة",
+    "pron": "xzāma",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "brown",
+    "t": "بني",
+    "pron": "bunnī",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "How much is a ticket to _____?",
+    "t": "بقداش البلاصة ل...",
+    "pron": "b- qaddāš il-blāṣa l-...?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "One ticket to _____, please.",
+    "t": "بلاصة ل... يعيشك",
+    "pron": "blāṣa l-... yԑayšik?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where does this train/bus go?",
+    "t": "لوين ماشي هاذا الترينو، لوين ماشية هاذي الكار",
+    "pron": "l-wīn māš(ī/ya) (hāđā it-trīnū/hāđī il-kāṛ)?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where is the train/bus to _____?",
+    "t": "قداش من كيلومآتر (الترينو بعيد، الكار بعيدة) من...",
+    "pron": "qaddāš min (it-trīnū bԑīd/il-kāṛ bԑīda) min...?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Does this train/bus stop in _____?",
+    "t": "هاذا الترينو ياقف في... ، هاذي الكار تاقف في...",
+    "pron": "(hāđā it-trīnū/hāđī il-kāṛ) (yāqif/tāqif) fī ...?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "When does the train/bus for _____ leave?",
+    "t": "وقتاش الترينو الماشي ل... يخرج، وقتاش الكار الماشية ل... تخرج",
+    "pron": "waqtāš (it-trīnū il-māšī/il-kāṛ il-māšya) l-... (yuxruj/tuxruj)?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "When will this train/bus arrive in _____?",
+    "t": "وقتاش الترينو يوصل ل...، وقتاش الكار توصل ل...",
+    "pron": "waqtāš (it-trīnū yūṣil/il-kāṛ tūṣil) l-...?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "How do I get to _____?",
+    "t": "كيفاش نّجم نمشي ل...",
+    "pron": "kīfāš nnajjam nimšī l-...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the train station?",
+    "t": "المحطة متاع الترينو",
+    "pron": "il-mḥaṭṭa mtāԑ it-trīnū",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the bus station?",
+    "t": "المحطة متاع الكار",
+    "pron": "il-mḥaṭṭa mtāԑ il-kāṛ",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the airport?",
+    "t": "المطار",
+    "pron": "il-maṭār",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...downtown?",
+    "t": "وسط البلاد",
+    "pron": "wisṭ il-blād",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the youth hostel?",
+    "t": "مصايف الشباب",
+    "pron": "mṣāyif iš-šbāb",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the _____ hotel?",
+    "t": "أوتيل...",
+    "pron": "il-ūtīl",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the American/Canadian/Australian/British consulate?",
+    "t": "السفارة الأمريكية، الكندية، الأسترالية، البريطانية",
+    "pron": "is-sfāŗa il-amarīkiyya/il-kanadiyya/il-ustrāliyya/il-brīṭāniyya",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Where are there a lot of...",
+    "t": "وين فمة برشة...",
+    "pron": "wīn famma barša...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...hotels?",
+    "t": "وتلة",
+    "pron": "witla",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...restaurants?",
+    "t": "مطاعم",
+    "pron": "mṭāԑim",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...bars?",
+    "t": "بيران",
+    "pron": "bīrān",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...sites to see?",
+    "t": "بلايص تتشاف",
+    "pron": "bḷāyiṣ titšāf",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Can you show me on the map?",
+    "t": "تنجم توريني عالخريطة",
+    "pron": "tnajjam twarrīni ԑa- il-xarīṭa",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "street",
+    "t": "شارع",
+    "pron": "šāriԑ",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn left.",
+    "t": "دور عاليسار",
+    "pron": "dūr ԑa- il-ysāṛ",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn right.",
+    "t": "دور عاليمين",
+    "pron": "dūr ԑa- il-ymīn",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "left",
+    "t": "يسار",
+    "pron": "ysāṛ",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "right",
+    "t": "يمين",
+    "pron": "ymīn",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "straight ahead",
+    "t": "طول",
+    "pron": "ṭūl",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "towards the _____",
+    "t": "مقابل ،،،",
+    "pron": "mqābil",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "past the _____",
+    "t": "بعد...",
+    "pron": "baԑd",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "before the _____",
+    "t": "قبل ،،،",
+    "pron": "qbal",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Watch for the _____.",
+    "t": "رد بالك م ال،،،",
+    "pron": "rud bālik m- il-...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "north",
+    "t": "شمال",
+    "pron": "šmāl",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "south",
+    "t": "جنوب",
+    "pron": "jnūb",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "east",
+    "t": "شرق",
+    "pron": "šarq",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "west",
+    "t": "غرب",
+    "pron": "ġarb",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "uphill",
+    "t": "فوق الهضبة",
+    "pron": "fūq il-haḍba",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "downhill",
+    "t": "تحت الهضبة",
+    "pron": "taḥt il-haḍba",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Taxi!",
+    "t": "تاكسي",
+    "pron": "tāḳsī",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me to _____, please.",
+    "t": "هزني ل... يعيشك",
+    "pron": "hizznī l-... yԑayšik",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "How much does it cost to get to _____?",
+    "t": "بقداش الركوب ل...",
+    "pron": "b- qaddāš ir-rkūb l-...?",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me there, please.",
+    "t": "هزني لفمة، يعيشك",
+    "pron": "hizznī l- famma, yԑayšik",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Do you have any rooms available?",
+    "t": "عندكم بيوت فاضيين",
+    "pron": "ԑandkum byūt fāḍyīn",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "How much is a room for one person/two people?",
+    "t": "بقداش البيت ل(عبد واحد، زوز عباد)",
+    "pron": "b-qaddāš il-bīt l- (ԑabd wāḥid/zūz ԑbād)?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Does the room come with...",
+    "t": "البيت فيهاشي",
+    "pron": "il-bīt fīhāšī",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bedsheets?",
+    "t": "أغطية",
+    "pron": "uġṭya",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a bathroom?",
+    "t": "بانو",
+    "pron": "bānū",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a telephone?",
+    "t": "تاليفون",
+    "pron": "tāḷīfūn",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a TV?",
+    "t": "تلفزة",
+    "pron": "talfza",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "May I see the room first?",
+    "t": "نّجمشي نارى البيت قبل",
+    "pron": "nnajjamšī nāṛā il-bīt qbal",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have anything quieter?",
+    "t": "ما فماش حاجة أهدى",
+    "pron": "mā fammāš ḥāja ahdā",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bigger?",
+    "t": "أكبر",
+    "pron": "akbar",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cleaner?",
+    "t": "أنظف",
+    "pron": "anẓaf",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cheaper?",
+    "t": "أرخص",
+    "pron": "arxaṣ",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "باهي، باش ناخدها",
+    "pron": "bāhī, bāš nāxiđhā",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I will stay for _____ night(s).",
+    "t": "باش نقعد... ليالي",
+    "pron": "bāš nuqԑud ... lyālī",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you suggest another hotel?",
+    "t": "تنجمشي تنصحني بأوتيل أخر",
+    "pron": "tnajjamšī tinṣaḥnī b- ūtīl āxir",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have a safe?",
+    "t": "عندكم خزنة",
+    "pron": "ԑandkum xazna",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...lockers?",
+    "t": "كزيايات",
+    "pron": "kazyāyāt",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Is breakfast/supper included?",
+    "t": "(فطور الصباح، الفطور) داخل في التاريفة",
+    "pron": "(fṭūr iṣ-ṣbāḥ/il-fṭūr) dāxil fī it-tāṛīfa?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "What time is breakfast/supper?",
+    "t": "وقتاش (فطور الصباح، الفطور)",
+    "pron": "waqtāš (fṭūr iṣ-ṣbāḥ/il-fṭūr)?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Please clean my room.",
+    "t": "نظفلي البيت يعيشك",
+    "pron": "naẓẓaflī il-bīt yԑayšik",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you wake me at _____?",
+    "t": "تنجمشي تقيّمني في...",
+    "pron": "tnajjamšī tqayyamnī fi ...?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I want to check out.",
+    "t": "نحب نسلم البيت",
+    "pron": "nḥib nsallam il-bīt",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you accept American/Australian/Canadian dollars?",
+    "t": "تقبل الخلاص بالدولار الأمريكي، الأسترالي، الكندي",
+    "pron": "tiqbil il-xlāṣ b- id-dūlāṛ il-amarīkī/il-ustṛālī/il-kanadī?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept British pounds?",
+    "t": "تقبل الخلاص بالليرة البريطانية",
+    "pron": "tiqbil il-xlāṣ b- il-līra il-brīṭāniyya?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept euros?",
+    "t": "تقبل الاورو",
+    "pron": "tiqbil il-ūrū?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept credit cards?",
+    "t": "تقبل الخلاص بكوارط البانكة",
+    "pron": "tiqbil il-xlāṣ b- kwāṛiṭ il-bāṇka?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change money for me?",
+    "t": "تنجم تبدلّي الفلوس",
+    "pron": "tnajjam tbaddallī il-flūs?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get money changed?",
+    "t": "وين نّجم نبدل الفلوس",
+    "pron": "wīn nnajjam nbaddal il-flūs?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "What is the exchange rate?",
+    "t": "بقداش تبديل الفلوس",
+    "pron": "b- qaddāš tabdīl il-flūs?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where is an automatic teller machine (ATM)?",
+    "t": "وين ماكينة الفلوس متاع البانكة",
+    "pron": "wīn mākinat il-flūs mtāԑ il-bāṇka?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "A table for one person/two people, please.",
+    "t": "طاولة ل(عبد واحد/زوز عباد)",
+    "pron": "ṭāwla l- (ԑabd wāḥid/zūz ԑbād)",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look at the menu, please?",
+    "t": "نّجم نشوف الليستة متاع الماكلة?",
+    "pron": "nnajjam nšūf il-līsta mtāԑ il-mākla?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look in the kitchen?",
+    "t": "نّجم نشوف الكوجينة?",
+    "pron": "nnajjam nšūf il-kūjīna?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a house specialty?",
+    "t": "فمة شكون يطيّب ماكلة متاع دار?",
+    "pron": "famma škūn yṭayyab mākla mtāԑ dāṛ?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a local specialty?",
+    "t": "فمة شكون يطيّب ماكلة متاع الجيهة هاذي?",
+    "pron": "famma škūn yṭayyab mākla mtāԑ il-jīha hāđī?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I'm a vegetarian.",
+    "t": "آنا ما ناكلش لحم",
+    "pron": "ānā mā nākilš lḥam",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat pork.",
+    "t": "آنا ما ناكلش لحم الحلّوف",
+    "pron": "ānā mā nākilš lḥam il-ḥallūf",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat beef.",
+    "t": "آنا ما ناكلش لحم البڨري",
+    "pron": "ānā mā nākilš lḥam il-bagrī",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I only eat kosher food.",
+    "t": "آنا ما ناكلش إلّا ماكلة حلال",
+    "pron": "ānā mā nākilš illā mākla ḥlāl",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can you make it \"lite\", please?",
+    "t": "تنجم تخلي الماكلة هاذي ماهيش مزيتة برشة يعيشك",
+    "pron": "tnajjam txallī il-mākla hāđī māhīš mzayta barša yԑayšik?",
+    "note": "less oil/butter/lard",
+    "section": "Eating"
+   },
+   {
+    "en": "fixed-price meal",
+    "t": "فطور سومو ما يتبدلش",
+    "pron": "fṭūr sūmū mā yitbiddilš",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "à la carte",
+    "t": "بالميني",
+    "pron": "b- il-mënü",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "breakfast",
+    "t": "فطور الصباح",
+    "pron": "fṭūr iṣ-ṣbāḥ",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "lunch",
+    "t": "الفطور",
+    "pron": "il-fṭūr",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": "لمجة الأربعة متاع العشية",
+    "pron": "lumjat il-arbԑa mtāԑ il-ԑšiyya",
+    "note": "meal",
+    "section": "Eating"
+   },
+   {
+    "en": "supper",
+    "t": "العشاء",
+    "pron": "il-ԑša",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want _____.",
+    "t": "نحب...",
+    "pron": "nḥibb ...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want a dish containing _____.",
+    "t": "نحب صحن فيه...",
+    "pron": "nḥibb ṣḥun fīh ...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "chicken",
+    "t": "دجاج",
+    "pron": "djāj",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beef",
+    "t": "لحم بڨري",
+    "pron": "lḥam bagrī",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "fish",
+    "t": "حوت",
+    "pron": "ḥūt",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "ham",
+    "t": "حلّوف قدّيد",
+    "pron": "ḥallūf qaddīd",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "sausage",
+    "t": "مرڨاز",
+    "pron": "mirgāz",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "cheese",
+    "t": "جبن",
+    "pron": "jbin",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "eggs",
+    "t": "عظم",
+    "pron": "ԑẓam",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salad",
+    "t": "سلاطة",
+    "pron": "slāṭa",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) vegetables",
+    "t": "خضرة (فرشكة)",
+    "pron": "xuḍra (friška)",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) fruit",
+    "t": "غلّة (فرشكة)",
+    "pron": "ġalla (friška)",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "bread",
+    "t": "خبز",
+    "pron": "xubz",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "toast",
+    "t": "بشماط",
+    "pron": "bišmāṭ",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "rice",
+    "t": "روز",
+    "pron": "rūz",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beans",
+    "t": "لوبيا",
+    "pron": "lūbya",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a glass of _____?",
+    "t": "نّجم ناخذ كاس...",
+    "pron": "nnajjam nāxiđ kās ...?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a cup of _____?",
+    "t": "نّجم ناخذ فنجان...",
+    "pron": "nnajjam nāxiđ finjān ...?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a bottle of _____?",
+    "t": "نّجم ناخذ دبّوزة...",
+    "pron": "nnajjam nāxiđ dabbūza ...?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "coffee",
+    "t": "قهوة",
+    "pron": "qahwa",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": "تاي",
+    "pron": "tāy",
+    "note": "drink",
+    "section": "Eating"
+   },
+   {
+    "en": "juice",
+    "t": "عصير",
+    "pron": "ԑaṣīr",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "orange juice",
+    "t": "برتڨان معصور",
+    "pron": "burtgān maԑṣūr",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "orange",
+    "t": "برتڨان",
+    "pron": "burtgān",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(bubbly) water",
+    "t": "ماء بالڨاز",
+    "pron": "mā b- il-gāz",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(still) water",
+    "t": "ماء",
+    "pron": "mā",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beer",
+    "t": "بيرّة",
+    "pron": "bīrra",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "red/white wine",
+    "t": "شراب أحمر/أبيض",
+    "pron": "šṛāb aḥmar/abyaḍ",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have some _____?",
+    "t": "نّجم ناخذ شويّة...",
+    "pron": "nnajjam nāxiđ šwayya ...?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salt",
+    "t": "ملح",
+    "pron": "milḥ",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "black pepper",
+    "t": "فلفل أكحل",
+    "pron": "filfil akḥal",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "butter",
+    "t": "زبدة",
+    "pron": "zibda",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Excuse me, waiter?",
+    "t": "سامحني خويا",
+    "pron": "sāmaḥnī xūyā",
+    "note": "getting attention of server",
+    "section": "Eating"
+   },
+   {
+    "en": "I'm finished.",
+    "t": "كمّلت",
+    "pron": "kammilt",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "It was delicious.",
+    "t": "الماكلة بنينة",
+    "pron": "il-mākla bnīna",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Please clear the plates.",
+    "t": "لم الأصحنة يعيشك",
+    "pron": "limm il-aṣḥna yԑayšik",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "The check, please.",
+    "t": "الحساب يعيشك",
+    "pron": "il-ḥsāb yԑayšik",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Do you serve alcohol?",
+    "t": "تسربيوا شراب?",
+    "pron": "tsarbīw šṛāb",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Is there table service?",
+    "t": "فمّة شكون يسربي?",
+    "pron": "famma škūn ysarbī",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A beer/two beers, please.",
+    "t": "بيرّة وحدة / زوز بيرّة, يعيشك",
+    "pron": "(bīrra waḥda/zūz bīrra) yԑayšik",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A glass of red/white wine, please.",
+    "t": "كاس شراب أحمر/أبيض, يعيشك",
+    "pron": "kās šṛāb (aḥmar/abyaḍ) yԑayšik",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A pint, please.",
+    "t": "نصَ إيترة شراب, يعيشك",
+    "pron": "nuṣṣ ītra šṛāb yԑayšik",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A bottle, please.",
+    "t": "دبّوزة شراب, يعيشك",
+    "pron": "dabbūza šṛāb yԑayšik",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "_____ (hard liquor) and _____ (mixer), please.",
+    "t": "...بال...",
+    "pron": "... b- il-...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "whiskey",
+    "t": "ويسكي",
+    "pron": "wīskī",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "vodka",
+    "t": "ݡودكا",
+    "pron": "vodka",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "water",
+    "t": "ماء",
+    "pron": "mā",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "tonic water",
+    "t": "شويپس",
+    "pron": "šwīps",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Coke",
+    "t": "كوكا",
+    "pron": "kūka",
+    "note": "soda",
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have any bar snacks?",
+    "t": "ما تبيعوش حاجة تتاكل في ها البار",
+    "pron": "mā tbīԑūš ḥāja titākil fi hā il-bāṛ",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "One more, please.",
+    "t": "زيدني وحدة أخرى يعيشك",
+    "pron": "zidnī waḥda uxṛā yԑayšik",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Another round, please.",
+    "t": "زيد سربينا مرّة أخرى يعيشك",
+    "pron": "zidnī sarbīnī marra uxṛā yԑayšik",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "When is closing time?",
+    "t": "وقتاش تسكروا البار?",
+    "pron": "waqtāš tsakrū il-bāṛ",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Cheers!",
+    "t": "بصحتكم",
+    "pron": "b- ṣaḥḥitkum",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have this in my size?",
+    "t": "عندك هاذا في قياسي?",
+    "pron": "ԑandik hāđā fī qyāsī",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "How much is this?",
+    "t": "بقدّاش?",
+    "pron": "b- qaddāš",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "That's too expensive.",
+    "t": "غالي برشة",
+    "pron": "ġālī barša",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Would you take _____?",
+    "t": "تحب تاخذ...?",
+    "pron": "tḥibb tāxiđ ...?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "expensive",
+    "t": "غالي",
+    "pron": "ġālī",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "cheap",
+    "t": "رخيص",
+    "pron": "rxīṣ",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I can't afford it.",
+    "t": "ما نّجمش نشريه",
+    "pron": "mā nnajjamš nišrīh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I don't want it.",
+    "t": "ما نّحبش نشريه",
+    "pron": "mā nḥibbiš nišrīh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "You're cheating me.",
+    "t": "راك قاعد تغش فيّا",
+    "pron": "ṛāk qāԑid tġišš fiyyā",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I'm not interested.",
+    "t": "ما يهمنيش",
+    "pron": "mā yhimnīš",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "باهي, توة ناخذو",
+    "pron": "bāhi, tawwa nāxđū",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Can I have a bag?",
+    "t": "نّجم ناخذ ساك?",
+    "pron": "nnajjam nāxiđ sāḳ",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Do you ship (overseas)?",
+    "t": "تجيب حوايج من برّة?",
+    "pron": "tjīb ḥwāyij min barra?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I need...",
+    "t": "لازمني",
+    "pron": "lāzimnī",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...toothpaste.",
+    "t": "معجون سنان",
+    "pron": "maԑjūn snān",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a toothbrush.",
+    "t": "شيتة سنان",
+    "pron": "šītat snān",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...soap.",
+    "t": "صابون",
+    "pron": "ṣābūn",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...shampoo.",
+    "t": "شمپوان",
+    "pron": "šañpwāṇ",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...pain reliever.",
+    "t": "دوا وجيعة راس",
+    "pron": "dwā wjīԑat ṛās",
+    "note": "e.g., aspirin or ibuprofen",
+    "section": "Shopping"
+   },
+   {
+    "en": "...cold medicine.",
+    "t": "دوا ڨريپ",
+    "pron": "dwā grīp",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...stomach medicine.",
+    "t": "دوا معدة",
+    "pron": "dwā māԑda",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a razor.",
+    "t": "ماكينة حجامة",
+    "pron": "mākīnat ḥjāma",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an umbrella.",
+    "t": "مطرية",
+    "pron": "maṭariyya",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...sunblock lotion.",
+    "t": "كريمة شمس",
+    "pron": "krīmat šams",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a postcard.",
+    "t": "كارطة متاع جوابات",
+    "pron": "kāṛṭa mtāԑ jwābāt",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...postage stamps.",
+    "t": "طابع بوسطة",
+    "pron": "ṭābaԑ būsṭa",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...batteries.",
+    "t": "پيلات",
+    "pron": "pīlāt",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...writing paper.",
+    "t": "ورقة",
+    "pron": "warqa",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a pen.",
+    "t": "قلم",
+    "pron": "qlam",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language books.",
+    "t": "كتاب بالإنڨليزي",
+    "pron": "ktāb b- il-inglīzī",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language magazines.",
+    "t": "مجلّة بالإنڨليزي",
+    "pron": "mjalla b- il-inglīzī",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-language newspaper.",
+    "t": "جريدة بالإنڨليزي",
+    "pron": "jarīda b- il-inglīzī",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-English dictionary.",
+    "t": "منجد بالإنڨليزي",
+    "pron": "munjid b- il-inglīzī",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I want to rent a car.",
+    "t": "نحب نكري كرهبة",
+    "pron": "nḥibb nikrī karhba",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Can I get insurance?",
+    "t": "نّجم ناخذ تأمين",
+    "pron": "nnajjam nāxiđ ta'mīn?",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "stop",
+    "t": "أوقف",
+    "pron": "ūqif",
+    "note": "on a street sign",
+    "section": "Driving"
+   },
+   {
+    "en": "one way",
+    "t": "تعدّي و ما ترجّعش",
+    "pron": "tԑaddī w mā tjībiš",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "yield",
+    "t": "أولويّة",
+    "pron": "awlawiyya",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "no parking",
+    "t": "التراكيّة ممنوعة",
+    "pron": "it-tṛākiyya mamnūԑa",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "speed limit",
+    "t": "أعلى جرية",
+    "pron": "aԑlā jarya",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "gas (petrol) station",
+    "t": "محطة إيسانس",
+    "pron": "mḥaṭṭat īsañs",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "petrol",
+    "t": "إيسانس",
+    "pron": "īsañs",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "diesel",
+    "t": "مازّوط",
+    "pron": "māzzūṭ",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "I haven't done anything wrong.",
+    "t": "ما عملتش حاجة غالطة",
+    "pron": "mā ԑmiltiš ḥāja ġālṭa",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "It was a misunderstanding.",
+    "t": "فهمنا بعضنا بالغالط",
+    "pron": "fhimnā bԑaḍnā b- il-ġāliṭ",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Where are you taking me?",
+    "t": "لوين باش تاخذني?",
+    "pron": "l- win bāš tāxiđnī?",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Am I under arrest?",
+    "t": "معناتها آنا توّة موقّف",
+    "pron": "maԑnāthā ānā tawwa mwaqqaf",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I am an American/Australian/British/Canadian citizen.",
+    "t": "آنا مواطن أمريكي/أسترالي/بريطاني/كندي",
+    "pron": "ānā mwāṭin amarīkī/ustṛǎlī/brīṭǎnī/kanadī",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to the American/Australian/British/Canadian embassy/consulate.",
+    "t": "نحب نكلّم السفارة الأمريكية/الأسترالية/البريطانية/الكندية",
+    "pron": "nḥibb nkallam is-sfāṛa (il-amarīkiyya/il-ustṛǎliyya/il-brīṭǎniyya/il-kanadiyya",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to a lawyer.",
+    "t": "نحب نتكلّم مع محامي",
+    "pron": "nḥibb nitkallam mԑa muḥāmī",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Can I just pay a fine now?",
+    "t": "نّجم ما نخلّص إلّا خطيّة توّة?",
+    "pron": "nnajjam mā nxallaṣ illā xṭiyya tawwa?",
+    "note": null,
+    "section": "Authority"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

@@ -1,0 +1,2683 @@
+{
+ "id": "hu",
+ "name": "Hungarian",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "hu",
+ "countries": [
+  {
+   "name": "Hungary",
+   "iso2": "HU",
+   "share": 100,
+   "cldrStatus": "official",
+   "url": "https://en.wikivoyage.org/wiki/Hungary",
+   "rev": 5433769,
+   "respect": [
+    "Uniquely in Europe, Hungary uses the Eastern name order, i.e. the family name precedes the given name. For example, someone named Kovács István has the family name Kovács (\"Smith\") and the given name István (\"Stephen\"). However, most Hungarians change their name order when talking or writing in a foreign language, like István Kovács. Foreign names are also kept in the original order (like John Travolta; but for an originally Eastern name, the Eastern order is retained, like for Abe Shinzo). In official documents (and sometimes elsewhere), your name might get changed to the Eastern order. Prepare for misunderstandings, but when in doubt, just ask.",
+    "Hungarians generally avoid to address people by name whom they do not know well. The general norm is Uram (Sir) for males or Hölgyem/Asszonyom (Madam) for females. The title is probably used more often, if known (e.g. Igazgató Úr, \"Mr. Director\"; or Doktor Úr, \"Doctor\"). If having to use the surname, it is like Kovács úr (\"Mr. Smith\").",
+    "Given names are only used between acquintances, or with those who have offered this to you. Don't use them otherwise; it might be considered rude.",
+    "Similarly to some other languages (e.g. German), Hungarian has a polite \"you\" (Ön [capitalised] + third person singular) among with the informal one (te). When talking to a stranger (except for a child) you should first use the polite one, and only switch if it is offered to you, similarly to using given names. That being said, younger people now often immediately start with the informal pronoun when talking to someone in their age.",
+    "Hungarians are generally straightforward communicators. They are quite comfortable with expressing their innermost thoughts and feelings openly, and you can expect them to tell you exactly what they think. Although their directness may come across as blunt, assertive, or even rude to some, it's important to understand that they are not trying to offend or hurt anyone's feelings. They simply believe in being truthful and straightforward in their interactions with others.",
+    "Hungarians believe in strong familial values and often live with extended family members who provide both financial and emotional support. Therefore, it is important to show respect for the elderly. Don't use first names (keresztnév) unless you've been told to, and compose yourself in a mature fashion around someone older than you. On public transportation, it is obligatory to offer your seat to older people.",
+    "Talking loudly is generally considered rude. You will notice how most Hungarians tend to keep their voices down in public places.",
+    "When entering a home, shoes should generally be taken off.",
+    "The 1956 Revolution continues to be a sensitive subject with many of the Hungarians, and anti-Russian sentiment used to be high due to the violent suppression of the uprising by the Soviet army. This, however, seems to have faded away, and surprisingly, conservative and right-wing people tend to have a more positive attitude towards Russia. Approval rates of financial support for Ukraine during the Russian invasion are comparatively low, with the old government even accused of being pro-Russian – just don't mention the topic if possible, as it is quite controversial.",
+    "You are well advised not to discuss the Treaty of Trianon (1920) at all — many Hungarians can take it surprisingly sensitively, even today.",
+    "Open display of the Communist red star and hammer and sickle symbol, the Nazi swastika and SS symbols, and the Hungarian fascist Arrow Cross, is prohibited by law. Make sure your clothing does not have these symbols on it, even if it's just a joke. You can be fined for it.",
+    "Members of the Roma community may find \"Gypsy\", or the traditional Hungarian label cigány (pronounced tzigan) to be offensive; some, however, may even refer to themselves as such. There are also some niche cases; e.g. when used in connection with music, cigány is used (even officially; e.g. Muzsikus cigányok parkja, \"Park of Gypsy Musicians\"). As a foreigner, always use roma at first.",
+    "As a rural tradition, Hungarians affectionately refer to themselves as \"dancing with tears in our eyes\" (\"sírva vígad a magyar\"), as in a bittersweet resignation to the perceived bad luck in their long history. Avoid mocking Hungarian history and Hungarian patriotism.",
+    "As discussed under #Politics, the country used to be run by a right-wing populist party for 16 years, provoking strong emotions from supporters and dissidents. A rule of thumb is that the countryside (this includes non-capital cities) and older voters tend to support the old governing party, while Budapest and younger people tend to oppose it; however, in 2026 surprisingly many small villages were won by the then-opposition, so this should not be taken too literally. As usual while in a foreign country, don't \"come out\" until you know the others are open to your opinion.",
+    "It is important to understand that the popularity of Fidesz (which has by now steeply declined anyway) does not mean that Hungarians would be racist, xenophobic, or Russophile in general. In spite of corruption and democratic backsliding, the old government used to enjoy genuine support from a significant part of the population, as they led the country out of the economic crisis of the late 2000s and have done much for the agricultural sector. Residents of small villages often feel that the party is the only one who listens to them, as the old left-oriented opposition has neglected building out networks reaching there. Others vote out of fear induced by state-sponsored media (especially in 2022, when propaganda accused opposition parties for warmongering with Russia). Finally, a complicated election system has turned the party's roughly 50% support into two-thirds of seats in the legislature—in fact, this is why the new government also has a supermajority now.",
+    "The point is that as a foreigner, you probably don't understand the entirety of the situation; try not to speak as if you did. Saying that Fidesz supporters are in general \"brainwashed\" or \"xenophobic\" oversimplifies things, and branding the entire nation as such will probably be taken as outright offensive even by most other Hungarians.",
+    "Given Hungary's history of enduring turbulent events, many Hungarians also exhibit sensitivity towards various historical occurrences. You should avoid discussing or bringing up the following topics as they can quickly unsettle people:",
+    "Hungarian Revolution of 1956 — the Soviets arrested and killed thousands of Hungarians for revolting against the Hungarian People's Republic, leading to the exodus of nearly a quarter of a million Hungarians.",
+    "Anything regarding the Hungarian People's Republic — thousands of Hungarians were arrested, imprisoned, tortured, exiled, and mistreated by the pro-Soviet communist government. However, some elderly people may have more positive thoughts about the later, comparatively relaxed period; this phenomenon is also referred to as \"Kádár nostalgia\", referring to the leader installed directly after the revolution. After a peaceful transition, the moderate left-wing successor of the former Communist party used to be one of the major parties until 2010.",
+    "Hungary's relationship with Russia — although relations have improved since the early 1990s, there is some antipathy and distrust towards Russia in some circles.",
+    "It's an old tradition that Hungarians do not clink beer glasses or beer bottles. This is due to the legend that Austrians celebrated the execution of the 13 Hungarian Martyrs in 1849 by clinking their beer glasses, so Hungarians vowed not to clink with beer for 150 years. Obviously this time period has expired, but old habits die hard although less so by younger generations."
+   ],
+   "talk": [
+    "Hungarians are rightly proud of their unique, complex, sophisticated, richly expressive language, Hungarian (Magyar pronounced \"mohdyohr\"). It is a Uralic language most closely related to Mansi and Khanty of western Siberia. It is further sub-classified into the Finno-Ugric languages which include Finnish and Estonian; it is not at all related to any of its neighbours: the Slavic, Germanic, and Romance languages belonging to the Indo-European language family.",
+    "Although Hungarian is related to Finnish and Estonian, it is not mutually intelligible with either of them. While there are some similarities in the vocabulary, the complicated grammar and pronunciation make it one of the most challenging languages for English speakers to learn. However, modern Hungarian is written in the Latin alphabet, which eliminates the need for English speakers to learn a new script.",
+    "English is a mandatory subject in schools in Hungary. However, most Hungarians are not fluent in the language, and their level of proficiency is lower than that of many other European countries. Younger generations and people living in Budapest may be able to hold a decent conversation in English but don't expect the same from people in rural areas. It's best not to expect people to speak English at all in rural parts of the country.",
+    "German is spoken almost as widely as English and is almost universally spoken near the Austrian border, especially in Sopron, which is officially bilingual and has significant contacts with Vienna due to its accessibility by Vienna suburban trains.",
+    "Russian, which was compulsory in the Communist era, is spoken by a minority of Hungarians. Speaking Russian to Hungarians is a sensitive issue due to the history of unwanted Soviet domination, so be sure to begin the conversation in Hungarian and ask if the person speaks Russian before proceeding, and only use Russian as a last resort."
+   ]
+  },
+  {
+   "name": "Slovakia",
+   "iso2": "SK",
+   "share": 11,
+   "cldrStatus": null,
+   "url": "https://en.wikivoyage.org/wiki/Slovakia",
+   "rev": 5443204,
+   "respect": [
+    "Slovaks are friendly and peaceful people living in a free, democratic state. There are not really issues that would provoke actual hostility or trouble. Usually the worst thing that can happen is that you would be thought a bit boorish and have some history explained to you over a beer. However, it pays to be respectful and sensitive when discussing certain topics.",
+    "Slovaks are quite hospitable, and if they invite you into their home, expect to be well looked after and offered a variety of food and drinks. If you are invited in for lunch, expect a 2-3 course meal just as for dinner, as lunch is traditionally the main meal of the day. It is considered polite to bring a small gift for the host, such as a bottle of wine or good spirit, a box of chocolates, or a small bouquet of flowers, but never give money as it would be felt that you are trying to pay for the hospitality.",
+    "Most people do not use their outdoor shoes inside for hygienic reasons, so take your shoes off in the hallway when entering somebody's home. Don't worry, they will find you a spare pair of slippers to keep your feet warm.",
+    "When dining in a restaurant with the host's family, it is customary for them to pick the bill. This might not happen, but don't be surprised if they do.",
+    "When being introduced to or meeting someone, even for the first time, it is not uncommon to kiss each other on the cheek once or twice (depending on the region) instead of shaking hands. As exception, doing so is not common between males. Do not be alarmed, and remember that this is not a sexual gesture.",
+    "Remember that Slovakia is a separate nation that has been independent since 1993, when Czechoslovakia split into the Slovak Republic and the Czech Republic. For most of its history it was a part of other multinational states, especially the Austrian Empire, Austria-Hungary and lastly Czechoslovakia. Therefore, some people may be sensitive when it comes to nationality issues. There is no hostility or resentment when it comes to the Velvet divorce that split Czechoslovakia, and the two nations remain very amicable, if not having some rivalry in soccer and ice hockey. Do not refer to Slovakia as a part of another state, or get it mixed up with the similar-sounding Slovenia, and you should be fine.",
+    "Slovakia's position during World War II was quite complex, and this topic is best avoided when speaking to nationalists. Similarly, the decades of communism left its mark on the country and this can be a sensitive topic like the Slovak State during World War II. Slovakia, while formerly a part of the Eastern Bloc, has never been a part of the Soviet Union or the Russian Empire. Many Slovaks still harbour much resentment against Russia due to the decades of Soviet domination. You should avoid being overly enthusiastic about Russia even if you are the most ardent Russophile in the world, as doing so may arouse strong emotions among the locals.",
+    "The relations with the Roma minority are sometimes quite strained and some people may hold strong views on the subject. It's best to educate yourself about the situation of minorities in Slovakia before getting into any kind of conversation or debate.",
+    "Like in many Central European countries, the use of the Nazi salute is a criminal offence. Denying, approving of or justifying the Holocaust or other crimes against humanity committed by either the fascist or communist regimes of Europe is also a criminal offence and punishable by up to 3 years of imprisonment.",
+    "Despite the rise of neo-fascism in the 2010s, the majority of the population condemns any behaviour or remarks that even remotely resemble fascist views or opinions. Unfortunately, the seriousness of the topic is flouted by much of the younger generation, especially due to the poor quality of the education system. As such, you might be able to get away with remarks or opinions that would never be tolerated elsewhere. Do not come into Slovakia with such expectations, however."
+   ],
+   "talk": [
+    "The official and most widely-spoken language is Slovak. In some parts of the country, especially in the east, dialects are used which may sound quite different from the codified language. However, understanding the official language should rarely be a problem and attempts to speak Slovak will be appreciated.",
+    "Slovak is written using the same Roman characters that English uses, with some added accents or diacritics, so Western travellers won't have any trouble reading signs and maps. While some words are tongue twisters, the knowledge of the alphabet including the letters with diacritics will go a long way as Slovaks pronounce every letter of a word with the stress always on the first syllable (it may be on the second syllable in some eastern dialects).",
+    "Czech and Slovak are mutually intelligible, yet distinct languages. At first, one might think they are dialects of each other — older people in both countries tend to understand the other language better than younger people who were born after the breakup of Czechoslovakia. Polish is also in the West Slavic language family, and shares partial mutual intelligibility with Slovak. Other Slavic languages are not mutually intelligible with Slovak, but as they share some similarities, knowing one of them will make it easier for you to learn Slovak.",
+    "Since the territory of Slovakia was under Hungarian influence for centuries, there is a significant Hungarian-speaking minority of 9.7%. Most of the Hungarians live in southern regions of the country and some of them speak little to no Slovak. Other Slovaks however normally do not speak or understand the Hungarian language.",
+    "English is widely spoken by younger adults who grew up after the fall of communism, but rarely by older people who grew up under communist rule. Older residents, as well as people working in the tourism industry, may know some German and Russian. People born between 1935 and 1980 will have learned Russian in school, though few Slovaks will appreciate being spoken to in Russian as this language has some negative connotations due to the Soviet domination. In the east Rusyn, an East Slavic language closely related to Ukrainian, is spoken. It is also intelligible with Russian to some extent."
+   ]
+  },
+  {
+   "name": "Serbia",
+   "iso2": "RS",
+   "share": 4.8,
+   "cldrStatus": "official_regional",
+   "url": "https://en.wikivoyage.org/wiki/Serbia",
+   "rev": 5435025,
+   "respect": [
+    "Serbs are a very friendly, polite and hospitable people, especially in the southern parts of the country.",
+    "When you are invited into a Serbian home, make sure to bring them a gift if you are coming for the first time. Anything is fine from flowers to chocolate or something representative from your country. When you arrive at a rural house, take off your shoes unless the owner explicitly tells you to keep them on. When inside the house, don't ask for anything, for they will surely offer it. If you are thirsty it is polite to ask for a glass of water. The host probably forgot to offer you a drink and will do so.",
+    "In a bus or a tram it is considered polite to offer an elderly person or a pregnant woman a place to sit.",
+    "Because many Serbs feel frustrated by the 1990s Yugoslavian Wars or the NATO bombing of Yugoslavia, it is best to avoid discussion of them. If someone brings the topic up, try to avoid giving any strong opinions until you can assess your acquaintance's views. Do not voice support for Kosovo's independence. The U.S.'s vocal support of Kosovar independence and the 1999 air strikes caused some ill will directed towards the West, particularly towards the U.S. (though this is rarely extrapolated to individual American tourists). However, if you share the views of most Serbs, some may be willing to discuss the subject, and many will be happy speaking to a Westerner who shares their views.",
+    "On the other hand, talking about Socialist Yugoslavia and Tito will not raise as many eyebrows, as most will not hesitate to talk about it and some may even approach it with a strong degree of affection towards that more stable and more peaceful era. Serbia does not recognise the independence of Kosovo but maintains diplomatic relations with Slovenia, Croatia, Bosnia-Herzegovina, Montenegro, and North Macedonia.",
+    "Like the citizens of other ex-Yugoslavia countries, Serbs do not like their country to be described as part of \"Eastern Europe\". A common misconception is that Serbia was part of the Soviet Bloc (in fact, it was part of Yugoslavia, which split with the Eastern bloc in 1948).",
+    "Unlike in most other European nations east of the Iron Curtain where anti-Russian sentiment is high due to Soviet dominance over those nations during the Cold War, in Serbia, Russians are generally seen as friendly brotherly people. People have no problems talking about the communist period or Tito and often express nostalgia for it. Serbian views of the Russian invasion of Ukraine are also pretty mixed and there are quite a few (very vocal) people who support the invasion. This however does not necessarily apply to the entire nation and many people who have experienced the Yugoslav wars will be against the war despite disliking Western countries (especially the U.S.).",
+    "When toasting in Serbia, as in most European countries, make sure you make eye contact. You may be invited to drink gallons but are expected to be able to hold your drink. Being obviously drunk is a sign of bad taste, lack of character, and worse. Be careful: \"rakija\", a plum spirit (usually about 53% alcohol content), is stronger than you might expect, and will make you drunk fast! It is always nice to toast in your companion's native tongue. Cheers is živeli in Serbian.",
+    "Don't point with your finger at someone. This is considered rude.",
+    "Socially, displays of affection among the younger generation are as in Western Europe, but the older generation (over 65) is quite conservative.",
+    "The word molim (please) is key to polite conversation in Serbian. It basically means please, but also you're welcome, an appropriate response when somebody thanks you (and says hvala). It also means I beg your pardon?. Just saying Šta? (What?) can sound rude. It may be said that the usage of the word molim is similar to the usage of bitte in German.",
+    "Like most European languages, Serbian has formal and informal ways of saying you (Vi and ti). Use the formal Vi version when addressing older people. People are normally not addressed or referred to by their first names, except among friends or relatives.",
+    "Although Serbia is constitutionally a secular state, the vast majority of Serbs follow the Serbian Orthodox Church, part of the Eastern Orthodox communion, and the church continues to play an influential role in Serbian society. Nevertheless, so long as you are respectful, you should not have any major problems regardless of what religion you practise, or even if you are an atheist."
+   ],
+   "talk": [
+    "The official language is Serbian, which is similar to Croatian and Bosnian, and mutually intelligible with them to a very high degree. Before the era of nationalist linguistic policies and the breakup of the former Yugoslavia, all of these dialects were known as Serbo-Croatian. Today, people in the former Yugoslavia no longer use this general term for what remains essentially a common language.",
+    "Serbian is written using both the Cyrillic and Latin alphabets; the Cyrillic alphabet, which is considered more traditional, is the official script and used in most formal situations, but the Latin alphabet is used in most informal situations and is more common in daily life. The result of this is that most commercial signage is in the Latin alphabet, but government signs will be in Cyrillic as required by law. Similarly, broadsheet newspapers that focus on serious news are usually written in the Cyrillic alphabet, while tabloid newspapers are usually written in the Latin alphabet. Road directional signs are written in both alphabets.",
+    "English is widely spoken by younger adults who grew up after the fall of communism, and they are also quite willing to practise it with foreigners. On the other hand, older people who grew up under communist rule rarely speak English. You can also try German, French, and Russian, which are taught at school today or Spanish and Italian which some people learn on their own (there is also a number of Serbian guest workers in those, but not nearly as many as Romanian and Bulgarian ones, or as many as there are Serbian ones in Germany and Austria).",
+    "If you speak other South Slavic languages such as Bulgarian and Macedonian, this can occasionally prove to be helpful for you, as those languages have many similarities with Serbian. Older people may speak Russian, French or German as they were the main foreign languages taught in school during the Yugoslav era, though they have been largely supplanted by English among the younger generation.",
+    "In Vojvodina, most people speak Serbian, but other languages are also used. In some towns near the Hungarian border, you are more likely to hear Hungarian. There are many smaller minorities (Slovaks, Romanians, Roma people), who often speak their native languages.",
+    "In churches, the liturgical language is Church Slavonic, which differs significantly from any modern Slavic language."
+   ]
+  },
+  {
+   "name": "Austria",
+   "iso2": "AT",
+   "share": 0.26,
+   "cldrStatus": "official_regional",
+   "url": "https://en.wikivoyage.org/wiki/Austria",
+   "rev": 5443049,
+   "respect": [
+    "Symbols of Nazism, including material questioning the extent of Nazi crimes or praising its actions, are forbidden by Austrian law. The penalty for any kind of neo-Nazism is a prison sentence of up to ten years, or a fine (the maximum is €21600). Foreigners are not exempted from this law. The law also covers chanting Nazi phrases like \"Sieg heil\" and the performance of the Hitler salute. Never do that, not even as a joke. It would deeply embarrass your Austrian friends. Religious Swastikas are exempted from this rule, but you should still avoid displaying the symbol to avoid any potential misunderstandings.",
+    "Austrians take formalities and etiquette seriously and good manners (Gutes Benehmen) can take you a long way in a social situation.",
+    "When entering and leaving public places Austrians always say hello (Grüß Gott as formal greeting and a normal Hallo as a semi-formal greeting) and goodbye (Auf Wiedersehen). When entering a small shop, one should say \"Grüß Gott\" to the shop keeper when entering and \"Wiedersehen\" when leaving (the \"Auf\" can be left off). Phone calls are usually answered by telling your name, and finished with Auf Wiederhören.",
+    "If you want to greet people in an informal way, use Servus. This greeting is used among friends and also in the countryside (for example, when meeting people at hiking). Servus is also used to say good bye and is common not only in Austria but also in Hungary, Slovenia, Slovakia and southern Germany. Although standard German greetings such as \"Tschüss\" or \"Hi\" are used in cities, most Austrians prefer to be greeted with Austrian greetings.",
+    "Do not raise your voice, lose your temper, or shout in public; in Austria this is highly frowned upon.",
+    "When being introduced to someone, always shake them by the hand, keep the other hand out of your pocket, say your name and make eye contact. Failure to make eye contact, even if out of shyness, is considered condescending.",
+    "Some Austrians have a custom of kissing the cheeks twice when friends meet, except for Vorarlberg, where people kiss each other three times as in Switzerland and Liechtenstein. Fake air kisses work too. When you're not sure whether this is appropriate, wait until your counterpart starts the greeting.",
+    "When drinking alcohol you don't drink until you have toasted (\"anstoßen\"). Say \"prost\" or \"cheers\" and most importantly make eye contact when toasting.",
+    "Smoking is prohibited in most indoor venues and certain outdoor spaces as well. Since 2019, there is a complete smoking ban in gastronomy (restaurants, bars, cafés, etc.) as well as hotels, certain public areas, government facilities, public transport (as well as e.g. train stations, which may offer \"smoking areas\") etc.",
+    "If you have drunk all your wine and want more it's okay to pour some more into your glass, but only after you've kindly asked everyone around you at the table if they need any more.",
+    "If you really want to show your manners while eating, let your unused hand rest on the table next to your plate and use it occasionally to hold your plate while eating, if necessary. Austrians use generally European table manners, that is, they hold the knife in the right hand and the fork in the left hand, eating with both utensils. It is polite to let your wrists or hands rest on the table, but not your elbows.",
+    "In most Austrian households it is customary to take off one's shoes.",
+    "Older Austrians really love to use honorific titles. Many books have been written on the subject of Austria and its Titelwahn (title craze). There are over nine hundred titles from many categories such as job descriptions, academic degrees, honorary titles, official titles, etc. People who think of themselves as being respectable always expect to be addressed by their proper title, be it Prof., Dr., Mag. (Master's), Dipl.Ing. (Master's in Engineering), Ing. (Graduate Engineer) or even B.A. This is especially true of older people. Younger people are generally much more relaxed in this regard. The Titelwahn is something to be aware of but it is also often a subject of satire and self-deprecating humour so it should not be taken too seriously. Foreigners are not expected to understand or care about (all of) it.",
+    "In German, you should normally use Sie when speaking to strangers or older people. The informal Du is mainly reserved for friends, relatives and family. However, it is also generally used in the countryside and mountains, even when talking with tourists, and it is no real problem to use the Du there. The Du form is particularly common in western Austria. Misuse of these forms is considered inappropriate in formal situations (especially in cities like Vienna), although people will probably understand that as a foreigner you don't know any better. Switching between the forms can be very irritating to English speakers, but it is good to use the right form for the right situation. However, if you slip, people will excuse that as due to your limited language skills.",
+    "Perhaps surprisingly for a rather conservative nation, Austria's attitude towards nudity is one of the most relaxed in Europe. The display of full nudity in the mainstream media and advertising can be a shock for many visitors, especially those from outside Europe. It is not uncommon for women to bathe topless in beaches and recreational areas in summer. Though swimming costumes must normally be worn in public pools and beaches, when bathing \"wild\" in rivers and lakes is normally OK to take one's clothes off. Nudity is compulsory in Austria's many nude beaches (FKK Strand), health spas and hotel saunas. Like in Germany, do not wear bathing suits into saunas.",
+    "Austrians are their own people; referring to them as \"Germans\" is incorrect and may cause offense. The customs of Austria differ from those of Germany and other German-speaking nations.",
+    "In business settings, business communication tends to be more formal and political. Your Austrian counterparts will normally be very careful about what they say."
+   ],
+   "talk": [
+    "The national official language of Austria is German which, in its national standard variety, known as Austrian (Standard) German (Österreichisches (Hoch)deutsch) is generally identical to the German used in Germany, with some significant vocabulary differences, mostly the names of food and things around the home, and a rather distinct accent. Most Austriacisms are loanwords from Austro-Bavarian, even though languages of the neighbouring countries have influenced as well. Other languages have some official status in different localities (e.g., Slovenian in Carinthia, Burgenland Croatian and Hungarian in Burgenland).",
+    "Some examples for different vocabulary in Austrian German:",
+    "The every-day language of almost all Austrians, however, is not Standard German, but instead local dialects of Austro-Bavarian German (Boarisch), which is also spoken as a first language by many in Bavaria, Germany and South Tyrol, Italy. However, in Vorarlberg it is replaced by Alemannic (Alemannisch), which is very close to Swiss German. Both these dialects belong to the Upper German family, but in extreme cases are only partially mutually intelligible to each other and Standard German, and especially in the larger cities almost everyone will be able to communicate in Standard German as well, if only when speaking to foreigners, (including Northern Germans). Most Austrians can understand another region's dialect but have the hardest time in Vorarlberg because it's Alemannic-speaking.",
+    "English is taught for at least five years at school so it is very widely spoken. The only area most tourists have linguistic problems with is in translating menus. In rural places, however, older people sometimes don't speak English, so it can help to learn a few basic German phrases if travelling to such places.",
+    "In the parts of Austria bordering Italy like Tyrol some people also speak Italian. In South Tyrol (which once belonged to Austria) the common language is German (well, Austro-Bavarian in practice), except in Bolzano.",
+    "As a result of post-World War II immigration to Austria, in the large cities you will certainly encounter native speakers of Bosnian/Croatian/Serbian and Turkish.",
+    "In general, when speaking German, Austrians tend to pronounce the vowels longer and use a pronunciation which is regional, yet genuine, elegant and melodic; and some even regard it as the beautiful form of German. Also, the \"ch\", \"h\" and \"r\" are not as harshly pronounced as in Germany, making the accent much more mild in nature."
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Hungarian phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Hungarian_phrasebook",
+  "rev": 5262493,
+  "pronunciation": [
+   "Vowel length is indicated by the acute accent. Words are often distinguished only by vowel length: e.g., kór \"disease\" vs. kor \"age\".",
+   "a: like 'o' in \"oat\" (a very deep \"o\") → [SYMBOL: å]",
+   "á: like 'a' in \"father\" → [SYMBOL: a]",
+   "e: like 'e' in \"let\" → [SYMBOL: e]",
+   "é: like 'a' in \"say\" → [SYMBOL: ey]",
+   "i: like i in \"machine\", but shorter → [SYMBOL: i]",
+   "í: like 'ee' in \"seem\" → [SYMBOL: ee]",
+   "o: like 'o' in \"or\" → [SYMBOL: o]",
+   "ó: like 'o' in \"so\" → [SYMBOL: oa]",
+   "ö: like 'ö' in German \"schön\" or English \"shun\" (with rounded lips) → [SYMBOL: ø]",
+   "ő: like 'ö' but longer → [SYMBOL: ø̱]",
+   "u: like 'u' in \"Luke\" → [SYMBOL: ou]",
+   "ú: like 'oo' in \"moon\" → [SYMBOL: oo]",
+   "ü: like 'ü' in German \"über\" (like \"ee\" with rounded lips) → [SYMBOL: ů]",
+   "ű: like \"ü\" but longer → [SYMBOL: ů̱]",
+   "Only the consonants having sounds different from those in English are noted here. Consonant length is distinctive: tizenegyedik \"eleventh\" vs. tizennegyedik \"fourteenth\". Consonants written with two letters are doubled by doubling the first letter: asszony \"woman\". Exception: tizennyolc is tizen-nyolc. Think of pronouncing 'Ben Nevis' with the two n's pronounced separately, with a split-second pause between them.",
+   "c: like 'ts' in hats → [SYMBOL: ts]",
+   "cs: like 'ch' in chair → [SYMBOL: ch]",
+   "dzs: like 'dg' in badge → [SYMBOL: j]",
+   "gy: like 'd' in duty or 'de y' in made your → [SYMBOL: dj]",
+   "j: like 'y' in yes → [SYMBOL: y]",
+   "ly: same as j; except at the end of a word, where it is a palatised l",
+   "ny: as in canyon or 'ñ' in señor → [SYMBOL: ny]",
+   "r: always rolled like as in Spanish \"María: less guttural than German",
+   "s: as in sugar → [SYMBOL: sh]. It is easy to confuse this with sz!",
+   "sz: like 's' in see → [SYMBOL: s]",
+   "ty: like the 't' in tube or 'ty' in at you [SYMBOL: ty]",
+   "zs: like 'g' in genre or 's' in pleasure → [SYMBOL: zh]"
+  ],
+  "register": [
+   "Essive-Formal: As"
+  ],
+  "phrases": [
+   {
+    "en": "OPEN",
+    "t": "Nyitva",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "CLOSED",
+    "t": "Zárva",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "ENTRANCE",
+    "t": "Bejárat",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "EXIT",
+    "t": "Kijárat",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "PUSH",
+    "t": "Tolni",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "PULL",
+    "t": "Húzni",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "TOILET",
+    "t": "Mosdó",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "MEN",
+    "t": "Férfi",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "WOMEN",
+    "t": "Nő",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "FORBIDDEN",
+    "t": "Tilos",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "Szervusz.",
+    "pron": "SER-voos",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "Szia. [like English \"See ya!\"]",
+    "pron": "SEE-å",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "Hogy vagy?",
+    "pron": "hodj vådj",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Fine, thank you.",
+    "t": "Köszönöm, jól.",
+    "pron": "KØ-sø-nøm, yoal",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "Hogy hívják?",
+    "pron": "hodj HEEV-yak?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "My name is ______.",
+    "t": "______ vagyok.",
+    "pron": "_____ VÅ-djok.",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Nice to meet you.",
+    "t": "Örvendek.",
+    "pron": "ØR-ven-dek",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please.",
+    "t": "Kérem.",
+    "pron": "KEY-rem",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you.",
+    "t": "Köszönöm.",
+    "pron": "KØ-sø-nøm",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "You're welcome.",
+    "t": "Szívesen.",
+    "pron": "SEE-ve-shen",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes.",
+    "t": "Igen.",
+    "pron": "EE-gen",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No.",
+    "t": "Nem.",
+    "pron": "nem",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Elnézést.",
+    "pron": "EL-ney-zeysht",
+    "note": "getting attention",
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Bocsánatot kérek.",
+    "pron": "BO-cha-nå-tot KEY-rek",
+    "note": "begging pardon",
+    "section": "Basics"
+   },
+   {
+    "en": "I'm sorry.",
+    "t": "Bocsánat.",
+    "pron": "BO-cha-nåt",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "Viszontlátásra.",
+    "pron": "VEE-sont-la-tash-rå",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "Viszlát/Szia.",
+    "pron": "VEES-lat/SEE-å",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "I can't speak Hungarian [well].",
+    "t": "Nem tudok [jól] magyarul.",
+    "pron": "nem TOU-dok [yoal] MÅ-djå-roul",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak English?",
+    "t": "Beszél angolul?",
+    "pron": "BE-seyl ÅN-go-loul?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Is there someone here who speaks English?",
+    "t": "Beszél itt valaki angolul?",
+    "pron": "BE-seyl it VÅ-lå-ki ÅN-go-loul",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Help!",
+    "t": "Segítség!",
+    "pron": "SHE-geet-sheyg!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Look out!",
+    "t": "Vigyázz!",
+    "pron": "VEE-djaz",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning.",
+    "t": "Jó reggelt!",
+    "pron": "yoa REG-gelt",
+    "note": "before around 9 AM",
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning.",
+    "t": "Jó napot!",
+    "pron": "yoa NÅ-pot",
+    "note": "after 9 AM",
+    "section": "Basics"
+   },
+   {
+    "en": "Good afternoon.",
+    "t": "Jó napot!",
+    "pron": "yoa NÅ-pot",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good evening.",
+    "t": "Jó estét!",
+    "pron": "yoa ESH-teyt",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night.",
+    "t": "Jó éjt! or Jó éjszakát!",
+    "pron": "yoa eyt / yoa EY-så-kat",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand.",
+    "t": "Nem értem.",
+    "pron": "nem EYR-tem",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where is the toilet?",
+    "t": "Hol van a mosdó?",
+    "pron": "hol vån å MOSH-doa?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Leave me alone.",
+    "t": "Hagyj békén!",
+    "pron": "hådʸ BEY-keyn",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Don't touch me!",
+    "t": "Ne érj hozzám!",
+    "pron": "ne eyrʸ",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'll call the police.",
+    "t": "Hívom a rendőrséget.",
+    "pron": "HEE-vom å REN-dø̱r-shey-get",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Police!",
+    "t": "Rendőrség!",
+    "pron": "REN-dø̱r-sheyg",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Stop! Thief!",
+    "t": "Megállj! Tolvaj!",
+    "pron": "ME-\"guy\" Thol-vay",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need your help.",
+    "t": "Segítened kell.",
+    "pron": "SHE-gee-te-ned kel",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "It's an emergency.",
+    "t": "Vészhelyzet van.",
+    "pron": "VEYS-hey-zet vån",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm lost.",
+    "t": "Eltévedtem.",
+    "pron": "EL-tey-ved-tem",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my bag.",
+    "t": "Elveszett a táskám.",
+    "pron": "EL-ve-set å TASH-kam",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my wallet.",
+    "t": "Elveszett a tárcám.",
+    "pron": "EL-ve-set å TAR-tsam",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm sick.",
+    "t": "Rosszul vagyok.",
+    "pron": "RO-soul VÅ-djok",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I've been injured.",
+    "t": "Megsérültem.",
+    "pron": "MEG-shey-růl-tem",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need a doctor.",
+    "t": "Szükségem van egy orvosra.",
+    "pron": "SŮK-shey-gem vån edj Or-vosh-rå",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Can I use your phone?",
+    "t": "Használhatom a telefonját?",
+    "pron": "HÅS-nal-hå-tom å TE-le-fon-yat",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "1",
+    "t": "egy",
+    "pron": "edj",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2",
+    "t": "kettő",
+    "pron": "KET-tø̱",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "3",
+    "t": "három",
+    "pron": "HA-rom",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "4",
+    "t": "négy",
+    "pron": "neydj",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "5",
+    "t": "öt",
+    "pron": "øt",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "6",
+    "t": "hat",
+    "pron": "håt",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "7",
+    "t": "hét",
+    "pron": "heyt",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "8",
+    "t": "nyolc",
+    "pron": "nyolts",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "9",
+    "t": "kilenc",
+    "pron": "KEE-lents",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10",
+    "t": "tíz",
+    "pron": "teez",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "11",
+    "t": "tizenegy",
+    "pron": "TEEZ-en-edj",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "12",
+    "t": "tizenkettő",
+    "pron": "TEEZ-en-ket-tø̱",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "13",
+    "t": "tizenhárom",
+    "pron": "TEEZ-en-ha-rom",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "14",
+    "t": "tizennégy",
+    "pron": "TEEZ-en-neyj",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "15",
+    "t": "tizenöt",
+    "pron": "TEEZ-en-øt",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "16",
+    "t": "tizenhat",
+    "pron": "TEEZ-en-håt",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "17",
+    "t": "tizenhét",
+    "pron": "TEEZ-en-heyt",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "18",
+    "t": "tizennyolc",
+    "pron": "TEEZ-en-nyolts",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "19",
+    "t": "tizenkilenc",
+    "pron": "TEEZ-en-ki-lents",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "20",
+    "t": "húsz",
+    "pron": "hoos",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "21",
+    "t": "huszonegy",
+    "pron": "HOOS-on-edj",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "22",
+    "t": "huszonkettő",
+    "pron": "HOOS-on-ket-tø̱",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "23",
+    "t": "huszonhárom",
+    "pron": "HOOS-on-ha-rom",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "30",
+    "t": "harminc",
+    "pron": "HÅR-mints",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "40",
+    "t": "negyven",
+    "pron": "NEDJ-ven",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "50",
+    "t": "ötven",
+    "pron": "ØT-ven",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "60",
+    "t": "hatvan",
+    "pron": "HÅT-vån",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "70",
+    "t": "hetven",
+    "pron": "HET-ven",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "80",
+    "t": "nyolcvan",
+    "pron": "NYOLTS-vån",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "90",
+    "t": "kilencven",
+    "pron": "KEE-lents-ven",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100",
+    "t": "száz",
+    "pron": "saz",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "200",
+    "t": "kétszáz",
+    "pron": "KEYT-saz",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "300",
+    "t": "háromszáz",
+    "pron": "HA-rom-saz",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "400",
+    "t": "négyszáz (NEYDJ-saz)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "500",
+    "t": "ötszáz (ØT-saz)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "600",
+    "t": "hatszáz (HÅT-saz)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "700",
+    "t": "hétszáz (HET-szaz)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "800",
+    "t": "nyolcszáz (NYOLTS-saz)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "900",
+    "t": "kilencszáz (KEE-lent-saz)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1000",
+    "t": "ezer",
+    "pron": "E-zer",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2000",
+    "t": "kétezer",
+    "pron": "KEYT-e-zer",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000",
+    "t": "millió",
+    "pron": "MIL-li-oa",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000,000",
+    "t": "milliárd",
+    "pron": "MIL-li-ard",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000,000,000",
+    "t": "billió",
+    "pron": "BI-li-oa",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "number _____",
+    "t": "szám _____",
+    "pron": "sam",
+    "note": "train, bus, etc.",
+    "section": "Numbers"
+   },
+   {
+    "en": "half",
+    "t": "fél",
+    "pron": "feyl",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "less",
+    "t": "kevesebb",
+    "pron": "KE-ve-sheb",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "more",
+    "t": "több",
+    "pron": "tøb",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "now",
+    "t": "most",
+    "pron": "mosht",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "later",
+    "t": "később",
+    "pron": "KEY-shø̱b",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "before",
+    "t": "előbb",
+    "pron": "E-lø̱b",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "early morning",
+    "t": "hajnal",
+    "pron": "HÅY-nål",
+    "note": "before sunrise",
+    "section": "Time"
+   },
+   {
+    "en": "early morning",
+    "t": "reggel",
+    "pron": "REG-gel",
+    "note": "after sunrise but before around 9 a.m.",
+    "section": "Time"
+   },
+   {
+    "en": "morning",
+    "t": "délelőtt",
+    "pron": "DEY-le-lø̱t",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "afternoon",
+    "t": "délután",
+    "pron": "DEY-lou-tan",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "evening",
+    "t": "este",
+    "pron": "ESH-te",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "night",
+    "t": "éjszaka/éjjel",
+    "pron": "EY-så-kå/EY-yel",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "one o'clock AM",
+    "t": "hajnali egy óra",
+    "pron": "HÅY-nål-i edj OA-rå",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock AM",
+    "t": "hajnali két óra",
+    "pron": "HÅY-nål-i keyt OA-rå",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "nine o'clock AM",
+    "t": "kilenc óra",
+    "pron": "KI-lents OA-rå",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "noon",
+    "t": "dél",
+    "pron": "deyl",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "one o'clock PM",
+    "t": "délután egy óra",
+    "pron": "DEY-lou-tan edj OA-rå",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock PM",
+    "t": "délután két óra",
+    "pron": "DEY-lou-tan keyt OA-rå",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "nine o'clock PM",
+    "t": "este kilenc óra",
+    "pron": "ESH-te KI-lents OA-rå",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "midnight",
+    "t": "éjfél",
+    "pron": "EY-feyl",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "_____ minute",
+    "t": "_____ perc",
+    "pron": "perts",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ hour",
+    "t": "_____ óra",
+    "pron": "OA-rå",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ day",
+    "t": "_____ nap",
+    "pron": "nåp",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ week",
+    "t": "_____ hét",
+    "pron": "heyt",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ month",
+    "t": "_____ hónap",
+    "pron": "HOA-nåp",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ year",
+    "t": "_____ év",
+    "pron": "eyv",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "today",
+    "t": "ma",
+    "pron": "må",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "yesterday",
+    "t": "tegnap",
+    "pron": "TEG-nåp",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "tomorrow",
+    "t": "holnap",
+    "pron": "HOL-nåp",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "this week",
+    "t": "ezen a héten",
+    "pron": "E-zen å HEY-ten",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "last week",
+    "t": "múlt héten",
+    "pron": "moolt HEY-ten",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "next week",
+    "t": "jövő héten",
+    "pron": "YØ-vø̱ HEY-ten",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Sunday",
+    "t": "vasárnap",
+    "pron": "VÅ-shar-nåp",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Monday",
+    "t": "hétfő",
+    "pron": "HEYT-fø̱",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Tuesday",
+    "t": "kedd",
+    "pron": "ked",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Wednesday",
+    "t": "szerda",
+    "pron": "SER-da",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Thursday",
+    "t": "csütörtök",
+    "pron": "CHŮT-ør-tøk",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Friday",
+    "t": "péntek",
+    "pron": "PEYN-tek",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Saturday",
+    "t": "szombat",
+    "pron": "SOM-båt",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "January",
+    "t": "január",
+    "pron": "YÅ-nou-ar",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "February",
+    "t": "február",
+    "pron": "FEB-rou-ar",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "March",
+    "t": "március",
+    "pron": "MAR-tsi-oush",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "April",
+    "t": "április",
+    "pron": "A-pri-lish",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "May",
+    "t": "május",
+    "pron": "MAY-oush",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "June",
+    "t": "június",
+    "pron": "YOO-ni-oush",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "July",
+    "t": "július",
+    "pron": "YOO-li-oush",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "August",
+    "t": "augusztus",
+    "pron": "Å-ou-goust-oush­­",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "September",
+    "t": "szeptember",
+    "pron": "SEP-tem-ber",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "October",
+    "t": "október",
+    "pron": "OK-toa-ber",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "November",
+    "t": "november",
+    "pron": "NO-vem-ber",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "December",
+    "t": "december",
+    "pron": "DE-tsem-ber",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "26/12/2005",
+    "t": "2005. 12. 26.",
+    "pron": null,
+    "note": null,
+    "section": "Writing time and date"
+   },
+   {
+    "en": "26th December 2005",
+    "t": "2005. december 26.",
+    "pron": null,
+    "note": null,
+    "section": "Writing time and date"
+   },
+   {
+    "en": "black",
+    "t": "fekete",
+    "pron": "FE-ke-te",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "white",
+    "t": "fehér",
+    "pron": "FE-heyr",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "gray",
+    "t": "szürke",
+    "pron": "SŮR-ke",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "red",
+    "t": "piros, vörös",
+    "pron": "PI-rosh / VØ-røsh",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "blue",
+    "t": "kék",
+    "pron": "keyk",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "yellow",
+    "t": "sárga",
+    "pron": "SHAR-gå",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "green",
+    "t": "zöld",
+    "pron": "zøld",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "orange",
+    "t": "narancssárga",
+    "pron": "NÅ-rånch-shar-gå",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "purple",
+    "t": "lila",
+    "pron": "LI-lå",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "brown",
+    "t": "barna",
+    "pron": "BÅR-nå",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "How much is a ticket to _____?",
+    "t": "Mennyibe kerül egy jegy _____-ba/-be?",
+    "pron": "MEN-nyi-be KE-růl edj yedj _____ -bå/-be",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "One ticket to _____, please.",
+    "t": "Kérek egy jegyet _____-ba/-be.",
+    "pron": "KEY-rek edj yedj _____ -bå/-be",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where does this train/bus go?",
+    "t": "Hová megy ez a vonat/busz?",
+    "pron": "HO-va medj ez å VO-nåt/bous",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where is the train/bus to _____?",
+    "t": "Hol van a _____-ba/-be induló vonat/busz?",
+    "pron": "hol vån å _____ -bå/-be",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Does this train/bus stop in _____?",
+    "t": "Megáll ez a vonat/busz _____-ban/-ben?",
+    "pron": "MEG-al ez å VO-nåt/bous _____-bån/-ben",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "When does the train/bus for _____ leave?",
+    "t": "Mikor indul a vonat/busz _____-ba/-be/-ra/-re?",
+    "pron": "MI-kor IN-doul å VO-nåt/bous _____-bå/-be/-rå/-re",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "When will this train/bus arrive in _____?",
+    "t": "Mikor érkezik meg ez a vonat/busz _____-ba/-be?",
+    "pron": "MI-kor EYR-ke-zik meg ez å VO-nåt/bous _____-bå/-be",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "How do I get to _____?",
+    "t": "Hogy jutok el _____-ba/-be/-ra/-re/-hoz/-hez/-höz?",
+    "pron": "hodj YOU-tok el _____-bå/-be/-rå/-re/-hoz/-hez/-høz",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the train station?",
+    "t": "...a pályaudvarra/vasútállomásra?",
+    "pron": "å PA-yå-oud-vår-rå/VÅ-shoot-al-lo-mash-rå",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the bus station?",
+    "t": "...a buszpályaudvarra?",
+    "pron": "å bous-PA-yå-oud-vår-rå",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the airport?",
+    "t": "...a repülőtérre?",
+    "pron": "å RE-pů-lø̱-teyr-re",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...downtown?",
+    "t": "...a belvárosba?",
+    "pron": "å BEL-va-rosh-bå",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the youth hostel?",
+    "t": "...az ifjúsági szállóba?",
+    "pron": "åz IF-yoo-sha-gi SAL-lo-bå",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the _____ hotel?",
+    "t": "...a _____ szállodába?",
+    "pron": "å _____ SAL-lo-da-bå",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the American/Canadian/Australian/British consulate?",
+    "t": "...az amerikai/kanadai/ausztrál/brit nagykövetségre?",
+    "pron": "åz Å-me-ri-kå-i/KÅ-nå-då-i/Å-oust-ral/brit NÅDJ-køv-et-sheyg-re",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Where are there a lot of...",
+    "t": "Merre van sok...",
+    "pron": "MER-re vån shok",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...hotels?",
+    "t": "...hotel?",
+    "pron": "HO-tel",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...restaurants?",
+    "t": "...étterem?",
+    "pron": "EYT-ter-em",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...bars?",
+    "t": "...bár?",
+    "pron": "“bar”",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...sites to see?",
+    "t": "...látnivaló?",
+    "pron": "LAT-ni-vå-loa",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Can you show me on the map?",
+    "t": "Megmutatnád a térképen?",
+    "pron": "MEG-mou-tåt-nad å TEYR-key-pen",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "street",
+    "t": "utca",
+    "pron": "OUT-tså",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn left.",
+    "t": "Fordulj balra.",
+    "pron": "FOR-doulʸ BÅL-rå",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn right.",
+    "t": "Fordulj jobbra.",
+    "pron": "FOR-doulʸ YOB-brå",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "left",
+    "t": "bal",
+    "pron": "bål",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "right",
+    "t": "jobb",
+    "pron": "yob",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "straight ahead",
+    "t": "egyenesen",
+    "pron": "E-dje-ne-shen",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "towards the _____",
+    "t": "_____ felé",
+    "pron": "FE-ley",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "past the _____",
+    "t": "_____-on túl",
+    "pron": "on tool",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "before the _____",
+    "t": "a(z) _____ előtt",
+    "pron": "å(z) _____ EL-ø̱t",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Watch for the _____.",
+    "t": "Figyelj a _____-ra/-re.",
+    "pron": "FI-djelʸ å _____-rå/-re",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "intersection",
+    "t": "kereszteződés",
+    "pron": "KE-res-tez-ø̱-deysh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "north",
+    "t": "észak",
+    "pron": "EY-såk",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "south",
+    "t": "dél",
+    "pron": "deyl",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "east",
+    "t": "kelet",
+    "pron": "KE-let",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "west",
+    "t": "nyugat",
+    "pron": "NYOU-gåt",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "uphill",
+    "t": "emelkedő",
+    "pron": "E-mel-ke-dø̱",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "downhill",
+    "t": "lejtő",
+    "pron": "LEY-tø̱",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Taxi!",
+    "t": "Taxi!",
+    "pron": "“taxi”",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me to _____, please.",
+    "t": "Vigyen kérem a _____-ra/-re.",
+    "pron": "VI-djen KEY-rem å _____-rå/-re",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "How much does it cost to get to _____?",
+    "t": "Mennyibe kerül eljutni _____-ba/-be?",
+    "pron": "MEN-nyi-be KE-růl EL-yout-ni",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me there, please.",
+    "t": "Vigyen oda, kérem.",
+    "pron": "VI-djen O-då, KEY-rem",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Do you have any rooms available?",
+    "t": "Van szabad szobájuk?",
+    "pron": "vån SÅ-båd SO-ba-youk",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "How much is a room for one person/two people?",
+    "t": "Mennyibe kerül egy szoba egy személyre/két személyre?",
+    "pron": "MEN-nyi-be KE-růl edj SO-bå edj SE-mey-re/keyt SE-mey-re",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Does the room come with...",
+    "t": "Jár a szobához...",
+    "pron": "YAR å SO-ba-hoz",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bedsheets?",
+    "t": "...lepedő?",
+    "pron": "LE-pe-dø̱",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a bathroom?",
+    "t": "...fürdőszoba?",
+    "pron": "FŮR-dø̱-so-bå",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a telephone?",
+    "t": "...telefon?",
+    "pron": "TE-le-fon",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a TV?",
+    "t": "...TV?",
+    "pron": "TEY-vey",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "May I see the room first?",
+    "t": "Előbb megnézhetem a szobát?",
+    "pron": "E-lø̱b MEG-neyz-he-tem å SO-bat",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have anything quieter?",
+    "t": "Van valami csendesebb?",
+    "pron": "vån VÅ-lå-mi CHEN-de-sheb",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bigger?",
+    "t": "...nagyobb?",
+    "pron": "NÅDJ-ob",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cleaner?",
+    "t": "...tisztább?",
+    "pron": "TIS-tab",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cheaper?",
+    "t": "...olcsóbb?",
+    "pron": "OL-choab",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "Rendben, kiveszem.",
+    "pron": "REND-ben, KI-ve-sem",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I will stay for _____ night(s).",
+    "t": "_____ éjszakát maradok.",
+    "pron": "EY-så-kat MÅ-rå-dok",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you suggest another hotel?",
+    "t": "Tudna javasolni egy másik hotelt?",
+    "pron": "TOUD-nå YÅ-vå-shol-ni edj MA-shik HO-telt",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have a safe?",
+    "t": "Van széfjük?",
+    "pron": "vån SEYF-yůk",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...lockers?",
+    "t": "...zárható szekrényük?",
+    "pron": "ZAR-hå-toa SE-krey-nyůk",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Is breakfast/supper included?",
+    "t": "Tartalmazza az ár a reggelit/vacsorát?",
+    "pron": "TÅR-tål-måz-zå åz ar å REG-ge-lit/VÅ-cho-rat",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "What time is breakfast/supper?",
+    "t": "Mikor van reggeli/vacsora?",
+    "pron": "MI-kor vån REG-ge-li/VÅ-cho-rå",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Please clean my room.",
+    "t": "Takarítást kérek.",
+    "pron": "TÅ-kå-ree-tasht KEY-rek",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you wake me at _____?",
+    "t": "Tudna _____-kor ébreszteni?",
+    "pron": "TOUD-nå _____-kor EY-bre-ste-ni",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I want to check out.",
+    "t": "Kijelentkeznék.",
+    "pron": "KI-ye-lent-kez-neyk",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you accept American/Australian/Canadian dollars?",
+    "t": "Elfogadnak amerikai/ausztrál/kanadai dollárt?",
+    "pron": "EL-fo-gåd-nåk Å-me-ri-kå-i/Å-oust-ral/KÅ-nå-då-i DOL-lart",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept British pounds?",
+    "t": "Elfogadnak angol fontot?",
+    "pron": "EL-fo-gåd-nåk ÅN-gol FONT-ot",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept euros?",
+    "t": "Elfogadnak eurót?",
+    "pron": "EL-fo-gåd-nåk YOU-rot",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept credit cards?",
+    "t": "Elfogadnak hitelkártyát?",
+    "pron": "EL-fo-gåd-nåk HI-tel-kart-yat",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change money for me?",
+    "t": "Válthatok Önnél pénzt?",
+    "pron": "VALT-hå-tok ØN-neyl peynzt",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get money changed?",
+    "t": "Hol válthatok pénzt?",
+    "pron": "hol VALT-hå-tok peynzt",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change a traveler's check for me?",
+    "t": "Be tudna váltani utazási csekket a számomra?",
+    "pron": "be TOUD-nå VALT-å-ni OU-tå-za-shi CHEK-ket å SA-mom-rå",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get a traveler's check changed?",
+    "t": "Hol tudok beváltani utazási csekket?",
+    "pron": "hol TOU-dok BE-valt-å-ni OU-tå-za-shi CHEK-ket",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "What is the exchange rate?",
+    "t": "Mi az árfolyam?",
+    "pron": "mi åz AR-fo-yåm",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where is an automatic teller machine (ATM)?",
+    "t": "Hol van bankautomata (ATM)?",
+    "pron": "hol vån BÅNK-å-ou-to-må-tå (AAH-teeh-em)",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "A table for one person/two people, please.",
+    "t": "Egy ember/két ember számára kérek asztalt.",
+    "pron": "edj EM-ber/keyt EM-ber SA-ma-rå KEY-rek ÅS-tålt",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I see the menu, please?",
+    "t": "Megnézhetném a menüt, kérem?",
+    "pron": "MEG-neyz-het-neym å ME-nůt, KEY-rem",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look in the kitchen?",
+    "t": "Benézhetek a konyhába?",
+    "pron": "BE-neyz-he-tek å KONʸ-ha-bå",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a house specialty?",
+    "t": "Van házi specialitásuk?",
+    "pron": "vån HA-zi SPE-tsi-al-i-ta-shouk",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a local specialty?",
+    "t": "Van helyi specialitásuk?",
+    "pron": "vån HEY-i SPE-tsi-al-i-ta-shouk",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I'm a vegetarian.",
+    "t": "Vegetárius/vegetáriánus vagyok.",
+    "pron": "VE-ge-tar-i-oush/VE-ge-tar-i-a-noush",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat pork.",
+    "t": "Nem eszem disznóhúst.",
+    "pron": "nem E-sem DIS-noa-hoosht",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat beef.",
+    "t": "Nem eszem marhahúst.",
+    "pron": "nem E-sem MÅR-hå-hoosht",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I only eat kosher food.",
+    "t": "Csak kóser ételt eszem.",
+    "pron": "chåk KO-sher EY-telt E-sem",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can you make it \"lite\", please?",
+    "t": "El tudja készíteni \"könnyűnek\"? (kevesebb olajjal/vajjal/zsírral)",
+    "pron": "el TOUD-yå KEY-see-te-ni KØN-nyů̱-nek (KE-ve-sheb- O-låy-yål/VÅY-yål/ZHEER-rål)",
+    "note": "less oil/butter/lard",
+    "section": "Eating"
+   },
+   {
+    "en": "fixed-price meal",
+    "t": "kötöttáras/fix áras fogás",
+    "pron": "KØ-tøt-ta-råsh/fiks A-rås FO-gash",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "à la carte",
+    "t": "à la carte",
+    "pron": "a la kart",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "breakfast",
+    "t": "reggeli",
+    "pron": "REG-ge-li",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "lunch",
+    "t": "ebéd",
+    "pron": "E-beyd",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": "uzsonna",
+    "pron": "OU-zhon-nå",
+    "note": "meal",
+    "section": "Eating"
+   },
+   {
+    "en": "supper",
+    "t": "vacsora",
+    "pron": "VÅ-cho-rå",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want _____.",
+    "t": "Kérek _____-t.",
+    "pron": "KEY-rek _____ -t",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want a dish containing _____.",
+    "t": "Egy olyan fogást kérek, amiben van _____.",
+    "pron": "edj O-yån FO-gasht KEY-rek, Å-mi-ben vån _____",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "chicken",
+    "t": "csirkehús",
+    "pron": "CHIR-ke-hoosh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beef",
+    "t": "marhahús",
+    "pron": "MÅR-hå-hoosh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "fish",
+    "t": "hal",
+    "pron": "hål",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "ham",
+    "t": "sonka",
+    "pron": "SHON-kå",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "sausage",
+    "t": "virsli/kolbász",
+    "pron": "VIRSH-li/KOL-bas",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "cheese",
+    "t": "sajt",
+    "pron": "shåyt",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "eggs",
+    "t": "tojás",
+    "pron": "TO-yash",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salad",
+    "t": "saláta",
+    "pron": "SHÅ-la-tå",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) vegetables",
+    "t": "(friss) zöldség",
+    "pron": "frish ZØLD-sheyg",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) fruit",
+    "t": "(friss) gyümölcs",
+    "pron": "frish DJŮ-mølch",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "bread",
+    "t": "kenyér",
+    "pron": "KEN-yeyr",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "toast",
+    "t": "pirítós",
+    "pron": "PI-ree-toash",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "noodles",
+    "t": "galuska/nudli",
+    "pron": "GÅ-loush-kå/NOUD-li",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "rice",
+    "t": "rizs",
+    "pron": "reezh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beans",
+    "t": "bab",
+    "pron": "båb",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a glass of _____?",
+    "t": "Kaphatok egy pohár _____-t?",
+    "pron": "KÅP-hå-tok edj PO-har",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a cup of _____?",
+    "t": "Kaphatok egy csésze _____-t?",
+    "pron": "KÅP-hå-tok edj CHEY-se",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a bottle of _____?",
+    "t": "Kaphatok egy üveg _____-t?",
+    "pron": "KÅP-hå-tok edj Ů-veg",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "coffee",
+    "t": "kávé",
+    "pron": "KA-vey",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": "tea",
+    "pron": "TE-å",
+    "note": "drink",
+    "section": "Eating"
+   },
+   {
+    "en": "juice",
+    "t": "gyümölcslé",
+    "pron": "DJŮ-mølch-ley",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(bubbly) water",
+    "t": "(szénsavas/buborékos) víz",
+    "pron": "(SEYN-shå-våsh/BOU-bo-rey-kosh) veez",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "water",
+    "t": "víz",
+    "pron": "veez",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beer",
+    "t": "sör",
+    "pron": "shør",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "red/white wine",
+    "t": "vörös/fehér bor",
+    "pron": "VØ-røsh/FE-heyr bor",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have some _____?",
+    "t": "Kaphatok egy kevés _____-t?",
+    "pron": "KÅP-hå-tok edj KE-veysh _____ -t",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salt",
+    "t": "só",
+    "pron": "shoa",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "black pepper",
+    "t": "feketebors",
+    "pron": "FE-ke-te-borsh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "butter",
+    "t": "vaj",
+    "pron": "våy",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Excuse me, waiter?",
+    "t": "Pincér, kérem!",
+    "pron": "PIN-tseyr, KEY-rem",
+    "note": "getting attention of server",
+    "section": "Eating"
+   },
+   {
+    "en": "I'm finished.",
+    "t": "Végeztem.",
+    "pron": "VEY-gez-tem",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "It was delicious.",
+    "t": "Nagyon finom volt.",
+    "pron": "NÅ-djon FI-nom volt",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Please clear the plates.",
+    "t": "Kérem, törölje el a tányérokat.",
+    "pron": "KEY-rem TØR-øl-ye el å TA-nyeyr-o-kåt",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "The check, please.",
+    "t": "A számlát kérem.",
+    "pron": "å SAM-lat, KEY-rem",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Do you serve alcohol?",
+    "t": "Felszolgálnak alkoholt?",
+    "pron": "FEL-sol-gal-nåk ÅL-ko-holt",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Is there table service?",
+    "t": "Biztosítanak evőeszközöket?",
+    "pron": "BIZ-to-shee-tå-nåk EV-ø̱-es-kø-zø-ket",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A beer/two beers, please.",
+    "t": "Egy sört/két sört kérek.",
+    "pron": "edj shørt/keyt shørt, KEY-rek",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A glass of red/white wine, please.",
+    "t": "Egy pohár vörös/fehér bort kérek.",
+    "pron": "edj PO-har VØ-røsh/FE-heyr bort, KEY-rek",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A pint, please.",
+    "t": "Egy korsóval kérek.",
+    "pron": "edj KOR-shoa-vål, KEY-rek",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A bottle, please.",
+    "t": "Egy üveggel kérek.",
+    "pron": "edj Ů-veg-gel, KEY-rek",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "whiskey",
+    "t": "whiskey",
+    "pron": "VI-skee",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "vodka",
+    "t": "vodka",
+    "pron": "VOD-kå",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "rum",
+    "t": "rum",
+    "pron": "rom",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "water",
+    "t": "víz",
+    "pron": "veez",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "soda",
+    "t": "szóda",
+    "pron": "SOA-då",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "tonic water",
+    "t": "tonik",
+    "pron": "TO-nik",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "orange juice",
+    "t": "narancslé",
+    "pron": "NÅ-rånch-ley",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Coke",
+    "t": "kóla",
+    "pron": "KO-la",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have any bar snacks?",
+    "t": "Van valami ropogtatnivalójuk?",
+    "pron": "vån VÅ-lå-mi RO-pog-tåt-ni-vål-oa-youk",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "One more, please.",
+    "t": "Még egyet kérek.",
+    "pron": "meyg E-djet, KEY-rek",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Another round, please.",
+    "t": "Még egy kört kérek.",
+    "pron": "meyg edj kørt, KEY-rek",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "When is closing time?",
+    "t": "Mikor zárnak?",
+    "pron": "MI-kor ZAR-nåk",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have this in my size?",
+    "t": "Van ez az én méretemben?",
+    "pron": "vån ez åz eyn MEY-re-tem-ben",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "How much is this?",
+    "t": "Mennyibe kerül (ez)?",
+    "pron": "MEN-nyi-be KE-růl (ez)",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "That's too expensive.",
+    "t": "Az túl drága.",
+    "pron": "åz tool DRA-gå",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "expensive",
+    "t": "drága",
+    "pron": "DRA-gå",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "cheap",
+    "t": "olcsó",
+    "pron": "OL-choa",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I can't afford it.",
+    "t": "Ezt nem engedhetem meg magamnak.",
+    "pron": "ezt nem EN-ged-he-tem meg MÅ-gåm-nåk",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I'm not interested.",
+    "t": "Nem érdekel.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I don't want it.",
+    "t": "Ez nem tetszik.",
+    "pron": "ez nem TET-sik",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "You're cheating me.",
+    "t": "Maga átver engem.",
+    "pron": "MÅ-gå AT-ver EN-gem",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I'm just looking/browsing.",
+    "t": "Csak nézelődöm.",
+    "pron": "chåk NE-ze-lø̱-døm",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "Rendben, elviszem.",
+    "pron": "REND-ben, EL-vis-em",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Can I have a bag?",
+    "t": "Kaphatok egy zacskót?",
+    "pron": "KÅP-hå-tok edj ZÅCH-koat",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Do you ship (overseas)?",
+    "t": "Vállalnak házhozszállítást (a tengerentúlra)?",
+    "pron": "VAL-lål-nåk HAZ-hozh-zal-lee-tasht (å TEN-ge-ren-tool-rå)",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I need ___",
+    "t": "___ van szükségem.",
+    "pron": "___ vån SŮK-shey-gem",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...toothpaste.",
+    "t": "Fogkrémre...",
+    "pron": "FOG-kreym-re",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a toothbrush.",
+    "t": "Fogkefére...",
+    "pron": "FOG-ke-fey-re",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...tampons.",
+    "t": "Tamponra...",
+    "pron": "TÅM-pon-rå",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...soap.",
+    "t": "Szappanra...",
+    "pron": "SÅP-pån-rå",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...shampoo.",
+    "t": "Samponra...",
+    "pron": "SHAM-pon-rå",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...pain reliever.",
+    "t": "Fájdalomcsillapítóra (például aszpirinre vagy ibuprofenre)...",
+    "pron": "FAY-då-lom-chil-lå-pee-toa-rå (PEL-da-oul ÅS-pi-rin-re vådj I-bou-pro-fen-re)",
+    "note": "e.g., aspirin or ibuprofen",
+    "section": "Shopping"
+   },
+   {
+    "en": "...cold medicine.",
+    "t": "Meghűlés/megfázás elleni gyógyszerre...",
+    "pron": "MEG-hů̱-leys/MEG-fa-zash EL-le-ni DJOADJ-ser-re",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...stomach medicine.",
+    "t": "Hasfogóra...",
+    "pron": "HÅSH-fo-goa-rå",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a razor.",
+    "t": "Borotvára...",
+    "pron": "BO-rot-va-rå",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an umbrella.",
+    "t": "Esernyőre...",
+    "pron": "E-sher-nyø̱-re",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...sunblock lotion.",
+    "t": "Erős naptejre...",
+    "pron": "E-rø̱sh NÅP-tey-re",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a postcard.",
+    "t": "Képeslapra...",
+    "pron": "KEY-pesh-låp-rå",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...postage stamps.",
+    "t": "Bélyegre...",
+    "pron": "BEY-⁽ʸ⁾eg-re",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...batteries.",
+    "t": "Elemre...",
+    "pron": "E-lem-re",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...writing paper.",
+    "t": "Üres papírra...",
+    "pron": "Ů-resh PÅ-peer-rå",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a pen.",
+    "t": "Tollra...",
+    "pron": "TOL-rå",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language books.",
+    "t": "Angol nyelvű könyvre...",
+    "pron": "ÅN-gol NYELV-ů̱ KØNʸ-vre",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language magazines.",
+    "t": "Angol nyelvű lapra/magazinra...",
+    "pron": "ÅN-gol NYELV-ů̱ LÅP-rå/MÅ-gå-zin-rå",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-language newspaper.",
+    "t": "Angol nyelvű újságra...",
+    "pron": "ÅN-gol NYELV-ů̱ OOY-shag-rå",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-Hungarian dictionary.",
+    "t": "Angol-magyar szótárra.",
+    "pron": "ÅN-gol/MÅ-djår SO-tar-rå",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I want to rent a car.",
+    "t": "Autót szeretnék bérelni.",
+    "pron": "Å-ou-toat SE-ret-neyk BEY-rel-ni",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Can I get insurance?",
+    "t": "Köthetek biztosítást?",
+    "pron": "KØT-he-tek BIZ-to-shee-tasht",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "STOP",
+    "t": "STOP",
+    "pron": null,
+    "note": "on a street sign",
+    "section": "Driving"
+   },
+   {
+    "en": "one way",
+    "t": "egyirányú",
+    "pron": "E-dji-ra-nyoo",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "yield",
+    "t": "elsőbbségadás kötelező",
+    "pron": "EL-shø̱b-shey-gå-dash KØ-te-le-zø̱",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "no parking",
+    "t": "megállni tilos",
+    "pron": "ME-gal-ni TI-losh",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "speed limit",
+    "t": "sebességkorlátozás",
+    "pron": "SHE-besh-sheyg-kor-la-to-zash",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "gas (petrol) station",
+    "t": "benzinkút",
+    "pron": "BEN-zin-koot",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "petrol",
+    "t": "benzin",
+    "pron": "BEN-zin",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "diesel",
+    "t": "gázolaj/dízel",
+    "pron": "GAZ-o-lay/DEE-zel",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "I haven't done anything wrong.",
+    "t": "Nem csináltam semmi rosszat.",
+    "pron": "nem CHIN-al-tåm SHEM-mi RO-såt",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "It was a misunderstanding.",
+    "t": "Félreértés volt.",
+    "pron": "FEYL-re-eyr-teysh volt",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Where are you taking me?",
+    "t": "Hova visz engem?",
+    "pron": "HO-vå vis EN-gem",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Am I under arrest?",
+    "t": "Le vagyok tartóztatva?",
+    "pron": "le VÅ-djok TÅR-toaz-tåt-vå",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I am an American/Australian/British/Canadian citizen.",
+    "t": "Amerikai/ausztrál/brit/kanadai állampolgár vagyok.",
+    "pron": "Å-me-ri-kå-i/Å-oust-ral/brit/KÅ-nå-då-i AL-låm-pol-gar VÅ-djok",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to the American/Australian/British/Canadian embassy/consulate.",
+    "t": "Az amerikai/ausztrál/brit/kanadai követséggel akarok beszélni.",
+    "pron": "åz Å-me-ri-kå-i/Å-oust-ral/brit/KÅ-nå-då-i KØ-vet-shey-gel Å-kå-rok BE-seyl-ni",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to a lawyer.",
+    "t": "Ügyvéddel akarok beszélni.",
+    "pron": "ŮDJ-veyd-del Å-kå-rok BE-seyl-ni",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Can I just pay a fine now?",
+    "t": "Nem lehetne csak büntetést fizetni?",
+    "pron": "nem LE-het-ne chåk BŮN-te-teysht FI-zet-ni",
+    "note": null,
+    "section": "Authority"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

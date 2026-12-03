@@ -1,0 +1,850 @@
+{
+ "id": "tk",
+ "name": "Turkmen",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "tk",
+ "countries": [
+  {
+   "name": "Turkmenistan",
+   "iso2": "TM",
+   "share": 70,
+   "cldrStatus": "official",
+   "url": "https://en.wikivoyage.org/wiki/Turkmenistan",
+   "rev": 5443834,
+   "respect": [
+    "Apart from the police, Turkmens in general are friendly and hospitable, sometimes even to a fault.",
+    "Saving face is an important cornerstone of Turkmen culture, so try to be prudent and careful with what you say; Turkmens are sensitive to being beckoned directly.",
+    "Although the country may have wonderful photo opportunities, do not photograph or record people without their permission.",
+    "Although Turkmenistan is a Muslim (but secular) country, most people hold secular, liberal views (but this does not apply to tolerance of LGBT people and freedom of speech outside the family). They are not as devout as their neighbors, for example. Alcohol consumption is normal for most men.",
+    "Turkmens, as a rule, do not participate in public displays of affection, as this is considered disrespectful. Holding hands and hugging in public is also tacitly prohibited.",
+    "For your own safety, it is strongly advised that you refrain from discussing politics and anything negative about the country.",
+    "The Turkmen government — in particular its leaders Serdar Berdimuhamedow and Gurbanguly Berdimuhamedow — are, at least publicly, very highly revered in Turkmen culture. Any form of disrespect — such as criticisms or insults — towards them and the government is taken very seriously and is severely punished. Keep your personal views about them to yourself.",
+    "Turkmens, in general, are remarkably sensitive to negative comments and views about their country. Insulting or negative comments about the country or locals may culminate in arguments.",
+    "When entering someone's home, always take off your shoes. Not doing so is considered impolite.",
+    "Never show up to someone's home empty handed. A small gift would suffice. Very expensive gifts will be viewed with suspicion.",
+    "When visiting someone's house you will usually be offered bread. Be sure to use both of your hands to eat it. Refusing this would reflect poorly on your hosts.",
+    "Turkmens (especially women) are incredibly superstitious. Whistling is unacceptable in every Turkmen house. It is commonly believed that whistling will make the owner of the house poor. Turkmens on certain days do not wash, do not cut their nails, do not clean, and abstain from multiple other seemingly common actions, and expect the same from guests. For example, standing right on the doorstep or cleaning the house after dark is considered a bad act."
+   ],
+   "talk": [
+    "The official language of the country is Turkmen. Turkmen is closely related to Azerbaijani and Turkish, sharing varying degrees of mutual intelligibility with each of those languages. If you're a native speaker of one of those languages or know enough to communicate in either, picking up Turkmen should be easy.",
+    "Russian is widely spoken in Turkmenistan due to its history as part of the Soviet Union. Turkmen state press and websites regularly publish material in Russian.",
+    "Uzbek is widely understood in Turkmenistan, due to both languages sharing common Turkic traits. Ethnic Russians and Uzbeks each number about a quarter of a million, and most of those are native speakers of Russian or Uzbek.",
+    "Kazakh is also understood in the country (because of Turkic traits), but to a much more limited extent.",
+    "English is not widely understood in Turkmenistan, even though it is increasingly becoming a popular foreign language. Thus, it's recommended to have some solid Russian or Turkmen skills should you choose to travel independently."
+   ]
+  },
+  {
+   "name": "Afghanistan",
+   "iso2": "AF",
+   "share": 1.7,
+   "cldrStatus": "official_regional",
+   "url": "https://en.wikivoyage.org/wiki/Afghanistan",
+   "rev": 5425291,
+   "respect": [
+    "Despite all that they have been through since 1979, Afghans in general are welcoming and hospitable to foreign visitors. Hospitality is a cornerstone of Afghan culture, and it is very likely that you'll be treated as a celebrity by the locals.",
+    "With the regime change in 2021, a large proportion of the population, especially women, are very afraid of what will be in the future. Those who worked for the government, for foreign organisations, for human rights or for the media, or held any high profile positions may be afraid for their lives. Tread extremely lightly.",
+    "If invited to an Afghan home, expect to be offered the best of everything there is. You will often be showered with tea, sweets, snacks, and gifts when entering someone's home. Don't refuse any of these as it can leave a bad impression on your hosts. You'll often be encouraged by your hosts to take second helpings ad infinitum. If so, take it as a form of respect as it may leave a good impression on your hosts. Cleaning your plate will invite more to be served, while leaving too much may be a sign you didn't care for it. Aim for leaving just a little, announcing you're full, and heavily praising the food.",
+    "Honor and shame, otherwise known as \"saving face\" in other countries, are very important in Afghan culture. No matter how genuine your intentions may be, avoid criticising people in the open and do not make someone feel uncomfortable with your questioning. Be mindful that your actions will be reflected on your counterparts (e.g. Business partners, family members); doing anything perceived as \"shameful\" by Afghans will cause others to view them in a negative way. Be mindful of this and behave accordingly.",
+    "The pace of life in Afghanistan is quite slow. Building relationships and getting things done require you to demonstrate sincere interest as Afghans try to do things in a measured, careful manner. Losing your temper is seen as disrespectful, and it can quickly make people feel uncomfortable.",
+    "As in any other Islamic country, people place a high value on personal privacy. Although Afghanistan may have wonderful photo opportunities, do not photograph or record people without their permission, especially women. Also, taking photographs of anything of strategic importance may be met with suspicion.",
+    "Be sensitive to the country's current situation. Many Afghans have endured a lot due to years of conflict and warfare. Offer sympathy and respect when the opportunity arises.",
+    "Ramadan is the 9th and holiest month in the Islamic calendar and lasts 29–30 days. Muslims fast every day for its duration and most restaurants will be closed until the fast breaks at dusk. Nothing (including water and cigarettes) is supposed to pass through the lips from dawn to sunset. Non-Muslims are exempt from this, but should still refrain from eating or drinking in public as this is considered very impolite. Working hours are decreased as well in the corporate world. Exact dates of Ramadan depend on local astronomical observations and may vary somewhat from country to country. Ramadan concludes with the festival of Eid al-Fitr, which may last several days, usually three in most countries.",
+    "18 February – 19 March 2026 (1447 AH)",
+    "8 February – 8 March 2027 (1448 AH)",
+    "28 January – 25 February 2028 (1449 AH)",
+    "16 January – 12 February 2029 (1450 AH)",
+    "If you're planning to travel to Afghanistan during Ramadan, consider reading Travelling during Ramadan.",
+    "Remember to remove your shoes when entering a religious building.",
+    "Dress modestly and appropriately; not doing so is considered disrespectful.",
+    "If at all possible, try not to schedule meetings during Ramadan. The workday is shortened, and since Muslims fast, they will not be able to offer you tea, which is a sign of hospitality. Meetings are also not scheduled during prayers. Also refer to travelling during Ramadan.",
+    "Mosques are generally off-limits to non-Muslims so it is always better to inquire with someone before entering.",
+    "Do not discuss the Taliban — Some support them and others may not dare to criticize them. Any such discussion will put the local in a very awkward situation.",
+    "Be careful when discussing Pakistan — The two countries have had a very hostile relationship, while people from the neighboring regions may have strong ties across the border. As of Apr 2026, the two countries are fighting a war.",
+    "Be careful when discussing the foreign efforts during the former regime — Many Afghans feel that the US military did more harm than good, or betrayed Afghanistan by withdrawing. Any such discussions may also risk being interpreted as criticizing the Taliban regime, see above.",
+    "Family — Many Afghan people have either been separated from their families, have lost family members to conflict, or fear that they might be put into danger if they're spoken about. As a general rule, don't discuss someone's family unless you know the person well.",
+    "Religion — Afghanistan has some very harsh blasphemy laws. You can very easily elicit strong responses by speaking negatively about religion, especially from an agnostic point of view. Also, don't assume that every Afghan is a hard-line Muslim; secular viewpoints are common. On the other hand, hijabs or burqas are traditional clothing in some regions. Someone's preferred style of dress might not reflect their private views."
+   ],
+   "talk": [
+    "The official languages of Afghanistan are Dari (an Afghan dialect of Persian), which serves as the country's lingua franca, and Pashto, spoken by the largest and most influential ethnic group, the Pashtuns. According to the CIA World Factbook, 78% of Afghans speak Dari, and 50% speak Pashto. Many Afghans are bilingual in those two languages.",
+    "You're more likely to find a Pashto speaker in areas close to the border with Pakistan than anywhere else. There are also some speakers of Urdu along that border and of Persian along the border with Iran.",
+    "As Afghanistan is a diverse, multi-ethnic country, hundreds of languages are spoken throughout. Some of the most commonly spoken minority languages include Uzbek, Turkmen, Pashayi, Baloch, and Nuristani.",
+    "Although English is taught from the fourth grade, very few Afghans speak English. According to the CIA World Factbook, less than 5% of all Afghans speak English. You're likely to find an English speaker in the capital city, Kabul. A solid knowledge of Dari and Pashto is essential for the daring, independent traveller.",
+    "Thanks to the influence of Indian cinema and cordial relations between the central government and India, a sizeable number of people can speak and understand Hindi. Approximately 2% of all Afghans speak Urdu. You're likely to find speakers in Kabul.",
+    "The literacy rate in Afghanistan is low."
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Turkmen phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Turkmen_phrasebook",
+  "rev": 4991672,
+  "pronunciation": [
+   "Turkmen is primarily written using the Latin alphabet in Turkmenistan.",
+   "A a: like father (IPA: a)",
+   "Ä ä: like hair (IPA: æː)",
+   "E e: like bed (IPA: ɛ)",
+   "I i: like sick (IPA: ɪ)",
+   "O o: like toe (IPA: o)",
+   "Ö ö: like bird (IPA: œ)",
+   "U u: like wood (IPA: ʊ)",
+   "Y y: like roses (IPA: ɯ)",
+   "Ü ü: pronounced as in German, make a sound like \"ee\", but round your lips like you are going to say \"oo\" (IPA: ʏ)",
+   "B b: like boat",
+   "D d: like dog",
+   "J j: like jolt",
+   "Z z: like then",
+   "F f: like follow",
+   "G g: like ago",
+   "H h: like hallow",
+   "Ý ý: like yellow",
+   "K k: like court",
+   "L l: like late",
+   "M m: like mango",
+   "N n: like narrow",
+   "Ň ň: like singer",
+   "P p: like parrot",
+   "Q q: like quail",
+   "R r: like rail",
+   "Ş ş: like shoe",
+   "T t: like table",
+   "Ç ç: like chat",
+   "S s: like think",
+   "W w: like vile"
+  ],
+  "register": [],
+  "phrases": [
+   {
+    "en": "Hello.",
+    "t": "Salam.",
+    "pron": "sah-lam",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": ". ()",
+    "pron": null,
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "Nähilisiň?",
+    "pron": "Nae-hee-lee-seeng?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Fine, thank you.",
+    "t": ".",
+    "pron": "yaxshi, sagh bol",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "Adyň näme?",
+    "pron": "Ah-duhng-nae-meh?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "My name is ______.",
+    "t": "Meniň adym ______.",
+    "pron": "Meh-ning-ah-duhm _____ .",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Nice to meet you.",
+    "t": "Tanşanyma örän şat.",
+    "pron": "tanshanyma őrän shat",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please.",
+    "t": "Baş.",
+    "pron": "ba-sh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you.",
+    "t": "Sag boluň.",
+    "pron": "sahg-bol-ung",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "You're welcome.",
+    "t": ". ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes.",
+    "t": "Hawa.",
+    "pron": "Ho-wa",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No.",
+    "t": "Yok.",
+    "pron": "*deep o as in Egg yolk",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me. Bagyşlaň",
+    "t": ". ()",
+    "pron": null,
+    "note": "getting attention",
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": ". ()",
+    "pron": null,
+    "note": "begging pardon",
+    "section": "Basics"
+   },
+   {
+    "en": "I'm sorry.",
+    "t": ". ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "Sag boluň.",
+    "pron": "sahg-bohl-ung",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye Görüşýänçäk",
+    "t": ". ()",
+    "pron": null,
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "I don't speak Turkmen.",
+    "t": "Men türkmençe geplemeýärin",
+    "pron": "men-toork-men-che-gap-ley-mayah-rin",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak English?",
+    "t": "Siz iňlisçe gepleýärsiňizmi??",
+    "pron": "siz-ing-lis-che-gap-ley-ahr-ing-izmi ?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Is there someone here who speaks English?",
+    "t": "Bärde iñlisçe gürläp bilýän kimdir biri barmy?",
+    "pron": "?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Help!",
+    "t": "kömek ediň!",
+    "pron": "!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Look out!",
+    "t": "!",
+    "pron": "!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning.",
+    "t": "ertiriňiz haýyrly bolsun.",
+    "pron": "er-ti-ring-iz-hay-uhr-luh-bol-sun",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good evening.",
+    "t": "agşamyňyz haýyrly bolsun.",
+    "pron": "ahg-sham-uhng-uhz-hay-uhr-luh-bol-sun",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night.",
+    "t": "gijäňiz rahat bolsun.",
+    "pron": "gee-jahng-iz-rah-hat-bol-sun",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night",
+    "t": ". ()",
+    "pron": null,
+    "note": "to sleep",
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand.",
+    "t": "Men Düshümedim.",
+    "pron": "men-du-shu-me-dim'",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where is the toilet?",
+    "t": "?",
+    "pron": "?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where are you from?",
+    "t": "Siz nireli:&:siz nireden",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "0",
+    "t": "nol",
+    "pron": "nohl",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1",
+    "t": "bir",
+    "pron": "beer",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2",
+    "t": "iki",
+    "pron": "ee-kee",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "3",
+    "t": "üç",
+    "pron": "uech",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "4",
+    "t": "dört",
+    "pron": "doert",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "5",
+    "t": "baş",
+    "pron": "bash",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "6",
+    "t": "alty",
+    "pron": "ahl-tuh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "7",
+    "t": "ýedi",
+    "pron": "yeh-dee",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "8",
+    "t": "sekiz",
+    "pron": "theh-kidh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "9",
+    "t": "dokuz",
+    "pron": "doh-kudh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10",
+    "t": "on",
+    "pron": "on",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "11",
+    "t": "on bir",
+    "pron": "on-beer",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "12",
+    "t": "on iki",
+    "pron": "on-ee-kee",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "13",
+    "t": "on üç",
+    "pron": "on-uech",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "14",
+    "t": "on dört",
+    "pron": "on-doert",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "15",
+    "t": "on baş",
+    "pron": "on-bash",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "16",
+    "t": "on alty",
+    "pron": "on-ahl-tuh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "17",
+    "t": "on ýedi",
+    "pron": "on-yeh-dee",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "18",
+    "t": "on sekiz",
+    "pron": "on-theh-kidh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "19",
+    "t": "on dokuz",
+    "pron": "on-doh-kudh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "20",
+    "t": "ýigrimi",
+    "pron": "yee-gree-mee",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "21",
+    "t": "ýigrimi bir",
+    "pron": "yee-gree-mee-beer",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "22",
+    "t": "ýigrimi iki",
+    "pron": "yee-gree-mee-ee-kee",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "23",
+    "t": "ýigrimi üç",
+    "pron": "yee-gree-mee-uech",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "30",
+    "t": "otuz",
+    "pron": "oh-toodh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "40",
+    "t": "kyrk",
+    "pron": "kuhrk",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "50",
+    "t": "elli",
+    "pron": "elli",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "60",
+    "t": "altmyş",
+    "pron": "ahlt-muhsh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "70",
+    "t": "ýetmiş",
+    "pron": "yet-mish",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "80",
+    "t": "segsen",
+    "pron": "theg-then",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "90",
+    "t": "dogsan",
+    "pron": "dok-than",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100",
+    "t": "ýüz",
+    "pron": "yuedh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "101",
+    "t": "ýüz bir",
+    "pron": "yuedh-beer",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "200",
+    "t": "iki ýüz",
+    "pron": "ee-kee-yuedh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "300",
+    "t": "üç ýüz",
+    "pron": "uech-yuedh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "400",
+    "t": "dört ýüz",
+    "pron": "doert-yuedh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "500",
+    "t": "baş ýüz",
+    "pron": "bash-yuedh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "600",
+    "t": "alty ýüz",
+    "pron": "ahl-tuh-yuedh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "700",
+    "t": "ýedi ýüz",
+    "pron": "yeh-dee-yuedh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "800",
+    "t": "sekiz ýüz",
+    "pron": "theh-kidh-yuedh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "900",
+    "t": "dokuz ýüz",
+    "pron": "doh-kudh-yuedh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1000",
+    "t": "müň",
+    "pron": "mueng",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2000",
+    "t": "iki müň",
+    "pron": "ee-kee-mueng",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000",
+    "t": "bir million",
+    "pron": "beer-milyon",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000,000",
+    "t": "bir milyar",
+    "pron": "beer-milyar",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "Monday",
+    "t": "Duşenbe",
+    "pron": null,
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "Tuesday",
+    "t": "Sişenbe",
+    "pron": null,
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "Wednesday",
+    "t": "Çarşenbe",
+    "pron": null,
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "Thursday",
+    "t": "Penşenbe",
+    "pron": null,
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "Friday",
+    "t": "Anna",
+    "pron": null,
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "Saturday",
+    "t": "Şenbe",
+    "pron": null,
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "Sunday",
+    "t": "Ýekşenbe",
+    "pron": null,
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "January",
+    "t": "Ýanwar",
+    "pron": "yan-var",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "February",
+    "t": "Fewral",
+    "pron": "fev-ral",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "March",
+    "t": "Mart",
+    "pron": "mah-rt",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "April",
+    "t": "Aprel",
+    "pron": "ah-preel",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "May",
+    "t": "Maý",
+    "pron": "mai",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "June",
+    "t": "Iýun",
+    "pron": "ee-yoon",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "July",
+    "t": "Iýul",
+    "pron": "ee-yool",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "August",
+    "t": "Awgust",
+    "pron": "av-goost",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "September",
+    "t": "Sentýabr",
+    "pron": "sent-yah-br",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "October",
+    "t": "Oktýabr",
+    "pron": "ohkt-yah-br",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "November",
+    "t": "Noýabr",
+    "pron": "noh-yah-br",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "December",
+    "t": "Dekabr",
+    "pron": "deh-kah-br",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "black",
+    "t": "gara",
+    "pron": "gah-rah",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "blue",
+    "t": "gök",
+    "pron": "go-yuk",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "brown",
+    "t": "goňur",
+    "pron": "gong-oor",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "gray",
+    "t": "çal",
+    "pron": "chal",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "green",
+    "t": "ýaşyl",
+    "pron": "yah-shul",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "orange",
+    "t": "narynç",
+    "pron": "nah-ruhn-ch",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "pink",
+    "t": "gülgün",
+    "pron": "gool-goon",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "purple",
+    "t": "benewşe",
+    "pron": "beh-neh-she",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "red",
+    "t": "gyzyl",
+    "pron": "guh-zuhl",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "white",
+    "t": "ak",
+    "pron": "ahk",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "yellow",
+    "t": "sary",
+    "pron": "sah-ruh",
+    "note": null,
+    "section": "Colors"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

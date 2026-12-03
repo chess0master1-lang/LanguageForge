@@ -1,0 +1,42 @@
+// Culture/register brief: writes <dir>/CULTURE.md for an authoring agent, from data/culture/<id>.json (licensed
+// Wikivoyage text) and attested sentences of the course. The agent writes <dir>/culture.json; the gate is
+// scripts/curriculum/culture_attest.mjs. Usage: node scripts/curriculum/culture_brief.mjs <id> <dir>
+import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
+globalThis.localStorage ||= { getItem: () => null, setItem() {}, removeItem() {} };
+const root = new URL('../../', import.meta.url);
+const { buildBrief } = await import(new URL('brief.mjs', import.meta.url));
+const [id, dir] = process.argv.slice(2);
+const src = JSON.parse(readFileSync(new URL(`data/culture/${id}.json`, root), 'utf8'));
+let b = null; try { b = buildBrief(id, { bands: ['A2', 'B1', 'B2'] }); } catch { /* no corpus: phrasebook only */ }
+// token budget: the countries where most speakers live (most speakers first, at most 3), at most 140 paragraphs
+const TI = (() => { try { return JSON.parse(readFileSync(new URL('data/culture/_src/territoryInfo.json', root), 'utf8')).supplemental.territoryInfo; } catch { return {}; } })();
+const speakers = c => (c.share || 0) * +(TI[c.iso2]?._population || 0);   // CLDR population × share: where most speakers live
+const countries = [...(src.countries || [])].sort((x, y) => speakers(y) - speakers(x)).slice(0, 3);
+const paras = [...countries.flatMap(c => [...(c.respect || []).map(p => `[${c.name} · Respect] ${p}`), ...(c.talk || []).map(p => `[${c.name} · Talk] ${p}`)]),
+  ...(src.phrasebook?.register || []).map(p => `[Phrasebook · register] ${p}`)].slice(0, 140);
+const phrases = (src.phrasebook?.phrases || []).slice(0, 150).map(p => `- ${p.t} — ${p.en}${p.note ? ` (${p.note})` : ''}`);
+const sentences = b ? Object.entries(b.sentences).flatMap(([L, a]) => a.slice(0, 40).map(([t, en]) => `- [${L}] ${t} — ${en}`)) : [];
+const name = b?.name || id;
+const md = `# Culture and register units for ${name}
+
+Write \`culture.json\` in this directory, then run \`node scripts/curriculum/culture_attest.mjs ${id} <this dir>/culture.json\` (repo root C:/Users/chess/LanguageForge) and fix every error until it prints PASS. Do not install. Edit nothing else.
+
+## Rules (the gate rejects the file otherwise)
+1. Every point, task and check carries a \`quote\`: an exact substring (≥20 characters) of the SOURCE TEXT below. Paraphrase only what the quote says; add no facts of your own. If the source does not support a level or a unit, leave it out.
+2. Target-language strings (\`phrases\`, task \`model\`) are copied exactly from the PHRASEBOOK or ATTESTED SENTENCES lists below; nothing else.
+3. Units: culture units at as many of A1, A2, B1, B2, C1 as the source supports (simple practical customs at A1–A2, social expectations at B1, values, taboos and regional differences at B2–C1); register units (formal/informal/professional/colloquial address) from A2 only, each with ≥4 contrasting phrases.
+4. Each unit: title (≥8 chars), ≥3 points {text ≥30 chars, quote, src URL}, ≥2 situation tasks {prompt ≥40 chars describing a realistic situation the learner must handle by speaking or writing, criteria: ≥2 observable behaviours, quote, optional model [target, english]} — the LAST task is held back as the assessment, so make it a fresh situation, not a copy of the first; optional checks {q, choices ≥3, answer, quote}.
+5. Schema: { "units": [ { "level", "kind": "culture"|"register", "title", "points": [...], "phrases": [[t, en, note?]], "tasks": [...], "checks": [...] } ] }
+
+## SOURCE TEXT (Wikivoyage, CC BY-SA 4.0)
+${paras.join('\n\n') || '(none)'}
+
+## PHRASEBOOK (${src.phrasebook?.url || 'none'})
+${phrases.join('\n') || '(none)'}
+
+## ATTESTED SENTENCES (course corpus)
+${sentences.join('\n') || '(none)'}
+`;
+mkdirSync(dir, { recursive: true });
+writeFileSync(`${dir}/CULTURE.md`, md);
+console.log(`${id}: ${paras.length} source paragraphs, ${phrases.length} phrases, ${sentences.length} sentences → ${dir}/CULTURE.md (${Math.round(md.length / 1000)} kB)`);

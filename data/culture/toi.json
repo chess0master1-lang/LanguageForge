@@ -1,0 +1,43 @@
+{
+ "id": "toi",
+ "name": "Tonga (Zambia)",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "toi",
+ "countries": [
+  {
+   "name": "Zambia",
+   "iso2": "ZM",
+   "share": 11,
+   "cldrStatus": null,
+   "url": "https://en.wikivoyage.org/wiki/Zambia",
+   "rev": 5433271,
+   "respect": [
+    "Zambians follow a strict patriarchal society – men are afforded more respect than women, and older men are respected more than younger men. However, you might find that a white person, of either gender and any age, is granted the most respect of all. A holdover from colonial times, this might make a traveller uncomfortable, but this is largely a Zambian's way of being courteous. Accept their hospitality.",
+    "Zambians are a curious people. To a Western mindset, this might be interpreted as unnecessarily staring at you or talking about you in front of you. Be prepared to be greeted by kids yelling mzungu, mzungu! (literally, white man) and answer lots of questions about yourself.",
+    "Zambians love to shake hands, and you should oblige them. However, Zambians often like to hold hands for the duration of a conversation. This should not be interpreted as anything sexual; they are merely trying to \"connect\" with you. If you feel uncomfortable, simply pull your hand away. If you wish to be courteous or show respect then holding your right wrist or elbow with your left hand as you shake is acceptable. Do not expect a firm handshake as this is considered aggressive, likewise do not be too firm in yours.",
+    "Eye contact is also considered aggressive and disrespectful, you can make eye contact but do not hold it, slide your eyes away, but do not face away.",
+    "Women should not wear shorts or mini-skirts, especially as they travel away from Lusaka – thighs, to Zambian men, are huge turn-ons. Low-cut tops, while discouraged, are not nearly as provocative.",
+    "Pointing with the index finger should not be done, it is considered vulgar.",
+    "Finally, when meeting a Zambian – even to ask a question – you should always say hello and ask how they are. Properly greeting a Zambian is very important. They are uncomfortable with the Western notion of simply \"getting to the point.\" Enquiries about children are generally welcome and are a good way to break the ice."
+   ],
+   "talk": [
+    "Thanks to its former colonial status, English is Zambia's official language and the language most often spoken in schools, on the radio, in government offices, etc. However, there are over 70 different Bantu languages (including dialects) spoken throughout the country, the most important of which are:",
+    "Bemba, spoken in the Copperbelt and the north;",
+    "Nyanja, spoken in Lusaka;",
+    "Tumbuka, spoken in the Muchinga and Eastern provinces;",
+    "Tonga, spoken in the south and Livingstone;",
+    "Lozi, which spoken in Western province; and",
+    "Chewa, spoken in parts of Eastern Province",
+    "Lunda and Kaonde, which are spoken in Northwestern Province.",
+    "Many urban Zambians will speak at least passable English. As you move into the rural areas, though, expect communication to become more difficult. Nevertheless, do not be surprised to find a rural Zambian who speaks flawless English.",
+    "The most important thing to remember when speaking to Zambians is to greet them. When you first approach a Zambian, always begin by asking, \"How are you?\" even if you do not care. They will consider you very respectful. Sport, especially football (soccer) is a very good conversation topic with men; church is a good topic with either gender.",
+    "Wherever you happen to be in Zambia, it is a good idea to learn the local way of exchanging greetings, asking for something politely, and thanking someone. These simple phrases will help make life easier."
+   ]
+  }
+ ],
+ "phrasebook": null,
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

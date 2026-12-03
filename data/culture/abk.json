@@ -1,0 +1,38 @@
+{
+ "id": "abk",
+ "name": "Abkhazian",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "ab",
+ "countries": [
+  {
+   "name": "Georgia",
+   "iso2": "GE",
+   "share": 2.2,
+   "cldrStatus": "official_regional",
+   "url": "https://en.wikivoyage.org/wiki/Georgia_(country)",
+   "rev": 5438072,
+   "respect": [
+    "Georgians in general are friendly, and they are hospitable to a fault. If a Georgian invites you somewhere, they will often pick up the tab. Even raising the subject of who will pay the bill can be considered embarrassing for your host. As the country is an emerging capitalist country, don't take advantage of people's hospitality. Georgian manners and etiquette are broadly similar to those of other Europeans, but very much at the traditional end of the spectrum.",
+    "Georgians in general are direct communicators. They are unafraid of expressing their emotions and thoughts on something, no matter how bad or good something might be. They also use aggressive body language and raise their voices in conversations; to most visitors, this implies that Georgians may be an argumentative bunch, but Georgians tend to use emotions to convey interest in a conversation. What may seem like a shouting match in public may actually be a simple, friendly discussion!",
+    "Direct personal questions are commonly asked. To Georgians, it's not considered impolite, but rather it is a way to get to know someone fully.",
+    "As in many places around the former Soviet Union, women are treated with chivalry. Women should not be surprised or alarmed if their male Georgian friends take the initiative to pay the bills at a restaurant, open every door in front of them, and/or help them carry items or objects. Men should understand that these nuances will be expected by Georgian women, even if they're not in a romantic relationship with them.",
+    "Georgia is still a conservative Christian society, and it is mandatory for women to veil before entering a church.",
+    "Georgia is home to a few separatist/nationalist movements, namely in Abkhazia and South Ossetia. There is virtually no \"safe middle ground\" position in these topics, so just don't bring them up. If you do, be aware that Georgians find the term \"South Ossetia\" offensive and prefer to refer to the region as \"Samachablo\".",
+    "Be very cautious when talking about Russia. Georgia and Russia have had a hostile, strained and violent history, and discussing Georgian-Russian relations can very quickly make Georgians emotional. Although most Georgians only dislike the Russian government, some Georgians take it a notch further by expressing hatred towards Russian people.",
+    "Respect Georgia's development. Historically, many Western Europeans visited Georgia because they were attracted to the country's ruins and derelict classical buildings. But as Georgia recovers from years of instability, these signs of neglect are inevitably fixed-up, painted and repaired. This causes some ruin enthusiasts to sneer at revitalized historical districts as no longer \"authentic\". Such comments can be rather offensive because they imply that locals are not the \"real\" themselves unless they are dirty, poor and living in buildings with collapsing ceilings. In the 19th and early 20th centuries, many of Georgia's now-derelict buildings were glitzy aristocratic abodes.",
+    "Do not draw parallels between Georgia and neighbouring Islamic cultures. Many tourists are surprised to learn that much of the \"exotic flair\" in Tbilisi was imported from Europe, as opposed to Asia. Most of the \"Oriental\", \"Moorish\" and \"Asian\"-looking buildings were constructed by famous European architects in the 19th century during Europe's fascination with exotic styles. These landmarks are purposefully designed to look as they do. It is therefore inaccurate, not to mention clichéd, when visitors describe these elements of Georgia as \"authentic\" or \"local\"; such descriptions can irk the locals."
+   ],
+   "talk": [
+    "For language fans, the Georgian language and its dialects are an object of fascination. For everyone else, however, they could be a nightmare. Georgian is not in any way related to languages spoken outside of the region, and it is famous for its consonants. Not only are there quite a few, but many words start off with at least two. It is possible to string together as many as eight consonants, as in vprtskvni (ვფრცქვნი), meaning \"I am peeling it\". Keep in mind that some of the consonant clusters exist because certain sounds in Georgian can only be expressed in English via multiple letters. Original Georgian words are usually much shorter and less complicated than they appear.",
+    "Russian was the official language under Soviet rule, and is widely spoken by the older generations, though less so by the generations who grew up post independence. Speaking Russian is also useful and recommended in areas where ethnic minorities live, especially in the regions of Kvemo Kartli where 50% of the population is ethnic Azeri and Samtskhe-Javakheti where 50% of the population is ethnic Armenian.",
+    "Georgians who have been educated since the fall of the Soviet Union in 1990 largely prefer to study English, which is in part motivated by their desire to move away from the Russian sphere of influence. Access to good quality English instruction in provinces is low, though starting in the 2000s, many schools received native English-speaking volunteers, and English is rapidly becoming a second language nation-wide. When in need of help, look for younger people; they are more likely to know some English.",
+    "Finally, signs in Georgia are often not bilingual (apart from Tbilisi metro); however, most road signs are in both the Georgian and Latin alphabets. Basic knowledge of the Georgian alphabet is very useful to understand road signs, store/restaurant names, and bus destinations. For those traveling without knowledge of Georgian, it may be a good idea to carry a phrasebook or a travel guide."
+   ]
+  }
+ ],
+ "phrasebook": null,
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

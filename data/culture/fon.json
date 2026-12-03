@@ -1,0 +1,32 @@
+{
+ "id": "fon",
+ "name": "Fon",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "fon",
+ "countries": [
+  {
+   "name": "Benin",
+   "iso2": "BJ",
+   "share": 25,
+   "cldrStatus": null,
+   "url": "https://en.wikivoyage.org/wiki/Benin",
+   "rev": 5394483,
+   "respect": [
+    "Ramadan is the 9th and holiest month in the Islamic calendar and lasts 29–30 days. Muslims fast every day for its duration and most restaurants will be closed until the fast breaks at dusk. Nothing (including water and cigarettes) is supposed to pass through the lips from dawn to sunset. Non-Muslims are exempt from this, but should still refrain from eating or drinking in public as this is considered very impolite. Working hours are decreased as well in the corporate world. Exact dates of Ramadan depend on local astronomical observations and may vary somewhat from country to country. Ramadan concludes with the festival of Eid al-Fitr, which may last several days, usually three in most countries.",
+    "18 February – 19 March 2026 (1447 AH)",
+    "8 February – 8 March 2027 (1448 AH)",
+    "28 January – 25 February 2028 (1449 AH)",
+    "16 January – 12 February 2029 (1450 AH)",
+    "If you're planning to travel to Benin during Ramadan, consider reading Travelling during Ramadan."
+   ],
+   "talk": [
+    "The official language is French — the language of the former colonial power. Native African languages such as Fon and Yoruba are spoken in the south, Bariba, Dendi and Hausa in the north, and over 50 other African languages and dialects are spoken in the country. English is on the rise."
+   ]
+  }
+ ],
+ "phrasebook": null,
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

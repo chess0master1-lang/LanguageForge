@@ -1,0 +1,2490 @@
+{
+ "id": "te",
+ "name": "Telugu",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "te",
+ "countries": [
+  {
+   "name": "India",
+   "iso2": "IN",
+   "share": 7.2,
+   "cldrStatus": "official_regional",
+   "url": "https://en.wikivoyage.org/wiki/India",
+   "rev": 5446205,
+   "respect": [
+    "Most Indians follow the naming convention of first name + one or more middle names + last name. The last name is often caste-related, although it can be caste-neutral like 'Kumar'. Married women may sometimes take on the surname 'Devi' instead of taking on her husband's family name.",
+    "The middle name varies by culture:",
+    "In much of northern and eastern India, the middle name is the second part of the given name appended onto the first name. In many cases, there's no middle name at all.",
+    "In Punjab, the middle name is 'Singh' for men and 'Kaur' for women. In many cases, there's no caste-based family name at all.",
+    "In Gujarat, Maharashtra and Goa, the middle name is the father's given name. Married women take on her husband's name as her middle name.",
+    "In Southern and North-Eastern India however, names are a complicated matter. Andhra Pradesh, Manipur and Telangana have separate family names and caste/clan titles, whereas Karnataka, Kerala and Tamil Nadu often don't have any surname at all. See the respective articles for details.",
+    "The foolproof method therefore is to ask how the person would like to be addressed.",
+    "Indians, by and large, are neutral communicators. Although Indians try to be respectful and courteous in social situations, words are often taken at face value. It's important to be explicitly clear and upfront about what you intend to say as euphemisms, idiomatic language, and the like may be misunderstood.",
+    "In India, it is customary to use formal honorifics with people you are not close to or who are senior to you, like \"sir\" for men and \"madam\" or \"ma'am\" for women.",
+    "Outside larger cities, it is unusual for people of the opposite sex to touch each other. Even couples (married or otherwise) refrain from public displays of affection. Therefore, it is advised that you do not shake hands with a person of the opposite sex unless the other person extends their hand first.",
+    "The usual Hindu greeting is to bring their palms together in front of their chest, or verbal greetings like namaste, namaskār or namaskāram. Muslims will greet with salām alaikum (peace be upon you), and the usual response is wālekum assalām (and upon you be peace). Other verbal greetings include sat shrī akāl (Sikh), vaṇakkam (Tamil) and khurumjari (Meitei). All are equally polite and correct if a little formal.",
+    "Almost all people will understand \"hi\", \"hello\" or \"hey\", even if they don't know much English. In urban areas, it's quite acceptable to offer a \"hello\" or \"good day\", followed by a handshake or, for close friends, a hug.",
+    "Direct personal questions (based on your personal life, salary, education and lifestyle) are commonly asked. To Indians, it's not considered impolite, but rather it's a way to get to know someone fully. In some cases, you may find others giving you advice on whatever it is you're doing, either warranted or unwarranted. Don't feel annoyed or irritated by this as Indians don't intend to patronise or pull you down in any way. If you feel the question was too personal, simply give an indirect answer and move along.",
+    "Also, some Indians will come up with topics like Hitler, Aryans and other weird stuff — while half of the time this is uneducated and innocent interest, the other half of the time they will know exactly what they are talking about and it is best not to engage on such topics or to make your position very clear.",
+    "Indians respect their elders and it would be seen as rude to directly challenge a statement said by someone older than you. You should always try to address people you don't know as 'sir' or 'ma'am', especially if they're older than you, and always act in a mature, sensible fashion around them.",
+    "Families tend to be close-knit, and family values are highly revered by many Indians. Tread very carefully if you have Indian roots, even if you were born and raised overseas, or if you are in an intimate relationship with an Indian person: You're often expected to align your views with your or their family, and not doing so would result in you being shunned. Passing unwarranted comments about someone's family life won't win you friends or praise.",
+    "Saving face is a major value in Indian culture. To be polite you should avoid pointing out other people's mistakes or voicing disagreement with someone in public. Doing so can cause a severe blow to another person's reputation, and so to avoid doing so and causing embarrassment, ignore small mistakes. If you must point out someone else's mistake do so in a private setting, and as politely as applicable to the situation.",
+    "Indians will consider themselves obliged to go out of the way to fulfil a guest's request and will insist very strongly that it is no inconvenience to do so, even if it is not true. This of course means that there is a reciprocal obligation on you as a guest to take extra care not to be a burden.",
+    "As India has great diversity, people follow different religions, the largest being of course Hinduism.",
+    "Take off your shoes when visiting a temple, mosque or someone's home.",
+    "The left hand is considered unclean in both Hinduism and Islam. Be sure to handle sacred objects and perform religious rituals using only your right hand.",
+    "Christians are a minority in India, but going to church and following your faith are always appreciated. There are different denominations and they differ in their practices.",
+    "It is disrespectful to touch people or things with your feet. If done accidentally, you will find that Indians will make a quick gesture of apology that involves touching the offended person or thing with the right hand, and then moving the hand to the chest and to the eyes. It is a good idea to emulate that.",
+    "Books and written materials are treated with respect, as they are treated as concrete/physical forms of Sarasvati, the Hindu goddess of knowledge.",
+    "Anything associated with wealth is treated with respect as it is treated as a concrete/physical form of Lakshmi, the Hindu goddess of wealth.",
+    "The head is considered to be the holiest part of the body, so avoid touching people on the head, including young children, as this is very offensive to Hindus.",
+    "Note dietary restrictions when inviting Indian friends for a meal. Pork is forbidden to Muslims, while beef is considered a taboo to Hindus. However, beef and buff (buffalo meat) are consumed liberally by Christians and Muslims in states like Kerala.",
+    "Contrary to popular belief, India is not a vegetarian nation. However, vegetarians are a very large minority in India, comprising 20-30% of the population, including Jains and some Brahmin sects. States like Gujarat, Haryana, Punjab and Rajasthan are majority vegetarian. Some ardently religious groups and people often try to demonise people eating eggs and meat. Many of the more well-aware Indians feel it as a part of a concerted attempt to codify a monolithic idea of Indian culture and do not like it. If visiting someone's house, it's always wise to ask what they don't eat beforehand. Do not impose your food preferences upon anyone; it is frowned upon.",
+    "India can trace kissing back thousands of years in its literature. Indeed, the well-known Kama Sutra has an entire chapter devoted to kissing. However, in most cultures of the Subcontinent, public kissing has traditionally been discouraged. Visitors have been surprised to get into serious trouble for kissing in public, regardless of the nature of their relationship or marriage or their nationality. Opposition to public kissing is not a universal opinion in India; many Indians find kissing acceptable, but because of those who don't, it is best to avoid kissing (even on cheeks) in public while you are there. None of this applies to parents and children kissing each other, though; that's universally acceptable in India.",
+    "Whereas Indian men can be really eager to talk to foreigners, many women avoid interacting with men outside their own families. If you are a man and approach a woman even for an innocuous purpose like asking for directions, you are usually putting her on the defensive, especially if she is dressed traditionally. It is best to ask a man if one is available (there usually will be) or be extra respectful if you really need to ask a woman. However, in Ladakh, the relation between genders is much more equal and nobody will bat an eyelid if you ask a woman for directions.",
+    "Indian women generally dress conservatively, although in larger cities more liberal attire can be seen. Tank tops, miniskirts and other revealing or tight-fitting clothing can attract unwanted attention. Dressing in traditional Indian clothes, such as salwaar kameez (comfortable) or saree (more formal and difficult to wear) will often garner Western women more respect in the eyes of locals. The idea is to portray yourself as a normal person, instead of a distanced tourist. Easy clothing is to wear a kurta paired up with jeans or a salwar. They are very comfortable and most women do the same.",
+    "Bikinis are acceptable at tourist-oriented beaches, but not at those primarily visited by locals. Wearing one beyond the beach is inappropriate no matter where you are. There are a few beaches where women (mostly foreigners) sunbathe topless but make sure that it is safe and accepted before you do so.",
+    "Befriending Indian women can be a wonderful experience for female visitors, although you might have to initiate conversation. An easy topic to get things going is to talk about clothes or food.",
+    "Tolerance towards gay and lesbian people vary in India. Homosexuality has been legal since 2018 and there have been movements to legalise same-sex marriage. There are many pride parades across India's major cities, and some restaurants and bars in the major cities are targeted at the LGBT community. However, many Indians still have conservative opinions on homosexuality and do not fully understand it, though some have a \"live and let live\" attitude.",
+    "The foolproof approach is not to reveal your sexuality in public as you may invite unwanted comments or stares.",
+    "Heterosexual Indian men often walk hand-in-hand in the streets; don't take this as a sign of anything but friendship.",
+    "India is also home to the hijra community for centuries, which consists of transgender and intersex people as well as eunuchs. Despite the legal recognition of non-binary gender, hijras continue to face much discrimination in India.",
+    "Indians tend to have a strong sense of national pride, in part due to the success enjoyed by the Indian diaspora abroad, such as Google CEO Sundar Pichai and Microsoft CEO Satya Nadella. If you have Indian roots, even if you were born and raised overseas, be careful with divulging your opinions on the country and its culture: some may expect you to follow Indian norms and nuances and won't take kindly to negative feedback.",
+    "Many Indian states and union territories have their own separate identities, cultures and languages. Like national pride, many Indians also have a strong sense of regional pride, again in part due to the success enjoyed by people from their states within India and abroad. They may take offence at not respecting their unique cultures and languages.",
+    "North-Eastern India in particular has a plethora of distinctive languages and cultures that set it apart from the mainland, and the various tribes are fiercely keen on promoting their cultural distinctions.",
+    "Indians have a breadth of opinions on politics, religion and history, and there have been instances of foreigners being detained due to comments made on controversial topics, either in person or on social media. As always, it is better to listen than to express firm opinions, and tread carefully if you have to.",
+    "Indians, in general, are ardently political, and politics is a very popular conversational subject amongst many Indians. It is recommended to not identify with any political ideology, especially ones that are highly controversial, as this can elicit strong reactions from the government.",
+    "The Partition of India and the Kashmir conflict are highly emotional subjects that can very quickly elicit strong reactions from Indians. Unless you want to start an argument, these are all topics best avoided in your conversations with locals; at any rate, your personal opinions will probably not be welcomed.",
+    "Also, try to avoid saying anything that could be perceived as positive about Pakistan or China, as India's diplomatic relationship with both countries is tense. Some Chinese products are illegal to possess in India, and the mere sight of Chinese products can evoke a strong response from some Indians.",
+    "Some people in Jammu and Kashmir, Punjab and North-Eastern India are sympathetic to full autonomy or secession from India. Whilst nowhere near as sensitive or divisive as in other parts of the world, try not to bring up such subjects. In particular, avoid topics like Khalistan and Indira Gandhi in Punjab completely, as there are various opposing views which can get fired up.",
+    "Attitudes towards religion varies significantly. People from southern India and West Bengal are generally liberal and open-minded. But those from northern and western India can have rigid, radical viewpoints, with Hindu nationalism seeing growing support in recent decades. It's not considered impolite to discuss your religious convictions with someone; for the most part, many Indians are open talking about it. But do not impose your religious beliefs upon someone, and anything hinting at proselytisation will not be appreciated.",
+    "The swastika is an ancient religious symbol in Hinduism, Buddhism and Jainism, as it symbolises prosperity and good luck. It's also fairly common for Indian parents to name their sons \"Swastik\" and daughters \"Swastika\". Drawing parallels between the swastika and Nazism will not be appreciated and is considered cultural appropriation. Jewish people have lived in India for hundreds of years and have never faced any significant antisemitism. Rather, Hindu nationalists tend to have positive opinions of them, as they consider Jews and Indians as the only nations to preserve their age-old cultures.",
+    "Many Hindu nationalists also consider Buddhism, Jainism and Sikhism to be branches of Hinduism, and are of the view that Hinduism is not a religion but just the law of the universe. You may also encounter factoids like \"NASA uses Sanskrit for coding\" or \"Newton just copied/plagiarised the discoveries of Bhaskara\", many of which are believed to have originated from WhatsApp posts.",
+    "Be careful when discussing the caste system and reservation (affirmative action). Brahmins often decry caste-based reservations in job and education and prefer merit-based selection. Whereas Dalits and Adivasi are proud of anti-caste personalities like B.R. Ambedkar, Periyar E.V. Ramasamy and Mayawati. Hindu nationalists, on the other hand, often deny the existence of such a system, and instead insist that it was fabricated by the British for racist reasons. They might tell you that what Westerners call castes were really just occupations.",
+    "Atheism is not taboo in India. This said, you should be careful when discussing religion with those who have rigid, radical viewpoints; some atheists in India have been attacked by radical groups for openly criticising religion.",
+    "Indian civilisation has a very rich history, and there is much debate over which past figures, periods, and events, if any, should be revered and which should be learnt from or regarded with shame. Many are proud of the \"freedom fighters\" who had participated in the independence movement and may also convey bitterness against the British Empire. Some may even let this reflect on their view of people from the United Kingdom. Winston Churchill is widely regarded as a villain in India due to his role in the 1943 Bengal famine. Nevertheless, India and the UK enjoy a positive relationship, and Indians are the largest immigrant group in the UK.",
+    "Also, tread carefully when discussing the history of Muslim rule in India, particularly the Mughal Empire. Many devout Hindus and Sikhs consider Muslim rulers to have been foreign occupiers akin to the British, whilst Muslim communities see Mughals as a model nation. Conversely, you can discuss the resistance of Maharana Pratap, Shivaji or Sikh gurus against the Mughals with Hindus and Sikhs, but it may come off wrong to discuss them with Muslims."
+   ],
+   "talk": [
+    "Although based largely on British English, Indian English has acquired a unique flavour with a strong accent, unique vocabulary and even a distinct numbering system, making it tricky for other English dialects to understand. A few Indian English terms include:",
+    "backside – rear",
+    "cent percent – 100 percent",
+    "dickey – boot, trunk",
+    "doubt – question",
+    "out of station – out of town",
+    "passed out – graduated",
+    "preponed – antonym of postponed",
+    "stepney – spare wheel",
+    "People in urban India speak a mixed language known as 'Hinglish', which borrows heavily from Hindi and related languages. It may sound like an alien tongue to native English speakers at first, but give it time and it will become clearer to you! That said, most better-educated people will automatically switch to standard Indian English when talking to foreigners.",
+    "Other mixed languages include Banglish (Bengali and English), Kanglish (Kannada and English), Manglish (Malayalam and English), Tanglish (Tamil and English) and Tenglish (Telugu and English). Mumbai is also famous for 'Bambaiyya Hindi', which borrows heavily from Marathi and Gujarati.",
+    "Hindi and English are two official languages of India, which also serve as lingua francas in the country. However, for longer stays, picking up at least some of the local language is useful, and may be essential outside cities where English proficiency is limited. People would appreciate it if an outsider makes an attempt to communicate in their language.",
+    "Most Indian languages belong to the Indo-Aryan and Dravidian language families.",
+    "The Indo-Aryan languages are descended from Sanskrit and spoken across the northern half of India:",
+    "Hindi is spoken by nearly a half of India's population, across northern and central India. It is also common in western and eastern India. However, its use at national level can be a point of contention as people believe Hindi undermines India's linguistic diversity. Hindi is less common in southern and north-eastern India, but is generally understood by many.",
+    "Urdu is similar to Hindi, but with stronger Persian and Arabic influences. It is limited to Muslim communities across India, especially in Delhi, Uttar Pradesh and Hyderabad.",
+    "Within northern India, Punjabi is spoken in Punjab, and Dogri and Kashmiri are spoken across Jammu and Kashmir.",
+    "At least three different languages are spoken in Bihar across its regions: Bhojpuri (Bhojpur), Magahi (Magadha) and Maithili (Mithila).",
+    "Other Indo-Aryan languages include Assamese (Assam), Bengali (West Bengal and Tripura), Gujarati (Gujarat), Konkani (Goa), Marathi (Maharashtra and Goa), Nepali (Sikkim and North Bengal), Odia (Odisha) and Sindhi (Gujarat and Maharashtra).",
+    "Sanskrit is the classical language in which much of ancient Indian literature as well as Hindu scriptures are written. It survives mainly as a liturgical language.",
+    "The Dravidian languages are spoken across the southern half of India. Although they are not related to Sanskrit, they have been strongly influenced by it. Key Dravidian languages are Kannada (Karnataka), Malayalam (Kerala and Lakshadweep), Tamil (Tamil Nadu and Pondicherry) and Telugu (Andhra Pradesh and Telangana). Besides, Tulu is widely spoken in Udupi and Dakshina Kannada district of Karnataka.",
+    "There are also languages unrelated to these families.",
+    "The Munda languages include various Adivasi tongues like Korku (Central India), Mundari (Jharkhand) and Santali (Jharkhand and West Bengal). Khasi is a related tongue spoken in the Khasi Hills of Meghalaya, including its capital Shillong.",
+    "The Sino-Tibetan languages are spoken across North-Eastern India as well as parts of Eastern India and the Himalayan North. They include Bodo (Assam), Garo (Meghalaya), Kokborok (Tripura), Manipuri (Manipur) and Mizo (Mizoram), as well as the Tibetan dialects like Ladakhi (Ladakh) and Sikkimese (Sikkim).",
+    "English is spoken in urban areas, and is the main language in higher education, business and judiciary. The youth are more likely to know English, in part due to international and English-medium schools. English-language TV shows and movies are common, and English TV channels outnumber those in Indian languages. Some shows may be dubbed in another language depending on where you are. Cable TV channels often have an option to select from multiple audio languages.",
+    "Hindi is written in the Devanagari script, which is also used by Bodo, Maithili, Marathi, Nepali and Sanskrit.",
+    "Most Indian languages use writing systems that are related to but different from Devanagari and are together called \"Indic scripts\".",
+    "Many tribal languages like Garo, Khasi, Kokborok, Mundari and Mizo use the Latin alphabet, similar to English.",
+    "Konkani generally uses Devanagari, but Christians use the Latin alphabet and the Konkani speakers in Karnataka and Kerala use the respective language's scripts.",
+    "Ladakhi and Sikkimese use the Tibetan script.",
+    "Urdu, Kashmiri and Sindhi use the Arabic script.",
+    "Besides spoken language, non-verbal communication is also important. Much has been made of the confusing Indian head nod for yes and no – Indians have three different nods.",
+    "If they are nodding their head up and down, they mean \"yes\" or \"I agree\", as in a standard nod.",
+    "If they are shaking their head in a tilting motion from right to left and back, they mean \"I understand\" or \"I get what you said\".",
+    "If they shake their head sideways (left to right to left), they generally mean \"no\". However, it may be construed for \"yes\" in states like Tamil Nadu.",
+    "Also look for verbal cues that accompany these nods (like 'aaan' for yes) to get the correct meaning.",
+    "The Indian Sign Language (ISL) is the dominant sign language used by the deaf and hard-of-hearing community in India. While there is a standardised version developed and promoted by the government through the Indian Sign Language Research and Training Centre (ISLRTC), the language naturally exhibits significant regional variations across different states and territories. These regional dialects, influenced by local spoken languages and cultures, remain largely mutually intelligible among users across the country."
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Telugu phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Telugu_phrasebook",
+  "rev": 5320538,
+  "pronunciation": [
+   "a: like 'a' in \"apple\", 'a' in \"cake\", \"a\" in \"amen\"",
+   "e: like 'i' in \"magazine\", 'e' in \"bed\" (often silent at the end of a word)",
+   "i: like 'i' in \"pine\", 'i' in \"fin\"",
+   "o: like 'ow' in \"low\", like 'o' in \"top\"",
+   "u: like 'oo' in \"hoop\", like 'u' in \"cup\"",
+   "b: like 'b' in \"bed\"",
+   "c: like 's' in \"supper\", 'k' in \"kid\"",
+   "d: like 'd' in \"dog\"",
+   "f: like 'ph' in \"phone\"",
+   "g: like 'g' in \"go\", 'j' in \"jello\"",
+   "h: like 'h' in \"help\" (often silent in the UK and other Commonwealth countries)",
+   "j: like 'dg' in \"edge\"",
+   "k: like 'c' in \"cat\"",
+   "l: like 'l' in \"love\"",
+   "m: like 'm' in \"mother\"",
+   "n: like 'n' in \"nice\"",
+   "p: like 'p' in \"pig\"",
+   "q: like 'q' in \"quest\" (with \"u\", almost always)",
+   "r: like 'r' in \"row\", like 'r' in \"feather\" (often silent in the UK and other Commonwealth countries at end of word)",
+   "s: like 'ss' in \"hiss\", like 'z' in \"haze\"",
+   "t: like 't' in \"top\"",
+   "v: like 'v' in \"victory\"",
+   "w: like 'w' in \"weight\"",
+   "x: like 'cks' in \"kicks\", like 'z' in \"haze\" (at beginning of a word)",
+   "y: like 'y' in \"yes\", like 'ie' in \"pie\", like 'ee' in \"flee\"",
+   "z: like 'z' in \"haze\"",
+   "ay: like 'ay' in \"say\"",
+   "ai: like 'ay' in \"say\"",
+   "au: like 'awe'",
+   "ee: like 'ee' in \"see\"",
+   "ei: like 'ay' in \"say\"",
+   "ey: like 'ay' in \"say\", like 'ee' in \"see\"",
+   "ie: like 'ee' in \"see\"",
+   "oi: like 'oy' in \"boy\"",
+   "oo: like 'oo' in \"food\", like 'oo' in \"good\"",
+   "ou: like 'ow' in \"cow\", like 'oo' in \"food\", like 'o' in \"cot\"",
+   "ow: like 'ow' in \"cow\"",
+   "oy: like 'oy' in \"boy\"",
+   "ch: like 'ch' in \"touch\"",
+   "sh: like 'sh' in \"sheep\"",
+   "th: like 'th' in \"this\", like 'th' in \"those\"",
+   "gh: like 'f' in \"fish\"",
+   "ph: like 'f' in \"fish\""
+  ],
+  "register": [],
+  "phrases": [
+   {
+    "en": "Hello.",
+    "t": "Namaskaram. (formal)",
+    "pron": "Nam-as-kaar-am",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you",
+    "t": "Dhanyavadhamulu, Nenarlu (Telugu, \"Dhanyavadhaalu\" is sanskritized version)",
+    "pron": "Dhan-ya-vada-mulu",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "Ela vunnaru?",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Fine, thank you.",
+    "t": "Bagane vunnanu, Dhanyavadhamulu",
+    "pron": "Baa-gaa-ne-un-naa-nu, FIGHN, Dhan-ya-vada-mulu",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "Nee Peru Yenty?",
+    "pron": "Mee PAEru YENTI",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "My name is ______.",
+    "t": "Na Peru ______.",
+    "pron": "Nah PAEru _____ .",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Nice to meet you.",
+    "t": "mimmalni kalisi nanduku santhosam ga unnadi.",
+    "pron": ".",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please.",
+    "t": "Dayachesi. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thanks",
+    "t": "Krithagnathalu. () Dhanyavadhamulu (formal) Chala thanks (lit. \"a lot of thanks\", informal)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "You're welcome.",
+    "t": "meeku shubham kalugu gaaka.(formal) just smile.(informal)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Come",
+    "t": "Randi.",
+    "pron": "Run-di",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Come here",
+    "t": "Itu randi.",
+    "pron": "Itu-run-di",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes.",
+    "t": "Avunu.",
+    "pron": "AuNu",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No.",
+    "t": "Ledu (or) Kadu.",
+    "pron": "Lehdhu, KahDhu",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "konchem itu choodandi (respectful).",
+    "pron": "Yehvandi",
+    "note": "getting attention",
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "idi naa porapaatu. ()",
+    "pron": null,
+    "note": "begging pardon",
+    "section": "Basics"
+   },
+   {
+    "en": "I'm sorry/Forgive me",
+    "t": "Nannu kshaminchandi/manninchandi.",
+    "pron": "Nan-nu-ksha-min-chan-di",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "Selavu ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "untanu(singular) untamu(pl);Bye; taataa",
+    "pron": "BIGH; taa-taa",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "I can't speak Telugu [well].",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak English?",
+    "t": "meeru english matladuthara?",
+    "pron": "ING-lish? Ma tla da tha ra",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Is there someone here who speaks English?",
+    "t": "Ikkada anglamu maatlade vaaru evaraina unnara?",
+    "pron": "Ik-kada angla bhasha maat-laadae vaaru eva-raaina un-naa-raa?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Help!",
+    "t": "Rakshinchandi!",
+    "pron": "Rak-shin-chan-di!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Look out!",
+    "t": "Atu choodu!",
+    "pron": "Atu-choo-du!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning.",
+    "t": "Shubhodayam. (): Namasthey.",
+    "pron": "informal",
+    "note": "formal",
+    "section": "Basics"
+   },
+   {
+    "en": "Good evening.",
+    "t": ": Namasthey.",
+    "pron": "informal",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night.",
+    "t": "Shubharathri.: Namasthey.",
+    "pron": "informal",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night",
+    "t": ". ()",
+    "pron": null,
+    "note": "to sleep",
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand.",
+    "t": "Naku ardham kaledu. (నాకు అర్దమ్ కాలేదు)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where is the toilet?",
+    "t": "Marugu dhoddi ekkada vundhi? ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What",
+    "t": "enti",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "How",
+    "t": "ela",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where",
+    "t": "ekkada (ఎక్కడ)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "When",
+    "t": "eppudu (ఎప్పుడు)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Who",
+    "t": "evaru (ఎవరు)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "How much?",
+    "t": "Enta /enta/ ( ఎంత )",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Which",
+    "t": "edi",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Now",
+    "t": "ippudu",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "yes",
+    "t": "Avunu /avunu/ ( అవును )",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "true",
+    "t": "nijame",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Don't want",
+    "t": "Vaddu/Vuddu",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "don't have",
+    "t": "Ledu",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "no,not that",
+    "t": "Kaadu, adi kadu /kaːdu/ ( కాదు )",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Don't know to do something",
+    "t": "Raadu /raːdu/",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I don't feel so great...",
+    "t": "Naaku aarogyam baaledu",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No idea",
+    "t": "Teliyadu",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I don’t understand",
+    "t": "Naaku artham kaledu ( నాకు అర్ధం కాలేదు )",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Leave me alone.",
+    "t": "Nannu vantariga vodileyyandi",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Don't touch me!",
+    "t": "Nannu muttukoku (muttaku)/ Nannu tAka voddu",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'll call the police.",
+    "t": "Nenu police ni pilustanu",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Police!",
+    "t": "Police!",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Stop! Thief!",
+    "t": "Apandi! Donga ni",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need your help.",
+    "t": "Naaku mee sahayam kavali.",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "It's an emergency.",
+    "t": "Idi atyavasarmu",
+    "pron": "...",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm lost.",
+    "t": "Nenu daari tappenu",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my bag.",
+    "t": "Naa bag poyindhi",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my wallet.",
+    "t": "Naa wallet (purse) poyindi",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm sick.",
+    "t": "Naaku vontlo baaga ledu",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I've been injured.",
+    "t": "Naaku debba tagilindi",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need a doctor.",
+    "t": "Naaku Doctor Kavali.",
+    "pron": "...",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Can I use your phone?",
+    "t": "mee phone nenu vaada vacha?",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "0",
+    "t": "zero - సున్న",
+    "pron": "sunna",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1",
+    "t": "one - ఒకటి",
+    "pron": "OkaTi",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2",
+    "t": "two - రెండు",
+    "pron": "renDu",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "3",
+    "t": "three -మూడు",
+    "pron": "mooDu",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "4",
+    "t": "four",
+    "pron": "naalugu",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "5",
+    "t": "five",
+    "pron": "aidu",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "6",
+    "t": "six",
+    "pron": "aaru",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "7",
+    "t": "seven",
+    "pron": "ehDu",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "8",
+    "t": "eight",
+    "pron": "enimidi",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "9",
+    "t": "nine",
+    "pron": "tommidi",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10",
+    "t": "ten",
+    "pron": "padhi",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "11",
+    "t": "eleven",
+    "pron": "padakondu",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "12",
+    "t": "twelve",
+    "pron": "pannendu",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "13",
+    "t": "thirteen",
+    "pron": "padamudu",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "14",
+    "t": "fourteen",
+    "pron": "padnalugu",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "15",
+    "t": "fifteen",
+    "pron": "padihenu",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "16",
+    "t": "sixteen",
+    "pron": "padaharu",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "17",
+    "t": "seventeen",
+    "pron": "padihedu",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "18",
+    "t": "eighteen",
+    "pron": "paddenimidi",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "19",
+    "t": "nineteen",
+    "pron": "panthommidi",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "20",
+    "t": "twenty (eravai [informal], eruvadi)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "21",
+    "t": "twenty-one - May also be spoken as \"eravai okati\"",
+    "pron": "eruvadi okati",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "22",
+    "t": "twenty-two - May also be spoken as \"eravai rendu\"",
+    "pron": "eruvadi rendu",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "23",
+    "t": "twenty-three",
+    "pron": "eruvadi moodu",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "24",
+    "t": "twenty-four",
+    "pron": "eruvadi naalugu",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "25",
+    "t": "twenty-five",
+    "pron": "eruvadi aidu",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "30",
+    "t": "thirty",
+    "pron": "muppai",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "40",
+    "t": "forty",
+    "pron": "nalabai",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "50",
+    "t": "fifty",
+    "pron": "Yabhai",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "60",
+    "t": "sixty",
+    "pron": "aaravi",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "70",
+    "t": "seventy",
+    "pron": "dabbai",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "80",
+    "t": "eighty",
+    "pron": "enabai",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "90",
+    "t": "ninety",
+    "pron": "thombai",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100",
+    "t": "one hundred",
+    "pron": "vanda",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "200",
+    "t": "two hundred",
+    "pron": "rendu vandalu",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "300",
+    "t": "three hundred",
+    "pron": "moodu vandalu",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1000",
+    "t": "one thousand",
+    "pron": "veyyi",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2000",
+    "t": "two thousand",
+    "pron": "rendu velu",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100,000",
+    "t": "one hundred thousand",
+    "pron": "laksha",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000",
+    "t": "one million",
+    "pron": "padi lakshalu",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10,000,000",
+    "t": "ten million",
+    "pron": "koti",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000,000",
+    "t": "one thousand million in UK, one billion in USA",
+    "pron": "vanda kotlu",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000,000,000",
+    "t": "formerly one billion in UK, one trillion in USA",
+    "pron": "Laksha kotlu",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "number _____",
+    "t": "number _____",
+    "pron": "...",
+    "note": "train, bus, etc.",
+    "section": "Numbers"
+   },
+   {
+    "en": "half",
+    "t": "half",
+    "pron": "Sagam",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "less",
+    "t": "less",
+    "pron": "Takkuva",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "more",
+    "t": "more",
+    "pron": "Ekkuva",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "now",
+    "t": "now",
+    "pron": "Ippudu",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "later",
+    "t": "later",
+    "pron": "Taruvata",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "before",
+    "t": "before",
+    "pron": "Mundu",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "morning",
+    "t": "morning",
+    "pron": "Udayam",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "afternoon",
+    "t": "afternoon",
+    "pron": "Madhyahnam",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "evening",
+    "t": "evening",
+    "pron": "Sayantram",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "night",
+    "t": "night",
+    "pron": "Ratri",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "one o'clock AM",
+    "t": "one o'clock AM",
+    "pron": "tellavaru jhaamu ontiganta",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock AM",
+    "t": "two o'clock AM",
+    "pron": "tellavaru jhaamu rendu",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "noon",
+    "t": "noon",
+    "pron": "madhyahnam pannendu",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "one o'clock PM",
+    "t": "one o'clock PM",
+    "pron": "madhyahnam ontiganta",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock PM",
+    "t": "two o'clock PM",
+    "pron": "madhyahnam rendu",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "midnight",
+    "t": "midnight",
+    "pron": "ardharathri pannendu",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "1 second",
+    "t": "1 second",
+    "pron": "Oka Kshanam",
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "10 minute",
+    "t": "10 minute(s)",
+    "pron": "Padi Nimishalu",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "10 hour",
+    "t": "10 hour(s)",
+    "pron": "Padi gantalu",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_1____ day",
+    "t": "__1___ day(s)",
+    "pron": "Oka Roju",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "__1___ week",
+    "t": "__1___ week(s)",
+    "pron": "Oka Vaaram",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "___1__ month",
+    "t": "__1___ month(s)",
+    "pron": "Oka Nela",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "___1__ year",
+    "t": "___1__ year(s)",
+    "pron": "Oka Samvatsaram",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "1 Decade",
+    "t": "1 Decade",
+    "pron": "Oka Dasabdham",
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "1 Centuary",
+    "t": "1 Centuary",
+    "pron": "Oka Satabdham",
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "today",
+    "t": "today",
+    "pron": "Ee nadu/Nedu/Ee Roju",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "yesterday",
+    "t": "yesterday",
+    "pron": "Ninna",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "tomorrow",
+    "t": "tomorrow",
+    "pron": "Repu",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "this week",
+    "t": "this week",
+    "pron": "ee vaaram",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "last week",
+    "t": "last week",
+    "pron": "poyina vaaram/ Gatha Vaaram",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "next week",
+    "t": "next week",
+    "pron": "Vache vaaram",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Sunday",
+    "t": "Sunday",
+    "pron": "aadi vaaram",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Monday",
+    "t": "Monday",
+    "pron": "Soma Vaaram",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Tuesday",
+    "t": "Tuesday",
+    "pron": "Mangala Vaaram",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Wednesday",
+    "t": "Wednesday",
+    "pron": "Budha Vaaram",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Thursday",
+    "t": "Thursday",
+    "pron": "Guru Vaaram",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Friday",
+    "t": "Friday",
+    "pron": "sukhra Vaaram",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Saturday",
+    "t": "Saturday",
+    "pron": "Sani vaaram",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "January",
+    "t": "January",
+    "pron": "...",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "February",
+    "t": "February",
+    "pron": "...",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "March",
+    "t": "March",
+    "pron": "...",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "April",
+    "t": "April",
+    "pron": "...",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "May",
+    "t": "May",
+    "pron": "...",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "June",
+    "t": "June",
+    "pron": "...",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "July",
+    "t": "July",
+    "pron": "...",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "August",
+    "t": "August",
+    "pron": "...",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "September",
+    "t": "September",
+    "pron": "...",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "October",
+    "t": "October",
+    "pron": "...",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "November",
+    "t": "November",
+    "pron": "...",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "December",
+    "t": "December",
+    "pron": "...",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "black",
+    "t": "black",
+    "pron": "nalupu",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "white",
+    "t": "white",
+    "pron": "thelupu",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "gray",
+    "t": "gray",
+    "pron": "boodida",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "red",
+    "t": "red",
+    "pron": "erupu",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "blue",
+    "t": "blue",
+    "pron": "neelam",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "yellow",
+    "t": "yellow",
+    "pron": "pasupu...",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "green",
+    "t": "green",
+    "pron": "Aaku Pachha",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "orange",
+    "t": "orange",
+    "pron": "kamala rangu",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "purple",
+    "t": "purple",
+    "pron": "bachala pandu rangu",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "brown",
+    "t": "brown",
+    "pron": "godhuma rangu",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "magenta",
+    "t": "mag",
+    "pron": "mag rangu",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "How much is a ticket to _____?",
+    "t": "How much is a ticket to _____?",
+    "pron": "-- ku ticket entha?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "One ticket to _____, please.",
+    "t": "One ticket to _____, please.",
+    "pron": "-- ku oka ticket ivvandi",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where does this train/bus go?",
+    "t": "Where does this train/bus go?",
+    "pron": "ee bus/train ekkadiki veltundi?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where is the train/bus to _____?",
+    "t": "Where is the train/bus to _____?",
+    "pron": "-- ku vellalsina bus/train ekkada?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Does this train/bus stop in _____?",
+    "t": "Does this train/bus stop in _____?",
+    "pron": "ee bus/train -- lo aagutunda?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "When does the train/bus for _____ leave?",
+    "t": "When does the train/bus for _____ leave?",
+    "pron": "-- ku bus/train eppudu bayaluderutundi?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "When will this train/bus arrive in _____?",
+    "t": "When will this bus arrive in _____?",
+    "pron": "-- ku bus/train eppudu cherutundi?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "How do I get to _____?",
+    "t": "How do I get to _____?",
+    "pron": "Nenu _____ ki yela vellali?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the train station?",
+    "t": "...the train station?",
+    "pron": "railway station",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the bus station?",
+    "t": "...the bus station?",
+    "pron": "bus stand/RTC complex",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the airport?",
+    "t": "...the airport? (air port, formally vimanasryam)",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...downtown?",
+    "t": "...downtown?",
+    "pron": "main bazaaru",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the youth hostel?",
+    "t": "...the youth hostel?",
+    "pron": "Vidhyardhulaa Vasathigtruhamu",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the _____ hotel?",
+    "t": "...the _____ hotel?",
+    "pron": "hotel/lodge",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the American/Canadian/Australian/British consulate?",
+    "t": "...the American/Canadian/Australian/British consulate?",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Where are there a lot of...",
+    "t": "Where are there a lot of...",
+    "pron": "Yekkuva _____ yekkada vunnayi?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...hotels?",
+    "t": "...hotels?",
+    "pron": "hotels/lodges",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...restaurants?",
+    "t": "...restaurants?",
+    "pron": "hotels/tiffin centers",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...bars?",
+    "t": "...bars?",
+    "pron": "bars",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...sites to see?",
+    "t": "...sites to see?",
+    "pron": "chooda dagga pradesalu",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Can you show me on the map?",
+    "t": "Can you show me on the map?",
+    "pron": "Patam lo chupinchandi",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "street",
+    "t": "street",
+    "pron": "veedhi",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn left.",
+    "t": "Turn left.",
+    "pron": "yedama vypu ki tirugu",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn right.",
+    "t": "Turn right.",
+    "pron": "kudi vypu ki tirugu",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "left",
+    "t": "left",
+    "pron": "yedama",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "right",
+    "t": "right",
+    "pron": "kudi",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "straight ahead",
+    "t": "straight ahead",
+    "pron": "seeda ga munduku / neruga munduku",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "towards the _____",
+    "t": "towards the _____",
+    "pron": "vypu",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "past the _____",
+    "t": "past the _____",
+    "pron": "taruvata",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "before the _____",
+    "t": "before the _____",
+    "pron": "mundu",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Watch for the _____.",
+    "t": "Watch for the _____.",
+    "pron": "-- kosam chudandi",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "intersection",
+    "t": "intersection",
+    "pron": "koodali/crossing",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "north",
+    "t": "north",
+    "pron": "uttaram",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "south",
+    "t": "south",
+    "pron": "dakshinam",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "east",
+    "t": "east",
+    "pron": "toorpu",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "west",
+    "t": "west",
+    "pron": "padamara",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "uphill",
+    "t": "uphill",
+    "pron": "yettugadda/konda pyki",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "downhill",
+    "t": "downhill",
+    "pron": "konda kindaki",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Taxi!",
+    "t": "Taxi!",
+    "pron": "Auto",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me to _____, please.",
+    "t": "Take me to _____, please.",
+    "pron": "nannu -- ki teesukuvellandi",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "How much does it cost to get to _____?",
+    "t": "How much does it cost to",
+    "pron": null,
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me there, please.",
+    "t": "Take me there, please.",
+    "pron": "nannu akkadiki teesukuvellandi",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "I will stay for _____ night(s).",
+    "t": ".",
+    "pron": "Ikkada nenu -- raatrulu unta",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "A table for one person/two people, please.",
+    "t": "A table for one person/two people, please.",
+    "pron": "okallaki/iddariki oka balla",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look at the menu, please?",
+    "t": "Can I look at the menu, please?",
+    "pron": "Daicheesi, nenu menu choodachaa?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look in the kitchen?",
+    "t": "Can I look in the kitchen?",
+    "pron": "wontagadi choodavacha?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a house specialty?",
+    "t": "Is there a house specialty? (akkada ellu pratyekata enti..?)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a local specialty?",
+    "t": "Is there a local specialty? (akka local pratyekata unda..?)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I'm a vegetarian.",
+    "t": "I'm a vegetarian.",
+    "pron": "nenu Saakaaharini",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat pork.",
+    "t": "I don't eat pork.",
+    "pron": "Nenu Pandi Mamsam Tinanu",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat beef.",
+    "t": "I don't eat beef.",
+    "pron": "Nenu Goddu Mamsam Tinanu",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I only eat kosher food.",
+    "t": "I only eat kosher food.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can you make it \"lite\", please?",
+    "t": "Can you make it \"lite\", please?",
+    "pron": "dayachesi Neyyi/Noona thakkuva chayyagalara?",
+    "note": "less oil/butter/lard",
+    "section": "Eating"
+   },
+   {
+    "en": "fixed-price meal",
+    "t": "fixed-price meal (\"bojanam okate dhara\")",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "à la carte",
+    "t": "à la carte",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "breakfast",
+    "t": "breakfast",
+    "pron": "alpaharam",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "brunch",
+    "t": "brunch (\"Tiffin\")",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "lunch",
+    "t": "lunch",
+    "pron": "bhojanam",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": "tea (teneeru)",
+    "pron": null,
+    "note": "teneeru",
+    "section": "Eating"
+   },
+   {
+    "en": "super",
+    "t": "super",
+    "pron": "chala bagundi",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want _____.",
+    "t": "I want _____.",
+    "pron": "Naku kavali...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want a dish containing _____.",
+    "t": "I want a dish containing _____.",
+    "pron": "Naaku _____ unna vanta kaavaali",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "chicken",
+    "t": "chicken",
+    "pron": "kodi mamsam",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beef",
+    "t": "beef",
+    "pron": "goddu mamsam",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "fish",
+    "t": "fish",
+    "pron": "cheapa",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "ham",
+    "t": "ham",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "sausage",
+    "t": "sausage",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "eggs",
+    "t": "eggs",
+    "pron": "guddu(singular),gudlu(plural)",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salad",
+    "t": "salad ( tinataniki anni rakalu veg/fruits mukkalu gaa kosinavi )",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) vegetables",
+    "t": "(fresh) vegetables",
+    "pron": "Taaja Kooragayalu",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) fruit",
+    "t": "(fresh) fruit",
+    "pron": "Taaja Pandlu",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "bread",
+    "t": "bread",
+    "pron": "Rottea",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "toast",
+    "t": "toast (doraga vepinadi )",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "noodles",
+    "t": "noodles ()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "rice",
+    "t": "rice",
+    "pron": "Annam",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beans",
+    "t": "beans",
+    "pron": "Chikkudu",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a glass of _water____?",
+    "t": "May I have a glass of _____?",
+    "pron": "naaku oka lota neellu___ ivvagalara?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a cup of _tea____?",
+    "t": "May I have a cup of _____? (oka cup tea ivvandi)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a bottle of _____?",
+    "t": "May I have a bottle of _____?",
+    "pron": "naku oka _____bottel kavali",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "coffee",
+    "t": "coffee",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": "tea",
+    "pron": "teaneeru",
+    "note": "drink",
+    "section": "Eating"
+   },
+   {
+    "en": "juice",
+    "t": "juice",
+    "pron": "rasam",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(bubbly) water",
+    "t": "water",
+    "pron": "neellu / neeru",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "water",
+    "t": "water",
+    "pron": "neellu",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beer",
+    "t": "beer",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "red/white wine",
+    "t": "red/white wine",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have some _____?",
+    "t": "May I have some _____?",
+    "pron": "naaku koncham ____ ivvagalara?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salt",
+    "t": "salt",
+    "pron": "uppu",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "black pepper",
+    "t": "black pepper",
+    "pron": "Miriyalu",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "butter",
+    "t": "butter",
+    "pron": "venna",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Excuse me, waiter?",
+    "t": "Excuse me, waiter?",
+    "pron": "...",
+    "note": "getting attention of server",
+    "section": "Eating"
+   },
+   {
+    "en": "I'm finished.",
+    "t": "I'm finished. ( nenu purti chesanu )",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "It was delicious.",
+    "t": "It was delicious.",
+    "pron": "adi chaalaa kamma gaa vundi",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Please clear the plates.",
+    "t": "Please clear the plates.",
+    "pron": "dayachesi plates theeseyandi",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "The check, please.",
+    "t": "The check, please.",
+    "pron": "dayachesi cheque ivvandi",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Do you serve alcohol?",
+    "t": "Do you serve alcohol?",
+    "pron": "Mandhu unda?",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Is there table service?",
+    "t": "Is there table service?",
+    "pron": "Table service unda",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A beer/two beers, please.",
+    "t": "A beer/two beers, please.",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A glass of red/white wine, please.",
+    "t": "A glass of red/white wine, please.",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A pint, please.",
+    "t": "A pint, please.",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A bottle, please.",
+    "t": "A bottle, please.",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "_____ (hard liquor) and _____ (mixer), please.",
+    "t": "_____ and _____, please.",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "whiskey",
+    "t": "whiskey",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "vodka",
+    "t": "vodka",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "rum",
+    "t": "rum",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "water",
+    "t": "water",
+    "pron": "neeru / neellu",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "club soda",
+    "t": "club soda",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "tonic water",
+    "t": "tonic water",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "orange juice",
+    "t": "orange juice",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Coke",
+    "t": "Coke",
+    "pron": "...",
+    "note": "soda",
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have any bar snacks?",
+    "t": "Do you have any bar snacks?",
+    "pron": "Thinadaaniki emaina unnaya",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "One more, please.",
+    "t": "One more, please.",
+    "pron": "Inkokati",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Another round, please.",
+    "t": "Another round, please.",
+    "pron": "Inka okati",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "When is closing time?",
+    "t": "When is closing time?",
+    "pron": "Closing time enti?",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have this in my size?",
+    "t": "Do you have this in my size?",
+    "pron": "Idi naa size lo wunda?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "How much is this?",
+    "t": "How much is this?",
+    "pron": "Idi enta outhundee",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "That's too expensive.",
+    "t": "That's too expensive.",
+    "pron": "adi chaala ekkuva khareedainadi",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Would you take _____?",
+    "t": "Would you take _____?",
+    "pron": "___ni theesukuntara?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "expensive",
+    "t": "expensive",
+    "pron": "khareedainadi",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "cheap",
+    "t": "cheap",
+    "pron": "chavaka",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I can't afford it.",
+    "t": "I can't afford it.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I don't want it.",
+    "t": "I don't want it.",
+    "pron": "Naku Idi vaddu",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "You're cheating me.",
+    "t": "You're cheating me.",
+    "pron": "nuvvu nannu mosam chesthunnaavu",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I'm not interested.",
+    "t": "I'm not interested.",
+    "pron": "naku istam ledu",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "OK, I'll take it.",
+    "pron": "sare Theesukunta",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Can I have a bag?",
+    "t": "Can I have a bag?",
+    "pron": "naku oka sanchi Ivvagalara...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Do you ship (overseas)?",
+    "t": "Do you ship (overseas)?",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I need...",
+    "t": "I need...",
+    "pron": "naku avasaram...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...toothpaste.",
+    "t": "...toothpaste.",
+    "pron": "Dhanthadhavana churnam...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a toothbrush.",
+    "t": "...a toothbrush.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...tampons.",
+    "t": "...tampons.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...soap.",
+    "t": "...soap.",
+    "pron": "sabbu",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...shampoo.",
+    "t": "...shampoo.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...pain reliever.",
+    "t": "...pain reliever.",
+    "pron": "...Noppi nivarini",
+    "note": "e.g., aspirin or ibuprofen",
+    "section": "Shopping"
+   },
+   {
+    "en": "...cold medicine.",
+    "t": "...cold medicine.",
+    "pron": "jalubu mandu",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...stomach medicine.",
+    "t": "...stomach medicine.",
+    "pron": "kadupu noppi mandu/ potta noppi mandu",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a razor.",
+    "t": "...a razor.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an umbrella.",
+    "t": "...an umbrella.",
+    "pron": "godugu",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...sunblock lotion.",
+    "t": "...sunblock lotion.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a postcard.",
+    "t": "...a postcard.",
+    "pron": "utharam",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...postage stamps.",
+    "t": "...postage stamps.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...batteries.",
+    "t": "...batteries.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...writing paper.",
+    "t": "...writing paper.",
+    "pron": "...vrasukone kaagithamu",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a pen.",
+    "t": "...a pen.",
+    "pron": "kalamu",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language books.",
+    "t": "...English-language books.",
+    "pron": "aangla basha pustakamulu",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language magazines.",
+    "t": "...English-language magazines.",
+    "pron": "...aangla basha patrikalu",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-language newspaper.",
+    "t": "...an English-language newspaper.",
+    "pron": "oka aangla basha varthaapatrika",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-English dictionary.",
+    "t": "...an English-English dictionary.",
+    "pron": "oka aanglamu-aanglamu nighantuvu...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I want to rent a car.",
+    "t": "I want to rent a car. (naaku caru addeku kavali)",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Can I get insurance?",
+    "t": "Can I get insurance?",
+    "pron": "Naaku bhima vastunda?",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "stop",
+    "t": "stop",
+    "pron": "aagumu",
+    "note": "on a street sign",
+    "section": "Driving"
+   },
+   {
+    "en": "one way",
+    "t": "one way (oka vaipu margam)",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "yield",
+    "t": "yield",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "no parking",
+    "t": "no parking",
+    "pron": "Ichchata vaahanamulu niluparaadu",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "speed limit",
+    "t": "speed limit (parimita vegam)",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "gas (petrol) station",
+    "t": "petrol bunk (banku)",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "petrol",
+    "t": "petrol ()",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "diesel",
+    "t": "diesel",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "I haven't done anything wrong.",
+    "t": "I haven't done anything wrong.",
+    "pron": "nenu ye tappu cheyyaledu",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "It was a misunderstanding.",
+    "t": "It was a misunderstanding.",
+    "pron": "nannu apardam chesukunnaru",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Where are you taking me?",
+    "t": "Where are you taking me?",
+    "pron": "nannu ekkadiki teesuku veltunnaru",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Am I under arrest?",
+    "t": "Am I under arrest?",
+    "pron": "nenu khaidu cheya baddana ?( nannu khaidu chesaara?",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I am an American/Australian/British/Canadian citizen.",
+    "t": "I am an American/Australian/British/Canadian citizen.",
+    "pron": "nenu oka American/Australian/British/Canadian citizen",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to the American/Australian/British/Canadian embassy/consulate.",
+    "t": "I need to talk to the American/Australian/British/Canadian embassy/consulate.",
+    "pron": "nenu maa embassy tho maatlaadaali",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to a lawyer.",
+    "t": "I want to talk to a lawyer.",
+    "pron": "nenu oka lawyer tho maatlaadaali",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Can I just pay a fine now?",
+    "t": "Can I just pay a fine now?",
+    "pron": "nenu jarimaana kattavaccha?",
+    "note": null,
+    "section": "Authority"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

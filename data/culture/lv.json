@@ -1,0 +1,2880 @@
+{
+ "id": "lv",
+ "name": "Latvian",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "lv",
+ "countries": [
+  {
+   "name": "Latvia",
+   "iso2": "LV",
+   "share": 61,
+   "cldrStatus": "official",
+   "url": "https://en.wikivoyage.org/wiki/Latvia",
+   "rev": 5445149,
+   "respect": [
+    "Latvians in general are fairly reserved and generally respect others' personal space, for example, Latvians do not usually greet strangers unless introduced by someone.",
+    "As with many countries in Europe, inquiring about someone's salary or talking about your own is uncommon and not recommended. Similarly, personal, political, or religious convictions are no-go areas until you're better acquainted with someone.",
+    "Littering is considered bad manners and is against the law. Offenders may be fined.",
+    "It is considered polite in Latvian culture to hold a door open for someone, let others board a bus or a train first etc. This applies to men letting women go first in particular.",
+    "The swastika symbol (Latvian: ugunskrusts or pērkonkrusts, \"fire cross\" or \"thunder cross\") is a common ornament in embroideries in Latvian folk costumes and contemporary souvenirs and was considered a pagan religious symbol for centuries. It is supposed to bring luck, energy and fire. There is no connection of this symbol to Nazi Germany, and any attempts to hint at one will be considered offensive.",
+    "You should be careful when talking to Latvians about politics and history, especially about the Soviet Union. As Latvia became a Soviet republic after World War II, many Latvians, especially of the older generations, have strong opinions about the topic. There is an annual ceremony in March commemorating the veterans of the Latvian Legion; while it fought as part of the German Waffen-SS (its Latvian members having mostly been drafted by the occupiers), its role in fighting the Soviet occupation is generally seen as more important.",
+    "The legal status of ethnic Russians in Latvia is also a sensitive issue, as a lot of them are stateless permanent residents, and the Latvian government requires them to pass a Latvian language test to be eligible for citizenship. Many ethnic Russians regard this as discriminatory, while fair amount of ethnic Latvians regard them as illegal immigrants who moved to Latvia under Soviet occupation, and insist that the government is being exceedingly generous in even allowing them to remain in Latvia in the first place.",
+    "Many ethnic Russians, especially older generations, get their news from state-controlled Russian media. This means they to a large extent share the sensitive issues that prevail in Russia."
+   ],
+   "talk": [
+    "The Russian-speaking minority is quite protective of their language and culture, and often complains that the Latvian government is intentionally forcing a completely foreign culture upon them. The government denies these claims and some Latvian politicians argue that Russia encourages such sentiments.",
+    "Some ethnic Latvians may find it offensive to be addressed in Russian due to its association with the Soviet Union.",
+    "Given this difficult situation, you may face bad attitudes from some people for using the wrong language. If this ever happens, mention that you're not from Latvia; locals' attitudes will improve immediately.",
+    "Latvian (latviešu valoda) is the only official language in Latvia. Natively spoken by around 1.5 million people in Latvia and abroad (Ireland, United Kingdom, Canada, USA, Russia, Brazil and Australia), it belongs to the Baltic language group of Indo-European languages. It is related to Lithuanian but is different enough to be hard to grasp even for native Lithuanian speakers. Latgalian (latgalīšu volūda), spoken by roughly 10%, is closely related, officially regarded as a variant of Latvian, with equal legal status but still marginalized and not used in state institutions. The third language with official status is Livonian (līvõ kēļ), which became extinct in 2013 with the death of the last native speaker. There are about 40 reported speakers and 210 having reported some knowledge of the language.",
+    "Latvian uses the Latin script, expanded with diacritics; there are 33 letters in the alphabet, which is mostly phonetic, making pronunciation of Latvian generally easy to learn. The stress is almost always placed at the start of the word – on the first syllable. However, there are various complicated rules for some letters such as e and o, and there may be different words that are spelled the same, with meaning changed with pronunciation. Some words are borrowed from other languages and are fairly easy to comprehend (such as restorāns), but others have different roots. The language has complex grammar rules and is considered to be among the more difficult languages to learn.",
+    "Should you decide to learn some Latvian to communicate with the locals, you should be prepared that some of the locals will only answer you in Russian, if they will answer you at all. This behaviour is not necessarily malicious, but could be because the person is much more proficient in the Russian language than in the Latvian language. If you also speak Russian, the choice is easy; otherwise, speak English - insisting on speaking Latvian will for certain create an awkward situation. People working in public services are required by law to speak Latvian.",
+    "Latvia is home to a large Slavic (Russian/Ukrainian/Belarusian/Polish) minority. The younger generation of these people typically speak Russian as their native language and Latvian as their second language, though older people who grew up under Soviet rule usually do not speak any Latvian. In some pockets of Latvia, Russian is more commonly spoken than Latvian. Apart from being the native language of a minority group, Russian is widely spoken at large as a second language, but its use is gradually declining. Generally speaking, the older generation of Latvians is more likely to be proficient in Russian, as Russian was compulsory during the Soviet period. There is a very good chance of finding Russian literature of any age in their original language in Latvia.",
+    "When the country gained independence, the study of Russian in schools was replaced with English as a second language, meaning that younger Latvians are more likely to speak the latter. English is widely spoken by the younger generation that grew up after independence, but the generations that grew up under Soviet rule typically do not speak any English.",
+    "Just like in the rest of the Baltics, German is a popular foreign language. Although it's not as common as English, those working in tourism know enough of the language to get by."
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Latvian phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Latvian_phrasebook",
+  "rev": 5091651,
+  "pronunciation": [
+   "In Latvian, the stress is almost always on the first syllable.",
+   "Notice that there are long and short vowel sounds in Latvian.",
+   "a: as in 'u' in \"cup\"",
+   "ā: as in 'a' in \"bark\", a long sound",
+   "e: as in 'e' in \"pet\" and 'a' in \"fat\"",
+   "ē: as in 'ai' in \"fair\" and 'a' in \"spar\", but longer",
+   "i: as in 'i' in \"pin\"",
+   "ī: as in 'ee' in \"speed\", a long sound",
+   "o: as in 'o' in \"pot\" and 'oa' in \"oats\" or 'aw' in \"law\"",
+   "u: as in 'u' in \"put\"",
+   "ū: as in 'oo' in \"pool\", a long sound",
+   "b: as 'b' in \"ball\"",
+   "c: as 'ts' in \"bits\"",
+   "č: as 'ch' in \"chest\"",
+   "d: as 'd' in \"dog\"",
+   "dz: as 'ds' in \"beds\"",
+   "dž: as 'j' in \"job\"",
+   "f: as 'f' in \"fish\"",
+   "g: as 'g' in \"grass\" [hard g sound]",
+   "ģ: as 'ju' in \"judge\"",
+   "h: as 'h' in \"hot\"",
+   "j: as 'y' in \"yes\"",
+   "k: as 'k' in \"kite\"",
+   "ķ: as 'c' in \"cute\"",
+   "l: as 'l' in \"lid\"",
+   "ļ: as 'li' in \"million\"",
+   "m: as 'm' in \"money\"",
+   "n: as 'n' in \"noise\"",
+   "ņ: as 'ny' in \"new\"",
+   "p: as 'p' in \"pet\"",
+   "r: trilled as Spanish 'r'",
+   "s: as 's' in \"sand\"",
+   "š: as 'sh' in \"ship\"",
+   "t: as 't' in \"top\"",
+   "v: as 'v' in \"vest\"",
+   "z: as z' in \"zebra\"",
+   "ž: as 'su' in \"pleasure\"",
+   "ai: as 'i' in \"dive\"",
+   "au: as 'ow' in \"now\"",
+   "ei: as 'ay' in \"may\"",
+   "ie: as 'ea' in \"fear\"",
+   "oi: as 'oy' in \"toy\"",
+   "ui: as 'ui' in \"Luis\""
+  ],
+  "register": [],
+  "phrases": [
+   {
+    "en": "OPEN",
+    "t": "ATVĒRTS",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "CLOSED",
+    "t": "AIZVĒRTS",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "ENTRANCE",
+    "t": "IEEJA",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "EXIT",
+    "t": "IZEJA",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "PUSH",
+    "t": "GRŪST",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "PULL",
+    "t": "VILKT",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "TOILET",
+    "t": "TUALETE",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "MEN",
+    "t": "VĪRIEŠIEM",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "WOMEN",
+    "t": "SIEVIETĒM",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "FORBIDDEN",
+    "t": "AIZLIEGTS",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "Sveika! [f], Sveiks! [m]",
+    "pron": "SVEH-ee-kah / SVEH-eeks",
+    "note": "genderized",
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "Sveiki!, Sveicināti!",
+    "pron": "SVEK-kee / SVYEH-tsee-NAH-tee",
+    "note": "generally speaking",
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "Kā jums klājas?",
+    "pron": "kahh yooms KLAHH-yuhs?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Fine, thank you.",
+    "t": "Labi, paldies.",
+    "pron": "LAH-bee, PUHL-dyehs",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "Kā jūs sauc?",
+    "pron": "kaah yoos sowts?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "My name is ______.",
+    "t": "Mani sauc______.",
+    "pron": "MAH-nee sowts_____ .",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I'm pleased to meet you.",
+    "t": "Prieks iepazīties.",
+    "pron": "pryehks EA-puh-zee-tyehs",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please",
+    "t": "Lūdzu.",
+    "pron": "LOO-dzoo",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you",
+    "t": "Paldies.",
+    "pron": "PUHL-dyehs",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "You're welcome.",
+    "t": "Lūdzu.",
+    "pron": "LOO-dzoo",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes.",
+    "t": "Jā.",
+    "pron": "yahh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No.",
+    "t": "Nē.",
+    "pron": "neh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Atvainojiet.",
+    "pron": "UHT-vay-noh-yeht",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I'm sorry.",
+    "t": "Piedodiet.",
+    "pron": "pyeh-DOH-dyeht",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "Uz redzēšanos.",
+    "pron": "ooz REHD-zehh-shuh-nohs",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "Atā.",
+    "pron": "UH-tahh",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "I can't speak Latvian [well].",
+    "t": "Es nemāku latviešu valodu [labi].",
+    "pron": "ehs neh-MAA-koo luht-VYEH-shoo vuh-LOH-doo [luh-bee]",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak English?",
+    "t": "Vai Jūs runājat angliski?",
+    "pron": "VUH-ee yoos ROO-nyaaht UHN-glys-kee?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Is there someone here who speaks English?",
+    "t": "Vai te ir kāds, kurš runā angliski?",
+    "pron": "VUH-ee teh eer kaads, kursh ROO-naa AHN-glys-kee?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Help!",
+    "t": "Palīgā!",
+    "pron": "PUH-lee-gaah!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Look out!",
+    "t": "Uzmanies!",
+    "pron": "OOZ-mah-nyehs!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning",
+    "t": "Labrīt",
+    "pron": "luh-BREET",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good day",
+    "t": "Labdien",
+    "pron": "luhb-DYEHN",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good evening",
+    "t": "Labvakar",
+    "pron": "luhd-VUH-kuhr",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night",
+    "t": "Ar labu nakti.",
+    "pron": "uhr LUH-boo NUHK-tee",
+    "note": "to sleep",
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand.",
+    "t": "Es nesaprotu.",
+    "pron": "ehs NEH-suh-proh-too",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where is the toilet?",
+    "t": "Kur ir tualete?",
+    "pron": "koor eer TWAH-leh-teh?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Leave me alone.",
+    "t": "Ej prom.",
+    "pron": "ey prohm",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Don't touch me!",
+    "t": "Neaizskar mani!",
+    "pron": "neh-AYZS-kahr MAH-nee",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'll call the police.",
+    "t": "Es izsaukšu policiju.",
+    "pron": "ehs EEZ-sowk-shoo poh-LEE-tsyoo",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Police!",
+    "t": "Policija!",
+    "pron": "poh-LEE-tsyah",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Stop! Thief!",
+    "t": "Ķeriet zagli!",
+    "pron": "KYEH-ryeht ZAH-glee",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Help!",
+    "t": "Palīgā!",
+    "pron": "Pah-lee-gaa",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need your help.",
+    "t": "Man vajag jūsu palīdzību.",
+    "pron": "mahn VAY-ahg YOO-soo pah-LEE-jee-boo",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "It's an emergency.",
+    "t": "Ir avārijas situācija.",
+    "pron": "ihr ah-VAA-ryahs see-TWAA-tsyah",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm lost.",
+    "t": "Esmu apmaldījies (male)/apmaldījusies (female).",
+    "pron": "EHS-moo ahp-MAHL-dee-yehs/ ahp-MAHL-dee-yoo-syehs",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my bag.",
+    "t": "Es pazaudēju savu somu.",
+    "pron": "ehs pah-ZOW-dehh-yoo SAH-voo SOH-moo",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my wallet.",
+    "t": "Es pazaudēju savu maku.",
+    "pron": "ehs pah-ZOW-dehh-yoo SAH-voo MAH-koo",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm sick.",
+    "t": "Esmu slims (male)/slima (female).",
+    "pron": "EHS-moo sleems/ SLEE-mah",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I've been injured.",
+    "t": "Es esmu ievainots.",
+    "pron": "ehs EHS-moo ie-VAI-nohts",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need a doctor.",
+    "t": "Man vajag ārstu.",
+    "pron": "mahn VAI-ahg AARS-too",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Can I use your phone?",
+    "t": "Vai es drīkstu izmantot jūsu telefonu?",
+    "pron": "vai ehs DREEKS-too eez-MAHN-toht YOO-soo teh-leh-FOH-noo?",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "0",
+    "t": "nulle",
+    "pron": "NOOL-leh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1",
+    "t": "viens",
+    "pron": "vyehns",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2",
+    "t": "divi",
+    "pron": "DIH-vih",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "3",
+    "t": "trīs",
+    "pron": "trees",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "4",
+    "t": "četri",
+    "pron": "CHEH-trih",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "5",
+    "t": "pieci",
+    "pron": "PYEH-tsih",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "6",
+    "t": "seši",
+    "pron": "SEH-shih",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "7",
+    "t": "septiņi",
+    "pron": "SEHP-tih-nyih",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "8",
+    "t": "astoņi",
+    "pron": "UHS-toa-nyih",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "9",
+    "t": "deviņi",
+    "pron": "DEH-vee-nyih",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10",
+    "t": "desmit",
+    "pron": "DEHS-miht",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "11",
+    "t": "vienpadsmit",
+    "pron": "VYEH-puhds-miht",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "12",
+    "t": "divpadsmit",
+    "pron": "DIHV-puhds-miht",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "13",
+    "t": "trīspadsmit",
+    "pron": "TREES-puhds-miht",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "14",
+    "t": "četrpadsmit",
+    "pron": "CHEHTR-puhds-miht",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "15",
+    "t": "piecpadsmit",
+    "pron": "PYEHTS-puhds-miht",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "16",
+    "t": "sešpadsmit",
+    "pron": "SEHSH-puhds-miht",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "17",
+    "t": "septiņpadsmit",
+    "pron": "SEHP-tihny-puhds-miht",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "18",
+    "t": "astoņpadsmit",
+    "pron": "UHS-tawny-puhds-miht",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "19",
+    "t": "deviņpadsmit",
+    "pron": "DEH-vihny-puhds-miht",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "20",
+    "t": "divdesmit",
+    "pron": "DIHV-dehs-miht",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "21",
+    "t": "divdesmit viens",
+    "pron": "DIHV-dehs-miht vyehns",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "22",
+    "t": "divdesmit divi",
+    "pron": "DIHV-dehs-miht DIH-vih",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "23",
+    "t": "divdesmit trīs",
+    "pron": "DIHV-dehs-miht trees",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "30",
+    "t": "trīsdesmit",
+    "pron": "TREES-dehs-miht",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "40",
+    "t": "četrdesmit",
+    "pron": "CHEHTR-dehs-miht",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "50",
+    "t": "piecdesmit",
+    "pron": "PYEHTS-dehs-miht",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "60",
+    "t": "sešdesmit",
+    "pron": "SEHSH-dehs-miht",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "70",
+    "t": "septiņdesmit",
+    "pron": "SEHP-teeny-dehs-miht",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "80",
+    "t": "astoņdesmit",
+    "pron": "UHS-tohny-dehs-miht",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "90",
+    "t": "deviņdesmit",
+    "pron": "DEH-veeny-dehs-miht",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100",
+    "t": "simts",
+    "pron": "sihmts",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "200",
+    "t": "divi simti",
+    "pron": "DIH-vih SIHM-tih",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "300",
+    "t": "trīs simti",
+    "pron": "trees SIHM-tih",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1000",
+    "t": "tūkstots",
+    "pron": "TOOKS-tohts",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000",
+    "t": "miljons",
+    "pron": "MIH-lyohns",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000,000",
+    "t": "miljards",
+    "pron": "MIH-lyahrds",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000,000,000",
+    "t": "biljons",
+    "pron": "BIH-lyohns",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "number _____",
+    "t": "numurs _____",
+    "pron": "NOO-moors",
+    "note": "train, bus, etc.",
+    "section": "Numbers"
+   },
+   {
+    "en": "half",
+    "t": "pus",
+    "pron": "poos",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "less",
+    "t": "mazāk",
+    "pron": "MUH-zahk",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "more",
+    "t": "vairāk",
+    "pron": "VAY-rahk",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "What time is it?",
+    "t": "Cik ir pulkstenis?",
+    "pron": "tsihk ihr PUHLKS-teh-nihs",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "What time?",
+    "t": "Cikos?",
+    "pron": "TSIH-kohs",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "When?",
+    "t": "Kad?",
+    "pron": "kahd",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "now",
+    "t": "tagad",
+    "pron": "TAH-gahd",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "later",
+    "t": "vēlāk",
+    "pron": "VAA-lahk",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "second",
+    "t": "sekunde",
+    "pron": "SEH-koon-deh",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "minute",
+    "t": "minūte",
+    "pron": "MIH-noo-teh",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "half an hour",
+    "t": "pusstunda",
+    "pron": "PUHSS-tuhn-duh",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "hour",
+    "t": "stunda",
+    "pron": "STUHN-duh",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "morning",
+    "t": "rīts",
+    "pron": "reet",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "in the morning",
+    "t": "no rīta",
+    "pron": "naw reetah",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "evening",
+    "t": "vakars",
+    "pron": "VUH-kuhrs",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "in the evening",
+    "t": "vakarā",
+    "pron": "VUH-kuh-rah",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "night",
+    "t": "nakts",
+    "pron": "nuhkts",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "one o'clock",
+    "t": "pulkstens viens",
+    "pron": "POOLKS-tehns vyehns",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock",
+    "t": "pulkstens divi",
+    "pron": "POOLKS-tehns DIH-vih",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "three o'clock",
+    "t": "pulkstens trīs",
+    "pron": "POOLKS-tehns trees",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "four o'clock",
+    "t": "pulkstens četri",
+    "pron": "POOLKS-tehns CHEH-trih",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "five o'clock",
+    "t": "pulkstens pieci",
+    "pron": "POOLKS-tehns PYEH-tsih",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "six o'clock",
+    "t": "pulkstens seši",
+    "pron": "POOLKS-tehns SEH-shih",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "seven o'clock",
+    "t": "pulkstens septiņi",
+    "pron": "POOLKS-tehns SEHP-tih-nyih",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "eight o'clock",
+    "t": "pulkstens astoņi",
+    "pron": "POOLKS-tehns UHS-toh-nyih",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "nine o'clock",
+    "t": "pulkstens deviņi",
+    "pron": "POOLKS-tehns DEH-vih-nyih",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "ten o'clock",
+    "t": "pulkstens desmit",
+    "pron": "POOLKS-tehns DEHS-miht",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "eleven o'clock",
+    "t": "pulkstens vienpadsmit",
+    "pron": "POOLKS-tehns VYEHN-puhds-miht",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "twelve o'clock",
+    "t": "pulkstens divpadsmit",
+    "pron": "POOLKS-tehns DIHV-puhds-miht",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "quarter to six, 17:45",
+    "t": "bez piecpadsmit seši",
+    "pron": "behz PYEHTS-pahds-miht SEH-shih",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "quarter past six, 18:15",
+    "t": "piecpadsmit pāri sešiem",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "half past seven, 18:30",
+    "t": "pusseptiņi",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "_____ minute",
+    "t": "_____ minūte(s)",
+    "pron": "MIH-noo-teh",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ hour",
+    "t": "_____ stunda(s)",
+    "pron": "STOON-dah(s)",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ day",
+    "t": "_____ diena(s)",
+    "pron": "DYEH-nah(s)",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ week",
+    "t": "_____ nedēļa(s)",
+    "pron": "NEH-dehh-lyah(s)",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ month",
+    "t": "_____ mēnesis(mēneši)",
+    "pron": "MEHH-neh-sees(MEHH-neh-shih)",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ year",
+    "t": "_____ gads(gadi)",
+    "pron": "gahds(GAH-dih)",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "today",
+    "t": "šodien",
+    "pron": "SHAW-dyehn",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "yesterday",
+    "t": "vakar",
+    "pron": "VUH-kuhr",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "tomorrow",
+    "t": "rīt",
+    "pron": "reet",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "this week",
+    "t": "šonedēļ",
+    "pron": "shaw-NEH-deh-ly",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "last week",
+    "t": "pagājušo nedēļ",
+    "pron": "PUH-gah-yoo-shwa NEH-dehly",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "next week",
+    "t": "nākamnedēļ",
+    "pron": "NAH-kuhm-NEH-dehly",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Monday",
+    "t": "pirmdiena",
+    "pron": "PIHRM-dyeh-nuh",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Tuesday",
+    "t": "otrdiena",
+    "pron": "AWTR-dyeh-nuh",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Wednesday",
+    "t": "trešdiena",
+    "pron": "TREHSH-dyeh-nuh",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Thursday",
+    "t": "ceturtdiena",
+    "pron": "TSAH-tuhrt-dyeh-nuh",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Friday",
+    "t": "piektdiena",
+    "pron": "PYEHKT-dyeh-nuh",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Saturday",
+    "t": "sestdiena",
+    "pron": "SAHST-dyeh-nuh",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Sunday",
+    "t": "svētdiena",
+    "pron": "SVEHT-dyeh-nuh",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "January",
+    "t": "janvāris",
+    "pron": "YUHN-vah-rihs",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "February",
+    "t": "februāris",
+    "pron": "FEH-brwah-rihs",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "March",
+    "t": "marts",
+    "pron": "muhrts",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "April",
+    "t": "aprīlis",
+    "pron": "UH-pree-lihs",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "May",
+    "t": "maijs",
+    "pron": "maiys",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "June",
+    "t": "jūnijs",
+    "pron": "YOO-niys",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "July",
+    "t": "jūlijs",
+    "pron": "YOO-liys",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "August",
+    "t": "augusts",
+    "pron": "OW-guhsts",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "September",
+    "t": "septembris",
+    "pron": "SEHP-tehm-brihs",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "October",
+    "t": "oktobris",
+    "pron": "OHK-toh-brihs",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "November",
+    "t": "novembris",
+    "pron": "NOH-vehm-brihs",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "December",
+    "t": "decembris",
+    "pron": "DEHT-sehm-brihs",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "hour",
+    "t": "stunda",
+    "pron": "STUHN-duh",
+    "note": null,
+    "section": "Writing time and date"
+   },
+   {
+    "en": "minute",
+    "t": "minūte",
+    "pron": "MIH-noo-teh",
+    "note": null,
+    "section": "Writing time and date"
+   },
+   {
+    "en": "seconds",
+    "t": "sekundes",
+    "pron": "SEH-koon-dehs",
+    "note": null,
+    "section": "Writing time and date"
+   },
+   {
+    "en": "o'clock",
+    "t": "pulksten",
+    "pron": "PUHLK-stehn",
+    "note": null,
+    "section": "Writing time and date"
+   },
+   {
+    "en": "What time (is it)?",
+    "t": "Cik pulkstenis? Cikos (tas ir)?",
+    "pron": "...",
+    "note": null,
+    "section": "Writing time and date"
+   },
+   {
+    "en": "It's______o'clock.",
+    "t": "Pulkstenis ir_____.",
+    "pron": "PUHLK-steh-nihs ihr",
+    "note": null,
+    "section": "Writing time and date"
+   },
+   {
+    "en": "black",
+    "t": "melns",
+    "pron": "mahlns",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "white",
+    "t": "balts",
+    "pron": "buhlts",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "gray",
+    "t": "pelēks",
+    "pron": "PEH-lehhks",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "red",
+    "t": "sarkans",
+    "pron": "SUHR-kuhns",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "blue",
+    "t": "zils",
+    "pron": "zihls",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "yellow",
+    "t": "dzeltens",
+    "pron": "DZAHL-tahns",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "green",
+    "t": "zaļš",
+    "pron": "zuhlysh",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "orange",
+    "t": "oranžs",
+    "pron": "OH-ruhnzh",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "purple",
+    "t": "violets/lillā",
+    "pron": "VYOH-lehts/LIHL-lahh",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "brown",
+    "t": "brūns",
+    "pron": "broons",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "pink",
+    "t": "sārts",
+    "pron": "sahrts",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "car",
+    "t": "mašīna",
+    "pron": "MAH-shee-nah",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "taxi",
+    "t": "taksometrs",
+    "pron": "TAHK-soh-mehtrs",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "bus",
+    "t": "autobuss",
+    "pron": "OW-toh-boos",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "van",
+    "t": "furgons",
+    "pron": "FOOR-gohns",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "truck",
+    "t": "kravas mašīna",
+    "pron": "Krah-wahs mah-shee-nah",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "trolley",
+    "t": "trolejbuss",
+    "pron": "TROH-lei-boos",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "tram",
+    "t": "tramvajs",
+    "pron": "TRAHM-vays",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "train",
+    "t": "vilciens",
+    "pron": "VIHL-tsyehns",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "subway",
+    "t": "Metro",
+    "pron": "MEH-troh",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "ship",
+    "t": "kuģis",
+    "pron": "KUH-gyihs",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "boat",
+    "t": "laiva",
+    "pron": "LAI-vah",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "ferry",
+    "t": "prāmis",
+    "pron": "PRAH-mis",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "helicopter",
+    "t": "helikopters",
+    "pron": "HEH-lih-kohp-tehrs",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "airplane/airline",
+    "t": "lidmašīna",
+    "pron": "LIHD-mah-shee-nah",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "bicycle",
+    "t": "velosipēds",
+    "pron": "VEH-loh-sih-pehhds",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "motorcycle",
+    "t": "motocikls",
+    "pron": "MOH-toh-tsihkls",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "carriage",
+    "t": "pārvadāšanas",
+    "pron": "PAHHR-vah-dahh-shah-nahs",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "Where can I buy tickets?",
+    "t": "Kur var nopirkt biļetes?",
+    "pron": "koor vuhr NAW-pihrkt BIH-lyeh-tehs?",
+    "note": null,
+    "section": "Buying Tickets"
+   },
+   {
+    "en": "I want to travel to...",
+    "t": "Vēlos braukt uz...",
+    "pron": "VAI-lohs browkt uhz",
+    "note": null,
+    "section": "Buying Tickets"
+   },
+   {
+    "en": "Do I need to book/make a reservation?",
+    "t": "Vai man jārezervē? (...)",
+    "pron": null,
+    "note": null,
+    "section": "Buying Tickets"
+   },
+   {
+    "en": "Is it sold out?",
+    "t": "Tas ir izpārdots?",
+    "pron": "tahs ihr IHZ-pahhr-dohts?",
+    "note": null,
+    "section": "Buying Tickets"
+   },
+   {
+    "en": "Any tickets available?",
+    "t": "Vai ir biļetes?",
+    "pron": "...",
+    "note": null,
+    "section": "Buying Tickets"
+   },
+   {
+    "en": "I'd like to book/reserve a seat to...",
+    "t": "Es gribētu rezervēt/rezervēt vietu uz...",
+    "pron": "ehs GRIH-behh-too REH-zehr-veht/REH-zehr-veht VYEH-too ooz...",
+    "note": null,
+    "section": "Buying Tickets"
+   },
+   {
+    "en": "I'd like (a)...",
+    "t": "Es gribētu....",
+    "pron": "ehs GRIH-behh-too",
+    "note": null,
+    "section": "Buying Tickets"
+   },
+   {
+    "en": "...one-way ticket.",
+    "t": "...vienvirziena biļeti.",
+    "pron": "VYEHN-vihr-zyeh-nah BIH-lyeh-tih",
+    "note": null,
+    "section": "Buying Tickets"
+   },
+   {
+    "en": "...return ticket.",
+    "t": "...atgriešanās biļeti.",
+    "pron": "AHT-gryeh-shah-nahhs BIH-lyeh-tih",
+    "note": null,
+    "section": "Buying Tickets"
+   },
+   {
+    "en": "...two tickets.",
+    "t": "...divas biļetes.",
+    "pron": "DEE-vahs BIH-lyeh-tehs",
+    "note": null,
+    "section": "Buying Tickets"
+   },
+   {
+    "en": "How much is a ticket to _____?",
+    "t": "Cik maksā biļete uz _____?",
+    "pron": "tsihk MUHK-sahh BIH-lyeh-teh oohz?",
+    "note": null,
+    "section": "Bus and Train"
+   },
+   {
+    "en": "One ticket to _____, please.",
+    "t": "Vienu biļeti uz _____, lūdzu.",
+    "pron": "VYEH-nuh BIH-lyeh-tih oohz...,LOOD-zoo",
+    "note": null,
+    "section": "Bus and Train"
+   },
+   {
+    "en": "Where does this train/bus go?",
+    "t": "Kur tas vilciens / autobuss iet?",
+    "pron": "koohr tahs VIHL-tsyenhs/OW-taw-buhs iet?",
+    "note": null,
+    "section": "Bus and Train"
+   },
+   {
+    "en": "Where is the train/bus to _____?",
+    "t": "Kur ir vilciens/autobuss, kas brauc uz _____?",
+    "pron": "koohr ihr VIHL-tsyehns/OW-taw-booss, kahs browts uhz?",
+    "note": null,
+    "section": "Bus and Train"
+   },
+   {
+    "en": "Does this train/bus stop in _____?",
+    "t": "Vai vilciens/autobuss pietur _____?",
+    "pron": "vai VIHL-tsyehns/OW-toh-booss PYEH-tuhr?",
+    "note": null,
+    "section": "Bus and Train"
+   },
+   {
+    "en": "When does the train/bus for _____ leave?",
+    "t": "Kad atiet vilciens/autobuss uz _____?",
+    "pron": "kahd AH-tyeht VIHL-tsyehns/OW-toh-booss uhz?",
+    "note": null,
+    "section": "Bus and Train"
+   },
+   {
+    "en": "When will this train/bus arrive in _____?",
+    "t": "Kad vilciens/autobuss būs _____?",
+    "pron": "kahd VIHL-tsyehns/OW-toh-booss boos?",
+    "note": null,
+    "section": "Bus and Train"
+   },
+   {
+    "en": "How do I get to _____?",
+    "t": "Kā lai es tieku uz _____?",
+    "pron": "kah lai ehs TYEH-koo ooz...?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the train station?",
+    "t": "...staciju?",
+    "pron": "STAH-tsyoo?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the bus station?",
+    "t": "...autoostu?",
+    "pron": "OW-toh-aws-too?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the airport?",
+    "t": "...lidostu?",
+    "pron": "LIH-daws-too?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...downtown?",
+    "t": "...centru?",
+    "pron": "TSEHN-truh?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the youth hostel?",
+    "t": "...hosteli?",
+    "pron": "hos-tel-ih",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the _____ hotel?",
+    "t": "..._____ viesnīcu?",
+    "pron": "VYEHS-nee-tsuh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the American/Canadian/Australian/British consulate?",
+    "t": "...Amerikas/Kanādas/Austrālijas/Lielbritānijas konsulātu?",
+    "pron": "AMEH-rih-kuhs/KUH-nah-duhs/OWS-trah-lyuhs/LYEHL-brih-tah-nyuhs KOHN-soo-lah-too",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Where are there a lot of...",
+    "t": "Kur te ir daudz...",
+    "pron": "kuhr teh ihr dowdz...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...hotels?",
+    "t": "...viesnīcu?",
+    "pron": "VYEHS-nee-tsoo?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...restaurants?",
+    "t": "...restorānu?",
+    "pron": "REHS-toh-rah-noo?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...bars?",
+    "t": "...bāru?",
+    "pron": "BAH-roo?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...sites to see?",
+    "t": "...apskates vietu?",
+    "pron": "AHPS-kah-tehs VYEH-too?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Can you show me on the map?",
+    "t": "Vai jūs varētu man parādīt kartē?",
+    "pron": "vai yoos VAH-rehh-too mahn PAH-rahh-deet KAHR-teh?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "street",
+    "t": "iela",
+    "pron": "Ia-lah",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "road",
+    "t": "ceļu",
+    "pron": "TSEH-lyoo",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "avenue",
+    "t": "avēnija",
+    "pron": "AH-veh-nyah",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "boulevard",
+    "t": "bulvāris",
+    "pron": "BOOL-vahh-rihs",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "highway",
+    "t": "automaģistrāle",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn left.",
+    "t": "Pagriezties pa kreisi.",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn right.",
+    "t": "Pagriezties pa labi.",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "left",
+    "t": "pa kreisi",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "right",
+    "t": "pa labi",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "straight ahead",
+    "t": "taisni uz priekšu",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "towards the _____",
+    "t": "virzienā uz _____",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "past the _____",
+    "t": "garām _____",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "before the _____",
+    "t": "pirms _____",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Watch for the _____.",
+    "t": "Skaties, kur ir _____.",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "intersection",
+    "t": "krustojums",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "north",
+    "t": "ziemeļi",
+    "pron": "ZYEH-meh-lyih",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "south",
+    "t": "dienvidi",
+    "pron": "DYEHN-vih-dih",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "east",
+    "t": "austrumi",
+    "pron": "OWS-troo-mih",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "west",
+    "t": "rietumi",
+    "pron": "RYEH-too-mih",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "uphill",
+    "t": "kalnā",
+    "pron": "KAHL-ah",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "downhill",
+    "t": "lejā",
+    "pron": "LAY-ah",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Taxi.",
+    "t": "Taksometrs.",
+    "pron": "TAHK-soh-mehtrs",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me to _____, please.",
+    "t": "Aizvediet mani uz _____, lūdzu.",
+    "pron": "AYZ-veh-dyeht MAH-nih uhz...,LOO-dzuh",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "How much does it cost to get to _____?",
+    "t": "Cik maksā brauciens līdz _____?",
+    "pron": "...",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me there, please.",
+    "t": "Aizvediet mani uz turieni, lūdzu.",
+    "pron": "...",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Hotel",
+    "t": "Viesnīca",
+    "pron": "VYEHS-nee-tsah",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have any rooms available?",
+    "t": "Vai jums ir kāda brīva istaba?",
+    "pron": "vay yuhms ihr KAH-dah BREE-vah IHS-tah-bah?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Does the room come with...",
+    "t": "Vai šajā istabā ir...",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bedsheets?",
+    "t": "...palagi?",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a bathroom?",
+    "t": "...vannas istaba?",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a telephone?",
+    "t": "...telefons?",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a TV?",
+    "t": "...televizors?",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "How much is a room for one person/two people?",
+    "t": "Cik maksā istaba vienai personai/divām personām?",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "May I see the room first?",
+    "t": "Vai es varētu vispirms apskatīt istabu?",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "Labi, es ņemšu.",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I will stay for _____ night(s).",
+    "t": "Es palikšu ___ nakti(s).",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have a safe?",
+    "t": "Vai jums ir seifs?",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Is breakfast/supper included?",
+    "t": "Vai brokastis/vakariņas ir iekļautas cenā?",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you accept American/Australian/Canadian dollars?",
+    "t": "Vai jūs pieņemat Amerikas/Austrālijas/Kanādas dolāru?",
+    "pron": "vai yoos PYEH-nyeh-mah AMEH-rih-kahs/OWS-trahh-lyahs/KAH-nahh-dahs DOH-lahh-ruh?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept British pounds?",
+    "t": "Vai Jūs pieņemat Britu mārciņas?",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept credit cards?",
+    "t": "Vai Jūs pieņemat kredītkartes?",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change money for me?",
+    "t": "Vai Jūs varētu man samainīt naudu?",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get money changed?",
+    "t": "Kur es varētu samainīt naudu?",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change a traveler's check for me?",
+    "t": "Vai Jūs varētu man samainīt ceļojuma čekus?",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get a traveler's check changed?",
+    "t": "Kur es varētu samainīt ceļojuma čekus?",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "What is the exchange rate?",
+    "t": "Kāds ir valūtas maiņas kurss?",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where is an automatic teller machine (ATM)?",
+    "t": "Kur ir bankomāts?",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "A table for one person/two people, please.",
+    "t": "Galdiņu vienai personai/diviem cilvēkiem, lūdzu.",
+    "pron": "Gah-lts VYEH-nai PEHR-soh-nai/DIH-vyehm TSIHL-vehh-kyehm, LOO-dzuh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look at the menu, please?",
+    "t": "Vai es varu apskatīt ēdienkarti, lūdzu?",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look in the kitchen?",
+    "t": "Vai es varu ieskatīties virtuvē?",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a house specialty?",
+    "t": "Vai ir kāds firmas ēdiens?",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a local specialty?",
+    "t": "Vai ir kāds īpašs vietējais ēdiens?",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I'm a vegetarian.",
+    "t": "Es esmu veģetārietis.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat pork.",
+    "t": "Es neēdu cūkgaļu.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat beef.",
+    "t": "Es neēdu liellopu gaļu",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I only eat kosher food.",
+    "t": "Es ēdu tikai košera pārtiku.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "fixed-price meal",
+    "t": "ēdiens par fiksētu cenu",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "à la carte",
+    "t": "à la carte",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "breakfast",
+    "t": "brokastis",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "lunch",
+    "t": "pusdienas",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": "tēja",
+    "pron": "...",
+    "note": "meal",
+    "section": "Eating"
+   },
+   {
+    "en": "supper",
+    "t": "vakariņas",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want _____.",
+    "t": "Es vēlētos",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want a dish containing _____.",
+    "t": "Es vēlētos ēdienu, kas satur _____.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "chicken",
+    "t": "vistas gaļa",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beef",
+    "t": "liellopgaļa",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "pork",
+    "t": "cukas gaļa",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "fish",
+    "t": "zivs",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "ham",
+    "t": "šķiņķis",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "sausage",
+    "t": "desa",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "cheese",
+    "t": "siers",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "eggs",
+    "t": "olas",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salad",
+    "t": "salāti",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) vegetables",
+    "t": "(svaigi) dārzeņi",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) fruit",
+    "t": "(svaigi) augļi",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "bread",
+    "t": "maize",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "toast",
+    "t": "grauzdiņš",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "noodles",
+    "t": "nūdeles",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "rice",
+    "t": "rīsi",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beans",
+    "t": "pupas",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a glass of _____?",
+    "t": "Vai es varētu pasūtīt glāzi _____?",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a cup of _____?",
+    "t": "Vai es varētu pasūtīt tasi _____?",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a bottle of _____?",
+    "t": "Vai es varētu pasūtīt pudeli _____?",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "coffee",
+    "t": "kafija",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": "tēja",
+    "pron": "...",
+    "note": "drink",
+    "section": "Eating"
+   },
+   {
+    "en": "juice",
+    "t": "sula",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(bubbly) water",
+    "t": "(gāzēts) ūdens",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "water",
+    "t": "ūdens",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beer",
+    "t": "alus",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "red/white wine",
+    "t": "sarkanvīns / baltvīns",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have some _____?",
+    "t": "Man, lūdzu _____?",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salt",
+    "t": "sāls",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "black pepper",
+    "t": "melnie pipari",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "spices",
+    "t": "garšvielas",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "spicy meal",
+    "t": "ass ēdiens",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "butter",
+    "t": "sviests",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Excuse me, waiter?",
+    "t": "Atvainojiet, viesmīl?",
+    "pron": "...",
+    "note": "getting attention of server",
+    "section": "Eating"
+   },
+   {
+    "en": "I'm finished.",
+    "t": "Es esmu pabeidzis.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "It was delicious.",
+    "t": "Tas bija ļoti garšīgi....)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Please clear the plates.",
+    "t": "Lūdzu, novāciet šķīvjus.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "The check, please.",
+    "t": "Rēķinu, lūdzu.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Do you serve alcohol?",
+    "t": "Vai jums ir alkohols?",
+    "pron": "vai yuhms ihr AHL-koh-hohls?",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Is there table service?",
+    "t": "Vai apkalpojat pie galdiņiem?",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A beer/two beers, please.",
+    "t": "Vienu alu/Divus alus, lūdzu.",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A glass of red/white wine, please.",
+    "t": "glāzi sarkanvīna / baltvīna, lūdzu.",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A pint, please.",
+    "t": "pinti, lūdzu.",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A bottle, please.",
+    "t": "pudeli, lūdzu.",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "whiskey",
+    "t": "viskijs",
+    "pron": "VIHS-kihys",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "vodka",
+    "t": "degvīns",
+    "pron": "DAG-veens",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "rum",
+    "t": "rums",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "water",
+    "t": "ūdens",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "club soda",
+    "t": "minerālūdens",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "tonic water",
+    "t": "toniks",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "orange juice",
+    "t": "apelsīnu sula",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Coke",
+    "t": "kola",
+    "pron": "...",
+    "note": "soda",
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have any bar snacks?",
+    "t": "Vai jums ir kādas uzkodas?",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "One more, please.",
+    "t": "Vēl vienu, lūdzu.",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "When is closing time?",
+    "t": "Cikos tiek slēgts?",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Cheers!",
+    "t": "Priekā!",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have this in my size?",
+    "t": "Vai Jums ir mans izmērs?",
+    "pron": "yooms ihr mahns IHZ-mehhrs?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "How much is this?",
+    "t": "Cik tas maksā?",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "That's too expensive.",
+    "t": "Tas ir pārāk dārgi.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Would you take _____?",
+    "t": "Vai Jūs pieņemat _____?",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "expensive",
+    "t": "dārgi",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "cheap",
+    "t": "lēti",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I can't afford it.",
+    "t": "Es to nevaru atļauties.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I don't want it.",
+    "t": "Es to nevēlos.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "You're cheating me.",
+    "t": "Jūs mani krāpjat.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I'm not interested.",
+    "t": "Mani tas neinteresē.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "Labi, es to ņemšu.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I need...",
+    "t": "Man vajag/vajadzētu...",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...toothpaste.",
+    "t": "...zobu pastu.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a toothbrush.",
+    "t": "...zobu birsti.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...tampons.",
+    "t": "...tamponus.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...soap.",
+    "t": "...ziepes.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...shampoo.",
+    "t": "...šampūnu.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...pain reliever.",
+    "t": "...pretsāpju zāles.",
+    "pron": null,
+    "note": "e.g., aspirin or ibuprofen",
+    "section": "Shopping"
+   },
+   {
+    "en": "...cold medicine.",
+    "t": "...zāles pret saaukstēšanos.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an umbrella.",
+    "t": "...lietussargu.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...postage stamps.",
+    "t": "...pastmarkas.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...batteries.",
+    "t": "...baterijas.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a pen.",
+    "t": "...pildspalvu.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language books.",
+    "t": "...grāmatas angļu valodā.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I want to rent a car.",
+    "t": "Es gribu iznomāt automašīnu.",
+    "pron": "ehs GRIH-buh IHZ-noh-mahht OW-toh-mah-shee-noo",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Can I get insurance?",
+    "t": "Vai es varu saņemt apdrošināšanu?",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "stop",
+    "t": "apstāšanās",
+    "pron": "...",
+    "note": "on a street sign",
+    "section": "Driving"
+   },
+   {
+    "en": "one way",
+    "t": "vienā virzienā",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "yield",
+    "t": "Dodiet ceļu",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "no parking",
+    "t": "Stāvēt aizliegts",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "speed limit",
+    "t": "ātruma ierobežojums",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "gas (petrol) station",
+    "t": "degvielas uzpildes stacija",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "petrol",
+    "t": "benzīns",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "diesel",
+    "t": "dīzelis",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "I haven't done anything wrong.",
+    "t": "Es neesmu darījis[male]/darījusi[female] neko sliktu.",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "It was a misunderstanding.",
+    "t": "Ir radies pārpratums.",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Where are you taking me?",
+    "t": "Uz kurieni jūs mani vedat?",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Am I under arrest?",
+    "t": "Vai es esmu arestēts[male]/arestēta[female]?",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I am an American/Australian/British/Canadian citizen.",
+    "t": "Es esmu Amerikas/Austrālijas/Lielbritānijas/Kanādas pilsonis[male]/pilsone[female].",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to a lawyer.",
+    "t": "Es gribu runāt ar advokātu.",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Can I just pay a fine now?",
+    "t": "Vai varu samaksāt sodu tagad?",
+    "pron": "vai VAH-ruh SAH-mahk-sahht SOH-duh TAH-gahd?",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Help!",
+    "t": "Palīgā!",
+    "pron": "PAH-leeg-ah",
+    "note": null,
+    "section": "Emergencies"
+   },
+   {
+    "en": "Look out!",
+    "t": "Uzmanies!",
+    "pron": null,
+    "note": null,
+    "section": "Emergencies"
+   },
+   {
+    "en": "Fire!",
+    "t": "Uguns!",
+    "pron": null,
+    "note": null,
+    "section": "Emergencies"
+   },
+   {
+    "en": "Go away!",
+    "t": "Ejiet prom!",
+    "pron": null,
+    "note": null,
+    "section": "Emergencies"
+   },
+   {
+    "en": "Thief!",
+    "t": "Zaglis!",
+    "pron": null,
+    "note": null,
+    "section": "Emergencies"
+   },
+   {
+    "en": "Stop thief!",
+    "t": "Ķeriet zagli!",
+    "pron": null,
+    "note": null,
+    "section": "Emergencies"
+   },
+   {
+    "en": "Call the police!",
+    "t": "Izsauciet policiju!",
+    "pron": null,
+    "note": null,
+    "section": "Emergencies"
+   },
+   {
+    "en": "Where is the police station?",
+    "t": "Kur ir policijas iecirknis?",
+    "pron": null,
+    "note": null,
+    "section": "Emergencies"
+   },
+   {
+    "en": "Can you help me please?",
+    "t": "Vai jūs varat man palīdzēt, lūdzu?",
+    "pron": null,
+    "note": null,
+    "section": "Emergencies"
+   },
+   {
+    "en": "Could I use your telephone/mobile/cell phone?",
+    "t": "Vai es varētu izmantot jūsu telefonu/mobilo?",
+    "pron": null,
+    "note": null,
+    "section": "Emergencies"
+   },
+   {
+    "en": "There's been an accident!",
+    "t": "Ir notikusi nelaime!",
+    "pron": null,
+    "note": null,
+    "section": "Emergencies"
+   },
+   {
+    "en": "Call a",
+    "t": "Izsauciet",
+    "pron": null,
+    "note": null,
+    "section": "Emergencies"
+   },
+   {
+    "en": "...doctor!",
+    "t": "ārstu",
+    "pron": null,
+    "note": null,
+    "section": "Emergencies"
+   },
+   {
+    "en": "...an ambulance!",
+    "t": "ambulance!",
+    "pron": null,
+    "note": null,
+    "section": "Emergencies"
+   },
+   {
+    "en": "I need medical attention!",
+    "t": "Man vajag ārstu!",
+    "pron": null,
+    "note": null,
+    "section": "Emergencies"
+   },
+   {
+    "en": "I'm ill.",
+    "t": "Es esmu slims.",
+    "pron": null,
+    "note": null,
+    "section": "Emergencies"
+   },
+   {
+    "en": "I'm lost.",
+    "t": "Es esmu apmaldījies.",
+    "pron": null,
+    "note": null,
+    "section": "Emergencies"
+   },
+   {
+    "en": "I've been raped!",
+    "t": "Mani izvaroja!",
+    "pron": null,
+    "note": null,
+    "section": "Emergencies"
+   },
+   {
+    "en": "Where are the toilets?",
+    "t": "Kur ir tualetes?",
+    "pron": "koor ihr TWAH-leh-tehs?",
+    "note": null,
+    "section": "Emergencies"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

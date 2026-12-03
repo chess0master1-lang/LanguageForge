@@ -1,0 +1,419 @@
+{
+ "id": "wo",
+ "name": "Wolof",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "wo",
+ "countries": [
+  {
+   "name": "Senegal",
+   "iso2": "SN",
+   "share": 70,
+   "cldrStatus": "de_facto_official",
+   "url": "https://en.wikivoyage.org/wiki/Senegal",
+   "rev": 5425361,
+   "respect": [
+    "Ramadan is the 9th and holiest month in the Islamic calendar and lasts 29–30 days. Muslims fast every day for its duration and most restaurants will be closed until the fast breaks at dusk. Nothing (including water and cigarettes) is supposed to pass through the lips from dawn to sunset. Non-Muslims are exempt from this, but should still refrain from eating or drinking in public as this is considered very impolite. Working hours are decreased as well in the corporate world. Exact dates of Ramadan depend on local astronomical observations and may vary somewhat from country to country. Ramadan concludes with the festival of Eid al-Fitr, which may last several days, usually three in most countries.",
+    "18 February – 19 March 2026 (1447 AH)",
+    "8 February – 8 March 2027 (1448 AH)",
+    "28 January – 25 February 2028 (1449 AH)",
+    "16 January – 12 February 2029 (1450 AH)",
+    "If you're planning to travel to Senegal during Ramadan, consider reading Travelling during Ramadan.",
+    "The Senegalese in general are very friendly and hospitable.",
+    "As this is a Muslim-majority country, the standard greeting is \"Salaam Aleikum\" as opposed to \"Bonjour\".",
+    "As is the case in much of West Africa, always greet people wherever you go. Not doing so is considered extremely rude. As a foreigner, you might get some leeway, but still, greet and acknowledge people to not stand out like a sore thumb.",
+    "Never beckon a Sengalese person directly, even if they have done something wrong in your opinion. The Senegalese are quite sensitive to being beckoned directly, and it is considered very rude. As a tourist, your words might have an even greater impact.",
+    "Although Islam is the dominant religion, Senegal is a secular state and the form of Islam practiced by most Senegalese is liberal. Senegal is one of the few rare examples of religious tolerance and diversity. Interfaith marriages are common and there are no sectarian tensions whatsoever. You won't offend a Senegalese person by discussing religion; it's a highly popular conversational topic.",
+    "Do not enter mosques and other religious places wearing shoes. It is disrespectful.",
+    "Foreign women can expect to get many marriage proposals from Senegalese men. Handle this with a sense of humour, and caution.",
+    "As far as dress goes, be aware that anything shorter than knee length is inappropriate. Tank tops are generally accepted in larger towns but should be avoided as much as possible.",
+    "Shake hands as a greeting. Warning: there are some men and women from a specific Muslim sect (hibadou) that do not touch members of the opposite sex. Do not be offended if a member of the opposite sex does not shake your hand, it is their culture. Instead, clasp your hands together and clutch them to your heart in greeting.",
+    "Never use your left hand to shake hands or give something to someone as this is considered disrespectful. However, if you are close to a person, it is customary to shake their left hand when parting for long periods of time. It is a wrong that must be corrected at some point in the future, so it is a way of saying that you will see each other again someday.",
+    "As a tourist, you may be asked by people to give money or gifts. Even if you feel compelled to, do not give out anything to anyone. However noble this deed might be, you could be encouraging people (unintentionally) to be dependent on foreign visitors and this, in turn, could give people more of a reason to harass tourists.",
+    "If you really want to make a difference in the community, it is recommended that you go to local schools, the écogardes at the park, or ask the hotel staff. The principal can distribute school supplies to children in need."
+   ],
+   "talk": [
+    "Wolof is the native language of some Senegalese people, but you will find that almost everyone speaks it. Knowing the basic Wolof greetings and phrases will go a long way in getting you better service and prices.",
+    "French is the official language and learnt by all Senegalese in school, so it is a very useful language for visitors to know. While some Senegalese merchants speak English, most business is conducted in French or Wolof. Other languages used in Senegal include Sereer, Soninke, Pulaar, Jola and Mandinka.",
+    "The basic Muslim greeting is often used: Salaam Aleikum - Peace to you. The response is Waleikum Salaam - And unto you peace."
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Wolof phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Wolof_phrasebook",
+  "rev": 5030148,
+  "pronunciation": [
+   "Note: Wolof is primarily an oral not written language, so written spellings may vary considerably.",
+   "hyrA",
+   "C-: is always pronounced \"Ch\" Words borrowed from French should use \"S\" instead of C but might not always be written that way.",
+   "R-: Should be rolled.",
+   "After a double consonant,: repeat the vowel preceding vowel sound slightly. For example, Tudd (to call oneself) sounds almost like \"tuddu\" and jamm (peace) sounds like \"Jamma\" with a very soft a / e muet (if you speak French, for reference) at the end.",
+   "Ng -: Difficult for a non-speaker to replicate. Focus on the \"g\" sound and if possible add the n to the end of the preceding word. For example, Fan nga joge? (Where to you come from) sounds more like Fann ga joge?",
+   "goeses"
+  ],
+  "register": [],
+  "phrases": [
+   {
+    "en": "Hello.",
+    "t": "Salamalekum (This is Arabic) / Response: Malekum Salaam.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": ". French",
+    "pron": "Ça va",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "Na'nga def?",
+    "pron": "?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Fine, thank you.",
+    "t": "Mangi fi rekk. ( jama rek or I'm in peace)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Alhumdililay.",
+    "t": "Thanks be to God. (From Arabic.) May be used after 'jama rek' to express thanks.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "Nanga tudd?",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "My name is...",
+    "t": "Mangi tudd...",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Nice to meet you.",
+    "t": ". ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you.",
+    "t": "Jere jef. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "You're welcome.",
+    "t": "ñoku boku. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes.",
+    "t": ".",
+    "pron": "waaw",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No.",
+    "t": ".",
+    "pron": "de det",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": ".",
+    "pron": "pardon",
+    "note": "getting attention",
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": ".",
+    "pron": "baal ma",
+    "note": "begging pardon",
+    "section": "Basics"
+   },
+   {
+    "en": "I'm sorry.",
+    "t": ".",
+    "pron": "maasa",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "Be benen yoon.",
+    "pron": "Means see you next time, or a la prochaine in French",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "See you very soon",
+    "t": "Leegi leegi.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "See you later",
+    "t": "Ba ci kanam.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I'm going",
+    "t": ".",
+    "pron": "maangi dem",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "I can't speak Wolof [well].",
+    "t": "[ ].",
+    "pron": "[Man degguma ?????? ]",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak English?",
+    "t": "?",
+    "pron": "Degg nga anglais?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I speak some English",
+    "t": "?",
+    "pron": "Degg naa tutti tutti anglais",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Help!",
+    "t": "!",
+    "pron": "dembalema",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Look out!",
+    "t": "!",
+    "pron": "me hole",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "How is the morning?",
+    "t": "Naka suba si?",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "How is the evening?",
+    "t": "Naka si ngom si?",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night.",
+    "t": "Fanaanal ak jamm. Plural: Fanaaleen ak jamm. (NB: Slight \"a\" sound follows the double consonant.)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night",
+    "t": ". French",
+    "pron": "bon nuit",
+    "note": "to sleep",
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand.",
+    "t": ". French",
+    "pron": "je ne comprend pas / Degguma",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where is...?",
+    "t": "?",
+    "pron": "Ana ...?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where are you from?",
+    "t": "or Fan nga joge?",
+    "pron": "Fooy degga?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "How is your work?",
+    "t": "Naka liggeye bi? ()",
+    "pron": null,
+    "note": null,
+    "section": "Small talk"
+   },
+   {
+    "en": "How is your family?",
+    "t": "Naka wa kerr gi? () or Ana wa ker ga?",
+    "pron": null,
+    "note": null,
+    "section": "Small talk"
+   },
+   {
+    "en": "My house (family) is fine (here).",
+    "t": "Nyung fi rekk.",
+    "pron": null,
+    "note": null,
+    "section": "Small talk"
+   },
+   {
+    "en": "How did you sleep?",
+    "t": "Nanga fananay?",
+    "pron": null,
+    "note": null,
+    "section": "Small talk"
+   },
+   {
+    "en": "White person",
+    "t": "Toubab ()",
+    "pron": null,
+    "note": null,
+    "section": "Small talk"
+   },
+   {
+    "en": "Monday",
+    "t": "Altine",
+    "pron": null,
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "Tuesday",
+    "t": "Taalata",
+    "pron": null,
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "Wednesday",
+    "t": "Alarba",
+    "pron": null,
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "Thursday",
+    "t": "Alxames",
+    "pron": null,
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "Friday",
+    "t": "Ajjuma",
+    "pron": null,
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "Saturday",
+    "t": "Gaaw",
+    "pron": null,
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "Sunday",
+    "t": "Dibeer",
+    "pron": null,
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "How much is it?",
+    "t": "Ñaata la? ()",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "What does it cost?",
+    "t": "Nyata? ()",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "(Ci) Marse bi",
+    "t": "(at) the market",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Ñaata la?",
+    "t": "How much is it?",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "____ francs",
+    "t": "____ CFA (NB: Numbers used for prices will usually be in French and in thousands with inflation.)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Waxale",
+    "t": "to bargain",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Maangi waxale",
+    "t": "I bargain",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Cher na",
+    "t": "It's (very) expensive (Used to try to haggle the price down)",
+    "pron": null,
+    "note": "torop",
+    "section": "Shopping"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

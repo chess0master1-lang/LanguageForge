@@ -1,0 +1,1553 @@
+{
+ "id": "mi",
+ "name": "Māori",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "mi",
+ "countries": [
+  {
+   "name": "New Zealand",
+   "iso2": "NZ",
+   "share": 2.8,
+   "cldrStatus": "official",
+   "url": "https://en.wikivoyage.org/wiki/New_Zealand",
+   "rev": 5445857,
+   "respect": [
+    "New Zealanders are generally warm and sociable, but will hold strangers at a distance.",
+    "New Zealand is a country where \"please\" and \"thank you\" can be used more than once in a sentence without being out of place, and where an initial refusal of an offer is part of a polite banter. You should follow up a politely refused offer, with \"Are you sure?\", etc. Criticisms and compliments are often understated.",
+    "If you wish to communicate with a New Zealander outside of a formal situation you are best to initiate the conversation. If you are unsure of the location of your intended destination ask a local. Your accent will trigger the local's desire to be helpful to tourists and they will normally offer to go beyond giving simple directions to help you.",
+    "New Zealanders will often ask many (sometimes probing) questions about your home country or culture. This is not meant to be offensive: it reflects a genuine interest in other people and cultures and a desire to gain first-hand knowledge.",
+    "If you are visiting someone's house, it is considered polite to bring a gift. It doesn't have to be fancy: some biscuits (cookies) or a cake from the local store is sufficient. Rules regarding shoes inside homes vary, but if in doubt, take them off.",
+    "If staying for more than a few days at someone's house, if they are younger than 35 it is considered polite to leave a token amount of money, say $20, to 'cover the power bill', especially if you are the guest at a shared flat/apartment/house.",
+    "In conversations, if you want to contradict something someone has said, be gentle. New Zealanders will often be happy to learn something new and incorporate it into their knowledge but will also defend strongly something they have direct knowledge of.",
+    "New Zealanders, especially younger generations, tend to swear a lot. It generally isn't meant to be offensive; sometimes they may even use swear words to refer to friends.",
+    "New Zealand society is understood by New Zealanders to be classless and egalitarian. While in reality New Zealand is far from classless, talking about class and personal wealth isn't usually well received. New Zealanders, even wealthy New Zealanders, tend to behave in a somewhat frugal manner.",
+    "As with most countries in the 21st century, politics is becoming a touchy subject in New Zealand. Though discourse manages to remain alive and well among Kiwi politicians, the same does not always apply to the general populace. Avoid bringing up politics until you feel comfortable with the people you are speaking to.",
+    "As New Zealand is a relatively small country, any bad behaviour by tourists can easily become a national news story. This is especially true over the summer period between Christmas and late January, when most of the country is on holiday and news outlets struggle for stories to publish. Some tourists have gained such a level of notoriety that they end up being hounded everywhere they go by members of the public and media outlets. The most infamous case of this - just ask any New Zealander about the Unruly Tourists - was triggered by a family refusing to pick up their own rubbish after picnicking at a public park and being confrontational when challenged by others. This led to others coming forward with details of other misbehaviour and the family found themselves as the leading news story for the next month until after they left the country.",
+    "New Zealanders generally dress 'smart casual', with a prevalence of wearing black or dark clothing. You will see people in suits on weekdays only in the cities.",
+    "Wearing brightly coloured clothing will mark you as a tourist. In most cases this will be to your advantage due to New Zealanders wanting to be hospitable to tourists. However, being marked as a tourist may attract unwanted attention from less than savoury people. Use common sense if you are approached by a local.",
+    "New Zealand's weather can be very changeable, a cold front can make the temperature drop suddenly. Make sure you take a jacket or jumper with you at all times. Equally, if you hit a beautiful, sunny, warm day you may also need to cover up to prevent the harsh sun causing sunburn.",
+    "New Zealanders, as a general rule, dress more casually than is common in Europe or North America, and over-dressing might make you stand out in the wrong way. Higher end restaurants might publish a dress code on their website. New Zealanders are generally hospitable to a fault, if you are invited to a function, do not be shy to ask what the expected dress code is.",
+    "If going to an expensive formal restaurant for a meal you will not need to wear a suit and tie, but wearing jeans and t-shirts is frowned upon. Smart trousers, a collared shirt and dress shoes for men, and smart trousers or skirt and blouse for women would be typical. At all non-formal dining there will be an expectation of being tidily dressed.",
+    "If drinking in bars, check out what the locals are wearing before going. Wearing shorts and sandals may be acceptable in rural areas, but trousers and shoes are a minimum standard for most city bars and restaurants. Some nightclubs insist upon collared shirts and refuse entry to men wearing sports shoes. Women will generally be granted admission regardless of dress.",
+    "It is common for young people to go barefoot more frequently than travelers from Europe or America might be used to. It's fairly common for students to go barefoot at school (especially for athletic practice), and even in stores and fast food restaurants. Be certain not to mistake this as a sign of poverty nor as a lack of sophistication. It's not the least bit unusual to find students from wealthy families walking around barefoot at an excellent junior or high school.",
+    "At most beaches, nudity is frowned upon. If you do wish to go nude (or topless for women) you will only be breaking the law if you cause offence to another person so walking away from the main beach to a quieter spot will usually get around any problems.",
+    "Māori cultural experiences are popular tourist attractions enjoyed by many people but, as with any two cultures encountering one another, there is room for misunderstanding. Some tourists have found themselves more confronted than they expected by ceremonial challenges and welcomes. These are serious occasions; avoid chatter and laughter. There will be plenty of time to relax and joke later after the formalities are over.",
+    "Māori tikanga (cultural customs and etiquette) is generally simple for foreigners to follow even if the reasoning behind them may not seem clear:",
+    "Do not eat, drink or wear shoes inside the wharenui (carved meeting house).",
+    "A person's head is considered tapu (sacred). Do not touch someone's head without permission, pass anything over anyone's head, or sit on a pillow (since it's used to rest your head).",
+    "Do not sit on a table or any surface used to prepare or serve food.",
+    "The Māori people have been historically subject to state-sanctioned discrimination and remain economically disadvantaged today. Current New Zealand policies towards supporting its indigenous people are regarded as some of the most advanced in the world, although progress has still been slow to address longstanding Māori grievances, and perceived preferential treatment given to Māori is subject to political debate. Nevertheless, Māori, Pākehā (Kiwis of European descent) and other New Zealanders (all-comers) are generally on good terms today.",
+    "Some places in New Zealand may be considered tapu, which translates roughly as sacred. These may be areas of great historical and/or spiritual importance (e.g. the site of a massacre). You should follow any restrictions or bans that apply at such places.",
+    "Similarly, a rāhui may be in place at certain times in certain places. A rāhui is a form of temporary ban that may be applied to a place after a death, applied for ecological reasons (e.g. to prevent the spread of kauri dieback), or to prohibit an activity at a place (e.g. fishing and gathering shellfish). These are imposed by the local iwi (tribe) and are usually notified by signs or online. These are culturally insensitive to break and may occasionally be backed by legislation, and thus result in punishment.",
+    "New Zealanders have a distinct and jealously guarded national identity. Although it has many similarities with other Western cultures, it isn't a state of Australia, or still part of the British Empire (though it is a member of the Commonwealth and the British monarch is the head of state). While Australia and New Zealand have close foreign policy ties, considerable inter-migration and overlapping cultures, saying New Zealanders are basically Australians will not gain you any Kiwi or Aussie friends. It is pretty much the same relationship as with Canadians and Americans. In many ways, Australia and New Zealand have a similar outlook towards the other, with the same clichéd jokes being made.",
+    "Despite the jokes about New Zealand, most Australians have a genuine affection for New Zealanders (and vice versa); the relationship between the two countries is often described as sibling-like, with the sibling rivalry to boot. This can be traced back to ANZAC (Australia and New Zealand Army Corps), participation in two world wars (particularly the Gallipoli and North African campaigns), Korea, Vietnam, the Malaya Crisis, Solomon Islands, etc. When a disaster strikes one country, you will see charity collections for relief efforts underway in the other.",
+    "Historically, New Zealanders have never been very religious, and contemporary New Zealand society is one of the more secular in the world, with regular church-goers being in the minority. Nevertheless, most New Zealanders are (usually) tolerant towards people of all faiths as long as you do not proselytise or inconvenience others with your religious beliefs. If you do so, do not be surprised to get an earful."
+   ],
+   "talk": [
+    "English is the primary language of New Zealand, spoken by 96–98% of the population. English is a de facto official language, alongside two other de jure official languages: Māori (te reo Māori), the language of the indigenous Māori people, and New Zealand Sign Language (NZSL), the language of the deaf community.",
+    "New Zealand English is most similar to Australian English, but is somewhat more conservative, retaining many British words and pronunciations that Australian English has abandoned in favour of American ones. New Zealand spelling generally follows British conventions. It also contains many local slang words, and words derived from the Māori language, and is distinct enough to justify its own version of the Oxford Dictionary. The New Zealand accent is mostly non-rhotic (i.e. no rolling r sound after vowels), except in the lower half of the South Island where the rhotic \"Southland burr\" accent persists due to high Scottish immigration in the region's early days. The most noticeable difference in the New Zealand accent compared to other accents is the pronounced shift in the short-i (as in kit) and the short-e (as in dress) sounds; the short-i sound has moved towards schwa (the a in \"comma\") whereas the short-e has moved towards where the short-i was. This can be best highlighted in the phrase \"eating fish 'n' chips on my deck\", which can be interpreted by foreigners (especially Australians) as \"eating fush 'n' chups on my dick\". Another noticeable difference is the New Zealand bear–beer–bare merger, so words like \"air\" and \"ear\", \"bear\" and \"beer\", \"chair\" and \"cheer\", and \"fairy\" and \"ferry\" are almost identical in pronunciation, leading to the odd joke about an inebriated Goldilocks.",
+    "New Zealanders say a particular place is \"in the North Island\" or \"in the South Island\" (e.g. \"Auckland is in the North Island\"), not \"on North Island\". This only applies to the two main islands; New Zealanders say \"on Waiheke Island\", for example.",
+    "Māori (te reo Māori) is spoken fluently by a minority of both Māori and language learners (3.7% of New Zealand residents at the 2013 census, and roughly 11–20% of Māori), with the largest concentration of speakers in the far north and east of the North Island. There are a number of Māori-medium and bilingual Māori-English schools across New Zealand, and most English-medium schools offer Māori as a learning language. In addition, there are also free-to-air television and radio channels that broadcast in Māori. Most travellers would not need to learn Māori, as native Māori speakers are bilingual in English. Nevertheless, the heavy influence of Māori on New Zealand place names means knowledge of Māori pronunciation can be useful, and even locals who do not speak Māori usually know how to pronounce Māori words – although some place names seem to have two pronunciations: the \"correct\" one, and the one in common use by locals. The biggest trip-up with Māori pronunciation to non-New Zealanders is wh, which is pronounced \"f\" as in father, so for example Whakatane is pronounced fa-ka-ta-nee, not wa-ka-ta-nee. The Māori language today is thriving, and increasingly people of non-Māori descent learn it as a second language, even if just enough to participate in a Māori traditional welcome on to a marae. Not everyone is happy with the revival and increasing use of Māori, more commonly the older generation.",
+    "New Zealand Sign Language (NZSL) was given status in 2005 as an official language and is the primary language of New Zealand's Deaf community, with around 0.5% of New Zealand residents \"speaking\" it. It is closely related to British Sign Language and Australian Sign Language, sharing 80% of the signs with them and the same two-handed manual alphabet. However, NZSL has greater emphasis on facial expressions and mouthing words, reflecting the oralist teaching methods historically used in Deaf schools (before 1979, Deaf students were punished for signing in class). It also has additional unique signs related to New Zealand, such as Māori words and place names.",
+    "New Zealand is a popular destination for migrants from all over the world, particularly Asia and the Pacific islands, and you will often find areas and suburbs with immigrant communities that speak their respective languages. The most common non-official languages spoken by New Zealand residents are Samoan (2.2%), Hindi (1.7%), Mandarin (1.3%), French (1.2%) and Cantonese (1.1%). Many New Zealanders learn a foreign language in school, though few master it beyond the basic level.",
+    "Generally, New Zealand English expressions follow British English. However, New Zealand English has also borrowed much from Māori and there are a number of other phrases that are not commonly encountered elsewhere or may confuse the visitor.",
+    "Bach (pronounced \"batch\" as in bachelor) - Holiday home; often by the beach and comprised of fairly basic accommodation. In the southern South Island often called a crib.",
+    "Chilly bin - Portable cooler, esky for Australians.",
+    "Dairy - Convenience store, corner shop; one few outsiders understand though heavily used by locals, who find problems when travelling overseas and are surprised when asking where the dairy is. The term comes from the days before supermarkets when they primarily sold dairy products (milk, cheese, butter, etc.). Many dairies today are owned and operated by Indian immigrants.",
+    "Entry by gold (or silver) coin (donation/koha) - The admission charge to an event, exhibit, gallery or museum is by making a payment of a coin in the appropriate metal, often in the donation box at the door. The gold coins in NZ are the $1 and $2 coins, while silver are the 20c and 50c coins, and the 10c coin is copper. (See also \"Koha\" below).",
+    "Glidetime - Flexible working hours, often worked by public servants. Under this system, workers can start and finish work at hours of their choosing 07:00–18:00, although they must work the core hours of 9AM-noon and 2PM-3:30PM and average 40 hours per week. Not heard so often now.",
+    "Half pie or half pai - Usually a job or task not performed to satisfaction (cf Māori pai = good)",
+    "Jandals (=JApanese saNDALS) - \"Flip-flops\" to Americans and Canadians; \"thongs\" to Australians; \"slops\" to South Africans.",
+    "Kiwi - Nickname for a New Zealander or an adjective for something of New Zealand, from the name of an endangered flightless bird that is one of the country's national emblems. Not a derogatory term.",
+    "Kiwifruit - Brown-skinned fruit commonly called kiwi overseas is always kiwifruit in New Zealand.",
+    "Lollies - Confectionery; sweets; candies.",
+    "Pottle - a (usually plastic) food container, a tub.",
+    "Togs - swimsuit, bathing suit, swimming costume; clothing you wear when you go swimming.",
+    "Tramping - hiking.",
+    "You may get a strange look if you use Kiwi slang in New Zealand, but it may be used inadvertently in conversation. If you don't understand just ask and most New Zealanders will explain.",
+    "across the ditch – Australia. The Ditch refers to the Tasman Sea, which separates New Zealand and Australia (cf. the Pond between North America and Europe)",
+    "Barbie - Short for barbecue",
+    "Bush - Forest. Usually meaning a native forest as opposed to a plantation forest.",
+    "Choice! - Cool, great.",
+    "Gumboots - A.K.A. Wellington Boots or Rain Boots",
+    "mint - in tip top condition.",
+    "Mate - any other person, male or female. Can be used on its own to express a number of different emotions based on delivery. A short 'Mate' combined with a slight head and eyebrow raise can be a greeting, whereas a longer 'Maaaaaate' combined with a cocking of the head and narrowing of the eyes can be seen as a scolding.",
+    "munted - broken, damaged, unusable. Only came into popular use following the 2011 Christchurch earthquake (which basically munted half the city).",
+    "Sweet as! - Cool, good thing, No problem. Often abbreviated to just 'sweet'. As is also sometimes used after other adjectives as slang for very: cheap as - very cheap.",
+    "Wop-wops - remote rural area; the middle of nowhere.",
+    "Haere mai - A greeting to a person arriving. Haere rā is a farewell to someone leaving.",
+    "Hui - A meeting or gathering to discuss and debate issues, usually in traditional Māori fashion.",
+    "Iwi - A Māori tribe or people, sometimes known as a waka (canoe), as some iwi are named after the ocean-going canoes that brought their ancestors to New Zealand.",
+    "Kai - Food. Commonly used by both Māori and European.",
+    "Kia ora - Hello, welcome, thank you. Often used as an utterance of agreement, especially during speaking at a hui.",
+    "Kia kaha - stay strong.",
+    "Koha - A gift or donation. Often an exchange of gifts takes place at gatherings. Sometimes admission signs say, \"Entry Koha\", meaning gold coin or what you feel like donating.",
+    "Mana - Defined as authority, control, influence, prestige or power. It is also honour.",
+    "Mā te wā - See you later.",
+    "Marae - A traditional Māori meeting or gathering place. Also a community centre.",
+    "Pākehā - New Zealander of European descent. Widely used, including by non-Māori, who see the name as part of their unique New Zealand identity. Some New Zealanders however don't like the term and don't refer to themselves as Pākehā.",
+    "Pāua - Abalone to the rest of the English-speaking world. See also Gemstones#Mother-of-pearl.",
+    "Pōwhiri - A Māori ceremonial welcome. Especially to a marae, but now also may take place at the start of a conference or similar large meeting in New Zealand.",
+    "Tangi or tangihanga – a funeral, especially one conducted to traditional Māori rites. (tangi means to weep or mourn)",
+    "Whānau - A Māori (extended) family. Kinfolk. Pronounced 'faa - no'. Used often in advertising to alliterate with friends such as 'friends and whānau'.",
+    "Wharekai (literally food house) is the dining room and/or kitchen on a marae.",
+    "Wharenui (literally big house) is the meeting house on a marae.",
+    "Wharepaku (literally small house) - Toilet; Tāne is the men's, Wāhine is the women's."
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Māori phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/M%C4%81ori_phrasebook",
+  "rev": 5423475,
+  "pronunciation": [
+   "The New Zealand Māori language is relatively simple to pronounce.",
+   "There are five vowel sounds, each with a long and short form:",
+   "a: like strut (IPA: ɐ)",
+   "ā: like in palm (IPA: ɑː)",
+   "e: like dress",
+   "ē: longer version of e; roughly like ea in pear",
+   "i: like happy (IPA: i)",
+   "ī: like fleece (IPA: iː)",
+   "o: a shorter version of ō (IPA: o)",
+   "ō: like (non-rhotic) north (IPA: ɔː)",
+   "u: a shorter version of ū; roughly like in put (IPA: ʉ)",
+   "ū: like goose (IPA: uː)",
+   "There are several vowel blends: ae, ai (as in pie), ao (as in mouth), au (as in goat), ei (as in face), oi (as in choice), oe, and ou",
+   "In written Māori, the long vowels are often denoted by macrons (bars over the letters). Sometimes you will see words where a vowel letter is repeated, e.g. the Māori name for Inland Revenue is Te Tari Taake (you can probably guess why they don't spell it Te Tari Tāke). This may indicate that the vowel is pronounced \"long\", but modern usage is to use the macron when possible.",
+   "Thus Māori and Maaori would all represent the same word; although you will rarely see it spelled \"Maaori\". You may occasionally see long vowels with a diaeresis (\"Mäori\") or other marks instead of a macron due to typesetting limitations.",
+   "Macrons have tended not to be written when a Māori word has been a commonly used word by people speaking English (including with the word Māori), and macrons have generally not appeared on direction signs or maps; however, as more people become aware of the correct pronunciation of various Māori words and place names, and of the instructive guidance that macrons provide by indicating how words should be pronounced, the use of macrons is increasing in New Zealand society, including in official documents. Some road direction signs for Taupō (both the town and the lake) are now written as Taupō; whereas, prior to 2008, the macron was always missing.",
+   "There are ten consonants in Māori:",
+   "h: like hello (IPA: h)",
+   "k: like skit (IPA: k)",
+   "m: like milk (IPA: m)",
+   "n: like nose (IPA: n)",
+   "p: like spin (IPA: p)",
+   "r: flapped R, like American butter (IPA: ɾ)",
+   "t: like still (IPA: t)",
+   "w: like will (IPA: w)",
+   "wh: like fin (IPA: f)",
+   "ng: like sing (IPA: ŋ)",
+   "Māori words are broken into syllables which end with a vowel. Place names often consist of morphemes, or words which are combined to give a larger word, e.g. wai (water) and roa (long) are combined to give Wairoa. Try to recognise these morphemes (see the list of geographic expressions below) and pronounce the name by breaking it into its components.",
+   "For example:",
+   "Akatarawa: is said A ka ta ra wa",
+   "Māori: is said Maao-ri (Remember to have your tongue forward when you say the r, so that you make the flap sound).",
+   "Paraparaumu: is said Pa-ra-pa-ra-umu (commonly mispronounced Pa-ra-pa-rau-mu)",
+   "Whangārei: is said Fa nga rei (Fa nga ray)"
+  ],
+  "register": [],
+  "phrases": [
+   {
+    "en": "Donation",
+    "t": "Koha",
+    "pron": null,
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "Hello",
+    "t": "Tēnā koe (Teh-NAH kweh)",
+    "pron": null,
+    "note": "to one person",
+    "section": "Basics"
+   },
+   {
+    "en": "Hello",
+    "t": "Tēnā kōrua (Teh-NAH KAW-roo-ah)",
+    "pron": null,
+    "note": "to two people",
+    "section": "Basics"
+   },
+   {
+    "en": "Hello",
+    "t": "Tēnā koutou (Teh-NAH koh-toh)",
+    "pron": null,
+    "note": "to a group of three or more",
+    "section": "Basics"
+   },
+   {
+    "en": "Hello",
+    "t": "Kia ora (KEE aw-rah)",
+    "pron": null,
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "Welcome",
+    "t": "Nau mai / Haere mai (HIGH-reh MIGH) / (often used together, e.g. Nau mai, haere mai ki Aotearoa. \"Welcome to New Zealand\".)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "Kei te pēhea koe? / (Kei te pēhea kōrua? to two people, Kei te pēhea koutou? to three or more people)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Fine, thank you",
+    "t": "Kei te pai ahau.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "Ko wai tō ingoa?",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "My name is ______",
+    "t": "Ko ______ tōku ingoa.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please",
+    "t": "koa (Homai koa he kaputī = Give me a cup of tea, please )",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you",
+    "t": "kia ora",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes",
+    "t": "āe",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No",
+    "t": "kāore; kāo",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "E noho rā (Eh naw-haw RAH)",
+    "pron": null,
+    "note": "to the person staying",
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "Haere rā (HIGH-reh RAH)",
+    "pron": null,
+    "note": "to the person going",
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "Hei konei rā",
+    "pron": null,
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak English?",
+    "t": "Kei te kōrero reo Pākehā koe?",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning.",
+    "t": "Ata mārie",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good afternoon.",
+    "t": "Ahiahi mārie",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night.",
+    "t": "Pō mārie",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand",
+    "t": "Kāore au i te orotau.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where is the toilet?",
+    "t": "Kei hea te wharepaku?",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Leave me alone.",
+    "t": "Waiho ahau.",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I don't want it!",
+    "t": "Kāore au e hiahia ana!",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Don't touch me!",
+    "t": "Kaua e pā mai ki ahau!",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'll call the police.",
+    "t": "Ka waea atu ahau ki ngā pirihimana.",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Police!",
+    "t": "Pirihimana!",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Stop! Thief!",
+    "t": "E tū! Tahae!",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need your help.",
+    "t": "Kei te hiahia ahau ki tō āwhina.",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "1",
+    "t": "tahi (tah-hee)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2",
+    "t": "rua (roo-ah)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "3",
+    "t": "toru (taw-roo)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "4",
+    "t": "whā (fah)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "5",
+    "t": "rima (ree-ma)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "6",
+    "t": "ono (o-naw)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "7",
+    "t": "whitu (fih-too)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "8",
+    "t": "waru (wah-roo)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "9",
+    "t": "iwa (ee-wah)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10",
+    "t": "tekau (teh-koh)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "11",
+    "t": "tekau mā tahi",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "12",
+    "t": "tekau mā rua",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "13",
+    "t": "tekau mā toru",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "14",
+    "t": "tekau mā whā",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "15",
+    "t": "tekau mā rima",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "16",
+    "t": "tekau mā ono",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "17",
+    "t": "tekau mā whitu",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "18",
+    "t": "tekau mā waru",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "19",
+    "t": "tekau mā iwa",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "20",
+    "t": "rua tekau",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "21",
+    "t": "rua tekau mā tahi",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "22",
+    "t": "rua tekau mā rua",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "23",
+    "t": "rua tekau mā toru",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "30",
+    "t": "toru tekau",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "40",
+    "t": "whā tekau",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "50",
+    "t": "rima tekau",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "60",
+    "t": "ono tekau",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "70",
+    "t": "whitu tekau",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "80",
+    "t": "waru tekau",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "90",
+    "t": "iwa tekau",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100",
+    "t": "kotahi rau",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "200",
+    "t": "rua rau",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "300",
+    "t": "toru rau",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1000",
+    "t": "kotahi mano",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2000",
+    "t": "rua mano",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000",
+    "t": "kotahi miriona",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000,000",
+    "t": "kotahi piriona",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "morning",
+    "t": "ata",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "afternoon",
+    "t": "ahiahi",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "night",
+    "t": "pō",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "one o'clock AM",
+    "t": "kotahi karaka i te ata",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock AM",
+    "t": "rua karaka i te ata",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "midday",
+    "t": "poupoutanga o te rā",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "one o'clock PM",
+    "t": "kotahi karaka i te ahiahi",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock PM",
+    "t": "rua karaka i te ahiahi",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "_____ day",
+    "t": "_____ rā",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ week",
+    "t": "_____ wiki",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ month",
+    "t": "_____ marama",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ year",
+    "t": "_____ tau",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "today",
+    "t": "tēnei rā",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "yesterday",
+    "t": "tērā rā",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "tomorrow",
+    "t": "āpōpō",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Monday",
+    "t": "Rāhina / Mane",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Tuesday",
+    "t": "Rātū / Tūrei",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Wednesday",
+    "t": "Rāapa / Wenerei",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Thursday",
+    "t": "Rāpare / Tāite",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Friday",
+    "t": "Rāmere / Paraire",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Saturday",
+    "t": "Rāhoroi / Hātarei",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Sunday",
+    "t": "Rātapu / Hanarei",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "January",
+    "t": "Kohitātea / Hānuere",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "February",
+    "t": "Hui-tanguru / Pēpuere",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "March",
+    "t": "Poutū-te-rangi / Māehe",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "April",
+    "t": "Pāenga-whāwhā / Āperira",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "May",
+    "t": "Haratua / Mei",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "June",
+    "t": "Pipiri / Hune",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "July",
+    "t": "Hōngongoi / Hūrae",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "August",
+    "t": "Here-turi-kōkā / Ākuhata",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "September",
+    "t": "Mahuru / Hepetema",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "October",
+    "t": "Whiringa-ā-nuku / Ōketopa",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "November",
+    "t": "Whiringa-ā-rangi / Noema",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "December",
+    "t": "Hakihea / Tīhema",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "black",
+    "t": "pango",
+    "pron": null,
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "white",
+    "t": "mā",
+    "pron": null,
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "grey",
+    "t": "kiwikiwi",
+    "pron": null,
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "red",
+    "t": "whero",
+    "pron": null,
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "blue",
+    "t": "kikorangi",
+    "pron": null,
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "yellow",
+    "t": "kōwhai",
+    "pron": null,
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "green",
+    "t": "kākāriki",
+    "pron": null,
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "orange",
+    "t": "karaka",
+    "pron": null,
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "purple",
+    "t": "waiporoporo",
+    "pron": null,
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "brown",
+    "t": "parauri",
+    "pron": null,
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "Where is _____?",
+    "t": "Kei hea _____?",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "... the airport?",
+    "t": "te taunga rererangi?",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "... the train station?",
+    "t": "te teihana rerewē?",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "... the bus station?",
+    "t": "te teihana pahi?",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "left",
+    "t": "mauī",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "right",
+    "t": "katau / matau",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "north",
+    "t": "raki; tokerau",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "south",
+    "t": "tonga",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "east",
+    "t": "rāwhiti",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "west",
+    "t": "hauāuru; uru",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "I'm a vegetarian.",
+    "t": "He kaimanga ahau. (careful with the vowel length - He kaimānga ahau means \"I'm an invalid\"!)",
+    "pron": null,
+    "note": null,
+    "section": "Eating and drinking"
+   },
+   {
+    "en": "I don't eat pork.",
+    "t": "Kaore he mīti poaka i te kai.",
+    "pron": null,
+    "note": null,
+    "section": "Eating and drinking"
+   },
+   {
+    "en": "I don't eat beef.",
+    "t": "Kaore he mīti kau i te kai.",
+    "pron": null,
+    "note": null,
+    "section": "Eating and drinking"
+   },
+   {
+    "en": "breakfast",
+    "t": "parakuihi",
+    "pron": null,
+    "note": null,
+    "section": "Eating and drinking"
+   },
+   {
+    "en": "lunch",
+    "t": "tina",
+    "pron": null,
+    "note": null,
+    "section": "Eating and drinking"
+   },
+   {
+    "en": "dinner",
+    "t": "hapa",
+    "pron": null,
+    "note": null,
+    "section": "Eating and drinking"
+   },
+   {
+    "en": "I want _____.",
+    "t": "He _____ aku hiahia.",
+    "pron": null,
+    "note": null,
+    "section": "Eating and drinking"
+   },
+   {
+    "en": "chicken",
+    "t": "mīti heihei",
+    "pron": null,
+    "note": null,
+    "section": "Eating and drinking"
+   },
+   {
+    "en": "beef",
+    "t": "mīti kau",
+    "pron": null,
+    "note": null,
+    "section": "Eating and drinking"
+   },
+   {
+    "en": "fish",
+    "t": "ika",
+    "pron": null,
+    "note": null,
+    "section": "Eating and drinking"
+   },
+   {
+    "en": "ham",
+    "t": "poaka whakapaoa",
+    "pron": null,
+    "note": null,
+    "section": "Eating and drinking"
+   },
+   {
+    "en": "sausages",
+    "t": "tōtiti",
+    "pron": null,
+    "note": null,
+    "section": "Eating and drinking"
+   },
+   {
+    "en": "cheese",
+    "t": "tīhi",
+    "pron": null,
+    "note": null,
+    "section": "Eating and drinking"
+   },
+   {
+    "en": "eggs",
+    "t": "huamanu / hēki",
+    "pron": null,
+    "note": null,
+    "section": "Eating and drinking"
+   },
+   {
+    "en": "salad",
+    "t": "huamata",
+    "pron": null,
+    "note": null,
+    "section": "Eating and drinking"
+   },
+   {
+    "en": "(fresh) vegetables",
+    "t": "huawhenua",
+    "pron": null,
+    "note": null,
+    "section": "Eating and drinking"
+   },
+   {
+    "en": "(fresh) fruit",
+    "t": "hua rākau",
+    "pron": null,
+    "note": null,
+    "section": "Eating and drinking"
+   },
+   {
+    "en": "bread",
+    "t": "parāoa",
+    "pron": null,
+    "note": null,
+    "section": "Eating and drinking"
+   },
+   {
+    "en": "toast",
+    "t": "tōhi",
+    "pron": null,
+    "note": null,
+    "section": "Eating and drinking"
+   },
+   {
+    "en": "rice",
+    "t": "raihi",
+    "pron": null,
+    "note": null,
+    "section": "Eating and drinking"
+   },
+   {
+    "en": "beans",
+    "t": "pīni",
+    "pron": null,
+    "note": null,
+    "section": "Eating and drinking"
+   },
+   {
+    "en": "salt",
+    "t": "tote",
+    "pron": null,
+    "note": null,
+    "section": "Eating and drinking"
+   },
+   {
+    "en": "black pepper",
+    "t": "pepa",
+    "pron": null,
+    "note": null,
+    "section": "Eating and drinking"
+   },
+   {
+    "en": "sugar",
+    "t": "huka",
+    "pron": null,
+    "note": null,
+    "section": "Eating and drinking"
+   },
+   {
+    "en": "butter",
+    "t": "pata",
+    "pron": null,
+    "note": null,
+    "section": "Eating and drinking"
+   },
+   {
+    "en": "One (two) beer, please",
+    "t": "Homai koa (e rua) he pia.",
+    "pron": null,
+    "note": null,
+    "section": "Eating and drinking"
+   },
+   {
+    "en": "A cup of tea, please",
+    "t": "Homai koa he kaputī.",
+    "pron": null,
+    "note": null,
+    "section": "Eating and drinking"
+   },
+   {
+    "en": "wine",
+    "t": "wāina (whero/mā)",
+    "pron": null,
+    "note": "red/white",
+    "section": "Eating and drinking"
+   },
+   {
+    "en": "coffee",
+    "t": "kawhe",
+    "pron": null,
+    "note": null,
+    "section": "Eating and drinking"
+   },
+   {
+    "en": "orange juice",
+    "t": "wai ārani",
+    "pron": null,
+    "note": null,
+    "section": "Eating and drinking"
+   },
+   {
+    "en": "milk",
+    "t": "waiū / miraka",
+    "pron": null,
+    "note": null,
+    "section": "Eating and drinking"
+   },
+   {
+    "en": "water",
+    "t": "wai",
+    "pron": null,
+    "note": null,
+    "section": "Eating and drinking"
+   },
+   {
+    "en": "How much is it?",
+    "t": "He aha te utu?",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "dollar",
+    "t": "tāra",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "cent",
+    "t": "hēneti",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "New Zealand",
+    "t": "Aotearoa (\"long white cloud\")",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "North Island",
+    "t": "Te Ika-a-Māui (\"the fish of Māui\")",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "South Island",
+    "t": "Te Waipounamu (\"the greenstone (jade) waters\")'",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "Auckland",
+    "t": "Tāmaki-makau-rau (\"Tāmaki of a thousand lovers\")",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "Hamilton",
+    "t": "Kirikiriroa (\"long stretch of gravel\")",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "Rotorua",
+    "t": "Te Rotorua-nui-a-Kahumatamamoe (\"the second great lake of Kahumatamamoe\")",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "Wellington",
+    "t": "Te Whanganui-a-Tara (\"the great harbour of Tara\"); Te Upoko-o-te-Ika (\"the head of the fish\")",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "Christchurch",
+    "t": "Ōtautahi (\"of Tautahi\")",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "Mount Cook",
+    "t": "Aoraki (\"cloud piercer\")",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "Milford Sound",
+    "t": "Piopiotahi (\"one piopio [New Zealand thrush]\")",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "Stewart Island",
+    "t": "Rakiura (\"glowing skies\")",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "Australia",
+    "t": "Ahitereiria (\"Australia\")",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "Sydney",
+    "t": "Poihākena (\"Port Jackson\")",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "Melbourne",
+    "t": "Poipiripi (\"Port Philip\")",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "Brisbane",
+    "t": "Piripane (\"Brisbane\")",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "United Kingdom",
+    "t": "Kīngitanga Kotahi (\"One (i.e. United) Kingdom\")",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "France",
+    "t": "Wīwī (\"oui, oui\")",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "ana",
+    "t": "cave",
+    "pron": null,
+    "note": null,
+    "section": "Glossary of Māori geographical terms translated into English"
+   },
+   {
+    "en": "awa",
+    "t": "river, channel",
+    "pron": null,
+    "note": null,
+    "section": "Glossary of Māori geographical terms translated into English"
+   },
+   {
+    "en": "hau",
+    "t": "wind",
+    "pron": null,
+    "note": null,
+    "section": "Glossary of Māori geographical terms translated into English"
+   },
+   {
+    "en": "iti",
+    "t": "small",
+    "pron": null,
+    "note": null,
+    "section": "Glossary of Māori geographical terms translated into English"
+   },
+   {
+    "en": "kai",
+    "t": "food; however, if prefixing a verb, it's the agentive modifier (equivalent to English -er or -ist, e.g. mahi \"to work\", kaimahi \"worker\")",
+    "pron": null,
+    "note": null,
+    "section": "Glossary of Māori geographical terms translated into English"
+   },
+   {
+    "en": "manga",
+    "t": "stream (e.g. Mangawhio: in South Taranaki = blue duck stream)",
+    "pron": null,
+    "note": null,
+    "section": "Glossary of Māori geographical terms translated into English"
+   },
+   {
+    "en": "maunga",
+    "t": "mountain",
+    "pron": null,
+    "note": null,
+    "section": "Glossary of Māori geographical terms translated into English"
+   },
+   {
+    "en": "moana",
+    "t": "sea, large lake (e.g. Waikaremoana: in the western Hawke's Bay region = sea of rippling water)",
+    "pron": null,
+    "note": null,
+    "section": "Glossary of Māori geographical terms translated into English"
+   },
+   {
+    "en": "motu",
+    "t": "island",
+    "pron": null,
+    "note": null,
+    "section": "Glossary of Māori geographical terms translated into English"
+   },
+   {
+    "en": "ngā",
+    "t": "the (plural form)",
+    "pron": null,
+    "note": null,
+    "section": "Glossary of Māori geographical terms translated into English"
+   },
+   {
+    "en": "nui",
+    "t": "big, great",
+    "pron": null,
+    "note": null,
+    "section": "Glossary of Māori geographical terms translated into English"
+   },
+   {
+    "en": "one",
+    "t": "beach, sand, soil",
+    "pron": null,
+    "note": null,
+    "section": "Glossary of Māori geographical terms translated into English"
+   },
+   {
+    "en": "kōhatu",
+    "t": "rock",
+    "pron": null,
+    "note": null,
+    "section": "Glossary of Māori geographical terms translated into English"
+   },
+   {
+    "en": "papa",
+    "t": "flat",
+    "pron": null,
+    "note": null,
+    "section": "Glossary of Māori geographical terms translated into English"
+   },
+   {
+    "en": "poto",
+    "t": "short",
+    "pron": null,
+    "note": null,
+    "section": "Glossary of Māori geographical terms translated into English"
+   },
+   {
+    "en": "puke",
+    "t": "hill (e.g. Te Puke: in the Bay of Plenty region = the hill)",
+    "pron": null,
+    "note": null,
+    "section": "Glossary of Māori geographical terms translated into English"
+   },
+   {
+    "en": "rangi",
+    "t": "sky, heavens",
+    "pron": null,
+    "note": null,
+    "section": "Glossary of Māori geographical terms translated into English"
+   },
+   {
+    "en": "roa",
+    "t": "long",
+    "pron": null,
+    "note": null,
+    "section": "Glossary of Māori geographical terms translated into English"
+   },
+   {
+    "en": "roto",
+    "t": "lake (e.g. Rotoiti: in the Bay of Plenty region = small lake)",
+    "pron": null,
+    "note": null,
+    "section": "Glossary of Māori geographical terms translated into English"
+   },
+   {
+    "en": "tai",
+    "t": "tide, sea",
+    "pron": null,
+    "note": null,
+    "section": "Glossary of Māori geographical terms translated into English"
+   },
+   {
+    "en": "tangi",
+    "t": "weep, cry",
+    "pron": null,
+    "note": null,
+    "section": "Glossary of Māori geographical terms translated into English"
+   },
+   {
+    "en": "tapu",
+    "t": "sacred",
+    "pron": null,
+    "note": null,
+    "section": "Glossary of Māori geographical terms translated into English"
+   },
+   {
+    "en": "tara",
+    "t": "peak, ray of sunshine",
+    "pron": null,
+    "note": null,
+    "section": "Glossary of Māori geographical terms translated into English"
+   },
+   {
+    "en": "te",
+    "t": "the (singular form)",
+    "pron": null,
+    "note": null,
+    "section": "Glossary of Māori geographical terms translated into English"
+   },
+   {
+    "en": "toka",
+    "t": "rock",
+    "pron": null,
+    "note": null,
+    "section": "Glossary of Māori geographical terms translated into English"
+   },
+   {
+    "en": "wera",
+    "t": "burning, burnt",
+    "pron": null,
+    "note": null,
+    "section": "Glossary of Māori geographical terms translated into English"
+   },
+   {
+    "en": "whanga",
+    "t": "bay, harbour (e.g. Whanganui = big harbour)",
+    "pron": null,
+    "note": null,
+    "section": "Glossary of Māori geographical terms translated into English"
+   },
+   {
+    "en": "whenua",
+    "t": "land",
+    "pron": null,
+    "note": null,
+    "section": "Glossary of Māori geographical terms translated into English"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

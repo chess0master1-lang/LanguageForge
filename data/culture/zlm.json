@@ -1,0 +1,3745 @@
+{
+ "id": "zlm",
+ "name": "Malay (individual language)",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": null,
+ "countries": [],
+ "phrasebook": {
+  "title": "Malay phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Malay_phrasebook",
+  "rev": 5122027,
+  "pronunciation": [
+   "Malay is very easy to pronounce: it has one of the most phonetic writing systems in the world, with only a small number of simple consonants and relatively few vowel sounds. One peculiarity of the spelling is the lack of a separate sign to denote the schwa. It is written as an 'e', or as an 'a' at the ends of words, which can sometimes be confusing. (If you have plans to visit Kelantan, note that Kelantanese varies considerably in pronunciation and somewhat in vocabulary from standard Malay, but though the local dialect is widely used and promoted in the state, standard Malay is generally well understood there. Some basics of Kelantanese pronunciation have been given below, just in case you meet someone with a strong accent while visiting that state, but you should continue to emulate a standard accent when speaking there, as imitating the Kelantanese accent would come across as disrespectful. The Malay dialect spoken by Muslims in Southern Thailand, Yawi, is so similar to Kelantanese that all pronunciation advice related to Kelantanese also applies to Yawi, and Southern Thai Muslims may prefer for you to try to speak with their accent.)",
+   "a: like 'a' in 'father', except at the end of most multi-syllabic words, where it's a schwa in Singapore and most parts of Peninsular Malaysia other than Kedah and Kelantan (e.g., nama, the word for 'name', has an 'a' as in 'father' in the first syllable and a schwa in the second). In Kedah, East Malaysia and Brunei, the final 'a' is also 'a' as in 'father', whereas in Kelantanese dialect, it's like the sound of 'o' as described below.",
+   "ê: like 'e' in 'vowel' (schwa), sometimes barely pronounced at all when in the first syllable of a multi-syllable word",
+   "e, é: like 'e' in 'bed'; the difference between a schwa and an e used to be indicated in writing a long time ago but has not been since the 1960s or earlier.",
+   "i: like 'ee' in 'beet', sometimes like 'i' in 'thin' in unstressed syllables; in final 'ih' and 'ik' combinations, like 'eh'. The \"ir\" final is also pronounced like \"eh\" in southern Peninsular Malaysia and Singapore.",
+   "o: like 'ow' in 'low', but without the 'w' sound",
+   "u: like 'oo' in 'hoop', in open positions or like 'o' in 'hope' in close positions, such as in final 'uh' and 'uk' combinations. Also becomes an \"o\" sound in \"ung\" and \"um\" finals in southern Peninsular Malaysia and Singapore.",
+   "Note: In Kelantanese dialect, 'ang', 'an' and 'am' at the ends of words are all pronounced like 'ay' as in 'day', but with no 'y' consonant. So, for example, the word jangan ('don't') becomes more or less 'jah-NGEH'. Also, 'ah' at the ends of words is pronounced 'oh' and 'ak' as 'ok' (the 'o' vowel plus a glottal stop) in Kelantanese and traditionally in Terengganu dialect as well. If you hear people in Terengganu with thick local accents, you'll find that 'ang', 'an' and 'am' at the ends of words are all pronounced 'ahng'; that, for example, lokam, meaning \"marsh clam\" and longkang, meaning \"drain\" both sound like \"lo-kahng\"; and there are some other differences. But unless you go far off the beaten track in Terengganu, it's likely that everyone you meet will be able to speak to you in standard Malay.",
+   "b: like 'b' in 'bed'",
+   "c: like 'ch' in 'China'",
+   "ch: old spelling of c",
+   "d: like 'd' in 'dog'",
+   "f: like 'ph' in 'phone'; can also be pronounced like 'p' in 'pig'.",
+   "g: like 'g' in 'go'",
+   "h: like 'h' in 'help'; initial 'h' is not always pronounced in some dialects",
+   "j: like 'j' in 'jug'; in older romanizations also the vowel i",
+   "k: like 'c' in 'cat'; at ends of words, a glottal stop like the stop some people use to pronounce 'something' as 'sump'n'",
+   "kh: like 'ch' in 'loch' or 'c' in 'cat'",
+   "l: like 'l' in 'love'",
+   "m: like 'm' in 'mother'",
+   "n: like 'n' in 'nice'",
+   "ng: like 'ng' in 'long'. Never pronounced with a hard 'g'",
+   "ngg: like 'ng' in 'monger'. Always includes a hard 'g'",
+   "ny: like 'ni' in 'onion'",
+   "p: like 'p' in 'pig'; unaspirated (i.e., no explosive sound) at the ends of words",
+   "q: like 'q' in 'quest' (most commonly with 'u', and only in Arabic borrowings)",
+   "r: like 'r' in 'rat', but starting with the tongue just behind the upper teeth, never formed with the lips. Often silent at the end of a syllable in southern Peninsular Malaysia and Singapore.",
+   "s: like 'ss' in 'hiss'",
+   "sy: like 'sh' in 'sheep'",
+   "t: like 't' in 'top'; unaspirated (i.e., no explosive sound) at the ends of words",
+   "v: like 'ph' in 'phone' (only used in loanwords)",
+   "w: like 'w' in 'weight'",
+   "x: like 'cks' in 'kicks' (only used in loanwords)",
+   "y: like 'y' in 'yes'",
+   "z: like 's' in 'hiss', like 'z' in 'haze', like 'j' in 'jam'",
+   "ai: like the English word 'I' (except in Kelantan, where this diphthong is similar to 'ay' in 'day')",
+   "au: like 'ow' in 'cow'",
+   "oi: like 'oy' in 'boy'",
+   "Note: Besides the above diphthongs, when two vowels appear next to each other, they must generally be pronounced as separate syllables.",
+   "In the pseudo-pronunciations below, glottal stops are shown as apostrophes, usually at the ends of words. Unaspirated consonants (always the letters T or P, usually at the ends of words) are shown in parentheses."
+  ],
+  "register": [
+   "Otherwise, simple personal pronouns are analogous to English usage, except that there is only one word for he, she and it: dia. Also, there are different levels of familiarity to pronouns for \"I\" and \"you\", all the way from forms only the sultan uses to forms that are only used when speaking to God, a lover and possibly the most intimate family members. In this phrasebook, we will deal with only polite and familiar forms of address, as you will have no occasion to use royal speech unless perhaps the King of England is reading this."
+  ],
+  "phrases": [
+   {
+    "en": "BUKA",
+    "t": "Open",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "TUTUP",
+    "t": "Closed",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "MASUK",
+    "t": "Entrance",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "KELUAR",
+    "t": "Exit",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "TOLAK",
+    "t": "Push",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "TARIK",
+    "t": "Pull",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "TANDAS",
+    "t": "Toilet",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "LELAKI",
+    "t": "Men",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "WANITA or PEREMPUAN",
+    "t": "Women",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "DILARANG MASUK",
+    "t": "No Entry",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "sudah → dah",
+    "t": "already",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "tidak → tak",
+    "t": "no",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "hendak → nak",
+    "t": "want",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "sedikit → sikit",
+    "t": "a little",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "ini → ni",
+    "t": "this",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "itu → tu",
+    "t": "that",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "tidak ada → tak ada → takde",
+    "t": "to not have OR there isn't any",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "aku → ku",
+    "t": "I (familiar) (The word 'aku' is used only to address familiars like siblings or close friends. Don't use this word when you are with elders.)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "kamu → mu",
+    "t": "you (familiar)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "engkau → kau",
+    "t": "you (usually only for addressing God or possibly someone that you are close to like siblings or close friends in some areas)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Encik (male) / Puan/Cik",
+    "t": "adults. Defaulting to this is usually safe.",
+    "pron": null,
+    "note": "female",
+    "section": "Basics"
+   },
+   {
+    "en": "Abang/Bang (male) / Kakak/Kak",
+    "t": "literally older brother/sister. Slightly older people, but still in the same age group, e.g. school seniors.",
+    "pron": null,
+    "note": "female",
+    "section": "Basics"
+   },
+   {
+    "en": "Adik/Dik",
+    "t": "literally younger brother/sister. Younger people.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Bos",
+    "t": "literally boss. Can be used to address a shopkeeper.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Kawan",
+    "t": "literally friend. Can be used to address anyone of similar age in an informal setting.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "Helo.",
+    "pron": "Hello",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "Hai.",
+    "pron": "Hi",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "Assalamu alaikum. Note: If anyone says this to you, whether you are Muslim or not, answer 'Alaikum wassalam', thus returning the wish of peace that was bestowed upon you. Not doing so is a serious breach of etiquette.",
+    "pron": "AH-Ssal-ah-moo AAH-la-ee-koom",
+    "note": "Muslim",
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "Apa khabar? (Literally: What news?)",
+    "pron": "AH-puh KAH-bar?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Fine.",
+    "t": "Khabar baik. (Literally: Good news.)",
+    "pron": "KAH-bar BUY'.",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "Siapa nama awak? / Apa nama awak?",
+    "pron": "see-AH-puh NAH-muh AH-wah'?'",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "My name is ______.",
+    "t": "Nama saya ______.",
+    "pron": "NAH-muh SAH-yuh _____ .",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I am happy to meet you.",
+    "t": "Saya gembira berjumpa awak.",
+    "pron": "SAH-yuh gum-BEER-uh buhr-JOOM-puh AH-wah'",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please.",
+    "t": "Sila. As in 'Please sit down' ('Sila duduk' [SEE-luh doo-DOO'])",
+    "pron": "SEE-luh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please (request, such as for someone to do something for you).",
+    "t": "Tolong. Note: 'Tolong' literally means 'help.' It is the more common word for 'please', but has a different connotation from 'sila'.",
+    "pron": "TOH-long",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you.",
+    "t": "Terima kasih.",
+    "pron": "TREE-muh KAH-seh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "You're welcome.",
+    "t": "Sama-sama. (essentially \"the same to you\")",
+    "pron": "SAH-muh SAH-muh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes.",
+    "t": "Ya.",
+    "pron": "YUH",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No.",
+    "t": "Tidak. or Tak (TAH')",
+    "pron": "TEE-dah'",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Don't",
+    "t": "Jangan",
+    "pron": "JAH-ngahn",
+    "note": "as a command or request",
+    "section": "Basics"
+   },
+   {
+    "en": "Not",
+    "t": "Bukan",
+    "pron": "boo-KAHN",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Maybe",
+    "t": "Boleh jadi.",
+    "pron": "BO-leh JAH-dee",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "And",
+    "t": "Dan",
+    "pron": "dahn",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "But",
+    "t": "Tapi or tetapi",
+    "pron": "tah-PEE",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Or",
+    "t": "Atau",
+    "pron": "ah-TAHW",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Also",
+    "t": "Juga (formal) / Pun (colloquial)",
+    "pron": "JOO-guh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "With",
+    "t": "Dengan",
+    "pron": "DUH-ngahn",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Without",
+    "t": "Tanpa",
+    "pron": "TAHN-puh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me (begging pardon).",
+    "t": "Maaf.",
+    "pron": "mah'AHF",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I'm sorry.",
+    "t": "Maafkan saya.",
+    "pron": "mah'AHF-kahn SAH-yuh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "Selamat tinggal., Selamat jalan Usage note: 'Selamat tinggal' means 'Safe stay', while 'Selamat jalan' means 'Safe trip', so whoever is leaving uses the former expression and whoever is staying uses the latter expression.",
+    "pron": "SLAH-mah(t) ting-GAHL / SLAH-mah(t) JAH-lahn",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Because",
+    "t": "Sebab",
+    "pron": "suh-BAHB",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What",
+    "t": "Apa",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "How much / How many",
+    "t": "Berapa",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where",
+    "t": "Mana",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Who",
+    "t": "Siapa",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "How",
+    "t": "Bagaimana (formal) / Macam mana (colloquial)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Which",
+    "t": "Yang mana",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Why",
+    "t": "Mengapa (formal) / Kenapa (colloquial)",
+    "pron": "muhng-AH-puh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "When",
+    "t": "Bila",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I can't speak Malay [well].",
+    "t": "Saya tidak boleh cakap Bahasa Malaysia/Bahasa Melayu [baik].",
+    "pron": "SAH-yuh TEE-dah' bo-leh CHAH-kah(p) ba-HAH-suh muh-LAY-shuh (muh-LAH-yoo) [BUY']",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "(Do you) speak English?",
+    "t": "(Anda boleh) cakap Bahasa Inggeris?",
+    "pron": "CHAH-kah(p) ba-HAH-suh ING-grees",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Is there someone...?",
+    "t": "Ada sesiapa...?",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Is there someone who speaks English here?",
+    "t": "Ada sesiapa yang boleh cakap Bahasa Inggeris di sini?",
+    "pron": "AH-duh suh-SYA-puh yahng BOH-leh CHAH-kah(p) ba-HAH-suh ING-grees dee-SEE-nee",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Help!",
+    "t": "Tolong!",
+    "pron": "TOH-lohng",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Look out!",
+    "t": "Awas!",
+    "pron": "AH-wahs",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning.",
+    "t": "Selamat pagi.",
+    "pron": "SLAH-mah(t) PAH-gee",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good afternoon.",
+    "t": "Selamat tengah hari. (...teng-ah HAH-ree)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good evening.",
+    "t": "Selamat petang. (...puh-TAHNG)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night.",
+    "t": "Selamat malam. (...MAH-lam) Usage note: 'Selamat malam' is also used when saying 'Good evening' after dark.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night",
+    "t": "Selamat tidur. (...TEE-dor)",
+    "pron": null,
+    "note": "to sleep",
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand.",
+    "t": "Saya tak faham.",
+    "pron": "SAH-yuh tah' fah-HAHM",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where is the toilet?",
+    "t": "Di mana tandas?; on the East Coast of the Peninsula (e.g., Kelantan, Terengganu): Di mana jamban? (...JAHM-bahn). On the East Coast, 'tandas' is considered stilted, but do not use 'jamban' on the West Coast, where it's considered crude.",
+    "pron": "dee-MAH-nuh TAHN-dahs",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I/me/my",
+    "t": "Saya (formal); aku (familiar). You might also hear the non-standard Hokkien-derived \"gua\", particularly among Peranakan communities",
+    "pron": "SAH-yuh / AH-koo",
+    "note": null,
+    "section": "Persons"
+   },
+   {
+    "en": "We/us/our",
+    "t": "Kami, Kita. Usage note: Kami is used for 'us but not you'; kita is used for 'everyone present'.",
+    "pron": "KAH-mee / KEE-tuh",
+    "note": null,
+    "section": "Persons"
+   },
+   {
+    "en": "You/your",
+    "t": "Anda/awak (AHN-duh / AH-wak). Usage note: Anda is more formal than awak. The most common familiar word for \"you\" is kamu. In Singapore and among Peranakan communities, you might hear the non-standard word \"lu\", which was derived from Hokkien.",
+    "pron": "KAH-moo",
+    "note": null,
+    "section": "Persons"
+   },
+   {
+    "en": "He/she/it/him/his/her/its",
+    "t": "Dia",
+    "pron": "DEE-uh",
+    "note": null,
+    "section": "Persons"
+   },
+   {
+    "en": "They/them/their",
+    "t": "Mereka",
+    "pron": "muh-REH-kuh",
+    "note": null,
+    "section": "Persons"
+   },
+   {
+    "en": "Don't bother me.",
+    "t": "Jangan ganggu saya.",
+    "pron": "JAH-ngahn GAHN-goo SAH-yuh",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Get lost!",
+    "t": "Berambus!",
+    "pron": "...",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Don't touch me!",
+    "t": "Jangan jamah saya!",
+    "pron": "JAH-ngahn JAH-mah SAH-yuh",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'll call the police.",
+    "t": "Saya akan panggil polis.",
+    "pron": "SAH-yuh AH-kahn PANG-geel po-LEES",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Police!",
+    "t": "Polis! / Mata-mata!",
+    "pron": "...",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Help!",
+    "t": "Tolong!",
+    "pron": "TOH-lohng",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Stop! Rapist!",
+    "t": "Berhenti! Perogol!",
+    "pron": "bur-HEHN-tee! puh-ROH-gohl!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Stop! Thief!",
+    "t": "Berhenti! Pencuri!",
+    "pron": "bur-HEHN-tee! pun-CHOO-ree!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Please help me.",
+    "t": "Tolonglah saya.",
+    "pron": "TOH-lohng-lah SAH-yuh",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "It's an emergency.",
+    "t": "Ini kecemasan.",
+    "pron": "ee-nee kuh-chuh-MAH-sahn",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm lost.",
+    "t": "Saya tersesat.",
+    "pron": "SAH-yuh tuhr-SEH-sah(t)",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my bag.",
+    "t": "Saya hilang beg saya.",
+    "pron": "SAH-yuh HEE-lahng BEHG SAH-yuh",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my wallet.",
+    "t": "Saya hilang dompet saya.",
+    "pron": "SAH-yuh HEE-lahng DOHM-peh(t) SAH-yuh",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm sick.",
+    "t": "Saya sakit.",
+    "pron": "SAH-yuh SAH-kee(t)",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I feel dizzy.",
+    "t": "Saya rasa pening kepala.",
+    "pron": "SAH-yuh RAH-suh PUH-ning kuh-PAH-luh",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I've been injured.",
+    "t": "Saya terluka.",
+    "pron": "SAH-yuh tuhr-LOO-kuh",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm bleeding.",
+    "t": "Saya berdarah.",
+    "pron": "SAH-yuh bur-DAH-rah",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need a doctor.",
+    "t": "Saya perlu doktor.",
+    "pron": "SAH-yuh per-LOO DOH'-tohr",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Can I use your phone?",
+    "t": "Boleh saya guna telefon anda?",
+    "pron": "BO-leh SAH-yuh GOO-nuh TEH-leh-fohn AHN-duh",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "0",
+    "t": "sifar (formal)/kosong (colloquial, lit. empty)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1",
+    "t": "satu/se (as in 'satu ringgit' or 'seringgit', see below); the number by itself is 'satu', but when used in combination with any other word, 'se' is usually used as a prefix.",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2",
+    "t": "dua",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "3",
+    "t": "tiga",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "4",
+    "t": "empat",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "5",
+    "t": "lima",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "6",
+    "t": "enam",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "7",
+    "t": "tujuh",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "8",
+    "t": "lapan",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "9",
+    "t": "sembilan",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10",
+    "t": "sepuluh",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "11",
+    "t": "sebelas",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "12",
+    "t": "dua belas",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "13",
+    "t": "tiga belas",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "14",
+    "t": "empat belas",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "20",
+    "t": "dua puluh",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "21",
+    "t": "dua puluh satu",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "22",
+    "t": "dua puluh dua",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "23",
+    "t": "dua puluh tiga",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "30",
+    "t": "tiga puluh",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "40",
+    "t": "empat puluh",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "50",
+    "t": "lima puluh",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100",
+    "t": "seratus",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "200",
+    "t": "dua ratus",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "300",
+    "t": "tiga ratus",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000",
+    "t": "seribu",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,100",
+    "t": "seribu seratus",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,152",
+    "t": "seribu seratus lima puluh dua",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,200",
+    "t": "seribu dua ratus",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,500",
+    "t": "seribu lima ratus",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2,000",
+    "t": "dua ribu",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2,100",
+    "t": "dua ribu seratus",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10,000",
+    "t": "sepuluh ribu",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "20,000",
+    "t": "dua puluh ribu",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100,000",
+    "t": "seratus ribu",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "150,000",
+    "t": "seratus lima puluh ribu",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "156,125",
+    "t": "seratus lima puluh enam ribu seratus dua puluh lima",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "250,000",
+    "t": "dua ratus lima puluh ribu / Suku juta (quarter of a million)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "500,000",
+    "t": "lima ratus ribu / setengah juta (half a million)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000",
+    "t": "sejuta",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,150,000",
+    "t": "sejuta seratus lima puluh ribu",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,250,000",
+    "t": "sejuta dua ratus lima puluh ribu",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,500,000",
+    "t": "sejuta lima ratus ribu",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,750,000",
+    "t": "sejuta tujuh ratus lima puluh ribu",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2,000,000",
+    "t": "dua juta",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100,000,000",
+    "t": "seratus juta",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000,000",
+    "t": "satu bilion",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000,000,000",
+    "t": "satu trilion",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "number _____",
+    "t": "nombor _____",
+    "pron": "keretapi, bas / ...",
+    "note": "train, bus, etc.",
+    "section": "Numbers"
+   },
+   {
+    "en": "half",
+    "t": "setengah",
+    "pron": "...",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "quarter",
+    "t": "suku",
+    "pron": "...",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "third",
+    "t": "pertiga",
+    "pron": "...",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "three quarter",
+    "t": "tiga suku",
+    "pron": "...",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "less",
+    "t": "kurang",
+    "pron": "...",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "more",
+    "t": "lagi / lebih",
+    "pron": "...",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "roughly",
+    "t": "lebih kurang",
+    "pron": null,
+    "note": "more or less",
+    "section": "Numbers"
+   },
+   {
+    "en": "first",
+    "t": "pertama",
+    "pron": null,
+    "note": null,
+    "section": "Ordinal numbers"
+   },
+   {
+    "en": "second",
+    "t": "kedua",
+    "pron": null,
+    "note": null,
+    "section": "Ordinal numbers"
+   },
+   {
+    "en": "third",
+    "t": "ketiga",
+    "pron": null,
+    "note": null,
+    "section": "Ordinal numbers"
+   },
+   {
+    "en": "fourth",
+    "t": "keempat",
+    "pron": null,
+    "note": null,
+    "section": "Ordinal numbers"
+   },
+   {
+    "en": "now",
+    "t": "sekarang",
+    "pron": "...",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "later",
+    "t": "nanti",
+    "pron": "...",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "before",
+    "t": "sebelum",
+    "pron": "...",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "after",
+    "t": "selepas",
+    "pron": "...",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "already",
+    "t": "sudah or dah",
+    "pron": "SOO-dah",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "not yet",
+    "t": "belum. The 'u' is like the 'oo' in 'foot'",
+    "pron": "buh-LEUHM",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "morning",
+    "t": "pagi (0.00 – 10.30)",
+    "pron": "...",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "midday",
+    "t": "tengah hari (10.30 – 15.00)",
+    "pron": "...",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "afternoon",
+    "t": "petang (15.00 – 19.00)",
+    "pron": "...",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "night",
+    "t": "malam (19.00 – 0.00)",
+    "pron": "...",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "dawn",
+    "t": "subuh / fajar (4.00 - 6.00)",
+    "pron": "...",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "dusk",
+    "t": "maghrib / senja (18.00 - 19.00)",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "one o'clock AM",
+    "t": "pukul satu pagi",
+    "pron": "...",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock AM",
+    "t": "pukul dua pagi",
+    "pron": "...",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "noon",
+    "t": "tengah hari",
+    "pron": "...",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "one o'clock PM",
+    "t": "pukul satu petang",
+    "pron": "...",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock PM",
+    "t": "pukul dua petang",
+    "pron": "...",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "midnight",
+    "t": "tengah malam",
+    "pron": "...",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "_____ second",
+    "t": "_____ saat",
+    "pron": "SAH'ah(t)",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ minute",
+    "t": "_____ minit",
+    "pron": "MI-ni(t)",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ hour",
+    "t": "_____ jam",
+    "pron": "jahm",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ day",
+    "t": "_____ hari",
+    "pron": "HAH-ree",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ week",
+    "t": "_____ minggu",
+    "pron": "MEENG-goo",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ month",
+    "t": "_____ bulan",
+    "pron": "BOO-lahn",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ year",
+    "t": "_____ tahun",
+    "pron": "tah-HOON",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ hour(s) and _____ minute",
+    "t": "If the minute is in numbers, _____jam _____ minit. If the minute is expressed as a fraction of the hour, e.g two and a half hours: dua jam setengah. (NOT dua setengah jam)",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "today",
+    "t": "hari ini",
+    "pron": "HAH-ree EE-nee",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "yesterday",
+    "t": "semalam (in Peninsular Malaysia); kelmarin (in Borneo and traditionally in parts of the East Coast of the Peninsula)",
+    "pron": "suh-MAH-lahm / kuh-MAR-reen",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "the day before yesterday",
+    "t": "kelmarin or kelmarin dulu",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "tomorrow",
+    "t": "besok or esok",
+    "pron": "bay-SOH'",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "the day after tomorrow",
+    "t": "lusa",
+    "pron": "LOO-suh",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "three days after today",
+    "t": "tulat",
+    "pron": "...",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "this week",
+    "t": "minggu ini",
+    "pron": "MEENG-goo EE-nee",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "last week",
+    "t": "minggu lepas",
+    "pron": "MEENG-goo luh-PAHS",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "next week",
+    "t": "minggu depan",
+    "pron": "MEENG-goo duh-PAHN",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Sunday",
+    "t": "Ahad",
+    "pron": "AH-hahd",
+    "note": null,
+    "section": "Days of the week"
+   },
+   {
+    "en": "Monday",
+    "t": "Isnin",
+    "pron": "EES-neen",
+    "note": null,
+    "section": "Days of the week"
+   },
+   {
+    "en": "Tuesday",
+    "t": "Selasa",
+    "pron": "SLAH-suh",
+    "note": null,
+    "section": "Days of the week"
+   },
+   {
+    "en": "Wednesday",
+    "t": "Rabu",
+    "pron": "RAH-boo",
+    "note": null,
+    "section": "Days of the week"
+   },
+   {
+    "en": "Thursday",
+    "t": "Khamis",
+    "pron": "KAH-mees",
+    "note": null,
+    "section": "Days of the week"
+   },
+   {
+    "en": "Friday",
+    "t": "Jumaat",
+    "pron": "joom-MAH-ah(t)",
+    "note": null,
+    "section": "Days of the week"
+   },
+   {
+    "en": "Saturday",
+    "t": "Sabtu",
+    "pron": "SAHB-too",
+    "note": null,
+    "section": "Days of the week"
+   },
+   {
+    "en": "January",
+    "t": "Januari",
+    "pron": "...",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "February",
+    "t": "Februari",
+    "pron": "...",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "March",
+    "t": "Mac",
+    "pron": "MAHCH",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "April",
+    "t": "April",
+    "pron": "...",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "May",
+    "t": "Mei",
+    "pron": "...",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "June",
+    "t": "Jun",
+    "pron": "JOON",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "July",
+    "t": "Julai",
+    "pron": "JOOL-ly",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "August",
+    "t": "Ogos",
+    "pron": "OH-gohs",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "September",
+    "t": "September",
+    "pron": "...",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "October",
+    "t": "Oktober",
+    "pron": "...",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "November",
+    "t": "November",
+    "pron": "...",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "December",
+    "t": "Disember",
+    "pron": "dee-SEM-burr",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "1.00",
+    "t": "pukul satu",
+    "pron": "POO-kool SAH-too",
+    "note": null,
+    "section": "Writing time"
+   },
+   {
+    "en": "1.01",
+    "t": "pukul satu, satu minit",
+    "pron": null,
+    "note": null,
+    "section": "Writing time"
+   },
+   {
+    "en": "1.15",
+    "t": "pukul satu suku",
+    "pron": null,
+    "note": null,
+    "section": "Writing time"
+   },
+   {
+    "en": "1.20",
+    "t": "pukul satu dua puluh",
+    "pron": null,
+    "note": null,
+    "section": "Writing time"
+   },
+   {
+    "en": "1.30",
+    "t": "pukul satu setengah",
+    "pron": "POO-kool SAH-too suh-TEH-ngah",
+    "note": null,
+    "section": "Writing time"
+   },
+   {
+    "en": "1.40",
+    "t": "pukul satu empat puluh",
+    "pron": null,
+    "note": null,
+    "section": "Writing time"
+   },
+   {
+    "en": "1.45",
+    "t": "pukul satu empat puluh lima",
+    "pron": null,
+    "note": null,
+    "section": "Writing time"
+   },
+   {
+    "en": "17 August 1945",
+    "t": "17 Ogos 1945",
+    "pron": null,
+    "note": null,
+    "section": "Date"
+   },
+   {
+    "en": "black",
+    "t": "hitam",
+    "pron": "HEE-tahm",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "white",
+    "t": "putih",
+    "pron": "POO-teh",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "grey",
+    "t": "kelabu",
+    "pron": "kuh-LAH-boo",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "red",
+    "t": "merah",
+    "pron": "MAY-ruh",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "blue",
+    "t": "biru",
+    "pron": "BEE-roo",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "yellow",
+    "t": "kuning",
+    "pron": "KOO-neeng",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "green",
+    "t": "hijau",
+    "pron": "HEE-jow",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "orange",
+    "t": "jingga/oren (JING-guh/OH-ren)",
+    "pron": null,
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "purple",
+    "t": "ungu",
+    "pron": "OONG-oo",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "light brown",
+    "t": "perang",
+    "pron": "PAY-rahng",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "dark brown",
+    "t": "coklat",
+    "pron": "CHOCK-ah-la(t)",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "How much is a ticket to _____?",
+    "t": "Berapa harga tiket ke _____?",
+    "pron": "buh-RAH-puh HAHR-guh TEE-ke(t) kuh _____",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "I want to buy one ticket to _____.",
+    "t": "Saya nak beli satu tiket ke _____.",
+    "pron": "SAH-yuh nah' blee SAH-too TEE-ke(t) kuh _____",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where does this train/bus go?",
+    "t": "Tren/bas ini pergi ke mana?",
+    "pron": "tren/bahs EE-nee puhr-GEE kuh-MAH-nuh",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where is the train/bus to _____?",
+    "t": "Di mana tren/bas ke _____?",
+    "pron": "...",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Does this train/bus stop in _____?",
+    "t": "Tren/bas ini berhenti di _____?",
+    "pron": "tren/bahs EE-nee buhr-HEN-tee dee ______",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "What time does the train/bus leave for _____?",
+    "t": "Bilakah tren/bas pergi ke _____?",
+    "pron": "...",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "When will this train/bus arrive in _____?",
+    "t": "Bilakah tren/bas ini sampai di _____?",
+    "pron": "...",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Here",
+    "t": "Sini, di sini (SEE-nee, dee SEE-nee)",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "There",
+    "t": "Situ, di situ (SEE-too, dee SEE-too)",
+    "pron": null,
+    "note": "for example, across the room or across the street",
+    "section": "Directions"
+   },
+   {
+    "en": "Over there, yonder",
+    "t": "Sana, di sana (SAH-nuh, dee SAH-nuh)",
+    "pron": null,
+    "note": "for example, 50 miles away",
+    "section": "Directions"
+   },
+   {
+    "en": "To here",
+    "t": "Ke sini (kuh SEE-nee)",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "To there",
+    "t": "Ke sana",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "How do I get to _____?",
+    "t": "Bagaimana saya dapat pergi ke _____?",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the train station?",
+    "t": "...stesen keretapi?",
+    "pron": "STEH-shen kuh-reh-TAH-pee",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the bus station?",
+    "t": "...terminal/stesen bas?",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the airport?",
+    "t": "...lapangan terbang?",
+    "pron": "LAH-pah-ngahn TUHR-bahng",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...downtown?",
+    "t": "...kota/pekan?",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the _____ hotel?",
+    "t": "... hotel _____?",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the American/Canadian/Australian/British embassy/consulate?",
+    "t": "... Kedutaan / Konsulat Amerika Syarikat/ Australia / British / Kanada?",
+    "pron": "kuh-DOO-tuh-ahn",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Where are there a lot of...",
+    "t": "Di mana ada banyak...",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...hotels?",
+    "t": "...hotel?",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...restaurants?",
+    "t": "...restoran?",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...bars?",
+    "t": "...bar?",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...sites to see?",
+    "t": "...tempat menarik?",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Please show me on the map.",
+    "t": "Tolong tunjukkan pada peta.",
+    "pron": "TOH-lohng TOON-joo'-kahn pah-duh PUH-tuh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "street",
+    "t": "jalan",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn left.",
+    "t": "Pusing kiri. / Belok kiri.",
+    "pron": "POO-sing KEE-ree / BEH-lo' KEE-ree",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn right.",
+    "t": "Pusing kanan. / Belok kanan.",
+    "pron": "POO-sing KAH-nahn / BEH-lo' KAH-nahn",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "left",
+    "t": "kiri",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "right",
+    "t": "kanan",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "front",
+    "t": "hadapan",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "back",
+    "t": "belakang",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "straight ahead",
+    "t": "terus",
+    "pron": "tuh-ROOS",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "towards the _____",
+    "t": "menuju _____",
+    "pron": "muh-NOO-joo",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "past the _____",
+    "t": "melepasi _____",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "before the _____",
+    "t": "sebelum _____",
+    "pron": "suh-BLOOM",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Watch for the _____.",
+    "t": "Perhatikan _____.",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "intersection",
+    "t": "persilangan",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "north",
+    "t": "utara",
+    "pron": "oo-TAH-ruh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "south",
+    "t": "selatan",
+    "pron": "suh-LAH-tahn",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "east",
+    "t": "timur",
+    "pron": "TEE-mohr",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "west",
+    "t": "barat",
+    "pron": "BAH-rah(t)",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "north-east",
+    "t": "timur laut",
+    "pron": "TEE-mohr LA-u(t)",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "north-west",
+    "t": "barat laut",
+    "pron": "BAH-raht LA-u(t)",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "south-east",
+    "t": "tenggara",
+    "pron": "tuhng-GAH-rah",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "south-west",
+    "t": "barat daya",
+    "pron": "BAH-raht DA-yuh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Taxi!",
+    "t": "Teksi!",
+    "pron": "TEH'-see",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "I want to go to _____.",
+    "t": "Saya nak/mahu pergi ke _____.",
+    "pron": "...",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "How much does it cost to get to _____?",
+    "t": "Berapa harganya ke _____?",
+    "pron": "...",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me there, please.",
+    "t": "Tolong hantar saya ke sana.",
+    "pron": "...",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Do you have any rooms available?",
+    "t": "Ada bilik kosong?",
+    "pron": "AH-duh BEE-leh' KOH-sohng?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "How much is a room for one person/two people?",
+    "t": "Berapa harga bilik untuk seorang/dua orang?",
+    "pron": "buh-RAH-puh HAHR-guh BEE-leh' oon-TUH' suh-OH-rahng/DOO-uh OH-rahng",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Does the room come with...",
+    "t": "Adakah ini termasuk...",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bedsheets?",
+    "t": "...alas/sarong tilam?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a bathroom?",
+    "t": "...bilik mandi?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a telephone?",
+    "t": "...telefon?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a TV?",
+    "t": "...TV? /...televisyen?",
+    "pron": "tee-VEE",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "May I see the room first?",
+    "t": "Boleh lihat bilik dulu?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have anything quieter?",
+    "t": "Ada yang lagi sunyi? / Ada yang lebih sunyi?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have a room which is...",
+    "t": "Ada bilik yang...",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bigger?",
+    "t": "...lagi besar? /...lebih besar?",
+    "pron": "leh-beh buh-SAHR",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cleaner?",
+    "t": "...lagi bersih /...lebih bersih?",
+    "pron": "bur-SEH",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cheaper?",
+    "t": "...lagi murah? /...lebih murah?",
+    "pron": "MOO-rah",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "All right. I will stay for _____ night(s).",
+    "t": "Baiklah. Saya akan tinggal untuk _____ malam.",
+    "pron": "BUY'-lah. SAH-yuh AH-kahn TING-gahl oon-tuh'_____ MAH-lahm",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you suggest another hotel?",
+    "t": "Boleh cadangkan hotel lain?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have a safe?",
+    "t": "Awak/anda ada peti besi?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have lockers?",
+    "t": "Awak/anda ada peti berkunci?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Is breakfast/supper included?",
+    "t": "Sudah termasuk sarapan/makan malam?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "What time is breakfast/supper (dinner)?",
+    "t": "Pukul berapa waktu sarapan/makan malam?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Please clean my room.",
+    "t": "Tolong bersihkan bilik saya.",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you wake me at _____?",
+    "t": "Boleh tolong bangunkan saya pada pukul _____?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I want to check out.",
+    "t": "Saya nak/mahu daftar keluar.",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you accept American/Australian/Canadian dollars here?",
+    "t": "Adakah anda menerima dolar Amerika / Australia / Kanada di sini?",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept British pounds?",
+    "t": "Adakah anda menerima paun British?",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept euros?",
+    "t": "Adakah anda menerima euro?",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can I use a credit card?",
+    "t": "Boleh saya guna kad kredit?",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can I change money?",
+    "t": "Boleh saya tukar wang?",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get money changed?",
+    "t": "Di mana boleh saya tukar wang?",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change a traveler's check for me?",
+    "t": "Boleh anda tukar cek kembara untuk saya?",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get a traveler's check changed?",
+    "t": "Di mana boleh saya tukar cek kembara?",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "What is the exchange rate?",
+    "t": "Apa kadar tukaran wang?",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where is an automatic teller machine (ATM)?",
+    "t": "Di mana ada ATM?",
+    "pron": "dee MAH-nuh AH-duh EY-TEE-EM",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "eat",
+    "t": "makan",
+    "pron": "MAH-kahn",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "sweet",
+    "t": "manis",
+    "pron": "mah-NEES",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "sour",
+    "t": "masam",
+    "pron": "MAH-sahm",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "bitter",
+    "t": "pahit",
+    "pron": "pah-HEE(T)",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salty",
+    "t": "masin or asin",
+    "pron": "MAH-seen",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "spicy",
+    "t": "pedas",
+    "pron": "puh-DAHS",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "bland/tasteless",
+    "t": "tawar",
+    "pron": "TAH-wahr",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "hot",
+    "t": "panas",
+    "pron": "pah-NAHS",
+    "note": "temperature",
+    "section": "Eating"
+   },
+   {
+    "en": "cold",
+    "t": "sejuk",
+    "pron": "suh-JO'",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Please give me a table for one person/two people.",
+    "t": "Tolong beri saya satu meja untuk seorang/dua orang.",
+    "pron": "TOH-lohng buh-REE SAH-yuh SAH-too MEH-juh oon-TO' suh-OH-rahng/DOO-uh OH-rahng",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I look at the menu?",
+    "t": "Boleh saya lihat menu?",
+    "pron": "boh-leh SAH-yuh LEE-hah(t) MEH-noo",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a house specialty?",
+    "t": "Ada makanan istimewa di sini?",
+    "pron": "AH-duh mah-KAH-nahn ees-tee-MEH-wuh dee SEE-nee",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a local specialty?",
+    "t": "Ada makanan tempatan khas?",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I'm a vegetarian.",
+    "t": "Saya seorang vegetarian/saya tidak makan daging (literally \"I do not eat meat\").",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat meat, chicken or seafood.",
+    "t": "Saya tidak makan daging, ayam atau makanan laut.",
+    "pron": "SAH-yuh TEE-dah' MAH-kahn DAH-ging, AH-yahm ah-tahw mah-KAH-nahn LOU(T)",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat pork.",
+    "t": "Saya tidak makan babi.",
+    "pron": "BAH-bee",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat beef.",
+    "t": "Saya tidak makan daging lembu.",
+    "pron": "DAH-ging LUHM-boo",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can you make it 'light', please?",
+    "t": "Boleh kurangkan minyak / mentega?",
+    "pron": "...",
+    "note": "=less oil/butter",
+    "section": "Eating"
+   },
+   {
+    "en": "I want _____.",
+    "t": "Saya nak _____.",
+    "pron": "SAH-yuh NAH'",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want a dish containing _____.",
+    "t": "Saya nak makanan yang mengandungi _____.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I am allergic to _____.",
+    "t": "Saya alah kepada ________.",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "chicken",
+    "t": "ayam",
+    "pron": "AH-yahm",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "meat",
+    "t": "daging",
+    "pron": "DAH-ging",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beef",
+    "t": "daging lembu (...LUHM-boo)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "pork",
+    "t": "daging babi (...BAH-bee)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "goat",
+    "t": "kambing",
+    "pron": "KAHM-bing",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "fish",
+    "t": "ikan",
+    "pron": "EE-kahn",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "shrimp/prawn",
+    "t": "udang",
+    "pron": "OO-dahng",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "crab",
+    "t": "ketam",
+    "pron": "keh-TAHM",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "squid",
+    "t": "sotong",
+    "pron": "SOH-tohng",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "cuttlefish",
+    "t": "sotong katak",
+    "pron": "SOH-tohng KAH-tah'",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "ham",
+    "t": "ham",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "sausage",
+    "t": "sosej",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "cheese",
+    "t": "keju",
+    "pron": "KAY-joo",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "eggs",
+    "t": "telur",
+    "pron": "TEH-loor",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salad",
+    "t": "salad",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) vegetables",
+    "t": "sayur (Note: On the East Coast of the Peninsula, sayur is a specific kind of dish, not just a generic word.)",
+    "pron": "SAH-yohr",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "cucumber",
+    "t": "timun",
+    "pron": "TEE-moon",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "water spinach",
+    "t": "kangkung",
+    "pron": "kahng-KOHNG",
+    "note": "a common green, leafy vegetable",
+    "section": "Eating"
+   },
+   {
+    "en": "amaranth/spinach",
+    "t": "bayam",
+    "pron": "BAH-yahm",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "squash",
+    "t": "labu",
+    "pron": "LAH-boo",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "bean",
+    "t": "kacang",
+    "pron": "KAH-chahng",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "long bean",
+    "t": "kacang panjang (...pahn-JAHNG)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "potato",
+    "t": "ubi kentang",
+    "pron": "OO-bee KUHN-tahng",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "cassava",
+    "t": "ubi kayu (...KAH-yoo)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "purple yam",
+    "t": "ubi keladi (...kuh-LAH-dee)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "sweet potato",
+    "t": "ubi keledek (...kuh-LEH-deh')",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "onion",
+    "t": "bawang besar",
+    "pron": "BAH-wahng bih-SAHR",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "garlic",
+    "t": "bawang putih (...POO-teh)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "shallot",
+    "t": "bawang merah (...MEH-rah)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) fruit",
+    "t": "buah",
+    "pron": "BOO-ah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "banana",
+    "t": "pisang",
+    "pron": "PEE-sahng",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "watermelon",
+    "t": "tembikai or timun cina (TUHM-bee-KYE/TEE-moon CHEE-nuh)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "mango",
+    "t": "mangga/kuini/pauh - 3 varieties in descending order of deliciousness per local opinion (MAHNG-guh/KWEE-nee/POWH)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "jackfruit",
+    "t": "nangka/cempedak - 2 different varieties; nangka is the standard one and cempedak is stronger-tasting and not as sweet (NAHNG-kuh/CHUHM-puh-dah')",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "pineapple",
+    "t": "nanas",
+    "pron": "NAH-nahs",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "guava",
+    "t": "jambu",
+    "pron": "JAHM-boo",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "mangosteen",
+    "t": "manggis",
+    "pron": "MAHNG-geese",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "lime",
+    "t": "limau",
+    "pron": "LEE-mahw",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "starfruit/carambola",
+    "t": "belimbing",
+    "pron": "buh-LIM-bing",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "coconut",
+    "t": "kelapa/nyior (kuh-LAH-puh/NYOR)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "peanut",
+    "t": "kacang tanah",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "seed",
+    "t": "biji",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "bread",
+    "t": "roti",
+    "pron": "ROH-tee",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "toast",
+    "t": "roti bakar (literally, \"burnt/charred bread\") (...BAH-kahr)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "rice",
+    "t": "nasi (=cooked rice)/beras (=raw rice)",
+    "pron": "NAH-see/buh-RAHS",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "noodle",
+    "t": "mi (just like the English word 'me')",
+    "pron": null,
+    "note": "s",
+    "section": "Eating"
+   },
+   {
+    "en": "May I have some _____?",
+    "t": "Boleh saya dapatkan _____?",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can you please add ____?",
+    "t": "Boleh anda tambah _____?",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salt",
+    "t": "garam",
+    "pron": "GAH-rahm",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "sugar",
+    "t": "gula",
+    "pron": "GOO-luh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "black pepper",
+    "t": "lada hitam",
+    "pron": "LAH-duh HEE-tahm",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "chili pepper",
+    "t": "lada",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "fresh chili pepper",
+    "t": "lada hidup",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "dried chili pepper",
+    "t": "lada kering",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "cinnamon",
+    "t": "kayu manis",
+    "pron": "KAH-yoo mah-NEES",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "cloves",
+    "t": "bunga cengkeh or cengkeh",
+    "pron": "BOO-nguh CHENG-keh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "nutmeg",
+    "t": "buah pala",
+    "pron": "BOO-ah PAH-luh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "turmeric",
+    "t": "kunyit",
+    "pron": "KOON-yi(t)",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "shrimp paste",
+    "t": "belacan",
+    "pron": "buh-LAH-chahn",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "fish sauce",
+    "t": "budu",
+    "pron": "BOO-doo",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "soy sauce",
+    "t": "kicap",
+    "pron": "KEE-chah(p)",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "butter",
+    "t": "mentega",
+    "pron": "muhn-TEY-gah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "oil",
+    "t": "minyak",
+    "pron": "MEAN-yah'",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "curry",
+    "t": "gulai",
+    "pron": "GOO-lye",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "sour, with a tamarind base",
+    "t": "asam",
+    "pron": "AH-sahm",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "fry/fried",
+    "t": "goreng",
+    "pron": "GO-rehng",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "roast",
+    "t": "panggang (PAHNG-gahng or pahng-GAHNG)",
+    "pron": null,
+    "note": "ed",
+    "section": "Eating"
+   },
+   {
+    "en": "bake(d), char(red) over a wood fire",
+    "t": "bakar",
+    "pron": "BAH-kahr",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "boil",
+    "t": "rebus",
+    "pron": "reh-BOOS",
+    "note": "ed",
+    "section": "Eating"
+   },
+   {
+    "en": "dry/dried",
+    "t": "kering",
+    "pron": "kring",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "sauce, gravy",
+    "t": "kuah",
+    "pron": "KOO-ah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Excuse me, waiter?",
+    "t": "Encik! (male) Cik! (female) Mek! (young female in Kelantan and Terengganu)",
+    "pron": "...",
+    "note": "getting attention of server",
+    "section": "Eating"
+   },
+   {
+    "en": "I'm finished (eating).",
+    "t": "Saya sudah habis (makan).",
+    "pron": "hah-BEES",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I'm full.",
+    "t": "Saya kenyang.",
+    "pron": "SAH-yuh KUH-nyahng",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "It is/was delicious.",
+    "t": "Sedaplah.",
+    "pron": "suh-DAH(P)-lah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I liked it very much",
+    "t": "Saya suka sangat.",
+    "pron": "SAH-yuh SOO-kuh sah-NGAH(T)",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "It's too bitter.",
+    "t": "Terlalu pahit.",
+    "pron": "tuhr-LAH-loo pah-HEE(T)",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "It's too spicy.",
+    "t": "Terlalu pedas.",
+    "pron": "puh-DAHS",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "It's too hot (in temperature).",
+    "t": "Terlalu panas.",
+    "pron": "pah-NAHS",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "What did you put?",
+    "t": "Apa yang awak letak?",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "There's a fly in my soup.",
+    "t": "Ada lalat dalam sup saya.",
+    "pron": "ah-duh LAH-lah(t) dah-lahm SOO(P) SAH-yuh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "That's enough.",
+    "t": "Cukuplah.",
+    "pron": "choo-KOO(P)-lah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want a refund.",
+    "t": "Saya mahu ganti rugi.",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Please clear the plates.",
+    "t": "Tolong ambil pinggan.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Please clean the table",
+    "t": "Tolong bersihkan meja",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "When will my order be ready?",
+    "t": "Bilakah pesanan saya akan sedia?",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I would like to take away (literally, package) the food.",
+    "t": "Saya nak bungkuskan makanan.",
+    "pron": "BOONG-koos-kahn mah-KAHN-ahn",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "The check/bill, please.",
+    "t": "Boleh saya dapatkan bil sekarang?",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't have change.",
+    "t": "Saya tak ada duit kecil.",
+    "pron": "DOO-i(t) kuh-CHEEL",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I pay by credit card?",
+    "t": "Boleh saya bayar dengan kad kredit?",
+    "pron": "BOH-leh SAH-yuh bah-YAHR DUH-ngahn kahd KRE-dee(t)",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "drink",
+    "t": "minum",
+    "pron": "MEE-noom",
+    "note": null,
+    "section": "Drinking"
+   },
+   {
+    "en": "I want a glass of _____.",
+    "t": "Saya nak/mahu segelas _____.",
+    "pron": "...",
+    "note": null,
+    "section": "Drinking"
+   },
+   {
+    "en": "I want a cup of _____.",
+    "t": "Saya nak/mahu secawan_____.",
+    "pron": "...",
+    "note": null,
+    "section": "Drinking"
+   },
+   {
+    "en": "I want a bottle of _____.",
+    "t": "Saya nak sebotol _____.",
+    "pron": "...",
+    "note": null,
+    "section": "Drinking"
+   },
+   {
+    "en": "water",
+    "t": "air (Just like the English word 'I')",
+    "pron": null,
+    "note": null,
+    "section": "Drinking"
+   },
+   {
+    "en": "coffee",
+    "t": "kopi",
+    "pron": "...",
+    "note": null,
+    "section": "Drinking"
+   },
+   {
+    "en": "tea",
+    "t": "teh",
+    "pron": "...",
+    "note": "drink",
+    "section": "Drinking"
+   },
+   {
+    "en": "milk",
+    "t": "susu",
+    "pron": "SOO-soo",
+    "note": null,
+    "section": "Drinking"
+   },
+   {
+    "en": "juice",
+    "t": "jus, or use 'air', the Malay word for 'water', plus the name of the fruit (e.g., 'air oren' is orange juice)",
+    "pron": "...",
+    "note": null,
+    "section": "Drinking"
+   },
+   {
+    "en": "soft drink",
+    "t": "minuman ringan (or use brand name instead, eg Coke/Sprite)",
+    "pron": "...",
+    "note": null,
+    "section": "Drinking"
+   },
+   {
+    "en": "beer",
+    "t": "bir",
+    "pron": "...",
+    "note": null,
+    "section": "Drinking"
+   },
+   {
+    "en": "hard liquor",
+    "t": "arak",
+    "pron": "AH-rah'",
+    "note": null,
+    "section": "Drinking"
+   },
+   {
+    "en": "red/white wine",
+    "t": "wain merah/ putih",
+    "pron": "...",
+    "note": null,
+    "section": "Drinking"
+   },
+   {
+    "en": "Is there alcohol here, (too)?",
+    "t": "Ada alkohol di sini (juga)?",
+    "pron": "AH-duh AHL-ko-hohl dee-SEE-nee JOO-guh",
+    "note": null,
+    "section": "Drinking"
+   },
+   {
+    "en": "A beer/two beers, please.",
+    "t": "Tolong berikan satu/dua bir.",
+    "pron": "...",
+    "note": null,
+    "section": "Drinking"
+   },
+   {
+    "en": "A glass of red/white wine, please.",
+    "t": "Tolong berikan satu gelas wain merah/putih.",
+    "pron": "...",
+    "note": null,
+    "section": "Drinking"
+   },
+   {
+    "en": "A bottle, please.",
+    "t": "Tolong berikan sebotol.",
+    "pron": "...",
+    "note": null,
+    "section": "Drinking"
+   },
+   {
+    "en": "_____ (hard liquor) and _____ (mixer), please.",
+    "t": "_____ and _____, please.",
+    "pron": "...",
+    "note": null,
+    "section": "Drinking"
+   },
+   {
+    "en": "whisky",
+    "t": "wiski",
+    "pron": "...",
+    "note": null,
+    "section": "Drinking"
+   },
+   {
+    "en": "vodka",
+    "t": "vodka",
+    "pron": "...",
+    "note": null,
+    "section": "Drinking"
+   },
+   {
+    "en": "rum",
+    "t": "ram ('a' as in 'father')",
+    "pron": "...",
+    "note": null,
+    "section": "Drinking"
+   },
+   {
+    "en": "club soda",
+    "t": "club soda",
+    "pron": "...",
+    "note": null,
+    "section": "Drinking"
+   },
+   {
+    "en": "tonic water",
+    "t": "air tonik",
+    "pron": "...",
+    "note": null,
+    "section": "Drinking"
+   },
+   {
+    "en": "orange juice",
+    "t": "jus oren",
+    "pron": "...",
+    "note": null,
+    "section": "Drinking"
+   },
+   {
+    "en": "Coke",
+    "t": "Coca-cola",
+    "pron": "...",
+    "note": "soda",
+    "section": "Drinking"
+   },
+   {
+    "en": "Do you have any bar snacks?",
+    "t": "Ada makanan ringan?",
+    "pron": "...",
+    "note": null,
+    "section": "Drinking"
+   },
+   {
+    "en": "I want another one.",
+    "t": "Saya nak/mahu satu lagi.",
+    "pron": "...",
+    "note": null,
+    "section": "Drinking"
+   },
+   {
+    "en": "When is closing time?",
+    "t": "Tutup pukul berapa?",
+    "pron": "too-TOO(P) poo-kool buh-RAH-puh",
+    "note": null,
+    "section": "Drinking"
+   },
+   {
+    "en": "Sell",
+    "t": "Jual",
+    "pron": "JOO-ahl",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Buy",
+    "t": "Beli",
+    "pron": "BLEE",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Do you have this in my size?",
+    "t": "Ada ini dalam saiz saya?",
+    "pron": "AH-duh EE-nee DAH-lahm size SAH-yuh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "How much is this?",
+    "t": "Berapa harga ini?",
+    "pron": "buh-RAH-puh HAHR-guh EE-nee",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Is this pirated?",
+    "t": "Ini bahan ciplak?",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "May I pay _____?",
+    "t": "Boleh saya bayar _____?",
+    "pron": "boh-leh BAH-yahr",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "(too) expensive",
+    "t": "(terlalu) mahal",
+    "pron": "mah-HAHL",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "cheap",
+    "t": "murah",
+    "pron": "MOO-rah",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I don't want it.",
+    "t": "Tak nak. (informal) / Saya tidak mahukannya. (formal)",
+    "pron": "TAH' NAH'",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "You're cheating me.",
+    "t": "Awak tipu saya?",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Don't lie.",
+    "t": "Jangan bohong. Note: Accusing someone of cheating or lying is very serious and shouldn't be done unless you have strong reasons to believe they are being dishonest, not just bargaining well. Deprecating the quality of an item is more acceptable as part of the bargaining process.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Don't even think about it.",
+    "t": "Jangan harap.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Can you lower the price?",
+    "t": "Boleh kurangkan harganya?",
+    "pron": "boh-LEH KOO-rahng-kahn HAHR-guh-nyuh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "The quality is not good.",
+    "t": "Kualitinya tidak baik.",
+    "pron": "KWAH-lee-tee-nyuh TEE-dah' BUY'",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I don't want that.",
+    "t": "Saya tak nak itu.",
+    "pron": "SAH-yuh tah' nah' EE-too",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "OK, I'll buy it.",
+    "t": "Baiklah, saya beli.",
+    "pron": "BUY'-lah, SAH-yuh buh-LEE",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Can I have a plastic bag?",
+    "t": "Ada beg plastik?",
+    "pron": "AH-duh behg PLAHS-tee'",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "It's cheaper over there.",
+    "t": "Di sana lagi murah. / Di sana lebih murah.",
+    "pron": "dee SAH-nuh leh-beh MOO-rah",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Do you ship (overseas)?",
+    "t": "Boleh hantar (ke luar negeri)?",
+    "pron": "boh-leh HAHN-tahr [kuh loo-ahr NEH-gree]",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I need...",
+    "t": "Saya perlu...",
+    "pron": "SAH-yuh puhr-LOO",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...toothpaste.",
+    "t": "...ubat gigi.",
+    "pron": "OH-baht GEE-gee",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a toothbrush.",
+    "t": "...berus gigi.",
+    "pron": "broos GEE-gee",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...condoms.",
+    "t": "...kondom.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...tampons.",
+    "t": "...softeks / tuala wanita (literally \"women's towel\").",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...soap.",
+    "t": "...sabun.",
+    "pron": "SAH-bohn",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...shampoo.",
+    "t": "...syampu.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...pain reliever.",
+    "t": "...ubat sakit (aspirin, panadol,...) (Note: ibuprofen and aspirin is not widely available. The usual pain killer is paracetamol, widely known by the brand name \"panadol\").",
+    "pron": "...",
+    "note": "e.g., aspirin or ibuprofen",
+    "section": "Shopping"
+   },
+   {
+    "en": "...cold medicine.",
+    "t": "...ubat selsema.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...stomach medicine.",
+    "t": "...ubat sakit perut.",
+    "pron": "oh-baht sah-kee(t) puh-ROO(T)",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a razor.",
+    "t": "...pencukur / pisau cukur.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an umbrella.",
+    "t": "...payung.",
+    "pron": "PAH-young",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...sunscreen.",
+    "t": "...pelindung cahaya matahari. /...pelindung kulit (literally \"skin protector\")",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a postcard.",
+    "t": "...poskad.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...postage stamps.",
+    "t": "...setem.",
+    "pron": "STEHM",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...batteries.",
+    "t": "...bateri.",
+    "pron": "BAH-tuh-ree",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...(writing) paper.",
+    "t": "...kertas (tulis).",
+    "pron": "KUHR-tahs",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a pen.",
+    "t": "... pen.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language books.",
+    "t": "...buku dalam Bahasa Inggeris.",
+    "pron": "boo-koo dah-lahm bah-hah-suh EENG-grees",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language magazines.",
+    "t": "...majalah dalam Bahasa Inggeris.",
+    "pron": "mah-JAH-lah...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-language newspaper.",
+    "t": "...surat khabar dalam Bahasa Inggeris.",
+    "pron": "soo-raht KAH-bahr...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-Malay dictionary.",
+    "t": "...kamus Inggeris-Melayu.",
+    "pron": "KAH-moos eeng-grees muh-LAH-yoo",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "father",
+    "t": "bapa / bapak / pak",
+    "pron": null,
+    "note": null,
+    "section": "Family"
+   },
+   {
+    "en": "mother",
+    "t": "ibu / bu / emak / mak",
+    "pron": null,
+    "note": null,
+    "section": "Family"
+   },
+   {
+    "en": "grandfather",
+    "t": "datuk / atuk / tuk / toki (in Kelantan/Terengganu)",
+    "pron": null,
+    "note": null,
+    "section": "Family"
+   },
+   {
+    "en": "grandmother",
+    "t": "nenek / nek / tok (in Kelantan/Terengganu)",
+    "pron": null,
+    "note": null,
+    "section": "Family"
+   },
+   {
+    "en": "older brother",
+    "t": "abang / bang",
+    "pron": null,
+    "note": null,
+    "section": "Family"
+   },
+   {
+    "en": "older sister",
+    "t": "kakak / kak",
+    "pron": null,
+    "note": "also older brother in Kelantan",
+    "section": "Family"
+   },
+   {
+    "en": "younger sibling",
+    "t": "adik / dik",
+    "pron": null,
+    "note": null,
+    "section": "Family"
+   },
+   {
+    "en": "child",
+    "t": "anak",
+    "pron": null,
+    "note": null,
+    "section": "Family"
+   },
+   {
+    "en": "grandchild",
+    "t": "cucu",
+    "pron": null,
+    "note": null,
+    "section": "Family"
+   },
+   {
+    "en": "husband",
+    "t": "suami / laki",
+    "pron": null,
+    "note": null,
+    "section": "Family"
+   },
+   {
+    "en": "wife",
+    "t": "isteri / bini",
+    "pron": null,
+    "note": null,
+    "section": "Family"
+   },
+   {
+    "en": "cousin",
+    "t": "pupu",
+    "pron": null,
+    "note": null,
+    "section": "Family"
+   },
+   {
+    "en": "I want to rent a car.",
+    "t": "Saya nak/mahu sewa kereta.",
+    "pron": "SAH-yuh NAH' SEH-wuh kuh-REH-tuh",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Can I get insurance?",
+    "t": "Boleh saya dapatkan insurans?",
+    "pron": "BOH-leh SAH-yuh DA-pat-KAN in-SOO-rahns",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "stop",
+    "t": "berhenti",
+    "pron": "buhr-HEHN-tee",
+    "note": "on a street sign",
+    "section": "Driving"
+   },
+   {
+    "en": "no parking",
+    "t": "dilarang meletak kereta",
+    "pron": "dee-LAH-rahng muh-leh-tah' kuh-REH-tuh",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "gas (petrol) station",
+    "t": "stesen minyak",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "petrol",
+    "t": "petrol",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "diesel",
+    "t": "diesel",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "I haven't done anything wrong.",
+    "t": "Saya tidak buat sebarang salah.",
+    "pron": "SAH-yuh TEE-dah' BWAH(T) suh-BAH-rahng SAH-lah",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "It's not my fault.",
+    "t": "Ini bukan salah saya.",
+    "pron": "EE-nee boo-KAHN SAH-lah SAH-yuh",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "What's happening?",
+    "t": "Apa yang berlaku?",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "This was a misunderstanding.",
+    "t": "Ini salah faham.",
+    "pron": "EE-nee SAH-lah fah-HAHM",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "This is not fair.",
+    "t": "Ini tidak adil.",
+    "pron": "ee-nee TEE-dah' AH-deel",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Have pity on me.",
+    "t": "Kasihanlah saya",
+    "pron": "kuh-SEE-hahn-lah SAH-yuh",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "What are you doing?",
+    "t": "Apa yang awak buat?",
+    "pron": "AH-puh yahng AH-wah' BWA(T)",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Officer",
+    "t": "Tuan (=Sir) / Puan (=Ma'am) (TOO-ahn, POO-ahn)",
+    "pron": null,
+    "note": "when talking to a police officer",
+    "section": "Authority"
+   },
+   {
+    "en": "Where are you taking me?",
+    "t": "Ke mana tuan/puan bawa saya?",
+    "pron": "kuh-MAH-nuh TOO-ahn/POO-ahn BAH-wuh SAH-yuh",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Am I under arrest?",
+    "t": "Saya ditahan kah?",
+    "pron": "SAH-yuh dee-TAH-hahn kah",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I am an American/Australian/British/Canadian citizen.",
+    "t": "Saya warganegara/rakyat (literally \"people of\") Amerika /Australia / Inggeris / Kanada. (SAH-yuh WAHR-guh-neh-GAH-ruh...)",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Can I make a telephone call?",
+    "t": "Boleh saya buat panggilan telefon?",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to the American/Australian/British/Canadian embassy/consulate.",
+    "t": "Saya nak/mahu cakap dengan Kedutaan/Konsulat Amerika / Australia / British / Kanada. (SAH-yuh nah' CHAH-kah(p) DUH-ngahn kuh-DOO-tuh'-ahn/KOHN-soo-lah(t)...)",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to a lawyer.",
+    "t": "Saya nak/mahu cakap dengan peguam.",
+    "pron": "SAH-yuh nah' CHAH-kah(p) DUH-ngahn PUH-gwahm",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Can I just pay a fine here?",
+    "t": "Bolehkah saya membayar denda di sini saja?",
+    "pron": "boh-leh-kah SAH-yuh muhm-BAH-yahr DEHN-duh dee SEE-nee SAH-juh",
+    "note": null,
+    "section": "Authority"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

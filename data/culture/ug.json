@@ -1,0 +1,2548 @@
+{
+ "id": "ug",
+ "name": "Uyghur",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "ug",
+ "countries": [
+  {
+   "name": "China",
+   "iso2": "CN",
+   "share": 0.55,
+   "cldrStatus": "official_regional",
+   "url": "https://en.wikivoyage.org/wiki/China",
+   "rev": 5446887,
+   "respect": [
+    "Names can be a complicated matter in China. Except for certain ethnic minorities, names always follow the East Asian naming order of family name followed by given name; this is usually done in English as well. Someone called 陈晓明 (Chén Xiǎomíng) therefore has the surname \"Chen\" and the given name \"Xiaoming\". Many Chinese acquire English names, which may have no relation to their Chinese name (and are sometimes quite unusual words or non-words). When using their English name, they will likely switch their name to Western name order (given name followed by family name).",
+    "It's usually okay to address adult friends and children by given names, although using their full name is also common. In formal situations, the default is to address people using their family names with a title, or their full names with a title if necessary to disambiguate. Occupational titles are even used outside the workplace, so a teacher may be called \"Teacher Zhang\" (张老师 Zhāng Lǎoshī) even outside the classroom, and a manager or business owner may be called \"Boss Huang\" (黄老板 Huáng Lǎobǎn). Generic titles of varying commonness include Xiānshēng (先生, \"Mr.\" or \"Sir\"), Tàitai (太太, \"Madam\" or \"Mrs.\"), and Nǚshì (女士, \"Ms.\"). The informal prefixes Lǎo- (老, \"Old\" or \"Elder\") and Xiǎo- (小, \"Young\" or \"Little\") are also commonly used, but you should avoid calling someone these unless you know the person well.",
+    "The title \"comrade\" (同志) is rarely used nowadays.",
+    "Buddhist monks and nuns are customarily assessed as Shīfu (师父), while Taoist priests are customarily addressed as Dàozhǎng (道长).",
+    "While the title Xiǎojiě (小姐) is commonly used in Taiwan, Malaysia and Singapore as an equivalent for the English \"Miss\", it is a euphemism for \"prostitute\" in mainland China and hence should be avoided.",
+    "Names for familial relationships (e.g. big sister, uncle) are frequently used for acquaintances and even strangers based on their age relative to you. It will usually be clear from context, but generally when someone refers to another person as \"Brother Zhang\" or \"Aunt Zhang\", even in English, they probably don't mean a family member.",
+    "Ethnic minorities often have their own naming conventions and modes of address, which can sometimes be very different from those of the Han majority. The foolproof method is therefore to ask how somebody would like to be addressed.",
+    "Foreigners are still a rare breed in most parts of China, which means that how you interact with people there may well shape their impression of your country or even of foreigners in general. Follow the law, be polite, and try to leave a good impression as it affects the general reputation of foreigners in China.",
+    "Unlike Japan and South Korea where bowing is extremely common, in China the practice did not survive into the modern era, and is now only used in certain formal occasions such as marriage ceremonies, funerals, religious rituals, and by students greeting teachers in school. Give a soft handshake when greeting someone, which can be accompanied by a slight bow.",
+    "Buddhist monks and nuns should be greeted by placing your palms together at chest level with your thumb and fingers pointing upwards (similar to the Thai wai), and bowing your head slightly while saying Ēmìtuófó (阿弥陀佛).",
+    "Personal space more or less does not exist in China. Elevators and buses can get very crowded. It's common and acceptable for someone to come in close contact with you or to bump into you and say nothing. Don't get mad, as they'll be surprised and most likely won't even understand why you're offended.",
+    "Important items such as business cards or important papers are given and received with both hands.",
+    "Business cards in particular are treated very respectfully and formally. How you treat someone's business card is seen as representing how you will treat the person. When accepting a business card, use both hands to pick it up by the corners, give a slight bow of your head, and take the time to read the card and confirm how to pronounce the person's name. It's disrespectful to write on a card, fold it, or place it in your back pocket (where you'll sit on it!); a nice case to keep cards pristine is preferable to a pocket.",
+    "Smoking is increasingly less common amongst younger Chinese, but is still highly prevalent, especially among men. \"No smoking\" signs are routinely ignored in some places, and it's not unusual for someone to smoke in an elevator or even in the hospital. Some cities now forbid smoking in most restaurants, but enforcement varies. Beijing has one of the nation's strictest smoking laws: you are not allowed to smoke anywhere with a roof; again, enforcement is patchy. Western restaurants seem to be the only ones who consistently enforce the ban. Masks would be a good idea for long distance bus trips.",
+    "If you smoke, it's always considered polite to offer a cigarette to those you meet. This rule applies almost exclusively to men, but under certain circumstances, such as a club, it's okay to offer cigarettes to women.",
+    "In homes and some other buildings, slippers or sandals are worn indoors. If your hosts are wearing slippers at home, and especially if there is carpet on the floor, remove your shoes and ask for a pair of slippers before you enter, even if your host says you don't have to.",
+    "Saving face is an important concept in Chinese culture, and this concept extends beyond the individual to one's family (including extended family), and even the country. Pointing out mistakes directly may cause embarrassment. If you have to, call the person to one side and tell them in private.",
+    "Humility is highly valued in traditional Chinese culture, and bragging about your achievements is in general not well received. It is also customary to politely turn down any compliments you receive from others; do not say \"thank you\" to a compliment as that will come across as arrogant.",
+    "Chinese people sometimes criticize their own country, but you are highly advised not to do it yourself, as the same things being said by a foreigner tend not to be received so well.",
+    "The elderly are traditionally treated with special respect in Chinese society. When riding in public transport, you are expected to give up your seat for elderly passengers; failure to do so would invite scorn from your fellow passengers, and could result in you being publicly shamed on social media.",
+    "Swastikas have been used in Buddhist temples since the 5th century to represent Dharma, universal harmony, and the balance of opposites. Like the case for other Asian countries, it does not represent Nazism.",
+    "When visiting temples, do not point at the statues of deities with your index finger, as this is very rude. Use your thumb or an up-facing open palm instead. Do not step on the doorstep when entering the temple; always be sure to step over it. At temples that have three doors, always enter using the right door and exit using the left door (facing inward).",
+    "Outside of a business context, casual clothes are acceptable at most places, including expensive restaurants. Temples generally expect visitors to be dressed modestly. Sleeveless or low-cut tops are uncommon and may stand out. At the beach or the pool, conservative swimsuits are much more common than bikinis. However, women can generally dress more freely in China than in Japan or South Korea.",
+    "In rural areas, it is normal for shrines and tombstones erected for the deceased to be near the roadside. Do not take pictures of graveyards or tombstones. Doing so will provoke significant hostility if you are caught as it is believed to bring misfortune to a community, and can result in your immediate expulsion from the area.",
+    "When visiting someone's home, a small gift is always welcome. Wine, fruit, or some trinket from your native country are common. When receiving a gift, it is generally rude to open it in front of the person who gave it to you unless (s)he specifically tells you to do so. Wait until the person has left and open it in private.",
+    "Some items are not given as gifts because of cultural associations. Some things to watch out for: black and white are important colors in funerals, scissors or knives may insinuate you want to cut off your relationship with someone, and many people see mirrors as bad luck. Other taboos are based on homophones: the word \"four\" (四 sì) sounds like \"death\" (死 sǐ), \"pear\" (梨 lí) and \"umbrella\" (伞 sǎn) sound like \"separation\" (离 lí, 散sàn), and \"giving a clock\" (送钟 sòng zhōng) is a homophone for \"attending a funeral\" (送终 sòng zhōng). These gift taboos and others vary by region and generation, so it's a good idea to consult a local for advice, or at least search the Internet for lists of taboo gifts before you purchase one.",
+    "Monetary gifts should always be placed in a red envelope (红包 hóngbāo), and never be given on their own.",
+    "Eating is very important in Chinese culture, and dining out is a widespread way to honor guests and deepen relationships. Seating at a formal dinner follows a specific order, with the host or most senior person at the center. Don't pick up your chopsticks until the most senior person at the table has done so. Table manner varies from different places among different people in different scenarios. Sometimes you can see Chinese spit on a restaurant floor, pick their tooth in front of you, and yell whilst dining, but it's not always welcome. Follow what other people do.",
+    "Hosts tend to order more food than you can eat because it's considered shameful if they can't stuff their guests. Although it varies regionally, finishing your plate generally means you're still hungry and may prompt your hosts to order more food, but leaving too much can imply you didn't like a dish; leaving an appropriate amount of food on your plate is a bit of a balancing act.",
+    "When offered a drink, you're expected to take it or your friends will keep pushing you. Excuses such as \"I'm on medication\" are better than \"I don't feel like drinking\". Toasts are common, and it's generally considered rude to turn down a toast (although you can take small sips with each toast).",
+    "China has a strong drinking culture, especially in business, and turning down alcohol can sometimes cause offense. However, foreigners may be given some slack on this. If the hard baijiu is too much for you, consider opting for a beer instead.",
+    "While splitting the bill is beginning to be accepted by young people, treating is still the norm, especially when the parties are in obviously different social classes. Men are expected to treat women, elders to juniors, rich to poor, hosts to guests, working class to non-income class (students). Friends of the same class will usually prefer to take turns treating rather than split the bill.",
+    "It is common to see Chinese competing intensely to pay the bill. You are expected to fight back and say \"It's my turn, you treat me next time.\" That being said, Chinese tend to be very tolerant towards foreigners. If you feel like going Dutch, try it. They tend to believe that \"all foreigners prefer to go Dutch\".",
+    "For your safety, it's best if you avoid getting involved in any political activity, and avoid discussing politics with Chinese people. Most Chinese are passive about their country's politics and reluctant to talk about it, and in most cases, will change the topic of discussion.",
+    "Most Chinese are ashamed that their country was forced into unequal treaties with Japan and the Western powers over the past two centuries, and are proud of the progress made by their government in the 21st century in restoring China's status as a great power. Many Chinese are also aware of alternative Western views, but you should tread lightly if you choose to discuss these.",
+    "Supporting the independence movements of Tibet, Xinjiang, Taiwan or Hong Kong is illegal, so you should avoid discussing them. Most Chinese people support their government's position on these issues, and trying to advocate for these movements is going to do nothing more than getting you into the bad books of your hosts.",
+    "Do not suggest that Hong Kong and Taiwan are not part of China. Be sure to use the term \"mainland\" (大陆 dàlù) or \"mainland China\" (中国大陆 zhōngguó dàlù) instead of just \"China\" (中国 zhōngguó) if you are looking to exclude Hong Kong, Macau and Taiwan. It is also a common practice in China to refer to Taiwan as \"Taiwan Province\" (台湾省), and Hong Kong and Macau as \"Hong Kong, China\" (中国香港) and \"Macau, China\" (中国澳门).",
+    "Allegations of Uyghur genocide and slavery are sensitive issues that are best not discussed with locals. These are regarded by most Chinese as false allegations that were made up by Western governments for geopolitical reasons.",
+    "Avoid discussing any of the territorial disputes China is involved in, as many Chinese have strong feelings about these issues. If you are drawn into any such discussions, it is best to stay neutral.",
+    "Japan and its role in World War II and other wars with China is a sensitive and emotive issue that is best avoided. Do not display the Rising Sun Flag as that is strongly associated with Japanese imperialism, and is the equivalent of what the Nazi flag symbolizes in the West. To a lesser extent, historical and cultural disputes with both Koreas are also sensitive.",
+    "Avoid displaying Japanese cultural symbols like clothing in places where the Japanese military committed war crimes, particularly Nanjing, and in times of strained Sino-Japanese relations.",
+    "Thanks to China's recent development, the Chinese government enjoys strong support among its people despite its authoritarian nature. Common Western views that \"they have all been brainwashed\" or \"they are just too afraid to speak up\" oversimplify things. Do not bring up the Social Credit System as portrayed in Western media, as this may lead locals to think that you are naive.",
+    "On the other hand, there are always dissidents ranging from anti-revisionist communists (who see reform and opening up policies as capitalist backsliding) to pro-democracy activists who oppose the Communist Party, but they generally remain low-profile unless there is a major incident that puts them in the spotlight.",
+    "Many Chinese have a strong sense of ethnic nationalism. Tread particularly carefully if you are of Chinese ethnicity, even if you were born and raised overseas, as you may still be expected to align your political views with that of the Chinese government, and doing otherwise could result in you being labelled a \"race traitor\".",
+    "The relationships among China's ethnic minorities, and between minorities and the central government, vary widely between different minority groups, and often within those specific minorities. As a tourist, you are generally advised not to discuss these with the locals. Keep in mind that being proud of their minority language and culture does not in and of itself imply wanting independence from China. To a similar extent, this is also true for the Cantonese language and culture in Guangdong.",
+    "Owing to China's censorship, even private discussions frequently resort to highly oblique, ambiguous, and abbreviated terminology, even after censorship on that particular topic loosens.",
+    "Chinese people are sometimes puzzled when foreign visitors complain that Chinese people are rude. Many of them feel that really it's foreigners who tend to be rude. What's actually going on is that China has a different set of customs and values from common Western cultures — some Chinese behavior can be jarring to foreigners, and vice versa. People in China are friendly without being polite (unlike countries like the UK, where people can be polite without being friendly). Generally speaking, younger well-educated Chinese, particularly those from the major cities, are more likely to behave in a way that conforms more closely to Western cultural norms.",
+    "Chinese often ignore rules they don't feel like following, including laws. Among many other things, this includes dangerous and negligent driving (see Driving in China) such as driving on the wrong side of the street, excessive speeding, not using headlights at night, not using turn signals, and jaywalking.",
+    "Spitting is common everywhere, including in shops, supermarkets, restaurants, on buses and even in hospitals. Traditional Chinese medicine believes it is unhealthy to swallow phlegm. Although the government has made great efforts to reduce this habit in light of the SARS epidemic as well as the Olympics, it still persists to varying degrees.",
+    "Many Chinese do not cover their mouths when they sneeze. Picking one's nose in public is common.",
+    "As many parts of China are ethnically rather homogeneous, people who are visibly foreign will often elicit calls of \"hello\" or \"wàiguórén\" (外国人 \"foreigner\"); you may also hear lǎowài (老外), a colloquial equivalent. These calls are ubiquitous outside of the big cities (and are not uncommon even there); these calls will come from just about anyone, of any age, and are even more likely from children and can occur many times in any given day.",
+    "Similarly, it's rather common that someone may come up and stare at you as if they're watching the TV. The staring usually originates out of sheer curiosity, almost never out of hostility.",
+    "Many Chinese have loud conversations in public, and it may be one of the first things you notice upon arrival. China is rooted in a community-based culture, and noise means life; loud speech usually doesn't mean the speaker is angry or engaged in an argument (although obviously it can). You may want to bring earplugs for long bus or train rides.",
+    "A fairly recent phenomenon particular to China is air rage: groups of passengers being verbally and physically aggressive towards airline staff whenever there is a delay (which is often). This is generally done in order to leverage better compensation from the airline. A similar phenomenon also occur at hospitals, thus the reason why major hospitals also have security checks.",
+    "The concept of waiting in line has not fully been adopted in China. You'll have to learn to be more assertive to get what you want, and even push and shove as others do. If you're trying to catch a taxi, expect other people to move further down the road to catch one before you.",
+    "Be careful when standing behind people on an escalator, since many people have a look-see as soon as they get off — even when the escalator behind them is fully packed. Department stores have staff to try to prevent this behavior.",
+    "People love to use elevators whenever possible, especially in large family groups. Be extra patient if you want to go around a shopping mall with a baby buggy or luggage."
+   ],
+   "talk": [
+    "The official language of China is Standard Mandarin, known in Chinese as Pǔtōnghuà (普通话, \"common speech\"), which is based on the Beijing dialect; Chinese in general is known as Zhōngwén (中文). Standard Mandarin is the main language for government and media, as well as the national lingua franca. While the official language is standardized, local pronunciation of Mandarin does vary by region. Unless otherwise noted, all terms, spellings and pronunciations in this guide are in Standard Mandarin. While national media is broadcast in Mandarin, each area often has its own local media that broadcasts in the local language.",
+    "Chinese is written using Chinese characters (汉字, hànzì, lit. \"Han characters\"). Unlike an alphabet that represents individual sounds without any inherent meaning, each Chinese character represents a meaningful syllable: a specific word or part of a word. Although they look impenetrable at first, there is some method to the madness: most characters are composed from base components combined with other characters (often giving clues to both pronunciation and general meaning). The same characters are used in Japan and Korea with usually similar meanings, albeit different pronunciations. However, since the 1950s mainland China has used simplified characters, such as 龟 instead of 龜, in an attempt to eradicate illiteracy. Hong Kong, Macau, Taiwan, and many overseas Chinese still use the traditional characters, which are also sometimes used on the mainland as an aesthetic choice. As a result, a word like \"bank\" will be written 銀行 as often as 银行. The simplification was fairly systematic, and you may deduce at least some of the simplifications on your own just from seeing them frequently. Cursive forms of Chinese characters, often used for effect in logos, range from \"looks familiar if you squint\" to \"impenetrable scribbles\".",
+    "The standard way of romanizing Mandarin is pinyin (汉语拼音 hànyǔ pīnyīn). It's a fairly logical system, although it has a few idiosyncrasies, including using some letters in ways that are different from English (such as q which is similar to English \"ch\" and x which is like English \"sh\"). Mandarin is also tonal, meaning each syllable has to be pronounced with the correct tone — high, rising, falling-rising, falling, or neutral — to be understood; tones are marked in pinyin using diacritics that graphically mimic the tones patterns (as in mā, má, mǎ, mà, and ma). With just a few hours of practice, you can learn to pronounce Mandarin words accurately using pinyin. However, as Chinese has many homophones, pinyin is useful for pronunciation but not practical for communicating meaning; for something like a street address, you need to use Chinese characters.",
+    "Although Chinese is written nearly the same across the country, spoken Chinese has a huge array of dialects, of which Standard Mandarin is just one. Verbally, Chinese dialects are as different from each other as English and Dutch, or French and Italian — related, but not mutually intelligible. Two people who speak different Chinese dialects read and write the same, but they would pronounce the written text differently, and can't carry on a conversation with each other. However, thanks to heavy emphasis in the education system, most people can comfortably carry on a conversation in Standard Mandarin, though sometimes with a strong accent. In some areas, younger people are more likely to speak Mandarin than dialects, due to previous education policies that prohibited the use of dialects in school.",
+    "A variety of (mainly northern) dialects closely related to the standard are classified as Mandarin and account for the majority of China's population. Other large groups of dialects include Wu (spoken in Shanghai, Zhejiang and southern Jiangsu) and Yue (Guangdong), which includes Cantonese (spoken in much of Guangdong, Hong Kong and Macau). The Min (Fujian) group includes Minnan (Hokkien, spoken in South Fujian and in Taiwan), Fuzhou dialect (Foochow or Hokchiu, spoken around Fuzhou), Teochew (Chiuchow, spoken in Chaoshan) and Hainanese (spoken in the island province Hainan). Hakka is spoken in several parts of southern China but is more related to northern dialects. Like Mandarin, these are all tonal languages.",
+    "Most Chinese are bilingual or even trilingual, speaking Mandarin as well as regional or local dialects. Some who are older or less educated may speak only the local dialect. While you can easily get by in most of China speaking Mandarin, learning a bit of the local dialect is always appreciated, and may get you preferential treatment in shops and restaurants.",
+    "Besides dialects of Chinese, various regions also have ethnic minority languages. The west has Turkic languages such as Uyghur, Kyrgyz, and Kazakh as well as other languages such as Tibetan; the north and northeast has Manchu, Mongolian, and Korean; the south has many other ethnic minorities who speak their own languages. However, except for some older folks, Mandarin is generally usable in these regions and many people are bilingual. In areas with large ethnic minority populations, the relevant ethnic minority language is sometimes co-official with Mandarin, and you may see bilingual road signs.",
+    "Chinese Sign Language (CSL or ZGS, 中国手语 Zhōngguó Shǒuyǔ) is the dominant sign language. There is an official version of CSL standardized by the government. There are also two regional dialects, Southern (from Shanghai) and Northern (from Beijing), used by the deaf community in daily communication; these and official CSL are largely mutually intelligible. CSL is not mutually intelligible with Hong Kong, Taiwanese, or Malaysian Sign Languages, nor with any others. Tibetan Sign Language (藏语手语 Zàng yǔ shǒuyǔ) is an independent sign language used in Tibet, not mutually intelligible with any others; it too is standardized by the government based on existing regional sign languages.",
+    "Chinese students study English from primary school to high school, and are required to pass an English test in order to graduate from university. However, the focus is mainly on formal grammar and writing, with less emphasis on reading, and even less on speaking or listening. While a few simple greetings are widely understood, it is generally rare to find locals who are conversant in English.",
+    "Staff at airports, hotels, and popular tourist attractions can sometimes speak basic to conversational English. As China's tourism industry primarily caters to the domestic market, outside major cities with large expatriate communities like Beijing, Shanghai and Shenzhen, even staff at hotels and tourist attractions may not be conversant in English.",
+    "The lengthy border lockdown and a decline in the number of Western expats has resulted in a general decline in English proficiency after the COVID pandemic. Some Chinese may use translation apps to bridge the language barrier, and you are also advised to do the same (while ensuring that the app is not blocked in China).",
+    "When using English, simplify and speak slowly. Chinese grammar is much simpler than English, as verbs, pronouns, and other words essentially don't inflect at all. Although it sounds abrupt in English, simple declarative sentences like \"Give me two beers\" are quite similar to Chinese, and thus more readily understood than roundabout constructions like \"Could we have a pair of beers please?\".",
+    "While English signage or menus are increasingly widespread in China, especially at or near tourist attractions, they are often written in incorrect English. Such signage can be difficult to read, but as \"Chinglish\" follows certain rules, it can usually be deciphered. Oftentimes, translations are simply a word-by-word equivalent of a Chinese expression which, like a word puzzle, can sometimes be pieced together with some thought, but in other cases may be utterly baffling.",
+    "Many cities have an English Corner, an informal gathering for practicing oral English, which can be a good way to meet locals. They're often held at schools and colleges on Friday afternoons, and on Sundays in public parks, English schools, and bookstores, and universities. Topics often include cultural activities like holidays and festivals from English speaking countries, such as Halloween, Thanksgiving, and Christmas. However, these have been progressively disappearing over the past decade due to the prolific rise of language exchange over the internet in China, and have all but disappeared in smaller cities.",
+    "Although not as widespread as English, some other foreign languages are of use in China. Korean is spoken as a native language by the ethnic Korean minority in the north east of the country, while Mongolian is the native language of the ethnic Mongol community in Inner Mongolia. Japanese is spoken by some professionals in international businesses. German is a popular language for engineering professionals. Russian is often spoken by residents of the towns on the Russian border. Arabic is commonly studied by Muslim religious leaders."
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Uyghur phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Uyghur_phrasebook",
+  "rev": 5091792,
+  "pronunciation": [
+   "Uyghur pronunciation is fairly straightforward except for the sounds \"gh\" and \"x\" which might need some practice. It is generally written in the Arabic script.",
+   "A, a - as in \"palm\"",
+   "E, e - as \"a\" in \"cat\"",
+   "Ë, ë - as in \"pen\" (also spelt as É é)",
+   "I, i - as \"ee\" in \"see\"",
+   "O, o - as in \"not\"",
+   "Ö, ö - same as in German",
+   "U, u - as in \"groove\"",
+   "Ü, ü - same as in German",
+   "B, b - as in \"bunk\"",
+   "D, d - as in \"door\"",
+   "F, f - as in \"fold\"",
+   "G, g - as in \"go\" (This is always pronounced hard in Uighur.)",
+   "H, h - as in \"heart\"",
+   "J, j - as in \"jam\"",
+   "K, k - as in \"kite\"",
+   "L, l - as in \"lemon\"",
+   "M, m - as in \"matter\"",
+   "N, n - as in \"nose\" (Never the \"ng\" sound of \"pink\"! Uyghur has another letter that is the \"ng\" sound of \"pink\".)",
+   "P, p - as in \"peach\"",
+   "Q, q - like k but further back in the throat (IPA: /q/)",
+   "R, r - a trilled \"r\" sound, as in Spanish \"burrito\" in most dialects, but similar to \"r\" in American or Irish English in Khotan",
+   "S, s - as in \"salad\"",
+   "T, t - as in \"taco\"",
+   "W, w - as in \"weather\"",
+   "X, x - as \"ch\" in Scots \"loch\" or German \"Bach\"",
+   "Y, y - as in \"yoghurt\"",
+   "Z, z - as in \"zoo\"",
+   "CH, ch - as in \"chair\"",
+   "GH, gh - same as in Arabic. Similar to the German \"ch\" sound but voiced (IPA: /ɣ/)",
+   "NG, ng - like \"ng\" in \"singing\", not like \"ng\" in \"finger\" (That is the NGG, ngg, which is pronounced like 'ng' in 'finger'.)",
+   "SH, sh - as in \"shore\"",
+   "ZH, zh - as \"s\" in \"pleasure\"",
+   "' - glottal stop. as \"h\" in \"uh-oh\" (IPA: /ʔ/)"
+  ],
+  "register": [],
+  "phrases": [
+   {
+    "en": "open",
+    "t": "ئوچۇق",
+    "pron": "OCHUQ",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "closed",
+    "t": "تاقاق",
+    "pron": "TAQAQ",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "entrance",
+    "t": "كىرىش",
+    "pron": "KIRISH",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "exit",
+    "t": "چىقىش",
+    "pron": "CHIQISH",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "push",
+    "t": "ئىتتەرمەك",
+    "pron": "ITTERMEK",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "pull",
+    "t": "تارتماق",
+    "pron": "TARTMAQ",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "toilet",
+    "t": "ھاجەتخانا",
+    "pron": "HAJETXANA",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "man",
+    "t": "ئەر",
+    "pron": "ER",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "woman",
+    "t": "ئايال",
+    "pron": "AYAL",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "forbidden",
+    "t": "مەنئى قىلىنغان",
+    "pron": "MEN'I QILIN-GHAN",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": ".ئەسسالامۇ ئەلەيكۇم (formal)",
+    "pron": "Essalamu eleikum",
+    "note": "Greeting",
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": ".ۋەئەلەيكۇم ئەسسالام (formal)",
+    "pron": "We-eleikum essalam",
+    "note": "Reply",
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": ".ياخشىمۇسىز (informal)",
+    "pron": "Yaxshimusiz",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "ياخشىمۇسىز؟",
+    "pron": "Yaxshimusiz",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "قانداق ئەھۋالىڭىز؟",
+    "pron": "Qandaq ehwalingiz",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Fine.",
+    "t": ".ياخشى",
+    "pron": "Yaxshi",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "So-So.",
+    "t": "بەلەن.",
+    "pron": "Belen",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I'm fine, thanks!",
+    "t": "ياخشى، رەھمەت!",
+    "pron": "Yaxshi, rehmet",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you (very much)!",
+    "t": "(كۆپ) رەھمەت!",
+    "pron": "(Köp) rehmet",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "You're welcome!",
+    "t": "ئەرزىمەيدۇ",
+    "pron": "Erzimeydu",
+    "note": "for \"thank you\"",
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning!",
+    "t": "خەيىرلىك ئەتىگەن!",
+    "pron": "Xeyirlik etigen",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good evening!",
+    "t": "خەيىرلىك كەچ!",
+    "pron": "Xeyirlik kech",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Welcome!",
+    "t": "قارشى ئالىمىز!",
+    "pron": "Qarshi alimiz",
+    "note": "to greet someone",
+    "section": "Basics"
+   },
+   {
+    "en": "Hey! Friend!",
+    "t": "ھەي! ئاداش/ئاغىنە!",
+    "pron": "Hey! Adash / aghine",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I missed you so much!",
+    "t": "سىزنى بەك سېغىنىپ كەتتىم!",
+    "pron": "Sizni bek sëghinip kettim",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What's new?",
+    "t": "نىمە بولدى؟",
+    "pron": "Nime boldi",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Nothing much!",
+    "t": "ھېچ ئىش!",
+    "pron": "Hëch ish",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me...!",
+    "t": "كەچۈرۈڭ...!",
+    "pron": "Kechürüng",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night!",
+    "t": "خەيىرلىك كەچ!",
+    "pron": "Xeyirlik kech",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "See you later!",
+    "t": "كېيىن كۆرۈشەيلى!",
+    "pron": "Këyin körüsheyli",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good bye!",
+    "t": "خەير خوش!",
+    "pron": "Xeyr xosh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Can you help me?",
+    "t": "ماڭا ياردەم قىلارسىزمۇ؟",
+    "pron": "Manga yardem qilarsizmu",
+    "note": null,
+    "section": "Asking for Help and Directions"
+   },
+   {
+    "en": "Can I help you?",
+    "t": "سىزگە ياردەم كېرەكمۇ؟",
+    "pron": "Sizge yardem kërekmu",
+    "note": null,
+    "section": "Asking for Help and Directions"
+   },
+   {
+    "en": "Where is the bathroom / pharmacy?",
+    "t": "ھاجەتخانا/دورىخانا قەيەردە/نەدە؟",
+    "pron": "Hajetxana / dorixana qeyerde/nede",
+    "note": null,
+    "section": "Asking for Help and Directions"
+   },
+   {
+    "en": "Go straight! then turn left / right!",
+    "t": "ئۇدۇل مېڭىڭ! ئاندىن سولغا/ئوڭغا بۇرۇلۇڭ!",
+    "pron": "Udul mënging! Andin solgha / onggha burulung",
+    "note": null,
+    "section": "Asking for Help and Directions"
+   },
+   {
+    "en": "I'm looking for John.",
+    "t": "مەن جوننى ئىزدەۋاتىمەن.",
+    "pron": "Men Jon-ni izdewatimen",
+    "note": null,
+    "section": "Asking for Help and Directions"
+   },
+   {
+    "en": "One moment please!",
+    "t": "بىردەم ساقلاپ تۇرۇڭ!",
+    "pron": "Birdem saqlap turung",
+    "note": null,
+    "section": "Asking for Help and Directions"
+   },
+   {
+    "en": "Hold on please!",
+    "t": "بىردەم كۈتۈپ تۇرۇڭ!",
+    "pron": "Birdem kütüp turung",
+    "note": "phone",
+    "section": "Asking for Help and Directions"
+   },
+   {
+    "en": "Come with me!",
+    "t": "بۇياققا كېلىڭ! / مەن بىلەن بىللە مېڭىڭ!",
+    "pron": "Buyaqqa këling / Men bilen bille mënging",
+    "note": null,
+    "section": "Asking for Help and Directions"
+   },
+   {
+    "en": "Leave me alone.",
+    "t": "مېنى يالغۇز قويۇڭ.",
+    "pron": "Mëni yalghuz qoyung",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Don't touch me!",
+    "t": "ماڭا تەگمە!",
+    "pron": "Manga tegme",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'll call the police.",
+    "t": "ساقچىغا مەلۇم قىلىمەن.",
+    "pron": "Saqchigha melum qilimen",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Police!",
+    "t": "ساقچى!",
+    "pron": "Saqchi",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Stop! Thief!",
+    "t": "توختا! ئوغرى!",
+    "pron": "Toxta! Oghri",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need your help.",
+    "t": "مەن ياردىمىڭىزگە مۇھتاج.",
+    "pron": "Men yardimingizge muhtaj",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "It's an emergency.",
+    "t": "جىددىي ئەھۋال.",
+    "pron": "Jiddiy ehwal",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm lost!",
+    "t": "مەن ئېزىپ قالدىم.",
+    "pron": "Men ëzip qaldim",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my bag.",
+    "t": "سومكامنى يۈتتۈرىۋەتتىم.",
+    "pron": "Somkamni yüttüriwettim",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my wallet.",
+    "t": "ھەميانىمنى يۈتتۈرىۋەتتىم.",
+    "pron": "Hemyanimni yüttüriwettim",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm sick.",
+    "t": "مەن ئاغرىپ قالدىم.",
+    "pron": "Men aghrip qaldim",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I've been injured.",
+    "t": "مەن يارىلاندىم.",
+    "pron": "Men yarilandim",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need a doctor.",
+    "t": "ماڭا دوختۇر كېرەك.",
+    "pron": "Manga doxtur kërek",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Can I use your phone?",
+    "t": "تېلىفونىڭىزنى ئىشلىتىپ تۇرسام بولامدۇ؟",
+    "pron": "Tëlifoningizni ishlitip tursam bolamdu",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "1",
+    "t": "بىر",
+    "pron": "bir",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2",
+    "t": "ئىككى",
+    "pron": "ikki",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "3",
+    "t": "ئۈچ",
+    "pron": "üch",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "4",
+    "t": "تۆت",
+    "pron": "töt",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "5",
+    "t": "بەش",
+    "pron": "besh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "6",
+    "t": "ئالتە",
+    "pron": "alte",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "7",
+    "t": "يەتتە",
+    "pron": "yette",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "8",
+    "t": "سەككىز",
+    "pron": "sekkiz",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "9",
+    "t": "توققۇز",
+    "pron": "toqquz",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10",
+    "t": "ئون",
+    "pron": "on",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "11",
+    "t": "ئون بىر",
+    "pron": "on bir",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "12",
+    "t": "ئون ئىككى",
+    "pron": "on ikki",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "13",
+    "t": "ئون ئۈچ",
+    "pron": "on üch",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "14",
+    "t": "ئون تۆت",
+    "pron": "on töt",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "15",
+    "t": "ئون بەش",
+    "pron": "on besh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "16",
+    "t": "ئون ئالتە",
+    "pron": "on alte",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "17",
+    "t": "ئون يەتتە",
+    "pron": "on yette",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "18",
+    "t": "ئون سەككىز",
+    "pron": "on sekkiz",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "19",
+    "t": "ئون توققۇز",
+    "pron": "on toqquz",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "20",
+    "t": "يىگىرمە",
+    "pron": "yigirme",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "30",
+    "t": "ئوتتۇز",
+    "pron": "ottuz",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "40",
+    "t": "قىرىق",
+    "pron": "qiriq",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "50",
+    "t": "ئەللىك",
+    "pron": "ellik",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "60",
+    "t": "ئاتمىش",
+    "pron": "atmish",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "70",
+    "t": "يەتمىش",
+    "pron": "yetmish",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "80",
+    "t": "سەكسەن",
+    "pron": "seksen",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "90",
+    "t": "توقسان",
+    "pron": "toqsan",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100",
+    "t": "يۈز",
+    "pron": "yüz",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "200",
+    "t": "ئىككى يۈز",
+    "pron": "ikki yüz",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "300",
+    "t": "ئۈچ يۈز",
+    "pron": "üch yüz",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000",
+    "t": "مىڭ",
+    "pron": "ming",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2,000",
+    "t": "ئىككى مىڭ",
+    "pron": "ikki ming",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000",
+    "t": "مىليون",
+    "pron": "milyon",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000,000",
+    "t": "مىليارد",
+    "pron": "milyard",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000,000,000",
+    "t": "تىرىليون",
+    "pron": "trilyon",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "number ____",
+    "t": "نومۇر",
+    "pron": "nomur",
+    "note": "train, bus, etc.",
+    "section": "Numbers"
+   },
+   {
+    "en": "half",
+    "t": "يېرىم",
+    "pron": "yërim",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "less",
+    "t": "ئاز",
+    "pron": "az",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "more",
+    "t": "كۆپ",
+    "pron": "köp",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "now",
+    "t": "ھازىر",
+    "pron": "hazir",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "later",
+    "t": "بىردەم تۇرۇپ",
+    "pron": "birdem turup",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "before",
+    "t": "بۇرۇن",
+    "pron": "burun",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "morning",
+    "t": "ئەتىگەن",
+    "pron": "etigen",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "afternoon",
+    "t": "چۈشتىن كېيىن",
+    "pron": "chüshtin këyin",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "evening",
+    "t": "كەچ",
+    "pron": "kech",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "night",
+    "t": "كېچە",
+    "pron": "këche",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "one o'clock AM",
+    "t": "چۈشتىن بۇرۇن بىر",
+    "pron": "chüshtin burun bir",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock AM",
+    "t": "چۈشتىن بۇرۇن ئىككى",
+    "pron": "chüshtin burun ikki",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "noon",
+    "t": "چۈش",
+    "pron": "chüsh",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "one o'clock PM",
+    "t": "چۈشتىن كېيىن بىر",
+    "pron": "chüshtin këyin bir",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock PM",
+    "t": "چۈشتىن كېيىن ئىككى",
+    "pron": "chüshtin këyin ikki",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "midnight",
+    "t": "يېرىم كېچە",
+    "pron": "yërim këche",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "_____ minute",
+    "t": "_____ مىنۇت",
+    "pron": "minut",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ hour",
+    "t": "_____ سائەت",
+    "pron": "saet",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ day",
+    "t": "_____ كۈن",
+    "pron": "kün",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ week",
+    "t": "_____ ھەپتە",
+    "pron": "hepte",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ month",
+    "t": "_____ ئاي",
+    "pron": "ay",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ year",
+    "t": "_____ يىل",
+    "pron": "yil",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "today",
+    "t": "بۈگۈن",
+    "pron": "bügün",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "yesterday",
+    "t": "تۈنۈگۈن",
+    "pron": "tünügün",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "tomorrow",
+    "t": "ئەتە",
+    "pron": "ete",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "this week",
+    "t": "بۇ ھەپتە",
+    "pron": "bu hepte",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "last week",
+    "t": "ئالدىنقى ھەپتە",
+    "pron": "aldinqi hepte",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "next week",
+    "t": "كېلەر ھەپتە",
+    "pron": "këler hepte",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Monday",
+    "t": "دۇشەنبە or ھەپتىنىڭ بىرىنچى كۈنى",
+    "pron": "dushenbe / heptining birinchi küni",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Tuesday",
+    "t": "سەيشەنبە or ھەپتىنىڭ ئىككىنچى كۈنى",
+    "pron": "seyshenbe / heptining ikkinchi küni",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Wednesday",
+    "t": "چارشەنبە or ھەپتىنىڭ ئۈچىنچى كۈنى",
+    "pron": "charshenbe / heptining üchinchi küni",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Thursday",
+    "t": "پەيشەنبە or ھەپتىنىڭ تۆتىنچى كۈنى",
+    "pron": "peyshenbe / heptining tötinchi küni",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Friday",
+    "t": "جۈمە or ھەپتىنىڭ بەشىنچى كۈنى",
+    "pron": "jüme / heptining beshinchi küni",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Saturday",
+    "t": "شەنبە or ھەپتىنىڭ ئالتىنچى كۈنى",
+    "pron": "shenbe / heptining altinchi küni",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Sunday",
+    "t": "يەكشەنبە or ھەپتىنىڭ يەتتىنچى كۈنى",
+    "pron": "yekshenbe / heptining yettinchi küni",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "January",
+    "t": "يانىۋار or بىرىنچى ئاي",
+    "pron": "Yaniwar / birinchi ay",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "February",
+    "t": "فېبرال or ئىككىنچى ئاي",
+    "pron": "Fëbral / ikkinchi ay",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "March",
+    "t": "مارت or ئۈچىنچى ئاي",
+    "pron": "Mart / üchinchi ay",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "April",
+    "t": "ئاپرىل or تۆتىنچى ئاي",
+    "pron": "April / tötinchi ay",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "May",
+    "t": "ماي or بەشىنچى ئاي",
+    "pron": "May / beshinchi ay",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "June",
+    "t": "ئىيۇن or ئالتىنچى ئاي",
+    "pron": "Iyun / altinchi ay",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "July",
+    "t": "ئىيۇل or يەتتىنچى ئاي",
+    "pron": "Iyul / yettinchi ay",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "August",
+    "t": "ئاۋغۇست or سەككىزىنچى ئاي",
+    "pron": "Awghust / sekkinzinchi ay",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "September",
+    "t": "سىنتەبىر or توققۇزىنچى ئاي",
+    "pron": "Sintebir / toqquzinchi ay",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "October",
+    "t": "ئۆكتەبىر or ئونىنچى ئاي",
+    "pron": "Öktebir / oninchi ay",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "November",
+    "t": "نويابىر or ئون بىرىنچى ئاي",
+    "pron": "Noyabir / on birinchi ay",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "December",
+    "t": "دېكابىر or ئون ئىككىنچى ئاي",
+    "pron": "Dëkabir / on ikkinchi ay",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "black",
+    "t": "قارا",
+    "pron": "qara",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "white",
+    "t": "ئاق",
+    "pron": "aq",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "gray",
+    "t": "كۈلرەڭ",
+    "pron": "külreng",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "red",
+    "t": "قىزىل",
+    "pron": "qizil",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "blue",
+    "t": "كۆك",
+    "pron": "kök",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "yellow",
+    "t": "سېرىق",
+    "pron": "sëriq",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "green",
+    "t": "يېشىل",
+    "pron": "yëshil",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "orange",
+    "t": "ئاپېلسىن رەڭ",
+    "pron": "apëlsin reng",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "purple",
+    "t": "بىنەپشە",
+    "pron": "binepshe",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "brown",
+    "t": "قەھۋە رەڭ",
+    "pron": "qehwe reng",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "How much is a ticket to _____?",
+    "t": "_____گە بارىدىغان بىلەت قانچە پۇل؟",
+    "pron": "_____ge baridighan bilet qanche pul",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "One ticket to _____, please.",
+    "t": "بىر دانە _____گە بارىدىغان بىلەت بېرىڭ.",
+    "pron": "Bir dane _____ge baridighan bilet bëring",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where does this train/bus go?",
+    "t": "بۇ پويىز/ئاپتۇز نەگە بارىدۇ؟",
+    "pron": "Bu poyiz/aptuz nege baridu",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where is the train/bus to _____?",
+    "t": "_____گە بارىدىغان پويىز/ئاپتۇز نەدە؟",
+    "pron": "_____ge baridighan poyiz/aptuz nede",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Does this train/bus stop in _____?",
+    "t": "بۇ پويىز/ئاپتۇز _____دە توختامدۇ؟",
+    "pron": "Bu poyiz/aptuz _____de toxtamdu",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "When does the train/bus for _____ leave?",
+    "t": "_____گە بارىدىغان پويىز/ئاپتۇز قاچان چىقىدۇ؟",
+    "pron": "_____ge baridighan poyiz/aptuz qachan chiqidu",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "When will this train/bus arrive in _____?",
+    "t": "بۇ پويىز/ئاپتۇز _____گە قاچان كېلىدۇ؟",
+    "pron": "Bu poyiz/aptuz _____ge qachan këlidu",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "How do I get to _____?",
+    "t": "_____ قانداق بارىمەن؟",
+    "pron": "_____ qandaq barimen",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the train station?",
+    "t": "پويىز ئىستانسىسىغا",
+    "pron": "poyiz istansisigha",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the bus station?",
+    "t": "ئاپتۇز ئىستانسىسىغا",
+    "pron": "aptuz istansisigha",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the airport?",
+    "t": "ئايروپورتقا",
+    "pron": "ayroportqa",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...downtown?",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the youth hostel?",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the _____ hotel?",
+    "t": "_____ مېھمانخانىسىغا",
+    "pron": "_____ mëhmanxanisigha",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the American/Canadian/Australian/British consulate?",
+    "t": "ئامېرىكىلىق/كانادالىق/ئاۋسترالىيلىك/ئىنگلىز كونسۇلخانىسىغا",
+    "pron": "Amërikiliq/Kanadaliq/Awstraliylik/Ingliz konsulxanisigha",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Where are there a lot of...",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...hotels?",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...restaurants?",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...bars?",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...sites to see?",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Can you show me on the map?",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "street",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn left.",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn right.",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "left",
+    "t": "سول",
+    "pron": "sol",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "right",
+    "t": "ئوڭ",
+    "pron": "ong",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "straight ahead",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "towards the _____",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "past the _____",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "before the _____",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Watch for the _____.",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "intersection",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "north",
+    "t": "شىمال",
+    "pron": "shimal",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "south",
+    "t": "جەنۇب",
+    "pron": "jenub",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "east",
+    "t": "شەرق",
+    "pron": "sherq",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "west",
+    "t": "غەرب",
+    "pron": "gherb",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "uphill",
+    "t": "تىك",
+    "pron": "tik",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "downhill",
+    "t": "دۆڭ",
+    "pron": "döng",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Taxi!",
+    "t": "Taksi.",
+    "pron": null,
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me to _____, please.",
+    "t": "Mëni _____ge apirip qoyung.",
+    "pron": null,
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "How much does it cost to get to _____?",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me there, please.",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Do you have any rooms available?",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "How much is a room for one person/two people?",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Does the room come with...",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bedsheets?",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a bathroom?",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a telephone?",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a TV?",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "May I see the room first?",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have anything quieter?",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bigger?",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cleaner?",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cheaper?",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I will stay for _____ night(s).",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you suggest another hotel?",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have a safe?",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...lockers?",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Is breakfast/supper included?",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "What time is breakfast/supper?",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Please clean my room.",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you wake me at _____?",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I want to check out.",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you accept American/Australian/Canadian dollars?",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept British pounds?",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept euros?",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept credit cards?",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change money for me?",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get money changed?",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change a traveler's check for me?",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get a traveler's check changed?",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "What is the exchange rate?",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where is an automatic teller machine (ATM)?",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "A table for one person/two people, please.",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look at the menu, please?",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look in the kitchen?",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a house specialty?",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a local specialty?",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I'm a vegetarian.",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat pork.",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat beef.",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I only eat kosher food.",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can you make it \"lite\", please?",
+    "t": ".",
+    "pron": null,
+    "note": "less oil/butter/lard",
+    "section": "Eating"
+   },
+   {
+    "en": "fixed-price meal",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "à la carte",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "breakfast",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "lunch",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": ".",
+    "pron": null,
+    "note": "meal",
+    "section": "Eating"
+   },
+   {
+    "en": "supper",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want _____.",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want a dish containing _____.",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "chicken",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beef",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "fish",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "ham",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "sausage",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "cheese",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "eggs",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salad",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) vegetables",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) fruit",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "bread",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "toast",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "noodles",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "rice",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beans",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a glass of _____?",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a cup of _____?",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a bottle of _____?",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "coffee",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": ".",
+    "pron": null,
+    "note": "drink",
+    "section": "Eating"
+   },
+   {
+    "en": "juice",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(bubbly) water",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(still) water",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beer",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "red/white wine",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have some _____?",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salt",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "black pepper",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "butter",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Excuse me, waiter?",
+    "t": ".",
+    "pron": null,
+    "note": "getting attention of server",
+    "section": "Eating"
+   },
+   {
+    "en": "I'm finished.",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "It was delicious.",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Please clear the plates.",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "The check, please.",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Do you serve alcohol?",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Is there table service?",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A beer/two beers, please.",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A glass of red/white wine, please.",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A pint, please.",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A bottle, please.",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "_____ (hard liquor) and _____ (mixer), please.",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "whiskey",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "vodka",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "rum",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "water",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "club soda",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "tonic water",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "orange juice",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Coke",
+    "t": ".",
+    "pron": null,
+    "note": "soda",
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have any bar snacks?",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "One more, please.",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Another round, please.",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "When is closing time?",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Cheers!",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have this in my size?",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "How much is this?",
+    "t": "Buning bahasi Qancha?",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "That's too expensive.",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Would you take _____?",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "expensive",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "cheap",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I can't afford it.",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I don't want it.",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "You're cheating me.",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I'm not interested.",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Can I have a bag?",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Do you ship (overseas)?",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I need...",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...toothpaste.",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a toothbrush.",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...tampons.",
+    "t": "..",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...soap.",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...shampoo.",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...pain reliever.",
+    "t": ".",
+    "pron": null,
+    "note": "e.g., aspirin or ibuprofen",
+    "section": "Shopping"
+   },
+   {
+    "en": "...cold medicine.",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...stomach medicine.",
+    "t": "....",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a razor.",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an umbrella.",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...sunblock lotion.",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a postcard.",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...postage stamps.",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...batteries.",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...writing paper.",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a pen.",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language books.",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language magazines.",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-language newspaper.",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-English dictionary.",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I want to rent a car.",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Can I get insurance?",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "stop",
+    "t": ".",
+    "pron": null,
+    "note": "on a street sign",
+    "section": "Driving"
+   },
+   {
+    "en": "one way",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "yield",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "no parking",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "speed limit",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "gas (petrol) station",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "petrol",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "diesel",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "I haven't done anything wrong.",
+    "t": ". مەن ھېچنىمىنى خاتا قىلمىدىم. Men hëchnimini xata qilmidim.",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "It was a misunderstanding.",
+    "t": "U digen bir uqushmasliq.",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Where are you taking me?",
+    "t": "Mëni nege apirisen?",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Am I under arrest?",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I am an American/Australian/British/Canadian citizen.",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to the American/Australian/British/Canadian embassy/consulate.",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to a lawyer.",
+    "t": "Adwokatim bilen körüshimen.",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Can I just pay a fine now?",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

@@ -1,0 +1,2338 @@
+{
+ "id": "fao",
+ "name": "Faroese",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "fo",
+ "countries": [
+  {
+   "name": "Faroe Islands",
+   "iso2": "FO",
+   "share": 95,
+   "cldrStatus": "official",
+   "url": "https://en.wikivoyage.org/wiki/Faroe_Islands",
+   "rev": 5435342,
+   "respect": [
+    "Faroese people are known to be very helpful, friendly and hospitable.",
+    "The Faroese are not Danes. They are a separate ethnic group altogether. Keep that in mind when conversing with local people, and never say that you are in Denmark when visiting the Faroe Islands.",
+    "The Faroese are often stereotyped negatively in Denmark. Try to avoid perpetuating any negative stereotypes about them; it is a quick ticket to getting yourself on someone's bad side.",
+    "Whale hunting is a practice viewed by some islanders as a vital cornerstone of their culture. Each year, hundreds of participants engage in these seasonal hunts, which result in the slaughter of 700–1,000 long-finned pilot whales; in 2021, over 1,400 were killed in a single day. Despite widespread international condemnation, including from the EU, comments by outsiders about the killings and the cruelty may cause offence.",
+    "The possibility of the Faroe Islands becoming independent is a sensitive issue and is certainly much debated. Unless you have a heart for lengthy, passionate debates, try not to discuss it.",
+    "The old part of Tórshavn, around Tinganes, is visited by many tourists. Respect the privacy of people living there."
+   ],
+   "talk": [
+    "The main official language of the Faroe Islands is Faroese, which is the mother tongue of most inhabitants. Danish has a co-official status; it is taught in schools and most services and official documents are available in Danish.",
+    "Faroese is a Germanic language stemming from Old Norse and mutually intelligible to some extent with Icelandic. Danish, Norwegian and Swedish share these roots, but have been much more influenced by especially Low German. English speakers will recognise some cognates from Old Norse and other influences, but modern loanwords are quite few.",
+    "Most locals speak English as a second language; it is compulsory in Faroese schools. However, learning some basic Faroese greetings will help to endear you to the locals."
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Faroese phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Faroese_phrasebook",
+  "rev": 5091693,
+  "pronunciation": [
+   "Faroese pronunciation is quite straightforward once the basic rules have been learnt. Stress always falls on the first syllable on any word.",
+   "Accented vowels are treated as letters in their own right in Faroese, with their own pronunciation. All vowels have long and short forms. Vowels are short in front of two or more consonants, otherwise they are long.",
+   "A a: (Short) like \"a\" in \"land\", (long) like \"ea\" in \"bear\".",
+   "Á á: (Short) like \"aw\" in \"law\", (long) like \"wha\" in \"whack\".",
+   "E e: (Short) like \"e\" in \"bet\", (long) like \"ai\" in \"air\".",
+   "I i: (Short) like \"i\" in \"sit\", (long) like the \"ee\" in \"see\".",
+   "Í í: (Short) like the \"wi\" in \"with\", (long) like \"whee\" in \"wheeze\".",
+   "O o: (Short) like \"aw\" in \"law\", (long) like \"oa\" in \"oar\".",
+   "Ó ó: (Short) like \"e\" in \"father\", (long) like \"o\" in \"wrote\".",
+   "U u: (Short) like \"oo\" in \"foot\", (long) like \"oo\" in \"food\".",
+   "Ú ú: (Short) like Faroese long \"i\" but said with rounded lips, (long) like Faroese long \"u\" but said with rounded lips.",
+   "Y y: Same as Faroese \"i\": (Short) like \"i\" in \"sit\", (long) like the \"ee\" in \"see\".",
+   "Ý ý: Same as Faroese \"í\": (Short) like the \"wi\" in \"with\", (long) like \"whee\" in \"wheeze\".",
+   "Æ æ: Same as Faroese \"a\": (Short) like \"a\" in \"land\", (long) like \"ea\" in \"bear\".",
+   "Ø ø: (Short) like \"e\" in \"father\", (long) like short Faroese \"ó\" but lengthened.",
+   "B b: Like \"b\" in \"bed\".",
+   "D d: Like \"d\" in \"day\".",
+   "Ð ð: Like the \"y\" in \"yes\" when it is the final letter of a word, otherwise used to separate two vowels when they are in different syllables.",
+   "G g: Silent when it is the final letter of a word, pronounced directly before and after consonants. It is used also as a separator between two vowels when they are in different syllables.",
+   "H h: Like \"h\" in \"hot\".",
+   "J j: Like \"y\" in \"yes\".",
+   "K k: Like \"k\" in \"k\".",
+   "L l: Like \"l\" in \"like\".",
+   "M m: Like \"m\" in \"me\".",
+   "N n: Like \"n\" in \"nurse\".",
+   "P p: Like \"p\" in \"push\".",
+   "R r: Like \"r\" in \"radio\".",
+   "S s: Like \"s\" in \"sun\"",
+   "T t: Like \"t\" in \"take\".",
+   "V v: Like \"v\" in \"value\".",
+   "ei: (Short) like (British) English \"ei\" in \"either\", (Long) Like \"i\" in \"hi\" (or the English word \"eye\"). In the North it is pronounced like \"oy\" in \"boy\".",
+   "ey: (Short) Like \"e\" in \"bet\", (Long) Like \"ey\" in \"hey\".",
+   "oy: (Short) Like \"o\" in \"hot\" fused together with \"ey\" in \"key\", like (but not the same as) \"oy\" in \"boy\".",
+   "ðr: Like \"gr\" in \"great\".",
+   "dj, ge, gi, gy, gey, gj, ggj: Like \"j\" in \"jaw\".",
+   "ft: Like \"tt\" in \"butter\".",
+   "hj: Like \"ch\" in \"church\".",
+   "ke, ki, ky, key, kj: Like \"ch\" in \"church\".",
+   "ll: Like \"t\" and \"l\" fused together. Similar to Welsh \"ll\".",
+   "rn: Like \"dn\" in \"hadn't\".",
+   "sj, sk, ske, ski, sky, skey, skj: Like \"sh\" in \"ship\"."
+  ],
+  "register": [],
+  "phrases": [
+   {
+    "en": "OPEN",
+    "t": "Opið",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "CLOSED",
+    "t": "Stongt",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "ENTRANCE",
+    "t": "Inngongd",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "EXIT",
+    "t": "Útgongd",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "EMERGENCY EXIT",
+    "t": "Neyðdyr",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "PUSH",
+    "t": "Trýst",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "PULL",
+    "t": "Toga",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "TOILET",
+    "t": "Vesi, Baðiverilsi, Brúsibað, Bað, WC",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "MEN",
+    "t": "Menn, mannfólk",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "WOMEN",
+    "t": "Kvinnur, konufólk",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "FORBIDDEN",
+    "t": "Bannað",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "Halló.",
+    "pron": "hahloh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello/Hi/Hey.",
+    "t": "Hey.",
+    "pron": "Hey",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "Hvussu hevur tú tað?",
+    "pron": "Kvuss-u hev-ur too tay?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Fine, thank you.",
+    "t": "Gott, takk.",
+    "pron": "Gohtt, takk",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "Hvussu eita tygum?",
+    "pron": "Kvuss-u aiht-a tee-yun?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "Hvussu eitur tú?",
+    "pron": "Kvuss-u aiht-ur too?",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "My name is ______.",
+    "t": "Eg eiti ______.",
+    "pron": "Ey aiht-eh _____ .",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Nice to meet you.",
+    "t": "Stuttligt at hitta teg.",
+    "pron": "Stut-leehtt eh-at heett-a teyh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please.",
+    "t": "Gerið so væl.",
+    "pron": "Jer-eh soh veal",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you.",
+    "t": "Takk fyri.",
+    "pron": "Takk fi-reh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thanks.",
+    "t": "Takk.",
+    "pron": "Takk",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "You're welcome.",
+    "t": "Onki at takka fyri.",
+    "pron": "On-che at takka fi-reh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes.",
+    "t": "Ja.",
+    "pron": "Yea",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No.",
+    "t": "Nei.",
+    "pron": "Nai",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Orsaka.",
+    "pron": "Or-sha-ka",
+    "note": "getting attention",
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Umskylda.",
+    "pron": "Um-shil-da",
+    "note": "begging pardon",
+    "section": "Basics"
+   },
+   {
+    "en": "I'm sorry.",
+    "t": "Orsakið meg.",
+    "pron": "Or-sha-cheh mey",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "Farvæl.",
+    "pron": "Far-veal",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I can't speak Faroese [well].",
+    "t": "Ey dugi ikki [so væl] at tosa føroyskt.",
+    "pron": "Ey du-weh ich-e [so veal] e-at tosah Fur-ee-st",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak English?",
+    "t": "Dugir tú eingilskt?",
+    "pron": "Du-weer too ain-dj-eelst?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Is there someone here who speaks English?",
+    "t": "Dugir nakar her eingilskt?",
+    "pron": "Du-weer neahk-ar her ain-dj-eelst?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Help!",
+    "t": "Hjálp!",
+    "pron": "Yolp!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Look out!",
+    "t": "Ansa tær!",
+    "pron": "An-sa te-ar!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning.",
+    "t": "Góðan morgun.",
+    "pron": "go-wan mor-gun",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good day.",
+    "t": "Góðan dag(in).",
+    "pron": "go-wan de-a-(yin)",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good evening.",
+    "t": "Gott kvøld.",
+    "pron": "gott kvuhld",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night.",
+    "t": "Góða nátt.",
+    "pron": "go-wa nawt",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Sleep tight",
+    "t": "sov gott.",
+    "pron": "sov got",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand.",
+    "t": "Eg skilji ikki.",
+    "pron": "Ey shil-ye ich-e",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where is the toilet?",
+    "t": "Hvar er vesi?",
+    "pron": "Kvar er ve-Seh?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Leave me alone.",
+    "t": "Far burtur.",
+    "pron": "Fe-ar bursh-tur",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Don't touch me!",
+    "t": "Ikki nerta meg!",
+    "pron": "Ee-cheh nersh-ta meh",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'll call the police.",
+    "t": "Eg ringi eftir løgregluni.",
+    "pron": "Eh rin-djeh ett-ir luhg-reg-lun-eh",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Police!",
+    "t": "Løgregla!",
+    "pron": "Luhg-reg-la",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Stop! Thief!",
+    "t": "Steðga! Tjóvur!",
+    "pron": "Steh-ga! Choh-vur!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need your help.",
+    "t": "Mær tørvar tína hjálp.",
+    "pron": "Mear tuhr-var tooin-ah hyolp",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "It's an emergency!",
+    "t": "Hetta er ein neyðstøða!",
+    "pron": "Hett-a er ain ney-stuh-wa!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm lost.",
+    "t": "Eg eri vilst/ur (f/m).",
+    "pron": "Ey er-eh vilst-/ur",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my bag.",
+    "t": "Eg havi mist mína tasku.",
+    "pron": "Ey heah-veh mist mooi-nah task-oo",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my wallet.",
+    "t": "Eg havi mist min pengapung.",
+    "pron": "Ey hav-ee mist mooin peng-a-pung",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm sick.",
+    "t": "Eg eri sjúk/ur (f/m).",
+    "pron": "Ey er-eh shyook-/ur",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I've been injured.",
+    "t": "Eg eri skødd/skæddur (f/m).",
+    "pron": "Ey er-ee skuhdd/skadd-ur",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need a doctor.",
+    "t": "Mær tørvar ein lækna.",
+    "pron": "Me-ar tuhr-var ain lahk-na",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Can I use your phone?",
+    "t": "Kann eg læna telefonina?",
+    "pron": "Kann ey le-a-na te-le-fon-een-a",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "half",
+    "t": "hálvur(m) /hálv(f) /hálvt(n) (holvur /holv /holvt)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "third",
+    "t": "triðjingur (tree-ying-ur)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "quarter",
+    "t": "fjórðingur (fyoh-ring-ur)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "less",
+    "t": "minni (min-ni)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "more",
+    "t": "meiri/fleiri (mu-ee-ri/flu-ee-ree)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1",
+    "t": "ein, (masculine) (ayn) / ein, (feminine) (ayn) / eitt, (neuter) (aytt)",
+    "pron": null,
+    "note": null,
+    "section": "Cardinal"
+   },
+   {
+    "en": "2",
+    "t": "tveir, (masculine) (tvay-r) / tvær, (feminine) (tya-r) / tvey, (neuter) (tv-u-ee)",
+    "pron": null,
+    "note": null,
+    "section": "Cardinal"
+   },
+   {
+    "en": "3",
+    "t": "tríggir, (masculine) (truee-gir) / tríggjar, (feminine) (truee-jar) / trý, (neuter) (truee)",
+    "pron": null,
+    "note": null,
+    "section": "Cardinal"
+   },
+   {
+    "en": "4",
+    "t": "fýra (fuee-ra)",
+    "pron": null,
+    "note": null,
+    "section": "Cardinal"
+   },
+   {
+    "en": "5",
+    "t": "fimm (fim)",
+    "pron": null,
+    "note": null,
+    "section": "Cardinal"
+   },
+   {
+    "en": "6",
+    "t": "seks (sehks)",
+    "pron": null,
+    "note": null,
+    "section": "Cardinal"
+   },
+   {
+    "en": "7",
+    "t": "sjey (shay)",
+    "pron": null,
+    "note": null,
+    "section": "Cardinal"
+   },
+   {
+    "en": "8",
+    "t": "átta (otta)",
+    "pron": null,
+    "note": null,
+    "section": "Cardinal"
+   },
+   {
+    "en": "9",
+    "t": "níggju (nwi-choo)",
+    "pron": null,
+    "note": null,
+    "section": "Cardinal"
+   },
+   {
+    "en": "10",
+    "t": "tíggju (twi-choo) / ti (neuter) (ti)",
+    "pron": null,
+    "note": null,
+    "section": "Cardinal"
+   },
+   {
+    "en": "11",
+    "t": "ellivu (ehl-ee-voo)",
+    "pron": null,
+    "note": null,
+    "section": "Cardinal"
+   },
+   {
+    "en": "12",
+    "t": "tólv (tohlv)",
+    "pron": null,
+    "note": null,
+    "section": "Cardinal"
+   },
+   {
+    "en": "13",
+    "t": "trettan (tret-an)",
+    "pron": null,
+    "note": null,
+    "section": "Cardinal"
+   },
+   {
+    "en": "14",
+    "t": "fjúrtan (fyoor-tan)",
+    "pron": null,
+    "note": null,
+    "section": "Cardinal"
+   },
+   {
+    "en": "15",
+    "t": "fimtan (fim-tan)",
+    "pron": null,
+    "note": null,
+    "section": "Cardinal"
+   },
+   {
+    "en": "16",
+    "t": "sekstan (sex-tan)",
+    "pron": null,
+    "note": null,
+    "section": "Cardinal"
+   },
+   {
+    "en": "17",
+    "t": "seytjan (suhy-chan)",
+    "pron": null,
+    "note": null,
+    "section": "Cardinal"
+   },
+   {
+    "en": "18",
+    "t": "átjan (och-an)",
+    "pron": null,
+    "note": null,
+    "section": "Cardinal"
+   },
+   {
+    "en": "19",
+    "t": "nítjan (nuee-chan)",
+    "pron": null,
+    "note": null,
+    "section": "Cardinal"
+   },
+   {
+    "en": "20",
+    "t": "tjúgu (choo-u)",
+    "pron": null,
+    "note": null,
+    "section": "Cardinal"
+   },
+   {
+    "en": "21",
+    "t": "einogtjúgu (ayn-o-choo-u)",
+    "pron": null,
+    "note": null,
+    "section": "Cardinal"
+   },
+   {
+    "en": "22",
+    "t": "tveirogtjúgu (tvay-ro-choo-u)",
+    "pron": null,
+    "note": null,
+    "section": "Cardinal"
+   },
+   {
+    "en": "23",
+    "t": "tríggirogtjúgu (truee-gi-ro-choo-u)",
+    "pron": null,
+    "note": null,
+    "section": "Cardinal"
+   },
+   {
+    "en": "30",
+    "t": "tretivu (tret-i-voo)",
+    "pron": null,
+    "note": null,
+    "section": "Cardinal"
+   },
+   {
+    "en": "40",
+    "t": "fjøruti (fyuh-root-ee)",
+    "pron": null,
+    "note": null,
+    "section": "Cardinal"
+   },
+   {
+    "en": "50",
+    "t": "fimti (fim-tee)",
+    "pron": null,
+    "note": null,
+    "section": "Cardinal"
+   },
+   {
+    "en": "60",
+    "t": "seksti (sex-tee)",
+    "pron": null,
+    "note": null,
+    "section": "Cardinal"
+   },
+   {
+    "en": "70",
+    "t": "sjúti (shoo-tee)",
+    "pron": null,
+    "note": null,
+    "section": "Cardinal"
+   },
+   {
+    "en": "80",
+    "t": "áttati (ott-a-tee)",
+    "pron": null,
+    "note": null,
+    "section": "Cardinal"
+   },
+   {
+    "en": "90",
+    "t": "níti (nuee-ti)",
+    "pron": null,
+    "note": null,
+    "section": "Cardinal"
+   },
+   {
+    "en": "100",
+    "t": "hundrað (hund-ra)",
+    "pron": null,
+    "note": null,
+    "section": "Cardinal"
+   },
+   {
+    "en": "101",
+    "t": "hundrað og ein (hund-ra o ayn)",
+    "pron": null,
+    "note": null,
+    "section": "Cardinal"
+   },
+   {
+    "en": "200",
+    "t": "tvey hundrað (tvuee hund-ra)",
+    "pron": null,
+    "note": null,
+    "section": "Cardinal"
+   },
+   {
+    "en": "300",
+    "t": "trý hundrað (truee hund-ra)",
+    "pron": null,
+    "note": null,
+    "section": "Cardinal"
+   },
+   {
+    "en": "400",
+    "t": "fýra hundrað (fuee-ra hund-ra)",
+    "pron": null,
+    "note": null,
+    "section": "Cardinal"
+   },
+   {
+    "en": "1000",
+    "t": "túsund (too-sund)",
+    "pron": null,
+    "note": null,
+    "section": "Cardinal"
+   },
+   {
+    "en": "2000",
+    "t": "tvey túsund (tvuee too-sund)",
+    "pron": null,
+    "note": null,
+    "section": "Cardinal"
+   },
+   {
+    "en": "100,000",
+    "t": "hundrað túsund (hund-ra too-sund)",
+    "pron": null,
+    "note": null,
+    "section": "Cardinal"
+   },
+   {
+    "en": "1,000,000",
+    "t": "millión (mee-hlion)",
+    "pron": null,
+    "note": null,
+    "section": "Cardinal"
+   },
+   {
+    "en": "1,000,000,000",
+    "t": "miljarður (meel-yar-ur)",
+    "pron": null,
+    "note": null,
+    "section": "Cardinal"
+   },
+   {
+    "en": "1,000,000,000,000",
+    "t": "billión (bee-hlion)",
+    "pron": null,
+    "note": null,
+    "section": "Cardinal"
+   },
+   {
+    "en": "1st",
+    "t": "fyrsti (masculine) / fyrsta, (feminine) / fyrsta, (neuter)",
+    "pron": "feer-stee / feer-sta / feer-sta",
+    "note": null,
+    "section": "Ordinal"
+   },
+   {
+    "en": "2nd",
+    "t": "annar (masculine) / onnur, (feminine) / annað, (neuter)",
+    "pron": "an-ar / on-ur / an-a",
+    "note": null,
+    "section": "Ordinal"
+   },
+   {
+    "en": "3rd",
+    "t": "triði (masculine) / triða, (feminine) / triða, (neuter)",
+    "pron": "tree-ee / tree-a / tree-a",
+    "note": null,
+    "section": "Ordinal"
+   },
+   {
+    "en": "4th",
+    "t": "fjórði",
+    "pron": "fjohr-ee",
+    "note": null,
+    "section": "Ordinal"
+   },
+   {
+    "en": "5th",
+    "t": "fimti",
+    "pron": "feem-ti",
+    "note": null,
+    "section": "Ordinal"
+   },
+   {
+    "en": "6th",
+    "t": "sætti",
+    "pron": "syat-ee",
+    "note": null,
+    "section": "Ordinal"
+   },
+   {
+    "en": "7th",
+    "t": "sjeyndi",
+    "pron": "shuen-dee",
+    "note": null,
+    "section": "Ordinal"
+   },
+   {
+    "en": "8th",
+    "t": "áttandi",
+    "pron": "o-tand-ee",
+    "note": null,
+    "section": "Ordinal"
+   },
+   {
+    "en": "9th",
+    "t": "níggjundi",
+    "pron": "nuee-jund-ee",
+    "note": null,
+    "section": "Ordinal"
+   },
+   {
+    "en": "10th",
+    "t": "tíggjundi",
+    "pron": "tuee-jund-ee",
+    "note": null,
+    "section": "Ordinal"
+   },
+   {
+    "en": "11th",
+    "t": "ellivti",
+    "pron": "ehl-eev-tee",
+    "note": null,
+    "section": "Ordinal"
+   },
+   {
+    "en": "12th",
+    "t": "tólvti",
+    "pron": "tohlv-tee",
+    "note": null,
+    "section": "Ordinal"
+   },
+   {
+    "en": "13th",
+    "t": "trettandi",
+    "pron": "tret-and-ee",
+    "note": null,
+    "section": "Ordinal"
+   },
+   {
+    "en": "14th",
+    "t": "fjúrtandi",
+    "pron": "fyoort-and-ee",
+    "note": null,
+    "section": "Ordinal"
+   },
+   {
+    "en": "15th",
+    "t": "fimtandi",
+    "pron": "fim-tand-ee",
+    "note": null,
+    "section": "Ordinal"
+   },
+   {
+    "en": "16th",
+    "t": "sekstandi",
+    "pron": "sex-and-ee",
+    "note": null,
+    "section": "Ordinal"
+   },
+   {
+    "en": "17th",
+    "t": "seytjandi",
+    "pron": "suee-chand-ee",
+    "note": null,
+    "section": "Ordinal"
+   },
+   {
+    "en": "18th",
+    "t": "átjandi",
+    "pron": "o-chand-ee",
+    "note": null,
+    "section": "Ordinal"
+   },
+   {
+    "en": "19th",
+    "t": "nítjandi",
+    "pron": "nuee-chand-ee",
+    "note": null,
+    "section": "Ordinal"
+   },
+   {
+    "en": "20th",
+    "t": "tjúgundi",
+    "pron": "choo-und-ee",
+    "note": null,
+    "section": "Ordinal"
+   },
+   {
+    "en": "21st",
+    "t": "tjúgundi og fyrsti",
+    "pron": "choo-und-ee o feer-stee",
+    "note": null,
+    "section": "Ordinal"
+   },
+   {
+    "en": "22nd",
+    "t": "tjúgundi og annar",
+    "pron": "choo-und-ee o an-ar",
+    "note": null,
+    "section": "Ordinal"
+   },
+   {
+    "en": "23rd",
+    "t": "tjúgundi og triði",
+    "pron": "choo-und-ee o tree-ee",
+    "note": null,
+    "section": "Ordinal"
+   },
+   {
+    "en": "30th",
+    "t": "tretivundi",
+    "pron": "tret-iv-und-ee",
+    "note": null,
+    "section": "Ordinal"
+   },
+   {
+    "en": "40th",
+    "t": "fjørutandi",
+    "pron": "fyuhr-ut-and-ee",
+    "note": null,
+    "section": "Ordinal"
+   },
+   {
+    "en": "50th",
+    "t": "fimtandi",
+    "pron": "fim-tand-ee",
+    "note": null,
+    "section": "Ordinal"
+   },
+   {
+    "en": "60th",
+    "t": "sekstandi",
+    "pron": "sex-tand-ee",
+    "note": null,
+    "section": "Ordinal"
+   },
+   {
+    "en": "70th",
+    "t": "sjútandi",
+    "pron": "shoo-tand-ee",
+    "note": null,
+    "section": "Ordinal"
+   },
+   {
+    "en": "80th",
+    "t": "áttandi",
+    "pron": "o-tand-ee",
+    "note": null,
+    "section": "Ordinal"
+   },
+   {
+    "en": "90th",
+    "t": "nítandi",
+    "pron": "nuee-tand-ee",
+    "note": null,
+    "section": "Ordinal"
+   },
+   {
+    "en": "100th",
+    "t": "hundraðandi",
+    "pron": "hund-ra-and-ee",
+    "note": null,
+    "section": "Ordinal"
+   },
+   {
+    "en": "200th",
+    "t": "tveyhundraðandi",
+    "pron": "tvuhy-hund-ra-and-ee",
+    "note": null,
+    "section": "Ordinal"
+   },
+   {
+    "en": "300th",
+    "t": "trýhundraðandi",
+    "pron": "truee-hund-ra-and-ee",
+    "note": null,
+    "section": "Ordinal"
+   },
+   {
+    "en": "1000th",
+    "t": "túsundandi",
+    "pron": "too-sund-and-ee",
+    "note": null,
+    "section": "Ordinal"
+   },
+   {
+    "en": "2000th",
+    "t": "tveytúsundandi",
+    "pron": "tvuhy-too-sund-and-ee",
+    "note": null,
+    "section": "Ordinal"
+   },
+   {
+    "en": "1,000,000th",
+    "t": "milliónandi",
+    "pron": "meehl-ion-and-ee",
+    "note": null,
+    "section": "Ordinal"
+   },
+   {
+    "en": "1,000,000,000th",
+    "t": "túsund milliónandi (''too-sund meehl-ion-and-ee)",
+    "pron": null,
+    "note": null,
+    "section": "Ordinal"
+   },
+   {
+    "en": "1,000,000,000,000th",
+    "t": "billiónandi",
+    "pron": "beehl-ion-and-ee",
+    "note": null,
+    "section": "Ordinal"
+   },
+   {
+    "en": "now",
+    "t": "nú",
+    "pron": "noo",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "early",
+    "t": "árla or tíðliga",
+    "pron": "aur-la / ti-ljah",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "later",
+    "t": "eftir",
+    "pron": "ett-ir",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "before",
+    "t": "fyrr",
+    "pron": "feer",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "morning",
+    "t": "morgun",
+    "pron": "morg-un",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "afternoon",
+    "t": "seinnapartur",
+    "pron": "sayn-a-part-ur",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "evening",
+    "t": "kvøld",
+    "pron": "kvuhld",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "night",
+    "t": "nátt",
+    "pron": "nott",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "one o'clock AM",
+    "t": "klokkan er eitt (klok-an er aytt)",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock AM",
+    "t": "klokkan er tvey (klok-an er tvuee)",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "noon",
+    "t": "á miðdegi (o mi-de-ee)",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "one o'clock PM",
+    "t": "klokkan er trettan (klok-an er tret-an)",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock PM",
+    "t": "klokkan er fjúrtan (klok-an er fyoor-tan)",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "midnight",
+    "t": "midnátt (mid-nott)",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "_____ minute",
+    "t": "_____ minuttur (meen-oo-tur) / Plural; minuttir (meen-oo-tir)",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ hour",
+    "t": "_____ tími(singular) (tuee-mee) / Plural; tímar (tuee-mar)",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ day",
+    "t": "_____ dagur (da-ur) / Plural; dagar (da-ar)",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ week",
+    "t": "_____ vika (veek-a) / Plural; vikur (veek-ur)",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ month",
+    "t": "_____ mánaður (mon-a-ur) / Plural; mánaðir (mon-a-ir)",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ year",
+    "t": "_____ ár (awr)",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "today",
+    "t": "í dag",
+    "pron": "uee dya",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "yesterday",
+    "t": "í gjár",
+    "pron": "uee gyor",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "tomorrow",
+    "t": "í morgin",
+    "pron": "uee mor-gin",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "this week",
+    "t": "hesa vikuna",
+    "pron": "he-sa veek-u-na",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "last week",
+    "t": "í siðstu viku",
+    "pron": "uee see-stu vee-ku",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "next week",
+    "t": "næstu viku",
+    "pron": "nya-stu vee-ku",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Sunday",
+    "t": "Sunnudagur",
+    "pron": "sun-u-da-ur",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Monday",
+    "t": "Mánadagur",
+    "pron": "mon-a-da-ur",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Tuesday",
+    "t": "Týsdagur",
+    "pron": "tuees-da-ur",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Wednesday",
+    "t": "Mikudagur",
+    "pron": "mee-ku-da-ur",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Thursday",
+    "t": "Hósdagur",
+    "pron": "hohs-da-ur",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Friday",
+    "t": "Fríggjadagur",
+    "pron": "fruee-ja-da-ur",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Saturday",
+    "t": "Leygardagur",
+    "pron": "luee-gar-da-ur",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "January",
+    "t": "Januar",
+    "pron": "jan-oo-ar",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "February",
+    "t": "Februar",
+    "pron": "feb-roo-ar",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "March",
+    "t": "Mars",
+    "pron": "marss",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "April",
+    "t": "Apríl",
+    "pron": "ap-ruel",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "May",
+    "t": "Mai",
+    "pron": "migh",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "June",
+    "t": "Juni",
+    "pron": "yun-ee",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "July",
+    "t": "Juli",
+    "pron": "yul-ee",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "August",
+    "t": "August",
+    "pron": "a-gust",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "September",
+    "t": "September",
+    "pron": "sept-em-bir",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "October",
+    "t": "Oktober",
+    "pron": "Okt-o-bir",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "November",
+    "t": "November",
+    "pron": "nov-em-bir",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "December",
+    "t": "Desember",
+    "pron": "des-em-bir",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "black",
+    "t": "svartur",
+    "pron": "svarsh-tur",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "white",
+    "t": "hvítur",
+    "pron": "kvuee-tur",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "gray",
+    "t": "gráur",
+    "pron": "gro-ur",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "red",
+    "t": "reytt",
+    "pron": "reyt",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "blue",
+    "t": "blátt",
+    "pron": "bloaat",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "yellow",
+    "t": "gult",
+    "pron": "gult",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "green",
+    "t": "grønt",
+    "pron": "gruhnt",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "orange",
+    "t": "appelsingult",
+    "pron": "ap-el-sin-gult",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "purple",
+    "t": "lilla",
+    "pron": "lee-hla",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "brown",
+    "t": "brúnt",
+    "pron": "broont",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "A single ticket to _____.",
+    "t": "Kundi eg fingið einvegis ferðasil til _____? (Kun-dee eh finj-ee ayn-vay-ees fer-a-seel teel _____?)",
+    "pron": null,
+    "note": null,
+    "section": "Bus"
+   },
+   {
+    "en": "A return ticket to _____.",
+    "t": "Kundi eg fingið ferðasil aftur og fram til _____? (Kun-dee eh finj-ee fer-a-seel aft-ur o fram teel _____?)",
+    "pron": null,
+    "note": null,
+    "section": "Bus"
+   },
+   {
+    "en": "How much does that cost?",
+    "t": "Hvat kostar tað? (Kvat kost-ar tay?)",
+    "pron": null,
+    "note": null,
+    "section": "Bus"
+   },
+   {
+    "en": "Where does this bus go?",
+    "t": "Hvar fer bussurin? (Kvar fer buss-ur-in?)",
+    "pron": null,
+    "note": null,
+    "section": "Bus"
+   },
+   {
+    "en": "Where is the bus to _____?",
+    "t": "Hvar er bussurin til _____? (Kvar fer buss-ur-een teel _____?)",
+    "pron": null,
+    "note": null,
+    "section": "Bus"
+   },
+   {
+    "en": "Does this bus stop at _____?",
+    "t": "Steðgar bussurin hjá _____? (Ste-ar buss-ur-een hjoa _____?)",
+    "pron": null,
+    "note": null,
+    "section": "Bus"
+   },
+   {
+    "en": "When does the bus leave?",
+    "t": "Nær fer bussurin? (Nyer fer buss-ur-een?)",
+    "pron": null,
+    "note": null,
+    "section": "Bus"
+   },
+   {
+    "en": "When does the bus leave for _____?",
+    "t": "Nær fer bussurin til _____? (Nyer fer buss-ur-een teel _____?)",
+    "pron": null,
+    "note": null,
+    "section": "Bus"
+   },
+   {
+    "en": "When does the bus arrive?",
+    "t": "Nær kemur bussurin? (Nyer kem-ur buss-ur-een?)",
+    "pron": null,
+    "note": null,
+    "section": "Bus"
+   },
+   {
+    "en": "When will the bus arrive in _____?",
+    "t": "Nær kemur bussurin í _____? (Nyar kem-ur buss-ur-een uee _____?)",
+    "pron": null,
+    "note": null,
+    "section": "Bus"
+   },
+   {
+    "en": "Which harbour is next?",
+    "t": "Hvor er næsta havn?",
+    "pron": "Kvor ehr nya-sta havn?",
+    "note": null,
+    "section": "Boat"
+   },
+   {
+    "en": "Is this the ferry for _____?",
+    "t": "Er hetta ferjan til _____?",
+    "pron": "Ehr het-a fer-yan teel _____?",
+    "note": null,
+    "section": "Boat"
+   },
+   {
+    "en": "How do I get to _____?",
+    "t": "Hvussu komi eg til _____?",
+    "pron": "Kvussu kom-i ey till",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the port?",
+    "t": "...havnið?",
+    "pron": "haun-iy",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the bus stop?",
+    "t": "...bussteðgiplássið?",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the airport?",
+    "t": "...flogvøllurin?",
+    "pron": "flog-vhu-tlu-rin",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the youth hostel?",
+    "t": "...vallarheimið?",
+    "pron": "van-tlar-heim-iy",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the _____ hotel?",
+    "t": "... _____ hotellið?",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the American/Canadian/Australian/British consulate?",
+    "t": "...Ameriskt/Kanadiskt/Avstraliskt/Breskt konsúlatið?",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Where are there a lot of...",
+    "t": "Hvar er mangt...",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...hotels?",
+    "t": "...hotell?",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...restaurants?",
+    "t": "...matstovur?",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...bars?",
+    "t": "...drykkjustovur?",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...sites to see?",
+    "t": "...staðir verur at síggja?",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Can you show me on the map?",
+    "t": "Kunnu tygum vísa mær á kortinum?",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "street",
+    "t": "breyt",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn left.",
+    "t": "Fær vinstru.",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn right.",
+    "t": "Fær høgru.",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "left",
+    "t": "vinstra",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "right",
+    "t": "høgri",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "straight ahead",
+    "t": "Beint fram",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "towards the _____",
+    "t": "til _____",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "past the _____",
+    "t": "framvið _____",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "before the _____",
+    "t": "á undan _____",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "opposite (the) _____",
+    "t": "á ímóti _____",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Watch for the _____.",
+    "t": "at tykja _____.",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "north",
+    "t": "norður",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "south",
+    "t": "suður",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "east",
+    "t": "eystur",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "west",
+    "t": "vestur",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "uphill",
+    "t": "upp",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "downhill",
+    "t": "niður",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Taxi!",
+    "t": "Taxi!",
+    "pron": "Tax-ee!",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me to _____, please.",
+    "t": "Tak meg til _____, gerið so væl.",
+    "pron": "Tak meh teel _____, je-ree soh vyal",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "How much does it cost to get to _____?",
+    "t": "Hvat kostar tað til _____?",
+    "pron": "Kvat kost-ar tya teel _____?",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me there, please.",
+    "t": "Tak meg til higar, gerið so væl.",
+    "pron": "Tak meh teel hyar, je-ree soh vyal",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Do you have any rooms available?",
+    "t": "Eru nøkur leys kømur?",
+    "pron": "Eh-roo nuhk-ur luhys kuhm-ur",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "How much is a room for one person/two people?",
+    "t": "Hvat kostar ein einkultkamar/dupultkamar?",
+    "pron": "Kvat kost-ar ayn-kult-kam-ar/dup-ult-kam-ar?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Does the room come with...",
+    "t": "Kemur tað við...",
+    "pron": "Kem-ur tya vuhy...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bedsheets?",
+    "t": "...songløkum?",
+    "pron": "song-luhk-um",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a bathroom?",
+    "t": "...bað?",
+    "pron": "bya",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a telephone?",
+    "t": "...einari telefon?",
+    "pron": "ayn-ar-ee tel-eh-fon",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a TV?",
+    "t": "...einum sjónvarpi?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "May I see the room first?",
+    "t": "Kann eg sleppa at síggja tað?",
+    "pron": "Kan eh slep-a at suhy-ja tya?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have anything quieter?",
+    "t": "Eru nøkur við stillari kami?",
+    "pron": "Eh-roo nuhk-ur vuhy stihl-ar-ee kam-ee?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bigger?",
+    "t": "...stórari?",
+    "pron": "stur-ar-ee?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cleaner?",
+    "t": "...reinari?",
+    "pron": "rayn-ar-ee?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cheaper?",
+    "t": "...bíligari?",
+    "pron": "buhy-lee-ar-ee?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "Tað er fínt, eg taki tað.",
+    "pron": "Tya ehr fuhynt, eh tak-ee tya",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I will stay for _____ night(s).",
+    "t": "Eg steðgi í _____ nátt/nætur.",
+    "pron": "Eh steh-ee uhy _____ nott/nyat-ur",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you suggest another hotel?",
+    "t": "Kunna tit bjóða annað hotell?",
+    "pron": "Kun-a teet bju-a yana hotehl?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have a safe?",
+    "t": "Hava tit trygg?",
+    "pron": "Hav-a teet treeg?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...lockers?",
+    "t": "...skáp?",
+    "pron": "skop?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Is breakfast/supper included?",
+    "t": "Er morgunmatur/døgurði uppi í?",
+    "pron": "Ehr morg-un-mat-ur/duh-ur-ee upp-ee uhy?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "What time is breakfast/supper?",
+    "t": "Nær er morgunmatur/døgurði?",
+    "pron": "Nyar ehr morg-un-mat-ur/duh-ur-ee upp-ee?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Please clean my room.",
+    "t": "Kunna tit reinsa kamar mín?",
+    "pron": "Kun-a teet rayn-sa kam-ar muhyn?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I want to check out.",
+    "t": "Kann eg fáa rokningina?",
+    "pron": "Kan eh fo-a rok-neeng-een-a?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you accept American/Australian/Canadian dollars?",
+    "t": "Samtykkja tit Ameriskar/Avstraliskar/Kanadiskar dollarar?",
+    "pron": "Sam-teech-ah teet am-er-eesh-ar/av-stral-ee-shar/kan-ad-eesh-ar dohl-ar-ar?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept British pounds?",
+    "t": "Samtykkja tit Breskar pund?",
+    "pron": "Sam-teech-ah teet bresh-ar pund",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept credit cards?",
+    "t": "Samtykkja tit gjaldkort?",
+    "pron": "Sam-teech-ah teet gyald-kohrt?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change money for me?",
+    "t": "Kunna tit hjálpa meg at broyta pening?",
+    "pron": "Kun-a teet hjolp-a meh at broy-ta pen-ing?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get money changed?",
+    "t": "Hvar kann eg broyta pening?",
+    "pron": "Kvar kan eh broy-ta pen-ing?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change a traveler's cheque for me?",
+    "t": "Kunna tit broyta ferðapening fyri meg?",
+    "pron": "Kun-a teet broy-ta fer-a-pen-ing fee-ree meh?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get a traveler's cheque changed?",
+    "t": "Hvar kann eg broyta ferðapening?",
+    "pron": "Kvar kan eh broy-ta fer-a-pen-ing?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "What is the exchange rate?",
+    "t": "Hvat er kursurin fyri ___?",
+    "pron": "Kvat ehr kur-sur-een fee-ree ___?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where is an ATM?",
+    "t": "Hvar er ATM?",
+    "pron": "Hvar ehr ah-te-em?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "A table for one person/two people, please.",
+    "t": "A table for one person/two people, please.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look at the menu, please?",
+    "t": "Can I look at the menu, please?",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look in the kitchen?",
+    "t": "Can I look in the kitchen?",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a house specialty?",
+    "t": "Is there a house specialty?",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a local specialty?",
+    "t": "Is there a local specialty?",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I'm a vegetarian.",
+    "t": "I'm a vegetarian.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat pork.",
+    "t": "I don't eat pork.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat beef.",
+    "t": "I don't eat beef.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I only eat kosher food.",
+    "t": "I only eat kosher food.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can you make it \"lite\", please?",
+    "t": "Can you make it \"lite\", please?",
+    "pron": "...",
+    "note": "less oil/butter/lard",
+    "section": "Eating"
+   },
+   {
+    "en": "fixed-price meal",
+    "t": "fixed-price meal",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "à la carte",
+    "t": "à la carte",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "breakfast",
+    "t": "breakfast",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "lunch",
+    "t": "lunch",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": "tea",
+    "pron": "...",
+    "note": "meal",
+    "section": "Eating"
+   },
+   {
+    "en": "supper",
+    "t": "supper",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want _____.",
+    "t": "I want _____.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want a dish containing _____.",
+    "t": "I want a dish containing _____.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "chicken",
+    "t": "chicken",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beef",
+    "t": "beef",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "fish",
+    "t": "fish",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "ham",
+    "t": "ham",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "sausage",
+    "t": "sausage",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "cheese",
+    "t": "cheese",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "eggs",
+    "t": "eggs",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salad",
+    "t": "salad",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) vegetables",
+    "t": "(fresh) vegetables",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) fruit",
+    "t": "(fresh) fruit",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "bread",
+    "t": "bread",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "toast",
+    "t": "toast",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "noodles",
+    "t": "noodles",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "rice",
+    "t": "rice",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beans",
+    "t": "beans",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a glass of _____?",
+    "t": "May I have a glass of _____?",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a cup of _____?",
+    "t": "May I have a cup of _____?",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a bottle of _____?",
+    "t": "May I have a bottle of _____?",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "coffee",
+    "t": "coffee",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": "tea",
+    "pron": "...",
+    "note": "drink",
+    "section": "Eating"
+   },
+   {
+    "en": "juice",
+    "t": "juice",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(bubbly) water",
+    "t": "water",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "water",
+    "t": "water",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beer",
+    "t": "beer",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "red/white wine",
+    "t": "red/white wine",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have some _____?",
+    "t": "May I have some _____?",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salt",
+    "t": "salt",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "black pepper",
+    "t": "black pepper",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "butter",
+    "t": "butter",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Excuse me, waiter?",
+    "t": "Excuse me, waiter?",
+    "pron": "...",
+    "note": "getting attention of server",
+    "section": "Eating"
+   },
+   {
+    "en": "I'm finished.",
+    "t": "I'm finished.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "It was delicious.",
+    "t": "It was delicious.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Please clear the plates.",
+    "t": "Please clear the plates.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "The bill, please.",
+    "t": "The bill, please.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

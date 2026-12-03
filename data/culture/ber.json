@@ -1,0 +1,810 @@
+{
+ "id": "ber",
+ "name": "Berber (Tatoeba collective)",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": null,
+ "countries": [],
+ "phrasebook": {
+  "title": "Berber phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Berber_phrasebook",
+  "rev": 5043767,
+  "pronunciation": [
+   "ⴰ (a): like ⴰⵏⵣⴰⵔ (Anzar)",
+   "ⴻ (e): like Yey",
+   "ⵉ (i): like ⵉⵎⴰⵣⵉⴳⵏ (Imaziɣen)",
+   "ⵓ (u): like ⵍⵎⵓⴷⵏ (Lmoden)",
+   "ⴱ (b): like",
+   "ⴳ (g): like",
+   "ⴳⵯ (gʷ): like",
+   "ⴷ (d): like",
+   "ⴹ (ḍ): like",
+   "ⴼ (f): like",
+   "ⴽ (k): like",
+   "ⴽⵯ (kʷ): like",
+   "ⵀ (h): like",
+   "ⵃ (ḥ): like",
+   "ⵄ (ɛ): like",
+   "ⵅ (x): like",
+   "ⵇ (q): like",
+   "ⵊ (j): like",
+   "ⵍ (l): like",
+   "ⵎ (m): like",
+   "ⵏ (n): like",
+   "ⵔ (r): like",
+   "ⵕ (ṛ): like",
+   "ⵖ (ɣ): like",
+   "ⵙ (s): like",
+   "ⵚ (ṣ): like",
+   "ⵛ (c): like",
+   "ⵜ (t): like ⵜⴰⴳⴰⴷⵉⵔⵜ (Taɣadirt)",
+   "ⵟ (ṭ): like",
+   "ⵡ (w): like",
+   "ⵢ (y): like",
+   "ⵣ (z): like ⴰⵣⴰⵢⵣ (Azayz)",
+   "ⵥ (ẓ): like"
+  ],
+  "register": [],
+  "phrases": [
+   {
+    "en": "Good Morning",
+    "t": "ⵜⵉⴼⴰⵡⵉⵏ (sbah algir)",
+    "pron": null,
+    "note": null,
+    "section": "Basics:"
+   },
+   {
+    "en": "Hello.",
+    "t": "ⴰⵣⵓⵍ",
+    "pron": "Azul",
+    "note": "informal",
+    "section": "Basics:"
+   },
+   {
+    "en": "How are you?",
+    "t": "ⴰⵎⴽ ⵜⵍⵍⵉⴹ? (memesh tegid?)",
+    "pron": null,
+    "note": null,
+    "section": "Basics:"
+   },
+   {
+    "en": "Fine, thank you.",
+    "t": "ⵉⴳⵔⵔⵣ, ⵜⴰⵏⵎⵎⵉⵔⵜ (saffi, shoukrane)",
+    "pron": null,
+    "note": null,
+    "section": "Basics:"
+   },
+   {
+    "en": "What is your name?",
+    "t": "ⵉⵙⵎ-ⵏⵏⴽ? (m), ⵉⵙⵎ-ⵏⵏⵎ? (f)",
+    "pron": "Isem-nnek? (m), Isem-nnem? (f)",
+    "note": null,
+    "section": "Basics:"
+   },
+   {
+    "en": "My name is ______.",
+    "t": "ⵉⵙⵎ-ⵉⵏⵓ ______.",
+    "pron": "Isem-inu ______ .",
+    "note": null,
+    "section": "Basics:"
+   },
+   {
+    "en": "Nice to meet you.",
+    "t": "ⵜⴰⵎⵓⵙⵙⵏⵉ ⵏ ⵍⵅⵉⵔ.",
+    "pron": "Tamussni n lxir",
+    "note": null,
+    "section": "Basics:"
+   },
+   {
+    "en": "Please.",
+    "t": "(hafaq)",
+    "pron": null,
+    "note": null,
+    "section": "Basics:"
+   },
+   {
+    "en": "Thank you",
+    "t": "Tenmirt. / ⵜⴰⵏⵎⵎⵉⵔⵜ. (shoukrane)",
+    "pron": null,
+    "note": null,
+    "section": "Basics:"
+   },
+   {
+    "en": "You're welcome.",
+    "t": "ⵓⵍⴰⵛ ⴰⵖⵉⵍⵉⴼ (hafe u wane)",
+    "pron": null,
+    "note": null,
+    "section": "Basics:"
+   },
+   {
+    "en": "Yes.",
+    "t": "ⵉⵀ (wah/ay)",
+    "pron": null,
+    "note": null,
+    "section": "Basics:"
+   },
+   {
+    "en": "No.",
+    "t": "ⵓⵀⵓ (oho)",
+    "pron": null,
+    "note": null,
+    "section": "Basics:"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "ⵙⵙⵓⵔⴼ-ⵉⵢⵉ (semhai)",
+    "pron": null,
+    "note": "getting attention",
+    "section": "Basics:"
+   },
+   {
+    "en": "Goodbye",
+    "t": "ⴰⵔ ⵜⵓⴼⴰⵜ (besalma/beslama)",
+    "pron": null,
+    "note": null,
+    "section": "Basics:"
+   },
+   {
+    "en": "I don't speak tamazight [well].",
+    "t": "ⵓⵔ ⵜⵜⵎⴻⵙⵍⴰⵢⴻⴳ ⴰⵔⴰ ⵜⴰⵎⴰⵣⵉⵖⵜ (weh sewrig sha tmazight mleh)",
+    "pron": null,
+    "note": null,
+    "section": "Basics:"
+   },
+   {
+    "en": "Do you speak English?",
+    "t": "ⵜⴻⵜⵜⵎⴻⵙⵍⴰⵢⴻⴹ ⵜⴰⵏⴳⵍⵉⵣⵉⵜ? (sewred tinglist?)",
+    "pron": null,
+    "note": null,
+    "section": "Basics:"
+   },
+   {
+    "en": "Is there someone here who speaks English?",
+    "t": "ⵢⵍⵍⴰ ⵡⵉⵏ ⵢⴻⵜⵜⵎⴻⵙⵍⴰⵢⴻⵏ ⵜⴰⵏⴳⵍⵉⵣⵉⵜ ⴷⴰ? (hed theh sewren tinglist?)",
+    "pron": null,
+    "note": null,
+    "section": "Basics:"
+   },
+   {
+    "en": "Help!",
+    "t": "ⴰⴱⴱⵓⵀ! (haunay!)",
+    "pron": null,
+    "note": null,
+    "section": "Basics:"
+   },
+   {
+    "en": "Look out!",
+    "t": "ⵖⵓⵔⴽ! (hower!)",
+    "pron": null,
+    "note": null,
+    "section": "Basics:"
+   },
+   {
+    "en": "Good morning.",
+    "t": "ⵜⵉⴼⴰⵡⵉⵏ",
+    "pron": "Tifawin",
+    "note": null,
+    "section": "Basics:"
+   },
+   {
+    "en": "Good evening.",
+    "t": "ⵜⵉⵎⵏⵙⵉⵡⵉⵏ",
+    "pron": "Timensiwin",
+    "note": null,
+    "section": "Basics:"
+   },
+   {
+    "en": "Good night",
+    "t": "ⵉⴹ ⴰⵎⴳⴳⴰⵣ (Iḍ ameggaz)",
+    "pron": null,
+    "note": null,
+    "section": "Basics:"
+   },
+   {
+    "en": "I don't understand.",
+    "t": "ⵓⵔ ⴳⵣⵉⵖ (weh fahmeg sha?)",
+    "pron": null,
+    "note": null,
+    "section": "Basics:"
+   },
+   {
+    "en": "Where is the toilet?",
+    "t": "ⴰⵏⴷⴰⵜ ⵡⴱⴷⵓⵣ? (meni tega twaleet?)",
+    "pron": null,
+    "note": null,
+    "section": "Basics:"
+   },
+   {
+    "en": "I'll call the police.",
+    "t": "atsounag bolis!)",
+    "pron": null,
+    "note": null,
+    "section": "Problems:"
+   },
+   {
+    "en": "I need your help.",
+    "t": "(hthesheg shek(f)/ shem(m)",
+    "pron": null,
+    "note": null,
+    "section": "Problems:"
+   },
+   {
+    "en": "It's an emergency.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Problems:"
+   },
+   {
+    "en": "I lost my bag.",
+    "t": "(woedag shakoesh ino)",
+    "pron": null,
+    "note": null,
+    "section": "Problems:"
+   },
+   {
+    "en": "I've been injured.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Problems:"
+   },
+   {
+    "en": "Can I use your phone?",
+    "t": ":",
+    "pron": "mchak dyoussa aditchet telephonch adiss sawlegh",
+    "note": null,
+    "section": "Problems:"
+   },
+   {
+    "en": "0",
+    "t": "ⴰⵎⵢⴰ",
+    "pron": "Amya",
+    "note": null,
+    "section": "Numbers:"
+   },
+   {
+    "en": "1",
+    "t": "ⵢⴰⵏ",
+    "pron": "Yan",
+    "note": null,
+    "section": "Numbers:"
+   },
+   {
+    "en": "2",
+    "t": "ⵙⵉⵏ",
+    "pron": "Sin",
+    "note": null,
+    "section": "Numbers:"
+   },
+   {
+    "en": "3",
+    "t": "ⴽⵕⴰⴹ",
+    "pron": "Kṛaḍ",
+    "note": null,
+    "section": "Numbers:"
+   },
+   {
+    "en": "4",
+    "t": "ⴽⴽⵓⵥ",
+    "pron": "Kkuẓ",
+    "note": null,
+    "section": "Numbers:"
+   },
+   {
+    "en": "5",
+    "t": "ⵙⵎⵎⵓⵙ",
+    "pron": "Semmus",
+    "note": null,
+    "section": "Numbers:"
+   },
+   {
+    "en": "6",
+    "t": "ⵙⴹⵉⵚ",
+    "pron": "Sḍiṣ",
+    "note": null,
+    "section": "Numbers:"
+   },
+   {
+    "en": "7",
+    "t": "ⵙⴰ",
+    "pron": "Sa",
+    "note": null,
+    "section": "Numbers:"
+   },
+   {
+    "en": "8",
+    "t": "ⵜⴰⵎ",
+    "pron": "Tam",
+    "note": null,
+    "section": "Numbers:"
+   },
+   {
+    "en": "9",
+    "t": "ⵜⵥⴰ",
+    "pron": "Tẓa",
+    "note": null,
+    "section": "Numbers:"
+   },
+   {
+    "en": "10",
+    "t": "ⵎⵔⴰⵡ",
+    "pron": "Mraw",
+    "note": null,
+    "section": "Numbers:"
+   },
+   {
+    "en": "11",
+    "t": "ⵢⴰⵏ ⴷ ⵎⵔⴰⵡ",
+    "pron": "Yan d mraw",
+    "note": null,
+    "section": "Numbers:"
+   },
+   {
+    "en": "12",
+    "t": "ⵙⵉⵏ ⴷ ⵎⵔⴰⵡ",
+    "pron": "Sin d mraw",
+    "note": null,
+    "section": "Numbers:"
+   },
+   {
+    "en": "13",
+    "t": "ⴽⵕⴰⴹ ⴷ ⵎⵔⴰⵡ",
+    "pron": "Kṛaḍ d mraw",
+    "note": null,
+    "section": "Numbers:"
+   },
+   {
+    "en": "14",
+    "t": "ⴽⴽⵓⵥ ⴷ ⵎⵔⴰⵡ",
+    "pron": "Kkuẓ d mraw",
+    "note": null,
+    "section": "Numbers:"
+   },
+   {
+    "en": "15",
+    "t": "ⵙⵎⵎⵓⵙ ⴷ ⵎⵔⴰⵡ",
+    "pron": "Semmus d mraw",
+    "note": null,
+    "section": "Numbers:"
+   },
+   {
+    "en": "16",
+    "t": "ⵙⴹⵉⵚ ⴷ ⵎⵔⴰⵡ",
+    "pron": "Sḍiṣ d mraw",
+    "note": null,
+    "section": "Numbers:"
+   },
+   {
+    "en": "17",
+    "t": "ⵙⴰ ⴷ ⵎⵔⴰⵡ",
+    "pron": "Sa d mraw",
+    "note": null,
+    "section": "Numbers:"
+   },
+   {
+    "en": "18",
+    "t": "ⵜⴰⵎ ⴷ ⵎⵔⴰⵡ",
+    "pron": "Tam d mraw",
+    "note": null,
+    "section": "Numbers:"
+   },
+   {
+    "en": "19",
+    "t": "ⵜⵥⴰ ⴷ ⵎⵔⴰⵡ",
+    "pron": "Tẓa d mraw",
+    "note": null,
+    "section": "Numbers:"
+   },
+   {
+    "en": "20",
+    "t": "ⴰⴳⵏⴰⵔ",
+    "pron": "Agnar",
+    "note": null,
+    "section": "Numbers:"
+   },
+   {
+    "en": "21",
+    "t": "ⴰⴳⵏⴰⵔ ⴷ ⵢⴰⵏ",
+    "pron": "Agnar d yan",
+    "note": null,
+    "section": "Numbers:"
+   },
+   {
+    "en": "22",
+    "t": "ⴰⴳⵏⴰⵔ ⴷ ⵙⵉⵏ",
+    "pron": "Agnar d sin",
+    "note": null,
+    "section": "Numbers:"
+   },
+   {
+    "en": "23",
+    "t": "ⴰⴳⵏⴰⵔ ⴷ ⴽⵕⴰⴹ",
+    "pron": "Agnar d kṛaḍ",
+    "note": null,
+    "section": "Numbers:"
+   },
+   {
+    "en": "30",
+    "t": "ⴰⴳⵏⴰⵔ ⴷ ⵎⵔⴰⵡ",
+    "pron": "Agnar d mraw",
+    "note": null,
+    "section": "Numbers:"
+   },
+   {
+    "en": "40",
+    "t": "ⵙⵉⵏ ⵡⴰⴳⵔⴰⵡⵏ",
+    "pron": "Sin wagrawen",
+    "note": null,
+    "section": "Numbers:"
+   },
+   {
+    "en": "50",
+    "t": "ⵙⵉⵏ ⵡⴰⴳⵔⴰⵡⵏ ⴷ ⵎⵔⴰⵡ",
+    "pron": "Sin wagrawen d mraw",
+    "note": null,
+    "section": "Numbers:"
+   },
+   {
+    "en": "60",
+    "t": "ⴽⵕⴰⴹ ⵡⴰⴳⵔⴰⵡⵏ",
+    "pron": "Kṛaḍ wagrawen",
+    "note": null,
+    "section": "Numbers:"
+   },
+   {
+    "en": "70",
+    "t": "ⴽⵕⴰⴹ ⵡⴰⴳⵔⴰⵡⵏ ⴷ ⵎⵔⴰⵡ",
+    "pron": "Kṛaḍ wagrawen d mraw",
+    "note": null,
+    "section": "Numbers:"
+   },
+   {
+    "en": "80",
+    "t": "ⴽⴽⵓⵥ ⵡⴰⴳⵔⴰⵡⵏ",
+    "pron": "Kkuẓ wagrawen",
+    "note": null,
+    "section": "Numbers:"
+   },
+   {
+    "en": "90",
+    "t": "ⴽⴽⵓⵥ ⵡⴰⴳⵔⴰⵡⵏ ⴷ ⵎⵔⴰⵡ",
+    "pron": "Kkuẓ wagrawen d mraw",
+    "note": null,
+    "section": "Numbers:"
+   },
+   {
+    "en": "100",
+    "t": "ⵜⵉⵎⵉⴹⵉ",
+    "pron": "Timiḍi",
+    "note": null,
+    "section": "Numbers:"
+   },
+   {
+    "en": "200",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Numbers:"
+   },
+   {
+    "en": "300",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Numbers:"
+   },
+   {
+    "en": "1000",
+    "t": "(agim)(ifed)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers:"
+   },
+   {
+    "en": "2000",
+    "t": "(sin igiman)(sin ifden)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers:"
+   },
+   {
+    "en": "1,000,000",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Numbers:"
+   },
+   {
+    "en": "1,000,000,000",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Numbers:"
+   },
+   {
+    "en": "1,000,000,000,000",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Numbers:"
+   },
+   {
+    "en": "now",
+    "t": "ⵖⵉⵍⴰⴷ (ɣelad / dghi)",
+    "pron": null,
+    "note": null,
+    "section": "Time:"
+   },
+   {
+    "en": "midday",
+    "t": "(\"amas nwass \")",
+    "pron": null,
+    "note": null,
+    "section": "Clock time:"
+   },
+   {
+    "en": "_____ minute",
+    "t": "_____ (tasdidt/tedqiqin)",
+    "pron": null,
+    "note": "s",
+    "section": "Duration:"
+   },
+   {
+    "en": "_____ hour",
+    "t": "_____ ()",
+    "pron": null,
+    "note": "s",
+    "section": "Duration:"
+   },
+   {
+    "en": "_____ day",
+    "t": "_____ (ass/ussan)",
+    "pron": null,
+    "note": "s",
+    "section": "Duration:"
+   },
+   {
+    "en": "_____ week",
+    "t": "_____ (ayyur/ayyuren)",
+    "pron": null,
+    "note": "s",
+    "section": "Duration:"
+   },
+   {
+    "en": "_____ year",
+    "t": "_____ (aseggas/isaggasen)",
+    "pron": null,
+    "note": "s",
+    "section": "Duration:"
+   },
+   {
+    "en": "Today",
+    "t": "Assa",
+    "pron": null,
+    "note": null,
+    "section": "Days:"
+   },
+   {
+    "en": "Yesterday",
+    "t": "Assirt",
+    "pron": null,
+    "note": null,
+    "section": "Days:"
+   },
+   {
+    "en": "Tomorrow",
+    "t": "Assca",
+    "pron": null,
+    "note": null,
+    "section": "Days:"
+   },
+   {
+    "en": "Sunday",
+    "t": "ⴰⵙⴰⵎⴰⵙ",
+    "pron": "Asamas",
+    "note": null,
+    "section": "Days:"
+   },
+   {
+    "en": "Monday",
+    "t": "ⴰⵢⵏⴰⵙ",
+    "pron": "Aynas",
+    "note": null,
+    "section": "Days:"
+   },
+   {
+    "en": "Tuesday",
+    "t": "ⴰⵙⵉⵏⴰⵙ",
+    "pron": "Asinas",
+    "note": null,
+    "section": "Days:"
+   },
+   {
+    "en": "Wednesday",
+    "t": "ⴰⴽⵕⴰⵙ",
+    "pron": "Akṛas",
+    "note": null,
+    "section": "Days:"
+   },
+   {
+    "en": "Thursday",
+    "t": "ⴰⴽⵡⴰⵙ",
+    "pron": "Akwas",
+    "note": null,
+    "section": "Days:"
+   },
+   {
+    "en": "Friday",
+    "t": "ⴰⵙⵉⵎⵡⴰⵙ",
+    "pron": "Asimwas",
+    "note": null,
+    "section": "Days:"
+   },
+   {
+    "en": "Saturday",
+    "t": "ⴰⵙⵉⴹⵢⴰⵙ",
+    "pron": "Asiḍyas",
+    "note": null,
+    "section": "Days:"
+   },
+   {
+    "en": "January",
+    "t": "ⵉⵏⵏⴰⵢⵔ, ⵢⵏⵢⵓⵔ (Yenyur)",
+    "pron": "Innayr",
+    "note": null,
+    "section": "Months:"
+   },
+   {
+    "en": "February",
+    "t": "ⴱⵕⴰⵢⵕ, ⵙⵉⵏⵢⵓⵔ (Sinyur)",
+    "pron": "Bṛayṛ",
+    "note": null,
+    "section": "Months:"
+   },
+   {
+    "en": "March",
+    "t": "ⵎⴰⵕⵚ, ⴽⵔⴰⵢⵓⵔ (Krayur)",
+    "pron": "Maṛṣ",
+    "note": null,
+    "section": "Months:"
+   },
+   {
+    "en": "April",
+    "t": "ⵉⴱⵔⵉⵔ, ⴽⵓⵥⵢⵓⵔ (Kuẓyur)",
+    "pron": "Ibrir",
+    "note": null,
+    "section": "Months:"
+   },
+   {
+    "en": "May",
+    "t": "ⵎⴰⵢⵢⵓ, ⵙⵎⵢⵓⵔ (Semyur)",
+    "pron": "Mayyu",
+    "note": null,
+    "section": "Months:"
+   },
+   {
+    "en": "June",
+    "t": "ⵢⵓⵏⵢⵓ, ⵙⴹⵢⵓⵔ (Seḍyur)",
+    "pron": "Yunyu",
+    "note": null,
+    "section": "Months:"
+   },
+   {
+    "en": "July",
+    "t": "ⵢⵓⵍⵢⵓⵣ, ⵙⴰⵢⵓⵔ (Sayur)",
+    "pron": "Yulyuz",
+    "note": null,
+    "section": "Months:"
+   },
+   {
+    "en": "August",
+    "t": "ⵖⵓⵛⵜ, ⵜⴰⵎⵢⵓⵔ (Tamyur)",
+    "pron": "Ɣuct",
+    "note": null,
+    "section": "Months:"
+   },
+   {
+    "en": "September",
+    "t": "ⵛⵓⵜⴰⵏⴱⵉⵔ, ⵜⵥⴰⵢⵓⵔ (Tẓayur)",
+    "pron": "Cutanbir",
+    "note": null,
+    "section": "Months:"
+   },
+   {
+    "en": "October",
+    "t": "ⴽⵟⵓⴱⵕ, ⵎⵔⴰⵢⵓⵔ (Mrayur)",
+    "pron": "Kṭubṛ",
+    "note": null,
+    "section": "Months:"
+   },
+   {
+    "en": "November",
+    "t": "ⵏⵓⵡⴰⵏⴱⵉⵔ, ⵢⴰⵎⵔⴰⵢⵓⵔ (Yamrayur)",
+    "pron": "Nuwanbir",
+    "note": null,
+    "section": "Months:"
+   },
+   {
+    "en": "December",
+    "t": "ⴷⵓⵊⵏⴰⴱⵉⵔ, ⵎⴳⴳⵢⵓⵔ (Meggyur)",
+    "pron": "Dujnabir",
+    "note": null,
+    "section": "Months:"
+   },
+   {
+    "en": "Summer",
+    "t": "anbdu",
+    "pron": null,
+    "note": null,
+    "section": "Seasons"
+   },
+   {
+    "en": "Autunm",
+    "t": "amwan",
+    "pron": null,
+    "note": null,
+    "section": "Seasons"
+   },
+   {
+    "en": "Winter",
+    "t": "tagrest",
+    "pron": null,
+    "note": null,
+    "section": "Seasons"
+   },
+   {
+    "en": "Spring",
+    "t": "tafsut",
+    "pron": null,
+    "note": null,
+    "section": "Seasons"
+   },
+   {
+    "en": "black",
+    "t": "ⴰⴱⵔⴽⴰⵏ",
+    "pron": "Aberkan, Oghmi",
+    "note": null,
+    "section": "Colors:"
+   },
+   {
+    "en": "white",
+    "t": "ⵓⵎⵍⵉⵍ (Omlil)",
+    "pron": null,
+    "note": null,
+    "section": "Colors:"
+   },
+   {
+    "en": "red",
+    "t": "ⴰⵣⴳⴰⵖ (Aẓgaɣ')",
+    "pron": null,
+    "note": null,
+    "section": "Colors:"
+   },
+   {
+    "en": "blue",
+    "t": "ⴰⵥⵔⵡⴰⵍ (Aẓerwal)",
+    "pron": null,
+    "note": null,
+    "section": "Colors:"
+   },
+   {
+    "en": "yellow",
+    "t": "ⴰⵡⵔⴰⵖ (Awraɣ)",
+    "pron": null,
+    "note": null,
+    "section": "Colors:"
+   },
+   {
+    "en": "green",
+    "t": "ⴰⵣⴳⵣⴰⵡ (Azegzaw)",
+    "pron": null,
+    "note": null,
+    "section": "Colors:"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

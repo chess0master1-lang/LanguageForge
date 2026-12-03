@@ -1,0 +1,508 @@
+{
+ "id": "tg",
+ "name": "Tajik",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "tg",
+ "countries": [
+  {
+   "name": "Tajikistan",
+   "iso2": "TJ",
+   "share": 100,
+   "cldrStatus": "official",
+   "url": "https://en.wikivoyage.org/wiki/Tajikistan",
+   "rev": 5424872,
+   "respect": [
+    "Tajikistan is a fairly conservative society, and women should be fairly modest in public. Headscarves and face-coverings are exceptions and not the norm. For men, shorts will generally attract disapproving stares, even in larger cities like Dushanbe. Although some Tajiks can be extremely friendly, it is not uncommon for people to be equally rude. Tajiks in general are very welcoming to tourists. While you should be wary of scams in the larger cities, do not be alarmed if young people approach you to say hello and practice their English. When speaking to older Tajiks, place your right hand over your heart: this is a sign of respect reserved for older men or women in Tajik society.",
+    "Only men are allowed inside the mosques in Tajikistan. Women usually pray in their homes or at work in private areas; it is expected that Muslim women visiting the country as tourists do the same. However, some mosques in the larger cities have been known to allow female tourist groups to enter to tour the mosque, although prayer still seems to be restricted to men. That being said, women are allowed in some mosques if they're 1) asking a religious question, 2) traveling with a male companion, and 3) visiting outside of the normal prayer times.",
+    "Unlike some of its neighbors in the region, same-sex activity is legal in Tajikistan. However, social attitudes towards LGBTQ+ issues are quite conservative and there are no laws protecting sexual minorities from discrimination or harassment, so LGBTQ+ visitors should exercise caution and avoid public displays or acknowledgements of their non-hetero lifestyles. It is common for Tajik men to walk hand-in-hand or with arms draped around each other's shoulders, but that is not seen as anything sexual.",
+    "Tajiks are very offended if you compare their country with neighboring Afghanistan. They admit that they are culturally and historically close, but consider their country, unlike Afghanistan, \"more civilized and modern\", as well as \"several times safer\".",
+    "Many Tajiks have a favorable view of Russia and Russians, since almost every Tajik family has at least one relative who has been or is in Russia for work or study. Tajikistan also has a fair share of Russians living in it (especially in Dushanbe). Opinions regarding Russia and the situation in Ukraine vary between Tajiks, but it's best to avoid those conversations."
+   ],
+   "talk": [
+    "The national and official language of the country is Tajik, which is one of several dialects of Persian. It is written using the Cyrillic script, which was introduced to the country by the Soviets in the 1930s. Speakers of Dari (Afghan Persian) or Farsi (Iranian Persian) should have no problems with getting around. Tajiks are very fond and proud of their language; therefore, learning a few words of Tajik will most certainly endear you to the locals.",
+    "Russian is the main language of inter-ethnic communication and is held in high regard; Russian is a compulsory subject in Tajik schools, and is widely used in avenues such as government and commerce. Families of former Soviet officials or descendants of immigrants from Russia might have Russian as their primary language, even if they identify as Tajik culturally.",
+    "Uzbek is spoken in the northern parts of the country.",
+    "Although younger, well-educated Tajiks and those working in the service industry know enough English to have a basic conversation, very little of it is spoken, even in Dushanbe. Some knowledge of Tajik, Russian, or both is therefore essential for the independent traveler."
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Tajik phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Tajik_phrasebook",
+  "rev": 5051698,
+  "pronunciation": [
+   "The modern Tajik alphabet was designed by the Soviets and is a modified version of the Russian alphabet. Travellers already familiar with Russian (or with other Cyrillic alphabets) will recognize most of the characters. Tajiks living in Afghanistan and in western China do not use the Cyrillic alphabet, and instead continue to use the Perso-Arabic script.",
+   "The Tajik alphabet is generally phonetic, so what you see written is what you pronounce. To make diphthongs with vowels, simply attach the letter Й to the end of the vowel and it will raise it (e.g. the ой in пойафзол is pronounced like in the English word \"boy\"). The most common exception to the 'what you see is what you say' rule is when you attach the plural marker (Ҳо) to a word ending with a consonant. When that happens, the \"h\" sound is not pronounced (so Тухмҳо \"eggs\" would be pronounced Tukhmo, and not Tukhmho).",
+   "Tajik is, for the most part, an end-stressed language. Most words will have their stress on the final syllable of the root word (i.e. before you add any markers or endings)."
+  ],
+  "register": [],
+  "phrases": [
+   {
+    "en": "OPEN",
+    "t": "кушода",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "CLOSED",
+    "t": "пӯшида",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "ENTRANCE",
+    "t": "дохл",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "EXIT",
+    "t": "харч/баромадгоҳ",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "PUSH",
+    "t": "от себя",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "PULL",
+    "t": "на себя",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "TOILET",
+    "t": "ҳочатхона",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "MEN",
+    "t": "мардон",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "WOMEN",
+    "t": "занон/заъифон",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "FORBIDDEN",
+    "t": "манъ аст",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "ассалому алейкум",
+    "pron": "asah-lomu ah-lay-koom",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "салом, ассалом",
+    "pron": "sah-lohm / a-sah-lohm",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "Шумо чи хел?, чи хел Шумо?",
+    "pron": "shoo-moh-chee-khel / chee-khel-shoo-moh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Fine, Well.",
+    "t": "Нағз, Соз (sohz),",
+    "pron": "naghz",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Fine, thank you.",
+    "t": "Нағз, рахмат",
+    "pron": "naghz, rah-mat",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "Номатон чист?, Номи Шумо чист?, Номи Шумо аст?",
+    "pron": "No-ma-ton chist? / No-mi shoo-mo chist? / No-mi shoo-mo ast?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "My name is ______.",
+    "t": "Номи ман ______ (аст).",
+    "pron": "No-mi man _____ (ast) .",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Nice to meet you.",
+    "t": "Аз вохуриамон шод ҳастам.",
+    "pron": "Az vo-khu-ri-amon shod has-tam",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please.",
+    "t": "Лутфан, Илтимос",
+    "pron": "Loot-fan/Il-ti-mos",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you.",
+    "t": "Рахмат",
+    "pron": "rah-mat",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "You're welcome.",
+    "t": "Саломат бошед",
+    "pron": "Salomat boshed",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes.",
+    "t": "Ҳа (informal), Бале (formal)",
+    "pron": "Ha / ba-le",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No.",
+    "t": "Не",
+    "pron": "Ne",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Meбaxшeд",
+    "pron": "mebakhshed",
+    "note": "getting attention",
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Meбaxшeд",
+    "pron": "mebakhshed",
+    "note": "begging pardon",
+    "section": "Basics"
+   },
+   {
+    "en": "I'm sorry.",
+    "t": "Мебахшед",
+    "pron": "mebakhshed",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "Хайр. pronounced like the English word 'hire' but with a KH sound at the beginning",
+    "pron": "khayr",
+    "note": "informal, colloquial",
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "Сихату саломат боши",
+    "pron": "Sikhatu salomat boshi",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I can't speak Russian [well].",
+    "t": "Ман русӣ [хуб] намедонам",
+    "pron": "Man rus-si [khub] na-me-do-nam",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak English?",
+    "t": "Шумо англиси гап мезанед?",
+    "pron": "Shumo ang-li-si gap me-za-nad",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Is there someone here who speaks English?",
+    "t": "Оё касе дар инчо англиси гап мезанад?",
+    "pron": "Oyo kase dar injo anglisi gap mezanad?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Help!",
+    "t": "Ёри диҳед!",
+    "pron": "Yori dihed!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Look out!",
+    "t": "Эҳтиёт шавед!",
+    "pron": "Eh-ti-yot shaved!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning.",
+    "t": "Субҳ ба xaйр.",
+    "pron": "Soobh-ba-khayr",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good evening.",
+    "t": "шаб ба хайр",
+    "pron": "Shab-ba-khayr",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night.",
+    "t": "шаб ба хайр",
+    "pron": "Shab-ba-khayr",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night",
+    "t": "Хоби ширин/Шаби хуш.",
+    "pron": "Khobi shirin/Shabi khoosh",
+    "note": "to sleep",
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand.",
+    "t": "Ман немефаҳмам, ман нафаҳмидостам",
+    "pron": "Man na-me-fah-mam / Man na-fah-mi-dos-tam",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where is the toilet?",
+    "t": "Ҳочатхона кани?",
+    "pron": "Ho-jat-kho-na kani?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "black",
+    "t": "сиёҳ",
+    "pron": "see-yoh",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "white",
+    "t": "сафед",
+    "pron": "sah-fed",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "gray",
+    "t": "хокистарранг",
+    "pron": "kho-kee-star-rang",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "red",
+    "t": "сурх",
+    "pron": "soorkh",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "blue",
+    "t": "кабуд",
+    "pron": "ka-bood",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "yellow",
+    "t": "зард",
+    "pron": "zard",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "green",
+    "t": "сабз",
+    "pron": "sah-bz",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "orange",
+    "t": "норанҷӣ",
+    "pron": "no-ran-jee",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "purple",
+    "t": "бунафш",
+    "pron": "boo-nafsh",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "pink",
+    "t": "гулобӣ",
+    "pron": "goo-loh-bee",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "brown",
+    "t": "қаҳваранг",
+    "pron": "qah-vah-rang",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "money",
+    "t": "пул",
+    "pron": "pul",
+    "note": null,
+    "section": "Money/Shopping"
+   },
+   {
+    "en": "Tajik somoni",
+    "t": "сомонӣ",
+    "pron": "somoni",
+    "note": "national currency",
+    "section": "Money/Shopping"
+   },
+   {
+    "en": "Water",
+    "t": "об",
+    "pron": "ob",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Milk",
+    "t": "молоко, шир",
+    "pron": "mo-lo-ko / shir",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Yogurt",
+    "t": "йогурт",
+    "pron": "yo-gurt",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Honey",
+    "t": "асал",
+    "pron": "a-sal",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Fruit",
+    "t": "мева",
+    "pron": "me-va",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Apple",
+    "t": "себ",
+    "pron": "seb",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Grapes",
+    "t": "ангур",
+    "pron": "ang-oor",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Watermelon",
+    "t": "тарбуз",
+    "pron": "tar-booz",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Bread",
+    "t": "нон",
+    "pron": "non",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Sliced Bread",
+    "t": "хлеб",
+    "pron": "klep",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Fish",
+    "t": "моҳӣ",
+    "pron": "mo-hi",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Meat",
+    "t": "гӯшт",
+    "pron": "gusht",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Beef",
+    "t": "гӯшти гов (literally \"meat of the cow\")",
+    "pron": "gusht-i-gov",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Vegetables",
+    "t": "сабзавот",
+    "pron": "sabz-a-vot",
+    "note": null,
+    "section": "Eating"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

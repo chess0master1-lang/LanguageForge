@@ -1,0 +1,2545 @@
+{
+ "id": "rw",
+ "name": "Kinyarwanda",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "rw",
+ "countries": [
+  {
+   "name": "Rwanda",
+   "iso2": "RW",
+   "share": 77,
+   "cldrStatus": "official",
+   "url": "https://en.wikivoyage.org/wiki/Rwanda",
+   "rev": 5427841,
+   "respect": [
+    "Rwanda is a very conservative society, and most people dress modestly, especially women. Wearing shorts or tight skirts and skimpy tops is likely to get you stared at twice as much as normal.",
+    "It is unusual for a couple to make public displays of affection, even though many men walk hand in hand with male friends. Also, Rwandans will generally never eat or drink in public, apart from restaurants. Rwandan women are rarely seen smoking in public or out in bars unaccompanied.",
+    "Although there is no smoking ban in most public places like bars and restaurants, generally it's not encouraged. Sometimes people may complain of being disturbed with people's smoking.",
+    "Rwandans are very private, reserved people and loud public confrontations (shouting matches) or obvious displays of emotion (such as crying) are also frowned upon. If you feel you are being overcharged by a trader, quietly persisting with the negotiation (or your complaint!) is likely to produce results much faster than an angry outburst.",
+    "It is also impolite to make eye contact with an elder.",
+    "Rwanda is still recovering from a civil war and genocide in which over 800,000 people, perhaps a million, mostly Tutsi, were killed. Many Rwandans lost relatives and friends. Remember to be sensitive to this sad fact when dealing with Rwandans. Most people today are trying to forget the tribal divisions and would rather be referred to as Rwandans than Hutu or Tutsi. It is considered impolite to ask someone about their ethnic origin. There is not much political discourse in Rwanda, unlike in many neighbouring countries such as Uganda and Kenya where people talk freely about the government and political issues, people in Rwanda will be uncomfortable if asked about their views or even if seated at a table where national politics is discussed."
+   ],
+   "talk": [
+    "Kinyarwanda is an official language and the main spoken language in Rwanda. It is also spoken in the east of the Democratic Republic of the Congo and in southern Uganda. Kinyarwanda is a tonal language of the Bantu language family, closely related to Kirundi spoken in the neighboring country Burundi and much more distantly related to other Bantu languages such as Swahili.",
+    "In addition to Kinyarwanda, Rwanda's three other official languages are English, French, and Swahili. While French was the former language of administration under Belgian colonial rule, since the civil war the Rwandan government has moved away from the Francophone sphere of influence and switched the primary language of education to English in 2008. As a result of this, older people who were educated in Rwanda tend to have some knowledge of French, while the younger generation will have better knowledge of English. Complicating this is the large number of returned refugees who were educated in neighboring countries. Those educated in nearby Anglophone countries (Uganda, Tanzania, Kenya) tend to know English while those educated in the Democratic Republic of the Congo or Burundi will know French. Swahili was made an additional official language in 2015 and a required subject in the school curriculum as a result of its membership within the East African Community. Swahili is also widely spoken among traders and returned refugees from Kenya, Tanzania, and the Democratic Republic of the Congo."
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Kinyarwanda phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Kinyarwanda_phrasebook",
+  "rev": 5091988,
+  "pronunciation": [
+   "a",
+   "like in father. (: a)",
+   "e",
+   "like in set. (: ɛ)",
+   "i",
+   "like in see. (: i)",
+   "o",
+   "like in boat. (: o)",
+   "u",
+   "like in food. (: u)",
+   "b",
+   "like in boy. (: b)",
+   "c",
+   "like in chalk. (: tʃ)",
+   "d",
+   "like in do. (: d̪)",
+   "f",
+   "like in foot. (: f)",
+   "g",
+   "like in go. (before \"a\", \"o\", \"u\";: g), like sabotage (before \"e\" and \"i\";: ʒ)",
+   "h",
+   "like in hi. (: h)",
+   "j",
+   "like in second pronunciation of g.",
+   "k",
+   "like in skit. (: k)",
+   "l",
+   "like in lion. (: l)",
+   "m",
+   "like in mother. (: m)",
+   "n",
+   "like in nose. (: n)",
+   "p",
+   "like in pawpaw. (: p)",
+   "r",
+   "like in rain. (: r)",
+   "s",
+   "like in sun. (: s)",
+   "t",
+   "like in television. (: t)",
+   "v",
+   "like in vision. (: v)",
+   "w",
+   "like in way. (: w)",
+   "y",
+   "like in yellow. (: y)",
+   "z",
+   "like in zebra. (: z)",
+   "ts",
+   "like in quits (: ts)",
+   "nz",
+   "like in enzymes (: nz)",
+   "by",
+   "like in byuns",
+   "rw",
+   "like in Rwanda (: roo)",
+   "nt",
+   "like in investment (: nt)",
+   "mw",
+   "like in farmwork",
+   "tw",
+   "like in twice",
+   "bw",
+   "like in subwoofer (: bw)",
+   "nk",
+   "like in link (: nk)",
+   "nj",
+   "like in enjoy (:nj)",
+   "mp",
+   "like in empower (: mp)",
+   "ns",
+   "like in insane (: ns)",
+   "sw",
+   "like in swear (: sw)"
+  ],
+  "register": [],
+  "phrases": [
+   {
+    "en": "OPEN",
+    "t": "Harafunguye",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "CLOSED",
+    "t": "Harafunze",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "ENTRANCE",
+    "t": "Aho kwinjirira",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "EXIT",
+    "t": "Aho Gusohokera",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "PUSH",
+    "t": "Sunika",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "PULL",
+    "t": "Kurura",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "TOILET",
+    "t": "Ubwiherero",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "MEN",
+    "t": "Abagabo",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "WOMEN",
+    "t": "Abagore",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "FORBIDDEN",
+    "t": "Birabujijwe",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "Muraho. as neutral greeting without depending on time. Mwaramutse. (in the day) / Mwiriwe. (at night)",
+    "pron": "mu-r-ahoh / mu-ara-mutseh / mu-iri-ueh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "Amakuru?",
+    "pron": "Ama-ku-ruh ?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Fine, thank you.",
+    "t": "Ni meza, murakoze. (Ni me-izah, mu-ra-kozeh.)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "Witwa nde?",
+    "pron": "Wi-tuah ndeh?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "My name is ______.",
+    "t": "Nitwa______.",
+    "pron": "Ni-tua _____ .",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Nice to meet you.",
+    "t": "Nishimiye guhura nawe.",
+    "pron": "Nish-imiyeh gu-hur-ah na-weh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please.",
+    "t": "Ihangane.",
+    "pron": "I-hang-aneh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you.",
+    "t": "Murakoze.",
+    "pron": "Mu-ra-kozeh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "You're welcome.",
+    "t": "Muhawe ikaze.",
+    "pron": "Mu-ha-weh i-kazeh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes.",
+    "t": "Yego. (Y-ei-goh)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No.",
+    "t": "Oya.",
+    "pron": "O-yah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Nyihanganira.",
+    "pron": "Nyi-hanga-nirah",
+    "note": "getting attention",
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Mbabarira.",
+    "pron": "Mba-ba-rirah",
+    "note": "begging pardon",
+    "section": "Basics"
+   },
+   {
+    "en": "I'm sorry.",
+    "t": "Mbabarira.",
+    "pron": "Mba-ba-rirah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "Urabeho. (U-ra-beh-oh)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I can't speak name of language [well].",
+    "t": "Ntago mvuga izina ry'ururimi [neza ].",
+    "pron": "nta-go mvu-gah i-zi-nah ria-uru-rimi [ne-iza ]",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak English?",
+    "t": "Uvuga icyongereza?",
+    "pron": "u-vu-gah i-ki-onge-re-zah?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Is there someone here who speaks English?",
+    "t": "Haba hari umuntu uvuga icyongereza hano?",
+    "pron": "Ha-ba ha-ari u-mu-ntuh u-vu-gah i-ki-onge-re-zah hano?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Help!",
+    "t": "Ubufasha!",
+    "pron": "U-bu-fash-ah!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Look out!",
+    "t": "Reba neza!",
+    "pron": "Re-bah ne-izah!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning.",
+    "t": "Mwaramutse.",
+    "pron": "mu-ara-mutseh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good evening.",
+    "t": "Mwiriwe.",
+    "pron": "Mu-iri-ueh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night.",
+    "t": "Ijoro ryiza.",
+    "pron": "I-jo-roh ri-izah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night",
+    "t": "Muramuke. (Mu-ra-muk-eh)",
+    "pron": null,
+    "note": "to sleep",
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand.",
+    "t": "Ntago mbyumva.",
+    "pron": "Nta-goh mbi-um-vah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where is the toilet?",
+    "t": "Ubwiherero buri he?",
+    "pron": "u-bu-ih-ere-ro bu-ri hee?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "head",
+    "t": "umutwe",
+    "pron": "u-muh-tue",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "face",
+    "t": "isura",
+    "pron": "ee-suh-rah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "eyes",
+    "t": "amaso",
+    "pron": "a-mah-so",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "ears",
+    "t": "amatwi",
+    "pron": "ah-mah-tui",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "nose",
+    "t": "izuru",
+    "pron": "ee-zuh-ruh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "throat",
+    "t": "umuhogo",
+    "pron": "oo-moo-hau-go",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "chin",
+    "t": "akananwa",
+    "pron": "ah-kan-anua",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "neck",
+    "t": "ijosi",
+    "pron": "ee-jau-see",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "shoulders",
+    "t": "intugu",
+    "pron": "ee-noo-goo",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "chest",
+    "t": "agatuza",
+    "pron": "ah-gah-too-zah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "waist",
+    "t": "ikimero",
+    "pron": "ee-kee-mei-roh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "arms",
+    "t": "amaboko",
+    "pron": "ah-mah-bo-koh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "fingers",
+    "t": "intoki",
+    "pron": "een-tokee",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "hands",
+    "t": "ibiganza",
+    "pron": "ee-bee-gahn-za",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "elbow",
+    "t": "inkokora",
+    "pron": "in-koh-ko-rah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "buttocks",
+    "t": "ikibuno",
+    "pron": "ee-kee-bun-oh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "thigh",
+    "t": "ikwisi",
+    "pron": "ee-kuee-see",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "knee",
+    "t": "ivi",
+    "pron": "ee-v-ee",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "legs",
+    "t": "ukuguru",
+    "pron": "oo-kooh-gooh-rooh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "foot",
+    "t": "ikirenge",
+    "pron": "ee-kee-reing-eh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Leave me alone.",
+    "t": "Ndeka njyenyine.",
+    "pron": "nd-.ekah n-jye-n-yin-eh",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Don't touch me!",
+    "t": "Ntunkoreho!",
+    "pron": "nt-uh-n-kor-ei-hau !",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'll call the police.",
+    "t": "Ndahamagara polisi.",
+    "pron": "Nda-ham-ag-arah po-li-s.",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Police!",
+    "t": "Polisi!",
+    "pron": "Po-li-s!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Stop! Thief!",
+    "t": "Reka! Umujura!",
+    "pron": "ra-ika! u-mu-jurah!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need your help.",
+    "t": "Ndashaka ubufasha bwawe.",
+    "pron": "Nd-ash-aka u-bufash-ah bu-awe.",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "It's an emergency.",
+    "t": "Birihutirwa.",
+    "pron": "Bi-ri-huti-rua.",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm lost.",
+    "t": "Nabuze.",
+    "pron": "Na-bu-zeh.",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my bag.",
+    "t": "Nabuze igikapu cyanjye.",
+    "pron": "Na-buz-eh i-ki-kapu ki-an-jye.",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my wallet.",
+    "t": "Nabuze ikofi yanjye.",
+    "pron": "Na-buz-.h i-kof-i ian-jye",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm sick.",
+    "t": "Ndarwaye.",
+    "pron": "Ndi-arua-ye.",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I've been injured.",
+    "t": "Navunitse.",
+    "pron": "Ni-avu-nitseh.",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need a doctor.",
+    "t": "Nkeneye muganga.",
+    "pron": "nk-ene-yie mu-ga-ngah.",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Can I use your phone?",
+    "t": "Nakoresha telefone yawe?",
+    "pron": "Na-kor-eish-a tele-fon-e ya-ue?",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "0",
+    "t": "Zeru",
+    "pron": "zairruh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1",
+    "t": "Rimwe",
+    "pron": "rimueh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2",
+    "t": "Kabiri",
+    "pron": "kahbirri",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "3",
+    "t": "Gatatu",
+    "pron": "Ga-tatuh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "4",
+    "t": "Kane",
+    "pron": "Kahnei",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "5",
+    "t": "Gatanu",
+    "pron": "Gatanuh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "6",
+    "t": "Gatandatu",
+    "pron": "Gatandahtuh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "7",
+    "t": "Karindwi",
+    "pron": "carrinduih",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "8",
+    "t": "Umunani",
+    "pron": "umunahnih",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "9",
+    "t": "Icyenda",
+    "pron": "iciendah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10",
+    "t": "Icumi",
+    "pron": "Icuumih",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "11",
+    "t": "Cumi na rimwe (cuumih nah rimue)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "12",
+    "t": "Cumi na kabiri",
+    "pron": "cuumih nah kahbirri",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "13",
+    "t": "Cumi na gatatu (cuumih nah ga-tatuh)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "14",
+    "t": "Cumi na kane (Cuumih nah kahnei)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "15",
+    "t": "Cumi na gatanu",
+    "pron": "Cuumih nah gatanuh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "16",
+    "t": "Cumi na gatandatu",
+    "pron": "Cuumih nah gatandahtuh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "17",
+    "t": "Cumi na karindwi",
+    "pron": "Cuumih nah carrinduih",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "18",
+    "t": "Cumi n'umunani (Cuumih nuhmunanih",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "19",
+    "t": "Cumi n'icyenda ndah",
+    "pron": "Cuumih nici",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "20",
+    "t": "Makumyabiri(maccumiabirih)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "21",
+    "t": "Makumyabiri na rimwe",
+    "pron": "maccumiabirih nah rimu",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "22",
+    "t": "Makumyabiri na kabiri",
+    "pron": "maccumiabirih nah kahbirri",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "23",
+    "t": "Makumyabiri na gatatu",
+    "pron": "maccumiabirih nah ga-tatuh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "30",
+    "t": "Mirongo itatu",
+    "pron": "Mill-ong-o itahtuh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "40",
+    "t": "Mirongo ine",
+    "pron": "Mill-ong-o ineih",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "50",
+    "t": "Mirongo itanu (Mill-ong-o itanuh)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "60",
+    "t": "Mirongo itandatu",
+    "pron": "Mill-ong-o itandahtuh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "70",
+    "t": "Mirongo irindwi",
+    "pron": "Mill-ong-o irrinduih",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "80",
+    "t": "Mirongo inani",
+    "pron": "Mill-ong-o inanih",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "90",
+    "t": "Mirongo icyenda (Mill-ong-o iciendah)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100",
+    "t": "Ijana",
+    "pron": "Ijanah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "200",
+    "t": "Maganabiri",
+    "pron": "maganah birih",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "300",
+    "t": "Maganatatu",
+    "pron": "maganah atatuh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000",
+    "t": "Igihumbi (Igihuumbih)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2,000",
+    "t": "Ibihumbi bibiri",
+    "pron": "Ibihuumbih bibiriih",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000",
+    "t": "Miliyoni",
+    "pron": "millionih",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000,000",
+    "t": "Miliyari",
+    "pron": "millih-yarih",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "number",
+    "t": "Nimero _____",
+    "pron": "ni-merr-oh_____",
+    "note": "train, bus, etc.",
+    "section": "Numbers"
+   },
+   {
+    "en": "half",
+    "t": "Igice",
+    "pron": "Igicce",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "less",
+    "t": "bike",
+    "pron": "bicyeh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "more",
+    "t": "byinshi",
+    "pron": "biinshih",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "now",
+    "t": "Nonaha",
+    "pron": "nonahah",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "later",
+    "t": "Nyuma",
+    "pron": "nyumah",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "before",
+    "t": "mbere (mbereh)",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "morning",
+    "t": "mu gitondo",
+    "pron": "muh git-on-doh",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "afternoon",
+    "t": "Ku gicamunsi",
+    "pron": "kuh gicamunsih",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "evening",
+    "t": "Ni mugoroba (nih mugorobah)",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "night",
+    "t": "Ninjoro",
+    "pron": "nindjoroh",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "one o'clock AM",
+    "t": "Saa Saba z'amanywa",
+    "pron": "saah sabah zamanyuah",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock AM",
+    "t": "Saa Munani z'amanywa",
+    "pron": "Saah munanih zamanyuah",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "noon",
+    "t": "Saa Sita z'igicamunsi",
+    "pron": "Saah Sitah zigichamunsih",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "one o'clock PM",
+    "t": "Saa Saba z'umugoroba",
+    "pron": "Saah Saba zumugorohbah",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock PM",
+    "t": "Saa Munani z'umugoroba (Saah Munanih zumugorohbah)",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "midnight",
+    "t": "Saa Sita z'ijoro",
+    "pron": "Saah Sita zijohroh",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "_____ minute",
+    "t": "_____(Singular:umunota), (plural: Iminota).",
+    "pron": "Singular: Umunohtah, Plural: Iminohtah",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ hour",
+    "t": "_____(Singular: isaha), (Plural: amasaha). (Singular: isaahah, plural: amasaahah)",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ day",
+    "t": "_____(Singular: Umunsi),. (Singular: umunsiih, Plural: iminsiih)",
+    "pron": "Plural: Iminsi",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ week",
+    "t": "_____(Singular: Icyumweru), (Plural: Ibyumweru). (Singular: ikiumueru, Plural:ibiyumueru )",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ month",
+    "t": "_____(Singular: Ukwezi), (Plural: amezi). (Singular: ukuezih, Plural:amezih )",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ year",
+    "t": "_____(Singular: Umwaka), (Plural: Imyaka). (Singular: umuakah, Plural:imiakah )",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "today",
+    "t": "Uyu munsi",
+    "pron": "uyuh munsiih",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "yesterday",
+    "t": "Ejo hashize",
+    "pron": "ejoh hashizeh",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "tomorrow",
+    "t": "Ejo hazaza",
+    "pron": "ejoh hazazah",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "this week",
+    "t": "Iki cyumweru",
+    "pron": "icyi cyumueru",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "last week",
+    "t": "Icyumweru gishize (ikiumueru gishizeh)",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "next week",
+    "t": "Icyumweru gitaha",
+    "pron": "ikiumueru gitahah",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Sunday",
+    "t": "Ku Cyumweru",
+    "pron": "kuu kiumueru",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Monday",
+    "t": "Kuwa Mbere",
+    "pron": "Kuwah mbereh",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Tuesday",
+    "t": "Kuwa Kabiri",
+    "pron": "Kuwah Kahbirri",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Wednesday",
+    "t": "Kuwa Gatatu",
+    "pron": "Kuwah Ga-tatuh",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Thursday",
+    "t": "Kuwa Kane",
+    "pron": "Kuwah Kahnei",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Friday",
+    "t": "Kuwa Gatanu",
+    "pron": "Kuwah Gatanuh",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Saturday",
+    "t": "Kuwa Gatandatu",
+    "pron": "Kuwah Gatandahtuh",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "January",
+    "t": "Mutarama",
+    "pron": "Mutaraamah",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "February",
+    "t": "Gashyantare",
+    "pron": "Gashyiantahrei",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "March",
+    "t": "Werurwe",
+    "pron": "Wuerurue",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "April",
+    "t": "Mata",
+    "pron": "matah",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "May",
+    "t": "Gicurasi",
+    "pron": "Gicuurasih",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "June",
+    "t": "Kamena",
+    "pron": "kameenah",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "July",
+    "t": "Nyakanga",
+    "pron": "Nyiakangah",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "August",
+    "t": "Kanama",
+    "pron": "Kahnamah",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "September",
+    "t": "Nzeri",
+    "pron": "Nzerih",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "October",
+    "t": "Ukwakira",
+    "pron": "Ukuacyirah",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "November",
+    "t": "Ugushyingo",
+    "pron": "Ugushyingoh",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "December",
+    "t": "Ukuboza",
+    "pron": "Ukubozah",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "black",
+    "t": "umukara",
+    "pron": "umuhkarah",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "white",
+    "t": "umweru",
+    "pron": "umueru",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "red",
+    "t": "umutuku",
+    "pron": "umutukuh",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "blue",
+    "t": "ubururu",
+    "pron": "ubururuh",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "yellow",
+    "t": "umuhondo",
+    "pron": "umuhondoh",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "green",
+    "t": "icyatsi (ikiatsih)",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "How much is a ticket to _____?",
+    "t": "Itike igura angahe yerekeza_____? (itiikeh iguhrah angaaheh yeirekiezah _______?)",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "One ticket to _____, please.",
+    "t": "Nyihanganira. Itike imwe yerekeza_____ (nyihanganirah. itiikeh imue yierekeizah ______)",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where does this bus go?",
+    "t": "Ni hehe iyi bisi yerekeza? (Nii heiheh iyii bisi yeirekeizah?)",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where is the bus to _____?",
+    "t": "Iyi bisi irerekeza _____? (iiyih bisi ireireikiezah ______?)",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Does this bus stop in _____?",
+    "t": "Iyi bisi yaba irahagarara mu_____? (iiyih bisi yahba irahagarahrah mu _____?)",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "When does the bus for _____ leave?",
+    "t": "Ni ryari bisi yerekeza _____ irahaguruka? (nii riari bisi yiereikiezah _____ irahaguruhkah?)",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "When will this bus arrive in _____?",
+    "t": "Ni ryari iyi bisi iragera mu _____? (nii riari iiyih bisi irahgierah mu ______?)",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "How do I get to _____?",
+    "t": "Ni gute nagera ku _____?(nii guuteh nagierah kuu _____?)",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the bus station?",
+    "t": "...cyapa cya bisi? (kiapah kia bisi?)",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the airport?",
+    "t": "...ikibuga cy'indege? (ikiibugah kia-indeigie?)",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...downtown?",
+    "t": "...gare y'imodoka? (gahre yiimodokah?)",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the youth hostel?",
+    "t": "...amacumbi y'urubyiruko? (amacuumbih yuruhbiyirukoh?)",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the _____ hotel?",
+    "t": "...muri _____hoteli? (muhrii________houteilih?)",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the American/Canadian/Australian/British consulate?",
+    "t": "...konsira wa America/ Canada/ Ositarariya/ Ubwongereza? (... con-see-rah uah America/ Canada/ u-buoh-ngerezah)",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Where are there a lot of...",
+    "t": "Ni hehe hari...(Nee heihei haree...)",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...hotels?",
+    "t": "...amahoteli(...a-mahou-telee)",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...restaurants?",
+    "t": "...amaresitola?(...amareisitoulah)",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...bars?",
+    "t": "...utubari?(...oo-too-bar-ee)",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...sites to see?",
+    "t": "...ahantu nyaburanga ho gusura?(...aha-noo nyaboo-ran-gah ho goo-soo-rah?)",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Can you show me on the map?",
+    "t": "Wanyereka ku ikarita?(wanyiereikah koo ee-karee-tah)",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "street",
+    "t": "umuhanda(oo-moohan-dah)",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn left.",
+    "t": "Kata ibumoso.(kah-tah ee-boo-mo-so.)",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn right.",
+    "t": "Kata iburyo(kah-tah ee-boo-rio)",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "left",
+    "t": "ibumoso(ee-boo-mo-so)",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "right",
+    "t": "iburyo(ee-boo-rio)",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "straight ahead",
+    "t": "komeza imbere(koh-mei-zah ee-mbe-reih)",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "towards the _____",
+    "t": "werekeza _____(we-re-kei-zah)",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "past the _____",
+    "t": "inyuma ya ____(een-yoo-mah yah)",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "before the _____",
+    "t": "imbere ya ____(ee-mbe-reih yah)",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Watch for the _____.",
+    "t": "Shakisha _____.(sh-ah-kee-sh-ah)",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "intersection",
+    "t": "mu ihuriro(moo ee-hoo-ree-roh)",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "north",
+    "t": "amajyaruguru(a-mah-jia-roo-goo-rooh)",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "south",
+    "t": "amajyepfo(a-mah-jie-fo)",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "east",
+    "t": "iburasirazuba(ee-boora-see-rah-zoo-bah)",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "west",
+    "t": "iburengerazuba(ee-boo-reinge-rah-zoo-bah)",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "uphill",
+    "t": "mu mpinga y'umusozi(moo mee-ngah yoo moo-so-zee)",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "downhill",
+    "t": "mu manga y'umusozi(moo ma-nga yoo moo-so-zee)",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Taxi!",
+    "t": "Taxi!(Tah-xi!)",
+    "pron": null,
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me to _____, please.",
+    "t": "Ihangane, unjyane ku _____(ee-hang-an-eh, oo-njyah-neh koo _______)",
+    "pron": null,
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "How much does it cost to get to _____?",
+    "t": "Ni angahe kugera _____?(Nee an-gah-e koogeirah _______?)",
+    "pron": null,
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me there, please.",
+    "t": "Ihangane, unjyaneyo.(ee-hang-an-eh, oo-njyah-neh-yo.)",
+    "pron": null,
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Do you have any rooms available?",
+    "t": "Haba hari ibyumba bihari?(ha-bah ha-ree eebiyoombah beeharee?)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "How much is a room for one person/two people?",
+    "t": "Ni angahe icyumba cy'umuntu umwe cyangwa abantu babiri?(Nee ang-aheh ee-kiu-mbah kiu-moonoo oomue kiangua abah-noo ba-bee-ree?)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Does the room come with...",
+    "t": "Icyumba kiba kirimo...(ee-kiu-mbah keebah kee-ree-mo...)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bedsheets?",
+    "t": "...amashuka?(...a-mah-sh-ook-ah?)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a bathroom?",
+    "t": "...ubwogero?(...oo-buo-ge-roh)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a telephone?",
+    "t": "...telefone(...tele-pho-ne)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a TV?",
+    "t": "...televiziyo(...tele-vee-zee-yoh)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "May I see the room first?",
+    "t": "Mwabanza mukanyereka icyumba mbere?(mua-ban-zah moo-kan-yereikah ee-kiu-mbah mbei-reh?)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have anything quieter?",
+    "t": "Mwaba mufite ikintu gituje kurushaho?(Mu-aba moo-fee-teh eekeenoo gee-too-je koo-roo-sh-ahoh?)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bigger?",
+    "t": "...kinini kurushaho?(...kee-nee-nee koo-roo-sh-ahoh?)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cleaner?",
+    "t": "...gisukuye kurushaho?(...gee-soo-koo-yeh koo-roo-sh-ahoh)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cheaper?",
+    "t": "...gihendutse kurushaho?(...gee-hen-doo-se koo-roo-sh-ahoh)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "Nibyo, Ndagifata.(Nee-bioh, n-dah-gee-fat-ah.)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I will stay for _____ night(s).",
+    "t": "Ndahaba amajoro _____.(n-da-habah a-ma-jor-oh)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you suggest another hotel?",
+    "t": "Wandangira indi hoteli?(ua-n-dan-gee-rah ee-nd-ee hau-tei-lee?)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Is breakfast/supper included?",
+    "t": "Haba harimo ifunguro rya mu gitondo / ifunguro rya ni mugoroba?(Ha-bah ha-ree-moh ee-foo-ngoo-roh ria moo gee-ton-doh/ eefoo-ngoo-roh ria nee moo-gor-ob-ah?)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "What time is breakfast/supper?",
+    "t": "Ni ryari ifunguro rya mu gitondo/ ifunguro rya ni mugoroba riboneka?(nee ria-ree eefoo-ngoo-roh ria moo gee-ton-doh/ eefoo-ngoo-roh ria nee moo-gor-ob-ah ree-bonei-kah?)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Please clean my room.",
+    "t": "Ihangane unsukurire icyumba.(ee-hang-an-eh oo-nsoo-koo-ree-re ee-kiu-mb-ah.)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you wake me at _____?",
+    "t": "Waza kunkangura saa ____?(uazah koo-nka-ngoo-rah saa______?)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I want to check out.",
+    "t": "Ndashaka kwibaruza ntaha.(n-dah-sh-akah kui-ba-roo-zah n-ta-hah.)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you accept American/Australian/Canadian dollars?",
+    "t": "Mwakira amadollari ya Amerika/ Ositirariya/ Kanada?(mua-kee-rah a-ma-dola-ree ya America/ O-see-ta-ra-ree-yah/ Canada?)",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept British pounds?",
+    "t": "Mwakira amapoundi y'abongereza?(mua-kee-rah a-ma-pau-ndee ya-bon-ge-rei-zah?)",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept euros?",
+    "t": "Mwakira amayero?(mua-kee-rah ama-ie-roh?)",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept credit cards?",
+    "t": "Mwakira ikarita ya banki?(mua-kee-rah ee-ka-ree-tah ya ban-kee?)",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change money for me?",
+    "t": "Mwamvunjira amafaranga?(mua-m-voon-jee-rah a-mafa-ran-gah?)",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get money changed?",
+    "t": "Ni hehe navunjisha amafaranga?(Nee hei-he na-voon-jee-sh-ah a-mafa-ran-gah?)",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "What is the exchange rate?",
+    "t": "Ivunjisha rihagaze gute?(ee-voon-jee-sh-ah ree-hag-azeh goo-te?)",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where is an automatic teller machine (ATM)?",
+    "t": "Ni hehe nabona icyuma cya banki?(Nee hei-he na-bon-ah ee-ki-oomah kia ban-kee?)",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "A table for one person/two people, please.",
+    "t": "Ihangane, Ameza y'umuntu umwe/ abantu babiri(ee-hang-an-eh, a-mei-zah yoo-moo-noo oo-mue/ a-ba-noo ba-bee-ree)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look at the menu, please?",
+    "t": "Nareba kuri menu, Ihangane?(na-rei-bah koo-ree menoo, ee-hang-an-eh?)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look in the kitchen?",
+    "t": "Nareba mu gikoni?(Na-rei-bah moo gee-ko-nee?)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a house specialty?",
+    "t": "Ni uwuhe mwihariko wanyu?(Nee oo-woo-he mui-ha-ree-koh ua-niu?)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a local specialty?",
+    "t": "Haba hari umwihariko w'inaha?(ha-bah ha-ree oo-mui-haree-koh wee-na-ha?)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I'm a vegetarian.",
+    "t": "Ntago ndya inyama.(na-goh n-dia een-yam-ah.)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat pork.",
+    "t": "Ntago ndya inyama y'ingurube.(na-goh n-dia een-yam-ah yeen-goo-roob-eh.)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat beef.",
+    "t": "Ntago ndya inyama y'inka.(na-goh n-dia een-yam-ah yeen-kah.)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can you make it \"lite\", please?",
+    "t": "washyiramo duke, ihangane?(ua-sh-iramoh doo-keh, ee-hang-an-eh?)",
+    "pron": null,
+    "note": "less oil/butter/lard",
+    "section": "Eating"
+   },
+   {
+    "en": "fixed-price meal",
+    "t": "igiciro shingiro cy'ibiryo(ee-gee-cee-roh sh-eeng-eer-oh kee-bee-rio)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "à la carte",
+    "t": "ku ikarita(koo eeka-ree-tah)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "breakfast",
+    "t": "ifunguro rya mu gitondo(ee-foo-ng-ooroh ria moo gee-ton-doh)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "lunch",
+    "t": "ifunguro rya saa sita(ee-foon-gooroh ria sa see-tah)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": "icyayi(ee-kia-yee)",
+    "pron": null,
+    "note": "meal",
+    "section": "Eating"
+   },
+   {
+    "en": "supper",
+    "t": "ifunguro rya nimugoroba(ee-foon-gooroh ria nee-moo-go-robah)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want _____.",
+    "t": "ndashaka ____.(n-da-sh-akah______.)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want a dish containing _____.",
+    "t": "Ndashaka ibiryo birimo _____.(n-da-sh-akah ee-bee-rio bee-ree-moh_____)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "chicken",
+    "t": "Inkoko(een-ko-koh)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beef",
+    "t": "inyama y'inka(een-yamah yeen-kah)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "fish",
+    "t": "ifi(eefee)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "ham",
+    "t": "inyama y'ingurube(een-yamah yeen-goo-roo-beh)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "sausage",
+    "t": "sosiso(so-see-so)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "cheese",
+    "t": "forormage(for-om-ageh)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "eggs",
+    "t": "amagi(ama-gee)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salad",
+    "t": "salade(sal-a-d)h",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) vegetables",
+    "t": "imboga zitoshye(eem-bo-gah zeet-ou-sh-yeh)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) fruit",
+    "t": "imbuto zitoshye(eem-boo-toh zeet-ou-sh-yeh)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "bread",
+    "t": "umugati(oo-moo-ga-tee)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "rice",
+    "t": "umuceri(oo-moo-ce-ree)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beans",
+    "t": "ibishyimbo(ee-bee-sh-yeem-boh)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a glass of _____?",
+    "t": "Nabona ikirahuri cya ____?(na-bon-ah ee-kee-ra-hoo-ree kia____?)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a cup of _____?",
+    "t": "Naboba igikombe cya ____?(na-bon-ah ee-gee-kou-m-beh kia_____?)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a bottle of _____?",
+    "t": "Nabona icupa rya ____?(na-bon-ah ee-coo-pah ria______?)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "coffee",
+    "t": "ikawa(ee-ka-wah)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": "icyayi(ee-kia-yee)",
+    "pron": null,
+    "note": "drink",
+    "section": "Eating"
+   },
+   {
+    "en": "juice",
+    "t": "umutobe(oo-moo-to-beh)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(bubbly) water",
+    "t": "amazi(a-ma-zee)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(still) water",
+    "t": "amazi(a-ma-zee)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beer",
+    "t": "byeri(bi-e-ree)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "red/white wine",
+    "t": "umuvinyo utukura/ w'umweru(oo-moo-vee-n-yoh oo-too-koo-rah / woo-mu-e-roo)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have some _____?",
+    "t": "Nabona ku _____?(na-bon-ah koo_____?)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salt",
+    "t": "Umunyu(oo-moo-n-yoo)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "black pepper",
+    "t": "urusenda rw'umukara(oo-roo-sein-dah rw-oo-moo-kar-ah)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "butter",
+    "t": "folomage(fo-lo-ma-ge)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Excuse me, waiter?",
+    "t": "Nyihanganira, umuseriveri?(n-yee-hang-an-ee-rah, oo-moo-se-ree-ve-ree?)",
+    "pron": null,
+    "note": "getting attention of server",
+    "section": "Eating"
+   },
+   {
+    "en": "I'm finished.",
+    "t": "Narangije(na-rang-ee-jeh)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "It was delicious.",
+    "t": "byari biryoshye(biari bee-rio-sh-yeh)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Please clear the plates.",
+    "t": "Ihangane usukure amasahani(ee-hang-an-eh oo-soo-koo-reh a-ma-sa-ha-nee)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Do you serve alcohol?",
+    "t": "Mutanga inzoga?(moo-tang-ah een-zo-gah)",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Is there table service?",
+    "t": "Haba hari serivisi yo ku meza?(ha-ba ha-ree se-ree-vee-s-e yo koo mei-zah)",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A beer/two beers, please.",
+    "t": "byeri imwe/ byeri ebyiri, ihangane.(bi-er-ee eemue/ bi-er-ee e-bi-yee-ree, ee-hang-an-eh)",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A glass of red/white wine, please.",
+    "t": "ikirahuri cy'umuvinyo utukura/ umweru, ihangane.(ee-kee-rah-oo-ree kiu moo-vee-n-yoh oo-too-koo-rah / oo-mue-roo, ee-hang-an-eh.)",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A pint, please.",
+    "t": "Urufunguzo, ihangane(oo-roo-foo-ng-oo-zoh, ee-hang-an-eh)",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A bottle, please.",
+    "t": "icupa, ihangane(ee-coo-pa, ee-hang-an-eh)",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "_____ (hard liquor) and _____ (mixer), please.",
+    "t": "______(likeri ikomeye) na_____(icyo kuvanga), Ihangane(______leek-er-ee ee-kom-eyeh nah______ee-kio-koo-van-gah, ee-hang-an-eh)",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "whiskey",
+    "t": "wisiki(wee-see-kee)",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "vodka",
+    "t": "vodika(vo-dee-kah)",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "rum",
+    "t": "ramu(ra-m-oo)",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "water",
+    "t": "amazi(a-ma-zee)",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "club soda",
+    "t": "fanta(fan-tah)",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "tonic water",
+    "t": "amazi ya tonike(a-ma-zi yah ton-eeke)",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "orange juice",
+    "t": "umutobe wironji(oo-moo-tob-eh wee-ron-jee)",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Coke",
+    "t": "coca(ko-kah)",
+    "pron": null,
+    "note": "soda",
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have any bar snacks?",
+    "t": "Mwaba mufite ibyo kurya byo mu kabari?(muaba moo-fee-teh eebio kooria bio moo ka-ba-ree)",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "One more, please.",
+    "t": "indi imwe, ihangane(een-dee ee-mue, ee-hang-an-eh)",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Another round, please.",
+    "t": "indi nshuro, ihangane(een-dee n-sh-oo-roh, ee-hang-an-eh)",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "When is closing time?",
+    "t": "Ni ryari mufunga?(nee-ria-ree moo-foo-n-gah?)",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Cheers!",
+    "t": "cheers(ch-ee-y-az)",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have this in my size?",
+    "t": "mwaba muyifite mu bipimo byanjye?(mu-abah moo-yee-fee-teh moo bee-pee-moh bia-n-jeh)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "How much is this?",
+    "t": "igura angahe?(ee-goo-rah an-ga-heh?)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "That's too expensive.",
+    "t": "Irahenze cyane.(ee-ra-hen-zeh kia-neh.)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Would you take _____?",
+    "t": "wafata _____?(uafatah______?)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "expensive",
+    "t": "gihenze(gee-hen-zeh)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "cheap",
+    "t": "gihendutse(gee-hen-doo-t-seh)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I can't afford it.",
+    "t": "Ntago nabasha kukishyura.(n-agoh na-ba-sh-ah koo-kee-sh-yoo-rah.)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I don't want it.",
+    "t": "Ntago nyishaka.(n-agoh n-yee-sh-ak-ah.)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "You're cheating me.",
+    "t": "uri kumbeshya.(oo-ree-koom-b-e-sh-iah.)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I'm not interested.",
+    "t": "Ntago nyuzwe(n-agoh n-yoo-zoo-eh)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "yego, ndayifata.(ye-go, n-da-yee-fat-ah.)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Can I have a bag?",
+    "t": "nabona igikapu?(na-bon-ah ee-gee-ka-poo?)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Do you ship (overseas)?",
+    "t": "mwaba mwohereza mu mahanga?(muabah muo-here-zah moo ma-hang-ah)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I need...",
+    "t": "Nkeneye...(n-ken-ey-eh...)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...toothpaste.",
+    "t": "umuti w'amenyo.(oo-moo-tee wa-mei-n-yoh)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a toothbrush.",
+    "t": "... uburoso bw'amenyo.(oo-boo-ro-soh bua-mei-n-yoh.)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...soap.",
+    "t": "...isabune(ee-sa-boo-nei)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...shampoo.",
+    "t": "shampo.(sh-am-po)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...pain reliever.",
+    "t": "...imiti igabanya uburibwe.(ee-mee-tee ee-ga-ban-ya oo-boo-ree-bue.)",
+    "pron": null,
+    "note": "e.g., aspirin or ibuprofen",
+    "section": "Shopping"
+   },
+   {
+    "en": "...cold medicine.",
+    "t": "...imiti y'inkorora.(ee-mee-tee yeen-ko-rou-rah.)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...stomach medicine.",
+    "t": "...umuti w'igifu. (oo-moo-tee wee-gee-foo.)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a razor.",
+    "t": "... urwembe.(oo-rue-m-beh)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an umbrella.",
+    "t": "...umutaka.(oo-moo-tak-ah)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...sunblock lotion.",
+    "t": "... amavuta arinda izuba.(a-ma-voot-ah a-reen-dah ee-zoo-bah)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...batteries.",
+    "t": "... bateri(ba-te-ree)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...writing paper.",
+    "t": "... urupapuro rwo kwandikaho.(oo-roo-pa-poo-roh ruo kua-n-dee-kah-oh.)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a pen.",
+    "t": "... ikaramu.(eek-ar-am-oo.)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language books.",
+    "t": "... Ibitabo by'ururimi rw'icyongereza.(ee-bee-tab-oh biu-roo-ree-me rui-kee-on-ger-ezah)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language magazines.",
+    "t": "... Ibitangazamakuru by'icyongereza(ee-bee-tang-aza-ma-koo-roo biyi-kee-on-ger-ezah)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-language newspaper.",
+    "t": "... ikinyamakuru cy'icyongereza.(ee-kee-niyam-akoo-roo ki eekee-on ger-ezah)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-English dictionary.",
+    "t": "... inkoranyamagambo ya icyongereza - icyongereza(een-ko-ran-ya-ma-gam-boh ya ee-kee-on-ger-ezah)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I want to rent a car.",
+    "t": "Ndashaka gukodesha imodoka.(n-da-sh-ak-ah goo-kod-e-sh-ah ee-mo-do-kah.)",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Can I get insurance?",
+    "t": "Nabona ubwishingizi?(na-bon-ah oo-boo-ee-sh-ee-n-gee-zee?)",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "stop",
+    "t": "Hagarara(hag-ar-ar-ah)",
+    "pron": null,
+    "note": "on a street sign",
+    "section": "Driving"
+   },
+   {
+    "en": "one way",
+    "t": "icyerekezo kimwe(ee-kie-re-ke-zoh kee-mue)",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "no parking",
+    "t": "nta guparika(na goo-pa-ree-kah)",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "speed limit",
+    "t": "umuvuduko ntarengwa(oo-moo-voo-doo-koh nar-en-guah)",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "gas (petrol) station",
+    "t": "sitasiyo ya esanse(see-ta-see-yoh yah e-san-seh)",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "petrol",
+    "t": "esanse(e-san-seh)",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "diesel",
+    "t": "mazutu(ma-zoo-too)",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "I haven't done anything wrong.",
+    "t": "Nta kintu kitemewe nakoze(na keen-oo kee-tem-ewe na-ko-zeh.)",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "It was a misunderstanding.",
+    "t": "kwari ukudasobanukirwa(koo-aree oo-koo-da-so-ban-oo-kee-rua.)",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Where are you taking me?",
+    "t": "ni hehe munjyanye?(nee heihe moon-j-yan-yeh?)",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Am I under arrest?",
+    "t": "Naba mfunzwe?(na-bah m-foo-n-zueh?)",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I am an American/Australian/British/Canadian citizen.",
+    "t": "Ndi umunyamerika/ umunya ositarariya/ umunyakanada.(n-dee oo-moon-yam-eree-kah/ oo-moon-ya o-see-tar-aree-yah/ oo-moon-ya-kan-adah)",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to the American/Australian/British/Canadian embassy/consulate.",
+    "t": "Ndashaka kuvugana na konsera wa Amerika/ Ositarariya/ Ubwongereza/ Kanada(n-da-sh-akah koo-voo-gan-ah nah kon-se-rah ua a-me-ree-kah/ o-see-tar-aree-yah/ oo-buo-n-ger-ezah kan-adah)",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to a lawyer.",
+    "t": "Ndashaka kuvugisha umunyamategeko.(n-da-sh-akah koo-voo-gee-sh-ah oo-moon-ya-ma-te-ge-koh.)",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Can I just pay a fine now?",
+    "t": "Nakishyura amande nonaha?(na-kee-sh-yoo-ra a-man-deh nou-na-hah?)",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

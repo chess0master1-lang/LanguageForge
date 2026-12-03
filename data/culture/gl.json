@@ -1,0 +1,2586 @@
+{
+ "id": "gl",
+ "name": "Galician",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "gl",
+ "countries": [
+  {
+   "name": "Spain",
+   "iso2": "ES",
+   "share": 7,
+   "cldrStatus": "official_regional",
+   "url": "https://en.wikivoyage.org/wiki/Spain",
+   "rev": 5446188,
+   "respect": [
+    "Generally speaking, Spaniards are widely regarded as welcoming and friendly.",
+    "Spaniards are generally neutral communicators. They're comfortable with expressing their opinions and emotions on something, and they expect the same from you. While this may give you the impression that Spanish people are confident and sociable, you should make every effort to be tactful with your words as they are sensitive to being beckoned directly.",
+    "In conversational settings, it is common for people to interrupt or talk over one another. Shouting to make oneself heard is common, as is the use of swear words. You may also find that it is common for people to give you advice on all kinds of things. For instance, you can expect people to tell you what to see and where to go. At first, this may come across as annoying, but the information that Spaniards provide is meant to help you in a good way, not lay traps for you.",
+    "Family values are important to many Spaniards. Passing unwarranted comments and/or criticisms about someone's family members is considered rude.",
+    "Spaniards, especially the young, generally feel a linguistic and cultural connection to Latin America. However, most will be quick to point out that Spain is a European nation, not a Latin American one and that all Spanish-speaking countries are different and have particularities of their own.",
+    "Spaniards are not as religious as the media sometimes presents them, and modern Spanish society is for the most part rather secular, but they are and always were a mostly Catholic country (73% officially, although only 10% admit practising and only 20% admit being believers); respect this and avoid making any comments that could offend. In particular, religious festivals, Holy Week (Easter), and Christmas are very important to Spaniards, and the monarch is still constitutionally required to be a Catholic. Tolerance of all religions should be observed, especially in large urban areas like Madrid, Barcelona, Valencia, Seville or Malaga (where people and temples of all beliefs can be found) or different regions in southern Spain, which may have a sizable Muslim population (which accounts for almost 4% of the country's population).",
+    "Despite being a Catholic majority country, homosexuality is quite tolerated in Spain and public display of same-sex affection would not likely stir hostility. A 2013 Pew survey of various countries in the Americas, Europe, Africa and the Middle East found that Spain had the highest percentage of people who believed homosexuality should be accepted by society, at 88%. Same-sex marriage has been legal since 2005 and the government provides legal benefits to same-sex couples. However, this does not always necessarily mean that all Spaniards are friendly to gays; while homophobic aggressions are rare, they still happen. Cities are more tolerant of homosexuality than rural areas, Madrid, Catalonia and the Basque Country are much more tolerant but overall Spain is gay-friendly. As in any other place, elderly people do usually have far more conservative points of view. The Madrid pride parade is one of the largest in the world. Overall, Spain is one of the safest countries for LGBT tourists.",
+    "Avoid talking about the former colonial past and especially about the \"Black Legend.\" Regardless of what you may have heard Spain had several ministers and military leaders of mixed race serving in the military during the colonial era and even a Prime Minister born in the Philippines (Marcelo Azcarraga Palmero). Many Spaniards take pride in their history and former imperial glories. People from Spain's former colonies (Latin America, Equatorial Guinea, the Philippines, Western Sahara and Northern Morocco) make up a majority of foreign immigrants in Spain (58%) along with the Chinese, Africans and Eastern Europeans. Equally, Spain is one of the main investors and economic and humanitarian aid donors to Latin America and Africa.",
+    "Bullfighting (Spanish: Tauromaquia) is seen by many Spaniards as a cultural heritage icon, but the disaffection with bullfighting is increasing in all big cities and obviously among animal activist groups within the country. Many urban Spaniards would consider bullfighting a show aimed at foreign tourists and elderly people from the countryside, and some young Spaniards will feel offended if their country is associated with it. To illustrate how divided the country is, many Spaniards point to the royal family: former king Juan Carlos and his daughter are avid fans, while his wife and son King Felipe VI do not care for the sport. Bullfights and related events, such as the annual San Fermin Pamplona bull-runs, make up a multi-million euro industry and draw many tourists, both foreign and Spanish. In addition, bullfighting has been banned in the northeastern region of Catalonia as well as in several towns and counties all over the country.",
+    "Take care when mentioning the fascist dictatorship of Francisco Franco, who ruled Spain from 1939 to 1975 as well as the Civil War of 1936–1939. This was a painful past as Franco ruled Spain with an iron fist, executing many Spaniards who violated the anti-democratic laws of the regime. It was also a notable period of economic growth in the final years of Franco's regime, and some older Spaniards may have supportive views of him. The Republican flag (red, yellow, purple, either with or without a coat of arms) can be seen hanging from balconies and bought at some souvenir shops. However, it is not an uncontroversial symbol and associated with leftism, often showing up at leftist demonstrations. No symbols from the Franco era are officially forbidden, but using or displaying them is associated with far right extremists.",
+    "The possibilities of Catalan independence, Basque independence, and Galician independence are extremely sensitive issues among many in Spain. You should avoid discussing them where possible. If anything surrounding these subjects is brought up by someone, it's best to stay neutral.",
+    "Virtually everyone in Spain, regardless of region, is able to speak Castilian Spanish, albeit not always as a mother tongue. In Catalonia, some Catalans prefer to not speak Spanish at all, and will reply to Spanish-speaking interlocutors in Catalan; this is usually a political statement, rather than a lack of Castilian language ability. Foreigners are given a bit more leeway, but there are still some Catalans who'd rather have a conversation in English than Spanish if those are the only options for communication. While many Spaniards from Castilla consider Catalan to be a dialect of Spanish, Catalans consider it to be a separate language in its own right.",
+    "The political status of Gibraltar is a particularly sensitive issue. Most Spaniards consider Gibraltar to be Spanish sovereign territory that is illegally occupied by Britain. Most Gibraltarians on the other hand are both proud Brits and proud Europeans - a situation made infinitely more awkward by Brexit which passed against near unanimous Gibraltarian opposition.",
+    "Avoid discussing the Spanish monarchy. Many are generally opposed to the Spanish royal family, although there are some who are staunchly monarchist. Due to the Bourbon dynasty's identification with centralism, supporters of Catalan and Basque independence often don't have a good word to say about them.",
+    "It is customary to kiss friends, family, and acquaintances on both cheeks upon seeing each other and saying goodbye. Male-to-male kisses of this sort are limited to family members or to very close friends; otherwise a firm handshake is expected instead (as is the same in France or Italy).",
+    "Spaniards are keen to maintain physical contact while talking, such as putting a hand on your shoulder, patting your back, etc. These should be taken as signs of friendship done among relatives, close friends and colleagues.",
+    "Spaniards will probably feel comfortable around you more quickly than other Europeans and you may even be receive an offensive comment or even an insult (cabrón) for a greeting shortly after meeting someone in an informal environment, especially if it is a young person or a male. You should not feel offended by this, as it is interpreted as proof that you have such a close relationship that you can mess with each other without repercussions.",
+    "You should reply with a similar comment (never anything serious or something that will genuinely hurt the person) or just greet them. Do not go around insulting people, though, as you will also find people who do not like it. It is recommended that you never do this first as a foreigner and just wait until you get it. Generally, your instinct will be able to distinguish between a joke and a genuine aggression.",
+    "When in a car, the elderly and pregnant always ride in the passenger's seat, unless they request not to.",
+    "Spaniards are not as punctual as Northern Europeans, but generally you are expected to arrive no more than ten minutes late, and being punctual will always be received positively. It is especially important to be punctual the first time you meet with someone. As a rule of thumb, you should expect people to be more punctual as you go north and less punctual as you go south.",
+    "If you are staying at a Spaniard's home, bring shoes to wear inside such as slippers. Walking around barefoot in the house is viewed as unsanitary. Walking in socks may be acceptable in a close friend's house, but you should always ask first.",
+    "It is acceptable for women to sunbathe topless in beaches, but full nudity is only practised in \"clothing-optional\" or nudist beaches.",
+    "During lunch or dinner, Spaniards do not begin eating until everyone is seated and ready to eat. Likewise, they do not leave the table until everyone is finished eating. Table manners are otherwise standard and informal, although this also depends on the place you are eating. When the bill comes, it is common to pay equally, regardless of the amount or price each has consumed (pagar a escote).",
+    "When Spaniards receive a gift or are offered a drink or a meal, they usually refuse for a while, so as not to seem greedy. This sometimes sparks arguments among especially reluctant people, but it is seen as polite. Remember to offer more than once (on the third try, it must be fairly clear if they will accept it or not). On the other hand, if you are interested in the offer, politely smile and decline it, saying that you don't want to be a nuisance, etc., but relent and accept when they insist.",
+    "Spaniards rarely drink or eat in the street. Bars will rarely offer the option of food to take away but \"tapas\" are easily available. Taking leftovers home from a restaurant is uncommon but has somewhat less of a stigma than it used to. One asks for \"un taper\" (derived from \"Tupperware\") or \"una caja.\" Older Spaniards are still likely to frown on this. Appearing drunk in public is generally frowned upon."
+   ],
+   "talk": [
+    "Many English words have their origins in Latin, which makes it easy for English speakers to guess the meanings of many Spanish words. However, Spanish and English also have a number of false friends that one needs to be aware of to avoid embarrassing mistakes.",
+    "embarazada – pregnant; not embarrassed",
+    "preservativo – condom; not preservative",
+    "actual – current, present; not actual",
+    "librería – bookshop; not library",
+    "carta - letter; not card",
+    "éxito - success, not exit",
+    "parada - stop, not parade",
+    "ropa - clothes, not rope",
+    "carpeta - folder, not carpet",
+    "The official and universal language used in Spain is Spanish (español) which is a member of the Romance family of languages (others include Portuguese, Italian, French, and Romanian). Many people, especially outside Castile, prefer to call it Castilian (castellano).",
+    "However, there are a number of languages (Catalan, Basque, Galician, Asturian, etc.) spoken in various parts of Spain. Some of these languages are dominant and co-official in their respective regions, though most people will be bilingual in their local language and Spanish. Catalan, Basque and Galician are recognised as co-official languages according to the Spanish constitution, and you will often see bilingual road signs in their respective regions. With the exception of Basque, the languages of the Iberian Peninsula are part of the Romance family and are fairly easy to pick up if you know Castilian well.",
+    "Catalan (Catalan: català, Castilian: catalán), a distinct language similar to Castilian but more closely related to the Oc branch of the Romance Languages and considered by many to be part of a dialect continuum spanning across Spain, France, and Italy and including the other langues d'oc such as Provençal, Beàrnais, Limousin, Auvernhat and Niçard. Various dialects are spoken in the northeastern region of Catalonia, the Balearic Islands, and Valencia (where it is often referred to as Valencià), east of Aragon, as well as neighbouring Andorra and southern France. To a casual listener, Catalan superficially appears to be a cross of Castilian, French and Portuguese and though it does share features of all three, it is a separate language.",
+    "Galician (Galician: galego, Castilian: gallego), very closely related to Portuguese, Galician is spoken in Galicia and the western portions of Asturias and León. Galician predates Portuguese and is deemed one of the four main dialects of the Galician-Portuguese language family group which includes Brazilian, Southern Portuguese, Central Portuguese, and Galician. While the Portuguese consider it a dialect of Portuguese, Galicians consider their language separate.",
+    "Basque (Basque: euskara, Castilian: vasco) is spoken in the three provinces of the Basque Country, on the two adjacent provinces on the French side of the Spain-French border, and in Navarre. Basque is considered a language isolate unrelated to any Romance, Indo-European, or even any known language, save for a weak theory that Basque could be related to Aquitanian.",
+    "Asturiano (Asturiano: asturianu, Castilian: asturiano, also known as bable), spoken in the province of Asturias, where it enjoys semi-official protection. It was also spoken in rural parts of León, Zamora, Salamanca, in a few villages in Portugal (where it is called Mirandes) and in villages in the extreme north of Extremadura. While the constitution of Spain explicitly protects Basque, Balearic-Catalan-Valencian under the term Catalan, Galician, and Castilian, it does not explicitly protect Asturian. Still, the province of Asturias explicitly protects it, and Spain implicitly protects it by not objecting before the Supreme Court.",
+    "Aragonese (Aragonese: aragonés, Castilian: aragonés, also known colloquially as fabla), spoken in the north of Aragon, and is not officially recognised. This language is close to Catalan (specially in Benasque) and to Castilian, with some Basque and Occitan (southern France) influences. Nowadays, only a few villages near the Pyrenees use the language vigorously, while most people mix it with Castilian in their daily speech.",
+    "Aranese (Castilian: Aranés, Catalan/Aranese Occitan: Aranès), spoken in the Aran Valley and recognised as an official language of Catalonia (not of Spain), alongside Catalan and Castilian. This language is a variety of Gascon Occitan, and as such is very closely related to Provençal, Limousin, Languedoc, and Catalan.",
+    "In addition to the native languages, many languages such as English, French, and German are commonly studied in school. However, Spaniards are not known for their proficiency in foreign languages, and it is very rare to find locals conversant in foreign languages outside of tourist establishments or major international hotels. Most establishments in Spain's important tourist industry, however, have staff members who speak a decent level of English, particularly in popular beach resorts such as those in the Costa del Sol where you will find people who are fluent in several languages, the most common ones being German and French. As Portuguese and Italian are closely related to Spanish, if you speak either of these languages, locals would be able to puzzle you out with some difficulty. German is spoken in some areas frequented by German tourists, such as Mallorca. In general, people who speak two national languages (e.g. Basque and Castilian or Catalan and Castilian) are more likely to speak a foreign language than monolingual Spanish speakers.",
+    "Castilian Spanish differs from the Latin American Spanish varieties in pronunciation and grammar, although all Latin American varieties are easily understood by Spaniards and vice-versa. While the differences in spelling are virtually non-existent, the differences in vocabulary and pronunciation between Castilian Spanish and \"Latin American Spanish\" are arguably bigger than those between \"American\" and \"British\" English.",
+    "French is the most widely understood foreign language in the northeast of Spain. The Basque region and northern Catalonia in particular have sizable populations that speak French.",
+    "Locals will appreciate any attempts you make to speak their language. For example, know at least the Castilian for \"good morning\" (buenos días) and \"thank you\" (gracias)."
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Galician phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Galician_phrasebook",
+  "rev": 5389752,
+  "pronunciation": [],
+  "register": [],
+  "phrases": [
+   {
+    "en": "Hello (informal).",
+    "t": "Ola.. For the formal equivalent of \"Ola\" see good morning, good afternoon, good evening, below.",
+    "pron": "OH-lah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "Como estás? (informal); Como está? (formal)",
+    "pron": "KOH-moh ehs-TAHS? / KOH-moh ehs-TAH?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Fine, thank you.",
+    "t": "Moi ben, grazas.",
+    "pron": "moy behn, GRAH-sahs",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "Como te chamas? (informal); Como se chama? (formal)",
+    "pron": "koh-MOH teh tchah-MAHS? / koh-MOH seh tchah-MAH?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "My name is ______.",
+    "t": "Chámome ______.",
+    "pron": "CHAH-moh-meh____",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Nice to meet you.",
+    "t": "É un pracer.",
+    "pron": "EH oon PRAH-sehr",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please.",
+    "t": "Por favor.",
+    "pron": "pohr FAH-bohr",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you.",
+    "t": "Grazas.",
+    "pron": "GRAH-sahs",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "You're welcome.",
+    "t": "De nada. / Non hai de que.",
+    "pron": "deh NAH-dah/nohn ai deh keh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes.",
+    "t": "Si.",
+    "pron": "SEE",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No.",
+    "t": "Non.",
+    "pron": "nohn",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Perdoe. / Desculpe.",
+    "pron": "pehr-DOEH/dehs-KOOL-peh",
+    "note": "getting attention",
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Perdoe. / Desculpe.",
+    "pron": "pehr-DOEH / dehs-KOOL-peh",
+    "note": "begging pardon",
+    "section": "Basics"
+   },
+   {
+    "en": "I'm sorry.",
+    "t": "Síntoo moito.",
+    "pron": "SEEN-toh-oh MOY-toh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "Adeus.",
+    "pron": "ah-DEH-oos",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I can't speak Galician [well].",
+    "t": "Non falo [moi ben] o galego.",
+    "pron": "nohn FAH-loh (moy behn) oh gah-LEH-goh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak English?",
+    "t": "Falas inglés? (informal)",
+    "pron": "fah-LAHS een-GLEHS?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Is there someone here who speaks English?",
+    "t": "Hai alguén aquí que fale inglés?",
+    "pron": "ai ahl-KEHN ah-KEE keh FAH-leh een-GLEHS?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Help!",
+    "t": "Axuda! Socorro! Auxilio!",
+    "pron": "ah-shoo-DAH!, soh-koh-RROH!, ow-shee-LYOH!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning.",
+    "t": "Bo día.",
+    "pron": "boh DYAH",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good afternoon.",
+    "t": "Boa tarde.",
+    "pron": "BOH-ah TAHR-deh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good evening",
+    "t": "Boa noite.",
+    "pron": "BOH-ah NOY-teh",
+    "note": "when it's dark",
+    "section": "Basics"
+   },
+   {
+    "en": "Good night.",
+    "t": "Boa noite.",
+    "pron": "BOH-ah NOY-teh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand.",
+    "t": "Non entendo.",
+    "pron": "nohn ehn-TEHN-doh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where is the toilet?",
+    "t": "Onde está o baño? / Onde está o aseo?",
+    "pron": "ohn-DEH ehs-TAH oh bah-NYOH? / ohn-DEH ehs-TAH oh ah-seh-OH?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Leave me alone.",
+    "t": "Déixame en paz!",
+    "pron": "DAY-shah-men ehn pahs!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Don't touch me!",
+    "t": "Non me toques!",
+    "pron": "nohn meh TOH-kehs!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'll call the police.",
+    "t": "Vou chamar á policía.",
+    "pron": "bwoh chah-MAHR ah poh-lee-SEE-ah",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Police!",
+    "t": "Policía!",
+    "pron": "poh-lee-SEE-ah",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Stop! Thief!",
+    "t": "Para! Ladrón!",
+    "pron": "pah-RAH! lah-DROHN!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need help.",
+    "t": "Necesito axuda.",
+    "pron": "neh-seh-SEE-toh ah-SHOO-duh",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "It's an emergency.",
+    "t": "É unha emerxencia.",
+    "pron": "EH OON-gah eh-mehr-SHEHN-syuh",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm lost.",
+    "t": "Estou perdido.",
+    "pron": "EHS-tow pehr-DEE-doh",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my bag.",
+    "t": "Perdín a miña bolsa.",
+    "pron": "pehr-DEEN a MEE-nyah BOHL-sah",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my wallet.",
+    "t": "Perdín o meu moedeiro.",
+    "pron": "pehr-DEEN oh MEH-oo moh-eh-DAY-roh",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm sick.",
+    "t": "Estou enfermo(a).",
+    "pron": "EHS-tow ehn-FEHR-muh(ah)",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I've been injured.",
+    "t": "Estou ferido(a)",
+    "pron": "EHS-tow feh-REE-duh(ah)",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need a doctor.",
+    "t": "Necesito un médico.",
+    "pron": "neh-seh-SEE-toh oon MEH-dee-kuh",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Can I use your phone?",
+    "t": "Podo usar o seu teléfono?",
+    "pron": "POH-doh OO-sahr oh SEH-oh teh-LEH-foh-nuh?",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "1",
+    "t": "un/unha (oon/OO-ngah) (Male/Female)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2",
+    "t": "dous/dúas (dows/DOO-ahs) (Male/Female)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "3",
+    "t": "tres",
+    "pron": "trehs",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "4",
+    "t": "catro",
+    "pron": "KAH-troh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "5",
+    "t": "cinco",
+    "pron": "THEEN-koh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "6",
+    "t": "seis",
+    "pron": "says",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "7",
+    "t": "sete",
+    "pron": "seht",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "8",
+    "t": "oito",
+    "pron": "OY-toh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "9",
+    "t": "nove",
+    "pron": "NOH-beh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10",
+    "t": "dez",
+    "pron": "dehs",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "11",
+    "t": "once",
+    "pron": "OHN-theh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "12",
+    "t": "doce",
+    "pron": "DOH-theh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "13",
+    "t": "trece",
+    "pron": "TREH-theh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "14",
+    "t": "catorce",
+    "pron": "kah-TOHR-theh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "15",
+    "t": "quince",
+    "pron": "KEEHN-theh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "16",
+    "t": "dezaseis",
+    "pron": "deh-THAH-says",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "17",
+    "t": "dezasete",
+    "pron": "deh-THAH-seh-teh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "18",
+    "t": "dezaoito",
+    "pron": "deh-thah-OY-toh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "19",
+    "t": "dezanove",
+    "pron": "deh-thah-NOH-beh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "20",
+    "t": "vinte",
+    "pron": "BEEN-teh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "21",
+    "t": "vinte e un/unha",
+    "pron": "BEEN-teh eh oon/OON-gah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "22",
+    "t": "vinte e dous/dúas",
+    "pron": "BEEN-teh eh dwohs/DOO-ahs",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "23",
+    "t": "vintetrés",
+    "pron": "been-teh-TREHS",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "30",
+    "t": "trinta",
+    "pron": "TREEN-tah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "31",
+    "t": "trinta e un/unha",
+    "pron": "TREEN-tah eh oon/OON-gah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "32",
+    "t": "trinta e dous/dúas",
+    "pron": "TREEN-tah eh dwohs/DOO-ahs",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "33",
+    "t": "trinta e tres",
+    "pron": "TREEN-tah eh trehs",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "40",
+    "t": "corenta",
+    "pron": "koh-REHN-tah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "50",
+    "t": "cincuenta",
+    "pron": "seen-KWEHN-tah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "60",
+    "t": "sesenta",
+    "pron": "seh-SEHN-tah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "70",
+    "t": "setenta",
+    "pron": "seh-TEHN-tah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "80",
+    "t": "oitenta",
+    "pron": "oy-TEHN-tah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "90",
+    "t": "noventa",
+    "pron": "noh-BEHN-tah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100",
+    "t": "cen",
+    "pron": "sehn",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "200",
+    "t": "douscentos/duascentas",
+    "pron": "dows-THEHN-tohs/dwah-THEHN-tahs",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "300",
+    "t": "trescentos/trescentas",
+    "pron": "treh-THEHN-tohs/treh-THEHN-tahs",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "400",
+    "t": "catrocentos/catrocentas",
+    "pron": "kah-troh-THEHN-tohs/kah-troh-THEHN-tahs",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "500",
+    "t": "quiñentos/quiñentas//cincocentos/cincocentas",
+    "pron": "kee-NYEHN-tohs/kee-NYEHN-tahs // thee-koh-THEHN-tohs/thee-koh-THEHN-tahs",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "600",
+    "t": "seiscentos",
+    "pron": "says-THEHN-tohs",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "700",
+    "t": "setecentos",
+    "pron": "seh-teh-THEHN-tohs",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "800",
+    "t": "oitocentos",
+    "pron": "oy-toh-THEHN-tohs",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "900",
+    "t": "novecentos",
+    "pron": "noh-beh-THEHN-tohs",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1000",
+    "t": "mil",
+    "pron": "meel",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2000",
+    "t": "dous mil/dúas mil",
+    "pron": "DOH-oos meel/DOO-ahs meel",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000",
+    "t": "un millón",
+    "pron": "oon mee-LYOHN",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000,000",
+    "t": "mil millóns",
+    "pron": "meel mee-LYOHNS",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000,000,000",
+    "t": "un billón",
+    "pron": "oon bee-LYOHN",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "number _____",
+    "t": "número _____",
+    "pron": "NOO-meh-roh",
+    "note": "train, bus, etc.",
+    "section": "Numbers"
+   },
+   {
+    "en": "half",
+    "t": "medio",
+    "pron": "MEH-dyoh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "less",
+    "t": "menos",
+    "pron": "MEH-nohs",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "more",
+    "t": "máis",
+    "pron": "MAH-ees",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "now",
+    "t": "agora",
+    "pron": "ah-GOH-rah",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "later",
+    "t": "despois",
+    "pron": "DEHS-poys",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "before",
+    "t": "antes",
+    "pron": "AHN-tehs",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "morning",
+    "t": "mañá",
+    "pron": "mah-NYAH",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "afternoon",
+    "t": "tarde",
+    "pron": "TAHR-deh",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "evening",
+    "t": "noite /serán",
+    "pron": "NOY-teh / seh-RAHNG",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "night",
+    "t": "noite",
+    "pron": "NOY-teh",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "the X hour",
+    "t": "As X",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "the X hour in the early dawn/morning/midday/afternoon/evening/night",
+    "t": "As X da madrugada/mañá/mediodía/tarde/tarde/noite",
+    "pron": "ahs X dah mah-droo-GAH-dah/mah-NYAHH/meh-dyoh-DYAH/TAHR-deh/TAHR-deh/NOY-teh",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "one o'clock AM",
+    "t": "a unha da madrugada, literally the one in the early morning",
+    "pron": "ah OON-gah dah mah-droo-GAH-dah",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock AM",
+    "t": "as dúas da madrugada",
+    "pron": "ahs DOO-ahs dah mah-droo-GAH-dah",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "noon",
+    "t": "mediodía literally half day",
+    "pron": "meh-DYOH-dyah",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "one o'clock PM",
+    "t": "a unha da tarde",
+    "pron": "ah OON-gah dah TAHR-deh",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock PM",
+    "t": "as dúas da tarde",
+    "pron": "ahs DOO-ahs dah TAHR-deh",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "midnight",
+    "t": "medianoite",
+    "pron": "meh-dyah-NOY-teh",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "_____ minute",
+    "t": "_____ minuto (minutos)",
+    "pron": "mee-NOO-toh (mee-NOO-tohs)",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ hour",
+    "t": "_____ hora (horas)",
+    "pron": "OH-rah (OH-rahs",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ day",
+    "t": "_____ día (días)",
+    "pron": "DEE-ah (DEE-ahs",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ week",
+    "t": "_____ semana (semanas)",
+    "pron": "seh-MAH-nah (seh-MAH-nahs)",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ month",
+    "t": "_____ mes (meses)",
+    "pron": "mehs (MEH-sehs)",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ year",
+    "t": "_____ ano (anos)",
+    "pron": "AH-noh (AH-nohs)",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "day",
+    "t": "día",
+    "pron": "DYAH",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "this day",
+    "t": "neste día",
+    "pron": "NEHS-teh DYAH",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "today",
+    "t": "hoxe",
+    "pron": "OH-sheh",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "yesterday",
+    "t": "onte",
+    "pron": "OHN-teh",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "tomorrow",
+    "t": "mañá",
+    "pron": "mah-NYAH",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "tomorrow night",
+    "t": "mañá á noite",
+    "pron": "mah-NYAH NOY-teh",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "tonight",
+    "t": "onte á noite",
+    "pron": "OHN-teh AH NOY-teh",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "this night",
+    "t": "esta noite",
+    "pron": "EHS-tah NOY-teh",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "week",
+    "t": "semana",
+    "pron": "seh-MAH-nah",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "this week",
+    "t": "esta semana",
+    "pron": "ehs-TAH seh-MAH-nah",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "last week",
+    "t": "a semana pasada",
+    "pron": "ah seh-MAH-nah pah-SAH-dah",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "next week",
+    "t": "a vindeira/próxima semana",
+    "pron": "ah been-DAY-rah/PROHK-see-mah seh-MAH-nah",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Sunday",
+    "t": "Domingo",
+    "pron": "doh-MEEN-goh",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Monday",
+    "t": "Luns",
+    "pron": "loons",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Tuesday",
+    "t": "Martes",
+    "pron": "MAHR-tehs",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Wednesday",
+    "t": "Mércores",
+    "pron": "MEHR-koh-rehs",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Thursday",
+    "t": "Xoves",
+    "pron": "SHOH-behs",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Friday",
+    "t": "Venres",
+    "pron": "BEHN-rehs",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Saturday",
+    "t": "Sábado",
+    "pron": "SAH-bah-doh",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "January",
+    "t": "Xaneiro",
+    "pron": "shah-NAY-roh",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "February",
+    "t": "Febreiro",
+    "pron": "feh-BRAY-roh",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "March",
+    "t": "Marzo",
+    "pron": "MAHR-soh",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "April",
+    "t": "Abril",
+    "pron": "AH-breel",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "May",
+    "t": "Maio",
+    "pron": "mah-EE-oh",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "June",
+    "t": "Xuño",
+    "pron": "SHOO-nyoh",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "July",
+    "t": "Xullo",
+    "pron": "SHOO-lyoh",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "August",
+    "t": "Agosto",
+    "pron": "ah-GOHS-toh",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "September",
+    "t": "Setembro",
+    "pron": "seh-TEHM-broh",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "October",
+    "t": "Outubro",
+    "pron": "ow-TOO-broh",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "November",
+    "t": "Novembro",
+    "pron": "noh-BEHM-broh",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "December",
+    "t": "Decembro",
+    "pron": "deh-ThEHM-broh",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "black",
+    "t": "negro",
+    "pron": "NEH-groh",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "white",
+    "t": "branco",
+    "pron": "BRAHN-koh",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "gray",
+    "t": "gris",
+    "pron": "grees",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "red",
+    "t": "vermello",
+    "pron": "behr-MEH-lyoh",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "blue",
+    "t": "azul",
+    "pron": "AH-sool",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "yellow",
+    "t": "amarelo",
+    "pron": "ah-mah-REH-loh",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "green",
+    "t": "verde",
+    "pron": "BEHR-deh",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "orange",
+    "t": "laranxa",
+    "pron": "lah-RAHN-shah",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "purple",
+    "t": "morado",
+    "pron": "moh-RAH-doh",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "brown",
+    "t": "marrón/castaño",
+    "pron": "mahr-ROHN/kahs-TAH-nyoh",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "pink",
+    "t": "rosa",
+    "pron": "ROH-sah",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "car",
+    "t": "coche",
+    "pron": "KOH-cheh",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "taxi",
+    "t": "taxi",
+    "pron": "TAHK-see",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "bus",
+    "t": "autobús",
+    "pron": "ow-toh-BOOS",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "van",
+    "t": "furgón",
+    "pron": "FOOR-gohn",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "truck",
+    "t": "camión",
+    "pron": "kah-MYOHN",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "trolley",
+    "t": "cesta",
+    "pron": "SEHS-tah",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "tram",
+    "t": "eléctrico",
+    "pron": "eh-LEHK-tree-koh",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "train",
+    "t": "tren",
+    "pron": "trehn",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "subway",
+    "t": "metro",
+    "pron": "MEH-troh",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "ship",
+    "t": "buque",
+    "pron": "BOO-keh",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "boat",
+    "t": "barco",
+    "pron": "BAHR-koh",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "helicopter",
+    "t": "helicóptero",
+    "pron": "eh-lee-KOHP-teh-roh",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "airplane",
+    "t": "avión",
+    "pron": "ah-BYOHN",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "airline",
+    "t": "compañía aérea",
+    "pron": "kohm-pah-NYAH ah-EH-reh-ah",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "bicycle",
+    "t": "bicicleta",
+    "pron": "bee-thee-KLEH-tah",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "motorcycle",
+    "t": "motocicleta",
+    "pron": "moh-toh-thee-KLEH-tah",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "carriage",
+    "t": "transporte",
+    "pron": "trahs-POHR-teh",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "How much is a ticket to_____?",
+    "t": "Canto custa o billete para_____?",
+    "pron": "KAHN-toh KOOS-tah oh bee-LYEH-teh PAH-rah____?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "A single ticket to _____, please.",
+    "t": "Un billete só de ida para_____, por favor.",
+    "pron": "oon bee-LYEH-teh SOH deh EE-dah PAH-rah_____, pohr FAH-bohr",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "A return ticket to_____, please.",
+    "t": "Un billete de ida e volta para____, por favor.",
+    "pron": "oon bee-LYEH-teh deh EE-dah eh BOHL-tah PAH-rah_____, pohr FAH-bohr",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where does this train/bus go?",
+    "t": "Para onde vai este tren/autobús?",
+    "pron": "Pah-rah OHN-deh bai EHS-teh trehn/ow-toh-BOOS?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where is the train/bus to_____?",
+    "t": "Onde está o tren/autobús que vai para_____?",
+    "pron": "OHN-deh ehs-TAH oo trehn/ow-toh-BOOS keh bai PAH-rah_____?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Does this train/bus stop in_____?",
+    "t": "Este tren/autobús para en_____?",
+    "pron": "EHS-teh trehn/ow-toh-BOOS PAH-rah ehn_____?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "When does the train/bus for_____ leave?",
+    "t": "Cando marcha o tren/autobús que vai para_____?",
+    "pron": "KAHN-doh MAHR-chah oh trehn/ow-toh-BOOS keh vai PAH-rah____?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "When will this train/bus arrive in_____?",
+    "t": "Cando chega este tren/autobús a_____?",
+    "pron": "KAHN-doh CHEH-gah EHS-teh trehn/ow-toh-BOOS ah____?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "How do I get to _____?",
+    "t": "Como vou a _____?",
+    "pron": "KOH-moh BOH-oo ah____?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the train station?",
+    "t": "...á estación de tren?",
+    "pron": "AH ehs-tah-THYOHN deh trehn?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the bus station?",
+    "t": "...á estación de autobuses?",
+    "pron": "AH ehs-tah-THYOHN deh ow-toh-BOO-sehs?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the airport?",
+    "t": "...ó / ao aeroporto?",
+    "pron": "OH / AH-oh ah-eh-ROH-pohr-toh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...downtown?",
+    "t": "...ó / ao centro?",
+    "pron": "OH / AH-oh THEHN-troh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the youth hostel?",
+    "t": "...ó / ao albergue da xuventude?",
+    "pron": "OH / AH-oh ahl-BEHR-geh dah zhoo-VEHN-tood",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the _____ hotel?",
+    "t": "...ó / ao hotel _____?",
+    "pron": "OH / AH-oh OH-tehl_____?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the American/Canadian/Australian/British consulate?",
+    "t": "...ó / ao consulado dos Estados Unidos/de Canadá/de Australia/do Reino Unido?",
+    "pron": "OH / AH-oh konh-soo-LAH-doh dohs ehs-TAH-dohs oo-NEE-dohs/deh kah-nah-DAH/deh ows-TRAH-lyah/doh RAY-noh oo-NEE-doh?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Where are there a lot of...",
+    "t": "Onde hai moitos...",
+    "pron": "OHN-deh ai MOY-tohs...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...hotels?",
+    "t": "...hoteis?",
+    "pron": "oh-TAYS?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...restaurants?",
+    "t": "...restaurantes?",
+    "pron": "rehs-tow-RAHN-tehs",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...bars?",
+    "t": "...bares?",
+    "pron": "BAH-rehs",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...sites to see?",
+    "t": "...sitios para visitar?",
+    "pron": "SEE-tyohs PAH-rah bee-SEE-tahr",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Can you show me on the map?",
+    "t": "Pódesme sinalar no mapa?",
+    "pron": "POH-dehs-meh see-NAH-lahr noh MAH-pah?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "street",
+    "t": "rúa",
+    "pron": "ROO-ah",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn left.",
+    "t": "Vire á esquerda / Xire á esquerda.",
+    "pron": "BEE-reh AH ehs-KEHR-dah / SHEE-reh AH ehs-KEHR-dah",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn right.",
+    "t": "Vire á dereita / Xire á dereita.",
+    "pron": "BEE-reh AH deh-RAY-tah / SHEE-reh AH deh-RAY-tah",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "left",
+    "t": "esquerda",
+    "pron": "ehs-KEHR-dah",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "right",
+    "t": "dereita",
+    "pron": "deh-RAY-tah",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "straight ahead",
+    "t": "recto",
+    "pron": "REHK-toh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "towards the _____",
+    "t": "cara a _____",
+    "pron": "KAH-rah ah",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "past the _____",
+    "t": "despois de _____",
+    "pron": "dehs-POYS deh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "before the _____",
+    "t": "antes de _____",
+    "pron": "ahn-TEHS deh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Watch for the _____.",
+    "t": "Vixía o/a/os/as _____.",
+    "pron": "vee-ZHYAH oh/ah/ohs/ahs____",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "intersection",
+    "t": "intersección",
+    "pron": "een-tehr-sehk-THYOHN",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "north",
+    "t": "norte",
+    "pron": "NOHR-teh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "south",
+    "t": "sur",
+    "pron": "soor",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "east",
+    "t": "leste",
+    "pron": "LEHS-teh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "west",
+    "t": "oeste",
+    "pron": "oh-EHS-teh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "uphill",
+    "t": "costa arriba",
+    "pron": "KOHS-tah ah-RREE-bah",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "downhill",
+    "t": "costa abaixo",
+    "pron": "KOHS-tah ah-BAI-shoh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Taxi!",
+    "t": "Taxi!",
+    "pron": "TAHK-see!",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me to _____, please.",
+    "t": "Léveme a _____, por favor.",
+    "pron": "LEH-beh-meh ah_____, pohr FAH-bohr",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "How much does it cost to get to _____?",
+    "t": "Canto custa chegar a _____?",
+    "pron": "KAHN-toh KOOS-tah CHEH-gahr ah____?",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me there, please.",
+    "t": "Léveme alá, por favor.",
+    "pron": "LEH-beh-meh ah-LAH, pohr FAH-bohr",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Do you have any rooms available?",
+    "t": "Ten algún cuarto dispoñible?",
+    "pron": "tehn ahl-GOON KWAHR-toh dees-POH-nyee-bleh?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "How much is a room for one person/two people?",
+    "t": "Canto custa un cuarto para unha/dúas persoa/persoas?",
+    "pron": "KAHN-toh KOOS-tah oon KWAHR-toh PAH-rah OON-gah/DOO-ahs pehr-SOH-ah/pehr-SOH-ahs?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Does the room come with...?",
+    "t": "O cuarto ten...?",
+    "pron": "oh KWAHR-toh tehn___?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a bathroom?",
+    "t": "...baño?",
+    "pron": "BAH-nyoh",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a telephone?",
+    "t": "...teléfono?",
+    "pron": "teh-LEH-foh-noh?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a TV?",
+    "t": "...televisión?",
+    "pron": "teh-leh-bee-THYOHN?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "May I see the room first?",
+    "t": "Podo ver o cuarto primeiro?",
+    "pron": "POH-doh behr oh KWAHR-toh pree-MAY-roh?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have anything quieter?",
+    "t": "Ten algo máis silencioso?",
+    "pron": "tehn AHL-goh MAH-ees see-lehn-THYOH-soh?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bigger?",
+    "t": "...máis grande?",
+    "pron": "MAH-ees GRAHN-deh?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cleaner?",
+    "t": "...máis limpo?",
+    "pron": "MAH-ees LEEM-poh?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cheaper?",
+    "t": "...máis barato?",
+    "pron": "MAH-ees bah-RAH-toh?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "De acordo, quedo con ela.",
+    "pron": "deh ah-KOHR-doh, KEH-doh kohn EH-lah",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I will stay for _____ night(s).",
+    "t": "Vou quedar _____ noite(s).",
+    "pron": "VOH-oo KEH-dahr_____NOY-teh(s)",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you suggest another hotel?",
+    "t": "Pódeme suxerir outro hotel?",
+    "pron": "POH-deh-meh soo-SHEH-reer oh-OO-troh OH-tehl?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have a safe lockers?",
+    "t": "Ten caixa de seguridade?",
+    "pron": "tehn KAI-shah deh seh-goo-REE-dah-deh?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Is breakfast/supper included?",
+    "t": "O almorzo está incluído? / A cea está incluída?",
+    "pron": "oh ahl-MOHR-thoh ehs-TAH een-kloo-EE-doh? / ah theah ehs-TAH een-kloo-EE-dah?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "What time is breakfast/supper?",
+    "t": "Cando se almorza/cea?",
+    "pron": "KAHN-doh seh ahl-MOHR-thah/THEH-ah",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Please clean my room.",
+    "t": "Por favor, limpe o meu cuarto.",
+    "pron": "pohr FAH-bohr, LEEM-peh oh MEH-oo KWAHR-toh",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you wake me at _____?",
+    "t": "Pódeme espertar ás _____?",
+    "pron": "POH-deh-meh ehs-PEHR-tahr AHS___?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I want to check out.",
+    "t": "Vou marchar.",
+    "pron": "BOH-oo MAHR-chahr",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "A table for one person/two people, please.",
+    "t": "Unha mesa para unha persoa/dúas persoas, por favor.",
+    "pron": "OON-gah MEH-sah PAH-rah OON-gah pehr-SOH-ah/DOO-ahs pehr-SOH-ahs, pohr FAH-bohr",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look at the menu, please?",
+    "t": "Podo ver a carta / o menú, por favor?",
+    "pron": "POH-doh behr ah KAHR-tah/oh meh-NOO, pohr FAH-bohr?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look in the kitchen?",
+    "t": "Podo ver a cociña?",
+    "pron": "POH-doh behr ah koh-THEE-nyah?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a house specialty?",
+    "t": "Teñen algunha especialidade da casa?",
+    "pron": "TEH-nyehn ahl-GOO-nyah ehs-peh-thyah-LEE-dah-deh dah KAH-sah?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a local specialty?",
+    "t": "Teñen algún prato típico do país?",
+    "pron": "TEH-nyehn ahl-GOON PRAH-toh TEE-pee-koh doh pah-EES?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I'm a vegetarian.",
+    "t": "Son vexetariano.",
+    "pron": "sohn veh-sheh-TAH-ryah-noh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat pork.",
+    "t": "Non como porco.",
+    "pron": "nohn KOH-moh POHR-koh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat beef.",
+    "t": "Non como carne de vaca.",
+    "pron": "nohn KOH-moh KAHR-neh deh BAH-kah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I only eat kosher food.",
+    "t": "Só como comida kosher.",
+    "pron": "SOH KOH-moh koh-MEE-dah KOH-shehr",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can you make it \"lite\", please?",
+    "t": "Pódemo facer máis lixeiro?",
+    "pron": "POH-deh-moh FAH-thehr MAIS lee-SHEI-roh? / con menos aceite/manteiga/graxa",
+    "note": "less oil/butter/lard",
+    "section": "Eating"
+   },
+   {
+    "en": "fixed-price meal",
+    "t": "menú do día",
+    "pron": "meh-NOO doh DYAH",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "à la carte",
+    "t": "á carta",
+    "pron": "AH KAHR-tah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "breakfast",
+    "t": "almorzo",
+    "pron": "ahl-MOHR-soh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "lunch",
+    "t": "xantar",
+    "pron": "SHAHN-tahr",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": "merenda",
+    "pron": "meh-REHN-dah",
+    "note": "meal",
+    "section": "Eating"
+   },
+   {
+    "en": "supper",
+    "t": "cea",
+    "pron": "THEA",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want _____.",
+    "t": "Quero _____.",
+    "pron": "KEH-roh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want a dish containing _____.",
+    "t": "Quero un prato que teña _____.",
+    "pron": "KEH-roh oon PRAH-toh keh TEH-nyah______",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "chicken",
+    "t": "polo",
+    "pron": "POH-loh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beef",
+    "t": "carne de vaca",
+    "pron": "KAHR-neh de BAH-kah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "fish",
+    "t": "peixe",
+    "pron": "PAY-sheh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "ham",
+    "t": "xamón",
+    "pron": "shah-MOHN",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "sausages",
+    "t": "embutidos",
+    "pron": "ehm-boo-TEE-dohs",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "cheese",
+    "t": "queixo",
+    "pron": "KAY-shoh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "eggs",
+    "t": "ovos",
+    "pron": "OH-bohs",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salad",
+    "t": "ensalada",
+    "pron": "ehn-sah-LAH-dah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) vegetables",
+    "t": "vexetais (frescos)",
+    "pron": "beh-SHEH-tais (FREHS-kohs)",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) fruit",
+    "t": "froita (fresca)",
+    "pron": "FROY-tah (FREHS-kah)",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "bread",
+    "t": "pan",
+    "pron": "pahn",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "toast",
+    "t": "torrada/tosta",
+    "pron": "tohr-RAH-dah/TOHS-tah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "noodles",
+    "t": "fideos",
+    "pron": "FEE-deh-ohs",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "rice",
+    "t": "arroz",
+    "pron": "AH-rrohz",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beans",
+    "t": "fabas/feixóns",
+    "pron": "FAH-bahs/fay-SHOHNS",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a glass of _____?",
+    "t": "Pódeme traer un vaso de _____?",
+    "pron": "POH-deh-meh TRAH-ehr oon BAH-soh deh_____?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a cup of _____?",
+    "t": "Pódeme traer unha cunca de _____?",
+    "pron": "POH-deh-meh TRAH-ehr OO-nyah KOON-kah deh_____?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a bottle of _____?",
+    "t": "Pódeme traer unha botella de _____?",
+    "pron": "POH-deh-meh TRAH-ehr OO-nyah boh-TEH-lyah deh_______?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "coffee",
+    "t": "café",
+    "pron": "kah-FEH",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": "té",
+    "pron": "TEH",
+    "note": "drink",
+    "section": "Eating"
+   },
+   {
+    "en": "juice",
+    "t": "zume",
+    "pron": "SOO-moh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(bubbly) water",
+    "t": "auga con gas",
+    "pron": "OW-gah kohn gahs",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "water",
+    "t": "auga",
+    "pron": "OW-gah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beer",
+    "t": "cervexa",
+    "pron": "sehr-BEH-shah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "red/white wine",
+    "t": "viño tinto/branco",
+    "pron": "BEE-nyoh TEEN-toh/BRAHN-koh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have some _____?",
+    "t": "Pódeme traer un pouco de _____?",
+    "pron": "POH-deh-meh TRAH-ehr oon poh-OO-koh deh____?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salt",
+    "t": "sal",
+    "pron": "SAHL",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "black pepper",
+    "t": "pementa negra",
+    "pron": "peh-MEHN-tah NEH-grah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "butter",
+    "t": "manteiga",
+    "pron": "mahn-TAY-gah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Excuse me, waiter?",
+    "t": "Desculpe, camareiro?",
+    "pron": "dehs-KOOL-peh, cah-mah-RAY-roh?",
+    "note": "getting attention of server",
+    "section": "Eating"
+   },
+   {
+    "en": "I'm finished.",
+    "t": "Xa rematei.",
+    "pron": "shah reh-MAH-tay",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "It was delicious.",
+    "t": "Estivo moi bo.",
+    "pron": "ehs-TEE-boh moy boh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Please clear the plates.",
+    "t": "Pode levar os pratos.",
+    "pron": "POH-deh LEH-vahr ohs PRAH-tohs",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "The check, please.",
+    "t": "A conta, por favor.",
+    "pron": "ah KOHN-tah, pohr FAH-bohr",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Do you accept American/Australian/Canadian dollars?",
+    "t": "Aceptan dólares americanos/australianos/canadenses?",
+    "pron": "ahk-THEHP-tahn DOH-lah-rehs ah-meh-REE-kah-nohs/ows-trah-LYAH-nohs/kah-nah-DEHN-sehs?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept British pounds?",
+    "t": "Aceptan libras esterlinas?",
+    "pron": "ahk-THEHP-tahn LEE-brahs ehs-tehr-LEE-nahs?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept credit cards?",
+    "t": "Aceptan tarxetas de crédito?",
+    "pron": "ahk-THEHP-tahn tahr-SHEH-tahs deh KREH-dee-toh?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change money for me?",
+    "t": "Pode cambiarme/trocarme cartos/diñeiro?",
+    "pron": "POH-deh kahm-BYAHR-meh/troh-KAHR-meh KAHR-tohs/dee-NAY-roh?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get money changed?",
+    "t": "Onde podo cambiar/trocar cartos/diñeiro?",
+    "pron": "OHN-deh POH-doh KAHM-byahr/TROH-kahr KAHR-tohs/dee-NAY-roh?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change a traveler's check for me?",
+    "t": "Pode cambiarme/trocarme cheques de viaxe?",
+    "pron": "POH-deh kahm-BYAHR-meh/troh-KAHR-meh CHEH-kehs deh BYAH-sheh?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get a traveler's check changed?",
+    "t": "Onde podo cambiar/trocar cheques de viaxe?",
+    "pron": "OHN-deh POH-doh KAHM-byahr/TROH-kahr CHEH-kehs deh BYAH-sheh?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "What is the exchange rate?",
+    "t": "Canto é a taxa de cambio?",
+    "pron": "KAHN-toh EH ah TAH-shah deh KAHM-byoh?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where is an automatic teller machine (ATM)?",
+    "t": "Onde hai un caixeiro automático?",
+    "pron": "OHN-deh eye oon kai-SHEI-roh ow-toh-MAH-tee-koh?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you have this in my size?",
+    "t": "Ten isto na miña talla?",
+    "pron": "tehn EES-toh nah MEE-nyah TAH-lyah?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "How much is this?",
+    "t": "Canto custa isto?",
+    "pron": "KAHN-toh KOOS-tah EES-toh?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "That's too expensive.",
+    "t": "É demasiado caro.",
+    "pron": "EH deh-mah-SYAH-doh KAH-roh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Would you take _____?",
+    "t": "Doulle _____ (lit. \"I give you ____\")",
+    "pron": "DWOH-lyeh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "expensive",
+    "t": "caro",
+    "pron": "KAH-roh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "cheap",
+    "t": "barato",
+    "pron": "bah-RAH-toh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I can't afford it.",
+    "t": "Non o podo pagar.",
+    "pron": "nohn oh POH-doh PAH-gahr",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I don't want it.",
+    "t": "Non o quero.",
+    "pron": "nohn oh KEH-roh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "You're cheating me.",
+    "t": "Estame enganando.",
+    "pron": "ehs-TAH-meh ehn-gah-NAHN-doh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I'm not interested.",
+    "t": "Non estou interesado.",
+    "pron": "nohn EHS-tow een-teh-reh-SAH-doh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "De acordo, lévoo.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Can I have a bag?",
+    "t": "Pódeme dar unha bolsa?",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Do you ship (overseas)?",
+    "t": "Fan envíos (ó/ao estranxeiro)?",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I need...",
+    "t": "Necesito...",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...brush.",
+    "t": "...un cepillo.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...comb.",
+    "t": "...un peite.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...toothpaste.",
+    "t": "...pasta de dentes.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a toothbrush.",
+    "t": "...un cepillo de dentes.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...feminine napkins.",
+    "t": "...compresas.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...tampons.",
+    "t": "...tampóns.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...soap.",
+    "t": "...xabón.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...shampoo.",
+    "t": "...xampú.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...deodorant.",
+    "t": "...desodorante.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...perfume.",
+    "t": "...perfume.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...pain reliever.",
+    "t": "...unha aspirina.",
+    "pron": "...",
+    "note": "e.g., aspirin or ibuprofen",
+    "section": "Shopping"
+   },
+   {
+    "en": "...cold medicine.",
+    "t": "...un medicamento para o constipado/arrefriado/catarro.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...shaving cream.",
+    "t": "...crema de afeitar.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...stomach medicine.",
+    "t": "....un medicamento para o estómago",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a razor.",
+    "t": "...unha folla de afeitar/navalla.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an umbrella.",
+    "t": "...un paraugas.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...sunblock lotion.",
+    "t": "...protector solar.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a postcard.",
+    "t": "...unha postal.",
+    "pron": "OOHN-gah POHS-tahl",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...postage stamps.",
+    "t": "...selos.",
+    "pron": "SEH-lohs",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...batteries.",
+    "t": "...pilas.",
+    "pron": "PEE-lahs",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...writing paper.",
+    "t": "...papel para escribir.",
+    "pron": "PAH-pehl PAH-rah ehs-KREE-beer",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a pencil.",
+    "t": "...un lapis.",
+    "pron": "oon LAH-pees",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a pen.",
+    "t": "...un bolígrafo.",
+    "pron": "oon boh-LEE-grah-foh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language books.",
+    "t": ".. libros en inglés.",
+    "pron": "LEE-brohs ehn een-GLEHS",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language magazines.",
+    "t": "...revistas en inglés.",
+    "pron": "reh-BEES-tahs ehn een-GLEHS",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-language newspaper.",
+    "t": "...un xornal en inglés.",
+    "pron": "oon SHOHR-nahl een-GLEHS",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-Galician dictionary.",
+    "t": "...un dicionario inglés-galego.",
+    "pron": "oon deek-THYOH-nah-ryoh een-GLEHS-gah-LEH-goh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I want to rent a car.",
+    "t": "Quero alugar un coche.",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Can I get insurance?",
+    "t": "Podo facer un seguro?",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "stop",
+    "t": "stop",
+    "pron": "...",
+    "note": "on a street sign",
+    "section": "Driving"
+   },
+   {
+    "en": "one way",
+    "t": "sentido único",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "yield/Give Way",
+    "t": "ceda o paso",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "no parking",
+    "t": "prohibido aparcar/prohibido estacionar",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "speed limit",
+    "t": "límite de velocidade/velocidade máxima",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "gas (petrol) station",
+    "t": "gasolineira/estación de servizo",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "petrol",
+    "t": "gasolina",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "diesel",
+    "t": "gasóleo/diésel",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "It's his/her fault!",
+    "t": "A culpa é del/dela!",
+    "pron": "...",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "It's not what its seems.",
+    "t": "Non é o que parece.",
+    "pron": "...",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I can explain it all.",
+    "t": "Pódollo explicar todo.",
+    "pron": "...",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I haven't done anything wrong.",
+    "t": "Eu non fixen nada.",
+    "pron": "...",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I swear I didn't do it Mr. Officer.",
+    "t": "Xúrolle que non fun eu, axente.",
+    "pron": "...",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "It was a misunderstanding.",
+    "t": "Foi un malentendido.",
+    "pron": "...",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Where are you taking me?",
+    "t": "Onde me leva?",
+    "pron": "...",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Am I under arrest?",
+    "t": "Estou detido?",
+    "pron": "...",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I am an American/Australian/British/Canadian citizen.",
+    "t": "Son cidadán estadounidense/australiano/británico/canadense.",
+    "pron": "...",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to the American/Australian/British/Canadian embassy.",
+    "t": "Quero falar coa embaixada estadounidense/australiana/británica/canadense.",
+    "pron": "...",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to the American/Australian/British/Canadian consulate.",
+    "t": "Quero falar co consulado estadounidense/australiano/británico/canadense.",
+    "pron": "...",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to a lawyer.",
+    "t": "Quero falar cun avogado.",
+    "pron": "...",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Can I just pay a fine now?",
+    "t": "Podo pagar unha multa agora mesmo?",
+    "pron": "...",
+    "note": null,
+    "section": "Authority"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

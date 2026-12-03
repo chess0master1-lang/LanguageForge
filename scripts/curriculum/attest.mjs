@@ -18,7 +18,7 @@ const { COURSES } = await import(new URL('js/data/courses/index.js', root));
 const { packByCode } = await import(new URL('js/data/pack-index.js', root));
 const { grade, normalize } = await import(new URL('js/core/grading.js', root));
 const { usedTargets } = await import(new URL('js/core/exercises.js', root));
-const { buildBrief, isFoundation } = await import(new URL('brief.mjs', import.meta.url));
+const { buildBrief, isFoundation, REGISTER_RX } = await import(new URL('brief.mjs', import.meta.url));
 import { spawnSync } from 'node:child_process';
 
 const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
@@ -135,7 +135,9 @@ export function validate(id, sections, course, brief) {
     const secs = sections.filter(s => s.level === p.level);
     if (p.text && !secs.some(s => s.text)) errors.push(`plan: ${p.level} needs a reading text`);
     if (['B2', 'C1', 'C2'].includes(p.level) && !secs.some(s => s.text)) warnings.push(`${p.level}: no reading text in the block`);
-    if (!secs.some(s => s.writing)) warnings.push(`${p.level}: no writing task in the block`);
+    if (p.writing && !secs.some(s => s.writing)) errors.push(`plan: ${p.level} needs a writing task with a model answer`);
+    else if (!secs.some(s => s.writing)) warnings.push(`${p.level}: no writing task in the block`);
+    if (p.register && !secs.some(s => REGISTER_RX.test(`${s.title} ${(s.can || []).join(' ')} ${s.grammar?.title || ''}`))) errors.push(`plan: ${p.level} needs a unit teaching register (formal/informal/professional address) named as such`);
   }
   // attestation
   const failing = [];
@@ -230,10 +232,17 @@ export default makeCourse({
   return id;
 }
 
-if (process.argv[1] && /attest\.mjs$/.test(process.argv[1])) {
+if (process.argv[1] && /(^|[\\/])attest\.mjs$/.test(process.argv[1])) {
   const [id, path] = process.argv.slice(2);
   const doInstall = process.argv.includes('--install');
-  const bi = process.argv.indexOf('--block'), block = bi > 0 ? +process.argv[bi + 1] : 1;
+  // --block auto: the next free block file (a new block for cells found missing later); a sections.json already
+  // installed (report.json records installedAs) is never installed twice under auto numbering
+  const bi = process.argv.indexOf('--block'), auto = bi > 0 && process.argv[bi + 1] === 'auto';
+  const fileOf = n => `js/data/courses/ext-adv-${id}${n > 1 ? `-${n}` : ''}.js`;
+  let block = bi > 0 && !auto ? +process.argv[bi + 1] : 1;
+  if (auto) { block = 1; while (existsSync(new URL(fileOf(block), root))) block++; }
+  const priorReport = (() => { try { return readJson(`${dirname(path)}/report.json`); } catch { return null; } })();
+  if (auto && priorReport?.installedAs) { console.log(`${id}: already installed as ${priorReport.installedAs}; nothing to do`); process.exit(0); }
   const brief = buildBrief(id);
   let course = COURSES[id] || (brief.foundation ? { id, name: brief.name, script: brief.script, dir: brief.dir, translit: brief.translit, charTokens: brief.charTokens, articles: [], verbs: [], vocab: [], grammar: [], dialogues: [], texts: [], scenarios: [] } : null);
   if (!course) { console.error(`no authored course or sentence pack for ${id}`); process.exit(2); }
@@ -246,7 +255,7 @@ if (process.argv[1] && /attest\.mjs$/.test(process.argv[1])) {
   // Re-checking a block that is already installed: judge it against the course WITHOUT that block (its own unit range),
   // with the plan it was installed under, so corrections can be re-validated and reinstalled in place.
   const installed = new URL(`js/data/courses/ext-adv-${id}${block > 1 ? `-${block}` : ''}.js`, root);
-  if (existsSync(installed)) {
+  if (!auto && existsSync(installed)) {
     const m = readFileSync(installed, 'utf8').match(/advBlock\('[^']+', (\d+), /);
     if (m) {
       const first = +m[1], lastN = first + sections.length - 1, inBlock = n => n >= first && n <= lastN;
@@ -261,6 +270,6 @@ if (process.argv[1] && /attest\.mjs$/.test(process.argv[1])) {
   console.log(`${id}: ${r.ok ? 'PASS' : 'FAIL'} — ${r.sections} sections, ${r.words} words, ${Math.round((r.attested || 0) * 100)}% attested (${Math.round((r.verbatim || 0) * 100)}% verbatim), ${r.dropped.length} words already taught dropped, ${r.errors.length} errors, ${r.warnings.length} warnings`);
   for (const e of r.errors.slice(0, 25)) console.log('  ✗', e);
   for (const w of r.warnings.slice(0, 10)) console.log('  ·', w);
-  if (r.ok && doInstall) { const stem = install(id, sections, brief.first, brief, r, block); console.log(`  installed js/data/courses/${stem}.js (units ${brief.first}–${brief.first + sections.length - 1}${brief.foundation ? ', new base course' : ''})`); }
+  if (r.ok && doInstall) { const stem = install(id, sections, brief.first, brief, r, block); writeFileSync(`${dirname(path)}/report.json`, JSON.stringify({ id, ...r, first: brief.first, installedAs: stem }, null, 1)); console.log(`  installed js/data/courses/${stem}.js (units ${brief.first}–${brief.first + sections.length - 1}${brief.foundation ? ', new base course' : ''})`); }
   process.exit(r.ok ? 0 : 1);
 }

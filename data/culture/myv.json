@@ -1,0 +1,3275 @@
+{
+ "id": "myv",
+ "name": "Erzya",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "myv",
+ "countries": [
+  {
+   "name": "Russia",
+   "iso2": "RU",
+   "share": 0.31,
+   "cldrStatus": "official_regional",
+   "url": "https://en.wikivoyage.org/wiki/Russia",
+   "rev": 5446388,
+   "respect": [
+    "Russians are generally reserved and well-mannered, and tend to be more traditional than other Europeans. This is partly due to the influence of the Russian Orthodox Church, which is a major force in Russian society.",
+    "Russians take three names, a first given name (имя), a patronymic (отчество), and a family last name (фамилия). The patronymic is the name of one's father plus an ending of -ovich, -yevich, or -yich for men, -yevna, -ovna or -ichna for women. For example, if the father's name is Пётр (Pyotr), the patronymic would be Петрович (Petrovich) for a man, and Петровна (Petrovna) for a woman. To use someone's name informally, you can refer to them using the first or (less commonly) last name, while to do so formally would require either first name + patronymic, or a title + last name. For example, the biologist Ivan Petrovich Pavlov (Иван Петрович Павлов) can be referred to informally as Ivan (if you knew him personally). To refer to him more formally — and you generally should stick to formal modes of address unless prompted otherwise — you would need to refer to him as Dr. Pavlov or Ivan Petrovich.",
+    "Family names also vary based on gender, often with an \"a\" added to the end of the male last name for the female version. For instance, the ballet dancer Anna Pavlova shares the same surname with the biologist, except her surname is spelt Pavlova.",
+    "But it gets even harder! Russians love diminutives, which are essentially nicknames or \"shortenings,\" for just about everything, including names. Most names can be shortened into three or four variants—\"cute\" nicknames usually have an insert like -en'k, -echk, -ochk, -ushk, or -yush, like Masha → Mashen'ka (Машенька) or Katya → Katyusha (Катюша). Some of the more common ones are listed in the Russian phrasebook. Generally, you should avoid addressing people with these until you know them well.",
+    "Smiling is traditionally reserved for friends and close acquaintances. Smiling at someone you don't know could get someone to think you're mocking or making fun of them. Sales assistants and public servants are normally expected to look serious and businesslike.",
+    "Russians, in general, are considered straightforward. They're quite comfortable with expressing their thoughts clearly, and they prefer to get straight to the point. Don't be put off if people deliver brief, terse answers at first – this does not mean that they are uninterested in you.",
+    "It is a social expectation to show respect to the elderly and authority figures.",
+    "Try to learn a few Russian phrases and words. Even just using the Russian equivalents of 'hello' (zdrástvuytye), 'please' (pozháluysta) and 'thank you' (spasíbo) will make a noticeable difference. See: Russian phrasebook#Basics.",
+    "Punctuality is encouraged. You don't have to arrive exactly at the right time but being too late or coming too early won't give you any points. Always warn Russians if you have no chance of coming more-or-less on time.",
+    "Despite stereotypes, public drunkenness is frowned upon in Russia.",
+    "Women are traditionally treated with chivalry. For women travellers, there is a good possibility that Russian male friends could pay their bills at restaurants, open every door in front of them, offer their hand to help them climb down that little step or help them carry anything heavier than a handbag. Male travellers should understand that Russian women will expect these subtleties.",
+    "Russians have a marvellously and intimately quiet way of speaking with one another in public. Try to follow suit.",
+    "Political discourse is incredibly sensitive; many people, especially those who are opposed to Putin and the Russian government, have been harassed and targeted for their views. The frustration with that on one hand, and people wanting to keep out of trouble or just trusting the government on the other, has affected relations between friends and family. A stranger trying to discuss the issues is hardly welcomed.",
+    "The ongoing Russo–Ukrainian war is an extremely controversial subject.",
+    "Vladimir Putin is a highly controversial figure. While his supporters praise him for restoring Russia's status as a great power, many of his critics view him a corrupt and authoritarian leader who has eroded the freedom of opinion and expression.",
+    "Many Russians believe that the state-sponsored doping scandal that led to bans on Russian athletes are at best far-fetched allegations and actually just a pretext for political pressure on Russia.",
+    "The Abkhazia conflict, the Georgian–Ossetian conflict, Russia's relations with Georgia, Russia's relations with the West, and the status of ethnic Russians in the Baltics are sensitive issues in some circles.",
+    "Russia has a long history of turbulent events. You should tread carefully when discussing the following subjects:",
+    "Russian Empire — Many Russians are proud of its achievements.",
+    "World War II — Every Russian family has relatives among the 25–30 million who died. Russians are very proud of the achievements and sacrifices of their soldiers. As in many other European countries, the display of Nazi symbols, or denial of the crimes committed by Nazi Germany (including the Holocaust) is illegal in Russia.",
+    "Soviet Union — Russians are both proud of the achievements of the Soviet era and ashamed of its failings. Mikhail Gorbachev is widely disliked due to his role in the collapse of the USSR.",
+    "The Yeltsin years — Many Russians hold Boris Yeltsin, the first president of post-Soviet Russia, responsible for diminishing Russia's position as a major world power, and the 1990s are remembered with pain and anguish.",
+    "Conflict with the North Caucasus — The Chechen wars and the Beslan school siege are still very much open wounds in the national consciousness.",
+    "There are also social issues:",
+    "Relations with Russia's ethnic minorities are a sensitive issue that is best avoided. While most ethnic Russians believe that Russia has always embraced cultural diversity and treated its ethnic minorities well, some members of ethnic minorities resent what they see as discrimination, for example in terms of disproportionate military mobilization and war casualties relative to ethnic Russians, and forced cultural assimilation policies first adopted during the time of the Tsars.",
+    "Russians generally do not take kindly to foreign criticism of their country.",
+    "Despite having been severely repressed under communism, the Russian Orthodox Church and (in some regions) Sunni Islam have become very influential in Russian politics since the fall of the Soviet Union. The Russian Orthodox Church is the state religion and adhered to by the majority of Russians, though freedom of religion is generally respected, and some Muslim areas such as Chechnya have been granted the right to implement Sharia law. Most Russians are believers and are respectful toward religion but do not very actively practise it.",
+    "Russia has a blasphemy law that harshly punishes disrespectful behavior towards religion. In 2017, the law was used to prosecute a 22-year old blogger for playing Pokémon Go in a Russian Orthodox cathedral. Irreligion is not persecuted, but be careful not to say or do anything that religious people might find offensive.",
+    "Jehovah's Witness is banned and classified as extremists in Russia.",
+    "When visiting churches, you are required to dress modestly. What this means: no flip-flops, sleeveless tops, shorts, short skirts, trainers, bright makeup, or bright clothing. Men are required to take their hats off, and women are required to cover their hair with a shawl or veil before entering a church. Additionally, it's disrespectful to take pictures, record videos, or talk loudly in churches.",
+    "When visiting mosques, do not wear any symbol of another religion. Otherwise, behave with the same restraint as outlined above.",
+    "Be very careful when visiting folk religions' shrines in ethnic minority areas. Most often, this can be encountered in Siberia and the Far East, but similar beliefs may also be shared by some of European Russia's ethnicities who syncretize Orthodox Christianity with traditional beliefs (Mari, Erzya, Moksha, Ossetians, etc.) You never know which kind of behavior would be considered there as irreverent. Even a small, seemingly unassuming grove may be seen by locals as a house of spirits. When in doubt, ask or observe locals.",
+    "If you've been invited to a Russian person's home, do not show up empty-handed. It's customary to bring your Russian hosts a gift as a form of respect, usually some kind of food or beverage, like wine - if you know they drink it.",
+    "If you plan to give your Russian host(s) flowers, only give them odd-numbered flowers; even-numbered flowers are usually brought to funerals. Avoid gifting your Russian host(s), especially a woman in a relationship, yellow flowers, as the colour is associated with infidelity in Russia. Many locals also believe that some flowers may not fit for a specific situation – for example, the red carnations are looking nice as a gift for an old lady but strange for a young one, the roses may seem too immodest if you're not familiar enough with the host(s), etc.",
+    "Do not give a baby gift until after the baby is born to a particular family. It is bad luck to do so sooner. Verbal congratulations before a person's birthday is often thought as impolite.",
+    "Always take off your shoes before entering someone's house, people don't wear shoes at home in Russia.",
+    "If you've been invited to a Russian person's home, dress modestly. However this rule may not apply to young people.",
+    "When traveling by a long distance train, it's polite to share some of your food with your fellow passengers nearby if you eat it - if it's a food that can be shared, like sweets. It is also quite common to chat with your train neighbours, but it's also usually the case for long-distance travels like travelling on Trans-Siberian Railway, not short ones like Sapsan.",
+    "Russians believe in a variety of superstitions. Here are a few superstitions to be mindful of:",
+    "Do not whistle inside someone's house; Russians believe that whistling inside someone's house will make the owner of the house poor.",
+    "Do not shake hands with someone, kiss someone, greet someone, or give someone something over a threshold; Russians believe that these actions bring bad luck.",
+    "Do not open an umbrella within a room and do not be too unlucky to break a mirror; both allegedly bring a misfortune.",
+    "By world standards, Russians are especially kind to animals. Russian literature and popular culture often portray animals as innocent, loyal, and morally uncomplicated compared with people. Soviet culture also strongly encouraged affection for nature and animals. Russians will commonly feed stray cats and dogs, rescue injured animals, and tolerate animals in apartment blocks and courtyards, with residents often providing them with an abundance of food and water. Treat all animals well in Russia (of course you really should do this worldwide); any semblance of cruelty will not be tolerated."
+   ],
+   "talk": [
+    "Russian is the main language of Russia. The language is a member of the East Slavic language family and is closely related to Ukrainian and Belarusian, but with only limited mutual intelligibility. Other Slavic languages, such as Bulgarian and Croatian, are not mutually intelligible but still share a slight similarity. Russian is considered one of the most difficult European languages for an English speaker to learn, mostly because of very complicated grammar. You will not learn the language in a short time; concentrate on learning some key \"courtesy\" phrases, and the Cyrillic alphabet (e.g. \"ресторан\" spells \"restoran\" in the Roman alphabet, which means \"restaurant\") so you have a chance to recognize street names, labels, and public signs. Familiarizing yourself with Cyrillic is immensely helpful, not only for Russia but for several other countries as well, and not very difficult.",
+    "Learning Russian can be challenging for those who don't speak a Slavic language. The script, Cyrillic, uses many letters of the Latin alphabet but assigns many of them different sounds. The language employs three grammatical genders (masculine, feminine, and neuter), six grammatical cases, and free-fall stress, all of which conspire to make it a difficult prospect for the native English speaker.",
+    "English is the most popular foreign language. Although younger, educated Russians and those working in the service industry know enough English to have a basic conversation, very little of it is spoken, even in Moscow and St. Petersburg. Some knowledge of Russian is therefore essential for the independent traveller.",
+    "Any knowledge of Russian is bound to impress the locals, regardless of fluency. This said, Russians who are able to speak English will, in some cases, offer to communicate in English, even if you try to talk to them in Russian. Don't be taken aback by this as it is not intended to discourage your efforts; Russians generally do not consider it good manners to speak to someone in a language they don't understand.",
+    "As the quality of instruction of foreign languages in normal schools isn't that well developed, those who speak English may deny that they know the language out of fear of being misunderstood or discouraged. Chances are, you may be one of the very few fluent English speakers a Russian local has ever come across.",
+    "Russia has more than 150 indigenous and ethnic minority languages and claims to support most of them. Soviet linguists documented them in the first few decades of the USSR and made sure they were given Cyrillic writing systems (except Karelian, Veps, Ingrian, Votic, and maybe a couple of others). Some were made local co-official languages. Southern parts of Russia are home to Turkic, Mongolian, and Tungusic languages; the north has Finnic and Samoyed tongues. The southwest corner has a great variety of Caucasian languages, while the northeast has a few Chukotko-Kamchatkan and Eskaleut languages. There are also two language isolates (Ket and Nivkh), and a tiny Yukaghir family of just two languages; each of these are based in Siberia. Nevertheless, most Russian citizens are able to speak Russian regardless of what their native tongue is, so learning the regional languages is not essential to communicate.",
+    "The liturgical language in Russian Orthodox church services is Church Slavonic, which differs considerably from any modern Slavic language; it is in fact more closely related to Bulgarian and Serbian than to Russian. However, the sermon will be in modern Russian."
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Erzya phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Erzya_phrasebook",
+  "rev": 5445632,
+  "pronunciation": [],
+  "register": [],
+  "phrases": [
+   {
+    "en": "OPEN",
+    "t": "Панжадо",
+    "pron": "Panžado",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "CLOSED",
+    "t": "Пекстазь, Сёлгозь",
+    "pron": "Pekstaź / Śolgoź",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "ENTRANCE",
+    "t": "Совамо тарка",
+    "pron": "Sovamo tarka",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "EXIT",
+    "t": "Лисема тарка",
+    "pron": "Lisema tarka",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "PUSH",
+    "t": "Айгть, Тулкадть",
+    "pron": "Ajgť / Tulkadť",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "PULL",
+    "t": "Ветяк, Таргак",
+    "pron": "Veťak / Targak",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "TOILET",
+    "t": "Туалет, Венелевъякамо тарка",
+    "pron": "Tualet / Venelevjakamo tarka",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "MEN",
+    "t": "Цёрат",
+    "pron": "Ćorat",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "WOMAN",
+    "t": "Ават",
+    "pron": "Avat",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "FORBIDDEN",
+    "t": "Кардазь",
+    "pron": "Kardaź",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "Шумбра чи.; plural Уледе шумбрат.",
+    "pron": "Šumbra či. / Ulede šumbrat.",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "Шумбра ульть. / Эрят. / Сюк. / Сюкпря.",
+    "pron": "Šumbra ulť. / Äŕat. / Śuk. / Śukpŕa.",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "Кодат тевтне? / Кода теветь? / Кода эрят?",
+    "pron": "Kodat tävtne? / Koda täveť? / Koda äŕat?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Fine, thank you.",
+    "t": "Парт, сюконян. / Вадрят, сюконян. / Весемесь вадря, сюконян.",
+    "pron": "Part, śukońan. / Vadŕat, śukońan. / Väsemeś vadŕa, śukońan.",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "Кода леметь?",
+    "pron": "Koda lämeť?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "My name is ______.",
+    "t": "Монь лемем ______.",
+    "pron": "Moń lämem _____ .",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Nice to meet you.",
+    "t": "Кенярдан вастомантень. / Кенярдан тонь содамс. / Мельспаро содамс тонть. / Пек мельспаро.",
+    "pron": "Käńardan vastomanteń. / Käńardan toń sodams. / Meľsparo sodams tonť. / Pek meľsparo.",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please.",
+    "t": "Инеськеть.",
+    "pron": "Ineśkeť.",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you.",
+    "t": "Сюконян. / Сюкпря. / Пазчангот.",
+    "pron": "Śukońan. / Śukpŕa. / Pazčangot.",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you for your help.",
+    "t": "Сюкпря лездамот кис.; plural Сюкпря лездамонк кис.",
+    "pron": "Śukpŕa läzdamot kis. / Śukpŕa läzdamonk kis.",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "You're welcome.",
+    "t": "А мезень кисэ. / Инескеть.",
+    "pron": "A mäzeń kisë. / Ineśkeť.",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes.",
+    "t": "Истя. / Эно. / Виде.",
+    "pron": "Isťa. / Eno. / Vide.",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No.",
+    "t": "Арась.",
+    "pron": "Araś.",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Инескеть,...",
+    "pron": "Ineśkeť, ...",
+    "note": "getting attention",
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Нолдык чумом.; plural Нолдынк чумом.",
+    "pron": "Noldïk čumom. / Noldïnk čumom",
+    "note": "begging pardon",
+    "section": "Basics"
+   },
+   {
+    "en": "I'm sorry.",
+    "t": "Нолдык чумом.; plural Нолдынк чумом. / Илямак чумондо.; plural Илямизь чумондо. / Иля кирде кежть.; plural Илядо кирде кежть. / Кеж иля сае; plural Кеж илядо сае",
+    "pron": "Noldïk čumom. / Noldïnk čumom / Iľamak čumondo. / Iľamiź čumondo. / Iľa kirde kežť. / Iľado kirde kežť. / Kež iľa saje. / Kež iľado saje.",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "Вастомазонок. / Неемазонок.",
+    "pron": "Vastomazonok. / Nejemazonok.",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "Эрсек.; plural Эрседе. / Ульть.; plural Уледе. / Вастомас.",
+    "pron": "Ärsek. / Ärsede. / Ulť. / Ulede. / Vastomas.",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "I can't speak Erzya well.",
+    "t": "Мон кортан эрзякс беряньстэ.",
+    "pron": "Mon kortan ärźaks beŕanstë.",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak English?",
+    "t": "Тон кортат англокс?; plural Тынь кортатадо англокс?",
+    "pron": "Ton kortat angloks? / Tïń kortatado angloks?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Is there someone here who speaks English?",
+    "t": "Кияк корты тесэ англокс?",
+    "pron": "Kijak kortï tesë angloks?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Help!",
+    "t": "Лездак!; plural Лездадо",
+    "pron": "Läzdak! / Läzdado!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Look out!",
+    "t": "Вант!; plural Ванодо!",
+    "pron": "Vant! / Vanodo!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning.",
+    "t": "Шумбра валске.",
+    "pron": "Šumbra valske.",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good evening.",
+    "t": "Шумбра чокшне.",
+    "pron": "Šumbra čokšne.",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night.",
+    "t": "Паро ве.",
+    "pron": "Paro vä.",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night",
+    "t": "Шумбра ве. / Сэтьме ве. / Сэтьме онт. / Паро онт.",
+    "pron": "Sëťme vä. / Sëťme vä. / Sëťme ont. / Paro ont.",
+    "note": "to sleep",
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand you.",
+    "t": "А чарькодтян.",
+    "pron": "A čaŕkodťan.",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where is the toilet?",
+    "t": "Косо туалетэсь? / Косо венелевъякамо таркась?",
+    "pron": "Koso tualetëś? / Koso vänelevjakamo tarkaś?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I'm doing",
+    "t": "мон теян",
+    "pron": "mon täjan",
+    "note": null,
+    "section": "Common verbs"
+   },
+   {
+    "en": "you (sg.) are doing",
+    "t": "тон теят",
+    "pron": "ton täjat",
+    "note": null,
+    "section": "Common verbs"
+   },
+   {
+    "en": "he/she is doing",
+    "t": "сон теи",
+    "pron": "son täji",
+    "note": null,
+    "section": "Common verbs"
+   },
+   {
+    "en": "we are doing",
+    "t": "минь тейтяно",
+    "pron": "miń täjťano",
+    "note": null,
+    "section": "Common verbs"
+   },
+   {
+    "en": "you all are doing",
+    "t": "тынь тейтядо",
+    "pron": "tïń täjťado",
+    "note": null,
+    "section": "Common verbs"
+   },
+   {
+    "en": "they are doing",
+    "t": "сынь теить",
+    "pron": "sïń täjiť",
+    "note": null,
+    "section": "Common verbs"
+   },
+   {
+    "en": "no",
+    "t": "арась",
+    "pron": "araś",
+    "note": null,
+    "section": "Common verbs"
+   },
+   {
+    "en": "don't",
+    "t": "иля; plural илядо",
+    "pron": "iľa / iľado",
+    "note": null,
+    "section": "Common verbs"
+   },
+   {
+    "en": "can",
+    "t": "маштови",
+    "pron": "maštovi",
+    "note": null,
+    "section": "Common verbs"
+   },
+   {
+    "en": "buy",
+    "t": "рамак",
+    "pron": "ramak",
+    "note": null,
+    "section": "Common verbs"
+   },
+   {
+    "en": "come",
+    "t": "сак",
+    "pron": "sak",
+    "note": null,
+    "section": "Common verbs"
+   },
+   {
+    "en": "drive",
+    "t": "ардт",
+    "pron": "ardt",
+    "note": null,
+    "section": "Common verbs"
+   },
+   {
+    "en": "eat",
+    "t": "ярсак",
+    "pron": "jarsak",
+    "note": null,
+    "section": "Common verbs"
+   },
+   {
+    "en": "go",
+    "t": "мольть",
+    "pron": "molť",
+    "note": null,
+    "section": "Common verbs"
+   },
+   {
+    "en": "get",
+    "t": "сайть",
+    "pron": "sajť",
+    "note": "receive",
+    "section": "Common verbs"
+   },
+   {
+    "en": "give",
+    "t": "макст",
+    "pron": "makst",
+    "note": null,
+    "section": "Common verbs"
+   },
+   {
+    "en": "keep",
+    "t": "кирдть",
+    "pron": "kirdť",
+    "note": null,
+    "section": "Common verbs"
+   },
+   {
+    "en": "like",
+    "t": "вечкть",
+    "pron": "väčkť",
+    "note": null,
+    "section": "Common verbs"
+   },
+   {
+    "en": "put/place/set",
+    "t": "путт",
+    "pron": "putt",
+    "note": null,
+    "section": "Common verbs"
+   },
+   {
+    "en": "say",
+    "t": "мерть",
+    "pron": "merť",
+    "note": null,
+    "section": "Common verbs"
+   },
+   {
+    "en": "sell",
+    "t": "мик",
+    "pron": "mik",
+    "note": null,
+    "section": "Common verbs"
+   },
+   {
+    "en": "take",
+    "t": "сайть",
+    "pron": "sajť",
+    "note": null,
+    "section": "Common verbs"
+   },
+   {
+    "en": "walk",
+    "t": "якак",
+    "pron": "jakak",
+    "note": null,
+    "section": "Common verbs"
+   },
+   {
+    "en": "_____ doesn't work.",
+    "t": "_____ а важоди.",
+    "pron": "_____ a važodi.",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Leave me alone!",
+    "t": "Кадомак сэтьмечисэ!",
+    "pron": "Kadomak sëťmečisë!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Don't touch me!",
+    "t": "Илямак токше!",
+    "pron": "Iľamak tokše!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'll call the police.",
+    "t": "Мон тердян полицей.",
+    "pron": "Mon tärďan policej.",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Police!",
+    "t": "Полицей!",
+    "pron": "Policej!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Stop! Thief!",
+    "t": "Аштек! Салыця!",
+    "pron": "Aštek! Salïća!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need your help.",
+    "t": "Монень эряви лездамот.",
+    "pron": "Moneń äŕavi läzdamot.",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "It's an emergency.",
+    "t": "Те капшамонь тев. / Те веши капшамо.",
+    "pron": "Te kapšamoń täv. / Te väši kapšamo.",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm lost.",
+    "t": "Мон кадовинь.",
+    "pron": "Mon kadoviń.",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my bag.",
+    "t": "Ёмавтыя кескавом.",
+    "pron": "Jomavtïja keskavom.",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my wallet.",
+    "t": "Ёмавтыя питерем.",
+    "pron": "Jomavtïja piterem.",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I feel sick.",
+    "t": "Маряса эсь прям ормалгадозекс.",
+    "pron": "Maŕasa äś pŕam ormalgadoźeks.",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm sick.",
+    "t": "Мон сэрединь.",
+    "pron": "Mon sërediń.",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I've been injured.",
+    "t": "Мон пек томбавинь.",
+    "pron": "Mon pek tombaviń.",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need a doctor.",
+    "t": "Монень эряви лечиця. / Монень эряви ормаменстиця.",
+    "pron": "Moneń äŕavi lečića. / Moneń äŕavi ormamenstića.",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Can I use your phone?",
+    "t": "А меревлить гайневтемс тонь телефононть вельде? / А мерят гайгстамс тонь кортнемканть вельде?",
+    "pron": "A merevliť gajnevtems toń telefononť välde? / A meŕat gajgstams toń kortnemkanť välde?",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "1",
+    "t": "вейке",
+    "pron": "väjke",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2",
+    "t": "кавто",
+    "pron": "kavto",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "3",
+    "t": "колмо",
+    "pron": "kolmo",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "4",
+    "t": "ниле",
+    "pron": "nile",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "5",
+    "t": "вете",
+    "pron": "väte",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "6",
+    "t": "кото",
+    "pron": "koto",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "7",
+    "t": "сисем",
+    "pron": "sisem",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "8",
+    "t": "кавксо",
+    "pron": "kavkso",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "9",
+    "t": "вейксэ",
+    "pron": "väjksë",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10",
+    "t": "кемень",
+    "pron": "kämeń",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "11",
+    "t": "кевейкее",
+    "pron": "käväjkeje",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "12",
+    "t": "кемгавтово",
+    "pron": "kämgavtovo",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "13",
+    "t": "кемголмово",
+    "pron": "kämgolmovo",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "14",
+    "t": "кемнилее",
+    "pron": "kemnileje",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "15",
+    "t": "кеветее",
+    "pron": "käväteje",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "16",
+    "t": "кемготово",
+    "pron": "kemgotovo",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "17",
+    "t": "кемзисемге",
+    "pron": "kämzisemge",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "18",
+    "t": "кемгавксово",
+    "pron": "kemgavksovo",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "19",
+    "t": "кевейксэе",
+    "pron": "käväjksëje",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "20",
+    "t": "комсь",
+    "pron": "komś",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "21",
+    "t": "комсьвейкее",
+    "pron": "komśväjkeje",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "22",
+    "t": "комськавтово",
+    "pron": "komśkavtovo",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "23",
+    "t": "комськолмово",
+    "pron": "komśkolmovo",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "30",
+    "t": "колмоньгемень",
+    "pron": "kolmońgämeń",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "40",
+    "t": "ниленьгемень",
+    "pron": "nileńgämeń",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "50",
+    "t": "ведьгемень",
+    "pron": "väďgämeń",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "60",
+    "t": "кодгемень",
+    "pron": "kodgämeń",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "70",
+    "t": "сизьгемень",
+    "pron": "siźgämeń",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "80",
+    "t": "кавксоньгемень",
+    "pron": "kavksońgämeń",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "90",
+    "t": "вейксэньгемень",
+    "pron": "väjksëńgämeń",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100",
+    "t": "сядо",
+    "pron": "śado",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "200",
+    "t": "кавтосядт",
+    "pron": "kavtośadt",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "300",
+    "t": "колмосядт",
+    "pron": "kolmośadt",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000",
+    "t": "тёжа",
+    "pron": "ťoža",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2,000",
+    "t": "кавто тёжат",
+    "pron": "kavto ťožat",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000",
+    "t": "миллион",
+    "pron": "million",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000,000",
+    "t": "миллиард",
+    "pron": "milliard",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000,000,000",
+    "t": "триллион",
+    "pron": "trillion",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "number _____",
+    "t": "_____це номер ало",
+    "pron": "_____ce nomer alo",
+    "note": "train, bus, etc.",
+    "section": "Numbers"
+   },
+   {
+    "en": "the first",
+    "t": "васенце",
+    "pron": "vasence",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "the second",
+    "t": "омбоце",
+    "pron": "omboce",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "the third",
+    "t": "колмоце",
+    "pron": "kolmoce",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "the fourth",
+    "t": "нилеце",
+    "pron": "nilece",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "the fifth",
+    "t": "ветеце",
+    "pron": "vätece",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "half",
+    "t": "пель",
+    "pron": "peľ",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "less",
+    "t": "седе ламо",
+    "pron": "sede lamo",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "more",
+    "t": "седе аламо",
+    "pron": "sede alamo",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "now",
+    "t": "ней",
+    "pron": "näj",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "later",
+    "t": "мейле",
+    "pron": "mäjle",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "before",
+    "t": "икеле",
+    "pron": "ikele",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "morning",
+    "t": "валске",
+    "pron": "valske",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "afternoon",
+    "t": "пелечиде мейле",
+    "pron": "pelečide mäjle",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "evening",
+    "t": "чокшне",
+    "pron": "čokšne",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "night",
+    "t": "ве",
+    "pron": "vä",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "one o'clock AM",
+    "t": "вейке пелечиде икеле",
+    "pron": "väjke pelečide ikele",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock AM",
+    "t": "кавто пелечиде икеле",
+    "pron": "kavto pelečide ikele",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "noon",
+    "t": "пелечи",
+    "pron": "peleči",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "one o'clock PM",
+    "t": "вейке пелечиде мейле",
+    "pron": "väjke pelečide mäjle",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock PM",
+    "t": "кавто пелечиде мейле",
+    "pron": "kavto pelečide mäjle",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "midnight",
+    "t": "пелеве",
+    "pron": "pelevä",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "_____ minute",
+    "t": "_____ минутат",
+    "pron": "_____ minutat",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ hour",
+    "t": "_____ част",
+    "pron": "_____ čast",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ day",
+    "t": "_____ чить",
+    "pron": "_____ čiť",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ week",
+    "t": "_____ таргот, _____ недлят",
+    "pron": "_____ targot / _____ nedľat",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ month",
+    "t": "_____ ковт",
+    "pron": "_____ kovt",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ year",
+    "t": "_____ иеть",
+    "pron": "_____ ijeť",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "today",
+    "t": "течи",
+    "pron": "teči",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "yesterday",
+    "t": "исяк",
+    "pron": "iśak",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "tomorrow",
+    "t": "ванды",
+    "pron": "vandï",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "this week",
+    "t": "те таргостонть / те недлястонть",
+    "pron": "te targostonť / te nedľastonť",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "last week",
+    "t": "ютазь таргостонть / ютазь недлястонть",
+    "pron": "jutaź targostonť / jutaź nedľastonť",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "next week",
+    "t": "сы таргостонть / сы недлястонть",
+    "pron": "sï targostonť / sï nedľastonť",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Sunday",
+    "t": "таргочи, недлячи",
+    "pron": "targoči / nedľači",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Monday",
+    "t": "атяньчи",
+    "pron": "aťanči",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Tuesday",
+    "t": "вастаньчи",
+    "pron": "vastanči",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Wednesday",
+    "t": "куншкачи",
+    "pron": "kunškači",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Thursday",
+    "t": "калоньчи",
+    "pron": "kalonči",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Friday",
+    "t": "сюконьчи",
+    "pron": "śukonči",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Saturday",
+    "t": "шлямочи",
+    "pron": "šľamoči",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "January",
+    "t": "якшамоков",
+    "pron": "jakšamokov",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "February",
+    "t": "даволков",
+    "pron": "davolkov",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "March",
+    "t": "эйзюроков",
+    "pron": "ejźurokov",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "April",
+    "t": "чадыков",
+    "pron": "čadïkov",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "May",
+    "t": "панжиков",
+    "pron": "panžikov",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "June",
+    "t": "аштемаков",
+    "pron": "aštemakov",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "July",
+    "t": "медьков",
+    "pron": "mäďkov",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "August",
+    "t": "умарьков",
+    "pron": "umaŕkov",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "September",
+    "t": "таштамоков",
+    "pron": "taštamokov",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "October",
+    "t": "ожоков",
+    "pron": "ožokov",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "November",
+    "t": "сундерьков",
+    "pron": "sundeŕkov",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "December",
+    "t": "ацамоков",
+    "pron": "acamokov",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "black",
+    "t": "раужо",
+    "pron": "raužo",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "white",
+    "t": "ашо",
+    "pron": "ašo",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "gray",
+    "t": "макшас, шержей",
+    "pron": "makšas / šeržej",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "red",
+    "t": "якстере",
+    "pron": "jakstere",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "blue",
+    "t": "сэнь",
+    "pron": "sëń",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "yellow",
+    "t": "ожо",
+    "pron": "ožo",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "green",
+    "t": "пиже",
+    "pron": "piže",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "orange",
+    "t": "валдо-тюжа",
+    "pron": "valdo-ťuža",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "purple",
+    "t": "сэншть якстере",
+    "pron": "sënšť jakstere",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "brown",
+    "t": "тюжа",
+    "pron": "ťuža",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Flight is delayed.",
+    "t": "Менельвенчесь сы шкадо мейле. / Менельвенчесь а туи шкастонзо.",
+    "pron": "Mäneľvänčeś sï škado mäjle. / Mäneľvänčeś a tuji škastonzo.",
+    "note": null,
+    "section": "Plane"
+   },
+   {
+    "en": "Flight is cancelled.",
+    "t": "Ливтямось потавтозь.",
+    "pron": "Livťamoś potavtoź.",
+    "note": null,
+    "section": "Plane"
+   },
+   {
+    "en": "When does the next plane leave for _____?",
+    "t": "Зярдо туи лия менельвенч _____в?",
+    "pron": "Źardo tuji lija mäneľvänč _____v?",
+    "note": null,
+    "section": "Plane"
+   },
+   {
+    "en": "How long does the flight take?",
+    "t": "Зяро шка саи ливтямось?",
+    "pron": "Źaro ška saji livťamoś?",
+    "note": null,
+    "section": "Plane"
+   },
+   {
+    "en": "Where is the customs?",
+    "t": "Косо каявксонь пандома таркась?",
+    "pron": "Koso kajavksoń pandoma tarkaś?",
+    "note": null,
+    "section": "Plane"
+   },
+   {
+    "en": "Where is the passport control?",
+    "t": "Косо паспортонь ваннома таркась?",
+    "pron": "Koso pasportoń vannoma tarkaś?",
+    "note": null,
+    "section": "Plane"
+   },
+   {
+    "en": "Here is my passport.",
+    "t": "Тесэ паспортом.",
+    "pron": "Tesë pasportom.",
+    "note": null,
+    "section": "Plane"
+   },
+   {
+    "en": "The purpose of my visit is tourism.",
+    "t": "Сынь туристэкс.",
+    "pron": "Sïń turistëks.",
+    "note": null,
+    "section": "Plane"
+   },
+   {
+    "en": "I am going to stay in the country for...",
+    "t": "Арсян лиядомс тей...",
+    "pron": "Arśan lijadoms tej...",
+    "note": null,
+    "section": "Plane"
+   },
+   {
+    "en": "...several days.",
+    "t": "...зярыя чис.",
+    "pron": "...źarïja čis.",
+    "note": null,
+    "section": "Plane"
+   },
+   {
+    "en": "...a week.",
+    "t": "...вейке таргос.",
+    "pron": "...väjke targos.",
+    "note": null,
+    "section": "Plane"
+   },
+   {
+    "en": "...a month.",
+    "t": "...вейке ковс.",
+    "pron": "...väjke kovs.",
+    "note": null,
+    "section": "Plane"
+   },
+   {
+    "en": "This is my hand luggage.",
+    "t": "Тесэ кедькандстом.",
+    "pron": "Tesë keďkandstom.",
+    "note": null,
+    "section": "Plane"
+   },
+   {
+    "en": "May I go?",
+    "t": "Мереде монень туемс?",
+    "pron": "Merede moneń tujems?",
+    "note": null,
+    "section": "Plane"
+   },
+   {
+    "en": "That’s all right! You may pass on.",
+    "t": "Весе ладс. Ютак.",
+    "pron": "Väse lads. Jutak.",
+    "note": null,
+    "section": "Plane"
+   },
+   {
+    "en": "Where's the ticketing?",
+    "t": "Косо пандоматаркась?",
+    "pron": "Koso pandomatarkaś?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "How much is a ticket to _____?",
+    "t": "Зяро питнезэ ардомаконёвонть _____в?",
+    "pron": "Źaro pitnezë ardomakońovonť _____v ?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "One ticket to _____, please.",
+    "t": "Вейке ардомаконёв _____в, инескеть.",
+    "pron": "Väjke ardomakońov _____v, ineśkeť.",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where does this train/bus go?",
+    "t": "Ков те чугункась/бусось арды?",
+    "pron": "Kov te čugunkaś/busoś ardï?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where is the train/bus to _____?",
+    "t": "Косто туи чугункась/бусось _____в?",
+    "pron": "Kosto tuji čugunkaś/busoś _____v?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Does this train/bus stop in _____?",
+    "t": "Те чугункась/бусось лотки _____со?",
+    "pron": "Te čugunkaś/busoś lotki _____so?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "When does the train/bus for _____ leave?",
+    "t": "Зярдо чугункась/бусось _____в туи?",
+    "pron": "Źardo čugunkaś/busoś _____v tuji?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "When will this train/bus arrive in _____?",
+    "t": "Зярдо чугункась/бусось пачкоди _____в?",
+    "pron": "Źardo čugunkaś/busoś pačkodi _____v?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "How do I get to _____?",
+    "t": "Кода пачкодян _____в?",
+    "pron": "Koda pačkoďan _____v?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the train station?",
+    "t": "...чугункань аштематаркав?",
+    "pron": "...čugunkań aštematarkav?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the bus station?",
+    "t": "...бусонь аштематаркав?",
+    "pron": "...busoń aštematarkav?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the airport?",
+    "t": "...менельвенчень аштематаркав?",
+    "pron": "...mäneľvänčeń aštematarkav?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...downtown?",
+    "t": "...ошкуншкав?",
+    "pron": "...oškunškav?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the youth hostel?",
+    "t": "...валгома кудонтень?",
+    "pron": "...valgoma kudonteń?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the _____ hotel?",
+    "t": "... _____ инжекудонтень?",
+    "pron": "... _____ inžekudonteń?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the American/Canadian/Australian/British consulate?",
+    "t": "...Американь, Канадань, Австралиянь, Инебританиянь кучолкскудонтень?",
+    "pron": "...Amerikań, Kanadań, Avstralijań, Inebritanijań kučolkskudonteń?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Where are there a lot of...",
+    "t": "Косо ули ламо...",
+    "pron": "Koso uli lamo...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...hotels?",
+    "t": "...инжекудотнеде?",
+    "pron": "...inžekudotnede?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...restaurants?",
+    "t": "...ресторантнэде?",
+    "pron": "...restorantnëde?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...bars?",
+    "t": "...бартнэде? /...симемакудотнеде?",
+    "pron": "...bartnëde? / ...simemakudotnede?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...sites to see?",
+    "t": "...редявиця таркатнеде?",
+    "pron": "...reďavića tarkatnede?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Can you show me on the map?",
+    "t": "А невтевлик тень картасо?",
+    "pron": "A nevtevlik teń kartaso?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "How much does a survey excursion of the city cost?",
+    "t": "Зяро ошка ванома ардомань питнезэ?",
+    "pron": "Źaro oška vanoma ardomań pitnezë?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Which way is it to _____?",
+    "t": "Кода ютамс _____в?",
+    "pron": "Koda jutams _____v?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Where is a _____?",
+    "t": "Косо ашти _____?",
+    "pron": "Koso ašti _____?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Where is the nearest...",
+    "t": "Косо ашти малавикс...",
+    "pron": "Koso ašti malaviks...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...bank?",
+    "t": "...банкась?",
+    "pron": "...bankaś?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...exchange office",
+    "t": "...ярмаконь полавтнема таркась?",
+    "pron": "...jarmakoń polavtnema tarkaś?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...shopping centre?",
+    "t": "...микшнема кудось?",
+    "pron": "...mikšnema kudoś?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "You're going in the wrong direction.",
+    "t": "Молят аволь виде ёнов.",
+    "pron": "Moľat avoľ vide jonov.",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Which is the shortest way?",
+    "t": "Кодамо кись сехте нурькине?",
+    "pron": "Kodamo kiś sehte nuŕkine?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "It's a very long way from here.",
+    "t": "Те пек васоло тестэ.",
+    "pron": "Te pek vasolo testë.",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "street",
+    "t": "куро, куринка, ульця",
+    "pron": "kuro / kurinka / ulća",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "What's the name of this street?",
+    "t": "Кода те куронть лемезэ?",
+    "pron": "Koda te kuronť lämezë?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn left.",
+    "t": "Велявтт керш ёнов. / Пурдак керш пелев. / Пурдак кершев.",
+    "pron": "Väľavtt kärš jonov. / Purdak kärš pelev. / Purdak käršev.",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn right.",
+    "t": "Велявтт вить ёнов. / Пурдак вить пелев. / Пурдак витев.",
+    "pron": "Väľavtt viť jonov. / Purdak viť pelev. / Purdak vitev.",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "left",
+    "t": "керш",
+    "pron": "kärš",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "right",
+    "t": "вить",
+    "pron": "viť",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "straight ahead",
+    "t": "икелев",
+    "pron": "ikelev",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "towards the _____",
+    "t": "_____нть ёнов",
+    "pron": "_____nť jonov",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "past the _____",
+    "t": "_____нть вакска",
+    "pron": "_____nť vakska",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "before the _____",
+    "t": "_____донть икеле",
+    "pron": "_____donť ikele",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "in front of the _____",
+    "t": "_____нть икеле",
+    "pron": "_____nť ikele",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "behind the _____",
+    "t": "_____нть удало",
+    "pron": "_____nť udalo",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Watch for the _____.",
+    "t": "Ванок, _____.",
+    "pron": "Vanok, _____ .",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "inside",
+    "t": "потмосо",
+    "pron": "potmoso",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "outside",
+    "t": "ушосо",
+    "pron": "ušoso",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "intersection",
+    "t": "киуло, трокскиланго",
+    "pron": "kiulo / trokskilango",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "north",
+    "t": "пелеве ёнкс",
+    "pron": "pelevä jonks",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "south",
+    "t": "пелечи ёнкс",
+    "pron": "peleči jonks",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "east",
+    "t": "чилисема ёнкс",
+    "pron": "čilisema jonks",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "west",
+    "t": "чивалгома ёнкс",
+    "pron": "čivalgoma jonks",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "uphill",
+    "t": "веревпандт",
+    "pron": "verevpandt",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "downhill",
+    "t": "аловпандт",
+    "pron": "alovpandt",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Taxi!",
+    "t": "Такси!",
+    "pron": "Taksi!",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me to _____, please.",
+    "t": "А усковлимик _____в, инескеть. / А усковлимизь _____в, инескеть.",
+    "pron": "A uskovlimik _____v, ineśkeť. / A uskovlimiź _____v, ineśkeť.",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "How much does it cost to get to _____?",
+    "t": "Зяро пандови пачкодемс _____в?",
+    "pron": "Źaro pandovi pačkodems _____v?",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "I’m in a hurry.",
+    "t": "Мон пек капшан.",
+    "pron": "Mon pek kapšan.",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me there, please.",
+    "t": "Лоткавтык тесэ, инескеть.",
+    "pron": "Lotkavtïk tesë, ineśkeť.",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "America",
+    "t": "Америка",
+    "pron": "Amerika",
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "Canada",
+    "t": "Канада",
+    "pron": "Kanada mastor",
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "Denmark",
+    "t": "Дания мастор",
+    "pron": "Danija mastor",
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "Estonia",
+    "t": "Эстононь мастор",
+    "pron": "Estonoń mastor",
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "Finland",
+    "t": "Финнэнь мастор",
+    "pron": "Finnëń mastor",
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "France",
+    "t": "Кранцуз мастор",
+    "pron": "Krancuz mastor",
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "Germany",
+    "t": "Немець мастор",
+    "pron": "Nemeć mastor",
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "Greece",
+    "t": "Греция мастор",
+    "pron": "Grecija mastor",
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "Japan",
+    "t": "Япония мастор",
+    "pron": "Japonija mastor",
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "Norway",
+    "t": "Норвег мастор",
+    "pron": "Norveg mastor",
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "Poland",
+    "t": "Поляк мастор",
+    "pron": "Poľak mastor",
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "Russia",
+    "t": "Расей",
+    "pron": "Rasej",
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "Spain",
+    "t": "Испания мастор",
+    "pron": "Ispanija mastor",
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "Sweden",
+    "t": "Швед мастор",
+    "pron": "Šved mastor",
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "USA",
+    "t": "АВШ, Американь Вейсэндязь Штаттнэ",
+    "pron": "AVŠ, Amerikań Vejsënďaź Štattnë",
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "Copenhagen",
+    "t": "Копенхаген ош",
+    "pron": "Kopenhagen oš",
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "London",
+    "t": "Лондон ош",
+    "pron": "London oš",
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "Moscow",
+    "t": "Москов ош",
+    "pron": "Moskov oš",
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "Paris",
+    "t": "Париж ош",
+    "pron": "Pariž oš",
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "Saint Petersburg",
+    "t": "Ине-Петрань ош",
+    "pron": "Ine-Petrań oš",
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "Stockholm",
+    "t": "Штокхолм ош",
+    "pron": "Štokholm oš",
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "Do you have any rooms available?",
+    "t": "Тынк улить чаво комнатат?",
+    "pron": "Tïnk uliť čavo komnatat?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "How much is a room for one person/two people?",
+    "t": "Зяро эряви пандомс вейке/кавто ломанень туртов комнатань кис?",
+    "pron": "Źaro äŕavi pandoms vejke/kavto lomaneń turtov komnatań kis?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Does the room come with...",
+    "t": "Комнатасонть...",
+    "pron": "Komnatasonť...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bedsheets?",
+    "t": "...улить ацамот?",
+    "pron": "...uliť acamot?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a bathroom?",
+    "t": "...ули шлямокудо?",
+    "pron": "...uli šľamokudo?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a telephone?",
+    "t": "...ули кортамопель?",
+    "pron": "...uli kortamopeľ?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a TV?",
+    "t": "...ули телевизор?",
+    "pron": "...uli televizor?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "May I see the room first?",
+    "t": "А меревлиде васняяк ваномс комнатанть?",
+    "pron": "A merevlide vasńajak vanoms komnatanť?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have anything quieter?",
+    "t": "Тынк ули мезеяк седе сэтьме?",
+    "pron": "Tïnk uli mäzejak sede sëťme?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bigger?",
+    "t": "...седе покш?",
+    "pron": "...sede pokš?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cleaner?",
+    "t": "...седе ванькс?",
+    "pron": "...sede vańks?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cheaper?",
+    "t": "...седе апитней?",
+    "pron": "...sede apitnej?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "Паро, сайса тень.",
+    "pron": "Paro, sajsa teń.",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I will stay for _____ night(s).",
+    "t": "Лоткан _____ вес.",
+    "pron": "Lotkan _____ väs.",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you suggest another hotel?",
+    "t": "А меревлить тень кодамояк лия инжекудо?",
+    "pron": "A merevliť teń kodamojak lija inžekudo?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have a safe?",
+    "t": "Тынк ули ярмаконь кирдема шкап?",
+    "pron": "Tïnk uli jarmakoń kirdema škap?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...lockers?",
+    "t": "...панжома марто шкапт?",
+    "pron": "...panžoma marto škapt?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Is breakfast/supper included?",
+    "t": "Валскень/чокшнень ярсамось-симемась совавтозь?",
+    "pron": "Valskeń/čokšneń jarsamoś-simemaś sovavtoź?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "What time is breakfast/supper?",
+    "t": "Зярдо валскень/чокшнень ярсамось-симемась ушодови?",
+    "pron": "Źardo valskeń/čokšneń jarsamoś-simemaś ušodovi?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Please clean my room.",
+    "t": "А ванськавтовлик комнатам, инескеть.",
+    "pron": "A vanśkavtovlik komnatam, ineśkeť.",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you wake me at _____?",
+    "t": "А пувтавлимик _____ чассто, инескеть?",
+    "pron": "A puvtavlimik _____ čassto, ineśkeť?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I want to check out.",
+    "t": "Кадовлинь панжоматнень.",
+    "pron": "Kadovliń panžomatneń.",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you accept American/Australian/Canadian dollars?",
+    "t": "Тынк пандови Американь/Австралиянь/Канадань долларсо?",
+    "pron": "Tïnk pandovi Amerikań/Avstralijań/Kanadań dollarso?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept British pounds?",
+    "t": "Тынк пандови Инебританиянь фунтсо?",
+    "pron": "Tïnk pandovi Inebritanijań funtso?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept Euros?",
+    "t": "Тынк пандови евросо?",
+    "pron": "Tïnk pandovi evroso?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept credit cards?",
+    "t": "Тынк пандови кредитэнь картасо?",
+    "pron": "Tïnk pandovi kreditëń kartaso?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change money for me?",
+    "t": "А полавтсынк тень ярмактнэнь?",
+    "pron": "A polavtsïnk täń jarmaktnëń?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get money changed?",
+    "t": "Косо полавтсынь ярмакон?",
+    "pron": "Koso polavtsïń jarmakon?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change a traveler's check for me?",
+    "t": "А полавтовлинк тень килангонь пандома конёвонть?",
+    "pron": "A polavtovlink täń kilangoń pandoma końovonť?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get a traveler's check changed?",
+    "t": "Косо полавтса килангонь пандома конёвонть?",
+    "pron": "Koso polavtsa kilangoń pandoma końovonť?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "What is the exchange rate?",
+    "t": "Кодамо полавтома курсось? / Кодамо полавтомапитнесь?",
+    "pron": "Kodamo polavtoma kursoś? / Kodamo polavtomapitneś?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where is an automatic teller machine (ATM)?",
+    "t": "Косто муян ярмаконь автомат?",
+    "pron": "Kosto mujan jarmakoń avtomat?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "A table for one person/two people, please.",
+    "t": "Тувор вейке/кавто ломанень туртов, инескеть. / Столь вейке/кавто ломанень туртов, инескеть.",
+    "pron": "Tuvor väjke/kavto lomaneń turtov, ineśkeť. / Stoľ väjke/kavto lomaneń turtov, ineśkeť.",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look at the menu, please?",
+    "t": "А меревлиде тень ваномс ярсамопелень невтемаконёвонть, инескеть?",
+    "pron": "A merevlide teń vanoms jarsamopeleń nevtemakońovonť, ineśkeť?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look in the kitchen?",
+    "t": "А меревлиде тень ваномс паникудонк? / А меревлиде тень ваномс кухинянк?",
+    "pron": "A merevlide teń vanoms panikudonk? / A merevlide teń vanoms kuhińank?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a local specialty?",
+    "t": "Тынк улить кодаткак тестэнь ярсамопельтне?",
+    "pron": "Tïnk uliť kodatkak testëń jarsamopeltne?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I'm a vegetarian.",
+    "t": "А ярсан сывельде.",
+    "pron": "A jarsan sïvelde.",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat pork.",
+    "t": "А ярсан тувонь сывельде.",
+    "pron": "A jarsan tuvoń sïvelde.",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat beef.",
+    "t": "А ярсан скалонь сывельде.",
+    "pron": "A jarsan skaloń sïvelde.",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I only eat kosher food.",
+    "t": "Ярсан ансяк кошер-ярсамопельде.",
+    "pron": "Jarsan anśak košer-jarsamopelde.",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can you make it \"lite\", please?",
+    "t": "А-й анокставлинк тень седе аламо ой/куя марто?",
+    "pron": "A-j anokstavlink teń sede alamo oj/kuja marto?",
+    "note": "less oil/butter/lard",
+    "section": "Eating"
+   },
+   {
+    "en": "fixed-price meal",
+    "t": "эрьвачинь ярсамопель",
+    "pron": "äŕvačiń jarsamopeľ",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "à la carte",
+    "t": "ярсамопелень невтемаконёвонь коряс",
+    "pron": "jarsamopeleń nevtemakońovoń koŕas",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "breakfast",
+    "t": "валскень ярсамо",
+    "pron": "valskeń jarsamo",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "lunch",
+    "t": "чикуншкань ярсамо",
+    "pron": "čikunškań jarsamo",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "supper",
+    "t": "чокшнень ярсамо",
+    "pron": "čokšneń jarsamo",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want _____.",
+    "t": "Саевлия _____нть.",
+    "pron": "Sajevlija _____nť.",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want a dish containing _____.",
+    "t": "Саевлинь мезеяк _____ марто.",
+    "pron": "Sajevliń mäzejak _____ marto.",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "chicken",
+    "t": "саразонь сывель",
+    "pron": "sarazoń sïveľ",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beef",
+    "t": "скалонь сывель",
+    "pron": "skaloń sïveľ",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "fish",
+    "t": "кал",
+    "pron": "kal",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "herring",
+    "t": "сельдь",
+    "pron": "selď",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "ham",
+    "t": "качакавтозь тувонь сывель",
+    "pron": "kačakavtoź tuvoń sïveľ",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "sausage",
+    "t": "калбаз",
+    "pron": "kalbaz",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "cheese",
+    "t": "сыра",
+    "pron": "sïra",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "eggs",
+    "t": "алт",
+    "pron": "alt",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salad",
+    "t": "салат",
+    "pron": "salat",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) vegetables",
+    "t": "эмежть",
+    "pron": "emežť",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) fruit",
+    "t": "фруктат",
+    "pron": "fruktat",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "bread",
+    "t": "кши",
+    "pron": "kši",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "toast",
+    "t": "пужтазь кши",
+    "pron": "pužtaź kši",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "noodles",
+    "t": "керцевкст",
+    "pron": "kercevkst",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "rice",
+    "t": "рис",
+    "pron": "ris",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beans",
+    "t": "бобат",
+    "pron": "bobat",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a glass of _____?",
+    "t": "А кандовлиде тень стопка _____, инеськеть?",
+    "pron": "A kandovlide täń stopka _____ , ineśkeť?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a cup of _____?",
+    "t": "А кандовлиде тень чакшке _____, инеськеть?",
+    "pron": "A kandovlide täń čakške _____ , ineśkeť?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a bottle of _____?",
+    "t": "А кандовлиде тень сулика _____, инеськеть?",
+    "pron": "A kandovlide täń sulika _____ , ineśkeť?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "coffee",
+    "t": "кохве",
+    "pron": "kohve",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": "цяй",
+    "pron": "ćaj",
+    "note": "drink",
+    "section": "Eating"
+   },
+   {
+    "en": "juice",
+    "t": "нола",
+    "pron": "nola",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "water",
+    "t": "ведь",
+    "pron": "väď",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(bubbly) water",
+    "t": "содаведь",
+    "pron": "sodaväď",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "mineral water",
+    "t": "минералонь ведь",
+    "pron": "mineraloń väď",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beer",
+    "t": "олговедь",
+    "pron": "olgoväď",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "red/white wine",
+    "t": "якстере/ашо вина",
+    "pron": "jakstere/ašo vina",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have some _____?",
+    "t": "А максовлиде тень аламошка _____?",
+    "pron": "A maksovlide täń alamoška _____ ?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salt",
+    "t": "сал",
+    "pron": "sal",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "black pepper",
+    "t": "равжо порцька",
+    "pron": "ravžo porćka",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "butter",
+    "t": "ой",
+    "pron": "oj",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Excuse me, waiter?",
+    "t": "Инескеть, официант?",
+    "pron": "Ineśkeť, oficijant?",
+    "note": "getting attention of server",
+    "section": "Eating"
+   },
+   {
+    "en": "I'm finished.",
+    "t": "Прядыя ярсамом.",
+    "pron": "Pŕadïja jarsamom.",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "It was delicious.",
+    "t": "Ярсамось ульнесь пек тантей.",
+    "pron": "Jarsamoś ulneś pek tantej.",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Please clear the plates.",
+    "t": "А ванськавтовлинк туворонть, инескеть? / А ванськавтовлинк столенть, инескеть?",
+    "pron": "A vanśkavtovlink tuvoronť, ineśkeť? / A vanśkavtovlink stolenť, ineśkeť?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "The check, please.",
+    "t": "А кандовлинк лововксом, инеськеть? / Мон пандовлинь.",
+    "pron": "A kandovlink lovovksom, ineśkeť? / Mon pandovliń.",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Do you serve alcohol?",
+    "t": "Тынк микшневить ирецтемапельть?",
+    "pron": "Tïnk mikšneviť irectemapelť?",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Is there table service?",
+    "t": "Тынк улить официантт?",
+    "pron": "Tïnk uliť oficijantt?",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A beer/two beers, please.",
+    "t": "Вейке олговедь/кавто олговедть, инескеть.",
+    "pron": "Väjke olgoväď/kavto olgovädť, ineśkeť.",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A glass of red/white wine, please.",
+    "t": "Цярка якстере/ашо вина, инескеть.",
+    "pron": "Ćarka jakstere/ašo vina, ineśkeť.",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A pint, please.",
+    "t": "Вейке покш пия, инескеть.",
+    "pron": "Väjke pokš pija, ineśkeť.",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A bottle, please.",
+    "t": "Сулика, инескеть.",
+    "pron": "Sulika, ineśkeť.",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "_____ (hard liquor) and _____ (mixer), please.",
+    "t": "_____-_____, инеськеть.",
+    "pron": "_____-_____ , ineśkeť.",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "whiskey",
+    "t": "виски",
+    "pron": "viski",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "vodka",
+    "t": "ченгай, чапамо, кренчень сэпе",
+    "pron": "čengaj / čapamo / krenčeń sëpe",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "rum",
+    "t": "ром",
+    "pron": "rom",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "water",
+    "t": "ведь",
+    "pron": "väď",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "club soda",
+    "t": "содаведь",
+    "pron": "sodaväď",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "tonic water",
+    "t": "тоник",
+    "pron": "tonik",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "orange juice",
+    "t": "апельсинэнь ведь, апельсинэнь нола",
+    "pron": "apelsinëń väď / apelsinëń nola",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Coke",
+    "t": "кола",
+    "pron": "kola",
+    "note": "soda",
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have any bar snacks?",
+    "t": "Тынк улить-арасть кодаткак сускомапельть?",
+    "pron": "Tïnk uliť kodamojak suskomapelť?",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "One more, please.",
+    "t": "Таго вейке, инескеть.",
+    "pron": "Tago väjke, ineśkeť.",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Another round, please.",
+    "t": "Таго теке, инескеть.",
+    "pron": "Tago teke, ineśkeť.",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "When is closing time?",
+    "t": "Зярдо пекстадо? / Зярдо те таркась пекстави?",
+    "pron": "Źardo pekstado? / Źardo te tarkaś pekstavi?",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Cheers!",
+    "t": "Шумбрачис!",
+    "pron": "Šumbračis!",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have this in my size?",
+    "t": "Тынк ули теке, ансяк монь покшолмасо?",
+    "pron": "Tïnk uli teke, anśak moń pokšolmaso?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "It seems to fit well.",
+    "t": "Монь койсэ, те лади.",
+    "pron": "Moń kojsë, te ladi.",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "How much is this?",
+    "t": "Зяро тень питнезэ?",
+    "pron": "Źaro teń pitnezë?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "That's too expensive.",
+    "t": "Те вельть питней.",
+    "pron": "Te välť pitnev.",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Would you take _____?",
+    "t": "Саевлик _____нть?",
+    "pron": "Sajevlik _____nť?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "expensive",
+    "t": "питней, питнев",
+    "pron": "pitnej / pitnev",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "cheap",
+    "t": "апитней, апитнев",
+    "pron": "apitnej / apitnev",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I can't afford it.",
+    "t": "Те монень вельть питней.",
+    "pron": "Te moneń välť pitnej.",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I don't want it.",
+    "t": "А сайса тень.",
+    "pron": "A sajsa teń.",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "You're cheating me.",
+    "t": "Тон манчсамак.",
+    "pron": "Ton mančsamak.",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I'm not interested.",
+    "t": "Те монень а эряви.",
+    "pron": "Te moneń a äŕavi.",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "Паро, сайса тень.",
+    "pron": "Paro, sajsa teń.",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Can I have a bag?",
+    "t": "А максовлиде тень пластиконь кескав.",
+    "pron": "A maksovlide teń plastikoń keskav.",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Do you ship (overseas)?",
+    "t": "Тынь кучтадо кармавтомат (омбомасторов)?",
+    "pron": "Tïń kučtado karmavtomat (ombomastorov)?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I need...",
+    "t": "Монень эряви...",
+    "pron": "Moneń äŕavi...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...toothpaste.",
+    "t": "...пеень ванськавтома паста.",
+    "pron": "...päjeń vanśkavtoma pasta.",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a toothbrush.",
+    "t": "...пеень ванськавтомапель.",
+    "pron": "...päjeń vanśkavtomapeľ.",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...tampons.",
+    "t": "...тампонт.",
+    "pron": "...tampont.",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...soap.",
+    "t": "...сапонь.",
+    "pron": "...sapoń.",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...shampoo.",
+    "t": "...шампунь. /...пезэмаведь.",
+    "pron": "...šampuń. / ...pezëmaväď.",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...pain reliever.",
+    "t": "...сэредьксэнь оймавтыця ормаменькс.",
+    "pron": "...sëreďksëń ojmavtïća ormamäńks.",
+    "note": "e.g., aspirin or ibuprofen",
+    "section": "Shopping"
+   },
+   {
+    "en": "...cold medicine.",
+    "t": "...кельмемадо ормаменькс",
+    "pron": "...käľmemado ormamäńks.",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...stomach medicine.",
+    "t": "...пекень сэредемадо ормаменькс.",
+    "pron": "...pekeń sëredemado ormamäńks.",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a razor.",
+    "t": "...нарамопель.",
+    "pron": "...naramopeľ.",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an umbrella.",
+    "t": "...пиземеде кекшемапель.",
+    "pron": "...pizemede kekšemapeľ.",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...sunblock lotion.",
+    "t": "...чинь ваднемапель.",
+    "pron": "...čiń vadnemapeľ.",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a postcard.",
+    "t": "...почтань карта.",
+    "pron": "...počtań karta.",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...postage stamps.",
+    "t": "...почтань маркат.",
+    "pron": "...počtań markat.",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...batteries.",
+    "t": "...батареят.",
+    "pron": "...batarejat.",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...writing paper.",
+    "t": "...сёрмадома конёв.",
+    "pron": "...śormadoma końov.",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a pen.",
+    "t": "...сёрмадома толга.",
+    "pron": "...śormadoma tolga.",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language books.",
+    "t": "...кинигат англань кельсэ.",
+    "pron": "...kinigat anglań kelsë.",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language magazines.",
+    "t": "...журналт англань кельсэ.",
+    "pron": "...žurnalt anglań kelsë.",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-language newspaper.",
+    "t": "...куляконёв англань кельсэ.",
+    "pron": "...kuľakońov anglań kelsë.",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-Erzya dictionary.",
+    "t": "...англонь-эрзянь валкс.",
+    "pron": "...anglań-ärźań valks.",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I want to rent a car.",
+    "t": "Саевлинь рендас ардомапель.",
+    "pron": "Sajevliń rendas ardomapeľ.",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Can I get insurance?",
+    "t": "Тынк саеви-арась зыяндо кемевтнема? / Тынк саеви-арась страховамо?",
+    "pron": "Tïnk sajevi-araś zïjando kämevtnema? / Tïnk sajevi-araś strahovamo?",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "stop",
+    "t": "стоп, аштек",
+    "pron": "stop / aštek",
+    "note": "on a street sign",
+    "section": "Driving"
+   },
+   {
+    "en": "one way",
+    "t": "веёнксонь",
+    "pron": "väjonksoń",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "yield",
+    "t": "макст ки",
+    "pron": "makst ki",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "no parking",
+    "t": "ардомапелень путнема кардазь",
+    "pron": "ardomapeleń putnema kardaź",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "speed limit",
+    "t": "бойкачинь киртямо",
+    "pron": "bojkačiń kirťamo",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "gas (petrol) station",
+    "t": "бензинэнь рамамотарка",
+    "pron": "benzinëń ramamotarka",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "petrol",
+    "t": "бензин",
+    "pron": "benzin",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "diesel",
+    "t": "дизелень уштомапель",
+    "pron": "dizeleń uštomapeľ",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "I haven't done anything wrong.",
+    "t": "Мон эзинь тее мезеяк берянь.",
+    "pron": "Mon äziń täje mäzejak beŕań.",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "It was a misunderstanding.",
+    "t": "Те та-кодамо ачарькодема.",
+    "pron": "Te ta-kodamo ačaŕkodema.",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Where are you taking me?",
+    "t": "Ков тон ветьсамак? / Ков тынь ветьсамизь?",
+    "pron": "Kov ton veťsamak? / Kov ton veťsamiź?",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Am I under arrest?",
+    "t": "Монь пекстазян?",
+    "pron": "Mon pekstaźan?",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I am an American/Australian/British/Canadian citizen.",
+    "t": "Мон Американь/Австралиянь/Инебританиянь/Канадань масторонь ломанян.",
+    "pron": "Mon Amerikań/Avstralijań/Inebritanijań/Kanadań mastoroń lomańan.",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to the American/Australian/British/Canadian embassy/consulate.",
+    "t": "Вешан кортамо Американь/Австралиянь/Инебританиянь/Канадань кучолкскудонть марто.",
+    "pron": "Väšan kortamo Amerikań/Avstralijań/Inebritanijań/Kanadań kučolkskudonť marto.",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to a lawyer.",
+    "t": "Вешан кортамо адвокат марто.",
+    "pron": "Väšan kortamo advokat marto.",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Can I just pay a fine now?",
+    "t": "А мереде ансяк пандомс штрафонть ней?",
+    "pron": "A merede anśak pandoms štrafonť näj?",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I didn't sleep enough last night.",
+    "t": "Мон удынь ютазь вене беряньстэ.",
+    "pron": "Mon udïń jutaź väne beŕanstë.",
+    "note": null,
+    "section": "Medical assistance"
+   },
+   {
+    "en": "I have a headache.",
+    "t": "Прям сэреди.",
+    "pron": "Pŕam sëredi.",
+    "note": null,
+    "section": "Medical assistance"
+   },
+   {
+    "en": "I have a toothache.",
+    "t": "Пеень сэредить.",
+    "pron": "Päjeń sërediť",
+    "note": null,
+    "section": "Medical assistance"
+   },
+   {
+    "en": "I have an ache in the stomach.",
+    "t": "Пекем сэреди.",
+    "pron": "Päkem sëredi.",
+    "note": null,
+    "section": "Medical assistance"
+   },
+   {
+    "en": "I have an ache in the throat.",
+    "t": "Кирьгапарем сэреди.",
+    "pron": "Kiŕgaparem sëredi",
+    "note": null,
+    "section": "Medical assistance"
+   },
+   {
+    "en": "I broke my leg.",
+    "t": "Синдия пильгем.",
+    "pron": "Sindija piľgem.",
+    "note": null,
+    "section": "Medical assistance"
+   },
+   {
+    "en": "I think there's nothing serious.",
+    "t": "Арсян, кодамояк покш орма арась.",
+    "pron": "Arśan, kodamojak pokš orma araś.",
+    "note": null,
+    "section": "Medical assistance"
+   },
+   {
+    "en": "What's the forecast for today/tomorrow?",
+    "t": "Кодамо течи/ванды карми ушось?",
+    "pron": "Kodamo teči/vandï karmi ušoś?",
+    "note": null,
+    "section": "Weather"
+   },
+   {
+    "en": "What weather is it today?",
+    "t": "Кодамо течи ушось?",
+    "pron": "Kodamo teči ušoś?",
+    "note": null,
+    "section": "Weather"
+   },
+   {
+    "en": "Today it is... outdoors.",
+    "t": "Течи... (ушось).",
+    "pron": "Teči ... (ušoś).",
+    "note": null,
+    "section": "Weather"
+   },
+   {
+    "en": "cold",
+    "t": "якшамо / кельме",
+    "pron": "jakšamo / käľme",
+    "note": null,
+    "section": "Weather"
+   },
+   {
+    "en": "hot",
+    "t": "пси",
+    "pron": "psi",
+    "note": null,
+    "section": "Weather"
+   },
+   {
+    "en": "windy",
+    "t": "вармав",
+    "pron": "varmav",
+    "note": null,
+    "section": "Weather"
+   },
+   {
+    "en": "cloudy",
+    "t": "пелев",
+    "pron": "pälev",
+    "note": null,
+    "section": "Weather"
+   },
+   {
+    "en": "cool",
+    "t": "экше",
+    "pron": "ekše",
+    "note": null,
+    "section": "Weather"
+   },
+   {
+    "en": "sunny",
+    "t": "маней",
+    "pron": "manej",
+    "note": null,
+    "section": "Weather"
+   },
+   {
+    "en": "rainy",
+    "t": "пиземев",
+    "pron": "pizemev",
+    "note": null,
+    "section": "Weather"
+   },
+   {
+    "en": "It was cloudy this morning.",
+    "t": "Течи валске менелесь пелевель/потмураль.",
+    "pron": "Teči valske mäneleś päleveľ/potmuraľ.",
+    "note": null,
+    "section": "Weather"
+   },
+   {
+    "en": "The sky is clear.",
+    "t": "Менелесь ванькс.",
+    "pron": "Mäneleś vańks.",
+    "note": null,
+    "section": "Weather"
+   },
+   {
+    "en": "The sun is coming out.",
+    "t": "Чись ушодсь лисеме.",
+    "pron": "Čiś ušodś liseme.",
+    "note": null,
+    "section": "Weather"
+   },
+   {
+    "en": "The weather is getting warmer.",
+    "t": "Ушось кармась лембелгадомо. / Ушось лембелгады.",
+    "pron": "Ušoś karmaś lembelgadomo. / Ušoś lembelgadï.",
+    "note": null,
+    "section": "Weather"
+   },
+   {
+    "en": "It's raining very hard.",
+    "t": "Пизи пек виевстэ. / Моли пек виев пиземе.",
+    "pron": "Pizi pek vijevstë. / Moli pek vijev pizeme.",
+    "note": null,
+    "section": "Weather"
+   },
+   {
+    "en": "The strong wind blows.",
+    "t": "Пуви виев варма.",
+    "pron": "Puvi vijev varma.",
+    "note": null,
+    "section": "Weather"
+   },
+   {
+    "en": "I feel terribly cold.",
+    "t": "Мон кельминь пачк.",
+    "pron": "Mon käľmiń pačk.",
+    "note": null,
+    "section": "Weather"
+   },
+   {
+    "en": "I'm wet through.",
+    "t": "Мон начкинь пачк.",
+    "pron": "Mon načkiń pačk.",
+    "note": null,
+    "section": "Weather"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

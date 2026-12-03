@@ -1,0 +1,273 @@
+{
+ "id": "lad",
+ "name": "Ladino (Judaeo-Spanish)",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": null,
+ "countries": [],
+ "phrasebook": {
+  "title": "Ladino phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Ladino_phrasebook",
+  "rev": 3865737,
+  "pronunciation": [
+   "Ladino spelling, like Spanish, has the pleasant characteristic of being very phonetic, with only a few clearly-defined exceptions. This means that if you know how to pronounce the letters of a word, it's relatively easy to sound out the word itself.",
+   "a: like 'a' in \"father\".",
+   "e: like 'e' in \"met\", although often taught as 'a' in \"spain\".",
+   "i: like 'ee' in \"see\".",
+   "o: like 'o' in \"score\", especially when stressed.",
+   "u: like 'oo' in \"hoop\".",
+   "y: like 'ee' in \"see\". Very rarely used at the middle or ending of words.",
+   "b: like 'b' in \"bed\"",
+   "c: 'c' is solely used in combination as 'ch'.",
+   "ch: like 'ch' in \"touch\": muncho",
+   "d: like 'd' in \"dog\"",
+   "dj: like 'j' in John. Djudezmo",
+   "f: like 'f' in \"fine\": faro",
+   "g: like 'g' in \"good\": ganyar",
+   "h: like 'h' in \"hit\": haham",
+   "j: like 's' in the \"pleasure\":judyo",
+   "k: like 'k' in \"kid\": kilo",
+   "l: like 'l' in \"love\": malo",
+   "m: like 'm' in \"mother\": mano",
+   "n: like 'n' in \"nice\": noche, ancla",
+   "p: like 'p' in \"pig\": Pesah",
+   "r: is pronounced as 'r' in Spanish: persona",
+   "s: like 'ss' in \"hiss\": sopa",
+   "sh: like 'sh' in \"shining\": yanashear",
+   "t: like 't' in \"top\": Tora",
+   "v: like 'v' in \"valid\": bever",
+   "y: like 'y' in \"yes\": yuvyar.",
+   "z: like 'z' in \"zoo\""
+  ],
+  "register": [],
+  "phrases": [
+   {
+    "en": "Hello/Hi",
+    "t": "Shalom",
+    "pron": "Shah-lom",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "Ke haber?",
+    "pron": "KEH HA-bear",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "Komo estash?",
+    "pron": "KOH-mo ehs-TASH?",
+    "note": "formal",
+    "section": "Basics"
+   },
+   {
+    "en": "Very well, thank you",
+    "t": "Muy byen, grasyas.",
+    "pron": "MOOEY BYEHN, GRAH-syahs",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "Komo te yamas?",
+    "pron": "KOH-moh TEH YAH-mahs?",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "Komo vos yamash?",
+    "pron": "KOH-moh VOS YAH-mash",
+    "note": "formal",
+    "section": "Basics"
+   },
+   {
+    "en": "Who are you?",
+    "t": "Ken [eres/sos]?",
+    "pron": "KEN EH-rehs?",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "My name is ______",
+    "t": "Me yamo ______",
+    "pron": "MEH YAH-moh _____",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I am ______",
+    "t": "Yo so ______",
+    "pron": "YO SO ______",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Nice to meet you",
+    "t": "Enkantado/a (ehn-kahn-TAH-doh/ehn-kahn-TAH-dah)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "It's a pleasure to meet you",
+    "t": "Muncho plazer.",
+    "pron": "MOON-choh plah-zehr",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please",
+    "t": "Por favor",
+    "pron": "POHR fah-vOHR",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you",
+    "t": "Grasyas",
+    "pron": "GRAH-syahs",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "You're welcome",
+    "t": "De nada",
+    "pron": "DEH NAH-dhah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes",
+    "t": "Si",
+    "pron": "SEE",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No",
+    "t": "No",
+    "pron": "NOH",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me!",
+    "t": "[Pardon/Perdon]!",
+    "pron": "pahr-DOHN/per-DOHN",
+    "note": "begging pardon",
+    "section": "Basics"
+   },
+   {
+    "en": "I'm sorry",
+    "t": "Lo syento",
+    "pron": "LOH SYEHN-toh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "Adyo",
+    "pron": "ah-DYOH",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I can't speak Ladino",
+    "t": "No (f)avlo (byen) ladino.",
+    "pron": "NOH (F)AV-loh (BYEHN) la-dee-noh",
+    "note": "well",
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak English?",
+    "t": "(F)Avlas inglez?",
+    "pron": "(F)AH-vlahs een-GLEHZ?",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak English?",
+    "t": "(F)Avlates inglez?",
+    "pron": "(F)AH-blah-tes oos-TEHD een-GLEHZ?",
+    "note": "formal",
+    "section": "Basics"
+   },
+   {
+    "en": "Is there someone here who speaks English?",
+    "t": "Ay alguno ke (f)avla inglez?",
+    "pron": "I AHL-goo-noh KEH (F)AH-Vlah een-GLEHZ?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Help!",
+    "t": "Ayuda!",
+    "pron": "ah-YOO-dah!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning",
+    "t": "Buenos diyas",
+    "pron": "BWEH-nohs DEE-ahs",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good afternoon / Good evening",
+    "t": "Buenas tardes",
+    "pron": "BWEH-nahs TAR-dehs",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good evening / Good night",
+    "t": "Buenas noches",
+    "pron": "BWEH-nahss NOH-chehss",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand",
+    "t": "No entyendo",
+    "pron": "NOH ehn-TYEHN-doh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where is the toilet?",
+    "t": "Ande esta el banyo?",
+    "pron": "AHN-deh ehss-TAH EHL BAH-nyoh?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Leave me alone.",
+    "t": "Deshame en paz.",
+    "pron": "DEH-shah-meh ehn PAHS",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Don't touch me!",
+    "t": "No me tokes!",
+    "pron": "noh meh TOH-kehs!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Police!",
+    "t": "Polis!",
+    "pron": "poh-lees!",
+    "note": null,
+    "section": "Problems"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

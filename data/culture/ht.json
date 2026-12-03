@@ -1,0 +1,826 @@
+{
+ "id": "ht",
+ "name": "Haitian Creole",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "ht",
+ "countries": [
+  {
+   "name": "Haiti",
+   "iso2": "HT",
+   "share": 81,
+   "cldrStatus": "official",
+   "url": "https://en.wikivoyage.org/wiki/Haiti",
+   "rev": 5425915,
+   "respect": [
+    "One thing visitors to Haiti learn very quickly is that Haitians are a very friendly and down-to-earth people, despite all they have had to endure. There are some beggars and peddlars in the cities, but they are the exception not the rule. Expect no kow-towing. Impoverished Haitians will always accept gifts, but they will almost always stand straight, look you in the eye, and repay you with a sincere \"Mesi\" (thanks).",
+    "Haiti is a nation of fairly conservative norms. Modest dress when exploring Haiti's cities is advised, especially for women. The smart visitor should look people in the eye, wave hello, and treat them with friendship and respect, as equals, no matter how poor or desperate their living conditions may seem.",
+    "Try to learn some basic words of Haitian Creole.",
+    "Ask permission before taking pictures of locals (they often ask you for money). Never walk about sticking your camera in people's faces or taking pictures randomly. Do not solely take pictures of the piles of trash you may see in some of the bigger cities (such as Cap-Haïtien or Port-au-Prince) or anything else that Haitians are not proud of as it is offensive. However, people have no problem with foreigners taking pictures of beautiful scenery, cultural events or historical sites.",
+    "Carry a few gourdes in your pockets for the kids who carry your luggage/shine your shoes/hail your tap-tap at the airport (but be alert for pickpockets).",
+    "Sometimes visitors to Haiti walk about handing out candy or dollar bills. While many people, especially children, will accept your offering, this is offensive to most people as it compromises the dignity of Haitians. Carry an extra water bottle and food to share with your driver, guide, or interpreter.",
+    "Be patient as nothing moves fast in Haiti. Most people will find your whining amusing at best and severely insulting at worst.",
+    "Carry a few photos of the area where you live, your workplace, or your family to share with friends you make. These are the things that transform you from just another tourist into a real person. More often than not, the people will return the favor, and you might just find a friend.",
+    "The people on the Gonâve Island have quite possibly less contact with foreigners than say those Haitians in Port-au-Prince. The children shout \"blan, blan, blan\" as white people walk by. The children on the saline flats will readily walk with you, show you how to skip stones off the water and try very hard to communicate with you. They may try to charge you for picking up a shell from the flats and up to $6 to take a picture of their donkey. You do not have to pay, but out of respect, do not take the picture. They appreciate being asked if you may take their picture."
+   ],
+   "talk": [
+    "The official languages of Haiti are French and Haitian Creole (Kreyòl Ayisien), which is a French-based creole language, with 92% of the vocabulary being derived from French and the rest primarily from African languages. Haitian Creole is the native language of the masses, while French is the administrative language, even though only 15% of Haitians can speak it and only about 2% can speak it well.",
+    "Creole is mutually intelligible with French on the most basic level, so the competent French speaker should be fine in limited circumstances. Many Haitians are very appreciative if you take the trouble to learn a little bit of one of the official languages (preferably Creole), rather than using an interpreter or expecting them to speak English. Haitians working in tourist areas usually speak English well enough for conversation."
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Haitian Creole phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Haitian_Creole_phrasebook",
+  "rev": 3860958,
+  "pronunciation": [
+   "Creole pronunciation is very phonetic, unlike French—the language it's based on. If you can make friends with a Haitian who speaks English, they will usually be glad to help with your pronunciation. Sounds marked with an asterisk (*) are particularly difficult for English speakers. The nasal sounds can be pronounced as if the 'n' were not there, and the 'r' can be pronounced as a 'w.' While not quite correct, these pronunciations will be generally understandable.",
+   "a: /a/ as in father",
+   "e: /e/ as in aim",
+   "è: /ɛ/ as in bet",
+   "i: /e/ as in bee",
+   "o: /o/ as in toe",
+   "ò: /ɔ/ as in saw",
+   "ou: /u/ as in food",
+   "ui: /ɥi/ as in weed",
+   "Nasal sounds are pronounced without fully articulating the 'n.' Think making the sound, but stopping 3/4 of the way through the 'n.'",
+   "an*: /ã/ as in genre, but nasal",
+   "en*: /ẽ/ as in hen, but nasal",
+   "on*: /õ/ as in on, but nasal",
+   "ch: /ʃ/ as in shoe",
+   "g: always hard, as in go",
+   "j: /ʒ/ as in treasure",
+   "r*: /ɣ/ no English equivalent, but pronounced like the 'r' in French",
+   "y: /j/ as in yellow"
+  ],
+  "register": [],
+  "phrases": [
+   {
+    "en": "Hello.",
+    "t": "Bonjou.",
+    "pron": "BOH-joo",
+    "note": "morning",
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "Bonswa.",
+    "pron": "BOH-swa",
+    "note": "afternoon",
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "Koman ou yè?",
+    "pron": "KOH-mah oo yay?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Not bad.",
+    "t": "Pa pi mal.",
+    "pron": "pah pee mahl",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "Koman ou rèlè?",
+    "pron": "KOH-mah oo RAY-lay?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "My name is ______.",
+    "t": "Mwen rèlè ______.",
+    "pron": "mway RAY-lay _____ .",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Nice to meet you.",
+    "t": "Enchantè.",
+    "pron": "on-shahn-TAY",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please.",
+    "t": "Souple. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you/very much.",
+    "t": "Mesi/anpil.",
+    "pron": "meh-SEE/on-PEEL",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "You're welcome.",
+    "t": "Pa de kwa.",
+    "pron": "pah-day-kwaah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes.",
+    "t": "Wi.",
+    "pron": "wee",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No.",
+    "t": "Non.",
+    "pron": "no",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Eskise'm.",
+    "pron": "es-KEEZ-eh m",
+    "note": "getting attention",
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Padone'm. ()",
+    "pron": null,
+    "note": "begging pardon",
+    "section": "Basics"
+   },
+   {
+    "en": "I'm sorry.",
+    "t": "Dezole. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "Bye Bye.",
+    "pron": "bah-buy",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I can't speak kreyol.",
+    "t": "Mwen pa kap pale kreyol.",
+    "pron": "mway pah kahp PAH-lay kway-OHL",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak English?",
+    "t": "Eske ou pale Angle?",
+    "pron": "ES-kay oo PAH-lay on-GLAY?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Is there someone here who speaks English?",
+    "t": "Gen moun isit ki pale Angle?",
+    "pron": "?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Help!",
+    "t": "Anmwe!",
+    "pron": "!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Look out!",
+    "t": "Atensyon!",
+    "pron": "!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning.",
+    "t": "Bonjou. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good evening.",
+    "t": "Bonswa. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night.",
+    "t": "Bon wit. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand.",
+    "t": "Mwen pa konprann.",
+    "pron": "mway pah kone-PWAN",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where is the toilet?",
+    "t": "Kote twalet la?",
+    "pron": "KOH-tay twah-LET la?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "0",
+    "t": "zewo",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1",
+    "t": "en",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2",
+    "t": "de",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "3",
+    "t": "twa",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "4",
+    "t": "kat",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "5",
+    "t": "senk",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "6",
+    "t": "sis",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "7",
+    "t": "sèt",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "8",
+    "t": "wit",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "9",
+    "t": "nèf",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10",
+    "t": "dis",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "11",
+    "t": "onz",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "12",
+    "t": "douz",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "13",
+    "t": "trèz",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "14",
+    "t": "katòz",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "15",
+    "t": "kenz",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "16",
+    "t": "sèz",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "17",
+    "t": "disèt",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "18",
+    "t": "dizwit",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "19",
+    "t": "diznèf",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "20",
+    "t": "ven, vent",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "30",
+    "t": "trant",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "40",
+    "t": "karant",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "50",
+    "t": "senkant",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "60",
+    "t": "swasant",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "70",
+    "t": "swasenndis",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "80",
+    "t": "katreven, katrevent",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "90",
+    "t": "katrevendis, katreven-dis",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100",
+    "t": "san",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1000",
+    "t": "mil",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2000",
+    "t": "de mil",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "5000",
+    "t": "senk mil",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10,000",
+    "t": "di mil",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100,000",
+    "t": "san mil",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1 000 000",
+    "t": "milyon",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1 000 000 000",
+    "t": "bilyon",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "How long?",
+    "t": "Pou konben tan?",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "Sunday",
+    "t": "dimanch",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Monday",
+    "t": "lendi",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Tuesday",
+    "t": "madi",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Wednesday",
+    "t": "mèkredi",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Thursday",
+    "t": "jedi",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Friday",
+    "t": "vandredi",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Saturday",
+    "t": "samdi",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Today",
+    "t": "jodi a",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Tomorrow",
+    "t": "denmen",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Yesterday",
+    "t": "yè",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "January",
+    "t": "Janvye",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "February",
+    "t": "Fevriye",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "March",
+    "t": "Mas",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "April",
+    "t": "Avril",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "May",
+    "t": "Mè",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "June",
+    "t": "Jen",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "July",
+    "t": "Jiyè",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "August",
+    "t": "Daou",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "September",
+    "t": "Septanm",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "October",
+    "t": "Oktob",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "November",
+    "t": "Novanm",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "December",
+    "t": "Desanm",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "black",
+    "t": "nwa",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "white",
+    "t": "blan",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "red",
+    "t": "wouj",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "green",
+    "t": "vèt",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "blue",
+    "t": "ble",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "orange",
+    "t": "zoranj",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "yellow",
+    "t": "jòn",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "How much is a ticket?",
+    "t": "Konben koute biye?",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Does this bus stop in ____?",
+    "t": "Tap la arete nan ____?",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Can you stop here?",
+    "t": "Ou pve arèt isit?",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "I'm lost.",
+    "t": "Mwen se pèdi.",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "How do I get to ____?",
+    "t": "Koumon mwen pve ale o ____?",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Which way?",
+    "t": "Ki wout?",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "I need a taxi.",
+    "t": "Mwen bezwen yon taksi.",
+    "pron": null,
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Hey! Taxi!",
+    "t": "Woy! Taksi!",
+    "pron": null,
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "How much to go to...",
+    "t": "Konben pou ale...",
+    "pron": null,
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Stop here, please",
+    "t": "Rete isit, souple.",
+    "pron": null,
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "How much does it cost?",
+    "t": "Konbyen sa koute?",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can I exchange euros/dollars/pounds here?",
+    "t": "Mwen pve chanje ewo/dolar/lib si?",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you sell ____?",
+    "t": "Èske ou vann ____?",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Where can I buy ____?",
+    "t": "Ki kote mwen ka achte ____?",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "That's too expensive.",
+    "t": "Sa twò chè.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I will give you ____.",
+    "t": "Map ba ou ____.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "OK!",
+    "t": "Dakò!",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

@@ -1,0 +1,2392 @@
+{
+ "id": "su",
+ "name": "Sundanese",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "su",
+ "countries": [
+  {
+   "name": "Indonesia",
+   "iso2": "ID",
+   "share": 12,
+   "cldrStatus": null,
+   "url": "https://en.wikivoyage.org/wiki/Indonesia",
+   "rev": 5444658,
+   "respect": [
+    "Indonesians follow the western naming order convention; however, some people do not denote their surnames or don't have one. Indonesia has thousands of cultures with their own naming conventions, and not all of them have the concept of \"family surnames.\" Chinese names typically follow Chinese naming conventions (family name first, then given name). Indonesian ID cards do not differentiate first names from surnames.",
+    "Polite forms of address for people you don't know are Bapak (\"Father\") for men and Ibu (\"Mother\") for women. If you know the name of the person you're talking to, you can address them respectfully as (Ba)pak or (i)bu followed by their name (typically their first name), for men and women respectively; for example, former president Suharto was known as Pak Harto. The Javanese terms mas (\"older brother\") and mbak (\"older sister\") are also common but are best reserved for equals, not superiors or those who are obviously more senior. You may be called Tuan (Mr), Nona (Ms) or Nyonya (Mrs), as these are usually used in Western terms.",
+    "Calling someone by their first name is enough only if you already know them personally. When referring to other people, it is best to mention them by name (or as many Indonesians do, use \"si+the name\". Example: \"Si mas John\" or \"Si mbak Mary\") rather than \"dia\" (\"he/she\"), as it signifies openness (so as not to talk of them secretly) and acknowledgement.",
+    "Do not be surprised if a few locals interact with foreigners, especially those of European descent, in a way that may be taken as \"rude and overreacting\". They may refer to you as a \"bule\" (literally, albino) and do things such as constant staring, taking pictures with you, greeting you with laughter, and then asking questions to some extent. This is not meant to be an insult, but a form of curiosity.",
+    "A few Buddhist and Hindu temples and homes may have a Swastika placed somewhere. They are religious symbols, not a form of anti-Semitism or support of Nazism, which they pre-date.",
+    "By and large, Indonesia is a conservative country and modest dress is advisable. At most of the beaches on Bali and Lombok the locals are used to foreigners prancing around in bikinis (never topless or nude), but elsewhere women are advised to keep legs and necklines covered and to match the locals when bathing. Women are not legally required to wear the hijab, except Muslim women in Aceh. Wearing shorts or miniskirts is unlikely to cause actual offence, but clothing like this is sometimes associated with sex workers. Men, too, can gain respect by wearing collared, long-sleeve shirts and trousers if dealing with bureaucracy; a tie is not normally worn in Indonesia.",
+    "By and large, except for hawkers and touts, Indonesians are polite people and adopting a few local conventions will go a long way toward smoothing your stay.",
+    "Saving face is extremely important in Indonesian culture. If you should get into a dispute with anybody, don't try to 'win' or argue and accuse the person at fault. Better results will be gained by remaining polite and humble at all times, never raising your voice, and smiling, asking the person to seek a solution to the problem. However, if someone is clearly corrupt or obstructive, a letter or call to, or a meeting with, a higher up may remedy the problem.",
+    "Do smile and nod your head or greet people as you walk around. A very Indonesian way to wave off hawkers and touts is to thank them: terima kasih in this case is short for tidak, terima kasih, \"No, thank you\".",
+    "When meeting someone, be it for the first time ever or just the first time that day, it is common to shake hands – but in Indonesia this is no knuckle-crusher, just a light touching of the palms, often followed by bringing your hand to your chest. Meetings often start and end with everybody shaking hands with everybody. However, don't try to shake hands with a Muslims woman unless she offers her hand first. It is respectful to bend slightly (not a complete bow) when greeting someone older or in a position of authority.",
+    "Never use your left hand! It is considered very rude as one uses one's left hand to wash one's privates after using the toilet. This is especially true when you are shaking hands or handing something to someone. It can be hard to get used to, especially if you are left-handed. However, sometimes special greetings are given with both hands. If you are, out of necessity, to hand someone something with your left hand, you should apologise: \"Maaf, tangan kiri,\" (Sorry for using my left hand).",
+    "Avoid touching the top of anyone's head as some cultures here consider it as a holy part of their body. Do not point at someone with your finger; instead with your right thumb, or a fully opened hand. Do not stand or sit with your arms crossed or on your hips as this a sign of anger or hostility.",
+    "Remove your footwear outside before entering a house, unless the owner explicitly allows you to keep it on. Even then, it might be more polite to remove it. Do not put your feet up while sitting and try not to show the bottom of your feet to someone – it is considered rude.",
+    "Don't walk in front of people, instead walk behind them. When others are sitting, while walking around them, it is customary to bow slightly and lower a hand to \"cut\" through the crowd; avoid standing upright.",
+    "If all this seems terribly complex, don't worry about it too much – Indonesians are an easygoing bunch and don't expect foreigners to know or understand the intricacies of local etiquette. If you're wondering about a person's reaction or you see any peculiar gesture you don't understand, they will appreciate it if you ask them directly (casually later, in a friendly and humble manner), rather than ignoring it. In general, such a question is more than an apology; it shows trust.",
+    "Do not assume that everyone will have the same opinion as you regarding the Suharto regime. While a lot of people criticise this era for corruption, dictatorship, and racism, especially towards Chinese Indonesians, many still praise this era for economic growth, stability, and cheap prices of produce. It is better to assess the speaker's opinion before approaching the topic.",
+    "Communism is a very sensitive topic, since in the Suharto regime, there was a mass killing of Indonesian Communist Party members. Communism, as well as communist symbolism, is banned in Indonesia; promoting communism or displaying communist symbols is punishable with imprisonment.",
+    "Some Islamic institutions or clerics in Indonesia have promoted anti-Semitic views in the past, often conflating Judaism with political Zionism. However, these views are not representative of the general Muslim population, and Jewish people are not a prominent topic in daily public discourse.",
+    "Anti-Zionism is pretty strong in the Muslim communities; it's best not to discuss Israel. Many Indonesian Muslims are vocal in their support for Palestine and Palestinians.",
+    "The Indonesian criminal code of 2022 made sex or cohabiting between unmarried people a criminal offense punishable by up to a year in jail. However, charges can only be pressed by the couple's relatives, meaning that foreign visitors are effectively off the hook. Exercise caution if dating locals, and if things get serious, try to keep on the good side of any future in-laws! As a Muslim-majority country, Indonesia has a negative attitude towards children born out of wedlock.",
+    "Sharia-compliant hotels as well as those in conservative regions like Aceh may ask for marriage certificates, but the vast majority of regular hotels (including those in Bali) will not. See Sleep above for details."
+   ],
+   "talk": [
+    "The sole official language is Indonesian, known in that language as Bahasa Indonesia (not Bahasa, which literally means \"language\"). It is similar to Malay (spoken in Malaysia, Brunei and Singapore), so speakers of both languages can generally understand each other. The main differences are in the loan words: Malay was more influenced by the English language, while Indonesian was more influenced by the Dutch language. Written phonetically with the Latin alphabet and with a fairly logical grammar, Indonesian is generally regarded as one of the easiest languages for English speakers to learn, especially compared to other East and Southeast Asian languages. The spelling is highly regular. The pronunciation is especially easy for Japanese (except the 'l' letter), Italian, Spanish, or, to an extent, Tagalog speakers. Unlike many other languages in the region. Indonesian is not a tonal language. Like other Asian languages, Indonesian has an elaborate etiquette around personal pronouns (read more at Respect).",
+    "While Indonesian is the official language throughout the archipelago, and is spoken by almost all Indonesians, over 80% of Indonesians actually have their own ethnic language, the most widely spoken being Javanese and Sundanese. Most of these languages belong to the same Austronesian language family as Indonesian, which also includes most of the languages of the Philippines, Malaysia and numerous Pacific islands. Their difficulty level is comparable with Indonesian, though learning materials are typically far less abundant. Some of the ethnic words do make up the Indonesian language so it is usually a good point to start from. If you do stray off the beaten track, it is a good idea to learn a few words of the local language to get along well with the society there. Some ethnic Chinese communities continue to speak various Chinese dialects, most notably Hokkien in Medan and Teochew in Pontianak.",
+    "Colloquial and slang Indonesian generally drops any indication of time and tense (of which there are few), prepositions, and helper verbs, and a sentence may be as little as a word or three. Many times, additional questions have to be asked due to the lack of clarity (especially with regard to whether an event has already taken place, is happening now or will occur in the future) and local dialect loanwords may further confuse things. When using English, these tendencies carry over into their English because they're translating from their slang to English, so you may experience the same problems - or worse.",
+    "Unlike in neighbouring Malaysia or the Philippines, English is generally not widely spoken. Staff at better hotels and airline staff generally speak a decent level of English, and it is widely spoken in tourist areas and among the business community. While English is a compulsory foreign language in Indonesian schools, expect only basic to moderate proficiency.",
+    "A few educated seniors in Indonesia may speak Dutch but these days English is far more useful. Though Arabic is not widely spoken, many educated Muslims, especially those who graduated from Islamic religious institutes, understand Arabic to some degree, and many Arabic loanwords are found in Indonesian."
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Sundanese phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Sundanese_phrasebook",
+  "rev": 5363798,
+  "pronunciation": [],
+  "register": [
+   "Sundanese has several forms of honorific speech which is a variety of vocabulary used to respect the interlocutor depending on the rank or position of the interlocutor, this honorific speech is usually called tatakrama basa Sunda (ᮒᮒᮊᮢᮙ ᮘᮞ ᮞᮥᮔ᮪ᮓ, literally \"Sundanese Manners\"). There are at least two types, which are ordered by formality. There is a substantial difference in the vocabularies of each type:"
+  ],
+  "phrases": [
+   {
+    "en": "OPEN",
+    "t": "BUKA",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "CLOSED",
+    "t": "TUTUP",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "ENTRANCE",
+    "t": "ASUP. LEBET",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "EXIT",
+    "t": "KALUAR. KAJABI",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "PUSH",
+    "t": "DORONG.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "PULL",
+    "t": "BETOT",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "TOILET",
+    "t": "PACILINGAN. JAMBAN",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "MEN",
+    "t": "LALAKI. PAMEGET",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "WOMEN",
+    "t": "AWÉWÉ. ISTRI",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "FORBIDDEN",
+    "t": "DILARANG. DIWAGEL",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "Sampurasun. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "Halo. ()",
+    "pron": null,
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "Kumaha cageur? (). Kumaha damang? ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Fine, thank you.",
+    "t": "Cageur, nuhun. (). Pangéstu, hatur nuhun. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "Saha ngaran manéh? (). Saha jenengan anjeun? ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "My name is ______.",
+    "t": "Ngaran urang mah ______.. Wasta ni pun ______.",
+    "pron": "_____ . / _____ .",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Nice to meet you.",
+    "t": "Sukur euy bisa papanggih jeung manéh. (). Rumaos bingah tiasa pendak sareng anjeun. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please.",
+    "t": "Sok geura. (). Mangga. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you.",
+    "t": "Nuhun (). Hatur nuhun ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "You're welcome.",
+    "t": "Sami-sami ().",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes.",
+    "t": "Enya () Muhun ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No.",
+    "t": "Teu (). Henteu ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Amit (). Permios ()",
+    "pron": null,
+    "note": "getting attention",
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Punten. ()",
+    "pron": null,
+    "note": "begging pardon",
+    "section": "Basics"
+   },
+   {
+    "en": "I'm sorry.",
+    "t": "Hampura. (). Hapunten. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "Hayu ah. (). Mangga. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": ". ()",
+    "pron": null,
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "I can't speak Sundanese [well].",
+    "t": "Kuring teu bisa ngomong Sunda [anu bener].. Abdi teu tiasa nyarios Sunda [kalayan leres].",
+    "pron": "[ ] / [ ]",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak English?",
+    "t": "Ari manéh bisa teu ngomong basa Inggris?. Dupi anjeun tiasa nyarios basa Inggris?",
+    "pron": "? / ?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Is there someone here who speaks English?",
+    "t": "Aya nu bisa ngomong basa Inggris teu didieu?. Aya nu tiasa nyarios basa Inggris teu didieu?",
+    "pron": "? / ?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Help!",
+    "t": "Tulung!. Bantosan! ( )",
+    "pron": "too-LOONG!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Look out!",
+    "t": "Kahadé!. Awas!",
+    "pron": "! / !",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning.",
+    "t": "Wilujeng isuk (). Wilujeng énjing ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good evening.",
+    "t": "Wilujeng soré/burit (). Wilujeng sonten ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night.",
+    "t": "Wilujeng peuting (). Wilujeng wengi ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night",
+    "t": "Wilujeng saré (). Wilujeng kulem ()",
+    "pron": null,
+    "note": "to sleep",
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand.",
+    "t": "Kuring teu ngarti (). Abdi teu ngartos ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where is the toilet?",
+    "t": "Lamun WC di beulah mana?. Upami jamban di palih mana?",
+    "pron": "? / ?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Leave me alone.",
+    "t": "Tinggalkeun kuring sorangan!. Kantunkeun abdi nyalira!",
+    "pron": ". / .",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Don't touch me!",
+    "t": "Tong cubak-cabak!. Teu kénging cupang-cepeng!",
+    "pron": "! / !",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'll call the police.",
+    "t": "Kuring rék ngageroan pulisi.. Abdi seja manggil pulisi.",
+    "pron": ". / .",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Police!",
+    "t": "Pulisi!",
+    "pron": "!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Stop! Thief!",
+    "t": "Eureun! Bangsat!. Lirén! Maling!",
+    "pron": "! ! / ! !",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need your help.",
+    "t": "Kuring butuh pitulung manéh.. Abdi priyogi pitandang anjeun.",
+    "pron": ". / .",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "It's an emergency.",
+    "t": "Ieu mah genting pisan.",
+    "pron": ".",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm lost.",
+    "t": "Kuring kasasar.. Abdi nyasab.",
+    "pron": ". / .",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my bag.",
+    "t": "Kantong kuring leungit.. Tas abdi ical.",
+    "pron": ". / .",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my wallet.",
+    "t": "Kuring leungit dompét.. Abdi kaicalan lokét.",
+    "pron": ". / .",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm sick.",
+    "t": "Kuring keur gering. Abdi nuju teu damang",
+    "pron": ". / .",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I've been injured.",
+    "t": "Kuring geus ripuh.. Abdi parantos répot.",
+    "pron": ". / .",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need a doctor.",
+    "t": "Kuring butuh dokter. Abdi priyogi dokter",
+    "pron": ". / .",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Can I use your phone?",
+    "t": "Bisa teu kuring nginjeum hp manéh?. Manawi tiasa nambut hp anjeun?",
+    "pron": "? / ?",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "1",
+    "t": "Hiji ()",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2",
+    "t": "Dua ()",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "3",
+    "t": "Tilu ()",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "4",
+    "t": "Opat ()",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "5",
+    "t": "Lima ()",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "6",
+    "t": "Genep ()",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "7",
+    "t": "Tujuh ()",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "8",
+    "t": "Dalapan ()",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "9",
+    "t": "Salapan ()",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10",
+    "t": "Sapuluh ()",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "11",
+    "t": "Sabelas ()",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "12",
+    "t": "Dua balas ()",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "13",
+    "t": "Tilu belas ()",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "14",
+    "t": "Opat belas ()",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "15",
+    "t": "Lima belas ()",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "16",
+    "t": "Genep belas ()",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "17",
+    "t": "Tujuh belas ()",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "18",
+    "t": "Dalapan belas ()",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "19",
+    "t": "Salapan belas ()",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "20",
+    "t": "Dua puluh / sakodi()",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "21",
+    "t": "Dua puluh hiji / salikur()",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "22",
+    "t": "Dua puluh dua / dua likur()",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "23",
+    "t": "Dua puluh tilu / tilu likur()",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "25",
+    "t": "Dua puluh lima / salawe()",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "30",
+    "t": "Tilu puluh ()",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "40",
+    "t": "Opat puluh ()",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "50",
+    "t": "Lima puluh ()",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "60",
+    "t": "Genep puluh / sawidak()",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "70",
+    "t": "Tujuh puluh ()",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "80",
+    "t": "Dalapan puluh ()",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "90",
+    "t": "Salapan puluh ()",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100",
+    "t": "Saratus ()",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "200",
+    "t": "Dua ratus ()",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "300",
+    "t": "Tilu ratus ()",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000",
+    "t": "Sarébu ()",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2,000",
+    "t": "Dua rébu ()",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10.000",
+    "t": "Sapuluh rebu / salaksa()",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100.000",
+    "t": "Saratus rebu / saketi()",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000",
+    "t": "Sajuta ()",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000,000",
+    "t": "Samiliar ()",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000,000,000",
+    "t": "Satiriliun ()",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "number _____",
+    "t": "nomer ____ ()",
+    "pron": null,
+    "note": "train, bus, etc.",
+    "section": "Numbers"
+   },
+   {
+    "en": "half",
+    "t": "sapasi()",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "less",
+    "t": "kurang (). kirang ()",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "more",
+    "t": "leuwih (). langkung ()",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "now",
+    "t": "ayeuna (). danget ieu ()",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "later",
+    "t": "engké (). engkin ()",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "before",
+    "t": "saméméh (). sateuacan ()",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "morning",
+    "t": "isuk (). énjing ()",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "daytime",
+    "t": "beurang (). siang ()",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "afternoon",
+    "t": "soré (). sonten ()",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "evening",
+    "t": "magrib ()",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "night",
+    "t": "peuting (). wengi ()",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "one o'clock AM",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock AM",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "noon",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "one o'clock PM",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock PM",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "midnight",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "_____ minute",
+    "t": "()",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ hour",
+    "t": "()",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ day",
+    "t": "()",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ week",
+    "t": "()",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ month",
+    "t": "()",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ year",
+    "t": "()",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "today",
+    "t": "Poé ayeuna (). Dinten ayeuna ()",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "yesterday",
+    "t": "Kamari ()",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "tomorrow",
+    "t": "Isuk (). Énjing ()",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "the day after tomorrow",
+    "t": "Pageto ()",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "the day before yesterday",
+    "t": "Mangkukna ()",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "this week",
+    "t": "minggu ayeuna (). minggon ayeuna ()",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "last week",
+    "t": "minggu kamari (). minggon kamari ()",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "next week",
+    "t": "minggu engké (). minggon salajengna ()",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Sunday",
+    "t": "Ahad () / Minggu ( )",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Monday",
+    "t": "Senén ()",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Tuesday",
+    "t": "Salasa ()",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Wednesday",
+    "t": "Rebo ()",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Thursday",
+    "t": "Kemis ()",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Friday",
+    "t": "Juma'ah ()",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Saturday",
+    "t": "Saptu ()",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "January",
+    "t": "Januari ()",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "February",
+    "t": "Pébruari ()",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "March",
+    "t": "Maret ()",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "April",
+    "t": "April ()",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "May",
+    "t": "Méi ()",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "June",
+    "t": "Juni ()",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "July",
+    "t": "Juli ()",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "August",
+    "t": "Agustus ()",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "September",
+    "t": "Séptémber ()",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "October",
+    "t": "Oktober ()",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "November",
+    "t": "Nopémber ()",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "December",
+    "t": "Désémber ()",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "black",
+    "t": "hideung ()",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "white",
+    "t": "bodas ()",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "gray",
+    "t": "kulawu ()",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "red",
+    "t": "beureum ()",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "blue",
+    "t": "bulao () / paul ( )",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "yellow",
+    "t": "konéng ()",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "green",
+    "t": "héjo ()",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "orange",
+    "t": "oranyeu ()",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "purple",
+    "t": "bungur ()",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "brown",
+    "t": "soklat ()",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "How much is a ticket to _____?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "One ticket to _____, please.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where does this train/bus go?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where is the train/bus to _____?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Does this train/bus stop in _____?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "When does the train/bus for _____ leave?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "When will this train/bus arrive in _____?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "How do I get to _____?",
+    "t": "Ari ka ______ kudu ngaliwatan ka mana? (). Dupi ka ______ kedah ngalangkungan ka mana? ()",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the train station?",
+    "t": "...Stasiun Karéta ()",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the bus station?",
+    "t": "(\" \")",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the airport?",
+    "t": "...bandara ()",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...downtown?",
+    "t": "...alun-alun ()",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the youth hostel?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the _____ hotel?",
+    "t": "...Hotel _____ ()",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the American/Canadian/Australian/British consulate?",
+    "t": "...Duta Besar Amerika/Kanada/Inggris ()",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Where are there a lot of...",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...hotels?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...restaurants?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...bars?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...sites to see?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Can you show me on the map?",
+    "t": "Bisa teu manéh pangnunjukkeun dina peta? (). Dupi tiasa pangnunjukkeun dina peta? ()",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "street",
+    "t": "Jalan ()",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn left.",
+    "t": "Méngkol ka kénca (). Bélok ka kiwa ()",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn right.",
+    "t": "Méngkol ka katuhu (). Bélok ka tengen ()",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "left",
+    "t": "Kénca (). Kiwa ()",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "right",
+    "t": "Katuhu (). Tengen ()",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "straight ahead",
+    "t": "Lempeng tuluy (). Lurus teras ()",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "towards the _____",
+    "t": "Ngarah ka _____ (). Mayun ka _____ ()",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "past the _____",
+    "t": "Sanggeus _____ (). Saparantos _____ ()",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "before the _____",
+    "t": "Saméméh _____(). Sateuacan _____()",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Watch for the _____.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "intersection",
+    "t": "Simpangan ()",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "north",
+    "t": "Kalér ()",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "south",
+    "t": "Kidul ()",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "east",
+    "t": "Wétan ()",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "west",
+    "t": "Kulon ()",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "uphill",
+    "t": "Nanjak ()",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "downhill",
+    "t": "Mudun ()",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Taxi!",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me to _____, please.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "How much does it cost to get to _____?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me there, please.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Do you have any rooms available?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "How much is a room for one person/two people?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Does the room come with...",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bedsheets?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a bathroom?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a telephone?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a TV?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "May I see the room first?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have anything quieter?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bigger?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cleaner?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cheaper?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I will stay for _____ night(s).",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you suggest another hotel?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have a safe?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...lockers?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Is breakfast/supper included?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "What time is breakfast/supper?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Please clean my room.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you wake me at _____?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I want to check out.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you accept American/Australian/Canadian dollars?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept British pounds?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept euros?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept credit cards?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change money for me?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get money changed?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change a traveler's check for me?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get a traveler's check changed?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "What is the exchange rate?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where is an automatic teller machine (ATM)?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "A table for one person/two people, please.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look at the menu, please?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look in the kitchen?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a house specialty?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a local specialty?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I'm a vegetarian.",
+    "t": "Abdi mung nuang sayuran ()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat pork.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat beef.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I only eat kosher food.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can you make it \"lite\", please?",
+    "t": "()",
+    "pron": null,
+    "note": "less oil/butter/lard",
+    "section": "Eating"
+   },
+   {
+    "en": "fixed-price meal",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "à la carte",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "breakfast",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "lunch",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": "()",
+    "pron": null,
+    "note": "meal",
+    "section": "Eating"
+   },
+   {
+    "en": "supper",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want _____.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want a dish containing _____.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "rice",
+    "t": ".",
+    "pron": "kéjo / sangu",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a glass of _____?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a cup of _____?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a bottle of _____?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "juice",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(bubbly) water",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(still) water",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beer",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "red/white wine",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have some _____?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "black pepper",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Excuse me, waiter?",
+    "t": "()",
+    "pron": null,
+    "note": "getting attention of server",
+    "section": "Eating"
+   },
+   {
+    "en": "I'm finished.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "It was delicious.",
+    "t": ".",
+    "pron": "ieu ngeunah pisan / ieu raos pisan",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Please clear the plates.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "The check, please.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Do you serve alcohol?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Is there table service?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A beer/two beers, please.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A glass of red/white wine, please.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A pint, please.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A bottle, please.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "_____ (hard liquor) and _____ (mixer), please.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "whiskey",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "vodka",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "rum",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "club soda",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "tonic water",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "orange juice",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Coke",
+    "t": "()",
+    "pron": null,
+    "note": "soda",
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have any bar snacks?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "One more, please.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Another round, please.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "When is closing time?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Cheers!",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have this in my size?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "How much is this?",
+    "t": "Sabaraha? ()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "That's too expensive.",
+    "t": "Mahal teuing. (). Kaawisan. ()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Would you take _____?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "expensive",
+    "t": "mahal (). awis ()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "cheap",
+    "t": "murah (). mirah ()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I can't afford it.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I don't want it.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "You're cheating me.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I'm not interested.",
+    "t": "(..)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Can I have a bag?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Do you ship (overseas)?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I need...",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...toothpaste.",
+    "t": "odol ()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a toothbrush.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...tampons.",
+    "t": ". ()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...soap.",
+    "t": "sabun (). kasay ()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...shampoo.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...pain reliever.",
+    "t": "()",
+    "pron": null,
+    "note": "e.g., aspirin or ibuprofen",
+    "section": "Shopping"
+   },
+   {
+    "en": "...cold medicine.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...stomach medicine.",
+    "t": "... ()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a razor.",
+    "t": "péso cukur (). abir paras ()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an umbrella.",
+    "t": "payung (). pajeng ()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...sunblock lotion.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a postcard.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...postage stamps.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...batteries.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...writing paper.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a pen.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language books.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language magazines.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-language newspaper.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-English dictionary.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I want to rent a car.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Can I get insurance?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "stop",
+    "t": "()",
+    "pron": null,
+    "note": "on a street sign",
+    "section": "Driving"
+   },
+   {
+    "en": "one way",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "yield",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "no parking",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "speed limit",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "gas (petrol) station",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "petrol",
+    "t": "béngsin ()",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "diesel",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "I haven't done anything wrong.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "It was a misunderstanding.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Where are you taking me?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Am I under arrest?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I am an American/Australian/British/Canadian citizen.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to the American/Australian/British/Canadian embassy/consulate.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to a lawyer.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Can I just pay a fine now?",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

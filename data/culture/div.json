@@ -1,0 +1,2531 @@
+{
+ "id": "div",
+ "name": "Dhivehi",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "dv",
+ "countries": [
+  {
+   "name": "Maldives",
+   "iso2": "MV",
+   "share": 98,
+   "cldrStatus": "official",
+   "url": "https://en.wikivoyage.org/wiki/Maldives",
+   "rev": 5429014,
+   "respect": [
+    "Ramadan is the 9th and holiest month in the Islamic calendar and lasts 29–30 days. Muslims fast every day for its duration and most restaurants will be closed until the fast breaks at dusk. Nothing (including water and cigarettes) is supposed to pass through the lips from dawn to sunset. Non-Muslims are exempt from this, but should still refrain from eating or drinking in public as this is considered very impolite. Working hours are decreased as well in the corporate world. Exact dates of Ramadan depend on local astronomical observations and may vary somewhat from country to country. Ramadan concludes with the festival of Eid al-Fitr, which may last several days, usually three in most countries.",
+    "18 February – 19 March 2026 (1447 AH)",
+    "8 February – 8 March 2027 (1448 AH)",
+    "28 January – 25 February 2028 (1449 AH)",
+    "16 January – 12 February 2029 (1450 AH)",
+    "If you're planning to travel to Maldives during Ramadan, consider reading Travelling during Ramadan.",
+    "Much of what is considered good manners in South Asia is applicable to the Maldives.",
+    "Maldives is a highly religious country. You can very easily elicit strong responses by speaking negatively about religion, especially from an agnostic point of view.",
+    "You should be sensitive to local dress standards when on local islands or if staying on an island where the resort is not the exclusive property on the island – cover your shoulders and avoid short or tight-fitting shorts (men and women). Bikinis are only allowed in a designated area on some local islands. Nudism and topless sunbathing are not allowed anywhere, including on resort islands."
+   ],
+   "talk": [
+    "Maldivian (Dhivehi), a close relative of Sinhala (spoken in Sri Lanka) but with borrowings from Urdu, Hindi, Arabic and many other languages, is the official and national language. It is written in a remarkable hybrid script called Thaana, which uses Arabic and Indic numbers as the base of the alphabet, written from right to left with Arabic vowel signs. The script is thought to have originated as a secret code for writing magical formulas so that outsiders can't read them, which would also explain why the ordering of the alphabet is, as far as linguists can tell, random.",
+    "English is widely spoken, particularly by government officials and those working in the tourism industry. English is also the language of instruction in schools. \"House reef\" describes a coral reef accessible from the beach or jetty, thus you may hear discussions about whether an island has a good house reef or not.",
+    "Since the Maldives are a popular destination for German and Italian holidaymakers, many local resort workers speak German and Italian. This may vary depending between resorts."
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Dhivehi phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Dhivehi_phrasebook",
+  "rev": 5347738,
+  "pronunciation": [
+   "Dhivehi romanization is somewhat inconsistent. This phrasebook uses the Malé (Nasiri) Latin standard used in the Maldives, with SAMT (Indic) spellings in parentheses when different.",
+   "Vowels in Thaana script is written using diacritics. Vowels are displayed with an alifu (އ) carrier",
+   "There are 24 consonants in Thaana script with additional 13 consonants used to transliterate Arabic words and 1 consonant which is used to transliterate English words with voiced palato-alveolar fricative (ʒ) sound, making it altogether 38 consonants. The letter alifu has no sound value of its own and is used for three different purposes: It can act as a carrier for a vowel with no preceding consonant, that is, a word-initial vowel or the second part of a diphthong; when it carries a sukun, it indicates gemination (lengthening) of the following consonant; and if alifu+sukun occurs at the end of a word, it indicates that the word ends in /eh/. Gemination of nasals, however, is indicated by nūnu+sukun preceding the nasal to be geminated.",
+   "like in letter but with the tongue",
+   "curled back when saying L",
+   "Diphthongs are displayed with an alifu (އ) carrier",
+   "or in pan (in dhivehi words)"
+  ],
+  "register": [],
+  "phrases": [
+   {
+    "en": "OPEN",
+    "t": "hulhuvaafa (ހުޅުވާފަ) / hulhuvaa (ހުޅުވާ)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "CLOSED",
+    "t": "bandhu (ބަންދު) / bandhukoffa (ބަންދުކޮށްފަ)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "ENTRANCE",
+    "t": "vanna (dhoru) (ވަންނަ)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "EXIT",
+    "t": "nikunna (dhoru) (ނުކުންނ)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "PUSH",
+    "t": "koppaala (ކޮށްޕާލާ)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "PULL",
+    "t": "dhamaalaa (ދަމާލާ)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "TOILET",
+    "t": "faakhaanaa (ފާޚާނާ)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "MEN",
+    "t": "firihenun (ފިރިހެން)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "WOMEN",
+    "t": "anhenun (އަންހެން)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "FORBIDDEN",
+    "t": "manaa (މަނާ)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "WARNING",
+    "t": "inzaaru (އިންޒާރު)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello",
+    "t": "assalaamu alaikum (އައްސަލާމު ޢަލައިކުމް)",
+    "pron": null,
+    "note": "formal",
+    "section": "Basics"
+   },
+   {
+    "en": "Hello",
+    "t": "maruhabaa (މަރުޙަބާ) (can also mean welcome)",
+    "pron": null,
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "haalu kihineh? (ހާލުކިހިނެއް؟)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "kihineh? (ކިހިނެއް؟)",
+    "pron": null,
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "Fine, thank you",
+    "t": "ran'galhu, shukuriyyaa. (ޝުކުރިއްޔާ)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "kon nameh kiyanee? (ކޮން ނަމެއް ކިޔަނީ؟)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "My name is ______",
+    "t": "aharenge namakee ______. (._____އަހަރެންގެ ނަމަކީ)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Nice to meet you",
+    "t": "Baddhalu vee thee varah ufaavejje. (ބައްދަލުވީތީ ވަރަށް އުފާވެއްޖެ)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please",
+    "t": "Aadheys koffa (އާދޭސް ކޮށްފަ)",
+    "pron": null,
+    "note": "adverb",
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you",
+    "t": "shukuriyyaa (ޝުކުރިއްޔާ)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "You're welcome",
+    "t": "maruhabaa (މަރުޙަބާ)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes",
+    "t": "Aan (ްއާނ):polite: labba (ލައްބަ) or aadhe (އާދެ)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No",
+    "t": "Noon (ނޫން)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me",
+    "t": "Ma'aaf kurey (މަޢާފް ކުރޭ)",
+    "pron": null,
+    "note": "getting attention",
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me",
+    "t": "Ma'aaf kurey (މަޢާފް ކުރޭ)",
+    "pron": null,
+    "note": "begging pardon",
+    "section": "Basics"
+   },
+   {
+    "en": "I'm sorry",
+    "t": "Ma'aaf kurey (މަޢާފް ކުރޭ)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "vakivelan (ވަކިވެލަން)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "dhanee (ދަނީ)",
+    "pron": null,
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "I can't speak Dhivehi [well]",
+    "t": "Mashakah [rangalhah] dhivehin vaahaka eh nudhekkayne ( މަށަކަށް [ރަނގަޅަށް] ދިވެހިން ވާހަކައެއް ނުދެއްކޭނެ): If you are talking to a stranger, or someone of higher status than you, rather than \"mashakah\", use \"alhugandakah\". It is the more formal way of referring to \"I\".: You may also leave out the word \"mashakah\" completely.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak English?",
+    "t": "Kaley ingireysin vaahaka dhakkantha? (ކަލޭ އިނގިރޭސިން ވާހަކަ ދައްކަންތަ؟): \"kaley\", meaning you, is very informal and not commonly used when talking to strangers and people of higher standing. Rather, when speaking to strangers, we completely omit the word. With people of higher stadning, we use \"thibeyfulhaa\" (ތިބޭފުޅާ)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Is there someone here who speaks English?",
+    "t": "mithaa ingireysin vaahaka dhakkan ingey meehaku eba huri tha? (މިތާ އިންގިރޭސިން ވާހަކަ ދައްކަން އިންގޭ މީހަކު އެބަ ހުރި ތަ؟)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Help!",
+    "t": "Eheevedhee! (!އެހީވެދީ)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Look out!",
+    "t": "Balaa bala! (!ބަލާބަލަ)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning.",
+    "t": "Baajjaveri hendhuneh. (ބާއްޖަވެރި ހެނދުނެއް)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good evening.",
+    "t": "Baajjaveri haveereh. (ބާއްޖަވެރި ހަވީރެއް)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night.",
+    "t": "Baajaveri regadeh. (ބާއްޖަވެރި ރޭގަނޑެއް)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night",
+    "t": "Ufaaveri nidhumeh. (އުފާވެރި ނިދުމެއް)",
+    "pron": null,
+    "note": "to sleep",
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand.",
+    "t": "Ahannakah neyn'gunu. (އަހަންނަކަށް ނޭނގުނު)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where is the toilet?",
+    "t": "Faakhanaa kobaithoa? (ފާޚާނަ ކޮބައިތޯ؟)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "where?",
+    "t": "konthaaku? (ކޮންތާކު؟)",
+    "pron": null,
+    "note": null,
+    "section": "Questions"
+   },
+   {
+    "en": "why?",
+    "t": "keevve? (ކީއްވެ؟)",
+    "pron": null,
+    "note": null,
+    "section": "Questions"
+   },
+   {
+    "en": "who?",
+    "t": "kaaku? (ކާކު؟)",
+    "pron": null,
+    "note": null,
+    "section": "Questions"
+   },
+   {
+    "en": "what?",
+    "t": "koan'cheh? (ކޯންެޗެއް؟)",
+    "pron": null,
+    "note": null,
+    "section": "Questions"
+   },
+   {
+    "en": "there",
+    "t": "ethaa (އެތާ)",
+    "pron": null,
+    "note": null,
+    "section": "Questions"
+   },
+   {
+    "en": "here",
+    "t": "mithaa (މިތާ)",
+    "pron": null,
+    "note": null,
+    "section": "Questions"
+   },
+   {
+    "en": "this",
+    "t": "mi (މި)",
+    "pron": null,
+    "note": null,
+    "section": "Questions"
+   },
+   {
+    "en": "that",
+    "t": "e (އެ)",
+    "pron": null,
+    "note": null,
+    "section": "Questions"
+   },
+   {
+    "en": "Leave me alone.",
+    "t": "aharen ekani dhookollaa.",
+    "pron": "aharen ekani haalah dhookollaa",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Don't touch me!",
+    "t": "aharen gaiga aiy nulaa (އަހަރެން ގައިގަ އަތްނުލާ)",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'll call the police.",
+    "t": "aharen fuluhun nah gulhaanan.",
+    "pron": "...",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Police!",
+    "t": "sifain!",
+    "pron": "fuluhun",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Stop! Thief!",
+    "t": "huttuvaa! vageh!",
+    "pron": "...",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need your help.",
+    "t": "ahanah thibaage eheetheri kan beynun.",
+    "pron": "...",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "It's an emergency.",
+    "t": "mee kulli haalatheh.",
+    "pron": "...",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm lost.",
+    "t": "aharen miulhenee gelligen.",
+    "pron": "...",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my bag.",
+    "t": "aharen ge dhabas gelije.",
+    "pron": "...",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my wallet.",
+    "t": "aharenge laari dhabas gellije.",
+    "pron": "...",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm sick.",
+    "t": "aharen miulhenee balive.",
+    "pron": "...",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I've been injured.",
+    "t": "aharennah haanika vejje.",
+    "pron": "...",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need a doctor.",
+    "t": "aharen doctareh beynun.",
+    "pron": "...",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Can I use your phone?",
+    "t": "ahannah thi phoanu beynun kollevi dhaane tha?",
+    "pron": "...",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "1",
+    "t": "one",
+    "pron": "Ekeh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2",
+    "t": "two",
+    "pron": "Dheyeh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "3",
+    "t": "three",
+    "pron": "Thineh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "4",
+    "t": "four",
+    "pron": "Hathareh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "5",
+    "t": "five",
+    "pron": "Faheh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "6",
+    "t": "six",
+    "pron": "Hayeh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "7",
+    "t": "seven",
+    "pron": "Hatheh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "8",
+    "t": "eight",
+    "pron": "Asheh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "9",
+    "t": "nine",
+    "pron": "Nuvaeh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10",
+    "t": "ten",
+    "pron": "Dhihaeh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "11",
+    "t": "eleven",
+    "pron": "Egaara",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "12",
+    "t": "twelve",
+    "pron": "Baara",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "13",
+    "t": "thirteen",
+    "pron": "Theyra",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "14",
+    "t": "fourteen",
+    "pron": "Saadha",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "15",
+    "t": "fifteen",
+    "pron": "Fanara",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "16",
+    "t": "sixteen",
+    "pron": "Soalha",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "17",
+    "t": "seventeen",
+    "pron": "Sathaara",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "18",
+    "t": "eighteen",
+    "pron": "Ashaara",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "19",
+    "t": "nineteen",
+    "pron": "Navaara",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "20",
+    "t": "twenty",
+    "pron": "Vihi",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "21",
+    "t": "twenty one",
+    "pron": "Ekaavees",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "22",
+    "t": "twenty two",
+    "pron": "Baavees",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "23",
+    "t": "twenty three",
+    "pron": "Theyvees",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "30",
+    "t": "thirty",
+    "pron": "Thirees",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "40",
+    "t": "forty",
+    "pron": "Saalhees",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "50",
+    "t": "fifty",
+    "pron": "Fansaas",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "60",
+    "t": "sixty",
+    "pron": "Fasdholhos",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "70",
+    "t": "seventy",
+    "pron": "Haiyydhiha",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "80",
+    "t": "eighty",
+    "pron": "Addiha",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "90",
+    "t": "ninety",
+    "pron": "Nuvadhiha",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100",
+    "t": "one hundred",
+    "pron": "Satheyka",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "200",
+    "t": "two hundred",
+    "pron": "Dhuisaththa",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "300",
+    "t": "three hundred",
+    "pron": "Thin Satheyka",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1000",
+    "t": "one thousand",
+    "pron": "Enhaas'",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2000",
+    "t": "two thousand",
+    "pron": "Dhehaas",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000",
+    "t": "one million",
+    "pron": "Ehmilian",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,00,000",
+    "t": "one hundred thousand",
+    "pron": "Eh lakka",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000,000",
+    "t": "one thousand million in UK, one billion in USA",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000,000,000",
+    "t": "one billion in UK, one trillion in USA",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "number _____",
+    "t": "number _____",
+    "pron": "...",
+    "note": "train, bus, etc.",
+    "section": "Numbers"
+   },
+   {
+    "en": "half",
+    "t": "ehbai / Dhebai kulhah ehbai",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "less",
+    "t": "madhu",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "more",
+    "t": "gina",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "What time is it?",
+    "t": "Gadin kihaa vareh?",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "now",
+    "t": "mihaaru [މިހާރު]",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "later",
+    "t": "fahun [ފަހުން]",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "before",
+    "t": "kurin [ކުރިން]",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "morning",
+    "t": "hendhunu [ހެންދުނު]",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "afternoon",
+    "t": "mendhuru [މެންދުރު]",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "evening",
+    "t": "haveeru [ހަވީރު]",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "night",
+    "t": "reygandu [ރޭގަންޑު]",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "(it is) one o'clock AM",
+    "t": "dhanvaru ekeh jahaifi",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "(it is) two o'clock AM",
+    "t": "dhanvaru dheyh jahaifi",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "noon",
+    "t": "mendhuru",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "one o'clock PM",
+    "t": "mendhuru ekeh jahaifi / mendhurun amburaa ekeh jahaifi",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock PM",
+    "t": "mendhuru dehyh jahaifi / mendhurun amburaa dheyeh jahaifi",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "midnight",
+    "t": "mendhan / dhanvaru (މެންދަން / ދަންވަރު)",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "_____ minute",
+    "t": "_____ minetu",
+    "pron": "...",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ hour",
+    "t": "_____ gadi-iru",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ day",
+    "t": "_____ dhuvas",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ week",
+    "t": "_____ hafthaa",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ month",
+    "t": "_____ mas",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ year",
+    "t": "_____ aharu",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "today",
+    "t": "miadhu (މިއަދު)",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "yesterday",
+    "t": "iyye (އިއްޔެ)",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "day before yesterday",
+    "t": "iyye noon kuree dhuvas",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "tomorrow",
+    "t": "maadhan",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "day after tomorrow",
+    "t": "maadhan noon aneh dhuvas",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "this week",
+    "t": "mi hafthaa",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "last week",
+    "t": "midhiya hafthaa",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "next week",
+    "t": "anna hafthaa",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Sunday",
+    "t": "aadhittha dhuvas ( އާދިއްތަ ދުވަސް)",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Monday",
+    "t": "hoama dhuvas (ހޯމަ ދުވަސް)",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Tuesday",
+    "t": "angaara dhuvas (އަންގާރަ ދުވަސް)",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Wednesday",
+    "t": "budha dhuvas (ބުދަ ދުވަސް)",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Thursday",
+    "t": "buraasfathi dhuvas (ބުރާސްފަތި ދުވަސް)",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Friday",
+    "t": "hukuru dhuvas (ހުކުރު ދުވަސް)",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Saturday",
+    "t": "honihiru dhuvas (ހޮނިހިރު ދުވަސް)",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "January",
+    "t": "Janavaree",
+    "pron": "...",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "February",
+    "t": "Feburuvaree",
+    "pron": "...",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "March",
+    "t": "Maarichu",
+    "pron": "...",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "April",
+    "t": "Epreel",
+    "pron": "...",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "May",
+    "t": "Mey",
+    "pron": "...",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "June",
+    "t": "Joon",
+    "pron": "...",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "July",
+    "t": "Julai",
+    "pron": "...",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "August",
+    "t": "Ogastu",
+    "pron": "...",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "September",
+    "t": "Septembaru",
+    "pron": "...",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "October",
+    "t": "Oktoobaru",
+    "pron": "...",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "November",
+    "t": "Novembaru",
+    "pron": "...",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "December",
+    "t": "Disembaru",
+    "pron": "...",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "black",
+    "t": "(kalhu)",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "white",
+    "t": "(hudhu)",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "gray / silver",
+    "t": "(alhi/rihi)",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "red",
+    "t": "(raiy)",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "blue",
+    "t": "(noo)",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "yellow",
+    "t": "(reendhoo)",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "green",
+    "t": "(fehi)",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "orange",
+    "t": "(niyadhuru/ naaringu)",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "purple",
+    "t": "(dhambu)",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "brown",
+    "t": "(garagui/ mushi)",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "How much is a ticket to _____?",
+    "t": "_____ ah ticket eh kihaavara kah?",
+    "pron": "...",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "One ticket to _____, please.",
+    "t": "_____ ah ticket eh, please.",
+    "pron": "...",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "Where does this go?",
+    "t": "meethi dhany kon thaakah?",
+    "pron": "...",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "Where is the boat to _____?",
+    "t": "______ ah dhaa boatu kobaa?",
+    "pron": "...",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "Does this boat stop in _____?",
+    "t": "_____ah mi boat hutaa tha?",
+    "pron": "...",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "What time are we leaving?",
+    "t": "Aharemen dhanee kon irakun?",
+    "pron": "...",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "How long does it take?",
+    "t": "Kihaa ireh nagaanee?",
+    "pron": "...",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "How do I get to _____?",
+    "t": "kehene aharen _____ ah dhanee?",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the airport?",
+    "t": "...airport ah / vaige bandharah?",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...downtown?",
+    "t": "...rashuthere ah?",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the youth hostel?",
+    "t": "...zuvaanunge marukazah?",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the _____ hotel?",
+    "t": "..._____ hotalah?",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the American/Canadian/Australian/British consulate?",
+    "t": "...the American/Canadian/Australian/British consulate?",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Where are there a lot of ______?",
+    "t": "konthaaku hunnaanee emme gina _______? / emme gina ______ hunnaanee kon thaaku?",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...hotels?",
+    "t": "...hotaa?",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...restaurants?",
+    "t": "...restaurants?",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...bars?",
+    "t": "...bars?",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...sites to see?",
+    "t": "...balaane thanthan?",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Can you show me on the map?",
+    "t": "mi chaatun aharen dhakaba?",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "street",
+    "t": "magu",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn left.",
+    "t": "vaathah eburey / vaathah alhaa",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn right.",
+    "t": "kanaathah eburey / kanaathah alhaa",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "left",
+    "t": "vaaiy",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "right",
+    "t": "kanaaiy",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "straight ahead",
+    "t": "kuri ah / huri gothah",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "past the _____",
+    "t": "_____ dhookohffa",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "before the _____",
+    "t": "kuri mathinn _____",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Watch for the _____.",
+    "t": "ethanah balamun / _____ ah balamun",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "intersection",
+    "t": "gulheythan / bedheythan / dhimaavaathan",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "north",
+    "t": "Uthuru",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "south",
+    "t": "Dhekunu",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "east",
+    "t": "irumathi",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "west",
+    "t": "hulhangu",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Taxi!",
+    "t": "Teksee!",
+    "pron": "...",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me to _____, please.",
+    "t": "aharen gengos faanan tha _____, please.",
+    "pron": "...",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "How much does it cost to get to _____?",
+    "t": "ethanah dhaan kihaavareh nagaa tha _____?",
+    "pron": null,
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me there, please.",
+    "t": "ethanah gengos dheefanan tha?",
+    "pron": null,
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Do you have any rooms available?",
+    "t": "Evves kotarieh liben ebahuri tha?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "How much is a room for one person/two people?",
+    "t": "ekakah/ dhemeehunah kotari huree kihaavarkah tha?/ kotari kuli kihaavarakah",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Does the room come with _____",
+    "t": "_____ Kotariaai eku veytha?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bedsheets?",
+    "t": "Edhu fothigan'du?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a bathroom?",
+    "t": "Faahaanaa?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a telephone?",
+    "t": "Foanu?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a TV?",
+    "t": "TV?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "May I see the room first?",
+    "t": "Furathama ahannah kotari balaa levidhaanetha?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have anything quieter?",
+    "t": "Miah vure hama himeyn thaneh neiytha?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bigger?",
+    "t": "Bodu?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cleaner?",
+    "t": "Saafu thaahiru?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cheaper?",
+    "t": "Agu heyo?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "Massala eh ney, aharen mikotari nagaanan.",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I will stay for _____ night(s).",
+    "t": "Aharen hunnaanee _____ rey vandhen.",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you suggest another hotel?",
+    "t": "ahannah ehen hotaleh bunedheefaanantha?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have a safe?",
+    "t": "Thijooree eh hureytha?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...lockers?",
+    "t": "...lockers?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Is breakfast/supper included?",
+    "t": "Hedhunuge naasthaa/reygadu keumaai ekkohtha?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "What time is breakfast/supper?",
+    "t": "Kaa gadi thakakee kobaa?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Please clean my room.",
+    "t": "Kotari saafukoh dhevvaa.",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you wake me at _____?",
+    "t": "ahannah govaa dheefaanantha _____ iru?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I want to check out.",
+    "t": "Aharen mithanun dhaan beynun",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you accept American/Australian/Canadian dollars?",
+    "t": "Kaley, Amerikaa/Australia/Kenedaa ge dollaru gaboolu kurantha?",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept British pounds?",
+    "t": "Kaley, In'gireysi Pound gaboolu kurantha?",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept credit cards?",
+    "t": "Kaley, credit card gaboolu kurantha?",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change money for me?",
+    "t": "Kaley ahannah faisaa maarukoh dheefaanantha?",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get money changed?",
+    "t": "Konthaakun, aharen faisaa maarukuraanee?",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change a traveler's check for me?",
+    "t": "Kaley, ahannah Travellers chequeh maarukoh dheefaanantha?",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get a traveler's check changed?",
+    "t": "Konthaakun, Aharen Travellers chequeh maaru kuraanee?",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "What is the exchange rate?",
+    "t": "Faisaa maaru kuraa reytakee kobaa?",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where is an automatic teller machine (ATM)?",
+    "t": "Kobaa faisaa nagaa mashinu(ATM)?",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "A table for one person/two people, please.",
+    "t": "A table for one person/two people, please.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look at the menu, please?",
+    "t": "Ahannah menu balaalevidhaanetha?",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look in the kitchen?",
+    "t": "Badhige there balaalevidhaanetha?",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a house specialty?",
+    "t": "Mithanuge khaassa keumeh veytha?",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a local specialty?",
+    "t": "Is there a local specialty?",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I'm a vegetarian.",
+    "t": "Ahannakee mas nukaa meeheh.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat pork.",
+    "t": "Aharen ooru maheh nukan.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat beef.",
+    "t": "Aharen geri maheh nukan.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I only eat kosher food.",
+    "t": "Aharen hama ekani kanee kosher (Yahoodhee keumeh) kaanaa.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can you make it \"lite\", please?",
+    "t": "Can you make it \"lite\", please?",
+    "pron": "...",
+    "note": "less oil/butter/lard",
+    "section": "Eating"
+   },
+   {
+    "en": "fixed-price meal",
+    "t": "fixed-price meal",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "à la carte",
+    "t": "à la carte",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "breakfast",
+    "t": "Hedhunuge naasthaa",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "lunch",
+    "t": "Mendhuru keun",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": "Sai (keun)",
+    "pron": "...",
+    "note": "meal",
+    "section": "Eating"
+   },
+   {
+    "en": "supper",
+    "t": "supper",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want _____.",
+    "t": "Aharen beynun _____.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want a dish containing _____.",
+    "t": "I want a dish containing _____.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "chicken",
+    "t": "Kukulhumas",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beef",
+    "t": "Gerimas",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "fish",
+    "t": "Mas",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "ham",
+    "t": "ham",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "sausage",
+    "t": "soseju",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "cheese",
+    "t": "cheese",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "eggs",
+    "t": "Kukulhu Bis",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salad",
+    "t": "Satani",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) vegetables",
+    "t": "(Thaazaa) Tharukaaree",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) fruit",
+    "t": "(Thaazaa) Meyvaa",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "bread",
+    "t": "Paan",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "toast",
+    "t": "toast",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "noodles",
+    "t": "noodulus",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "rice",
+    "t": "Baiy",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beans",
+    "t": "Tholhi",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a glass of _____?",
+    "t": "Ahanna ______ thatteh libidhaane tha?",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a cup of _____?",
+    "t": "Ahanna _____ thatteh libidhaane tha?",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a bottle of _____?",
+    "t": "Ahanna _____ fulhi eh libidhaane tha?",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "coffee",
+    "t": "coffee",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": "Sai",
+    "pron": "Buin / ...",
+    "note": "drink",
+    "section": "Eating"
+   },
+   {
+    "en": "juice",
+    "t": "Joos",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(bubbly) water",
+    "t": "Fen",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "water",
+    "t": "Fen",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beer",
+    "t": "beer",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "red/white wine",
+    "t": "red/white wine",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have some _____?",
+    "t": "_____ libidhaanetha?",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salt",
+    "t": "Lonu",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "black pepper",
+    "t": "Aseymirus",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "butter",
+    "t": "bataru",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Excuse me, waiter?",
+    "t": "Excuse me, waiter?",
+    "pron": "...",
+    "note": "getting attention of server",
+    "section": "Eating"
+   },
+   {
+    "en": "I'm finished.",
+    "t": "Aharen nimmijje.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "It was delicious.",
+    "t": "Varah meeru.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Please clear the plates.",
+    "t": "Thashi thah nagaa dheebala.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "The check, please.",
+    "t": "Check génes dheebal.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Do you serve alcohol?",
+    "t": "Mithaaga raa vihkan tha?",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Is there table service?",
+    "t": "Is there table service?",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A beer/two beers, please.",
+    "t": "Biareh/dhe Biaru, libidhaanetha.",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A glass of red/white wine, please.",
+    "t": "A glass of red/white wine, please.",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A pint, please.",
+    "t": "eh pint.",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A bottle, please.",
+    "t": "eh fulhi please.",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "_____ (hard liquor) and _____ (mixer), please.",
+    "t": "_____ and _____, please.",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "whiskey",
+    "t": "whiskey",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "vodka",
+    "t": "voduka",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "rum",
+    "t": "rum",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "water",
+    "t": "fenn",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "club soda",
+    "t": "club soda",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "tonic water",
+    "t": "tonic water",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "orange juice",
+    "t": "orange juice",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Coke",
+    "t": "Coke",
+    "pron": "...",
+    "note": "soda",
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have any bar snacks?",
+    "t": "Do you have any bar snacks?",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "One more, please.",
+    "t": "One more, please.",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Another round, please.",
+    "t": "Another round, please.",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "When is closing time?",
+    "t": "bandhu kuranee konirakun?",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Cheers!",
+    "t": "Cheers!",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have this in my size?",
+    "t": "Meetheege aharenge sizuge ebahuritha?",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "How much is this?",
+    "t": "Meege agu kihaavareh?",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "That's too expensive.",
+    "t": "Thi maa agu bodu!",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Would you take _____?",
+    "t": "\"Nangavaa nantha........? \"nagaanantha\"",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "expensive",
+    "t": "Agu bodu",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "cheap",
+    "t": "Agu heyo",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I can't afford it.",
+    "t": "Aharen athaku neiy thi ganna varakah rufiyaleh",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I don't want it.",
+    "t": "Aharen thiyeh beynumeh nun",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "You're cheating me.",
+    "t": "Kaley Ahannah olhuvaalaneetha?",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I'm not interested.",
+    "t": "Aharenge shauguveri kameh neiy (..)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "Massalaeh ney aharen thi gendhaanan",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Can I have a bag?",
+    "t": "Kothalheh libidhaanetha?",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Do you ship (overseas)?",
+    "t": "Ehen Gaumuthakah kan;du magun fonuvaa dhentha?",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I need...",
+    "t": "Aharen beynun",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...toothpaste.",
+    "t": "Dhaiy ugulhaa beys.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a toothbrush.",
+    "t": "Dhaiy ugulhaa burus.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...tampons.",
+    "t": "...tampons.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...soap.",
+    "t": "Saiboani.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...shampoo.",
+    "t": "...shampoo.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...pain reliever.",
+    "t": "Thadhu kan'duvaa beys.",
+    "pron": "...",
+    "note": "e.g., aspirin or ibuprofen",
+    "section": "Shopping"
+   },
+   {
+    "en": "...cold medicine.",
+    "t": "Aridhafuhuge beys.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...stomach medicine.",
+    "t": "Badah thadhuvaathee kaa beys.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a razor.",
+    "t": "...Reyzaru.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an umbrella.",
+    "t": "Kuda.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...sunblock lotion.",
+    "t": "Avi bahdhaa loashan.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a postcard.",
+    "t": "...Postcardeh.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...postage stamps.",
+    "t": "isteympu.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...batteries.",
+    "t": "Beteri.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...writing paper.",
+    "t": "Liyaa karudhaas.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a pen.",
+    "t": "Galameh.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language books.",
+    "t": "In'gireysi foythah.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language magazines.",
+    "t": "In'gireysi Majallaathah.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-language newspaper.",
+    "t": "...In'gireysi nooheh.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-English dictionary.",
+    "t": "...In'gireysi basfotheh.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I want to rent a car.",
+    "t": "Aharen beynun vanee Kaareh kuyyah hifan",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Can I get insurance?",
+    "t": "Insurance kurevidhaanetha?",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "stop",
+    "t": "Huttey",
+    "pron": "...",
+    "note": "on a street sign",
+    "section": "Driving"
+   },
+   {
+    "en": "one way",
+    "t": "Eh kolhah dhuvvaa mageh",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "yield",
+    "t": "yield",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "no parking",
+    "t": "Park kurun manaa",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "speed limit",
+    "t": "speed limit",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "gas (petrol) station",
+    "t": "gas station",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "petrol",
+    "t": "petrol",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "diesel",
+    "t": "diesel",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "I haven't done anything wrong.",
+    "t": "Alhugandu kusheh nukuran.",
+    "pron": "...",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "It was a misunderstanding.",
+    "t": "Thee olhumeh.",
+    "pron": "...",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Where are you taking me?",
+    "t": "Alhugandu kon thaakah thigendhanee?",
+    "pron": "...",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Am I under arrest?",
+    "t": "Aharen mihiree hahyarukohfa tha?",
+    "pron": "...",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I am a or (an) Maldivian/Iraqi/Pakistani/Saudi Arabian citizen.",
+    "t": "I am an Maldivian/Iraqi/Pakistani/Saudi Arabian citizen.",
+    "pron": "Ahannakee dhivehiraahjege /iraquge/pakistaanuge/saudi arabiyaage Raiyyitheh...",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to the American/Australian/British/Canadian embassy/consulate.",
+    "t": "I need to talk to the American/Australian/British/Canadian embassy/consulate.",
+    "pron": "...",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to a lawyer.",
+    "t": "I want to talk to a lawyer.",
+    "pron": "Aharen Qaanoonee Vakeelakaa vaahaka dhakkan beynun",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Can I just pay a fine now?",
+    "t": "Can I just pay a fine now?",
+    "pron": "Aharennah Joorimanaa akun mikan ninmidhaanetha...",
+    "note": null,
+    "section": "Authority"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

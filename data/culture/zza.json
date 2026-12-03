@@ -1,0 +1,818 @@
+{
+ "id": "zza",
+ "name": "Zaza",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": null,
+ "countries": [],
+ "phrasebook": {
+  "title": "Zaza phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Zaza_phrasebook",
+  "rev": 5431735,
+  "pronunciation": [],
+  "register": [],
+  "phrases": [
+   {
+    "en": "Yes.",
+    "t": "heya; ya",
+    "pron": null,
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "No.",
+    "t": "nê",
+    "pron": null,
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "Help!",
+    "t": "hewar; haho",
+    "pron": null,
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "Stop!",
+    "t": "vinde",
+    "pron": null,
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "Kurdish",
+    "t": "Kurdî; Kurdkî",
+    "pron": null,
+    "note": null,
+    "section": "Basic phrases"
+   },
+   {
+    "en": "Kurmancî",
+    "t": "Kirdasî; Kurmanckî",
+    "pron": null,
+    "note": null,
+    "section": "Basic phrases"
+   },
+   {
+    "en": "Turkish",
+    "t": "Tirkî",
+    "pron": null,
+    "note": null,
+    "section": "Basic phrases"
+   },
+   {
+    "en": "Persian",
+    "t": "Fariskî",
+    "pron": null,
+    "note": null,
+    "section": "Basic phrases"
+   },
+   {
+    "en": "Arabic",
+    "t": "Erebkî",
+    "pron": null,
+    "note": null,
+    "section": "Basic phrases"
+   },
+   {
+    "en": "English",
+    "t": "Îngilizkî",
+    "pron": null,
+    "note": null,
+    "section": "Basic phrases"
+   },
+   {
+    "en": "German",
+    "t": "Almankî",
+    "pron": null,
+    "note": null,
+    "section": "Basic phrases"
+   },
+   {
+    "en": "Russian",
+    "t": "Rûskî",
+    "pron": null,
+    "note": null,
+    "section": "Basic phrases"
+   },
+   {
+    "en": "French",
+    "t": "Franskî",
+    "pron": null,
+    "note": null,
+    "section": "Basic phrases"
+   },
+   {
+    "en": "½",
+    "t": "nîm",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "0",
+    "t": "sifir; zîpo; zîpor",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1",
+    "t": "yew; jew; zew (masculine)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1",
+    "t": "ju (feminine)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2",
+    "t": "di; didi",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "3",
+    "t": "hîrê",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "3½",
+    "t": "hîrê u nîm",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "4",
+    "t": "çhar",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "5",
+    "t": "panc",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "6",
+    "t": "şeş; ses",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "7",
+    "t": "hewt",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "8",
+    "t": "heşt",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "9",
+    "t": "new",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10",
+    "t": "des",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "11",
+    "t": "yewendes, des u yew; des u ju",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "12",
+    "t": "diwês; des u di",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "13",
+    "t": "hîrês; des u hîrê",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "14",
+    "t": "çharês; des u çhar",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "15",
+    "t": "pancês; des u panc",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "16",
+    "t": "şîyês; des u şeş; des u ses",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "17",
+    "t": "hewtês; des u hewt",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "18",
+    "t": "heştês; des u heşt",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "19",
+    "t": "newês; des u new",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "20",
+    "t": "vîst",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "21",
+    "t": "vîst u yew",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "22",
+    "t": "vîst u di",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "23",
+    "t": "vîst u hîrê",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "30",
+    "t": "hîris",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "40",
+    "t": "çewres",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "50",
+    "t": "pancas",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "60",
+    "t": "şeştî, sestî",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "70",
+    "t": "hewtay",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "80",
+    "t": "heştay",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "90",
+    "t": "neway",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100",
+    "t": "se",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "121",
+    "t": "se u vîst u yew",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "200",
+    "t": "di sey",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "300",
+    "t": "hîrê sey",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1000",
+    "t": "hezar",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2000",
+    "t": "di hezarî",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000",
+    "t": "mîlyon; mîlon; mîlonê",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,329,347",
+    "t": "mîlyon u hîrê se u vîst u new hezar u hîrê se u çewres u hewt",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,712,000",
+    "t": "mîlyon u hewt se u des u di hezarî; milon u hewt se u vîst hezarî",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000,000",
+    "t": "mîlyar; mîlar; mîlarê",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "Day",
+    "t": "roje; roce; roze",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "Today",
+    "t": "ewro",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "Yesterday",
+    "t": "vizêr; vijêr",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "The day before yesterday",
+    "t": "perey",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "The day before the day before yesterday",
+    "t": "perarey",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "Tomorrow",
+    "t": "meşte; meste",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "The day after tomorrow",
+    "t": "bîrro",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "Week",
+    "t": "hefte; hewte",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "Next week",
+    "t": "heftena",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "Month",
+    "t": "aşme, asm, menge",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "Next month",
+    "t": "mengna",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "Season",
+    "t": "demserre; mewsim",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "Year",
+    "t": "serre",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "This year",
+    "t": "emserr",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "Last year",
+    "t": "par",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "The year before the last year",
+    "t": "perar",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "Next year",
+    "t": "serrêna",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "The year after the next year",
+    "t": "serrtirrêna; seterrna",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "Century",
+    "t": "seserre",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "Next time",
+    "t": "ayende; ayendî",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "_____ second",
+    "t": "_____ sanîye(y)",
+    "pron": null,
+    "note": "s",
+    "section": "Clock"
+   },
+   {
+    "en": "_____ minute",
+    "t": "_____ deqa(y)",
+    "pron": null,
+    "note": "s",
+    "section": "Clock"
+   },
+   {
+    "en": "_____ hour",
+    "t": "_____ saete(y)",
+    "pron": null,
+    "note": "s",
+    "section": "Clock"
+   },
+   {
+    "en": "What time is it?",
+    "t": "Saete çend a?",
+    "pron": null,
+    "note": null,
+    "section": "Clock"
+   },
+   {
+    "en": "08:00",
+    "t": "Saete heşt a.",
+    "pron": null,
+    "note": "It is eight o'clock",
+    "section": "Clock"
+   },
+   {
+    "en": "04:08",
+    "t": "Saete heştî rê hîrês vêrena.",
+    "pron": null,
+    "note": "It is eight past four o'clock",
+    "section": "Clock"
+   },
+   {
+    "en": "Saturday",
+    "t": "Şeme; Seme",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Sunday",
+    "t": "Bazar",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Monday",
+    "t": "Dişeme; Diseme",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Tuesday",
+    "t": "Sêşeme; Sêseme",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Wednesday",
+    "t": "Çarşeme; Çarseme",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Thursday",
+    "t": "Panşeme; Phancseme",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Friday",
+    "t": "Îne; Yêne",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Winter",
+    "t": "Zimistan",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "December",
+    "t": "Gağan",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "January",
+    "t": "Zemperîye; Çele",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "February",
+    "t": "Gucîge",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "Spring",
+    "t": "Wesar",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "March",
+    "t": "Panşeme; Phancseme",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "April",
+    "t": "Nisane",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "May",
+    "t": "Gulane",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "Summer",
+    "t": "Amnan",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "June",
+    "t": "Amnanê Verêne; Hezirane",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "July",
+    "t": "Amnanê Wertêne; Temmuze",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "August",
+    "t": "Amnanê Peyêne; Tebaxe",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "Autumn",
+    "t": "Payîz",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "September",
+    "t": "Payîzê Verêne; Êlule",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "October",
+    "t": "Payîzê Wertêne",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "November",
+    "t": "Payîzê Peyêne",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "White",
+    "t": "spe",
+    "pron": null,
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "Black",
+    "t": "sîa; şîa",
+    "pron": null,
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "Red",
+    "t": "sûr",
+    "pron": null,
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "Blue",
+    "t": "khewe",
+    "pron": null,
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "Green",
+    "t": "khewe; kesk",
+    "pron": null,
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "Yellow",
+    "t": "çeqer; zerd",
+    "pron": null,
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "Gray",
+    "t": "gewr",
+    "pron": null,
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "Pink",
+    "t": "hîro",
+    "pron": null,
+    "note": null,
+    "section": "Colours"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

@@ -1,0 +1,1109 @@
+{
+ "id": "jv",
+ "name": "Javanese",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "jv",
+ "countries": [
+  {
+   "name": "Indonesia",
+   "iso2": "ID",
+   "share": 34,
+   "cldrStatus": null,
+   "url": "https://en.wikivoyage.org/wiki/Indonesia",
+   "rev": 5444658,
+   "respect": [
+    "Indonesians follow the western naming order convention; however, some people do not denote their surnames or don't have one. Indonesia has thousands of cultures with their own naming conventions, and not all of them have the concept of \"family surnames.\" Chinese names typically follow Chinese naming conventions (family name first, then given name). Indonesian ID cards do not differentiate first names from surnames.",
+    "Polite forms of address for people you don't know are Bapak (\"Father\") for men and Ibu (\"Mother\") for women. If you know the name of the person you're talking to, you can address them respectfully as (Ba)pak or (i)bu followed by their name (typically their first name), for men and women respectively; for example, former president Suharto was known as Pak Harto. The Javanese terms mas (\"older brother\") and mbak (\"older sister\") are also common but are best reserved for equals, not superiors or those who are obviously more senior. You may be called Tuan (Mr), Nona (Ms) or Nyonya (Mrs), as these are usually used in Western terms.",
+    "Calling someone by their first name is enough only if you already know them personally. When referring to other people, it is best to mention them by name (or as many Indonesians do, use \"si+the name\". Example: \"Si mas John\" or \"Si mbak Mary\") rather than \"dia\" (\"he/she\"), as it signifies openness (so as not to talk of them secretly) and acknowledgement.",
+    "Do not be surprised if a few locals interact with foreigners, especially those of European descent, in a way that may be taken as \"rude and overreacting\". They may refer to you as a \"bule\" (literally, albino) and do things such as constant staring, taking pictures with you, greeting you with laughter, and then asking questions to some extent. This is not meant to be an insult, but a form of curiosity.",
+    "A few Buddhist and Hindu temples and homes may have a Swastika placed somewhere. They are religious symbols, not a form of anti-Semitism or support of Nazism, which they pre-date.",
+    "By and large, Indonesia is a conservative country and modest dress is advisable. At most of the beaches on Bali and Lombok the locals are used to foreigners prancing around in bikinis (never topless or nude), but elsewhere women are advised to keep legs and necklines covered and to match the locals when bathing. Women are not legally required to wear the hijab, except Muslim women in Aceh. Wearing shorts or miniskirts is unlikely to cause actual offence, but clothing like this is sometimes associated with sex workers. Men, too, can gain respect by wearing collared, long-sleeve shirts and trousers if dealing with bureaucracy; a tie is not normally worn in Indonesia.",
+    "By and large, except for hawkers and touts, Indonesians are polite people and adopting a few local conventions will go a long way toward smoothing your stay.",
+    "Saving face is extremely important in Indonesian culture. If you should get into a dispute with anybody, don't try to 'win' or argue and accuse the person at fault. Better results will be gained by remaining polite and humble at all times, never raising your voice, and smiling, asking the person to seek a solution to the problem. However, if someone is clearly corrupt or obstructive, a letter or call to, or a meeting with, a higher up may remedy the problem.",
+    "Do smile and nod your head or greet people as you walk around. A very Indonesian way to wave off hawkers and touts is to thank them: terima kasih in this case is short for tidak, terima kasih, \"No, thank you\".",
+    "When meeting someone, be it for the first time ever or just the first time that day, it is common to shake hands – but in Indonesia this is no knuckle-crusher, just a light touching of the palms, often followed by bringing your hand to your chest. Meetings often start and end with everybody shaking hands with everybody. However, don't try to shake hands with a Muslims woman unless she offers her hand first. It is respectful to bend slightly (not a complete bow) when greeting someone older or in a position of authority.",
+    "Never use your left hand! It is considered very rude as one uses one's left hand to wash one's privates after using the toilet. This is especially true when you are shaking hands or handing something to someone. It can be hard to get used to, especially if you are left-handed. However, sometimes special greetings are given with both hands. If you are, out of necessity, to hand someone something with your left hand, you should apologise: \"Maaf, tangan kiri,\" (Sorry for using my left hand).",
+    "Avoid touching the top of anyone's head as some cultures here consider it as a holy part of their body. Do not point at someone with your finger; instead with your right thumb, or a fully opened hand. Do not stand or sit with your arms crossed or on your hips as this a sign of anger or hostility.",
+    "Remove your footwear outside before entering a house, unless the owner explicitly allows you to keep it on. Even then, it might be more polite to remove it. Do not put your feet up while sitting and try not to show the bottom of your feet to someone – it is considered rude.",
+    "Don't walk in front of people, instead walk behind them. When others are sitting, while walking around them, it is customary to bow slightly and lower a hand to \"cut\" through the crowd; avoid standing upright.",
+    "If all this seems terribly complex, don't worry about it too much – Indonesians are an easygoing bunch and don't expect foreigners to know or understand the intricacies of local etiquette. If you're wondering about a person's reaction or you see any peculiar gesture you don't understand, they will appreciate it if you ask them directly (casually later, in a friendly and humble manner), rather than ignoring it. In general, such a question is more than an apology; it shows trust.",
+    "Do not assume that everyone will have the same opinion as you regarding the Suharto regime. While a lot of people criticise this era for corruption, dictatorship, and racism, especially towards Chinese Indonesians, many still praise this era for economic growth, stability, and cheap prices of produce. It is better to assess the speaker's opinion before approaching the topic.",
+    "Communism is a very sensitive topic, since in the Suharto regime, there was a mass killing of Indonesian Communist Party members. Communism, as well as communist symbolism, is banned in Indonesia; promoting communism or displaying communist symbols is punishable with imprisonment.",
+    "Some Islamic institutions or clerics in Indonesia have promoted anti-Semitic views in the past, often conflating Judaism with political Zionism. However, these views are not representative of the general Muslim population, and Jewish people are not a prominent topic in daily public discourse.",
+    "Anti-Zionism is pretty strong in the Muslim communities; it's best not to discuss Israel. Many Indonesian Muslims are vocal in their support for Palestine and Palestinians.",
+    "The Indonesian criminal code of 2022 made sex or cohabiting between unmarried people a criminal offense punishable by up to a year in jail. However, charges can only be pressed by the couple's relatives, meaning that foreign visitors are effectively off the hook. Exercise caution if dating locals, and if things get serious, try to keep on the good side of any future in-laws! As a Muslim-majority country, Indonesia has a negative attitude towards children born out of wedlock.",
+    "Sharia-compliant hotels as well as those in conservative regions like Aceh may ask for marriage certificates, but the vast majority of regular hotels (including those in Bali) will not. See Sleep above for details."
+   ],
+   "talk": [
+    "The sole official language is Indonesian, known in that language as Bahasa Indonesia (not Bahasa, which literally means \"language\"). It is similar to Malay (spoken in Malaysia, Brunei and Singapore), so speakers of both languages can generally understand each other. The main differences are in the loan words: Malay was more influenced by the English language, while Indonesian was more influenced by the Dutch language. Written phonetically with the Latin alphabet and with a fairly logical grammar, Indonesian is generally regarded as one of the easiest languages for English speakers to learn, especially compared to other East and Southeast Asian languages. The spelling is highly regular. The pronunciation is especially easy for Japanese (except the 'l' letter), Italian, Spanish, or, to an extent, Tagalog speakers. Unlike many other languages in the region. Indonesian is not a tonal language. Like other Asian languages, Indonesian has an elaborate etiquette around personal pronouns (read more at Respect).",
+    "While Indonesian is the official language throughout the archipelago, and is spoken by almost all Indonesians, over 80% of Indonesians actually have their own ethnic language, the most widely spoken being Javanese and Sundanese. Most of these languages belong to the same Austronesian language family as Indonesian, which also includes most of the languages of the Philippines, Malaysia and numerous Pacific islands. Their difficulty level is comparable with Indonesian, though learning materials are typically far less abundant. Some of the ethnic words do make up the Indonesian language so it is usually a good point to start from. If you do stray off the beaten track, it is a good idea to learn a few words of the local language to get along well with the society there. Some ethnic Chinese communities continue to speak various Chinese dialects, most notably Hokkien in Medan and Teochew in Pontianak.",
+    "Colloquial and slang Indonesian generally drops any indication of time and tense (of which there are few), prepositions, and helper verbs, and a sentence may be as little as a word or three. Many times, additional questions have to be asked due to the lack of clarity (especially with regard to whether an event has already taken place, is happening now or will occur in the future) and local dialect loanwords may further confuse things. When using English, these tendencies carry over into their English because they're translating from their slang to English, so you may experience the same problems - or worse.",
+    "Unlike in neighbouring Malaysia or the Philippines, English is generally not widely spoken. Staff at better hotels and airline staff generally speak a decent level of English, and it is widely spoken in tourist areas and among the business community. While English is a compulsory foreign language in Indonesian schools, expect only basic to moderate proficiency.",
+    "A few educated seniors in Indonesia may speak Dutch but these days English is far more useful. Though Arabic is not widely spoken, many educated Muslims, especially those who graduated from Islamic religious institutes, understand Arabic to some degree, and many Arabic loanwords are found in Indonesian."
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Javanese phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Javanese_phrasebook",
+  "rev": 4640151,
+  "pronunciation": [
+   "Javanese is largely phonetic in its spelling and pronunciation, except for a very few notable exceptions.",
+   "Final a is often, but not always, pronounced as in British English lot. In that case, and if the preceding vowel is also a, it will also be pronounced as in lot. This is not normally marked in text. To indicate this change to non-native speakers, å is used here to show a with an o sound.",
+   "The kråmå word for this/that is written punika but pronounced menikå (muh-NEE-ko).",
+   "The kråmå word for why/what is written punapa but pronounced menåpå (muh-NO-po).",
+   "Glottal stops are frequent but quite regular, being usually marked by a k. However, there are a couple of hidden ones:",
+   "Saiki/sapunikå meaning now both have a strong glottal stop after the first syllable (SA'-ikih, SA'-muh-NEE-ko). Note that -punikå is pronounced -muh-NEE-ko as explained above.",
+   "The guide below includes the names of the single letters. It's useful to know how to spell out your name, for example if buying tickets over the phone.",
+   "a ah: like British English hat. See the information box on non-standard pronunciations.",
+   "e eh: either ay as in English say, or uh as in English comma (schwa). The difference is not usually shown in text. An acute accent é is used here to show the e with the ay sound.",
+   "i ih: like English pin, hit",
+   "o oh: like English hope, or English lot. Not normally differentiated in writing. Here the difference will be shown phonetically.",
+   "u oo: like English moon",
+   "Don't worry about getting the aspirated (with a small puff of air) and retroflex (with the tongue curled up at the top of the mouth) sounds perfect, you will be understood.",
+   "b bay: like English bird",
+   "bh: aspirated, like English abhor",
+   "c say: like English chin",
+   "d day: like English dog",
+   "dh: retroflex, like English mudhut",
+   "f ef: like English fun",
+   "g gay: like English go",
+   "h hah: like English hand",
+   "j jay: like English jump",
+   "k kah: like English kill. A final k will almost always be a glottal stop, the sound of the first h in uh-oh. In the phonetic representations, this is shown as ': bapak (bapa').",
+   "kh: aspirated, like English sinkhole",
+   "l el: like English love",
+   "m em: like English me",
+   "n en: like English nose",
+   "ng: like English singer",
+   "ngg: like English finger",
+   "ny: like English canyon, like Spanish mañana",
+   "p pay: like English push",
+   "q kee: like English kill",
+   "r er: like Spanish perro",
+   "s es: like English sun",
+   "sy: like English should",
+   "t tay: like English top",
+   "th: retroflex, like English lighthouse",
+   "v vay: as in Spanish vaca, between English v and w, but without the lip rounding of an English w. (IPA: ʋ).",
+   "w way: like English win",
+   "x eks: like English six",
+   "y yay: like English yes",
+   "z zed: like 's' in English has, like 'z' in English zero"
+  ],
+  "register": [
+   "The different levels also don't make it easy. Not to mention that the informal ngoko can be so fast and idiomatic that a learner will quickly lose track, and the formal kråmå seems to have no application except for refined announcements and smalltalk.",
+   "Focus on getting familiar with greetings and smalltalk. Javanese society is much concerned about saying the right thing at the right time. Taking time to learn how to use polite greetings and smalltalk will get you off to a good start.",
+   "There are at least three types of the Javanese language, which are ordered by formality. There is substantial difference in the vocabularies of each type:",
+   "Kromo Madya, a blend of vocabulary from Ngoko and Kromo, is used between strangers whose social status is unknown but who don't want a too formal conversation",
+   "A very good indicator of how Javanese nuances can even be heard in a single word, the word Inggih or yes, can determine a persons status and standing, whether it sounds more gg or more jj in the pronunciation. When in a palace, if you can, without being impolite, listen to courtiers, or other people clearly of status, and hear if you can distinguish their usage, and hence identify whether they are higher or lower in status."
+  ],
+  "phrases": [
+   {
+    "en": "Bapak/Pak (male) / Ibu/Bu",
+    "t": "literally father/mother. For those older than ourselves or in a position of authority. Defaulting to this is usually safe.",
+    "pron": null,
+    "note": "female",
+    "section": "Basics"
+   },
+   {
+    "en": "Mas (male) / Mbak",
+    "t": "literally older brother/sister. Still largely in the same age group or slightly younger. Also those serving in restaurants and shops.",
+    "pron": null,
+    "note": "female",
+    "section": "Basics"
+   },
+   {
+    "en": "Adhi/Dik",
+    "t": "literally younger brother/sister. Small children.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello",
+    "t": "Halo (HA-loh).",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "Piyé kabaré? (pee-YAY ka-ba-RAY?). Kados pundi kabaripun? (KA-dos PUN-dee ka-BA-ree-pun?)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Fine, thank you",
+    "t": "Apik-apik waé (A-pi' A-pi' WA-ay). Pangéstinipun saé (pang-est-EENEE-pun SAH-ay)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "Jenengmu såpå? (JUH-nuhng-moo SO-po). Asmanipun panjenengan sinten? (as-MA-nee-pun pan-JUH-nuhng-an SIN-tuhn?)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "My name is ______",
+    "t": "Jenengku _____ (JUH-nuhng-koo ______). Nami kulå _____ (NA-mee koo-LO ______).",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Nice to meet you",
+    "t": "Seneng ketemu (suh-NUHNG kuh-tuh-MOO). Bingah kepanggih (BING-ah kuh-PANG-gee).",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please",
+    "t": "Månggå (mong-GO). Used only in the 'inviting' sense: \"Please sit down\".",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you",
+    "t": "Matur nuwun (MAH-toor noo-WOON).",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you very much",
+    "t": "Matur nuwun sanget (MAH-toor noo-WOON SANG-uht).",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "You're welcome",
+    "t": "Sami-sami (SAH-mee SAH-mee).",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "How old are you?",
+    "t": "Umuré pirå? (OOM-oor-ay PEE-ro?). Umur panjenengan pinten, inggih? (OOM-oor pan-JUH-nuhng-ahn PIN-tuhn, IHNG-gay?).",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where are you from?",
+    "t": "Såkå ngendi? (SO-ko NGUHN-dee?). Panjenengan saking pundi? (pan-JUH-nuhng-ahn SAH-king POON-dee?).",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I am from_____.",
+    "t": "Aku såkå _____. (AH-koo SO-ko _____). Kulå saking _____. (KOO-lo SAH-king _____.)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where do you live?",
+    "t": "Manggoné néng ngendi? (Mahng-GON-nay NEHNG NGUHN-dee?) Lenggahipun pundi inggih? (Luhng-GAH-ee-poon POON-dee IHNG-gay?)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I live in _____.",
+    "t": "Aku manggon néng _____ (AH-koo MANG-gon NEHNG _____). Kulå manggén wonten _____ (KOO-lo MANG-gehn WON-tuhn_____.)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where have you been?",
+    "t": "Såkå ngendi? (SO-ko NGUHN-dee?). Saking pundi? (SAH-king POON-dee?).",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where are you going?",
+    "t": "Arep lungå nyang ngendi? (AH-ruhp LOONG-o nyang NGUHN-dee?). Badhé tindak dhateng pundi? (BAH-day TIN-da' DAH-tuhng POON-dee?)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Just going for a walk",
+    "t": "Mlaku-mlaku waé (MLAH-koo MLAH-koo WAH-ay).",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I am going to_____.",
+    "t": "Aku arep nyang _____ (AH-koo AH-ruhp nyang _____). Kulå badhé dhateng _____ (KOO-lo BAH-day DAH-tuhng _____).",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your work?",
+    "t": "Gawéanmu åpå? (GAH-way-an-moo O-po?). Damelipun panjenengan punåpå? (da-MUHL-ee-poon pan-juh-NUHNG-an muh-NO-po?)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What are you doing?",
+    "t": "Lagi åpå? (LA-gee O-po). Saweg punapa, inggih? (SAH-wuhg muh-NO-po, IHNG-gay?)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where do you go to school?",
+    "t": "Sekolahmu ngendi? (suh-KOH-lah-moo NGUHN-dee?).",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes",
+    "t": "Iyå (ee-YO). Inggih (ihng-GAY). It is also usual to just repeat the relevant word (here shown in ngoko): Do you have the eggs? Have. Ånå endhogé? Ånå.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No",
+    "t": "Ora (OR-ah). Mboten (MBOH-tuhn). As with the affirmative, a negative answer can just be the relevant word, negated (here shown in kråmå): Do you have the eggs? Not have. Punåpå penjenengan wonten tiganipun? Mboten wonten.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Don't",
+    "t": "Åjå (O-jo). Sampun (sam-POON)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Maybe",
+    "t": "Mbok menåwå (mbo' muh-NO-wo).",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "And",
+    "t": "Lan (lahn)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "But",
+    "t": "Nanging (NANG-ing)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Or",
+    "t": "Utawi (oo-TAH-wee)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Also",
+    "t": "Uga (OO-ga). Ugi (OO-gee).",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "With",
+    "t": "Karo (KA-roh). Kaliyan (kah-lee-YAN).",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Without",
+    "t": "Tanpa (TAN-pah).",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Because",
+    "t": "Sebab (SUH-bab).",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Why",
+    "t": "Kenåpå (kuh-NO-po).",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "How",
+    "t": "Kepriyé (kuh-PREE-yay). Kadospundi (KAH-dohs-PUN-dee).",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me",
+    "t": "Anu... (AH-noo...). Nuwun séwu (NOO-woon SAY-woo).",
+    "pron": null,
+    "note": "getting attention",
+    "section": "Basics"
+   },
+   {
+    "en": "I'm sorry",
+    "t": "Ma'af (ma'-AHF). Ngapunten (nga-PUN-tuhn). Nyuwun pangapunten (NYU-woon pah-nga-PUN-tuhn').",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye!",
+    "t": "Ati-ati (A-ti A-ti) (meaning take care): a frequent way of saying goodbye, especially if someone is leaving.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I can't speak Javanesese [well]",
+    "t": "Aku ora iså båså Jåwå [sing apik] (A-koo OH-ra IH-so BO-so JO-wo [sing A-pi']). Kulå mboten saged båså Jåwå [saé] (KOO-lo MBOH-tuhn SA-guhd BO-so JO-wo [SA-ay]).",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak English?",
+    "t": "[Kowé] Iså [ngomong] båså Inggris? ([KOH-way] EE-so [NGO-mong] BO-so IHNG-rihs?). [Panjenengan] saged båså Inggris? (Pan-JUH-nuhng-an] SA-guhd BO-so IHNG-rihs?).",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Is there someone here who speaks English?",
+    "t": "Åpå ånå sing iså båså Inggris? (OP-o On-o sing EE-so BO-so ING-grihs?). Punåpå wonten ingkang saged båså Inggris? (Muh-NO-po WON-tuhn ing-KANG SA-guhd BO-so ING-grihs?).",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Help!",
+    "t": "Tulung! (TOO-loong!).",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Look out!",
+    "t": "Awas! (Ah-WAHS!).",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Take care",
+    "t": "Ati-ati (A-tee-A-tee).",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning",
+    "t": "Sugeng énjang (SOO-guhng EHN-jang).",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good evening",
+    "t": "Sugeng sonten (SOO-guhng SON-tuhn).",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night",
+    "t": "Sugeng dalu (SOO-guhng DAH-loo).",
+    "pron": null,
+    "note": "in the sense of sleep well",
+    "section": "Basics"
+   },
+   {
+    "en": "How do you say...?",
+    "t": "Piyé carané ngomong....? (PEE-yay CHA-ra-nay NGOH-mong...?). Pripun caranipun pitutur....? (PRIH-poon cha-RA-nee-pun pih-TOO-TOOR...?)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is this/that called?",
+    "t": "Iki/iku åpå? (IH-kih/IH-kooh opo?). Niki/niku nåpå? (NIH-kih/NIH-koo no-po?)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand",
+    "t": "[Aku] ora mudeng ([AH-koo] OR-ah moo-DUHNG). [Kulå] mboten ngertos ([KOO-lo] MBOH-tuhn NGUHR-tos).",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where is the toilet?",
+    "t": "Wingkingé ing ngendi? (wing-KING-ay ing NGUHN-dee?). Paturasanipun wọnten pundi? (pa-too-rah-SAH-nee-poon WOHN-tuhn POON-dee?)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Police!",
+    "t": "Polisi!",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Stop! Thief!",
+    "t": "Mandeg! Maling!",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm lost",
+    "t": "Aku kesasar. Kulå kesasar.",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm sick",
+    "t": "Kulå sakit.",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "now",
+    "t": "saiki. sapunika",
+    "pron": "...",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "later",
+    "t": "mengko. mangké",
+    "pron": "...",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "before",
+    "t": "sadurung. sadéréng",
+    "pron": "...",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "after",
+    "t": "sawisé. sasampunipun",
+    "pron": "...",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "already",
+    "t": "wis. sampun.",
+    "pron": "... / ...",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "not yet",
+    "t": "belum. The 'u' is like the `oo' in `foot'",
+    "pron": "buh-LEUHM",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "morning",
+    "t": "esuk. énjang",
+    "pron": "...",
+    "note": "dawn until around 11.00",
+    "section": "Time"
+   },
+   {
+    "en": "noon/early afternoon",
+    "t": "awan. siyang",
+    "pron": "...",
+    "note": "11.00-15.00",
+    "section": "Time"
+   },
+   {
+    "en": "late afternoon",
+    "t": "sore. sonten",
+    "pron": "...",
+    "note": "15.00 until sunset",
+    "section": "Time"
+   },
+   {
+    "en": "night",
+    "t": "bengi",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "dawn",
+    "t": "subuh",
+    "pron": "...",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "dusk",
+    "t": "maghrib/senja",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "one o'clock AM",
+    "t": "jam siji esuk",
+    "pron": "...",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock AM",
+    "t": "jam loro esuk",
+    "pron": "...",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "noon",
+    "t": "tengah awan",
+    "pron": "...",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "one o'clock PM",
+    "t": "jam siji awan",
+    "pron": "...",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock PM",
+    "t": "jam loro awan",
+    "pron": "...",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "midnight",
+    "t": "tengah wengi",
+    "pron": "...",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "_____ second",
+    "t": "_____ detik",
+    "pron": "...",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ minute",
+    "t": "_____ menit",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ hour",
+    "t": "_____ jam",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ day",
+    "t": "_____ dinå/ dinten",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ week",
+    "t": "_____ minggu",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ month",
+    "t": "_____ wulan",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ year",
+    "t": "_____ taun",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "today",
+    "t": "dinå iki. dinten punikå",
+    "pron": "...",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "yesterday",
+    "t": "wingi",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "tomorrow",
+    "t": "sésuk. bénjing",
+    "pron": "seh-SOAK",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Monday",
+    "t": "Senén",
+    "pron": "suh-NEHN",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Tuesday",
+    "t": "Selåså",
+    "pron": "suh-LO-so",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Wednesday",
+    "t": "Rebo",
+    "pron": "RUH-boh",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Thursday",
+    "t": "Kemis",
+    "pron": "KUH-mihs",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Friday",
+    "t": "Jumawah",
+    "pron": "juh-MAH-wah",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Saturday",
+    "t": "Setu",
+    "pron": "SUH-too",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Sunday",
+    "t": "Minggu",
+    "pron": "MING-goo",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "January",
+    "t": "Januari",
+    "pron": "jaa-noo-AH-ree",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "February",
+    "t": "Fébruari",
+    "pron": "FE-boo-AH-ree",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "March",
+    "t": "Maret",
+    "pron": "MAR-ruht",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "April",
+    "t": "April",
+    "pron": "AH-preel",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "May",
+    "t": "Méi",
+    "pron": "May",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "June",
+    "t": "Juni",
+    "pron": "JOON-nee",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "July",
+    "t": "Juli",
+    "pron": "JOOL-lee",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "August",
+    "t": "Agustus",
+    "pron": "a-GOOS-tuhs",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "September",
+    "t": "Séptémber",
+    "pron": "sep-TEHM-burr",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "October",
+    "t": "Oktober",
+    "pron": "ok-TOH-burr",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "November",
+    "t": "Nopémber",
+    "pron": "no-PEM-burr",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "December",
+    "t": "Desémber",
+    "pron": "day-SEM-burr",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "August 17th 1945",
+    "t": "17 Agustus 1945",
+    "pron": null,
+    "note": null,
+    "section": "Date"
+   },
+   {
+    "en": "black",
+    "t": "ireng",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "white",
+    "t": "putih",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "gray",
+    "t": "abu-abu",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "red",
+    "t": "abang",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "blue",
+    "t": "biru",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "yellow",
+    "t": "kuning",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "green",
+    "t": "ijo",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "orange",
+    "t": "oranye",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "purple",
+    "t": "ungu",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "light brown",
+    "t": "coklat nom",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "dark brown",
+    "t": "coklat tuwa",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "How much is a ticket to _____?",
+    "t": "Pirå regané karcis menyang _____? Pinten reginipun karcis dhateng _____?",
+    "pron": "...",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "I want to buy one ticket to _____, please.",
+    "t": "Aku arep tuku siji karcis menyang _____. Kulå badhé tumbas setunggal karcis dhateng _____.",
+    "pron": "...",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where does this train/bus go?",
+    "t": "Kréta/bis iki menyang ngendi? Kréta/bis punikå dhateng pundi?",
+    "pron": "...",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where is the train/bus to _____?",
+    "t": "Ånå ngendi kréta/bis menyang _____? Wonten pundi kréta/bis dhateng _____?",
+    "pron": "...",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Does this train/bus stop in _____?",
+    "t": "Åpå kréta/bis iki mandheg ing _____?",
+    "pron": "...",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "What time does the train/bus for _____ leave?",
+    "t": "Jam pirå kréta/bis menyang _____ mangkat? Jam pinten kréta/bis dhateng _____ tindak?",
+    "pron": "...",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "What time does this train/bus arrive in _____?",
+    "t": "Jam pira kréta/bis iki teka ing _____? Jam pinten kréta/bis punikå rawuh ing _____?",
+    "pron": "...",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "How do I get to _____?",
+    "t": "Kepriye aku menyang _____? Kados pundi kula dhateng _____?",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the train station?",
+    "t": "...stasiun kréta?",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the bus station?",
+    "t": "...terminal bis?",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the airport?",
+    "t": "...bandara?",
+    "pron": "ban-DA-ra",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...downtown?",
+    "t": "...tengah kutha?",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the _____ hotel?",
+    "t": "... hotél _____?",
+    "pron": "ho-TEL ____",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the American/Canadian/Australian/British embassy/consulate?",
+    "t": "... Kedutaan Besar/Konsulat Amérika/Kanada/Australia/Inggris?",
+    "pron": "Ke-DOO-Tah-An beh-SAR/Con-SOOL-lat ...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "street",
+    "t": "dalan. margi",
+    "pron": "... / ...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "left",
+    "t": "kiwo",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "right",
+    "t": "tengen",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "straight ahead",
+    "t": "lurus/kenceng",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "north",
+    "t": "lor lér",
+    "pron": "... / ...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "south",
+    "t": "kidul",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "east",
+    "t": "wetan",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "west",
+    "t": "kulon kilén",
+    "pron": "... / ...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Taxi!",
+    "t": "Taksi!",
+    "pron": "TUKS-see",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Where is the ATM?",
+    "t": "ATMé ngendi?. ATMipun pundi?",
+    "pron": "ah-tay-em-ay NGUHN-dee? / at-tay-em-i-poon POON-dee?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "I don't need a plastic bag",
+    "t": "Aku ora butuh krésék. Kulå mboten betah krésék. Cheap, low grade plastic bags are given out liberally in shops and food outlets. Most of them end up being burned or thrown in the river, where they eventually make their way to the ocean. Please don't accept one if you really don't need it.",
+    "pron": "AH-koo OH-ra BOO-tooh KREH-sehk / KOO-lo MBOH-tuhn BUH-tah KREH-sehk",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Slowly, please, driver",
+    "t": "ingkang alon-alon, nggih, Pak.",
+    "pron": "ing-KANG AH-lon AH-lon, NG-gay, Pa'",
+    "note": null,
+    "section": "Driving"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

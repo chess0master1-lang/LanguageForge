@@ -1,0 +1,3172 @@
+{
+ "id": "fi",
+ "name": "Finnish",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "fi",
+ "countries": [
+  {
+   "name": "Finland",
+   "iso2": "FI",
+   "share": 94,
+   "cldrStatus": "official",
+   "url": "https://en.wikivoyage.org/wiki/Finland",
+   "rev": 5444135,
+   "respect": [
+    "Finns generally have a relaxed attitude towards manners and dressing up, and a visitor is unlikely to offend them by accident. Common sense is quite enough in most situations, but there are a couple of things that one should keep in mind:",
+    "Finns are a famously taciturn people who have little time for small talk or social niceties, so don't expect to hear phrases like \"thank you\" or \"you're welcome\" too often. They usually go straight to business. The Finnish language lacks a specific word for \"please\" so Finns sometimes forget to use it when speaking English, with no intention to be rude. Also lacking in Finnish is the distinction between \"he\" and \"she\", which may lead to confusing errors. Loud speaking and loud laughing is not normal in Finland and may irritate some Finns. Occasional silence is considered a part of the conversation, not a sign of hostility or irritation. Indeed, you may need to keep quiet for a while now and then for your Finnish acquaintances to talk.",
+    "Notice that although the phrase mitä kuuluu translates to \"how are you\", it has a literal meaning in Finnish, i.e. a longer discussion is expected; it is not a part of the greeting as in English, and asking about health or relatives is not expected from strangers.",
+    "That said, Finns are generally helpful and polite, and glad to help confused tourists if asked. The lack of niceties has more to do with the fact that in Finnish culture, honesty is highly regarded; one should open one's mouth only to mean what one is about to say. Do not say \"maybe later\" when there is no later time to be expected. A visitor is unlikely to receive many compliments from Finns, but can be fairly sure that the compliments received are genuine.",
+    "Another highly regarded virtue in Finland is punctuality. A visitor should apologise even for being a few minutes late. Being late for longer usually requires a short explanation. Ten minutes is usually considered the threshold between being \"acceptably\" late and very late. Some will leave arranged meeting points after fifteen minutes. With the advent of mobile phones, sending a text message even if you are only a few minutes late is nowadays a norm. Being late for a business meeting, even by one or two minutes, is considered rude. For healthcare, allow time for registering your visit before the appointment.",
+    "The standard greeting is a handshake. Hugs are only exchanged between family members and close friends in some situations, kisses, even on the cheek, almost never. Touching while talking is generally restricted to family members. The distance between strangers is ca 1.2 m and between friends ca 70 cm.",
+    "If you are invited to a Finnish home, the only bad mistake visitors can make is not to remove their shoes. For much of the year, shoes will carry a lot of snow or mud. Therefore, it is customary to remove them, even during the summer. During the wet season you can ask to put your shoes somewhere to dry during your stay. Very formal occasions at private homes, such as baptisms (often conducted at home in Finland) or somebody's 50th birthday party, are exceptions to these rules. In the wintertime, this sometimes means that the guests bring separate clean shoes and put them on while leaving outdoor shoes in the hall. Bringing gifts such as pastry, wine, or flowers to the host is appreciated, but not required.",
+    "Smoking has got increasingly limited, like in much of Europe. Don't expect to be allowed to smoke indoors, not even in your own flat – or even in its yard, if the flat or house is rented. Smoking is also disallowed where it inconveniences other people outdoors, such as close to an outdoor seating area. Some of the legislation covers also e-cigarettes. Restaurants, hospitals and housing companies may have dedicated spots for smoking outdoors. To buy tobacco products you need to be over 18 (carry your ID) and ask for them specifically. They are still available in any grocery store.",
+    "In Finland, there is little in the way of a dress code. The general attire is casual and even in business meetings the attire is somewhat more relaxed than in some other countries, although sport clothing in a business meeting would still be bad form. Female topless sunbathing is accepted but not very common on beaches in the summer. While going au naturel is common in saunas and even swimming by lake- or seaside cottages (see Nudity below), Finns aren't big on nudism in itself, and there are very few dedicated nudist beaches. At normal public beaches swimwear is expected for anybody over 6 years old.",
+    "Finns are highly egalitarian. Women participate in society, also in leading roles up to the Presidency. Equal respect is to be given to any gender, and there is little formal sex segregation. Social rank is not usually an important part of social code, thus a Dr. Roger Spencer is usually referred to as simply \"Spencer\", or even as \"Roger\" among co-workers, rather than \"tohtori Spencer\" or \"herra Spencer\", without meaning any disrespect.",
+    "Finns are rather nationalistic. They are neither Swedes (not even the Swedish speaking) nor Russians, nor a mixture of the two. Despite their shared long history with their neighbouring countries, many Finns are proud of their Finno-Ugrian roots and national identity.",
+    "When travelling with public transport, sitting down by a stranger when there are still empty benches is unusual. Don't expect people to give a seat to you, even if you are in need of one – you might have to ask \"is this seat free?\" to get a person to remove their bag (they will not be offended). Starting a conversation with a stranger is unusual; some will enjoy talking to you, but note any hints to the contrary. When talking with friends, keep your voices down – no need to whisper, just don't shout or laugh too loud.",
+    "In winter, don't walk on ski trails, which pop up along many forest paths."
+   ],
+   "talk": [
+    "Finland has two national languages, Finnish (suomi) and Swedish (svenska), and both are compulsory in nearly all schools (with varying results). Also Sámi, Romani and Finnish Sign Language are recognised in the constitution, but they are not spoken outside their respective communities and the speakers are bilingual with Finnish. Nearly anybody above 12 years speaks English and many above school age at least the basics of one or two other foreign languages.",
+    "Road signs and the like mostly use the language or languages of the municipality, so names on road signs can sometimes be confusing unless you know both names, and online maps can use either with little logic. Also elsewhere a name in the other language may turn up unexpectedly. Sometimes the names are very different.",
+    "Finnish, the mother tongue of 92% of the population, is not related to Swedish, Russian, English or any other Indo-European language, making it hard for speakers of most other European languages to learn. Instead it belongs to the Uralic group of languages (which includes Hungarian, Estonian, Sámi and several minority languages of Russia). While Finnish bears some degree of mutual intelligibility with Estonian and especially Karelian, the similarities between Hungarian and Finnish are mainly in grammatical features rather than in similar words and endings.",
+    "Reading signboards can be difficult, as Finnish uses relatively few loan words. Finnish words also conjugate extensively, which makes looking them up in a dictionary challenging – and for more complicated texts, you don't get anywhere by just translating words, as much of the sentence structure is encoded into the endings. On the upside, once you've mastered the pronunciation (admittedly a challenge for most English speakers), the spelling system is very logical.",
+    "The Finnish language has few exceptions but quite a lot of rules – where some rules might be considered cleverly disguised exceptions. There are 15 grammatical cases for \"getting some coffee and getting the coffee, going into a pub, being in a pub, getting out of the pub, being on the roof, getting onto the roof, getting off the roof, using something as a roof and so on, which are encoded into the word endings (kahvia, kahvi, pubiin, pubissa, pubista, katolle, katolta, kattona). The conjugation of verbs is unfortunately somewhat more complex. Many different words are formed from the same root by other endings: kirjain, kirjasin, kirjuri, kirjoitin, kirje, kirjelmä, kirjasto and kirjaamo are all nouns related to kirja, \"book\" (letter, font, bookkeeper, printer,...), and then there are related verbs and adjectives.",
+    "Swedish, Germanic like English and closely related to Norwegian and Danish, is the mother tongue for 5.6% of Finns. About half the population regard themselves conversant in Swedish, including nearly all national-level politicians. A lot of written material from public institutions (e.g. city governments, parliament, public museums) is available in Swedish, and street signs in bilingual areas are mostly bilingual. As the language has many cognates with English, fragments can be intelligible to an English speaker.",
+    "The Swedish speakers are concentrated along most of the coast, with smaller communities in some cities elsewhere. The larger cities nowadays all have Finnish majorities, but e.g. the municipalities of Korsnäs and Larsmo are more or less exclusively Swedish-speaking, as is much of the countryside elsewhere in Swedish-speaking regions. In the small autonomous province of Åland and in the Swedish parts of Ostrobothnia, people typically speak little or no Finnish; Åland is officially monolingual. In traditionally Swedish-majority towns like Vaasa (Vasa) and Porvoo (Borgå) nearly half the population is Swedish-speaking and service in Swedish is expected by many Swedish-speaking locals. In cities like Helsinki and Turku, on the other hand, there is a lively Swedish cultural scene and most people know enough Swedish to deal with simple conversations you engage in as a tourist and often at least somewhat beyond, but living would be quite tough without knowledge of Finnish. Most larger hotels and restaurants in areas where Swedish is widely spoken do have Swedish-proficient staff. In the Finnish-speaking hinterland, it is less common to find somebody fluent in Swedish by chance.",
+    "Almost all Finns speak English, so you should have no serious language problems. You might find elderly people who don't speak English at all, and in some rural areas you might not find anyone who can hold a conversation in English, but even then you'd get along – and even there you might as well find that your host's or driver's English is excellent. Don't hesitate to ask for help: Finns can be shy, but will mostly be glad to be able to help, and if you have real problems off the beaten path, they will indeed go out of their way to help you. Businesses with a domestic customer base often have their web pages and other marketing materials in Finnish only. This is not an indication that they cannot provide service in English (although they might have to improvise more than businesses used to foreigners). If the business seems interesting, just call them to get the information you need.",
+    "Russian is spoken in shops and hotels that cater to Russian tourists, especially in towns close to the Russian border such as Lappeenranta, Imatra and Joensuu; also for Helsinki shopping, tourists from Russia were important before the all-out attack on Ukraine, and service in Russian is available in select locations. Russians are one of the largest immigrant groups in Finland: 1.5% of the population; after the 2022 Russian invasion of Ukraine, there are nearly as many Ukrainians.",
+    "Besides the languages above, some Finns can speak German (18% conversant) or French (3% conversant). Other secondary languages such as Spanish and Italian are rarer. However, some tourist services are also offered in a wider variety of languages, including for example Chinese and Japanese: tour packages often have guides proficient in them, and there are often brochures, web pages and similar for the most important destinations and sights.",
+    "Foreign TV programs and films, including segments of local shows with foreign-language dialogue, are nearly always shown with audio in the original language but subtitled into Finnish or Swedish (at cinemas: usually both). Only children's programmes, children's films, certain types of documentaries (the narrator part) and nature films get dubbed into Finnish or Swedish."
+   ]
+  },
+  {
+   "name": "Estonia",
+   "iso2": "EE",
+   "share": 21,
+   "cldrStatus": null,
+   "url": "https://en.wikivoyage.org/wiki/Estonia",
+   "rev": 5438977,
+   "respect": [
+    "Estonians can be mistaken as somewhat unwelcoming at first. This is just a matter of culture; Estonians generally do not open up to people they don't know that well.",
+    "As in most places around the former USSR, smiling is traditionally reserved for friends; smile at a stranger and they will either think you're making fun of them and/or there's something wrong with their clothes or hairdo. Furthermore, an automatic Western smile is often regarded as insincere.",
+    "Estonians tend to keep their physical distance. If there is a \"long time - no see\" situation, then a hug may be suitable. Standing too close to someone can make someone feel uncomfortable.",
+    "A decent, quiet conversation is the Estonian way of doing business; a loud conversation is not. Don't be surprised if an Estonian takes time to formulate a response to whatever you've said; Estonians prefer to think before they act and they expect you to do the same.",
+    "Be genuine and authentic; accountability and responsibility are pillars of Estonian culture. Don't say \"next time\" if you know there isn't going to be a \"next time\".",
+    "Estonians tend to value their privacy and personal space, and they may not be as forthcoming or interested in discussing personal matters with strangers or acquaintances. This can sometimes be perceived as cold or distant, but it is simply a reflection of the cultural emphasis on privacy and personal boundaries.",
+    "Like Lithuania and Latvia, Estonians are usually very proud of their nation and their country, and nationalism forms an important part of the country's identity.",
+    "After decades of Soviet domination, there is still some resentment and distrust towards Russia and Russian people, especially in the wake of the Russian war on Ukraine in the 2020s. The Soviet occupation of Estonia from 1940 to 1991 and the subsequent domination of Russian language and culture have left lasting scars on the country's national identity and cultural heritage. Even if you're the most ardent Russophile in the world, avoid being overly enthusiastic about Russia as it can very quickly arouse some strong emotions. Many Estonians feel that Russia has not done enough to acknowledge the harm that was done to Estonia and its people during Soviet rule.",
+    "The legal status of ethnic Russians in Estonia is a sensitive issue. Most ethnic Russians in Estonia are stateless permanent residents, and the Estonian government requires them to pass a test in the Estonian language to be eligible for citizenship. While many ethnic Russians regard this as discriminatory, the ethnic Estonian majority regards them as illegal immigrants who moved to Estonia under Soviet occupation, and insists that the Estonian government is being exceedingly generous in allowing them to even remain in Estonia in the first place.",
+    "Although typically regarded by foreigners as a Baltic country, a large percentage (50–60%) of Estonians view their country as a Nordic country due to their close cultural and linguistic ties with Finland.",
+    "As a small nation, its souvenir shops are often filled with characteristic items from neighbouring countries, for example with Russian matryoshka (nesting) dolls or Baltic amber. While both of them are popular among tourists, it is worthwhile to understand that neither of them have any historical or cultural connection with Estonia."
+   ],
+   "talk": [
+    "The official language is Estonian. Unlike most other European languages, Estonian is part of the Finno-Ugric language family, which includes languages such as Finnish and Hungarian. Estonian is unrelated to almost every language between Iceland and India, making it a challenging language to master.",
+    "In southern Estonia, some also speak the south Estonian language, which has four dialects: Võro, Seto, Tartu, and Mulgi. While these are commonly described as dialects of Estonian, they differ from standard Estonian to the point that most Estonian speakers have trouble understanding them. Linguists generally believe that standard Estonian is actually more closely related to Finnish than it is to south Estonian. While all south Estonian varieties are considered endangered, Võro has support from activists and the Võro Institute.",
+    "English is widely spoken and understood among the younger generation who were schooled after 1990. Older generations, however, typically do not speak any English.",
+    "Russian is spoken by a significant portion of the population (about 30%) in Estonia, and is the native language of the ethnic Russian minority. During the Soviet era, Russian was compulsory in schools, which means that many older people are able to speak it to one degree or another. Certain neighborhoods of Tallinn and towns near the Russian border, such as Narva and Kohtla-Järve in Ida-Virumaa, have ethnic Russian majorities, where Russian is commonly spoken. Over 95% of the population of Narva are native Russian speakers, and over 85% are ethnic Russians, so if you are heading towards Narva, it would be advisable to have some basics of the Russian language; English proficiency is significantly lower in Narva.",
+    "Given the difficult, complex relationship between Russia and Estonia, some ethnic Estonians may find it offensive if you try to talk to them in Russian, as it may be seen as an attempt to undermine their national identity and culture. Conversely, most older ethnic Russians who grew up under Soviet rule do not speak Estonian at all, though younger ethnic Russians who were educated after independence usually speak Estonian as a second language.",
+    "Finnish is spoken quite well by many people in Tallinn and major tourist spots, thanks to heavy tourism, and to TV broadcasts across the gulf until the early 2000s. Finnish proficiency is on a decline as it has lost its role as a rare link to the West, and Finnish TV is not available any more. The languages are still close to mutual intelligibility.",
+    "German was once a popular language to learn at school in Estonia, and 10–25% of the population speak some. However, German language education is declining. Though still rather uncommon, French and Spanish have gained popularity in the 2010s, especially among Tallinn's upper class."
+   ]
+  },
+  {
+   "name": "Sweden",
+   "iso2": "SE",
+   "share": 2.2,
+   "cldrStatus": "official_regional",
+   "url": "https://en.wikivoyage.org/wiki/Sweden",
+   "rev": 5438909,
+   "respect": [
+    "Many Swedes have liberal, cosmopolitan, secular, egalitarian and environmentalist values by international standards, similar to other Nordic countries. This spares Western tourists from some cultural clashes that might be imminent in other countries. However, some strict rules of etiquette are almost unique to Swedish people. There are also intolerant circles.",
+    "Swedish people are reputed to be rigid and organized. Almost everything has a number. Swedish people have a ten-digit personal identity number (starting by date of birth in the form YYMMDD) used in contact with all kinds of government authorities, usually mentioned before the name. Customers in Swedish shops or banks need to take a queue number note from a machine to be served in order. Each product at Systembolaget is known for its product number (which is often easier to keep track of than foreign-sounding names), and the most important feature in selection is the alcohol content (often divided by price to find the most cost-efficient product). If you order a drink in the bar, be prepared to tell how many centilitres of liquor you want. Most grocers provide milk in four or more fat content levels (plus an organic version of each, barista milk and low lactose milk, not to mention filmjölk, yoghurt and all other milk products). Before going outdoors, Swedes check air temperature, and before bathing in open water, they check water temperature. Many Swedes also own barometers, hygrometers and rain gauges to support the eternal conversation about weather with statistics. In conversation about housing, Swedes define their flats by number of rooms (En trea – \"a three\" – is simply a three-room-and-kitchen flat) and usually ask each other about the area by square meter. They have week numbers running from 1 to 52. The world famous furniture retailer IKEA diverts from this pattern, with Nordic product names.",
+    "Though some people in Sweden use narcotics, most Swedes, old and young, are strongly opposed to them. Possession and intoxication of non-medical drugs (including cannabis) lead to a fine and a note in the criminal record. The police can force a suspected drug user to produce a urine or blood sample.",
+    "When it comes to alcohol, Swedes are as double-natured as Dr. Jekyll and Mr. Hyde. Before work or driving, one beer is one too many. However, drunkenness can be a regular part of many Swedish traditions (e.g. Midsommar, Valborg, etc.) – keep this in mind if you abstain from alcohol. Some Swedes frown on people being sober at a party and reject excuses other than driving or pregnancy.",
+    "Swedish people want and expect privacy and personal space. Salespeople, waiters and other service employees are usually less attentive than their colleagues in other countries, to respect customers' privacy, except a short \"hej\" to entering customers. Customers are supposed to call for attention. When entering a bus or another form of public transportation it is often considered impolite to sit next to another person if there is another twin seat available. This also applies to international A-list celebrities, who can generally walk around the streets without being bothered by the general public; approaching a celebrity outside official fan events is extremely disrespectful in Swedish culture.",
+    "In most homes it is customary to remove your shoes. If you just assume that you are to take them off upon entry, in most cases you will have done the right thing, but you could check whether other guests have left theirs by the front door. If you are dressed up and feel undressed without shoes, bring indoor shoes, like many of the guests will. At more formal parties also wearing outdoor shoes may be acceptable. Indoor shoes may also be brought for warmth (especially to cottages and the like): most Swedish homes have wood flooring; wall-to-wall carpets are uncommon.",
+    "Despite rumours of the \"Swedish sin\", Swedish people are generally not accepting of public nudity except at designated nudist beaches. Don't go skinny-dipping in public beaches if you are more than about four years old. Female toplessness is accepted at public baths, but uncommon. Public breastfeeding is a legal right in any public place. Male toplessness is accepted in the countryside and at the beach, but might be frowned upon in urban areas.",
+    "Greetings between men and women who are good friends or relatives are often in the form of a hug. Swedes don't cheek-kiss to greet but are aware that other cultures do. If you are a visitor from France and do cheek-kiss a Swede, they will attempt to return the favour but probably feel a bit awkward doing so.",
+    "Show up on the minute for meetings and meals, preferably five minutes before the set time. There is no \"fashionably late\" in Sweden. However, showing up early at a private invitation is considered rude. If it's acceptable to arrive late, it's usually mentioned specifically (e.g., \"...arrive after 1700\") or there are established rules (some universities apply an \"akademisk kvart\", an academic quarter hour, within which it is acceptable to arrive to lectures).",
+    "Sweden is quite tolerant about homosexuality. Same-sex marriages have legal standing in Sweden. The chance of facing extreme criticism or homophobia is low in Sweden, as the country has anti-discrimination and hate crime laws. Violence against gays and lesbians is very rare.",
+    "Sweden is a multicultural country. Do not make assumptions based on peoples' appearance. Outward displays of racism, sexism, or homophobia are often met with hostility. Even slight preferences may be noticed. That being said, there has been a rise of racist instances towards Swedes of colour, particularly with immigrant backgrounds. Do not be afraid to call the police if you feel like you are in danger.",
+    "As of the 2020s, beggars from the Balkans can be seen in most towns or cities. Homeless Swedes beg as well; while there can be many of them in city centres, the transactions usually take place without nuisance. Loitering outdoors, begging, and handing money to beggars is not illegal in Sweden. Many municipalities, though, have made it compulsory for beggars to file for a permit to beg in public, which indirectly has curbed the trend; the social services are supposed to take care of those in need.",
+    "A sensitive topic in Sweden is hunting and wildlife management, especially when it comes to the population of wolves and other predators. People in the countryside have strong opinions on the subject.",
+    "Swedish decision-making processes are based on consensus. Swedes are generally raised to concentrate on what unites, rather than on what divides. For a foreigner it may seem odd that it can be very difficult for a Swede to counter your opinion with a plain \"no\" or \"never\". Most Swedes will try to counter your opinion with something positive – to create consensus, or will say nothing at all. This does not mean they do not have an opinion of their own. Have this in mind when trying to get to know Swedes. Approach them with questions and queries that can be answered in a positive way – and you will break the ice. The less positive truth comes out when Swedes will trust you in consuming alcoholic beverages with them.",
+    "Gender neutrality is an important part of Swedish culture, and most parents aim to raise their children in a gender-neutral way. For instance, toy manufacturers are required to market their products in a gender-neutral way, and Swedish schools aim to treat boys and girls equally; check with the family before bringing a Barbie doll as a present. Both sexes work in all trades and positions.",
+    "Local pride is strong in Sweden for each county, province or municipality. There is also a cultural gap between the capital Stockholm and the rest of the country. Stockholmers are perceived as arrogant know-it-alls by non-Stockholmers, and people from outside Stockholm, especially from Scania, are perceived by Stockholmers as yokels and backwards-thinking. This cultural gap stems to a degree from a historical background, inasmuch as governors (landshövding) were appointed by the king, and they nowadays are appointed by the national government in Stockholm as leaders of the counties, a bit like lord-lieutenants in Britain.",
+    "Money is a taboo topic in Sweden, and many Swedes are more comfortable talking about their sex lives than their personal finances.",
+    "Queueing, standing in line for something, is very organised in Sweden. Always look for the dispenser with the numbered queue slips (kölapp, nummerlapp). Expect to be reprimanded by staff or bystanders if you approach without a queue slip or with the wrong queue slip.",
+    "Although 52.8% of Swedes are members of the Church of Sweden (as of 2022), an Evangelical Lutheran church, Sweden is by and large a secular country, and only a minority of Swedes go to church regularly. Freedom of religion is generally respected, but most people are uncomfortable discussing religion with people they are not very close to."
+   ],
+   "talk": [
+    "Swedish (svenska) is the national language of Sweden. It is closely related to Danish and Norwegian, and mutually intelligible with those languages to a certain degree — especially in written form. While Finnish (the largest minority language) as well as the less spoken Sami, Meänkeäli, Yiddish and Romani languages are officially recognized, practically everyone born in Sweden speaks Swedish. Regardless of what your native tongue is, Swedes appreciate an attempt to speak Swedish, and beginning conversations in Swedish, no matter how rudimentary your level is, will help to ingratiate you to locals.",
+    "English is widely spoken in Sweden, and most younger adults have near native proficiency. If you're trying to speak Swedish and it does not sound native, do not be surprised if locals respond in English. Do not take this personally; they are not trying to be rude, but just trying to make communication less awkward. In case your English is also rudimentary you can expect the communication to end or the locals trying to find someone that can help them to communicate.",
+    "Hej (hey) is the massively dominant greeting in Sweden, useful on kings and bums alike. You can even say it when you leave. The Swedes most often do not say \"please\" (snälla say SNELL-la), instead they are generous with the word tack (tuck), meaning \"thanks\". If you need to get someone's attention, whether it's a waiter or you need to pass someone one in a crowded situation, a simple \"ursäkta\" (say \"OR-sek-ta\") (\"excuse me\") will do the trick. You will find yourself pressed to overuse it, and you sometimes see people almost chanting it as a mantra when trying to exit a crowded place like a bus or train.",
+    "Some things get English names that do not correspond to the original English word, such as light, which is used for low-calorie products, and freestyle, which means \"walkman\".",
+    "Sweden uses the metric system. Two units may be confusing: Swedish miles, mil (10 km), are commonly used in spoken language for distances such as between cities (if you hear 'mile', make sure it indeed refers to international miles), and some food items are sold by the hectogram (100 g). For dates, the ISO 8601 standard (yyyy-mm-dd) is in wide use, in parallel with the more traditional d/m yyyy and dd.mm.yyyy. The decimal separator in Swedish is the comma, thus 1.000 is a thousand and 1,000 is one, and Swedish uses the long scale, thus en biljon is a trillion, not a billion (which is en miljard).",
+    "Foreign television programmes and films are almost always shown in their original language with Swedish subtitles, with only children's programmes dubbed into Swedish."
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Finnish phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Finnish_phrasebook",
+  "rev": 5412037,
+  "pronunciation": [
+   "The Finnish language is fairly easy to pronounce: it has one of the most phonetic writing systems in the world, with only a small number of simple consonants and relatively few vowel sounds.",
+   "Native English speakers tend to have the most problems with vowel length and the distinction between the front vowels (ä, ö, y) and back vowels (a, o, u). English does make similar distinctions – consider the \"a\" sounds of father (back) and cat (front), or the difference in the \"i\" sound for bit (short) and beat (long) – but you will need to pay extra attention to it in Finnish.",
+   "In Finnish, all vowels are single sounds (or \"pure\" vowels). Doubled letters are simply pronounced longer, but it's important to differentiate between short and long sounds. Example:",
+   "tuli (TOO-ley) → fire",
+   "tuuli (TOOO-ley) → wind",
+   "tulli (TOOL-ley) → customs",
+   "kuuluu (KOOO-looo) → is heard",
+   "kuluu (KOO-looo) → is being worn down",
+   "kulu (KOO-loo) → expense",
+   "The basic Finnish alphabet consists of the following letters:",
+   "a b c d e f g h i j k l m n o p r s t u v y ä ö",
+   "Additionally the letters š and ž appear in a small number of loanwords and are pronounced like English sh and as s in treasure, respectively. The letter w also occurs infrequently in proper names and is treated identically to v. q, x, and z are virtually absent in Finnish and are often replaced with k, ks, and s. Lastly, the letter å occurs in some Swedish proper names and is pronounced like a Finnish \"oo\" (similar to British English \"awe\"). The beginning learner need not worry about these minutiae.",
+   "Finnish has an unusual feature called vowel harmony, which means that the front vowels (ä, ö, y) and the back vowels (a, o, u) can never be found in the same word (compound words don't count, and the mid-vowels i, e are OK anywhere). This extends even into loanwords and suffixes: most Finns pronounce Olympia as olumpia, and suffixes with \"a\" take \"ä\" instead when necessary (jaa → jaata, jää → jäätä).",
+   "Long vowels are indicated simply by doubling the vowel in question.",
+   "a: like a in father, but short and clipped",
+   "aa: like a in father",
+   "e: like e in get",
+   "ee: not found in English, but just stretch out the e sound",
+   "i: like i in deli",
+   "ii: like ee in beet",
+   "o: like o in British English odd",
+   "oo: like British English awe",
+   "u: like u in rule, but short and clipped",
+   "uu: like u in rule — that's the same u as in German, Italian or Spanish",
+   "y: like German ü, similar to ew in few but with lips rounded (transcribed uu)",
+   "yy: not found in English, but just stretch out the y sound",
+   "ä: like a in cat",
+   "ää: like a in American English bad",
+   "ö: like German ö, similar to e in her, but short and clipped",
+   "öö: like German ö, similar to e in her (transcribed eu)",
+   "Diphthongs (vowel sequences) like the uo of Suomi (Finland) are common. They retain the individual sounds of their vowels, but are slightly blended together to be pronounced in one \"beat\".",
+   "If a Finnish consonant is doubled, it should be pronounced lengthened. For plosives like p, t, k, this means getting your mouth ready to say it, but pausing for a moment. Hence mato (worm) is \"MAH-taw\", but matto (carpet) is \"MAH-(pause)-taw\".",
+   "b: as in English or approximated as p (rarely if ever used in native Finnish words)",
+   "c: only in loanwords, pronunciation approximated as s or k",
+   "d: as in English or approximated as t (in native words only before a suffix, with big variations between dialects: left out, pronounced as r,...)",
+   "f: as in English or approximated as v (rarely if ever used in native Finnish words)",
+   "g: like g in get or approximated as k (rarely if ever used in native Finnish words, except in ng, see below)",
+   "h: like h in hotel, pronounced more strongly before a consonant",
+   "j: like y in yes",
+   "k: like k in sky (unaspirated)",
+   "l: like l in law",
+   "m: as in English",
+   "n: as in English (except in ng, see below)",
+   "ng: like ng in sing but longer, since it is actually a doubled consonant",
+   "nk: as in English, i.e. ng + k",
+   "p: like p in spy (unaspirated)",
+   "q: like k",
+   "r: trilled, as in Spanish perro",
+   "s: like ss in hiss",
+   "t: like t in sty (unaspirated)",
+   "v w: like English v",
+   "x: like x in axe (not used in native Finnish words)",
+   "z: like ts in cats (not used in native Finnish words)",
+   "Word stress is always on the first syllable. In compound words, stress the first syllable of each part. Don't confuse stress with vowel length; they occur independently in Finnish. There is no tone whatsoever in Finnish speech, just a long string of fairly monotone sounds. Foreigners tend to think this makes the language sound rather depressing; Finns, on the other hand, wonder why other languages—including Russian—sound so sing-songy."
+  ],
+  "register": [
+   "The Finnish language is usually divided into two forms: kirjakieli (\"literary\") and puhekieli (\"colloquial\"). Kirjakieli follows standard grammar and vocabulary rules, while in puhekieli, people tend to use colloquial expressions, slang, and informal grammar. Colloquial speech differs significantly from what is described here: (minä) olen → mä oon (\"I am\"). Kirjakieli is still more or less what you will hear on the news, what is taught in school, used in professional white-collar contexts and easiest for others to understand. Puhekieli is used in most informal contexts, but with a foreigner, most people will use more kirjakieli-like language. There are dialects, but most people talk to strangers with only a slight accent and a few differing words (some personal pronouns have the most obvious differences: \"I\", minä becomes mä, mää or mie).",
+   "Finnish does have the T-V distinction between informal and formal address, but the informal forms are commonly used even with strangers. If you get to know somebody as a tourist, you can assume you are on informal first-name terms. Formal forms are the norm in formal settings and they also see occasional use in everyday speech (mainly depending on the speaker), but nobody will get offended by your, as non-proficient, using informal forms exclusively.",
+   "The good news is that examples like those two see use only for scaring foreigners; even in formal written Finnish, only a few suffixes are used at a time (the former would be said meidänkin taloissammekohan, adding the pronoun to relieve the noun from some complexity). Still, something like menisinköhän (\"go-would-I-question-doubting\"; thinking aloud: \"I'd perhaps go, what'd you think\") is not too uncommon in everyday speech. It is possible to \"speak like Tarzan\" (without inflecting anything) in subject-verb-object order like English and still be more or less understood. Minä mennä kauppa, minä nopea ostaa leipä (I go shop, I quick buy bread) will get you a zero in Finnish class, but it gets the message across."
+  ],
+  "phrases": [
+   {
+    "en": "AUKI, AVOINNA",
+    "t": "Open",
+    "pron": null,
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "KIINNI, SULJETTU",
+    "t": "Closed",
+    "pron": null,
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "SISÄÄN",
+    "t": "Entrance",
+    "pron": null,
+    "note": "KÄYNTI",
+    "section": "Phrase list"
+   },
+   {
+    "en": "ULOS",
+    "t": "Exit",
+    "pron": null,
+    "note": "KÄYNTI",
+    "section": "Phrase list"
+   },
+   {
+    "en": "TYÖNNÄ",
+    "t": "Push",
+    "pron": null,
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "VEDÄ",
+    "t": "Pull",
+    "pron": null,
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "WC",
+    "t": "Toilet",
+    "pron": null,
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "MIEHET or M",
+    "t": "Men",
+    "pron": null,
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "NAISET or N",
+    "t": "Women",
+    "pron": null,
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "KIELLETTY",
+    "t": "Forbidden",
+    "pron": null,
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "SEIS",
+    "t": "Stop",
+    "pron": null,
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "Good day",
+    "t": "(Hyvää) päivää",
+    "pron": "HUU-va PIGH-va",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello",
+    "t": "Moi, Hei, Terve",
+    "pron": "moy / hay / TEH-r-veh",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "Mitä kuuluu? (NOTE: this is not used merely as a conversational phrase as in English. You may say it when meeting an acquaintance; expect a longer story in response. Saying it to a stranger is strange, unless there is suitable context.)",
+    "pron": "MEE-ta KOO-loo?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Fine, thank you.",
+    "t": "Kiitos, hyvää.",
+    "pron": "KEE-toss, HUU-va",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "Mikä sinun nimesi on?",
+    "pron": "MEE-ka SEE-noon NEE-mess-ee on?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "My name is ______.",
+    "t": "Nimeni on ______.",
+    "pron": "NEE-men-ee on _____ .",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Nice to meet you.",
+    "t": "Hauska tavata.",
+    "pron": "HOWSS-kah TAH-vah-tah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please.",
+    "t": "No direct equivalent, see the infobox.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you.",
+    "t": "Kiitos.",
+    "pron": "KEE-toss",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "You're welcome.",
+    "t": "Ole hyvä; Ei kestä.",
+    "pron": "OL-eh HUU-va / ay KESS-ta",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes",
+    "t": "Kyllä, Joo",
+    "pron": "KUUL-la / yaw",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No.",
+    "t": "Ei.",
+    "pron": "ay",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Anteeksi",
+    "pron": "AHN-tek-see",
+    "note": "getting attention",
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Anteeksi",
+    "pron": "AHN-tek-see",
+    "note": "begging pardon",
+    "section": "Basics"
+   },
+   {
+    "en": "I'm sorry.",
+    "t": "Anteeksi",
+    "pron": "AHN-tek-see",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "Näkemiin.",
+    "pron": "NAK-em-een.",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "Hei hei, Moi moi",
+    "pron": "hay hay / moy moy",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "I can't speak Finnish",
+    "t": "En puhu suomea.",
+    "pron": "en POO-hoo SOO-aw-meh-ah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak English?",
+    "t": "Puhutko englantia?",
+    "pron": "POO-hoot-kaw ENG-lahn-tee-ah?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Is there someone here who speaks English?",
+    "t": "Puhuuko kukaan täällä englantia?",
+    "pron": "POO-hoo-kaw KOO-kahn TAL-la ENG-lahn-tee-ah?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Help!",
+    "t": "Apua!",
+    "pron": "AH-poo-ah!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Look out!",
+    "t": "Varo!",
+    "pron": "VAH-raw!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning.",
+    "t": "(Hyvää) huomenta.",
+    "pron": "HUU-va HOO-aw-men-tah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good evening.",
+    "t": "(Hyvää) iltaa.",
+    "pron": "HUU-va EEL-tah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night.",
+    "t": "Hyvää yötä.",
+    "pron": "HUU-va UU-eu-ta",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night",
+    "t": "Hyvää yötä.",
+    "pron": "HUU-va UU-eu-ta",
+    "note": "to sleep",
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand.",
+    "t": "En ymmärrä",
+    "pron": "en UUM-ma-r-ra",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where is the toilet?",
+    "t": "Missä on vessa? – see Finland#Toilets for how to recognise them",
+    "pron": "MEESS-sa on VESS-sah?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "(minä) olen",
+    "t": "\"I am\"",
+    "pron": null,
+    "note": null,
+    "section": "Common verbs"
+   },
+   {
+    "en": "(sinä) olet",
+    "t": "\"you (sg.) are\"",
+    "pron": null,
+    "note": null,
+    "section": "Common verbs"
+   },
+   {
+    "en": "hän on",
+    "t": "\"he/she is\"",
+    "pron": null,
+    "note": null,
+    "section": "Common verbs"
+   },
+   {
+    "en": "(me) olemme",
+    "t": "\"we are\"",
+    "pron": null,
+    "note": null,
+    "section": "Common verbs"
+   },
+   {
+    "en": "(te) olette",
+    "t": "\"you all are\"",
+    "pron": null,
+    "note": null,
+    "section": "Common verbs"
+   },
+   {
+    "en": "he ovat",
+    "t": "\"they are\"",
+    "pron": null,
+    "note": null,
+    "section": "Common verbs"
+   },
+   {
+    "en": "(minä) en juo",
+    "t": "\"I don't drink\"",
+    "pron": null,
+    "note": null,
+    "section": "Common verbs"
+   },
+   {
+    "en": "(sinä) et juo",
+    "t": "\"you (sg.) don't drink\"",
+    "pron": null,
+    "note": null,
+    "section": "Common verbs"
+   },
+   {
+    "en": "hän ei juo",
+    "t": "\"he/she doesn't drink\"",
+    "pron": null,
+    "note": null,
+    "section": "Common verbs"
+   },
+   {
+    "en": "(me) emme juo",
+    "t": "\"we don't drink\"",
+    "pron": null,
+    "note": null,
+    "section": "Common verbs"
+   },
+   {
+    "en": "(te) ette juo",
+    "t": "\"you all don't drink\"",
+    "pron": null,
+    "note": null,
+    "section": "Common verbs"
+   },
+   {
+    "en": "he eivät juo",
+    "t": "\"they don't drink\".",
+    "pron": null,
+    "note": null,
+    "section": "Common verbs"
+   },
+   {
+    "en": "ei juoda",
+    "t": "\"let's not drink\"",
+    "pron": null,
+    "note": null,
+    "section": "Common verbs"
+   },
+   {
+    "en": "no, don't",
+    "t": "ei (ay), älä (AL-a); \"I don't…\" is simply en …, see the infobox; for \"don't…!\", use älä …! for singular, älkää …! (AL-ka) for the plural",
+    "pron": null,
+    "note": null,
+    "section": "Common verbs"
+   },
+   {
+    "en": "can",
+    "t": "voida, voi (voy)",
+    "pron": null,
+    "note": null,
+    "section": "Common verbs"
+   },
+   {
+    "en": "can?",
+    "t": "voiko? (VOY-kaw?) – the -n comes before the -ko (see above), so \"can I?\" is voinko?, \"can you?\" is voitko?; \"Can you drive?\" is Voitko ajaa?",
+    "pron": null,
+    "note": null,
+    "section": "Common verbs"
+   },
+   {
+    "en": "buy",
+    "t": "ostaa, osta (OSS-tah)",
+    "pron": null,
+    "note": null,
+    "section": "Common verbs"
+   },
+   {
+    "en": "come",
+    "t": "tulla, tule (TOO-leh)",
+    "pron": null,
+    "note": null,
+    "section": "Common verbs"
+   },
+   {
+    "en": "drive",
+    "t": "ajaa, aja (AH-yah)",
+    "pron": null,
+    "note": null,
+    "section": "Common verbs"
+   },
+   {
+    "en": "eat",
+    "t": "syödä, syö (SUU-eu) – tricky one to pronounce",
+    "pron": null,
+    "note": null,
+    "section": "Common verbs"
+   },
+   {
+    "en": "go",
+    "t": "mennä, mene (MEN-eh)",
+    "pron": null,
+    "note": null,
+    "section": "Common verbs"
+   },
+   {
+    "en": "get",
+    "t": "saa (sah) – as always, the doubled vowel is longer",
+    "pron": null,
+    "note": "receive",
+    "section": "Common verbs"
+   },
+   {
+    "en": "give",
+    "t": "antaa, anna (AHN-nah)",
+    "pron": null,
+    "note": null,
+    "section": "Common verbs"
+   },
+   {
+    "en": "keep",
+    "t": "pitää, pidä + noun (PEE-da) – \"I keep\" adds an ending: pidän + noun-n as in pidä vaihtoraha / pidän vaihtorahan / pidämme vaihtorahan (keep the change / I keep the change / we keep the change)",
+    "pron": null,
+    "note": null,
+    "section": "Common verbs"
+   },
+   {
+    "en": "like",
+    "t": "pitää, pidä + noun-sta/stä (see infobox \"The harmony of vowels\" above) – \"I like you/him\" is pidän sinusta/hänestä, \"I like fish\" is pidän kalasta",
+    "pron": null,
+    "note": null,
+    "section": "Common verbs"
+   },
+   {
+    "en": "put/place/set",
+    "t": "laittaa, laita (LIGH-tah)",
+    "pron": null,
+    "note": null,
+    "section": "Common verbs"
+   },
+   {
+    "en": "say",
+    "t": "sanoa, sano (SAH-naw)",
+    "pron": null,
+    "note": null,
+    "section": "Common verbs"
+   },
+   {
+    "en": "sell",
+    "t": "myydä, myy (muu)",
+    "pron": null,
+    "note": null,
+    "section": "Common verbs"
+   },
+   {
+    "en": "take",
+    "t": "ottaa, ota (OT-ah)",
+    "pron": null,
+    "note": null,
+    "section": "Common verbs"
+   },
+   {
+    "en": "walk",
+    "t": "kävellä, kävele (KAV-el-eh)",
+    "pron": null,
+    "note": null,
+    "section": "Common verbs"
+   },
+   {
+    "en": "Leave me alone!",
+    "t": "Anna minun olla (rauhassa)!",
+    "pron": "AHN-nah MEE-noon OL-lah (ROW-hahss-sah)",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Don't touch!",
+    "t": "Älä koske!",
+    "pron": "AL-a KOSS-keh!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Let go!",
+    "t": "Päästä IRTI!",
+    "pron": "PASS-ta EE-r-tee",
+    "note": "if grabbed",
+    "section": "Problems"
+   },
+   {
+    "en": "I will call the police.",
+    "t": "Kutsun poliisin.",
+    "pron": "KOOT-soon POL-ee-seen",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Police!",
+    "t": "Poliisi!",
+    "pron": "POL-ee-see!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Stop! Thief!",
+    "t": "Pysähdy! Varas!",
+    "pron": "PUU-sa-h-duu! VAH-rahs!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need (your; sg./pl.) help.",
+    "t": "Tarvitsen apua(si/nne).",
+    "pron": "TAH-r-veet-sen AH-poo-ah(-see/neh)",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "It's an emergency.",
+    "t": "Nyt on hätätilanne.",
+    "pron": "nuut on HAt-a-tee-lah-nne",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm lost.",
+    "t": "Olen eksynyt.",
+    "pron": "OL-en EK-suu-nuut",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my bag.",
+    "t": "Laukkuni katosi.",
+    "pron": "LOWK-koo-nee KAH-toss-ee",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my wallet.",
+    "t": "Lompakkoni katosi.",
+    "pron": "LOM-pahk-kon-ee KAH-toss-ee",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm sick / I've fallen ill",
+    "t": "Olen kipeä / sairastunut.",
+    "pron": "OL-en KEE-peh-a",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I've been injured.",
+    "t": "Olen loukkaantunut.",
+    "pron": "OL-en LOHK-kahn-too-noot",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need a doctor.",
+    "t": "Tarvitsen lääkärin.",
+    "pron": "TAH-r-veet-sen LAK-a-reen",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Can I use your phone?",
+    "t": "Saanko käyttää puhelintasi?",
+    "pron": "SAHN-kaw KOWT-ta POO-hel-een-tah-see",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "1",
+    "t": "yks-",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2",
+    "t": "kaks-",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "3",
+    "t": "kol-",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "4",
+    "t": "nel-",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "5",
+    "t": "viis-",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "6",
+    "t": "kuus-",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "7",
+    "t": "seit-",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "8",
+    "t": "kaheks-",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "9",
+    "t": "yheks-",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10",
+    "t": "-kyt",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1",
+    "t": "yksi",
+    "pron": "UUK-see",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2",
+    "t": "kaksi",
+    "pron": "KAHK-see",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "3",
+    "t": "kolme",
+    "pron": "KOL-meh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "4",
+    "t": "neljä",
+    "pron": "NEL-ya",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "5",
+    "t": "viisi",
+    "pron": "VEE-see",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "6",
+    "t": "kuusi",
+    "pron": "KOO-see",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "7",
+    "t": "seitsemän",
+    "pron": "SAYT-seh-man",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "8",
+    "t": "kahdeksan",
+    "pron": "KAH-h-dek-sahn",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "9",
+    "t": "yhdeksän",
+    "pron": "UU-h-dek-san",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10",
+    "t": "kymmenen",
+    "pron": "KUUM-men-en",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "11",
+    "t": "yksitoista",
+    "pron": "UUK-see-toy-stah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "12",
+    "t": "kaksitoista",
+    "pron": "KAHK-see-toy-stah...",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1X",
+    "t": "X-toista (NOTE: The \"teens\" inflect the \"X\" part before \"-toista\", so e.g. \"of 12\" is \"kahdentoista\")",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "20",
+    "t": "kaksikymmentä",
+    "pron": "KAHK-see-KUUM-men-ta",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "21",
+    "t": "kaksikymmentäyksi",
+    "pron": "KAHK-see-KUUM-men-ta-UUK-see",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2X",
+    "t": "kaksikymmentä-X",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "30",
+    "t": "kolmekymmentä",
+    "pron": "KOL-meh-KUUM-men-ta",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "XY",
+    "t": "X-kymmentä-Y",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100",
+    "t": "sata",
+    "pron": "SAH-tah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "200",
+    "t": "kaksisataa",
+    "pron": "KAHK-see-SAH-tah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "300",
+    "t": "kolmesataa",
+    "pron": "KOL-mess-AH-tah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1000",
+    "t": "tuhat",
+    "pron": "TOO-haht",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2000",
+    "t": "kaksituhatta",
+    "pron": "KAHK-see-TOO-haht-tah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000",
+    "t": "miljoona",
+    "pron": "MEEL-yaw-nah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000,000",
+    "t": "miljardi",
+    "pron": "MEEL-yah-r-dee",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000,000,000",
+    "t": "biljoona – note the use of the long scale: triljoona is 1,000,000,000,000,000,000 (although sloppy translations from English sources may not get this right)",
+    "pron": "BEEL-yaw-nah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "number _____",
+    "t": "numero _____",
+    "pron": "NOO-meh-raw _____",
+    "note": "train, bus, etc.",
+    "section": "Numbers"
+   },
+   {
+    "en": "half",
+    "t": "puoli",
+    "pron": "POO-ol-ee",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "less",
+    "t": "vähemmän",
+    "pron": "VA-hem-man",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "more",
+    "t": "enemmän",
+    "pron": "EN-em-man",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "one million",
+    "t": "1.000.000",
+    "pron": null,
+    "note": null,
+    "section": "Decimal fractions"
+   },
+   {
+    "en": "one euro",
+    "t": "(yksi) euro, 1€ or 1,– (you will never encounter the version with the currency symbol before the amount)",
+    "pron": null,
+    "note": null,
+    "section": "Decimal fractions"
+   },
+   {
+    "en": "5.45",
+    "t": "5,45, viisi pilkku neljäkymmentäviisi (just add the comma, pilkku, Peel-kkoo, between the parts)",
+    "pron": null,
+    "note": null,
+    "section": "Decimal fractions"
+   },
+   {
+    "en": "one euro twenty cents",
+    "t": "euro kaksikymmentä (no need for redundancies, here the \"one\" and the decimal separator are implied), yksi euro kaksikymmentä senttiä or 1,20 €",
+    "pron": null,
+    "note": null,
+    "section": "Decimal fractions"
+   },
+   {
+    "en": "two euro twenty cent",
+    "t": "kaksi (euroa) kaksikymmentä (senttiä)",
+    "pron": null,
+    "note": null,
+    "section": "Decimal fractions"
+   },
+   {
+    "en": "€120",
+    "t": "satakaksikymmentä (euroa)",
+    "pron": null,
+    "note": null,
+    "section": "Decimal fractions"
+   },
+   {
+    "en": "€100.20",
+    "t": "sata (euroa) ja kaksikymmentä (senttiä) (an \"and\" added for clarity) or sata euroa kaksikymmentä (senttiä) (with the unit, no clarifying \"and\" is needed)",
+    "pron": null,
+    "note": null,
+    "section": "Decimal fractions"
+   },
+   {
+    "en": "now",
+    "t": "nyt",
+    "pron": "nuut",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "later",
+    "t": "myöhemmin",
+    "pron": "MUU-eu-hem-meen",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "before",
+    "t": "ennen",
+    "pron": "EN-nen",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "morning",
+    "t": "aamu",
+    "pron": "AH-moo",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "afternoon",
+    "t": "iltapäivä",
+    "pron": "EEL-tah-pigh-va",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "evening",
+    "t": "ilta",
+    "pron": "EEL-tah",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "night",
+    "t": "yö",
+    "pron": "UU-eu",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "one o'clock AM",
+    "t": "kello yksi (yöllä)",
+    "pron": "KEL-law UUK-see UU-eul-la",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "seven o'clock AM",
+    "t": "kello seitsemän (aamulla)",
+    "pron": "KEL-law SAYT-sem-an AH-mool-lah",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "noon",
+    "t": "kello kaksitoista or keskipäivä",
+    "pron": "KESS-kee-pigh-va",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "one o'clock PM",
+    "t": "kello yksi or kolmetoista (KEL-law UUK-see or KOL-met-oy-stah)",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock PM",
+    "t": "kello kaksi or neljätoista (KEL-law KAHK-see or NEL-ya-toy-stah)",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "midnight",
+    "t": "keskiyö",
+    "pron": "KESS-kee-uu-eu",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "at one o'clock PM",
+    "t": "kello yksi (päivällä) or yhdeltä or",
+    "pron": "KEL-low UUK-see PIGH-val-la / UU-H-del-ta",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "at two o'clock",
+    "t": "kello kaksi or kahdelta or",
+    "pron": "KEL-law KAHK-see PIGH-val-la / KAH-h-del-tah",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "at noon",
+    "t": "kello kaksitoista, keskipäivällä or kahdeltatoista (KEL-law KAHK-see-toy-stah, KESS-kee-pigh-val-la or KAH-h-del-tah-toy-stah)",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "twenty past",
+    "t": "kaksikymmentä yli (yksi/yhden) (KAHK-see-kuum-men-ta UU-lee UUK-see/UU-h-den)",
+    "pron": null,
+    "note": "one",
+    "section": "Clock time"
+   },
+   {
+    "en": "five to",
+    "t": "viisi vaille (kaksi) (VEE-see VIGHL-leh KAHK-see)",
+    "pron": null,
+    "note": "two",
+    "section": "Clock time"
+   },
+   {
+    "en": "a quarter to",
+    "t": "varttia vaille (kolme) (VAH-rt-tee-ah VIGHL-leh KOL-meh)",
+    "pron": null,
+    "note": "three",
+    "section": "Clock time"
+   },
+   {
+    "en": "a quarter past",
+    "t": "vartin yli (neljä) (VAH-r-teen UU-lee NEL-ya)",
+    "pron": null,
+    "note": "four",
+    "section": "Clock time"
+   },
+   {
+    "en": "half past",
+    "t": "puoli (kaksi) – sic! think half to, not half past (POO-ol-ee KAHK-see)",
+    "pron": null,
+    "note": "one",
+    "section": "Clock time"
+   },
+   {
+    "en": "_____ minute",
+    "t": "_____ minuutti(a)",
+    "pron": "MEE-noot-tee[-ah]",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ hour",
+    "t": "_____ tunti(a)",
+    "pron": "TOON-tee[-ah]",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ day",
+    "t": "_____ päivä(ä)",
+    "pron": "PIGH-va",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ week",
+    "t": "_____ viikko(a)",
+    "pron": "VEEK-kaw[-ah]",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ month",
+    "t": "_____ kuukausi / kuukautta",
+    "pron": "KOO-kow-see / KOO-kowt-tah",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ year",
+    "t": "_____ vuosi / vuotta",
+    "pron": "VOO-oss-ee / VOO-ot-tah",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "today",
+    "t": "tänään",
+    "pron": "TAN-an",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "day before yesterday",
+    "t": "toissapäivänä",
+    "pron": "TOYSS-sah-pigh-van-a",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "yesterday",
+    "t": "eilen",
+    "pron": "AY-len",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "tomorrow",
+    "t": "huomenna",
+    "pron": "HOO-om-en-nah",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "day after tomorrow",
+    "t": "ylihuomenna",
+    "pron": "UU-lee-hoo-om-en-nah",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "this week",
+    "t": "tällä viikolla",
+    "pron": "TAL-la VEE-kol-lah",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "last week",
+    "t": "viime viikolla",
+    "pron": "VEE-meh VEE-kol-lah",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "next week",
+    "t": "ensi viikolla",
+    "pron": "EN-see VEE-kol-lah",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Sunday",
+    "t": "sunnuntai",
+    "pron": "SOON-noon-tigh",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Monday",
+    "t": "maanantai",
+    "pron": "MAH-nahn-tigh",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Tuesday",
+    "t": "tiistai",
+    "pron": "TEE-stigh",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Wednesday",
+    "t": "keskiviikko",
+    "pron": "KESS-kee-veek-kaw",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Thursday",
+    "t": "torstai",
+    "pron": "TAW-r-stigh",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Friday",
+    "t": "perjantai",
+    "pron": "PEH-r-yahn-tigh",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Saturday",
+    "t": "lauantai",
+    "pron": "LOW-ahn-tigh",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "January",
+    "t": "tammikuu",
+    "pron": "TAHM-mee-koo",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "February",
+    "t": "helmikuu",
+    "pron": "HEL-mee-koo",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "March",
+    "t": "maaliskuu",
+    "pron": "MAH-lee-skoo",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "April",
+    "t": "huhtikuu",
+    "pron": "HOO-h-tee-koo",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "May",
+    "t": "toukokuu",
+    "pron": "TOH-kok-oo",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "June",
+    "t": "kesäkuu",
+    "pron": "KESS-ak-oo",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "July",
+    "t": "heinäkuu",
+    "pron": "HAY-nak-oo",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "August",
+    "t": "elokuu",
+    "pron": "EL-ok-oo",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "September",
+    "t": "syyskuu",
+    "pron": "SUU-skoo",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "October",
+    "t": "lokakuu",
+    "pron": "LOK-ah-koo",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "November",
+    "t": "marraskuu",
+    "pron": "MAH-r-rah-skoo",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "December",
+    "t": "joulukuu",
+    "pron": "YOH-loo-koo",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "black",
+    "t": "musta",
+    "pron": "MOO-stah",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "white",
+    "t": "valkoinen",
+    "pron": "VAHL-koy-nen",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "grey",
+    "t": "harmaa",
+    "pron": "HAH-r-mah",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "red",
+    "t": "punainen",
+    "pron": "POO-nigh-nen",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "blue",
+    "t": "sininen",
+    "pron": "SEE-nee-nen",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "blue-green",
+    "t": "turkoosi",
+    "pron": "TOO-r-kaw-see",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "yellow",
+    "t": "keltainen",
+    "pron": "KEL-tigh-nen",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "green",
+    "t": "vihreä",
+    "pron": "VEE-h-reh-a",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "orange",
+    "t": "oranssi (aw-rahnss-see)",
+    "pron": null,
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "purple",
+    "t": "violetti",
+    "pron": "VEE-ol-et-tee",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "brown",
+    "t": "ruskea",
+    "pron": "ROOS-keh-ah",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "pink",
+    "t": "pinkki",
+    "pron": "PEENK-kee",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "How much is a ticket to _____?",
+    "t": "Paljonko maksaa lippu _____in?",
+    "pron": "PAHL-yonk-aw MAHK-sah LEEP-poo _____?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "One ticket to _____, please.",
+    "t": "Yksi lippu _____in, kiitos.",
+    "pron": "UUK-see LEEP-poo ____, KEE-toss",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where does this train/bus go?",
+    "t": "Minne tämä juna/bussi menee?",
+    "pron": "MEEN-neh TAM-a YOO-nah/BOOSS-see MEH-neh?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where is the train/bus to _____?",
+    "t": "Missä on _____n juna/bussi?",
+    "pron": "MEES-sa on _____n YOO-nah/BOOSS-see?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Does this train/bus stop in _____?",
+    "t": "Pysähtyykö tämä juna/bussi _____ssa?",
+    "pron": "PUU-sa-h-tuu-keu TAM-a YOO-nah/BOOSS-see _____ssah?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "When does the train/bus for _____ leave?",
+    "t": "Milloin _____n juna/bussi lähtee?",
+    "pron": "MEEL-loyn ____n YOO-nah/BOOSS-see LA-h-teh?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "When will this train/bus arrive in _____?",
+    "t": "Milloin tämä juna/bussi saapuu _____in?",
+    "pron": "MEEL-loyn TAM-a YOO-nah/BOOSS-see SAH-poo ____?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "How do I get to _____?",
+    "t": "Miten pääsen _____in?",
+    "pron": "MEE-ten PASS-en ____?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the train station?",
+    "t": "...juna-asemalle?",
+    "pron": "...YOO-nah-ah-sem-ahl-leh?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the bus station?",
+    "t": "...bussiasemalle?",
+    "pron": "...BOOSS-see-ah-sem-ahl-leh?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the airport?",
+    "t": "...lentokentälle?",
+    "pron": "...LEN-tok-en-tal-leh?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...downtown?",
+    "t": "...keskustaan?",
+    "pron": "...KESS-koo-stahn?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the youth hostel?",
+    "t": "...retkeilymajaan?",
+    "pron": "...RET-kay-luu-mah-yahn?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the _____ hotel?",
+    "t": "... _____-hotelliin?",
+    "pron": "...HOT-el-leen?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the American/ Canadian/ Australian/ British consulate?",
+    "t": "...Yhdysvaltojen/ Kanadan/ Australian/ Britannian konsulaattiin?",
+    "pron": "...UU-h-duuss-vahl-toy-en/KAH-nah-dahn/OW-strah-lee-ahn/BREE-tahn-nee-ahn KON-soo-laht-teen?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Where are there a lot of...",
+    "t": "Missä on paljon...",
+    "pron": "MEES-sa on PAHL-yon...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...hotels?",
+    "t": "...hotelleja?",
+    "pron": "...HOT-el-leh-yah?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...restaurants?",
+    "t": "...ravintoloita?",
+    "pron": "...RAH-veen-tol-oy-tah?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...bars?",
+    "t": "...baareja?",
+    "pron": "...BAH-reh-yah?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...sites to see?",
+    "t": "...nähtävyyksiä?",
+    "pron": "...NA-h-tav-uuk-see-a?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Can you show me on the map?",
+    "t": "Voitko näyttää kartalla?",
+    "pron": "VOYT-kaw NOWT-ta KAH-r-tahl-lah?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "street",
+    "t": "katu",
+    "pron": "KAH-too",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn left.",
+    "t": "Käänny vasemmalle.",
+    "pron": "KAN-nuu VAH-sem-mahl-leh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn right.",
+    "t": "Käänny oikealle.",
+    "pron": "KAN-nuu OY-keh-ahl-leh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "left",
+    "t": "vasen",
+    "pron": "VAH-sen",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "right",
+    "t": "oikea",
+    "pron": "OY-keh-ah",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "straight ahead",
+    "t": "eteenpäin",
+    "pron": "ET-en-pighn",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "towards the _____",
+    "t": "kohti _____",
+    "pron": "KAW-h-tee ____",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "past the _____",
+    "t": "_____n ohi",
+    "pron": "____n AW-hee",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "before the _____",
+    "t": "ennen _____",
+    "pron": "EN-nen ____",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "in front of the _____",
+    "t": "_____n edessä",
+    "pron": "ED-ess-sa",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "behind the _____",
+    "t": "_____n takana",
+    "pron": "TAH-kah-nah",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Watch for the _____.",
+    "t": "Varo _____.",
+    "pron": "VAH-raw ____",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "inside",
+    "t": "_____n sisällä",
+    "pron": "SEE-sal-la",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "outside",
+    "t": "_____n ulkopuolella",
+    "pron": "OOL-kop-oo-ol-el-lah",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "intersection",
+    "t": "risteys",
+    "pron": "REE-steh-uus",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "north",
+    "t": "pohjoinen",
+    "pron": "PAW-h-yoy-nen",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "south",
+    "t": "etelä (ET-el-a)",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "east",
+    "t": "itä",
+    "pron": "EE-ta",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "west",
+    "t": "länsi",
+    "pron": "LAN-see",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "uphill",
+    "t": "ylämäki",
+    "pron": "UU-lam-ak-ee",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "downhill",
+    "t": "alamäki",
+    "pron": "AH-lah-mak-ee",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Taxi!",
+    "t": "Taksi!",
+    "pron": "TAHK-see!",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me to _____, please.",
+    "t": "_____, kiitos.",
+    "pron": "____, KEE-toss",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "How much does it cost to get to _____?",
+    "t": "Paljonko maksaa mennä _____in?",
+    "pron": "PAHL-yonk-aw MAHK-sah MEN-na ____?",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "(Take me) there, please.",
+    "t": "Sinne, kiitos.",
+    "pron": "SEEN-neh, KEE-toss",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "America",
+    "t": "Amerikka",
+    "pron": "AH-meh-reek-kah",
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "Canada",
+    "t": "Kanada",
+    "pron": "KAH-nah-dah",
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "Denmark",
+    "t": "Tanska",
+    "pron": "TAHN-skah",
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "Estonia",
+    "t": "Viro or Eesti",
+    "pron": "VEE-raw / EH-stee",
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "Finland",
+    "t": "Suomi",
+    "pron": "SOO-om-ee",
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "France",
+    "t": "Ranska",
+    "pron": "RAHN-skah",
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "Germany",
+    "t": "Saksa",
+    "pron": "SAHK-sah",
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "Greece",
+    "t": "Kreikka",
+    "pron": "KRAYK-kah",
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "Japan",
+    "t": "Japani",
+    "pron": "YAH-pah-nee",
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "Norway",
+    "t": "Norja",
+    "pron": "NAW-r-yah",
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "Poland",
+    "t": "Puola",
+    "pron": "POO-ol-ah",
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "Russia",
+    "t": "Venäjä",
+    "pron": "VEN-a-ya",
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "Spain",
+    "t": "Espanja",
+    "pron": "ESS-pahn-yah",
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "Sweden",
+    "t": "Ruotsi",
+    "pron": "ROO-ot-see",
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "USA",
+    "t": "USA",
+    "pron": "OO-ess-ah",
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "Copenhagen",
+    "t": "Kööpenhamina",
+    "pron": "KEU-pen-hah-mee-nah",
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "London",
+    "t": "Lontoo",
+    "pron": "LON-taw",
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "Moscow",
+    "t": "Moskova",
+    "pron": "MOSS-kov-ah",
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "Paris",
+    "t": "Pariisi",
+    "pron": "PAH-ree-see",
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "Saint Petersburg",
+    "t": "Pietari",
+    "pron": "PEE-et-ah-ree",
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "Stockholm",
+    "t": "Tukholma",
+    "pron": "TOOK-hol-mah",
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "Do you have any rooms available?",
+    "t": "Onko teillä vapaita huoneita?",
+    "pron": "ONK-aw TAYL-la vah-pigh-tah hoo-on-ay-tah?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "How much is a room for one person/two people?",
+    "t": "Mitä maksaa huone yhdelle/kahdelle (hengelle)?",
+    "pron": "MEE-ta mahk-sah hoo-on-eh uu-h-del-leh/kah-h-del-leh heng-ngel-leh",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Does the room have...",
+    "t": "Onko huoneessa...",
+    "pron": "ONK-aw HOO-on-ess-sah...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bedsheets?",
+    "t": "...lakanat?",
+    "pron": "LAH-kah-naht",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a bathroom?",
+    "t": "...kylpyhuone?",
+    "pron": "KUUL-puu-hoo-on-eh",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a telephone?",
+    "t": "...puhelin?",
+    "pron": "POO-hel-een",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a TV?",
+    "t": "...televisio?",
+    "pron": "TEH-leh-vee-see-aw",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "May I see the room first?",
+    "t": "Voinko nähdä huoneen ensin?",
+    "pron": "VOYNK-aw NA-h-da HOO-on-en EN-seen?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have anything quieter?",
+    "t": "Onko teillä mitään hiljaisempaa?",
+    "pron": "ONK-aw TAYL-la ME-tan HEEL-yigh-sem-pah?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bigger?",
+    "t": "...isompaa?",
+    "pron": "EE-som-pah?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cleaner?",
+    "t": "...puhtaampaa?",
+    "pron": "POO-h-tahm-pah",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cheaper?",
+    "t": "...halvempaa?",
+    "pron": "HAHL-vem-pah",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "(Hyvä,) Otan sen.",
+    "pron": "HUU-va, OT-ahn SEN",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I will stay for _____ night(s).",
+    "t": "Yövyn _____ yötä.",
+    "pron": "UU-eu-vuun _____ UU-eu-ta",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you suggest another hotel?",
+    "t": "Voitteko ehdottaa toista hotellia?",
+    "pron": "VOYT-tek-aw EH-h-dot-tah TOY-stah HOT-el-lee-ah?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have a safe?",
+    "t": "Onko teillä turvasäilöä?",
+    "pron": "OHK-aw TAYL-la TOO-r-vah-sigh-leu-a?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...lockers?",
+    "t": "...turvalokeroita?",
+    "pron": "TOO-r-vah-lok-eh-roy-tah?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Is breakfast/supper included?",
+    "t": "Kuuluuko aamiainen/illallinen hintaan?",
+    "pron": "KOO-loo-kaw AH-mee-igh-nen/EEl-lahl-lee-nen HEEN-tahn?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "What time is breakfast/supper?",
+    "t": "Mihin aikaan on aamiainen/illallinen?",
+    "pron": "MEE-heen IGH-kahn on AH-mee-igh-nen/EEl-lahl-lee-nen",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Please clean my room.",
+    "t": "Olkaa hyvä ja siivotkaa huoneeni.",
+    "pron": "OL-kah HUU-va yah SEE-vot-kah HOO-on-en-ee",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you wake me at _____?",
+    "t": "Voitteko herättää minut kello _____?",
+    "pron": "VOYT-tek-aw HEH-rat-ta MEE-noot KEL-law ______?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I want to check out.",
+    "t": "Haluaisin kirjautua ulos.",
+    "pron": "HAH-loo-igh-seen KEER-yow-too-ah OO-loss",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "ege",
+    "t": "euro, one euro",
+    "pron": null,
+    "note": "EH-geh",
+    "section": "Money"
+   },
+   {
+    "en": "femma",
+    "t": "five",
+    "pron": null,
+    "note": "FEM-mah",
+    "section": "Money"
+   },
+   {
+    "en": "kymppi, kybä",
+    "t": "ten",
+    "pron": null,
+    "note": "KUUMP-pee, KUU-ba",
+    "section": "Money"
+   },
+   {
+    "en": "huntti, satku",
+    "t": "hundred",
+    "pron": null,
+    "note": "HOONT-tee, SAHT-koo",
+    "section": "Money"
+   },
+   {
+    "en": "tonni",
+    "t": "thousand",
+    "pron": null,
+    "note": "TON-nee",
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept American/ Australian/ Canadian dollars?",
+    "t": "Voinko maksaa Amerikan/ Australian/ Kanadan dollareilla? (VOYNK-aw MAHK-sah AH-meh-ree-kahn/OW-strah-lee-ahn/KAH-nah-dahn DOL-lah-rayl-lah?)",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept British pounds?",
+    "t": "Voinko maksaa Britannian punnilla? (VOYNK-aw MAHK-sah BREE-tahn-nee-ahn POON-neel-lah?) / Finland's currency is the euro, one of the world's major currencies, which can be exchanged everywhere in the world. Hence Australian or Canadian dollars are about as accepted as Malawian kwacha – in other words, shopkeepers would probably think you're joking. US dollars, Swedish kronor and Russian roubles might be accepted at some souvenir shops and hotels but don't count on that. In practice, if you do not have euros at hand, pay by card.",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept credit cards?",
+    "t": "Voinko maksaa luottokortilla?",
+    "pron": "VOYNk-aw MAHK-sah LOO-ot-tok-aw-r-teel-la?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change money for me?",
+    "t": "Voiko teillä vaihtaa rahaa?",
+    "pron": "VOY-kaw TAYL-la VIGH-h-tah RAH-hah?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get money changed?",
+    "t": "Missä voin vaihtaa rahaa?",
+    "pron": "MEESS-sa voyn VIGH-h-tah RAH-hah?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change a traveler's check for me?",
+    "t": "Voiko teillä vaihtaa matkašekkejä/matkashekkejä?",
+    "pron": "VOY-kaw TAYL-la VIGH-h-tah MAHT-kah-shek-kay-a?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get a traveler's check changed?",
+    "t": "Missä voin vaihtaa matkašekkejä/matkashekkejä?",
+    "pron": "MEESS-sa voyn VIGH-h-tah MAHT-kah-shek-kay-a?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "What is the exchange rate?",
+    "t": "Mikä on vaihtokurssi?",
+    "pron": "MEE-ka on VIGH-h-tok-oo-rss-see",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where is an automatic teller machine (ATM)?",
+    "t": "Missä on (pankki/raha)-automaatti? / Most Finnish ATMs are orange-coloured with the label \"Otto\" or \"Nosto\".",
+    "pron": "MEESS-sa on PAHNK-kee/RAH-hah-OW-tom-aht-tee",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "A table for one person/two people, please.",
+    "t": "Pöytä yhdelle/kahdelle kiitos.",
+    "pron": "PEU-uu-ta UU-h-del-leh/KAH-h-del-le KEE-toss",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look at the menu, please?",
+    "t": "Saisinko ruokalistan?",
+    "pron": "SIGH-seenk-aw ROO-ok-ah-lee-stahn?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look in the kitchen?",
+    "t": "Voinko nähdä keittiön?",
+    "pron": "VOYNK-aw NA-h-da KAYT-tee-eun",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a local specialty?",
+    "t": "Onko teillä paikallisia erikoisuuksia?",
+    "pron": "ONK-aw TAYL-lah PIGH-kahl-lee-see-ah EH-ree-koy-sook-see-ah?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I'm a vegetarian.",
+    "t": "Olen kasvissyöjä.",
+    "pron": "OL-en KAHS-veess-suu-eu-ya",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat pork.",
+    "t": "En syö sianlihaa. (en SUU-eu SEE-ahn-lee-hah)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat beef.",
+    "t": "En syö naudanlihaa. (en SUU-eu NOW-dahn-lee-hah)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I only eat kosher food.",
+    "t": "Syön vain košer/kosher-ruokaa.",
+    "pron": "SUU-eun vighn KAW-shehr-ROO-ok-ah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I only eat halal food.",
+    "t": "Syön vain halal-ruokaa.",
+    "pron": "SUU-eun vighn HAH-lahl-ROO-ok-ah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can you make it \"lite\", please?",
+    "t": "Voitteko tehdä siitä kevyttä?",
+    "pron": "VOYT-tek-aw TEH-h-da SEE-ta KEH-vuut-ta?",
+    "note": "less oil/butter/lard",
+    "section": "Eating"
+   },
+   {
+    "en": "fixed-price meal",
+    "t": "päivän ateria",
+    "pron": "PIGH-van AH-teh-ree-ah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "à la carte",
+    "t": "à la carte",
+    "pron": "AH-lah-kah-rt",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "breakfast",
+    "t": "aamiainen",
+    "pron": "AH-mee-igh-nen",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "lunch",
+    "t": "lounas",
+    "pron": "LAW-oo-nahss",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "dinner",
+    "t": "päivällinen",
+    "pron": "PIGH-val-lee-nen",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "supper",
+    "t": "illallinen",
+    "pron": "EEL-lahl-lee-nen",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want _____.",
+    "t": "Saisinko _____.",
+    "pron": "SIGH-seenk-aw _____",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want a dish containing _____.",
+    "t": "Saisinko jotain _____n kanssa.",
+    "pron": "SIGH-seenk-aw YOT-ighn ______n KAHNSS-sah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "chicken",
+    "t": "kana",
+    "pron": "KAH-nah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beef",
+    "t": "naudanliha",
+    "pron": "NOW-dahn-lee-hah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "reindeer",
+    "t": "poro",
+    "pron": "PAW-raw",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "fish",
+    "t": "kala",
+    "pron": "KAH-lah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "herring",
+    "t": "silli",
+    "pron": "SEEL-lee",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Baltic herring",
+    "t": "silakka",
+    "pron": "SEE-lahk-kah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "ham",
+    "t": "kinkku",
+    "pron": "KEENK-koo",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "sausage",
+    "t": "makkara",
+    "pron": "MAHK-kah-rah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "cheese",
+    "t": "juusto",
+    "pron": "YOO-staw",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "eggs",
+    "t": "munia",
+    "pron": "MOO-nee-ah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salad",
+    "t": "salaatti Finnish Christmas salads. Rosolli is a mix of carrot, beetroot and pickled cucumber.",
+    "pron": "SAH-laht-tee",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) vegetables",
+    "t": "(tuoreita) vihanneksia",
+    "pron": "TOO-aw-ray-tah VEE-hahn-nek-see-ah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) fruit",
+    "t": "(tuoreita) hedelmiä",
+    "pron": "TOO-aw-ray-tah HED-el-mee-ah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "bread",
+    "t": "leipä",
+    "pron": "LAY-pa",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "toast",
+    "t": "paahtoleipä",
+    "pron": "PAH-h-tol-ay-pa",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "noodles",
+    "t": "nuudeleita",
+    "pron": "NOO-del-ay-tah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "rice",
+    "t": "riisi",
+    "pron": "REE-see",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beans",
+    "t": "papuja",
+    "pron": "PAH-poo-yah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a glass of _____?",
+    "t": "Saisinko lasin _____?",
+    "pron": "SIGH-seenk-aw LAH-seen______",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a cup of _____?",
+    "t": "Saisinko kupin _____?",
+    "pron": "SIGH-seenk-aw KOO-peen_____",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a bottle of _____?",
+    "t": "Saisinko pullon _____?",
+    "pron": "SIGH-seenk-aw POOL-lon______",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "coffee",
+    "t": "kahvia",
+    "pron": "KAH-h-vee-ah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": "teetä",
+    "pron": "TEH-ta",
+    "note": "drink",
+    "section": "Eating"
+   },
+   {
+    "en": "juice",
+    "t": "mehua",
+    "pron": "MEH-hoo-ah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(bubbly) water",
+    "t": "soodavettä",
+    "pron": "SAW-dah-vet-ta",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "water",
+    "t": "vettä",
+    "pron": "VET-ta",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beer",
+    "t": "olutta",
+    "pron": "OL-oot-tah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "red/white wine",
+    "t": "puna/valko-viiniä",
+    "pron": "POO-nah/VAHL-kaw-vee-nee-a",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have some _____?",
+    "t": "Saisinko _____?",
+    "pron": "SIGH-seenk-aw____?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salt",
+    "t": "suolaa",
+    "pron": "SOO-ol-ah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "black pepper",
+    "t": "pippuria",
+    "pron": "PEEP-poo-ree-ah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "butter",
+    "t": "voita",
+    "pron": "VOY-tah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Excuse me, waiter?",
+    "t": "Anteeksi, tarjoilija?",
+    "pron": "AHN-tek-see TAH-r-yoy-lee-yah?",
+    "note": "getting attention of server",
+    "section": "Eating"
+   },
+   {
+    "en": "I'm finished.",
+    "t": "Olen valmis.",
+    "pron": "OL-en VAHL-meess",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "It was delicious.",
+    "t": "Se oli herkullista/hyvää.",
+    "pron": "seh OL-ee HEH-r-kool-lee-stah/HUU-va",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Please clear the plates.",
+    "t": "Voitteko tyhjentää pöydän?",
+    "pron": "VOYT-tek-aw TUU-h-yen-ta PEU-uu-dan",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "The check, please.",
+    "t": "Lasku, kiitos.",
+    "pron": "LAH-skoo, KEE-toss",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Do you serve alcohol?",
+    "t": "Myyttekö alkoholia?",
+    "pron": "MUUT-tek-eu AHL-kaw-hol-ee-ah?",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Is there table service?",
+    "t": "Onko teillä pöytiintarjoilua?",
+    "pron": "ONK-aw TAYL-la PEU-uu-teen-tah-r-yoy-loo-ah?",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A beer/two beers, please.",
+    "t": "Yksi olut/kaksi olutta kiitos.",
+    "pron": "UUK-see OL-oot/KAHK-see OL-oot-tah, KEE-toss",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A glass of red/white wine, please.",
+    "t": "Lasi punaviiniä/valkoviiniä kiitos.",
+    "pron": "LAH-see POO-nah/VAHL-kaw-vee-nee-a KEE-toss",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A pint, please.",
+    "t": "(Yksi) tuoppi kiitos.",
+    "pron": "(UUK-see) TOO-op-pee, KEE-toss",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A bottle, please.",
+    "t": "Yksi pullo kiitos.",
+    "pron": "UUK-see POOL-law, KEE-toss",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "_____ (hard liquor) and _____ (mixer), please.",
+    "t": "_____-_____, kiitos.",
+    "pron": "___-____, KEE-toss",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "whiskey",
+    "t": "viskiä",
+    "pron": "VEE-skee-a",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "vodka",
+    "t": "vodkaa",
+    "pron": "VOT-kah",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "rum",
+    "t": "rommia",
+    "pron": "ROM-mee-ah",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "water",
+    "t": "vettä",
+    "pron": "VET-ta",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "club soda",
+    "t": "soodavettä",
+    "pron": "SAW-dah-vet-ta",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "tonic water",
+    "t": "tonic-vettä",
+    "pron": "TON-eek-vet-ta",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "orange juice",
+    "t": "appelsiinimehua",
+    "pron": "AHP-pel-see-nee-meh-hoo-ah",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Coke",
+    "t": "kolaa",
+    "pron": "KOL-ah",
+    "note": "soda",
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have any bar snacks?",
+    "t": "Onko teillä pikkupurtavia?",
+    "pron": "ONK-aw TAYL-la PEEK-koo-poo-r-tah-vee-ah?",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "One more, please.",
+    "t": "Yksi vielä, kiitos.",
+    "pron": "UUK-see VEE-el-a KEE-toss",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Another round, please.",
+    "t": "Toinen kierros, kiitos.",
+    "pron": "TOY-nen KEE-eh-r-ross",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "When is closing time?",
+    "t": "Mihin aikaan suljette?",
+    "pron": "MEE-heen IGH-kahn SOOL-yet-teh?",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Cheers!",
+    "t": "Kippis!",
+    "pron": "KEEP-peess",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have this in my size?",
+    "t": "Onko teillä tätä minun koossani?",
+    "pron": "ONK-kaw TAYL-la TAT-a MEE-noon KAWSS-sah-nee?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "How much is this?",
+    "t": "Paljonko tämä maksaa?",
+    "pron": "PAHL-yonk-aw TAM-a MAHK-sah?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "That's too expensive.",
+    "t": "Se on liian kallis. (seh on LEE-ahn KAHL-leess)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Would you take _____?",
+    "t": "Miten olisi _____?",
+    "pron": "MEE-ten OL-ee-see ____?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "expensive",
+    "t": "kallis",
+    "pron": "KAHL-leess",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "cheap",
+    "t": "halpa",
+    "pron": "HAHL-pah",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I can't afford it.",
+    "t": "Minulla ei ole varaa siihen.",
+    "pron": "MEE-nool-lah ay OL-eh VAH-rah SEE-hen",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I don't want it.",
+    "t": "En tahdo sitä. (en TAH-h-daw SEE-ta)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "You're cheating me.",
+    "t": "Huijaatte minua.",
+    "pron": "HOO-ee-yaht-teh MEE-noo-ah",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I'm not interested.",
+    "t": "En ole kiinnostunut. (en OL-eh KEEN-noss-too-noot)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "Hyvä, otan sen.",
+    "pron": "HUU-va, OT-ahn sen",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Can I have a bag?",
+    "t": "Voinko saada muovipussin?",
+    "pron": "VOYNK-aw SAH-dah MOO-ov-ee-pooss-seen?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Do you ship (overseas)?",
+    "t": "Lähetättekö tavaroita myös (ulkomaille)?",
+    "pron": "LA-HEH-tat-tek-euh TAH-vah-roy-tah MUU-euss OOL-kom-ighl-leh?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Can I get it duty free?",
+    "t": "Voinko saada sen tax-freena?",
+    "pron": "VOYNK-aw SAH-dah sen taks-free-nah",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I need...",
+    "t": "Tarvitsen...",
+    "pron": "TAH-r-veet-sen...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...toothpaste.",
+    "t": "...hammastahnaa.",
+    "pron": "...HAHM-mahss-tah-h-nah",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a toothbrush.",
+    "t": "...hammasharjan.",
+    "pron": "...HAHM-mahss-hah-r-yahn",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...tampons.",
+    "t": "...tampooneita.",
+    "pron": "...TAHM-paw-nay-tah",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...soap.",
+    "t": "...saippuaa.",
+    "pron": "...SIGHP-poo-ah",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...shampoo.",
+    "t": "...sampoota/shampoota.",
+    "pron": "...SAHM-paw-tah/SHAHM-paw-tah",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...pain reliever.",
+    "t": "...särkylääkettä.",
+    "pron": "...SA-r-kuu-lak-et-ta",
+    "note": "e.g., aspirin or ibuprofen",
+    "section": "Shopping"
+   },
+   {
+    "en": "...cold medicine.",
+    "t": "...flunssalääkettä.",
+    "pron": "...FLOONSS-sah-lak-et-ta",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...stomach medicine.",
+    "t": "...vatsalääkettä.",
+    "pron": "...VAHT-sah-lak-et-ta",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a razor.",
+    "t": "...partaterän.",
+    "pron": "...PAH-r-tah-teh-ran",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an umbrella.",
+    "t": "...sateenvarjon.",
+    "pron": "...SAH-ten-vah-r-yon",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...sunblock lotion.",
+    "t": "...aurinkovoidetta.",
+    "pron": "...OW-reenk-aw-voy-det-tah",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a postcard.",
+    "t": "...postikortin.",
+    "pron": "...POSS-tee-kaw-r-teen",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...postage stamps.",
+    "t": "...postimerkkejä.",
+    "pron": "...POSS-tee-meh-rk-kay-a",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...batteries.",
+    "t": "...pattereita/paristoja.",
+    "pron": "...PAHT-teh-ray-tah/PAH-reess-toy-ah",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...writing paper.",
+    "t": "...kirjepaperia.",
+    "pron": "...KEE-r-yep-pah-peh-ree-ah",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a pen.",
+    "t": "...kynän.",
+    "pron": "...KUU-nan",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language books.",
+    "t": "...englanninkielisiä kirjoja.",
+    "pron": "...ENG-lahn-neenk-ee-el-ee-see-a KEE-r-yaw-yah",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language magazines.",
+    "t": "...englanninkielisiä lehtiä.",
+    "pron": "...ENG-lahn-neenk-ee-el-ee-see-a LEH-h-tee-a",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-language newspaper.",
+    "t": "...englanninkielisen sanomalehden.",
+    "pron": "...ENG-lahn-neenk-ee-el-ee-sen SAH-nom-ah-leh-h-den",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-Finnish dictionary.",
+    "t": "...englanti-suomi-sanakirjan.",
+    "pron": "...ENG-lahn-tee-SOO-om-ee-SAH-nah-kee-r-yan",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I want to rent a car.",
+    "t": "Haluaisin vuokrata auton.",
+    "pron": "HAH-loo-igh-seen VOO-ok-rah-tah OW-ton",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Can I get insurance?",
+    "t": "Voinko saada vakuutuksen?",
+    "pron": "VOYNK-aw SAH-dah VAH-koo-took-sen",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "stop",
+    "t": "stop",
+    "pron": "stop",
+    "note": "on a street sign",
+    "section": "Driving"
+   },
+   {
+    "en": "one way",
+    "t": "yksisuuntainen",
+    "pron": "UUK-see-soon-tigh-nen",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "yield",
+    "t": "anna tietä (literally \"give way\")/'kolmio' (triangle, the common European yield sign)",
+    "pron": "...AHN-nah TEE-eh-ta/KOL-mee-aw",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "no parking",
+    "t": "ei pysäköintiä",
+    "pron": "...ay PUU-sak-eu-een-tee-a",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "speed limit",
+    "t": "nopeusrajoitus",
+    "pron": "...NOP-eh-oos-rah-yoy-tooss",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "gas (petrol) station",
+    "t": "bensa-asema/huoltoasema",
+    "pron": "...BEN-sah-ah-seh-mah/HOO-ol-taw-ah-seh-mah",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "petrol",
+    "t": "bensiini",
+    "pron": "...BEN-see-nee",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "diesel",
+    "t": "diesel",
+    "pron": "...DEE-sel",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "I haven't done anything wrong.",
+    "t": "En ole tehnyt mitään väärää. (en OL-eh TEH-h-nuut MEE-tan VA-ra)",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "It was a misunderstanding.",
+    "t": "Se oli väärinkäsitys. (seh OL-ee VA-reen-kass-ee-tuus)",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Where are you taking me?",
+    "t": "Minne viette minut?",
+    "pron": "MEE-heen VEE-et-teh MEE-noot?",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Am I under arrest?",
+    "t": "Olenko pidätetty?",
+    "pron": "OL-enk-aw PEE-dat-et-tuu?",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I am an American/ Australian/ British/ Canadian citizen.",
+    "t": "Olen Amerikan/ Australian/ Britannian/ Kanadan kansalainen.",
+    "pron": "OL-en AH-meh-ree-kahn/OW-strah-lee-ahn/BREE-tahn-nee-ahn/KAH-nah-dahn KAHN-sah-ligh-nen",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to the American/ Australian/ British/ Canadian embassy/ consulate.",
+    "t": "Haluan puhua USA:n/ Australian/ Britannian/ Kanadan suurlähetystön/konsulaatin kanssa.",
+    "pron": "HAH-loo-ahn POO-hoo-ah OO-ess-ahn/OW-strah-lee-ahn/BREE-tahn-nee-ahn/KAH-nah-dahn SOO-r-la-heh-tuu-steun/KON-soo-lah-teen KAHNSS-sah",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to a lawyer.",
+    "t": "Haluan puhua lakimiehelle/asianajajalle.",
+    "pron": "HAH-loo-ahn POO-hoo-ah LAH-kee-mee-eh-hel-leh/AH-see-ahn-ah-yah-yahl-leh",
+    "note": null,
+    "section": "Authority"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

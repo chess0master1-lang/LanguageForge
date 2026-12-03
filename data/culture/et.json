@@ -1,0 +1,2724 @@
+{
+ "id": "et",
+ "name": "Estonian",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "et",
+ "countries": [
+  {
+   "name": "Estonia",
+   "iso2": "EE",
+   "share": 71,
+   "cldrStatus": "official",
+   "url": "https://en.wikivoyage.org/wiki/Estonia",
+   "rev": 5438977,
+   "respect": [
+    "Estonians can be mistaken as somewhat unwelcoming at first. This is just a matter of culture; Estonians generally do not open up to people they don't know that well.",
+    "As in most places around the former USSR, smiling is traditionally reserved for friends; smile at a stranger and they will either think you're making fun of them and/or there's something wrong with their clothes or hairdo. Furthermore, an automatic Western smile is often regarded as insincere.",
+    "Estonians tend to keep their physical distance. If there is a \"long time - no see\" situation, then a hug may be suitable. Standing too close to someone can make someone feel uncomfortable.",
+    "A decent, quiet conversation is the Estonian way of doing business; a loud conversation is not. Don't be surprised if an Estonian takes time to formulate a response to whatever you've said; Estonians prefer to think before they act and they expect you to do the same.",
+    "Be genuine and authentic; accountability and responsibility are pillars of Estonian culture. Don't say \"next time\" if you know there isn't going to be a \"next time\".",
+    "Estonians tend to value their privacy and personal space, and they may not be as forthcoming or interested in discussing personal matters with strangers or acquaintances. This can sometimes be perceived as cold or distant, but it is simply a reflection of the cultural emphasis on privacy and personal boundaries.",
+    "Like Lithuania and Latvia, Estonians are usually very proud of their nation and their country, and nationalism forms an important part of the country's identity.",
+    "After decades of Soviet domination, there is still some resentment and distrust towards Russia and Russian people, especially in the wake of the Russian war on Ukraine in the 2020s. The Soviet occupation of Estonia from 1940 to 1991 and the subsequent domination of Russian language and culture have left lasting scars on the country's national identity and cultural heritage. Even if you're the most ardent Russophile in the world, avoid being overly enthusiastic about Russia as it can very quickly arouse some strong emotions. Many Estonians feel that Russia has not done enough to acknowledge the harm that was done to Estonia and its people during Soviet rule.",
+    "The legal status of ethnic Russians in Estonia is a sensitive issue. Most ethnic Russians in Estonia are stateless permanent residents, and the Estonian government requires them to pass a test in the Estonian language to be eligible for citizenship. While many ethnic Russians regard this as discriminatory, the ethnic Estonian majority regards them as illegal immigrants who moved to Estonia under Soviet occupation, and insists that the Estonian government is being exceedingly generous in allowing them to even remain in Estonia in the first place.",
+    "Although typically regarded by foreigners as a Baltic country, a large percentage (50–60%) of Estonians view their country as a Nordic country due to their close cultural and linguistic ties with Finland.",
+    "As a small nation, its souvenir shops are often filled with characteristic items from neighbouring countries, for example with Russian matryoshka (nesting) dolls or Baltic amber. While both of them are popular among tourists, it is worthwhile to understand that neither of them have any historical or cultural connection with Estonia."
+   ],
+   "talk": [
+    "The official language is Estonian. Unlike most other European languages, Estonian is part of the Finno-Ugric language family, which includes languages such as Finnish and Hungarian. Estonian is unrelated to almost every language between Iceland and India, making it a challenging language to master.",
+    "In southern Estonia, some also speak the south Estonian language, which has four dialects: Võro, Seto, Tartu, and Mulgi. While these are commonly described as dialects of Estonian, they differ from standard Estonian to the point that most Estonian speakers have trouble understanding them. Linguists generally believe that standard Estonian is actually more closely related to Finnish than it is to south Estonian. While all south Estonian varieties are considered endangered, Võro has support from activists and the Võro Institute.",
+    "English is widely spoken and understood among the younger generation who were schooled after 1990. Older generations, however, typically do not speak any English.",
+    "Russian is spoken by a significant portion of the population (about 30%) in Estonia, and is the native language of the ethnic Russian minority. During the Soviet era, Russian was compulsory in schools, which means that many older people are able to speak it to one degree or another. Certain neighborhoods of Tallinn and towns near the Russian border, such as Narva and Kohtla-Järve in Ida-Virumaa, have ethnic Russian majorities, where Russian is commonly spoken. Over 95% of the population of Narva are native Russian speakers, and over 85% are ethnic Russians, so if you are heading towards Narva, it would be advisable to have some basics of the Russian language; English proficiency is significantly lower in Narva.",
+    "Given the difficult, complex relationship between Russia and Estonia, some ethnic Estonians may find it offensive if you try to talk to them in Russian, as it may be seen as an attempt to undermine their national identity and culture. Conversely, most older ethnic Russians who grew up under Soviet rule do not speak Estonian at all, though younger ethnic Russians who were educated after independence usually speak Estonian as a second language.",
+    "Finnish is spoken quite well by many people in Tallinn and major tourist spots, thanks to heavy tourism, and to TV broadcasts across the gulf until the early 2000s. Finnish proficiency is on a decline as it has lost its role as a rare link to the West, and Finnish TV is not available any more. The languages are still close to mutual intelligibility.",
+    "German was once a popular language to learn at school in Estonia, and 10–25% of the population speak some. However, German language education is declining. Though still rather uncommon, French and Spanish have gained popularity in the 2010s, especially among Tallinn's upper class."
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Estonian phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Estonian_phrasebook",
+  "rev": 5321422,
+  "pronunciation": [
+   "Written Estonian is based on the Latin alphabet and uses 27 letters:",
+   "a b d e f g h i j k l m n o p r s š z ž t u v õ ä ö ü",
+   "Additionally, the letters c, q, w, x and y are used in loanwords, foreign proper names and quotes.",
+   "Pronunciation is fairly straightforward. Most words are pronounced as they are written, with a major exception being vowel length (see below).",
+   "Long vowels are indicated simply by doubling the vowel in question.",
+   "a: like a in father, but short and clipped",
+   "aa: like a in father",
+   "e: like e in get",
+   "ee: not found in English, but just stretch out the e sound",
+   "i: like i in bit",
+   "ii: like ee in beet",
+   "o: like o in nor",
+   "oo: stretch out the o sound",
+   "u: like u in rule — that's the same u as in German, Italian or Spanish",
+   "uu: stretch out the u sound",
+   "ä: like a in cat",
+   "ää: like a in bad",
+   "ö: like German ö, similar to e in her (transcribed ew )",
+   "öö: not found in English, but just stretch out the \"ö\" sound",
+   "ü: like German ü, something like ew in few, but there's no ü sound in English",
+   "üü: not found in English, but just stretch out the \"ü\" sound",
+   "õ: a uniquely Estonian sound pronounced with the tongue in the same position as the o sound, but with lips unrounded; kind of halfway between the e in get and the u in hung",
+   "õõ: not found in English, but just stretch out the \"õ\" sound",
+   "The duration of vowel sounds can be short, long, or overlong, depending on the word. Short vowels are written with one letter, long and overlong vowels with two. Overlong vowels often change the pitch or stress of the syllable as well as the duration. There is no written distinction between long and overlong vowels. Example:",
+   "c, foreign letter, used only in names and foreign words. Pronounced as ts in hats, also, for example the place name Chicago is pronounced in the same way as in English.",
+   "h: silent at the beginning of a word; before a vowel like English h; before a consonant harshly pronounced guttural h",
+   "j: like y in yes",
+   "q, foreign letter, used only in names and foreign words. Sounds similar to k in kitchen",
+   "r: trilled, like Spanish rr",
+   "s: like s in soap",
+   "š, foreign letter, but used in loan words. Sounds like sh in shoe",
+   "ž, foreign letter, but used in loan words. Sounds like s in measure",
+   "w, foreign letter, used only in names and foreign words. Sounds like w in Worry",
+   "x, foreign letter, used only in names and foreign words. Sounds like x in excite [ks sound]",
+   "b d f g k l m n p t v y z: pronounced as in English",
+   "Consonants can appear doubled, such as kk, pp, tt, etc., and are pronounced by inserting a glottal stop or prolonging the duration of the consonant.",
+   "ae: as the 'ie' in \"diet\" [two sounds]",
+   "ai: as the 'ai' in \"aisle\"",
+   "äe: as the 'ae' in \"aesthetic\"",
+   "The first syllable of a word is always stressed, except in some foreign words such as Ameerika (ah-MEHH-ree-kah)."
+  ],
+  "register": [],
+  "phrases": [
+   {
+    "en": "OPEN",
+    "t": "Avatud",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "CLOSED",
+    "t": "Suletud",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "ENTRANCE",
+    "t": "sissepääs",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "EXIT",
+    "t": "väljumine",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "PUSH",
+    "t": "lükka",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "PULL",
+    "t": "tõmba",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "FORBIDDEN",
+    "t": "Keelatud",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "CAUTION!",
+    "t": "Ettevaatust",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "Tere.; Tervist.",
+    "pron": "TEHR-reh / TEHR-veest",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "Kuidas läheb?",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Fine, thank you.",
+    "t": "Hästi, aitäh.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "Mis on sinu/teie nimi? (your [singular]/Your – polite version)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "My name is ______.",
+    "t": "Minu nimi on ______.",
+    "pron": "MEE-noo NEE-mee ohn _____ .",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Nice to meet you.",
+    "t": "Meeldiv tutvuda.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please. / You're welcome",
+    "t": "Palun.",
+    "pron": "PAH-loon",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you.",
+    "t": "Tänan., Aitäh",
+    "pron": "TA-nahn",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes.",
+    "t": "Jah.",
+    "pron": "YAHH",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No.",
+    "t": "Ei.",
+    "pron": "ay",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Vabanda. (VAH-bahn-dah, singular), Vabandage (plural or polite singular)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I'm sorry.",
+    "t": "Vabandust.",
+    "pron": "VAH-bahn-doost",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "Head aega., meaning \"have a good time!\"",
+    "pron": "HEH-ahd AH-eh-gah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "Nägemist, meaning \"see you again!\"",
+    "pron": "NAH-geh-mist",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "I can't speak [much] Estonian.",
+    "t": "Ma ei räägi [palju] eesti keelt.",
+    "pron": "MAH ay RAA-gee [PAHL-yoo] EHS-tee KEHLT",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak English?",
+    "t": "Kas sa/te räägid/räägite inglise keelt? (KAHS sah RAA-gee-th EENG-lee-seh KEHLT?/KAHS teh RAA-gee-teh EENG-lee-seh KEHLT?)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Is there someone here who speaks English?",
+    "t": "Kas on keegi siin kes räägib inglise keelt?",
+    "pron": "kahs ohn KEH-key seen kehs RAA-keyeb EEN-klee-seh kehlt?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Help!",
+    "t": "Appi! Aidake!",
+    "pron": "IGH-dak-keh!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Watch out!",
+    "t": "Vaata ette!, or Olge ettevaatlik!",
+    "pron": "OHL-geh EHT-teh-vaaht-leek!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning.",
+    "t": "Tere hommikust.",
+    "pron": "TEH-reh HOHM-mee-koost",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good evening.",
+    "t": "Tere õhtust.",
+    "pron": "TEH-reh HOOKH-toost",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night.",
+    "t": "Head ööd. [ööd-similar to the 'ird' in \"bird\"]",
+    "pron": "HEH-ahd hird",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand.",
+    "t": "Ma ei saa aru.",
+    "pron": "MAH ay sahh AH-roo",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where is the toilet?",
+    "t": "Kus on tualett?",
+    "pron": "KOOS ohn TWAH-let?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Leave me alone.",
+    "t": "Jäta/Jätke mind rahule.",
+    "pron": "YA-tah/YA-tkeh meend rah-HOO-leh",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Don't touch me!",
+    "t": "Ära puuduta mind!",
+    "pron": "A-rah poo-OODOO-tah meend",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'll call the police.",
+    "t": "Ma kutsun politsei.",
+    "pron": "mah KOOT-soon poh-LEET-say",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Police!",
+    "t": "Politsei!",
+    "pron": "poh-LEET-say",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Stop! Thief!",
+    "t": "Stop! Varas!",
+    "pron": "stohp VAH-rahs!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need your help.",
+    "t": "Ma vajan teie abi.",
+    "pron": "mah VAH-yahn TAY-ee-eh AH-bee",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "It's an emergency.",
+    "t": "See on hädaolukord.",
+    "pron": "sehh ohn ha-dow-LOO-kohrd",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm lost.",
+    "t": "Ma olen eksinud.",
+    "pron": "mah OH-lehn ehk-SEE-nood",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my bag.",
+    "t": "Ma kaotasin oma koti.",
+    "pron": "mah kah-oh-TAH-seen OH-mah KOH-tee",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my wallet.",
+    "t": "Ma kaotasin oma rahakoti.",
+    "pron": "mah kah-oh-TAH-seen OH-mah rah-HAH-koh-tee",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm sick.",
+    "t": "Ma olen haige.",
+    "pron": "mah OH-lehn HAI-geh",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I've been injured.",
+    "t": "Ma olen vigastatud.",
+    "pron": "mah OH-lehn vee-gahs-TAH-tood",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need a doctor.",
+    "t": "Ma vajan arsti.",
+    "pron": "mah VAH-yahn AHRS-tee",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Can I use your phone?",
+    "t": "Kas ma võin/võiksin sinu/teie telefoni kasutada?",
+    "pron": "kahs mah vehh-EEK-seen teh-ee-eh teh-LEH-foh-nee kah-SOO-tah-dah?",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "0",
+    "t": "null",
+    "pron": "nool",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1",
+    "t": "üks",
+    "pron": "ewks",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2",
+    "t": "kaks",
+    "pron": "kahks",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "3",
+    "t": "kolm",
+    "pron": "kohlm",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "4",
+    "t": "neli",
+    "pron": "NEH-lee",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "5",
+    "t": "viis",
+    "pron": "veess",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "6",
+    "t": "kuus",
+    "pron": "kooss",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "7",
+    "t": "seitse",
+    "pron": "SAYT-seh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "8",
+    "t": "kaheksa",
+    "pron": "KAH-hek-sah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "9",
+    "t": "üheksa",
+    "pron": "EW-hek-sah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10",
+    "t": "kümme",
+    "pron": "KEWM-meh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "11",
+    "t": "üksteist",
+    "pron": "EWKS-tayst",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "12",
+    "t": "kaksteist",
+    "pron": "KAHKS-tayst",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "13",
+    "t": "kolmteist",
+    "pron": "KOHLM-tayst",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "14",
+    "t": "neliteist",
+    "pron": "NEH-lee-tayst",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "15",
+    "t": "viisteist",
+    "pron": "VEESS-tayst",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "16",
+    "t": "kuusteist",
+    "pron": "KOOSS-tayst",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "17",
+    "t": "seitseteist",
+    "pron": "SAYT-seh-tayst",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "18",
+    "t": "kaheksateist",
+    "pron": "KAH-hek-sah-tayst",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "19",
+    "t": "üheksateist",
+    "pron": "EW-hek-sah-tayst",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "20",
+    "t": "kakskümmend",
+    "pron": "KAHKS-kewm-mend",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "21",
+    "t": "kakskümmend üks",
+    "pron": "KAHKS-kewm-mend EWKS",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "22",
+    "t": "kakskümmend kaks",
+    "pron": "KAHKS-kewm-mend KAHKS",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "23",
+    "t": "kakskümmend kolm",
+    "pron": "KAHKS-kewm-mend KOHLM",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "30",
+    "t": "kolmkümmend",
+    "pron": "KOHLM-kewm-mend",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "40",
+    "t": "nelikümmend",
+    "pron": "NEH-lee-kewm-mend",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "50",
+    "t": "viiskümmend",
+    "pron": "VEESS-kewm-mend",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "60",
+    "t": "kuuskümmend",
+    "pron": "KOOSS-kewm-mend",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "70",
+    "t": "seitsekümmend",
+    "pron": "SAYT-seh-kewm-mend",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "80",
+    "t": "kaheksakümmend",
+    "pron": "KAH-hek-sah-kewm-mend",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "90",
+    "t": "üheksakümmend",
+    "pron": "EW-hek-sah-kewm-mend",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100",
+    "t": "sada",
+    "pron": "SAH-dah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "200",
+    "t": "kakssada",
+    "pron": "KAHKS-sah-dah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "300",
+    "t": "kolmsada",
+    "pron": "KOHLM-sah-dah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1000",
+    "t": "tuhat",
+    "pron": "TOO-haht",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2000",
+    "t": "kaks tuhat",
+    "pron": "KAHKS TOO-haht",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000",
+    "t": "miljon",
+    "pron": "MEEL-yohn",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000,000",
+    "t": "miljard",
+    "pron": "MEEL-yahrd",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000,000,000",
+    "t": "biljon",
+    "pron": "BEEL-yohn",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "number _____",
+    "t": "number _____",
+    "pron": "NOOM-behr _____",
+    "note": "train, bus, etc.",
+    "section": "Numbers"
+   },
+   {
+    "en": "half",
+    "t": "pool",
+    "pron": "pohl",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "less",
+    "t": "vähem",
+    "pron": "VA-hehm",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "more",
+    "t": "enam",
+    "pron": "EH-nahm",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "now",
+    "t": "nüüd",
+    "pron": "newd",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "later",
+    "t": "hiljem",
+    "pron": "HEEL-yehm",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "before",
+    "t": "enne, ennem",
+    "pron": "EHN-neh / EHN-nehm",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "morning",
+    "t": "hommik",
+    "pron": "HOHM-meek",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "afternoon",
+    "t": "pärastlõuna",
+    "pron": "PA-rahst-LUH-oo-nah",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "evening",
+    "t": "õhtu",
+    "pron": "UHH-too",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "night",
+    "t": "öö (just like longer ea in earn or i in bird)",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "one o'clock AM",
+    "t": "kell üks",
+    "pron": "kehl EWKS",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock AM",
+    "t": "kell kaks",
+    "pron": "kehl KAHKS",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "noon",
+    "t": "keskpäev",
+    "pron": "KEHSK-pa-ehv",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "one o'clock PM",
+    "t": "kell kolmteist",
+    "pron": "kehl KOHLM-tayst",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock PM",
+    "t": "kell neliteist",
+    "pron": "kehl NEH-lee-tayst",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "midnight",
+    "t": "kesköö",
+    "pron": "KEHSK-urr",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "_____ minute",
+    "t": "_____ minut(it)",
+    "pron": "MEEH-noot(-eet)",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ hour",
+    "t": "_____ tund(i)",
+    "pron": "TOOND(/-dee)",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ day",
+    "t": "_____ päev(a)",
+    "pron": "PIGHV(/-vah)",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ week",
+    "t": "_____ nädal(at)",
+    "pron": "NA-dahl(/-laht)",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ month",
+    "t": "_____ kuu(d)",
+    "pron": "KOOH(D)",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ year",
+    "t": "_____ aasta(t)",
+    "pron": "AH-stah(t)",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "today",
+    "t": "täna",
+    "pron": "TAH-nah",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "yesterday",
+    "t": "eile",
+    "pron": "AY-leh",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "tomorrow",
+    "t": "homme",
+    "pron": "HOHM-meh",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "this week",
+    "t": "sel nädalal, see nädal",
+    "pron": "sehl NAH-dah-lahl",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "last week",
+    "t": "eelmine nädal, möödunud nädalal",
+    "pron": "MERR-duh-nuhd NAH-dah-lahl",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "next week",
+    "t": "järgmisel nädalal",
+    "pron": "YARG-mee-sehl NAH-dah-lahl",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Monday",
+    "t": "esmaspäev",
+    "pron": "ESS-mahs-paehv",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Tuesday",
+    "t": "teisipäev",
+    "pron": "TAY-see-paehv",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Wednesday",
+    "t": "kolmapäev",
+    "pron": "KOHL-mah-paehv",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Thursday",
+    "t": "neljapäev",
+    "pron": "NEHL-yah-paehv",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Friday",
+    "t": "reede",
+    "pron": "RREH-deh",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Saturday",
+    "t": "laupäev",
+    "pron": "LAH-oo-paehv",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Sunday",
+    "t": "pühapäev",
+    "pron": "PEW-hah-paehv",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "January",
+    "t": "jaanuar",
+    "pron": "YAAH-noo-ahr",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "February",
+    "t": "veebruar",
+    "pron": "VEH-broo-ahr",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "March",
+    "t": "märts",
+    "pron": "MARTS",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "April",
+    "t": "aprill",
+    "pron": "AH-preell",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "May",
+    "t": "mai",
+    "pron": "MAH-ee",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "June",
+    "t": "juuni",
+    "pron": "YOO-nee",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "July",
+    "t": "juuli",
+    "pron": "YOO-lee",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "August",
+    "t": "august",
+    "pron": "AH-oo-goost",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "September",
+    "t": "september",
+    "pron": "SEHP-tehm-behr",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "October",
+    "t": "oktoober",
+    "pron": "OHK-toh-behr",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "November",
+    "t": "november",
+    "pron": "NOH-vehm-behr",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "December",
+    "t": "detsember",
+    "pron": "DEHT-sehm-behr",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "Spring",
+    "t": "kevad",
+    "pron": null,
+    "note": null,
+    "section": "Seasons"
+   },
+   {
+    "en": "Summer",
+    "t": "suvi",
+    "pron": null,
+    "note": null,
+    "section": "Seasons"
+   },
+   {
+    "en": "Autumn",
+    "t": "sügis",
+    "pron": null,
+    "note": null,
+    "section": "Seasons"
+   },
+   {
+    "en": "Winter",
+    "t": "talv",
+    "pron": null,
+    "note": null,
+    "section": "Seasons"
+   },
+   {
+    "en": "half past...",
+    "t": "pool",
+    "pron": "followed by the NEXT hour, as if \"half til ...\"",
+    "note": null,
+    "section": "Writing time and date"
+   },
+   {
+    "en": "a quarter past...",
+    "t": "veerand",
+    "pron": "same rule",
+    "note": null,
+    "section": "Writing time and date"
+   },
+   {
+    "en": "a quarter to...",
+    "t": "kolmveerand...",
+    "pron": "literally \"3/4 (of) ...\"",
+    "note": null,
+    "section": "Writing time and date"
+   },
+   {
+    "en": "black",
+    "t": "must",
+    "pron": "muhst",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "white",
+    "t": "valge",
+    "pron": "VAHL-geh",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "gray",
+    "t": "hall",
+    "pron": "hahl",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "red",
+    "t": "punane",
+    "pron": "POO-nah-neh",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "blue",
+    "t": "sinine",
+    "pron": "SEE-nee-neh",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "yellow",
+    "t": "kollane",
+    "pron": "KOHL-lah-neh",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "green",
+    "t": "roheline",
+    "pron": "ROH-heh-lee-neh",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "orange",
+    "t": "oranž",
+    "pron": "OH-rahzh",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "purple",
+    "t": "lilla",
+    "pron": "LEEL-lah",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "brown",
+    "t": "pruun",
+    "pron": "proon",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "pink",
+    "t": "roosa",
+    "pron": "ROHH-sah",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "taxi",
+    "t": "takso",
+    "pron": "TAHK-soh",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "airplane",
+    "t": "lennuk",
+    "pron": "LEHN-nook",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "airline",
+    "t": "lennufirma",
+    "pron": "LEHN-noo-feer-mah",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "bus",
+    "t": "buss",
+    "pron": "booss",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "car",
+    "t": "auto",
+    "pron": "OW-toh",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "ferry",
+    "t": "praam",
+    "pron": "prrahhm",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "train",
+    "t": "rong",
+    "pron": "rrohng",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "truck",
+    "t": "veoauto, rekka",
+    "pron": "VEH-oh-ow-toh",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "boat",
+    "t": "paat",
+    "pron": "pahht",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "ship",
+    "t": "laev",
+    "pron": "LAH-ehv",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "tram",
+    "t": "tramm",
+    "pron": "trrahm",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "trolleybuss",
+    "t": "troll, trollibuss",
+    "pron": "TROHL-lee-booss",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "bicycle",
+    "t": "jalgratas",
+    "pron": "YAHL-grah-tahs",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "motorcycle",
+    "t": "mootorratas",
+    "pron": "mohh-TOHR-rah-tahs",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "Where can I buy tickets?",
+    "t": "Kust saab osta pileteid?",
+    "pron": "koost saahb OHS-tah PIH-leh-tayd?",
+    "note": null,
+    "section": "Buying Tickets"
+   },
+   {
+    "en": "I want to travel to...",
+    "t": "Ma tahan sõita...",
+    "pron": "mah TAH-khahn SOE-ee-tah",
+    "note": null,
+    "section": "Buying Tickets"
+   },
+   {
+    "en": "Do I need to book/make a reservation?",
+    "t": "Kas mul on vaja broneerida/teha reservatsiooni?",
+    "pron": "kahs muhl ohn VAH-yah BROH-nehh-rih-dah/TEH-hah REH-sehr-vah-tsyohh-nih?",
+    "note": null,
+    "section": "Buying Tickets"
+   },
+   {
+    "en": "Is it sold out?",
+    "t": "Kas see on välja müüdud?",
+    "pron": "kahs sehh ohn VAH-Lja MEWW-dood?",
+    "note": null,
+    "section": "Buying Tickets"
+   },
+   {
+    "en": "Any tickets available?",
+    "t": "Kõik piletid on saadaval?",
+    "pron": "KEW-ihk PIH-leh-tihd ohn SAA-dah-vahl?",
+    "note": null,
+    "section": "Buying Tickets"
+   },
+   {
+    "en": "I'd like to book/reserve a seat to...",
+    "t": "Soovin broneerida / reserveerida koha...",
+    "pron": "SAW-vihn BROH-nea-rih-dah / REH-sehr-vea-rih-dah KOH-hah",
+    "note": null,
+    "section": "Buying Tickets"
+   },
+   {
+    "en": "I'd like (a)...",
+    "t": "Sooviksin...",
+    "pron": "SAW-vihk-sihn ...",
+    "note": null,
+    "section": "Buying Tickets"
+   },
+   {
+    "en": "...one-way ticket.",
+    "t": "...ühe suuna pilet.,...ühe otsa piley.",
+    "pron": "EW-heh SOO-nah PIH-leht",
+    "note": null,
+    "section": "Buying Tickets"
+   },
+   {
+    "en": "...return ticket.",
+    "t": "...edasi-tagasi pilet.",
+    "pron": "EH-dah-sih-TAH-gah-sih PIH-leht",
+    "note": null,
+    "section": "Buying Tickets"
+   },
+   {
+    "en": "...two tickets.",
+    "t": "...kaks piletit.",
+    "pron": "kahks PIH-leh-teet",
+    "note": null,
+    "section": "Buying Tickets"
+   },
+   {
+    "en": "...1st. class ticket.",
+    "t": "...esimese klassi pilet.",
+    "pron": "EH-siy-me-sey KLAHS-sih PIH-leht",
+    "note": null,
+    "section": "Buying Tickets"
+   },
+   {
+    "en": "...2nd. class ticket.",
+    "t": "...teise klassi pilet.",
+    "pron": "TAY-seh KLAHS-sih PIH-leht",
+    "note": null,
+    "section": "Buying Tickets"
+   },
+   {
+    "en": "How much is a ticket to _____?",
+    "t": "Kui palju maksab pilet _____?",
+    "pron": "kooi PAH-lyoo MAHK-sahb PEE-leht...?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "One ticket to _____, please.",
+    "t": "Üks pilet _____, palun.",
+    "pron": "ewks PEE-leht..., PAH-loon",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where does this train/bus go?",
+    "t": "Kuhu see rong/buss sõidab?",
+    "pron": "KOO-hoo sehh rohng/boos suhh-ee-dahb?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where is the train/bus to _____?",
+    "t": "Kust väljub rong/buss _____?",
+    "pron": "koost VAA-lyoob rohng/ boos...?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Does this train/bus stop in _____?",
+    "t": "Kas see rong/buss peatub _____?",
+    "pron": "kahs sehh rrohng/ booss PEH-ah-toob...?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "When does the train/bus for _____ leave?",
+    "t": "Millal väljub rong/buss _____?",
+    "pron": "MIHL-lahl VA-lyoob rrohng/ booss",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "When will this train/bus arrive in _____?",
+    "t": "Millal saabub rong/buss _____?",
+    "pron": "MIHL-lahl SAHH-boob rrohng/ booss",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "How do I get to _____?",
+    "t": "Kuidas ma saan _____?",
+    "pron": "KUY-dahs mah sahhn?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the train station?",
+    "t": "...rongijaama?, raudteejaama, jaama",
+    "pron": "RROH-gih-yahh-mah?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the bus station?",
+    "t": "...bussijaama?",
+    "pron": "BOOS-sih-yahh-mah?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the airport?",
+    "t": "...lennujaama?",
+    "pron": "LEHN-noo-yahh-mah?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...downtown?",
+    "t": "...kesklinna?",
+    "pron": "KEHS-klihn-nah?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the youth hostel?",
+    "t": "...noortehostelisse?",
+    "pron": "NOHHR-teh-hos-tehl-lesah?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the _____ hotel?",
+    "t": "... _____ hotelli?",
+    "pron": "HOH-tehl-lih?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the American/Canadian/Australian/British consulate?",
+    "t": "...Ameerika/Kanada/Austraalia/Briti konsulaati?",
+    "pron": "AMEHH-rih-kah/ KAH-nah-dah/ OWS-trahh-lyah/ BRIH-tih KOHN-soo-lahh-tih?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Where are there a lot of...",
+    "t": "Kust ma võiksin leida...?",
+    "pron": "koost mah VEHIHK-sihn LEI-dah",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...hotels?",
+    "t": "...hotelle?",
+    "pron": "HOH-tehl-leh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...restaurants?",
+    "t": "...restorane?",
+    "pron": "REHS-toh-rah-neh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...bars?",
+    "t": "...baare?",
+    "pron": "BAHH-reh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...sites to see?",
+    "t": "...vaatamisväärsusi?",
+    "pron": "VAHH-tah-mihs-vahhhr-soo-sih?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Can you show me on the map?",
+    "t": "Kas sa/te näitaksid/näitaksite mulle kaardil?",
+    "pron": "kahs teh NAIH-tahk-sih-teh MOOL-leh KAHHR-dihl?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "street",
+    "t": "tänav",
+    "pron": "TA-nahv",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn left.",
+    "t": "Pööra vasakule.",
+    "pron": "PUHR-rah VAH-sah-koo-leh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn right.",
+    "t": "Pööra paremale.",
+    "pron": "PUHR-rah PAH-reh-mah-leh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "left",
+    "t": "vasak",
+    "pron": "VAH-sahk",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "right",
+    "t": "parem",
+    "pron": "PAH-rrehm",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "straight ahead",
+    "t": "otse edasi",
+    "pron": "OHT-seh EH-dah-sih",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "towards the _____",
+    "t": "_____ suunas",
+    "pron": "SOO-nahs",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "past the _____",
+    "t": "_____ mööda",
+    "pron": "MUHH-dah",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "before the _____",
+    "t": "enne _____",
+    "pron": "EHN-neh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Watch for the _____.",
+    "t": "Jälgige _____.",
+    "pron": "YAL-gee-geh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "intersection",
+    "t": "ristmik/risttee",
+    "pron": "REES-meek/REEST-tehh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "north",
+    "t": "põhi",
+    "pron": "PUH-hee",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "south",
+    "t": "lõuna",
+    "pron": "LUHWOH-nah",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "east",
+    "t": "ida",
+    "pron": "EE-dah",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "west",
+    "t": "lääs",
+    "pron": "laahs",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "uphill",
+    "t": "ülesmäge",
+    "pron": "EW-lehs-ma-geh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "downhill",
+    "t": "allamäge",
+    "pron": "AHL-lah-ma-geh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Taxi!",
+    "t": "Takso!",
+    "pron": "TAHK-soh",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me to _____, please.",
+    "t": "Viige mind _____, palun.",
+    "pron": "VEE-geh mihnd, PAH-loon",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "How much does it cost to get to _____?",
+    "t": "Kui palju maksab sõit _____?",
+    "pron": "kuy PAH-lyoo MAHK-sahb syiht?",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me there, please.",
+    "t": "Viige mind sinna, palun.",
+    "pron": "VEE-geh mihnd SIHN-nah, PAH-loon",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Please stop here.",
+    "t": "Palun lõpetage siin.",
+    "pron": "PAH-loon LY-peh-tah-geh seen",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Do you have any rooms available?",
+    "t": "Kas teil on vabu kohti?",
+    "pron": "kahs tayl ohn VAH-buh KOH-tih?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "How much is a room for one person/two people?",
+    "t": "Kui palju maksab tuba ühele/kahele inimesele?",
+    "pron": "kuy PAH-lyuh MAHK-sahb TUH-bah EW-heh-leh/KAH-heh-leh IH-nih-meh-seh-leh?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Does the room come with...",
+    "t": "Kas toa juurde kuulub/kuuluvad...",
+    "pron": "kahs twah YOOHR-deh KOOH-loob/KOOH-loo-vahd",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bedsheets?",
+    "t": "...voodilinad?",
+    "pron": "VOHH-dih-lih-nahd?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a bathroom?",
+    "t": "...vannituba?",
+    "pron": "VAHN-nih-too-bah?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a telephone?",
+    "t": "...telefon?",
+    "pron": "TEH-leh-fohn?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a TV?",
+    "t": "...televiisor?, telekas",
+    "pron": "TEH-leh-vee-sohrr?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "May I see the room first?",
+    "t": "Kas ma tohin enne tuba vaadata?",
+    "pron": "kahs mah TOH-heen EHN-neh tubah SEH-dah VAAH-dah-tah?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have anything quieter?",
+    "t": "Kas teil on mõni vaiksem?",
+    "pron": "kahs tail ohn MER-nee VAYK-sehm?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bigger?",
+    "t": "...suurem?",
+    "pron": "SOO-rehm?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cleaner?",
+    "t": "...puhtam?",
+    "pron": "POO-tahm?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cheaper?",
+    "t": "...odavam?",
+    "pron": "OH-dah-vahm?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "Olgu, ma võtan selle.",
+    "pron": "OHL-goo, mah VEHRR-tahn SEHL-leh",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I will stay for _____ night(s).",
+    "t": "Ma jään _____ ööks.",
+    "pron": "errks",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you suggest another hotel?",
+    "t": "Kas te saate soovitada mõnda teist hotelli?",
+    "pron": "kahs teh SAAH-teh SAW-vee-tah-dah MUHN-dah tayst HOH-tehl-lee?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have a safe?",
+    "t": "Kas teil on seif?",
+    "pron": "kahs tayl ohn sayf",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...lockers?",
+    "t": "...kapp?",
+    "pron": "kahpp",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Is breakfast/supper included?",
+    "t": "Kas hommikueine/õhtueine kuuluvad selle juurde?",
+    "pron": "kahs HOHM-mee-kweh-ee-neh/EWW-tweh-ee-neh KEWW-loo-vahd YEWWR-deh?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "What time is breakfast/supper?",
+    "t": "Mis kell on hommikueine/õhtueine?",
+    "pron": "mihs kehll ohn HOHM-mih-kweh-ee-neh/IH-tweh-ee-neh",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Please clean my room.",
+    "t": "Palun, koristage mu tuba.",
+    "pron": "PAH-loon, KOH-rihs-tah-geh moo TOO-bah",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you wake me at _____?",
+    "t": "Kas te ärataksite mind kell _____?",
+    "pron": "kahs teh A-rah-tahk-sih-teh mihnd kehll_____?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I want to check out.",
+    "t": "Ma soovin ennast välja registreerida.",
+    "pron": "mah SOHH-vihn EHN-nahst VA-lyah REH-gihs-trehh-rih-dah",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you accept American/Australian/Canadian dollars?",
+    "t": "Kas te võtate vastu Ameerika/Austraalia/Kanada dollareid?",
+    "pron": "kahs teh VEW-tah-teh VAHS-too AH-mehh-rih-kah/OWS-trahh-lyah/KAH-nah-dah DOHL-lah-rayd?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept British pounds?",
+    "t": "Kas te võtate vastu Briti naelu (naelsterlinguid)?",
+    "pron": "kahs teh vehh-TAH-teh VAHS-too BRIH-tih NAH-eh-loo (NAH-ehls-tehr-lihn-gayd)?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept credit cards?",
+    "t": "Kas te võtate vastu krediitkaarte?",
+    "pron": "kahs teh VEHH-tah-teh VAHS-too KREH-dihht-kaar-teh?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change money for me?",
+    "t": "Kas te saa(ksi)te mulle raha/valuutat vahetada?",
+    "pron": "kahs teh saa(ksih) teh MOOL-leh RAH-hah/VAH-loo-taht VAH-heh-tah-dah?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get money changed?",
+    "t": "Kus ma saa(ksi)n raha/valuutat vahetada?",
+    "pron": "koos mah saa(ksih)n MOOL-leh RAH-hah/VAH-loo-taht VAH-heh-tah-dah?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change a traveler's check for me?",
+    "t": "Kas te saa(ksi)te mulle reisitšeki/akreditiivi vahetada?",
+    "pron": "kahs teh saa(ksih) teh MOOL-leh RAY-siht-sheh-kih/AHKREH-dih-tiih-vih VAH-heh-tah-dah?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get a traveler's check changed?",
+    "t": "Kus ma saa(ksi)n reisitšeki/akreditiivi vahetada?",
+    "pron": "koos mah saa(ksih) n RAY-siht-sheh-kih/AHKRE-dih-tiih-vih VAH-heh-tah-dah?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "What is the exchange rate?",
+    "t": "Milline on valuuta kurss?",
+    "pron": "MIHL-lih-neh ohn VAH-loo-tah KOO-rahs?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where is an automatic teller machine (ATM)?",
+    "t": "Kus on (üks) rahaautomaat?",
+    "pron": "koos ohn (ewks) RAH-haaow-toh-maht?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "A table for one person/two people, please.",
+    "t": "Laud ühele/kahele (inimesele), palun.",
+    "pron": "LAH-ood EW-heh-leh/KAH-heh-leh (IH-nih-meh-seh-leh), PAH-loon",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look at the menu, please?",
+    "t": "Kas ma saaksin vaadata menüüd, palun?",
+    "pron": "kahs mah TOH-hihn VAA-dah-tah MEH-newwd, PAH-loon",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look in the kitchen?",
+    "t": "Kas ma tohin vaadata köögis?",
+    "pron": "kahs mah TOH-hihn VAA-dah-tah KEHH-gihs?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a house specialty?",
+    "t": "Kas teil on eriroog?",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a local specialty?",
+    "t": "Kas teil on kohalik eriroog?",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I'm a vegetarian.",
+    "t": "Ma olen taimetoitlane.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat pork.",
+    "t": "Ma ei söö sealiha.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat beef.",
+    "t": "Ma ei söö veiseliha.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I only eat kosher food.",
+    "t": "Ma söön ainult koššertoitu.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I only eat halal food.",
+    "t": "Ma söön ainult halaltoitu.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can you make it \"lite\", please?",
+    "t": "Kas te saate seda vähese ravaga teha, palun?",
+    "pron": "...",
+    "note": "less oil/butter/lard",
+    "section": "Eating"
+   },
+   {
+    "en": "fixed-price meal",
+    "t": "fixed-price meal",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "à la carte",
+    "t": "à la carte",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "breakfast",
+    "t": "hommikusöök",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "lunch",
+    "t": "lõuna(söök)",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": "tee",
+    "pron": "...",
+    "note": "meal",
+    "section": "Eating"
+   },
+   {
+    "en": "supper",
+    "t": "õhtusöök",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want _____.",
+    "t": "Ma soovin _____.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want a dish containing _____.",
+    "t": "Ma soovin rooga milles oleks _____.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "chicken",
+    "t": "kana",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beef",
+    "t": "veiseliha",
+    "pron": "it is often simply called \"loomaliha\" (animal/cattle meat) / ...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "fish",
+    "t": "kala ()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "ham",
+    "t": "sink",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "sausage",
+    "t": "vorst",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "cheese",
+    "t": "juust",
+    "pron": "CHOO-st",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "eggs",
+    "t": "munad",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salad",
+    "t": "salat",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) vegetables",
+    "t": "(värsked) köögiviljad",
+    "pron": "\"juurviljad\" refers to edible tubers and roots, e.g. potatoes or beetroot / ...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) fruit",
+    "t": "(värsked) puuviljad",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "bread",
+    "t": "leib",
+    "pron": "laib",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "toast",
+    "t": "röstsai",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "noodles",
+    "t": "nuudlid",
+    "pron": "NUH-dlihd",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "rice",
+    "t": "riis ()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beans",
+    "t": "oad",
+    "pron": "oahd",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a glass of _____?",
+    "t": "Kas ma saaksin klaasi _____?",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a cup of _____?",
+    "t": "Kas ma saaksin kruusi _____?",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a bottle of _____?",
+    "t": "Kas ma saaksin pudeli _____?",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "coffee",
+    "t": "kohv",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": "tee",
+    "pron": "...",
+    "note": "drink",
+    "section": "Eating"
+   },
+   {
+    "en": "juice",
+    "t": "mahl",
+    "pron": "\"jook\" referres to light juice / ...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "water",
+    "t": "vesi",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "mineral water",
+    "t": "mineraalvesi",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(bubbly) water",
+    "t": "(gaseeritud) vesi",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beer",
+    "t": "õlu",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "red/white wine",
+    "t": "punane/valge vein",
+    "pron": "PUH-nahne/vahl-geh vain",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have some _____?",
+    "t": "Kas ma saaksin natuke _____?",
+    "pron": "KAH-s mah SHAK-sin nah-too-ke ____?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salt",
+    "t": "sool",
+    "pron": "soel",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "black pepper",
+    "t": "must pipar",
+    "pron": "MOO-st pee-par",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "butter",
+    "t": "või",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Excuse me, waiter?",
+    "t": "Vabandage, kelner?",
+    "pron": "...",
+    "note": "getting attention of server",
+    "section": "Eating"
+   },
+   {
+    "en": "I'm finished.",
+    "t": "Ma olen lõpetanud.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "It was delicious.",
+    "t": "See oli maitsev.",
+    "pron": "sehh OH-lih MAIT-sehv",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Please clear the plates.",
+    "t": "Palun koristage taldrikud (ära).",
+    "pron": "PAH-loon KOH-rihs-tah-geh TAHL-drih-kood ('A-rah')",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "The check, please.",
+    "t": "Arve, palun.",
+    "pron": "AHR-veh, PAH-loon",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Do you serve alcohol?",
+    "t": "Kas te serveerite alkoholi?",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Is there table service?",
+    "t": "Kas on lauateenindus?",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A beer/two beers, please.",
+    "t": "Õlu/kaks õlut, palun.",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A glass of red/white wine, please.",
+    "t": "Klaas punast/valget veini, palun.",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A pint, please.",
+    "t": "Üks pint, palun.",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A bottle, please.",
+    "t": "Üks pudel, palun.",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "whiskey",
+    "t": "viski",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "vodka",
+    "t": "viin",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "rum",
+    "t": "rumm",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "water",
+    "t": "vesi",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "club soda",
+    "t": "mullivesi",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "tonic water",
+    "t": "toonik",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "orange juice",
+    "t": "apelsinimahl",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "coke",
+    "t": "koola",
+    "pron": "...",
+    "note": "soda",
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have any bar snacks?",
+    "t": "Kas teil on (baari)suupisteid?",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "One more, please.",
+    "t": "Palun, üks veel.",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Another round, please.",
+    "t": "Another round, please.",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "When is closing time?",
+    "t": "Millal on sulgemisaeg?",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have this in my size?",
+    "t": "Kas teil on seda minu suuruses?",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "How much is this?",
+    "t": "Kui palju see maksab?",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "That's too expensive.",
+    "t": "See on liiga kallis.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Would you take _____?",
+    "t": "Kas te võtaksite _____?",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "expensive",
+    "t": "kallis",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "cheap",
+    "t": "odav",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I can't afford it.",
+    "t": "Ma ei saa seda endale lubada.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I don't want it.",
+    "t": "Ma ei soovi seda.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "You're cheating me.",
+    "t": "Te petate mind.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I'm not interested.",
+    "t": "Ma pole huvitatud. (..)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "Olgu, ma võtan selle.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Can I have a bag?",
+    "t": "Kas ma saaksin koti?",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Do you ship (overseas)?",
+    "t": "Kas te transpordite (üle mere)?",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I need...",
+    "t": "Mul on vaja...",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...toothpaste.",
+    "t": "...hambapastat.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a toothbrush.",
+    "t": "...hambaharja.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...tampons.",
+    "t": "...tampoone.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...soap.",
+    "t": "...seepi.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...shampoo.",
+    "t": "...šampooni.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...pain reliever.",
+    "t": "...valuvaigistit.",
+    "pron": "...",
+    "note": "e.g., aspirin or ibuprofen or...",
+    "section": "Shopping"
+   },
+   {
+    "en": "...cold medicine.",
+    "t": "...nohurohtu.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...stomach medicine.",
+    "t": "...kõhu(valu)ravimit.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a razor.",
+    "t": "...žiletti/pardlit.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an umbrella.",
+    "t": "...vihmavarju.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...sunblock lotion.",
+    "t": "...päikesekreemi.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a postcard.",
+    "t": "...postkaarti.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...postage stamps.",
+    "t": "...postmarke.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...batteries.",
+    "t": "...patareisid.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...writing paper.",
+    "t": "...kirjutuspaberit.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a pen.",
+    "t": "...pastakat, pastapliiatsit.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a pencil.",
+    "t": "...(harilikku) pliiatsit",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language book.",
+    "t": "...ingliskeelset raamatut.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language magazine.",
+    "t": "...ingliskeelset ajakirja.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-language newspaper.",
+    "t": "...ingliskeelset ajalehte.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-Estonian dictionary.",
+    "t": "...Inglise-Eesti sõnaraamatut.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I want to rent a car.",
+    "t": "Ma tahan/soovin rentida autot.",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Can I get insurance?",
+    "t": "Kas ma võin saada kindlustust?",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "stop",
+    "t": "stop",
+    "pron": "...",
+    "note": "on a street sign",
+    "section": "Driving"
+   },
+   {
+    "en": "one way",
+    "t": "ühesuunaline liiklus",
+    "pron": "one way traffic",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "yield",
+    "t": "teed andma",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "no parking",
+    "t": "parkimine keelatud",
+    "pron": "parking denied",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "speed limit",
+    "t": "kiiruspiirang",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "gas (petrol) station",
+    "t": "bensiinijaam, tankla",
+    "pron": "... / ...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "petrol",
+    "t": "bensiin, kütus",
+    "pron": "... / ...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "diesel",
+    "t": "diiselkütus, diisel",
+    "pron": "... / ...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "I haven't done anything wrong.",
+    "t": "Ma pole midagi valesti teinud.",
+    "pron": "...",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "It was a misunderstanding.",
+    "t": "See oli arusaamatus.",
+    "pron": "...",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Where are you taking me?",
+    "t": "Kuhu te mind viite?",
+    "pron": "...",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Am I under arrest?",
+    "t": "Kas ma olen arreteeritud (aresti all)?",
+    "pron": "...",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I am an American/Australian/British/Canadian citizen.",
+    "t": "Ma olen Ameerika/Austraalia/Briti/Kanada kodanik.",
+    "pron": "...",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to the American/Australian/British/Canadian embassy/consulate.",
+    "t": "Ma soovin rääkida Ameerika/Austraalia/Briti/Kanada saatkonnaga/konsulaadiga.",
+    "pron": "...",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to a lawyer.",
+    "t": "Ma soovin rääkida advokaadiga.",
+    "pron": "...",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Can I just pay a fine now?",
+    "t": "Kas ma võin nüüd lihtsalt trahvi ära tasuda?",
+    "pron": "...",
+    "note": null,
+    "section": "Authority"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

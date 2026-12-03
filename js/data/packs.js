@@ -2,6 +2,8 @@
 // for offline use), so the app stays small while every pack language is fully studiable.
 import { makeCourse } from './courses/_make.js';
 import { COURSES, extend } from './courses/index.js';
+import { cultureUnits } from './culture.js';
+import { prosodyUnits } from './prosody.js';
 import { packByCode } from './pack-index.js';
 import { CATALOG, byId, EXTRA_PACKS } from './catalog.js';
 
@@ -31,6 +33,11 @@ const chunkCache = new WeakMap();
 const tokensOf = (text, chars) => chars ? [...text.toLowerCase()].filter(ch => /\p{L}/u.test(ch)) : (text.toLowerCase().match(/[\p{L}\p{M}'’-]+/gu) || []);
 /** Sentences of a band held back for examinations: a tenth (at least 20) of a large band, a fifth of a small one, none when the band is tiny. */
 export const reserveCount = n => (n >= 80 ? Math.max(20, Math.floor(n * 0.1)) : n >= 20 ? Math.floor(n * 0.2) : 0);
+/** Recorded sentences a band should hold back for the listening examination: max(4, a tenth of its recorded rows), never more than a quarter of them. */
+export const listenReserveTarget = nAudio => Math.min(Math.max(4, Math.floor(nAudio * 0.1)), Math.floor(nAudio / 4));
+/** Pack of native recordings without CEFR-graded text (FLEURS listening, OpenSLR dictation): 'fleurs', 'openslr' or null. */
+export const nativeAudioSrc = pack => { const src = packByCode[pack.code]?.src; return src === 'fleurs' || src === 'openslr' ? src : null; };
+const sample = (arr, k) => { const out = []; if (k <= 0 || !arr.length) return out; const step = arr.length / k; for (let i = 0; i < k && i < arr.length; i++) out.push(arr[Math.floor(i * step + step / 2)]); return out; };   // systematic sample across the (difficulty-ordered) list
 export function chunkPack(pack) {
   if (chunkCache.has(pack)) return chunkCache.get(pack);
   const rank = new Map((pack.words || []).map((w, i) => [w[0], i]));
@@ -41,16 +48,53 @@ export function chunkPack(pack) {
   const seen = new Set();
   const chunks = [];
   chunks.reserved = [];   // held back from every lesson: the examinations draw from these first (docs/MISSION.md)
-  for (const band of BANDS) {
+  const native = nativeAudioSrc(pack);
+  // Pass 1: the original reserve per band (unchanged, so existing reserved sentences and units stay as they were).
+  const bands = BANDS.map(band => {
     const all = order.filter(r => r[3] === band);
     const nres = reserveCount(all.length);
     const step = nres ? all.length / nres : 0;
     const keep = new Set(); for (let i = 0; i < nres; i++) keep.add(Math.floor(i * step + step / 2));   // systematic sample across the difficulty range
-    const rows = all.filter((r, i) => !keep.has(i));
-    chunks.reserved.push(...all.filter((r, i) => keep.has(i)).map(r => [r, band]));
+    return { band, all, kept: all.filter((r, i) => keep.has(i)), rows: all.filter((r, i) => !keep.has(i)), extra: new Set() };
+  });
+  // Pass 2: listening examinations need real recordings. Rows added here leave their unit (the unit keeps its number).
+  if (!native) {
+    for (const b of bands) {
+      const nAudio = b.all.filter(r => r[4]).length;
+      const have = b.kept.filter(r => r[4]).length, want = listenReserveTarget(nAudio);
+      if (have < want) for (const r of sample(b.rows.filter(r => r[4]), want - have)) b.extra.add(r);
+    }
+  } else {
+    // FLEURS and OpenSLR clips: a deterministic sixth of the pack is reserved for examinations, never shown in lessons.
+    let quota = Math.floor(pack.s.length / 6) - bands.reduce((s, b) => s + b.kept.length, 0);
+    if (native === 'openslr') {
+      // Dictation clips keep their estimated band; give as many bands as possible the four recordings a paper needs
+      // (largest bands first, at most a quarter of a band) before spreading the rest.
+      for (const b of [...bands].sort((x, y) => y.all.length - x.all.length || BANDS.indexOf(y.band) - BANDS.indexOf(x.band))) {
+        const add = Math.max(0, Math.min(4 - b.kept.length, quota, Math.floor(b.all.length / 4) - b.kept.length));
+        for (const r of sample(b.rows, add)) b.extra.add(r);
+        quota -= add;
+      }
+    }
+    const rest = bands.flatMap(b => b.rows.filter(r => !b.extra.has(r)).map(r => [r, b]));
+    for (const [r, b] of sample(rest, Math.max(0, quota))) b.extra.add(r);
+  }
+  // FLEURS sentences are FLORES-200 sentences from English Wikinews, Wikijunior and Wikivoyage read aloud by native
+  // speakers: encyclopaedic, not graded learner material. Their reserved clips are therefore placed only at B2 or C1,
+  // split by length (the shorter half B2, the longer half C1); exam.js says so in its note. An estimate, not a grading.
+  const fleursBand = new Map();
+  if (native === 'fleurs') {
+    const res = bands.flatMap(b => [...b.kept, ...b.extra]).sort((x, y) => [...x[1]].length - [...y[1]].length || x[0] - y[0]);
+    res.forEach((r, i) => fleursBand.set(r, i < Math.floor(res.length / 2) ? 'B2' : 'C1'));
+  }
+  for (const { band, kept, rows, extra } of bands) {
+    chunks.reserved.push(...[...kept, ...rows.filter(r => extra.has(r))].map(r => [r, fleursBand.get(r) || band]));
     const parts = [];
     for (let i = 0; i < rows.length; i += UNIT_SIZE) parts.push(rows.slice(i, i + UNIT_SIZE));
     if (parts.length > 1 && parts[parts.length - 1].length < MIN_UNIT) parts[parts.length - 2].push(...parts.pop());
+    // units are cut as before and then lose their newly reserved rows, so unit numbers and contents stay stable
+    for (let k = 0; k < parts.length; k++) parts[k] = parts[k].filter(r => !extra.has(r));
+    for (let k = parts.length - 1; k >= 0; k--) if (!parts[k].length) parts.splice(k, 1);
     parts.forEach((part, k) => {
       const toks = new Set(part.flatMap(r => tokensOf(r[1], pack.charTokens)));
       const fresh = [...toks].filter(t => !seen.has(t) && rank.has(t) && t.length > (pack.charTokens ? 0 : 1)).sort((a, b) => rank.get(a) - rank.get(b)).slice(0, 3);
@@ -70,7 +114,8 @@ export function sentenceEntries(pack, unitBase = 0) {
   return [
     ...chunks.flatMap((c, i) => c.rows.map((r, j) => ({ ...entry(r), u: unitBase + i + 1, nw: c.newIn[j]?.length ? c.newIn[j] : null }))),
     // reserved sentences belong to no unit (u: -1): never shown in a lesson, drawn by the level examinations
-    ...chunks.reserved.map(([r]) => ({ ...entry(r), u: -1, reserved: true })),
+    // (a FLEURS clip carries the examination band chunkPack gave it, B2 or C1 by length, and says so in `bandBy`)
+    ...chunks.reserved.map(([r, band]) => ({ ...entry(r), ...(band !== r[3] ? { lvl: band, cat: `sentences ${band}` } : {}), ...(nativeAudioSrc(pack) === 'fleurs' ? { bandBy: 'length' } : {}), u: -1, reserved: true })),
   ];
 }
 
@@ -328,6 +373,7 @@ async function addGenerated(courseId, catId) {
     add.units.push(...units); add.grammar.push(...grammar); base += units.length;
     add.sources.push({ title: 'Pronunciation — English Wiktionary IPA via kaikki.org', use: `${units.length} “Sounds” units (${sounds.license}).` });
   }
+  { const pr = prosodyUnits(await loadGenerated('prosody', catId), base, course); if (pr.units.length) { add.units.push(...pr.units); add.grammar.push(...pr.grammar); add.vocab.push(...pr.vocab); base += pr.units.length; add.sources.push({ title: 'Pronunciation A2–C1 — stress, intonation, shadowing (data/prosody)', use: `${pr.units.length} “Pronunciation” units: stress computed from English Wiktionary IPA (CC BY-SA 4.0 / GFDL), WALS (CC BY 4.0), Tatoeba recordings.` }); } }
   const comp = [];
   let cn = 0;   // comprehension units numbered after the units added above
   if (belebele?.passages?.length) {
@@ -351,6 +397,12 @@ async function addGenerated(courseId, catId) {
     }
     base += cn;
     add.sources.push({ title: 'Belebele reading comprehension (Meta AI, 2023)', use: `${belebele.n} FLORES passages with ${belebele.questions} questions in the language (${belebele.license}).` });
+  }
+  const culture = await loadGenerated('culture-units', catId);   // attested culture/register units (js/data/culture.js)
+  if (culture?.units?.length) {
+    const cu = cultureUnits(culture, base);
+    add.units.push(...cu.units); add.grammar.push(...cu.grammar); add.vocab.push(...cu.vocab); (add.writing ||= []).push(...cu.writing); base += cu.units.length;
+    add.sources.push(...(culture.sources || []).map(x => ({ title: x.title, use: `Culture and register notes, quoted (${culture.license}); ${x.url}` })));
   }
   const pu = profileUnit(profile, course, base + 1);
   if (pu) { add.units.push(pu.unit); add.grammar.push(pu.grammar); add.sources.push({ title: 'How the language works — WALS and Grambank', use: `${profile.facts.length} typological facts (${profile.license}).` }); }

@@ -1,0 +1,2200 @@
+{
+ "id": "tw",
+ "name": "Twi (Akan)",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "ak",
+ "countries": [
+  {
+   "name": "Ghana",
+   "iso2": "GH",
+   "share": 39,
+   "cldrStatus": "official_regional",
+   "url": "https://en.wikivoyage.org/wiki/Ghana",
+   "rev": 5425343,
+   "respect": [
+    "Ramadan is the 9th and holiest month in the Islamic calendar and lasts 29–30 days. Muslims fast every day for its duration and most restaurants will be closed until the fast breaks at dusk. Nothing (including water and cigarettes) is supposed to pass through the lips from dawn to sunset. Non-Muslims are exempt from this, but should still refrain from eating or drinking in public as this is considered very impolite. Working hours are decreased as well in the corporate world. Exact dates of Ramadan depend on local astronomical observations and may vary somewhat from country to country. Ramadan concludes with the festival of Eid al-Fitr, which may last several days, usually three in most countries.",
+    "18 February – 19 March 2026 (1447 AH)",
+    "8 February – 8 March 2027 (1448 AH)",
+    "28 January – 25 February 2028 (1449 AH)",
+    "16 January – 12 February 2029 (1450 AH)",
+    "If you're planning to travel to Ghana during Ramadan, consider reading Travelling during Ramadan.",
+    "Do try to pick up on respectful practice (such as not eating or offering with your left hand), but in general Ghanaians are quite accepting of tourists getting it wrong. Greetings are very important. Ghanaians are not forgiving of people who do not take time to greet others. Sometimes greetings come in the form of a salute accompanied by a \"good morning\" or \"good afternoon\". The expected response is the same (a salute with a \"good morning or afternoon\"). Inquiring how the person is doing is also a good idea.",
+    "The Ghanaian hand shake is a typical handshake, quickly followed by the snapping of thumb and middle finger. The technique will be introduced to you the first time you shake hands; it will take you by surprise as it involves sliding your hand down the other persons hand, taking their middle finger between your thumb and middle finger as they take your middle finger between their thumb and middle finger, then snapping your finger together as they do likewise. It is unique. Smile, make new friends, and give them a Ghanaian handshake: they will smile and nod!",
+    "Travellers are not expected to dress like you are a Ghanaian, but if you are attending a significant event, dress appropriately to convey respect. This could mean wearing black (or black with red), modest clothing to the funeral of an adult, but a brightly coloured dress to a wedding. As a country with many traditions, it may be best and simplest to ask your hosts what will be most suitable. For example, the preferred funeral attire may be white with a few black touches if the person was very old, or normally coloured clothing if the family is Muslim."
+   ],
+   "talk": [
+    "English is both the official language and the lingua franca between Ghana's many peoples. English speakers will have no trouble communicating their needs anywhere in the country; Ghanaians usually speak English quite fluently, albeit with a strong accent and some quirks. Official government documents are in English, but there are over 40 distinct languages spoken in Ghana including Twi/Fante in the Ashanti and Fante regions, Akuapem/Krobo in eastern Ghana, Ga in Greater Accra, Ewe east of Lake Volta, Dagbani, and so on. \"Obruni\", the Akan word for foreigner literally means \"white man\", is generally shouted at any tourist in the more heavily trafficked areas, black or white, male or female.",
+    "In the northern regions and among Ghanaian Muslims in general, the Hausa language is also used as a lingua franca."
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Twi phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Twi_phrasebook",
+  "rev": 5043771,
+  "pronunciation": [],
+  "register": [],
+  "phrases": [
+   {
+    "en": "OPEN",
+    "t": "Bie",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "CLOSED",
+    "t": "To Pɔn",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "ENTRANCE",
+    "t": "Bra (verb), Ɛkwan (noun)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "EXIT",
+    "t": "Pue (verb), Apueeɛ (noun)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "PUSH",
+    "t": "Pia mu",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "PULL",
+    "t": "Twe",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "TOILET",
+    "t": "Agyananbea",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "MEN",
+    "t": "Barima (singular) / Mmɛmma (plural)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "WOMEN",
+    "t": "Ɔbaa (singular) / Mmaa (plural)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "FORBIDDEN",
+    "t": "Si ho kwan",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "Wo ho te sεn?",
+    "pron": "woho te-SAIN",
+    "note": "formal",
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "Ɛte sεn? / Mpɔ mu te sεn?",
+    "pron": "optional",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "Fine, thank you.",
+    "t": "Me ho yε, medaase. / Ɛyε. / Bɔkɔɔ. (Optional. Literally \"soft\". The \"ɔ\" is pronounced like \"o\" is rot, but the \"ɔɔ\" means that the sound is extended.)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "And you?",
+    "t": "Na wo nso ε?",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "Wo din de sɛn? / Wɔfrɛ wo sɛn? / Wode sɛn? / Yɛfrɛ wo sɛn? (lit. They call you how?)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "My name is ______.",
+    "t": "Me din de ______.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "How old is he/she?",
+    "t": "Wadi mfeɛ ahe/sɛn?",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "How old are you?",
+    "t": "Woadi mfeɛ ahe/sɛn?",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Nice to meet you.",
+    "t": "M’ani agye sɛ yɛahyia.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please.",
+    "t": "Mepa wo kyɛw. / Mepaa kyɛw. Shorter and most common version",
+    "pron": "meh-paw-chow",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you.",
+    "t": "Meda wo ase. / Medaase. Shorter and most common version",
+    "pron": "mih-daah-wah-sih",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "You're welcome.",
+    "t": "Ɛnyε hwee.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes.",
+    "t": "Aane. (pronounced like a nasal “eye”)",
+    "pron": "ai-in",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No.",
+    "t": "Dabi.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "OK.",
+    "t": "Yoo.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Mepa wo kyɛw.",
+    "pron": null,
+    "note": "getting attention",
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Wose dɛn? / Ka no bio.",
+    "pron": null,
+    "note": "begging pardon",
+    "section": "Basics"
+   },
+   {
+    "en": "I'm sorry.",
+    "t": "Kosɛ. / Kafra.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye.",
+    "t": "Nante yie. (lit. walk well) / Yɛbɛhyia bio. (lit. we will/shall meet again) / Ɛnneɛ akyire yi.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I can't speak Twi [well].",
+    "t": "Mente Twi.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak English?",
+    "t": "Wote Borɔfo? (This is actually \"You hear/understand English?\". In Twi, \"Do you speak ______?\" is not often used.)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Is there someone here who speaks English?",
+    "t": "Obi wɔ ha a ɔka Borɔfo? / Obi wɔ ha a ɔte Borɔfo?",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Help!",
+    "t": "Boa me!",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning",
+    "t": "Me ma wọ akye. (mih-Maa-waa-chi) / Maakye. (Maa-chi). Shorter version.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good afternoon.",
+    "t": "Me ma wo aha. (mih-Maa-waa-ha) / Maaha. (Maa-ha). Shorter version",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good evening.",
+    "t": "Me ma wo adwo. (mih-Maa-waa-jo) The \"o\" in adwo (aa-jo) is pronounced similarly to a quick \"ou\" sound in \"cous cous\" / Maadwo. (Maa-jo) Shorter version",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night.",
+    "t": "Da yie. (dah-yey)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "* Yaa nua",
+    "t": "(Response to a person who is of similar age to you, i.e. a friend or brother/sister)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "(Response to an elder female, usually one or more generations above you)",
+    "t": "* Yaa εna",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "* Yaa agya",
+    "t": "(Response to an elder male, usually one or more generations above you) The first letter of agya, \"a\", is pronounced like the first \"e\" in \"edge\" Therefore it is pronounced as \"Edga\"",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "* Yaa asɔn",
+    "t": "(Response to a younger person or a very young person, usually one generation or more below you.)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Welcome.",
+    "t": "Akwaaba.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you. Meda wo ase.",
+    "t": "Medaase pii. (lit. I greatly thank you. Its something that would be said if someone is to be invited into someone’s home for the first time.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand.",
+    "t": "Mente aseɛ.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where’s the toilet/washroom?",
+    "t": "Agyananbea no wɔ he?",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "How do we say ______ in Twi?",
+    "t": "Sɛn na yɛka ______ wɔ Twi mu?",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Leave me alone.",
+    "t": "Firi me so.",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Get out of here!",
+    "t": "Firi hɔ kɔ (lit. Leave here and go)",
+    "pron": null,
+    "note": "anger",
+    "section": "Problems"
+   },
+   {
+    "en": "Don't touch me!",
+    "t": "Gyae me!",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'll call the police.",
+    "t": "Mεfrε polisi.",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Police!",
+    "t": "Polisi!",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Stop them, they are a thief!",
+    "t": "Kye no, ɔyε korɔmfoɔ!",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need your help.",
+    "t": "Mehia wo mmoa.",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "It’s an emergency.",
+    "t": "...",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm lost.",
+    "t": "Mayera.",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I've lost my bag.",
+    "t": "Mayera me baage.",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I've lost my wallet.",
+    "t": "Mayera me sika bɔtɔ.",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm sick.",
+    "t": "Meyare. / Me ho mfa me. (lit. My body is not well)",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need a doctor.",
+    "t": "Mehia dɔkota.",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Can I use your phone/mobile phone?",
+    "t": "Mebetumi a yuso wo fon?",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "0",
+    "t": "ohunu/hwee",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1",
+    "t": "baako",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2",
+    "t": "mmienu",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "3",
+    "t": "mmiɛnsa",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "4",
+    "t": "ɛnan",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "5",
+    "t": "enum",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "6",
+    "t": "nsia",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "7",
+    "t": "nson",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "8",
+    "t": "nwɔtwe",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "9",
+    "t": "nkron",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10",
+    "t": "edu",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "11",
+    "t": "dubaako",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "12",
+    "t": "dumienu",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "13",
+    "t": "dumiɛnsa",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "14",
+    "t": "dunan",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "15",
+    "t": "dunum",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "16",
+    "t": "dunsia",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "17",
+    "t": "dunson",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "18",
+    "t": "dunwɔtwe",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "19",
+    "t": "dunkron",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "20",
+    "t": "aduonu",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "21",
+    "t": "aduonu baako",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "22",
+    "t": "aduonu mmienu",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "23",
+    "t": "aduonu mmiɛnsa",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "30",
+    "t": "aduasa",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "40",
+    "t": "aduanan",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "50",
+    "t": "aduonum",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "60",
+    "t": "aduosia",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "70",
+    "t": "aduɔson",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "80",
+    "t": "aduɔwɔtwe",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "90",
+    "t": "aduɔkron",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100",
+    "t": "ɔha",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "200",
+    "t": "ahanu",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "300",
+    "t": "ahasa",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000",
+    "t": "apem",
+    "pron": null,
+    "note": "one thousand",
+    "section": "Numbers"
+   },
+   {
+    "en": "2,000",
+    "t": "mpem mmienu/mpenu",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10,000",
+    "t": "mpem du",
+    "pron": null,
+    "note": "ten thousand",
+    "section": "Numbers"
+   },
+   {
+    "en": "100,000",
+    "t": "mpem ɔha",
+    "pron": null,
+    "note": "one hundred thousand",
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000",
+    "t": "ɔpepem",
+    "pron": null,
+    "note": "one million",
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000,000",
+    "t": "ɔpepepem",
+    "pron": null,
+    "note": "one billion",
+    "section": "Numbers"
+   },
+   {
+    "en": "now",
+    "t": "seesei ara",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "later",
+    "t": "akyire yi",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "before",
+    "t": "akyi",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "morning",
+    "t": "anɔpa",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "afternoon",
+    "t": "awiaberɛ",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "evening",
+    "t": "anwummerɛ",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "night",
+    "t": "anadwo",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "What time is it?",
+    "t": "Abɔ sɛn? (literally \"It has hit what?\")",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "It is _____.",
+    "t": "Abɔ _____. (literally “It has hit\")",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "morning",
+    "t": "anɔpa",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "one o'clock AM",
+    "t": "anɔpa dɔnko",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock AM",
+    "t": "nnɔnmienu",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "afternoon",
+    "t": "awia",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "one o'clock PM",
+    "t": "awia dɔnko",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock PM",
+    "t": "awia nnɔnmienu",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "night",
+    "t": "anadwo",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "ten o'clock PM",
+    "t": "anadwo nnɔdu",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "midnight",
+    "t": "anadwo dasuom",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "_____ second",
+    "t": "anibɔ _____",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ minute",
+    "t": "simma _____",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ hour",
+    "t": "dɔnhwere _____",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ day",
+    "t": "da _____",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ week",
+    "t": "nnawɔtwe _____",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ month",
+    "t": "bosome _____",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ year",
+    "t": "mfe _____",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "fo",
+    "t": "guilty verdict (passing sentence); judgement day",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "bemim",
+    "t": "not guilty verdict (passing sentence); judgement day",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "nwuna",
+    "t": "sleep (death) day; funerals day; covered day",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "nkyi",
+    "t": "behind (hate-taboo) day; destroyed day.",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "kuro",
+    "t": "town (ie. political) day; royal day",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "kwa",
+    "t": "for nothing ('just like that', free, unrestrained) day, servant day",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "mono",
+    "t": "fresh (starting) day",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "today",
+    "t": "ɛnnɛ",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "yesterday",
+    "t": "ɛnnora",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "tomorrow",
+    "t": "ɔkyena",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "this week",
+    "t": "nnawɔtwe wei (literally \"week, this\")",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "last week",
+    "t": "nnawɔtwe a ɛtwaa mu no (literally \"the week that passed\")",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "next week",
+    "t": "nnawɔtwe akyi (literally \"one week later)",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Sunday",
+    "t": "Kwasiada",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Monday",
+    "t": "Ɛdwoada",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Tuesday",
+    "t": "Ɛbenada",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Wednesday",
+    "t": "Wukuada",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Thursday",
+    "t": "Yawoada",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Friday",
+    "t": "Efiada",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Saturday",
+    "t": "Memeneda",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "January",
+    "t": "Ɔpɛpɔn",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "February",
+    "t": "Ɔgyefoɔ",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "March",
+    "t": "Ɔbɛnem",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "April",
+    "t": "Oforisuo",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "May",
+    "t": "Kotonimma",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "June",
+    "t": "Ayɛwohomumɔ",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "July",
+    "t": "Kitawonsa",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "August",
+    "t": "Ɔsanaa",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "September",
+    "t": "Ɛbɔ",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "October",
+    "t": "Ahinime",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "November",
+    "t": "Obubuo",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "December",
+    "t": "Ɔpɛnimma",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "Ɔpɛ Bere",
+    "t": "December – March (4 months)",
+    "pron": null,
+    "note": null,
+    "section": "Seasons"
+   },
+   {
+    "en": "Asusue Bere",
+    "t": "April – June (3 months)",
+    "pron": null,
+    "note": null,
+    "section": "Seasons"
+   },
+   {
+    "en": "Ofupɛ Bere",
+    "t": "July – August (2 months)",
+    "pron": null,
+    "note": null,
+    "section": "Seasons"
+   },
+   {
+    "en": "Bamporɔ Bere",
+    "t": "September – November (3 months)",
+    "pron": null,
+    "note": null,
+    "section": "Seasons"
+   },
+   {
+    "en": "black",
+    "t": "tuntum",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "white",
+    "t": "fitaa /fufuo",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "gray",
+    "t": "nsonso",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "red",
+    "t": "kɔkɔɔ",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "blue",
+    "t": "bibire",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "yellow",
+    "t": "akokɔsradeɛ",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "green",
+    "t": "ahabammono",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "orange",
+    "t": "ankaahono / ɔrengye",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "purple",
+    "t": "beredum / afasebiri",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "brown",
+    "t": "ahaban dada / dodoeɛ",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "pink",
+    "t": "memen",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "How much is a ticket to _____?",
+    "t": "Sɛ me kɔ _____, tekiti baako bɛyɛ sɛn?",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "One ticket to _____, please.",
+    "t": "Mepa wo kyɛw, mame _____ tekiti baako.",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where does this train/bus go?",
+    "t": "Keteke wei bɛkɔ he? (train) / Ɛhyɛn/Bɔɔso/Trotro wei bɛkɔ he? (bus)",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where is the train/bus to _____?",
+    "t": "Ɛhefa na keteke a ɛkɔ _____ wɔ? (train) / Ɛhefa na bɔɔso/hyɛn/trotro a ɛkɔ _____ wɔ? (bus)",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Does this train/bus stop in _____?",
+    "t": "Mepa wo kyɛw keteke wei bɛfa/bɛgyina _____ anaa? (train): Mepa wo kyɛw bɔɔso/hyɛn/trotro wei bɛfa/bɛgyina _____ anaa? (bus)",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "When does the train/bus for _____ leave?",
+    "t": "Berɛ bɛn na keteke a ɛkɔ _____ bɛfiri ha? (train) (literally “What time will the train that is going to _____ leave here?”) / Berɛ bɛn na bɔɔso/hyɛn/trotro a ɛkɔ _____ bɛfiri ha? (bus) (literally “What time will the bus that is going to _____ leave here?”)",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "When will this train/bus arrive in _____?",
+    "t": "Berɛ ben na keteke bɛ duru _____? (train) / Berɛ ben na bɔɔso/hyɛn/trotro bɛ duru _____? (bus)",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "How do I get to _____?",
+    "t": "Sɛ me kɔ _____ mɛfa kwan bɛn?",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the train station?",
+    "t": "keteke stehyɛn no?",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the bus station?",
+    "t": "bɔɔso/trotro stehyɛn no?",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the airport?",
+    "t": "ɛɛpɔte/wiemhyɛn gyinabea no?",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...downtown?",
+    "t": "...",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the youth hostel?",
+    "t": "...",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the _____ hotel?",
+    "t": "_____ hotɛl/hɔhofie no?",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the American/Canadian/Australian/British consulate?",
+    "t": "American/Canadian/Australian/UK embassy? (These words are simply understood when said in English.)",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Where are there a lot of...",
+    "t": "Ɛhefa na _____ beberee ɛwɔ?",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...hotels?",
+    "t": "ahɔhofie",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...restaurants?",
+    "t": "adidibea/chop bar",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...bars?",
+    "t": "...",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...sites to see?",
+    "t": "...",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Can you show me on the map?",
+    "t": "Wobetumi akyerɛ me wɔ map no so? / Kyerɛ me wo map no so.",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "street",
+    "t": "ɛkwan",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn left.",
+    "t": "Dane wo benkum so.",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn right.",
+    "t": "Dane wo nifa so.",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "left",
+    "t": "benkum",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "right",
+    "t": "nifa",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "straight ahead",
+    "t": "kɔ w’anim",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "towards the _____",
+    "t": "...",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "past the _____",
+    "t": "...",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "before the _____",
+    "t": "...",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Watch for the _____.",
+    "t": "...",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "intersection",
+    "t": "...",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "north",
+    "t": "atifi",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "south",
+    "t": "anaafoɔ",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "east",
+    "t": "apueeɛ",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "west",
+    "t": "atɔeɛ",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "uphill",
+    "t": "...",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "downhill",
+    "t": "...",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Taxi!",
+    "t": "Taksii!",
+    "pron": null,
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me to _____, please.",
+    "t": "Mepa wo kyɛw fa me kɔ _____.",
+    "pron": null,
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "How much does it cost to get to _____?",
+    "t": "Sɛ mekɔ _____, ɛbɛyɛ sɛn?",
+    "pron": null,
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me there, please.",
+    "t": "Mepa wo kyɛw, fa me kɔ hɔ",
+    "pron": null,
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Do you accept American/Australian/Canadian dollars?",
+    "t": "Mo gye dɔla/Amɛrikafoɔ/Ɔstreliyafoɔ/Kanadafoɔ sika wɔ ha anaa?",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept British pounds?",
+    "t": "Mo gye pounds wɔ ha anaa?",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept euros?",
+    "t": "Mo gye yuro wɔ ha anaa?",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept credit cards?",
+    "t": "Mo gye krɛdit kaade wɔ ha?",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change money for me?",
+    "t": "Wobetumi a sesa me sika ma me?",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get money changed?",
+    "t": "Ɛhefa na mebetumi akɔ sesa sika wɔ?",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change a traveler's check for me?",
+    "t": "...",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get a traveler's check changed?",
+    "t": "...",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "What is the exchange rate?",
+    "t": "...",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where is an automatic teller machine (ATM)?",
+    "t": "Wo nim baabi a ATM baako no wɔ?",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "A table for one person/two people, please.",
+    "t": "Mepa wo kyew mayɛ ɛpono baako.",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look at the menu, please?",
+    "t": "Mepa wo kyew, metumi ahwɛ mɛnyu?",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look in the kitchen?",
+    "t": "Metumi ahwɛ mukaase?",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a house specialty?",
+    "t": "Mo wo adeɛ kama ma yɛn?",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a local specialty?",
+    "t": "Mo wo deɛ ɛfiri fie? / Mo wo deɛ ɛfiri Ghana? / Mo wo aduane a ɛfiri Ghana?",
+    "pron": "literally. Do you guys have something from the house/this country? / literally. Do you guys have something from Ghana? / literally. Do you guys have food from home/the house/this country?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I'm a vegetarian.",
+    "t": "Me taa di atosodeɛ nko ara.",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat pork.",
+    "t": "Mentumi di prakonam. (A direct translation is \"I cannot eat pork.\" The word prako means pig. Nam means meat. In the word \"prakonam\" prako is pronouced more as \"preh koe\")",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat beef.",
+    "t": "Mentumi di nantwinam.",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I only eat kosher food.",
+    "t": "Medi Yudani aduane pɛ.",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want _____.",
+    "t": "Me pɛ _____.",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want a dish containing _____.",
+    "t": "Me pɛ aduane a _____ wɔ mu.",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "chicken",
+    "t": "akokɔ nam",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beef",
+    "t": "nantwinam",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "fish",
+    "t": "nsuomnam",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "pork",
+    "t": "prakonam",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "mutton",
+    "t": "odwannam",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "cheese",
+    "t": "kyiis",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "eggs",
+    "t": "kosua",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salad",
+    "t": "salad",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) vegetables",
+    "t": "atosodeɛ",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) fruit",
+    "t": "aduaba",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "bread",
+    "t": "brodo / paanoo",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "noodles",
+    "t": "taalia / spak / spakɛtii",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "rice",
+    "t": "ɛmo",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beans",
+    "t": "adua",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "soup",
+    "t": "nkwan",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "stew",
+    "t": "frɔyɛ",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a glass of _____?",
+    "t": "Mepa wo kyɛw ma me _____ gyerase baako.",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a cup of _____?",
+    "t": "Mepa kyɛw ma me _____ kɔɔpo baako.",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a bottle of _____?",
+    "t": "Mepa kyɛw ma me _____ bɔtel baako.",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "coffee",
+    "t": "kɔfe",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "milk",
+    "t": "meleke",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": "tii",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "water",
+    "t": "nsuo",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beer",
+    "t": "biɛɛ",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "alcohol",
+    "t": "nsa",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have some _____?",
+    "t": "Mepa kyew, me pɛ _____ kakra. Note: People are more likely to understand where the sentence \"Mo wo _____ kakra?\" (Do you guys have a little _____?) is going because the response to it will either be \"Mepa kyew, aane.\" (Yes, please) or \"Mepa kyew, daabi.\" (No, please)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salt",
+    "t": "nkyene",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "sugar",
+    "t": "asikyire",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "pepper",
+    "t": "mako",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "butter",
+    "t": "bɔta",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Excuse me, waiter?",
+    "t": "Mepa wo kyɛw?",
+    "pron": null,
+    "note": "getting attention of server",
+    "section": "Eating"
+   },
+   {
+    "en": "I'm finished.",
+    "t": "M’awie.",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "It was delicious / tasty.",
+    "t": "Ɛyε dε.",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "This food was very good.",
+    "t": "Aduane wei yε dε pa ara.",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Please clear the plates.",
+    "t": "Mepa wo kyɛw, fa prɛte no kɔ.",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "The check, please.",
+    "t": "Mepa wo kyɛw, fa kyɛke no bra me.",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Do you have this in my size?",
+    "t": "Wowɔ wei baako wɔ me size?",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "How much is this?",
+    "t": "Wei yɛ sɛn?",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "That's too expensive.",
+    "t": "Ne boɔ yɛ den dodo.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Would you take _____?",
+    "t": "Wobɛgye _____?",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I will give you _____ cedis.",
+    "t": "Mɛma wo _____ cedis. (This is a more assertive way of trying to counteroffer a price to favour the buyer. Learning how to bargain effectively is a valuable skill in Ghana. However, taking care not to come off as rude is equally important.)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "expensive",
+    "t": "boɔ yɛ den",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "cheap",
+    "t": "ɛyɛ fo/ boɔ nyɛ den",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I can't afford it.",
+    "t": "Mentumi ntɔ wei. / Mentumi ntua.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I don't want it.",
+    "t": "Menpɛ.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "You're cheating me.",
+    "t": "Wosisi me.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I'm not interested.",
+    "t": "Menpɛ bio. / Mentɔ bio.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "Mɛtɔ wei.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Can I have a bag?",
+    "t": "Wowɔ rɔba?",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Do you ship (overseas)?",
+    "t": "...",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I need...",
+    "t": "Mehia...",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...toothpaste.",
+    "t": "...",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a toothbrush.",
+    "t": "...",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...tampons.",
+    "t": "...",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...soap.",
+    "t": "...samina.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...shampoo.",
+    "t": "...shampoo.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...pain reliever.",
+    "t": "...para.",
+    "pron": null,
+    "note": "e.g., aspirin or ibuprofen",
+    "section": "Shopping"
+   },
+   {
+    "en": "...cold medicine.",
+    "t": "...",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...stomach medicine.",
+    "t": "...",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a razor.",
+    "t": "...yiwan/shaving stick.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an umbrella.",
+    "t": "...kyiniiɛ/umbrella.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...sunblock lotion.",
+    "t": "...",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a postcard.",
+    "t": "...poste kaade.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...postage stamps.",
+    "t": "...poste staampe.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...batteries.",
+    "t": "...batri.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...writing paper.",
+    "t": "...krataa.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a pen.",
+    "t": "...twerɛdua/pɛn.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language books.",
+    "t": "...nwoma ayɛ de sua Borɔfo.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language magazines.",
+    "t": "...magazin.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-language newspaper.",
+    "t": "...amannebɔ krataa",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-English dictionary.",
+    "t": "...",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a mask.",
+    "t": "...nkataanim/maaske.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...souvenir",
+    "t": "...nkaedeɛ/mɛmɛnto.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

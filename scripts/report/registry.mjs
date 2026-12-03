@@ -11,6 +11,7 @@ const { CATALOG, EXTRA_PACKS } = await import(new URL('js/data/catalog.js', root
 const { COURSES } = await import(new URL('js/data/courses/index.js', root));
 const { packByCode } = await import(new URL('js/data/pack-index.js', root));
 const P = await import(new URL('js/data/packs.js', root));
+const EX = await import(new URL('js/core/exam.js', root));
 const Ls = await import(new URL('js/core/lessons.js', root));
 const SP = await import(new URL('js/data/skill-path.js', root));
 const { SCRIPTS } = await import(new URL('js/data/scripts.js', root));
@@ -56,19 +57,28 @@ function levelSkillMatrix(course, l, r, bandN, bandAudio, fleurs, dictation) {
     const wr = (course.writing || []).filter(w => lv(w) === L && w.model).length;
     const words = course.vocab.filter(v => !v.sentence && !v.reserved && (v.lvl === L || unitLevel(v.u) === L)).length + (vocabByLevel[L] || 0);
     const reserved = r.reserved[L] || 0, exam = reserved >= 12;
-    const resAudio = course.vocab.filter(v => v.reserved && v.lvl === L && v.audio).length;
+    // Independent listening (js/core/exam.js): reserved sentences with a real recording at this level (Tatoeba audio, and the
+    // reserved FLEURS / OpenSLR dictation clips at their examination bands), and a paper the level can actually build.
+    const resAudio = EX.recordedReserved(course, L).length;
+    const paper = course.vocab.filter(v => v.sentence && v.en?.[0] && v.lvl === L).length >= EX.EXAM_MIN;
     const spk = SP.SPEAKING_PATH.some(t => t.level === L), wrp = SP.WRITING_PATH.some(t => t.level === L);
+    const sit = (L, kind, held) => (course.writing || []).some(w => w.culture === kind && w.level === L && !!w.reserved === held);
     const regTasks = SP.WRITING_PATH.some(t => t.level === L && t.focus.some(f => RX.register.test(f)));
     out[L] = {
       speaking: cell(dl, spk, exam),
-      listening: cell(dl, (bandAudio[L] || 0) >= 20 || ((L === 'B1' || L === 'B2' || L === 'C1') && fleurs > 0) || dictation > 0, resAudio >= 4),
+      listening: cell(dl, (bandAudio[L] || 0) >= 20 || ((L === 'B1' || L === 'B2' || L === 'C1') && fleurs > 0) || dictation > 0, paper && resAudio >= EX.LISTEN_MIN),
       reading: cell(tx, (bandN[L] || 0) >= 100, exam),
       writing: cell(wr, wrp, exam),
       grammar: cell(g.length, g.some(x => (x.drills || []).length), exam),
       vocabulary: cell(words >= 50, words >= 50, exam),
-      pronunciation: cell(L === 'A1' ? sounds : titled(L, RX.pronunciation), audio, exam && audio),
-      culture: cell(titled(L, RX.culture), dl && titled(L, RX.culture), false),   // no culture assessment exists yet
-      register: L === 'A1' ? cell(true, true, true) : cell(titled(L, RX.register), regTasks, false),   // A1: one neutral register; no register assessment exists yet
+      // practice: recordings, or the level's stress drills; assessment: held-back stress items (exam pronunciation section)
+      // or the speaking section with recordings to imitate
+      pronunciation: cell(L === 'A1' ? sounds : titled(L, RX.pronunciation), audio || course.grammar.some(g => g.level === L && /^Pronunciation/.test(g.title || '') && (g.drills || []).length),
+        course.units.filter(u => u.level === L && Array.isArray(u.assess)).reduce((n, u) => n + u.assess.length, 0) >= 3 || (exam && audio)),
+      // culture/register (js/data/culture.js): instruction = a unit teaching it at L; practice = situation tasks in lessons;
+      // assessment = held-back situation tasks (production, never shown in lessons)
+      culture: cell(titled(L, RX.culture), sit(L, 'culture', false), sit(L, 'culture', true)),
+      register: L === 'A1' ? cell(true, true, true) : cell(titled(L, RX.register), sit(L, 'register', false) || (regTasks && titled(L, RX.register)), sit(L, 'register', true)),   // A1: one neutral register
     };
   }
   const cells = Object.entries(out).flatMap(([L, row]) => Object.entries(row).map(([k, c]) => [L, k, c]));
@@ -113,7 +123,7 @@ for (const l of CATALOG) {
   r.texts = course?.texts?.length || 0; r.corpusTexts = course?.corpusTexts || 0; r.patternUnits = course?.patternUnits || 0; r.topicUnits = course ? course.units.filter(u => u.part === 'Topics').length : 0; r.formUnits = course ? course.units.filter(u => u.part === 'Forms').length : 0; r.soundUnits = course ? course.units.filter(u => u.part === 'Sounds').length : 0; r.everydayUnits = course ? course.units.filter(u => u.part === 'Everyday').length : 0; r.comprehensionUnits = course ? course.units.filter(u => u.part === 'Comprehension').length : 0; r.profileFacts = course ? (course.units.find(u => u.part === 'Profile')?.size || 0) : 0;
   r.generatedUnits = r.patternUnits + r.topicUnits + r.formUnits + r.soundUnits + r.everydayUnits + r.comprehensionUnits + (r.profileFacts ? 1 : 0) + r.corpusTexts;
   // Reserved examination material: sentences (and comprehension passages) no lesson shows, per level
-  r.reserved = course ? Object.fromEntries(CEFR.slice(0, 5).map(L => [L, course.vocab.filter(v => v.reserved && v.lvl === L).length])) : {};
+  r.reserved = course ? Object.fromEntries(CEFR.slice(0, 5).map(L => [L, course.vocab.filter(v => v.reserved && v.en?.[0] && v.lvl === L).length])) : {};   // with English: what exam.js can use beyond listening (dictation-only clips count for listening only)
   r.reservedPassages = course ? (course.comprehension || []).filter(t => t.reserved).length : 0;
   const outline = course ? Ls.courseOutline(course) : null;
   r.units = outline?.units ?? 0; r.lessons = outline?.lessons ?? 0;

@@ -1,0 +1,2711 @@
+{
+ "id": "bos",
+ "name": "Bosnian",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "bs",
+ "countries": [
+  {
+   "name": "Bosnia",
+   "iso2": "BA",
+   "share": 99,
+   "cldrStatus": "official",
+   "url": "https://en.wikivoyage.org/wiki/Bosnia_and_Herzegovina",
+   "rev": 5424458,
+   "respect": [
+    "It is of utmost importance to respect the religious differences of the people in the region, and their effort to move past the 1990s war, as it still affects those that survived those times to this day. Be careful in areas where there is still some form of ethnic tension, and ensure that you do not offend a particular group. Avoid talking about the war, or any other controversial topic in the Balkans, such as the legitimacy of Kosovo or Republika Srpska; it's very disrespectful and you won't get any good information from doing so, since everyone tends to be biased on what they perceive to be good or bad, like most parts of the world.",
+    "Muslims constitute 50–52% of the population, making Bosnia one of the few Muslim-majority countries in Europe. The form of Islam practised by the vast majority of Bosnians is liberal, and it is common for Bosnian Muslims to consume alcohol and somewhat common to eat pork.",
+    "Respect the environment. A lot of the country, as well as its neighbours, have been spared from pollution and it is very important to be careful of your influences.",
+    "The streams and rivers tend to be fierce, the mountains and valleys often unguarded and the footing unsure. Always have a tour guide with you or consult a local for advice on the natural dangers and land mines."
+   ],
+   "talk": [
+    "Bosnia and Herzegovina has three official languages: Bosnian, Croatian, and Serbian. These are mutually intelligible standardized varieties of a single language which historically bore the official name \"Serbo-Croatian\" (it is still called that in linguistics) with differences posing no communication barrier. Examples include \"coffee\" being kafa in Serbian and kava in Bosnian/Croatian, while Bosnian features more Turkish loanwords. City dwellers speak a shared urban vernacular, and phrasebooks for any variety are interchangeable countrywide. In any case, even as literary languages and languages used in official correspondence, the varieties are very similar, and vocabulary differences are minor and contextually understood.",
+    "However, Serbian uses Cyrillic, which is the biggest departure. It actually uses both Cyrillic and Latin scripts officially. Learning to read Serbian Cyrillic might take a couple of hours and could be worth it for a traveler, but isn't necessary. Road signs might include inscriptions in both alphabets. Cyrillic is common on signage in Republika Srpska (so a Serbian-English dictionary might aid navigation), but Latin still dominates in daily life. You might encounter Cyrillic in FBiH as well in some contexts, but it isn't common.",
+    "English is widely spoken by younger generations, especially in urban areas. German is sometimes spoken (there are diaspora returnees, people who seasonally work in Germany, people with family in Germany et cetera). Russian, taught pre-1990s, is understood by some seniors."
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Bosnian phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Bosnian_phrasebook",
+  "rev": 5080145,
+  "pronunciation": [
+   "The Serbo-Croatian pronunciation, like other Slavic languages, is very phonetic. Each letter represents only one sound, and multiple sounds are produced only when several letters are combined.",
+   "The letter \"A\" represents the sound \"ah\" in Bosnian and represents only that sound.",
+   "Speakers of Spanish and Italian will find most sounds in Bosnian/Serbo-Croatian to be similar to the ones in their own languages.",
+   "Keep in mind that Serbo-Croatian is the ONLY Slavic language written in both Latin and Cyrillic, the latter with considerable differences from the more popular Russian/East Slavic version.",
+   "Although learning the two alphabets will keep out of trouble and endear the locals, the Latin script is more commonly used, even in Belgrade. The particles -ij and -j found in the middle of a number of words may be omitted due to regional applications and would still be correct.",
+   "a: like 'a' in \"above\"",
+   "e: like 'e' in \"enemy\"",
+   "i: like 'i' in \"sing\"",
+   "o: like 'o' in \"opera\"",
+   "u: like 'u' in \"put\"",
+   "Unfortunately, neither stresses (usually it is the second or third-last one, but never the last) nor vowel lengths are marked in the written language, but the stress is more predictable than it is in Russian or Bulgarian, where it is almost obligatory to put an accent on the stressed syllable.",
+   "For example, in the sentence sam sam (I am alone), the first \"sam\" is long, and the second is short (SAHM sam); in the clause da da (that he/she gives), it is reverse (da DAH). The most notorious example is a pun Gore gore gore gore (Up there, forests are burning worse), but it is not likely that you will use this sentence in everyday speech. Unlike Bulgarian, Russian and other East Slavic languages, however, wrongly pronounced vowel length will seldom cause misunderstandings.",
+   "Bosnian/Serbo-Croatian consonants are crisper than their counterparts in the English language. Approximating the corresponding consonants in Italian or Russian is closer to their true pronunciation.",
+   "b: like 'b' in \"bed\"",
+   "c: like 'ts' at the end of \"cats\" (never like an \"s\" or \"k\")",
+   "č: pronounced like \"ch\" as in \"church\", but with the tongue up on the roof of the mouth",
+   "ć: like \"tch\" as in \"catch\", but softer, with tongue behind top front teeth",
+   "d: like 'd' in \"dog\"",
+   "dž: very close to \"j\" as in judge, with tongue up on the roof of the mouth; very seldom used",
+   "đ: like \"j\" as in \"judge\", but softer, with tongue behind top front teeth; hardly used at the beginning of the word",
+   "f: like 'f' in \"fish\"",
+   "g: like 'g' in \"go\" (never pronounced like the \"g\" in \"large\")",
+   "h: a little more emphasized than the 'h' in \"help\", somewhat close to the Spanish jota (j), pronounced in the throat. Usually an aspirated sound like the 'ck' in \"brick\"",
+   "j: like 'y' in \"yellow\"",
+   "k: like 'k' in \"kite\"",
+   "l: like 'l' in \"love\"",
+   "lj: like the \"li\" sound in \"million\". Combo of the Bosnian/SC \"l\" \"j\" sounds together",
+   "m: like 'm' in \"mother\"",
+   "n: like 'n' in \"nice\"",
+   "nj: like \"ny\" in \"canyon\" Like the Spanish \" ñ \" sound.",
+   "p: like 'p' in \"pappy\"",
+   "r: rolled slightly, like the Spanish r in \"pero\"",
+   "s: like 's' in \"sun\"",
+   "š: like \"sh\" in \"sheep\", with tongue raised toward roof of mouth",
+   "t: like 't' in \"top\"",
+   "v: like 'v' in \"victory\"",
+   "z: like 'z' in \"haze\"",
+   "ž: like the \"s\" in \"measure\", with tongue raised toward roof of mouth",
+   "ije: (ie) like the Spanish word \"miedo\"",
+   "lje: (lyeh) like the Italian word \"moglie\"",
+   "nje: (nyeh) like the Spanish word \"muñeco\"",
+   "ija: (ia) like the Spanish word \"mia\"",
+   "vje: (vyeh) like the Spanish word \"viento\""
+  ],
+  "register": [
+   "The same sentence in Bosnian would have no preposition \"to\" as in \"Mary baca loptu Johnu.\" Notice that \"John\" received a \"u\" as a suffix, which immediately governs the meaning of the word \"Johnu\" and dictates its function in the sentence. In another similarity with Latin and the other Balto-Slavic languages (except Bulgarian-Macedonian), Serbo-Croatian does not use articles often; there are a few ariticles, but they are rarely used even in literature and formal speech."
+  ],
+  "phrases": [
+   {
+    "en": "OPEN",
+    "t": "Otvoren",
+    "pron": "oht-VOH-rehn",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "CLOSED",
+    "t": "Zatvoren",
+    "pron": "zaht-VOH-rehn",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "ENTRANCE",
+    "t": "Ulazak, Uzlaz",
+    "pron": "OO-lah-zahk / OOZ-lahz",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "EXIT",
+    "t": "Izlaz",
+    "pron": "EEZ-lahz",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "PUSH",
+    "t": "Gurati",
+    "pron": "goo-RAH-tee",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "PULL",
+    "t": "Vući",
+    "pron": "VOO-tchee",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "TOILET",
+    "t": "Toalet",
+    "pron": "TWAH-leht",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "MEN",
+    "t": "Ljudi",
+    "pron": "LYOO-dee",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "WOMEN",
+    "t": "Žene",
+    "pron": "ZHEH-neh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "CUSTOMS",
+    "t": "Carina",
+    "pron": "tsah-REE-nah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "FORBIDDEN",
+    "t": "Zabranjen",
+    "pron": "zah-BRAH-nyehn",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello/Good Day.",
+    "t": "Dobar dan",
+    "pron": "DOH-bahr dahn",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "Zdravo. or ćao",
+    "pron": "ZDRAH-voh / chao",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "Kako ste?, Kako si? (informal)",
+    "pron": "formal / KAH-koh steh / KAH-koh see",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Fine, thank you.",
+    "t": "Dobro sam, hvala.",
+    "pron": "DOH-broh sahm, HVAH-lah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "Kako se zovete? (formal)",
+    "pron": "KAH-koh seh zoh-VEH-teh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "Kako se zoveš? (informal)",
+    "pron": "KAH-koh seh ZOH-vehsh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "My name is ______.",
+    "t": "Zovem se ______. / I am _____.: Ja sam ______.",
+    "pron": "ZOH-vehm seh____. / yah sahm",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Nice to meet you.",
+    "t": "Drago mi je.",
+    "pron": "DRAH-goh mee yeh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please.",
+    "t": "Molim.",
+    "pron": "MOH-leem",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you.",
+    "t": "Hvala.",
+    "pron": "HVAH-lah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you very much",
+    "t": "Hvala lijepo",
+    "pron": "HVAH-lah LYEH-poh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "You're welcome.",
+    "t": "Nema na čemu.",
+    "pron": "NEH-mah nah CHEH-moo",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes.",
+    "t": "Da",
+    "pron": "dah",
+    "note": "\"formal\"",
+    "section": "Basics"
+   },
+   {
+    "en": "Yes.",
+    "t": "Ja",
+    "pron": "yah",
+    "note": "\"informal\"",
+    "section": "Basics"
+   },
+   {
+    "en": "No.",
+    "t": "Ne.",
+    "pron": "neh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Oprostite.",
+    "pron": "oh-PROHS-tee-teh",
+    "note": "getting attention",
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Izvinite.",
+    "pron": "eez-VEE-nee-teh",
+    "note": "begging pardon",
+    "section": "Basics"
+   },
+   {
+    "en": "I'm sorry.",
+    "t": "Oprostite. / I'm sorry. (\"expressing condolence\"): Žao mi je.",
+    "pron": "oh-PROHS-tee-teh / zhao mee yeh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "do viđenja or ćao or Zdravo.",
+    "pron": "doh vee-jeh-nyah / chaoo / ZDRAH-voh",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "I can't speak Bosnian/Serbo-Croatian [well].",
+    "t": "Ne govorim dobro bosanski/srpskohrvatski.",
+    "pron": "neh goh-VOH-reem DOH-broh boh-SAHNS-kee/ sehrps-koh-hehr-VAHTS-kee",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak English?",
+    "t": "Da li govorite engleski?",
+    "pron": "dah lee goh-VOH-ree-teh ehn-GLEHS-kee",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Is there someone here who speaks English?",
+    "t": "Da li iko ovdje govori engleski?",
+    "pron": "dah lee EE-koh OHV-dyeh goo-VOH-ree ehn-GLEHS-kee",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Help!",
+    "t": "Upomoć!",
+    "pron": "oo-POH-mohtch",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Look out!",
+    "t": "Pazite!",
+    "pron": "PAH-zee-teh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning.",
+    "t": "Dobro jutro.",
+    "pron": "DOH-broh YOO-troh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good evening.",
+    "t": "Dobro večer.",
+    "pron": "DOH-broh VEH-chehr",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night.",
+    "t": "Laku noć.",
+    "pron": "LAH-koo nohtch",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night",
+    "t": "Laku noć.",
+    "pron": "LAH-koo nohtch",
+    "note": "to sleep",
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand.",
+    "t": "Ne razumijem.",
+    "pron": "neh rah-ZOO-myehm",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where is the toilet?",
+    "t": "Gdje je WC?",
+    "pron": "gdyeh yeh VEH TSEH?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Leave me alone.",
+    "t": "Pusti me na miru.",
+    "pron": "POOS-tee meh nah MEE-roo",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Don't touch me!",
+    "t": "Ne diraj me!",
+    "pron": "neh DEE-rah-ee meh!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'll call the police.",
+    "t": "Zvaću policiju.",
+    "pron": "ZVAH-tchoo poh-LEE-tsee-oo",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Police!",
+    "t": "Policija!",
+    "pron": "poh-LEE-tsee-yah!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Stop! Thief!",
+    "t": "Stanite! Lopov!",
+    "pron": "STAH-nee-teh! LOH-pohv!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need your help.",
+    "t": "Treba mi vaša pomoć.",
+    "pron": "TREH-bah mee VAH-shah POH-mohch",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "It's an emergency.",
+    "t": "Hitno je.",
+    "pron": "HEET-noh yeh",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm lost.",
+    "t": "Izgubio [m] izgubila [f] sam se.",
+    "pron": "EEZ-goo-byoh / EEZ-goo-bee-lah / sahm seh",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my bag.",
+    "t": "Izgubio [m] izgubila [f] sam torbu.",
+    "pron": "EEZ-goo-byoh / EEZ-goo-bee-lah / sahm TOHR-boo",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my wallet.",
+    "t": "Izgubio [m] izgubila [f] sam novčanik.",
+    "pron": "EEZ-goo-byoh / EEZ-goo-bee-lah / sahm NOHV-chah-neek",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm sick.",
+    "t": "Bolestan [m] /bolesna [f] sam.",
+    "pron": "BOH-lehs-tahn / BOH-lehs-nah / sahm",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I've been injured.",
+    "t": "Povrijedio [m] /povrijedila [f] sam se.",
+    "pron": "poh--VREE-eh-dyoh / poh-VREE-eh-dee-lah / sahm seh",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need a doctor.",
+    "t": "Treba mi doktor.",
+    "pron": "TREH-bah mee DOHK-tohr",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Can I use your telephone?",
+    "t": "Mogu li se poslužiti vašim telefonom?",
+    "pron": "MOH-goo lee seh POHS-loo-zhee-tee VAH-sheem teh-LEH-foh-nohm?",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "0",
+    "t": "nula",
+    "pron": "NOO-lah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1",
+    "t": "jedan",
+    "pron": "YEH-dahn",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2",
+    "t": "dva/dvije",
+    "pron": "dvah/dvyeh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "3",
+    "t": "tri",
+    "pron": "tree",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "4",
+    "t": "četiri",
+    "pron": "cheh-TEE-ree",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "5",
+    "t": "pet",
+    "pron": "peht",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "6",
+    "t": "šest",
+    "pron": "shehst",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "7",
+    "t": "sedam",
+    "pron": "SEH-dahm",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "8",
+    "t": "osam",
+    "pron": "OH-sahm",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "9",
+    "t": "devet",
+    "pron": "DEH-veht",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10",
+    "t": "deset",
+    "pron": "DEH-seht",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "11",
+    "t": "jedanaest",
+    "pron": "yeh-DAH-nah-ehst",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "12",
+    "t": "dvanaest",
+    "pron": "dvah-NAH-ehst",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "13",
+    "t": "trinaest",
+    "pron": "tree-NAH-ehst",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "14",
+    "t": "četrnaest",
+    "pron": "chehtr-NAH-ehst",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "15",
+    "t": "petnaest",
+    "pron": "peht-NAH-ehst",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "16",
+    "t": "šesnaest",
+    "pron": "shehs-NAH-ehst",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "17",
+    "t": "sedamnaest",
+    "pron": "seh-dahm-NAH-ehst",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "18",
+    "t": "osamnaest",
+    "pron": "oh-sahm-NAH-ehst",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "19",
+    "t": "devetnaest",
+    "pron": "deh-veht-NAH-ehst",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "20",
+    "t": "dvadeset",
+    "pron": "dvah-DEH-seht",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "21",
+    "t": "dvadeset jedan",
+    "pron": "dvah-DEH-seht YEH-dahn",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "22",
+    "t": "dvadeset dva/dvije",
+    "pron": "dvah-DEH-seht dvah/ DEE-vyeh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "23",
+    "t": "dvadeset tri",
+    "pron": "dvah-DEH-seht tree",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "30",
+    "t": "trideset",
+    "pron": "tree-DEH-seht",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "40",
+    "t": "četrdeset",
+    "pron": "cheh-tehr-DEH-seht",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "50",
+    "t": "pedeset",
+    "pron": "peh-DEH-seht",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "60",
+    "t": "šezdeset",
+    "pron": "shehz-DEH-seht",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "70",
+    "t": "sedamdeset",
+    "pron": "seh-dahm-DEH-seht",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "80",
+    "t": "osamdeset",
+    "pron": "osahm-DEH-seht",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "90",
+    "t": "devedeset",
+    "pron": "deh-veh-DEH-seht",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100",
+    "t": "sto",
+    "pron": "stoh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "200",
+    "t": "dvjesto",
+    "pron": "dee-VYEHS-toh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "300",
+    "t": "tristo",
+    "pron": "TREES-toh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "400",
+    "t": "četiristo",
+    "pron": "cheh-tee-REES-toh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "500",
+    "t": "petsto",
+    "pron": "PEHTS-toh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "600",
+    "t": "šeststo (\"shehs-TEHS-toh\")",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "700",
+    "t": "sedamsto",
+    "pron": "seh-DAHMS-toh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "800",
+    "t": "osamsto",
+    "pron": "oh-SAHMS-toh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "900",
+    "t": "devetsto",
+    "pron": "deh-VEHTS-toh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1000",
+    "t": "hiljadu/tisuću: Both are correct and used equally often (The first one is a Greek loanword for the same number, while the latter is the Slavic word)",
+    "pron": "hee-LYAH-doo/ tee-SOO-tchoo",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2000",
+    "t": "dvije hiljade/tisuće",
+    "pron": "dee-VYEH hee-LYAH-deh/ tee-SOO-tcheh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000",
+    "t": "milion",
+    "pron": "MEE-lyohn",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000,000",
+    "t": "bilion/milijarda",
+    "pron": "BEE-lyohn/ mee-LYAHR-dah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000,000,000",
+    "t": "trilion",
+    "pron": "TREE-lyohn",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "number _____",
+    "t": "broj_____",
+    "pron": "broy",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "half",
+    "t": "pola",
+    "pron": "POH-lah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "less",
+    "t": "manje",
+    "pron": "MAH-nyeh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "more",
+    "t": "više",
+    "pron": "VEE-sheh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "now",
+    "t": "sad(a)",
+    "pron": "sahd (ah)",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "later",
+    "t": "kasnije",
+    "pron": "kahs-NEE-eh",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "before",
+    "t": "prije or after: poslije",
+    "pron": "pryeh / pohs-LYEH",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "morning",
+    "t": "jutro",
+    "pron": "YOO-troh",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "afternoon",
+    "t": "popodne",
+    "pron": "poh-POHD-neh",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "evening",
+    "t": "veče",
+    "pron": "VEH-cheh",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "night",
+    "t": "noć",
+    "pron": "nohtch",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "midnight",
+    "t": "ponoć",
+    "pron": "POH-notch",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "weekend",
+    "t": "vikend",
+    "pron": "VEE-kehnd",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "week",
+    "t": "sedmica",
+    "pron": "sehd-MEE-tsah",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "sunrise",
+    "t": "zora",
+    "pron": "ZOH-rah",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "sunset",
+    "t": "sumrak",
+    "pron": "SOOM-rahk",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "What time is it?",
+    "t": "Koliko je sati?",
+    "pron": "KOH-lee-koh yeh SAH-tee",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "It is_____o'clock.",
+    "t": "Sada je_____sati.",
+    "pron": "SAH-dah yeh...SAH-tee",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "one o'clock AM",
+    "t": "jedan sat ujutro",
+    "pron": "YEH-dahn saht OO-yoo-troh",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock AM",
+    "t": "dva sata ujutro",
+    "pron": "dvah sah-tah OO-yoo-troh",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "noon",
+    "t": "podne",
+    "pron": "POHD-neh",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "one o'clock PM",
+    "t": "jedan sat poslije podne",
+    "pron": "YEH-dahn saht poh-SLYEH POHD-neh",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock PM",
+    "t": "dva sata poslije podne",
+    "pron": "dvah sah-tah poh-SLYEH POHD-neh",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "six o'clock PM",
+    "t": "šest sati uvečer",
+    "pron": "shehst sah-tee OO-veh-chehr",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "day",
+    "t": "dan",
+    "pron": "dahn",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "today",
+    "t": "danas",
+    "pron": "DAH-nahs",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "tonight",
+    "t": "večeras",
+    "pron": "veh-CHEH-rahs",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "yesterday",
+    "t": "juče",
+    "pron": "YOO-cheh",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "tomorrow",
+    "t": "sutra",
+    "pron": "SOO-trah",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "this week",
+    "t": "ove sedmice",
+    "pron": "oveh sehd-MEE-tseh",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "last night",
+    "t": "sinoć",
+    "pron": "SEE-nohtch",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "this morning",
+    "t": "jutros",
+    "pron": "YOO-trohs",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "last week",
+    "t": "prošle sedmice",
+    "pron": "PROHSH-leh sehd-MEE-tseh",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "next week",
+    "t": "sljedeće sedmice",
+    "pron": "slyeh-DEH-tcheh sehd-MEE-tseh",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Sunday",
+    "t": "nedjelja",
+    "pron": "neh-DYEH-lyah",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Monday",
+    "t": "ponedjeljak",
+    "pron": "poh-neh-DYEH-lyahk",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Tuesday",
+    "t": "utorak",
+    "pron": "oo-TOH-rahk",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Wednesday",
+    "t": "srijeda",
+    "pron": "SRYEH-dah",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Thursday",
+    "t": "četvrtak",
+    "pron": "CHEHT-vrtahk",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Friday",
+    "t": "petak",
+    "pron": "PEH-tahk",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Saturday",
+    "t": "subota",
+    "pron": "soo-BOH-tah",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "January",
+    "t": "Januar",
+    "pron": "YAH-nwahr",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "February",
+    "t": "Februar",
+    "pron": "FEH-brwahr",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "March",
+    "t": "Mart",
+    "pron": "mahrt",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "April",
+    "t": "April",
+    "pron": "AH-preel",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "May",
+    "t": "Maj",
+    "pron": "mai",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "June",
+    "t": "Juni",
+    "pron": "YOO-nee",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "July",
+    "t": "Juli",
+    "pron": "YOO-lee",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "August",
+    "t": "August",
+    "pron": "OW-goost",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "September",
+    "t": "Septembar",
+    "pron": "sehp-TEHM-bahr",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "October",
+    "t": "Oktobar",
+    "pron": "ohk-TOH-bahr",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "November",
+    "t": "Novembar",
+    "pron": "noh-VEHM-bahr",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "December",
+    "t": "Decembar",
+    "pron": "deh-TSEHM-bahr",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "black",
+    "t": "crn (m) crna (f)",
+    "pron": "TSEHR-nah",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "white",
+    "t": "bijel (m) bijela (f)",
+    "pron": "byehl",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "gray",
+    "t": "siva",
+    "pron": "SEE-vah",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "red",
+    "t": "crvena",
+    "pron": "tsehr-VEH-nah",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "blue",
+    "t": "plava",
+    "pron": "PLAH-vah",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "yellow",
+    "t": "žuta",
+    "pron": "ZHOO-tah",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "green",
+    "t": "zelena",
+    "pron": "zeh-LEH-nah",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "orange",
+    "t": "narandžasta",
+    "pron": "nah-rahnd-JAHS-tah",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "purple",
+    "t": "ljubičasta",
+    "pron": "lyoo-bee-CHAHS-tah",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "brown",
+    "t": "smeđa",
+    "pron": "SMEH-jah",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "pink",
+    "t": "roze",
+    "pron": "ROH-zeh",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Do you have any rooms available?",
+    "t": "Imate li slobodnih soba?",
+    "pron": "ee-MAH-teh lee sloh-BOHD-nee SOH-bah?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "How much is a room for one person/two people?",
+    "t": "Koliko košta soba za jednu osobu/dvije osobe?",
+    "pron": "koh-LEE-koh KOHSH-tah SOH-bah zah YEHD-noo oh-SOH-boo/ dvyeh oh-SOH-beh?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Does the room come with",
+    "t": "Da li u sobi ima",
+    "pron": "dah lee oo SOH-bee EE-mah",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bedsheets?",
+    "t": "...čaršafa?",
+    "pron": "...chahr-SHAH-fah?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a bathroom?",
+    "t": "...kupatilo?",
+    "pron": "...koo-PAH-tee-loh?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a telephone?",
+    "t": "...telefon?",
+    "pron": "teh-LEH-fohn?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a TV?",
+    "t": "...televizor?",
+    "pron": "teh-leh-VEE-sohr?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "May I see the room first?",
+    "t": "Mogu li prvo pogledati sobu?",
+    "pron": "MOH-goo lee PEHR-voh poh-GLEH-dah-tee SOH-boo?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have anything quieter?",
+    "t": "Imate li nešto tiše?",
+    "pron": "ee-MAH-teh lee NEHSH-toh TEE-sheh?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bigger?",
+    "t": "...veće?",
+    "pron": "...VEH-tcheh?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cleaner?",
+    "t": "...čišće?",
+    "pron": "...CHEE-shtcheh?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cheaper?",
+    "t": "...jeftinije?",
+    "pron": "...yehf-TEE-nyeh?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "U redu, uzeću je.",
+    "pron": "oo REH-doo, oo-ZEH-tchoo yeh",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I will stay for _____ night(s).",
+    "t": "Ostaću _____ noć(i).",
+    "pron": "ohs-TAH-tchoo...notch(ee)",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you suggest another hotel?",
+    "t": "Možete li mi preporučiti drugi hotel?",
+    "pron": "moh-ZHEH-teh lee mee preh-poh-ROO-chee-tee DROO-gee HOH-tehl?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have a safe?",
+    "t": "Imate li sef?",
+    "pron": "ee-MAH-teh lee sehf?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...lockers?",
+    "t": "...ormariće?",
+    "pron": "...ohr-MAH-ree-tcheh?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Is breakfast/supper included?",
+    "t": "Da li je doručak/večera uključen?",
+    "pron": "dah lee yeh doh-ROO-chahk/ veh-CHEH-rah oo-KLYOO-chehn ah?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "What time is breakfast/supper?",
+    "t": "Kada je doručak/večera?",
+    "pron": "KAH-dah yeh doh-ROO-chahk/ veh-CHEH-rah?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Please clean my room.",
+    "t": "Molim, očistite mi sobu.",
+    "pron": "MOH-leem, oh-CHEES-tee-teh mee SOH-boo",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you wake me at _____?",
+    "t": "Možete li me probuditi u_____?",
+    "pron": "moh-ZHEH-teh lee meh proh-BOO-dee-tee oo...?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I want to check out.",
+    "t": "Želim se odjaviti.",
+    "pron": "ZHEH-leem seh oh-DYAH-vee-tee",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you accept American/Australian/Canadian dollars?",
+    "t": "Prihvatate/Primate li američke/australijske/kanadske dolare?",
+    "pron": "pree-HVAH-tah-teh/ pree-MAH-teh lee ah-meh-REECH-keh/ ows-trah-LEES-keh/ kah-NAHDS-keh doh-LAH-reh?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept British pounds?",
+    "t": "Prihvatate/Primate li britanske funte?",
+    "pron": "pree-HVAH-tah-teh/ pree-MAH-teh lee bree-TAHNS-keh FOON-teh?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept credit cards?",
+    "t": "Prihvatate/Primate li kreditne kartice?",
+    "pron": "pree-HVAH-tah-teh/ pree-MAH-teh lee kreh-DEET-neh kahr-TEE-tseh?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change money for me?",
+    "t": "Možete li mi razmijeniti novac?",
+    "pron": "moh-ZHEH-teh lee mee rahz-MYEH-nee-tee NOH-vahts?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get money changed?",
+    "t": "Gdje mogu razmijeniti novac?",
+    "pron": "gdyeh MOH-goo rahz-MYEH-nee-tee NOH-vahts?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change a traveler's check for me?",
+    "t": "Možete li mi razmijeniti putnički ček?",
+    "pron": "moh-ZHEH-teh lee mee rahz-MYEH-nee-tee poot-NEECH-kee chehk?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get a traveler's check changed?",
+    "t": "Gdje mogu zamijeniti putnički ček?",
+    "pron": "gdyeh MOH-goo zah-MYEH-nee-tee poot-NEECH-kee chehk?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "What is the exchange rate?",
+    "t": "Koliko je kurs?",
+    "pron": "koh-LEE-koh yeh koors?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where is an automatic teller machine (ATM)?",
+    "t": "Gdje je bankomat?",
+    "pron": "gdyeh yeh bahn-KOH-maht?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "airplane/ airline",
+    "t": "avion",
+    "pron": "AH-vyohn",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "helicopter",
+    "t": "helikopter",
+    "pron": "heh-lee-KOHP-tehr",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "taxi",
+    "t": "taksi",
+    "pron": "TAHK-see",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "train",
+    "t": "voz",
+    "pron": "vohz",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "minibus",
+    "t": "minibus",
+    "pron": "mee-NEE-boos",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "subway",
+    "t": "metro",
+    "pron": "MEH-troh",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "tram",
+    "t": "tramvaj",
+    "pron": "TRAHM-vai",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "trolley",
+    "t": "trolejbus",
+    "pron": "troh-LAY-boos",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "van",
+    "t": "kombi",
+    "pron": "KOHM-bee",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "bus",
+    "t": "autobus",
+    "pron": "ow-TOH-boos",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "car",
+    "t": "kola / auto",
+    "pron": "KOH-lah / OW-toh",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "carriage",
+    "t": "kočije",
+    "pron": "KOH-chyeh",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "truck",
+    "t": "kamion",
+    "pron": "KAH-myohn",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "ferry",
+    "t": "skela trajekt ( Trah yeh kt)",
+    "pron": "SKEH-lah",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "ship",
+    "t": "brod",
+    "pron": "brohd",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "boat",
+    "t": "čamac",
+    "pron": "CHAH-mahts",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "bicycle",
+    "t": "bicikl",
+    "pron": "bee-TSEE-kuhl",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "motorcycle",
+    "t": "motorcikl motor (moh - thor)",
+    "pron": "moh-tohr-TSEE-kuhl",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "What bus goes to...?",
+    "t": "Koji autobus ide...?",
+    "pron": "koy ow-TOH-boos EE-deh...?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "When does the bus leave for...?",
+    "t": "Kada kreće autobus za...?",
+    "pron": "KAH-dah KREH-tcheh ow-TOH-boos zah...?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "When is the next bus?",
+    "t": "Kada je slijedeći autobus?",
+    "pron": "KAH-dah yeh slyeh-DEH-tchee ow-TOH-boos?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where's the...?",
+    "t": "Gdje je...?",
+    "pron": "gdyeh yeh...?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "How long does it take to get there?",
+    "t": "Koliko treba vremena do tamo?",
+    "pron": "KOH-lee-koh TREH-bah VREH-meh-nah doh TAH-moh",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "What time will we arrive?",
+    "t": "U koje vrijeme ćemo doći?",
+    "pron": "oo KOH-yeh VRYEH-meh TCHEH-moh DOH-tchee?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "bus stop",
+    "t": "...autobuska stanica.",
+    "pron": "ow-toh-BOOS-kah stah-NEE-tsah",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "How much is the fare?",
+    "t": "Koliko košta karta?",
+    "pron": "koh-LEE-koh KOHSH-tah KAHR-tah?",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "I want to go to___.",
+    "t": "Želim ići u___.",
+    "pron": "ZHEH-leem EE-tchee oo...",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "I'm going to___.",
+    "t": "Ja idem u___.",
+    "pron": "yah EE-dehm oo...",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "How do I get to _____?",
+    "t": "Kako ću doči do_____?",
+    "pron": "KAH-koh tchoo DOH-chee doh?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the hotel?",
+    "t": "hotel?",
+    "pron": "HOH-tehl",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the bank?",
+    "t": "banka?",
+    "pron": "BAHN-kah",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the hospital?",
+    "t": "bolnica?",
+    "pron": "BOHL-nee-tsah",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the train station?",
+    "t": "...željeznička stanica?",
+    "pron": "ZHEH-lyehz-neech-kah STAH-nee-tsah?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the bus station?",
+    "t": "...autobuska stanica?",
+    "pron": "OW-toh-boos-kah STAH-nee-tsah?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the airport?",
+    "t": "...aerodrom?",
+    "pron": "AH-eh-roh-drohm?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...downtown?",
+    "t": "...centar grada?",
+    "pron": "TSEHN-tahr GRAH-dah?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the _____ hotel?",
+    "t": "..._____ hotel?",
+    "pron": "HOH-tehl?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the_____embassy?",
+    "t": "ambasada?",
+    "pron": "AHM-bah-sah-dah?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Where are?",
+    "t": "Gdje su?",
+    "pron": "gdyeh soo",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...hotels?",
+    "t": "...hoteli?",
+    "pron": "HOH-teh-lee?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...restaurants?",
+    "t": "...restoran?",
+    "pron": "REHS-toh-rahn?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...bars?",
+    "t": "...barovi?",
+    "pron": "BAH-roh-vee?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Can you show me on the map?",
+    "t": "Možete li mi pokazati na karti?",
+    "pron": "MOH-zheh-teh lee mee POH-kah-zah-tee nah KAHR-tee?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "street",
+    "t": "ulica",
+    "pron": "OO-lee-tsah",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "road",
+    "t": "cesta",
+    "pron": "TSEHS-tah",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "boulevard",
+    "t": "bulevar",
+    "pron": "BOO-leh-vahr",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "avenue",
+    "t": "avenija",
+    "pron": "AH-veh-nyah",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "highway",
+    "t": "autoput",
+    "pron": "ow-TOH-poot",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn left.",
+    "t": "Skeni lijevo.: Skreni lijevo (\"SKREH-nee LYEH-voh\")",
+    "pron": "SKEH-nee LYEH-voh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn right.",
+    "t": "Skeni desno.: Skreni desno (\"SKREH-nee LYEH-voh\")",
+    "pron": "SKEH-nee DEHS-noh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "left",
+    "t": "lijevo",
+    "pron": "LYEH-voh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "right",
+    "t": "desno",
+    "pron": "DEHS-noh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "straight ahead",
+    "t": "Samo ravno",
+    "pron": "SAH-moh RAHV-noh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "towards the _____",
+    "t": "prema_____",
+    "pron": "PREH-mah",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "past the _____",
+    "t": "prođi_____",
+    "pron": "PROH-ji",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "before the _____",
+    "t": "prije_____",
+    "pron": "pryeh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "intersection",
+    "t": "raskrsnica",
+    "pron": "RAHS-kuhrs-nee-tsah",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "north",
+    "t": "sjever",
+    "pron": "SYEH-vehr",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "south",
+    "t": "jug",
+    "pron": "yoog",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "east",
+    "t": "istok",
+    "pron": "EES-tohk",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "west",
+    "t": "zapad",
+    "pron": "ZAH-pahd",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "downhill",
+    "t": "nizbrdo",
+    "pron": "NEEZ-buhr-doh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "uphill",
+    "t": "uzbrdo",
+    "pron": "OOZ-buhr-doh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "breakfast",
+    "t": "doručak",
+    "pron": "DOH-roo-chahk",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "lunch",
+    "t": "ručak",
+    "pron": "ROO-chahk",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "dinner/supper",
+    "t": "večera",
+    "pron": "VEH-cheh-rah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "glass",
+    "t": "čaša",
+    "pron": "CHAH-shah",
+    "note": "drinking glass",
+    "section": "Eating"
+   },
+   {
+    "en": "cup",
+    "t": "šolja",
+    "pron": "SHOH-lyah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "saucer",
+    "t": "tanjirić",
+    "pron": "tah-NYEE-reetch",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "plate",
+    "t": "tanjir",
+    "pron": "TAH-nyeer",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "bowl",
+    "t": "ćasa",
+    "pron": "cha-sah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "spoon",
+    "t": "kašika",
+    "pron": "kah-SHEE-kah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "fork",
+    "t": "viljuška",
+    "pron": "vee-LYOOSH-kah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "knife",
+    "t": "nož",
+    "pron": "nohzh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "mug",
+    "t": "krigla",
+    "pron": "KREE-glah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "napkin",
+    "t": "salveta",
+    "pron": "sahl-VEH-tah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "A table for one person/two people, please.",
+    "t": "Molim Vas, sto za jedno/dvoje..",
+    "pron": "MOH-leem vahs, stoh zah YEHD-noh/ DVOH-yeh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look at the menu, please?",
+    "t": "Mogu li pogledati meni/jelovnik?",
+    "pron": "MOH-goo lee POH-gleh-dah-tee MEH-nee/ YEH-lohv-neek?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look in the kitchen?",
+    "t": "Mogu li pogledati kuhinju?",
+    "pron": "MOH-goo lee POH-gleh-dah-tee KOO-khee-nyoo?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a house specialty?",
+    "t": "Imate li specijalitet kuće?",
+    "pron": "EE-mah-teh lee SPEH-tsyah-lee-teht KOO-tcheh?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a local specialty?",
+    "t": "Iate li lokalni specijalitet?",
+    "pron": "EE-ah-teh lee LOH-kahl-nee SPEH-tsyah-lee-teht?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I'm a vegetarian.",
+    "t": "Ja sam vegetarijanac.",
+    "pron": "yah sahm VEH-geh-tah-ryah-nahts",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat pork.",
+    "t": "Ja ne jedem svinjetinu.",
+    "pron": "yah neh YEH-dehm SVEE-nyeh-tee-noo",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat beef.",
+    "t": "Ja ne jedem govedinu.",
+    "pron": "yah neh GOH-veh-dee-noo",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want _____.",
+    "t": "Želim _____.",
+    "pron": "ZHEH-leem...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want a dish containing _____.",
+    "t": "Želim jelo sa _____.",
+    "pron": "ZHEH-leem YEH-loh sah....",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "chicken",
+    "t": "piletinom",
+    "pron": "PEE-leh-tee-nohm",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beef",
+    "t": "govedinom",
+    "pron": "GOH-veh-dee-nohm",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "fish",
+    "t": "ribom",
+    "pron": "REE-bohm",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "ham",
+    "t": "šunkom",
+    "pron": "SHOON-kohm",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "sausage",
+    "t": "kobasicom",
+    "pron": "KOH-bah-see-tsohm",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "cheese",
+    "t": "sirom",
+    "pron": "SEE-rohm",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "egg",
+    "t": "jaje (singular)",
+    "pron": "YAH-yeh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "eggs",
+    "t": "jaja (plural)",
+    "pron": "YAH-yah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salad",
+    "t": "salatom",
+    "pron": "SAH-lah-tohm",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) vegetables",
+    "t": "(svježe) povrće",
+    "pron": "(SVYEH-zheh) POHVR-tcheh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) fruit",
+    "t": "(svježe) voće",
+    "pron": "(SVYEH-zheh) VOH-tcheh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "bread",
+    "t": "hljeb, kruh ( kr-ooh)",
+    "pron": "khlyehb",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "toast",
+    "t": "tost",
+    "pron": "tohst",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "noodles",
+    "t": "rezancima",
+    "pron": "REH-zahn-tsee-mah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "rice",
+    "t": "rižom",
+    "pron": "REE-zhohm",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beans",
+    "t": "grahom",
+    "pron": "GRAH-khohm",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a glass of _____?",
+    "t": "Mogu li dobiti čašu _____?",
+    "pron": "MOH-goo lee DOH-bee-tee CHAH-shoo...?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a cup of _____?",
+    "t": "Mogu li dobiti šolju _____?",
+    "pron": "MOH-goo lee DOH-bee-tee SHOH-lyoo...?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a bottle of _____?",
+    "t": "Mogu li dobiti flašu _____?",
+    "pron": "MOH-goo lee DOH-bee-tee FLAH-shoo...?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "coffee",
+    "t": "kafe",
+    "pron": "KAH-feh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": "čaja",
+    "pron": "CHAI-ah",
+    "note": "drink",
+    "section": "Eating"
+   },
+   {
+    "en": "juice",
+    "t": "soka",
+    "pron": "SOH-kah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(bubbly) water",
+    "t": "(kisele) vode",
+    "pron": "(KEE-seh-leh) VOH-deh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "water",
+    "t": "vode",
+    "pron": "VOH-deh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beer",
+    "t": "pivo",
+    "pron": "PEE-voh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "red/white wine",
+    "t": "crveno/bijelo vino",
+    "pron": "TSEHR-veh-noh/ BYEH-loh VEE-noh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have some _____?",
+    "t": "Mogu li dobiti _____?",
+    "pron": "MOH-goo lee DOH-bee-tee...?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salt",
+    "t": "soli",
+    "pron": "soh-lee",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "black pepper",
+    "t": "crnog bibera",
+    "pron": "TSEHR-nohg BEE-behrah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "butter",
+    "t": "puter",
+    "pron": "POO-tehr",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Excuse me, waiter?",
+    "t": "Oprostite, konobar?",
+    "pron": "OH-prohs-tee-teh, KOH-noh-bahr?",
+    "note": "getting attention of server",
+    "section": "Eating"
+   },
+   {
+    "en": "I'm finished.",
+    "t": "Završio sam.",
+    "pron": "ZAHVR-shyoh sahm",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "It was delicious.",
+    "t": "Bilo je ukusno.",
+    "pron": "BEE-loh yeh OO-koos-noh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Please clear the plates.",
+    "t": "Molim Vas, odnesita tanjure.",
+    "pron": "MOH-leem vahs, OH-dneh-see-tah TAH-nyoo-reh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "The check, please.",
+    "t": "Račun, molim.",
+    "pron": "RAH-choon, MOH-leem",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Do you have this in my size?",
+    "t": "Da li imate ovo u mojoj veličin?",
+    "pron": "dah lee ee-MAH-teh OH-voh oo MOY-oy veh-LEE-cheen?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "How much is this?",
+    "t": "Koliko je ovo?",
+    "pron": "koh-LEE-koh yeh OH-voh?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "That's too expensive.",
+    "t": "To je preskupo.",
+    "pron": "toh yeh prehs-KOO-poh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Would you take _____?",
+    "t": "Da li biste uzeli _____?",
+    "pron": "dah lee BEES-teh oo-ZEH-lee...?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "expensive",
+    "t": "skupo.",
+    "pron": "SKOO-poh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "cheap",
+    "t": "jeftino.",
+    "pron": "yehf-TEE-noh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I can't afford it.",
+    "t": "Ne mogu to priuštiti.",
+    "pron": "neh MOH-goo toh pryoosh-TEE-tee",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I don't want it.",
+    "t": "Neću to.",
+    "pron": "NEH-tchoo toh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Can you lower the price?",
+    "t": "Možete li smanjiti cijenu?",
+    "pron": "moh-ZHEH-teh lee smah-NYEE-tee TSYEH-noo?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I'm not interested.",
+    "t": "Nisam zainteresovan(m)/zainteresovana(f).",
+    "pron": "NEE-sahm zain-teh-REH-soh-vahn/ zain-teh-REH-soh-vah-nah",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "U redu, uzeću.",
+    "pron": "oo REH-doo, oo-ZEH-tchoo",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Can I have a bag?",
+    "t": "Mogu li dobiti kesu?",
+    "pron": "MOH-goo lee doh-BEE-tee KEH-soo?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I need...",
+    "t": "Treba mi (s) / Trebaju mi (pl)...",
+    "pron": "TREH-bah mee/ treh-BAH-yoo...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...toothpaste.",
+    "t": "...pasta za zube.",
+    "pron": "PAHS-tah zah ZOO-beh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a toothbrush.",
+    "t": "...četkica za zube.",
+    "pron": "cheht-KEE-tsah zah ZOO-beh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...tampons.",
+    "t": "...tamponi.",
+    "pron": "tahm-POH-nee",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...feminine napkins.",
+    "t": "ženski ulošci.",
+    "pron": "ZHEHNS-kee oo-LOHSH-tsee",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...soap.",
+    "t": "...sapun.",
+    "pron": "SAH-poon",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...shampoo.",
+    "t": "...šampon.",
+    "pron": "SHAHM-poon",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...pain reliever.",
+    "t": "...lijek protiv bolova.",
+    "pron": "lyehk PROH-teef boh-LOH-vah",
+    "note": "e.g., aspirin or ibuprofen",
+    "section": "Shopping"
+   },
+   {
+    "en": "...cold medicine.",
+    "t": "...lijek protiv prehlade.",
+    "pron": "lyehk PROH-teef prehkh-LAH-deh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...stomach medicine.",
+    "t": "...lijek za stomak.",
+    "pron": "lyehk zah STOH-mahk",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a razor.",
+    "t": "...žilet.",
+    "pron": "ZHEE-leht",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...shaving cream.",
+    "t": "krema za brijanje.",
+    "pron": "KREH-mah zah BRYAH-nyeh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...deodorant.",
+    "t": "dezodorans",
+    "pron": "deh-zoh-DOH-rahns",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...tissues.",
+    "t": "maramice",
+    "pron": "mah-rah-MEE-tseh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...perfume.",
+    "t": "parfem.",
+    "pron": "PAHR-fehm",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an umbrella.",
+    "t": "...kišobran.",
+    "pron": "kee-SHOH-brahn",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...sunscreen.",
+    "t": "...krema za sunčanje.",
+    "pron": "KREH-mah zah soon-CHAH-nyeh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a postcard.",
+    "t": "...razglednica.",
+    "pron": "rahz-glehd-NEE-tsah",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...postage stamps.",
+    "t": "...poštanske markice.",
+    "pron": "posh-TAHNS-keh mahr-KEE-tseh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...batteries.",
+    "t": "...baterije.",
+    "pron": "bah-TEH-ryeh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...writing paper.",
+    "t": "...papir za pisanje.",
+    "pron": "PAH-peer zah pee-SAH-nyeh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a pen.",
+    "t": "...hemijska olovka.",
+    "pron": "kheh-MYEES-kah oh-LOHF-kah",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a pencil.",
+    "t": "olovka",
+    "pron": "oh-LOHF-kah",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...notebook",
+    "t": "beležnica",
+    "pron": "beh-lehzh-NEE-tsah",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language books.",
+    "t": "...knjige na engleskom jeziku.",
+    "pron": "KNYEE-geh nah ehn-GLEHS-kohm yeh-ZEE-koo",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language magazines.",
+    "t": "...časopisi na engleskom jeziku.",
+    "pron": "chah-soh-PEE-see nah ehn-GLEHS-kohm yeh-ZEE-koo",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-language newspaper.",
+    "t": "...novine na engleskom jeziku.",
+    "pron": "noh-VEE-neh nah ehn-GLEHS-kohm",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-Bosnian dictionary.",
+    "t": "...engleski-bosanski rječnik.",
+    "pron": "ehn-GLEHS-kee-boh-SAHNS-kee RYEHCH-neek",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-Bosnian phrasebook.",
+    "t": "...engleski-bosanski zbirka izraza.",
+    "pron": "ehn-GLEHS-kee-boh-SAHNS-kee ZBEER-kah eez-RAH-zah",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I want to rent a car.",
+    "t": "Želim da iznajmim auto.",
+    "pron": "ZHEH-leem dah eez-NAI-meem OW-toh",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Can I get insurance?",
+    "t": "Mogu li dobiti osiguranje?",
+    "pron": "MOH-goo lee doh-BEE-tee oh-see-GOO-rah-nyeh?",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "no admission",
+    "t": "zabraljen pristup",
+    "pron": "zah-BRAH-lyehn PREES-toop",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "no entry",
+    "t": "zabraljen ulaz",
+    "pron": "zah-BRAH-lyehn OO-lahz",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "stop",
+    "t": "stop",
+    "pron": "stohp",
+    "note": "on a street sign",
+    "section": "Driving"
+   },
+   {
+    "en": "one way",
+    "t": "jednosmjerna ulica",
+    "pron": "yehd-nohs-MYEHR-nah oo-LEE-tsah",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "yield",
+    "t": "pustiti prvenstvo prolaza",
+    "pron": "poos-TEE-tee pehr-VEHNS-tvoh proh-LAH-zah",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "no parking",
+    "t": "zabranjeno parkiranje",
+    "pron": "zah-BRAH-nyeh-noh pahr-kee-RAH-nyeh",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "speed limit",
+    "t": "ograničenje brzine",
+    "pron": "ohgrah-nee-CHEH-nyeh behr-ZEE-neh",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "gas (petrol) station",
+    "t": "benzinska pumpa",
+    "pron": "behn-ZEENS-kah POOM-pah",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "petrol",
+    "t": "benzin",
+    "pron": "BEHN-zeen",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "diesel",
+    "t": "dizel",
+    "pron": "DEE-zehl",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Help!",
+    "t": "Upomoć!",
+    "pron": "oo-POH-mohtch",
+    "note": null,
+    "section": "Emergency"
+   },
+   {
+    "en": "Can you help me please?",
+    "t": "Možete li mi pomoći, molim?",
+    "pron": "moh-ZHEH-teh lee mee poh-MOH-tchee, MOH-leem?",
+    "note": null,
+    "section": "Emergency"
+   },
+   {
+    "en": "Where is the nearest telephone?",
+    "t": "Gdje je najbliži telefon?",
+    "pron": "gdyeh yeh nai-BLEE-zhee teh-LEH-fohn?",
+    "note": null,
+    "section": "Emergency"
+   },
+   {
+    "en": "This is an emergency!",
+    "t": "Ovo je hitan slučaj!",
+    "pron": "OH-voh yeh KHEE-tahn SLOO-chai!",
+    "note": null,
+    "section": "Emergency"
+   },
+   {
+    "en": "I need a doctor.",
+    "t": "Treba mi doktor.",
+    "pron": "TREH-bah mee DOHK-tohr",
+    "note": null,
+    "section": "Emergency"
+   },
+   {
+    "en": "Are there landmines in this area?",
+    "t": "Ima li mina u ovom rejonu?",
+    "pron": "EE-mah lee MEE-nah oo OO-vohm RAY-oh-noo?",
+    "note": null,
+    "section": "Emergency"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

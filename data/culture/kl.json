@@ -1,0 +1,972 @@
+{
+ "id": "kl",
+ "name": "Greenlandic",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "kl",
+ "countries": [
+  {
+   "name": "Greenland",
+   "iso2": "GL",
+   "share": 84,
+   "cldrStatus": "official",
+   "url": "https://en.wikivoyage.org/wiki/Greenland",
+   "rev": 5381839,
+   "respect": [
+    "Although Greenlanders used to be commonly known as \"Eskimos\", the term is today considered to be a racist slur and should never be used. The native inhabitants of Greenland call themselves Kalaalleq (plural Kalaallit), though the term \"Greenlander\" is also acceptable. Also do not say you are in \"Denmark\", as Greenlanders consider themselves to be a separate nation. If you need to make reference to Danish sovereignty, state that you are in the “Kingdom of Denmark”."
+   ],
+   "talk": [
+    "The official language, Greenlandic (Kalaallisut), is that of the more populated western coast. The eastern dialect is slightly different. Both are highly challenging languages to learn, as words are very long and often feature \"swallowed\" consonants; try uteqqipugut or Ittoqqortoormiit. Though you won't be able to quickly pick up the language on a visit in the way that you might for Danish, Greenlandic words may come in handy for visitors wanting to experience the \"real Greenland\".",
+    "Almost all Greenlanders are bilingual with Danish, and in urban areas like Nuuk there are many first-language Danish speakers. Many residents of Nuuk also have a functional command of English. However, English proficiency in rural areas and villages is rare, so it is best to learn some Danish for exploring these areas.",
+    "Greenlandic is sufficiently different from Inuktitut, the language of the Canadian Inuit who share similar historical roots to the Greenlanders, that the two peoples have difficulty understanding each other. However, attempts are being made to unify the Inuit language and Greenlandic."
+   ]
+  },
+  {
+   "name": "Denmark",
+   "iso2": "DK",
+   "share": 0.12,
+   "cldrStatus": "official_regional",
+   "url": "https://en.wikivoyage.org/wiki/Denmark",
+   "rev": 5439808,
+   "respect": [
+    "In a country which has no direct equivalent to please in its vernacular, where the local version of Mr. and Ms. has all but disappeared from common usage, and where the people can hardly muster a sorry if they bump into you on the streets, you could be forgiven to think they are the rudest people on earth, and you can get away with pretty much anything. You'd be wrong. Most of the behaviour many tourists consider appalling can be attributed to either the Danes' blatant – and when you get to understand it, quite sympathetic – disregard for formality, or their unfortunate shyness (see Drink above), and there are rules to the madness, way too complex to get into here, but some of the most important ones can be summed up as follows:",
+    "It is generally not considered impolite to omit verbal formalities common in other cultures, such as generic compliments or courteous bromides. Likewise, Danes almost never use Sir or Madam to address each other, as it is perceived as distancing oneself. On the contrary, addressing even a stranger by their first name is considered a friendly gesture, unless they are royals.",
+    "Employees, including waiters, are empowered in Denmark, so do not expect anybody to dance to your tune, even in expensive restaurants. If you are dissatisfied with something, handle the situation diplomatically.",
+    "Honesty is valued and forms the foundation of most social interactions in Denmark. Danes generally expect you to be true to your word.",
+    "Friendships are taken seriously in Denmark; most Danes generally have tight groups of friends, and it can take time to get to be part of someone's inner circle.",
+    "Respect the personal space of Danes. Do not touch or back-slap someone you're not well acquainted with.",
+    "Danes are neither Swedes nor Norwegians. Calling a Dane a Swede or a Norwegian will result in some amused reactions or puzzled looks.",
+    "Be punctual; few things can make the Danes more annoyed than showing up late, even by minutes, save social gatherings at people's homes, where the requirement for punctuality is more relaxed.",
+    "Be aware that there are marked \"quiet zones\" on each train: one in the back of the back wagon and one in the front of the front wagon. Don't talk on the phone there. In fact, do not talk at all. These are for people who want a quiet trip, usually people who need to go far, and may want to sleep, read, work on their laptop or do other things in peace.",
+    "As is the case throughout the Nordic countries, modesty is a cornerstone of Danish culture. Try not to brag, boast, show off your accomplishments, or prove yourself to people. Try to strike a balance between sharing relevant information and appearing boastful.",
+    "Financial affairs are private; don't ask a Dane about how much they earn, how much their house costs and so on, unless you're well acquainted with them.",
+    "Greetings between good friends, close relatives, etc. are often in the form of a careful hug. A handshake is customary for everyone else. It is rare to see a peck on the cheek as a form of greeting, and it might be taken as way too personal.",
+    "When invited by a Dane – to visit their home, join them at their table or engage in an activity – do not hesitate to accept the invitation. Danes generally do not invite out of politeness, they only say it if they mean it. The same goes for compliments. Bring a small gift; chocolate, flowers or wine are the most common. Practice good table manners while at restaurants or in people's homes.",
+    "Even though Lutheranism is the state religion, and nominally professed by roughly 72% of the population (as of 2023), Denmark is by and large a non-religious country. Outside places of worship, displays of faith should be kept private. Saying grace for example, is likely to be met with bewilderment and silence. Religious attire such as Muslim headscarves, kippahs or even T-shirts with religious slogans, will – while tolerated – make many Danes feel uncomfortable. Denmark adheres to the principle of freedom of religion, but questions about people's faith are largely unwelcome.",
+    "In Denmark, family takes priority over work with few exceptions. Do not get surprised if Danes excuse themselves from even the most important of meetings by four o'clock to pick up their kids, a burden equally shared between the sexes.",
+    "Possession of any amount of cannabis or other drugs is a crime. While Denmark does have a narcotic subculture in places such as the Christiania district, many Danish people shun narcotics.",
+    "As anywhere, politics can be a touchy issue. In Denmark, immigration is definitely one of the more touchy subjects and the current government has implemented immigration laws that are widely seen as strict. It is remarkably difficult to obtain Danish citizenship."
+   ],
+   "talk": [
+    "Denmark's national language is Danish (Dansk), a Scandinavian language rooted in Old Norse. For this reason, modern Danish is similar to Norwegian Bokmål and somewhat to Swedish, and is to some extent intelligible to speakers of those languages, especially in written form. However, its sound is more influenced by the guttural German language, rather than the lilting languages found to the north and understanding spoken Danish may be a trace more difficult to those who only speak Swedish or Norwegian.",
+    "English is widely spoken in Denmark and many Danes (80-90% of the population) are fluent in the language; it is mandatory for Danes to learn English at school from a young age.",
+    "Danes generally appreciate and admire efforts to learn Danish, but it's common for them to respond in English when someone attempts to speak Danish. Do not feel demotivated or let down by this because they are just trying to make communication easier, and rarely intend to invalidate your efforts.",
+    "A significant number of Danes have a good knowledge of German and it is widely studied in Danish schools. It is widely spoken in Southern Jutland, where it has been designated as a minority language.",
+    "Faroese is the official language of the Faroe Islands.",
+    "Greenlandic is the official language of Greenland.",
+    "Foreign television programmes and films are almost always shown in their original language with Danish subtitles. Only children's programmes are dubbed into Danish."
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Greenlandic phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Greenlandic_phrasebook",
+  "rev": 5330050,
+  "pronunciation": [
+   "A",
+   "E",
+   "I",
+   "O",
+   "U",
+   "Æ",
+   "Ø",
+   "Å",
+   "Y",
+   "F",
+   "G",
+   "H",
+   "J: like yes",
+   "K: like ski",
+   "L: like land",
+   "M: like man",
+   "N: like now",
+   "P: like spoil",
+   "Q: like k but further down the throat",
+   "R: like French rester",
+   "S: like soon",
+   "T: like stop",
+   "V: like love",
+   "B",
+   "C",
+   "D",
+   "W",
+   "X",
+   "Y",
+   "Z"
+  ],
+  "register": [],
+  "phrases": [
+   {
+    "en": "Hello.",
+    "t": "Haluu. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "Kutaa. ()",
+    "pron": null,
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "Qanoq ippit?",
+    "pron": "?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Are you well/good?",
+    "t": "Ajunngilatit? ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Fine, thank you.",
+    "t": "Ajunngilanga, qujanaq. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "It's good/fine.",
+    "t": "Ajunngilaq. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "Qanoq ateqarpit?",
+    "pron": "?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "My name is ______.",
+    "t": "______-mik ateqarpunga.",
+    "pron": "_____ .",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Nice to meet you.",
+    "t": ". ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please.",
+    "t": ". ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you.",
+    "t": "Qujanaq. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "You're welcome.",
+    "t": "Illillu. ()",
+    "pron": null,
+    "note": "you too",
+    "section": "Basics"
+   },
+   {
+    "en": "Yes.",
+    "t": "Aap/Aappi/Suu. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No.",
+    "t": "Naa/Naamik. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Maybe.",
+    "t": "Immaqa. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Right?",
+    "t": "Ilaa? ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": ". ()",
+    "pron": null,
+    "note": "getting attention",
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": ". ()",
+    "pron": null,
+    "note": "begging pardon",
+    "section": "Basics"
+   },
+   {
+    "en": "I'm sorry.",
+    "t": "Utoqqatserpunga. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "Baaj/Baj/Baabaj ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "See you!",
+    "t": "Takuss!()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I can't speak Greenlandic [well].",
+    "t": "Kalaallisut oqalusinnanngilanga.",
+    "pron": "[ ]",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak English?",
+    "t": "Tuluttut oqaluttarpi?",
+    "pron": "?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Is there someone here who speaks English?",
+    "t": "Tuluttoorsinnaasoqarpa?",
+    "pron": "?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Help!",
+    "t": "Ikiu!",
+    "pron": "!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Look out!",
+    "t": "Mianersorit!",
+    "pron": "!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning.",
+    "t": "Kumoorn. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good afternoon",
+    "t": "Kutaa. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good evening.",
+    "t": ". ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night.",
+    "t": "Kunaat. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night",
+    "t": "Sinilluarit. ()",
+    "pron": null,
+    "note": "sleep well, to one person",
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand.",
+    "t": "Paasinngilanga. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where is the toilet?",
+    "t": "Anartarfik sumiippa?",
+    "pron": "?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "0",
+    "t": "nuulu, noor'lu (NOO-loo, NOR-loo)",
+    "pron": null,
+    "note": null,
+    "section": "Cardinal numbers"
+   },
+   {
+    "en": "1",
+    "t": "ataaseq",
+    "pron": "at-AR-sek",
+    "note": null,
+    "section": "Cardinal numbers"
+   },
+   {
+    "en": "2",
+    "t": "marluk",
+    "pron": "MAR-look",
+    "note": null,
+    "section": "Cardinal numbers"
+   },
+   {
+    "en": "3",
+    "t": "pingasut",
+    "pron": "PEEN-ga-soot",
+    "note": null,
+    "section": "Cardinal numbers"
+   },
+   {
+    "en": "4",
+    "t": "sisamat",
+    "pron": "SEE-sa-mat",
+    "note": null,
+    "section": "Cardinal numbers"
+   },
+   {
+    "en": "5",
+    "t": "tallimat",
+    "pron": "TAL-li-mat",
+    "note": null,
+    "section": "Cardinal numbers"
+   },
+   {
+    "en": "6",
+    "t": "arfineq (when counting and with time), arfinillit (when counting objects) (AR-feen-ek, ar-FEEN-eel-lit)",
+    "pron": null,
+    "note": null,
+    "section": "Cardinal numbers"
+   },
+   {
+    "en": "7",
+    "t": "arfineq marluk",
+    "pron": "AR-feen-ek MAR-look",
+    "note": null,
+    "section": "Cardinal numbers"
+   },
+   {
+    "en": "8",
+    "t": "arfineq pingasut",
+    "pron": "AR-feen-ek PEEN-ga-soot",
+    "note": null,
+    "section": "Cardinal numbers"
+   },
+   {
+    "en": "9",
+    "t": "(Northern Greenlandic) qulingiluat (counting/time), qualaaluat (objects) (kwel-LING-il-yoo-at, kwal-AA-loo-at)",
+    "pron": null,
+    "note": null,
+    "section": "Cardinal numbers"
+   },
+   {
+    "en": "10",
+    "t": "qulit",
+    "pron": "kwulit",
+    "note": null,
+    "section": "Cardinal numbers"
+   },
+   {
+    "en": "11",
+    "t": "aqqaneq (counting/time), aqqanillit (objects) (AK-kan-ek, ak-KAN-eel-lit)",
+    "pron": null,
+    "note": null,
+    "section": "Cardinal numbers"
+   },
+   {
+    "en": "12",
+    "t": "aqqaneq marluk",
+    "pron": "AK-kan-ek MAR-look",
+    "note": null,
+    "section": "Cardinal numbers"
+   },
+   {
+    "en": "13",
+    "t": "aqqaneq pingasut",
+    "pron": "AK-kan-ek PEEN-ga-soot",
+    "note": null,
+    "section": "Cardinal numbers"
+   },
+   {
+    "en": "14",
+    "t": "aqqaneq sisamat",
+    "pron": "AK-kan-ek SEE-sa-mat",
+    "note": null,
+    "section": "Cardinal numbers"
+   },
+   {
+    "en": "15",
+    "t": "aqqaneq tallimat",
+    "pron": "AK-kan-ek TAL-lee-mat",
+    "note": null,
+    "section": "Cardinal numbers"
+   },
+   {
+    "en": "16",
+    "t": "arvirsanillit",
+    "pron": "arv-ER-san-eel-lit",
+    "note": null,
+    "section": "Cardinal numbers"
+   },
+   {
+    "en": "17",
+    "t": "arvirsani marluk",
+    "pron": "arv-ER-san-ee MAR-look",
+    "note": null,
+    "section": "Cardinal numbers"
+   },
+   {
+    "en": "18",
+    "t": "arvirsani pingasut",
+    "pron": "arv-ER-san-ee PEEN-ga-soot",
+    "note": null,
+    "section": "Cardinal numbers"
+   },
+   {
+    "en": "19",
+    "t": "arvirsani sisamat",
+    "pron": "arv-ER-san-ee SEE-sa-mat",
+    "note": null,
+    "section": "Cardinal numbers"
+   },
+   {
+    "en": "20",
+    "t": "arvirsani tallimat or inuk naallugu",
+    "pron": "arv-ER-san-ee TAL-lee-mat / een-ook narl-loogoo",
+    "note": null,
+    "section": "Cardinal numbers"
+   },
+   {
+    "en": "100",
+    "t": "untriti",
+    "pron": "un-TREE-tee",
+    "note": null,
+    "section": "Cardinal numbers"
+   },
+   {
+    "en": "1000",
+    "t": "tuusinti",
+    "pron": "too-SEEN-tee",
+    "note": null,
+    "section": "Cardinal numbers"
+   },
+   {
+    "en": "first",
+    "t": "siulleq",
+    "pron": "SEE-oo-leek",
+    "note": null,
+    "section": "Ordinal numbers"
+   },
+   {
+    "en": "second",
+    "t": "aappaa",
+    "pron": "ARP-par",
+    "note": null,
+    "section": "Ordinal numbers"
+   },
+   {
+    "en": "third",
+    "t": "pingajuat",
+    "pron": "peen-GA-joo-at",
+    "note": null,
+    "section": "Ordinal numbers"
+   },
+   {
+    "en": "fourth",
+    "t": "sisamaat",
+    "pron": "SEE-sa-mart",
+    "note": null,
+    "section": "Ordinal numbers"
+   },
+   {
+    "en": "fifth",
+    "t": "tallimaat",
+    "pron": "tal-LEE-mart",
+    "note": null,
+    "section": "Ordinal numbers"
+   },
+   {
+    "en": "sixth",
+    "t": "arvirnat",
+    "pron": "arv-ERN-at",
+    "note": null,
+    "section": "Ordinal numbers"
+   },
+   {
+    "en": "seventh",
+    "t": "arviniq aappaat",
+    "pron": "ARV-in-ik ARP-part",
+    "note": null,
+    "section": "Ordinal numbers"
+   },
+   {
+    "en": "eighth",
+    "t": "arviniq pingajuat",
+    "pron": "ARV-in-ik peen-GA-joo-at",
+    "note": null,
+    "section": "Ordinal numbers"
+   },
+   {
+    "en": "ninth",
+    "t": "qulingiluaat (Northern), qulaaluaat (Southern) (kwoo-LEENG-eel-yoo-art, KWOO-lar-loo-art)",
+    "pron": null,
+    "note": null,
+    "section": "Ordinal numbers"
+   },
+   {
+    "en": "tenth",
+    "t": "qulingat",
+    "pron": "kwoo-LEENG-at",
+    "note": null,
+    "section": "Ordinal numbers"
+   },
+   {
+    "en": "eleventh",
+    "t": "aqqarnat",
+    "pron": "ak-KAR-nat",
+    "note": null,
+    "section": "Ordinal numbers"
+   },
+   {
+    "en": "twelfth",
+    "t": "aqqaneq aappaat",
+    "pron": "AK-kan-ek ARP-part",
+    "note": null,
+    "section": "Ordinal numbers"
+   },
+   {
+    "en": "yesterday",
+    "t": "ippassaq ()",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "the day before yesterday",
+    "t": "ippassaani ()",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "today",
+    "t": "ullumi ()",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "tomorrow",
+    "t": "aqagu ()",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "the day after tomorrow",
+    "t": "aqaguagu ()",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "morning",
+    "t": "ullaaq ()",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "day",
+    "t": "ulloq ()",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "evening",
+    "t": "unnuaq ()",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "year",
+    "t": "ukioq ()",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "spring",
+    "t": "upernaq ()",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "summer",
+    "t": "aasaq ()",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "fall/autumn",
+    "t": "ukiaq ()",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "winter",
+    "t": "ukioq",
+    "pron": "same as year,",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "Monday",
+    "t": "ataasinngorneq ()",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Tuesday",
+    "t": "marlunngorneq ()",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Wednesday",
+    "t": "pingasunngorneq ()",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Thursday",
+    "t": "sisamanngorneq ()",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Friday",
+    "t": "tallimanngorneq ()",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Saturday",
+    "t": "arfininngorneq ()",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Sunday",
+    "t": "sapaat ()",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "January",
+    "t": "Januaari ()",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "February",
+    "t": "Februaari ()",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "March",
+    "t": "Marsi ()",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "April",
+    "t": "Apriili ()",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "May",
+    "t": "Maaji ()",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "June",
+    "t": "Juuni ()",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "July",
+    "t": "Juuli ()",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "August",
+    "t": "Aggusti ()",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "September",
+    "t": "Septembari ()",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "October",
+    "t": "Oktobari ()",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "November",
+    "t": "Novembari ()",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "December",
+    "t": "Decembari ()",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "white",
+    "t": "qaqortoq ()",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "black",
+    "t": "qernertoq ()",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "red",
+    "t": "aappalaartoq ()",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "green",
+    "t": "qorsoq ()",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "blue",
+    "t": "tungujortoq ()",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "yellow",
+    "t": "sungaartoq ()",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "car",
+    "t": "biili ()",
+    "pron": null,
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "bicycle",
+    "t": "sikkili ()",
+    "pron": null,
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "boat",
+    "t": "umiatsiaq ()",
+    "pron": null,
+    "note": "small, personal",
+    "section": "Transportation"
+   },
+   {
+    "en": "boat",
+    "t": "umiaq/umiak ()",
+    "pron": null,
+    "note": "traditional, for women",
+    "section": "Transportation"
+   },
+   {
+    "en": "boat",
+    "t": "umiarsuaq ()",
+    "pron": null,
+    "note": "big",
+    "section": "Transportation"
+   },
+   {
+    "en": "kayak",
+    "t": "qajaq ()",
+    "pron": null,
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "dog sled",
+    "t": "qimusseq ()",
+    "pron": null,
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "bus",
+    "t": "bussi ()",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "forward",
+    "t": "siumut ()",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "taxa",
+    "t": "tarssa ()",
+    "pron": null,
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "house",
+    "t": "illu/illoq ()",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "room",
+    "t": "ini ()",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "apartment",
+    "t": "inissiaq ()",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "money",
+    "t": "aningaasat ()",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Danish Kroner",
+    "t": "koroonit ()",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Danish Øre",
+    "t": "oorit ()",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "police",
+    "t": "politii ()",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "doctor",
+    "t": "nakorsaq ()",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

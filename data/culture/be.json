@@ -1,0 +1,2331 @@
+{
+ "id": "be",
+ "name": "Belarusian",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "be",
+ "countries": [
+  {
+   "name": "Belarus",
+   "iso2": "BY",
+   "share": 26,
+   "cldrStatus": "official",
+   "url": "https://en.wikivoyage.org/wiki/Belarus",
+   "rev": 5440138,
+   "respect": [
+    "Belarusians tend to be more traditional than Western Europeans.",
+    "Although Belarus has a close historical and cultural relationship with Russia, Belarusians are not Russians; they're a distinct ethnic group. Similarly, the Belarusian language is not a dialect of Russian.",
+    "Women are traditionally treated with chivalry. Female travellers should not be surprised or alarmed if their Belarusian male friends take the initiative to settle bills in a restaurant, open doors for them, or assist them with carrying objects. Male travellers should understand that Belarusian women will anticipate these subtleties.",
+    "Belarusians have a remarkable and intimately calm manner of communicating in public. It is advisable to try to follow their lead so as not to stick out like a sore thumb.",
+    "As in many countries of the former Soviet Union, a smile is intended only for friends and close relatives. This may make foreigners think that Belarusians are cold and unfriendly, but it should be understood that smiling at someone with whom you are not close is considered insincere behavior; It may make someone think that you are ridiculing or mocking them, or something is wrong with their appearance.",
+    "Belarusians, as a rule, are reserved and take time to gradually open up to people. Don't be alarmed if at first people give short, concise answers. This does not mean a lack of interest, and gradually gaining the trust and friendly relations of Belarusians, they will gradually warm up to you.",
+    "Refrain from making harsh remarks about the political situation in Belarus or Lukashenko (the president of Belarus). These topics are highly inappropriate for discussion, and numerous Belarusians feel uneasy discussing them.",
+    "Since tourists are quite rare in Belarus, you can arouse curiosity, especially if you are of African, Latin American or Asian origin. This does not indicate hostility.",
+    "When it comes to the Second World War, great caution is required. This conflict was a great tragedy for the Soviets and especially for Belarusians, and every family has at least one relative among the 25–30 million people who died as a result of the conflict. Therefore, you should always show respect when approaching this topic. Belarusians consider themselves the most affected people after the Jews by the Second World War.",
+    "If you are from a Western country, be careful about displaying the official Belarusian flag in front of your Belarusian friends back home. Most of the Belarusian diaspora in the West reject the official national flag and consider it to be a symbol of Russian domination, hence making it extremely offensive. Instead, overseas Belarusians usually use the old national flag to symbolise Belarus. On the other hand, the old national flag is controversial to supporters of the government, as it was also used by Belarusian Nazi collaborators during World War II."
+   ],
+   "talk": [
+    "Belarusian and Russian are the two official languages, but Russian is more widely spoken. Although a majority of Belarusians (54% in 2019) consider Belarusian their native language, only 26% normally speak it at home. You will not hear much Belarusian in the street, except in rural villages. In rural areas, pure Belarusian tends to be spoken by the elderly, while younger people typically speak a mixture of Russian and Belarusian known as Trasianka (трасянка).",
+    "Belarusian is most similar to Ukrainian, and more distantly related to Russian; all three languages make up the East Slavic language family, though Belarusian and Ukrainian also exhibit substantial influences from Polish that are not found in Russian. Ukrainian speakers will be able to understand Belarusian for the most part, while Russian speakers would generally be able to understand about half of a Belarusian conversation. Polish speakers may be able to puzzle out some basic expressions when spoken slowly, though having a conversation would be close to impossible.",
+    "German was taught in school. Many people will know a few German words. Polish is spoken in the western parts, especially around Grodno, but most local Poles use their own dialect with Belarusian as the base and with only some Polish words and sounds.",
+    "Although English is widely taught throughout the country, very little of it is spoken, even in the capital city – you will require a good knowledge of Russian or Belarusian. Place names can be confusing for English speakers, as they can be Romanized either from their Russian or Belarusian names, with seemingly no consistency. For instance, you will see both \"Grodno\" (the Russian name) and \"Hrodna\" (the Belarusian name) referring to the same town.",
+    "Road signs can be in either Belarusian or Russian, with Belarusian signs more common."
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Belarusian phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Belarusian_phrasebook",
+  "rev": 5091865,
+  "pronunciation": [
+   "Belarusian alphabet:",
+   "Аа Бб Вв Гг Дд Ее Ёё Жж Зз Іі Йй Кк Лл Мм Нн Оо Пп Рр Сс Тт Уу Ўў Фф Хх Цц Чч Шш Ыы Ьь Ээ Юю Яя",
+   "Below - the characters of the Belarusian Cyrillic alphabet and - in brackets - their transliteration in Latin characters according to the official standard.",
+   "Belarusian spelling is generally more phonetic than that of Russian. Unlike Russian, Belarusian does not have vowel reduction, so all vowels are pronounced the same regardless of stress.",
+   "Аа (Aa): like the 'a' in 'alone'",
+   "Яя (Jaja; ia after consonants): like \"ya\" in \"yard\" or the \"ia\" in \"mia\"",
+   "Ее (Jeje; ie after consonants): like \"ye\" in \"yet\" or the \"ie\" in \"miedo\"",
+   "Ёё (Jojo; io after consonants): like \"yo\" in \"yonder\" or the \"io\" in \"frio\"",
+   "Ээ (Ee): like \"e\" in \"met\"",
+   "Йй (Jj): like \"y\" in \"play\" or \"boy\". It's a semivowel, and it is always combined with a full vowel.",
+   "Іі (Ii): like \"ee\" in \"see\"",
+   "Ыы (Yy): like the 'y' in 'possibly'",
+   "Оо (Oo): like \"o\" in \"open\"",
+   "Уу (Uu): like \"oo\" in \"boot\"",
+   "Юю (Juju; iu after consonants): like the word \"you\"",
+   "Бб (Bb): like \"b\" in \"bit\"",
+   "Вв (Vv): like \"v\" in \"vine\"",
+   "Гг (Hh): same as \"gh\" in Arabic, similar to the German \"ch\" sound but voiced.",
+   "Дд (Dd): like \"d\" in \"do\"",
+   "Жж (Žž): like \"s\" in \"pleasure\" or \"measure\"; always hard",
+   "Зз (Zz): like \"z\" in \"zoo\"",
+   "Кк (Kk): like \"k\" in \"kitten\"",
+   "Лл (Ll): like \"l\" in \"lady\"",
+   "Мм (Mm): like \"m\" in \"my\"",
+   "Нн (Nn): like \"n\" in \"not\" or like the \"ny\" in \"canyon\"",
+   "Пп (Pp): like \"p\" in \"pot\"",
+   "Рр (Rr): trilled \"r\" (similar to a Spanish \"r\")",
+   "Сс (Ss): like \"s\" in \"sun\"",
+   "Тт (Tt): like \"t\" in \"tip\"",
+   "Ўў (Ǔǔ): like final \"w\" in \"window\"",
+   "Фф (Ff): like \"f\" in \"face\"",
+   "Хх (Chch): like \"ch\" in Scottish \"loch\"",
+   "Цц (Cc): like \"ts\" in \"cats\"",
+   "Чч (Čč): like the 'ch' in \"chest\"",
+   "Шш (Šš): like \"sh\" in \"shut\"",
+   "Ьь (No Latin equivalent): soft sign",
+   "ДЖдж (Dždž): like \"j\" in \"journey\"",
+   "ДЗЬдзь (Dźdź): approx. like \"ds\" in \"raids\"",
+   "ЗЬзь (Źź): soft palatalized sound in between \"z\" and \"zh\".",
+   "ЛЬль (Ĺĺ): soft \"l\" like \"l\" in \"lemon\"",
+   "НЬнь (Ńń): like \"n\" in \"near\"",
+   "СЬсь (Śś): soft palatalized sound in-between \"s\" and \"sh\".",
+   "ЦЬць (Ćć): soft palatalized sound in-between \"ts\" and \"ch\".",
+   "ай: like 'eye'",
+   "яй: like saying 'ya' in \"yard\" and 'eye'",
+   "ой: like 'oy' in \"boy\"",
+   "ей: like 'ye' in \"yet\" and 'ay' in \"play\"",
+   "эй: like 'ey' in \"prey\"",
+   "ый: like 'i' in \"Chris\" and 'y' in \"yes\" similar to saying \"possibly yes\"",
+   "уй: like 'oo' in \"good\" and 'y' in \"yet\"",
+   "юй: like 'you' and 'y' in \"play\"",
+   "аў: like 'ou' in \"out\"",
+   "яў: like saying 'ya' in \"yard\" and 'ou' in \"out\"]",
+   "оў: like the 'ow' in \"grow\"",
+   "еў: like 'ye' in \"yet\" and 'wo' in \"won't\"",
+   "эў: like 'e' in 'end' and 'wo' in \"won't\""
+  ],
+  "register": [],
+  "phrases": [
+   {
+    "en": "OPEN",
+    "t": "адкрыта",
+    "pron": "ahd-KRY-tah'",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "CLOSED",
+    "t": "закрыта",
+    "pron": "zah-KRY-tah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "ENTRANCE",
+    "t": "уваход",
+    "pron": "oo-vah-KHOD",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "EXIT",
+    "t": "выхад",
+    "pron": "VY-khad",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "PUSH",
+    "t": "штурхаць",
+    "pron": "shtoor-KHATS''",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "PULL",
+    "t": "цягнуць",
+    "pron": "tsyahg-NOOTS'",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "TOILET",
+    "t": "туалет",
+    "pron": "too-ah-LYEHT",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "MEN",
+    "t": "мужчыны",
+    "pron": "moohzh-CHY-ny",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "WOMEN",
+    "t": "жанчыны",
+    "pron": "zhahn-CHY-ny",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "FORBIDDEN",
+    "t": "забаронена",
+    "pron": "zah-bah-ROH-nyeh-nah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "NO SMOKING",
+    "t": "не курыць",
+    "pron": "nyeh koo-RYTS'",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "Вітаю.",
+    "pron": "vee-TAH-you",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "Як справы?",
+    "pron": "yahk SPRAH-vy",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Fine, thank you.",
+    "t": "Добра, дзякуй.",
+    "pron": "DOH-brah, dzyah-KOOY",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "Як вас завуць?",
+    "pron": "yahk vahs ZAH-voots'?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "My name is ______.",
+    "t": "Мяне завуць______.",
+    "pron": "MYA-nye ZAH-voots'_____ .",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Nice to meet you.",
+    "t": "Прыемна пазнаёміцца.",
+    "pron": "pry-YEM-nah pah-znah-YO-mits-tsya",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please.",
+    "t": "Калі ласка.",
+    "pron": "KAH-lee LAHS-kah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you.",
+    "t": "Дзякуй.",
+    "pron": "DZYAH-kooy",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "You're welcome!",
+    "t": "Калі ласка!",
+    "pron": "KAH-lee LAHS-kah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes.",
+    "t": "Так.",
+    "pron": "tahk",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No.",
+    "t": "Не.",
+    "pron": "nyeh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Даруйце.",
+    "pron": "dah-ROOY-tsye",
+    "note": "getting attention",
+    "section": "Basics"
+   },
+   {
+    "en": "I'm sorry.",
+    "t": "Прабачце.",
+    "pron": "prah-BACH-tsye",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "Да пабачэньня.",
+    "pron": "dah pah-bah-CHEN'-nya",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I don't speak____.",
+    "t": "Я не размаўляю______.",
+    "pron": "yah nye rahz-maw-LYA-yoo",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak English?",
+    "t": "Ці размаўляеце па-ангельску?",
+    "pron": "tsi rahz-maw-LYAH-yeh-tsye pah-ahn-GHYEL'-skoo?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Help!",
+    "t": "Дапамажыце!",
+    "pron": "dah-pah-mah-ZHYH-tsye!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good day.",
+    "t": "Добры дзень.",
+    "pron": "DOB-ry dzyen",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning.",
+    "t": "Добрай раніцы.",
+    "pron": "DOB-ray RAH-nee-tsy",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good evening.",
+    "t": "Добры вечар.",
+    "pron": "DOB-ry VYEH-char",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night.",
+    "t": "Дабранач.",
+    "pron": "dah-BRAH-nach",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand anything.",
+    "t": "Я нічога не разумею.",
+    "pron": "yah nee-CHOH-ghah nyeh rah-zoo-MYEH-you",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where is the toilet?",
+    "t": "Дзе туалет?",
+    "pron": "dzyeh too-ah-LYEHT?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "0",
+    "t": "нуль",
+    "pron": "nool'",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1",
+    "t": "адзін",
+    "pron": "a-DZEEN",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2",
+    "t": "два",
+    "pron": "dva",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "3",
+    "t": "тры",
+    "pron": "try",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "4",
+    "t": "чатыры",
+    "pron": "chah-TY-ry",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "5",
+    "t": "пяць",
+    "pron": "pyats'",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "6",
+    "t": "шэсць",
+    "pron": "shests'",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "7",
+    "t": "сем",
+    "pron": "syem",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "8",
+    "t": "восем",
+    "pron": "VOH-syem",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "9",
+    "t": "дзевяць",
+    "pron": "DZYEH-vyats'",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10",
+    "t": "дзесяць",
+    "pron": "DZYE-Hsyats'",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "11",
+    "t": "адзінаццаць",
+    "pron": "ah-dzee-NUTS-tsats'",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "12",
+    "t": "дванаццаць",
+    "pron": "dvah-NUTS-tsats'",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "13",
+    "t": "трынаццаць",
+    "pron": "try-NUTS-tsats'",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "14",
+    "t": "чатырнаццаць",
+    "pron": "chah-tyr-NUTS-tsats'",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "15",
+    "t": "пятнаццаць",
+    "pron": "pyat-NUTS-tsats'",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "16",
+    "t": "шаснаццаць",
+    "pron": "shas-NUTS-tsats'",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "17",
+    "t": "сямнаццаць",
+    "pron": "syam-NUTS-tsats'",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "18",
+    "t": "васямнаццаць",
+    "pron": "vah-syam-NUTS-tsats'",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "19",
+    "t": "дзевятнаццаць",
+    "pron": "dzyeh-vyaht-NUTS-tsats'",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "20",
+    "t": "дваццаць",
+    "pron": "DVAHTS-tsats'",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "30",
+    "t": "трыццаць",
+    "pron": "TRYTS-tsats'",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "40",
+    "t": "сорак",
+    "pron": "SOH-rahk",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "50",
+    "t": "пяцьдзясят",
+    "pron": "pyahts'-dzyah-SYAT",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "60",
+    "t": "шэсцьдзясят",
+    "pron": "shests'-dzyah-SYAT",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "70",
+    "t": "семдзесят",
+    "pron": "SYEM-dzyeh-syat",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "80",
+    "t": "восемдзесят",
+    "pron": "VOH-syem-dzyeh-syat",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "90",
+    "t": "дзевяноста",
+    "pron": "dzyeh-vyah-NOH-stah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100",
+    "t": "сто",
+    "pron": "stoh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "500",
+    "t": "пяцьсот",
+    "pron": "PYAHTS'-soht",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1000",
+    "t": "тысяча",
+    "pron": "TY-syah-chah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "NOTE",
+    "t": "The days from Monday to Sunday are written in Belarusian in lowercase letters and not like the English days, which are capitalized.",
+    "pron": null,
+    "note": null,
+    "section": "Days of the Week"
+   },
+   {
+    "en": "Monday",
+    "t": "панядзелак",
+    "pron": "pah-nyah-DZYEH-lahk",
+    "note": null,
+    "section": "Days of the Week"
+   },
+   {
+    "en": "Tuesday",
+    "t": "аўторак",
+    "pron": "au-TOH-rahk",
+    "note": null,
+    "section": "Days of the Week"
+   },
+   {
+    "en": "Wednesday",
+    "t": "серада",
+    "pron": "syeh-rah-DAH",
+    "note": null,
+    "section": "Days of the Week"
+   },
+   {
+    "en": "Thursday",
+    "t": "чацвер",
+    "pron": "chats-VYER",
+    "note": null,
+    "section": "Days of the Week"
+   },
+   {
+    "en": "Friday",
+    "t": "пятніца",
+    "pron": "PYAHT-nee-tsah",
+    "note": null,
+    "section": "Days of the Week"
+   },
+   {
+    "en": "Saturday",
+    "t": "субота",
+    "pron": "soo-BOH-tah",
+    "note": null,
+    "section": "Days of the Week"
+   },
+   {
+    "en": "Sunday",
+    "t": "нядзеля",
+    "pron": "nyah-DZYEH-Iyah",
+    "note": null,
+    "section": "Days of the Week"
+   },
+   {
+    "en": "now",
+    "t": "цяпер",
+    "pron": "tsyah-PYER",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "today",
+    "t": "сёння",
+    "pron": "SYON-nyah",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "tomorrow",
+    "t": "заўтра",
+    "pron": "ZAW-trah",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "yesterday",
+    "t": "учора",
+    "pron": "oo-CHOH-rah",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "day",
+    "t": "дзень",
+    "pron": "dzyen'",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "night",
+    "t": "ноч",
+    "pron": "nohch",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "midnight",
+    "t": "поўнач",
+    "pron": "POW-nahch",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "in the afternoon",
+    "t": "папаўдні",
+    "pron": "pah-paw-DNI",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "NOTE",
+    "t": "The months in Belarusian are written in lowercase letters and not like the English months, which are capitalized.",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "January",
+    "t": "студзень",
+    "pron": "STU-dzyen'",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "February",
+    "t": "люты",
+    "pron": "LYU-ty",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "March",
+    "t": "сакавік",
+    "pron": "sah-kah-VEEK",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "April",
+    "t": "красавік",
+    "pron": "krah-sah-VEEK",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "May",
+    "t": "май",
+    "pron": "mai",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "June",
+    "t": "чэрвень",
+    "pron": "CHER-vyen'",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "July",
+    "t": "ліпень",
+    "pron": "LEE-pyen'",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "August",
+    "t": "жнівень",
+    "pron": "ZHNEE-vyen'",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "September",
+    "t": "верасень",
+    "pron": "VYEH-rah-syen'",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "October",
+    "t": "кастрычнік",
+    "pron": "kahs-TRYCH-nik",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "November",
+    "t": "лістапад",
+    "pron": "lee-stah-PAHD",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "December",
+    "t": "снежань",
+    "pron": "SNYE-zhan'",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "summer",
+    "t": "лета",
+    "pron": "LYEH-tah",
+    "note": null,
+    "section": "Seasons"
+   },
+   {
+    "en": "spring",
+    "t": "вясна",
+    "pron": "vyahs-NAH",
+    "note": null,
+    "section": "Seasons"
+   },
+   {
+    "en": "autumn",
+    "t": "восень",
+    "pron": "VOH-syehn'",
+    "note": null,
+    "section": "Seasons"
+   },
+   {
+    "en": "winter",
+    "t": "зіма",
+    "pron": "zee-MAH",
+    "note": null,
+    "section": "Seasons"
+   },
+   {
+    "en": "white",
+    "t": "белы",
+    "pron": "BYEH-ly",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "black",
+    "t": "чорны",
+    "pron": "CHOHR-ny",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "red",
+    "t": "чырвоны",
+    "pron": "chyr-VOH-ny",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "yellow",
+    "t": "жоўты",
+    "pron": "ZHOW-ty",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "blue",
+    "t": "сіні",
+    "pron": "SEE-nee",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "light blue",
+    "t": "блакітны",
+    "pron": "blah-KEET-nyh",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "brown",
+    "t": "карычневы",
+    "pron": "kah-RY-chnyeh-vy",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "gray",
+    "t": "шэры/сівы",
+    "pron": "SHEH-ry/SEE-vy",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "purple",
+    "t": "пурпурны/лiловы",
+    "pron": "poor-POOR-ny/lee-LOH-vy",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "green",
+    "t": "зялёны",
+    "pron": "zyah-LYOH-ny",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "pink",
+    "t": "ружовы",
+    "pron": "roo-ZHOH-vy",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "airplane/ airline",
+    "t": "самалёт",
+    "pron": "samaliOt",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "taxi",
+    "t": "таксі",
+    "pron": "taksI",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "train",
+    "t": "цягнік",
+    "pron": "tsiagnIk",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "trolley",
+    "t": "тралейбус",
+    "pron": "traliEibus",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "tram",
+    "t": "трамвай",
+    "pron": "tramvAi",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "bus",
+    "t": "аўтобус",
+    "pron": "awtObus",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "car",
+    "t": "аўтамабіль",
+    "pron": "awtamabIl",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "van",
+    "t": "фургон",
+    "pron": "foor-GOHN",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "ferry",
+    "t": "паром",
+    "pron": "parOm",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "ship, boat",
+    "t": "судна",
+    "pron": "sUdna",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "helicopter",
+    "t": "верталёт",
+    "pron": "viertaliOt",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "bicycle",
+    "t": "веласіпед",
+    "pron": "vielasipiEd",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "motorcycle",
+    "t": "матацыкл",
+    "pron": "mah-tah-TSIH-kuhl",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "How much is a ticket to _____?",
+    "t": "Колькі каштуе білет да _____?",
+    "pron": "KOlki kashTUe BIlet da____?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "One ticket to _____, please.",
+    "t": "Адзін білет да _____,калі ласка.",
+    "pron": "ADzin BIlet da____,Kali LASka.",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where does this train/bus go?",
+    "t": "Куды едзе гэты цягнік / аўтобус?",
+    "pron": "koo-DY YE-dze HE-ty tsiagNIK/ awTObus",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where is the train/bus to _____?",
+    "t": "Дзе цягніком / аўтобусам да______?",
+    "pron": "dze tsiagNIkom/ awTObusam da____?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Does this train/bus stop in _____?",
+    "t": "Ці спыняецца гэты цягнік / аўтобус на_______?",
+    "pron": "tsi spyNIAHyetstsah GEty tsiagNIK/awTObus na_____?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "When does the train/bus for _____ leave?",
+    "t": "Калі цягнік / аўтобус у ______ адпраўляецца?",
+    "pron": "kah-LEE tsyahg-NEEK/ aw-TOH-boos oo ______ ahd-prahw-LIAH-yeh-tstsah?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "When will this train/bus arrive in _____?",
+    "t": "Калі гэты цягнік / аўтобус прыбудзе ў_____?",
+    "pron": "kah-LEE GEH-ty tsyahg-NEEK/ aw-TOH-boos pry-BOOD-zeh weh______?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "How do I get to _____?",
+    "t": "Як дабрацца_____?",
+    "pron": "yahk dahb-RAH-tstsah ____?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the train station?",
+    "t": "...да жалезна-дарожнай станцыі?",
+    "pron": "dah zhah-LEHZ-nah dah-ROHZH-nai STAHN-tsy-yee?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the bus station?",
+    "t": "...да аўтобуснай станцыі?",
+    "pron": "dah ow-toh-BOOS-naia STAHN-tsy-yee?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the airport?",
+    "t": "...да аэрапорта?",
+    "pron": "dah ae-rah-POHR-tah?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...downtown?",
+    "t": "...у цэнтр горада?",
+    "pron": "oo tsehntr GHOR-rah-dah?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the youth hostel?",
+    "t": "...моладзевы гатэль?",
+    "pron": "MOH-lahd-zehvy GAH-tehl'",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the _____ hotel?",
+    "t": "..._____гатэль?",
+    "pron": "GHAH-tehl'",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the American/Canadian/Australian/British consulate?",
+    "t": "...Амерыкана/ канадскага / аўстралійскага / брытанскім консульствам?",
+    "pron": "AMEH-ry-kah-nah/ KAH-nahds-kah-gah/ OWS-trah-leeys-kah-gah/ BRY-tahs-keem KOHN-sool'stvahm?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Where are there a lot of...",
+    "t": "Дзе тут ёсць шмат...",
+    "pron": "dzyeh toot yohs'ts' shmaht",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...hotels?",
+    "t": "...гасцініц?",
+    "pron": "GHAHS-tsih-nihts?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...restaurants?",
+    "t": "...рэстаранаў?",
+    "pron": "REHS-tah-rah-naw?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...bars?",
+    "t": "...бараў?",
+    "pron": "bah-raw?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...sites to see?",
+    "t": "...цікавых мясцін?",
+    "pron": "tsih-KAH-vyhh myahs'-tseen",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Can you show me on the map?",
+    "t": "Ці можаце вы паказаць мне на карце?",
+    "pron": "tsee moh-ZHAH-tsyeh vy pah-kah-ZATS' mnyeh nah KAHR-tsyeh?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "street",
+    "t": "вуліца",
+    "pron": "VOO-lee-tsah",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn left.",
+    "t": "павярнуць налева",
+    "pron": "PAH-vyahr-noots' NAH-lyeh-vah",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn right.",
+    "t": "павярнуць направа",
+    "pron": "PAH-vyahr-noots' NAHP-rah-vah",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "left",
+    "t": "левы",
+    "pron": "LYEH-vy",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "right",
+    "t": "правы",
+    "pron": "PRAH-vy",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "straight ahead",
+    "t": "прама перад сабой",
+    "pron": "PRAH-mah PYEH-rahd SAH-boy",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "towards the _____",
+    "t": "па напрамку да_____",
+    "pron": "pah nahp-RAHM-koo dah",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "past the _____",
+    "t": "мінулае_____",
+    "pron": "mee-MOO-lae",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "before the _____",
+    "t": "перш_____",
+    "pron": "pehrsh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Watch for the _____.",
+    "t": "чакаць_____.",
+    "pron": "CHAH-kahts'",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "intersection",
+    "t": "Перасячэнне",
+    "pron": "peh-rah-syah-CHEHN-neh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "north",
+    "t": "поўнач",
+    "pron": "POW-nahch",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "south",
+    "t": "поўдзень",
+    "pron": "POW-dzyehhn'",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "east",
+    "t": "усход",
+    "pron": "ows-KHOHD",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "west",
+    "t": "захад",
+    "pron": "ZAH-khahd",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "uphill",
+    "t": "горы",
+    "pron": "GOH-ry",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "downhill",
+    "t": "уніз па схіле.",
+    "pron": "ow-NEEZ pah SKH-lyeh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Taxi!",
+    "t": "Таксі!",
+    "pron": "TAHK-see",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me to _____, please.",
+    "t": "Адвязіце мяне _____, калі ласка.",
+    "pron": "ahd-vyahz-ZEE-cye MYAH-neh _____, KAH-lee LAHS-kah",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "How much does it cost to get to _____?",
+    "t": "Колькі будзе каштаваць дабрацца да_____?",
+    "pron": "KOHL'-kee BOOD-zeh kahsh-TAH-vahts' dah-BRAH-tsah dah_____?",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me there, please.",
+    "t": "Адвязіце мяне туды, калі ласка.",
+    "pron": "ahd-vyahz-ZEE-cye MYAH-neh too-DYH, KAH-lee LAHS-kah",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "hotel/inn",
+    "t": "гатэль",
+    "pron": "ghah-TEL'",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have any rooms?",
+    "t": "Ці ёсьць у вас нумары?",
+    "pron": "tsih yohsts' oo vahs noo-mah-RY?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "How much is a room for one person/two people?",
+    "t": "Колькі каштуе пакой на аднаго чалавека/двух чалавек?",
+    "pron": "KOHL'kee kash-TOO-ie pah-KOY nah ahd-nah-HOH chah-lah-VYEH-kah/dvookh chah-lah-VYEHK?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Does the room come with...",
+    "t": "Ці ёсьць у пакоі…",
+    "pron": "tsih yohsts' oo pah-KOYI…",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bedsheets?",
+    "t": "...прасціны?",
+    "pron": "prahs-TSIH-ny",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a bathroom?",
+    "t": "...Ванна?",
+    "pron": "VAH-nah",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a telephone?",
+    "t": "...тэлефон?",
+    "pron": "teh-lyeh-FOHN",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a TV?",
+    "t": "…Тэлебачанне?",
+    "pron": "teh-lyeh-BAH-chahn-nyeh?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "May I see the room first?",
+    "t": "Ці магу я сьпярша паглядзець пакой?",
+    "pron": "tsih mah-HOO yah spyar-SHAH pah-hlyah-JYEHTS pah-KOY?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have anything quieter?",
+    "t": "Ці маеце што-небудзь пацішэй?",
+    "pron": "tsih MAH-ye-tsye shto-NYE-budz’ pah-tsih-SHEY?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bigger?",
+    "t": "…паболей?",
+    "pron": "pah-BOHL-yey?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cleaner?",
+    "t": "…пачысьцей?",
+    "pron": "pah-chys-TSYEY?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cheaper?",
+    "t": "…танней?",
+    "pron": "tahn-NEHY?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "Добра, я вазьму яго.",
+    "pron": "DOH-brah, yah VAHS'-moo YAH-hoh",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I will stay for _____ night(s).",
+    "t": "Я застануся на _____ ноч(ы).",
+    "pron": "yah zahs-TAH-noo-syah nah_____noch(y)",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you suggest another hotel?",
+    "t": "Ці вы можаце прапанаваць іншую гасцініцу?",
+    "pron": "tsih vy moh-ZHAH-tsyeh prah-pah-NAH-vahts'?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have a safe?",
+    "t": "У вас ёсць сейф?",
+    "pron": "oo vahs iosts' sayf?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...lockers?",
+    "t": "...Сейфы?",
+    "pron": "SAY-fy?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Is breakfast/supper included?",
+    "t": "Уключаны ці сняданак/вячэру уключаны?",
+    "pron": "oo-klyoh-CHAH-nee tsee snyah-DAH-nahk/vryah-CHEH-roo oo-klyoh-CHAH-nee?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "What time is breakfast/supper?",
+    "t": "Колькі часу сняданак/вячэру?",
+    "pron": "KOHL'kee CHAH-soo SNYAH-dah-nahk/vyah-CHEH-roo?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Please clean my room.",
+    "t": "Калі ласка, чыстую пакой.",
+    "pron": "kah-LEE LAHS-kah, CHYS-tooio pah-KOY",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you wake me at _____?",
+    "t": "Ці можаце вы абудзіць мяне ў _____?",
+    "pron": "tsee MOH-zhah-tsyeh vy ah-bood-ZEETS' myah-NYEH weh.....?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I want to check out.",
+    "t": "Я хачу выселіцца.",
+    "pron": "yah khah-CHOO VY-sye-li-tstsa'",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you accept American/Australian/Canadian dollars?",
+    "t": "Вы прымаеце амерыканскія/аўстралійскія/канадскія даляры?",
+    "pron": "vy pry-MAH-eh-tsyeh ah-meh-ry-KAHNS-kiia/ows-trah-LIIS-kiia/kah-NAHDS-kiia dah-LYAH-ry",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept British pounds?",
+    "t": "Ці прымаеце Вы брытанскія фунты?",
+    "pron": "tsih pry-mah-EH-tsyeh vy bry-TAHNS-kiia FOON-ty?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept credit cards?",
+    "t": "Вы прымаеце крэдытныя карты?",
+    "pron": "vy prih-MAH-eh-tsyeh kreh-DIHT-niia KAHR-tih?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change money for me?",
+    "t": "Вы можаце памяняць грошы для мяне?",
+    "pron": "vy moh-ZHAH-tsyeh pah-myah-NYAHTS' GHROH-shee dlyah MYAH-nyeh?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get money changed?",
+    "t": "Дзе я магу памяняць грошы?",
+    "pron": "dzyeh yah mah-GHOO pah-myah-NYAHTS' GHROH-shee?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change a traveler's check for me?",
+    "t": "Ці можаце Вы памяняць дарожны чэк для мяне?",
+    "pron": "tsih moh-ZHAH-tsyeh vy pah-myah-NYAHTS' dah-ROHZH-ny chek dlyah MYAH-neh?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get a traveler's check changed?",
+    "t": "Дзе я магу памяняць дарожны чэк?",
+    "pron": "dzyeh yah mah-GHOOpah-myah-NYAHTS' dah-ROHZH-ny chek?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "What is the exchange rate?",
+    "t": "Які абменны курс?",
+    "pron": "yah-KEE ahb-MYEHN-ny koors?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where is an automatic teller machine (ATM)?",
+    "t": "Дзе знаходзіцца банкамат (ATM)?",
+    "pron": "dzyeh znah-khohd-ZEE-tstsa bahn-KAH-maht",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "A table for one person/two people, please.",
+    "t": "Стол для аднаго чалавека/двух чалавек, калі ласка.",
+    "pron": "stohl dlyah ahd-NAH-hoh chah-lah-VYEH-kah/dvookh chah-LAH-vyehk, KAH-lee LAHS-kah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look at the menu, please?",
+    "t": "Ці магу я паглядзець на меню, калі ласка?",
+    "pron": "tsee mah-GHOO yah pah-HLYAH-dzyehts' nah myeh-NIU, KAH-lee LAHS-kah?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look in the kitchen?",
+    "t": "Ці магу я паглядзець на кухню?",
+    "pron": "tsee MAH-hoo yah pah-HLYAH-dzyehts' nah KOO-khnyoo?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a house specialty?",
+    "t": "Ёсць фірменная страва?",
+    "pron": "yohsts' feer-MYEHN-nah-yah STRAH-vah?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a local specialty?",
+    "t": "Ці ёсць мясцовыя стравы?",
+    "pron": "tsee yohts' myahs-TSOH-vih-ah STRAH-vih?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I'm a vegetarian.",
+    "t": "Я вегетарыанец/вегетарыянка. (m/f)",
+    "pron": "yah veh-geh-tah-ryh-AH-nyets/veh-geh-tah-RYAHN-kah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat pork.",
+    "t": "Я не ем свініну.",
+    "pron": "yah nyeh yehm svee-NEE-noo",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat beef.",
+    "t": "Я не ем ялавічыну.",
+    "pron": "yah nyeh yehm yah-lah-VEE-chih-noo",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I only eat kosher food.",
+    "t": "Я ем толькі кашэрную ежу.",
+    "pron": "yah yehm TOHL'kee kah-SHYEHR-nooiu YEH-zhoo",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can you make it \"lite\", please?",
+    "t": "Ці можаце вы зрабіць яго менш тлушчым, калі ласка?",
+    "pron": "tsee MOH-zhah-tsyeh vyh zrah-BEET' YAH-goh myensh TLOOSH-chyhm, kah-LEE LAHS-kah?",
+    "note": "less oil/butter/lard",
+    "section": "Eating"
+   },
+   {
+    "en": "fixed-price meal",
+    "t": "комплексны абед",
+    "pron": "KOHM-plyeh-ksnyh ah-BYET",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "à la carte",
+    "t": "порционные",
+    "pron": "pohr-TSEEOHN-nyeh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "breakfast",
+    "t": "сняданак",
+    "pron": "snyah-DAH-nahk",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "lunch",
+    "t": "абед",
+    "pron": "ah-BYEHD",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": "чай/гарбата",
+    "pron": "chai/gahr-BAH-tah",
+    "note": "meal",
+    "section": "Eating"
+   },
+   {
+    "en": "supper/dinner",
+    "t": "вячэра",
+    "pron": "vyah-CHEH-rah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want _____.",
+    "t": "Я хачу____.",
+    "pron": "yah HAH-choo",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want a dish containing _____.",
+    "t": "Я хачу страву з_____.",
+    "pron": "yah HAH-choo STRAH-voo z....",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "chicken",
+    "t": "кураня",
+    "pron": "koo-RAH-nyah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beef",
+    "t": "ялавічына",
+    "pron": "yah-lah-vih-CHEE-nah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "fish",
+    "t": "рыба",
+    "pron": "RYH-bah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "ham",
+    "t": "вяндліна",
+    "pron": "vyahd-LEE-nah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "sausage",
+    "t": "каўбаса",
+    "pron": "kow-bah-SAH",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "cheese",
+    "t": "сыр",
+    "pron": "syhr",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "eggs",
+    "t": "яйкі",
+    "pron": "YAI-kee",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salad",
+    "t": "салата",
+    "pron": "sah-LAH-tah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) vegetables",
+    "t": "(свежая) гародніна",
+    "pron": "(SVYEH-zhaia) hah-rohd-NEE-nah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) fruit",
+    "t": "(свежыя) фрукты",
+    "pron": "(SVYEH-zhyh-ia) FROOK-tyh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "bread",
+    "t": "хлеб",
+    "pron": "khlyehb",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "toast",
+    "t": "тост",
+    "pron": "tohst",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "noodles",
+    "t": "лапша",
+    "pron": "LAHP-shah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "rice",
+    "t": "рыс",
+    "pron": "ryhs",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beans",
+    "t": "фасоль",
+    "pron": "fah-SOHL’",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a glass of _____?",
+    "t": "Можна мне шклянку_____?",
+    "pron": "MOHZH-nah mnyeh SHKLYAHN-koo.....?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a cup of _____?",
+    "t": "Ці магу я выпіць кубак_____?",
+    "pron": "tsee mah-GHOO yah VYH-peet' KOO-bahk....?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a bottle of _____?",
+    "t": "Можна мне бутэльку_____?",
+    "pron": "MOHZH-nah mnyeh boo-TEHL'koo....?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "coffee",
+    "t": "кава",
+    "pron": "KAH-vah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": "чай/гарбата",
+    "pron": "chai/ghahr-BAH-tah",
+    "note": "drink",
+    "section": "Eating"
+   },
+   {
+    "en": "juice",
+    "t": "сок",
+    "pron": "sohk",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(bubbly) water",
+    "t": "(газаваная) вада",
+    "pron": "(ghah-zah-VAH-nah-ia) vah-DAH",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "water",
+    "t": "вада",
+    "pron": "vah-DAH",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beer",
+    "t": "піва",
+    "pron": "PEE-vah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "red/white wine",
+    "t": "чырвонае/белае віно",
+    "pron": "chyhr-VOH-nah-yeh/BYEH-lah-yeh vee-NOH",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have some _____?",
+    "t": "Ці можна мне крыху _____?",
+    "pron": "tsee MOHZH-nah mnye KRYH-hoo....?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salt",
+    "t": "солі",
+    "pron": "SOH-lee",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "black pepper",
+    "t": "чорнага перцу",
+    "pron": "CHOR-nah-vah PYER-tsoo",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "butter",
+    "t": "масла",
+    "pron": "MAHS-lah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Excuse me, waiter?",
+    "t": "Прабачце мяне, aфіцыянт/афіцыянтка? (m/f)",
+    "pron": "prah-BAHCH-tsyeh MYAH-nyeh, ah-fee-tsyh-YAHNT/ah-fee-tsyh-YAHNT-kah?",
+    "note": "getting attention of server",
+    "section": "Eating"
+   },
+   {
+    "en": "I'm finished.",
+    "t": "Я скончыў/скончыла. (m/f)",
+    "pron": "yah SKOHN-chyw/SKOHN-chyh-lah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "It was delicious.",
+    "t": "Было вельмі смачна.",
+    "pron": "byh-LOH VYEHL'mee SMAHCH-nah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Please clear the plates.",
+    "t": "Калі ласка, прыбірыце са стала.",
+    "pron": "kah-LEE LAHS-kah, pryh-bee-RYH-tye sah STAH-lah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "The check, please.",
+    "t": "Чэк, калі ласка.",
+    "pron": "chek, kah-LEE LAHS-kah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Do you serve alcohol?",
+    "t": "Вы прадаеце спіртныя напоі?",
+    "pron": "vy prah-dah-YEH-tsyeh speert-NY-ia nah-POH-yee?",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Is there table service?",
+    "t": "Тут ёсць афіцыянт?",
+    "pron": "toot yohsts' ah-fee-tsyh-YAHNT?",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A beer/two beers, please.",
+    "t": "Піва/два піва, калі ласка.",
+    "pron": "PEE-vah/dvah PEE-vah, KAH-lee LAHS-kah",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A glass of red/white wine, please.",
+    "t": "Келіх чырвонага/белага віна, калі ласка.",
+    "pron": "KYEH-leeh chyhr-VOH-nah-gah/byeh-LAH-gah vee-NAH, KAH-lee LAHS-kah",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A pint, please.",
+    "t": "Пінту, калі ласка.",
+    "pron": "PEEHN-too, KAH-lee LAHS-kah",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A bottle, please.",
+    "t": "Бутэльку, калі ласка.",
+    "pron": "boo-TEHL'-koo, KAH-lee LAHS-kah",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "whiskey",
+    "t": "віскі",
+    "pron": "VEES-kee",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "vodka",
+    "t": "гарэлка",
+    "pron": "hah-REHL-kah",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "rum",
+    "t": "ром",
+    "pron": "rohm",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "water",
+    "t": "вада",
+    "pron": "vah-DAH",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "club soda",
+    "t": "содавая",
+    "pron": "SOH-dah-vah-yah",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "tonic water",
+    "t": "тонік",
+    "pron": "TOH-neek",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "orange juice",
+    "t": "апельсінавы сок",
+    "pron": "apehl'-SEE-nah-vih sohk",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Coke",
+    "t": "кола",
+    "pron": "KOH-lah",
+    "note": "soda",
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have any bar snacks?",
+    "t": "Ці ёсць у Вас закускі?",
+    "pron": "tsee yohsts' oo vahs zah-KOOS-kee?",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "One more, please.",
+    "t": "Яшчэ адзін, калі ласка.",
+    "pron": "YAHSH-cheh AHD-zeen, KAH-lee LAHS-kah",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Another round, please.",
+    "t": "Яшчэ адзін раунд, калі ласка.",
+    "pron": "YAHSH-cheh AHD-zeen RAH-oond, KAH-lee LAHS-kah",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "When is closing time?",
+    "t": "Калі вы зачыняецеся?",
+    "pron": "kah-LEE vy zah-chy-NYAH-yeh-tsyeh-syah?",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Cheers!",
+    "t": "Вашае здароўе!",
+    "pron": "VAH-shah-ye zdah-ROW-yeh!",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have this in my size?",
+    "t": "У вас ёсць гэта майго памеру?",
+    "pron": "oo vahs yosts' HEH-tah MAI-goh pah-MYEH-roo?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "How much is this?",
+    "t": "Колькі гэта каштуе?",
+    "pron": "KOHL'kee HEH-tah kah-SHTOO-yeh?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "That's too expensive.",
+    "t": "Гэта занадта дорага.",
+    "pron": "HEH-tah zah-NAHT-tah doh-RAH-gah",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Would you take _____?",
+    "t": "Возьмеце _____?",
+    "pron": "VOHZ'-myeh-tsyeh.....?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "expensive",
+    "t": "дарагі",
+    "pron": "dah-RAH-ghee",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "cheap",
+    "t": "танны",
+    "pron": "TAHN-ny",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I can't afford it.",
+    "t": "Я не магу сабе гэта дазволіць.",
+    "pron": "yah nyeh MAH-hoo SAH-byeh HEH-tah dahz-VOH-leets'",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I don't want it.",
+    "t": "Я не хачу гэта.",
+    "pron": "yah nyeh KHAH-choo GHEH-tah",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "You're cheating me.",
+    "t": "Вы мяне падманваеце.",
+    "pron": "vy MYAH-nyeh pahd-MAHN-vah-yeh-tsyeh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I'm not interested.",
+    "t": "Я не зацікаўлены.",
+    "pron": "yah nyeh zah-tsee-KOW-lyeh-ny",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "Добра, я вазьму гэта.",
+    "pron": "DOH-brah, yah VAHZ'moo GHEH-tah",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Can I have a bag?",
+    "t": "Дайце пакет, калі ласка",
+    "pron": "DIE-tsyeh pah-KYET, KAH-lee LAHS-kah",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Do you ship (overseas)?",
+    "t": "Вы высылаеце поштай (за мяжу)?",
+    "pron": "vih SOOD-nah (zah MYAH-zhoo)?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I need...",
+    "t": "Мне патрэбна...",
+    "pron": "mnyeh pah-TREH-bna...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...toothpaste.",
+    "t": "...зубная паста.",
+    "pron": "ZOOB-naia PAHS-tah",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a toothbrush.",
+    "t": "...зубная шчотка.",
+    "pron": "ZOOB-naia shchoht-KAH",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...tampons.",
+    "t": "...тампоны.",
+    "pron": "tahm-POH-nih",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...soap.",
+    "t": "...мыла.",
+    "pron": "MY-lah",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...shampoo.",
+    "t": "...шампунь.",
+    "pron": "SHAHM-poon'",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...pain reliever.",
+    "t": "...абязбольвальны сродак.",
+    "pron": "ah-byahz-BOHL'-vahl'-ny SROH-dahk",
+    "note": "e.g., aspirin or ibuprofen",
+    "section": "Shopping"
+   },
+   {
+    "en": "...cold medicine.",
+    "t": "...сродак ад прастуды.",
+    "pron": "SROH-dahk ahd prah-STOO-dy",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...stomach medicine.",
+    "t": "...сродак для страўніка.",
+    "pron": "SROH-dahk dlyah STRAW-nee-kah",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a razor.",
+    "t": "...брытва.",
+    "pron": "BRYHT-vah",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an umbrella.",
+    "t": "...парасон.",
+    "pron": "pah-rah-SOHN",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...sunblock lotion.",
+    "t": "...крэм ад сонца.",
+    "pron": "krehm ahd SOHN-tsa",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a postcard.",
+    "t": "...паштоўка.",
+    "pron": "pash-TOW-kah",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...postage stamps.",
+    "t": "...паштовыя маркі.",
+    "pron": "pash-TOH-vyah MAHR-kee",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...batteries.",
+    "t": "...батарэйкі.",
+    "pron": "bah-tah-REY-kee",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...writing paper.",
+    "t": "...папера для пісьма.",
+    "pron": "pah-PYEH-rah dlyah PEES'-mah",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a pen.",
+    "t": "...асадка.",
+    "pron": "ah-SAHD-kah",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language books.",
+    "t": "...кнігі на англійскай мове.",
+    "pron": "KNEE-ghee nah ahn-GLEE-ees-kai MOH-veh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language magazines.",
+    "t": "...часопісы на англійскай мове.",
+    "pron": "chah-SOH-pee-sy nah ahn-GLEE-ees-kai MOH-veh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-language newspaper.",
+    "t": ".. газеты на англійскай мове.",
+    "pron": "ghah-ZEH-ty nah ahn-GLEE-ees-kai MOH-veh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-Belarusian dictionary.",
+    "t": "...англійска-беларускі слоўнік. ('angh-LEEY-skah-byeh-lah-ROOS-kee SLOW-neek')",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I want to rent a car.",
+    "t": "Я хачу ўзяць машыну напракат.",
+    "pron": "yah KHAH-choo ooh-zyahts' mah-SHYH-noo nahp-rah-KAHT",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Can I get insurance?",
+    "t": "Ці магу я атрымаць страхоўку?",
+    "pron": "tsih mah-GHOO yah ah-TRIH-mahts' strah-KHOW-koo?",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "stop",
+    "t": "stop",
+    "pron": "stohp",
+    "note": "on a street sign",
+    "section": "Driving"
+   },
+   {
+    "en": "one way",
+    "t": "у адзін бок",
+    "pron": "oo ah-DZEEN bohk",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "yield",
+    "t": "саступіце дарогу",
+    "pron": "sah-stoo-PEE-tsyeh dah-ROH-ghoo",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "no parking",
+    "t": "няма паркоўкі",
+    "pron": "NYAH-mah pahr-KOW-kee",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "speed limit",
+    "t": "абмежаванне хуткасці",
+    "pron": "ahb-myeh-ZHAH-vahn-nyeh khoot-KAHS-tsih",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "gas (petrol) station",
+    "t": "запраўка",
+    "pron": "zah-PRAW-kah",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "petrol",
+    "t": "бензін",
+    "pron": "behn-ZEEN",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "diesel",
+    "t": "дызельнае паліва",
+    "pron": "DYH-zyel'-nah-yeh PAH-lee-vah",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "I haven't done anything wrong.",
+    "t": "Я не зрабіў нічога дрэннага.",
+    "pron": "yah nyeh zrah-BEEW nee-CHOH-ghah DREHN-nah-gah",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "It was a misunderstanding.",
+    "t": "Гэта было непаразуменне.",
+    "pron": "GHEH-tah byh-LOH nyeh-pah-rah-zoo-MYEHN'-nyeh",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Where are you taking me?",
+    "t": "Куды вы мяне вядзеце?",
+    "pron": "koo-DY vy myah-NYEHh vyah-DZYEH-tsyeh?",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Am I under arrest?",
+    "t": "Я пад арыштам?",
+    "pron": "yah pahd AH-ryhsh-tahm?",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to the American/Australian/British/Canadian embassy/consulate.",
+    "t": "Мне трэба звязацца з амбасадай/консульствам Амерыкі / Аўстраліі / Велікабрытаніі / Канады.",
+    "pron": "mnyeh TREH-bah zvyah-ZATS-tsa z ahm-bah-SAHD-die/ KOHN-sool'-stvahm ah-MYEH-ry-kee/ ows-TRAH-lee-yee/ vyah-lee-kah-brih-TAH-nee-yee/ kah-NAH-dy",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to a lawyer.",
+    "t": "Я хачу пагаварыць з адвакатам.",
+    "pron": "yah khah-CHOO pah-gah-vah-RYTS' z ahd-vah-KAH-tahm",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Can I just pay a fine now?",
+    "t": "Ці магу я проста заплаціць штраф зараз?",
+    "pron": "tsee mah-GHOO yah PROHS-tah zahp-lah-TSEETS' shtrahf ZAH-rahz?",
+    "note": null,
+    "section": "Authority"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

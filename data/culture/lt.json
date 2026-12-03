@@ -1,0 +1,2928 @@
+{
+ "id": "lt",
+ "name": "Lithuanian",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "lt",
+ "countries": [
+  {
+   "name": "Lithuania",
+   "iso2": "LT",
+   "share": 86,
+   "cldrStatus": "official",
+   "url": "https://en.wikivoyage.org/wiki/Lithuania",
+   "rev": 5436589,
+   "respect": [
+    "Vilnius is a lively cosmopolitan place, but beyond (and in its less affluent suburbs) lies a rather traditional, conservative society. Roman Catholicism is the main religion, with only a small presence of Lutherans and Orthodox.",
+    "The status of the ethnic Russian minority is generally not as sensitive as in Latvia and Estonia, as they were granted Lithuanian citizenship following independence. However, since the 2022 Russian invasion of Ukraine, symbols of Lithuanian national identity and pride are more fiercely defended."
+   ],
+   "talk": [
+    "Lithuanian is the official language. It's one of the Baltic branch of the Indo-European family - Latvian is the other. Its complex grammar makes it difficult to master, and you have to factor learning time against how long you plan to be in the country. But even for a quick trip, it's worth learning a few courtesies and basics.",
+    "English is widely spoken by the younger generation who grew up after independence, but the older generation who grew up under Soviet rule typically do not speak any English. Lithuanians who speak English are usually keen to practise it with foreigners.",
+    "Russian is commonly used as a second or third language in Lithuania, although its use is decreasing as most younger Lithuanians prefer to study English or other languages. Notwithstanding this tendency, Lithuania is home to an ethnic Russian minority who speak Russian as their first language. In general, older generations are more fluent in Russian than younger generations, but the younger generation that was educated after independence is more likely to speak English than Russian. Younger ethnic Russians who were educated after independence generally speak Lithuanian as a second language. Older ethnic Russians who were educated during the Soviet era, on the other hand, usually do not speak any Lithuanian.",
+    "You might also hear Polish, German or other languages, but they're more likely to be tourists than linguistic minorities here."
+   ]
+  },
+  {
+   "name": "Poland",
+   "iso2": "PL",
+   "share": 0.021,
+   "cldrStatus": "official_regional",
+   "url": "https://en.wikivoyage.org/wiki/Poland",
+   "rev": 5437823,
+   "respect": [
+    "Poles are generally old-fashioned about gender etiquette. It is customary to hold doors and chairs for women. Some men, particularly older men, may kiss a woman's hand when greeting or saying goodbye. Kissing a woman's hand is considered to be chivalrous by some, but is more and more often seen as outdated. Handshakes are acceptable; although some believe that men should not offer their hand to a woman - a handshake is only considered polite if the woman offers her hand to the man first. Do not ever handshake in gloves, it is considered insincere and rude. For a more heartfelt greeting or goodbye, some will hug and kiss three times, alternating cheeks, although this custom is pretty rare these days, particularly among the younger people.",
+    "An occasional practice is for people to greet each other with a dzień dobry (good day) when entering elevators. You can also encounter people saying the same to tourists on mountain trails. Men should not wear hats indoors, in particular when entering a church (quite the opposite in case of synagogues, where men are required to wear headgear). Most restaurants, museums, and other public buildings have a cloakroom, and people are expected to leave bags and outerwear there.",
+    "It is usual to bring a gift when invited to someone's home. Flowers are always a good choice and florists' kiosks are ubiquitous, just remember to buy odd number, even-numbered flower bouquets are reserved for funerals and anniversaries. Poles will often bring vodka or whisky, but this depends on the level of familiarity and the hosts' preference towards alcohol, so tread carefully. People's attitudes towards alcohol range from jolly and enthusiastic enjoyment in both practice and word to taking offence at the notion that Polish people would somehow be more prone to alcohol consumption.",
+    "When visiting someone's home, it's polite to ask if you should take off your shoes. Many hosts won't care, but will appreciate you asking.",
+    "It is advisable to refer to Poland (as well as to some other countries like the Czech Republic, Slovakia, or Hungary) as Central (+\"and Eastern\", if needed) Europe, and not only \"Eastern Europe\". Although not very offensive, \"Eastern Europe\" is old fashioned, harking back to the Iron Curtain times, thus some folks will be extra happy if you stick to \"Central Europe\", which is also used in scientific literature.",
+    "As for the language matters: Poles cherish their language as they had to struggle hard to protect it during the long spells when under the foreign yoke: the Partitions of Poland and WWII. For example, do not use the Russian 'spasibo' or German 'danke' for 'thank you' just because you thought it was Polish or you didn't care. If you're not sure if your terms are actually Polish, ask about these first. Calling Polish towns and places by their (former) German names, when asking for directions (e.g. referring to Breslau instead of Wrocław) may cause confusion and may be regarded as intentionally offensive and disrespectful by the Polish people.",
+    "Domestic politics are both highly sensitive and polarised. Many Polish people have very strong feelings about the conservative, Christian party (the Law and Justice party, or PiS) and the more liberal, but divided, left. Tread carefully when expressing support or criticism of the government, as debates can become quite heated.",
+    "The display of Soviet or communist symbols is illegal in Poland, with the exception of those located in the grounds of World War II cemeteries. Promotion of Communist, Nazi, Fascist or \"other totalitarian\" governments and their symbols is illegal under article 256 of the Polish penal code (Kodeks Karny), although there is a narrow range of possible exemptions.",
+    "The majority of Poles are quite supportive of the EU, although exceptions can be found, particularly among supporters of the conservative party.",
+    "Given Poland's history of enduring turbulent events, the Poles understandably exhibit sensitivity towards various historical occurrences.",
+    "You should avoid discussing the following topics as they can quickly unsettle people:",
+    "World War II — every Polish family had some member among the 5–6 million people who perished in the conflict, and the conflict resulted in Poland losing nearly 30% of its population. Polish society has not forgotten and forgiven the atrocities and horrors of the war. Remember that the display of Nazi symbols or denial of the Holocaust is illegal in Poland.",
+    "Nazi collaboration in Poland, where there are debates about how many Poles could be described as “collaborators” and to what degree they collaborated. Generally though, implying that Polish people were instrumental in carrying out Nazi rule and the Holocaust can cause offense.",
+    "The Soviet Union's role in the Katyn Massacre, during which approximately 22,000 Poles were massacred by the Soviets during World War II.",
+    "Anything regarding the Polish People's Republic — thousands of Poles were arrested, imprisoned, tortured, exiled, and mistreated by the pro-Soviet communist government.",
+    "The Smolensk air disaster that resulted in the death of Lech Kaczyński, the former president; his wife; and several other high-profile Polish government officials — in some circles, people believe it was orchestrated by Russia.",
+    "The Volhynia Massacre, during which approximately 100,000 Poles were massacred by Ukrainian nationalists during World War II.",
+    "The Russia–Ukraine war — most Poles are supportive of Ukraine in the conflict.",
+    "Poland's relationship with Russia — due to a history of domination by the Russian Empire and the Soviet Union, many Poles express feelings of antipathy and distrust towards Russia; therefore, it's wise to avoid being overly enthusiastic about Russia.",
+    "Poland's relationship with Ukraine — although relations have improved in the past few years, especially in light of the Russia-Ukraine war, many Poles express feelings of antipathy towards Ukraine. In particular, Ukraine's veneration of Stepan Bandera as a national hero deeply angers many Poles.",
+    "Poland's relationship with Belarus — the relationship between the two countries is profoundly tense.",
+    "Poland's relationship with Germany — although both countries are members of the European Union and NATO, many Poles feel that Germany has not done enough to acknowledge the harm it caused to Poland during World War II. In particular, Germany's refusal to compensate Poland for the damages and atrocities inflicted by the Nazis during World War II upsets many people.",
+    "Poland is one of the most religious countries in Europe and has often been referred to as \"Rome's most faithful daughter\". Most Poles are adherents of Roman Catholicism, and the Catholic Church enjoys a high level of social prestige and political influence in the country.",
+    "Poles regard Roman Catholicism as a repository of Polish heritage and culture — during the Communist years, the Catholic Church played a big role in challenging the repressive nature of the Communist government.",
+    "Certain topics such as abortion, sexuality, LGBT rights, or the use of soft drugs can evoke strong emotions and debates in Poland.",
+    "Poland, by law, is a secular country. Younger Poles are more likely to be irreligious than their seniors.",
+    "As ever, dress conservatively and behave appropriately when visiting a place of worship.",
+    "LGBT issues are controversial in Poland, and Poland is often ranked as one of the most homophobic countries in the European Union.",
+    "Between 2019 and 2025, about 100 municipalities (encompassing a third of the country) declared themselves as \"LGBT-free zones\", drawing strong condemnation from the European Union and other third-party governments. Such measures were promoted and encouraged by the conservative party (which ruled until 2023), as they believed they were necessary to defend and protect traditional values.",
+    "Although attitudes have been changing since the 2000s, public displays of same-sex affection, cross dressing, or openly discussing LGBT topics are likely to be met with disapproval or hostility in certain circles. Younger Poles are less likely to show hostility. Likewise, people in the west and in the cities tend to be more accepting than people in the east and in rural areas.",
+    "Under Polish law, people promoting Nazi-era slogans, symbols or gestures are liable up to 3 years in prison, a fine or both. The same penalty applies for Holocaust denial and promotion of similar totalitarian systems.",
+    "It is illegal to drink alcohol in public outside of venues serving alcohol. Although often done by the locals, especially in parks and in some less congested city streets, the local police take a very strict approach to enforcement of this law. Drinking alcohol in any public place puts you at risk of a small fine (from 50 to 100 zł), being scoffed at by the City Guards, detained, and losing your booze. It's worth mentioning that some cities have zones where public drinking is legal e.g. schodki (stairs) on the west bank of the Vistula River in Warsaw.",
+    "It is illegal to be drunk in public. If you are drunk and disorderly, you may be taken to a drunk tank (izba wytrzeźwień), where you will be treated as an alcoholic and won't be released until sober. You'll have to pay 250 zł for the experience.",
+    "Possession of any amount of drugs is illegal and a criminal offence. This also applies to cannabis, with the sole exception being the owners of a medical prescription for it.",
+    "Prostitution is legal, but any form of profiting from another person's prostitution or acting as an intermediary is illegal.",
+    "Smoking is forbidden in bars and restaurants and generally in public buildings. It is also forbidden to smoke at or near bus stops. This rule, made to protect non-smokers, doesn't apply to smoking rooms. If you break the rule, you may have to pay 500 zł."
+   ],
+   "talk": [
+    "The official language of Poland is Polish.",
+    "Virtually all official information is in Polish only, including street signs, directions, information signs, etc., as well as schedules and announcements at train and bus stations. Airports and a few major train stations usually do have information in English, though. Information signs in museums, churches, etc., signs are typically in multiple languages at popular tourist destinations, and elsewhere in Polish only.",
+    "The vast majority of young people who grew up after the fall of communism know English, usually at a decent level. Older Poles, however, especially those outside the main cities, will speak little or no English. However, it is possible that they speak either French, German or Russian, taught in schools as the main foreign languages until the 1990s. German remains very common, especially in Western Poland and tourist hotspots like Kraków and Gdańsk. However, speaking Russian to Poles remains a sensitive issue due to over a century of unwanted Russian and Soviet domination, so be sure to begin the conversation in Polish and ask if the person speaks Russian before proceeding, and only use Russian as a last resort.",
+    "Czech and Slovak are West Slavic languages that share many similarities with Polish; if you speak either of those languages, you will recognise many cognates, and may be able to communicate with locals with some difficulty. People who speak Ukrainian or Belarusian may be able to get the gist of what is being said in Polish, but holding a more advanced conversation will be difficult.",
+    "Polish spelling is regular, but many letters are pronounced quite differently to English, so it's worth investing some time in learning the alphabet so you can pronounce names. Once you know that ł is \"w\", ó is \"oo\", c is \"ts\" and so on, it'll start to make sense why Wrocław is \"Vrotswav\" and Łódź is \"Woodj\".",
+    "A few phrases go a long way in Poland. Polish people generally love the few foreigners who learn Polish or at least try to. Younger Poles will also jump at the chance to practise their English. Although there are a few sounds unknown to most English speakers, mastering every phoneme is not required to achieve intelligibility; catching the spirit is more important."
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Lithuanian phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Lithuanian_phrasebook",
+  "rev": 5340828,
+  "pronunciation": [
+   "Stress in Lithuanian is not fixed; the stress can fall almost anywhere on any word. If you are even seriously considering to study the language Intensively, the best way to learn the language is to do it word by word. Also, Lithuanians themselves stress differently, based on region. When speaking Lithuanian, you won't know which word to stress, but you will still be understood, even if you get it wrong.",
+   "In the Lithuanian vowels, you shall find both long and short vowel sounds.",
+   "A a: (Short) Like “u” in “but”, (long) like “a” in “car”",
+   "Ą ą: Same as Lithuanian “a”, (short) like “u” in “but”, (long) like “a” in “car”",
+   "E e: (Short) Like “a” in “sat”, (long) like “a” in “amber”",
+   "Ę ę: Same as Lithuanian “e”, like “a” in “sat”",
+   "Ė ė: Like “e” in “bed”, but longer / more like “e” in German “mehr”",
+   "I i: Like “i” in “sit”",
+   "Į į: Like “ee” in “feet”",
+   "Y y: Same as Lithuanian “į”, like “ee” in “keep”",
+   "O o: Like “aw” in “paw”",
+   "U u: Like “u” in “put”",
+   "Ų ų: (Long only) Like “oo” in “pool”",
+   "Ū ū: Same as Lithuanian “ų”, (long only) like “oo” in “pool”",
+   "B b: Like \"b\" in \"bat\".",
+   "C c: Like \"ts\" in \"cats\".",
+   "Č č: Like \"ch\" in \"cheese\".",
+   "D d: Like \"d\" in \"dad\".",
+   "F f: Like \"f\" in \"food\".",
+   "G g: Like \"g\" in \"good\".",
+   "H h: Like \"h\" in \"hat\".",
+   "J j: Like \"y\" in \"you\".",
+   "K k: Like \"k\" in \"keep\".",
+   "L l: Like \"l\" in \"look\".",
+   "M m: Like \"m\" in \"mud\".",
+   "N n: Like \"n\" in \"no\".",
+   "P p: Like \"p\" in \"pat\".",
+   "R r: Like \"r\" in \"run\" but trilled.",
+   "S s: Like \"s\" in \"sat\".",
+   "Š š: Like \"sh\" in \"sheet\".",
+   "T t: Like \"t\" in \"top\".",
+   "V v: Like \"v\" in \"very\".",
+   "Z z: Like \"z\" in \"zebra\".",
+   "Ž ž: Like \"s\" in \"treasure\".",
+   "ai: (Short) Like \"i\" in \"kite\", (long) like \"y\" in \"Kyle\", or \"ay\" in \"play\"",
+   "aia: Like \"ay\" in \"stay\"",
+   "au: (Short) Like \"ou\" in \"house\", (long) like \"ow\" in \"scowl\".",
+   "ei: Like \"i\" in \"lite\" or \"ay\" in \"play\"",
+   "ia: Like 'ia' in \"Lydia\"",
+   "ie: Like \"ia\" in the Spanish word \"fria\"",
+   "io: Like \"io\" in \"Ohio\"",
+   "ių: Like \"ew\" in \"few\".",
+   "ui: Like \"wee\" in \"week\"",
+   "uo: Like \"wa\" in \"water\".",
+   "ch: Like \"ck\" in \"brick\".",
+   "dz: Like \"ds\" in \"roads\".",
+   "dž: Like \"j\" in \"jump\".",
+   "ny: like \"ny\" in \"canyon\"."
+  ],
+  "register": [],
+  "phrases": [
+   {
+    "en": "OPEN",
+    "t": "Atidaryta",
+    "pron": "ah-tih-DAH-ree-tah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "CLOSED",
+    "t": "Uždaryta",
+    "pron": "oozh-DAH-ree-tah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "ENTRANCE",
+    "t": "Įėjimas",
+    "pron": "ee-EH-yih-mahs",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "EXIT",
+    "t": "Išėjimas",
+    "pron": "ih-SHEH-yih-mahs",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "PUSH",
+    "t": "Stumkite / Stumti",
+    "pron": "stoom-KIH-ta/ STOOM-tih",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "PULL",
+    "t": "Traukite / Traukti",
+    "pron": "TROW-kih-ta/ TROWK-tih",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "TOILET",
+    "t": "Tualetai / Tualetas",
+    "pron": "twah-LA-tai/ twah-LA-tahs",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "MEN",
+    "t": "Vyrų",
+    "pron": "VEE-roo",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "WOMEN",
+    "t": "Moterų",
+    "pron": "maw-TA-roo",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "FORBIDDEN",
+    "t": "Uždrausta",
+    "pron": "oozh-DROWS-tah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hi.",
+    "t": "Labas.",
+    "pron": "LAH-bahs",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "Sveikas / Sveika (for a female).",
+    "pron": "SVAY-kahs/ svay-KAH",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "Kaip gyvuojate?",
+    "pron": "Kayp gee-VAW-yah-ta?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Fine, thank you.",
+    "t": "Ačiū, gerai.",
+    "pron": "AH-choo, gah-RAI",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "Koks jūsų vardas? (Cocks YOO-soo VAHR-dahs?)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "My name is ______.",
+    "t": "Mano vardas yra ______.",
+    "pron": "MAH-naw VAHR-dahs EE-rah _____ .",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Pleased to meet you.",
+    "t": "Malonu.",
+    "pron": "mah-LAW-noo",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please.",
+    "t": "Prašau.",
+    "pron": "prah-SHOW",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you.",
+    "t": "Ačiū.",
+    "pron": "AH-choo",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "You're welcome.",
+    "t": "Prašau.",
+    "pron": "prah-SHAOO",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes.",
+    "t": "Taip.",
+    "pron": "Tayp",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No.",
+    "t": "Ne.",
+    "pron": "nah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Atsiprašau.",
+    "pron": "aht-sih-prah-SHAOO",
+    "note": "getting attention",
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Atleiskite.",
+    "pron": "ah-TLAIS-kee-tah",
+    "note": "begging pardon",
+    "section": "Basics"
+   },
+   {
+    "en": "I'm sorry.",
+    "t": "Atleiskite.",
+    "pron": "ah-TLAIS-kee-ta",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "Sudie. / Iki (ee-KIH)",
+    "pron": "soo-DYAH",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I can't speak Lithuanian [well].",
+    "t": "Nekalbu [laisvai] lietuviškai.",
+    "pron": "NA-kahl-buh [lays-VAI] Lyeh-TUH-vihsh-kai",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak English?",
+    "t": "Ar kalbate angliškai?",
+    "pron": "ahr KAHL-bah-ta AHN-glihsh-kai?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Is there someone here who speaks English?",
+    "t": "Ar kas nors čia kalba angliškai?",
+    "pron": "ahr kahs nawrs chyah KAHL-bah AHN-glihsh-kai?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Help!",
+    "t": "Gelbėkite!",
+    "pron": "GAHL-beh-kih-ta!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Look out!",
+    "t": "Atsargiai!",
+    "pron": "AHT-sahr-gai!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning.",
+    "t": "Labas rytas.",
+    "pron": "LAH-bahs REE-tahs",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good evening.",
+    "t": "Labas vakaras.",
+    "pron": "LAH-bahs VAH-kah-rahs",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night.",
+    "t": "Labos nakties. / Labanaktis",
+    "pron": "LAH-bohs NAHK-tyehs / LAH-bah-nahk-tees",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand.",
+    "t": "Nesuprantu.",
+    "pron": "NEH-suh-prahn-too",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where is the toilet?",
+    "t": "Kur yra tualetas?",
+    "pron": "Kuhr EE-rah TWAH-la-tahs?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Leave me alone.",
+    "t": "Eik šalin.",
+    "pron": "EH-eek SHAH-leen",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Don't touch me!",
+    "t": "Nelieskite manęs!",
+    "pron": "neh-LYEHS-kee-teh MAH-nas",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'll call the police.",
+    "t": "Aš iškviesiu policiją.",
+    "pron": "ahsh eesh-KVYEH-syoo paw-LIH-tsyah",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Police!",
+    "t": "Policija!",
+    "pron": "paw-LIH-tsyah",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Stop! Thief!",
+    "t": "Stabdykite vagį!",
+    "pron": "stahb-DEE-kee-teh VAH-gee",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need your help.",
+    "t": "Man reikia jūsų pagalbos.",
+    "pron": "mahn REY-kyah YOO-soo pah-GAHL-bohs",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "It's an urgent need for help, emergency",
+    "t": "Skubiai reikia pagalbos, rimtas atvejis.",
+    "pron": "skoo-BYAHEE REY-kyah pah-GAHL-bohs, REEM-tahs AHT-veh-ees",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm lost.",
+    "t": "Aš pasiklydau.",
+    "pron": "ahsh pah-see-KLEE-dow",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my bag.",
+    "t": "Aš pamečiau savo rankinę.",
+    "pron": "ahsh pah-MEH-chyah-oo SAH-voh RAHN-kee-nehh",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my wallet.",
+    "t": "Aš pamečiau savo piniginę.",
+    "pron": "ahsh pah-MEH-chyah-oo pee-NEE-gee-nehh",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm sick.",
+    "t": "Man bloga.",
+    "pron": "mahn BLAW-gah",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I've been injured.",
+    "t": "Mane sužeidė.",
+    "pron": "MAH-neh",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need a doctor.",
+    "t": "Man reikia daktaro pagalbos.",
+    "pron": "mahn REY-kyah dahk-TAH-roh pah-GAHL-bohs",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Can I use your phone?",
+    "t": "Ar galėčiau pasinaudoti jūsų telefonu?",
+    "pron": "ahr gah-LEH-chyah-oo pah-see-NOW-daw-tee YOO-soo teh-leh-FAW-noo?",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "0",
+    "t": "nulis",
+    "pron": "NOO-lihs",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1",
+    "t": "vienas",
+    "pron": "VYEH-nahs",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2",
+    "t": "du",
+    "pron": "doo",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "3",
+    "t": "trys",
+    "pron": "trihs",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "4",
+    "t": "keturi",
+    "pron": "kah-too-RIH",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "5",
+    "t": "penki",
+    "pron": "pahn-KIH",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "6",
+    "t": "šeši",
+    "pron": "shah-SHIH",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "7",
+    "t": "septyni",
+    "pron": "sahp-tee-NIH",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "8",
+    "t": "aštuoni",
+    "pron": "ahsh-tow-NIH",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "9",
+    "t": "devyni",
+    "pron": "dah-vih-NIH",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10",
+    "t": "dešimt",
+    "pron": "DAH-shihmt",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "11",
+    "t": "Vienuolika",
+    "pron": "VYEH-naw-lih-kah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "12",
+    "t": "Dvylika",
+    "pron": "DVIH-lih-kah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "13",
+    "t": "Trylika",
+    "pron": "TRIH-lih-kah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "14",
+    "t": "Keturiolika",
+    "pron": "KAH-tuh-ryoh-lih-kah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "15",
+    "t": "Penkiolika",
+    "pron": "pan-KYOH-lee-kah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "16",
+    "t": "Šešiolika",
+    "pron": "SHAH-shyoh-lee-kah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "17",
+    "t": "Septyniolika",
+    "pron": "sap-TEE-nyoh-lee-kah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "18",
+    "t": "Aštuoniolika",
+    "pron": "ahsh-TOW-nyoh-lee-kah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "19",
+    "t": "Devyniolika",
+    "pron": "da-VEE-nyoh-lee-kah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "20",
+    "t": "Dvidešimt",
+    "pron": "DVIH-dah-shihmt",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "21",
+    "t": "Dvidešimt vienas",
+    "pron": "DVIH-dah-shihmt VYEH-nahs",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "30",
+    "t": "Trisdešimt",
+    "pron": "TRIHS-dah-shihmt",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "40",
+    "t": "Keturiasdešimt",
+    "pron": "KAH-toor-ryahs-deh-shihmt",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "50",
+    "t": "Penkiasdešimt",
+    "pron": "PAHN-kyahs-deh-shihmt",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "60",
+    "t": "Šešiasdešimt",
+    "pron": "SHAH-shyahs-deh-shihmt",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "70",
+    "t": "Septyniasdešimt",
+    "pron": "sahp-TEE-nyahs-deh-shihmt",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "80",
+    "t": "Aštuoniasdešimt",
+    "pron": "ahsh-TWOH-nyahs-deh-shihmt",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "90",
+    "t": "Devyniasdešimt",
+    "pron": "dah-VEE-nyahs-deh-shihmt",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100",
+    "t": "Šimtas",
+    "pron": "SHIHM-tahs",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "200",
+    "t": "Du simtai",
+    "pron": "Doo SHIHM-tai",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "300",
+    "t": "Trys šimtai",
+    "pron": "trihs SHIHM-tai",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "400",
+    "t": "Keturi šimtai",
+    "pron": "KEH-too-rih SHIHM-tai",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "500",
+    "t": "Penki šimtai",
+    "pron": "PAN-kih SHIHM-tai",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "600",
+    "t": "Šeši šimtai",
+    "pron": "SHAH-shih SHIHM-tai",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "700",
+    "t": "Septyni šimtai",
+    "pron": "SEHP-tee-nih SHIHM-tai",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "800",
+    "t": "Aštuoni šimtai",
+    "pron": "AHSH-tow-nih SHIHM-tai",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "900",
+    "t": "Devyni šimtai",
+    "pron": "DEH-vee-nih SHIHM-tai",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1000",
+    "t": "Tūkstantis",
+    "pron": "TOOKS-tahn-tihs",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "5000",
+    "t": "Penkių tūkstančių",
+    "pron": "PEHN-kyoo TOOKS-tahn-chyoo",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10,000",
+    "t": "Dešimt tūkstančių",
+    "pron": "DEH-shimt TOOKS-tahn-chyoo",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100,000",
+    "t": "Šimtas tūkstančių",
+    "pron": "shimt-tahs TOOKS-tahn-chyoo",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000",
+    "t": "vienas milijonas",
+    "pron": "VYEH-nahs MIH-lyoh-nahs",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "Four boys.",
+    "t": "Keturi berniukai.",
+    "pron": "ka-TOO-rih bar-NEW-kai",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "Four daughters.",
+    "t": "Keturios dukros.",
+    "pron": "ka-TOO-ryaws DOO-kraws",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "Mother had four daughters.",
+    "t": "Mama turėjo keturias dukras.",
+    "pron": "MAH-mah too-REHH-yaw ka-TOO-ryahs DOO-krahs",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "now",
+    "t": "dabar",
+    "pron": "dah-BAHR",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "later",
+    "t": "vėliau",
+    "pron": "veh-LYOW",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "earlier",
+    "t": "anksčiau",
+    "pron": "anksheeu",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "before",
+    "t": "prieš tai",
+    "pron": "pryehsh tai",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "after",
+    "t": "po",
+    "pron": "poh",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "in the morning",
+    "t": "ryte",
+    "pron": "REE-teh",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "in the afternoon",
+    "t": "po pietų / dieną",
+    "pron": "paw PYEH-too/ DYEH-nah",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "in the evening",
+    "t": "vakare",
+    "pron": "vah-kah-RAH",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "at night",
+    "t": "naktį",
+    "pron": "nahk-TEE",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "always",
+    "t": "visada",
+    "pron": "vee-sa-da",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "never",
+    "t": "niekada",
+    "pron": "nee-e-kada",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "What time is it?",
+    "t": "Kiek dabar laiko?",
+    "pron": "kyehk dah-bahr LAI-koh?",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "It's.....o'clock.",
+    "t": "Dabar.....valanda",
+    "pron": "DAH-bahr,vah-lahn-DAH",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "one o'clock AM",
+    "t": "pirma valanda nakties",
+    "pron": "PIHR-mah vah-lahn-DAH NAHK-tyehs",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock AM",
+    "t": "antra valanda nakties",
+    "pron": "AHN-trah vah-lahn-DAH NAHK-tyehs",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "noon",
+    "t": "vidurdienis",
+    "pron": "vih-DOOR-dyeh-nihs",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "one o'clock PM",
+    "t": "pirma valanda dienos / pirma po pietų",
+    "pron": "PIHR-mah vah-lahn-DAH DYEH-nohs/PIHR-mah poh PYEH-too",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock PM",
+    "t": "antra valanda dienos / antra po pietų",
+    "pron": "AHN-trah vah-lahn-DAH DYEH-nohs/ AHN-trah",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "midnight",
+    "t": "vidurnaktis",
+    "pron": "vihr-DOOR-nahk-tihs",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "_____ minute",
+    "t": "_____ minutė(s)",
+    "pron": "mih-NOO-tehh(s)",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ hour",
+    "t": "_____ valanda(-os)",
+    "pron": "vah-lahn-DAH(-ohs)",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ day",
+    "t": "_____ diena(-os)",
+    "pron": "dyeh-NAH(-ohs)",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ week",
+    "t": "_____ savaitė(s)",
+    "pron": "sah-VAIH-tehh(s)",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ month",
+    "t": "_____ mėnuo (mėnesiai)",
+    "pron": "MEHH-nwoh (MEHH-nah-syah-ih)",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ year",
+    "t": "_____ metai",
+    "pron": "MAH-taih",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "day",
+    "t": "diena",
+    "pron": "DYEH-nah",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "night",
+    "t": "naktis",
+    "pron": "nahk-TIHS",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "morning",
+    "t": "rytas",
+    "pron": "REE-tahs",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "afternoon",
+    "t": "popietė",
+    "pron": "PAW-pyeh-tehh",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "noon",
+    "t": "vidurnaktis",
+    "pron": "vih-DOOR-nahk-TIHS",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "today",
+    "t": "šiandien",
+    "pron": "shahn-DYEHN",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "tonight",
+    "t": "šį vakarą",
+    "pron": "shee VAH-kah-ruh",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "yesterday",
+    "t": "vakar",
+    "pron": "VAH-kahr",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "tomorrow",
+    "t": "rytoj",
+    "pron": "ree-TOY",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "this week",
+    "t": "šią savaitę",
+    "pron": "shah sah-VAI-tah",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "last week",
+    "t": "pereitą savaitę",
+    "pron": "PAH-ray-tah sah-VAI-tah",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "next week",
+    "t": "ateinančią savaitę",
+    "pron": "ah-TAY-nahn-chah sah-VAI-tah",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Monday",
+    "t": "pirmadienis",
+    "pron": "pihr-MAH-dyeh-nihs",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Tuesday",
+    "t": "antradienis",
+    "pron": "ahn-TRAH-dyeh-nihs",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Wednesday",
+    "t": "trečiadienis",
+    "pron": "trah-CHYAH-dyeh-nihs",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Thursday",
+    "t": "ketvirtadienis",
+    "pron": "kat-vihr-TAH-dyeh-nihs",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Friday",
+    "t": "penktadienis",
+    "pron": "pank-TAH-dyeh-nihs",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Saturday",
+    "t": "šeštadienis",
+    "pron": "shahsh-TAH-dyeh-nihs",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Sunday",
+    "t": "sekmadienis",
+    "pron": "sak-MAH-dyeh-nihs",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "January",
+    "t": "sausis",
+    "pron": "SOW-sihs",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "February",
+    "t": "vasaris",
+    "pron": "vah-SAH-rihs",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "March",
+    "t": "kovas",
+    "pron": "KAW-vahs",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "April",
+    "t": "balandis",
+    "pron": "bah-LAHN-dihs",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "May",
+    "t": "gegužė",
+    "pron": "geh-GOO-zheh",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "June",
+    "t": "birželis",
+    "pron": "bihr-ZHEH-lihs",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "July",
+    "t": "liepa",
+    "pron": "LYEH-pah",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "August",
+    "t": "rugpjūtis",
+    "pron": "roog-PYOO-tihs",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "September",
+    "t": "rugsėjis",
+    "pron": "roog-SEH-yihs",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "October",
+    "t": "spalis",
+    "pron": "SPAH-lihs",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "November",
+    "t": "lapkritis",
+    "pron": "LAHP-krih-tihs",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "December",
+    "t": "gruodis",
+    "pron": "groo-WAH-dihs",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "half past...",
+    "t": "pusė",
+    "pron": "followed by the NEXT hour, as if \"half til ...\" / PU-sehh",
+    "note": null,
+    "section": "Writing time and date"
+   },
+   {
+    "en": "a quarter past...",
+    "t": "penkiolika po",
+    "pron": "15 minutes past / PAHN-kyoh-lih-kah poh",
+    "note": null,
+    "section": "Writing time and date"
+   },
+   {
+    "en": "a quarter to...",
+    "t": "be penkiolikos",
+    "pron": "15 minutes to / bah PAHN-kyoh-lih-kohs",
+    "note": null,
+    "section": "Writing time and date"
+   },
+   {
+    "en": "summer",
+    "t": "vasara",
+    "pron": "VAH-sah-rah",
+    "note": null,
+    "section": "Seasons"
+   },
+   {
+    "en": "autumn",
+    "t": "ruduo",
+    "pron": "roo-DWAH",
+    "note": null,
+    "section": "Seasons"
+   },
+   {
+    "en": "winter",
+    "t": "žiema",
+    "pron": "ZHYEH-mah",
+    "note": null,
+    "section": "Seasons"
+   },
+   {
+    "en": "spring",
+    "t": "pavasaris",
+    "pron": "pah-VAH-sah-rihs",
+    "note": null,
+    "section": "Seasons"
+   },
+   {
+    "en": "black",
+    "t": "juoda",
+    "pron": "YWOH-dah",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "white",
+    "t": "balta",
+    "pron": "BAHL-tah",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "gray",
+    "t": "pilka",
+    "pron": "PIHL-kah",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "red",
+    "t": "raudona",
+    "pron": "row-DAW-nah",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "blue",
+    "t": "mėlyna",
+    "pron": "MEHH-lee-nah",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "yellow",
+    "t": "geltona",
+    "pron": "gahl-TAW-nah",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "green",
+    "t": "žalia",
+    "pron": "ZHAH-lyah",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "orange",
+    "t": "oranžinė",
+    "pron": "aw-rahn-ZHEE-nehh",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "purple",
+    "t": "violetinė",
+    "pron": "vyaw-leh-TIH-nehh",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "brown",
+    "t": "ruda",
+    "pron": "ROO-dah",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "pink",
+    "t": "rausvas",
+    "pron": "ROWS-vahs",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "car",
+    "t": "automobilis/mašina",
+    "pron": "OW-toh-maw-bih-lihs/MAH-shih-nah",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "taxi",
+    "t": "taksi",
+    "pron": "TAHK-sih",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "van",
+    "t": "furgonas",
+    "pron": "FOOR-gaw-nahs",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "bus",
+    "t": "autobusas",
+    "pron": "ow-TAW-buh-sahs",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "truck",
+    "t": "sunkvežimis",
+    "pron": "my-nih-KAH-vih-mahs",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "bicycle",
+    "t": "dviratis",
+    "pron": "DVIH-rah-tihs",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "motorcycle",
+    "t": "motociklas",
+    "pron": "maw-taw-TSIH-klahs",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "trolleybus",
+    "t": "troleibusas",
+    "pron": "traw-LAY-boo-sahs",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "tram",
+    "t": "tramvajus",
+    "pron": "TRAHM-vai-oos",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "train",
+    "t": "traukinys",
+    "pron": "trow-kih-NEES",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "ship",
+    "t": "laivas",
+    "pron": "LAI-vahs",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "boat",
+    "t": "valtis",
+    "pron": "VAHL-tihs",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "ferry",
+    "t": "keltas",
+    "pron": "KEHL-tahs",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "airplane",
+    "t": "lėktuvas",
+    "pron": "lehk-TOO-vahs",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "helicopter",
+    "t": "Sraigtasparnis",
+    "pron": "sraig-tahs-PAHR-nihs",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "Where can I buy tickets?",
+    "t": "Kur galiu nusipirkti bilietus?",
+    "pron": "koor gah-LYOO noo-sih-PIHRK-tih BIH-lyeh-toos?",
+    "note": null,
+    "section": "Buying Tickets"
+   },
+   {
+    "en": "I want to travel to...",
+    "t": "Noriu keliauti į...",
+    "pron": "NOH-ryoo keh-LYAH-oo-tih ee",
+    "note": null,
+    "section": "Buying Tickets"
+   },
+   {
+    "en": "Do I need to book/make a reservation?",
+    "t": "Ar man reikia užsisakyti / padaryti rezervaciją?",
+    "pron": "ahr mahn ray-KYAH oozh-see-sah-KEE-tih/pah-dah-REE-tih reh-zehr-vah-TSYAH?",
+    "note": null,
+    "section": "Buying Tickets"
+   },
+   {
+    "en": "Are the tickets sold out?",
+    "t": "Bilietai išparduoti?",
+    "pron": "bee-LYEH-tai eesh-pahr-DWOH-tih",
+    "note": null,
+    "section": "Buying Tickets"
+   },
+   {
+    "en": "Any tickets available?",
+    "t": "Bet bilietus galima?",
+    "pron": "beht bee-LYEH-toos gah-LEE-mah?",
+    "note": null,
+    "section": "Buying Tickets"
+   },
+   {
+    "en": "I'd like to book/reserve a seat to...",
+    "t": "Norėčiau užsakyti/rezervuoti vietą...",
+    "pron": "noh-REH-chyow uhzh-SAH-kee-tih/reh-zehr-VOW-tih VYEH-tah...",
+    "note": null,
+    "section": "Buying Tickets"
+   },
+   {
+    "en": "I'd like (a)...",
+    "t": "Norėčiau...",
+    "pron": "noh-REH-chyah-oo...",
+    "note": null,
+    "section": "Buying Tickets"
+   },
+   {
+    "en": "...one-way ticket.",
+    "t": "...į vieną pusę bilietas.",
+    "pron": "ee VYEH-nah POO-seh BIH-lyeh-tahs",
+    "note": null,
+    "section": "Buying Tickets"
+   },
+   {
+    "en": "...return ticket.",
+    "t": "...grįžimo bilietą.",
+    "pron": "GREE-zhih-moh BIH-lyeh-tah",
+    "note": null,
+    "section": "Buying Tickets"
+   },
+   {
+    "en": "...two tickets.",
+    "t": "...du bilietai.",
+    "pron": "doo BIH-lyeh-tai",
+    "note": null,
+    "section": "Buying Tickets"
+   },
+   {
+    "en": "...1st. class ticket.",
+    "t": "...pirmos klasės bilietas.",
+    "pron": "PIHR-mohs KLAH-sehs BIH-lyeh-tahs",
+    "note": null,
+    "section": "Buying Tickets"
+   },
+   {
+    "en": "...2nd. class ticket.",
+    "t": "...antros klasės bilietas.",
+    "pron": "AHN-trohs KLAH-sehs BIH-lyeh-tahs",
+    "note": null,
+    "section": "Buying Tickets"
+   },
+   {
+    "en": "How much is a ticket to _____?",
+    "t": "Kiek kainuoja bilietas iki _____?",
+    "pron": "kyek kai-NWAH-yah BIH-lyeh-tahs IH-kih?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "One ticket to _____, please.",
+    "t": "Prašau vieną bilietą į _____.",
+    "pron": "prah-SHOW VYEH-nahh BIH-lyeh-tahh ee",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where does this train/bus go?",
+    "t": "Kur važiuoja šitas traukinys/autobusas?",
+    "pron": "koor vah-ZhEE-woh-yah SHIH-tahs trow-kih-NEES/ow-TAW-boo-sahs?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where is the train/bus to _____?",
+    "t": "Kur yra traukinys/autobusas, važiuojantis į _____?",
+    "pron": "koor EE-rah trow-kih-NEES/ow-TAW-boo-sahs, vah-zhee-ow-YAHN-tihs ih?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Does this train/bus stop in _____?",
+    "t": "Ar šitas traukinys/autobusas stoja _____?",
+    "pron": "ahr SHIH-tahs trow-kih-NEES/OW-toh-buh-saws STOH-ia....?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "When does the train/bus for _____ leave?",
+    "t": "Kada išvyksta traukinys/autobusas į _____?",
+    "pron": "kah-DAH AISH-veeks-tah trow-KIH-nees/OW-toh-buh-saws ih...?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "When will this train/bus arrive in _____?",
+    "t": "Kada šitas traukinys/autobusas atvyks į _____?",
+    "pron": "kah-DAH SHIH-tahs trow-KIH-nees/OW-toh-buh-sahs AHT-veeks ih...",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "NOTE",
+    "t": "Please note: in bigger cities there are also buses running by electricity, called \"troleibusas\". Same rules as for regular buses apply, but you need a separate ticket.",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "How do I get to _____?",
+    "t": "Kaip nuvykti iki _____?",
+    "pron": "kaip noo-VEEK-tih EE-kih...?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the train station?",
+    "t": "...traukinių stoties?",
+    "pron": "trow-KIH-new STOH-tyehs?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the bus station?",
+    "t": "...autobusų stoties?",
+    "pron": "ow-toh-BOO-soo STOH-tyehs?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the airport?",
+    "t": "...aerouosto?",
+    "pron": "ah-eh-ROW-ohs-toh?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...downtown?",
+    "t": "...miesto centro?",
+    "pron": "MYEHS-toh TSEHN-troh?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the youth hostel?",
+    "t": "...jaunimo viešbutis?",
+    "pron": "YOW-nih-noh VYEHSH-boo-tihs?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the _____ hotel?",
+    "t": "... _____ viešbučio?",
+    "pron": "VYEHSH-boo-chaw?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the American/British/Australian consulate?",
+    "t": "...Didžiosios Amerikos/Britanijos/Australijos konsulato?",
+    "pron": "DIH-jyoh-syohs ah-MEH-rih-kohs/brih-TAH-nyohs/ows-TRAH-lyohs kohn-SOO-lah-toh?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Where are there a lot of...",
+    "t": "Kur yra daug...",
+    "pron": "koor EE-rah dowg",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...hotels?",
+    "t": "...viešbučių?",
+    "pron": "VYEHSH-boo-chyoo?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...restaurants?",
+    "t": "...restoranų?",
+    "pron": "REHS-toh-rah-noo",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...bars?",
+    "t": "...barų?",
+    "pron": "BAH-roo",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...sites to see?",
+    "t": "...lankytinų vietų?",
+    "pron": "lahn-KEE-tih-noo VYEH-too",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Can you show me on the map?",
+    "t": "Ar galite man parodyti žemėlapyje?",
+    "pron": "ahr GAH-lih-teh mahn PAH-roh-dih-tee zheh-meh-LAH-pyeh?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "street",
+    "t": "gatvė",
+    "pron": "GAHT-veh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn left.",
+    "t": "pasukite į kairę.",
+    "pron": "pah-soo-KIH-teh ee KAI-reh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn right.",
+    "t": "pasukite į dešinę.",
+    "pron": "pah-soo-KIH-teh ee deh-SHIH-neh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "left",
+    "t": "kairė",
+    "pron": "KAI-reh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "right",
+    "t": "dešinė",
+    "pron": "DEH-shih-neh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "straight ahead",
+    "t": "tiesiai",
+    "pron": "TYEH-syah-ih",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "towards the _____",
+    "t": "link _____",
+    "pron": "lihnk",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "past the _____",
+    "t": "pro _____",
+    "pron": "proh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "before the _____",
+    "t": "prieš _____",
+    "pron": "pryehsh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Watch for the _____.",
+    "t": "ieškokite _____.",
+    "pron": "IESH-koh-kih-teh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "intersection",
+    "t": "sankirta",
+    "pron": "sahn-KIHR-tah",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "north",
+    "t": "šiaurė",
+    "pron": "SHYAH-oo-reh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "south",
+    "t": "pietūs",
+    "pron": "PYEH-toos",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "east",
+    "t": "rytai",
+    "pron": "RIH-tai",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "west",
+    "t": "vakarai",
+    "pron": "vah-KAH-rai",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "uphill",
+    "t": "į kalvą / aukštyn",
+    "pron": "ee KAHL-vah/OWKSH-tihn",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "downhill",
+    "t": "nuo kalvos / žemyn",
+    "pron": "nwoh KAHL-vohs/ZHEH-meen",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Taxi!",
+    "t": "Taksi!",
+    "pron": "TAHK-sih!",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me to _____, please.",
+    "t": "Nuvežkite mane į _____, prašau.",
+    "pron": "noo-vehzh-KIH-teh MAH-neh ee____, prah-SHAOO",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "How much does it cost to get to _____?",
+    "t": "Kiek kainuoja kelionė iki_____?",
+    "pron": "kyehk KAI-nwoh-yah KEH-lyoh-nehh EE-kih___?",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me there, please.",
+    "t": "Nuvežkite mane ten, prašau",
+    "pron": "noo-vehzh-KIH-teh MAH-neh tehn, prah-SHAOO",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Do you have any rooms available?",
+    "t": "Ar turite laisvų kambarių?",
+    "pron": "ahr too-REE-teh LAIS-voo kahm-BAH-ryoo?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "How much is a room for one person/two people?",
+    "t": "Kui Kiek kainuoja kambarys vienam/dviems?",
+    "pron": "kwee kayk kai-NOO-wah kahm-BAH-rihs VYEH-nahm/dvyehms?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Does the room come with...",
+    "t": "Ar kambaryje yra...",
+    "pron": "ahr kahm-BAH-rih-yeh IH-rah...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bedsheets?",
+    "t": "...paklodės?",
+    "pron": "pah-KLOH-dehs?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a bathroom?",
+    "t": "...vonios kambarys?",
+    "pron": "VOH-nyohs kahm-BAH-rihs?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a telephone?",
+    "t": "...telefonas?",
+    "pron": "teh-leh-FOH-nahs?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a TV?",
+    "t": "...televizorius?",
+    "pron": "teh-leh-vih-ZOH-ryoos?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "May I see the room first?",
+    "t": "Ar galėčiau pirmiau pamatyti kambarį?",
+    "pron": "ahr geh-LEHH-chyah-oo PIHR-myah-oo pah-mah-TEE-tih kahm-BAH-ree?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have anything quieter?",
+    "t": "Ar turite ką nors tylesnio?",
+    "pron": "ahr too-RIH-teh kaa nohrs tee-LEHS-nyoh?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bigger?",
+    "t": "...didesnio?",
+    "pron": "dih-DEHS-nyoh?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cleaner?",
+    "t": "...švaresnio?",
+    "pron": "shvah-RAS-nyoh?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cheaper?",
+    "t": "...pigesnio?",
+    "pron": "pih-GAS-nyoh?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "Gerai, mes paimsimę šitą",
+    "pron": "GA-rai, mas pah-ihm-SIH-meh SHIH-tahh",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I will stay for _____ night(s).",
+    "t": "Mes apsistosime_____naktį (if one)/naktis (if two to ten)/naktų (if eleven, etc)",
+    "pron": "mas ahpsihs-TOH-sih-meh___NAHK-tee / NAHK-tihs / NAHK-too",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you suggest another hotel?",
+    "t": "Gal galėtumėte rekomenduoti/pasiūlyti kitą viešbutį?",
+    "pron": "gahl gah-lehh-oo-MEHH-teh reh-koh-mehn-DWOH-tih/pah-syoo-LEE-tih KIH-taa vyehsh-BOO-tee?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have a safe?",
+    "t": "Ar turite seifą?",
+    "pron": "ahr too-RIH-ta SAY-fahh?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...lockers?",
+    "t": "...rakinamas spinteles?",
+    "pron": "rah-kih-NAH-mahs spihn-TA-las?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Is breakfast/supper included?",
+    "t": "Ar pusryčiai/vakarienė įskaičiuoti?",
+    "pron": "ahr poo-SRIH-chyah-ee/vah-kah-RYEH-nehh ees-kai-CHYOO-oh-tih?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "What time is breakfast/supper?",
+    "t": "Kelintą valandą pusryčiai/vakarienė?",
+    "pron": "keh-LIHN-taa vah-LAHN-daa poo-SRIH-chyah-ee/vah-kah-RYEH-nehh",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Please clean my room.",
+    "t": "Išvalykite mano kambarį, prašau.",
+    "pron": "eesh-vah-LIH-kih-teh MAH-noh kahm-BAH-rih, prah-SHAOO",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you wake me at _____?",
+    "t": "Ar galėtumėte mane pažadinti _____?",
+    "pron": "ahr gah-leh-too-MEH-teh MAH-neh pah-zhah-DIHN-tih?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I want to check out.",
+    "t": "Aš noriu išsiregistruoti",
+    "pron": "ahsh NOH-ryoo eesh-sih-reh-gees-TROW-tih",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you accept American/Australian/Canadian dollars?",
+    "t": "Ar galima atsiskaityti Amerikos/Australijos/Kanados doleriais?",
+    "pron": "ahr gah-LIH-mah aht-sihs-KAI-tee-tih ah-ma-RIH-kaws/ows-trah-lyaws/kah-NAH-daws daw-la-RYAH-ihs?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept British pounds?",
+    "t": "Ar galima atsiskaityti svarais?",
+    "pron": "ahr gah-LIH-mah aht-sihs-kai-TEE-tih SVAH-rais?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept credit cards?",
+    "t": "Ar priimate kreditines korteles?",
+    "pron": "ahr prih-ih-MAH-ta kreh-dih-TIH-nas kawr-TA-las?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change money for me?",
+    "t": "Ar galite man iškeisti pinigus?",
+    "pron": "ahr gah-LIH-ta mahn ihsh-KAIS-tih pih-NIH-goos?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get money changed?",
+    "t": "Kur aš galėčiau išsikeisti pinigus?",
+    "pron": "koor ash gah-LEHH-chyah-oo ihsh-sih-KAIS-tih pih-NIH-goos?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change a traveler's check for me?",
+    "t": "Ar galite man išgryninti kelionės čekį?",
+    "pron": "ahr gah-LIH-ta mahn eesh-gree-NIHN-tih ka-LYOH-nehhs CHEH-kee?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get a traveler's check changed?",
+    "t": "Kur galiu gauti kelionės čekį?",
+    "pron": "kuhr GAH-lyoo GOW-tih ka-LYAW-nehhs CHEH-kee?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "What is the exchange rate?",
+    "t": "Koks valiutos keitimo kursas?",
+    "pron": "kawks vah-LYOO-taws kay-TIH-maw KUHR-sahs",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where is an automatic teller machine (ATM)?",
+    "t": "Kur yra pinigų išėmimo automatas?",
+    "pron": "koor EW-rah pih-NIH-goo ee-shehh-MIH-maw ow-taw-MAH-tahs?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "A table for one person/two people, please.",
+    "t": "Stalą vienam/dviems, prašau.",
+    "pron": "STAH-lah VYEH-nahm/dvyehms, PRAH-shaoo",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look at the menu, please?",
+    "t": "Gal galėčiau gauti meniu?",
+    "pron": "gahl gah-lehh-CHYAH-oo GOW-tih MA-new?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a house specialty?",
+    "t": "Ar turite firminių restorano patiekalų?",
+    "pron": "ahr tu-RIH-teh fihr-MIH-new rehs-taw-RAH-naw pah-tyeh-KAH-loo?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a local specialty?",
+    "t": "Ar yra patiekalų?",
+    "pron": "ahr EE-rah pah-TYAH-kah-loo?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I'm a vegetarian.",
+    "t": "Aš vegataras (vegetarė - for a woman).",
+    "pron": "ahsh veh-geh-TAH-rahs (veh-geh-TAH-rehh)",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "breakfast",
+    "t": "pusryčiai",
+    "pron": "POOS-ree-chyah-ee",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "lunch",
+    "t": "priešpiečiai, or pietūs",
+    "pron": "pryash-PYA-chyah-ih / PYA-toos",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "meal",
+    "t": "valgis",
+    "pron": "val-ghis",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "supper/dinner",
+    "t": "vakarienė",
+    "pron": "vah-kah-RYA-nehh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want _____.",
+    "t": "Aš norėčiau_____.",
+    "pron": "ahsh naw-REHH-chyaw-oo_____",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want a dish containing _____.",
+    "t": "Aš noriu patiekalo kuriame būtų _____.",
+    "pron": "ahsh NAW-ryoo pah-tya-KAH-law koo-RYA-ma BOO-too____",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "chicken",
+    "t": "vištiena",
+    "pron": "vihsh-TYA-nah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beef",
+    "t": "jautiena",
+    "pron": "yah-oo-TYA-nah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "pork",
+    "t": "kiauliena",
+    "pron": "KYAOO-lyeh-nah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "meat",
+    "t": "mėsa",
+    "pron": "MEHH-sah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "potatoes",
+    "t": "bulvės",
+    "pron": "BOOL-vehhs",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "fish",
+    "t": "žuvis",
+    "pron": "ZHOO-vihs",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "ham",
+    "t": "kumpis",
+    "pron": "KOOM-pihs",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "cheese",
+    "t": "sūris",
+    "pron": "SOO-rihs",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "eggs",
+    "t": "kiaušiniai",
+    "pron": "kyah-OOSHIH-nih-eye",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salad",
+    "t": "salotos",
+    "pron": "sah-LAW-taws",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) vegetables",
+    "t": "(šviežios) daržovės",
+    "pron": "(SHVYA-zhyaws) dahr-ZHAW-vehhs",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) fruit",
+    "t": "(švieži) vaisiai",
+    "pron": "(SHVYA-zhih) vai-SIH-eye",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "bread",
+    "t": "duona",
+    "pron": "DWA-nah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "toast",
+    "t": "skrebutis",
+    "pron": "skra-BOO-tihs",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "pizza",
+    "t": "pica {PIH-tsah)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "noodles / pasta",
+    "t": "makaronai",
+    "pron": "mah-kah-RAW-nai",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "rice",
+    "t": "ryžiai",
+    "pron": "RIH-zhih-eye",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beans",
+    "t": "pupelės",
+    "pron": "poo-PA-lehhs",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "curd",
+    "t": "varškė",
+    "pron": "VAHRSH-kehh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "cottage cheese",
+    "t": "grūdėta varškė",
+    "pron": "groo-DEHH-tah VARSH-kehh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "pancakes",
+    "t": "blynai/blyneliai",
+    "pron": "BLIH-nai/blih-NA-lyah-ih / blynai usually refers to pancakes as main meal, for example, with meat or curd, when blyneliai is more dessert-like",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "ice-cream",
+    "t": "ledai",
+    "pron": "LEH-dai",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a glass of _____?",
+    "t": "Ar galėčiau gauti stiklinę _____?",
+    "pron": "ahr gah-LEHH-chyahoo GOW-tih stih-KLIH-neh___?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a cup of _____?",
+    "t": "Ar galėčiau gauti puodelį _____?",
+    "pron": "ahr gah-LEHH-chyahoo GOW-tih PWAH-da-lee____?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a bottle of _____?",
+    "t": "Ar galėčiau gauti butelį _____?",
+    "pron": "ahr gah-LEHH-chyahoo GOW-tih BOO-ta-lee____?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "coffee",
+    "t": "kavos - kava",
+    "pron": "KAH-vaws / KAH-vah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": "arbatos - arbata",
+    "pron": "ahr-BAH-taws / ahr-BAH-tah",
+    "note": "drink",
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) juice",
+    "t": "(šviežiai spaustų) sulčių - (šviežios) sultys",
+    "pron": "(shvya-ZHIH-eye SPAH-oos-too) SOOL-chyoo / (SHVYA-zhyaws) SOOL-tihs",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(sparkling) water",
+    "t": "(gazuoto) vandens - (gazuotas) vanduo",
+    "pron": "(gah-ZWAW-taw) VAHN-dans / (gah-ZWAW-tahs) VAHN-dooa",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "water",
+    "t": "vandens - vanduo",
+    "pron": "VAHN-dans / VAHN-dooa",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beer",
+    "t": "alaus - alus",
+    "pron": "AH-lahoos / AH-loos",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "red/white wine",
+    "t": "raudono/balto vyno - raudonas/baltas vynas",
+    "pron": "row-DAW-naw/BAHL-taw VIH-naw / row-DAW-naws/BAHL-tahs VIH-naws",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have some _____?",
+    "t": "Ar galėčiau gauti šiek tiek _____?",
+    "pron": "ahr gah-LEHH-chya-oo GOW-tih shyak tyak____?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salt",
+    "t": "druska",
+    "pron": "DROOS-kah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "black pepper",
+    "t": "juodųjų pipirų",
+    "pron": "ywah-DOO-yoo pih-PIH-roo",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "butter",
+    "t": "sviestas",
+    "pron": "SVYEHS-tahs",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Excuse me, waiter?",
+    "t": "Atsiprašau, padavėjau?",
+    "pron": "aht-sih-PRAH-shaoo, pah-dah-VEE-yow?",
+    "note": "getting attention of server",
+    "section": "Eating"
+   },
+   {
+    "en": "I'm finished.",
+    "t": "Aš pabaigiau.",
+    "pron": "ahsh pah-BAY-giaoo",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "It was delicious.",
+    "t": "Buvo labai skanu.",
+    "pron": "BU-vaw LAH-bye SKAH-nu",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Bring me the check, please.",
+    "t": "Galite atnešti sąskaitą.",
+    "pron": "GAH-lit-eh at-nesh-tih sah-sky-tah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Lithuanian specialties",
+    "t": "Cepelinai {Boilt mashed potato wrap with meat inside), Vėdarai, Šaltibarščiai",
+    "pron": "Pig guts stuffed with potatoe mash / cold pink soup made of milk derivative, beetroot and some eggs",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Do you serve alcohol?",
+    "t": "Ar turite alkoholio?",
+    "pron": "ahr too-RIH-tah ahl-kaw-HAW-lyaw",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A beer/two beers, please.",
+    "t": "Vieną/du alaus, prašau.",
+    "pron": "VYA-nahh/doo AH-lows, prah-SHAHOO",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A glass of red/white wine, please.",
+    "t": "Prašau stiklinę raudono/balto vyno.",
+    "pron": "prah-SHAHOO stih-KLIH-nehh row-DAW-naw/BAHL-taw VIH-naw",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Half a litre, please.",
+    "t": "Pusę litro, prašau.",
+    "pron": "POO-seh LIH-traw, prah-SHAHOO / Lithuanians have metric system thus by saying \"a pint, please\" you wouldn't be understood",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A bottle, please.",
+    "t": "Prašau vieną butelį.",
+    "pron": "prah-SHAHOO VYA-nahh boo-TA-lee",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "whiskey",
+    "t": "viskis",
+    "pron": "VIHS-kihs",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "brandy",
+    "t": "brendis",
+    "pron": "BRAN-dihs",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "gin",
+    "t": "džinas",
+    "pron": "JIH-nahs",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "cognac",
+    "t": "konjakas",
+    "pron": "kaw-NYAH-kahs",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "colada",
+    "t": "kolada",
+    "pron": "kaw-LAH-dah",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "vodka",
+    "t": "degtinė",
+    "pron": "dag-TIH-nehh",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "rum",
+    "t": "romas",
+    "pron": "RAW-mahs",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "water",
+    "t": "vanduo",
+    "pron": "VAHN-dwah",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "tonic water",
+    "t": "tonikas",
+    "pron": "taw-NIH-kahs",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "orange juice",
+    "t": "apelsinų sultys",
+    "pron": "ah-PAL-sih-noo SOOL-tihs",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Coke",
+    "t": "Koka kola",
+    "pron": "KAW-kah KAW-lah",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have any bar snacks?",
+    "t": "Ar turite kokių nors užkandžių?",
+    "pron": "ahr too-RIH-ta KAW-kyoo nawrs oozh-KAHN-jyoo",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "One more, please.",
+    "t": "Prašau dar vieną",
+    "pron": "prah-SHAHOO dahr VYA-nahh",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "When is closing time?",
+    "t": "Kai uždarymo laiko?",
+    "pron": "kai OOZH-dah-rih-maw LAI-kaw?",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have this in my size?",
+    "t": "Ar turite tai mano dydžio?",
+    "pron": "ahr too-RIH-ta tai MAH-naw DIH-jyaw?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "How much is this?",
+    "t": "Kiek tai kainuoja?",
+    "pron": "kyak tie kai-NWOH-yah?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "That's too expensive.",
+    "t": "Tai per brangu.",
+    "pron": "tai par BRAHN-goo",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Would you take _____?",
+    "t": "Ar _____ užteks?",
+    "pron": "ahr____OOZH-taks?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "expensive",
+    "t": "brangu",
+    "pron": "BRAHN-goo",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "cheap",
+    "t": "pigu",
+    "pron": "PIH-goo",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I can't afford it.",
+    "t": "Negaliu sau to leisti.",
+    "pron": "na-GAH-lyoo SAH-aw taw LAYS-tih",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I don't want it.",
+    "t": "Aš šito nenoriu",
+    "pron": "ahsh SHIH-taw na-NAW-ryoo",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "You're cheating me.",
+    "t": "Jūs mane apgaudinėjate",
+    "pron": "yoos MAH-na ahp-gow-dih-nehh-YAH-ta",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I'm not interested.",
+    "t": "Man neįdomu",
+    "pron": "mahn na-ee-DAW-moo",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "Gerai, aš tai paimsiu",
+    "pron": "GEH-rai, ash tai PAIM-syoo",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Can I have a bag?",
+    "t": "Gal galėčiau gauti maišelį?",
+    "pron": "gahl gah-lehh-CHIH-ah-oo GOW-tih mai-SHEH-lee?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I need...",
+    "t": "Man reikia...",
+    "pron": "mahn RAY-kyah",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...toothpaste.",
+    "t": "...dantų pastos.",
+    "pron": "DAHN-too PAHS-taws",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a toothbrush.",
+    "t": "...dantų šepetėlio.",
+    "pron": "DAHN-too sheh-peh-TEHH-lyaw",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a towel.",
+    "t": "...rankšluosčio.",
+    "pron": "rahn-SHLOWS-chyaw",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...tampons.",
+    "t": "...tamponų.",
+    "pron": "tahm-PAW-noo",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...feminine napkins.",
+    "t": "moteriškas servetėlės.",
+    "pron": "moh-ta-RIHSH-kahs sar-va-TEHH-lehhs",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...soap.",
+    "t": "...muilo.",
+    "pron": "MUI-law",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...shampoo.",
+    "t": "...šampūno.",
+    "pron": "shahm-POO-naw",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...pain reliever.",
+    "t": "...nuskausminamųjų/vaistų nuo skausmo.",
+    "pron": "noos-kows-mih-nah-MOO-yoo/VAIS-too nwaw SKAHOOS-maw",
+    "note": "e.g., aspirin or ibuprofen",
+    "section": "Shopping"
+   },
+   {
+    "en": "...cold medicine.",
+    "t": "...vaistų nuo peršalimo.",
+    "pron": "VAIS-too nwaw par-SHAH-lih-maw",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...stomach medicine.",
+    "t": "...vaistų skrandžiui.",
+    "pron": "VAIS-too skrahn-JYOO-ih",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a razor.",
+    "t": "...skutimosi peiliuko.",
+    "pron": "skoo-tih-MAW-sih pay-LYOO-kaw",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...shaving cream.",
+    "t": "skutimosi kremas",
+    "pron": "skoo-tih-MAW-sih KREH-mahs",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an umbrella.",
+    "t": "...skėčio.",
+    "pron": "SKA-chyaw",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...sunblock lotion.",
+    "t": "...apsauginio kremo nuo saulės.",
+    "pron": "ahp-sow-GIH-nyoh KREH-maw nwaw SOW-lehhs",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...deodorant.",
+    "t": "dezodorantas.",
+    "pron": "deh-zaw-daw-RAHN-tahs",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...perfume.",
+    "t": "kvepalai.",
+    "pron": "kveh-PAH-lai",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a postcard.",
+    "t": "...atvirutės.",
+    "pron": "aht-vih-ROO-tehhs",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...postage stamps.",
+    "t": "...pašto ženkliuko.",
+    "pron": "PAHSH-taw zhehn-KLYOO-kaw",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...batteries.",
+    "t": "...baterijų.",
+    "pron": "bah-TA-ryoo",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...writing paper.",
+    "t": "...rašomojo popieriaus.",
+    "pron": "rah-SHAW-maw-yaw paw-PYA-ryah-oos",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a pen.",
+    "t": "...parkerio (ink-pen) / tušinuko (ball point pen).",
+    "pron": "pahr-KA-ryaw/too-shih-NOO-kaw",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a pencil.",
+    "t": "...pieštuko",
+    "pron": "pyash-TOO-kaw",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language books.",
+    "t": "...angliškų knygų",
+    "pron": "ahn-GLIHSH-koo KNY-goo",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language magazines.",
+    "t": "...angliškų žurnalų",
+    "pron": "ahn-GLIHSH-koo zhoor-NAH-loo",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-language newspaper.",
+    "t": "...angliško laikraščio",
+    "pron": "ahn-GLIHSH-kaw lai-KRAHSH-chyaw",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-Lithuanian dictionary.",
+    "t": "...anglų-lietuvių kalbų žodyno",
+    "pron": "AHN-gloo-lya-TOO-vyoo KAHL-boo zhoh-DIH-naw",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I want to rent a car.",
+    "t": "Noriu išnuomoti mašiną.",
+    "pron": "NAW-ryoo ihsh-now-MAW-tih mah-SHIH-nahh",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Can I get insurance?",
+    "t": "Ar galiu gauti draudimą?",
+    "pron": "ahr GAH-lyoo GOW-tih drow-DIH-mahh?",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "stop",
+    "t": "stop",
+    "pron": "stohp",
+    "note": "on a street sign",
+    "section": "Driving"
+   },
+   {
+    "en": "one way",
+    "t": "vienos krypties eismas [one way traffic]",
+    "pron": "VYA-naws KREEP-tyas AYS-mahs",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "no parking",
+    "t": "stovėti draudžiama [parking denied]",
+    "pron": "staw-VEHH-tih draw-JIA-mah",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "speed limit",
+    "t": "maksimalus greitis",
+    "pron": "mahk-sih-MAH-loos GRAI-tihs",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "gas (petrol) station",
+    "t": "benzino kolonėlė",
+    "pron": "ban-ZIH-naw kaw-law-NEHH-lehh",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "petrol",
+    "t": "benzinas",
+    "pron": "behn-ZIH-nahs",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "diesel",
+    "t": "dyzelinas",
+    "pron": "dih-zeh-LIH-nahs",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "I haven't done anything wrong.",
+    "t": "Aš nieko blogo nepadariau.",
+    "pron": "ahsh NYA-kaw BLAW-gaw na-pah-DAH-ryoo",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "It was a misunderstanding.",
+    "t": "Tai buvo nesusipratimas.",
+    "pron": "tai BOO-vaw neh-soo-sih-prah-TIH-mahs",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Where are you taking me?",
+    "t": "Kur jūs mane vedate?",
+    "pron": "koor yoos MAH-na veh-DAH-teh?",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Am I under arrest?",
+    "t": "Ar aš areštuojamas?",
+    "pron": "ahr ahsh ah-rash-twoh-YAH-mahs?",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I am a British/American/Australian citizen.",
+    "t": "Aš esu Didžiosios Britanijos/Amerikos/Australijos pilietis.",
+    "pron": "ahsh EH-soo dee-JYOH-syaws brih-TAH-niyaws/ameh-RIH-kaws/ows-TRAH-lih-yaws pih-LYA-tihs",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to the British/American/Australian embassy/consulate.",
+    "t": "Aš noriu pasišnekėti su Didžiosios Britanijos/Amerikos/Australijos ambasada/konsulatu.",
+    "pron": "ahsh NAW-ryoo pah-sihsh-NA-kehh-tih soo dih-JYAW-syaws brih-tah-NIH-yaws/ah-meh-RIH-kaws/ows-TRAH-lih-yaws am-bah-SAH-dah/kohn-soo-LAH-too",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to a lawyer.",
+    "t": "Noriu kalbėtis su advokatu.",
+    "pron": "NAW-ryoo kahl-BEHH-tihs soo ahd-vaw-KAH-too",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Can I just pay a fine now?",
+    "t": "Ar galiu dabar tiesiog sumokėti baudą?",
+    "pron": "ahr GAH-lyoo dah-BAHR TYEH-syohg soo-MOH-keh-tih BOW-dah?",
+    "note": null,
+    "section": "Authority"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

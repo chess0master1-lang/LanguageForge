@@ -1,0 +1,855 @@
+{
+ "id": "my",
+ "name": "Burmese",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "my",
+ "countries": [
+  {
+   "name": "Myanmar",
+   "iso2": "MM",
+   "share": 64,
+   "cldrStatus": "official",
+   "url": "https://en.wikivoyage.org/wiki/Myanmar",
+   "rev": 5445445,
+   "respect": [
+    "Unlike in many other cultures, there is generally no concept of a family name, patronymic or matronymic in Burmese culture, and most individuals only have a given name. For example, the 8th President, Htin Kyaw, only has a given name with no family name, patronymic or matronymic, and would be addressed as Mr Htin Kyaw by most English speakers. Often, a Burmese honorific, usually U (ဦး) for men or Daw (ဒေါ်) for women, may be added to the beginning of the name, so he may be addressed as U Htin Kyaw.",
+    "Modest clothing is highly appreciated everywhere except nightclubs, and practically required in religious places such as pagodas, temples and monasteries (of which there are thousands). Miniskirts, shorts and sleeveless shirts are not allowed in consecrated areas, where you also have to remove your footwear, so loafers and flip-flops that you can slip on and off at the entrance are preferable. Myanmar has some of the most stunning temples in Asia and you will be tempted to visit more than you think. In Myanmar, you have to remove your footwear before entering the entire temple complex, including in outdoor areas. You might want to bring some wet wipes so you can clean your feet after visiting.",
+    "Burmese people generally do not engage in public display of affection, even among married couples, and it is generally considered distasteful and should be avoided.",
+    "Both men and women wear a longyi, a sort of sarong sold everywhere, and it is not unusual to see Caucasian foreigners walking around in them. They are wrapped in different ways for men and women, so find out how to tie yours. If you turn up at a temple in inappropriate dress, you can always rent a longyi for a pittance.",
+    "When giving and receiving business cards, always use your right hand with the palm facing up, and your left hand supporting your right elbow. As the left hand is traditionally reserved for dirty things, handling business cards with it is considered to be very rude.",
+    "Tourists of Caucasian descent are commonly referred to as bo, which translates to \"officer\", a linguistic relic of colonization. Address elders with U (pronounced \"oo\", as in soon) or \"Uncle\" for men, and Daw or \"Auntie\" for women.",
+    "Generally speaking, despite the common negative perception of the government, most ordinary Burmese people are incredibly friendly and polite as long as you respect their local customs. Customer service is in general very good (some say better than in Thailand) but customer service staff are invariably poorly paid, so you might wish to tip service staff generously to ensure your money goes into the right hands.",
+    "Avoid discussing relations with the Rohingya and the ongoing ethnic cleansing as this is a very sensitive and emotive issue that can potentially escalate into a confrontation. The vast majority of Burmese people regard the Rohingya as illegal immigrants from Bangladesh who have no right to be in Myanmar, and their Muslim religion is seen by many as a threat to Buddhism. Most Burmese people are offended when the Rohingya are referred to as such, and will insist that you use the term \"Bengali\" to refer to them instead.",
+    "Tread carefully when discussing relations with China. Even though both the military junta and Aung San Suu Kyi had developed close ties with China and invited Chinese investment in Myanmar's infrastructure, this is strongly opposed by many pro-democracy activists. While the pro-democracy view on China have largely improved due to alleged Chinese support towards anti-junta ethnic armed organisations (EAOs), China's policy has equally dissatisfied or even angered pro-junta groups.",
+    "Buddhism is the largest religion in the country, followed by roughly 80-90% of the population. Many Burmese people are religious and fundamentalist Buddhism has seen growing support in the 21st century.",
+    "As in neighbouring Thailand, monks collect alms in the morning and adhere to strict rules such as abstaining from physical contact with women and not touching money. It is customary for Burmese men to spend time living as a monk at least once in their lifetime. Donations to monks should be spontaneous and given in the form of food only, not money; monetary donations should be placed in donation boxes in temples. If you see a monk with money in his alms bowl, he is fake. Monks are not allowed to eat after noon, so if you see a monk going on alms round after noon, he is fake.",
+    "Buddhist monks are highly respected, and it is essential to show them respect. Always ask for permission before taking a photograph or touching a monk. It is also important to behave appropriately in their presence. If you are on public transportation, it is customary to give up your seat for them as a sign of respect.",
+    "Showing any form of disrespect to Buddhism is taken very seriously in Myanmar and you can expect to be treated with no degree of leniency if you've been accused of disrespecting Buddhism. Disrespecting Buddhism encompasses things like wearing something with Buddha on it, having a tattoo of Buddha, depicting Buddha in an inappropriate way, and so on. Foreigners have been jailed for disrespecting Buddhism, so be careful about what you say and what you do.",
+    "Do not speak negatively about religion; it is illegal, under Burmese law, to \"insult\" religion. What counts as \"insulting\" religion is very broadly defined and open to interpretation. Refrain from engaging in religious discussions with the Burmese.",
+    "Swastikas are commonly seen in Buddhist temples and should not be conflated with anti-Semitism and Nazism."
+   ],
+   "talk": [
+    "The official language of Myanmar is Burmese (မြန်မာစကား mien ma za ga) (known by the government as Myanmar), a Sino-Tibetan language related to Chinese and hence tonal (word pitch matters) and analytic (most words are one syllable long). It is written using the Burmese script, based on the ancient Pali script. Bilingual signs (English and Burmese) are available in most tourist spots. Numbers often are also written in Burmese script. Much vocabulary is derived from another ancient languages of Pali (at the time of Buddha) and Sanskrit.",
+    "There are also many other ethnic groups in Myanmar such as the Mon, Shan, Pa-O, Rohingya and many others who continue to speak their own languages. While Burmese serves as the lingua franca in government-controlled areas, it may not be spoken at all in some separatist-controlled areas. There is also a sizeable ethnic Chinese community who speak Mandarin and/or various Chinese dialects. In Yangon, most of the Chinese are descendants from migrants from Fujian and Guangdong, and hence speak mainly Hokkien or Taishanese, while in Mandalay, the Chinese are mostly descendants of migrants from Yunnan, and mainly speak the Yunnan dialect of Mandarin. Some areas are also home to various ethnic Indian communities who continue to speak various Indian languages.",
+    "Myanmar is a former British colony and many Burmese understand at least some rudimentary English. Most well-educated upper class Burmese speak English fluently, while any educated Burmese will know at least the basics. Hotel and airline staff, as well as people working in the tourism industry generally speak a good level of English."
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Burmese phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Burmese_phrasebook",
+  "rev": 5270955,
+  "pronunciation": [
+   "Burmese, similar to French, rarely has consonant endings, because most become glottal stops (like the break in uh-oh!) or nasalised. Burmese names written using Latin letters include these endings to denote the fact that the endings are written. These endings include:",
+   "-'k'",
+   "such as in Kyaiktiyo (a Buddhist pilgrimage site), which is pronounced chaih-TEE-ou.",
+   "-'ne'",
+   "such as Mawlamyine (a city in Myanmar), which is pronounced mau-la-myain.",
+   "-'ng'",
+   "such as in Sagaing (a city in Myanmar), which is pronounced za-gainh.",
+   "-'m'",
+   "such as in dhamma (a Buddhist term), which is pronounced dha-MA. (A special case accompanies -m. For example, lam, which means \"street\", is pronounced lan, with an -n.)",
+   "-'r'",
+   "such as in Myanmar, which is pronounced myan-MA.",
+   "-'t'",
+   "such as in Thatbyinnyu (a temple in Bagan), which is pronounced thah-BYIN-nyu.",
+   "Burmese is a tonal language, consisting of four tones (low, high, creaky, checked). All dialects of Burmese in Myanmar adhere to this rule, although vocabulary usage varies from region to region.",
+   "Burmese is written using the Burmese script, which is an Indic script like Thai, Lao and Khmer, based on an ancient Indian script called Pali. Its alphabet contains 34 letters, which look like circles or semicircles. Like other Indic scripts, the Burmese script is an abugida, meaning that each letter represents a consonant, and vowels are indicated by modifications to the consonant letter (e.g. with a diacritic mark). The Burmese script also contains many tone marks and sound modifying marks.",
+   "Burmese uses an English-based romanisation system.",
+   "Burmese has a complicated set of vowels, containing 12 vowels.",
+   "ai: like the 'i' in site",
+   "au: like the 'ou' in out; always used with a consanant ending",
+   "ei: like the 'a' in ache",
+   "ou: like the 'oa' in moat",
+   "a: like the 'a' in mama",
+   "e: like the 'e' in she",
+   "i: like the 'ea' in meat",
+   "o: like the 'o' in tote",
+   "u: like the 'ew' in lewd",
+   "ih: like the 'i' in trip",
+   "Burmese consonants are aspirated (contains an 'h' sound) and unaspirated (does not contain an 'h' sound).",
+   "Aspirated and unaspirated consonants are romanised irregularly, because a uniform system does not yet exist.",
+   "b: like the 'b' in bat",
+   "bo",
+   "d: like the 'd' in dagger",
+   "du",
+   "g: like the 'g' in gap",
+   "gi",
+   "h: like the 'h' in house",
+   "ha",
+   "k: like the 'k' in tanker",
+   "ke",
+   "kh: like the 'c' in cat",
+   "ky: like the 'j' in jeep",
+   "ju",
+   "l: like the 'l' in love",
+   "la",
+   "m: like the 'm' in mad",
+   "n: like the 'n' in nut",
+   "ng: like the 'ng' in dancing",
+   "ny: like the 'ni' in onion",
+   "p: like the 'p' in spin",
+   "ph: like the 'p' in pig",
+   "r: becomes a 'y', or is silent. In other words, the letter \"r\" is a lot like a trilled \"r\" sound (\"rrrr\") in Burmese (just like the \"r\" in Latin/Spanish).",
+   "s: like a 's' in sing, or becomes a 'th' sound",
+   "shw: like the 'sh' in shack",
+   "hs: like a 's' in sound",
+   "t: like a 't' in that",
+   "th: like a 't' in tongue",
+   "w: like a 'w' in win. Although there is no consonant \"v\" in Burmese, \"w\" sounds much like \"v\" in \"victory\" (just like German \"w\").",
+   "y: like a 'y' in young",
+   "z: like a 'z' in zoo"
+  ],
+  "register": [
+   "Burmese has an array of honorifics. Its grammar also contains many prefixes and suffixes indicating tense and mood."
+  ],
+  "phrases": [
+   {
+    "en": "TOILET",
+    "t": "Aien thar",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "မင်္ဂလာပါ။",
+    "pron": "Min ga la ba.",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "နေကောင်းလား",
+    "pron": "Nei kaung la?",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "နေကောင်းလား။",
+    "pron": "Nei kaon la?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Fine, thank you.",
+    "t": "နေကောင်းပါတယ်။",
+    "pron": "Ne kaon ba de",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "? ခင်ဗျားနာမည်ဘာလဲ။",
+    "pron": "Kamya ye na mee ba le?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "My name is ______.",
+    "t": "ကျွန်တော့်နာမည် _____ ပါ။",
+    "pron": "Kya nau na mee _____ ba.",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Nice to meet you.",
+    "t": "တွေ့ရတာ ဝမ်းသာပါတယ်",
+    "pron": "Twe ya da wanta ba de",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please.",
+    "t": "ကျေးဇူးပြု၍",
+    "pron": "Kyeizu pyu yue",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you.",
+    "t": "ကျေးဇူးတင်ပါတယ်။",
+    "pron": "Kyeizu tin ba de.",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "You're welcome.",
+    "t": "ရပါတယ်။",
+    "pron": "Ya ba de.",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes.",
+    "t": "ဟုတ်တယ်။",
+    "pron": "Ho de.",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No.",
+    "t": ". မဟုတ်ဘူး။",
+    "pron": "Ma ho bu.",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "ခင်ဗျာ?",
+    "pron": "Ka mya?",
+    "note": "getting attention",
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "ခွင့်လွှတ်ပါ",
+    "pron": "Kwin lu pa",
+    "note": "begging pardon",
+    "section": "Basics"
+   },
+   {
+    "en": "I'm sorry.",
+    "t": "တောင်းပန်ပါတယ်။",
+    "pron": "Tau pa par de.",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": ". သွားတော့မယ်။",
+    "pron": "Thwa dau me",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "သွားတော့မယ်။",
+    "pron": "Thwa dau me",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "I can't speak Burmese [well].",
+    "t": "[ ].",
+    "pron": "[ba ma za ga go [kaung-kaung] ma pyaw thet bu.]",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak English?",
+    "t": "?",
+    "pron": "in glei za ga go pyaw thet de la?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Is there someone here who speaks English?",
+    "t": "?",
+    "pron": "In glei za-ga pyaw thet de lu di ma shi la?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Help!",
+    "t": "!",
+    "pron": "A ku nyi lo de!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Look out!",
+    "t": "!",
+    "pron": "Ai ya! Kyi!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning.",
+    "t": "မင်္ဂလာပါ",
+    "pron": "Mingalaba",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night",
+    "t": ".",
+    "pron": "Eigh douh meh",
+    "note": "to sleep",
+    "section": "Basics"
+   },
+   {
+    "en": "I don't know.",
+    "t": ". ကျွန်တော်မသိဘူး။",
+    "pron": "Kya-nau ma thi bu",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand.",
+    "t": ". ကျွန်တော်နားမလည်ဘူး။",
+    "pron": "Kya-nau na ma ley bu",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where is the toilet?",
+    "t": "?",
+    "pron": "Ka mya yei, ein da ga be ma leh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "0",
+    "t": "၀",
+    "pron": "thoun-nya",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1",
+    "t": "၁",
+    "pron": "tit",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2",
+    "t": "၂",
+    "pron": "hni",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "3",
+    "t": "၃",
+    "pron": "thoun",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "4",
+    "t": "၄",
+    "pron": "lei",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "5",
+    "t": "၅",
+    "pron": "nga",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "6",
+    "t": "၆",
+    "pron": "kyout",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "7",
+    "t": "၇",
+    "pron": "kun hni",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "8",
+    "t": "၈",
+    "pron": "shit",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "9",
+    "t": "၉",
+    "pron": "ko",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10",
+    "t": "၁၀",
+    "pron": "se",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "11",
+    "t": "၁၁",
+    "pron": "seh-tit",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "12",
+    "t": "၁၂",
+    "pron": "seh-hnih",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "13",
+    "t": "၁၃",
+    "pron": "seh-thoun",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "14",
+    "t": "၁၄",
+    "pron": "seh-lei",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "15",
+    "t": "၁၅",
+    "pron": "seh-nga",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "16",
+    "t": "၁၆",
+    "pron": "seh-chauk",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "17",
+    "t": "၁၇",
+    "pron": "seh-kuun",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "18",
+    "t": "၁၈",
+    "pron": "seh-shit",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "19",
+    "t": "၁၉",
+    "pron": "seh-kou",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "20",
+    "t": "၂၀",
+    "pron": "hna-seh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "21",
+    "t": "၂၁",
+    "pron": "hna-seh-tit",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "22",
+    "t": "၂၂",
+    "pron": "hna-seh-hnih",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "23",
+    "t": "၂၃",
+    "pron": "hna-seh-thoun",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "30",
+    "t": "၃၀",
+    "pron": "thoun-zeh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "40",
+    "t": "၄၀",
+    "pron": "lei-zeh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "50",
+    "t": "၅၀",
+    "pron": "mgazeh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "60",
+    "t": "၆၀",
+    "pron": "chau-seh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "70",
+    "t": "၇၀",
+    "pron": "kueh-na-seh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "80",
+    "t": "၈၀",
+    "pron": "shit-seh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "90",
+    "t": "၉၀",
+    "pron": "ko-zeh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100",
+    "t": "၁၀၀",
+    "pron": "tit-ya",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "200",
+    "t": "၂၀၀",
+    "pron": "hni-ya",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "300",
+    "t": "၃၀၀",
+    "pron": "thoun-ya",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "500",
+    "t": "၅၀၀",
+    "pron": "nga-ya",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1000",
+    "t": "၁၀၀၀",
+    "pron": "tit-taon",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2000",
+    "t": "၂၀၀၀",
+    "pron": "hna-taon",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "number _____",
+    "t": "Burmese uses several measure words. As a general rule, use ku for items, and yau for persons.",
+    "pron": null,
+    "note": "train, bus, etc.",
+    "section": "Numbers"
+   },
+   {
+    "en": "now",
+    "t": "a gu (အခု)",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "later",
+    "t": "nao ma",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "before",
+    "t": "a shei",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "morning",
+    "t": "ma ne",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "afternoon",
+    "t": "nei le",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "evening",
+    "t": "nya nay",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "night",
+    "t": "nya (ည)",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "What time is it?",
+    "t": "Be ne na yee toe bi le?",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "It is nine in the morning.",
+    "t": "Ko nai toe bi.",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "Three-thirty PM.",
+    "t": "Thoun na yee kwe.",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "_____ minute",
+    "t": "min-ni (မိနစ္်)",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ hour",
+    "t": "nai yi (နာရီ)",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ day",
+    "t": "ye' or nei (နေ့)",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ week",
+    "t": "ba",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ month",
+    "t": "la (လ)",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ year",
+    "t": "hni (နှစ်)",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "today",
+    "t": "di nei",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "yesterday",
+    "t": "ma nei",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "tomorrow",
+    "t": "ma ne pyan",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "this week",
+    "t": "di ba",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "last week",
+    "t": "a yin ba",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "next week",
+    "t": "nao ba",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Sunday",
+    "t": "tha nin ga nei (တနင်္ဂနွေ)",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Monday",
+    "t": "tha nin la (တနင်္လာ)",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Tuesday",
+    "t": "in ga (အင်္ဂါ)",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Wednesday",
+    "t": "bo ta hu (ဗုဒ္ဓဟူး)",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Thursday",
+    "t": "kya tha ba dei (ကြာသပတေး)",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Friday",
+    "t": "tao kya (သောကြာ)",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Saturday",
+    "t": "sa nei (စနေ)",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "black",
+    "t": "အမည်းရောင် a me yaon",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "white",
+    "t": "အဖြူရောင် a pyu yaon",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "gray",
+    "t": "မီးခိုးရောင် mi go yaon",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "red",
+    "t": "အနီရောင် a ni yaon",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "blue",
+    "t": "အပြာရောင် a pya yaon",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "yellow",
+    "t": "အဝါရောင် a wa yaon",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "green",
+    "t": "အစိမ်းရောင် a sein yaon",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "orange",
+    "t": "လိမ္မော်ရောင် lein mau yaon",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "purple",
+    "t": "ခရမ်းရောင် ka-yan yaon",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "brown",
+    "t": "အညိုရောင် a nyo yaon",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Do you have it in another color?",
+    "t": "Di ha go nao a yaon de she la?",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

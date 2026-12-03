@@ -1,0 +1,40 @@
+{
+ "id": "sn",
+ "name": "Shona",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "sn",
+ "countries": [
+  {
+   "name": "Zimbabwe",
+   "iso2": "ZW",
+   "share": 81,
+   "cldrStatus": "official",
+   "url": "https://en.wikivoyage.org/wiki/Zimbabwe",
+   "rev": 5446212,
+   "respect": [
+    "Visitors to Zimbabwe will find Zimbabweans incredibly welcoming, friendly, and hospitable. Many will go out of their way to help you and ensure you have a good time. You can freely approach the locals for advice and you can ask them specific directions to get somewhere.",
+    "As is the case throughout Africa, respect for elders is very important and it is customary to use honorifics with people you're not well acquainted with. Try not to ignore, contradict, or publicly disagree with someone older than you or in a position of authority.",
+    "In smaller towns and villages, especially on the road, if you walk past somebody it is customary to exchange pleasantries. They may also ask you \"how are you\", or another similar variation, is usually standard. A simple hello or \"how are you?\" or \"have a nice day\" will suffice. Learning similar phrases in Shona or Ndebele will go a long way with older and more rural inhabitants as well.",
+    "Unlike many other African nations, Zimbabweans tend to be punctual and on time to events, especially for business, however, given the importance of public transportation, it's not uncommon to sometimes be a few minutes late to something. A simple apology or acknowledgement of one's tardiness is generally acceptable however, extreme lateness is considered rude and a waste of the other parties' time.",
+    "Zimbabwe is a multicultural country. Do not make assumptions based on ethnicity or peoples' appearance. Outward displays of racism, discrimination or sexism, will be met with hostility or even land you in trouble with the law. Surprised comments at the presence of white or Asian Zimbabweans will be seen as incredibly ignorant.",
+    "Zimbabwean people are generally easy going and have a live and let live attitude and will respect your privacy and personal space. That said it is important to greet and acknowledge others when entering a space.",
+    "When shaking hands or handing anything valuable to someone in more rural areas, it is polite to support the right forearm with the left hand (or vice versa), to signify the \"weight\" of the gift or honour. In practice this often means just touching the forearm, or even gesturing towards it. Outsiders are generally not expected to know local etiquette, a firm polite handshake is good enough, though attempts at such will be well appreciated",
+    "Discussions about politics are generally avoided by locals. Opinions between individuals vary significantly, and while few Zimbabweans miss the volatility of the past few decades, few will voluntarily offer their opinions publicly and visitors are advised to do the same. Most Zimbabwean people of moderate views have grown accustomed to simply avoiding the topic in polite conversation, especially as speaking out against the government could attract harassment by the police and supporters of the government."
+   ],
+   "talk": [
+    "More than any other African country, there are times when Zimbabwe can feel very British to outsiders. American visitors will find phrases like boot, bonnet and treacle particularly puzzling, but English has a long history in the country and cultivated accents remain the standard among the educated elite, be they black or white.",
+    "Indeed, despite his disdain for former British Prime Minister Tony Blair, former President Robert Mugabe spoke in a cultivated accent, had a taste for bespoke Savile Row suits and famously proclaimed that he wanted Zimbabwe \"to be a nation of gentlemen\". Zimbabweans take great pride in their literacy and view English as theirs as much as their own native language. Authors such as Shakespeare, Thomas Hardy and Austen are celebrated. A private school education from the likes of Peterhouse, Arundel or St George's College that leads to either Oxford or Cambridge (and more recently the University of Cape Town) is considered the ultimate ladder to success.",
+    "And this extends beyond language and education to the food and even the mannerisms of the middle class. Indeed, British expats will feel quite at home in Zimbabwe. “British” events such as car boot sales, village fetes, fun runs and fundraisers — not to mention football, cricket, tennis and rugby — are the norm on the weekends. Many Zimbabweans now have family in the UK and see it as a natural destination to avoid economic malaise at home and xenophobia in nearby South Africa.",
+    "Harare's leading newspapers have names like the Independent, the Standard and the Financial Gazette and have long considered themselves the intellectual heavyweights in the region especially over the South Africans, who are considered by Zimbabweans to be brash and uncouth. British visitors will find plenty of familiar place names, including Ascot, Avondale, Belgravia, Dulwich, Derwent, Groombridge, Kensington, Lewisham and Strathaven.",
+    "Few sights present as quintessentially British a scene as admiring the immaculately trimmed oval at Queens Park in Bulawayo or Harare Sports Club during a test match against one of the Big Three of India, Australia or England. With a significant number of Zimbabweans residing in the UK, increasingly into their second generation, and having notably boosted the fortunes of the country's national football team, the relationship between the two countries lives on.",
+    "Zimbabwe has 16 official languages though in practice English, Shona and Sindebele/Ndebele are by far the most spoken. English, besides being traditionally used for official business, serves as a lingua franca between Zimbabweans of different ethnicities and will be the most useful for travelling throughout the country, though any attempts to speak the local language will greatly endear you to the locals or at the very least earn you a few laughs.",
+    "Speakers of non-native languages tend to be few and far in between and are mostly Portuguese by people with roots in Mozambique, Angola or Portugal or French largely spoken by Congolese migrants in parts of Harare and Bulawayo."
+   ]
+  }
+ ],
+ "phrasebook": null,
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

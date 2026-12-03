@@ -436,7 +436,7 @@ export function freeWriteExercise(course, levelIdx, rnd = Math.random, done = nu
   const band = Math.max(1, Math.min(6, Math.round(levelIdx || 1)));
   // Authored tasks for this course at the learner's level (or the closest below) come first: they carry
   // their own requirements, words to use and a model answer.
-  const tasks = (course.writing || []).filter(w => levelIndex(w.level) <= band && levelIndex(w.level) >= band - 1);
+  const tasks = (course.writing || []).filter(w => !w.reserved && levelIndex(w.level) <= band && levelIndex(w.level) >= band - 1);   // held-back tasks belong to the exams
   const r = rnd();
   // At C2, a quarter of writing tasks are mediation tasks built on the course's own C2 reading, as in the talks:
   // review a story, comment on a poem or classical text, or answer a column by arguing the opposite case.

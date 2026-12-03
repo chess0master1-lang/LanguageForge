@@ -1,0 +1,31 @@
+{
+ "id": "kg",
+ "name": "Kikongo",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "kg",
+ "countries": [
+  {
+   "name": "Congo - Kinshasa",
+   "iso2": "CD",
+   "share": 1.5,
+   "cldrStatus": "official_regional",
+   "url": "https://en.wikivoyage.org/wiki/Democratic_Republic_of_the_Congo",
+   "rev": 5425389,
+   "respect": [
+    "As is the case in most African nations, it is customary to show respect to elders and authority figures. If a figure of authority asks you to do something, it is advisable to comply or at least show deference. Try not to do anything that would make an older person feel challenged. Don't use first names unless you've been told to do so. Use the terms Monsieur (for men) and Madame or Mademoiselle (for women) for people you don't know.",
+    "Witchcraft is a highly controversial topic in the DR Congo. Witchcraft accusations are often used to scapegoate, marginalise, or exploit vulnerable groups, such as women, children, older people, and people with disabilities.",
+    "Do not photograph people without their explicit permission; most certainly, do not take pictures of women or children without their consent. Taking photographs of women or children may cause people to (incorrectly) assume you are a rapist, a kidnapper, or someone with malicious intentions. Keep in mind that sexual crimes against women and children are depressingly common in DR Congo, and some Congolese people believe in a highly disturbing superstition that having sex with a virgin woman will cure HIV/AIDS. To prevent misunderstandings and heated arguments, always ask. Better yet, don't photograph anyone at all.",
+    "When motorcades pass, all vehicular traffic is expected to provide a clear path. Do not photograph these processions.",
+    "The national flag is raised and lowered at dawn and dusk (c. 06:00 and 18:00 daily). All traffic and pedestrians must stop for this ceremony."
+   ],
+   "talk": [
+    "French is the lingua franca of the country and nearly everyone has a basic to moderate understanding of French. In Kinshasa and much of the Western DRC, nearly everyone is fluent in French with Kinshasa being the largest French-speaking city in the world, although locals may be heard speaking Lingala amongst themselves. Much of the eastern half speaks Swahili as a regional language. The other major regional languages in the country are Kikongo and Tshiluba, and the Congo also has a wide range of smaller local languages. Like the regional languages, the local languages are mostly in the Bantu family. If you are travelling to the southwestern border near Angola you can find some Portuguese speakers."
+   ]
+  }
+ ],
+ "phrasebook": null,
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

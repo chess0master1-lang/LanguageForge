@@ -1,0 +1,3587 @@
+{
+ "id": "ru",
+ "name": "Russian",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "ru",
+ "countries": [
+  {
+   "name": "Russia",
+   "iso2": "RU",
+   "share": 99,
+   "cldrStatus": "official",
+   "url": "https://en.wikivoyage.org/wiki/Russia",
+   "rev": 5446388,
+   "respect": [
+    "Russians are generally reserved and well-mannered, and tend to be more traditional than other Europeans. This is partly due to the influence of the Russian Orthodox Church, which is a major force in Russian society.",
+    "Russians take three names, a first given name (имя), a patronymic (отчество), and a family last name (фамилия). The patronymic is the name of one's father plus an ending of -ovich, -yevich, or -yich for men, -yevna, -ovna or -ichna for women. For example, if the father's name is Пётр (Pyotr), the patronymic would be Петрович (Petrovich) for a man, and Петровна (Petrovna) for a woman. To use someone's name informally, you can refer to them using the first or (less commonly) last name, while to do so formally would require either first name + patronymic, or a title + last name. For example, the biologist Ivan Petrovich Pavlov (Иван Петрович Павлов) can be referred to informally as Ivan (if you knew him personally). To refer to him more formally — and you generally should stick to formal modes of address unless prompted otherwise — you would need to refer to him as Dr. Pavlov or Ivan Petrovich.",
+    "Family names also vary based on gender, often with an \"a\" added to the end of the male last name for the female version. For instance, the ballet dancer Anna Pavlova shares the same surname with the biologist, except her surname is spelt Pavlova.",
+    "But it gets even harder! Russians love diminutives, which are essentially nicknames or \"shortenings,\" for just about everything, including names. Most names can be shortened into three or four variants—\"cute\" nicknames usually have an insert like -en'k, -echk, -ochk, -ushk, or -yush, like Masha → Mashen'ka (Машенька) or Katya → Katyusha (Катюша). Some of the more common ones are listed in the Russian phrasebook. Generally, you should avoid addressing people with these until you know them well.",
+    "Smiling is traditionally reserved for friends and close acquaintances. Smiling at someone you don't know could get someone to think you're mocking or making fun of them. Sales assistants and public servants are normally expected to look serious and businesslike.",
+    "Russians, in general, are considered straightforward. They're quite comfortable with expressing their thoughts clearly, and they prefer to get straight to the point. Don't be put off if people deliver brief, terse answers at first – this does not mean that they are uninterested in you.",
+    "It is a social expectation to show respect to the elderly and authority figures.",
+    "Try to learn a few Russian phrases and words. Even just using the Russian equivalents of 'hello' (zdrástvuytye), 'please' (pozháluysta) and 'thank you' (spasíbo) will make a noticeable difference. See: Russian phrasebook#Basics.",
+    "Punctuality is encouraged. You don't have to arrive exactly at the right time but being too late or coming too early won't give you any points. Always warn Russians if you have no chance of coming more-or-less on time.",
+    "Despite stereotypes, public drunkenness is frowned upon in Russia.",
+    "Women are traditionally treated with chivalry. For women travellers, there is a good possibility that Russian male friends could pay their bills at restaurants, open every door in front of them, offer their hand to help them climb down that little step or help them carry anything heavier than a handbag. Male travellers should understand that Russian women will expect these subtleties.",
+    "Russians have a marvellously and intimately quiet way of speaking with one another in public. Try to follow suit.",
+    "Political discourse is incredibly sensitive; many people, especially those who are opposed to Putin and the Russian government, have been harassed and targeted for their views. The frustration with that on one hand, and people wanting to keep out of trouble or just trusting the government on the other, has affected relations between friends and family. A stranger trying to discuss the issues is hardly welcomed.",
+    "The ongoing Russo–Ukrainian war is an extremely controversial subject.",
+    "Vladimir Putin is a highly controversial figure. While his supporters praise him for restoring Russia's status as a great power, many of his critics view him a corrupt and authoritarian leader who has eroded the freedom of opinion and expression.",
+    "Many Russians believe that the state-sponsored doping scandal that led to bans on Russian athletes are at best far-fetched allegations and actually just a pretext for political pressure on Russia.",
+    "The Abkhazia conflict, the Georgian–Ossetian conflict, Russia's relations with Georgia, Russia's relations with the West, and the status of ethnic Russians in the Baltics are sensitive issues in some circles.",
+    "Russia has a long history of turbulent events. You should tread carefully when discussing the following subjects:",
+    "Russian Empire — Many Russians are proud of its achievements.",
+    "World War II — Every Russian family has relatives among the 25–30 million who died. Russians are very proud of the achievements and sacrifices of their soldiers. As in many other European countries, the display of Nazi symbols, or denial of the crimes committed by Nazi Germany (including the Holocaust) is illegal in Russia.",
+    "Soviet Union — Russians are both proud of the achievements of the Soviet era and ashamed of its failings. Mikhail Gorbachev is widely disliked due to his role in the collapse of the USSR.",
+    "The Yeltsin years — Many Russians hold Boris Yeltsin, the first president of post-Soviet Russia, responsible for diminishing Russia's position as a major world power, and the 1990s are remembered with pain and anguish.",
+    "Conflict with the North Caucasus — The Chechen wars and the Beslan school siege are still very much open wounds in the national consciousness.",
+    "There are also social issues:",
+    "Relations with Russia's ethnic minorities are a sensitive issue that is best avoided. While most ethnic Russians believe that Russia has always embraced cultural diversity and treated its ethnic minorities well, some members of ethnic minorities resent what they see as discrimination, for example in terms of disproportionate military mobilization and war casualties relative to ethnic Russians, and forced cultural assimilation policies first adopted during the time of the Tsars.",
+    "Russians generally do not take kindly to foreign criticism of their country.",
+    "Despite having been severely repressed under communism, the Russian Orthodox Church and (in some regions) Sunni Islam have become very influential in Russian politics since the fall of the Soviet Union. The Russian Orthodox Church is the state religion and adhered to by the majority of Russians, though freedom of religion is generally respected, and some Muslim areas such as Chechnya have been granted the right to implement Sharia law. Most Russians are believers and are respectful toward religion but do not very actively practise it.",
+    "Russia has a blasphemy law that harshly punishes disrespectful behavior towards religion. In 2017, the law was used to prosecute a 22-year old blogger for playing Pokémon Go in a Russian Orthodox cathedral. Irreligion is not persecuted, but be careful not to say or do anything that religious people might find offensive.",
+    "Jehovah's Witness is banned and classified as extremists in Russia.",
+    "When visiting churches, you are required to dress modestly. What this means: no flip-flops, sleeveless tops, shorts, short skirts, trainers, bright makeup, or bright clothing. Men are required to take their hats off, and women are required to cover their hair with a shawl or veil before entering a church. Additionally, it's disrespectful to take pictures, record videos, or talk loudly in churches.",
+    "When visiting mosques, do not wear any symbol of another religion. Otherwise, behave with the same restraint as outlined above.",
+    "Be very careful when visiting folk religions' shrines in ethnic minority areas. Most often, this can be encountered in Siberia and the Far East, but similar beliefs may also be shared by some of European Russia's ethnicities who syncretize Orthodox Christianity with traditional beliefs (Mari, Erzya, Moksha, Ossetians, etc.) You never know which kind of behavior would be considered there as irreverent. Even a small, seemingly unassuming grove may be seen by locals as a house of spirits. When in doubt, ask or observe locals.",
+    "If you've been invited to a Russian person's home, do not show up empty-handed. It's customary to bring your Russian hosts a gift as a form of respect, usually some kind of food or beverage, like wine - if you know they drink it.",
+    "If you plan to give your Russian host(s) flowers, only give them odd-numbered flowers; even-numbered flowers are usually brought to funerals. Avoid gifting your Russian host(s), especially a woman in a relationship, yellow flowers, as the colour is associated with infidelity in Russia. Many locals also believe that some flowers may not fit for a specific situation – for example, the red carnations are looking nice as a gift for an old lady but strange for a young one, the roses may seem too immodest if you're not familiar enough with the host(s), etc.",
+    "Do not give a baby gift until after the baby is born to a particular family. It is bad luck to do so sooner. Verbal congratulations before a person's birthday is often thought as impolite.",
+    "Always take off your shoes before entering someone's house, people don't wear shoes at home in Russia.",
+    "If you've been invited to a Russian person's home, dress modestly. However this rule may not apply to young people.",
+    "When traveling by a long distance train, it's polite to share some of your food with your fellow passengers nearby if you eat it - if it's a food that can be shared, like sweets. It is also quite common to chat with your train neighbours, but it's also usually the case for long-distance travels like travelling on Trans-Siberian Railway, not short ones like Sapsan.",
+    "Russians believe in a variety of superstitions. Here are a few superstitions to be mindful of:",
+    "Do not whistle inside someone's house; Russians believe that whistling inside someone's house will make the owner of the house poor.",
+    "Do not shake hands with someone, kiss someone, greet someone, or give someone something over a threshold; Russians believe that these actions bring bad luck.",
+    "Do not open an umbrella within a room and do not be too unlucky to break a mirror; both allegedly bring a misfortune.",
+    "By world standards, Russians are especially kind to animals. Russian literature and popular culture often portray animals as innocent, loyal, and morally uncomplicated compared with people. Soviet culture also strongly encouraged affection for nature and animals. Russians will commonly feed stray cats and dogs, rescue injured animals, and tolerate animals in apartment blocks and courtyards, with residents often providing them with an abundance of food and water. Treat all animals well in Russia (of course you really should do this worldwide); any semblance of cruelty will not be tolerated."
+   ],
+   "talk": [
+    "Russian is the main language of Russia. The language is a member of the East Slavic language family and is closely related to Ukrainian and Belarusian, but with only limited mutual intelligibility. Other Slavic languages, such as Bulgarian and Croatian, are not mutually intelligible but still share a slight similarity. Russian is considered one of the most difficult European languages for an English speaker to learn, mostly because of very complicated grammar. You will not learn the language in a short time; concentrate on learning some key \"courtesy\" phrases, and the Cyrillic alphabet (e.g. \"ресторан\" spells \"restoran\" in the Roman alphabet, which means \"restaurant\") so you have a chance to recognize street names, labels, and public signs. Familiarizing yourself with Cyrillic is immensely helpful, not only for Russia but for several other countries as well, and not very difficult.",
+    "Learning Russian can be challenging for those who don't speak a Slavic language. The script, Cyrillic, uses many letters of the Latin alphabet but assigns many of them different sounds. The language employs three grammatical genders (masculine, feminine, and neuter), six grammatical cases, and free-fall stress, all of which conspire to make it a difficult prospect for the native English speaker.",
+    "English is the most popular foreign language. Although younger, educated Russians and those working in the service industry know enough English to have a basic conversation, very little of it is spoken, even in Moscow and St. Petersburg. Some knowledge of Russian is therefore essential for the independent traveller.",
+    "Any knowledge of Russian is bound to impress the locals, regardless of fluency. This said, Russians who are able to speak English will, in some cases, offer to communicate in English, even if you try to talk to them in Russian. Don't be taken aback by this as it is not intended to discourage your efforts; Russians generally do not consider it good manners to speak to someone in a language they don't understand.",
+    "As the quality of instruction of foreign languages in normal schools isn't that well developed, those who speak English may deny that they know the language out of fear of being misunderstood or discouraged. Chances are, you may be one of the very few fluent English speakers a Russian local has ever come across.",
+    "Russia has more than 150 indigenous and ethnic minority languages and claims to support most of them. Soviet linguists documented them in the first few decades of the USSR and made sure they were given Cyrillic writing systems (except Karelian, Veps, Ingrian, Votic, and maybe a couple of others). Some were made local co-official languages. Southern parts of Russia are home to Turkic, Mongolian, and Tungusic languages; the north has Finnic and Samoyed tongues. The southwest corner has a great variety of Caucasian languages, while the northeast has a few Chukotko-Kamchatkan and Eskaleut languages. There are also two language isolates (Ket and Nivkh), and a tiny Yukaghir family of just two languages; each of these are based in Siberia. Nevertheless, most Russian citizens are able to speak Russian regardless of what their native tongue is, so learning the regional languages is not essential to communicate.",
+    "The liturgical language in Russian Orthodox church services is Church Slavonic, which differs considerably from any modern Slavic language; it is in fact more closely related to Bulgarian and Serbian than to Russian. However, the sermon will be in modern Russian."
+   ]
+  },
+  {
+   "name": "Lithuania",
+   "iso2": "LT",
+   "share": 80,
+   "cldrStatus": null,
+   "url": "https://en.wikivoyage.org/wiki/Lithuania",
+   "rev": 5436589,
+   "respect": [
+    "Vilnius is a lively cosmopolitan place, but beyond (and in its less affluent suburbs) lies a rather traditional, conservative society. Roman Catholicism is the main religion, with only a small presence of Lutherans and Orthodox.",
+    "The status of the ethnic Russian minority is generally not as sensitive as in Latvia and Estonia, as they were granted Lithuanian citizenship following independence. However, since the 2022 Russian invasion of Ukraine, symbols of Lithuanian national identity and pride are more fiercely defended."
+   ],
+   "talk": [
+    "Lithuanian is the official language. It's one of the Baltic branch of the Indo-European family - Latvian is the other. Its complex grammar makes it difficult to master, and you have to factor learning time against how long you plan to be in the country. But even for a quick trip, it's worth learning a few courtesies and basics.",
+    "English is widely spoken by the younger generation who grew up after independence, but the older generation who grew up under Soviet rule typically do not speak any English. Lithuanians who speak English are usually keen to practise it with foreigners.",
+    "Russian is commonly used as a second or third language in Lithuania, although its use is decreasing as most younger Lithuanians prefer to study English or other languages. Notwithstanding this tendency, Lithuania is home to an ethnic Russian minority who speak Russian as their first language. In general, older generations are more fluent in Russian than younger generations, but the younger generation that was educated after independence is more likely to speak English than Russian. Younger ethnic Russians who were educated after independence generally speak Lithuanian as a second language. Older ethnic Russians who were educated during the Soviet era, on the other hand, usually do not speak any Lithuanian.",
+    "You might also hear Polish, German or other languages, but they're more likely to be tourists than linguistic minorities here."
+   ]
+  },
+  {
+   "name": "Kazakhstan",
+   "iso2": "KZ",
+   "share": 72,
+   "cldrStatus": "official",
+   "url": "https://en.wikivoyage.org/wiki/Kazakhstan",
+   "rev": 5427681,
+   "respect": [
+    "Kazakh people have more pride than most Westerners would expect. Therefore, insulting or negative comments about Kazakhstan or local Kazakh people will often result in arguments and possible threats of physical violence. It is not recommended to get into an argument with locals, as Kazakhstan is a nation where physical power is part of the local culture, and can occasionally lead to a fatal last argument. Likewise, Kazakhstan is also a Muslim country, so it is best to not insult or make jokes about religion.",
+    "Do not associate the country with Borat. Kazakhs believe the films misrepresents and defames the country, and are quite tired of hearing Borat jokes and comments. That aside, the catchphrase \"Very nice\" was used in its tourism promotion campaign."
+   ],
+   "talk": [
+    "Kazakh and Russian are the two official languages of Kazakhstan. Of the two, Russian is the more useful language.",
+    "Kazakh is a Turkic language and shares a high degree of mutual intelligibility with Kyrgyz.",
+    "Kazakhs are very proud of their native language; demonstrating interest in or speaking a few words of Kazakh will be met with jovial, delighted reactions!",
+    "Many people under age 25 will know some English, as will many customs officials and airport staff.",
+    "It is difficult to get around the country without some Russian or Kazakh language skills; though, within the more modernized cities, it is easier. Have your place of residence written on a card and get a taxi if you get lost (you might be somewhat overcharged by the taxi, but it is better than being lost)."
+   ]
+  },
+  {
+   "name": "Belarus",
+   "iso2": "BY",
+   "share": 71,
+   "cldrStatus": "official",
+   "url": "https://en.wikivoyage.org/wiki/Belarus",
+   "rev": 5440138,
+   "respect": [
+    "Belarusians tend to be more traditional than Western Europeans.",
+    "Although Belarus has a close historical and cultural relationship with Russia, Belarusians are not Russians; they're a distinct ethnic group. Similarly, the Belarusian language is not a dialect of Russian.",
+    "Women are traditionally treated with chivalry. Female travellers should not be surprised or alarmed if their Belarusian male friends take the initiative to settle bills in a restaurant, open doors for them, or assist them with carrying objects. Male travellers should understand that Belarusian women will anticipate these subtleties.",
+    "Belarusians have a remarkable and intimately calm manner of communicating in public. It is advisable to try to follow their lead so as not to stick out like a sore thumb.",
+    "As in many countries of the former Soviet Union, a smile is intended only for friends and close relatives. This may make foreigners think that Belarusians are cold and unfriendly, but it should be understood that smiling at someone with whom you are not close is considered insincere behavior; It may make someone think that you are ridiculing or mocking them, or something is wrong with their appearance.",
+    "Belarusians, as a rule, are reserved and take time to gradually open up to people. Don't be alarmed if at first people give short, concise answers. This does not mean a lack of interest, and gradually gaining the trust and friendly relations of Belarusians, they will gradually warm up to you.",
+    "Refrain from making harsh remarks about the political situation in Belarus or Lukashenko (the president of Belarus). These topics are highly inappropriate for discussion, and numerous Belarusians feel uneasy discussing them.",
+    "Since tourists are quite rare in Belarus, you can arouse curiosity, especially if you are of African, Latin American or Asian origin. This does not indicate hostility.",
+    "When it comes to the Second World War, great caution is required. This conflict was a great tragedy for the Soviets and especially for Belarusians, and every family has at least one relative among the 25–30 million people who died as a result of the conflict. Therefore, you should always show respect when approaching this topic. Belarusians consider themselves the most affected people after the Jews by the Second World War.",
+    "If you are from a Western country, be careful about displaying the official Belarusian flag in front of your Belarusian friends back home. Most of the Belarusian diaspora in the West reject the official national flag and consider it to be a symbol of Russian domination, hence making it extremely offensive. Instead, overseas Belarusians usually use the old national flag to symbolise Belarus. On the other hand, the old national flag is controversial to supporters of the government, as it was also used by Belarusian Nazi collaborators during World War II."
+   ],
+   "talk": [
+    "Belarusian and Russian are the two official languages, but Russian is more widely spoken. Although a majority of Belarusians (54% in 2019) consider Belarusian their native language, only 26% normally speak it at home. You will not hear much Belarusian in the street, except in rural villages. In rural areas, pure Belarusian tends to be spoken by the elderly, while younger people typically speak a mixture of Russian and Belarusian known as Trasianka (трасянка).",
+    "Belarusian is most similar to Ukrainian, and more distantly related to Russian; all three languages make up the East Slavic language family, though Belarusian and Ukrainian also exhibit substantial influences from Polish that are not found in Russian. Ukrainian speakers will be able to understand Belarusian for the most part, while Russian speakers would generally be able to understand about half of a Belarusian conversation. Polish speakers may be able to puzzle out some basic expressions when spoken slowly, though having a conversation would be close to impossible.",
+    "German was taught in school. Many people will know a few German words. Polish is spoken in the western parts, especially around Grodno, but most local Poles use their own dialect with Belarusian as the base and with only some Polish words and sounds.",
+    "Although English is widely taught throughout the country, very little of it is spoken, even in the capital city – you will require a good knowledge of Russian or Belarusian. Place names can be confusing for English speakers, as they can be Romanized either from their Russian or Belarusian names, with seemingly no consistency. For instance, you will see both \"Grodno\" (the Russian name) and \"Hrodna\" (the Belarusian name) referring to the same town.",
+    "Road signs can be in either Belarusian or Russian, with Belarusian signs more common."
+   ]
+  },
+  {
+   "name": "Armenia",
+   "iso2": "AM",
+   "share": 65,
+   "cldrStatus": null,
+   "url": "https://en.wikivoyage.org/wiki/Armenia",
+   "rev": 5436077,
+   "respect": [
+    "Armenians are like any other Europeans in their manners and lifestyle, though very much on the traditional end of the spectrum. In contrast to Western Europe, Armenia remains deeply religious, and women occupy a place in society that Western Europe has not seen for a number of generations.",
+    "Women are traditionally treated with chivalry. Female travellers should not be surprised or alarmed if their male Armenian friends take the initiative to pay the bills at a restaurant, give up their seat on public transportation for them, open every door in front of them, and/or help them carry items or objects. Male travellers should understand that these nuances will be expected by Armenian women, even if they're not in a romantic relationship with one. The \"ladies first\" rule is considered important.",
+    "Many Armenians believe that Russian rule saved Armenia from complete Turkish extermination, and many Armenians are Russophiles. Almost every Armenian has relatives in Russia, Russians as individuals are very well received, and Russian continues to be widely spoken as a second language (although Armenians still may not necessarily support the Russian government unconditionally, so it might be a good idea to avoid talking about them unless you know the person you are talking to well enough). Similarly, Armenians are generally grateful to the Arabs and Persians for protecting many of their kinsmen from the Turks during the Armenian Genocide.",
+    "Staring is quite common in Armenia; People, both old and young, are likely to stare at you simply for being a foreigner, though this doesn't happen as much in Yerevan as it does in other cities/towns and in out-of-the-way places. Do not be surprised if such curiosity doesn't extend beyond a stare. Staring does not indicate hostility; it indicates curiosity.",
+    "The Armenian Apostolic Church, part of the Oriental Orthodox communion, is the state religion and adhered to by about 95% of the population, though freedom of religion is generally respected. When visiting churches, you are expected to dress modestly (i.e. no shorts, miniskirts, sleeveless shirts/tops), men are required to remove their hats, while women are required to cover hair with a shawl or veil. Since entrance is free, lighting a candle can be a nice, but completely optional gesture.",
+    "Direct personal questions (based on your personal life, salary, education, and lifestyle) are commonly asked. To Armenians, it's not considered impolite, there is just no societal stigma in sharing what some cultures consider personal information.",
+    "Respect for elders is important in Armenia. It's common for Armenian parents to be intimately involved in the life choices of their children, and on buses and trains, you are expected to give up your seat to someone much older than you. Do not say or do anything that would make an older person or an authority figure feel challenged.",
+    "In Armenia, family nearly without exception takes priority over everything else. Do not be surprised if Armenians attend to family matters and end up coming late to something.",
+    "When conversing with Armenians, it is customary to engage in \"small-talk\" before getting straight into something, i.e. asking about how they are feeling, their family, and the like. Immediately diving into something may be seen as impolite.",
+    "It is not rude to discuss Armenian history, Armenian politics, and Armenian culture. As a matter of fact, they are popular conversation topics and Armenians love to talk about them!",
+    "If you've been invited to an Armenian home, do not show up empty-handed. Bring your hosts a small gift as a form of respect. Simple gifts such as chocolates and flowers will suffice. Very expensive gifts are absolutely unnecessary and are not an expectation.",
+    "If you've been invited over for a meal, your hosts will encourage you to take second helpings ad infinitum. Try not to outright refuse something being offered to you as it can get your host(s) to think that you do not appreciate their hospitality. Leaving a little on your plate can be a signal that you're done.",
+    "If you are staying over at an Armenian person's home, make an attempt to socialise with your hosts - even a few small exchanges with all the generations; in Armenia, the home is a place where people are expected to co-exist with one another. Being aloof or spending too much time alone is considered rude.",
+    "It's common for Armenians to turn up to a place unannounced. When this happens, stop what you are doing and attend to your guests. Similarly, you can show up to a friend's house at any point in time. It's completely normal, though it's become less common with the universal spread of mobile phones.",
+    "Given Armenia's long history of enduring turbulent, painful events, you should tread upon the following topics lightly:",
+    "Armenian Genocide — every Armenian person around the world has a relative among the millions who were murdered by the Ottoman Turks. The event is remembered with great pain and is still an open wound in the national consciousness.",
+    "Avoid praising, mentioning, or talking about Turkey. Many Armenians express feelings of bitterness and hatred towards Turkey, mainly because Turkey continues to deny the role it played in Armenian Genocide. Some even extend such feelings towards Turkish people. Calling someone a \"Turk\" is often used as an insult in Armenia.",
+    "The Nagorno-Karabakh conflict — Armenians generally have strong views about it, and some may react acidly if you insist that Nagorno-Karabakh belongs to Azerbaijan. Bringing up the Khojaly massacre is sure to ignite a fierce, passionate, heated discussion."
+   ],
+   "talk": [
+    "Armenian is the official language of Armenia.",
+    "Armenian forms its own branch within the Indo-European language family and it has its own alphabet, in use since 405 A.D., with an extensive set of letters (approximately 38). It is widely regarded as a very difficult language to learn.",
+    "Russian is widely spoken as a second language in Armenia. It is taught in all schools as a compulsory subject.",
+    "English is gradually gaining popularity, especially among the younger generation. Outside Yerevan, English is not that widely spoken. English is usually a third language, rarely a second language, for those who have studied it.",
+    "French is studied in Armenian schools and the country has the largest French-speaking university in a non-French speaking country. You're likely to find a French speaker in Yerevan."
+   ]
+  },
+  {
+   "name": "Estonia",
+   "iso2": "EE",
+   "share": 56,
+   "cldrStatus": null,
+   "url": "https://en.wikivoyage.org/wiki/Estonia",
+   "rev": 5438977,
+   "respect": [
+    "Estonians can be mistaken as somewhat unwelcoming at first. This is just a matter of culture; Estonians generally do not open up to people they don't know that well.",
+    "As in most places around the former USSR, smiling is traditionally reserved for friends; smile at a stranger and they will either think you're making fun of them and/or there's something wrong with their clothes or hairdo. Furthermore, an automatic Western smile is often regarded as insincere.",
+    "Estonians tend to keep their physical distance. If there is a \"long time - no see\" situation, then a hug may be suitable. Standing too close to someone can make someone feel uncomfortable.",
+    "A decent, quiet conversation is the Estonian way of doing business; a loud conversation is not. Don't be surprised if an Estonian takes time to formulate a response to whatever you've said; Estonians prefer to think before they act and they expect you to do the same.",
+    "Be genuine and authentic; accountability and responsibility are pillars of Estonian culture. Don't say \"next time\" if you know there isn't going to be a \"next time\".",
+    "Estonians tend to value their privacy and personal space, and they may not be as forthcoming or interested in discussing personal matters with strangers or acquaintances. This can sometimes be perceived as cold or distant, but it is simply a reflection of the cultural emphasis on privacy and personal boundaries.",
+    "Like Lithuania and Latvia, Estonians are usually very proud of their nation and their country, and nationalism forms an important part of the country's identity.",
+    "After decades of Soviet domination, there is still some resentment and distrust towards Russia and Russian people, especially in the wake of the Russian war on Ukraine in the 2020s. The Soviet occupation of Estonia from 1940 to 1991 and the subsequent domination of Russian language and culture have left lasting scars on the country's national identity and cultural heritage. Even if you're the most ardent Russophile in the world, avoid being overly enthusiastic about Russia as it can very quickly arouse some strong emotions. Many Estonians feel that Russia has not done enough to acknowledge the harm that was done to Estonia and its people during Soviet rule.",
+    "The legal status of ethnic Russians in Estonia is a sensitive issue. Most ethnic Russians in Estonia are stateless permanent residents, and the Estonian government requires them to pass a test in the Estonian language to be eligible for citizenship. While many ethnic Russians regard this as discriminatory, the ethnic Estonian majority regards them as illegal immigrants who moved to Estonia under Soviet occupation, and insists that the Estonian government is being exceedingly generous in allowing them to even remain in Estonia in the first place.",
+    "Although typically regarded by foreigners as a Baltic country, a large percentage (50–60%) of Estonians view their country as a Nordic country due to their close cultural and linguistic ties with Finland.",
+    "As a small nation, its souvenir shops are often filled with characteristic items from neighbouring countries, for example with Russian matryoshka (nesting) dolls or Baltic amber. While both of them are popular among tourists, it is worthwhile to understand that neither of them have any historical or cultural connection with Estonia."
+   ],
+   "talk": [
+    "The official language is Estonian. Unlike most other European languages, Estonian is part of the Finno-Ugric language family, which includes languages such as Finnish and Hungarian. Estonian is unrelated to almost every language between Iceland and India, making it a challenging language to master.",
+    "In southern Estonia, some also speak the south Estonian language, which has four dialects: Võro, Seto, Tartu, and Mulgi. While these are commonly described as dialects of Estonian, they differ from standard Estonian to the point that most Estonian speakers have trouble understanding them. Linguists generally believe that standard Estonian is actually more closely related to Finnish than it is to south Estonian. While all south Estonian varieties are considered endangered, Võro has support from activists and the Võro Institute.",
+    "English is widely spoken and understood among the younger generation who were schooled after 1990. Older generations, however, typically do not speak any English.",
+    "Russian is spoken by a significant portion of the population (about 30%) in Estonia, and is the native language of the ethnic Russian minority. During the Soviet era, Russian was compulsory in schools, which means that many older people are able to speak it to one degree or another. Certain neighborhoods of Tallinn and towns near the Russian border, such as Narva and Kohtla-Järve in Ida-Virumaa, have ethnic Russian majorities, where Russian is commonly spoken. Over 95% of the population of Narva are native Russian speakers, and over 85% are ethnic Russians, so if you are heading towards Narva, it would be advisable to have some basics of the Russian language; English proficiency is significantly lower in Narva.",
+    "Given the difficult, complex relationship between Russia and Estonia, some ethnic Estonians may find it offensive if you try to talk to them in Russian, as it may be seen as an attempt to undermine their national identity and culture. Conversely, most older ethnic Russians who grew up under Soviet rule do not speak Estonian at all, though younger ethnic Russians who were educated after independence usually speak Estonian as a second language.",
+    "Finnish is spoken quite well by many people in Tallinn and major tourist spots, thanks to heavy tourism, and to TV broadcasts across the gulf until the early 2000s. Finnish proficiency is on a decline as it has lost its role as a rare link to the West, and Finnish TV is not available any more. The languages are still close to mutual intelligibility.",
+    "German was once a popular language to learn at school in Estonia, and 10–25% of the population speak some. However, German language education is declining. Though still rather uncommon, French and Spanish have gained popularity in the 2010s, especially among Tallinn's upper class."
+   ]
+  },
+  {
+   "name": "Ukraine",
+   "iso2": "UA",
+   "share": 46,
+   "cldrStatus": "de_facto_official",
+   "url": "https://en.wikivoyage.org/wiki/Ukraine",
+   "rev": 5445287,
+   "respect": [
+    "Although Ukraine has a close historical and cultural relationship with Russia, Ukrainians are not Russians; they're a separate ethnic group and would be deeply offended if you say otherwise. Even ethnic minorities (e.g. Russians, Hungarians, Romanians) within Ukraine usually identify as Ukrainian.",
+    "Do not say that the Ukrainian language is a dialect of Russian. Not only is this incorrect, but it will also upset those around you.",
+    "Do not call the country \"the Ukraine\"; Ukrainians consider the term incredibly disrespectful.",
+    "Women are traditionally treated with chivalry. Female travellers should not be surprised or alarmed if their male Ukrainian friends take the initiative to pay the bills at a restaurant, open every door in front of them, or help them carry their things. Male travellers should understand that these nuances will be expected by Ukrainian women, even if you're not in a romantic relationship.",
+    "Ukraine is by no means a conservative country with respect to clothing or behavior. However, stances on homosexuality range from conservative to outright hostile.",
+    "Ukrainians are generally reserved and take time to gradually open up to people. Don't be put off if people deliver brief, terse answers at first — this does not mean that people are uninterested in you.",
+    "Given Ukraine's long history of enduring turbulent, painful events, you should tread upon the following topics lightly. Also mind that some Ukrainians do consider the Soviet period as a time of economic and political stability.",
+    "Holodomor (a 1930s famine caused by Soviet policies) — most Ukrainian families have relatives among the millions who starved to death. The event is regarded by Ukrainians as a genocide and is still an open wound in Ukraine's national consciousness. Denying the Holodomor is illegal in Ukraine, but it doesn't carry any legal penalties.",
+    "Referring to World War II as the \"Great Patriotic War\", as it is referred to in Russia, is illegal in Ukraine.",
+    "Although Stepan Bandera and the OUN are denounced in Russia and Poland for being Nazi collaborators who committed genocides of ethnic minorities during World War II, they are venerated by some Ukrainians as national heroes for their role in fighting for Ukrainian independence and resisting Soviet rule. You will often see monuments to him. On 28 April every year, marches are held in Ukrainian cities to commemorate the 14th Waffen Grenadier Division of the SS, also known as the First Ukrainian Division. Despite the controversy of it having fought for the Nazis, its role in fighting for Ukrainian independence from the Soviet Union is generally seen as far more important.",
+    "Amongst Crimean Tatar neighbourhoods or communities in Crimea, Kherson oblast, or in major Ukrainian cities, it is not a good idea to make any mentions to Soviet rule or Stalin; many Crimean Tatar families were broken up, deported to Central Asia, or murdered during Stalin's deportations of the Crimean Tatars and this remains a very sensitive issue for Crimean Tatars and their communities, and one that is highly emotional.",
+    "Anti-Russian sentiments are common and widespread. The full-scale invasion of Ukraine further buttressed negative sentiments towards Russia and Russian people.",
+    "Russian is often regarded as the \"language of the aggressor\" in Ukraine and some universities have completely banned the use of it. Be mindful of speaking it in public. If you speak both English and Russian but not Ukrainian, it will be appreciated to start in the former even if you settle on Russian afterwards.",
+    "Do not refer to Ukrainian towns and places by their Russian names; this may be regarded as intentionally offensive.",
+    "Be sensitive to the country's situation. Offer sympathy and support when the opportunity arises; Ukrainians will appreciate it.",
+    "Historiographical disputes between Russia and Ukraine are a sensitive issue, and Ukrainians often accuse Russians of appropriating their history. The Ukrainian view is that Kyivan Rus is part of Ukrainian history, and Russia has no right to claim it as part of theirs. See Russian Empire#The Rurikids for more information.",
+    "Even moderate russophilia, such as expressing admiration for Russian literature or painting, can be met with hostility. Many Ukrainians consider Russian culture to be inherently imperialist. Likewise, avoid noting similarities between Ukrainian and Russian language and culture."
+   ],
+   "talk": [
+    "As a consequence of the political development and the war, the status of Russian has changed dramatically since 2013. This also affects other languages: often place names in them were derived from the Russian ones, while parallel names derived from the Ukrainian ones are seeing much more usage since 2022 (e.g. Kiev → Kyiv). When talking to Ukrainians, be sure to use the Ukrainian and not Russian forms of the names, as using the Russian names may be taken to mean that you support the Russian invasion.",
+    "Ukrainian is the official language of the country and is the native language of 90% of Ukraine's population. It is an East Slavic language that is most similar to Belarusian, and more distantly related to Russian. If you speak Belarusian, you will be able to understand Ukrainian for the most part, while Russian speakers would generally be able to understand about half of what is being said in Ukrainian. Speakers of Polish may also be able to puzzle out some basic expressions in Ukrainian when spoken slowly, but having a conversation will be close to impossible. Ukrainian is most commonly used in Western Ukraine and rural areas of Central Ukraine. You may notice that the language differs from region to region:",
+    "In Lviv, a special dialect of the language is spoken, with strong influences from Polish and German.",
+    "In Central Ukraine, transitional dialects mixing features of Ukrainian and Russian, (generically referred to as surzhyk, i.e. the \"mix [of languages]\") are commonly used.",
+    "Since 2019, all printed publications and the media have by law been required to be in Ukrainian. Post-Soviet generations are also more fluent in Ukrainian as since Euromaidan it has increasingly replaced Russian as the language of instruction in educational institutions.",
+    "Russian, despite not being an official language of Soviet Union until 1990, was spoken by a large majority in Eastern and Southern Ukraine as their first language, and by the many Ukrainians across Ukraine as a second language. The language is rarely used in Western Ukraine and is not the first language of choice in rural areas in Central Ukraine, but in central Ukrainian cities, such as the capital Kyiv, it is more common in urban life. The Russian language in Ukraine dominated the education system, the government, pop culture and urban society during Soviet times, and for many years Russian was viewed in a much higher status than Ukrainian. However, this has changed in 2014–2022 because of the war with Russia. Although virtually all Ukrainians have a good understanding of Russian, they may respond to a visitor speaking Russian in Ukrainian and vice versa. This mixing of Russian and Ukrainian (known as \"surzhyk\") is a common practice.",
+    "Crimean Tatar, a Turkic language spoken by Crimean Tatars as well as by some ethnic Russians and Ukrainians in southern Ukraine (especially in either Crimea or in Kherson oblast) is also spoken, and has special status as an \"indigenous language\" in Ukraine, and as an official language in Crimea. The language is also spoken in Crimean Tatar neighbourhoods and districts in major Ukrainian cities throughout Ukraine, though is usually confined to those areas. Given the close intelligibility between Crimean Tatar and Turkish, a Turkish speaker is very likely to make themselves understood in areas where the language is spoken.",
+    "Large minority languages include Romanian, Polish, and Hungarian, spoken by ethnic minorities in various pockets of Western Ukraine. You're unlikely to find speakers of those languages elsewhere. German was the main foreign language taught during the Soviet era, so some older people, particularly the well-educated upper class, may know some basic German.",
+    "English is the most widely taught foreign language, although very little of it is spoken and used throughout the country. The younger generation and those working in the tourist industry are likely to be more proficient in the language, and establishments in cities with large international visitors like Kyiv and Lviv also provide some services or restaurant menus in English. Most people there will be able to have a basic conversation in English.",
+    "Language is a sensitive issue in Ukraine with new twists introduced by the full-scale Russian invasion in 2022. Post-Soviet generations very often understand Russian but increasingly prefer to speak Ukrainian, while older generations may have Ukrainian as their native language but prefer to speak Russian as it was the language they were educated in.",
+    "If you are travelling to Ukraine, learn either basic Ukrainian or basic Russian beforehand (know your phrasebook well) and/or have some means of access to a bilingual speaker — a mobile/cell number (almost everyone has a mobile phone) can be a godsend. Virtually nobody in any official position (train stations, police, bus drivers, information desks, etc.) will be able to speak any language other than Ukrainian and Russian.",
+    "Ukraine abolished the use of Church Slavonic in 2019; church services are conducted in Ukrainian."
+   ]
+  },
+  {
+   "name": "Svalbard & Jan Mayen",
+   "iso2": "SJ",
+   "share": 41,
+   "cldrStatus": null,
+   "url": null,
+   "rev": null,
+   "respect": [],
+   "talk": []
+  },
+  {
+   "name": "Latvia",
+   "iso2": "LV",
+   "share": 38,
+   "cldrStatus": null,
+   "url": "https://en.wikivoyage.org/wiki/Latvia",
+   "rev": 5445149,
+   "respect": [
+    "Latvians in general are fairly reserved and generally respect others' personal space, for example, Latvians do not usually greet strangers unless introduced by someone.",
+    "As with many countries in Europe, inquiring about someone's salary or talking about your own is uncommon and not recommended. Similarly, personal, political, or religious convictions are no-go areas until you're better acquainted with someone.",
+    "Littering is considered bad manners and is against the law. Offenders may be fined.",
+    "It is considered polite in Latvian culture to hold a door open for someone, let others board a bus or a train first etc. This applies to men letting women go first in particular.",
+    "The swastika symbol (Latvian: ugunskrusts or pērkonkrusts, \"fire cross\" or \"thunder cross\") is a common ornament in embroideries in Latvian folk costumes and contemporary souvenirs and was considered a pagan religious symbol for centuries. It is supposed to bring luck, energy and fire. There is no connection of this symbol to Nazi Germany, and any attempts to hint at one will be considered offensive.",
+    "You should be careful when talking to Latvians about politics and history, especially about the Soviet Union. As Latvia became a Soviet republic after World War II, many Latvians, especially of the older generations, have strong opinions about the topic. There is an annual ceremony in March commemorating the veterans of the Latvian Legion; while it fought as part of the German Waffen-SS (its Latvian members having mostly been drafted by the occupiers), its role in fighting the Soviet occupation is generally seen as more important.",
+    "The legal status of ethnic Russians in Latvia is also a sensitive issue, as a lot of them are stateless permanent residents, and the Latvian government requires them to pass a Latvian language test to be eligible for citizenship. Many ethnic Russians regard this as discriminatory, while fair amount of ethnic Latvians regard them as illegal immigrants who moved to Latvia under Soviet occupation, and insist that the government is being exceedingly generous in even allowing them to remain in Latvia in the first place.",
+    "Many ethnic Russians, especially older generations, get their news from state-controlled Russian media. This means they to a large extent share the sensitive issues that prevail in Russia."
+   ],
+   "talk": [
+    "The Russian-speaking minority is quite protective of their language and culture, and often complains that the Latvian government is intentionally forcing a completely foreign culture upon them. The government denies these claims and some Latvian politicians argue that Russia encourages such sentiments.",
+    "Some ethnic Latvians may find it offensive to be addressed in Russian due to its association with the Soviet Union.",
+    "Given this difficult situation, you may face bad attitudes from some people for using the wrong language. If this ever happens, mention that you're not from Latvia; locals' attitudes will improve immediately.",
+    "Latvian (latviešu valoda) is the only official language in Latvia. Natively spoken by around 1.5 million people in Latvia and abroad (Ireland, United Kingdom, Canada, USA, Russia, Brazil and Australia), it belongs to the Baltic language group of Indo-European languages. It is related to Lithuanian but is different enough to be hard to grasp even for native Lithuanian speakers. Latgalian (latgalīšu volūda), spoken by roughly 10%, is closely related, officially regarded as a variant of Latvian, with equal legal status but still marginalized and not used in state institutions. The third language with official status is Livonian (līvõ kēļ), which became extinct in 2013 with the death of the last native speaker. There are about 40 reported speakers and 210 having reported some knowledge of the language.",
+    "Latvian uses the Latin script, expanded with diacritics; there are 33 letters in the alphabet, which is mostly phonetic, making pronunciation of Latvian generally easy to learn. The stress is almost always placed at the start of the word – on the first syllable. However, there are various complicated rules for some letters such as e and o, and there may be different words that are spelled the same, with meaning changed with pronunciation. Some words are borrowed from other languages and are fairly easy to comprehend (such as restorāns), but others have different roots. The language has complex grammar rules and is considered to be among the more difficult languages to learn.",
+    "Should you decide to learn some Latvian to communicate with the locals, you should be prepared that some of the locals will only answer you in Russian, if they will answer you at all. This behaviour is not necessarily malicious, but could be because the person is much more proficient in the Russian language than in the Latvian language. If you also speak Russian, the choice is easy; otherwise, speak English - insisting on speaking Latvian will for certain create an awkward situation. People working in public services are required by law to speak Latvian.",
+    "Latvia is home to a large Slavic (Russian/Ukrainian/Belarusian/Polish) minority. The younger generation of these people typically speak Russian as their native language and Latvian as their second language, though older people who grew up under Soviet rule usually do not speak any Latvian. In some pockets of Latvia, Russian is more commonly spoken than Latvian. Apart from being the native language of a minority group, Russian is widely spoken at large as a second language, but its use is gradually declining. Generally speaking, the older generation of Latvians is more likely to be proficient in Russian, as Russian was compulsory during the Soviet period. There is a very good chance of finding Russian literature of any age in their original language in Latvia.",
+    "When the country gained independence, the study of Russian in schools was replaced with English as a second language, meaning that younger Latvians are more likely to speak the latter. English is widely spoken by the younger generation that grew up after independence, but the generations that grew up under Soviet rule typically do not speak any English.",
+    "Just like in the rest of the Baltics, German is a popular foreign language. Although it's not as common as English, those working in tourism know enough of the language to get by."
+   ]
+  },
+  {
+   "name": "Kyrgyzstan",
+   "iso2": "KG",
+   "share": 36,
+   "cldrStatus": "official",
+   "url": "https://en.wikivoyage.org/wiki/Kyrgyzstan",
+   "rev": 5430280,
+   "respect": [
+    "Western norms of respect are standard. Though nominally a Muslim country the Kyrgyz people are highly westernized. No special dress codes are in effect. Although standards of dress in Bishkek are Western and often revealing, in the south of the country women should dress more conservatively or risk attracting unwanted male attention. Evenings can be charged as alcohol intoxication can be quite prevalent at this time. Proceed with caution."
+   ],
+   "talk": [
+    "The official languages of Kyrgyzstan are Russian and Kyrgyz, which is closely related to Uzbek, Kazakh, and Turkish. Kyrgyz is more common in rural areas whereas Russian is the urban language of choice, and it's not uncommon to meet ethnic Kyrgyz people in Bishkek who cannot speak Kyrgyz. English, while becoming more popular, is still rarely spoken, so in order to effectively communicate one must at the very least learn a few basic words (yes, no, please, thank you, etc.) in Russian or Kyrgyz, depending on the location. If you are lost completely, try to ask young people, especially students.",
+    "Like most of the rest of the former Soviet Union, Kyrgyzstan uses the Cyrillic alphabet, which can present a problem for Western travellers. However, the characters are not too hard to learn and once that is done you'll find that many of the words are familiar. For example, \"ресторан\" transliterated into the Latin alphabet is \"restoran,\" which means \"restaurant.\" But be careful as Cyrillic is used for Kyrgyz as well as Russian.",
+    "One interesting minority language is Dungan. A Chinese dialect influenced by Turkic languages and Russian, it is spoken by the descendants of Muslim Chinese (Hui) rebels who fled from the Qing China to the Russian Empire in the late 1870s, after the defeat of the Muslim rebellion. Kyrgyzstan's Dungans live in a few villages, and are also active in commerce and restaurant business throughout the country. The Dungan language has an official writing system based on the Cyrillic alphabet (instead of using Chinese characters), but, in practice, is written fairly rarely."
+   ]
+  },
+  {
+   "name": "Bulgaria",
+   "iso2": "BG",
+   "share": 23,
+   "cldrStatus": null,
+   "url": "https://en.wikivoyage.org/wiki/Bulgaria",
+   "rev": 5427016,
+   "respect": [
+    "Bulgarians are incredibly friendly and very interested in talking to foreigners. Bulgarians tend to be far more open than some other Eastern Europeans and engaging in dialogue with these people is much advised and worthwhile.",
+    "In smaller towns, especially in the Rhodopes, people may invite you for lunch, dinner or even to sleep over. It is a pleasant gesture to give someone a \"dobar den\" when walking past a quiet stall or past a person. \"Kak ste\" (how's it going) will usually suffice for the younger generation. However, Bulgarians don't really do chit chat, so trying to make conversation with someone at a till in a shop will probably result in odd looks (either from not understanding or not wanting to engage) or they will just ignore you.",
+    "Do not refer to the Bulgarian alphabet as the \"Russian alphabet\". Bulgarian was the first language to adopt the Cyrillic alphabet, which would later be adopted by other Slavic languages like Russian and Serbian, and Bulgarians are fiercely proud of this fact.",
+    "Most Bulgarians do not feel anger or resentment towards Russians, unlike people from most other former Eastern Bloc countries, and generally have a more positive view of them than most other Europeans. Indeed, Bulgarians are largely grateful to the Russian Empire for liberating them from Ottoman rule, and you will often see Russian flags being waved at Liberation Day parades.",
+    "Resentment towards Turkey is common. There is a popular misunderstanding that Islam is Turkey and Turkey is Islam, so many Bulgarians also have prejudices towards Muslims in general. There is discrimination against Turks and Roma people, but it's mostly because of certain nationalist groups that are not much different than hate groups in central and western Europe.",
+    "Many feel that Macedonia belongs to Bulgaria. Unless you know the subject and the people you are talking to, just asking questions without judgment is the best option, and do not discuss at all with those more likely to take offence such as nationalists and skinheads.",
+    "Bulgaria is a conservative country, so LGBTQ+ individuals may need to be discreet as assaults sometimes occur.",
+    "The meaning of nodding or shaking your head is the reverse of most countries: nodding means 'No' and shaking your head means 'Yes'."
+   ],
+   "talk": [
+    "The official language of the country is Bulgarian, a Slavic language that is written using its own variant of the Cyrillic script. The language is mutually intelligible with Macedonian, which is considered a dialect of Bulgarian by many Bulgarians. Among the other Slavic languages, the next closest related is Serbo-Croatian, while Russian is even more distant.",
+    "Turkish is the native language of the Turkish minority and the country's second most widely spoken language. You're likely to encounter Turkish speakers in Northeastern Bulgaria (around Razgrad and Isperih) and in the Rhodope Mountains in the South (around Kardzhali).",
+    "The most popular foreign language among the younger generations is English, though language competence can vary greatly. Unsurprisingly, you are more likely to find English speakers in tourist areas and the largest cities.",
+    "Older Bulgarians (50+) who speak a foreign language are more likely to speak Russian, as it was the most commonly taught foreign language during the communist years. Relatively few people have maintained a level good enough to keep a conversation, though. You can also find communities of Russian expats and Russian-speaking Ukrainian refugees, mostly around the sea coast.",
+    "In churches, the liturgical language is Church Slavonic which differs considerably from modern Slavic languages.",
+    "It is also important to remember that Bulgarians shake their head for Yes and nod for No! Ask for verbal confirmation if you are confused by an answer."
+   ]
+  },
+  {
+   "name": "Poland",
+   "iso2": "PL",
+   "share": 18,
+   "cldrStatus": null,
+   "url": "https://en.wikivoyage.org/wiki/Poland",
+   "rev": 5437823,
+   "respect": [
+    "Poles are generally old-fashioned about gender etiquette. It is customary to hold doors and chairs for women. Some men, particularly older men, may kiss a woman's hand when greeting or saying goodbye. Kissing a woman's hand is considered to be chivalrous by some, but is more and more often seen as outdated. Handshakes are acceptable; although some believe that men should not offer their hand to a woman - a handshake is only considered polite if the woman offers her hand to the man first. Do not ever handshake in gloves, it is considered insincere and rude. For a more heartfelt greeting or goodbye, some will hug and kiss three times, alternating cheeks, although this custom is pretty rare these days, particularly among the younger people.",
+    "An occasional practice is for people to greet each other with a dzień dobry (good day) when entering elevators. You can also encounter people saying the same to tourists on mountain trails. Men should not wear hats indoors, in particular when entering a church (quite the opposite in case of synagogues, where men are required to wear headgear). Most restaurants, museums, and other public buildings have a cloakroom, and people are expected to leave bags and outerwear there.",
+    "It is usual to bring a gift when invited to someone's home. Flowers are always a good choice and florists' kiosks are ubiquitous, just remember to buy odd number, even-numbered flower bouquets are reserved for funerals and anniversaries. Poles will often bring vodka or whisky, but this depends on the level of familiarity and the hosts' preference towards alcohol, so tread carefully. People's attitudes towards alcohol range from jolly and enthusiastic enjoyment in both practice and word to taking offence at the notion that Polish people would somehow be more prone to alcohol consumption.",
+    "When visiting someone's home, it's polite to ask if you should take off your shoes. Many hosts won't care, but will appreciate you asking.",
+    "It is advisable to refer to Poland (as well as to some other countries like the Czech Republic, Slovakia, or Hungary) as Central (+\"and Eastern\", if needed) Europe, and not only \"Eastern Europe\". Although not very offensive, \"Eastern Europe\" is old fashioned, harking back to the Iron Curtain times, thus some folks will be extra happy if you stick to \"Central Europe\", which is also used in scientific literature.",
+    "As for the language matters: Poles cherish their language as they had to struggle hard to protect it during the long spells when under the foreign yoke: the Partitions of Poland and WWII. For example, do not use the Russian 'spasibo' or German 'danke' for 'thank you' just because you thought it was Polish or you didn't care. If you're not sure if your terms are actually Polish, ask about these first. Calling Polish towns and places by their (former) German names, when asking for directions (e.g. referring to Breslau instead of Wrocław) may cause confusion and may be regarded as intentionally offensive and disrespectful by the Polish people.",
+    "Domestic politics are both highly sensitive and polarised. Many Polish people have very strong feelings about the conservative, Christian party (the Law and Justice party, or PiS) and the more liberal, but divided, left. Tread carefully when expressing support or criticism of the government, as debates can become quite heated.",
+    "The display of Soviet or communist symbols is illegal in Poland, with the exception of those located in the grounds of World War II cemeteries. Promotion of Communist, Nazi, Fascist or \"other totalitarian\" governments and their symbols is illegal under article 256 of the Polish penal code (Kodeks Karny), although there is a narrow range of possible exemptions.",
+    "The majority of Poles are quite supportive of the EU, although exceptions can be found, particularly among supporters of the conservative party.",
+    "Given Poland's history of enduring turbulent events, the Poles understandably exhibit sensitivity towards various historical occurrences.",
+    "You should avoid discussing the following topics as they can quickly unsettle people:",
+    "World War II — every Polish family had some member among the 5–6 million people who perished in the conflict, and the conflict resulted in Poland losing nearly 30% of its population. Polish society has not forgotten and forgiven the atrocities and horrors of the war. Remember that the display of Nazi symbols or denial of the Holocaust is illegal in Poland.",
+    "Nazi collaboration in Poland, where there are debates about how many Poles could be described as “collaborators” and to what degree they collaborated. Generally though, implying that Polish people were instrumental in carrying out Nazi rule and the Holocaust can cause offense.",
+    "The Soviet Union's role in the Katyn Massacre, during which approximately 22,000 Poles were massacred by the Soviets during World War II.",
+    "Anything regarding the Polish People's Republic — thousands of Poles were arrested, imprisoned, tortured, exiled, and mistreated by the pro-Soviet communist government.",
+    "The Smolensk air disaster that resulted in the death of Lech Kaczyński, the former president; his wife; and several other high-profile Polish government officials — in some circles, people believe it was orchestrated by Russia.",
+    "The Volhynia Massacre, during which approximately 100,000 Poles were massacred by Ukrainian nationalists during World War II.",
+    "The Russia–Ukraine war — most Poles are supportive of Ukraine in the conflict.",
+    "Poland's relationship with Russia — due to a history of domination by the Russian Empire and the Soviet Union, many Poles express feelings of antipathy and distrust towards Russia; therefore, it's wise to avoid being overly enthusiastic about Russia.",
+    "Poland's relationship with Ukraine — although relations have improved in the past few years, especially in light of the Russia-Ukraine war, many Poles express feelings of antipathy towards Ukraine. In particular, Ukraine's veneration of Stepan Bandera as a national hero deeply angers many Poles.",
+    "Poland's relationship with Belarus — the relationship between the two countries is profoundly tense.",
+    "Poland's relationship with Germany — although both countries are members of the European Union and NATO, many Poles feel that Germany has not done enough to acknowledge the harm it caused to Poland during World War II. In particular, Germany's refusal to compensate Poland for the damages and atrocities inflicted by the Nazis during World War II upsets many people.",
+    "Poland is one of the most religious countries in Europe and has often been referred to as \"Rome's most faithful daughter\". Most Poles are adherents of Roman Catholicism, and the Catholic Church enjoys a high level of social prestige and political influence in the country.",
+    "Poles regard Roman Catholicism as a repository of Polish heritage and culture — during the Communist years, the Catholic Church played a big role in challenging the repressive nature of the Communist government.",
+    "Certain topics such as abortion, sexuality, LGBT rights, or the use of soft drugs can evoke strong emotions and debates in Poland.",
+    "Poland, by law, is a secular country. Younger Poles are more likely to be irreligious than their seniors.",
+    "As ever, dress conservatively and behave appropriately when visiting a place of worship.",
+    "LGBT issues are controversial in Poland, and Poland is often ranked as one of the most homophobic countries in the European Union.",
+    "Between 2019 and 2025, about 100 municipalities (encompassing a third of the country) declared themselves as \"LGBT-free zones\", drawing strong condemnation from the European Union and other third-party governments. Such measures were promoted and encouraged by the conservative party (which ruled until 2023), as they believed they were necessary to defend and protect traditional values.",
+    "Although attitudes have been changing since the 2000s, public displays of same-sex affection, cross dressing, or openly discussing LGBT topics are likely to be met with disapproval or hostility in certain circles. Younger Poles are less likely to show hostility. Likewise, people in the west and in the cities tend to be more accepting than people in the east and in rural areas.",
+    "Under Polish law, people promoting Nazi-era slogans, symbols or gestures are liable up to 3 years in prison, a fine or both. The same penalty applies for Holocaust denial and promotion of similar totalitarian systems.",
+    "It is illegal to drink alcohol in public outside of venues serving alcohol. Although often done by the locals, especially in parks and in some less congested city streets, the local police take a very strict approach to enforcement of this law. Drinking alcohol in any public place puts you at risk of a small fine (from 50 to 100 zł), being scoffed at by the City Guards, detained, and losing your booze. It's worth mentioning that some cities have zones where public drinking is legal e.g. schodki (stairs) on the west bank of the Vistula River in Warsaw.",
+    "It is illegal to be drunk in public. If you are drunk and disorderly, you may be taken to a drunk tank (izba wytrzeźwień), where you will be treated as an alcoholic and won't be released until sober. You'll have to pay 250 zł for the experience.",
+    "Possession of any amount of drugs is illegal and a criminal offence. This also applies to cannabis, with the sole exception being the owners of a medical prescription for it.",
+    "Prostitution is legal, but any form of profiting from another person's prostitution or acting as an intermediary is illegal.",
+    "Smoking is forbidden in bars and restaurants and generally in public buildings. It is also forbidden to smoke at or near bus stops. This rule, made to protect non-smokers, doesn't apply to smoking rooms. If you break the rule, you may have to pay 500 zł."
+   ],
+   "talk": [
+    "The official language of Poland is Polish.",
+    "Virtually all official information is in Polish only, including street signs, directions, information signs, etc., as well as schedules and announcements at train and bus stations. Airports and a few major train stations usually do have information in English, though. Information signs in museums, churches, etc., signs are typically in multiple languages at popular tourist destinations, and elsewhere in Polish only.",
+    "The vast majority of young people who grew up after the fall of communism know English, usually at a decent level. Older Poles, however, especially those outside the main cities, will speak little or no English. However, it is possible that they speak either French, German or Russian, taught in schools as the main foreign languages until the 1990s. German remains very common, especially in Western Poland and tourist hotspots like Kraków and Gdańsk. However, speaking Russian to Poles remains a sensitive issue due to over a century of unwanted Russian and Soviet domination, so be sure to begin the conversation in Polish and ask if the person speaks Russian before proceeding, and only use Russian as a last resort.",
+    "Czech and Slovak are West Slavic languages that share many similarities with Polish; if you speak either of those languages, you will recognise many cognates, and may be able to communicate with locals with some difficulty. People who speak Ukrainian or Belarusian may be able to get the gist of what is being said in Polish, but holding a more advanced conversation will be difficult.",
+    "Polish spelling is regular, but many letters are pronounced quite differently to English, so it's worth investing some time in learning the alphabet so you can pronounce names. Once you know that ł is \"w\", ó is \"oo\", c is \"ts\" and so on, it'll start to make sense why Wrocław is \"Vrotswav\" and Łódź is \"Woodj\".",
+    "A few phrases go a long way in Poland. Polish people generally love the few foreigners who learn Polish or at least try to. Younger Poles will also jump at the chance to practise their English. Although there are a few sounds unknown to most English speakers, mastering every phoneme is not required to achieve intelligibility; catching the spirit is more important."
+   ]
+  },
+  {
+   "name": "Uzbekistan",
+   "iso2": "UZ",
+   "share": 14,
+   "cldrStatus": null,
+   "url": "https://en.wikivoyage.org/wiki/Uzbekistan",
+   "rev": 5425596,
+   "respect": [
+    "In Uzbekistan, and in Central Asia in general, elderly people are greatly respected. Always treat the elderly with great respect and be deferent to them in all situations.",
+    "Also be polite with females. Traditionally it is not welcomed to flirt openly with women. If you are a male and there is an option to address a male with the question instead of female, choose it. Likewise, use caution if seeking out a same-sex conversation on a romantic level, as LGBT activities are still criminalized.",
+    "This might strike you as a quirk, but it really is not: bread is sacred in Uzbekistan. Do not waste it, and if you do: do not do so visibly. Don't worry, you are not obliged to eat all the bread you get served in the restaurant, but if you are carelessly throwing away a half a loaf in the street you will get some mean looks. Either way, Uzbek bread is among the best in the world, so you'll probably enjoy it until the last crumb."
+   ],
+   "talk": [
+    "The official state language of Uzbekistan is Uzbek, a Turkic language. The majority of citizens (over 85%) are ethnic Uzbeks and speak it as their native language, although due to its history as part of the Soviet Union, many (especially in Tashkent) also speak Russian, which is still a mandatory second language in all schools, and is the de facto second official language and used for interethnic communication. Local Russian has been strongly influenced by Uzbek, and many Uzbek speakers often use Russian words and terms in their everyday conversations (especially in cities), although there are very few Russian words and terms in the official register (for example in television, mass media, books and newspapers). The official script of the Uzbek language has been the Uzbek Latin alphabet since 1993, but the Cyrillic alphabet, introduced during the Soviet period, is actively used de facto in parallel (simultaneously) with the Latin alphabet. Uzbek speakers will easily understand the Uyghur language, they generally understand Turkish and Azerbaijani, they have a little difficulty understanding Turkmen, Kazakh, Kyrgyz, Tatar, Crimean Tatar and Bashkir, as well as many other Turkic languages.",
+    "There are also significant numbers of ethnic Tajiks and Kazakhs in Uzbekistan, primarily speaking their native tongue as a first language. In Samarkand and Bukhara, for instance, one is just as likely to hear Tajik being spoken as Uzbek. Russian is widely spoken especially in the cities. In Tashkent the majority of the population speak Russian as a first language and one is just as likely to hear it being spoken as Uzbek. Identity may or may not be tied with language, depending on who you ask; it is equally as likely to find someone speaking Tajik who identifies as Tajik as it is to find someone speaking Tajik who identifies as Uzbek.",
+    "In the autonomous republic of Karakalpakstan in western Uzbekistan, ethnic Karakalpaks (over 33% in Karakalpakstan) speak their native language, which is closely related to Kazakh and Kyrgyz. Karakalpak and Uzbek have equal rights as an official language here. Many Karakalpaks also speak Russian and Uzbek and understand Kazakh and Kyrgyz well, having three or even four or five languages.",
+    "In cities, more and more people speak English, especially in the field of hotel business and catering. In tourist cities (for example, in Tashkent, Bukhara, Samarkand or Khiva) and establishments you will not encounter problems with English. English has become compulsory to study (along with Russian) in schools starting from the first grade (previously, English was studied only from the third grade and Russian from the first grade), and in May 2021, President Shavkat Mirziyoyev announced that graduates up to the university level must be proficient in at least two foreign languages. As a result, English has become an increasingly popular language of study. However, this does not mean that any passerby (even young age) will be able to speak English proficiently, especially given the relative rarity of well-trained English teachers in the country. The generation born after 1995 speaks English better than others, while the older generation, who studied in Soviet schools, learned German as a foreign language, and remember a few German words."
+   ]
+  },
+  {
+   "name": "Tajikistan",
+   "iso2": "TJ",
+   "share": 12,
+   "cldrStatus": null,
+   "url": "https://en.wikivoyage.org/wiki/Tajikistan",
+   "rev": 5424872,
+   "respect": [
+    "Tajikistan is a fairly conservative society, and women should be fairly modest in public. Headscarves and face-coverings are exceptions and not the norm. For men, shorts will generally attract disapproving stares, even in larger cities like Dushanbe. Although some Tajiks can be extremely friendly, it is not uncommon for people to be equally rude. Tajiks in general are very welcoming to tourists. While you should be wary of scams in the larger cities, do not be alarmed if young people approach you to say hello and practice their English. When speaking to older Tajiks, place your right hand over your heart: this is a sign of respect reserved for older men or women in Tajik society.",
+    "Only men are allowed inside the mosques in Tajikistan. Women usually pray in their homes or at work in private areas; it is expected that Muslim women visiting the country as tourists do the same. However, some mosques in the larger cities have been known to allow female tourist groups to enter to tour the mosque, although prayer still seems to be restricted to men. That being said, women are allowed in some mosques if they're 1) asking a religious question, 2) traveling with a male companion, and 3) visiting outside of the normal prayer times.",
+    "Unlike some of its neighbors in the region, same-sex activity is legal in Tajikistan. However, social attitudes towards LGBTQ+ issues are quite conservative and there are no laws protecting sexual minorities from discrimination or harassment, so LGBTQ+ visitors should exercise caution and avoid public displays or acknowledgements of their non-hetero lifestyles. It is common for Tajik men to walk hand-in-hand or with arms draped around each other's shoulders, but that is not seen as anything sexual.",
+    "Tajiks are very offended if you compare their country with neighboring Afghanistan. They admit that they are culturally and historically close, but consider their country, unlike Afghanistan, \"more civilized and modern\", as well as \"several times safer\".",
+    "Many Tajiks have a favorable view of Russia and Russians, since almost every Tajik family has at least one relative who has been or is in Russia for work or study. Tajikistan also has a fair share of Russians living in it (especially in Dushanbe). Opinions regarding Russia and the situation in Ukraine vary between Tajiks, but it's best to avoid those conversations."
+   ],
+   "talk": [
+    "The national and official language of the country is Tajik, which is one of several dialects of Persian. It is written using the Cyrillic script, which was introduced to the country by the Soviets in the 1930s. Speakers of Dari (Afghan Persian) or Farsi (Iranian Persian) should have no problems with getting around. Tajiks are very fond and proud of their language; therefore, learning a few words of Tajik will most certainly endear you to the locals.",
+    "Russian is the main language of inter-ethnic communication and is held in high regard; Russian is a compulsory subject in Tajik schools, and is widely used in avenues such as government and commerce. Families of former Soviet officials or descendants of immigrants from Russia might have Russian as their primary language, even if they identify as Tajik culturally.",
+    "Uzbek is spoken in the northern parts of the country.",
+    "Although younger, well-educated Tajiks and those working in the service industry know enough English to have a basic conversation, very little of it is spoken, even in Dushanbe. Some knowledge of Tajik, Russian, or both is therefore essential for the independent traveler."
+   ]
+  },
+  {
+   "name": "Turkmenistan",
+   "iso2": "TM",
+   "share": 12,
+   "cldrStatus": null,
+   "url": "https://en.wikivoyage.org/wiki/Turkmenistan",
+   "rev": 5443834,
+   "respect": [
+    "Apart from the police, Turkmens in general are friendly and hospitable, sometimes even to a fault.",
+    "Saving face is an important cornerstone of Turkmen culture, so try to be prudent and careful with what you say; Turkmens are sensitive to being beckoned directly.",
+    "Although the country may have wonderful photo opportunities, do not photograph or record people without their permission.",
+    "Although Turkmenistan is a Muslim (but secular) country, most people hold secular, liberal views (but this does not apply to tolerance of LGBT people and freedom of speech outside the family). They are not as devout as their neighbors, for example. Alcohol consumption is normal for most men.",
+    "Turkmens, as a rule, do not participate in public displays of affection, as this is considered disrespectful. Holding hands and hugging in public is also tacitly prohibited.",
+    "For your own safety, it is strongly advised that you refrain from discussing politics and anything negative about the country.",
+    "The Turkmen government — in particular its leaders Serdar Berdimuhamedow and Gurbanguly Berdimuhamedow — are, at least publicly, very highly revered in Turkmen culture. Any form of disrespect — such as criticisms or insults — towards them and the government is taken very seriously and is severely punished. Keep your personal views about them to yourself.",
+    "Turkmens, in general, are remarkably sensitive to negative comments and views about their country. Insulting or negative comments about the country or locals may culminate in arguments.",
+    "When entering someone's home, always take off your shoes. Not doing so is considered impolite.",
+    "Never show up to someone's home empty handed. A small gift would suffice. Very expensive gifts will be viewed with suspicion.",
+    "When visiting someone's house you will usually be offered bread. Be sure to use both of your hands to eat it. Refusing this would reflect poorly on your hosts.",
+    "Turkmens (especially women) are incredibly superstitious. Whistling is unacceptable in every Turkmen house. It is commonly believed that whistling will make the owner of the house poor. Turkmens on certain days do not wash, do not cut their nails, do not clean, and abstain from multiple other seemingly common actions, and expect the same from guests. For example, standing right on the doorstep or cleaning the house after dark is considered a bad act."
+   ],
+   "talk": [
+    "The official language of the country is Turkmen. Turkmen is closely related to Azerbaijani and Turkish, sharing varying degrees of mutual intelligibility with each of those languages. If you're a native speaker of one of those languages or know enough to communicate in either, picking up Turkmen should be easy.",
+    "Russian is widely spoken in Turkmenistan due to its history as part of the Soviet Union. Turkmen state press and websites regularly publish material in Russian.",
+    "Uzbek is widely understood in Turkmenistan, due to both languages sharing common Turkic traits. Ethnic Russians and Uzbeks each number about a quarter of a million, and most of those are native speakers of Russian or Uzbek.",
+    "Kazakh is also understood in the country (because of Turkic traits), but to a much more limited extent.",
+    "English is not widely understood in Turkmenistan, even though it is increasingly becoming a popular foreign language. Thus, it's recommended to have some solid Russian or Turkmen skills should you choose to travel independently."
+   ]
+  },
+  {
+   "name": "Israel",
+   "iso2": "IL",
+   "share": 11,
+   "cldrStatus": null,
+   "url": "https://en.wikivoyage.org/wiki/Israel",
+   "rev": 5444594,
+   "respect": [
+    "The country as a whole has a Western-oriented outlook on life. Strangers will be more than happy to assist you, help you with anything you need, inquire about you and your background, and give you advice on anything. If you manage to make some friends here, they will do their best to take care of you here.",
+    "There's no way to sugarcoat it, so let's cut to the chase: yes, Israelis in general are direct communicators. This style of communication (known as 'dugriut') is a feature of the Israeli cultural ethos and can be construed as rude, abrupt, or confrontational in many parts of the world. Try not to be offended or annoyed by the way Israelis speak to you; in most cases, Israelis rarely intend to offend you in any way, shape, or form. Directness and honesty are often valued over projections of niceness.",
+    "Because it's a society that thrives on transparent communication, it's not uncommon for subordinates to disagree with their superiors. It's perfectly normal, and is expected. Loud and heated debates and arguments are socially acceptable and should not be taken as a sign of hostility. Israelis are typically careful not to be perceived as a fraier, often translated as \"sucker\", meaning someone who pays too much, stands in line quietly as others jostle past, and is generally taken advantage of instead of standing up for himself.",
+    "In religious settings, appropriate attitudes and prohibitions should be in order. Entry to most religious sites will be refused to those who aren't dressed appropriately (e.g. wearing shorts, short skirts, tank tops, and so on). When visiting a synagogue or the prayers section of the Western Wall, men should cover their heads. If you don't have a head covering, a kiosk by the door of the site you are visiting may provide you with one. Mosques will also require you to take off your shoes before entry. Outside locations significant to religion, dress is very casual and free. Israeli women dress to impress. Similar to other Mediterranean countries, business wear is not accepted, and locals in most business sectors, including finance, do not wear business wear but business casual.",
+    "On Holocaust Remembrance Day, when the commemoration air raid siren sounds, you will notice that people will stop whatever they are doing and stand silently for 2 minutes. Drivers will also stop their vehicles and get out with the passengers to stand and observe the 2 minutes of silence. Be sure to follow suit.",
+    "Most Israelis will be happy to talk to foreigners about the conflict, especially because of the feeling that your home country does not present the conflict properly and does not understand its complexity. However, try to listen and not argue. Israelis live the conflict, and expressing disagreement with their words may lead to angry reactions. In general, with most Jewish Israelis, expressing sympathy or understanding for the Palestinian struggle will not be accepted, since it has many victims on the Israeli side. Among other things, try to use the term Palestinian Authority rather than the State of Palestine, because most Israelis do not recognize Palestine as a state.",
+    "Many are familiar with the closed, devout Jewish communities with traditional dress that are found in large numbers in Brooklyn and North London. In Israel, they can be seen mainly in Jerusalem, where they make up half of all Jews. These populations are more likely to expect you to behave according to their lifestyle in Israel, and will be less tolerant of foreigners than in English-speaking countries. Especially if you are in their neighborhoods — the entire area north of Jaffa Street in Jerusalem, for example – it is recommended not to enter in shorts or sleeveless shirts (especially for women). During the Jewish Sabbath, it is forbidden to enter their neighborhoods by vehicle at all, and it is recommended not to take pictures there. However, if you are not Jewish, you can be considered a Shabbat goy: that is, they will ask you for help in doing things that Jews are forbidden to do on Shabbat.",
+    "Israeli politics is a sensitive subject, and the government is a major point of contention, mainly between upper-middle-class liberal secularists and generally lower-class Orthodox Jews regarding the nature of the State of Israel and the balance between Jewish law and democratic values. Talking about politics is therefore very emotional among Israelis. In general, older people are more enthusiastic about talking about domestic politics than younger people, who often shy away from it."
+   ],
+   "talk": [
+    "The official language of Israel is Hebrew, a language that was revived in the early 20th century, after having had a status similar to that of Latin among Catholics for over 2,000 years. Because the modern language is relatively new, it has no regional dialects. Hebrew is a relatively difficult language to learn and it is not necessary to learn it to get by.",
+    "Nevertheless, here are some words and phrases worth knowing in Hebrew:",
+    "Shalom - Hello",
+    "Toda - Thank you. or \"Toda Raba\" for Thank you very much.",
+    "\"Ani Lo Medaber (Medaberet for women) Ivrit\" - I don't speak Hebrew.",
+    "Israel has a significant Arab minority, comprising 20% ​​of the population. Some areas have Arab majorities; in the cities of Nazareth and Kafr Kanna, the entire population is Arab. Most Arabs speak a dialect similar to that of Syria, Lebanon, Jordan, and the West Bank, with the exception of the Bedouins in the Negev Desert who speak a dialect similar to the population in the Sinai Peninsula.",
+    "English is the most popular foreign language, and Israelis learn it in school from a young age. Almost everyone you meet on the street will be able to communicate with you in English. The main exception is Hasidic (\"Haredi\") Jews, who rarely learn English. English proficiency varies greatly; most university-educated Israelis can speak fairly good English, while working-class Israelis usually only speak basic English. But in general, almost everywhere in Israel there will be an English speaker nearby, who can help if the service provider does not know English. Most street and road signs (and many others) have English, in addition to Hebrew and Arabic names.",
+    "Mass immigration from the former Soviet Union since the 1990s brought a large number of immigrants who speak Russian, and it is the most widely spoken non-official language in Israel. There are approximately 1 million Russian speakers in Israel."
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Russian phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Russian_phrasebook",
+  "rev": 5367047,
+  "pronunciation": [
+   "Consonants and vowels in Russian (and Slavic generally) are soft (palatalized) or hard. Consonants are pronounced soft if followed by a soft vowel or the soft sign, else hard. Some consonants are always soft or always hard, regardless of the following vowel.",
+   "One important note: the cursive Russian alphabet looks very different from the printed alphabet. The printed alphabet is rarely used when writing by hand. (The same goes with other Cyrillic-written languages.) On the upside, though, as a traveler, you are quite unlikely to have to read much handwritten Russian!",
+   "a ah: like father (IPA: a)",
+   "e yeh: like yesterday (IPA: je)",
+   "ё yoh: like yore (IPA: jɵ)",
+   "и ee: like seen or machine (IPA: i)",
+   "o oh: like score (IPA: o)",
+   "у oo: like cartoon (IPA: u)",
+   "ы yh: like roses (IPA: ɨ)",
+   "э eh: like end (IPA: ɛ)",
+   "ю yoo: like Yugoslavia (IPA: ju)",
+   "я yah: like yacht (IPA: ja)",
+   "Russian, like English, has something called vowel reduction, where the vowels take on different sounds if they are not in the stressed syllable of the word. The exact nature of this depends on the part of Russia one is located in, but generally (and abroad):",
+   "The letters ю and я sound like their counterparts у and а respectively",
+   "The letter е sounds like э when in the final syllable, or like и otherwise",
+   "The letter о sounds like the letter а when in the syllable before the stressed syllable, or like a schwa otherwise (eg. the e in English chicken)",
+   "The letter а sounds like the English hut (IPA: ə or ɐ)",
+   "The letter у sounds like the English book (IPA: ʊ)",
+   "All other vowels tend to make the sound of English ill (IPA: ɪ)",
+   "However, when traveling, you generally don't need to worry about reduction. Pronouncing all vowels as if they were stressed will seem like over-enunciation to a native speaker, but you'll be perfectly understood.",
+   "Unfortunately, ё is very often written as е, which can cause problems for non-native speakers, since pronouncing one over the other can change the meaning of a word. Fortunately, books oriented toward beginners (like dictionaries, grammar books, literature for foreigners, etc.) always include the dots.",
+   "б beh: like boy (IPA: b)",
+   "в veh: like very (IPA: v)",
+   "г geh: like go (IPA: ɡ); in genitive (possessive) endings ого/его pronounced like в. E.g., \"Dostoevsky's\" = Достоевского (duh-stah-YEHV-skuh-vuh)",
+   "д deh: like do (IPA: d)",
+   "ж zheh: like measure (IPA: ʐ)",
+   "з zeh: like zoo (IPA: z)",
+   "й ee kratkoe (\"short и\"): like boy (IPA: j)",
+   "к kah: like keep (IPA: k)",
+   "л ell: like feel (IPA: ɫ)",
+   "м em: like seem (IPA: m)",
+   "н en: like noodle (IPA: n)",
+   "п peh: like spigot (IPA: p)",
+   "р err: heavily rolled as in Spanish rr in perro (IPA: r)",
+   "с ess: like seem (IPA: s)",
+   "т teh: like stop (IPA: t)",
+   "ф eff: like French (IPA: f)",
+   "х khah: like Chanukkah, Scottish loch, or German Bach (IPA: x)",
+   "ц tseh: like boots (IPA: t͡s)",
+   "ч cheh: like cheap (IPA: t͡ɕ)",
+   "ш sheh: like shot (IPA: ʂ)",
+   "щ scheh: ш, but harsher (IPA: ɕ). Don't worry about this too much, as you'll be understood in context. (Note that though щ is often transliterated as shch, it is not pronounced similar to \"harsh choice\"—there is no ch sound in this Russian consonant)",
+   "The letter sequence сч sounds like щ, and not like English question.",
+   "Be careful of letters such as В, Н, or Р which resemble a Latin letter but represent a different sound; they can be especially confusing for beginners.",
+   "When consonants are soft (they are either always soft, followed by a soft vowel, or have a soft sign), they become palatalized (IPA: ʲ). See the soft sign below for more details.",
+   "In the Middle Ages, these two characters (known as the yer) used to represent reduced vowels (pronounced like the unstressed vowels above), but now they merely indicate whether the preceding consonant is palatalized (\"soft\") or not (\"hard\").",
+   "ъ ’’: the hard sign (very rarely used since 1918) - used to indicate that the preceding consonant is not palatalized (in a position where it otherwise would be). It is mostly used after prefixes v- (\"in\") and s- (\"out\"). For example:",
+   "съёмка (s-yom-kah) - making a film",
+   "Сёмка (syom-kah) - familiar form for Simon",
+   "въезд (v-yezd) - vehicular entrance (not vyezd).",
+   "ь ’: the soft sign - used to indicate that the preceding consonant is palatalized (in a position where it otherwise would not be)",
+   "This means that the consonant is pronounced while sticking the tip of your tongue behind your lower front teeth while raising the middle of your tongue to your palate. You don't really need to worry about this - while there are pairs of words that differ only by palatalization (some examples follow), it can be very difficult for beginners and probably not worth the effort. If you are planning on being in a situation where you will be speaking Russian for a long period of time, it may be wise to practice this. As mentioned, palatalization also occurs before soft vowels.",
+   "полька (POL'-kah) - a female Polish person (also, the dance)",
+   "полка (POL-kah) - a shelf",
+   "уголь (OO-gol') - coal",
+   "угол (OO-gol) - corner",
+   "каньон (ka-NYON) - canyon",
+   "канон (ka-NON) - canon",
+   "кров (KROHF) - roof, shelter",
+   "кровь (KROHF') - blood",
+   "Although Russian is pronounced as it is spelled, stress is very unpredictable and stressing the wrong syllable can lead to misinterpretation; for that reason, almost every textbook and dictionary concerning the Russian language will put an accent mark (´) on the stressed syllable. It is, however, usually omitted in normal writing, so you will need to memorise the stressed syllable for each individual Russian word."
+  ],
+  "register": [
+   "The second person pronoun вы is the plural of ты and is also used, as in French, for polite address to one person."
+  ],
+  "phrases": [
+   {
+    "en": "OPEN",
+    "t": "Открыто / Работает",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "CLOSED",
+    "t": "Закрыто / Не работает",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "ENTRANCE",
+    "t": "Вход",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "EXIT",
+    "t": "Выход",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "PUSH",
+    "t": "От себя",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "PULL",
+    "t": "К себе / На себя",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "TOILET",
+    "t": "Туалет",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "MEN",
+    "t": "М",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "WOMEN",
+    "t": "Ж",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "NO ENTRANCE",
+    "t": "Входа нет / Вход воспрещён",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "[ENTRY] FORBIDDEN",
+    "t": "Проход воспрещён / Проход закрыт",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "PLEASE KNOCK BEFORE ENTERING",
+    "t": "Без стука не входить",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "NO SMOKING",
+    "t": "Не курить",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "DANGER - NO ENTRY!",
+    "t": "Не влезай - убьёт!",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "Здравствуйте. [Zdrastvuyitye] (The first в is silent; sometimes considered bad luck to say this to the same person twice in one day.)",
+    "pron": "ZDRAHST-vooy-tyeh",
+    "note": "formal",
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "Здравствуй. [Zdrastvuyj]",
+    "pron": "ZDRAHST-vooy",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "Hi.",
+    "t": "Привет. [Privyet] Здорово. [Zdorovo] (Shorter version of the above greeting.)",
+    "pron": "pree-VYEHT / Zduh-ROH-vuh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "Как дела? [Kak dela?]",
+    "pron": "kahg dee-LAH?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Fine, thank you.",
+    "t": "Хорошо, спасибо. [Khorosho, spasiiba]",
+    "pron": "khah-rah-SHOH spah-SEE-buh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "Как Вас зовут? [Kak vas zovut?]",
+    "pron": "kahk vahs zah-VOOT?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "My name is ______.",
+    "t": "Меня зовут ______. [Menya zovut ____]",
+    "pron": "mee-NYAH zah-VOOT ___",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Nice to meet you.",
+    "t": "Очень приятно. [Ochen' Priyatno]",
+    "pron": "OH-cheen' pree-YAHT-nuh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please.",
+    "t": "Пожалуйста. [Pozhaluista]",
+    "pron": "pah-ZHAH-luh-stuh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you.",
+    "t": "Спасибо. [Spasibo]",
+    "pron": "spuh-SEE-buh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "You're welcome.",
+    "t": "Не за что. [Nye za chto] (Literally \"It's nothing\", can use \"Пожалуйста\" again)",
+    "pron": "NYEH-zuh-shtoh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes.",
+    "t": "Да. [Da]",
+    "pron": "dah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No.",
+    "t": "Нет. [Nyet]",
+    "pron": "nyeht",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Извините. [Izvinitye]",
+    "pron": "eez-vee-NEET-yeh",
+    "note": "getting attention",
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Простите. [Prostitye]",
+    "pron": "prah-STEET-yeh",
+    "note": "begging pardon",
+    "section": "Basics"
+   },
+   {
+    "en": "I'm sorry.",
+    "t": "Простите. [Prostitye]",
+    "pron": "prah-STEET-yeh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "До свидания. [Do svidaniya]",
+    "pron": "duh svee-DAH-nyah.",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "Пока. [Poka]",
+    "pron": "pah-KAH",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "I can't speak Russian [well].",
+    "t": "Я не говорю по-русски (хорошо). [Ya nye govoryu po-russki (khorosho)]",
+    "pron": "yah nee guh-vah-RYOO pah ROO-skee [khah-rah-SHOH]",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak English?",
+    "t": "Вы говорите по-английски? [Vyih govoritye po-angliiski?]",
+    "pron": "vyh guh-vah-REE-tyeh pah ahn-GLEES-kee?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Is there someone here who speaks English?",
+    "t": "Кто-нибудь здесь говорит по-английски?",
+    "pron": "KTOH-nee-bood' zdyehs guh-vah-REET pah an-GLEES-kee?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Help!",
+    "t": "Помогите!",
+    "pron": "puh-mah-GEE-tyeh!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Look out!",
+    "t": "Осторожно!!",
+    "pron": "uhs-tah-ROH-zhnuh!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning.",
+    "t": "Доброе утро.",
+    "pron": "DOH-bruh-yeh OO-truh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good evening.",
+    "t": "Добрый вечер.",
+    "pron": "DOH-bryh VYEH-chuhr",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night",
+    "t": "Спокойной ночи!",
+    "pron": "spah-KOY-nuy NOH-chee",
+    "note": "to sleep",
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand.",
+    "t": "Я не понимаю.",
+    "pron": "yah nee puh-nee-MIGH-yoo",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I don't know.",
+    "t": "Я не знаю.",
+    "pron": "yah nee ZNAH-yoo",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I can't.",
+    "t": "Я не могу.",
+    "pron": "yah nee mah-GOO",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where is the toilet?",
+    "t": "Где туалет?",
+    "pron": "gdyeh too-ah-LYEHT?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good",
+    "t": "Хороший",
+    "pron": "khah-ROH-shee",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Bad",
+    "t": "Плохой",
+    "pron": "plah-KHOY",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Big",
+    "t": "Большой",
+    "pron": "bahl'-SHOY",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Small",
+    "t": "Маленький",
+    "pron": "MAH-leen-kee",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hot",
+    "t": "Горячий",
+    "pron": "gahr-YAH-chee",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Cold",
+    "t": "Холодный",
+    "pron": "khah-LOHD-nyh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Fast",
+    "t": "Быстро",
+    "pron": "BYH-struh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Slow",
+    "t": "Медленно",
+    "pron": "MYEHD-lee-nuh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Expensive",
+    "t": "Дорогой",
+    "pron": "duh-rah-GOY",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Cheap",
+    "t": "Дешёвый",
+    "pron": "dyee-SHYOH-vyh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Rich",
+    "t": "Богатый",
+    "pron": "bah-GAH-tyh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Poor",
+    "t": "Бедный",
+    "pron": "BYEHD-nyh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Leave me alone.",
+    "t": "Отстань.",
+    "pron": "aht-STAHN’!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Don't touch me!",
+    "t": "Не трогай меня!",
+    "pron": "nee-TROH-guy mee-NYAH!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'll call the police!",
+    "t": "Я вызову полицию!",
+    "pron": "yah VYH-zah-voo poh-LEE-tsyh-yoo!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Police!",
+    "t": "Полиция!",
+    "pron": "poh-LEE-tsyh-yah!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Stop! Thief!",
+    "t": "Держите вора!",
+    "pron": "deer-ZHEE-tyeh VOH-rah!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need your help.",
+    "t": "Мне нужна ваша помощь.",
+    "pron": "mnyeh noozh-NAH VAH-shah POH-muhsh",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "It's an emergency.",
+    "t": "Это срочно!.",
+    "pron": "EH-tuh SROHCH-nuh",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm lost.",
+    "t": "Я заблудился/заблудилась - (m/f).",
+    "pron": "yah zah-bloo-DEEL-suh / zah-bloo-DEE-luhs’",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my bag.",
+    "t": "Я потерял(а) свою сумку.",
+    "pron": "yah puh-teer-YAHL(-ah) svah-YOOH SOOM-kooh",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my wallet.",
+    "t": "Я потерял(а) свой бумажник.",
+    "pron": "yah puh-teer-YAHL(-ah) svoy boo-MAHZH-neek",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "My things have been stolen.",
+    "t": "Меня обокрали.",
+    "pron": "me-NYAH oh-buh-KRAH-lee",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm sick.",
+    "t": "Я болен (m.) / Я больна (f.)",
+    "pron": "yah-BOH-leen (masculine) / yah-bahl’-NAH (feminine)",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I've been injured.",
+    "t": "Я ранен(а)",
+    "pron": "yah RAH-neen(-ah)",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I've been bitten by a dog.",
+    "t": "Меня укусила собака",
+    "pron": "me-NYAH oo-koo-SEE-lah suh-BAH-kuh",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need a doctor.",
+    "t": "Мне нужен врач.",
+    "pron": "mnyeh NOO-zhyhn vrahch",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Please call an ambulance.",
+    "t": "Пожалуйста, вызовите Скорую помощь.",
+    "pron": "Puh-ZHAH-looy-stuh VYH-zaw-vee-teh SKAW-roo-yoo PAW-mushch",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Can I use your phone?",
+    "t": "Можно от вас позвонить? / (this can be used only for stationary phone, not for mobile. Asking a mobile phone from unknown person is generally not polite, as this is commonly done by con artists. In some cases a person may allow you to make a call from his cell phone to another cell phone number in the same province, but not to a landline phone number or to a non-local cell phone number.)",
+    "pron": "MOH-zhnuh aht vahs puhz-vah-NEET’?",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "0",
+    "t": "ноль/нуль (nohl’/nool’)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1",
+    "t": "один m, одна f, одно n (one can say раз (raz) when counting something)",
+    "pron": "ah-DEEN / ahd-NAH / ahd-NOH",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2",
+    "t": "два mn, две f",
+    "pron": "dvah / dvyeh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "3",
+    "t": "три",
+    "pron": "tree",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "4",
+    "t": "четыре",
+    "pron": "chee-TYH-ree",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "5",
+    "t": "пять",
+    "pron": "pyaht’",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "6",
+    "t": "шесть",
+    "pron": "shehst’",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "7",
+    "t": "семь",
+    "pron": "syeem’",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "8",
+    "t": "восемь",
+    "pron": "VOH-seem’",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "9",
+    "t": "девять",
+    "pron": "DYEH-veet’",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10",
+    "t": "десять",
+    "pron": "DYEH-suht’",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "11",
+    "t": "одиннадцать",
+    "pron": "ah-DEEN-nuhd-zuht’",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "12",
+    "t": "двенадцать",
+    "pron": "dvee-NAHD-zuht’",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "13",
+    "t": "тринадцать",
+    "pron": "tree-NAHD-zuht’",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "14",
+    "t": "четырнадцать",
+    "pron": "chee-TYHR-nuhd-zuht’",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "15",
+    "t": "пятнадцать",
+    "pron": "peet-NAHD-zuht’",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "16",
+    "t": "шестнадцать",
+    "pron": "shyhst-NAHD-zuht’",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "17",
+    "t": "семнадцать",
+    "pron": "seem-NAHD-zuht’",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "18",
+    "t": "восемнадцать",
+    "pron": "vuh-seem-NAHD-zuht’",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "19",
+    "t": "девятнадцать",
+    "pron": "dee-veet-NAHD-zuht’",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "20",
+    "t": "двадцать",
+    "pron": "DVAHD-zuht’",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "21",
+    "t": "двадцать один",
+    "pron": "DVAHD-zuht’ ah-DEEN",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "22",
+    "t": "двадцать два",
+    "pron": "DVAHD-zuht’ dvah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "23",
+    "t": "двадцать три",
+    "pron": "DVAHD-zuht’ tree",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "30",
+    "t": "тридцать",
+    "pron": "TREED-zuht’",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "40",
+    "t": "сорок",
+    "pron": "SOH-ruhk",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "50",
+    "t": "пятьдесят",
+    "pron": "pee-dee-SYAHT",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "60",
+    "t": "шестьдесят",
+    "pron": "shyhs-dee-SYAHT",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "70",
+    "t": "семьдесят",
+    "pron": "SYEM’-dee-syet",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "80",
+    "t": "восемьдесят",
+    "pron": "VOH-seem-deeh-syet’",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "90",
+    "t": "девяносто",
+    "pron": "dee-vee-NOH-stuh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100",
+    "t": "сто",
+    "pron": "stoh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "150",
+    "t": "полтораста",
+    "pron": "puhl-tuh-RAHS-tuh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "200",
+    "t": "двести",
+    "pron": "DVYEH-stee",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "300",
+    "t": "триста",
+    "pron": "TREE-stuh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "400",
+    "t": "четыреста",
+    "pron": "chee-TYHR-ee-stuh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "500",
+    "t": "пятьсот",
+    "pron": "peet-SOHT",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1000",
+    "t": "тысяча",
+    "pron": "TYH-see-chuh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2000",
+    "t": "две тысячи",
+    "pron": "dvyeh TYH-see-chee",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "5000",
+    "t": "пять тысяч",
+    "pron": "pyaht’ TYH-seech",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000",
+    "t": "миллион",
+    "pron": "mee-lee-OHN",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000,000",
+    "t": "миллиард",
+    "pron": "mee-lee-ART",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000,000,000",
+    "t": "триллион",
+    "pron": "tree-lee-OHN",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "Number _____",
+    "t": "номер _____",
+    "pron": "NOH-meer",
+    "note": "train, bus, etc.",
+    "section": "Numbers"
+   },
+   {
+    "en": "half",
+    "t": "половина",
+    "pron": "puh-lah-VEE-nuh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "less",
+    "t": "меньше",
+    "pron": "MYEHN’-sheh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "more",
+    "t": "больше",
+    "pron": "BOHL’-sheh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "now",
+    "t": "сейчас",
+    "pron": "see-CHAHS",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "later",
+    "t": "позже",
+    "pron": "POH-zhuh",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "earlier",
+    "t": "раньше",
+    "pron": "RAHN’-shyeh",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "morning",
+    "t": "утро",
+    "pron": "OOH-truh",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "afternoon",
+    "t": "день (literally 'day')",
+    "pron": "dyehn’",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "evening",
+    "t": "вечер",
+    "pron": "VYEH-chuhr",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "night",
+    "t": "ночь",
+    "pron": "nohch",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "What time is it?",
+    "t": "Не подскажете, который час?",
+    "pron": "nyee pahd-SKAH-zhy-tyee kah-TOHR-yh chahs",
+    "note": "formal",
+    "section": "Clock time"
+   },
+   {
+    "en": "What time is it?",
+    "t": "Который сейчас час?",
+    "pron": "kah-TOHR-yh see-CHAHS chahs",
+    "note": "informal",
+    "section": "Clock time"
+   },
+   {
+    "en": "one o'clock",
+    "t": "час",
+    "pron": "chahs",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock",
+    "t": "два часа",
+    "pron": "dvah chuh-SAH",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "three o'clock",
+    "t": "три часа",
+    "pron": "TREE chuh-SAH",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "four o'clock",
+    "t": "четыре часа",
+    "pron": "chee-TYHR-ree chuh-SA",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "five o'clock",
+    "t": "пять часов",
+    "pron": "pyaht’ chuh-SOHV",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "six o'clock",
+    "t": "шесть часов",
+    "pron": "shest’ chuh-SOHV",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "seven o'clock",
+    "t": "семь часов",
+    "pron": "syem’ chuh-SOHV",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "eight o'clock",
+    "t": "восемь часов",
+    "pron": "VOH-seem’ chuh-SOHV",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "nine o'clock",
+    "t": "девять часов",
+    "pron": "DYEH-veet’ chuh-SOHV",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "ten o'clock",
+    "t": "десять часов",
+    "pron": "DYEH-syuht’ chuh-SOV",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "eleven o'clock",
+    "t": "одинадцать часов",
+    "pron": "ah-DEEN-nad-zut’ chuh-SOV",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "twelve o'clock",
+    "t": "двенадцать часов",
+    "pron": "dvee-NAHD-zut’ chuh-SOV",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "noon",
+    "t": "полдень",
+    "pron": "POHL-dyehn’",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "midnight",
+    "t": "полночь",
+    "pron": "POHL-nohch",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "half an hour",
+    "t": "полчаса",
+    "pron": "pohl-chuh-SAH",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "morning",
+    "t": "утро (4 a.m. to 11 a.m.)",
+    "pron": "OOH-truh",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "afternoon",
+    "t": "день (11 a.m. to 5 p.m.)",
+    "pron": "dyehn’",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "evening",
+    "t": "вечер (5 p.m. to 11 p.m.)",
+    "pron": "VYEH-chuhr",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "night",
+    "t": "ночь (11 p.m. to 4 a.m.)",
+    "pron": "nohch",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "9 a.m.",
+    "t": "девять часов утра",
+    "pron": "DYEH-veet’ chuh-SOHV ooh-TRAH",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "8 p.m.",
+    "t": "восемь часов вечера",
+    "pron": "VOH-seem’ chuh-SOHV VYEH-che-ruh",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "_____ minute",
+    "t": "_____ минута/минуты/минут",
+    "pron": "mee-NOOT-ah / mee-NOOT-yh / mee-NOOT",
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "_____ hour",
+    "t": "_____ час/часа/часов",
+    "pron": "chahs / chuh-SAH / chuh-SOHF",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ day",
+    "t": "_____ день/дня/дней",
+    "pron": "dyehn’ / dnyah / dnyay",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ week",
+    "t": "_____ неделя/недели/недель",
+    "pron": "nee-DYEHL-yuh / nee-DYEHL-yee / nee-DYEHL’",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ month",
+    "t": "_____ месяц/месяца/месяцев",
+    "pron": "MYEH-seets / MYEH-seets-ah / MYEH-seets-ohf",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ year",
+    "t": "_____ год/года/лет (лет also means \"summers\")",
+    "pron": "goht / GOH-duh / lyeht",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "today",
+    "t": "сегодня",
+    "pron": "see-VOHD-nyuh",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "yesterday",
+    "t": "вчера",
+    "pron": "fcheeh-RAH",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "tomorrow",
+    "t": "завтра",
+    "pron": "ZAHF-truh",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "this week",
+    "t": "на этой неделе",
+    "pron": "nah EH-tuy nee-DYEHL-yee",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "last week",
+    "t": "на прошлой неделе",
+    "pron": "nah PROSH-luy nee-DYEHL-yee",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "next week",
+    "t": "на следующей неделе",
+    "pron": "nah SLYED-oo-yoo-shee nee-DYEHL-yeh",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Monday",
+    "t": "понедельник",
+    "pron": "puh-nee-DYEHL’-neek",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Tuesday",
+    "t": "вторник",
+    "pron": "VTOHR-neek",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Wednesday",
+    "t": "среда",
+    "pron": "sree-DAH",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Thursday",
+    "t": "четверг",
+    "pron": "cheet-VYEHRK",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Friday",
+    "t": "пятница",
+    "pron": "PYAHT-nee-tsuh",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Saturday",
+    "t": "суббота",
+    "pron": "soo-BOHT-uh",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Sunday",
+    "t": "воскресенье",
+    "pron": "vuhs-kree-SYEHN’-yuh",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "work day",
+    "t": "будний день, рабочий день; work days (Monday—Friday): будни, рабочие дни",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "rest days",
+    "t": "выходные",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "January",
+    "t": "январь",
+    "pron": "yeen-VAHR’",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "February",
+    "t": "февраль",
+    "pron": "feev-RAHL’",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "March",
+    "t": "март",
+    "pron": "mahrt",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "April",
+    "t": "апрель",
+    "pron": "ahp-RYEHL’",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "May",
+    "t": "май",
+    "pron": "migh",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "June",
+    "t": "июнь",
+    "pron": "ee-YOON’",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "July",
+    "t": "июль",
+    "pron": "ee-YOOL’",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "August",
+    "t": "август",
+    "pron": "AHV-goost",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "September",
+    "t": "сентябрь",
+    "pron": "seen-TYABR’",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "October",
+    "t": "октябрь",
+    "pron": "ahk-TYABR’",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "November",
+    "t": "ноябрь",
+    "pron": "nah-YABR’",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "December",
+    "t": "декабрь",
+    "pron": "dee-KAHBR’",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "black",
+    "t": "чёрный",
+    "pron": "CHOHR-nyh",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "white",
+    "t": "белый",
+    "pron": "BYEH-lyh",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "gray",
+    "t": "серый",
+    "pron": "SYEH-ryh",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "red",
+    "t": "красный",
+    "pron": "KRAHS-nyh",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "blue",
+    "t": "синий",
+    "pron": "SEE-nyh",
+    "note": "dark-blue or navy",
+    "section": "Colors"
+   },
+   {
+    "en": "blue",
+    "t": "голубой - use carefully; in Russian slang, this also means \"homosexual\"!",
+    "pron": "guh-loo-BOY",
+    "note": "light-blue or cyan",
+    "section": "Colors"
+   },
+   {
+    "en": "yellow",
+    "t": "жёлтый",
+    "pron": "ZHOL-tyh",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "green",
+    "t": "зелёный",
+    "pron": "zee-LYOH-nyh",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "orange",
+    "t": "оранжевый",
+    "pron": "ah-RAHN-zhee-vy",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "purple",
+    "t": "фиолетовый",
+    "pron": "fee-ah-LYET-uh-vyh",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "brown",
+    "t": "коричневый",
+    "pron": "kah-REECH-nee-vyh",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "pink",
+    "t": "розовый",
+    "pron": "ROH-zuh-vyh",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "How much is a ticket to _____?",
+    "t": "Сколько стоит билет в _____?",
+    "pron": "SKOL’-kuh STOH-eet bee-LYEHT v _____?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "One ticket to _____, please.",
+    "t": "Один билет в _____, пожалуйста.",
+    "pron": "ah-DEEN bee-LYEHT v_____ puh-ZHAH-luh-stuh",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where does this train/bus go?",
+    "t": "Куда едет этот поезд/автобус?",
+    "pron": "koo-DAH YEH-diht EH-tuht POH-eest / ahf-TOH-boos?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where is the train/bus to _____?",
+    "t": "Где поезд/автобус до_____?",
+    "pron": "gdyeh POH-eest / ahf-TOH-boos duh _____",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Does this train/bus stop in _____?",
+    "t": "Этот поезд/автобус останавливается в _____?",
+    "pron": "EH-tuht POH-eest / ahf-TOH-boos uhs-tuh-NAHV-lee-vuh-eet-suh v _____?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "When does the train/bus for _____ leave?",
+    "t": "Когда отходит поезд/автобус в _____?",
+    "pron": "kahg-DAH aht-KHOH-deet POH-eest / ahf-TOH-boos v _____?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "When will this train/bus arrive in _____?",
+    "t": "Во сколько этот поезд/автобус приходит в_____?",
+    "pron": "vah SKOHL’-kuh EH-tuht POH-eest / ahf-TOH-boos pree-KHOH-deet v _____?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Are you getting off (at the next stop)?",
+    "t": "Вы выходите (на следующей остановке)? — this phrase is commonly said in public transport to a person in front of you if you need to get off a bus and it is difficult to get to the doors because many people stand near them. If a person who was told this phrase is going to get off a bus, he says Да, выхожу — Yes, I'm getting off. And you just go out after him. If he says Нет, не выхожу — No, I'm not getting off, you should say Разрешите пройти — May I go through, the person will let you go out.",
+    "pron": "vyh vyh-HOH-dee-tye (nah SLYE-doosh-chey ah-stah-NOHF-kye) ? / dah vyh-hah-ZHOO / nyet nye vyh-hah-ZHOO / rahz-ree-SHEE-tye prah-y-TEE",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where",
+    "t": "где",
+    "pron": "gdyeh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Here",
+    "t": "здесь",
+    "pron": "zdyehs",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "There",
+    "t": "там",
+    "pron": "tahm",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "To where",
+    "t": "куда",
+    "pron": "koo-DAH",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "To here",
+    "t": "сюда",
+    "pron": "syoo-DAH",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "To there",
+    "t": "туда",
+    "pron": "too-DAH",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "How do I get to _____?",
+    "t": "Как добраться до_____?",
+    "pron": "kahk dah-BRAH-tsuh duh ___?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the train station?",
+    "t": "...вокзала?",
+    "pron": "vahg-ZAH-luh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the bus station?",
+    "t": "...автовокзала?",
+    "pron": "ahf-tuh-vahg-ZAH-luh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the airport?",
+    "t": "...аэропорта?",
+    "pron": "ah-ehr-ah-POHR-tuh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the Metro",
+    "t": "...метро",
+    "pron": "mee-TROH",
+    "note": "subway",
+    "section": "Directions"
+   },
+   {
+    "en": "...downtown?",
+    "t": "...центра?",
+    "pron": "TSEHN-truh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the youth hostel?",
+    "t": "...молодёжного общежития?",
+    "pron": "muh-lah-DYOH-zhnuh-vuh ahp-shee-ZHYH-tee-yuh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the _____ hotel?",
+    "t": "...гостиницы ______?",
+    "pron": "gahs-TEE-nee-tsyh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the Mosfilm hotel?",
+    "t": "...гостиницы Мосфильм?",
+    "pron": "gahs-TEE-nee-tsyh MOHS-feel’m",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the American/Canadian/Australian/British consulate?",
+    "t": "...американского/канадского/австралийского/английского консульства?",
+    "pron": "uh-mee-ree-KAHNS-kuh-vuh / kuh-NAHTS-kuh-vuh / uhfs-truh-LEES-kuh-vuh / ahng-LEES-kuh-vuh KOHN-sool’-stvuh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Where are there a lot of...",
+    "t": "Где есть много...",
+    "pron": "gdyeh yehst’ MNOH-guh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...hotels?",
+    "t": "...гостиниц?",
+    "pron": "gahs-TEE-neets?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...restaurants?",
+    "t": "...ресторанов?",
+    "pron": "rees-tah-RAHN-uhf?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...bars?",
+    "t": "...баров?",
+    "pron": "BAHR-uhf",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...sites to see?",
+    "t": "...достопримечательностей?",
+    "pron": "duhs-tuh-pree-mee-CHAH-teel’-nuhs-tyay",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Where is a good, cheap...",
+    "t": "Где хороший дешёвый...",
+    "pron": "gdyeh khah-ROH-shyh dee-SHYOH-vyh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...restaurant?",
+    "t": "ресторан?",
+    "pron": "ree-stah-RAHN",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...bar?",
+    "t": "бар?",
+    "pron": "bahr",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Please can you show me on the map?",
+    "t": "Вы можете показать на карте, пожалуйста?",
+    "pron": "vyh MOH-zhyh-tee puh-kuh-ZAHT’ nuh KAHR-tyeh puh-ZHAH-luh-stuh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Is it far?",
+    "t": "Далеко?",
+    "pron": "dah-lee-KOH",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "street",
+    "t": "улица",
+    "pron": "OO-lee-tsuh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn left.",
+    "t": "Поверните налево.",
+    "pron": "puh-veer-NEE-tyeh nuh-LYEH-vuh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn right.",
+    "t": "Поверните направо.",
+    "pron": "puh-veer-NEE-tyeh nuh-PRAH-vuh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "left",
+    "t": "налево",
+    "pron": "nuh-LYEH-vuh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "right",
+    "t": "направо",
+    "pron": "nuh-PRAH-vuh...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "straight ahead",
+    "t": "прямо",
+    "pron": "PRYAH-muh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "towards the _____",
+    "t": "к _____",
+    "pron": "k",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "past the _____",
+    "t": "мимо _____",
+    "pron": "MEEH-mah",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "before the _____",
+    "t": "перед _____",
+    "pron": "PYEH-reet",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Watch for the _____.",
+    "t": "Ищите _____.",
+    "pron": "ee-SHEE-tyeh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "intersection",
+    "t": "перекрёсток",
+    "pron": "pee-ree-KRYOH-stuhk",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "north",
+    "t": "север",
+    "pron": "SYEH-veer",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "south",
+    "t": "юг",
+    "pron": "yook",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "east",
+    "t": "восток",
+    "pron": "vahs-TOHK",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "west",
+    "t": "запад",
+    "pron": "ZAH-puht",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "uphill",
+    "t": "вверх",
+    "pron": "VVYEHR-kh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "downhill",
+    "t": "вниз",
+    "pron": "vnees",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Taxi!",
+    "t": "Такси!",
+    "pron": "Tahk-SEE!",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me to _____, please.",
+    "t": "Довезите меня до _____, пожалуйста.",
+    "pron": "duh-vee-ZEE-tyeh mee-NYAH duh _____, puh-ZHAH-luh-stuh.",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "How much does it cost to get to _____?",
+    "t": "Сколько стоит доехать до ______?",
+    "pron": "SKOHL’-kuh STOH-eet dah-YEH-khut’ duh ____?",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me there, please.",
+    "t": "Довезите меня туда, пожалуйста.",
+    "pron": "duh-vee-ZEE-tyeh meenyah too-DAH, puh-ZHAH-luh-stuh.",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "[Please] stop here.",
+    "t": "Остановите здесь[, пожалуйста].",
+    "pron": "us-tuh-naw-VEE-tyeh zdes[, puh-ZHAH-luh-stuh].",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Do you have any rooms available?",
+    "t": "У вас есть свободные комнаты?",
+    "pron": "oo vash YEHST’ svah-BOD-nyh-yeh KOHM-nuh-tyh",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "How much is a room for one person/two people?",
+    "t": "Сколько стоит комната на одного человека/двух человек?",
+    "pron": "SKOHL’-kuh STOH-eet KOM-nuh-tuh nah uhd-nah-VOH chee-lah-VYEH-kuh / dvookh chee-lah-VYEHK",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Does the room come with...",
+    "t": "В этой комнате есть...",
+    "pron": "VEH-tuy KOHM-nuh-tyeh yest’...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bedsheets?",
+    "t": "...простыни?",
+    "pron": "...PROHS-tee-nee",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a bathroom?",
+    "t": "...ванная?",
+    "pron": "...VAHN-nah-yuh",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a telephone?",
+    "t": "...телефон?",
+    "pron": "...tee-lee-FOHN",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a TV?",
+    "t": "...телевизор?",
+    "pron": "...tee-lee-VEE-zuhr",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a refrigerator?",
+    "t": "...холодильник?",
+    "pron": "...ho-luh-DIL-nik",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...electric kettle?",
+    "t": "...электрический чайник?",
+    "pron": "...eh-lek-TREE-ches-kee CHI-nik",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "May I see the room first?",
+    "t": "Могу я сначала посмотреть комнату?",
+    "pron": "mah-GOOH yah znuh-CHAH-luh puhs-mah-TRYEHT’ KOHM-nah-too",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have anything quieter?",
+    "t": "У вас есть что-нибудь потише?",
+    "pron": "oo vah yehst’ CHTOH-nee-boot’ pah-TEE-shyh?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bigger?",
+    "t": "...побольше?",
+    "pron": "pah-BOHL’-shyh",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cleaner?",
+    "t": "...почище?",
+    "pron": "pah-CHEE-sheh",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cheaper?",
+    "t": "...подешевле?",
+    "pron": "puh-dee-SHEHV-lyeh",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "Хорошо, я беру.",
+    "pron": "khah-rah-SHOH yah bee-ROO",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I will stay for _____ night(s).",
+    "t": "Я останусь на _____ ночь (ночи/ночей).",
+    "pron": "yah ahs-TAH-noos’ nah _____ nohch’ (NOH-chee/nah-CHYAY",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you suggest another hotel?",
+    "t": "Вы можете предложить другую гостиницу?",
+    "pron": "vy MOH-zhee-te pred-la-ZHYHT’ droo-GOO-yoo gahs-TEE-nee-tsoo",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have a safe?",
+    "t": "У вас есть сейф?",
+    "pron": "oo vahs yest’ syayf",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...lockers?",
+    "t": "...индивидуальные сейфы?",
+    "pron": "een-dee-vee-doo-AHL’-nyh-yeh SYAY-fee",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Is breakfast/supper included?",
+    "t": "Завтрак/ужин включен?",
+    "pron": "ZAHF-truhk / OO-zhyhn fklyoo-CHON",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "What time is breakfast/supper?",
+    "t": "Во сколько завтрак/ужин?",
+    "pron": "vuh SKOHL’-kuh ZAH-ftruhk / OO-zhyhn",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Please clean my room.",
+    "t": "Уберите в моей комнате, пожалуйста.",
+    "pron": "oo-bee-REE-tyeh vmah-YAY KOHM-nuh-tyeh, puh-ZHAH-luh-stuh",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you wake me at _____?",
+    "t": "Не могли бы вы разбудить меня в _____?",
+    "pron": "nee mah-GLEE byh vyh rahz-boo-DEET’ mee-NYAH v _____?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "You have a bedbug infestation here.",
+    "t": "У вас водятся клопы.",
+    "pron": "oo VAS VAWD-yats-ya klaw-PYH",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I want to check out.",
+    "t": "Дайте счёт.",
+    "pron": "DIGH-tyeh shyoht",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you accept American/Australian/Canadian dollars?",
+    "t": "Вы принимаете американские/австралийские/канадские доллары?",
+    "pron": "vyh pree-nee-MAH-ee-tyeh uh-mee-ree-KAHN-skee-yeh / uhv-struh-LEE-skee-yeh / kuh-NAHD-skee-yeh DOH-luhr-yh",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept British pounds?",
+    "t": "Вы принимаете английские фунты?",
+    "pron": "vyh pree-nee-MAH-ee-tyeh ahn-GLEE-skee-yeh FOON-tyh",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept euro?",
+    "t": "Вы принимаете евро?",
+    "pron": "vyh pree-nee-MAH-ee-tyeh YEV-ruh",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept credit cards?",
+    "t": "Вы принимаете кредитные карты?",
+    "pron": "vyh pree-nee-MAH-ee-tyeh kree-DEET-nyh-yeh KAHR-tyh",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change money for me?",
+    "t": "Не могли бы вы обменять мне деньги?",
+    "pron": "nyeh mah-GLEE byh vyh uhb-meen-YAHT’ mnyeh DYEHN’-gee",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get money changed?",
+    "t": "Где я могу обменять деньги?",
+    "pron": "gdyeh yah mah-GOO uhb-meen-YAHT’ DYEHN’-gee",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change a traveler's check for me?",
+    "t": "Вы можете обменять мне дорожный чек?",
+    "pron": "vyh MOH-zhyh-tyeh uhb-meen-YAHT’ mnyeh dah-ROHZH-nyh chyehk",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get a traveler's check changed?",
+    "t": "Где я могу обменять дорожный чек?",
+    "pron": "gdyeh yah mah-GOO uhb-meen-YAHT’ dah-ROHZH-nyh chyehk",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "What is the exchange rate?",
+    "t": "Какой курс обмена?",
+    "pron": "kah-KOY koors ahb-MYEHN-uh",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where is an automatic teller machine (ATM)?",
+    "t": "Где здесь банкомат?",
+    "pron": "gdyeh zdyes’ bahn-kuh-MAHT",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "A table for one person/two people, please.",
+    "t": "Столик на одного человека/двух человек, пожалуйста.",
+    "pron": "STOH-leek nah uhd-nah-VOH chee-lah-VYEH-kah/dvookh chee-lah-VYEHK",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look at the menu, please?",
+    "t": "Могу я посмотреть меню?",
+    "pron": "mah-GOO yah puhs-mah-TRYEHT’ meen-YOO''",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look in the kitchen?",
+    "t": "Я могу посмотреть на кухню?",
+    "pron": "yah mah-GOO puh-smah-TRYEHT’ nah KOOKH-nee-yoo",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a house specialty?",
+    "t": "Какое у вас фирменное блюдо?",
+    "pron": "kah-KOY-yeh oo vahs feer-MYEHN-noy-yeh BLYOO-duh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a local specialty?",
+    "t": "Какое у вас местное фирменное блюдо?",
+    "pron": "kah-KOY-yeh oo vahs myehst-NOY-yeh feer-MYEHN-noy-yeh BLYOO-duh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I'm a vegetarian.",
+    "t": "Я вегетарианец/вегетарианка.",
+    "pron": "yah vee-gee-tuh-ree-YAHN-eets/vee-gee-tuh-ree-YAHN-kah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat pork.",
+    "t": "Я не ем свинину.",
+    "pron": "yah nee yehm svee-NEEN-oo",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat beef.",
+    "t": "Я не ем говядину.",
+    "pron": "yah nee yehm gahv-YAH-deen-oo",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I only eat kosher food.",
+    "t": "Я ем только кошерную пищу.",
+    "pron": "yah yehm TOHL’-kuh kah-SHERH-noo-yoo PEE-shoo.",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can you make it \"lite\", please?",
+    "t": "Сделайте, пожалуйста, поменьше жира.",
+    "pron": "SDYEH-ligh-tyeh, puh-zhahl-uh-stuh, pah-MYEHN'-shyh zhyh-RAH",
+    "note": "less oil/butter/lard",
+    "section": "Eating"
+   },
+   {
+    "en": "fixed-price meal",
+    "t": "комплексный обед",
+    "pron": "KOHM-plyehks-nyh ah-BYEHT",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "à la carte",
+    "t": "карта вин",
+    "pron": "KAHR-tah veen",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "breakfast",
+    "t": "завтрак",
+    "pron": "ZAHF-truhk",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "lunch",
+    "t": "обед",
+    "pron": "ah-BYEHT",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": "полдник",
+    "pron": "POHLD-neek",
+    "note": "meal",
+    "section": "Eating"
+   },
+   {
+    "en": "supper",
+    "t": "ужин",
+    "pron": "OO-zhyhn",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want _____.",
+    "t": "Я хочу _____.",
+    "pron": "yah khah-CHOO / use first form below",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want a dish containing _____.",
+    "t": "Я хочу блюдо с _____.",
+    "pron": "yah khah-CHOO BLYOO-duh s _____ / use second form",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "chicken",
+    "t": "курицу/ой",
+    "pron": "KOO-reet-soo / KOO-reet-suy",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beef",
+    "t": "говядину/ой",
+    "pron": "gahv-YAH-dee-noo / gahv-YAH-dee-nuy",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "fish",
+    "t": "рыбу/ой",
+    "pron": "RYH-boo / RYH-boy",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "ham",
+    "t": "свинину/ой",
+    "pron": "svee-NEE-noo / svee-NEE-nuy",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "veal",
+    "t": "говядина",
+    "pron": "gahv-YAH-deen-uh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "sausage",
+    "t": "колбасу/ой",
+    "pron": "kuhl-bah-SOO / kuhl-bah-SOY",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "cheese",
+    "t": "сыр/ом",
+    "pron": "syhr / SYH-ruhm",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "eggs",
+    "t": "яйца/ами",
+    "pron": "YIGH-tsah / YIGH-tsah-mee",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salad",
+    "t": "салат/ом",
+    "pron": "sah-LAHT / sah-LAHT-ohm",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "potato",
+    "t": "картофель",
+    "pron": "kahr-TOH-fehl'",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) vegetables",
+    "t": "(свежие/ими) овощи/ами",
+    "pron": "(SVYEH-zhyh-yeh / SVYEH-zhyh-mee OH-vuh-shee/ uh-vuh-SHAH-mee",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tomato",
+    "t": "помидор",
+    "pron": "puh-mee-DOHR",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "cabbage",
+    "t": "капуста",
+    "pron": "kah-POOS-tuh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "carrot",
+    "t": "морковь",
+    "pron": "mahr-KOHF",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beet",
+    "t": "свёкла",
+    "pron": "SVYOHL-kuh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) fruit",
+    "t": "(свежие/ими) фрукты/ами",
+    "pron": "(SVYEH-zhyh-yeh / SVYEH-zhyh-mee FROOK-tyh / FROOK-tuh-mee",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "berries",
+    "t": "ягоды",
+    "pron": "YAH-guh-dyh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "strawberry",
+    "t": "клубинка",
+    "pron": "kloo-BEEN-kuh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "banana",
+    "t": "банан",
+    "pron": "bah-NAHN",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "apple",
+    "t": "яблоко",
+    "pron": "YAH-bluh-kuh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "grapes",
+    "t": "виноград",
+    "pron": "vee-nah-GRAHD",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "currants",
+    "t": "смородина",
+    "pron": "smah-ROH-dee-nuh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "orange",
+    "t": "апельсин",
+    "pron": "uh-peel-SEEN",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "bread",
+    "t": "хлеб/ом",
+    "pron": "khlyep / KHLYEH-buhm",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "toast",
+    "t": "тост/ом",
+    "pron": "tohst / TOHST-uhhm)",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "noodles",
+    "t": "лапша/ой",
+    "pron": "LAHP-shuh / lahp-SHOY",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "pasta",
+    "t": "макароны/онами",
+    "pron": "mah-kah-ROH-nyh / mah-kah-ROH-nah-mee",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "rice",
+    "t": "рис/ом",
+    "pron": "rees / REE-suhm",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "buckwheat",
+    "t": "гречка/гречкой",
+    "pron": "GRECH-kuh / GRECH-koy",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beans",
+    "t": "фасоль/фасолью",
+    "pron": "fah-SOHL’ / fah-SOHL-yoo",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a glass of _____?",
+    "t": "Дайте, пожалуйста, стакан _____?",
+    "pron": "DIGH-tyeh, puh-ZHAH-luh-stuh, stah-KAHN _____?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a cup of _____?",
+    "t": "Дайте, пожалуйста, чашку _____?",
+    "pron": "DIGH-tyeh, puh-ZHAH-luh-stuh, CHAHSH-koo",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a bottle of _____?",
+    "t": "Дайте, пожалуйста, бутылку _____?",
+    "pron": "DIGH-tyeh, puh-ZHAH-luh-stuh, boo-TYHL-koo",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "...coffee",
+    "t": "...кофе",
+    "pron": "KOH-feh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "...tea",
+    "t": "...чая",
+    "pron": "CHAH-yuh",
+    "note": "drink",
+    "section": "Eating"
+   },
+   {
+    "en": "...juice",
+    "t": "...сока",
+    "pron": "SOH-kah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "...(bubbly) water",
+    "t": "...минеральной воды",
+    "pron": "mee-nee-RAHL'-nuy vah-DYH",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "...water",
+    "t": "...воды",
+    "pron": "vah-DYH",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "...beer",
+    "t": "...пива",
+    "pron": "PEE-vuh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "...red/white wine",
+    "t": "...красного/белого вина",
+    "pron": "KRAH-snuh-vuh / BYEH-luh-vuh vee-NAH",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "...sparkling wine",
+    "t": "...шампанского",
+    "pron": "shum-PAHN-skuh-guh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "...vodka",
+    "t": "...водки",
+    "pron": "VOT-kee",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have some _____?",
+    "t": "Дайте, пожалуйста _____.",
+    "pron": "DIGH-tyeh, puh-ZHAH-luh-stuh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "...salt",
+    "t": "соль",
+    "pron": "sohl’",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "...black pepper",
+    "t": "чёрный перец",
+    "pron": "CHYOHR-nyh PYEH-reets",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "...butter",
+    "t": "масло",
+    "pron": "MAHS-luh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Excuse me, waiter?",
+    "t": "Официант!/Девушка! The former is very polite and gender neutral, the latter only for female servers, and should not be used in a nice restaurant.",
+    "pron": "uh-fee-TSAHNT! / DYEH-voosh-kuh!",
+    "note": "getting attention of server",
+    "section": "Eating"
+   },
+   {
+    "en": "I'm finished.",
+    "t": "Я наелся/наелась.",
+    "pron": "yah nah-YEHL-syuh/yah nah-YEH-las’",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "It was delicious.",
+    "t": "Это было великолепно.",
+    "pron": "EH-tuh BYH-luh vyeh-lee-kah-LYEHP-nuh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Please clear the plates.",
+    "t": "Можете убрать со стола.",
+    "pron": "MOH-zhyh-tyeh oo-BRAHT’ suh stuh-LAH",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "The check, please.",
+    "t": "Счёт, пожалуйста.",
+    "pron": "shyoht, puh-ZHAH-luh-stuh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Do you serve alcohol?",
+    "t": "Вы продаёте алкогольные напитки?",
+    "pron": "VYH pruh-dah-YOH-tyeh ahl-kuh-GOHL’-nyh-yeh nah-PEET-kee?",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Is there table service?",
+    "t": "Здесь есть официант?",
+    "pron": "zdyehs’ yehst’ ah-fee-TSANT",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A beer/two beers, please.",
+    "t": "Будьте добры, одно пиво/два пива.",
+    "pron": "BOOT’-tyeh dah-BRYH, ad-noh PEE-vuh / dvah PEE-vah",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A glass of red/white wine, please.",
+    "t": "Будьте добры, бокал красного/белого вина.",
+    "pron": "BOOT'-tyeh dah-BRYH, bah-KAHL KRAHZ-nuh-vuh / BYEH-luh-vuh vee-NAH",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A bottle, please.",
+    "t": "Будьте добры, одну бутылку.",
+    "pron": "BOOT’-tyeh dah-BRYH, ahd-NOO boo-TYHL-koo",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "_____ (hard liquor) and _____ (mixer), please.",
+    "t": "Будьте добры, _____ с _____ (mixer in ablative form).",
+    "pron": "hard liquor / ...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "whiskey",
+    "t": "виски",
+    "pron": "VEE-skee",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "vodka",
+    "t": "водка",
+    "pron": "VOHT-kah",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "rum",
+    "t": "ром",
+    "pron": "rohm",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "water",
+    "t": "вода/ой",
+    "pron": "vah-DAH / vah-DOY",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "club soda",
+    "t": "газированная/ой вода/ой (газировка/ой)",
+    "pron": "guh-zee-ROH-vuhn-nuh-yuh / guh-zee-ROH-vuhn-nuy vah-DAH / vah-DOY",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "tonic water",
+    "t": "тоник/ом",
+    "pron": "TOH-neek/TOH-neek-uhm",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "orange juice",
+    "t": "апельсиновый/ым сок/ом",
+    "pron": "uh-peel’-SEE-nuh-vyh / uh-peel’-SEE-nuh-vyhm sohk / SOHK-uhm",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Coke",
+    "t": "кола/ой",
+    "pron": "лимонад/ом / KOH-lah / KOH-luy",
+    "note": "soda",
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have any bar snacks?",
+    "t": "Здесь есть буфет?",
+    "pron": "zdyehs’ yehst’ boo-FYEHT",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "One more, please.",
+    "t": "Ещё одну, пожалуйста.",
+    "pron": "yee-SHYOH ahd-NOOH, puh-ZHAH-luh-stuh",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Another round, please.",
+    "t": "Повторите, пожалуйста.",
+    "pron": "puhf-tah-REEH-tye, puh-ZHAH-luh-stuh",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "When is closing time?",
+    "t": "Когда вы закрываетесь?",
+    "pron": "kahg-DAH vyh zuh-kryh-VAH-ee-tyehs’?",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "I don't drink.",
+    "t": "Я вообще не пью.",
+    "pron": "yah vahb-SHYEH nee pyoo",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "I'm an alcoholic.",
+    "t": "Я алкоголик.",
+    "pron": "yah ahl-kah-GOH-leek",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "I cannot drink because of medication.",
+    "t": "Мне нельзя пить из-за лекарства, которое я сейчас принимаю.",
+    "pron": "mnyee neel-ZYAH peet' eez-zah lee-KAHRST-vuh kah-TOHR-uh-yuh yah see-CHAHS pree-nee-MAH-yoo",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have this in my size?",
+    "t": "У вас есть это моего размера?",
+    "pron": "oo vahs yehst’ EH-tuh ma-ee-VOH rahz-MYEH-ruh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "How much is this?",
+    "t": "Сколько это стоит?",
+    "pron": "SKOHL’-kuh EH-tuh STOH-eet",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "That's too expensive.",
+    "t": "Это слишком дорого.",
+    "pron": "EH-tuh SLEESH-kuhm DOH-ruh-guh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Would you take _____?",
+    "t": "Вы примете _____?",
+    "pron": "vyh PREE-mee-tyeh _____?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "expensive",
+    "t": "дорого",
+    "pron": "DOH-ruh-guh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "cheap",
+    "t": "дёшево",
+    "pron": "DYOH-shyh-vuh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I can't afford it.",
+    "t": "Я не могу себе этого позволить.",
+    "pron": "yah nee mah-GOOH see-BYEH EH-tuh-vuh paz-VOH-leet’",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I don't want it.",
+    "t": "Я это не хочу.",
+    "pron": "yah EH-tuh nee khah-CHOO",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "You're cheating me.",
+    "t": "Вы меня обманываете.",
+    "pron": "vyh mee-NYAH ab-MAH-nyh-vah-ee-tyeh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I'm not interested.",
+    "t": "Мне это не интересно..",
+    "pron": "mnyeh EH-tuh nee een-tee-RYEHS-nuh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "Хорошо, я возьму.",
+    "pron": "khah-rah-SHOH, yah vahz’-MOO",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Can I have a bag?",
+    "t": "Дайте, пожалуйста, пакет.",
+    "pron": "DIGH-tyeh, puh-ZHAH-luh-stuh, pah-KYEHT",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Do you ship (overseas)?",
+    "t": "У вас есть доставка (за границу)? (oo vahs yehst’ dahs-TAHF-kah (zah grah-NEET-sooh)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Give me two (items of something).",
+    "t": "Давайте две.",
+    "pron": "dah-VIGH-tyeh DVYEH",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I need...",
+    "t": "Мне нужен/нужна/нужно/нужны...",
+    "pron": "mnyeh NOO-zhehn / nooh-ZHNAH / NOOZH-nuh / nooh-ZHNYH",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...toothpaste.",
+    "t": "...зубная паста.",
+    "pron": "ZOOB-nuh-yuh PAHS-tuh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a toothbrush.",
+    "t": "...зубная щётка.",
+    "pron": "ZOOB-nuh-yuh SHYOHT-kuh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...tampons.",
+    "t": "...тампоны.",
+    "pron": "tahm-POH-nyh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...soap.",
+    "t": "...мыло.",
+    "pron": "MYH-luh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...shampoo.",
+    "t": "...шампунь.",
+    "pron": "shahm-POON’",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...pain reliever.",
+    "t": "...обезболивающее.",
+    "pron": "ah-beez-BOH-lee-vah-yoo-shee-yeh",
+    "note": "e.g., aspirin or ibuprofen",
+    "section": "Shopping"
+   },
+   {
+    "en": "...cold medicine.",
+    "t": "...лекарство от простуды.",
+    "pron": "lee-KAHR-stvah aht prah-STOO-dyh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...stomach medicine.",
+    "t": "...лекарство от живота.",
+    "pron": "lee-KAHR-stvah aht zhyh-VOH-tuh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a razor.",
+    "t": "...бритва.",
+    "pron": "BREET-vuh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an umbrella.",
+    "t": "...зонтик.",
+    "pron": "ZOHN-teek",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...sunblock lotion.",
+    "t": "...лосьон от загара.",
+    "pron": "luhs’-YOHN ahd zah-GAH-ruh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a postcard.",
+    "t": "...открытка.",
+    "pron": "aht-KRYHT-kah",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...postage stamps.",
+    "t": "...почтовые марки.",
+    "pron": "pahtch-TOH-vyh-yeh MAHR-kee",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...batteries.",
+    "t": "...батарейки.",
+    "pron": "bah-tah-RAY-kee",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...writing paper.",
+    "t": "...бумага.",
+    "pron": "boo-MAH-guh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a pen.",
+    "t": "...ручка.",
+    "pron": "ROOCH-kuh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language books.",
+    "t": "...книги на английском языке.",
+    "pron": "KNEE-gee nah ahn-GLEE-skuhm yuh-zee-KYEH",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language magazines.",
+    "t": "...журналы на английском языке.",
+    "pron": "zhoor-NAH-lyh nah ahn-GLEE-skuhm yuh-zyh-KYEH",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-language newspaper.",
+    "t": "...газета на английском языке.",
+    "pron": "gah-ZYEH-tah nah ahn-GLEE-skuhm yuh-zyh-KYEH",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a Russian-English dictionary.",
+    "t": "...русско-английский словарь.",
+    "pron": "ROO-skuh ahn-GLEE-skee slah-VAHR’",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I want to rent a car.",
+    "t": "Я хочу взять машину напрокат.",
+    "pron": "yah khah-CHOO vzyaht’ mah-SHYH-noo nuh-prah-KAHT",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Can I get insurance?",
+    "t": "Я могу взять страховку?",
+    "pron": "yah mah-GOO vzyaht’ strah-KHOHF-koo",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Stop",
+    "t": "СТОП",
+    "pron": "stohp",
+    "note": "on a street sign",
+    "section": "Driving"
+   },
+   {
+    "en": "One way",
+    "t": "одностороннее движение",
+    "pron": "uhd-nuh-stah-ROHN-nee-yeh dvee-ZHEH-nee-yeh",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Yield",
+    "t": "уступите дорогу",
+    "pron": "oo-stoo-PEE-tyeh dah-ROH-goo",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "No parking",
+    "t": "парковки нет",
+    "pron": "pahr-KOHF-kee nyeht",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Speed limit",
+    "t": "ограничение скорости",
+    "pron": "ah-grah-nee-CHEH-nyh-yeh SKOH-ruh-stee",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Gas (petrol) station",
+    "t": "(авто)заправка",
+    "pron": "(AHF-tuh) zah-PRAHF-kuh",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Petrol",
+    "t": "бензин",
+    "pron": "been-ZEEN",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Diesel",
+    "t": "дизель (дизельное топливо)",
+    "pron": "DEE-zehl’ (DEE-zehl’-nuh-yeh TOH-plee-vuh",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "I haven't done anything wrong.",
+    "t": "Я ничего плохого не делал(а).",
+    "pron": "yah nee-chee-VOH plah-KHOH-vuh nee DYEH-luhl/luh-luh",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "My papers are in order",
+    "t": "Мои документы в порядке. (intonation must fall, otherwise you might be asking a question!)",
+    "pron": "muh-yee duh-koo-MYEHN-tyh fpahr-YAHD-kee",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "It was a misunderstanding.",
+    "t": "Мы друг друга не поняли.",
+    "pron": "myh droog DROO-guh nyee POHN-yuh-lee",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Take me to the police.",
+    "t": "Везите меня в полицию.",
+    "pron": "vee-ZEE-tyeh meen-YAH fpuh-LEE-tsyh-yuh",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Where are you taking me?",
+    "t": "Куда вы меня везёте?",
+    "pron": "koo-DAH vyh meen-YAH vee-ZYOH-tyeh?",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "To the police",
+    "t": "К полиции.",
+    "pron": "kpuh-LEE-tsyh",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "To my house",
+    "t": "К моему дому.",
+    "pron": "kmuh-yuh-MOO DOH-moo",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Am I under arrest?",
+    "t": "Я арестован(а)?",
+    "pron": "yah ah-ryees-TOH-vuhn/vuh-nah?",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I am an American/Australian/British/Canadian citizen.",
+    "t": "Я гражданин/гражданка Америки/Австралии/Великобритании/Канады.",
+    "pron": "yah grazh-dah-NEEN/grazh-DAHN-kah ah-MYEH-ree-kee / ahf-STRAH-lee-yeh / vee-lee-kuh-bree-TAH-nee-yeh / kah-NAH-dyh",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to the American/Australian/British/Canadian embassy/consulate.",
+    "t": "Я хочу поговорить с посольством/консульством Америки/Австралии/Великобритании/Канады.",
+    "pron": "yah khah-CHOO puh-guh-vah-REET s pah-SOL’ST-vuhm / s KOHN-sool’-stvuhm ah-MEH-ree-kee / ahf-STRAH-lee-yeh/ vee-lee-kuh-bree-TAH-nee-yeh / kah-NAH-dyh",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to a lawyer.",
+    "t": "Я хочу поговорить с адвокатом.",
+    "pron": "yah hah-CHOO puh-guh-vah-REET s ahd-vuh-KAH-tuhm",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Can I just pay a fine now?",
+    "t": "Я могу заплатить штраф сейчас? (This phrase indicates that you want to pay a bribe to get out of trouble.)",
+    "pron": "yah mah-GOO zah-plah-TEET’ shtrahf say-CHAHS?",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I need a receipt",
+    "t": "Мне нужна квитанция. (In the context of interactions with police, this phrase indicates that you aren't willing to pay a bribe.)",
+    "pron": "mnyee noozh-NAH kvee-TAHN-tsyh-yuh",
+    "note": null,
+    "section": "Authority"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

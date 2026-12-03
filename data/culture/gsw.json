@@ -1,0 +1,1164 @@
+{
+ "id": "gsw",
+ "name": "Swiss German",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "gsw",
+ "countries": [
+  {
+   "name": "Liechtenstein",
+   "iso2": "LI",
+   "share": 85,
+   "cldrStatus": "de_facto_official",
+   "url": "https://en.wikivoyage.org/wiki/Liechtenstein",
+   "rev": 5439009,
+   "respect": [
+    "The Principality of Liechtenstein has existed for centuries as an independent state and this should be remembered. Liechtensteiners are very proud of their national identity and would take offence at being wrongly labelled \"German\", \"Austrian\" or \"Swiss\".",
+    "Remember that this is a traditional Catholic country. On Sundays, the streets are almost dead except for the tourists and the tourist shops.",
+    "The Prince of Liechtenstein and the Monarchy are well respected in Liechtenstein. Bear that in mind when conversing with the locals."
+   ],
+   "talk": [
+    "The official language is German, but the main language in everyday use is an Alemannic dialect, that can be hard to understand even for native speakers of standard German. The Alemannic dialect group is also spoken in German-speaking Eastern Switzerland, the German state of Baden-Württemberg and the Austrian state of Vorarlberg. While the dialect is on the retreat in Germany and to some extent even in Austria, it is alive and well in Switzerland and Liechtenstein with some even fearing a local extinction of standard German due to lack of situations in which it is actually spoken.",
+    "Almost everyone can speak standard German, and English is also prevalent. French and Latin are also widely taught in the secondary public school system. Some shops have personnel who can address Asian tourists in their respective languages."
+   ]
+  },
+  {
+   "name": "Switzerland",
+   "iso2": "CH",
+   "share": 66,
+   "cldrStatus": "de_facto_official",
+   "url": "https://en.wikivoyage.org/wiki/Switzerland",
+   "rev": 5443054,
+   "respect": [
+    "Take care not to inadvertently violate the privacy of anybody in Switzerland. The Swiss Civil Code and Federal Act of Data Protection states that it is forbidden to make recordings of a person without their explicit consent and this is also true for pictures and video recordings as soon as a person is recognisable. Potentially you could be sentenced for up to three years in prison for taking and especially publishing pictures and other recordings of any person without their explicit consent, so be mindful of what you take pictures of and respect the privacy of both the general public and celebrities alike.",
+    "The Swiss adhere to a robust set of values. They value and cherish cleanliness, integrity, world peace, organisation, and responsibility.",
+    "Communication styles vary from canton to canton, but generally speaking, the Swiss are comfortable with expressing their thoughts and ideas openly and clearly. German-speaking Swiss people tend to be more direct and formal than their French-speaking, Romansh-speaking, and Italian-speaking counterparts.",
+    "The Swiss are known for their privacy and the country has robust privacy laws. They are one of many reasons why many celebrities flock to Switzerland; their right to privacy is guaranteed.",
+    "Nosiness is not appreciated in Swiss culture. Do not ask a Swiss person about their background, personal convictions, or both unless you're well acquainted with them. Friendships and relationships are seen as serious affairs and the journey from acquaintanceship to friendship is often a long one.",
+    "While Switzerland is brimming with dazzling, majestic sights, it is both impolite and illegal to record or take pictures of someone unless they have given you permission. Be mindful of where you point your camera, always.",
+    "The Swiss value transparency and clarity. To them, your word is your bond. Don't say something if you don't mean it. Don't make promises you will not keep. Try not to give evasive answers such as \"maybe\", \"later\", \"I'll see what I can do\", or variations thereof; this all demonstrates unreliability, which is frowned upon in Swiss culture.",
+    "Sunday is considered a \"rest day\" in Switzerland. On Sundays, many shops and businesses close down. Try not to be very noisy or disruptive.",
+    "The Swiss underscore the importance of rules, structure, and order. For instance, Swiss municipalities have designated quiet hours and Swiss condominiums often have detailed house rules (e.g. permitted noise levels) that must be meticulously followed. Showing respect to the community is something the Swiss value a lot, so try to follow suit.",
+    "English is widely spoken in Switzerland, but any attempt to speak the local language is appreciated, even if you are replied to in English. It is always polite to ask if they speak the language before starting a conversation in English. Make an effort to at least learn \"hello\", \"goodbye\", \"please\", and \"thank you\" in the language of the region you will be travelling in. \"I would like…\" is also a phrase that will help you.",
+    "German, French, and Italian all have formal and informal forms of the word you which change the conjugation of the verb you use, and sometimes phrases. For example, the informal phrase don't worry about it in French is ne t'en fais pas and the formal is ne vous en faites pas. The formal is used to show respect to someone who is considered to be a superior, or simply any non-acquaintance. The informal is used with children and close friends and relatives. As a general rule, you should not use the informal with someone you do not know well unless they ask you to, or you are talking to a small child.",
+    "Friends kiss each other on the cheek three times – left, right, left – and it is a common custom when being introduced to someone in the French and German speaking parts. If it is a business related meeting, however, you just shake hands. Don't be shy – if you reject the advance it may appear awkward and rude on your part. You don't have to actually touch your lips to the skin after all, as a fake \"air\" kiss will do.",
+    "Littering is seen as particularly anti-social. In some cantons, there are fines for littering (about Fr. 40 to 80), and there are plans to make littering generally illegal, including heftier fines. Make sure that you put your recyclable litter in the correctly labelled bin, as some have special containers for paper and PET plastic. Some municipal bins have restrictions on the times they should be used to avoid excess noise!",
+    "Be punctual. That means no more than one minute late, if that! Unsurprisingly for a country that is known for making clocks, the Swiss have a near-obsession with being on time – the railway network even depends on a degree of punctuality some other countries would consider unachievable.",
+    "German-speaking Swiss tend to have negative views of Germany and Germans. In Switzerland, Germans are seen as loud, arrogant, impatient, and unwilling to integrate into Swiss society.",
+    "Use a polite circumlocution (for example, \"please\") when making a request; Swiss people consider it good manners.",
+    "It is disrespectful to assume a Swiss person's nationality based on their language or use terms that stereotype them. For example, do not call an Italian-speaking Swiss person an \"Italian\" or compare them to Italians in Italy."
+   ],
+   "talk": [
+    "Switzerland has four official languages: German, French, Italian, and Romansch. Many Swiss people are multilingual.",
+    "German is spoken by almost two-thirds of the population and you can find a German speaker almost everywhere; it has official status in 21 cantons, making it the most useful of the country's four official languages. Swiss German (Schweizerdeutsch), which is used in most informal contexts, is not one language, but rather a group of Alemannic dialects spoken in Switzerland. Although picking up Swiss German is rather easy for speakers of German or another Germanic language, mastering Swiss German can be difficult. Some dialects of Swiss German – for example, Zurich German (Züritüütsch) – differ so much from standard German that even native speakers of German have a hard time understanding them. If you don't know any of the local Swiss German dialects, do not worry: all Swiss-Germans learn Standard German in school and it is widely used in spheres such as commerce, media, government, and writing.",
+    "The Swiss parliament is a unique place that displays the country's multilingualism, as representatives are allowed to speak in their mother tongue, encouraging everybody thinking about a political career to be reasonably fluent in all three major languages in Switzerland. Parliamentarians usually speak in the standard version of their tongue in the chamber for the benefit of all.",
+    "French is spoken by almost a quarter of the population and you are likely to encounter a French speaker in Western Switzerland, Bern, or Valais. The language has official status in 7 cantons. Swiss French (français de Suisse) is similar to Standard French, although there are a few vocabulary differences. For instance, the Swiss French word for \"70\" is septante, not soixante-dix. Speakers of French should have no difficulties with speaking to French-speaking Swiss.",
+    "Italian is the primary language of nearly 10% of the population and it has official status in 2 cantons: Ticino and Graubunden. Swiss Italian (italiano svizzero) is very similar to Standard Italian, although there are a few loanwords from French and German. Speakers of Italian should have no difficulties with speaking to Italian-speaking Swiss.",
+    "Romansh has official status in one canton: Graubunden. You're unlikely to come across a speaker of Romansh, as most Romansh people are also fluent in German and are outnumbered by native speakers of languages such as English, Portuguese, Albanian, and Serbo-Croatian.",
+    "English is widely spoken and studied in Swiss schools. The number of English-speakers in the country has grown since 2000. One national survey conducted in 2020 revealed that English is the primary language of nearly 6% of the population. English often serves as a \"lingua franca\" to communicate with people from different linguistic backgrounds. As a general rule, younger Swiss are more competent in the language than their seniors."
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Swiss-German phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Swiss-German_phrasebook",
+  "rev": 5137806,
+  "pronunciation": [
+   "Note that most of the following Swiss-German phrases and words are written as they would be pronounced by people living in the area around Bern, Basel and Zürich (i.e. in the canton of Bern, etc.). Whilst the Bernese dialect is widely understood in the Swiss-German part of Switzerland, it's by no means \"official\" Swiss-German (despite the fact that Bern is the Swiss capital). There is no standardized Swiss-German (\"Schwyzerdüütsch\"), and it is standard German that is an official language in Switzerland. Remarkably, the native dialects spoken in the many Swiss-German cantons are clearly distinguishable by locals (i.e., they can recognize from someone's dialect which canton they grew up in). Speaking Swiss-German is common for all people living in the Swiss-German part of Switzerland, independent of age or education. For writing, standard German is mostly used, though the Swiss-German dialect is particularly popular in informal writing (e.g. in e-mail messages, SMS messages, etc.). With ongoing globalization and immigration, mixing Swiss-German dialects with English (quite often even with pseudo English) or speaking so called \"Jugo-Deutsch\" (German pronounced as immigrants coming from the former Yugoslavia region tend to pronounce it) has also become trendy for youngsters.",
+   "For official signs and documents, standard German is used.",
+   "The vowels in Swiss German are unlike the English vowels. They are closer to the German and Latin pronunciations.",
+   "Pronunciation Guide:",
+   "a - ah (as in saw)",
+   "e - eh (as in end)",
+   "i - e (as in eel)",
+   "o -oh (as in on)",
+   "u - oo (as in moose)"
+  ],
+  "register": [
+   "Swiss German is different from Swiss Standard German (Schweizer Hochdeutsch), which is a variant of standard German for formal speech and writing in Switzerland, with some vocabulary differences, such as das Tram (\"streetcar\", Straßenbahn or die Tram in standard German) and Billett (\"ticket\", Fahrkarte, Fahrschein or Ticket in standard German)."
+  ],
+  "phrases": [
+   {
+    "en": "Hello/Hi",
+    "t": "Hoi!",
+    "pron": null,
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "Hi, everyone!",
+    "t": "Hoi zäme!",
+    "pron": null,
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "Hi",
+    "t": "Saluti! [salooti!] / Saletti!",
+    "pron": null,
+    "note": "very informal",
+    "section": "Basics"
+   },
+   {
+    "en": "Hello",
+    "t": "Grüezi! [Grea-atsie] / Grüessech! [Grea-sec]",
+    "pron": null,
+    "note": "formal",
+    "section": "Basics"
+   },
+   {
+    "en": "Hello, Ms./Mr....",
+    "t": "Grüezi/Grüessech Frau/Herr...",
+    "pron": null,
+    "note": "formal",
+    "section": "Basics"
+   },
+   {
+    "en": "Hello, everyone",
+    "t": "Grüezi mitenand! [Grea-tsi metta-nònd] / Grüessech mitenang!: Hoi: Hi (informal)",
+    "pron": null,
+    "note": "formal",
+    "section": "Basics"
+   },
+   {
+    "en": "Grüezi/Grüessech Frau/Herr",
+    "t": "Hello (formal)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Guete Morge",
+    "t": "Good morning (informal and formal)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Guete Abig/Abe",
+    "t": "Good evening (informal and formal)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Schöne Hinicht/Abig",
+    "t": "Have a pleasant evening (informal and formal)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "i(ch) ha(n) mi(s) Portmonnaie verlore!",
+    "t": "I lost my wallet! (ch, n, s = variants, depending on the dialect)",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "i(ch) fühl mi(ch) schlächt",
+    "t": "I feel sick/not well/upset (ch = variant)",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "wo isch de Polizei Poschte?",
+    "t": "where is the police station?",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "i(ch) mues öppis mälde",
+    "t": "I have to/must report something (ch = variant)",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Spital",
+    "t": "Hospital",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Hät's da es Spital i de Nöchi?",
+    "t": "is there a hospital nearby?",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "i(ch) ha(n) mi(ch) velaufe/mer händ eus verlaufe",
+    "t": "I/we am/are lost!! (ch, n = variant)",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "bitte säged sie mir wo.....isch?",
+    "t": "Can you please tell me where.....is?",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Bahnhof",
+    "t": "train station",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Taxi Stand",
+    "t": "taxi station",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Bank",
+    "t": "Bank",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Poscht",
+    "t": "post office",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Hotel \" \"",
+    "t": "the \" \" hotel",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Chile",
+    "t": "church",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "i(ch) bi(n) verliebt!",
+    "t": "I'm in love",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "i(ch) liib di(ch)!",
+    "t": "I love you!",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "1",
+    "t": "eis, äis, ais, eins",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2",
+    "t": "zwei, zwöi, zwai",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "3",
+    "t": "drü, drai, drei",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "4",
+    "t": "vier",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "5",
+    "t": "foif, fföif, füüf, fünf",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "6",
+    "t": "sächs, säggs",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "7",
+    "t": "sibe, sebe, siebe",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "8",
+    "t": "acht",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "9",
+    "t": "nün",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10",
+    "t": "zäh, zehn",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "11",
+    "t": "elf, euf",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "12",
+    "t": "zwölf, zwöuf",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "13",
+    "t": "drizäh",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "14",
+    "t": "vierzäh",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "15",
+    "t": "füfzäh",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "16",
+    "t": "sächzäh",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "17",
+    "t": "sibzäh",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "18",
+    "t": "achzäh",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "19",
+    "t": "nünzäh",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "20",
+    "t": "zwänzg, zwanzig",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "21",
+    "t": "einezwänzg, einezwanzig",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "22",
+    "t": "zweiezwänzg, zweiezwanzig, zwöiezwänzg",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "23",
+    "t": "drüezwänzg, dreiezwanzig",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "24",
+    "t": "vierezwänzg, vierezwanzig",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "25",
+    "t": "foifezwänzg, fünfezwanzig, füüfezwänzg",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "26",
+    "t": "sächsezwänzg, säggsezwanzig",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "27",
+    "t": "sibenezwänzg, siebenezwanzig",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "28",
+    "t": "achtezwänzg, achtezwanzig",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "29",
+    "t": "nünezwänzg, nünezwanzig",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "30",
+    "t": "driss(i)g",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "40",
+    "t": "vierz(i)g",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "50",
+    "t": "füfzg, fuffzig",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "60",
+    "t": "sächz(i)g",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "70",
+    "t": "sibezg, siebzig",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "80",
+    "t": "achtz(i)g",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "90",
+    "t": "nünz(i)g",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100",
+    "t": "hundert",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "101",
+    "t": "hundertundäis, hundertundeis",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "102",
+    "t": "hundertzwöi",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "time",
+    "t": "Zit",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "What time is it?",
+    "t": "Was isch für zit?",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "It is...",
+    "t": "Es isch...",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "one o'clock",
+    "t": "eis",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "half past twelve",
+    "t": "halbi eis",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "quarter to one",
+    "t": "viertel vor eis",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "ten to one",
+    "t": "zäh vor eis",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "quarter past one",
+    "t": "virtel ab eis",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "ten past one",
+    "t": "zäh ab eis",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "half past one",
+    "t": "halbi zwoi",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "January",
+    "t": "Januar",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "February",
+    "t": "Februar",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "March",
+    "t": "März, Merz",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "April",
+    "t": "April",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "May",
+    "t": "Mai",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "June",
+    "t": "Juni",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "July",
+    "t": "Juli",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "August",
+    "t": "Auguscht",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "September",
+    "t": "Septämber",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "October",
+    "t": "Oktober",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "November",
+    "t": "Novämber",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "December",
+    "t": "Dezämber",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "date",
+    "t": "Datum",
+    "pron": null,
+    "note": null,
+    "section": "Writing time and date"
+   },
+   {
+    "en": "tenth of January, 2009",
+    "t": "zähte erste zwoitusignün",
+    "pron": null,
+    "note": null,
+    "section": "Writing time and date"
+   },
+   {
+    "en": "Red",
+    "t": "rot",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Blue",
+    "t": "blau",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Black",
+    "t": "schwarz",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Green",
+    "t": "grüen",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "White",
+    "t": "wiiss",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Yellow",
+    "t": "gäl(b)",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Purple",
+    "t": "violet",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Orange",
+    "t": "orange",
+    "pron": "orah-nsh",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Pink",
+    "t": "rosa/pink",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Gray",
+    "t": "grau",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Gäld / Bargäld, Stutz (coll.), Stütz",
+    "t": "cash, money.",
+    "pron": null,
+    "note": "coll.",
+    "section": "Money"
+   },
+   {
+    "en": "isch Bargäld ok? mit Bargäld bezahle?",
+    "t": "can I pay with cash? pay with cash?",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Was koschtet das?",
+    "t": "how much is this/that?",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Z'tüür!",
+    "t": "Too expensive! (might be very offensive!)",
+    "pron": null,
+    "note": "Zu teuer",
+    "section": "Money"
+   },
+   {
+    "en": "Das isch mir e chli z'tüür",
+    "t": "That seems to be rather expensive (more polite phrasing)",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Hät's no billigeres?",
+    "t": "Do you have something cheaper?",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Chann i(ch) mit Kreditkarte zahle?",
+    "t": "Can I use my Credit Card?",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Trinkgäld",
+    "t": "Tip (Tipping)",
+    "pron": null,
+    "note": "gäh",
+    "section": "Money"
+   },
+   {
+    "en": "I(ch) nimm das",
+    "t": "I'll take/buy it (i pronounced like \"e\" in english)",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "I(ch) möcht öppis anders",
+    "t": "I would like something else.",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Händ si Souvenirs?",
+    "t": "Do you have souvenirs?",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Wo chan i(ch) Gäld wächsle?",
+    "t": "Where can I change money?",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Wo isch de nächscht Bankomat?",
+    "t": "Where is the closest ATM?",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "En guete!",
+    "t": "Enjoy your meal!",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Schoggi",
+    "t": "Chocolate",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Proscht, Pröschtli, Prosit!",
+    "t": "Cheers",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Herdöpfel / Erdöpfel",
+    "t": "Potato(es) (pronounced hadopfel / erdoplfel)(Erdöpfel would roughly translate to \"earth apple\" similar to the French Pom De Terre.)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Rüebli",
+    "t": "Carrot(s)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Ä Stangä, es Chliises",
+    "t": "A small glass of beer",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "En Chübel, es Grosses",
+    "t": "A big glass of beer",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Es Glas Wii",
+    "t": "A glass of wine",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Es Glas Rote",
+    "t": "A glass of red wine",
+    "pron": null,
+    "note": "Wii",
+    "section": "Eating"
+   },
+   {
+    "en": "Es Glas Wysse",
+    "t": "A glass of white wine",
+    "pron": null,
+    "note": "Wii",
+    "section": "Eating"
+   },
+   {
+    "en": "Oktobertee",
+    "t": "wine (slang/coll.)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Chriesi",
+    "t": "cherry/cherries",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Chueche",
+    "t": "pie",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Gipfeli",
+    "t": "croissant(s)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Milchkafi, Schale",
+    "t": "cafe au lait",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Kafi crème",
+    "t": "coffee",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Bier",
+    "t": "beer",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Suufe",
+    "t": "to drink beer/alcohol...",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Schwiizer Chääs",
+    "t": "Swiss cheese",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Röschti",
+    "t": "mashed, fried potatoes (a Swiss speciality)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Fondue",
+    "t": "Fondue (melted Swiss cheese in a bowl, a Swiss speciality, usually eaten during winter-time only)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Raclette",
+    "t": "melted, roasted Swiss cheese (a Swiss speciality, usually eaten during winter-time only)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Züri-Gschnätzlets",
+    "t": "Cut veal, often served with Röschti, speciality of Zurich",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I(ch) würd(i) gern e Schwiizer Spezialität probiere",
+    "t": "I'd like to taste a Swiss speciality",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Was chönd Sie mir empfehle?",
+    "t": "Can you recommend something?",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "e Schtange, es Chliises",
+    "t": "A small glass of beer",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "en Chübel, es Grosses",
+    "t": "A large glass of beer",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "en/es Aperitiv",
+    "t": "a starter",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Pröschtli!, zum Wohlsii!",
+    "t": "Cheers!",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Chueche, Cake, Flade",
+    "t": "Cake",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Poschtä, iichaufe",
+    "t": "Going shopping",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Wieviel choschtet...?",
+    "t": "How much does... cost?",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Gits en Rabatt? Gits en Ermässigung?",
+    "t": "Can you give me a discount?",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Wo häts...?",
+    "t": "Where can I find...?",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Auto fahre",
+    "t": "driving a car",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Wo ane fahrt dä bus?",
+    "t": "Where is this bus going to?",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Fahruswiis",
+    "t": "driving license",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Verkehrsregle",
+    "t": "traffic rules",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Unfall",
+    "t": "accident",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Polizischt",
+    "t": "police officer",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Rechtsverkehr",
+    "t": "right-hand traffic/driving (The driving style used in most of Europe, including Switzerland): Linksverkehr: Left-hand traffic/driving (The driving style used in the UK; avoid in Switzerland)",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Händ ihr de... kaputt gmacht?",
+    "t": "Did you destroy the...?",
+    "pron": null,
+    "note": null,
+    "section": "Other"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

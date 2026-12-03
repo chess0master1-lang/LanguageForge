@@ -1,0 +1,595 @@
+{
+ "id": "mfe",
+ "name": "Mauritian Creole",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "mfe",
+ "countries": [
+  {
+   "name": "Mauritius",
+   "iso2": "MU",
+   "share": 90,
+   "cldrStatus": null,
+   "url": "https://en.wikivoyage.org/wiki/Mauritius",
+   "rev": 5443892,
+   "respect": [],
+   "talk": [
+    "Although the official language of Mauritius is English, in practice French is by far the most commonly spoken language, and is widely used in professional and formal settings. English language television programmes are usually dubbed into French. Most subjects are taught in and examined in British English in the education system, meaning that you will be able to communicate with locals in English with varying levels of difficulty.",
+    "Mauritian Creole is a French-based creole which has incorporated some words from diverse sources including English, Dutch and Portuguese, and has slight pronunciation differences from French. Although locals generally converse with each other in Creole, standard French is also universally spoken and understood. Virtually everyone working in the tourism industry will be able to speak fairly decent, albeit heavily accented English, and all government departments will have English-speaking staff on duty. Other languages spoken by much smaller numbers include: Hindi, Urdu, Hakka, Bhojpuri and Mandarin.",
+    "Tamils constitute around 10% of the population and speak Tamil."
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Mauritian Creole phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Mauritian_Creole_phrasebook",
+  "rev": 5371105,
+  "pronunciation": [
+   "A a (pronounced like the a in cat)",
+   "E e (pronounced like the ay in day yet shorter, same as é in French)",
+   "I i (pronounced like the ee in see)",
+   "O o (pronounced like the o in box)",
+   "U u (only used in loan words from English, pronounced like the u in cut)",
+   "ou (pronounced like oo in too yet shorter, same as in French)",
+   "Nasal vowels include an, en, in, on and oun:",
+   "an (/ã/): as en in genre",
+   "en, in (/ẽ/): nasal e",
+   "on /õ/: nasal o",
+   "oun /ũ/: nasal ou (only occurs in ounn, see the notes below)",
+   "B = b as in bait; D = d as in date; F = f as in fate; G = g as in gate; J = j as in jade; K = k as in kite; L = l as in late; N = n as in navy; M = m as in mate; P = p as in papa; R = French guttural 'r'; S = s as in sage; T = t as in tape; V = v as in vain; W = w as in wait; X = gz in French-based loanwords, ks elsewhere; Y = y as in yeah; Z = z as in zero; ch = ch as in chat; sh = sh as in shy; ng = ng as in wing; gn is the same as that in French, which may be compared to gn in lasagna.",
+   "Note that when a vowel is followed by n, it always becomes nasal, but the n itself is usually unpronounced. Only when another n follows the n that nasalises the preceding vowel, it is pronounced as normal."
+  ],
+  "register": [],
+  "phrases": [
+   {
+    "en": "Hello / Good morning",
+    "t": "\"Bonzour\"",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good afternoon",
+    "t": "\"Bonnapremidi\"",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good evening",
+    "t": "\"Bonswar\"",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night",
+    "t": "\"Bonnwit\"",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hi",
+    "t": "\"Alo\"",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "\"Ki manier?\"",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Fine, thank you.",
+    "t": "\"Mo bien, mersi.\"",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What's your name?",
+    "t": "\"?\"",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "My name is [name].",
+    "t": "\"Mo apel [name]\"",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Nice to meet you. [Pleasure]",
+    "t": "\"Enn plezir fer twa/ou konesans.\"",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please",
+    "t": "\"Silvouple\"",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you",
+    "t": "\"Mersi boukou\"",
+    "pron": null,
+    "note": "very much",
+    "section": "Basics"
+   },
+   {
+    "en": "Yes",
+    "t": "\"Wi\"",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No",
+    "t": "\"Non\"",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me",
+    "t": "\"Exkiz mwa\"",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I'm sorry",
+    "t": "\"Sori\"",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "It doesn’t matter.",
+    "t": "\"Pa grav (sa).\"",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No problem.",
+    "t": "\"Pena problem.\"",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "\"Orevwar\"",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "\"Bye / Ale, salam\"",
+    "pron": null,
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "I can't speak Mauritian Creole [well].",
+    "t": "\"\"",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak English?",
+    "t": "\"\"",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Is there someone here who speaks English?",
+    "t": "\"\"",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Help!",
+    "t": "\"Ed mwa!\"",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Look out!",
+    "t": "\"Atansion!\"",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand.",
+    "t": "\"\"",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where is the toilet?",
+    "t": "\"Kot twalet?\"",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What's up?",
+    "t": "\"Ki dir?\"",
+    "pron": null,
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "What are you doing?",
+    "t": "\"Ki to pe fer?\"",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Okay",
+    "t": "\"OK / Dakor\"",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Why?",
+    "t": "\"Kifer?\"",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What?",
+    "t": "\"Ki / Kwa?\"",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Which?",
+    "t": "\"Lekel?\"",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where?",
+    "t": "\"Kot?\"",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "When?",
+    "t": "\"Kan?\"",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "How many/much?",
+    "t": "\"Komie?\"",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "How much is this?",
+    "t": "\"\"",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hospital",
+    "t": "\"Lopital\"",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hotel",
+    "t": "\"Lotel\"",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I feel sick.",
+    "t": "\"Mo pe santi mwa malad-malad.\"",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I was attacked by someone",
+    "t": "\"Dimounn inn atak mwa.\"",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I'm lost.",
+    "t": "\"\"",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "1",
+    "t": "Enn",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2",
+    "t": "De",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "3",
+    "t": "Trwa",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "4",
+    "t": "Kat",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "5",
+    "t": "Sink",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "6",
+    "t": "Sis",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "7",
+    "t": "Set",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "8",
+    "t": "Wit",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "9",
+    "t": "Nef",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10",
+    "t": "Dis",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "11",
+    "t": "Onz",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "13",
+    "t": "Trez",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "15",
+    "t": "Kinz",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "25",
+    "t": "Vennsink",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "35",
+    "t": "Trannsink",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "40",
+    "t": "Karant",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "50",
+    "t": "Sinkant",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "60",
+    "t": "Swasanndis",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "80",
+    "t": "Katrovin",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100",
+    "t": "San",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "300",
+    "t": "Trwa-san",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1000",
+    "t": "Mil",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "Monday",
+    "t": "Lindi",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Tuesday",
+    "t": "Mardi",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Wednesday",
+    "t": "Merkredi",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Thursday",
+    "t": "Zedi",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Friday",
+    "t": "Vandredi",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Saturday",
+    "t": "Samdi",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Sunday",
+    "t": "Dimans",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Weekend",
+    "t": "Wikenn",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "East",
+    "t": "Lwes",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "South",
+    "t": "Lesid",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "West",
+    "t": "Les",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "North",
+    "t": "Lenor",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Left",
+    "t": "Gos",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Right",
+    "t": "Drwat",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

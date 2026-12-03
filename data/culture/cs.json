@@ -1,0 +1,3112 @@
+{
+ "id": "cs",
+ "name": "Czech",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "cs",
+ "countries": [
+  {
+   "name": "Czechia",
+   "iso2": "CZ",
+   "share": 98,
+   "cldrStatus": "official",
+   "url": "https://en.wikivoyage.org/wiki/Czech_Republic",
+   "rev": 5432034,
+   "respect": [
+    "The Czech Republic, along with its neighbours Slovakia, Austria, Poland and Hungary, is part of Central Europe. Often in Western Europe and North America it is incorrectly referred to as an \"Eastern European\" country, and most Czechs are very sensitive about this- many will even pre-empt the ignorance of some foreigners by asking \"What part of Europe would you say the Czech Republic is in?\" Get on their good side by answering \"Central Europe\", not Eastern!",
+    "Czechs don't appreciate when foreigners incorrectly assume that their country was part of the Soviet Union or the Russian Empire – both definitely false – although it was part of the Soviet Bloc and, until 1918, an Austro-Hungarian territory. Commenting about how \"everything is quite cheap here\" comes across as condescending about the country's economic status.",
+    "The Czechoslovakian communist regime following the Second World War is still a sensitive issue for many; it is easy to upset people in discussions on the subject. In particular, many locals still harbour some degree of animosity towards Russia due to decades of Soviet domination, including an invasion by the Soviet Union in 1968 to suppress political liberalisation and reform. Even if you're the most ardent Russophile in the world, avoid being overly enthusiastic about Russia. On the other hand, the \"velvet divorce\" with Slovakia was largely an amicable one with no animosity whatsoever, and the countries continue to maintain close ties with each other.",
+    "Holocaust denial and denial of atrocities committed by the Czechoslovakian communist regime are criminal offences punishable by up to three years of imprisonment. For similar reasons, do not perform a Nazi salute in public.",
+    "Although traditionally a Roman Catholic country, modern-day Czechs are one of the most atheist peoples in the world. This is true especially in large Bohemian cities. Respect that and your religion will also be respected.",
+    "Czechs are fairly reserved and generally respect others' personal space, for example, Czechs do not usually greet strangers unless introduced by someone. You may offer someone to help with something, such as carrying something heavier, although the social ethics do not require doing so.",
+    "Czech are usually not very easy-going when around acquaintances or when it comes to friendships. You will not see as many heart emoji exchanged in chats as you would in southern-European countries, for example.",
+    "Always say hello (Dobrý den) and goodbye (Na shledanou) when you enter and leave a small shop, as it is polite.",
+    "While dining at a restaurant with a host's family it is customary for them to pay the bill, the opposite of most Western standards. Don't assume they will – but also don't be surprised if they do.",
+    "When entering a Czech household, always remove your shoes. Czechs usually wear slippers when inside a house and never their outdoor shoes. Depending on how traditional the host family are, they may insist you change immediately into house shoes as a hygiene precaution, though this is rare. At the very least they will offer you some to keep your feet warm.",
+    "Mentioning Czech towns and places with their former German names, when asking for directions (e.g. referring to Budweis instead of České Budějovice) may cause confusion and may be regarded as offensive and disrespectful towards the Czech people. You should avoid using the word \"Sudeten\" or \"Sudetenland,\" especially when visiting that region.",
+    "The vast majority of Moravians will take no offence to being called Czechs, and consider themselves to be both. If you are attempting to speak Czech, beware of the complexities and slight differences between the terms Čechy (Bohemia) and Česko (Czech Republic or Czechia). Much like a Welshman or Scotsman wouldn't take too kindly to his country being called England, or a Frisian might raise an eyebrow over his country being called Holland, using the term Čechy (Bohemia) to refer to the entire Czech Republic may not be appreciated by a Moravian. However, since there are no mainstream separatist movements in Moravia, and there is definitely no ethnic conflict, it is infinitely more likely you'll be showered with kisses and plied with alcohol for simply making an attempt to speak Czech – but it is good to know that Moravia exists, as sometimes Czechians are saying \"I am going to Moravia\" or similarly things. It also applies on Silesia that one part is in Czech republic and second in Poland."
+   ],
+   "talk": [
+    "The official language of the Czech Republic is Czech.",
+    "Czech is a Slavic language closely related to Slovak and Polish, and distantly related to Russian, Ukrainian, Bulgarian and Serbian. If you are a speaker of any of these languages, picking up Czech should be relatively easy. Slovak is more or less mutually intelligible with Czech.",
+    "English is the most popular foreign language in the Czech Republic and has been widely studied in schools since the dissolution of Czechoslovakia in 1993. It is widely spoken by Czech people who grew up since then. However, Czechs who grew up under communism usually do not speak English.",
+    "Most Czechs speak a second and often a third language. English is the most widely known, with German the most widely spoken second language among older people. Russian was compulsory in all schools during the communist era, so most older people who grew up under communism speak at least some Russian (and often pretty well). However the connection with the communist era and the Soviet-led invasion in 1968 has given it some negative connotations, and some locals might find it offensive to be addressed in Russian. You should always begin the conversation in Czech and ask if the other person speaks Russian before proceeding, and only use Russian if they agree to or as a last resort. Other languages, like French or Spanish, are also taught in some schools. However, even if the person you are talking to does know English, they still like attempts to speak Czech.",
+    "The Czech language is very difficult for English-speakers to grasp, especially for those who are not familiar with another Slavic language. However, if you can learn the alphabet (and the corresponding letters with accents), then pronunciation is easy as each letter usually corresponds to one sound – Czechs pronounce every letter of a word, with the stress falling on the first syllable. The combination of consonants in some words may seem mind-bogglingly hard, but it is worth the effort!",
+    "The Czech language has many local dialects, especially in Moravia. Some dialects are so different that they can sometimes be misunderstood even by a native Czech speaker from a different region. However all Czech people understand the standard Czech (as spoken in TV, written in newspapers and taught in schools) and should be able to speak it. Some of them are even unable to speak standard Czech but write it correctly. The dialects are endangered by centralization.",
+    "The vocabularies of Czech and Slovak are similar, with occasional words not understood. The younger generation born after the dissolution of Czechoslovakia is growing apart in the two separate countries, and they have problems understanding one another."
+   ]
+  },
+  {
+   "name": "Slovakia",
+   "iso2": "SK",
+   "share": 47,
+   "cldrStatus": null,
+   "url": "https://en.wikivoyage.org/wiki/Slovakia",
+   "rev": 5443204,
+   "respect": [
+    "Slovaks are friendly and peaceful people living in a free, democratic state. There are not really issues that would provoke actual hostility or trouble. Usually the worst thing that can happen is that you would be thought a bit boorish and have some history explained to you over a beer. However, it pays to be respectful and sensitive when discussing certain topics.",
+    "Slovaks are quite hospitable, and if they invite you into their home, expect to be well looked after and offered a variety of food and drinks. If you are invited in for lunch, expect a 2-3 course meal just as for dinner, as lunch is traditionally the main meal of the day. It is considered polite to bring a small gift for the host, such as a bottle of wine or good spirit, a box of chocolates, or a small bouquet of flowers, but never give money as it would be felt that you are trying to pay for the hospitality.",
+    "Most people do not use their outdoor shoes inside for hygienic reasons, so take your shoes off in the hallway when entering somebody's home. Don't worry, they will find you a spare pair of slippers to keep your feet warm.",
+    "When dining in a restaurant with the host's family, it is customary for them to pick the bill. This might not happen, but don't be surprised if they do.",
+    "When being introduced to or meeting someone, even for the first time, it is not uncommon to kiss each other on the cheek once or twice (depending on the region) instead of shaking hands. As exception, doing so is not common between males. Do not be alarmed, and remember that this is not a sexual gesture.",
+    "Remember that Slovakia is a separate nation that has been independent since 1993, when Czechoslovakia split into the Slovak Republic and the Czech Republic. For most of its history it was a part of other multinational states, especially the Austrian Empire, Austria-Hungary and lastly Czechoslovakia. Therefore, some people may be sensitive when it comes to nationality issues. There is no hostility or resentment when it comes to the Velvet divorce that split Czechoslovakia, and the two nations remain very amicable, if not having some rivalry in soccer and ice hockey. Do not refer to Slovakia as a part of another state, or get it mixed up with the similar-sounding Slovenia, and you should be fine.",
+    "Slovakia's position during World War II was quite complex, and this topic is best avoided when speaking to nationalists. Similarly, the decades of communism left its mark on the country and this can be a sensitive topic like the Slovak State during World War II. Slovakia, while formerly a part of the Eastern Bloc, has never been a part of the Soviet Union or the Russian Empire. Many Slovaks still harbour much resentment against Russia due to the decades of Soviet domination. You should avoid being overly enthusiastic about Russia even if you are the most ardent Russophile in the world, as doing so may arouse strong emotions among the locals.",
+    "The relations with the Roma minority are sometimes quite strained and some people may hold strong views on the subject. It's best to educate yourself about the situation of minorities in Slovakia before getting into any kind of conversation or debate.",
+    "Like in many Central European countries, the use of the Nazi salute is a criminal offence. Denying, approving of or justifying the Holocaust or other crimes against humanity committed by either the fascist or communist regimes of Europe is also a criminal offence and punishable by up to 3 years of imprisonment.",
+    "Despite the rise of neo-fascism in the 2010s, the majority of the population condemns any behaviour or remarks that even remotely resemble fascist views or opinions. Unfortunately, the seriousness of the topic is flouted by much of the younger generation, especially due to the poor quality of the education system. As such, you might be able to get away with remarks or opinions that would never be tolerated elsewhere. Do not come into Slovakia with such expectations, however."
+   ],
+   "talk": [
+    "The official and most widely-spoken language is Slovak. In some parts of the country, especially in the east, dialects are used which may sound quite different from the codified language. However, understanding the official language should rarely be a problem and attempts to speak Slovak will be appreciated.",
+    "Slovak is written using the same Roman characters that English uses, with some added accents or diacritics, so Western travellers won't have any trouble reading signs and maps. While some words are tongue twisters, the knowledge of the alphabet including the letters with diacritics will go a long way as Slovaks pronounce every letter of a word with the stress always on the first syllable (it may be on the second syllable in some eastern dialects).",
+    "Czech and Slovak are mutually intelligible, yet distinct languages. At first, one might think they are dialects of each other — older people in both countries tend to understand the other language better than younger people who were born after the breakup of Czechoslovakia. Polish is also in the West Slavic language family, and shares partial mutual intelligibility with Slovak. Other Slavic languages are not mutually intelligible with Slovak, but as they share some similarities, knowing one of them will make it easier for you to learn Slovak.",
+    "Since the territory of Slovakia was under Hungarian influence for centuries, there is a significant Hungarian-speaking minority of 9.7%. Most of the Hungarians live in southern regions of the country and some of them speak little to no Slovak. Other Slovaks however normally do not speak or understand the Hungarian language.",
+    "English is widely spoken by younger adults who grew up after the fall of communism, but rarely by older people who grew up under communist rule. Older residents, as well as people working in the tourism industry, may know some German and Russian. People born between 1935 and 1980 will have learned Russian in school, though few Slovaks will appreciate being spoken to in Russian as this language has some negative connotations due to the Soviet domination. In the east Rusyn, an East Slavic language closely related to Ukrainian, is spoken. It is also intelligible with Russian to some extent."
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Czech phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Czech_phrasebook",
+  "rev": 5262184,
+  "pronunciation": [
+   "Pronunciation is very simple, since words are pronounced the same way as they are written. You only need to know, how to pronounce each letter.",
+   "Unlike e.g. Spanish, the accent doesn't mean a vowel is stressed. It means it's long. Czech is basically an unstressed language (all syllables given equal stress), but the (light) stress is always on the first syllable.",
+   "a: like 'u' in \"cup\" [uh]",
+   "e: like 'e' in \"red\" [eh]",
+   "i: like 'i' in \"bit\" [ih]",
+   "o: like 'o' in \"bore\" [oh]",
+   "u: like 'u' in \"put\" [oo]",
+   "y: same as 'i' [ih]",
+   "á: like 'a' in \"far\" [aa]",
+   "é: not found in English, but just stretch out the e sound",
+   "í: like 'ee' in \"spleen\" [ee]",
+   "ó: stretch out the o sound",
+   "ú/ů: like 'oo' in \"pool\" [ooh]",
+   "ý: like 'ee' in \"speed\" [ee] (and exactly the same pronunciation as í)",
+   "The Czech vowel \"ě\" is pronounced in one of three ways, depending on the preceding letter.",
+   "dě, tě, ně: pronounced as though they were written ďe, ťe, ňe — the preceding consonant is softened and the e is pronounced [eh]",
+   "mě: pronounced as though it was written mňe — a soft n, like the Spanish ñ, is inserted and the e is pronounced [eh]",
+   "in all other cases (bě, pě, vě): ě is pronounced 'ye' as in \"yet\" but in a middle of a word 'ie' in \"miedo\"",
+   "Consonants r and l are used also as syllabic (sonant), i. e. they stand as vowels. That's why they can shape seemingly unpronounceable groups of consonants as in the words zmrzlina, scvrnkls, zmrd, čtvrthrst, skrz etc.",
+   "b: like 'b' in \"bed\"",
+   "c: like 'ts' in \"bits\"",
+   "č: like 'ch' in \"child\"",
+   "d: like 'd' in \"dog\"; dě, di, dí like ďe, ďi, ďí",
+   "ď: like 'd' in \"duty\" (UK)",
+   "f: like 'f' in \"for\"",
+   "g: like 'g' in \"go\"",
+   "h: like 'h' in \"help\"",
+   "ch: like 'ch' in the Scottish word \"Loch\"",
+   "j: like 'y' in \"yell\"",
+   "k: like 'k' in \"king\"",
+   "l: like 'l' in \"love\"",
+   "m: like 'm' in \"mother\"",
+   "n: like 'n' in \"nice\"; ně, ni, ní like ňe, ňi, ňí",
+   "ň: like 'ñ' in Spanish \"señor\"",
+   "p: like 'p' in \"pig\"",
+   "q: like 'q' in \"quest\" (very rare)",
+   "r: like Scottish 'r' (a.k.a. rolling 'r')",
+   "ř: like 'rzh'; is like the trilled 'r' and the 'su' in \" pleasure \" together, the tip of your tongue should vibrate loosely. Like \"diversion\". (This sound is very difficult for foreigners.)",
+   "s: like 's' in \"hiss\"",
+   "š: like 'sh' in \"cash\"",
+   "t: like 't' in \"top\"; tě, ti, tí like ťe, ťi, ťí",
+   "ť: like 't' in \"tube\" (UK)",
+   "v: like 'v' in \"victory\"",
+   "w: like 'v' in \"victor\" (rarely used in Czech words, however used in German-originated proper nouns or words of Polish origin)",
+   "x: like 'cks' in \"kicks\"",
+   "z: like 'z' in \"zebra\"",
+   "ž: like 's' in \"measure\"",
+   "Diphthongs are sounds that consist of two vowels within the same syllable (like in the English word \"house\").",
+   "au: like 'ow' in \"cow\"",
+   "eu: like 'eu' in \"Europa\"",
+   "ou: like 'o' in \"go\"",
+   "sh: is not digraph, but two separate consonats, not like the \"sh\" in \"ship\" but rather 's' followed by 'h' as in glass house. Because of the voice assimilation, it is pronounced usually as 's' followed by 'ch' in Bohemian dialects, or as 'z' followed by 'h' in Moravian dialects.",
+   "Czech writing is very phonetic but there are some anomalies. Preschool children usually write such words in phonetic spelling.",
+   "voice assimilation at the bottom: some voiced consonant are pronounced as voiceless at the bottom of the word: mráz is pronounced as mrás, hřib as hřip, led as let, výtah as výtach, úsměv as úsmňef etc. The letter ř is used for voiced as well as voiceless variant.",
+   "voice assimilation in the group of consonants: some couples or groups of voiced and voiceless consonant influences one another (roztok is pronounced as rostok, pod stromem is pronounced as potstromem). In case of h, the assimilation depends on the dialect: generally, Bohemian dialects prefer the voiceless, Moravian dialects prefer the voice (na shledanou is pronounced as na schledanou or as na zhledanou). Sonor consonants (m, n, j, r, l) are never voiceless even if they are near a voiceless consonant and commonly they don't change the neighboring consonant.",
+   "doubled consonants: in some cases, two equal consonant letters are next to each other. In some cases they fuse (cenný is pronounced as cený, měkký is pronounced as mňeký) but on some cases they must be pronounced separately: samoobsluha as samo-obsluha, nejjasnější as nej-jasňejší etc. The fused pronunciation can give a different meaning (nej- means most, ne- means un-)",
+   "fusion and omission: in popular and not careful pronunciation, some groups of consonants can merge and some consonants can be missed. Dětský is often pronounced as ďecký, dcera as cera, pojď sem can sound pocem, jestli as esi, jsem as sem, kdyby as dyby, všiml sis as šimsis, jestli sis všiml as esisisišim etc."
+  ],
+  "register": [],
+  "phrases": [
+   {
+    "en": "OPEN",
+    "t": "Otevřeno",
+    "pron": "OH-teh-VRZHEH-noh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "CLOSED",
+    "t": "Zavřeno",
+    "pron": "ZAH-vrzheh-noh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "ENTRANCE",
+    "t": "Vchod",
+    "pron": "fkhot",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "EXIT",
+    "t": "Východ",
+    "pron": "VEE-khot",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "PUSH",
+    "t": "Tam",
+    "pron": "tahm",
+    "note": "on a door",
+    "section": "Basics"
+   },
+   {
+    "en": "PULL",
+    "t": "Sem",
+    "pron": "sehm",
+    "note": "on a door",
+    "section": "Basics"
+   },
+   {
+    "en": "TOILET",
+    "t": "Toalety/WC, Záchod(y)",
+    "pron": "TO-a-LEH-tih/ VEH TSEH / ZAHH-khoht",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "MEN",
+    "t": "Muži/Páni",
+    "pron": "MOO-zhih/ PAHH-nih",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "WOMEN",
+    "t": "Ženy/Dámy",
+    "pron": "ZHEH-nih/ DAHH-mih",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "NO ENTRY",
+    "t": "Vstup zakázán, Zákaz vstupu",
+    "pron": "FSTOOP ZAH-kahh-zahhn",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "Dobrý den.",
+    "pron": "DOH-bree dehn",
+    "note": "formal, literally good day",
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "Ahoj.",
+    "pron": "ahoy",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "Jak se máte? – used really as a question!",
+    "pron": "yahk seh MAA-teh?",
+    "note": "formal",
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "Jak se máš? – used really as a question!",
+    "pron": "yahk seh MAA-sh?",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "Fine, thank you.",
+    "t": "Dobře, děkuji.",
+    "pron": "DOH-brzheh, DYEH-koo-yih.",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "Jak se jmenuješ?",
+    "pron": "yahk seh YMEH-noo-yehsh?",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "My name is ______.",
+    "t": "Jmenuji se ______.",
+    "pron": "YMEH-noo-ee seh _____.",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Nice to meet you.",
+    "t": "Těší mě.",
+    "pron": "TYEH-shee myeh.",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please.",
+    "t": "Prosím",
+    "pron": "Proseem",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you.",
+    "t": "Děkuji.",
+    "pron": "Dyekooyih.",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "You're welcome.",
+    "t": "Rádo se stalo.",
+    "pron": "Raado seh stulo.",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes.",
+    "t": "Ano.",
+    "pron": "AH-noh.",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No.",
+    "t": "Ne.",
+    "pron": "neh.",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me, I am sorry.",
+    "t": "Promiňte",
+    "pron": "PROH-mih-nyteh",
+    "note": "getting attention",
+    "section": "Basics"
+   },
+   {
+    "en": "I'm sorry.",
+    "t": "Je mi to líto.",
+    "pron": "yeh mee toh LEE-toh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye.",
+    "t": "Na shledanou.",
+    "pron": "NAHSH-leh-dah-noh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I can't speak Czech [well].",
+    "t": "Neumím [moc dobře] mluvit česky",
+    "pron": "Neh-oomeem [mots dobrzheh] mloovit cheskee.",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak English?",
+    "t": "Mluvíte anglicky?",
+    "pron": "Mlooveeteh unglitskee?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Is there someone here who speaks English?",
+    "t": "Je tady někdo, kdo mluví anglicky?",
+    "pron": "Yeh tuhdih nyegdo gdo mloovee uhnglitskee?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Help!",
+    "t": "Pomoc!",
+    "pron": "POH-mohts!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Look out!",
+    "t": "Pozor!",
+    "pron": "Pozor!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning.",
+    "t": "Dobré ráno",
+    "pron": "DOH-brehh RAHH-noh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good evening.",
+    "t": "Dobrý večer",
+    "pron": "DOH-bree VEH-chehr",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night.",
+    "t": "Dobrou noc",
+    "pron": "DOH-broh nohts",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand.",
+    "t": "Nerozumím",
+    "pron": "NEH-roh-zoo-meem",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where is the toilet?",
+    "t": "Kde je záchod?",
+    "pron": "Gdeh yeh ZAHH-khoht?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Leave me alone.",
+    "t": "Nechte mě být.",
+    "pron": "NEHKH-teh myeh beet",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Don't touch me!",
+    "t": "Nedotýkejte se mě!",
+    "pron": "NEH-doh-tee-keh-teh seh myeh!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'll call the police.",
+    "t": "Zavolám policii",
+    "pron": "ZAH-voh-laam POH-lee-tsee",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Police!",
+    "t": "Policie!",
+    "pron": "POH-lee-tsee-eh!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Stop! Thief!",
+    "t": "Stůj, zloději!",
+    "pron": "stooyeh / ZLOH-dyehy!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need your help.",
+    "t": "Potřebuji vaši pomoc.",
+    "pron": "POHT-rzheh-boo-yee VAH-shee POH-mots",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "It's an emergency.",
+    "t": "Je to nouzová situace.",
+    "pron": "yeh toh NO-zoh-vaa SIH-to-ah-tseh",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm lost.",
+    "t": "Jsem ztracen",
+    "pron": "YEH-sehm ZTRAH-tsehn",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I've lost my bag.",
+    "t": "Ztratil jsem tašku",
+    "pron": "ZTRAH-til yeh-sehm TAHSH-koo",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I've lost my wallet.",
+    "t": "Ztratil jsem peněženku",
+    "pron": "ZTRAH-til yeh-sehm PEH-ehh-zhehn-koo",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm sick.",
+    "t": "Je mi špatně.",
+    "pron": "yeh mee SHPAH-tnehh",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I've been injured.",
+    "t": "Jsem zraněn",
+    "pron": "YEH-sehm ZRAH-nehhn",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need a doctor.",
+    "t": "Potřebuji doktora",
+    "pron": "POHT-rgeh-boo-yee DOHK-toh-rah",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Can I use your phone?",
+    "t": "Mohu použít váš telefon?",
+    "pron": "MOH-hoo pwoh-zheet vaash TEH-leh-fohn?",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "0",
+    "t": "nula",
+    "pron": "NOO-lah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1",
+    "t": "jeden/jedna/jedno",
+    "pron": "YEH-dehn/ YEHD-nah/YEHD-noh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2",
+    "t": "dva/dvě",
+    "pron": "dvah/ dvyeh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "3",
+    "t": "tři",
+    "pron": "trzhee",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "4",
+    "t": "čtyři",
+    "pron": "CHTEE-rzhee",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "5",
+    "t": "pět",
+    "pron": "pyeht",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "6",
+    "t": "šest",
+    "pron": "shehst",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "7",
+    "t": "sedm",
+    "pron": "SEH-duhm",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "8",
+    "t": "osm",
+    "pron": "OH-suhm",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "9",
+    "t": "devět",
+    "pron": "DEH-vyeht",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10",
+    "t": "deset",
+    "pron": "DEH-seht",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "11",
+    "t": "jedenáct",
+    "pron": "YEH-deh-naatst",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "12",
+    "t": "dvanáct",
+    "pron": "DVAH-naatst",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "13",
+    "t": "třináct",
+    "pron": "TRZHEE-naatst",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "14",
+    "t": "čtrnáct",
+    "pron": "CHTR-naatst",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "15",
+    "t": "patnáct",
+    "pron": "PAHT-naatst",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "16",
+    "t": "šestnáct",
+    "pron": "SHEST-naatst",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "17",
+    "t": "sedmnáct",
+    "pron": "SEH-duhm-naatst",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "18",
+    "t": "osmnáct",
+    "pron": "OH-suhm-naatst",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "19",
+    "t": "devatenáct",
+    "pron": "DEH-vah-teh-naatst",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "20",
+    "t": "dvacet",
+    "pron": "DVAH-tseht",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "21",
+    "t": "dvacet jedna",
+    "pron": "DVAH-tseht YEHD-nah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "22",
+    "t": "dvacet dva",
+    "pron": "DVAH-tseht dvah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "23",
+    "t": "dvacet tři",
+    "pron": "DVAH-tseht trzhih",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "30",
+    "t": "třicet",
+    "pron": "TRZHIH-tseht",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "40",
+    "t": "čtyřicet",
+    "pron": "CHTIH-rzhih-tseht",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "42",
+    "t": "čtyřicet dva",
+    "pron": "CHTIH-rzhih-tseht dvah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "50",
+    "t": "padesát",
+    "pron": "PAH-deh-saat",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "60",
+    "t": "šedesát",
+    "pron": "SHEH-deh-saat",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "70",
+    "t": "sedmdesát",
+    "pron": "SEH-duhm-deh-saat",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "80",
+    "t": "osmdesát",
+    "pron": "OH-suhm-deh-saat",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "90",
+    "t": "devadesát",
+    "pron": "DEH-vah-deh-saat",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100",
+    "t": "sto",
+    "pron": "stoh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "175",
+    "t": "sto sedmdesát pět",
+    "pron": "stoh SEH-duhm-deh-saat pyeht",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "200",
+    "t": "dvě stě",
+    "pron": "dvyeh styeh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "300",
+    "t": "tři sta",
+    "pron": "trzhih stah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1000",
+    "t": "tisíc",
+    "pron": "TIH-seehts",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2000",
+    "t": "dva tisíce",
+    "pron": "dvah TIH-see-tseh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "3758",
+    "t": "tři tisíce sedm set padesát osm",
+    "pron": "trzhih TEE-see-tseh sehdm seht PAH-deh-saat ohsm",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000",
+    "t": "milion",
+    "pron": "MIH-lyohn",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000,000",
+    "t": "miliarda",
+    "pron": "MIH-lyahr-dah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000,000,000",
+    "t": "bilion",
+    "pron": "BIH-lyohn",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "number _____",
+    "t": "číslo _____",
+    "pron": "CHEES-loh",
+    "note": "train, bus, etc.",
+    "section": "Numbers"
+   },
+   {
+    "en": "half",
+    "t": "půl",
+    "pron": "pool",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "less",
+    "t": "méně (než)",
+    "pron": "MEHH-nyeh (nehzh)",
+    "note": "than",
+    "section": "Numbers"
+   },
+   {
+    "en": "more",
+    "t": "více (než)",
+    "pron": "VEE-tseh (nehzh)",
+    "note": "than",
+    "section": "Numbers"
+   },
+   {
+    "en": "now",
+    "t": "teď",
+    "pron": "tehtdd",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "later",
+    "t": "později",
+    "pron": "POHZ-dyeh-yih",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "before",
+    "t": "před",
+    "pron": "przhehd",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "morning",
+    "t": "ráno",
+    "pron": "RAHH-noh",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "afternoon",
+    "t": "odpoledne",
+    "pron": "OHD-poh-lehd-neh",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "evening",
+    "t": "večer",
+    "pron": "VEH-chehr",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "night",
+    "t": "noc",
+    "pron": "nohts",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "one o'clock AM",
+    "t": "jedna hodina",
+    "pron": "YEHD-nah HOH-dih-nah",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock AM",
+    "t": "dvě hodiny",
+    "pron": "dvyeh HOH-dih-nih",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "noon",
+    "t": "poledne",
+    "pron": "POH-lehd-neh",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "one o'clock PM",
+    "t": "třináct hodin",
+    "pron": "TRZHIH-naatst HOH-dihn",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock PM",
+    "t": "čtrnáct hodin",
+    "pron": "CHTR-naatst HOH-dihn",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "midnight",
+    "t": "půlnoc",
+    "pron": "POOL-nohts",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "_____ minute",
+    "t": "_____ minuta (if 2-4 then minuty, else minut)",
+    "pron": "mee-NOO-tah, mee-NOO-tih, MEE-noot",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ hour",
+    "t": "_____ hodina (if 2-4 then hodiny, else hodin)",
+    "pron": "hoh-DIH-nah, hoh-DIH-nih, HOH-dihn",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ day",
+    "t": "_____ den (if 2-4 then dny, else dní)",
+    "pron": "dehn, dnih, dnee",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ week",
+    "t": "_____ týden (if 2-4 then týdny, else týdnů)",
+    "pron": "TOO-dehn, TOOD-nih, TOOD-noo",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ month",
+    "t": "_____ měsíc (if 2-4 then měsíce, else měsíců)",
+    "pron": "MJEH-sihk, MJEH-sih-tseh, MJEH-sih-tsoo",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ year",
+    "t": "_____ rok (if 2-4 then roky/léta, else roků/let)",
+    "pron": "rohk, ROH-kih/LAIR-tah, ROH-koo/leht",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "day",
+    "t": "den",
+    "pron": "dehn",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "night",
+    "t": "noc",
+    "pron": "nohts",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "afternoon",
+    "t": "odpoledne",
+    "pron": "OHT-poh-lehd-neh",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "morning",
+    "t": "dopoledne",
+    "pron": "DOH-poh-lehd-neh",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "today",
+    "t": "dnes",
+    "pron": "dnehs",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "tonight",
+    "t": "dnes večer",
+    "pron": "dnehs VEH-chehr",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "yesterday",
+    "t": "včera",
+    "pron": "FCHEH-rah",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "yesterday evening",
+    "t": "včera v noci",
+    "pron": "FCHEH-rah veh NOH-tsee",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "the day before yesterday",
+    "t": "předevčírem",
+    "pron": "PRZHEH-dehf-chee-rehm",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "tomorrow",
+    "t": "zítra",
+    "pron": "ZEE-trah",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "the day after tomorrow",
+    "t": "pozítří",
+    "pron": "POH-zee-trzhee",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "this week",
+    "t": "tento týden",
+    "pron": "TEHN-toh TEE-dehn",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "last week",
+    "t": "minulý týden",
+    "pron": "MIH-noo-lee TEE-dehn",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "next week",
+    "t": "příští týden",
+    "pron": "PRZHEESH-tee TEE-dehn",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Monday",
+    "t": "pondělí",
+    "pron": "POHN-dyeh-lee",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Tuesday",
+    "t": "úterý",
+    "pron": "OO-teh-ree",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Wednesday",
+    "t": "středa",
+    "pron": "STRZHEH-dah",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Thursday",
+    "t": "čtvrtek",
+    "pron": "CHTVR-tehk",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Friday",
+    "t": "pátek",
+    "pron": "PAA-tehk",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Saturday",
+    "t": "sobota",
+    "pron": "SOH-boh-tah",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Sunday",
+    "t": "neděle",
+    "pron": "NEH-dyeh-leh",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "January",
+    "t": "leden",
+    "pron": "LEH-dehn",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "February",
+    "t": "únor",
+    "pron": "OO-nohr",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "March",
+    "t": "březen",
+    "pron": "BRZHEH-zehn",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "April",
+    "t": "duben",
+    "pron": "DOO-behn",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "May",
+    "t": "květen",
+    "pron": "KVYEH-tehn",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "June",
+    "t": "červen",
+    "pron": "CHEHR-vehn",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "July",
+    "t": "červenec",
+    "pron": "CHER-veh-nehts",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "August",
+    "t": "srpen",
+    "pron": "SAIR-pehn",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "September",
+    "t": "září",
+    "pron": "ZAH-rzhee",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "October",
+    "t": "říjen",
+    "pron": "RZHEE-yehn",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "November",
+    "t": "listopad",
+    "pron": "LEES-toh-pahd",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "December",
+    "t": "prosinec",
+    "pron": "PROH-see-nehts",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "black",
+    "t": "černá",
+    "pron": "CHEHR-nahh",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "white",
+    "t": "bílá",
+    "pron": "BEE-lahh",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "gray",
+    "t": "šedá",
+    "pron": "SHEH-dahh",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "red",
+    "t": "červená",
+    "pron": "CHEHR-veh-nahh",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "blue",
+    "t": "modrá",
+    "pron": "MOH-drahh",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "yellow",
+    "t": "žlutá",
+    "pron": "ZHLOO-tahh",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "green",
+    "t": "zelená",
+    "pron": "ZEH-leh-nahh",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "orange",
+    "t": "oranžová",
+    "pron": "OH-rahn-zhoh-vahh",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "purple",
+    "t": "fialová",
+    "pron": "FYAH-loh-vahh",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "brown",
+    "t": "hnědá",
+    "pron": "HNYEH-dahh",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "pink",
+    "t": "růžová",
+    "pron": "ROO-zhoh-vahh",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "car",
+    "t": "auto",
+    "pron": "OW-toh",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "taxi",
+    "t": "taxík (taxi can be used too)",
+    "pron": "TAH-kseek",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "bus",
+    "t": "autobus",
+    "pron": "OW-toh-boos",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "van",
+    "t": "dodávka",
+    "pron": "DOH-daav-kah",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "carriage/wagon",
+    "t": "vagón",
+    "pron": "VAH-gohhn",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "truck",
+    "t": "kamion",
+    "pron": "KAH-myohn",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "train",
+    "t": "vlak",
+    "pron": "vlahk",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "trolley",
+    "t": "trolejbus",
+    "pron": "TROH-lay-boos",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "tram",
+    "t": "tramvaj",
+    "pron": "TRAHM-vai",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "airplane",
+    "t": "letadlo",
+    "pron": "LEH-tahd-loh",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "airline",
+    "t": "letecká společnost",
+    "pron": "LEH-tehts-kaa spoh-lech-nost",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "helicopter",
+    "t": "helikoptéra",
+    "pron": "HEH-lee-kohp-tehh-rah",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "boat",
+    "t": "loď",
+    "pron": "lohj",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "ship",
+    "t": "loď",
+    "pron": "lohdj",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "ferry",
+    "t": "trajekt",
+    "pron": "TRAI-ehkt",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "bicycle",
+    "t": "kolo, bicykl",
+    "pron": "KOH-loh / BIH-tsykl",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "motorcycle",
+    "t": "motocykl",
+    "pron": "MOH-toh-tsykl",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "subway",
+    "t": "metro",
+    "pron": "MEH-troh",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "Could I rent a car/bicycle/boat/van?",
+    "t": "Mohl bych si půjčit auto/bicykl/loď/nákladní vůz?",
+    "pron": "mohl bihkh POOY-chiht OW-toh/BIH-tsykl/lohj/NAA-klahd-nee vooz?",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "How much is the ferry/tram/trolley?",
+    "t": "Kolik stojí jízda v trajektu/tramvaji/trolejbusu?",
+    "pron": "KOH-lihk stoyeeh yeezdah v TRAI-ehktoo/TRAHM-vaii/TROH-lay-boosuh?",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "How much is a ticket to _____?",
+    "t": "Kolik stojí jízdenka do _____?",
+    "pron": "KOH-lihk STOH-yee YEEZ-dehn-kah doh",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "One ticket to _____, please.",
+    "t": "Jednu jízdenku do _____, prosím.",
+    "pron": "YEHD-noo YEEZ-dehn-koo doh, PROH-seem",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where does this train/bus go?",
+    "t": "Kam jede tento vlak/autobus?",
+    "pron": "kahm YEH-deh TEHN-toh vlahk/OW-toh-boos?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where is the train/bus to _____?",
+    "t": "Kde je vlak/autobus do _____?",
+    "pron": "GDEH yeh vlahk/OW-toh-boos doh",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Does this train/bus stop in _____?",
+    "t": "Staví tento vlak/autobus v _____?",
+    "pron": "STAH-vee TEHN-toh vlahk/OW-toh-boos vuh",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "When does the train/bus for _____ leave?",
+    "t": "Kdy odjíždí vlak/autobus do _____?",
+    "pron": "GDIH OHT-yee-zhdyee vlahk/OW-toh-boos doh",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "When will this train/bus arrive in _____?",
+    "t": "Kdy přijede tento vlak/autobus do _____?",
+    "pron": "GDIH PRZHIH-yeh-deh TEHN-toh vlahk/OW-toh-boos doh",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Next stop",
+    "t": "_____.: Příští zastávka: _____.",
+    "pron": "PRZHIH-shtee zahs-TAHHV-kah",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "How do I get to _____?",
+    "t": "Jak se dostanu do/k/na _____?",
+    "pron": "YAHK seh DOHS-tah-noo doh/k/nah?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the train station?",
+    "t": "...na vlakové nádraží?",
+    "pron": "nah VLAH-koh-vehh NAHH-drah-zhee?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the bus station?",
+    "t": "...na autobusové nádraží?",
+    "pron": "nah OW-toh-buh-soh-vehh NAH-drah-zhee?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the airport?",
+    "t": "...na letiště?",
+    "pron": "nah LEH-tihsh-tjeh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...downtown?",
+    "t": "...do centra?",
+    "pron": "doh TSEHN-trah?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the youth hostel?",
+    "t": "...do hostelu/ubytovny pro mládež?",
+    "pron": "doh HOHS-teh-luh/OO-byh-toh-vnee proh mlah-dezh?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the _____ hotel?",
+    "t": "...do hotelu _____?",
+    "pron": "doh HOH-teh-luh?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the American/Canadian/Australian/British consulate?",
+    "t": "...k americkému/kanadskému/australskému/britskému konzulátu?",
+    "pron": "kuh AH-meh-rihts-kehh-muh/KAH-nahds-kehh-muh/OWS-trahls-kehh-muh/BRIHTS-kehh-muh KOHN-zuh-lahh-tuh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Where are there a lot of...",
+    "t": "Kde je tu mnoho/hodně...",
+    "pron": "gdeh yeh tuh MNOH-hoh/HOHD-njeh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...hotels?",
+    "t": "...hotelů?",
+    "pron": "HOH-teh-loo",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...restaurants?",
+    "t": "...restaurací?",
+    "pron": "REHS-tow-rah-tsee",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...bars?",
+    "t": "...barů?",
+    "pron": "BAHR-doo",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...sites to see?",
+    "t": "...míst k vidění?",
+    "pron": "meest kuh VIH-dyeh-nee?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Can you show me on the map?",
+    "t": "Můžete mi ukázat na mapě?",
+    "pron": "MOO-zheh-teh mih UH-kahh-zaht nah MAH-pyeh?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "street",
+    "t": "ulice",
+    "pron": "OO-lih-tseh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "road/highway",
+    "t": "silnice",
+    "pron": "SIHL-nih-tseh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "avenue",
+    "t": "avenue",
+    "pron": "AH-veh-new",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "boulevard",
+    "t": "bulvár",
+    "pron": "BOOL-vaar",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn left.",
+    "t": "Odbočte vlevo.",
+    "pron": "OHD-bohch-teh VLEH-voh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn right.",
+    "t": "Odbočte vpravo.",
+    "pron": "OHD-bohch-teh VPRAH-voh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "left",
+    "t": "vlevo",
+    "pron": "VLEH-voh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "right",
+    "t": "vpravo",
+    "pron": "VPRAH-voh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "straight ahead",
+    "t": "rovně",
+    "pron": "ROHV-njeh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "towards the _____",
+    "t": "směrem k _____",
+    "pron": "SMJEH-rehm kuh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "past the _____",
+    "t": "za _____",
+    "pron": "zah",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "before the _____",
+    "t": "před _____",
+    "pron": "przhehd",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Watch for the _____.",
+    "t": "Hledejte _____.",
+    "pron": "HLEH-day-teh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "intersection",
+    "t": "křižovatka",
+    "pron": "KRZHIH-zhoh-vaht-kah",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "north",
+    "t": "sever",
+    "pron": "SEH-vehr",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "south",
+    "t": "jih",
+    "pron": "yih",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "east",
+    "t": "východ",
+    "pron": "VEE-khohd",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "west",
+    "t": "západ",
+    "pron": "ZAHH-pahd",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "uphill",
+    "t": "nahoru",
+    "pron": "NAH-hoh-ruh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "downhill",
+    "t": "dolů",
+    "pron": "DOH-loo",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Taxi!",
+    "t": "Taxík!",
+    "pron": "TAHK-seek!",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me to _____, please.",
+    "t": "Vezměte mě do/k/na _____, prosím.",
+    "pron": "VEHZ-myeh-teh mnyeh doh/kuh/nah, PROH-seem",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "How much does it cost to get to _____?",
+    "t": "Kolik to stojí do/k/na _____?",
+    "pron": "KOH-lihk toh STOH-yee doh/kuh/nah?",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me there, please.",
+    "t": "Vezměte mě tam, prosím.",
+    "pron": "VEHZ-myeh-teh mnyeh tahm, PROH-seem",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Do you have any rooms available?",
+    "t": "Máte volné pokoje?",
+    "pron": "MAHH-teh VOHL-nair POH-koh-yeh?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "How much is a room for one person/two people?",
+    "t": "Kolik stojí pokoj pro jednu osobu/dvě osoby?",
+    "pron": "KOH-lihk STOH-yee POH-koy proh YEHD-nuh OH-soh-buh/dvyeh OH-soh-bih?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Does the room come with...",
+    "t": "Je v tom pokoji...",
+    "pron": "yeh vuh tohm POH-koy-ih",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bedsheets?",
+    "t": "...povlečení?",
+    "pron": "POH-vleh-cheh-nee?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a bathroom?",
+    "t": "...koupelna?",
+    "pron": "KOH-pehl-nah?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a telephone?",
+    "t": "...telefon?",
+    "pron": "TEH-leh-fohn?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a TV?",
+    "t": "...televize?",
+    "pron": "TEH-leh-vih-zeh?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a shower?",
+    "t": "...sprcha?",
+    "pron": "SEH-spuhr-khah?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "May I see the room first?",
+    "t": "Mohl bych ten pokoj nejprve vidět?",
+    "pron": "mohl bikh tehn POH-koy NAY-puhr-veh VIH-dyeht?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have anything quieter?",
+    "t": "Nemáte něco klidnějšího?",
+    "pron": "NEH-mahh-teh NYEH-tsoh KLIHD-nyeh-shee-hoh?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bigger?",
+    "t": "...většího?",
+    "pron": "VYEHT-shee-hoh",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cleaner?",
+    "t": "...čistějšího?",
+    "pron": "CHIHS-tyeh-shee-hoh",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cheaper?",
+    "t": "...levnějšího?",
+    "pron": "LEHV-nyeh-shee-hoh",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "It's fine, I'll take it.",
+    "t": "Je to fajn, vezmu si ho.",
+    "pron": "YEH-toh fine, VEHZ-muh sih hoh",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I will stay for _____ night(s).",
+    "t": "Zůstanu zde _____ nocí (if 1, then noc; if 2-4, then noci instead of nocí).",
+    "pron": "ZOOS-tah-noo zdeh....nohts (NOHTS)/(NOH-tsih)/(NOH-tsee)",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you suggest another hotel?",
+    "t": "Můžete mi doporučit jiný hotel?",
+    "pron": "MOO-zheh-teh mih DOH-poh-roo-chiht YIH-nee HOH-tehl?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have a safe?",
+    "t": "Máte trezor/sejf?",
+    "pron": "MAA-teh tre-sor/sayf?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...lockers?",
+    "t": "...skříň (na šaty)?",
+    "pron": "SKRZHEE-nyeh (nah SHAH-tih)",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Is breakfast/supper included?",
+    "t": "Je to včetně snídaně/večeře?",
+    "pron": "yeh toh VCHEHT-nyeh SNYEE-dah-nyeh/VEH-cheh-rzheh?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "What time is breakfast/supper?",
+    "t": "V kolik hodin je snídaně/večeře?",
+    "pron": "vuh KOH-lihk HOH-dihn yeh SNIH-dah-nyeh/VEH-cheh-rzheh?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Please clean my room.",
+    "t": "Ukliďte mi prosím pokoj.",
+    "pron": "OOK-leej-teh mih PROH-seem POH-koy",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you wake me at _____?",
+    "t": "Mohl byste mě vzbudit v/o _____?",
+    "pron": "mohl BIHS-teh VUHZ-buh-diht vuh/oh...?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I want to check out.",
+    "t": "Chtěl bych se odhlásit.",
+    "pron": "khtyehl bihkh seh OHD-hlahh-siht",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you accept American/Australian/Canadian dollars?",
+    "t": "Berete americké/australské/kanadské dolary?",
+    "pron": "BEH-reh-teh AMEH-rihts-kehh/OWS-trahls-kehh/KAH-nahds-kehh DOH-lah-rih?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept euros?",
+    "t": "Berete eura?",
+    "pron": "BEH-reh-teh EUH-rah?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept British pounds?",
+    "t": "Berete anglické libry?",
+    "pron": "BEH-reh-teh AHN-glihts-kehh LIH-brih?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept credit cards?",
+    "t": "Berete kreditní karty?",
+    "pron": "BEH-reh-teh KREH-diht-nee KAHR-tih?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change money for me?",
+    "t": "Směníte mi peníze?",
+    "pron": "SMYEH-nee-teh mih PEH-nee-zeh?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get money changed?",
+    "t": "Kde si můžu směnit peníze?",
+    "pron": "gdeh sih MOO-zhuh SMYEH-niht PEH-nee-zeh?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change a traveler's check for me?",
+    "t": "Můžete mi směnit cestovní šek?",
+    "pron": "MOO-zheh-teh mih SMYEH-niht TSEHS-tohv-nee shehk?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get a traveler's check changed?",
+    "t": "Kde si můžu směnit cestovní šek?",
+    "pron": "gdeh sih MOO-zhuh SMYEH-niht TSEHS-tohv-nee shehk?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "What is the exchange rate?",
+    "t": "Jaký je kurs?",
+    "pron": "YAH-kee yeh kuhrs?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where is an automatic teller machine (ATM)?",
+    "t": "Kde je tady bankomat?",
+    "pron": "gdeh yeh TAH-dih BAHN-koh-maht?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "A table for one person/two people, please.",
+    "t": "Stůl pro dvě osoby, prosím.",
+    "pron": "stool proh dvyeh OH-soh-bih, PROH-seem",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look at the menu, please?",
+    "t": "Můžu se podívat na jídelní lístek, prosím?",
+    "pron": "MOO-zhoo seh poh-DEE-vaht nah yee-DEHL-nee LEES-tehk, PROH-seem?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look in the kitchen?",
+    "t": "Můžu se podívat do kuchyně?",
+    "pron": "MOO-zhoo seh poh-DEE-vaht doh koo-CHIH-nyeh?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a house specialty?",
+    "t": "Máte nějakou specialitu podniku?",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a local specialty?",
+    "t": "Máte nějakou místní specialitu?",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I'm a vegetarian.",
+    "t": "Jsem vegetarián.",
+    "pron": "ysehm veh-geh-TAH-ryahhn",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat pork.",
+    "t": "Nejím vepřové (maso).",
+    "pron": "NEH-yeem VEH-przhoh-vehh (MAH-soh)",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat beef.",
+    "t": "Nejím hovězí (maso).",
+    "pron": "NEH-yeem hoh-VYEH-zee (MAH-soh)",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I only eat kosher food.",
+    "t": "Jím jenom košer jídlo.",
+    "pron": "yeem YEH-nohm KOH-shehr YEED-loh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can you make it \"lite\", please?",
+    "t": "Mohl byste to udělat bez tuku, prosím?",
+    "pron": "mohl BIHS-teh toh oo-DYEH-laht behz TOO-koo, PROH-seem?",
+    "note": "less oil/butter/lard",
+    "section": "Eating"
+   },
+   {
+    "en": "fixed-price meal",
+    "t": "menu",
+    "pron": "MEH-noo",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "à la carte",
+    "t": "denní menu/jídelní lístek",
+    "pron": "DEHN-nee MEH-noo/yee-DEHL-nee LEES-kehk",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "breakfast",
+    "t": "snídaně",
+    "pron": "SNEE-dah-nyeh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "lunch",
+    "t": "oběd",
+    "pron": "OH-byehd",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": "svačina",
+    "pron": "SVAH-chih-nah",
+    "note": "meal",
+    "section": "Eating"
+   },
+   {
+    "en": "supper",
+    "t": "večeře",
+    "pron": "VEH-cheh-rzheh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I would like_____.",
+    "t": "Chtěl bych _____.",
+    "pron": "khtyehl bihkh....",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "spoon",
+    "t": "lžíce",
+    "pron": "LZHEE-tseh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "fork",
+    "t": "vidlička",
+    "pron": "vih-DLIH-tshka",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "knife",
+    "t": "nůž",
+    "pron": "noozh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "plate",
+    "t": "talíř",
+    "pron": "TAH-leerzh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "glass",
+    "t": "sklenice",
+    "pron": "skleh-NIH-tseh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "napkin",
+    "t": "ubrousek",
+    "pron": "UH-bhr-ow-shek",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want a dish containing _____.",
+    "t": "Chtěl bych chod obsahující _____.",
+    "pron": "khtyehl bihkh chohd ohb-sah-HOO-yee-tsee...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "chicken",
+    "t": "kuře",
+    "pron": "KOO-rzheh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beef",
+    "t": "hovězí",
+    "pron": "hoh-VYEH-zee",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "fish",
+    "t": "rybu",
+    "pron": "RIH-boo",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "ham",
+    "t": "šunku",
+    "pron": "SHOON-koo",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "sausage",
+    "t": "salám",
+    "pron": "SAH-laam",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "cheese",
+    "t": "sýr",
+    "pron": "seer",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "eggs",
+    "t": "vejce",
+    "pron": "VAY-tseh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salad",
+    "t": "salát",
+    "pron": "SAH-laat",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) vegetables",
+    "t": "(čerstvou) zeleninu",
+    "pron": "(CHEHRST-voh-uh) zeh-leh-NIH-noo",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) fruit",
+    "t": "(čerstvé) ovoce",
+    "pron": "(CHEHRST-vehh) oh-VOH-tseh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "bread",
+    "t": "chleba",
+    "pron": "KHLEH-bah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "toast",
+    "t": "toust",
+    "pron": "towst",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "noodles",
+    "t": "nudle",
+    "pron": "NOO-dleh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "rice",
+    "t": "rýži",
+    "pron": "REE-zhih",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beans",
+    "t": "fazole",
+    "pron": "FAH-zoh-leh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "ice-cream",
+    "t": "zmrzlina",
+    "pron": "Zmerzlina",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a glass of _____?",
+    "t": "Mohl bych dostat sklenici _____?",
+    "pron": "mohl bihkh DOHS-taht skleh-NIH-tsih....?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a cup of _____?",
+    "t": "Mohl bych dostat šálek _____?",
+    "pron": "mohl bihkh DOHS-taht SHAHH-lehk....?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a bottle of _____?",
+    "t": "Mohl bych dostat láhev _____?",
+    "pron": "mohl bihkh DOHS-taht LAHH-hehf....?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "coffee",
+    "t": "kávy/kafe",
+    "pron": "KAHH-vih/KAH-feh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": "čaje",
+    "pron": "CHAH-yeh",
+    "note": "drink",
+    "section": "Eating"
+   },
+   {
+    "en": "juice",
+    "t": "džusu",
+    "pron": "JUH-suh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(bubbly) water",
+    "t": "(perlivá) voda.",
+    "pron": "(per-lih-vaa) VOH-dah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "water",
+    "t": "voda",
+    "pron": "VOH-dah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beer",
+    "t": "pivo",
+    "pron": "PIH-voh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "red/white wine",
+    "t": "červeného/bílého vína",
+    "pron": "CHEHR-veh-nehh-hoh/BEE-lehh-hoh VEE-nah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have some _____?",
+    "t": "Můžete mi přinést _____?",
+    "pron": "moo-ZHEH-teh mih PRZHIH-nehhst...?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salt",
+    "t": "sůl",
+    "pron": "sool",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "black pepper",
+    "t": "černý pepř",
+    "pron": "CHEHR-nee pehprzh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "butter",
+    "t": "máslo",
+    "pron": "MAHHS-loh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Excuse me, waiter?",
+    "t": "Promiňte, číšníku?",
+    "pron": "proh-MIHNY-teh, cheesh-NEE-koo?",
+    "note": "getting attention of server",
+    "section": "Eating"
+   },
+   {
+    "en": "I'm finished.",
+    "t": "Dojedl jsem.",
+    "pron": "DOH-yehdl ysehm",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "It was delicious.",
+    "t": "Bylo to výborné.",
+    "pron": "BIH-loh toh vee-BOHR-nyeh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Please clear the plates.",
+    "t": "Odneste talíře, prosím.",
+    "pron": "ohd-NEHS-teh tah-LEE-feh, PROH-seem",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "The check, please.",
+    "t": "Zaplatím, prosím.",
+    "pron": "ZAH-plah-teem, PROH-seem",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Do you serve alcohol?",
+    "t": "Podáváte alkohol?",
+    "pron": "poh-dahh-VAHH-teh ahl-KOH-hohl?",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Is there table service?",
+    "t": "Obsluhuje se tu?",
+    "pron": "ohbsloohooye se too?",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A beer/two beers, please.",
+    "t": "(Jedno) pivo/dvě piva, prosím.",
+    "pron": "(YEHD-noh) PIH-voh/dvyeh PIH-vah, PROH-seem",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Becherovka, please.",
+    "t": "Becherovku, prosím.",
+    "pron": "beh-kheh-ROHF-kuh, PROH-seem",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A glass of red/white wine, please.",
+    "t": "skleničku červeného/bílého vína, prosím.",
+    "pron": "Sklanichku CHEHR-veh-nehho/BEE-lehho VEE-noha, PROH-seem",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Half a litre, please.",
+    "t": "Půl litru, prosím.",
+    "pron": "pool LIH-truh, PROH-seem",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A bottle, please.",
+    "t": "Láhev, prosím.",
+    "pron": "LAHH-hehf, PROH-seem",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "whiskey",
+    "t": "whiskey",
+    "pron": "VEES-kee",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "vodka",
+    "t": "vodka",
+    "pron": "VOHD-kah",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "rum",
+    "t": "rum",
+    "pron": "ruhm",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "water",
+    "t": "voda",
+    "pron": "VOH-dah",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "club soda",
+    "t": "limonáda",
+    "pron": "lih-moh-NAHH-dah",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "tonic water",
+    "t": "tonik",
+    "pron": "TOH-nihk",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "orange juice",
+    "t": "pomerančový džus",
+    "pron": "POH-meh-rahn-choh-vee joos",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Coke",
+    "t": "kola",
+    "pron": "KOH-lah",
+    "note": "soda",
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have any bar snacks?",
+    "t": "Máte něco pro chuť?",
+    "pron": "MAHH-teh NYEH-tsoh proh khootch?",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "One more, please.",
+    "t": "Ještě jedno, prosím.",
+    "pron": "YEHSH-tyeh YEHD-noh, PROH-seem",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Another round, please.",
+    "t": "Ještě jednou, prosím.",
+    "pron": "YEHSH-tyeh YEHD-now, PROH-seem",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "When is closing time?",
+    "t": "Kdy zavíráte?",
+    "pron": "kdih zah-vee-RAHH-teh?",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Cheers!",
+    "t": "Na zdraví!",
+    "pron": "nah ZDRAH-vee!",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have this in my size?",
+    "t": "Máte to v mé velikosti?",
+    "pron": "MAHH-teh toh veh mehh VEH-lih-kohs-tih?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "How much is this?",
+    "t": "Kolik stojí tohle?",
+    "pron": "KOH-lihk STOH-yee TOH-leh?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "That's too expensive.",
+    "t": "To je příliš drahé.",
+    "pron": "toh yeh PRZHEE-lihsh DRAH-hehh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Would you take _____?",
+    "t": "Prodal byste to za ___?",
+    "pron": "PROH-dahl BIHS-teh toh zah....?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "expensive",
+    "t": "drahé",
+    "pron": "DRAH-hehh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "cheap",
+    "t": "levné",
+    "pron": "LEHF-nehh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I can't afford it.",
+    "t": "Nemůžu si to dovolit.",
+    "pron": "NEH-moo-zhuh sih toh DOH-voh-liht",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I don't want it.",
+    "t": "Nechci to.",
+    "pron": "NETS-htsih toh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I know that this is not the regular price.",
+    "t": "Vím, že tohle není běžná cena.",
+    "pron": "veem, zheh TOH-leh NEH-nee BYEHZH-nahh TSEH-nah",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "You're cheating me.",
+    "t": "Snažíte se mě podvést.",
+    "pron": "SNAH-zhee-teh seh myeh POHD-vehhst",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I'm not interested.",
+    "t": "Nemám zájem.",
+    "pron": "NEH-mahhm ZAHH-yehm",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "Dobře, vezmu si to.",
+    "pron": "DOH-brhzeh, VEHZ-muh sih toh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Can I have a bag?",
+    "t": "Můžu dostat tašku?",
+    "pron": "MOO-zhuh DOHS-taht TASH-kuh?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Can I pay by a credit card?/ Do you take credit cards?",
+    "t": "Můžu platit kreditkou?/ Berete kreditky?",
+    "pron": "MOO-zhuh PLAH-tiht KREH-diht-kow?/BEH-reh-teh KREH-diht-kih?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Do you ship (overseas)?",
+    "t": "Zasíláte to (do zámoří)?",
+    "pron": "ZAH-see-lahh-teh toh (doh ZAHH-moh-rzhee)",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I need...",
+    "t": "Potřebuji...",
+    "pron": "POH-trzheh-boo-yih",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...toothpaste.",
+    "t": "...zubní pastu.",
+    "pron": "ZOOB-nee PAHS-too",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a toothbrush.",
+    "t": "...kartáček na zuby.",
+    "pron": "KAHR-tahh-check nah ZOO-bih",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...tampons.",
+    "t": "...tampóny.",
+    "pron": "TAHM-pohh-nih",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...feminine napkins.",
+    "t": "...dámské vložky (DAAM-skeh VER-losh-kih)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...soap.",
+    "t": "...mýdlo.",
+    "pron": "MOOD-loh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...shampoo.",
+    "t": "...šampón.",
+    "pron": "SHAHM-pohhn",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...conditioner.",
+    "t": "...kondicionér.",
+    "pron": "KOHN-dih-tsyoh-nehhr",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...pain reliever.",
+    "t": "...lék proti bolesti. Note: You will get medicine in pharmacies (\"Lékárna\", (LEHH-kahhr-nah) with green sign) only, not in normal drugstores",
+    "pron": "lyehk PROH-tih BOH-lehs-tih",
+    "note": "e.g., aspirin or ibuprofen",
+    "section": "Shopping"
+   },
+   {
+    "en": "...cold medicine.",
+    "t": "...něco proti nachlazení.",
+    "pron": "NYEH-tsoh PROH-tih NAHK-lah-zeh-nee",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...stomach medicine.",
+    "t": "...tablety na trávení.",
+    "pron": "TAH-bleh-tih nah TRAHH-veh-nee",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a razor.",
+    "t": "...holicí strojek.",
+    "pron": "HOH-lih-tsee STROH-ee-ehk",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a razor",
+    "t": "...žiletku.",
+    "pron": "ZHIH-leht-kuh",
+    "note": "blade",
+    "section": "Shopping"
+   },
+   {
+    "en": "...tweezers.",
+    "t": "...pinzetu.",
+    "pron": "PIHN-zeh-tuh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an umbrella.",
+    "t": "...deštník.",
+    "pron": "DEHSHT-neek",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...sunblock lotion.",
+    "t": "...opalovací krém.",
+    "pron": "OH-pah-loh-vah-tsee krehhm",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a postcard.",
+    "t": "...pohlednici.",
+    "pron": "POH-lehd-nih-tsih",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...postage stamps.",
+    "t": "...poštovní známku.",
+    "pron": "POHSH-tohf-nee ZNAHHM-kuh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...batteries.",
+    "t": "...baterie.",
+    "pron": "BAH-teh-ryeh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...writing paper.",
+    "t": "...papír na psaní.",
+    "pron": "PAH-peer nah PSAH-nee",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a pen.",
+    "t": "...pero.",
+    "pron": "PEH-roh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language books.",
+    "t": "...knihy v angličtině.",
+    "pron": "KNIH-hih veh AHN-glihch-tih-nyeh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language magazines.",
+    "t": "...časopisy v angličtině.",
+    "pron": "CHAH-soh-pih-sih veh AHN-glihch-tih-nyeh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-language newspaper.",
+    "t": "...noviny v angličtině.",
+    "pron": "NOH-vih-nih veh AHN-glihch-tih-nyeh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-Czech dictionary.",
+    "t": "...anglicko-český slovník.",
+    "pron": "AHN-glihts-koh-CHEHS-kee SLOHF-neek",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I want to rent a car.",
+    "t": "Chtěl bych si pronajmout auto.",
+    "pron": "khtyehl bihkh sih proh-NAI-mowt OW-toh",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Can I get insurance?",
+    "t": "Můžu si sjednat pojištění?",
+    "pron": "MOO-zhuh sih SYEHD-naht POY-ihsh-tyeh-nee?",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "stop",
+    "t": "stop",
+    "pron": "stohp",
+    "note": "on a street sign",
+    "section": "Driving"
+   },
+   {
+    "en": "one way",
+    "t": "jednosměrná ulice",
+    "pron": "YEHD-nohs-myehr-nahh oo-LEE-tseh",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "yield",
+    "t": "dej přednost v jízdě",
+    "pron": "day PRZHEHD-nohst vah YEEZ-dyeh",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "no parking",
+    "t": "zákaz parkování",
+    "pron": "ZAHH-kahz PAHR-koh-vahh-nee",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "speed limit",
+    "t": "omezení rychlosti",
+    "pron": "oh-MEH-zeh-nee RIHKH-lohs-tih",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "gas (petrol) station",
+    "t": "čerpací stanice / benzínka",
+    "pron": "CHEHR-pah-tsee STAH-nih-tseh/BEHN-zeen-kah",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "petrol",
+    "t": "benzín",
+    "pron": "BEHN-zeen",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "diesel",
+    "t": "diesel / nafta",
+    "pron": "DEE-sehl/NAHF-tah",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "I haven't done anything wrong.",
+    "t": "Neudělal jsem nic špatného.",
+    "pron": "NEW-dyeh-lahl ysehm nihts SHPAHT-nehh-hoh",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "It was a misunderstanding.",
+    "t": "To bylo nedorozumění.",
+    "pron": "toh BIH-loh neh-DOH-roh-zoo-myeh-nee",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Where are you taking me?",
+    "t": "Kam mě vedete?",
+    "pron": "kahm myeh veh-DEH-teh?",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Am I under arrest?",
+    "t": "Jsem zatčen?",
+    "pron": "ysehm ZAHT-chehn?",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I am an American/Australian/British/Canadian citizen.",
+    "t": "Jsem americký/australský/britský/kanadský občan.",
+    "pron": "ysehm ah-MEH-rits-kih/ows-TRAHLS-kih/BRIHTS-kih/kah-NAHDS-kih OHB-chahn",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to the American/Australian/British/Canadian embassy(consulate).",
+    "t": "Chci mluvit s americkým/australským/britským/kanadským konzulátem.",
+    "pron": "khtsih MLOO-viht sah ah-MEH-reets-kih/ows-TRAHLS-kih/BRIHTS-kih/kah-NAHDS-kihm kohn-ZOO-lahh-tehm",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to a lawyer.",
+    "t": "Chci mluvit s právníkem.",
+    "pron": "khtsee MLOO-viht suh PRAHHF-nee-kehm",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Can I just pay a fine now?",
+    "t": "Stačí jen zaplatit a jít?",
+    "pron": "STAH-chee yehn ZAH-plah-tiht ah yeet?",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Do you speak English?",
+    "t": "Mluvíte anglicky?",
+    "pron": "MLOO-vee-teh AHN-glihts-kih?",
+    "note": null,
+    "section": "Language Barrier"
+   },
+   {
+    "en": "Does anyone speak English?",
+    "t": "Mluví tu někdo anglicky?",
+    "pron": "MLOO-vee too NYEHK-doh ahn-GLIHTS-kih?",
+    "note": null,
+    "section": "Language Barrier"
+   },
+   {
+    "en": "I speak a little_____.",
+    "t": "Umím trochu _____.",
+    "pron": "OO-meem TROH-koo___",
+    "note": null,
+    "section": "Language Barrier"
+   },
+   {
+    "en": "I understand.",
+    "t": "Chápu./ Rozumím",
+    "pron": "KHAHH-poo/ ROH-zoo-meem",
+    "note": null,
+    "section": "Language Barrier"
+   },
+   {
+    "en": "I don't understand.",
+    "t": "Nerozumím.",
+    "pron": "neh-ROH-zoo-meem",
+    "note": null,
+    "section": "Language Barrier"
+   },
+   {
+    "en": "Could you speak more slowly, please?",
+    "t": "Mohl byste mluvit pomaleji, prosím?",
+    "pron": null,
+    "note": null,
+    "section": "Language Barrier"
+   },
+   {
+    "en": "Could you repeat that?",
+    "t": "Mohl byste to zopakovat?",
+    "pron": "mohl BIHS-teh toh zoh-PAH-koh-vaht?",
+    "note": null,
+    "section": "Language Barrier"
+   },
+   {
+    "en": "What does_______mean?",
+    "t": "Co znamená _____.",
+    "pron": "tsoh ZNAH-meh-nahh",
+    "note": null,
+    "section": "Language Barrier"
+   },
+   {
+    "en": "How do you say _____?",
+    "t": "Jak se řekne _____?",
+    "pron": "yahk seh RZHEHK-neh____?",
+    "note": null,
+    "section": "Language Barrier"
+   },
+   {
+    "en": "What is this/that called?",
+    "t": "Jak se tohle/tamto jmenuje?",
+    "pron": "yahk seh TOH-leh/TAHM-toh YMEH-noo-yeh?",
+    "note": null,
+    "section": "Language Barrier"
+   },
+   {
+    "en": "Could you show me in my dictionary/phrasebook?",
+    "t": "Můžete mi ukázat v mém slovníku?",
+    "pron": "moo-ZHEH-teh mih oo-KAHH-zaht vuh mehhm SLOHV-nee-koo",
+    "note": null,
+    "section": "Language Barrier"
+   },
+   {
+    "en": "Help!",
+    "t": "Pomoc!",
+    "pron": "POH-mohts!",
+    "note": null,
+    "section": "Emergencies"
+   },
+   {
+    "en": "Look out!",
+    "t": "Pozor!",
+    "pron": "POH-zohr!",
+    "note": null,
+    "section": "Emergencies"
+   },
+   {
+    "en": "Fire!",
+    "t": "Hoří!",
+    "pron": "HOH-rzhee!",
+    "note": null,
+    "section": "Emergencies"
+   },
+   {
+    "en": "Go away!",
+    "t": "Jděte pryč!",
+    "pron": "YDYEH-teh prihch!",
+    "note": null,
+    "section": "Emergencies"
+   },
+   {
+    "en": "Thief!",
+    "t": "Zloděj!",
+    "pron": "ZLOH-dyehj!",
+    "note": null,
+    "section": "Emergencies"
+   },
+   {
+    "en": "Stop thief!",
+    "t": "Chyťte zloděje!",
+    "pron": "KHIHTCH-teh ZLOH-dyeh-yeh!",
+    "note": null,
+    "section": "Emergencies"
+   },
+   {
+    "en": "Call the police!",
+    "t": "Zavolejte policii!",
+    "pron": "ZAH-voh-lay-teh POH-lih-tsee!",
+    "note": null,
+    "section": "Emergencies"
+   },
+   {
+    "en": "Where is the police station?",
+    "t": "Kde je tu policejní stanice?",
+    "pron": "kdeh yeh too POH-lih-tsay-nee STAH-nih-tseh?",
+    "note": null,
+    "section": "Emergencies"
+   },
+   {
+    "en": "Can you help me please?",
+    "t": "Mohl byste mi pomoct, prosím?",
+    "pron": "mohl BIHS-teh mih POH-mohts, PROH-seem?",
+    "note": null,
+    "section": "Emergencies"
+   },
+   {
+    "en": "Could I use your telephone/mobil/cell phone?",
+    "t": "Můžu si půjčit Váš telefon/mobil/mobilní telefon?",
+    "pron": "MOO-zhoo sih poo-ychit vaash TEH-leh-fohn/MOH-bihl/MOH-bihl-nee TEH-leh-fohn?",
+    "note": null,
+    "section": "Emergencies"
+   },
+   {
+    "en": "There's been an accident!",
+    "t": "Došlo k nehodě!",
+    "pron": "DOSH-loh kuh NEH-hoh-dyeh?",
+    "note": null,
+    "section": "Emergencies"
+   },
+   {
+    "en": "Call a",
+    "t": "Zavolejte",
+    "pron": "ZAH-voh-lay-teh",
+    "note": null,
+    "section": "Emergencies"
+   },
+   {
+    "en": "...doctor!",
+    "t": "...doktora!",
+    "pron": "DOHK-toh-rah!",
+    "note": null,
+    "section": "Emergencies"
+   },
+   {
+    "en": "...an ambulance!",
+    "t": "...záchranku!",
+    "pron": "ZAHH-khrahn-koo!",
+    "note": null,
+    "section": "Emergencies"
+   },
+   {
+    "en": "I need medical attention!",
+    "t": "Potřebuji lékaře!",
+    "pron": "POH-trzheh-boo-yih LEH-kah-rzhe!",
+    "note": null,
+    "section": "Emergencies"
+   },
+   {
+    "en": "I'm ill.",
+    "t": "Jsem nemocný.",
+    "pron": "ysehm NEH-moht-nee",
+    "note": null,
+    "section": "Emergencies"
+   },
+   {
+    "en": "I'm lost.",
+    "t": "Ztratil jsem se.",
+    "pron": "ZTRAH-tihl ysehm seh",
+    "note": null,
+    "section": "Emergencies"
+   },
+   {
+    "en": "I've been raped!",
+    "t": "Znásilnili mě!",
+    "pron": "ZNAHH-sihl-nih-lih myeh!",
+    "note": null,
+    "section": "Emergencies"
+   },
+   {
+    "en": "Where are the toilets?",
+    "t": "Kde jsou tu záchody?",
+    "pron": "kdeh ysoh too ZAHH-kho-dih?",
+    "note": null,
+    "section": "Emergencies"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

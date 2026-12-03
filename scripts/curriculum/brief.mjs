@@ -20,6 +20,8 @@ const MENU = {
   C2: ['Literary and journalistic style', 'Dialect, variety and historical layers of the language', 'Humour, wordplay and allusion', 'Specialist registers (law, science, administration)', 'Rhetoric and public speaking', 'Mediation between registers and audiences'],
 };
 
+export const REGISTER_RX = /formal|informal|polite|honorific|register|respect|academic|professional|business|official/i;
+
 export function gapsFor(course, id) {
   const authored = course.units.filter(u => u.n < 100 && !u.corpus);
   const levelOf = g => g.level || course.units.find(u => u.n === g.u)?.level;
@@ -31,7 +33,11 @@ export function gapsFor(course, id) {
     const grammar = course.grammar.filter(g => !g.intro && levelOf(g) === L).length;
     const rolePlays = [...course.dialogues, ...(course.scenarios || [])].filter(d => d.level === L).length;
     const texts = course.texts.filter(t => t.level === L).length;
-    out[L] = { have: { units, grammar, rolePlays, texts }, need: { units: Math.max(0, nu - units), grammar: Math.max(0, ng - grammar), rolePlay: rolePlays === 0, text: texts === 0 } };
+    // A0–C1 matrix cells the factory can fill from attested material: writing with a model answer at every level, and
+    // explicit register instruction (formal/informal/professional address) from A2 (scripts/report/registry.mjs)
+    const writing = (course.writing || []).filter(w => levelOf(w) === L && w.model).length;
+    const register = L !== 'A1' && [...authored.filter(u => u.level === L).map(u => `${u.title} ${(u.can || []).join(' ')}`), ...course.grammar.filter(g => levelOf(g) === L).map(g => g.title || '')].some(t => REGISTER_RX.test(t));
+    out[L] = { have: { units, grammar, rolePlays, texts, writing }, need: { units: Math.max(0, nu - units), grammar: Math.max(0, ng - grammar), rolePlay: rolePlays === 0, text: texts === 0, writing: writing === 0, register: L !== 'A1' && !register } };
   }
   return out;
 }
@@ -51,7 +57,7 @@ export function buildBrief(id, opts = {}) {
   if (!l || !course) throw new Error(`no authored course or sentence pack for ${id}`);
   const gaps = foundation ? {} : gapsFor(course, id);
   const sections = foundation ? [{ level: 'A1', units: 6, rolePlay: true, text: false }, { level: 'A2', units: 6, rolePlay: true, text: true }]
-    : Object.entries(gaps).map(([L, g]) => ({ level: L, units: Math.max(g.need.units, g.need.grammar, (g.need.rolePlay || g.need.text) ? 1 : 0), rolePlay: g.need.rolePlay, text: g.need.text })).filter(s => s.units > 0);
+    : Object.entries(gaps).map(([L, g]) => ({ level: L, units: Math.max(g.need.units, g.need.grammar, (g.need.rolePlay || g.need.text || g.need.writing || g.need.register) ? 1 : 0), rolePlay: g.need.rolePlay, text: g.need.text, writing: g.need.writing, register: g.need.register })).filter(s => s.units > 0);
   const first = foundation ? 1 : Math.max(...course.units.filter(u => u.n < 100).map(u => u.n)) + 1;
   const levelOf = g => g.level || course.units.find(u => u.n === g.u)?.level;
   const existing = {};
@@ -94,7 +100,7 @@ export function buildBrief(id, opts = {}) {
 
 export function promptFor(b) {
   const total = b.sections.reduce((s, x) => s + x.units, 0);
-  const plan = b.sections.map(s => `- ${s.level}: ${s.units} unit${s.units > 1 ? 's' : ''}${s.rolePlay ? ' (one must include a dialogue: this level has no role-play yet)' : ''}${s.text ? ' (one must include a reading text: this level has none yet)' : ''}`).join('\n');
+  const plan = b.sections.map(s => `- ${s.level}: ${s.units} unit${s.units > 1 ? 's' : ''}${s.rolePlay ? ' (one must include a dialogue: this level has no role-play yet)' : ''}${s.text ? ' (one must include a reading text: this level has none yet)' : ''}${s.writing ? ' (one must include a writing task with a model answer: this level has none yet)' : ''}${s.register ? ' (one unit must teach register: formal versus informal or professional address, contrasting attested forms; put "formal", "informal", "polite" or "register" in its title)' : ''}`).join('\n');
   const transl = b.translit ? `\nThis course is transliterated: every word entry gives a transliteration as its 4th element, and every example/dialogue/text gloss is written "transliteration — English" with exactly one " — ".` : `\nThis course uses Latin script: glosses are plain English and never contain " — ".`;
   const intro = b.foundation
     ? `You are writing the first ${total} units of a brand-new ${b.name} course for LanguageForge, a free language-learning app: a complete beginner's foundation (A1, then A2). The learner knows nothing yet. Each unit teaches one everyday competency with its words, one grammar point explained from the attested sentences, and a short dialogue. Unit 1 must start from greetings and names; order the A1 units from the most basic.`

@@ -1,0 +1,2616 @@
+{
+ "id": "ps",
+ "name": "Pashto",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "ps",
+ "countries": [
+  {
+   "name": "Afghanistan",
+   "iso2": "AF",
+   "share": 43,
+   "cldrStatus": "official",
+   "url": "https://en.wikivoyage.org/wiki/Afghanistan",
+   "rev": 5425291,
+   "respect": [
+    "Despite all that they have been through since 1979, Afghans in general are welcoming and hospitable to foreign visitors. Hospitality is a cornerstone of Afghan culture, and it is very likely that you'll be treated as a celebrity by the locals.",
+    "With the regime change in 2021, a large proportion of the population, especially women, are very afraid of what will be in the future. Those who worked for the government, for foreign organisations, for human rights or for the media, or held any high profile positions may be afraid for their lives. Tread extremely lightly.",
+    "If invited to an Afghan home, expect to be offered the best of everything there is. You will often be showered with tea, sweets, snacks, and gifts when entering someone's home. Don't refuse any of these as it can leave a bad impression on your hosts. You'll often be encouraged by your hosts to take second helpings ad infinitum. If so, take it as a form of respect as it may leave a good impression on your hosts. Cleaning your plate will invite more to be served, while leaving too much may be a sign you didn't care for it. Aim for leaving just a little, announcing you're full, and heavily praising the food.",
+    "Honor and shame, otherwise known as \"saving face\" in other countries, are very important in Afghan culture. No matter how genuine your intentions may be, avoid criticising people in the open and do not make someone feel uncomfortable with your questioning. Be mindful that your actions will be reflected on your counterparts (e.g. Business partners, family members); doing anything perceived as \"shameful\" by Afghans will cause others to view them in a negative way. Be mindful of this and behave accordingly.",
+    "The pace of life in Afghanistan is quite slow. Building relationships and getting things done require you to demonstrate sincere interest as Afghans try to do things in a measured, careful manner. Losing your temper is seen as disrespectful, and it can quickly make people feel uncomfortable.",
+    "As in any other Islamic country, people place a high value on personal privacy. Although Afghanistan may have wonderful photo opportunities, do not photograph or record people without their permission, especially women. Also, taking photographs of anything of strategic importance may be met with suspicion.",
+    "Be sensitive to the country's current situation. Many Afghans have endured a lot due to years of conflict and warfare. Offer sympathy and respect when the opportunity arises.",
+    "Ramadan is the 9th and holiest month in the Islamic calendar and lasts 29–30 days. Muslims fast every day for its duration and most restaurants will be closed until the fast breaks at dusk. Nothing (including water and cigarettes) is supposed to pass through the lips from dawn to sunset. Non-Muslims are exempt from this, but should still refrain from eating or drinking in public as this is considered very impolite. Working hours are decreased as well in the corporate world. Exact dates of Ramadan depend on local astronomical observations and may vary somewhat from country to country. Ramadan concludes with the festival of Eid al-Fitr, which may last several days, usually three in most countries.",
+    "18 February – 19 March 2026 (1447 AH)",
+    "8 February – 8 March 2027 (1448 AH)",
+    "28 January – 25 February 2028 (1449 AH)",
+    "16 January – 12 February 2029 (1450 AH)",
+    "If you're planning to travel to Afghanistan during Ramadan, consider reading Travelling during Ramadan.",
+    "Remember to remove your shoes when entering a religious building.",
+    "Dress modestly and appropriately; not doing so is considered disrespectful.",
+    "If at all possible, try not to schedule meetings during Ramadan. The workday is shortened, and since Muslims fast, they will not be able to offer you tea, which is a sign of hospitality. Meetings are also not scheduled during prayers. Also refer to travelling during Ramadan.",
+    "Mosques are generally off-limits to non-Muslims so it is always better to inquire with someone before entering.",
+    "Do not discuss the Taliban — Some support them and others may not dare to criticize them. Any such discussion will put the local in a very awkward situation.",
+    "Be careful when discussing Pakistan — The two countries have had a very hostile relationship, while people from the neighboring regions may have strong ties across the border. As of Apr 2026, the two countries are fighting a war.",
+    "Be careful when discussing the foreign efforts during the former regime — Many Afghans feel that the US military did more harm than good, or betrayed Afghanistan by withdrawing. Any such discussions may also risk being interpreted as criticizing the Taliban regime, see above.",
+    "Family — Many Afghan people have either been separated from their families, have lost family members to conflict, or fear that they might be put into danger if they're spoken about. As a general rule, don't discuss someone's family unless you know the person well.",
+    "Religion — Afghanistan has some very harsh blasphemy laws. You can very easily elicit strong responses by speaking negatively about religion, especially from an agnostic point of view. Also, don't assume that every Afghan is a hard-line Muslim; secular viewpoints are common. On the other hand, hijabs or burqas are traditional clothing in some regions. Someone's preferred style of dress might not reflect their private views."
+   ],
+   "talk": [
+    "The official languages of Afghanistan are Dari (an Afghan dialect of Persian), which serves as the country's lingua franca, and Pashto, spoken by the largest and most influential ethnic group, the Pashtuns. According to the CIA World Factbook, 78% of Afghans speak Dari, and 50% speak Pashto. Many Afghans are bilingual in those two languages.",
+    "You're more likely to find a Pashto speaker in areas close to the border with Pakistan than anywhere else. There are also some speakers of Urdu along that border and of Persian along the border with Iran.",
+    "As Afghanistan is a diverse, multi-ethnic country, hundreds of languages are spoken throughout. Some of the most commonly spoken minority languages include Uzbek, Turkmen, Pashayi, Baloch, and Nuristani.",
+    "Although English is taught from the fourth grade, very few Afghans speak English. According to the CIA World Factbook, less than 5% of all Afghans speak English. You're likely to find an English speaker in the capital city, Kabul. A solid knowledge of Dari and Pashto is essential for the daring, independent traveller.",
+    "Thanks to the influence of Indian cinema and cordial relations between the central government and India, a sizeable number of people can speak and understand Hindi. Approximately 2% of all Afghans speak Urdu. You're likely to find speakers in Kabul.",
+    "The literacy rate in Afghanistan is low."
+   ]
+  },
+  {
+   "name": "Pakistan",
+   "iso2": "PK",
+   "share": 16,
+   "cldrStatus": null,
+   "url": "https://en.wikivoyage.org/wiki/Pakistan",
+   "rev": 5427140,
+   "respect": [
+    "Despite sharp political and religious differences, Pakistan and India share a common culture; the various respect tips found in the India article will come in handy during your visit.",
+    "The culture has a strong tradition of hospitality. Guests are often treated extremely well. Pakistanis pride themselves on their tradition of hospitality to guests (mehmanawazi in Urdu). Nonetheless, Pakistan does not see many foreigners and there is some insularity as well; consequently foreigners may be occasionally regarded with suspicion and attract stares. But in general, Pakistanis are warm, friendly and generous individuals with a strong interest in foreigners and other cultures.",
+    "Thanks to the traditionally close and friendly diplomatic relationship between China and Pakistan, Chinese people may find themselves being exceptionally welcomed by Pakistanis.",
+    "Ramadan is the 9th and holiest month in the Islamic calendar and lasts 29–30 days. Muslims fast every day for its duration and most restaurants will be closed until the fast breaks at dusk. Nothing (including water and cigarettes) is supposed to pass through the lips from dawn to sunset. Non-Muslims are exempt from this, but should still refrain from eating or drinking in public as this is considered very impolite. Working hours are decreased as well in the corporate world. Exact dates of Ramadan depend on local astronomical observations and may vary somewhat from country to country. Ramadan concludes with the festival of Eid al-Fitr, which may last several days, usually three in most countries.",
+    "18 February – 19 March 2026 (1447 AH)",
+    "8 February – 8 March 2027 (1448 AH)",
+    "28 January – 25 February 2028 (1449 AH)",
+    "16 January – 12 February 2029 (1450 AH)",
+    "If you're planning to travel to Pakistan during Ramadan, consider reading Travelling during Ramadan.",
+    "Discussion about religion should always remain respectful and positive – many Pakistanis are strongly religious, and negative talk about religion can very easily elicit some strong responses.",
+    "If at all possible, try not to schedule meetings during Ramadan. The workday is shortened, and since Muslims fast, they will not be able to offer you tea, which is a sign of hospitality. Meetings are also not scheduled during prayers. Refer to travelling during Ramadan if you are going to be here in that month.",
+    "Remember to remove your shoes when entering a religious building. There are dedicated areas where your footwear may be stored for a small fee in shrines. There may be racks for them in mosques, otherwise just leave them where others do. Women aren't generally allowed to visit mosques in Pakistan. Where they are allowed, they must wear very modest clothes (long skirts and shawls to cover the body as well as sleeves and legs), and cover their heads with a headscarf or such like. Men should also wear modest clothes; shorts are considered rude. Mosques are sometimes off-limits to non-Muslims, so it is always better to inquire with someone at the mosque before entering.",
+    "Pakistanis, by and large, are neutral communicators. Although Pakistanis try to be respectful and courteous in social situations, words are often taken at face value. It's important to be explicitly clear and upfront about what you intend to say as euphemisms, idiomatic language, and the like may be misunderstood.",
+    "Direct personal questions (about your personal life, salary, education, and lifestyle) are commonly asked. To Pakistanis, it's not considered impolite, but rather it's a way to get to know someone fully. In some cases, you may find others giving you advice on whatever you are doing, warranted or unwarranted. Don't feel annoyed, as Pakistanis don't intend to patronise or pull you down in any way. If you feel the question was too personal, simply give an indirect answer and move along.",
+    "As in all countries in South Asia, you will often be showered with tea, sweets, snacks, and gifts when entering someone's home. Do not refuse any of these as it is likely to offend your hosts.",
+    "You'll often be encouraged by your hosts to take second helpings ad infinitum. If so, take it as a form of respect as it may leave a good impression on your hosts. Cleaning your plate will invite more to be served, while leaving too much may be a sign you didn't care for it. Aim for leaving just a little, announcing you're full, and heavily praising the food.",
+    "Never show up at someone's home empty handed. You don't have to provide an incredibly expensive gift, but a simple gift such as sweets will leave a good impression on your hosts.",
+    "Use your right hand for eating, shaking hands and giving or receiving everything (including money), and reserve your left hand for handling shoes and assisting in toilet duties.",
+    "People of opposite sex do not shake hands when they greet each other. It is sometimes usual among men to put the left hand on your chest (heart) when shaking hands. In urban Pakistan and in some other parts of the country, men and women usually lower their head and lift their hand to their forehead to make the \"adab\" gesture when greeting each other. Men should never shake hands with or touch a woman they don't know very well.",
+    "Pakistani people generally dress conservatively, although in metropolitan cities more liberal attire can be seen. It is advisable for women to wear long skirts or trousers in public. It is not mandatory for women to wear a hijab or abaya. Pakistani women wear the traditional shalwar kameez. In the big cities, women wearing jeans and khakis is not an unusual sight, especially in casual settings, shopping malls and around picnic spots. Dress codes for men are more lax, though shorts are uncommon. Females dressing immodestly may attract unwanted attention from men.",
+    "Do not take photographs of people without their consent. As in all Muslim-majority countries, people place a high value on personal privacy. Also, taking photographs in non-tourist areas may be met with suspicion.",
+    "It is considered rude to introduce yourself to strangers; it is generally advisable to ask some mutual acquaintance to introduce you. Strangers will speak with each other in the \"formal\" register of Urdu, and using the familiar register will be seen as very rude. When being introduced to elders or strangers while seated it is customary to get up as a sign of respect. It is advisable to ask a person how they wish to be addressed.",
+    "Pakistanis will consider themselves obliged to go out of their way to fulfil a guest's request and will insist very strongly that it is no inconvenience to do so, even if it is. There is a reciprocal obligation on you as a guest.",
+    "It is customary to put up a token friendly argument with your host or any other member of the group when paying bills at restaurants or while making purchases. The etiquette for this is somewhat complicated.",
+    "At a business lunch or dinner, it is usually clear upfront who is supposed to pay, and there is no need to fight. But if you are someone's personal guest and they take you out to a restaurant, you should offer to pay anyway, and you should insist a lot. Sometimes these fights get a little funny, with each side trying to snatch the bill away from the other, all the time laughing politely. If you don't have experience in these things, chances are, you will lose the chance the first time, but in that case, make sure that you pay the next time (and try to make sure that there is a next time). Unless the bill amount is very large, do not offer to share it, and only as a second resort after they have refused to let you pay it all.",
+    "The same rule applies when you are making a purchase. If you are purchasing something for yourself, your hosts might still offer to pay for it if the amount is not very high, and sometimes, even if it is. In this situation, unless the amount is very low, you should never lose the fight. Even if by chance you lose the fight to pay the shopkeeper, it is customary to practically thrust (in a nice way, of course) the money into your host's hands.",
+    "These rules do not apply if the host has made it clear beforehand that it is his or her treat, especially for some specific occasion.",
+    "Pakistanis will understand that you are not fully aware of what's considered appropriate/inappropriate in their country, and they will usually be tolerant of your blunders. This said, you should avoid doing the following during your stay in the country.",
+    "Avoid being overly enthusiastic about India. The two countries have had a hostile, strained, often violent history, which has culminated in millions of deaths and refugees. Attempting to compliment or say anything that could be perceived as positive about India can evoke a strong response from some Pakistanis. Don't be afraid to inquire about the Indo-Pakistani relationship, but bear in mind that it can result in a very heated, often emotional, conversation. Referring to someone as an \"Indian\" is often used as an insult in Pakistan. Keep in mind that most ordinary Pakistanis have nothing against Indian people. Most Pakistanis simply want peace between India and Pakistan.",
+    "Be cautious when discussing politics. Pakistan is a politically troubled country. Social protests tend to turn violent and political demonstrations are almost always sensitive. As a visitor, you'll note how ardently political the Pakistanis are, and you may be exposed to a breadth of political opinions both publicly and privately. This said though, you could immediately be seen as uninformed if you do not follow Pakistani news closely. Don't hesitate to engage in political discussions, but it's worth mentioning that being a visitor puts you in a delicate position.",
+    "Be cautious when discussing the Pakistani military. The military is highly venerated in the country, and criticising anything about it may be met with dismay by some.",
+    "The partition of India is a sensitive issue. Many may convey bitterness against the British Empire, and some who lived through the horrors of the partition may let this reflect on their view of people from the United Kingdom.",
+    "Kashmir is a particularly sensitive subject which many Pakistanis have strong views about. The issue of converting Gilgit-Baltistan into a full-fledged province is a particularly touchy subject and this has, in the past, often evoked strong responses. Inquiries into the Kashmir conflict can be met with fierce, passionate, or even hostile debates depending on your views. Some Pakistanis may voice their support for certain Kashmiri militant groups (particularly Jaish-e-Mohammed) and may react with dismay if you call them terrorist organisations.",
+    "The insurgency movement in Balochistan has caused significant violence and many are sympathetic to full autonomy or secession from Pakistan. Try not to bring up such a subject. Some Baloch may voice their support for certain militant groups (particularly the Baloch Liberation Army) and may react with dismay if you call them terrorist organisations.",
+    "Pakistanis tend to have a strong sense of national pride. If you have Pakistani roots, even if you were born and raised overseas, be careful with divulging your opinions on the country and the culture: some may expect you to follow Pakistani norms and nuances, and won't take kindly to negative feedback.",
+    "Family values are highly revered by many Pakistanis, and respect for the elderly is immense. Don't pass unwarranted comments about someone's family life. Similarly, it's not considered good form to criticise someone much older than you. Tread very carefully if you have Pakistani roots roots, even if you were born and raised overseas, or if you are in an intimate relationship with a Pakistani person: You're often expected to align your views with your or their family, and not doing so would result in you being shunned. Living with extended family (i.e. including grandparents and first cousins) is still quite common in Pakistan.",
+    "Business and operations tend to move slowly, and will often be preceded by chit-chat, family meetings, and the like. Keep your calm, as showing frustration or rushing to the point can be seen as rude, and even humorous.",
+    "Saving face is a major value in Pakistani culture. To be polite you should avoid pointing out other people's mistakes or voicing disagreement with someone in public. Doing so can cause a severe blow to another person's reputation, and so to avoid doing so and causing embarrassment, ignore small mistakes. If you must point out someone else's mistake do so in a private setting, and as politely as applicable to the situation."
+   ],
+   "talk": [
+    "At the federal level, Urdu and English are the official languages of Pakistan. Urdu serves as the lingua franca of Pakistan. It is very similar to Hindi, but is written in the Arabic script, and incorporates more loan words from Arabic and Persian than Hindi.",
+    "Punjabi is the native language of roughly 37% of the population. Unlike in India, Punjabi is written using the Shahmukhi alphabet, another variant of the Arabic script, in Pakistan.",
+    "Other languages spoken throughout the country include Pashto, Sindhi, Saraiki, Balochi, Pothohari, Hindko, Brahui, Khowar, Shina, Burushaski and Wakhi.",
+    "Fluency in English varies vastly depending on education levels, occupation, age and region. English is widely spoken among affluent sectors of the population in major cities and around most tourist places, as well as in most police stations and government offices."
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Pashto phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Pashto_phrasebook",
+  "rev": 5304662,
+  "pronunciation": [
+   "ə [ه,ۀ,زورکى]",
+   "a central neutral vowel, like 'a' in \"above\"",
+   "a [ه,زبر]",
+   "like 'u' in \"hut\"",
+   "aa [ا]",
+   "like 'a' in \"far\"",
+   "i [زېر,ي]",
+   "like 'ee' in \"see\"",
+   "ē [ې]",
+   "like 'e' in \"bed\"",
+   "u [پېش,و]",
+   "like 'oo' in \"food\"",
+   "o [و]",
+   "like 'o' in \"more\"",
+   "ay [ى]",
+   "similar to 'y' in \"my\". In eastern areas e.g. Swat, it sounds like /eh/",
+   "əi [ئ,ۍ]",
+   "similar to 'ay' in \"play\"",
+   "b [ب]",
+   "like 'b' in \"bed\"",
+   "ch [چ]",
+   "like 'ch' in \"chair\"",
+   "ts [څ]",
+   "like 'z' in German \"zehn\" (Similar to 'ts' in \"boots\".)",
+   "d [د]",
+   "similar to 'd' in \"do\" (But it is softer, and the flat of the tongue makes contact with the roof of the mouth, not the tip of the tongue as in English.)",
+   "dd [ډ]",
+   "like 'rd' in Swedish \"nord\" (It's a thick D pronounced with the tongue tip curled back.)",
+   "f [ف]",
+   "like 'f' in \"film\"",
+   "g [ګ,ږ]",
+   "like 'g' in \"girl\"",
+   "gh [غ]",
+   "similar to 'r' in French \"écrire\" (It's spoken in the throat.)",
+   "h [ح,ه]",
+   "like 'h' in \"honey\"",
+   "j [ج]",
+   "like 'j' in \"job\"",
+   "dz [ځ]",
+   "like 'z' in Italian \"zero\" (Similar to 'ds' in \"kids\".)",
+   "k [ق,ک]",
+   "like 'k' in \"skin\"",
+   "kh [خ]",
+   "like 'ch' in German \"Kuchen\" (It's spoken in the throat.)",
+   "k'h [ښ]",
+   "like 'ch' in German \"dicht\" and 'h' in English \"hue\"",
+   "l [ل]",
+   "like 'l' in \"look\"",
+   "m [م]",
+   "like 'm' in \"moon\"",
+   "n [ن]",
+   "like 'n' in \"noon\"",
+   "nn [ڼ]",
+   "like 'rn' in Swedish \"garn\" (It's a thick N pronounced with the tongue tip curled back.)",
+   "p [ف,پ]",
+   "like 'p' in \"spin\"",
+   "q [ق]",
+   "like 'q' in \"Quran\"",
+   "r [ر]",
+   "like 'r' in \"rose\"",
+   "rr [ړ]",
+   "thick R pronounced with the tongue tip curled back, similar to 'l' in Swedish/Norwegian \"blad\"",
+   "s [ص,ث,س]",
+   "like 's' in \"sun\"",
+   "sh [ش]",
+   "like 'sh' in \"shine\"",
+   "t [ط,ت]",
+   "similar to 't' in \"stem\" (But it is softer, and the flat of the tongue makes contact with the roof of the mouth, not the tip of the tongue as in English.)",
+   "tt [ټ]",
+   "like 'rt' in Swedish \"karta\" (It's a thick T pronounced with the tongue tip curled back.)",
+   "w [و]",
+   "like 'w' in \"wise\"",
+   "y [ي]",
+   "like 'y' in \"yet\"",
+   "z [ض,ظ,ذ,ز]",
+   "like 'z' in \"zoo\"",
+   "zh [ژ]",
+   "like 's' in \"pleasure\""
+  ],
+  "register": [],
+  "phrases": [
+   {
+    "en": "Hello",
+    "t": "سلام عليکم [salaam alaykum] / — response: وعليکم سلام [walaykum salaam]",
+    "pron": "sa-LAAM a-leh-kum / wa-LEH-kum sa-laam",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello",
+    "t": "سلام [salaam], or: په خير [pə khayr]",
+    "pron": "sa-LAAM / pe KHEHR",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "څنګه يې؟ [tsənga yē?]",
+    "pron": "TSENG-ga yeh?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Fine, thank you",
+    "t": "ښه يم، مننه [k'hə yəm, manəna]",
+    "pron": "KHE yem, ma-NE-na",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "ستاسو نوم څه دى؟ [staaso num tsə day?]",
+    "pron": "STAA-soh noom TSE dai?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "My name is ______",
+    "t": "زما نوم ___ دى [zamaa num ____ day]",
+    "pron": "za-MAA noom ____ dai",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Nice to meet you",
+    "t": "په ليدو مو خوشحال(ه) شوم [pə lido mo khushaal(a) shwum] / — response: زه هم خوشحال(ه) شوم [zə ham khushaal(a) shwum]",
+    "pron": "pe lee-DOH moh khoo-SHAAL(a) shwum / ze HAM khoo-shaal(a) shwum",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please",
+    "t": "مهرباني وکئ [mēhrabaani wukəi]",
+    "pron": "meh-ra-baa-NEE wu-kei",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you",
+    "t": "ډېره مننه [ddēra manəna]",
+    "pron": "DDEH-ra ma-NE-na",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "You're welcome",
+    "t": "هر کله [har kəla]; lit. \"at whatever time\"",
+    "pron": "HAR ke-la",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes",
+    "t": "هو [ho]",
+    "pron": "WOH",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No",
+    "t": "نه [na]",
+    "pron": "NA",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me",
+    "t": "وبخښئ [wubak'həi]",
+    "pron": "WU-ba-khei",
+    "note": "getting attention",
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me",
+    "t": "وبخښئ [wubak'həi]",
+    "pron": "WU-ba-khei",
+    "note": "begging pardon",
+    "section": "Basics"
+   },
+   {
+    "en": "I'm sorry",
+    "t": "بخښنه غواړم [bakhk'həna ghwaarrəm]",
+    "pron": "ba-KHE-na ghwaa-rrem",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "په مخه مو ښه [pə məkha mo kha] / — or: د خداى په امان [da khwdaay pə amaan]",
+    "pron": "pe ME-kha moh KHA / da khw-DAAY pe a-MAAN",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I can't speak Pashto [well]",
+    "t": "زه په پښتو [سمې] خبرې نه شم کولى [zə pə puk'hto [samē] khabərē nə shəm kawulay]",
+    "pron": "ze pe pukh-TO [SA-meh] kha-BE-reh NE shem ka-wu-lai",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak English?",
+    "t": "تاسو په انګليسي خبرې کولئ شئ؟ [taaso pə inglisi khabərē kawuləi shəi?]",
+    "pron": "TAA-soh pe eeng-lee-SEE kha-BE-reh ka-WU-lei shei?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Is there someone here who speaks English?",
+    "t": "دلته څوک انګليسي وايي؟ [dalta tsok inglisi waayi?]",
+    "pron": "DAL-ta TSOHK eeng-lee-SEE WAA-yee?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Help!",
+    "t": "!مرسته [mrasta!]",
+    "pron": "MRAS-ta!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Look out!",
+    "t": "!ګوره [gora!],!پام کوه [paam kawa!]",
+    "pron": "GOH-ra! / PAAM kawa!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning",
+    "t": "سهار مو په خير [sahaar mo pə khayr]",
+    "pron": "sa-HAAR moh pe khehr",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good afternoon",
+    "t": "غرمه مو په خير [gharma mo pə khayr]",
+    "pron": "ghar-MA moh pe khehr",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good evening",
+    "t": "ماښام مو په خير [maak'haam mo pə khayr]",
+    "pron": "maa-KHAAM moh pe khehr",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night",
+    "t": "شپه مو په خير [shpa mo pə khayr]",
+    "pron": "SHPA moh pe khehr",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand",
+    "t": "پوه نه شوم [poh nə shwum]",
+    "pron": "POH NE shwum",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I don't know",
+    "t": "نه يم خبر [nə yəm khabar]",
+    "pron": "NE yem kha-bar",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where is the toilet?",
+    "t": "تشناب چېرې دى؟ [tashnaab chērē day?]",
+    "pron": "tash-NAAB CHEH-reh dai?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Leave me alone.",
+    "t": "يوازې مې پرېږده [yawaazē mē prēgda]",
+    "pron": "ya-WAA-zeh meh prehg-da",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Don't touch me!",
+    "t": "!لاس مه راوړه [laas ma raawrra]",
+    "pron": "laas MA raaw-rra!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'll call the police!",
+    "t": "!پوليس ته به تېلفون وکم [pulis ta ba tēlifun wukəm]",
+    "pron": "poo-LEES ta ba teh-lee-FOON wu-kem!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Police!",
+    "t": "!پوليس [pulis]",
+    "pron": "poo-LEES!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Stop! Thief!",
+    "t": "!ودرېږه! غل [wudrēga! ghal!]",
+    "pron": "WUD-reh-ga! ghal!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need your help.",
+    "t": "ستاسو مرسته مې په کار ده [staaso mrasta mē pə kaar da]",
+    "pron": "STAA-soh MRAS-ta meh pe kaar da",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "It's an emergency.",
+    "t": "مجبوري ده [majburi da]",
+    "pron": "maj-boo-REE da",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm lost.",
+    "t": "زه ورک يم [zə wruk yəm]",
+    "pron": "ze WRUK yem",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my bag.",
+    "t": "کڅوړه را نه ورکه شوه [katsorra raa na wruka shwa]",
+    "pron": "ka-TSOH-rra raa na WRU-ka shwa",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my wallet.",
+    "t": "بټوه را نه ورکه شوه [battwa raa na wruka shwa]",
+    "pron": "batt-WA raa na WRU-ka shwa",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm sick.",
+    "t": "ناروغه يم [naarogha yəm]",
+    "pron": "naa-ROH-gha yem",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I've been injured.",
+    "t": "خوږ شوى يم [khug shuway yəm]",
+    "pron": "khug SHU-wai yem",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need a doctor.",
+    "t": "ما ته ډاکټر پکار دى [maa ta daaktər pə kaar day]",
+    "pron": "maa ta daak-TER pe kaar dai",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Can I use your phone?",
+    "t": "ستاسو ټلېفون استعمالولى شم؟ [staaso tēlifun istimaalaway shəm?]",
+    "pron": "staa-soh teh-lee-FOON ees-tee-maa-la-WAI shem?",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "What is this?",
+    "t": "دا څه شى دي؟ [daa tsəshay di?]",
+    "pron": "daa TSE-shai di?",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "0",
+    "t": "صفر [sifər]",
+    "pron": "SEE-fer",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1",
+    "t": "يو [yaw] m, يوه [yawa] f",
+    "pron": "YAW / ya-WA",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2",
+    "t": "دوه [dwa]",
+    "pron": "DWA",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "3",
+    "t": "درې [drē]",
+    "pron": "DREH",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "4",
+    "t": "څلور [tsalor]",
+    "pron": "tsa-LOHR",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "5",
+    "t": "پنځه [pindzə]",
+    "pron": "peen-ZE",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "6",
+    "t": "شپږ [shpag]",
+    "pron": "SHPAG",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "7",
+    "t": "اووه [uwə]",
+    "pron": "oo-WE",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "8",
+    "t": "اته [atə]",
+    "pron": "a-TE",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "9",
+    "t": "نه [nə]",
+    "pron": "NE",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10",
+    "t": "لس [las]",
+    "pron": "LAS",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "11",
+    "t": "يوولس [yawolas]",
+    "pron": "ya-WOH-las",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "12",
+    "t": "دوولس [dwolas]",
+    "pron": "DWOH-las",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "13",
+    "t": "ديارلس [dyaarlas]",
+    "pron": "DYAAR-las",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "14",
+    "t": "څوارلس [tswaarlas]",
+    "pron": "TSWAAR-las",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "15",
+    "t": "پنځلس [pindzəlas]",
+    "pron": "peen-ZE-las",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "16",
+    "t": "شپاړس [shpaarras]",
+    "pron": "SHPAA-rras",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "17",
+    "t": "اوولس [uwəlas]",
+    "pron": "oo-WE-las",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "18",
+    "t": "اتلس [atəlas]",
+    "pron": "a-TE-las",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "19",
+    "t": "نولس [nulas]",
+    "pron": "NOO-las",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "20",
+    "t": "شل [shəl]",
+    "pron": "SHEL",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "21",
+    "t": "يو ويشت [yaw wisht]",
+    "pron": "YAW weesht",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "22",
+    "t": "دوه ويشت [dwa wisht]",
+    "pron": "DWA weesht",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "30",
+    "t": "دېرش [dērsh]",
+    "pron": "DEHRSH",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "33",
+    "t": "درې دېرش [drē dērsh]",
+    "pron": "DREH dehrsh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "40",
+    "t": "څلوېښت [tsalwēk'ht]",
+    "pron": "tsal-WEHKHT",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "44",
+    "t": "څلور څلوېښت [tsalor tsalwēk'ht]",
+    "pron": "tsa-LOHR tsal-wehkht",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "50",
+    "t": "پنځوس [pəndzos]",
+    "pron": "pen-ZOHS",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "55",
+    "t": "پنځه پنځوس [pindzə pəndzos]",
+    "pron": "peen-ZE pen-zohs",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "60",
+    "t": "شپېته [shpētə]",
+    "pron": "shpeh-TE",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "70",
+    "t": "اويا [awyaa]",
+    "pron": "aw-YAA",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "80",
+    "t": "اتيا [atyaa]",
+    "pron": "at-YAA",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "90",
+    "t": "نوي [nəwi]",
+    "pron": "ne-WEE",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100",
+    "t": "سل [səl]",
+    "pron": "SEL",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "111",
+    "t": "يو سل يوولس [yaw səl yawolas]",
+    "pron": "YAW sel, ya-WOH-las",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "200",
+    "t": "دوه سوه [dwa sawa]",
+    "pron": "DWA sawa",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "500",
+    "t": "پنځه سوه [pindzə sawa]",
+    "pron": "peen-ZE sawa",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1000",
+    "t": "زر [zər]",
+    "pron": "ZER",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2000",
+    "t": "دوه زره [dwa zəra]",
+    "pron": "DWA zera",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10,000",
+    "t": "لس زره [las zəra]",
+    "pron": "LAS zera",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100,000",
+    "t": "يو لک [yaw lak]",
+    "pron": "YAW lak",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "200,000",
+    "t": "دوه لکه [dwa laka]",
+    "pron": "DWA laka",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "one million",
+    "t": "يو ميليون [yaw milyun]",
+    "pron": "YAW meel-YOON",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "half",
+    "t": "نيم [nim]",
+    "pron": "NEEM",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "Number _____",
+    "t": "نمبر _____ [____ nambar]",
+    "pron": "____ nam-BAR",
+    "note": "train, bus, etc.",
+    "section": "Numbers"
+   },
+   {
+    "en": "less",
+    "t": "کم [kam]",
+    "pron": "KAM",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "more",
+    "t": "زيات [zyaat]",
+    "pron": "ZYAAT",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "now",
+    "t": "اوس [os]",
+    "pron": "OHS",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "later",
+    "t": "وروسته [wrusta]",
+    "pron": "WROOS-ta",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "before",
+    "t": "مخکې [məkhkē]",
+    "pron": "MEKH-keh",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "morning",
+    "t": "سهار [sahaar]",
+    "pron": "sa-HAAR",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "noon",
+    "t": "غرمه [gharma]",
+    "pron": "ghar-MA",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "afternoon",
+    "t": "ماسپښين [maaspak'hin]",
+    "pron": "maas-pa-KHEEN",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "evening",
+    "t": "ماښام [maak'haam]",
+    "pron": "maa-KHAAM",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "night",
+    "t": "شپه [shpa]",
+    "pron": "SHPA",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "one o'clock AM",
+    "t": "د شپې يوه بجه [da shpē yawa baja]",
+    "pron": "da SHPEH, ya-WA baja",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock AM",
+    "t": "د شپې دوه بجې [da shpē dwa bajē]",
+    "pron": "da SHPEH, DWA bajeh",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "noon, twelve o'clock",
+    "t": "د غرمې دوولس بجې [da gharmē dwolas bajē]",
+    "pron": "da ghar-MEH, DWOH-las bajeh",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "one o'clock PM",
+    "t": "د ماسپښين يوه بجه [da maaspak'hin yawa baja]",
+    "pron": "da maas-pa-KHEEN, ya-WA baja",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock PM",
+    "t": "د ماسپښين دوه بجې [da maaspak'hin dwa bajē]",
+    "pron": "da maas-pa-KHEEN, DWA bajeh",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "midnight",
+    "t": "نيمه شپه [nima shpa]",
+    "pron": "NEE-ma shpa",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "_____ minute/minutes",
+    "t": "دقيقه/دقيقې _____ [daqiqa/daqiqē]",
+    "pron": "_____ da-kee-KA / da-kee-KEH",
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "_____ hour/hours",
+    "t": "ګېنټه/ګېنټې _____ [gēntta/gēnttē]",
+    "pron": "_____ gehn-TTA / gehn-TTEH",
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "_____ day",
+    "t": "(ورځ(ې _____ [wradz(ē)]",
+    "pron": "_____ WRAZ(eh)",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ week",
+    "t": "اوونۍ _____ [uwənəi]",
+    "pron": "_____ oo-we-NEI",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ month",
+    "t": "(مياشت(ې _____ [myaasht(ē)]",
+    "pron": "_____ MYAASHT(eh)",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ year",
+    "t": "(کال(ه _____ [kaal(a)]",
+    "pron": "_____ KAAL(a)",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "today",
+    "t": "نن [nən]",
+    "pron": "NEN",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "yesterday",
+    "t": "پرون [parun]",
+    "pron": "pa-ROON",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "tomorrow",
+    "t": "سبا [sabaa]",
+    "pron": "sa-BAA",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "day after tomorrow",
+    "t": "بل سبا [bəl sabaa]",
+    "pron": "BEL sa-baa",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "next week",
+    "t": "بله اوونۍ [bəla uwənəi]",
+    "pron": "BE-la oo-we-nei",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "this week",
+    "t": "دا اوونۍ [daa uwənəi]",
+    "pron": "DAA oo-we-nei",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "last week",
+    "t": "تېره اوونۍ [tēra uwənəi]",
+    "pron": "TEH-ra oo-we-nei",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Sunday",
+    "t": "يوه نۍ [yawanəi]",
+    "pron": "ya-wa-NEI",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Monday",
+    "t": "دوه نۍ [dwanəi]",
+    "pron": "dwa-NEI",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Tuesday",
+    "t": "درې نۍ [drēnəi]",
+    "pron": "dreh-NEI",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Wednesday",
+    "t": "منځونۍ [mandzonəi]",
+    "pron": "man-zoh-NEI",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Thursday",
+    "t": "پنځه نۍ [pindzənəi]",
+    "pron": "pin-ze-NEI",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Friday",
+    "t": "جمعه [juma]",
+    "pron": "joo-MA",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Saturday",
+    "t": "خالي ورځ [khaali wradz]",
+    "pron": "khaa-LEE wraz",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "January",
+    "t": "جنوري [janwari]",
+    "pron": "jan-wa-REE",
+    "note": null,
+    "section": "Gregorian calendar"
+   },
+   {
+    "en": "February",
+    "t": "فبروري [fabruri]",
+    "pron": "fa-broo-REE",
+    "note": null,
+    "section": "Gregorian calendar"
+   },
+   {
+    "en": "March",
+    "t": "مارچ [maarch]",
+    "pron": "MAARCH",
+    "note": null,
+    "section": "Gregorian calendar"
+   },
+   {
+    "en": "April",
+    "t": "اپريل [april]",
+    "pron": "ap-REEL",
+    "note": null,
+    "section": "Gregorian calendar"
+   },
+   {
+    "en": "May",
+    "t": "مې [mē]",
+    "pron": "MEH",
+    "note": null,
+    "section": "Gregorian calendar"
+   },
+   {
+    "en": "June",
+    "t": "جون [jun]",
+    "pron": "JOON",
+    "note": null,
+    "section": "Gregorian calendar"
+   },
+   {
+    "en": "July",
+    "t": "جولاى [julaay]",
+    "pron": "joo-LAAY",
+    "note": null,
+    "section": "Gregorian calendar"
+   },
+   {
+    "en": "August",
+    "t": "اګست [agast]",
+    "pron": "a-GAST",
+    "note": null,
+    "section": "Gregorian calendar"
+   },
+   {
+    "en": "September",
+    "t": "سيتمبر [sitambər]",
+    "pron": "see-tam-BER",
+    "note": null,
+    "section": "Gregorian calendar"
+   },
+   {
+    "en": "October",
+    "t": "اکتوبر [aktubər]",
+    "pron": "ak-too-BER",
+    "note": null,
+    "section": "Gregorian calendar"
+   },
+   {
+    "en": "November",
+    "t": "نومبر [nawambər]",
+    "pron": "na-wam-BER",
+    "note": null,
+    "section": "Gregorian calendar"
+   },
+   {
+    "en": "December",
+    "t": "ديسمبر [disambər]",
+    "pron": "dee-sam-BER",
+    "note": null,
+    "section": "Gregorian calendar"
+   },
+   {
+    "en": "Mar20/21 - Apr19/20",
+    "t": "ورى [wray]; lit. \"lamb\"",
+    "pron": "WRAI",
+    "note": null,
+    "section": "Solar Islamic calendar"
+   },
+   {
+    "en": "Apr20/21 - May20/21",
+    "t": "غويى [ghwayay]; lit. \"bull\"",
+    "pron": "ghwa-YAI",
+    "note": null,
+    "section": "Solar Islamic calendar"
+   },
+   {
+    "en": "May21/22 - Jun20/21",
+    "t": "غبرګولى [ghbargolay]; lit. \"twin\"",
+    "pron": "ghbar-GOH-lai",
+    "note": null,
+    "section": "Solar Islamic calendar"
+   },
+   {
+    "en": "Jun21/22 - Jul21/22",
+    "t": "چنګاښ [changaak'h]; lit. \"crab\"",
+    "pron": "chang-GAAKH",
+    "note": null,
+    "section": "Solar Islamic calendar"
+   },
+   {
+    "en": "Jul22/23 - Aug21/22",
+    "t": "زمرى [zmaray]; lit. \"lion\"",
+    "pron": "zma-RAI",
+    "note": null,
+    "section": "Solar Islamic calendar"
+   },
+   {
+    "en": "Aug22/23 - Sep21/22",
+    "t": "وږى [wagay]; lit. \"virgin\"",
+    "pron": "wa-GAI",
+    "note": null,
+    "section": "Solar Islamic calendar"
+   },
+   {
+    "en": "Sep22/23 - Oct21/22",
+    "t": "تله [təla]; lit. \"weighing scale\"",
+    "pron": "TE-la",
+    "note": null,
+    "section": "Solar Islamic calendar"
+   },
+   {
+    "en": "Oct22/23 - Nov20/21",
+    "t": "لړم [larram]; lit. \"scorpion\"",
+    "pron": "la-RRAM",
+    "note": null,
+    "section": "Solar Islamic calendar"
+   },
+   {
+    "en": "Nov21/22 - Dec20/21",
+    "t": "ليندۍ [lindəi]; lit. \"bow\"",
+    "pron": "leen-DEI",
+    "note": null,
+    "section": "Solar Islamic calendar"
+   },
+   {
+    "en": "Dec21/22 - Jan19/20",
+    "t": "مرغومى [marghumay]; lit. \"ibex\"",
+    "pron": "mar-ghoo-MAI",
+    "note": null,
+    "section": "Solar Islamic calendar"
+   },
+   {
+    "en": "Jan20/21 - Feb18/19",
+    "t": "سلواغه [salwaagha]; lit. \"pail\"",
+    "pron": "sal-waa-gha",
+    "note": null,
+    "section": "Solar Islamic calendar"
+   },
+   {
+    "en": "Feb19/20 - Mar19/20",
+    "t": "کب [kab]; lit. \"fish\"",
+    "pron": "KAB",
+    "note": null,
+    "section": "Solar Islamic calendar"
+   },
+   {
+    "en": "Muharram",
+    "t": "حسن او حسين [hasan aw hussain], or simply: حسن [hasan]; lit. \"Hasan and Hussein (ibn Ali)\"",
+    "pron": "ha-SAN aw hu-SEHN / ha-SAN",
+    "note": null,
+    "section": "Lunar Islamic calendar"
+   },
+   {
+    "en": "Safar",
+    "t": "صفره [safara]",
+    "pron": "sa-PA-ra",
+    "note": null,
+    "section": "Lunar Islamic calendar"
+   },
+   {
+    "en": "Rabi' al-Awwal",
+    "t": "لومړۍ خور [lumrrəi khor]; lit. \"first sister\"",
+    "pron": "loom-RREI khohr",
+    "note": null,
+    "section": "Lunar Islamic calendar"
+   },
+   {
+    "en": "Rabi' ath-Thani",
+    "t": "دوهمه خور [dwahəma khor]; lit. \"second sister\"",
+    "pron": "DWA-ma khohr",
+    "note": null,
+    "section": "Lunar Islamic calendar"
+   },
+   {
+    "en": "Jumada al-Awwal",
+    "t": "دريمه خور [drəyəma khor]; lit. \"third sister\"",
+    "pron": "DREH-ma khohr",
+    "note": null,
+    "section": "Lunar Islamic calendar"
+   },
+   {
+    "en": "Jumada ath-Thani",
+    "t": "څلورمه خور [tsalorəma khor]; lit. \"fourth sister\"",
+    "pron": "tsa-loh-RE-ma khohr",
+    "note": null,
+    "section": "Lunar Islamic calendar"
+   },
+   {
+    "en": "Rajab",
+    "t": "خداى مياشت [khwdaay myaasht]; lit. \"God's month\"",
+    "pron": "khw-DAAY myaasht",
+    "note": null,
+    "section": "Lunar Islamic calendar"
+   },
+   {
+    "en": "Sha'ban",
+    "t": "برات [baraat]; the month of the holy night of Shab-e Baraat",
+    "pron": "ba-RAAT",
+    "note": null,
+    "section": "Lunar Islamic calendar"
+   },
+   {
+    "en": "Ramadan",
+    "t": "روژه [rozha]; lit. \"fasting\"",
+    "pron": "roh-ZHA",
+    "note": null,
+    "section": "Lunar Islamic calendar"
+   },
+   {
+    "en": "Shawwal",
+    "t": "کمکى اختر [kamkay akhtar]; lit. \"lesser Eid\"",
+    "pron": "kam-KAI akh-tar",
+    "note": null,
+    "section": "Lunar Islamic calendar"
+   },
+   {
+    "en": "Dhu al-Qa'da",
+    "t": "منځوۍ [mandzawəi]; lit. \"middle (month)\"",
+    "pron": "man-za-WEI",
+    "note": null,
+    "section": "Lunar Islamic calendar"
+   },
+   {
+    "en": "Dhu al-Hijja",
+    "t": "لوى اختر [loy akhtar]; lit. \"greater Eid\"",
+    "pron": "LOY akh-tar",
+    "note": null,
+    "section": "Lunar Islamic calendar"
+   },
+   {
+    "en": "black",
+    "t": "تور [tor]",
+    "pron": "TOHR",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "white",
+    "t": "سپين [spin]",
+    "pron": "SPEEN",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "gray",
+    "t": "خړ [khərr]",
+    "pron": "KHERR",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "red",
+    "t": "سور [sur]",
+    "pron": "SOOR",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "blue",
+    "t": "اسماني [asmaani], or: شين [shin]",
+    "pron": "as-maa-NEE / SHEEN",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "yellow",
+    "t": "زيړ [zyarr]",
+    "pron": "ZYARR",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "green",
+    "t": "شين [shin], or: زرغون [zarghun]",
+    "pron": "SHEEN / zar-GHOON",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "orange",
+    "t": "نارنجي [naarənji] (naa-ren-JEE)",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "purple",
+    "t": "بانجڼي [baanjənni]",
+    "pron": "baan-je-NNEE",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "brown",
+    "t": "نسواري [naswaari]",
+    "pron": "nas-waa-REE",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "How much is a ticket to _____?",
+    "t": "ته څومره ټکټ دى؟ _____ [_____ ta tsomra ttikətt day?]",
+    "pron": "_____ ta TSOHM-ra ttee-KETT dai?",
+    "note": "bus, train, airplane",
+    "section": "Bus and Train"
+   },
+   {
+    "en": "One ticket to _____, please.",
+    "t": "لږ _____ ته يو ټکټ راکئ [ləg _____ ta yaw ttikətt raakəi]",
+    "pron": "leg _____ ta yaw ttee-KETT raa-keei",
+    "note": "bus, train, airplane",
+    "section": "Bus and Train"
+   },
+   {
+    "en": "Where does this train/bus go?",
+    "t": "دا اورګاډى/بس چېرې ځي؟ [daa orgaadday/bas chērē dzi?]",
+    "pron": "DAA ohr-GAA-ddai / bas CHEH-reh zee?",
+    "note": null,
+    "section": "Bus and Train"
+   },
+   {
+    "en": "Where is the train/bus to _____?",
+    "t": "د _____ اورګاډى/بس کوم ځاى دى؟ [da _____ orgaadday/bas kumdzaay day?]",
+    "pron": "da _____ ohr-GAA-ddai / bas KOOM-zaay dai?",
+    "note": null,
+    "section": "Bus and Train"
+   },
+   {
+    "en": "Does this train/bus stop in/at _____?",
+    "t": "په _____ کې دا اورګاډى/بس درېږي؟ [pə _____ kē daa orgaadday/bas darēgi?]",
+    "pron": "pe _____ keh DAA ohr-GAA-ddai / bas da-REH-gee?",
+    "note": null,
+    "section": "Bus and Train"
+   },
+   {
+    "en": "When does the train/bus for _____ leave?",
+    "t": "د _____ اورګاډى/بس کله روانېږي؟ [da _____ orgaadday/bas kəla rawaanēgi?]",
+    "pron": "da _____ ohr-GAA-ddai / bas KE-la ra-waa-NEH-gee?",
+    "note": null,
+    "section": "Bus and Train"
+   },
+   {
+    "en": "When will this train/bus arrive in _____?",
+    "t": "ته به دا اورګاډى/بس کله رسي؟ _____ [_____ ta ba daa orgaadday/bas kəla rasi?]",
+    "pron": "_____ ta ba DAA ohr-GAA-ddai / bas KE-la rasee?",
+    "note": null,
+    "section": "Bus and Train"
+   },
+   {
+    "en": "How do I get to _____?",
+    "t": "ته څنګه ورشم؟ _____ [_____ ta tsənga warshəm?]",
+    "pron": "_____ ta TSENG-ga WAR-shem?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the train station?",
+    "t": "اورګاډو اډه [orgaaddo adda]",
+    "pron": "ohr-GAA-ddoh a-dda",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the bus station?",
+    "t": "بسونو اډه [basuno adda] [ba-SOO-noh a-dda]",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the airport?",
+    "t": "هوايي ډګر [hawaayi ddagar] [ha-waa-YEE dda-GAR]",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...downtown?",
+    "t": "ښار [k'haar]",
+    "pron": "KHAAR",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...youth hostel?",
+    "t": "ځوانانو مېلمستون [dzwaanaano mēlmastun]",
+    "pron": "zwaa-NAA-noh mehl-mas-TOON",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the _____ hotel?",
+    "t": "د _____ هوټل؟ [da _____ hottəl]",
+    "pron": "da _____ hoh-TTEL",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the American/Canadian/Australian/British embassy/consulate?",
+    "t": "د امريکا/کانادا/استراليا/برتانيه سفارتخانه [da amrikaa/kaanaadaa/astraalyaa/bartaanya sifaaratkhaana]",
+    "pron": "da am-ree-KAA / kaa-naa-DAA / as-traal-YAA / bar-taan-YA si-faa-rat-khaa-NA",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Where are there a lot of _____",
+    "t": "ډېر _____ چېرې دي؟ [ddēr _____ chērē di?]",
+    "pron": "ddehr _____ CHEH-reh dee?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...lodgings?",
+    "t": "استوګنې ځايونه [astognē dzaayuna]",
+    "pron": "as-TOHG-neh zaa-yoo-naa",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...restaurants?",
+    "t": "رستورانونه [rasturaanuna]",
+    "pron": "ras-too-raa-NOO-na",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...sites to see?",
+    "t": "د کتو ځايونه [da kato dzaayuna]",
+    "pron": "da ka-TOH zaa-YOO-na",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Where is _____?",
+    "t": "چېرې دى؟ _____ [_____ chērē day?]",
+    "pron": "_____ CHEH-reh dai?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Is it far from here?",
+    "t": "له دې ځاى نه لرې دى؟ [la dē dzaay na lərē day?] [la DEH zaay na LE-reh dai?]",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Please show me on the map.",
+    "t": "لږ يې نقشه کې را ته وښايه [ləg yē naqsha kē raa ta wuk'haaya]",
+    "pron": "leg yeh nak-SHA keh raa ta WU-khaa-ya",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "street",
+    "t": "کوڅه [kutsa]",
+    "pron": "koo-TSA",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn left.",
+    "t": "کيڼ لاس ته تاو شه [kinn laas ta taaw sha]",
+    "pron": "KEENN laas ta taaw sha",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn right.",
+    "t": "ښي لاس ته تاو شه [k'hi laas ta taaw sha]",
+    "pron": "KHEE laas ta taaw sha",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "left",
+    "t": "کيڼ [kinn] [KEENN]",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "right",
+    "t": "ښى [k'hay] [KHAI]",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "straight ahead",
+    "t": "سيخ [sikh]",
+    "pron": "SEEKH",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "towards the _____",
+    "t": "د _____ لوري ته [da _____ lori ta]",
+    "pron": "da _____ LOH-ree ta",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "past the _____",
+    "t": "له _____ وروسته [la _____ wrusta]",
+    "pron": "la _____ WROOS-ta",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "before the _____",
+    "t": "له _____ مخکې [la _____ məkhkē]",
+    "pron": "la _____ MEKH-keh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Watch for the _____.",
+    "t": "پسې پام کوه _____ [_____ pəsē paam kawa]",
+    "pron": "_____ pe-seh PAAM ka-wa",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "intersection",
+    "t": "چوک [chawk]",
+    "pron": "CHAWK",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "traffic light",
+    "t": "ترافيکي اشاره [traafiki ishaara]",
+    "pron": "traa-fee-KEE ee-shaa-RA",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "north",
+    "t": "شمال [shamaal]",
+    "pron": "sha-MAAL",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "south",
+    "t": "سهيل [suhayl]",
+    "pron": "soo-HEHL",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "east",
+    "t": "ختيځ [khatidz]",
+    "pron": "kha-TEEZ",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "west",
+    "t": "لوېديځ [lwēdidz]",
+    "pron": "lweh-DEEZ",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "uphill",
+    "t": "مخ پورته [məkh porta]",
+    "pron": "mekh POHR-ta",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "downhill",
+    "t": "مخ په ښکته [məkh pə k'hkata]",
+    "pron": "mekh pe KHKA-ta",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Taxi!",
+    "t": "!ټکسي [ttaksi!]",
+    "pron": "ttak-SEE!",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me to _____, please.",
+    "t": "لږ مې _____ ته بوځئ [ləg mē _____ ta bodzəi]",
+    "pron": "leg meh _____ ta BOH-zei",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "How much does it cost to get to _____?",
+    "t": "ته په څو ځئ؟ _____ [_____ ta pə tso dzəi?]",
+    "pron": "_____ ta pe TSOH zei?",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me there, please.",
+    "t": "لږ مې هلته بوځئ [ləg mē halta bodzəi]",
+    "pron": "leg meh HAL-ta boh-zei",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Do you have any rooms available?",
+    "t": "خالي کوټې لرئ؟ [khaali kottē larəi?]",
+    "pron": "khaa-LEE koh-tteh la-REI?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "How much is a room for one person/two people?",
+    "t": "د يو تن/دوو تنو لپاره کوټه په څو ده؟ [da yaw tan/dwo tano lapaara kotta pə tso da?]",
+    "pron": "da YAW tan / DWO ta-no la-paara koh-TTA pe TSO da?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Does the room come with...",
+    "t": "دا کوټه... لري؟ [daa kotta... lari?]",
+    "pron": "DAA koh-tta ... la-REE?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bedsheets?",
+    "t": "روجايي؟ [rojaayi?]",
+    "pron": "roh-jaa-YEE",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a bathroom?",
+    "t": "تشناب؟ [tashnaab?]",
+    "pron": "tash-NAAB",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a telephone?",
+    "t": "تېلفون؟ [tēlifun?]",
+    "pron": "teh-lee-FOON",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a TV?",
+    "t": "تلويزيون؟ [talwizyun?]",
+    "pron": "tal-weez-YOON",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "May I see the room first?",
+    "t": "اول کوټه کتى شم؟ [awal kotta katay shəm?]",
+    "pron": "a-WAL koh-TTA ka-TAI shem?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have anything quieter?",
+    "t": "تر دې ځاى نه زيات کرار ځاى لرئ؟ [tər dē dzaay na zyaat karaar dzaay larəi?]",
+    "pron": "ter DEH zaay na ZYAAT ka-raar zaay la-REI?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bigger?",
+    "t": "نور غټ؟ [nor ghatt?]",
+    "pron": "NOHR ghatt",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cleaner?",
+    "t": "نور پاک؟ [nor paak?]",
+    "pron": "NOHR paak",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cheaper?",
+    "t": "نور ارزان؟? [nor arzaan?]",
+    "pron": "NOHR ar-zaan",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "ښه، هم دا به واخلم [k'ha, ham daa ba waakhləm]",
+    "pron": "KHA, ham DAA ba waakh-lem",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I will stay here for _____ night/nights.",
+    "t": "زه به دلته _____ شپه/شپې کوم [zə ba dalta _____ shpa/shpē kawum]",
+    "pron": "ze ba dal-ta _____ shpa / shpeh ka-wum",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you suggest another hotel?",
+    "t": "بل هوټل تجويز کوئ شئ؟ [bəl hottəl tajwiz kawəi shəi?]",
+    "pron": "BEL hoh-ttel taj-weez ka-WEI shei?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have a safe?",
+    "t": "صندوقچه لرئ؟ [sanduqcha larəi?]",
+    "pron": "san-dook-CHA la-REI?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...lockers?",
+    "t": "کولپونه [kwəlpuna]",
+    "pron": "kool-POO-na",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Is breakfast/supper included?",
+    "t": "ناشته/ډوډۍ هم په کې ده؟ [naashta/ddoddəi ham pə kē da?]",
+    "pron": "naash-TA / ddoh-DDEI ham pe KEH da?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "What time is breakfast/supper?",
+    "t": "ناشته/ډوډۍ څه وخت ده؟ [naashta/ddoddəi tsə wakht da?]",
+    "pron": "naash-TA / ddoh-DDEI TSE-wakht da?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Please clean my room.",
+    "t": "لږ مې کوټه پاکه کئ [ləg mē kotta paaka kəi]",
+    "pron": "leg meh koh-TTA PAA-ka kei",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you wake me at _____?",
+    "t": "په _____ بجې مې ويښوئ شئ؟ [pə _____ bajē mē wik'hawəi shəi?]",
+    "pron": "pe _____ ba-jeh meh wee-kha-WEI shei?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I want to leave.",
+    "t": "تلل غواړم [tləl ghwaarrəm]",
+    "pron": "TLEL ghwaa-rrem",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you accept American/Australian/Canadian dollars?",
+    "t": "د امريکا/استراليا/کانادا ډالر قبلوئ؟ [da amrikaa/astraalyaa/kaanaadaa ddaalər qablawəi?]",
+    "pron": "da am-ree-KAA / as-traal-YAA / kaa-naa-DAA ddaa-LER qab-la-WEI?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept British pounds?",
+    "t": "د برتانيه پونډ قبلوئ؟ [da bartaanya pondd qablawəi?]",
+    "pron": "da bar-taan-YA POHNDD qab-la-WEI?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept credit cards?",
+    "t": "کريديت کارت قبلوئ؟ [kridit kaart qablawəi?]",
+    "pron": "kree-deet KAART qab-la-WEI?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change money for me?",
+    "t": "پيسې را ته بدلوئ شئ؟ [paysē raa ta badlawəi shəi?]",
+    "pron": "pai-SEH raa ta bad-la-WEI shei?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get money changed?",
+    "t": "پيسې چېرې بدلوى شم؟ [paysē chērē badlaway shəm?]",
+    "pron": "pai-SEH CHEH-reh bad-la-wai shem?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change a traveler's check for me?",
+    "t": "ټراولر چېک را ته بدلوئ شئ؟ [ttraawlər chēk raa ta badlawəi shəi?]",
+    "pron": "ttraaw-ler CHEHK raa ta bad-la-WEI shei?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get a traveler's check changed?",
+    "t": "ټراولر چېک چېرې بدلوى شم؟ [ttraawlər chēk chērē badlaway shəm?]",
+    "pron": "ttraaw-ler CHEHK CHEH-reh bad-la-wai shem?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "What is the exchange rate?",
+    "t": "د تبادلې بيه څومره ده؟ [da tabaadlē baya tsomra da?]",
+    "pron": "da ta-baad-LEH BA-ya TSOHM-ra da?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "A table for one person/two people, please.",
+    "t": "د يو تن/دوو تنو لپاره مېز، مهرباني وکئ [da yaw tan/dwo tano lapaara mēz, mēhrabaani wukəi]",
+    "pron": "da YAW tan / DWO ta-no la-paa-ra MEHZ, meh-ra-baa-NEE wu-kei",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look at the menu, please?",
+    "t": "طعام نامه کتى شم؟ [təaam naama katay shəm?]",
+    "pron": "tu-aam naa-MA ka-TAI shem?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look in the kitchen?",
+    "t": "پخلنځى کتى شم؟ [pakhlandzay katay shəm?]",
+    "pron": "pakh-lan-ZAI ka-TAI shem?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a house specialty?",
+    "t": "تاسو څه ځانګړى خوراک لرئ؟ [taaso tsə dzaangərray khwaraak larəi?]",
+    "pron": "TAA-soh tse zaan-GE-rrai khwa-RAAK la-REI?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a local specialty?",
+    "t": "دا ځاى څه ځانګړى خوراک لري؟ [daa dzaay tsə dzaangərray khwaraak lari?]",
+    "pron": "DAA zaay tse zaan-GE-rrai khwa-RAAK la-REE?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I'm a vegetarian.",
+    "t": "ګياخور يم [gayaakhor yəm]",
+    "pron": "ga-yaa-KHOHR yem",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat beef.",
+    "t": "غټه غوښه نه خورم [ghatta ghwak'ha nə khwrəm]",
+    "pron": "GHA-tta ghwa-kha NE khw-rem",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat pork.",
+    "t": "د خنزير غوښه نه خورم [da khanzir ghwak'ha nə khwrəm]",
+    "pron": "da khan-ZEER ghwa-kha NE khw-rem",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I only eat halal food.",
+    "t": "زه يوازې حلال خوراک خورم [yawaazē halaal khwaraak kawum]",
+    "pron": "ya-WAA-zeh ha-LAAL khwa-raak ka-wum",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can you make it \"lite\", please?",
+    "t": "لږ يې سپوروئ شئ؟ [ləg yē sporawəi shəi?]",
+    "pron": "leg yeh spoh-ra-WEI shei?",
+    "note": "less oil/butter/lard",
+    "section": "Eating"
+   },
+   {
+    "en": "fixed-price meal",
+    "t": "د ثابتې بيه خواړه [da saabətē baya khwaarrə]",
+    "pron": "da saa-BE-teh ba-ya khwaa-rre",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "à la carte",
+    "t": "د بېلې بېلې بيه خواړه [da bēlē bēlē baya khwaarrə]",
+    "pron": "da BEH-leh beh-leh ba-ya khwaa-rre",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "breakfast",
+    "t": "ناشته [naashta]",
+    "pron": "naash-TA",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "lunch",
+    "t": "غرمې ډوډۍ [gharmē ddoddəi]",
+    "pron": "ghar-MEH ddo-ddei",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": "د مازديګر چاى [da maazdigar chaay]",
+    "pron": "da maaz-dee-GAR chaay",
+    "note": "meal",
+    "section": "Eating"
+   },
+   {
+    "en": "supper",
+    "t": "ماښام ډوډۍ [maak'haam ddoddəi]",
+    "pron": "maa-KHAAM ddoh-ddei",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want _____.",
+    "t": "زه _____ غواړم [zə _____ ghwaarrəm]",
+    "pron": "ze _____ ghwaa-rrem",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want a dish containing _____.",
+    "t": "له _____ سره خواړه غواړم [la _____ sara khwaarrə ghwaarrəm]",
+    "pron": "la _____ sa-ra khwaa-rre ghwaa-rrem",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "chicken",
+    "t": "چرګ [chərg]",
+    "pron": "CHERG",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beef",
+    "t": "غټه غوښه [ghatta ghwak'ha]",
+    "pron": "GHA-tta ghwa-kha",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "mutton",
+    "t": "وړه غوښه [warra ghwak'ha]",
+    "pron": "wa-RRA ghwa-kha",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "fish",
+    "t": "کب [kab]",
+    "pron": "KAB",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "sausage",
+    "t": "ساسيج [sasij]",
+    "pron": "saa-SEEJ",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "cheese",
+    "t": "پنير [panir]",
+    "pron": "pa-NEER",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "eggs",
+    "t": "هګۍ [hagəi]",
+    "pron": "ha-GEI",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salad",
+    "t": "سلاته [salaata]",
+    "pron": "sa-laa-TA",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "vegetables",
+    "t": "سابه [saabə]",
+    "pron": "saa-BE",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "fruit",
+    "t": "مېوه [mēwa]",
+    "pron": "meh-WA",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "bread",
+    "t": "ډوډۍ [ddoddəi]",
+    "pron": "ddoh-DDEI",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "toast",
+    "t": "ټوسټ [ttostt]",
+    "pron": "TTOSTT",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "noodles",
+    "t": "مېنچې [mēnchē]",
+    "pron": "mehn-CHEH",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "rice",
+    "t": "وريژې [wrizhē]",
+    "pron": "WREE-zheh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beans",
+    "t": "لوبيا [lobyaa]",
+    "pron": "lohb-YAA",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a glass of _____?",
+    "t": "يو ګيلاس _____ څکى شم؟ [yaw gilaas _____ tskay shəm?]",
+    "pron": "yaw gee-laas _____ TSKAI shem?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a cup of _____?",
+    "t": "يوه پياله _____ څکى شم؟ [yawa pyaala _____ tskay shəm?]",
+    "pron": "ya-wa pyaa-la _____ TSKAI shem?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a bottle of _____?",
+    "t": "يوه بوتل _____ څکى شم؟ [yawa botəl _____ tskay shəm?]",
+    "pron": "ya-wa boh-tel _____ TSKAI shem?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "coffee",
+    "t": "قهوه [qahwa]",
+    "pron": "kaa-WA",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": "چاى [chaay]",
+    "pron": "CHAAY",
+    "note": "drink",
+    "section": "Eating"
+   },
+   {
+    "en": "milk tea",
+    "t": "شودو چاى [shodo chaay]",
+    "pron": "shoh-DOH chaay",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "green tea",
+    "t": "شنه چاى [shna chaay]",
+    "pron": "SHNA chaay",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "juice",
+    "t": "مېوې اوبه [mēwē obə]",
+    "pron": "meh-WEH oh-be",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "mineral water",
+    "t": "معدني اوبه [maadni obə]",
+    "pron": "maad-NEE oh-be",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "water",
+    "t": "اوبه [obə]",
+    "pron": "oh-BE",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beer",
+    "t": "اوربشو اوبه [orbəsho obə] (NOTE: There is no alcoholic beer in restaurants)",
+    "pron": "ohr-BE-shoh oh-be",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "wine",
+    "t": "شراب [sharaab] (NOTE: There are no alcoholic beverages in restaurants)",
+    "pron": "sha-RAAB",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have some _____?",
+    "t": "لږ _____ واخلم؟ [ləg _____ waakhləm?]",
+    "pron": "leg _____ WAAKH-lem?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salt",
+    "t": "مالګه [maalga]",
+    "pron": "MAAL-ga",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "black pepper",
+    "t": "تور مرچ [tor mrəch]",
+    "pron": "TOHR mrech",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "butter",
+    "t": "کوچ [kwəch]",
+    "pron": "KOOCH",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Excuse me?",
+    "t": "وبخښئ؟ [wubak'həi?]",
+    "pron": "WU-ba-khei?",
+    "note": "getting attention of waiter",
+    "section": "Eating"
+   },
+   {
+    "en": "I'm finished.",
+    "t": "بس مې کړه [bas mē krra]",
+    "pron": "BAS meh krra",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "It was delicious.",
+    "t": "ډېر خوند يې وکو [ddēr khwand yē wuko]",
+    "pron": "ddehr KHWAND yeh wu-koh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Please clear the plates.",
+    "t": "دا لوښي لږ ټول کئ [daa lok'hi ləg ttol kəi]",
+    "pron": "daa LOH-khee leg TTOHL kei",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Do you have this in my size?",
+    "t": "زما په مېچه دا لرئ؟ [zamaa pə mēcha daa larəi?]",
+    "pron": "ze-MAA pe MEH-cha DAA la-rei?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "How much is this?",
+    "t": "دا په څو دى؟ [daa pə tso day?]",
+    "pron": "DAA pe TSOH dai?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "That's too expensive.",
+    "t": "ډېر ګران دى [ddēr graan day]",
+    "pron": "DDEHR graan dai",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Would you take _____?",
+    "t": "به اخلئ؟ _____ [_____ ba akhləi?]",
+    "pron": "_____ ba AKH-lei?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "expensive",
+    "t": "ګران [graan]",
+    "pron": "GRAAN",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "cheap",
+    "t": "ارزان [arzaan]",
+    "pron": "ar-ZAAN",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I can't afford it.",
+    "t": "دومره پيسې نه لرم [domra paysē nə larəm]",
+    "pron": "DOM-ra pai-seh NE la-rem",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I don't want it.",
+    "t": "نه يې غواړم [nə yē ghwaarrəm]",
+    "pron": "NE yeh ghwaa-rrem",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "You're cheating me.",
+    "t": "خطا کوې مې [khataa kawē mē]",
+    "pron": "kha-taa ka-WEH meh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I'm not interested.",
+    "t": "خوښ مې نه شو [khwak'h mē nə sho]",
+    "pron": "KHWAKH meh NE shoh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "ښه، هم دا به واخلم [k'ha, ham daa ba waakhləm]",
+    "pron": "KHA, ham DAA ba waakh-lem",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Can I have a bag?",
+    "t": "کڅوړه اخيستى شم؟ [katsorra akhistay shəm?]",
+    "pron": "ka-TSOH-rra a-khees-TAI shem?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Do you ship (overseas)?",
+    "t": "خارج ته سامان لېږئ؟ [khaarij ta saamaan legəi?] (khaa-RIJ ta saa-MAAN leh-gei?)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I need...",
+    "t": "مې په کار دى... [... mē pə kaar day]",
+    "pron": "... meh pe kaar dai",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...toothpaste.",
+    "t": "غاښو لېټۍ [ghaak'ho lēttəi]",
+    "pron": "GHAA-khoh leh-TTEI",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a toothbrush.",
+    "t": "غاښ مښونى [ghaak'h mək'hunay]",
+    "pron": "ghaakh me-KHOO-nai",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...tampons.",
+    "t": "تامپون [taampon]",
+    "pron": "taam-POHN",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...soap.",
+    "t": "صابون [saabun]",
+    "pron": "saa-BOON",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...shampoo.",
+    "t": "شامپو [shaampu]",
+    "pron": "shaam-POO",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...pain reliever.",
+    "t": "[] ()",
+    "pron": null,
+    "note": "e.g., aspirin or ibuprofen",
+    "section": "Shopping"
+   },
+   {
+    "en": "...cold medicine.",
+    "t": "د زکام دارو [da zukaam daaru]",
+    "pron": "da zu-KAAM daa-roo",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...stomach medicine.",
+    "t": "د نس دارو [da nas daaru]",
+    "pron": "da NAS daa-roo",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a razor.",
+    "t": "تېغ [tēgh]",
+    "pron": "TEHGH",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an umbrella.",
+    "t": "چترۍ [chatrəi]",
+    "pron": "chat-REI",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...sunblock lotion.",
+    "t": "[] ()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a postcard.",
+    "t": "د پوستې کارت [da postē kaart]",
+    "pron": "da pohs-TEH KAART",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...postage stamps.",
+    "t": "د پوستې ټکټ [da postē ttikətt]",
+    "pron": "da pohs-TEH tti-KETT",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...batteries.",
+    "t": "بېټرۍ [bēttrəi]",
+    "pron": "behtt-REI",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...writing paper.",
+    "t": "کاغذ [kaaghaz]",
+    "pron": "kaa-GHAZ",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a pen.",
+    "t": "قلم [qalam], ليکانى [likaanay]",
+    "pron": "ka-LAM / lee-kaa-NAI",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language books.",
+    "t": "انګليسي ژبې کتابونه [inglisi zhəbē kitaabuna]",
+    "pron": "eeng-lee-SEE zhe-beh kee-taa-BOO-na",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language magazines.",
+    "t": "انګليسي ژبې مجلې [inglisi zhəbē majale]",
+    "pron": "eeng-lee-SEE zhe-beh ma-ja-LEH",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-language newspaper.",
+    "t": "انګليسي ژبې ورځپاڼه [inglisi zhəbē wradzpaanna]",
+    "pron": "eeng-lee-SEE zhe-beh wraz-PAA-nna",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a Pashto-English dictionary.",
+    "t": "پښتو - انګليسي سيندګى [puk'hto-inglisi sindgay]",
+    "pron": "pukh-TO - eeng-lee-SEE seend-GAI",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I want to rent a car.",
+    "t": "ګاډى په کرايه اخيستل غواړم [gaadaay pə kraaya akhistəl ghwaarrəm]",
+    "pron": "GAA-ddai pe kraa-YA a-khees-tel ghwaa-rrem",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Can I get insurance?",
+    "t": "بيمه اخيستى شم؟ [bima akhistay shəm?]",
+    "pron": "bee-MA a-khees-TAI shem",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "stop",
+    "t": "تم [tam]",
+    "pron": "TAM",
+    "note": "on a street sign",
+    "section": "Driving"
+   },
+   {
+    "en": "one way",
+    "t": "يو لوريځ [yaw loridz]",
+    "pron": "yaw loh-REEZ",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "yield",
+    "t": "لار ورکئ [laar warkəi] (LAAR war-kei), د اوړېدلو اجازه ورکئ [da awrrēdəlo ijaaza warkəi]",
+    "pron": "da aw-rreh-DE-lo ee-jaa-ZA war-kei",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "parking",
+    "t": "تمځاى [tamdzaay]",
+    "pron": "tam ZAAY",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "speed limit",
+    "t": "روا چټکتيا [rawaa chattaktyaa]",
+    "pron": "ra-WAA cha-ttak-TYAA",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "I haven't done anything wrong.",
+    "t": "زه ګرم نه يم [zə gram nə yəm]",
+    "pron": "ze gram NE yem",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "It was a misunderstanding.",
+    "t": "سم سره پوه نه شوو [sam sara poh nə shwu]",
+    "pron": "SAM sa-ra POH ne shwu",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Where are you taking me?",
+    "t": "چېرې مې بيايې؟ [chērē mē bodzəi?]",
+    "pron": "CHEH-reh meh boh-zei?",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Am I under arrest?",
+    "t": "زه مو ونيولم؟ [zə mo wuniwuləm?]",
+    "pron": "ze moh WU-nee-wu-lem?",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I am an American/Australian/British/Canadian citizen.",
+    "t": "د امريکا/استراليا/برتانيه/کانادا هېوادوال يم [da amrikaa/astraalyaa/bartaanya/kaanaadaa hēwaadwaal yəm]",
+    "pron": "da am-ree-KAA / as-traal-YAA / bar-taan-YA / kaa-naa-DAA heh-waad-WAAL yem",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to the American/Australian/British/Canadian embassy/consulate.",
+    "t": "له امريکا/استراليا/برتانيه/کانادا سفارتخانې سره غږېدل غواړم [la amrikaa/astraalyaa/bartaanya/kaanaadaa sifaaratkhaanē sara ghagēdəl ghwaarrəm]",
+    "pron": "la am-ree-KAA / as-traal-YAA / bar-taan-YA / kaa-naa-DAA see-faa-rat-khaa-NEH sa-ra gha-geh-DEL ghwaa-rrem",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to speak to a lawyer.",
+    "t": "له قانون پوه سره غږېدل غواړم [la qanun poh sara ghagēdəl ghwaarrəm]",
+    "pron": "la kaa-noon POH sa-ra gha-geh-DEL ghwaa-rrem",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Can I just pay a fine now?",
+    "t": "اوس تشه جرمانه درکم؟ [os təsha jurmaana darkəm?]",
+    "pron": "ohs TE-sha jur-maa-NA DAR-kem?",
+    "note": null,
+    "section": "Authority"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

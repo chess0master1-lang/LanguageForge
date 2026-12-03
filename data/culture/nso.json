@@ -1,0 +1,941 @@
+{
+ "id": "nso",
+ "name": "Sepedi (Northern Sotho)",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "nso",
+ "countries": [
+  {
+   "name": "South Africa",
+   "iso2": "ZA",
+   "share": 9.4,
+   "cldrStatus": "official_regional",
+   "url": "https://en.wikivoyage.org/wiki/South_Africa",
+   "rev": 5438681,
+   "respect": [
+    "South Africans are generally polite, friendly and accommodating to tourists. Talking slightly loud outdoors is quite normal, as South Africans tend to be a free thinking and exuberant bunch of people and such behaviour is ok amongst friends and acquaintances. Strangers should observe general protocols of politeness at first and if accepted, \"when in Rome, do like Romans do\". Smiling and acknowledging strangers is normal behaviour and a slight head nod or hand wave common practice. Striking an occasional chat with complete strangers in places like bus stops, supermarkets, bars, government buildings, public transportation, petrol stations, shops, etc., also happens regularly.",
+    "Public behaviour is very similar to what you might find in Europe. Heterosexual displays of affection in public are not frowned upon unless you overdo it. Homosexual displays of affection may generate unwelcome attention although they will be tolerated and respected in the more gay-friendly and cosmopolitan areas of Johannesburg (Sandton, Rosebank and Parkhurst), Cape Town (Greenpoint, Clifton and De Waterkant) and Durban. South Africa was the first African nation where the government recognizes same-sex relationships and homosexual marriages are recognized by law.",
+    "Men generally greet with a firm handshake, while women will do the continental kiss on the cheek.",
+    "Except for designated beaches, nude sunbathing is illegal, although topless sunbathing for women is acceptable along Durban and Umhlanga beaches, and Cape Town's Clifton and Camps Bay beaches. Thong bikinis for ladies or swimming trunks for men (speedos if you really have to) and regular swimming costumes are the norm, otherwise, you may be openly stared at.",
+    "Eating is generally done the British way with the fork in their left hand and the tines pointed downward. Burgers, pizzas, bunny chows and any other fast foods are eaten by hand. It is generally also acceptable to steal a piece of boerewors (sausage) from the braai (barbecue grill) with your hands. Depending on which cultural group you find yourself with, these rules might change. Indians often eat breyani (rice-based) dishes with their hands, a white person of British descent might insist on eating his pizza with a knife and fork or a black person might eat pap-and-stew with a spoon. Be flexible, but don't be afraid to also do your own thing; if really unacceptable, people will generally tell you so rather than take offence.",
+    "South Africans are proud of their country and what they have achieved. Although they often complain about the problems and shortcomings that still exist, you should try not to criticise the country's history; it can cause offence. South Africans know more about their country than you do.",
+    "Although mannerisms vary from ethnic group to ethnic group, South Africans, in general, are direct communicators. A South African is likely to tell you exactly what they think or disagree with you on the spot, and at times, they may come across as blunt or even assertive. However, keep in mind that South Africans generally don't intend to cause offence.",
+    "Those who are more accustomed to North American racial terminology should understand that words that are familiar to them have different meanings in South Africa, and the rules for what terms are polite or not are different. There are many South Africans that think classification according to skin colour or appearance in general, whether for political or social reasons, is inappropriate and would prefer to be referred to as simply South African irrespective of what you think they look like.",
+    "Under apartheid the citizens were legally divided into four groups:",
+    "Black: the indigenous Bantu peoples",
+    "Coloured: a mixed-race cultural group with white and African ancestors from the early colonial period, mostly Afrikaans speaking. Under Apartheid, the indigenous Khoisan peoples, the Cape Malays and the ethnic Chinese community were also classified as \"coloured\", but these groups generally don't identify as such and are nowadays usually not included in the term.",
+    "White: the South Africans of European heritage (traditionally either Afrikaans or English speaking) and the Japanese",
+    "Indian: people whose ancestors came from India during the British colonial period",
+    "Although you probably will hear those terms, it might be better to avoid using them yourself altogether. For the indigenous, think of Zulu, Xhosa, Sotho, etc. instead. For the non-Bantu, the old exonyms are problematic or worse. Khoisan is the umbrella term commonly used for them all, both the Khoekhoe peoples and the San peoples. At least the San prefer the names of their individual nations.",
+    "Most people with foreign ancestry identify as South African, not Dutch, Indian, Malay or Chinese — most have family who have lived in South Africa for centuries, and the only continent they can call home is Africa. Calling somebody Dutch, for example, can be taken as an insult. Also the term Boer is considered pejorative.",
+    "It is wise to avoid racial or political remarks while in South Africa if you don't have a good understanding of South African history, because the country's very diverse cultural disposition means that \"putting your foot in it\" is easy. However, you will encounter many South Africans who lived through the apartheid period and are willing to talk about their experiences of the time. It can be very interesting to speak with them about their experiences, and if you have an open mind and willingness to listen, you can avoid offence. New criminal laws have been enacted to punish people who insist on publicly using racist language.",
+    "South Africa is now in its fourth decade since the end of apartheid — a very sensitive issue for everyone — in 1990, but it is always easier to change laws than people. You will occasionally still hear overtly racist remarks, which can come from members of any racial group in South Africa. This is more common from the older generation than the younger ones. The best thing to do is simply ignore it; leave the responsibility for enlightening lectures to other South Africans, who know the subject better than any foreign traveller, as they have lived it. South Africans of different races generally treat each other politely at a personal level. Broadly speaking, non-white South Africans have shown a very high degree of mental toughness, endurance, intelligence, tolerance and forgiveness to their former oppressors, with younger generations of all races mingling and socializing with one another and finding more common ground and a sense of national identity, while some older generations of all races may long for \"the good old days\" when time seemed to stand still and strict law and order enforcement ruled the day. Political movements are another matter, and political parties have been aligned along the racial fault lines of the society although there is starting to be a move toward better integration. Although politically there's growing racial integration and overlapping, the majority of black South Africans vote for the African National Congress (ANC), and the majority of white and Coloured South Africans vote for the liberal centrist Democratic Alliance (DA). The third major party, supported by a minority of black South Africans, is the Economic Freedom Fighters (EFF), a far-left nationalistic party that advocates for the expropriation of white people's property without compensation, and for material compensation to be given to black people for the losses and suffering endured under colonialism and apartheid. It also wants criminal prosecution reinstated against surviving perpetrators of the apartheid regime for crimes against humanity. Politics in South Africa can be a touchy issue, and it's best to talk about it with care and empathy.",
+    "Interracial marriages are becoming quite common, and, except for possibly some of the older generation, people no longer take offence if you and your partner are not the same colour.",
+    "Generally speaking, South Africans tend to be more religious than Westerners, and most South Africans attend church regularly. By far the dominant religion in South Africa is Christianity, though South African Christians belong to a wide range of different denominations, with no denomination forming a majority. It is common for South Africans to invite new acquaintances to their church, though no offence will be taken if you decline. Islam is practised by most of the Cape Malays and Hinduism by many of the Indians, while there is also a small community of Ashkenazi Jews, most of whom are descended from 19th and early 20th century immigrants from Lithuania. Generally speaking, freedom of religion is respected in South Africa, and you should not run into any problems regardless of what faith you profess.",
+    "Fair Trade Tourism (FTT) is a non-profit organization founded in South Africa that promotes sustainable and ethical practices in the tourism sector through a worldwide certification program. Some FTT-certified organizations include:",
+    "Uthando South Africa, a community development project.",
+    "Stormsriver Adventures, an adventure tourism provider with a focus on social responsibility.",
+    "Zuid-Afrika Reizen, the first Western European travel agency to receive FTT certification.",
+    "!Khwa ttu San Heritage Centre, which promotes and preserves the culture of the San people."
+   ],
+   "talk": [
+    "South Africa has 12 official languages, namely Afrikaans, Southern Ndebele, Xhosa, Zulu, Swazi, Northern Sotho, Southern Sotho, Tswana, Tsonga, Venda, English and Sign Language.",
+    "Afrikaans is the mother tongue of the majority of the white and Coloured population, a first language of 14% of the population, spoken by 30%. Referring to this language as 'African' is very incorrect as South African corresponds with the native African languages: Zulu, Xhosa, Pedi, etc. (and of course, there are thousands of languages in Africa, so no single language can be called 'African'). Afrikaans has roots in 17th-century Dutch dialects, so it can be understood by Dutch speakers and sometimes deciphered by German speakers.",
+    "Other languages with many speakers are Zulu (23/46%; mainly in KwaZulu-Natal; South Africa's largest single linguistic group) and Xhosa (16/33%; mainly in the Western Cape and Eastern Cape), Pedi (9/23%), Tswana (8/20%), Sotho (8/20%) and Tsonga (5/10%).",
+    "English is the lingua franca and spoken as a second language by most urban South Africans, but as a first language only by a minority of the white community (over all: 10%/33%). English proficiency can be limited in rural black communities. South African English primarily follows British spelling and vocabulary choices, but is also heavily influenced by Afrikaans and, to a lesser extent, other South African languages.",
+    "A few words you may encounter are:",
+    "eish — as in, \"eish, it's hot today\", \"eish, that's expensive\" or \"eish, that's too far to drive\"",
+    "lekker — nice, enjoyable",
+    "howzit — how is it? (generally a rhetorical question)",
+    "yebo — yes",
+    "boet, bru, china or ou — brother or man (equivalent to dude or bro)",
+    "koppie — a small hill (can also mean a cup)",
+    "Madiba — Nelson Mandela",
+    "Molo — Hello (in Xhosa)",
+    "robot — traffic light",
+    "tannie — (auntie) respectful term for an older woman",
+    "oom — (uncle) respectful term for an older man",
+    "tinkle — phone call",
+    "just now — sometime soon (from Afrikaans \"net-nou\")",
+    "now now — sooner than just now! (from Afrikaans \"nou-nou\", pronounced no-no)",
+    "braai — barbecue.",
+    "cheers — used for saying good-bye, as well as saying thank you and for the occasional toast.",
+    "heita — hello",
+    "sharp — (usually pronounced quickly) OK",
+    "sure-sure more pronounced like sho-sho — correct, agreement, thank you",
+    "ayoba — something cool",
+    "zebra crossing …. a crosswalk. named for the white & black stripes that are generally painted on crosswalks.",
+    "bakkie — pick-up truck (from Afrikaans)",
+    "Ekse — what's up"
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Northern Sotho phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Northern_Sotho_phrasebook",
+  "rev": 4599442,
+  "pronunciation": [
+   "Vowels",
+   "A[a] Spelt as \"i\" in \"Kite\"",
+   "E[e] Spelt as \"ee\" in \"feet\"",
+   "Ê[ê] Spelt as \"a\" in \"care\"",
+   "I[i] Spelt as \"i\" in \"pick\"",
+   "O[o] Spelt as \"o\" in \"tool\"",
+   "Ô[ô] Spelt as \"oo\" in \"door\"",
+   "U[u] Spelt as \"u\" in \"put\""
+  ],
+  "register": [],
+  "phrases": [
+   {
+    "en": "Welcome",
+    "t": "Re a go amogela (sg)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello",
+    "t": "Dumêlang",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "O kae?",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Long time no see",
+    "t": "Ke kgale re sa bonane",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What's your name?",
+    "t": "Ke wena mang?",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "My name is...",
+    "t": "Ke nna...",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where are you from?",
+    "t": "O tswa kae?",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I'm from...",
+    "t": "Ke tšwa...",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Pleased to meet you",
+    "t": "Ke thabela go go bona",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good luck!",
+    "t": "Mahlatse!",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Cheers! Good Health!",
+    "t": "Bophelo bjo bobotse!",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Have a nice day",
+    "t": "Eba le letšatši le lebotse",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak Northern Sotho?",
+    "t": "Na o bolela Sesotho sa Leboa?",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes, a little",
+    "t": "Ee",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Speak to me in Northern Sotho",
+    "t": "Bolela le nna ka Sesotho sa Leboa",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "How do you say... in Northern Sotho?",
+    "t": "O e bitša bjang ka Sesotho sa Leboa",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me",
+    "t": "Ntshwarele",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Go away!",
+    "t": "Tloga!",
+    "pron": null,
+    "note": null,
+    "section": "Problem/Emergency"
+   },
+   {
+    "en": "Leave me alone!",
+    "t": "Ntlogele!",
+    "pron": null,
+    "note": null,
+    "section": "Problem/Emergency"
+   },
+   {
+    "en": "Help!",
+    "t": "Thuša!",
+    "pron": null,
+    "note": null,
+    "section": "Problem/Emergency"
+   },
+   {
+    "en": "Fire!",
+    "t": "Mollo!",
+    "pron": null,
+    "note": null,
+    "section": "Problem/Emergency"
+   },
+   {
+    "en": "Stop!",
+    "t": "Ema!",
+    "pron": null,
+    "note": null,
+    "section": "Problem/Emergency"
+   },
+   {
+    "en": "Call the police!",
+    "t": "Bitša maphodisa!",
+    "pron": null,
+    "note": null,
+    "section": "Problem/Emergency"
+   },
+   {
+    "en": "1",
+    "t": "tee",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2",
+    "t": "pedi",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "3",
+    "t": "tharo",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "4",
+    "t": "nne",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "5",
+    "t": "hlano",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "6",
+    "t": "tshela",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "7",
+    "t": "šupa",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "8",
+    "t": "seswai",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "9",
+    "t": "senyane",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10",
+    "t": "lesome",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "11",
+    "t": "lesometee",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "12",
+    "t": "lesomepedi",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "13",
+    "t": "lesometharo",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "14",
+    "t": "lesomenne",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "15",
+    "t": "lesomehlano",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "20",
+    "t": "masomepedi",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "50",
+    "t": "masomehlano",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100",
+    "t": "lekgolo",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1000",
+    "t": "sekete",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "Good morning",
+    "t": "Dumêlang Mmorong",
+    "pron": null,
+    "note": null,
+    "section": "Greetings"
+   },
+   {
+    "en": "Good afternoon",
+    "t": "Dumêlang",
+    "pron": null,
+    "note": null,
+    "section": "Greetings"
+   },
+   {
+    "en": "Good evening",
+    "t": "Dumêlang Fonaneng",
+    "pron": null,
+    "note": null,
+    "section": "Greetings"
+   },
+   {
+    "en": "Good night",
+    "t": "Robalang gabotse",
+    "pron": null,
+    "note": null,
+    "section": "Greetings"
+   },
+   {
+    "en": "Sunday",
+    "t": "Lamorena",
+    "pron": null,
+    "note": null,
+    "section": "Days of the week (Matšatši a beke)"
+   },
+   {
+    "en": "Monday",
+    "t": "Mošupologo",
+    "pron": null,
+    "note": null,
+    "section": "Days of the week (Matšatši a beke)"
+   },
+   {
+    "en": "Tuesday",
+    "t": "Labobedi",
+    "pron": null,
+    "note": null,
+    "section": "Days of the week (Matšatši a beke)"
+   },
+   {
+    "en": "Wednesday",
+    "t": "Laboraro",
+    "pron": null,
+    "note": null,
+    "section": "Days of the week (Matšatši a beke)"
+   },
+   {
+    "en": "Thursday",
+    "t": "Labone",
+    "pron": null,
+    "note": null,
+    "section": "Days of the week (Matšatši a beke)"
+   },
+   {
+    "en": "Friday",
+    "t": "Labohlano",
+    "pron": null,
+    "note": null,
+    "section": "Days of the week (Matšatši a beke)"
+   },
+   {
+    "en": "Saturday",
+    "t": "Mokibelo",
+    "pron": null,
+    "note": null,
+    "section": "Days of the week (Matšatši a beke)"
+   },
+   {
+    "en": "January",
+    "t": "Pherekgong",
+    "pron": null,
+    "note": null,
+    "section": "Months of the year (Dikgwedi tša ngwaga)"
+   },
+   {
+    "en": "February",
+    "t": "Dibokwane",
+    "pron": null,
+    "note": null,
+    "section": "Months of the year (Dikgwedi tša ngwaga)"
+   },
+   {
+    "en": "March",
+    "t": "Tlhakola",
+    "pron": null,
+    "note": null,
+    "section": "Months of the year (Dikgwedi tša ngwaga)"
+   },
+   {
+    "en": "April",
+    "t": "Moranang",
+    "pron": null,
+    "note": null,
+    "section": "Months of the year (Dikgwedi tša ngwaga)"
+   },
+   {
+    "en": "May",
+    "t": "Mopitlo",
+    "pron": null,
+    "note": null,
+    "section": "Months of the year (Dikgwedi tša ngwaga)"
+   },
+   {
+    "en": "June",
+    "t": "Phupu",
+    "pron": null,
+    "note": null,
+    "section": "Months of the year (Dikgwedi tša ngwaga)"
+   },
+   {
+    "en": "July",
+    "t": "Mosegemanye",
+    "pron": null,
+    "note": null,
+    "section": "Months of the year (Dikgwedi tša ngwaga)"
+   },
+   {
+    "en": "August",
+    "t": "Phato",
+    "pron": null,
+    "note": null,
+    "section": "Months of the year (Dikgwedi tša ngwaga)"
+   },
+   {
+    "en": "September",
+    "t": "Lewedi",
+    "pron": null,
+    "note": null,
+    "section": "Months of the year (Dikgwedi tša ngwaga)"
+   },
+   {
+    "en": "October",
+    "t": "Diphalane",
+    "pron": null,
+    "note": null,
+    "section": "Months of the year (Dikgwedi tša ngwaga)"
+   },
+   {
+    "en": "November",
+    "t": "Dibatsela",
+    "pron": null,
+    "note": null,
+    "section": "Months of the year (Dikgwedi tša ngwaga)"
+   },
+   {
+    "en": "December",
+    "t": "Manthole",
+    "pron": null,
+    "note": null,
+    "section": "Months of the year (Dikgwedi tša ngwaga)"
+   },
+   {
+    "en": "Red",
+    "t": "Hubedu",
+    "pron": null,
+    "note": null,
+    "section": "Colors (Mebala)"
+   },
+   {
+    "en": "Brown",
+    "t": "Tsotho",
+    "pron": null,
+    "note": null,
+    "section": "Colors (Mebala)"
+   },
+   {
+    "en": "Green",
+    "t": "Talamorogo",
+    "pron": null,
+    "note": null,
+    "section": "Colors (Mebala)"
+   },
+   {
+    "en": "Blue",
+    "t": "Talalerata",
+    "pron": null,
+    "note": null,
+    "section": "Colors (Mebala)"
+   },
+   {
+    "en": "Black",
+    "t": "Ntsho",
+    "pron": null,
+    "note": null,
+    "section": "Colors (Mebala)"
+   },
+   {
+    "en": "White",
+    "t": "šweu",
+    "pron": null,
+    "note": null,
+    "section": "Colors (Mebala)"
+   },
+   {
+    "en": "Yellow",
+    "t": "Serolwana",
+    "pron": null,
+    "note": null,
+    "section": "Colors (Mebala)"
+   },
+   {
+    "en": "Gold",
+    "t": "Gauta",
+    "pron": null,
+    "note": null,
+    "section": "Colors (Mebala)"
+   },
+   {
+    "en": "Grey",
+    "t": "Pududu",
+    "pron": null,
+    "note": null,
+    "section": "Colors (Mebala)"
+   },
+   {
+    "en": "Pale",
+    "t": "Sehla",
+    "pron": null,
+    "note": null,
+    "section": "Colors (Mebala)"
+   },
+   {
+    "en": "Silver",
+    "t": "Silifere",
+    "pron": null,
+    "note": null,
+    "section": "Colors (Mebala)"
+   },
+   {
+    "en": "Car",
+    "t": "kolo",
+    "pron": null,
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "Taxi",
+    "t": "thekisi",
+    "pron": null,
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "bus",
+    "t": "pase",
+    "pron": null,
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "Airport",
+    "t": "boemafofane",
+    "pron": null,
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "Airplane",
+    "t": "sefofane",
+    "pron": null,
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "Passenger",
+    "t": "monamedi",
+    "pron": null,
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "Driver",
+    "t": "mootledi",
+    "pron": null,
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "Bus stop",
+    "t": "boemapase",
+    "pron": null,
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "Head",
+    "t": "hlogo",
+    "pron": null,
+    "note": null,
+    "section": "Part of the body"
+   },
+   {
+    "en": "Hair",
+    "t": "moriri",
+    "pron": null,
+    "note": null,
+    "section": "Part of the body"
+   },
+   {
+    "en": "Face",
+    "t": "sefahlogo",
+    "pron": null,
+    "note": null,
+    "section": "Part of the body"
+   },
+   {
+    "en": "Forehead",
+    "t": "phatla",
+    "pron": null,
+    "note": null,
+    "section": "Part of the body"
+   },
+   {
+    "en": "Eye",
+    "t": "leihlo",
+    "pron": null,
+    "note": null,
+    "section": "Part of the body"
+   },
+   {
+    "en": "Nose",
+    "t": "Nko",
+    "pron": null,
+    "note": null,
+    "section": "Part of the body"
+   },
+   {
+    "en": "lip",
+    "t": "pounama",
+    "pron": null,
+    "note": null,
+    "section": "Part of the body"
+   },
+   {
+    "en": "Mouth",
+    "t": "molomo",
+    "pron": null,
+    "note": null,
+    "section": "Part of the body"
+   },
+   {
+    "en": "Tongue",
+    "t": "leleme",
+    "pron": null,
+    "note": null,
+    "section": "Part of the body"
+   },
+   {
+    "en": "Cheek",
+    "t": "lerama",
+    "pron": null,
+    "note": null,
+    "section": "Part of the body"
+   },
+   {
+    "en": "Finger",
+    "t": "Monwana",
+    "pron": null,
+    "note": null,
+    "section": "Part of the body"
+   },
+   {
+    "en": "Waist",
+    "t": "Lethek",
+    "pron": null,
+    "note": null,
+    "section": "Part of the body"
+   },
+   {
+    "en": "Leg",
+    "t": "Leoto",
+    "pron": null,
+    "note": null,
+    "section": "Part of the body"
+   },
+   {
+    "en": "Grandfather",
+    "t": "Ntate mogolo",
+    "pron": null,
+    "note": null,
+    "section": "Family"
+   },
+   {
+    "en": "Grandmother",
+    "t": "Koko",
+    "pron": null,
+    "note": null,
+    "section": "Family"
+   },
+   {
+    "en": "Father",
+    "t": "Tate",
+    "pron": null,
+    "note": null,
+    "section": "Family"
+   },
+   {
+    "en": "Mother",
+    "t": "Mma",
+    "pron": null,
+    "note": null,
+    "section": "Family"
+   },
+   {
+    "en": "Sister",
+    "t": "Sesi",
+    "pron": null,
+    "note": null,
+    "section": "Family"
+   },
+   {
+    "en": "Brother",
+    "t": "Buti",
+    "pron": null,
+    "note": null,
+    "section": "Family"
+   },
+   {
+    "en": "Uncle",
+    "t": "Rangwane",
+    "pron": null,
+    "note": "paternal",
+    "section": "Family"
+   },
+   {
+    "en": "Uncle",
+    "t": "Malome",
+    "pron": null,
+    "note": "maternal",
+    "section": "Family"
+   },
+   {
+    "en": "Aunt",
+    "t": "Rakgadi",
+    "pron": null,
+    "note": "paternal",
+    "section": "Family"
+   },
+   {
+    "en": "Aunt",
+    "t": "Mmangwane",
+    "pron": null,
+    "note": "maternal",
+    "section": "Family"
+   },
+   {
+    "en": "Cousin",
+    "t": "Motswala",
+    "pron": null,
+    "note": null,
+    "section": "Family"
+   },
+   {
+    "en": "Parents",
+    "t": "Batswadi",
+    "pron": null,
+    "note": null,
+    "section": "Family"
+   },
+   {
+    "en": "Children",
+    "t": "Bana",
+    "pron": null,
+    "note": null,
+    "section": "Family"
+   },
+   {
+    "en": "Rice",
+    "t": "reisi",
+    "pron": null,
+    "note": null,
+    "section": "Food (Dijo)"
+   },
+   {
+    "en": "Beans",
+    "t": "linawa",
+    "pron": null,
+    "note": null,
+    "section": "Food (Dijo)"
+   },
+   {
+    "en": "Meat",
+    "t": "nama",
+    "pron": null,
+    "note": null,
+    "section": "Food (Dijo)"
+   },
+   {
+    "en": "Fish",
+    "t": "tlhapi",
+    "pron": null,
+    "note": null,
+    "section": "Food (Dijo)"
+   },
+   {
+    "en": "Milk",
+    "t": "lebese",
+    "pron": null,
+    "note": null,
+    "section": "Food (Dijo)"
+   },
+   {
+    "en": "Cheese",
+    "t": "tjhese",
+    "pron": null,
+    "note": null,
+    "section": "Food (Dijo)"
+   },
+   {
+    "en": "Butter",
+    "t": "sereledi",
+    "pron": null,
+    "note": null,
+    "section": "Food (Dijo)"
+   },
+   {
+    "en": "Egg",
+    "t": "lehe",
+    "pron": null,
+    "note": null,
+    "section": "Food (Dijo)"
+   },
+   {
+    "en": "Vegetables",
+    "t": "meroho",
+    "pron": null,
+    "note": null,
+    "section": "Food (Dijo)"
+   },
+   {
+    "en": "Salad",
+    "t": "selae",
+    "pron": null,
+    "note": null,
+    "section": "Food (Dijo)"
+   },
+   {
+    "en": "Potato",
+    "t": "tapole",
+    "pron": null,
+    "note": null,
+    "section": "Food (Dijo)"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

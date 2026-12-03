@@ -1,0 +1,1749 @@
+{
+ "id": "nds",
+ "name": "Low German",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "nds",
+ "countries": [
+  {
+   "name": "Germany",
+   "iso2": "DE",
+   "share": 12,
+   "cldrStatus": null,
+   "url": "https://en.wikivoyage.org/wiki/Germany",
+   "rev": 5444260,
+   "respect": [
+    "The Germans have earned a reputation for being stiff and strict with rules but also hard-working and efficient. If you are caught breaking the rules or seen doing something wrong, this will be readily pointed out to you by someone. The main exception in Germany seems to be speed limits. A quintessentially German action is waiting at a red traffic light at 02:00 with all streets empty.",
+    "More importantly, the German sense of \"politeness\" differs significantly from the Anglo-American concept of courteous remarks, small talk and political correctness. Germans highly value honesty, straight talking, being able to cope with criticism and generally not wasting other people's time. For instance, while the answer to \"How is your day?\" is a standard pleasantry like \"It's going very well\" in the Anglosphere, Germans will feel obliged to answer the question honestly when asked. Consequently, business meetings tend to lack introductory chit-chat. Germans are direct communicators and rarely hesitate to state their thoughts. This said, they tend to communicate their thoughts tactfully and respectfully. Try not to be offended or upset by how Germans speak; most Germans rarely intend to offend or insult you in any way. Germans prefer to get straight to the point instead of beating around the bush.",
+    "When Germans introduce themselves to you, they will often simply state their surname, prompting you to call them \"Mr/Mrs...\". Germans would not expect you to use the German words \"Herr\" (man) and \"Frau\" (woman) when speaking in English. The title \"Fräulein\" for an unmarried woman is considered to be dated or even sexist nowadays, so just stick to \"Frau\". Academic qualifications are taken very seriously in Germany, so someone with a doctorate degree will expect to be addressed as \"Herr/Frau Doktor...\". The use of the title \"Dr.\" is strictly regulated by law in Germany, and it is a criminal offence to use it if you do not have a doctorate degree.",
+    "Using first names immediately may be seen as being over-familiar, depending on the situation. Of course, there are differences between the young and older people. As a general rule, you should consider the use of the surname and the formal pronoun Sie as a sign of friendly respect. Unlike many other Western countries, it is customary in the workplace that colleagues address each other by their surname and the Sie, though not in every industry. This is also true of colleagues that have known each other for a long time. If you have a drink together, you may be offered the informal Du and to call your colleague by their first name but use it only during out-of-work or non-professional contexts. You can also offer it yourself, but it might be seen as a faux-pas to do so if you are clearly younger or \"lower-ranking\". Start-up culture usually values informality and will address every employee with Du, and there are a few organisations in which members have been addressing each other with Du since the 19th century, including leftist parties like the SPD, railroaders or the Scouting movement. Still, being too formal by using \"Sie\" is virtually always the \"safer\" option and saying \"Du\" to a police officer on duty can even get you fined.",
+    "The German word Freund actually means close friend, or \"boyfriend\". Someone you may have known for a few years may still not refer to you as a Freund but rather Bekannter (an acquaintance).",
+    "There is also a strong desire to achieve mutual agreement and compromise. As for the infamous efficiency: Germans are the world's leading recreationists (at an average of 30 days of paid leave per year, not counting public holidays), while maintaining one of the highest productivity rates on earth.",
+    "Despite popular belief, the Germans do have a sense of humour although it is often expressed differently than it is in English-speaking countries. If you are around people, you get to know well that sarcasm and irony are very common kinds of humour. Puns are popular too, just like in anglophone countries. However, humour is not the default approach to the world, and therefore a quip in the wrong situation may draw blank stares or disapproval or simply not be understood as a joke.",
+    "The Germans have a reputation for being very punctual people. In official and professional contexts (when conducting business) punctuality is seen not as a courtesy but as a precondition for future relations. As in most countries, you are expected to arrive on time at a business meeting unless you can give a good reason in your defence (i.e. being stuck in unforeseeable heavy traffic). It is seen as a courtesy to contact the other participants if you seem to be running late, even if there is still a chance that you will arrive on time. Regular delays are seen as disrespectful to other participants. A late-running train is considered a sign of the degradation of society, which is a bit of a pet peeve.",
+    "For personal relations, importance attached to punctuality may differ from individual to individual. It is still always safer to be punctual than late, but the subject may be a negotiable matter: if unsure just ask 'is punctuality important to you?'. Punctuality also depends on the milieu, in a collegiate environment, for example, it is taken much less seriously. For private invitations to a home, it may even be considered more polite to be 5–15 minutes late as to not embarrass the host in case not everything has been prepared.",
+    "Germany, especially urban Germany, is rather tolerant and your common sense should be sufficient to keep you out of trouble.",
+    "Drinking alcohol in public is not forbidden and is even a common sight in the far west (Cologne and the Rhine-Ruhr Area). In some larger cities (such as Cologne), there are local laws that in theory make drinking alcohol in public a misdemeanour punishable with a fine of tens of euros; these laws are rarely enforced against tourists, except in cases when drinking leads to rowdy behaviour. Such laws have also been successfully challenged in court in several places. Behaving aggressively or disturbing the peace will earn you a conversation with German police officers and possibly a fine or an order to leave, regardless of whether you're drunk or stone-cold sober.",
+    "Be particularly careful to behave respectfully in places of worship and places that carry the dignity of the state, such as the numerous war and Holocaust memorials, parliaments and other historical sites. Some such sites will post Hausordnung (house rules) that prohibit disrespectful or disruptive behaviours. These rules may range from common-sense prohibitions against taking pictures during religious ceremonies to things that may seem strange to you, like prohibiting men from keeping their hands in their pockets. You should keep an eye out for these signs and obey the posted rules. Another very common sight is a sign that says Eltern haften für ihre Kinder (parents are liable for their children). This is a reminder that German people believe both that children should be children, and also that parents should supervise them, so that no one gets hurt and nothing gets broken. If your child is being rowdy and accidentally spills or breaks something in a store, you can generally expect to pay for it.",
+    "Insulting other people is prohibited by German law and, if prosecuted, can result in jail time and a heavy fine. It is unusual that charges are brought, but exercise common sense in all cases. Insulting a police officer will always lead to charges.",
+    "On German beaches, it's generally alright for women to bathe topless. Full nudity is tolerated on most beaches, although not a frequent sight outside of the numerous nudist areas (labelled \"FKK\" or \"Freikörperkultur\", literally free body culture). These are especially common at the East German Baltic Sea coastline, due to the high popularity of nudism in the former GDR. It's also possible to spot nudists in Berlin's public parks and in Munich's \"English Garden\". In most saunas, nudity is compulsory and mixed sessions are common practice. One day of the week is usually only for women.",
+    "Laws on smoking in public places and other areas vary from state to state. As a general rule of thumb, smoking tends to be forbidden anywhere inside unless explicitly allowed, and allowed outside unless explicitly forbidden. The laws are strictly enforced.",
+    "Smoking is generally banned in all restaurants, cafes, pubs and the like. Some places may provide separate smoking areas but it is best to inquire when booking. Smokers should be prepared to step outside if they want to light up. In bars and restaurants it is widely accepted for customers to leave their table without paying the bill to go outside for a smoke and return later. If you are alone, tell the staff that you are going outside to smoke, and if you have a bag or coat, leave it there.",
+    "Smoking is banned on all forms of public transport including on railway platforms (except in designated smoking areas, which are clearly marked with the word Raucherbereich).",
+    "The law says vaping is not smoking and thus not affected by the non-smoking law, but most people do not know this, so you are best off treating it the same way as smoking. Besides, Deutsche Bahn and other state-level public transport companies do not allow vaping on stations (except in the smoking areas), nor on their public transport.",
+    "In general, Germans will only invite you to their home if they expect you to take them up on the offer. The \"Yeah let's hang out sometime\" that Americans sometimes use as a piece of meaningless conversation fluff will not be understood by Germans. While Germans value hospitality (\"Gastfreundschaft\", literally \"guest friendliness\"), they see their culture of hospitality as weaker than that of the Arab world, for example.",
+    "When invited it is certainly courteous to bring a small gift. Consumable gifts are usually prepared as many Germans dislike filling their home with trinkets they don't know what to do with. If the invitation is one where the consumption of alcohol can be expected, bringing a bottle of wine or spirit can be a good gift and if you are invited by younger people for a party you can also bring a crate of beer - though preferably of a smaller independent and more upmarket brand. If you can gift something connected to your place of origin, all the better - a treat from abroad will virtually always arise the curiosity of your hosts.",
+    "Germans like to keep their home neat and tidy and will likely \"apologise for the mess\" even if there isn't any. This entails that you usually should leave your shoes at the entrance - when in doubt, just ask. Most hosts will provide you with Hausschuhe (literally \"house shoes\") to be worn inside. When you are invited to a German's home, you can expect to have some sort of food or drink. Should you have any allergies, religious dietary restriction or be a vegan or vegetarian, you should make that clear ahead of time, to avoid the mutual embarrassment of a menu being cooked for you which you can't or won't eat.",
+    "\"Kaffee und Kuchen\" (\"coffee and cake\") is the quintessential German afternoon food and it is likely that any invitation during the afternoon for an informal gathering will entail that. If you don't drink coffee, it is usually possible to replace the coffee with tea or cocoa.",
+    "Owing in part to the long era of numerous German petty states being de jure or de facto sovereign, Germany has strong regional identities and local patriotism that may refer to a city, a federal state or a region within a federal state or crossing state lines. While some state boundaries are drawn pretty arbitrarily, states are politically powerful and many have their own unique character. Especially in large cities and metropolitan areas, however, traditional cultural differences between the regions are increasingly dissolving.",
+    "The rule of thumb is that wealth rises towards the south and west: The most prosperous regions are to be found in Baden-Württemberg and Bavaria, while the economy in many of the eastern states is still lagging behind. The richest city in Germany and one of the ten richest regions in Europe is Hamburg, even outpacing Munich in this regard. Northern Germany is in the same cultural sphere as the Netherlands and Scandinavia, and the food and architecture are often more pragmatic, simple, and unrefined than in the south, where Catholicism has been predominant. The capital Berlin is known for its cultural diversity, its nightlife and its density of young artists, and thus attracts especially young people from all over the world.",
+    "Much care is required when it comes to talking about World War II and Nazi Germany. Nazi Germany was a devastating and tragic part of German history and has had a lasting impact on the country and its people.",
+    "As a traveller, it's important to be aware of the country's troubled history. You may encounter young people particularly eager to talk to you about it, wanting to demonstrate how far Germany has come since then.",
+    "All Nazi-era slogans, symbols, and gestures (most notably the Nazi salute) are strictly prohibited except in a historical context for educational purposes, and even these are strictly regulated. Displaying them in public or sharing Nazi propaganda is a criminal offense, and foreigners are not exempt from this law. If the authorities suspect an individual of having propagandistic intentions, they can face a fine of €500 and up to three years in prison. Although religious swastikas are exempt from this rule, it is still recommended to not display the symbol to avoid any misunderstanding or offense.",
+    "Also, do not sing the first stanza (Deutschland, Deutschland über alles) of the German national anthem Deutschlandlied; only the third stanza is used as the official national anthem today. Although not forbidden, the first stanza was used as the national anthem during the Nazi era, and even today is strongly associated with ultra-nationalism and neo-Nazis.",
+    "Compared to the Nazi era, Germans have a more open attitude to the postwar division of Germany into East and West. Communist symbols, GDR songs and other East German related regalia are circulated freely (though uncommon in the western parts) and many are somewhat nostalgic about the country, hence the artistic and commercial movement \"Ostalgie\" (nostalgia for the East). Be careful when discussing the East German secret police (Stasi) since many people in the East were negatively affected by the control of all aspects of life by this organisation, that maintained an extensive network of informants throughout the country during the communist era. While the division is some time in the past now, there are still cultural remnants often referred to as the \"mental wall\" (Mauer in den Köpfen) and the last couple of years seem to have reinforced stereotypes between East and West if anything. More and more positive aspects of East German policies are openly discussed these days - be they the more extensive use of rail as a mode of transportation or the comparatively high gender equality of the East, but attitudes vary from person to person and generally follow the political spectrum - liberal-minded thinkers will be less inclined to see anything positive about the GDR.",
+    "Many Germans are fiercely attached to their region or even town and it is nothing out of the ordinary to hear people making disparaging remarks about a town a few miles over or even a different neighbourhood in large cities like Berlin. While the purported reasons for such rivalries vary, they're almost never as serious as they may appear. Some of those rivalries overlap with sports rivalries (mostly football), but even then they only get heated when a game is on or someone is wearing the uniform of a team involved. While saying positive things about the town or region you're in is always appreciated, you should tread more lightly with bashing other places, even if locals seem to be doing it constantly.",
+    "Traditionally, regional rivalries also extended to religion, with the north and east being predominantly Lutheran, and the south and west being predominantly Roman Catholic, though cuius regio eius religio and early modern splintering of territories ensured heavily Catholic areas could lie right next to heavily Lutheran or reformed areas. However, this has diminished significantly in modern times as Germany has transformed into a largely secular society, with regular churchgoers now being in the minority. Work migration and the influx of (post-) World War II refugees has also made erstwhile confessionally homogenous villages much more mixed. In general, people from formerly communist East Germany tend to be less religious than people from the West because religion was undermined in various ways by the officially-atheist communist regime. There has also been a tendency for Lutheran areas to secularise more rapidly than Catholic areas and East Germany was overwhelmingly Lutheran at the end of World War II."
+   ],
+   "talk": [
+    "The official language of Germany is German (Deutsch). The standard form of German is called Hochdeutsch (High German). It's understood by all and spoken by almost all Germans. However, each region has its own dialects, which can challenge even native speakers. This is usually noticeable only in the south and rural areas of the north and east. Dialects remain a strong part of regional identity in Bavaria, Saxony, the southern Rhineland and Hesse, Württemberg and Baden. Generally, the Main River divides north Germany from the south in terms of both language dialects and local culture. Dialects are losing ground to some extent throughout Germany: they can be associated with ruralness, a lack of education and the prejudice that dialects impede acquisition of \"proper\" standard German in school.",
+    "Politeness in German is important, and you should generally refer to other unacquainted people with the formal and polite form of 'you' which is \"Sie\". The informal version of 'you' is \"du\" and can be used if both of you are already very familiar, or if the person is a child. These days younger people, roughly below the age of 30, can use \"'du'\" with complete strangers, except in some professional contexts. Verb endings will also change depending upon which you use.",
+    "Many Germans have learned some English at school (a compulsory subject in the West since the 1980s), so you should be able to get by. However, actual proficiency varies tremendously across social class, generational, and even geographical lines; you are just as likely to meet Germans with near-native fluency on a par with the Netherlands and Nordic countries, as you are to meet others that can barely utter a few sentences. Generally speaking, people in large and cosmopolitan urban areas such as Berlin, Hamburg, Munich, and Stuttgart speak very good English, whereas people from more industrial regions, such as much of Rhine-Ruhr, smaller urban areas (Hanover, Kiel, Münster), rural areas, and most of east Germany may not be as fluent. Younger people tend to be able to converse in English, whereas older generations tend not to speak any English at all.",
+    "It can be difficult to persuade many Germans to speak German to you if they know you are a native English speaker. Saying that you are (or pretending to be) a non-native English speaker or simply asking to converse with each other in German can get around this situation. Germans fluent and confident in English usually have no issue speaking German with you. Any attempts to speak German are often appreciated.",
+    "Germans tend to be direct, and will often answer in English with short responses. Since it's polite to reply Bitte if someone thanks you, Germans may literally translate this with \"please\" instead of \"here you are\" or \"you're welcome\".",
+    "Other languages are spoken in Germany as well. A surprising number of Germans speak French, often with good proficiency. In parts of eastern Germany, a small Slavic community of 50,000 also speaks Sorbian (not to be confused with Serbian). People who grew up under communist rule in what was East Germany were taught Russian in school, and a sizeable community of immigrants from what was the Soviet Union tends to speak Russian. North Frisian and Danish are also minor languages in Schleswig-Holstein.",
+    "Turkish is spoken by many in the large ethnic Turkish community. Immigration means other foreign languages are becoming more common, such as Italian, Polish, Spanish, Bosnian, Serbian, Croatian, Montenegrin and Arabic. Many children of immigrants however do not speak the language of their parents or grandparents well or at all.",
+    "Virtually all movies and foreign TV shows are dubbed into German. Movies in English are sometimes shown undubbed in the biggest cities. Look for the letters OmU or OmengU ('Original [language] with subtitles'). An even rarer treat is a cinema showing movies without subtitles or dubbing — usually only in cities of half a million or more. Niche films and shows shown on high-brow channels like arte (a French-German channel) or 3sat (a German-Swiss-Austrian channel) may sometimes be shown with their original audio and subtitles due to the cost of dubbing niche media, but those are rare even on these niche channels. It's often possible to watch the undubbed versions of newer shows and films shown by public broadcasters online. The younger generation increasingly prefers the original audio for their entertainment (especially if high-brow) and they can be just as snooty about it as people with that kind of preference elsewhere, but the market is still oriented towards an older clientele very much used to dubbing."
+   ]
+  },
+  {
+   "name": "Netherlands",
+   "iso2": "NL",
+   "share": 11,
+   "cldrStatus": null,
+   "url": "https://en.wikivoyage.org/wiki/Netherlands",
+   "rev": 5440069,
+   "respect": [
+    "The Dutch have a reputation of being among most informal and easy-going people in Europe, and there are few strict social taboos to speak of. It's unlikely that Dutch people will be offended simply by your behaviour or appearance. Similar to their German neighbours, Dutch people value honesty, being straightforward, and not beating around the bush. Visitors from the Anglosphere are often taken aback by the directness of Dutch people in conversations, but rarely do they intend to offend. Nevertheless, the standards for overt rudeness and hostility are similar to those in other western European countries.",
+    "The Dutch have a strong culture of egalitarianism, and it is considered vulgar to ask people about their personal wealth or reveal how rich you are. Service staff such as waiters, cleaners, hotel staff, shop workers and drivers expect that customers will treat them as equals.",
+    "It is not advisable to be forceful about your own religion or to assume a Dutch person you've met is a Catholic or a Calvinist, since in most of the country, religion only plays a modest role and many people are not religious. In urban areas it's not considered rude to ask somebody about this, but you'll generally be expected to be entirely tolerant of whatever the other person believes and not attempt to proselytise in any way. Openly religious behaviour is usually met with bewilderment and ridicule rather than hostility. An exception is the Dutch Bible Belt which runs from Zeeland into South Holland, Utrecht and Gelderland, and consists of towns with many strong Dutch Reformed Christians, who are more likely to be insulted by different religious views.",
+    "Openly nationalist sentiments are likewise viewed with some suspicion among the general public, although there are a number of celebrations like King's Day (Koningsdag, 27 April) and during football championships. Some people dress in orange and/or get drunk, but you don't have to fear hostility to foreigners.",
+    "Never refer to the entire country as \"Holland\", as that name only refers to the two provinces of North and South Holland, and doing so may offend Dutch people from or related to the other provinces. However, the country as a whole calls itself \"Holland\" towards tourists, and at football (soccer) matches nobody will be bothered by an enthusiastic \"Hup, Holland, hup!\" Generally speaking, people from Flevoland and Utrecht won't bother correcting you when you refer to them as \"Hollander\" or their region as \"Holland\". Don't expect anyone from a province other than those four to be flattered when being called a \"Hollander\". It can never hurt to ask whether anyone present minds.",
+    "As in many countries, political polarisation has increased since 2010. Avoid issues like Zwarte Piet, the Freedom Party, immigration and asylum seekers, and, especially in the countryside, the manure crisis.",
+    "In the Netherlands, cheek-kissing is a common way of greeting among women and between women and men. Two men will generally shake hands. Kissing is particularly suitable for informal occasions. For greetings, it's typically used for people who are already acquainted. It's also common practice when congratulating someone, and is common among strangers in that case too. Hand shaking is more appropriate for formal occasions. Trying to shake hands when offered a kiss or refusing a kiss altogether could be considered odd or rude.",
+    "Dutch people will kiss three times alternating right and left cheeks. This could lead to awkward situations for British people and many other Europeans, being used to just two kisses. Also, always kiss on the cheeks instead of giving air-kisses.",
+    "Cycling is a very important part of Dutch culture, and cyclists take precedence over car drivers in many respects. Don't make the mistake of walking on a cycle track, especially when a pavement/sidewalk is available. It will immediately identify you as a tourist, and especially in Amsterdam you are likely to receive a stern rebuke from locals. If you drive a car in the Netherlands, be mindful of cyclists. Cyclists, many of whom are children, ride without helmets. If you go by bicycle yourself, try to blend in with the other cyclists.",
+    "As mentioned above, the Netherlands is liberal when it comes to homosexuality and is considered to be one of the most gay-friendly countries in the world. The Netherlands has a reputation of being the first country to recognise same-sex marriage, and openly displaying your orientation won't cause much upset in the Netherlands.",
+    "However, even a gay friendly country like the Netherlands has room for some criticisms of homosexuality, but this varies depending on where one travels. If you express opposition to LGBT rights, Dutch people might make politely clear to you that they do not agree with your thoughts. Don't get mistaken by Dutch using 'gay' ('homo') as a swearword, it is vastly used by LGBT people themselves. Although most Dutch people are very tolerant of the LGBT community, occasions in which openly gay people are beaten up are not unheard of."
+   ],
+   "talk": [
+    "The national language in the Netherlands is Dutch (Nederlands). It's a charming, lilting language punctuated by phlegm-trembling glottal gs (not in the south) and schs (also found, for example, in Arabic). Dutch, especially in written form, is partially intelligible to someone who knows other Germanic languages (especially German and Afrikaans), and you might be able to get by at least partially in these languages if spoken slowly.",
+    "However, the Dutch merchant tradition and international attitude have left this little country with a strong tradition of multilingualism. The majority of the adult population is able to speak English relatively well, and most younger people speak it fluently, so you should have no trouble getting by. If you attempt to speak Dutch to locals and it does not sound native, do not be surprised if they respond to you in English. Do not take this personally; they are not trying to be rude, but just trying to make communication easier. If you want to practise your Dutch, just tell them and they will usually oblige if they are not in a hurry.",
+    "While less widely spoken than English, basic German is also spoken by many, especially by seniors and those in the regions near the German border. It is a mandatory subject in high school for two years, though German fluency among younger people is marginal at best. French and Spanish are spoken by some as well, but proficiency is rare and usually on a much lower level than English or German. French and especially Spanish are slowly gaining on German in popularity.",
+    "Besides Dutch, several regional languages and dialects are spoken. In the eastern provinces of Groningen, Overijssel, Drenthe and Gelderland people speak a local variety of Low Saxon (including Grunnegs and Tweants). In the southern province of Limburg the majority speaks Limburgish, a regional language unique in Europe because of its use of pitch and tone length to distinguish words. Frisian is the only official language besides Dutch, but only common in the province of Friesland. It's the closest living continental language to English.",
+    "Foreign television programmes and films are almost always shown in their original language with subtitles. Only children's programmes are dubbed into Dutch."
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Low German phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Low_German_phrasebook",
+  "rev": 4772481,
+  "pronunciation": [
+   "Low German has some vowel sounds that are not known in many other languages so they may be hard to learn.",
+   "a: like 'a' in \"calm\", (but shorter)",
+   "e: like 'e' in \"pen\"",
+   "i: like 'i' in \"pin\"",
+   "o: like 'o' in \"fork\"",
+   "u: like 'oo' in \"too\" (but shorter)",
+   "ä: (Umlaut, transcribed as 'ae') like 'e' in \"ten\", 'a' in \"band\"",
+   "ö: (Umlaut, transcribed as 'oe') like 'i' in \"Sir\" (not a sound in English)",
+   "ü: (Umlaut, transcribed as 'ue') like 'ew' in \"EWWW (disgust)\"",
+   "y: same as 'ü', but also consonant \"j\" in words of foreign origin (\"Yacht\")",
+   "Umlauts are usually (but not always) stressed.",
+   "a, aa, ah: like 'aa' in \"Afrikaans\"",
+   "e, ee, eh: like 'a' in \"day\"",
+   "ie, ieh: like 'ea' in \"sea\"",
+   "o, oo, oh: like 'o' in \"ago\"",
+   "u, uu, uh: like 'oo' in \"too\"",
+   "ä, ää, äh: somewhat similar to ee, like 'a' in \"day\" without the 'i' sound at the end",
+   "ö, öö, öh: similar to 'e' in \"mercy\"",
+   "ü, üü, üh: like 'ü' in German \"München\", but longer",
+   "au, auh: like 'ow' in \"how\"",
+   "ei, eih, ai, aih: like 'i' in \"write\"",
+   "b: like 'b' in \"bed\"",
+   "c: like 'ts' in \"bits\" before 'i' and 'e'; like 'k' in \"kid\" else",
+   "d: like 'd' in \"dog\"",
+   "f: like 'ph' in \"phone\"",
+   "g: like 'g' in \"go\" at the beginning of a word; within a word or at the end of it, 'g' is pronounced either like a kind of mild 'sh' (after e, i, ä, ö and ü) or like a guttural sound similar to Spanish 'jotta'-sound (after a, o, u)",
+   "h: like 'h' in \"help\"",
+   "j: like 'y' in \"yoga\"",
+   "k: like 'c' in \"cat\"",
+   "l: like 'l' in \"love\"",
+   "m: like 'm' in \"mother\"",
+   "n: like 'n' in \"nice\"",
+   "p: like 'p' in \"pig\"",
+   "q: like 'q' in \"quest\" (always with \"u\")",
+   "r: like 'r' in \"arm\", like 'r' in \"feather\". Terminal Rs are almost silent but with the hint of an \"r\" sound. Rs beginning a word or syllable are rolled as in Spanish",
+   "s: like 'z' in \"haze\"",
+   "t: like 't' in \"top\"",
+   "v: like 'f' in \"father\" at the beginning of a word, and like \"v\" in \"victory\" elsewhere",
+   "w: like 'v' in \"victory\", never like 'wh' in \"whisky\"",
+   "x: like 'cks' in \"kicks\"",
+   "z: like 'ts' in \"bits\"",
+   "ß: usually High German, like 's' in \"was\"",
+   "ch: either like a kind of mild 'sh' (after e, i, ä, ö and ü) or like a guttural sound similar to Spanish 'jotta'-sound (after a, o, u)",
+   "sch: like 'sh' in \"shell\"",
+   "ng: like both 'ng' in \"singing\", and 'ng' in \"finger\" at the end of a word"
+  ],
+  "register": [],
+  "phrases": [
+   {
+    "en": "OPEN",
+    "t": "Apen",
+    "pron": null,
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "CLOSED",
+    "t": "Slaten",
+    "pron": null,
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "ENTRANCE",
+    "t": "Ingang",
+    "pron": null,
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "EXIT",
+    "t": "Utgang",
+    "pron": null,
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "PUSH",
+    "t": "Drücken",
+    "pron": null,
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "PULL",
+    "t": "Trecken",
+    "pron": null,
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "TOILET",
+    "t": "WC, Toilett(en)",
+    "pron": null,
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "MEN",
+    "t": "Mannslüüd",
+    "pron": null,
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "WOMEN",
+    "t": "Froonslüüd",
+    "pron": null,
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "FORBIDDEN",
+    "t": "Verbaden",
+    "pron": null,
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "ENGLISH SPOKEN",
+    "t": "Hier warrt Engelsch snackt",
+    "pron": null,
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "GERMAN SPOKEN",
+    "t": "Hier wart Düütsch snackt",
+    "pron": null,
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "DUTCH SPOKEN",
+    "t": "Hier warrt Nedderlandsch snackt",
+    "pron": null,
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "LOW GERMAN SPOKEN",
+    "t": "Hier warrt Platt(düütsch) snackt",
+    "pron": null,
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "Hello.",
+    "t": "Moin.",
+    "pron": "mO'yn",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "Wo is't?",
+    "pron": "voa iss'et?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "Wo geiht dat di?",
+    "pron": "vOA guIte dat'dEE?",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "Wo geiht dat Jem?",
+    "pron": "vOA guIte dat yem?",
+    "note": "formal",
+    "section": "Basics"
+   },
+   {
+    "en": "Fine, thank you.",
+    "t": "Goot, schööndank.",
+    "pron": "GOAT shÖWndahnk",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Fine, thank you.",
+    "t": "Dankeschöön, dat geiht.",
+    "pron": "DahnkeshÖWn, datt guIte",
+    "note": "formal",
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "Wat is dien Naam?",
+    "pron": "vatt iss deen NOHM?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "Wo heet Se?",
+    "pron": "voa HAYT zéé?",
+    "note": "formal",
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "Wo heetst du?",
+    "pron": "voa HAYTs'doo?",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "My name is ______.",
+    "t": "Mien Naam is ______.",
+    "pron": "meen NOHM is _____ .",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "My name is ______.",
+    "t": "Ik heet ______.",
+    "pron": "ick HAYT _____ .",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Nice to meet you.",
+    "t": "moi di kennen-to-lehren.",
+    "pron": "MOY dee KEH-n'n toh LEH-r'n",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "Nice to meet you.",
+    "t": "moi Jem kennen-to-lehren.",
+    "pron": "MOY yem KEH-n'n toh LEH-r'n",
+    "note": "formal",
+    "section": "Basics"
+   },
+   {
+    "en": "Please.",
+    "t": "Bidd",
+    "pron": "bidd",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you.",
+    "t": "Dankeschöön.",
+    "pron": "DAHNK'schÖWn",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you.",
+    "t": "Dank.",
+    "pron": "DAHNK",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "You're welcome.",
+    "t": "Geern daan.",
+    "pron": "GEHRN DAHN",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes.",
+    "t": "Ja.",
+    "pron": "YOH",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No.",
+    "t": "Nee.",
+    "pron": "NAY",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Deit mi Leed.",
+    "pron": "DITE mee LAYT",
+    "note": "getting attention",
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Dat deit mi Leed.",
+    "pron": "dat DITE mee LAYT",
+    "note": "begging pardon",
+    "section": "Basics"
+   },
+   {
+    "en": "I'm sorry.",
+    "t": "Dat deit mi Leed. (...)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "Weddersehn.",
+    "pron": "vedde'zehn",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I can't speak Low German.",
+    "t": "Ik snack keen Plattdüütsch.",
+    "pron": "ick SNACK kayn plahdÜÜtsh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I can't speak Low German.",
+    "t": "Ik kann keen Platt.",
+    "pron": "ick can kayn platt",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I can't speak Low German well.",
+    "t": "Ik snack nich goot Platt.",
+    "pron": "ick SNACK nish goat platt",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak English?",
+    "t": "Snackt Se Engelsch?",
+    "pron": "SNACKT zéé ENG-ulsh?",
+    "note": "formal",
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak English?",
+    "t": "Snackst du Engelsch?",
+    "pron": "SNACKs'doo ENG-ulsh?",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "Is there someone here who speaks English?",
+    "t": "Gifft dat hier een, de Engelsch kann?",
+    "pron": "GIFT datt heer AYN, DAY ENG-ulsh can?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Help!",
+    "t": "Hülp!",
+    "pron": "HÜHLP!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning.",
+    "t": "Goden Morgen.",
+    "pron": "GOA-dun-MORE-gun",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good evening.",
+    "t": "Goden Avend.",
+    "pron": "Goa-dun-A-vent",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night.",
+    "t": "Gode Nacht.",
+    "pron": "Goa-duh-NAHGt",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night",
+    "t": "Slaapt ji goot.",
+    "pron": "SLAHPT yi GOAT",
+    "note": "to sleep",
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand.",
+    "t": "Ik verstah dat nich.",
+    "pron": "ick fe'STOH datt nish",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where is the toilet?",
+    "t": "Wor is de Toilett?",
+    "pron": "voa iss de tvah-LET?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Leave me alone.",
+    "t": "Laat mi alleen.",
+    "pron": "LAHT mi AHLAYN",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Don't touch me!",
+    "t": "Raak mi nich an!",
+    "pron": "RAHK mi nish ahn",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'll call the police.",
+    "t": "Ik roop de Polizei.",
+    "pron": "ick roap duh poh-LEE-tsay",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Police!",
+    "t": "Polizei!",
+    "pron": "poh-LEET-say",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Stop! Thief!",
+    "t": "Stop! Deef!",
+    "pron": "STOP dééf",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need your help.",
+    "t": "Ik heff Ehr Hülp nödig.",
+    "pron": "ick HEFF éér HÜLP nöh-dish",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "It's an emergency.",
+    "t": "Dat is en Nootfall.",
+    "pron": "hut IS uhn NOWT-guh-vahl",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm lost.",
+    "t": "Ik bün verlaren.",
+    "pron": "ick BÜN vuhr-lohr'n",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my bag.",
+    "t": "Ik heff mien Packaasch verlaren.",
+    "pron": "ick HEFF meen pah-KAH-sh vuhr-LOH-run",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my wallet.",
+    "t": "Ik heff mien Portemonnaie verlaren.",
+    "pron": "ick HEFF meen PORT-monay vuhr-LOH-run",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm sick.",
+    "t": "Ik bün süük.",
+    "pron": "ick bün ZÜÜHK",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm injured.",
+    "t": "Ik bün wunnt.",
+    "pron": "ick bün VOONT",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need a doctor.",
+    "t": "Ik heff en Dokter nödig.",
+    "pron": "ick heff uhn DOCK-tuhr nö-dish",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Can I use your phone?",
+    "t": "Mag ik ehr Telefoon bruken?",
+    "pron": "MAHG ick éér tay-luh-FOAN BROOK-k'n",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "1",
+    "t": "een",
+    "pron": "AIN",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2",
+    "t": "twee",
+    "pron": "TWAY",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "3",
+    "t": "dree",
+    "pron": "DRAY",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "4",
+    "t": "veer",
+    "pron": "VééR",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "5",
+    "t": "fief",
+    "pron": "FEEF",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "6",
+    "t": "söss",
+    "pron": "ZÖHS",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "7",
+    "t": "söven",
+    "pron": "ZÖ-vuhn",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "8",
+    "t": "acht",
+    "pron": "AHGT",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "9",
+    "t": "negen",
+    "pron": "Né-shuhn",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10",
+    "t": "teihn",
+    "pron": "TAYN",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "11",
+    "t": "ölven",
+    "pron": "ÖLVUN",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "12",
+    "t": "twöölf",
+    "pron": "TWÖHLF",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "13",
+    "t": "dörteihn",
+    "pron": "DÖHR-tayn",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "14",
+    "t": "veerteihn",
+    "pron": "VééR-tayn",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "15",
+    "t": "föffteihn",
+    "pron": "FEEF-tayn",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "16",
+    "t": "sössteihn",
+    "pron": "ZÖHS-tayn",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "17",
+    "t": "söventeihn",
+    "pron": "ZÖ-vuhn-tayn",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "18",
+    "t": "achtteihn",
+    "pron": "AHGT-tayn",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "19",
+    "t": "negenteihn",
+    "pron": "Né-shuhn-tayn",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "20",
+    "t": "twintig",
+    "pron": "TWIN-tish",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "21",
+    "t": "eenuntwintig",
+    "pron": "AIN-uhn-TWIN-tish",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "22",
+    "t": "tweeuntwintig",
+    "pron": "TWAY-uhn-TWIN-tish",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "23",
+    "t": "dreeuntwintig",
+    "pron": "DRAY-uhn-TWIN-tish",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "30",
+    "t": "drüttig",
+    "pron": "DRÜT-tish",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "40",
+    "t": "veertig",
+    "pron": "VAYR-tish",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "50",
+    "t": "föfftig",
+    "pron": "FEEF-tish",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "60",
+    "t": "sösstig",
+    "pron": "ZÖHS-tish",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "70",
+    "t": "söventig",
+    "pron": "ZÖ-vuhn-tish",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "80",
+    "t": "achttig or tachtentig (AHGT-tish or TAHGT'n-tish)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "90",
+    "t": "negentig",
+    "pron": "Né-shuhn-tish",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100",
+    "t": "hunnert",
+    "pron": "HOON-nuhrt",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "200",
+    "t": "tweehunnert",
+    "pron": "TWAY-hoon-nuhrt",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "300",
+    "t": "dreehunnert",
+    "pron": "DREE-hoon-nuhrt",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1000",
+    "t": "dusend",
+    "pron": "DOO-zuhnt",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2000",
+    "t": "tweedusend",
+    "pron": "TWAY-doo-zuhnt",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000",
+    "t": "een Millioon",
+    "pron": "ayn mil-YOON",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "number _____",
+    "t": "Nummer _____",
+    "pron": "NOOHM-muhr",
+    "note": "train, bus, etc.",
+    "section": "Numbers"
+   },
+   {
+    "en": "half",
+    "t": "de Hälft",
+    "pron": "duh HELFT",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "less",
+    "t": "weniger",
+    "pron": "VENI-shuhr",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "more",
+    "t": "mehr",
+    "pron": "MAYR",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "before",
+    "t": "vör",
+    "pron": "VÖHR",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "now",
+    "t": "nu",
+    "pron": "NOO",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "later",
+    "t": "later",
+    "pron": "LOH-tuhr",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "morning",
+    "t": "Morgen",
+    "pron": "MOHR'gun",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "afternoon",
+    "t": "Meddag",
+    "pron": "MED-dahg",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "evening",
+    "t": "Avend",
+    "pron": "OH-vuhnt",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "night",
+    "t": "Nacht",
+    "pron": "NAHGT",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "one o'clock",
+    "t": "Klock een",
+    "pron": "Clock ayn",
+    "note": "when AM/PM are obvious",
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock",
+    "t": "Klock twee",
+    "pron": "Clock tway",
+    "note": "when AM/PM are obvious",
+    "section": "Clock time"
+   },
+   {
+    "en": "one o'clock AM",
+    "t": "Klock een's Nachts",
+    "pron": "Clock ayns'nahgts",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock AM",
+    "t": "Klock twee's Nachts",
+    "pron": "Clock tway'snahgts",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "noon",
+    "t": "Klock Middag",
+    "pron": "Clock MID-dahg",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "one o'clock PM",
+    "t": "Klock een's Middags",
+    "pron": "Clock AIN'SMID-dahgs",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock PM",
+    "t": "Klock twee's Middags",
+    "pron": "Clock TWAY'SMID-dahgs",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "midnight",
+    "t": "Middernacht",
+    "pron": "MID-duhr-nahgt",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "_____ minute",
+    "t": "_____ Minuut / Minuten",
+    "pron": "min-UUHT / min-UUHT-uhn",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ hour",
+    "t": "_____ Stünn / Stünnen",
+    "pron": "SHTÜN / SHTÜN'n",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ day",
+    "t": "_____ Dag / Daag",
+    "pron": "DAHG / DOH'G",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ week",
+    "t": "_____ Week / Weken",
+    "pron": "VAYK / VAYK-uhn",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ month",
+    "t": "_____ Maand / Maanden",
+    "pron": "MOHNT / MOHN-duhn",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ year",
+    "t": "_____ Johr / Johren",
+    "pron": "YOHR / YOH-ruhn",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "the day before yesterday",
+    "t": "ehrgüstern",
+    "pron": "AIR-ghüshtuh-rn",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "yesterday",
+    "t": "güstern",
+    "pron": "GHIS-tuh-ruhn",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "today",
+    "t": "vundaag",
+    "pron": "voon-DOHG",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "tomorrow",
+    "t": "morgen",
+    "pron": "MORE-gun",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "the day after tomorrow",
+    "t": "övermorgen",
+    "pron": "Ö-vuhr-more-gun",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "last week",
+    "t": "vörige Week",
+    "pron": "FÖH-rishuh VAYK",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "this week",
+    "t": "düsse Week",
+    "pron": "DÜ-suh VAYK",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "next week",
+    "t": "tokamen Week",
+    "pron": "TOKOHM-un VAYK",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Monday",
+    "t": "Maandag",
+    "pron": "MOHN-dahg",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Tuesday",
+    "t": "Dingsdag",
+    "pron": "DINGS-dahg",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Wednesday",
+    "t": "Middeweek",
+    "pron": "MIDD-uhvayk",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Thursday",
+    "t": "Dünnersdag",
+    "pron": "DÜNNUR-sdahg",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Friday",
+    "t": "Freedag",
+    "pron": "VRAY-dahg",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Saturday",
+    "t": "Saterdag",
+    "pron": "ZOH-tuhr-dahg",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Sunday",
+    "t": "Sünndag",
+    "pron": "ZÜN-dahg",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "January",
+    "t": "Januarmaand",
+    "pron": "jahn-uu-AHR-mohnt",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "February",
+    "t": "Februarmaand",
+    "pron": "fay-bruu-AHR-mohnt",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "March",
+    "t": "Märzmaand",
+    "pron": "MEHRTZ-mohnt",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "April",
+    "t": "Aprilmaand",
+    "pron": "Oh-PRIL-mohnt",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "May",
+    "t": "Maimaand",
+    "pron": "MAY-mohnt",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "June",
+    "t": "Junimaand",
+    "pron": "YUU-nee-mohnt",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "July",
+    "t": "Julimaand",
+    "pron": "YUU-lee-mohnt",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "August",
+    "t": "Augustmaand",
+    "pron": "ow-GHUST-mohnt",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "September",
+    "t": "Septembermaand",
+    "pron": "sep-TEM-buhr-mohnt",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "October",
+    "t": "Oktobermaand",
+    "pron": "ock-TOW-buhr-mohnt",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "November",
+    "t": "Novembermaand",
+    "pron": "no-FEM-buhr-mohnt",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "December",
+    "t": "Dezembermaand",
+    "pron": "day-TZEM-buhr-mohnt",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "black",
+    "t": "swart",
+    "pron": "ZWAHRT",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "white",
+    "t": "witt",
+    "pron": "WHIT",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "gray",
+    "t": "gries",
+    "pron": "GREES",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "red",
+    "t": "root",
+    "pron": "ROWT",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "blue",
+    "t": "blau",
+    "pron": "BLAW",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "yellow",
+    "t": "geel",
+    "pron": "GAYL",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "green",
+    "t": "gröön",
+    "pron": "GRÖÖN",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "orange",
+    "t": "orange",
+    "pron": "oh-RAHN-djuh",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "purple",
+    "t": "vigelett, sangen",
+    "pron": "FISH-uhlett / PUHR-puhr",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "brown",
+    "t": "bruun",
+    "pron": "BROON",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "How much is a ticket to _____?",
+    "t": "Woveel köst en Ticket to _____?",
+    "pron": "VOA-vale köst uhn TICK-et toa _____",
+    "note": null,
+    "section": "Bus and Train"
+   },
+   {
+    "en": "One ticket to _____, please.",
+    "t": "En ticket to _____, beed.",
+    "pron": "uhn TICK-et toa _____, bate",
+    "note": null,
+    "section": "Bus and Train"
+   },
+   {
+    "en": "A one-way ticket, please.",
+    "t": "Eensame Reis, beed.",
+    "pron": "AYN-zohme reyss bate",
+    "note": null,
+    "section": "Bus and Train"
+   },
+   {
+    "en": "A round trip, please.",
+    "t": "Hen-un-torüch, bate",
+    "pron": "HEN-oon-trüsh bate",
+    "note": null,
+    "section": "Bus and Train"
+   },
+   {
+    "en": "Where does this train/bus go?",
+    "t": "Wor geiht düsse Tog/Bus hen?",
+    "pron": "VOA gayht düsuh togh/boos HEN",
+    "note": null,
+    "section": "Bus and Train"
+   },
+   {
+    "en": "Where is the train/bus to _____?",
+    "t": "Wor is de Tog/Bus to _____?",
+    "pron": "VOA iss duh togh/boos toa _____",
+    "note": null,
+    "section": "Bus and Train"
+   },
+   {
+    "en": "Does this train/bus stop in _____?",
+    "t": "Stoppt düsse Tog/Bus in _____?",
+    "pron": "SHTOPT düsuh togh/boos in _____",
+    "note": null,
+    "section": "Bus and Train"
+   },
+   {
+    "en": "When does the train/bus for _____ leave?",
+    "t": "Wannehr geiht de Tog/Bus to _____ rut?",
+    "pron": "won-NAYR gayt duh togh/boos to _____ root",
+    "note": null,
+    "section": "Bus and Train"
+   },
+   {
+    "en": "When will this train/bus arrive in _____?",
+    "t": "Wannehr kümmt düsse Tog/Bus bi _____ an?",
+    "pron": "won-NAYR küm-t düsuh togh/boos bee _____ ahn",
+    "note": null,
+    "section": "Bus and Train"
+   },
+   {
+    "en": "How do I get to...?",
+    "t": "Woans gah ik to...?",
+    "pron": "VOAWAHNS goh ick toe",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the train station?",
+    "t": "...de Bahnhof?",
+    "pron": "duh Bohn-hoff",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the bus station?",
+    "t": "...de Bushaltstell?",
+    "pron": "duh BOOS-halt-SHTELL",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the airport?",
+    "t": "...de Flegerhaven?",
+    "pron": "duh FLAYSHER-hah-vuhn",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...downtown?",
+    "t": "...dat Zentrum?",
+    "pron": "dat TZEN-troom",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the youth hostel?",
+    "t": "...de Jöögdherberg?",
+    "pron": "duh YEUGHT-hayr-berg",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the _____ hotel?",
+    "t": "...dat _____ Hotel?",
+    "pron": "dat _____ hoh-TELL",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the American/Canadian/Australian/British consulate?",
+    "t": "...dat Amerikaansche/Kanaadsche/Austraalsche/Britsche Konsulaat?",
+    "pron": "hut ah-may-ree-KAHN-shuh/kah-nah-d'shuh/OW-STRAH-lshuh/BRIT-SHUH kon-zoo-LAHT",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Where are there a lot of...",
+    "t": "Wor gifft dat veel...",
+    "pron": "VOA gift dat fale",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...hotels?",
+    "t": "...Hotels?",
+    "pron": "hoh-TELLS",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...restaurants?",
+    "t": "...Restaurants?",
+    "pron": "res-tow-RAHNTS",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...bars?",
+    "t": "...Bars?",
+    "pron": "BAHRS",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...sites to see?",
+    "t": "...Sehnswöördigkeiten?",
+    "pron": "zééns-VÖHR-dish-kay-tun",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Can you show me on the map?",
+    "t": "Köönt Se mi dat op de Koort wiesen?",
+    "pron": "KÖHNT zuh mee dat op duh KOHRT VEEZ-un",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "street",
+    "t": "Straat",
+    "pron": "STRAHT",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn left.",
+    "t": "Böögt Se links.",
+    "pron": "böhsht zuh LINKS",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn right.",
+    "t": "Böögt Se rechts.",
+    "pron": "böhsht zuh RESHTS",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "left",
+    "t": "links",
+    "pron": "LINKS",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "right",
+    "t": "rechts",
+    "pron": "RESHTS",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "straight ahead",
+    "t": "liekut",
+    "pron": "LEEKOOT",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "towards the _____",
+    "t": "na _____",
+    "pron": "NOH",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "past the _____",
+    "t": "achter de/dat _____",
+    "pron": "aghtur duh/dat",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "before the _____",
+    "t": "vör de/dat _____",
+    "pron": "FÖHR duh/hut",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Watch for the _____.",
+    "t": "Kiek ut för de/dat _____.",
+    "pron": "keyk OOT för duh/dat",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "intersection",
+    "t": "Krüsung",
+    "pron": "KRÜHZ-oong",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "north",
+    "t": "Noorden",
+    "pron": "NOHR-duhn",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "south",
+    "t": "Süden",
+    "pron": "ZIGH-duhn",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "east",
+    "t": "Oosten",
+    "pron": "OHS-tuhn",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "west",
+    "t": "Westen",
+    "pron": "WES-tuhn",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "uphill",
+    "t": "bargop",
+    "pron": "bar-GOP",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "downhill",
+    "t": "bargdaal",
+    "pron": "barg-DOHL",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Taxi!",
+    "t": "Taxi!",
+    "pron": "TAK-see",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me to _____, please.",
+    "t": "Bringt Se mi na _____ beed.",
+    "pron": "BRING-t Zuh mi noh .... bate",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "How much does it cost to get to _____?",
+    "t": "Wat köst dat, üm na _____ to gahn?",
+    "pron": "WAT KÖS'dat üm noh _____ toa GOHN",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me there, please.",
+    "t": "Bringt Se mi güntsieds, beed.",
+    "pron": "BRING-t Zuh mi GÜNT-ZEED, bate",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Do you have any rooms available?",
+    "t": "Hebbt Se enige Kamern free?",
+    "pron": "hepp-t zuh aynishe KAH-murn fray",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "How much is a room for one person/two people?",
+    "t": "Woveel köst en Kamer för een/twee Persoon/Personen?",
+    "pron": "HOO-vale köst uhn kah-mur för AYN/TWAY pur-soan/un",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Does the room come with bedsheets",
+    "t": "Gifft dat Bettdöker in de Kamer?",
+    "pron": "Gif'dat BET-döhkur uhr in duh KOH-mur",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Does the room come with...",
+    "t": "Gifft dat... in de kamer?",
+    "pron": "Gif'dat ... in duh KAH-mur",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a bathroom?",
+    "t": "...en Baadstuuv",
+    "pron": "...uhn BOHD-shtoov",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a telephone?",
+    "t": "...en Telefoon",
+    "pron": "...uhn tay-lay-FONE",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a TV?",
+    "t": "...en Feernsehn",
+    "pron": "...uhn fayrnzéén",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "May I see the room first?",
+    "t": "Mag ik de Kamer toeerst sehn?",
+    "pron": "Magh ick duh KAH-mur toa-éérst zéén",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have anything quieter",
+    "t": "Hebbt Se wat Rohigers?",
+    "pron": "heppt zuh vatt ROA-ihshurs",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have anything...",
+    "t": "Hebbt Se en... Kamer?",
+    "pron": "heppt zuh uhn ... KAH-mur",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bigger?",
+    "t": "...grötter?",
+    "pron": "...GRÖT-turr",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cleaner?",
+    "t": "...schöner?",
+    "pron": "...SHÖWN-uhr",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cheaper?",
+    "t": "...billiger?",
+    "pron": "...BILL-ishur",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "Goot, ik nehm düsse.",
+    "pron": "goat ick name Düsuh",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I will stay for _____ night(s).",
+    "t": "Ik bliev _____ Nacht(en).",
+    "pron": "ick bleev _____ naght(uhn)",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you suggest another hotel?",
+    "t": "Köönt Se mi en anner Hotel anraden?",
+    "pron": "Köhnt Zuh mi uhn ahn-NUR howe-TEL AHN-rah-dun",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have a safe?",
+    "t": "Hebbt Se en Safe?",
+    "pron": "heppt zuh uhn SAFE",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...lockers?",
+    "t": "...Sluutfäcker?",
+    "pron": "SLOOT-feck-uhr",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Is breakfast/supper included?",
+    "t": "Is de Fröhkost/dat Avendeten inbegrepen?",
+    "pron": "is duh fröhkost/dat AH-vund-ay-tun IN-buh-gray-pun",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "What time is breakfast/supper?",
+    "t": "Wo laat is de ontbijt/ dat avondeten?",
+    "pron": "VOA loht is duh fröhkost/dat AH-vund-ay-tun",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Please clean my room.",
+    "t": "Köönt Se mien Kamer reinmaken.",
+    "pron": "köwnt zuh meen KAH-mur RAYN-moh-kun",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you wake me at _____?",
+    "t": "Köönt Se mi üm _____ opwaken?",
+    "pron": "köwnt zuh mi üm _____ OP-wohk-un",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I want to check out.",
+    "t": "Ik will vertrecken.",
+    "pron": "ick will vur-TRECK-un",
+    "note": null,
+    "section": "Lodging"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

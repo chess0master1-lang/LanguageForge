@@ -1,0 +1,3962 @@
+{
+ "id": "hmn",
+ "name": "Hmong",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": null,
+ "countries": [],
+ "phrasebook": {
+  "title": "Hmong phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Hmong_phrasebook",
+  "rev": 5250274,
+  "pronunciation": [
+   "The vowel systems of Hmong Daw and Mong Leeg are as shown in the following charts. (Phonemes particular to Hmong Daw and Mong Leeg are color-coded respectively.)",
+   "1st Row: IPA, Hmong RPA",
+   "2nd Row: Pahawh",
+   "(IPA: i) ⟨i⟩ 𖬂, 𖬃",
+   "(IPA: ɨ) ⟨w⟩ 𖬘, 𖬙",
+   "(IPA: u) ⟨u⟩ 𖬆, 𖬇",
+   "(IPA: e) ⟨e⟩ 𖬈, 𖬉",
+   "(IPA: ẽ~eŋ) ⟨ee⟩ 𖬀, 𖬁",
+   "(IPA: ɔ) ⟨o⟩ 𖬒, 𖬓",
+   "(IPA: ɔ̃~ɔŋ) ⟨oo⟩ 𖬌, 𖬍",
+   "(IPA: a) ⟨a⟩ 𖬖, 𖬗",
+   "(IPA: ã~aŋ) ⟨aa⟩ 𖬚, 𖬛",
+   "(IPA: ai) ⟨ai⟩ 𖬊, 𖬋",
+   "(IPA: iə) ⟨ia⟩ 𖬔, 𖬕",
+   "(IPA: aɨ) ⟨aw⟩ 𖬎, 𖬏",
+   "(IPA: au) ⟨au⟩ 𖬄, 𖬅",
+   "(IPA: uə) ⟨ua⟩ 𖬐, 𖬑",
+   "Hmong makes a number of phonemic contrasts unfamiliar to English speakers. All non-glottal stops and affricates distinguish aspirated and unaspirated forms, and most also distinguish prenasalization independently of this. The consonant inventory of Hmong is shown in the chart below. (Consonants particular to Hmong Daw and Mong Leeg are color-coded respectively.)",
+   "1st Row: IPA, Hmong RPA",
+   "2nd Row: Pahawh",
+   "Hmong is a tonal language and makes use of seven or eight (Hmong Daw and Mong Leeg)."
+  ],
+  "register": [],
+  "phrases": [
+   {
+    "en": "OPEN",
+    "t": "𖬂𖬲𖬣 (QHIB)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "CLOSED/SHUT",
+    "t": "𖬏 (KAW)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "ENTRANCE",
+    "t": "𖬏𖬰𖬧 𖬗𖬶𖬢 (CHAWS NKAG)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "EXIT",
+    "t": "𖬏𖬰𖬧 𖬎𖬰𖬧𖬵 (CHAWS TAWM)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "PUSH",
+    "t": "𖬎𖬟𖬰 (THAWB)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "PULL",
+    "t": "𖬆𖬰𖬡 (RUB)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "TOILET",
+    "t": "𖬗𖬧 𖬈𖬲𖬞𖬰 (CHAV DEJ)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "MEN",
+    "t": "𖬂𖬶𖬯𖬵 𖬀𖬰𖬬 (TXIV NEEJ)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "WOMEN",
+    "t": "𖬒𖬲𖬪𖬵 𖬔𖬰𖬬 (POJ NIAM)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "FORBIDDEN",
+    "t": "𖬙𖬯𖬵 𖬃𖬰𖬝𖬰 𖬆𖬰𖬪𖬵 (TXWV TSIS PUB)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "FREE",
+    "t": "𖬆𖬰𖬪𖬵 𖬎𖬞𖬰 (PUB DAWB)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "DONATE/DONATION",
+    "t": "𖬆𖬰𖬪𖬵 𖬎𖬞𖬰; 𖬆𖬰𖬪𖬵 𖬔𖬶𖬮𖬵 (PUB DAWB; PUB NYIAJ)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "NOW HIRING",
+    "t": "𖬔𖬲𖬜𖬰 𖬁𖬲𖬬 𖬄𖬶𖬟 𖬘𖬞 𖬖𖬧𖬵 𖬃𖬰𖬤𖬵 𖬓𖬰𖬬 (NRIAV NEEG HAUJ LWM TAM SIS NO)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "FREE OF CHARGE",
+    "t": "𖬎𖬞𖬰 𖬘𖬰𖬮; 𖬃𖬰𖬝𖬰 𖬈𖬟𖬰 𖬔𖬶𖬮𖬵 (DAWB XWB; TSIS THEM NYIAJ)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "THIS WAY",
+    "t": "𖬒𖬲𖬯𖬵 𖬉 𖬓𖬰𖬬 (TXOJ KEV NO)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "VIP THIS WAY",
+    "t": "VIP 𖬒𖬲𖬯𖬵 𖬉 𖬓𖬰𖬬 (VIP TXOJ KEV NO)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "EMERGENCY",
+    "t": "𖬘𖬮 𖬀𖬰𖬦𖬰 𖬀𖬲𖬯 (XWM TXHEEJ CEEV)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "SAFETY",
+    "t": "𖬉 𖬖𖬲𖬮𖬵 𖬀𖬶𖬮 (KEV NYAB XEEB)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "DO NOT PASS",
+    "t": "𖬃𖬰𖬝𖬰 𖬃𖬝𖬰 𖬆𖬰𖬪𖬵 𖬞𖬵 (TSIS TSI PUB DHAU)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "ZONE CLOSED",
+    "t": "𖬀𖬶𖬧 𖬖𖬝𖬰 𖬏 (CHEEB TSAM KAW)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "OFF LIMIT",
+    "t": "𖬙𖬯𖬵 𖬎𖬰𖬧𖬵 (TXWV TAWM)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "QUIET ZONE",
+    "t": "𖬖𖬰𖬟𖬰 𖬏𖬧 𖬒𖬰𖬮𖬵 𖬕𖬲𖬯𖬰 𖬓𖬰𖬧𖬵; 𖬀𖬶𖬧 𖬖𖬝𖬰 𖬕𖬲𖬯𖬰 𖬓𖬰𖬧𖬵 (THAJ CHAW NYOB NTSHIAG TO; CHEEB TSAM NTSHIAG TO)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "𖬖𖬲 𖬖𖬲𖬝 (Kab ntsab)",
+    "pron": null,
+    "note": "formal",
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "𖬒𖬰𖬮𖬵 𖬍𖬥𖬰 (Nyob zoo)",
+    "pron": null,
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "𖬒𖬲 𖬑𖬲𖬪𖬵 𖬖𖬲𖬮𖬵 𖬀𖬶𖬮𖬷 (Koj puas nyab xeeb?)",
+    "pron": null,
+    "note": "formal",
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "𖬒𖬲 𖬑𖬲𖬪𖬵 𖬒𖬰𖬮𖬵 𖬍𖬰𖬥𖬰𖬷 (Koj puas nyob zoo?)",
+    "pron": null,
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "I'm fine/great, thank you.",
+    "t": "𖬆𖬲 𖬖𖬲𖬮𖬵 𖬀𖬶𖬮, 𖬑𖬮𖬰 𖬅𖬲𖬝𖬰. (Kuv nyab xeeb, ua tsaug.)",
+    "pron": null,
+    "note": "formal",
+    "section": "Basics"
+   },
+   {
+    "en": "I'm fine/great, thank you.",
+    "t": "𖬆𖬲 𖬒𖬰𖬮𖬵 𖬍𖬰𖬥𖬰, 𖬑𖬮𖬰 𖬅𖬲𖬝𖬰. (Kuv nyob zoo, ua tsaug.)",
+    "pron": null,
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "𖬒𖬲 𖬆𖬰𖬞 𖬉𖬰𖬨𖬵 𖬇𖬟 𖬃𖬞 𖬗𖬲𖬯𖬷 (Koj lub npe hu li cas?)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "My name is ______.",
+    "t": "𖬆𖬲 𖬆𖬰𖬞 𖬉𖬰𖬨𖬵 𖬓𖬤 ______. (Kuv lub npe yog ______.)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "His/Her name is ______.",
+    "t": "𖬙𖬲𖬬 𖬆𖬰𖬞 𖬉𖬰𖬨𖬵 𖬇𖬟 𖬑𖬮𖬰 ______. (Nws lub npe hu ua ______.)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Nice to meet you.",
+    "t": "𖬍𖬥𖬰 𖬔𖬤𖬵 𖬧𖬵 𖬂𖬲𖬝 𖬒𖬲. (Zoo siab tau ntsib koj.)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I am ______ years old.",
+    "t": "𖬆𖬲 𖬓𖬤 ______ 𖬍𖬧𖬰 / 𖬆𖬲 𖬐𖬰𖬦 ______ 𖬍𖬧𖬰. (Kuv yog ______ xyoo. / Kuv muaj ______ xyoo.)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "She/He is ______ years old.",
+    "t": "𖬙𖬲𖬬 𖬓𖬤 ______ 𖬍𖬧𖬰. / 𖬙𖬲𖬬 𖬐𖬰𖬦 ______ 𖬍𖬧𖬰. (Nws yog ______ xyoo. / Nws muaj ______ xyoo.)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I'm (married/single/engaged/divorced/a widow).",
+    "t": "𖬆𖬲 (𖬂𖬲𖬤𖬵 𖬐𖬲𖬤/𖬆𖬰𖬧𖬵 𖬑𖬲𖬥/𖬑𖬲𖬥 𖬄𖬶𖬢/𖬊𖬰𖬣/𖬂𖬲𖬤𖬵 𖬄𖬶𖬜𖬰/𖬒𖬲𖬪𖬵 𖬆𖬝) 𖬎𖬰𖬞.) (Kuv (sib yuav/tub hluas/hluas nkauj/qhaib/sib nrauj/poj ntsuam) lawm.)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I'm straight.",
+    "t": "𖬆𖬲 𖬔𖬰𖬮𖬵 𖬒𖬲𖬪𖬵 𖬔𖬰𖬬. (Kuv nyiam poj niam.)",
+    "pron": null,
+    "note": "male",
+    "section": "Basics"
+   },
+   {
+    "en": "I'm gay.",
+    "t": "𖬆𖬲 𖬔𖬰𖬮𖬵 𖬂𖬶𖬯𖬵 𖬀𖬰𖬬. (Kuv nyiam txiv neej)",
+    "pron": null,
+    "note": "male",
+    "section": "Basics"
+   },
+   {
+    "en": "I'm heterosexual.",
+    "t": "𖬆𖬲 𖬔𖬰𖬮𖬵 𖬂𖬶𖬯𖬵 𖬀𖬰𖬬. (Kuv nyiam txiv neej.)",
+    "pron": null,
+    "note": "female",
+    "section": "Basics"
+   },
+   {
+    "en": "I'm lesbian.",
+    "t": "𖬆𖬲 𖬔𖬰𖬮𖬵 𖬒𖬲𖬪𖬵 𖬔𖬰𖬬. (Kuv nyiam poj niam.)",
+    "pron": null,
+    "note": "female",
+    "section": "Basics"
+   },
+   {
+    "en": "I have ______ sons.",
+    "t": "𖬆𖬲 𖬐𖬰𖬦 ______ 𖬇𖬰𖬧𖬵 𖬆𖬰𖬧𖬵. (Kuv muaj ______ tus tub.)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I have ______ daughters.",
+    "t": "𖬆𖬲 𖬐𖬰𖬦 ______ 𖬇𖬰𖬧𖬵 𖬋𖬰𖬥𖬵. (Kuv muaj ______ tus ntxhais.)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "This is my wife/husband.",
+    "t": "𖬓𖬰𖬬 𖬓𖬤 𖬆𖬲 𖬇𖬰𖬧𖬵 𖬖𖬲𖬧𖬵 𖬗𖬶𖬥𖬰/𖬆𖬰𖬧𖬵 𖬍𖬶𖬡. (No yog kuv tus tab zag/tub roog.)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "This is mother (mom)/father (dad).",
+    "t": "𖬓𖬰𖬬 𖬓𖬤 𖬆𖬲 𖬔𖬰𖬬/𖬂𖬶𖬯𖬵. (No yog kuv niam/txiv.)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "This is my friend[, ______(name)].",
+    "t": "𖬓𖬰𖬬 𖬓𖬤 𖬆𖬲 𖬇𖬰𖬧𖬵 𖬌𖬲𖬝𖬵 𖬙𖬶𖬤 [𖬇𖬟 𖬑𖬮𖬰 ______(𖬉𖬰𖬨𖬵)]. (No yog kuv tus phooj ywg [hu ua ______(npe)].)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I'm/I am on holiday.",
+    "t": "(?)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I'm a ______(job).",
+    "t": "𖬆𖬲 𖬓𖬤 𖬂𖬲𖬮𖬰 𖬇𖬰𖬧𖬵 ______(𖬉𖬰𖬨𖬵 𖬎𖬰𖬩𖬵 𖬓𖬰𖬝𖬰 𖬄𖬶𖬟 𖬘𖬞). (Kuv yog ib tus ______(npe ntawm tso hauj lwm).)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where do you work?",
+    "t": "𖬒𖬲 𖬑𖬮𖬰 𖬄𖬶𖬟 𖬘𖬞 𖬒𖬶𖬣 𖬙𖬶𖬧𖬵𖬷 (Koj ua hauj lwm qhov twg?)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What (do you like/are you interest in)?",
+    "t": "𖬒𖬲 (𖬔𖬰𖬮𖬵 𖬖𖬲𖬞𖬰 𖬃𖬝𖬰/𖬅𖬰𖬯𖬵 𖬔𖬤𖬵 𖬡 𖬖𖬲𖬞𖬰 𖬃𖬝𖬰)? (Koj (nyiam dab tsi/txaus siab rau dab tsi)?)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please.",
+    "t": "𖬒𖬶𖬟𖬰 (Thov)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you.",
+    "t": "𖬑𖬮𖬰 𖬅𖬲𖬝𖬰 (Ua tsaug)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Welcome.",
+    "t": "𖬍𖬥𖬰 𖬔𖬤𖬵 𖬋𖬰𖬯𖬵 𖬓𖬲𖬧𖬵. (Zoo siab txais tos.)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes.",
+    "t": "𖬓𖬤 (Yog)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No.",
+    "t": "𖬃𖬰𖬝𖬰 𖬓𖬤 (Tsis yog)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me",
+    "t": "(?)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I'm sorry.",
+    "t": "𖬆𖬲 𖬒𖬶𖬟𖬰 𖬂𖬯𖬵 (Kuv thov txim)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "𖬂𖬲𖬤𖬵 𖬂𖬲𖬝 𖬑𖬞𖬰 (Sib ntsib dua)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I can't speak Hmong [well].",
+    "t": "𖬆𖬲 𖬋𖬰𖬟 𖬇𖬰𖬞 𖬌𖬣𖬵 𖬃𖬰𖬝𖬰 𖬧𖬵 [𖬀𖬰𖬦]. (Kuv hais lus Hmoob tsis tau [meej].)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak English?",
+    "t": "𖬒𖬲 𖬑𖬲𖬪𖬵 𖬐𖬶𖬪𖬵 𖬋𖬰𖬟 𖬇𖬰𖬞 𖬗𖬲𖬮𖬰 𖬂𖬶𖬷 (Koj puas puab hais lus As kiv?)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Is there someone here who speaks English?",
+    "t": "𖬑𖬲𖬪𖬵 𖬐𖬰𖬦 𖬂𖬲𖬮𖬰 𖬇𖬲𖬧𖬵 𖬁𖬲𖬬 𖬑𖬲𖬪𖬵 𖬋𖬰𖬟 𖬇𖬰𖬞 𖬗𖬲𖬮𖬰 𖬂𖬶𖬷 (Puas muaj ib tug neeg puas hais lus As kiv?)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Help!",
+    "t": "𖬖𖬲𖬪𖬵 𖬓𖬲𖬮𖬰𖬸 (Pab os!)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Look out!",
+    "t": "𖬊𖬰𖬤𖬵 𖬈𖬰𖬤𖬵𖬸/𖬊𖬰𖬤𖬵 𖬓𖬲𖬮𖬰𖬸 (Saib seb!/Saib os!)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Beware!",
+    "t": "𖬀𖬲𖬯 𖬖𖬰𖬜𖬵𖬸 (Ceev faj!)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning.",
+    "t": "𖬖𖬲 𖬖𖬲𖬝 𖬎𖬶𖬤𖬵 𖬒𖬶𖬢𖬰. (Kab ntsab sawv ntxov.)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good afternoon.",
+    "t": "𖬖𖬲 𖬖𖬲𖬝 𖬗𖬧𖬵 𖬇𖬤𖬵. (Kab ntsab tav su.)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good evening.",
+    "t": "𖬖𖬲 𖬖𖬲𖬝 𖬅𖬰𖬝𖬰 𖬆𖬶𖬩𖬵. (Kab ntsab tsaus ntuj.)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night.",
+    "t": "𖬖𖬲 𖬖𖬲𖬝 𖬓𖬰𖬣𖬵 𖬆𖬶𖬩𖬵. (Kab ntsab hmo ntuj.)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand.",
+    "t": "𖬆𖬲 𖬃𖬰𖬝𖬰 𖬗𖬶𖬢 𖬔𖬤𖬵./𖬆𖬲 𖬃𖬰𖬝𖬰 𖬓𖬰𖬧𖬵 𖬄𖬰𖬧𖬵𖭄. (Kuv tsis nkag siab./Kuv tsis to taub.)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I don't know.",
+    "t": "𖬆𖬲 𖬃𖬰𖬝𖬰 𖬄𖬰𖬪𖬵. (Kuv tsis paub.)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please say that again?/Can you repeat that?",
+    "t": "𖬒𖬶𖬟𖬰 𖬒𖬲 𖬒𖬶𖬡 𖬖𖬲𖬦𖬵 𖬋𖬰𖬟 𖬑𖬞𖬰. (Thov koj rov qab hais dua.)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please write it down?",
+    "t": "𖬒𖬶𖬟𖬰 𖬤𖬵 𖬕𖬯𖬷 (Thov sau cia?)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where is the toilet?",
+    "t": "[𖬆𖬰𖬞] 𖬗𖬧 𖬈𖬲𖬞𖬰 𖬒𖬰𖬮𖬵 𖬒𖬶𖬣 𖬙𖬶𖬧𖬵𖬷 ([Lub] Chav dej nyob qhov twg?)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "And",
+    "t": "𖬔𖬟𖬰 (Thiab)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Or",
+    "t": "𖬓𖬲𖬞 𖬓𖬤/𖬓𖬲𖬞 𖬃𖬰𖬤𖬵 (Los yog/Los sis)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "But",
+    "t": "𖬖𖬲𖬧𖬵 𖬃𖬰𖬤𖬵 (tab sis)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What",
+    "t": "𖬖𖬲𖬞𖬰 𖬃𖬝𖬰 / 𖬖𖬲𖬮𖬰 𖬃𖬰𖬝𖬰 (Dab tsi/Ab tsis)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "When",
+    "t": "𖬄𖬟𖬰 𖬙𖬶𖬧𖬵 (Thaum twg)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Who",
+    "t": "𖬀𖬰𖬞 𖬙𖬶𖬧𖬵 (leej twg)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where",
+    "t": "𖬒𖬶𖬣 𖬙𖬶𖬧𖬵 (Qhov twg)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "In",
+    "t": "𖬄𖬲𖬟 (Hauv)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "On",
+    "t": "𖬄𖬤𖬵; 𖬎𖬰𖬩𖬵 (Saum; Ntawm)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "At",
+    "t": "𖬎𖬰𖬩𖬵 (Ntawm)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "For",
+    "t": "𖬡 (Rau)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Doctor",
+    "t": "𖬙𖬲 𖬓𖬰𖬩𖬰 𖬒𖬰𖬦 (kws kho mob)",
+    "pron": null,
+    "note": null,
+    "section": "Professions"
+   },
+   {
+    "en": "Nurse",
+    "t": "𖬇𖬰𖬧𖬵 𖬁𖬲𖬬 𖬊𖬰𖬤𖬵 𖬀𖬰𖬬 𖬒𖬰𖬦 (tus neeg saib neej mob)",
+    "pron": null,
+    "note": null,
+    "section": "Professions"
+   },
+   {
+    "en": "Psychiatrist",
+    "t": "𖬙𖬲 𖬓𖬰𖬩𖬰 𖬘𖬰𖬥 (kws kho hlwb)",
+    "pron": null,
+    "note": null,
+    "section": "Professions"
+   },
+   {
+    "en": "Psychologist",
+    "t": "𖬙𖬲 𖬓𖬰𖬩𖬰 𖬔𖬤𖬵 𖬙𖬲𖬝 (kws kho siab ntsws)",
+    "pron": null,
+    "note": null,
+    "section": "Professions"
+   },
+   {
+    "en": "Social worker",
+    "t": "(?)",
+    "pron": null,
+    "note": null,
+    "section": "Professions"
+   },
+   {
+    "en": "Teacher",
+    "t": "𖬁𖬰𖬞 𖬋𖬰 (lees kais)",
+    "pron": null,
+    "note": null,
+    "section": "Professions"
+   },
+   {
+    "en": "Lawyer",
+    "t": "𖬙𖬲 𖬂𖬰𖬞 𖬒𖬲𖬧 (kws lij choj)",
+    "pron": null,
+    "note": null,
+    "section": "Professions"
+   },
+   {
+    "en": "Accountant",
+    "t": "𖬇𖬰𖬧𖬵 𖬙𖬲 𖬐𖬲𖬤𖬵 𖬔𖬶𖬮𖬵 (Tus kws suav nyiaj)",
+    "pron": null,
+    "note": null,
+    "section": "Professions"
+   },
+   {
+    "en": "Computer programmer",
+    "t": "(?)",
+    "pron": null,
+    "note": null,
+    "section": "Professions"
+   },
+   {
+    "en": "Web designer",
+    "t": "𖬙𖬲 𖬂𖬝𖬰 𖬗𖬲𖬜 𖬖𖬲𖬤𖬵 (Kws tsim vas sab)",
+    "pron": null,
+    "note": null,
+    "section": "Professions"
+   },
+   {
+    "en": "Manager",
+    "t": "𖬎𖬲𖬟𖬰 𖬘𖬲𖬝𖬰 (thawj tswj)",
+    "pron": null,
+    "note": null,
+    "section": "Professions"
+   },
+   {
+    "en": "Secretary",
+    "t": "𖬇𖬰𖬧𖬵 𖬐𖬲𖬧𖬵 𖬄𖬰𖬩𖬵 𖬎𖬶𖬩𖬵 (Tus tuav ntaub ntawv)",
+    "pron": null,
+    "note": null,
+    "section": "Professions"
+   },
+   {
+    "en": "Plumber",
+    "t": "(?)",
+    "pron": null,
+    "note": null,
+    "section": "Professions"
+   },
+   {
+    "en": "Factory worker",
+    "t": "(?)",
+    "pron": null,
+    "note": null,
+    "section": "Professions"
+   },
+   {
+    "en": "Office worker",
+    "t": "(?)",
+    "pron": null,
+    "note": null,
+    "section": "Professions"
+   },
+   {
+    "en": "Dermatologist",
+    "t": "𖬙𖬲 𖬓𖬰𖬩𖬰 𖬎𖬶𖬧𖬵 𖬊𖬶𖬬𖬰 (kws kho tawv nqaij)",
+    "pron": null,
+    "note": null,
+    "section": "Professions"
+   },
+   {
+    "en": "Cardiologist",
+    "t": "𖬙𖬲 𖬓𖬰𖬩𖬰 𖬒𖬰𖬦 𖬎𖬶𖬟𖬵 (kws kho mob plawv)",
+    "pron": null,
+    "note": null,
+    "section": "Professions"
+   },
+   {
+    "en": "Orthopedist",
+    "t": "𖬙𖬲 𖬓𖬰𖬩𖬰 𖬒𖬰𖬪𖬵 𖬗𖬰𖬦𖬰 (kws kho pob txha)",
+    "pron": null,
+    "note": null,
+    "section": "Professions"
+   },
+   {
+    "en": "Ophthalmologist",
+    "t": "𖬙𖬲 𖬓𖬰𖬩𖬰 𖬒𖬶𖬣 𖬑𖬶𖬦 (kws kho qhov muag)",
+    "pron": null,
+    "note": null,
+    "section": "Professions"
+   },
+   {
+    "en": "Otolaryngologist",
+    "t": "𖬙𖬲 𖬓𖬰𖬩𖬰 𖬒𖬰𖬪𖬵 𖬉𖬶𖬝 (kws kho pob ntseg)",
+    "pron": null,
+    "note": null,
+    "section": "Professions"
+   },
+   {
+    "en": "Neurologist",
+    "t": "𖬙𖬲 𖬓𖬰𖬩𖬰 𖬆𖬰𖬞 𖬘𖬰𖬥 (kws kho lub hlwb)",
+    "pron": null,
+    "note": null,
+    "section": "Professions"
+   },
+   {
+    "en": "Dentist",
+    "t": "𖬙𖬲 𖬓𖬰𖬩𖬰 𖬔𖬲𖬩 (kws kho hniav)",
+    "pron": null,
+    "note": null,
+    "section": "Professions"
+   },
+   {
+    "en": "Gynecologist",
+    "t": "(?)",
+    "pron": null,
+    "note": null,
+    "section": "Professions"
+   },
+   {
+    "en": "Urologist",
+    "t": "(?)",
+    "pron": null,
+    "note": null,
+    "section": "Professions"
+   },
+   {
+    "en": "Unemployed",
+    "t": "𖬃𖬰𖬝𖬰 𖬐𖬰𖬦 𖬄𖬶𖬟 𖬘𖬞 (Tsis muaj hauj lwm)",
+    "pron": null,
+    "note": null,
+    "section": "Professions"
+   },
+   {
+    "en": "Retired",
+    "t": "𖬔𖬶𖬮𖬵 𖬅𖬰𖬞 (Nyiaj laus)",
+    "pron": null,
+    "note": null,
+    "section": "Professions"
+   },
+   {
+    "en": "Police",
+    "t": "𖬆𖬰𖬧𖬵/𖬋𖬰𖬥𖬵 𖬀𖬲𖬯 𖬘𖬮 (tub/ntxhais ceev xwm)",
+    "pron": null,
+    "note": null,
+    "section": "Professions"
+   },
+   {
+    "en": "Estate agent",
+    "t": "𖬇𖬰𖬧𖬵 𖬁𖬲𖬬 𖬊𖬰𖬤𖬵 𖬑𖬲𖬧𖬰 𖬖𖬰𖬜 𖬉𖬰𖬝𖬰 (Tus neeg saib xyuas vaj tse)",
+    "pron": null,
+    "note": null,
+    "section": "Professions"
+   },
+   {
+    "en": "Security guard",
+    "t": "𖬇𖬰𖬧𖬵 𖬁𖬲𖬬 𖬊𖬰𖬤𖬵 𖬑𖬲𖬧𖬰 𖬉 𖬐𖬰𖬡 𖬉𖬶𖬝 (Tus neeg saib xyuas kev ruaj ntseg)",
+    "pron": null,
+    "note": null,
+    "section": "Professions"
+   },
+   {
+    "en": "Leave me alone.",
+    "t": "𖬕𖬯 𖬆𖬲 𖬒𖬰𖬮𖬵 𖬂𖬲𖬮𖬰 𖬁𖬲𖬞. (Cia kuv nyob ib leeg.)",
+    "pron": null,
+    "note": null,
+    "section": "Problems/Emergencies"
+   },
+   {
+    "en": "Don't touch me!",
+    "t": "[𖬃𖬰𖬝𖬰] 𖬒𖬰𖬦𖬰 𖬒𖬶 𖬆𖬲𖬸 ([Tsis] Txhob kov kuv!)",
+    "pron": null,
+    "note": null,
+    "section": "Problems/Emergencies"
+   },
+   {
+    "en": "I'll call the police.",
+    "t": "𖬆𖬲 𖬖𖬦 𖬇𖬟 𖬡 𖬆𖬰𖬧𖬵 𖬀𖬲𖬯 𖬘𖬮. (Kuv mam hu rau tub ceev xwm.)",
+    "pron": null,
+    "note": null,
+    "section": "Problems/Emergencies"
+   },
+   {
+    "en": "Police!",
+    "t": "𖬆𖬰𖬧𖬵 𖬀𖬲𖬯 𖬘𖬮𖬸 (Tub ceev xwm!)",
+    "pron": null,
+    "note": null,
+    "section": "Problems/Emergencies"
+   },
+   {
+    "en": "Stop! Thief!",
+    "t": "𖬉𖬲𖬜𖬰𖬸 𖬆𖬰𖬧𖬵 𖬖𖬲𖬤𖬵𖬸 (Nres! Tub sab!)",
+    "pron": null,
+    "note": null,
+    "section": "Problems/Emergencies"
+   },
+   {
+    "en": "I need your help.",
+    "t": "𖬆𖬲 𖬂𖬧𖬵 𖬆𖬝𖬰 𖬒𖬲 𖬉 𖬖𖬲𖬪𖬵. (Kuv tim tsum koj kev pab.)",
+    "pron": null,
+    "note": null,
+    "section": "Problems/Emergencies"
+   },
+   {
+    "en": "It's an emergency.",
+    "t": "𖬘𖬮 𖬀𖬰𖬦𖬰 𖬀𖬲𖬯 𖬎𖬰𖬞. (Xwm txheej ceev lawm.)",
+    "pron": null,
+    "note": null,
+    "section": "Problems/Emergencies"
+   },
+   {
+    "en": "I'm lost.",
+    "t": "𖬆𖬲 𖬌𖬪𖬵 𖬍𖬥𖬰 [𖬎𖬰𖬞]. (kuv poob zoo [lawm].)",
+    "pron": null,
+    "note": null,
+    "section": "Problems/Emergencies"
+   },
+   {
+    "en": "I lost my bag.",
+    "t": "𖬆𖬲 𖬆𖬰𖬞 𖬖𖬲𖬩 𖬒𖬰𖬟𖬵 𖬎𖬰𖬞. (Kuv lub hnab plob lawm.)",
+    "pron": null,
+    "note": null,
+    "section": "Problems/Emergencies"
+   },
+   {
+    "en": "I lost my wallet.",
+    "t": "𖬆𖬲 𖬆𖬰𖬞 𖬖𖬲𖬩 𖬔𖬶𖬮𖬵 𖬒𖬰𖬟𖬵 𖬎𖬰𖬞. (Kuv lub hnab nyiaj plob lawm.)",
+    "pron": null,
+    "note": null,
+    "section": "Problems/Emergencies"
+   },
+   {
+    "en": "I've been robbed.",
+    "t": "𖬆𖬲 𖬅𖬲𖬡 𖬕𖬲𖬮𖬵 𖬎𖬰𖬞. (Kuv raug nyiag lawm.)",
+    "pron": null,
+    "note": null,
+    "section": "Problems/Emergencies"
+   },
+   {
+    "en": "I've been raped.",
+    "t": "𖬆𖬲 𖬅𖬲𖬡 𖬀𖬲𖬞𖬰 𖬎𖬰𖬞./𖬆𖬲 𖬅𖬲𖬡 𖬑𖬮𖬰 𖬉𖬞𖬰 𖬑𖬮𖬰 𖬑𖬨𖬵. (Kuv raug deev lawm./Kuv raug ua dev ua npua.)",
+    "pron": null,
+    "note": null,
+    "section": "Problems/Emergencies"
+   },
+   {
+    "en": "I'm sick./I'm ill.",
+    "t": "𖬆𖬲 𖬒𖬰𖬦 [𖬎𖬰𖬞]. (kuv mob [lawm].)",
+    "pron": null,
+    "note": null,
+    "section": "Problems/Emergencies"
+   },
+   {
+    "en": "I've been assaulted.",
+    "t": "𖬆𖬲 𖬅𖬲𖬡 𖬂𖬝𖬰 𖬒𖬯𖬵 𖬎𖬰𖬞. (Kuv raug tsim txom lawm.)",
+    "pron": null,
+    "note": null,
+    "section": "Problems/Emergencies"
+   },
+   {
+    "en": "I've been injured.",
+    "t": "𖬆𖬲 𖬅𖬲𖬡 𖬒𖬰𖬦 𖬎𖬰𖬞. (Kuv raug mob lawm.)",
+    "pron": null,
+    "note": null,
+    "section": "Problems/Emergencies"
+   },
+   {
+    "en": "I need a doctor.",
+    "t": "𖬆𖬲 𖬂𖬧𖬵 𖬆𖬝𖬰 𖬂𖬲𖬮𖬰 𖬇𖬲𖬧𖬵 𖬙𖬲 𖬓𖬰𖬩𖬰 𖬒𖬰𖬦. (Kuv tim tsum ib tug kws kho mob.)",
+    "pron": null,
+    "note": null,
+    "section": "Problems/Emergencies"
+   },
+   {
+    "en": "Can I use your phone?",
+    "t": "𖬆𖬲 𖬂𖬶𖬤𖬵 𖬒𖬲 𖬆𖬰𖬞 𖬒𖬶𖬮 𖬌𖬲𖬧𖬵 𖬑𖬲𖬪𖬵 𖬧𖬵𖬷 (Kuv siv koj lub xov tooj puas tau?)",
+    "pron": null,
+    "note": null,
+    "section": "Problems/Emergencies"
+   },
+   {
+    "en": "My child is missing.",
+    "t": "𖬆𖬲 𖬇𖬰𖬧𖬵 𖬉𖬰𖬦 𖬐𖬮𖬵 𖬒𖬲𖬟𖬵 𖬎𖬰𖬞. (Kuv tus me nyuam ploj lawm.)",
+    "pron": null,
+    "note": null,
+    "section": "Problems/Emergencies"
+   },
+   {
+    "en": "There has been an accident.",
+    "t": "𖬐𖬰𖬦 𖬘𖬮 𖬀𖬰𖬦𖬰 𖬎𖬰𖬞. (Muaj xwm txheej lawm.)",
+    "pron": null,
+    "note": null,
+    "section": "Problems/Emergencies"
+   },
+   {
+    "en": "Is she/he dead?",
+    "t": "𖬑𖬲𖬪𖬵 𖬓𖬤 𖬙𖬲𖬬 𖬑𖬶𖬧𖬵 [𖬎𖬰𖬞]𖬷 (Puas yog nws tuag [lawm]?)",
+    "pron": null,
+    "note": null,
+    "section": "Problems/Emergencies"
+   },
+   {
+    "en": "Is he/she is alive?",
+    "t": "𖬙𖬲𖬬 𖬑𖬲𖬪𖬵 𖬀𖬝𖬰 𖬔𖬶𖬯 𖬕𖬤𖬵𖬷 (Nws puas tseem ciaj sia?)",
+    "pron": null,
+    "note": null,
+    "section": "Problems/Emergencies"
+   },
+   {
+    "en": "Call an ambulance!",
+    "t": "𖬇𖬟 𖬡 𖬆𖬰𖬞 𖬈𖬰𖬪𖬰 𖬄𖬶𖬟𖬰 𖬁𖬲𖬬 𖬒𖬰𖬦𖬸 (Hu rau lub tsheb thauj neeg mob!)",
+    "pron": null,
+    "note": null,
+    "section": "Problems/Emergencies"
+   },
+   {
+    "en": "I/He/She need a doctor.",
+    "t": "𖬆𖬲/𖬙𖬲𖬬/𖬙𖬲𖬬 𖬂𖬧𖬵 𖬆𖬝𖬰 𖬂𖬲𖬮𖬰 𖬇𖬲𖬧𖬵 𖬙𖬲 𖬓𖬰𖬩𖬰 𖬒𖬰𖬦. (Kuv/Nws/Nws tim tsum ib tug kws kho mob.)",
+    "pron": null,
+    "note": null,
+    "section": "Problems/Emergencies"
+   },
+   {
+    "en": "my head",
+    "t": "𖬆𖬲 𖬆𖬰𖬞 𖬄𖬰𖬧𖬵 𖬟 (Kuv lub taub hau)",
+    "pron": null,
+    "note": null,
+    "section": "Parts of the body"
+   },
+   {
+    "en": "my eye",
+    "t": "𖬆𖬲 𖬆𖬰𖬞 𖬒𖬶𖬣 𖬑𖬶𖬦 (Kuv lub qhov muag)",
+    "pron": null,
+    "note": null,
+    "section": "Parts of the body"
+   },
+   {
+    "en": "my ear",
+    "t": "𖬆𖬲 𖬆𖬰𖬞 𖬒𖬰𖬪𖬵 𖬉𖬶𖬝 (Kuv lub pob ntseg)",
+    "pron": null,
+    "note": null,
+    "section": "Parts of the body"
+   },
+   {
+    "en": "my mouth",
+    "t": "𖬆𖬲 𖬆𖬰𖬞 𖬒𖬶𖬣 𖬄𖬶𖬤𖬰 (Kuv lub qhov ncauj)",
+    "pron": null,
+    "note": null,
+    "section": "Parts of the body"
+   },
+   {
+    "en": "my face",
+    "t": "𖬆𖬲 𖬆𖬰𖬞 𖬈𖬲𖬝 𖬑𖬶𖬦 (Kuv lub ntsej muag)",
+    "pron": null,
+    "note": null,
+    "section": "Parts of the body"
+   },
+   {
+    "en": "my neck",
+    "t": "𖬆𖬲 𖬆𖬰𖬞 𖬖𖬰𖬯 𖬖𖬲𖬞𖬰 (kuv lub caj dab)",
+    "pron": null,
+    "note": null,
+    "section": "Parts of the body"
+   },
+   {
+    "en": "my shoulder",
+    "t": "𖬆𖬲 𖬆𖬰𖬞 𖬆𖬰𖬮 𖬙𖬶𖬪𖬵 (Kuv lub xub pwg)",
+    "pron": null,
+    "note": null,
+    "section": "Parts of the body"
+   },
+   {
+    "en": "my elbow",
+    "t": "𖬆𖬲 𖬆𖬰𖬞 𖬆𖬶𖬞 𖬂𖬲𖬪𖬰 (Kuv lub luj tshib)",
+    "pron": null,
+    "note": null,
+    "section": "Parts of the body"
+   },
+   {
+    "en": "my hip",
+    "t": "𖬆𖬲 𖬆𖬰𖬞 𖬐𖬲𖬞𖬰 (Kuv lub duav)",
+    "pron": null,
+    "note": null,
+    "section": "Parts of the body"
+   },
+   {
+    "en": "my knee",
+    "t": "𖬆𖬲 𖬆𖬰𖬞 𖬄𖬲𖬟 𖬅𖬲𖬯 (Kuv lub hauv caug)",
+    "pron": null,
+    "note": null,
+    "section": "Parts of the body"
+   },
+   {
+    "en": "my ankle",
+    "t": "𖬆𖬲 𖬆𖬰𖬞 𖬒𖬰𖬪𖬵 𖬏𖬰𖬧𖬵 (Kuv lub pob taws)",
+    "pron": null,
+    "note": null,
+    "section": "Parts of the body"
+   },
+   {
+    "en": "my foot",
+    "t": "𖬆𖬲 𖬋𖬰𖬦𖬰 𖬓𖬰 𖬏𖬧𖬵 (kuv txhais ko taw)",
+    "pron": null,
+    "note": null,
+    "section": "Parts of the body"
+   },
+   {
+    "en": "my arm",
+    "t": "𖬆𖬲 𖬆𖬰𖬞 𖬖𖬰𖬯 𖬖𖬲𖬨𖬵 (kuv lub caj npab)",
+    "pron": null,
+    "note": null,
+    "section": "Parts of the body"
+   },
+   {
+    "en": "my leg",
+    "t": "𖬆𖬲 𖬋𖬰𖬦𖬰 𖬉𖬶𖬯 (kuv txhais ceg)",
+    "pron": null,
+    "note": null,
+    "section": "Parts of the body"
+   },
+   {
+    "en": "my hand",
+    "t": "𖬆𖬲 𖬋𖬰𖬦𖬰 𖬉𖬲𖬧𖬵 (kuv txhais tes)",
+    "pron": null,
+    "note": null,
+    "section": "Parts of the body"
+   },
+   {
+    "en": "my finger",
+    "t": "𖬆𖬲 𖬇𖬰𖬧𖬵 𖬂𖬶𖬩𖬵 𖬉𖬲𖬧𖬵 (Kuv tus ntiv tes)",
+    "pron": null,
+    "note": null,
+    "section": "Parts of the body"
+   },
+   {
+    "en": "my toe",
+    "t": "𖬆𖬲 𖬇𖬰𖬧𖬵 𖬂𖬶𖬩𖬵 𖬏𖬧𖬵 (Kuv tus ntiv taw)",
+    "pron": null,
+    "note": null,
+    "section": "Parts of the body"
+   },
+   {
+    "en": "my chest",
+    "t": "𖬆𖬲 𖬆𖬰𖬞 𖬄𖬲𖬟 𖬔𖬤𖬵(Kuv lub hauv siab)",
+    "pron": null,
+    "note": null,
+    "section": "Parts of the body"
+   },
+   {
+    "en": "my stomach",
+    "t": "𖬆𖬲 𖬆𖬰𖬞 𖬖𖬲𖬟𖬵(Kuv lub plab)",
+    "pron": null,
+    "note": null,
+    "section": "Parts of the body"
+   },
+   {
+    "en": "my heart",
+    "t": "𖬆𖬲 𖬆𖬰𖬞 𖬎𖬶𖬟𖬵 (kuv lub plawv)",
+    "pron": null,
+    "note": null,
+    "section": "Parts of the body"
+   },
+   {
+    "en": "my lung",
+    "t": "𖬆𖬲 𖬆𖬰𖬞 𖬙𖬲𖬝 (Kuv lub ntsws)",
+    "pron": null,
+    "note": null,
+    "section": "Parts of the body"
+   },
+   {
+    "en": "my throat",
+    "t": "𖬆𖬲 𖬆𖬰𖬞 𖬗𖬰𖬦𖬵 (kuv lub qa)",
+    "pron": null,
+    "note": null,
+    "section": "Parts of the body"
+   },
+   {
+    "en": "0",
+    "t": "𖭐 - 𖬊𖬲𖬢𖬰 (Ntxaiv)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1",
+    "t": "𖭑 - 𖬂𖬲𖬮𖬰 (Ib)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2",
+    "t": "𖭒 - 𖬒𖬰𖬮𖬰 (Ob)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "3",
+    "t": "𖭓 - 𖬈𖬰𖬪𖬵 (Peb)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "4",
+    "t": "𖭔 - 𖬄𖬰𖬟𖬵 (Plaub)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "5",
+    "t": "𖭕 - 𖬂𖬲𖬝𖬰 (Tsib)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "6",
+    "t": "𖭖 - 𖬡 (Rau)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "7",
+    "t": "𖭗 - 𖬗𖬰𖬧𖬰 (Xya)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "8",
+    "t": "𖭘 - 𖬂𖬤 (Yim)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "9",
+    "t": "𖭙 - 𖬐𖬰𖬯 (Cuaj)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10",
+    "t": "𖭑𖭐 - 𖬄 (Kaum)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "11",
+    "t": "𖭑𖭑 - 𖬄 𖬂𖬲𖬮𖬰 (Kaum ib)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "12",
+    "t": "𖭑𖭒 - 𖬄 𖬒𖬰𖬮𖬰 (Kaum ob)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "13",
+    "t": "𖭑𖭓 - 𖬄 𖬈𖬰𖬪𖬵 (Kaum peb)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "14",
+    "t": "𖭑𖭔 - 𖬄 𖬄𖬰𖬟𖬵 (Kaum plaub)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "15",
+    "t": "𖭑𖭕 - 𖬄 𖬂𖬲𖬝𖬰 (Kaum tsib)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "16",
+    "t": "𖭑𖭖 - 𖬄 𖬡 (Kaum rau)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "17",
+    "t": "𖭑𖭗 - 𖬄 𖬗𖬰𖬧𖬰 (Kaum xya)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "18",
+    "t": "𖭑𖭘 - 𖬄 𖬂𖬤 (Kaum yim)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "19",
+    "t": "𖭑𖭙 - 𖬄 𖬐𖬰𖬯 (Kaum cuaj)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "20",
+    "t": "𖭒𖭐 - 𖬁𖬰𖬬 𖬄𖬢 (Nees nkaum)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "21",
+    "t": "𖭒𖭑 - 𖬁𖬰𖬬 𖬄𖬢 𖬂𖬲𖬮𖬰 (Nees nkaum ib)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "22",
+    "t": "𖭒𖭒 - 𖬁𖬰𖬬 𖬄𖬢 𖬒𖬰𖬮𖬰 (Nees nkaum ob)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "23",
+    "t": "𖭒𖭓 - 𖬁𖬰𖬬 𖬄𖬢 𖬈𖬰𖬪𖬵 (Nees nkaum peb)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "24",
+    "t": "𖭒𖭔 - 𖬁𖬰𖬬 𖬄𖬢 𖬄𖬰𖬟𖬵 (Nees nkaum plaub)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "25",
+    "t": "𖭒𖭕 - 𖬁𖬰𖬬 𖬄𖬢 𖬂𖬲𖬝𖬰 (Nees nkaum tsib)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "26",
+    "t": "𖭒𖭖 - 𖬁𖬰𖬬 𖬄𖬢 𖬡 (Nees nkaum rau)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "27",
+    "t": "𖭒𖭗 - 𖬁𖬰𖬬 𖬄𖬢 𖬗𖬰𖬧𖬰 (Nees nkaum xya)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "28",
+    "t": "𖭒𖭘 - 𖬁𖬰𖬬 𖬄𖬢 𖬂𖬤 (Nees nkaum yim)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "29",
+    "t": "𖭒𖭙 - 𖬁𖬰𖬬 𖬄𖬢 𖬐𖬰𖬯 (Nees nkaum cuaj)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "30",
+    "t": "𖭓𖭐 - 𖬈𖬰𖬪𖬵 𖬅𖬲𖬯 (Peb caug)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "40",
+    "t": "𖭔𖭐 - 𖬄𖬰𖬟𖬵 𖬅𖬲𖬯 (Plaub caug)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "50",
+    "t": "𖭕𖭐 - 𖬂𖬲𖬝𖬰 𖬅𖬲𖬯 (Tsib caug)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "60",
+    "t": "𖭖𖭐 - 𖬡 𖬄𖬯 (Rau caum)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "70",
+    "t": "𖭗𖭐 - 𖬗𖬰𖬧𖬰 𖬄𖬯 (Xya caum)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "80",
+    "t": "𖭘𖭐 - 𖬂𖬤 𖬄𖬯 (Yim caum)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "90",
+    "t": "𖭙𖭐 - 𖬐𖬰𖬯 𖬄𖬯 (Cuaj caum)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100",
+    "t": "𖭑𖭐𖭐 - 𖬂𖬲𖬮𖬰 𖬑𖬲𖬪𖬵 (Ib puas)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000",
+    "t": "𖭑,𖭐𖭐𖭐 - 𖬂𖬲𖬮𖬰 𖬔𖬦𖬰 (Ib txhiab)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10,000",
+    "t": "𖭑𖭐,𖭐𖭐𖭐 - Formal: 𖬂𖬲𖬮𖬰 𖬖𖬜 (Ib vam); 𖬄 𖬔𖬦𖬰 (Kaum txhiab)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100,000",
+    "t": "𖭑𖭐𖭐,𖭐𖭐𖭐 - Formal: 𖬂𖬲𖬮𖬰 𖬐𖬶𖬝 (Ib ntsuab); 𖬂𖬲𖬮𖬰 𖬑𖬲𖬪𖬵 𖬔𖬦𖬰 (Ib puas txhiab)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000",
+    "t": "𖭑,𖭐𖭐𖭐,𖭐𖭐𖭐 - Formal: 𖬂𖬲𖬮𖬰 𖬌𖬡 (Ib roob); 𖬂𖬲𖬮𖬰 𖬌𖬡 (Ib roob)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10,000,000",
+    "t": "𖭑𖭐,𖭐𖭐𖭐,𖭐𖭐𖭐 - Formal: 𖬂𖬲𖬮𖬰 𖬙𖬰𖬧𖬵 (Ib tw); 𖬄 𖬌𖬡 (Kaum roob)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100,000,000",
+    "t": "𖭑𖭐𖭐,𖭐𖭐𖭐,𖭐𖭐𖭐 - Formal: 𖬂𖬲𖬮𖬰 𖬀𖬲𖬬 (Ib neev); 𖬂𖬲𖬮𖬰 𖬑𖬲𖬪𖬵 𖬌𖬡 (Ib puas roob)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000,000",
+    "t": "𖭑,𖭐𖭐𖭐,𖭐𖭐𖭐,𖭐𖭐𖭐 - Formal: 𖬂𖬲𖬮𖬰 𖬏𖬧𖬵 (Ib taw); 𖬂𖬲𖬮𖬰 𖬈 (Ib kem)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10,000,000,000",
+    "t": "𖭑𖭐,𖭐𖭐𖭐,𖭐𖭐𖭐,𖭐𖭐𖭐 - Formal: 𖬂𖬲𖬮𖬰 𖬐𖬲𖬡 (Ib ruav); 𖬄 𖬈 (Kaum kem)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100,000,000,000",
+    "t": "𖭑𖭐𖭐,𖭐𖭐𖭐,𖭐𖭐𖭐,𖭐𖭐𖭐 - Formal: 𖬂𖬲𖬮𖬰 𖬈 (Ib kem); 𖬂𖬲𖬮𖬰 𖬑𖬲𖬪𖬵 𖬈 (Ib puas kem)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000,000,000",
+    "t": "𖭑,𖭐𖭐𖭐,𖭐𖭐𖭐,𖭐𖭐𖭐,𖭐𖭐𖭐 - Formal: 𖬂𖬲𖬮𖬰 𖬗𖬧𖬵 (Ib tas); 𖬂𖬲𖬮𖬰 𖬗𖬧𖬵 (Ib tav)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "Football; Soccer",
+    "t": "(?)",
+    "pron": null,
+    "note": null,
+    "section": "Sports"
+   },
+   {
+    "en": "Baseball",
+    "t": "(?)",
+    "pron": null,
+    "note": null,
+    "section": "Sports"
+   },
+   {
+    "en": "Hockey",
+    "t": "(?)",
+    "pron": null,
+    "note": null,
+    "section": "Sports"
+   },
+   {
+    "en": "Tennis",
+    "t": "(?)",
+    "pron": null,
+    "note": null,
+    "section": "Sports"
+   },
+   {
+    "en": "Golf",
+    "t": "(?)",
+    "pron": null,
+    "note": null,
+    "section": "Sports"
+   },
+   {
+    "en": "Swimming",
+    "t": "𖬑𖬮𖬰 𖬐𖬞 𖬈𖬲𖬞𖬰 (ua luam dej)",
+    "pron": null,
+    "note": null,
+    "section": "Sports"
+   },
+   {
+    "en": "Skating",
+    "t": "(?)",
+    "pron": null,
+    "note": null,
+    "section": "Sports"
+   },
+   {
+    "en": "big; bigger; biggest",
+    "t": "𖬒𖬲𖬞; 𖬒𖬲𖬞𖭂; 𖬒𖬲𖬞 𖬀𖬲𖬟 (loj; loj loj; loj heev)",
+    "pron": null,
+    "note": null,
+    "section": "Quantities"
+   },
+   {
+    "en": "small; smaller; smallest",
+    "t": "𖬉𖬰𖬦; 𖬉𖬰𖬦𖭂; 𖬉𖬰𖬦 𖬀𖬲𖬟 (me; me me; me heev)",
+    "pron": null,
+    "note": null,
+    "section": "Quantities"
+   },
+   {
+    "en": "long; longer; longest",
+    "t": "𖬉𖬩𖬵; 𖬉𖬩𖬵𖭂, 𖬉𖬩𖬵 𖬀𖬲𖬟 (ntev; ntev ntev, ntev heev)",
+    "pron": null,
+    "note": null,
+    "section": "Quantities"
+   },
+   {
+    "en": "short; shorter; shortest",
+    "t": "𖬆𖬲𖬞; 𖬆𖬲𖬞𖭂; 𖬆𖬲𖬞 𖬀𖬲𖬟 (luv; luv luv; luv heev)",
+    "pron": null,
+    "note": null,
+    "section": "Quantities"
+   },
+   {
+    "en": "all",
+    "t": "𖬗𖬶𖬧𖬵 𖬓𖬰𖬨𖬰 (tag nrho)",
+    "pron": null,
+    "note": null,
+    "section": "Quantities"
+   },
+   {
+    "en": "many; a lot",
+    "t": "𖬩𖬵𖭂, 𖬩𖬵 𖬖𖬤; 𖬩𖬵𖭂 (ntau ntau, ntau yam; ntau ntau)",
+    "pron": null,
+    "note": null,
+    "section": "Quantities"
+   },
+   {
+    "en": "few; couple",
+    "t": "𖬒𖬰𖬮𖬰 𖬈𖬰𖬪𖬵 (ob peb)",
+    "pron": null,
+    "note": null,
+    "section": "Quantities"
+   },
+   {
+    "en": "none",
+    "t": "𖬃𖬰𖬝𖬰 𖬐𖬰𖬦 (tsis muaj)",
+    "pron": null,
+    "note": null,
+    "section": "Quantities"
+   },
+   {
+    "en": "less",
+    "t": "𖬏𖬲𖬝𖬰 (tsawg)",
+    "pron": null,
+    "note": null,
+    "section": "Quantities"
+   },
+   {
+    "en": "more",
+    "t": "𖬂𖬶𖬢𖬰 (ntxiv)",
+    "pron": null,
+    "note": null,
+    "section": "Quantities"
+   },
+   {
+    "en": "enough",
+    "t": "𖬅𖬰𖬯𖬵 (txaus)",
+    "pron": null,
+    "note": null,
+    "section": "Quantities"
+   },
+   {
+    "en": "How many?",
+    "t": "[𖬐𖬰𖬦] 𖬉𖬲𖬪𖬵 𖬏𖬲𖬝𖬰𖬷 ([Muaj] Pes tsawg?)",
+    "pron": null,
+    "note": null,
+    "section": "Quantities"
+   },
+   {
+    "en": "How many?",
+    "t": "𖬩𖬵 𖬄𖬨𖬵 𖬃𖬞 𖬗𖬲𖬯𖬷/𖬉𖬲𖬪𖬵 𖬏𖬲𖬝𖬰𖬷 (Ntau npaum li cas?/Pes tsawg?)",
+    "pron": null,
+    "note": null,
+    "section": "Quantities"
+   },
+   {
+    "en": "a tall man/woman",
+    "t": "𖬇𖬰𖬧𖬵 𖬂𖬶𖬯𖬵 𖬀𖬰𖬬/𖬒𖬲𖬪𖬵 𖬔𖬰𖬬 𖬔𖬤𖬵 (tus txiv neej/poj niam siab)",
+    "pron": null,
+    "note": null,
+    "section": "Quantities"
+   },
+   {
+    "en": "a thin woman/man",
+    "t": "𖬇𖬰𖬧𖬵 𖬒𖬲𖬪𖬵 𖬔𖬰𖬬/𖬂𖬶𖬯𖬵 𖬀𖬰𖬬 𖬕𖬰𖬮𖬵 (tus poj niam/txiv neej nyias)",
+    "pron": null,
+    "note": null,
+    "section": "Quantities"
+   },
+   {
+    "en": "a fat boy/man",
+    "t": "𖬇𖬰𖬧𖬵 𖬆𖬰𖬧𖬵/𖬂𖬶𖬯𖬵 𖬀𖬰𖬬 𖬓𖬡 (tus tub/txiv neej rog)",
+    "pron": null,
+    "note": null,
+    "section": "Quantities"
+   },
+   {
+    "en": "a short girl/woman",
+    "t": "𖬋𖬰𖬥𖬵/𖬒𖬲𖬪𖬵 𖬔𖬰𖬬 𖬃𖬲𖬦𖬵 𖬄𖬰𖬧𖬵 (Ntxhais/Poj niam qig taub)",
+    "pron": null,
+    "note": null,
+    "section": "Quantities"
+   },
+   {
+    "en": "a high mountain",
+    "t": "𖬆𖬰𖬞 𖬌𖬡 𖬔𖬤𖬵 (lub roob siab)",
+    "pron": null,
+    "note": null,
+    "section": "Quantities"
+   },
+   {
+    "en": "a deep river",
+    "t": "𖬇𖬰𖬧𖬵 𖬈𖬲𖬞𖬰 𖬒𖬰𖬧𖬵 (tus dej tob)",
+    "pron": null,
+    "note": null,
+    "section": "Quantities"
+   },
+   {
+    "en": "Now",
+    "t": "𖬖𖬧𖬵 𖬂𖬤𖬵 𖬓𖬰𖬬 (Tam sim no)",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "After",
+    "t": "𖬒𖬧𖬵 𖬖𖬲𖬦𖬵 (Tom qab)",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "Before",
+    "t": "𖬑𖬮𖬰 𖬈𖬲𖬩𖬵 (Ua ntej)",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "Morning",
+    "t": "𖬎𖬶𖬤𖬵 𖬒𖬶𖬢𖬰 (Sawv ntxov)",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "Afternoon; Noon",
+    "t": "𖬗𖬧𖬵 𖬇𖬤𖬵 (Tav su)",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "Evening",
+    "t": "𖬅𖬰𖬝𖬰 𖬆𖬶𖬩𖬵 (Tsaus ntuj)",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "Night",
+    "t": "𖬓𖬰𖬣𖬵 𖬆𖬶𖬩𖬵 (Hmo ntuj)",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "Midnight",
+    "t": "𖬂𖬲𖬮𖬰 𖬗𖬶𖬧𖬵 𖬓𖬰𖬣𖬵 (Ib tag hmo)",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "1AM",
+    "t": "𖬂𖬲𖬮𖬰 𖬅𖬰𖬟𖬰 𖬎𖬶𖬤𖬵 𖬒𖬶𖬢𖬰 (Ib thaus sawv ntxov)",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "2AM",
+    "t": "𖬒𖬰𖬮𖬰 𖬅𖬰𖬟𖬰 𖬎𖬶𖬤𖬵 𖬒𖬶𖬢𖬰 (Ob thaus sawv ntxov)",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "1PM",
+    "t": "𖬂𖬲𖬮𖬰 𖬅𖬰𖬟𖬰 𖬅𖬰𖬝𖬰 𖬆𖬶𖬩𖬵 (Ib thaus tsaus ntuj)",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "2PM",
+    "t": "𖬒𖬰𖬮𖬰 𖬅𖬰𖬟𖬰 𖬅𖬰𖬝𖬰 𖬆𖬶𖬩𖬵 (Ob thaus tsaus ntuj)",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "Second",
+    "t": "𖬃𖬰𖬧𖬵 𖬊𖬲𖬢𖬰 (Tis ntxaiv)",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "Minute",
+    "t": "𖬕𖬲𖬩𖬵 𖬂𖬶𖬩𖬵 (Ntiag ntiv)",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "Hour",
+    "t": "𖬅𖬰𖬟𖬰 (Thaus)",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "Day",
+    "t": "𖬆𖬰𖬩 (Hnub)",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "Week",
+    "t": "𖬑𖬟𖬵 (Plua)",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "Month",
+    "t": "𖬃𖬥 (Hli)",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "Year",
+    "t": "𖬍𖬧𖬰 (Xyoo)",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "today",
+    "t": "𖬆𖬰𖬩 𖬓𖬰𖬬 (Hnub no)",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "yesterday",
+    "t": "𖬗𖬶𖬬 𖬒𖬰𖬣𖬵 (Nag hmo)",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "tomorrow",
+    "t": "𖬗𖬶𖬧𖬵 𖬃𖬰 (Tag kis)",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "day after tomorrow",
+    "t": "𖬗𖬶𖬬 𖬃𖬰 (Nag kis)",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "[two, three, few, etc.] days ago",
+    "t": "[𖬒𖬰𖬮𖬰, 𖬈𖬰𖬪𖬵,...] 𖬆𖬰𖬩 𖬞𖬵 𖬓𖬲𖬞 ([Ob, peb,...] hnub dhau los)",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "this week",
+    "t": "𖬆𖬰𖬞 𖬑𖬟𖬵 𖬓𖬰𖬬 (Lub plua no)",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "last week",
+    "t": "𖬆𖬰𖬞 𖬑𖬟𖬵 𖬞𖬵 𖬓𖬲𖬞 (Lub plua dhau los)",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "next week",
+    "t": "𖬆𖬰𖬞 𖬑𖬟𖬵 𖬒𖬧𖬵 𖬈𖬲𖬩𖬵 𖬓𖬰𖬬 (Lub plua tom ntej no)",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "(1,2,3,...) day",
+    "t": "(𖬂𖬲𖬮𖬰, 𖬒𖬰𖬮𖬰, 𖬈𖬰𖬪𖬵,...) 𖬆𖬰𖬩 ((ib, ob, peb,...) hnub)",
+    "pron": null,
+    "note": "s",
+    "section": "Days"
+   },
+   {
+    "en": "(1,2,3,...) week",
+    "t": "(𖬂𖬲𖬮𖬰, 𖬒𖬰𖬮𖬰, 𖬈𖬰𖬪𖬵,...) [𖬆𖬰𖬞] 𖬑𖬟𖬵 ((ib, ob, peb,...) [lub] plua)",
+    "pron": null,
+    "note": "s",
+    "section": "Days"
+   },
+   {
+    "en": "(1,2,3,...) year",
+    "t": "(𖬂𖬲𖬮𖬰, 𖬒𖬰𖬮𖬰, 𖬈𖬰𖬪𖬵,...) [𖬆𖬰𖬞] 𖬍𖬰𖬧𖬰 ((ib, ob, peb,...) [lub] xyoo)",
+    "pron": null,
+    "note": "s",
+    "section": "Days"
+   },
+   {
+    "en": "Sunday",
+    "t": "𖬘𖬲𖬥𖬰 𖬆𖬰𖬩 (Zwj hnub)",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Monday",
+    "t": "𖬘𖬲𖬥𖬰 𖬃𖬥 (Zwj hli)",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Tuesday",
+    "t": "𖬘𖬲𖬥𖬰 𖬑𖬶𖬦𖬵 (Zwj quag)",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Wednesday",
+    "t": "𖬘𖬲𖬥𖬰 𖬀𖬰𖬜𖬵 (Zwj feej)",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Thursday",
+    "t": "𖬘𖬲𖬥𖬰 𖬀𖬶𖬧𖬵 (Zwj teeb)",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Friday",
+    "t": "𖬘𖬲𖬥𖬰 𖬐𖬶 (Zwj kuab)",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Saturday",
+    "t": "𖬘𖬲𖬥𖬰 𖬗𖬶𖬯 (Zwj cag)",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "January",
+    "t": "Formal: 𖬀𖬰𖬤 𖬀𖬶𖬯 (Yeej ceeb) (Informal: 𖬂𖬲𖬮𖬰 𖬃𖬥 (Ib hli))",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "February",
+    "t": "Formal: 𖬆𖬰 𖬀𖬶𖬮 (Kub xeeb) (Informal: 𖬒𖬰𖬮𖬰 𖬃𖬥 (Ob hli))",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "March",
+    "t": "Formal: 𖬖𖬰𖬤 𖬔𖬲 (Yaj kiav) (Informal: 𖬈𖬰𖬪𖬵 𖬃𖬥 (Peb hli))",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "April",
+    "t": "Formal: 𖬀 𖬒𖬯 (Keem com) (Informal: 𖬄𖬰𖬟𖬵 𖬃𖬥 (Plaub hli))",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "May",
+    "t": "Formal: 𖬆𖬰 𖬆𖬶𖬬 (Kub nuj) (Informal: 𖬂𖬲𖬝𖬰 𖬃𖬥 (Tsib hli))",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "June",
+    "t": "Formal: 𖬒𖬶𖬧𖬵 𖬔𖬶𖬞 (Tov liaj) (Informal: 𖬡 𖬃𖬥 (Rau hli))",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "July",
+    "t": "Formal: 𖬐𖬰𖬟 𖬀𖬶𖬮 (Huaj xeeb) (Informal: 𖬗𖬰𖬧𖬰 𖬃𖬥 (Xya hli))",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "August",
+    "t": "Formal: 𖬀𖬶𖬯 𖬑𖬯 (Ceeb cua) (Informal: 𖬂𖬤 𖬃𖬥 (Yim hli))",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "September",
+    "t": "Formal: 𖬔𖬝𖬰 𖬆𖬰 𖬀𖬰𖬞 (Tsiab kub leej) (Informal: 𖬐𖬰𖬯 𖬃𖬥 (Cuaj hli))",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "October",
+    "t": "Formal: 𖬀𖬪𖬵 𖬋𖬰𖬪𖬰 (Peem tshais) (Informal: 𖬄 𖬃𖬥 (Kaum hli))",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "November",
+    "t": "Formal: 𖬌𖬲𖬞 𖬀𖬲 𖬀𖬦𖬰 (Looj keev txheem) (Informal: 𖬄 𖬂𖬲𖬮𖬰 𖬃𖬥 (Kaum ib hli))",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "December",
+    "t": "Formal: 𖬑𖬶𖬨𖬵 𖬎𖬯 (Npuag cawb) (Informal: 𖬄 𖬒𖬰𖬮𖬰 𖬃𖬥 (Kaum ob hli))",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "soon",
+    "t": "𖬋𖬤𖬵𖭂 𖬓𖬰𖬬/𖬃𖬰𖬝𖬰 𖬉𖬩𖬵 [𖬓𖬰𖬬] (sai sai no/tsis ntev [no])",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "recently",
+    "t": "𖬃𖬰𖬝𖬰 𖬉𖬩𖬵 𖬓𖬲𖬞 𖬓𖬰𖬬/𖬃𖬰𖬝𖬰 𖬉𖬩𖬵 𖬗𖬲𖬧𖬵 𖬓𖬲𖬞 (tsis ntev los no/tsis ntev tas los)",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "never",
+    "t": "𖬀𖬰𖬤 𖬃𖬰𖬝𖬰/𖬀𖬰𖬤 𖬃𖬰𖬝𖬰 𖬐𖬰𖬦/𖬀𖬰𖬤 𖬃𖬰𖬝𖬰 𖬧𖬵 𖬐𖬰𖬬 (yeej tsis/yeej tsis muaj/yeej tsis tau nuaj)",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "always",
+    "t": "𖬂𖬲𖬮𖬰 𖬘𖬯𖬵 (ib txwm)",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "often",
+    "t": "𖬀𖬜𖬵 𖬩𖬵/𖬩𖬵 𖬅𖬰𖬥𖬰 (feem ntau/ntau zaus)",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "sometimes",
+    "t": "𖬁𖬦𖬵 𖬄𖬥𖬰/𖬈𖬲𖬧𖬵 𖬄𖬟𖬰 (qee zaum/tej thaum)",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "Spring",
+    "t": "𖬊𖬶𖬯 𖬌𖬲𖬫𖬰 𖬍𖬲𖬩𖬵 𖬗𖬥 (caij nplooj ntoos hlav)",
+    "pron": null,
+    "note": null,
+    "section": "Seasons"
+   },
+   {
+    "en": "Summer",
+    "t": "𖬊𖬶𖬯 𖬆𖬶𖬩𖬵 𖬒𖬶𖬤𖬵 (caij ntuj sov)",
+    "pron": null,
+    "note": null,
+    "section": "Seasons"
+   },
+   {
+    "en": "Autumn/Fall",
+    "t": "𖬊𖬶𖬯 𖬌𖬲𖬫𖬰 𖬍𖬰𖬩𖬵 𖬁𖬲𖬥𖬰 (caij nplooj ntoo zeeg)",
+    "pron": null,
+    "note": null,
+    "section": "Seasons"
+   },
+   {
+    "en": "Winter",
+    "t": "𖬊𖬶𖬯 𖬆𖬶𖬩𖬵 𖬓𖬰𖬬 (caij ntuj no)",
+    "pron": null,
+    "note": null,
+    "section": "Seasons"
+   },
+   {
+    "en": "Color",
+    "t": "𖬀𖬰𖬤 𖬆𖬶𖬤 (yeej yuj (generic term))",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Color",
+    "t": "𖬒𖬰 (kob (specifically for textiles))",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Blue",
+    "t": "𖬔𖬲𖬮 (Xiav)",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Dark blue",
+    "t": "𖬔𖬲𖬮 𖬇𖬰𖬞 (Xiav lus)",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Yellow",
+    "t": "𖬖𖬰𖬞𖬰 (Daj)",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Dark yellow",
+    "t": "𖬖𖬰𖬞𖬰 𖬆𖬲𖬢𖬵 (Daj rhuv)",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Green",
+    "t": "𖬐𖬶𖬝 (Ntsuab)",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Dark green",
+    "t": "𖬐𖬶𖬝 𖬔𖬮 (Ntsuab xiab)",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Red",
+    "t": "𖬔𖬞 (Liab)",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Dark red",
+    "t": "𖬔𖬞 𖬍𖬶𖬟𖬵 (Liab ploog)",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Brown",
+    "t": "𖬗𖬮𖬰 (Av)",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Black",
+    "t": "𖬆𖬰𖬞𖬰 (Dub)",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Dark black",
+    "t": "𖬆𖬰𖬞𖬰 𖬔𖬤𖬰 (Dub nciab)",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Orange",
+    "t": "𖬖𖬰𖬪𖬵 𖬄𖬰𖬧𖬵 (Paj taub)",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "White",
+    "t": "𖬎𖬞𖬰 (Dawb)",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Really white",
+    "t": "𖬎𖬞𖬰 𖬅𖬲𖬪𖬵 (Dawb paug)",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Purple",
+    "t": "𖬗𖬰𖬯𖬰 (Ntsha)",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Dark purple",
+    "t": "𖬖𖬰𖬪𖬵 𖬀𖬰𖬤 𖬗𖬰𖬯𖬰 (Paj yeej ntsha)",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Grey",
+    "t": "𖬓𖬰𖬦𖬰 (Txho)",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Dark gray",
+    "t": "𖬓𖬰𖬦𖬰 𖬄𖬲𖬪𖬰 (Txho tshauv)",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Pink",
+    "t": "𖬖𖬰𖬪𖬵 𖬀𖬶𖬤 (Paj yeeb)",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Gold",
+    "t": "𖬆𖬰 (Kub)",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Silver",
+    "t": "𖬔𖬶𖬮𖬵 (Nyiaj)",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "How much is a ticket to _____?",
+    "t": "𖬂𖬲𖬮𖬰 𖬊𖬞𖬰 𖬂𖬲𖬪𖬵 𖬇𖬰𖬦 𖬡 _____ 𖬓𖬤 𖬉𖬲𖬪𖬵...𖬷 (Ib daim pib mus rau _____ yog pes...?)",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "One ticket to _____, please.",
+    "t": "𖬒𖬶𖬟𖬰 𖬂𖬲𖬮𖬰 𖬊𖬞𖬰 𖬂𖬲𖬪𖬵 𖬇𖬰𖬦 𖬡 _____. (Thov ib daim pib mus rau _____.)",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where does this train/bus go?",
+    "t": "𖬆𖬰𖬞 𖬈𖬰𖬪𖬰 𖬔𖬲𖬯 𖬥/𖬈𖬰𖬪𖬰 𖬗𖬨𖬵 𖬓𖬰𖬬 𖬇𖬰𖬦 𖬒𖬶𖬣 𖬙𖬶𖬧𖬵𖬷 (Lub tsheb ciav hlau/tsheb npav no mus qhov twg?)",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where is this train/bus heading to _____?",
+    "t": "𖬆𖬰𖬞 𖬈𖬰𖬪𖬰 𖬔𖬲𖬯 𖬥/𖬈𖬰𖬪𖬰 𖬗𖬨𖬵 𖬇𖬰𖬦 𖬡 _____ 𖬒𖬶𖬣 𖬙𖬶𖬧𖬵𖬷 (Lub tsheb ciav hlau/tsheb npav mus rau _____ qhov twg?)",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Does this train/bus stop in _____?",
+    "t": "𖬆𖬰𖬞 𖬈𖬰𖬪𖬰 𖬔𖬲𖬯 𖬥/𖬈𖬰𖬪𖬰 𖬗𖬨𖬵 𖬑𖬲𖬪𖬵 𖬇𖬰𖬦 𖬉𖬲𖬜𖬰 𖬡 _____𖬷 (Lub tsheb ciav hlau/tsheb npav puas mus nres rau _____?)",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "When does the train/bus for _____ leave?",
+    "t": "𖬆𖬰𖬞 𖬈𖬰𖬪𖬰 𖬔𖬲𖬯 𖬥/𖬈𖬰𖬪𖬰 𖬗𖬨𖬵 𖬇𖬰𖬦 𖬡 _____ 𖬄𖬟𖬰 𖬙𖬶𖬧𖬵𖬷 (Lub tsheb ciav hlau/tsheb npav mus rau _____ thaum twg?)",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "When will this train/bus arrive in _____?",
+    "t": "𖬄𖬟𖬰 𖬙𖬶𖬧𖬵 𖬆𖬰𖬞 𖬈𖬰𖬪𖬰 𖬔𖬲𖬯 𖬥/𖬈𖬰𖬪𖬰 𖬗𖬨𖬵 𖬐𖬲𖬤 𖬇𖬰𖬦 𖬓𖬯𖬵 𖬡 _____𖬷 (Thaum twg lub tsheb ciav hlau/tsheb npav yuav mus txog rau _____?)",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "How do I get to _____?",
+    "t": "𖬆𖬲 𖬐𖬲𖬤 𖬇𖬰𖬦 𖬡 _____ 𖬃𖬞 𖬗𖬲𖬯𖬷 (Kuv yuav mus rau _____ li cas?)",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the train station?",
+    "t": "...𖬏𖬧 𖬉𖬲𖬜𖬰 𖬈𖬰𖬪𖬰 𖬔𖬲𖬯 𖬥𖬷 (...chaw nres tsheb ciav hlau?)",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the bus station?",
+    "t": "...𖬏𖬧 𖬉𖬲𖬜𖬰 𖬈𖬰𖬪𖬰 𖬗𖬨𖬵𖬷 (...chaw nres tsheb npav?)",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the airport?",
+    "t": "...𖬏𖬧 𖬉𖬲𖬜𖬰 𖬗𖬞𖬰 𖬥𖬷 (...chaw nres dav hlau?)",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...downtown?",
+    "t": "...𖬄𖬲𖬟 𖬎𖬶𖬟𖬵 𖬍𖬶𖬜𖬰𖬷/...𖬎𖬶𖬟𖬵 𖬓𖬲𖬥𖬰𖬷 (...hauv plawv nroog?/...plawv zos?)",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the youth hostel?",
+    "t": "...𖬆𖬰𖬧𖬵 𖬋𖬰𖬥𖬵 𖬑𖬲𖬥 𖬏𖬧 𖬓𖬰𖬤𖬵𖬷 (...tub ntxhais hluas chaw so?)",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the _____ hotel?",
+    "t": "...𖬆𖬰𖬞 𖬉𖬝𖬰 𖬓𖬰𖬤𖬵 _____𖬷 (...lub tsev so _____?)",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the American/Canadian/Australian/British consulate?",
+    "t": "(?)",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Where are there a lot of...",
+    "t": "𖬒𖬶𖬣 𖬙𖬶𖬧𖬵 𖬐𖬰𖬦 𖬩𖬵 𖬒𖬶𖬡... (Qhov twg muaj ntau rov...)",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...hotels?",
+    "t": "...𖬒𖬶𖬯 𖬉𖬝𖬰 𖬓𖬰𖬤𖬵𖬷 (...cov tsev so?)",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...restaurants?",
+    "t": "...𖬒𖬶𖬯 𖬉𖬝𖬰 𖬒𖬲𖬬 𖬒𖬶𖬦𖬷 (...cov tsev noj mov?)",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...bars?",
+    "t": "(?)",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...sites to see?",
+    "t": "...𖬒𖬶𖬣 𖬏𖬧 𖬊𖬰𖬤𖬵𖬷 (...qhov chaw saib?)",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Can you show me on the map?",
+    "t": "(?)",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Street",
+    "t": "𖬒𖬲𖬯𖬵 𖬉 (Txoj kev)",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Right",
+    "t": "𖬖𖬲𖬤𖬵 𖬂𖬮 (Sab xim)",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Left",
+    "t": "𖬖𖬲𖬤𖬵 𖬅𖬲𖬞 (Sab laug)",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Straight",
+    "t": "𖬖𖬰𖬤𖬰 𖬊𖬜𖬰 (Ncaj nraim)",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "North",
+    "t": "Formal: 𖬈𖬪𖬵 𖬖𖬲𖬜𖬵 (Pem fab); (Informal: 𖬖𖬲𖬤𖬵 𖬄𖬦𖬵 𖬈𖬰𖬧𖬵 (Sab qaum teb))",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "South",
+    "t": "Formal: 𖬂𖬲𖬮 𖬖𖬲𖬜𖬵 (Xib fab); (Informal: 𖬖𖬲𖬤𖬵 𖬖𖬲𖬦𖬵 𖬈𖬰𖬧𖬵 (Sab qab teb))",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "East",
+    "t": "Formal: 𖬖𖬰𖬞 𖬖𖬲𖬜𖬵 (Laj fab); (Informal: 𖬖𖬲𖬤𖬵 𖬆𖬰𖬩 𖬐𖬰𖬧𖬵 (Sab hnub tuaj))",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "West",
+    "t": "Formal: 𖬌𖬧𖬵 𖬖𖬲𖬜𖬵 (toob fab); (Informal: 𖬖𖬲𖬤𖬵 𖬆𖬰𖬩 𖬌𖬪𖬵 (Sab hnub poob))",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Northwest",
+    "t": "Formal: 𖬈𖬪𖬵 𖬌𖬧𖬵 𖬖𖬲𖬜𖬵 (Pem toob fab); (Informal: 𖬖𖬲𖬤𖬵 𖬄𖬦𖬵 𖬈𖬰𖬧𖬵 𖬆𖬰𖬩 𖬌𖬪𖬵 (Sab qaum teb hnub poob))",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Northeast",
+    "t": "Formal: 𖬈𖬪𖬵 𖬖𖬰𖬞 𖬖𖬲𖬜𖬵 (Pem laj fab); (Informal: 𖬖𖬲𖬤𖬵 𖬄𖬦𖬵 𖬈𖬰𖬧𖬵 𖬆𖬰𖬩 𖬐𖬰𖬧𖬵 (Sab qaum teb hnub tuaj))",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Southwest",
+    "t": "Formal: 𖬂𖬲𖬮 𖬌𖬧𖬵 𖬖𖬲𖬜𖬵 (Xib toob fab); (Informal: 𖬖𖬲𖬤𖬵 𖬖𖬲𖬦𖬵 𖬈𖬰𖬧𖬵 𖬆𖬰𖬩 𖬌𖬪𖬵 (Sab qab teb hnub poob))",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Southeast",
+    "t": "Formal: 𖬂𖬲𖬮 𖬖𖬰𖬞 𖬖𖬲𖬜𖬵 (Xib laj fab); (Informal: 𖬖𖬲𖬤𖬵 𖬖𖬲𖬦𖬵 𖬈𖬰𖬧𖬵 𖬆𖬰𖬩 𖬐𖬰𖬧𖬵 (Sab qab teb hnub tuaj))",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "There/Over there",
+    "t": "[𖬒𖬰𖬮𖬵] 𖬒𖬱/[𖬒𖬰𖬮𖬵] 𖬂𖬱 ([Nyob] tod/[Nyob] tid)",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Here/Over here",
+    "t": "[𖬒𖬰𖬮𖬵] 𖬎𖬱𖬩𖬵 ([Nyob] ntawd)",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Up there",
+    "t": "[𖬒𖬰𖬮𖬵] 𖬄𖬱𖬤𖬵 ([Nyob] saud)",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Down there",
+    "t": "[𖬒𖬰𖬮𖬵] 𖬄𖬲𖬟 ([Nyob] Hauv)",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "uphill",
+    "t": "𖬉𖬰𖬤𖬰 𖬒𖬲𖬧𖬵 (nce toj)",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "downhill",
+    "t": "𖬉𖬲𖬬𖬰 𖬗𖬟 (nqes hav)",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "The weather is hot/very hot.",
+    "t": "𖬐𖬶𖬟 𖬑𖬯 𖬆𖬰/𖬆𖬰 𖬀𖬲𖬟. (Huab cua kub/kub heev.)",
+    "pron": null,
+    "note": null,
+    "section": "Weather"
+   },
+   {
+    "en": "The weather is cold/very cold.",
+    "t": "𖬐𖬶𖬟 𖬑𖬯 𖬕𖬰𖬯𖬵/𖬕𖬰𖬯𖬵 𖬀𖬲𖬟. (Huab cua txias/txias heev.)",
+    "pron": null,
+    "note": null,
+    "section": "Weather"
+   },
+   {
+    "en": "The sun is shining.",
+    "t": "𖬆𖬰𖬞 𖬆𖬰𖬩 𖬃𖬯 𖬗𖬰𖬝 𖬔𖬮𖬰. (Lub hnub ci ntsa iab.)",
+    "pron": null,
+    "note": null,
+    "section": "Weather"
+   },
+   {
+    "en": "Is it going to snow?",
+    "t": "𖬑𖬲𖬪𖬵 𖬐𖬲𖬤 𖬓𖬲𖬞 𖬅𖬰𖬞𖬰𖬷 (Puas yuav los daus?)",
+    "pron": null,
+    "note": null,
+    "section": "Weather"
+   },
+   {
+    "en": "Is it going to rain?",
+    "t": "𖬑𖬲𖬪𖬵 𖬐𖬲𖬤 𖬓𖬲𖬞 𖬗𖬶𖬬𖬷 (Puas yuav los nag?)",
+    "pron": null,
+    "note": null,
+    "section": "Weather"
+   },
+   {
+    "en": "Will there be a thunderstorm?",
+    "t": "𖬑𖬲𖬪𖬵 𖬐𖬲𖬤 𖬐𖬰𖬦 𖬑𖬯 𖬖𖬰𖬞𖬰 𖬑𖬯 𖬆𖬰𖬞𖬰𖬷 (Puas yuav muaj cua daj cua dub?)",
+    "pron": null,
+    "note": null,
+    "section": "Weather"
+   },
+   {
+    "en": "It's foggy today.",
+    "t": "𖬆𖬰𖬩 𖬓𖬰𖬬 𖬓𖬲𖬪𖬵 𖬐𖬶𖬟. (Hnub no pos huab.)",
+    "pron": null,
+    "note": null,
+    "section": "Weather"
+   },
+   {
+    "en": "Next week is going to be windy.",
+    "t": "𖬆𖬰𖬞 𖬑𖬟𖬵 𖬒𖬧𖬵 𖬈𖬲𖬩𖬵 𖬐𖬲𖬤 𖬐𖬰𖬦 𖬑𖬯 𖬒𖬰𖬥. (Lub plua tom ntej yuav muaj cua hlob.)",
+    "pron": null,
+    "note": null,
+    "section": "Weather"
+   },
+   {
+    "en": "a cat",
+    "t": "𖬇𖬰𖬧𖬵 𖬂𖬶𖬦 (tus miv)",
+    "pron": null,
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "a dog",
+    "t": "𖬇𖬰𖬧𖬵 𖬉𖬞𖬰 (tus dev)",
+    "pron": null,
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "a rat; a mouse",
+    "t": "𖬇𖬰𖬧𖬵 𖬗𖬲𖬬 (tus nas)",
+    "pron": null,
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "a horse",
+    "t": "𖬇𖬰𖬧𖬵 𖬁𖬰𖬬 (tus nees)",
+    "pron": null,
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "a cow",
+    "t": "𖬇𖬰𖬧𖬵 𖬆𖬶𖬬 (tus nyuj)",
+    "pron": null,
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "a sheep",
+    "t": "𖬇𖬰𖬧𖬵 𖬖𖬰𖬤 (tus yaj)",
+    "pron": null,
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "a goat",
+    "t": "𖬇𖬰𖬧𖬵 𖬃𖬰𖬪𖬰 (tus tshis)",
+    "pron": null,
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "a lion; a tiger",
+    "t": "𖬇𖬰𖬧𖬵 𖬒𖬶𖬝𖬰 𖬐𖬲𖬯𖬰; 𖬇𖬰𖬧𖬵 𖬒𖬶𖬝𖬰 𖬊𖬶𖬯𖬵 (tus tsov ntxhuav; tus tsov txaij)",
+    "pron": null,
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "a monkey",
+    "t": "𖬇𖬰𖬧𖬵 𖬔𖬞 (tus liab)",
+    "pron": null,
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "a rabbit",
+    "t": "𖬇𖬰𖬧𖬵 𖬐𖬲𖬞 (tus luav)",
+    "pron": null,
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "a dragon",
+    "t": "𖬇𖬰𖬧𖬵 𖬖𖬰𖬥𖬰 (tus zaj)",
+    "pron": null,
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "a snake",
+    "t": "𖬇𖬰𖬧𖬵 𖬖𖬲𖬬 (tus nab)",
+    "pron": null,
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "a rooster; a chicken",
+    "t": "𖬇𖬰𖬧𖬵 𖬞 𖬊𖬰𖬦𖬵; 𖬇𖬰𖬧𖬵 (𖬒𖬲𖬪𖬵) 𖬊𖬰𖬦𖬵 (tus lau qaib; tus (poj) qaib)",
+    "pron": null,
+    "note": "hen",
+    "section": "Animals"
+   },
+   {
+    "en": "a pig",
+    "t": "𖬇𖬰𖬧𖬵 𖬑𖬨𖬵 (tus npua)",
+    "pron": null,
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "Where do you want to go?",
+    "t": "𖬒𖬲 𖬗𖬮 𖬇𖬰𖬦 𖬒𖬶𖬣 𖬙𖬶𖬧𖬵𖬷 (Koj xav mus qhov twg?)",
+    "pron": null,
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Taxi!",
+    "t": "(?)",
+    "pron": null,
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me to _____, please.",
+    "t": "𖬒𖬶𖬟𖬰, 𖬒𖬲𖬯 𖬆𖬲 𖬇𖬰𖬦 rau_____. (Thov, coj kuv mus rau_____.)",
+    "pron": null,
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "How much does it cost to get to _____?",
+    "t": "𖬇𖬰𖬦 𖬡 _____ 𖬅𖬲𖬡 𖬃𖬬𖬰 𖬄𖬨𖬵 𖬃𖬞 𖬗𖬲𖬯𖬷 (Mus rau _____ raug nqi npaum li cas?)",
+    "pron": null,
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me there, please.",
+    "t": "𖬒𖬶𖬟𖬰, 𖬒𖬲𖬯 𖬆𖬲 𖬇𖬰𖬦 𖬡 𖬒𖬱𖬧𖬵. (Thov, coj kuv mus rau tod.)",
+    "pron": null,
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "How much is for a [one, two, etc.] bedroom?",
+    "t": "[𖬂𖬲𖬮𖬰, 𖬒𖬰𖬮𖬰,...] 𖬗𖬧 𖬙𖬰𖬪𖬵 𖬓𖬤 𖬉𖬲𖬪𖬵 𖬏𖬲𖬝𖬰𖬷 ([Ib, Ob,...] chav pw yog pes tsawg?)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Is lunch free?",
+    "t": "𖬒𖬲𖬬 𖬇𖬤𖬵 𖬑𖬲𖬪𖬵 𖬓𖬤 𖬆𖬰𖬪𖬵 𖬎𖬞𖬰𖬷 (Noj su puas yog pub dawb?)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Is breakfast free?",
+    "t": "𖬒𖬲𖬬 𖬋𖬰𖬪𖬰 𖬑𖬲𖬪𖬵 𖬓𖬤 𖬆𖬰𖬪𖬵 𖬎𖬞𖬰𖬷 (Noj tshais puas yog pub dawb?)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have any rooms available?",
+    "t": "𖬒𖬲 𖬑𖬲𖬪𖬵 𖬐𖬰𖬦 𖬗𖬧 𖬙𖬰𖬪𖬵 𖬂𖬶𖬢𖬰 𖬎𖬰𖬞𖬷 (Koj puas muaj chav pw ntxiv lawm?)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "How much is a room for [one, two, three, four,...] people?",
+    "t": "𖬂𖬲𖬮𖬰 𖬗𖬧 𖬡 [𖬒𖬰𖬮𖬰, 𖬒𖬰𖬮𖬰, 𖬈𖬰𖬪𖬵, 𖬄𖬰𖬟𖬵,...] 𖬇𖬰𖬧𖬵 𖬁𖬲𖬬 𖬓𖬤 𖬃𖬞 𖬗𖬲𖬯𖬷 (Ib chav rau [ob, ob, peb, plaub,...] tus neeg yog li cas?)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Does the room come with...",
+    "t": "𖬆𖬰𖬞 𖬗𖬧 𖬙𖬰𖬪𖬵 𖬑𖬲𖬪𖬵 𖬐𖬰𖬦... (Lub chav pw puas muaj...)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bedsheets?",
+    "t": "...𖬒𖬶𖬯 𖬄𖬰𖬩𖬵 𖬑𖬪𖬵 𖬖𖬰𖬯𖬵𖬷 (...cov ntaub pua txaj?)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a bathroom?",
+    "t": "...[𖬂𖬲𖬮𖬰] 𖬗𖬧 𖬈𖬲𖬞𖬰𖬷 (...[ib] chav dej?)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a telephone?",
+    "t": "...[𖬆𖬰𖬞] 𖬒𖬶𖬮 𖬌𖬲𖬧𖬵𖬷 (...[lub] xov tooj?)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a TV?",
+    "t": "...𖬆𖬰𖬞 TV𖬷 (...lub TV?)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "May I see the room first?",
+    "t": "𖬒𖬲 𖬑𖬲𖬪𖬵 𖬖 𖬆𖬲 𖬊𖬰𖬤𖬵 𖬆𖬰𖬞 𖬗𖬧 𖬙𖬰𖬪𖬵 𖬑𖬮𖬰 𖬈𖬲𖬩𖬵𖬷 (Koj puas kam kuv saib lub chav pw ua ntej?)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have anything quieter?",
+    "t": "𖬒𖬲 𖬑𖬲𖬪𖬵 𖬐𖬰𖬦 𖬖𖬲𖬞𖬰 𖬃𖬝𖬰 𖬑𖬮𖬰 𖬔𖬮𖬰 𖬄𖬮𖬵 𖬕𖬲𖬝 𖬓𖬰𖬧𖬵𖬷 (Koj puas muaj dab tsi ua iab nyaum ntsiag to?)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bigger?",
+    "t": "...𖬒𖬲𖬞 𖬑𖬞𖬰𖬷 (...loj dua?)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cleaner?",
+    "t": "...𖬆𖬲𖬟 𖬑𖬞𖬰𖬷 (...huv dua?)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cheaper?",
+    "t": "...𖬀𖬰𖬝𖬵 𖬃𖬲𖬤 𖬑𖬞𖬰𖬷 (...pheej yig dua?)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "𖬑𖬮𖬰 𖬃𖬞, 𖬆𖬲 𖬐𖬲𖬤 𖬗𖬧 𖬙𖬰𖬪𖬵 𖬒𖬶𖬬. (Ua li, kuv yuav chav pw nov.)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I will stay for _____ night(s).",
+    "t": "𖬆𖬲 𖬐𖬲𖬤/𖬖𖬦 𖬒𖬰𖬮𖬵 𖬡 _____ 𖬓𖬰𖬣𖬵. (Kuv yuav/mam nyob rau _____ hmo.)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you suggest another hotel?",
+    "t": "𖬒𖬲 𖬑𖬲𖬪𖬵 𖬖 𖬕𖬣 𖬘𖬞 𖬆𖬰𖬞 𖬉𖬝𖬰 𖬓𖬰𖬤𖬵 𖬡 𖬆𖬲𖬷 (Koj puas kam qhia lwm lub tsev so rau kuv?)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have a safe?",
+    "t": "(?)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...lockers?",
+    "t": "(?)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Is breakfast/supper included?",
+    "t": "𖬑𖬲𖬪𖬵 𖬐𖬰𖬦 𖬑𖬲𖬟𖬵 𖬋𖬰𖬪𖬰/𖬓𖬰𖬣𖬵 𖬓𖬜𖬰𖬷 (Puas muaj pluas tshais/hmo nrog?)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "What time is breakfast/supper?",
+    "t": "𖬆𖬰𖬞 𖬂𖬰𖬤𖬵 𖬎𖬰𖬟 𖬒𖬲𖬬 𖬋𖬰𖬪𖬰/𖬒𖬲𖬬 𖬓𖬰𖬣𖬵 𖬓𖬤 𖬄𖬟𖬰 𖬙𖬶𖬧𖬵𖬷 (Lub sij hawm noj tshais/noj hmo yog thaum twg?)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Please clean my room.",
+    "t": "𖬒𖬶𖬟𖬰 𖬇𖬧𖬵 𖬆𖬲 𖬗𖬧𖬷 (Thov tu kuv chav?)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you wake me at _____?",
+    "t": "𖬒𖬲 𖬑𖬲𖬪𖬵 𖬖 𖬗𖬰𖬝𖬰 𖬆𖬲 𖬄𖬟𖬰 _____𖬷 (Koj puas kam tsa kuv thaum _____?)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I want to check out.",
+    "t": "(?)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "bed",
+    "t": "𖬖𖬰𖬯𖬵 (txaj)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "sheets",
+    "t": "𖬄𖬰𖬩𖬵 𖬑𖬪𖬵 (ntaub pua)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "pillow",
+    "t": "𖬄𖬰𖬧𖬵 𖬍𖬰𖬤𖬰 (taub ncoo)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "blanket",
+    "t": "𖬖𖬪𖬵 (pam)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "towel",
+    "t": "[𖬒𖬲𖬯𖬵] 𖬐𖬝𖬵 ([txoj] phuam)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "tap",
+    "t": "𖬋𖬰 𖬈𖬲𖬞𖬰 (kais dej)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "shower",
+    "t": "𖬗𖬰𖬞𖬰 𖬈𖬲𖬞𖬰 (da dej)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "bath",
+    "t": "𖬆𖬰𖬞 𖬖𖬲𖬞𖬰 𖬈𖬲𖬞𖬰 (lub dab dej)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "bathroom",
+    "t": "𖬗𖬧 𖬈𖬲𖬞𖬰 (chav dej)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "toilet",
+    "t": "(?)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "toilet paper",
+    "t": "𖬄𖬰𖬩𖬵 𖬓𖬰𖬤𖬵 𖬐𖬲𖬦𖬵 (ntaub so quav)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "hot water",
+    "t": "𖬈𖬲𖬞𖬰 𖬆𖬰 (dej kub)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "bathroom sink",
+    "t": "(?)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "light bulb",
+    "t": "𖬒𖬶𖬣 𖬑𖬶𖬦 𖬀𖬲𖬧𖬵 (qhov muag teev)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "electricity",
+    "t": "𖬐𖬲𖬥 𖬏𖬰𖬧𖬵 𖬒𖬰𖬮 (hluav taws xob)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "What's the price?",
+    "t": "𖬇𖬰𖬧𖬵 𖬃𖬬𖬰 𖬓𖬤 𖬃𖬞 𖬗𖬲𖬯𖬷 (Tus nqi yog li cas?)",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "That's too expensive!",
+    "t": "𖬂 𖬑𖬮𖬰 𖬐𖬰𖬞𖬸 (Kim ua luaj!)",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "It looks too cheap",
+    "t": "[𖬙𖬲𖬬] 𖬀𖬰𖬝𖬵 𖬃𖬲𖬤 𖬇𖬰𖬮𖬰 𖬐𖬰𖬞 ([Nws] Pheej yig ua luaj)",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept American/Australian/Canadian dollars?",
+    "t": "𖬒𖬲 𖬑𖬲𖬪𖬵 𖬖 𖬋𖬰𖬯𖬵 𖬔𖬶𖬮𖬵 𖬗𖬲𖬮𖬰 𖬉𖬲𖬦 𖬗𖬲/Australia/Canadian𖬷 (Koj puas kam txais nyiaj As mes kas/Australia/Canadian?)",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept British pounds?",
+    "t": "𖬒𖬲 𖬑𖬲𖬪𖬵 𖬋𖬰𖬯𖬵 𖬔𖬶𖬮𖬵 𖬗𖬮𖬰 𖬂𖬶𖬷 (Koj puas txais nyiaj Av kiv?)",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept credit cards?",
+    "t": "𖬒𖬲 𖬑𖬲𖬪𖬵 𖬋𖬰𖬯𖬵 credit cards𖬷 (Koj puas txais credit cards?)",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change money for me?",
+    "t": "𖬒𖬲 𖬑𖬲𖬪𖬵 𖬖 𖬍𖬥 𖬔𖬶𖬮𖬵 𖬡 𖬆𖬲𖬷 (Koj puas kam hloov nyiaj rau kuv?)",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get money changed?",
+    "t": "𖬆𖬲 𖬐𖬲𖬤 𖬍𖬥 𖬔𖬶𖬮𖬵 𖬒𖬶𖬣 𖬙𖬶𖬧𖬵𖬷 (Kuv yuav hloov nyiaj qhov twg?)",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change a traveler's check for me?",
+    "t": "𖬒𖬲 𖬑𖬲𖬪𖬵 𖬖 𖬍𖬥 𖬊𖬞𖬰 𖬉𖬪𖬰 𖬔𖬶𖬮𖬵 𖬡 𖬆𖬲𖬷 (Koj puas kam hloov daim tshev nyiaj rau kuv?)",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get a traveler's check changed?",
+    "t": "𖬆𖬲 𖬐𖬲𖬤 𖬍𖬥 𖬊𖬞𖬰 𖬔𖬶𖬮𖬵 𖬉𖬪𖬰 𖬒𖬶𖬣 𖬙𖬶𖬧𖬵𖬷 (Kuv yuav hloov daim nyiaj tshev qhov twg?)",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "What is the exchange rate?",
+    "t": "𖬇𖬰𖬧𖬵 𖬃𖬬𖬰 𖬍𖬥/𖬄𖬲𖬪𖬵 𖬔𖬶𖬮𖬵 𖬓𖬤 𖬖𖬲𖬞𖬰 𖬃𖬝𖬰𖬷 (Tus nqi hloov/pauv nyiaj yog dab tsi?)",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where is an automatic teller machine (ATM)?",
+    "t": "𖬆𖬰𖬞 𖬐𖬶𖬪𖬰 𖬍𖬥/𖬄𖬲𖬪𖬵 𖬔𖬶𖬮𖬵 (ATM) 𖬒𖬰𖬮𖬵 𖬒𖬶𖬣 𖬙𖬶𖬧𖬵𖬷 (Lub tshuab hloov/pauv nyiaj (ATM) nyob qhov twg?)",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Fruits",
+    "t": "𖬂𖬶𖬯𖬵 𖬖𖬲𖬣𖬵 𖬂𖬶𖬯𖬵 𖬍𖬩𖬵 (Txiv hmab txiv ntoo)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Vegetables",
+    "t": "𖬄𖬰𖬥𖬰 (Zaub)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Apple",
+    "t": "(?)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Breakfast",
+    "t": "𖬒𖬲𖬬 𖬋𖬰𖬪𖬰 (Noj tshais)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Lunch",
+    "t": "𖬒𖬲𖬬 𖬇𖬤𖬵 (Noj su)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Dinner",
+    "t": "𖬒𖬲𖬬 𖬓𖬰𖬣𖬵 (Noj hmo)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Chicken",
+    "t": "𖬊𖬰𖬦𖬵 (Qaib)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Beef",
+    "t": "𖬊𖬶𖬬𖬰 𖬆𖬶𖬮𖬵 (Nqaij nyuj)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Meat",
+    "t": "𖬊𖬶𖬬𖬰 (Nqaij)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Fish",
+    "t": "𖬉𖬲𖬝 (Ntses)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Cheese",
+    "t": "(?)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Egg",
+    "t": "𖬉𖬰𖬦𖬵 (Qe)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Salad",
+    "t": "(?)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Bread",
+    "t": "(?)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Rice",
+    "t": "𖬒𖬶𖬦 (cooked rice; food)/𖬆𖬲𖬦𖬰 (uncooked rice) (mov (cooked rice; food)/txhuv (uncooked rice))",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Noodles",
+    "t": "𖬂𖬰𖬦 (Mij)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "[Very] delicious",
+    "t": "𖬖𖬲𖬦𖬵 [𖬀𖬲𖬟] (Qab [heev])",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Meal",
+    "t": "𖬑𖬲𖬟𖬵 𖬒𖬶𖬦 (Pluas mov)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "A table for [one, two, three,...] people, please.",
+    "t": "𖬒𖬶𖬟𖬰, 𖬂𖬲𖬮𖬰 𖬆𖬰𖬞 𖬌𖬲𖬡 𖬡 [𖬂𖬲𖬮𖬰, 𖬒𖬰𖬮𖬰, 𖬈𖬰𖬪𖬵,...] 𖬇𖬰𖬧𖬵 𖬁𖬲𖬬. (Thov, Ib lub rooj rau [ib, ob, peb,...] tus neeg.)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look at the menu, please?",
+    "t": "𖬆𖬲 𖬒𖬶𖬟𖬰 𖬊𖬰𖬤𖬵 𖬒𖬶𖬯 𖬎𖬶𖬩𖬵 𖬕𖬣 𖬄𖬰𖬥𖬰 𖬒𖬶𖬦 𖬑𖬲𖬪𖬵 𖬅𖬰𖬧𖬵𖬷 (Kuv thov saib cov ntawv qhia zaub mov puas taus?)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look in the kitchen?",
+    "t": "𖬆𖬲 𖬇𖬰𖬦 𖬊𖬰𖬤𖬵 𖬄𖬲𖬟 𖬗𖬧 𖬑𖬮𖬰 𖬒𖬲𖬬 𖬑𖬲𖬪𖬵 𖬧𖬵𖬷 (Kuv mus saib hauv chav ua noj puas tau?)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a house specialty?",
+    "t": "𖬑𖬲𖬪𖬵 𖬐𖬰𖬦 𖬄𖬰𖬥𖬰 𖬒𖬶𖬦 𖬑𖬮𖬰 𖬘𖬲𖬪𖬰 𖬀𖬶𖬮𖬷 (Puas muaj zaub mov ua tshwj xeeb?)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a local specialty?",
+    "t": "𖬑𖬲𖬪𖬵 𖬐𖬰𖬦 𖬄𖬰𖬥𖬰 𖬒𖬶𖬦 𖬄𖬲𖬟 𖬓𖬲𖬥𖬰 𖬑𖬮𖬰 𖬘𖬲𖬪𖬰 𖬀𖬶𖬮𖬷 (Puas muaj zaub mov hauv zos ua tshwj xeeb?)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I'm a vegetarian.",
+    "t": "𖬆𖬲 𖬓𖬤 𖬂𖬲𖬮𖬰 𖬇𖬲𖬧𖬵 𖬁𖬲𖬬 𖬒𖬲𖬬 𖬃𖬰𖬝𖬰 𖬧𖬵 𖬊𖬶𖬬𖬰. (Kuv yog ib tug neeg noj tsis tau nqaij.)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat pork.",
+    "t": "𖬆𖬲 𖬃𖬰𖬝𖬰 𖬒𖬲𖬬 𖬊𖬶𖬬𖬰 𖬑𖬲𖬨𖬵. (Kuv tsis noj nqaij npuas.)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat beef.",
+    "t": "𖬆𖬲 𖬃𖬰𖬝𖬰 𖬒𖬲𖬬 𖬊𖬶𖬬𖬰 𖬆𖬶𖬮𖬵. (Kuv tsis noj nqaij nyuj.)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can you make it \"lite\", please?",
+    "t": "(?)",
+    "pron": null,
+    "note": "less oil/butter/lard",
+    "section": "Eating"
+   },
+   {
+    "en": "fixed-price meal",
+    "t": "(?)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "a la carte",
+    "t": "(?)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": "𖬐𖬰𖬪𖬰 𖬈𖬲𖬤 (tshuaj yej)",
+    "pron": null,
+    "note": "meal",
+    "section": "Eating"
+   },
+   {
+    "en": "supper",
+    "t": "𖬒𖬲𖬬 𖬓𖬰𖬣𖬵 (noj hmo)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want _____.",
+    "t": "𖬆𖬲 𖬗𖬮 _____. (Kuv xav _____.)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want a dish containing _____.",
+    "t": "𖬆𖬲 𖬗𖬮 𖬧𖬵 𖬂𖬲𖬮𖬰 [𖬆𖬰𖬞] 𖬋𖬰𖬧𖬵 𖬑𖬲𖬮𖬰 𖬐𖬰𖬦 _____. (Kuv xav tau ib [lub] tais uas muaj _____.)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "ham",
+    "t": "𖬊𖬶𖬬𖬰 𖬑𖬨𖬵 (nqaij npua)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "sausage",
+    "t": "𖬆𖬲𖬣𖬰 𖬘𖬢𖬰 (hnyuv ntxwm)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "toast",
+    "t": "(?)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beans",
+    "t": "𖬄𖬧𖬵 (taum)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a glass of _____?",
+    "t": "𖬆𖬲 𖬅𖬰𖬟 𖬂𖬲𖬮𖬰 𖬒𖬰𖬩𖬰 _____ 𖬑𖬲𖬪𖬵 𖬅𖬰𖬧𖬵𖬷 (Kuv haus ib khob _____ puas taus?)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a cup of _____?",
+    "t": "𖬆𖬲 𖬅𖬰𖬟 𖬂𖬲𖬮𖬰 𖬒𖬰𖬩𖬰 _____ 𖬑𖬲𖬪𖬵 𖬅𖬰𖬧𖬵𖬷 (Kuv haus ib khob _____ puas taus?)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a bottle of _____?",
+    "t": "𖬆𖬲 𖬅𖬰𖬟 𖬂𖬲𖬮𖬰 𖬌𖬪𖬵 _____ 𖬑𖬲𖬪𖬵 𖬅𖬰𖬧𖬵𖬷 (Kuv haus ib poob _____ puas taus?)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "coffee",
+    "t": "𖬗𖬲 𖬉𖬲𖬜𖬵 (kas fes)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": "𖬐𖬰𖬪𖬰 𖬈𖬲𖬤 (tshuaj yej)",
+    "pron": null,
+    "note": "drink",
+    "section": "Eating"
+   },
+   {
+    "en": "juice",
+    "t": "𖬑 𖬂𖬶𖬯𖬵 (kua txiv)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(bubbly) water",
+    "t": "𖬈𖬲𖬞𖬰 (𖬑𖬲𖬨𖬵) (dej (npuas))",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "water",
+    "t": "𖬈𖬲𖬞𖬰 (dej)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beer",
+    "t": "𖬕𖬰𖬨𖬵 (npias)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "red/white wine",
+    "t": "𖬎𖬶𖬯 𖬔𖬞/𖬎𖬞𖬰 (cawv liab/dawb)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have some _____?",
+    "t": "(?)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salt",
+    "t": "𖬉𖬝 (ntsev)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "black pepper",
+    "t": "𖬑 𖬒𖬰𖬯𖬵 𖬆𖬰𖬞𖬰 (kua txob dub)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "butter",
+    "t": "(?)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Excuse me, waiter?",
+    "t": "(?)",
+    "pron": null,
+    "note": "getting attention of server",
+    "section": "Eating"
+   },
+   {
+    "en": "I'm finished.",
+    "t": "(?)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "It was delicious.",
+    "t": "𖬙𖬲𖬬 𖬖𖬲𖬦𖬵 𖬀𖬲𖬟. (Nws qab heev.)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Please clear the plates.",
+    "t": "𖬒𖬶𖬟𖬰 𖬈𖬪𖬰 𖬒𖬶𖬯 𖬔𖬶𖬝𖬵. (Thov tshem cov phiaj.)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "The check, please.",
+    "t": "𖬒𖬶𖬟𖬰 𖬊𖬞𖬰 𖬉𖬪𖬰. (Thov daim tshev.)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I buy you a drink?",
+    "t": "𖬒𖬲 𖬑𖬲𖬪𖬵 𖬖 𖬆𖬲 𖬐𖬲𖬤 𖬂𖬲𖬮𖬰 𖬒𖬰𖬩𖬰 𖬈𖬲𖬞𖬰 𖬡 𖬒𖬲𖬷 (Koj puas kam kuv yuav ib khob dej rau koj?)",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Do you serve alcohol?",
+    "t": "𖬈𖬲𖬬 𖬑𖬲𖬪𖬵 𖬐𖬰𖬦 𖬎𖬶𖬯𖬷 (Nej puas muaj cawv?)",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Is there table service?",
+    "t": "(?)",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A beer/two beers, please.",
+    "t": "𖬒𖬶𖬟𖬰, 𖬂𖬲𖬮𖬰 𖬌𖬪𖬵/𖬒𖬰𖬮𖬰 𖬌𖬪𖬵 𖬕𖬰𖬨𖬵. (Thov, ib poob/ob poob npias.)",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A glass of red/white wine, please.",
+    "t": "𖬒𖬶𖬟𖬰 𖬂𖬲𖬮𖬰 𖬒𖬰𖬩𖬰 𖬎𖬶𖬯 𖬔𖬞/𖬎𖬞𖬰. (Thov ib khob cawv liab/dawb.)",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A pint, please.",
+    "t": "(?)",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A bottle, please.",
+    "t": "𖬒𖬶𖬟𖬰 𖬂𖬲𖬮𖬰 𖬌𖬪𖬵 (Thov ib poob)",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "_____ (hard liquor) and _____ (mixer), please.",
+    "t": "𖬒𖬶𖬟𖬰, _____('𖬒𖬶𖬯 𖬎𖬶𖬯 𖬗𖬣𖬰') 𖬔𖬟𖬰 _____('𖬂𖬲𖬤𖬵 𖬒𖬶𖬧𖬵'). (Thov, _____ ('cov cawv hnyav') thiab _____ ('sib tov').)",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "whiskey",
+    "t": "(?)",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "vodka",
+    "t": "(?)",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "rum",
+    "t": "(?)",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "water",
+    "t": "𖬈𖬲𖬞𖬰 (dej)",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "club soda",
+    "t": "(?)",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "tonic water",
+    "t": "(?)",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "orange juice",
+    "t": "𖬑 𖬂𖬶𖬯𖬵 𖬖𖬲 𖬙𖬢𖬰 (kua txiv kab ntxwv)",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Coke",
+    "t": "(?)",
+    "pron": null,
+    "note": "soda",
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have any bar snacks?",
+    "t": "𖬒𖬲 𖬑𖬲𖬪𖬵 𖬐𖬰𖬦 𖬌𖬰𖬩𖬰 𖬒𖬲𖬬 𖬒𖬯𖬵 𖬄𖬶𖬤𖬰𖬷 (Koj puas muaj khoom noj txom ncauj?)",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "One more, please.",
+    "t": "𖬒𖬶𖬟𖬰 𖬂𖬲𖬮𖬰 𖬓𖬰𖬣 𖬂𖬶𖬢𖬰. (Thov ib qho ntxiv.)",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Another round, please.",
+    "t": "𖬒𖬶𖬟𖬰, 𖬂𖬲𖬮𖬰 𖬅𖬲𖬥𖬰 𖬂𖬶𖬢𖬰. (Thov, ib zaug ntxiv.)",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "When is closing time?",
+    "t": "𖬄𖬟𖬰 𖬙𖬶𖬧𖬵 𖬖𖬦 𖬏𖬷 (Thaum twg mam kaw?)",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Cheers!",
+    "t": "𖬍𖬰𖬥𖬰 𖬔𖬤𖬵𖬸 (zoo siab!)",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Is there a discount for this?",
+    "t": "𖬒𖬶𖬣 𖬓𖬰𖬬 𖬑𖬲𖬪𖬵 𖬐𖬰𖬦 𖬆𖬲𖬞 𖬃𖬬𖬰𖬷 (Qhov no puas muaj luv nqi?)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Do you have this in my size?",
+    "t": "(?)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "How much is this?",
+    "t": "𖬒𖬶𖬣 𖬓𖬰𖬬 𖬓𖬤 𖬅𖬰𖬪𖬵 𖬏𖬲𖬝𖬰𖬷 (Qhov no yog paus tsawg?)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "That's too expensive.",
+    "t": "𖬒𖬶𖬣 𖬒𖬶 𖬂 𖬀𖬲𖬟. (Qhov kov kim heev.)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Would you take _____?",
+    "t": "𖬒𖬲 𖬑𖬲𖬪𖬵 𖬐𖬲𖬤 _____𖬷 (Koj puas yuav _____?)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "expensive",
+    "t": "𖬂 (kim)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "cheap",
+    "t": "𖬀𖬰𖬝𖬵 𖬃𖬲𖬤 (pheej yig)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I can't afford it.",
+    "t": "𖬆𖬲 𖬈𖬟𖬰 𖬃𖬰𖬝𖬰 𖬅𖬰𖬧𖬵. (Kuv them tsis taus.)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I don't want it.",
+    "t": "𖬆𖬲 𖬃𖬰𖬝𖬰 𖬗𖬮 𖬧𖬵. (Kuv tsis xav tau.)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "You're cheating me.",
+    "t": "𖬒𖬲 𖬗𖬶𖬞𖬰 𖬆𖬲. (Koj dag kuv.)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I'm not interested.",
+    "t": "𖬆𖬲 𖬃𖬰𖬝𖬰 𖬔𖬰𖬮𖬵. (Kuv tsis nyiam.)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "𖬑𖬮𖬰 𖬃𖬞, 𖬆𖬲 𖬖𖬦 𖬐𖬲𖬤 𖬗𖬲𖬦. (Ua li, kuv mam yuav mas.)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Can I have a bag?",
+    "t": "𖬒𖬶𖬟𖬰 𖬂𖬲𖬮𖬰 𖬆𖬰𖬞 𖬖𖬲𖬩 𖬑𖬲𖬪𖬵 𖬧𖬵𖬷 (Thov ib lub hnab puas tau?)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Do you ship (overseas)?",
+    "t": "𖬒𖬲 𖬑𖬲𖬪𖬵 𖬗𖬮 (𖬎𖬶𖬯𖬵 𖬈𖬰𖬧𖬵 𖬏𖬰𖬧)𖬷 (Koj puas xav (txawv teb chaws)?)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I need...",
+    "t": "𖬆𖬲 𖬂𖬧𖬵 𖬆𖬝𖬰... (Kuv tim tsum...)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...toothpaste.",
+    "t": "...𖬐𖬰𖬪𖬰 𖬐𖬦𖬰 𖬔𖬲𖬩. (...tshuaj txhuam hniav.)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a toothbrush.",
+    "t": "...𖬂𖬲𖬮𖬰 𖬇𖬲𖬧𖬵 𖬐𖬦𖬰 𖬔𖬲𖬩. (...ib tug txhuam hniav.)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...tampons.",
+    "t": "...𖬒𖬶𖬯 𖬄𖬰𖬩𖬵 𖬙𖬣. (...cov ntaub qhwv.)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...soap.",
+    "t": "...𖬐𖬰𖬪𖬰 𖬎𖬶𖬥𖬰 𖬉𖬲𖬧𖬵. (...tshuaj zawv tes.)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...shampoo.",
+    "t": "...𖬐𖬰𖬪𖬰 𖬎𖬶𖬥𖬰 𖬄𖬰𖬟𖬵 𖬟. (...tshuaj zawv plaub hau.)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...pain reliever.",
+    "t": "(?)",
+    "pron": null,
+    "note": "e.g., aspirin or ibuprofen",
+    "section": "Shopping"
+   },
+   {
+    "en": "...cold medicine.",
+    "t": "...𖬐𖬰𖬪𖬰 𖬒𖬰𖬦 𖬄𖬰𖬩𖬰 𖬑𖬲𖬟𖬰. (...tshuaj mob khaub thuas.)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...stomach medicine.",
+    "t": "...𖬐𖬰𖬪𖬰 𖬓𖬰𖬩𖬰 𖬒𖬰𖬦 𖬖𖬲𖬟𖬵. (...tshuaj kho mob plab.)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a razor.",
+    "t": "...𖬂𖬲𖬮𖬰 𖬖𖬲𖬡 𖬋𖬰𖬧. (...ib rab chais.)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an umbrella.",
+    "t": "...𖬆𖬰𖬞 𖬅𖬰. (...lub kaus.)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...sunblock lotion.",
+    "t": "...𖬐𖬰𖬪𖬰 𖬀𖬲𖬟𖬵 𖬊𖬲𖬟𖬰 𖬆𖬰𖬩. (...tshuaj pleev thaiv hnub.)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a postcard.",
+    "t": "(?)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...postage stamps.",
+    "t": "(?)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...batteries.",
+    "t": "...𖬒𖬲𖬡 𖬀𖬶𖬧𖬵. (...roj teeb.)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...writing paper.",
+    "t": "...𖬤𖬵 𖬎𖬶𖬩𖬵. (...sau ntawv.)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a pen.",
+    "t": "...𖬂𖬲𖬮𖬰 𖬇𖬲𖬧𖬵 𖬘𖬲𖬯 𖬈𖬦 𖬑. (...ib tug cwj mem kua.)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...Hmong-language books.",
+    "t": "...𖬒𖬶𖬯 𖬝𖬵 𖬎𖬶𖬩𖬵 𖬒𖬲𖬦 𖬐𖬶 𖬌𖬣𖬵. (...cov phau ntawv moj kuab Hmoob.)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...Hmong-language magazines.",
+    "t": "...𖬒𖬶𖬯 𖬎𖬶𖬩𖬵 𖬒𖬶𖬮 𖬘𖬮 𖬒𖬲𖬦 𖬐𖬶 𖬌𖬣𖬵. (...cov ntawv xov xwm moj kuab Hmoob.)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an Hmong-language newspaper.",
+    "t": "...𖬂𖬲𖬮𖬰 𖬊𖬞𖬰 𖬎𖬶𖬩𖬵 𖬒𖬶𖬮 𖬘𖬮 𖬒𖬲𖬦 𖬐𖬶 𖬌𖬣𖬵. (...ib daim ntawv xov xwm moj kuab Hmoob.)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-Hmong dictionary.",
+    "t": "...𖬂𖬲𖬮𖬰 𖬝𖬵 𖬀𖬶 𖬐𖬶 𖬀𖬯 𖬗𖬲𖬮𖬰 𖬂𖬶-𖬌𖬣𖬵. (...ib phau keeb kuab ceem As kiv-Hmoob.)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I want to rent a car.",
+    "t": "𖬆𖬲 𖬗𖬮 𖬄𖬶𖬮 𖬈𖬰𖬪𖬰. (Kuv xav xauj tsheb.)",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Can I get insurance?",
+    "t": "𖬆𖬲 𖬑𖬲𖬪𖬵 𖬧𖬵 𖬋𖬰𖬯𖬵 𖬉 𖬒𖬶𖬪𖬵 𖬘𖬟𖬷 (Kuv puas tau txais kev pov hwm?)",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "stop",
+    "t": "𖬉𖬲𖬜𖬰 (generic term); 𖬓𖬲𖬧𖬵 (halt or stop individual(s) or group(s)) (nres (generic term); tos (halt or stop individual(s) or group(s))",
+    "pron": null,
+    "note": "on a street sign",
+    "section": "Driving"
+   },
+   {
+    "en": "one way",
+    "t": "𖬂𖬲𖬮𖬰 𖬒𖬲𖬯𖬵 𖬉 (ib txoj kev)",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "yield",
+    "t": "(?)",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "no parking",
+    "t": "𖬃𖬰𖬝𖬰 𖬐𖬰𖬦 𖬏𖬧 𖬉𖬲𖬜𖬰 𖬈𖬰𖬪𖬰 (tsis muaj chaw nres tsheb)",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "speed limit",
+    "t": "𖬉 𖬙𖬯𖬵 𖬀𖬲𖬯 (kev txwv ceev)",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "gas (petrol) station",
+    "t": "𖬏𖬧 𖬉𖬲𖬜𖬰 𖬖𖬤𖬵 𖬒𖬲𖬡 𖬈𖬰𖬪𖬰 (chaw nres sam roj tsheb)",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "petrol",
+    "t": "(?)",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "diesel",
+    "t": "(?)",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "I haven't done anything wrong.",
+    "t": "𖬆𖬲 𖬘𖬰𖬧𖬵 𖬃𖬰𖬝𖬰 𖬧𖬵 𖬑𖬮𖬰 𖬖𖬲𖬞𖬰 𖬃𖬝𖬰 𖬄𖬦𖬰. (Kuv twb tsis tau ua dab tsi txhaum.)",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "It was a misunderstanding.",
+    "t": "𖬙𖬲𖬬 𖬓𖬤 𖬂𖬲𖬮𖬰 𖬓𖬰𖬣 𖬉 𖬓𖬰𖬧𖬵 𖬄𖬰𖬧𖬵 𖬐𖬤 𖬉. (Nws yog ib qho kev to taub yuam kev.)",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Where are you taking me?",
+    "t": "𖬒𖬲 𖬒𖬲𖬯 𖬆𖬲 𖬇𖬰𖬦 𖬒𖬶𖬣 𖬙𖬶𖬧𖬵𖬷 (Koj coj kuv mus qhov twg?)",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Am I under arrest?",
+    "t": "𖬑𖬲𖬪𖬵 𖬓𖬤 𖬆𖬲 𖬅𖬲𖬡 𖬉𖬲𖬩𖬵𖬷 (Puas yog kuv raug ntes?)",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I am an American/Australian/British/Canadian citizen.",
+    "t": "𖬆𖬲 𖬓𖬤 𖬂𖬲𖬮𖬰 𖬇𖬲𖬧𖬵 𖬈𖬲𖬪𖬵 𖬀𖬮 𖬉𖬲𖬦 𖬗𖬲/𖬅𖬰𖬮𖬰 𖬗𖬲𖬧𖬵 𖬕𖬰𖬞/𖬗𖬲𖬮𖬰 𖬂𖬶/𖬗𖬰 𖬗𖬲𖬬 𖬗𖬰𖬞𖬰. (Kuv yog ib tug pej xeem Mes kas/Aus tas lias/As kiv/Ka nas da.)",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to the American/Australian/British/Canadian embassy/consulate.",
+    "t": "(?)",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to a lawyer.",
+    "t": "𖬆𖬲 𖬗𖬮 𖬓𖬜𖬰 𖬂𖬲𖬮𖬰 𖬇𖬰𖬧𖬵 𖬙𖬲 𖬂𖬰𖬞 𖬒𖬲𖬧 𖬖𖬟𖬰. (Kuv xav nrog ib tus kws lij choj tham.)",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Can I just pay a fine now?",
+    "t": "𖬆𖬲 𖬈𖬟𖬰 𖬇𖬰𖬧𖬵 𖬃𖬬𖬰 𖬖𖬧𖬵 𖬃𖬰𖬤𖬵 𖬓𖬰𖬬 𖬑𖬲𖬪𖬵 𖬧𖬵𖬷 (Kuv them tus nqi tam sis no puas tau?)",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

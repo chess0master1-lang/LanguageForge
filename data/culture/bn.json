@@ -1,0 +1,2956 @@
+{
+ "id": "bn",
+ "name": "Bengali",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "bn",
+ "countries": [
+  {
+   "name": "Bangladesh",
+   "iso2": "BD",
+   "share": 98,
+   "cldrStatus": "official",
+   "url": "https://en.wikivoyage.org/wiki/Bangladesh",
+   "rev": 5428509,
+   "respect": [
+    "Foreign tourists are a novelty to many Bangladeshis, especially in rural areas - kids see you as a toy to play with, while others see you as their opportunity to practice their English with endless enthusiasm or inquire about your nationality. Most however, are content to just look... and look... and look. If it becomes too much, Amar dike takaben na roughly means \"stop staring at me!\", but use the! sparingly, since most Bangladeshis will think they are favouring you by admiring you so much publicly.",
+    "The Bangladeshis are indirect communicators. They are tempered by the need to save face and they will avoid saying anything that could be construed as critical, judgmental, or offensive. One's point is normally expressed in a roundabout, courteous manner.",
+    "The Bangladeshis value openness. It's not uncommon for Bangladeshis to communicate in long, rich, contexualised sentences. They try to not be boastful when communicating.",
+    "The Bangladeshis are attentive listeners. They will not try to interrupt whatever you are saying. To not stand out like a sore thumb, you should not attempt to interrupt someone's conversation either.",
+    "Direct personal questions are commonly asked. It's not uncommon for Bangladeshis to inquire about who you are, what your educational background is, and so on, but it is not appropriate to ask someone about their salary and profession.",
+    "The Bangladeshis respect their elders. As is the case in South Asia, Bangladesh is a hierarchical country, which means that respect is given to the elderly. It's commonly expected for the senior most person to make decisions in the business world. As obvious as it may sound, if an authority figure or an elderly person asks you to do something, respect them and do it. Don't do something that could cause them to feel challenged.",
+    "Do not refer to elders, strangers, or people in higher positions than you by their first names; it is considered impolite. In some regions of the country, wives don't normally address their husbands by their first names.",
+    "It would be wise to understand a little bit about Islam if you plan on staying in the country for long; in a country where more than 90% of the population adheres to Islam, religious identities tend to take preference over national identities.",
+    "Always use your right hand when shaking hands, bringing something to someone, and so on. The left hand is considered unclean in Bangladesh. It would be considered impolite to use your left hand to offer something to someone.",
+    "Don't attempt to shake hands with or touch local women; as this is a predominantly Muslim country, appropriate behaviour is expected from you. Put your hand on your heart and bow slightly to greet them.",
+    "Always behave appropriately in religious establishments and places of worship. If you are unsure about the rules, just ask. Some places may be closed off to non-devotees.",
+    "Bangladeshis will understand that you are not fully aware of what's considered appropriate/inappropriate in their country, and they will usually be tolerant of your blunders. This said, there are some things which will be met with disapproval and you should avoid doing the following during your stay in the country.",
+    "Bangladeshis, in general, are ardently political, and politics is a very popular conversational subject amongst many Bangladeshis, including the older generation. Many Bangladeshis have a breadth of political opinions, including that of their own country. As a visitor, you'll be exposed to a breadth of political opinions both publicly and privately, even though most Bangladeshis often express frustration with the government. This said though, you could immediately be seen as uninformed if you do not follow Bangladeshi news closely. Don't hesitate to engage in political discussions, but it's worth mentioning that being a visitor puts you in a delicate position.",
+    "Bangladeshis are proud of their country and what they have achieved. Although they often complain about the problems and shortcomings that still exist, you should try not to criticise the country's current situation; it can cause offence. Always remember that the locals know more about their country than you do.",
+    "Bangladeshis are neither Indians nor Pakistanis; they are nationals of their own separate country. Don't compare the country to either of those two countries, as there is the historic ballast.",
+    "Be careful when discussing the Bangladesh Liberation War. It may bring up bad memories for some people.",
+    "Islam is Bangladesh's state religion, but the right to religious freedom is vigorously defended in the country's constitution. The form of Islam practised by the majority of Bangladeshis is generally moderate and they are accepting of non-Muslims. Secular viewpoints are not uncommon. A large minority also follows Hinduism and the culture of Hindus is very similar to that of the neighbouring Indian state of West Bengal.",
+    "During Ramadan, you should refrain from eating, drinking, smoking, and chewing in public. Not doing so would be seen as extremely rude.",
+    "Avoid criticising or speaking badly about religion. Even highly-educated people won't appreciate it.",
+    "Be mindful of someone's religious faith when giving them a gift. Do not gift Muslims alcohol and non-halal (pork, ham, etc.) products."
+   ],
+   "talk": [
+    "The national and official language of the country is Bengali (Bangla), which is written in its own script. It is a member of the Indo-Aryan branch of the Indo-European language family, like Hindi, Urdu, Punjabi, Nepali and Romani.",
+    "Bengali grammar is fairly regular (nouns are not gendered, the language has few to no exceptions), but Bengali has hundreds of consonant clusters reflected in the script, and these can be difficult to comprehend and write.",
+    "Although Bangladesh was once a part of the British Empire, the use of English in the country has decreased dramatically since the 1980s. Its use is now restricted to members of the well-educated upper class.",
+    "Two centuries of British colonisation lead people to identify most foreigners as either British or Americans and to view them with curiosity. The first question you will probably be asked is \"What is your country?\" (\"Desh kothay?\" in Bangla) or \"Which country sir?\". If hawkers or rickshaws are over-zealous in selling you their products or services, simply leave and say \"Amar dorkar nai\" (\"I don't need [this item]\") or \"Lagbey nah\" (\"No need\") as a colloquial way of saying \"No, thanks.\"",
+    "If you don't wish to give money to beggars and other unfortunates, simply tell them \"Maaf koro\" (with informal you) or \"Maaf koren\" (with polite formal you), which means \"Pardon me\". Or you can apply a tricky concept by saying \"Amar bangthi poisha nai\", meaning \"I have no change.\" Above all, if you're refusing a service or product, don't linger. Walk on as you say these phrases. Otherwise, your lingering may be misinterpreted by peddlers as your uncertainty about refusal."
+   ]
+  },
+  {
+   "name": "India",
+   "iso2": "IN",
+   "share": 8.1,
+   "cldrStatus": "official_regional",
+   "url": "https://en.wikivoyage.org/wiki/India",
+   "rev": 5446205,
+   "respect": [
+    "Most Indians follow the naming convention of first name + one or more middle names + last name. The last name is often caste-related, although it can be caste-neutral like 'Kumar'. Married women may sometimes take on the surname 'Devi' instead of taking on her husband's family name.",
+    "The middle name varies by culture:",
+    "In much of northern and eastern India, the middle name is the second part of the given name appended onto the first name. In many cases, there's no middle name at all.",
+    "In Punjab, the middle name is 'Singh' for men and 'Kaur' for women. In many cases, there's no caste-based family name at all.",
+    "In Gujarat, Maharashtra and Goa, the middle name is the father's given name. Married women take on her husband's name as her middle name.",
+    "In Southern and North-Eastern India however, names are a complicated matter. Andhra Pradesh, Manipur and Telangana have separate family names and caste/clan titles, whereas Karnataka, Kerala and Tamil Nadu often don't have any surname at all. See the respective articles for details.",
+    "The foolproof method therefore is to ask how the person would like to be addressed.",
+    "Indians, by and large, are neutral communicators. Although Indians try to be respectful and courteous in social situations, words are often taken at face value. It's important to be explicitly clear and upfront about what you intend to say as euphemisms, idiomatic language, and the like may be misunderstood.",
+    "In India, it is customary to use formal honorifics with people you are not close to or who are senior to you, like \"sir\" for men and \"madam\" or \"ma'am\" for women.",
+    "Outside larger cities, it is unusual for people of the opposite sex to touch each other. Even couples (married or otherwise) refrain from public displays of affection. Therefore, it is advised that you do not shake hands with a person of the opposite sex unless the other person extends their hand first.",
+    "The usual Hindu greeting is to bring their palms together in front of their chest, or verbal greetings like namaste, namaskār or namaskāram. Muslims will greet with salām alaikum (peace be upon you), and the usual response is wālekum assalām (and upon you be peace). Other verbal greetings include sat shrī akāl (Sikh), vaṇakkam (Tamil) and khurumjari (Meitei). All are equally polite and correct if a little formal.",
+    "Almost all people will understand \"hi\", \"hello\" or \"hey\", even if they don't know much English. In urban areas, it's quite acceptable to offer a \"hello\" or \"good day\", followed by a handshake or, for close friends, a hug.",
+    "Direct personal questions (based on your personal life, salary, education and lifestyle) are commonly asked. To Indians, it's not considered impolite, but rather it's a way to get to know someone fully. In some cases, you may find others giving you advice on whatever it is you're doing, either warranted or unwarranted. Don't feel annoyed or irritated by this as Indians don't intend to patronise or pull you down in any way. If you feel the question was too personal, simply give an indirect answer and move along.",
+    "Also, some Indians will come up with topics like Hitler, Aryans and other weird stuff — while half of the time this is uneducated and innocent interest, the other half of the time they will know exactly what they are talking about and it is best not to engage on such topics or to make your position very clear.",
+    "Indians respect their elders and it would be seen as rude to directly challenge a statement said by someone older than you. You should always try to address people you don't know as 'sir' or 'ma'am', especially if they're older than you, and always act in a mature, sensible fashion around them.",
+    "Families tend to be close-knit, and family values are highly revered by many Indians. Tread very carefully if you have Indian roots, even if you were born and raised overseas, or if you are in an intimate relationship with an Indian person: You're often expected to align your views with your or their family, and not doing so would result in you being shunned. Passing unwarranted comments about someone's family life won't win you friends or praise.",
+    "Saving face is a major value in Indian culture. To be polite you should avoid pointing out other people's mistakes or voicing disagreement with someone in public. Doing so can cause a severe blow to another person's reputation, and so to avoid doing so and causing embarrassment, ignore small mistakes. If you must point out someone else's mistake do so in a private setting, and as politely as applicable to the situation.",
+    "Indians will consider themselves obliged to go out of the way to fulfil a guest's request and will insist very strongly that it is no inconvenience to do so, even if it is not true. This of course means that there is a reciprocal obligation on you as a guest to take extra care not to be a burden.",
+    "As India has great diversity, people follow different religions, the largest being of course Hinduism.",
+    "Take off your shoes when visiting a temple, mosque or someone's home.",
+    "The left hand is considered unclean in both Hinduism and Islam. Be sure to handle sacred objects and perform religious rituals using only your right hand.",
+    "Christians are a minority in India, but going to church and following your faith are always appreciated. There are different denominations and they differ in their practices.",
+    "It is disrespectful to touch people or things with your feet. If done accidentally, you will find that Indians will make a quick gesture of apology that involves touching the offended person or thing with the right hand, and then moving the hand to the chest and to the eyes. It is a good idea to emulate that.",
+    "Books and written materials are treated with respect, as they are treated as concrete/physical forms of Sarasvati, the Hindu goddess of knowledge.",
+    "Anything associated with wealth is treated with respect as it is treated as a concrete/physical form of Lakshmi, the Hindu goddess of wealth.",
+    "The head is considered to be the holiest part of the body, so avoid touching people on the head, including young children, as this is very offensive to Hindus.",
+    "Note dietary restrictions when inviting Indian friends for a meal. Pork is forbidden to Muslims, while beef is considered a taboo to Hindus. However, beef and buff (buffalo meat) are consumed liberally by Christians and Muslims in states like Kerala.",
+    "Contrary to popular belief, India is not a vegetarian nation. However, vegetarians are a very large minority in India, comprising 20-30% of the population, including Jains and some Brahmin sects. States like Gujarat, Haryana, Punjab and Rajasthan are majority vegetarian. Some ardently religious groups and people often try to demonise people eating eggs and meat. Many of the more well-aware Indians feel it as a part of a concerted attempt to codify a monolithic idea of Indian culture and do not like it. If visiting someone's house, it's always wise to ask what they don't eat beforehand. Do not impose your food preferences upon anyone; it is frowned upon.",
+    "India can trace kissing back thousands of years in its literature. Indeed, the well-known Kama Sutra has an entire chapter devoted to kissing. However, in most cultures of the Subcontinent, public kissing has traditionally been discouraged. Visitors have been surprised to get into serious trouble for kissing in public, regardless of the nature of their relationship or marriage or their nationality. Opposition to public kissing is not a universal opinion in India; many Indians find kissing acceptable, but because of those who don't, it is best to avoid kissing (even on cheeks) in public while you are there. None of this applies to parents and children kissing each other, though; that's universally acceptable in India.",
+    "Whereas Indian men can be really eager to talk to foreigners, many women avoid interacting with men outside their own families. If you are a man and approach a woman even for an innocuous purpose like asking for directions, you are usually putting her on the defensive, especially if she is dressed traditionally. It is best to ask a man if one is available (there usually will be) or be extra respectful if you really need to ask a woman. However, in Ladakh, the relation between genders is much more equal and nobody will bat an eyelid if you ask a woman for directions.",
+    "Indian women generally dress conservatively, although in larger cities more liberal attire can be seen. Tank tops, miniskirts and other revealing or tight-fitting clothing can attract unwanted attention. Dressing in traditional Indian clothes, such as salwaar kameez (comfortable) or saree (more formal and difficult to wear) will often garner Western women more respect in the eyes of locals. The idea is to portray yourself as a normal person, instead of a distanced tourist. Easy clothing is to wear a kurta paired up with jeans or a salwar. They are very comfortable and most women do the same.",
+    "Bikinis are acceptable at tourist-oriented beaches, but not at those primarily visited by locals. Wearing one beyond the beach is inappropriate no matter where you are. There are a few beaches where women (mostly foreigners) sunbathe topless but make sure that it is safe and accepted before you do so.",
+    "Befriending Indian women can be a wonderful experience for female visitors, although you might have to initiate conversation. An easy topic to get things going is to talk about clothes or food.",
+    "Tolerance towards gay and lesbian people vary in India. Homosexuality has been legal since 2018 and there have been movements to legalise same-sex marriage. There are many pride parades across India's major cities, and some restaurants and bars in the major cities are targeted at the LGBT community. However, many Indians still have conservative opinions on homosexuality and do not fully understand it, though some have a \"live and let live\" attitude.",
+    "The foolproof approach is not to reveal your sexuality in public as you may invite unwanted comments or stares.",
+    "Heterosexual Indian men often walk hand-in-hand in the streets; don't take this as a sign of anything but friendship.",
+    "India is also home to the hijra community for centuries, which consists of transgender and intersex people as well as eunuchs. Despite the legal recognition of non-binary gender, hijras continue to face much discrimination in India.",
+    "Indians tend to have a strong sense of national pride, in part due to the success enjoyed by the Indian diaspora abroad, such as Google CEO Sundar Pichai and Microsoft CEO Satya Nadella. If you have Indian roots, even if you were born and raised overseas, be careful with divulging your opinions on the country and its culture: some may expect you to follow Indian norms and nuances and won't take kindly to negative feedback.",
+    "Many Indian states and union territories have their own separate identities, cultures and languages. Like national pride, many Indians also have a strong sense of regional pride, again in part due to the success enjoyed by people from their states within India and abroad. They may take offence at not respecting their unique cultures and languages.",
+    "North-Eastern India in particular has a plethora of distinctive languages and cultures that set it apart from the mainland, and the various tribes are fiercely keen on promoting their cultural distinctions.",
+    "Indians have a breadth of opinions on politics, religion and history, and there have been instances of foreigners being detained due to comments made on controversial topics, either in person or on social media. As always, it is better to listen than to express firm opinions, and tread carefully if you have to.",
+    "Indians, in general, are ardently political, and politics is a very popular conversational subject amongst many Indians. It is recommended to not identify with any political ideology, especially ones that are highly controversial, as this can elicit strong reactions from the government.",
+    "The Partition of India and the Kashmir conflict are highly emotional subjects that can very quickly elicit strong reactions from Indians. Unless you want to start an argument, these are all topics best avoided in your conversations with locals; at any rate, your personal opinions will probably not be welcomed.",
+    "Also, try to avoid saying anything that could be perceived as positive about Pakistan or China, as India's diplomatic relationship with both countries is tense. Some Chinese products are illegal to possess in India, and the mere sight of Chinese products can evoke a strong response from some Indians.",
+    "Some people in Jammu and Kashmir, Punjab and North-Eastern India are sympathetic to full autonomy or secession from India. Whilst nowhere near as sensitive or divisive as in other parts of the world, try not to bring up such subjects. In particular, avoid topics like Khalistan and Indira Gandhi in Punjab completely, as there are various opposing views which can get fired up.",
+    "Attitudes towards religion varies significantly. People from southern India and West Bengal are generally liberal and open-minded. But those from northern and western India can have rigid, radical viewpoints, with Hindu nationalism seeing growing support in recent decades. It's not considered impolite to discuss your religious convictions with someone; for the most part, many Indians are open talking about it. But do not impose your religious beliefs upon someone, and anything hinting at proselytisation will not be appreciated.",
+    "The swastika is an ancient religious symbol in Hinduism, Buddhism and Jainism, as it symbolises prosperity and good luck. It's also fairly common for Indian parents to name their sons \"Swastik\" and daughters \"Swastika\". Drawing parallels between the swastika and Nazism will not be appreciated and is considered cultural appropriation. Jewish people have lived in India for hundreds of years and have never faced any significant antisemitism. Rather, Hindu nationalists tend to have positive opinions of them, as they consider Jews and Indians as the only nations to preserve their age-old cultures.",
+    "Many Hindu nationalists also consider Buddhism, Jainism and Sikhism to be branches of Hinduism, and are of the view that Hinduism is not a religion but just the law of the universe. You may also encounter factoids like \"NASA uses Sanskrit for coding\" or \"Newton just copied/plagiarised the discoveries of Bhaskara\", many of which are believed to have originated from WhatsApp posts.",
+    "Be careful when discussing the caste system and reservation (affirmative action). Brahmins often decry caste-based reservations in job and education and prefer merit-based selection. Whereas Dalits and Adivasi are proud of anti-caste personalities like B.R. Ambedkar, Periyar E.V. Ramasamy and Mayawati. Hindu nationalists, on the other hand, often deny the existence of such a system, and instead insist that it was fabricated by the British for racist reasons. They might tell you that what Westerners call castes were really just occupations.",
+    "Atheism is not taboo in India. This said, you should be careful when discussing religion with those who have rigid, radical viewpoints; some atheists in India have been attacked by radical groups for openly criticising religion.",
+    "Indian civilisation has a very rich history, and there is much debate over which past figures, periods, and events, if any, should be revered and which should be learnt from or regarded with shame. Many are proud of the \"freedom fighters\" who had participated in the independence movement and may also convey bitterness against the British Empire. Some may even let this reflect on their view of people from the United Kingdom. Winston Churchill is widely regarded as a villain in India due to his role in the 1943 Bengal famine. Nevertheless, India and the UK enjoy a positive relationship, and Indians are the largest immigrant group in the UK.",
+    "Also, tread carefully when discussing the history of Muslim rule in India, particularly the Mughal Empire. Many devout Hindus and Sikhs consider Muslim rulers to have been foreign occupiers akin to the British, whilst Muslim communities see Mughals as a model nation. Conversely, you can discuss the resistance of Maharana Pratap, Shivaji or Sikh gurus against the Mughals with Hindus and Sikhs, but it may come off wrong to discuss them with Muslims."
+   ],
+   "talk": [
+    "Although based largely on British English, Indian English has acquired a unique flavour with a strong accent, unique vocabulary and even a distinct numbering system, making it tricky for other English dialects to understand. A few Indian English terms include:",
+    "backside – rear",
+    "cent percent – 100 percent",
+    "dickey – boot, trunk",
+    "doubt – question",
+    "out of station – out of town",
+    "passed out – graduated",
+    "preponed – antonym of postponed",
+    "stepney – spare wheel",
+    "People in urban India speak a mixed language known as 'Hinglish', which borrows heavily from Hindi and related languages. It may sound like an alien tongue to native English speakers at first, but give it time and it will become clearer to you! That said, most better-educated people will automatically switch to standard Indian English when talking to foreigners.",
+    "Other mixed languages include Banglish (Bengali and English), Kanglish (Kannada and English), Manglish (Malayalam and English), Tanglish (Tamil and English) and Tenglish (Telugu and English). Mumbai is also famous for 'Bambaiyya Hindi', which borrows heavily from Marathi and Gujarati.",
+    "Hindi and English are two official languages of India, which also serve as lingua francas in the country. However, for longer stays, picking up at least some of the local language is useful, and may be essential outside cities where English proficiency is limited. People would appreciate it if an outsider makes an attempt to communicate in their language.",
+    "Most Indian languages belong to the Indo-Aryan and Dravidian language families.",
+    "The Indo-Aryan languages are descended from Sanskrit and spoken across the northern half of India:",
+    "Hindi is spoken by nearly a half of India's population, across northern and central India. It is also common in western and eastern India. However, its use at national level can be a point of contention as people believe Hindi undermines India's linguistic diversity. Hindi is less common in southern and north-eastern India, but is generally understood by many.",
+    "Urdu is similar to Hindi, but with stronger Persian and Arabic influences. It is limited to Muslim communities across India, especially in Delhi, Uttar Pradesh and Hyderabad.",
+    "Within northern India, Punjabi is spoken in Punjab, and Dogri and Kashmiri are spoken across Jammu and Kashmir.",
+    "At least three different languages are spoken in Bihar across its regions: Bhojpuri (Bhojpur), Magahi (Magadha) and Maithili (Mithila).",
+    "Other Indo-Aryan languages include Assamese (Assam), Bengali (West Bengal and Tripura), Gujarati (Gujarat), Konkani (Goa), Marathi (Maharashtra and Goa), Nepali (Sikkim and North Bengal), Odia (Odisha) and Sindhi (Gujarat and Maharashtra).",
+    "Sanskrit is the classical language in which much of ancient Indian literature as well as Hindu scriptures are written. It survives mainly as a liturgical language.",
+    "The Dravidian languages are spoken across the southern half of India. Although they are not related to Sanskrit, they have been strongly influenced by it. Key Dravidian languages are Kannada (Karnataka), Malayalam (Kerala and Lakshadweep), Tamil (Tamil Nadu and Pondicherry) and Telugu (Andhra Pradesh and Telangana). Besides, Tulu is widely spoken in Udupi and Dakshina Kannada district of Karnataka.",
+    "There are also languages unrelated to these families.",
+    "The Munda languages include various Adivasi tongues like Korku (Central India), Mundari (Jharkhand) and Santali (Jharkhand and West Bengal). Khasi is a related tongue spoken in the Khasi Hills of Meghalaya, including its capital Shillong.",
+    "The Sino-Tibetan languages are spoken across North-Eastern India as well as parts of Eastern India and the Himalayan North. They include Bodo (Assam), Garo (Meghalaya), Kokborok (Tripura), Manipuri (Manipur) and Mizo (Mizoram), as well as the Tibetan dialects like Ladakhi (Ladakh) and Sikkimese (Sikkim).",
+    "English is spoken in urban areas, and is the main language in higher education, business and judiciary. The youth are more likely to know English, in part due to international and English-medium schools. English-language TV shows and movies are common, and English TV channels outnumber those in Indian languages. Some shows may be dubbed in another language depending on where you are. Cable TV channels often have an option to select from multiple audio languages.",
+    "Hindi is written in the Devanagari script, which is also used by Bodo, Maithili, Marathi, Nepali and Sanskrit.",
+    "Most Indian languages use writing systems that are related to but different from Devanagari and are together called \"Indic scripts\".",
+    "Many tribal languages like Garo, Khasi, Kokborok, Mundari and Mizo use the Latin alphabet, similar to English.",
+    "Konkani generally uses Devanagari, but Christians use the Latin alphabet and the Konkani speakers in Karnataka and Kerala use the respective language's scripts.",
+    "Ladakhi and Sikkimese use the Tibetan script.",
+    "Urdu, Kashmiri and Sindhi use the Arabic script.",
+    "Besides spoken language, non-verbal communication is also important. Much has been made of the confusing Indian head nod for yes and no – Indians have three different nods.",
+    "If they are nodding their head up and down, they mean \"yes\" or \"I agree\", as in a standard nod.",
+    "If they are shaking their head in a tilting motion from right to left and back, they mean \"I understand\" or \"I get what you said\".",
+    "If they shake their head sideways (left to right to left), they generally mean \"no\". However, it may be construed for \"yes\" in states like Tamil Nadu.",
+    "Also look for verbal cues that accompany these nods (like 'aaan' for yes) to get the correct meaning.",
+    "The Indian Sign Language (ISL) is the dominant sign language used by the deaf and hard-of-hearing community in India. While there is a standardised version developed and promoted by the government through the Indian Sign Language Research and Training Centre (ISLRTC), the language naturally exhibits significant regional variations across different states and territories. These regional dialects, influenced by local spoken languages and cultures, remain largely mutually intelligible among users across the country."
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Bengali phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Bengali_phrasebook",
+  "rev": 5384175,
+  "pronunciation": [
+   "The pronunciation in Bangladesh differs significantly from that of India and the so-called \"Standard Bengali\". The difference is basically in pronunciation and a few vocabulary differences, which make it problematic for Indian Bengalis to understand the Bangladeshi dialect and vice versa.",
+   "There are 11 vowels and 38 consonants in written Standard Bengali, some of which are not distinguished by their pronunciations.",
+   "Bengali vowels can either be independent or hooked on to the consonant in the form of diacritics. The distinction between long (দীর্ঘ dīrgha) and short (হ্রস্ব hrasba) vowels is purely orthographic and both vowels are pronounced the same. The vowel অ does not have any equivalent diacritic and certain consonants in Bengali words are pronounced with the অ-sound.",
+   "অ aw/oh: like British dawn (IPA: ɔ) or like open (IPA: o)",
+   "অ্যা a: like cat (IPA: æ)",
+   "আ া ah: like father (IPA: a)",
+   "ই ি ee: like free (IPA: i)",
+   "ঈ ী ee: like free (IPA: i)",
+   "উ ু oo: like moon (IPA: u)",
+   "ঊ ূ oo: like moon (IPA: u)",
+   "‍ঋ ৃ ree: like return (IPA: ri)",
+   "এ ে ay/a: between make and bed (IPA: e), or like cat (IPA: æ)",
+   "ঐ ৈ oi: like boy but more closed (IPA: oi)",
+   "ও ো oh: like boat (IPA: o)",
+   "ঔ‌ ৌ oh: like boat but more exaggerated (IPA: ou)",
+   "Bengali consonants have many qualities not quite familiar to native English speakers, including dental, aspirated and retroflex consonants. Dental consonants are pronounced with the tongue touching the teeth, aspirated consonants are pronounced with a puff of air and retroflex consonants are pronounced with the tip of the tongue flapping against the roof of the mouth.",
+   "ক k: like skip (IPA: k)",
+   "খ kh: like sinkhole (IPA: kʰ)",
+   "গ g: like go (IPA: ɡ)",
+   "ঘ gh: like loghouse (IPA: ɡʱ)",
+   "ঙ‌ ng: like sing (IPA: ŋ)",
+   "চ ch: like chicken (IPA: tʃ)",
+   "ছ chh: like atchoo (sound of sneezing) (IPA: tʃʰ)",
+   "জ j: like jump (IPA: dʒ)",
+   "ঝ‌ jh: like hedgehog (IPA: dʒʰ)",
+   "ঞ n: like lunch (IPA: n), silent in words like মিঞা (MEE-ah)",
+   "ট tt: like tick but retroflex (IPA: ʈ)",
+   "ঠ tth: like lighthouse but retroflex (IPA: ʈʰ)",
+   "ড dd: like doubt but retroflex (IPA: ɖ)",
+   "ঢ ddh: like mudhut but retroflex (IPA: ɖʰ)",
+   "ণ n: like end (IPA: n)",
+   "ত t: like tick but dental (IPA: t̪)",
+   "থ th: like lighthouse but dental (IPA: t̪ʰ)",
+   "দ d: like doubt but dental (IPA: d̪)",
+   "ধ dh: like mudhut but dental (IPA: d̪ʱ)",
+   "ন n: like not (IPA: n)",
+   "প p: like spin (IPA: p)",
+   "ফ ph: like uphill (IPA: pʰ) or friend (IPA: f)",
+   "ব b: like boy (IPA: b)",
+   "ভ bh: like abhor (IPA: bʱ)",
+   "ম m: like mould (IPA: m)",
+   "য j: like jump (IPA: dʒ)",
+   "র r: like Spanish perro (IPA: r) initially; like American butter (IPA: ɾ) elsewhere",
+   "ল l: like leaf (IPA: l)",
+   "শ sh: like ship (IPA: ʃ)",
+   "ষ sh: like ship (IPA: ʃ)",
+   "স s/sh: generally like ship (IPA: ʃ); in loanwords and before dental consonants, like sip (IPA: s)",
+   "হ h: like behind (IPA: ɦ)",
+   "ড় rr: like American larder (IPA: ɽ)",
+   "ঢ় rrh: aspiration of the above consonant (IPA: ɽʰ)",
+   "য় e: semivocalic e (IPA: e̯)",
+   "ৎ t: like tick but dental (IPA: t̪)",
+   "ং ng: like sing (IPA: ŋ)",
+   "ঃ h: like head (IPA: h)",
+   "Some of the above consonants, especially ব, ম, য and ঃ, can be silent and double the previous or following consonant. The silent য can be identified in the form of ্য (for example, বিদ্যা BEED-dah).",
+   "The distinction between র, ড় and ঢ় is not always necessary and some speakers merge two or all of the three consonants into one.",
+   "ঁ n: nasalises the vowel",
+   "Bengali also use several multigraphs, which represent certain pronunciations, including diphthongs.",
+   "অই oi: like boy (IPA: ɔi̯)",
+   "অয় oi: roughly like straw end (IPA: ɔe̯)",
+   "আই igh: like buy (IPA: ai̯)",
+   "আয় igh: no English equivalent, pronounce A in father and E in end together (IPA: ae̯)",
+   "আও ow: roughly like ciao (IPA: ao̯)",
+   "আউ ow: like how (IPA: au̯)",
+   "উই wee: like window (IPA: ui̯)",
+   "ওয়া wah: like wander (IPA: o̯a)",
+   "ক্ষ kh: like sinkhole at initial (IPA: kʰ); like a double \"kh\" elsewhere (IPA: kʰː)",
+   "জ্ঞ‌ g: like go at initial (IPA: ɡ); like a nasalised double hard \"g\" elsewhere (IPA: ɡː)",
+   "শ্ব sh: like ship at initial (IPA: ʃ); like a double \"sh\" elsewhere (IPA: ʃː)",
+   "স্ব sh: like ship at initial (IPA: ʃ); like a double \"sh\" elsewhere (IPA: ʃː)",
+   "হ্ব ubh: u followed by bh",
+   "As a general rule used in this phrasebook, stress the initial syllable of a sentence, phrase or clause.",
+   "Wikivoyage provides pronunciation help in certain contexts such as phrasebooks and destination names. Wikivoyage's pronunciation help mainly uses pseudo-phoneticisation, for which readers can find a simplified pronunciation guide."
+  ],
+  "register": [],
+  "phrases": [
+   {
+    "en": "OPEN",
+    "t": "খোলা",
+    "pron": "KHOH-lah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "CLOSED",
+    "t": "বন্ধ",
+    "pron": "BAWN-dhoh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "ENTRANCE",
+    "t": "প্রবেশ",
+    "pron": "PROH-baysh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "EXIT",
+    "t": "প্রস্থান / বাহির",
+    "pron": "PROHSS-thahn / BAH-heer",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "PUSH",
+    "t": "ঠেলুন",
+    "pron": "TTHAY-loon",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "PULL",
+    "t": "টানুন",
+    "pron": "TTAH-noon",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "TOILET",
+    "t": "শৌচাগার / প্রসাধন / বাথরুম (BAHTH-room)",
+    "pron": "SHOH-chah-gahr / PROH-shah-dhohn",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "MEN",
+    "t": "পুরুষ (POO-roosh)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "WOMEN",
+    "t": "মহিলা (MOH-hee-lah) / নারী",
+    "pron": "NAH-ree",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "FORBIDDEN",
+    "t": "নিষিদ্ধ (NEE-seed-dhoh) / নিষেধ (NEE-shaydh)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "নমস্কার",
+    "pron": "NAW-mohsh-kahr",
+    "note": "Hindu",
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "আসসালামু আলাইকুম",
+    "pron": "AHSS-sah-lah-moo ah-laee-koom",
+    "note": "Muslim",
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "হ্যালো",
+    "pron": "HA-loh",
+    "note": "at phone",
+    "section": "Basics"
+   },
+   {
+    "en": "Hi.",
+    "t": "সালাম",
+    "pron": "SAH-lahm",
+    "note": "Muslim",
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "কেমন আছেন? (KA-mohn ah-chhayn?)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "কেমন আছ? (KA-mohn ah-chhoh?)",
+    "pron": null,
+    "note": "familiar",
+    "section": "Basics"
+   },
+   {
+    "en": "Fine, thank you.",
+    "t": "ভালো আছি, ধন্যবাদ।",
+    "pron": "BHAH-loh ah-chhi, DHOHN-noh-bahd",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "আপনার নাম কী?",
+    "pron": "AHP-nahr nahm kee?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "তোমার নাম কী?",
+    "pron": "TOH-mahr nahm kee?",
+    "note": "familiar",
+    "section": "Basics"
+   },
+   {
+    "en": "My name is ______.",
+    "t": "আমার নাম ______। / আমি ______।",
+    "pron": "AH-mahr nahm ______ / AH-mee ______",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Nice to meet you.",
+    "t": "আপনার সাথে পরিচয় করে ভালো লাগল।",
+    "pron": "AHP-nahr shah-thay poh-ree-choi koh-ray bhah-loh lahg-loh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Nice to meet you.",
+    "t": "তোমার সাথে দেখা করে ভালো লাগল।",
+    "pron": "TOH-mahr shah-thay da-khah koh-ray bhah-loh lahg-loh",
+    "note": "familiar",
+    "section": "Basics"
+   },
+   {
+    "en": "Please.",
+    "t": "দয়া করুন।",
+    "pron": "DOI-ah koh-roon",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please.",
+    "t": "দয়া করো।",
+    "pron": "DOI-ah kaw-roh",
+    "note": "familiar",
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you.",
+    "t": "ধন্যবাদ।",
+    "pron": "DHOHN-noh-bahd",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "You're welcome.",
+    "t": "স্বাগত।‌",
+    "pron": "SHAH-gaw-toh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes.",
+    "t": "হ্যাঁ।",
+    "pron": "HAN",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No.",
+    "t": "না।",
+    "pron": "NAH",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "এই যে!",
+    "pron": "AY-ee jay!",
+    "note": "getting attention",
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "এই!",
+    "pron": "AY-ee!",
+    "note": "getting attention, informal",
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "ক্ষমা/মাফ করবেন।",
+    "pron": "KHAW-mah/mahph kohr-bayn",
+    "note": "begging pardon",
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "ক্ষমা/মাফ করো।",
+    "pron": "KHAW-mah/mahph kaw-roh",
+    "note": "begging pardon, informal",
+    "section": "Basics"
+   },
+   {
+    "en": "I'm sorry.",
+    "t": "আমি দুঃখিত / আমায় ক্ষমা/মাফ করবেন।",
+    "pron": "AH-mee doock-khee-toh / AH-migh khaw-mah/mahph kohr-bayn",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I'm sorry.",
+    "t": "আমায় ক্ষমা/মাফ করো।",
+    "pron": "AH-migh hhaw-mah/mahph kaw-roh",
+    "note": "familiar",
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye.",
+    "t": "বিদায়।",
+    "pron": "Bee-digh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye.",
+    "t": "খোদা/আল্লা হাফেজ।",
+    "pron": "KHOH-dah/AHL-lah hah-phayz",
+    "note": "Muslim",
+    "section": "Basics"
+   },
+   {
+    "en": "Bye.",
+    "t": "টাটা। / বাইবাই।",
+    "pron": "TTAH-ttah / BIGH-bigh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I can't speak Bengali [well].",
+    "t": "আমি বাংলা [ভালো] বলতে পারি না।",
+    "pron": "AH-mee bahng-lah [BHAH-loh] bohl-tay pah-ree nah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak English?",
+    "t": "আপনি কি ইংরেজিতে বলতে পারেন?",
+    "pron": "AHP-nee kee eeng-ray-jee-tay bohl-tay pah-rayn?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak English?",
+    "t": "ইংরেজি বলো?",
+    "pron": "EENG-ray-jee baw-loh?",
+    "note": "familiar",
+    "section": "Basics"
+   },
+   {
+    "en": "Is there someone here who speaks English?",
+    "t": "এখানে ইংরেজি জানা লোক আছে?",
+    "pron": "AY-khah-nay eeng-ray-jee jah-nah lohk achhe?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Help!",
+    "t": "বাঁচাও!",
+    "pron": "BAHN-chow",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Help!",
+    "t": "বাঁচান!",
+    "pron": "BAHN-chahn",
+    "note": "formal",
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning.",
+    "t": "শুভ সকাল।",
+    "pron": "SHOO-bhoh shaw-kahl",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning.",
+    "t": "সুপ্রভাত।",
+    "pron": "SHOO-proh-bhaht",
+    "note": "formal",
+    "section": "Basics"
+   },
+   {
+    "en": "Good evening.",
+    "t": "শুভ সন্ধ্যা।",
+    "pron": "SHOO-bhoh shohn-dhah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night.",
+    "t": "শুভ রাত্রি।",
+    "pron": "SOO-bhoh rah-tree",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night",
+    "t": "ভাল ঘুম হোক।",
+    "pron": "BHAH-loh ghoom hok",
+    "note": "to sleep",
+    "section": "Basics"
+   },
+   {
+    "en": "Good night",
+    "t": "শুভ নিদ্রা।",
+    "pron": "SHOO-bhoh nee-drah",
+    "note": "to sleep, formal",
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand.",
+    "t": "আমি বুঝতে পারছি না।",
+    "pron": "AH-mee boojh-tay pahr-chhee nah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where is the toilet?",
+    "t": "শৌচাগারটা কোন দিকে?",
+    "pron": "SHOH-chah-gahr-ttah kohn dee-kay?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Leave me alone.",
+    "t": "আমাকে একা ছেড়ে দিন/দাও।",
+    "pron": "AH-mah-kay a-kah chhay-rray deen/dow",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Don't touch me.",
+    "t": "দয়া করে আমাকে ছোঁবেন না।",
+    "pron": "DAW-eah koh-ray ah-mah-kay chhohn-bayn nah",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Don't touch me.",
+    "t": "আমাকে ছুঁয়ো না।",
+    "pron": "AH-mah-kay chhoon-oh nah",
+    "note": "familiar",
+    "section": "Problems"
+   },
+   {
+    "en": "I'll call the police.",
+    "t": "আমি পুলিশ ডাকব।",
+    "pron": "AH-mee poo-leesh ddahck-boh",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Police!",
+    "t": "পুলিশ!",
+    "pron": "POO-leesh!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Stop! Thief!",
+    "t": "থাম, থাম! চোর কোথাকার!",
+    "pron": "THAHM, THAHM! CHOHR koh-thah-kahr!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need your help.",
+    "t": "আপনার সাহায্য চাই।",
+    "pron": "AHP-nahr shah-haj-joh chigh",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need your help.",
+    "t": "তোমার সাহায্য চাই।",
+    "pron": "TOH-mahr shah-haj-joh chigh",
+    "note": "familiar",
+    "section": "Problems"
+   },
+   {
+    "en": "It's an emergency.",
+    "t": "এটা জরুরি সময়।",
+    "pron": "eta joh-roo-ree shoh-moy",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm lost.",
+    "t": "আমি হারিয়ে গিয়েছি। / আমি রাস্তা ভুলে গিয়েছি।; lit. \"I have forgotten (my) road.\"",
+    "pron": "AH-mee hah-ree-ay gee-ay-chhee / AH-mee rahss-tah bhoo-lay gee-ay-chhee",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my bag.",
+    "t": "আমি ব্যাগ হারিয়ে ফেলেছি।",
+    "pron": "AH-mee bag hah-ree-ay phay-lay-chhee",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my wallet.",
+    "t": "আমি মানি ব্যাগ হারিয়ে ফেলেছি।",
+    "pron": "AH-mee mah-nee bag hah-ree-ay phay-lay-chhee",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm sick.",
+    "t": "আমি অসুস্থ্য। / আমার শরীর খারাপ।; lit \"My body (is) bad.\"",
+    "pron": "AH-mee aw-shoosh-thoh / AH-mahr shoh-reer khah-rahp",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need a doctor.",
+    "t": "আমার ডাক্তার লাগবে।",
+    "pron": "AH-mahr ddahk-tahr lahg-bay",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Can I use your phone?",
+    "t": "আমি কি আপনার/তোমার ফোন ব্যবহার করতে পারি?",
+    "pron": "AH-mee kee ahp-nahr/toh-mahr phohn ba-boh-hahr kohr-tay pah-ree?",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "০ 0",
+    "t": "শূন্য",
+    "pron": "SHOON-noh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "১ 1",
+    "t": "এক",
+    "pron": "ack",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "২ 2",
+    "t": "দুই",
+    "pron": "dwee",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "৩ 3",
+    "t": "তিন",
+    "pron": "teen",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "৪ 4",
+    "t": "চার",
+    "pron": "chahr",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "৫ 5",
+    "t": "পাঁচ",
+    "pron": "pahnch",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "৬ 6",
+    "t": "ছয়",
+    "pron": "chhoi",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "৭ 7",
+    "t": "সাত",
+    "pron": "shaht",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "৮ 8",
+    "t": "আট",
+    "pron": "ahtt",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "৯ 9",
+    "t": "নয়",
+    "pron": "noi",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "১০ 10",
+    "t": "দশ",
+    "pron": "dawsh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "১১ 11",
+    "t": "এগারো",
+    "pron": "A-gah-roh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "১২ 12",
+    "t": "বারো",
+    "pron": "BAH-roh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "১৩ 13",
+    "t": "তেরো",
+    "pron": "TAY-roh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "১৪ 14",
+    "t": "চোদ্দো",
+    "pron": "CHOHD-doh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "১৫ 15",
+    "t": "পনেরো",
+    "pron": "POH-nay-roh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "১৬ 16",
+    "t": "ষোলো",
+    "pron": "SHOH-loh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "১৭ 17",
+    "t": "সতেরো",
+    "pron": "SHAW-tay-roh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "১৮ 18",
+    "t": "আঠারো",
+    "pron": "AH-tthah-roh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "১৯ 19",
+    "t": "উনিশ",
+    "pron": "OO-neesh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "২০ 20",
+    "t": "বিশ/কুড়ি",
+    "pron": "beesh/KOO-rree",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "২১ 21",
+    "t": "একুশ",
+    "pron": "AY-koosh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "২২ 22",
+    "t": "বাইশ",
+    "pron": "bighsh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "২৩ 23",
+    "t": "তেইশ",
+    "pron": "taysh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "৩০ 30",
+    "t": "ত্রিশ/তিরিশ",
+    "pron": "treesh/TEE-reesh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "৪০ 40",
+    "t": "চল্লিশ",
+    "pron": "CHOHL-leesh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "৫০ 50",
+    "t": "পঞ্চাশ",
+    "pron": "PAWN-chash",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "৬০ 60",
+    "t": "ষাট",
+    "pron": "shatt",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "৭০ 70",
+    "t": "সত্তর",
+    "pron": "SHOT-tohr",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "৮০ 80",
+    "t": "আশি",
+    "pron": "AH-shee",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "৯০ 90",
+    "t": "নব্বই",
+    "pron": "NOHB-boi",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "১০০ 100",
+    "t": "একশো",
+    "pron": "ACK-shoh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "১০০০ 1000",
+    "t": "(এক) হাজার",
+    "pron": "(ack) HAH-jahr",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "২০০০ 2000",
+    "t": "দুই হাজার",
+    "pron": "DWEE hah-jahr",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "১০,০০০ 10,000",
+    "t": "দশ হাজার",
+    "pron": "DAWSH hah-jahr",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "১,০০,০০০ 1,00,000",
+    "t": "(এক) লাখ/লক্ষ",
+    "pron": "(ack) LAHKH/LOHCK-khoh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "১০,০০,০০০ 10,00,000",
+    "t": "দশ লাখ/লক্ষ",
+    "pron": "dawsh LAHKH/LOHCK-khoh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "১,০০,০০,০০০ 1,00,00,000",
+    "t": "(এক) কোটি",
+    "pron": "(ack) KOH-ttee",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "number _____",
+    "t": "নম্বর _____",
+    "pron": "NAWM-bohr _____",
+    "note": "train, bus, etc.",
+    "section": "Numbers"
+   },
+   {
+    "en": "half",
+    "t": "অর্ধেক / আধ",
+    "pron": "AWR-dhayck / ahdh / informal",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "now",
+    "t": "আজ/এখন",
+    "pron": "ahj/A-khohn",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "later",
+    "t": "কাল / পরশু",
+    "pron": "kahl / POHR-shoo",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "before",
+    "t": "আগে",
+    "pron": "AH-gay",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "dawn",
+    "t": "ভোর",
+    "pron": "bhohr",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "morning",
+    "t": "সকাল",
+    "pron": "SHAW-kahl",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "afternoon",
+    "t": "দুপুর",
+    "pron": "DOO-poor",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "evening",
+    "t": "বিকাল/বিকেল (BEE-kahl/BEE-kayl)",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "dusk",
+    "t": "সন্ধ্যা / সাঁঝ",
+    "pron": "SHOHN-dhah / shahnjh / informal",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "night",
+    "t": "রাত/রাত্রি",
+    "pron": "raht/RAH-tree",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "one o'clock AM",
+    "t": "রাত একটা",
+    "pron": "RAHT ack-ttah",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock AM",
+    "t": "রাত দুইটা/দুটো",
+    "pron": "RAHT dwee-ttah/doo-ttoh",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "noon",
+    "t": "মধ্যাহ্ন/দুপুর (MOHD-dhahn-noh/DOO-poor)",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "one o'clock PM",
+    "t": "দুপুর একটা",
+    "pron": "DOO-poor ak-ttah",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock PM",
+    "t": "দুপুর দুইটা",
+    "pron": "DOO-poor dwee-ttah/doo-ttoh",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "midnight",
+    "t": "মধ্যরাত্রি / দুপুর রাত / মাঝরাত",
+    "pron": "MOHD-dhoh-rah-tree / DOO-poor raht / MAHJH-raht / informal",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "_____ second",
+    "t": "_____ সেকেন্ড",
+    "pron": "_____ SAY-kayndd",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ minute",
+    "t": "_____ মিনিট",
+    "pron": "_____ MEE-neett",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ hour",
+    "t": "_____ ঘণ্টা",
+    "pron": "_____ GHAWN-ttah",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ day",
+    "t": "_____ দিন",
+    "pron": "_____ deen",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ week",
+    "t": "_____ সপ্তাহ/হপ্তা",
+    "pron": "_____ SHAWP-tah-hoh/HAWP-tah",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ month",
+    "t": "_____ মাস",
+    "pron": "_____ MAHSH",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ year",
+    "t": "_____ বছর",
+    "pron": "_____ BAW-chhohr",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ decade",
+    "t": "_____ দশক",
+    "pron": "_____ DAW-shohk",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ century/centuries",
+    "t": "_____ শতাব্দী/শতক",
+    "pron": "_____ SHAW-tahb-dee/SHAW-tohk",
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "_____ millennium/millennia",
+    "t": "_____ সহস্রাব্দ",
+    "pron": "_____ SHAW-hohss-rahb-doh",
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "daily",
+    "t": "দৈনিক",
+    "pron": "DOI-neeck",
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "weekly",
+    "t": "সাপ্তাহিক",
+    "pron": "SHAHP-tah-heeck",
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "biweekly",
+    "t": "পাক্ষিক",
+    "pron": "PAHCK-kheeck",
+    "note": "every two weeks",
+    "section": "Duration"
+   },
+   {
+    "en": "monthly",
+    "t": "মাসিক",
+    "pron": "MAH-sheeck",
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "bimonthly",
+    "t": "দ্বৈমাসিক",
+    "pron": "DOI-mah-sheeck",
+    "note": "every two months",
+    "section": "Duration"
+   },
+   {
+    "en": "quarterly",
+    "t": "ত্রৈমাসিক; lit. \"trimonthly\"",
+    "pron": "TROI-mah-sheeck",
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "biannual",
+    "t": "ষাণ্মাসিক; lit. \"six-monthly\"",
+    "pron": "SHAHN-mah-sheeck",
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "annual",
+    "t": "বার্ষিক",
+    "pron": "BAHR-sheeck",
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "today",
+    "t": "আজ/এখন",
+    "pron": "ahj/A-khohn",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "yesterday",
+    "t": "গতকাল",
+    "pron": "GAW-toh-kahl",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "day before yesterday",
+    "t": "গত পরশু",
+    "pron": "GAW-toh pohr-shoo",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "tomorrow",
+    "t": "আগামীকাল / কাল",
+    "pron": "AH-gah-mee-kahl / kahl / informal",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "day after tomorrow",
+    "t": "পরশু",
+    "pron": "POHR-shoo",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "this week",
+    "t": "এই সপ্তাহ",
+    "pron": "AY-ee shawp-tah-hoh",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "last week",
+    "t": "গত সপ্তাহ",
+    "pron": "GAW-toh shawp-tah-hoh",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "next week",
+    "t": "আগামী সপ্তাহ",
+    "pron": "AH-gah-mee shawp-tah-hoh",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "weekend",
+    "t": "সপ্তাহান্ত",
+    "pron": "SHAWP-tah-hahn-toh",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Sunday",
+    "t": "রবিবার / রোববার",
+    "pron": "ROH-bee-bahr / ROHB-bahr / informal",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Monday",
+    "t": "সোমবার",
+    "pron": "SHOHM-bahr",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Tuesday",
+    "t": "মঙ্গলবার",
+    "pron": "MOHNG-gohl-bahr",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Wednesday",
+    "t": "বুধবার",
+    "pron": "BOODH-bahr",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Thursday",
+    "t": "বৃহস্পতিবার",
+    "pron": "BRee-hohsh-poh-tee-bahr",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Friday",
+    "t": "শুক্রবার / জুম্মাবার",
+    "pron": "SHOOCK-roh-bahr / JOOM-mah-bahr / Muslim, referencing the day of Jumu'ah",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Saturday",
+    "t": "শনিবার",
+    "pron": "SHOH-nee-bahr",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "calendar",
+    "t": "ক্যালেন্ডার / পঞ্জিকা (especially for traditional calendars)",
+    "pron": "KA-lehn-ddahr / POHN-jee-kah",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "Bengali year",
+    "t": "বঙ্গাব্দ / বাংলা সন/সাল",
+    "pron": "BAWNG-gahb-doh / BAHNG-lah shawn/shahl",
+    "note": "BS",
+    "section": "Months"
+   },
+   {
+    "en": "Anno Domini (AD) / Common Era",
+    "t": "খ্রিস্টাব্দ; lit. \"Christ-year\" / ইংরেজি সন/সাল; lit. \"English year\" (Anno Domini/Common Era was introduced in Bengal by the British)",
+    "pron": "KHREESH-ttahb-doh / EENG-ray-jee shawn/shahl",
+    "note": "CE",
+    "section": "Months"
+   },
+   {
+    "en": "Before Christ (BC) / Before Common Era",
+    "t": "খ্রিস্টপূর্ব",
+    "pron": "KHREESH-ttoh-poor-boh",
+    "note": "BCE",
+    "section": "Months"
+   },
+   {
+    "en": "January",
+    "t": "জানুয়ারি",
+    "pron": "JAH-noo-ah-ree",
+    "note": null,
+    "section": "Gregorian calendar"
+   },
+   {
+    "en": "February",
+    "t": "ফেব্রুয়ারি",
+    "pron": "PHAYB-roo-ah-ree",
+    "note": null,
+    "section": "Gregorian calendar"
+   },
+   {
+    "en": "March",
+    "t": "মার্চ",
+    "pron": "mahrch",
+    "note": null,
+    "section": "Gregorian calendar"
+   },
+   {
+    "en": "April",
+    "t": "এপ্রিল",
+    "pron": "AYP-reel",
+    "note": null,
+    "section": "Gregorian calendar"
+   },
+   {
+    "en": "May",
+    "t": "মে",
+    "pron": "may",
+    "note": null,
+    "section": "Gregorian calendar"
+   },
+   {
+    "en": "June",
+    "t": "জুন",
+    "pron": "joon",
+    "note": null,
+    "section": "Gregorian calendar"
+   },
+   {
+    "en": "July",
+    "t": "জুলাই",
+    "pron": "JOO-ligh",
+    "note": null,
+    "section": "Gregorian calendar"
+   },
+   {
+    "en": "August",
+    "t": "আগস্ট",
+    "pron": "AH-gohshtt",
+    "note": null,
+    "section": "Gregorian calendar"
+   },
+   {
+    "en": "September",
+    "t": "সেপ্টেম্বর",
+    "pron": "SAYP-ttehm-bawr",
+    "note": null,
+    "section": "Gregorian calendar"
+   },
+   {
+    "en": "October",
+    "t": "অক্টোবর",
+    "pron": "AWK-ttoh-bawr",
+    "note": null,
+    "section": "Gregorian calendar"
+   },
+   {
+    "en": "November",
+    "t": "নভেম্বর",
+    "pron": "NAW-bhaym-bawr",
+    "note": null,
+    "section": "Gregorian calendar"
+   },
+   {
+    "en": "December",
+    "t": "ডিসেম্বর",
+    "pron": "Dee-saym-bawr",
+    "note": null,
+    "section": "Gregorian calendar"
+   },
+   {
+    "en": "Boishakh",
+    "t": "বৈশাখ",
+    "pron": "BOI-shahkh",
+    "note": null,
+    "section": "Bengali calendar"
+   },
+   {
+    "en": "Joishtho",
+    "t": "জ্যৈষ্ঠ",
+    "pron": "JOISH-tthoh",
+    "note": null,
+    "section": "Bengali calendar"
+   },
+   {
+    "en": "Asharh",
+    "t": "আষাঢ়",
+    "pron": "AH-shahrrh",
+    "note": null,
+    "section": "Bengali calendar"
+   },
+   {
+    "en": "Srabon",
+    "t": "শ্রাবণ",
+    "pron": "SRAH-bohn",
+    "note": null,
+    "section": "Bengali calendar"
+   },
+   {
+    "en": "Bhadro",
+    "t": "ভাদ্র",
+    "pron": "BHAH-droh",
+    "note": null,
+    "section": "Bengali calendar"
+   },
+   {
+    "en": "Ashwin",
+    "t": "আশ্বিন",
+    "pron": "AHSH-sheen",
+    "note": null,
+    "section": "Bengali calendar"
+   },
+   {
+    "en": "Kartik",
+    "t": "কার্তিক",
+    "pron": "KAHR-teeck",
+    "note": null,
+    "section": "Bengali calendar"
+   },
+   {
+    "en": "Ogrohayon",
+    "t": "অগ্রহায়ণ",
+    "pron": "AWG-roh-high-ohn",
+    "note": null,
+    "section": "Bengali calendar"
+   },
+   {
+    "en": "Poush",
+    "t": "পৌষ",
+    "pron": "poush",
+    "note": null,
+    "section": "Bengali calendar"
+   },
+   {
+    "en": "Magh",
+    "t": "মাঘ",
+    "pron": "mahgh",
+    "note": null,
+    "section": "Bengali calendar"
+   },
+   {
+    "en": "Falgun",
+    "t": "ফাল্গুন",
+    "pron": "PHAHL-goon",
+    "note": null,
+    "section": "Bengali calendar"
+   },
+   {
+    "en": "Choitro",
+    "t": "চৈত্র",
+    "pron": "CHOIT-roh",
+    "note": null,
+    "section": "Bengali calendar"
+   },
+   {
+    "en": "9:45 AM",
+    "t": "সকাল পৌনে দশটা",
+    "pron": "SHAW-kahl poh-neh dawsh-ttah",
+    "note": null,
+    "section": "Writing time and date"
+   },
+   {
+    "en": "January 23, 2017",
+    "t": "২০১৭ সালের ২৩-এ জানুয়ারি",
+    "pron": "DU-hah-jahr shaw-teh-roh shah-lehr tay-sheh jah-noo-ah-ree",
+    "note": null,
+    "section": "Writing time and date"
+   },
+   {
+    "en": "season",
+    "t": "ঋতু / মরসুম",
+    "pron": "REE-too / MOHR-shoom",
+    "note": null,
+    "section": "Seasons"
+   },
+   {
+    "en": "summer",
+    "t": "গ্রীষ্ম",
+    "pron": "GREESH-shohn",
+    "note": null,
+    "section": "Seasons"
+   },
+   {
+    "en": "monsoon",
+    "t": "বর্ষা",
+    "pron": "BAWR-shah",
+    "note": null,
+    "section": "Seasons"
+   },
+   {
+    "en": "autumn",
+    "t": "শরৎ",
+    "pron": "SHAW-roht",
+    "note": null,
+    "section": "Seasons"
+   },
+   {
+    "en": "hemanta",
+    "t": "হেমন্ত",
+    "pron": "HAY-mohn-toh",
+    "note": "late autumn/early winter",
+    "section": "Seasons"
+   },
+   {
+    "en": "winter",
+    "t": "শীত",
+    "pron": "sheet",
+    "note": null,
+    "section": "Seasons"
+   },
+   {
+    "en": "spring",
+    "t": "বসন্ত",
+    "pron": "BAW-shohn-toh",
+    "note": null,
+    "section": "Seasons"
+   },
+   {
+    "en": "Happy birthday!",
+    "t": "শুভ জন্মদিন।",
+    "pron": "SHOO-bhoh jawn-moh-deen",
+    "note": null,
+    "section": "Holidays"
+   },
+   {
+    "en": "Happy New Year!",
+    "t": "নতুন বছরের শুভেচ্ছা। / শুভ নববর্ষ।",
+    "pron": "NOH-toon baw-chhoh-rehr shoo-bhehch-chhah / SHOO-bhoh naw-boh-bawr-shoh",
+    "note": null,
+    "section": "Holidays"
+   },
+   {
+    "en": "Makar Sankranti",
+    "t": "মকর সংক্রান্তি / পৌষ সংক্রান্তি (reflecting the fact that it happens at the end of Poush)",
+    "pron": "MAW-kohr shawng-krahn-tee / POHSH shawng-krahn-tee",
+    "note": null,
+    "section": "Holidays"
+   },
+   {
+    "en": "Ekushey February",
+    "t": "একুশে ফেব্রুয়ারি / অমর একুশে",
+    "pron": "AY-koo-shay phay-broo-ah-ree / AW-mohr eh-koo-sheh",
+    "note": "February 21",
+    "section": "Holidays"
+   },
+   {
+    "en": "Happy Holi!",
+    "t": "দোলের শুভেচ্ছা। (referencing Dol Purnima)",
+    "pron": "DOH-layr shoo-bhehch-chhah",
+    "note": null,
+    "section": "Holidays"
+   },
+   {
+    "en": "Pohela Falgun",
+    "t": "পহেলা ফাল্গুন",
+    "pron": "PAW-heh-lah phahl-goon",
+    "note": null,
+    "section": "Holidays"
+   },
+   {
+    "en": "Basanta Utsab",
+    "t": "বসন্ত উৎসব",
+    "pron": "BAW-shohn-toh oot-shawb",
+    "note": null,
+    "section": "Holidays"
+   },
+   {
+    "en": "Pohela Boishakh",
+    "t": "পহেলা বৈশাখ / পয়লা বৈশাখ",
+    "pron": "PAW-heh-lah boi-shahkh / PAW-eh-lah boi-shahkh",
+    "note": "first day of Boishakh, Bengali New Year",
+    "section": "Holidays"
+   },
+   {
+    "en": "Ramadan",
+    "t": "রমজান",
+    "pron": "RAWM-jahn",
+    "note": null,
+    "section": "Holidays"
+   },
+   {
+    "en": "Happy Eid!",
+    "t": "ঈদ মোবারক।",
+    "pron": "EED moh-bah-rawck",
+    "note": null,
+    "section": "Holidays"
+   },
+   {
+    "en": "Jai Hind!",
+    "t": "জয় হিন্দ!",
+    "pron": "JOI heend",
+    "note": "Indian Independence Day",
+    "section": "Holidays"
+   },
+   {
+    "en": "Happy Durga Puja!",
+    "t": "শুভ দুর্গাপূজা। / শুভ শারদীয়া।; lit \"happy autumnal (feminine)\"",
+    "pron": "SHOO-bhoh door-gah-poo-jah / SHOO-bhoh shah-roh-diah",
+    "note": null,
+    "section": "Holidays"
+   },
+   {
+    "en": "Happy Diwali!",
+    "t": "শুভ দীপাবলি।",
+    "pron": "SHOO-bhoh dee-pah-boh-lee",
+    "note": null,
+    "section": "Holidays"
+   },
+   {
+    "en": "Christmas",
+    "t": "বড়দিন; lit \"big day\"",
+    "pron": "BAW-rroh-deen",
+    "note": null,
+    "section": "Holidays"
+   },
+   {
+    "en": "black",
+    "t": "কালো",
+    "pron": "KAH-loh",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "white",
+    "t": "সাদা",
+    "pron": "SHAH-dah",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "gray",
+    "t": "ধূসর",
+    "pron": "DHOO-shawr",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "red",
+    "t": "লাল",
+    "pron": "lahl",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "blue",
+    "t": "নীল",
+    "pron": "neel",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "yellow",
+    "t": "হলুদ",
+    "pron": "HOH-lood",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "green",
+    "t": "সবুজ",
+    "pron": "SHOH-booj",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "orange",
+    "t": "কমলা (KAW-moh-lah or KAWM-lah)",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "purple",
+    "t": "বেগুনি",
+    "pron": "BEH-goo-nee",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "brown",
+    "t": "বাদামি / খয়েরি",
+    "pron": "BAH-dah-mee / KHAW-eh-ree",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "pink",
+    "t": "গোলাপি",
+    "pron": "GOH-lah-pee",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "How much is a ticket to _____?",
+    "t": "_____ যাওয়ার টিকিট কত?",
+    "pron": "_____ JAH-wahr TTee-keett KAW-toh?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "One ticket to _____, please.",
+    "t": "_____ যাওয়ার একটা টিকিট, প্লিজ়।",
+    "pron": "_____ JAH-wahr ACK-ttah TTee-keett, pleez",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where does this train/bus go?",
+    "t": "ট্রেনটি/বাসটি কোথায় যাবে?",
+    "pron": "TTRAYN-ttee/BAHSH-ttee KOH-thigh JAH-bay?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Does this train/bus stop in _____?",
+    "t": "ট্রেনটি/বাসটি কি _____-এ থামবে?",
+    "pron": "TTRAYN-ttee/BAHSH-ttee kee _____-ay THAHM-bay?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "How do I get to _____?",
+    "t": "কী করে আমি _____ পৌঁছব?",
+    "pron": "KKK koh-ray ah-mee _____ poun-chhoh-boh?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the train station?",
+    "t": "...রেল স্টেশনে",
+    "pron": "rayl sttay-shawn-ay",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the bus station?",
+    "t": "...বাস স্ট্যান্ডে",
+    "pron": "bahss sttan-dday",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the airport?",
+    "t": "...বিমানবন্দরে",
+    "pron": "bee-mahn-bawn-doh-ray",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...downtown?",
+    "t": "...শহরকেন্দ্রে",
+    "pron": "shaw-hohr-kaynd-ray",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the youth hostel?",
+    "t": "...যুবনিবাসে/হস্টেলে",
+    "pron": "joo-boh-nee-bah-shay/hohss-ttay-lay",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the _____ hotel?",
+    "t": "..._____ হোটেলে",
+    "pron": "_____ hoh-ttay-lay",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the American/Canadian/Australian/British consulate?",
+    "t": "আমেরিকান/কানাডীয়/অস্ট্রেলীয়/ব্রিটিশ দূতাবাসে",
+    "pron": "ah-may-ree-kahn/kah-nah-ddee-oh/awss-ttray-lee-oh/bree-tteesh doo-tah-bah-she",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Where are there a lot of...",
+    "t": "...কোথায় পাবো?",
+    "pron": "... koh-thigh pah-boh?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...hotels?",
+    "t": "...হোটেল",
+    "pron": "HOH-ttayl",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...restaurants?",
+    "t": "...রেস্তোরাঁ/রেস্টুরেন্ট",
+    "pron": "rayss-toh-rahn/rayss-ttoo-rayntt",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "..bars?",
+    "t": "...মদের দোকান/বার",
+    "pron": "maw-dayr doh-kahn/bahr",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...sites to see?",
+    "t": "...দর্শনীয় স্থান",
+    "pron": "dawr-shoh-nee-yoh sthahn",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Can you show me on the map?",
+    "t": "মানচিত্রে এটা দেখাবেন?",
+    "pron": "MAHN-cheet-ray ay-ttah da-khah-bayn?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "street",
+    "t": "রাস্তা",
+    "pron": "RAHSH-tah",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn left.",
+    "t": "বামদিকে/বাঁদিকে ঘুরুন/ঘোরো।",
+    "pron": "BAHM-dee-kay/BAHN-dee-kay ghoo-roon/ghoh-roh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn right.",
+    "t": "ডানদিকে ঘুরুন/ঘোরো।",
+    "pron": "DDAHN-dee-kay ghoo-roon/ghoh-roh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "left",
+    "t": "বামদিকে/বাঁদিকে / বাঁয়ে",
+    "pron": "BAHM-dee-kay/BAHN-dee-kay / BAHN-yay / informal",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "right",
+    "t": "ডানদিকে / ডাইনে",
+    "pron": "DDAHN-dee-kay / DDIGH-nay / informal",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "straight ahead",
+    "t": "একদম সোজা",
+    "pron": "ACK-dawm shoh-jah",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "towards the _____",
+    "t": "_____-এর দিকে",
+    "pron": "_____-ayr see-kay",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "past the _____",
+    "t": "_____ পেরিয়ে",
+    "pron": "_____ pay-ree-yay",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "before the _____",
+    "t": "_____-এর আগে",
+    "pron": "_____-ayr ah-gay",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "in front of the _____",
+    "t": "_____-এর সামনে",
+    "pron": "_____-ayr shahm-nay",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "bayind the _____",
+    "t": "_____-এর পিছনে / _____-এর পিছে",
+    "pron": "_____-ayr pee-chhoh-nay / _____-ayr pee-chhay",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Watch for the _____.",
+    "t": "_____ খুঁজুন/খোঁজো।",
+    "pron": "_____ khoon-joon/khohn-joh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "intersection",
+    "t": "মোড়ে",
+    "pron": "MOH-rray",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "intersection",
+    "t": "তেমাথায়",
+    "pron": "TAY-mah-thigh",
+    "note": "three-point",
+    "section": "Directions"
+   },
+   {
+    "en": "intersection",
+    "t": "চৌমাথায়/চৌরাস্তায়/চৌরঙ্গীতে",
+    "pron": "CHOH-mah-thigh/CHOH-rahss-tigh/CHOH-rohng-gee-tay",
+    "note": "four-point",
+    "section": "Directions"
+   },
+   {
+    "en": "inside",
+    "t": "ভিতরে/ভেতরে",
+    "pron": "BHee-toh-ray/BHay-toh-ray",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "outside",
+    "t": "বাইরে",
+    "pron": "BIGH-ray",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "north",
+    "t": "উত্তরে",
+    "pron": "OOT-toh-ray",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "south",
+    "t": "দক্ষিণে",
+    "pron": "DOHCK-khee-nay",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "east",
+    "t": "পূর্বে",
+    "pron": "POOR-bay",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "west",
+    "t": "পশ্চিমে",
+    "pron": "POHSH-chee-may",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Taxi!",
+    "t": "ট্যাক্সি!",
+    "pron": "TTACK-see!",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me to _____, please.",
+    "t": "আমাকে _____-এ পৌঁছে দাও।",
+    "pron": "AH-mah-kay _____-ay pohn-chhay dow",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "How much does it cost to get to _____?",
+    "t": "_____-এ যেতে কত টাকা লাগবে?",
+    "pron": "_____-ay jay-tay kaw-toh ttah-kah lahg-bay?",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Rickshaw!",
+    "t": "রিকশা!",
+    "pron": "REECK-shah!",
+    "note": null,
+    "section": "Rickshaw"
+   },
+   {
+    "en": "Auto!",
+    "t": "অটো!",
+    "pron": "AW-ttoh!",
+    "note": "for auto-rickshaws",
+    "section": "Rickshaw"
+   },
+   {
+    "en": "Can you go to _____?",
+    "t": "_____-এ যাবে?",
+    "pron": "_____-ay jah-bay?",
+    "note": null,
+    "section": "Rickshaw"
+   },
+   {
+    "en": "How much does it cost to get to _____?",
+    "t": "_____-এ যেতে কত টাকা লাগবে?",
+    "pron": "_____-ay jay-tay kaw-toh ttah-kah lahg-bay?",
+    "note": null,
+    "section": "Rickshaw"
+   },
+   {
+    "en": "Can the cost be lower than this?",
+    "t": "এর চেয়ে কম টাকায় হবে না?",
+    "pron": "AYR CHAY-ay kawm ttah-kaay haw-bay nah?",
+    "note": null,
+    "section": "Rickshaw"
+   },
+   {
+    "en": "Do you have any rooms available?",
+    "t": "কোনো রুম ভাড়া পাওয়া যাবে?",
+    "pron": "KOH-noh room bhah-rrah pah-wah jah-bay?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "How much is a room for one person/two people?",
+    "t": "এক/দুই জনের ভাড়া কত?",
+    "pron": "ACK/DWEE joh-nehr bhah-rrah kaw-toh?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Does the room come with...",
+    "t": "রুমে কি...আছে?",
+    "pron": "ROO-meh kih...ah-chhay?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bedsheets?",
+    "t": "চাদর",
+    "pron": "chah-dohr",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a bathroom?",
+    "t": "বাথরুম",
+    "pron": "bahth-room",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a telephone?",
+    "t": "টেলিফোন",
+    "pron": "tteh-lee-phohn",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a TV?",
+    "t": "টিভি",
+    "pron": "ttee-bhee",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "May I see the room first?",
+    "t": "আমি কি রুমটি আগে দেখতে পারি?",
+    "pron": "AH-mee kih room-ttee ah-gay dehkh-tay pah-ree?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have anything quieter?",
+    "t": "এর চেয়ে শান্ত রুম আছে?",
+    "pron": "AYR chay-ay shahn-toh room ah-chhay?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bigger?",
+    "t": "বড়",
+    "pron": "baw-rroh",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cleaner?",
+    "t": "পরিষ্কার",
+    "pron": "poh-reesh-kahr",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cheaper?",
+    "t": "সস্তা",
+    "pron": "shawss-tah",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "ঠিক আছে, আমি এই রুমটি নেব।",
+    "pron": "THHEECK ah-chhay, ah-mee ay room-ttee nay-boh",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I will stay for _____ night(s).",
+    "t": "আমি _____ রাত থাকব।",
+    "pron": "AH-mee _____ raht thahck-boh.",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you suggest another hotel?",
+    "t": "আপনি কি অন্য কোনো হোটেলের নাম বলতে পারবেন?",
+    "pron": "AHP-nee ki ohn-noh koh-noh hoh-tteh-lehr nahm bohl-teh pahr-behn?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have a safe?",
+    "t": "আপনার কাছে কি সিন্দুক/সেফ আছে?",
+    "pron": "AHP-nahr kah-chheh kee sheen-doock/seph ah-chheh?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...lockers?",
+    "t": "লকার",
+    "pron": "law-kahr",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Is breakfast/supper included?",
+    "t": "নাস্তা/রাতের খাবার নিয়ে?",
+    "pron": "NAHSS-tah/RAH-tehr khah-bahr nee-ay?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "What time is breakfast/supper?",
+    "t": "নাস্তা/রাতের খাবার কয়টায়?",
+    "pron": "NAHSS-tah/RAH-tehr khah-bahr koi-ttigh?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Please clean my room.",
+    "t": "ঘরটা পরিষ্কার করুন।",
+    "pron": "GHAWR-ttah poh-reesh-kahr koh-roon.",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you wake me at _____?",
+    "t": "আপনি কি আমাকে _____-টায় জাগাতে পারবেন?",
+    "pron": "AHP-nee kih ah-mah-kay _____-ttigh jah-gah-tay pahr-ben?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I want to check out.",
+    "t": "আমি চেক আউট করতে চাই।",
+    "pron": "AH-mee chayck-owtt kohr-tay chigh",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you accept American/Australian/Canadian dollars?",
+    "t": "আপনি কি আমেরিকান/অস্ট্রেলীয়/কানাডীয় ডলার গ্রহণ করেন?",
+    "pron": "AHP-nee kih ah-may-ree-kahn/awss-ttreh-lee-oh/kah-nah-ddee-oh ddaw-lahr groh-hohn kaw-rayn?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept British pounds?",
+    "t": "আপনি কি ব্রিটিশ পাউন্ড গ্রহণ করেন?",
+    "pron": "AHP-nee kih bree-tteesh powndd groh-hohn kaw-rayn?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept euros?",
+    "t": "আপনি কি ইউরো গ্রহণ করেন?",
+    "pron": "AHP-nee kih ew-roh groh-hon kaw-rayn?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept credit cards?",
+    "t": "আপনি কি ক্রেডিট কার্ড গ্রহণ করেন?",
+    "pron": "AHP-nee kih kray-ddeett kahrdd groh-hohn kaw-rayn?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change money for me?",
+    "t": "আপনি কি আমার হয়ে টাকা ভাঙাতে পারবেন?",
+    "pron": "AHP-nee kih ah-mahr hoh-ay ttah-kah bhahng-ah-tay pahr-bayn?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get money changed?",
+    "t": "আমি কোথায় টাকা ভাঙাতে পারি?",
+    "pron": "AH-mee koh-thigh ttah-kah bhahn-ah-tay pah-ree?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change a traveler's check for me?",
+    "t": "আপনি কি আমার হয়ে ট্র্যাভেলার্স চেক ভাঙাতে পারবেন?",
+    "pron": "AHP-nee kee ah-mahr hoh-ay ttra-bhay-lahrss chayck bhahng-ah-tay pahr-bayn?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get a traveler's check changed?",
+    "t": "আমি কোথায় ট্র্যাভেলার্স চেক ভাঙাতে পারি?",
+    "pron": "AH-mee koh-thigh ttra-bhay-lahrss chayck bhahng-ah-tay PAH-ree?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "What is the exchange rate?",
+    "t": "বিনিময় হার কত?",
+    "pron": "BEE-nee-moi hahr kaw-toh?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where is an automatic teller machine (ATM)?",
+    "t": "এটিএম কোথায়?",
+    "pron": "AY-ttee-em koh-thigh?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "A table for one person/two people, please.",
+    "t": "এক/দুই জনের জন্য খাবার দেবেন।",
+    "pron": "ACK/DWEE joh-nehr joh-noh khah-bahr deh-bayn",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look at the menu, please?",
+    "t": "আমি কি মেনুটা দেখতে পারি?",
+    "pron": "AH-mee kee meh-noo-ttah dehkh-tay pah-ree?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look in the kitchen?",
+    "t": "আমি কি রান্নাঘরটা দেখতে পারি?",
+    "pron": "AH-mee kee rah-nah-ghawr-ttah dehkh-tay pah-ree?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I'm a vegetarian.",
+    "t": "আমি নিরামিষ।",
+    "pron": "AH-mee nee-rah-meesh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I'm a non-vegetarian.",
+    "t": "আমি আমিষ।",
+    "pron": "AH-mee ah-meesh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat pork.",
+    "t": "আমি শূকরের মাংস খাই না।",
+    "pron": "AH-mee shoo-koh-rayr mahng-shoh khigh nah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat beef.",
+    "t": "আমি গোমাংস খাই না।",
+    "pron": "AH-mee goh-mahng-shoh khigh nah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I only eat halal food.",
+    "t": "আমি শুধু হালাল খাবার খাই।",
+    "pron": "AH-mee shoo-dhoo hah-lahl khah-bahr khigh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "breakfast",
+    "t": "নাস্তা / প্রাতরাশ / সকালের খাবার",
+    "pron": "NAHSS-tah / PRAH-toh-rahsh / SHAW-kah-layr khah-bahr",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "lunch",
+    "t": "দুপুরের খাবার",
+    "pron": "DOO-poo-rayr khah-bahr",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": "জলখাবার",
+    "pron": "JAWL khah-bahr",
+    "note": "meal",
+    "section": "Eating"
+   },
+   {
+    "en": "supper",
+    "t": "রাতের খাবার",
+    "pron": "RAH-tayr KHAH-bahr",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "chicken",
+    "t": "মুরগি",
+    "pron": "MOOR-gee",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beef",
+    "t": "গোমাংস",
+    "pron": "GOH-mahng-shoh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "fish",
+    "t": "মাছ",
+    "pron": "mahchh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "cheese",
+    "t": "পনির",
+    "pron": "POH-neer",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) vegetables",
+    "t": "(টাটকা) সবজি",
+    "pron": "(TTAHTT-kah) SHOHB-jee",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) fruit",
+    "t": "(টাটকা) ফল",
+    "pron": "(TTAHTT-kah) phawl",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "bread",
+    "t": "রুটি",
+    "pron": "ROO-ttee",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "bread",
+    "t": "পাউরুটি",
+    "pron": "POW-roo-ttee",
+    "note": "European bread",
+    "section": "Eating"
+   },
+   {
+    "en": "noodles",
+    "t": "নুডুলস",
+    "pron": "NOO-doolss",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "rice",
+    "t": "ভাত",
+    "pron": "bhaht",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a glass of _____?",
+    "t": "আমি কি এক গ্লাস _____ পেতে পারি?",
+    "pron": "AH-mee kee ack glahss _____ pay-tay pah-ree?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a cup of _____?",
+    "t": "আমি কি এক কাপ _____ পেতে পারি?",
+    "pron": "AH-mee kee ack kahp _____ pay-tay pah-ree?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a bottle of _____?",
+    "t": "আমি কি এক বোতল _____ পেতে পারি?",
+    "pron": "AH-mee kee ack boh-tohl _____ pay-tay pah-ree?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "coffee",
+    "t": "কফি",
+    "pron": "KAW-phee",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": "চা",
+    "pron": "chah",
+    "note": "drink",
+    "section": "Eating"
+   },
+   {
+    "en": "juice",
+    "t": "সরবৎ",
+    "pron": "SHAWR-boht",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "water",
+    "t": "পানি (usual in Bangladesh) / জল (usual in India, also understood in Bangladesh)",
+    "pron": "PAH-nee / jawl",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salt",
+    "t": "নুন",
+    "pron": "noon",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "black peeper",
+    "t": "গোলমরিচ",
+    "pron": "GOHL-moh-reech",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "butter",
+    "t": "মাখন",
+    "pron": "MAH-khohn",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I'm finished.",
+    "t": "আমার খাওয়া-দাওয়া শেষ।",
+    "pron": "AH-mahr khah-wah dah-wah shaysh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Please clear the plates.",
+    "t": "থালাগুলো সরিয়ে দিন।",
+    "pron": "THAH-lah-goo-loh shoh-ree-ay deen",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Do you serve alcohol?",
+    "t": "আপনাদের দোকানে কি মদ চলে?",
+    "pron": "AHP-nah-dehr DOH-kah-neh kih mawd chaw-leh?",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A bottle, please.",
+    "t": "এক বোতল দিন।",
+    "pron": "ACK boh-tohl deen",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "whiskey",
+    "t": "হুইস্কি",
+    "pron": "HWEESS-kee",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "vodka",
+    "t": "ভদকা",
+    "pron": "BHAWD-kah",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "rum",
+    "t": "রাম",
+    "pron": "rahm",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "One more, please.",
+    "t": "আরেকটু দিন।",
+    "pron": "AH-rayck-ttoo deen",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Cheers!",
+    "t": "চিয়ার্স!",
+    "pron": "CHEE-ahrss!",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have this in my size?",
+    "t": "এটা কি আমার সাইজে হবে?",
+    "pron": "AY-ttah kee ah-mahr sigh-jayr haw-bay?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "How much is this?",
+    "t": "এটার দাম কত?",
+    "pron": "AY-ttahr dahm kaw-toh?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "That's too expensive.",
+    "t": "এটার দাম অনেক বেশি।",
+    "pron": "AY-ttahr dahm aw-nayk bay-shee",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Would you take _____?",
+    "t": "আপনি কি _____ নেন?",
+    "pron": "AHP-nee kee _____ nan?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "expensive",
+    "t": "দামি",
+    "pron": "dah-mee",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "cheap",
+    "t": "সস্তা",
+    "pron": "shawss-tah",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I can't afford it.",
+    "t": "এটা কিনতে পারব না।",
+    "pron": "AY-ttah keen-tay pahr-boh nah",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I don't want it.",
+    "t": "আমি এটা চাই না।",
+    "pron": "ah-mee ay-ttah chigh nah",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "You're cheating me.",
+    "t": "আপনি আমাকে ঠকাচ্ছেন।",
+    "pron": "AHP-nee ah-mah-kay tthaw-kahch-chhayn",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I'm not interested.",
+    "t": "আমি আগ্রহী নই।",
+    "pron": "AH-mee ah-groh-hee noi",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "ঠিক আছে, আমি এটা নেব।",
+    "pron": "TTHEECK ahchhay, AH-mee ay-ttah nay-boh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Can I have a bag?",
+    "t": "আমি কি একটা ব্যাগ পেতে পারি?",
+    "pron": "AH-mee kee ak-ttah bag pay-tay pah-ree?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Do you ship (overseas)?",
+    "t": "আপনি কি (বিদেশে) পাঠান?",
+    "pron": "AHP-nee kee (bee-day-shay) pah-tthahn?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I need...",
+    "t": "আমার... দরকার।",
+    "pron": "AH-mahr ... dawr-kahr",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...toothpaste.",
+    "t": "টুথপেস্ট",
+    "pron": "tooth-paysstt",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a toothbrush.",
+    "t": "টুথব্রাশ",
+    "pron": "tooth-brahsh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...tampons.",
+    "t": "ট্যামপন",
+    "pron": "tam-pawn",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...soap.",
+    "t": "সাবান",
+    "pron": "shah-bahn",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...shampoo.",
+    "t": "শ্যাম্পু",
+    "pron": "sham-poo",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...pain reliever.",
+    "t": "ব্যথার ওষুধ",
+    "pron": "ba-thahr oh-shoodh",
+    "note": "e.g., aspirin or ibuprofen",
+    "section": "Shopping"
+   },
+   {
+    "en": "...cold medicine.",
+    "t": "ঠান্ডার ওষুধ",
+    "pron": "tthahn-ddahr oh-shoodh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...stomach medicine.",
+    "t": "পেটের ওষুধ",
+    "pron": "pay-ttayr oh-shoodh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a razor.",
+    "t": "খুর",
+    "pron": "khoor",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an umbrella.",
+    "t": "ছাতা",
+    "pron": "chhah-tah",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...sunblock lotion.",
+    "t": "সানস্ক্রিন",
+    "pron": "sahn-skreen",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a postcard.",
+    "t": "পোস্টকার্ড",
+    "pron": "pohsstt-kahrdd",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...postage stamps.",
+    "t": "ডাকটিকিট",
+    "pron": "ddahck-ttee-keett",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...batteries.",
+    "t": "ব্যাটারি",
+    "pron": "ba-ttah-ree",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...writing paper.",
+    "t": "লেখার কাগজ",
+    "pron": "lay-khahr kah-gohj",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a pen.",
+    "t": "কলম",
+    "pron": "kaw-lohm",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language books.",
+    "t": "ইংরেজি বই",
+    "pron": "eeng-ray-jee boi",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language magazines.",
+    "t": "ইংরেজি ম্যাগাজিন",
+    "pron": "eeng-ray-jee ma-gah-jeen",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-language newspaper.",
+    "t": "ইংরেজি খবরের কাগজ",
+    "pron": "eeng-ray-jee khaw-boh-rayr kah-gohj",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-English dictionary.",
+    "t": "ইংরেজি-ইংরেজি অভিধান",
+    "pron": "eeng-ray-jee eeng-ray-jee oh-bhee-dhahn",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I want to rent a car.",
+    "t": "আমি একটি গাড়ি ভাড়া নিতে চাই।",
+    "pron": "AH-mee ayck-ttee gah-rree bhah-rrah nee-tay chigh",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Can I get insurance?",
+    "t": "আমি কি বীমা পেতে পারি?",
+    "pron": "AH-mee kee bee-mah pay-tay pah-ree?",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "stop",
+    "t": "থামুন",
+    "pron": "THAH-moon",
+    "note": "on a street sign",
+    "section": "Driving"
+   },
+   {
+    "en": "one way",
+    "t": "একমুখী",
+    "pron": "ACK-moo-khee",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "no parking",
+    "t": "পার্কিং নিষিদ্ধ",
+    "pron": "PAHR-keeng nee-sheed-dhoh",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "speed limit",
+    "t": "গতিসীমা",
+    "pron": "GOH-tee-see-mah",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "gas (petrol) station",
+    "t": "পেট্রোল পাম্প",
+    "pron": "PAY-ttrohl pahmp",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "petrol",
+    "t": "পেট্রোল",
+    "pron": "PAY-ttrohl",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "diesel",
+    "t": "ডিজেল",
+    "pron": "DDEE-jayl",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "I haven't done anything wrong.",
+    "t": "আমি কিছু ভুল করিনি",
+    "pron": "AH-mee kee-chhoo bhool koh-ree-nee",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "It was a misunderstanding.",
+    "t": "এটা ভুল বোঝাবুঝি ছিল।",
+    "pron": "AY-ttah bhool boh-jha-boo-jhee chhee-loh",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Where are you taking me?",
+    "t": "আপনি/আপনারা আমাকে কোথায় নিয়ে যাচ্ছেন?",
+    "pron": "AHP-nee/AHP-nah-rah ah-mah-kay koh-thaay nee-ay jahch-chhayn?",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Am I under arrest?",
+    "t": "আমি কি গ্রেফতার হয়ে গিয়েছি?",
+    "pron": "AH-mee kee grayph-tahr hoh-ay gee-ay-chhee?",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I am an American/Australian/British/Canadian citizen.",
+    "t": "আমি একজন মার্কিন/অস্ট্রেলীয়/ব্রিটিশ/কানাডীয় নাগরিক।",
+    "pron": "AH-mee ack-john mahr-keen/awss-ttray-lee-oh/bree-tteesh/kah-nah-ddee-oh nah-goh-reeck",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to the American/Australian/British/Canadian embassy/consulate.",
+    "t": "আমি মার্কিন/অস্ট্রেলীয়/ব্রিটিশ/কানাডীয় দূতাবাসের সাথে কথা বলতে চাই।",
+    "pron": "AH-mee mahr-keen/awss-ttray-lee-oh/bree-tteesh/kah-nah-ddee-oh doo-tah-bah-shayr shah-thay kaw-thah bohl-tay chigh",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to a lawyer.",
+    "t": "আমি একজন উকিলের সাথে কথা বলতে চাই।",
+    "pron": "AH-mee ack-john oo-kee-layr shah-thay kaw-thah bohl-tay chigh",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Can I just pay a fine now?",
+    "t": "আমি কি এখন শুধু জরিমানা দিতে পারি?",
+    "pron": "AH-mee kee a-khohn shoo-dhoo joh-ree-mah-nah dee-tay pah-ree?",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "[offering bribe] Will you accept this in place of my fine?",
+    "t": "আপনি কি জরিমানার জায়গায় এটা নেবেন?",
+    "pron": "AHP-nee kee joh-ree-mah-nahr jaay-gaay ay-ttah nay-bayn?",
+    "note": null,
+    "section": "Authority"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

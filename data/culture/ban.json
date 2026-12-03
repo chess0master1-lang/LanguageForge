@@ -1,0 +1,232 @@
+{
+ "id": "ban",
+ "name": "Balinese",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": null,
+ "countries": [],
+ "phrasebook": {
+  "title": "Balinese phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Balinese_phrasebook",
+  "rev": 4640155,
+  "pronunciation": [
+   "The official spelling denotes both (IPA: /a/) and (IPA: /ə/) by a. However, a is usually pronounced (IPA: [ə]) when it ends a word, and (IPA: [ə]) occurs also in prefixes ma-, pa- and da-."
+  ],
+  "register": [],
+  "phrases": [
+   {
+    "en": "Hello.",
+    "t": ". ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": ". ()",
+    "pron": null,
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "Fine, thank you.",
+    "t": ".",
+    "pron": "Iyang becik-becik kewanten.",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Nice to meet you.",
+    "t": ". ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please.",
+    "t": ". ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you.",
+    "t": ".",
+    "pron": "Matur suksma.",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "You're welcome.",
+    "t": ".",
+    "pron": "suksma mewali",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes.",
+    "t": ".",
+    "pron": "Inggih. Patut.",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No.",
+    "t": ".",
+    "pron": "Tan. Nente",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": ". ()",
+    "pron": null,
+    "note": "getting attention",
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": ". ()",
+    "pron": null,
+    "note": "begging pardon",
+    "section": "Basics"
+   },
+   {
+    "en": "I'm sorry.",
+    "t": ". ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": ". ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": ". ()",
+    "pron": null,
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "I can't speak Balinese [well].",
+    "t": "[ ].",
+    "pron": "Titiang nenten [ ]",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Is there someone here who speaks English?",
+    "t": "?",
+    "pron": "?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Help!",
+    "t": "! (Tulung!)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Look out!",
+    "t": "!",
+    "pron": "!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning.",
+    "t": ".",
+    "pron": "Rahajeng semeng.",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good afternoon.",
+    "t": ".",
+    "pron": "Rahajeng sanja.",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good evening.",
+    "t": ".",
+    "pron": "Rahajeng peteng.",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night.",
+    "t": ".",
+    "pron": "Rahajeng Wengi.",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night",
+    "t": ". ()",
+    "pron": null,
+    "note": "to sleep",
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand.",
+    "t": ".",
+    "pron": "Titiang nenten nawang",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where is the toilet?",
+    "t": "?",
+    "pron": "Ring dija toiletne?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Have you eaten",
+    "t": "Sampun ngajeng?",
+    "pron": null,
+    "note": "polite",
+    "section": "Eating"
+   },
+   {
+    "en": "Which dishes are they?",
+    "t": "Ajengan napi sane wenten?",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Do you have native Balinese dishes?",
+    "t": "Ada ajengan Bali ane tulen?",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Do you have pineapple?",
+    "t": "Wenten manas?",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Delicious",
+    "t": "Jaen",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

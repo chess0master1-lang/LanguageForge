@@ -1,0 +1,2905 @@
+{
+ "id": "bg",
+ "name": "Bulgarian",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "bg",
+ "countries": [
+  {
+   "name": "Bulgaria",
+   "iso2": "BG",
+   "share": 100,
+   "cldrStatus": "official",
+   "url": "https://en.wikivoyage.org/wiki/Bulgaria",
+   "rev": 5427016,
+   "respect": [
+    "Bulgarians are incredibly friendly and very interested in talking to foreigners. Bulgarians tend to be far more open than some other Eastern Europeans and engaging in dialogue with these people is much advised and worthwhile.",
+    "In smaller towns, especially in the Rhodopes, people may invite you for lunch, dinner or even to sleep over. It is a pleasant gesture to give someone a \"dobar den\" when walking past a quiet stall or past a person. \"Kak ste\" (how's it going) will usually suffice for the younger generation. However, Bulgarians don't really do chit chat, so trying to make conversation with someone at a till in a shop will probably result in odd looks (either from not understanding or not wanting to engage) or they will just ignore you.",
+    "Do not refer to the Bulgarian alphabet as the \"Russian alphabet\". Bulgarian was the first language to adopt the Cyrillic alphabet, which would later be adopted by other Slavic languages like Russian and Serbian, and Bulgarians are fiercely proud of this fact.",
+    "Most Bulgarians do not feel anger or resentment towards Russians, unlike people from most other former Eastern Bloc countries, and generally have a more positive view of them than most other Europeans. Indeed, Bulgarians are largely grateful to the Russian Empire for liberating them from Ottoman rule, and you will often see Russian flags being waved at Liberation Day parades.",
+    "Resentment towards Turkey is common. There is a popular misunderstanding that Islam is Turkey and Turkey is Islam, so many Bulgarians also have prejudices towards Muslims in general. There is discrimination against Turks and Roma people, but it's mostly because of certain nationalist groups that are not much different than hate groups in central and western Europe.",
+    "Many feel that Macedonia belongs to Bulgaria. Unless you know the subject and the people you are talking to, just asking questions without judgment is the best option, and do not discuss at all with those more likely to take offence such as nationalists and skinheads.",
+    "Bulgaria is a conservative country, so LGBTQ+ individuals may need to be discreet as assaults sometimes occur.",
+    "The meaning of nodding or shaking your head is the reverse of most countries: nodding means 'No' and shaking your head means 'Yes'."
+   ],
+   "talk": [
+    "The official language of the country is Bulgarian, a Slavic language that is written using its own variant of the Cyrillic script. The language is mutually intelligible with Macedonian, which is considered a dialect of Bulgarian by many Bulgarians. Among the other Slavic languages, the next closest related is Serbo-Croatian, while Russian is even more distant.",
+    "Turkish is the native language of the Turkish minority and the country's second most widely spoken language. You're likely to encounter Turkish speakers in Northeastern Bulgaria (around Razgrad and Isperih) and in the Rhodope Mountains in the South (around Kardzhali).",
+    "The most popular foreign language among the younger generations is English, though language competence can vary greatly. Unsurprisingly, you are more likely to find English speakers in tourist areas and the largest cities.",
+    "Older Bulgarians (50+) who speak a foreign language are more likely to speak Russian, as it was the most commonly taught foreign language during the communist years. Relatively few people have maintained a level good enough to keep a conversation, though. You can also find communities of Russian expats and Russian-speaking Ukrainian refugees, mostly around the sea coast.",
+    "In churches, the liturgical language is Church Slavonic which differs considerably from modern Slavic languages.",
+    "It is also important to remember that Bulgarians shake their head for Yes and nod for No! Ask for verbal confirmation if you are confused by an answer."
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Bulgarian phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Bulgarian_phrasebook",
+  "rev": 5148503,
+  "pronunciation": [
+   "Bulgarian uses the Cyrillic alphabet, and the language is famous for introducing this writing system which Russian, the other East Slavic languages and Serbo-Croatian (and other non-Slavic languages as well) would adopt later, the latter with considerable differences. The language is usually phonetic though there are few sounds denoted by digraphs and few combinations denoted by a single letter.",
+   "Stress is generally unpredictable. Fortunately, most Bulgarian dictionaries and language-books put the accent on the stressed syllable.",
+   "Unstressed \"а\" and \"ъ\", \"о\" and \"у\", \"е\" and \"и\" tend to be shorter and weaker compared to their stressed counterparts, approaching each other, though without merging completely, presenting a challenge for Bulgarian learners. You shall hear the 'ти' as a 'tchee' sound. Because the 't' becomes palatal and not said behind the teeth like in \"ten\"",
+   "a ah [a]: like in father or car (when stressed); when at the end of the word sounds like stub. Sounds like \"uh\" as in the Bulgarian letter 'ъ' when unstressed.",
+   "e eh [e]: like in pen or attend (when stressed); Sounds like a weak 'ee' when unstressed.",
+   "и ee [i]: like in machine or to be (when stressed); Sounds like a weak 'eh' as in the Bulgarian letter 'e' when unstressed.",
+   "o oh [כ]: like in more or score (when stressed); Sounds like a weak 'oo' when unstressed.",
+   "у oo [u]: like in rule or moon (when stressed); Sounds like a weak 'oh' when unstressed.",
+   "ъ uh [ə]: like in about (unstressed) or stub (when stressed). Sounds like a strong 'ah' when unstressed. This letter never appears at the start of a word, other than for the word \"ъгъл\", the Bulgarian word for \"corner\".",
+   "Semivowels:",
+   "й y (i-kratko/short i): like in yes or play",
+   "Before a vowel (after another vowel or at the beginning of a word) denotes a diphthong like in \"crayon\" or \"yes\". After a vowel at the end of the word similar to English 'y' as in \"play\" or \"fly\". Can be used only next to vowels and not before or after a consonant.",
+   "Voiced consonants at the end of a word are pronounced as voiceless.",
+   "б bə: like in boy or rubbish, on the end of a word pronounced \"p\"",
+   "в və: like in ever or vineyard, on the end of a word pronounced \"f\"",
+   "г gə: like in gull or legacy, on the end of a word pronounced \"k\"",
+   "д də: like in deal or madness, on the end of a word pronounced \"t\"",
+   "ж zhə: like in pleasure or conclusion, on the end of a word pronounced \"sh\"",
+   "з zə: like in zoo or freezing, on the end of a word pronounced \"s\"",
+   "к kə: like in kite or rock",
+   "л lə: like in leak or look. Becoming (younger generations in some areas) closer to weak \"w\" as in saw (cf. Polish ł).",
+   "м mə: like in mine or ham",
+   "н nə: like in note or monkey",
+   "п pə: like in pork or comply",
+   "р rə: slightly to moderately rolled \"r\" as in Spanish, etc. Like in Spanish pero or otro",
+   "с sə: like in spit or cast",
+   "т tə: like in time or lightning [ at times becoming palatal with 'ти' and 'тя' ]",
+   "ф fə: like in feed or left",
+   "х hə: like in hotel or coherent [ usually aspirated similar to 'ck' in \"lick\"]",
+   "ц tsə: like in tsunami",
+   "ч chə: like in cheap or kitchen",
+   "ш shə: like in sheep or mishmash",
+   "щ shtə: \"Sht\", as in German \"Still\" or \"Stettin\" NOT shch like in Russian.",
+   "ь [']: not a sound itself, denotes softening (palatization) of preceding consonant; unlike Russian and other Slavic languages, this is very rarely used and the softening is less dramatic in Bulgarian than in other Slavic languages;",
+   "дж dzhə: like in join or edge. Mainly used for foreign loan words.",
+   "NOTE: In the middle or end of words, they are я-ia, йе-ie, йо/ьo-io and ю-iu",
+   "я yah: like in yacht or German Ja (when stressed); Sounds like 'yuh' when unstressed.",
+   "йе yeh: like in yes or yellow",
+   "йо/ьo yoh: like in yogurt or coyote. The latter is usually stressed",
+   "ю yoo: like in you or cute",
+   "Note that 'ю' and 'я' denote diphthongs [yoo] and [yah] after a vowel and at the beginning of a word, and tend to be pronounced 'ia' or 'io' in the middle or end of the word. The soft sign will not be included here as it is very rarely used since 1945."
+  ],
+  "register": [
+   "There are separate pronouns for \"you\": singular '\"ти'\" (\"tee\") and the plural \"'вие'\" (vee-eh). The formal 'you' is the plural form with first letter capitalized (\"Вие\"). Like all other Slavic languages (as well as the Romance ones), the pronoun is usually omitted due to context."
+  ],
+  "phrases": [
+   {
+    "en": "OPEN",
+    "t": "ОТВОРЕНО [כt´vכrenכ]",
+    "pron": "oht-VOH-reh-noh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "CLOSED",
+    "t": "ЗАТВОРЕНО [zat´vכrenכ]",
+    "pron": "zaht-VOH-reh-noh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "ENTRANCE",
+    "t": "ВХОД [´vhכd]",
+    "pron": "vkhohd",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "EXIT",
+    "t": "ИЗХОД [´izhכd]",
+    "pron": "EEZ-khohd",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "PUSH",
+    "t": "БУТНИ [but´ni]",
+    "pron": "boot-NEE",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "PULL",
+    "t": "ДРЪПНИ [drəp´ni]",
+    "pron": "drup-NEE",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "TOILET",
+    "t": "ТОАЛЕТНА [tכa´letna]",
+    "pron": "toh-ah-LEHT-nuh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "MEN",
+    "t": "МЪЖЕ [mə´ζe]",
+    "pron": "muh-ZHEH",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "WOMEN",
+    "t": "ЖЕНИ [ζe´ni]",
+    "pron": "zheh-NEE",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "FORBIDDEN",
+    "t": "ЗАБРАНЕНО [zabra´nenכ]",
+    "pron": "zah-brah-NEH-noh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "Здравейте. [zdra´veite]",
+    "pron": "zdrah-VEY-teh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "Здравей. [zdra´vei]",
+    "pron": "zdrah-VEY",
+    "note": "informal, to close friend",
+    "section": "Basics"
+   },
+   {
+    "en": "Hi.",
+    "t": "Здрасти. [´zdrasti]",
+    "pron": "ZDRAHS-tee",
+    "note": "informal, to close friend",
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "Как сте?",
+    "pron": "KAHK steh?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "Как си?",
+    "pron": "KAHK see?",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "Fine, thank you.",
+    "t": "Добре, благодаря.",
+    "pron": "doh-BREH, blah-goh-dah-RYUH",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "How do they call you?",
+    "t": "Как се казваш?",
+    "pron": "kahk seh KAHZ-vash?",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "My name is ______.",
+    "t": "Казвам се ______.",
+    "pron": "kahz-VUHM seh _____ .",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Nice to meet you.",
+    "t": "Приятно ми е да се запознаем.",
+    "pron": "pryaht-NOH mee eh dah seh zah-POHZ-naem",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please.",
+    "t": "Моля.",
+    "pron": "moh-LYAH",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you.",
+    "t": "Благодаря.",
+    "pron": "blah-goh-DAH-ryah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "You're welcome.",
+    "t": "Моля.",
+    "pron": "moh-LYAH",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes.",
+    "t": "Да.",
+    "pron": "dah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No.",
+    "t": "Не.",
+    "pron": "neh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Извинете.",
+    "pron": "eez-vee-NEH-teh",
+    "note": "getting attention",
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Моля да ме извините.",
+    "pron": "MOH-lyah dah meh eez-vee-NEE-teh",
+    "note": "begging pardon or formal",
+    "section": "Basics"
+   },
+   {
+    "en": "I'm sorry.",
+    "t": "Съжалявам.",
+    "pron": "suh-zhah-LYAH-vahm",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "Довиждане.",
+    "pron": "doh-VEEZH-dah-neh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "Чао / Ciao (Italian).",
+    "pron": "chao",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "I can't speak Bulgarian [well].",
+    "t": "Аз не говоря български [добре].",
+    "pron": "az ne govorya balgarski [dobre]",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak English?",
+    "t": "Говорите ли английски?",
+    "pron": "govorite li angliiski?",
+    "note": "polite",
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak English?",
+    "t": "Говориш ли английски?",
+    "pron": "govorish li angliiski?",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "Is there someone here who speaks English?",
+    "t": "Има ли някой, който говори английски?",
+    "pron": "ima li niakoi, koyto govori angliiski?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Help!",
+    "t": "Помощ!",
+    "pron": "pomosht!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Look out!",
+    "t": "Внимавай!",
+    "pron": "vnimavai!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Watch out!",
+    "t": "Пази се!",
+    "pron": "pazi se!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning.",
+    "t": "Добро утро. (dobro utro or dobroutro)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good evening.",
+    "t": "Добър вечер.",
+    "pron": "dobar vecher",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night",
+    "t": "Лека нощ.",
+    "pron": "leka nosh",
+    "note": "to sleep",
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand.",
+    "t": "Не разбирам.",
+    "pron": "ne razbiram",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where is the toilet?",
+    "t": "Къде е тоалетната?",
+    "pron": "kade e toaletnatuh?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Go away!",
+    "t": "Махай се!. Remember the 'kh' in Bulgarian is not rough, more like English 'ck' in 'brick'.",
+    "pron": "makhay se!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Don't touch me!",
+    "t": "Не ме пипай!",
+    "pron": "ne me pipay",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'll call the police.",
+    "t": "Ще извикам полиция.",
+    "pron": "shte izvikam politsia",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Police!",
+    "t": "Полиция!",
+    "pron": "politsia!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Stop! Thief!",
+    "t": "Спри! Крадец!",
+    "pron": "spri kradets!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need your help.",
+    "t": "Имам нужда от помощ.",
+    "pron": "imam nuzhda ot pomosh",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "It's an emergency!",
+    "t": "Спешен случай!",
+    "pron": "speshen sluchay!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm lost.",
+    "t": "Загубих се.",
+    "pron": "zagubikh se",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my bag.",
+    "t": "Изгубих си чантата.",
+    "pron": "izgubikh si chantata",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my wallet.",
+    "t": "Изгубих си портфейла.",
+    "pron": "izgubikh si portfeyla",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm sick.",
+    "t": "Аз съм болен/болна. [male/female speaker]",
+    "pron": "az some bolen/ bolna",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I've been injured. [bleeding or other externally visible]",
+    "t": "Ранен/а съм. [male/female]",
+    "pron": "ranen/ a some",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I've been injured. [broken bone or less visible, internal]",
+    "t": "Контузен/а съм [male/female]",
+    "pron": "kotuzen/ a some",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need a doctor.",
+    "t": "Имам нужда от лекар.",
+    "pron": "imam nuzhda ot lekar",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Can I use your phone, please?",
+    "t": "Извинете, мога ли да ползвам телефона ви?. alternate: Мога ли да ползвам вашия телефон? (Moga li da polzvam vashiya telefon?).",
+    "pron": "izvinete, moga li da polzvam telefona vi?/",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "0",
+    "t": "нула",
+    "pron": "NOO-lah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1",
+    "t": "един [m.] една/едно [fem./neut.] (ehd-NAH/ehd-NOH)",
+    "pron": "eh-DEEN",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2",
+    "t": "два [m.] две [fem. & neut.]. Referring to people: двама",
+    "pron": "dvah / dveh / DVAH-mah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "3",
+    "t": "три (but remember to roll the \"r\"!) [m./f./n. all same]. Referring to people: трима",
+    "pron": "“tree” / TREE-mah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "4",
+    "t": "четири Referring to people: четирима",
+    "pron": "CHEH-tee-ree / cheh-TEE-ree-mah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "5",
+    "t": "пет",
+    "pron": "peht",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "6",
+    "t": "шест",
+    "pron": "shehs",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "7",
+    "t": "седем",
+    "pron": "SEH-dehm",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "8",
+    "t": "осем",
+    "pron": "OH-sehm",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "9",
+    "t": "девет",
+    "pron": "DEH-veht",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10",
+    "t": "десет",
+    "pron": "DEH-seht",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "11",
+    "t": "единайсет (formal 'единадесет')",
+    "pron": "eh-dee-NIGH-seht",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "12",
+    "t": "дванайсет (formal 'дванадесет') (dvah-NIGH-seht or dvah-NIGH-seh)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "13",
+    "t": "тринайсет (etc.) etc.",
+    "pron": "tree-NIGH-seh(t)",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "14",
+    "t": "четиринайсет",
+    "pron": "che-tee-ree-NIGH-seh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "15",
+    "t": "петнайсет",
+    "pron": "peht-NIGH-seh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "16",
+    "t": "шестнайсет",
+    "pron": "shehs-NIGH-seht",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "17",
+    "t": "седемнадесет",
+    "pron": "seh-dehm-NAH-deh-seht",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "18",
+    "t": "осемнадесет",
+    "pron": "oh-sehm-NAH-deh-seht",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "19",
+    "t": "деветнадесет",
+    "pron": "deh-veht-NAH-deh-seht",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "20",
+    "t": "двайсет",
+    "pron": "DVIGH-seht",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "21",
+    "t": "двайсет и едно",
+    "pron": "DVIGH-s(eh) ee ehd-NOH",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "22",
+    "t": "двайсет и два",
+    "pron": "DVIGHS ee DVAH",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "23",
+    "t": "двайсет и три",
+    "pron": "DVIGHS ee TREE",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "30",
+    "t": "трийсет",
+    "pron": "TREE-seh(t)",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "40",
+    "t": "четирийсет",
+    "pron": "cheh-TEE-ree-seh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "50",
+    "t": "петдесет",
+    "pron": "peh-deh-SEH(Y)",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "60",
+    "t": "шестдесет",
+    "pron": "shehss-SEH(Y)",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "70",
+    "t": "седемдесет",
+    "pron": "seh-dehm-deh-SEH(Y)",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "80",
+    "t": "осемдесет",
+    "pron": "oh-sehm-deh-SEH(Y)",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "90",
+    "t": "деветдесет",
+    "pron": "deh-veh-deh-SEH(Y)",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100",
+    "t": "сто",
+    "pron": "stoh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "157",
+    "t": "сто петдесет и седем",
+    "pron": "STOH PEH-deh-seh i SEH-dehm",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "200",
+    "t": "двеста",
+    "pron": "DVEH-stah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "231",
+    "t": "двеста трийсет и едно",
+    "pron": "DVEH-stah TREEY-seh i ehd-NOH",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "300",
+    "t": "триста",
+    "pron": "TREE-stah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "400",
+    "t": "четиристотин",
+    "pron": "CHEH-tee-ree STOH-teen",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "500",
+    "t": "петстотин",
+    "pron": "PEHT-stoh-tin",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "600",
+    "t": "шестстотин",
+    "pron": "SHEST-stoh-tin",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "700",
+    "t": "седемстотин",
+    "pron": "SEH-dehm-stoh-tin",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "800",
+    "t": "осемстотин",
+    "pron": "OH-sehm-stoh-tin",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "900",
+    "t": "деветстотин",
+    "pron": "DEH-veht-stoh-tin",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1000",
+    "t": "хиляда",
+    "pron": "heel-YAH-dah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2000",
+    "t": "две хиляди",
+    "pron": "DVEH HEEL-yah-dee",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000",
+    "t": "един милион",
+    "pron": "eh-DEEN mee-lee-OHN",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000,000",
+    "t": "един милиард [one billion (USA)]",
+    "pron": "eh-DEEN mee-lee-AHRD",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000,000,000",
+    "t": "един билион [one trillion (USA)]",
+    "pron": "eh-DEEN bee-lee-OHN",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "number _____",
+    "t": "номер _____ (almost sounds like “nowhere”)",
+    "pron": "за влакът, аутобусат, и т.н. / NOH-mehr",
+    "note": "of train, bus, etc.",
+    "section": "Numbers"
+   },
+   {
+    "en": "the number _____",
+    "t": "номерът _____",
+    "pron": "NOH-mehr-uht",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "half",
+    "t": "половин",
+    "pron": "poh-loh-VEEN",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "less",
+    "t": "помалко secondary stress on 'mal'",
+    "pron": "POH-mahl-koh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "more",
+    "t": "повече other syllables unstressed",
+    "pron": "POH-veh-cheh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "now",
+    "t": "сега",
+    "pron": "seh-GUH",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "earlier",
+    "t": "по-рано",
+    "pron": "PO RAH-no",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "later",
+    "t": "по-късно",
+    "pron": "PO KUHS-no",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "before",
+    "t": "преди",
+    "pron": "preh-DEE",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "after",
+    "t": "след",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "morning",
+    "t": "сутрин",
+    "pron": "SOO-treen",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "[in] the morning",
+    "t": "сутринта",
+    "pron": "soo-treen-TAH",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "mid-day/noon",
+    "t": "обед more vague than in English; approximately noon to 2PM",
+    "pron": "O-behd",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "at mid-day/noon",
+    "t": "на обед",
+    "pron": "nah O-behd",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "afternoon / in the afternoon",
+    "t": "следобед after 2PM",
+    "pron": "sleh-DOH-beht",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "evening",
+    "t": "вечер starting around 5PM",
+    "pron": "VEH-chehr",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "[in] the evening",
+    "t": "вечерта",
+    "pron": "veh-chehr-TAH",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "night",
+    "t": "нощ after 10PM, until around sunrise; when talking about hours, both \"4 at night\" and \"4 in the morning\" are possible.",
+    "pron": "nohsht",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "at night",
+    "t": "през нощта",
+    "pron": "prehz nohsht-TAH",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "What time is it?",
+    "t": "Колко е часът?",
+    "pron": "KOHL-koh eh chah-SUH?",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "The time is...",
+    "t": "Часът е...",
+    "pron": "chah-SUH eh ...",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "... 3:22",
+    "t": "... три [часа] и двадесет и две [минути].",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "... 3:30",
+    "t": "... три и половина.",
+    "pron": null,
+    "note": "half past three",
+    "section": "Clock time"
+   },
+   {
+    "en": "... 3:45",
+    "t": "... четири без петнайсет.",
+    "pron": null,
+    "note": "quarter to four",
+    "section": "Clock time"
+   },
+   {
+    "en": "... 3:50",
+    "t": "... четири без десет.",
+    "pron": null,
+    "note": "ten to four",
+    "section": "Clock time"
+   },
+   {
+    "en": "The train departs at...",
+    "t": ": Влакът заминава в...",
+    "pron": "VLAH-kuht zah-mee-NAH-vah vuh",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "... 8 AM / PM",
+    "t": "... осем [часа] сутринта / вечерта",
+    "pron": "OH-sehm [chah-SUH] soo-treen-TAH / veh-chehr-TAH",
+    "note": "informal",
+    "section": "Clock time"
+   },
+   {
+    "en": "... 7:45",
+    "t": "... седем часа и четиридесет и пет минути",
+    "pron": "SEH-dehm chah-SUH ee cheh-tee-ree-deh-seht ee peht mi-noo-tee",
+    "note": "AM, formal",
+    "section": "Clock time"
+   },
+   {
+    "en": "Monday",
+    "t": "понеделник",
+    "pron": "poh-neh-DEHL-neek",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Tuesday",
+    "t": "вторник",
+    "pron": "VTOHR-neek",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Wednesday",
+    "t": "сряда",
+    "pron": "SRYAH-dah",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Thursday",
+    "t": "четвъртък",
+    "pron": "cheht-VUHR-tuhk",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Friday",
+    "t": "петък",
+    "pron": "PEH-tuhk",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Saturday",
+    "t": "събота",
+    "pron": "SUH-boh-tah",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Sunday",
+    "t": "неделя",
+    "pron": "neh-DEH-lyah",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Today",
+    "t": "днес",
+    "pron": "dnehs",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Tomorrow",
+    "t": "утре",
+    "pron": "OO-treh",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Yesterday",
+    "t": "вчера",
+    "pron": "FCHEH-rah",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "January",
+    "t": "януари",
+    "pron": "yah-noo-AH-ree",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "February",
+    "t": "февруари",
+    "pron": "feh-vroo-AH-ree",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "March",
+    "t": "март",
+    "pron": "mahrt",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "April",
+    "t": "април",
+    "pron": "ah-PREEL",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "May",
+    "t": "май",
+    "pron": "mai",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "June",
+    "t": "юни",
+    "pron": "YOO-nee",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "July",
+    "t": "юли",
+    "pron": "YOO-lee",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "August",
+    "t": "август",
+    "pron": "AHV-goost",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "September",
+    "t": "септември",
+    "pron": "sehp-TEHM-vree",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "October",
+    "t": "октомври",
+    "pron": "ohk-TOHM-vree",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "November",
+    "t": "ноември",
+    "pron": "noh-EHM-vree",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "December",
+    "t": "декември",
+    "pron": "deh-KEHM-vree",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "date",
+    "t": "дата",
+    "pron": "DAH-tah",
+    "note": null,
+    "section": "Writing time and date"
+   },
+   {
+    "en": "day [of the week]",
+    "t": "ден",
+    "pron": "dehn",
+    "note": null,
+    "section": "Writing time and date"
+   },
+   {
+    "en": "What date is it today?",
+    "t": "Коя дата е днес?",
+    "pron": "koh-YAH DAH-tah eh dnehs?",
+    "note": null,
+    "section": "Writing time and date"
+   },
+   {
+    "en": "What day is today?",
+    "t": "Кой ден е днес?",
+    "pron": "koy DEHN eh dnehs?",
+    "note": null,
+    "section": "Writing time and date"
+   },
+   {
+    "en": "second/s",
+    "t": "секунда/и",
+    "pron": "seh-KOOND-ah/ee",
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "minute/s",
+    "t": "минута/минути",
+    "pron": "mee-NOO-tah/mee-NOO-tee",
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "hour/s",
+    "t": "час/часа",
+    "pron": "chahss/CHAH-suh",
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "o'clock",
+    "t": "часът",
+    "pron": "chah-SUH[T]",
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "day/s",
+    "t": "ден/дена",
+    "pron": "dehn/deh-nuh",
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "week/s",
+    "t": "седмица/седмици",
+    "pron": "SEHD-mee-tsah/SEHD-mee-tsee",
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "month/s",
+    "t": "месец/а",
+    "pron": "MEH-sets/ah",
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "year/s",
+    "t": "година/години",
+    "pron": "goh-DEE-nah/goh-DEE-nee",
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "season/seasons",
+    "t": "сезон/и",
+    "pron": "seh-ZOHN/ee",
+    "note": null,
+    "section": "Seasons"
+   },
+   {
+    "en": "the seasons of the year",
+    "t": "годишни времена",
+    "pron": "goh-DEESH-nee vreh-meh-NAH",
+    "note": null,
+    "section": "Seasons"
+   },
+   {
+    "en": "summer",
+    "t": "лято",
+    "pron": "LYAH-toh",
+    "note": null,
+    "section": "Seasons"
+   },
+   {
+    "en": "in the summertime",
+    "t": "през лятото",
+    "pron": "prehs LYAH-toh-toh",
+    "note": null,
+    "section": "Seasons"
+   },
+   {
+    "en": "autumn",
+    "t": "есен",
+    "pron": "EH-sehn",
+    "note": null,
+    "section": "Seasons"
+   },
+   {
+    "en": "in autumn",
+    "t": "през есента",
+    "pron": "prehs eh-sehn-TAH",
+    "note": null,
+    "section": "Seasons"
+   },
+   {
+    "en": "winter",
+    "t": "зима",
+    "pron": "ZEE-mah",
+    "note": null,
+    "section": "Seasons"
+   },
+   {
+    "en": "in winter",
+    "t": "през зимата",
+    "pron": "prehs ZEE-mah-tah",
+    "note": null,
+    "section": "Seasons"
+   },
+   {
+    "en": "spring",
+    "t": "пролет",
+    "pron": "PROH-leht",
+    "note": null,
+    "section": "Seasons"
+   },
+   {
+    "en": "in springtime",
+    "t": "през пролетта",
+    "pron": "prehs proh-leht-TAH",
+    "note": null,
+    "section": "Seasons"
+   },
+   {
+    "en": "black",
+    "t": "черен / черна / черно",
+    "pron": "CHEH-rehn / CHEHR-nah / CHEHR-no",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "white",
+    "t": "бял / бяла / бяло (byahl / BYAH-lah / BYAH-lo, most of the rest are formed analogically)",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "gray",
+    "t": "сив / -а / -о",
+    "pron": "sihv / -ah / -o",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "red",
+    "t": "червен / -а / -о",
+    "pron": "chehr-VEHN / -ah / -o",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "blue",
+    "t": "син / синя / синьо",
+    "pron": "sihn / SIH-nyah / SIH-nyo",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "yellow",
+    "t": "жълт / -а / -о",
+    "pron": "ZH·UHLT / -ah / -o",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "green",
+    "t": "зелен / -а / -о",
+    "pron": "zeh-LEHN / -ah / -o",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "orange",
+    "t": "оранжев / -а / -о",
+    "pron": "oh-RAHN-zhehv / -ah / -o",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "purple",
+    "t": "лилав / -а / -о",
+    "pron": "lih-LAHV / -ah / -o",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "pink",
+    "t": "розов / -а / -о",
+    "pron": "RO-zov / -ah / -o",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "brown",
+    "t": "кафяв / -а / -о",
+    "pron": "kah-FYAHV / -ah / -o",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "airplane/ airline",
+    "t": "самолет",
+    "pron": "sah-moh-LEHT",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "taxi",
+    "t": "такси",
+    "pron": "tahk-SEE",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "train",
+    "t": "влак",
+    "pron": "vlahk",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "truck",
+    "t": "камион",
+    "pron": "kah-mee-OHN",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "tram",
+    "t": "трамвай",
+    "pron": "trahm-vah-EE",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "trolley bus",
+    "t": "тролейбус",
+    "pron": "troh-lay-BOOS",
+    "note": "electric bus with overhead wires",
+    "section": "Transportation"
+   },
+   {
+    "en": "bus",
+    "t": "автобус",
+    "pron": "ahf-toh-BOOS",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "minibus",
+    "t": "малък автобус",
+    "pron": "MAH-luhk ahf-toh-BOOS",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "car",
+    "t": "кола",
+    "pron": "koh-LAH",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "van",
+    "t": "фургон",
+    "pron": "FOOR-gohn",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "ferry",
+    "t": "ферибот",
+    "pron": "feh-ree-BOHT",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "ship",
+    "t": "кораб",
+    "pron": "KOH-rahb",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "boat",
+    "t": "лодка",
+    "pron": "LOHD-kah",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "helicopter",
+    "t": "хеликоптер",
+    "pron": "kheh-lee-kohp-TEHR",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "bicycle",
+    "t": "велосипед",
+    "pron": "veh-loh-see-PEHD",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "motorcycle",
+    "t": "мотоциклет",
+    "pron": "moh-toh-tsee-KLEHT",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "Where's the bus/trolley stop?",
+    "t": "Къде е спирката на автобуса/трамвая?",
+    "pron": "kuh-DEH eh SPEER-kah-tah nah ahf-toh-BOOS-uh/trahm-VIGH-uh?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Which bus/trolley goes to...?",
+    "t": "Кой автобус/трамвай отива до...?",
+    "pron": "KOY ahf-toh-BOOS/trahm-VIGH oh-TEE-vah doh ...?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Does this bus/trolley go to...?",
+    "t": "Този автобус/трамвай отива ли до...?",
+    "pron": "TO-zi ahf-toh-BOOS/trahm-VIGH oh-TEE-vah lee doh ...?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Which line takes me to...?",
+    "t": "С коя линия ще стигна до...?",
+    "pron": "skoh-YAH LEE-nee-yah shteh STEEG-nuh doh ...?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "What's the next station?",
+    "t": "Коя е следващата станция",
+    "pron": "koh-YAH eh SLEHD-vah-shtah-tah STAHN-tsee-yah?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Is this the right platform for...?",
+    "t": "Това ли е перонът за...?",
+    "pron": "toh-VAH lee eh peh-ROH-nuh zah ...?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "How do I/we get to _____ by bus/subway/train?",
+    "t": "Как да стигна/стигнем до _____ с автобус/метро/влак?",
+    "pron": "kahk dah STEEG-nuh/STEEG-nehm doh _____ sahf-toh-BOOS/meh-TROH/vlahk?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the main train station?",
+    "t": "...централна гара?",
+    "pron": "tsehn-TRAHL-nah GAH-rah?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the bus station?",
+    "t": "...автогара?",
+    "pron": "...AHF-toh-gah-rah?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the airport?",
+    "t": "...летището?",
+    "pron": "leh-TEE-shteh-toh?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the center?",
+    "t": "...центъра?",
+    "pron": "TSEHN-tuh-ruh?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the _____ hostel?",
+    "t": "хостел ______?",
+    "pron": "hoh-stel ______?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the _____ hotel?",
+    "t": "...хотел _____?",
+    "pron": "hoh-TEHL _____?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the university?",
+    "t": "...университета?",
+    "pron": "oo-nee-vehr-see-TEH-tuh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the American/Canadian/Australian/British embassy?",
+    "t": "...Американското/Канадското/Австралийското/Британското посолство?",
+    "pron": "ah-meh-ree-KAHN-skoh-toh/kah-NAHD-skoh-to/ahf-strah-LEEY-skoh-toh/bree-TAHN-skoh-toh poh-SOHLST-voh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Where are there a lot of...",
+    "t": "Къде има много...",
+    "pron": "kuh-DEH EE-mah MNOH-goh...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...hotels?",
+    "t": "...хотели?",
+    "pron": "...hoh-TEH-lee?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...restaurants?",
+    "t": "...ресторанти?",
+    "pron": "...reh-stoh-RAHN-tee",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...bars?",
+    "t": "...барове/кръчми? A bar is typical international-style while a 'kruchma' is more like a pub.",
+    "pron": "...BAH-roh-veh/KRUHCH-mee",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the sights to see?",
+    "t": "...забележителности?",
+    "pron": "...zah-beh-leh-ZHEE-tehl-nohs-tee?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Can you show me on the map?",
+    "t": "Можете ли да ми покажете на картата?",
+    "pron": "MOH-zheh-teh lee dah mee poh-KAH-zhe-teh nah KAHR-tah-tah?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "street",
+    "t": "улица",
+    "pron": "OO-leet-sah",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "boulevard",
+    "t": "булевард",
+    "pron": "boo-leh-VAHRD",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "highway",
+    "t": "шосе",
+    "pron": "shoh-SEH",
+    "note": "major road",
+    "section": "Directions"
+   },
+   {
+    "en": "square",
+    "t": "площад",
+    "pron": "plohsh-TAHD",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "park",
+    "t": "парк",
+    "pron": "pahrk",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn left.",
+    "t": "Завийте наляво.",
+    "pron": "zah-VEEY-teh nah-LYAH-voh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn right.",
+    "t": "Завийте надясно.",
+    "pron": "zah-VEEY-teh nah-DYAHS-noh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "on the left",
+    "t": "вляво",
+    "pron": "VLYAH-voh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "on the right",
+    "t": "вдясно",
+    "pron": "VDYAHS-noh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "straight ahead",
+    "t": "направо",
+    "pron": "nah-PRA-voh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "towards _____",
+    "t": "към _____",
+    "pron": "kuhm",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "past _____",
+    "t": "след _____",
+    "pron": "slehd",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "before _____",
+    "t": "пред _____",
+    "pron": "prehd",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "across (from)/opposite",
+    "t": "срещу",
+    "pron": "sreh-SHTOO",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Look for _____.",
+    "t": "Търсете _____.",
+    "pron": "tuhr-SEH-teh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "the traffic-light",
+    "t": "светофара",
+    "pron": "sveh-toh-FAH-ruh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "detour",
+    "t": "отклонение",
+    "pron": "oht-kloh-NEH-nee-eh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "intersection",
+    "t": "кръстовище/пресечка",
+    "pron": "kruh-STOH-veesh-teh/preh-SEHCH-kah",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "to the north",
+    "t": "на север",
+    "pron": "nah SEH-vehr",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "to the south",
+    "t": "на юг",
+    "pron": "nah YOOK",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "to the east",
+    "t": "на изток",
+    "pron": "nah EES-tohk",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "to the west",
+    "t": "на запад",
+    "pron": "nah ZAH-paht",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "uphill",
+    "t": "на горе",
+    "pron": "nah GOH-reh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "downhill",
+    "t": "на долу",
+    "pron": "nah DOH-loo",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Taxi!",
+    "t": "Такси!",
+    "pron": "tahk-SEE",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Can you take me/us to _____?",
+    "t": "Ще може ли до _____?",
+    "pron": "shte MOH-zhe lee doh _____?",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "How much does it cost to get to _____?",
+    "t": "Колко струва до _____?",
+    "pron": "KOHL-koh STROO-vah doh _____?",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Is there a driver here?",
+    "t": "Има ли някой да кара такси?",
+    "pron": "EE-mah lee NYAH-koy dah KAH-rah tahk-SEE?",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Where's a_____?",
+    "t": "Къде има_____?",
+    "pron": "KUH-deh EE-mah",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "cheap hotel",
+    "t": "евтин хотел",
+    "pron": "EHF-teen KHOH-tehl",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "good hotel",
+    "t": "хубав хотел",
+    "pron": "KHOO-bahf KHOH-tehl",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "nearby hotel",
+    "t": "хотел наблизо",
+    "pron": "KHOH-tehl nah-BLEE-zoh",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "clean hotel",
+    "t": "чист хотел",
+    "pron": "cheest KHOH-tehl",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have any rooms available?",
+    "t": "Имате ли свободни стаи?",
+    "pron": "EE-mah-teh lee svoh-BOHD-nee STAI",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "How much is a room for one person/two people?",
+    "t": "Колко струва една стая за един човек/двама души?",
+    "pron": "KOHL-koh STROO-vah EHD-nah STAH-ya zah EH-deen CHOH-vehk/DVAH-mah DOO-shih?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Does the room come with...",
+    "t": "Има ли в стаята...",
+    "pron": "ee-MAH lee vuh STAH-ia-tuh ...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bedsheets?",
+    "t": "...чаршафи?",
+    "pron": "tchar-SHAH-fi?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a bathroom?",
+    "t": "...баня?",
+    "pron": "bah-NYAH",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a telephone?",
+    "t": "...телефон?",
+    "pron": "teh-leh-FOHN",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a TV?",
+    "t": "...телевизия?",
+    "pron": "teh-leh-vee-ZYIAH",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "May I see the room first?",
+    "t": "Мога ли да видя стаята първо?",
+    "pron": "MOH-guh lee duh vee-DYAH sta-IA-tah pur-VOH?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have anything quieter?",
+    "t": "Имате ли нещо по-тихо?",
+    "pron": "EE-mah-teh lee NEHSH-toh poh-TEE-khoh?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bigger?",
+    "t": "...по-голямо?",
+    "pron": "POH-goh-lyahm?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cleaner?",
+    "t": "...чисто?",
+    "pron": "cheest?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cheaper?",
+    "t": "...по-евтино?",
+    "pron": "POH-ehv-tee-noh?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "Добре, аз ще я наема.",
+    "pron": "doh-BREH, ahz shteh ia nah-EH-mah",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I will stay for _____ night(s).",
+    "t": "Аз ще остана за _____ нощ/нощувки",
+    "pron": "ahz shteh ohs-tah-NAH zah...nohsht/noh-SHOOF-kee",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you suggest another hotel?",
+    "t": "Можете ли да предложите друг хотел?",
+    "pron": "moh-ZHEH-teh lee duh prehd-LOH-zhite droog khoh-TEHL?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have a safe?",
+    "t": "Имате ли сейф?",
+    "pron": "EE-mah-teh lee safe",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...lockers?",
+    "t": "...шкафчета?",
+    "pron": "shkahf-CHEH-tah?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Is breakfast/supper included?",
+    "t": "Има закуска/вечеря включена?",
+    "pron": "ee-MAH zah-KOOS-kuh/veh-CHEH-ryah vklyoo-CHEH-nah?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "What time is breakfast/supper?",
+    "t": "По кое време е закуската/вечерята?",
+    "pron": "poh koh-EH vreh-MEH eh zah-KOOS-kuh-tah/veh-CHEH-ryah-tah?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Please clean my room.",
+    "t": "Моля, почистете стаята ми.",
+    "pron": "moh-LYAH, poh-chees-TE-teh stah-IA-tuh mee",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you wake me at _____?",
+    "t": "Можете ли да ме събудите в _____?",
+    "pron": "moh-ZHEH-teh lee dah meh suh-BOO-dee-teh vuh...?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I want to check out.",
+    "t": "Искам да освободя стаята. / Literally: \"I want to release the room.\"",
+    "pron": "ees-KAHM dah os-vo-bo-DYAH STAH-yah-tah.",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "money",
+    "t": "пари",
+    "pron": "paRI",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "coins",
+    "t": "монети",
+    "pron": "moNEti",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "credit card",
+    "t": "кредитна карта",
+    "pron": "KREditna KARti",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "bankdraft",
+    "t": "банков превод запис",
+    "pron": "BANkov PREvoDZApis",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "banknotes",
+    "t": "банкноти",
+    "pron": "bankNOti",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "exchange",
+    "t": "валутна обмяна",
+    "pron": "vaLUtna OBMIAna",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "loose change",
+    "t": "пари на дребно",
+    "pron": "paRI na DREbno",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "signature",
+    "t": "подпис",
+    "pron": "PODpis",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "I want to exchange some",
+    "t": "Искам да обменя",
+    "pron": "ISkam da obmeNIA",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "...money.",
+    "t": "...пари.",
+    "pron": "...paRI",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "...travellers cheques.",
+    "t": "...пътнически чекове.",
+    "pron": "...PUHtnicheski CHEkove",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "What's the exchange rate?",
+    "t": "какъв e обменният курс?",
+    "pron": "kaKUHF e oBMEHnia kurs?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "A table for one person/two people, please.",
+    "t": "Маса за един човек/двама души, моля.",
+    "pron": "MA-sa' zuh eh-DEEN choh-VEHK/dvah-MUH doo-SHEE, moh-LYUH",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look at the menu, please?",
+    "t": "Мога ли да видя менюто, моля?",
+    "pron": "moh-GUH lee duh vee-DYAH meh-NYOO-toh, moh-LYAH",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look in the kitchen?",
+    "t": "Мога ли да погледна в кухнята? / Note: In most establishments, the staff will be puzzled by such a request.",
+    "pron": "moh-GUH lee duh poh-GLEHD-nuh vuh koo-KHNYAH-tuh?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a house specialty?",
+    "t": "Има ли специалитет на заведението?",
+    "pron": "ee-MAH lee speh-TSEE-ah-lee-teht nah za-veh-deh-nee-eh-toh?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a local specialty?",
+    "t": "Има ли местен специалитет?",
+    "pron": "ee-MAH lee MEHS-tehn speh-TSEE-ah-lee-teht?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I'm a vegetarian.",
+    "t": "Аз съм вегетарианец. [masculine]",
+    "pron": "ahz suhm veh-geh-tah-RYAH-nehts",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat pork.",
+    "t": "Аз не ям свинско.",
+    "pron": "ahz neh yahm sveens-KOH",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat beef.",
+    "t": "Аз не ям говеждо месо.",
+    "pron": "ahz neh yahm goh-VEZH-doh MEH-soh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I only eat kosher food.",
+    "t": "Аз ям само кашерна храна. / Note: There are very few Jews in Bulgaria and in many establishments the staff will not understand what you mean.",
+    "pron": "ahz yahm sah-MOH KAH-shehr-nah khrah-NAH",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "à la carte",
+    "t": "а ла карт",
+    "pron": "ah lah kahrt",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "breakfast",
+    "t": "закуска",
+    "pron": "zah-KOOS-kah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "lunch",
+    "t": "обяд",
+    "pron": "OH-byahd",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(afternoon) tea",
+    "t": "следобедна закуска (sleh-do-behd-nah zah-koos-kah) / Note: It literally means \"afternoon breakfast\" - Bulgarians have no tradition of afternoon tea-drinking.",
+    "pron": null,
+    "note": "meal",
+    "section": "Eating"
+   },
+   {
+    "en": "dinner/supper",
+    "t": "вечеря",
+    "pron": "veh-CHEH-ryah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want _____.",
+    "t": "Искам _____.",
+    "pron": "EES-kahm",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want a dish containing _____.",
+    "t": "Искам ястие, съдържащо_____.",
+    "pron": "EES-kahm YAHS-tyeh, suh-duhr-ZHAH-shtoh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "chicken [meat]",
+    "t": "пилешко месо",
+    "pron": "pee-LEHSH-koh MEH-soh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beef",
+    "t": "говеждо месо",
+    "pron": "goh-VEHZH-doh MEH-soh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "fish",
+    "t": "риба",
+    "pron": "REE-buh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "ham",
+    "t": "шунка",
+    "pron": "SHOON-kah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "sausage",
+    "t": "наденица",
+    "pron": "NAH-deh-nee-tsah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "cheese",
+    "t": "сирене",
+    "pron": "SEE-reh-neh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "eggs",
+    "t": "яйца",
+    "pron": "yai-TSAH",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salad",
+    "t": "салата",
+    "pron": "sah-LAH-tah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) vegetables",
+    "t": "(пресни) зеленчуци",
+    "pron": "(PREHS-nee) zeh-lehn-CHOO-tsee",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) fruit",
+    "t": "(пресни) плодове",
+    "pron": "(PREHS-nee) PLOH-doh-veh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "bread",
+    "t": "хляб",
+    "pron": "khlyahb",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "toast",
+    "t": "тост",
+    "pron": "tohst",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "rice",
+    "t": "ориз",
+    "pron": "OH-reez",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beans",
+    "t": "боб",
+    "pron": "bohb",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a glass/cup of _____?",
+    "t": "Може ли една чаша _____? / Note: In Bulgarian, the same word is used for \"glass\" and \"cup\" in this context.",
+    "pron": "MOH-zheh lee ehd-NAH CHAH-shah....?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a bottle of _____?",
+    "t": "Може ли една бутилка _____?",
+    "pron": "MOH-zheh lee ehd-NAH boo-TEEL-kah...?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "coffee",
+    "t": "кафе",
+    "pron": "kah-FEH",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": "чай",
+    "pron": "chai",
+    "note": "drink",
+    "section": "Eating"
+   },
+   {
+    "en": "juice",
+    "t": "сок",
+    "pron": "sohk",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(bubbly) water",
+    "t": "газирана вода",
+    "pron": "gah-zee-rah-nah voh-DAH",
+    "note": "carbonated water, soda water, etc.",
+    "section": "Eating"
+   },
+   {
+    "en": "water",
+    "t": "вода",
+    "pron": "voh-DAH",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beer",
+    "t": "бира",
+    "pron": "BEE-rah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "red/white wine",
+    "t": "червено/бяло вино",
+    "pron": "chehr-VEH-noh/BYAH-loh VEE-noh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have some _____?",
+    "t": "Може ли малко _____?",
+    "pron": "moh-ZHEH lee MAHL-koh....?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salt",
+    "t": "сол",
+    "pron": "sohl",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "black pepper",
+    "t": "пипер",
+    "pron": "PEE-pehr",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "butter",
+    "t": "масло",
+    "pron": "mahs-LOH",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Excuse me, waiter?",
+    "t": "Извинете? / Note: It means just \"excuse me\" - look and wave at the waiter when saying it.",
+    "pron": "eez-vee-NEH-teh?",
+    "note": "getting attention of server",
+    "section": "Eating"
+   },
+   {
+    "en": "I'm finished.",
+    "t": "Аз свърших.",
+    "pron": "ahz svuhr-SHEEKH",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "It was delicious.",
+    "t": "Беше вкусно.",
+    "pron": "veh-SHEH vkoos-NOH",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Please clear the plates.",
+    "t": "Моля, приберете чиниите.",
+    "pron": "moh-LYAH, pri-beh-reh-teh chi-nee-teh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "The check, please.",
+    "t": "Сметката, моля.",
+    "pron": "smet-kah-tah, MOH-lyuh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Do you have this in my size?",
+    "t": "Имате ли това в моя размер?",
+    "pron": "EE-mah-teh lee toh-VAH vuh moh-ia rahz-MEHR?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "How much is this?",
+    "t": "Колко е това?",
+    "pron": "kohl-KOH eh toh-VUH?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "That's too expensive.",
+    "t": "Това е твърде скъпо.",
+    "pron": "toh-VUH eh tvuhr-DEH skuh-LOH",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Would you take _____?",
+    "t": "Бихте ли приели_____?",
+    "pron": "beekh-TEH lee pryeh-LEE...?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "expensive",
+    "t": "скъп",
+    "pron": "skuhp",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "cheap",
+    "t": "евтин",
+    "pron": "ehf-TEEN",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I can't afford it.",
+    "t": "Не мога да си го позволя.",
+    "pron": "neh MOH-gah dah see goh pohz-VOH-lyah",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I don't want it.",
+    "t": "Аз не го искам.",
+    "pron": "ahz neh goh EES-kahm",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "You're cheating me.",
+    "t": "Вие ме мамите. [plural or formal \"you\"]",
+    "pron": "VEE-eh MEH MAH-mee-teh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I'm not interested.",
+    "t": "Аз не се интересувам.",
+    "pron": "ahz neh seh een-teh-reh-SOO-vahm",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "Добре, аз ще го взема.",
+    "pron": "doh-BROH, ahz meh goh VZEH-muh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Can I have a bag?",
+    "t": "Може ли една чанта?",
+    "pron": "MOH-zheh lee ehd-NAH CHAHN-tah?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Do you ship (overseas)?",
+    "t": "Имате ли кораба (чужбина)?",
+    "pron": "EE-mah-teh lee koh-RAH-buh(choozh-BEE-nuh)?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I need...",
+    "t": "Имам нужда...",
+    "pron": "EE-mahm NUZH-duh...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...toothpaste.",
+    "t": "...паста за зъби",
+    "pron": "PAHS-tah zah ZUH-bee",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a toothbrush.",
+    "t": "...четка за зъби",
+    "pron": "CHEHT-kah zah ZUH-bee",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...tampons.",
+    "t": "...тампони",
+    "pron": "tahm-POH-nee",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...feminine napkins.",
+    "t": "...дамски превръзки.",
+    "pron": "DAMS-kee pre-VRUHZ-kee",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...soap.",
+    "t": "...сапун.",
+    "pron": "sah-POON",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...deodorant.",
+    "t": "...дезодорант.",
+    "pron": "deh-zoh-DOH-rahnt",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...shampoo.",
+    "t": "...шампоан.",
+    "pron": "shahm-poh-AHN",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...perfume.",
+    "t": "...парфюм.",
+    "pron": "pahr-FYOOM",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...pain reliever.",
+    "t": "...облекчаване на болката.",
+    "pron": "oh-blehk-chah-VAH-neh nah bohl-KAH-tah",
+    "note": "e.g., aspirin or ibuprofen",
+    "section": "Shopping"
+   },
+   {
+    "en": "...cold medicine.",
+    "t": "...лекарство за простуда.",
+    "pron": "leh-KAHRST-voh zah proh-STUH-dah",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...stomach medicine.",
+    "t": "...лекарство за стомах.",
+    "pron": "leh-KAHRST-voh zah stoh-MAKH",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a razor.",
+    "t": "...бръснач",
+    "pron": "BRUHS-nahch",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...shaving cream.",
+    "t": "...Крем за бръснене.",
+    "pron": "krehm zah bruhs-NEH-neh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an umbrella.",
+    "t": "...чадър.",
+    "pron": "chah-DUHR",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...sunscreen.",
+    "t": "...слънцезащитен крем",
+    "pron": "sluhn-tseh-zahsh-TEE-tehn krehm",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a postcard.",
+    "t": "...пощенска картичка.",
+    "pron": "pohsh-TEHNS-kah kahr-TEESH-kah",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...postage stamps.",
+    "t": "...пощенски марки.",
+    "pron": "poh-SHTEHNS-kee MAHR-kee",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...batteries.",
+    "t": "...батерии.",
+    "pron": "bah-TEH-rii",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...writing paper.",
+    "t": "...хартия за писане.",
+    "pron": "khahrt-NYAH zah pee-SAH-neh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a pen.",
+    "t": "...писалка",
+    "pron": "pee-sahl-KAH",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a pencil.",
+    "t": "...молив.",
+    "pron": "MOH-leef",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language books.",
+    "t": "...книги на английски език.",
+    "pron": "KNEE-gee nah ahn-GLIYS-kee eh-ZEEK",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language magazines.",
+    "t": "...Английски език списания.",
+    "pron": "spee-SAH-nyah nah ahn-GLIYS-kee eh-ZEEK",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-language newspaper.",
+    "t": "...на английски език вестник.",
+    "pron": "nah ahn-GLIYS-kee eh-ZEEK VEHST-neek",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-Bulgarian dictionary.",
+    "t": "... английско-български речник.",
+    "pron": "ahn-GLIYS-koh-buhl-GAHRS-kee rehch-NEEK",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Where can I hire a car?",
+    "t": "Къде мога да наема кола?",
+    "pron": "kuh-DEH MOH-ghah dah nah-EH-mah koh-LAH",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "I want to hire a car.",
+    "t": "Искам да наема кола.",
+    "pron": "EES-kahm dah nah-EH-mah koh-LAH",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "...with a manual transmission / automatic transmission.",
+    "t": "...със ръчни скорости / автоматични скорости.",
+    "pron": "suhs RUHCH-nee SKO-ro-stee / ahv-to-mah-TEECH-nee SKO-ro-stee",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "How much is it daily/weekly?",
+    "t": "Колко струва на ден / на седмица?",
+    "pron": "KOHL-koh STROO-vah nah dehn / nah SEHD-mee-tsah?",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Does that include also the mileage?",
+    "t": "В това влиза ли също пробег / изминати километри?",
+    "pron": "vuhv to-VAH VLEE-zah lee SUH-shto PRO-beg / eez-MEE-nah-tee kee-lo-MET-ree?",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Can I get insurance?",
+    "t": "Мога ли да получа застраховка?",
+    "pron": "MOH-guh lee dah poh-LOO-chuh zahs-trah-KHOV-kuh?",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "no parking",
+    "t": "Паркирането забранено, or / Не паркирай! (literally \"Do not park [here]!\") / Note: Usually written in front of private parking spots and parking garage exits. Otherwise, the official sign forbidding parking uses abstract symbols (a blue circle with a red edge and a red diagonal).",
+    "pron": "pahr-kee-rah-NEH-toh zah-brah-NEH-noh / neh pahr-KEE-rye!",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "speed limit",
+    "t": "ограничение на скоростта / Note: Again, the official speed limit sign is abstract - a large black number inside a white circle with a red edge.",
+    "pron": "ohg-rah-nee-CHEH-nyeh nah skoh-ROHST-tah",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "gas (petrol) station",
+    "t": "бензиностанция",
+    "pron": "behn-zee-noh-STAHN-tsyah",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "petrol",
+    "t": "бензин",
+    "pron": "BEHN-zeen",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "diesel",
+    "t": "дизел",
+    "pron": "DEE-zehl",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "vignette",
+    "t": "винетка",
+    "pron": "vee-NET-kah",
+    "note": "road tax sticker for the road network outside of settlements",
+    "section": "Driving"
+   },
+   {
+    "en": "I haven't done anything wrong.",
+    "t": "[Аз] Не съм направил/-а нищо лошо.",
+    "pron": "[ahz] neh suhm nah-prah-veel/-ah NEE-shtoh LOH-shoh",
+    "note": "masculine/feminine",
+    "section": "Authority"
+   },
+   {
+    "en": "It was a misunderstanding.",
+    "t": "Това е някакво недоразумение.",
+    "pron": "toh-VUH eh nyah-KAHK-voh neh-doh-rah-ZOO-meh-nyeh",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Where are you taking me?",
+    "t": "Къде ме водите? [polite/plural]",
+    "pron": "KUH-deh meh vo-DEE-teh?",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Am I under arrest?",
+    "t": "Арестуван/-а ли съм?",
+    "pron": "ah-rehs-TOO-vahn/-ah lee suhm?",
+    "note": "masculine/feminine",
+    "section": "Authority"
+   },
+   {
+    "en": "I am a citizen of Australia / Canada / the United Kingdom / the USA.",
+    "t": "Аз съм гражданин на Австралия / Канада / Великобритания / САЩ.",
+    "pron": "ahz suhm grahzh-DAH-neen nah ahv-STRAH-lee-yah / kah-NAH-dah / veh-lee-ko-bree-TAH-nee-yah / SAH-sht",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I am an American / British citizen.",
+    "t": "Аз съм американски / британски гражданин. / Note: the 'zh' in grazhdanin is pronounced as the s in treasure and leisure.",
+    "pron": "ahz suhm ah-meh-ree-kahn-skee / bree-tahn-skee grahzh-DAH-neen",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to the embassy/consulate of Australia / Canada / the United Kingdom / the USA.",
+    "t": "Искам да говоря със посолството / консулството на Австралия / Канада / Великобритания / САЩ.",
+    "pron": "EES-kahm dah goh-VOH-ryah suhs poh-SOHLS-tvoh-to/kohn-SOOLS-tvoh-to nah ahv-STRAH-lee-yah / kah-NAH-dah / veh-lee-ko-bree-TAH-nee-yah / SAH'sht",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to the American / British embassy/consulate.",
+    "t": "Искам да говоря със американското / британското посолство/консулство.",
+    "pron": "EES-kahm dah go-VO-ryah suhs ah-meh-ree-kahn-sko-to / bree-tahn-sko-to po-SOL-stvo/kon-SOOL-stvo",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to a lawyer.",
+    "t": "Искам да говоря с адвокат.",
+    "pron": "ees-KAHM duh goh-VOH-ryah suh ad-voh-KAHT",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Can I just pay a fine now?",
+    "t": "Може ли само да платя глоба сега? / Note: Relatively few infractions in Bulgaria result in fines that are paid directly to the official who registered the infraction (e.g. riding public transport without a ticket). To avoid corruption, police officers only issue tickets for fineable offenses - the fine itself can be paid only at the appropriate office (e.g. the local police station, or the impound lot to which your car was taken, etc.)",
+    "pron": "MOH-zheh lee SAH-mo dah PLAH-tyah GLOH-bah SEH-gah?",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "How do you say _____ in Bulgarian?",
+    "t": "Как се казва _____ на български?",
+    "pron": "KAHK seh KAHZ-vah _____ nah BUHL-gahr-skee?",
+    "note": null,
+    "section": "Asking about language"
+   },
+   {
+    "en": "What is this/that called?",
+    "t": "Как се казва това?",
+    "pron": "KAHK seh KAHZ-vah toh-VAH?",
+    "note": null,
+    "section": "Asking about language"
+   },
+   {
+    "en": "What is that?",
+    "t": "Какво е това?",
+    "pron": "kahk-VOH eh toh-VAH?",
+    "note": null,
+    "section": "Asking about language"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

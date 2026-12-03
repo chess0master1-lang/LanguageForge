@@ -1,0 +1,1651 @@
+{
+ "id": "haw",
+ "name": "Hawaiian",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "haw",
+ "countries": [
+  {
+   "name": "US",
+   "iso2": "US",
+   "share": 0.0089,
+   "cldrStatus": "official_regional",
+   "url": "https://en.wikivoyage.org/wiki/United_States",
+   "rev": 5444414,
+   "respect": [
+    "Cultural norms vary significantly from region to region. In general, social etiquette tends to be more formal in the Northeast and the South, more casual on the West Coast, and somewhere between those two extremes in the Midwest.",
+    "City Hall and Civil War Memorial, Claremont, New HampshireIt is polite to firmly shake hands when meeting someone or being introduced, and when concluding a business meeting, though handshaking is often skipped in less formal situations. In casual situations, some people may offer a fist bump, or even a hug. Just follow along; mistakes in those situations are no big deal. Kissing on the cheeks in greeting is rare and usually done only between close friends and family.",
+    "Americans often identify with the countries of their ancestry, even if several generations of ancestors were born in the U.S. This self-labeling is understood and considered correct in the American context.",
+    "As an adult, once you're introduced to someone, you can usually call them by their first name. Calling someone by their last name is more formal, and with rare exceptions is always done with \"Mr./Mrs./Ms./Miss\", or with a professional title with the last name (e.g., \"Doctor\", \"Professor\" or \"Officer\"). Such professional titles can also be used alone without a name. If you don't know someone's name, use \"sir/ma'am\". If you're still not certain, it's safer to be polite and use last names. Many people will soon respond with \"Please, call me [first name]\". Or, you can ask someone how they would like to be addressed. However, children should call adults, especially their teachers, \"Mr./Mrs./Ms./Miss\".",
+    "Punctuality is valued: being five minutes late for a meeting is not usually a problem, but if you will be any later, try to call or text beforehand.",
+    "Americans often draw a strong distinction between their work and personal life. It is generally inappropriate to inquire about someone's personal life in a professional context.",
+    "As a result of the country's history of racial discrimination, race and ethnicity can be sensitive, touchy subjects. If you have to reference race, Black or African American, Asian, Latino or Hispanic, Native American or American Indian, Pacific Islander, Native Hawaiian, Alaska Native, Middle Easterner, and White or Caucasian are acceptable terms. Terms like \"Red Indian\" and \"Negro\" are now considered racist slurs and should be avoided.",
+    "When Americans use the term \"Asian\" to refer to people, they are often specifically referring to East and Southeast Asians and not to people from South Asia or the Middle East. \"Oriental\" is now considered to be a racist slur.",
+    "It's best to avoid jokes about race or ethnicity; they are very likely to cause offense.",
+    "Native American reservations are scattered throughout the country. They often include sites regarded as sacred. If you decide to visit a reservation, be respectful. If you are unsure about something, just ask. Most tribes have a history of conflict with white people, and remain economically disadvantaged today. Laws and customs may be different in these regions.",
+    "Political discourse is incredibly polarized. Hot-button issues include the administration of President Donald Trump, illegal immigration, multiculturalism, abortion, religion, and LGBTQ+ rights. Be careful and respectful if you discuss politics with Americans you do not know very well.",
+    "Confederate symbols, especially Confederate battle flags or the song \"Dixie\", are regarded by some as an integral part of Southern identity, but are controversial throughout the country due to their association with slavery, racial segregation, and white supremacy.",
+    "The swastika symbol is highly offensive as it symbolizes anti-Semitism and white supremacy.",
+    "Gender and sexuality are sensitive issues and best avoided as conversation topics with people you don't know well. As with race, jokes about these are best avoided.",
+    "Gun control is a very polarizing and sensitive issue. Visitors (particularly to rural areas) should tread very lightly with this subject.",
+    "Religion can be a sensitive subject. Some hold fundamentalist views, and religion is connected to some hot-button political issues.",
+    "Attitudes toward breastfeeding in public vary. Laws permit it (except in Idaho) and it is exempted from prosecution for public indecency or indecent exposure in many states. Still, whether covered or not, it can elicit unwanted stares, negative comments or complaints. Some businesses allow and protect breastfeeding mothers. Breastfeeding rooms are available in most airports and public places. Many stores will also allow changing rooms to be used for this purpose.",
+    "Some African Americans speak African American Vernacular English (AAVE). If you are not Black, do not use or mimic this dialect as it could be offensive.",
+    "Also see the section on tipping, and the section on smoking.",
+    "Dress in the U.S. tends to be fairly casual. For everyday clothes, jeans and T-shirts are always acceptable, as are shorts when the weather is suitable. Sneakers (athletic shoes) are common; flip-flops and sandals are also popular in warm weather. In the winter in northern states, boots are commonly worn.",
+    "In general, dress code is a bit more formal in the metropolises of the East Coast, and in the South (where \"Southern style\" is a surviving concept), and more relaxed the further west you go. See also Working in the United States. In more conservative areas, it is customary for people to dress up when they go to church on Sundays. Generally, Americans accept religious attire such as yarmulkes, hijabs and burqas without comment. When dressing up for nice restaurants or upscale entertainment, a pair of nice slacks, a collared shirt, and dress shoes will work almost everywhere. Ties for men are rarely necessary, but jackets are occasionally required for very upscale restaurants in big cities (which sometimes have jackets to lend).",
+    "At the beach or pool, men prefer loose bathing trunks or boardshorts, and women wear bikinis or one-piece swimsuits. Nude bathing is not generally acceptable and is usually even illegal except at certain designated spaces. Even toplessness is not practiced by local women, and is illegal in some states."
+   ],
+   "talk": [
+    "For more words that differ across the two varieties, see English language varieties",
+    "chips – crisps",
+    "diaper – nappy",
+    "elevator – lift",
+    "freeway, highway – motorway",
+    "flashlight – torch",
+    "fries – chips",
+    "cookies – biscuits",
+    "biscuits – scones",
+    "gas, gasoline – petrol",
+    "subway – underground",
+    "line – queue",
+    "apartment, apartment building – flat",
+    "liquor store, package store – off licence, off sales",
+    "restroom, bathroom – toilet, loo",
+    "round-trip ticket – return ticket",
+    "sidewalk – footpath or pavement",
+    "to-go, takeout (in ordering food) – take-away",
+    "Almost all Americans speak English, and English is the country's dominant language. Visitors will generally find it useful to know at least some English, although tourists are not expected to speak it fluently. Tourist attractions and public facilities generally provide information in English; some also offer Spanish-language signs and information, particularly in areas with large Spanish-speaking populations, such as Texas and California. Americans are accustomed to hearing people speak English with foreign accents, but familiarity with different accents varies considerably by region. In large, internationally diverse cities such as New York, people are generally used to hearing a wide range of accents, while in less internationally diverse areas some people may be less accustomed to them or may have more difficulty understanding them. Speaking slowly and clearly, and being willing to repeat or rephrase something, can help. In large cities, language learners often meet regularly in informal groups to practice speaking with one another. These can be a good way to meet locals if you speak the language being practiced. Meetup.com is one popular way to find such groups, although local libraries, universities, and community organizations may also host them.",
+    "The differences between American English and the English spoken in other parts of the world are mostly limited to spelling and pronunciation. One important difference, though, is that dates are often written MM/DD/YYYY or MM/DD. See the article on English language varieties for a detailed discussion. American English has a wide variety of regional and social accents, but many of these differences are subtle and may not be particularly noticeable to foreign visitors. Most visitors will hear speech that sounds broadly similar to the General American English familiar from American television and films. More distinctive varieties can be heard in parts of the South and rural Texas, as well as around Boston and in some communities in the Upper Midwest. Some cities, such as New Orleans, also have distinctive local speech varieties, but these may be associated with particular communities rather than being spoken by the population as a whole. Hawaii has its own local varieties of English, including Hawaii Creole English (often called Pidgin), which is spoken by some residents.",
+    "Many African Americans and some other Americans also speak African American Vernacular English (AAVE), which has somewhat different grammar and vocabulary from other styles of American English. Nearly all African Americans can switch back and forth between AAVE and standard American English effortlessly. If you are not African American, do not try to speak AAVE, even if it's spoken to you, as it would be considered odd and even offensive.",
+    "Spanish is the most widely spoken language in the United States after English, with approximately 45 million people aged five and over speaking it at home. It is especially common in California, New Mexico, Texas, Florida, and large metropolitan areas such as New York, Chicago, Atlanta and Boston. The Spanish spoken in the United States is predominantly Latin American, with Mexican and Central American varieties particularly widespread, as well as Caribbean varieties in places such as Florida and New York. Spanish-language radio and television stations are widely available in many of these areas, and many federal, state, and local government agencies provide publications and services in Spanish.",
+    "Spanish is also widely used in everyday life, including in restaurants, shops, and other service businesses. In some neighborhoods, visitors who speak Spanish may be able to manage many everyday interactions without using English, although this depends on the location and type of service. English remains dominant nationwide, and Spanish-speaking staff cannot be assumed to be available everywhere, even in large cities. Spanish, English, and a mixture of the two, often called Spanglish, are frequently heard in communities with large Hispanic populations.",
+    "A number of Indigenous languages are still spoken in the United States, particularly in Alaska and Hawaii. In the continental United States, the most widely spoken Indigenous language is Navajo, which is used in Navajo communities in Arizona, New Mexico, and neighboring areas. English is also widely spoken in these communities and is generally sufficient for communication with visitors.",
+    "American Sign Language (ASL) is the dominant sign language in the United States. When events are interpreted, they will be interpreted in ASL. Users of French Sign Language and other related languages may find ASL intelligible, as they share much vocabulary, but users of Japanese Sign Language, British Sign Language, or Auslan will not. Closed captioning on television is widespread, but far from ubiquitous. Many theaters offer FM loops or other assistive listening devices, but captioning and interpreters are rarer.",
+    "For the blind, many signs and displays include Braille transcriptions of the printed English. Larger restaurant chains, museums, and parks may offer Braille menus and guidebooks, but you'll likely have to ask for them."
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Hawaiian phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Hawaiian_phrasebook",
+  "rev": 4317432,
+  "pronunciation": [
+   "The Hawaiian alphabet has just 13 letters: the vowels are A, E, I, O, and U, and the consonants are H, K, L, M, N, P, and W. The remaining letter (also a consonant) is ʻ which is called the ʻokina, and represents a glottal stop, a short pause like before each syllable of English \"uh-oh\". You will find these at the beginnings of words or in between vowels. When you see a glottal stop, don't let the syllables run into each other; instead, pause for a very brief moment and continue with the word.",
+   "In addition, a macron (straight line over vowel, called a kahakō) indicates a long vowel. When you see a macron, draw out the vowel for a little longer than you would a normal vowel.",
+   "The ʻokina and kahakō are sometimes omitted; this is very common on street signs. While this can make some words ambiguous, if you're not a professional linguist studying Hawaiian it's unlikely to cause any problems.",
+   "a is pronounced \"ah\" - like the \"a\" in \"father\".",
+   "e is pronounced \"eh\" - like the \"e\" in \"hello\".",
+   "i is pronounced \"ee\" - like the name of the English letter \"e\".",
+   "o is pronounced \"oh\" - just like the English \"o\".",
+   "u is pronounced \"oo\" - like the \"oo\" in \"food\".",
+   "All consonants in Hawaiian are pronounced like their English counterparts, with the exception of w, which is pronounced both like the English \"w\" and like the English \"v\", changing the \"wuh\" sound to a \"vuh\" sound.",
+   "Diphthongs in Hawaiian can be tricky. You must make sure that there is not a glottal stop between the vowels - if there is, you do not blend the vowels, but instead insert a pause between them. If there is no glottal stop, however, just blend the vowels together in most cases.",
+   "aa, ee, ii, oo, and uu are not pronounced differently than their single forms. \"aa\" is pronounced the same as \"a\".",
+   "ae is pronounced like the English \"I\".",
+   "ai is pronounced by saying \"Eye-ee\".",
+   "ao is pronounced \"Ah-oh\".",
+   "au is pronounced like the English \"ow\" - like what you say when you're hurt.",
+   "ea is pronounced \"Ey-ah\". (like a long \"a\" followed by ahhh)",
+   "ei is pronounced \"Ey-ee\".",
+   "eo is pronounced \"Ey-oh\".",
+   "ia is pronounced \"Ee-ah\", but you can get away with saying \"Ya\".",
+   "ie is pronounced \"Ee-ey\", but you can get away with saying \"Yay\".",
+   "io is pronounced \"Ee-oh\", but you can get away with saying \"Yo\".",
+   "oa is pronounced \"Oh-ah\".",
+   "oe is pronounced \"Oh-ey\".",
+   "oi is pronounced \"Oh-ee\".",
+   "ou is pronounced \"Oh-oo\".",
+   "ua is pronounced \"Oo-ah\".",
+   "ue is pronounced \"Oo-ey\", but you can also say the word \"way\" and you'll be pretty close.",
+   "ui is pronounced \"Oo-ee\".",
+   "uo is pronounced \"Oo-oh\", but you can also say the word \"whoa\" and you'll be pretty close."
+  ],
+  "register": [],
+  "phrases": [
+   {
+    "en": "MEN",
+    "t": "Kāne",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "WOMEN",
+    "t": "Wahine",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "Aloha.",
+    "pron": "ah-LO-ha",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "Aloha.",
+    "pron": "ah-LO-ha",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "Pehea ʻoe?",
+    "pron": "pey-HEY-ah OH-ey",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Fine, thank you.",
+    "t": "Maikaʻi, mahalo.",
+    "pron": "my-KAI-ee, ma-HA-lo",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "ʻO wai kou inoa?",
+    "pron": "oh vy KO EE-no-ah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "My name is ______.",
+    "t": "ʻO _____ ko'u inoa.",
+    "pron": "oh _____ KO-oo EE-no-ah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Nice to meet you.",
+    "t": "Ua maika'i ko kaua hui 'ana",
+    "pron": "OO-ah my-KAI-ee ko COW-ah HOO-ee AH-na",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please.",
+    "t": "ʻOluʻolu.",
+    "pron": "OH-loo-OH-loo",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you.",
+    "t": "Mahalo.",
+    "pron": "ma-HA-lo",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "You're welcome.",
+    "t": "He me iki ia/Me pu oe.",
+    "pron": "HAY may EE-kee EE-ah/MAY poo OH-ey",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes.",
+    "t": "ʻAe.",
+    "pron": "eye",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No.",
+    "t": "ʻAʻole.",
+    "pron": "AH-oh-lay",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "E ia nei.",
+    "pron": "EY EE-ah NAY-ee",
+    "note": "getting attention",
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Noi kou kala.",
+    "pron": "NO-ee KO-oo KA-la",
+    "note": "begging pardon",
+    "section": "Basics"
+   },
+   {
+    "en": "I'm sorry.",
+    "t": "E kala mai iaʻu.",
+    "pron": "ey KA-la my YA-oo",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye.",
+    "t": "A hui hou.",
+    "pron": "AH HOO-ee HO-oo",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye.",
+    "t": "Aloha.",
+    "pron": "ah-LO-ha",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "I can't speak Hawai'ian [well].",
+    "t": "[].",
+    "pron": "[]",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak Hawai'ian?",
+    "t": "ʻOlelo Hawaiʻi ʻoe?",
+    "pron": "OH-leh-lo ha-VY-ee OH-ey",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Is there someone here who speaks English?",
+    "t": "ʻOlelo Pelekania kekahi?",
+    "pron": "OH-leh-lo peh-leh-ka-NEE-ah kay-KA-hee",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Help!",
+    "t": "Kōkua!",
+    "pron": "KO-koo-ah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Look out!",
+    "t": "E akahele!",
+    "pron": "EY ah-ka-HAY-lay",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning.",
+    "t": "Aloha kakahiaka.",
+    "pron": "ah-LO-ha ka-ka-hee-AH-ka",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good evening.",
+    "t": "Aloha ahiahi.",
+    "pron": "ah-LO-ha AH-hi-AH-hi",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night.",
+    "t": "Aloha pō.",
+    "pron": "ah-LO-ha PO",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night.",
+    "t": "Pō maikaʻi.",
+    "pron": "PO my-KAI-ee",
+    "note": "to sleep",
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand.",
+    "t": "ʻAʻole maopopo.",
+    "pron": "AH-oh-lay MA-oh-po-po",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where is the toilet?",
+    "t": "Ma hea ka lua?",
+    "pron": "ma HAY-ah ka LOO-ah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Leave me alone.",
+    "t": "Haʻalele koʻu hoʻokahi.",
+    "pron": "HA-ah-lay-lay KO-oo ho-oh-KA-hee",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Don't touch me!",
+    "t": "ʻAʻole pā koʻu!",
+    "pron": "ah-OH-lay PA KO-oo",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'll call the police.",
+    "t": "E hea mākaʻi ana au!",
+    "pron": "EY HAY-ah MA-ka-ee ah-na ow",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Police!",
+    "t": "Mākaʻi!",
+    "pron": "MA-ka-ee",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Stop! Thief!",
+    "t": "Hoʻopau! ʻAihue!",
+    "pron": "HO-oh-pow! AY-hoo-ey",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need help.",
+    "t": "Kōkua pono au.",
+    "pron": "KO-koo-ah PO-no ow",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "It's an emergency.",
+    "t": "Ulia pōpilikia.",
+    "pron": "oo-LEE-ah PO-pee-lee-kee-ah",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm lost.",
+    "t": "O lilo au.",
+    "pron": "oh LEE-lo ow",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my bag.",
+    "t": "ʻEke koʻu lilo au.",
+    "pron": "EY-kay KO-oo LEE-lo ow",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my wallet.",
+    "t": "ʻEke kālā koʻu lilo au.",
+    "pron": "EY-kay KA-LA KO-oo LEE-lo ow",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm sick.",
+    "t": "O maʻi au.",
+    "pron": "oh MA-ee ow",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm injured.",
+    "t": "O ʻālina au.",
+    "pron": "oh AH-lee-na ow",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need a doctor.",
+    "t": "Kauka pono au.",
+    "pron": "KOW-ka PO-no ow",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Can I use your phone?",
+    "t": "Kou kelepona hoʻohana au?",
+    "pron": "KOU kay-lay-PO-na HO-oh-HA-na ow",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "0",
+    "t": "ʻOle",
+    "pron": "OH-lay",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1",
+    "t": "ʻEkahi",
+    "pron": "ey-KA-hee",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2",
+    "t": "ʻElua",
+    "pron": "ey-LOO-ah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "3",
+    "t": "ʻEkolu",
+    "pron": "ey-KOH-loo",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "4",
+    "t": "ʻEhā",
+    "pron": "ey-HAH",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "5",
+    "t": "ʻElima",
+    "pron": "ey-LEE-ma",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "6",
+    "t": "ʻEono",
+    "pron": "ey-OH-no",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "7",
+    "t": "ʻEhiku",
+    "pron": "ey-HEE-koo",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "8",
+    "t": "ʻEwalu",
+    "pron": "ey-VAH-loo",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "9",
+    "t": "ʻEiwa",
+    "pron": "ey-EE-vah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10",
+    "t": "ʻUmi",
+    "pron": "OO-mee",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "11",
+    "t": "ʻUmi kūmākahi",
+    "pron": "OO-mee KOO-ma-KA-hee",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "12",
+    "t": "ʻUmi kūmālua",
+    "pron": "OO-mee KOO-ma-LOO-ah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "13",
+    "t": "ʻUmi kūmākolu",
+    "pron": "OO-mee KOO-ma-KOH-loo",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "14",
+    "t": "ʻUmi kūmāhā",
+    "pron": "OO-mee KOO-ma-HAH",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "15",
+    "t": "ʻUmi kūmālima",
+    "pron": "OO-mee KOO-ma-LEE-ma",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "16",
+    "t": "ʻUmi kūmāono",
+    "pron": "OO-mee KOO-ma-OH-no",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "17",
+    "t": "ʻUmi kūmāhiku",
+    "pron": "OO-mee KOO-ma-HEE-koo",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "18",
+    "t": "ʻUmi kūmāwalu",
+    "pron": "OO-mee KOO-ma-VAH-loo",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "19",
+    "t": "ʻUmi kūmāiwa",
+    "pron": "OO-mee KOO-ma-EE-vah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "20",
+    "t": "Iwakālua",
+    "pron": "ee-vah-KA-loo-ah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "21",
+    "t": "Iwakālua kūmākahi",
+    "pron": "ee-vah-KA-loo-ah KOO-ma-KA-hee",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "22",
+    "t": "Iwakālua kūmālua",
+    "pron": "ee-vah-KA-loo-ah KOO-ma-LOO-ah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "23",
+    "t": "Iwakālua kūmākolu",
+    "pron": "ee-vah-KA-loo-ah KOO-ma-KOH-loo",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "24",
+    "t": "Iwakālua kūmāhā",
+    "pron": "ee-vah-KA-loo-ah KOO-ma-HA",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "25",
+    "t": "Iwakālua kūmālima",
+    "pron": "ee-vah-KA-loo-ah KOO-ma-LEE-ma",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "30",
+    "t": "Kanakolu",
+    "pron": "ka-na-KOH-loo",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "40",
+    "t": "Kanahā",
+    "pron": "ka-na-HA",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "50",
+    "t": "Kanalima",
+    "pron": "ka-na-LEE-ma",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "60",
+    "t": "Kanaono",
+    "pron": "ka-na-OH-no",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "70",
+    "t": "Kanahiku",
+    "pron": "ka-na-HEE-koo",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "80",
+    "t": "Kanawalu",
+    "pron": "ka-na-VAH-loo",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "90",
+    "t": "Kanaiwa",
+    "pron": "ka-na-EE-vah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100",
+    "t": "Hanele",
+    "pron": "ha-NAY-lay",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "200",
+    "t": "ʻElua haneli",
+    "pron": "ey-LOO-ah ha-NAY-lee",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "300",
+    "t": "ʻEkolu haneli",
+    "pron": "ey-KOH-loo ha-NAY-lee",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "500",
+    "t": "ʻElima haneli",
+    "pron": "ey-LEE-ma ha-NAY-lee",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1000",
+    "t": "Kaukani",
+    "pron": "kow-KAH-nee",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2000",
+    "t": "ʻElua kaukani",
+    "pron": "ey-LOO-ah kow-KAH-nee",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000",
+    "t": "Miliona",
+    "pron": "mee-lee-OH-na",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000,000",
+    "t": "Piliona",
+    "pron": "pee-lee-OH-na",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "Half",
+    "t": "Hapalua",
+    "pron": "ha-pa-LOO-ah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "Less",
+    "t": "Hapa iki",
+    "pron": "ha-pa EE-kee",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "More",
+    "t": "Hou",
+    "pron": "HO-oo",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "now",
+    "t": "i kēia manawa",
+    "pron": "ee KAY-ee-ah ma-na-VAH",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "later",
+    "t": "mahope aku",
+    "pron": "ma-HO-pay AH-koo",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "before",
+    "t": "mua",
+    "pron": "MOO-ah",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "morning",
+    "t": "kakahiaka",
+    "pron": "ka-ka-hee-AH-ka",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "afternoon",
+    "t": "ʻauinalā",
+    "pron": "ow-EE-na-LA",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "night",
+    "t": "pō",
+    "pron": "PO",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "one o'clock AM",
+    "t": "hola ʻekahi AM",
+    "pron": "HO-la ey-KA-hee AH-moo",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock AM",
+    "t": "hola ʻelua AM",
+    "pron": "HO-la ey-LOO-ah AH-moo",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "ten o'clock AM",
+    "t": "hola 'umi AM",
+    "pron": "HO-la OO-mee AH-moo",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "noon",
+    "t": "awakea",
+    "pron": "ah-vah-KAY-ah",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "one o'clock PM",
+    "t": "hola 'ekahi PM",
+    "pron": "HO-la ey-KA-hee PEE-moo",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock PM",
+    "t": "hola 'elua PM",
+    "pron": "HO-la ey-LOO-ah PEE-moo",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "ten o'clock PM",
+    "t": "hola 'umi PM",
+    "pron": "HO-la OO-mee PEE-moo",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "midnight",
+    "t": "aumoe",
+    "pron": "OW-mo-ey",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "____ minute",
+    "t": "____ minuke",
+    "pron": "mee-NOO-kay",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "____ hour",
+    "t": "____ hola",
+    "pron": "HO-la",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "____ day",
+    "t": "____ lā",
+    "pron": "LA",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "____ week",
+    "t": "____ pule",
+    "pron": "POO-lay",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "____ month",
+    "t": "____ mahina",
+    "pron": "ma-HEE-na",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "____ year",
+    "t": "____ makahiki",
+    "pron": "ma-ka-HEE-kee",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "today",
+    "t": "i kēia lā",
+    "pron": "ee KAY-ee-ah LA",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "yesterday",
+    "t": "nehinei",
+    "pron": "nay-HEE-nay-ee",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "tomorrow",
+    "t": "ʻapōpō",
+    "pron": "ah-PO-po",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "this week",
+    "t": "kēia pule",
+    "pron": "KAY-ee-ah POO-lay",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "last week",
+    "t": "mua pule",
+    "pron": "MOO-ah POO-lay",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "next week",
+    "t": "aʻe pule",
+    "pron": "AH-ey POO-lay",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Monday",
+    "t": "Poʻakahi",
+    "pron": "po-ah-KA-hee",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Tuesday",
+    "t": "Poʻalua",
+    "pron": "po-ah-LOO-ah",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Wednesday",
+    "t": "Poʻakolu",
+    "pron": "po-ah-KOH-loo",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Thursday",
+    "t": "Poʻahā",
+    "pron": "po-ah-HA",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Friday",
+    "t": "Po'alima",
+    "pron": "po-ah-LEE-ma",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Saturday",
+    "t": "Po'aono",
+    "pron": "po-ah-OH-no",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Sunday",
+    "t": "Lāpule",
+    "pron": "LA-poo-lay",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "January",
+    "t": "Ianuali",
+    "pron": "ee-AH-noo-ah-lee",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "February",
+    "t": "Pepeluali",
+    "pron": "pay-pay-loo-AH-lee",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "March",
+    "t": "Malaki",
+    "pron": "ma-LA-kee",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "April",
+    "t": "Apelila",
+    "pron": "ah-pay-LEE-la",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "May",
+    "t": "Mei",
+    "pron": "may-EE",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "June",
+    "t": "Iune",
+    "pron": "ee-OO-nay",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "July",
+    "t": "Iulai",
+    "pron": "ee-OO-ly",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "August",
+    "t": "ʻAukake",
+    "pron": "ow-KA-kay",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "September",
+    "t": "Kepakemapa",
+    "pron": "kay-pah-kay-MA-pa",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "October",
+    "t": "ʻOkakopa",
+    "pron": "oh-ka-KOH-pa",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "November",
+    "t": "Nowemapa",
+    "pron": "no-vay-MA-pa",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "December",
+    "t": "Kekemapa",
+    "pron": "kay-kay-MA-pa",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "black",
+    "t": "ʻeleʻEle",
+    "pron": "EH-lay-EH-lay",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "white",
+    "t": "keʻokeʻo",
+    "pron": "KAY-oh-KAY-oh",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "gray",
+    "t": "ʻāhinahina",
+    "pron": "AH-hee-na-hee-na",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "red",
+    "t": "ʻulaʻula",
+    "pron": "OO-la-OO-la",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "blue",
+    "t": "polū",
+    "pron": "po-LOO",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "yellow",
+    "t": "melemele",
+    "pron": "MAY-lay-MAY-lay",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "green",
+    "t": "ʻōmaʻomaʻo",
+    "pron": "OH-ma-oh-ma-oh",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "orange",
+    "t": "ʻalani",
+    "pron": "ah-LA-nee",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "purple",
+    "t": "poni",
+    "pron": "PO-nee",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "brown",
+    "t": "makuʻe/palaunu",
+    "pron": "ma-KOO-ey/pa-LA-oo-noo",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "pink",
+    "t": "ʻākala",
+    "pron": "AH-ka-la",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "car",
+    "t": "kaʻa",
+    "pron": "KA-ah",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "bus",
+    "t": "kaʻa ʻōhua",
+    "pron": "KA-ah OH-hoo-ah",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "train",
+    "t": "kaʻaahi",
+    "pron": "ka-AH-hee",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "airplane",
+    "t": "mokulele",
+    "pron": "MO-koo-lay-lay",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "bicycle",
+    "t": "paikikala",
+    "pron": "PY-kee-ka-la",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "motorcycle",
+    "t": "mokokaikala",
+    "pron": "mo-ko-KY-ka-la",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "How much is a ticket to ________?",
+    "t": "Kumu kūʻai o kikiki i ________?",
+    "pron": "KOO-moo KOO-eye o kee-KEE-kee i ________?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "One ticket to ________, please.",
+    "t": "ʻEkahi kikiki i ________, ʻoluʻolu.",
+    "pron": "ey-KA-hee kee-KEE-kee ee ________, OH-loo-OH-loo",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where does this train/bus go?",
+    "t": "ʻAuhea kaʻa ʻōhua/kaʻaahi nō hele ai?",
+    "pron": "ow-HAY-ah KA-ah OH-hoo-ah/ka-AH-hee NO HAY-lay eye",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where is ________?",
+    "t": "ʻAuhea ________?",
+    "pron": "ow-HAY-ah",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Show me on the map.",
+    "t": "Hōʻike koʻu i palapalaʻāina.",
+    "pron": "HO-ee-kay KO-oo ee pa-la-pa-la-EYE-na",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "street",
+    "t": "alanui",
+    "pron": "ah-la-NOO-ee",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn left.",
+    "t": "Huli hema",
+    "pron": "HOO-lee HAY-ma",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn right.",
+    "t": "Huli ʻākau",
+    "pron": "HOO-lee AH-kow",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "straight ahead",
+    "t": "i mua pololei",
+    "pron": "ee MOO-ah po-lo-LAY",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Towards the mountain.",
+    "t": "Mauka",
+    "pron": "MOW-kuh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Towards the sea.",
+    "t": "Makai",
+    "pron": "mah-k-EYE",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "North",
+    "t": "Akau",
+    "pron": "ah-KOW",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "South",
+    "t": "Hema",
+    "pron": "HAY-ma",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "West",
+    "t": "Komohana",
+    "pron": "KO-mo-HA-na",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "East",
+    "t": "Hikina",
+    "pron": "hee-KEE-na",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "uphill",
+    "t": "i luna",
+    "pron": "ee LOO-na",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "downhill",
+    "t": "i lalo",
+    "pron": "ee LA-lo",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "intersection",
+    "t": "huina",
+    "pron": "hoo-EE-na",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Taxi!",
+    "t": "Kaʻa ʻōhua!",
+    "pron": "KA-ah OH-hoo-ah",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me to _________ please.",
+    "t": "Lawe aʻu i _________ ʻoluʻolu.",
+    "pron": "LA-vay ah-oo ee _________ OH-loo-OH-loo",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "How much does it cost to go _________?",
+    "t": "Kumu kūʻai i hele i _________?",
+    "pron": "KOO-moo KOO-eye ee HAY-lay ee _________?",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Leave me there, please.",
+    "t": "Hoʻi aʻu laila, ʻoluʻolu.",
+    "pron": "HO-ee AH-oo LY-la, OH-loo-OH-loo",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Are there any rooms available?",
+    "t": "Kekahi lumi hāmama?",
+    "pron": "kay-KA-hee LOO-mee HA-ma-ma",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "How much is the room?",
+    "t": "Kumu kūʻai o lumi?",
+    "pron": "KOO-moo KOO-eye oh LOO-mee",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Does the room come with...",
+    "t": "Lumi aia maloko...",
+    "pron": "LOO-mee EYE-ah MA-lo-ko",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "... bedsheets?",
+    "t": "hāliʻi moe?",
+    "pron": "HA-lee-ee MO-ey",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "... a bathroom?",
+    "t": "he lua?",
+    "pron": "he LOO-ah",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "... a telephone?",
+    "t": "he kelepona?",
+    "pron": "he kay-lay-PO-na",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "... a TV?",
+    "t": "he kelewikiona?",
+    "pron": "he KAY-lay-vee-kee-OH-na",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I will stay for ____ nights.",
+    "t": "Au noho no ____ pō.",
+    "pron": "AH-oo NO-ho no ____ PO",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Wake me at ________.",
+    "t": "Hoʻāla aʻu ________.",
+    "pron": "ho-AH-la AH-oo ________",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I am checking out.",
+    "t": "Au kaha waho.",
+    "pron": "ow KA-ha VA-ho",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you accept American/Canadian/Australian money?",
+    "t": "ʻĀpono ʻAmelika/Kanaka/ʻAukekulelia kālā?",
+    "pron": "AH-po-no ah-may-LEE-ka/ka-NA-ka/ow-kay-koo-lay-LEE-lee-a KA-la",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept British pounds?",
+    "t": "ʻĀpono Pelekane paona?",
+    "pron": "AH-po-no pay-lay-KA-nay pa-OH-na",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept euros?",
+    "t": "ʻĀpono ʻEulopa kālā?",
+    "pron": "AH-po-no EH-oo-LO-pa KA-la",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept credit cards?",
+    "t": "ʻĀpono hōʻaiʻē kāleka?",
+    "pron": "AH-po-no HO-eye-EY KA-lay-ka",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change money?",
+    "t": "ʻOe loli kālā?",
+    "pron": "OH-ey LO-lee KA-la",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where is an ATM (Automated Teller Machine)?",
+    "t": "ʻAuhea mīkini panakō?",
+    "pron": "ow-HAY-ah MEE-kee-nee pa-na-KOH",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Table, please.",
+    "t": "Pākaukau, ʻoluʻolu.",
+    "pron": "PA-kow-kow, OH-loo-OH-loo",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Menu, please.",
+    "t": "Papa kuhikuhi mea ʻai, ʻoluʻolu.",
+    "pron": "PA-pa KOO-hee-KOO-hee MAY-ah EYE, OH-loo-OH-loo",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I'm vegetarian.",
+    "t": "O mea ulu ʻai wale nō au.",
+    "pron": "oh MAY-ah OO-loo eye VA-lay NO ow",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "breakfast",
+    "t": "ʻaina kakahiaka.",
+    "pron": "EYE-na ka-ka-hee-AH-ka",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "lunch",
+    "t": "ʻaina awakea.",
+    "pron": "EYE-na ah-vah-KAY-ah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "dinner",
+    "t": "ʻaina ahiahi",
+    "pron": "EYE-na AH-hee-AH-hee",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "chicken",
+    "t": "moa",
+    "pron": "MO-ah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beef",
+    "t": "pipi",
+    "pron": "PEE-pee",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "fish",
+    "t": "iʻa",
+    "pron": "EE-ah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "ham",
+    "t": "puaʻa hame",
+    "pron": "poo-AH-ah HA-may",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "sausage",
+    "t": "naʻaukake",
+    "pron": "NA-ow-KA-kay",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "cheese",
+    "t": "waiūpaʻa",
+    "pron": "vy-OO-pa-ah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "eggs",
+    "t": "hua",
+    "pron": "HOO-ah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salad",
+    "t": "lau ʻai",
+    "pron": "LA-oo eye",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "vegetables",
+    "t": "mea ulu",
+    "pron": "MAY-ah OO-loo",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "fruit",
+    "t": "he mea ulu i mea ai",
+    "pron": "hay MAY-ah OO-loo ee MAY-ah eye",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "bread",
+    "t": "palaoa",
+    "pron": "pa-la-OH-ah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "toast",
+    "t": "palaoa hoʻopāpaʻa",
+    "pron": "pa-la-OH-ah HO-oh-PA-pa-ah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "noodles",
+    "t": "nulu",
+    "pron": "NOO-loo",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "rice",
+    "t": "laiki",
+    "pron": "LY-kee",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beans",
+    "t": "pāpapa",
+    "pron": "PA-pa-pa",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "coffee",
+    "t": "kope",
+    "pron": "KO-pay",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": "kī",
+    "pron": "KEE",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "water",
+    "t": "wai",
+    "pron": "VY",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "juice",
+    "t": "ka wai mai ka mea ulu mai",
+    "pron": "ka VY MY ka MAY-ah OO-loo MY",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beer",
+    "t": "pia",
+    "pron": "PEE-ah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "wine",
+    "t": "waina",
+    "pron": "VY-nah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salt",
+    "t": "paʻakai",
+    "pron": "pa-ah-KY",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "black pepper",
+    "t": "pepa",
+    "pron": "PAY-pah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "butter",
+    "t": "waiūpaka",
+    "pron": "vy-OO-pa-ka",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Waiter!",
+    "t": "Kuene!",
+    "pron": "koo-AY-nay",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Check, please.",
+    "t": "Pila kīkoʻo, ʻoluʻolu.",
+    "pron": "PEE-la KEE-ko-oh, OH-loo-OH-loo",
+    "note": null,
+    "section": "Eating"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

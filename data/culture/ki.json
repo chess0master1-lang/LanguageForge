@@ -1,0 +1,803 @@
+{
+ "id": "ki",
+ "name": "Kikuyu",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "ki",
+ "countries": [
+  {
+   "name": "Kenya",
+   "iso2": "KE",
+   "share": 17,
+   "cldrStatus": null,
+   "url": "https://en.wikivoyage.org/wiki/Kenya",
+   "rev": 5428333,
+   "respect": [
+    "Ramadan is the 9th and holiest month in the Islamic calendar and lasts 29–30 days. Muslims fast every day for its duration and most restaurants will be closed until the fast breaks at dusk. Nothing (including water and cigarettes) is supposed to pass through the lips from dawn to sunset. Non-Muslims are exempt from this, but should still refrain from eating or drinking in public as this is considered very impolite. Working hours are decreased as well in the corporate world. Exact dates of Ramadan depend on local astronomical observations and may vary somewhat from country to country. Ramadan concludes with the festival of Eid al-Fitr, which may last several days, usually three in most countries.",
+    "18 February – 19 March 2026 (1447 AH)",
+    "8 February – 8 March 2027 (1448 AH)",
+    "28 January – 25 February 2028 (1449 AH)",
+    "16 January – 12 February 2029 (1450 AH)",
+    "If you're planning to travel to Kenya during Ramadan, consider reading Travelling during Ramadan.",
+    "Although Kenya is predominantly Christian and somewhat liberal, there are areas with major Muslim influence, such at the Coastal regions, where it is considered indecent to wear short dresses. This is true in rural Christian areas as well. The locals, however, are extremely friendly.",
+    "Beachwear is acceptable on the beach but not while strolling around town. Nudism and topless bathing are prohibited in Kenya. Even though some hotels allow topless or nude sunbathing, these are in restricted areas and not in public.",
+    "Kissing or heavy petting is frowned upon in public, even though Kenyan youth engage in both liberally in night clubs.",
+    "Permission is required in order to take pictures of people, as a matter of etiquette. Photos of military and public facilities such as police stations, banks, ferries, etc. are typically prohibited.",
+    "If you are invited to a Kenyan home, it is proper to bring a small gift according to the occasion. If you are a white man and go out with Kenyans, you are expected to pay the bills. If you invite a Kenyan out to a pub or restaurant, you are also expected to pay their transport costs, especially if you are a man inviting a woman.",
+    "It is disrespectful to reject food offered to you. Always accept tea and chapati, or mandazi, which is very commonly offered to visitors.",
+    "The legacy of British colonial rule in Kenya is a sensitive subject, with the violent suppression of the 1950-62 Mau Mau uprising by the British government being a particularly sore spot among Kenyans. Tread carefully when discussing this with locals, and try to do more listening than talking. That being said, most Kenyans bear no animosity against regular British tourists, and you are unlikely to run into any problems so long as you are respectful and avoid political debates."
+   ],
+   "talk": [
+    "English and Swahili are the two official languages. As a diverse country with over 40 ethnic groups and 60 languages between them, most Kenyans are multilingual, speaking their native ethnic language along with Swahili, which is the preferred language for interethnic communication. Most people, particularly in urban areas, also have a working knowledge of English, though this will vary depending on their level of education. Efforts to communicate in Swahili are generally greatly appreciated by Kenyans and can become increasingly useful in more rural areas where English speakers are less prevalent."
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Kikuyu phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Kikuyu_phrasebook",
+  "rev": 5096050,
+  "pronunciation": [],
+  "register": [],
+  "phrases": [
+   {
+    "en": "Hello",
+    "t": "wĩmwega",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "ũhana atĩa?",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Long time no see",
+    "t": "nĩtũranĩto kahinda kanene",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What's your name?",
+    "t": "wĩtagwo atĩa?",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "My name is...",
+    "t": "njĩtagwo...",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where are you from?",
+    "t": "wĩ wa kũ?",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I'm from...",
+    "t": "ndĩ wa...",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Pleased to meet you",
+    "t": "nĩwega gũkuona",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning",
+    "t": "ngeithi cia rũcinĩ",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good afternoon",
+    "t": "ngeithi cia mũthenya",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good evening",
+    "t": "ngeithi cia hwainĩ",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night",
+    "t": "koma wega",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "tigwoi na wega",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good luck!",
+    "t": "nĩwega",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Cheers! Good Health!",
+    "t": "rathima andu atene! rathimoi!",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Have a nice day",
+    "t": "thikũ njega",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak English?",
+    "t": "nĩwaragia Githũngu?",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak Kikuyu?",
+    "t": "nĩwaragia Gĩkũyũ?",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes, a little",
+    "t": "ĩĩ, hanini",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak a language other than Kikuyu?",
+    "t": "nĩwaragia thimo ĩngĩ tiga Gĩkũyũ",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Speak to me in Kikuyu",
+    "t": "njarĩria na Gĩkũyũ",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "How do you say...",
+    "t": "in Kikuyu? ugaga atĩa na Gĩkũyũ",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me",
+    "t": "tareke",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "How much is this?",
+    "t": "ĩno nĩ mbia cigana?",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Sorry",
+    "t": "horera",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please",
+    "t": "nĩndakũhoya",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you",
+    "t": "nĩndauga nĩ wega",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Get well soon",
+    "t": "Hona na ihenya",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where do you live?",
+    "t": "Úikaraga kú?",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What’s your phone number?",
+    "t": "Namba yaku ya thimú níríkú?:",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Come here!",
+    "t": "ũka haha",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Go away!",
+    "t": "thiĩ!",
+    "pron": null,
+    "note": null,
+    "section": "Problem/Emergency"
+   },
+   {
+    "en": "Leave me alone!",
+    "t": "tigana na niĩ!",
+    "pron": null,
+    "note": null,
+    "section": "Problem/Emergency"
+   },
+   {
+    "en": "Help!",
+    "t": "teithia!",
+    "pron": null,
+    "note": null,
+    "section": "Problem/Emergency"
+   },
+   {
+    "en": "Fire!",
+    "t": "mwaki!",
+    "pron": null,
+    "note": null,
+    "section": "Problem/Emergency"
+   },
+   {
+    "en": "Stop!",
+    "t": "tiga!",
+    "pron": null,
+    "note": null,
+    "section": "Problem/Emergency"
+   },
+   {
+    "en": "Call the police!",
+    "t": "ĩta borithi!",
+    "pron": null,
+    "note": null,
+    "section": "Problem/Emergency"
+   },
+   {
+    "en": "What wrong?",
+    "t": "nikii kiūru",
+    "pron": null,
+    "note": null,
+    "section": "Problem/Emergency"
+   },
+   {
+    "en": "1",
+    "t": "Ĩmwe",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2",
+    "t": "Igĩrĩ",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "3",
+    "t": "Ithatũ",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "4",
+    "t": "Inya",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "5",
+    "t": "Ithano",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "6",
+    "t": "Ithathatũ",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "7",
+    "t": "Mũgwanja",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "8",
+    "t": "Inyanya",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "9",
+    "t": "Kenda",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10",
+    "t": "Ikũmi",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100",
+    "t": "igana",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "200",
+    "t": "magana meerî",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "300",
+    "t": "magana matatu",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "400",
+    "t": "magana mana",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "500",
+    "t": "magana matano",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "600",
+    "t": "magana mantandatû",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "700",
+    "t": "magana mûgwanja",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "800",
+    "t": "magana manana",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "900",
+    "t": "magana kenda",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1000",
+    "t": "ngiri imwe",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "Monday",
+    "t": "Mũthenya wa mbere",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Tuesday",
+    "t": "Mũthenya wa kerĩ",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Wednesday",
+    "t": "Mũthenya wa gatatũ",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Thursday",
+    "t": "Mũthenya wa kana",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Friday",
+    "t": "Mũthenya wa gatano",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Saturday",
+    "t": "Mũthenya wa Jumamothi",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Sunday",
+    "t": "Mũthenya wa Kiumia",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "January",
+    "t": "Mũgaa",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "February",
+    "t": "Mũratho",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "March",
+    "t": "Kĩhu",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "Black",
+    "t": "irũ",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "White",
+    "t": "erũ",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Red",
+    "t": "tune",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Grey",
+    "t": "kimuhu",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Green",
+    "t": "ngirini",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Blue",
+    "t": "mburuu",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Yellow",
+    "t": "kiruru",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Body",
+    "t": "mwürü",
+    "pron": null,
+    "note": null,
+    "section": "Part of the body"
+   },
+   {
+    "en": "Head",
+    "t": "mütwe",
+    "pron": null,
+    "note": null,
+    "section": "Part of the body"
+   },
+   {
+    "en": "Hair",
+    "t": "njuürü",
+    "pron": null,
+    "note": null,
+    "section": "Part of the body"
+   },
+   {
+    "en": "Nose",
+    "t": "iniürü",
+    "pron": null,
+    "note": null,
+    "section": "Part of the body"
+   },
+   {
+    "en": "Mouth",
+    "t": "kanua",
+    "pron": null,
+    "note": null,
+    "section": "Part of the body"
+   },
+   {
+    "en": "Teeth",
+    "t": "magego",
+    "pron": null,
+    "note": null,
+    "section": "Part of the body"
+   },
+   {
+    "en": "Chin",
+    "t": "küreru",
+    "pron": null,
+    "note": null,
+    "section": "Part of the body"
+   },
+   {
+    "en": "Beard",
+    "t": "nderu",
+    "pron": null,
+    "note": null,
+    "section": "Part of the body"
+   },
+   {
+    "en": "Eyes",
+    "t": "maitho",
+    "pron": null,
+    "note": null,
+    "section": "Part of the body"
+   },
+   {
+    "en": "Shoulder",
+    "t": "küande",
+    "pron": null,
+    "note": null,
+    "section": "Part of the body"
+   },
+   {
+    "en": "Hand",
+    "t": "guoko",
+    "pron": null,
+    "note": null,
+    "section": "Part of the body"
+   },
+   {
+    "en": "Fingers",
+    "t": "tuara",
+    "pron": null,
+    "note": null,
+    "section": "Part of the body"
+   },
+   {
+    "en": "Neck",
+    "t": "ngingo",
+    "pron": null,
+    "note": null,
+    "section": "Part of the body"
+   },
+   {
+    "en": "Stomach",
+    "t": "nda",
+    "pron": null,
+    "note": null,
+    "section": "Part of the body"
+   },
+   {
+    "en": "Leg",
+    "t": "kügürü",
+    "pron": null,
+    "note": null,
+    "section": "Part of the body"
+   },
+   {
+    "en": "Feet",
+    "t": "makinya",
+    "pron": null,
+    "note": null,
+    "section": "Part of the body"
+   },
+   {
+    "en": "Tongue",
+    "t": "rurimi",
+    "pron": null,
+    "note": null,
+    "section": "Part of the body"
+   },
+   {
+    "en": "Finger",
+    "t": "kiara",
+    "pron": null,
+    "note": null,
+    "section": "Part of the body"
+   },
+   {
+    "en": "Teeth",
+    "t": "magego",
+    "pron": null,
+    "note": null,
+    "section": "Part of the body"
+   },
+   {
+    "en": "Father",
+    "t": "ithe",
+    "pron": null,
+    "note": null,
+    "section": "Family"
+   },
+   {
+    "en": "Mother",
+    "t": "nyina",
+    "pron": null,
+    "note": null,
+    "section": "Family"
+   },
+   {
+    "en": "Grandmother",
+    "t": "cücü",
+    "pron": null,
+    "note": null,
+    "section": "Family"
+   },
+   {
+    "en": "Grandfather",
+    "t": "guka",
+    "pron": null,
+    "note": null,
+    "section": "Family"
+   },
+   {
+    "en": "Children",
+    "t": "ciana",
+    "pron": null,
+    "note": null,
+    "section": "Family"
+   },
+   {
+    "en": "Grandchildren",
+    "t": "tücücü",
+    "pron": null,
+    "note": null,
+    "section": "Family"
+   },
+   {
+    "en": "Beans",
+    "t": "Mboco",
+    "pron": null,
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "Bananas",
+    "t": "Marigu",
+    "pron": null,
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "Maize",
+    "t": "Mbembe",
+    "pron": null,
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "Peas",
+    "t": "Minji",
+    "pron": null,
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "Cow",
+    "t": "Ngombe",
+    "pron": null,
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "Chicken",
+    "t": "Nguku",
+    "pron": null,
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "Wheat",
+    "t": "ngano",
+    "pron": null,
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "Sugarcane",
+    "t": "kīgwa",
+    "pron": null,
+    "note": null,
+    "section": "Food"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

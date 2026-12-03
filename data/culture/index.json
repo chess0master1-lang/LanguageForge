@@ -1,0 +1,2219 @@
+{
+ "_meta": {
+  "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+  "cldr": "Unicode License v3",
+  "built": "2026-12-03",
+  "totals": {
+   "files": 226,
+   "respect": 203,
+   "phrasebook": 177,
+   "register": 40,
+   "phrases": 50115,
+   "bytes": 12217943
+  }
+ },
+ "languages": {
+  "arb": {
+   "countries": 27,
+   "respectCountries": 26,
+   "talkCountries": 27,
+   "phrasebook": "Arabic phrasebook",
+   "pronunciation": 32,
+   "register": 0,
+   "phrases": 415
+  },
+  "arz": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Egyptian Arabic phrasebook",
+   "pronunciation": 56,
+   "register": 0,
+   "phrases": 23
+  },
+  "apc": {
+   "countries": 5,
+   "respectCountries": 5,
+   "talkCountries": 5,
+   "phrasebook": null,
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 0
+  },
+  "apc-lb": {
+   "countries": 5,
+   "respectCountries": 5,
+   "talkCountries": 5,
+   "phrasebook": "Lebanese Arabic phrasebook",
+   "pronunciation": 36,
+   "register": 0,
+   "phrases": 363
+  },
+  "apc-sy": {
+   "countries": 5,
+   "respectCountries": 5,
+   "talkCountries": 5,
+   "phrasebook": null,
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 0
+  },
+  "apc-ps": {
+   "countries": 5,
+   "respectCountries": 5,
+   "talkCountries": 5,
+   "phrasebook": null,
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 0
+  },
+  "apc-jo": {
+   "countries": 5,
+   "respectCountries": 5,
+   "talkCountries": 5,
+   "phrasebook": "Jordanian Arabic phrasebook",
+   "pronunciation": 37,
+   "register": 0,
+   "phrases": 281
+  },
+  "ary": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": null,
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 0
+  },
+  "aeb": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Tunisian Arabic phrasebook",
+   "pronunciation": 48,
+   "register": 0,
+   "phrases": 257
+  },
+  "arq": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Algerian Arabic phrasebook",
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 335
+  },
+  "apd": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": null,
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 0
+  },
+  "ajp": {
+   "countries": 5,
+   "respectCountries": 5,
+   "talkCountries": 5,
+   "phrasebook": null,
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 0
+  },
+  "san": {
+   "countries": 0,
+   "respectCountries": 0,
+   "talkCountries": 0,
+   "phrasebook": "Sanskrit phrasebook",
+   "pronunciation": 5,
+   "register": 0,
+   "phrases": 346
+  },
+  "es": {
+   "countries": 32,
+   "respectCountries": 30,
+   "talkCountries": 30,
+   "phrasebook": "Spanish phrasebook",
+   "pronunciation": 76,
+   "register": 1,
+   "phrases": 493
+  },
+  "fr": {
+   "countries": 58,
+   "respectCountries": 54,
+   "talkCountries": 57,
+   "phrasebook": "French phrasebook",
+   "pronunciation": 63,
+   "register": 3,
+   "phrases": 564
+  },
+  "ht": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Haitian Creole phrasebook",
+   "pronunciation": 18,
+   "register": 0,
+   "phrases": 109
+  },
+  "pcm": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Nigerian Pidgin phrasebook",
+   "pronunciation": 3,
+   "register": 0,
+   "phrases": 302
+  },
+  "pap": {
+   "countries": 3,
+   "respectCountries": 1,
+   "talkCountries": 2,
+   "phrasebook": "Papiamento phrasebook",
+   "pronunciation": 13,
+   "register": 0,
+   "phrases": 295
+  },
+  "jam": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Jamaican Patois phrasebook",
+   "pronunciation": 51,
+   "register": 0,
+   "phrases": 238
+  },
+  "mfe": {
+   "countries": 1,
+   "respectCountries": 0,
+   "talkCountries": 1,
+   "phrasebook": "Mauritian Creole phrasebook",
+   "pronunciation": 13,
+   "register": 0,
+   "phrases": 78
+  },
+  "kri": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Krio phrasebook",
+   "pronunciation": 32,
+   "register": 0,
+   "phrases": 328
+  },
+  "kea": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": null,
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 0
+  },
+  "it": {
+   "countries": 6,
+   "respectCountries": 6,
+   "talkCountries": 6,
+   "phrasebook": "Italian phrasebook",
+   "pronunciation": 47,
+   "register": 3,
+   "phrases": 402
+  },
+  "pt": {
+   "countries": 11,
+   "respectCountries": 9,
+   "talkCountries": 11,
+   "phrasebook": "Portuguese phrasebook",
+   "pronunciation": 82,
+   "register": 2,
+   "phrases": 381
+  },
+  "gl": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Galician phrasebook",
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 358
+  },
+  "en": {
+   "countries": 139,
+   "respectCountries": 120,
+   "talkCountries": 130,
+   "phrasebook": null,
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 0
+  },
+  "de": {
+   "countries": 15,
+   "respectCountries": 15,
+   "talkCountries": 15,
+   "phrasebook": "German phrasebook",
+   "pronunciation": 32,
+   "register": 5,
+   "phrases": 575
+  },
+  "lb": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Luxembourgish phrasebook",
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 348
+  },
+  "nl": {
+   "countries": 7,
+   "respectCountries": 5,
+   "talkCountries": 6,
+   "phrasebook": "Dutch phrasebook",
+   "pronunciation": 47,
+   "register": 1,
+   "phrases": 361
+  },
+  "fy": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "West Frisian phrasebook",
+   "pronunciation": 43,
+   "register": 0,
+   "phrases": 294
+  },
+  "nds": {
+   "countries": 2,
+   "respectCountries": 2,
+   "talkCountries": 2,
+   "phrasebook": "Low German phrasebook",
+   "pronunciation": 45,
+   "register": 0,
+   "phrases": 229
+  },
+  "af": {
+   "countries": 2,
+   "respectCountries": 2,
+   "talkCountries": 2,
+   "phrasebook": "Afrikaans phrasebook",
+   "pronunciation": 69,
+   "register": 0,
+   "phrases": 375
+  },
+  "sv": {
+   "countries": 4,
+   "respectCountries": 4,
+   "talkCountries": 4,
+   "phrasebook": "Swedish phrasebook",
+   "pronunciation": 35,
+   "register": 0,
+   "phrases": 385
+  },
+  "nb": {
+   "countries": 2,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Norwegian phrasebook",
+   "pronunciation": 126,
+   "register": 2,
+   "phrases": 483
+  },
+  "da": {
+   "countries": 2,
+   "respectCountries": 2,
+   "talkCountries": 2,
+   "phrasebook": "Danish phrasebook",
+   "pronunciation": 5,
+   "register": 0,
+   "phrases": 325
+  },
+  "is": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Icelandic phrasebook",
+   "pronunciation": 46,
+   "register": 0,
+   "phrases": 401
+  },
+  "yi": {
+   "countries": 0,
+   "respectCountries": 0,
+   "talkCountries": 0,
+   "phrasebook": "Yiddish phrasebook",
+   "pronunciation": 36,
+   "register": 0,
+   "phrases": 160
+  },
+  "ro": {
+   "countries": 3,
+   "respectCountries": 3,
+   "talkCountries": 3,
+   "phrasebook": "Romanian phrasebook",
+   "pronunciation": 39,
+   "register": 3,
+   "phrases": 384
+  },
+  "ca": {
+   "countries": 2,
+   "respectCountries": 2,
+   "talkCountries": 2,
+   "phrasebook": "Catalan phrasebook",
+   "pronunciation": 36,
+   "register": 0,
+   "phrases": 369
+  },
+  "lad": {
+   "countries": 0,
+   "respectCountries": 0,
+   "talkCountries": 0,
+   "phrasebook": "Ladino phrasebook",
+   "pronunciation": 28,
+   "register": 0,
+   "phrases": 32
+  },
+  "ru": {
+   "countries": 16,
+   "respectCountries": 15,
+   "talkCountries": 15,
+   "phrasebook": "Russian phrasebook",
+   "pronunciation": 61,
+   "register": 1,
+   "phrases": 434
+  },
+  "uk": {
+   "countries": 3,
+   "respectCountries": 3,
+   "talkCountries": 3,
+   "phrasebook": "Ukrainian phrasebook",
+   "pronunciation": 41,
+   "register": 0,
+   "phrases": 376
+  },
+  "be": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Belarusian phrasebook",
+   "pronunciation": 56,
+   "register": 0,
+   "phrases": 318
+  },
+  "pl": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Polish phrasebook",
+   "pronunciation": 54,
+   "register": 0,
+   "phrases": 379
+  },
+  "cs": {
+   "countries": 2,
+   "respectCountries": 2,
+   "talkCountries": 2,
+   "phrasebook": "Czech phrasebook",
+   "pronunciation": 57,
+   "register": 0,
+   "phrases": 425
+  },
+  "sk": {
+   "countries": 3,
+   "respectCountries": 3,
+   "talkCountries": 3,
+   "phrasebook": "Slovak phrasebook",
+   "pronunciation": 53,
+   "register": 0,
+   "phrases": 370
+  },
+  "sl": {
+   "countries": 2,
+   "respectCountries": 2,
+   "talkCountries": 2,
+   "phrasebook": "Slovenian phrasebook",
+   "pronunciation": 53,
+   "register": 0,
+   "phrases": 474
+  },
+  "bg": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Bulgarian phrasebook",
+   "pronunciation": 41,
+   "register": 1,
+   "phrases": 402
+  },
+  "mk": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Macedonian phrasebook",
+   "pronunciation": 39,
+   "register": 0,
+   "phrases": 387
+  },
+  "sr": {
+   "countries": 4,
+   "respectCountries": 3,
+   "talkCountries": 4,
+   "phrasebook": "Serbian phrasebook",
+   "pronunciation": 44,
+   "register": 1,
+   "phrases": 420
+  },
+  "hr": {
+   "countries": 5,
+   "respectCountries": 5,
+   "talkCountries": 5,
+   "phrasebook": "Croatian phrasebook",
+   "pronunciation": 35,
+   "register": 0,
+   "phrases": 410
+  },
+  "el": {
+   "countries": 2,
+   "respectCountries": 2,
+   "talkCountries": 2,
+   "phrasebook": "Greek phrasebook",
+   "pronunciation": 46,
+   "register": 0,
+   "phrases": 349
+  },
+  "hy": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Armenian phrasebook",
+   "pronunciation": 42,
+   "register": 2,
+   "phrases": 342
+  },
+  "fa": {
+   "countries": 3,
+   "respectCountries": 3,
+   "talkCountries": 3,
+   "phrasebook": "Persian phrasebook",
+   "pronunciation": 19,
+   "register": 14,
+   "phrases": 296
+  },
+  "tg": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Tajik phrasebook",
+   "pronunciation": 3,
+   "register": 0,
+   "phrases": 66
+  },
+  "ckb": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": null,
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 0
+  },
+  "kmr": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": null,
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 0
+  },
+  "ps": {
+   "countries": 2,
+   "respectCountries": 2,
+   "talkCountries": 2,
+   "phrasebook": "Pashto phrasebook",
+   "pronunciation": 78,
+   "register": 0,
+   "phrases": 346
+  },
+  "hi": {
+   "countries": 2,
+   "respectCountries": 2,
+   "talkCountries": 2,
+   "phrasebook": "Hindi phrasebook",
+   "pronunciation": 17,
+   "register": 2,
+   "phrases": 0
+  },
+  "ur": {
+   "countries": 2,
+   "respectCountries": 2,
+   "talkCountries": 2,
+   "phrasebook": "Urdu phrasebook",
+   "pronunciation": 8,
+   "register": 0,
+   "phrases": 326
+  },
+  "bn": {
+   "countries": 2,
+   "respectCountries": 2,
+   "talkCountries": 2,
+   "phrasebook": "Bengali phrasebook",
+   "pronunciation": 73,
+   "register": 0,
+   "phrases": 389
+  },
+  "pa": {
+   "countries": 2,
+   "respectCountries": 2,
+   "talkCountries": 2,
+   "phrasebook": "Punjabi phrasebook",
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 201
+  },
+  "gu": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Gujarati phrasebook",
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 88
+  },
+  "or": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Odia phrasebook",
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 262
+  },
+  "as": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Assamese phrasebook",
+   "pronunciation": 58,
+   "register": 0,
+   "phrases": 240
+  },
+  "mai": {
+   "countries": 2,
+   "respectCountries": 2,
+   "talkCountries": 2,
+   "phrasebook": "Maithili phrasebook",
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 249
+  },
+  "mr": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Marathi phrasebook",
+   "pronunciation": 4,
+   "register": 2,
+   "phrases": 0
+  },
+  "ne": {
+   "countries": 3,
+   "respectCountries": 3,
+   "talkCountries": 3,
+   "phrasebook": "Nepali phrasebook",
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 282
+  },
+  "si": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Sinhala phrasebook",
+   "pronunciation": 68,
+   "register": 5,
+   "phrases": 537
+  },
+  "ta": {
+   "countries": 4,
+   "respectCountries": 4,
+   "talkCountries": 4,
+   "phrasebook": "Tamil phrasebook",
+   "pronunciation": 43,
+   "register": 0,
+   "phrases": 334
+  },
+  "te": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Telugu phrasebook",
+   "pronunciation": 43,
+   "register": 0,
+   "phrases": 332
+  },
+  "kn": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Kannada phrasebook",
+   "pronunciation": 5,
+   "register": 0,
+   "phrases": 63
+  },
+  "ml": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Malayalam phrasebook",
+   "pronunciation": 10,
+   "register": 0,
+   "phrases": 405
+  },
+  "he": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Hebrew phrasebook",
+   "pronunciation": 6,
+   "register": 0,
+   "phrases": 359
+  },
+  "am": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Amharic phrasebook",
+   "pronunciation": 41,
+   "register": 0,
+   "phrases": 145
+  },
+  "om": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Oromo phrasebook",
+   "pronunciation": 28,
+   "register": 0,
+   "phrases": 222
+  },
+  "ti": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Tigrinya phrasebook",
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 334
+  },
+  "mt": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Maltese phrasebook",
+   "pronunciation": 31,
+   "register": 0,
+   "phrases": 199
+  },
+  "so": {
+   "countries": 2,
+   "respectCountries": 2,
+   "talkCountries": 2,
+   "phrasebook": "Somali phrasebook",
+   "pronunciation": 29,
+   "register": 0,
+   "phrases": 38
+  },
+  "ha": {
+   "countries": 2,
+   "respectCountries": 2,
+   "talkCountries": 2,
+   "phrasebook": "Hausa phrasebook",
+   "pronunciation": 22,
+   "register": 0,
+   "phrases": 67
+  },
+  "tzm": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": null,
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 0
+  },
+  "tr": {
+   "countries": 3,
+   "respectCountries": 3,
+   "talkCountries": 3,
+   "phrasebook": "Turkish phrasebook",
+   "pronunciation": 33,
+   "register": 1,
+   "phrases": 344
+  },
+  "az": {
+   "countries": 4,
+   "respectCountries": 4,
+   "talkCountries": 4,
+   "phrasebook": "Azerbaijani phrasebook",
+   "pronunciation": 37,
+   "register": 8,
+   "phrases": 0
+  },
+  "kk": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Kazakh phrasebook",
+   "pronunciation": 50,
+   "register": 0,
+   "phrases": 348
+  },
+  "ky": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Kyrgyz phrasebook",
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 35
+  },
+  "tt": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Tatar phrasebook",
+   "pronunciation": 3,
+   "register": 0,
+   "phrases": 338
+  },
+  "ba": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Bashkir phrasebook",
+   "pronunciation": 42,
+   "register": 0,
+   "phrases": 341
+  },
+  "tk": {
+   "countries": 2,
+   "respectCountries": 2,
+   "talkCountries": 2,
+   "phrasebook": "Turkmen phrasebook",
+   "pronunciation": 31,
+   "register": 0,
+   "phrases": 104
+  },
+  "ug": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Uyghur phrasebook",
+   "pronunciation": 34,
+   "register": 0,
+   "phrases": 344
+  },
+  "uz": {
+   "countries": 2,
+   "respectCountries": 2,
+   "talkCountries": 2,
+   "phrasebook": "Uzbek phrasebook",
+   "pronunciation": 31,
+   "register": 0,
+   "phrases": 37
+  },
+  "fi": {
+   "countries": 3,
+   "respectCountries": 3,
+   "talkCountries": 3,
+   "phrasebook": "Finnish phrasebook",
+   "pronunciation": 54,
+   "register": 3,
+   "phrases": 427
+  },
+  "et": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Estonian phrasebook",
+   "pronunciation": 40,
+   "register": 0,
+   "phrases": 376
+  },
+  "hu": {
+   "countries": 4,
+   "respectCountries": 4,
+   "talkCountries": 4,
+   "phrasebook": "Hungarian phrasebook",
+   "pronunciation": 28,
+   "register": 1,
+   "phrases": 357
+  },
+  "ka": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Georgian phrasebook",
+   "pronunciation": 40,
+   "register": 1,
+   "phrases": 227
+  },
+  "eu": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Basque phrasebook",
+   "pronunciation": 12,
+   "register": 0,
+   "phrases": 343
+  },
+  "cy": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Welsh phrasebook",
+   "pronunciation": 68,
+   "register": 0,
+   "phrases": 322
+  },
+  "ga": {
+   "countries": 2,
+   "respectCountries": 2,
+   "talkCountries": 2,
+   "phrasebook": "Irish phrasebook",
+   "pronunciation": 39,
+   "register": 0,
+   "phrases": 313
+  },
+  "gd": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Scottish Gaelic phrasebook",
+   "pronunciation": 2,
+   "register": 0,
+   "phrases": 333
+  },
+  "br": {
+   "countries": 0,
+   "respectCountries": 0,
+   "talkCountries": 0,
+   "phrasebook": "Breton phrasebook",
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 78
+  },
+  "oc": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": null,
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 0
+  },
+  "lt": {
+   "countries": 2,
+   "respectCountries": 2,
+   "talkCountries": 2,
+   "phrasebook": "Lithuanian phrasebook",
+   "pronunciation": 48,
+   "register": 0,
+   "phrases": 398
+  },
+  "lv": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Latvian phrasebook",
+   "pronunciation": 43,
+   "register": 0,
+   "phrases": 398
+  },
+  "sq": {
+   "countries": 4,
+   "respectCountries": 3,
+   "talkCountries": 4,
+   "phrasebook": "Albanian phrasebook",
+   "pronunciation": 54,
+   "register": 0,
+   "phrases": 397
+  },
+  "zh": {
+   "countries": 7,
+   "respectCountries": 7,
+   "talkCountries": 7,
+   "phrasebook": null,
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 0
+  },
+  "yue": {
+   "countries": 2,
+   "respectCountries": 2,
+   "talkCountries": 2,
+   "phrasebook": "Cantonese phrasebook",
+   "pronunciation": 8,
+   "register": 2,
+   "phrases": 387
+  },
+  "nan": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Minnan phrasebook",
+   "pronunciation": 23,
+   "register": 1,
+   "phrases": 259
+  },
+  "bo": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Tibetan phrasebook",
+   "pronunciation": 40,
+   "register": 0,
+   "phrases": 147
+  },
+  "hmn": {
+   "countries": 0,
+   "respectCountries": 0,
+   "talkCountries": 0,
+   "phrasebook": "Hmong phrasebook",
+   "pronunciation": 21,
+   "register": 0,
+   "phrases": 560
+  },
+  "my": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Burmese phrasebook",
+   "pronunciation": 59,
+   "register": 1,
+   "phrases": 106
+  },
+  "ja": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Japanese phrasebook",
+   "pronunciation": 48,
+   "register": 14,
+   "phrases": 657
+  },
+  "ko": {
+   "countries": 3,
+   "respectCountries": 3,
+   "talkCountries": 3,
+   "phrasebook": "Korean phrasebook",
+   "pronunciation": 53,
+   "register": 3,
+   "phrases": 460
+  },
+  "vi": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Vietnamese phrasebook",
+   "pronunciation": 50,
+   "register": 5,
+   "phrases": 335
+  },
+  "km": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Khmer phrasebook",
+   "pronunciation": 13,
+   "register": 0,
+   "phrases": 57
+  },
+  "th": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Thai phrasebook",
+   "pronunciation": 48,
+   "register": 0,
+   "phrases": 422
+  },
+  "lo": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Lao phrasebook",
+   "pronunciation": 50,
+   "register": 0,
+   "phrases": 0
+  },
+  "id": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Indonesian phrasebook",
+   "pronunciation": 38,
+   "register": 24,
+   "phrases": 626
+  },
+  "jv": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Javanese phrasebook",
+   "pronunciation": 42,
+   "register": 5,
+   "phrases": 143
+  },
+  "su": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Sundanese phrasebook",
+   "pronunciation": 0,
+   "register": 1,
+   "phrases": 333
+  },
+  "ms": {
+   "countries": 4,
+   "respectCountries": 4,
+   "talkCountries": 4,
+   "phrasebook": "Malay phrasebook",
+   "pronunciation": 40,
+   "register": 1,
+   "phrases": 526
+  },
+  "min": {
+   "countries": 0,
+   "respectCountries": 0,
+   "talkCountries": 0,
+   "phrasebook": "Minangkabau phrasebook",
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 200
+  },
+  "tl": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Tagalog phrasebook",
+   "pronunciation": 45,
+   "register": 3,
+   "phrases": 662
+  },
+  "ceb": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Cebuano phrasebook",
+   "pronunciation": 52,
+   "register": 0,
+   "phrases": 341
+  },
+  "ilo": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Ilocano phrasebook",
+   "pronunciation": 50,
+   "register": 0,
+   "phrases": 291
+  },
+  "hil": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Hiligaynon phrasebook",
+   "pronunciation": 32,
+   "register": 0,
+   "phrases": 282
+  },
+  "tet": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Tetum phrasebook",
+   "pronunciation": 5,
+   "register": 0,
+   "phrases": 42
+  },
+  "tpi": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Tok Pisin phrasebook",
+   "pronunciation": 24,
+   "register": 0,
+   "phrases": 334
+  },
+  "haw": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Hawaiian phrasebook",
+   "pronunciation": 29,
+   "register": 0,
+   "phrases": 220
+  },
+  "mi": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Māori phrasebook",
+   "pronunciation": 33,
+   "register": 0,
+   "phrases": 201
+  },
+  "sm": {
+   "countries": 3,
+   "respectCountries": 2,
+   "talkCountries": 3,
+   "phrasebook": "Samoan phrasebook",
+   "pronunciation": 8,
+   "register": 0,
+   "phrases": 95
+  },
+  "fj": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Fijian phrasebook",
+   "pronunciation": 11,
+   "register": 0,
+   "phrases": 158
+  },
+  "to": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Tongan phrasebook",
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 336
+  },
+  "mg": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Malagasy phrasebook",
+   "pronunciation": 22,
+   "register": 0,
+   "phrases": 351
+  },
+  "mn": {
+   "countries": 2,
+   "respectCountries": 2,
+   "talkCountries": 2,
+   "phrasebook": "Mongolian phrasebook",
+   "pronunciation": 26,
+   "register": 1,
+   "phrases": 278
+  },
+  "sw": {
+   "countries": 4,
+   "respectCountries": 4,
+   "talkCountries": 4,
+   "phrasebook": "Swahili phrasebook",
+   "pronunciation": 32,
+   "register": 0,
+   "phrases": 440
+  },
+  "yo": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Yoruba phrasebook",
+   "pronunciation": 19,
+   "register": 0,
+   "phrases": 75
+  },
+  "ig": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Igbo phrasebook",
+   "pronunciation": 3,
+   "register": 11,
+   "phrases": 1178
+  },
+  "zu": {
+   "countries": 2,
+   "respectCountries": 2,
+   "talkCountries": 2,
+   "phrasebook": "Zulu phrasebook",
+   "pronunciation": 13,
+   "register": 0,
+   "phrases": 190
+  },
+  "xh": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Xhosa phrasebook",
+   "pronunciation": 18,
+   "register": 0,
+   "phrases": 137
+  },
+  "sn": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": null,
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 0
+  },
+  "ny": {
+   "countries": 2,
+   "respectCountries": 2,
+   "talkCountries": 2,
+   "phrasebook": null,
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 0
+  },
+  "wo": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Wolof phrasebook",
+   "pronunciation": 7,
+   "register": 0,
+   "phrases": 51
+  },
+  "ln": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": null,
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 0
+  },
+  "tw": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Twi phrasebook",
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 308
+  },
+  "tn": {
+   "countries": 2,
+   "respectCountries": 1,
+   "talkCountries": 2,
+   "phrasebook": "Tswana phrasebook",
+   "pronunciation": 10,
+   "register": 0,
+   "phrases": 37
+  },
+  "st": {
+   "countries": 2,
+   "respectCountries": 2,
+   "talkCountries": 2,
+   "phrasebook": "Sesotho phrasebook",
+   "pronunciation": 42,
+   "register": 0,
+   "phrases": 130
+  },
+  "nso": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Northern Sotho phrasebook",
+   "pronunciation": 8,
+   "register": 0,
+   "phrases": 121
+  },
+  "ss": {
+   "countries": 2,
+   "respectCountries": 2,
+   "talkCountries": 2,
+   "phrasebook": "Swazi phrasebook",
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 250
+  },
+  "rw": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Kinyarwanda phrasebook",
+   "pronunciation": 74,
+   "register": 0,
+   "phrases": 347
+  },
+  "rn": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Kirundi phrasebook",
+   "pronunciation": 80,
+   "register": 0,
+   "phrases": 347
+  },
+  "lg": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Luganda phrasebook",
+   "pronunciation": 44,
+   "register": 0,
+   "phrases": 350
+  },
+  "qu": {
+   "countries": 3,
+   "respectCountries": 3,
+   "talkCountries": 3,
+   "phrasebook": "Quechua phrasebook",
+   "pronunciation": 29,
+   "register": 0,
+   "phrases": 346
+  },
+  "gn": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": null,
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 0
+  },
+  "nv": {
+   "countries": 0,
+   "respectCountries": 0,
+   "talkCountries": 0,
+   "phrasebook": "Navajo phrasebook",
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 347
+  },
+  "iu": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Inuktitut phrasebook",
+   "pronunciation": 16,
+   "register": 0,
+   "phrases": 59
+  },
+  "kl": {
+   "countries": 2,
+   "respectCountries": 2,
+   "talkCountries": 2,
+   "phrasebook": "Greenlandic phrasebook",
+   "pronunciation": 30,
+   "register": 0,
+   "phrases": 124
+  },
+  "nah": {
+   "countries": 0,
+   "respectCountries": 0,
+   "talkCountries": 0,
+   "phrasebook": "Nahuatl phrasebook",
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 337
+  },
+  "yua": {
+   "countries": 0,
+   "respectCountries": 0,
+   "talkCountries": 0,
+   "phrasebook": "Yucatec Maya phrasebook",
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 349
+  },
+  "ay": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Aymara phrasebook",
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 337
+  },
+  "bm": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Bambara phrasebook",
+   "pronunciation": 31,
+   "register": 0,
+   "phrases": 336
+  },
+  "ban": {
+   "countries": 0,
+   "respectCountries": 0,
+   "talkCountries": 0,
+   "phrasebook": "Balinese phrasebook",
+   "pronunciation": 1,
+   "register": 0,
+   "phrases": 30
+  },
+  "bem": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": null,
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 0
+  },
+  "dyu": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": null,
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 0
+  },
+  "dz": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Dzongkha phrasebook",
+   "pronunciation": 1,
+   "register": 0,
+   "phrases": 67
+  },
+  "ee": {
+   "countries": 2,
+   "respectCountries": 2,
+   "talkCountries": 2,
+   "phrasebook": "Ewe phrasebook",
+   "pronunciation": 33,
+   "register": 0,
+   "phrases": 128
+  },
+  "fon": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": null,
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 0
+  },
+  "ki": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Kikuyu phrasebook",
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 108
+  },
+  "kmb": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": null,
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 0
+  },
+  "kg": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": null,
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 0
+  },
+  "lua": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": null,
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 0
+  },
+  "mni": {
+   "countries": 0,
+   "respectCountries": 0,
+   "talkCountries": 0,
+   "phrasebook": "Manipuri phrasebook",
+   "pronunciation": 51,
+   "register": 0,
+   "phrases": 350
+  },
+  "mos": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Mooré phrasebook",
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 39
+  },
+  "sg": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Sango phrasebook",
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 332
+  },
+  "sd": {
+   "countries": 2,
+   "respectCountries": 2,
+   "talkCountries": 2,
+   "phrasebook": "Sindhi phrasebook",
+   "pronunciation": 32,
+   "register": 0,
+   "phrases": 0
+  },
+  "ts": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": null,
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 0
+  },
+  "ber": {
+   "countries": 0,
+   "respectCountries": 0,
+   "talkCountries": 0,
+   "phrasebook": "Berber phrasebook",
+   "pronunciation": 33,
+   "register": 0,
+   "phrases": 108
+  },
+  "shi": {
+   "countries": 0,
+   "respectCountries": 0,
+   "talkCountries": 0,
+   "phrasebook": "Tashelhit phrasebook",
+   "pronunciation": 31,
+   "register": 0,
+   "phrases": 268
+  },
+  "zgh": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": null,
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 0
+  },
+  "nno": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": null,
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 0
+  },
+  "tig": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": null,
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 0
+  },
+  "sat": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Santali phrasebook",
+   "pronunciation": 34,
+   "register": 0,
+   "phrases": 337
+  },
+  "cbk": {
+   "countries": 0,
+   "respectCountries": 0,
+   "talkCountries": 0,
+   "phrasebook": "Chavacano phrasebook",
+   "pronunciation": 53,
+   "register": 3,
+   "phrases": 362
+  },
+  "kha": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": null,
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 0
+  },
+  "war": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Waray phrasebook",
+   "pronunciation": 43,
+   "register": 0,
+   "phrases": 323
+  },
+  "zlm": {
+   "countries": 0,
+   "respectCountries": 0,
+   "talkCountries": 0,
+   "phrasebook": "Malay phrasebook",
+   "pronunciation": 40,
+   "register": 1,
+   "phrases": 526
+  },
+  "zza": {
+   "countries": 0,
+   "respectCountries": 0,
+   "talkCountries": 0,
+   "phrasebook": "Zaza phrasebook",
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 114
+  },
+  "bos": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Bosnian phrasebook",
+   "pronunciation": 43,
+   "register": 1,
+   "phrases": 375
+  },
+  "pau": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": null,
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 0
+  },
+  "udm": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Udmurt phrasebook",
+   "pronunciation": 12,
+   "register": 0,
+   "phrases": 332
+  },
+  "fao": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Faroese phrasebook",
+   "pronunciation": 41,
+   "register": 0,
+   "phrases": 322
+  },
+  "gsw": {
+   "countries": 2,
+   "respectCountries": 2,
+   "talkCountries": 2,
+   "phrasebook": "Swiss-German phrasebook",
+   "pronunciation": 9,
+   "register": 1,
+   "phrases": 154
+  },
+  "xmf": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": null,
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 0
+  },
+  "frr": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": null,
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 0
+  },
+  "xal": {
+   "countries": 0,
+   "respectCountries": 0,
+   "talkCountries": 0,
+   "phrasebook": "Kalmyk phrasebook",
+   "pronunciation": 4,
+   "register": 0,
+   "phrases": 341
+  },
+  "tum": {
+   "countries": 0,
+   "respectCountries": 0,
+   "talkCountries": 0,
+   "phrasebook": "Tumbuka phrasebook",
+   "pronunciation": 27,
+   "register": 0,
+   "phrases": 0
+  },
+  "ast": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": null,
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 0
+  },
+  "kas": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Kashmiri phrasebook",
+   "pronunciation": 44,
+   "register": 1,
+   "phrases": 52
+  },
+  "ava": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": null,
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 0
+  },
+  "cha": {
+   "countries": 2,
+   "respectCountries": 2,
+   "talkCountries": 2,
+   "phrasebook": "Chamorro phrasebook",
+   "pronunciation": 9,
+   "register": 0,
+   "phrases": 50
+  },
+  "sme": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Northern Sámi phrasebook",
+   "pronunciation": 15,
+   "register": 0,
+   "phrases": 252
+  },
+  "krc": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Karachay-Balkar phrasebook",
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 342
+  },
+  "csb": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": null,
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 0
+  },
+  "bar": {
+   "countries": 2,
+   "respectCountries": 2,
+   "talkCountries": 2,
+   "phrasebook": null,
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 0
+  },
+  "sah": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": null,
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 0
+  },
+  "arg": {
+   "countries": 0,
+   "respectCountries": 0,
+   "talkCountries": 0,
+   "phrasebook": "Aragonese phrasebook",
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 347
+  },
+  "myv": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Erzya phrasebook",
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 456
+  },
+  "oss": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": null,
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 0
+  },
+  "vec": {
+   "countries": 4,
+   "respectCountries": 4,
+   "talkCountries": 4,
+   "phrasebook": null,
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 0
+  },
+  "bjn": {
+   "countries": 0,
+   "respectCountries": 0,
+   "talkCountries": 0,
+   "phrasebook": "Banjar phrasebook",
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 247
+  },
+  "hak": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": null,
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 0
+  },
+  "toi": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": null,
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 0
+  },
+  "div": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Dhivehi phrasebook",
+   "pronunciation": 7,
+   "register": 0,
+   "phrases": 354
+  },
+  "pag": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Pangasinan phrasebook",
+   "pronunciation": 35,
+   "register": 0,
+   "phrases": 332
+  },
+  "iba": {
+   "countries": 0,
+   "respectCountries": 0,
+   "talkCountries": 0,
+   "phrasebook": "Iban phrasebook",
+   "pronunciation": 12,
+   "register": 0,
+   "phrases": 28
+  },
+  "srn": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": null,
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 0
+  },
+  "tts": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": null,
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 0
+  },
+  "sgs": {
+   "countries": 0,
+   "respectCountries": 0,
+   "talkCountries": 0,
+   "phrasebook": "Samogitian phrasebook",
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 341
+  },
+  "roh": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Romansh phrasebook",
+   "pronunciation": 8,
+   "register": 0,
+   "phrases": 342
+  },
+  "bua": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": null,
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 0
+  },
+  "crk": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": null,
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 0
+  },
+  "hif": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": null,
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 0
+  },
+  "pnb": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": null,
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 0
+  },
+  "glv": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Manx Gaelic phrasebook",
+   "pronunciation": 56,
+   "register": 1,
+   "phrases": 38
+  },
+  "tyv": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": null,
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 0
+  },
+  "abk": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": null,
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 0
+  },
+  "bis": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": "Bislama phrasebook",
+   "pronunciation": 25,
+   "register": 0,
+   "phrases": 298
+  },
+  "umb": {
+   "countries": 1,
+   "respectCountries": 1,
+   "talkCountries": 1,
+   "phrasebook": null,
+   "pronunciation": 0,
+   "register": 0,
+   "phrases": 0
+  }
+ },
+ "skipped": [
+  "ace",
+  "acm",
+  "acq",
+  "acw",
+  "aec",
+  "afb",
+  "afh",
+  "aii",
+  "ain",
+  "akk",
+  "alt",
+  "amw",
+  "ang",
+  "arb-classical",
+  "arb-quranic",
+  "arc",
+  "arc-bib",
+  "arn",
+  "ars",
+  "ase",
+  "avk",
+  "awa",
+  "ayl",
+  "ayn",
+  "azb",
+  "bal",
+  "bfz",
+  "bho",
+  "bug",
+  "bvy",
+  "bzt",
+  "cay",
+  "cho",
+  "chr",
+  "chu",
+  "chv",
+  "cjk",
+  "cld",
+  "cop-akh",
+  "cop-boh",
+  "cop-fay",
+  "cop-lit",
+  "cop-lyc",
+  "cop-sah",
+  "cor",
+  "crh",
+  "cycl",
+  "dik",
+  "drt",
+  "dsb",
+  "dtp",
+  "dws",
+  "egl",
+  "egy",
+  "enm",
+  "eo",
+  "ext",
+  "fkv",
+  "fur",
+  "fuv",
+  "gbm",
+  "gcf",
+  "gez",
+  "gos",
+  "got",
+  "grc",
+  "grc-koine",
+  "hbo",
+  "hit",
+  "hne",
+  "hoc",
+  "hrx",
+  "hsb",
+  "hyw",
+  "ido",
+  "iii",
+  "ile",
+  "ina",
+  "isv",
+  "izh",
+  "jbo",
+  "jpa",
+  "kaa",
+  "kab",
+  "kac",
+  "kam",
+  "kbp",
+  "knc",
+  "krl",
+  "kzj",
+  "lat",
+  "lat-eccl",
+  "ldn",
+  "lfn",
+  "lij",
+  "liv",
+  "lmo",
+  "ltg",
+  "luo",
+  "lus",
+  "lzh",
+  "lzz",
+  "mag",
+  "max",
+  "mgm",
+  "mhr",
+  "mik",
+  "moh",
+  "mus",
+  "mwl",
+  "myz",
+  "ngu",
+  "njo",
+  "nog",
+  "non",
+  "nov",
+  "nst",
+  "nus",
+  "oji",
+  "orv",
+  "ota",
+  "pal",
+  "pam",
+  "pdc",
+  "peo",
+  "phn",
+  "pli",
+  "pms",
+  "ppl",
+  "prg",
+  "qya",
+  "rap",
+  "rhg",
+  "rif",
+  "rom",
+  "rue",
+  "sam",
+  "sc",
+  "scn",
+  "sco",
+  "sdh",
+  "shn",
+  "shs",
+  "shy",
+  "sjn",
+  "sma",
+  "stq",
+  "sux",
+  "swg",
+  "syc",
+  "szl",
+  "taq",
+  "tlh",
+  "tly",
+  "tmr",
+  "tok",
+  "tpn",
+  "tru",
+  "ttq",
+  "tzl",
+  "uga",
+  "vep",
+  "vol",
+  "wln",
+  "wuu",
+  "xcl"
+ ]
+}

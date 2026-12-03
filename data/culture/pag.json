@@ -1,0 +1,2496 @@
+{
+ "id": "pag",
+ "name": "Pangasinan",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "pag",
+ "countries": [
+  {
+   "name": "Philippines",
+   "iso2": "PH",
+   "share": 1.4,
+   "cldrStatus": "official_regional",
+   "url": "https://en.wikivoyage.org/wiki/Philippines",
+   "rev": 5445109,
+   "respect": [
+    "Most Filipinos names generally observe Western first-middle-last naming order, but middle names refer to the mother's surname or a maiden name rather than a secondary first name, a relic of the Spanish naming customs Filipinos have adopted. If filling forms, it is safe to include your middle name to the first name field (Filipino bureaucracy usually treat such as part of the first name at least) or go with just your first name.",
+    "Muslim Filipinos (Moros) follow the same naming order as most Filipinos, but their surnames will either be the name of their father or the name of their clan. Moros outside of nobility and their patrons generally had no heritable surname until the modern era.",
+    "Nicknames are variable and can change by context. They can be just be pet forms or initials, or have no relation to the person's actual name at all (such as with the common male nickname Jun/Junjun, from English Junior as well as the Visayan Toto for males and Inday for females).",
+    "Terms of address: You must address anyone older you don't know well with tito (uncle) or tita (auntie) in Filipino, or sir or ma'am in English. If addressing someone of the same age or status, use kuya (older brother) or ate (older sister). In formal settings, the ways of address is Mr./Mrs./Ms. plus full name or last name (Ginoo/Ginang/Binibini plus full name or last name in Filipino).",
+    "Occupations are often used as formal titles (e.g. Architect, Engineer, Professor, Doctor, Attorney). This may strike unusual to most other English speakers, yet, \"Professor\" and \"Doctor\" are more common in overseas usage.",
+    "Address people by their first name or nickname only if you know them well or are older or higher in position. Calling someone you don't know well with their first name is considered rude for Filipinos. This applies to those who have a non-Asian parent and where first-name basis is usually the norm in that parent's country of birth, though some foreign-blooded Filipinos may prefer being called by first name only.",
+    "Filipinos are hospitable, friendly and polite, but cultural norms differ drastically from much of the West. Much of Filipino etiquette borrows from East Asian and Hispanic culture.",
+    "Filipinos are in general indirect communicators, mostly motivated by hiya (hee-YUH', \"shame\") and delicadeza (propriety), but they tend to be more assertive and upfront than those in neighboring countries. In general, saving face is important in Filipino culture.",
+    "Filipinos have a relaxed view of time, like Hispanics. Approach \"Filipino time\" with patience; being \"fashionably late\" is also not uncommon especially in social events. Buses and ferries often do not observe timetables. This does not extend to business or formal meetings.",
+    "Filipinos respect their elders, and it is considered rude to challenge someone older than you has said. Use the correct pronouns or term of address when addressing an elderly person or anyone older than you. There are also honorific particles in some of the Philippine languages, such as Tagalog po and Bikol tabi; use them when talking with anyone older. On buses, jeepneys and trains, priority seats are provided for use by the elderly, as well as pregnant women and people with disabilities. It is considered honorable to help an elderly person cross a street.",
+    "It is generally fine to be asked overly personal questions, which may strike brash and too direct for foreigners, but this is just a way for Filipinos to get to know someone. If you are not fine with such questions, simply give them an indirect answer.",
+    "With the possible exception of Moros, most Filipinos display a strong culture of male courtesy to women and machismo, an influence from Hispanic culture. It is considered polite to men to give up a seat to women on a bus or train. More or less overt shows of male dominance in families, while becoming less common, can be rather jarring. It is impolite to use strong language or speak loudly toward women.",
+    "Filipinos take religion seriously, and are also superstitious. Many Filipinos believe in spirits, mythological creatures and luck, and practice ancestor worship. Religious celebrations and rituals form a major part of Filipino life.",
+    "Smile and greet people as you go around. Always say \"thank you\" or salamat when receiving something.",
+    "Take off your shoes when entering homes, unless your hosts say otherwise. They may also provide you slippers, which are especially useful in the bathroom.",
+    "Share food with people you're close to. This is expected in meetings.",
+    "Learn Tagalog or any other local language. It is possible to get around the Philippines just speaking English, but not everyone speaks good English. Filipinos will appreciate your attempts to speak their languages and will try to correct your mistakes.",
+    "Obey Philippine laws. Corruption and bribery have long been around in the Philippines, but a foreign visitor who implies the Philippines is a lawless country where the police are easily swayed or will be lenient toward foreigners is considered disrespectful. Some foreigners have been arrested and jailed for attempting to bribe police during traffic stops, using or smuggling illegal drugs, being drunk in public and inciting a fight, and pulling malicious pranks onto locals.",
+    "Avoid shouting, raising your voice, or losing your cool. This is an easy way for some to lose face and make them think you are picking an argument or a fight. For some Filipinos such as the Visayans and Batangas Tagalogs, it is quite normal to speak loudly.",
+    "The value of propriety (delicadeza) is important to Filipinos, and frankness is rarely appreciated. Unless you are in a position of authority, avoid pointing out someone's mistakes or expressing disagreement in front of everybody. Filipinos consider it a loss of face to be beckoned, and will try to defend themselves. If you want to point out something, better do it in private. Settle disputes diplomatically.",
+    "Similarly to Japan, the typical Western beckoning gesture with the palm up and the fingers in a flicking motion toward yourself is considered rude and insulting by Filipinos, as it is generally used for calling dogs and cats. Call someone using an open hand with the palm down, facing the person and with the fingers toward them in a scratching motion.",
+    "Filipinos generally value their families, with most Filipinos living in extended families at multigenerational homes. Living with one's parents even after passing the age of majority remains the norm in the Philippines and it is customary to head for the provinces during major holidays to reunite with one's extended family. Never make negative comments about someone's family as it may not win you any friends. Tread very carefully if you have Filipino roots, if you were born and raised overseas, or if you are in an intimate relationship with a Filipino/Filipina: you are often expected to align your views with your/their family, and not doing so would result in you being shunned.",
+    "Humility and modesty is highly valued in Filipino culture; it is generally rude to brag about your wealth or personal achievements with people you don't know well.",
+    "Filipinos are conservative compared to foreigners, and public displays of affection, in particular making out (lampungan) may not be accepted by everyone. While passionate kissing and hugging are tolerated to some degree in the big cities such as Manila (couples making out in Rizal Park is not uncommon especially around Valentine's Day), other Filipinos regard it as scandalous unless done in private. You may be met with angry stares and comments and it's possible to get arrested for this, though this is rare. In short, don't offend Filipino sensitivities by kissing and hugging in public. Holding hands, on the other hand, is acceptable; many Filipino couples do this openly.",
+    "Many localities across the Philippines have adapted persona non grata declarations against individuals or groups mostly for insulting remarks toward locals, the culture or places (usually in social media) or bad behavior in public such as mischief or vandalism of public property. While they are mostly symbolic gestures that generally targeted local figures (usually politicians or celebrities), it has been used against foreigners as well. Be careful with what you say about the country, its people or the culture especially on the Internet.",
+    "Filipinos are generally engaged in national politics. While it is common for locals to show support or discontent toward the government, foreign criticism of the country or its politicians is hardly appreciated and may be seen as insulting.",
+    "The Ferdinand Marcos presidency from 1965 to 1986, including the martial law years, is a polarizing issue. About a thousand Filipinos were tortured, disappeared, murdered or forced to exile during the martial law years from 1972 until 1986. However, some Filipinos believe there was more stability under his rule, and some openly downplay or deny that any abuses and corruption occurred during that time. In addition, the Marcos family continues to enjoy strong support among the Ilocano people, especially in his home province of Ilocos Norte.",
+    "Rodrigo Duterte is an equally sensitive topic, with particular regard to his war on drugs. While he was widely villified outside the Philippines for killing thousands of suspected drug dealers and users and jailing or threatening to jail opposition members, many Filipinos praise him for improving living standards at home, reducing the crime rate, boosting the economy and building more roads and infrastructure. Even after the end of his presidency and his later arrest, Duterte retains a strong devoted following especially in Davao.",
+    "Relations with China is a sensitive issue best not discussed with locals. Tensions periodically erupt over the disputed Spratly Islands, and mainland Chinese, either offshore gambling workers or students, have been accused of engaging in organized crime, espionage and political interference. The South China Sea is called the \"West Philippine Sea\" in the Philippines — using the former may offend locals by suggesting that you support China's claims. Possession of maps showing the nine-dash line is likely to elicit negative reactions from Filipinos; this has also resulted in certain foreign movies and television series such as the 2019 animated film Abominable being banned in the Philippines. Anti-Chinese sentiment is increasing, but mainland visitors should have no problems visiting the country as long as they avoid engaging in political discussions and suspicious activity, and this animosity does not extend to ethnic Chinese from elsewhere as well as the Filipino Chinese.",
+    "There is also a strong feeling of Filipino or Pinoy pride, given the success of overseas Filipinos and the many achievements of Filipinos at home and overseas. Filipinos sometimes tend toward self-deprecation: you might encounter this if your Filipino hosts brings up something considered \"only in the Philippines\". If you are of Filipino ancestry or are born abroad and raised overseas, tread carefully, as negative feedback about the country or the culture from a foreigner will not be treated lightly. It is common for Filipinos to have a deep sense of pride toward Filipinos who are successful on the world stage, such as boxer Manny Pacquiao, chess grandmaster Wesley So, singer and actress Lea Salonga, President of the UN General Assembly Carlos P. Romulo and tennis player Alex Eala.",
+    "Despite the strong national pride, Filipinos also hold strong loyalties to their ethnic groups, provinces, cities and towns, and relations between Manila and the provinces may not always be warm. Avoid condensing the Philippines into just Manila and its surrounding provinces, or the Tagalog people, or assume all Filipinos behave like those in Manila. Provincial Filipinos, especially non-Tagalogs find it insulting, as if they are economically, culturally and politically subordinate to \"Imperial Manila\". The regionalist tendency may also manifest in the promotion of regional languages such as Cebuano and Ilocano; trying to speak in Tagalog to locals may provoke a negative response in places such as Cebu. Moro (Muslim Filipino) and the Igorot (the indigenous people of the Luzon Cordilleras) consider themselves separate national entities.",
+    "Filipinos in general are not Hispanic, nor is the Philippines a Hispanic country. Despite being a Spanish colony for over three centuries and adopting aspects of Spanish culture (including religion, naming customs and food), Filipinos hardly identify with the Hispanic cultural sphere, and Spanish (aside from creole forms) is no longer commonly spoken by Filipinos. Applying common Hispanic stereotypes to Filipinos will likely be taken with bewilderment, or at best show that you have no idea of which continent you are in. Many Filipinos hold negative views toward the Spanish Empire, but this does not extend to the culture. All that said, Filipinos form the oldest Asian immigrant community in Spain and a Spanish-Filipino mestizo, Manuel Azcárraga Palmero, was Prime Minister of Spain.",
+    "In contrast to Spanish colonial rule, Filipinos generally have a positive view of American colonial rule and bear no animosity against the United States whatsoever. Most Filipinos admire American culture, have relatives living in the U.S., and are grateful to the U.S. for backing them militarily and diplomatically in their territorial disputes with China. However, the presence of U.S. troops and military bases can be a sensitive issue to some Filipinos, due to the bad behavior of some American soldiers, including violent crimes against Filipinos. In particular, an American man together with a Filipina may call unwarranted attention from Filipinos, especially around places previously hosting U.S. bases such as Angeles City and Olongapo, but this tendency has somewhat lessened.",
+    "In contrast with neighboring Malaysia and Indonesia, antisemitism is hardly an issue in the Philippines, with most Filipinos supporting Israel. During the pre-WWII years, the Philippines, then a U.S. Commonwealth territory, welcomed 10,000 Jewish refugees escaping the Holocaust in Europe. Praise and support for Israel, however, should be avoided in Bangsamoro and in Muslim Filipino circles. Moros, like their Muslim Indonesian and Malay brothers, are vocal in their support for Palestine.",
+    "By and large, Filipinos are a conservative people, and personal appearance influences how you will be treated by people around you. Filipino women are generally more modest, though that depends on location, with the fashion more revealing in the cities and tourist areas. Don't make the mistake of assuming skimpily dressed Filipinas at the club are sex workers as like some older Filipinos might think; they are usually just like everyone else having a night out.",
+    "Modest clothing is advised especially outside touristy areas, and a few places may have local laws discouraging immodest dress. Except in churches, religious sites, government offices, and other places with written dress codes, Western casual wear is okay anywhere in the country. For women, short shorts and miniskirts are fine. Sleeveless shirts (sando) or basketball jerseys are okay anywhere, but not in a church or office. Crop tops or low-cut tops are uncommon, and will make you stand out. You may also be turned away if you are wearing ripped jeans. In some upmarket areas and commercial establishments in Metro Manila, there are stories of people being turned away by security guards for wearing outfits that do not conform to upper or middle-class norms.",
+    "In the Muslim-majority provinces of the country, more modest dress is advised. Men are advised to wear pants and long-sleeved tops. Muslim Filipino women usually wear the hijab (often the tudung commonly worn in Malaysia and Indonesia), but this is not required for visitors.",
+    "Business attire: For men, a long-sleeved collared shirt or suit is standard, though ties are often omitted, the collar button is usually not closed, and it's also possible to wear a semi-formal barong tagalog called polo barong instead. Women generally wear Western office attire.",
+    "In universities and colleges, there is usually a dress code for students and visitors, especially in the private and religious ones. Many programs may require you to wear a uniform. A student ID may be required to enter campus grounds and prominently visible at all times. In the University of the Philippines campuses, dress is fairly more liberal however.",
+    "Beachwear in the Philippines is conservative. Swimming trunks (for men) and swimsuits (for women) are standard, but bikinis are uncommon with Filipinas except in Boracay and other heavily frequented destinations. Swimming with your top on is common, generally as a way to avoid sunburn, but this may not be allowed depending on pool rules.",
+    "Being topless or half-naked in public is illegal, and often associated with criminal behavior. Full nudity is also disapproved of and illegal in general, unless you're in a remote beach. Breastfeeding in public is legal, but Filipinos rarely do it.",
+    "Some general Filipino dining etiquette:",
+    "Never use the left hand when eating by hand or handling spoons, cups or glasses. Filipinos generally consider the left hand unclean (this is what they use to clean their privates).",
+    "Use serving spoons when taking food from shared dishes to your plate. It is considered disgusting to use your spoon to scoop up food to your plate.",
+    "It is considered impolite to refuse food given to you, as Filipinos consider food grace (grasya). For the same reason, it is also considered impolite to not finish eating your food or argue around the dining table.",
+    "Tipping is generally not practiced in restaurants, but there will be usually a service charge on top of the bill. The oldest or most senior person in a group is generally expected to pay the bill.",
+    "You are unlikely to offend Filipinos if you talk about your religion, but you should not impose your religious views onto someone. This is considered proselytism and is strongly frowned upon in the Philippines. In the Muslim-majority region of Bangsamoro, attempts to proselytize Muslims, while not illegal under national law, will be met with resistance and worse, threats of violence, especially from extremist groups.",
+    "Religious intolerance – which includes making hateful statements about religion or interfering with religious activity - is a criminal offense in the Philippines. In 2010, a Filipino Spanish tour guide and activist, Carlos Celdrán was arrested and fined for interrupting Mass in Manila's San Agustín Church. Some denominations such as Iglesia ni Cristo (INC), Members Church of God International (MCGI, colloquially known as “Ang Dating Daan” after a religious TV program), Jesus is Lord (JIL) and Kingdom of Jesus Christ (KOJC), have also exercised a heavy influence in national politics and strong opinions of them should only be expressed among trusted circles. In addition, INC members have a peculiar restriction against consuming “dinuguan”, a stew made from pork blood. Do not be confused if you see a preponderance of Italian flags in some houses, establishments or vehicles, chances are the said items belong to an INC member, particularly if the flag mentioned has a symbol of a menorah in the middle.",
+    "It is not unusual for Christian prayers to happen in otherwise secular spaces. Some ferry companies include a prayer as part of their safety demonstration. Malls may conduct prayers on their PA system and offer large chapels for prayer and contemplation. Movie theatres and sporting events may start with a prayer.",
+    "Irreligion is not taboo. There is a tiny (0.02%) minority of agnostic and atheist Filipinos, but being one is strongly stigmatized in the Philippines. Saying you are one or anything similar to a Filipino may end up with a long debate and attempts to proselytize.",
+    "Filipinos take many superstitions and associated taboos seriously, especially with regard to spirits, luck, and mythological creatures; belief in Chinese superstitions is also widespread. Some superstitions specific to Filipino culture are:",
+    "Eating chicken during New Year - A taboo by the Chinese, you should not eat chicken during New Year, both the Gregorian and Chinese one; it is considered bad luck.",
+    "Haunted trees: Many people believe large trees, like banyans (balete) are inhabited by kapre (cigar-smoking giants); you can be haunted if you approach them without asking their permission.",
+    "Nuno (goblins): It is polite to say tabi po nuno when passing near locations where nuno (a kind of goblin) live; not doing so can cause sudden manifestation of unexplained illness.",
+    "Usog: A greeting from a stranger can bring unexplainable convulsions and fever, especially to a child; the curse is warded off by rubbing saliva on the child's abdomen.",
+    "Wedding gowns: A taboo by Hokkien Chinese, the wife should not wear her gown a day before the wedding, or it will not happen.",
+    "Good Friday: Many Filipinos usually do not go out of their homes on this day, which is associated with the death of Jesus Christ and the belief that there are more evil spirits lurking around than usual.",
+    "The Philippines has a thriving black market selling endangered species as pets or luxury souvenirs, and there are frequent raids on shops selling products from endangered species. Avoid buying rare pets, leather, feathers, dried sea creatures like starfish, fur and other products likely from illegal poachers. Customs take laws on endangered species seriously, and they may be confiscated at the airport.",
+    "Dog meat, especially asusena (a portmanteau of Tagalog aso and Spanish azucena) is best avoided for most reasons; you can find dog meat at restaurants in Benguet as traditional food by the Igorot people, but avoid it elsewhere. Slaughtered dogs may carry the deadly rabies virus, and can be a nasty experience if you get hospitalized.",
+    "It is also wise to avoid photo booths with animals, like snakes, as subjects, even in zoos. A tout will approach you, you pose for a photo with the animal, and you then pay an exorbitant fee. It is most likely that the animal used is drugged and treated cruelly.",
+    "Personal space is paid less attention in the Philippines. Buses, jeepneys, and trains become crowded, and shoving and pushing without saying excuse me is common. The mad dash to get onto a bus, jeepney or train during rush hour has become common.",
+    "Some English words related to race or ethnicity that will sound racist back home may carry little or no negative connotation among Filipinos. Negro/a (pronounced the Spanish way) is still commonly used toward black people (with racist connotations), while people of mixed race are still called half-breed in English. Biracial, biethnic and half-blooded has also become common. Similar terms in Philippine languages may sound affectionate depending on context. White people are called puti (poo-TEH',), but some may even call them American, Amerikano/a or the mildly stereotypical Kano/a (kuh-NAW') regardless of nationality. Strangely, South Asians, regardless if they are from India or neighboring countries, are sometimes called bumbay, from the older name of Mumbai.",
+    "The Philippines is the most LGBT-tolerant nation in Asia according to a Pew poll and Filipinos are known to be hospitable toward gays. LGBT travelers are safe in the country, but they should not be too indiscreet: a pair displaying affection in public can stir locals, mostly involving verbal profanity. Cases of homophobic violence or gay bashing are rare, but do happen, especially on conservative families.",
+    "Class discrimination is common in Filipino culture. Foreigners or returning Filipinos from overseas are often perceived as rich.",
+    "At certain times, the national anthem is played on public announcement systems in public locations like malls and cinemas (before any film starts, as in a few Asian countries including Thailand), and everyone is required to rise and place their right hand on the left side of their chest or stand with their hands at their sides. You should do the same if you hold Philippine citizenship, lest you can get arrested and fined. Foreign nationals, including those of Filipino descent, may just stand at attention respectfully.",
+    "While many foreigners find it easy to blend in in the Philippines, some may find some aspects of Filipino life rather jarring and begin thinking Filipinos are rather rude and the flow of Filipino life is going against them. This actually ends up with foreigners being rather rude. This is due to culture shock: some aspects of Filipino customs and values are radically different from Western culture. Filipinos are a welcoming and easy-going people, but they are not necessarily polite. That said, well-educated Filipinos will generally behave more similarly to people in the West.",
+    "Filipinos ignore or disobey rules they don't agree with, including laws. Here, the pasaway character comes to play. This includes aggressive driving, littering, frequent smoking, and jaywalking, even when there is a glaring sign in front of them.",
+    "Filipinos also spit a lot, especially in the streets, and spitting with gulping noises in public restrooms is common. Filipinos believe that swallowing phlegm is unhealthy. While local governments are striving to curb down the habit to curb the spread of disease, it still persists to some degree in most places.",
+    "It is just fine to pick your nose or use toothpicks at the dining table. Filipinos don't like having dried mucus hanging from the nose or have small food particles trapped between their teeth appear on their smiles.",
+    "You might notice on your first arrival that many places in the Philippines are noisy, with loud conversations, blaring horns, constant construction, and ubiquitous megaphones and loudspeakers, from churches and storefronts to malls. In some regions, speaking loudly in a tone that can be taken for anger is normal. The ears of Filipinos have mostly adapted to the noise, so it's advisable you bring earphones or earplugs on trips.",
+    "There is some tolerance toward running amok, even when it ends up as the murderous pagdidilim ng paningin. Some believe running amok is a way for men to escape hiya, especially when one loses a drunken fight.",
+    "The concept of queueing/waiting in line (pila) introduced by the Japanese is not fully observed in the Philippines. Sometimes, it takes courage to be assertive, and make your way through lines, such as when taking public transit. However, it has been objected to, even in rural areas.",
+    "Filipinos, especially if in groups, also love to use elevators whenever possible, especially at malls. Provide extra time for this if you're going around on a wheelchair, or pushing a stroller. The same goes with escalators, where the concept of separate walking and standing areas has very few adherents.",
+    "Except in the large cities and tourist areas, foreigners are mostly an uncommon sight in most of the Philippines. Expect Filipinos to approach you to practice their English and ask questions about your home origin, your reason for being in the Philippines, and plans to return home; just answer them honestly. It is also not uncommon for Filipinos to just grab out their camera and take a picture of you especially if you are white."
+   ],
+   "talk": [
+    "The Philippines has two official languages: English and Filipino. Both are used in education and most Filipinos speak at least some of both, though proficiency in either varies quite widely.",
+    "Filipino, the national language, is a standardized version of Tagalog, the language spoken around Metro Manila and much of southern and central Luzon. There are also dialects spoken in the southern Tagalog provinces, the most notable being the Batangas dialect with the catchy interjection ala eh and its vocabulary that continues to use words considered obsolete in most Tagalog dialects. While most Filipinos speak Tagalog for inter-ethnic communication, it can be seen as an inflammatory symbol of Tagalog \"imperialism\"; some Visayans still resent the elevation of Tagalog as the national language.",
+    "The Philippines has over 100 native languages, scattered throughout the country's regions and islands, though only a few regions and provinces have formally designated any of them as official or co-official (e.g. Ilocano is official in La Union). Similarly to the regional languages of Italy, they are sometimes imprecisely referred to as \"dialects\" of Tagalog/Filipino, and some others (e.g. Karay-a in Panay) are sometimes treated as dialects of another native language with more speakers. Some of the other major indigenous languages of the Philippines aside from Tagalog are:",
+    "The Visayan languages (Cebuano, Hiligaynon, Waray and others) are spoken in the Visayas and most of Mindanao:",
+    "Cebuano (also called Bisaya) is spoken in Cebu, Bohol, Negros Oriental, and much of Mindanao",
+    "Hiligaynon (Ilonggo) is spoken in Iloilo, Negros Occidental, Guimaras and the Soccsksargen region of Mindanao",
+    "Waray is spoken in the Samar and Leyte",
+    "Tausug is spoken in Sulu",
+    "Kinaray-a is spoken in Antique province",
+    "Aklanon is spoken in Aklan province",
+    "Pangasinan is the predominant language of the entire province of Pangasinan and northern Tarlac, on the northern part of Luzon's central plains geographic region, most of whom belong to the Pangasinan ethnic group.",
+    "Ilocano (also called Iloco) is the most commonly spoken language in northern Luzon, including Ilocos Region, the Cordilleras and Cagayan Valley.",
+    "Ivatan is spoken in Batanes province, a group of islands north of Luzon.",
+    "Bikol languages are spoken in Bicol Region at the southeast tip of Luzon, and are known for wild variation between dialects; neighboring cities and towns may even have mutually unintelligible vocabularies.",
+    "Kapampangan, which is more closely related to the indigenous languages of Zambales than to Tagalog, is spoken mainly in the provinces of Pampanga and southern Tarlac. Kapampangan sounds like a divergent Central Luzon Tagalog dialect, but it has a vocabulary, orthography and grammar that makes it a distinct language from Tagalog.",
+    "Sambal, is spoken in some parts of Zambales province.",
+    "Most languages of the Philippines are Austronesian, and are related to Malay, Indonesian, and most of the languages of the Pacific islands, and a speaker of any of those languages can recognize cognates. Many are heavily influenced by foreign languages like Spanish and English; most have loanwords from those, especially Spanish. Place names may follow Spanish spelling conventions (e.g. Tanjay, which is pronounced tan-HIGH), and many are written using the Latin alphabet.",
+    "English is an official language, and the primary language in education and government. It is mostly a second language for Filipinos. It is based on American English, but has acquired a distinctive Filipino flavor. There is no single Philippine English accent, and accents differ based on the native language of the speaker. Proficiency also varies, with educated urban Filipinos generally having higher proficiency. Knowledge of Tagalog or a regional language is useful when traveling outside the big cities and main tourist centers, as English proficiency is limited there.",
+    "Below are some common characteristics of Philippine English:",
+    "Pronunciation is influenced by native languages; that may sometimes cause misunderstandings. There is usually an inability to pronounce some English sounds, such as F, V, Z, the schwa and TH, such that feet and pit and thin and tin sound alike. Some words are stressed differently by Filipinos such as Arabic and ceremony usually due to Spanish influence. Visayans may interchange E and I and O and U. Some Philippine English accents may sound brash to native speakers.",
+    "Use of cardinal numbers in dates (e.g. June twelve for Jun 12 instead of June twelfth). Ordinals are mostly used only in formal speeches.",
+    "The grammar of the speaker's native language often affects their English grammar, especially if they are low-proficiency English speakers. Nouns may be pluralized even if English does not have a plural (e.g. furnitures for furniture) and articles may be dropped depending on how something is said in their mother tongue.",
+    "Unique vocabulary or usages, which may not be used in other English varieties (e.g. brownout for a power outage, rubber shoes for sneakers). Philippine word usage mostly follows American usage, but in some cases, it closely aligns with British (such as football for American soccer, course for a program of study, and cinema for a movie theater).",
+    "Code-switching between English and Tagalog or a regional language (as Taglish or Bislish) is common even in formal settings; so are slang and colloquialisms (e.g. nosebleed for someone unable to understand someone's English, number two for a mistress, warfreak for a bellicose person) which generally do not occur in formal writing. Nevertheless, Filipinos will usually try to standardize their English when talking to foreigners.",
+    "While radio, free-to-air TV and tabloids are mostly in Filipino, English is the predominant language in broadsheets and cable TV (except for channels specializing in Filipino TV programming, films, and dubbed shows). English-language movies are generally released in theaters in the Philippines in original audio without subtitles, but may be dubbed into Filipino or a regional language when broadcast on free-to-air TV.",
+    "Spanish is no longer widely spoken, though many Spanish words survive in the local languages, and there are still up to about 500,000 people who speak the language fluently. A Spanish-based creole, Chavacano, is spoken in Zamboanga City, Basilan (including Isabela City), and parts of coastal Cavite; Spanish speakers can understand it with some difficulty due to grammatical differences, archaisms, and Austronesian borrowings (especially in colloquial forms).",
+    "Other ethnic groups have brought new languages to the country, particularly in more urbanized areas like Manila. Ethnic Chinese brought along with them regional dialects like Hokkien, Cantonese and Mandarin; there is also a local variety of Hokkien called \"Lan-nang\" which is influenced by the Philippine languages and widely spoken in Manila's Chinatown, and Mandarin is also taught as an elective in schools. Korean and Japanese can be encountered in parts of large cities.",
+    "Filipino Sign Language (FSL) is the official sign language. It is mutually intelligible with American Sign Language but not with British Sign Language, Auslan or other sign languages.",
+    "Foreign films and television programs (including English-language ones) shown on free-to-air TV channels broadcasting in the local languages are usually dubbed into Tagalog (\"Tagalized\"), with subtitles provided for any dialogue not dubbed. Foreign serials and films shown exclusively on pay-TV channels are shown in their original language unless the channel is specifically designed for dubbed shows. Films shown in cinemas are shown with original audio, and only dialogue not in English or Tagalog is subtitled in English. Newer Tagalog films are being provided with English subtitles, however, since some are being released internationally."
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Pangasinan phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Pangasinan_phrasebook",
+  "rev": 5016284,
+  "pronunciation": [
+   "a: open front unrounded vowel IPA [a]; like the a in father",
+   "e: close back unrounded vowel IPA [ɯ]; like the ao in the Scots Gaelic caol.",
+   "i: close front unrounded vowel IPA [i]; like the ea in beat",
+   "o: close-mid back rounded vowel IPA [o]; like the au in author",
+   "u: close back rounded vowel IPA [u]; like the oo in boot",
+   "b: like the English bed",
+   "c: like the k in sky not as in kite",
+   "d: like the d in the Japanese dojo",
+   "f: (in proper nouns only) like the English feather",
+   "g: like the English go",
+   "g: (in foreign words from Spanish only) like the English house",
+   "h: like the English house",
+   "j: (in foreign words from Spanish only) like the English house",
+   "k: like the k in sky not as in kite",
+   "l: like the l in London",
+   "m: like the m in mother",
+   "n: like the n in nanny",
+   "p: like the p in spot not as in pot",
+   "qu: like the k in sky not as in kite",
+   "r: like the r in right",
+   "r: (in foreign words from Spanish only) like the r in rojo",
+   "s: like the s in seven",
+   "t: like the d in the Chinese Dao De Jing",
+   "v: like the English bed",
+   "v: (in proper nouns only) like the v in vase",
+   "w: like the w in water",
+   "x: (in proper nouns only) like the x in six",
+   "x: (in proper nouns only) like the x in the Spanish Mexico",
+   "y: like the y in yam",
+   "z: like the s in seven",
+   "z: like the z in zebra",
+   "There are only three commonly used diphthongs in the Pangasinan language. They are as follows:",
+   "ay: like the i in high",
+   "ew: like the ew in agew",
+   "oy: like the oy in boy"
+  ],
+  "register": [],
+  "phrases": [
+   {
+    "en": "OPEN",
+    "t": "ilukas",
+    "pron": "ee-loo-KAHSS",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "CLOSED",
+    "t": "akasara",
+    "pron": "ah-kah-sah-RAH",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "ENTRANCE",
+    "t": "luoban",
+    "pron": "loo-OW-bahn",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "EXIT",
+    "t": "pawayan",
+    "pron": "pah-WAH-yahn",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "PUSH",
+    "t": "itulak",
+    "pron": "ee-TOO-lahck",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "PULL",
+    "t": "goyor",
+    "pron": "GAW-yahr",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "TOILET",
+    "t": "patiang",
+    "pron": "PAH-chahng",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "MEN",
+    "t": "lalaki",
+    "pron": "lah-LAH-kih",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "WOMEN",
+    "t": "bibii",
+    "pron": "bee-EE-ee",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "FORBIDDEN",
+    "t": "sebel",
+    "pron": "SUH-buhll",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello",
+    "t": "Hilo",
+    "pron": "hee-LAW",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "Kumusta ka la?",
+    "pron": "koo-mooss-TAH kah lah?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "Antoy ngaran mo?",
+    "pron": "ahn-TOY NGAH-rahn maw?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "My name is ____.",
+    "t": "Say ngaran ko ____.",
+    "pron": "sigh NGAH-rahn kaw",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Nice to meet you.",
+    "t": "Maong a nakabat taka.",
+    "pron": "mah-AWNG ah nah-KAH-baht tah-KAH",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please",
+    "t": "Panangasi",
+    "pron": "pah-nah-NGAH-see",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you.",
+    "t": "Salamat / Balbaleg ya salamat",
+    "pron": "sah-LAH-maht / bahll-bah-LUHG yah sah-LAH-maht",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "You're welcome.",
+    "t": "Angapoy wala.",
+    "pron": "ahng-gah-POY wah-LAH",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes",
+    "t": "On",
+    "pron": "awn",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No",
+    "t": "Andi",
+    "pron": "ahn-DEE",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me",
+    "t": "Magano pa",
+    "pron": "mah-GAH-naw pah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I'm sorry.",
+    "t": "Pirdona",
+    "pron": "peer-DAW-nah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "Onpatanir",
+    "pron": "awn-pah-tah-NEER",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "Manpatanir",
+    "pron": "mahn-pah-tah-NEER",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "I can't speak name of language [well].",
+    "t": "Agko nibaga so _____",
+    "pron": "ahg-KAW nee-BAH-gah saw ____",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak English?",
+    "t": "Makapansalita kay Inglis?",
+    "pron": "mah-kah-pahn-sah-LEE-tah kigh eeng-LEESS?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Is there someone here who speaks English?",
+    "t": "Walay syopaman dia na makasalita'y Inglis?",
+    "pron": "wah-LIGH shaw-PAH-mahn jah nah mah-kah-sah-LEE-tigh eeng-LEESS?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Help!",
+    "t": "Tabang!",
+    "pron": "TAH-bahng!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good day.",
+    "t": "Masantos ya agew.",
+    "pron": "mah-sahn-TAWSS yah AH-guhw",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning.",
+    "t": "Masantos a kabwasan.",
+    "pron": "mah-sahn-TAWSS ah kahb-wah-SAHN",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good afternoon.",
+    "t": "Masantos ya ngarem",
+    "pron": "mah-sahn-TAWSS yah ngah-RUHM",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good evening.",
+    "t": "Masantos a labi",
+    "pron": "mah-sahn-TAWSS ah lah-BEE",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand.",
+    "t": "Agko natalusan.",
+    "pron": "ahg-KAW nah-tah-LOO-sahn",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where is the toilet?",
+    "t": "Kawalaan na patiang?",
+    "pron": "kah-wah-LAH-ahn nah PAH-chahng?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Leave me alone.",
+    "t": "Taynan mo ak.",
+    "pron": "tigh-NAHN maw ahck",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Don't touch me!",
+    "t": "Ag no ak didiwetin!",
+    "pron": "ahg naw ahck dee-dee-WUH-teen!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'll call the police.",
+    "t": "Mantawag ak na pulis.",
+    "pron": "mahn-tah-WAHG ahck nah poo-LEESS",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Police!",
+    "t": "Pulis!",
+    "pron": "poo-LEESS",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Stop! Thief!",
+    "t": "Tonda! Matakew!",
+    "pron": "tawn-DAH! mah-TAH-kuhw",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need your help.",
+    "t": "Kaukolan koy tulong mo.",
+    "pron": "kah-oo-KAW-lahn kawy TOO-lawng maw",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "It's an emergency.",
+    "t": "Tampolan ya nakaukolan.",
+    "pron": "tahm-PAW-lahn yah nah-kah-oo-KAW-lahn",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm lost.",
+    "t": "Abalang ak.",
+    "pron": "ah-BAH-lahng ahck",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my bag.",
+    "t": "Abalang koy bag ko.",
+    "pron": "ah-BAH-lahng kawy bahg kaw",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my wallet.",
+    "t": "Abalang koy pitaka'k.",
+    "pron": "ah-BAH-lahng kawy pee-TAH-kahck",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm sick.",
+    "t": "Walay sasakiten ko.",
+    "pron": "wah-LIGH sah-sah-KEE-tuhn kaw",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I've been injured.",
+    "t": "Adisgo ak.",
+    "pron": "ah-DEESS-gaw ahck",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need a doctor.",
+    "t": "Kaukolan koy doktor.",
+    "pron": "kah-oo-KAW-lahn kawy dawck-TAWR",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Can I use your phone?",
+    "t": "Sarag kon usaren so telepono'm?",
+    "pron": "SAH-rahg kawn oo-SAH-ruhn saw teh-LEH-paw-nawm?",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "1",
+    "t": "sakey",
+    "pron": "sah-KUHY",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2",
+    "t": "duwa",
+    "pron": "doo-WAH",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "3",
+    "t": "talo",
+    "pron": "tah-LAW",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "4",
+    "t": "apat",
+    "pron": "ah-PAHT",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "5",
+    "t": "lima",
+    "pron": "lee-MAH",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "6",
+    "t": "anem",
+    "pron": "ah-NUHM",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "7",
+    "t": "pito",
+    "pron": "pee-TAW",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "8",
+    "t": "walo",
+    "pron": "wah-LAW",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "9",
+    "t": "siam",
+    "pron": "shahm",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10",
+    "t": "samplo",
+    "pron": "sahm-PLAW",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "11",
+    "t": "labinsakey",
+    "pron": "lah-been-sah-KUHY",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "12",
+    "t": "labinduwa",
+    "pron": "lah-been-doo-WAH",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "13",
+    "t": "labintalo",
+    "pron": "lah-been-tah-LAW",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "14",
+    "t": "labin-apat",
+    "pron": "lah-been-ah-PAHT",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "15",
+    "t": "labinlima",
+    "pron": "lah-been-lee-MAH",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "16",
+    "t": "labin-anem",
+    "pron": "lah-been-ah-NUHM",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "17",
+    "t": "labinpito",
+    "pron": "lah-been-pee-TAW",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "18",
+    "t": "labinwalo",
+    "pron": "lah-been-wah-LAW",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "19",
+    "t": "labinsiam",
+    "pron": "lah-been-SHAHM",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "20",
+    "t": "duwamplo",
+    "pron": "doo-WAHM-plaw",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "21",
+    "t": "duwamplo tan sakey",
+    "pron": "doo-WAHM-plaw tahn sah-KUHY",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "22",
+    "t": "duwamplo tan duwa",
+    "pron": "doo-WAHM-plaw tahn doo-WAH",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "23",
+    "t": "duwamplo tan talo",
+    "pron": "doo-WAHM-plaw tahn tah-LAW",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "30",
+    "t": "talomplo",
+    "pron": "tah-lawm-PLAW",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "40",
+    "t": "apataplo",
+    "pron": "ah-pah-TAHP-law",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "50",
+    "t": "limamplo",
+    "pron": "lee-MAHM-plaw",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "60",
+    "t": "anemaplo",
+    "pron": "ah-nuh-MAH-plaw",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "70",
+    "t": "pitomplo",
+    "pron": "pee-tawm-PLAW",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "80",
+    "t": "walomplo",
+    "pron": "wah-lawm-PLAW",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "90",
+    "t": "siamaplo",
+    "pron": "shah-MAH-plaw",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100",
+    "t": "sakey a lasos",
+    "pron": "sah-KUHY ah lah-SAWHSS",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "200",
+    "t": "duwa a lasos",
+    "pron": "doo-WAH ah lah-SAWSS",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "300",
+    "t": "talo a lasos",
+    "pron": "tah-LAW ah lah-SAWSS",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000",
+    "t": "sanlibo",
+    "pron": "sahn-LEE-baw",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2,000",
+    "t": "duwanlibo",
+    "pron": "doo-wahn-LEE-baw",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10,000",
+    "t": "samplon libo",
+    "pron": "sahm-plawn-LEE-baw",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100,000",
+    "t": "sanlasos a libo",
+    "pron": "sahn-lah-SAWSS ah LEE-baw",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000",
+    "t": "sakey milion",
+    "pron": "sah-KUHY meell-YAWN",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000,000",
+    "t": "sakey bilion",
+    "pron": "sah-KUHY beell-YAWN",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000,000,000",
+    "t": "sakey trilion",
+    "pron": "sah-KUHY treell-YAWN",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "number _____",
+    "t": "numero ed (tren, bus)",
+    "pron": "NOO-meh-raw uhd trehn, booss",
+    "note": "train, bus, etc.",
+    "section": "Numbers"
+   },
+   {
+    "en": "half",
+    "t": "kapulduwa",
+    "pron": "kah-pooll-doo-WAH",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "less",
+    "t": "daiset",
+    "pron": "DIGH-suht",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "more",
+    "t": "dakel",
+    "pron": "dah-KUHLL",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "now",
+    "t": "natan",
+    "pron": "NAH-tahn",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "later",
+    "t": "naani",
+    "pron": "nah-ah-NEE",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "before",
+    "t": "amtis",
+    "pron": "ahm-TEESS",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "morning",
+    "t": "kabwasan",
+    "pron": "kahb-wah-SAHN",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "afternoon",
+    "t": "ngarem",
+    "pron": "ngah-RUHM",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "evening",
+    "t": "labi",
+    "pron": "lah-BEE",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "night",
+    "t": "labi",
+    "pron": "lah-BEE",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "one o'clock AM",
+    "t": "ala una ed kaagewan",
+    "pron": "ah-lah OO-nah uhd kah-ah-GUH-wahn",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock AM",
+    "t": "alas dos ed kaagewan",
+    "pron": "ah-lahss DAWSS uhd kah-ah-GUH-wahn",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "noon",
+    "t": "ugto",
+    "pron": "oog-TAW",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "one o'clock PM",
+    "t": "ala una ed palbangon",
+    "pron": "ah-lah OO-nah uhd pahll-BAH-ngawn",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock PM",
+    "t": "alas dos ed palbangon",
+    "pron": "ah-lahss DAWSS uhd pahll-BAH-ngawn",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "midnight",
+    "t": "pegley labi",
+    "pron": "PUHG-luhy LAH-bee'",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "_____ minute",
+    "t": "minuto",
+    "pron": "mee-NOO-taw",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ hour",
+    "t": "egsa",
+    "pron": "UHG-sah",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ day",
+    "t": "agew",
+    "pron": "AH-guhw",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ week",
+    "t": "sinimba",
+    "pron": "see-NEEM-bah",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ month",
+    "t": "binulan",
+    "pron": "bee-NOO-lahn",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ year",
+    "t": "tinaon",
+    "pron": "tee-NAH-awn",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "today",
+    "t": "saya'n agew",
+    "pron": "SAH-yahn AH-guhw",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "yesterday",
+    "t": "imbeneg na agew",
+    "pron": "ihm-BUH-nuhg nah AH-guhw",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "tomorrow",
+    "t": "nabwas",
+    "pron": "NAHB-wahss",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "this week",
+    "t": "saya'n simba",
+    "pron": "SAH-yahn sihm-BAH",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "last week",
+    "t": "imbeneg a simba",
+    "pron": "ihm-BUH-nuhg ah sihm-BAH",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "next week",
+    "t": "ontumbok a simba",
+    "pron": "awn-TOOM-bawck ah sihm-BAH",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Sunday",
+    "t": "Dominggo",
+    "pron": "daw-MEENG-gaw",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Monday",
+    "t": "Lunes",
+    "pron": "LOO-nehss",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Tuesday",
+    "t": "Martes",
+    "pron": "mahr-TEHSS",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Wednesday",
+    "t": "Mierkules",
+    "pron": "MYEHR-koo-lehss",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Thursday",
+    "t": "Huwebes",
+    "pron": "hoo-WEH-behss",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Friday",
+    "t": "Biernes",
+    "pron": "BYEHR-nehsss",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Saturday",
+    "t": "Sabado",
+    "pron": "SAH-bah-daw",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "January",
+    "t": "Enero",
+    "pron": "eh-NEH-raw",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "February",
+    "t": "Pebrero",
+    "pron": "pehb-REH-raw",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "March",
+    "t": "Marso",
+    "pron": "MAHR-saw",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "April",
+    "t": "Abril",
+    "pron": "ahb-REELL",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "May",
+    "t": "Mayo",
+    "pron": "MAH-yaw",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "June",
+    "t": "Hunio",
+    "pron": "HOON-yaw",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "July",
+    "t": "Hulio",
+    "pron": "HOOLL-yaw",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "August",
+    "t": "Agosto",
+    "pron": "ah-GAWSS-taw",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "September",
+    "t": "Septiembre",
+    "pron": "sehp-TYEHM-breh",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "October",
+    "t": "Oktubre",
+    "pron": "awck-TOO-breh",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "November",
+    "t": "Nobiembre",
+    "pron": "nawb-YEHM-breh",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "December",
+    "t": "Disiembre",
+    "pron": "deess-YEHM-breh",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "black",
+    "t": "andeket",
+    "pron": "ahn-duh-KUHT",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "white",
+    "t": "amputi",
+    "pron": "ahm-poo-TEE",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "red",
+    "t": "ambalanga",
+    "pron": "ahm-bah-lah-NGAH",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "blue",
+    "t": "inanagan",
+    "pron": "ih-nah-NAH-gahn",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "yellow",
+    "t": "duyaw",
+    "pron": "doo-YOW",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "green",
+    "t": "pasiseng",
+    "pron": "pah-SEE-suhng",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "orange",
+    "t": "kahel",
+    "pron": "kah-HEHLL",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "purple",
+    "t": "ube",
+    "pron": "OO-beh",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "brown",
+    "t": "tsokolate",
+    "pron": "chaw-kaw-LAH-teh",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "How much is a ticket to _____?",
+    "t": "Sampigay tikit ed ____?",
+    "pron": "sahm-PEE-gigh TEE-keet uhd ____?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "One ticket to _____, please.",
+    "t": "Say tikit ed ____ pa.",
+    "pron": "sah-KUHY TEE-keet uhd ____ pah",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where does this train/bus go?",
+    "t": "Iner so laen to iyan trin/bus?",
+    "pron": "ih-NUHR saw LAH-uhn taw ih-YAHN treen/booss?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where is the train/bus to _____?",
+    "t": "Iner so trin/bus ____?",
+    "pron": "ih-NUHR saw treen/booss ____?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Does this train/bus stop in _____?",
+    "t": "Saya'n trin/bus ontunda ed ____?",
+    "pron": "SAH-yahn treen/booss awn-TOON-dah uhd ____?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "When does the train/bus for _____ leave?",
+    "t": "Kapigan so trin/bus ____ onpikal?",
+    "pron": "kah-PEE-gahn saw treen/booss ____ awn-PEE-kahll?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "When will this train/bus arrive in _____?",
+    "t": "Kapigan so isabi trin/bus ____?",
+    "pron": "kah-PEE-gahn saw ih-SAH-bee treen/booss ____?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "How do I get to _____?",
+    "t": "Panon ak ya makarkar ed _____?",
+    "pron": "PAH-nawn ahck mah-KAHR-kahr uhd ____?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the train station?",
+    "t": "...ed istasyon na trin?",
+    "pron": "...uhd ihss-tahss-YAWN nah treen?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the bus station?",
+    "t": "...ed istasyon na bus?",
+    "pron": "...uhd ihss-tahss-YAWN nah booss?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the airport?",
+    "t": "...dya'd irport?",
+    "pron": "jahd EER-pawrt?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...downtown?",
+    "t": "...dya'd downtown?",
+    "pron": "jahd DOWN-town?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the youth hostel?",
+    "t": "...ed otil a mamura?",
+    "pron": "...uhd aw-TEEL ah mah-MOO-rah?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the _____ hotel?",
+    "t": "...ed ____ otil?",
+    "pron": "...uhd ____ aw-TEEL?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the American/Canadian/Australian/British consulate?",
+    "t": "...ed konsulado na Amerikano/Canada/Australia/Briton?",
+    "pron": "...uhd kawn-soo-LAH-daw nah ah-meh-ree-KAH-naw/KAH-nah-dah/owss-TRAYLL-yah/bree-TAWN?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Where are there a lot of...",
+    "t": "Iner so dakel a...",
+    "pron": "ih-NUHR saw dah-KUHLL ah ...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...hotels?",
+    "t": "...ed otil?",
+    "pron": "...uhd aw-TEEL?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...restaurants?",
+    "t": "...ed pakanan?",
+    "pron": "...uhd pah-KAH-nahn?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...bars?",
+    "t": "...ed",
+    "pron": "...uhd bahr?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...sites to see?",
+    "t": "...nabistan nabantag?",
+    "pron": "...nah-beess-TAHN nah-BAHN-tahg?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Can you show me on the map?",
+    "t": "Iturom pa ed mapa?",
+    "pron": "ih-too-RAWM pah uhd MAH-pah?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "street",
+    "t": "dalan",
+    "pron": "DAH-lahn",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn left.",
+    "t": "Kawigi ka.",
+    "pron": "kah-WEE-gee kah",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn right.",
+    "t": "Kanan ka.",
+    "pron": "KAH-nahn kah",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "left",
+    "t": "kawigi",
+    "pron": "kah-WEE-gee",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "right",
+    "t": "kawanan",
+    "pron": "kah-WAH-nahn",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "straight ahead",
+    "t": "diritso labat",
+    "pron": "dih-REET-saw LAH-baht",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "towards the _____",
+    "t": "mamaarap ed ____",
+    "pron": "mah-mah-AH-rahp uhd ____",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "past the _____",
+    "t": "labasan moy ___",
+    "pron": "lah-BAH-sahn mawy ____",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "before the _____",
+    "t": "amtis na ____",
+    "pron": "ahm-TEESS nah ____",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Watch for the _____.",
+    "t": "nengneng mo imay ____",
+    "pron": "NUHNG-nuhng maw ih-MIGH ____",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "intersection",
+    "t": "nangsangaan",
+    "pron": "nahng-sah-AH-ngahn",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "north",
+    "t": "amianen",
+    "pron": "ahm-YAH-nuhn",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "south",
+    "t": "abalaten",
+    "pron": "ah-bah-LAH-tuhn",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "east",
+    "t": "letakan",
+    "pron": "luh-TAH-kahn",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "west",
+    "t": "sagur",
+    "pron": "sah-GOOR",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "uphill",
+    "t": "patatdang",
+    "pron": "pah-TAHT-dahng",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "downhill",
+    "t": "palasor",
+    "pron": "pah-lah-SAWR",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Taxi!",
+    "t": "Taksi!",
+    "pron": "TAHCK-see",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me to _____, please.",
+    "t": "Iyakar no ak pa'd ____ kasim pa.",
+    "pron": "ih-YAH-kahr naw ahck pahd ____ KAH-sihm pah",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "How much does it cost to get to _____?",
+    "t": "Pigay bili to ___?",
+    "pron": "PEE-gigh bee-LEE taw ___?",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me there, please.",
+    "t": "Iyakar no ak pa panangasim.",
+    "pron": "ih-YAH-kahr naw ahck pah pah-nah-NGAH-sihm",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Do you have any rooms available?",
+    "t": "Walay silid yo ya malaem?",
+    "pron": "wah-LIGH sih-LEED yaw yah mah-LAH-uhm?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "How much is a room for one person/two people?",
+    "t": "Sampigay silid kada sakey to-o/dwaran to-o?",
+    "pron": "sahm-PEE-gigh sih-LEED KAH-dah sah-KUHY TAW-aw/DWAH-rahn TAW-aw?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Does the room come with...",
+    "t": "Samay silid walay...",
+    "pron": "sah-MIGH sih-LEED wah-LIGH...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bedsheets?",
+    "t": "...apis na kama?",
+    "pron": "ah-PEESS nah KAH-mah?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a bathroom?",
+    "t": "...banyo?",
+    "pron": "BAHN-yaw",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a telephone?",
+    "t": "...tilipono?",
+    "pron": "tee-LEE-paw-naw?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a TV?",
+    "t": "...tilibisyon?",
+    "pron": "tee-lee-beess-YAWN?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "May I see the room first?",
+    "t": "Sarag ton nanengneng ni so silid?",
+    "pron": "sah-RAHG tawn nah-NUHNG-nuhng nee saw sih-LEED?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have anything quieter?",
+    "t": "Walay mas mareen ni?",
+    "pron": "wah-LIGH mahss mah-RUH-uhn nee?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bigger?",
+    "t": "...mas baleg?",
+    "pron": "mahss bah-LUHG?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cleaner?",
+    "t": "...mas malimgas?",
+    "pron": "mahss mah-LIHM-gahss?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cheaper?",
+    "t": "...mas mamura?",
+    "pron": "mahss mah-MOO-rah?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "Sigi, alaen ko.",
+    "pron": "SEE-gee, ah-LAH-uhn kaw",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I will stay for _____ night(s).",
+    "t": "Manayam ak na ____ labi.",
+    "pron": "mah-NAH-yahm ahck nah ___ LAH-bee'",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you suggest another hotel?",
+    "t": "Walay nirikomindam nin otil?",
+    "pron": "wah-LIGH nih-ree-kaw-mihn-DAHM nihn aw-TEELL?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have a safe?",
+    "t": "Walay seyp yo?",
+    "pron": "wah-LIGH sayp yaw?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...lockers?",
+    "t": "...lockers?",
+    "pron": "LAH-kuhrss?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Is breakfast/supper included?",
+    "t": "Kaiba lay almusal/ugto?",
+    "pron": "kah-EE-bah ligh ahll-moo-SAHLL/oog-TAW?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "What time is breakfast/supper?",
+    "t": "Anton oras so almusal/ugto?",
+    "pron": "ahn-TAWN AW-rahss saw ahll-moo-SAHLL/oog-TAW?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Please clean my room.",
+    "t": "Palimgas mo pa imay silid ko.",
+    "pron": "pah-LEEM-gahss maw pah ih-MIGH see-LEED kaw.",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you wake me at _____?",
+    "t": "Liing mo ak pa na ____?",
+    "pron": "LEE-eeng maw ahck pah nah ____?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I want to check out.",
+    "t": "Labay ko lay ompaway.",
+    "pron": "lah-BIGH kaw ligh awm-PAH-wigh.",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you accept American/Australian/Canadian dollars?",
+    "t": "manaawat kayo'y amerikano/australyano/canadiano'n dolyar?",
+    "pron": "mah-nah-AH-waht kah-YAWY ah-meh-ree-KAH-naw/owss-trahll-YAH-naw/kah-nahd-YAH-nawb dawll-YAHR?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept British pounds?",
+    "t": "manaawat kayo'y pounds na Briton?",
+    "pron": "mah-nah-AH-waht kah-YAWY powndss nah brih-TAWN?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept euros?",
+    "t": "manaawat kayo'y euron kuarta?",
+    "pron": "mah-nah-AH-waht kah-YAWY YOO-rawn kwahr-TAH?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept credit cards?",
+    "t": "manaawat kayo'y credit card?",
+    "pron": "mah-nah-AH-waht kah-YAWY KREH-diht kahrd?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change money for me?",
+    "t": "nasalatan mo iyay kuarta para'd siak?",
+    "pron": "nah-sah-LAH-tahn maw ih-YIGH kwahr-TAH PAH-rahd shahck?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get money changed?",
+    "t": "iner so napansalatan ko iyay kuarta? ()",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change a traveler's check for me?",
+    "t": "inasalatan mo iyay tsikin panbyahi para'd siak?",
+    "pron": "ih-nah-sah-LAH-tahn maw ih-YIGH CHIH-kihn pahn-BYAH-hee PAH-rahd shahck?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get a traveler's check changed?",
+    "t": "iner so napanpasalatan ko iyay panbyahin tsiki?",
+    "pron": "ih-NUHR saw nah-pahn-sah-LAH-tahn kaw ih-YIGH pahn-BYAH-hihn CHIH-kee?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "What is the exchange rate?",
+    "t": "anto'y salatan?",
+    "pron": "ahn-TAWY sah-LAH-tahn?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where is an automatic teller machine (ATM)?",
+    "t": "iner so automatik teler a makina (ATM).",
+    "pron": "ih-NUHR saw aw-taw-MAH-teeck TEH-lehr ah MAH-kih-nah?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "A table for one person/two people, please.",
+    "t": "Lamisaan para'd sakey/dwara'n to-o pa.",
+    "pron": "lah-mee-SAH-ahn PAH-rahd sah-KUHY/DWAH-rahn TAW-aw pah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look at the menu, please?",
+    "t": "Sarag ton nengnengen ko so minu?",
+    "pron": "sah-RAHG tawn nuhng-NUH-nguhn kaw saw mee-NOO?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look in the kitchen?",
+    "t": "Nayarin nanengneng so kusina?",
+    "pron": "nah-YAH-rihn nah-NUHNG-nuhng so koo-SEE-nah?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a house specialty?",
+    "t": "Walay ispicial yo ed abung?",
+    "pron": "wah-LIGH ihss-PEESS-yahll yaw uhd ah-BOONG",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a local specialty?",
+    "t": "Walay ispicial yo ed sayan pasen?",
+    "pron": "wah-LIGH ihss-PEESS-yahll yaw uhd SAH-yahn PAH-suhn",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I'm a vegetarian.",
+    "t": "Pising labat so kakanen ko.",
+    "pron": "pee-SEENG lah-BAHT saw kah-KAH-nuhn kaw",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat pork.",
+    "t": "Aga'k mamangan na baboy",
+    "pron": "ah-GAHCK mah-MAH-ngahn nah BAH-bawy",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat beef.",
+    "t": "Aga'k mamangan na baka.",
+    "pron": "ah-GAHCK mah-MAH-ngahn nah BAH-kah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can you make it \"lite\", please?",
+    "t": "Sarag mon gawaen na alemow.",
+    "pron": "sah-RAHG mawn gah-WAH-uhn nah ah-LUH-mow",
+    "note": "less oil/butter/lard",
+    "section": "Eating"
+   },
+   {
+    "en": "breakfast",
+    "t": "almusal",
+    "pron": "ahll-moo-SAHLL",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "lunch",
+    "t": "ugto",
+    "pron": "oog-TAW",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": "meryenda",
+    "pron": "mehr-YEHN-dah",
+    "note": "meal",
+    "section": "Eating"
+   },
+   {
+    "en": "supper",
+    "t": "pandem",
+    "pron": "PAHN-duhm",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want _____.",
+    "t": "Labay ko'y ___",
+    "pron": "lah-BIGH kawy ____",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want a dish containing _____.",
+    "t": "Labay ko'y luto'n nan-iyan na ____.",
+    "pron": "lah-BIGH kawy LOO-tawn nahn-ih-YAHN nah ____",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "chicken",
+    "t": "manok",
+    "pron": "mah-NAWCK",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beef",
+    "t": "baka",
+    "pron": "BAH-kah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "fish",
+    "t": "sira",
+    "pron": "see-RAH'",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "ham",
+    "t": "ham",
+    "pron": "hahm",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "sausage",
+    "t": "batutay",
+    "pron": "bah-TOO-tigh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "cheese",
+    "t": "kiso",
+    "pron": "KEE-saw",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "eggs",
+    "t": "itnol",
+    "pron": "iht-NAWLL",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salad",
+    "t": "salad",
+    "pron": "SAH-lahd",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) vegetables",
+    "t": "(tariwan) pising",
+    "pron": "tah-REE-wahn pee-SEENG",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) fruit",
+    "t": "(tariwan) bunga",
+    "pron": "tah-REE-wahn BOO-ngah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "bread",
+    "t": "tinapay",
+    "pron": "tee-NAH-pigh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "toast",
+    "t": "tosta",
+    "pron": "TAWSS-tah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "noodles",
+    "t": "nodels",
+    "pron": "NAW-dehlss",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "rice",
+    "t": "niluto",
+    "pron": "nee-LOO-taw",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beans",
+    "t": "bins",
+    "pron": "beenss",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a glass of _____?",
+    "t": "Nayari'n itdan yo ak pay baso na ____?",
+    "pron": "nah-YAH-rihn iht-DAHN yaw ahck pigh BAH-saw nah ____?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a cup of _____?",
+    "t": "Nayari'n itdan yo ak pay tasa na ____?",
+    "pron": "nah-YAH-rihn iht-DAHN yaw ahck pigh TAH-sah nah ____?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a bottle of _____?",
+    "t": "Nayari'n itdan yo ak pay botilya na ____?",
+    "pron": "nah-YAH-rihn iht-DAHN yaw ahck pigh baw-TEELL-yah nah ____?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "coffee",
+    "t": "kapi",
+    "pron": "kah-PEE",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": "tsaa",
+    "pron": "chah-AH",
+    "note": "drink",
+    "section": "Eating"
+   },
+   {
+    "en": "juice",
+    "t": "dyus",
+    "pron": "jooss",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "water",
+    "t": "danum",
+    "pron": "dah-NOOM",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beer",
+    "t": "bir",
+    "pron": "beer",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "red/white wine",
+    "t": "ambalanga/amputi'n alak",
+    "pron": "ahm-bah-lah-NGAH/ahm-poo-TEEN AH-lahck",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have some _____?",
+    "t": "Sarag ton itda mo ak pa na ____?",
+    "pron": "sah-RAHG tawn iht-DAH maw ahck pah na ____?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salt",
+    "t": "asin",
+    "pron": "ah-SEEN",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "black pepper",
+    "t": "paminta",
+    "pron": "pah-MEEN-tah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "butter",
+    "t": "margarina",
+    "pron": "mahr-gah-REE-nah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Excuse me, waiter?",
+    "t": "Magano pa waiter.",
+    "pron": "mah-GAH-naw pah WAY-tehr",
+    "note": "getting attention of server",
+    "section": "Eating"
+   },
+   {
+    "en": "I'm finished.",
+    "t": "Asumpal ak la.",
+    "pron": "ah-soom-PAHLL ahck lah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "It was delicious.",
+    "t": "Mananam sikato.",
+    "pron": "mah-NAH-nahm sih-kah-TAW",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Please clear the plates.",
+    "t": "Pisinop mo la iray plato.",
+    "pron": "pih-SEE-nawp maw lah ih-RIGH PLAH-taw",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "The check, please.",
+    "t": "Say chit pa.",
+    "pron": "sigh chiht pah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Do you serve alcohol?",
+    "t": "Mansisirbi kayoy alak?",
+    "pron": "mahn-see-SEER-bee kah-YAWY AH-lahck?",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Is there table service?",
+    "t": "Walay mansisirbi dya'd lamesaan?",
+    "pron": "wah-LIGH mahn-see-SEER-bee jahd lah-meh-SAH-ahn?",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A beer/two beers, please.",
+    "t": "Bir/dwara pan bir.",
+    "pron": "beer/DWAH-rah pahn beer",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A bottle, please.",
+    "t": "Sakey pan baso.",
+    "pron": "sah-KUHY pahn BAH-saw",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "_____ (hard liquor) and _____ (mixer), please.",
+    "t": "alak na atagey alkohol",
+    "pron": "AH-lahck nah ah-TAH-guhy AHLL-koo-hawll",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "whiskey",
+    "t": "wiski",
+    "pron": "WIHSS-kee",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "vodka",
+    "t": "vodka",
+    "pron": "VAWD-kah",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "rum",
+    "t": "rum",
+    "pron": "rahm",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "water",
+    "t": "danum",
+    "pron": "dah-NOOM",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "club soda",
+    "t": "sopdrink na klub",
+    "pron": "sawp-DRINGCK nah kloob",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "tonic water",
+    "t": "danum pampabiskeg",
+    "pron": "dah-NOOM pahm-pah-BIHSS-kuhg",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Coke",
+    "t": "sopdrink a coke",
+    "pron": "sawp-DRINGCK ah kohck",
+    "note": "soda",
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have any bar snacks?",
+    "t": "Walay naakan yo dya'd bar?",
+    "pron": "wah-LIGH nah-AH-kahn yaw jahd bahr?",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "One more, please.",
+    "t": "Sakey pa ni.",
+    "pron": "sah-KUHY pah nee",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Another round, please.",
+    "t": "Sakey nin telek.",
+    "pron": "sah-KUHY nihn TUH-luhck",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "When is closing time?",
+    "t": "Kapigan so panagkapot.",
+    "pron": "kah-PEE-gahn saw pah-nahg-kah-PAWT",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Cheers!",
+    "t": "Maninom tila!",
+    "pron": "mah-NEE-nawm tee-LAH!",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have this in my size?",
+    "t": "Walay kabaleg to iya onyad siak?",
+    "pron": "wah-LIGH kah-BAH-luhg taw EE-yah awn-YAHD shahck?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "How much is this?",
+    "t": "Sampiga iya?",
+    "pron": "sahm-PEE-gah ih-YAH?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "That's too expensive.",
+    "t": "Mablin maong",
+    "pron": "mahb-LEEN mah-AWNG",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Would you take _____?",
+    "t": "Alaen mo ____?",
+    "pron": "ah-LAH-uhn maw ____?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "expensive",
+    "t": "mabli",
+    "pron": "MAHB-lee",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "cheap",
+    "t": "mamura",
+    "pron": "mah-MOO-rah",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I can't afford it.",
+    "t": "Agko nasarag so bili",
+    "pron": "ahg-KAW nah-SAH-rahg saw bee-LEE",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I don't want it.",
+    "t": "Agko labay",
+    "pron": "ahg-KAW LAH-bigh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "You're cheating me.",
+    "t": "Sasaolen mo ak",
+    "pron": "sah-sah-AW-luhn maw ahck",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I'm not interested.",
+    "t": "Agak interisado",
+    "pron": "ah-GAHCK ihn-teh-ree-SAH-daw",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "Sigi, alaen ko",
+    "pron": "SEE-gee, ah-LAH-uhn kaw",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Can I have a bag?",
+    "t": "Itdan mo ak pay bag?",
+    "pron": "iht-DAHN maw ahck pigh bahg?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Do you ship (overseas)?",
+    "t": "Manpapawit kayo biek taew?",
+    "pron": "mahn-pah-PAH-weet kah-YAW byehck TAH-uhw?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I need...",
+    "t": "Nakaukolan koy...",
+    "pron": "nah-kah-oo-KAW-lahn kawy",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...toothpaste.",
+    "t": "...saboy ngipen",
+    "pron": "sah-BAWY NGEE-puhn",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a toothbrush.",
+    "t": "...togigi",
+    "pron": "taw-GEE-gee",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...tampons.",
+    "t": "...napkin",
+    "pron": "NAHP-kihn",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...soap.",
+    "t": "...sabon",
+    "pron": "sah-BAWN",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...shampoo.",
+    "t": "...siampo",
+    "pron": "SHAHM-paw",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...pain reliever.",
+    "t": "...tambal na otot",
+    "pron": "tahm-BAHLL nah awt-AWT",
+    "note": "e.g., aspirin or ibuprofen",
+    "section": "Shopping"
+   },
+   {
+    "en": "...cold medicine.",
+    "t": "...tambal na panateng",
+    "pron": "tahm-BAHLL nah pah-NAH-tuhng",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...stomach medicine.",
+    "t": "...tambal na eges",
+    "pron": "tahm-BAHLL nah UH-guhss",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a razor.",
+    "t": "...say labaha",
+    "pron": "sigh lah-BAH-hah",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an umbrella.",
+    "t": "...say payong",
+    "pron": "sigh PAH-yawng",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...sunblock lotion.",
+    "t": "...lotion para agew.",
+    "pron": "LOH-shuhn PAH-rah AH-guhw",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a postcard.",
+    "t": "...say postkard",
+    "pron": "sigh PAWST-kahrd",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...postage stamps.",
+    "t": "...silyo na sulat",
+    "pron": "sihll-YAW nah SOO-laht",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...batteries.",
+    "t": "...batirya",
+    "pron": "bah-TEER-yah",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...writing paper.",
+    "t": "...papel a pansulatan",
+    "pron": "pah-PEHLL ah pahn-soo-LAH-tahn",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a pen.",
+    "t": "...say bolpin",
+    "pron": "sigh BAWLL-peen",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language books.",
+    "t": "...libro na saray salitan Inglis.",
+    "pron": "lihb-RAW nah sah-RIGH sah-LEE-tahn eeng-LEESS",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language magazines.",
+    "t": "...magasin na salitan Inglis.",
+    "pron": "MAH-gah-seen nah sah-LEE-tahn EENG-leess",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-language newspaper.",
+    "t": "...diaryon salitan Inglis.",
+    "pron": "JAHR-yawn sah-LEE-tahn EENG-leess",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-Pangasinan dictionary.",
+    "t": "...say Inglis-Pangasinan diksyonaryo",
+    "pron": "sigh EENG-leess-pahng-gah-see-NAHN deeck-shaw-NAHR-yaw",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I want to rent a car.",
+    "t": "Labay koy manrenta na kotsi.",
+    "pron": "LAH-bigh kawy mahn-REHN-tah nah KAWT-see",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Can I get insurance?",
+    "t": "Nayari ak ta'n insurance?",
+    "pron": "nah-YAH-ree ahck tahn ihn-SHOO-rahnss?",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "no parking.",
+    "t": "sebel so manparada.",
+    "pron": "SUH-buhll saw mahn-pah-RAH-dah",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "gas (petrol) station.",
+    "t": "gasolinahan. (gah-soo-LEE-nah-hahn)",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "petrol.",
+    "t": "gasolina. (gah-soo-LEE-nah)",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "diesel.",
+    "t": "krudo. (KROO-daw)",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "I haven't done anything wrong.",
+    "t": "Angapoy ginawak ya aliwa.",
+    "pron": "ahng-gah-POY gee-NAH-wahck yah AH-lee-wah",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "It was a misunderstanding.",
+    "t": "Saman et aga impantalosan.",
+    "pron": "SAH-mahn eht AH-gah eem-pahn-tah-LAW-sahn",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Where are you taking me?",
+    "t": "Iner so pangawitan yo ed siak?",
+    "pron": "ee-NUHR saw pah-ngah-WEE-tahb yaw uhd shahck?",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Am I under arrest?",
+    "t": "Siak ta erelen yo?",
+    "pron": "shahck tah uh-RUH-luhn yaw?",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I am an American/Australian/British/Canadian citizen.",
+    "t": "Siak et American/Australian/British/Canadian ya citizen.",
+    "pron": "shahck uht ah-MEH-ree-kahn/owss-TRAYLL-yahn/BREE-tihsh/kah-NAYD-yahn SEE-tee-sehn",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to the American/Australian/British/Canadian embassy/consulate.",
+    "t": "Gabay koy mitongtong ed American/Australian/British/Canadian embassy/consulate.",
+    "pron": "gah-BIGH koi mee-TAWNG-tawng uhd ah-MEH-ree-kahn/owss-TRAYLL-yahn/BREE-tihsh/kah-NAYD-yahn EHM-bah-see/KAWN-soo-luht",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to a lawyer.",
+    "t": "Gabay koy mitongtong ed abogado.",
+    "pron": "gah-BIGH koi mee-TAWNG-tawng uhd ah-boo-GAH-daw",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Can I just pay a fine now?",
+    "t": "Sarag ko ta so manbayar na piyansa natan?",
+    "pron": "SAH-rahg kaw tah saw mahn-BAH-yahr nah pyahn-SAH NAH-tahn?",
+    "note": null,
+    "section": "Authority"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

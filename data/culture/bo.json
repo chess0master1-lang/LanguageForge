@@ -1,0 +1,1175 @@
+{
+ "id": "bo",
+ "name": "Tibetan",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "bo",
+ "countries": [
+  {
+   "name": "China",
+   "iso2": "CN",
+   "share": 0.2,
+   "cldrStatus": "official_regional",
+   "url": "https://en.wikivoyage.org/wiki/China",
+   "rev": 5446887,
+   "respect": [
+    "Names can be a complicated matter in China. Except for certain ethnic minorities, names always follow the East Asian naming order of family name followed by given name; this is usually done in English as well. Someone called 陈晓明 (Chén Xiǎomíng) therefore has the surname \"Chen\" and the given name \"Xiaoming\". Many Chinese acquire English names, which may have no relation to their Chinese name (and are sometimes quite unusual words or non-words). When using their English name, they will likely switch their name to Western name order (given name followed by family name).",
+    "It's usually okay to address adult friends and children by given names, although using their full name is also common. In formal situations, the default is to address people using their family names with a title, or their full names with a title if necessary to disambiguate. Occupational titles are even used outside the workplace, so a teacher may be called \"Teacher Zhang\" (张老师 Zhāng Lǎoshī) even outside the classroom, and a manager or business owner may be called \"Boss Huang\" (黄老板 Huáng Lǎobǎn). Generic titles of varying commonness include Xiānshēng (先生, \"Mr.\" or \"Sir\"), Tàitai (太太, \"Madam\" or \"Mrs.\"), and Nǚshì (女士, \"Ms.\"). The informal prefixes Lǎo- (老, \"Old\" or \"Elder\") and Xiǎo- (小, \"Young\" or \"Little\") are also commonly used, but you should avoid calling someone these unless you know the person well.",
+    "The title \"comrade\" (同志) is rarely used nowadays.",
+    "Buddhist monks and nuns are customarily assessed as Shīfu (师父), while Taoist priests are customarily addressed as Dàozhǎng (道长).",
+    "While the title Xiǎojiě (小姐) is commonly used in Taiwan, Malaysia and Singapore as an equivalent for the English \"Miss\", it is a euphemism for \"prostitute\" in mainland China and hence should be avoided.",
+    "Names for familial relationships (e.g. big sister, uncle) are frequently used for acquaintances and even strangers based on their age relative to you. It will usually be clear from context, but generally when someone refers to another person as \"Brother Zhang\" or \"Aunt Zhang\", even in English, they probably don't mean a family member.",
+    "Ethnic minorities often have their own naming conventions and modes of address, which can sometimes be very different from those of the Han majority. The foolproof method is therefore to ask how somebody would like to be addressed.",
+    "Foreigners are still a rare breed in most parts of China, which means that how you interact with people there may well shape their impression of your country or even of foreigners in general. Follow the law, be polite, and try to leave a good impression as it affects the general reputation of foreigners in China.",
+    "Unlike Japan and South Korea where bowing is extremely common, in China the practice did not survive into the modern era, and is now only used in certain formal occasions such as marriage ceremonies, funerals, religious rituals, and by students greeting teachers in school. Give a soft handshake when greeting someone, which can be accompanied by a slight bow.",
+    "Buddhist monks and nuns should be greeted by placing your palms together at chest level with your thumb and fingers pointing upwards (similar to the Thai wai), and bowing your head slightly while saying Ēmìtuófó (阿弥陀佛).",
+    "Personal space more or less does not exist in China. Elevators and buses can get very crowded. It's common and acceptable for someone to come in close contact with you or to bump into you and say nothing. Don't get mad, as they'll be surprised and most likely won't even understand why you're offended.",
+    "Important items such as business cards or important papers are given and received with both hands.",
+    "Business cards in particular are treated very respectfully and formally. How you treat someone's business card is seen as representing how you will treat the person. When accepting a business card, use both hands to pick it up by the corners, give a slight bow of your head, and take the time to read the card and confirm how to pronounce the person's name. It's disrespectful to write on a card, fold it, or place it in your back pocket (where you'll sit on it!); a nice case to keep cards pristine is preferable to a pocket.",
+    "Smoking is increasingly less common amongst younger Chinese, but is still highly prevalent, especially among men. \"No smoking\" signs are routinely ignored in some places, and it's not unusual for someone to smoke in an elevator or even in the hospital. Some cities now forbid smoking in most restaurants, but enforcement varies. Beijing has one of the nation's strictest smoking laws: you are not allowed to smoke anywhere with a roof; again, enforcement is patchy. Western restaurants seem to be the only ones who consistently enforce the ban. Masks would be a good idea for long distance bus trips.",
+    "If you smoke, it's always considered polite to offer a cigarette to those you meet. This rule applies almost exclusively to men, but under certain circumstances, such as a club, it's okay to offer cigarettes to women.",
+    "In homes and some other buildings, slippers or sandals are worn indoors. If your hosts are wearing slippers at home, and especially if there is carpet on the floor, remove your shoes and ask for a pair of slippers before you enter, even if your host says you don't have to.",
+    "Saving face is an important concept in Chinese culture, and this concept extends beyond the individual to one's family (including extended family), and even the country. Pointing out mistakes directly may cause embarrassment. If you have to, call the person to one side and tell them in private.",
+    "Humility is highly valued in traditional Chinese culture, and bragging about your achievements is in general not well received. It is also customary to politely turn down any compliments you receive from others; do not say \"thank you\" to a compliment as that will come across as arrogant.",
+    "Chinese people sometimes criticize their own country, but you are highly advised not to do it yourself, as the same things being said by a foreigner tend not to be received so well.",
+    "The elderly are traditionally treated with special respect in Chinese society. When riding in public transport, you are expected to give up your seat for elderly passengers; failure to do so would invite scorn from your fellow passengers, and could result in you being publicly shamed on social media.",
+    "Swastikas have been used in Buddhist temples since the 5th century to represent Dharma, universal harmony, and the balance of opposites. Like the case for other Asian countries, it does not represent Nazism.",
+    "When visiting temples, do not point at the statues of deities with your index finger, as this is very rude. Use your thumb or an up-facing open palm instead. Do not step on the doorstep when entering the temple; always be sure to step over it. At temples that have three doors, always enter using the right door and exit using the left door (facing inward).",
+    "Outside of a business context, casual clothes are acceptable at most places, including expensive restaurants. Temples generally expect visitors to be dressed modestly. Sleeveless or low-cut tops are uncommon and may stand out. At the beach or the pool, conservative swimsuits are much more common than bikinis. However, women can generally dress more freely in China than in Japan or South Korea.",
+    "In rural areas, it is normal for shrines and tombstones erected for the deceased to be near the roadside. Do not take pictures of graveyards or tombstones. Doing so will provoke significant hostility if you are caught as it is believed to bring misfortune to a community, and can result in your immediate expulsion from the area.",
+    "When visiting someone's home, a small gift is always welcome. Wine, fruit, or some trinket from your native country are common. When receiving a gift, it is generally rude to open it in front of the person who gave it to you unless (s)he specifically tells you to do so. Wait until the person has left and open it in private.",
+    "Some items are not given as gifts because of cultural associations. Some things to watch out for: black and white are important colors in funerals, scissors or knives may insinuate you want to cut off your relationship with someone, and many people see mirrors as bad luck. Other taboos are based on homophones: the word \"four\" (四 sì) sounds like \"death\" (死 sǐ), \"pear\" (梨 lí) and \"umbrella\" (伞 sǎn) sound like \"separation\" (离 lí, 散sàn), and \"giving a clock\" (送钟 sòng zhōng) is a homophone for \"attending a funeral\" (送终 sòng zhōng). These gift taboos and others vary by region and generation, so it's a good idea to consult a local for advice, or at least search the Internet for lists of taboo gifts before you purchase one.",
+    "Monetary gifts should always be placed in a red envelope (红包 hóngbāo), and never be given on their own.",
+    "Eating is very important in Chinese culture, and dining out is a widespread way to honor guests and deepen relationships. Seating at a formal dinner follows a specific order, with the host or most senior person at the center. Don't pick up your chopsticks until the most senior person at the table has done so. Table manner varies from different places among different people in different scenarios. Sometimes you can see Chinese spit on a restaurant floor, pick their tooth in front of you, and yell whilst dining, but it's not always welcome. Follow what other people do.",
+    "Hosts tend to order more food than you can eat because it's considered shameful if they can't stuff their guests. Although it varies regionally, finishing your plate generally means you're still hungry and may prompt your hosts to order more food, but leaving too much can imply you didn't like a dish; leaving an appropriate amount of food on your plate is a bit of a balancing act.",
+    "When offered a drink, you're expected to take it or your friends will keep pushing you. Excuses such as \"I'm on medication\" are better than \"I don't feel like drinking\". Toasts are common, and it's generally considered rude to turn down a toast (although you can take small sips with each toast).",
+    "China has a strong drinking culture, especially in business, and turning down alcohol can sometimes cause offense. However, foreigners may be given some slack on this. If the hard baijiu is too much for you, consider opting for a beer instead.",
+    "While splitting the bill is beginning to be accepted by young people, treating is still the norm, especially when the parties are in obviously different social classes. Men are expected to treat women, elders to juniors, rich to poor, hosts to guests, working class to non-income class (students). Friends of the same class will usually prefer to take turns treating rather than split the bill.",
+    "It is common to see Chinese competing intensely to pay the bill. You are expected to fight back and say \"It's my turn, you treat me next time.\" That being said, Chinese tend to be very tolerant towards foreigners. If you feel like going Dutch, try it. They tend to believe that \"all foreigners prefer to go Dutch\".",
+    "For your safety, it's best if you avoid getting involved in any political activity, and avoid discussing politics with Chinese people. Most Chinese are passive about their country's politics and reluctant to talk about it, and in most cases, will change the topic of discussion.",
+    "Most Chinese are ashamed that their country was forced into unequal treaties with Japan and the Western powers over the past two centuries, and are proud of the progress made by their government in the 21st century in restoring China's status as a great power. Many Chinese are also aware of alternative Western views, but you should tread lightly if you choose to discuss these.",
+    "Supporting the independence movements of Tibet, Xinjiang, Taiwan or Hong Kong is illegal, so you should avoid discussing them. Most Chinese people support their government's position on these issues, and trying to advocate for these movements is going to do nothing more than getting you into the bad books of your hosts.",
+    "Do not suggest that Hong Kong and Taiwan are not part of China. Be sure to use the term \"mainland\" (大陆 dàlù) or \"mainland China\" (中国大陆 zhōngguó dàlù) instead of just \"China\" (中国 zhōngguó) if you are looking to exclude Hong Kong, Macau and Taiwan. It is also a common practice in China to refer to Taiwan as \"Taiwan Province\" (台湾省), and Hong Kong and Macau as \"Hong Kong, China\" (中国香港) and \"Macau, China\" (中国澳门).",
+    "Allegations of Uyghur genocide and slavery are sensitive issues that are best not discussed with locals. These are regarded by most Chinese as false allegations that were made up by Western governments for geopolitical reasons.",
+    "Avoid discussing any of the territorial disputes China is involved in, as many Chinese have strong feelings about these issues. If you are drawn into any such discussions, it is best to stay neutral.",
+    "Japan and its role in World War II and other wars with China is a sensitive and emotive issue that is best avoided. Do not display the Rising Sun Flag as that is strongly associated with Japanese imperialism, and is the equivalent of what the Nazi flag symbolizes in the West. To a lesser extent, historical and cultural disputes with both Koreas are also sensitive.",
+    "Avoid displaying Japanese cultural symbols like clothing in places where the Japanese military committed war crimes, particularly Nanjing, and in times of strained Sino-Japanese relations.",
+    "Thanks to China's recent development, the Chinese government enjoys strong support among its people despite its authoritarian nature. Common Western views that \"they have all been brainwashed\" or \"they are just too afraid to speak up\" oversimplify things. Do not bring up the Social Credit System as portrayed in Western media, as this may lead locals to think that you are naive.",
+    "On the other hand, there are always dissidents ranging from anti-revisionist communists (who see reform and opening up policies as capitalist backsliding) to pro-democracy activists who oppose the Communist Party, but they generally remain low-profile unless there is a major incident that puts them in the spotlight.",
+    "Many Chinese have a strong sense of ethnic nationalism. Tread particularly carefully if you are of Chinese ethnicity, even if you were born and raised overseas, as you may still be expected to align your political views with that of the Chinese government, and doing otherwise could result in you being labelled a \"race traitor\".",
+    "The relationships among China's ethnic minorities, and between minorities and the central government, vary widely between different minority groups, and often within those specific minorities. As a tourist, you are generally advised not to discuss these with the locals. Keep in mind that being proud of their minority language and culture does not in and of itself imply wanting independence from China. To a similar extent, this is also true for the Cantonese language and culture in Guangdong.",
+    "Owing to China's censorship, even private discussions frequently resort to highly oblique, ambiguous, and abbreviated terminology, even after censorship on that particular topic loosens.",
+    "Chinese people are sometimes puzzled when foreign visitors complain that Chinese people are rude. Many of them feel that really it's foreigners who tend to be rude. What's actually going on is that China has a different set of customs and values from common Western cultures — some Chinese behavior can be jarring to foreigners, and vice versa. People in China are friendly without being polite (unlike countries like the UK, where people can be polite without being friendly). Generally speaking, younger well-educated Chinese, particularly those from the major cities, are more likely to behave in a way that conforms more closely to Western cultural norms.",
+    "Chinese often ignore rules they don't feel like following, including laws. Among many other things, this includes dangerous and negligent driving (see Driving in China) such as driving on the wrong side of the street, excessive speeding, not using headlights at night, not using turn signals, and jaywalking.",
+    "Spitting is common everywhere, including in shops, supermarkets, restaurants, on buses and even in hospitals. Traditional Chinese medicine believes it is unhealthy to swallow phlegm. Although the government has made great efforts to reduce this habit in light of the SARS epidemic as well as the Olympics, it still persists to varying degrees.",
+    "Many Chinese do not cover their mouths when they sneeze. Picking one's nose in public is common.",
+    "As many parts of China are ethnically rather homogeneous, people who are visibly foreign will often elicit calls of \"hello\" or \"wàiguórén\" (外国人 \"foreigner\"); you may also hear lǎowài (老外), a colloquial equivalent. These calls are ubiquitous outside of the big cities (and are not uncommon even there); these calls will come from just about anyone, of any age, and are even more likely from children and can occur many times in any given day.",
+    "Similarly, it's rather common that someone may come up and stare at you as if they're watching the TV. The staring usually originates out of sheer curiosity, almost never out of hostility.",
+    "Many Chinese have loud conversations in public, and it may be one of the first things you notice upon arrival. China is rooted in a community-based culture, and noise means life; loud speech usually doesn't mean the speaker is angry or engaged in an argument (although obviously it can). You may want to bring earplugs for long bus or train rides.",
+    "A fairly recent phenomenon particular to China is air rage: groups of passengers being verbally and physically aggressive towards airline staff whenever there is a delay (which is often). This is generally done in order to leverage better compensation from the airline. A similar phenomenon also occur at hospitals, thus the reason why major hospitals also have security checks.",
+    "The concept of waiting in line has not fully been adopted in China. You'll have to learn to be more assertive to get what you want, and even push and shove as others do. If you're trying to catch a taxi, expect other people to move further down the road to catch one before you.",
+    "Be careful when standing behind people on an escalator, since many people have a look-see as soon as they get off — even when the escalator behind them is fully packed. Department stores have staff to try to prevent this behavior.",
+    "People love to use elevators whenever possible, especially in large family groups. Be extra patient if you want to go around a shopping mall with a baby buggy or luggage."
+   ],
+   "talk": [
+    "The official language of China is Standard Mandarin, known in Chinese as Pǔtōnghuà (普通话, \"common speech\"), which is based on the Beijing dialect; Chinese in general is known as Zhōngwén (中文). Standard Mandarin is the main language for government and media, as well as the national lingua franca. While the official language is standardized, local pronunciation of Mandarin does vary by region. Unless otherwise noted, all terms, spellings and pronunciations in this guide are in Standard Mandarin. While national media is broadcast in Mandarin, each area often has its own local media that broadcasts in the local language.",
+    "Chinese is written using Chinese characters (汉字, hànzì, lit. \"Han characters\"). Unlike an alphabet that represents individual sounds without any inherent meaning, each Chinese character represents a meaningful syllable: a specific word or part of a word. Although they look impenetrable at first, there is some method to the madness: most characters are composed from base components combined with other characters (often giving clues to both pronunciation and general meaning). The same characters are used in Japan and Korea with usually similar meanings, albeit different pronunciations. However, since the 1950s mainland China has used simplified characters, such as 龟 instead of 龜, in an attempt to eradicate illiteracy. Hong Kong, Macau, Taiwan, and many overseas Chinese still use the traditional characters, which are also sometimes used on the mainland as an aesthetic choice. As a result, a word like \"bank\" will be written 銀行 as often as 银行. The simplification was fairly systematic, and you may deduce at least some of the simplifications on your own just from seeing them frequently. Cursive forms of Chinese characters, often used for effect in logos, range from \"looks familiar if you squint\" to \"impenetrable scribbles\".",
+    "The standard way of romanizing Mandarin is pinyin (汉语拼音 hànyǔ pīnyīn). It's a fairly logical system, although it has a few idiosyncrasies, including using some letters in ways that are different from English (such as q which is similar to English \"ch\" and x which is like English \"sh\"). Mandarin is also tonal, meaning each syllable has to be pronounced with the correct tone — high, rising, falling-rising, falling, or neutral — to be understood; tones are marked in pinyin using diacritics that graphically mimic the tones patterns (as in mā, má, mǎ, mà, and ma). With just a few hours of practice, you can learn to pronounce Mandarin words accurately using pinyin. However, as Chinese has many homophones, pinyin is useful for pronunciation but not practical for communicating meaning; for something like a street address, you need to use Chinese characters.",
+    "Although Chinese is written nearly the same across the country, spoken Chinese has a huge array of dialects, of which Standard Mandarin is just one. Verbally, Chinese dialects are as different from each other as English and Dutch, or French and Italian — related, but not mutually intelligible. Two people who speak different Chinese dialects read and write the same, but they would pronounce the written text differently, and can't carry on a conversation with each other. However, thanks to heavy emphasis in the education system, most people can comfortably carry on a conversation in Standard Mandarin, though sometimes with a strong accent. In some areas, younger people are more likely to speak Mandarin than dialects, due to previous education policies that prohibited the use of dialects in school.",
+    "A variety of (mainly northern) dialects closely related to the standard are classified as Mandarin and account for the majority of China's population. Other large groups of dialects include Wu (spoken in Shanghai, Zhejiang and southern Jiangsu) and Yue (Guangdong), which includes Cantonese (spoken in much of Guangdong, Hong Kong and Macau). The Min (Fujian) group includes Minnan (Hokkien, spoken in South Fujian and in Taiwan), Fuzhou dialect (Foochow or Hokchiu, spoken around Fuzhou), Teochew (Chiuchow, spoken in Chaoshan) and Hainanese (spoken in the island province Hainan). Hakka is spoken in several parts of southern China but is more related to northern dialects. Like Mandarin, these are all tonal languages.",
+    "Most Chinese are bilingual or even trilingual, speaking Mandarin as well as regional or local dialects. Some who are older or less educated may speak only the local dialect. While you can easily get by in most of China speaking Mandarin, learning a bit of the local dialect is always appreciated, and may get you preferential treatment in shops and restaurants.",
+    "Besides dialects of Chinese, various regions also have ethnic minority languages. The west has Turkic languages such as Uyghur, Kyrgyz, and Kazakh as well as other languages such as Tibetan; the north and northeast has Manchu, Mongolian, and Korean; the south has many other ethnic minorities who speak their own languages. However, except for some older folks, Mandarin is generally usable in these regions and many people are bilingual. In areas with large ethnic minority populations, the relevant ethnic minority language is sometimes co-official with Mandarin, and you may see bilingual road signs.",
+    "Chinese Sign Language (CSL or ZGS, 中国手语 Zhōngguó Shǒuyǔ) is the dominant sign language. There is an official version of CSL standardized by the government. There are also two regional dialects, Southern (from Shanghai) and Northern (from Beijing), used by the deaf community in daily communication; these and official CSL are largely mutually intelligible. CSL is not mutually intelligible with Hong Kong, Taiwanese, or Malaysian Sign Languages, nor with any others. Tibetan Sign Language (藏语手语 Zàng yǔ shǒuyǔ) is an independent sign language used in Tibet, not mutually intelligible with any others; it too is standardized by the government based on existing regional sign languages.",
+    "Chinese students study English from primary school to high school, and are required to pass an English test in order to graduate from university. However, the focus is mainly on formal grammar and writing, with less emphasis on reading, and even less on speaking or listening. While a few simple greetings are widely understood, it is generally rare to find locals who are conversant in English.",
+    "Staff at airports, hotels, and popular tourist attractions can sometimes speak basic to conversational English. As China's tourism industry primarily caters to the domestic market, outside major cities with large expatriate communities like Beijing, Shanghai and Shenzhen, even staff at hotels and tourist attractions may not be conversant in English.",
+    "The lengthy border lockdown and a decline in the number of Western expats has resulted in a general decline in English proficiency after the COVID pandemic. Some Chinese may use translation apps to bridge the language barrier, and you are also advised to do the same (while ensuring that the app is not blocked in China).",
+    "When using English, simplify and speak slowly. Chinese grammar is much simpler than English, as verbs, pronouns, and other words essentially don't inflect at all. Although it sounds abrupt in English, simple declarative sentences like \"Give me two beers\" are quite similar to Chinese, and thus more readily understood than roundabout constructions like \"Could we have a pair of beers please?\".",
+    "While English signage or menus are increasingly widespread in China, especially at or near tourist attractions, they are often written in incorrect English. Such signage can be difficult to read, but as \"Chinglish\" follows certain rules, it can usually be deciphered. Oftentimes, translations are simply a word-by-word equivalent of a Chinese expression which, like a word puzzle, can sometimes be pieced together with some thought, but in other cases may be utterly baffling.",
+    "Many cities have an English Corner, an informal gathering for practicing oral English, which can be a good way to meet locals. They're often held at schools and colleges on Friday afternoons, and on Sundays in public parks, English schools, and bookstores, and universities. Topics often include cultural activities like holidays and festivals from English speaking countries, such as Halloween, Thanksgiving, and Christmas. However, these have been progressively disappearing over the past decade due to the prolific rise of language exchange over the internet in China, and have all but disappeared in smaller cities.",
+    "Although not as widespread as English, some other foreign languages are of use in China. Korean is spoken as a native language by the ethnic Korean minority in the north east of the country, while Mongolian is the native language of the ethnic Mongol community in Inner Mongolia. Japanese is spoken by some professionals in international businesses. German is a popular language for engineering professionals. Russian is often spoken by residents of the towns on the Russian border. Arabic is commonly studied by Muslim religious leaders."
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Tibetan phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Tibetan_phrasebook",
+  "rev": 5340395,
+  "pronunciation": [
+   "The Tibetan script is an Indic script related to those of many South and Southeast Asian languages. Like other Indic scripts, it is an abugida, meaning that each letter represents a consonant, and vowels are indicated by modifications to the consonant letter.",
+   "Although different Tibetan dialects can have low mutual intelligibility, all Tibetan dialects share the same written standard.",
+   "\"Lhasa dialect\" is taught to foreigners as a standard. However, there is neither an easy nor a widely agreed standard on how to indicate the phonetics of speaking Tibetan using the Latin alphabet. So be prepared for confusion and fun as you try to pronounce these phrases and hear many different pronunciations from the locals.",
+   "ཨ: Like \"a\" in \"alone\"; like \"a\" in \"cat\" (a).",
+   "ཷ: Like \"aw\" in \"paw\" (å).",
+   "ེ: Like \"e\" in \"bet\" (e).",
+   "ི: Like \"i\" in \"in\" (i).",
+   "ཱི: Like \"ee\" in \"seen\" (í).",
+   "ོ: Like \"o\" in \"so\" (ó).",
+   "ྲྀ: Like \"e\" in \"father\" (ö).",
+   "ཱུ: Like \"ue\" in \"glue\" (ú).",
+   "ུ: Like \"oo\" in \"soon\" (ū).",
+   "ུ: Like \"ee\" in \"seen\" but with rounded lips (ü).",
+   "ེ: Like \"ay\" in \"day\" (ą).",
+   "ཀ: Like \"k\" in \"skill\" (k).",
+   "ག: Like \"g\" in \"garden\" (g).",
+   "ང: Like \"ng\" in \"sing\" (ng).",
+   "ཅ: Like \"ch\" in \"charge\" (ç).",
+   "ཇ: Like \"j\" in \"jar\" (xh).",
+   "ཉ: Like \"ny\" in \"canyon\" (nj).",
+   "ཏ: Like \"t\" in \"stop\" (t).",
+   "ད: Like \"d\" in \"drop\" (d).",
+   "ན: Like \"n\" in \"never\" (n).",
+   "པ: Like \"p\" in \"spot\" (p).",
+   "བ: Like \"b\" in \"beat\" (b).",
+   "མ: Like \"m\" in \"mighty\" (m).",
+   "ཙ: Like \"ts\" in \"weights\" (c).",
+   "ཛ: Like \"ds\" in \"adds\" (x).",
+   "ཡ: Like \"y\" in \"you\" (j).",
+   "ཟ: Like \"z\" in \"zoo\" (z).",
+   "ཞ: Like \"s\" in \"treasure\" (zh).",
+   "ར: Must be trilled - just like Italian \"r\" (r).",
+   "ས: Like \"sa\" in \"sand\" (s).",
+   "ཤ: Like \"sh\" in \"shut\" (sh).",
+   "ལ: Like \"l\" in \"lonely\" (l).",
+   "ཁ: Like \"k\" in \"kill\" (kh).",
+   "ཆ: Like \"ch h\" in \"punch hard\" (çh).",
+   "ཐ: Like \"t\" in \"time\" (th).",
+   "ཕ: Like \"p\" in \"pit\" (ph).",
+   "ཚ: Like \"ts h\" in \"fights hard\" (ţh)."
+  ],
+  "register": [],
+  "phrases": [
+   {
+    "en": "OPEN",
+    "t": "ཁ་ཕྱེ། kha chad",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "CLOSED/SHUT",
+    "t": "ཁ་རྒྱག་པ། kha gyabpa",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "ENTRANCE",
+    "t": "འཇུག་སྒོ། jug go",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "EXIT",
+    "t": "ཐོན་སྒོ། thön go",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "PUSH",
+    "t": "བིགྱར་གྱབ། Bigyar gyab",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "PULL",
+    "t": "ཐན། Than",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "TOILET",
+    "t": "གསང་སྤྱོད། sang chö",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "MEN",
+    "t": "བུ། bu",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "WOMEN",
+    "t": "བུ་མོ། བོུ། bu mo",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "FORBIDDEN",
+    "t": "བྱེད་མ་ཆོག je ma chog",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "SHRINE THIS WAY",
+    "t": "མཆོད་མཇལ་ཡོད། chö jel yö",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "(བཀྲ་ཤིས་བདེ་ལེགས།) Tashi delek.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "De-po ()",
+    "pron": null,
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "Khye-rang ku-zug de-po yin-pe ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Fine, thank you.",
+    "t": "De-po yin. Thug je che.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "Khye-rang gi tshen-la ga-re zhu-gi yod? Khye rang gi ming ga re yin",
+    "pron": "polite / informal",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "My name is ______.",
+    "t": "Ngai ming ___ yin.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Nice to meet you.",
+    "t": "Khye-rang jel-ney ga-po joong ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please.",
+    "t": "Thuk-je zig ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you.",
+    "t": "Thuk-je-che (ཐུགས་རྗེ་ཆེ།)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "You're welcome.",
+    "t": "()Yin dang yin",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes.",
+    "t": "Re (རེད།)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No.",
+    "t": "Ma re (མ་རེད།)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me",
+    "t": "gong-pa-ma-tsom / gong-ta",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I'm sorry.",
+    "t": "Gong dag",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "Chagpo nang, as in take care. Kha lay shug (said to other person if they are staying). kha lay pheb (said to other person if they are going)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I can't speak Tibetan [well]",
+    "t": "nga pö-kay [yag-po] kyab gi mey",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak English?",
+    "t": "khye-rang in-ji-kay she gi yö pey?",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Is there someone here who speaks English?",
+    "t": "dhir inji-kay shenyan yö pey.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Help!",
+    "t": "Rog pa je",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Look out!",
+    "t": "Phar toe",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning.",
+    "t": "ngadro deleg",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good evening.",
+    "t": "gondro deleg",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night.",
+    "t": "Sim shag nang",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand.",
+    "t": "Ngai she gyi med. Ha kho gi mey.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where is the toilet?",
+    "t": "Sang chod gawa yö rey.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "༡",
+    "t": "chig",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "༢",
+    "t": "nyi",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "༣",
+    "t": "sum",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "༤",
+    "t": "zhi",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "༥",
+    "t": "nga",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "༦",
+    "t": "drug",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "༧",
+    "t": "dun",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "༨",
+    "t": "gyey",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "༩",
+    "t": "gu",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "༡༠",
+    "t": "chu",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "༡༡",
+    "t": "chu chig",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "༡༢",
+    "t": "chu nyi",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "༡༣",
+    "t": "chu sum",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "༡༤",
+    "t": "chu zhi",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "༡༥",
+    "t": "chob nga",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "༡༦",
+    "t": "chu drug",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "༡༧",
+    "t": "chu dun",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "༡༨",
+    "t": "chu gyey",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "༡༩",
+    "t": "chu gu",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "༢༠",
+    "t": "nyi shu",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "༢༡",
+    "t": "nyi shu tsa chig",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "༢༢",
+    "t": "nyi shu tsa nyi",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "༢༣",
+    "t": "nyi shu tsa sum",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "༣༠",
+    "t": "sum chu",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "༤༠",
+    "t": "zhib chu",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "༥༠",
+    "t": "ngab chu",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "༦༠",
+    "t": "drug chu",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "༧༠",
+    "t": "dun chu",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "༨༠",
+    "t": "gyey chu",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "༩༠",
+    "t": "gub chu",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "༡༠༠",
+    "t": "gya",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1000",
+    "t": "chig tong",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "Now",
+    "t": "da ta",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "After",
+    "t": "Jē la",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "Before",
+    "t": "göng ma",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "Morning",
+    "t": "shok-pa",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "Moon",
+    "t": "nyin-gung",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "Evening",
+    "t": "gong-dag",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "Night",
+    "t": "tsen mo",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "Midnight",
+    "t": "tshen gung",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "1AM",
+    "t": "tshen la tchhu tshö chig pa",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "2AM",
+    "t": "tshen la tchhu tshö nyi pa",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "1PM",
+    "t": "tchhu tshö chig pa",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "2PM",
+    "t": "tchhu tshö nyi pa",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "Minute",
+    "t": "kar ma",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "Hour",
+    "t": "tchhu tshö",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "Day",
+    "t": "nyi ma",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "Week",
+    "t": "za khor",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "Month",
+    "t": "da wa",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "Year",
+    "t": "lo",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "today",
+    "t": "དེ་རིང་",
+    "pron": "de ring",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "yesterday",
+    "t": "ཁ་སང་",
+    "pron": "kha sang",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "tomorrow",
+    "t": "སང་ཉིན་",
+    "pron": "sang nyin",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "last week",
+    "t": "གཟའ་འཁོར་སྔོན་མ་",
+    "pron": "za khor ngön ma",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "next week",
+    "t": "གཟའ་འཁོར་རྗེས་མ་",
+    "pron": "za khor jey ma",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Sunday",
+    "t": "གཟའ་ཉི་མ་",
+    "pron": "za nyi ma",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Monday",
+    "t": "གཟའ་ཟླ་བ་",
+    "pron": "za da wa",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Tuesday",
+    "t": "གཟའ་མིག་དམར་",
+    "pron": "za mi mar",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Wednesday",
+    "t": "གཟའ་ཧླག་པ་",
+    "pron": "za hlag pa",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Thursday",
+    "t": "གཟའ་ཕུར་བུ་",
+    "pron": "za phur pu",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Friday",
+    "t": "གཟའ་པ་སངས་",
+    "pron": "za pa sang",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Saturday",
+    "t": "གཟའ་སྤེན་པ་",
+    "pron": "za pen pa",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "January",
+    "t": "chhi da dang po",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "February",
+    "t": "chhi da nyi pa",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "March",
+    "t": "chhi da sum pa",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "April",
+    "t": "chhi da zhi pa",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "May",
+    "t": "chhi da nga pa",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "June",
+    "t": "chhi da drug pa",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "July",
+    "t": "chhi da dun pa",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "August",
+    "t": "chhi da gyey pa",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "September",
+    "t": "chhi da gu pa",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "October",
+    "t": "chhi da chu pa",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "November",
+    "t": "chhi da chu chig pa",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "December",
+    "t": "chhi da chu nyi pa",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "Color",
+    "t": "ཚོན་མདོག་ tseun dok",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Blue",
+    "t": "སྔོན་པོ་ ngeun po",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Yellow",
+    "t": "སེར་པོ་ ser po",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Green",
+    "t": "ལྗང་ཁུ་ jang koo",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Red",
+    "t": "དམར་པོ་ mar po",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Brown",
+    "t": "སྨུག་པོ་ mook po",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Black",
+    "t": "ནག་པོ་ nak po",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Orange",
+    "t": "ལི་ཝང་ li wang",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "White",
+    "t": "དཀར་པོ་ kar po",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Street",
+    "t": "Lam kha",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Right",
+    "t": "Ye-la",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Left",
+    "t": "Yon-la",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Straight",
+    "t": "kha thug",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "North",
+    "t": "Jang chog la",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "South",
+    "t": "lho chog la",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "East",
+    "t": "shar chhog la",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "West",
+    "t": "nub chhog la",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Fruits",
+    "t": "sching tog",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Vegetables",
+    "t": "tsel",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Apple",
+    "t": "ku shu",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Breakfast",
+    "t": "zhog dzha",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Lunch",
+    "t": "nyi gung kha lag",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Supper",
+    "t": "gpong dro kha lag",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Chicken",
+    "t": "dzha scha",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Beef",
+    "t": "Kang scha",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Meat",
+    "t": "tshag scha",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Fish",
+    "t": "nya scha",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Cheese",
+    "t": "chur wa",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Egg",
+    "t": "go nga",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Salad",
+    "t": "drang tsel",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Bread",
+    "t": "ba lap",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Rice",
+    "t": "dre",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Noodles",
+    "t": "thuk pa",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Bon appetit!",
+    "t": "ཞལ་ལག་མཉེས་པོ་ནང་གོ། shelak nye po nang ko",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "delicious",
+    "t": "ཞིམ་པོ་ སྤྼོ་པོ་(H) shimpo t(r)opo (H)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "meal",
+    "t": "གསོལ་ཚིགས་ sol tsi'",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "meal, food",
+    "t": "ཁ་ལག (NH) ཞལ་ལག (H) kalak, shelak",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

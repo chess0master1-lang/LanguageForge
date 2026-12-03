@@ -1,0 +1,4768 @@
+{
+ "id": "ja",
+ "name": "Japanese",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "ja",
+ "countries": [
+  {
+   "name": "Japan",
+   "iso2": "JP",
+   "share": 95,
+   "cldrStatus": "official",
+   "url": "https://en.wikivoyage.org/wiki/Japan",
+   "rev": 5446472,
+   "respect": [
+    "Names are a complicated matter in Japan. Most Japanese follow the Western naming order when writing or saying their names in English. However, when names are written or spoken in Japanese, they always follow the East Asian naming order of family name followed by given name. Therefore someone called Taro Yamada in English would be called Yamada Tarō in Japanese. The names of historical figures from before the Meiji restoration follow East Asian naming conventions even when written in English.",
+    "Using someone's given name when speaking to or about them is considered very personal, and is only done when addressing children of elementary school age or younger, and very close friends. At all other times, the default is to use family names plus -san (さん), a suffix approximately like \"Mr.\" or \"Ms.\" Most Japanese know that Westerners usually go by their given names, so they may call you \"John\" or \"Mary\" with no suffix, but unless they tell you otherwise, you should still call them \"Family name-san\" to be polite. (However, don't introduce yourself as \"John-san\". The point is to honor others, not yourself.)",
+    "San is the default suffix, but you may encounter a few others:",
+    "-sama (様) — People above you, from bosses up to deities, as well as customers",
+    "-kun (君) — Young boys, good male friends and male subordinates",
+    "-chan (ちゃん) — Young children and close (usually female) friends",
+    "To avoid being overly familiar or formal, stick with \"Family name-san\" until someone asks you to call them differently.",
+    "In business settings, the title is often used in place of the family name when addressing a person; for instance, an employee may address his company's president as shachō-sama (社長様, \"Honored Mr./Ms. President\"), while a customer may address a shop owner (but not the other employees) as tenchō-san (\"Mr./Ms. Storekeeper\").",
+    "Lastly, the reigning Emperor is always called Tennō Heika (\"His (Imperial) Majesty the Emperor\"), Kinjō Heika (\"His Current Majesty\") or simply Tennō (\"the Emperor\") or Heika (\"His Majesty\") in Japanese. Calling him \"Emperor Reiwa\", even in English, is a faux pas since this is strictly his future posthumous name. Calling him by his given name, Naruhito, is considered vulgar.",
+    "Most Japanese are very understanding of a foreigner not conforming instantly to their culture; indeed, many believe that their language and culture are among the most difficult to understand in the world, so they are generally quite happy to assist you if you appear to be struggling. However, Japanese will appreciate it if you follow at least the rules below, many of which boil down to social norms of strict cleanliness and avoiding intruding on others (meiwaku).",
+    "The post-COVID tourism boom has led to a spike in anti-foreigner sentiment in heavily-touristed areas like Tokyo, Osaka and Kyoto, due to the misbehavior of many foreign tourists. Follow the law, be polite, be considerate and try your best to adhere to Japanese cultural norms.",
+    "Japanese people tend to be tolerant of blunders in this regard by foreigners. There are a few serious etiquette breaches that will meet with universal disapproval (even when demonstrated by foreigners) and should be avoided if at all possible:",
+    "Never walk on a tatami mat wearing shoes or even slippers, as it would damage the tatami.",
+    "Never leave your chopsticks standing upright in a bowl of rice (this is how rice is offered to the dead).",
+    "Never enter a bathtub without washing yourself thoroughly first. (See Public baths in Japan for details.)",
+    "Learn a little of the language, and try to use it. They will be complimentary if you try, and there is no reason to be embarrassed. They realize that Japanese is very difficult for foreigners and are tolerant about your mistakes; on the contrary, they will like you more for trying.",
+    "The average Japanese person bows over 100 times a day; this ubiquitous gesture of respect is used for greeting, saying farewell, thanking, accepting thanks, apologizing, accepting apologies, etc. Men bow with their hands to their sides. Women bow with their hands together in front. Women's hands look like they are settled in their lap when bowing (not in a prayer position). The exact degree of the bow depends on your position in society relative to the receiver of the bow and on the occasion: the largely unwritten rules are complex, but for foreigners, a \"token bow\" is fine, and better than accidentally performing a deep formal bow. Many Japanese will gladly offer a handshake instead or in addition; just be careful that you don't bump heads when trying to do both at the same time.",
+    "When you are handing something to someone, especially a business card, it is considered polite to present it holding it with both hands.",
+    "Business cards in particular are treated very respectfully and formally. How you treat someone's card is seen as representing how you will treat the person. When accepting a card, use both hands to pick it up by the corners, and take the time to read the card and confirm how to pronounce the person's name. It's disrespectful to write on a card, fold it, or place it in your back pocket (where you'll sit on it!).",
+    "Registers often have a small dish used to give your payment and receive change. If it's there, use it instead of handing over the money directly.",
+    "When you are drinking sake or beer in a group, it is polite not to fill your own glass but to allow someone else to do it. Typically, glasses are refilled well before they are empty. To be especially polite, hold up your own glass with both hands while one of your companions fills it. (It's fine to refuse, but you have to do so frequently; otherwise, a senior person at your table might fill your glass when you're not looking.)",
+    "Gift-giving is big in Japan. If you'll be meeting friends, relatives, colleagues or business partners, it'll be appreciated if you give them a souvenir (omiyage), ideally something small, consumable and representative of your home country: candy, cookies, alcohol, soap and stationery are popular options. The wrapping of the gift is at least as important as the contents, and if you're giving the gift to a group like a family or office, it should be shareable and individually portioned. Don't be surprised to get return gifts to balance out the obligation they incurred by receiving gifts from you!",
+    "In the unlikely event you are invited to a Japanese home, a gift is basically mandatory. An easy option is to visit a department store basement, which has beautifully packed gift boxes of food for this purpose. Flowers work too, but consult a florist to avoid accidentally giving a funeral or romantic bouquet.",
+    "Gifts of money are expected for major events like weddings and funerals. Numerous rules of etiquette too complex to cover here apply, so consult a local for guidance regarding amounts, proper presentation, etc.",
+    "Expressing gratitude is slightly different from obligatory gift-giving. Even if you brought a gift for your Japanese host, once you return, it is a sign of good etiquette to send a handwritten thank-you card: it will be much appreciated. Japanese guests always exchange photos that they have taken with their hosts so you should expect to receive some snapshots and should prepare to send yours (of you and your hosts together) back to them. Depending on their age and the nature of your relationship (business or personal), an online exchange may suffice.",
+    "Humility is highly valued in Japan, and bragging about your achievements will not be well-received. It is also customary to politely turn down any compliments you receive from others. Don't say \"thank you\" to a compliment, as that will come across as arrogant.",
+    "It's obligatory to show respect for the elderly and authority figures in Japan. If you're on public transportation, give up your seat for them. If someone in a position of authority requests you to do something, you are expected do it. Japanese authority figures take a very dim view of people who challenge or undermine them. Some priority seats (優先席 yūsenseki, or シルバーシート shirubā shīto, \"silver seats\") on many trains are set aside for the disabled, elderly, pregnant women, and people with infants.",
+    "There are not many trash cans in public; you may have to carry around your trash for a while before finding one. Japan is very conscious of recycling. Most disposable containers are labelled with a recycling symbol in Japanese indicating what type of material it is. Some types of recycling bins you'll often see are:",
+    "Paper (紙 kami)",
+    "PET/Plastic (ペット petto or プラ pura)",
+    "Glass bottles (ビン bin)",
+    "Metal cans (カン kan)",
+    "Burnable trash (もえるゴミ moeru gomi)",
+    "Non-burnable trash (もえないゴミ moenai gomi)",
+    "Punctuality is highly valued, and generally expected thanks to Japan's reliable public transit. If you're meeting someone and it looks like you'll arrive even a few minutes late, Japanese prefer the reassurance of a phone call or message if you can send one. Being on time (which really means being early) is even more important in business; Japanese employees might get scolded for arriving even one minute late to work in the morning.",
+    "When riding on Shinkansen and limited express trains, it is considered good manners to ask for permission from the person behind you before reclining your seat (\"Isu o taoshite mo ii desu ka?\"), to which they will almost always oblige. Likewise, the passenger sitting in front of you would often do the same to you, and you should respond with a nod of your head.",
+    "Hospitality in Japan means giving visitors and guests the very best, no matter how much it inconveniences the host. For example, asking for directions on the street can sometimes prompt the stranger to go out of their way to walk you all the way to your destination. You'll particularly notice this during a homestay, where you'll be offered use of the bath before the rest of the family, and may be given the host's bed while they sleep on the couch. In Western culture it would be polite to refuse such accommodation, but in Japanese culture you should apologize for inconveniencing them, which serves as acceptance of their generosity. Similarly, while entertaining guests it's common for the host to putter around busily in the kitchen and elsewhere, which is meant to create an air of \"all your needs are being met\"; rather than offering to help them, you should just sit and enjoy the peaceful moment they're offering for you.",
+    "Shoes (and feet in general) are considered very dirty by the Japanese. Avoid pointing your soles at anybody (such as resting your foot on the opposite knee when seated) and try to restrain children from standing up on seats. Brushing your feet against somebody's clothing, even by accident, is very rude.",
+    "In many buildings, you're expected to take your shoes off when you enter, leaving them in a lowered entryway or a shoe locker. You can borrow slippers if any are available (although they are usually only in sizes for typically smaller Japanese feet), wear socks or go bare foot.",
+    "Wearing shoes inside such a building is seen as disrespectful, as it brings dirt and/or evil spirits inside the building. For related reasons, it's preferred if you can both remove and put on your shoes using your hands as little as possible.",
+    "In some traditional settings, you may be expected to sit in seiza posture, kneeling on the floor. This is the traditional way to sit on tatami mats, with or without a cushion. However, today even most younger Japanese can't sit this way for more than a few minutes without their legs going numb, so most foreigners have no hope. Give it a try to be respectful, but when your legs start aching, say \"Sumimasen\" (\"Excuse me\") and change your posture to something less formal but still polite: men may sit cross-legged, and women usually sit with both legs to one side.",
+    "The Japanese consider back slaps rude, especially if they're coming from someone they just met. Hugging is typically reserved only for romantic couples.",
+    "Point with an open hand, not a finger, and tell people to come by waving your hand facing down, not up.",
+    "Avoid shouting or talking loudly in public. Talking on a mobile phone on a train is considered rude, and many trains have signs advising you not to use them. (Sending text messages, however, is considered de rigueur.)",
+    "Blowing your nose in public is considered rude, much like flatulence. (Quietly dabbing at a runny nose with a tissue is fine.)",
+    "Smoking is increasingly banned in public. Most smokers will be found huddled around designated smoking areas.",
+    "Saving face is a very important concept in Japanese culture. Particularly in business settings, Japanese people will rarely say \"no\" if they are not interested in a deal, and would instead say something more indirect such as \"I'll think about it\" or \"maybe\" instead. Body language is also used for this in place of words; if your question is met by someone loudly breathing in through their teeth, sometimes accompanied by scratching the back of the head (a gesture that conveys embarrassment), the answer is actually \"no\". Unless it is by a boss or someone from a position of seniority, mistakes are typically not pointed out, and doing so will likely cause major embarrassment.",
+    "Privacy is highly valued in Japan. Always ask for permission before photographing people, even in public.",
+    "The word four (四 shi) sounds like \"death\" (死 shi), so many Japanese buildings skip floor 4 entirely.",
+    "Japanese people generally do not discuss their country's politics openly and freely. Initiating political discussions might come across as awkward or even rude.",
+    "Japan's territorial disputes and complicated relationships with Russia, China, and the two Koreas are sensitive issues that are best not discussed.",
+    "World War II — a touchy and complicated topic, especially with older people. While it is generally best avoided, the vast majority of Japanese people bear no animosity against the United States, and American visitors will get a particularly warm welcome, as most Japanese admire American culture.",
+    "Try not to discuss misconducts of American soldiers stationed in Japan.",
+    "Avoid talking about Japan's historical marginalization of the Ainu and Ryukyuan people, as well as the Burakumin, as these can engender strong reactions from some locals.",
+    "For most tourists, dressing for daily sightseeing in Japan puts you at a disadvantage: you will most likely stand out, no matter how you dress, next to the throngs of salarymen (male office workers) in suits and children in school uniforms. Japan is known for being very fashionable, whether dressing in kimono, tailored suits, or the latest trends from Harajuku.",
+    "First and foremost: wear shoes that can easily slip off and on, and keep a pair of socks handy as needed. Athletic shoes are acceptable, but keep them tied loosely so you can slip them off and on. Dress shoes are acceptable as well, as are quality walking sandals (not flip-flops), although sandals are not common outdoor wear for locals. Japanese culture sees shoes as being dirty, and before entering someone's house, certain restaurants, dressing rooms, and temples (to name a few), you must remove your shoes. The older generation of Japanese tend to group steps into two types: wooden (\"clean\") and concrete or stone (\"dirty\"). If you are going to be stepping on to wood, take your shoes off and place them to the side; there might even be a cubby hole for you to put your shoes in.",
+    "And don't forget socks, as it's generally more common to wear socks when in temples and houses, if you don't have slippers available. Japanese people are known for their love of socks, and sock stores selling high quality and colorful socks are found in most cities. Many of the socks sold in Japan are made there. So, bring a pair of socks in your bag while you're sightseeing, if you aren't wearing them. Tights are acceptable for women. Footsies and under the ankle socks are handy, especially if you're going for the \"no socks\" look.",
+    "Shorts are uncommon, and generally only worn by children and teens. Though a common item in tourist summer apparel, instead try stylish jeans or slacks, or capri pants for keeping cool in warm weather. In the summer, women wear sun dresses from trendy stores and breathable slacks made of fabrics like linen. Keep it stylish and comfortable.",
+    "In business situations, suits are standard; companies will let you know if you can or should wear casual dress. Suits are worn out for after work drinks and entertainment.",
+    "For clubbing and nights out, dress casual cool. Japanese women generally do not wear skin tight, super short dresses and cleavage is rarely shown, unless at the beach. Women dressed in tight short dresses and very sexy looks are often stereotyped as sex workers or escorts. When visiting Tokyo, for example, you will see young women and men dressed in subculture styles, such as Harajuku, Lolita, and punk.",
+    "If you plan on visiting a hot spring or public bath, they're almost always used nude (except for rare mixed-gender baths). For men, speedos or trunks are fine at a bath that allows bathing suits; for the beach, boardshorts are also okay. For women, a modest swimsuit is better than a skimpy bikini if you're visiting a bath that allows bathing suits; for the beach, bikinis are okay. At public or private pools, you may have to wear a swimming cap; they may be provided for you, or you can bring your own.",
+    "Japan in the summer can be extremely warm and humid. The Japanese frequently wipe sweat from their face with a colorful handkerchief (ハンカチ hankachi), use a fan (扇子 sensu for a folding fan, 団扇 uchiwa for a flat fan) to keep themselves cool, or (for women) use umbrellas (傘 kasa) to shade themselves. Purchasing one or all of these items is not only a smart way to stay cool, but can provide a lasting memento from your visit. In historic and tourism areas you will find shops selling beautiful fans and umbrellas. Both are affordable investments, though they can be pricey if you wish to have a real work of art. However, most Japanese use cheap but beautiful fans – many made in China – in their every day life, only to replace them when they become hard to close or worn. Cheap flat paper fans are often distributed for free at festivals and events.",
+    "Traditional umbrellas can be bought at gift shops, and stylish umbrellas for rain and shine can be purchased at women's accessory and clothing stores throughout the country. Handkerchiefs are popular for both men or women. Some look like traditional cotton handkerchiefs you'd use to blow your nose, others are small towels. Japan's fabulous depāto (department stores) carry all colors, makes and models of these necessities. It's an affordable luxury – you can find men's and women's handkerchiefs from high end designers like Yves Saint Laurent and Burberry for ¥1,500 or less. You'll also find locally made versions in gift shops and stores throughout the country. Keep them in your purse or pocket, and wipe your brow when necessary.",
+    "Rain umbrellas are often cheap plastic, and available at every convenience store for about ¥500. Since they all look alike, they're sometimes treated as a communal resource. When you go in a store, you leave yours at the door, and when you leave, you simply grab an identical one, whether or not it was the one you brought. Some stores instead have bags to keep your umbrella from dripping on the floor. Hostels usually have umbrellas to lend, as do some other lodgings and businesses. Rather than toting your own umbrella around, you may find it more convenient to buy a cheap one (if you even need to), \"donate\" it to your hostel, and buy a new one in your next city.",
+    "Religious freedom is respected by most Japanese, and people of all faiths are generally able to practise their religion without any major problems. You are expected to dress and behave in a respectful manner whenever you visit religious sites.",
+    "As in many other Asian countries, swastikas are Buddhist symbols representing peace and do not represent Nazism or antisemitism in any way, and you will notice the symbol is actually pointing in the opposite direction. Swastikas are often used on maps to mark the locations of Buddhist temples and monasteries.",
+    "When visiting a Shinto shrine or a Buddhist temple, follow the appropriate cleansing procedure at the chōzuya or temizuya before you enter. Using your right hand, fill the dipper with water. Rinse your left hand, then your right hand. Then, cup your left hand and fill it with water, using it to rinse your mouth. Do not touch the dipper directly with your mouth. Spit the water onto the rocks. After that, rinse your left hand one more time. Finally, turn the dipper upright so the remaining water spills down to rinse the handle before returning the dipper."
+   ],
+   "talk": [
+    "The native language of Japan is Japanese (日本語 nihongo). Very different from English and not known to be related to any other language group, it's nevertheless worthwhile to try to pick up at least basic greetings and thank yous to put people at ease. The Japanese writing system is notoriously complex, since it incorporates three different scripts including Chinese characters, but the native katakana and hiragana syllabaries of 46 characters each are reasonably tractable and will come in handy for longer visits. Of the two, katakana is arguably more useful for English-speaking visitors as it is used to write most non-Chinese loan words, so you will be able to recognize many English loan words such as カメラ (kamera, camera), ホテル (hoteru, hotel), エレベーター (erebētā, elevator) and エスカレーター (esukarētā, escalator).",
+    "Although English is a compulsory subject in Japanese schools, the focus is entirely on formal writing and grammar. Outside of major tourist attractions and large international hotels, it is rare to find people who are conversant in English. If you travel beyond Tokyo, Kyoto and Osaka, you may find that even hotel reception and tourist attraction staff are unable to converse in English. Reading and writing tends to come a lot better though, and many Japanese are able to understand written English well despite not being able to speak it. If you are lost, it can be practical to write out a question in simple words and someone will likely be able to point you in the right direction. You should carry your hotel's business card with you, to show a taxi driver or someone if you lose your way.",
+    "Public facilities like trains almost universally include English signage, and the Shinkansen and other commonly-used trains also announce upcoming stops in English. Tourist attractions and large businesses also usually have at least some English signage, but as you get farther off the beaten path, English becomes more spotty (and the translations more questionable).",
+    "Some of the major tourist attractions and large international hotels in Tokyo have staff who can speak Mandarin or Korean, and many major airports and railway stations also have signs in Chinese and Korean as well. In Hokkaido, a few people who live in ports frequented by Russian sailors may know some Russian.",
+    "Japanese Sign Language (JSL, 日本手話 nihon shuwa) is the dominant sign language. Its adoption has been slow. It is mutually intelligible with Korean and Taiwanese Sign Languages, but not with any others."
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Japanese phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Japanese_phrasebook",
+  "rev": 5445766,
+  "pronunciation": [
+   "Japanese is not a tonal language like Chinese or Thai. The vowels are pronounced virtually identical to the \"Italian way\" and there are very few consonants that do not exist in English. All syllables are to be pronounced equal in length. Long vowels take the length of two syllables. Combinations like kya are treated like one syllable and are the only occurrence of glides (semivowels), all other syllables are to be pronounced rather separately.",
+   "Also avoid placing too much emphasis on particular words or syllables. Although Japanese does have a form of stress and intonation, it is significantly flatter than English. Word stress is much more subtle and neglecting it at this point should not interfere with meaning. Trying to keep your intonation flat will make your attempts to speak Japanese more comprehensible to local listeners. When asking questions, you can raise the tone at the end, as in English.",
+   "Japanese has only five basic vowels, but the distinction between short and long vowels is important. For example, 少女 (shōjo, with a long first vowel) means \"teenage girl\", while 処女 (shojo, with a short first vowel) means \"virgin woman\". Even when it comes to proper nouns, you will not be understood if you do not distinguish the long and short vowels correctly. The sounds below are first given in romanized Japanese, then hiragana and finally katakana.",
+   "The short vowels are:",
+   "a, あ, ア: like 'a' in \"palm\"",
+   "i, い, イ: like 'i' in \"marine\"",
+   "u, う, ウ: like 'oo' in \"hoop\", but short (said without rounded lips)",
+   "e, え, エ: like 'e' in \"set\"",
+   "o, お, オ: like 'o' in \"rope\", but less round",
+   "Note that \"u\" is often weak at the end of syllables. In particular, the common endings desu and masu are usually pronounced as des and mas respectively. Also, the kana \"do\" and \"to\" are sometimes pronounced with a weak \"o\".",
+   "The long vowels are generally the same sound as the short vowels, only held approximately 60% longer. The long vowels, marked with a macron (¯) or by two adjacent vowels, are:",
+   "ā, ああ, アー: like 'a' in \"father\"",
+   "ii or ī, いい, イー: like 'ee' in \"cheese\"",
+   "ū, うう, ウー: like 'oo' in \"hoop\"",
+   "ei or ē, えい, ええ, エー: like the 'ay' in \"pay\"",
+   "ō, おお, おう, オー: stretch out the 'o' in \"soap\"",
+   "All descriptions above are approximations, it's best to practice with a native speaker.",
+   "Japanese words starting with h/k/s/t are often vocalized on later positions in compounds. Place name examples:",
+   "Hashi (橋, bridge) > -bashi",
+   "Kawa (川, river) > -gawa",
+   "Saka (坂, slope) > -zaka",
+   "Tōri (通り, street) > -dōri",
+   "With the solitary exception of \"n\" (ん・ン), consonants in Japanese are always followed by a vowel to form a syllable. Consonants and vowels are not freely combinable as in English, see table on the right for all possible syllables and note irregularities like し shi or ふ fu. Certain syllables can be marked with diacritics, which alters the pronunciation of the consonant part. The list below first gives the consonant part of the syllable in romanized Japanese, then the Japanese syllables that the sound occurs in first in Hiragana, then Katakana.",
+   "k in かきくけこ・カキクケコ (ka ki ku ke ko): like 'k' in \"king\"",
+   "g in がぎぐげご・ガギグゲゴ (ga gi gu ge go): like 'g' in \"go\"",
+   "s in さすせそ・サスセソ (sa su se so): like 's' in \"sit\"",
+   "z in ざずぜぞ・ザズゼゾ・づ・ヅ (za zu ze zo) (dzu) (zu): like 'z' in \"haze\"",
+   "t in たてと・タテト (ta te to): like 't' in \"top\"",
+   "d in だでど・ダデド (da de do): like 'd' in \"dog\"",
+   "n in なにぬねの・ナニヌネノ (na ni nu ne no): like 'n' in \"nice\"",
+   "h in はひへほ・ハヒヘホ (ha/wa hi fu/hu he/e ho): like 'h' in \"help\"",
+   "p in ぱぴぷぺぽ・パピプペポ (pa pi pu pe po): like 'p' in \"pig\"",
+   "b in ばびぶべぼ・バビブベボ (ba bi bu be bo): like 'b' in \"bed\"",
+   "m in まみむめも・マミムメモ (ma mi mu me mo): like 'm' in \"mother\"",
+   "y in やゆよ・ヤユヨ (ya yu yo): like 'y' in \"yard\"",
+   "r in らりるれろ・ラリルレロ (ra ri ru re ro): no equivalent in English, a sound between 'l', 'r' and 'd', but close to a very soft 'r'",
+   "w in わを・ワヲ (wa wo/o): like 'w' in \"wall\"",
+   "sh in し・シ (shi): like 'sh' in \"sheep\"",
+   "j in じ・ジ・ぢ・ヂ (ji): like 'j' in \"jar\"",
+   "ch in ち・チ (chi): like 'ch' in \"touch\"",
+   "ts in つ・ツ (tsu): like 'ts' in \"hot soup\"",
+   "f in ふ・フ (fu/hu): no equivalent in English, somewhere between 'h' and 'f', but you will be understood if you pronounce it either way",
+   "n, ん, ン (-n): short 'n', slides towards 'm' in some cases",
+   "The symbols つ・ツ and やゆよ・ヤユヨ, as well as あいうえお・アイウエオ can be written in a smaller size. In the latter group, this is almost always seen only in katakana, as it is only used for loan words. The small つ・ツ indicates a glottal stop, as listed below, while for the rest of the symbols, indicates that they are to be pronounced as part of the same syllable of the preceding symbol. For instance, in the loan word フォーク (fōku), from English \"fork\", note the smaller size of the オ, which is why it is not pronounced fuōku. To highlight the importance of this distinction, びょういん (byōin, with the small よ) means hospital, and びよういん (biyōin, with the big よ pronounced as a separate syllable from the び) means beauty salon.",
+   "っ・ッ (small tsu): glottal stop; the following consonant is prepared, held and stopped for the duration of one syllable. For example, にっぽん nippon is pronounced \"nip-(pause)-pon\". (Note that the double consonants nn, mm, which are not written with っ, do not have this pause.)",
+   "kon'nichiwa → kon-nee-chee-wa (not kounneeCHEEua)",
+   "sumimasen → soo-mee-mah-sen (not sue my maysen)",
+   "onegai shimasu → oh-neh-gigh shee-mahss (not ouneeGAY SHYmessu)"
+  ],
+  "register": [
+   "Unlike English, which uses the subject-verb-object syntax, Japanese syntax is subject-object-verb. Japanese uses postpositions instead of prepositions (Japan in and not in Japan). However, unlike many European languages, it has no gender, declensions or plurals. Nouns never decline while adjectives follow a generally standard conjugation pattern. However, verbs have extensive conjugation patterns and many Japanese lessons for foreign language learners are about getting these conjugations right. Verbs and adjectives also conjugate by politeness level, though, and in a rather peculiar way.",
+   "The word です desu here is not a verb, it's a polite copula (linking word), which can be omitted in colloquial speech or replaced with other copulas including でした deshita (polite past), でしょう deshō (polite suggestion) or だ da (plain). The topic indicated by は wa is also optional and is often implied by context:",
+   "私 watashi, watakushi: the most common polite form for \"I\", lit. \"private\"",
+   "あたし atashi: informal feminine version of watashi",
+   "僕 boku: boyish and more informal, used only by males",
+   "お前 omae: very direct and informal, used only by males",
+   "More a cultural than a grammatical problem is the problem of addressing somebody. Even though there exist a multitude of words with the meaning \"you\", it is generally avoided to address somebody directly. The closest equivalent to \"you\" is あなた anata, but it's only used among close friends, to address people of lower status than you, or by women to address their male lovers. It is usually preferred to address somebody by family name, title or status, applying appropriate honorifics.",
+   "さん -san: The most basic honorific, about equivalent to Mr. or Ms. (no distinction between the two in Japanese). 山田さん Yamada-san: Mister Yamada",
+   "お兄さん onīsan, お姉さん onēsan: Literally \"big brother\" and \"big sister\" respectively, is used to address young people who you're having a hard time finding a better honorific for.",
+   "そちら sochira: Means something like \"on your side\" and is used when absolutely no better honorific can be found.",
+   "There are also several different words for \"I\", with 私 watashi being the most commonly used. Grammatically it's often unnecessary to use the words \"you\" or \"I\" as the intended meaning is obvious from context, so they should generally be avoided. Sometimes people will also call themselves by their own name. When doing so they must not add any additional honorifics though; one only does this when addressing others.",
+   "我々 ware-ware: a less formal way of saying \"we\"",
+   "Japanese traditionally lacked third person pronouns, and while 彼 (kare) and 彼女 (kanojo) were repurposed during the Meiji era as \"he\" and \"she\" respectively for translating European texts, they sound awfully stilted if you use them when talking to people. Stick to using last name + honorific instead. If you do not know the person's name, you can say この人 (ko no hito, \"this person\"), あの人 (a no hito, \"that person\" if far from your listener) or その人 (so no hito, \"that person\" if close to your listener).",
+   "Tae Kim's Guide to Japanese Grammar — Comprehensive online/printable grammar guide building up from casual Japanese using first principles (as opposed to working sideways from polite phrasebook Japanese)"
+  ],
+  "phrases": [
+   {
+    "en": "Open",
+    "t": "営業中",
+    "pron": "eigyōchū",
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "Closed",
+    "t": "準備中",
+    "pron": "junbichū",
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "Entrance",
+    "t": "入口",
+    "pron": "iriguchi",
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "Exit",
+    "t": "出口",
+    "pron": "deguchi",
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "Large / Medium / Small",
+    "t": "大・中・小",
+    "pron": "dai / chū / shō",
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "Push",
+    "t": "押す",
+    "pron": "osu",
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "Pull",
+    "t": "引く",
+    "pron": "hiku",
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "Toilet",
+    "t": "お手洗い (o-tearai), トイレ (toire), 化粧室",
+    "pron": "keshō-shitsu",
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "Men",
+    "t": "男 (otoko), 殿方",
+    "pron": "tonogata",
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "Women",
+    "t": "女 (onna), 婦人",
+    "pron": "fujin",
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "Forbidden",
+    "t": "禁止",
+    "pron": "kinshi",
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "Yen",
+    "t": "円",
+    "pron": "en",
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "Good afternoon.",
+    "t": "こんにちは。 Konnichiwa.",
+    "pron": "kon-nee-chee-wah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "お元気ですか？ O-genki desu ka?",
+    "pron": "Oh-GEN-kee dess-ka?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Fine, thank you.",
+    "t": "はい、元気です。 Hai, genki desu.",
+    "pron": "Ha-ee, gen-kee dess",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "How about you?",
+    "t": "~さんは？ -san wa? (insert the person's last name before \"san\")",
+    "pron": "-san wa",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What's your name?",
+    "t": "お名前は？ O-namae wa? / お名前は何とおっしゃいますか。 O-namae wa nan to osshaimasu ka? (polite)",
+    "pron": "Oh-nah-mah-eh wah?",
+    "note": "lit. \"Your name is...\"",
+    "section": "Basics"
+   },
+   {
+    "en": "My name is....",
+    "t": "... です。... desu. /... といいます。 to iimasu. /... と申します。... to mōshimasu. (polite)",
+    "pron": "... dess.",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Nice to meet you.",
+    "t": "始めまして。どうぞ宜しくお願いします。 Hajimemashite. Dōzo yoroshiku onegaishimasu.",
+    "pron": "Hah-jee-meh-mash-teh dohh-zoh yoh-roh-sh-ku oh-neh-gah-ee shee-mah-ss",
+    "note": "formal",
+    "section": "Basics"
+   },
+   {
+    "en": "Please.",
+    "t": "お願いします。 Onegai shimasu.",
+    "pron": "oh-neh-gah-ee shee-mahs",
+    "note": "request",
+    "section": "Basics"
+   },
+   {
+    "en": "Please.",
+    "t": "どうぞ。 Dōzo.",
+    "pron": "Dohh-zoh",
+    "note": "offer",
+    "section": "Basics"
+   },
+   {
+    "en": "This person is....",
+    "t": "こちらは... Kochira wa...",
+    "pron": "ko-chi-rah wah...",
+    "note": "when introducing somebody",
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you very much.",
+    "t": "どうもありがとうございました。 Dōmo arigatō gozaimashita.",
+    "pron": "doh-moh ah-ree-GAH-toh go-ZAh-ee-mah-shi-tah",
+    "note": "formal",
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you.",
+    "t": "ありがとうございます。 Arigatō gozaimasu.",
+    "pron": "ah-ree-GAH-toh go-ZAh-ee-mahs",
+    "note": "less formal",
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you.",
+    "t": "ありがとう。 Arigatō.",
+    "pron": "ah-ree-GAH-toh",
+    "note": "normal",
+    "section": "Basics"
+   },
+   {
+    "en": "Thanks.",
+    "t": "どうも。 Dōmo.",
+    "pron": "doh-moh",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "Thanks.",
+    "t": "おおきに。 Ōkini",
+    "pron": "ohh-KEE-nee",
+    "note": "informal, Kansai",
+    "section": "Basics"
+   },
+   {
+    "en": "You're welcome.",
+    "t": "どういたしまして。 Dō itashimashite.",
+    "pron": "doh EE-tah-shee mah-shteh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "yes",
+    "t": "はい。 hai",
+    "pron": "High",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "no",
+    "t": "いいえ。 iie",
+    "pron": "EE-eh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "すみません。 Sumimasen.",
+    "pron": "soo-mee-mah-sen",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I'm sorry.",
+    "t": "ごめんなさい。 Gomen nasai.",
+    "pron": "goh-men-nah-sah-ee",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I'm sorry.",
+    "t": "ごめん Gomen.",
+    "pron": "goh-men",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye.",
+    "t": "さようなら。 Sayōnara.",
+    "pron": "sa-YOHH-nah-rah",
+    "note": "long-term",
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye.",
+    "t": "じゃね。 Ja ne.",
+    "pron": "Jah-neh",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "I can't speak Japanese (very well).",
+    "t": "日本語が（よく）話せません。 Nihongo ga (yoku) hanasemasen.",
+    "pron": "nee-hohn-goh gah (yo-koo) hah-nah-seh-mah-sen",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak Japanese?",
+    "t": "日本語が話せますか？ Nihongo ga hanasemasu ka?",
+    "pron": "ni-HON-go gah hah-nah-se-mahs-KAH?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes, a little.",
+    "t": "はい、少し。 Hai, sukoshi.",
+    "pron": "HIGH sko-shee",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak English?",
+    "t": "英語が話せますか？ Eigo ga hanasemasu ka?",
+    "pron": "EHH-goh gah hah-nah-seh-mahs-KAH?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Is there someone here who speaks English?",
+    "t": "誰か英語が話せますか？ Dareka eigo ga hanasemasu ka?",
+    "pron": "dah-reh-kah EHH-goh gah hah-nah-seh-moss-KAH?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please speak slowly.",
+    "t": "ゆっくり話してください。 Yukkuri hanashite kudasai.",
+    "pron": "YOO-kuree hanash-teh koo-dah-sah-ee",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please say it again.",
+    "t": "もう一度言ってください。 Mō ichido itte kudasai.",
+    "pron": "mo EE-chee-doh ee-te koo-dah-sah-ee",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please help!",
+    "t": "助けて！ Tasukete!",
+    "pron": "tahs-keh-teh!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Look out!",
+    "t": "危ない！ Abunai!",
+    "pron": "ah-boo-NIGH!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning.",
+    "t": "お早うございます。 Ohayō gozaimasu.",
+    "pron": "oh-hah-YOH go-zah-ee-mahs",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning.",
+    "t": "おはよう。 Ohayō.",
+    "pron": null,
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "Good evening.",
+    "t": "こんばんは。 Kombanwa.",
+    "pron": "kohn-bahn-wah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night",
+    "t": "お休みなさい。 Oyasuminasai.",
+    "pron": "oh-yah-soo-mee-nah-sigh",
+    "note": "to sleep",
+    "section": "Basics"
+   },
+   {
+    "en": "Good night (to sleep)",
+    "t": "お休み。 Oyasumi.",
+    "pron": null,
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand.",
+    "t": "分かりません。 Wakarimasen.",
+    "pron": "wah-kah-ree-mah-sen",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I am not Japanese.",
+    "t": "日本人ではありません。 Nihonjin dewa arimasen.",
+    "pron": "nee-hon-jin deh-wah a-ree-ma-sehn",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where is the toilet?",
+    "t": "お手洗い・トイレはどこですか？ Otearai/toire wa doko desu ka?",
+    "pron": "Oh-teh-ah-rah-ee/toh-ee-reh wah DOH-koh dess kah?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What?",
+    "t": "何？Nani?",
+    "pron": "nah-nee",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where?",
+    "t": "どこ？ Doko?",
+    "pron": "doh-koh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Who?",
+    "t": "誰？ Dare?",
+    "pron": "dah-reh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "When?",
+    "t": "いつ？ Itsu?",
+    "pron": "it-soo",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Which?",
+    "t": "どれ？ Dore?",
+    "pron": "doh-reh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Why?",
+    "t": "どうして Dōshite",
+    "pron": "doh-sh'teh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "How?",
+    "t": "どうやって？ Dōyatte",
+    "pron": "dohh-yah-teh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "How much?",
+    "t": "いくら？ Ikura?",
+    "pron": "ee-koo-rah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What type of?",
+    "t": "どんな？ Donna?",
+    "pron": "dohn-nah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "\"It's good,\" or \"It's excellent.\" Used when you don't want more beer, don't want your bentō lunch microwaved, and are generally happy to keep things as they are. Accompany with teeth-sucking and handwaving to be sure to get your point across - both of these expressions may be interpreted as positive responses if you don't include enough nonverbal indications to the contrary.",
+    "t": "いいです。 Ii desu. 結構です。 Kekkō desu.",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Literally \"it's a little difficult\", but in practice \"it's completely impossible.\" Often just abbreviated to sucking in air through teeth, saying \"chotto\" and looking pained. Take the hint.",
+    "t": "ちょっと難しいです･･･ Chotto muzukashii desu...",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "\"This is inexcusable but...\" But no. Used by sales clerks and such to tell you that you cannot do or have something.",
+    "t": "申し訳ないですが･･･ Mōshiwakenai desu ga...",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "\"It's no good.\" Used by equals and superiors to tell you that you cannot do or have something. The Kansai equivalent is akan.",
+    "t": "ダメです。 Dame desu.",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "\"It is different.\" What they really mean is \"you're wrong\". The casual form chigau and the Kansai contraction chau are also much used.",
+    "t": "違います。 Chigaimasu.",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Leave me alone.",
+    "t": "ほっといてくれ。 Hottoitekure.",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Don't touch me!",
+    "t": "さわらないで！ Sawaranaide!",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'll call the police.",
+    "t": "警察をよぶよ！ Keisatsu o yobu yo!",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Police!",
+    "t": "警察！ Keisatsu!",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Stop! Thief!",
+    "t": "動くな！泥棒！ Ugokuna! Dorobō!",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need your help.",
+    "t": "手伝ってください。 Tetsudatte kudasai.",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "It's an emergency.",
+    "t": "緊急です。 Kinkyū desu.",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm lost.",
+    "t": "道に迷っています。 Michi ni mayotte imasu.",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my bag.",
+    "t": "鞄をなくしました。 Kaban o nakushimashita.",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I dropped my wallet.",
+    "t": "財布をおとしました。 Saifu o otoshimashita.",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm sick.",
+    "t": "病気です。 Byōki desu.",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I don't feel well.",
+    "t": "具合がわるいです。 Guai ga warui desu.",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I've been injured.",
+    "t": "怪我をしました。 Kega o shimashita.",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Please call a doctor.",
+    "t": "医者を呼んでください。 Isha o yonde kudasai.",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Can I use your phone?",
+    "t": "電話を使わせていただけますか？ Denwa o tsukawasete itadakemasu ka?",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need a doctor.",
+    "t": "医者に見てもらいたいです。 Isha ni mite moraitai desu.",
+    "pron": null,
+    "note": null,
+    "section": "Medical emergencies"
+   },
+   {
+    "en": "Is there a doctor who can speak English?",
+    "t": "英語の出来る医者はいますか？ Eigo no dekiru isha wa imasu ka?",
+    "pron": null,
+    "note": null,
+    "section": "Medical emergencies"
+   },
+   {
+    "en": "Please take me to a doctor.",
+    "t": "医者に連れていって下さい。 Isha ni tsurete itte kudasai.",
+    "pron": null,
+    "note": null,
+    "section": "Medical emergencies"
+   },
+   {
+    "en": "My wife/husband/child is sick.",
+    "t": "妻・旦那・子供が病気です。 Tsuma/danna/kodomo ga byōki desu.",
+    "pron": null,
+    "note": null,
+    "section": "Medical emergencies"
+   },
+   {
+    "en": "Please call an ambulance.",
+    "t": "救急車を呼んで下さい。 Kyūkyūsha o yonde kudasai.",
+    "pron": null,
+    "note": null,
+    "section": "Medical emergencies"
+   },
+   {
+    "en": "I need first aid.",
+    "t": "応急手当をして下さい。 Ōkyū teate o shite kudasai.",
+    "pron": null,
+    "note": null,
+    "section": "Medical emergencies"
+   },
+   {
+    "en": "I need to go to the emergency room.",
+    "t": "救急室に行かなければなりません。 Kyūkyūshitsu ni ikanakereba narimasen. shorter: 救急室に行かないと。 Kyūkyūshitsu ni ikanai to.",
+    "pron": null,
+    "note": null,
+    "section": "Medical emergencies"
+   },
+   {
+    "en": "How long will it take to get better?",
+    "t": "治るのにどの位かかりますか？ Naoru no ni dono kurai kakarimasu ka?",
+    "pron": null,
+    "note": null,
+    "section": "Medical emergencies"
+   },
+   {
+    "en": "Where is a pharmacy?",
+    "t": "薬局はどこですか？ Yakkyoku wa doko desu ka?",
+    "pron": null,
+    "note": null,
+    "section": "Medical emergencies"
+   },
+   {
+    "en": "I'm allergic to....",
+    "t": "私は... アレルギーです。 Watashi wa... arerugii desu.",
+    "pron": null,
+    "note": null,
+    "section": "Allergies"
+   },
+   {
+    "en": "antibiotics",
+    "t": "抗生物質 kōsei busshitsu",
+    "pron": null,
+    "note": null,
+    "section": "Allergies"
+   },
+   {
+    "en": "aspirin",
+    "t": "アスピリン asupirin",
+    "pron": null,
+    "note": null,
+    "section": "Allergies"
+   },
+   {
+    "en": "codeine",
+    "t": "コデイン kodein",
+    "pron": null,
+    "note": null,
+    "section": "Allergies"
+   },
+   {
+    "en": "dairy products",
+    "t": "乳製品 nyūseihin",
+    "pron": null,
+    "note": null,
+    "section": "Allergies"
+   },
+   {
+    "en": "food coloring",
+    "t": "人工着色料 jinkō chakushokuryō",
+    "pron": null,
+    "note": null,
+    "section": "Allergies"
+   },
+   {
+    "en": "fungus",
+    "t": "菌類 kinrui",
+    "pron": null,
+    "note": null,
+    "section": "Allergies"
+   },
+   {
+    "en": "MSG",
+    "t": "味の素 ajinomoto",
+    "pron": null,
+    "note": null,
+    "section": "Allergies"
+   },
+   {
+    "en": "mushrooms",
+    "t": "キノコ kinoko",
+    "pron": null,
+    "note": null,
+    "section": "Allergies"
+   },
+   {
+    "en": "peanuts",
+    "t": "ピーナッツ pīnattsu",
+    "pron": null,
+    "note": null,
+    "section": "Allergies"
+   },
+   {
+    "en": "penicillin",
+    "t": "ペニシリン penishirin",
+    "pron": null,
+    "note": null,
+    "section": "Allergies"
+   },
+   {
+    "en": "pollen",
+    "t": "花粉 kafun",
+    "pron": null,
+    "note": null,
+    "section": "Allergies"
+   },
+   {
+    "en": "seafood",
+    "t": "魚介類 gyokairui",
+    "pron": null,
+    "note": null,
+    "section": "Allergies"
+   },
+   {
+    "en": "sesame",
+    "t": "ゴマ goma",
+    "pron": null,
+    "note": null,
+    "section": "Allergies"
+   },
+   {
+    "en": "shellfish",
+    "t": "貝類 kairui",
+    "pron": null,
+    "note": null,
+    "section": "Allergies"
+   },
+   {
+    "en": "tree nuts, fruits or berries",
+    "t": "木の実 kinomi",
+    "pron": null,
+    "note": null,
+    "section": "Allergies"
+   },
+   {
+    "en": "wheat",
+    "t": "小麦 komugi",
+    "pron": null,
+    "note": null,
+    "section": "Allergies"
+   },
+   {
+    "en": "head",
+    "t": "頭 atama",
+    "pron": null,
+    "note": null,
+    "section": "Explaining symptoms"
+   },
+   {
+    "en": "face",
+    "t": "顔 kao",
+    "pron": null,
+    "note": null,
+    "section": "Explaining symptoms"
+   },
+   {
+    "en": "eyes",
+    "t": "目 me",
+    "pron": null,
+    "note": null,
+    "section": "Explaining symptoms"
+   },
+   {
+    "en": "ears",
+    "t": "耳 mimi",
+    "pron": null,
+    "note": null,
+    "section": "Explaining symptoms"
+   },
+   {
+    "en": "nose",
+    "t": "鼻 hana",
+    "pron": null,
+    "note": null,
+    "section": "Explaining symptoms"
+   },
+   {
+    "en": "throat",
+    "t": "喉 nodo",
+    "pron": null,
+    "note": null,
+    "section": "Explaining symptoms"
+   },
+   {
+    "en": "chin",
+    "t": "顎 ago",
+    "pron": null,
+    "note": null,
+    "section": "Explaining symptoms"
+   },
+   {
+    "en": "neck",
+    "t": "首 kubi",
+    "pron": null,
+    "note": null,
+    "section": "Explaining symptoms"
+   },
+   {
+    "en": "shoulders",
+    "t": "肩 kata",
+    "pron": null,
+    "note": null,
+    "section": "Explaining symptoms"
+   },
+   {
+    "en": "chest",
+    "t": "胸 mune",
+    "pron": null,
+    "note": null,
+    "section": "Explaining symptoms"
+   },
+   {
+    "en": "waist",
+    "t": "腰 koshi",
+    "pron": null,
+    "note": null,
+    "section": "Explaining symptoms"
+   },
+   {
+    "en": "arms",
+    "t": "腕 ude",
+    "pron": null,
+    "note": null,
+    "section": "Explaining symptoms"
+   },
+   {
+    "en": "wrists",
+    "t": "手首 tekubi",
+    "pron": null,
+    "note": null,
+    "section": "Explaining symptoms"
+   },
+   {
+    "en": "fingers",
+    "t": "指 yubi",
+    "pron": null,
+    "note": null,
+    "section": "Explaining symptoms"
+   },
+   {
+    "en": "hands",
+    "t": "手 te",
+    "pron": null,
+    "note": null,
+    "section": "Explaining symptoms"
+   },
+   {
+    "en": "elbow",
+    "t": "肘 hiji",
+    "pron": null,
+    "note": null,
+    "section": "Explaining symptoms"
+   },
+   {
+    "en": "buttocks",
+    "t": "(お)尻 (o)shiri",
+    "pron": null,
+    "note": null,
+    "section": "Explaining symptoms"
+   },
+   {
+    "en": "thigh",
+    "t": "腿 momo",
+    "pron": null,
+    "note": null,
+    "section": "Explaining symptoms"
+   },
+   {
+    "en": "knee",
+    "t": "膝 hiza",
+    "pron": null,
+    "note": null,
+    "section": "Explaining symptoms"
+   },
+   {
+    "en": "legs, foot",
+    "t": "足 ashi",
+    "pron": null,
+    "note": null,
+    "section": "Explaining symptoms"
+   },
+   {
+    "en": "ankle",
+    "t": "足首 ashikubi",
+    "pron": null,
+    "note": null,
+    "section": "Explaining symptoms"
+   },
+   {
+    "en": "back",
+    "t": "背中 senaka",
+    "pron": null,
+    "note": null,
+    "section": "Explaining symptoms"
+   },
+   {
+    "en": "... hurts.",
+    "t": "... が痛い。... ga itai.",
+    "pron": null,
+    "note": null,
+    "section": "Explaining symptoms"
+   },
+   {
+    "en": "Feeling unwell.",
+    "t": "気分が悪い。 Kibun ga warui.",
+    "pron": null,
+    "note": null,
+    "section": "Explaining symptoms"
+   },
+   {
+    "en": "Having a fever.",
+    "t": "熱があります。Netsu ga arimasu.",
+    "pron": null,
+    "note": null,
+    "section": "Explaining symptoms"
+   },
+   {
+    "en": "Coughing a lot.",
+    "t": "咳がでます。Seki ga demasu.",
+    "pron": null,
+    "note": null,
+    "section": "Explaining symptoms"
+   },
+   {
+    "en": "Feeling listless.",
+    "t": "体がだるい。Karada ga darui.",
+    "pron": null,
+    "note": null,
+    "section": "Explaining symptoms"
+   },
+   {
+    "en": "Feeling nauseated.",
+    "t": "吐き気がします。Hakike ga shimasu.",
+    "pron": null,
+    "note": null,
+    "section": "Explaining symptoms"
+   },
+   {
+    "en": "Feeling dizzy.",
+    "t": "めまいがします。 Memai ga shimasu.",
+    "pron": null,
+    "note": null,
+    "section": "Explaining symptoms"
+   },
+   {
+    "en": "Having the chills.",
+    "t": "寒気がします。Samuke ga shimasu.",
+    "pron": null,
+    "note": null,
+    "section": "Explaining symptoms"
+   },
+   {
+    "en": "Swallowed something.",
+    "t": "何かを呑んでしまいました。 Nanika o nonde shimaimashita.",
+    "pron": null,
+    "note": null,
+    "section": "Explaining symptoms"
+   },
+   {
+    "en": "Bleeding.",
+    "t": "出血です。 Shukketsu desu.",
+    "pron": null,
+    "note": null,
+    "section": "Explaining symptoms"
+   },
+   {
+    "en": "Broken bone.",
+    "t": "骨折です。Kossetsu desu.",
+    "pron": null,
+    "note": null,
+    "section": "Explaining symptoms"
+   },
+   {
+    "en": "He/she is unconscious.",
+    "t": "意識不明です。Ishiki fumei desu.",
+    "pron": null,
+    "note": null,
+    "section": "Explaining symptoms"
+   },
+   {
+    "en": "Burned.",
+    "t": "火傷です。 Yakedo desu.",
+    "pron": null,
+    "note": null,
+    "section": "Explaining symptoms"
+   },
+   {
+    "en": "Trouble breathing.",
+    "t": "呼吸困難です。Kokyū konnan desu.",
+    "pron": null,
+    "note": null,
+    "section": "Explaining symptoms"
+   },
+   {
+    "en": "Heart attack.",
+    "t": "心臓発作です。Shinzō hossa desu.",
+    "pron": null,
+    "note": null,
+    "section": "Explaining symptoms"
+   },
+   {
+    "en": "Vision worsened.",
+    "t": "視力が落ちました。Shiryoku ga ochimashita.",
+    "pron": null,
+    "note": null,
+    "section": "Explaining symptoms"
+   },
+   {
+    "en": "Cannot hear well.",
+    "t": "耳がよく聞こえません。Mimi ga yoku kikoemasen.",
+    "pron": null,
+    "note": null,
+    "section": "Explaining symptoms"
+   },
+   {
+    "en": "Nose bleeds a lot.",
+    "t": "鼻血がよくでます。Hanaji ga yoku demasu.",
+    "pron": null,
+    "note": null,
+    "section": "Explaining symptoms"
+   },
+   {
+    "en": "Blizzard",
+    "t": "吹雪",
+    "pron": "fubuki",
+    "note": null,
+    "section": "Extreme weather"
+   },
+   {
+    "en": "Earthquake",
+    "t": "地震",
+    "pron": "jishin",
+    "note": null,
+    "section": "Extreme weather"
+   },
+   {
+    "en": "Flood",
+    "t": "洪水",
+    "pron": "kōzui",
+    "note": null,
+    "section": "Extreme weather"
+   },
+   {
+    "en": "Landslide",
+    "t": "地滑り",
+    "pron": "jisuberi",
+    "note": null,
+    "section": "Extreme weather"
+   },
+   {
+    "en": "Tsunami",
+    "t": "津波",
+    "pron": "tsunami",
+    "note": null,
+    "section": "Extreme weather"
+   },
+   {
+    "en": "Typhoon",
+    "t": "台風",
+    "pron": "taifū",
+    "note": null,
+    "section": "Extreme weather"
+   },
+   {
+    "en": "Volcano eruption",
+    "t": "噴火",
+    "pron": "funka",
+    "note": null,
+    "section": "Extreme weather"
+   },
+   {
+    "en": "small roundish objects",
+    "t": "個 -ko",
+    "pron": null,
+    "note": "apples, sweets",
+    "section": "Numbers"
+   },
+   {
+    "en": "people",
+    "t": "人 -nin, 名 -mei (polite), 名様 -meisama (humble polite; use for others, but not yourself)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "small animals",
+    "t": "匹 -hiki, -biki, -piki",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "large animals",
+    "t": "頭 -tō",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "flat objects",
+    "t": "枚 -mai",
+    "pron": null,
+    "note": "papers, tickets",
+    "section": "Numbers"
+   },
+   {
+    "en": "long objects",
+    "t": "本 -hon, -bon, -pon",
+    "pron": null,
+    "note": "bottles, pens",
+    "section": "Numbers"
+   },
+   {
+    "en": "cups, glasses",
+    "t": "杯 -hai, -bai, -pai",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "nights of a stay",
+    "t": "泊 -haku, -paku",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "years",
+    "t": "歳 -sai",
+    "pron": null,
+    "note": "age",
+    "section": "Numbers"
+   },
+   {
+    "en": "1",
+    "t": "一つ hitotsu",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2",
+    "t": "二つ futatsu",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "3",
+    "t": "三つ mittsu",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "4",
+    "t": "四つ yottsu",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "5",
+    "t": "五つ itsutsu",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "6",
+    "t": "六つ muttsu",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "7",
+    "t": "七つ nanatsu",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "8",
+    "t": "八つ yattsu",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "9",
+    "t": "九つ kokonotsu",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10",
+    "t": "十 tou",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "0",
+    "t": "ゼロ or 〇 / 零 in finance",
+    "pron": "zero / maru / rei",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1",
+    "t": "一 / 壱",
+    "pron": "ichi",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2",
+    "t": "二 / 弐",
+    "pron": "ni",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "3",
+    "t": "三 / 参",
+    "pron": "san",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "4",
+    "t": "四 (yon or shi)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "5",
+    "t": "五",
+    "pron": "go",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "6",
+    "t": "六",
+    "pron": "roku",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "7",
+    "t": "七 (nana or shichi)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "8",
+    "t": "八",
+    "pron": "hachi",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "9",
+    "t": "九",
+    "pron": "kyū",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10",
+    "t": "十 / 拾",
+    "pron": "jū",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "11",
+    "t": "十一 / 拾壱",
+    "pron": "jū-ichi",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "12",
+    "t": "十二 / 拾弐",
+    "pron": "jū-ni",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "13",
+    "t": "十三 / 拾参",
+    "pron": "jū-san",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "14",
+    "t": "十四 / 拾四",
+    "pron": "jū-yon",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "15",
+    "t": "十五 / 拾五",
+    "pron": "jū-go",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "16",
+    "t": "十六 / 拾六",
+    "pron": "jū-roku",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "17",
+    "t": "十七 / 拾七",
+    "pron": "jū-nana",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "18",
+    "t": "十八 / 拾八",
+    "pron": "jū-hachi",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "19",
+    "t": "十九 / 拾九 (jū-kyū/jū-ku)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "20",
+    "t": "二十 / 弐拾",
+    "pron": "ni-jū",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "21",
+    "t": "二十一 / 弐拾壱",
+    "pron": "ni-jū-ichi",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "22",
+    "t": "二十二 / 弐拾弐",
+    "pron": "ni-jū-ni",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "23",
+    "t": "二十三 / 弐拾参",
+    "pron": "ni-jū-san",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "30",
+    "t": "三十 / 参拾",
+    "pron": "san-jū",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "40",
+    "t": "四十 / 四拾",
+    "pron": "yon-jū",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "50",
+    "t": "五十 / 五拾",
+    "pron": "go-jū",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "60",
+    "t": "六十 / 六拾",
+    "pron": "roku-jū",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "70",
+    "t": "七十 / 七拾",
+    "pron": "nana-jū",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "80",
+    "t": "八十 / 八拾",
+    "pron": "hachi-jū",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "90",
+    "t": "九十 / 九拾",
+    "pron": "kyū-jū",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100",
+    "t": "百",
+    "pron": "hyaku",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "200",
+    "t": "二百 / 弐百",
+    "pron": "nihyaku",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "300",
+    "t": "三百 / 参百",
+    "pron": "sambyaku",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "600",
+    "t": "六百",
+    "pron": "roppyaku",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "800",
+    "t": "八百",
+    "pron": "happyaku",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1000",
+    "t": "千",
+    "pron": "sen",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2000",
+    "t": "二千 / 弐千",
+    "pron": "ni-sen",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "3000",
+    "t": "三千 / 参千",
+    "pron": "san-zen",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10,000",
+    "t": "一万 / 壱万",
+    "pron": "ichi-man",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000",
+    "t": "百万",
+    "pron": "hyaku-man",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100,000,000",
+    "t": "一億 / 壱億",
+    "pron": "ichi-oku",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000,000",
+    "t": "十億 / 拾億",
+    "pron": "jū-oku",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000,000,000",
+    "t": "一兆 / 壱兆",
+    "pron": "itchō",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "0.5",
+    "t": "〇・五",
+    "pron": "rei ten go",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "0.56",
+    "t": "〇・五六",
+    "pron": "rei ten go-roku",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "number _____",
+    "t": "_____番",
+    "pron": "____ ban",
+    "note": "train, bus, etc.",
+    "section": "Numbers"
+   },
+   {
+    "en": "half",
+    "t": "半分",
+    "pron": "hambun",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "less",
+    "t": "少ない",
+    "pron": "sukunai",
+    "note": "few",
+    "section": "Numbers"
+   },
+   {
+    "en": "more",
+    "t": "多い",
+    "pron": "ōi",
+    "note": "many",
+    "section": "Numbers"
+   },
+   {
+    "en": "now",
+    "t": "今",
+    "pron": "ima",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "later",
+    "t": "後で",
+    "pron": "atode",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "before",
+    "t": "前に",
+    "pron": "mae ni",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "before ___",
+    "t": "___ の前に",
+    "pron": "___ no mae ni",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "morning",
+    "t": "朝 (colloquial) / 午前 (formal)",
+    "pron": "asa / gozen",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "noon",
+    "t": "昼 (hiru or o-hiru) / 正午",
+    "pron": "shōgo",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "afternoon",
+    "t": "昼 (hiru or hiruma) (colloquial) / 午後 (formal)",
+    "pron": "gogo",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "evening before sunset",
+    "t": "夕方",
+    "pron": "yūgata",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "night or after sunset",
+    "t": "夜",
+    "pron": "yoru",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "midnight or past 12AM",
+    "t": "真夜中",
+    "pron": "mayonaka",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "six o'clock in the morning",
+    "t": "朝6時",
+    "pron": "asa rokuji",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "nine o'clock AM",
+    "t": "午前9時",
+    "pron": "gozen kuji",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "noon",
+    "t": "正午",
+    "pron": "shōgo",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "one o'clock PM",
+    "t": "午後1時",
+    "pron": "gogo ichiji.",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock PM",
+    "t": "午後2時",
+    "pron": "gogo niji",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "midnight",
+    "t": "夜12時, 零時 / 0時, 24時",
+    "pron": "yoru jūniji / rēji / nijū yo ji",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "_____ second",
+    "t": "_____ 秒",
+    "pron": "byō",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ minute",
+    "t": "_____ 分 (fun or pun)",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ hour",
+    "t": "_____ 時間",
+    "pron": "jikan",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ day",
+    "t": "_____ 日間 (nichikan or (k)kakan, see note above, except for 一日 (one day))",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ week",
+    "t": "_____ 週間",
+    "pron": "shūkan",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ month",
+    "t": "_____ ヶ月",
+    "pron": "kagetsu",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ year",
+    "t": "_____ 年間",
+    "pron": "nenkan",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "today",
+    "t": "今日",
+    "pron": "kyō",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "yesterday",
+    "t": "昨日",
+    "pron": "kinō",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "the day before yesterday",
+    "t": "おととい",
+    "pron": "ototoi",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "tomorrow",
+    "t": "明日 (colloquial) / 明日 (formal)",
+    "pron": "ashita / asu",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "the day after tomorrow",
+    "t": "あさって",
+    "pron": "asatte",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "_____ days after tomorrow",
+    "t": "_____ 日後 (nichigo or (k)kago, see note above)",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "this week",
+    "t": "今週",
+    "pron": "konshū",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "last week",
+    "t": "先週",
+    "pron": "senshū",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "next week",
+    "t": "来週",
+    "pron": "raishū",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Sunday",
+    "t": "日曜日, abbreviated 日",
+    "pron": "nichiyōbi / nichi",
+    "note": null,
+    "section": "Days of the week"
+   },
+   {
+    "en": "Monday",
+    "t": "月曜日, abbreviated 月",
+    "pron": "getsuyōbi / getsu",
+    "note": null,
+    "section": "Days of the week"
+   },
+   {
+    "en": "Tuesday",
+    "t": "火曜日, abbreviated 火",
+    "pron": "kayōbi / ka",
+    "note": null,
+    "section": "Days of the week"
+   },
+   {
+    "en": "Wednesday",
+    "t": "水曜日, abbreviated 水",
+    "pron": "suiyōbi / sui",
+    "note": null,
+    "section": "Days of the week"
+   },
+   {
+    "en": "Thursday",
+    "t": "木曜日, abbreviated 木",
+    "pron": "mokuyōbi / moku",
+    "note": null,
+    "section": "Days of the week"
+   },
+   {
+    "en": "Friday",
+    "t": "金曜日, abbreviated 金",
+    "pron": "kin'yōbi / kin",
+    "note": null,
+    "section": "Days of the week"
+   },
+   {
+    "en": "Saturday",
+    "t": "土曜日, abbreviated 土",
+    "pron": "doyōbi / do",
+    "note": null,
+    "section": "Days of the week"
+   },
+   {
+    "en": "First day of the month",
+    "t": "1日",
+    "pron": "tsu'itachi",
+    "note": null,
+    "section": "Days of the month"
+   },
+   {
+    "en": "Second day of the month",
+    "t": "2日",
+    "pron": "futsuka",
+    "note": null,
+    "section": "Days of the month"
+   },
+   {
+    "en": "Third day of the month",
+    "t": "3日",
+    "pron": "mikka",
+    "note": null,
+    "section": "Days of the month"
+   },
+   {
+    "en": "Fourth day of the month",
+    "t": "4日",
+    "pron": "yokka",
+    "note": null,
+    "section": "Days of the month"
+   },
+   {
+    "en": "Fifth day of the month",
+    "t": "5日",
+    "pron": "itsuka",
+    "note": null,
+    "section": "Days of the month"
+   },
+   {
+    "en": "Sixth day of the month",
+    "t": "6日",
+    "pron": "mu'ika",
+    "note": null,
+    "section": "Days of the month"
+   },
+   {
+    "en": "Seventh day of the month",
+    "t": "7日",
+    "pron": "nanoka",
+    "note": null,
+    "section": "Days of the month"
+   },
+   {
+    "en": "Eighth day of the month",
+    "t": "8日",
+    "pron": "yōka",
+    "note": null,
+    "section": "Days of the month"
+   },
+   {
+    "en": "Ninth day of the month",
+    "t": "9日",
+    "pron": "kokonoka",
+    "note": null,
+    "section": "Days of the month"
+   },
+   {
+    "en": "Tenth day of the month",
+    "t": "10日",
+    "pron": "tōka",
+    "note": null,
+    "section": "Days of the month"
+   },
+   {
+    "en": "Eleventh day of the month",
+    "t": "11日",
+    "pron": "jū'ichinichi",
+    "note": null,
+    "section": "Days of the month"
+   },
+   {
+    "en": "Fourteenth day of the month",
+    "t": "14日",
+    "pron": "jū'yokka",
+    "note": null,
+    "section": "Days of the month"
+   },
+   {
+    "en": "Twentieth day of the month",
+    "t": "20日",
+    "pron": "hatsuka",
+    "note": null,
+    "section": "Days of the month"
+   },
+   {
+    "en": "Twenty-fourth day of the month",
+    "t": "24日",
+    "pron": "nijū'yokka",
+    "note": null,
+    "section": "Days of the month"
+   },
+   {
+    "en": "January",
+    "t": "1月",
+    "pron": "ichigatsu",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "February",
+    "t": "2月",
+    "pron": "nigatsu",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "March",
+    "t": "3月",
+    "pron": "sangatsu",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "April",
+    "t": "4月",
+    "pron": "shigatsu",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "May",
+    "t": "5月",
+    "pron": "gogatsu",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "June",
+    "t": "6月",
+    "pron": "rokugatsu",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "July",
+    "t": "7月",
+    "pron": "shichigatsu",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "August",
+    "t": "8月",
+    "pron": "hachigatsu",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "September",
+    "t": "9月",
+    "pron": "kugatsu",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "October",
+    "t": "10月",
+    "pron": "jūgatsu",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "November",
+    "t": "11月",
+    "pron": "jūichigatsu",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "December",
+    "t": "12月",
+    "pron": "jūnigatsu",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "Spring",
+    "t": "春",
+    "pron": "haru",
+    "note": null,
+    "section": "Seasons"
+   },
+   {
+    "en": "Summer",
+    "t": "夏",
+    "pron": "natsu",
+    "note": null,
+    "section": "Seasons"
+   },
+   {
+    "en": "Rainy season",
+    "t": "梅雨 (tsuyu, bai'u)",
+    "pron": null,
+    "note": null,
+    "section": "Seasons"
+   },
+   {
+    "en": "Autumn",
+    "t": "秋",
+    "pron": "aki",
+    "note": null,
+    "section": "Seasons"
+   },
+   {
+    "en": "Winter",
+    "t": "冬",
+    "pron": "fuyu",
+    "note": null,
+    "section": "Seasons"
+   },
+   {
+    "en": "Reiwa 令和",
+    "t": "add 2018 to the year in Reiwa, i.e. Reiwa 3 nen 令和3年 is 2021 in the Gregorian calendar.",
+    "pron": null,
+    "note": "1 May 2019 –",
+    "section": "Writing time and date"
+   },
+   {
+    "en": "Heisei 平成",
+    "t": "minus 12 from the year in Heisei and add 2000, i.e. Heisei 12 nen 平成12年 is 2000 in Gregorian calendar.",
+    "pron": null,
+    "note": "8 January 1989 – 30 April 2019",
+    "section": "Writing time and date"
+   },
+   {
+    "en": "Shōwa 昭和",
+    "t": "plus 1925 to the year in Shōwa, i.e. Shōwa 45 nen 昭和45年 is 1970 in Gregorian calendar.",
+    "pron": null,
+    "note": "25 December 1926 – 7 January 1989",
+    "section": "Writing time and date"
+   },
+   {
+    "en": "Taishō 大正",
+    "t": "plus 1911 to the year in Taishō, i.e. Taishō 9 nen 大正9年 is 1920 in Gregorian calendar.",
+    "pron": null,
+    "note": "30 July 1912 – 25 December 1926",
+    "section": "Writing time and date"
+   },
+   {
+    "en": "Meiji 明治",
+    "t": "minus 33 from the year in Meiji and add 1900, i.e. Meiji 33 nen 明治33年 is 1900 in Gregorian calendar.",
+    "pron": null,
+    "note": "28 October 1868 – 30 July 1912",
+    "section": "Writing time and date"
+   },
+   {
+    "en": "black",
+    "t": "黒 / ブラック",
+    "pron": "kuro / burakku",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "white",
+    "t": "白 / ホワイト",
+    "pron": "shiro / howaito",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "gray",
+    "t": "灰(色) / グレー",
+    "pron": "hai(iro) / gurē",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "red",
+    "t": "赤 / レッド",
+    "pron": "aka / reddo",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "blue",
+    "t": "青 / ブルー",
+    "pron": "ao / burū",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "yellow",
+    "t": "黄(色) / イエロー",
+    "pron": "ki(iro) / ierō",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "green",
+    "t": "緑 / グリーン",
+    "pron": "midori / guriin",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "orange",
+    "t": "橙 / オレンジ",
+    "pron": "daidai / orenji",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "purple",
+    "t": "紫 / パープル",
+    "pron": "murasaki / pāpuru",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "pink",
+    "t": "桃(色) / ピンク",
+    "pron": "momo(iro) / pinku",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "brown",
+    "t": "茶(色) / ブラウン",
+    "pron": "cha(iro) / buraun",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "silver",
+    "t": "銀(色) / シルバー",
+    "pron": "gin(iro) / sirubā",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "gold",
+    "t": "金(色) / ゴールド",
+    "pron": "kin(iro) / gōrudo",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "bus",
+    "t": "バス",
+    "pron": "basu",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "train",
+    "t": "電車",
+    "pron": "densha",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "metro / subway",
+    "t": "地下鉄",
+    "pron": "chikatetsu",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "tram / streetcar",
+    "t": "路面電車",
+    "pron": "romendensha",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "light rail",
+    "t": "ライトレール",
+    "pron": "raito rēru",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "bullet train",
+    "t": "新幹線",
+    "pron": "shinkansen",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "How much is a ticket to _____?",
+    "t": "_____ までいくらですか?",
+    "pron": "_____ made ikura desu ka?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "One ticket to _____, please.",
+    "t": "_____ まで一枚お願いします。",
+    "pron": "_____ made ichimai onegaishimasu.",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where does this train/bus go?",
+    "t": "この電車・バスはどこ行きですか?",
+    "pron": "Kono densha/basu wa doko yuki desu ka?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where is the train/bus to _____?",
+    "t": "_____ 行きの電車・バスはどこですか?",
+    "pron": "_____ yuki no densha/basu wa doko desu ka?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Does this train/bus stop in _____?",
+    "t": "この電車・バスは _____ に止まりますか?",
+    "pron": "Kono densha/basu wa _____ ni tomarimasu ka?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "When does the train/bus for _____ leave?",
+    "t": "_____ 行きの電車・バスは何時に出発しますか?",
+    "pron": "_____ yuki no densha/basu wa nanji ni shuppatsu shimasu ka?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "When will this train/bus arrive in _____?",
+    "t": "この電車・バスは何時に _____ に着きますか?",
+    "pron": "Kono densha/basu wa nanji ni _____ ni tsukimasu ka?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "How do I get to _____?",
+    "t": "_____ はどちらですか?",
+    "pron": "_____ wa dochira desu ka?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the train station?",
+    "t": "駅...?",
+    "pron": "eki...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the bus station?",
+    "t": "バス停...?",
+    "pron": "basu tei...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the airport?",
+    "t": "空港...?",
+    "pron": "kūkō...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...downtown?",
+    "t": "街の中心...?",
+    "pron": "machi no chūshin...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the youth hostel?",
+    "t": "ユースホステル...?",
+    "pron": "yūsu hosuteru...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the _____ hotel?",
+    "t": "_____ ホテル...?",
+    "pron": "hoteru...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the _____ embassy/consulate?",
+    "t": "_____大使館/領事館...?",
+    "pron": "_____ taishikan/ryōjikan...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Where are there a lot of _____",
+    "t": "_____が多い所はどこですか?",
+    "pron": "_____ga ooi tokoro wa doko desu ka?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...lodgings?",
+    "t": "宿...?",
+    "pron": "yado...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...restaurants?",
+    "t": "レストラン...?",
+    "pron": "resutoran...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...bars?",
+    "t": "バー...?",
+    "pron": "baa...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...sites to see?",
+    "t": "見物...?",
+    "pron": "mimono...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Where is _____?",
+    "t": "_____はどこですか?",
+    "pron": "_____ wa doko desu ka?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Is it far from here?",
+    "t": "ここから遠いですか?",
+    "pron": "Koko kara tooi desu ka?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Please show me on the map.",
+    "t": "地図で指して下さい。",
+    "pron": "Chizu de sashite kudasai.",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "street",
+    "t": "道",
+    "pron": "michi",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn left.",
+    "t": "左へ曲がってください。",
+    "pron": "Hidari e magatte kudasai.",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn right.",
+    "t": "右へ曲がってください。",
+    "pron": "Migi e magatte kudasai.",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "left",
+    "t": "左",
+    "pron": "hidari",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "right",
+    "t": "右",
+    "pron": "migi",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "in front of the _____",
+    "t": "_____の前",
+    "pron": "_____ no mae",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "behind the _____",
+    "t": "_____の後ろ",
+    "pron": "_____ no ushiro",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "straight ahead",
+    "t": "まっすぐ",
+    "pron": "massugu",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "towards the _____",
+    "t": "_____ へ向かって",
+    "pron": "e mukatte",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "past the _____",
+    "t": "_____ の先",
+    "pron": "no saki",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "before the _____",
+    "t": "_____ の前",
+    "pron": "no mae",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Watch for the _____.",
+    "t": "_____が目印です。",
+    "pron": "ga mejirushi desu.",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "intersection",
+    "t": "交差点",
+    "pron": "kōsaten",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "traffic light",
+    "t": "信号",
+    "pron": "shingou",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "inside",
+    "t": "中",
+    "pron": "naka",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "outside",
+    "t": "外",
+    "pron": "soto",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "north",
+    "t": "北",
+    "pron": "kita",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "south",
+    "t": "南",
+    "pron": "minami",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "east",
+    "t": "東",
+    "pron": "higashi",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "west",
+    "t": "西",
+    "pron": "nishi",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "uphill",
+    "t": "上り, also used for trains heading towards Tokyo",
+    "pron": "nobori",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "downhill",
+    "t": "下り, also used for trains coming from Tokyo",
+    "pron": "kudari",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Taxi!",
+    "t": "タクシー!",
+    "pron": "takushī!",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me to _____, please.",
+    "t": "_____までお願いします。",
+    "pron": "_____ made onegaishimasu.",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "How much does it cost to get to _____?",
+    "t": "_____ までいくらですか?",
+    "pron": "_____ made ikura desu ka",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me there, please.",
+    "t": "そこまでお願いします。",
+    "pron": "soko made onegaishimasu.",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Do you have any rooms available?",
+    "t": "空いてる部屋ありますか?",
+    "pron": "Aiteru heya arimasu ka?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "How much is a room for one person/two people?",
+    "t": "一人・二人用の部屋はいくらですか?",
+    "pron": "Hitori/futari-yō no heya wa ikura desu ka?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Is the room Japanese/Western style?",
+    "t": "和室/洋室ですか？",
+    "pron": "Washitsu/yōshitsu desu ka?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Does the room come with...",
+    "t": "部屋は... 付きですか?",
+    "pron": "Heya wa ___ tsuki desu ka?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bedsheets?",
+    "t": "シーツ...?",
+    "pron": "shītsu...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a bathroom?",
+    "t": "風呂場...?",
+    "pron": "furoba...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a telephone?",
+    "t": "電話...?",
+    "pron": "denwa...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a TV?",
+    "t": "テレビ?",
+    "pron": "terebi...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "May I see the room first?",
+    "t": "部屋を見てもいいですか?",
+    "pron": "Heya o mite mo ii desu ka?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have anything quieter?",
+    "t": "もっと[静かな]部屋ありますか?",
+    "pron": "Motto [shizuka na] heya arimasu ka?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bigger?",
+    "t": "広い...?",
+    "pron": "hiroi...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cleaner?",
+    "t": "きれいな...?",
+    "pron": "kirei na...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cheaper?",
+    "t": "安い...?",
+    "pron": "yasui...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "はい、これでいいです。",
+    "pron": "Hai, kore de ii desu.",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I will stay for _____ night(s).",
+    "t": "_____ 晩泊まります。",
+    "pron": "____ ban tomarimasu.",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you know another place to stay?",
+    "t": "他の宿はご存知ですか?",
+    "pron": "Hoka no yado wa gozonji desu ka?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have [a safe?]",
+    "t": "[金庫]ありますか?",
+    "pron": "[Kinko] arimasu ka?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...lockers?",
+    "t": "戸棚...?",
+    "pron": "todana...?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Is breakfast/supper included?",
+    "t": "朝食・夕食は付きますか?",
+    "pron": "Chōshoku/yūshoku wa tsukimasu ka?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "What time is breakfast/supper?",
+    "t": "朝食・夕食は何時ですか?",
+    "pron": "Chōshoku/yūshoku wa nanji desu ka?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Please clean my room.",
+    "t": "部屋を掃除してください。",
+    "pron": "Heya o sōji shite kudasai.",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Please wake me at _____.",
+    "t": "_____ に起こしてください。",
+    "pron": "____ ni okoshite kudasai.",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I want to check out.",
+    "t": "チェックアウトです。",
+    "pron": "Chekku auto (check out) desu.",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you accept American/Australian/Canadian dollars?",
+    "t": "アメリカ/オーストラリア/カナダドルは使えますか?",
+    "pron": "Amerika/ōsutoraria/kanada doru wa tsukaemasu ka?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept British pounds?",
+    "t": "イギリスポンドは使えますか？",
+    "pron": "Igirisu pondo wa tsukaemasu ka?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept credit cards?",
+    "t": "クレジットカードは使えますか？",
+    "pron": "Kurejitto kaado (credit card) wa tsukaemasu ka?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change money for me?",
+    "t": "お金両替できますか？",
+    "pron": "Okane ryōgae dekimasu ka?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get money changed?",
+    "t": "お金はどこで両替できますか？",
+    "pron": "Okane wa doko de ryōgae dekimasu ka?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change a traveler's check for me?",
+    "t": "トラベラーズチェックを両替できますか？",
+    "pron": "Torabarāsu chekku (traveler's check) wo ryōgae dekimasu ka?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get a traveler's check changed?",
+    "t": "トラベラーズチェックはどこで両替できますか？",
+    "pron": "Torabarāzu chekku (traveler's check) wa doko de ryōgae dekimasu ka?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "What is the exchange rate?",
+    "t": "為替レートはいくらですか？",
+    "pron": "Kawase rēto wa ikura desu ka?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where is an automatic teller machine (ATM)?",
+    "t": "ATM はどこにありますか？",
+    "pron": "ATM wa doko ni arimasuka?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Irasshai! or Irasshaimase!",
+    "t": "\"Come on in!\", said when a customer walks in. You're not expected to respond in any way, just take a seat.",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Arigatō gozaimashita!",
+    "t": "\"Thank you very much!\", said when a customer leaves.",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I'm hungry.",
+    "t": "お腹がすきました。",
+    "pron": "Onaka ga sukimashita.",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "A table for one person/two people, please.",
+    "t": "一人・二人です。",
+    "pron": "Hitori/futari desu.",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Please bring a menu.",
+    "t": "メニューを下さい。",
+    "pron": "Menu wo kudasai.",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look in the kitchen?",
+    "t": "調理場を見てもいいですか？",
+    "pron": "Chōriba wo mite mo ii desu ka?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a house specialty?",
+    "t": "お勧めはありますか？",
+    "pron": "O-susume wa arimasu ka?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a local specialty?",
+    "t": "この辺の名物はありますか？",
+    "pron": "Kono hen no mēbutsu wa arimasu ka?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Please choose for me.",
+    "t": "お任せします。",
+    "pron": "O-makase shimasu.",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I'm a vegetarian.",
+    "t": "ベジタリアンです。",
+    "pron": "Bejitarian desu.",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat pork.",
+    "t": "豚肉はだめです。",
+    "pron": "Butaniku wa dame desu.",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat beef.",
+    "t": "牛肉はだめです。",
+    "pron": "Gyūniku wa dame desu.",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat raw fish.",
+    "t": "生の魚はだめです。",
+    "pron": "Nama no sakana wa dame desu.",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Please do not use too much oil.",
+    "t": "油を控えて下さい。",
+    "pron": "Abura wo hikaete kudasai.",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "fixed-price meal",
+    "t": "定食",
+    "pron": "teishoku",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "à la carte",
+    "t": "一品料理",
+    "pron": "ippinryōri",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "breakfast",
+    "t": "朝食 / 朝ご飯",
+    "pron": "chōshoku / asagohan",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "lunch",
+    "t": "昼食 / 昼ご飯",
+    "pron": "chūshoku / hirugohan",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "light meal/snack",
+    "t": "軽食 / おやつ",
+    "pron": "keishoku / oyatsu",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "supper",
+    "t": "夕食 / 晩ご飯",
+    "pron": "yūshoku / bangohan",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Please bring _____.",
+    "t": "_____ を下さい。",
+    "pron": "_____ wo kudasai.",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want a dish containing _____.",
+    "t": "_____が入ってるものを下さい。",
+    "pron": "____ ga haitteru mono wo kudasai.",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "chicken",
+    "t": "鶏肉 / チキン",
+    "pron": "toriniku / chikin",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beef",
+    "t": "牛肉 / ビーフ",
+    "pron": "gyūniku / bīfu",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "pork",
+    "t": "豚肉 / ポーク",
+    "pron": "butaniku / pōku",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "mutton",
+    "t": "マトン / 羊肉",
+    "pron": "maton / yōniku",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "lamb",
+    "t": "ラム(肉)",
+    "pron": "ramu(-niku)",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "fish",
+    "t": "魚",
+    "pron": "sakana",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "ham",
+    "t": "ハム",
+    "pron": "hamu",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "sausage",
+    "t": "ソーセージ",
+    "pron": "sōsēji",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "cheese",
+    "t": "チーズ",
+    "pron": "chīzu",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "eggs",
+    "t": "卵 / 玉子",
+    "pron": "tamago",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salad",
+    "t": "サラダ",
+    "pron": "sarada",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) vegetables",
+    "t": "(新鮮な)野菜",
+    "pron": "(shinsen-na) yasai",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) fruit",
+    "t": "(新鮮な)果物",
+    "pron": "(shinsen-na) kudamono",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "bread",
+    "t": "パン",
+    "pron": "pan",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "toast",
+    "t": "トースト",
+    "pron": "tōsuto",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "noodles",
+    "t": "麺類",
+    "pron": "menrui",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "pasta",
+    "t": "パスタ",
+    "pron": "pasuta",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "cooked rice",
+    "t": "ご飯",
+    "pron": "gohan",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "raw rice",
+    "t": "米",
+    "pron": "kome",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "soup",
+    "t": "スープ:",
+    "pron": "sūpu",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beans",
+    "t": "豆",
+    "pron": "mame",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a glass/cup of _____?",
+    "t": "_____ を一杯下さい。",
+    "pron": "____ wo ippai kudasai.",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a bottle of _____?",
+    "t": "_____ を一本下さい。",
+    "pron": "_____ wo ippon kudasai.",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "coffee",
+    "t": "コーヒー",
+    "pron": "kōhī",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "green tea",
+    "t": "緑茶 / お茶",
+    "pron": "ryokucha / ocha",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "black tea",
+    "t": "紅茶",
+    "pron": "kōcha",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "juice",
+    "t": "ジュース / 果汁",
+    "pron": "jūsu / kajū",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "milk",
+    "t": "ミルク / 牛乳 (The latter specifically refers to cow's milk.)",
+    "pron": "miruku / gyūnyū",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "water",
+    "t": "水",
+    "pron": "mizu",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beer",
+    "t": "ビール",
+    "pron": "bīru",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "red/white wine",
+    "t": "赤/白ワイン",
+    "pron": "aka/shiro wain",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Do you have _____?",
+    "t": "_____ はありますか?",
+    "pron": "_____ wa arimasu ka?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "chopsticks",
+    "t": "お箸",
+    "pron": "o-hashi",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "fork",
+    "t": "フォーク",
+    "pron": "fōku",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "spoon",
+    "t": "スプーン",
+    "pron": "supūn",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "sugar",
+    "t": "砂糖",
+    "pron": "satō",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salt",
+    "t": "塩",
+    "pron": "shio",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "black pepper",
+    "t": "胡椒",
+    "pron": "koshō",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "soy sauce",
+    "t": "醤油",
+    "pron": "shōyu",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "ashtray",
+    "t": "灰皿",
+    "pron": "haizara",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Excuse me, waiter?",
+    "t": "すみません。",
+    "pron": "sumimasen",
+    "note": "getting attention of server",
+    "section": "Eating"
+   },
+   {
+    "en": "",
+    "t": "いただきます。(itadakimasu)",
+    "pron": null,
+    "note": "when starting a meal",
+    "section": "Eating"
+   },
+   {
+    "en": "It was delicious.",
+    "t": "ご馳走さまでした。",
+    "pron": "Gochisōsama deshita.",
+    "note": "when finishing a meal",
+    "section": "Eating"
+   },
+   {
+    "en": "Please clear the plates.",
+    "t": "お皿を下げてください。",
+    "pron": "Osara o sagete kudasai.",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "The check, please.",
+    "t": "お勘定お願いします。 / 会計お願いします。",
+    "pron": "O-kanjo onegaishimasu. / Kaikei onegaishimasu",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Telephone",
+    "t": "電話 denwa",
+    "pron": null,
+    "note": null,
+    "section": "On the phone"
+   },
+   {
+    "en": "Mobile phone",
+    "t": "携帯(電話) kētai(denwa)",
+    "pron": null,
+    "note": null,
+    "section": "On the phone"
+   },
+   {
+    "en": "Telephone number",
+    "t": "電話番号 denwa bangō",
+    "pron": null,
+    "note": null,
+    "section": "On the phone"
+   },
+   {
+    "en": "Phone book",
+    "t": "電話帳 denwa chō",
+    "pron": null,
+    "note": null,
+    "section": "On the phone"
+   },
+   {
+    "en": "Answering machine",
+    "t": "留守番電話 rusuban denwa",
+    "pron": null,
+    "note": null,
+    "section": "On the phone"
+   },
+   {
+    "en": "Hello",
+    "t": "もしもし moshi moshi",
+    "pron": null,
+    "note": "only on the phone",
+    "section": "On the phone"
+   },
+   {
+    "en": "May I speak to....",
+    "t": "... をお願いします。... wo onegaishimasu.",
+    "pron": null,
+    "note": null,
+    "section": "On the phone"
+   },
+   {
+    "en": "Is... there?",
+    "t": "... はいらっしゃいますか？... wa irasshaimasu ka?",
+    "pron": null,
+    "note": null,
+    "section": "On the phone"
+   },
+   {
+    "en": "Who is calling?",
+    "t": "どなたですか？ Donata desu ka?",
+    "pron": null,
+    "note": null,
+    "section": "On the phone"
+   },
+   {
+    "en": "One moment, please.",
+    "t": "ちょっとお待ちください。 Chotto omachi kudasai.",
+    "pron": null,
+    "note": null,
+    "section": "On the phone"
+   },
+   {
+    "en": "... is not here right now.",
+    "t": "... は今いません。... wa ima imasen.",
+    "pron": null,
+    "note": null,
+    "section": "On the phone"
+   },
+   {
+    "en": "I will call you again later.",
+    "t": "後でまた電話します。 Ato de mata denwa shimasu.",
+    "pron": null,
+    "note": null,
+    "section": "On the phone"
+   },
+   {
+    "en": "I got the wrong number.",
+    "t": "間違えました。 Machigaemashita.",
+    "pron": null,
+    "note": null,
+    "section": "On the phone"
+   },
+   {
+    "en": "The line is busy.",
+    "t": "話し中です。 Hanashichū desu.",
+    "pron": null,
+    "note": null,
+    "section": "On the phone"
+   },
+   {
+    "en": "What is your phone number?",
+    "t": "電話番号は何番ですか？ Denwa bangō wa nanban desu ka?",
+    "pron": null,
+    "note": null,
+    "section": "On the phone"
+   },
+   {
+    "en": "atsukan",
+    "t": "熱燗 Heated sake. Recommended only in winter with cheap sake.",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "nurukan",
+    "t": "ぬる燗 Heated sake in luke warm temperature below 40C. Recommended for any season with average sake.",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "hiya",
+    "t": "冷や Sake at room temperature.",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "reishu",
+    "t": "冷酒 Chilled sake. The way to drink better sake.",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "choko",
+    "t": "ちょこ A tiny gulp-sized ceramic cup for sake.",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "masu",
+    "t": "升 A square wooden box traditionally used to drink chilled sake, also contains one gō. Drink from the corner. Also used as a \"spiller\" to overflow your glass of hiya as a compliment. You can prevent to spill by sipping with the masu placed on the table.",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "tokkuri",
+    "t": "徳利 A small ceramic jug used to pour sake, contains around one or two gō/gōs",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "ichigō",
+    "t": "一合 The standard measure for servings of sake, around 180 milliliters.",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "isshōbin",
+    "t": "一升瓶 The standard sake bottle, containing 10 gō, ie. 1.8 liters.",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Do you serve alcohol?",
+    "t": "お酒ありますか?",
+    "pron": "O-sake arimasu ka?",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Is there table service?",
+    "t": "テーブルサービスありますか?",
+    "pron": "Tēburu sābisu arimasu ka?",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A beer/two beers, please.",
+    "t": "ビール一杯・二杯下さい。",
+    "pron": "Biiru ippai/nihai kudasai.",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A glass of red/white wine, please.",
+    "t": "赤・白ワイン一杯下さい。",
+    "pron": "Aka/shiro wain ippai kudasai.",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A mug (of beer), please.",
+    "t": "(ビールの)ジョッキ下さい。",
+    "pron": "(Bīru no) jokki kudasai.",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A bottle, please.",
+    "t": "ビン下さい。",
+    "pron": "Bin kudasai.",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "_____ (hard liquor) and _____ (mixer), please.",
+    "t": "_____ と _____ 下さい。",
+    "pron": "_____ to _____ kudasai.",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "sake",
+    "t": "日本酒",
+    "pron": "nihonshu",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Japanese liquor",
+    "t": "焼酎",
+    "pron": "shōchū",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "whiskey",
+    "t": "ウイスキー",
+    "pron": "uisukii",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "vodka",
+    "t": "ウォッカ",
+    "pron": "wokka",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "rum",
+    "t": "ラム",
+    "pron": "ramu",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "water",
+    "t": "水",
+    "pron": "mizu",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "club soda",
+    "t": "ソーダ",
+    "pron": "sōda",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "tonic water",
+    "t": "トニックウォーター",
+    "pron": "tonikku wōtā",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "orange juice",
+    "t": "オレンジジュース",
+    "pron": "orenji jūsu",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "cola",
+    "t": "コーラ",
+    "pron": "kōra",
+    "note": "soda",
+    "section": "Bars"
+   },
+   {
+    "en": "with ice",
+    "t": "オンザロック",
+    "pron": "onzarokku (on the rocks)",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have any bar snacks?",
+    "t": "おつまみありますか?",
+    "pron": "O-tsumami arimasu ka?",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "One more, please.",
+    "t": "もう一つください。",
+    "pron": "Mō hitotsu kudasai.",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Another round, please.",
+    "t": "みんなに同じものを一杯ずつください。",
+    "pron": "Minna ni onaji mono o ippai zutsu kudasai.",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "When is closing time?",
+    "t": "閉店は何時ですか?",
+    "pron": "Heiten wa nanji desuka?",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have this in my size?",
+    "t": "私のサイズでありますか？",
+    "pron": "Watashi no saizu de arimasu ka?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "How much is this?",
+    "t": "いくらですか？",
+    "pron": "Ikura desu ka?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "That's too expensive.",
+    "t": "高過ぎます。",
+    "pron": "Takasugimasu.",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Would you take _____?",
+    "t": "_____円(で)はどうですか？",
+    "pron": "_____ yen (de) wa dō desu ka?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "expensive",
+    "t": "高い",
+    "pron": "takai",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "cheap",
+    "t": "安い",
+    "pron": "yasui",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I can't afford it.",
+    "t": "そんなにお金がありません。",
+    "pron": "Sonna ni okane ga arimasen.",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I don't want it.",
+    "t": "要りません。",
+    "pron": "Irimasen.",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "You're cheating me, aren't you?",
+    "t": "騙してるでしょう？ Use with caution!",
+    "pron": "Damashiteru deshō?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I'm not interested.",
+    "t": "興味ありません。",
+    "pron": "Kyōmi arimasen.",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "はい、それにします。",
+    "pron": "Hai, sore ni shimasu.",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Can I have a bag?",
+    "t": "袋を貰えますか？ or 袋をください",
+    "pron": "Fukuro o moraemasu ka? / Fukuro o kudasai",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Do you ship (overseas)?",
+    "t": "海外へ発送出来ますか？",
+    "pron": "Kaigai e hassō dekimasu ka?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I need...",
+    "t": "___が欲しいです。",
+    "pron": "____ ga hoshii desu.",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...spectacles.",
+    "t": "眼鏡",
+    "pron": "megane",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...toothpaste.",
+    "t": "歯磨き粉",
+    "pron": "hamigakiko",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a toothbrush.",
+    "t": "歯ブラシ",
+    "pron": "ha-burashi",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...tampons.",
+    "t": "タンポン",
+    "pron": "tampon",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...soap.",
+    "t": "洗剤(senzai, liquid or powder ), 石鹸 (sekken, bar soap)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...shampoo.",
+    "t": "シャンプー",
+    "pron": "shampū",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...pain reliever.",
+    "t": "鎮痛剤",
+    "pron": "chintsūzai",
+    "note": "e.g., aspirin or ibuprofen",
+    "section": "Shopping"
+   },
+   {
+    "en": "...cold medicine.",
+    "t": "風邪薬",
+    "pron": "kazegusuri",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...stomach medicine.",
+    "t": "胃腸薬",
+    "pron": "ichōyaku",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a razor.",
+    "t": "剃刀",
+    "pron": "kamisori",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an umbrella.",
+    "t": "傘",
+    "pron": "kasa",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...sunblock lotion.",
+    "t": "日焼け止め",
+    "pron": "hiyakedome",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a postcard.",
+    "t": "葉書",
+    "pron": "hagaki",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...postage stamps.",
+    "t": "切手",
+    "pron": "kitte",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...batteries.",
+    "t": "電池",
+    "pron": "denchi",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...writing paper.",
+    "t": "紙",
+    "pron": "kami",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a pen.",
+    "t": "ペン",
+    "pron": "pen",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a pencil.",
+    "t": "鉛筆",
+    "pron": "empitsu",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language books.",
+    "t": "英語の本",
+    "pron": "eigo no hon",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language magazines.",
+    "t": "英語の雑誌",
+    "pron": "eigo no zasshi",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-language newspaper.",
+    "t": "英字新聞",
+    "pron": "ēji shinbun",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a Japanese-English dictionary.",
+    "t": "和英辞典",
+    "pron": "waē jiten",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-Japanese dictionary.",
+    "t": "英和辞典",
+    "pron": "ēwa jiten",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Are you married?",
+    "t": "結婚していますか?",
+    "pron": "Kekkon shiteimasu ka?",
+    "note": null,
+    "section": "Family"
+   },
+   {
+    "en": "I am married.",
+    "t": "結婚しています。",
+    "pron": "Kekkon shiteimasu.",
+    "note": null,
+    "section": "Family"
+   },
+   {
+    "en": "I am single.",
+    "t": "独身です。",
+    "pron": "Dokushin desu",
+    "note": null,
+    "section": "Family"
+   },
+   {
+    "en": "Do you have brothers and sisters?",
+    "t": "兄弟はいますか?",
+    "pron": "Kyōdai wa imasu ka?",
+    "note": null,
+    "section": "Family"
+   },
+   {
+    "en": "Do you have children?",
+    "t": "子供はいますか?",
+    "pron": "Kodomo wa imasu ka?",
+    "note": null,
+    "section": "Family"
+   },
+   {
+    "en": "Father",
+    "t": "父",
+    "pron": "chichi",
+    "note": null,
+    "section": "Talking about your own family"
+   },
+   {
+    "en": "Mother",
+    "t": "母",
+    "pron": "haha",
+    "note": null,
+    "section": "Talking about your own family"
+   },
+   {
+    "en": "Older Brother",
+    "t": "兄",
+    "pron": "ani",
+    "note": null,
+    "section": "Talking about your own family"
+   },
+   {
+    "en": "Older Sister",
+    "t": "姉",
+    "pron": "ane",
+    "note": null,
+    "section": "Talking about your own family"
+   },
+   {
+    "en": "Younger Brother",
+    "t": "弟",
+    "pron": "otōto",
+    "note": null,
+    "section": "Talking about your own family"
+   },
+   {
+    "en": "Younger Sister",
+    "t": "妹",
+    "pron": "imōto",
+    "note": null,
+    "section": "Talking about your own family"
+   },
+   {
+    "en": "Grandfather",
+    "t": "祖父",
+    "pron": "sofu",
+    "note": null,
+    "section": "Talking about your own family"
+   },
+   {
+    "en": "Grandmother",
+    "t": "祖母",
+    "pron": "sobo",
+    "note": null,
+    "section": "Talking about your own family"
+   },
+   {
+    "en": "Uncle",
+    "t": "叔父/伯父",
+    "pron": "oji",
+    "note": null,
+    "section": "Talking about your own family"
+   },
+   {
+    "en": "Aunt",
+    "t": "叔母/伯母",
+    "pron": "oba",
+    "note": null,
+    "section": "Talking about your own family"
+   },
+   {
+    "en": "Husband",
+    "t": "夫 / 主人",
+    "pron": "otto / shujin",
+    "note": null,
+    "section": "Talking about your own family"
+   },
+   {
+    "en": "Wife",
+    "t": "妻 / 家内",
+    "pron": "tsuma / kanai",
+    "note": null,
+    "section": "Talking about your own family"
+   },
+   {
+    "en": "Son",
+    "t": "息子",
+    "pron": "musuko",
+    "note": null,
+    "section": "Talking about your own family"
+   },
+   {
+    "en": "Daughter",
+    "t": "娘",
+    "pron": "musume",
+    "note": null,
+    "section": "Talking about your own family"
+   },
+   {
+    "en": "Grandchild",
+    "t": "孫",
+    "pron": "mago",
+    "note": null,
+    "section": "Talking about your own family"
+   },
+   {
+    "en": "Father",
+    "t": "お父さん",
+    "pron": "otōsan",
+    "note": null,
+    "section": "Talking about another's family"
+   },
+   {
+    "en": "Mother",
+    "t": "お母さん",
+    "pron": "okāsan",
+    "note": null,
+    "section": "Talking about another's family"
+   },
+   {
+    "en": "Older Brother",
+    "t": "お兄さん",
+    "pron": "onīsan",
+    "note": null,
+    "section": "Talking about another's family"
+   },
+   {
+    "en": "Older Sister",
+    "t": "お姉さん",
+    "pron": "onēsan",
+    "note": null,
+    "section": "Talking about another's family"
+   },
+   {
+    "en": "Younger Brother",
+    "t": "弟さん",
+    "pron": "otōtosan",
+    "note": null,
+    "section": "Talking about another's family"
+   },
+   {
+    "en": "Younger Sister",
+    "t": "妹さん",
+    "pron": "imōtosan",
+    "note": null,
+    "section": "Talking about another's family"
+   },
+   {
+    "en": "Grandfather",
+    "t": "おじいさん",
+    "pron": "ojīsan",
+    "note": null,
+    "section": "Talking about another's family"
+   },
+   {
+    "en": "Grandmother",
+    "t": "おばあさん",
+    "pron": "obāsan",
+    "note": null,
+    "section": "Talking about another's family"
+   },
+   {
+    "en": "Uncle",
+    "t": "おじさん",
+    "pron": "ojisan",
+    "note": null,
+    "section": "Talking about another's family"
+   },
+   {
+    "en": "Aunt",
+    "t": "おばさん",
+    "pron": "obasan",
+    "note": null,
+    "section": "Talking about another's family"
+   },
+   {
+    "en": "Husband",
+    "t": "ご主人",
+    "pron": "goshujin",
+    "note": null,
+    "section": "Talking about another's family"
+   },
+   {
+    "en": "Wife",
+    "t": "奥さん",
+    "pron": "okusan",
+    "note": null,
+    "section": "Talking about another's family"
+   },
+   {
+    "en": "Son",
+    "t": "息子さん",
+    "pron": "musukosan",
+    "note": null,
+    "section": "Talking about another's family"
+   },
+   {
+    "en": "Daughter",
+    "t": "お嬢さん",
+    "pron": "ojōsan",
+    "note": null,
+    "section": "Talking about another's family"
+   },
+   {
+    "en": "Grandchild",
+    "t": "お孫さん",
+    "pron": "omagosan",
+    "note": null,
+    "section": "Talking about another's family"
+   },
+   {
+    "en": "I want to rent a car.",
+    "t": "レンタカーお願いします。 0:01",
+    "pron": "Rentakā (rent-a-car) onegaishimasu.",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Can I get insurance?",
+    "t": "保険入れますか? 0:12",
+    "pron": "Hoken hairemasu ka?",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Do you have a driver's license?",
+    "t": "免許証を持っていますか? 0:38",
+    "pron": "Menkyoshō wo motteimasu ka?",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "stop",
+    "t": "止まれ／とまれ 0:40",
+    "pron": "tomare",
+    "note": "on a street sign",
+    "section": "Driving"
+   },
+   {
+    "en": "one way",
+    "t": "一方通行 0:51",
+    "pron": "ippō tsūkō",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "caution",
+    "t": "徐行 1:05",
+    "pron": "jokō",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "road blocked",
+    "t": "通行止め 1:16",
+    "pron": "tsūkōdome",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "no parking",
+    "t": "駐車禁止 1:20",
+    "pron": "chūsha kinshi",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "speed limit",
+    "t": "制限速度 1:23",
+    "pron": "seigen sokudo",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "gas (petrol) station",
+    "t": "ガソリンスタンド 1:40",
+    "pron": "gasorin sutando",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "petrol",
+    "t": "ガソリン 52:33",
+    "pron": "gasorin",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "diesel",
+    "t": "軽油/ディーゼル 1:02:31",
+    "pron": "keiyu / diizeru",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "I haven't done anything (wrong).",
+    "t": "何も(悪いことを)していません。",
+    "pron": "Nani mo (warui koto wo) shiteimasen.",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "It was a misunderstanding.",
+    "t": "誤解でした。",
+    "pron": "Gokai deshita.",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Where are you taking me?",
+    "t": "どこへ連れて行くのですか？",
+    "pron": "Doko e tsurete yukuno desu ka?",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Am I under arrest?",
+    "t": "私は逮捕されてるのですか？",
+    "pron": "Watashi wa taiho sareteruno desu ka?",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I am a citizen of ____.",
+    "t": "____ の国民です。",
+    "pron": "____ no kokumin desu.",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to meet with the ____ embassy.",
+    "t": "____ 大使館と会わせて下さい。",
+    "pron": "____ taishikan to awasete kudasai.",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to meet with a lawyer.",
+    "t": "弁護士と会わせて下さい。",
+    "pron": "Bengoshi to awasete kudasai.",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Can it be settled with a fine?",
+    "t": "罰金で済みますか？ Note: You can say this to a traffic cop, but bribery is highly unlikely to work in Japan.",
+    "pron": "Bakkin de sumimasu ka?",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "コンビニ konbini",
+    "t": "→ コンビニエンスストア konbiniensu sutoa, convenience store.",
+    "pron": null,
+    "note": null,
+    "section": "Typical Japanese expressions"
+   },
+   {
+    "en": "デジカメ deji kame",
+    "t": "→ デジタルカメラ dejitaru kamera, a digital camera.",
+    "pron": null,
+    "note": null,
+    "section": "Typical Japanese expressions"
+   },
+   {
+    "en": "パソコン pasokon",
+    "t": "→ パーソナルコンピューター pāsonaru konpyūtā, a personal computer. ノート nōto stands for notebooks.",
+    "pron": null,
+    "note": null,
+    "section": "Typical Japanese expressions"
+   },
+   {
+    "en": "プリクラ purikura",
+    "t": "→ プリントクラブ purinto kurabu or \"print club\". A sort of extremely flashy photo booth and a favourite pastime for many.",
+    "pron": null,
+    "note": null,
+    "section": "Typical Japanese expressions"
+   },
+   {
+    "en": "リモコン rimokon",
+    "t": "→ リモートコントロール rimōto kontorōru, remote control",
+    "pron": null,
+    "note": null,
+    "section": "Typical Japanese expressions"
+   },
+   {
+    "en": "ケイワイ kei wai",
+    "t": "→ 空気読めない kūki yomenai, \"can't read the air\", meaning an unperceptive person who can't read between the lines/can't keep up with a conversation.",
+    "pron": null,
+    "note": null,
+    "section": "Typical Japanese expressions"
+   },
+   {
+    "en": "\"That's how it is, isn't it?\" General agreement. Especially old people can be heard going sō desu ne back and forth quite a few times.",
+    "t": "そうですね。 Sō desu ne.",
+    "pron": null,
+    "note": null,
+    "section": "Typical Japanese expressions"
+   },
+   {
+    "en": "\"I have made you wait (terribly) long.\" Used as an excuse after any amount of downtime, even just seconds. Often also used as a starter to get things going again.",
+    "t": "（大変）お待たせしました。 (Taihen) omataseshimashita.",
+    "pron": null,
+    "note": null,
+    "section": "Typical Japanese expressions"
+   },
+   {
+    "en": "\"It's been honorably tiresome.\" To colleagues in the sense of \"you gave it all, good work\", but more generally at the end of almost any activity.",
+    "t": "お疲れさまでした。 Otsukaresama deshita.",
+    "pron": null,
+    "note": null,
+    "section": "Typical Japanese expressions"
+   },
+   {
+    "en": "頑張って！ Ganbatte!",
+    "t": "\"Give it your best!\" Meant to be encouraging and motivating. 頑張れ！ Ganbare! in stronger cheering.",
+    "pron": null,
+    "note": null,
+    "section": "Typical Japanese expressions"
+   },
+   {
+    "en": "\"I will receive.\" To yourself before starting to eat or when accepting something offered to you.",
+    "t": "いただきます。 Itadakimasu.",
+    "pron": null,
+    "note": null,
+    "section": "Typical Japanese expressions"
+   },
+   {
+    "en": "\"I will trouble you.\" or \"I will be impolite.\" When entering your superiors room or an unfamiliar house, when trying to get someone's attention or generally when interrupting someone.",
+    "t": "失礼します。 Shitsurei shimasu.",
+    "pron": null,
+    "note": null,
+    "section": "Typical Japanese expressions"
+   },
+   {
+    "en": "\"I have troubled you.\" or \"Excuse my impoliteness.\" When leaving your superiors room or an unfamiliar house or generally as \"Sorry to have bothered you, carry on.\"",
+    "t": "失礼しました。 Shitsurei shimashita.",
+    "pron": null,
+    "note": null,
+    "section": "Typical Japanese expressions"
+   },
+   {
+    "en": "\"It is alright.\" For general reassurance. Used with desu ka? to inquire if something or somebody is alright.",
+    "t": "大丈夫。 Daijōbu.",
+    "pron": null,
+    "note": null,
+    "section": "Typical Japanese expressions"
+   },
+   {
+    "en": "\"Great!\", \"Incredible!\" Very popular amongst girls and greatly overused.",
+    "t": "凄い！ Sugoi!",
+    "pron": null,
+    "note": null,
+    "section": "Typical Japanese expressions"
+   },
+   {
+    "en": "\"How cute!\" See sugoi.",
+    "t": "可愛い！ Kawaii!",
+    "pron": null,
+    "note": null,
+    "section": "Typical Japanese expressions"
+   },
+   {
+    "en": "\"Reallyyyyyyy~?\" Almost a standard reaction to any kind of news. Can be lengthened indefinitely and is hence useful to stall for time when thinking about a real answer.",
+    "t": "ええぇ〜 Eee~",
+    "pron": null,
+    "note": null,
+    "section": "Typical Japanese expressions"
+   },
+   {
+    "en": "\"Lie!\" Doesn't necessarily accuse one of lying, usually used in the sense of \"Seriously?!\"",
+    "t": "ウソ！ Uso!",
+    "pron": null,
+    "note": null,
+    "section": "Typical Japanese expressions"
+   },
+   {
+    "en": "Can you see the apple?",
+    "t": "りんごをご覧になりますか？ Ringo wo goran ni narimasuka?",
+    "pron": "respectful",
+    "note": null,
+    "section": "Polite form"
+   },
+   {
+    "en": "I see the apple.",
+    "t": "りんごを拝見します。 Ringo wo haiken shimasu.",
+    "pron": "humble",
+    "note": null,
+    "section": "Polite form"
+   },
+   {
+    "en": "He also sees the apple.",
+    "t": "彼もりんごを見ます。 Kare mo ringo wo mimasu.",
+    "pron": "polite",
+    "note": null,
+    "section": "Polite form"
+   },
+   {
+    "en": "to be",
+    "t": "aru (ある) → gozaimasu (ございます)",
+    "pron": null,
+    "note": null,
+    "section": "Polite form"
+   },
+   {
+    "en": "to die",
+    "t": "shinu (死ぬ) → nakunaru (亡くなる)",
+    "pron": null,
+    "note": null,
+    "section": "Polite form"
+   },
+   {
+    "en": "good",
+    "t": "ii/yoi (いい/良い) → yoroshii (よろしい)",
+    "pron": null,
+    "note": null,
+    "section": "Polite form"
+   },
+   {
+    "en": "アジア Ajia",
+    "t": "Asia 「亜」",
+    "pron": null,
+    "note": null,
+    "section": "Country and territory names"
+   },
+   {
+    "en": "日本 Nihon/Nippon, 日本国 Nihon-koku",
+    "t": "Japan 「日」",
+    "pron": null,
+    "note": null,
+    "section": "Country and territory names"
+   },
+   {
+    "en": "中国 Chūgoku",
+    "t": "China (or, confusingly, Western Honshu) 「中」",
+    "pron": null,
+    "note": null,
+    "section": "Country and territory names"
+   },
+   {
+    "en": "台湾 Taiwan",
+    "t": "Taiwan 「台」",
+    "pron": null,
+    "note": null,
+    "section": "Country and territory names"
+   },
+   {
+    "en": "香港 Honkon",
+    "t": "Hong Kong 「港」(rare)",
+    "pron": null,
+    "note": null,
+    "section": "Country and territory names"
+   },
+   {
+    "en": "韓国 Kankoku",
+    "t": "South Korea 「韓」",
+    "pron": null,
+    "note": null,
+    "section": "Country and territory names"
+   },
+   {
+    "en": "北朝鮮 Kitachōsen",
+    "t": "North Korea 「朝」",
+    "pron": null,
+    "note": null,
+    "section": "Country and territory names"
+   },
+   {
+    "en": "インド Indo",
+    "t": "India (not an abbreviation of Indonesia) 「印」",
+    "pron": null,
+    "note": null,
+    "section": "Country and territory names"
+   },
+   {
+    "en": "Indonesia",
+    "t": "インドネシア Indoneshia",
+    "pron": null,
+    "note": null,
+    "section": "Country and territory names"
+   },
+   {
+    "en": "タイ Tai",
+    "t": "Thailand 「泰」(rare)",
+    "pron": null,
+    "note": null,
+    "section": "Country and territory names"
+   },
+   {
+    "en": "トルコ Toruko",
+    "t": "Turkey 「土」",
+    "pron": null,
+    "note": null,
+    "section": "Country and territory names"
+   },
+   {
+    "en": "United Arab Emirates",
+    "t": "アラブ首長国連邦 Arabu-shuchōkoku-rempō",
+    "pron": null,
+    "note": null,
+    "section": "Country and territory names"
+   },
+   {
+    "en": "Israel",
+    "t": "イスラエル Isuraeru",
+    "pron": null,
+    "note": null,
+    "section": "Country and territory names"
+   },
+   {
+    "en": "ヨーロッパ Yōroppa",
+    "t": "Europe 「欧」",
+    "pron": null,
+    "note": null,
+    "section": "Country and territory names"
+   },
+   {
+    "en": "ドイツ Doitsu",
+    "t": "Germany 「独」",
+    "pron": null,
+    "note": "derived from 'Deutsche'",
+    "section": "Country and territory names"
+   },
+   {
+    "en": "イギリス Igirisu (derived from 'English'), 英国 Eikoku",
+    "t": "United Kingdom 「英」",
+    "pron": null,
+    "note": "written",
+    "section": "Country and territory names"
+   },
+   {
+    "en": "フランス Furansu",
+    "t": "France 「仏」",
+    "pron": null,
+    "note": null,
+    "section": "Country and territory names"
+   },
+   {
+    "en": "イタリア Itaria",
+    "t": "Italy 「伊」",
+    "pron": null,
+    "note": null,
+    "section": "Country and territory names"
+   },
+   {
+    "en": "スペイン Supein",
+    "t": "Spain 「西」",
+    "pron": null,
+    "note": null,
+    "section": "Country and territory names"
+   },
+   {
+    "en": "オランダ Oranda",
+    "t": "The Netherlands 「蘭」",
+    "pron": null,
+    "note": "derived from 'Holland'",
+    "section": "Country and territory names"
+   },
+   {
+    "en": "ベルギー Berugī",
+    "t": "Belgium 「白」(rare)",
+    "pron": null,
+    "note": null,
+    "section": "Country and territory names"
+   },
+   {
+    "en": "ハンガリー Hangarī",
+    "t": "Hungary 「洪」(rare)",
+    "pron": null,
+    "note": null,
+    "section": "Country and territory names"
+   },
+   {
+    "en": "ロシア Roshia",
+    "t": "Russia 「露」",
+    "pron": null,
+    "note": null,
+    "section": "Country and territory names"
+   },
+   {
+    "en": "アメリカ Amerika, 米国 Beikoku",
+    "t": "United States of America (not the whole American continent) 「米」",
+    "pron": null,
+    "note": "written",
+    "section": "Country and territory names"
+   },
+   {
+    "en": "Africa",
+    "t": "アフリカ Afurika",
+    "pron": null,
+    "note": null,
+    "section": "Country and territory names"
+   },
+   {
+    "en": "Egypt",
+    "t": "エジプト Ejiputo",
+    "pron": null,
+    "note": null,
+    "section": "Country and territory names"
+   },
+   {
+    "en": "South Africa",
+    "t": "南アフリカ Minami-afurika",
+    "pron": null,
+    "note": null,
+    "section": "Country and territory names"
+   },
+   {
+    "en": "Ethiopia",
+    "t": "エチオピア Echiopia",
+    "pron": null,
+    "note": null,
+    "section": "Country and territory names"
+   },
+   {
+    "en": "オーストラリア Ōsutoraria, 豪州 Gōshū",
+    "t": "Australia 「豪」",
+    "pron": null,
+    "note": null,
+    "section": "Country and territory names"
+   },
+   {
+    "en": "Philippines",
+    "t": "フィリピン FIripin",
+    "pron": null,
+    "note": null,
+    "section": "Country and territory names"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

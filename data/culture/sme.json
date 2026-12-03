@@ -1,0 +1,1836 @@
+{
+ "id": "sme",
+ "name": "Northern Sami",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "se",
+ "countries": [
+  {
+   "name": "Norway",
+   "iso2": "NO",
+   "share": 0.29,
+   "cldrStatus": "official_regional",
+   "url": "https://en.wikivoyage.org/wiki/Norway",
+   "rev": 5442239,
+   "respect": [
+    "Norwegians are generally open-minded and tolerant and there are few, if any, dos and don'ts that foreign visitors need to keep in mind. If anything, it is important to keep in mind that Norway is perhaps the most egalitarian country in the world. Behaving in a way that suggests either party is inferior or superior is considered exceptionally rude, and the flaunting of wealth or rank (if any) is frowned upon. Waiters and other service personnel expect that customers will treat them as equals. Most Norwegians will handle misunderstandings or possibly offensive comments in a friendly manner and almost all will respond well to compliments paid to the country in general.",
+    "Many Norwegian people can however be mistaken as somewhat rude and unwelcoming, because they can be very direct and that small talk is generally avoided. This is just a matter of culture; making contact with strangers, such as talking with fellow passengers on the bus, is uncommon. This does not apply to train journeys, or outside the bigger cities where small talk will be made on the basis of curiosity. During hikes in remote wilderness, talking to strangers on the same trail is customary.",
+    "Swearing is relatively common and accepted in many parts of the country. Profanities appear regularly in public broadcasting and are not censored. Foreign visitors may recognize some bad words from English or other languages. Some bad Norwegian words sound very similar to English words. Visitors should however avoid such words as there is a wide variety in what words locals find acceptable.",
+    "Norwegian as a language is very straightforward and close to English. The once common use of the polite pronoun is nowadays extremely rare, and so are polite phrases and words in everyday situations, so don't be offended if a Norwegian speaking a foreign language uses very familiar language. The use of informal language also applies when shopping, checking in at hotels and similar, but do not expect small talk in those situations either. Norwegian does not have something corresponding directly to please (German bitte), some may say unnskyld (excuse me) to call your attention.",
+    "On the other hand, expressing thanks is important in Norway, this occurs in many situations. For instance after being served food in a private home it is customary to say thanks for the meal (takk for maten), at more formal occasions the \"thanks\" is often accompanied by a handshake. For instance after eating or travelling together some Norwegians say thanks for good company. Many Norwegians also express a thanks for last time we met for instance a few days after meeting a party.",
+    "Norwegian culture in general is very informal and Norwegians usually address each other by first name only, except perhaps in official meetings. Standard nicknames such as \"Bob\" for \"Robert\" are rarely used and can not be assumed. Norwegians don't address each other with formal titles such as \"Dr.\", \"Mr.\" or \"Ms.\". The informal culture is not equivalent to that in southern parts of Europe; showing up late for meetings is considered rude, so is talking loud, being too personal with strangers, touching somebody without good reason, and losing your temper. Outbursts in public are regarded as embarrassing. A firm but brief handshake is the standard style of greeting; cheek kissing or hugging are traditionally not used among strangers. The elderly and infirm can shake hands sitting or lying down, others are expected to stand up during greetings. It is customary to take off your shoes when entering a Norwegian home, in winter this is often a necessity, walking into somebody's living room with shoes on is regarded as disrespectful. Condolences are expressed with a firm handshake, in a funeral words are often not needed.",
+    "Norwegians' reputation for being cold and unwelcoming may be a result of a surprisingly complex unwritten code of conduct with many apparent contradictions. For example; while it is very uncommon to make contact with strangers at public transportation like buses, the opposite is true when you meet Norwegians in outdoor activities like hiking or skiing: greeting a fellow hiker or skier is expected, not doing so is often considered quite rude. Another phenomenon that often confuses foreigners is the role of alcohol in social interactions. It is best explained as the grease that enables Norwegians to meet and make contact without too much friction, again with exceptions. Fortunately, tourists are exempted from most or all social norms, and Norwegians are in general quite aware, and humorous, about the contradictions in their social norms.",
+    "It is increasingly popular among visitors to build stone cairns in wilderness, along rocky beaches and on mountain passes. Stone cairns are used to mark trails and can in fact be misleading to hikers. Visitors building cairns often pick stones from stone fences; some are actually cultural heritage, some are in use for reindeer, sheep or cows. It is in fact illegal to alter nature like this, even if only with a simple rock. Visitors enjoy right of access to wilderness and are expected to take care of nature while they are there as privileged guests. A large part of Norway's wilderness is in fact privately owned so visitors are generally not allowed to take or alter anything.",
+    "On 22 July 2011, two terrorist attacks by a right-wing extremist left 77 people dead; a bombing attack in Oslo that killed 8, and a mass shooting at a summer camp on the island of Utøya which killed 69 (of which 55 were teenagers). Even today it is still a very difficult topic for Norwegians old enough to remember it. If the topic is brought up, approach it carefully and if possible, avoid using the terrorists name. Utøya is not open to general visitors, but a memorial exists on the mainland facing the island and guided tours happen occasionally. The site of the bomb is in the middle of Oslo and can be visited by anyone.",
+    "The Second World War (usually called \"the war\"), religion and race are also sensitive issues. While Norway was primarily a victim of the war and remembered in a patriotic context, there are also complicated issues such as collaboration with the Nazi occupiers and the Holocaust. \"Race\" is not an accepted term and using the term can be perceived as racist. It is not accepted to talk about persons in racial categories.",
+    "Norwegians can be perceived as somewhat nationalistic. It is common to use the flag of Norway in private celebrations (such as anniversaries and weddings), and many will also fly the flag on public holidays.",
+    "Norwegians in general speak warmly and positively about their country and they are more than happy to delight you with conversations about the country's economic success, Norway's scenic nature, and so on. Comments about Norway's superiority are much appreciated. You can, if you like, talk about the accomplishments of your home country, but try not to make the discussion competitive.",
+    "17 May, the constitution day, can perhaps be a bit overwhelming for foreigners, as the country is covered in flags, citizens dress up in their finest clothes and celebrate all day long. Norwegian nationalism is however generally an expression of appreciation of living in a successful community and stable democracy, not aggressive in any way. On constitution day, dress up and try to say gratulerer med dagen (literally \"congratulations on the day\") to anyone you meet, and you will probably get the same in response and see a lot of smiles, even if you're not Norwegian at all. Norwegians take pride in the fact that the parades on constitution day are made up of school children and families instead of military troops. 17 May is a celebration of the 1814 constitution that established Norway as a liberal democracy; the constitution is still in effect, as one of the oldest written democratic constitutions (surpassed by that of the USA). Norway shared a monarch with Sweden until 1905 while Norway was ruled according to the 1814 constitution.",
+    "Norway has a friendly rivalry with its neighbours, especially Sweden, whose inhabitants are the butt of many jokes. Despite the complicated political history, Norway, Sweden and Denmark have close and friendly relations at the political and personal level. Borders have been open since 1950."
+   ],
+   "talk": [
+    "There is no standard spoken Norwegian (norsk) – a wide range of dialects is used even in public broadcasting. Differences among dialects are much more than accents and slight differences in pronunciation; some dialects are almost like different languages. Foreign visitors may note the marked difference in melody: In western Norway pitch is high to low, whereas in eastern Norway pitch is low to high. Unlike most European languages, Norwegian is a pitch-accent language and to foreigners may appear as \"singing\".",
+    "There are even two standard ways of writing Norwegian, Bokmål and Nynorsk. Norwegians learn both at school. Bokmål is by far the more common form in most of the country, though Nynorsk is prevalent in Western Norway. The two varieties are very close and mostly mutually intelligible with the two other Scandinavian languages, Danish and Swedish. Written Norwegian is very similar to Danish, but pronunciation is quite different and speakers may have difficulty understanding each other. Spoken Norwegian and Swedish sound more similar, but the vocabulary differs notably. Norwegians usually understand spoken Swedish and written Danish well.",
+    "As a Germanic language, Norwegian is also related to German and English. Many basic English words are similar to Norwegian, such as \"brød\" (bread), \"dør\" (door), \"hus\" (house) or \"hund\" (dog, related to English \"hound\"). In fact there is a large number of originally Norwegian (or Danish) words in English (as Vikings settled in and ruled big parts of the British Isles; cf the Danelaw). Words like \"they\", \"husband\", \"knife\", \"steak\", \"sky\" and \"window\" are of Norwegian origin.",
+    "While Norwegian and English have a lot in common (such as basic, everyday words and similar grammar), in Norwegian words, nouns in particular, are compounded at will to create new words. In written Norwegian not even the hyphen is used. This system can just like in German produce very long nouns, or long names of places. New such words are created constantly and may never be included in a dictionary because they are too local or quickly disused.",
+    "Many of the younger retail and hospitality workers in Norway are Swedish, and make themselves understood in Swedish with a few Norwegian words added. This is similar to the Skandinavisk spoken by many at Nordic meetings, as they try to avoid idiosyncrasies of their own language and to use words that are similar across the languages.",
+    "Sami is a group of minority languages that has official status in some northern regions, completely different from Norwegian. Road signs and other public information there are provided in both Norwegian and Sami. Norwegian and Sami place names may differ – maps will typically use the Norwegian name. Sami is quite closely related to the Finnish language (not enough for mutal comprehension, though), thus totally unrelated to Indo-European languages such as Norwegian or English (but there are quite a few loanwords).",
+    "Almost all Norwegians speak English and you should have no trouble getting around in English; 90% of them are conversational, with most younger people speaking fluently, making Norway one of the most English proficient countries where English is not an official language.",
+    "Many people learn French, German and/or Spanish as well.",
+    "Foreign films and television programmes are generally shown in their original language with subtitles. Only children's programmes are dubbed into Norwegian."
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Northern Sámi phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Northern_S%C3%A1mi_phrasebook",
+  "rev": 5284314,
+  "pronunciation": [
+   "Like Finnish or Estonian, Sámi is written quite phonetically, with a certain letter mostly pronounced the same way and doubled letters meaning longer sounds. Northern Sámi uses the Latin alphabet with some extra letters, some of which are not found in Swedish, Norwegian or Finnish. The current writing system is from 1979, modified in 1985.",
+   "Below are the vowels and consonants, with name of the letter (spelt in Sami) and normal pronunciation with IPA codes. The standard(ish) pronunciation used in textbooks follow Kautokeino dialect but in practice the learners will obtain their teacher's dialect.",
+   "Stress is always on the first syllable. In longer words certain syllables get secondary stress which gives spoken Sámi a distinctive, nodding melody.",
+   "A Á E I O U",
+   "The letter á tends to be pronounced as a long, vivid a in the western dialects and like æ in the eastern dialects. There are short and long vowels in the language, but as they do not change the meaning of words these are never expressed in the written language, and the exact pronunciation depends on the speaker's dialect.",
+   "B C Č D Đ F G H J K L M N Ŋ P R S Š T Ŧ V Z Ž",
+   "(NB: Đ đ in Sámi is a different letter from the Icelandic Ð ð and African Ɖ ɖ, although sometimes similarly looking.)",
+   "The letter i is pronounced as a j if it is preceded by a vowel, whereupon it is considered a consonant.",
+   "Letters đ, ŋ, ŧ, z, or ž never appear as the first letter in a Sámi word. Letters p, k, and t appear at the beginning of the word only in some, mostly Norwegian or Swedish, loanwords. In such cases they are strongly aspirated. For many of these words a more native-sounding version starting with b, g or d (e.g. kirku ~ girku, church) is also in use.",
+   "Exceptions: the letter t is pronounced as /ht/ if it is at the end of a sentence, and as /h/ if it is at the end of a word somewhere in the middle of a sentence. Letter d is pronounced as đ if it is between the second and third syllables.",
+   "In addition, the letter combinations dj, lj, and nj are palatalized d, l, and n, respectively. Combinations hj, hl, hn, hm, and hr denote very rare unvoiced consonant sounds.",
+   "In total there are about 30 different consonant phonemes which is quite a lot for a Uralic language.",
+   "Just like in Finnic languages, Sámi consonants can be different lengths. There are three different consonant lengths: short, long, and overlong. Short consonants are easy to pronounce and are written as a single letter. Long and overlong ones are both written as double letters. Pronouncing such consonants may be quite tricky for non-native speakers. In some dictionaries overlong sounds are denoted by ' (for example bus'sá, cat) but the difference is not shown in normal text. So you can't really know that there is more s in the word bussá than in word oassi (part/piece).",
+   "Diphthongs may appear only in stressed syllables. The exact pronunciation of these varies a lot depending on the speaker's dialect.",
+   "If a vowel change in the syllable following the diphthong, the diphthong simplifies into a simple long vowel. This is indeed very common! For example: Mun viehkan (I run) → Mun vihken (I ran). Now i in vihken is a long vowel (like in \"teen\" in English) although it's not written with two letters."
+  ],
+  "register": [],
+  "phrases": [
+   {
+    "en": "RABAS",
+    "t": "Open",
+    "pron": null,
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "GITTA",
+    "t": "Closed",
+    "pron": null,
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "SISA",
+    "t": "Entrance",
+    "pron": null,
+    "note": "MANNAN",
+    "section": "Phrase list"
+   },
+   {
+    "en": "OLGGOS",
+    "t": "Exit",
+    "pron": null,
+    "note": "MANNAN",
+    "section": "Phrase list"
+   },
+   {
+    "en": "HOIGGA",
+    "t": "Push",
+    "pron": null,
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "ROHTTE",
+    "t": "Pull",
+    "pron": null,
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "HIVSSET",
+    "t": "Toilet",
+    "pron": null,
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "DIEVDDUT",
+    "t": "Men",
+    "pron": null,
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "NISSONAT",
+    "t": "Women",
+    "pron": null,
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "GILDOJUVVON",
+    "t": "Forbidden",
+    "pron": null,
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "BISÁN",
+    "t": "Stop",
+    "pron": null,
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "Hello.",
+    "t": "Bures. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "Bures bures. ()",
+    "pron": null,
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "Hello again",
+    "t": "Buorat ain ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "Mo dat manná?",
+    "pron": "?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Fine, thank you.",
+    "t": "Dat manná bures, giitu. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "Mii du namma lea?",
+    "pron": "?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "My name is ______.",
+    "t": "Mu namma lea ______.",
+    "pron": "_____ .",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Nice to meet you.",
+    "t": "Somá deaivvadit. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please.",
+    "t": "Leage buorre. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you.",
+    "t": "Giitu. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you for everything",
+    "t": "Giitu buot buriid ovddas ()",
+    "pron": null,
+    "note": "when leaving",
+    "section": "Basics"
+   },
+   {
+    "en": "You're welcome.",
+    "t": "Leage buorre. ( ):. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes.",
+    "t": "Juo/Jo. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No.",
+    "t": "Ii. (), in spoken language very often: a-a ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Ándagassii. () / Gula... ()",
+    "pron": null,
+    "note": "getting attention",
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Ándagassii. ()",
+    "pron": null,
+    "note": "begging pardon",
+    "section": "Basics"
+   },
+   {
+    "en": "I'm sorry.",
+    "t": "Ándagassii. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "Báze dearvan (to one person when leaving). ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "Báhcci dearvan (to two people when leaving) ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "Báhcet dearvan (to more than two people when leaving) ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "See you!",
+    "t": "Oaidnaleabmai!()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I don't speak Saami [well].",
+    "t": "Mun in hála sámegiela.",
+    "pron": "[ ]",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak English?",
+    "t": "Hálatgo eaŋgalasgiela?",
+    "pron": "?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak Finnish/Swedish/Norwegian?",
+    "t": "Hálatgo suomagiela/ruoŧagiela/dárogiela",
+    "pron": "?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Is there someone here who speaks English?",
+    "t": "Hállágo giige dáppe eaŋgalasgiela?",
+    "pron": "?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Help!",
+    "t": "Veahket!",
+    "pron": "!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Look out!",
+    "t": "Fárut!",
+    "pron": "!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning.",
+    "t": "Buorre iđit. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good afternoon",
+    "t": "Buorre beaivvi. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good evening.",
+    "t": "Buorre eahket. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "",
+    "t": "Ipmel atti. ()",
+    "pron": null,
+    "note": "Reply to any greeting above; To you also.",
+    "section": "Basics"
+   },
+   {
+    "en": "Good night.",
+    "t": "Buorre idjá. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night",
+    "t": "Buorre idjá. ()",
+    "pron": null,
+    "note": "to sleep",
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand.",
+    "t": "Mon in ádde / ipmir. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where is the toilet?",
+    "t": "Gos hivsset lea?",
+    "pron": "?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "in háliit",
+    "t": "\"I don't want\"",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "it háliit",
+    "t": "\"you don't want\"",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "ii háliit",
+    "t": "\"he/she doesn't want\"",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "ean háliit",
+    "t": "\"we (two) don't want\"",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "eahppi háliit",
+    "t": "\"you (two) don't want\"",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "eaba háliit",
+    "t": "\"they (two) don't want\".",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "eat háliit",
+    "t": "\"we don't want\"",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "ehpet háliit",
+    "t": "\"you all don't want\"",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "eai háliit",
+    "t": "\"they don't want\".",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "_____ doesn't work.",
+    "t": "_____ ii doaimma.",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Leave me alone!",
+    "t": "Atte mu leat ráfis!",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Don't touch me!",
+    "t": "Ale guoskka!",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I will call the police.",
+    "t": "Riŋgen poliissa.",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Police!",
+    "t": "Poliisa! / Boles!",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Stop! Thief!",
+    "t": "Bisán! Suola!",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need your help.",
+    "t": "Darbbašan du veahkki.",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "It's an emergency.",
+    "t": "Mus lea heahtti.",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm lost.",
+    "t": "Lean láhppon.",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my bag.",
+    "t": "Mu lávka láhppui.",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my wallet.",
+    "t": "Mu bursa láhppui.",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm sick / I've fallen ill.",
+    "t": "Lean buozus.",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I've been injured.",
+    "t": "Lean roasmmohuvvan.",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need a doctor.",
+    "t": "Dárbbašan doaktára.",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Can I use your phone?",
+    "t": "Sáhtango riŋget?",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need some mosquito repellant / a mosquito net",
+    "t": "Dárbbašan čuoikavuoiddas / čuoikaluvra",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "now",
+    "t": "dál ()",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "later",
+    "t": "maŋŋil ()",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "before",
+    "t": "ovdal ()",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "morning",
+    "t": "iđit ()",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "afternoon",
+    "t": "eahketbeaivi ()",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "evening",
+    "t": "eahket ()",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "night",
+    "t": "idja ()",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "one o'clock",
+    "t": "diibmu okta (iddes) ()",
+    "pron": null,
+    "note": "AM",
+    "section": "Clock time"
+   },
+   {
+    "en": "seven o'clock",
+    "t": "diibmu čieža (iddes)",
+    "pron": null,
+    "note": "AM",
+    "section": "Clock time"
+   },
+   {
+    "en": "noon",
+    "t": "gaskabeaivi ()",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "one o'clock PM / 13:00",
+    "t": "diibmu okta (beaivit) / diibmu golbmanuppelohkái ()",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock PM / 14:00",
+    "t": "diibmu guokte (beaivit) / diibmu njealljenuppelohkái ()",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "midnight",
+    "t": "gaskaidja ()",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "twenty past",
+    "t": "guoktelogi badjel (okta) ()",
+    "pron": null,
+    "note": "one",
+    "section": "Clock time"
+   },
+   {
+    "en": "five to",
+    "t": "vihtta váile (guokte) ()",
+    "pron": null,
+    "note": "two",
+    "section": "Clock time"
+   },
+   {
+    "en": "a quarter to",
+    "t": "njealjádas váile (golbma) ()",
+    "pron": null,
+    "note": "three",
+    "section": "Clock time"
+   },
+   {
+    "en": "a quarter past",
+    "t": "njealjádas badjel (njeallje) ()",
+    "pron": null,
+    "note": "four",
+    "section": "Clock time"
+   },
+   {
+    "en": "half past",
+    "t": "beal (guokte) () NB! This literally means \"half two\", time is expressed \"half to\", not \"half past\".",
+    "pron": null,
+    "note": "one",
+    "section": "Clock time"
+   },
+   {
+    "en": "_____ minute",
+    "t": "_____ minuhta ()",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ hour",
+    "t": "_____ diimmu ()",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ day",
+    "t": "_____ beaivvi ()",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ week",
+    "t": "_____ vahku ()",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ month",
+    "t": "_____ mánu ()",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ year",
+    "t": "_____ jagi ()",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "today",
+    "t": "otne ()",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "the day before yesterday",
+    "t": "ovddet beaivve ()",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "yesterday",
+    "t": "ikte ()",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "tomorrow",
+    "t": "ihtin ()",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "the day after tomorrow",
+    "t": "don beaivve ()",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "this week",
+    "t": "dán vahku ()",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "last week",
+    "t": "mannan vahku ()",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "next week",
+    "t": "boahtte vahku ()",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Monday",
+    "t": "vuossárga / mánnodat ()",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Tuesday",
+    "t": "maŋŋebárga / disdat ()",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Wednesday",
+    "t": "gaskavahkku ()",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Thursday",
+    "t": "duorastat ()",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Friday",
+    "t": "bearjadat ()",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Saturday",
+    "t": "lávvordat ()",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Sunday",
+    "t": "sotnabeaivi ()",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "January",
+    "t": "ođđajagimánnu ()",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "February",
+    "t": "guovvamánnu ()",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "March",
+    "t": "njukčamánnu ()",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "April",
+    "t": "cuoŋománnu ()",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "May",
+    "t": "miessemánnu ()",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "June",
+    "t": "geassemánnu ()",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "July",
+    "t": "suoidnemánnu ()",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "August",
+    "t": "borgemánnu ()",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "September",
+    "t": "čakčamánnu ()",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "October",
+    "t": "golggotmánnu ()",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "November",
+    "t": "skábmamánnu ()",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "December",
+    "t": "juovlamánnu ()",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "black",
+    "t": "čáhppat #čáhppes ()",
+    "pron": null,
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "white",
+    "t": "vielgat #vilges ()",
+    "pron": null,
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "grey",
+    "t": "ránis #ránes ()",
+    "pron": null,
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "red",
+    "t": "ruoksat #rukses ()",
+    "pron": null,
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "blue",
+    "t": "alit ()",
+    "pron": null,
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "blue-green",
+    "t": "turkosa ()",
+    "pron": null,
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "yellow",
+    "t": "fiskat #fiskes ()",
+    "pron": null,
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "green",
+    "t": "ruoná ()",
+    "pron": null,
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "orange",
+    "t": "oránša ()",
+    "pron": null,
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "purple",
+    "t": "fiolehtta ()",
+    "pron": null,
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "brown",
+    "t": "ruškat #ruškes ()",
+    "pron": null,
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "pink",
+    "t": "čuvgesruoksat #-rukses ()",
+    "pron": null,
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "How do I get to _____?",
+    "t": "Mo mun beasan _____? ()",
+    "pron": null,
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "...the train station?",
+    "t": "...ruovdegeaidnostašuvdnii? ()",
+    "pron": null,
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "...the bus station?",
+    "t": "...bussestašuvdnii? ()",
+    "pron": null,
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "...the airport?",
+    "t": "girdingieddái ()",
+    "pron": null,
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "...downtown?",
+    "t": "...guovddažii? ()",
+    "pron": null,
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "...the youth hostel?",
+    "t": "...vánddardanvissui? ()",
+    "pron": null,
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "...the _____ hotel?",
+    "t": "... _____ hoteallai? ()",
+    "pron": null,
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "...the American/ Canadian/ Australian/ British consulate?",
+    "t": "_____ konsuláhtii?()",
+    "pron": null,
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "Where are there a lot of...",
+    "t": "Gos lea ollu... ()",
+    "pron": null,
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "...hotels?",
+    "t": "...hoteallaid? ()",
+    "pron": null,
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "...restaurants?",
+    "t": "...restauráŋŋaid? ()",
+    "pron": null,
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "...bars?",
+    "t": "...báraid? ()",
+    "pron": null,
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "...sites to see?",
+    "t": "...oaidnámušaid? ()",
+    "pron": null,
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "...reindeer?",
+    "t": "... bohccuid? ()",
+    "pron": null,
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "Can you show me on the map?",
+    "t": "Oaččutgo čajehit dát gárttas? ()",
+    "pron": null,
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "street",
+    "t": "geaidnu / gáhta ()",
+    "pron": null,
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "Turn left.",
+    "t": "Jorgal gurutguvlui. ()",
+    "pron": null,
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "Turn right.",
+    "t": "Jorgal olgešguvlui. ()",
+    "pron": null,
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "Go back.",
+    "t": "Mana ruovttoluotta. ()",
+    "pron": null,
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "left",
+    "t": "gurut ()",
+    "pron": null,
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "right",
+    "t": "olgeš ()",
+    "pron": null,
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "straight ahead",
+    "t": "ovddosguvlui ()",
+    "pron": null,
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "towards the _____",
+    "t": "_____ guvlui ()",
+    "pron": null,
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "past the _____",
+    "t": "meaddil _____ ()",
+    "pron": null,
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "before the _____",
+    "t": "ovdal _____ ()",
+    "pron": null,
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "Watch for the _____.",
+    "t": "Várut _____. ()",
+    "pron": null,
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "intersection",
+    "t": "geaidnoruossa ()",
+    "pron": null,
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "north",
+    "t": "davvi ()",
+    "pron": null,
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "south",
+    "t": "lulli / máddi ()",
+    "pron": null,
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "east",
+    "t": "nuorti ()",
+    "pron": null,
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "west",
+    "t": "oarji ()",
+    "pron": null,
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "uphill",
+    "t": "vustolat ()",
+    "pron": null,
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "downhill",
+    "t": "mihtolat ()",
+    "pron": null,
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "ája",
+    "t": "creek, rivulet",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "ávži",
+    "t": "gorge",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "bákti",
+    "t": "vertical cliff",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "bohki",
+    "t": "streaming, narrow strait between two lakes",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "coáhki",
+    "t": "wash, shallow water",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "čohkka",
+    "t": "sharp-shaped fell",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "čopma",
+    "t": "small hill",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "čuodjá",
+    "t": "long bay",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "dievvá",
+    "t": "sandy hill or esker",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "gárggu",
+    "t": "pebbled stones",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "gordži",
+    "t": "waterfall",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "guoika",
+    "t": "rapids",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "guolbba",
+    "t": "dry forestland",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "gurra",
+    "t": "v-shaped valley",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "feaskkir",
+    "t": "adjacent hill, satellite peak",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "jávri",
+    "t": "lake",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "jeahkki",
+    "t": "open mire",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "johka",
+    "t": "river",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "láddu",
+    "t": "pond or small lake",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "lánjas",
+    "t": "birch forest",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "leakšá",
+    "t": "valley with a mire at the bottom",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "luoppal",
+    "t": "pond-like expansion in a river",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "luokta",
+    "t": "bay",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "lusmi",
+    "t": "place where lake drains into a river",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "njavvi",
+    "t": "rapidly flowing part of a river",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "njunni",
+    "t": "elevated point, high ridge",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "maras",
+    "t": "hill covered with only deciduous trees",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "muotki",
+    "t": "strip of land between two lakes",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "oaivi",
+    "t": "round-headed fell",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "ráhkká",
+    "t": "block field",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "roavvi",
+    "t": "old forest fire",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "savvon",
+    "t": "slowly streaming part in a river",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "sáiva",
+    "t": "deep pond, usually without drainage",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "skáidi",
+    "t": "terrain between two rivers",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "suohpáš",
+    "t": "pass between cliffs or rivers",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "suolu",
+    "t": "island",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "várri",
+    "t": "fell, sometimes forested hill",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "vađđa",
+    "t": "opening in a forest",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "vuohčču",
+    "t": "wetland, unaccessible mire",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "America",
+    "t": "Amerihká ()",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "Canada",
+    "t": "Kanáda ()",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "Denmark",
+    "t": "Dánmárku ()",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "Estonia",
+    "t": "Estlánda ()",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "Finland",
+    "t": "Suopma ()",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "France",
+    "t": "Fránkariika ()",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "Germany",
+    "t": "Duiska ()",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "Japan",
+    "t": "Jáhpan ()",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "China",
+    "t": "Kiinná",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "Norway",
+    "t": "Norga (), Norwegian language: dárogiella",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "Poland",
+    "t": "Polska ()",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "Russia",
+    "t": "Ruošša ()",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "Spain",
+    "t": "Espánnja ()",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "Sweden",
+    "t": "Ruoŧŧa ()",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "UK",
+    "t": "Ovttastuvvan gonagasriika ()",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "USA",
+    "t": "Amerihká ovttastuvvan stáhtat / USA ()",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "Copenhagen",
+    "t": "Københápman ()",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "London",
+    "t": "London ()",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "Moscow",
+    "t": "Moskva ()",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "Paris",
+    "t": "Paris ()",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "Saint Petersburg",
+    "t": "Biehtára ()",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "Stockholm",
+    "t": "Stockholbma ()",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "Helsinki",
+    "t": "Helsset ()",
+    "pron": null,
+    "note": null,
+    "section": "Place names"
+   },
+   {
+    "en": "Taxi!",
+    "t": "Tákse! ()",
+    "pron": null,
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me to _____, please.",
+    "t": "_____, giitu. ()",
+    "pron": null,
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "How much does it cost to get to _____?",
+    "t": "Man ollu máksa _____ -ii/-ái/-ui? [e.g. siidii = to the village, guovddažii = to the centre] ()",
+    "pron": null,
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "(Take me) there, please.",
+    "t": "Dohko, giitu.",
+    "pron": null,
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "weather",
+    "t": "dálki",
+    "pron": null,
+    "note": null,
+    "section": "Weather conditions"
+   },
+   {
+    "en": "warm weather",
+    "t": "liekkádat",
+    "pron": null,
+    "note": null,
+    "section": "Weather conditions"
+   },
+   {
+    "en": "warm weather when enormous hordes of mosquitoes are flying",
+    "t": "čuoikabálggádat",
+    "pron": null,
+    "note": null,
+    "section": "Weather conditions"
+   },
+   {
+    "en": "cold weather",
+    "t": "galmádat",
+    "pron": null,
+    "note": null,
+    "section": "Weather conditions"
+   },
+   {
+    "en": "freezing",
+    "t": "buolaš",
+    "pron": null,
+    "note": null,
+    "section": "Weather conditions"
+   },
+   {
+    "en": "milder weather after freezing cold",
+    "t": "bivvalat",
+    "pron": null,
+    "note": null,
+    "section": "Weather conditions"
+   },
+   {
+    "en": "sunny weather",
+    "t": "beaivvádat",
+    "pron": null,
+    "note": null,
+    "section": "Weather conditions"
+   },
+   {
+    "en": "raining",
+    "t": "arvit",
+    "pron": null,
+    "note": null,
+    "section": "Weather conditions"
+   },
+   {
+    "en": "snowing",
+    "t": "muohttit",
+    "pron": null,
+    "note": null,
+    "section": "Weather conditions"
+   },
+   {
+    "en": "snowing wet snow",
+    "t": "šlahttit",
+    "pron": null,
+    "note": null,
+    "section": "Weather conditions"
+   },
+   {
+    "en": "wet snow on the ground",
+    "t": "soavli",
+    "pron": null,
+    "note": null,
+    "section": "Weather conditions"
+   },
+   {
+    "en": "slippery",
+    "t": "njuohpa",
+    "pron": null,
+    "note": null,
+    "section": "Weather conditions"
+   },
+   {
+    "en": "sticky snow",
+    "t": "buolašsábadat",
+    "pron": null,
+    "note": "that appears at very cold weather",
+    "section": "Weather conditions"
+   },
+   {
+    "en": "icy",
+    "t": "jiekŋa (this is also 'ice' as a noun)",
+    "pron": null,
+    "note": null,
+    "section": "Weather conditions"
+   },
+   {
+    "en": "windy",
+    "t": "biekkus, (windy weather at summertime) jáldu",
+    "pron": null,
+    "note": null,
+    "section": "Weather conditions"
+   },
+   {
+    "en": "strong wind",
+    "t": "ruvaš",
+    "pron": null,
+    "note": null,
+    "section": "Weather conditions"
+   },
+   {
+    "en": "storm",
+    "t": "riđđu",
+    "pron": null,
+    "note": null,
+    "section": "Weather conditions"
+   },
+   {
+    "en": "blowing snow",
+    "t": "borggas / njeađgga",
+    "pron": null,
+    "note": null,
+    "section": "Weather conditions"
+   },
+   {
+    "en": "There are too many mosquitoes here!",
+    "t": "Dáppe lea menddo olu čuoika!",
+    "pron": null,
+    "note": null,
+    "section": "Weather conditions"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

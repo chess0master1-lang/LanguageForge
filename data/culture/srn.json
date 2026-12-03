@@ -1,0 +1,30 @@
+{
+ "id": "srn",
+ "name": "Sranan Tongo",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "srn",
+ "countries": [
+  {
+   "name": "Suriname",
+   "iso2": "SR",
+   "share": 68,
+   "cldrStatus": null,
+   "url": "https://en.wikivoyage.org/wiki/Suriname",
+   "rev": 5424835,
+   "respect": [
+    "Be respectful when taking photographs. Like everywhere else, one should respect the environment and the culture. For example the inland-people consider certain trees and spots holy and it is likely you need consent before taking a photograph. Your local guide will usually also indicate this. Ask for consent when you think it is appropriate as you would anywhere else."
+   ],
+   "talk": [
+    "Dutch is the official language of Suriname.",
+    "English is widely spoken.",
+    "Sranang Tongo was suppressed by the Dutch for many years but is now the most widely used language in Suriname. It is used as a lingua franca between all the different ethnic groups and is the native language of most Surinamese people. It is sometimes referred to as Taki-Taki in French Guiana and used to be called nengre or negerengels (Dutch for \"Negro English\"). It is English-based because slaves were forbidden from speaking Dutch. Although there is very little written material in Sranang Tongo, it has had its own officially codified spelling since 1986.",
+    "Other languages spoken in Suriname include Sarnami (a dialect of Hindi), Javanese, Chinese (Mandarin, Hakka and Cantonese), Spanish and Portuguese."
+   ]
+  }
+ ],
+ "phrasebook": null,
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

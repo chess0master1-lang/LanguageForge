@@ -1,0 +1,2789 @@
+{
+ "id": "mk",
+ "name": "Macedonian",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "mk",
+ "countries": [
+  {
+   "name": "North Macedonia",
+   "iso2": "MK",
+   "share": 67,
+   "cldrStatus": "official",
+   "url": "https://en.wikivoyage.org/wiki/North_Macedonia",
+   "rev": 5443084,
+   "respect": [
+    "It is advisable to simply refer to the country as \"Macedonia\". The \"north\" part of the name, added in 2019 to resolve a naming dispute with Greece, has not made it into everyday use among Macedonians and may never do so. Many, in fact, consider it offensive. Macedonia is directly transliterated from the Cyrillic as Makedonija, and is pronounced roughly how it would appear to an English speaker: \"mahk-eh-DOHN-ee-yah\".",
+    "Touchy topics are Macedonian-Bulgarian, Macedonian-Albanian, and Macedonian-Greek relations. Most Macedonians can hold strong political opinions regarding their neighbours and won't shy away from expressing their views in most cases. Politics often finds its way into conversation over a cup of coffee. To keep from upsetting your hosts or new-found friends, avoid topics such as the 2001 war against the NLA, Macedonia's partition during the Balkan wars and North Macedonia's pending membership into the European Union. Don't worry about talking about the Communist period or about Josip Tito.",
+    "There is a significant Albanian minority here, but some ethnic Macedonians are supportive of Serbia's position on the Kosovo issue. Ask as many questions as you'd like (within reason), but don't make any statements. Roughly one in four people you see on the street are likely to be Albanian, with far higher percentages in the west, and tensions are at times high between the Macedonian and Albanian communities."
+   ],
+   "talk": [
+    "Macedonian is the official and national language, and is spoken in various dialects across each corner of the country. Macedonian is a Slavic language, and so speakers of closely-related Bulgarian and Serbo-Croatian should have no problem getting by. Albanian is co-official at the national level, and is widely used in the north and west of the country. Turkish, Serbo-Croatian, Romani (Gypsy), and Aromanian are spoken by smaller ethnic minorities. Šuto Orizari (better known as Shutka), a northern district of Skopje, is the only place in the world where Romani is an official language.",
+    "If you've fumbled around with phrasebooks and translate apps in other countries, get ready for a pleasant surprise: Macedonians speak English astonishingly well, especially those in public-facing businesses a tourist might encounter. Almost no TV or film is ever dubbed into Macedonian, so children grow up exposed to English on a regular basis, and are taught the language in every year of primary school. All this also applies to the Albanian minority population: Albanian youth increasingly speak better English than they do Macedonian. As a general rule, proficient English speakers are difficult to come by among elderly and rural residents of the country. However, most natives of the country younger than 35 in larger cities like Skopje (where private English schools flourish) and Ohrid and Struga (where jobs interacting with tourists are lucrative) can be expected to know at least basic English.",
+    "A few older people may speak Russian, as it was a compulsory second language in schools during the Yugoslav years. Others may speak German, the second-most popular foreign language taught. Most Macedonians have at least a passive knowledge of Serbo-Croatian, which also used to be taught in schools and is still exported through music and TV.",
+    "Macedonian is written in the Cyrillic alphabet, also used for Russian, Ukrainian, and Bulgarian (among other languages). Businesses primarily serving locals, not tourists, usually use Cyrillic exclusively. As it shares several letters with the Latin alphabet, Cyrillic is easy."
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Macedonian phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Macedonian_phrasebook",
+  "rev": 5091838,
+  "pronunciation": [
+   "Macedonian has 31 sounds. Spelling does not present any difficulties as there is one symbol for each sound. Pronunciation of the Cyrillic and Latin alphabets will be given here. No letter in Macedonian Cyrillic is silent.",
+   "As a rule of thumb, if the Macedonian word has three or more syllables, the emphasis will fall on the third syllable counted from the end of the word. If the word has less than three syllables, the first from the beginning is stressed. Examples: Благодарам [bla-GO-daram], утро [UT-ro].",
+   "The Macedonian vowels are similar to the Spanish vowels.",
+   "Аa: Aa татко - tatko - father...like 'a' in \"father\"",
+   "Еe: Ee метал - metal - metal...like 'e' in \"metal\"",
+   "Ии: Ii има - ima - has...like 'i' in \"image\" or 'ee' in \"see\"",
+   "Оo: Oo око - oko - eye...like 'o' in \"cold\"",
+   "Уу: Uu утре - utre - tomorrow...like 'oo' in \"book\" [short oo not long as in pool]",
+   "Б: B бука - buka - noise...like 'b' in \"book\" [end of a word 'p' sound]",
+   "В: V вера - vera - faith...like 'v' in \"very\" [end and middle of a word 'f' sound]",
+   "Г: G гора - gora - wood...like 'g' in \"go\" [end or middle of a word 'k' sound]",
+   "Д: D да - da - yes...like 'd' in \"dust\" [end of a word like 't' sound]",
+   "Ѓ: Gj луѓе - lugje - people...like the 'dg' in \"fudge\" [at the end of the word like a 'tch' sound]",
+   "Ж: Zh жаба - zhaba - frog...like 'si' in \"vision\" [end of a word is 'sh' sound]",
+   "З: Z за - za - for...like 'z' in \"zoo\"",
+   "Ѕ: Dz ѕид - dzid - wall...there is no sound like this in English; it is similar to the word suds(suhdz) pronounce d and z together > d-z=dz [end of a word is 'ts' sound]",
+   "Ј: J јас - jas - I...like 'y' in \"yacht\"",
+   "К: K кама - kama - dagger...like 'c' in \"camera\" [hard sound]",
+   "Л: L лук - luk - garlic...like 'l' in \"look\"",
+   "Љ: Lj виљушка - viliushka - fork...like the 'li' in \"million\" [lyeh]",
+   "M: M ми - mi - me...like 'm' in \"me\"",
+   "Н: N но - no - but...like 'n' in \"no\"",
+   "Њ: Nj диња - dinja - melon...like 'ni'- or 'ny'- in \"onion\" or \"canyon\"; the Spanish ñ [nyeh]",
+   "П: P пат - pat - path...like 'p' in \"path\"",
+   "Р: R роб - rob - slave...like 'r' in \"roca\" [usually trilled]",
+   "С: S сон - son - dream...like 's' in \"son\"",
+   "Т: T тука - tuka - here...like 't' in \"too\"",
+   "Ќ: Kj ќе - kje - will...like 'tch' in \"watch\"",
+   "Ф: F факт - fakt - fact...like 'f' in \"fact\"",
+   "Х: H химна - himna - anthem...like 'h' in \"him\" [an aspirated sound]",
+   "Ц: C цар - car = tsar - tsar...like 'ts' in \"bits\"",
+   "Ч: Ch чај - chaj - tea...like 'ch' in \"much\"",
+   "Џ: Dzh џин - dzhin - giant...like 'gi' in \"giant\" or 'j' in \"jungle\" [end or middle of a word 'ch' sound]",
+   "Ш: Sh шума - shuma - forest...like 'sh' in \"shop\"",
+   "oa: the 'oa' as in \"boa\"",
+   "ae: like the 'a' in 'another' + 'e' in 'enemy'",
+   "oe: like the 'oe' in 'poet'",
+   "aa: is a long 'a' sound similar to the 'a' in \"far\"",
+   "ee: long 'e' sound like the 'e' in \"bled\""
+  ],
+  "register": [],
+  "phrases": [
+   {
+    "en": "OPEN",
+    "t": "ОТВОРЕНО",
+    "pron": "oht-voh-REH-noh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "CLOSED",
+    "t": "ЗАТВОРЕНО",
+    "pron": "zah-voh-REH-noh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "ENTRANCE",
+    "t": "ВЛЕЗ",
+    "pron": "vlehz",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "NO ENTRY",
+    "t": "ЗАБРАНЕТ ВЛЕЗ",
+    "pron": "zah-BRAH-neht vlehz",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "EXIT",
+    "t": "ИЗЛЕЗ",
+    "pron": "EEZ-lehz",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "TOILET",
+    "t": "ТОАЛЕТНИ",
+    "pron": "twah-LEHT-nee",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "NO SMOKING",
+    "t": "ЗАБРАНЕТО ПУШЕЊЕ",
+    "pron": "zah-vrah-NEH-toh poo-SHEH-nyeh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "Здраво!",
+    "pron": "ZDRAH-voh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "Како сте?",
+    "pron": "KAH-koh steh?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Very well, thank you!",
+    "t": "Многу добро, благодарам!",
+    "pron": "MNOH-goo DOH-broh blah-goh-DAH-rahm",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "Како се викате?",
+    "pron": "KAH-koh seh vee-KAH-teh?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "My name is ______.",
+    "t": "Јас се викам______.",
+    "pron": "yahs seh VEE-kahm_____ .",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Pleased to meet you.",
+    "t": "Драго ми е што ве запознав.",
+    "pron": "DRAH-goh mee eh shtoh veh zah-POHZ-nahv",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please.",
+    "t": "Ве молам!",
+    "pron": "veh MOH-lahm",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you.",
+    "t": "Благодарам.",
+    "pron": "blah-GOH-dah-rahm",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "You're welcome.",
+    "t": "Молам.",
+    "pron": "MOH-lahm",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes.",
+    "t": "Да.",
+    "pron": "dah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No.",
+    "t": "Не.",
+    "pron": "neh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Извинете.",
+    "pron": "eez-VEE-neh-teh",
+    "note": "getting attention",
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Простете.",
+    "pron": "prohs-TEH-teh",
+    "note": "begging pardon",
+    "section": "Basics"
+   },
+   {
+    "en": "I'm sorry.",
+    "t": "Извинете.",
+    "pron": "eez-VEE-neh-teh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye!",
+    "t": "Довидување!",
+    "pron": "doh-vee-DOO-vah-nyeh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I speak a little...",
+    "t": "Јас зборувам малку...",
+    "pron": "yahs zboh-ROO-vahm MAHL-koo...",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak English?",
+    "t": "Зборувате ли англиски?",
+    "pron": "zboh-ROO-vah-teh lee ahn-GLEES-kee?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Does anyone speak English?",
+    "t": "Зборува ли некој англиски?",
+    "pron": "zboh-ROO-vah lee NEH-koy ahn-GLEES-kee?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Help!",
+    "t": "Помош!",
+    "pron": "POH-mosh!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "It's an emergency.",
+    "t": "Итно е.",
+    "pron": "EET-noh eh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning.",
+    "t": "Добро утро.",
+    "pron": "DOH-broh OO-troh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good evening.",
+    "t": "Добровечер.",
+    "pron": "doh-broh-VEH-chehr",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night.",
+    "t": "Добра ноќ.",
+    "pron": "DOH-brah nohtch",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand.",
+    "t": "Јас не разбирам.",
+    "pron": "yahs neh rahz-BEE-rahm",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where are the toilets?",
+    "t": "Каде се тоалетите?",
+    "pron": "KAH-deh seh twah-leh-TEE-teh?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Help!",
+    "t": "Помош!",
+    "pron": "POH-mohsh!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Go away!",
+    "t": "Одете си!",
+    "pron": "oh-DEH-teh see!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "It's an emergency.",
+    "t": "Итно е.",
+    "pron": "EET-noh eh",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Thief!",
+    "t": "Крадец!",
+    "pron": "KRAH-dehts!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I am lost.",
+    "t": "Се загубив.",
+    "pron": "seh zah-GOO-beef",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Leave me alone.",
+    "t": "Остави ме.",
+    "pron": "ohs-TAH-bee meh",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Don't touch me!",
+    "t": "Не ме допре!",
+    "pron": "neh meh DOHP-reh!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'll call the police.",
+    "t": "Ќе викнам полиција.",
+    "pron": "tcheh VEEK-nahm poh-LEE-tsyah",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Police!",
+    "t": "Полиција!",
+    "pron": "poh-LEE-tsyah!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Stop! Thief!",
+    "t": "Стоп! Крадец!",
+    "pron": "stohp! KRAH-dehts!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need your help.",
+    "t": "Ми треба вашата помош.",
+    "pron": "mee TREH-bah vah-SHAH-tah POH-mosh",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "It's an emergency.",
+    "t": "Тоа е итен случај.",
+    "pron": "TOH-ah eh EE-tehn SLOO-chai",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm lost.",
+    "t": "Јас сум изгубена.",
+    "pron": "yahs soom eez-goo-BEH-nah",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my bag.",
+    "t": "Ја изгубив мојата торба.",
+    "pron": "yah eez-goo-BEEF moh-YAH-tah TOHR-bah",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my wallet.",
+    "t": "Ја изгубив мојот паричник.",
+    "pron": "yah eez-goo-BEEV MOH-yoht pah-REECH-neek",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm sick.",
+    "t": "Јас сум болна.",
+    "pron": "yahs soom BOHL-nah",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I've been injured.",
+    "t": "Повреден сум.",
+    "pron": "poh-vreh-DEHN soom",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need a doctor.",
+    "t": "Ми треба лекар.",
+    "pron": "mee TREH-bah LEH-kahr",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Can I use your phone?",
+    "t": "Може ли да користам вашиот телефон?",
+    "pron": "MOH-zheh lee dah koh-REES-tahm VAH-shyoht teh-LEH-fohn?",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "0",
+    "t": "нула",
+    "pron": "NUla",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1",
+    "t": "еден",
+    "pron": "Eden",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2",
+    "t": "два",
+    "pron": "dva",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "3",
+    "t": "три",
+    "pron": "tri",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "4",
+    "t": "четири",
+    "pron": "CHEtiri",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "5",
+    "t": "пет",
+    "pron": "pet",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "6",
+    "t": "шест",
+    "pron": "shest",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "7",
+    "t": "седум",
+    "pron": "SEdum",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "8",
+    "t": "осум",
+    "pron": "Osum",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "9",
+    "t": "девет",
+    "pron": "DEvet",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10",
+    "t": "десет",
+    "pron": "DEset",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "11",
+    "t": "единаесет",
+    "pron": "ediNAEset",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "12",
+    "t": "дванаесет",
+    "pron": "dvaNAEset",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "13",
+    "t": "тринаесет",
+    "pron": "triNAEset",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "14",
+    "t": "четиринаесет",
+    "pron": "chetiriNAEset",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "15",
+    "t": "петнаесет",
+    "pron": "petNAEset",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "16",
+    "t": "шеснаесет",
+    "pron": "shestNAEset",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "17",
+    "t": "седумнаесет",
+    "pron": "sedumNAEset",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "18",
+    "t": "осумнаесет",
+    "pron": "osumNAEset",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "19",
+    "t": "деветнаесет",
+    "pron": "dvetNAEset",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "20",
+    "t": "дваесет",
+    "pron": "dvaEset",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "21",
+    "t": "дваесет и еден",
+    "pron": "dvaEset i Eden",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "22",
+    "t": "дваесет и два",
+    "pron": "dvaEset i dva",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "30",
+    "t": "триесет",
+    "pron": "triEset",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "40",
+    "t": "четириесет",
+    "pron": "chetiRIEset",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "50",
+    "t": "педесет",
+    "pron": "peDEset",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "60",
+    "t": "шеесет",
+    "pron": "SHEEset",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "70",
+    "t": "седумдесет",
+    "pron": "sedumDEset",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "80",
+    "t": "осумдесет",
+    "pron": "osumDEset",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "90",
+    "t": "деведесет",
+    "pron": "dveDEset",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100",
+    "t": "сто",
+    "pron": "stoh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "200",
+    "t": "двеста",
+    "pron": "DVEHS-tah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "300",
+    "t": "триста",
+    "pron": "TREES-tah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "400",
+    "t": "четиристотини",
+    "pron": "cheh-tee-rees-toh-TEE-nee",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "500",
+    "t": "петстотини",
+    "pron": "pets-toh-TEE-nee",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "600",
+    "t": "шестстотин",
+    "pron": "shehts-TOH-teen",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "700",
+    "t": "седемстотин",
+    "pron": "seh-dehms-TOH-teen",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "800",
+    "t": "осемстотин",
+    "pron": "oh-sehms-TOH-teen",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "900",
+    "t": "деветстотин",
+    "pron": "deh-vehts-TOH-teen",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000",
+    "t": "илјада",
+    "pron": "ee-LYAH-dah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10,000",
+    "t": "десет илјади",
+    "pron": "DEH-seht ee-LYAH-dah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000,000",
+    "t": "еден милион",
+    "pron": "Eden MIlion",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "now",
+    "t": "сега",
+    "pron": "SEga",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "later",
+    "t": "потоа",
+    "pron": "POtoa",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "before",
+    "t": "пред",
+    "pron": "pred",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "morning",
+    "t": "утро",
+    "pron": "Utro",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "afternoon",
+    "t": "попладне",
+    "pron": "poPLADne",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "evening",
+    "t": "вечер",
+    "pron": "VEcher",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "night",
+    "t": "ноќ",
+    "pron": "notch",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "Monday",
+    "t": "понеделник",
+    "pron": "poNEdelnik",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Tuesday",
+    "t": "вторник",
+    "pron": "vTORnik",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Wednesday",
+    "t": "среда",
+    "pron": "SREda",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Thursday",
+    "t": "четврток",
+    "pron": "CHETvrtok",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Friday",
+    "t": "петок",
+    "pron": "PEtok",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Saturday",
+    "t": "сабота",
+    "pron": "SAbota",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Sunday",
+    "t": "недела",
+    "pron": "NEdela",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "January",
+    "t": "Јануари",
+    "pron": "yaNUAri",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "February",
+    "t": "Февруари",
+    "pron": "FEvruari",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "March",
+    "t": "Март",
+    "pron": "mart",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "April",
+    "t": "Април",
+    "pron": "april",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "May",
+    "t": "Мај",
+    "pron": "mai",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "June",
+    "t": "Јуни",
+    "pron": "YUni",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "July",
+    "t": "Јули",
+    "pron": "YUli",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "August",
+    "t": "Август",
+    "pron": "AVgust",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "September",
+    "t": "Септември",
+    "pron": "SEPtemvri",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "October",
+    "t": "Октомври",
+    "pron": "OKtomvri",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "November",
+    "t": "Ноември",
+    "pron": "NOEMvri",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "December",
+    "t": "Декември",
+    "pron": "deKEMvri",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "What date is today?",
+    "t": "Кој датум е денес?",
+    "pron": "koi DAtum e DEnes",
+    "note": null,
+    "section": "Writing time and date"
+   },
+   {
+    "en": "What time is it?",
+    "t": "Колку е часот?",
+    "pron": "KOlku e CHAsot",
+    "note": null,
+    "section": "Writing time and date"
+   },
+   {
+    "en": "It's....am/pm.",
+    "t": "Сега е.....часот претпладне/попладне",
+    "pron": "SEga e CHAsot pretPLADne/poPLADne",
+    "note": null,
+    "section": "Writing time and date"
+   },
+   {
+    "en": "day",
+    "t": "ден",
+    "pron": "den",
+    "note": null,
+    "section": "Writing time and date"
+   },
+   {
+    "en": "month",
+    "t": "месец",
+    "pron": "MEsets",
+    "note": null,
+    "section": "Writing time and date"
+   },
+   {
+    "en": "century",
+    "t": "век",
+    "pron": "vek",
+    "note": null,
+    "section": "Writing time and date"
+   },
+   {
+    "en": "hour",
+    "t": "час",
+    "pron": "chas",
+    "note": null,
+    "section": "Writing time and date"
+   },
+   {
+    "en": "minute",
+    "t": "минута",
+    "pron": "MInuta",
+    "note": null,
+    "section": "Writing time and date"
+   },
+   {
+    "en": "second",
+    "t": "секунда",
+    "pron": "SEkunda",
+    "note": null,
+    "section": "Writing time and date"
+   },
+   {
+    "en": "morning",
+    "t": "утро",
+    "pron": "Utro",
+    "note": null,
+    "section": "Writing time and date"
+   },
+   {
+    "en": "noon",
+    "t": "пладне",
+    "pron": "PLADne",
+    "note": null,
+    "section": "Writing time and date"
+   },
+   {
+    "en": "evening",
+    "t": "вечер",
+    "pron": "VEcher",
+    "note": null,
+    "section": "Writing time and date"
+   },
+   {
+    "en": "night",
+    "t": "ноќ",
+    "pron": "notch",
+    "note": null,
+    "section": "Writing time and date"
+   },
+   {
+    "en": "Summer",
+    "t": "лето",
+    "pron": "LEto",
+    "note": null,
+    "section": "Seasons"
+   },
+   {
+    "en": "Spring",
+    "t": "пролет",
+    "pron": "PROlet",
+    "note": null,
+    "section": "Seasons"
+   },
+   {
+    "en": "Autumn",
+    "t": "есен",
+    "pron": "Esen",
+    "note": null,
+    "section": "Seasons"
+   },
+   {
+    "en": "Winter",
+    "t": "зима",
+    "pron": "ZIma",
+    "note": null,
+    "section": "Seasons"
+   },
+   {
+    "en": "Red",
+    "t": "црвена",
+    "pron": "tsr-VEH-nah",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Blue",
+    "t": "сина",
+    "pron": "SEE-nah",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Green",
+    "t": "зелена",
+    "pron": "zeh-LEH-nah",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Orange",
+    "t": "портокалова",
+    "pron": "pohr-toh-KAH-loh-vah",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Yellow",
+    "t": "жолта",
+    "pron": "ZHOHL-tah",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Purple",
+    "t": "виолетова",
+    "pron": "vyoh-leh-TOH-vah",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Brown",
+    "t": "кафена",
+    "pron": "kah-FEH-nah",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Black",
+    "t": "црна",
+    "pron": "TSR-nah",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "White",
+    "t": "бела",
+    "pron": "BEH-lah",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Grey",
+    "t": "сива",
+    "pron": "SEE-vah",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Pink",
+    "t": "розова",
+    "pron": "roh-ZOH-vah",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "car",
+    "t": "кола",
+    "pron": "KOH-lah",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "truck",
+    "t": "камион",
+    "pron": "kah-MEE-ohn",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "ferry",
+    "t": "траект",
+    "pron": "TRAH-ehkt",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "bus",
+    "t": "автобус",
+    "pron": "ahv-TOH-boos",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "boat, ship",
+    "t": "брод",
+    "pron": "brod",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "train",
+    "t": "воз",
+    "pron": "voz",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "subway",
+    "t": "метро",
+    "pron": "MEH-troh",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "tram",
+    "t": "трамвај",
+    "pron": "TRAM-vay",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "airline",
+    "t": "авиокомпанија",
+    "pron": "ah-vyoh-kohm-PAH-nyah",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "airplane",
+    "t": "авион",
+    "pron": "AH-vyohn",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "trolley",
+    "t": "количка",
+    "pron": "koh-LEECH-kah",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "helicopter",
+    "t": "хеликоптер",
+    "pron": "kheh-lee-KOHP-tehr",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "taxi",
+    "t": "такси",
+    "pron": "TAHK-see",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "van",
+    "t": "Фургон",
+    "pron": "FOOR-gohn",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "motorcycle",
+    "t": "мотор",
+    "pron": "MOH-tohr",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "bicycle",
+    "t": "велосипед",
+    "pron": "veh-loh-SEE-pehd",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "carriage",
+    "t": "превозот",
+    "pron": "preh-VOH-zoht",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "Where can I rent a car?",
+    "t": "Каде може да рент а кар?",
+    "pron": "KAH-deh MOH-zheh dah rent a kar?",
+    "note": null,
+    "section": "Car"
+   },
+   {
+    "en": "How much is it daily/weekly?",
+    "t": "Колку е тоа дневно/неделно?",
+    "pron": "KOHL-koo eh TOH-ah DNEHV-noh/neh-DEHL-noh?",
+    "note": null,
+    "section": "Car"
+   },
+   {
+    "en": "Do you provide road maps?",
+    "t": "Дали ви обезбедат патни карти?",
+    "pron": "DAH-lee vee oh-behz-BEH-daht PAHT-nee KAHR-tee?",
+    "note": null,
+    "section": "Car"
+   },
+   {
+    "en": "Does that include insurance/mileage?",
+    "t": "Ли, които включват застраховка/пробег?",
+    "pron": "lee, kohn-TOH vlyohch-VAHT zahs-trah-KHOHF-kah/proh-BEHK?",
+    "note": null,
+    "section": "Car"
+   },
+   {
+    "en": "Where's the next petrol station?",
+    "t": "Каде е следната бензинска пумпа?",
+    "pron": "KAH-deh eh slehd-NAH-tah behn-ZEENS-kah POOM-pah?",
+    "note": null,
+    "section": "Car"
+   },
+   {
+    "en": "How long can I park here?",
+    "t": "Колку долго може да паркирам овде?",
+    "pron": "KOHL-koo DOHL-goh MOH-zheh dah pahr-KEE-rahm OHV-deh?",
+    "note": null,
+    "section": "Car"
+   },
+   {
+    "en": "Does this street/road/highway lead to____?",
+    "t": "Дали ова улицата/патот/автопат доведе до____?",
+    "pron": "DAH-lee OH-vah oo-lee-TSAH-tah/PAH-toht/ahv-TOH-laht doh-VEH-deh doh...?",
+    "note": null,
+    "section": "Car"
+   },
+   {
+    "en": "I need a mechanic.",
+    "t": "Јас треба механички.",
+    "pron": "yahs TREH-bah meh-khah-NEECH-kee",
+    "note": null,
+    "section": "Car"
+   },
+   {
+    "en": "Where's the bus stop?",
+    "t": "Каде е автобуската станица?",
+    "pron": "kade e avtobuskata stanitsa?",
+    "note": null,
+    "section": "Bus"
+   },
+   {
+    "en": "Which bus goes to____?",
+    "t": "Кој автобус оди за_____?",
+    "pron": "koi avtobus odi za...?",
+    "note": null,
+    "section": "Bus"
+   },
+   {
+    "en": "Does this bus goes to____?",
+    "t": "Дали овој автобус оди за___?",
+    "pron": "dali ovoi avtobus odi za...?",
+    "note": null,
+    "section": "Bus"
+   },
+   {
+    "en": "How often do buses pass by?",
+    "t": "Колку често има автобуси?",
+    "pron": "kolku chesto ima avtobusi?",
+    "note": null,
+    "section": "Bus"
+   },
+   {
+    "en": "What time's the [ first, next, last ] bus?",
+    "t": "Кога поаѓа [ првиот, следниот, последниот ] автобус?",
+    "pron": "koga poagia [ prviot, sledniot, posledniot ] avtobus?",
+    "note": null,
+    "section": "Bus"
+   },
+   {
+    "en": "Could you let me know when we get to____?",
+    "t": "Можете ли да ми кажете кога ќе стигнеме во___?",
+    "pron": "mozhete li da mi kazhete koga kie stigneme vo___?",
+    "note": null,
+    "section": "Bus"
+   },
+   {
+    "en": "I want to get off!",
+    "t": "Сакам да слезам!",
+    "pron": "sakam da slezam!",
+    "note": null,
+    "section": "Bus"
+   },
+   {
+    "en": "train",
+    "t": "возот",
+    "pron": "vozot",
+    "note": null,
+    "section": "Train"
+   },
+   {
+    "en": "Where can I buy a ticket?",
+    "t": "Каде можам да купам билет?",
+    "pron": "kade mozham da kupam bilet?",
+    "note": null,
+    "section": "Train"
+   },
+   {
+    "en": "Is this the right platform for____?",
+    "t": "Дали е ова перон за___?",
+    "pron": "dali e ova peron za...?",
+    "note": null,
+    "section": "Train"
+   },
+   {
+    "en": "I want to go to____?",
+    "t": "Сакам да одам во___?",
+    "pron": "sakam da odam vo...?",
+    "note": null,
+    "section": "Train"
+   },
+   {
+    "en": "I'd like___?",
+    "t": "Сакам___?",
+    "pron": "sakam",
+    "note": null,
+    "section": "Train"
+   },
+   {
+    "en": "...a one way ticket.",
+    "t": "...билет во еден правец.",
+    "pron": "...bilet vo eden pravets",
+    "note": null,
+    "section": "Train"
+   },
+   {
+    "en": "...a return ticket.",
+    "t": "...повратен билет.",
+    "pron": "...povraten bilet",
+    "note": null,
+    "section": "Train"
+   },
+   {
+    "en": "...two tickets.",
+    "t": "...два билета.",
+    "pron": "...dva bileta",
+    "note": null,
+    "section": "Train"
+   },
+   {
+    "en": "Where's the___?",
+    "t": "Каде е___?",
+    "pron": "kade e...?",
+    "note": null,
+    "section": "Train"
+   },
+   {
+    "en": "dining car?",
+    "t": "вагон ресторан?",
+    "pron": "vagon restoran",
+    "note": null,
+    "section": "Train"
+   },
+   {
+    "en": "Where's___?",
+    "t": "Каде е___?",
+    "pron": "kade e...?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "How do I get to___?",
+    "t": "Како да стигнам до___?",
+    "pron": "kako da stignam do...?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Is it far/close by?",
+    "t": "Далеку/блиску ли е?",
+    "pron": "daleku/blisku li e?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Can I walk there?",
+    "t": "Можам ли да пешачам до таму?",
+    "pron": "mozham li da peshacham do tamu?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Can you show me on the map?",
+    "t": "Можете ли да ми покажете на картава?",
+    "pron": "mozhete li mi pokazhete na kartava?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Go straight ahead.",
+    "t": "Одете право напред.",
+    "pron": "odete pravo napred",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn left/right at the",
+    "t": "Свртете лево/десно на",
+    "pron": "svrtete levo/desno na",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...next corner.",
+    "t": "...следниот агол.",
+    "pron": "sledniot agol",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...traffic lights.",
+    "t": "...семафорите.",
+    "pron": "semaforite",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "It's two blocks down.",
+    "t": "Тоа е два блока подолу.",
+    "pron": "toa e dva bloka podolu",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "behind.",
+    "t": "зад.",
+    "pron": "zad",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "in front of.",
+    "t": "пред.",
+    "pron": "pred",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "far.",
+    "t": "далеку.",
+    "pron": "daleku",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "near.",
+    "t": "блиску.",
+    "pron": "blisku",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "opposite.",
+    "t": "спроти.",
+    "pron": "sproti",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "taxi",
+    "t": "такси",
+    "pron": "taksi",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Can you take me to...?",
+    "t": "Може ли да ме одвезете до...?",
+    "pron": "mozhe li da me odvezete do...?",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Please take me to...",
+    "t": "Ве молам одвезете ме до...",
+    "pron": "ve molam odvezete me do...",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "How much does it cost to go to...?",
+    "t": "Колку ќе чини да ме одвезете до...?",
+    "pron": "kolku kie chini da me odvezete do...?",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Here's fine, thank you.",
+    "t": "Оставете ме овде, благодарам.",
+    "pron": "ostavete me ovde blagodaram",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "I'm looking for a____.",
+    "t": "Барам___.",
+    "pron": "BAram...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Where's a?",
+    "t": "Каде има?",
+    "pron": "KAde Ima?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cheap hotel.",
+    "t": "...евтин хотел.",
+    "pron": "EVtin KHOtel",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...nearby hotel.",
+    "t": "...хотел во близината.",
+    "pron": "KHOtel vo bliZInata",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...good hotel.",
+    "t": "...dobar хотел.",
+    "pron": "DObar KHOtel",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...clean hotel.",
+    "t": "...чист хотел.",
+    "pron": "chist KHOtel",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have any rooms available?",
+    "t": "Дали имате слободни соби?",
+    "pron": "DAli iMAte SLObodni SObi?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "How much is it per night/per person?",
+    "t": "Која е цената за ноќ/ по човек?",
+    "pron": "KOYa e TSEnata za NOki/ po CHOvek?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "How much is a room for one person/two people?",
+    "t": "Колку е простор за едно лице/двајца луѓе?",
+    "pron": "KOHL-koo eh PROHS-tohr zah EHD-noh LEE-tseh/DVAY-tsah LOO-jeh?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Does the room come with...",
+    "t": "Дали соба дојде со...",
+    "pron": "DAH-lee SOH-bah DOY-deh soh....",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bedsheets?",
+    "t": "...кревет листови?",
+    "pron": "KREH-veht lees-TOH-vee?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a bathroom?",
+    "t": "...бања?",
+    "pron": "BAH-nyah?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a telephone?",
+    "t": "...на телефон?",
+    "pron": "nah teh-LEH-fohn?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a TV?",
+    "t": "...телевизија",
+    "pron": "teh-leh-VEE-zyah",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "May I see the room first?",
+    "t": "Може ли да ја види првата соба?",
+    "pron": "MOH-zheh lee dah yah BEE-dee PRVAH-tah SOH-bah?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have anything quieter?",
+    "t": "Имате ли нешто помирна?",
+    "pron": "ee-MAH-teh lee NESH-toh poh-MEER-nah?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bigger?",
+    "t": "...поголем?",
+    "pron": "poh-GOH-lehm?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cleaner?",
+    "t": "...веш?",
+    "pron": "vehsh",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cheaper?",
+    "t": "...поевтини?",
+    "pron": "poh-ehv-TEE-nee?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "Добро, ќе ти го земат.",
+    "pron": "DOH-broh, tchyeh tee goh ZEH-maht",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I will stay for _____ night(s).",
+    "t": "Јас ќе остане за _____ вечер(а).",
+    "pron": "yahs tchyeh ohs-TAH-neh zah...VEH-chehr(ah)",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you suggest another hotel?",
+    "t": "Можете ли да предложи друг хотел?",
+    "pron": "moh-ZHEH-teh lee dah preh-DLOH-zhee droog HOH-tehl?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have a safe?",
+    "t": "Имате ли сигурно?",
+    "pron": "ee-MAH-teh lee see-GOOR-noh?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...lockers?",
+    "t": "...гардероби?",
+    "pron": "gahr-deh-ROH-bee?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Is breakfast/supper included?",
+    "t": "Дали е доручек/вечера вклучени?",
+    "pron": "DAH-lee eh doh-ROO-chehk/veh-CHEH-rah vkloo-CHEH-nee?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "What time is breakfast/supper?",
+    "t": "Што време е доручек/вечера?",
+    "pron": "shtoh VREH-meh eh doh-ROO-chehk/veh-CHEH-rah?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Please clean my room.",
+    "t": "Ве молиме чисти мојата соба.",
+    "pron": "veh moh-LEE-meh CHEES-tee moy-AH-tah SOH-bah",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you wake me at _____?",
+    "t": "Можете ли да ме разбуди во _____?",
+    "pron": "moh-ZHEH-teh lee dah meh rahz-BOO-dee voh...?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I want to check out.",
+    "t": "Сакам да проверете.",
+    "pron": "SAH-kahm dah proh-veh-PEH-teh",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I want to exchange some money/travellers cheques.",
+    "t": "Сакам да разменам пари/натнички чекови.",
+    "pron": "SAkam da RAZmenam PAri/ PATnichki CHEkovi",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "What's the exchange rate?",
+    "t": "Каков е курсот?",
+    "pron": "KAkov e KUrsot?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "How many_____per dollar?",
+    "t": "Колку___за еден долар?",
+    "pron": "KOLku...za Eden DOlar?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "banknotes.",
+    "t": "банкноти.",
+    "pron": "bankNOti",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "cashier.",
+    "t": "благајник.",
+    "pron": "blaGAInik",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "coins.",
+    "t": "монети.",
+    "pron": "MOneti",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "money.",
+    "t": "пари.",
+    "pron": "PAri",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "dollars",
+    "t": "долари",
+    "pron": "doh-LAH-ree",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "change",
+    "t": "менува",
+    "pron": "meh-NOO-vah",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "British pounds",
+    "t": "Британски фунти",
+    "pron": "bree-TAHNS-kee FOON-tee",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "euros",
+    "t": "евра",
+    "pron": "EU-rah",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "credit card.",
+    "t": "кредитна картичка.",
+    "pron": "kreDItna karTIchka",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "debit card",
+    "t": "дебитната картичка",
+    "pron": "deh-beet-NAH-tah kahr-TEECH-kah",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "exchange.",
+    "t": "размена.",
+    "pron": "razMEna",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "A table for one person/two people, please.",
+    "t": "А маса за едно лице/две лица, ве молам.",
+    "pron": "ah MAH-sah zah EHD-noh LEE-tseh/dveh LEE-tsah, veh veh MOH-lahm",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look at the menu, please?",
+    "t": "Може да се гледам во менито, молам?",
+    "pron": "MOH-zheh dah seh GLEH-dahm voh meh-NEE-toh, MOH-lahm",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look in the kitchen?",
+    "t": "Може ли да погледне во кујната?",
+    "pron": "MOH-zheh lee dah poh-GLEHD-neh voh kui-NAH-tah?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a house specialty?",
+    "t": "Дали постои една куќа специјалитет?",
+    "pron": "DAH-lee POHS-toy EHD-nah KOO-tchah speh-tsyah-LEE-teht?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a local specialty?",
+    "t": "Дали постои локалните специјалитети?",
+    "pron": "DAH-lee POHS-toy loh-KAHLNEE-teh speh-tsyah-LEE-teht?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I'm a vegetarian.",
+    "t": "Јас сум вегетаријанец.",
+    "pron": "yahs soom veh-geh-tah-RYAH-nehts",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat pork.",
+    "t": "Јас не јадат свинско месо.",
+    "pron": "yahs neh YAH-daht SVEENS-koh MEH-soh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat beef.",
+    "t": "Јас не јадам месо.",
+    "pron": "yahs neh YAH-dahm MEH-soh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I only eat kosher food.",
+    "t": "Јас само јаде кошер храна.",
+    "pron": "yahs SAH-moh YAH-deh KOH-shehr KHRAH-nah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can you make it \"lite\", please?",
+    "t": "Можете ли да го \"Лајт\", молам?",
+    "pron": "moh-ZHEH-teh lee dah goh \"lait\", MOH-lahm?",
+    "note": "less oil/butter/lard",
+    "section": "Eating"
+   },
+   {
+    "en": "fixed-price meal",
+    "t": "фиксна цена оброк",
+    "pron": "FEEKS-nah TSEH-nah OH-brohk",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "à la carte",
+    "t": "а ла карт",
+    "pron": "ah lah kahrt",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "breakfast",
+    "t": "појадок",
+    "pron": "poh-YAH-dohk",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "lunch",
+    "t": "ручек",
+    "pron": "ROO-check",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": "чај",
+    "pron": "chai",
+    "note": "meal",
+    "section": "Eating"
+   },
+   {
+    "en": "dinner/supper",
+    "t": "вечера",
+    "pron": "veh-CHEH-rah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want _____.",
+    "t": "Сакам _____.",
+    "pron": "SAH-kahm....",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "spoon",
+    "t": "лажица",
+    "pron": "lah-ZHEE-tsah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "fork",
+    "t": "вилушка",
+    "pron": "vee-LOOSH-kah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "knife",
+    "t": "нож",
+    "pron": "nohzh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "plate",
+    "t": "плоча",
+    "pron": "PLOH-chah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "saucer",
+    "t": "чинија",
+    "pron": "CHEE-nyah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "cup",
+    "t": "чаша",
+    "pron": "CHAH-shah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "drinking glass",
+    "t": "стакло",
+    "pron": "STAH-kloh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want a dish containing _____.",
+    "t": "Сакам еден сад кој содржи _____.",
+    "pron": "SAH-kahm EH-dehn sahd koy SOHDR-zhee....",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "chicken",
+    "t": "пилешко",
+    "pron": "pee-LEHSH-koh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beef",
+    "t": "говедско месо",
+    "pron": "goh-VEHDS-koh MEH-soh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "fish",
+    "t": "риба",
+    "pron": "REE-bah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "ham",
+    "t": "шунка",
+    "pron": "SHOON-kah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "sausage",
+    "t": "колбас",
+    "pron": "KOHL-bahs",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "cheese",
+    "t": "Сирење",
+    "pron": "see-REH-nyeh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "eggs",
+    "t": "јајца",
+    "pron": "YAI-tsah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salad",
+    "t": "салата",
+    "pron": "sah-LAH-tah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) vegetables",
+    "t": "(свежо) зеленчук",
+    "pron": "(SVEH-zhoh) zeh-LEHN-chook",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) fruit",
+    "t": "(свежо) овошје",
+    "pron": "(SVEH-zhoh) oh-VOH-shyeh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "bread",
+    "t": "леб",
+    "pron": "lehb",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "sandwich",
+    "t": "тост",
+    "pron": "tohst",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "noodles",
+    "t": "Тестенини",
+    "pron": "tehs-teh-NEE-nee",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "rice",
+    "t": "ориз",
+    "pron": "OH-reez",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beans",
+    "t": "грав",
+    "pron": "grahf",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a glass of _____?",
+    "t": "Може ли една чаша _____?",
+    "pron": "MOH-zheh lee EHD-nah CHAH-shah...?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a cup of _____?",
+    "t": "Може ли чаша _____?",
+    "pron": "MOH-zheh lee CHAH-shah....?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a bottle of _____?",
+    "t": "Може ли да има шише _____?",
+    "pron": "MOH-zheh lee dah EE-mah SHEE-sheh....?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "coffee",
+    "t": "кафе",
+    "pron": "KAH-feh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": "чај",
+    "pron": "chai",
+    "note": "drink",
+    "section": "Eating"
+   },
+   {
+    "en": "juice",
+    "t": "сок",
+    "pron": "sohk",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(bubbly) water",
+    "t": "(кисела) вода",
+    "pron": "(kee-sa-LA) VOH-dah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "water",
+    "t": "вода",
+    "pron": "VOH-dah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beer",
+    "t": "пиво",
+    "pron": "PEE-voh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "red/white wine",
+    "t": "црвено/бело вино",
+    "pron": "tsehr-VEH-noh/BEH-loh VEE-noh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have some _____?",
+    "t": "Може ли малку _____?",
+    "pron": "MOH-zheh lee MAHL-koo...?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salt",
+    "t": "сол",
+    "pron": "sohl",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "black pepper",
+    "t": "бибер",
+    "pron": "BEE-behr",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "butter",
+    "t": "путер",
+    "pron": "POO-tehr",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Excuse me, waiter?",
+    "t": "Извинете, келнер(m)/келнерка(f)?",
+    "pron": "eez-vee-NEH-teh, KEHL-nehr/kehl-NEHR-kah?",
+    "note": "getting attention of server",
+    "section": "Eating"
+   },
+   {
+    "en": "I'm finished.",
+    "t": "Јас сум готов.",
+    "pron": "yahs soom GOH-tohf",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "It was delicious.",
+    "t": "Тоа беше вкусно.",
+    "pron": "TOH-ah BEH-sheh VKOOS-noh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Please clear the plates.",
+    "t": "Ве молиме јасно плочите.",
+    "pron": "veh moh-LEE-meh yahs-NOH ploh-CHEE-teh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "The check, please.",
+    "t": "Проверката, се молам.",
+    "pron": "proh-vehr-KAH-tah, seh MOH-lahm",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Do you serve alcohol?",
+    "t": "Дали ви служат алкохол?",
+    "pron": "DAli vi SLUzhat alKOhol?",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Is there table service?",
+    "t": "Дали има маса на услуги?",
+    "pron": "DAli ima MAsa na usLUti?",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A beer please.",
+    "t": "пиво молам.",
+    "pron": "PIvo MOlam",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A glass of red/white wine, please.",
+    "t": "Чаша црвено вино бело вино молам.",
+    "pron": "CHAsha tsrVEno/ BElo VIno MOlam.",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A pint, please.",
+    "t": "Пинта молам",
+    "pron": "PINta MOlam.",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A bottle, please.",
+    "t": "Шише ти се молам.",
+    "pron": "SHIshe ti se MOlam.",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "whiskey",
+    "t": "виски",
+    "pron": "VISki",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "vodka",
+    "t": "водка",
+    "pron": "VODka",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "rum",
+    "t": "рум",
+    "pron": "rum",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "club soda",
+    "t": "сода клуб",
+    "pron": "SOda klub",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "tonic water",
+    "t": "тоник вода",
+    "pron": "TOnik VOda",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "orange juice",
+    "t": "сок од портокал",
+    "pron": "sok od porTOkal",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Coca Cola",
+    "t": "Кока Кола",
+    "pron": "KOka KOla",
+    "note": "soda",
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have any bar snacks?",
+    "t": "Дали имаш бар закуски?",
+    "pron": "DAli Imash bar zaKUSki?",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "One more, please.",
+    "t": "Уште една, ве молам.",
+    "pron": "USHte Edna, ve MOlam.",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Another round, please.",
+    "t": "Друг круг, молам.",
+    "pron": "drug krug, Molam.",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "When is closing time?",
+    "t": "Кога е затворање на време?",
+    "pron": "Koga e zatvoPAnye na VREme?",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Cheers!",
+    "t": "На здравје!",
+    "pron": "na ZDRAvie!",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have this in my size?",
+    "t": "Дали имате ова во мојата големина?",
+    "pron": "DAli IMAte ova MOYata goleMIna?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "How much is this?",
+    "t": "Колку е ова?",
+    "pron": "KOLku e ova?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "That's too expensive.",
+    "t": "Тоа е премногу скапа?",
+    "pron": "toa e premNOgu SKApa?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Do you have_____?",
+    "t": "Дали имате_____?",
+    "pron": "DAli IMAte____?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "expensive",
+    "t": "скапо",
+    "pron": "SKApo",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "cheap",
+    "t": "евтино",
+    "pron": "evTIno",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I can't afford it.",
+    "t": "Не можам да си го дозволиме тоа.",
+    "pron": "ne MOzham da si go dozvoLIke toa",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I don't want it.",
+    "t": "Јас не го сакаат тоа.",
+    "pron": "yas ne go SAkaat toa",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "You're cheating me.",
+    "t": "Вие сте мамење мене.",
+    "pron": "vie ste maMElie MEne",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I'm not interested.",
+    "t": "Мене не ме интересира.",
+    "pron": "Mene ne me intereSIra",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "Добро, јас ќе земам.",
+    "pron": "DObro, yas kie ZEmam.",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Can I have a bag?",
+    "t": "Може ли имаат кеса?",
+    "pron": "MOzhe li IMAat KEsa?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I need...",
+    "t": "Ми треба...",
+    "pron": "mi TREba",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...toothpaste.",
+    "t": "...паста за заби.",
+    "pron": "PASta za ZAbi",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a toothbrush.",
+    "t": "...четкичка за заби.",
+    "pron": "chetKICHka za ZAbi",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...tampons.",
+    "t": "...тампони.",
+    "pron": "tamPOni",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...soap.",
+    "t": "...сапун.",
+    "pron": "SApun",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...shampoo.",
+    "t": "...шампон.",
+    "pron": "SHAMpon",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...pain reliever.",
+    "t": "...болка знаците.",
+    "pron": "BOLka znatSIte",
+    "note": "e.g., aspirin or ibuprofen",
+    "section": "Shopping"
+   },
+   {
+    "en": "...cold medicine.",
+    "t": "...ладно медицина.",
+    "pron": "LADno mediTSIna",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...stomach medicine.",
+    "t": "...стомакот медицина.",
+    "pron": "stoMAkot medTSIna",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a razor.",
+    "t": "...брич.",
+    "pron": "BRIch",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an umbrella.",
+    "t": "...чадор.",
+    "pron": "CHAdor",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...sunblock lotion.",
+    "t": "...загар лосион.",
+    "pron": "ZAgar LOsion",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a postcard.",
+    "t": "...разгледници.",
+    "pron": "razgledNItsi.",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...postage stamps.",
+    "t": "...поштенски марки.",
+    "pron": "poshTENski MARki",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...batteries.",
+    "t": "...батерии.",
+    "pron": "baTErii",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...writing paper.",
+    "t": "...пишување на хартија.",
+    "pron": "pishuVAnye na KHARtia",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a pencil",
+    "t": "молив",
+    "pron": "MOH-leef",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a pen.",
+    "t": "...пенкало.",
+    "pron": "penKAlo",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language books.",
+    "t": "...Англиски јазик книги.",
+    "pron": "anGLISki YAZik KNIgi",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language magazines.",
+    "t": "...Англиски јазик списанија.",
+    "pron": "anGLISki YAZik spiSAnia",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-language newspaper.",
+    "t": "...Англиски јазик весник.",
+    "pron": "anGLISki YAZik VESnik",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-English dictionary.",
+    "t": "...Англиски-македонски речник.",
+    "pron": "anGLISki-makeDONski RECHnik",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "OPEN",
+    "t": "ОТВОРА",
+    "pron": "otvora",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "CLOSED",
+    "t": "ЗАТВОРЕНО",
+    "pron": "zatvoreno",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "ENTRANCE",
+    "t": "ВЛЕГУВА",
+    "pron": "vleguva",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "EXIT",
+    "t": "ИЗЛЕЗ",
+    "pron": "izlez",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "GAS",
+    "t": "БЕНЗИН",
+    "pron": "benzin",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "YIELD",
+    "t": "ДАВА",
+    "pron": "dava",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "NO PARKING",
+    "t": "НЕМА ПАРКИНГ",
+    "pron": "nema parking",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "PARKING",
+    "t": "ПАРКИНГ",
+    "pron": "parking",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "STOP",
+    "t": "СТОП",
+    "pron": "stop",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "SPEED LIMIT",
+    "t": "БРЗИНА",
+    "pron": "brzina",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Can I rent a car?",
+    "t": "Можам да Rent A Car?",
+    "pron": "MOzham da Rent a Car?",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Can I get insurance?",
+    "t": "Може да се добие за осигурување?",
+    "pron": "MOzhe da se DObie za osiguruVAnye?",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "gas (petrol) station",
+    "t": "бензинска пумпа",
+    "pron": "benZINska PUMpa",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "road map",
+    "t": "патот на сајтот",
+    "pron": "PAtot na SAItot",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "petrol",
+    "t": "бензин",
+    "pron": "BENzin",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "diesel",
+    "t": "дизел",
+    "pron": "DIzel",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "I haven't done anything wrong.",
+    "t": "Не сум сторил ништо погрешно.",
+    "pron": "ne sum STOril NISHto pogRESHno",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "It was a misunderstanding.",
+    "t": "Тоа беше недоразбирање.",
+    "pron": "toa BEshe nedorazBIRanye",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Where are you taking me?",
+    "t": "Каде си земајќи ме?",
+    "pron": "KAde si zeMAIki me?",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Am I under arrest?",
+    "t": "Дали сум уапсен? (dali sum ooapSEn?)",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I am an American/Australian/British/Canadian citizen.",
+    "t": "Јас сум Американец / австралиски / британски / канадски државјанин.",
+    "pron": "yas sum ameriKAnets/ awstraLIski/ briTANski/ kaNADski drzhaVIAnin",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to the American/Australian/British/Canadian embassy/consulate.",
+    "t": "Сакам да разговара со американскиот / австралиски / британски / канадска амбасада / конзулат.",
+    "pron": "SAkam da razgoVAra so amerikanSKIot/ briTANski/ kaNADSka ambaSAda/ konZUlat",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to a lawyer.",
+    "t": "Сакам да разговара со адвокат.",
+    "pron": "SAkam da razgoVAra so adVOkat",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Can I just pay a fine now?",
+    "t": "Може ли само плати глоба во моментов?",
+    "pron": "Mozhe li SAmo PLAti GLOba vo moMENtof",
+    "note": null,
+    "section": "Authority"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

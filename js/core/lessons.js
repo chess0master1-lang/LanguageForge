@@ -10,6 +10,7 @@ import { masteryStage } from './fsrs.js';
 import { levelIndex } from '../data/courses/_make.js';
 import { SCRIPTS } from '../data/scripts.js';
 import { mistakeItems } from './mistakes.js';
+import { cultureChecks } from '../data/culture.js';
 
 export const LEARN_SENTENCES = 5;
 export const LEARN_WORDS = 6;
@@ -61,7 +62,7 @@ export function unitItems(course, n) { return index(course).byUnit.get(n) || [];
 const partOf = u => (!u.corpus ? 0 : /^Scripture/.test(u.part || '') ? 2 : 1);
 // Within a level, generated and corpus units follow a teaching order: orientation → vocabulary → spoken requests →
 // patterns → forms → sounds → frequency words → real sentences → reading → comprehension → listening.
-const KIND_ORDER = ['Profile', 'Topics', 'Everyday', 'Patterns', 'Forms', 'Sounds', 'Core words', 'Real sentences', 'Reading', 'Wikipedia reading', 'Spoken corpus', 'Spoken Naija', 'Breton treebank', 'Comprehension', 'Listening', 'Dictation'];
+const KIND_ORDER = ['Profile', 'Topics', 'Everyday', 'Patterns', 'Forms', 'Sounds', 'Pronunciation', 'Culture', 'Register', 'Core words', 'Real sentences', 'Reading', 'Wikipedia reading', 'Spoken corpus', 'Spoken Naija', 'Breton treebank', 'Comprehension', 'Listening', 'Dictation'];
 const kindRank = u => { const i = KIND_ORDER.indexOf(u.part || ''); return i < 0 ? 50 : i; };
 const corpusLevel = u => (u.part === 'Profile' ? -1 : levelIndex(u.section || u.level));
 const orderCache = new WeakMap();
@@ -345,7 +346,7 @@ export function buildUnitLesson(state, course, lessonId, opts = {}) {
       if (g) {
         const verb = course.verbs.find(v => g.verbTable?.includes(v.inf));
         const conj = verb ? [0, 1, 2].map(p => verb.tenses[g.tense]?.[p] != null ? X.conjugationExercise(course, verb, g.tense, p) : null) : [];
-        const items = [...X.grammarExercises(course, g), ...X.errorFixExercises(course, g), ...conj];
+        const items = [...X.grammarExercises(course, g), ...X.errorFixExercises(course, g), ...conj, ...(g.checks?.length ? cultureChecks(course, g, rnd) : [])];
         // a reading-strategy explanation (Comprehension units) is followed by two guided questions on its first passage
         if (!items.length && g.intro && unit.part === 'Comprehension') { const t = (course.comprehension || []).find(x => x.u === unit.n); if (t) items.push(...X.mcqComprehension(course, t, rnd).slice(0, 2).map(e => ({ ...e, hint: 'Find the sentence the question refers to before choosing.' }))); }
         block('grammar', g.intro ? g.title : `Grammar: ${g.title}`, 'language', g.summary, items, { grammarId: g.id, intro: { kind: 'grammar', g } });

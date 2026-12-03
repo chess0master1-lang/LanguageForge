@@ -1,0 +1,52 @@
+{
+ "id": "apd",
+ "name": "Sudanese Arabic",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "apd",
+ "countries": [
+  {
+   "name": "Sudan",
+   "iso2": "SD",
+   "share": 61,
+   "cldrStatus": null,
+   "url": "https://en.wikivoyage.org/wiki/Sudan",
+   "rev": 5406985,
+   "respect": [
+    "Ramadan is the 9th and holiest month in the Islamic calendar and lasts 29–30 days. Muslims fast every day for its duration and most restaurants will be closed until the fast breaks at dusk. Nothing (including water and cigarettes) is supposed to pass through the lips from dawn to sunset. Non-Muslims are exempt from this, but should still refrain from eating or drinking in public as this is considered very impolite. Working hours are decreased as well in the corporate world. Exact dates of Ramadan depend on local astronomical observations and may vary somewhat from country to country. Ramadan concludes with the festival of Eid al-Fitr, which may last several days, usually three in most countries.",
+    "18 February – 19 March 2026 (1447 AH)",
+    "8 February – 8 March 2027 (1448 AH)",
+    "28 January – 25 February 2028 (1449 AH)",
+    "16 January – 12 February 2029 (1450 AH)",
+    "If you're planning to travel to Sudan during Ramadan, consider reading Travelling during Ramadan.",
+    "In general, the Sudanese are hospitable, sociable people. They consider it shameful to give someone a poor welcome, so you can expect to be treated with immense respect as a tourist.",
+    "Always use your right hand when shaking hands, bringing something to someone, and so on. The left hand is considered unclean in Sudan. It would be considered impolite to use your left hand to offer something to someone.",
+    "The Sudanese are not known for being punctual, which can be very surprising to visitors from countries where punctuality is highly valued. Lateness does not imply rudeness or a lack of interest; people have a casual approach to time.",
+    "It's common for the Sudanese to turn up to a place unannounced. When this happens, stop what you are doing and attend to your guests.",
+    "The Sudanese take relationships very seriously and they view them as long-term commitments. The following tips will come in handy:",
+    "If you've been invited to a Sudanese home, you will often be showered with tea, coffee, and snacks. Refusing any of these would seriously offend the Sudanese and it could get them to think that you do not appreciate them or their hospitality.",
+    "Social visiting and hosting have a lot of importance in Sudanese society. Not visiting someone for a long time and/or not talking to someone for a long time could get someone to think that you do not value the relationship you have with them.",
+    "Sincerity and genuineness are highly valued in Sudan. Don't say something if you don't mean it. Don't say \"next time\" if you know there isn't going to be a \"next time\".",
+    "Generosity is highly valued in Sudan. Offering someone a ride, helping them out with something, and the like will be greatly appreciated by the locals.",
+    "Always return favours. If a Sudanese person asks you for your help, you are expected to follow through with it.",
+    "Sudan is a Muslim-majority country. From 1973 to 2021, Sudan was governed by a form of Sharia law. The new government has been making an attempt to liberalise Sudanese society by separating religion and the state.",
+    "During Ramadan, you should refrain from eating, drinking, smoking, and chewing in public. Not doing so would be seen as tactless and extremely disrespectful.",
+    "Do not under any circumstances show images, statues, or figures of the prophet Muhammad. In 2007, a British schoolteacher was arrested for allowing her class to name a teddy bear \"Muhammad\" and approximately 10,000 protestors took to the streets in Khartoum and demanded her execution. Although the schoolteacher returned safely to her home country, other related controversies have led to violence.",
+    "Dogs are considered to be unclean in Sudan.",
+    "To show the bottom of your foot is an insulting gesture, as is the touching of the thumb to the index finger while extending the rest of the fingers (the North American sign for \"O-kay\"). Although Sudan is a moderate Muslim culture, foreigners are still discouraged from speaking directly to local women unless spoken to, and even then it would be polite to ask permission from the man accompanying her before responding. Try to avoid physical contact with women if possible.",
+    "During conversation, avoid asking direct questions about people's political opinions unless you know the person quite well and sense that they would be comfortable; repercussions could be serious for them. Tact is a necessity in a country that has suffered the trauma of more than 40 years of civil war, and refugees from affected areas are spread around the country, especially Khartoum."
+   ],
+   "talk": [
+    "The official languages of Sudan are Arabic and English.",
+    "For most Sudanese people, Arabic is their first language, and English is normally their second language.",
+    "The local vernacular is Sudanese Arabic, which is somewhat similar to the Arabic spoken in Saudi Arabia.",
+    "If you don't know the local dialect, do not despair; all Sudanese people learn Modern Standard Arabic at school, so you should have no problems communicating in major cities. Bear in mind that illiteracy is still a major problem in Sudan.",
+    "Prior to a constitutional change in 2005, Arabic was the sole official language of the country."
+   ]
+  }
+ ],
+ "phrasebook": null,
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

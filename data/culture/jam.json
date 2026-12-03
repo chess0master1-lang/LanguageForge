@@ -1,0 +1,1761 @@
+{
+ "id": "jam",
+ "name": "Jamaican Patois",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "jam",
+ "countries": [
+  {
+   "name": "Jamaica",
+   "iso2": "JM",
+   "share": 95,
+   "cldrStatus": null,
+   "url": "https://en.wikivoyage.org/wiki/Jamaica",
+   "rev": 5428296,
+   "respect": [
+    "Jamaicans are known for their warmth, laid-back attitude to life, and generosity. It is customary to greet people, including complete strangers, wherever you may go. A simple Hello or Good morning would do just fine.",
+    "Religion is a huge deal to many Jamaicans. A church can be found in every nook and corner of the country, and Jamaicans love to talk about it. Criticising religion, speaking about it from an agnostic point of view, or stating that you do not believe in God will most likely be met with bewildered looks.",
+    "Jamaicans tend to value their privacy and they generally do not invite people they do not know well to their homes. If you have been invited to a Jamaican home, remove your shoes before entering.",
+    "It must also be noted that any person of East Asian descent will almost always be called \"Missa/Miss Chin\"; this is a common stereotype based on prominent locals bearing the surname. This should not be taken seriously, as it is a form of endearment existing among locals. Caucasians will also be met by stares from numerous people in the less touristy areas. But don't worry. Just smile!",
+    "Although most (90-92%) Jamaicans are Afro-Jamaicans, Jamaica is a diverse country and there are long-established communities of Europeans, Chinese, and Indians. It is considered rude to express doubt if someone is truly Jamaican just because they are not black.",
+    "Show respect to elders and authority figures. Use the terms \"sir\" and \"ma'am\" with them and behave appropriately in front of them.",
+    "Attempting to speak the local dialect will earn you favour and high regards in any social setting."
+   ],
+   "talk": [
+    "Jamaicans mainly speak Jamaican Creole, also known locally as Patois (pronounced \"patwa\"). Its pronunciation and vocabulary are significantly different from English, despite it being based on English. Despite not being official, much of the population uses slang such as \"Everyting is irie\" to mean \"Everything is all right.\"",
+    "Although most Jamaicans can also speak standard English, which is also the official language, they often have a very thick accent and foreigners may have trouble understanding them because of this.",
+    "You will usually hear Jamaicans say \"Waah gwaan?\", \"Waah appn'?\", or \"What a gwaan?\", the Creole variation of \"What's up?\" or \"What's going on?\" More formal greetings are usually \"Good morning\" or \"Good evening.\""
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Jamaican Patois phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Jamaican_Patois_phrasebook",
+  "rev": 5294504,
+  "pronunciation": [
+   "A (a) as in father",
+   "E (e) as in ten",
+   "I (i) as in machine",
+   "O (o) as in open",
+   "U (u) as in rule",
+   "b",
+   "like 'b' in \"bed\"",
+   "c*",
+   "like 's' in \"supper\", 'k' in \"kid\"",
+   "d",
+   "like 'd' in \"dog\"",
+   "f",
+   "like 'ph' in \"phone\"",
+   "g",
+   "like 'g' in \"go\", 'j' in \"jello\"",
+   "h",
+   "like 'h' in \"help\" (often silent in the UK and other Commonwealth countries).",
+   "j",
+   "like 'dg' in \"edge\"",
+   "k",
+   "like 'c' in \"cat\"",
+   "l",
+   "like 'l' in \"love\"",
+   "m",
+   "like 'm' in \"mother\"",
+   "n",
+   "like 'n' in \"nice\". Jamaicans have a tendency of nasalizing \"n\" in many cases, as in one (WAAÑ) or want (WAAÑ).",
+   "p",
+   "like 'p' in \"pig\"",
+   "q*",
+   "like 'q' in \"quest\" (with \"u\", almost always)",
+   "r",
+   "like 'r' in \"row\", like 'r' in \"feather\" (often silent in the UK and other Commonwealth countries at end of word)",
+   "s",
+   "like 'ss' in \"hiss\", like 'z' in \"haze\"",
+   "t",
+   "like 't' in \"top\"",
+   "v",
+   "like 'v' in \"victory\"",
+   "w",
+   "like 'w' in \"weight\"",
+   "x*",
+   "like 'cks' in \"kicks\", like 'z' in \"haze\" (at beginning of a word)",
+   "y",
+   "like 'y' in \"yes\", like 'ie' in \"pie\", like 'ee' in \"flee\"",
+   "z",
+   "like 'z' in \"haze\"",
+   "\"*\" Signify that the letter is not present in the Jamaican writing system, known as the JLU or the Jamaican Language Unit.",
+   "Jamaicans tend to stress their \"Th\" sounds by placing a \"d\" in front of words. For example: the word The, is pronounced \"di\" instead of \"The\".",
+   "The voiced dental fricative /ð/ (as in this) is replaced with 'd', and the voiceless dental fricative /θ/ (thing) is replaced with 't'.",
+   "Jamaicans pronounce the number 3 (three), like 🌳 (tree)."
+  ],
+  "register": [],
+  "phrases": [
+   {
+    "en": "OPEN",
+    "t": "Oapen",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "CLOSED",
+    "t": "Cloas",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "ENTRANCE",
+    "t": "Enchance",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "EXIT",
+    "t": "Exit",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "PUSH",
+    "t": "Push",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "PULL",
+    "t": "Pull",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "TOILET",
+    "t": "Tailit",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "MEN",
+    "t": "Men",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "WOMEN",
+    "t": "Ooman",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "FORBIDDEN",
+    "t": "Faabidden",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "Hello:JLU: Elo",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "Waapm:JLU: waapm",
+    "pron": "WAH- 'm",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "How yuh do? / Howd'y /Wapm? (lit. \"What happens/is happening?\"). Another way of saying this is \"Waah gwaan?\"(Pronounced as is):JLU: Ou yu du? / Oudi? / Waapm",
+    "pron": "How yoh DOO? / HOW-di?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Fine, thank you.",
+    "t": "Fine, tank yuh (Fyn tank YUH).:JLU: Fain, tangk yu/ Fain tangks",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "Wha' yuh (sing.)/oonu (pl.) name?:JLU: We yu / unu niem?",
+    "pron": "wah yoh/unu NYEM?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "My name is ______.",
+    "t": "Mi niem ______.",
+    "pron": "mi 'NYEM _____ .",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Nice to meet you",
+    "t": "(This is almost never used when in continuous use of Patwa. When it is, articulation is rather sharp)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please.",
+    "t": "As is. Or, duh is used to intensify the atmosphere of the word.:JLU: du. / As in \"Du, no go uova deso\" meaning \" Please, don't go over there.\"",
+    "pron": "PLIIZ / DOO",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you.",
+    "t": "Tank yuh. Or simply' tanks' (With the 'a' having the sound of that in 'art').:JLU: Tangk yu",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "You're welcome.",
+    "t": "Yu welkom; long welkom.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes.",
+    "t": "Yah or Ye",
+    "pron": "Yah (like German \"ja\"",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No.",
+    "t": "No. (Jamaicans sometimes tend to stress out the word to \" Noa\" -- like \"Noooah\":JLU: Nuo",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Ekscyooz mi; \"Oi!\" is sometimes used, but is considered vulgar and disrespectful.:JLU: Eksyuuz mi",
+    "pron": null,
+    "note": "getting attention",
+    "section": "Basics"
+   },
+   {
+    "en": "I'm sorry.",
+    "t": "Sarry. (Think of the Indian dress).:JLU: Sari. / On occasion osh is used and is based on the English word hush.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "Ba bye. (Pronounced: bha baii):JLU: Bai. / Alternatives are: waak gud or tek kier.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "Tek kier or mi gaan.",
+    "pron": null,
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "I can't speak Jamaican Patois [well].",
+    "t": "Mi kyaa taak Patwa tuu gud.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak English?",
+    "t": "Yuh (sing.) speak/talk English?/Oonu (pl.) speak/talk English?:JLU: Yu kyaan chat Inglish?/ Unu cyaan taak Inglish?",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Is there someone here who speaks English?",
+    "t": "Smadi de ier we kyaan taak Inglish?:Nobadi kyaa taak Inglish?",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Help!",
+    "t": "Elp",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Look out!",
+    "t": "pronounced as [luk 'OHT].:JLU: Luk out! or Main! or Kierful!",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning.",
+    "t": "Gud mawnin'.:JLU: Gud maanin",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good evening.",
+    "t": "Gud evenin' (sometimes inflected as ‘EVE-lin).:JLU: Gud iibnin",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night.",
+    "t": "Pronounced as is, although night is written as \"nite\".:JLU: Gud nait.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand.",
+    "t": "Mi nuh andastan'.:JLU: Mi no andastan.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where is the toilet?",
+    "t": "Which paat de tailit (deh)?/Wheh det tailit deh?:JLU: Wish paa di tailit de?/ We di baachruum de?",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Leave me alone.",
+    "t": "Lef mi alone.:JLU: Lef mi aluon / Most times phrased as \" Lef mi aluon, no!\" or \"Liiv mi!\"",
+    "pron": "LEHF mi ah-LUOHN.",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Don't touch me!",
+    "t": "Nuh touch mi!:JLU: No toch mi",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'll call the police.",
+    "t": "Mi ah guh call di police.:JLU: Mi a go kaal di poliis",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Stop! Thief!",
+    "t": "(S)tap (di) tief! If you speak German, then the word for \"deep\" is pronounced exactly like \"thief\" in Patwa.:JLU: Tap! Tiif! Tiif!",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need your help.",
+    "t": "Mi want yuh(sing.)/oonu(pl.) help.:JLU: Mi waa yu/ unu elp.",
+    "pron": "mi WAAÑ yoh/unu EHLP .",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "It's an emergency.",
+    "t": "Ah one emergency.:JLU: A wan imorgensi",
+    "pron": "AH waañ ih-MERR-jen-sih.",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm lost.",
+    "t": "Mi lost.:JLU: Mi laas",
+    "pron": "mi LAHS'.",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my bag.",
+    "t": "Mi lost mi bag.",
+    "pron": "mi LAHS mi BAG.",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my wallet.",
+    "t": ".",
+    "pron": "mi LAHS mi WAH-lit .",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm sick.",
+    "t": "Mi sick.",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I've been injured.",
+    "t": "Mi get injuh..",
+    "pron": "mi get EEN-juu.",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need a doctor.",
+    "t": "Mi need one doctah.",
+    "pron": "mi NEED waañ DAK-tah.",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Can I use your phone?",
+    "t": "Mi can use yuh phone?",
+    "pron": "mi cyaañ YOOZ yuh FWON?",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "11",
+    "t": "('LEV'N)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "number _____",
+    "t": "Numbah",
+    "pron": "NOM-bah",
+    "note": "train, bus, etc.",
+    "section": "Numbers"
+   },
+   {
+    "en": "half",
+    "t": "Half",
+    "pron": "aaf",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "less",
+    "t": "Less",
+    "pron": "Les'",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "now",
+    "t": "Now",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "later",
+    "t": "Latah",
+    "pron": "LIEH-tah",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "before",
+    "t": "Before",
+    "pron": "bih-FWOHR",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "morning",
+    "t": "Mawnin'.",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "afternoon",
+    "t": "Aftahnoon.",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "evening",
+    "t": "Evening.",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "night",
+    "t": "Nite.",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "one o'clock AM",
+    "t": "One ah clock inna de mawnin',(\"WaHN ah clack innaH di MawHnin\")",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock AM",
+    "t": "Two ah clock inna de mawnin',",
+    "pron": "Too ah clack innaH di MawHnin",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "noon",
+    "t": "\"Twelve ah clock\" is always used.",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "one o'clock PM",
+    "t": "One ah clock inna de evening.",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock PM",
+    "t": "Two ah clock inna de evening.",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "midnight",
+    "t": "migglenight",
+    "pron": "MigHle Nite",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "_____ minute",
+    "t": "_____minute (never pluralised.",
+    "pron": "MIN-it",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ hour",
+    "t": "_____hour",
+    "pron": "OWAH",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ day",
+    "t": "_____day",
+    "pron": "DIEH",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ week",
+    "t": "_____week",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ month",
+    "t": "_____mont'",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ year",
+    "t": "_____year",
+    "pron": "EE-ehr",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "today",
+    "t": "tiddeh.",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "yesterday",
+    "t": "yestideh",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "tomorrow",
+    "t": "tomarroh",
+    "pron": "too-MAW-roh",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "this week",
+    "t": "\"dis week\" or \"dis yah week (yah)\"",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "last week",
+    "t": "laas' week",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "next week",
+    "t": "nex' week",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Sunday",
+    "t": "Sundeh ()",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Monday",
+    "t": "Mondeh ()",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Tuesday",
+    "t": "Choozdeh()",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Wednesday",
+    "t": "Wensdeh)",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Thursday",
+    "t": "Tursdeh()",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Friday",
+    "t": "Frideh()",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Saturday",
+    "t": "\"Satdeh\" or \"Satideh\" ()",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "How much is a ticket to _____?",
+    "t": "How much fe one ticket fe goh ah_____",
+    "pron": "OOH much fi waañ TIH-kit fi gaa...",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "One ticket to _____, please.",
+    "t": "One ticket fe goh ah _____, please.",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where does this train/bus go?",
+    "t": "Which part dis yah train/bus (yah) deh goh?",
+    "pron": "WITCH paat dis YAH TRIEHN/BOHS yah deh GOH",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where is the train/bus to _____?",
+    "t": "Which part de/i train/bus fe goh ah _____ (deh)?()",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Does this train/bus stop in _____?",
+    "t": "Dah train/bus yah (s)tap inna_____? ()",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "When does the train/bus for _____ leave?",
+    "t": "(Ah) when de/i train/bus fi goh ah _____ (deh) lef'? ()",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "When will this train/bus arrive in _____?",
+    "t": "(Ah) when dis yah train/bus yah (a)goh reach inna_____? ()",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "How do I get to _____?",
+    "t": "How mi reach a _____? ()",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the train station?",
+    "t": "Di train station?",
+    "pron": "di TRI-EHN sti-eh-SHAN?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the bus station?",
+    "t": "...di bus station",
+    "pron": "di BOHS sti-eh-SHAN?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the airport?",
+    "t": "...di airport?",
+    "pron": "di YEAR-pwaht?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the _____ hotel?",
+    "t": "...di 'otel?()",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the American/Canadian/Australian/British consulate?",
+    "t": "...di American/Canadian/Australian/British consilate?",
+    "pron": "di ah-MERR-kahn/kiah-NIEH-dian/ahs-TRIEH-lian kan-sih-LET?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Where are there a lot of...",
+    "t": "Which part whole 'eap a... (deh)?",
+    "pron": "WITCH paat wohl EEP ah ...DEH?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...hotels?",
+    "t": "...'otel?()",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...restaurants?",
+    "t": "...restaurant",
+    "pron": "REHS-tah-RAHNT?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...bars?",
+    "t": "...bar?()",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...sites to see?",
+    "t": "...site fe si?()",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Can you show me on the map?",
+    "t": "Yuh cyan shuo mi pon de/i map?()",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn left.",
+    "t": "Tun lef'.()",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn right.",
+    "t": "Tun right. ()",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "left",
+    "t": "Lef'.()",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "right",
+    "t": "Right.()",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "straight ahead",
+    "t": "(S)traight ahead./ Right up deh suh (Right up there) ()",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "towards the _____",
+    "t": "Towards de/i _____ ()",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "past the _____",
+    "t": "Paas' de/i _____ ()",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "before the _____",
+    "t": "Before de/i _____ ()",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Watch for the _____.",
+    "t": "Watch fe de/i _____ ()",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "intersection",
+    "t": "Intahsecshan' ()",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "north",
+    "t": "nawt'",
+    "pron": "na'aht",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "south",
+    "t": "sout'",
+    "pron": "so'ut",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "east",
+    "t": "eas'",
+    "pron": "heis'",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "west",
+    "t": "wes'",
+    "pron": "whes'",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "uphill",
+    "t": "uphill",
+    "pron": "up-pill",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "downhill",
+    "t": "dunghill",
+    "pron": "dhung - ill",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Taxi!",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me to _____, please.",
+    "t": "Cyan mi go (a) _____, please.",
+    "pron": "Kee'-ar mi guh (a)____",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "How much does it cost to get to _____?",
+    "t": "How much fi guh a_____?",
+    "pron": "Ooh much fi goh a_____",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me there, please.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Do you have any rooms available?",
+    "t": "Unuh have any room available",
+    "pron": "Oono AV' enny room avieh-LEBBL'?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "How much is a room for one person/two people?",
+    "t": "Ow much is a room fi one/ two smaddy? ('Ow much is a room fi wan/ too smaddie )",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Does the room come with...",
+    "t": "Di room come wid? ()",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bedsheets?",
+    "t": "...bedsheet'? ()",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "May I see the room first?",
+    "t": "Mi cya see di room fus?",
+    "pron": "M'i cyaa si di room fuss?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have anything quieter?",
+    "t": "Yuh 'ave anyting quietah?",
+    "pron": "yoh AHV en-ihting KWAI-ehtah?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bigger?",
+    "t": "Bigga",
+    "pron": "bih-GAH?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "Arite mi will tek it (lit: Alright, I'll take it",
+    "pron": "Ahrite mi will tek it",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I will stay for _____ night(s).",
+    "t": "Mi ago tan fi ______ nite(s) ()",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you suggest another hotel?",
+    "t": "Yuh can sugges' wan neddah 'otel? ()",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have a safe?",
+    "t": "Yuh 'ave one safe? (Safe is pronounced as si-EFF. ()",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...lockers?",
+    "t": "...lockah?",
+    "pron": "lah-KAH?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Is breakfast/supper included?",
+    "t": "Breakfas'/suppah come wid it? (Lit. \"does breakfast/supper come with it?\"",
+    "pron": "brehk-FUSS/soh-PAH come WID e?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "What time is breakfast/supper?",
+    "t": "Ah whah time oonu saab (serve)/'ave breakfas'/suppah? (Lit. \"what time do you serve/have breakfast/suppah?\" ()",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Please clean my room.",
+    "t": "Yuh (sing.)/oonu (pl.) can clean (up) mi room (please)? ()",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you wake me at _____?",
+    "t": "Yuh(sing.)/oonu (pl.) can wake mi up ah _____ ah clack? ()",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I want to check out.",
+    "t": "Mi waan (to) check out.",
+    "pron": "mi WAAÑ check OHT.",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you accept American/Australian/Canadian dollars?",
+    "t": "Oonu (pl.) tek American/Australian/Canadian dollah?",
+    "pron": "Unu tehk ah-MURR-can/ahs-TRIEH-lian/cyah-NIEH-dian dah-LAH?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept British pounds?",
+    "t": "Oonu (pl.) tek British poun'?",
+    "pron": "Unu tehk BRIH-tish POHN'?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept euros?",
+    "t": "Oonu (pl.) tek Euro?",
+    "pron": "Unu tehk YOO roh?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept credit cards?",
+    "t": "Oonu tek credit card?",
+    "pron": "Unu tehk CREH-dit CYAAHD?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change money for me?",
+    "t": "Yuh can change some money fi mi?()",
+    "pron": "SOÑ",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get money changed?",
+    "t": "(Ah) wheh/which part mi can change money? ()",
+    "pron": "chi-EHNJ",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change a traveler's check for me?",
+    "t": "Yuh can change one trav'lah check fi mi? ()",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get a traveler's check changed?",
+    "t": "(Ah) wheh/which part mi can change trav'lah check? ()",
+    "pron": "PAAT",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "What is the exchange rate?",
+    "t": "(Ah) whah e exchange rate? ()",
+    "pron": "RIET",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where is an automatic teller machine (ATM)?",
+    "t": "(Ah) which part one ATM (deh)? ()",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "A table for one person/two people, please.",
+    "t": "One table fi one/two smaddy pliiz.",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look at the menu, please?",
+    "t": "Mi can look pan di menu pliiz?",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look in the kitchen?",
+    "t": "Mi can look inna di kitchen?",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a house specialty?",
+    "t": "Oonu 'ave house specialty?",
+    "pron": "OHSS",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a local specialty?",
+    "t": "Oonu 'ave none (\"noñ\", like in French) local specialty?",
+    "pron": "LWOH-kal",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I'm a vegetarian.",
+    "t": "Mi a vegetarian.",
+    "pron": "MEE ah VEH-jih-TIEH-rian",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat pork.",
+    "t": "Mi nuh eat pork",
+    "pron": "PWOK",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat beef.",
+    "t": "Mi nuh eat biif.",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I only eat kosher food.",
+    "t": "Mi only/ongle eat koshah food.",
+    "pron": "KWOH-shah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can you make it \"lite\", please?",
+    "t": "Yuh can put less amount a oil /buttah/laad inna it pliiz?",
+    "pron": "ah-MOHNT / HAH-eel",
+    "note": "less oil/butter/lard",
+    "section": "Eating"
+   },
+   {
+    "en": "fixed-price meal",
+    "t": "fix price meal",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "à la carte",
+    "t": "said as is.",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "breakfast",
+    "t": "breakfas'",
+    "pron": "BREK-fuss",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": "Teatime is not a typical Jamaican custom.",
+    "pron": null,
+    "note": "meal",
+    "section": "Eating"
+   },
+   {
+    "en": "supper",
+    "t": "suppah",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want _____.",
+    "t": "Mi want _____",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want a dish containing _____.",
+    "t": "Mi want one dish wid _____.",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beef",
+    "t": "biif",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "fish",
+    "t": "fish",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "ham",
+    "t": "'am",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "sausage",
+    "t": "satchiz'",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salad",
+    "t": "Said as is.",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) vegetables",
+    "t": "(fresh) vegetable",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) fruit",
+    "t": "Said as is.",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "toast",
+    "t": "toas'",
+    "pron": "TWOHS",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a glass of _____?",
+    "t": "Mi can get a glass ah _____?",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a cup of _____?",
+    "t": "Mi can get a cup ah _____?",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a bottle of _____?",
+    "t": "Mi can get a bakkle ah _____?",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "coffee",
+    "t": "caffee",
+    "pron": "pronounced like \"KAH-fi\" or \"KYAA-fi\"",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": "tea",
+    "pron": null,
+    "note": "drink",
+    "section": "Eating"
+   },
+   {
+    "en": "juice",
+    "t": "joos'",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(bubbly) water",
+    "t": "bubble wata",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(still) water",
+    "t": "(still) wata",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "red/white wine",
+    "t": "Said as is.",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have some _____?",
+    "t": "Mi can get some _____?",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "black pepper",
+    "t": "black peppah",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "butter",
+    "t": "buttah",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Excuse me, waiter?",
+    "t": "Excuse mi waitah",
+    "pron": "eks-KYOOZ mi wieh-TAH",
+    "note": "getting attention of server",
+    "section": "Eating"
+   },
+   {
+    "en": "I'm finished.",
+    "t": "Mi finish'.",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "It was delicious.",
+    "t": "It did nice/delicious ()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Please clear the plates.",
+    "t": "Pliiz clear di plate dem.",
+    "pron": "KLIEHR / PLIEHT",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "The check, please.",
+    "t": "Mi can get di check pliiz?",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Do you serve alcohol?",
+    "t": "Oonu (pl.) serve alcohol?",
+    "pron": "AL-koh-WAL",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Is there table service?",
+    "t": "Oonu 'ave table service?",
+    "pron": "TIEH-b'l",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A beer/two beers, please.",
+    "t": "One beer /two beer, pliiz.",
+    "pron": "bee-YEAR",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A glass of red/white wine, please.",
+    "t": "One glass ah red wine pliiz.",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A pint, please.",
+    "t": "One pint, pliiz.",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A bottle, please.",
+    "t": "One bottle pliiz.",
+    "pron": "BAH-k'l",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "_____ (hard liquor) and _____ (mixer), please.",
+    "t": "_____('aad likkah) an' _____ (mixah) pliiz.",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "water",
+    "t": "Wata.",
+    "pron": "There is a local brand of cranberry water bearing the name so being a little more specific would help.",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "club soda",
+    "t": "club soda",
+    "pron": "SWOH-dah",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "tonic water",
+    "t": "tanic wata",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "orange juice",
+    "t": "orange juice.",
+    "pron": "AH-rindge",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Coke",
+    "t": "Coke",
+    "pron": "KWOK",
+    "note": "soda",
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have any bar snacks?",
+    "t": "Oonu 'ave no bar snacks?",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "One more, please.",
+    "t": "One more, pliiz.",
+    "pron": "WAN mwor PLIIZ",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Another round, please.",
+    "t": "One neddah roun' pliiz.",
+    "pron": "WAAÑ / ROHN",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "When is closing time?",
+    "t": "(Ah) when oonu lock up? (Lit. \"when do you lock up?\")",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have this in my size?",
+    "t": "Yuh (sing.)/Oonu (pl.) 'ave did inna fe mi size?",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "How much is this?",
+    "t": "How much fe dis?",
+    "pron": "OO much fe dis?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "That's too expensive.",
+    "t": "Dat too expensive; although \"dear\" is more commonly used.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Would you take _____?",
+    "t": "Yuh(sing.)/Oonu(pl.) gwine/goh tek _____?()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "expensive",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "cheap",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I can't afford it.",
+    "t": "Mi cyaa afford e.",
+    "pron": "mi CYAAÑ ah-FWOHD i",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I don't want it.",
+    "t": "Mi nuh want e. ()",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "You're cheating me.",
+    "t": "Yuh deh tief mi.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I'm not interested.",
+    "t": "Mi nuh intrestid. (..)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "Alrite, mi goh tek e.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Can I have a bag?",
+    "t": "Mi can get a bag?",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Do you ship (overseas)?",
+    "t": "Yuh (sing.)/Oonu (pl.) ship ovah-seas?",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I need...",
+    "t": "Mi need...",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...tampons.",
+    "t": ".",
+    "pron": "tam-PAN",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...stomach medicine.",
+    "t": "...",
+    "pron": "(S)TOO-MOHK meh-dih-S'N",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a pen.",
+    "t": "...one pen.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language books.",
+    "t": "...English-langwidge book.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language magazines.",
+    "t": "English-lang-widge magazine.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I want to rent a car.",
+    "t": "Mi waan rent one car.",
+    "pron": "mi WAAÑ rent waañ CYAAR",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Can I get insurance?",
+    "t": "Mi can get insurance?",
+    "pron": "mi cyaañ GET in-SHWO-rans?",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "I haven't done anything wrong.",
+    "t": "Mi nuh do nutn' wrong.",
+    "pron": "Mi noh DOO nuh-n RAHNG",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "It was a misunderstanding.",
+    "t": "A did waa misandastandin'.",
+    "pron": "Ah did waah MIS-ANDAH-STANDIN",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Where are you taking me?",
+    "t": "Weh yuh/yaa(sing.)/oonu(pl.) ah cyar mi guh?",
+    "pron": "Weh yoh/yaah/oonooh ah KI-AR mi goh?",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Am I under arrest?",
+    "t": "Mi anda arres'?",
+    "pron": "Mi andah ah-RESS?",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I am an American/Australian/British/Canadian citizen.",
+    "t": "Mi a one American/Australian/British/Canadian citiz'n.",
+    "pron": "mi ah WAAÑ ah-MURR-can ahs-TRIEH-lian/BRIH-tish/cyah-NIEH-dian SI-tih-s'n.",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to the American/Australian/British/Canadian embassy/consulate.",
+    "t": "Mi waa (fi) talk to di American/Australian/British/Canadian embassy/consilate.",
+    "pron": "Mi waañ (fi) TAHK too di ah-MURR-can/ahs-TRIEH-lian/BRIH-tish/cyah-NIEH -dian EHM-bah-si/KAN-sih-LET.",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to a lawyer.",
+    "t": "Mi waa talk to waah lawya",
+    "pron": "Mi WAAñ taak to waah LAAH-YAH",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Can I just pay a fine now?",
+    "t": "Mi can gi yuh a likkle supm' now? (Lit. \"can I give you a little something now?\"",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

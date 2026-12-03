@@ -1,0 +1,2431 @@
+{
+ "id": "cy",
+ "name": "Welsh",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "cy",
+ "countries": [
+  {
+   "name": "UK",
+   "iso2": "GB",
+   "share": 1.3,
+   "cldrStatus": "official_regional",
+   "url": "https://en.wikivoyage.org/wiki/United_Kingdom",
+   "rev": 5435412,
+   "respect": [
+    "Greetings are dependent upon the situation. In anything but a business situation, a verbal greeting such as \"Hello, (name)!\" will suffice. Younger people will usually say \"Hi,\" \"Hiya,\" or \"Hey\" though the latter is also used to attract attention and should not be used to address a stranger as it would be considered impolite. The British often use the words \"Alright?\" and \"You all right?\" as greetings, not to inquire about your mood. The usual way to respond is to just say back \"Alright\" - to someone you're more familiar with you might reply \"not too bad, yourself?\" no matter your mood!",
+    "A greeting may be accompanied by a handshake (between both genders) or, for close friends, a hug. Etiquette for a hug is somewhat complicated, so the best advice is to accept a hug if it is offered, otherwise a handshake is appropriate. In a formal situation or an initial greeting between two strangers, a handshake is the done thing; this should be of moderate firmness. The various kissing-related greetings between strangers and acquaintances you find in countries like France or Spain are absolutely not a thing in the UK.",
+    "It's acceptable to address someone by their first name in most social situations. First names are sometimes avoided among strangers to avoid seeming overly familiar. In very formal or business situations first names are not commonly used until people are better acquainted. The best strategy is to use what they introduced themselves with. Officials like policemen or doctors, however, will invariably call you by your title and surname, for example \"Mr Smith\". Knights and dames are an exception to this rule; the default mode of address is Sir/Dame + first name even in the most formal situations.",
+    "The British can be extremely indirect when requesting things from people they do not know. It is common for Britons to \"ask around\" questions when requesting something: for example, one would be more likely to say something along the lines of \"Where can I find the changing room?\" when in a clothes shop, rather than \"Where's the changing room?\". It can be seen as overly abrupt to ask direct questions of a stranger, so it's best to tailor your words accordingly. Similarly, saying \"What?\" when not understanding something can be considered rude around authority figures or people you don't know, and \"Pardon?\" or \"Sorry?\" are more appropriate in such situations.",
+    "British people apologise a lot, even when there is absolutely no need to do so. For example, if someone trod on someone else's toe by accident, both people would normally apologise! This is just a British thing to do, and dwelling on it (e.g. \"What are you sorry about?\") will mark you out as a foreigner. Often a British person will request something or start a conversation with \"sorry\". It isn't because they feel sorry, but it is rather used instead of \"excuse me\" or \"pardon\".",
+    "Inquiring about someone's salary or talking about your own is uncommon and in conversation is a great way to make someone feel uncomfortable. Similarly, discussing personal, political or religious convictions are no-go areas until you're better acquainted with someone.",
+    "The United Kingdom is a diverse country, and an array of accents can be found all over. For this reason, referring to \"the British accent\" or telling them their accent sounds \"very British\" will confuse the average British person. Asking about someone's accent is often a good way to start a conversation and break the ice with someone. Do not try to imitate any kind of accent as it can be seen as rude.",
+    "Allowing some personal space between you and others is a cultural norm that long precedes social distancing. You will usually find that in queues, and in auditoria and public transport without allocated seats, people will usually choose to fill up every row of seating and keep as much distance as possible until there is a requirement to sit directly next to a stranger.",
+    "Trains have designated quiet coaches which are clearly marked. If you're travelling in one, you should not talk on a mobile phone or play music out loud. Other travellers will sternly remind you of this rule if you ignore it.",
+    "While doing the V sign with the palm facing outward is taken to indicate either \"peace\" or \"victory\" by many Britons, doing the reverse where the palm faces inward is considered to be an offensive gesture, equivalent to raising the middle finger. Swear words are extremely common in casual conversation, but should generally not be used in polite society.",
+    "Though they are neither sovereign nor independent, the home nations are commonly referred to as \"countries\", and all have their own separate identities and cultures. Many Britons will take offence at hearing their home nation described as though it were merely a \"region\" or other sub-national entity.",
+    "The Scottish are Scottish, the Welsh are Welsh, and the English are English; referring to all of them as \"English\" is incorrect. In Cornwall, some people identify as Cornish, rather than English. It is also common to meet someone who might say \"I am half Welsh, half English\" or \"my parents are Scottish and I am English\". Calling people \"British\" is usually a safe option on the island of Great Britain, but even that isn't to everyone's liking.",
+    "Most Northern Ireland Unionists identify as British and do not like being called \"Irish\". However, most Nationalists in Northern Ireland take offence to being called \"British\", and will instead identify as Irish, register accordingly as Irish citizens and carry Irish passports, which all people born in Northern Ireland are entitled to do if they wish. The safest option is to use the term \"Northern Irish\" unless prompted to do otherwise.",
+    "But don't stress about it too much! Most people in these islands know the constitutional makeup is complicated and won't be offended if you accidentally give them the wrong nationality, but they will correct you and expect you to get it right next time.",
+    "If you're visiting the UK to explore family history, it might be disappointing to discover that the majority of British people will not be interested to hear about your ancestry. Gift shop owners are happy to cash in from selling clan tartans and family crests, but people in general won't care where your great-granny came from. Don't claim to be Welsh, Scottish, or whatever based on distant forebears as most locals will politely disagree.",
+    "The possibilities of Scottish independence, Welsh independence and Irish reunification, and the history of the Troubles, are sensitive issues among many around the UK. Similarly, Brexit and its fallout is still highly polarising. Unless you want to start an argument, these are all topics best avoided in your conversations with locals; at any rate, your personal opinions will probably not be welcomed.",
+    "The United Kingdom has had a particularly colourful history, and there is much debate among the British over which past figures, periods, and events, if any, should be revered and which should be learnt from or regarded with shame. Many Britons are proud of the former British Empire, and some may be unaware or dismissive of some of its gory details, while others are acutely aware of the empire's complex and ongoing legacy in British and world cultures, and others still feel that such events have little bearing on their lives and should remain in the past.",
+    "The British have a long tradition of satire, and it is a normal part of everyday life and culture to openly mock and criticise the powerful; the Prime Minister, Government, politicians in general, the Church, the BBC, even the Royal Family are all fair game. However, as a visitor, you should tread very carefully before expressing negative opinions on the same subjects out of the blue, but if you're with a group of locals already joking about these topics, feel free to join in although with some care is still advisable.",
+    "The only institution that you must never ever criticise is the National Health Service (NHS). Despite the problems it faces, the British are extremely proud of their health service and will react angrily to outsiders seeming to disrespect it or take it for granted. If the NHS seems like the UK's sacred cow, that's only because pretty much every Briton has friends or family members employed by it, and everyone knows someone whose life was saved by its staff. Furthermore, there is near unanimity that healthcare which is free at the point of service for everyone in society \"from the cradle to the grave\" is the definition of a civilised society. If you disagree with this, even if you have very good reasons backed up with strong arguments, keep it to yourself. This advice goes double for visitors from the United States; the American model of healthcare is often considered across the British political spectrum to be a textbook example of what not to do.",
+    "The UK is a very tolerant and safe destination for gay and lesbian people. Civil partnerships have been legal since 2005 and same-sex marriage has been legal since 2014 in England, Scotland and Wales, and since 2019 in Northern Ireland. All discrimination on the basis of sexual orientation is illegal throughout the UK, and the vast majority of British people have a \"live and let live\" attitude. If you have conservative views on sexuality, you should keep them to yourself while in the UK.",
+    "Brighton on the south coast of England is sometimes called \"the gay capital of Europe\", while other cities and towns with prominent gay communities include London, Glasgow, Manchester, Liverpool, Bournemouth, Birmingham and Edinburgh. Many cities have a pride festival each year, but the aforementioned cities have the largest and most extravagant.",
+    "In the UK, same-sex displays of affection will not usually cause upset or offence, but you should be conscious of your surroundings. Recorded hate crimes have increased since 2015; while this is possibly a result of victims feeling more able to speak to the police than before, it could equally reflect an actual increase in crimes. Don't think that just because you're in a big city you're safe; violent crime of all kinds is more common in cities, and someone looking to start a fight may decide to treat your presumed sexuality as a pretext. Try to avoid eye contact with drunks in city centres at night, especially if they are in a large group. In Northern Ireland, where many still hold conservative values, same-sex displays and activities are rarely seen outside of Belfast. In Belfast, some areas are safer than others for showing affection.",
+    "While cross-dressing is not illegal in the UK, it is usually advised to be modest in the choice of outfit, unless you have prior knowledge of local standards. Although attitudes are changing fast, gender recognition and trans rights are something of a weak spot in Britain's otherwise robust legal protections for LGBTQ+ people, and transgender issues are commonly a dividing topic in the media. Most people (especially younger people) still have a \"live and let live\" attitude, and a good number are openly supportive of the transgender community, meaning you are unlikely to face outright hostility if you are gender non-conforming.",
+    "The King is the head of the Church of England, making the UK one of the few democracies in the world with a state religion. This belies the fact that contemporary British society is one of the most irreligious in the world and for the most part rather secular, and most British people take a live and let live approach towards religion. In general, you need not worry about being harassed for wearing religious clothing such as hijabs, kippahs or crucifixes, although religion is generally considered to be a personal matter and overtly talking about your religious faith or attempting to proselytise will not be welcome. An exception to this can be found in Northern Ireland, where the Presbyterian Church has long had a big impact on local politics and society due to its connection to the Democratic Unionist Party, for many years the largest party. In large towns and cities in Northern Ireland it is common to hear street preachers, be handed leaflets, and approached by enthusiasts looking to convert you. Religion in the United Kingdom traditionally differed from nation to nation, with England being predominantly Anglican, Scotland being predominantly Presbyterian, Wales being split between Anglican and nonconformist, and Northern Ireland being nearly evenly divided among Roman Catholicism and Anglican or Presbyterian Protestantism.",
+    "The UK has robust protections against discrimination on the grounds of disability, long-term injury or mental health conditions. Abusive behaviour towards people with a disability will generate strong reactions, and may even constitute a hate crime. Whilst some playful banter and 'ribbing' may occur in very close networks of friends, it's not considered polite to \"mock the afflicted\", even if the 'afflicted' make humour of their own situation."
+   ],
+   "talk": [
+    "Speakers of American English will find some terms which differ in British English:",
+    "biscuits – cookies",
+    "cash machine/cash point – ATM",
+    "cinema – movie theatre",
+    "chips – fries, which may be \"french fries\" or thick-cut traditional British chips",
+    "crisps – potato chips",
+    "fag – cigarette (only used colloquially)",
+    "lift – elevator in building; the offer of a ride in car",
+    "lorry – truck",
+    "motorway – freeway",
+    "nappy – diaper",
+    "queue – line (of people, for example)",
+    "return ticket – round-trip ticket",
+    "take-away (in ordering food) – to-go",
+    "toilet or loo – washroom/restroom/bathroom (a bathroom is where you have a bath/shower, not where you relieve yourself in British English)",
+    "torch – flashlight",
+    "Please see the article English language varieties for more words that differ across the versions.",
+    "English is spoken throughout the United Kingdom, although there are parts of major cities where immigration has led to many other languages being spoken as well. The English spoken in the UK has many accents and dialects, with some words that are unfamiliar to other English speakers. It is not unknown for residents of different regions in the UK not to understand each other at first; do not be afraid to ask someone to repeat themselves. The different dialects can be extremely different in both pronunciation and vocabulary. In some cases, it is possible to pinpoint a person's origin to a particular town within a county, such as Leeds or Whitby (both in Yorkshire, England). In some cities, accent may also differ by social class. English in Scotland and Northern Ireland can be spoken quite fast.",
+    "The \"standard\" accent of English that you can still hear on some news broadcasts on the BBC is known as Received Pronunciation (RP), and is used by some upper class people across the UK, since pupils in elite public (i.e. private, fee paying) schools like Eton are trained to speak with that accent. Although not identifiable with any specific geographic region, it is most commonly associated with London and the rest of south-eastern England. RP is also known as the King's/Queen's English since it is the accent used by The Royal Family.",
+    "Inter-migration in the United Kingdom means you are likely to encounter people from all over the UK and beyond no matter where you visit. It is rare to find a place where everybody has the same accent or dialect.",
+    "There's an old joke that the people of the UK and the U.S. are \"divided by a common language\", and those from English-speaking countries outside the UK may have difficulty catching specific words where regional accents are strong, but still there should not be any major difficulties in communicating. The British are good at understanding English spoken in a foreign accent, and visitors who speak English as a second language need not fear making mistakes. Most British people will not criticise or correct your language, although they may use the correct phrasing in their answer, and some are very keen to promote British usages over American ones when talking to non-native-speakers.",
+    "A few examples of regional words that overseas visitors may not be familiar with:",
+    "Aye – yes (some parts of Scotland, Wales, Northern Ireland and northern England)",
+    "Cymru (pronounced 'Cum-ree') – Wales (Wales)",
+    "Dale/glen – valley (northern England and Scotland respectively)",
+    "Fell – mountain (northern England, especially the Lake District)",
+    "Loch – lake (Scotland)",
+    "Lough – lake (Northern Ireland)",
+    "Kirk – church (Scotland and north east England)",
+    "Poke – ice cream served in a wafer cone (Northern Ireland); a paper bag, especially one containing chips or sweets (Scotland); more widely this use is retained in the common saying 'pig in a poke'",
+    "Wee – small (Scotland, Northern Ireland, some northern English people), can also mean to urinate (England)",
+    "The world of politics also has a couple of very commonly-used words you may hear:",
+    "Downing Street or Number 10 – used to refer to the Prime Minister and sometimes the government as a whole. \"Buckingham Palace\" (informally referred to as \"Buck House\") is used in a similar way to refer to the Monarchy.",
+    "MP – or Member of Parliament, not to be confused with the 'PM' – the Prime Minister",
+    "HM – His Majesty [the King]",
+    "HRH – His/Her Royal Highness",
+    "Whitehall – also used to refer to the government as a whole, especially the bureaucracy. Whitehall is a road in central London where many government ministries are located.",
+    "Westminster – used to refer to Parliament and the political system in general. \"Stormont\", \"Holyrood\" and \"Cardiff\" respectively refer to the devolved governments in Northern Ireland, Scotland and Wales",
+    "Cockney rhyming slang is not a language but a collection of terms, some local and temporary, others so long-lasting that they are used by many people who don't realise that they are rhyming slang. Example of the latter: \"raspberry\" for a derisive noise, derived from \"raspberry tart\", rhyming with \"fart\", and \"butchers\" for look, derived from \"butcher's hook\".",
+    "British people have historically been very tolerant of swearing, when used in context. It is considered far less shocking to say taboo words like \"cunt\" or \"twat\" than in North America, and can even be a term of endearment depending on the situation. Tourists should get used to hearing \"mate\" and other terms of endearment, such as \"boss\", \"bruv\", \"love\", \"duck\", a lot in informal interactions between strangers and friends alike. The use of affectionate terms between the sexes such as \"darling\", \"love\" or \"sweetheart\" (even, in parts of the West Country, \"lover\") is common between strangers and is not meant in a sexist or patronising manner. Furthermore, British people are prone to apologising for even the smallest things, much to the amusement of some, and it can sometimes be considered rude to not do so. An example such as bumping into you will warrant a \"sorry\" and is really more like \"pardon\" or \"excuse me\".",
+    "British Sign Language, or BSL, is the UK's primary sign language. When interpreters are present for public events, they will use BSL. In Northern Ireland, both BSL and Irish Sign Language (ISL) see use, and a Northern Ireland Sign Language (NISL) is emerging from contact between the two. Users of Auslan or New Zealand Sign Language may understand BSL, as those languages were derived from BSL and share much vocabulary, as well as the same two-handed manual alphabet. Users of French Sign language and related languages, notably ISL and American Sign Language, will not be able to understand BSL.",
+    "Welsh (Cymraeg) is widely spoken in Wales, particularly in the north and west. The number of Welsh speakers has risen over the last few years partly due to the language's promotion in schools, but this bilingual population is still only around 30% of the total population of Wales. Road signs in Wales are bilingual. Even the non-Welsh-speaking majority in Wales know how to pronounce Welsh place names. Once you hear how to pronounce a name, have a go; locals will not be offended by genuine attempts.",
+    "Scottish Gaelic (Gàidhlig) can be heard in the Scottish Highlands and Islands, but there are only 60,000 native speakers.",
+    "The Cornish language (Kernowek) of Cornwall, in the far south west, was revived during the 20th century. It is a hobby language and is not spoken by most residents of the county, and by only a few families as a day-to-day means of communication. However, Cornish place names can be rather challenging to pronounce for non-locals.",
+    "Irish (Gaeilge) is spoken in some areas of Northern Ireland, particularly in the border regions, but is a lot less common than in the Republic.",
+    "Manx Gaelic is used on signage on the Isle of Man, but is seldom heard in public, mostly at special occasions and in dedicated radio shows.",
+    "Scots is a Germanic language which has much in common with English, and can be heard in parts of Scotland and Northern Ireland (where it is known as Ulster-Scots) to varying degrees. It is mostly mutually intelligible with English. Speakers are likely to use English with outsiders.",
+    "Almost all of the speakers of these minority languages are fluent to near-fluent in standard English, but react well if you show an interest in their native tongue and culture. Television and radio broadcasts are available in Welsh, Scottish Gaelic and Irish.",
+    "As a general rule people will speak only English, and sometimes another native UK language; although British students often study a European language in school, they tend not to learn past basic levels. Still, most sites popular with tourists provide leaflets and sell guidebooks in a variety of foreign languages, and some attractions provide multilingual information boards and audio tours. French, German and Spanish are the most widely-spoken and understood foreign languages.",
+    "The UK is a popular destination for migrants from all over the world, so many neighbourhoods in larger cities will have migrant communities speaking various languages, and sometimes even bilingual train station and road signs as well."
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Welsh phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Welsh_phrasebook",
+  "rev": 5297896,
+  "pronunciation": [
+   "Welsh is a relatively phonetic language, with most letters having only one pronunciation. Complications may arise with the various consonantal digraphs, particularly \"dd\" which is represented in English as \"th\" as in \"breathe\", while \"th\" is represented in English as \"th\" as in \"think\"; \"ll\" is a famously difficult (and common) sound for non-Welsh speakers to produce - made by positioning the tongue at the top front of the mouth and blowing, and represented here as \"lh\". \"Ch\" is always pronounced like the German name \"Bach\" or the Scottish \"loch\"; the sound which appears in the English word \"church\" is represented by \"ts\".",
+   "There are relatively minor pronunciation differences between northern and southern Welsh, most notably that \"i\" on the one hand and \"u\" and \"y\" are two distinct sounds on the other in the north, while in the south these letters are pronounced identically as the sound of \"i\".",
+   "Unless overridden by an accent mark, the stress in Welsh words nearly always falls on the last but one syllable of a word. As syllables get added to words, for example to denote a plural or a female person of a particular occupation, the sound of a word can change dramatically.",
+   "Welsh is written in a version of the Latin alphabet containing 29 letters, including 8 digraphs which count as separate letters for collating purposes (and crossword puzzles): a, b, c, ch, d, dd, e, f, ff, g, ng, h, i, j, l, ll, m, n, o, p, ph, r, rh, s, t, th, u, w, y.",
+   "The letters v, x and z do not exist in normal Welsh usage, but have been adopted from English for limited use e.g. in personal names. \"K\" is regarded as redundant in Welsh as the sound is always represented by \"c\", but it is found in the prefix \"kilo-\", although \"cilo-\" is always acceptable.",
+   "Vowels in Welsh can have accent marks, most commonly the circumflex (^), called the to bach (little roof), which lengthens the sound of the vowel, and the acute (´), which shortens it. Occasionally the diaeresis (¨) appears, dividing two vowel sounds from each other. Vowel sounds tend to resemble those of major continental European languages rather than English.",
+   "There are seven vowels in Welsh, which have both short and long forms. The following sounds are only approximations in English:",
+   "a: like \"pat\"",
+   "â: like \"father\"",
+   "e: like \"pet\"",
+   "ê: like \"pear\"",
+   "i: like \"pit\"",
+   "î: like \"machine\"",
+   "o: like \"pot\"",
+   "ô: \"port\"",
+   "u: like \"pit\" (South Wales)",
+   "like a French \"u\" as in \"tu\" (North Wales)",
+   "û: like \"machine\" (South Wales)",
+   "longer version of French \"u\" as in \"tu\" (North Wales)",
+   "w: when followed by a consonant or at the end of a word, like \"u\" in \"put\"",
+   "when followed by a vowel, like \"w\" in \"well\"",
+   "ŵ: like \"oo\" as in \"moon\"",
+   "y: when the only or last vowel in a word, like \"i\" in \"pit\"",
+   "when earlier in a word, like \"u\" in \"put\"",
+   "NB: in a few common words, such as fy (my) and dy (your), y is pronounced as in \"put\"",
+   "ŷ: like \"machine\"",
+   "b: like \"b\" in \"bed\".",
+   "c: like \"c\" in \"cat\".",
+   "ch: like \"ch\" in German \"Bach\" or Scottish \"loch\".",
+   "d: like \"d\" in \"death\".",
+   "dd: like \"th\" in \"the\".",
+   "f: like \"v\" in \"van\".",
+   "ff: like \"f\" in \"fun\".",
+   "g: like \"g\" in \"garden\".",
+   "ng: like \"ng\" in \"pong\". Sometimes, like in \"finger\".",
+   "h: like \"h\" in \"heart\".",
+   "j: like \"j\" in \"jump\"",
+   "l: like \"l\" in \"link\".",
+   "ll: place the tongue at the top of the mouth, and blow.",
+   "m: like \"m\" in \"meet\".",
+   "n: like \"n\" in \"news\".",
+   "p: like \"p\" in \"pen\".",
+   "ph: like \"ph\" in \"philosophy\".",
+   "r: like \"r\" in \"red\" (well rolled, as in Scottish pronunciation).",
+   "rh: an aspirated, breathy \"r\".",
+   "s: like \"s\" in \"state\".",
+   "si + vowel (not a consonant, but a sound): like \"sh\" in \"shore\".",
+   "t: like \"t\" in \"time\".",
+   "th: like \"th\" in \"think\".",
+   "ts + vowel (not a consonant, but a sound): like \"ch\" in \"chocolate\"",
+   "Only southern forms unless otherwise stated. English approximations are also given.",
+   "ae: like \"eye\".",
+   "ai: like \"eye\".",
+   "au: like \"aye\", with a rounded closing sound. When used as the plural marker, often pronounced \"ah\" in the north and \"eh\" in the south.",
+   "aw: like \"ow!\".",
+   "ei: like \"ey\" in \"hey!\"",
+   "eu: like \"ey\" in \"hey!\", but with a rounded closing sound.",
+   "ew: like \"eh-oo\" said quickly.",
+   "ey: like \"ey\" in \"hey!\".",
+   "iw: like \"you\".",
+   "oe: like \"oy\" in \"boy\".",
+   "oi: like \"oy\" in \"boy\".",
+   "ou: like \"oy\" in \"boy\".",
+   "uw: like \"you\".",
+   "wy: like \"oo-ee\".",
+   "yw: like \"you\" (in monosyllables).",
+   "yw: like \"uh-oo\" (in polysyllabics).",
+   "The differences between some of the diphthongs are often very subtle."
+  ],
+  "register": [],
+  "phrases": [
+   {
+    "en": "Hello.",
+    "t": "Helo.",
+    "pron": "Hello",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "S'mae. (north) / Shwmae (south))",
+    "pron": "s-my / shoo-my?",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "Sut ydych chi? (north) Shwd ych chi? (south)",
+    "pron": null,
+    "note": "formal",
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "Sut wyt ti? (north) Shwd wyt ti? (south)",
+    "pron": null,
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "Fine, thank you.",
+    "t": "Iawn, diolch.",
+    "pron": "yown, DEE-ol'ch",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "Be' ydy'ch enw chi?",
+    "pron": "bay UHdi'ch ENoo ch'ee?",
+    "note": "formal",
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "Be' ydy dy enw di?",
+    "pron": "bay UHdi duh ENoo dee?",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "My name is ______.",
+    "t": "______ ydy f'enw i. (South) ______ (North)",
+    "pron": "_____ you ven-oo ee.",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Nice to meet you.",
+    "t": "Braf cwrdd â chi.",
+    "pron": "Brahv corth ah khi",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please.",
+    "t": "Os gwelwch chi'n dda.",
+    "pron": "Ahs guWELLuch in tha",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you [very much].",
+    "t": "Diolch [yn fawr].",
+    "pron": "DEE-ol'ch [un vowr]",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "You're welcome.",
+    "t": "Croeso.",
+    "pron": "CROY-so",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes.",
+    "t": "Ie",
+    "pron": "ee-yeah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No.",
+    "t": "Na",
+    "pron": "Nah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Esgusodwch fi.",
+    "pron": "es-gis-OD-oo'ch vee",
+    "note": "getting attention",
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Esgusodwch fi.",
+    "pron": "es-gis-OD-oo'ch vee",
+    "note": "begging pardon",
+    "section": "Basics"
+   },
+   {
+    "en": "I'm sorry.",
+    "t": "Mae'n ddrwg gen i.",
+    "pron": "My uhn th'roog gen ee",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "Da bo chi.",
+    "pron": "Da BO ch'ee",
+    "note": "Formal",
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "Hwyl!",
+    "pron": "hooill",
+    "note": "Informal",
+    "section": "Basics"
+   },
+   {
+    "en": "I can't speak Welsh [well].",
+    "t": "Alla i ddim siarad Cymraeg [yn dda].",
+    "pron": "Alh'a ee thim SHARad kym-RYE-g [uhn tha]",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak English?",
+    "t": "Ydych chi'n siarad Saesneg?",
+    "pron": "UD-ich ch'een SHARad SAYES-neg?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Is there someone here who speaks English?",
+    "t": "Oes rhywun yma sy'n siarad Saesneg?",
+    "pron": "Oyss RHEEW-in UMma seen SHARad SAYES-neg?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Help!",
+    "t": "Help!",
+    "pron": "Help",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Look out!",
+    "t": "Hendiwch!",
+    "pron": "HEN-dyoo'ch!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning.",
+    "t": "Bore da.",
+    "pron": "BOR-eh dah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good afternoon.",
+    "t": "Prynhawn da. (North)",
+    "pron": "PROINhaun dah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good evening.",
+    "t": "Noswaith dda. (South) (North)",
+    "pron": "NOSS-why-th thah / NOSS-waith-thah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night.",
+    "t": "Nos da.",
+    "pron": "NOHS dah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night",
+    "t": "Nos da.",
+    "pron": "NOHS dah",
+    "note": "to sleep",
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand.",
+    "t": "Dw i ddim yn ddeall.",
+    "pron": "DWEE thim in THEEall",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where is the toilet?",
+    "t": "Ble mae'r tŷ bach?",
+    "pron": "Blay my'r tee bahch?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "0",
+    "t": "dim",
+    "pron": "dim",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1",
+    "t": "un",
+    "pron": "een",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2",
+    "t": "dau (m); dwy (f)",
+    "pron": "die / doo-ey",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "3",
+    "t": "tri (m); tair (f)",
+    "pron": "tree / tire",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "4",
+    "t": "pedwar (m); pedair (f)",
+    "pron": "PED-war / PED-ire",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "5",
+    "t": "pump; pum before a noun",
+    "pron": "pimp / pim",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "6",
+    "t": "chwech; chwe before a noun",
+    "pron": "ch'way'ch / ch'way",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "7",
+    "t": "saith",
+    "pron": "sayeth",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "8",
+    "t": "wyth",
+    "pron": "oo-ith",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "9",
+    "t": "naw",
+    "pron": "now",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10",
+    "t": "deg; deng before a noun",
+    "pron": "day-g / deng",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "11",
+    "t": "un ar ddeg; un deg un",
+    "pron": "een ar thayg",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "12",
+    "t": "deuddeg deuddeng before a noun; un deg dau",
+    "pron": "DAY-theg / DAY-theng",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "13",
+    "t": "tri ar ddeg; un deg tri",
+    "pron": "tree ar thayg",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "14",
+    "t": "pedwar ar ddeg; un deg pedwar",
+    "pron": "PED-war ar thayg",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "15",
+    "t": "pumtheg, pumtheng before a noun; un deg pump",
+    "pron": "PUM-theg / PUM-theng",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "16",
+    "t": "un ar bymtheg; un deg chwech",
+    "pron": "een ar BUM-theg",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "17",
+    "t": "dau ar bymtheg; un deg saith",
+    "pron": "die ar BUM-theg",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "18",
+    "t": "deunaw; un deg wyth",
+    "pron": "DAY-now",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "19",
+    "t": "pedwar ar bymtheg; un deg naw",
+    "pron": "PED-war ar BUM-theg",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "20",
+    "t": "ugain; dau ddeg",
+    "pron": "IG-ine",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "21",
+    "t": "un ar hugain; dau ddeg un",
+    "pron": "een ar IG-ine",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "22",
+    "t": "dau ar hugain; dau ddeg dau",
+    "pron": "die ar HIG-ine",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "23",
+    "t": "tri ar hugain; dau ddeg tri",
+    "pron": "tree ar HIG-ine",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "30",
+    "t": "deg ar hugain; tri deg",
+    "pron": "DAYG ar HIG-ine",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "40",
+    "t": "deugain; pedwar deg",
+    "pron": "DAY-gine",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "50",
+    "t": "hanner cant; pum deg",
+    "pron": "HAN-ner kant",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "60",
+    "t": "trigain; chwe deg",
+    "pron": "TRIG-ine",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "70",
+    "t": "deg a thrigain; saith deg",
+    "pron": "DAYG ah THRIG-ine",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "80",
+    "t": "pedwar ugain; wyth deg",
+    "pron": "PED-war IG-ine",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "90",
+    "t": "deg a phedwar ugain; naw deg",
+    "pron": "DAYG ah FED-war IG-ine",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "91",
+    "t": "un ar ddeg a phedwar ugain; naw deg un",
+    "pron": "een ar thayg ah FED-war IG-ine",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100",
+    "t": "cant; can before a noun",
+    "pron": "KANT / can",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "200",
+    "t": "dau gant",
+    "pron": "die gant",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "300",
+    "t": "tri chant",
+    "pron": "tree ch'ant",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "400",
+    "t": "pedwar cant",
+    "pron": "PED-war cant",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "500",
+    "t": "pum cant",
+    "pron": "pim cant",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1000",
+    "t": "mil",
+    "pron": "meel",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2000",
+    "t": "dwy fil",
+    "pron": "doo-eey veel",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000",
+    "t": "miliwn",
+    "pron": "MIL-ioon",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "number _____",
+    "t": "rhif _____",
+    "pron": "Rheev",
+    "note": "train, bus, etc.",
+    "section": "Numbers"
+   },
+   {
+    "en": "half",
+    "t": "hanner",
+    "pron": "HAN-ner",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "quarter",
+    "t": "chwarter",
+    "pron": "ch'WAR-ter",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "less",
+    "t": "llai",
+    "pron": "lhie",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "more",
+    "t": "mwy",
+    "pron": "moo-ee",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "now",
+    "t": "rŵan [North]; nawr [South]",
+    "pron": "ROO-an / NOW-r",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "later",
+    "t": "hwyrach",
+    "pron": "HOOIR-ach",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "before",
+    "t": "cyn",
+    "pron": "kin",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "after",
+    "t": "wedi",
+    "pron": "weddy",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "morning",
+    "t": "bore",
+    "pron": "BOR-eh",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "in the morning",
+    "t": "yn y bore",
+    "pron": "un uh BOR-eh",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "afternoon",
+    "t": "prynhawn - commonly pronounced p'nown",
+    "pron": "PRUN-hown",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "evening",
+    "t": "noswaith; noson",
+    "pron": "NOSooaith / nosson",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "in the evening",
+    "t": "gyda'r nos",
+    "pron": "Gudar nohs",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "night",
+    "t": "nos",
+    "pron": "nohs",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "one o'clock AM",
+    "t": "un o'r gloch y bore - 1:00 y.b.; 01:00",
+    "pron": "een oh'r glo'ch uh bor-eh",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock AM",
+    "t": "dau o'r gloch y bore - 2:00 y.b.; 02:00",
+    "pron": "die oh'r glo'ch uh bor-eh",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "noon",
+    "t": "hanner dydd - 12:00 pm",
+    "pron": "HAN-ner DEE-th",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "one o'clock PM, 13:00",
+    "t": "un o'r gloch y p'nawn - 1:00 y.p.; 13:00",
+    "pron": "een oh'r glo'ch uh p'nown",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock PM, 14:00",
+    "t": "dau o'r gloch y p'nawn - 2:00 y.p.; 14:00",
+    "pron": "die oh'r glo'ch uh p'nown",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "quarter to seven, 18:45",
+    "t": "chwarter i saith - 6.45 y.h.",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "quarter past seven, 19:15",
+    "t": "chwarter wedi saith - 7.15 y.h.",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "half past seven, 19:30",
+    "t": "hanner wedi saith - 7:30 y.h.",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "midnight",
+    "t": "hanner nos 12:00 y.b.",
+    "pron": "HAN-ner nohs",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "_____ minute",
+    "t": "_____ munud",
+    "pron": "MINNID",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ hour",
+    "t": "_____ awr",
+    "pron": "our",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ day",
+    "t": "_____ dydd",
+    "pron": "DEEth",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ week",
+    "t": "_____ wythnos",
+    "pron": "OOITH-noss",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ month",
+    "t": "_____ mis",
+    "pron": "mees",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ year",
+    "t": "_____ blwyddyn",
+    "pron": "BLOOITH-in''",
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "_____ years",
+    "t": "_____ blynedd",
+    "pron": "BLUN-eth",
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "hourly",
+    "t": "yn oriol",
+    "pron": "uhn OR-iol",
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "daily",
+    "t": "yn ddyddiol",
+    "pron": "uhn dhuh-dhiol",
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "weekly",
+    "t": "yn wythnosol",
+    "pron": "uhn ooith-NOSS-ol",
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "monthly",
+    "t": "yn fisol",
+    "pron": "uhn VIS-ol",
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "yearly",
+    "t": "yn flynyddol",
+    "pron": "uhn vluh-NUTH-ol",
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "today",
+    "t": "heddiw",
+    "pron": "HETH-you",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "yesterday",
+    "t": "ddoe",
+    "pron": "THOY",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "tomorrow",
+    "t": "yfory",
+    "pron": "uh-VOR-ee",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "last night",
+    "t": "neithiwr",
+    "pron": "NAI-thee-uhr",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "the day before yesterday",
+    "t": "echdoe",
+    "pron": "ECH-doy",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "the night before last",
+    "t": "echnos",
+    "pron": "ECH-nos",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "this week",
+    "t": "yr wythnos hon",
+    "pron": "uhr WITH-nos hon",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "last week",
+    "t": "yr wythnos diwethaf (uhr WITH-nos dyoo-ETH-av (commonly pronounced \"dyoo-ETHA\"))",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "next week",
+    "t": "yr wythnos nesaf (uhr WITH-nos NESS-av (commonly pronounced \"nessa\"))",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Monday",
+    "t": "Dydd Llun",
+    "pron": "deethe lheen",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Tuesday",
+    "t": "Dydd Mawrth",
+    "pron": "deethe MOW-rth",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Wednesday",
+    "t": "Dydd Mercher",
+    "pron": "deethe MER-cher",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Thursday",
+    "t": "Dydd Iau",
+    "pron": "deethe IAI",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Friday",
+    "t": "Dydd Gwener",
+    "pron": "deethe GWEN-er",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Saturday",
+    "t": "Dydd Sadwrn",
+    "pron": "deethe SAD-oorn",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Sunday",
+    "t": "Dydd Sul",
+    "pron": "deethe seel",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Monday evening / night",
+    "t": "Nos Lun",
+    "pron": "nos leen",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Tuesday evening / night",
+    "t": "Nos Fawrth",
+    "pron": "nos VOW-rth",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Wednesday evening / night",
+    "t": "Nos Fercher",
+    "pron": "nos VER-cher",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Thursday evening / night",
+    "t": "Nos Iau",
+    "pron": "nos IAI",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Friday evening / night",
+    "t": "Nos Wener",
+    "pron": "nos WEN-er",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Saturday evening / night",
+    "t": "Nos Sadwrn",
+    "pron": "nos SAD-oorn",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Sunday evening / night",
+    "t": "Nos Sul",
+    "pron": "nos seel",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "January",
+    "t": "Ionawr",
+    "pron": "ION-our",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "February",
+    "t": "Chwefror",
+    "pron": "CHWEV-ror",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "March",
+    "t": "Mawrth",
+    "pron": "MOWRTH",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "April",
+    "t": "Ebrill",
+    "pron": "EB-rilh",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "May",
+    "t": "Mai",
+    "pron": "MY",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "June",
+    "t": "Mehefin",
+    "pron": "me-HEV-in",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "July",
+    "t": "Gorffennaf",
+    "pron": "gor-FEN-nav",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "August",
+    "t": "Awst",
+    "pron": "OWST",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "September",
+    "t": "Medi",
+    "pron": "MED-ee",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "October",
+    "t": "Hydref",
+    "pron": "HUD-rev",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "November",
+    "t": "Tachwedd",
+    "pron": "TACH-weth",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "December",
+    "t": "Rhagfyr",
+    "pron": "RAG-vir",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "spring",
+    "t": "gwanwyn",
+    "pron": "GWAN-win",
+    "note": null,
+    "section": "Seasons"
+   },
+   {
+    "en": "summer",
+    "t": "haf",
+    "pron": "haav",
+    "note": null,
+    "section": "Seasons"
+   },
+   {
+    "en": "autumn",
+    "t": "hydref",
+    "pron": "HUD-rev",
+    "note": null,
+    "section": "Seasons"
+   },
+   {
+    "en": "winter",
+    "t": "gaeaf",
+    "pron": "GAI-yav",
+    "note": null,
+    "section": "Seasons"
+   },
+   {
+    "en": "black",
+    "t": "du",
+    "pron": "dee",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "white",
+    "t": "gwyn (m) / gwen (f)",
+    "pron": "gwin/gwen",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "grey",
+    "t": "llwyd",
+    "pron": "lh'oo-id",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "red",
+    "t": "coch",
+    "pron": "KO'ch",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "blue",
+    "t": "glas - note that this word is also used to describe the colour of grass.",
+    "pron": "glaas",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "yellow",
+    "t": "melyn (m) / melen",
+    "pron": "MELLIN/MELLEN",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "green",
+    "t": "gwyrdd (m) / gwerdd (f)",
+    "pron": "gwirth/gwer'th",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "orange",
+    "t": "oren",
+    "pron": "ORRen",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "pink",
+    "t": "pinc",
+    "pron": "pink",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "purple",
+    "t": "porffor or glascoch (POR-for or GLASko'ch)",
+    "pron": null,
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "brown",
+    "t": "brown",
+    "pron": "BRONE",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "silver",
+    "t": "arian",
+    "pron": "AR-yan",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "gold",
+    "t": "aur",
+    "pron": "ire",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "How much is a ticket to _____?",
+    "t": "Faint yw tocyn i _____?",
+    "pron": "Vy-nt yoo TOK-in ee",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "One ticket to _____, please.",
+    "t": "Tocyn i _____, os gwelwch yn dda.",
+    "pron": "TOK-in ee ____ oss GWEL-ookh uhn thah",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where does this train/bus go?",
+    "t": "Ble mae'r trên/bws hwn yn mynd?",
+    "pron": "blay mire trayn/boos hoon uhn mind?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where is the train/bus to _____?",
+    "t": "Ble mae'r trên/bws i _____?",
+    "pron": "blay mire trayn/boos i ____",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Does this train/bus stop in _____?",
+    "t": "Ydy'r trên/bws hwn yn galw yn _____?",
+    "pron": "Uh deer trayn/bws hoon uhn GA-loo uhn _____",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "When does the train/bus for _____ leave?",
+    "t": "Pryd mae'r trên/bws i ______ yn gadael?",
+    "pron": "preed mire trayn/boos i _______ un GAD-ile",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "When will this train/bus arrive in _____?",
+    "t": "Pryd fydd y trên/bws hwn yn cyrraedd _____?",
+    "pron": "preed veeth uh trayn/boos hoon un KUHR-ithe _____",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "a one-way ticket",
+    "t": "tocyn sengl",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "a return/round trip ticket",
+    "t": "tocyn dwy ffordd",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where is the _____?",
+    "t": "Ble mae'r _____?",
+    "pron": "blay my'r _____",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "abbey",
+    "t": "abaty",
+    "pron": "a-BA-tee",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "beach",
+    "t": "traeth",
+    "pron": "tryth",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "bus/railway station",
+    "t": "orsaf fysiau/reilffordd (NB: orsaf is a mutation; the base form you'll see on signs is gorsaf)",
+    "pron": "OR-sav vuh-SHY / RAIL-fordh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "castle",
+    "t": "castell",
+    "pron": "cas-DELH",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "church / cathedral",
+    "t": "eglwys / eglwys gadeiriol (eg-LOIS / eg-LOIS ga-DAY-reeol)",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "farm",
+    "t": "fferm",
+    "pron": "ferm",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "house / cottage",
+    "t": "tŷ / bwthyn",
+    "pron": "tee / BUH-thin",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "hotel",
+    "t": "gwesty",
+    "pron": "GWES-dee",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "island",
+    "t": "ynys",
+    "pron": "UN-iss",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "lake",
+    "t": "llyn",
+    "pron": "lheen",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "library",
+    "t": "lyfrgell (NB: mutation; base form is llyfrgell)",
+    "pron": "luvr-GELH",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "market hall",
+    "t": "neuadd y farchnad",
+    "pron": "NAY-adh uh VARKH-nad",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "mountain",
+    "t": "mynydd",
+    "pron": "MUN-idh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "museum / gallery",
+    "t": "amgueddfa / oriel (am-ghee-EDH-va / OR-yel)",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "park / garden",
+    "t": "parc / ardd (NB: ardd is a mutation; base form is gardd)",
+    "pron": "parc / ardh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "port / harbour",
+    "t": "porth",
+    "pron": "porth",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "pub",
+    "t": "dafarn (NB: mutation; base form is tafarn)",
+    "pron": "da-VARN",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "river / stream",
+    "t": "afon / nant",
+    "pron": "A-von / nant",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "town/city centre",
+    "t": "canol y dref/ddinas",
+    "pron": "CAN-ol uh drev / DHI-nas",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "North",
+    "t": "Gogledd",
+    "pron": "GOG-ledh'",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "South",
+    "t": "De",
+    "pron": "day",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "East",
+    "t": "Dwyrain",
+    "pron": "DOOY-rine",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "West",
+    "t": "Gorllewin",
+    "pron": "gor-LH'EW-in",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn left / right",
+    "t": "Trowch i'r chwith / dde",
+    "pron": "trowch eer chweeth / dhe",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Taxi",
+    "t": "Tacsi",
+    "pron": null,
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "hotel",
+    "t": "gwesty ('GWES-tee)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "bed & breakfast",
+    "t": "gwely a brecwast",
+    "pron": "GWELL-ee a BREC-wast",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "campsite",
+    "t": "gwersyll / maes gwersylla",
+    "pron": "GWER-silh / MICE gwer-SUH-lha",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "tent",
+    "t": "pabell (pl: pebyll)",
+    "pron": "PAB-elh / PEB-ilh",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "caravan",
+    "t": "carafán",
+    "pron": "cara-VAN",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "self-catering",
+    "t": "hunan-arlwyo",
+    "pron": "HEE-nan ar-LOOEE-oh",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Pound",
+    "t": "Punt",
+    "pron": "peent",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Penny",
+    "t": "Ceiniog",
+    "pron": "CAY-neeog",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "one pound",
+    "t": "un punt",
+    "pron": "een peent",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "two pounds",
+    "t": "dwy bunt",
+    "pron": "doo-ee peent",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "two pence",
+    "t": "dwy geiniog",
+    "pron": "doo-ee GAY-neeog",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "three pounds",
+    "t": "tair punt",
+    "pron": "tire peent",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "four pounds",
+    "t": "pedair punt",
+    "pron": "PED-ire peent",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "twenty pence",
+    "t": "ugain ceiniog",
+    "pron": "IG-ine CAY-neeog",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "bread",
+    "t": "bara",
+    "pron": "BAH-ra",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "potatoes",
+    "t": "tatws",
+    "pron": "TAT-uss",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "chips",
+    "t": "sglodion",
+    "pron": "SGLOD-yon",
+    "note": "i.e. fries",
+    "section": "Eating"
+   },
+   {
+    "en": "fish",
+    "t": "pysgod (PUS-god)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "poultry",
+    "t": "ffowlyn",
+    "pron": "FOE-lin",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "chicken",
+    "t": "cyw iâr",
+    "pron": "coo yaar",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "meat",
+    "t": "cig",
+    "pron": "keeg",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "lamb",
+    "t": "cig oen",
+    "pron": "keeg oyn",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beef",
+    "t": "cig eidion",
+    "pron": "keeg AID-yon",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "pork",
+    "t": "cig moch",
+    "pron": "keeg mokh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "sausage",
+    "t": "selsig",
+    "pron": "SEL-sig",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "bacon",
+    "t": "bacwn",
+    "pron": "BAC-un",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "vegetables",
+    "t": "llysiau",
+    "pron": "LHUSH-ee-eye",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "cabbage",
+    "t": "bresych",
+    "pron": "BRES-sikh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "carrots",
+    "t": "moron",
+    "pron": "MOR-ron",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "cauliflower",
+    "t": "blodfresych",
+    "pron": "blod-VRES-sikh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "garlic",
+    "t": "garlleg",
+    "pron": "GAR-lheg",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "leeks",
+    "t": "cennin",
+    "pron": "KEN-nin",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "mushrooms",
+    "t": "madarch",
+    "pron": "MAD-arkh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "onions",
+    "t": "winwns (south) / nionod (north)",
+    "pron": "WIN-uns / NYON-od",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "peppers",
+    "t": "puprau",
+    "pron": "PIP-rye",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "parsnips",
+    "t": "pannas",
+    "pron": "PAN-nas",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "peas",
+    "t": "pys",
+    "pron": "peace",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "swede / turnip",
+    "t": "maip",
+    "pron": "mipe",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tomato",
+    "t": "tomato",
+    "pron": "to-MAH-to",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "fruit",
+    "t": "ffrwyth",
+    "pron": "froith",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "apple",
+    "t": "afal",
+    "pron": "AH-val",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "pear",
+    "t": "pêr",
+    "pron": "pair",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "orange",
+    "t": "oren",
+    "pron": "OH-ren",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "banana",
+    "t": "banana",
+    "pron": "ba-NAH-na",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "cherries",
+    "t": "ceirios",
+    "pron": "KAY-ree-os",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "berries",
+    "t": "aeron",
+    "pron": "EYE-ron",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "strawberries",
+    "t": "mefus",
+    "pron": "MEH-vis",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "raspberries",
+    "t": "afan",
+    "pron": "AH-van",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "blackberries",
+    "t": "aeron duon",
+    "pron": "EYE-ron DEE-on",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "grapes",
+    "t": "aeron gwin",
+    "pron": "EYE-ron GWEEN",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "cheese",
+    "t": "caws",
+    "pron": "cowss",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "eggs",
+    "t": "wyau",
+    "pron": "OO-ee-aye",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "cake",
+    "t": "cacen (south), teisen (north)",
+    "pron": "CAH-cen / TAY-sen",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "chocolate",
+    "t": "siocled",
+    "pron": "SHOCK-led",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "sweets",
+    "t": "losin",
+    "pron": "LOSS-in",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "ice cream",
+    "t": "hufen iâ",
+    "pron": "HEE-ven yaah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "butter",
+    "t": "menyn",
+    "pron": "MEN-in",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "coffee",
+    "t": "coffi",
+    "pron": "COFF-ee",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": "te",
+    "pron": "teh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "water",
+    "t": "dŵr",
+    "pron": "DOO-ur",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "juice",
+    "t": "sudd",
+    "pron": "seethe",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "milk",
+    "t": "llaeth (south), llefrith (north)",
+    "pron": "lhyth / LHEV-rith",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "sugar",
+    "t": "siwgr",
+    "pron": "SHOO-gur",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salt",
+    "t": "halen",
+    "pron": "HA-len",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "pepper",
+    "t": "pupur",
+    "pron": "pip-PEER",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I like...",
+    "t": "Dw i'n hoffi...",
+    "pron": "DWEEN HOF-fee",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat...",
+    "t": "Dw i ddim yn bwyta...",
+    "pron": "DWEE thim un BOOEE-ta",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I love...",
+    "t": "Dw i'n caru...",
+    "pron": "DWEEN CAH-ree",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Welsh produce",
+    "t": "bwyd o Gymru",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea bread",
+    "t": "bara brith",
+    "pron": "BAH-ra BREETH",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Welsh cakes",
+    "t": "picau ar y maen",
+    "pron": "PEEK-eye ar uh MINE",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Welsh pancakes",
+    "t": "crempogau",
+    "pron": "crem-POG-eye",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Welsh rarebit",
+    "t": "caws pob",
+    "pron": "cowss pob",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Welsh soup / cawl",
+    "t": "cawl Cymreig",
+    "pron": "COWL KUM-raig",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Anglesey eggs",
+    "t": "wyau Ynys Môn",
+    "pron": "OO-ee-aye UH-nis MON",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Glamorgan sausage",
+    "t": "selsig Morgannwg",
+    "pron": "SEL-sig mor-GAN-nug",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "laverbread",
+    "t": "bara lawr",
+    "pron": "BAH-ra LOWR",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "leek soup",
+    "t": "cawl cennin",
+    "pron": "COWL KEN-nin",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "potato, onion and bacon stew",
+    "t": "tatws pum munud",
+    "pron": "TAT-ss PIM MIN-id",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "potato, veg and cheese casserole",
+    "t": "tatws popty",
+    "pron": "TAT-uss POP-tee",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "pub",
+    "t": "tafarn",
+    "pron": "TAV-arn",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "beer",
+    "t": "cwrw",
+    "pron": "COO-roo",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "bitter",
+    "t": "chwerw",
+    "pron": "KHWAIR-roo",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "real ale",
+    "t": "cwrw go iawn",
+    "pron": "COO-roo go yown",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "cider",
+    "t": "seidr",
+    "pron": "SAY-dr",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "wine",
+    "t": "gwin",
+    "pron": "gween",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "white wine",
+    "t": "gwin gwyn",
+    "pron": "gween gwin",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "red wine",
+    "t": "gwin coch",
+    "pron": "gween ko'kh",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "whisky",
+    "t": "chwisgi",
+    "pron": "KHWIS-ghee",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "vodka",
+    "t": "fodca",
+    "pron": "VOD-ka",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "rum",
+    "t": "rym",
+    "pron": "ruhm",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "coke",
+    "t": "cola",
+    "pron": "CO-la",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "lemonade",
+    "t": "lemonêd",
+    "pron": "lem-on-ADE",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A bottle / Half a bottle",
+    "t": "Potel / haner potel",
+    "pron": "POH-tel / HAN-ner POH-tel",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A pint / Two pints, please",
+    "t": "Peint / Dau beint, plîs.",
+    "pron": "paint / die baint, pleess",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "crisps",
+    "t": "creision (tatws)",
+    "pron": "CRAY-shee-on (TAT-uss)",
+    "note": "potato chips",
+    "section": "Bars"
+   },
+   {
+    "en": "nuts",
+    "t": "cnau",
+    "pron": "c-NYE",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Cheers!",
+    "t": "Iechyd da!",
+    "pron": "YEKH-id dah",
+    "note": "good health",
+    "section": "Bars"
+   },
+   {
+    "en": "shop / shops",
+    "t": "siop / siopau",
+    "pron": "shop / SHOP-eye",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "supermarket",
+    "t": "archfarchnad",
+    "pron": "arkh-VARKH-nad",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "market",
+    "t": "marchnad",
+    "pron": "MARKH-nad",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "dairy",
+    "t": "llaethdy",
+    "pron": "LHYTH-dee",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "bakery",
+    "t": "popty",
+    "pron": "POP-tee",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "butcher",
+    "t": "cigydd",
+    "pron": "KEEG-idh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "bookshop",
+    "t": "siop lyfrau",
+    "pron": "shop LUV-rye",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "change",
+    "t": "newid",
+    "pron": "NEH-oo-wid",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "open",
+    "t": "ar agor",
+    "pron": "ar AH-gor",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "closed",
+    "t": "ar gau",
+    "pron": "ar gye",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "buy",
+    "t": "prynu",
+    "pron": "PRUN-ee",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "sell",
+    "t": "gwerthu",
+    "pron": "GWAIR-thee",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "road",
+    "t": "ffordd",
+    "pron": "fordh",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "motorway",
+    "t": "traffordd",
+    "pron": "TRA-fordh",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "services",
+    "t": "gwasanaethau",
+    "pron": "gwas-ah-NAY-thye",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "car park",
+    "t": "maes parcio",
+    "pron": "mice PARK-yo",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "insurance",
+    "t": "yswiriant",
+    "pron": "uh-SWEER-ee-yinte",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "accident",
+    "t": "damwain",
+    "pron": "DAM-wine",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Is there a petrol station here?",
+    "t": "Oes na orsaf petrol fan hyn?",
+    "pron": "oyss na OR-sav PET-rol van hin?",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Where's the road to Pandy?",
+    "t": "Ble mae'r ffordd i'r Pandy?",
+    "pron": "bleh my'r fordh ee'r PAN-dee?",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "The road via Gwersyllt is quicker.",
+    "t": "Mae'r ffordd drwy Gwersyllt yn gyflymach.",
+    "pron": "my'r fordh drooee GWAIR-silh't uhn guh-VLUH-makh",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Try to avoid Cefn-y-Bedd.",
+    "t": "Ceisiwch osgoi Cefn-y-Bedd.",
+    "pron": "KAY-shukh OS-goy KEVN-uh-BEDH",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Is there a prettier route to Brymbo?",
+    "t": "Oes ffordd perta i fynd i Frymbo?",
+    "pron": "oyss fordh PAIR-ta ee vind ee VRIM-bo?",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Turn left at the old steel works.",
+    "t": "Trowch i'r chwith ger yr hen waith dur.",
+    "pron": "troakh eer khweeth gair uhr hen whyth deer",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "There's nothing to see there.",
+    "t": "Does dim byd yna i weld yno.",
+    "pron": "doyss dim beed uh-NAH ee weld uh-NO",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "There's a petrol station in Rossett but Sainsbury's is cheaper.",
+    "t": "Mae na orsaf petrol yn Yr Orsedd ond mae Sainsbury's yn rhatach.",
+    "pron": "my nah OR-sav PET-rol in uhr OR-sedh ond my Sainsbury's uhn RRAT-akh",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "You can park in Heol Hyfryd for free.",
+    "t": "Gewch chi barcio yn Heol Hyfryd am ddim.",
+    "pron": "GEH-ookh khee BAR-kyo in HAY-ol HUV-rid am dhim",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Don't park in Bryn Hyfryd - it's a rough area.",
+    "t": "Peidiwch â pharcio ym Mryn Hyfryd - mae'n ardal ryff.",
+    "pron": "PAY-dyookh aah FAR-kyo IM-mrin HUV-rid - mine AR-dal ruff",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "police",
+    "t": "heddlu",
+    "pron": "HEDH-lee",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "fire station",
+    "t": "gorsaf dân",
+    "pron": "GOR-sav daan",
+    "note": null,
+    "section": "Authority"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

@@ -1,0 +1,2402 @@
+{
+ "id": "tpi",
+ "name": "Tok Pisin",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "tpi",
+ "countries": [
+  {
+   "name": "Papua New Guinea",
+   "iso2": "PG",
+   "share": 71,
+   "cldrStatus": "official",
+   "url": "https://en.wikivoyage.org/wiki/Papua_New_Guinea",
+   "rev": 5446029,
+   "respect": [
+    "As in many Melanesian cultures, greeting people with a friendly handshake is very important. Be aware, however, that it is a sign of respect not to make eye contact. The sight of hotel staff calling you by name, shaking your hand and looking at the floor may seem unusual at first.",
+    "Of course, do not take pictures of people without their consent, even if they have the most mindblowing clothing and makeup. Remember that they are real people, not tourist attractions."
+   ],
+   "talk": [
+    "With over 800 languages, it was pretty difficult to get everyone talking to each other. Two pidgins grew up in this area; Tok Pisin (based on English) and Hiri Motu (based on the local Motu language), and when the Anglophones married the Hulis and the babies learned the only language they had in common, Tok Pisin became a creole. Tok Pisin sometimes looks like it is English written phonetically (\"Yu dring; yu draiv; yu dai\" means \"You drink; you drive; you die\"), but it is not; it has more personal pronouns than English and its own quite different syntax.",
+    "Tok Pisin is spoken in most of the country and short, inexpensive guidebooks on learning Tok Pisin can be acquired in the many bookstores. Hiri Motu is spoken in Port Moresby and other parts of Papua, though since Port Moresby is the capital, you're likely to find Tok Pisin speakers in the airport, banks, or government. When approaching locals, try to speak English first; using Tok Pisin or another language can make it look like you are assuming they don't know English.",
+    "You might sometimes have trouble hearing what the locals are saying because they speak very quietly. It is considered rude by some of the local groups to look people in the eyes and to speak loudly.",
+    "Signs are often either bi or trilingual, with English and Tok Pisin always present. Sometimes signs will only be in English, but only very rarely will an informational sign be written in Tok Pisin only."
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Tok Pisin phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Tok_Pisin_phrasebook",
+  "rev": 5340738,
+  "pronunciation": [
+   "a: like father",
+   "e: like set or name",
+   "i: like hit or machine",
+   "o: like squawk, fork, or home",
+   "u: like soup",
+   "b: like bed",
+   "d: like dog",
+   "f: like fun or a bilabial fricative; often interchangeable with \"p\"",
+   "g: like go",
+   "h: like help",
+   "j: like judge; only word-initial",
+   "k: like keep",
+   "l: like love",
+   "m: like mother",
+   "n: like nice",
+   "p: like pig; often interchangeable with \"f\"",
+   "r: trill or flap",
+   "s: like sue or zoo",
+   "t: like top",
+   "v: like five",
+   "w: like weigh",
+   "y: like yes",
+   "ai: like time (taim), trying (traim), or offering (without the \"r\") (ofaim), depending on the word",
+   "au: like cow"
+  ],
+  "register": [],
+  "phrases": [
+   {
+    "en": "Hello.",
+    "t": "Gude.",
+    "pron": "goo-DAY",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "Hi. Hai.",
+    "pron": "HIGH",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "Yu stap gut?",
+    "pron": "yoo stahp goot?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Fine, thank you.",
+    "t": "Mi stap gut.",
+    "pron": "mee stahp goot",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "Husat nem bilong yu?",
+    "pron": "HOO-zaht naym bee-LONG yoo?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "My name is ______.",
+    "t": "Nem bilong mi emi ______.",
+    "pron": "naym bee-LONG mee em ee _____ .",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Nice to meet you.",
+    "t": "Gutpela long bungim yu.",
+    "pron": "GOOT-peh-lah long BOONG-im YOO",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please.",
+    "t": "Plis.",
+    "pron": "plees",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you.",
+    "t": "Tenkiu.",
+    "pron": "TENK-yoo",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "You're welcome.",
+    "t": "Nogat samting.",
+    "pron": "NO-gaht sahm-ting",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes.",
+    "t": "Yes.",
+    "pron": "YESS",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No.",
+    "t": "Nogat.",
+    "pron": "noh-GAHT",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Skius.",
+    "pron": "skyooz",
+    "note": "getting attention",
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Skius.",
+    "pron": "skyooz",
+    "note": "begging pardon",
+    "section": "Basics"
+   },
+   {
+    "en": "I'm [very] sorry.",
+    "t": "Mi sori [tumas].",
+    "pron": "mee SOH-ree [too-MAHS]",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "Gutbai.",
+    "pron": "GOOT-bigh.",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "Lukim yu bihain.",
+    "pron": "LOO-keem yoo bee-HIGHN",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "I can't speak tok Pisin [well].",
+    "t": "Mi no save [gut] long Tok Pisin.",
+    "pron": "mee noh SAH-vay [goot] long tohk PIH-zin",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak English?",
+    "t": "Yu save long tok Inglis, a?",
+    "pron": "yoo SAH-veh long tohk ING-glis ah?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Is there someone here who speaks English?",
+    "t": "Husat i save long tok Inglis?",
+    "pron": "hoo-ZAHT ee SAH-veh long tohk ING-glis?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Help!",
+    "t": "Help!",
+    "pron": "HEHLP!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning.",
+    "t": "Moning/Moning tru/Moning nau (MOHN-ing/MOHN-ing troo/MOHN-ing now)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night.",
+    "t": "Gut nait.",
+    "pron": "guhd NIGHT",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night",
+    "t": "Gut nait.",
+    "pron": "good NIGHT",
+    "note": "to sleep",
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand.",
+    "t": "Mi no harim tok bilong yu.",
+    "pron": "mee noh HAH-reem tawk bee-LONG yoo",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Enough of all this talking!",
+    "t": "Maski long planti toktok!",
+    "pron": "MAHS-kee long PLAHN-tee TOHK-tohk!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where is the toilet?",
+    "t": "Smolhaus i stap we?",
+    "pron": "SMOLL-hows ee stahp WEH?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Leave me alone.",
+    "t": "Larim mi.",
+    "pron": "lah-rim mee",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Don't touch me!",
+    "t": "Noken holim mi!",
+    "pron": "no-kehn hole-im mee",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'll call the police.",
+    "t": "Mi bai singautim polis.",
+    "pron": "mee buy sing-out-im pole-ees",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Police!",
+    "t": "Polis!",
+    "pron": "Pole-ees!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Stop! Thief!",
+    "t": "Holim! Raskol!",
+    "pron": "hole-im! rahs-kohl",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need your help.",
+    "t": "Mi nidim halivim bilong yu.",
+    "pron": "mee nee-dim hah-lee-vim bee-long yoo",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "It's an emergency.",
+    "t": "Dispela em wanpela imegensi.",
+    "pron": "dis-pela em one-pela ee-meh-jen-see",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm lost.",
+    "t": "Mi no inap painim rot bilong mi.",
+    "pron": "mee no ee-nahp phai-nim rote bee-long mee",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my bag.",
+    "t": "Mi lusim bek/bilum bilong mi.",
+    "pron": "mee loo-sim bek/bee-loom bee-long mee",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my wallet.",
+    "t": "Mi lusim hanpaus bilong mi.",
+    "pron": "mee loo-sim hahn-pows bee-long mee",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm sick.",
+    "t": "Mi pilim sik.",
+    "pron": "mee pheel-im seek",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I've been injured.",
+    "t": "Mi kisim birua/asua.",
+    "pron": "me kiss-im bee-roo-ah/ah-soo-ah",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need a doctor.",
+    "t": "Mi nidim dokta.",
+    "pron": "me need-eem dohk-tah",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Can I use your phone?",
+    "t": "Inap mi yusim telefon bilong yu?",
+    "pron": "ee-nahp mee you-sim tele-fohn bee-long you?",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "1",
+    "t": "wan(pela)",
+    "pron": "WAN(-peh-lah)",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2",
+    "t": "tu(pela)",
+    "pron": "TOO(-peh-lah)",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "3",
+    "t": "tri(pela)",
+    "pron": "TREE(-peh-lah)",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "4",
+    "t": "foa, fopela",
+    "pron": "FOH-ah, FOH-peh-lah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "5",
+    "t": "faiv, faipela",
+    "pron": "FIGHV, FIGH-peh-lah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "6",
+    "t": "sikis(pela)",
+    "pron": "SIH-kiss(-peh-lah)",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "7",
+    "t": "seven(pela)",
+    "pron": "SEH-ven(-peh-lah)",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "8",
+    "t": "et(pela)",
+    "pron": "AYT(-peh-lah)",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "9",
+    "t": "nain(pela)",
+    "pron": "NIGHN(-peh-lah)",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10",
+    "t": "ten(pela)",
+    "pron": "TEN(-peh-lah)",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "11",
+    "t": "wanpela ten wan, eleven",
+    "pron": "...",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "12",
+    "t": "wanpela ten tu, twelv",
+    "pron": "...",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "13",
+    "t": "wanpela ten tri, tetin",
+    "pron": "...",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "14",
+    "t": "wanpela ten foa, fotin",
+    "pron": "...",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "15",
+    "t": "wanpela ten faiv, fiftin",
+    "pron": "...",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "16",
+    "t": "wanpela ten sikis, sikistin",
+    "pron": "...",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "17",
+    "t": "wanpela ten seven, seventin",
+    "pron": "...",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "18",
+    "t": "wanpela ten et, etin",
+    "pron": "...",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "19",
+    "t": "wanpela ten nain, naintin",
+    "pron": "...",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "20",
+    "t": "tupela ten, twenti",
+    "pron": "...",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "21",
+    "t": "tupela ten wan, twentiwan",
+    "pron": "...",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "22",
+    "t": "tupela ten tu, twentitu",
+    "pron": "...",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "23",
+    "t": "tupela ten tri, twentitri",
+    "pron": "...",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "30",
+    "t": "tripela ten, teti",
+    "pron": "...",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "40",
+    "t": "fopela ten, foti",
+    "pron": "...",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "50",
+    "t": "faipela ten, fifti",
+    "pron": "...",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "60",
+    "t": "sikispela ten, sikisti",
+    "pron": "...",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "70",
+    "t": "sevenpela ten, seventi",
+    "pron": "...",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "80",
+    "t": "etpela ten, eti",
+    "pron": "...",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "90",
+    "t": "nainpela ten, nainti",
+    "pron": "...",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100",
+    "t": "wan handet",
+    "pron": "...",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "200",
+    "t": "tu handet",
+    "pron": "...",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "300",
+    "t": "tri handet",
+    "pron": "...",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1000",
+    "t": "tausen",
+    "pron": "...",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2000",
+    "t": "tu tausen",
+    "pron": "...",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000",
+    "t": "wan milien",
+    "pron": "...",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "number _____",
+    "t": "namba _____",
+    "pron": "...",
+    "note": "train, bus, etc.",
+    "section": "Numbers"
+   },
+   {
+    "en": "half",
+    "t": "hap",
+    "pron": "...",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "less",
+    "t": "ananit",
+    "pron": "...",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "more",
+    "t": "antap",
+    "pron": "...",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "now",
+    "t": "nau",
+    "pron": "now",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "later",
+    "t": "bihain",
+    "pron": "bee-HIGHN",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "before",
+    "t": "bipo",
+    "pron": "BEE-poh",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "morning",
+    "t": "moning",
+    "pron": "MOH-neeng",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "afternoon",
+    "t": "apinun",
+    "pron": "ah-pee-NOON",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "night",
+    "t": "nait",
+    "pron": "night",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "one o'clock PM",
+    "t": "wan kilok (long san) AM",
+    "pron": "...",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock PM",
+    "t": "tu kilok (long apinun)",
+    "pron": "...",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "noon",
+    "t": "belo",
+    "pron": "...",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "one o'clock AM",
+    "t": "wan kilok (long) biknait",
+    "pron": "...",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock AM",
+    "t": "tu kilok (long) biknait",
+    "pron": "...",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "midnight",
+    "t": "biknait",
+    "pron": "BIK-night",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "_____ minute",
+    "t": "_____ minit",
+    "pron": "MIH-nit",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ hour",
+    "t": "_____ aua",
+    "pron": "OW-ah",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ day",
+    "t": "_____ de",
+    "pron": "day",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ week",
+    "t": "_____ wik",
+    "pron": "week",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ month",
+    "t": "_____ mun",
+    "pron": "moon",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ year",
+    "t": "_____ yia",
+    "pron": "YEE-ah",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "today",
+    "t": "tude",
+    "pron": "tu-deh",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "yesterday",
+    "t": "asde",
+    "pron": "as-deh",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "tomorrow",
+    "t": "tumora",
+    "pron": "tu-mora",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "this week",
+    "t": "dispela wik",
+    "pron": "...",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "last week",
+    "t": "wik igo pinis ()",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "next week",
+    "t": "wik bihain ()",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Sunday",
+    "t": "Sande",
+    "pron": "...",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Monday",
+    "t": "Mande",
+    "pron": "...",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Tuesday",
+    "t": "Tunde",
+    "pron": "...",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Wednesday",
+    "t": "Trinde",
+    "pron": "...",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Thursday",
+    "t": "Fonde",
+    "pron": "...",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Friday",
+    "t": "Fraide",
+    "pron": "...",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Saturday",
+    "t": "Sarere",
+    "pron": "sah-reh-reh",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "January",
+    "t": "Jenueri / Wan mun",
+    "pron": "JEN-oo-eh-ree",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "February",
+    "t": "Februeri / Tu mun",
+    "pron": "FEB-roo-eh-ree",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "March",
+    "t": "Mars / Tri mun",
+    "pron": "mahrs",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "April",
+    "t": "Epril / Foa mun",
+    "pron": "EPP-reel",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "May",
+    "t": "Mei / Faif mun",
+    "pron": "may",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "June",
+    "t": "Jun / Sikis mun",
+    "pron": "joon",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "July",
+    "t": "Julai / Sewen mun",
+    "pron": "joo-LIGH",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "August",
+    "t": "Ogas / Eit mun",
+    "pron": "AW-goose",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "September",
+    "t": "Septemba / Nain mun",
+    "pron": "sep-TEM-bah",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "October",
+    "t": "Oktoba / Ten mun",
+    "pron": "ock-TOH-bah",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "November",
+    "t": "Novemba / Ilewen mun",
+    "pron": "noh-VEM-bah",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "December",
+    "t": "Disemba / Twelf mun",
+    "pron": "dee-SEM-bah",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "black",
+    "t": "blak(pela)",
+    "pron": "...",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "white",
+    "t": "wait(pela)",
+    "pron": "...",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "gray",
+    "t": "gre(pela)",
+    "pron": "...",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "red",
+    "t": "ret(pela)",
+    "pron": "...",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "blue",
+    "t": "blu(pela)",
+    "pron": "...",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "yellow",
+    "t": "yelo(pela)",
+    "pron": "...",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "green",
+    "t": "grin(pela)",
+    "pron": "...",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "orange",
+    "t": "orange",
+    "pron": "...",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "purple",
+    "t": "hap ret",
+    "pron": "...",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "brown",
+    "t": "braun(pela)",
+    "pron": "...",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "How much is a ticket to _____?",
+    "t": "Hamas long baim tiket igo long _____?",
+    "pron": "...",
+    "note": null,
+    "section": "Bus"
+   },
+   {
+    "en": "One ticket to _____, please.",
+    "t": "Wanpela tiket long _____, plis.",
+    "pron": "...",
+    "note": null,
+    "section": "Bus"
+   },
+   {
+    "en": "Where does this plane/bus go?",
+    "t": "Displa balus/bas em i go long we?",
+    "pron": "...",
+    "note": null,
+    "section": "Bus"
+   },
+   {
+    "en": "Where is the plane/bus to _____?",
+    "t": "Balus/bas i go long _____ em we?",
+    "pron": "...",
+    "note": null,
+    "section": "Bus"
+   },
+   {
+    "en": "Does this plane/bus stop in _____?",
+    "t": "Dispela balus/bas bai go tu long _____?",
+    "pron": "...",
+    "note": null,
+    "section": "Bus"
+   },
+   {
+    "en": "When does the plane/bus for _____ leave?",
+    "t": "Wanem taim bas balus/bas i go?",
+    "pron": "...",
+    "note": null,
+    "section": "Bus"
+   },
+   {
+    "en": "When will this plane/bus arrive in _____?",
+    "t": "Wanem taim bai dispela balus/bas kamap long _____?",
+    "pron": "...",
+    "note": null,
+    "section": "Bus"
+   },
+   {
+    "en": "How do I get to _____?",
+    "t": "Bai mi go long _____ olsem wanem?",
+    "pron": "mee GO long _____ OLL-saym WAH-naym?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the bus station?",
+    "t": "ples bilong wetim bas?",
+    "pron": "PLAYS bee-long WAY-teem BUS",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the airport?",
+    "t": "ples balus? Note: balus also means \"pigeon\".",
+    "pron": "pleys BAH-loos",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...downtown?",
+    "t": "namel long taun?",
+    "pron": "NAH-mel long TOWN?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the _____ hotel?",
+    "t": "... _____ hotel?",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the American/Canadian/Australian/British consulate?",
+    "t": "...American/Canadian/Australian/British consulate?",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Where are there a lot of...",
+    "t": "I gat planti... we?",
+    "pron": "WEH ee gaht PLAHN-tee ...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...hotels?",
+    "t": "...hotel",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...restaurants?",
+    "t": "haus kaikai",
+    "pron": "hows KIGH-kigh?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...bars?",
+    "t": "...bars",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...sites to see?",
+    "t": "...ol samting long lukim",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Can you show me on the map?",
+    "t": "Yu inap soim me rot long pepa map?",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "street",
+    "t": "rot",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn left.",
+    "t": "Tanim long lephan.",
+    "pron": "TAHN-ihm lehp",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn right.",
+    "t": "Tanim long raithan.",
+    "pron": "TAHN-ihm right",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "left",
+    "t": "lephan",
+    "pron": "lehp-hahn",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "right",
+    "t": "raithan",
+    "pron": "right-hahn",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "straight ahead",
+    "t": "stret",
+    "pron": "strayt",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "towards the _____",
+    "t": "go long _____",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "past the _____",
+    "t": "lusim _____",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "before the _____",
+    "t": "bipo long _____",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Watch for the _____.",
+    "t": "Lukaut long _____.",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "intersection",
+    "t": "intersection",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "north",
+    "t": "not",
+    "pron": "noht",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "south",
+    "t": "saut",
+    "pron": "sowt",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "east",
+    "t": "is",
+    "pron": "ees",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "west",
+    "t": "wes",
+    "pron": "wehs",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "uphill",
+    "t": "i go antap",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "downhill",
+    "t": "i go daun",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Taxi!",
+    "t": "Taxi!",
+    "pron": "...",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me to _____, please.",
+    "t": "Mi laik go long _____, plis.",
+    "pron": "...",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "How much does it cost to get to _____?",
+    "t": "Bai kostim hamas long go long _____?",
+    "pron": "...",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me there, please.",
+    "t": "Karim mi i go, plis.",
+    "pron": "...",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Do you have any rooms available?",
+    "t": "I gat sampela rum?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "How much is a room for one person/two people?",
+    "t": "Rum long wanpela man/tupela man bai kostim hamas?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Does the room come with...",
+    "t": "Rum igat...",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bedsheets?",
+    "t": "...bedsit?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a bathroom?",
+    "t": "...smolhaus?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a telephone?",
+    "t": "...telefon?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a TV?",
+    "t": "...TV?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "May I see the room first?",
+    "t": "Inap mi lukim rum pastaim?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have anything quieter?",
+    "t": "Igat wanpela rum i no gat planti nois?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bigger?",
+    "t": "Igat wanpela rum i moa bikpela?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cleaner?",
+    "t": "Igat wanpela rum i moa klin?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cheaper?",
+    "t": "Igat wanpela rum we prais i go daun liklik?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "Gutpela, mi laikim.",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I will stay for _____ night(s).",
+    "t": "Bai mi stap long _____ nait.",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you suggest another hotel?",
+    "t": "Inap yu tokim mi long narapela gutpela hotel?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have a safe?",
+    "t": "Sampla kain safe stap oh?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...lockers?",
+    "t": "...lockers?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Is breakfast/supper included?",
+    "t": "Is breakfast/supper included?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "What time is breakfast/supper?",
+    "t": "Wanem taim bai yumi kaikai nau morning?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "supper",
+    "t": "kaikai long nait",
+    "pron": "KIGH-kigh lohng night",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "breakfast",
+    "t": "kaikai long moningtaim",
+    "pron": "KIGH-kigh lohng MOH-ning-tighm",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Please clean my room.",
+    "t": "Inap yu klinim rum bilong mi?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you wake me at _____?",
+    "t": "Bai yu kirapim mi long _____, a?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I want to check out.",
+    "t": "I want to check out.",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you accept American/Australian/Canadian dollars?",
+    "t": "yupla save kisim moni bilong America/Ostrelia/Keneda?",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept British pounds?",
+    "t": "Yupla save kisim moni bilong Inglan?",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept credit cards?",
+    "t": "Yupla save kisim kredit kad?",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change money for me?",
+    "t": "Inap yu senisim moni bilong mi?",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get money changed?",
+    "t": "Bai mi inap senisim moni bilong mi long we?",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change a traveler's check for me?",
+    "t": "Inap yu senisim dispela trevelas sek bilong mi?",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get a traveler's check changed?",
+    "t": "Bai mi senisim trevelas sek we?",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "What is the exchange rate?",
+    "t": "What is the exchange rate?",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where is an automatic teller machine (ATM)?",
+    "t": "ATM i stap we?",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "A table for one person/two people, please.",
+    "t": "Wanpela tebol bilong wanpela/tupela, plis.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look at the menu, please?",
+    "t": "Inap mi lukim menyu plis?",
+    "pron": "ee-NAHP mee LOOK-im MEHN-yoo plees",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look in the kitchen?",
+    "t": "Inap mi lukluk insait long kitsen",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a house specialty?",
+    "t": "Is there a house specialty? NEEDS TO BE TRANSLATED",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a local specialty?",
+    "t": "Is there a local specialty? NEEDS TO BE TRANSLATED",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I'm a vegetarian.",
+    "t": "Mi no kaikai mit.",
+    "pron": "mee noh KIGH-kigh meet",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat pork.",
+    "t": "Mi tambu long kaikai pik.",
+    "pron": "mee TAHM-boo long pik",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat beef.",
+    "t": "Mi tambu long kaikai bulmakau.",
+    "pron": "mee TAHM-boo long BOOL-mah-kow",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I only eat kosher food.",
+    "t": "I only eat kosher food. NEEDS TO BE TRANSLATED",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can you make it \"lite\", please?",
+    "t": "Can you make it \"lite\", please? NEEDS TO BE TRANSLATED",
+    "pron": "...",
+    "note": "less oil/butter/lard",
+    "section": "Eating"
+   },
+   {
+    "en": "fixed-price meal",
+    "t": "fixed-price meal NEEDS TO BE TRANSLATED",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "à la carte",
+    "t": "à la carte NEEDS TO BE TRANSLATED, asking for a menu might help.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "breakfast",
+    "t": "kaikai long moningtaim",
+    "pron": "KIGH-kigh lohng MOH-ning-tighm",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "lunch",
+    "t": "kaikai bilong belo",
+    "pron": "KIGH-kigh bee-lohng beh-LOH",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": "ti",
+    "pron": "...",
+    "note": "meal",
+    "section": "Eating"
+   },
+   {
+    "en": "supper",
+    "t": "kaikai long nait",
+    "pron": "KIGH-kigh lohng night",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want _____.",
+    "t": "Mi laikim _____.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want a dish containing _____.",
+    "t": "Mi laikim kaikai igat _____.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "chicken",
+    "t": "kakaruk",
+    "pron": "KAH-kah-rook",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beef",
+    "t": "bulmakau",
+    "pron": "BOOL-mah-kow",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "fish",
+    "t": "pis",
+    "pron": "pis",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "lamb/mutton",
+    "t": "sipsip",
+    "pron": "SEEP-seep",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "ham",
+    "t": "lek bilong pik",
+    "pron": "lek bee-long PIK",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "sausage",
+    "t": "sosis",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "milk",
+    "t": "susu",
+    "pron": "SOO-soo",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "cheese",
+    "t": "sis",
+    "pron": "seess",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "eggs",
+    "t": "kiau",
+    "pron": "kyow",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salad",
+    "t": "salad",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) vegetables",
+    "t": "kumu",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) fruit",
+    "t": "(nupela) prut",
+    "pron": "(NOO-peh-lah) proot",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "lemon",
+    "t": "moli",
+    "pron": "MOLL-ee",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "orange",
+    "t": "switmoli",
+    "pron": "SWEET-moll-ee",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "pineapple",
+    "t": "painap, ananas",
+    "pron": "PIGH-nahp / ah-nah-NAHS",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "bread",
+    "t": "bret",
+    "pron": "bret",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "biscuit",
+    "t": "drai bisket",
+    "pron": "DRIGH-bis-ket",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "noodles",
+    "t": "nudal",
+    "pron": "NOO-dahl",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "rice",
+    "t": "rais",
+    "pron": "righs",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beans",
+    "t": "bin",
+    "pron": "been",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a glass of _____?",
+    "t": "Mi laikim wanpela glas _____?",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a cup of _____?",
+    "t": "Mi laikim wanpela kap _____?",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a bottle of _____?",
+    "t": "Mi laikim wanpela botol _____?",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "coffee",
+    "t": "kofi",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": "ti",
+    "pron": "...",
+    "note": "drink",
+    "section": "Eating"
+   },
+   {
+    "en": "juice",
+    "t": "jus",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(bubbly) water",
+    "t": "mineral wara",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "water",
+    "t": "wara",
+    "pron": "WAH-rah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beer",
+    "t": "bia",
+    "pron": "BEE-ah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "red/white wine",
+    "t": "retpela/waitpela wain",
+    "pron": "REHT-peh-lah/WIGHT-peh-lah wighn",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have some _____?",
+    "t": "Mi laikim sampela _____",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salt",
+    "t": "sol",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "black pepper",
+    "t": "Bilakpla pepa This also means betel; butter: bata",
+    "pron": "... / BAH-tah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Excuse me, waiter?",
+    "t": "Sori, weta?",
+    "pron": "SOH-ree, WEH-tah",
+    "note": "getting attention of server",
+    "section": "Eating"
+   },
+   {
+    "en": "I'm finished.",
+    "t": "Mi kaikai pinis.",
+    "pron": "mee KIGH-kigh PIH-nis",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "It was delicious.",
+    "t": "Kaikai em swit nogut tru",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Please clear the plates.",
+    "t": "Plis inap yu rausim ol pelet.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "The check, please.",
+    "t": "Mi laik baim bil blong kaikai bilong mi. (')",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Do you serve alcohol?",
+    "t": "Yu save salim alkahol?",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Is there table service?",
+    "t": "Igat tabel sevis?",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A beer/two beers, please.",
+    "t": "Wanpla bia/tupla bia, plis.",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A glass of red/white wine, please.",
+    "t": "Wanpla galas-ret wain plis.",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A pint, please.",
+    "t": "Wanpela pint bia, plis.",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A bottle, please.",
+    "t": "Wanpela botol, plis.",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "_____ (hard liquor) and _____ (mixer), please.",
+    "t": "_____ na _____, plis.",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "whiskey",
+    "t": "wiski",
+    "pron": "WIH-skee",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "vodka",
+    "t": "vodka",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "rum",
+    "t": "rum",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "water",
+    "t": "wara",
+    "pron": "WAH-rah",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "club soda",
+    "t": "club soda",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "tonic water",
+    "t": "tonic wara",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "orange juice",
+    "t": "orange juice",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Coke",
+    "t": "Coke, lolli wara",
+    "pron": "...",
+    "note": "soda",
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have any bar snacks?",
+    "t": "Do you have any bar snacks?",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "One more, please.",
+    "t": "wanpela moa, plis.",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Another round, please.",
+    "t": "Wanpla raun ken/gen, plis.",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "When is closing time?",
+    "t": "Wanem taim bai yupela pas?",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have this in my size?",
+    "t": "Yu gat dispela long sais blong mi tu?",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "How much is this?",
+    "t": "Hamas long dispela?",
+    "pron": "hah-MAHS lohng DIS-pe-lah",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "That's too expensive.",
+    "t": "Prais i antap tumas.",
+    "pron": "prighs ee ahn-TAHP too-MAHS",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Would you take _____?",
+    "t": "Inap mi baim long _____?",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "expensive",
+    "t": "dia tumas",
+    "pron": "DEE-yah too-MAHS",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "cheap",
+    "t": "daun",
+    "pron": "down",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I can't afford it.",
+    "t": "moni bilong mi no nap.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I don't want it.",
+    "t": "Mi les long dispela.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "You're cheating me.",
+    "t": "Yu wok long giamanim mi!.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I'm not interested.",
+    "t": "Mi no laikim tumas. (..)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "Koan, bai mi kisim.",
+    "pron": "koh-ahn, bigh mee KEE-sim",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Can I have a bag?",
+    "t": "Can I have a bag?",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Do you ship (overseas)?",
+    "t": "Yu save salim (ovasis)?",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I need...",
+    "t": "Mi laikim...",
+    "pron": "mee LIGH-keem",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...toothpaste.",
+    "t": "...sop bilong tit.",
+    "pron": "sohp bi-LOHNG teet",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a toothbrush.",
+    "t": "...bras bilong tit.",
+    "pron": "brahs bi-LOHNG teet",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...tampons.",
+    "t": "...ol tampon.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...soap.",
+    "t": "...sop.",
+    "pron": "sohp",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...shampoo.",
+    "t": "...sop blong garas.",
+    "pron": "sohp blhong gah-rahs",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...pain reliever.",
+    "t": "...marasin long rausim pen.",
+    "pron": "...",
+    "note": "e.g., aspirin or ibuprofen",
+    "section": "Shopping"
+   },
+   {
+    "en": "...cold medicine.",
+    "t": "...marasin bilong kus.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...stomach medicine.",
+    "t": "...marasin bilong bel i pen.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a razor.",
+    "t": "...resa.",
+    "pron": "RAY-sah",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an umbrella.",
+    "t": "...umbarela.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...sunblock lotion.",
+    "t": "...sunblock lotion.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a postcard.",
+    "t": "...poskat.",
+    "pron": "POHS-kaht",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...postage stamps.",
+    "t": "...stem.",
+    "pron": "stehm",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...batteries.",
+    "t": "...betri.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...writing paper.",
+    "t": "...pepa.",
+    "pron": "peh-pah",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a pen.",
+    "t": "...pen.",
+    "pron": "pehn",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language books.",
+    "t": "...buk long tok Inglis.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language magazines.",
+    "t": "...magasin long tok Inglis.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-language newspaper.",
+    "t": "...niuspepa long tok Inglis.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-English dictionary.",
+    "t": "...dikseneri long tok Inglis.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I want to rent a car.",
+    "t": "Mi laik rentim kar.",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Can I get insurance?",
+    "t": "Inap mi kisim insurens?",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "stop",
+    "t": "stop",
+    "pron": "...",
+    "note": "on a street sign",
+    "section": "Driving"
+   },
+   {
+    "en": "one way",
+    "t": "one way",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "yield",
+    "t": "give way",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "no parking",
+    "t": "no parking",
+    "pron": "SORI TUMAS NOKIN PARKIM KA HIA...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "speed limit",
+    "t": "speed limit",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "service (petrol, gas) station",
+    "t": "sevis steisen",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "petrol",
+    "t": "bensin",
+    "pron": "BEHN-seen",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "diesel",
+    "t": "diesel",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "I haven't done anything wrong.",
+    "t": "Mi no wokim wanpela samting i rong.",
+    "pron": "...",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "It was a misunderstanding.",
+    "t": "mipela faul olgeta",
+    "pron": "...",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Where are you taking me?",
+    "t": "Yu kisim mi go long we?",
+    "pron": "...",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Am I under arrest?",
+    "t": "Am I under arrest?",
+    "pron": "...",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I am an American/Australian/British/Canadian citizen.",
+    "t": "Mi manmeri bilong Amerika/Ostrelia/Briten/Kanada.",
+    "pron": "...",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to the American/Australian/British/Canadian embassy/consulate.",
+    "t": "Mi mas toktok wantaim American/Australian/British/Canadian embassy/consulate.",
+    "pron": "...",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to a lawyer.",
+    "t": "Mi laik toktok long wanpela loia.",
+    "pron": "...",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Can I just pay a fine now?",
+    "t": "Inap mi baim fain nau tasol?",
+    "pron": "...",
+    "note": null,
+    "section": "Authority"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

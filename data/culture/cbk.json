@@ -1,0 +1,2612 @@
+{
+ "id": "cbk",
+ "name": "Chavacano",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": null,
+ "countries": [],
+ "phrasebook": {
+  "title": "Chavacano phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Chavacano_phrasebook",
+  "rev": 5295409,
+  "pronunciation": [
+   "Chavacano in written form is only a late development, so there is no standardized spelling. Instead, Chavacano can be written using a Spanish-based, Filipino-based, or a compromise orthography between the former two. The Spanish-based spelling is often used in formal writing (e.g. journalistic writing), while the Filipino-based (using the letters of the abakada) spelling is often used in informal writing. The compromise orthography uses spellings based on etymological roots. For example, \"We are eating rice\" (with an inclusive \"we\") in Zamboanga Chavacano can be written in the following ways:",
+   "Ta comí quitá con canon. (Spanish-based approach)",
+   "Ta komí kitá kon kanon. (Filipino-based approach)",
+   "Ta comí kitá con kanon. (compromise spelling)",
+   "Regardless of how they are spelled, the sentence is pronounced as Tah koh-MEE key-TAH cohn KAH-non.",
+   "This phrasebook uses the compromise spelling, also used in Chavacano teaching materials for kindergarten and elementary students in Zamboanga City and promoted by the city government.",
+   "Chavacano varieties are generally mutually intelligible, and most sounds are the same as in most varieties of Spanish, but it is common to interchange e and i, and o and u as commonly encountered in the English spoken by native speakers of Visayan languages (Cebuano, Hiligaynon). The h, while never uttered in most Spanish varieties, is pronounced due to English language influence, and since the h sound corresponds to a g or j in spelling.",
+   "Meanwhile in the Caviteño Chabacano variant, it can be written as:",
+   "Ta come [or (cumi)] nisos morisqueta.",
+   "Vowels are pronounced the same way as in Spanish: short and crisp. At stressed syllables, vowels are lengthened as in Spanish. Accents are not normally used in written Chavacano.",
+   "a: as the \"a\" in \"father\"",
+   "e: as the \"e\" in \"bed\"",
+   "i: as the \"ee\" in \"feet\"",
+   "o: as the \"o\" in \"roll\"",
+   "u: as the \"u\" in \"pull\"",
+   "Spoken Chavacano often elides the following vowel in the next word after a syllable ending in a vowel.",
+   "b: like 'b' in \"bed\"",
+   "c: like 's' in \"supper\" (before 'e' and 'i'), otherwise like 'k' in \"kid\". In spoken language, when followed by a 'e' or 'i' and another vowel, it is often pronounced like 'sh' in \"sheep\" (e.g. ciento SHEN-toh, \"to have\").",
+   "ch: like 'ch' in \"check\". (see also 't')",
+   "d: like 'd' in \"dog\". In spoken language, when followed by a 'e' or 'i' and another vowel, it is often pronounced like 'dg' in \"edge\" (e.g. Diós \"God\" is pronounced like Joss).",
+   "f: Same as 'p' (see below)",
+   "g: like 'h' in \"hello\" (when followed by an \"e\" or \"i\"), otherwise like 'g' in \"ago\" (always hard). In the letter clusters gue and gui, the \"u\" is only silent so to change the sound, unless the \"u\" is written with the dieresis (rather uncommon in Chavacano). A final -g is often pronounced as 'k' (see below).",
+   "h: like 'h' in \"help\" (silent in most Spanish varieties).",
+   "j: like 'h' (see above)",
+   "k: like 'c' in \"cat\" (only on borrowings from Philippine languages and English)",
+   "l: like 'l' in \"love\"",
+   "ll: the common \"ly\", \"yiation is 'ly', but in some regions, it's also pronounced as 'y' and 'l'. ex. 'llave' (key) can have different pronunciations, such as \"LYA-be\", \"LA-be\", and \"YA-be\".'m' in \"mother\"",
+   "n: like 'n' in \"nice\"",
+   "ñ, ny: like ny in \"canyon\"",
+   "p: like 'p' in \"pig\"",
+   "q: like 'k' in \"ski\" (with \"u\", always silent)",
+   "r, rr: Chavacano has two 'r' sounds as in Spanish. A Chavacano 'r' is like the 'dd' in \"ladder\" for American English speakers, while rr is a rolled 'r' following a throaty 'h' sound.",
+   "s: like 's' in \"son\". In spoken language, when followed by a 'e' or 'i' and another vowel, it is often pronounced like 'sh' in \"sheep\".",
+   "t: like 't' in \"top\". In spoken language, when followed by a 'e' or 'i' and another vowel, it is often pronounced like 'ch' in \"check\"(e.g. tiené cheh-NEH, \"to have\").",
+   "v: Same as 'b' above.",
+   "w: like 'w' in \"weight\" (only in borrowings from Philippine languages and English)",
+   "x: like 'cks' in \"kicks\".",
+   "y: like 'y' in \"yes\"",
+   "z: Same as 's' above.",
+   "There is no agreed way of spelling out glottal stops (i.e. the catch in the throat heard when saying uh-oh) on borrowings from Philippine languages; they are either indicated by a circumflex on the vowel preceding it, or by a final h. For example, the common negation word pronounced HEN-de' can be spelled as jendê or jendeh. This phrasebook use the former treatment.",
+   "ai: like \"a-hi\" in \"ah, here!\": caido /ka·hí·do/ (failed, fallen): like \"aye\" in \"ice\": aire /áy·re/ (air)",
+   "ao: like the \"ow\" in \"cow\": cuidao /kwi·dáw/ (take care, farewell, good bye, watch out, be safe)",
+   "ea: like \"ya\" in \"papaya\": man porfiahan /man·pur·pyá·han/ (to argue with each other)",
+   "ei/ey: like \"ay\" in \"hay\": rey /réy/ (king)",
+   "eo: like \"yo\" in \"yoyo\": correo /kor·yo (mail)",
+   "ia: like \"yah\" in \"yum\": con sequia /kun·si·kí·ya/ (thirsty)",
+   "ie: like \"ye\" in \"Yemen\": hiede /yé·de/, /hyé·de/ (bad odor)",
+   "io: like \"yo\" in \"yoyo\": yo /i·yó/, /yó/ (me)",
+   "iu: like \"yu\" in \"you\": yugo /yú·go/ (yolk)",
+   "oi: like \"oo-ee\" in \"ooh, wee!\": oi /u·wí/ (to hear)",
+   "ua: like \"wa\" in \"wallet\": agua /á·gwa/ (water)",
+   "ue: like \"weh\" in \"well\": cuento /kwén·to/ (story)",
+   "ui: like \"we\": cuida /kwi·dá/ (to take care)"
+  ],
+  "register": [
+   "Chavacano does not have grammatical gender or verb conjugations like Spanish. Nouns have natural genders as their Spanish roots, but their corresponding articles are the el (the) and un (a/an), while masculine in Spanish, is generally considered gender-neutral in Chavacano. La and una are only used in the most formal writing, but is also understood and said of as well. Plural nouns are indicated by the article plus maga (borrowed from Hiligaynon) or mana (borrowed from Tagalog mga), e.g. el maga/mana bata (\"the children\"); los or las plus plural form as in conventional Spanish has almost disappeared from Chavacano except in formal language. Personal names are indicated by si (e.g. Ya dalo si Maria con un regalo a Juan \"Mary gave John a gift\").",
+   "Chavacano (in Zamboanga) also features the inclusive and exclusive \"we\", borrowed from the Philippine languages; nosotros, less common is most Spanish varieties, is only used in formal language, regardless if they include or exclude the person being spoken to.",
+   "With the exception of the 1st and 3rd person singular forms, Chavacano pronouns have a common/familiar and formal forms. Possessive forms only exist in the Zamboanga variety."
+  ],
+  "phrases": [
+   {
+    "en": "OPEN",
+    "t": "abierto /a·byér·to/",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "CLOSED",
+    "t": "cerrao /se·ráw/",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "ENTRANCE",
+    "t": "entrada /en·trá·da/",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "EXIT",
+    "t": "salida /sa·lí·da/",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "PUSH",
+    "t": "rempuja /rem·pu·há/, empuja /em·pu·há/",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "PULL",
+    "t": "jala /ha·lá/, jila /hi·lá/",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "TOILET",
+    "t": "CR /sí·ar/ (from English \"comfort room\", also widely used in other Philippine languages) or baño /bá·nyo/ or casillas; in Merloquet, it's commonly known as escusao /es·cu·sáw/",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "MEN",
+    "t": "hombre /óm·bre/",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "WOMEN",
+    "t": "mujer /mo·her/",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "FORBIDDEN",
+    "t": "no puede /no·pwé·de/, hende puede /hin·dè·pwé·de/, /hen-dè·pwé·de/",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "NO SMOKING",
+    "t": "no fuma /no·pu·ma/",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "Hola /ó·la/; Buenas. /bwé-nas/; Que tal. /ke·tál/",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "Que tal tu?",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Fine, thank you.",
+    "t": "Enbuenamente man, gracias.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "Cosa nombre de tuyo?",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "My name is ______.",
+    "t": "______ el de mio nombre.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Nice to meet you.",
+    "t": "Alegre yo conoce contigo.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please.",
+    "t": "Por favor., Favor.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you.",
+    "t": "Gracias.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "You're welcome.",
+    "t": "De nada., No hay lang aquel., No hay problema",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes.",
+    "t": "Si.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No.",
+    "t": "No.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Con permiso.",
+    "pron": null,
+    "note": "getting attention",
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Dispensa conmigo.",
+    "pron": null,
+    "note": "begging pardon",
+    "section": "Basics"
+   },
+   {
+    "en": "I'm sorry.",
+    "t": "Dispensa conmigo., Paciencia ya.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye.",
+    "t": "Cuidao.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I can't speak Chavacano [well].",
+    "t": "Hende [gayod] yo sabe conversa Chabacano.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak English?",
+    "t": "Ta conversa ba tu Ingles?",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Is there someone here who speaks English?",
+    "t": "Tiene ba aqui quien sabe conversa Ingles?",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Help!",
+    "t": "Ayuda!",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Look out!",
+    "t": "Cuidao!",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning.",
+    "t": "Buenos dias.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good evening.",
+    "t": "Buenos tardes.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night.",
+    "t": "Buenos noches.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand.",
+    "t": "Hende yo ta entende.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where is the toilet?",
+    "t": "Donde el CR/casillas?",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Leave me alone.",
+    "t": "Deja conmigo solo.",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Don't touch me!",
+    "t": "No agarra conmigo!",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'll call the police.",
+    "t": "Llama yo pulis.",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Police!",
+    "t": "Pulis!",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Stop! Thief!",
+    "t": "Para! Ladron!",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need your help.",
+    "t": "Necesita yo ayuda de tuyo.",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "There's an accident.",
+    "t": "Tiene ya'n accidente.",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm lost.",
+    "t": "Perdido yo.",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my bag.",
+    "t": "Ya perde mi bag.",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my wallet.",
+    "t": "Ya perde mi petaca",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my cellphone.",
+    "t": "Ya perde mi cellphone.",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I've been robbed.",
+    "t": "Ya roba conmigo",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm sick.",
+    "t": "Enfermo yo., Malo yo ta senti.",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I've been injured.",
+    "t": "Herido yo.",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Can I use your phone?",
+    "t": "Puede ba yo usa de tu cellphone?",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need a doctor.",
+    "t": "Necesita yo doctor.",
+    "pron": null,
+    "note": null,
+    "section": "Medical emergencies"
+   },
+   {
+    "en": "Where's the nearest hospital?",
+    "t": "Donde el de con todo cerca hospital?",
+    "pron": null,
+    "note": null,
+    "section": "Medical emergencies"
+   },
+   {
+    "en": "Please bring me to the doctor.",
+    "t": "Favor lleva conmigo na doctor.",
+    "pron": null,
+    "note": null,
+    "section": "Medical emergencies"
+   },
+   {
+    "en": "Please call an ambulance.",
+    "t": "Favor llama ambulancia.",
+    "pron": null,
+    "note": null,
+    "section": "Medical emergencies"
+   },
+   {
+    "en": "I need first aid.",
+    "t": "Necesita yo first aid.",
+    "pron": null,
+    "note": null,
+    "section": "Medical emergencies"
+   },
+   {
+    "en": "Earthquake",
+    "t": "temblor",
+    "pron": null,
+    "note": null,
+    "section": "Natural disasters"
+   },
+   {
+    "en": "Flood",
+    "t": "avenida",
+    "pron": null,
+    "note": null,
+    "section": "Natural disasters"
+   },
+   {
+    "en": "Tornado",
+    "t": "ipo-ipo",
+    "pron": null,
+    "note": null,
+    "section": "Natural disasters"
+   },
+   {
+    "en": "Typhoon",
+    "t": "bagyo, tifon",
+    "pron": null,
+    "note": null,
+    "section": "Natural disasters"
+   },
+   {
+    "en": "Volcano",
+    "t": "vulcán",
+    "pron": null,
+    "note": null,
+    "section": "Natural disasters"
+   },
+   {
+    "en": "1",
+    "t": "uno",
+    "pron": "OO-noh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2",
+    "t": "dos",
+    "pron": "doss",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "3",
+    "t": "tres",
+    "pron": "tress",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "4",
+    "t": "cuatro",
+    "pron": "KWAT-roh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "5",
+    "t": "cinco",
+    "pron": "SING-koh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "6",
+    "t": "seis",
+    "pron": "seh-EES",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "7",
+    "t": "siete",
+    "pron": "see-EH-teh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "8",
+    "t": "ocho",
+    "pron": "OH-cho",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "9",
+    "t": "nueve",
+    "pron": "nooh-EH-beh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10",
+    "t": "diez",
+    "pron": "dee-ESS",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "11",
+    "t": "once",
+    "pron": "ON-seh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "12",
+    "t": "doce",
+    "pron": "DOH-seh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "13",
+    "t": "trece",
+    "pron": "TREH-seh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "14",
+    "t": "catorce",
+    "pron": "kah-TOHR-seh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "15",
+    "t": "quince",
+    "pron": "KEEN-ce",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "16",
+    "t": "dieciseis",
+    "pron": "dee-eh-see-seh-IS",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "17",
+    "t": "diecisiete",
+    "pron": "dee-eh-see-see-EH-teh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "18",
+    "t": "dieciocho",
+    "pron": "dee-eh-see-OH-cho",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "19",
+    "t": "diecinueve",
+    "pron": "dee-eh-see-noo-EH-beh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "20",
+    "t": "veinte",
+    "pron": "beh-EEN-teh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "21",
+    "t": "veintiuno",
+    "pron": "beh-een-tee-OO-noh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "22",
+    "t": "veintidós ()",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "23",
+    "t": "veintitres ()",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "30",
+    "t": "treinta ()",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "40",
+    "t": "cuarenta ()",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "50",
+    "t": "cinquenta ()",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "60",
+    "t": "seisenta ()",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "70",
+    "t": "sietenta ()",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "80",
+    "t": "ochenta ()",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "90",
+    "t": "noventa ()",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100",
+    "t": "un ciento ()",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "200",
+    "t": "dos ciento ()",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "300",
+    "t": "tres ciento ()",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000",
+    "t": "uno mil ()",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2,000",
+    "t": "dos mil ()",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000",
+    "t": "un milión ()",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000,000",
+    "t": "un bilión ()",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000,000,000",
+    "t": "un trilión ()",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "half",
+    "t": "medio",
+    "pron": "meh-DEE-oh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "less",
+    "t": "menos",
+    "pron": "MEH-nohs",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "more",
+    "t": "mas",
+    "pron": "mass",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "now",
+    "t": "ahora",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "later",
+    "t": "luego",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "before",
+    "t": "antes",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "morning",
+    "t": "aga, a la mañana",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "afternoon",
+    "t": "tarde",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "evening/night",
+    "t": "noche",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "one o'clock AM",
+    "t": "a la una de madrugada",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock AM",
+    "t": "a las dos de madrugada",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "noon",
+    "t": "mediodia",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "one o'clock PM",
+    "t": "a la una de tarde",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock PM",
+    "t": "a las dos de tarde",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "midnight",
+    "t": "madrugada",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "What time is it?",
+    "t": "Qué hora ya?",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "_____ minute",
+    "t": "______ minuto",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ hour",
+    "t": "______ hora",
+    "pron": "______ HOH-rah",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ day",
+    "t": "______ día",
+    "pron": "______ DEE-ah",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ week",
+    "t": "______ semana",
+    "pron": "______ seh-MAH-nah",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ month",
+    "t": "______ mes[es]",
+    "pron": "______ mes[sehss]",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ year",
+    "t": "______ año[s]",
+    "pron": "ah-NYOH",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "today",
+    "t": "ahora ()",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "yesterday",
+    "t": "ayer ()",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "tomorrow",
+    "t": "manaña ()",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "this week",
+    "t": "este semana ()",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "last week",
+    "t": "semana pesao ()",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "next week",
+    "t": "semana que viene ()",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Sunday",
+    "t": "Domingo ()",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Monday",
+    "t": "Lunes ()",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Tuesday",
+    "t": "Martes ()",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Wednesday",
+    "t": "Miercoles ()",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Thursday",
+    "t": "Jueves ()",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Friday",
+    "t": "Viernes ()",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Saturday",
+    "t": "Sabado ()",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "January",
+    "t": "Enero ()",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "February",
+    "t": "Febrero ()",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "March",
+    "t": "Marzo ()",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "April",
+    "t": "Abril ()",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "May",
+    "t": "Mayo ()",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "June",
+    "t": "Junio ()",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "July",
+    "t": "Julio ()",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "August",
+    "t": "Agosto ()",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "September",
+    "t": "Septiembre ()",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "October",
+    "t": "Octubre ()",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "November",
+    "t": "Noviembre ()",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "December",
+    "t": "Deciembre ()",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "black",
+    "t": "negro, escuro",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "white",
+    "t": "blanco",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "gray",
+    "t": "cenizao",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "red",
+    "t": "colorao",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "blue",
+    "t": "azul",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "yellow",
+    "t": "amarillo",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "green",
+    "t": "verde",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "orange",
+    "t": "cajel",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "rosy orange",
+    "t": "arosao, salmon",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "violet",
+    "t": "violeta, ube",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "purple/mauve",
+    "t": "lila",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "brown",
+    "t": "marron, cafe, chocolate",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "chestnut brown",
+    "t": "castaño",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "pink",
+    "t": "rosas, rosa, salmon",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "saffron orange",
+    "t": "azafran",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "negruso",
+    "t": "blackish",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Car",
+    "t": "auto, coche",
+    "pron": null,
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "Taxi",
+    "t": "taxi",
+    "pron": null,
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "Jeepney",
+    "t": "jeep",
+    "pron": null,
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "Bus",
+    "t": "bus",
+    "pron": null,
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "Truck",
+    "t": "truck",
+    "pron": null,
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "Bicycle",
+    "t": "bicicleta",
+    "pron": null,
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "Motorcycle",
+    "t": "motorciclo",
+    "pron": null,
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "Tricycle",
+    "t": "tricycle",
+    "pron": null,
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "Boat",
+    "t": "barco, baroto, bote, lancha",
+    "pron": null,
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "Ferry/ship",
+    "t": "barco",
+    "pron": null,
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "Airplane",
+    "t": "aeroplano",
+    "pron": null,
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "How much is a ticket to _____?",
+    "t": "De cuanto el ticket na _______?",
+    "pron": null,
+    "note": null,
+    "section": "Bus"
+   },
+   {
+    "en": "One ticket for _____, please.",
+    "t": "Favor yo un ticket na ______.",
+    "pron": null,
+    "note": null,
+    "section": "Bus"
+   },
+   {
+    "en": "Where does this bus go?",
+    "t": "Para donde este bus viaja?",
+    "pron": null,
+    "note": null,
+    "section": "Bus"
+   },
+   {
+    "en": "Does this bus stop in _____?",
+    "t": "Para ba este bus na ____?",
+    "pron": null,
+    "note": null,
+    "section": "Bus"
+   },
+   {
+    "en": "When does the bus for _____ leave?",
+    "t": "Cuando man el bus para na ____ sale?",
+    "pron": null,
+    "note": null,
+    "section": "Bus"
+   },
+   {
+    "en": "When will this bus arrive in _____?",
+    "t": "Cuando man el bus abuya na ____? ()",
+    "pron": null,
+    "note": null,
+    "section": "Bus"
+   },
+   {
+    "en": "How do I get to _____?",
+    "t": "Quelaya yo anda na ____?",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the bus station?",
+    "t": "...na estacion de bus?",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the airport?",
+    "t": "...airport?",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...downtown?",
+    "t": "na pueblo? ()",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the _____ hotel?",
+    "t": "...na hotel?",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Where are there a lot of...",
+    "t": "Donde tiene mucho",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...hotels?",
+    "t": "hotel?",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...restaurants?",
+    "t": "restauran?",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...bars?",
+    "t": "bar?",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "street",
+    "t": "calle",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "avenue",
+    "t": "avenue",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "corner",
+    "t": "canto",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn left.",
+    "t": "bira izquierda",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn right.",
+    "t": "bira derecha",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "left",
+    "t": "izquierda",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "right",
+    "t": "derecha",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "straight ahead",
+    "t": "derecho",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "towards the a _____",
+    "t": "para na _____",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "past the _____",
+    "t": "lampas na _____",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Watch for the _____.",
+    "t": "Vicia con el ____.",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "intersection",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "north",
+    "t": "norte ()",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "south",
+    "t": "sur ()",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "east",
+    "t": "este ()",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "west",
+    "t": "oeste ()",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "uphill",
+    "t": "subida",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "downhill",
+    "t": "abajada",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Stop!",
+    "t": "Aqui lang!",
+    "pron": null,
+    "note": "to get off the jeepney",
+    "section": "Jeepneys"
+   },
+   {
+    "en": "One/two/three to _______, please.",
+    "t": "Uno/Dos/Tres na _______.",
+    "pron": null,
+    "note": null,
+    "section": "Jeepneys"
+   },
+   {
+    "en": "How much is the fare to ______?",
+    "t": "De cuanto el pasaje na _______?",
+    "pron": null,
+    "note": null,
+    "section": "Jeepneys"
+   },
+   {
+    "en": "Driver, where's my change?",
+    "t": "Manong/Manang, donde mi cambio?",
+    "pron": null,
+    "note": null,
+    "section": "Jeepneys"
+   },
+   {
+    "en": "Driver, you have excess change.",
+    "t": "Manong/Manang, sobra el cambio.",
+    "pron": null,
+    "note": null,
+    "section": "Jeepneys"
+   },
+   {
+    "en": "Taxi!",
+    "t": "Taxi! ()",
+    "pron": null,
+    "note": null,
+    "section": "Taxi/tricycle"
+   },
+   {
+    "en": "Take me to _____, please.",
+    "t": "Lleva conmigo na ______, por favor. ()",
+    "pron": null,
+    "note": null,
+    "section": "Taxi/tricycle"
+   },
+   {
+    "en": "How much does it cost to get to _____?",
+    "t": "De cuanto el pasaje para na ______? ()",
+    "pron": null,
+    "note": null,
+    "section": "Taxi/tricycle"
+   },
+   {
+    "en": "Take me there, please.",
+    "t": "Favor lleva conmigo alla.",
+    "pron": null,
+    "note": null,
+    "section": "Taxi/tricycle"
+   },
+   {
+    "en": "Do you have any rooms available?",
+    "t": "Tiene ustedes vacante cuarto?",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "How much is a room for one person/two people?",
+    "t": "De cuanto el un cuarti para na un/dos personam?",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Does the room come with...",
+    "t": "Tiene ba...el cuarto?",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...an air-conditioner?",
+    "t": "...aircon?",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bedsheets?",
+    "t": "...bedsheet?",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a bathroom?",
+    "t": "...un baño?",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...Internet access?",
+    "t": "...internet?",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...pillows?",
+    "t": "...almojada?",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a telephone?",
+    "t": "...telefono?",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a TV?",
+    "t": "...TV?",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "May I see the room first?",
+    "t": "Puede ba anay yo mira el cuarto?",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have anything quieter?",
+    "t": "Tiene ba tu cosa mas silencio?",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bigger?",
+    "t": "...mas grande?",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cleaner?",
+    "t": "...mas limpio?",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cheaper?",
+    "t": "...mas barato?",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "Ok, ese ya.",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I will stay for ____ days",
+    "t": "Esta yo por ____ dia.",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you suggest another hotel?",
+    "t": "Puede ba tu man suggest otro hotel?",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have a safe?",
+    "t": "Tiene ba tu caja de hierro/safe?",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Is breakfast/dinner included?",
+    "t": "Junto ba el almorzal/cena?",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "What time is breakfast/supper?",
+    "t": "Que hora el cena?",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Please clean my room.",
+    "t": "Favor limpia mi cuarto.",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you wake me at _____?",
+    "t": "Puede ba tu hace desperta conmgo a las ____?",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I want to check out.",
+    "t": "Quiere yo man check out.",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Who's knocking on the door?",
+    "t": "Quien ta'n tuktuk con el puerta?",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "The toilet is not working.",
+    "t": "Hende ta anda el casillas.",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you accept",
+    "t": "Ta acepta ba ustedes (currency)?",
+    "pron": null,
+    "note": "currency?",
+    "section": "Money"
+   },
+   {
+    "en": "dollar",
+    "t": "dollar",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "euro",
+    "t": "euro",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept credit cards?",
+    "t": "Ta acepta ba ustedes credit cards?",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change money for me?",
+    "t": "Puede tu cambia sen para conmigo?",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get money changed?",
+    "t": "Donde yo puede cambia mi sen?",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "What is the exchange rate for ______?",
+    "t": "Cosa el exchange rate para na ____?",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where is the ATM?",
+    "t": "Donde el ATM?",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "A table for one person/two people, please.",
+    "t": "Un mesa para un/dos persona, por favor.",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look at the menu",
+    "t": "Puede ba yo mira el menu?",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look in the kitchen?",
+    "t": "Puede ba yo mira el cocina?",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a house specialty?",
+    "t": "Tiene ustedes specialty?",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a local specialty?",
+    "t": "Tiene ba local specialty?",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I'm a vegetarian.",
+    "t": "Vegetarian yo.",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat pork.",
+    "t": "Hende yo ta come puerco.",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat beef.",
+    "t": "Hende yo ta come vaca.",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I only eat Halal food.",
+    "t": "Ta come lang yo comida halal.",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "It's so salty.",
+    "t": "Bien salao man.",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "It's so sweet.",
+    "t": "Bien dulce man.",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "It's so sour.",
+    "t": "Bien agrio man.",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "It's so spicy.",
+    "t": "Bien pica/kahang man.",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "breakfast",
+    "t": "almuerzo",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "lunch",
+    "t": "medio dia",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "afternoon snack",
+    "t": "merienda",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "dinner",
+    "t": "cena",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want _____.",
+    "t": "Quiere yo ______.",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want a dish containing _____.",
+    "t": "Quiere yo potaje tiene ___.",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "chicken",
+    "t": "manok, pollo",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beef",
+    "t": "vaca",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "fish",
+    "t": "pescao",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "ham",
+    "t": "jamon",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "pork",
+    "t": "puerco",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "wild boar",
+    "t": "puerco de monte, puercoy monte",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "sausage",
+    "t": "longanisa",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "cheese",
+    "t": "queso",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "eggs",
+    "t": "huevos",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salad",
+    "t": "ensalada",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "vegetables",
+    "t": "gulay, verdura",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "fruit",
+    "t": "frutas",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "bread",
+    "t": "pan",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "toasted bread",
+    "t": "pan tostao",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "rice",
+    "t": "kanun, morisquieta (cooked), arroz (uncooked)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "A glass of _____, please.",
+    "t": "Un vaso de ______, favor.",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "A mug of _____, please.",
+    "t": "Un cuartilla de ______, favor.",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "coffee",
+    "t": "cafe",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": "cha",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "water",
+    "t": "agua",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beer",
+    "t": "tomada, cerveza",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "wine",
+    "t": "vino",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have some _____?",
+    "t": "____, favor.",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salt",
+    "t": "sal",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "black pepper",
+    "t": "pimienta",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "soy sauce",
+    "t": "toyo, tawyu",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "butter",
+    "t": "mantequilla",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Excuse me, waiter?",
+    "t": "Servidor/dora!",
+    "pron": null,
+    "note": "getting attention of server",
+    "section": "Eating"
+   },
+   {
+    "en": "I'm finished.",
+    "t": "Acabado yo.",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "It was delicious.",
+    "t": "Sabroso man aquel.",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Please wash the dishes.",
+    "t": "Favor lava plato.",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Do you serve alcohol?",
+    "t": "Tiene tomada?",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Is there table service?",
+    "t": "Tiene ustedes table service?",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A beer/two beers, please.",
+    "t": "Un/dos tomada, favor.",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A glass of wine, please.",
+    "t": "Un botella de vino, favor.",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A pint, please.",
+    "t": "Un media litro, favor.",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A bottle, please.",
+    "t": "Un botella, favor.",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "_____ (hard liquor) and _____ (mixer), please.",
+    "t": "______ y ______, por favor",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "whiskey",
+    "t": "whiskey",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "vodka",
+    "t": "vodka",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "rum",
+    "t": "rum",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "water",
+    "t": "agua",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "tonic water",
+    "t": "tonic",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Coke",
+    "t": "soft drinks",
+    "pron": null,
+    "note": "soda",
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have any bar snacks?",
+    "t": "Tiene chichiria?",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "One more, please.",
+    "t": "Uno pa, favor.",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "When is closing time?",
+    "t": "Cuando ustedes ay cerra?",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Market",
+    "t": "tiangue",
+    "pron": null,
+    "note": "in general",
+    "section": "Shopping"
+   },
+   {
+    "en": "Mall",
+    "t": "mall",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Do you have this in my size?",
+    "t": "Tiene ba tu ansina na mi grandor?",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "How much is this?",
+    "t": "De cuento este?",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "That's too expensive.",
+    "t": "Bien caro man ese.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Would you take _____?",
+    "t": "Quiere ba tu ___?",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "expensive",
+    "t": "caro",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "cheap",
+    "t": "barato",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I can't afford it.",
+    "t": "Falta mi pago.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I don't want it.",
+    "t": "No quiere yo con ese.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "You're cheating me.",
+    "t": "Tiene vos otro.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I'm not interested.",
+    "t": "Hende yo interesao.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Do you ship (overseas)?",
+    "t": "Ta'n ship ba tu overseas?",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I need...",
+    "t": "Necesita yo con... (if it's a person); Necesita yo (con el)... (it it's an object)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...toothpaste.",
+    "t": "...toothpaste",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...toothbrush.",
+    "t": "...cepillo",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...tampons.",
+    "t": "...napkin.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...soap.",
+    "t": "...jabon.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...shampoo.",
+    "t": "...shampoo.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...cold medicine.",
+    "t": "medicina para el tos/costipao",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...stomach medicine.",
+    "t": "...medicina para na dolor de estomago...",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a razor.",
+    "t": "...navajo.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an umbrella.",
+    "t": "...paraguas/payong.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...postage stamps.",
+    "t": "...sello.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...batteries.",
+    "t": "...bateria.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...paper.",
+    "t": "...papel.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a pen.",
+    "t": "...bolpen.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a pencil.",
+    "t": "...un lápiz.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language books.",
+    "t": "...libro na Ingles.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language magazines.",
+    "t": "...magazin na Ingles.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-language newspaper.",
+    "t": "..diario na Ingles.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-English dictionary.",
+    "t": "...diccionario na Ingles.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I want to rent a car.",
+    "t": "Quiere yo alquila auto.",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Can I get insurance?",
+    "t": "Puede ba yo mampa-insurance?",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "No parking",
+    "t": "No hay parqueada",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "gas station",
+    "t": "gasolinera, estacion de gasolina",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "petrol",
+    "t": "gasolina",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "My car stalled.",
+    "t": "No puede move mi auto.",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "I need a mechanic.",
+    "t": "Necesita yo mecanico.",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "I haven't done anything wrong.",
+    "t": "No hay man yo cosa ya hace malo",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "It was a misunderstanding.",
+    "t": "No hay lang man entendihan. Mal entendimiento lang aquel.",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Where are you taking me?",
+    "t": "Donde tu lleva conmigo?",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Am I under arrest?",
+    "t": "Arresta ba conmigo?",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I am an _ citizen.",
+    "t": "De (lugar) yo.",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to the _ embassy/consulate.",
+    "t": "Quiere yo man cuento na embajada de _.",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to a lawyer.",
+    "t": "Quiere yo man cuento na abogao/abogada.",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Can I just pay a fine now?",
+    "t": "Puede ya lang ba yo paga mi multa?",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

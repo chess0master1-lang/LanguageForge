@@ -1,0 +1,45 @@
+{
+ "id": "kmr",
+ "name": "Northern Kurdish (Kurmanji)",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "ku",
+ "countries": [
+  {
+   "name": "Iraq",
+   "iso2": "IQ",
+   "share": 10,
+   "cldrStatus": null,
+   "url": "https://en.wikivoyage.org/wiki/Iraq",
+   "rev": 5426532,
+   "respect": [
+    "Ramadan is the 9th and holiest month in the Islamic calendar and lasts 29–30 days. Muslims fast every day for its duration and most restaurants will be closed until the fast breaks at dusk. Nothing (including water and cigarettes) is supposed to pass through the lips from dawn to sunset. Non-Muslims are exempt from this, but should still refrain from eating or drinking in public as this is considered very impolite. Working hours are decreased as well in the corporate world. Exact dates of Ramadan depend on local astronomical observations and may vary somewhat from country to country. Ramadan concludes with the festival of Eid al-Fitr, which may last several days, usually three in most countries.",
+    "18 February – 19 March 2026 (1447 AH)",
+    "8 February – 8 March 2027 (1448 AH)",
+    "28 January – 25 February 2028 (1449 AH)",
+    "16 January – 12 February 2029 (1450 AH)",
+    "If you're planning to travel to Iraq during Ramadan, consider reading Travelling during Ramadan.",
+    "Iraqis are generally humble, hospitable and down-to earth.",
+    "Iraqis are indirect communicators. They are tempered by the need to save face and they will avoid saying anything that could be construed as critical, judgmental, or offensive.",
+    "Sincerity and genuineness are highly valued in Iraq. Don't say something if you don't mean it. Don't say \"next time\" if there isn't going to be a \"next time\".",
+    "Iraqis are personable and often talk about themselves. Iraqi society values transparency.",
+    "Never beckon an Iraqi person directly, even if you think they have done something wrong. Being beckoned directly is considered to be very rude.",
+    "Never show the soles of your feet to others. This may be considered very disrespectful by most Iraqis, unless you are in the company of friends. When in the company of friends, it's still best to excuse yourself before putting your feet up in the air with the soles of your feet in the direction of any person.",
+    "Don't spit in public or in the direction of others. It is extremely rude.",
+    "Don't talk someone down for having poor English skills. Making condescending statements such as \"You speak very good English\" is extremely rude.",
+    "Politics: Politics is a highly sensitive issue in Iraq. Most Iraqis express frustration towards the government and Iraqi politics are quite complex. Be careful when discussing Saddam Hussein's regime: it may bring up bad memories for some people. This is especially true in Iraqi Kurdistan. Show respect when discussing the Anfal campaign in Iraqi Kurdistan: it is a highly emotional issue. Be careful when discussing the Iran-Iraq war: it may bring up bad memories for some people. Be careful when discussing Kurdish independence, which is quite a sensitive issue in Iraqi Kurdistan.",
+    "Religion: Avoid criticising or speaking badly about religion. Even highly-educated Iraqis won't appreciate it."
+   ],
+   "talk": [
+    "The two official languages of Iraq are Arabic and Kurdish.",
+    "The local vernacular is Mesopotamian Arabic, otherwise known as Iraqi Arabic. It has extensive borrowings from languages such as Aramaic, Akkadian, Persian, Turkish, Kurdish, and Hindi. Modern Standard Arabic is rarely spoken in everyday conversations, but two thirds of Iraqis are knowledgeable in it, so if you wish to improve your Arabic skills, you shouldn't have any problems. You're not expected to know the local dialect, but if you make an attempt to learn a few words of the local vernacular, you will impress the locals!",
+    "Iraqi Kurdistan is one region where little to no Arabic is spoken. Kurdish is the mother tongue of the Kurds. Two varieties of Kurdish are spoken in Iraq: Kurmanji and Sorani. Generally speaking, the use of Kurmanji is limited to Duhok, whereas Sorani is more commonly spoken; the two are not mutually intelligible. Any attempt to speak Kurdish will be warmly received.",
+    "English is commonly spoken. You should not have problems getting around using only English, but the downside of speaking English is that you'll immediately be identified as an outsider and may attract unwanted attention from some undesirable people (e.g. criminals, corrupt officials)."
+   ]
+  }
+ ],
+ "phrasebook": null,
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

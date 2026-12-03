@@ -1,0 +1,45 @@
+{
+ "id": "gn",
+ "name": "Guarani (Paraguayan)",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "gn",
+ "countries": [
+  {
+   "name": "Paraguay",
+   "iso2": "PY",
+   "share": 69,
+   "cldrStatus": "official",
+   "url": "https://en.wikivoyage.org/wiki/Paraguay",
+   "rev": 5395653,
+   "respect": [
+    "In general, Paraguayans are friendly, polite, and soft-spoken people. Since Paraguay is one of the least visited countries in South America, you're likely to attract attention from very curious people.",
+    "Paraguayans are rather relaxed about time; you can expect your Paraguayan counterparts to be at least 10-20 minutes late for an appointment. This is completely normal and it does not, in any way, imply that Paraguayans are disrespectful. Flights and buses usually never leave on time.",
+    "Impatience is not appreciated. Do not shout, raise your voice, or lose your temper in public. Paraguayans conduct themselves in a patient, collected manner and you're expected to do the same.",
+    "Food is a huge part of Paraguayan culture. If you've been offered food by your host(s), eat and say good things about it. Not doing so may offend your host(s).",
+    "It is always considered courteous for men to shake hands whenever they meet. Between a man and a woman, or two women, it is common to shake hands and to give a kiss on each cheek. Also when meeting, people will ask not how you are, but if everything is all right, (\"¿todo bien?\"). The response to this is always, yes everything, and you, (\"si estoy bien y vos?\") Even if you are having a terrible day, when someone asks such as an acquaintance in the street, one always responds with yes, everything.",
+    "Ask questions about or demonstrate some interest in the country. As is the case anywhere, Paraguayans appreciate good comments about and interest in their country, customs, and culture.",
+    "There are no doorbells in rural areas. Instead, visitors clap their hands outside the gate to announce their arrival.",
+    "In Paraguay, due to the small number of tourists and foreigners, during a first encounter people might make jokes or start making fun of you. This is not meant in an impolite way, it is just the people acknowledging differences between you and them and should not be interpreted offensively. Paraguayans, just like Argentinians, especially in the cities and among the youth, tend to have a very acid sense of humour.",
+    "It is very difficult to find people who speak English in most of the country, but if you are very patient and try to communicate in Spanish or with signs, most Paraguayans will try to help you out. Those who can will often single you out and begin a conversation themselves, eager to try out their English. People are very kind and helpful, and they will be glad to meet a foreigner.",
+    "As is the case in any foreign country, foreign criticism and opinions of Paraguay's government and politicians are seldom appreciated; it could get Paraguayans to think you're insulting their country.",
+    "The military dictatorship of Alfredo Stroessner, who ruled Paraguay from 1954 to 1989, is an open wound in the national conscience of Paraguay. The regime tortured, imprisoned, executed and mistreated thousands of Paraguayans, and many others had to flee the country for their safety. This is a sensitive subject, and all discussions about it should be approached with absolute respect and caution."
+   ],
+   "talk": [
+    "Mba'eichapa? – How are you?",
+    "Iporã – Good.",
+    "Ha nde? – And you?",
+    "Iporã avei – Good as well.",
+    "Both Spanish and Guaraní are official. Most people in Paraguay speak Spanish; English usage is very limited. Outside of Asunción and big cities, Guaraní is all you will hear. Due to the extensive use of Guaraní, even those who have managed to learn Spanish do not always speak it very well.",
+    "In Paraguay, Guaraní is almost always spoken as a mix of Guaraní and Spanish, known as Jopara, meaning \"mixed\" in Guaraní. The number system in Guaraní is rarely used and is almost always replaced with the Spanish number system.",
+    "In Paraguay, vos is used instead of tu. There is a slight change in conjugation but not big enough that you won't be understood using tu. This vos is not the same as vosotros. Stems do not change in verbs when using \"vos\", and the ending is always stressed. For example, \"tienes\" changes to \"tenés\", \"puedes\" changes to \"podés\", \"vienes\" changes to \"venís\", etc.",
+    "In the northern and eastern parts of Paraguay, Portuguese is spoken widely. In some places, Nueva Esperanza (80% Portuguese-speaking), Katuetè (60%) have a Portuguese-speaking majority, almost always the result of Paraguayan-born or first-generation Brazilian immigrants. There are many cases of Paraguayans who were born during the era of Brazilian immigration and who speak only Portuguese at home, although also fluent in Guaraní and Spanish.",
+    "There are also a number of Mennonite communities throughout Paraguay where Low German and standard German are spoken."
+   ]
+  }
+ ],
+ "phrasebook": null,
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

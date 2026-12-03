@@ -1,0 +1,492 @@
+{
+ "id": "iu",
+ "name": "Inuktitut",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "iu",
+ "countries": [
+  {
+   "name": "Canada",
+   "iso2": "CA",
+   "share": 0.11,
+   "cldrStatus": "official_regional",
+   "url": "https://en.wikivoyage.org/wiki/Canada",
+   "rev": 5446803,
+   "respect": [
+    "Canada is a multicultural country, especially in major cities. As of the 2021 census, about 23% of the Canadian population were immigrants. Toronto and Vancouver have particularly large immigrant populations, and many cities have neighbourhoods reflecting the heritage of particular communities, such as Chinatown or Little Italy.",
+    "Canadian law protects against various forms of discrimination, and same-sex marriage is legal nationwide. Nevertheless, racism and other forms of discrimination have existed historically and continue to affect some communities, including Indigenous peoples and immigrant groups.",
+    "Regional identities are important. Quebec's relationship with the rest of Canada and questions of sovereignty may be sensitive subjects. Some Quebecers favour independence, while others identify with both Quebec and Canada. Francophone communities outside Quebec, such as the Acadians, also have distinctive identities and histories.",
+    "When entering a private home, it is customary to remove your shoes unless the host tells you otherwise. Ordinary politeness and respect for personal space are appreciated.",
+    "Canada is generally welcoming to LGBTQ+ travellers. Same-sex marriage is recognized nationwide. Vancouver, Toronto and Montreal have prominent LGBTQ+ communities, and many smaller cities also host Pride events. Experiences vary by community and individual circumstances. Federal, provincial and territorial human rights laws prohibit discrimination on specified grounds, including sexual orientation and gender identity or expression, in many areas of public life. Report threats or violence to local police.",
+    "More than 1.8 million people identified as Indigenous in the 2021 Canadian census. Indigenous peoples belong to numerous distinct nations, cultures, traditions and language groups, generally grouped into three constitutionally recognized peoples:",
+    "The First Nations comprise hundreds of distinct nations, with different languages, histories and traditions. The term Indian remains in certain legal and historical contexts but is generally best avoided when referring to people unless it is their preferred term or necessary for legal accuracy.",
+    "The Métis (pronounced MAY-tee) are a distinct Indigenous people with historic communities, particularly in the Prairies and Manitoba, and their own cultures, languages and traditions. The Red River Resistance and North-West Resistance, associated with Louis Riel, are important events in Canadian and Métis history.",
+    "The Inuit (singular: Inuk) live mainly in Inuit Nunangat, encompassing Nunavut, northern Quebec, northern Labrador and the Inuvialuit Settlement Region of the Northwest Territories, as well as elsewhere in Canada. Inuit should not be confused with the Innu, who are a distinct First Nations people of Quebec and Labrador. The historical term Eskimo is generally considered inappropriate in Canada.",
+    "The term Indigenous (Autochtone in French) encompasses First Nations, Métis and Inuit. Where possible, use the specific nation or community's preferred name. Aboriginal remains in certain legal and historical contexts, but Indigenous is generally preferred in contemporary usage.",
+    "Many Indigenous people live in cities, while others live in rural and remote communities, including First Nations reserves. Visitor facilities and access arrangements differ considerably. Check whether a community or site is open to visitors, respect local rules, and obtain permission before entering restricted or culturally sensitive areas or photographing people and ceremonies. Traditional regalia should not be referred to as costumes.",
+    "Indigenous peoples experienced colonization, dispossession, discrimination and forced assimilation, including the residential school system. Treaty rights, land claims, cultural revitalization and reconciliation remain important issues. Avoid making assumptions about individuals or treating Indigenous cultures solely as historical subjects. Indigenous-owned ecotourism and cultural tourism businesses provide opportunities to learn about contemporary communities and their heritage.",
+    "Canada has a diverse religious population and a large proportion of people with no religious affiliation. Religious clothing and practices are generally accepted in public life. Respect places of worship, their dress requirements and local customs. Quebec has legislation restricting the wearing of religious symbols by certain public-sector employees in the exercise of their duties; this does not generally prevent visitors from wearing religious clothing in public.",
+    "Despite close cultural, economic and political ties, Canadians are not Americans. Avoid assuming Canada is part of the United States or that Canadian institutions and customs are identical to those of its southern neighbour. Sporting and cultural rivalries are common, and views of Canada–U.S. relations vary.",
+    "In Quebec, some residents identify primarily as Québécois, while others identify as both Québécois and Canadian. Respect individual preferences and avoid assumptions about political views or national identity."
+   ],
+   "talk": [
+    "Canada's official bilingualism is visible in Parliament, where MPs have the right to address the House in either English or French. Federal election debates are generally held in both languages, making bilingualism valuable for those seeking national office.",
+    "English and French are Canada's two official languages at the federal level, though many Indigenous and immigrant languages are also spoken. Federal institutions provide services in both official languages where required by law. Provincial and territorial language policies vary. New Brunswick is officially bilingual, while Quebec's official language is French. Many residents of Montreal, Gatineau and Ottawa are conversationally bilingual.",
+    "English is the predominant language in most regions, with French predominant in Quebec and parts of New Brunswick, and Inuit languages widely spoken in Nunavut. Francophone communities elsewhere include:",
+    "the national capital region around Ottawa and towns between Ottawa and Montréal;",
+    "parts of eastern and northern Ontario;",
+    "Winnipeg, particularly St. Boniface, and areas to the south;",
+    "Whitehorse in Yukon;",
+    "the Bonnie Doon neighbourhood in Edmonton and surrounding communities;",
+    "parts of the Acadian region of Atlantic Canada, including Nova Scotia, New Brunswick and Prince Edward Island.",
+    "There are also Anglophone communities in Quebec, notably in western Montreal. Many Francophones outside Quebec and Anglophones within Quebec are bilingual.",
+    "Canadian English combines many British-style spellings (such as colour) with North American vocabulary (such as gas rather than petrol). The letter Z is usually pronounced zed. Regional accents vary; Atlantic Canada has particularly distinctive English accents, including those of isolated fishing communities. From Ontario westward, accents generally resemble those of the northern U.S.",
+    "In Quebec, you can often get by with English in Montreal, Gatineau, the main tourist areas of Quebec City and some traditionally Anglophone rural areas such as the Lower North Shore, Chaleur Bay and parts of the U.S. border region. Elsewhere, French ranges from useful to essential. Learning basic phrases and how to read road signs is worthwhile. Quebec and Acadian French differ in pronunciation and vocabulary from European French.",
+    "Dozens of Indigenous languages are spoken in Canada. In Nunavut, the Inuit language (Inuktitut and Inuinnaqtun), English and French have official status. Several Indigenous languages also have official status in the Northwest Territories. Learning a few words of the local language may be appreciated. American Sign Language (ASL) and Quebec Sign Language (LSQ, langue des signes québécoise) are used principally in Anglophone and Francophone communities respectively.",
+    "Mandarin, Punjabi, Cantonese, Spanish, Arabic, Tagalog, Tamil, Ukrainian and many other languages can be heard in Canadian communities. Ukrainian and Filipino communities can also be found in smaller communities, particularly on the Prairies. Some public services and businesses offer assistance in languages commonly spoken in their area."
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Inuktitut phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Inuktitut_phrasebook",
+  "rev": 5438953,
+  "pronunciation": [
+   "A a: Like \"a\" in \"cat\".",
+   "I i: Like \"ee\" in \"feet\".",
+   "U u: Like \"u\" in \"put\".",
+   "G g: Like \"g\" in \"get\".",
+   "J j: Like \"y\" in \"yet\".",
+   "K k: Like \"k\" in \"oak\".",
+   "L l: Like \"l\" in \"let\".",
+   "M m: Like \"m\" in \"man\".",
+   "N n: Like \"n\" in \"no\".",
+   "P p: Like \"p\" in \"pan\".",
+   "Q q: Like \"c\" in \"car\" but deeper in the throat.",
+   "R r: Like the French R, pronounced at the back of the throat.",
+   "S s: Like \"s\" in \"sing\".",
+   "T t: Like \"t\" in \"stop\".",
+   "ng: Like \"ng\" in \"sing\".",
+   "& - ɬ: place the tongue at the top of the mouth and blow."
+  ],
+  "register": [],
+  "phrases": [
+   {
+    "en": "OPEN",
+    "t": "Open",
+    "pron": null,
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "CLOSED",
+    "t": "Closed",
+    "pron": null,
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "ENTRANCE",
+    "t": "Entrance",
+    "pron": null,
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "EXIT",
+    "t": "Exit",
+    "pron": null,
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "PUSH",
+    "t": "Push",
+    "pron": null,
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "PULL",
+    "t": "Pull",
+    "pron": null,
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "TOILET",
+    "t": "Toilet",
+    "pron": null,
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "MEN",
+    "t": "Men",
+    "pron": null,
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "WOMEN",
+    "t": "Women",
+    "pron": null,
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "FORBIDDEN",
+    "t": "Forbidden",
+    "pron": null,
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "Hello.",
+    "t": "Ai.: Note that there is no word for “hi” in Inuktitut, as locals just say good morning, afternoon or evening. How are you? / Qanuipit?",
+    "pron": "Ey / Kan-oo-ee-peet",
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "Fine, thank you.",
+    "t": "Qaniungi.",
+    "pron": "Kan-ee-oo-ngee",
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "What is your name?",
+    "t": "Kinauvit?",
+    "pron": "Keen-a-oo-veet?",
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "My name is ______.",
+    "t": "Uvanga _____ ativa",
+    "pron": "Oov-a-nga _____ at-ee-va",
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "Nice to meet you.",
+    "t": "Nice to meet you.",
+    "pron": "NIGHSS t' meet YOO",
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "Please.",
+    "t": "Please.",
+    "pron": "pleez",
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "Thank you.",
+    "t": "Naqurmiik.",
+    "pron": "Nak-urm-eek",
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "You're welcome.",
+    "t": "Ilaali.",
+    "pron": "Eel-a-lee",
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "Yes.",
+    "t": "Î.",
+    "pron": "Ee",
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "No.",
+    "t": "Nakka.",
+    "pron": "Nak-a",
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Excuse me.",
+    "pron": "ehkz-KYOOZ mee",
+    "note": "getting attention",
+    "section": "Phrase list"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Excuse me.",
+    "pron": "ehkz-KYOOZ mee",
+    "note": "begging pardon",
+    "section": "Phrase list"
+   },
+   {
+    "en": "I'm sorry.",
+    "t": "Ogguarpunga.",
+    "pron": "Og-oo-ar-pu-nga",
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "Goodbye",
+    "t": "Tavvauvutit.",
+    "pron": "Tav-a-oov-oo-teet",
+    "note": "to one person",
+    "section": "Phrase list"
+   },
+   {
+    "en": "Goodbye",
+    "t": "Tavvauvusi.",
+    "pron": "Tav-a-oov-oo-see",
+    "note": "to many people",
+    "section": "Phrase list"
+   },
+   {
+    "en": "I can't speak Inuktitut [well].",
+    "t": "I can't speak Inuktitut [well].",
+    "pron": "IGH cant speek IN-ook-tee-toot [wehl]",
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "Do you speak English?",
+    "t": "Qallunaatittusuunguviit? (KAH-loo-nah-tee-tu-SOONG-oo-veet?)",
+    "pron": null,
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "Is there someone here who speaks English?",
+    "t": "Is there someone here who speaks English?",
+    "pron": "IZ thayr SUM-wun heer hoo speekz ING-lush?",
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "Help!",
+    "t": "Ikajunga!",
+    "pron": "Ee-ka-yu-nga!",
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "Look out!",
+    "t": "Look out!",
+    "pron": "look OWT!",
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "Good morning.",
+    "t": "Ulaakut.",
+    "pron": "Ool-ak-oot",
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "Good evening.",
+    "t": "Unnukut.",
+    "pron": "OOH-noo-KOOT",
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "Good night.",
+    "t": "Unnukkut.",
+    "pron": "Oon-oo-koot",
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "Good night",
+    "t": "Good night.",
+    "pron": "good NIGHT",
+    "note": "to sleep",
+    "section": "Phrase list"
+   },
+   {
+    "en": "I don't understand.",
+    "t": "Tukisinngittung.",
+    "pron": "Too-kees-ee-ng-toong",
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "Where is the toilet?",
+    "t": "Where is the toilet?",
+    "pron": "WAYR iz thuh TOY-leht?",
+    "note": null,
+    "section": "Phrase list"
+   },
+   {
+    "en": "Orange",
+    "t": "aupajaangajug",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Blue",
+    "t": "tungujuqtag",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Purple",
+    "t": "tungujuangajug",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Pink",
+    "t": "aupajaattug",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Brown",
+    "t": "kajug",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Black",
+    "t": "girni taq",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "White",
+    "t": "qakuqtaq",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Red",
+    "t": "aupajaaqtuq",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Yellow",
+    "t": "quriiqtaq",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Green",
+    "t": "hungajaaqtuq",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Plant",
+    "t": "Piruqtuq",
+    "pron": null,
+    "note": null,
+    "section": "Plants"
+   },
+   {
+    "en": "Wild flower",
+    "t": "Piruqtusajaq",
+    "pron": null,
+    "note": null,
+    "section": "Plants"
+   },
+   {
+    "en": "Berry plant",
+    "t": "Kallaquti",
+    "pron": null,
+    "note": null,
+    "section": "Plants"
+   },
+   {
+    "en": "Grass",
+    "t": "Pitsaq",
+    "pron": null,
+    "note": null,
+    "section": "Plants"
+   },
+   {
+    "en": "Sedge",
+    "t": "Ivik",
+    "pron": null,
+    "note": null,
+    "section": "Plants"
+   },
+   {
+    "en": "Lichen",
+    "t": "Tingaujaq",
+    "pron": null,
+    "note": null,
+    "section": "Plants"
+   },
+   {
+    "en": "Purple saxifrage",
+    "t": "Aupaluktunnguat",
+    "pron": null,
+    "note": null,
+    "section": "Plants"
+   },
+   {
+    "en": "Caribou",
+    "t": "Tuktu",
+    "pron": "tuk-TOO",
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "Walrus",
+    "t": "Aiviq",
+    "pron": null,
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "Polar bear",
+    "t": "Nanuq",
+    "pron": "nan-NOOK",
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "Arctic fox",
+    "t": "Tiriganniak",
+    "pron": null,
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "Wolf",
+    "t": "Amaruq",
+    "pron": null,
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "Muskox",
+    "t": "Omingmak",
+    "pron": null,
+    "note": null,
+    "section": "Animals"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

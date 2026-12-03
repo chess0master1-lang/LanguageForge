@@ -1,0 +1,3115 @@
+{
+ "id": "th",
+ "name": "Thai",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "th",
+ "countries": [
+  {
+   "name": "Thailand",
+   "iso2": "TH",
+   "share": 80,
+   "cldrStatus": "official",
+   "url": "https://en.wikivoyage.org/wiki/Thailand",
+   "rev": 5440486,
+   "respect": [
+    "Thais generally follow Western naming conventions of a given name followed by a family name. However, unlike in most Western countries, Thais never address each other using their last names, and the default form of address in formal situations would be to use a title followed by the first name. The most common title is \"Khun\" (คุณ), which is a generic title used regardless of one's gender or marital status, so as a foreigner, you can just default to \"Khun\" if you are not sure of what you are doing. As such, the current prime minister of Thailand, Prayut Chan-o-cha would be addressed as Khun Prayut in Thai, and \"Mr. Prayut\" in English.",
+    "All Thais also have a nickname (ชื่อเล่น chue len), often completely unconnected to their legal name; for example, Prayut's nickname is Tuu, and he is widely known as Lung Tu (Uncle Tu). Nicknames are near-universally used in social situations between people who know each other, roughly paralleling \"being on a first name basis\" in the Western world.",
+    "Thai people in general are friendly and polite people.",
+    "As is the case throughout Asia, Thais are indirect communicators and they are tempered by the need to \"save face\" — much like their neighbours — and will normally avoid saying anything construed as judgemental or critical to people. Among close friends, however, communication is more direct.",
+    "One common misconception about Thai people is that \"they are easy to win over\". Just because a Thai person is cheerful in a conversation or appears to agree with whatever you're saying does not mean they agree with or understand whatever you say. They're most likely doing it to save face. Sometimes you must read behind the lines and ascertain how someone is feeling.",
+    "Although Thai people may not say so, transparency and openness are valued and appreciated by them.",
+    "Thai people often take words at face value. It's important to be clear, and upfront about what you intend to say, as euphemisms and idiomatic language may be misunderstood or taken out of context. Even saying something as simple as \"the world is your oyster\" may be interpreted literally rather than figuratively.",
+    "There is a prevalent misunderstanding that Thai people are hesitant to interact with foreigners. This could be attributed to the language barrier; Thai people in general are quite conscious about their English skills and fear that their English proficiency might be evaluated by others. You can quickly bridge the gap by demonstrating some understanding of Thai and Thai customs.",
+    "Friendships between Thais and non-Thais are not that common. If you end up befriending a Thai person, chances are, you may be the first foreign friend or acquaintance they have ever had.",
+    "As a foreigner, it is common to be asked questions like \"why do you work here\", \"do you have any plans to go back to your home country\", \"how long have you lived in Thailand\", and variations thereof.",
+    "Approaching strangers or making contact with strangers is uncommon unless there's an emergency (car accident, asking for directions, etc.).",
+    "Do not be surprised or upset if nobody appears to show interest in you immediately; friendships and relationships are seen as serious affairs in Thailand, and the journey from acquaintance to friend is often a long one.",
+    "Thai people, in general, are connected to their families and it's common for them to spend vacations with their family members.",
+    "Thais have a near-obsessive fascination with the lottery. It's the most popular form of gambling in the country and even foreign nationals are allowed to participate in the lottery. Collecting lottery tickets is a popular hobby among Thai people.",
+    "Thai people have a relaxed view of time. It's completely acceptable and normal to show up 15-30 minutes late to something.",
+    "Thai people tend to believe in a wide range of superstitions. Evil spirits play a huge role in Thai culture.",
+    "Thai people generally are not that interested in global and current affairs. This is attributed to two factors: the poor quality of the public educational system and a lack of focus about current affairs in Thai media. Talking about such subjects may confuse rather than intrigue the Thais.",
+    "Respect for elders is important, and it is customary to use honorifics with people you are unfamiliar with. The most common way of addressing someone you don't know or someone senior to you: use the term Khun followed by the person's first name (applicable to both men and women).",
+    "Show respect to monks. Monks are highly respected in Thai society, and the importance of showing respect to them cannot be overstated. It is customary for Thai men to spend some time living as a monk at least once in their lifetime. If you cross paths with a monk in public, lower your head a little and greet them with the 'wai' gesture. If you are on public transportation, give up your seat for them. You do not have to be a practising Buddhist to acknowledge a monk; just be polite.",
+    "Ask questions about someone's vocation and education. Thai people do this to ascertain how they should address and interact with you.",
+    "Attempt to learn the local language. Thai people know that Thai is difficult to learn, and they will very much appreciate your efforts to speak it, even if your knowledge of the language is rudimentary. Demonstrating that you can read and write Thai will very easily wow and win over many people.",
+    "Try to experience the local cuisine and learn more about Thai culture. Thai people appreciate the few foreigners attempting to learn more about their culture and way of life. Doing this will allow you to strike up friendships with Thais.",
+    "Share food and snacks with people you're close to. In an office setting, this is common and expected.",
+    "When meeting people, exchange gifts. This is common and expected.",
+    "Do not say or do anything that can be misconstrued as irreverence or disrespect towards the Royal Family. For example, this includes stepping on a coin with a portrait of a Thai king, even if you are doing this to stop the coin from rolling away. See the caution regarding the Lese Majeste laws in the Politics section above.",
+    "Frankness is not appreciated. Thai people are remarkably sensitive to strongly worded comments, and making someone lose face or feel unappreciated is a quick ticket to making yourself an enemy.",
+    "Thailand has strict libel laws, and you can find yourself in legal hot water for making strongly worded comments about someone or something online. Defamation is punishable by up to 2 years of imprisonment and a fine of 200,000 baht.",
+    "Do not raise your voice, lose your cool, or use swear words in a conversation. Thai people consider these coarse manners.",
+    "Privacy is highly valued in Thailand. Do not inquire about someone's salary, family, or standard of living unless you know them well. Do not expect an invitation to someone's home unless they know you well.",
+    "Do not exhibit the crossed-fingers gesture; exhibiting this gesture means that someone is lying to you. Clarifications may help prevent misunderstandings.",
+    "Do not be loud in public; Thai people consider this extremely rude manners.",
+    "Do not rest your feet on a table; this is impolite.",
+    "Do not touch someone's head; the head is considered sacred in Thailand.",
+    "Do not show disrespect to monks. They are accorded a great deal of respect in Thai society.",
+    "If you are a woman, do not touch a monk. It is strictly forbidden for a monk to touch a woman, even by accident.",
+    "If you are a woman, do not pass anything directly to a monk. Put down what you want to give to a monk, and allow him to pick it up, or hand it to a man so he can pass it to the monk for you.",
+    "Do not sit or stand higher than a monk. Sit below them (if they are on a raised platform) or kneel before them.",
+    "If you are seated when a monk or nun enters a room, stand up to show respect.",
+    "Do not cross your legs in front of a monk. Kneel instead.",
+    "Do not take pictures of a monk or a nun unless they've given you permission.",
+    "The traditional greeting known as the wai, where you press your hands together as is in prayer and bow slightly, is derived from the Hindu cultural influence from India, and still widely practised. Among Thais, there are strict rules of hierarchy that dictate how and when the wai should be given. In brief, subordinates salute superiors first. You should not wai service people or street vendors. The higher your hands go, the more respectful you are. You will also often see Thais doing a wai as they walk past temples and spirit houses.",
+    "As a foreign visitor, you are not really expected to know how to wai properly, nor to reciprocate when wai'd to; while you're unlikely to cause offense if you do, you may well look slightly strange. If somebody makes a wai to you, a slight bow alone is more than sufficient for ordinary occasions, and for business, most Thais will shake hands with foreigners instead of waiing anyway.",
+    "Personal appearance is very important in Thailand as a measure of respect to other people. You will find that dressing appropriately means that you are shown more respect in return. This translates in many ways, even sometimes lowering initial offering prices at markets. While some allowance is made for the differing customs of foreigners, Thais respond more positively to well-dressed Westerners.",
+    "While the most touristy parts of Bangkok, Pattaya and Phuket are exceptions, traditionally, Thais are modest and conservative dressers. At a minimum your clothes should be neat, clean, and free from holes or tears. Except at the beach or at sacred sites, normal western dress is acceptable for both men and women, except that you should avoid clothing showing much skin. Long pants are preferable to shorts, and you should always cover your shoulders. If you are a woman, you should not expose your cleavage. Outside of the major temples and royal palaces, men wearing shorts is generally acceptable.",
+    "It is absolutely unacceptable to walk around topless in public. Foreign men have been arrested for walking around topless, so cover yourself up! Your abs or dad bod might not be the key to winning over the hearts of the ladies on the street.",
+    "Taking off your shoes at temples and private homes is mandatory etiquette, and this may even be requested at some shops. Wear shoes that slip on and off easily. Flip-flops, hiking sandals, and clog-type shoes are usually a good pragmatic choice for traveling in Thailand; only in the most top-end establishments are shoes required.",
+    "It is best to play it safe with wats and other sacred sites in Thailand: your dress should be unambiguously modest and cover your entire torso and most of your limbs. For men, ankle-length pants are mandatory; on top, t-shirts are acceptable, though a button-front or polo shirt would be best. Many recommend that women wear only full length dresses and skirts; you should make sure that your clothing covers at least your shoulders and your knees; some places may require that you wear ankle-length pants or skirts and long-sleeved tops. Shorts and sleeveless shirts are highly inappropriate at sacred sites, as are short skirts. The rules are even more strict for foreign visitors, so even if you see a local in shorts, it's not OK for everyone.",
+    "Topless sunbathing is common by Western women at many tourist beaches. At beaches which have primarily Thai visitors, however, this is not advised.",
+    "You're unlikely to cause offence by having a discussion about religion; for the most part, Thai people love to talk about it! It's also okay to discuss your religious convictions with someone, so long as you don't make the discussion competitive.",
+    "Proselytising, or anything hinting at it, is neither welcomed nor appreciated in Thailand. Similarly, try not to be overly enthusiastic about your religion, as it can make people feel uncomfortable and uneasy. At best, Thai people will either smile at you or laugh it off.",
+    "Although the laws are nowhere near as strict as they are in neighbouring Myanmar, try not to show any form of disrespect to Buddhism. For example, do not wear a T-shirt with Buddha or Buddhist imagery on it, and do not get a Buddha tattoo (if you already have one, cover it up as best you can). Furthermore, it is illegal to take a Buddha statue out of the country without a licence from the Fine Arts Department (a government agency).",
+    "Monks are an integral part of Buddhism in Thailand, and Thai men are generally expected to spend a certain amount of time living as a monk at least once in their lifetime.",
+    "Buddhist monks are meant to avoid sexual temptations, and in particular they do not touch women or take things from women's hands. Women should make every effort to make way for monks on the street and give them room, so they do not accidentally make contact with you and then have to undergo a lengthy purification ritual. Women should avoid offering anything to a monk with their hands. Objects or donations (which should not be cash) should be placed in front of a monk so he can pick it up, or place it on a special cloth he carries with him. Monks will sometimes be aided by a layman who will accept things from women merit-makers on their behalf.",
+    "Theravada Buddhist monks are also supposed to avoid material temptations and as such, are not allowed to touch money, so offering money to a monk is considered to be a sign of disrespect in most Theravada Buddhist cultures. Therefore, should you wish to donate to a monk, you should only offer food, and put your monetary donation in the appropriate donation box at the temple. Those monks that accept money are fakes.",
+    "As in neighbouring countries, the swastika is widely used in Thailand as a Buddhist religious symbol. It pre-dates Nazism by 2,500 years and has no antisemitic connotations.",
+    "When entering temple buildings, always take off your shoes before you do so, as entering a temple with footwear is considered to be a major faux pas. As doorway thresholds are considered a sanctuary for spirits, it's important not to step on a raised threshold, but rather to step over it.",
+    "When sitting on the floor in a temple, make sure you kneel or cross your legs under you \"mermaid-style\" so your feet do not point at any person or statue. Do not pose alongside a Buddha statue for a photo and certainly don't clamber on them. (It's OK to take photos of a statue, but everyone should be facing the statue.)",
+    "A sizeable Muslim minority (about 5%) is also present, mainly concentrated in the southern provinces, but also with a significant community in Bangkok. Most Thai Muslims are ethnic Malays, though there are also substantial numbers of Muslims who are ethnically Thai, or descended from Indonesian, Cambodian Cham or South Asian immigrants.",
+    "Elephants may be a large part of Thailand's tourist business, but many people are unaware of the mistreatment they are subjected to. They're usually forced to work long hours, endure all kinds of psychological, verbal, and physical abuse, and denied food and water.",
+    "Once a depressingly common sight, you may run into elephant beggars. During night hours, mahouts (trainers) with lumbering elephants approach tourists to feed the creatures bananas or take a photo with them for a fee. The elephants are brought to the city to beg in this way because they are out of work and are mistreated and visibly distressed under the conditions of the city.",
+    "If you intend to go on an elephant ride, purchase an elephant painting, or \"use\" elephants for other activities, you may want to take their mistreatment into account. There are a few ethical animal tourism operators in Thailand such as Elephant Nature Park in Chiang Mai or the Wildlife Rescue Centre and Elephant Refuge near Bangkok.",
+    "Drugged animals such as lizards and birds are sometimes used by touts as photo subjects. These touts are often seen plying the main tourist beaches of Thailand. The tout will take a photo with you and the doped up animal and then demand payment.",
+    "Rare and endangered species are often sold at markets as pets, and many other animal products are sold as luxury items. Do not buy rare pets, leather, ivory, talons, dried sea creatures (such as starfish), fur, feathers, teeth, wool, and other products since they are most likely the result of illegal poaching. Buying them contributes to animal endangerment and abuse.",
+    "When answering the phone, it is common for Thais to say khrab (male) or kha (female). These two words mean \"yes\". Thai people proficient in English will normally say \"yes\" when picking up the phone. This should not be construed as rude manners.",
+    "When answering the phone, some Thai people might say waa, which literally means \"what is it\" or \"tell me\". Again, this may be seen as rude manners in other parts of the world, but Thai people do not intend to be rude; this is simply a matter of culture.",
+    "The head is considered the most exalted part of the body, feet the lowliest. Never touch or pat a Thai on the head, including children. If you accidentally touch or bump someone's head, apologize immediately or you'll be perceived as very rude. Similarly, do not touch people with your feet, or even point with them. If someone is sitting with outstretched feet, avoid stepping over them, as this is very rude and could even spark a confrontation. Squeeze around them or ask them to move. Even if the person is sleeping, it is best to go around, as others are likely to notice.",
+    "Thais are conservative compared to Westerners. Public displays of affection are rarely seen, even handholding by married couples, and are generally considered to be distasteful, though due to the dependence of the Thai economy on tourism, Thais grudgingly tolerate such displays by foreigners. Don't make out in public. You'll embarrass yourself and inflame Thai sensibilities.",
+    "It is considered impolite and disrespectful to visibly sniff food before eating it, particularly when eating in someone's home (this is true even if the sniffing is done in appreciation).",
+    "Do not audibly blow your nose in public, especially not at the dinner table, but it is perfectly acceptable to pick your nose at any time or place.",
+    "In Thailand, expression of negative emotion such as anger or sadness is almost never overt, and it is possible to enjoy a vacation in Thailand without ever seeming to see an argument or an unhappy person. Thai people smile often compared to Western people. A smile does not necessarily express happiness. When Thai people smile in a conversation they give the signal that they are civilized and intend to behave with civility, even or especially in a case of conflict. Do not interpret a smile as a sign of weakness. \"Saving face\" is a very important aspect of Thai culture and they will try to avoid embarrassment and confrontation.",
+    "In public places (such as large markets) the national anthem is played over loudspeakers at 08:00 and 18:00. When this is played, everyone will stop what they are doing and stand still for the duration. You should do the same. The royal anthem (not national anthem) is played in cinemas before the film, and everyone must stand. It lasts about a minute, then everyone will continue where they left off. In MRT and SkyTrain stations in Bangkok, the escalators will also lurch to a halt to prevent a large human pile-up.",
+    "When giving and receiving business cards, always use your right hand with the palm facing up, and your left hand supporting your right elbow. As the left hand is traditionally reserved for dirty things, handling business cards with the left hand is considered to be very rude.",
+    "As a reaction against smokers littering beaches with cigarette butts, there is a complete smoking ban in effect since 1 February 2018 on 24 popular beaches around the country. If caught smoking at one of these beaches, you might be fined up to 100,000 baht and/or be sentenced to up to one year in jail."
+   ],
+   "talk": [
+    "The official language of Thailand is Thai (ภาษาไทย phaasǎa Thai). It is a tonal language, so it can be difficult for native English speakers to learn quickly, but everyone will appreciate any attempt you make. Thai is a language with many dialects, though the Bangkok dialect, also known as Central Thai, is used as the standard and is taught in all schools. Language schools can be found in all larger Thai cities, including Bangkok and Phuket.",
+    "In the Muslim-dominated south, dialects of Malay that are largely incomprehensible to speakers of standard Malay/Indonesian but essentially the same as Kelantanese are spoken. Unlike in Malaysia, Brunei and Indonesia, the Roman alphabet is not used to write Malay in Thailand, and Thai-Malays use the Arabic-based Jawi script exclusively.",
+    "Various dialects of Chinese are spoken by the ethnic Chinese community, with Teochew being the dominant dialect in Bangkok's Chinatown. Down south in Hat Yai, Hokkien is also widely understood due to the large number of tourists from Penang. Some people in villages near the Burmese border in the North are descended from Kuomintang refugees from Yunnan and hence, speak the Yunnan dialect of Mandarin. The eastern Isaan dialects are closely related to Lao and there are dozens of small language groups in the tribal areas of the north, some so remote that Thai speakers are few and far between.",
+    "Public signage is generally bilingual, written in both Thai and English. There is also some prevalence of Japanese and Chinese signs. Where there is English, it will usually be fairly phonetic - for example \"Sawatdee\" (meaning hello) is pronounced just as it reads: sa-wat-dee. There is no universal agreement on how to transcribe Thai letters into English (RTGS however, is a kind of semi-official system), so Khao San Road for example is also commonly spelled Kao Sarn, Kao Sahn, Khao San, Koh Saan, Khaosan, and many other variations. And ถนน can be transcribed as Thanon before the name, or translated as Road or Street after the name. Maps with names in both Thai and English make it easier for locals to try to help you.",
+    "Although English is taught in Thai schools, proficiency is generally poor. Some may even deny that they know it; Thais are generally self-conscious about their language skills. Try to be patient, understanding, and encouraging. That said, most well-educated upper and middle class Thais speak at least a basic conversational level of English.",
+    "Most \"front desk\" people in the travel industry speak at least enough English to communicate, and many are relatively fluent; some also speak one or more other languages popular with their clientèle, such as Chinese, Japanese, German, etc."
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Thai phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Thai_phrasebook",
+  "rev": 5091744,
+  "pronunciation": [
+   "Thai is a tonal language of five tones: Mid, Low, Falling, High, and Rising. Meanings may change critically based on tone, yet Thais are fairly used to hearing foreigners mangle their language and can often work out the correct tone based on context. Try not to inflect your sentences; particularly, any questions should be pronounced as flat statements, without the rising intonation (\"...yes?\") typical of English questions.",
+   "The Thai written language is essentially alphabetic, but notoriously difficult to read due to a profusion of 44 consonants (many redundant), complicated tone and vowel signage around consonants, and a complete lack of spaces between words. It is an Indic script related to the Burmese, Lao and Khmer scripts, as well as to those of most Indian languages. Like other Indic scripts, the Thai script is an abugida, meaning that each letter represents a consonant, and vowels are indicated by modifications to the consonant letter (e.g. with a diacritic mark) or lack thereof.",
+   "Thai has a complicated set of vowels and diphthongs that distinguishes between vowel length (short and long) and vowel position (front and back). In Thai script, vowel signs are always written around consonants and the letter ก (k) is used here to demonstrate. This list follows the Royal Thai General System of Transcription (except that some long vowels are doubled).",
+   "ka กะ: like 'a' in \"car\" (short vowel)",
+   "kaa กา: like 'a' in \"father\" (longer than \"a\")",
+   "kae แก: like 'a' in \"man\" (short vowel: \"แกะ\")",
+   "ke เก: like 'e' in \"bed\" (short vowel: \"เกะ\")",
+   "ki กิ: like 'y' in \"greedy\"",
+   "kii กี: like 'ee' in \"see\" (longer than \"i\")",
+   "ko กอ: like 'o' in \"torn\" (short vowel: \"เกาะ\")",
+   "ko โก: like 'oa' in \"moan\" (short vowel: \"โกะ\")",
+   "koe เกอ: like 'i' in \"sir\" (short vowel: \"เกอะ\")",
+   "ku กุ: like 'oo' in \"hoop\"",
+   "kuu กู: like 'ue' in \"blue\" (longer than \"u\")",
+   "kue กือ: frontal version of \"u\" (akin to German \"ü\", French \"du\", not found in English) (short vowel: \"กึ\")",
+   "kam กำ: like 'um' in \"dummy\"",
+   "kai ใก/ไก: like 'i' in \"kind\"",
+   "kia เกีย: like 'eer' in \"beer\" (but don't pronounce \"r\")",
+   "kua กัว: similar to 'ou' in \"tour\" (but don't pronounce \"r\")",
+   "kuea เกือ: like \"ue\" followed by a short \"a\"",
+   "kao เกา: like 'ow' in \"cow\"",
+   "Thai distinguishes between aspirated (\"with a puff of air\") and unaspirated (\"without a puff of air\") consonants. Unaspirated consonants exist in English too, but never alone: compare the sound of 'p' in \"pot\" (aspirated) and \"spot\" (unaspirated). Many English speakers find it helpful to pronounce an imperceptible little \"m\" in front to 'stop' the puff.",
+   "In Thai romanized with the Royal Thai General System (used on Wikivoyage), the distinction is usually represented by writing aspirated consonants with \"h\" and unaspirated ones without it. In particular, \"ph\" represents a hard aspirated 'p' and not a soft 'f', and Phuket is thus pronounced \"Poo-ket\". Likewise, \"th\" is a hard aspirated 't' and hence Thailand is pronounced \"Tie-land\".",
+   "Other systems of romanization may use 'bp', 'dt' and 'g' for the unaspirated sounds, and 'p', 't', and 'k' for the aspirated sounds. This is not used in this guide.",
+   "b บ: like 'b' in \"bed\"",
+   "bp: not used here, but in other romanizations may represent unaspirated 'p'",
+   "ch ฉ ช ฌ: similar to 'ch' in \"chop\", but without your tongue touching your palate",
+   "d ฎ ด: like 'd' in \"dog\"",
+   "dt: not used here, but in other romanizations may represent unaspirated 't'",
+   "f ฝ ฟ: like 'f' in \"fun\"",
+   "g: not used here, but in other romanizations may represent unaspirated 'k'",
+   "h ห ฮ: like 'h' in \"help\"",
+   "j จ: similar to 'j' or 'dg' in \"judge\", but unvoiced",
+   "k ก: like 'k' in \"skate\" (unaspirated)",
+   "kh ข ฃ ค ฅ ฆ: like 'c' in \"Kate\" (aspirated)",
+   "l ล ฦ ฬ: like 'l' in \"love\"",
+   "m ม: like 'm' in \"mother\"",
+   "n ณ น: like 'n' in \"nice\"",
+   "ng ง: like 'ng' in \"sing\", but can also be used at the beginning of words",
+   "p ป: like 'p' in \"spit\" (unaspirated)",
+   "ph ผ พ ภ: like 'p' in \"pit\" (aspirated)",
+   "r ร ฤ: trilled, similar to Spanish and Italian 'r'",
+   "s ซ ศ ษ ส: like 'ss' in \"hiss\",",
+   "t ฏ ต: like 't' in \"stop\" (unaspirated)",
+   "th ฐ ฑ ฒ ถ ท ธ: like 't' in \"top\" (aspirated)",
+   "v: not used here, but in other romanizations may represent 'w'",
+   "w ว: like 'w' in \"weight\"",
+   "y ญ ย: like 'y' in \"yes\""
+  ],
+  "register": [],
+  "phrases": [
+   {
+    "en": "Hello.",
+    "t": "สวัสดี",
+    "pron": "sa-wat-dii",
+    "note": "informal",
+    "section": "Greeting and leave-taking"
+   },
+   {
+    "en": "Hello.",
+    "t": "สวัสดีครับ",
+    "pron": "sa-wat-dii, khráp",
+    "note": "polite, speaker is male",
+    "section": "Greeting and leave-taking"
+   },
+   {
+    "en": "Hello.",
+    "t": "สวัสดีค่ะ",
+    "pron": "sa-wat-dii, khâ",
+    "note": "polite, speaker is female",
+    "section": "Greeting and leave-taking"
+   },
+   {
+    "en": "Hello.",
+    "t": "ฮัลโหล[ครับ/ค่ะ",
+    "pron": "haloh, khráp/khâ",
+    "note": "answering the phone",
+    "section": "Greeting and leave-taking"
+   },
+   {
+    "en": "How are you?",
+    "t": "สบายดีหรือ",
+    "pron": "sabaai-dii rue?",
+    "note": null,
+    "section": "Greeting and leave-taking"
+   },
+   {
+    "en": "Fine.",
+    "t": "สบายดี",
+    "pron": "sabaai-dii",
+    "note": null,
+    "section": "Greeting and leave-taking"
+   },
+   {
+    "en": "Fine, and you?",
+    "t": "สบายดี แล้วคุณล่ะ[ครับ/ค่ะ",
+    "pron": "sabaai-dii láe khun lá, khráp/khâ",
+    "note": null,
+    "section": "Greeting and leave-taking"
+   },
+   {
+    "en": "Goodbye.",
+    "t": "ลาก่อน",
+    "pron": "laa kon",
+    "note": null,
+    "section": "Greeting and leave-taking"
+   },
+   {
+    "en": "Goodbye (informal).",
+    "t": "สวัสดี[ครับ/ค่ะ",
+    "pron": "sa-wat-dii [khráp/khâ]",
+    "note": null,
+    "section": "Greeting and leave-taking"
+   },
+   {
+    "en": "Happy New Year",
+    "t": "(1 Jan): สวัสดีปีใหม่",
+    "pron": "sa-wat-dii pii mai",
+    "note": null,
+    "section": "Greeting and leave-taking"
+   },
+   {
+    "en": "Happy New Year",
+    "t": "(1 Jan) สุขสันต์วันปีใหม่",
+    "pron": "suk san wan pii mai",
+    "note": null,
+    "section": "Greeting and leave-taking"
+   },
+   {
+    "en": "Happy Valentine's Day",
+    "t": "สุขสันต์วันแห่งความรัก",
+    "pron": "suk san wan haeng khwam rak",
+    "note": null,
+    "section": "Greeting and leave-taking"
+   },
+   {
+    "en": "Happy Songkran Day",
+    "t": "สุขสันต์วันสงกรานต์",
+    "pron": "suk san wan songkran",
+    "note": null,
+    "section": "Greeting and leave-taking"
+   },
+   {
+    "en": "Open",
+    "t": "เปิด",
+    "pron": "pèrt",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Closed",
+    "t": "ปิด",
+    "pron": "pìt",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Entrance",
+    "t": "ทางเข้า",
+    "pron": "taang-kâo",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Exit",
+    "t": "ทางออก",
+    "pron": "taang-òk",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Push",
+    "t": "ผลัก",
+    "pron": "phlàk",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Pull",
+    "t": "ดึง",
+    "pron": "deung",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Toilet",
+    "t": "ห้องน้ำ",
+    "pron": "hông náam",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Men",
+    "t": "ผู้ชาย",
+    "pron": "pôo chaai",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Women",
+    "t": "ผู้หญิง",
+    "pron": "pôo yĭng",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Forbidden",
+    "t": "ห้าม",
+    "pron": "hâam",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "คุณชื่ออะไร",
+    "pron": "khun chue arai?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "My name is ______.",
+    "t": "ผม/ดิฉันชื่อ",
+    "pron": "phŏm/dì-chăn cheu _____",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Nice to meet you.",
+    "t": "ยินดีที่ได้รู้จัก",
+    "pron": "yin-dii thii dai ruu-jak",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please.",
+    "t": "กรุณา",
+    "pron": "karunaa",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you [very much].",
+    "t": "ขอบคุณ[มาก]",
+    "pron": "khop khun [mâak]",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "You're welcome.",
+    "t": "ไม่เป็นไร",
+    "pron": "mai pen rai",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes.",
+    "t": "ใช่",
+    "pron": "chai",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No.",
+    "t": "ไม่ใช่",
+    "pron": "mai chai",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "ขอโทษ",
+    "pron": "kho thot",
+    "note": "begging pardon",
+    "section": "Basics"
+   },
+   {
+    "en": "I'm sorry.",
+    "t": "ขอโทษ",
+    "pron": "kho thot",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I can't speak Thai [well].",
+    "t": "พูดภาษาไทยไม่ได้[ดี]",
+    "pron": "phuut phaasaa thai mai dai [dii]",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak English?",
+    "t": "พูดภาษาอังกฤษได้ไหม",
+    "pron": "phuut phaasaa ang-krit dai mai?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please speak more slowly.",
+    "t": "พูดช้าๆ หน่อย",
+    "pron": "phûut cháa cháa nòi",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "How do you say this in Thai?",
+    "t": "พูดเป็นภาษาไทยอย่างไร",
+    "pron": "phûut pen phaa-săa thai yàang-rai",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please repeat it.",
+    "t": "พูดอีกที",
+    "pron": "phûut iik thii",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Help!",
+    "t": "ช่วยด้วย",
+    "pron": "chûai dûai",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Look out!",
+    "t": "ระวัง",
+    "pron": "rá-wang",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Be careful!",
+    "t": "ระวังหน่อยนะ",
+    "pron": "rá-wang nòi ná",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Fire!",
+    "t": "ไฟไหม้",
+    "pron": "fai mâi",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand.",
+    "t": "ไม่เข้าใจ",
+    "pron": "mai khao jai",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I understand.",
+    "t": "เข้าใจ",
+    "pron": "kâo jai",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where is the toilet?",
+    "t": "ห้องน้ำ อยู่ ที่ ไหน",
+    "pron": "hông nám yùu thîi năi",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "How?",
+    "t": "อย่าง ไร",
+    "pron": "yangrai",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where?",
+    "t": "ที่ไหน",
+    "pron": "thii näi'",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What?",
+    "t": "อะไร",
+    "pron": "à'rai'",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "When?",
+    "t": "เมื่อไหร่",
+    "pron": "muea-rai'",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Who?",
+    "t": "ใคร",
+    "pron": "khrai",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Why?",
+    "t": "ทำไม",
+    "pron": "thammai'",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "How much, how many?",
+    "t": "เท่าไหร่, กี่ or",
+    "pron": "thâo'rai' / kii",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What’s the matter?",
+    "t": "เป็นอะไรไป",
+    "pron": "pen a-rai pai",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Are you all right?",
+    "t": "คุณไม่เป็นไรนะ",
+    "pron": "khun mâi pen-rai ná",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Is it far?",
+    "t": "ไกลไหม",
+    "pron": "klai mǎi",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What do you think?",
+    "t": "คุณคิดอย่างไร",
+    "pron": "khun kít yàang-rai",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Are you sure?",
+    "t": "คุณแน่ใจไหม",
+    "pron": "khun nâe-jai măi",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Is it possible?",
+    "t": "เป็นไปได้ไหม",
+    "pron": "pen pai dâi măi",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Is it good?",
+    "t": "ดีไหม",
+    "pron": "dii măi",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is this?",
+    "t": "นี่อะไร",
+    "pron": "nii a-rai",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Really?",
+    "t": "จริงๆ หรือ",
+    "pron": "jing jing rue",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "It’s fine.",
+    "t": "ดีแล้ว",
+    "pron": "dii láew",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "O.K./All right.",
+    "t": "ตกลง",
+    "pron": "tòk long",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "That’s all right.",
+    "t": "ไม่เป็นไร",
+    "pron": "mâi pen-rai",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I don’t know.",
+    "t": "ไม่ทราบ / ไม่รู้ (mâi sâap (formal)/mâi róo)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I agree; I think so.",
+    "t": "เห็นด้วย",
+    "pron": "hĕn dûai",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "It's dangerous.",
+    "t": "มันอันตราย",
+    "pron": "man antaraai",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Beautiful.",
+    "t": "สวย",
+    "pron": "sŭai",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Delicious.",
+    "t": "อร่อย",
+    "pron": "a-ròi",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Wonderful.",
+    "t": "ดี,วิเศษ",
+    "pron": "dii, wí-sèt",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Interesting.",
+    "t": "น่าสนใจ",
+    "pron": "nâa sŏn-jai",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hot.",
+    "t": "ร้อน",
+    "pron": "rón",
+    "note": "temperature",
+    "section": "Basics"
+   },
+   {
+    "en": "Hungry.",
+    "t": "หิว",
+    "pron": "hĭw",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thirsty.",
+    "t": "หิวน้ำ",
+    "pron": "hĭw nám",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Tired.",
+    "t": "เหนื่อย",
+    "pron": "nùeai",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Happy.",
+    "t": "มีความสุข",
+    "pron": "mii khwaam sùk",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Sad.",
+    "t": "เศร้า",
+    "pron": "sâo",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Angry.",
+    "t": "โมโห",
+    "pron": "mo-hŏ",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Leave me alone.",
+    "t": "อย่ายุ่งกับ ผม/ฉัน",
+    "pron": "yàa yung kap phŏm (for men)/chan (for women)",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Kiss off!",
+    "t": "ไปห่างๆ",
+    "pron": "pai-​hàang-​hàang",
+    "note": "go away",
+    "section": "Problems"
+   },
+   {
+    "en": "Don't touch me!",
+    "t": "อย่าจับ ผม/ฉัน!",
+    "pron": "yàa jàp phŏm (men)/chan (for women)",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'll call the police.",
+    "t": "ผม/ฉัน จะแจ้งตำรวจ",
+    "pron": "phom/chan ja jaang taamruat",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Police!",
+    "t": "ตำรวจ!",
+    "pron": "taamruat",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Stop! Thief!",
+    "t": "หยุด! โจร/ขโมย!",
+    "pron": "yut jon/khamoy",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need your help.",
+    "t": "ผม/ฉัน ต้องการความช่วยเหลือ",
+    "pron": "phom/chan tongkaan khwaam chuai luea",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "It's an emergency.",
+    "t": "เรื่องฉุกเฉิน",
+    "pron": "rueang chuk chern",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "It's urgent.",
+    "t": "เรื่องด่วน",
+    "pron": "rueang duan",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm lost.",
+    "t": "ผม/ฉัน หลงทาง",
+    "pron": "phom/chan long thaang",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my bag.",
+    "t": "กระเป๋าของ ผม/ฉัน หาย",
+    "pron": "krapao khong phom/chan haai",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my wallet.",
+    "t": "กระเป๋าสตางค์ของ ผม/ฉัน หาย",
+    "pron": "krapao taang khong phom/chan haai",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm sick.",
+    "t": "ผม/ฉัน ไม่สบาย ผม/ฉัน ป่วย",
+    "pron": "phom/chan mai sabaai / phom/chan puai",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I've been injured.",
+    "t": "ผม/ฉัน บาดเจ็บ",
+    "pron": "phom/chan baat jep",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need a doctor.",
+    "t": "ผม/ฉัน ต้องการหมอ",
+    "pron": "phom/chan tongkaan mö",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Can I use your phone?",
+    "t": "ผม/ฉัน ขอใช้โทรศัพท์ได้ไหม",
+    "pron": "phom/chan kho chai thorasap dai mai",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "0",
+    "t": "๐ ศูนย์",
+    "pron": "suun",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1",
+    "t": "๑ หนึ่ง on its own, เอ็ด in compounds",
+    "pron": "nueng / et",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2",
+    "t": "๒ สอง",
+    "pron": "song",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "3",
+    "t": "๓ สาม",
+    "pron": "saam",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "4",
+    "t": "๔ สี่",
+    "pron": "sii",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "5",
+    "t": "๕ ห้า",
+    "pron": "haa",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "6",
+    "t": "๖ หก",
+    "pron": "hok",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "7",
+    "t": "๗ เจ็ด",
+    "pron": "jet",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "8",
+    "t": "๘ แปด",
+    "pron": "paet",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "9",
+    "t": "๙ เก้า",
+    "pron": "kao",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10",
+    "t": "๑๐ สิบ",
+    "pron": "sip",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "11",
+    "t": "๑๑ สิบเอ็ด",
+    "pron": "sip-et",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "12",
+    "t": "๑๒ สิบสอง",
+    "pron": "sip-song",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "13",
+    "t": "๑๓ สิบสาม",
+    "pron": "sip-saam",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "14",
+    "t": "๑๔ สิบสี่",
+    "pron": "sip-sii",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "15",
+    "t": "๑๕ สิบห้า",
+    "pron": "sip-haa",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "16",
+    "t": "๑๖ สิบหก",
+    "pron": "sip-hok",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "17",
+    "t": "๑๗ สิบเจ็ด",
+    "pron": "sip-jet",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "18",
+    "t": "๑๘ สิบแปด",
+    "pron": "sip-paet",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "19",
+    "t": "๑๙ สิบเก้า",
+    "pron": "sip-kao",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "20",
+    "t": "๒๐ ยี่สิบ",
+    "pron": "yii-sip",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "21",
+    "t": "๒๑ ยี่สิบเอ็ด",
+    "pron": "yii-sip-et",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "22",
+    "t": "๒๒ ยี่สิบสอง",
+    "pron": "yii-sip-song",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "23",
+    "t": "๒๓ ยี่สิบสาม",
+    "pron": "yii-sip-saam",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "30",
+    "t": "๓๐ สามสิบ",
+    "pron": "saam-sip",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "40",
+    "t": "๔๐ สี่สิบ",
+    "pron": "sii-sip",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "50",
+    "t": "๕๐ ห้าสิบ",
+    "pron": "haa-sip",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "60",
+    "t": "๖๐ หกสิบ",
+    "pron": "hok-sip",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "70",
+    "t": "๗๐ เจ็ดสิบ",
+    "pron": "jet-sip",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "80",
+    "t": "๘๐ แปดสิบ",
+    "pron": "paet-sip",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "90",
+    "t": "๙๐ เก้าสิบ",
+    "pron": "kao-sip",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100",
+    "t": "๑๐๐ หนึ่งร้อย",
+    "pron": "nueng roi",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "200",
+    "t": "๒๐๐ สองร้อย",
+    "pron": "song roi",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "300",
+    "t": "๓๐๐ สามร้อย",
+    "pron": "saam roi",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1000",
+    "t": "๑๐๐๐ หนึ่งพัน",
+    "pron": "nueng phan",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2000",
+    "t": "๒๐๐๐ สองพัน",
+    "pron": "song phan",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10 000",
+    "t": "๑๐๐๐๐ หนึ่งหมื่น",
+    "pron": "nueng muen",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100 000",
+    "t": "๑๐๐๐๐๐ หนึ่งแสน",
+    "pron": "nueng saen",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1 000 000",
+    "t": "๑๐๐๐๐๐๐ หนึ่งล้าน",
+    "pron": "neung laan",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1 000 000 000",
+    "t": "๑๐๐๐๐๐๐๐๐๐ พันล้าน",
+    "pron": "phan laan",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1 000 000 000 000",
+    "t": "๑๐๐๐๐๐๐๐๐๐๐๐๐ ล้านล้าน",
+    "pron": "laan laan",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "number _____",
+    "t": "เบอร์ _____",
+    "pron": "ber",
+    "note": "train, bus, etc.",
+    "section": "Numbers"
+   },
+   {
+    "en": "half",
+    "t": "ครึ่ง",
+    "pron": "krueng",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "less",
+    "t": "น้อยกว่า",
+    "pron": "noi kwa",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "more",
+    "t": "มากกว่า",
+    "pron": "maak kwa",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "now",
+    "t": "เดี๋ยวนี้",
+    "pron": "dǐo níi",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "later",
+    "t": "หลัง",
+    "pron": "lăng",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "before",
+    "t": "ก่อน",
+    "pron": "kòn",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "morning",
+    "t": "เช้า",
+    "pron": "cháo",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "afternoon",
+    "t": "บ่าย",
+    "pron": "bàai",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "evening",
+    "t": "เย็น",
+    "pron": "yen",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "night",
+    "t": "คืน",
+    "pron": "khuen",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "one o'clock AM",
+    "t": "ตีหนึ่ง",
+    "pron": "tii nueng'",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock AM",
+    "t": "ตีสอง",
+    "pron": "tii sǒng",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "three o'clock AM",
+    "t": "ตีสาม",
+    "pron": "tii säam",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "four o'clock AM",
+    "t": "ตีสี่",
+    "pron": "tii sìi",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "five o'clock AM",
+    "t": "ตีห้า",
+    "pron": "tii hâ",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "six o'clock AM",
+    "t": "หกโมงเช้า",
+    "pron": "hòk mong cháo",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "seven o'clock AM",
+    "t": "เจ็ดโมงเช้า",
+    "pron": "jèt mong cháo",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "eight o'clock AM",
+    "t": "แปดโมงเช้า",
+    "pron": "pàet mong cháo",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "nine o'clock AM",
+    "t": "เก้าโมงเช้า",
+    "pron": "kâo mong cháo",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "ten o'clock AM",
+    "t": "สิบโมงเช้า",
+    "pron": "sìp mong cháo",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "eleven o'clock AM",
+    "t": "สิบเอ็ดโมงเช้า",
+    "pron": "sìp et mong cháo",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "noon",
+    "t": "เที่ยง or เที่ยงวัน",
+    "pron": "thîang / thîang wan",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "one o'clock PM",
+    "t": "บ่ายโมง",
+    "pron": "bàai mong",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock PM",
+    "t": "บ่ายสองโมง",
+    "pron": "bàai sǒng mong",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "three o'clock PM",
+    "t": "บ่ายสามโมง",
+    "pron": "bàai säam mong",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "four o'clock PM",
+    "t": "สี่โมงเย็น",
+    "pron": "sìi mong yen'",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "five o'clock PM",
+    "t": "ห้าโมงเย็น",
+    "pron": "hâa mong yen'",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "six o'clock PM",
+    "t": "หกโมงเย็น",
+    "pron": "hòk' mong yen'",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "seven o'clock PM",
+    "t": "หนึ่งทุ่ม",
+    "pron": "nueng' thum'",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "eight o'clock PM",
+    "t": "สองทุ่ม",
+    "pron": "sǒng thum'",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "nine o'clock PM",
+    "t": "สามทุ่ม '",
+    "pron": "säam thum",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "ten o'clock PM",
+    "t": "สี่ทุ่ม",
+    "pron": "sìi thum'",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "eleven o'clock PM",
+    "t": "ห้าทุ่ม",
+    "pron": "hâ thum'",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "midnight",
+    "t": "เที่ยงคืน or สองยาม",
+    "pron": "thîang khuen / sǒng yaam",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "_____ second",
+    "t": "_____ วินาที",
+    "pron": "wí na-thii",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ minute",
+    "t": "_____ นาที",
+    "pron": "na-thii",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ hour",
+    "t": "_____ ชั่วโมง",
+    "pron": "chûa mong",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ day",
+    "t": "_____ วัน",
+    "pron": "wan'",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ week",
+    "t": "_____ อาทิตย์ or สัปดาห์",
+    "pron": "aathít' / sap-daa",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ month",
+    "t": "_____ เดือน",
+    "pron": "duean",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ year",
+    "t": "_____ ปี",
+    "pron": "pii",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "today",
+    "t": "วันนี้",
+    "pron": "wanníi",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "yesterday",
+    "t": "เมื่อวานนี้ or เมื่อวาน",
+    "pron": "mûea wan níi / mûea waan",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "tomorrow",
+    "t": "พรุ่งนี้",
+    "pron": "phrûng níi",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "this week",
+    "t": "อาทิตย์นี้",
+    "pron": "aathít níi",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "last week",
+    "t": "อาทิตย์ก่อน",
+    "pron": "aathít kòn",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "next week",
+    "t": "อาทิตย์หน้า",
+    "pron": "aathít nâa",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Sunday",
+    "t": "วันอาทิตย์",
+    "pron": "wan aathit",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Monday",
+    "t": "วันจันทร์",
+    "pron": "wan jan",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Tuesday",
+    "t": "วันอังคาร",
+    "pron": "wan angkaan",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Wednesday",
+    "t": "วันพุธ",
+    "pron": "wan phut",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Thursday",
+    "t": "วันพฤหัสบดี",
+    "pron": "wan pharuehat",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Friday",
+    "t": "วันศุกร์",
+    "pron": "wan suk",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Saturday",
+    "t": "วันเสาร์",
+    "pron": "wan sao",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Weekend",
+    "t": "เสาร์อาทิตย์",
+    "pron": "sao aathít",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Holiday",
+    "t": "วันหยุด",
+    "pron": "wan yoot",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "January",
+    "t": "มกราคม or มกรา",
+    "pron": "makarakhom / makara",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "February",
+    "t": "กุมภาพันธ์ or กุมภา",
+    "pron": "kumphaaphan / kumphaa",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "March",
+    "t": "มีนาคม or มีนา",
+    "pron": "miinakhom / miina",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "April",
+    "t": "เมษายน or เมษา",
+    "pron": "mesayon / mesa",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "May",
+    "t": "พฤษภาคม or พฤษภา",
+    "pron": "pruetsaphakhom / pruetsapha",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "June",
+    "t": "มิถุนายน or มิถุนา",
+    "pron": "mithunayon / mithuna",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "July",
+    "t": "กรกฎาคม or กรกฎา",
+    "pron": "karakadaakhom / karakadaa",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "August",
+    "t": "สิงหาคม or สิงหา",
+    "pron": "singhakhom / singha",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "September",
+    "t": "กันยายน or กันยา",
+    "pron": "kanyaayon / kanyaa",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "October",
+    "t": "ตุลาคม or ตุลา",
+    "pron": "tulaakhom / tulaa",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "November",
+    "t": "พฤศจิกายน or พฤศจิกา",
+    "pron": "pruetsajikaayon / pruetsajikaa",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "December",
+    "t": "ธันวาคม or ธันวา",
+    "pron": "thanwaakhom / thanwaa",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "black",
+    "t": "สีดำ",
+    "pron": "sii dam",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "white",
+    "t": "สีขาว",
+    "pron": "sii khao",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "gray",
+    "t": "สีเทา",
+    "pron": "sii thao",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "red",
+    "t": "สีแดง",
+    "pron": "sii daeng",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "blue",
+    "t": "สีฟ้า/สีน้ำเงิน",
+    "pron": "sii faa (light-)/sii náhm-ngern(dark-",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "yellow",
+    "t": "สีเหลือง",
+    "pron": "sii lueang",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "green",
+    "t": "สีเขียว",
+    "pron": "sii khiao",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "orange",
+    "t": "สีส้ม",
+    "pron": "sii som",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "purple",
+    "t": "สีม่วง",
+    "pron": "sii muang",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "brown",
+    "t": "สีน้ำตาล",
+    "pron": "sii nam taan",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "train",
+    "t": "รถไฟ",
+    "pron": "rót fai",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "bus",
+    "t": "รถเมล์",
+    "pron": "rót-me",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "coach",
+    "t": "รถทัวร์",
+    "pron": "rót-tour",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "skytrain",
+    "t": "รถไฟฟ้า",
+    "pron": "rót fai fáa",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "metro",
+    "t": "รถไฟใต้ดิน",
+    "pron": "rót fai tâi din",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "railway station",
+    "t": "สถานีรถไฟ",
+    "pron": "sà-thăa-nii rót fai",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "bus stop",
+    "t": "ป้ายรถเมล์",
+    "pron": "pâai-rót-me",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "train ticket",
+    "t": "ตั๋วรถไฟ",
+    "pron": "tŭa rót fai",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "bus ticket",
+    "t": "ตั๋วโดยสาร",
+    "pron": "tŭa doi-săan",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "How much is a ticket to _____?",
+    "t": "ค่าตั๋วไป_____ราคาเท่าไร",
+    "pron": "kháa tŭa pai_____ráa-kháa thao-rai",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "One ticket to _____, please.",
+    "t": "ซื้อตั๋วไป_____หน่อย",
+    "pron": "sue tŭa pai_____noi",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where does this train/bus go?",
+    "t": "รถคันนี้ไปไหน?",
+    "pron": "rót khan nii pai nai",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where is the train/bus to _____?",
+    "t": "รถไป_____ขึ้นรถที่ไหน?",
+    "pron": "rót pai_____khûen thîinǎi",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Does this train/bus stop in _____?",
+    "t": "รถคันนี้ไป_____ไหม?",
+    "pron": "rót khan níi pai_____mǎi",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "When does the train/bus for _____ leave?",
+    "t": "รถไป_____จะออกเมื่อไร?",
+    "pron": "rót pai_____jà òk mûearai",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "When will this train/bus arrive in _____?",
+    "t": "รถคันนี้จะไปถึง_____เมื่อไร?",
+    "pron": "rót khan níi jà pai thǔeng_____mûearai",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "How do I get to _____?",
+    "t": "จะไป _____ อย่างไร?",
+    "pron": "jà pai _____ yàng rai",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the train station?",
+    "t": "สถานีรถไฟ",
+    "pron": "sà-thăa-nii rót fai",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the bus station?",
+    "t": "สถานีรถโดยสาร",
+    "pron": "sà-thăa-nii rót doi săan",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the airport?",
+    "t": "สนามบิน",
+    "pron": "sanăam bin",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...downtown?",
+    "t": "...ตัวเมือง",
+    "pron": "tua mueang",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the youth hostel?",
+    "t": "...ที่พักสำหรับเยาวชน",
+    "pron": "tîi pák săm-ràp yao-wá-chon",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the _____ hotel?",
+    "t": "...โรงแรม _____",
+    "pron": "rong-raem",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the American/Canadian/Australian/British consulate?",
+    "t": "... สถานกงสุล อเมริกา/แคนาดา/ออสเตรเลีย/อังกฤษ",
+    "pron": "sà-thăan kong-sun",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "embassy",
+    "t": "สถานทูต",
+    "pron": "sà-thăan thuut",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Where are there a lot of...",
+    "t": "ที่ไหนมี... เยอะ",
+    "pron": "tîi năi mii ... yoe",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...hotels?",
+    "t": "...โรงแรม",
+    "pron": "rong-raem",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...restaurants?",
+    "t": "...ร้านอาหาร",
+    "pron": "rán aa-häan",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...bars?",
+    "t": "...บาร์",
+    "pron": "ba",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...sites to see?",
+    "t": "...สถานที่ท่องเที่ยว",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Can you show me on the map?",
+    "t": "ช่วยชี้แผนที่ได้ไหม ครับ/คะ",
+    "pron": "chûai chíi păan-tîi dâi măi khrap/ká",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "street",
+    "t": "ถนน",
+    "pron": "tha-nǒn",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "alley",
+    "t": "ซอย",
+    "pron": "soi",
+    "note": "or side-street",
+    "section": "Directions"
+   },
+   {
+    "en": "Turn left.",
+    "t": "เลี้ยวซ้าย",
+    "pron": "liaao saai",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn right.",
+    "t": "เลี้ยวขวา",
+    "pron": "liaao khwaa",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "left",
+    "t": "ซ้าย",
+    "pron": "sáai",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "right",
+    "t": "ขวา",
+    "pron": "khwäa",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "straight ahead",
+    "t": "ตรงไป",
+    "pron": "trong pai",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "to/towards the _____",
+    "t": "ยัง _____",
+    "pron": "yang",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "after/past the _____",
+    "t": "หลังจากที่ _____",
+    "pron": "lăng jàak thii",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "before the _____",
+    "t": "ก่อนที่ _____",
+    "pron": "kòn thii",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Watch for the _____.",
+    "t": "หา _____.",
+    "pron": "hă",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "intersection",
+    "t": "สี่แยก",
+    "pron": "sìi yâek",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "north",
+    "t": "ทิศเหนือ",
+    "pron": "thít nǔea",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "south",
+    "t": "ทิศใต้",
+    "pron": "thít tâi",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "east",
+    "t": "ทิศตะวันออก",
+    "pron": "thít tà-wan ok",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "west",
+    "t": "ทิศตะวันตก",
+    "pron": "thít tà-wan tòk",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "uphill",
+    "t": "ขึ้นเนิน",
+    "pron": "khûen noen",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "downhill",
+    "t": "ลงเนิน",
+    "pron": "long noen",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Taxi!",
+    "t": "แท็กซี่!",
+    "pron": "tâek-sîi",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me to _____, please.",
+    "t": "ไป _____ นะครับ/ค่ะ",
+    "pron": "pai _____ na khrap/kâ",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "How much does it cost to get to _____?",
+    "t": "ไป _____ เท่าไหร่",
+    "pron": "pai _____ thâo-rài",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me there, please.",
+    "t": "พาผม/ดิฉันไปที่นั่นหน่อยครับ/ค่ะ",
+    "pron": "phaa phŏm/dì-chăn pai tîi nân nòi khrap/khâ",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Stop here.",
+    "t": "จอด ที่นี่",
+    "pron": "jòt thîi nîi",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Do you have any rooms available?",
+    "t": "คุณมีห้องว่างไหม?",
+    "pron": "khun mii hông wâang mǎi?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "How much is a room for one person/two people?",
+    "t": "ห้องสำหรับ หนึ่งคน/สองคน ราคาเท่าไหร่?",
+    "pron": "hong samrap nueng-khon/song-khon raakaa thao rai?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Does the room come with...",
+    "t": "ในห้องมี...ไหม?",
+    "pron": "nai hông mii ... mǎi?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bedsheets?",
+    "t": "...ผ้าคลุมเตียง",
+    "pron": "phâa khlum tiang",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a bathroom?",
+    "t": "...ห้องน้ำ",
+    "pron": "hông nám",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a telephone?",
+    "t": "...โทรศัพท์",
+    "pron": "thorásàp",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a TV?",
+    "t": "...โทรทัศน์",
+    "pron": "thohráthát",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "May I see the room first?",
+    "t": "ขอดูห้องก่อนได้ไหม?",
+    "pron": "khö duu hông kòn dâi mǎi?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have anything...",
+    "t": "มีห้องที่...นี้ไหม?",
+    "pron": "mii hông thîi ... níi mǎi?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...quieter?",
+    "t": "...เงียบ กว่า",
+    "pron": "ngiap kwa",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bigger?",
+    "t": "...ใหญ่ กว่า",
+    "pron": "yài kwàa",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cleaner?",
+    "t": "...สะอาด กว่า",
+    "pron": "sà-aat kwàa",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cheaper?",
+    "t": "...ถูก กว่า",
+    "pron": "thuuk kwàa",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "ตกลง ผม/ดิฉันเอา",
+    "pron": "tok long phŏm/dì-chăn ao",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I will stay for _____ night(s).",
+    "t": "ผม/ดิฉันจะอยู่ _____ คืน",
+    "pron": "phŏm/dì-chăn jà yùu _____ kuen",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you suggest another hotel?",
+    "t": "คุณช่วยแนะนำโรงแรมอื่นได้หรือไม่",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have a safe?",
+    "t": "คุณมีตู้เซฟไหม",
+    "pron": "khun mii tûu-sêf măi",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...lockers?",
+    "t": "...ล็อกเกอร์",
+    "pron": "lok kêr",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Is breakfast/supper included?",
+    "t": "รวม อาหารเช้า/อาหารเย็น ไหม",
+    "pron": "ruam aa-hăn-cháo/aa-hăn-yen măi",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "What time is breakfast/supper?",
+    "t": "อาหารเช้า/อาหารเย็น เมื่อไหร่",
+    "pron": "aa-hăn-cháo/aa-hăn-yen muea rài",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Please clean my room.",
+    "t": "ช่วยทำความสะอาดห้องหน่อย",
+    "pron": "chûai tam kwaam sà-aat hông nòi",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you wake me at _____?",
+    "t": "ช่วยปลุกตอน _____ ได้ไหม?",
+    "pron": "chûai plùk ton _____ dâi măi",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I want to check out.",
+    "t": "ผมต้องการเช็คเอ้าท์.",
+    "pron": "pǒm/dì-chăn tông kaan check out",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you accept American/Australian/Canadian dollars?",
+    "t": "คุณรับเงินอเมริกัน/ออสเตรเลียน/แคนนาดาดอลลาร์ไหม",
+    "pron": "kun ráp ngern a-me-ri-can/os-tre-lîan/cae-na-da dol-lâr mǎi",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept British pounds?",
+    "t": "คุณรับเงินปอนด์ไหม",
+    "pron": "kun ráp ngern pond mǎi",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept credit cards?",
+    "t": "คุณรับบัตรเครดิตไหม",
+    "pron": "kun ráp bàt kre-dìt măi",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change money for me?",
+    "t": "คุณจะแลกเปลี่ยนสกุลเงินกับผม/ดิฉันไหม",
+    "pron": "kun jà laek plìen sà-kun ngern kùb phŏm/dì-chăn mǎi",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get money changed?",
+    "t": "ผม/ดิฉันสามารถเปลี่ยนสกุลเงินได้ที่ไหน",
+    "pron": "phŏm/dì-chăn sǎ-mâat plìen sà-kun ngern dâi tîi năi",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "What is the exchange rate?",
+    "t": "อัตราแลกเปลี่ยนเท่าไร",
+    "pron": "àt-traa lâek plìen tâo rài",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where is an automatic teller machine (ATM)?",
+    "t": "เอทีเอ็มอยู่ที่ไหน",
+    "pron": "e thii em yùu thîi năi",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "A table for one person/two people, please.",
+    "t": "ขอโต๊ะสำหรับ หนึ่ง/สอง ที่ ครับ/",
+    "pron": "khǒ tó sǎamràp nùeng/sǒng thî khráp/khà",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look at the menu, please?",
+    "t": "ขอดูเมนูครับ/ค่ะ",
+    "pron": "khǒ duu menuu khráp/khà",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I'm a vegetarian.",
+    "t": "ผม/ดิฉัน กินเจ",
+    "pron": "phŏm/dì-chăn kin je",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat pork.",
+    "t": "ผม/ดิฉัน ไม่กินหมู",
+    "pron": "phŏm/dì-chăn mâi kin mǔu",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat beef.",
+    "t": "ผม/ดิฉัน ไม่กินเนื้อ",
+    "pron": "phŏm/dì-chăn mâi kin núea",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "à la carte",
+    "t": "ที่เป็นจานๆ",
+    "pron": "tîi-​pen-​jaan-​jaan",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "breakfast",
+    "t": "อาหารเช้า",
+    "pron": "aa-hăan cháo",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "lunch",
+    "t": "อาหารกลางวัน",
+    "pron": "aa-hăan glaang wan",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "supper",
+    "t": "อาหารเย็น",
+    "pron": "aa-hăan yen",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want _____.",
+    "t": "ผม/ดิฉัน อยากได้ _____.",
+    "pron": "phŏm/dì-chăn yàak dâi",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want a dish containing _____.",
+    "t": "ผม/ดิฉัน อยากได้อาหารที่มี _____.",
+    "pron": "phŏm/dì-chăn yàak dâi aa-hǎn tîi mii",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "chicken",
+    "t": "ไก่",
+    "pron": "kài",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beef",
+    "t": "เนื้อ",
+    "pron": "núea",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "fish",
+    "t": "ปลา",
+    "pron": "plaa",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "pork",
+    "t": "หมู",
+    "pron": "mǔu",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "ham",
+    "t": "แฮม",
+    "pron": "haem",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "sausage",
+    "t": "ไส้กรอก",
+    "pron": "sâi kròk",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "eggs",
+    "t": "ไข่",
+    "pron": "khài",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salad",
+    "t": "สลัด",
+    "pron": "sà-làt",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) vegetables",
+    "t": "ผัก (สด)",
+    "pron": "phàk (sòt)",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) fruit",
+    "t": "ผลไม้ (สด)",
+    "pron": "phǒn-la-mái (sòt)",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "bread",
+    "t": "ขนมปัง",
+    "pron": "khà-nŏm pang",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "toast",
+    "t": "ขนมปังปิ้ง",
+    "pron": "khà-nŏm pang pîng",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "rice noodles",
+    "t": "ก๋วยเตี๋ยว",
+    "pron": "kǔai tǐo",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "wheat noodles",
+    "t": "บะหมี่",
+    "pron": "ba mìi",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "rice",
+    "t": "ข้าว",
+    "pron": "khâo",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beans",
+    "t": "ถั่ว",
+    "pron": "thùa",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a glass of _____?",
+    "t": "ขอ _____ แก้วนึง",
+    "pron": "khǒ _____ kâew nueng",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a cup of _____?",
+    "t": "ขอ _____ ถ้วยนึง",
+    "pron": "khǒ _____ tûai nueng",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a bottle of _____?",
+    "t": "ขอ _____ ขวดนึง",
+    "pron": "khǒ _____ khûad nueng",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "coffee",
+    "t": "กาแฟ",
+    "pron": "kaafae",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "hot tea",
+    "t": "ชาร้อน",
+    "pron": "chaa rón",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "iced tea with milk",
+    "t": "ชาเย็น",
+    "pron": "chaa yen",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "fruit juice",
+    "t": "น้ำผลไม้",
+    "pron": "náam phŏn-lá-mái",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "water",
+    "t": "น้ำเปล่า",
+    "pron": "náam plào",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beer",
+    "t": "เบีย",
+    "pron": "bia",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "red/white wine",
+    "t": "ไวน์ แดง/ขาว",
+    "pron": "wai daeng/kăo",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salt",
+    "t": "เกลือ",
+    "pron": "kluea",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "black pepper",
+    "t": "พริกไทยดำ",
+    "pron": "prík thai dam",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "fish sauce",
+    "t": "น้ำปลา",
+    "pron": "náam plaa",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "soy sauce",
+    "t": "ซีอิ๊ว",
+    "pron": "sii-íu",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Excuse me, waiter?",
+    "t": "น้องครับ (if the waiter looks younger than you) / พี่ครับ (if the waiter looks older than you)",
+    "pron": "nóng khráp / phii khráp",
+    "note": "getting attention of server, speaker is male",
+    "section": "Eating"
+   },
+   {
+    "en": "Excuse me, waiter?",
+    "t": "น้องคะ (if the waiter looks younger than you) / พี่คะ (if the waiter looks older than you)",
+    "pron": "nóng khá / phii khá",
+    "note": "getting attention of server, speaker is female",
+    "section": "Eating"
+   },
+   {
+    "en": "It was delicious.",
+    "t": "มันอร่อยมาก",
+    "pron": "man a-ròi mâak",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Please clear the plates.",
+    "t": "เก็บจานด้วย",
+    "pron": "kèb jaan dûai",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "The check, please.",
+    "t": "เก็บเงินด้วย",
+    "pron": "kèb ngern dûai",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Do you serve alcohol?",
+    "t": "คุณเสริฟแอลกอฮอล์?",
+    "pron": "koon serve alcohol?",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Is there table service?",
+    "t": "มีบริการโต๊ะไหม?",
+    "pron": "me ba-ri-kan to mai?",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A beer/two beers, please.",
+    "t": "ขอเบียร์หนึ่ง/สองแก้วครับ/ค่ะ",
+    "pron": "kor beer nueng/song keaw krap/ka",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A glass of red/white wine, please.",
+    "t": "ขอไวน์แดง/ขาวหนึ่งแก้วครับ/ค่ะ",
+    "pron": "kor wine daeng/kao nueng keaw krap/ka",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A bottle, please.",
+    "t": "ขอเป็นขวดครับ/ค่ะ",
+    "pron": "kor pen kuad krap/ka",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Thai whisky",
+    "t": "เหล้า",
+    "pron": "lâo",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "vodka",
+    "t": "ว็อดก้า",
+    "pron": "vód-kâ",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "rum",
+    "t": "รัม",
+    "pron": "ram",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "water",
+    "t": "น้ำเปล่า",
+    "pron": "náam plao",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "ice water",
+    "t": "น้ำแข็ง",
+    "pron": "náam khăeng",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "club soda",
+    "t": "น้ำอัดลม",
+    "pron": "náam at lom",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "tonic water",
+    "t": "โทนิค",
+    "pron": "tonic",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "orange juice",
+    "t": "น้ำส้ม",
+    "pron": "náam sôm",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Coke",
+    "t": "โค้ก",
+    "pron": "coke",
+    "note": "soda",
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have any bar snacks?",
+    "t": "คุณมีขนมแกล้มเหล้าไหม?",
+    "pron": "kun me ka-nom klaem lao mai?",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "One more, please.",
+    "t": "ขออีกแก้ว.",
+    "pron": "kor eek keaw",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Another round, please.",
+    "t": "ขอเพิ่มอีก",
+    "pron": "kor peum eek",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "When is closing time?",
+    "t": "ปิดเมื่อไหร่?",
+    "pron": "pit muea rài",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Cheers!",
+    "t": "ชนแก้ว! (chon kaew) / ไชโย! Note: The latter is only used for special occasions such as birthdays and weddings.",
+    "pron": "Chai yoo",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have this in my size?",
+    "t": "คุณมีขนาดของผมไหม?",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "How much is this?",
+    "t": "นี่เท่าไหร่?",
+    "pron": "nîi thâo rài?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "That's too expensive.",
+    "t": "แพงไป",
+    "pron": "phaeng pai",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Would you take _____?",
+    "t": "คุณรับ _____ ไหม?",
+    "pron": "khun ráp _____ mǎi",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "expensive",
+    "t": "แพง",
+    "pron": "phaeng",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "cheap",
+    "t": "ถูก",
+    "pron": "thùuk",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I can't afford it.",
+    "t": "ผม/ดิฉันซื้อไม่ไหว",
+    "pron": "phŏm/dì-chăn súe mâi wǎi",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I don't want it.",
+    "t": "ผม/ดิฉันไม่ต้องการ (''phŏm/dì-chăn mâi tông karn)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "You're cheating me.",
+    "t": "คุณกำลังโกงผม/ดิฉัน",
+    "pron": "khun kam-lang kong phŏm/dì-chăn",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I'm not interested.",
+    "t": "ผม/ดิฉันไม่ค่อยสนใจ",
+    "pron": "phŏm/dì-chăn mâi kôi sǒn jai",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "ตกลง ผม/ดิฉัน จะซื้อ",
+    "pron": "tok long phŏm/dì-chăn jà súe",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Can I have a bag?",
+    "t": "ขอถุงได้มั้ย?",
+    "pron": "khǒ thǔng dâi mǎi",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Do you ship (overseas)?",
+    "t": "คุณส่งของ (ไปต่างประเทศ) ให้ได้ไหม?",
+    "pron": "khun sòng khǒng (pai tàang prà-têt) hâi dâi mǎi",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Need...",
+    "t": "ต้องการ...",
+    "pron": "tông kaan",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...toothpaste.",
+    "t": "...ยาสีฟัน",
+    "pron": "yaa sǐi fan",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a toothbrush.",
+    "t": "...แปรงสีฟัน",
+    "pron": "praeng sǐi fan",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...tampons.",
+    "t": "...ผ้าอนามัยแบบสอด",
+    "pron": "phâa a-năa-mai bàep sòt",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...soap.",
+    "t": "...สบู่",
+    "pron": "sà-bùu",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...shampoo.",
+    "t": "...แชมพู",
+    "pron": "chaem-phuu",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...medicine.",
+    "t": "...ยา",
+    "pron": "yaa",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...pain reliever.",
+    "t": "...ยาแก้ปวด",
+    "pron": "yaa gâe pùat",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...aspirin.",
+    "t": "...แอสไพริน",
+    "pron": "áet-pai-rin",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...fever medicine.",
+    "t": "...ยาลดไข้",
+    "pron": "yaa lód khâi",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...stomach medicine.",
+    "t": "...ยาแก้ปวดท้อง",
+    "pron": "yaa gâe pùat tóng",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a razor.",
+    "t": "...มีดโกน",
+    "pron": "míit kon",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an umbrella.",
+    "t": "...ร่ม",
+    "pron": "rôm",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...sunblock lotion.",
+    "t": "...โลชั่นกันแดด",
+    "pron": "lochân kan dàet",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a postcard.",
+    "t": "...ไปรษณียบัตร",
+    "pron": "prai-sà-nii-ya-bàt",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...postage stamps.",
+    "t": "...แสตมป์",
+    "pron": "sà-taem",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...batteries.",
+    "t": "...ถ่านไฟฉาย",
+    "pron": "tàan fai chăai",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...writing paper.",
+    "t": "...กระดาษเขียนจดหมาย",
+    "pron": "krà-dàat khĭan jòt măi",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a pen.",
+    "t": "...ปากกา",
+    "pron": "pàak-kaa",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a book",
+    "t": "...หนังสือ",
+    "pron": "năngsǔe",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a magazine",
+    "t": "...นิตยสาร",
+    "pron": "nít-ta-yá-săan",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a newspaper",
+    "t": "...หนังสือพิมพ์",
+    "pron": "năngsǔe phim",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language books.",
+    "t": "...หนังสือภาษาอังกฤษ",
+    "pron": "năngsǔe phaasăa angkrit",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language magazines.",
+    "t": "...นิตยสารภาษาอังกฤษ",
+    "pron": "nít-ta-yá-săan phaasăa angkrit",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-language newspaper.",
+    "t": "...หนังสือพิมพ์ภาษาอังกฤษ",
+    "pron": "năngsǔe phim phaasăa angkrit",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-English dictionary.",
+    "t": "...พจนานุกรมอังกฤษเป็นอังกฤษ",
+    "pron": "phótja naanúkrom angkrit pen angkrit",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I want to rent a car.",
+    "t": "ผม/ดิฉันต้องการเช่ารถ",
+    "pron": "phǒm/dì-chǎn tôngkaan châo rót",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Can I get insurance?",
+    "t": "ขอประกันภัยได้ไหม?",
+    "pron": "khǔ prakan pai dâi mǎi",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "stop",
+    "t": "หยุด",
+    "pron": "yùt",
+    "note": "on a street sign",
+    "section": "Driving"
+   },
+   {
+    "en": "one way",
+    "t": "เดินรถทางเดียว",
+    "pron": "doen rót thaang diao",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "yield",
+    "t": "ให้ทาง",
+    "pron": "hâi thaang",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "no parking",
+    "t": "ห้ามจอด",
+    "pron": "hâam jòt",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "speed limit",
+    "t": "จำกัดความเร็ว",
+    "pron": "jamkàt khwaam reo",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "gas (petrol) station",
+    "t": "ปั๊มน้ำมัน",
+    "pron": "pám náamman",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "petrol",
+    "t": "น้ำมันรถ",
+    "pron": "náam man rót",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "diesel",
+    "t": "ดีเซล",
+    "pron": "dii-sen",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "We must use a condom.",
+    "t": "เราต้องใช้ถุงยาง",
+    "pron": "rao dtâwng chái thŏong yaang",
+    "note": null,
+    "section": "Adult talking"
+   },
+   {
+    "en": "We should use a condom.",
+    "t": "เราควรใช้ถุงยาง",
+    "pron": "rao khuaan chái thŏong yaang",
+    "note": null,
+    "section": "Adult talking"
+   },
+   {
+    "en": "I haven't done anything wrong.",
+    "t": "ผม/ฉันไม่ได้ทำอะไรผิด",
+    "pron": "phom/chan mai dai tham a-rai phit",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "It was a misunderstanding.",
+    "t": "มันเป็นการเข้าใจผิด.",
+    "pron": "man pen gaan khao jai phid",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Where are you taking me?",
+    "t": "คุณจะพาผมไปไหน?",
+    "pron": "khun ja pha phom/chan pai nai?",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Am I under arrest?",
+    "t": "ผมโดนจับใช่ไหม?",
+    "pron": "pom/chan don jap chai mai?",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I am an American/Australian/British/Canadian citizen.",
+    "t": "ผมเป็นคนอเมริกัน/ออสเตรเลีย/อังกฤษ/แคนนาดา.",
+    "pron": "phom pen khon america/australia/angrit/canada",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to the American/Australian/British/Canadian embassy/consulate.",
+    "t": "ผม/ฉันอยากพูดกับสถานทูตอเมริกา/ออสเตรเลีย/อังกฤษ/แคนนาดา",
+    "pron": "phom/chan yaak phuut kap sathaan thuut",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to a lawyer.",
+    "t": "ผมอยากพูดกับทนาย",
+    "pron": "phom/chan yaak phuut kap tanai",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Can I just pay a fine now?",
+    "t": "ผมจ่ายค่าปรับตอนนี้ได้ไหม?",
+    "pron": "phom/chan jai kha prap ton-nii dai mai?",
+    "note": null,
+    "section": "Authority"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

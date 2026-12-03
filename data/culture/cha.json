@@ -1,0 +1,410 @@
+{
+ "id": "cha",
+ "name": "Chamorro",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "ch",
+ "countries": [
+  {
+   "name": "Guam",
+   "iso2": "GU",
+   "share": 22,
+   "cldrStatus": "official",
+   "url": "https://en.wikivoyage.org/wiki/Guam",
+   "rev": 5403309,
+   "respect": [
+    "The Chamorro people, also known as the Chamoro or Chamoru, are indigenous to Guam. They possess a culture that mixes Asian, Spanish, and American cultures, and in general the people are gregarious and welcoming to visitors. Observe common courtesies and tend to err on the modest side, especially with clothing. Other cultures found in Guam include those from the Philippines, Japan, China, Korea, and other countries.",
+    "The Chamorro population is predominantly but not exclusively Catholic, with Protestantism also popular. On Guam, rosaries take the place of large formal gatherings to remember those who have passed away, and such congregations can occur for up to 20 years after someone has passed."
+   ],
+   "talk": [
+    "English and Chamorro are the official languages of Guam. Persons employed in the tourist industry will typically have a working knowledge of Japanese."
+   ]
+  },
+  {
+   "name": "Northern Mariana Islands",
+   "iso2": "MP",
+   "share": 18,
+   "cldrStatus": null,
+   "url": "https://en.wikivoyage.org/wiki/Northern_Mariana_Islands",
+   "rev": 5313028,
+   "respect": [
+    "Veneration of the elderly, ancestors, and departed family members is a large part of Chamorro culture. Always give respect to the older people in the room."
+   ],
+   "talk": [
+    "English is universally spoken, but 86% of the population speaks a language other than English at home, including the native languages Chamorro and Carolinian, both of which are official in the territory along with English. Basic Japanese is also spoken by many in the tourist industry. Tagalog, Chinese and Korean are also used widely."
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Chamorro phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Chamorro_phrasebook",
+  "rev": 5205974,
+  "pronunciation": [
+   "Chamorro has six distinct vowels. They are: å, a, i, e, u, and o. Note that å isn't usually distinguished in written Chamorro. Therefore you can't tell the difference between båba 'bad' and baba' 'open'.",
+   "Å: like English a in car (IPA /a/)",
+   "A: like English a in cat (IPA /æ/)",
+   "I: like English ee in meet or i in pit.",
+   "E: like English e in met or ee in meet or even i in pit.",
+   "U: like English oo in tool or u in put.",
+   "O: like English o in low or u in put.",
+   "All vowels are cardinal, like in Spanish, not like in English. The vowels I and E are similar because I sounds like 'ee' in meet when stressed, or 'i' in pit when unstressed. E sounds like 'e' in met when stressed, 'ee' in meet when unstressed or even 'i' in pit when unstressed. U and O are similar because U sounds like 'oo' in tool when stressed, or 'u' in put when unstressed. O can sound like 'o' in low when stressed, or 'u' in put when unstressed.",
+   "Chamorro has B- as in boy Ch- as in cats D- as in de F- as in Feh G- as in Geh H- as in Heh (short e sound) K- as in Keh L- as in Leh M- as in Meh N- as in Neh N- like the 'n' in senora Ng O- as in \"oh\" P- as in \"peh\" R- as in reh S- as in seh T- as in teh U- as in oo in soon Y- as in tzeh"
+  ],
+  "register": [],
+  "phrases": [
+   {
+    "en": "Hello!.",
+    "t": "Håfa adai!",
+    "pron": "Hah-fuh-day",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "Håfa tatatmanu hao?",
+    "pron": "Hah-fuh-tah-taht-mah-noo-How?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good",
+    "t": "Maolek (M-Ow-Lick) or Very Good: Todu maolek",
+    "pron": "toe do mau lek",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "Hayi na'an-mu?",
+    "pron": "Ha-zi-nuh-un-moo?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "My name is John.",
+    "t": "Guahu Si Juan. or Si Juan Yu.",
+    "pron": "Gwah-Hu-C-Wan. / See-Wan-dzu.",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you.",
+    "t": "Si Yu'us ma'ase.",
+    "pron": "C-zu-oohs-Muh-ah-seat",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "You're welcome.",
+    "t": "Buen probechu.",
+    "pron": "Bwen-pro-bet-sue",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye.",
+    "t": "Adiós.",
+    "pron": "Ah-Deh-Oss",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning.",
+    "t": "Buenas días.",
+    "pron": "Bwenas-Dee-as",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good evening.",
+    "t": "Buenas tatdes.",
+    "pron": "Bwenas-taht-des",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night.",
+    "t": "Buenas noches.",
+    "pron": "Bwenas-no-tses",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night",
+    "t": "Esta agupa'.",
+    "pron": "eh-stah-ah-goo-pah",
+    "note": "see you tomorrow",
+    "section": "Basics"
+   },
+   {
+    "en": "1",
+    "t": "uno",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2",
+    "t": "dos",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "3",
+    "t": "tres",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "4",
+    "t": "kuattro",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "5",
+    "t": "singko",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "6",
+    "t": "sais (but pronounced \"sayce\"",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "7",
+    "t": "siette",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "8",
+    "t": "ocho",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "9",
+    "t": "nuebi",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10",
+    "t": "dies",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "11",
+    "t": "onse",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "12",
+    "t": "dosse",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "13",
+    "t": "tresse",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "14",
+    "t": "katotse",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "15",
+    "t": "kinse",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "16",
+    "t": "diesisais",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "17",
+    "t": "diesisiette",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "18",
+    "t": "diesiocho",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "19",
+    "t": "diesinuebi",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "20",
+    "t": "bente",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "30",
+    "t": "trenta",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "40",
+    "t": "kuarenta",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "50",
+    "t": "singkuenta",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "60",
+    "t": "sisenta",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "70",
+    "t": "sitenta",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "80",
+    "t": "ochenta",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "90",
+    "t": "nubenta",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100",
+    "t": "siento",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "500",
+    "t": "kinentos",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000",
+    "t": "mit",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000",
+    "t": "miyon",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "Sunday",
+    "t": "damenggo",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Monday",
+    "t": "lunes",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Tuesday",
+    "t": "mattes",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Wednesday",
+    "t": "metkoles",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Thursday",
+    "t": "hubes",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Friday",
+    "t": "betnes",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Saturday",
+    "t": "sabalu",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

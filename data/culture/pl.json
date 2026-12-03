@@ -1,0 +1,2783 @@
+{
+ "id": "pl",
+ "name": "Polish",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "pl",
+ "countries": [
+  {
+   "name": "Poland",
+   "iso2": "PL",
+   "share": 96,
+   "cldrStatus": "official",
+   "url": "https://en.wikivoyage.org/wiki/Poland",
+   "rev": 5437823,
+   "respect": [
+    "Poles are generally old-fashioned about gender etiquette. It is customary to hold doors and chairs for women. Some men, particularly older men, may kiss a woman's hand when greeting or saying goodbye. Kissing a woman's hand is considered to be chivalrous by some, but is more and more often seen as outdated. Handshakes are acceptable; although some believe that men should not offer their hand to a woman - a handshake is only considered polite if the woman offers her hand to the man first. Do not ever handshake in gloves, it is considered insincere and rude. For a more heartfelt greeting or goodbye, some will hug and kiss three times, alternating cheeks, although this custom is pretty rare these days, particularly among the younger people.",
+    "An occasional practice is for people to greet each other with a dzień dobry (good day) when entering elevators. You can also encounter people saying the same to tourists on mountain trails. Men should not wear hats indoors, in particular when entering a church (quite the opposite in case of synagogues, where men are required to wear headgear). Most restaurants, museums, and other public buildings have a cloakroom, and people are expected to leave bags and outerwear there.",
+    "It is usual to bring a gift when invited to someone's home. Flowers are always a good choice and florists' kiosks are ubiquitous, just remember to buy odd number, even-numbered flower bouquets are reserved for funerals and anniversaries. Poles will often bring vodka or whisky, but this depends on the level of familiarity and the hosts' preference towards alcohol, so tread carefully. People's attitudes towards alcohol range from jolly and enthusiastic enjoyment in both practice and word to taking offence at the notion that Polish people would somehow be more prone to alcohol consumption.",
+    "When visiting someone's home, it's polite to ask if you should take off your shoes. Many hosts won't care, but will appreciate you asking.",
+    "It is advisable to refer to Poland (as well as to some other countries like the Czech Republic, Slovakia, or Hungary) as Central (+\"and Eastern\", if needed) Europe, and not only \"Eastern Europe\". Although not very offensive, \"Eastern Europe\" is old fashioned, harking back to the Iron Curtain times, thus some folks will be extra happy if you stick to \"Central Europe\", which is also used in scientific literature.",
+    "As for the language matters: Poles cherish their language as they had to struggle hard to protect it during the long spells when under the foreign yoke: the Partitions of Poland and WWII. For example, do not use the Russian 'spasibo' or German 'danke' for 'thank you' just because you thought it was Polish or you didn't care. If you're not sure if your terms are actually Polish, ask about these first. Calling Polish towns and places by their (former) German names, when asking for directions (e.g. referring to Breslau instead of Wrocław) may cause confusion and may be regarded as intentionally offensive and disrespectful by the Polish people.",
+    "Domestic politics are both highly sensitive and polarised. Many Polish people have very strong feelings about the conservative, Christian party (the Law and Justice party, or PiS) and the more liberal, but divided, left. Tread carefully when expressing support or criticism of the government, as debates can become quite heated.",
+    "The display of Soviet or communist symbols is illegal in Poland, with the exception of those located in the grounds of World War II cemeteries. Promotion of Communist, Nazi, Fascist or \"other totalitarian\" governments and their symbols is illegal under article 256 of the Polish penal code (Kodeks Karny), although there is a narrow range of possible exemptions.",
+    "The majority of Poles are quite supportive of the EU, although exceptions can be found, particularly among supporters of the conservative party.",
+    "Given Poland's history of enduring turbulent events, the Poles understandably exhibit sensitivity towards various historical occurrences.",
+    "You should avoid discussing the following topics as they can quickly unsettle people:",
+    "World War II — every Polish family had some member among the 5–6 million people who perished in the conflict, and the conflict resulted in Poland losing nearly 30% of its population. Polish society has not forgotten and forgiven the atrocities and horrors of the war. Remember that the display of Nazi symbols or denial of the Holocaust is illegal in Poland.",
+    "Nazi collaboration in Poland, where there are debates about how many Poles could be described as “collaborators” and to what degree they collaborated. Generally though, implying that Polish people were instrumental in carrying out Nazi rule and the Holocaust can cause offense.",
+    "The Soviet Union's role in the Katyn Massacre, during which approximately 22,000 Poles were massacred by the Soviets during World War II.",
+    "Anything regarding the Polish People's Republic — thousands of Poles were arrested, imprisoned, tortured, exiled, and mistreated by the pro-Soviet communist government.",
+    "The Smolensk air disaster that resulted in the death of Lech Kaczyński, the former president; his wife; and several other high-profile Polish government officials — in some circles, people believe it was orchestrated by Russia.",
+    "The Volhynia Massacre, during which approximately 100,000 Poles were massacred by Ukrainian nationalists during World War II.",
+    "The Russia–Ukraine war — most Poles are supportive of Ukraine in the conflict.",
+    "Poland's relationship with Russia — due to a history of domination by the Russian Empire and the Soviet Union, many Poles express feelings of antipathy and distrust towards Russia; therefore, it's wise to avoid being overly enthusiastic about Russia.",
+    "Poland's relationship with Ukraine — although relations have improved in the past few years, especially in light of the Russia-Ukraine war, many Poles express feelings of antipathy towards Ukraine. In particular, Ukraine's veneration of Stepan Bandera as a national hero deeply angers many Poles.",
+    "Poland's relationship with Belarus — the relationship between the two countries is profoundly tense.",
+    "Poland's relationship with Germany — although both countries are members of the European Union and NATO, many Poles feel that Germany has not done enough to acknowledge the harm it caused to Poland during World War II. In particular, Germany's refusal to compensate Poland for the damages and atrocities inflicted by the Nazis during World War II upsets many people.",
+    "Poland is one of the most religious countries in Europe and has often been referred to as \"Rome's most faithful daughter\". Most Poles are adherents of Roman Catholicism, and the Catholic Church enjoys a high level of social prestige and political influence in the country.",
+    "Poles regard Roman Catholicism as a repository of Polish heritage and culture — during the Communist years, the Catholic Church played a big role in challenging the repressive nature of the Communist government.",
+    "Certain topics such as abortion, sexuality, LGBT rights, or the use of soft drugs can evoke strong emotions and debates in Poland.",
+    "Poland, by law, is a secular country. Younger Poles are more likely to be irreligious than their seniors.",
+    "As ever, dress conservatively and behave appropriately when visiting a place of worship.",
+    "LGBT issues are controversial in Poland, and Poland is often ranked as one of the most homophobic countries in the European Union.",
+    "Between 2019 and 2025, about 100 municipalities (encompassing a third of the country) declared themselves as \"LGBT-free zones\", drawing strong condemnation from the European Union and other third-party governments. Such measures were promoted and encouraged by the conservative party (which ruled until 2023), as they believed they were necessary to defend and protect traditional values.",
+    "Although attitudes have been changing since the 2000s, public displays of same-sex affection, cross dressing, or openly discussing LGBT topics are likely to be met with disapproval or hostility in certain circles. Younger Poles are less likely to show hostility. Likewise, people in the west and in the cities tend to be more accepting than people in the east and in rural areas.",
+    "Under Polish law, people promoting Nazi-era slogans, symbols or gestures are liable up to 3 years in prison, a fine or both. The same penalty applies for Holocaust denial and promotion of similar totalitarian systems.",
+    "It is illegal to drink alcohol in public outside of venues serving alcohol. Although often done by the locals, especially in parks and in some less congested city streets, the local police take a very strict approach to enforcement of this law. Drinking alcohol in any public place puts you at risk of a small fine (from 50 to 100 zł), being scoffed at by the City Guards, detained, and losing your booze. It's worth mentioning that some cities have zones where public drinking is legal e.g. schodki (stairs) on the west bank of the Vistula River in Warsaw.",
+    "It is illegal to be drunk in public. If you are drunk and disorderly, you may be taken to a drunk tank (izba wytrzeźwień), where you will be treated as an alcoholic and won't be released until sober. You'll have to pay 250 zł for the experience.",
+    "Possession of any amount of drugs is illegal and a criminal offence. This also applies to cannabis, with the sole exception being the owners of a medical prescription for it.",
+    "Prostitution is legal, but any form of profiting from another person's prostitution or acting as an intermediary is illegal.",
+    "Smoking is forbidden in bars and restaurants and generally in public buildings. It is also forbidden to smoke at or near bus stops. This rule, made to protect non-smokers, doesn't apply to smoking rooms. If you break the rule, you may have to pay 500 zł."
+   ],
+   "talk": [
+    "The official language of Poland is Polish.",
+    "Virtually all official information is in Polish only, including street signs, directions, information signs, etc., as well as schedules and announcements at train and bus stations. Airports and a few major train stations usually do have information in English, though. Information signs in museums, churches, etc., signs are typically in multiple languages at popular tourist destinations, and elsewhere in Polish only.",
+    "The vast majority of young people who grew up after the fall of communism know English, usually at a decent level. Older Poles, however, especially those outside the main cities, will speak little or no English. However, it is possible that they speak either French, German or Russian, taught in schools as the main foreign languages until the 1990s. German remains very common, especially in Western Poland and tourist hotspots like Kraków and Gdańsk. However, speaking Russian to Poles remains a sensitive issue due to over a century of unwanted Russian and Soviet domination, so be sure to begin the conversation in Polish and ask if the person speaks Russian before proceeding, and only use Russian as a last resort.",
+    "Czech and Slovak are West Slavic languages that share many similarities with Polish; if you speak either of those languages, you will recognise many cognates, and may be able to communicate with locals with some difficulty. People who speak Ukrainian or Belarusian may be able to get the gist of what is being said in Polish, but holding a more advanced conversation will be difficult.",
+    "Polish spelling is regular, but many letters are pronounced quite differently to English, so it's worth investing some time in learning the alphabet so you can pronounce names. Once you know that ł is \"w\", ó is \"oo\", c is \"ts\" and so on, it'll start to make sense why Wrocław is \"Vrotswav\" and Łódź is \"Woodj\".",
+    "A few phrases go a long way in Poland. Polish people generally love the few foreigners who learn Polish or at least try to. Younger Poles will also jump at the chance to practise their English. Although there are a few sounds unknown to most English speakers, mastering every phoneme is not required to achieve intelligibility; catching the spirit is more important."
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Polish phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Polish_phrasebook",
+  "rev": 5294701,
+  "pronunciation": [
+   "A Ą B C Ć D E Ę F G H I J K L Ł M N Ń O Ó P R S Ś T U W Y Z Ź Ż",
+   "a ą b c ć d e ę f g h i j k l ł m n ń o ó p r s ś t u w y z ź ż",
+   "Q q and V v are used in foreign words only. X x is used in some historical names too.",
+   "a: as in father",
+   "ą: nasalized vowel, similar to French \"an\" or \"en\" [How to pronounce: Nasal vowels]",
+   "e: as in bed",
+   "ę: nasalized 'e', similar to French \"in\", like rang [How to pronounce: Nasal vowels]; becomes just a long \"e\" at the end of words.",
+   "i: as in marine",
+   "o: as in lot",
+   "ó: see u",
+   "u: as in boot",
+   "y: good approximation sound is myth.",
+   "y: As in French je and le and in Dutch rode and witte. Just like the",
+   "b: as in bed",
+   "c: as ts in cats or tz in pretzel",
+   "ć: somewhat as in gotcha, pronounced with the tongue touching the front of the palate",
+   "d: as in dog",
+   "f: as in fun",
+   "g: as in go",
+   "h: see ch",
+   "j: as in yak",
+   "k: as in keep",
+   "l: as in lead",
+   "ł: as in womb",
+   "m: as in mother",
+   "n: as in nice",
+   "ń: as in canyon; sounds just like the Spanish \"ñ\"",
+   "p: as in pig",
+   "q: as kw, see k and w respectively (rarely used)",
+   "r: no approximate sound in English but try ring",
+   "s: as in song",
+   "ś: somewhat as in wish",
+   "t: as in top",
+   "v: see w (rarely used)",
+   "w: as in vote",
+   "x: as ks, see k and s respectively (rarely used)",
+   "z: as in haze",
+   "ź: as in seizure",
+   "ż: as zh in English loanwords or treasure",
+   "ch: as Scots say in loch",
+   "ci, dzi, ni, si, zi: as a ć/dź/ń/ś/ź followed by an i",
+   "sz: as in shackles",
+   "cz: as in witch",
+   "rz: usually ż, but the common combination prz is psh",
+   "dż: as in John, voiced version of cz",
+   "dź: voiced version of ć",
+   "szcz: sz + cz is a common combination - just think freshcheese.",
+   "Emphasis is usually on the penultimate syllable, with only a few exceptions; non-Slavic words, the first and second plural forms of the past and conditional tenses of both aspects and names that end in -sław are stressed on the third-last syllable.",
+   "Devoicing occurs with b, d, g, w, z, ż and voiced digraphs in word endings and consonant clusters. Thus jabłko 'an apple' is really pronounced japko.",
+   "Nasal vowels are really nasal in certain configurations only. Other than that, they are om/on for ą and em/en for ę. To approximate them, say a or e normally and then say the n sound as in the -ing endings. Link those two sounds together and voila you have a nasal vowel.",
+   "Voiceless plosives k, p and t are not aspirated, unlike their English counterparts.",
+   "Ć-Cz, Dź-Dż, Ś-Sz. This is a little more difficult. The English sh/ch sounds are between ś/ć and sz/cz respectively - the former are softer, and the latter are harder. Cz is really just an affricate consisting of t + sz (or t + sh in English). Dź is a voiced ć and dż is a voiced counterpart of cz, so another way to learn cz is to de-voice the J sound you know from John.",
+   "Rolling r is the sound you will most probably never learn. Approximate it with the r you know, whatever it is. Or if you are really determined, read about the alveolar trill and the alveolar flap.",
+   "After you know how to pronounce letters and digraphs, just pronounce all letters as you see them."
+  ],
+  "register": [],
+  "phrases": [
+   {
+    "en": "Hello",
+    "t": "Informal - Cześć Formal - Dzień dobry",
+    "pron": "Tch-esh-ch / Jeyn Dob-ry",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "Jak się masz?",
+    "pron": "Yahk shye mah-sh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Fine, thank you",
+    "t": "Dziękuję, dobrze.",
+    "pron": "Jenkoo-yeng dob-zhe",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "Jak masz na imię? Note: meaning in Polish 'What is your given name?' (not a surname)",
+    "pron": "yahk mah-sh nah eem-ye",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "My name is ______.",
+    "t": "Nazywam się ______. Note: in Polish when you introduce yourself you should start from given name followed by surname (in informal situations just given name)",
+    "pron": "Nah-zivam sheng ____",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please.",
+    "t": "Proszę",
+    "pron": "PRO-she",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you.",
+    "t": "Dziękuję.",
+    "pron": "Jenkoo-yen",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "You're welcome",
+    "t": "Informal - Nie ma za co Formal - Proszę",
+    "pron": "nye ma za tso / PRO-she",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes.",
+    "t": "Tak",
+    "pron": "tahk",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No.",
+    "t": "Nie",
+    "pron": "nye",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "(for getting attention) Przepraszam.",
+    "pron": "pshe-pra-sham",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I'm sorry.",
+    "t": "Przepraszam.",
+    "pron": "pshe-pra-sham",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "Informal - pa (pah) Formal - Do widzenia",
+    "pron": "do vee-dze-nya",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I can't speak Polish [well].",
+    "t": "Nie mówię [dobrze] po polsku.",
+    "pron": "nye moo-vye [dob-zhe] po pol-skoo",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak English?",
+    "t": "Czy mówisz po angielsku?",
+    "pron": "chi moo-vish po ang-gyel-skoo?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Is there someone here who speaks English?",
+    "t": "Czy ktoś tu mówi po angielsku?",
+    "pron": "tch-y ktosh too moo-vee po ang-yel-skoo",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Help!",
+    "t": "Pomocy! (po-mo-tsy) or Ratunku!",
+    "pron": "ra-toon-koo",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning",
+    "t": "Dzień dobry.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good evening",
+    "t": "Dobry wieczór.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night",
+    "t": "Dobranoc.",
+    "pron": "doh-brah-nots",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand",
+    "t": "Nie rozumiem",
+    "pron": "Nyeh roh-zoom-yem",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where is the toilet?",
+    "t": "Gdzie jest toaleta?",
+    "pron": "g-jeh yest toa-leta",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Can you help me?",
+    "t": "Czy może mi pan m / pani f pomóc?",
+    "pron": "Tchih MO-zheh mee pahn / PAH-nee POH-moots?",
+    "note": null,
+    "section": "Talking to somebody"
+   },
+   {
+    "en": "Leave me alone.",
+    "t": "Zostaw mnie.",
+    "pron": "Zostaff mnieh",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'll call the police.",
+    "t": "As in summoning - Zawołam policję! As in using a phone - Zadzwonię na policję",
+    "pron": "ZAH-voh-wam poh-litz-yeh / ZAH-dzvohn-yeh nah poh-litz-yeh",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Police!",
+    "t": "Policja!",
+    "pron": "po-litz-yah",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Stop the thief!",
+    "t": "Zatrzymać złodzieja!",
+    "pron": "zah-tschy-matz zwoh-TZIEH-yah",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need your help.",
+    "t": "Potrzebuję pomocy.",
+    "pron": "poh-tscheh-BOO-yeh poh-moh-tsi",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "It's an emergency.",
+    "t": "To nagła potrzeba",
+    "pron": "toh NAH-gwah poh-CHEh-bah",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm lost.",
+    "t": "Zabłądziłem.",
+    "pron": "zah-bwon-TZEE-wehm",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my bag.",
+    "t": "Zgubiłem torbę.",
+    "pron": "zgu-BEE-wehm TOHR-beh",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my wallet.",
+    "t": "Zgubiłem portfel.",
+    "pron": "zgu-BEE-wehm pohr-tvehll",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm sick.",
+    "t": "Jestem chory.",
+    "pron": "YEH-stehm hoh-ry",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm injured.",
+    "t": "Jestem ranny",
+    "pron": "YEH-stehm rahn-ni",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need a doctor.",
+    "t": "Potrzebuję lekarza.",
+    "pron": "Pohtschehbooie leckaschah",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Can I use (your) phone?",
+    "t": "Czy mogę zadzwonić (od pana/pani)?",
+    "pron": "tshy moh-gheh zah-tzvoh-nitz (ohd pa-nih [fem.]/pah-nah [masc.]",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "0",
+    "t": "zero",
+    "pron": "ZEH-ro",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1",
+    "t": "jeden (pierwszy)",
+    "pron": "YEH-den",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2",
+    "t": "dwa (drugi)",
+    "pron": "dvah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "3",
+    "t": "trzy (trzeci)",
+    "pron": "tzhih",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "4",
+    "t": "cztery (czwarty)",
+    "pron": "CHTEH-rih",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "5",
+    "t": "pięć (piąty)",
+    "pron": "pyench",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "6",
+    "t": "sześć (szósty)",
+    "pron": "sheshch",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "7",
+    "t": "siedem (siódmy)",
+    "pron": "SHEH-dem",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "8",
+    "t": "osiem (ósmy)",
+    "pron": "OH-shem",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "9",
+    "t": "dziewięć (dziewiąty)",
+    "pron": "JEV-yench",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10",
+    "t": "dziesięć (dziesiąty)",
+    "pron": "JESH-yench",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "11",
+    "t": "jedenaście (-nasty) (jedenasty)",
+    "pron": "yeh-deh-NAHSH-cheh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "12",
+    "t": "dwanaście (dwunasty)",
+    "pron": "dvah-NAHSH-cheh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "13",
+    "t": "trzynaście (trzynasty)",
+    "pron": "tzhi-NAHSH-cheh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "14",
+    "t": "czternaście (czternasty)",
+    "pron": "chter-NAHSH-cheh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "15",
+    "t": "piętnaście (piętnasty)",
+    "pron": "pyent-NAHSH-cheh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "16",
+    "t": "szesnaście (szesnasty)",
+    "pron": "shes-NAHSH-cheh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "17",
+    "t": "siedemnaście (siedemnasty)",
+    "pron": "sheh-dem-NAHSH-cheh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "18",
+    "t": "osiemnaście (osiemnasty)",
+    "pron": "oh-shem-NAHSH-cheh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "19",
+    "t": "dziewiętnaście (dziewiętnasty)",
+    "pron": "jev-yent-NAHSH-cheh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "20",
+    "t": "dwadzieścia (dwudziesty)",
+    "pron": "dva-JESH-cha",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "21",
+    "t": "dwadzieścia jeden (dwudziesty pierwszy)",
+    "pron": "dvah-DZHESH-chah YEH-dehn",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "22",
+    "t": "dwadzieścia dwa (dwudziesty drugi)",
+    "pron": "dvah-DZHESH-chah dvah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "23",
+    "t": "dwadzieścia trzy (dwudziesty trzeci)",
+    "pron": "dvah-DZHESH-chah tshih",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "30",
+    "t": "trzydzieści (trzydziesty)",
+    "pron": "tzhi-JESH-chee",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "40",
+    "t": "czterdzieści (czterdziesty)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "50",
+    "t": "pięćdziesiąt (pięćdziesiąty)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "60",
+    "t": "sześćdziesiąt (sześćdziesiąty)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "70",
+    "t": "siedemdziesiąt (siedemdziesiąty)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "80",
+    "t": "osiemdziesiąt (osiemdziesiąty)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "90",
+    "t": "dziewięćdziesiąt (dziewięćdziesiąty)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100",
+    "t": "sto (setny)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "200",
+    "t": "dwieście (dwusetny)",
+    "pron": "dvyesh-SHCHEH",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "300",
+    "t": "trzysta (trzysetny)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "400",
+    "t": "czterysta (czterysetny)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "500",
+    "t": "pięćset (pięćsetny)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "600",
+    "t": "sześćset (sześćsetny)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "700",
+    "t": "siedemset (siedemsetny)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "800",
+    "t": "osiemset (osiemsetny)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "900",
+    "t": "dziewięćset (dziewięćsetny)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1000",
+    "t": "tysiąc (tysięczny)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2000",
+    "t": "dwa tysiące (dwutysięczny)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1 000 000",
+    "t": "milion (milionowy)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "number _____",
+    "t": "numer _____",
+    "pron": null,
+    "note": "train, bus, etc.",
+    "section": "Numbers"
+   },
+   {
+    "en": "half",
+    "t": "pół/połowa",
+    "pron": "poow/powova",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "less",
+    "t": "mniej",
+    "pron": "mnyay",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "more",
+    "t": "więcej",
+    "pron": "VYEN-tsay",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "now",
+    "t": "teraz",
+    "pron": "tehras",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "later",
+    "t": "później",
+    "pron": "poozniehy",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "morning",
+    "t": "rano",
+    "pron": "ranoh",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "afternoon",
+    "t": "popołudnie",
+    "pron": "popo-oodnye",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "evening",
+    "t": "wieczór",
+    "pron": "viehtzoor",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "night",
+    "t": "noc",
+    "pron": "nohtz",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "today",
+    "t": "dziś/dzisiaj",
+    "pron": "jeesh",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "yesterday",
+    "t": "wczoraj",
+    "pron": "f-chore-eye",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "tomorrow",
+    "t": "jutro",
+    "pron": "yoo-troh",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "this week",
+    "t": "w tym tygodniu",
+    "pron": "f tyhm tyghodnioo",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "last week",
+    "t": "w poprzednim/zeszłym tygodniu",
+    "pron": "f pohp-shed-neem tyghodnioo",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "next week",
+    "t": "w następnym/przyszłym tygodniu",
+    "pron": "v nastenpnym tyghodnioo",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "Monday",
+    "t": "poniedziałek",
+    "pron": "poniedziawehck",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "Tuesday",
+    "t": "wtorek",
+    "pron": "vtorehck",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "Wednesday",
+    "t": "środa",
+    "pron": "shrodah",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "Thursday",
+    "t": "czwartek",
+    "pron": "chvartehck",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "Friday",
+    "t": "piątek",
+    "pron": "piontehck",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "Saturday",
+    "t": "sobota",
+    "pron": "sobota",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "Sunday",
+    "t": "niedziela",
+    "pron": "nyehjehla",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "January",
+    "t": "styczeń",
+    "pron": "stitshen",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "February",
+    "t": "luty",
+    "pron": "loot-ay",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "March",
+    "t": "marzec",
+    "pron": "mazhehtz",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "April",
+    "t": "kwiecień",
+    "pron": "kviehtziehn",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "May",
+    "t": "maj",
+    "pron": "mai",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "June",
+    "t": "czerwiec",
+    "pron": "chehrviehts",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "July",
+    "t": "lipiec",
+    "pron": "lipiehts",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "August",
+    "t": "sierpień",
+    "pron": "siehrpiehn",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "September",
+    "t": "wrzesień",
+    "pron": "vjehciehn",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "October",
+    "t": "październik",
+    "pron": "pazchiehrnick",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "November",
+    "t": "listopad",
+    "pron": "listohpaht",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "December",
+    "t": "grudzień",
+    "pron": "grootziehn",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "black",
+    "t": "czarny",
+    "pron": "char-nay",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "white",
+    "t": "biały",
+    "pron": "bee-ah-way",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "gray",
+    "t": "szary",
+    "pron": "sha-ray",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "red",
+    "t": "czerwony",
+    "pron": "chair-vo-nay",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "blue",
+    "t": "niebieski",
+    "pron": "nyeh-bee-es-kee",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "yellow",
+    "t": "żółty",
+    "pron": "zhoh-tay",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "green",
+    "t": "zielony",
+    "pron": "zhielony",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "orange",
+    "t": "pomarańczowy",
+    "pron": "po-mar-an-cho-vay",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "pink",
+    "t": "różowy",
+    "pron": "roo-zho-vay",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "brown",
+    "t": "brązowy",
+    "pron": "braw-zho-vay",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "German",
+    "t": "niemiecki",
+    "pron": "nyemyetskee",
+    "note": null,
+    "section": "Languages"
+   },
+   {
+    "en": "English",
+    "t": "angielski",
+    "pron": "anghyelskee",
+    "note": null,
+    "section": "Languages"
+   },
+   {
+    "en": "French",
+    "t": "francuski",
+    "pron": "frantsooskee",
+    "note": null,
+    "section": "Languages"
+   },
+   {
+    "en": "Spanish",
+    "t": "hiszpański",
+    "pron": "hishpanskee",
+    "note": null,
+    "section": "Languages"
+   },
+   {
+    "en": "Italian",
+    "t": "włoski",
+    "pron": "vwoskee",
+    "note": null,
+    "section": "Languages"
+   },
+   {
+    "en": "Russian",
+    "t": "rosyjski",
+    "pron": "rhoseeyskee",
+    "note": null,
+    "section": "Languages"
+   },
+   {
+    "en": "car",
+    "t": "samochód, auto",
+    "pron": "sah-MOH-khoot, AW-toh",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "taxi",
+    "t": "taksówka",
+    "pron": "tahk-SOOV-kah",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "bus",
+    "t": "autobus",
+    "pron": "aw-TOH-boos",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "van",
+    "t": "van",
+    "pron": null,
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "truck",
+    "t": "ciężarówka",
+    "pron": "chahn-zhah-ROOV-kah",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "trolley",
+    "t": "wózek",
+    "pron": "VOO-zehk",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "tram",
+    "t": "tramwaj",
+    "pron": "TRAHM-vai",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "train",
+    "t": "pociąg",
+    "pron": "POH-chohnk",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "subway",
+    "t": "metro",
+    "pron": "MEH-troh",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "ship",
+    "t": "statek",
+    "pron": "STAH-tehk",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "boat",
+    "t": "łódź",
+    "pron": "wooch",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "ferry",
+    "t": "prom",
+    "pron": "prohm",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "helicopter",
+    "t": "helikopter",
+    "pron": "heh-lee-KOHP-tehr",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "airplane",
+    "t": "samolot",
+    "pron": "sah-MOH-loht",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "airline",
+    "t": "linia lotnicza",
+    "pron": "LEE-nyah loht-NYEE-chah",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "bicycle",
+    "t": "rower",
+    "pron": "ROH-vehr",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "motorcycle",
+    "t": "motocykl; motor",
+    "pron": "moh-TOH-tsihkl",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "carriage",
+    "t": "kareta",
+    "pron": "kah-REH-tah",
+    "note": "led by horses",
+    "section": "Transportation"
+   },
+   {
+    "en": "railway (or tram, metro ) carriage",
+    "t": "wagon",
+    "pron": "Va-gone",
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "time table, schedule",
+    "t": "rozkład jazdy [wheeled], rozkład lotów [by air]",
+    "pron": "ROHZ-kwahd YAHZ-dih / ROHZ-kwahd LOH-toov",
+    "note": null,
+    "section": "Timetable"
+   },
+   {
+    "en": "route",
+    "t": "trasa",
+    "pron": "TRAH-sah",
+    "note": null,
+    "section": "Timetable"
+   },
+   {
+    "en": "from where",
+    "t": "skąd, od",
+    "pron": "skohnt / ot",
+    "note": null,
+    "section": "Timetable"
+   },
+   {
+    "en": "where to",
+    "t": "dokąd, do",
+    "pron": "dohkont / doh",
+    "note": null,
+    "section": "Timetable"
+   },
+   {
+    "en": "departure",
+    "t": "wyjazd, odjazd [wheeled], wylot, odlot [by air]",
+    "pron": "veeyazd / odyazd / veelot",
+    "note": null,
+    "section": "Timetable"
+   },
+   {
+    "en": "arrival",
+    "t": "przyjazd [wheeled], przylot [by air]",
+    "pron": "pshiyazd / pzheelot",
+    "note": null,
+    "section": "Timetable"
+   },
+   {
+    "en": "hour, time, date",
+    "t": "godzina (godz., godzheena), czas, data",
+    "pron": "chas / dahtah",
+    "note": null,
+    "section": "Timetable"
+   },
+   {
+    "en": "holidays, Easter",
+    "t": "w dzień świąteczny (w dni świąteczne), w święta, w Wielkanoc",
+    "pron": null,
+    "note": null,
+    "section": "Timetable"
+   },
+   {
+    "en": "at night",
+    "t": "nocą",
+    "pron": "nots-oh",
+    "note": null,
+    "section": "Timetable"
+   },
+   {
+    "en": "stop",
+    "t": "przystanek",
+    "pron": "pshi-STA-neck",
+    "note": null,
+    "section": "Timetable"
+   },
+   {
+    "en": "station",
+    "t": "stacja, dworzec",
+    "pron": "stats-ya / dvo-zhets",
+    "note": null,
+    "section": "Timetable"
+   },
+   {
+    "en": "regular connection",
+    "t": "kurs osobowy, kurs zwykły",
+    "pron": "KURS oh-so-BOH-vih / KURS z-WIHK-wih",
+    "note": null,
+    "section": "Timetable"
+   },
+   {
+    "en": "accelerated connection",
+    "t": "kurs pośpieszny",
+    "pron": "KURS pohsh-PYES-nih",
+    "note": null,
+    "section": "Timetable"
+   },
+   {
+    "en": "connection",
+    "t": "połączenie",
+    "pron": "po-woh-CHEN-eeh",
+    "note": null,
+    "section": "Timetable"
+   },
+   {
+    "en": "change",
+    "t": "przesiadka",
+    "pron": "PSHE-syahd-kah",
+    "note": null,
+    "section": "Timetable"
+   },
+   {
+    "en": "find",
+    "t": "wyszukaj, szukaj, znajdź",
+    "pron": "vih-SHUH-kai, SHUH-kai, znaij",
+    "note": null,
+    "section": "Timetable"
+   },
+   {
+    "en": "How much is a ticket to _____?",
+    "t": "Ile kosztuje bilet do _____? (eeleh koshtooyeh bee-let doh...)",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "One ticket to _____, please.",
+    "t": "Proszę jeden bilet do _____. (prosheh yeh-dehn bee-let doh...)",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where does this train/bus go?",
+    "t": "Dokąd jedzie ten pociąg/autobus? (doh-kohnt ye-dzheh tehn pochyonk/aw-toh-boos)",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where does the train/bus to _____ depart from?",
+    "t": "Skąd odjeżdża pociąg/autobus do _____? (skohnt ohd-yeshch-ah pochyonk/aw-toh-boos doh...)",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Does this train/bus stop in _____?",
+    "t": "Czy ten pociąg/autobus staje w _____? (chi tehn pochyonk/aw-toh-boos stah-yeah f...)",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "When does the train/bus for _____ leave?",
+    "t": "Kiedy odjeżdża pociąg/autobus do _____? (kyeh-dee ohd-yeshch-ah pochyonk/aw-toh-boos doh...)",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "What time (when) will this train/bus arrive in _____?",
+    "t": "O której (kiedy) ten pociąg/autobus przyjeżdża do _____? (o ktooray (kyeah-dee) tehn pochyonk/aw-toh-boos pshi-yeah-shchah doh...)",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "domestic",
+    "t": "krajowy (krah-yoh-vee)",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "international",
+    "t": "międzynarodowy (myen-dzheeh-nah-roh-doh-wee)",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "ticket",
+    "t": "bilet (bee-let)",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "check the ticket",
+    "t": "kasować bilet (kah-soh-vahch bee-let)",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "reservation",
+    "t": "rezerwacja (reh-zehr-vats-yah)",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "1st (2nd) class",
+    "t": "pierwsza/druga klasa (pyer-fshah / droo-gah klah-sah)",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "entrance",
+    "t": "wejście (vey-shcheh)",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "exit",
+    "t": "wyjście (vy-shcheh)",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "train",
+    "t": "pociąg (pochyonk)",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "platform",
+    "t": "peron (peh-rohn)",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "track",
+    "t": "tor (tohr)",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "train car",
+    "t": "wagon (vagone)",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "train compartment",
+    "t": "przedział (pshe-dzhahw)",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "place",
+    "t": "miejsce (myey-stseh)",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "row",
+    "t": "rząd (zhont)",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "place near window",
+    "t": "miejsce przy oknie (myey-stseh pshi ok-neeh)",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "for (no) smoking",
+    "t": "dla (nie)palących (dlah nye-pahlontsih)",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "sitting place",
+    "t": "miejsce siedzące (myey-stseh sye-dzatseh)",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "lying/sleeping place",
+    "t": "miejsce leżące/sypialne (myey-stseh lezhontseh/sipyalneh)",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "How do I get to _____?",
+    "t": "Jak dostać się do _____?",
+    "pron": "Yak dostach syen do",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the train station?",
+    "t": "...stacji kolejowej?",
+    "pron": "STA-tsee ko-leh-YOH-weh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the bus station?",
+    "t": "...dworca autobusowego?",
+    "pron": "DVOR-tsa ow-TO-boos-vay-guh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the airport?",
+    "t": "...lotniska?",
+    "pron": "lot-NEE-ska",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...downtown?",
+    "t": "...centrum?",
+    "pron": "TSEN-troom",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the youth hostel?",
+    "t": "...schroniska młodzieżowego?",
+    "pron": "skhro-NEE-sko mwo-dzje-ZHO-we-guh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the _____ hotel?",
+    "t": "...hotelu _____?",
+    "pron": "ho-TEL-oo",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...American consulate?",
+    "t": "amerykańskiego konsulatu?",
+    "pron": "a-meh-ree-KAN-skje-guh kon-soo-LAH-too",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Where are there a lot of...",
+    "t": "Gdzie znajdę dużo...",
+    "pron": "g-DZYEH ZNAY-den DOO-zho",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...hotels?",
+    "t": "...hoteli?",
+    "pron": "ho-TEL-oo",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...restaurants?",
+    "t": "...restauracji?",
+    "pron": "rest-aw=RATS-yee",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...bars?",
+    "t": "...barów?",
+    "pron": "BAR-ov",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...sites to see?",
+    "t": "...miejsc do zwiedzenia?",
+    "pron": "myesch do zvje-DZEN-yah",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...museums?",
+    "t": "...muzeów?",
+    "pron": "moo-ZEH-ov",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Can you show me on the map?",
+    "t": "Czy może pan/pani pokazać mi na mapie?",
+    "pron": "Chih MOZH-eh PAHN/PAHN-ee po=ka-ZACH mee na MAP-jeh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "street",
+    "t": "ulica",
+    "pron": "oo-LEE-tsa",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "avenue",
+    "t": "aleja",
+    "pron": "ah-LEH-yah",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "road",
+    "t": "droga",
+    "pron": "DROH-gah",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "boulevard",
+    "t": "bulwar",
+    "pron": "BOOL-vahr",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "highway",
+    "t": "autostrada (OW-to-stra-duh)",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "place",
+    "t": "plac (plahts)",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "round",
+    "t": "rondo (RON-do)",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "bridge",
+    "t": "most",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn left",
+    "t": "Skręć w lewo.",
+    "pron": "skrech vuh LEH-vo",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn right",
+    "t": "Skręć w prawo.",
+    "pron": "skrech vuh PRAH-vo",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "left",
+    "t": "lewo",
+    "pron": "LEH-vo",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "right",
+    "t": "prawo",
+    "pron": "PRAH-vo",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "straight ahead",
+    "t": "prosto",
+    "pron": "PROS-to",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "towards the _____",
+    "t": "w kierunku _____",
+    "pron": "vuh kje-ROON-koo",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "past the _____",
+    "t": "minąć _____",
+    "pron": "mee-NOHTCH",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "before the _____",
+    "t": "przed _____",
+    "pron": "pshed",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Watch for the _____.",
+    "t": "uważaj na _____.",
+    "pron": "OO-vah-zhay nah",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "intersection",
+    "t": "skrzyżowanie",
+    "pron": "skshee-zho-VAH-nyeh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "north",
+    "t": "północ (Pn.)",
+    "pron": "POHW-nohts",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "south",
+    "t": "południe (Pd.)",
+    "pron": "po-WOOD-nyeh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "east",
+    "t": "wschód (Wsch.)",
+    "pron": "wskhot",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "west",
+    "t": "zachód (Zach.)",
+    "pron": "za-KHOT",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "uphill",
+    "t": "pod górę",
+    "pron": "pot gore",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "downhill",
+    "t": "w dół",
+    "pron": "vuh DOHW",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Taxi!",
+    "t": "Taxi!, Taksówka! (TAHK-see, tahk-SOV-kah)",
+    "pron": null,
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me to _____, please.",
+    "t": "Proszę mnie zawieźć do ______.",
+    "pron": "PRO-she mnjeh zav-YEZHTCH do",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "How much does it cost to get to _____?",
+    "t": "Ile kosztuje przejazd do _____?",
+    "pron": "EE-leh kosh-TOO-yeh pshe-YAHZD do",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me there, please.",
+    "t": "Proszę mnie tam zawieźć.",
+    "pron": "PRO-she mnjeh tam zav-YEZHTCH",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Do you have any rooms available?",
+    "t": "Czy są wolne pokoje?",
+    "pron": "Chih so VOL-neh po-KO-yeh",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "How much is a room for one person/two people?",
+    "t": "Ile kosztuje pokój dla jednej osoby/dwóch osób?",
+    "pron": "EEl-eh kosh-TOO-yeh PO-kooy dlah YED-neh osobih/dvokh o-SOB",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Does the room come with...",
+    "t": "Czy ten pokój jest z...",
+    "pron": "Chih ten PO-kooy jest zeh",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bedsheets?",
+    "t": "...prześcieradłami?",
+    "pron": "pshe-SHYE-rad-wah-mee",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a bathroom?",
+    "t": "...łazienką?",
+    "pron": "wah-ZYEHN-koh",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a bath?",
+    "t": "...wanną?",
+    "pron": "VAHN-noh",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a shower?",
+    "t": "...prysznicem?",
+    "pron": "prish-NEE-tsem",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a telephone?",
+    "t": "...telefonem?",
+    "pron": "te-le-FON-ehm",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a TV?",
+    "t": "...telewizorem?",
+    "pron": "te-le-vee-ZOR-ehm",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "May I see the room (first)?",
+    "t": "Czy mogę (najpierw) zobaczyć pokój?",
+    "pron": "Chih MOH-geh (NAY-pjerw) zo-BAH-tchihch PO-kooy",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have anything quieter?",
+    "t": "Czy jest jakiś cichszy?",
+    "pron": "Chih yest YAH-keesh TSIKH-shee",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bigger?",
+    "t": "...większy?",
+    "pron": "VYENK-shee",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cleaner?",
+    "t": "...czystszy?",
+    "pron": "CHIHST-shee",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cheaper?",
+    "t": "...tańszy?",
+    "pron": "TAN-shee",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "Dobrze. Wezmę go.",
+    "pron": "DOB-she VEZ-men go",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I will stay for _____ night(s).",
+    "t": "Zostanę na _____ noc(e/y).",
+    "pron": "Zo-STAH-ne nah ____ nots(eh/ih)",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you suggest another hotel?",
+    "t": "Czy może pan/pani polecić inny hotel?",
+    "pron": "Chih MOH-zhuh PAHN/PAHN-ee po-LEH-tsitch EEN-ih hotel",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have a safe?",
+    "t": "Czy jest tu sejf?",
+    "pron": "Chih jest too seyf",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Where is/are locker(-s)?",
+    "t": "Gdzie jest/są szatnia/szatnie?",
+    "pron": "g-DZYEH jest/so SHAT-nyah/SHAT-nyeh",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Is breakfast/supper included?",
+    "t": "Czy śniadanie/kolacja jest wliczone?",
+    "pron": "Chih shnyah-DAH-nyeh/ko-LAH-tsyah vlih-TCHO-neh",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "What time is breakfast/supper?",
+    "t": "O której godzinie jest śniadanie/kolacja?",
+    "pron": "O KTO-rey godzinye yest hnyah-DAH-nyeh/ko-LAH-tsyah",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Please clean my room.",
+    "t": "Proszę posprzątać mój pokój.",
+    "pron": "PRO-she POs-psha-tatch moy PO-kooy",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you wake me at _____?",
+    "t": "Czy może mnie pan/pani obudzić o _____?",
+    "pron": "Chih MO-zhe mnjeh PAHN/PAHN-ee o-BOO-dzitch o",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I want to check out.",
+    "t": "Chcę się wymeldować.",
+    "pron": "Khtse shye vih-MEL-do-vatch",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you accept American/Australian/Canadian dollars?",
+    "t": "Czy mogę zapłacić amerykańskimi/australijskimi/kanadyjskimi dolarami?",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept credit cards?",
+    "t": "Czy mogę zapłacić kartą (kredytową)?",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change money for me?",
+    "t": "Czy mogę wymienić pieniądze?",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get money changed?",
+    "t": "Gdzie mogę wymienić pieniądze?",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change a traveler's check for me?",
+    "t": "Czy może pan/pani wymienić mi czek podróżny?",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get a traveler's check changed?",
+    "t": "Gdzie mogę wymienić czek podróżny?",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "What is the exchange rate?",
+    "t": "Jaki jest kurs wymiany?",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where is an automatic teller machine (ATM)?",
+    "t": "Gdzie jest bankomat?",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change me this for coins?",
+    "t": "Czy może mi pan/pani wymienić to na monety?",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "eat",
+    "t": "jeść (yehshch)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "food",
+    "t": "jedzenie",
+    "pron": "yeh-DZEN-yeh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "A table for one person/two people, please.",
+    "t": "Poproszę stolik dla jednej osoby/dwóch osób.",
+    "pron": "po-PRO-she STO-leek dlaj YED-ney o-SO-bih/DVOKH o-SOB",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look at the menu, please?",
+    "t": "Czy mogę zobaczyć menu?",
+    "pron": "Chih MO-ge zo-BA-chihtch ME-nee",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a house specialty?",
+    "t": "Czy jest specjalność lokalu?",
+    "pron": "Chih jest spets-YAHL-noshch lo-KAH-lee",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I'm a vegetarian.",
+    "t": "Jestem wegetarianinem.",
+    "pron": "Yestem vege-tar-ian-em",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat meat.",
+    "t": "Nie jem mięsa.",
+    "pron": "Nyeh jehm MYEN-sa",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can you make it \"lite\", please?",
+    "t": "Czy mogłoby to być podane \"dietetycznie\" (mniej oleju/masła/smalcu)?",
+    "pron": "Chih mo-GWO=bih to bihtch po=DAH-ne \"DJE-te-tihtch-nyeh\" (mnyeh o-LEY-oo/MA-swa/SHMAL-tsoo)",
+    "note": "less oil/butter/lard",
+    "section": "Eating"
+   },
+   {
+    "en": "fixed-price meal",
+    "t": "Table d'hôte",
+    "pron": "TAH-bluh DOHT",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "à la carte",
+    "t": "z karty, z menu (zeh KAR-tee, zeh ME-nee)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "breakfast",
+    "t": "śniadanie",
+    "pron": "shnyah-DAHN-yeh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "lunch",
+    "t": "drugie śniadanie/obiad/lunch",
+    "pron": "DROO-gjeh shnyah-DAHN-yeh/ob-YAD",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "dinner",
+    "t": "obiad/kolacja(supper) (ob-YAD/ko-LATS-ya)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want _____.",
+    "t": "Poproszę _____.",
+    "pron": "po-PRO-she",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want a dish containing _____.",
+    "t": "Poproszę danie z _____.",
+    "pron": "po-PRO-she DAHN-yeh zeh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "chicken",
+    "t": "kurczaka",
+    "pron": "koor-TCHA-ka",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beef",
+    "t": "wołowiny",
+    "pron": "vo-wo-WEE-nih",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "fish",
+    "t": "ryby",
+    "pron": "RIH-bih",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "ham",
+    "t": "szynką",
+    "pron": "SHIN-koh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "sausage",
+    "t": "parówką, kiełbasą (pa-ROV-koh, kjew-BA-sa)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "cheese",
+    "t": "serem",
+    "pron": "SER-em",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "egg, eggs",
+    "t": "jajkiem",
+    "pron": "YAY-kjem",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salad",
+    "t": "sałatką",
+    "pron": "sa-WAT-koh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) vegetables",
+    "t": "(świeże) warzywa",
+    "pron": "(SHVYEH-zheh) var-ZIH-va",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) fruit",
+    "t": "(świeże) owoce",
+    "pron": "(SHVYEH-zheh) o-VO-tseh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "bread",
+    "t": "chleb",
+    "pron": "khleb",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "bun, roll",
+    "t": "bułka",
+    "pron": "BOOW-ka",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "toast",
+    "t": "tost",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "noodles",
+    "t": "makaron",
+    "pron": "mah-kah-RON",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "rice",
+    "t": "ryż",
+    "pron": "rihzh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "potato",
+    "t": "ziemniak, kartofel",
+    "pron": "ZJEM-nyak / kar-TA-fel",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beans",
+    "t": "fasola",
+    "pron": "fa-SO-la",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "pea",
+    "t": "groch, groszek (grokh, GRO-shek)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "onion",
+    "t": "cebula",
+    "pron": "tse-BOO-la",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "sour cream",
+    "t": "śmietana",
+    "pron": "SHMYEH-ta-na",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "red/green pepper",
+    "t": "czerwona/zielona paprika",
+    "pron": "tcher-VO-na/zje-LO-na pa-PREE-ka",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a glass of _____?",
+    "t": "Poproszę szklankę _____?",
+    "pron": "po-PRO-she SHKLAN-ke",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a cup of _____?",
+    "t": "Poproszę kubek _____?",
+    "pron": "po-PRO-she KOO-bek",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a bottle of _____?",
+    "t": "Poproszę butelkę _____?",
+    "pron": "po-PRO-she boo-TEHL-ke",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "coffee",
+    "t": "...kawy",
+    "pron": "KAH-vih",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": "...herbaty",
+    "pron": "her-BAH-tih",
+    "note": "drink",
+    "section": "Eating"
+   },
+   {
+    "en": "mint",
+    "t": "mięta",
+    "pron": "MYE-ta",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "sugar",
+    "t": "cukier",
+    "pron": "TSOO-kyer",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "juice",
+    "t": "sok",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(bubbly) water",
+    "t": "woda (gazowana)",
+    "pron": "VOH-da (gah-zo-VA-na)",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beer",
+    "t": "piwo",
+    "pron": "PEE-vo",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "red/white wine",
+    "t": "czerwone/białe wino",
+    "pron": "tcher-VO-ne/BYA-we VEE-no",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have some _____?",
+    "t": "Czy mogę dostać trochę _____?",
+    "pron": "Chih MO-ge DO-statch TRO-khe",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salt",
+    "t": "...soli?",
+    "pron": "SO-lee",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "black pepper",
+    "t": "...pieprzu?",
+    "pron": "PYEH-pshee",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "butter",
+    "t": "...masła?",
+    "pron": "MAS-wa",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Excuse me, waiter?",
+    "t": "Przepraszam?",
+    "pron": "pshe-pra-sham",
+    "note": "getting attention of server",
+    "section": "Eating"
+   },
+   {
+    "en": "I'm finished.",
+    "t": "Skończyłem.",
+    "pron": "skon-CHIH-wem",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "It was delicious.",
+    "t": "Było bardzo dobre.",
+    "pron": "BIH-wo BAR-dzo DO-bre",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "The bill, please.",
+    "t": "Proszę rachunek.",
+    "pron": "PRO-she ra-KHOO-nek",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "A beer/two beers, please.",
+    "t": "Piwo/Dwa piwa proszę.",
+    "pron": "PEE-voh/dvah PEE-vah PROH-sheh",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A glass of red/white wine, please.",
+    "t": "Kieliszek czerwonego/białego wina proszę.",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "rum",
+    "t": "rum",
+    "pron": "ROOM",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "water",
+    "t": "woda",
+    "pron": "VOH-da",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "orange juice",
+    "t": "sok pomarańczowy",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Coke",
+    "t": "Kola (or Cola)",
+    "pron": "KO-lah",
+    "note": "soda",
+    "section": "Bars"
+   },
+   {
+    "en": "One more, please.",
+    "t": "Jeszcze raz proszę.",
+    "pron": "YESH-cheh ras PROHsheh(n)",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Another round, please.",
+    "t": "Jeszcze jedną kolejkę proszę.",
+    "pron": "YESH-cheh YED-nohm ko-LEH-keh(n) PROH-sheh",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "When is closing time?",
+    "t": "O której zamykacie?",
+    "pron": "oh KTOO-ray zah-mih-KAH-tsheh",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have this in my size?",
+    "t": "Czy jest w moim rozmiarze?",
+    "pron": "tchih yes v MO-eem ros-MIAH-zhe",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "How much is this?",
+    "t": "Ile to kosztuje?",
+    "pron": "EE-leh toh kosh-TOO-yeh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Price.",
+    "t": "Cena.",
+    "pron": "TSE-na",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "That's too expensive.",
+    "t": "Za drogo.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Would you take _____?",
+    "t": "Czy weźmiesz _____?",
+    "pron": "tchih VEZH-mesh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "expensive",
+    "t": "drogo",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "cheap",
+    "t": "tanio",
+    "pron": "TAH-nyoh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I can't afford it.",
+    "t": "Nie stać mnie.",
+    "pron": "nye statsh mnyeh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I don't want it.",
+    "t": "Nie chcę tego.",
+    "pron": "nye khtseh(n) TEH-goh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I'm not interested.",
+    "t": "Nie jestem zainteresowany. (..)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "W porządku, biorę.",
+    "pron": "...f po-ZHOHNT-koo...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Can I have a bag?",
+    "t": "Czy mogę dostać siatkę?",
+    "pron": "chih MOH-geh(n) DO-statch SYOH(N)-tkeh(n)",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I need...",
+    "t": "Potrzebuję...",
+    "pron": "poh-tscheh-BOO-yeh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...toothpaste.",
+    "t": "...pastę do zębów.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a toothbrush.",
+    "t": "...szczoteczkę do zębów.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...soap.",
+    "t": "...mydło.",
+    "pron": "MOOD-woh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...shampoo.",
+    "t": "...szampon.",
+    "pron": "SHAHM-pohn",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...pain reliever.",
+    "t": "...środek przeciwbólowy (na przykład aspirynę lub ibuprofen).",
+    "pron": "...",
+    "note": "e.g., aspirin or ibuprofen",
+    "section": "Shopping"
+   },
+   {
+    "en": "...cold medicine.",
+    "t": "...lekarstwo na przeziębienie.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...stomach medicine.",
+    "t": "...lekarstwo na żołądek.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a razor.",
+    "t": "...maszynkę do golenia.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an umbrella.",
+    "t": "...parasol.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...sunblock lotion.",
+    "t": "...krem przeciwsłoneczny.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a postcard.",
+    "t": "...pocztówkę.",
+    "pron": "poch-TOOF-keh(n)",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...postage stamps.",
+    "t": "...znaczki pocztowe.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...batteries.",
+    "t": "...baterie.",
+    "pron": "bah-TEH-ryeh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...writing paper.",
+    "t": "...papier listowy.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a pen.",
+    "t": "...długopis.",
+    "pron": "doo-goh-pees",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I want to rent a car.",
+    "t": "Chciałbym wynająć samochód.",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Can I get insurance?",
+    "t": "Czy mogę dostać ubezpieczenie?",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "stop",
+    "t": "stop",
+    "pron": null,
+    "note": "on a street sign",
+    "section": "Driving"
+   },
+   {
+    "en": "one way",
+    "t": "ulica jednokierunkowa",
+    "pron": "yed-noh-kje-roon-KOO-vah",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "yield",
+    "t": "podporządkowana",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "no parking",
+    "t": "zakaz parkowania",
+    "pron": "ZAH-kahz pahr-koh-VAH-nyah",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "speed limit",
+    "t": "ograniczenie prędkości",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "gas (petrol) station",
+    "t": "stacja benzynowa",
+    "pron": "STAH-tsyah behn-zih-NOH-vah",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "petrol",
+    "t": "paliwo",
+    "pron": "pah-LEE-voh",
+    "note": "any kind - in general",
+    "section": "Driving"
+   },
+   {
+    "en": "unleaded gasoline",
+    "t": "benzyna bezołowiowa",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "diesel",
+    "t": "diesel, olej napędowy (ON), inform. ropa",
+    "pron": "dee-zehl / ROH-pah",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "motor oil",
+    "t": "olej silnikowy",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "I haven't done anything wrong.",
+    "t": "Nie zrobiłem nic złego.",
+    "pron": "nyeh zroh-BEE-veem neets ZWEH-goh",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "It was a misunderstanding.",
+    "t": "To było nieporozumienie.",
+    "pron": "toh BIH-wo nye-poh-roh-zoo-MYEH-nyeh",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Where are you taking me?",
+    "t": "Dokąd mnie zabieracie?",
+    "pron": "DOH-kohnt mnyeh zah-bieh-RAH-tsyeh",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Am I under arrest?",
+    "t": "Czy jestem aresztowany?",
+    "pron": "...",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I am an American/Australian/British/Canadian citizen.",
+    "t": "Jestem obywatelem amerykańskim/australijskim/brytyjskim/kanadyjskim.",
+    "pron": "...",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to the American embassy/consulate.",
+    "t": "Chcę rozmawiać z ambasadą/konsulatem amerykańskim.",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk via an English translator.",
+    "t": "Chcę rozmawiać przez tłumacza języka angielskiego.",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Can I just pay a fine now?",
+    "t": "Czy mogę po prostu teraz zapłacić karę?",
+    "pron": "...",
+    "note": null,
+    "section": "Authority"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

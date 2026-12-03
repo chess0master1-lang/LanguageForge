@@ -1,0 +1,27 @@
+{
+ "id": "pau",
+ "name": "Palauan",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "pau",
+ "countries": [
+  {
+   "name": "Palau",
+   "iso2": "PW",
+   "share": 74,
+   "cldrStatus": "official",
+   "url": "https://en.wikivoyage.org/wiki/Palau",
+   "rev": 5325308,
+   "respect": [
+    "Palauans have been known throughout history for their hospitality. Many Palauans are very understanding, realize cultural differences, and easily give respect for foreign visitors. Be sure, however, to always pay respect to the local culture. As with any other ethnic group, rude remarks or any form of prejudice against the local culture is not taken kindly. Palauans can be just as angry and rude as they are kind. As long as you do not disrespect the culture, violate historic areas, pollute, or harm the ocean in any way, you will find the local atmosphere very laid back and easy going."
+   ],
+   "talk": [
+    "English and Palauan are the official languages, although some islands also give official status to their own languages. The state of Angaur is actually the only place in the world where Japanese is an official language, as Japan has no official language."
+   ]
+  }
+ ],
+ "phrasebook": null,
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

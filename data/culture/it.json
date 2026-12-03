@@ -1,0 +1,3050 @@
+{
+ "id": "it",
+ "name": "Italian",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "it",
+ "countries": [
+  {
+   "name": "Italy",
+   "iso2": "IT",
+   "share": 95,
+   "cldrStatus": "official",
+   "url": "https://en.wikivoyage.org/wiki/Italy",
+   "rev": 5440980,
+   "respect": [
+    "Italy has a reputation for being a welcoming country and Italians are friendly and courteous, as well as very used to small talk and interacting with foreigners.",
+    "Although this is a very broad generalisation, Italians in the North are perceived to be much more reserved compared to Italians in the South.",
+    "Despite stereotypes, it is uncommon for Italians to strike up conversations with strangers. Acting too familiar with someone can cause someone to be uncomfortable.",
+    "Italians are generally neutral communicators. They make efforts to be polite and respectful, but they are quite comfortable with speaking their minds. Sure, Italians are known for being sociable and talkative, but you should make every effort to be tactful with your words. Just because they seem confident does not mean that they are difficult to offend.",
+    "It is common for Italians to ask people personal questions and give people advice on all kinds of things. You can expect to be showered with lots of advice on what you're doing, what you're wearing, how to take care of your home, asked questions about your life story and background, what to see and not see, and so on. Try not to get upset or annoyed at this because the information that Italians convey is meant to help you in a good way, not a bad way. As a foreigner, you may not fully experience this, but know that this is common.",
+    "Italian society is less formal compared to other European countries, especially when it comes to introductions. For instance, it's common for Italians to introduce people to friends in a casual manner. That said, when entering a business establishment like a shop or restaurant, you must always greet the staff with a buongiorno (in the daytime) or buonasera (at night). To not do so is considered to be very rude.",
+    "In conversational settings, it is very common for people to interrupt or talk over one another. Shouting to make oneself heard is common, as is the use of animated hand gestures and swear words. What may seem like a shouting match in public may actually be a passionate conversation!",
+    "Italians are very proud of their language and people will become noticeably more aloof if you approach them speaking English. Immediately conversing in English with someone may be seen as rude, but since the country receives so many visitors, Italians have gradually gotten used to being spoken to in English and are grudgingly tolerant of this. To get on someone's good side, you should ask someone if they speak English before communicating. If you wish to leave a lasting impression on someone, say Parla inglese? (pron. Par-Lah-Ing-Lay-Zay) to someone.",
+    "If you're looking to practice your Italian skills, do not worry if you're not fluent in or if you think you're bad at Italian; any knowledge of Italian (even if you just know two words) is bound to impress the locals.",
+    "Once a foreigner has mastered the language sufficiently, though, he/she will be required to start using polite forms of speech when addressing older folk, people who are not in their circle of friends, and any office/store clerk they come in contact with. In fact, using familiar verb and pronoun forms is rather rare except among friends, family, and sometimes peers. The Italian polite form of speech form uses the third singular person instead of the second person singular: \"Lei\" (also the word for \"she\", but used for both male and female as a formal way of saying \"you\") instead of \"tu\" (you [familiar]).",
+    "Italians greet family and close friends with two light kisses on the cheek. Males do, too. To avoid ending up kissing on the lips, first move to the right (kiss the other person on their left cheek) and then to the left. Other than that, the hand-shaking rules are the same as anywhere else in the western world.",
+    "You will notice that in general Italians are quite obsessed with fashion and they dress well even in informal situations (this is particularly true in big cities, especially Milan, being one of the world's fashion capitals). After all, Italian fashion is famous worldwide.",
+    "However, this doesn't mean that Italians wear a suit and expensive clothes all the time, but if you dress in the 'whatever is comfortable' kind of way (like flip-flops outside the beach, sneakers outside sport activities, pajamas-like sweatshirts etc.) you will be considered 'strange'. Even if most tourists in Italy wear sandals with socks and large short-sleeved shirts, most Italians make fun of them (but almost never will they insult people to their face).",
+    "Whole essays can be written about the Italians' relationships with clothes. Three of the most important observations:",
+    "Most Italians (especially young ones from the upper and upper-middle social class) are very appearance-conscious; don't be surprised or insulted if you are looked at askance for your 'eccentricity' in not wearing the latest customised jeans or boots.",
+    "It's important not to judge people in return by their choice of clothing. Styles do not necessarily carry the same connotations in Italy that they would in Britain or some other countries. A woman in stilettos, miniskirt and full makeup at eight in the morning is probably just going to work in a bank. Almost all youths lounge about in skin-tight tee-shirts and casually knotted knitwear (and are very perplexed by the response they get when they take their sense of style and grooming to a less 'sophisticated' climate).",
+    "Sometimes, clothing rules are written. To visit a church or religious site you will need to cover yourself up; no bare backs, chests, shoulders and sometimes no knees, either. Sometimes museums and other attractions can also be strict; no bathing costumes, for example. If you want to visit a church or religious site it's a good idea to take something to cover yourself up with; for example a jumper or large scarf. Some churches supply cover-ups, such as sarongs are loaned to men with shorts so that they can modestly conceal their legs. Even where there are no written rules, bare chests and large expanses of sunburnt skin are unacceptable away from beaches or sunbathing areas, whatever the temperature is. It is considered impolite for a man to wear a hat in a Catholic church. Many women will opt to cover their hair with a veil or shawl when going to church, as it used to be mandatory up until the 1960s, but these days it is completely optional.",
+    "Historically, Italians have shown frustration with their government due to reasons such as corruption, inefficiency, economic challenges, and political instability. It is not a societal taboo to discuss politics, but political discourse tends to be quite polarising.",
+    "Italians in general are modest about the role their country plays (or has played) in the world. This said, some aspects of Italian history (Benito Mussolini's fascist regime being one of them) are regarded with shame and dismay. Younger Italians may be more open about discussing such subjects, but the same cannot be said for older Italians. Fascism is out of mainstream Italian politics and is viewed with contempt and scorn.",
+    "Unlike in other parts of Europe, communism has no negative connotations in Italy. For several decades of the 20th century, Italy had the largest communist party in the western world. The Communist Party of Italy was independent of the Soviet Union and associated with good government, many cities have a piazza or major street named after its most important founding figure, Antonio Gramsci, and there are some people in Emilia-Romagna and Tuscany (two communist strongholds) who are nostalgic towards the party.",
+    "Italians are often portrayed as \"mobsters\" in popular culture. It's rude to perpetuate this stereotype and Italians often get tired of hearing of such stereotypes. Generally speaking, the mafia is a rather sensitive issue and many Italians prefer to not talk about it.",
+    "The North/South divide is a sensitive issue for some. Unless you have a heart for lengthy, prolonged debates, it would be wise to refrain from comparing the North and the South or bringing the subject up. It's a lot more sensitive in the South than it is in the North.",
+    "Italy has twenty provinces and some people in some provinces (for example, Veneto, South Tyrol, and Sicily) are sympathetic to full autonomy or secession from Italy. If anything regarding regional politics has been brought up, it's best to stay neutral unless you have a heart for lengthy, passionate debates.",
+    "Don't compare one city/region to another; doing so is quite crass and Italians may think you are trying to start an argument. Italians are quite proud of their home cities/regions.",
+    "Gay, lesbian, bisexual, and transgender persons in Italy may face legal challenges not experienced by non-LGBT residents. Both male and female same-sex sexual activity is legal in Italy, but same-sex couples and households headed by same-sex couples are not eligible for the same legal protections available to opposite-sex couples.",
+    "Italian opinions have changed and people are now more supportive of LGBT rights, but tend to be more conservative than other European nations. Tolerance of others is part of the doctrine of the Roman Catholic Church, which, at the same time, holds generally negative views of gay sex. Nevertheless, there is a significant liberal tradition, particularly in the North and in Rome. Conservative Italian politicians such as former Prime Minister Silvio Berlusconi have expressed opposition to increasing gay rights. A Eurobarometer survey published in December 2006 showed that 31% of Italians surveyed support same-sex marriage and 24% recognise same-sex couple's right to adopt (EU-wide average 44% and 33%). A 2007 poll found 45% support, 47% opposition and 8% unsure on the question of support for a civil partnership law for gays. Civil unions for same-sex couples were recognised in 2016, and public opinion on the acceptance of LGBT people as a whole remains fairly positive, with 70-80% of Italians believing homosexuality should be accepted by society.",
+    "While more information can be found on LGBT-specific websites, a brief summary of the situation is as follows: while violence is uncommon against openly gay people, some Italians are disturbed by public displays of affection from same-sex couples and stares are very possible. Some same-sex couples prefer to avoid public attention. As is the case elsewhere, the younger generations tend to be more tolerant than older folks, but assumptions should not be made in either direction.",
+    "Although most Italians are nominally Roman Catholic, contemporary Italy is in general a secular society, and most Italians are rather relaxed in their religious observances. Atheism and agnosticism are also not uncommon, particularly in traditionally left-wing areas in Central and Northern Italy. While not all Italians respect Catholic religious traditions, even many atheists do, and as a visitor, you should, especially in the South. Many Italian nationalists see Roman Catholicism as an integral part of the Italian national identity regardless of their own religiosity."
+   ],
+   "talk": [
+    "Italian (italiano) is the language spoken natively by most Italians. Standard Italian is largely based on the dialect of Tuscan spoken in Florence. Every region in Italy has a distinct native Italic language in addition to Italian that may or may not be spoken by locals, depending on the area. In Rome or Milan, the spoken language is nowadays usually Italian with some local influence, whereas in rural areas the local language is more common; though people usually speak italiano, too. Even though Italians call the native languages \"dialects\", they are separate languages, much like Chinese languages; they even have their own way of writing. Some of these languages also have their own rich literary traditions, the most important ones being Neapolitan, Venetian and Milanese.",
+    "German is the co-official language of South Tyrol, an autonomous region of the country. Many of South Tyrol's residents (68.6% according to the 2024 census) have German as their first language, but the use of German is gradually declining.",
+    "In northern Italy, there are small pockets of other Romance languages like Ladin, a Rhaeto-Romance language related to Switzerland's Romansh. Friulano, another Rhaeto-Romance language, is still spoken by an important minority in the border region near Austria and Slovenia. There are several Greek-speaking enclaves in the southern regions of Calabria and Puglia and there are an estimated 100,000 Albanian speakers in Apulia, Calabria and Sicily—some of whom have ancestors who migrated in the Middle Ages and thus speak the rather medieval-sounding Arberesh language. Some regions have additional official languages: German in Alto Adige/ South Tyrol, Slovene and German in Friuli-Venezia Giulia and French in Valle d'Aosta. Slovene is spoken near the Slovenian border and in Gorizia and Trieste. Most speakers of these minority languages also speak Italian.",
+    "English is spoken by shopkeepers and tour operators in tourist areas. Outside of the tourism industry, you are not guaranteed to find locals who are conversant in English, though if you haven't been to Italy since the 1990s or so, you'll find that much more English is spoken in cities like Rome and Florence as of 2024 than used to be the case. That said, efforts to speak Italian are often appreciated and likely to smoothen your visit considerably. Before speaking English, begin the conversation in Italian and ask in Italian if the person understands English. Always simplify and speak slowly when using English, especially if you are outside the touristy cities. Most people above 50 never studied English at school and they are very unlikely to know a single word in English. Younger people are more likely to know basic English, though often with a strong accent. Realistically, the only people who are likely to speak fluent English are the students who study foreign languages at university, and those who have lived abroad or travel abroad regularly for work. However, most people will make gestures to make themselves understood.",
+    "The Romance languages Spanish, French, Portuguese and Romanian are not widely spoken but are similar to Italian, so some words will be understood, especially in written form. In the northwesternmost region (Valle d'Aosta) there are French- and Franco-Provençal-speaking minorities. In neighboring Piedmont, it's not uncommon to find people who speak French as well. Italian is somewhat similar to Spanish, so if you speak Spanish, locals will generally be able to puzzle you out with some difficulty, and you should also find it easy to pick up Italian."
+   ]
+  },
+  {
+   "name": "San Marino",
+   "iso2": "SM",
+   "share": 89,
+   "cldrStatus": "official",
+   "url": "https://en.wikivoyage.org/wiki/San_Marino",
+   "rev": 5417169,
+   "respect": [
+    "Despite sharp political differences, some of the various respect tips found in the Italy article will come in handy when visiting the country. Though Italian is the official language of the country, do not act as if San Marino is a part of Italy and do not confuse the Sammarinese with Italians. This is likely to cause offence.",
+    "The Sammarinese in general are very friendly and welcoming.",
+    "Be respectful when taking photos with the guards. A smile will do, but hand gestures/funny faces will not be received well.",
+    "The Sammarinese tend to take politics of their nation very seriously. You're unlikely to cause offence by asking about the country's political situation."
+   ],
+   "talk": [
+    "The official language of San Marino is Italian.",
+    "English is learned at school in San Marino."
+   ]
+  },
+  {
+   "name": "Vatican City",
+   "iso2": "VA",
+   "share": 82,
+   "cldrStatus": "de_facto_official",
+   "url": "https://en.wikivoyage.org/wiki/Rome%2FVatican",
+   "rev": 5415991,
+   "respect": [
+    "Many tips in the Christianity article will come in handy when visiting. Respect the Catholic Church, its practices and its doctrine. You don't have to praise the Pope or the Catholic Church; as long as you are polite and refrain from discussing controversial subjects (e.g. birth control and contraceptives), you will be fine.",
+    "While everyone is welcome to attend Mass in the Vatican – as in any Catholic church around the world – if you are not a baptized and confirmed Catholic, you should not receive Holy Communion. It is a serious matter for practising Catholics. Depending on the church, you may be able to receive a blessing from the priest instead.",
+    "Dress appropriately — no sleeveless shirts, shorts, flip-flops, trainers, or skirts that do not cover the knee — or else you will be refused entry to various places around the Vatican.",
+    "The Vatican is a holy place for millions of Christians around the world. Be open to new experiences, and don't feel afraid of communicating with anyone.",
+    "Photography and filming in the Vatican are permitted, except in the Sistine Chapel. You are not allowed to use your flash or to bring selfie sticks, professional photography equipment or tripods. If you want to take photographs of Swiss guards, ask respectfully.",
+    "Smoking has been banned by the Vatican since 2002; anyone caught smoking risks being fined or disciplined by the Vatican authorities."
+   ],
+   "talk": [
+    "The official languages of the Vatican are Italian and Latin.",
+    "Latin enthusiasts, rejoice! This is the only country in the world where Latin is an official language. Some members of the clergy (not everyone, however) know some Latin, and the Catholic Church routinely uses the language for official documents and announcements.",
+    "If you don't know any Latin, do not despair; Italian is the more widely spoken of the two official languages and is the working language of the Vatican.",
+    "Since the Vatican is home to and visited by people from all over the world, you can get by with English."
+   ]
+  },
+  {
+   "name": "Malta",
+   "iso2": "MT",
+   "share": 56,
+   "cldrStatus": null,
+   "url": "https://en.wikivoyage.org/wiki/Malta",
+   "rev": 5442669,
+   "respect": [
+    "While a bit reserved, Maltese people are friendly, generous, and helpful in nature.",
+    "Maltese people tend to speak more loudly than the mainlanders, so they may sound like they are shouting at you even if the volume is normal.",
+    "Malta is a strictly Roman Catholic country; carousing by tourists, while tolerated to some extent, is not looked on very favourably, especially outside of St. Julian's and Paceville.",
+    "Dress respectfully when visiting churches. As a guide, men must remove any hats and sunglasses. Make sure your knees and shoulders are covered. Some churches, especially those on popular package tours, provide shawls and/or skirts for any inappropriately dressed visitors.",
+    "You may be refused entry to a church if a Mass has already started, so make sure you arrive promptly if you wish to visit."
+   ],
+   "talk": [
+    "The official languages are Maltese and English. By law, all official documents in Malta are in Maltese and English and many radio stations broadcast in both languages. Virtually all Maltese citizens speak English fluently and some even speak with a standard British accent.",
+    "Maltese is a Semitic language, though it has borrowed a substantial amount of vocabulary from the Romance languages (particularly Italian and Sicilian). The closest living relative of Maltese is Arabic, particularly the dialect spoken in North Africa known as Maghrebi Arabic (spoken in Morocco, Tunisia and Algeria) though Maltese is unique among Semitic languages because it is written in the Latin alphabet. Maltese is also more distantly related to Hebrew and Amharic, so if you speak any of these three languages, you'll recognise some similarities. It also has substantial English elements in it. Knowing a few phrases in Maltese may be useful, but ultimately is not required.",
+    "Italian is widely understood and spoken. Some people can speak basic French, but few are fluent."
+   ]
+  },
+  {
+   "name": "Switzerland",
+   "iso2": "CH",
+   "share": 15,
+   "cldrStatus": "official",
+   "url": "https://en.wikivoyage.org/wiki/Switzerland",
+   "rev": 5443054,
+   "respect": [
+    "Take care not to inadvertently violate the privacy of anybody in Switzerland. The Swiss Civil Code and Federal Act of Data Protection states that it is forbidden to make recordings of a person without their explicit consent and this is also true for pictures and video recordings as soon as a person is recognisable. Potentially you could be sentenced for up to three years in prison for taking and especially publishing pictures and other recordings of any person without their explicit consent, so be mindful of what you take pictures of and respect the privacy of both the general public and celebrities alike.",
+    "The Swiss adhere to a robust set of values. They value and cherish cleanliness, integrity, world peace, organisation, and responsibility.",
+    "Communication styles vary from canton to canton, but generally speaking, the Swiss are comfortable with expressing their thoughts and ideas openly and clearly. German-speaking Swiss people tend to be more direct and formal than their French-speaking, Romansh-speaking, and Italian-speaking counterparts.",
+    "The Swiss are known for their privacy and the country has robust privacy laws. They are one of many reasons why many celebrities flock to Switzerland; their right to privacy is guaranteed.",
+    "Nosiness is not appreciated in Swiss culture. Do not ask a Swiss person about their background, personal convictions, or both unless you're well acquainted with them. Friendships and relationships are seen as serious affairs and the journey from acquaintanceship to friendship is often a long one.",
+    "While Switzerland is brimming with dazzling, majestic sights, it is both impolite and illegal to record or take pictures of someone unless they have given you permission. Be mindful of where you point your camera, always.",
+    "The Swiss value transparency and clarity. To them, your word is your bond. Don't say something if you don't mean it. Don't make promises you will not keep. Try not to give evasive answers such as \"maybe\", \"later\", \"I'll see what I can do\", or variations thereof; this all demonstrates unreliability, which is frowned upon in Swiss culture.",
+    "Sunday is considered a \"rest day\" in Switzerland. On Sundays, many shops and businesses close down. Try not to be very noisy or disruptive.",
+    "The Swiss underscore the importance of rules, structure, and order. For instance, Swiss municipalities have designated quiet hours and Swiss condominiums often have detailed house rules (e.g. permitted noise levels) that must be meticulously followed. Showing respect to the community is something the Swiss value a lot, so try to follow suit.",
+    "English is widely spoken in Switzerland, but any attempt to speak the local language is appreciated, even if you are replied to in English. It is always polite to ask if they speak the language before starting a conversation in English. Make an effort to at least learn \"hello\", \"goodbye\", \"please\", and \"thank you\" in the language of the region you will be travelling in. \"I would like…\" is also a phrase that will help you.",
+    "German, French, and Italian all have formal and informal forms of the word you which change the conjugation of the verb you use, and sometimes phrases. For example, the informal phrase don't worry about it in French is ne t'en fais pas and the formal is ne vous en faites pas. The formal is used to show respect to someone who is considered to be a superior, or simply any non-acquaintance. The informal is used with children and close friends and relatives. As a general rule, you should not use the informal with someone you do not know well unless they ask you to, or you are talking to a small child.",
+    "Friends kiss each other on the cheek three times – left, right, left – and it is a common custom when being introduced to someone in the French and German speaking parts. If it is a business related meeting, however, you just shake hands. Don't be shy – if you reject the advance it may appear awkward and rude on your part. You don't have to actually touch your lips to the skin after all, as a fake \"air\" kiss will do.",
+    "Littering is seen as particularly anti-social. In some cantons, there are fines for littering (about Fr. 40 to 80), and there are plans to make littering generally illegal, including heftier fines. Make sure that you put your recyclable litter in the correctly labelled bin, as some have special containers for paper and PET plastic. Some municipal bins have restrictions on the times they should be used to avoid excess noise!",
+    "Be punctual. That means no more than one minute late, if that! Unsurprisingly for a country that is known for making clocks, the Swiss have a near-obsession with being on time – the railway network even depends on a degree of punctuality some other countries would consider unachievable.",
+    "German-speaking Swiss tend to have negative views of Germany and Germans. In Switzerland, Germans are seen as loud, arrogant, impatient, and unwilling to integrate into Swiss society.",
+    "Use a polite circumlocution (for example, \"please\") when making a request; Swiss people consider it good manners.",
+    "It is disrespectful to assume a Swiss person's nationality based on their language or use terms that stereotype them. For example, do not call an Italian-speaking Swiss person an \"Italian\" or compare them to Italians in Italy."
+   ],
+   "talk": [
+    "Switzerland has four official languages: German, French, Italian, and Romansch. Many Swiss people are multilingual.",
+    "German is spoken by almost two-thirds of the population and you can find a German speaker almost everywhere; it has official status in 21 cantons, making it the most useful of the country's four official languages. Swiss German (Schweizerdeutsch), which is used in most informal contexts, is not one language, but rather a group of Alemannic dialects spoken in Switzerland. Although picking up Swiss German is rather easy for speakers of German or another Germanic language, mastering Swiss German can be difficult. Some dialects of Swiss German – for example, Zurich German (Züritüütsch) – differ so much from standard German that even native speakers of German have a hard time understanding them. If you don't know any of the local Swiss German dialects, do not worry: all Swiss-Germans learn Standard German in school and it is widely used in spheres such as commerce, media, government, and writing.",
+    "The Swiss parliament is a unique place that displays the country's multilingualism, as representatives are allowed to speak in their mother tongue, encouraging everybody thinking about a political career to be reasonably fluent in all three major languages in Switzerland. Parliamentarians usually speak in the standard version of their tongue in the chamber for the benefit of all.",
+    "French is spoken by almost a quarter of the population and you are likely to encounter a French speaker in Western Switzerland, Bern, or Valais. The language has official status in 7 cantons. Swiss French (français de Suisse) is similar to Standard French, although there are a few vocabulary differences. For instance, the Swiss French word for \"70\" is septante, not soixante-dix. Speakers of French should have no difficulties with speaking to French-speaking Swiss.",
+    "Italian is the primary language of nearly 10% of the population and it has official status in 2 cantons: Ticino and Graubunden. Swiss Italian (italiano svizzero) is very similar to Standard Italian, although there are a few loanwords from French and German. Speakers of Italian should have no difficulties with speaking to Italian-speaking Swiss.",
+    "Romansh has official status in one canton: Graubunden. You're unlikely to come across a speaker of Romansh, as most Romansh people are also fluent in German and are outnumbered by native speakers of languages such as English, Portuguese, Albanian, and Serbo-Croatian.",
+    "English is widely spoken and studied in Swiss schools. The number of English-speakers in the country has grown since 2000. One national survey conducted in 2020 revealed that English is the primary language of nearly 6% of the population. English often serves as a \"lingua franca\" to communicate with people from different linguistic backgrounds. As a general rule, younger Swiss are more competent in the language than their seniors."
+   ]
+  },
+  {
+   "name": "Croatia",
+   "iso2": "HR",
+   "share": 1.6,
+   "cldrStatus": "official_regional",
+   "url": "https://en.wikivoyage.org/wiki/Croatia",
+   "rev": 5443038,
+   "respect": [
+    "Croatia gained independence from Yugoslavia in 1991, and the 1990s were marked by ethnic conflict and the bloody and brutal war in Croatia is still a painful subject, but generally there should be no problem if you approach that topic with respect. Croatia has seen a heap of invaders through history; Greek, Roman, Ottoman, Austro-Hungarian, Yugoslav, etc. Proudly independent today, calling Croatia Yugoslavia or calling Croats Yugoslav, would almost be considered an insult. Also don’t call the Croatian language Serbo-Croatian, as you could easily come across a person sensitive about the issue. Locals tend to be way more forgiving overall with Western than with ex-USSR and especially ex-Yugoslav tourists.",
+    "Due to its history as part of Yugoslavia, there is still some mistrust towards Serbia and also Russia. While individual Serbian and Russian visitors are unlikely to encounter any problems, try to avoid being overly enthusiastic about either country, as it can quickly arouse negative sentiments among locals. Extremely rarely cars with Serbian registration are vandalized (in Zagreb, the border regions and on the coast mostly), this incidents are primarily caused by drunk youth and are more \"in the moment\" than planned.",
+    "Visitors should avoid describing Croatia as a Balkan country, as Croats prefer to think of their country as Mediterranean and Central European, and some will take offence at the word \"Balkan\". Geographically, southern and coastal Croatia is part of the Balkans, while areas north of the Sava and Kupa rivers are not.",
+    "Socially, displays of affection among the younger generation are the same as Western European standards, but the older generation (over 65) are still quite conservative, less on the coast and in Zagreb than \"rural\" areas.",
+    "When driving on rural roads, particularly when a driver has to pull in to allow you to pass, it is customary to wave a thanks to the other driver by raising your hand from the steering wheel.",
+    "Most Croats will respond to \"thank you\" with something along the lines of \"It was nothing\" or \"not at all\" which is equivalent to the English \"Don't mention it\".",
+    "Discussing local politics is not considered a societal taboo in Croatia, and Croats are open about talking about the country's political situation. Remember that you are a foreigner — to avoid coming off as culturally insensitive, simply listen, ask questions, and learn something new.",
+    "Although Croatia is a secular country, most Croatians are adherents of Roman Catholicism, and it plays often an essential role in their lives. Be mindful of that when conversing with the Croats."
+   ],
+   "talk": [
+    "The main language is Croatian, a Slavic language similar to Serbian and Bosnian, all of which were called Serbo-Croatian until the breakup of Yugoslavia.",
+    "Most younger Croats who grew up after the fall of Yugoslavia can speak English proficiently (especially in urban areas), but German and Italian are also very popular (largely because of historical reasons). People who grew up in Yugoslavia rarely speak English, although they may be able to converse in German or Italian. Some people might also speak French or Russian. Many older people can speak Russian as it was taught as one of the foreign languages in some schools during the socialist era, but this has been almost completely supplanted by English after the Cold War."
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Italian phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Italian_phrasebook",
+  "rev": 5418579,
+  "pronunciation": [
+   "Pronunciation is relatively easy in Italian since most words are pronounced exactly how they are written. The main letters to watch out for are c and g, since their pronunciation varies based on the following vowel. Also, make sure to pronounce r and rr differently: caro means dear, whereas carro means chariot.",
+   "a: as in \"father\"",
+   "e: sometimes as in \"set\", sometimes more closed, identical to \"e\" in New Zealand English",
+   "i: as in \"machine\"",
+   "o: as in \"oh\", but make sure to avoid any \"w\" or \"oo\" sound at the end",
+   "u: like 'oo' in \"hoop\"",
+   "If ci, gi, gli or sci is followed by another vowel, the i is silent. For example, giallo (yellow) is pronounced \"JAHL-loh\".",
+   "b: like 'b' in \"bed\"",
+   "c: like 'ch' in \"chipper\" when before 'i' or 'e', like 'k' in \"skin\" otherwise",
+   "d: like 'd' in \"dog\"",
+   "f: like 'f' in \"fear\"",
+   "g: like 'g' in \"go\" (before 'a', 'o', 'u') like 'j' in \"jello\" (before 'i' or 'e')",
+   "h: silent",
+   "j: generally only appears in proper nouns (e.g. Juventus). Pronounced like 'y' in \"yet\".",
+   "l: like 'l' in \"love\"",
+   "m: like 'm' in \"mother\"",
+   "n: like 'n' in \"nice\"",
+   "p: like 'p' in \"spray\"",
+   "q: like 'q' in \"quest\" (always with \"u\" except in some Arabic loanwords)",
+   "r: trill with the tip of the tongue just as in Spanish. A double r (rr) requires a stronger trill.",
+   "s: like 's' in \"gas\", like 'z' in \"lizard\" when between vowels only in the North of Italy.",
+   "t: like 't' in \"stop\"",
+   "v: like 'v' in \"victory\"",
+   "z: like 'ds' in \"toads\" or like 'ts' in \"coats\"",
+   "ai: like 'i' in \"fight\"",
+   "au: like 'ow' in \"brown\"",
+   "ei: like 'ay' in \"say\"",
+   "eu: like hey you",
+   "ee: identical vowels [stress on the first vowel \"idee\" (ee-DEH-eh)]",
+   "ia: like see ya, but with the 'a' as in \"father\"",
+   "ie: similar to \"yeah\"",
+   "ii: identical vowels [stress on the first vowel \"addii\" (ahd-DEE-ee)]",
+   "io: \"EE-oh\" like the 'eo' in \"Leo\"",
+   "iu: like 'ew' in \"few\"",
+   "oi: like 'oy' in \"boy\"",
+   "oo: identical vowels [stress on the first vowel \"zoo\" (DZOH-oh)]",
+   "ua: like 'wa' in \"want\"",
+   "ue: like 'we' in \"went\"",
+   "ui: like \"we\"",
+   "uo: like \"woe\"",
+   "ch: like 'k' in \"keep\"",
+   "sc: before \"e\" or \"i\", like 'sh' in \"sheep\"; before \"a\", \"o\" or \"u\" like 'sk' in \"sky\"",
+   "sch: before 'e' or 'i' like 'sk' in \"sky\"",
+   "gn: like the 'ny' in \"canyon\"",
+   "gh: like \"g\" in \"get\"",
+   "gli: like the 'li' in \"million\"; rarely like \"glee\" in words of Greek origin",
+   "Accented words have the emphasis on the syllable with the accented letter. Unaccented words are normally pronounced with the emphasis on the penultimate or antepenultimate syllable."
+  ],
+  "register": [
+   "In most of the touristy resorts along Italy's coasts, English and German are widely spoken, but in any part of Italy, it will hold you in good stead to know at least basic phrases of polite Italian and not to assume that whoever you are speaking with will know your language.",
+   "In Italian, you use the polite form of you (\"lei\") with all the people you don't know; it doesn't matter whether they are older or younger than you, unless they are children. You'll use the familiar form (\"tu\") with the people you know and with children. The two forms differ in that 2nd person singular verb forms are used for \"tu\" and 3rd person singular verb forms are used for \"lei\" (which can also mean \"she\").",
+   "The formal way to address a man you meet for the first time is signore, while the equivalent when addressing a woman is signora. Signorina may sometimes be used to address a very young, unmarried woman, but unless you are absolutely sure, it is best to default to signora. The corresponding plurals are signori (all-male and mixed male and female groups) and, somewhat confusingly, signore (all-female groups). The Italian equivalent for the salutation \"ladies and gentlemen\" is thus \"signore e signori\". In informal situations, these terms are frequently dispensed with."
+  ],
+  "phrases": [
+   {
+    "en": "OPEN",
+    "t": "APERTO",
+    "pron": "ah-PEHR-toh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "CLOSED",
+    "t": "CHIUSO",
+    "pron": "KYOO-soh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "ENTRANCE",
+    "t": "ENTRATA",
+    "pron": "ehn-TRAH-tah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "EXIT",
+    "t": "USCITA",
+    "pron": "oo-SHEE-tah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "PUSH",
+    "t": "SPINGERE",
+    "pron": "SPEEN-jeh-reh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "PULL",
+    "t": "TIRARE",
+    "pron": "tee-RAH-reh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "TOILET",
+    "t": "TOILETTE / WC",
+    "pron": "twah-LEHT / wee-CHEEH",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "MEN",
+    "t": "UOMINI",
+    "pron": "WOH-mee-nee",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "WOMEN",
+    "t": "DONNE",
+    "pron": "DOHN-neh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "FORBIDDEN",
+    "t": "PROIBITO / VIETATO",
+    "pron": "proy-BEE-toh / vee-eh-TAH-toh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "NO SMOKING",
+    "t": "NON FUMATORI / VIETATO FUMARE",
+    "pron": "nohn foo-mah-TOH-ree / vee-eh-tah-toh foo-MAH-reh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "Salve.",
+    "pron": "SAHL-veh",
+    "note": "formal",
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "Ciao.",
+    "pron": "chow",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "Come stai?, Come sta?",
+    "pron": "informal / koh-meh STAHEE? / formal / koh-meh STAH?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Fine, thank you.",
+    "t": "Bene, grazie.",
+    "pron": "BEH-neh, GRAHT-tsyeh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "Come ti chiami?, Come si chiama?",
+    "pron": "informal / KOH-meh tee kee-AH-mee? / formal / KOH-meh see kee-AH-mah?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "My name is ______.",
+    "t": "Mi chiamo ______.",
+    "pron": "mee kee-AH-moh _____",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Nice to meet you.",
+    "t": "Piacere di conoscerla.; Piacere di conoscerti or just Ciao, piacere (\"chow, pyah-CHEH-reh\")",
+    "pron": "formal / pyah-CHEH-reh dee koh-noh-SHEHR-lah / pyah-CHEH-reh dee koh-noh-SHEHR-tee / informal",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please.",
+    "t": "Per favore or Per piacere",
+    "pron": "PEHR fah-VOH-reh / pehr pyah-CHEH-reh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you.",
+    "t": "Grazie.",
+    "pron": "GRAHT-tsyeh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "You're welcome.",
+    "t": "Prego.",
+    "pron": "PREH-goh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No problem.",
+    "t": "Non c'è problema or Nessun problema (non cheh proh-BLEH-mah, neh-SOON proh-BLEM-mah)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes",
+    "t": "Sì.",
+    "pron": "SEE",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No",
+    "t": "No.",
+    "pron": "noh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me",
+    "t": "Mi scusi., Scusa",
+    "pron": "formal / mee SKOO-zee / informal / SKOO-zah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What's that?",
+    "t": "Che cos'è?",
+    "pron": "KAY kohz-AY",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I'm sorry.",
+    "t": "Mi dispiace.",
+    "pron": "mee dee-SPYA-chee",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye.",
+    "t": "Ciao.",
+    "pron": "chow",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye.",
+    "t": "Arrivederci.",
+    "pron": "ahr-ree-veh-DEHR-chee",
+    "note": "formal",
+    "section": "Basics"
+   },
+   {
+    "en": "See you.",
+    "t": "Ci vediamo.",
+    "pron": "chee veh-DYAH-moh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Sure.",
+    "t": "Certamente, or Certo (cher-tah-MEN-teh or CHEHR-toh)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Really?",
+    "t": "Davvero?",
+    "pron": "dahv-VEH-roh?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I don't speak Italian.",
+    "t": "Non parlo italiano.",
+    "pron": "non PAHR-loh ee-tah-LYAH-noh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak English?",
+    "t": "Parla inglese? Parli inglese?",
+    "pron": "Formal / PAHR-lah een-GLEH-zeh? / Informal / PAHR-lee een-GLEH-zeh?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Speak more slowly, please.",
+    "t": "Parli più lentamente, per favore., Parla più lentamente/piano (per favore).",
+    "pron": "formal / PAHR-lee pyoo lehn-tah-MEHN-teh, pehr fah-VOH-reh / informal / PAHR-lee pyoo lehn-tah-MEHN-teh/ PYAH-noh (pehr fah-VOH-reh)",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I understand Italian a little.",
+    "t": "Capisco l’italiano solo un po'.",
+    "pron": "kah-PEES-koh lee-tah-LYAH-noh SOH-loh oon poh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I speak just a few words of Italian.",
+    "t": "Conosco solo poche parole in italiano.",
+    "pron": "koh-NOHS-koh SOH-loh POH-keh pah-ROH-leh een ee-tah-LYAH-noh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Is there someone here who speaks English?",
+    "t": "Qualcuno qui parla inglese?",
+    "pron": "kwahl-KOO-noh PAHR-lah een-GLEH-zeh?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What does it mean?",
+    "t": "Cosa significa? or Cosa vuol dire?",
+    "pron": "KOH-zah see-NYEE-fee-kah?, KOH-zah vwohl DEE-reh?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I forgot.",
+    "t": "Ho dimenticato.",
+    "pron": "oh dee-mehn-tee-KAH-toh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Now I remember.",
+    "t": "Ora ricordo.",
+    "pron": "OH-rah ree-KOHR-doh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I don’t know.",
+    "t": "Non lo so.",
+    "pron": "nohn loh soh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "After",
+    "t": "Dopo",
+    "pron": "DOH-poh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Before",
+    "t": "Prima",
+    "pron": "PREE-mah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Wait!",
+    "t": "Aspetti!, Aspetta!",
+    "pron": "formal / ahs-PEHT-tee / informal / ahs-PEHT-tah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I have a question.",
+    "t": "Ho una domanda.",
+    "pron": "oh OO-nah doh-MAHN-dah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Can you tell me...",
+    "t": "Può dirmi..., Puoi dirmi...",
+    "pron": "formal / pwoh DEER-mee / informal / pwoh-ee DEER-mee",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "How to get to...",
+    "t": "Come arrivo a...",
+    "pron": "KOH-meh ahr-REE-voh ah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where/When do we meet?",
+    "t": "Dove/Quando ci incontriamo?",
+    "pron": "DOH-veh/ KWAHN-doh chee een-kohn-TRYAH-moh?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "How is the weather?",
+    "t": "Che tempo fa?",
+    "pron": "keh TEHM-poh fah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "While",
+    "t": "Mentre",
+    "pron": "MEHN-treh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "So",
+    "t": "Così",
+    "pron": "koh-ZEE",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Why/Because",
+    "t": "Perché",
+    "pron": "pehr-KEH",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Pardon?",
+    "t": "Come?",
+    "pron": "KOH-meh?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Help!",
+    "t": "Aiuto!",
+    "pron": "ah-YOO-toh!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning.",
+    "t": "Buon giorno.",
+    "pron": "bwohn JOHR-noh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good afternoon.",
+    "t": "Buon pomeriggio.",
+    "pron": "bwohn poh-meh-REE-joh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good evening.",
+    "t": "Buona sera.",
+    "pron": "bwoh-nah SEH-rah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night.",
+    "t": "Buona notte.",
+    "pron": "bwoh-nah NOHT-teh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand.",
+    "t": "Non capisco.",
+    "pron": "nohn kah-PEES-koh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where are the restrooms?",
+    "t": "Dov'è un bagno?",
+    "pron": "doh-VEH oon BAHN-yoh",
+    "note": "public place",
+    "section": "Basics"
+   },
+   {
+    "en": "Where is the bathroom?",
+    "t": "Dov'è il bagno?",
+    "pron": "doh-VEH eel BAHN-yoh",
+    "note": "someone's home",
+    "section": "Basics"
+   },
+   {
+    "en": "Leave me alone.",
+    "t": "Mi lasci in pace. (formal) / Lasciami in pace. (informal) (or Mi lasci stare [...STAH-reh])",
+    "pron": "mee LAH-shee een PAH-cheh",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Don't touch me!",
+    "t": "Non mi toccare! (informal)",
+    "pron": "NOHN mee toh-KAH-reh!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'll call the police.",
+    "t": "Chiamo la polizia.",
+    "pron": "KYAH-moh lah poh-lee-TSEE-ah!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Help me!",
+    "t": "Aiutami! (informal) (\"ah-YOO-tah-mi\")",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Police!",
+    "t": "Polizia!",
+    "pron": "poh-lee-TSEE-ah!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Stop! Thief!",
+    "t": "Al ladro!",
+    "pron": "ahl LAH-droh!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Fire!",
+    "t": "Al fuoco!",
+    "pron": "ahl FWOH-koh!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need your help.",
+    "t": "Ho bisogno del tuo aiuto (informal).",
+    "pron": "oh bee-ZOH-nyoh dehl too-oh ah-YOO-toh",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "It's an emergency.",
+    "t": "È un'emergenza.",
+    "pron": "eh oo-neh-mehr-JEN-tsah",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm lost.",
+    "t": "Mi sono perso / Mi sono persa.",
+    "pron": "male / mee soh-noh PEHR-soh / female / mee soh-noh PEHR-sah",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my bag.",
+    "t": "Ho perso la mia borsa.",
+    "pron": "oh PEHR-soh lah MEE-ah BOHR-sah",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my wallet.",
+    "t": "Ho perso il mio portafoglio.",
+    "pron": "oh PEHR-soh eel myoh pohr-tah-FOH-lyoh",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm sick.",
+    "t": "Sono malato. / Sono malata",
+    "pron": "male / SOH-noh mah-LAH-toh / female / SOH-noh mah-LAH-tah",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I've been injured.",
+    "t": "Sono ferito / Sono ferita",
+    "pron": "male / SOH-noh feh-REE-toh / female / SOH-noh feh-REE-tah",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need a doctor.",
+    "t": "Ho bisogno di un dottore.",
+    "pron": "oh bee-ZOH-nyoh dee oon dot-TOH-reh",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Can I use your phone?",
+    "t": "Posso usare il suo telefono? / Posso usare il tuo telefono?",
+    "pron": "formal / POS-soh oo-ZAH-reh eel soo-oh teh-LEH-foh-noh? / informal / POS-soh oo-ZAH-reh eel too-oh teh-LEH-foh-noh?",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "0",
+    "t": "zero",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1",
+    "t": "uno",
+    "pron": "OO-noh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2",
+    "t": "due",
+    "pron": "DOO-eh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "3",
+    "t": "tre",
+    "pron": "treh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "4",
+    "t": "quattro",
+    "pron": "KWAH-troh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "5",
+    "t": "cinque",
+    "pron": "CHEEN-kweh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "6",
+    "t": "sei",
+    "pron": "SEH-ee",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "7",
+    "t": "sette",
+    "pron": "SEH-teh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "8",
+    "t": "otto",
+    "pron": "OH-toh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "9",
+    "t": "nove",
+    "pron": "NOH-veh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10",
+    "t": "dieci",
+    "pron": "DYEH-chee",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "11",
+    "t": "undici",
+    "pron": "OON-dee-chee",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "12",
+    "t": "dodici",
+    "pron": "DOH-dee-chee",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "13",
+    "t": "tredici",
+    "pron": "TREH-dee-chee",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "14",
+    "t": "quattordici",
+    "pron": "kwahr-TOHR-dee-chee",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "15",
+    "t": "quindici",
+    "pron": "KWEEN-dee-chee",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "16",
+    "t": "sedici",
+    "pron": "SEH-dee-chee",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "17",
+    "t": "diciassette",
+    "pron": "dee-chah-SSEH-teh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "18",
+    "t": "diciotto",
+    "pron": "dee-CHOH-toh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "19",
+    "t": "diciannove",
+    "pron": "dee-chah-NOH-veh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "20",
+    "t": "venti",
+    "pron": "VEHN-tee",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "21",
+    "t": "ventuno",
+    "pron": "vehn-TOO-noh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "22",
+    "t": "ventidue",
+    "pron": "vehn-tee-DOO-eh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "23",
+    "t": "ventitré",
+    "pron": "vehn-tee-TREH",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "30",
+    "t": "trenta",
+    "pron": "TREHN-tah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "40",
+    "t": "quaranta",
+    "pron": "kwah-RAHN-tah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "50",
+    "t": "cinquanta",
+    "pron": "cheen-KWAHN-tah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "60",
+    "t": "sessanta",
+    "pron": "sehs-SAHN-tah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "70",
+    "t": "settanta",
+    "pron": "seht-TAHN-tah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "80",
+    "t": "ottanta",
+    "pron": "oht-TAHN-tah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "90",
+    "t": "novanta",
+    "pron": "noh-VAHN-tah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100",
+    "t": "cento",
+    "pron": "CHEHN-toh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "200",
+    "t": "duecento",
+    "pron": "dweh-CHEHN-toh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "300",
+    "t": "trecento",
+    "pron": "treh-CHEHN-toh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000",
+    "t": "mille",
+    "pron": "MEEL-leh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2,000",
+    "t": "duemila",
+    "pron": "dweh-MEE-lah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000",
+    "t": "un milione",
+    "pron": "oon mee-LYOH-neh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000,000",
+    "t": "un miliardo",
+    "pron": "oo mee-LYAHR-doh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000,000,000",
+    "t": "un bilione",
+    "pron": "oo bee-LYOH-neh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "number _____",
+    "t": "numero_____",
+    "pron": "NOO-meh-roh",
+    "note": "train, bus, etc.",
+    "section": "Numbers"
+   },
+   {
+    "en": "half",
+    "t": "mezzo",
+    "pron": "MEHD-dzoh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "less",
+    "t": "meno",
+    "pron": "MEH-noh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "more",
+    "t": "più",
+    "pron": "pyoo",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "now",
+    "t": "adesso / ora",
+    "pron": "ah-DEHSS-oh / OH-rah",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "later",
+    "t": "più tardi - dopo (\"DOH-poh\")",
+    "pron": "PYOO TAR-dee",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "before",
+    "t": "prima",
+    "pron": "PREE-ma",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "morning",
+    "t": "mattino / mattina",
+    "pron": "mah-TEEN-oh / mah-TEEN-ah",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "afternoon",
+    "t": "pomeriggio",
+    "pron": "poh-meh-REEJ-joh",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "evening",
+    "t": "sera",
+    "pron": "SEH-rah",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "night",
+    "t": "notte",
+    "pron": "NOHT-teh",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "one o'clock AM",
+    "t": "l'una or l'una del mattino",
+    "pron": "LOO-nah",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock AM",
+    "t": "le due or le due del mattino",
+    "pron": "leh DOO-eh",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "noon",
+    "t": "mezzogiorno",
+    "pron": "mehd-dzoh-JOHR-noh",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "one o'clock PM",
+    "t": "le tredici or l'una del pomeriggio",
+    "pron": "leh TREH-dee-chee",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock PM",
+    "t": "le quattordici or le due del pomeriggio",
+    "pron": "leh kwaht-TOHR-dee-chee",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "midnight",
+    "t": "mezzanotte",
+    "pron": "mehd-dzah-NOHT-teh",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "_____ minute",
+    "t": "_____ minuto/ti",
+    "pron": "mee-NOO-toh/tee",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ hour",
+    "t": "_____ ora/e",
+    "pron": "OH-rah/eh",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ day",
+    "t": "_____ giorno/ni",
+    "pron": "JOHR-noh/nee",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ week",
+    "t": "_____ settimana/ne",
+    "pron": "seht-tee-MAH-nah/neh",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ month",
+    "t": "_____ mese/si",
+    "pron": "MEH-zeh/zee",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ year",
+    "t": "_____ anno/ni",
+    "pron": "AHN-noh/nee",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "today",
+    "t": "oggi",
+    "pron": "OHJ-jee",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "yesterday",
+    "t": "ieri",
+    "pron": "YEH-ree",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "tomorrow",
+    "t": "domani",
+    "pron": "doh-MAH-nee",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "day after tomorrow",
+    "t": "dopo domani",
+    "pron": "doh-poh doh-MAH-nee",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "this week",
+    "t": "questa settimana",
+    "pron": "KWEHS-tah seht-tee-MAH-nah",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "last week",
+    "t": "la settimana scorsa",
+    "pron": "lah set-tee-MAH-nah SKOR-sah",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "next week",
+    "t": "la prossima settimana",
+    "pron": "lah PROHS-see-mah set-tee-MAH-nah",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Sunday",
+    "t": "domenica",
+    "pron": "doh-MEH-nee-kah",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Monday",
+    "t": "lunedì",
+    "pron": "loo-neh-DEE",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Tuesday",
+    "t": "martedì",
+    "pron": "mahr-teh-DEE",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Wednesday",
+    "t": "mercoledì",
+    "pron": "mehr-koh-leh-DEE",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Thursday",
+    "t": "giovedì",
+    "pron": "joh-veh-DEE",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Friday",
+    "t": "venerdì",
+    "pron": "veh-nehr-DEE",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Saturday",
+    "t": "sabato",
+    "pron": "SAH-bah-toh",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "January",
+    "t": "gennaio",
+    "pron": "jehn-NAH-yoh",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "February",
+    "t": "febbraio",
+    "pron": "fehb-BRAH-yoh",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "March",
+    "t": "marzo",
+    "pron": "MAR-tso",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "April",
+    "t": "aprile",
+    "pron": "ah-PREE-leh",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "May",
+    "t": "maggio",
+    "pron": "MAHD-joh",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "June",
+    "t": "giugno",
+    "pron": "JOO-nyoh",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "July",
+    "t": "luglio",
+    "pron": "LOO-lyoh",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "August",
+    "t": "agosto",
+    "pron": "ah-GOHS-toh",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "September",
+    "t": "settembre",
+    "pron": "seht-TEM-breh",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "October",
+    "t": "ottobre",
+    "pron": "oht-TOH-breh",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "November",
+    "t": "novembre",
+    "pron": "noh-VEHM-breh",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "December",
+    "t": "dicembre",
+    "pron": "dee-CHEM-breh",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "black",
+    "t": "nero",
+    "pron": "NEH-roh",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "white",
+    "t": "bianco",
+    "pron": "BYAHN-koh",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "gray",
+    "t": "grigio",
+    "pron": "GREE-joh",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "red",
+    "t": "rosso",
+    "pron": "ROHS-soh",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "blue",
+    "t": "blu / azzurro",
+    "pron": "bloo / ahd-DZOOHR-roh",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "yellow",
+    "t": "giallo",
+    "pron": "JAHL-loh",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "green",
+    "t": "verde",
+    "pron": "VEHR-deh",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "orange",
+    "t": "arancione",
+    "pron": "ah-rahn-CHOH-neh",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "purple",
+    "t": "viola",
+    "pron": "vee-OH-lah",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "brown",
+    "t": "marrone",
+    "pron": "mahr-ROH-neh",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "pink",
+    "t": "rosa",
+    "pron": "ROH-sah",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Train",
+    "t": "treno",
+    "pron": "TREH-noh",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Bus",
+    "t": "autobus or pullman",
+    "pron": "OW-toh-boos / POOL-mahn",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "How much is a ticket to _____?",
+    "t": "Quanto costa un biglietto per _____?",
+    "pron": "KWAHN-toh KOHS-tah oon bee-LYEHT-toh pehr",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "One ticket to _____, please.",
+    "t": "Un biglietto per _____, per favore.",
+    "pron": "oon bee-LYEHT-toh pehr....pehr fah-VOH-reh",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where does this train/bus go?",
+    "t": "Dove va questo treno/autobus/pullman?",
+    "pron": "DOH-veh vah KWEHS-toh TREH-noh/OW-toh-boos/POOL-mahn",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where is the train/bus to _____?",
+    "t": "Dov'è il treno/l'autobus per _____?",
+    "pron": "doh-VEH eel TREH-noh/ low-TOH-boos",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Does this train/bus stop in _____?",
+    "t": "Questo treno/autobus si ferma a _____?",
+    "pron": "KWEHS-toh TREH-noh/ OW-toh-boos see FEHR-mah ah",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "When does the train/bus for _____ leave?",
+    "t": "Quando parte il treno/l'autobus per _____?",
+    "pron": "KWAHN-doh PAHR-teh eel TREH-noh / LOW-toh-boos",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "When will this train/bus arrive in _____?",
+    "t": "Questo treno/autobus quando arriva a _____?",
+    "pron": "KWEHS-toh TREH-noh/ OW-toh-boos KWAHN-doh ahr-REE-vah ah....",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "How do I get to _____?",
+    "t": "Come arrivo a _____?",
+    "pron": "Koh-meh ahr-REE-voh ah...?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...to the railway station?",
+    "t": "...alla stazione ferroviaria?",
+    "pron": "...ahl-lah stah-DSYOH-neh fehr-roh-VYAH-ryah?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...to the bus station?",
+    "t": "...alla stazione degli autobus?",
+    "pron": "...ahl-lah stah-DSYOH-neh del-lee-OW-toh-boos?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...to the bus stop?",
+    "t": "...alla fermata dell'autobus?",
+    "pron": "...ahl-lah fer-MAH-tah dehl-LOW-toh-boos?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...to the airport?",
+    "t": "...all'aeroporto?",
+    "pron": "...ahl-lah-eh-roh-POHR-toh?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...downtown?",
+    "t": "...in centro?",
+    "pron": "...een CHEHN-troh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the youth hostel?",
+    "t": "...all'ostello?",
+    "pron": "...ahl-LOHS-tehl-loh?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the small hotel? / hotel?",
+    "t": "...all'albergo? hotel?",
+    "pron": "...ahl-lahl-BEHR-goh/ oh-TEHL?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the American/Canadian/Australian/British consulate?",
+    "t": "...al consolato americano/canadese/australiano/britannico?",
+    "pron": "...ahl kohn-soh-LAH-toh ameh-ree-KAH-noh/ kah-nah-DEH-zeh/ ows-trah-LYAH-noh/ bree-TAHN-nee-koh?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Where are there a lot of...",
+    "t": "Dove ci sono molti...",
+    "pron": "DOH-veh chee SOH-noh MOHL-tee...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...hotels?",
+    "t": "...hotel?",
+    "pron": "...oh-TEHL?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...restaurants?",
+    "t": "...ristoranti?",
+    "pron": "...rees-toh-RAHN-tee?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...bars?",
+    "t": "...bar?",
+    "pron": "bahr?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...sites to see?",
+    "t": "...cose da vedere? or...luoghi da vedere?",
+    "pron": "KOH-zeh dah veh-DEH-reh? / ...LWOH-gee dah veh-DEH-reh?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Can you show (it to) me on the map?",
+    "t": "Potreste mostrarmelo sulla mappa/carta stradale? / Potrebbe mostrarmelo sulla mappa/carta stradale? / Puoi mostrarmelo sulla mappa/carta stradale?",
+    "pron": "plural \"you\" / poh-TREHS-teh mohs-TRAHR-meh-loh sool-lah MAHP-pa/KAHR-tah strah-DAH-leh? / singular formal \"you\" / poh-TREHB-beh mohs-TRAHR-meh-loh sool-LAH MAHP-pa/KAHR-tah strah-DAH-leh? / singular informal \"you\" / poo-OH-ee-mohs-TRAHR-meh-loh sool-LAH MAHP-pa/KAHR-tah strah-DAH-leh?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "street",
+    "t": "strada",
+    "pron": "STRAH-dah",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn left.",
+    "t": "Giri a sinistra. / Gira a sinistra.",
+    "pron": "formal / JEE-ree ah see-NEES-trah / informal / JEE-rah ah see-NEES-trah",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn right.",
+    "t": "Giri a destra. / Gira a destra.",
+    "pron": "formal / JEE-ree ah DEHS-trah / informal / JEE-ree ah DEHS-trah",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "left",
+    "t": "sinistra",
+    "pron": "see-NEES-trah",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "right",
+    "t": "destra",
+    "pron": "DEHS-trah",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "straight ahead",
+    "t": "diritto / dritto",
+    "pron": "dee-REET-toh / DREET-toh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "towards the _____",
+    "t": "verso il/la _____",
+    "pron": "VEHR-zoh eel...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "past the _____",
+    "t": "dopo il/la _____",
+    "pron": "DOH-poh eel...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "before the _____",
+    "t": "prima del/della _____",
+    "pron": "PREE-mah dehl...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "next to the _____",
+    "t": "accanto al/alla _____",
+    "pron": "ah-KAHN-toh ahl...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "opposite the _____",
+    "t": "di fronte al/alla _____",
+    "pron": "dee FRON-teh ahl...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "north",
+    "t": "nord abbreviation N",
+    "pron": "nohrd",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "south",
+    "t": "sud abbreviation S",
+    "pron": "sood",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "east",
+    "t": "est abbreviation E",
+    "pron": "ehst",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "west",
+    "t": "ovest abbreviation O",
+    "pron": "oh-VEHST",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Watch for the _____.",
+    "t": "Cerchi il/la / Cerca il/la _____.",
+    "pron": "formal / CHEHR-kee eel... / informal / CHEHR-kah eel...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Beware of the _____.",
+    "t": "\"Presti attenzione al/alla.... (formal)/ Attento al/alla....! (informal))",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "road",
+    "t": "strada",
+    "pron": "STRAH-dah",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "intersection",
+    "t": "incrocio",
+    "pron": "een-KROH-choh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "bend",
+    "t": "svolta",
+    "pron": "SVOL-tah",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "slope",
+    "t": "pendio",
+    "pron": "PEN-dee-oh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "traffic light",
+    "t": "semaforo",
+    "pron": "sem-ah-FOR-oh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "roundabout",
+    "t": "rotatoria",
+    "pron": "roh-tah-TOR-ee-ah",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "motorway",
+    "t": "autostrada",
+    "pron": "ow-to-STRAH-dah",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "railway",
+    "t": "ferrovia",
+    "pron": "ferr-oh-VEE-ah",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "level crossing",
+    "t": "passaggio a livello",
+    "pron": "pahs-AH-jee-oh a lee-VELL-oh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "bridge",
+    "t": "ponte",
+    "pron": "PON-teh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Taxi!",
+    "t": "Taxi!",
+    "pron": "TAHK-see",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me to _____, please.",
+    "t": "Mi porti a _____, per favore.",
+    "pron": "mee POHR-tee ah..., pehr fah-VOH-reh",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "How much does it cost to get to _____?",
+    "t": "Quanto costa andare a _____?",
+    "pron": "KWAHN-toh KOHS-tah ahn-DAH-reh ah...?",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Please take me to_____.",
+    "t": "Per favore, mi porti a______.",
+    "pron": "pehr fah-VOH-reh, mee POHR-tee ah...",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "I'm in a hurry!",
+    "t": "Vado di fretta! / Ho fretta!",
+    "pron": "VAH-doh dee FREHT-tah/ oh FREHT-tah",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Stop here, please!",
+    "t": "Fermi qui, per favore!",
+    "pron": "FEHR-mee kwee pehr fah-VOH-reh",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "How much do I owe you?",
+    "t": "Quanto le devo? (formal)",
+    "pron": "KWAHN-toh leh DEH-voh",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Are there any rooms available?",
+    "t": "Ci sono camere libere?",
+    "pron": "chee soh-noh KAH-meh-reh LEE-behr-reh?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "How much is a room for one person/two people?",
+    "t": "Quanto costa una stanza singola/doppia?",
+    "pron": "KWAHN-toh KOHS-tah OO-nah STAHN-tsah SEEN-goh-lah/ DOHP-pyah",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Does the room come with...",
+    "t": "La stanza ha...",
+    "pron": "lah STAHN-tsah ah...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bedsheets?",
+    "t": "...lenzuola?",
+    "pron": "...lehn-ZWOH-lah?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a bathroom?",
+    "t": "...un bagno?",
+    "pron": "...oon BAH-nyoh?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a telephone?",
+    "t": "...un telefono?",
+    "pron": "...oon teh-LEH-foh-noh",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a TV?",
+    "t": "...un televisore?",
+    "pron": "...oon teh-leh-VEE-soh-reh?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "May I see the room first?",
+    "t": "Posso prima vedere la stanza?",
+    "pron": "POHS-soh PREE-mah veh-DEH-reh lah STAHN-tsah?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have anything quieter?",
+    "t": "Ha una stanza più silenziosa?",
+    "pron": "ah OO-nah STAHN-tsah pyoo see-lehn-TSYOH-zah?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bigger?",
+    "t": "...più grande?",
+    "pron": "pyoo GRAHN-deh?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cleaner?",
+    "t": "...più pulita?",
+    "pron": "pyoo poo-LEE-tah?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cheaper?",
+    "t": "...più economica?",
+    "pron": "pyoo eh-koh-NOH-mee-kah?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "Va bene, la prendo.",
+    "pron": "vah BEH-neh, lah PREHN-doh",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I will stay for _____ night(s).",
+    "t": "Mi fermo per _____ notte(i).",
+    "pron": "mee FEHR-moh pehr...NOHT-teh(ee)",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you suggest another hotel?",
+    "t": "Può suggerirmi un altro hotel?",
+    "pron": "pwoh soo-jeh-REER-mee oon AHL-troh OH-tehl?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Is there a safe?",
+    "t": "C'e una cassaforte?",
+    "pron": "cheh OO-nah kahs-sah-FOHR-teh?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Is breakfast/supper included?",
+    "t": "È inclusa la colazione/cena?",
+    "pron": "EH een-KLOO-zah la koh-lah-TSYOH-neh/CHEH-nah?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "What time is breakfast/supper?",
+    "t": "A che ora è la colazione/cena?",
+    "pron": "ah keh OH-rah EH lah koh-lah-TSYOH-neh/CHEH-nah",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Please clean my room.",
+    "t": "Potrebbe pulire la mia camera, per favore.",
+    "pron": "poh-TREHB-beh poo-LEE-reh lah myah kah-MEH-rah, pehr fah-VOH-reh",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you wake me at _____?",
+    "t": "Potrebbe svegliarmi alle _____?",
+    "pron": "poh-TREHB-beh sveh-LYAHR-mee AHL-leh....?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I want to check out.",
+    "t": "Vorrei fare il check out.",
+    "pron": "vohr-RAY FAH-reh eel check out",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Are American/Australian/Canadian dollars accepted here?",
+    "t": "Si accettano dollari americani/australiani/canadesi qui?",
+    "pron": "see aht-CHEHT-tah-noh DOHL-lah-ree ah-meh-ree-KAH-nee/ ows-trah-LYAH-nee/ kah-nah-DEH-see kwee?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Are British pounds accepted?",
+    "t": "Si accettano sterline inglesi?",
+    "pron": "see aht-CHEHT-tah-noh stehr-LEE-neh een-GLEH-zee?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Are credit cards accepted?",
+    "t": "Si accettano carte di credito?",
+    "pron": "see aht-CHEHT-tah-noh KAHR-teh dee kreh-DEE-toh?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change money for me?",
+    "t": "Potrebbe cambiarmi del denaro?",
+    "pron": "poh-TREHB-beh kahm-BYAHR-mee dehl deh-NAH-roh?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change British pounds for me?",
+    "t": "Potrebbe cambiarmi delle sterline inglesi?",
+    "pron": "poh-TREHB-beh kahm-BYAHR-mee DEHL-leh stehr-LEE-neh een-GLEH-zee?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change American/Australian/Canadian dollars for me?",
+    "t": "Potrebbe cambiarmi dei dollari americani/australiani/canadesi?",
+    "pron": "poh-TREHB-beh kahm-BYAHR-mee day DOHL-lah-ree ah-meh-ree-KAH-nee/ ows-trah-LYAH-nee/ kah-nah-DEH-see?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get money changed?",
+    "t": "Dove posso cambiare del denaro?",
+    "pron": "DOH-veh POHS-soh kahm-BYAH-reh dehl deh-NAH-roh?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get foreign money changed?",
+    "t": "Dove posso cambiare una valuta straniera?",
+    "pron": "DOH-veh POHS-soh kahm-BYAH-reh DEHL-lah vah-LOO-tah strah-NYEH-rah?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change a traveler's check for me?",
+    "t": "Potrebbe cambiarmi questi traveller's cheque?",
+    "pron": "poh-TREHB-beh kahm-BYAHR-mee KWEHS-tee TRAH-veh-lehrs checks?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get a traveler's check changed?",
+    "t": "Dove posso cambiare un traveller's cheque?",
+    "pron": "Doh-veh POHS-soh kahm-BYAH-reh oon TRAH-veh-lehrs check?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "What is the exchange rate?",
+    "t": "Quant'è il tasso di cambio?",
+    "pron": "KWAHN-teh eel KAHM-byoh?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where is an automatic teller machine (ATM)?",
+    "t": "Dove posso trovare uno sportello Bancomat?",
+    "pron": "DOH-veh POHS-soh troh-VAH-reh oon bahn-KOH-maht?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "NOTE",
+    "t": "In Italy it is more common to say \"Bancomat\" for \"ATM\" and many people don't know the word \"ATM\" at all. Don't look for \"ATM\" on signs!",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "A table for one person/two people, please.",
+    "t": "Un tavolo per uno/due, per favore.",
+    "pron": "oon tah-VOH-loh pehr OO-noh/ dweh, pehr fah-VOH-reh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look at the menu, please?",
+    "t": "Posso vedere il menu, per favore?",
+    "pron": "POHS-soh veh-DEH-reh eel meh-NOO, pehr fah-VOH-reh?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look in the kitchen?",
+    "t": "Posso dare un'occhiata in cucina?",
+    "pron": "POHS-soh DAH-reh oon ohk-KYAH-tah een koo-CHEE-nah?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a house specialty?",
+    "t": "C'è una specialità della casa?",
+    "pron": "cheh OO-nah speh-chah-lee-TAH DEHL-lah KAH-zah?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a local specialty?",
+    "t": "C'è una specialità locale?",
+    "pron": "cheh OO-nah speh-chah-lee-TAH loh-KAH-leh?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I'm a vegetarian.",
+    "t": "Sono vegetariano/a",
+    "pron": "SOH-noh veh-jeh-tah-RYAH-noh/ ah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat pork.",
+    "t": "Non mangio il maiale.",
+    "pron": "nohn MAHN-joh eel mah-YAH-leh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat beef.",
+    "t": "Non mangio il manzo.",
+    "pron": "nohn MAHN-joh eel MAHN-dzoh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I only eat kosher food.",
+    "t": "Mangio solamente cibo kosher.",
+    "pron": "MAHN-joh soh-LAH-mehn-teh CHEE-boh KOH-shehr",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can you make it \"lite\", please?",
+    "t": "Potrebbe farlo leggero, per favore? / or Potrebbe farlo con pochi grassi? (with little fat) or Potrebbe farlo con poco olio? (with little oil) (poh-TREHB-beh FAHR-loh kohn poh-KHEE GRAHS-see?, poh-TREHB-beh FAHR-loh kohn POH-koh OH-lyoh?)",
+    "pron": "poh-TREHB-beh FAHR-loh lehd-JEH-roh, pehr fah-VOH-reh?",
+    "note": "less oil/butter/lard",
+    "section": "Eating"
+   },
+   {
+    "en": "fixed-price meal",
+    "t": "pranzo a prezzo fisso",
+    "pron": "PRAH-tsoh ah PREHD-zoh FEES-soh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "à la carte",
+    "t": "à la carte or alla carta",
+    "pron": "AH lah KAHR-tah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "breakfast",
+    "t": "colazione",
+    "pron": "koh-lah-TSYOH-neh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "lunch",
+    "t": "pranzo",
+    "pron": "PRAHN-dzoh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": "tè / if you mean the meal at the 4 or 5 in the afternoon, in Italian this is called merenda (meh-REHN-dah), but it usually is only for kids",
+    "pron": "teh",
+    "note": "meal",
+    "section": "Eating"
+   },
+   {
+    "en": "supper",
+    "t": "cena",
+    "pron": "CHEH-nah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I would like _____.",
+    "t": "Vorrei _____.",
+    "pron": "vohr-RAY",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I would like a dish containing _____.",
+    "t": "Vorrei un piatto con _____.",
+    "pron": "vohr-RAY oon PYAHT-toh kohn....",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "chicken",
+    "t": "il pollo",
+    "pron": "eel POHL-loh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beef",
+    "t": "il manzo",
+    "pron": "eel MAHN-dzoh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "fish",
+    "t": "il pesce",
+    "pron": "eel PEH-sheh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "ham",
+    "t": "il prosciutto",
+    "pron": "eel proh-SHOOT-toh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "cured, uncooked ham",
+    "t": "il prosciutto crudo",
+    "pron": "eel proh-SHOOT-toh CREW-doo",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "cooked ham",
+    "t": "il prosciutto cotto ()",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "sausage",
+    "t": "salsiccia",
+    "pron": "sahl-SEE-chah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "cheese",
+    "t": "formaggio",
+    "pron": "fohr-MAHD-joh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "eggs",
+    "t": "uova",
+    "pron": "WOH-vah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salad",
+    "t": "insalata",
+    "pron": "een-sah-LAH-tah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) vegetables",
+    "t": "verdure (fresche)",
+    "pron": "vehr-DOO-reh FREHS-keh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) fruit",
+    "t": "frutta (fresca)",
+    "pron": "FROOT-tah FREHS-kah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "bread",
+    "t": "pane",
+    "pron": "PAH-neh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "toast",
+    "t": "toast",
+    "pron": "tohst",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "noodles",
+    "t": "pasta, or there are a number of different kinds of noodles, such as linguine, spaghetti, tagliatelle, fettuccine, etc.",
+    "pron": "PAHS-tah / leen-GWEE-neh / spah-GET-tee / tah-lyah-TEHL-leh / feht-too-CHEE-neh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "rice",
+    "t": "riso",
+    "pron": "REE-zoh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beans",
+    "t": "fagioli or fagiolini (similar to beans but different)",
+    "pron": "fah-JOH-lee / fah-joh-LEE-nee",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a glass of _____?",
+    "t": "Posso avere un bicchiere di _____?",
+    "pron": "POHS-soh ah-VEH-reh oon beek-KYEH-reh dee....?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a cup of _____?",
+    "t": "Posso avere una tazza di _____?",
+    "pron": "POHS-soh ah-VEH-reh OO-nah TAHT-tsah dee...?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a bottle of _____?",
+    "t": "Posso avere una bottiglia di _____?",
+    "pron": "POHS-soh ah-VEH-reh OO-nah boht-TEE-lyah dee...?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "coffee",
+    "t": "caffè. If you want coffee with milk, you need to say caffè latte.",
+    "pron": "kahf-FEH",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": "tè",
+    "pron": "TEH",
+    "note": "drink",
+    "section": "Eating"
+   },
+   {
+    "en": "juice",
+    "t": "succo",
+    "pron": "SOOK-koh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "water",
+    "t": "acqua",
+    "pron": "AHK-kwah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "bubbly water",
+    "t": "acqua frizzante",
+    "pron": "AHK-kwah free-DZAHN-teh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "milk",
+    "t": "latte",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beer",
+    "t": "birra",
+    "pron": "beer-RAH",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "red/white wine",
+    "t": "vino rosso/bianco",
+    "pron": "VEE-noh ROHS-soh/ BYAHN-koh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have some _____?",
+    "t": "Posso aver del _____? or Posso avere un po' di ____?",
+    "pron": "POHS-soh AH-vehr dehl...? / POHS-soh ah-VEH-reh oon POH dee...?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salt",
+    "t": "sale",
+    "pron": "SAH-leh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "black pepper",
+    "t": "pepe",
+    "pron": "PEH-peh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "butter",
+    "t": "burro",
+    "pron": "BOOR-roh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Excuse me, waiter?",
+    "t": "Scusi, cameriere?(m)/cameriera?(f)",
+    "pron": "SKOO-zee, kah-meh-RYEH-reh?/ kah-meh-RYEH-rah?",
+    "note": "getting attention of server",
+    "section": "Eating"
+   },
+   {
+    "en": "I'm finished.",
+    "t": "Ho finito.",
+    "pron": "oh fee-NEE-toh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "It was delicious.",
+    "t": "Era squisito.",
+    "pron": "EH skwee-ZEE-toh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Please clear the table.",
+    "t": "Potrebbe pulire il tavolo, per favore?",
+    "pron": "poh-TREH-beh poo-LEE-reh eel tah-VOH-loh, pehr fah-VOH-reh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "The check, please.",
+    "t": "Il conto, per favore.",
+    "pron": "eel KOHN-toh, pehr fah-VOH-reh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Do you serve alcohol?",
+    "t": "Servite alcolici?",
+    "pron": "sehr-VEE-teh ahl-KOH-lee-chee?",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Is there table service?",
+    "t": "C'è il servizio al tavolo?",
+    "pron": "cheh eel sehr-VEE-zyoh ahl tah-VOH-loh?",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A beer/two beers, please.",
+    "t": "Una birra/due birre, per favore.",
+    "pron": "OO-nah BEER-rah/ dweh BEER-reh, pehr fah-VOH-reh",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A glass of red/white wine, please.",
+    "t": "Un bicchiere di vino rosso/bianco, per favore.",
+    "pron": "oon beek-KYEH-reh dee VEE-noh ROHS-soh/ BYAHN-koh, pehr fah-VOH-reh",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A pint, please.",
+    "t": "Un boccale, per favore.",
+    "pron": "oon bohk-KAH-leh, pehr fah-VOH-reh",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A bottle, please.",
+    "t": "Una bottiglia, per favore.",
+    "pron": "OO-nah boht-TEE-lyah, pehr fah-VOH-reh",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "I'd like a_______?",
+    "t": "Vorrei un_____?",
+    "pron": "vohr-RAY oon...?",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "beer",
+    "t": "birra",
+    "pron": "BEER-rah",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "wine",
+    "t": "vino",
+    "pron": "VEE-noh",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "gin",
+    "t": "gin",
+    "pron": "jeen",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "whiskey",
+    "t": "whisky",
+    "pron": "WEES-kee",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "vodka",
+    "t": "vodka",
+    "pron": "VOHD-kah",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "rum",
+    "t": "rum",
+    "pron": "rohm",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "water",
+    "t": "acqua",
+    "pron": "AHK-kwah",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "club soda",
+    "t": "club soda",
+    "pron": "kloob SOH-dah",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "tonic water",
+    "t": "acqua tonica",
+    "pron": "AHK-kwah toh-NEE-kah",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "orange juice",
+    "t": "succo di arancia",
+    "pron": "SOOK-koh dee ah-RAHN-chah",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Coke",
+    "t": "Coca Cola",
+    "pron": "KOH-kah KOH-lah",
+    "note": "soda",
+    "section": "Bars"
+   },
+   {
+    "en": "A soda.",
+    "t": "Una soda.",
+    "pron": "OO-nah SOH-dah",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Are there some bar snacks?",
+    "t": "Ci sono degli stuzzichini?",
+    "pron": "CHEE SOH-noh deh-lyee stoo-zee-KEE-nee?",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "One more, please.",
+    "t": "Un altro, per favore.",
+    "pron": "oon AHL-troh, pehr fah-VOH-reh",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Another round, please.",
+    "t": "Un altro giro, per favore.",
+    "pron": "oon AHL-troh JEE-roh, pehr fah-VOH-reh",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "When is closing time?",
+    "t": "Qual è l'ora di chiusura?",
+    "pron": "kwah-LEH loh-RAH dee KYOO-zoo-rah?",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have this in my size?",
+    "t": "Ha questo della mia taglia?",
+    "pron": "ah KWEHS-toh DEHL-lah myah tah-LYAH?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "How much is this?",
+    "t": "Quanto costa questo?",
+    "pron": "KWAHN-toh KOHS-tah KWEHS-toh?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "That's too expensive.",
+    "t": "È troppo caro/a.",
+    "pron": "EH TROHP-poh KAH-roh/ah",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Would you take _____?",
+    "t": "Prenderebbe _____? Prenderesti _____? / Prendereste _____?",
+    "pron": "formal singular \"you\" / prehn-deh-REB-beh....? / informal singular \"you\" / prehn-deh-REHS-tee....? / plural \"you\" / prehn-deh-REHS-teh....?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "expensive",
+    "t": "caro",
+    "pron": "KAH-roh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "cheap",
+    "t": "economico",
+    "pron": "eh-koh-NOH-mee-koh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I can't afford it.",
+    "t": "Non posso permettermelo.",
+    "pron": "nohn POHS-soh pehr-MEHT-tehr-meh-loh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I am looking for something cheaper.",
+    "t": "Cerco qualcosa di più economico.",
+    "pron": "CHEHR-koh KWAHL-koh-zah dee pyoo eh-koh-NOH-mee-koh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I don't want it.",
+    "t": "Non lo voglio.",
+    "pron": "nohn loh VOH-lyoh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "You're cheating me.",
+    "t": "Mi state imbrogliando.",
+    "pron": "mee STAH-teh eem-broh-LYAHN-doh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I'm not interested.",
+    "t": "Non son interessato. (nohn sohn een-teh-rehs-SAH-toh) / Non son interessata. (female)(nohn sohn een-teh-rehs-SAH-tah)",
+    "pron": "male",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "Va bene, lo prendo.",
+    "pron": "vah BEH-neh, loh PREHN-doh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Can I have a bag?",
+    "t": "Posso avere una borsa/un sacchetto?",
+    "pron": "POHS-soh AVEH-reh OO-nah BOOS-tah?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Do you ship (overseas)?",
+    "t": "Può spedirlo (all'estero)?",
+    "pron": "PWOH speh-DEER-loh (AHL-LEHS-teh-roh)?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I need...",
+    "t": "Ho bisogno di...",
+    "pron": "oh bee-ZOH-nyoh dee...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...toothpaste.",
+    "t": "...dentifricio.",
+    "pron": "dehn-tee-FREE-choh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...toothbrush.",
+    "t": "...spazzolino da denti.",
+    "pron": "spaht-tsoh-LEE-noh dah DEHN-tee",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...tampons.",
+    "t": "...tampone/assorbente.",
+    "pron": "tahm-POH-neh/ ahs-sohr-BEHN-teh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...soap.",
+    "t": "...sapone.",
+    "pron": "sah-POH-neh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...shampoo.",
+    "t": "...shampoo.",
+    "pron": "SHAHM-poh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...pain reliever.",
+    "t": "...aspirina.",
+    "pron": "ahs-pee-REE-nah",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...cold medicine.",
+    "t": "...medicina per il raffreddore.",
+    "pron": "meh-dee-CHEE-nah pehr eel rahf-frehd-DOH-reh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...stomach medicine.",
+    "t": "...una medicina per lo stomaco.",
+    "pron": "meh-dee-CHEE-nah pehr loh STOH-mah-koh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a razor.",
+    "t": "...un rasoio.",
+    "pron": "oon rah-ZOH-yo",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an umbrella.",
+    "t": "...un ombrello.",
+    "pron": "oon ohm-BREHL-loh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...sunblock lotion.",
+    "t": "...una crema solare.",
+    "pron": "KREH-mah soh-LAH-reh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a postcard.",
+    "t": "...una cartolina.",
+    "pron": "OO-nah kahr-toh-LEE-nah",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...postage stamps.",
+    "t": "...francobolli.",
+    "pron": "frahn-koh-BOHL-lee",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...batteries.",
+    "t": "...batterie.",
+    "pron": "baht-teh-REE-eh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...writing paper.",
+    "t": "...carta.",
+    "pron": "KAHR-tah",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a pen.",
+    "t": "...una penna.",
+    "pron": "OO-nah PEHN-nah",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a pencil.",
+    "t": "...una matita.",
+    "pron": "OO-nah mah-TEE-tah",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language books.",
+    "t": "...libri in inglese.",
+    "pron": "LEE-bree een een-GLEH-zeh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language magazines.",
+    "t": "...riviste in inglese.",
+    "pron": "ree-VEES-teh een een-GLEH-zeh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-language newspaper.",
+    "t": "...un giornale in inglese.",
+    "pron": "oon johr-NAH-leh een een-GLEH-zeh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-Italian dictionary.",
+    "t": "...un dizionario inglese-italiano.",
+    "pron": "oon dee-tsyoh-NAH-ryoh een-GLEH-zeh-ee-tah-LYAH-noh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I want to rent a car.",
+    "t": "Desidero noleggiare una macchina. or Vorrei noleggiare una macchina",
+    "pron": "deh-SEE-deh-roh noh-lehd-JAH-reh OO-nah mahk-KEE-nah / vohr-REY noh-lehd-JAH-reh OO-nah mahk-KEY-nah",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Can I get insurance?",
+    "t": "Posso avere un'assicurazione?",
+    "pron": "POHS-soh ah-VEH-reh oo-nahs-see-koo-rah-TSYOH-neh?",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "stop",
+    "t": "stop",
+    "pron": "stohp",
+    "note": "on a street sign",
+    "section": "Driving"
+   },
+   {
+    "en": "one way",
+    "t": "senso unico",
+    "pron": "SEHN-soh OO-nee-koh",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "yield",
+    "t": "dare la precedenza",
+    "pron": "DAH-reh lah preh-cheh-DEHN-tsah",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "no entry",
+    "t": "divieto di accesso",
+    "pron": "dee-VYEH-toh dee aht-CHEHS-soh",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "no parking",
+    "t": "sosta vietata or divieto di sosta or vietato parcheggiare",
+    "pron": "SOHS-tah vyeh-TAH-tah / dee-VYEH-toh dee SOHS-tah / vyeh-TAH-toh pahr-kehd-JAH-reh",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "speed limit",
+    "t": "limite di velocità;",
+    "pron": "lee-MEE-teh dee veh-loh-chee-TAH",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "gas (petrol) station",
+    "t": "benzinaio or distributore (di benzina) or stazione di rifornimento or (on an autostrada / motorway) area di servizio",
+    "pron": "behn-dzee-NAH-yoh / dee-stree-buh-TOH-reh (dee behn-ZEE-nah) / stah-TSYOH-neh dee ree-fohr-nee-MEHN-toh / AH-reh-ah dee sehr-VEE-tsyoh",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "petrol",
+    "t": "benzina (only unleaded one)",
+    "pron": "behn-DZEE-nah",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "diesel",
+    "t": "diesel or gasolio",
+    "pron": "DEE-zehl / gah-SOH-lyoh",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "I haven't done anything wrong.",
+    "t": "Non ho fatto nulla di male.",
+    "pron": "nohn oh FAHT-toh nool-lah dee MAH-leh",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "It was a misunderstanding.",
+    "t": "È stato un malinteso.",
+    "pron": "eh STAH-toh oon mah-LEEN-teh-zoh",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Where are you taking me?",
+    "t": "Dove mi sta portando?",
+    "pron": "DOH-veh mee STAH pohr-TAHN-doh?",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Am I under arrest?",
+    "t": "Sono in arresto?",
+    "pron": "SOH-noh een ahr-REHS-toh?",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I am an American/Australian/British/Canadian citizen.",
+    "t": "MALE: Sono un cittadino americano/australiano/britannico/canadese.. FEMALE: Sono una cittadina americana/australiana/britannica/canadese.",
+    "pron": "SOH-noh oon cheet-tah-DEE-noh ah-meh-ree-KAH-noh/ ows-trah-LYAH-noh/ bree-TAHN-nee-koh/ kah-nah-DEH-zeh / SOH-noh oo-nah CHEET-tah-dee-nah ah-meh-ree-KAH-nah/ ows-trah-LYAH-nah/ bree-TAHN-nee-kah/ kah-nah-DEH-zeh",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to the American/Australian/British/Canadian embassy/consulate.",
+    "t": "Voglio parlare con l'ambasciata/il consolato americano/australiano/britannico/canadese.",
+    "pron": "VOH-lyoh pahr-LAH-reh kohn lahm-bah-SHAH-tah/ eel kohn-soh-LAH-toh ah-meh-ree-KAH-noh/ ows-trah-LYAH-noh/ bree-TAHN-nee-koh/ kah-nah-DEH-zeh",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to a lawyer.",
+    "t": "Voglio parlare con un avvocato.",
+    "pron": "VOH-lyoh pahr-LAH-reh kohn oon ahv-voh-KAH-toh",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Can I just pay a fine now?",
+    "t": "Posso semplicemente pagare una multa adesso?",
+    "pron": "POHS-soh sehm-plee-cheh-MEHN-teh pah-GAH-reh OO-nah MOOL-tah ah-DEHS-soh?",
+    "note": null,
+    "section": "Authority"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

@@ -1,0 +1,2814 @@
+{
+ "id": "af",
+ "name": "Afrikaans",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "af",
+ "countries": [
+  {
+   "name": "Namibia",
+   "iso2": "NA",
+   "share": 75,
+   "cldrStatus": null,
+   "url": "https://en.wikivoyage.org/wiki/Namibia",
+   "rev": 5445617,
+   "respect": [
+    "Namibians are very proud of their nation. It is a well developed country (albeit still economically developing) with modern amenities and technologies. Namibians have been exposed to a surprisingly wide variety of peoples during the United Nations supervising of the elections, as well as from various volunteer organizations. As in many African countries, the further away you come from the more curiosity you are going to attract.",
+    "It is customary when greeting someone to ask them how they're doing. It's a simple exchange where each person asks \"How are you?\" (or the informal version \"Howzit?\"—\"Sharp, bro\") and responds with a correspondingly short answer \"Good, yourself?\", and then proceed with whatever your business is about. It's a good idea to say this at tourist info booths, in markets, when getting into taxis and even in shops in Windhoek (though it's normally not said in some of the bigger stores in the malls).",
+    "Shorts and trousers are worn by Namibians, so no one is offended if tourists dress in that style, too. Generally a dress that is overly safari-like is only appropriate if you are indeed on safari. Everywhere else it will earn you anything from mild smiles to outright laughter, not to mention that such attire screams \"tourist\". Black Namibians are sometimes dressed very formally, also outside working hours, while some white Namibians are the exact opposite. So on one hand you may see patrons in a shebeen donning dinner dress or black suit while on the other, managers or owners of fairly large businesses walking about with shorts and thick, knee-high socks, to prevent snakes from biting their lower legs, even in the capital where there are few snakes.",
+    "For festivities and church service everyone is dressed formally or traditionally. The traditional dresses of the women originate from the early colonial era and can look funny and out of place today. Don't laugh, culture is very important in Namibia.",
+    "Race is a common part of Namibian discourse and Namibians refer to the race of others more frequently than travellers may expect. Because of apartheid, race is an issue in many spheres of life, so it comes up a lot. In spite of this, the various races do get along well in Namibia, and it is fairly uncommon to find racial tensions flaring. Even the various past conflicts were about cattle and land, not race.",
+    "Those who are more accustomed to North American racial terminology should understand that words that are familiar to them have different meanings in Namibia and South Africa, and the rules for what terms are polite or not are different. If in doubt, call everyone 'Namibians'.",
+    "Coloured is a term for people of mixed ancestry, those with a skin colour between white and black. Don't call a black person 'coloured' in Namibia, as it may imply a whitewashing of one's ethnic identity.",
+    "Baster (bastard) is the term for the coloured people at Rehoboth. They are proud to be Basters, but don't call anyone else (particularly other coloureds) that way.",
+    "Black are Namibians of solely, or mostly, African ancestry—those with darker skin, though some may have complexions similar to those of 'coloured Namibians'. It is not a derogatory term. African people in Namibia are proud to be black.",
+    "White are the descendents of various European immigrants. Some have lived in Africa for centuries, others recently entered. While it is generally not problematic to call someone 'white', there is a certain undertone of 'You do not belong here'.",
+    "There is now also a sizeable Chinese community in Namibia, about 2% of the population. Namibians normally refer to anyone visibly Asian as \"Chinese\" including Japanese, Korean, Kazakh, Vietnamese, or any of the other myriad of Asian ethnicities which are not Chinese. You may try to explain the racial differences, however, your three weeks of holidays will likely not be sufficient time to convince most Namibians to drop the habit.",
+    "Namibians have an ambivalent attitude towards gays and lesbians. Sexual intercourse between men is legal following a 2024 Supreme Court ruling. Travellers cannot assume that every member of Police knows this, as it was outlawed for over a century, and technically the respective law has not yet been repealed. There are no laws supporting LGBTQ+ rights. In the early 2000s there were a few incidents of discrimination, harassment and violence, along the statement that homosexuality is \"un-African\". The current situation is more like \"leave them alone\". The so-called Sodomy Law has never been enforced. As not many Namibians discuss sexuality with strangers, outing yourself for no apparent reason will be perceived as odd. When booking a room together it may be wise not to disclose that you are married.",
+    "On the other hand, homosexuality is really common, and in many bars you'll find same-sex couples. Showing affection in public is generally rare and happens only in bars and nightclubs when people are drunk. Everywhere else it is expected that it happens in private, even more so for same-sex couples."
+   ],
+   "talk": [
+    "Major Indigenous languages include Oshiwambo, Otjiherero, Damara/Nama, various San languages, Rukwangali, and Silozi.",
+    "English is the official language and is widely spoken. However, the majority of older Namibians (those educated before independence) speak English only as a third language; therefore, the standard is fairly poor. English is more widely spoken in the north, as it was adopted as a medium of instruction earlier than in the south. Older Namibians in the South are more likely to speak Afrikaans or German.",
+    "Afrikaans is spoken by many and is the first language of the Coloureds as well as the Afrikaners. English is spoken as a first language by the remaining English families, and German is spoken by the Namibians of German descent, who tend to be in Windhoek, Swakopmund and various farms scattered through the country. German is one of the leading commercial languages as well. Portuguese is spoken by immigrants from Angola.",
+    "There are a few English words with specific local meaning.",
+    "There is a (huge) difference between African and Afrikaner: Africans are people that consider their roots to be in Africa. Most black people will call themselves Africans, and some white and mixed-race folk as well. Afrikaners are the descendants of Dutch-speaking European immigrants who arrived from the 17th century onwards. Their dialect evolved over time into what is now called Afrikaans.",
+    "Coloured is not a euphemism of \"black\", but rather mixed race individuals; see #Race below.",
+    "Shanty towns or townships are called locations or informal areas, the latter meaning that the suburb is not proclaimed and has likely no electricity or sewerage system. Do not refer to them as slums, as that would be offensive. Besides, there are many wealthy residents who stay in the location by choice. Local adolescents will refer to their townships as ghettos—apply your own judgment as to whether you are young enough and hip enough not to be misunderstood.",
+    "Fuel for your car is bought at a petrol station as is the case in most Commonwealth countries. If you ask for gas you'll be sent to the next camping outfitter or welding shop instead.",
+    "Traffic lights are robots, so if a traffic sign comes up saying \"robots ahead\" it is not an alien invasion."
+   ]
+  },
+  {
+   "name": "South Africa",
+   "iso2": "ZA",
+   "share": 13,
+   "cldrStatus": "official_regional",
+   "url": "https://en.wikivoyage.org/wiki/South_Africa",
+   "rev": 5438681,
+   "respect": [
+    "South Africans are generally polite, friendly and accommodating to tourists. Talking slightly loud outdoors is quite normal, as South Africans tend to be a free thinking and exuberant bunch of people and such behaviour is ok amongst friends and acquaintances. Strangers should observe general protocols of politeness at first and if accepted, \"when in Rome, do like Romans do\". Smiling and acknowledging strangers is normal behaviour and a slight head nod or hand wave common practice. Striking an occasional chat with complete strangers in places like bus stops, supermarkets, bars, government buildings, public transportation, petrol stations, shops, etc., also happens regularly.",
+    "Public behaviour is very similar to what you might find in Europe. Heterosexual displays of affection in public are not frowned upon unless you overdo it. Homosexual displays of affection may generate unwelcome attention although they will be tolerated and respected in the more gay-friendly and cosmopolitan areas of Johannesburg (Sandton, Rosebank and Parkhurst), Cape Town (Greenpoint, Clifton and De Waterkant) and Durban. South Africa was the first African nation where the government recognizes same-sex relationships and homosexual marriages are recognized by law.",
+    "Men generally greet with a firm handshake, while women will do the continental kiss on the cheek.",
+    "Except for designated beaches, nude sunbathing is illegal, although topless sunbathing for women is acceptable along Durban and Umhlanga beaches, and Cape Town's Clifton and Camps Bay beaches. Thong bikinis for ladies or swimming trunks for men (speedos if you really have to) and regular swimming costumes are the norm, otherwise, you may be openly stared at.",
+    "Eating is generally done the British way with the fork in their left hand and the tines pointed downward. Burgers, pizzas, bunny chows and any other fast foods are eaten by hand. It is generally also acceptable to steal a piece of boerewors (sausage) from the braai (barbecue grill) with your hands. Depending on which cultural group you find yourself with, these rules might change. Indians often eat breyani (rice-based) dishes with their hands, a white person of British descent might insist on eating his pizza with a knife and fork or a black person might eat pap-and-stew with a spoon. Be flexible, but don't be afraid to also do your own thing; if really unacceptable, people will generally tell you so rather than take offence.",
+    "South Africans are proud of their country and what they have achieved. Although they often complain about the problems and shortcomings that still exist, you should try not to criticise the country's history; it can cause offence. South Africans know more about their country than you do.",
+    "Although mannerisms vary from ethnic group to ethnic group, South Africans, in general, are direct communicators. A South African is likely to tell you exactly what they think or disagree with you on the spot, and at times, they may come across as blunt or even assertive. However, keep in mind that South Africans generally don't intend to cause offence.",
+    "Those who are more accustomed to North American racial terminology should understand that words that are familiar to them have different meanings in South Africa, and the rules for what terms are polite or not are different. There are many South Africans that think classification according to skin colour or appearance in general, whether for political or social reasons, is inappropriate and would prefer to be referred to as simply South African irrespective of what you think they look like.",
+    "Under apartheid the citizens were legally divided into four groups:",
+    "Black: the indigenous Bantu peoples",
+    "Coloured: a mixed-race cultural group with white and African ancestors from the early colonial period, mostly Afrikaans speaking. Under Apartheid, the indigenous Khoisan peoples, the Cape Malays and the ethnic Chinese community were also classified as \"coloured\", but these groups generally don't identify as such and are nowadays usually not included in the term.",
+    "White: the South Africans of European heritage (traditionally either Afrikaans or English speaking) and the Japanese",
+    "Indian: people whose ancestors came from India during the British colonial period",
+    "Although you probably will hear those terms, it might be better to avoid using them yourself altogether. For the indigenous, think of Zulu, Xhosa, Sotho, etc. instead. For the non-Bantu, the old exonyms are problematic or worse. Khoisan is the umbrella term commonly used for them all, both the Khoekhoe peoples and the San peoples. At least the San prefer the names of their individual nations.",
+    "Most people with foreign ancestry identify as South African, not Dutch, Indian, Malay or Chinese — most have family who have lived in South Africa for centuries, and the only continent they can call home is Africa. Calling somebody Dutch, for example, can be taken as an insult. Also the term Boer is considered pejorative.",
+    "It is wise to avoid racial or political remarks while in South Africa if you don't have a good understanding of South African history, because the country's very diverse cultural disposition means that \"putting your foot in it\" is easy. However, you will encounter many South Africans who lived through the apartheid period and are willing to talk about their experiences of the time. It can be very interesting to speak with them about their experiences, and if you have an open mind and willingness to listen, you can avoid offence. New criminal laws have been enacted to punish people who insist on publicly using racist language.",
+    "South Africa is now in its fourth decade since the end of apartheid — a very sensitive issue for everyone — in 1990, but it is always easier to change laws than people. You will occasionally still hear overtly racist remarks, which can come from members of any racial group in South Africa. This is more common from the older generation than the younger ones. The best thing to do is simply ignore it; leave the responsibility for enlightening lectures to other South Africans, who know the subject better than any foreign traveller, as they have lived it. South Africans of different races generally treat each other politely at a personal level. Broadly speaking, non-white South Africans have shown a very high degree of mental toughness, endurance, intelligence, tolerance and forgiveness to their former oppressors, with younger generations of all races mingling and socializing with one another and finding more common ground and a sense of national identity, while some older generations of all races may long for \"the good old days\" when time seemed to stand still and strict law and order enforcement ruled the day. Political movements are another matter, and political parties have been aligned along the racial fault lines of the society although there is starting to be a move toward better integration. Although politically there's growing racial integration and overlapping, the majority of black South Africans vote for the African National Congress (ANC), and the majority of white and Coloured South Africans vote for the liberal centrist Democratic Alliance (DA). The third major party, supported by a minority of black South Africans, is the Economic Freedom Fighters (EFF), a far-left nationalistic party that advocates for the expropriation of white people's property without compensation, and for material compensation to be given to black people for the losses and suffering endured under colonialism and apartheid. It also wants criminal prosecution reinstated against surviving perpetrators of the apartheid regime for crimes against humanity. Politics in South Africa can be a touchy issue, and it's best to talk about it with care and empathy.",
+    "Interracial marriages are becoming quite common, and, except for possibly some of the older generation, people no longer take offence if you and your partner are not the same colour.",
+    "Generally speaking, South Africans tend to be more religious than Westerners, and most South Africans attend church regularly. By far the dominant religion in South Africa is Christianity, though South African Christians belong to a wide range of different denominations, with no denomination forming a majority. It is common for South Africans to invite new acquaintances to their church, though no offence will be taken if you decline. Islam is practised by most of the Cape Malays and Hinduism by many of the Indians, while there is also a small community of Ashkenazi Jews, most of whom are descended from 19th and early 20th century immigrants from Lithuania. Generally speaking, freedom of religion is respected in South Africa, and you should not run into any problems regardless of what faith you profess.",
+    "Fair Trade Tourism (FTT) is a non-profit organization founded in South Africa that promotes sustainable and ethical practices in the tourism sector through a worldwide certification program. Some FTT-certified organizations include:",
+    "Uthando South Africa, a community development project.",
+    "Stormsriver Adventures, an adventure tourism provider with a focus on social responsibility.",
+    "Zuid-Afrika Reizen, the first Western European travel agency to receive FTT certification.",
+    "!Khwa ttu San Heritage Centre, which promotes and preserves the culture of the San people."
+   ],
+   "talk": [
+    "South Africa has 12 official languages, namely Afrikaans, Southern Ndebele, Xhosa, Zulu, Swazi, Northern Sotho, Southern Sotho, Tswana, Tsonga, Venda, English and Sign Language.",
+    "Afrikaans is the mother tongue of the majority of the white and Coloured population, a first language of 14% of the population, spoken by 30%. Referring to this language as 'African' is very incorrect as South African corresponds with the native African languages: Zulu, Xhosa, Pedi, etc. (and of course, there are thousands of languages in Africa, so no single language can be called 'African'). Afrikaans has roots in 17th-century Dutch dialects, so it can be understood by Dutch speakers and sometimes deciphered by German speakers.",
+    "Other languages with many speakers are Zulu (23/46%; mainly in KwaZulu-Natal; South Africa's largest single linguistic group) and Xhosa (16/33%; mainly in the Western Cape and Eastern Cape), Pedi (9/23%), Tswana (8/20%), Sotho (8/20%) and Tsonga (5/10%).",
+    "English is the lingua franca and spoken as a second language by most urban South Africans, but as a first language only by a minority of the white community (over all: 10%/33%). English proficiency can be limited in rural black communities. South African English primarily follows British spelling and vocabulary choices, but is also heavily influenced by Afrikaans and, to a lesser extent, other South African languages.",
+    "A few words you may encounter are:",
+    "eish — as in, \"eish, it's hot today\", \"eish, that's expensive\" or \"eish, that's too far to drive\"",
+    "lekker — nice, enjoyable",
+    "howzit — how is it? (generally a rhetorical question)",
+    "yebo — yes",
+    "boet, bru, china or ou — brother or man (equivalent to dude or bro)",
+    "koppie — a small hill (can also mean a cup)",
+    "Madiba — Nelson Mandela",
+    "Molo — Hello (in Xhosa)",
+    "robot — traffic light",
+    "tannie — (auntie) respectful term for an older woman",
+    "oom — (uncle) respectful term for an older man",
+    "tinkle — phone call",
+    "just now — sometime soon (from Afrikaans \"net-nou\")",
+    "now now — sooner than just now! (from Afrikaans \"nou-nou\", pronounced no-no)",
+    "braai — barbecue.",
+    "cheers — used for saying good-bye, as well as saying thank you and for the occasional toast.",
+    "heita — hello",
+    "sharp — (usually pronounced quickly) OK",
+    "sure-sure more pronounced like sho-sho — correct, agreement, thank you",
+    "ayoba — something cool",
+    "zebra crossing …. a crosswalk. named for the white & black stripes that are generally painted on crosswalks.",
+    "bakkie — pick-up truck (from Afrikaans)",
+    "Ekse — what's up"
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Afrikaans phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Afrikaans_phrasebook",
+  "rev": 5345380,
+  "pronunciation": [
+   "a: as in sun",
+   "e: as in met but sometimes as in meet or angel",
+   "ê: as in apple",
+   "ë: usually pronounced the same as 'e', but when it is accented due to grammar, such as in words like 'geëet' which means 'to have eaten', it can be pronounced three other ways: meet, fear or wet",
+   "i: as in bit",
+   "o: as in fort or mood or boy",
+   "ô: as in cauldron",
+   "u: as in u in hut with rounded lips",
+   "y: as in ay in say, which is the Dutch equivalent ij,",
+   "'n: in 'a' as in 'a dog' or 'a song'. This is the article; it is never capitalised even if used at the start of a sentence: the word that follows is capitalised.",
+   "Note that Afrikaans pronunciation is extremely difficult and can be a challenge, even for Dutch speakers.",
+   "b: as in bat",
+   "c: as in king (uncommon, usually proper nouns e.g. 'Coetzee'",
+   "d: as in dance but pronounced as English 't' at the end of words",
+   "f: as in fan",
+   "g: similarly to the 'ch' in bach, but a lot harder and more glottal - a bit like hawking up phlegm:-).",
+   "h: as in hat",
+   "j: as in yak",
+   "k: as in king",
+   "l: as in lamp",
+   "m: as in man",
+   "n: as in nap",
+   "p: as in pet",
+   "r: as in rant, but the sound is rolled",
+   "s: as in set",
+   "t: as in tale",
+   "v: same as the English 'f'",
+   "w: pronounced the same as the English 'v' as in vet",
+   "x: as in fix but extremely rare, usually found in scientific terms or loanwords.",
+   "z: as in blitz",
+   "In some loan words, 'g', 'v' and 'w' may be pronounced the same as their English equivalents, but this is uncommon.",
+   "aa: as in father",
+   "ae: two sounds, one after another, quite quickly. Starts as 'aa' and is quickly finished off with the Afrikaans 'a' as in dust",
+   "ch: can be pronounced in three ways: loch or shine or king",
+   "kk: as in cane",
+   "nn: as in man",
+   "sj: as in machine",
+   "ee: as in fear",
+   "eë: as in fear but pronounced as two separate sounds. Sounds almost like 'ee-ye'",
+   "ië: same as eë",
+   "ei: as is sale",
+   "eu: pronounced two ways: as in ear or as in mew",
+   "gh: same as English 'gh'. For example: ghost",
+   "ll: as in lamp",
+   "mm: as in mend",
+   "ie: pronounced either as long 'ee' like in breed or as 'i' in sick",
+   "kn: as in pick 'n pay",
+   "ng: as in sing",
+   "nk: as in think",
+   "oe: pronounced either as the long 'oo' as in loot or as a short 'oo' as in foot",
+   "oë: as in English doer",
+   "oo: same as German \"ü\", make your lips into the position of \"o\" but say \"ee\" instead.",
+   "ou: as in coat",
+   "rs: like farse, but the 'r' is rolled",
+   "tj: as in chunk",
+   "tj: combined with ie as in kid",
+   "ui: also a unique sound. Sounds like play but with pouted lips. The name shane is the closest English equivalent",
+   "uu: similar to German über but pronounced with more emphasis and much longer. Identical to the final 'yy' sound",
+   "aai: like the 'y' in shy, but a pronounced a lot longer.",
+   "eeu: A unique trigraph. The closest English equivalent is the English word ewe. Try blending the sounds 'ew' and 'oo'",
+   "oei: similar to phooey but pronounced with a rapid 'w' in it",
+   "ooi: similar to oil but pronounced with a rapid 'w' in it",
+   "uie: similar to player but pronounced much longer",
+   "Like English, double consonants in Afrikaans are pronounced as a single sound, and not two separate sounds, unless occurring at a syllabary break: 'wekker': 'vack-er' (alarm clock) but 'melkkoei': 'melk-koo-ee' (milking cow).",
+   "Note that although Afrikaans digraphs and trigraphs contain mostly vowels and sound as though they contain many syllables, they in fact are seen as a single syllable.",
+   "For example, the word 'Goeie' sounds as if it contains 3 syllables, but in fact contains only two: 'goei' and 'e' are the 2 syllables.",
+   "From this, you can see Afrikaans pronunciation, like English for a foreigner, can be rather irregular. Pronunciation can be hard and the accent is extremely difficult to master, but when spoken correctly, Afrikaans is the most melodic Germanic language.",
+   "However, one should not be daunted. Afrikaans grammar is really quite simple and is more similar to English than to any other Germanic language. Verbs are even simpler than English: there is no am or are or were but only is and was.",
+   "One who is learning Afrikaans will probably catch onto it rather quickly and will have no problem with speaking Dutch or understanding German."
+  ],
+  "register": [],
+  "phrases": [
+   {
+    "en": "OPEN",
+    "t": "Oop",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "CLOSED",
+    "t": "Toe",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "ENTRANCE",
+    "t": "Ingang",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "EXIT",
+    "t": "Uitgang",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "PUSH",
+    "t": "Stoot",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "PULL",
+    "t": "Trek",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "TOILET",
+    "t": "Toilet",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "MEN",
+    "t": "Here / Mans",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "WOMEN",
+    "t": "Dames / Vroue",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "FORBIDDEN",
+    "t": "Verbode",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "Goeie dag. (\"...\")",
+    "pron": null,
+    "note": "formal",
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "Hallo. (\"...\")",
+    "pron": null,
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "Hoe gaan dit? (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Fine, thank you.",
+    "t": "Goed, dankie. (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "Wat is jou naam? (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "My name is ______.",
+    "t": "My naam is ______. (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Nice to meet you.",
+    "t": "Aangename kennis. (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please.",
+    "t": "Asseblief. (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you.",
+    "t": "Dankie. (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "You're welcome.",
+    "t": "Dis 'n plesier. (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes.",
+    "t": "Ja. (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No.",
+    "t": "Nee. (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Verskoon my. (\"...\")",
+    "pron": null,
+    "note": "getting attention",
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Verskoon my / Jammer. (\"...\")",
+    "pron": null,
+    "note": "begging pardon",
+    "section": "Basics"
+   },
+   {
+    "en": "I'm sorry.",
+    "t": "Ek is jammer. (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "Totsiens. (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "Baai. (\"...\")",
+    "pron": null,
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "I can't speak Afrikaans [well].",
+    "t": "Ek kan nie [ goed ] Afrikaans praat nie. (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak English?",
+    "t": "Praat jy Engels? (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Is there someone here who speaks English?",
+    "t": "Is hier iemand wat Engels praat? (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Help!",
+    "t": "Help! (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Look out!",
+    "t": "Oppas! (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning.",
+    "t": "Goeie môre. (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good evening.",
+    "t": "Goeie naand. (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night.",
+    "t": "Goeie nag. (\"...\")",
+    "pron": null,
+    "note": "to sleep",
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand.",
+    "t": "Ek verstaan nie. (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where is the toilet?",
+    "t": "Waar is die toilet? (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I am wearing jeans.",
+    "t": "Ek dra 'n denim-broek. (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Leave me alone.",
+    "t": "Laat my met rus./Los my uit.",
+    "pron": "...",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Don't touch me!",
+    "t": "Moenie aan my vat nie!/Moenie aan my raak nie",
+    "pron": "...",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'll call the police.",
+    "t": "Ek sal die polisie roep/bel.",
+    "pron": "...",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Police!",
+    "t": "Polisie! (POLI-see)",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Stop! Thief!",
+    "t": "Stop! Dief!",
+    "pron": "...",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need your help.",
+    "t": "Ek het u hulp nodig. Ek benodig u/jou hulp.",
+    "pron": "...",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "It's an emergency.",
+    "t": "Dit is 'n noodgeval.",
+    "pron": "...",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm lost.",
+    "t": "Ek is verdwaald.",
+    "pron": "...",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my bag.",
+    "t": "Ek het my sak verloor.",
+    "pron": "...",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my wallet.",
+    "t": "Ek het my beursie verloor.",
+    "pron": "...",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm sick.",
+    "t": "Ek is siek.",
+    "pron": "...",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I've been injured.",
+    "t": "Ek is beseer.",
+    "pron": "...",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need a doctor.",
+    "t": "Ek het 'n dokter nodig.",
+    "pron": "...",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Can I use your phone?",
+    "t": "Mag ek u(formal)/jou(informal) telefoon gebruik?",
+    "pron": "...",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "1",
+    "t": "een (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2",
+    "t": "twee (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "3",
+    "t": "drie (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "4",
+    "t": "vier (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "5",
+    "t": "vyf (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "6",
+    "t": "ses (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "7",
+    "t": "sewe (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "8",
+    "t": "ag (\"...\") / agt (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "9",
+    "t": "nege (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10",
+    "t": "tien (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "11",
+    "t": "elf (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "12",
+    "t": "twaalf (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "13",
+    "t": "dertien (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "14",
+    "t": "veertien (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "15",
+    "t": "vyftien (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "16",
+    "t": "sestien (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "17",
+    "t": "sewentien (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "18",
+    "t": "agtien (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "19",
+    "t": "negentien (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "20",
+    "t": "twintig (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "21",
+    "t": "een-en-twintig (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "22",
+    "t": "twee-en-twintig (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "23",
+    "t": "drie-en-twintig (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "30",
+    "t": "dertig (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "40",
+    "t": "veertig (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "50",
+    "t": "vyftig (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "60",
+    "t": "sestig (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "70",
+    "t": "sewentig (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "80",
+    "t": "tagtig (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "90",
+    "t": "neëntig / negentig (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100",
+    "t": "eenhonderd (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "200",
+    "t": "tweehonderd (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "300",
+    "t": "driehonderd (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "900",
+    "t": "negehonderd (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1000",
+    "t": "eenduisend (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2000",
+    "t": "tweeduisend (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000",
+    "t": "een miljoen (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000,000",
+    "t": "een miljard (\"...\") Note the difference with American English numbers.",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000,000,000",
+    "t": "een biljoen (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1",
+    "t": "eerste (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Ordinal Numbers"
+   },
+   {
+    "en": "2",
+    "t": "tweede (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Ordinal Numbers"
+   },
+   {
+    "en": "3",
+    "t": "derde (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Ordinal Numbers"
+   },
+   {
+    "en": "4",
+    "t": "vierde (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Ordinal Numbers"
+   },
+   {
+    "en": "5",
+    "t": "vyfde (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Ordinal Numbers"
+   },
+   {
+    "en": "6",
+    "t": "sesde (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Ordinal Numbers"
+   },
+   {
+    "en": "7",
+    "t": "sewende (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Ordinal Numbers"
+   },
+   {
+    "en": "8",
+    "t": "agste (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Ordinal Numbers"
+   },
+   {
+    "en": "9",
+    "t": "negende (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Ordinal Numbers"
+   },
+   {
+    "en": "10",
+    "t": "tiende (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Ordinal Numbers"
+   },
+   {
+    "en": "11",
+    "t": "elfde (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Ordinal Numbers"
+   },
+   {
+    "en": "20",
+    "t": "twintigste (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Ordinal Numbers"
+   },
+   {
+    "en": "100",
+    "t": "honderdste (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Ordinal Numbers"
+   },
+   {
+    "en": "101",
+    "t": "honderd-en-eerste (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Ordinal Numbers"
+   },
+   {
+    "en": "now",
+    "t": "nou",
+    "pron": "know",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "later",
+    "t": "later",
+    "pron": "...",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "before",
+    "t": "voor",
+    "pron": "...",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "morning",
+    "t": "oggend",
+    "pron": "...",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "afternoon",
+    "t": "middag",
+    "pron": "...",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "evening",
+    "t": "aand",
+    "pron": "...",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "night",
+    "t": "nag",
+    "pron": "...",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "What time is it?",
+    "t": "Hoe laat is dit?",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "one o'clock",
+    "t": "een uur",
+    "pron": null,
+    "note": "when AM/PM are obvious",
+    "section": "Clock time"
+   },
+   {
+    "en": "half past one",
+    "t": "half twee (half [an hour before] two [o'clock])",
+    "pron": null,
+    "note": "when AM/PM are obvious",
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock",
+    "t": "twee uur",
+    "pron": null,
+    "note": "when AM/PM are obvious",
+    "section": "Clock time"
+   },
+   {
+    "en": "one o'clock AM",
+    "t": "een uur in die oggend",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock AM",
+    "t": "twee uur in die oggend",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "noon",
+    "t": "middag",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "at noon",
+    "t": "om twaalf in die middag",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "one o'clock PM",
+    "t": "een uur in die middag",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock PM",
+    "t": "twee uur in die middag",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "midnight",
+    "t": "middernag",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "at midnight",
+    "t": "om middernag",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "_____ minute",
+    "t": "_____ minuut / minute",
+    "pron": "... / ...",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ hour",
+    "t": "_____ uur / ure",
+    "pron": "... / ...",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ day",
+    "t": "_____ dag / dae",
+    "pron": "... / ...",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ week",
+    "t": "_____ week / weke",
+    "pron": "... / ...",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ month",
+    "t": "_____ maand / maande",
+    "pron": "... / ...",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ year",
+    "t": "_____ jaar / jare",
+    "pron": "... / ...",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "today",
+    "t": "vandag",
+    "pron": "...",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "yesterday",
+    "t": "gister",
+    "pron": "...",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "the day before yesterday",
+    "t": "eergister",
+    "pron": "...",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "tomorrow",
+    "t": "môre",
+    "pron": "...",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "the day after tomorrow",
+    "t": "oormôre",
+    "pron": "...",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "this week",
+    "t": "die week",
+    "pron": "...",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "last week",
+    "t": "verlede week",
+    "pron": "...",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "next week",
+    "t": "volgende week",
+    "pron": "...",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Monday",
+    "t": "Maandag (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Tuesday",
+    "t": "Dinsdag (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Wednesday",
+    "t": "Woensdag (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Thursday",
+    "t": "Donderdag (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Friday",
+    "t": "Vrydag (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Saturday",
+    "t": "Saterdag (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Sunday",
+    "t": "Sondag (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Weekend",
+    "t": "Naweek (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "January",
+    "t": "Januarie (YAN-ua-ree)",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "February",
+    "t": "Februarie",
+    "pron": "VEE-brua-ree",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "March",
+    "t": "Maart (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "April",
+    "t": "April",
+    "pron": "AH-pril",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "May",
+    "t": "Mei",
+    "pron": "May",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "June",
+    "t": "Junie",
+    "pron": "YOU-knee",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "July",
+    "t": "Julie",
+    "pron": "YOU-lee",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "August",
+    "t": "Augustus (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "September",
+    "t": "September (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "October",
+    "t": "Oktober (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "November",
+    "t": "November (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "December",
+    "t": "Desember (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "Day",
+    "t": "Dag (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Writing time and date"
+   },
+   {
+    "en": "Week",
+    "t": "Week (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Writing time and date"
+   },
+   {
+    "en": "Month",
+    "t": "Maand (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Writing time and date"
+   },
+   {
+    "en": "Year",
+    "t": "Jaar (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Writing time and date"
+   },
+   {
+    "en": "Century",
+    "t": "Eeu (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Writing time and date"
+   },
+   {
+    "en": "Leap Year",
+    "t": "Skrikkel-jaar (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Writing time and date"
+   },
+   {
+    "en": "1:00 PM",
+    "t": "13:00 / 13h00",
+    "pron": null,
+    "note": null,
+    "section": "Writing time and date"
+   },
+   {
+    "en": "2:00 PM",
+    "t": "14:00 / 14h00",
+    "pron": null,
+    "note": null,
+    "section": "Writing time and date"
+   },
+   {
+    "en": "3:00 PM",
+    "t": "15:00 / 15h00 /...",
+    "pron": null,
+    "note": null,
+    "section": "Writing time and date"
+   },
+   {
+    "en": "Midnight",
+    "t": "24:00 / 24h00 / 00:00 / 00h00",
+    "pron": null,
+    "note": null,
+    "section": "Writing time and date"
+   },
+   {
+    "en": "Red",
+    "t": "Rooi (\"...\") (Intensive form: bloed-rooi, blood red)",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Yellow",
+    "t": "Geel (\"...\") (Intensive form: goud-geel (\"...\"))",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Green",
+    "t": "Groen (\"...\") (Intensive form: gras-groen (\"...\"), grass green)",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Blue",
+    "t": "Blou (\"...\") (Intensive form: hemel-blou (\"...\"), sky blue)",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Black",
+    "t": "Swart (\"...\") (Intensive form: pik-swart (\"...\"), pitch black)",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "White",
+    "t": "Wit (\"...\") (Intensive form: spier-wit (\"...\"))",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Purple",
+    "t": "Pers (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Orange",
+    "t": "Oranje (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Brown",
+    "t": "Bruin (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Grey",
+    "t": "Grys (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Pink",
+    "t": "Pienk (\"...\") / Rooskleurig (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "How much is a ticket to _____?",
+    "t": "Hoeveel kos 'n kaartjie na _____?",
+    "pron": "...",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "One ticket to _____, please.",
+    "t": "Een kaartjie na _____, asseblief.",
+    "pron": "...",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where does this train/bus go?",
+    "t": "Waarheen gaan hierdie trein/bus?",
+    "pron": "...",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where is the train/bus to _____?",
+    "t": "Waar is die trein/bus na _____?",
+    "pron": "...",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Does this train/bus stop in _____?",
+    "t": "Stop die/hierdie trein/bus in _____?",
+    "pron": "...",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "When does the train/bus for _____ leave?",
+    "t": "Hoe laat vertrek die trein/bus na _____?",
+    "pron": "...",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "When will this train/bus arrive in _____?",
+    "t": "Hoe laat sal die trein/bus in _____ arriveer?",
+    "pron": "...",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "How do I get to _____?",
+    "t": "Hoe kom ek tot in _____?",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the train station?",
+    "t": "...die trein-stasie?",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the bus station?",
+    "t": "...die bus-stasie?",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the airport?",
+    "t": "...die lughawe?",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...downtown?",
+    "t": "...middedorp?",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the youth hostel?",
+    "t": "...die jeug-hostel?",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the _____ hotel?",
+    "t": "...die _____ hotel?",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the American/Canadian/Australian/British consulate?",
+    "t": "...the Amerikaanse/Kanadese/Australiese/Britse konsulaat?",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Where are there a lot of...",
+    "t": "Waar is daar baie...",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...hotels?",
+    "t": "...hotelle?",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...restaurants?",
+    "t": "...restaurante?",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...bars?",
+    "t": "...kroeë?",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...sites to see?",
+    "t": "...besienswaardighede?",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Can you show me on the map?",
+    "t": "Kan jy dit vir my op die kaart aandui?",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "street",
+    "t": "straat",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn left.",
+    "t": "Draai links.",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn right.",
+    "t": "Draai regs.",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "left",
+    "t": "links",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "right",
+    "t": "regs",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "straight ahead",
+    "t": "reguit vorentoe",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "towards the _____",
+    "t": "in die rigting van _____",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "past the _____",
+    "t": "verby die _____",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "before the _____",
+    "t": "voor die _____",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Watch for the _____.",
+    "t": "Wees op die uitkyk vir die _____.",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "intersection",
+    "t": "kruising",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "north",
+    "t": "noord",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "south",
+    "t": "suid",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "east",
+    "t": "oos",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "west",
+    "t": "wes",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "go uphill",
+    "t": "gaan op teen die heuwel",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "go downhill",
+    "t": "gaan af teen die heuwel / The road goes downhill: Die pad loop afdraand",
+    "pron": "... / ...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "It is uphill",
+    "t": "Dit is opdraande",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "It is downhill",
+    "t": "Dit is afdraande",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Taxi!",
+    "t": "Taxi!",
+    "pron": "...",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me to _____, please.",
+    "t": "Vat my asseblief na _____ toe.",
+    "pron": "...",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "How much does it cost to get to _____?",
+    "t": "Hoeveel kos dit om na _____ toe te gaan?",
+    "pron": "...",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me there, please.",
+    "t": "Vat my soontoe, asseblief.",
+    "pron": "...",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Do you have any rooms available?",
+    "t": "Het u enige kamers beskikbaar?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "How much is a room for one person/two people?",
+    "t": "Hoeveel kos 'n kamer vir een/twee persone?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Does the room come with bedsheets",
+    "t": "Is daar lakens in die kamer?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Does the room come with...",
+    "t": "Het die kamer...",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a bathroom?",
+    "t": "...'n badkamer?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a telephone?",
+    "t": "...'n telefoon?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a TV?",
+    "t": "...'n TV?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "May I see the room first?",
+    "t": "Mag ek die kamer eers sien?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have anything quieter",
+    "t": "Het u enige iets stiller?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have anything...",
+    "t": "Het u enige... kamer?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bigger?",
+    "t": "...groter...",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cleaner?",
+    "t": "...skoner",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cheaper?",
+    "t": "...goedkoper...",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "Goed, ek sal dit neem/vat.",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I will stay for _____ night(s).",
+    "t": "Ek sal ____ aand(e) bly.",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you suggest another hotel?",
+    "t": "Kan u 'n ander hotel aanbeveel?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have a safe?",
+    "t": "Het u 'n kluis?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...lockers?",
+    "t": "...sluitkas(te)",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Is breakfast/supper included?",
+    "t": "Is ontbyt/aandete ingesluit?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "What time is breakfast/supper?",
+    "t": "Hoe laat is ontbyt/aandete?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Please clean my room.",
+    "t": "Maak asseblief my kamer skoon.",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you wake me at _____?",
+    "t": "Kan u my wakker maak teen _____?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I want to check out.",
+    "t": "Ek wil uitteken.",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you accept American/Australian/Canadian dollars?",
+    "t": "Aanvaar u Amerikaanse/Australiese/Kanadese dollars?",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept British pounds?",
+    "t": "Aanvaar u Britse ponde?",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept credit cards?",
+    "t": "Aanvaar u kredietkaarte?",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change money for me?",
+    "t": "Kan u geld wissel vir my?",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get money changed?",
+    "t": "Waar kan ek geld verwissel?",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change a traveler's cheque for me?",
+    "t": "Kan u 'n resigerstjek wissel vir my?",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get a traveler's cheque changed?",
+    "t": "Waar kan ek 'n reisigerstjek verwissel?",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "What is the exchange rate?",
+    "t": "Wat is die wisselkoers?",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where is an automatic teller machine (ATM)?",
+    "t": "Waar is 'n autobank/ATM?",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "A table for one person/two people, please.",
+    "t": "'n Tafel vir een/twee person(e) asseblief.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look at the menu, please?",
+    "t": "Mag ek 'n spyskaart sien, asseblief?",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look in the kitchen?",
+    "t": "Mag ek in die kombuis kyk?",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a house specialty?",
+    "t": "Is daar 'n huis-spesialiteit?",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a local specialty?",
+    "t": "Is daar 'n lokale spesialiteit?",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I'm a vegetarian.",
+    "t": "Ek's/Ek is 'n vegetariër.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat pork.",
+    "t": "Ek eet nie varkvleis nie.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I only eat kosher food.",
+    "t": "Ek eet net/slegs kosher kos.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can you make it \"lite\", please?",
+    "t": "Kan u dit asseblief olie-vry voorberei?",
+    "pron": "...",
+    "note": "less oil/butter/lard",
+    "section": "Eating"
+   },
+   {
+    "en": "fixed-price meal",
+    "t": "Vaste prys ete / buffet-ete",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "à la carte",
+    "t": "à la carte",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "breakfast",
+    "t": "ontbyt",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "lunch",
+    "t": "middag-ete",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": "tee",
+    "pron": "...",
+    "note": "meal",
+    "section": "Eating"
+   },
+   {
+    "en": "supper",
+    "t": "aandete",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want _____.",
+    "t": "Ek wil _____ hê.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want a dish containing _____.",
+    "t": "Ek wil 'n gereg met _____ hê.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "chicken",
+    "t": "hoender",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beef",
+    "t": "beesvleis",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "fish",
+    "t": "vis",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "ham",
+    "t": "ham",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "sausage",
+    "t": "wors",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "cheese",
+    "t": "kaas",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "eggs",
+    "t": "eiers",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salad",
+    "t": "slaai",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) vegetables",
+    "t": "(vars) groente",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) fruit",
+    "t": "(vars) vrugte",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "bread",
+    "t": "brood",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "toast",
+    "t": "roosterbrood",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "noodles",
+    "t": "noedels/pasta",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "rice",
+    "t": "rys",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beans",
+    "t": "bone/boontjies",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a glass of _____?",
+    "t": "Mag ek 'n glas _____ kry?",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a cup of _____?",
+    "t": "Mag ek 'n koppie _____ kry?",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a bottle of _____?",
+    "t": "Mag ek 'n bottel _____ kry?",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "coffee",
+    "t": "koffie",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": "tee",
+    "pron": "...",
+    "note": "drink",
+    "section": "Eating"
+   },
+   {
+    "en": "juice",
+    "t": "sap",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "sparkling water",
+    "t": "vonkelwater",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "water",
+    "t": "water",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beer",
+    "t": "bier",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "red/white wine",
+    "t": "rooi/wit wyn",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have some _____?",
+    "t": "Mag ek _____ kry?",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salt",
+    "t": "sout",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "black pepper",
+    "t": "swart peper",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "butter",
+    "t": "botter",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Excuse me, waiter?",
+    "t": "Verskoon my?",
+    "pron": "...",
+    "note": "getting attention of server",
+    "section": "Eating"
+   },
+   {
+    "en": "I'm finished.",
+    "t": "Ek is klaar.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "It was delicious.",
+    "t": "Dit was heerlik.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Please clear the plates.",
+    "t": "Kan u asseblief die tafel skoonmaak.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "The check, please.",
+    "t": "Die rekening, asseblief.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Do you serve alcohol?",
+    "t": "Bedien u alkohol?",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Is there table service?",
+    "t": "Is daar tafel-diens?",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A beer/two beers, please.",
+    "t": "'n Bier/twee biere, asseblief.",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A glass of red/white wine, please.",
+    "t": "'n Glas rooi/wit wyn, asseblief.",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A pint, please.",
+    "t": "'n Pint, asseblief.",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A bottle, please.",
+    "t": "'n Bottel, asseblief.",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "_____ (hard liquor) and _____ (mixer), please.",
+    "t": "_____ () en _____ (), asseblief.",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "whiskey",
+    "t": "whiskey",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "vodka",
+    "t": "wodka",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "rum",
+    "t": "rum",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "water",
+    "t": "water",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "club soda",
+    "t": "soda",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "tonic water",
+    "t": "tonic",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "orange juice",
+    "t": "lemoensap",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Coke",
+    "t": "Coke",
+    "pron": "koeldrank",
+    "note": "soda",
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have any bar snacks?",
+    "t": "Is daar enige versnaperinge / snoepgoed?",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "One more, please.",
+    "t": "Nog een, asseblief.",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Another round, please.",
+    "t": "Nog 'n rondte, asseblief.",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "When is closing time?",
+    "t": "Hoe laat is toemaaktyd?",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have this in my size?",
+    "t": "Het u dit in my mate/grootte?",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "How much is this?",
+    "t": "Hoeveel kos dit?",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "That's too expensive.",
+    "t": "Dit is te duur./Dis te duur",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Would you take _____?",
+    "t": "Sal u _____ aanvaar?",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "expensive",
+    "t": "duur",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "cheap",
+    "t": "goedkoop",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I can't afford it.",
+    "t": "Ek kan dit nie bekostig nie.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I don't want it.",
+    "t": "Ek wil dit nie hê nie.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "You're cheating me.",
+    "t": "Jy kul/verneuk my.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I'm not interested.",
+    "t": "Ek stel nie belang nie. (..)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "OK, ek sal dit vat./Reg, ek sal dit vat.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Can I have a bag?",
+    "t": "Kan ek 'n sakkie kry?",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Do you ship (overseas)?",
+    "t": "Verskeep u (oorsee)?",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I need...",
+    "t": "Ek het... nodig",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...toothpaste.",
+    "t": "...tandepaste.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a toothbrush.",
+    "t": "...'n tandeborsel.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...tampons.",
+    "t": "...tampons.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...soap.",
+    "t": "...seep.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...shampoo.",
+    "t": "...shampoe.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...pain reliever.",
+    "t": "...pyntablet",
+    "pron": "...",
+    "note": "e.g., aspirin or ibuprofen",
+    "section": "Shopping"
+   },
+   {
+    "en": "...cold medicine.",
+    "t": "...verkoue-medisyne.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...stomach medicine.",
+    "t": "...maagmedisyne.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a razor.",
+    "t": "...'n skeermes.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an umbrella.",
+    "t": "...'n sambreel.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...sunblock lotion.",
+    "t": "...sonbrand-olie.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a postcard.",
+    "t": "...'n poskaart.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...postage stamps.",
+    "t": "...seëls.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...batteries.",
+    "t": "...batterye.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...writing paper.",
+    "t": "...skryfpapier.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a pen.",
+    "t": "...'n pen.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language books.",
+    "t": "...Engelse boeke./Boeke in Engels.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language magazines.",
+    "t": "...Engelse tydskrifte.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-language newspaper.",
+    "t": "...'n Engelse koerant.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an Afrikaans-English dictionary.",
+    "t": "... 'n Afrikaans-Engelse woordeboek.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I want to rent a car.",
+    "t": "Ek wil 'n motor huur.",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Can I get insurance?",
+    "t": "Kan ek assuransie kry?",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "stop",
+    "t": "stop",
+    "pron": "op 'n straat teken",
+    "note": "on a street sign",
+    "section": "Driving"
+   },
+   {
+    "en": "one way",
+    "t": "een-rigting",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "yield",
+    "t": "gee toe",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "no parking",
+    "t": "geen parkering",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "speed limit",
+    "t": "spoed-beperking",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "gas (petrol) station",
+    "t": "petrol-stasie/vul-stasie",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "I haven't done anything wrong.",
+    "t": "Ek het niks verkeerd gedoen nie. (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "It was a misunderstanding.",
+    "t": "Dit was 'n misverstand. (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Where are you taking me?",
+    "t": "Waar heen vat jy my? (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Am I under arrest?",
+    "t": "Is ek onder arres? (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I am an American/Australian/British/Canadian citizen.",
+    "t": "Ek is 'n Amerikaanse/Australiaanse/Britse/Kanadese burger. (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to the American/Australian/British/Canadian embassy/consulate.",
+    "t": "Ek wil met die Amerikaanse/Australiaanse/Britse/Kanadese ambassade praat. (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to speak to a lawyer.",
+    "t": "Ek wil met 'n prokureur praat. (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Can I just pay a fine now?",
+    "t": "Kan ek onmiddellik 'n boete betaal? (\"...\")",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

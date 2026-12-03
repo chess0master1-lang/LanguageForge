@@ -1,0 +1,460 @@
+{
+ "id": "km",
+ "name": "Khmer",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "km",
+ "countries": [
+  {
+   "name": "Cambodia",
+   "iso2": "KH",
+   "share": 89,
+   "cldrStatus": "official",
+   "url": "https://en.wikivoyage.org/wiki/Cambodia",
+   "rev": 5440282,
+   "respect": [
+    "Cambodians generally follow the naming convention of patronymic (or in some case, a family name) + given name. Unlike in most Western countries, surnames are almost never used on their own to address others, and the default form of address would be to use a title plus one's given name. In Khmer, the default title would be lok for men, and lok srey for women. So for instance, Hun Sen, the Prime Minister of Cambodia would be addressed as Lok Sen in Khmer, or \"Mr. Sen\" in English.",
+    "Cambodia is a country at a crossroads. While the more heavily touristed places like Phnom Penh and Siem Reap are well adjusted to tourist behaviour, people in places such as Stung Treng or Banlung are less so. Always ask permission before you take somebody's picture, as many in the more remote areas do not like to be photographed, and some in the urban areas will ask for payment.",
+    "Dress for women is quite conservative in Cambodia. While shorts are now acceptable in Phnom Penh and Siem Reap, it is more respectful to wear knee length shorts or trousers when outside of these areas. While Cambodian women may prefer to dress conservatively in the daytime, covering much skin to prevent tanning, which they find unattractive, at night the dress code is more revealing. Do not mistake such local women in nightclubs for prostitutes; they are out for a night on the town like anyone else. Beachwear is pretty conservative: speedos and bikinis are not common except among foreigners.",
+    "Groups of young children can be found everywhere in Cambodia and many travellers feel 'pestered' by them to purchase their friendship bracelets and other wares. However, it's often the case that children enjoy the chance to practice their English on you- and by asking them their names and ages a conversation is likely to develop where the 'hard sell' is forgotten. Children and adults alike enjoy looking at photographs of your family and home country, so it might be a good idea to have some ready.",
+    "The Khmer Rouge issue is a very delicate one, and one which Cambodians generally prefer not to talk about. However, if you approach it with politeness, they'll gladly respond. People, in general, hold no qualms when talking about the Vietnamese; in fact, they have been widely perceived as liberators when they intervened in Cambodia in 1979 to overthrow the aforementioned brutal regime. The pro-Vietnamese regime gradually rebuilt all the infrastructure that was severely damaged by the Khmer Rouge's policy of de-urbanising the country leading to economic prosperity in the 1980s, with sporadic uprisings.",
+    "Swastikas are commonly seen at Buddhist temples. They are regarded as religious symbols and have no connection to Nazism or anti-Semitism whatsoever.",
+    "When giving or receiving business cards, be sure to use your right hand with the palm facing up, and your left hand supporting your right elbow. Handling business cards with your left hand is a major faux pas as it is considered unclean.",
+    "As in neighbouring Thailand and Laos, Cambodia is predominantly Theravada Buddhist. This means that monks are revered and are expected to take their duties seriously. As in Thailand, monks go around in the morning collecting alms from people. Monks must avoid physical contact with females, so women who wish to offer food to a monk should place it on a piece of cloth in front of him so he can pick it up. Monks are not allowed to accept or touch money, and offering money to a monk is considered to be disrespectful in the local culture. Should you wish to donate to a monk, donate food only; monetary donations should be placed in the donations boxes in temples. As monks are not allowed to eat solid food after noon, they will stop collecting alms before then. \"Monks\" who hang out at tourist spots and solicit donations from tourists are imposters."
+   ],
+   "talk": [
+    "See also: Khmer phrasebook",
+    "The official language of Cambodia is Khmer (ភាសាខ្មែរ phiəsaa khmae), which unlike most languages in the region is not tonal, but makes up for it with a large assortment of consonant and vowel clusters. It is an Austroasiatic language that is related to Vietnamese, but the two languages are not mutually intelligible. Vietnamese was more influenced by Chinese, while Khmer was more influenced by Sanskrit.",
+    "Many younger Cambodians have studied English in school, but proficiency is generally poor. That said, frontline staff in the tourism industry and business people who deal with international clients are usually able to speak English. In tourist markets, most vendors know enough English to complete a basic transaction, though many also carry calculators into which they punch numbers and show you the screen to indicate the price.",
+    "French, a relic of the colonial period when it was the medium of instruction in schools, is still taught, especially at the secondary and higher education levels. It is also used in some fields of administration, namely in court and diplomacy, and is a working language in a few professional sectors such as medicine. Nevertheless, the presence of French is more limited than in the rest of former Indochina as the Khmer Rouge targeted for extermination anyone capable of speaking a foreign language. Encountering anyone fluent in French outside educated senior citizens who survived the regime and university educated elites outside major cities is quite uncommon.",
+    "Chinese languages, Thai, and Vietnamese are spoken by some people. Thai is spoken by some locals in the northwestern provinces near the border with Thailand, while Vietnamese is spoken by some locals in the southeastern provinces near the border with Vietnam. Teochew is the main dialect spoken among the Cambodian Chinese community with Cantonese also used in commerce.",
+    "German and other European tongues can be found in the tourist centres but are rarer than French. Korean is also a popular language for tourist industry workers, and Mandarin is increasingly common due to the large number of Chinese tourists who visit Cambodia. Nevertheless, if you cannot speak Khmer, English remains your best bet."
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Khmer phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Khmer_phrasebook",
+  "rev": 4904448,
+  "pronunciation": [
+   "Khmer is written using an Indic script, similar to Thai, Burmese and Lao. Like other Indic scripts, the Khmer script is an abugida, meaning that each letter represents a consonant, and vowels are indicated by modifications to the consonant letter (e.g. with a diacritic mark).",
+   "Knowing a few Khmer words will help you earn some respect while in Cambodia.",
+   "If you are male the word for 'yes' is pronounced 'baht' (បាទ) as in the sound of a sheep followed by a hard T.",
+   "If you are female the word for 'yes' is pronounced 'jah' (ចា) as in the first part of 'jar'.",
+   "The word for 'no' is pronounced 'otDay' (អត់ទេ/ទេ) with a short 'ot with an emphasis on the D following.",
+   "The word for 'thank you' is pronounced 'awkunh' (អរគុណ) sounds a little like raccoon.",
+   "To express greater thanks (thank you very much), use the word 'awkunh ch'ran' (អរគុណច្រើន).",
+   "The word for 'hello' is pronounced 'sue-saw-day' (សួស្តី) with sue as in a woman's name, saw as in a thing you cut with, and day as in Sunday.",
+   "The word for 'sorry' is pronounced 'somtoh' (សុំទោស).",
+   "The word for 'toilet' is pronounced 'dakuhn' (បង្គន់) or 'pahkuhn' (បន្ទប់ទឹក). Similarly to how you would pronounce the kunh in thank you, but with a short 'ba' in front.",
+   "Scooter/mopeds with carriages pulled behind are called a 'tuk-tuk' (តុកតុក) better pronounced with the U sound from the back of your throat, like tulk-tulk.",
+   "Scooter/mopeds by themselves are pronounced 'moto' (ម៉ូតូ) with an emphasis on 'mo'.",
+   "Rickshaws are called 'cyclo' (ស៊ីក្លូ). The cy is pronounced like the word see."
+  ],
+  "register": [],
+  "phrases": [
+   {
+    "en": "Hello.",
+    "t": "ជម្រាបសួរ",
+    "pron": "chum reap suor",
+    "note": "\"formal\"",
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "សួស្តី",
+    "pron": "sous-dey",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "អាឡូ",
+    "pron": "allo",
+    "note": "answering the phone",
+    "section": "Basics"
+   },
+   {
+    "en": "Fine, thank you.",
+    "t": "សុខសប្បាយ (akun, sok sabai)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "My name is ______.",
+    "t": "ខ្ញុំឈ្មោះ",
+    "pron": "knyom chmuah _____ .",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please.",
+    "t": "សូម",
+    "pron": "soum",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you.",
+    "t": "អរគុណ",
+    "pron": "aw khun",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "You're welcome.",
+    "t": "or អញ្ជើញ",
+    "pron": "m'n ay te / un-juhn",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes.",
+    "t": "ច៎ា (jaah female) បាទ (baht men)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "សូមទោស",
+    "pron": "soum toh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I'm sorry.",
+    "t": "សូមទោស",
+    "pron": "soum toh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning.",
+    "t": "អរុណសួស្ដី",
+    "pron": "arun sous-dey",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good afternoon.",
+    "t": "ទិវាសួស្តី",
+    "pron": "tiveah sous-dey",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night.",
+    "t": "រាត្រីសួស្ដី",
+    "pron": "reatrey sous-dey",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand.",
+    "t": "ខ្ញុំ​មិន​យល់​ទេ",
+    "pron": "k'nyom min yul teh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I don't know",
+    "t": "k'nyom ort deung",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where is the toilet?",
+    "t": "បង្តន់នោ់ឯណា",
+    "pron": "bakun noew ey nah?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "0",
+    "t": "๐",
+    "pron": "soun",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1",
+    "t": "๑",
+    "pron": "muay",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2",
+    "t": "๒",
+    "pron": "pee",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "3",
+    "t": "๓",
+    "pron": "bei",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "4",
+    "t": "๔",
+    "pron": "buan",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "5",
+    "t": "๕",
+    "pron": "pbram",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "6",
+    "t": "๖",
+    "pron": "pbram muay",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "7",
+    "t": "๗",
+    "pron": "pbram pee",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "8",
+    "t": "๘",
+    "pron": "pbram bei",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "9",
+    "t": "๙",
+    "pron": "pbram buan",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10",
+    "t": "๑๐",
+    "pron": "dop",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "Time",
+    "t": "ម៉ោង",
+    "pron": "Maong",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "Morning",
+    "t": "pruk",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "Moon",
+    "t": "thngai-trang",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "Afternoon",
+    "t": "r-siel",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "Evening",
+    "t": "ingeach",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "Night",
+    "t": "yb",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "Midnight",
+    "t": "athreat",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "Hour",
+    "t": "ម៉ោង",
+    "pron": "Maong",
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "Minute",
+    "t": "នាទី",
+    "pron": "Neatii",
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "Day",
+    "t": "(ថ្ងៃ)",
+    "pron": "T'ngai",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "One day",
+    "t": "(១ ថ្ងៃ)",
+    "pron": "Mouy t'ngai",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Monday",
+    "t": "(ច័ន្ទ)",
+    "pron": "Chhan",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Tuesday",
+    "t": "(អង្គារ)",
+    "pron": "Angkea",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Wednesday",
+    "t": "(ពុធ)",
+    "pron": "Poat",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Thursday",
+    "t": "(ព្រហស្បត្តិ៍)",
+    "pron": "Pra-hoah",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Friday",
+    "t": "(សុក្រ)",
+    "pron": "Sok",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Saturday",
+    "t": "(សៅរ៍)",
+    "pron": "Sao",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Sunday",
+    "t": "(អាទិត្យ)",
+    "pron": "A-tut",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Brown",
+    "t": "​",
+    "pron": "Phoa Thnout",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Train",
+    "t": "រទេះភ្លើង (ro-teh-plung)",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "North",
+    "t": "Kang-cheung",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "South",
+    "t": "Kang-dboeng",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "East",
+    "t": "Kang-keut",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "West",
+    "t": "Kang-lich",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Money",
+    "t": "លុយ",
+    "pron": "Loiiy",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Eat",
+    "t": "ញ៉ាំ",
+    "pron": "Niam bay",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Food",
+    "t": "ម្ហូប",
+    "pron": "Mahop",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Rice",
+    "t": "បាយ",
+    "pron": "Bai",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "car",
+    "t": "ឡាន",
+    "pron": "laan",
+    "note": null,
+    "section": "Driving"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

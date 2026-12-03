@@ -1,0 +1,323 @@
+{
+ "id": "mos",
+ "name": "Mooré (Mossi)",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "mos",
+ "countries": [
+  {
+   "name": "Burkina Faso",
+   "iso2": "BF",
+   "share": 40,
+   "cldrStatus": null,
+   "url": "https://en.wikivoyage.org/wiki/Burkina_Faso",
+   "rev": 5425338,
+   "respect": [
+    "Ramadan is the 9th and holiest month in the Islamic calendar and lasts 29–30 days. Muslims fast every day for its duration and most restaurants will be closed until the fast breaks at dusk. Nothing (including water and cigarettes) is supposed to pass through the lips from dawn to sunset. Non-Muslims are exempt from this, but should still refrain from eating or drinking in public as this is considered very impolite. Working hours are decreased as well in the corporate world. Exact dates of Ramadan depend on local astronomical observations and may vary somewhat from country to country. Ramadan concludes with the festival of Eid al-Fitr, which may last several days, usually three in most countries.",
+    "18 February – 19 March 2026 (1447 AH)",
+    "8 February – 8 March 2027 (1448 AH)",
+    "28 January – 25 February 2028 (1449 AH)",
+    "16 January – 12 February 2029 (1450 AH)",
+    "If you're planning to travel to Burkina Faso during Ramadan, consider reading Travelling during Ramadan.",
+    "Burkina Faso shares a lot in common with surrounding countries in West Africa.",
+    "It is very common for people, including people you've never even met before, to greet people around them. You will easily observe that it's common for people to exchange greetings and say things like \"good morning\", \"how's your health\", \"how is your family\", and so on. Don't be fazed or surprised by this; this is how the Burkinabé get to know others, and you can very easily make a friend or two by following suit!",
+    "Always make it a point to greet and acknowledge people wherever you go; not doing so is considered extremely rude. As a foreigner, you might get some leeway, but still, greet and acknowledge people to not stand out like a sore thumb.",
+    "Don't assume the worst in people; just because Burkina Faso has a lot of social and political problems doesn't mean that everyone is alike. By being a bit open-minded, you'll find that almost everyone is friendly, sociable, and approachable.",
+    "Never use your left hand to shake hands with someone or give something to someone; the left hand is commonly associated with bathroom purposes.",
+    "Women may get extra attention from Burkinabé men, but catcalls and unwanted advances are frowned upon. In the event someone makes unwanted advances towards you, don't feel the need to be polite.",
+    "Although Islam is the dominant religion, Burkina Faso is, by law, a secular state. The country is a rare example of religious​ diversity and​ tolerance, even though there are a few disagreements among the different religious sects. ​You're unlikely to cause offense by discussing religion, but always approach the subject with respect.",
+    "Politics can be an extremely touchy subject to discuss in Burkina Faso. In general, the Burkinabé are absolutely frustrated with their government and they have, for years, dealt with incredibly corrupt and inefficient governments. Positive talk about Blaise Compaoré is likely to elicit strong reactions.",
+    "Negative talk about the Thomas Sankara years is likely to elicit strong reactions from some people."
+   ],
+   "talk": [
+    "The official languages of Burkina Faso are Mooré, Bissa, Dyula and Fula, of which Mooré has the most speakers (about 48% of the population). Many other African languages of the Sudanic family are also spoken in various parts of the country.",
+    "French was the official language until 2023 and the lingua franca between ethnic groups; however, you will find that outside the big cities, most people do not speak much French."
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Mooré phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Moor%C3%A9_phrasebook",
+  "rev": 5231409,
+  "pronunciation": [],
+  "register": [],
+  "phrases": [
+   {
+    "en": "Hello.",
+    "t": "Ne ye windiga (or windiga informal)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning!",
+    "t": "Ne y beogo (or y beogo informal)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good day!",
+    "t": "Ne y windiga (or windiga informal)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good evening!",
+    "t": "Ne y zabré (or zabre informal",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "How is your morning/day/evening?",
+    "t": "Beogo/windiga/zabré kibaré?",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "your family?",
+    "t": "y zak ramba?",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hows your work going?",
+    "t": "Tuumda kibaré?",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Peace/Health only!, ie, Great!",
+    "t": "Laafi bala!",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hows it going?",
+    "t": "Manna wanna?",
+    "pron": null,
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "No problems.",
+    "t": "Yelé kae ye.",
+    "pron": null,
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "It's good?",
+    "t": "Ya soma bé?",
+    "pron": "informal",
+    "note": "i.e. you/things",
+    "section": "Basics"
+   },
+   {
+    "en": "It's good.",
+    "t": "Ya soma.",
+    "pron": "informal",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "Laafi beme?",
+    "pron": "Yaa wana",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Fine, thank you.",
+    "t": "Laafi bala. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "?",
+    "pron": "Fo yuur la a boen?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "My name is ______.",
+    "t": "______.",
+    "pron": "Mam yuur la a _____ .",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Nice to meet you.",
+    "t": ". ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please.",
+    "t": ".",
+    "pron": "Behmeh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you.",
+    "t": ".",
+    "pron": "Barka",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "You're welcome.",
+    "t": ".",
+    "pron": "Pa sek ye/ Ka sek ye",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes.",
+    "t": ".",
+    "pron": "Ngye",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No.",
+    "t": ".",
+    "pron": "Ayo",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Y kabre. ()",
+    "pron": null,
+    "note": "getting attention",
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Maan sugri. ()",
+    "pron": null,
+    "note": "begging pardon",
+    "section": "Basics"
+   },
+   {
+    "en": "I'm sorry.",
+    "t": "Maan sugri ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "Wend na kon'd nindaare()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "Nindaare ()",
+    "pron": null,
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "I can't speak Mooré [well].",
+    "t": "Maam ka goamda?????? [wusgo] ye.",
+    "pron": "[ ]",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak French?",
+    "t": "Yamba goamda farende bi?",
+    "pron": "?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Is there someone here who speaks English?",
+    "t": "?",
+    "pron": "?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Help!",
+    "t": "!",
+    "pron": "song y mam!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Look out!",
+    "t": "!",
+    "pron": "!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning.",
+    "t": "Ne yibeogo. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good evening.",
+    "t": "ne y zabre. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night.",
+    "t": "Ne y yungo. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night",
+    "t": "Wend na ganeg ne laafi. ()",
+    "pron": null,
+    "note": "to sleep",
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand.",
+    "t": ".",
+    "pron": "Mam ka wumda ye",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where is the toilet?",
+    "t": "twalet be ye?",
+    "pron": "?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I am trying to learn Moore",
+    "t": "Maam saam s'dah Moore.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

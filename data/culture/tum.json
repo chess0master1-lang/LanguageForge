@@ -1,0 +1,47 @@
+{
+ "id": "tum",
+ "name": "Tumbuka",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": null,
+ "countries": [],
+ "phrasebook": {
+  "title": "Tumbuka phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Tumbuka_phrasebook",
+  "rev": 5346358,
+  "pronunciation": [
+   "a: like the \"a\" in \"father\"",
+   "e: like the \"ay\" in \"pay\" (like the French é)",
+   "i: like the \"ee\" in \"tree\" (like the French i)",
+   "o: like the \"o\" in \"home\"",
+   "u: something like the \"oo\" in \"food\"",
+   "b: like 'b' in \"bed\", but sometimes interchangeable with 'w'",
+   "c: like 'k' in \"kid\"",
+   "ch: like 'ch' in \"chair\"",
+   "d: like 'd' in \"dog\"",
+   "f: like 'f' in \"fit\"",
+   "g: like 'g' in \"go\"",
+   "h: like 'h' in \"help\"",
+   "j: like 'dg' in \"edge\"",
+   "k: like 'c' in \"cat\"",
+   "l: like 'l' in \"love\", but often interchangeable with 'r'",
+   "m: like 'm' in \"mother\"",
+   "n: like 'n' in \"nice\"",
+   "nkh: like a 'n' sound at the back of the mouth expelling air through the nose",
+   "p: like 'p' in \"pig\"",
+   "ph: like a breathy 'p'",
+   "r: like 'r' in \"row\", but often interchangeable with 'l'",
+   "s: like 'ss' in \"hiss\", like 'z' in \"haze\"",
+   "t: like 't' in \"top\"",
+   "v: like 'v' in \"victory\"",
+   "w: like 'w' in \"weight\", but sometimes interchangeable with 'b'",
+   "y: like 'y' in \"yes\"",
+   "z: like 'z' in \"haze\""
+  ],
+  "register": [],
+  "phrases": []
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

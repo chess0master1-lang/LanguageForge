@@ -61,3 +61,72 @@ test('exam: reserved sentences and passages are never in a lesson and keep a pap
     if (course.comprehension?.length) { assert.ok(rp.length >= 2 && rp.every(t => t.u === -1), `${id}: reserved passages`); assert.ok(!course.units.some(u => (course.comprehension || []).some(t => t.u === u.n && t.reserved)), `${id}: reserved passage in a unit`); }
   }
 });
+
+test('exam listening: only recorded reserved sentences when a level has enough, choice items plus dictation from B1, nothing heard is shown as text', async () => {
+  const { audioUrlOf } = await import('../js/core/exercises.js');
+  const { recordedReserved, LISTEN_MIN, LISTEN_LABEL } = await import('../js/core/exam.js');
+  const course = await ensureCourse('es');
+  for (const L of ['A1', 'A2', 'B1', 'B2', 'C1']) {
+    assert.ok(recordedReserved(course, L).length >= LISTEN_MIN, `es ${L}: recorded reserve`);
+    const ex = buildExam(course, defaultState(), L);
+    const ls = ex.sections.find(s => s.skill === 'listening');
+    assert.ok(ls && ls.independent && ls.source === 'recorded' && ls.label === LISTEN_LABEL.recorded, `es ${L}: independent recorded listening`);
+    assert.ok(ex.listening.independent && ex.note.includes('recorded native audio'), `es ${L}: labelled`);
+    assert.ok(ls.items.length >= LISTEN_MIN && ls.items.every(e => e.item.reserved && audioUrlOf(e.item) && e.audioUrl), `es ${L}: reserved recordings only`);
+    const types = new Set(ls.items.map(e => e.type));
+    assert.ok(types.has('listenchoice'), `es ${L}: choice items`);
+    if (L === 'A1' || L === 'A2') assert.ok(!types.has('dictation'), `es ${L}: no dictation below B1`);
+    else assert.ok(types.has('dictation'), `es ${L}: dictation from B1`);
+    for (const e of ls.items) {
+      if (e.type === 'listenchoice') { assert.equal(e.input, 'choice'); assert.equal(e.prompt, null); assert.ok(e.choices.includes(e.answer[0]) && new Set(e.choices).size === 4, 'four distinct choices with the answer'); }
+      else { assert.equal(e.input, 'text'); assert.equal(e.prompt, null); assert.ok(e.answer.includes(e.item.t)); }
+    }
+    const heard = new Set(ls.items.map(e => e.item.id));
+    assert.ok(ex.sections.filter(s => s.skill !== 'listening').every(s => s.items.every(e => !e.item || !heard.has(e.item.id))), `es ${L}: a heard sentence never appears elsewhere in the paper`);
+  }
+});
+
+test('exam listening: FLEURS clips assess B2 and C1 with an honest band note; too few recordings falls back to a labelled practice estimate', async () => {
+  const { LISTEN_LABEL } = await import('../js/core/exam.js');
+  const hi = await ensureCourse('hi');
+  for (const L of ['B2', 'C1']) {
+    const ex = buildExam(hi, defaultState(), L);
+    const ls = ex.sections.find(s => s.skill === 'listening');
+    assert.ok(ls?.independent && ls.items.every(e => e.item.reserved && e.item.audio?.[0]?.startsWith('data/audio/')), `hi ${L}: reserved native clips`);
+    assert.ok(ls.items.some(e => e.item.bandBy === 'length') && ex.note.includes('FLEURS') && ex.note.includes('by sentence length'), `hi ${L}: FLEURS band note`);
+  }
+  // a level without recorded reserved sentences: the device voice may give practice, never an independent assessment
+  let found = 0;
+  for (const id of ['hi', 'sw', 'zu', 'yo', 'ha']) {
+    const c = await ensureCourse(id);
+    if (!c) continue;
+    for (const L of ['A1', 'A2', 'B1']) {
+      if (c.vocab.some(v => v.reserved && v.lvl === L && v.audio)) continue;
+      const ex = buildExam(c, defaultState(), L, { tts: true });
+      const ls = ex?.sections.find(s => s.skill === 'listening');
+      if (!ls) continue;
+      found++;
+      assert.equal(ls.independent, false, `${id} ${L}: not independent`);
+      assert.ok([LISTEN_LABEL.practice, LISTEN_LABEL.unreserved].includes(ls.label) && ex.note.includes('practice estimate, not an independent listening assessment'), `${id} ${L}: labelled practice estimate`);
+      const r = scoreExam(ex, ex.items.map(e => ({ ex: e, ok: true })));
+      assert.equal(r.bySkill.listening.independent, false, `${id} ${L}: the score says so too`);
+    }
+  }
+  assert.ok(found >= 1, 'a TTS fallback paper was checked');
+});
+
+test('exam listening: OpenSLR dictation clips (no English) give a recorded listening section at their band', async () => {
+  const st = await ensureCourse('st');
+  const levels = ['A1', 'A2', 'B1', 'B2', 'C1'].filter(L => st.vocab.filter(v => v.reserved && v.lvl === L && v.audio && !v.en?.[0]).length >= 4);
+  assert.ok(levels.length >= 1, 'Sesotho has reserved dictation clips');
+  let built = 0;
+  for (const L of levels) {
+    const ex = buildExam(st, defaultState(), L);
+    if (!ex) continue;   // the level lacks the twelve written sentences a paper needs
+    built++;
+    const ls = ex.sections.find(s => s.skill === 'listening');
+    assert.ok(ls?.independent && ls.items.every(e => e.item.reserved && e.audioUrl), `st ${L}: recorded reserved listening`);
+    assert.ok(ls.items.every(e => !e.reveal || e.item.en?.[0]), `st ${L}: no invented translation`);
+  }
+  assert.ok(built >= 1, 'a Sesotho paper with dictation clips');
+});

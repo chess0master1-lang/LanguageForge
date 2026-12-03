@@ -1,0 +1,3577 @@
+{
+ "id": "nb",
+ "name": "Norwegian (Bokmål)",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "nb",
+ "countries": [
+  {
+   "name": "Norway",
+   "iso2": "NO",
+   "share": 100,
+   "cldrStatus": "official",
+   "url": "https://en.wikivoyage.org/wiki/Norway",
+   "rev": 5442239,
+   "respect": [
+    "Norwegians are generally open-minded and tolerant and there are few, if any, dos and don'ts that foreign visitors need to keep in mind. If anything, it is important to keep in mind that Norway is perhaps the most egalitarian country in the world. Behaving in a way that suggests either party is inferior or superior is considered exceptionally rude, and the flaunting of wealth or rank (if any) is frowned upon. Waiters and other service personnel expect that customers will treat them as equals. Most Norwegians will handle misunderstandings or possibly offensive comments in a friendly manner and almost all will respond well to compliments paid to the country in general.",
+    "Many Norwegian people can however be mistaken as somewhat rude and unwelcoming, because they can be very direct and that small talk is generally avoided. This is just a matter of culture; making contact with strangers, such as talking with fellow passengers on the bus, is uncommon. This does not apply to train journeys, or outside the bigger cities where small talk will be made on the basis of curiosity. During hikes in remote wilderness, talking to strangers on the same trail is customary.",
+    "Swearing is relatively common and accepted in many parts of the country. Profanities appear regularly in public broadcasting and are not censored. Foreign visitors may recognize some bad words from English or other languages. Some bad Norwegian words sound very similar to English words. Visitors should however avoid such words as there is a wide variety in what words locals find acceptable.",
+    "Norwegian as a language is very straightforward and close to English. The once common use of the polite pronoun is nowadays extremely rare, and so are polite phrases and words in everyday situations, so don't be offended if a Norwegian speaking a foreign language uses very familiar language. The use of informal language also applies when shopping, checking in at hotels and similar, but do not expect small talk in those situations either. Norwegian does not have something corresponding directly to please (German bitte), some may say unnskyld (excuse me) to call your attention.",
+    "On the other hand, expressing thanks is important in Norway, this occurs in many situations. For instance after being served food in a private home it is customary to say thanks for the meal (takk for maten), at more formal occasions the \"thanks\" is often accompanied by a handshake. For instance after eating or travelling together some Norwegians say thanks for good company. Many Norwegians also express a thanks for last time we met for instance a few days after meeting a party.",
+    "Norwegian culture in general is very informal and Norwegians usually address each other by first name only, except perhaps in official meetings. Standard nicknames such as \"Bob\" for \"Robert\" are rarely used and can not be assumed. Norwegians don't address each other with formal titles such as \"Dr.\", \"Mr.\" or \"Ms.\". The informal culture is not equivalent to that in southern parts of Europe; showing up late for meetings is considered rude, so is talking loud, being too personal with strangers, touching somebody without good reason, and losing your temper. Outbursts in public are regarded as embarrassing. A firm but brief handshake is the standard style of greeting; cheek kissing or hugging are traditionally not used among strangers. The elderly and infirm can shake hands sitting or lying down, others are expected to stand up during greetings. It is customary to take off your shoes when entering a Norwegian home, in winter this is often a necessity, walking into somebody's living room with shoes on is regarded as disrespectful. Condolences are expressed with a firm handshake, in a funeral words are often not needed.",
+    "Norwegians' reputation for being cold and unwelcoming may be a result of a surprisingly complex unwritten code of conduct with many apparent contradictions. For example; while it is very uncommon to make contact with strangers at public transportation like buses, the opposite is true when you meet Norwegians in outdoor activities like hiking or skiing: greeting a fellow hiker or skier is expected, not doing so is often considered quite rude. Another phenomenon that often confuses foreigners is the role of alcohol in social interactions. It is best explained as the grease that enables Norwegians to meet and make contact without too much friction, again with exceptions. Fortunately, tourists are exempted from most or all social norms, and Norwegians are in general quite aware, and humorous, about the contradictions in their social norms.",
+    "It is increasingly popular among visitors to build stone cairns in wilderness, along rocky beaches and on mountain passes. Stone cairns are used to mark trails and can in fact be misleading to hikers. Visitors building cairns often pick stones from stone fences; some are actually cultural heritage, some are in use for reindeer, sheep or cows. It is in fact illegal to alter nature like this, even if only with a simple rock. Visitors enjoy right of access to wilderness and are expected to take care of nature while they are there as privileged guests. A large part of Norway's wilderness is in fact privately owned so visitors are generally not allowed to take or alter anything.",
+    "On 22 July 2011, two terrorist attacks by a right-wing extremist left 77 people dead; a bombing attack in Oslo that killed 8, and a mass shooting at a summer camp on the island of Utøya which killed 69 (of which 55 were teenagers). Even today it is still a very difficult topic for Norwegians old enough to remember it. If the topic is brought up, approach it carefully and if possible, avoid using the terrorists name. Utøya is not open to general visitors, but a memorial exists on the mainland facing the island and guided tours happen occasionally. The site of the bomb is in the middle of Oslo and can be visited by anyone.",
+    "The Second World War (usually called \"the war\"), religion and race are also sensitive issues. While Norway was primarily a victim of the war and remembered in a patriotic context, there are also complicated issues such as collaboration with the Nazi occupiers and the Holocaust. \"Race\" is not an accepted term and using the term can be perceived as racist. It is not accepted to talk about persons in racial categories.",
+    "Norwegians can be perceived as somewhat nationalistic. It is common to use the flag of Norway in private celebrations (such as anniversaries and weddings), and many will also fly the flag on public holidays.",
+    "Norwegians in general speak warmly and positively about their country and they are more than happy to delight you with conversations about the country's economic success, Norway's scenic nature, and so on. Comments about Norway's superiority are much appreciated. You can, if you like, talk about the accomplishments of your home country, but try not to make the discussion competitive.",
+    "17 May, the constitution day, can perhaps be a bit overwhelming for foreigners, as the country is covered in flags, citizens dress up in their finest clothes and celebrate all day long. Norwegian nationalism is however generally an expression of appreciation of living in a successful community and stable democracy, not aggressive in any way. On constitution day, dress up and try to say gratulerer med dagen (literally \"congratulations on the day\") to anyone you meet, and you will probably get the same in response and see a lot of smiles, even if you're not Norwegian at all. Norwegians take pride in the fact that the parades on constitution day are made up of school children and families instead of military troops. 17 May is a celebration of the 1814 constitution that established Norway as a liberal democracy; the constitution is still in effect, as one of the oldest written democratic constitutions (surpassed by that of the USA). Norway shared a monarch with Sweden until 1905 while Norway was ruled according to the 1814 constitution.",
+    "Norway has a friendly rivalry with its neighbours, especially Sweden, whose inhabitants are the butt of many jokes. Despite the complicated political history, Norway, Sweden and Denmark have close and friendly relations at the political and personal level. Borders have been open since 1950."
+   ],
+   "talk": [
+    "There is no standard spoken Norwegian (norsk) – a wide range of dialects is used even in public broadcasting. Differences among dialects are much more than accents and slight differences in pronunciation; some dialects are almost like different languages. Foreign visitors may note the marked difference in melody: In western Norway pitch is high to low, whereas in eastern Norway pitch is low to high. Unlike most European languages, Norwegian is a pitch-accent language and to foreigners may appear as \"singing\".",
+    "There are even two standard ways of writing Norwegian, Bokmål and Nynorsk. Norwegians learn both at school. Bokmål is by far the more common form in most of the country, though Nynorsk is prevalent in Western Norway. The two varieties are very close and mostly mutually intelligible with the two other Scandinavian languages, Danish and Swedish. Written Norwegian is very similar to Danish, but pronunciation is quite different and speakers may have difficulty understanding each other. Spoken Norwegian and Swedish sound more similar, but the vocabulary differs notably. Norwegians usually understand spoken Swedish and written Danish well.",
+    "As a Germanic language, Norwegian is also related to German and English. Many basic English words are similar to Norwegian, such as \"brød\" (bread), \"dør\" (door), \"hus\" (house) or \"hund\" (dog, related to English \"hound\"). In fact there is a large number of originally Norwegian (or Danish) words in English (as Vikings settled in and ruled big parts of the British Isles; cf the Danelaw). Words like \"they\", \"husband\", \"knife\", \"steak\", \"sky\" and \"window\" are of Norwegian origin.",
+    "While Norwegian and English have a lot in common (such as basic, everyday words and similar grammar), in Norwegian words, nouns in particular, are compounded at will to create new words. In written Norwegian not even the hyphen is used. This system can just like in German produce very long nouns, or long names of places. New such words are created constantly and may never be included in a dictionary because they are too local or quickly disused.",
+    "Many of the younger retail and hospitality workers in Norway are Swedish, and make themselves understood in Swedish with a few Norwegian words added. This is similar to the Skandinavisk spoken by many at Nordic meetings, as they try to avoid idiosyncrasies of their own language and to use words that are similar across the languages.",
+    "Sami is a group of minority languages that has official status in some northern regions, completely different from Norwegian. Road signs and other public information there are provided in both Norwegian and Sami. Norwegian and Sami place names may differ – maps will typically use the Norwegian name. Sami is quite closely related to the Finnish language (not enough for mutal comprehension, though), thus totally unrelated to Indo-European languages such as Norwegian or English (but there are quite a few loanwords).",
+    "Almost all Norwegians speak English and you should have no trouble getting around in English; 90% of them are conversational, with most younger people speaking fluently, making Norway one of the most English proficient countries where English is not an official language.",
+    "Many people learn French, German and/or Spanish as well.",
+    "Foreign films and television programmes are generally shown in their original language with subtitles. Only children's programmes are dubbed into Norwegian."
+   ]
+  },
+  {
+   "name": "Svalbard & Jan Mayen",
+   "iso2": "SJ",
+   "share": 51,
+   "cldrStatus": "official",
+   "url": null,
+   "rev": null,
+   "respect": [],
+   "talk": []
+  }
+ ],
+ "phrasebook": {
+  "title": "Norwegian phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Norwegian_phrasebook",
+  "rev": 5308319,
+  "pronunciation": [
+   "Norwegian spelling is pretty simple and regular (compared to, say, English), but like most real languages, it is unfortunately not completely regular.",
+   "Each vowel can be pronounced either as \"long\" or \"short\". A \"short\" vowel will almost always be followed by a double consonant (i.e. two similar consonants, such as ll or tt). A long vowel is not.",
+   "For example, in Norwegian \"it\" will be pronounced as in eet, whereas \"itt\" will be pronounced as English it.",
+   "(There are some exceptions to this rule: if the consonant is followed by another consonant, it does not always need to be doubled to make the vowel short.)",
+   "The Norwegian vowels are pronounced in almost the same way as in German. The Norwegian alphabet has three letters more than the English alphabet, vowels æ (Æ), ø (Ø), and å (Å). Here's the full list:",
+   "a: like 'a' in \"father\"",
+   "e: like 'e' in \"where\" (but like æ if it is followed by an 'r') (some exceptions, see below)",
+   "i (short): like 'i' in \"pin\"",
+   "i (long): like 'ee' in green",
+   "o (short): mostly like 'o' in how the British say \"Ox\", rendering it a short 'å'; but in a few cases simply a short \"oo\", just like a short 'u'",
+   "o (long): similar to a common pronunciation of 'oo' in \"fool\" or \"cool\"",
+   "u: (long) like the \"oo\" in \"shoot\" or \"ou\" in a possible rendering of \"route\"",
+   "u: (short) same sound as a long 'o' only short (much like the English \"put\")",
+   "y: like 'i' in \"pin\" (but narrower; y doesn't correspond to any sound in English. English speakers may have difficulty distinguishing Norwegian's i and y. It's similar to German ü or French u.) Halfway between \"ee\" and \"ewwww\".",
+   "æ: like 'a' in \"mad\"; almost always long. A short \"ær\" sound is spelled 'er'.",
+   "ø: like 'u' as in \"burn\" (\"bu:n\"). One starts with e and rounds one's lips to produce ø.",
+   "å: like 'o' as in \"lord\" (Note: in older texts or names may be written as \"aa\"); it is long unless followed by a double consonant.",
+   "The letters 'o' and 'u' may give you the most trouble. Some examples to help clarify:",
+   "egg (egg or edge) has a short \"e\" because of the double consonant;",
+   "elg (moose) also has a short \"e\"; the 'lg' qualifying as a doubling;",
+   "ed (oath) has a long \"e\";",
+   "er (is) has a long \"æ\", as does her (here) and der (there).",
+   "erke (arch) has a short \"ær\";",
+   "eller (or) starts with a short \"e\" and ends in a short unaccented 'er' where the \"e\" is reduced to a short \"uh\" -- \"EL-uhr\";",
+   "fil (file) has a long 'i' (\"ee\" in English);",
+   "fille (rag) has a short 'i';",
+   "komme (come) has a short \"å\" sound (\"aw!\");",
+   "for (for) also has a short \"å\" sound; therefore -",
+   "fôr (animal feed or food) is often given the ^ accent to convey its long \"oo\";",
+   "mor (mother), jord (earth), and sol (sun) all have a long \"oo\" (the 'd' in jord is silent);",
+   "hjort (deer) has a short \"å\" sound;",
+   "onkel (uncle) has a short \"oo\" very similar to a Scouse pronunciation;",
+   "kum (manhole) has a short \"oo\" just like 'onkel' (an '-mm' ending is not allowed);",
+   "jul (Christmas) has a long 'u' (\"ewww\");",
+   "ugle (owl) has a short 'u' (like \"ewh!\");",
+   "ære (honor/honour) has a long 'æ'",
+   "Some exceptions: The following words have a long \"e\" despite the 'er' convention:",
+   "ber, ler, ser, skjer, ter -- note that these are present-tense forms of verbs that end in -e: be, le, se, skje, te.",
+   "flere and mer also have a long \"e\" (not \"æ\").",
+   "b: like 'b' in \"book\"",
+   "c: like 'c' in \"cat\" (mostly foreign words, no function in Norwegian)",
+   "ch: same as 'k' or 'kk' (Christian = \"kristian\", Bache = \"bakke\"; but in loanwords usually like in English, as in \"chips\" (\"chips\")), rarely used",
+   "d: like 'd' in \"dog\", silent at end of syllable or at end of word. (In eastern dialects d, t, and n are pronounced with the tongue touching the front teeth, producing a \"flatter\" sound than in English)",
+   "f: like 'f' in \"face\"",
+   "fj: as in \"fjord\"",
+   "g: like 'g' in \"good\", but like 'y' in \"yes\" before i or j, silent at the end of some words",
+   "h: like 'h' in \"hat\", silent before j or v",
+   "j: like 'y' in \"yes\"",
+   "k: like 'k' in \"keep\", but like 'ch' in German \"ich\" before i or j (IPA: [ç])",
+   "l: like 'l' in \"late\" (some variation, see below)",
+   "m: like 'm' in \"mouse\"",
+   "n: like 'n' in \"nice\"",
+   "p: like 'p' in \"push\"",
+   "q: like 'q' in \"quick\" (mostly foreign words, generally not used in Norwegian)",
+   "r: like 'tt' in \"kitty\" (many different variations ranging from Spanish to French sounding, in west Norway typically powerfully and distinctly pronounced. In Bergen and Stavanger regions the guttural R as in France and the Netherlands, further the rolling R as in Spanish.)",
+   "s: like 's' in \"sun\" (but in eastern Norway, followed by an 'l' or following an 'r', it becomes \"sh\")",
+   "t: like 't' in \"top\"; silent at the end of the word \"det\" and in determinate neuter nouns (e.g. \"huset\")",
+   "rt: a quick rap of the tongue, starting with the tip upward behind the hard palate (start saying \"tch\" but stop before you get to the \"sh\"); no native English equivalent (but heard in some Indian accents)",
+   "v: like 'v' in \"viper\"",
+   "w: most often, like 'v'; the letter only appears in proper names (e.g., Waldemar, Wenche, or the unit Watt); other than that, it may appear in foreign loan words and names where the pronunciation generally follows the original language (see below for more examples)",
+   "x: like 'x' in \"box\" (mostly foreign words, rarely used in Norwegian); words with this sound are generally spelled with 'ks' ('x' has no real function in Norwegian)",
+   "z: like 'z' in \"zipper\" (officially), but usually pronounced like 's' in \"sun\" (mostly foreign words, no function in Norwegian)",
+   "More on the letter L: There are three basic ways of pronouncing the letter 'L'. Generally speaking, if you stick with #1 or #2 below, you will never be misunderstood. #3 typically appears in eastern dialects but even there it may be considered informal and is avoided by many. The consonants b, f, g, k, and p, plus the vowel 'ø' take either L #1 or #3 as outlined further below, and the vowel 'å' takes L #2 or #3. (Note that this is an unofficial numbering.)",
+   "L #1: a thin-sounding 'l' where the tip of the tongue is on the hard part of the palate, not touching the front teeth, and slightly farther back than in English;",
+   "L #2: a thicker, flatter sounding 'l' with the tip of the tongue firmly against the back of the front teeth;",
+   "L #3: a flap of the tongue with the tip farther back in the mouth than with an 'r'.",
+   "(Some dialects use a 4th pronunciation where the middle of the tongue is on the soft palate; as a novice you should probably disregard this)",
+   "L #1 is what you will hear in the beginning of words: Lillehammer, lakk, lese, ligge, lomme, løpe...",
+   "- after 'i' and 'y' (both short and long): ille, spill, vil, vill, hvil, fil, fille, fyll, fylle, syl, sylte...",
+   "- after short 'u': full, gull, hull, kull, null, pulje, tull, rulle...",
+   "- after 'e': fjell, fjel, sel, tele, telefon, vel...",
+   "- after short 'yk': sykle, Myklebost...",
+   "- after 'g' or 'k' if followed by a long 'e': glede, klebe...",
+   "- after 't': atlas, Atle",
+   "- after 'd': middel, midler, seddel, sedler...",
+   "- after 'r' (the 'r' becomes silent): farlig, Berlin, berlinerkrans, særlig, herlig...",
+   "- after some 'ø's (long or short): føle, følge, føll, sølv, Sølve...",
+   "- after 's' (note that the 's' then becomes \"sh\" in Eastern Norwegian):",
+   "slag, slakk, slepe, slegge, slik, slikke, slips, slott, sluke, slukke, slutte, slør, slåss, rasle, rusle, vesle...",
+   "- in the words vafler, vaflene (plural of vaffel) and gafler, gaflene (pl. of gaffel)",
+   "L #2 is heard after 'a' (short or long): ball, sal, tall, falle, gal, kalle...",
+   "- after all short \"å\" sounds, including the short 'o' which is like \"å\": Dolly, Holmenkollen, olje, rolle, troll, volleyball...",
+   "- after long 'å': bål, mål, Pål, stål, Ståle, stråle, såle...",
+   "L #3 is applied somewhat irregularly but is often heard after long 'u': jul, fugl (the 'g' is silent here), smule, bule...",
+   "- after some long 'o's (single syllable words or unaccented second syllable): bol, gol, skole, sol, sole, stol, stoler...",
+   "- after some long 'ø's: høl, søle, Bøler, pøl, døl, fjøl, køl, møl...",
+   "- after short vowel + 'g': øgle, trygle, ugle (the 'g' is not silent), smugle, juggel (the 'u' is short and the 'e' unaccented)...",
+   "- after short vowel + 'k': nøkler, tråkle",
+   "- and after b, most f's, g's, k's, and p's: blad, bli, bly, blå, fly, flue, glad...",
+   "blekk, flagg, flink, fløte, gløppe, glass, klippe (meaning \"to cut\"), klubb, klump, plukke, plagg, plass...",
+   "(all of the preceding examples of L #3 can also take L #1)",
+   "- after 'æ': pæle, sæle, fjæl, gæli, tæl, tæle",
+   "(these never take L #1 but are rather replaced by other forms that do: pele, sele, fjel, galt, tel, tele)",
+   "- in the word 'dårlig'",
+   "- overlapping the use of L #2 for the following words (i.e. you may hear either one, with little or no consistency):",
+   "mål, måle, kål, såle, stål (but not the name Ståle), trål, tråle, tral, tåle, påle (but not the name Pål)",
+   "Certain factors have a softening effect on the 'l' in 'kl' and 'pl' combinations. Look for long 'a' or 'o', words of non-Germanic origin, or stress on the second or third syllable. The following examples all have L #1 and should never take L #3:",
+   "klar, klarinett, klassisk, klor, kloroform, plassére, plast, plastikk...",
+   "The vowel 'i' influences 'f', 'k', and 'p' in the same way and usually gives them L #1 (although L #3 is sometimes heard):",
+   "flid, flittig, klima, klippe (meaning \"cliff\"), plikt...",
+   "Some words that belong in \"high society\" are ideally given L #1 in the eastern dialects even if conventional wisdom would expect L #3: flygel, klimpre",
+   "The following words usually have L #1 even in eastern dialects: glede, gløde, nitroglyserin, globoid",
+   "More on the letter W: \"Watt\" as a unit is pronounced like \"vatt\" but the name James Watt would still be pronounced as in English; \"William\" can sound like \"Villiam\" or the English \"William\" depending on his nationality; \"Wien\", being (linguistically) German, is pronounced \"veen\".",
+   "ei: like 'a' in Cockney or Australian pronunciation of \"babe\" (æ-i)",
+   "ai: like 'i' in \"pine\" (a-i)",
+   "au: similar to 'ow' in \"how\" (æ-u)",
+   "oi: like 'oy' in \"boy\" (å-y)",
+   "øy: like the 'u' in \"burn\" followed by the 'y' in \"yet\" (ø-y)",
+   "sj: like 'sh' in \"shirt\"",
+   "skj: like 'sh' in \"shirt\"",
+   "kj: like 'ch' in \"church\"",
+   "hj: like 'y' in \"yes\"",
+   "gj: like 'y' in \"yes\"",
+   "hv: like 'v' in \"victory\"",
+   "lj: the 'l' is silent if in the beginning of a word (e.g. \"ljå\": \"yo\")",
+   "gn: like 'in' in \"rain\"",
+   "aa: old form of 'å'",
+   "The letter 'j' often disappears if either of the letter combinations 'skj', 'kj' or 'gj' are used in front of diphthongs. There is also a convention that the letter 'j' cannot be followed by an 'i' or 'y'. Examples:",
+   "skøyte (skate) is pronounced \"shøite\";",
+   "kylling (chicken) is pronounced \"chylling\";",
+   "kiste (coffin) is pronounced \"chisste\";",
+   "gi (to give) is pronounced \"yee\" [note that 'gir' as the present tense of \"gi\" is pronounced \"yeer\" but the word for \"gear\" is still pronounced \"geer\" even though it is also spelled 'gir']",
+   "de: (the bokmål word, meaning \"they\"): like \"dee\" in \"deer\" (just as a whole word)",
+   "De: (meaning \"you\" in a formal setting): same pronunciation as 'de'",
+   "jeg: (the bokmål word, meaning \"I\"): like \"Ya\" in \"Yale\" or \"yay\"",
+   "og: (the bokmål and nynorsk word for \"and\"): the 'g' is silent if the word is unstressed (thus pronounced the same as \"å\"); \"awg\" if stressed. [Note that many Norwegians struggle with the grammatical difference between \"å\" and \"og\" because of their similar pronunciation]"
+  ],
+  "register": [
+   "Unlike many other languages, there is no standard spoken Norwegian, and Norwegians generally speak their native dialects even in the most formal situations. There are even two different standards for writing Norwegian: Bokmål and Nyorsk. Neither of these standards is the native dialect of any single Norwegian; they are both constructed from a variety of Norwegian dialects.",
+   "English \"feast\" is a grand meal, but Norwegian \"fest\" is a party (often with heavy drinking) or a formal celebration."
+  ],
+  "phrases": [
+   {
+    "en": "Good morning.",
+    "t": "God morgen. - God morgon. (\"Go' Morgon\") / Basically applies to early morning.",
+    "pron": "goo moh-ohrn",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good evening.",
+    "t": "God kveld.",
+    "pron": "goo kvel",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night",
+    "t": "God natt. (with a short 'a')",
+    "pron": "goo naht",
+    "note": "to sleep",
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "God dag. This greeting that can be used at most occasions (except funerals) and times of day.",
+    "pron": null,
+    "note": "formal",
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "Hei. (\"hæy\")",
+    "pron": "hay",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "Hvordan går det? Korleis går det? (\"kor-læis gohr deh') / Note: Not used among strangers. This question is not a nicety for Norwegian.",
+    "pron": "voord-ahn gawr deh?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Fine, thank you.",
+    "t": "(Jo) takk, bare bra. (Jau) takk, bærre brah (\"Jauh tak, bere brah\")",
+    "pron": "yoo tak, bar-e brah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "Hva heter du? Kva heiter du? (\"Kvah hæi-ter du\")",
+    "pron": "Vah he-ter du",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "My name is ______.",
+    "t": "Jeg heter ______. Eg heiter (\"eg hei-ter\")",
+    "pron": "yei he:h-t'r _____ .",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Nice to meet you.",
+    "t": "Hyggelig å treffe deg. Hyggjeleg å møte deg (\"Hyggj-eleg å mø-te deg\")",
+    "pron": "Hygg-e-li å treff-e dei",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please.",
+    "t": "Vær så snill. (you may hear \"væh shaw snil\") (Meaning \"be so kind\") Not used nearly as often as in English. It can also be considered as to plead, you do not take something for granted.",
+    "pron": "...",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes.",
+    "t": "Ja.",
+    "pron": "ya",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes (in reply/opposition to a no in a discussion).",
+    "t": "Jo. Jau. (\"Ja-u\")",
+    "pron": "yoo",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No.",
+    "t": "Nei. (\"næi\")",
+    "pron": "naye",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Unnskyld (meg). Orsak meg (\"Or-sak meg\")",
+    "pron": "Unn-shill mei",
+    "note": "getting attention",
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Unnskyld (meg). Orsak meg (\"Or-sak meg\")",
+    "pron": "Unn-shill mei",
+    "note": "begging pardon",
+    "section": "Basics"
+   },
+   {
+    "en": "I'm sorry.",
+    "t": "Beklager Beklagar (\"Be-kla-gar\")",
+    "pron": "be-klag-er",
+    "note": "for a slight mistake",
+    "section": "Basics"
+   },
+   {
+    "en": "I'm sorry.",
+    "t": "Jeg beklager så mye Eg er lei for det (\"Eg er leih for det\")",
+    "pron": "Jei be-klag-er så mye",
+    "note": "I really didn't mean it",
+    "section": "Basics"
+   },
+   {
+    "en": "I'm sorry.",
+    "t": "Jeg er lei meg. Eg er lei meg (\"Eg er leih megh\") Not used nearly as often as in English, this sincerely means you are sorry, or can even be interpreted to mean you are sad (usually not associated with guilt).",
+    "pron": "Jei ær lei mei",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "Ha det bra! Farvel (\"far-vel\")",
+    "pron": "Ha de bra",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "Ha det!",
+    "pron": "Ha-de",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "It was nice seeing/meeting you. Goodbye.",
+    "t": "(bm) Det var hyggelig å treffe deg. Ha det bra!",
+    "pron": "De var hygg-e-li å treff-e dæi. Ha de bra!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I can't speak Norwegian.",
+    "t": "Jeg snakker ikke norsk. Eg snakkar ikkje norsk.",
+    "pron": "Jei snakk-er ikk-e nåsjk",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I only know a little Norwegian.",
+    "t": "Jeg kan bare litt norsk Eg kan berre litt norsk.",
+    "pron": "Jei kan ba-re litt nåsjk",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me, do you speak English?",
+    "t": "Unnskyld, snakker du engelsk?",
+    "pron": "Unn-skyll, snakker du eng-elsk?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Is there someone here who speaks English?",
+    "t": "Er det noen/nokon som kan snakke engelsk her?",
+    "pron": "Ær de no-en såm kann snakk-e eng-elsk hær?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Help!",
+    "t": "Hjelp!",
+    "pron": "Yelp!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning.",
+    "t": "God morgen/morgon. See hello above",
+    "pron": "Go må-årn",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good evening.",
+    "t": "God kveld. See hello above",
+    "pron": "Go kvell",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night.",
+    "t": "God natt. Never used as a greeting, unless you want to make a joke. This is potentially troublesome. If you must greet someone at night, use Hallo, Hei, or Hyggelig å møte deg (Nice to meet you), God kveld (good evening) or even God dag (even though it's in the middle of night).",
+    "pron": "Go natt",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night",
+    "t": "God natt. / Note: Used when separating and going to bed.",
+    "pron": "Go natt",
+    "note": "to sleep",
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand (you).",
+    "t": "Jeg forstår [deg] ikke/ikkje.",
+    "pron": "Jei forst-år [dei] ikk-e",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I'll translate through Google",
+    "t": "Jeg/eg skal oversette/omsetje via Google.: Note: Only if the conversation is completely stuck!",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where is the toilet/bathroom?",
+    "t": "Hvor/Kvar er toalettet?",
+    "pron": "Vor ær toa-lett-et?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "May I get a cup of coffee?",
+    "t": "Kunne jeg/eg få en kopp kaffe? (Kuh-ne jæi få æn kåpp kaffæ?) This is the usual way to order something you take for granted. (If it is uncertain whether you get something, add \"væh shaw snill\" [please])",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "May I borrow your pen?",
+    "t": "Kunne jeg/eg låne pennen din?",
+    "pron": "Kuhn-ne jæi lå-ne pennen din?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "May I get the bill, (please)?",
+    "t": "Kunne jeg/eg få regningen/rekningen, (takk)? Note: In this context, it is common practice to end the question with \"takk\" (\"thanks\") instead of \"vær så snill\" (\"please\").",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Are there any good sights in the area?",
+    "t": "Finnes/Finst det noen/nokon gode severdigheter/sjåverdegheiter i området?",
+    "pron": "Fin-nes deh non god-he seværdi-het-er i åm-råde",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "You are not Norwegian unless you know five names for different textures of snow",
+    "t": "Man/Ein er ikke/ikkje norsk med mindre man/ein kan navngi/namngje fem typar snø.",
+    "pron": "Mann ær ikke nåshk me mindre mann kann navnji femm typ-er snø",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Are they joking about these prices?",
+    "t": "Skal jeg/eg tolke disse/dei her prisene/prisane som en/ein spøk?",
+    "pron": "Skall jei tålke dis-se pris-ene såmm en spøk",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where can I purchase a viking helmet?",
+    "t": "Hvor/Kvar kan jeg/eg kjøpe en/ein vikinghjelm?",
+    "pron": "Vohr kann jei ch[German: Chemie]ø-pe en vi-kingyelm",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Does this bus take me to Hafrsfjord?",
+    "t": "Kjører denne bussen til Hafrsfjord?",
+    "pron": "ch[German: Chemie]ører den-ne buss-en til Hafrs-fjoord?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thanks.",
+    "t": "Takk",
+    "pron": "...",
+    "note": null,
+    "section": "Thanks"
+   },
+   {
+    "en": "Thank you so much",
+    "t": "Mange takk",
+    "pron": "...",
+    "note": null,
+    "section": "Thanks"
+   },
+   {
+    "en": "Thank you very much.",
+    "t": "Tusen takk",
+    "pron": "...",
+    "note": null,
+    "section": "Thanks"
+   },
+   {
+    "en": "Thank you (personally).",
+    "t": "Takk/mange takk/tusen takk skal du ha",
+    "pron": "...",
+    "note": null,
+    "section": "Thanks"
+   },
+   {
+    "en": "You're welcome.",
+    "t": "Vær så god / Another expression, almost synonymous, that occurs after thanking for foods or drinks may be velbekomme",
+    "pron": "væ-shaw-go / Wellbacomma",
+    "note": null,
+    "section": "Thanks"
+   },
+   {
+    "en": "My pleasure.",
+    "t": "Bare hyggelig, Berre hyggjeleg (\"ber-e hyg-eleg\")",
+    "pron": "Bar-e hygg-e-li",
+    "note": null,
+    "section": "Thanks"
+   },
+   {
+    "en": "Leave me alone (please).",
+    "t": "Kan du (være så snill å) la meg være alene. Note: være så snill å means be so kind as to, directly translated, but there are no direct replacement for please. The English word is sometimes used if said imparatively or beggingly.",
+    "pron": "...",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Don't touch me!",
+    "t": "Ikke rør meg!",
+    "pron": "...",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'll call the police.",
+    "t": "Jeg ringer politiet. Note: This really means dial the police on the phone. Since there aren't many street cops in Norway, if it's really an emergency, it would make more sense to simply cry Hjelp! (Help), and hope a random person will come to your rescue. The emergency phone number in Norway is 112.",
+    "pron": "...",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Police!",
+    "t": "Politi! See above...",
+    "pron": "...",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Stop! Thief!",
+    "t": "Stopp tyven!",
+    "pron": "...",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Fire!",
+    "t": "Brann! or it's burning!: Det brenner! / Note that in Norwegian there are several expressions that mean fire. Fire alarm/fire alert: Brannalarm/brannvarsling, open fire: åpen ild, get on fire: få fyr på, camp fire: leirbål.",
+    "pron": "... / dæ brennar",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Call the fire brigade!",
+    "t": "Ring brannvesenet! / Note: emergency phone number in Norway is 110.",
+    "pron": "...",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Call for an ambulance!",
+    "t": "Ring etter en ambulanse!/Ring en-en-tre! / Note: emergency phone number in Norway is 113.",
+    "pron": "...",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need your help.",
+    "t": "Jeg trenger din hjelp. Might sound too strong. See below for a more reasonable alternative...",
+    "pron": "...",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "May I ask you for a little assistance?",
+    "t": "Kan jeg spørre deg om litt hjelp",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "It's an emergency.",
+    "t": "Det er et nødstilfelle.",
+    "pron": "...",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm lost.",
+    "t": "Jeg har gått meg bort. Even though this is under the problems section, this phrase comes out sounding like you have wandered the woods for days without food or rest, having no idea where you are or where to go (in which case it would be obvious anyway). Either that, or you're 5 year old, in which case getting lost from your parents is equally serious. See below for a more reasonable alternative. More neutral is \"Jeg har gått meg vill\"",
+    "pron": "...",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Can you tell me where I am?",
+    "t": "Kan du si meg hvor jeg er?",
+    "pron": "...",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Can you tell me the way to ___?",
+    "t": "Kan du si meg veien til ___?",
+    "pron": "...",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my ___.",
+    "t": "Jeg har mistet ___ [min (sg. m./f.)/mitt (sg. neu.)/mine (pl.)]. While almost any kind of carry-on item can be called bag in English, in Norwegian it means a duffle bag. You usually have to be more specific, here are a few alternatives, as part of this sentence, you should also read the part in parenthesis to get the grammar right.",
+    "pron": "...",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm sick/ill.",
+    "t": "Jeg er sjuk.",
+    "pron": "...",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Is it contagious?",
+    "t": "Er det smittsomt?",
+    "pron": "...",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Is a sanitary napkin/face mask advisable here?",
+    "t": "Er det tilrådelig å bruke munnbind her?",
+    "pron": "...",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I've been injured.",
+    "t": "Jeg har blitt skadd.",
+    "pron": "...",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I've contracted an injuriy.",
+    "t": "Jeg har fått en skade.",
+    "pron": "...",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need a doctor.",
+    "t": "Jeg trenger (å få treffe) en lege.",
+    "pron": "...",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "May I borrow your phone?",
+    "t": "Kan jeg få låne telefonen din?",
+    "pron": "...",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "0",
+    "t": "null",
+    "pron": "...",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1",
+    "t": "en/ein",
+    "pron": "..",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2",
+    "t": "to",
+    "pron": "...",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "3",
+    "t": "tre",
+    "pron": "...",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "4",
+    "t": "fire",
+    "pron": "...",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "5",
+    "t": "fem",
+    "pron": "femm",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "6",
+    "t": "seks",
+    "pron": "sekks",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "7",
+    "t": "sju Another variant (below) also in common use. New system",
+    "pron": "...",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "7",
+    "t": "syv Another variant (above) is slightly more common in some age groups and geographical regions. Old system",
+    "pron": "...",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "8",
+    "t": "åtte",
+    "pron": "...",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "9",
+    "t": "ni",
+    "pron": "...",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10",
+    "t": "ti",
+    "pron": "...",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "11",
+    "t": "elleve",
+    "pron": "ell-ve",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "12",
+    "t": "tolv",
+    "pron": "tåll",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "13",
+    "t": "tretten",
+    "pron": "...",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "14",
+    "t": "fjorten",
+    "pron": "...",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "15",
+    "t": "femten",
+    "pron": "...",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "16",
+    "t": "seksten",
+    "pron": "seis-ten",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "17",
+    "t": "sytten",
+    "pron": "søtt-en",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "18",
+    "t": "atten",
+    "pron": "...",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "19",
+    "t": "nitten",
+    "pron": "...",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "20",
+    "t": "tjue Note: Used in new counting system (see below)",
+    "pron": "kju-e",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "20",
+    "t": "tyve Note: Used in old counting system (see below)",
+    "pron": "...",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "21",
+    "t": "tjue en",
+    "pron": "kju-e en",
+    "note": null,
+    "section": "New counting system"
+   },
+   {
+    "en": "22",
+    "t": "tjue to",
+    "pron": "...",
+    "note": null,
+    "section": "New counting system"
+   },
+   {
+    "en": "23",
+    "t": "tjue tre",
+    "pron": "...",
+    "note": null,
+    "section": "New counting system"
+   },
+   {
+    "en": "21",
+    "t": "en og tyve",
+    "pron": "en å tyv-e",
+    "note": null,
+    "section": "Old counting system"
+   },
+   {
+    "en": "22",
+    "t": "to og tyve",
+    "pron": "to å tyv-e",
+    "note": null,
+    "section": "Old counting system"
+   },
+   {
+    "en": "23",
+    "t": "tre og tyve",
+    "pron": "...",
+    "note": null,
+    "section": "Old counting system"
+   },
+   {
+    "en": "30",
+    "t": "tredve (old system)",
+    "pron": null,
+    "note": null,
+    "section": "Old counting system"
+   },
+   {
+    "en": "30",
+    "t": "tretti (new system)",
+    "pron": "...",
+    "note": null,
+    "section": "Old counting system"
+   },
+   {
+    "en": "40",
+    "t": "førti",
+    "pron": "...",
+    "note": null,
+    "section": "Regardless of counting system"
+   },
+   {
+    "en": "50",
+    "t": "femti",
+    "pron": "...",
+    "note": null,
+    "section": "Regardless of counting system"
+   },
+   {
+    "en": "60",
+    "t": "seksti",
+    "pron": "...",
+    "note": null,
+    "section": "Regardless of counting system"
+   },
+   {
+    "en": "70",
+    "t": "sytti",
+    "pron": "...",
+    "note": null,
+    "section": "Regardless of counting system"
+   },
+   {
+    "en": "80",
+    "t": "åtti",
+    "pron": "...",
+    "note": null,
+    "section": "Regardless of counting system"
+   },
+   {
+    "en": "90",
+    "t": "nitti",
+    "pron": "...",
+    "note": null,
+    "section": "Regardless of counting system"
+   },
+   {
+    "en": "100",
+    "t": "(ett) hundre",
+    "pron": "...",
+    "note": null,
+    "section": "Regardless of counting system"
+   },
+   {
+    "en": "121",
+    "t": "(ett) hundre og 21",
+    "pron": "100 å 21",
+    "note": null,
+    "section": "Regardless of counting system"
+   },
+   {
+    "en": "200",
+    "t": "to hundre",
+    "pron": "...",
+    "note": null,
+    "section": "Regardless of counting system"
+   },
+   {
+    "en": "300",
+    "t": "tre hundre",
+    "pron": "...",
+    "note": null,
+    "section": "Regardless of counting system"
+   },
+   {
+    "en": "1000",
+    "t": "ett tusen",
+    "pron": "...",
+    "note": null,
+    "section": "Regardless of counting system"
+   },
+   {
+    "en": "1021",
+    "t": "ett tusen og 21",
+    "pron": "ett tu-sen å 21",
+    "note": null,
+    "section": "Regardless of counting system"
+   },
+   {
+    "en": "1100",
+    "t": "ett tusen ett hundre / elleve hundre",
+    "pron": "ett tu-sen ett hun-dre / ell-ve hun-dre",
+    "note": null,
+    "section": "Regardless of counting system"
+   },
+   {
+    "en": "1121",
+    "t": "ett tusen ett hundre og 21",
+    "pron": "...",
+    "note": null,
+    "section": "Regardless of counting system"
+   },
+   {
+    "en": "2000",
+    "t": "to-tusen",
+    "pron": "...",
+    "note": null,
+    "section": "Regardless of counting system"
+   },
+   {
+    "en": "1,000,000",
+    "t": "en million",
+    "pron": "en milli-on",
+    "note": null,
+    "section": "Regardless of counting system"
+   },
+   {
+    "en": "1,000,000,000",
+    "t": "en milliard",
+    "pron": null,
+    "note": null,
+    "section": "Regardless of counting system"
+   },
+   {
+    "en": "1,000,000,000,000",
+    "t": "en billion",
+    "pron": null,
+    "note": null,
+    "section": "Regardless of counting system"
+   },
+   {
+    "en": "number _____",
+    "t": "nummer _____ (tog, buss, etc)",
+    "pron": "nomm-er",
+    "note": "train, bus, etc.",
+    "section": "Regardless of counting system"
+   },
+   {
+    "en": "half",
+    "t": "halv",
+    "pron": "hall",
+    "note": null,
+    "section": "Regardless of counting system"
+   },
+   {
+    "en": "less",
+    "t": "mindre",
+    "pron": "minn-dre",
+    "note": null,
+    "section": "Regardless of counting system"
+   },
+   {
+    "en": "more",
+    "t": "mer",
+    "pron": "...",
+    "note": null,
+    "section": "Regardless of counting system"
+   },
+   {
+    "en": "now",
+    "t": "nå",
+    "pron": "...",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "later",
+    "t": "seinere",
+    "pron": "...",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "before",
+    "t": "tidligere",
+    "pron": "tid-li-ere",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "early morning",
+    "t": "morgen",
+    "pron": "må-årn",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "morning",
+    "t": "formiddag (until noon)",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "afternoon",
+    "t": "ettermiddag",
+    "pron": "...",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "evening",
+    "t": "kveld",
+    "pron": "kvell",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "night",
+    "t": "natt",
+    "pron": "...",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "08.00",
+    "t": "klokka åtte null null",
+    "pron": "...",
+    "note": null,
+    "section": "24h system"
+   },
+   {
+    "en": "19.37",
+    "t": "klokka nitten tretti sju",
+    "pron": "..",
+    "note": null,
+    "section": "24h system"
+   },
+   {
+    "en": "01.01",
+    "t": "klokka ett null en",
+    "pron": "...",
+    "note": null,
+    "section": "24h system"
+   },
+   {
+    "en": "10.00",
+    "t": "klokka 10",
+    "pron": "...",
+    "note": null,
+    "section": "12 hour system"
+   },
+   {
+    "en": "10.05",
+    "t": "fem over 10",
+    "pron": "femm åv-er ti",
+    "note": null,
+    "section": "12 hour system"
+   },
+   {
+    "en": "10.10",
+    "t": "ti over 10",
+    "pron": "...",
+    "note": null,
+    "section": "12 hour system"
+   },
+   {
+    "en": "10.15",
+    "t": "kvart over 10",
+    "pron": "...",
+    "note": null,
+    "section": "12 hour system"
+   },
+   {
+    "en": "10.20",
+    "t": "ti på halv 11",
+    "pron": "...",
+    "note": null,
+    "section": "12 hour system"
+   },
+   {
+    "en": "10.25",
+    "t": "fem på halv 11",
+    "pron": "...",
+    "note": null,
+    "section": "12 hour system"
+   },
+   {
+    "en": "10.30",
+    "t": "halv 11",
+    "pron": "hall 11",
+    "note": null,
+    "section": "12 hour system"
+   },
+   {
+    "en": "10.35",
+    "t": "fem over halv 11",
+    "pron": "...",
+    "note": null,
+    "section": "12 hour system"
+   },
+   {
+    "en": "10.40",
+    "t": "ti over halv 11",
+    "pron": "...",
+    "note": null,
+    "section": "12 hour system"
+   },
+   {
+    "en": "10.45",
+    "t": "kvart på 11",
+    "pron": "...",
+    "note": null,
+    "section": "12 hour system"
+   },
+   {
+    "en": "10.50",
+    "t": "ti på 11",
+    "pron": "...",
+    "note": null,
+    "section": "12 hour system"
+   },
+   {
+    "en": "10.55",
+    "t": "fem på 11",
+    "pron": "...",
+    "note": null,
+    "section": "12 hour system"
+   },
+   {
+    "en": "_____ minute",
+    "t": "_____ minutt(er)",
+    "pron": "...",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ hour",
+    "t": "_____ time(r)",
+    "pron": "...",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ day",
+    "t": "_____ dag(er)",
+    "pron": "...",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ week",
+    "t": "_____ uke(r)",
+    "pron": "...",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ month",
+    "t": "_____ måned(er)",
+    "pron": "må-ned/månt-er",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ year",
+    "t": "_____ år",
+    "pron": "...",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "the day before yesterday",
+    "t": "overigår (åverigår) / forrigårs (fårrigårs)",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "yesterday",
+    "t": "i går",
+    "pron": "igår",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "today",
+    "t": "i dag",
+    "pron": "idag",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "tomorrow",
+    "t": "i morgen (usually i måern, but occasionally \"i mårrgenn\")",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "the day after tomorrow",
+    "t": "overimorgen (usually åverimåern, but occasionally \"åverimårrgenn\")",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "this week",
+    "t": "denne uka",
+    "pron": "...",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "last week",
+    "t": "forrige uke",
+    "pron": "fårr-je u-ke",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "next week",
+    "t": "neste uke",
+    "pron": "...",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Sunday",
+    "t": "søndag (The week begins on a Monday in Norway, and days are not capitalised)",
+    "pron": "...",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Monday",
+    "t": "mandag",
+    "pron": "...",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Tuesday",
+    "t": "tirsdag (in Nynorsk: \"tysdag\")",
+    "pron": "...",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Wednesday",
+    "t": "onsdag",
+    "pron": "...",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Thursday",
+    "t": "torsdag",
+    "pron": "...",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Friday",
+    "t": "fredag",
+    "pron": "...",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Saturday",
+    "t": "lørdag (in Nynorsk: \"laurdag\")",
+    "pron": "...",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "January",
+    "t": "januar",
+    "pron": "...",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "February",
+    "t": "februar",
+    "pron": "...",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "March",
+    "t": "mars",
+    "pron": "...",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "April",
+    "t": "april",
+    "pron": "...",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "May",
+    "t": "mai",
+    "pron": "...",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "June",
+    "t": "juni",
+    "pron": "...",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "July",
+    "t": "juli",
+    "pron": "...",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "August",
+    "t": "august",
+    "pron": "...",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "September",
+    "t": "september",
+    "pron": "...",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "October",
+    "t": "oktober",
+    "pron": "...",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "November",
+    "t": "november",
+    "pron": "...",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "December",
+    "t": "desember",
+    "pron": "...",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "Jan 5. 1979",
+    "t": "5. jan. 1979",
+    "pron": null,
+    "note": null,
+    "section": "Writing Time and Date"
+   },
+   {
+    "en": "Jan 5. 1979",
+    "t": "5/1-1979",
+    "pron": null,
+    "note": null,
+    "section": "Writing Time and Date"
+   },
+   {
+    "en": "black",
+    "t": "svart Note: svart can in some contexts mean dirty",
+    "pron": "...",
+    "note": null,
+    "section": "Colors/colours"
+   },
+   {
+    "en": "black",
+    "t": "sort Note: mostly archaic, the color of black",
+    "pron": "...",
+    "note": null,
+    "section": "Colors/colours"
+   },
+   {
+    "en": "white",
+    "t": "hvit or kvit",
+    "pron": "vit / kvit",
+    "note": null,
+    "section": "Colors/colours"
+   },
+   {
+    "en": "gray/grey",
+    "t": "grå",
+    "pron": "...",
+    "note": null,
+    "section": "Colors/colours"
+   },
+   {
+    "en": "red",
+    "t": "rød or raud",
+    "pron": "rø",
+    "note": null,
+    "section": "Colors/colours"
+   },
+   {
+    "en": "blue",
+    "t": "blå",
+    "pron": "...",
+    "note": null,
+    "section": "Colors/colours"
+   },
+   {
+    "en": "yellow",
+    "t": "gul",
+    "pron": "...",
+    "note": null,
+    "section": "Colors/colours"
+   },
+   {
+    "en": "green",
+    "t": "grønn",
+    "pron": "...",
+    "note": null,
+    "section": "Colors/colours"
+   },
+   {
+    "en": "orange",
+    "t": "orange",
+    "pron": "o-ransj",
+    "note": null,
+    "section": "Colors/colours"
+   },
+   {
+    "en": "purple/violet",
+    "t": "lilla/fiolett",
+    "pron": "...",
+    "note": null,
+    "section": "Colors/colours"
+   },
+   {
+    "en": "brown",
+    "t": "brun",
+    "pron": "...",
+    "note": null,
+    "section": "Colors/colours"
+   },
+   {
+    "en": "pink",
+    "t": "rosa",
+    "pron": "...",
+    "note": null,
+    "section": "Colors/colours"
+   },
+   {
+    "en": "brigth",
+    "t": "lys",
+    "pron": "...",
+    "note": null,
+    "section": "Colors/colours"
+   },
+   {
+    "en": "dark",
+    "t": "mørk",
+    "pron": "...",
+    "note": null,
+    "section": "Colors/colours"
+   },
+   {
+    "en": "warm",
+    "t": "varm/varmt",
+    "pron": "...",
+    "note": null,
+    "section": "Weather conditions"
+   },
+   {
+    "en": "cold",
+    "t": "kald/kaldt",
+    "pron": "...",
+    "note": null,
+    "section": "Weather conditions"
+   },
+   {
+    "en": "freezing",
+    "t": "iskald/iskaldt",
+    "pron": "...",
+    "note": null,
+    "section": "Weather conditions"
+   },
+   {
+    "en": "sunny",
+    "t": "sol",
+    "pron": "...",
+    "note": null,
+    "section": "Weather conditions"
+   },
+   {
+    "en": "rain",
+    "t": "regn",
+    "pron": "...",
+    "note": null,
+    "section": "Weather conditions"
+   },
+   {
+    "en": "snow",
+    "t": "snø (...)",
+    "pron": null,
+    "note": null,
+    "section": "Weather conditions"
+   },
+   {
+    "en": "slippery",
+    "t": "glatt",
+    "pron": "...",
+    "note": null,
+    "section": "Weather conditions"
+   },
+   {
+    "en": "icy",
+    "t": "isete",
+    "pron": "...",
+    "note": null,
+    "section": "Weather conditions"
+   },
+   {
+    "en": "windy",
+    "t": "vind",
+    "pron": "...",
+    "note": null,
+    "section": "Weather conditions"
+   },
+   {
+    "en": "strong wind",
+    "t": "kratig vind",
+    "pron": "...",
+    "note": null,
+    "section": "Weather conditions"
+   },
+   {
+    "en": "troubled sea",
+    "t": "urolig sjø",
+    "pron": "...",
+    "note": null,
+    "section": "Weather conditions"
+   },
+   {
+    "en": "blowing snow",
+    "t": "snøfokk",
+    "pron": "...",
+    "note": null,
+    "section": "Weather conditions"
+   },
+   {
+    "en": "How do I get to _____?",
+    "t": "Hvordan kommer jeg meg til _____?",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the train station?",
+    "t": "...togstasjonen?",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the bus stop?",
+    "t": "...bussholdeplassen?",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the bus terminal?",
+    "t": "...bussterminalen?, rutebilstasjonen?",
+    "pron": "... / ...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the airport?",
+    "t": "...flyplassen?",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the ferry terminal?",
+    "t": "...fergeleiet?",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...downtown?",
+    "t": "...sentrum?",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the youth hostel?",
+    "t": "...ungdomsherberget?",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the _____ hotel?",
+    "t": "... _____ hotell?",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the American/Canadian/Australian/British embassy/consulate?",
+    "t": "...den amerikanske/kanadiske/australske/britiske ambassade/konsulat?",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Where are there (a lot) of...",
+    "t": "Hvor kan jeg finne (mange)...",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...hotels?",
+    "t": "...hoteller?",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...restaurants?",
+    "t": "...restauranter?",
+    "pron": "res-tu-rang-er",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...bars?",
+    "t": "...barer?",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...sites to see?",
+    "t": "...turistattraksjoner?",
+    "pron": "tu-rist-att-rak-sjo-ner",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Can you show me ____ on the map?",
+    "t": "Kan du vise meg ___ på kartet?",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "street",
+    "t": "gate",
+    "pron": "ga-tæ",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "road",
+    "t": "vei/veg",
+    "pron": "vay/veeg",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn left.",
+    "t": "Snu til venstre.",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn right.",
+    "t": "Snu til høyre.",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "left",
+    "t": "venstre",
+    "pron": "venn-stre",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "right",
+    "t": "høyre",
+    "pron": "høy-re",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "straight ahead",
+    "t": "rett fram/rett framover",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "towards the _____",
+    "t": "mot _____",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "past the _____",
+    "t": "forbi _____",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "before the _____",
+    "t": "rett før _____",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Watch for the _____.",
+    "t": "Se etter _____.",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "intersection",
+    "t": "kryss",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "roundabout",
+    "t": "rundkjøring",
+    "pron": "runn-kjø-ring",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "north",
+    "t": "nord",
+    "pron": "nor",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "south",
+    "t": "sør",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "east",
+    "t": "øst",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "west",
+    "t": "vest",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "uphill",
+    "t": "oppover(bakke)",
+    "pron": "åpp-åv-er-bakk-e",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "downhill",
+    "t": "nedover(bakke)",
+    "pron": "ned-åv-er-bakk-e",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "car",
+    "t": "bil",
+    "pron": "beel",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "electric car",
+    "t": "elbil",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "truck",
+    "t": "lastebil",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "trailer",
+    "t": "vogntog",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "motorcykel",
+    "t": "motorsykkel",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "driver license",
+    "t": "førerkort",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "No parking.",
+    "t": "Parkering forbudt.",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "I want to rent a car.",
+    "t": "Kan jeg få leie en bil?",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Can I get insurance?",
+    "t": "Kan jeg få forsikring?",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Can you help me, please?",
+    "t": "Kan du hjelpe meg?",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "May I help you with your vehicle?",
+    "t": "Skal jeg hjelpe deg med bilen?",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "I'm stuck",
+    "t": "Jeg sitter fast",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "I need road side assistance.",
+    "t": "Jeg trenger bilberging.",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "stop",
+    "t": "stop",
+    "pron": "...",
+    "note": "on a street sign",
+    "section": "Driving"
+   },
+   {
+    "en": "one way",
+    "t": "enveiskjørt/enveiskjøring",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "yield",
+    "t": "vikeplikt",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "junction",
+    "t": "veikryss",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "traffic light",
+    "t": "lyskryss",
+    "pron": "...",
+    "note": "intersections",
+    "section": "Driving"
+   },
+   {
+    "en": "roundabout",
+    "t": "rundkjøring",
+    "pron": "runn-kjø-ring",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "detour",
+    "t": "omkjøring",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "no parking",
+    "t": "parkering forbudt",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "stop banned",
+    "t": "stopp forbudt",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "speed limit",
+    "t": "fartsgrense",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "toll plaza",
+    "t": "bomstasjon",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "toll road",
+    "t": "bomvei",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "gas (petrol) station",
+    "t": "bensinstasjon",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "plug-in station",
+    "t": "ladestasjon",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "petrol",
+    "t": "bensin",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "diesel",
+    "t": "diesel",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "credit card machine",
+    "t": "kortautomat",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Aircraft",
+    "t": "Fly",
+    "pron": "...",
+    "note": null,
+    "section": "Public transportation"
+   },
+   {
+    "en": "Airport",
+    "t": "Lufthavn/lufthamn",
+    "pron": "...",
+    "note": null,
+    "section": "Public transportation"
+   },
+   {
+    "en": "Airfield",
+    "t": "Flyplass",
+    "pron": "...",
+    "note": null,
+    "section": "Public transportation"
+   },
+   {
+    "en": "Ferry",
+    "t": "Ferge/ferje",
+    "pron": "...",
+    "note": null,
+    "section": "Boat"
+   },
+   {
+    "en": "Car ferry",
+    "t": "Bilferge/bilferje",
+    "pron": "...",
+    "note": null,
+    "section": "Boat"
+   },
+   {
+    "en": "Ferry Terminal",
+    "t": "fergeleie/ferjeleie",
+    "pron": "...",
+    "note": null,
+    "section": "Boat"
+   },
+   {
+    "en": "Liner",
+    "t": "Rutebåt",
+    "pron": "...",
+    "note": "vessel",
+    "section": "Boat"
+   },
+   {
+    "en": "Port",
+    "t": "Havn/hamn",
+    "pron": "...",
+    "note": null,
+    "section": "Boat"
+   },
+   {
+    "en": "Bus",
+    "t": "Buss",
+    "pron": "...",
+    "note": null,
+    "section": "Bus and Train"
+   },
+   {
+    "en": "Train",
+    "t": "Tog all vehicles on a rail track, except a tram (= trikk(en))",
+    "pron": "...",
+    "note": null,
+    "section": "Bus and Train"
+   },
+   {
+    "en": "(Train) car",
+    "t": "Vogn(a)",
+    "pron": null,
+    "note": null,
+    "section": "Bus and Train"
+   },
+   {
+    "en": "Bus stop",
+    "t": "Holdeplass",
+    "pron": "...",
+    "note": null,
+    "section": "Bus and Train"
+   },
+   {
+    "en": "Tram stop",
+    "t": "Trikkeholdeplass",
+    "pron": "...",
+    "note": null,
+    "section": "Bus and Train"
+   },
+   {
+    "en": "Light rail stop",
+    "t": "Bybaneholdeplass",
+    "pron": "...",
+    "note": null,
+    "section": "Bus and Train"
+   },
+   {
+    "en": "Railway station",
+    "t": "Jernbanestasjon",
+    "pron": "...",
+    "note": null,
+    "section": "Bus and Train"
+   },
+   {
+    "en": "Subway station",
+    "t": "T-banestasjon",
+    "pron": "...",
+    "note": null,
+    "section": "Bus and Train"
+   },
+   {
+    "en": "Where is the nearest ______ (stop / station)?",
+    "t": "Hvor er nærmeste ______ (holdeplass / stasjon)?",
+    "pron": null,
+    "note": null,
+    "section": "Bus and Train"
+   },
+   {
+    "en": "How much is a ticket to _____?",
+    "t": "Hvor mye koster en billett til _____?",
+    "pron": "...",
+    "note": null,
+    "section": "Bus and Train"
+   },
+   {
+    "en": "One ticket to _____, please.",
+    "t": "Kan jeg få en billett til _____.",
+    "pron": "...",
+    "note": null,
+    "section": "Bus and Train"
+   },
+   {
+    "en": "Where does this train/bus go?",
+    "t": "Hvor går dette toget/denne bussen?",
+    "pron": "...",
+    "note": null,
+    "section": "Bus and Train"
+   },
+   {
+    "en": "Where is the train/bus to _____?",
+    "t": "Hvor finner jeg toget/bussen til _____?",
+    "pron": "...",
+    "note": null,
+    "section": "Bus and Train"
+   },
+   {
+    "en": "Does this train/bus stop in _____?",
+    "t": "Stopper dette toget/denne bussen i _____?",
+    "pron": "...",
+    "note": null,
+    "section": "Bus and Train"
+   },
+   {
+    "en": "When does the train/bus for _____ leave?",
+    "t": "Når reiser toget/bussen til _____?",
+    "pron": "...",
+    "note": null,
+    "section": "Bus and Train"
+   },
+   {
+    "en": "When will this train/bus arrive in _____?",
+    "t": "Når kommer vi fram til _____?",
+    "pron": "...",
+    "note": null,
+    "section": "Bus and Train"
+   },
+   {
+    "en": "Taxi!",
+    "t": "Taxi! Cultural note: Shouting or whistling for a taxi is considered rude in Norway, and drivers are likely to ignore you if you do. Wave your hand at, phone, order online or simply walk up to one with a lighted sign on the roof.",
+    "pron": "...",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Can you book a taxi for me, please?",
+    "t": "Kan du bestille en taxi til meg?",
+    "pron": null,
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me to _____, please.",
+    "t": "Kan du kjøre meg til _____.",
+    "pron": "...",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "How much does it cost to get to _____?",
+    "t": "Hvor mye vil det koste å kjøre til _____? Note: Unless it's a really long (several hours) and thus ridiculously expensive drive where you can make a special deal with the driver, it's gonna cost as much as the meter shows. Expect an approximate reply if any.",
+    "pron": "...",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me there, please.",
+    "t": "Kan du kjøre meg dit?",
+    "pron": "...",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Campsite",
+    "t": "Campingplass",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Cabin",
+    "t": "Hytte(r)",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Youth hostel",
+    "t": "Ungdomsherberge",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Hotel",
+    "t": "Hotell",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have any rooms available?",
+    "t": "Har du noen ledige rom?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "How much is a room for one person/two people?",
+    "t": "Hvor mye koster et enkelt/dobbelt-rom?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Are bedsheets included in the price?",
+    "t": "Er sengetøy inkludert i prisen?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I would like some bedsheets",
+    "t": "Kan jeg få med sengetøy?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I don't need/I bring my own bedsheets",
+    "t": "Jeg trenger ikke/Jeg har mitt eget sengetøy",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Does the room come with...",
+    "t": "Har rommet...",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a bathroom?",
+    "t": "...eget bad?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a telephone?",
+    "t": "...egen telefon?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...free wireless internet (Wi-Fi)?",
+    "t": "...gratis trådløst internett (Wi-Fi)?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a TV?",
+    "t": "...TV?",
+    "pron": "te-ve",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "May I see the room first?",
+    "t": "Kan jeg få se rommet først?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have anything _____?",
+    "t": "Har du et _____ rom?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...quieter",
+    "t": "...mer stille",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bigger",
+    "t": "...større",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cleaner",
+    "t": "...renere",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cheaper",
+    "t": "...billigere?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "OK, jeg tar det.",
+    "pron": "o-kå, jei tar de",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I will stay for _____ night(s).",
+    "t": "Jeg blir her _____ natt/netter.",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you suggest another hotel?",
+    "t": "Har du et annet hotell å foreslå?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have a safe?",
+    "t": "Har du en safe?",
+    "pron": "har du en seif",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have a locker?",
+    "t": "Har du ett låsbart skap?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Is breakfast/supper included?",
+    "t": "Er frokost/middag inkludert?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "What time is breakfast/supper?",
+    "t": "Når er det frokost/middag?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Please clean my room.",
+    "t": "Kan du vaske rommet mitt.",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you wake me at _____?",
+    "t": "Kan du vekke meg klokka _____?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I want to check out.",
+    "t": "Kan jeg få sjekke ut nå?.",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you accept American/Australian/Canadian dollars?",
+    "t": "Godtar du amerikanske/australske/kanadiske dollar?",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept (British) pounds?",
+    "t": "Godtar du (britiske) pund?",
+    "pron": "Go-tar du brit-isk-e punn",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept euros",
+    "t": "Godtar du Euro?",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept credit cards?",
+    "t": "Godtar du kredittkort?",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change money for me?",
+    "t": "Kan du hjelpe meg å veksle penger?",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get money changed?",
+    "t": "Hvor kan jeg få vekslet penger?",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change a traveler's check for me?",
+    "t": "Kan du veksle en reisesjekk for meg?",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get a traveler's check changed?",
+    "t": "Hvor kan jeg få vekslet reisesjekker?",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "What is the exchange rate for ___?",
+    "t": "Hva er valutakursen for ___?",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where is an automatic teller machine (ATM)?",
+    "t": "Hvor er nærmeste minibank? ATM = minibank",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "A table for one person/two people, please.",
+    "t": "Kan jeg få et bord for en/to personer?",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look at the menu, please?",
+    "t": "Kan jeg får se på menyen?",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look in the kitchen?",
+    "t": "Kan jeg få se kjøkkenet? Note: This is usually a grave insult. If you feel that bad about eating there, go somewhere else instead.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a house specialty?",
+    "t": "Hva er spesialiteten deres?",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a local specialty?",
+    "t": "Er det en lokal rett jeg bør smake på?",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I'm glutenintolerant.",
+    "t": "Jeg er glutenintolerant / Jeg har cøliaki",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I'm a vegetarian.",
+    "t": "Jeg er vegetarianer.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat pork.",
+    "t": "Jeg spiser ikke svinekjøtt.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I only eat kosher food.",
+    "t": "If this is a concern, try another country. Shechita is forbidden in Norway, and meat needs to be specially imported. Try to order fresh fish (\"fersk fisk\") or something vegetarian instead. Tell the waiter you are an orthodox Jew (\"ortodoks jøde\"), and try to reach an understanding. You will have to compromise, as you can't expect the cook to keep a separate set of pans/knives/etc just for you. If it is a large expensive restaurant, they might be able to do so, but if you are very pedantic about this, you should prepare your own food from carefully selected food in grocery shops.",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I'm on a diet. Can you make it \"lite\", please?",
+    "t": "Jeg slanker meg. Kan jeg få så lite fett som mulig? (mindre olje/smør/fett)",
+    "pron": "...",
+    "note": "less oil/butter/lard",
+    "section": "Eating"
+   },
+   {
+    "en": "fixed-price meal",
+    "t": "dagens rett",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "à la carte",
+    "t": "à la carte",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "breakfast",
+    "t": "frokost",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "lunch",
+    "t": "lunsj",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": "kaffe og kaker The Norwegian equivalent of tea as a meal is kaffe og kaker – coffee and cakes. You could of course still order tea, if you prefer that.",
+    "pron": "...",
+    "note": "meal",
+    "section": "Eating"
+   },
+   {
+    "en": "supper",
+    "t": "middag",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "main course",
+    "t": "hovedrett",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I would like _____.",
+    "t": "Kan jeg få _____.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want a dish containing _____.",
+    "t": "Jeg vil ha en rett med _____.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "chicken",
+    "t": "kylling",
+    "pron": "kjyll-ing",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beef",
+    "t": "oksekjøtt",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "fish",
+    "t": "fisk",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "ham",
+    "t": "skinke",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "sausage",
+    "t": "pølse",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "cheese",
+    "t": "ost",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "eggs",
+    "t": "egg",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "hard boiled egg/soft boiled egg",
+    "t": "hardkokt egg/bløtkokt egg",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "fried eggs",
+    "t": "speilegg",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "scrambled eggs",
+    "t": "eggerøre",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salad",
+    "t": "salat",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) vegetables",
+    "t": "(ferske) grønnsaker",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) fruit",
+    "t": "(fersk) frukt",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "bread",
+    "t": "brød",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "toast",
+    "t": "ristet brød",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "noodles",
+    "t": "nudler",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "rice",
+    "t": "ris",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "potatoes",
+    "t": "poteter (kokte/pommes frites/bakte/gratinerte/stekte/små)",
+    "pron": null,
+    "note": "boiled/french fries/baked/grated/fried/small",
+    "section": "Eating"
+   },
+   {
+    "en": "beans",
+    "t": "bønner",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "onion",
+    "t": "løk/lauk",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "garlic",
+    "t": "hvitløk/kvitlauk",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a glass of _____?",
+    "t": "Kan jeg få et glass _____?",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a cup of _____?",
+    "t": "Kan jeg få en kopp _____?",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a bottle of _____?",
+    "t": "Kan jeg få en flaske _____?",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "coffee",
+    "t": "kaffe",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": "te",
+    "pron": "...",
+    "note": "drink",
+    "section": "Eating"
+   },
+   {
+    "en": "juice",
+    "t": "juice",
+    "pron": "jus",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "cream",
+    "t": "fløte/fløyte",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "milk",
+    "t": "melk/mjølk",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "low-fat milk",
+    "t": "lettmelk/lettmjølk In Norway, two types are sold - lettmelk/lettmjølk and ekstra lettmelk/ekstra lettmjølk",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "skimmed milk",
+    "t": "skummet melk/skumma mjølk",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "sour/cultured milk",
+    "t": "surmelk/surmjølk, kulturmelk, kefir.",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(bubbly) water",
+    "t": "farris",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "soft drink",
+    "t": "brus",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "water",
+    "t": "vann",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beer",
+    "t": "øl",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "red/white wine",
+    "t": "rødvin/hvitvin",
+    "pron": "rø-vin/vit-vin",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have some _____?",
+    "t": "Kan jeg få litt _____?",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "cutlery",
+    "t": "bestikk",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "knife/spoon/fork",
+    "t": "kniv/skje/gaffel",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "plate",
+    "t": "tallerken",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "sugar",
+    "t": "sukker",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salt",
+    "t": "salt",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(black) pepper",
+    "t": "(sort) pepper",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "butter",
+    "t": "smør",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "margarine",
+    "t": "margarin",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Excuse me, waiter?",
+    "t": "Unnskyld, kelner?",
+    "pron": "...",
+    "note": "getting attention of server",
+    "section": "Eating"
+   },
+   {
+    "en": "I'm finished.",
+    "t": "Jeg er ferdig.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "It was delicious.",
+    "t": "Det smakte utmerket.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Please clear the plates.",
+    "t": "Kan du ta med tallerknene.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "The check, please.",
+    "t": "Kan jeg få regningen?.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Do you serve alcohol?",
+    "t": "Serverer dere alkohol?",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Is there table service?",
+    "t": "Kommer dere til bordene?",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A beer/two beers, please.",
+    "t": "Kan jeg få en/to øl?",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A glass of red/white wine, please.",
+    "t": "Kan jeg få et/to glass rødvin/hvitvin?",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A pint, please.",
+    "t": "Kan jeg få en halvliter? / Note: Then you get a lager (pilsner draft beer).",
+    "pron": "hall-i-ter",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "In a bottle, please.",
+    "t": "Kan jeg få det på flaske?",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "_____ (hard liquor) and _____ (mixer), please.",
+    "t": "Kan jeg få _____ og _____?",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "whiskey",
+    "t": "whiskey",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "vodka",
+    "t": "vodka",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "rum",
+    "t": "rom",
+    "pron": "romm",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "water",
+    "t": "vann",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "club soda",
+    "t": "club soda",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "tonic water",
+    "t": "tonic",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "orange juice",
+    "t": "appelsinjuice",
+    "pron": "app-el-sin jus",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Coke",
+    "t": "Cola",
+    "pron": "brus / ...",
+    "note": "soda",
+    "section": "Bars"
+   },
+   {
+    "en": "alcohol-free",
+    "t": "alkoholfritt",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have any bar snacks?",
+    "t": "Har du noe barsnacks?",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "One more, please.",
+    "t": "Kan jeg få en til?.",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Another round, please.",
+    "t": "En runde til!",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Cheers!",
+    "t": "Skål!",
+    "pron": "Scawl",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "When is closing time?",
+    "t": "Når stenger dere?",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have this in my size?",
+    "t": "Har du denne i min størrelse?",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "How much is this(that)?",
+    "t": "Hvor mye koster denne(den)?",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "That's too expensive.",
+    "t": "Det er for dyrt.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Would you take _____?",
+    "t": "Ville du godtatt _____? Note: Bargaining or haggling prices will in most cases get you nothing but puzzled looks and/or angry vendors. The price is on the tag, and unless the item you want is damaged or highly overpriced (higher than usual in Norway) haggling will usually not get you anywhere.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "expensive",
+    "t": "dyrt",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "sale",
+    "t": "salg",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "special offer",
+    "t": "tilbud",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "discount",
+    "t": "rabatt",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "cheap",
+    "t": "billig",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I can't afford it.",
+    "t": "Jeg har desverre ikke råd.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I don't want it.",
+    "t": "Nei, jeg trenger den ikke.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "(I think) You're cheating me.",
+    "t": "(Jeg tror) Du lurer meg. This is what you would say right before you call the police.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I'm not interested.",
+    "t": "Dessverre, jeg er ikke interessert. (..)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "OK, jeg tar den.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Can I have a bag?",
+    "t": "Kan jeg få en pose?",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Do you ship to ____?",
+    "t": "Kan du sende ting til ___?",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I need...",
+    "t": "Jeg trenger...",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...toothpaste.",
+    "t": "...tannkrem, tannpasta.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a toothbrush.",
+    "t": "...en tannbørste.",
+    "pron": "tann-bøsj-te",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...tampons.",
+    "t": "...tamponger.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...soap.",
+    "t": "...såpe.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...shampoo.",
+    "t": "...shampoo.",
+    "pron": "sjam-po",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...ointment",
+    "t": "...salve.",
+    "pron": "sal-ve",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...lip balm",
+    "t": "...leppepomade.",
+    "pron": "leppe-po-madæ",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...pain reliever.",
+    "t": "...smertestillende. (f.eks Paracet eller Ibux)",
+    "pron": "...",
+    "note": "e.g., aspirin or ibuprofen",
+    "section": "Shopping"
+   },
+   {
+    "en": "...cold medicine.",
+    "t": "...hostesaft. literally cough juice. If that doesn't come close to what you need, go to a doctor.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...stomach medicine.",
+    "t": "... noe mot dårlig mage. Go to a drugstore (Norwegian: \"apotek\"), or doctor (Norwegian: \"lege\"), and explain your condition.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a razor.",
+    "t": "...en barberhøvel.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an umbrella.",
+    "t": "...en paraply.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...sunscreen lotion",
+    "t": "...solkrem",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...sunblock lotion.",
+    "t": "...sunblock.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a postcard.",
+    "t": "...et postkort.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...postage stamps.",
+    "t": "...frimerker.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...batteries.",
+    "t": "...batterier.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...writing paper.",
+    "t": "...skrivepapir/brevpapir.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a pen.",
+    "t": "...en penn.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language books.",
+    "t": "...engelske bøker.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language magazines.",
+    "t": "...engelske blader.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-language newspaper.",
+    "t": "...en engelsk avis.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-Norwegian dictionary.",
+    "t": "...en engelsk-norsk ordbok.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I haven't done anything wrong.",
+    "t": "Jeg har ikke gjort noe galt.",
+    "pron": "...",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "It was a misunderstanding.",
+    "t": "Det var en misforståelse.",
+    "pron": "...",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I'm sorry.",
+    "t": "Jeg beklager.",
+    "pron": "...",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "What am I accused of?",
+    "t": "Hva er jeg beskyldt for?",
+    "pron": "...",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I have been subjected to a crime myself",
+    "t": "Jeg har selv blitt utsatt for en forbrytelse",
+    "pron": "...",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Where are you taking me?",
+    "t": "Hvor tar dere meg?",
+    "pron": "...",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Am I under arrest?",
+    "t": "Er jeg arrestert?",
+    "pron": "...",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I am an American/Australian/British/Canadian citizen.",
+    "t": "Jeg er en amerikansk/australsk/britisk/kanadisk statsborger.",
+    "pron": "...",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I demand to talk to the American/Australian/British/Canadian embassy/consulate.",
+    "t": "Jeg forlanger å få snakke med den amerikanske/australske/britiske/kanadiske ambassade / det amerikanske/australske/britiske/kanadiske konsulat",
+    "pron": "...",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to a lawyer.",
+    "t": "Jeg vil ha en advokat.",
+    "pron": "...",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Can I just pay a fine now?",
+    "t": "Kan jeg bare betale boten nå? Note: Usually you can't. That would mean accepting a bribe. One exception: public transport in Oslo (maybe elsewhere too) if you forgot to buy a ticket.",
+    "pron": "...",
+    "note": null,
+    "section": "Authority"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

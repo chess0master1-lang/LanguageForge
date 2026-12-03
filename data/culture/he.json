@@ -1,0 +1,2569 @@
+{
+ "id": "he",
+ "name": "Hebrew (Modern)",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "he",
+ "countries": [
+  {
+   "name": "Israel",
+   "iso2": "IL",
+   "share": 100,
+   "cldrStatus": "official",
+   "url": "https://en.wikivoyage.org/wiki/Israel",
+   "rev": 5444594,
+   "respect": [
+    "The country as a whole has a Western-oriented outlook on life. Strangers will be more than happy to assist you, help you with anything you need, inquire about you and your background, and give you advice on anything. If you manage to make some friends here, they will do their best to take care of you here.",
+    "There's no way to sugarcoat it, so let's cut to the chase: yes, Israelis in general are direct communicators. This style of communication (known as 'dugriut') is a feature of the Israeli cultural ethos and can be construed as rude, abrupt, or confrontational in many parts of the world. Try not to be offended or annoyed by the way Israelis speak to you; in most cases, Israelis rarely intend to offend you in any way, shape, or form. Directness and honesty are often valued over projections of niceness.",
+    "Because it's a society that thrives on transparent communication, it's not uncommon for subordinates to disagree with their superiors. It's perfectly normal, and is expected. Loud and heated debates and arguments are socially acceptable and should not be taken as a sign of hostility. Israelis are typically careful not to be perceived as a fraier, often translated as \"sucker\", meaning someone who pays too much, stands in line quietly as others jostle past, and is generally taken advantage of instead of standing up for himself.",
+    "In religious settings, appropriate attitudes and prohibitions should be in order. Entry to most religious sites will be refused to those who aren't dressed appropriately (e.g. wearing shorts, short skirts, tank tops, and so on). When visiting a synagogue or the prayers section of the Western Wall, men should cover their heads. If you don't have a head covering, a kiosk by the door of the site you are visiting may provide you with one. Mosques will also require you to take off your shoes before entry. Outside locations significant to religion, dress is very casual and free. Israeli women dress to impress. Similar to other Mediterranean countries, business wear is not accepted, and locals in most business sectors, including finance, do not wear business wear but business casual.",
+    "On Holocaust Remembrance Day, when the commemoration air raid siren sounds, you will notice that people will stop whatever they are doing and stand silently for 2 minutes. Drivers will also stop their vehicles and get out with the passengers to stand and observe the 2 minutes of silence. Be sure to follow suit.",
+    "Most Israelis will be happy to talk to foreigners about the conflict, especially because of the feeling that your home country does not present the conflict properly and does not understand its complexity. However, try to listen and not argue. Israelis live the conflict, and expressing disagreement with their words may lead to angry reactions. In general, with most Jewish Israelis, expressing sympathy or understanding for the Palestinian struggle will not be accepted, since it has many victims on the Israeli side. Among other things, try to use the term Palestinian Authority rather than the State of Palestine, because most Israelis do not recognize Palestine as a state.",
+    "Many are familiar with the closed, devout Jewish communities with traditional dress that are found in large numbers in Brooklyn and North London. In Israel, they can be seen mainly in Jerusalem, where they make up half of all Jews. These populations are more likely to expect you to behave according to their lifestyle in Israel, and will be less tolerant of foreigners than in English-speaking countries. Especially if you are in their neighborhoods — the entire area north of Jaffa Street in Jerusalem, for example – it is recommended not to enter in shorts or sleeveless shirts (especially for women). During the Jewish Sabbath, it is forbidden to enter their neighborhoods by vehicle at all, and it is recommended not to take pictures there. However, if you are not Jewish, you can be considered a Shabbat goy: that is, they will ask you for help in doing things that Jews are forbidden to do on Shabbat.",
+    "Israeli politics is a sensitive subject, and the government is a major point of contention, mainly between upper-middle-class liberal secularists and generally lower-class Orthodox Jews regarding the nature of the State of Israel and the balance between Jewish law and democratic values. Talking about politics is therefore very emotional among Israelis. In general, older people are more enthusiastic about talking about domestic politics than younger people, who often shy away from it."
+   ],
+   "talk": [
+    "The official language of Israel is Hebrew, a language that was revived in the early 20th century, after having had a status similar to that of Latin among Catholics for over 2,000 years. Because the modern language is relatively new, it has no regional dialects. Hebrew is a relatively difficult language to learn and it is not necessary to learn it to get by.",
+    "Nevertheless, here are some words and phrases worth knowing in Hebrew:",
+    "Shalom - Hello",
+    "Toda - Thank you. or \"Toda Raba\" for Thank you very much.",
+    "\"Ani Lo Medaber (Medaberet for women) Ivrit\" - I don't speak Hebrew.",
+    "Israel has a significant Arab minority, comprising 20% ​​of the population. Some areas have Arab majorities; in the cities of Nazareth and Kafr Kanna, the entire population is Arab. Most Arabs speak a dialect similar to that of Syria, Lebanon, Jordan, and the West Bank, with the exception of the Bedouins in the Negev Desert who speak a dialect similar to the population in the Sinai Peninsula.",
+    "English is the most popular foreign language, and Israelis learn it in school from a young age. Almost everyone you meet on the street will be able to communicate with you in English. The main exception is Hasidic (\"Haredi\") Jews, who rarely learn English. English proficiency varies greatly; most university-educated Israelis can speak fairly good English, while working-class Israelis usually only speak basic English. But in general, almost everywhere in Israel there will be an English speaker nearby, who can help if the service provider does not know English. Most street and road signs (and many others) have English, in addition to Hebrew and Arabic names.",
+    "Mass immigration from the former Soviet Union since the 1990s brought a large number of immigrants who speak Russian, and it is the most widely spoken non-official language in Israel. There are approximately 1 million Russian speakers in Israel."
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Hebrew phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Hebrew_phrasebook",
+  "rev": 5381511,
+  "pronunciation": [
+   "The Hebrew script is an abjad, not an alphabet, meaning that it consists entirely of consonants, and vowels are usually not written out. Vowels can be indicated by a system of dots and dashes next to the letters (called the Hebrew Nikud), these are normally omitted in modern Hebrew books with the exception of Bibles and children's books. It is common for words, especially foreign words, to be spelled in more than one way; the Abu-l`afia Synagogue has five different spellings of its name on its signs.",
+   "The stress is usually on the last syllable; most of the exceptions are segol-ates (words in which segol, the /e/-sound), such as elef \"thousand\". Some words have a diphthong \"ua\" or \"ia\" which is one syllable but sounds like two, like English \"oil\". This is called patah gnuva \"stolen /a/-sound\" and occurs in שבוע shavua[`] \"week\", which is stressed on the -u-.",
+   "In conversational Hebrew, only three letters (בכפ) are pronounced differently when they contain a dot in the center called a dagesh.",
+   "Five letters (מנצפכ) have a different form at the end of a word (םןץףך, respectively). These are named by adding סופית (sofit - so-FEET) \"final\" to the name of the letter, e.g. נון סופית (nun sofit - noon so-feet).",
+   "Below you will find a list of the letters, those letters which sound differently and have a dagesh (dot in the middle) are noted, as well as letters with final forms. For audio pronunciations of all letters below you can use Free Hebrew Pronouncing Guide",
+   "Geresh (apostrophe ׳) additions — used mainly for sounds borrowed from other languages:"
+  ],
+  "register": [],
+  "phrases": [
+   {
+    "en": "Hello",
+    "t": ".שלום The Hebrew greeting, literally \"peace.\" The English \"Hi\" is also used.",
+    "pron": "shalom - shah-LOHM",
+    "note": "Peace",
+    "section": "Basics"
+   },
+   {
+    "en": "Bye",
+    "t": ".שלום Yes, the greeting is the same for the start and end of conversation. See also \"See you later\".",
+    "pron": "shalom - shah-LOHM",
+    "note": "Peace",
+    "section": "Basics"
+   },
+   {
+    "en": "See you later",
+    "t": ".להתראות The most common farewell greeting, besides the English \"Bye\". Again, the English \"Bye\" is also used.",
+    "pron": "lehitra'ot - leh-hit-rah-'OHT",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning",
+    "t": ".בוקר טוב",
+    "pron": "boker tov - BOH-ker TOHV",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good afternoon",
+    "t": ".צהריים טובים (literally: \"good noon\", afternoon is אחר-צהריים ahar tsohorayim tovim - aKHAR tsoh-hoh-RAH-yeem toh-VEEM)",
+    "pron": "tsohorayim tovim - tsoh-hoh-RAH-yeem toh-VEEM",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good evening",
+    "t": ".ערב טוב",
+    "pron": "`erev tov - EH-rev TOHV",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night",
+    "t": ".לילה טוב",
+    "pron": "laylah tov - LIGH-lah TOHV",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "How are you? (What's your wellbeing/peace?)- addressing to a man.",
+    "t": "‫מה שלומך?‬",
+    "pron": "mah shlomkha? - mah shlom-KHAH",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "How are you? (What's your wellbeing/peace?)- addressing to a woman.",
+    "t": "‫מה שלומך?‬",
+    "pron": "mah shlomekh? - mah shloh-MEKH",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "How are you? (What's being heard?).",
+    "t": "‫מה נשמע?‬",
+    "pron": "mah nishma[`]? - mah nish-MAH",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What's up? (What's happening?).",
+    "t": "?מה קורה",
+    "pron": "mah koreh? - mah kor-EH",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What's up #2? (What's the business?).",
+    "t": "?מה העיניינים",
+    "pron": "mah ha-`inyanim? - mah ha-`in-ya-NIM?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you",
+    "t": ".תודה",
+    "pron": "todah - toh-DAH",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please/ You're welcome",
+    "t": ".בבקשה",
+    "pron": "bevakashah - be-vah-kuh-SHAH",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me",
+    "t": ".סליחה",
+    "pron": "slihah - slee-KHAH",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand (said by a man).",
+    "t": ".אני לא מבין",
+    "pron": "ani lo mevin - ahni loh meh-VEEN",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand (said by a woman).",
+    "t": ".אני לא מבינה",
+    "pron": "ani lo mevinah - ahni loh meh-VEENA",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name? (said to a man, more formal).",
+    "t": "?מה שמך",
+    "pron": "ma shimkha",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name? (said to a woman, more formal).",
+    "t": "?מה שמך",
+    "pron": "ma shmekh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name? #2 (said to a man) (lit. \"How are you called?\").",
+    "t": "?איך קוראים לך",
+    "pron": "ekh kor'im lekha",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name? #2 (said to a woman) (literally",
+    "t": "\"How are you called?\").:?איך קוראים לך",
+    "pron": "eck kor'im lakh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "My name is...",
+    "t": "שמי",
+    "pron": "shmi",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "My name is #2 (literally",
+    "t": "I am called...): קוראים לי",
+    "pron": "kor'im li - kor-'EEM lee ...",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "How much is it?",
+    "t": "כמה זה?",
+    "pron": "kamah zeh? - KA-mah zeh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Cash",
+    "t": "מזומן (\"me-zu-MAN\")",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Cash only",
+    "t": "מזומן בלבד;",
+    "pron": "mezuman bi-lvad - me-zu-MAN beel-VAD",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Credit",
+    "t": "אשראי;",
+    "pron": "ashrai - ash-RYE",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I",
+    "t": "אני",
+    "pron": "ani - ah-NEE",
+    "note": null,
+    "section": "Pronouns"
+   },
+   {
+    "en": "You",
+    "t": "אתה",
+    "pron": "atah - ah-TAH",
+    "note": "singular, masc.",
+    "section": "Pronouns"
+   },
+   {
+    "en": "You",
+    "t": "את",
+    "pron": "at - aht",
+    "note": "singular, fem.",
+    "section": "Pronouns"
+   },
+   {
+    "en": "He",
+    "t": "הוא",
+    "pron": "hu - hoo",
+    "note": null,
+    "section": "Pronouns"
+   },
+   {
+    "en": "She",
+    "t": "היא",
+    "pron": "hi - hee",
+    "note": null,
+    "section": "Pronouns"
+   },
+   {
+    "en": "We",
+    "t": "אנחנו",
+    "pron": "anahnu - ah-NAKH-noo",
+    "note": null,
+    "section": "Pronouns"
+   },
+   {
+    "en": "You",
+    "t": "אתם",
+    "pron": "atem - ah-TEM",
+    "note": "plural, masc.",
+    "section": "Pronouns"
+   },
+   {
+    "en": "You",
+    "t": "אתן",
+    "pron": "aten - ah-TEN",
+    "note": "plural, fem.",
+    "section": "Pronouns"
+   },
+   {
+    "en": "They",
+    "t": "הם",
+    "pron": "hem - hem",
+    "note": "plural, masc.",
+    "section": "Pronouns"
+   },
+   {
+    "en": "They",
+    "t": "הן",
+    "pron": "hen - hen",
+    "note": "plural, fem.",
+    "section": "Pronouns"
+   },
+   {
+    "en": "Yes or No?",
+    "t": "‫האם‬ converts a sentence into a yes/no question, usually omitted in colloquial speech.",
+    "pron": "haim? - ha-EEM",
+    "note": "Do...? Were...?, Are...?, etc.",
+    "section": "Asking Questions"
+   },
+   {
+    "en": "Who?",
+    "t": "‫מי?‬",
+    "pron": "mi? - mee",
+    "note": null,
+    "section": "Asking Questions"
+   },
+   {
+    "en": "What?",
+    "t": "‫מה?‬",
+    "pron": "mah? - mah",
+    "note": null,
+    "section": "Asking Questions"
+   },
+   {
+    "en": "Where is...?",
+    "t": "‫איפה?‬",
+    "pron": "eyfoh? - EY-foh",
+    "note": null,
+    "section": "Asking Questions"
+   },
+   {
+    "en": "Where to?",
+    "t": "‫לאן?‬",
+    "pron": "le'an? - leh-AH-n",
+    "note": null,
+    "section": "Asking Questions"
+   },
+   {
+    "en": "Where from?",
+    "t": "‫מאיפה\\מאין?‬",
+    "pron": "me'eifoh?/me'ayn? - meh-EY-foh/meh-Ah-een",
+    "note": null,
+    "section": "Asking Questions"
+   },
+   {
+    "en": "When?",
+    "t": "‫מתי?‬",
+    "pron": "matai? - mah-TIGH",
+    "note": null,
+    "section": "Asking Questions"
+   },
+   {
+    "en": "Why?",
+    "t": "‫למה?‬, ‫מדוע?‬",
+    "pron": "lamah? - LAH-mah / madua[`]? - mah-DOOah",
+    "note": null,
+    "section": "Asking Questions"
+   },
+   {
+    "en": "How much?",
+    "t": "‫כמה?‬",
+    "pron": "kamah? - KAH-mah",
+    "note": "also \"how many\"",
+    "section": "Asking Questions"
+   },
+   {
+    "en": "Where are you from?",
+    "t": "When speaking to a male: ‫מאיפה אתה?‬ / When speaking to a female: ‫מאיפה את?‬",
+    "pron": "me'eifoh atah? - meh-EY-foh ah-TAH / me'eifoh at? - meh-EY-foh aht",
+    "note": null,
+    "section": "Asking Questions"
+   },
+   {
+    "en": "Do you speak English?",
+    "t": "When speaking to a male: ‫אתה מדבר אנגלית?‬ / When speaking to a female: ‫את מדברת אנגלית?‬",
+    "pron": "atah medaber anglit? - ah-TAH meh-dah-BEHR ahn-GLEET? / at medaberet anglit? - aht meh-dah-BEH-ret ahn-GLEET?",
+    "note": null,
+    "section": "Asking Questions"
+   },
+   {
+    "en": "Leave me alone.",
+    "t": "When speaking to a male: עזוב אותי לנפשי: / When speaking to a female: עזבי אותי לנפשי",
+    "pron": "azov oti lenafshi - ah-zov oh-ti le-na-fshi / izvi oti lenafshi - ee-zvi oh-ti le-na-fshi",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Don't touch me!",
+    "t": "When speaking to a male: אל תיגע בי!: / When speaking to a female: אל תיגעי בי!",
+    "pron": "al tiga bee - al ti-gah bee / al tigeeh bee - al tig-eeh bee",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'll call the police.",
+    "t": "אני הולך/ת להתקשר למשטרה (.ani holekh (male) holekhet (female) le-hi-t-ka-sher la-mi-sh-ta-ra",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Police!",
+    "t": "משטרה!",
+    "pron": "mishtara - mish-ta-rah",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Stop! Thief!",
+    "t": "עצור! גנב!",
+    "pron": "atzor! ganav! - ah-tzor! gah-nav",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need your help.",
+    "t": "אני זקוק לעזרתך (ani zakuk(male) zkuka (female) lee-zrat-kha (male) ez-rat-ekh(female) (formal) ani tzarikh(male) tzrikha (female) et ezra-t-kha (male) ez-rat-ekh(female)",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "It's an emergency.",
+    "t": "זה מקרה חירום. (ze mikreh cherum)",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm lost.",
+    "t": "איבדתי את דרכי. (Ibaditi et darkii)(formal) hal-akh-ti le-ibu-d(infornal)",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "My bag is missing.",
+    "t": "איבדתי את התיק שלי (Ibaditi et ha-tik)",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "My wallet is missing.",
+    "t": "איבדתי את הארנק שלי (Ibaditi et ha-arnak)",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm sick.",
+    "t": "אני חולה (Ani choleh (male)/ cholah)(female)",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I've been injured.",
+    "t": "נפצעתי (...)nif-tza-ti",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need a doctor.",
+    "t": "אני זקוק/ה לרופא (Ani zakuk(male)zku-ka(female) lerofeh(formal) ani tzarikh'",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Can I use your phone?",
+    "t": "האם אני יכול/ה בבקשה להשתמש בטלפון שלך? (Ha-im ani yachol/ yecholah\\ efshar(informal) bevakashah lehistamesh batelefon shelcha(male) shelach?)(female)",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "0",
+    "t": "אפס",
+    "pron": "efes - EH-fess",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1",
+    "t": "אחת",
+    "pron": "ahat - ah-KHAT",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2",
+    "t": "שתיים",
+    "pron": "shtayim - SHTAH-yeem",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "3",
+    "t": "שלוש",
+    "pron": "shalosh - shah-LOSH",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "4",
+    "t": "ארבע",
+    "pron": "arba[`] - AHR-bah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "5",
+    "t": "חמש",
+    "pron": "hamesh - khah-MESH",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "6",
+    "t": "שש",
+    "pron": "shesh - shesh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "7",
+    "t": "שבע",
+    "pron": "sheva[`] - SHEH-vah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "8",
+    "t": "שמונה",
+    "pron": "shmoneh - shmo-NEH",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "9",
+    "t": "תשע",
+    "pron": "tesha[`] - TEY-shah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10",
+    "t": "עשר ('eser - EH-sehr)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "11",
+    "t": "אחת עשרה",
+    "pron": "ahat-`esreh - ah-khat es-REH",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "12",
+    "t": "שתים עשרה",
+    "pron": "shtem-`esreh - shtem es-REH",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "13",
+    "t": "שלוש עשרה",
+    "pron": "shlosh-`esreh - shlosh es-REH",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "14",
+    "t": "ארבע עשרה",
+    "pron": "arba'-`esreh - ar-bah es-REH",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "15",
+    "t": "חמש עשרה",
+    "pron": "hamesh-`esreh - kha-mesh es-REH",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "16",
+    "t": "שש עשרה",
+    "pron": "shesh-`esreh - shesh es-REH",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "17",
+    "t": "שבע עשרה",
+    "pron": "shva[`]-`esreh - shva es-REH",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "18",
+    "t": "שמונה עשרה",
+    "pron": "shmoneh-`esreh - shmo-neh es-REH",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "19",
+    "t": "תשע עשרה",
+    "pron": "tshah-'esreh - tshah es-REH",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "20",
+    "t": "עשרים",
+    "pron": "`esrim - es-REEM",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "25",
+    "t": "עשרים וחמש",
+    "pron": "`esrim ve-hamesh - es-REEM ve-khah-MESH",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "30",
+    "t": "שלושים",
+    "pron": "shloshim - shlo-SHEEM",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "40",
+    "t": "ארבעים",
+    "pron": "arba`im - ar-bah-EEM",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "50",
+    "t": "חמישים",
+    "pron": "hamishim - khah-mee-SHEEM",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "60",
+    "t": "ששים",
+    "pron": "shishim - shee-SHEEM",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "70",
+    "t": "שבעים",
+    "pron": "shiv`im - shiv-EEM",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "80",
+    "t": "שמונים",
+    "pron": "shmonim - shmo-NEEM",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "90",
+    "t": "תשעים",
+    "pron": "tish`im - tish-EEM",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100",
+    "t": "מאה",
+    "pron": "me'ah - MEH-'ah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "200",
+    "t": "מאתיים",
+    "pron": "matayim - m'ah-TAH-yeem",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "300",
+    "t": "שלוש מאות",
+    "pron": "shlosh-me'ot - sh-LOSH meh-'OHT",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1000",
+    "t": "אלף",
+    "pron": "elef - EH-lef",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1% - one percent",
+    "t": "אחוז",
+    "pron": "ahuz - ah-KHOOZ ah-KHAD",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "5% - five precent",
+    "t": "חמישה אחוזים",
+    "pron": "hamishah ahuzim - kha-misha ah-KHOOZIM",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100% - one hundred precent",
+    "t": "מאה אחוז",
+    "pron": "me'ah ahuz - MEH-'ah ah-KHOOZ",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "Half",
+    "t": "חצי",
+    "pron": "hetsi - KHE-tsee",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "Quarter",
+    "t": "רבע",
+    "pron": "reva[`] - REH-vah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "More",
+    "t": "יותר",
+    "pron": "yoter - yoh-TEHR",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "Less",
+    "t": "פחות",
+    "pron": "pahot - pah-KHOHT",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "Today",
+    "t": "היום",
+    "pron": "hayom - hah-YOHM",
+    "note": null,
+    "section": "Time- zman זמן"
+   },
+   {
+    "en": "Yesterday",
+    "t": "אתמול",
+    "pron": "etmol - et-MOHL",
+    "note": null,
+    "section": "Time- zman זמן"
+   },
+   {
+    "en": "Tomorrow",
+    "t": "מחר",
+    "pron": "mahar - mah-KHAHR",
+    "note": null,
+    "section": "Time- zman זמן"
+   },
+   {
+    "en": "The day before yesterday",
+    "t": "שלשום",
+    "pron": "shilshom - shil-SHOHM",
+    "note": null,
+    "section": "Time- zman זמן"
+   },
+   {
+    "en": "The day after tomorrow",
+    "t": "מחרתיים",
+    "pron": "mahratayim - makh-rah-TAH-yeem",
+    "note": null,
+    "section": "Time- zman זמן"
+   },
+   {
+    "en": "one o'clock AM",
+    "t": "אחת לפנות בוקר (ahat lifnot boker)",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock AM",
+    "t": "שתיים לפנות בוקר (shtayim lifnot boker)",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "noon",
+    "t": "צהרי היום (tzohori hayom)",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "one o'clock PM",
+    "t": "אחת בצהריים (ahat batzhorayim)",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock PM",
+    "t": "שתיים בצהריים (shtayim batzhorayim)",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "midnight",
+    "t": "חצות (khatzot)",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "_____ minute",
+    "t": "_____ דקה/ות (daka/dakot)",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ hour",
+    "t": "_____ שעה/ות",
+    "pron": "sha'ah/ot - sha-AH/OHT",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ day",
+    "t": "_____ יום/ימים",
+    "pron": "yom/yamim - yohm/ya-MEEM",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ week",
+    "t": "_____ שבוע/ות",
+    "pron": "shavuah/ot - sha-VOO-ah/shavoo-OHT",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ month",
+    "t": "_____ חודש/ים",
+    "pron": "chodesh/im - KHO-desh/khodesh-EEM",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ year",
+    "t": "_____ שנה/ים",
+    "pron": "shanah/im - sha-NAH/sha-NEEM",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "Sunday",
+    "t": "יום ראשון",
+    "pron": "yom rishon - yohm ree-SHOHN",
+    "note": null,
+    "section": "Days of the week"
+   },
+   {
+    "en": "Monday",
+    "t": "יום שני",
+    "pron": "yom sheni - yohm shey-NEE",
+    "note": null,
+    "section": "Days of the week"
+   },
+   {
+    "en": "Tuesday",
+    "t": "יום שלישי",
+    "pron": "yom shlishi - yohm shlee-SHEE",
+    "note": null,
+    "section": "Days of the week"
+   },
+   {
+    "en": "Wednesday",
+    "t": "יום רביעי",
+    "pron": "yom revi`i - yohm rvee-EE",
+    "note": null,
+    "section": "Days of the week"
+   },
+   {
+    "en": "Thursday",
+    "t": "יום חמישי",
+    "pron": "yom hamishi - yohm khah-mee-SHEE",
+    "note": null,
+    "section": "Days of the week"
+   },
+   {
+    "en": "Friday",
+    "t": "יום ששי",
+    "pron": "yom shishi - yohm shee-SHEE",
+    "note": null,
+    "section": "Days of the week"
+   },
+   {
+    "en": "Saturday",
+    "t": "שבת",
+    "pron": "shabat - shah-BAHT",
+    "note": null,
+    "section": "Days of the week"
+   },
+   {
+    "en": "January",
+    "t": "ינואר",
+    "pron": "yanuar - YAH-noo-ar",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "February",
+    "t": "פברואר",
+    "pron": "februar",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "March",
+    "t": "מרץ",
+    "pron": "merts",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "April",
+    "t": "אפריל",
+    "pron": "april - ap-REEL",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "May",
+    "t": "מאי",
+    "pron": "may - my",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "June",
+    "t": "יוני",
+    "pron": "yuni - YOU-nee",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "July",
+    "t": "יולי",
+    "pron": "yuli - YOU-lee",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "August",
+    "t": "אוגוסט",
+    "pron": "ogust - OH-goost",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "September",
+    "t": "ספטמבר",
+    "pron": "september",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "October",
+    "t": "אוקטובר",
+    "pron": "october",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "November",
+    "t": "נובמבר",
+    "pron": "november",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "December",
+    "t": "דצמבר",
+    "pron": "detsember",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "Tishrei",
+    "t": "תשרי",
+    "pron": "tishrey - tish-REY",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "Heshvan",
+    "t": "חשון",
+    "pron": "heshvan - ḥesh-VAN",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "Kislev",
+    "t": "כסלו",
+    "pron": "kislev - kis-LEV",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "Tevet",
+    "t": "טבת",
+    "pron": "tevet - tey-VET",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "Shevat",
+    "t": "שבט",
+    "pron": "shevat - shuh-VAT",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "Adar",
+    "t": "אדר",
+    "pron": "adar - ah-DAR",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "First Adar",
+    "t": "אדר ראשון or אדר א",
+    "pron": "adar rishon - ah-DAR ree-shone / adar alef - ah-DAR alef",
+    "note": "the leap month",
+    "section": "Months"
+   },
+   {
+    "en": "Second Adar",
+    "t": "אדר שני or אדר ב",
+    "pron": "adar sheni - ah-DAR shey-NEE / adar beth - ah-DAR bet",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "Nisan",
+    "t": "ניסן",
+    "pron": "nisan - nee-SAHN",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "Iyar",
+    "t": "אייר",
+    "pron": "iyar - ee-YAHR",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "Sivan",
+    "t": "סיון",
+    "pron": "sivan - see-VAHN",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "Tammuz",
+    "t": "תמוז",
+    "pron": "tamuz - tah-MOOZ",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "Av",
+    "t": "אב",
+    "pron": "av - ahv",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "Elul",
+    "t": "אלול",
+    "pron": "elul - eh-LOOL",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "Day",
+    "t": "יום",
+    "pron": "yom - yom",
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "Week",
+    "t": "שבוע",
+    "pron": "shavua[`] - shah-VOOah",
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "Month",
+    "t": "חודש",
+    "pron": "hodesh - KHO-desh",
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "Year",
+    "t": "שנה",
+    "pron": "shanah - shah-NAH",
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "Hour",
+    "t": "שעה",
+    "pron": "sha`ah - shah-AH",
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "Minute",
+    "t": "דקה",
+    "pron": "daqah - dah-KAH",
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "Second",
+    "t": "שניה",
+    "pron": "shniyah - shnee-YAH",
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "Time",
+    "t": "זמן",
+    "pron": "zman - zmahn",
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "Spring",
+    "t": "אביב",
+    "pron": "aviv - ah-VEEV",
+    "note": null,
+    "section": "Seasons"
+   },
+   {
+    "en": "Summer",
+    "t": "קיץ",
+    "pron": "kayits - KAH-yits",
+    "note": null,
+    "section": "Seasons"
+   },
+   {
+    "en": "Autumn",
+    "t": "סתיו",
+    "pron": "stav - stahv",
+    "note": null,
+    "section": "Seasons"
+   },
+   {
+    "en": "Winter",
+    "t": "חורף",
+    "pron": "horef - KHO-ref",
+    "note": null,
+    "section": "Seasons"
+   },
+   {
+    "en": "What time is it?",
+    "t": "מה השעה?",
+    "pron": "mah hasha`ah? - mah hah-shah-AH?",
+    "note": null,
+    "section": "Seasons"
+   },
+   {
+    "en": "black",
+    "t": "שחור",
+    "pron": "shahor - sha-KHOR",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "white",
+    "t": "לבן",
+    "pron": "lavan - la-VAN",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "gray",
+    "t": "אפור",
+    "pron": "afor - a-FOR",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "red",
+    "t": "אדום",
+    "pron": "adom - a-DOM",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "blue",
+    "t": "כחול",
+    "pron": "kahol - ka-KHOL",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "yellow",
+    "t": "צהוב",
+    "pron": "tsahov - tsa-HOV",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "green",
+    "t": "ירוק",
+    "pron": "yaroq - ya-ROK",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "orange",
+    "t": "כתום",
+    "pron": "katom - ka-TOM",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "purple",
+    "t": "סגול",
+    "pron": "sagol - sa-GOL",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "brown",
+    "t": "חום",
+    "pron": "hum - khum",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "pink",
+    "t": "ורוד",
+    "pron": "varod - va-ROD",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "How much is a ticket to _____?",
+    "t": "כמה עולה כרטיס ל",
+    "pron": "kamah `ole kartis le___? - KA-ma `oLE karTIS le___?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "One ticket to _____, please.",
+    "t": "כרטיס אחד ל___, בבקשה",
+    "pron": "kartis ehad le___, bevakashah - karTIS eKHAD le___, bevakaSHA",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where does this train/bus go?",
+    "t": "?לאן הרכבת הזאת נוסעת?/לאן האוטובוס הזה נוסע",
+    "pron": "le'an harakevet hazot nosa`at?/le'an ha'otobus haze nosea[`]? - le'anleAN haraKEvet haZOT noSA`at?/leAN haOtobus haZE noSEa?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where is the train/bus to _____?",
+    "t": "?___איפה הרכבת ל___?/איפה האוטובוס ל",
+    "pron": "eifoh harakevet le___?/eifoh ha'otobus le___? - EIfo haraKEvet le___?/EIfo haOtobus le___?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Does this train/bus stop in _____?",
+    "t": "הרכבת הזאת עוצרת ב___?/האוטובוס הזה עוצר ב",
+    "pron": "harakevet hazot `otseret be___?/ha'otobus haze `otser be___? - haraKEvet haZOT oTSEret be___?/haOtobus haZE oTSER be___?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "When does the train/bus for _____ leave?",
+    "t": "מתי יוצאת הרכבת ל___?/מתי יוצא האוטובוס ל",
+    "pron": "matai yotset harakevet le___?/matai yotse ha'otobus le___? - maTAI yoTSET haraKEvet le___?/maTAI yoTSE haOtobus le___?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "When will this train/bus arrive in _____?",
+    "t": "מתי הרכבת הזאת מגיעה ל___?/מתי האוטובוס הזה מגיע ל",
+    "pron": "matai harakevet hazot magi`ah le___? matai ha'otobus haze magia[`] le___? - maTAI haraKEvet haZOT magi`A le___?/maTAI haOtobus haZE magi`A le___?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "How do I get to _____?",
+    "t": "איך אני מגיע/ה ל",
+    "pron": "eikh ani magia(male)[`]/magi`ah le___? - eikh aNI maGI`a/magi`A(f) le___?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the train station?",
+    "t": "תחנת הרכבת",
+    "pron": "...tahanat harakevet? - takhaNAT haraKEvet",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the bus station?",
+    "t": "תחנת האוטובוס",
+    "pron": "...tahanat ha'otobus? - takhaNAT haOtobus",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the airport?",
+    "t": "שדה התעופה",
+    "pron": "...sde hate`ufah? - sde hateuFA",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...downtown?",
+    "t": "מרכז העיר",
+    "pron": "...merkaz ha`ir? - merKAZ ha`IR",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the youth hostel?",
+    "t": "אכסניית נוער",
+    "pron": "...akhsaniyat no`ar? - akhsaniYAT NO`ar",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the _____ hotel?",
+    "t": "מלון",
+    "pron": "...malon ___? - maLON ___?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the American/British/French/Chinese/Indian/Russian/Polish consulate?",
+    "t": "הקונסוליה ה אמריקאית/בריטית/צרפתית/סינית/הודית/רוסית/פולנית",
+    "pron": "konsuliyah ha'amerikait/habritit/hatsarfatit/hasinit/hahodit/harusit/hapolanit? - HaKonSULia ha ahmehriKAHit/BRItit/tsorfaTIT/SInit/HOdit/ruSIT/polaNIT?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Where are there a lot of...",
+    "t": "איפה יש הרבה",
+    "pron": "eifoh yesh harbeh... - EIfo yesh harBE...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...hotels?",
+    "t": "מלונות",
+    "pron": "...melonot? - meloNOT",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...restaurants?",
+    "t": "מסעדות",
+    "pron": "...mis`adot? - mis`aDOT",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...bars?",
+    "t": "ברים",
+    "pron": "...barim? - BArim",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...things to see?",
+    "t": "דברים לראות",
+    "pron": "...dvarim lir'ot? - dvaRIM lirOT",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Can you show me on the map?",
+    "t": "אפשר להראות לי במפה",
+    "pron": "efshar lehar'ot li bamapah? - efSHAR leharOT li bamaPA",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "street",
+    "t": "רחוב",
+    "pron": "rehov - reKHOV",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Go left.",
+    "t": "לך שמאלה \\",
+    "pron": "lekh\\i smolah - lekh SMOla",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "GO right.",
+    "t": "לך ימינה",
+    "pron": "lekh\\i yeminah - lekh yaMIna",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "left",
+    "t": "שמאל",
+    "pron": "smol - smol",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "right",
+    "t": "ימין",
+    "pron": "yamin - yaMIN",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "straight ahead",
+    "t": "ישר",
+    "pron": "yashar - yaSHAR",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "towards the _____",
+    "t": "לכיוון",
+    "pron": "lekivun ___ - lekiVUN",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "past the _____",
+    "t": "אחרי ה",
+    "pron": "ahrey ha___ - akhaREY",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "before the _____",
+    "t": "לפני ה",
+    "pron": "lifney ha___ - lifNEY",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Watch for the _____.",
+    "t": "חפש את ה",
+    "pron": "hapes\\hapsi et ha___ - khaPES et ha___",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "intersection",
+    "t": "צומת",
+    "pron": "tsomet - TSOmet",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "north",
+    "t": "צפון",
+    "pron": "tsafon - tsaFON",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "south",
+    "t": "דרום",
+    "pron": "darom - daROM",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "east",
+    "t": "מזרח",
+    "pron": "mizrah - mizRAKH",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "west",
+    "t": "מערב",
+    "pron": "ma`arav - ma`aRAV",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "uphill",
+    "t": "במעלה ההר",
+    "pron": "bema`aleh ha-har - b`ma`aLEH ha`HAR",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "downhill",
+    "t": "במורד ההר",
+    "pron": "b`morad ha`har - b`moRAD ha`HAR",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Taxi!",
+    "t": "!מונית",
+    "pron": "monit! - moNIT!",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me to _____, please.",
+    "t": "קח אותי ל____, בבקשה",
+    "pron": "qah oti le___, bevakashah - kakh oTI le___, bevakaSHA",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "How much does it cost to get to _____?",
+    "t": "כמה זה עולה עד ל",
+    "pron": "kamah ze `oleh li `ad le___? - KAma ze `oLE `ad le___",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me there, please.",
+    "t": "קח אותי לשם בבקשה",
+    "pron": "qah oti lesham, bevakashah - kakh oTI leSHAM, bevakaSHA",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Could you use a counter/taximeter, please?",
+    "t": "תוכל להשתמש במונה בבקשה?. A counter/taximeter (מונה - moneh) gives the price based on certain factors such as travel time and distance (plus initial price), rather than a fixed overprice. Luggage costs extra in either case.",
+    "pron": "tukhal lehishtamesh bemoneh bevakasha? - tuKHAL le-hish-ta-MESH be-moNEH be-va-ka-SHA?",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Are there any rooms available?",
+    "t": "האם יש חדרים זמינים? (ha'im yesh hadarim zminim?)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "How much is a room for one person/two people?",
+    "t": "כמה יעלה חדר לאדם אחד/שני בני אדם? (kamah ya'ale heder l'adam ehad/l'sh'nei b'ne adam?)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Does the room come with...",
+    "t": "האם יש בחדר ___... (ha'im yesh ba’heder...)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bedsheets?",
+    "t": "...סדינים? (...s'dinim?)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a bathroom?",
+    "t": "...חדר אמבטיה? (... heder ambatya?)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a telephone?",
+    "t": "...טלפון? (...telefon?)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a TV?",
+    "t": "...טלוויזיה? (...televizya?)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "May I see the room first?",
+    "t": "האם אוכל לראות את החדר?",
+    "pron": "Ha’im uhal lirot et haheder - Ha-EEM oo-KHAHL lee-ROHT et ha-KHEH-der?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have anything quieter?",
+    "t": "האם יש לכם חדר שקט יותר?",
+    "pron": "Ha’im yesh lahem heder shaket yoter? - Ha-EEM yehsh lah-KHEHM KHEH-dehr shah-KEHT yoh-TEHR?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bigger?",
+    "t": "...גדול יותר?",
+    "pron": "gadol yoter? - ga-DOHL yoh-TEHR?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cleaner?",
+    "t": "...נקי יותר?",
+    "pron": "naki yoter - nah-KEE yoh-TEHR",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cheaper?",
+    "t": "...זול יותר?",
+    "pron": "zol yoter - zohl yoh-TEHR",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "טוב, אני אקח אותו (...tov ani e-ka-kh o-to)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I will stay for _____ night(s).",
+    "t": "בכוונתי להישאר _____ לילות bekha-va-na-ti(formal) ani rotzeh\\rotzah lehishaer ______ leylot",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you suggest another hotel?",
+    "t": "תוכל/י להציע מלון אחר? (...)tukhal(male) tukhli(female) le-ha-tz-ia ma-lon ak-her",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Is there a safe?",
+    "t": "האם יש לכם כספת?",
+    "pron": "ha-IM yesh le-khem cuh-SEH-phet?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Is breakfast/supper included?",
+    "t": "האם ארוחת בוקר/ערב כלולה במחיר? (...)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "What time is breakfast/supper?",
+    "t": "באיזה שעה ארוחת הבוקר/צהריים? (...)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Please clean my room.",
+    "t": "אנא נקו את החדר שלי (...)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you wake me at _____?",
+    "t": "האם אפשר להעיר אותי בשעה _____ בבקשה? (...)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I want to check out.",
+    "t": "אני מעוניין\\ת לבצע צֶ'ק אָאוּט. (...) אני רוצה לעשות צ'ק אאוט(informal)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Are American/Australian/Canadian dollars accepted here?",
+    "t": "האם אוכל לשלם בדולרים אמריקנים / אוסטרלים / קנדים? (...)",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Are British pounds accepted?",
+    "t": "האם אוכל לשלם בלירות שטרלינג? (...)",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Are credit cards accepted?",
+    "t": "האם אתם מקבלים כרטיסי אשראי? (...)",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change money for me?",
+    "t": "האם אתם מבצעים החלפות מטבע? (...)",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get money changed?",
+    "t": "היכן אוכל לבצע החלפות מטבע? (...)",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "What is the exchange rate?",
+    "t": "מהו שער החליפין? (...)",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where is an automatic teller machine (ATM)?",
+    "t": "היכן אוכל למצוא כספומט? (...)",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "A table for one person/two people, please.",
+    "t": "בבקשה, שולחן לאחד /לשניים (b-vakasha shulhan l'ehad/ lishnayim b'vakaSHA, shulKHAN l'ekhAD/ lishnAIYM)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look at the menu, please?",
+    "t": "אפשר תפריט בבקשה (Efshar tafrit, b'vakasha?)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I'm a vegetarian.",
+    "t": "אני צמחוני /אני צמחונית (Ani tsimhoni (masc)/ Ani tsimhonit (fem))",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat beef.",
+    "t": "אני לא אוכל/ אני לא אוכלת בקר (Ani lo okhel bakar (masc)/ Ani lo okhelet bakar(fem))",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I only eat kosher food.",
+    "t": "אני אוכל /אוכלת רק אוכל כשר (Ani okhel (masc)/okhelet (fem) raq okhel kasher)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can you make it \"lite\", please?",
+    "t": "אפשר עם פחות שמן בבקשה (Efshar `im pahot shemen bevakashah)",
+    "pron": null,
+    "note": "less oil/butter/lard",
+    "section": "Eating"
+   },
+   {
+    "en": "breakfast",
+    "t": "ארוחת בוקר (Aruhat boqer)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "lunch",
+    "t": "ארוחת צהריים (Aruhat tsohorayim)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "supper",
+    "t": "ארוחת ערב (Aruhat `erev)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want _____.",
+    "t": "אני רוצה _____. (Ani rotseh (masc); Ani rotsah (fem))",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I would like to eat _____.",
+    "t": "אני רוצה לאכול _____. (Ani rotseh/ rotsah le'ekhol)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "chicken",
+    "t": "עוף (`Off)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beef",
+    "t": "בקר (Baqar)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "fish",
+    "t": "דג (Dag)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "cheese",
+    "t": "גבינה (Gvinah)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "eggs",
+    "t": "ביצה (Beitsah)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salad",
+    "t": "סלט (Salat)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) vegetables",
+    "t": "ירקות (Y-raqot)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) fruit",
+    "t": "פירות (Peirot)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "bread",
+    "t": "לחם (Lehem)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "toast",
+    "t": "טוסט (Tost)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "noodles",
+    "t": "נודלז (Nudelz)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "pasta",
+    "t": "פסטה (Pastah)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "rice",
+    "t": "אורז (Orez)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "chickpeas",
+    "t": "חומוס (humus) / hummus: חומוס (humus)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a glass of _____?",
+    "t": "אפשר כוס (Efshar qos)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a cup of _____?",
+    "t": "אפשר כוס (Efshar qos)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a bottle of _____?",
+    "t": "אפשר בקבוק (Efshar baqbuq)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "...coffee",
+    "t": "...קפה (Kafeh)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "...tea",
+    "t": "תה (Teh)",
+    "pron": null,
+    "note": "drink",
+    "section": "Eating"
+   },
+   {
+    "en": "...juice",
+    "t": "...מיץ (Mits)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "...(bubbly) water",
+    "t": "...סודה (Sodah)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "...water",
+    "t": "...מים (Mayim)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "...beer",
+    "t": "...בירה (Birah)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "...red/white wine",
+    "t": "...יין אדום. יין לבן (Yain adom / Yain lavan)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have some _____?",
+    "t": "אפשר (Efshar)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salt",
+    "t": "מלח (Melah)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "black pepper",
+    "t": "פלפל שחור (Pilpel shahor)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Excuse me, waiter?",
+    "t": "סליחה (Slihah)",
+    "pron": null,
+    "note": "getting attention of server",
+    "section": "Eating"
+   },
+   {
+    "en": "I'm finished.",
+    "t": "סיימתי (S ia m ti)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "It was delicious.",
+    "t": "היה מצוין (Hayah metsuyan)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Please clear the plates.",
+    "t": "אפשר לפנות (Efshar lefanot)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "The check, please.",
+    "t": "אפשר חשבון, בבקשה (Efshar heshbon, b-vakasha)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Where is the bathroom?",
+    "t": "איפה השירותים? (Eifo Hasherutim?)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Do you serve alcohol?",
+    "t": "האם אתם מגישים אלכוהול?",
+    "pron": "Ha'im atem megishim alkohol? - huh-EEM uh-TEM me-gee-SHEEM al-koh-HOLE",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A beer/two beers, please.",
+    "t": "בירה / שתי בירות, בבקשה?",
+    "pron": "Bira / shtei birot, bevakasha? - BEE-ruh / SHTAY BEE-rote beh-vah-kuh-SHAH",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A glass of red/white wine, please.",
+    "t": "כוס יין אדומה / לבנה, בבקשה?",
+    "pron": "Kos yayin aduma / levana, bevakasha? - KOHS YIGHN ah-doo-MAH / be-vah-NAH beh-vah-kah-SHAH",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A pint, please.",
+    "t": "כוס בירה גדולה, בבקשה.",
+    "pron": "Kos bira gdola, bevakasha? - KOHS BEE-ruh gdoh-LAH be-vah-kah-SHAH",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A bottle, please.",
+    "t": "בקבוק, בבקשה.",
+    "pron": "Bakbuk, bevakasha? - bak-BOOKE be-vah-kah-SHAH",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "I'd like a_______?",
+    "t": "אני מעוניין/ת ב-_____.",
+    "pron": "Ani me'unyan/me'unyenet be-_____. - ah-NEE me-oon-YAHN/me-oon-YEN-net be-____",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "beer",
+    "t": "בירה",
+    "pron": "bira - BEE-ruh",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "wine",
+    "t": "יין",
+    "pron": "yayin - YIGHN",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "gin",
+    "t": "ג'ין",
+    "pron": "jin - JIN",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "whiskey",
+    "t": "ויסקי",
+    "pron": "viski - VEES-kee",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "vodka",
+    "t": "וודקה",
+    "pron": "vodka - VOD-kah",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "rum",
+    "t": "רום",
+    "pron": "rum - ROOM",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "water",
+    "t": "מים",
+    "pron": "mayim - MIME",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "club soda",
+    "t": "סודה",
+    "pron": "soda - SOH-dah",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "tonic water",
+    "t": "מי טוניק",
+    "pron": "mey tonik - MAY TOH-neek",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "orange juice",
+    "t": "מיץ תפוזים",
+    "pron": "mitz tapuzim - MEETZ tah-poo-ZEEM",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Coke",
+    "t": "קוקה קולה",
+    "pron": "koka kola - KOH-kuh KOH-luh",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "One more, please.",
+    "t": "עוד אחד בבקשה.",
+    "pron": "Od echad bevakasha - ODE aye-KHAHD be-vah-kah-SHAH",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "When is closing time?",
+    "t": "מתי אתם סוגרים?",
+    "pron": "Matay atem sogrim? - mah-TYE ah-TEM soh-GREEM",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "How much is this?",
+    "t": "כמה זה עולה?",
+    "pron": "Kamah zeh oleh? - KAH-mah zeh oh-LEH?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "That's too expensive",
+    "t": "זה יקר מדי",
+    "pron": "Zeh yakar midai. - zeh yah-KAHR mee-DIGH.",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Would you take _____?",
+    "t": "האם אתה לוקח _____? (...)האם את לוקחת",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "expensive",
+    "t": "יקר",
+    "pron": "yakar - yah-KAHR",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "cheap",
+    "t": "זול",
+    "pron": "zol -ZOHL",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I can't afford it.",
+    "t": "אני לא יכול/ה להרשות את זה",
+    "pron": "Ani lo yachol/a leharshot et zeh. - ah-NEE loh ya-KHOHL/ya-choh-LAH le-har-SHOHT et zeh.",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I am looking for something cheaper.",
+    "t": "אני מחפש/ת משהו זול יותר",
+    "pron": "Ani mechapes/et mashehu zol yoter. - ah-NEE mehkha-PEHS/et MAH-shu zohl yoh-TEHR.",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I don't want it.",
+    "t": "אני לא מעוניין/ת בזה",
+    "pron": "Ani lo me'unyan/me'unyenet ba-zeh. - an-NEE loh me-oon-YAHN/mee-oon-YEN-net buh-ZEH.",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "You're cheating me.",
+    "t": "אתה מרמה אותי (Ata merame oti - a-TAH meh-ra-MEH oh-TEE to a man) את מרמה אותי (At merama oti - aaht meh-ra-MAH oh-TEE to a woman)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I'm not interested.",
+    "t": "אני לא מעוניין/ת",
+    "pron": "Ani lo me'unyan/me'unyenet. - an-NEE loh me-oon-YAHN/mee-oon-YEN-net.",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "בסדר, אני אקח את זה",
+    "pron": "Beseder. Ani ekach et zeh. - beh-SEH-der. ah-NEE ay-KAKH et zeh.",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Can I have a bag?",
+    "t": "אפשר בבקשה לקבל שקית?",
+    "pron": "Efshar b'vakasha lekabel sakit? - eff-SHAHR buh-VAH-kah-SHAH leh-kuh-BELL suh-KEET?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I need...",
+    "t": "-אני זקוק/ה ל...",
+    "pron": "Ani zakuk le-... - ah-NEE zuh-KOOK le...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...toothpaste.",
+    "t": "...משחת שיניים",
+    "pron": "mishchat shinayim - meesh-KHAHT shee-NIGHM",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...toothbrush.",
+    "t": "...מברשת שיניים",
+    "pron": "mivreshet shinayim - meev-RESH-ett shee-NIGHM",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...tampons.",
+    "t": "...טמפונים",
+    "pron": "tamponim - tam-POHN-eem",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...soap.",
+    "t": "...סבון",
+    "pron": "sabon - suh-BOHN",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...shampoo.",
+    "t": "...שמפו",
+    "pron": "shampu - sham-POO",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...pain reliever.",
+    "t": "...משכך כאבים",
+    "pron": "meshakech ke'evim - meh-shuh-KEKH keh-ev-EEM",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...cold medicine.",
+    "t": "...תרופה להצטננות",
+    "pron": "trufa le-hitstonenut - troo-FAH leh-heets-toh-nen-NOOT",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...stomach medicine.",
+    "t": "...תרופה לכאב בטן",
+    "pron": "trufa le-ke'ev beten - troo-FAH leh-KEH-ev BET-tin",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a razor.",
+    "t": "...תער",
+    "pron": "ta'ar - TAH-ahr",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an umbrella.",
+    "t": "...מטרייה",
+    "pron": "mitriya - mee-tree-YAH",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...sunblock lotion.",
+    "t": "...קרם הגנה",
+    "pron": "krem hagana - krem hah-guh-NAH",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a postcard.",
+    "t": "...גלויה",
+    "pron": "gluya - gloo-YAH",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...postage stamps.",
+    "t": "...בולים",
+    "pron": "bulim - BOO-leem",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...batteries.",
+    "t": "...בטריות",
+    "pron": "bateriyot - buh-TEHR-ee-yoht",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...writing paper.",
+    "t": "...נייר מכתבים",
+    "pron": "niyar michtavim - nee-YAHR meekh-tuh-VEEM",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a pen.",
+    "t": "...עט",
+    "pron": "et",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a pencil.",
+    "t": "...עיפרון",
+    "pron": "iparon - eepah-ROHN",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I want to rent a car.",
+    "t": "אני רוצה לשכור רכב. (...)",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Can I get insurance?",
+    "t": "האם אני יכול/ה לקבל ביטוח? (...)",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "stop",
+    "t": "עצור (...)",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "one way",
+    "t": "נתיב חד סטרי (...)",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "yield",
+    "t": "תן זכות קדימה (...)",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "no entry",
+    "t": "אין כניסה (...)",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "no parking",
+    "t": "אין חנייה (...)",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "speed limit",
+    "t": "מגבלת מהירות (...)",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "gas station",
+    "t": "תחנת דלק (...)",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "petrol",
+    "t": "בנזין (...)",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "diesel",
+    "t": "דיזל (...)",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "I haven't done anything wrong",
+    "t": "לא עשיתי שום דבר רע (Lo asiti shum davar ra)",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "It was a misunderstanding",
+    "t": "זאת הייתה אי הבנה (Zot hayta i-havanah)",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Where are you taking me?",
+    "t": "לאן אתה לוקח אותי? (L’an atah loke’ah oti?)lean at kokakhat oti",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Am I under arrest?",
+    "t": "האם אני עצור? (Ha’im ani atzur?)",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I am an American/Australian/British/Canadian citizen",
+    "t": "אני אזרח אמריקאי / אוסטרלי / בריטי / קנדי (Ani ezrah America’i / Australa’i / Briti / Canadi )",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to the American/Australian/British/Canadian embassy/consulate",
+    "t": "אני רוצה לדבר עם השגרירות / הקונסוליה האמריקנית / אוסטרליה / בריטניה / קנדה (Ani rotzeh/ rotzah l’daber im ha-shagrirah / ha-consoliyah shel America / Australia / Britania / Canada)",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to a lawyer",
+    "t": "אני רוצה לדבר עם עורך דין (Ani rotzeh/ rotzah l’daber im oreh din)",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Can I just pay a fine now?",
+    "t": "אוכל לשלם את הקנס עכשיו? (Oohal l’shalem et ha-k’nas ahshav?)",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

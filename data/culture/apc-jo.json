@@ -1,0 +1,2176 @@
+{
+ "id": "apc-jo",
+ "name": "Jordanian Arabic",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "apc",
+ "countries": [
+  {
+   "name": "Lebanon",
+   "iso2": "LB",
+   "share": 100,
+   "cldrStatus": null,
+   "url": "https://en.wikivoyage.org/wiki/Lebanon",
+   "rev": 5440499,
+   "respect": [
+    "Lebanon is a country of many different religious sects, so it is wise to respect the religious differences of the Lebanese population. It is recommended to wear modest clothing when visiting religious sites (churches, mosques, etc.) and when visiting rural towns and villages. Sectarian attitudes, although widespread during the war, have largely decreased, especially in the wake of the recent financial crisis, which has seen large sectors of Lebanese society come together in unity. However it has not fully disappeared in areas such as the South.",
+    "Even in Beirut, some areas (notably the Shi’a-majority southern suburbs) are more conservative than others, thus visitors should bear that in mind when exploring the city. Overall, however, clothing considered 'western' is largely acceptable, with a large number of Lebanese women not wearing hijab in stark contrast to neighbouring Syria, and with a huge cosmetics, plastic surgery, and beauty industry. But to hedge your bets, keep your dress generally modest. Bear in mind, however, that as open and western as Beirut is, this is not Europe; \"topless\" at any beach, whether private or public, is not recommended at all.",
+    "In Tripoli, especially in the old city, it is recommended that women dress conservatively. The same applies on most traditional \"souks\" in the country. In general, Lebanese are accustomed to different lifestyles and some do not take offense easily, especially with matters related to dress. The Lebanese are people accustomed to diversity and are therefore quicker to accept different lifestyles, though not all Lebanese are so open-minded.",
+    "The Lebanese are indirect communicators. They are tempered by the need to save face and they will avoid saying anything that could be construed as critical, judgmental, or offensive. This said, the Lebanese value transparency and openness and they take words at face value.",
+    "The Lebanese value sincerity and openness. Expect a Lebanese person to do exactly what they say they will do. To them, their word is their bond. Don't say something if you don't mean it. Don't say \"next time\" if there isn't going to be a \"next time\".",
+    "The Lebanese respect their elders. You are expected to act politely around someone older than you, and it would be seen as rude if you attempt to challenge someone older than you.",
+    "Never beckon a Lebanese person directly, even if they have done something wrong in your opinion. The Lebanese are quite sensitive to being beckoned directly, and it is considered very rude manners.",
+    "If a Lebanese person asks you for a favour, try to follow through with it. It's completely normal for the Lebanese to try to help each other out as much as possible. Being reluctant to accept favours is considered extremely rude.",
+    "Lebanon has been facing a large-scale, multi-dimensional economic crisis since 2019, resulting in the majority of citizens losing their life savings due to banks' refusal to allow withdrawals. Furthermore, a failed \"Revolution\" (Thawra) in October 2019 has caused the country to unite against the government.",
+    "Discussing politics is not a social faux pas; in fact, the Lebanese may delight you with conversations about how hapless their government is."
+   ],
+   "talk": [
+    "The official and national language of Lebanon is Arabic. The local vernacular is Lebanese Arabic, which is closely related to the Arabic spoken in Syria, Jordan, among Israeli Arabs, and in Palestine.",
+    "Know that Modern Standard Arabic is rarely spoken in everyday conversations, and among younger Lebanese it may not be even understood. However, most Lebanese people have knowledge in MSA, so if you wish to improve your Arabic skills, you shouldn't have any problems. You're not expected to know the local dialect, which makes use of code-switching between Arabic, French and English and uses the Latin alphabet, but if you make an attempt to learn a few words of the local vernacular, you will impress the locals!",
+    "French is widely spoken, a reminder of the country's colonial heritage. Note that older Lebanese people know more of French than English, and it is often used in schooling and popular culture in Lebanon. A Francophone shouldn’t have trouble using French in Lebanon.",
+    "English is widely spoken by the younger generation, especially in major cities such as Beirut where it is also a major foreign language.",
+    "Street and place signs are in both Arabic (first) and French (second)."
+   ]
+  },
+  {
+   "name": "Palestine",
+   "iso2": "PS",
+   "share": 87,
+   "cldrStatus": null,
+   "url": "https://en.wikivoyage.org/wiki/Palestinian_territories",
+   "rev": 5347700,
+   "respect": [
+    "Because of the association of Jewish symbols with the Israeli occupation (Israeli military equipment often prominently features a menorah or the Star of David), wearing or displaying such symbols, which the Palestinians see as hostile, is not going to win you any friends. Women should dress conservatively and men should also avoid shorts.",
+    "That said, most Palestinians are religiously tolerant, and the Christian minority for the most part lives peacefully with their Muslim neighbours. It is common for Christians to have Muslim friends and vice versa. Like other Middle Eastern people, Palestinians have a tradition of hospitality, and will do their best to make you feel welcome as a visitor."
+   ],
+   "talk": [
+    "The main language of communication is the Palestinian variety of Arabic. Many people will also be familiar with standard Arabic and/or the Egyptian variety of Arabic as both are widely used in media throughout the Middle East."
+   ]
+  },
+  {
+   "name": "Syria",
+   "iso2": "SY",
+   "share": 85,
+   "cldrStatus": null,
+   "url": "https://en.wikivoyage.org/wiki/Syria",
+   "rev": 5438920,
+   "respect": [
+    "Syria is a majority Muslim country with long-established Christian, Jewish and Yazidi minorities. However, the Jewish community is down to only a handful of individuals in Damascus, with the vast majority having immigrated to Israel. Historically, religious groups lived in harmony, and religion was primarily considered personal. It was inappropriate to ask someone about their faith unless you knew them well. However, this has changed since the start of the Syrian Civil War.",
+    "Syrians are indirect communicators. They are tempered by the need to save face and they will avoid saying anything that could be construed as critical, judgmental, or offensive.",
+    "Syrians often ask people personal questions. Some of the questions they may ask may be too personal in other parts of the world. Try not to be fazed or bothered by this because Syrians aren't trying to interrogate or corner you; this is how people get to know each other.",
+    "Syrians tend to be affectionate to children. In Syria, it's perfectly normal for both men and women to interact with a stranger's child.",
+    "Syrians tend to speak loudly in groups. They also use aggressive body language and raise their voices in conversations; to most visitors, this implies that Syrians are an argumentative bunch, but Syrians tend to use emotions to convey interest in a conversation. What may seem like a shouting match in public may actually be a simple, friendly discussion!",
+    "Never beckon a Syrian person directly, even if they have done something wrong in your opinion. Syrians are quite sensitive to being beckoned directly, and it is considered very rude manners.",
+    "Don't comment people's English skills. Many Syrians can speak English, usually as a second language. Making condescending statements such as \"You speak very good English\" is extremely rude.",
+    "Do not swear or use obscenities in the presence of women.",
+    "Do not tell dirty jokes. As is the case throughout the Arab world, such humor is not appreciated in Syria.",
+    "It's common for Syrians to turn up to a place unannounced. When this happens, stop what you are doing and attend to your guests.",
+    "Never show the soles of your feet to others. This is considered very disrespectful, unless you are in the company of friends.",
+    "Don't spit in public or in the direction of others, even when obviously done without malice. It is extremely rude.",
+    "In some areas, male and female visitors can wear whatever attire they would normally wear in their home countries. Contrary to what some Westerners may believe, it is possible for women to wear T-shirts and it is not necessary to wear long-sleeved tops unless visiting a religious site. Head covers are recommended when visiting Muslim religious sites. Dress as you would normally dress in the West to visit Christian religious sites, avoid wearing shorts at churches. Many local women dress in Western attire, especially in Christian neighbourhoods. Shorts are common for both men and women. Be mindful of your environment, in some areas it is wise to dress in more modest clothing.",
+    "Women who wish to attract less attention should wear shirts that reach the elbow, and have no revealing cleavage. T-shirts and jeans are acceptable attire in Damascus.",
+    "If you are of European ancestry, most Syrians assume that you are a practising Christian. Most Syrians will also be puzzled by a suggestion that you are an atheist, due to the strong influence religion has in Syrian social and cultural life. The coastal areas are much more progressive when dealing with religion and the same applies to areas of Damascus most frequented by Western tourists such as Bab Tuma, the Christian Quarter. The further you travel east, the more conservative people are. In order to avoid any protracted philosophical discussions, it is best to avoid identifying as an atheist or non practising Christian.",
+    "Avoid talking about Israel. Israel's occupation of the Golan Heights is considered illegal by the vast majority of Syrians, and many Syrians express negative sentiments toward Israel because of its occupation of Arab territories and ongoing deadly attacks on Palestinians and other Arabs and Muslims. Unless you have a heart for prolonged discussions, avoid debates on Israel.",
+    "Be cautious when talking about politics or the civil war. A political comment heard by the wrong person can land you in hot water – the armed factions may have strong views on the issues. Millions of Syrians have fled their country, and some have lost their loved ones in the war. Offer sympathy when the opportunity arises; Syrians will appreciate the gesture."
+   ],
+   "talk": [
+    "Arabic is the official language. It is always a good idea to know some words (\"hello,\" \"thank you,\" etc.). A surprising number of people speak at least (very) rudimentary English. Learning basic numbers in Arabic to negotiate taxi fares would be worth your while.",
+    "Personnel working with foreign tourists (like tourist hotels, restaurants, tour guides, etc.) generally communicate reasonably well in English.",
+    "Educated senior citizens usually speak French, a legacy of French colonial rule in Syria.",
+    "Syria is also a multi-ethnic country, so in some areas, you might hear other languages such as Kurdish, Armenian and Aramaic.",
+    "Due to the general lack of ability by the public to communicate in English beyond basic phrases, Syria is a great place to force yourself to learn Arabic through immersion, should you wish to improve your Arabic skill."
+   ]
+  },
+  {
+   "name": "Jordan",
+   "iso2": "JO",
+   "share": 66,
+   "cldrStatus": null,
+   "url": "https://en.wikivoyage.org/wiki/Jordan",
+   "rev": 5435230,
+   "respect": [
+    "Jordan is a majority-Muslim country with a large Christian minority. It is one of the most liberal nations in the region and very hospitable to tourists, and locals will be happy to help you if asked.",
+    "Women may wear regular clothing without harassment in any part of Jordan. Western fashions are popular among young Jordanian women. However, modest clothing should be worn in religious and old historical sites.",
+    "Jordanians understand that visitors are usually not aware of Jordanian culture and customs, and will be tolerant of most cultural blunders. However, some blunders will be met with universal disapproval.",
+    "The Jordanian royal family is highly popular and enjoys strong support. They are protected by lese-majesté laws; therefore, it is illegal to publicly criticise, shame, or insult them. This being said, the monarchy has a rather forgiving approach to those convicted of lese-majesté.",
+    "Avoid discussing Israel. Like their counterparts in the Arab world, many Jordanians express feelings of hatred, anger, and bitterness towards Israel. Jordan has a large Palestinian population, many of whom are refugees.",
+    "Although Islam is the dominant religion, Jordan is, to a large and significant extent, tolerant of other faiths. You won't offend a Jordanian by discussing religion; it's a popular conversational topic. You should, however, bear the following in mind during your stay:",
+    "During Ramadan, you should avoid smoking, drinking, eating, or chewing in public.",
+    "Try not to discuss religion from an agnostic or atheistic point of view; even highly educated Jordanians may be puzzled by the suggestion that you might not believe in God.",
+    "Religious conversion is highly controversial in Jordan. Jordanian Muslims who have converted to other faiths are ostracised by society.",
+    "The use of illicit substances is a very taboo topic in Jordan. Cannabis, in all forms, is illegal. Your guide may tolerate you talking about it, but it will definitely make them uncomfortable.",
+    "Alcohol is tolerated, but only in a relatively small number of bars/restaurants. If you order beer, it will be non-alcoholic beer unless you're at a specific restaurant that serves alcohol. Don't talk about getting intoxicated in public.",
+    "Cigarettes are everywhere in Jordan. It's a place where there are still \"smoking\" and \"non-smoking\" areas in restaurants.",
+    "Shisha (flavored tobacco) is extremely common and a common pastime in Jordan. Visiting a shisha lounge with friends can be a fun experience.",
+    "Taking a photo of a landmark or vista is generally okay, even if (relatively) far away people are in it, but do not photograph people without asking their permission. Photographing women in particular can result in harassment by police. Do not photograph police under any circumstances.",
+    "Ramadan is the 9th and holiest month in the Islamic calendar and lasts 29–30 days. Muslims fast every day for its duration and most restaurants will be closed until the fast breaks at dusk. Nothing (including water and cigarettes) is supposed to pass through the lips from dawn to sunset. Non-Muslims are exempt from this, but should still refrain from eating or drinking in public as this is considered very impolite. Working hours are decreased as well in the corporate world. Exact dates of Ramadan depend on local astronomical observations and may vary somewhat from country to country. Ramadan concludes with the festival of Eid al-Fitr, which may last several days, usually three in most countries.",
+    "18 February – 19 March 2026 (1447 AH)",
+    "8 February – 8 March 2027 (1448 AH)",
+    "28 January – 25 February 2028 (1449 AH)",
+    "16 January – 12 February 2029 (1450 AH)",
+    "If you're planning to travel to Jordan during Ramadan, consider reading Travelling during Ramadan.",
+    "During Ramadan, and particularly on the Eid al-Fitr holiday, schedules will change. Many restaurants, particularly those outside Amman, are closed during the daylight hours of Ramadan, only opening at sunset. This does not affect major restaurants near tourist destinations, however. Also, during Eid al-Fitr it is impossible to get a servees (minibus) in the late afternoon or evening in many parts of the country. Plan in advance if you are taking a servees to an outlying area; you may need to get a taxi back. However, JETT and Trust International Transport usually add more buses to their schedules during this time period, especially those going from Amman to Aqaba.",
+    "Some holidays are based on the Gregorian calendar:",
+    "Religious holidays are based on the Islamic calendar, which has 11 days fewer than the Gregorian one. Therefore, they fall on different Gregorian dates every year. The important holidays are:",
+    "Jordanians have a notable issue with standing in queues for service. Often those near the rear of a queue will try to sidle forwards and pass those in front of them. Rather than objecting to this tactic, the people being passed will often employ this same trick themselves on those in front of them. The end result is often a raucous crowd jostling for service at the kiosk in question.",
+    "No one, including the person manning the kiosk, is happy when this situation develops, and often tensions in the jostling crowd seem high enough that violent disagreements feel moments away. However, there is no violence and the sense is that Jordanians recognise common distinct limits as to what was reasonable jostling.",
+    "Nonetheless, due to this common Jordanian phenomenon, several strategies are suggested:",
+    "Arrive early, allow for time, and be patient. Since a degenerate queue is rarely an efficient, allow in your travel plans for the fact that it will invariably take longer than expected to deal with any service booth arrangements, whether that means customs, buying tickets, waiting to get on a bus, etc.",
+    "Don't get upset about the queue or get caught up in the emotions of the crowd. You will keep moving forward, even if a few people sneak in front of you. No one in the crowd is entirely unreasonable, and you will not keep getting pushed back indefinitely. Often, at most, you will end up being served at the kiosk three or four turns later than expected. Just try to relax and take it in stride.",
+    "Avoid the queue entirely when possible. Often, kiosks handle groups in bursts, such as a customs kiosk that deals with a busload of people at a time. In these cases, if you do not start already at the front of the line, find a comfortable spot away from the crowd, and wait for the rest of the group to make their fractious way through before you. Then, make your way up to the kiosk once it's clear. The advantage of being last is that often the kiosk attendant will appreciate your patience and be happy to deal with you now that they do not have a clamoring crowd jostling for their attention."
+   ],
+   "talk": [
+    "The national language of Jordan is Arabic.",
+    "The local vernacular is Jordanian Arabic. If you don't know the local dialect, don't worry; Modern Standard Arabic is learned by everyone.",
+    "English is widely spoken throughout the country. Almost all university-level classes are held in English, and it is the de facto language of banking and commerce. If you don't know any Arabic, don't worry, as you can get around easily communicating in only English.",
+    "French and German are the two most popular foreign languages. This said, do not expect to find speakers of the two languages outside Amman.",
+    "You might encounter speakers of Caucasian languages as Jordan is home to a large number of immigrants from the Caucasus."
+   ]
+  },
+  {
+   "name": "Israel",
+   "iso2": "IL",
+   "share": 17,
+   "cldrStatus": null,
+   "url": "https://en.wikivoyage.org/wiki/Israel",
+   "rev": 5444594,
+   "respect": [
+    "The country as a whole has a Western-oriented outlook on life. Strangers will be more than happy to assist you, help you with anything you need, inquire about you and your background, and give you advice on anything. If you manage to make some friends here, they will do their best to take care of you here.",
+    "There's no way to sugarcoat it, so let's cut to the chase: yes, Israelis in general are direct communicators. This style of communication (known as 'dugriut') is a feature of the Israeli cultural ethos and can be construed as rude, abrupt, or confrontational in many parts of the world. Try not to be offended or annoyed by the way Israelis speak to you; in most cases, Israelis rarely intend to offend you in any way, shape, or form. Directness and honesty are often valued over projections of niceness.",
+    "Because it's a society that thrives on transparent communication, it's not uncommon for subordinates to disagree with their superiors. It's perfectly normal, and is expected. Loud and heated debates and arguments are socially acceptable and should not be taken as a sign of hostility. Israelis are typically careful not to be perceived as a fraier, often translated as \"sucker\", meaning someone who pays too much, stands in line quietly as others jostle past, and is generally taken advantage of instead of standing up for himself.",
+    "In religious settings, appropriate attitudes and prohibitions should be in order. Entry to most religious sites will be refused to those who aren't dressed appropriately (e.g. wearing shorts, short skirts, tank tops, and so on). When visiting a synagogue or the prayers section of the Western Wall, men should cover their heads. If you don't have a head covering, a kiosk by the door of the site you are visiting may provide you with one. Mosques will also require you to take off your shoes before entry. Outside locations significant to religion, dress is very casual and free. Israeli women dress to impress. Similar to other Mediterranean countries, business wear is not accepted, and locals in most business sectors, including finance, do not wear business wear but business casual.",
+    "On Holocaust Remembrance Day, when the commemoration air raid siren sounds, you will notice that people will stop whatever they are doing and stand silently for 2 minutes. Drivers will also stop their vehicles and get out with the passengers to stand and observe the 2 minutes of silence. Be sure to follow suit.",
+    "Most Israelis will be happy to talk to foreigners about the conflict, especially because of the feeling that your home country does not present the conflict properly and does not understand its complexity. However, try to listen and not argue. Israelis live the conflict, and expressing disagreement with their words may lead to angry reactions. In general, with most Jewish Israelis, expressing sympathy or understanding for the Palestinian struggle will not be accepted, since it has many victims on the Israeli side. Among other things, try to use the term Palestinian Authority rather than the State of Palestine, because most Israelis do not recognize Palestine as a state.",
+    "Many are familiar with the closed, devout Jewish communities with traditional dress that are found in large numbers in Brooklyn and North London. In Israel, they can be seen mainly in Jerusalem, where they make up half of all Jews. These populations are more likely to expect you to behave according to their lifestyle in Israel, and will be less tolerant of foreigners than in English-speaking countries. Especially if you are in their neighborhoods — the entire area north of Jaffa Street in Jerusalem, for example – it is recommended not to enter in shorts or sleeveless shirts (especially for women). During the Jewish Sabbath, it is forbidden to enter their neighborhoods by vehicle at all, and it is recommended not to take pictures there. However, if you are not Jewish, you can be considered a Shabbat goy: that is, they will ask you for help in doing things that Jews are forbidden to do on Shabbat.",
+    "Israeli politics is a sensitive subject, and the government is a major point of contention, mainly between upper-middle-class liberal secularists and generally lower-class Orthodox Jews regarding the nature of the State of Israel and the balance between Jewish law and democratic values. Talking about politics is therefore very emotional among Israelis. In general, older people are more enthusiastic about talking about domestic politics than younger people, who often shy away from it."
+   ],
+   "talk": [
+    "The official language of Israel is Hebrew, a language that was revived in the early 20th century, after having had a status similar to that of Latin among Catholics for over 2,000 years. Because the modern language is relatively new, it has no regional dialects. Hebrew is a relatively difficult language to learn and it is not necessary to learn it to get by.",
+    "Nevertheless, here are some words and phrases worth knowing in Hebrew:",
+    "Shalom - Hello",
+    "Toda - Thank you. or \"Toda Raba\" for Thank you very much.",
+    "\"Ani Lo Medaber (Medaberet for women) Ivrit\" - I don't speak Hebrew.",
+    "Israel has a significant Arab minority, comprising 20% ​​of the population. Some areas have Arab majorities; in the cities of Nazareth and Kafr Kanna, the entire population is Arab. Most Arabs speak a dialect similar to that of Syria, Lebanon, Jordan, and the West Bank, with the exception of the Bedouins in the Negev Desert who speak a dialect similar to the population in the Sinai Peninsula.",
+    "English is the most popular foreign language, and Israelis learn it in school from a young age. Almost everyone you meet on the street will be able to communicate with you in English. The main exception is Hasidic (\"Haredi\") Jews, who rarely learn English. English proficiency varies greatly; most university-educated Israelis can speak fairly good English, while working-class Israelis usually only speak basic English. But in general, almost everywhere in Israel there will be an English speaker nearby, who can help if the service provider does not know English. Most street and road signs (and many others) have English, in addition to Hebrew and Arabic names.",
+    "Mass immigration from the former Soviet Union since the 1990s brought a large number of immigrants who speak Russian, and it is the most widely spoken non-official language in Israel. There are approximately 1 million Russian speakers in Israel."
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Jordanian Arabic phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Jordanian_Arabic_phrasebook",
+  "rev": 5201334,
+  "pronunciation": [
+   "There are some letters of the Arabic alphabet that transliterate into English; others are completely foreign to English speakers, making them difficult to pronounce. The pronunciation guide shown below is case- sensitive; for example, 'th' is a different sound from 'Th' and 'TH'.",
+   "There are only two glides, or diphthongs, in Arabic. The first glides from 'a' to 'i' and gives an 'ay' sound as in the English word for bait; the second glides from 'a' to 'u' and gives the 'aw' sound as in the Arabic word mawt meaning 'death'.",
+   "One syllable of every Arabic word has more stress than the other syllables of that word. Much meaning is communicated in Arabic by the location of the stress. This is much truer than in most Western languages.",
+   "Although some dialects have an 'e' and an 'o', there are only three phonemic vowels that are common to Arabic:",
+   "a: like 'a' in \"apple\"",
+   "i: like 'ee' in \"cheese\"",
+   "u: like 'oo' in \"too\"",
+   "Characters marked by an asterisk (*) are ones that may prove more difficult for English speakers than the others.",
+   "a (ا): like 'aa' in \"back\"",
+   "b (ب): like 'b' in \"bed\"",
+   "t (ت): like 't' in \"top\"",
+   "th (ث): like 'th' in \"think\"",
+   "j (ج): like 'j' in \"jump\"",
+   "H (ح) *: like 'h' in \"ahem\" (this sound is created by tightly constricting the throat muscles as you force air through; commonly referred to as \"heavy h\")",
+   "kh (خ): like 'ch' in Scottish \"loch\" or German \"nach\" (this sound is similar to a gargled exasperation, as if someone were clearing his throat)",
+   "d (د): like 'd' in \"dog\"",
+   "Th (ذ): like 'th' in \"that\"",
+   "r (ر): like 'r' in \"row\", but produced a little further back in the mouth, by flicking the tongue of the roof of the mouth. When doubled, this letter becomes a rolled 'r'.",
+   "z (ز): like 'z' in \"haze\"",
+   "s (س): like 's' in \"sing\"",
+   "sh (ش): like 'sh' in \"sheep\"",
+   "S (ص) *: like 's' in \"saw\" (this sound has more force than an English 's'; commonly referred to as \"heavy s\")",
+   "D (ض) *: like 'd' in \"dot\" (this sound has more force than an English 'd'; commonly referred to as \"heavy d\")",
+   "T (ط) *: like 't' in \"taught\" (this sound has more force than an English 't'; commonly referred to as \"heavy t\")",
+   "TH (ظ) *: like 'th' in \"other\"",
+   "3 (ع) *: a guttural sound produced in the throat, perhaps slightly resembling 'ei' in German \"nein\", or like the 'aa' in \"aargh\" (as an expression of frustration). Many foreigners have trouble with this letter, and you will generally be understood even if you don't manage to master it! (While there are different methods of transliterating this difficult character, most Arabs (and this phrasebook!) use the number 3 in informal transliteration because of its resemblance to the original Arabic letter)",
+   "gh (غ) *: like French 'r' (this sound is a more guttural—or gargled—version of the English 'g')",
+   "f (ف): like 'f' in \"fox\"",
+   "q (ق): like 'g' in \"got\" or as a glottal stop (Jordanian Arabic only occasionally retains the standard Arabic pronunciation of this letter as similar to 'c' in \"cat\" but produced at the very back of the mouth.)",
+   "k (ك): like 'k' in \"kitten\"",
+   "l (ل): like 'l' in \"lamb\"",
+   "m (م): like 'm' in \"mother\"",
+   "n (ن): like 'n' in \"noon\"",
+   "h (ھ): like 'h' in \"help\"",
+   "w (و): like 'w' in \"wow\"",
+   "y (ي): like 'y' in \"yes\"",
+   "' (ء): a glottal stop (like the 't' in \"better\" if said with a cockney accent!)"
+  ],
+  "register": [],
+  "phrases": [
+   {
+    "en": "OPEN",
+    "t": "مفتوح",
+    "pron": "maftuH",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "CLOSED",
+    "t": "مسكر",
+    "pron": "imsakkir",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "ENTRANCE",
+    "t": "مدخل",
+    "pron": "madkhal",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "EXIT",
+    "t": "مخرج",
+    "pron": "makhraj",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "PUSH",
+    "t": "ادفع",
+    "pron": "idfa3",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "PULL",
+    "t": "اسحب",
+    "pron": "isHab",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "TOILET",
+    "t": "حمام",
+    "pron": "Hammaam",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "MEN",
+    "t": "رجال",
+    "pron": "rijaal",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "WOMEN",
+    "t": "نساء",
+    "pron": "nisa",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "FORBIDDEN",
+    "t": "ممنوع",
+    "pron": "mamnuu3",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "مرحبا",
+    "pron": "marHaba",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "كيف حالك",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "شو اسمك؟",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "My name is ______.",
+    "t": "اسمي ______.",
+    "pron": "ismi _____ .",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Nice to meet you.",
+    "t": "تشرفنا\\فرصة صعيدة (Tsharrafna/ FurSa sa3ideh)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you.",
+    "t": "شكرا\\يسلم إيديك",
+    "pron": "shukran/yislimu ideyk",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "You're welcome.",
+    "t": "عفواً",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes.",
+    "t": "نعم\\آه or",
+    "pron": "na3am / aah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No.",
+    "t": "لا",
+    "pron": "lā",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "عفوا 3afwan",
+    "pron": null,
+    "note": "getting attention or begging pardon",
+    "section": "Basics"
+   },
+   {
+    "en": "I'm sorry.",
+    "t": "آسف",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "مع السلامة",
+    "pron": "ma3 salama",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I can't speak Arabic [well].",
+    "t": "ما بحكي عربي (منيح",
+    "pron": "ma baHiki 3arabi [mniH]",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak English?",
+    "t": "بتحكي انجليزي؟",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Is there someone here who speaks English?",
+    "t": "في حدا بيحكي انجليزي هون؟",
+    "pron": "fi Hada biHki ingleezi hun?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Help!",
+    "t": "إلحقوني - Literally means \"follow me\"",
+    "pron": "ilHaquuni!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Look out!",
+    "t": "دير بالك",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning.",
+    "t": "صباح الخير",
+    "pron": "SabaaH el-khair",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good evening.",
+    "t": "مساء الخير",
+    "pron": "masa' el-khair",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night.",
+    "t": "تصبح على خير",
+    "pron": "tuSbaaH 3ala khair",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand.",
+    "t": "انا مش فاهم\\ة",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where is the toilet?",
+    "t": "وين الحمام",
+    "pron": "wayn il-Hammaam?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Leave me alone.",
+    "t": "‏سيبني / ‏اتركني لحالي",
+    "pron": "sibni laHalli/itrikni",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Don't touch me!",
+    "t": "تلمسنيش('talmisnish)",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Police!",
+    "t": "الشرطة",
+    "pron": "al-shurtah",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Stop! Thief!",
+    "t": "وقف يا حرامي",
+    "pron": "waqif ya Haarami",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need your help.",
+    "t": "بحتاج مساعدتك",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my bag.",
+    "t": "ضيعت شنتتي",
+    "pron": "Daaya3et shantiti",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my wallet.",
+    "t": "ضيعت محفظتى",
+    "pron": "Daaya3et maHfazti",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm sick.",
+    "t": "أنا مريض",
+    "pron": "ana mariiD",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need a doctor.",
+    "t": "بدي دكتور",
+    "pron": "biddi doktor",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Can I use your phone?",
+    "t": "بصير أستخدم تلفونك؟",
+    "pron": "bSir asta5dam telefonak?",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "1",
+    "t": "١",
+    "pron": "waaHid",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2",
+    "t": "٢ (tinain or ithnain)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "3",
+    "t": "٣ (talaata or thalaatha)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "4",
+    "t": "٤",
+    "pron": "arba'a",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "5",
+    "t": "٥",
+    "pron": "khamseh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "6",
+    "t": "٦",
+    "pron": "sitta",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "7",
+    "t": "٧",
+    "pron": "saba'a",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "8",
+    "t": "٨ (thamaaniyeh or tamaaniyeh)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "9",
+    "t": "٩",
+    "pron": "tisa'a",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10",
+    "t": "١٠",
+    "pron": "asharah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "11",
+    "t": "١١ (iH'dash or H'dash)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "12",
+    "t": "١٢ (it'nash or t'nash)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "13",
+    "t": "١٣",
+    "pron": "talaatash",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "14",
+    "t": "١٤",
+    "pron": "arba'tash",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "15",
+    "t": "١٥",
+    "pron": "khamistash",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "16",
+    "t": "١٦",
+    "pron": "sittash",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "17",
+    "t": "١٧",
+    "pron": "saba'tash",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "18",
+    "t": "١٨",
+    "pron": "tamaantash",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "19",
+    "t": "١٩",
+    "pron": "tisatash",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "20",
+    "t": "٢٠",
+    "pron": "ashriin",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "21",
+    "t": "٢١ - Literally \"one and twenty\"",
+    "pron": "waHid u' ashriin",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "22",
+    "t": "٢٢ - Literally \"two and twenty\"",
+    "pron": "tinain u' ashriin",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "23",
+    "t": "٢٣ - Literally \"three and twenty\"",
+    "pron": "talaata u' ashriin",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "30",
+    "t": "٣٠",
+    "pron": "talaatiin",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "40",
+    "t": "٤٠",
+    "pron": "arba'iin",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "50",
+    "t": "٥٠",
+    "pron": "khamsiin",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "60",
+    "t": "٦٠",
+    "pron": "sittiin",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "70",
+    "t": "٧٠",
+    "pron": "saba'iin",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "80",
+    "t": "٨٠",
+    "pron": "tamaaniin",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "90",
+    "t": "٩٠",
+    "pron": "tisa'iin",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100",
+    "t": "١٠٠",
+    "pron": "miiyeh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "200",
+    "t": "٢٠٠ - Literally \"two [one] hundreds\"",
+    "pron": "miitayn",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "300",
+    "t": "٣٠٠",
+    "pron": "talaat miiya",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000",
+    "t": "١٬٠٠٠",
+    "pron": "elf",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2,000",
+    "t": "٢٬٠٠٠ - Literally \"two [one] thousands\"",
+    "pron": "elfeyn",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000",
+    "t": "١٬٠٠٠٬٠٠٠",
+    "pron": "milyon",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "number _____",
+    "t": "رقم _____",
+    "pron": "raqam",
+    "note": "train, bus, etc.",
+    "section": "Numbers"
+   },
+   {
+    "en": "half",
+    "t": "نصف",
+    "pron": "nuS",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "less",
+    "t": "اقل",
+    "pron": "aqal",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "more",
+    "t": "اكثر",
+    "pron": "akthar",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "now",
+    "t": "هلا",
+    "pron": "halla",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "later",
+    "t": "بعدين",
+    "pron": "ba3dain",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "before",
+    "t": "قبل",
+    "pron": "qabel",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "morning",
+    "t": "صباح",
+    "pron": "SaabaH",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "afternoon",
+    "t": "بعد الظهر - Literally \"after the noon\"",
+    "pron": "ba3ed id-duhur",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "evening",
+    "t": "مساء",
+    "pron": "masa",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "night",
+    "t": "ليل",
+    "pron": "leyl",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "one o'clock AM",
+    "t": "(issa3a waHdeh [SobiH])",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock AM",
+    "t": "(issa3a tintayn [SobiH])",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "_____ minute",
+    "t": "_____ دقيقة",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ hour",
+    "t": "_____ ساعة",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ day",
+    "t": "_____ يوم",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ week",
+    "t": "_____ اسبوع",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ month",
+    "t": "_____ شهر",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ year",
+    "t": "_____ سنة",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "today",
+    "t": "اليوم",
+    "pron": "il yawm",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "yesterday",
+    "t": "امبارح",
+    "pron": "imbaariH",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "tomorrow",
+    "t": "بكرة",
+    "pron": "bukra",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "this week",
+    "t": "هذا الاسبوع",
+    "pron": "had al-usbu3",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "last week",
+    "t": "الأسبوع الماضي\\ قبل أسبوع (gabel usbu3 or al-usbu3 al-maDi)",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "next week",
+    "t": "الأسبوع الجاي\\ بعد أسبوع (ba3ad uusbuu'a or al-usbu3 al-jayy)",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Sunday",
+    "t": "الأحد",
+    "pron": "[yawm] il-aHad",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Monday",
+    "t": "الاتنين ([yawm] it-tinayn or il-itnayn)",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Tuesday",
+    "t": "الثلاثة",
+    "pron": "[yawm] it-talaata",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Wednesday",
+    "t": "الأربعة",
+    "pron": "[yawm] il-arba3a",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Thursday",
+    "t": "الخميس",
+    "pron": "[yawm] il-khamis",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Friday",
+    "t": "الجمعة",
+    "pron": "[yawm] il-juma3a",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Saturday",
+    "t": "السبت",
+    "pron": "[yawm] is-sabt",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "January",
+    "t": "كانون الثاني",
+    "pron": "kaanuun it-taani",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "February",
+    "t": "شباط",
+    "pron": "shbaaT",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "March",
+    "t": "اذار",
+    "pron": "'aaThaar",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "April",
+    "t": "نيسان",
+    "pron": "niisaan",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "May",
+    "t": "ايار",
+    "pron": "'ayyaar",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "June",
+    "t": "حزيران",
+    "pron": "Huzayraan",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "July",
+    "t": "تموز",
+    "pron": "tammuuz",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "August",
+    "t": "اّب",
+    "pron": "'aab",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "September",
+    "t": "ايلول",
+    "pron": "'ayluul",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "October",
+    "t": "تشرين الأول",
+    "pron": "tishriin il'awwal",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "November",
+    "t": "تشرين الثاني",
+    "pron": "tishriin it-taani",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "December",
+    "t": "كانون الأول",
+    "pron": "kaanuun il'awwal",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "black",
+    "t": "اسود",
+    "pron": "iswad",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "white",
+    "t": "ابيض",
+    "pron": "abyaD",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "gray",
+    "t": "رمادي (ramaadi or sakini)",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "red",
+    "t": "احمر",
+    "pron": "aHmar",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "blue",
+    "t": "ازرق",
+    "pron": "azraq",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "yellow",
+    "t": "اصفر",
+    "pron": "iSfar",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "green",
+    "t": "اخضر",
+    "pron": "akhDar",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "orange",
+    "t": "برتقاني",
+    "pron": "burtu'aani",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "purple",
+    "t": "نهدي",
+    "pron": "nahadi",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "brown",
+    "t": "بني",
+    "pron": "bunni",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "How much is a ticket to _____?",
+    "t": "قديش تزكرة ل...؟",
+    "pron": "qaddesh [tazkara] la____",
+    "note": null,
+    "section": "Bus and train (البص والقطار)"
+   },
+   {
+    "en": "One ticket to _____, please.",
+    "t": "تزكرة ل____, لو سمحت\\ بدي أروح ع____, لو سمحت (tazkara la____, law samaHt or biddi aruH 3a ____, law samaHt (literally: \"I want to go to ____, please\")",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train (البص والقطار)"
+   },
+   {
+    "en": "Where does this train/bus go?",
+    "t": "لوين رايح هاد الباص\\ القطار؟",
+    "pron": "la wayn rayiH had al-baS/al-qiTar?",
+    "note": null,
+    "section": "Bus and train (البص والقطار)"
+   },
+   {
+    "en": "Where is the bus to _____?",
+    "t": "من وين بيطلع الباص ل...؟",
+    "pron": "min wayn biTla3 ilbaS la____?",
+    "note": null,
+    "section": "Bus and train (البص والقطار)"
+   },
+   {
+    "en": "Does this bus stop in _____?",
+    "t": "هاد الباص بوقف ب____؟",
+    "pron": "Had il-baS biwagif bi____?",
+    "note": null,
+    "section": "Bus and train (البص والقطار)"
+   },
+   {
+    "en": "When does the bus for _____ leave?",
+    "t": "إيمتى بيطلع الباص ل____؟",
+    "pron": "iymta biTla3 ilbaS la____?",
+    "note": null,
+    "section": "Bus and train (البص والقطار)"
+   },
+   {
+    "en": "When will this train/bus arrive in _____?",
+    "t": "إيمتى بيوصل الباص\\القطار ب____؟",
+    "pron": "iymta biyiWsal ilbas/al-giTar bi____? ...",
+    "note": null,
+    "section": "Bus and train (البص والقطار)"
+   },
+   {
+    "en": "How do I get to _____?",
+    "t": "_____ كيف أوصل",
+    "pron": "kiif awSal _____?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the train station?",
+    "t": "محطة القطار",
+    "pron": "maHaTaف al-qaTaar",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the bus station?",
+    "t": "موقف الباص",
+    "pron": "maw'if al-baaS",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the airport?",
+    "t": "المطار",
+    "pron": "al-maTaar",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...downtown?",
+    "t": "وسط البلد",
+    "pron": "wasaT il-balad",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...hotel _____?",
+    "t": "فندق",
+    "pron": "funduq il _____",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the American/Canadian/Australian/British consulate?",
+    "t": "السفاره",
+    "pron": "is-safaareh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Where are there a lot of...",
+    "t": "أين يوجد _____ كثير",
+    "pron": "wayn fi _____ ktiir?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...hotels?",
+    "t": "فنادق",
+    "pron": "fanadiq",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...restaurants?",
+    "t": "مطاعم",
+    "pron": "maTaa3am",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...sites to see?",
+    "t": "اماكن تاريخية - Literally \"historical places\"",
+    "pron": "amakin tarikhiyeh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Can you show me on the map?",
+    "t": "فرجيني على الخارطة",
+    "pron": "farjini 3la al-khariTah",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "street",
+    "t": "شارع",
+    "pron": "shar3ah",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn left.",
+    "t": "خذ يسار",
+    "pron": "lif shmal",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn right.",
+    "t": "لف يمين",
+    "pron": "lif yamin",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "left",
+    "t": "يسار (shmaal or yasaar)",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "right",
+    "t": "يمين",
+    "pron": "yaamiin",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "straight ahead",
+    "t": "‏دغري",
+    "pron": "dugri",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "towards the _____",
+    "t": "_____ تجاه",
+    "pron": "tijaah",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "past the _____",
+    "t": "_____ بعد",
+    "pron": "ba3ad _____",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "before the _____",
+    "t": "_____ قبل",
+    "pron": "qabel _____",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Watch for the _____.",
+    "t": "انتبه",
+    "pron": "dir balak",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "intersection",
+    "t": "مفترق طرق",
+    "pron": "taqaaTa'a",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "north",
+    "t": "شمال",
+    "pron": "shamal",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "south",
+    "t": "جنوب",
+    "pron": "junub",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "east",
+    "t": "شرق",
+    "pron": "sharq",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "west",
+    "t": "غرب",
+    "pron": "gharb",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "uphill",
+    "t": "أعلى الجبل - Literally \"on the hill\"; one may also use fuq, which means \"up\" or \"above\"",
+    "pron": "a3la jabal",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "downhill",
+    "t": "تحت - Literally means \"down\"",
+    "pron": "taHt",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Taxi!",
+    "t": "تكسي",
+    "pron": "taksi",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me to _____, please.",
+    "t": "_____ بدّي اروح",
+    "pron": null,
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "How much does it cost to get to _____?",
+    "t": "كم سيكلف – Literally \"What is the cost for...\"",
+    "pron": "aysh huwa thaman fi...",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "How much is a room for one person/two people?",
+    "t": "قديش التكلقة – Literally \"What cost [for one/for two people]\"",
+    "pron": "qaddesh bitkalif [lilwaaHid/lilshakhSayn]",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Does the room come with...",
+    "t": "في بل غرفة",
+    "pron": "fi bil gurfeh...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bedsheets?",
+    "t": "شراشف؟...",
+    "pron": "sharashef",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a bathroom?",
+    "t": "حمام...",
+    "pron": "Hamaam",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a telephone?",
+    "t": "تلفون؟...",
+    "pron": "telefun",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a TV?",
+    "t": "تافزيون؟...",
+    "pron": "televesion",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "May I see the room first?",
+    "t": "‏ممكن اشوف الغرفة",
+    "pron": "mumkin 'ashuuf ilgurfeh?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have anything bigger?",
+    "t": "هل يوجد غرفة أكبر؟",
+    "pron": "fi gurfeh akbar?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cleaner?",
+    "t": "أنظف؟... ('anDaf?)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cheaper?",
+    "t": "أرخص... ('arkhas?)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "‏كويس راح اخذ",
+    "pron": "kwayyis, raH 'akhudha",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you suggest another hotel?",
+    "t": "‏في فندق تاني ؟",
+    "pron": "fi fanadiq taaniyeh [bil manTa'a]",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have a safe?",
+    "t": "‏في عندكم خزانة ؟",
+    "pron": "fi 3andkum khazneh",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Please clean my room.",
+    "t": "‏ممكن تنظف غرفتي",
+    "pron": "mumkin tanaTHif ghurfiti, law samaHt",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I want to check out.",
+    "t": "‏بدي ادفع للحساب",
+    "pron": "biddi 'adf3a al-Haseb",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you accept American/Australian/Canadian dollars?",
+    "t": "هل تقبل دولارات؟",
+    "pron": "btiqbal dulaaraat?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept British pounds?",
+    "t": "هل تقبل باند انكليزي؟",
+    "pron": "btiqbal pound enkliizi?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept credit cards?",
+    "t": "هل تقبل فيسا؟",
+    "pron": "btiqbal visa?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get money changed?",
+    "t": "أين يوجد صرّاف؟",
+    "pron": "wayn fi Sarraaf?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "What is the exchange rate?",
+    "t": "ما هوا سعر الدولار؟",
+    "pron": "qadaysh si3ir al-[dollar]?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where is an automatic teller machine (ATM)?",
+    "t": "أين يوجد جهاز سحب آلي؟",
+    "pron": "wayn fi jihaz saHib aalii?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can I look at the menu, please?",
+    "t": "لائحة الطعام لو سمحت",
+    "pron": "aa'Tini laa'ihah, law samaHt",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I'm a vegetarian.",
+    "t": "انا نباتي",
+    "pron": "ana nabaati",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "breakfast",
+    "t": "فطور",
+    "pron": "faTuur",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "lunch",
+    "t": "غداء",
+    "pron": "ghada'",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "supper",
+    "t": "عشاء",
+    "pron": "asha",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want _____.",
+    "t": "___بدي",
+    "pron": "biddi",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "chicken",
+    "t": "جاج",
+    "pron": "jaaj",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beef",
+    "t": "عجل",
+    "pron": "âjl",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "fish",
+    "t": "سمك",
+    "pron": "samak",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "pork",
+    "t": "خنزير - note pork is not widely available and outside of Christian areas you may not receive a friendly response if you ask for it!",
+    "pron": "khanzir",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "cheese",
+    "t": "جبنة",
+    "pron": "jibneh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "eggs",
+    "t": "بيض",
+    "pron": "bayD",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salad",
+    "t": "سلطة",
+    "pron": "salaTa",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) vegetables",
+    "t": "خضار",
+    "pron": "khuDar [Tazeh]",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) fruit",
+    "t": "فواكه",
+    "pron": "fawakeh [Tazeh]",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Arabic (flat)bread",
+    "t": "خبز",
+    "pron": "xubiz",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "sliced bread",
+    "t": "توست",
+    "pron": "toast",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "toast",
+    "t": "محمّر - Literally \"slightly browned\"",
+    "pron": "mHammar",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "pasta",
+    "t": "معكرونة",
+    "pron": "ma3karunah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "rice",
+    "t": "رزّ",
+    "pron": "rozz",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beans",
+    "t": "فول",
+    "pron": "ful",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a glass of _____?",
+    "t": "_____اعطتني كاسة - Literally \"give me a glass of _____, if you please.\"",
+    "pron": "a3tini kasit _____, law samaHt",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a cup of _____?",
+    "t": "_____ اعطتيني فنجان",
+    "pron": "a3tini finjan _____, law samaHt",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a bottle of _____?",
+    "t": "_____ اعطيني قنينة",
+    "pron": "a3tini ganinit _____, law samaHt",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "coffee",
+    "t": "قهوة",
+    "pron": "gahweh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": "شاي",
+    "pron": "shay",
+    "note": "drink",
+    "section": "Eating"
+   },
+   {
+    "en": "juice",
+    "t": "عصير",
+    "pron": "aSiir",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(bubbly) water",
+    "t": "مياه غازية",
+    "pron": "miyeh gaziyeh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "water",
+    "t": "مياه",
+    "pron": "maiy",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beer",
+    "t": "بيرة",
+    "pron": "biirah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have some _____?",
+    "t": "اعطيني _____ لو سمحت - Literally \"give me _____, if you please.\"",
+    "pron": "a3tini _____, law samaHt",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salt",
+    "t": "ملح",
+    "pron": "milH",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "black pepper",
+    "t": "فلفل أسود",
+    "pron": "filfel 'iswad",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "butter",
+    "t": "زبدة",
+    "pron": "zibdeh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "عفواً ('afwan) or لو سمحت (law samaHt)",
+    "pron": null,
+    "note": "getting attention of server",
+    "section": "Eating"
+   },
+   {
+    "en": "I'm finished.",
+    "t": "شبعت (shabi3it - literally, \"I'm full/satisfied\") or خلصت",
+    "pron": "khallaSt",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "It was delicious.",
+    "t": "زاكي",
+    "pron": "kan ktir zaaki",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "The check, please.",
+    "t": "الفاتورة لو سمحت",
+    "pron": "el-fattura, law samaHt",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Do you have this in my size?",
+    "t": "عندك مقاسي؟",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "How much is this?",
+    "t": "ما ثمن هذا؟",
+    "pron": "qaddaysh ha' hadda?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "That's too expensive.",
+    "t": "هادا غالي كتير",
+    "pron": "hadda gali ktiir",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Would you take _____?",
+    "t": "سأدفع لك _____ فقط - Literally \"I'm going to pay you...\"",
+    "pron": "raaH adfa'alak...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "expensive",
+    "t": "غالي",
+    "pron": "gali",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "cheap",
+    "t": "رخيص",
+    "pron": "raxiis",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I can't afford it.",
+    "t": "ما معي كفاية - Literally \"I don't have enough\"",
+    "pron": "ma ma3i kifaayeh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "You're cheating me.",
+    "t": "انت تغشني",
+    "pron": "inta bitgushni",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I'm not interested.",
+    "t": "ابا مش مهتم",
+    "pron": "ana mish mohtam",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "طيب ابا موافق",
+    "pron": "Tayyib, ana muwaffiq",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Can I have a bag?",
+    "t": "أعطيني كيس لو سمحت",
+    "pron": "a'tiini kiis, law samaHt",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Do you ship (overseas)?",
+    "t": "ممكن بتشحم؟",
+    "pron": "mumkin btishHam?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I need...",
+    "t": "أحتاج",
+    "pron": "a'Htah...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...toothpaste.",
+    "t": "معجون أسنان",
+    "pron": "ma'juun asnaan",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a toothbrush.",
+    "t": "فرشاية أسنان",
+    "pron": "furshayit asnaan",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...tampons.",
+    "t": "كتكس",
+    "pron": "kotex",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...soap.",
+    "t": "صابون",
+    "pron": "Saabuun",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...shampoo.",
+    "t": "شامبو",
+    "pron": "shaambuu",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...pain reliever.",
+    "t": "مسكّن - Literally \"coming down\"",
+    "pron": "musakkin",
+    "note": "e.g., aspirin or ibuprofen",
+    "section": "Shopping"
+   },
+   {
+    "en": "...cold medicine.",
+    "t": "دواء رشح",
+    "pron": "dawa' rasheH",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...stomach medicine.",
+    "t": "دواء للمعدة",
+    "pron": "dawa' lil ma'deh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a razor.",
+    "t": "شفرة حلاقة",
+    "pron": "shafrah xilaaqah",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an umbrella.",
+    "t": "شمسيّة",
+    "pron": "shamsiyyeh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...sunblock lotion.",
+    "t": "دواء للشمس - Literally \"medicine for the sun\"",
+    "pron": "dawa' lil shams",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a postcard.",
+    "t": "كرت",
+    "pron": "kart",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...postage stamps.",
+    "t": "طوابع",
+    "pron": "tawaaba",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...batteries.",
+    "t": "بطاريات",
+    "pron": "baTaariyaat",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...writing paper.",
+    "t": "ورق",
+    "pron": "waraq",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a pen.",
+    "t": "قلم",
+    "pron": "qalam",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language books.",
+    "t": "كتب اللغة الانكلزية",
+    "pron": "kutuub illugah ingliziyah",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language magazines.",
+    "t": "مجلاّت اللغة الانكلزية",
+    "pron": "majellaat illugah ingliziyah",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-language newspaper.",
+    "t": "جريدة اللغة الانكلزية",
+    "pron": "jariideh illugah ingliziyah",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-English dictionary.",
+    "t": "قاموس اللغة الانكلزية",
+    "pron": "qaamus illugah ingliziyah",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I want to rent a car.",
+    "t": "I want to rent a car. بدي أجر سيارة ‏",
+    "pron": "beddi asta'jer seyara",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Can I get insurance?",
+    "t": "Can I get insurance? ‏بقدر اخذ التأمين",
+    "pron": "bagdar akhod ta'meen...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "stop",
+    "t": "stop وقف ‏",
+    "pron": "waggef",
+    "note": "on a street sign",
+    "section": "Driving"
+   },
+   {
+    "en": "one way",
+    "t": "طريق واحد ‏",
+    "pron": "Tarig waHed",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "yield",
+    "t": "yield",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "no parking",
+    "t": "no parking",
+    "pron": "mamnu3' el wuguf...‏ممنوع الوقوف",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "speed limit",
+    "t": "speed limit",
+    "pron": "el sur3a ‏السرعة",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "gas (petrol) station",
+    "t": "gas station",
+    "pron": "kazeyeh...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "petrol",
+    "t": "petrol ‏بترول",
+    "pron": "banzeen‏بنزين",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "diesel",
+    "t": "diesel",
+    "pron": "diezel...‏ديزل",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "I haven't done anything wrong.",
+    "t": "I haven't done anything wrong.",
+    "pron": "Ma imilit ishi ghalat",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "It was a misunderstanding.",
+    "t": "It was a misunderstanding.",
+    "pron": "Saar soo tafaahom",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Where are you taking me?",
+    "t": "Where are you taking me?",
+    "pron": "Wein am takhodni",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Am I under arrest?",
+    "t": "Am I under arrest?",
+    "pron": "...",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I am an American/Australian/British/Canadian citizen.",
+    "t": "I am an American/Australian/British/Canadian citizen.",
+    "pron": "...",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to the American/Australian/British/Canadian embassy/consulate.",
+    "t": "I need to talk to the American/Australian/British/Canadian embassy/consulate.",
+    "pron": "...",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to a lawyer.",
+    "t": "I want to talk to a lawyer.",
+    "pron": "Biddi mohaami",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Can I just pay a fine now?",
+    "t": "Can I just pay a fine now?",
+    "pron": "...",
+    "note": null,
+    "section": "Authority"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

@@ -1,0 +1,2849 @@
+{
+ "id": "ro",
+ "name": "Romanian",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "ro",
+ "countries": [
+  {
+   "name": "Romania",
+   "iso2": "RO",
+   "share": 90,
+   "cldrStatus": "official",
+   "url": "https://en.wikivoyage.org/wiki/Romania",
+   "rev": 5432291,
+   "respect": [
+    "Romanians are quite hospitable. In the countryside and small towns, they welcome foreign tourists and, occasionally, they might even invite you for a lunch. As is common with Romania's Balkan neighbours, Romanians will insist when offering something, as \"no\" sometimes does not mean \"no\", and they just consider it polite for you to refuse and polite for them to insist.",
+    "You should take some normal precautions to study your hosts first. It is common for friends and family to kiss both cheeks upon greeting or parting. Respect towards the elderly is highly appreciated and is a good representation of your character. The phrases used to greet friends and strangers alike is \"Bună ziua\" (Boo-nuh Zee-wah) which means \"Good day\" or \"Good afternoon.\" During morning and evenings, the phrase changes to \"Bună dimineața\" and \"Bună seara\", respectively.",
+    "Handshakes are a basic form of greeting, used very often and with every meeting. It is always expected to shake hands with everybody when entering a room or gathering of people. Although nowadays it is commonly accepted in Romania for men to shake hands with women, some men still prefer to kiss hands instead, out of tradition (mainly the older ones).",
+    "Courtesy is highly expected in Romanian society, especially toward females. It is customary to let women go first in doors, help with heavy baggage or give up seat on public transport (particularly to elderly, pregnant women and very young children).",
+    "When entering someone's house, the guest is expected to take off shoes. Not doing so will be a disappointment for the host, although the host probably will not be open with showing it.",
+    "It is impolite to get drunk in public. If a person gets intoxicated, they are expected to still behave calmly, not noisy nor using foul language.",
+    "At beaches, men wear either speedos or shorts, with the former more common amongst the over 40s, and the latter more popular with the younger crowd. Ladies tend to wear thong bikinis, while topless sunbathing is becoming more widespread.",
+    "Refrain from observations that Romanian is a Slavic language or even related to Hungarian, Turkish or Albanian. People might find it quite offensive; in fact, as it was already mentioned, Romanians do not pronounce vowels and consonants the same way as any of their neighbours.",
+    "Romanians also appreciate foreigners who do not assume that Romania was part of either the Russian Empire or the Soviet Union (it was only a member of the Eastern Bloc). Anti-Russian sentiment is high due to the history of Soviet domination. Even if you are the most ardent Russophile in the world, avoid being overly enthusiastic about Russia as it could provoke a hostile response from the locals.",
+    "Avoid discussing the ethnic animosities between the Romanians and ethnic Hungarians. Hungarians dominate in some areas in Transylvania, and inter-ethnic violence occasionally broke out in the early 1990s.",
+    "Other minority-rich regions include Dobrogea, where Tatars, Turks, and Ukrainians still live today, and also the west of the country, where there are small numbers of Serbs, Slovaks, and Germans. Almost all of the remaining Jews left the country in the decades after the Holocaust.",
+    "Another very offensive misconception is making no distinction between Romanians and the Roma people (commonly referred to as Gypsies, although this term is considered derogatory). Confusing the two ethnic groups can offend a lot of people because there is still a lot of prejudice towards the Roma people.",
+    "Romanians might dislike having Romania labelled as a Balkan country because of a somewhat negative image of the region. It is not entirely geographically correct either, as most of Romania (all of it except Dobrogea) lies outside the Balkan Peninsula.",
+    "Vlad the Impaler, who was the basis of Count Dracula, was viewed by many Romanians as a national hero for defending the country from Ottoman invasion, and the brutal measures (such as death by impalement) he adopted are viewed as necessary or no more brutal than other rulers at that time. Some may be offended by connecting Vlad the Impaler with Dracula.",
+    "Opinions on Nicolae Ceaușescu might vary too. While he is often seen quite negatively in the West, some (mainly older) Romanians might actually talk about him quite positively, although others might have less positive opinions."
+   ],
+   "talk": [
+    "The official language of Romania is Romanian. Romanian is not a Slavic language, but a distinct member of the Romance language family; thus, it is closely related to Spanish, Italian, French, Catalan, and Portuguese. Because of its shared Latin roots and phonetic similarities, speakers of other Romance languages can often understand or pick up elements of Romanian relatively quickly, with Italian and Spanish speakers frequently finding certain vocabulary and patterns recognizable.",
+    "Romanian is considered to be the challenging Romance language to master, due in large part to its highly complicated grammar — three grammatical genders, five grammatical cases, numerous verb tenses, and there are more exceptions than rules in Romanian!",
+    "Hungarian is the largest minority language in the country. Approximately 6% of Romanians can speak Hungarian fluently and you're likely to find a Hungarian speaker in Transylvania. Counties where Hungarian is widely spoken, and where ethnic Hungarians are a majority, include Harghita, Covasna, and Mureș.",
+    "German is spoken by Transylvanian Saxons and Banat Swabians, two minority groups in the country. These communities have roots in the region that date back to the Middle Ages (12th to 18th centuries) and they were at one point the largest ethnic minority group in Romania. While they were once a much larger and highly influential minority, their numbers drastically declined since the 1990s, due to massive emigration to Germany following the fall of communism.",
+    "Turkish is spoken mainly by the Turkish minority. They comprise 0.1% of the population and live in the eastern parts of the country. You're likely to find a Turkish speaker in Constanța.",
+    "French has been widely studied in Romania and it is believed that a quarter of the population has studied the language. Though its use has largely been supplanted by English, it remains quite popular, even with younger generations.",
+    "Russian was taught in school during the communist era, so some older people may speak Russian (although it was not obligatory to learn). However, due to the history of Soviet domination, Romanians generally do not take kindly to being addressed in Russian, so you should ask in Romanian if the person speaks Russian before proceeding.",
+    "English is now the most widely spoken foreign language in Romania. However, only a small minority are actually fluent in it; most people working in tourism will be able to speak good English, but do not assume that other people can. The younger generations of Romanians who grew up after the fall of communism have a decent command of the language.",
+    "Foreign films and television programmes are generally shown in their original language with subtitles. Only children's programmes are dubbed into Romanian."
+   ]
+  },
+  {
+   "name": "Moldova",
+   "iso2": "MD",
+   "share": 63,
+   "cldrStatus": "official",
+   "url": "https://en.wikivoyage.org/wiki/Moldova",
+   "rev": 5444801,
+   "respect": [
+    "Tourists are likely to attract stares from the locals. Do not be alarmed or surprised; this doesn't indicate hostility, but rather, curiosity. This may cause some to treat you as a \"walking wallet\" or someone who is \"wealthy\". If you feel like you are about to be scammed by someone, simply ignore them or tell them to go away. Don't feel the need to be polite with scammers; nobody should put up with such behaviour.",
+    "Women are widely respected in Moldovan society, perhaps more so than any other country in Europe. There are many female mayors in Moldova and there are many women who have high positions in the government, including the president since 2020.",
+    "As is the case throughout the former USSR, women are traditionally treated with chivalry in Moldova. Women should not be surprised or alarmed if their male Moldovan friends take the initiative to pay the bills at a restaurant, open every door in front of them, and help them carry items or objects. Men should understand that this will be expected by Moldovan women.",
+    "In rural areas, it is a social taboo for women to smoke or drink alcohol.",
+    "Moldovan political discourse tends to be polarising. Moldovans are divided into three opposing camps − those who favour closer ties with the European Union, those who favour closer ties with Russia, and those who want Moldova to be committed to neutrality.",
+    "You should be mindful of discussing the following political subjects:",
+    "The possibility of Romania and Moldova unifying is a sensitive issue in certain circles, especially among pro-Russian Moldovans.",
+    "Avoid bringing up the Transnistria conflict; it can be a very sensitive topic of discussion and many Moldovans are opposed to Transnistrian independence.",
+    "Moldova's relationship with Russia is a complex topic of conversation; while some in Gagauzia and Transnistria have favourable opinions of Russia, some pro-European Moldovans, especially supporters of the Sandu administration, do not have positive opinions of the Russian government. Some Moldovans feel that Russia hasn't done enough to acknowledge the role the Soviets played in causing the mass famine in the country during the mid-1940s.",
+    "The possibility of Moldova joining the European Union is a highly sensitive and polarising issue. Avoid bringing it up in front of people in Gagauzia and Transnistria where pro-Russian sentiment is popular.",
+    "Identity can be a highly sensitive issue in Moldova; most identify as \"Moldovan\", while some identify as \"Romanian\" (common among pro-European and unionist Moldovans). This also applies to language as well; even though Romanian is the official language of Moldova, some refer to it as \"Moldovan\". The foolproof method is to ask someone what they identify as, if they're comfortable discussing it, that is."
+   ],
+   "talk": [
+    "The official language of the country is Romanian. Since 2023, it has been the state language of the country.",
+    "Russian is widely spoken in the country, both as a first and second language. If you don't know any Romanian, communicating in Russian should be no problem.",
+    "Gagauz, a Turkic language, is a language of Gagauzia. It is closely related to Azerbaijani, Turkish, and Turkmen. If you know either of those three languages, you shouldn't have a problem picking up Gagauz.",
+    "Ukrainian is spoken by the Ukrainian minority and in parts of Transnistria.",
+    "English has been taught in Moldova since the 1990s, but few people speak it well enough to have a full conversation. Therefore, knowledge of Romanian and/or Russian is useful to get around the country independently.",
+    "Language can be a sensitive issue in this country, and the name of the native language is a source of endless political controversy. Some refer to Romanian as Romanian (limba română), while some refer to the same language as Moldovan (limba moldovenească), and others prefer to speak Russian."
+   ]
+  },
+  {
+   "name": "Serbia",
+   "iso2": "RS",
+   "share": 2.1,
+   "cldrStatus": "official_regional",
+   "url": "https://en.wikivoyage.org/wiki/Serbia",
+   "rev": 5435025,
+   "respect": [
+    "Serbs are a very friendly, polite and hospitable people, especially in the southern parts of the country.",
+    "When you are invited into a Serbian home, make sure to bring them a gift if you are coming for the first time. Anything is fine from flowers to chocolate or something representative from your country. When you arrive at a rural house, take off your shoes unless the owner explicitly tells you to keep them on. When inside the house, don't ask for anything, for they will surely offer it. If you are thirsty it is polite to ask for a glass of water. The host probably forgot to offer you a drink and will do so.",
+    "In a bus or a tram it is considered polite to offer an elderly person or a pregnant woman a place to sit.",
+    "Because many Serbs feel frustrated by the 1990s Yugoslavian Wars or the NATO bombing of Yugoslavia, it is best to avoid discussion of them. If someone brings the topic up, try to avoid giving any strong opinions until you can assess your acquaintance's views. Do not voice support for Kosovo's independence. The U.S.'s vocal support of Kosovar independence and the 1999 air strikes caused some ill will directed towards the West, particularly towards the U.S. (though this is rarely extrapolated to individual American tourists). However, if you share the views of most Serbs, some may be willing to discuss the subject, and many will be happy speaking to a Westerner who shares their views.",
+    "On the other hand, talking about Socialist Yugoslavia and Tito will not raise as many eyebrows, as most will not hesitate to talk about it and some may even approach it with a strong degree of affection towards that more stable and more peaceful era. Serbia does not recognise the independence of Kosovo but maintains diplomatic relations with Slovenia, Croatia, Bosnia-Herzegovina, Montenegro, and North Macedonia.",
+    "Like the citizens of other ex-Yugoslavia countries, Serbs do not like their country to be described as part of \"Eastern Europe\". A common misconception is that Serbia was part of the Soviet Bloc (in fact, it was part of Yugoslavia, which split with the Eastern bloc in 1948).",
+    "Unlike in most other European nations east of the Iron Curtain where anti-Russian sentiment is high due to Soviet dominance over those nations during the Cold War, in Serbia, Russians are generally seen as friendly brotherly people. People have no problems talking about the communist period or Tito and often express nostalgia for it. Serbian views of the Russian invasion of Ukraine are also pretty mixed and there are quite a few (very vocal) people who support the invasion. This however does not necessarily apply to the entire nation and many people who have experienced the Yugoslav wars will be against the war despite disliking Western countries (especially the U.S.).",
+    "When toasting in Serbia, as in most European countries, make sure you make eye contact. You may be invited to drink gallons but are expected to be able to hold your drink. Being obviously drunk is a sign of bad taste, lack of character, and worse. Be careful: \"rakija\", a plum spirit (usually about 53% alcohol content), is stronger than you might expect, and will make you drunk fast! It is always nice to toast in your companion's native tongue. Cheers is živeli in Serbian.",
+    "Don't point with your finger at someone. This is considered rude.",
+    "Socially, displays of affection among the younger generation are as in Western Europe, but the older generation (over 65) is quite conservative.",
+    "The word molim (please) is key to polite conversation in Serbian. It basically means please, but also you're welcome, an appropriate response when somebody thanks you (and says hvala). It also means I beg your pardon?. Just saying Šta? (What?) can sound rude. It may be said that the usage of the word molim is similar to the usage of bitte in German.",
+    "Like most European languages, Serbian has formal and informal ways of saying you (Vi and ti). Use the formal Vi version when addressing older people. People are normally not addressed or referred to by their first names, except among friends or relatives.",
+    "Although Serbia is constitutionally a secular state, the vast majority of Serbs follow the Serbian Orthodox Church, part of the Eastern Orthodox communion, and the church continues to play an influential role in Serbian society. Nevertheless, so long as you are respectful, you should not have any major problems regardless of what religion you practise, or even if you are an atheist."
+   ],
+   "talk": [
+    "The official language is Serbian, which is similar to Croatian and Bosnian, and mutually intelligible with them to a very high degree. Before the era of nationalist linguistic policies and the breakup of the former Yugoslavia, all of these dialects were known as Serbo-Croatian. Today, people in the former Yugoslavia no longer use this general term for what remains essentially a common language.",
+    "Serbian is written using both the Cyrillic and Latin alphabets; the Cyrillic alphabet, which is considered more traditional, is the official script and used in most formal situations, but the Latin alphabet is used in most informal situations and is more common in daily life. The result of this is that most commercial signage is in the Latin alphabet, but government signs will be in Cyrillic as required by law. Similarly, broadsheet newspapers that focus on serious news are usually written in the Cyrillic alphabet, while tabloid newspapers are usually written in the Latin alphabet. Road directional signs are written in both alphabets.",
+    "English is widely spoken by younger adults who grew up after the fall of communism, and they are also quite willing to practise it with foreigners. On the other hand, older people who grew up under communist rule rarely speak English. You can also try German, French, and Russian, which are taught at school today or Spanish and Italian which some people learn on their own (there is also a number of Serbian guest workers in those, but not nearly as many as Romanian and Bulgarian ones, or as many as there are Serbian ones in Germany and Austria).",
+    "If you speak other South Slavic languages such as Bulgarian and Macedonian, this can occasionally prove to be helpful for you, as those languages have many similarities with Serbian. Older people may speak Russian, French or German as they were the main foreign languages taught in school during the Yugoslav era, though they have been largely supplanted by English among the younger generation.",
+    "In Vojvodina, most people speak Serbian, but other languages are also used. In some towns near the Hungarian border, you are more likely to hear Hungarian. There are many smaller minorities (Slovaks, Romanians, Roma people), who often speak their native languages.",
+    "In churches, the liturgical language is Church Slavonic, which differs significantly from any modern Slavic language."
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Romanian phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Romanian_phrasebook",
+  "rev": 5309161,
+  "pronunciation": [
+   "Romanian pronunciation is very phonetic. The accent and sounds are almost identical to Italian and other Romance languages (with very few, if any, Slavic influences), so remember to sound every letter clearly. Also, sounds very rarely differ between words (e.g. the letter i is always pronounced the same, every time, unlike in English or even French).",
+   "Like English, Romanian has secondary stresses in words. We have not attempted to represent those here. Stress usually falls on the second-last syllable if it ends in a vowel, and last if it ends in a consonant. If you know another Romance language, you shouldn't worry as the stress patterns are usually the same in similar-sounding words.",
+   "Questions in Romanian that end with a verb often use a rising tone on the last syllable or two.",
+   "a: somewhat like lot or a palm (IPA: ä)",
+   "e: in between dress and face (IPA: e̞). However, it is not a diphthong like the vowel in \"face\" is in most accents of English. When the word begins with an 'e' and it is a form of \"a fi\" (to be) or a pronoun, it is like yell (IPA: je̞)",
+   "i: like beep when in the middle or start of a word (IPA: i). When at the end, it is barely sounded - for example, in the word Bucureşti, it is pronounced Boo-KOO-resht with a very short and slight i - never pronounce it as Boo-KOO-reshtee. The terminal \"i\" causes a slight \"softening\" of the preceding consonant (IPA: ʲ). (If this is too difficult, don't pronounce the i at all.) The few Romanian words with a very strong terminal \"i\" sound are spelled with a double \"i\" (\"ii\").",
+   "o: like a port (IPA: o̞)",
+   "u: like a goose (IPA: u)",
+   "ă: like about (IPA: ə)",
+   "â, î: somewhat like roses (IPA: ɨ). î is used at the beginning and at the end of words, â in all other cases.",
+   "b: like 'b' in \"bed\" (IPA: b)",
+   "c: like 'ch' in \"cheese\" (like Italian 'c') when followed by 'e' or 'i', otherwise like 'k' (IPA: tʃ)",
+   "d: like 'd' in \"dog\" (IPA: d)",
+   "f: like 'f' in \"federation\" (IPA: f)",
+   "g: like 'g' in \"gym\" when followed by 'e' or 'i', otherwise like 'g' in \"gear\" (IPA: ɡ)",
+   "h: like 'h' in \"help\" (never silent in Romanian) (IPA: h)",
+   "j: like the French 'j' in \"Bonjour\" - English equivalent is the \"s\" in \"pleasure\" (IPA: ʒ)",
+   "k: like 'c' in \"chord\" (IPA: k)",
+   "l: like 'l' in \"love\" (IPA: l)",
+   "m: like 'm' in \"mother\" (IPA: m)",
+   "n: like 'n' in \"nice\" (IPA: n)",
+   "p: like 'p' in \"spit\" (IPA: p)",
+   "q: like 'k' in \"sketch\" (this letter is rarely used in Romanian)",
+   "r: like 'r' in \"Roma\" (IPA: r)",
+   "s: like 's' in \"snake\" (IPA: s)",
+   "ș: like 'sh' in \"lush\" (IPA: ʃ)",
+   "ț: similar to 'ts' in \"cats\" (IPA: ts)",
+   "t: like 't' in \"stand\" (IPA: t)",
+   "v: like 'v' in \"very\" (IPA: v)",
+   "w: like 'v' in \"very\" (IPA: v) or \"w\" in English loanwords",
+   "x: like 'cks' in \"picks\", sometimes 'gs' in \"pigs\"",
+   "y: like 'i' in \"dip\"",
+   "z: like 'z' in \"fizz\" (IPA: z)",
+   "oi: like 'oy' in \"boy\"",
+   "ea: diphthong beginning with a short Romanian \"e\" sound and ending with the Romanian \"a\" sound. These two sounds are pronounced smoothly and quickly together as one syllable. However, this letter pair is not always a diphthong.",
+   "oa: diphthong beginning with a short Romanian \"o\" sound and ending with the Romanian \"a sound. These two sounds are pronounced smoothly and quickly together as one syllable.",
+   "ch: like 'c' in \"collar\" (hard sound). This is always followed by an e or i",
+   "gh: like 'g' in \"giving\". Can only be used before an e or i",
+   "gn: like 'ni' in \"onion\""
+  ],
+  "register": [
+   "Note that in Romanian, there is a formal and informal form when addressing people. The informal is tu (you, singular) or voi (you, plural) and the formal is dumneavoastră (for both singular and plural). There is also a formal way of speaking about other people, not just when addressing them. When referring to she use dumneaei; for he use dumnealui; for you use dumneata; and for them use dumnealor. Note that the formal form should be used with the plural form of the verb, at the appropriate person. This is similar to the construction in most other Romance languages, and, to an extent, German, although Germans usually make less use of the informal forms. Use tu when addressing friends or people you know well. When addressing strangers or speaking about strangers, use the formal forms.",
+   "Pronoun Meaning Eu I Tu You (singular, informal) El He, It Ea She, It Noi We Voi You (plural, formal) Ei They (masculine) Ele They (feminine)",
+   "Don't let this intimidate you; the nominative and the accusative cases are interchangeable with one another, and the same thing also applies to the genitive and dative cases. The vocative is only used in informal conversations."
+  ],
+  "phrases": [
+   {
+    "en": "OPEN",
+    "t": "Deschis",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "CLOSED",
+    "t": "Închis",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "ENTRANCE",
+    "t": "Intrare",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "EXIT",
+    "t": "Ieșire",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "PUSH",
+    "t": "Împinge",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "PULL",
+    "t": "Trage",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "TOILET",
+    "t": "Toaletă",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "MEN",
+    "t": "Bărbați",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "WOMEN",
+    "t": "Femei",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "FORBIDDEN",
+    "t": "Interzis",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "\"Salut.\"",
+    "pron": "sah-LOOT",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "\"Ceau.\"",
+    "pron": "CHOW",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "\"Ce mai faci?\"",
+    "pron": "cheh my FAHTCH",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Fine, thank you.",
+    "t": "\"Mulțumesc, bine.\".",
+    "pron": "mool-tzu-MESK BEE-nay",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "\"Cum vă numiți?",
+    "pron": "coom vuh noo-MEETZ",
+    "note": "formal",
+    "section": "Basics"
+   },
+   {
+    "en": "What's your name?",
+    "t": "\"Cum te cheamă?",
+    "pron": "coom teh KYAHM-ah",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "What are you up to?",
+    "t": "\"Ce faci?\"",
+    "pron": "cheh FAHTCH",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "My name is ______.",
+    "t": "\"Numele meu e ______.\"",
+    "pron": "NOO-meh-leh MEH-oo yeh ______.",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Nice to meet you.",
+    "t": "\"Încântat\" or \"Îmi pare bine\"",
+    "pron": "oohn-koohn-taht / OOHM pah-reh BEE-neh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please",
+    "t": "\"Vă rog\" (vuh ROHG; usually follows the request.)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you",
+    "t": "\"Mulțumesc\". \"Mersi\" is also popularly used.",
+    "pron": "mool-tzoo-MESK",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you very much",
+    "t": "\"Mulțumesc mult.\"",
+    "pron": "mool-tzoo-MESK moolt",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "You're welcome",
+    "t": "\"Cu plăcere\"",
+    "pron": "koo pluh-CHAIR-eh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes",
+    "t": "\"Da\"",
+    "pron": "DAH",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No",
+    "t": "\"Nu\"",
+    "pron": "NOO",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "\"Pardon\" or \"Vă rog\"",
+    "pron": "pahr-DOHN / vuh ROHG",
+    "note": "Getting attention",
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "\"Pardon\"",
+    "pron": "pahr-DOHN",
+    "note": "begging pardon, moving through crowd",
+    "section": "Basics"
+   },
+   {
+    "en": "I'm sorry",
+    "t": "\"Îmi pare rău\"",
+    "pron": "oohm pah-reh RUH-OH",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "\"La revedere\"",
+    "pron": "lah reh-veh-DEH-reh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "\"Pa\"; in informal occasions in Transylvania - \"Servus\" [sehr-VOOS])",
+    "pron": "PAH",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "See you soon",
+    "t": "\"Pe curând\" (\"peh cur-OOHND\")",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I can't speak Romanian [well].",
+    "t": "\"Nu vorbesc [bine] românește.\"",
+    "pron": "NOO vor-BESC [BEE-nay] Roh-moohn-ESH-teh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak English?",
+    "t": "\"Vorbiți engleză?\" (vor-BEETZ eng-LEH-zuh)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Is there someone here who speaks English?",
+    "t": "\"Vorbește cineva aici engleză?\"",
+    "pron": "vor-BESH-teh CHEEH-neh-vah AY-eetch eng-LEH-zuh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Help!",
+    "t": "\"Ajutor!\"",
+    "pron": "ah-zhoo-TOR",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Look out!",
+    "t": "\"Atenție\"",
+    "pron": "ah-TEN-tzee-eh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning",
+    "t": "\"Bună dimineața\"",
+    "pron": "BOO-nuh dee-mee-NYAH-tzuh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good day",
+    "t": "\"Bună ziua\"",
+    "pron": "BOO-nuh zee-wah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good evening",
+    "t": "\"Bună seara\"",
+    "pron": "BOO-nuh syah-ruh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night",
+    "t": "\"Noapte bună\"",
+    "pron": "NWAHP-teh BOO-nuh",
+    "note": "to sleep",
+    "section": "Basics"
+   },
+   {
+    "en": "I'm hungry",
+    "t": "\"Mi-e foame\"",
+    "pron": "Me-ae fo-ah-may",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I'm thirsty",
+    "t": "\"Mi-e sete\"",
+    "pron": "Me-ae set-te",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I'm tired",
+    "t": "\"Mi-e somn\"",
+    "pron": "Me-ae sohm",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I'm scared",
+    "t": "\"Mi-e frică\"",
+    "pron": "Me-ae free-cah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand",
+    "t": "\"Nu înțeleg\"",
+    "pron": "NOO oohn-tzeh-LEG",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where is the toilet?",
+    "t": "\"Unde e toaleta?\"",
+    "pron": "OON-deh yeh twah-LEH-tah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Leave me alone.",
+    "t": "\"Lasă-mă în pace.\"",
+    "pron": "LAH-suh muh oohn PAH-cheh",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Don't touch me!",
+    "t": "\"Nu mă atinge!\"",
+    "pron": "NOO muh ah-TIN-jeh",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'll call the police.",
+    "t": "\"Chem poliția.\"",
+    "pron": "kem poh-LEE-tzee-ah",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Police!",
+    "t": "\"Poliția!\"",
+    "pron": "po-LEE-tzee-ah!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Stop! Thief!",
+    "t": "\"Stai! Opriți hoțul!\"",
+    "pron": "STAAY! Oh-preetz hoh-tzul!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need your help (formal \"your\").",
+    "t": "\"Am nevoie de ajutorul dumneavoastra\"",
+    "pron": "AHM neh-VOY-eh deh ah-ZHOO-tohr-ool doom-nyah-VWAH-strah",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need your help (informal \"your\").",
+    "t": "\"Am nevoie de ajutorul tău\"",
+    "pron": "AHM neh-VOY-eh deh ah-ZHOO-tor-ool tuh-oo",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "It's an emergency.",
+    "t": "\"E o urgență\"",
+    "pron": "YEH oh oor-JEHN-tzuh",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm lost.",
+    "t": "\"M-am rătăcit\"",
+    "pron": "mahm ruh-tuh-CHEET",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my bag.",
+    "t": "\"Mi-am pierdut valiza\"",
+    "pron": "mee-AHM pee-ehr-DOOT vah-LEE-zah",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my wallet.",
+    "t": "\"Mi-am pierdut portmoneul/portofelul.\"",
+    "pron": "mee-AHM pee-ehr-DOOT POHRT-mohn-eh-ool/POHRT-o-FEH-Loo",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm sick.",
+    "t": "\"Sunt bolnav.\"",
+    "pron": "SOONT bohl-NAHV",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm injured.",
+    "t": "\"M-am accidentat.\"",
+    "pron": "Mahm ahk-chee-dehn-TAHT",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need a doctor.",
+    "t": "\"Am nevoie de un doctor\"",
+    "pron": "AHM neh-VOY-eh deh dohk-TOHR",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Can I use your phone?",
+    "t": "\"Îmi dați voie să vă folosesc telefonul?\" / Informal alternative: \"Îmi dai voie să îți folosesc telefonul?\" / Note: literally closer to \"Do you give me permission to use your phone?\", but is closer to a standard everyday request in Romanian",
+    "pron": "ihm DAHTS VOH-yeh suh vuh foh-loh-SEHSK teh-leh-FOH-nool / ihm DIGH VOH-yeh suh ihts foh-loh-SEHSK teh-leh-FOH-nool",
+    "note": "formal you",
+    "section": "Problems"
+   },
+   {
+    "en": "1",
+    "t": "unu",
+    "pron": "OO-noo",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2",
+    "t": "doi",
+    "pron": "doy",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "3",
+    "t": "trei",
+    "pron": "tray",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "4",
+    "t": "patru",
+    "pron": "PAH-troo",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "5",
+    "t": "cinci",
+    "pron": "cheench",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "6",
+    "t": "șase",
+    "pron": "SHAH-seh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "7",
+    "t": "șapte",
+    "pron": "SHAHP-teh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "8",
+    "t": "opt",
+    "pron": "ohpt",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "9",
+    "t": "nouă",
+    "pron": "NOH-uh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10",
+    "t": "zece",
+    "pron": "ZEH-cheh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "11",
+    "t": "unsprezece (OON-spreh-zeh-cheh, usually shortened to just unșpe, OON-shpeh even in formal speech; similarly, for all numbers up to 19)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "12",
+    "t": "doisprezece",
+    "pron": "DOY-spreh-zeh-cheh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "13",
+    "t": "treisprezece",
+    "pron": "TRAY-spreh-zeh-cheh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "14",
+    "t": "paisprezece",
+    "pron": "PIE-spreh-zeh-cheh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "15",
+    "t": "cincisprezece",
+    "pron": "CHEENCH-spreh-zeh-cheh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "16",
+    "t": "șaisprezece",
+    "pron": "SHY-spreh-zeh-cheh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "17",
+    "t": "șaptesprezece",
+    "pron": "SHAHP-teh-spreh-zeh-cheh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "18",
+    "t": "optsprezece",
+    "pron": "OPT-spreh-zeh-cheh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "19",
+    "t": "nouăsprezece",
+    "pron": "NO-uh-spreh-zeh-cheh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "20",
+    "t": "douăzeci",
+    "pron": "DOH-uh ZETCH",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "21",
+    "t": "douăzeci și unu",
+    "pron": "DOH-uh ZETCH shee OO-nu",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "22",
+    "t": "douăzeci și doi",
+    "pron": "DOH-uh ZETCH shee DOY",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "23",
+    "t": "douăzeci și trei",
+    "pron": "DOH-uh ZETCH shee TRAY",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "30",
+    "t": "treizeci",
+    "pron": "TRAY ZETCH",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "40",
+    "t": "patruzeci",
+    "pron": "PAH-troo ZETCH",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "50",
+    "t": "cincizeci (CHEENCH ZETCH, but often more like CHEEN-zetch)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "60",
+    "t": "șaizeci",
+    "pron": "SHAH-ee ZETCH",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "70",
+    "t": "șaptezeci",
+    "pron": "SHAHP-teh ZETCH",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "80",
+    "t": "optzeci",
+    "pron": "OHPT zetch",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "90",
+    "t": "nouăzeci",
+    "pron": "NO-uh ZETCH",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100",
+    "t": "o sută",
+    "pron": "OH SOO-tuh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "105",
+    "t": "o sută cinci (OH SOO-teh CHEENCH)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "200",
+    "t": "două sute",
+    "pron": "DOH-uh SOO-teh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "300",
+    "t": "trei sute",
+    "pron": "TRAY SOO-teh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "400",
+    "t": "patru sute",
+    "pron": "PAH-troo SOO-teh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "500",
+    "t": "cinci sute",
+    "pron": "CHEENCH SOO-teh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "600",
+    "t": "șase sute",
+    "pron": "SHAH-seh SOO-teh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "700",
+    "t": "șapte sute",
+    "pron": "SHAHP-teh SOO-teh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "800",
+    "t": "opt sute",
+    "pron": "OHPT SOO-teh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "900",
+    "t": "nouă sute",
+    "pron": "NOH-uh SOO-teh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1000",
+    "t": "o mie",
+    "pron": "oh MEE-eh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2000",
+    "t": "două mii",
+    "pron": "DOH-uh MEE",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000",
+    "t": "un milion",
+    "pron": "OON mee-LEE-ohn",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "number _____",
+    "t": "numărul _____",
+    "pron": "nu-MUH-rool",
+    "note": "train, bus, etc.",
+    "section": "Numbers"
+   },
+   {
+    "en": "half",
+    "t": "jumătate (joo-muh-TAH-teh, often shortened to joo-MAH-teh)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "less",
+    "t": "mai puțin",
+    "pron": "MY poo-TZEEN",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "more",
+    "t": "mai mult",
+    "pron": "my moolt",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "now",
+    "t": "acum",
+    "pron": "ah-COOM",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "later",
+    "t": "mai târziu",
+    "pron": "my toohr-ZEE-oo",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "before",
+    "t": "înainte de",
+    "pron": "oohn-I-een-teh deh",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "morning",
+    "t": "dimineață",
+    "pron": "dee-mee-NYAH-tzuh",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "afternoon",
+    "t": "după amiază",
+    "pron": "DOO-puh ah-MYA-zuh",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "evening",
+    "t": "seară",
+    "pron": "SYAH-ruh",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "night",
+    "t": "noapte",
+    "pron": "NWAHP-teh",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "one o'clock AM",
+    "t": "ora unu",
+    "pron": "OHR-ah OO-noo",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock AM",
+    "t": "ora două",
+    "pron": "OHR-ah DOH-wuh",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "noon",
+    "t": "prânz",
+    "pron": "proohnz",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "one o'clock PM",
+    "t": "treisprezece/treișpe ore",
+    "pron": "TRAY-spreh-zeh-cheh OHR-eh; TRAY-shpeh",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock PM",
+    "t": "patrusprezece/paișpe ore",
+    "pron": "...",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "midnight",
+    "t": "miezul nopții",
+    "pron": "mee-EHZ-ool NOHP-tzee",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "at noon",
+    "t": "la prânz",
+    "pron": "lah PROOHNZ",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "one o'clock PM",
+    "t": "la treisprezece/treișpe ore (....) - still, you'll find used more often \"la unu după amiază\"",
+    "pron": "lah OO-noo DOO-puh ah-mee-AH-zuh",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "at midnight",
+    "t": "la miezul nopții",
+    "pron": "lah mee-EZ-ool NOHP-tzee",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "one minute",
+    "t": "un minut",
+    "pron": "oon meen-OOT",
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "_____ minutes",
+    "t": "_____ minute",
+    "pron": "_____ meen-OOT-eh",
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "one hour",
+    "t": "o oră",
+    "pron": "OH OHR-uh",
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "_____ hours",
+    "t": "_____ ore",
+    "pron": "OHR-eh",
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "one day",
+    "t": "o zi",
+    "pron": "OH ZEE",
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "_____ days",
+    "t": "_____ zile",
+    "pron": "_____ ZEE-leh",
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "one week",
+    "t": "o săptămână",
+    "pron": "OH suhp-tuh-MOOHN-uh",
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "_____ weeks",
+    "t": "_____ săptămâni",
+    "pron": "_____ suhp-tuh-MOOHN",
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "one month",
+    "t": "o lună",
+    "pron": "OH LOO-nuh",
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "_____ months",
+    "t": "_____ luni (LOON; the last syllable almost vanishes)",
+    "pron": null,
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "one year",
+    "t": "un an",
+    "pron": "oon AHN",
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "_____ years",
+    "t": "_____ ani (AHN; the last syllable almost vanishes)",
+    "pron": null,
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "today",
+    "t": "astăzi",
+    "pron": "ah-STUHZ",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "yesterday",
+    "t": "ieri",
+    "pron": "yehr",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "tomorrow",
+    "t": "mâine",
+    "pron": "MUY-neh",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "this week",
+    "t": "săptămâna asta",
+    "pron": "suhp-tuh-MOOHN-ah AH-stah",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "last week",
+    "t": "săptămâna trecută",
+    "pron": "suhp-tueh-MOOHN-ah treh-COOT-uh",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "next week",
+    "t": "săptămâna viitoare",
+    "pron": "suhp-tuh-MOOHN-ah vee-TWAH-reh",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Sunday",
+    "t": "duminică",
+    "pron": "doo-MEEN-ee-kuh",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Monday",
+    "t": "luni",
+    "pron": "loohn",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Tuesday",
+    "t": "marți",
+    "pron": "mahrtz",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Wednesday",
+    "t": "miercuri",
+    "pron": "mee-EHR-coor",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Thursday",
+    "t": "joi",
+    "pron": "zhoy",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Friday",
+    "t": "vineri",
+    "pron": "vee-NEHR",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Saturday",
+    "t": "sâmbătă",
+    "pron": "SUHM-bah-tah",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "January",
+    "t": "ianuarie",
+    "pron": "ya-NWAH-ree-eh",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "February",
+    "t": "februarie",
+    "pron": "FEB-RWAH-ree-eh",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "March",
+    "t": "martie",
+    "pron": "MAR-tee-eh",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "April",
+    "t": "aprilie",
+    "pron": "ah-PREEL-ee-eh",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "May",
+    "t": "mai",
+    "pron": "my",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "June",
+    "t": "iunie",
+    "pron": "YOO-nee-eh",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "July",
+    "t": "iulie",
+    "pron": "YOO-lee-eh",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "August",
+    "t": "august",
+    "pron": "ow-GOOST",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "September",
+    "t": "septembrie",
+    "pron": "sehp-TEHM-bree-eh",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "October",
+    "t": "octombrie",
+    "pron": "ohk-TOHM-bree-eh",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "November",
+    "t": "noiembrie; alt. novembrie (no-VEHM-bryeh)",
+    "pron": "noy-EHM-bree-eh",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "December",
+    "t": "decembrie",
+    "pron": "deh-CHEHM-bree-eh",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "black",
+    "t": "negru",
+    "pron": "NEH-groo",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "white",
+    "t": "alb",
+    "pron": "ahlb",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "gray",
+    "t": "gri",
+    "pron": "gree",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "red",
+    "t": "roșu",
+    "pron": "ROH-shoo",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "blue",
+    "t": "albastru",
+    "pron": "ahl-BAH-stroo",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "yellow",
+    "t": "galben",
+    "pron": "GAHL-behn",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "green",
+    "t": "verde",
+    "pron": "VEHR-deh",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "orange",
+    "t": "portocaliu; oranj (oh-RANZH)",
+    "pron": "pohr-toh-KAH-lee-oo",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "purple",
+    "t": "mov or purpurie (poor-POOH-ryeh)",
+    "pron": "mohv",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "brown",
+    "t": "maro; also brun (broohn) or cafeniu (kah-feh-NEE-ooh)",
+    "pron": "mah-ROH",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "pink",
+    "t": "roz",
+    "pron": "roh-zz",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "lilac",
+    "t": "lila",
+    "pron": "lee-LAH",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "violet",
+    "t": "violet (vee-oh-LEHT)",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "How much is a ticket to _____?",
+    "t": "Cât costa un bilet până la _____?",
+    "pron": "COOHT KOHS-tah OOHN bee-LEHT POOHN-uh LAH _____?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "One ticket to _____, please.",
+    "t": "Un bilet până la _____, vă rog.",
+    "pron": "OON bee-LEHT POOHN-uh LAH _____, vuh ROHG",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where does this train/bus go?",
+    "t": "Unde merge trenul/autobuzul ăsta?",
+    "pron": "OON-deh MEHR-jeh TREHN-ool/OW-toh-BOOZ-ool UH-stah?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where is the train/bus to _____?",
+    "t": "Unde este trenul/autobuzul pentru _____?",
+    "pron": "OON-deh YES-teh TREHN-ool/OW-toh-BOOZ-ool PEHN-troo _____?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Does this train/bus stop in _____?",
+    "t": "Trenul/autobuzul ăsta oprește la _____?",
+    "pron": "TREHN-ool/OW-toh-BOOZ-ool UH-stah OH-presh-teh lah _____?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "When does the train/bus for _____ leave?",
+    "t": "Când pleacă trenul/autobuzul spre _____?",
+    "pron": "COOHND PLYAH-kuh TREHN-ool/OW-toh-BOOZ-ool SPREH _____",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "When will this train/bus arrive in _____?",
+    "t": "Când ajunge trenul/autobuzul ăsta la _____?",
+    "pron": "COOHND ah-ZHOON-jeh TREHN-ool/OW-toh-BOOZ-ool UH-stah lah _____?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "International airport",
+    "t": "Aeroportul Internațional",
+    "pron": null,
+    "note": null,
+    "section": "At the airport"
+   },
+   {
+    "en": "Arrivals",
+    "t": "Sosiri",
+    "pron": null,
+    "note": null,
+    "section": "At the airport"
+   },
+   {
+    "en": "Departures",
+    "t": "Plecări",
+    "pron": null,
+    "note": null,
+    "section": "At the airport"
+   },
+   {
+    "en": "Delayed",
+    "t": "Întârziat",
+    "pron": null,
+    "note": null,
+    "section": "At the airport"
+   },
+   {
+    "en": "Cancelled",
+    "t": "Anulat",
+    "pron": null,
+    "note": null,
+    "section": "At the airport"
+   },
+   {
+    "en": "How do I get to _____?",
+    "t": "Cum ajung la _____?",
+    "pron": "COOM ah-ZHOONG lah _____ ?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the train station?",
+    "t": "... gară?",
+    "pron": "GAH-ruh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the bus station?",
+    "t": "...stația de autobuz?",
+    "pron": "STAH-tzee-ah deh OW-toe-booz",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the airport?",
+    "t": "...aeroport?",
+    "pron": "AH-yeh-roh-pohrt",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...downtown?",
+    "t": "centrul orașului...?",
+    "pron": "CHEHN-trool oh-RAHSH-oo-loo-wee",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the youth hostel?",
+    "t": "caminul de tineret?",
+    "pron": "kah-mee-nool deh TEE-nehr-eht",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the _____ hotel?",
+    "t": "...hotelul _____?",
+    "pron": "hoh-TEHL-ool _____",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the American/Canadian/Australian/British consulate?",
+    "t": "...consulatul american/canadian/australian/britanic?",
+    "pron": "COHN-soo-LAH-tool ah-meh-ree-KAHN/kah-nah-dee-AHN/OW-strah-lee-AHN/bree-TAH-nik",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Where are there a lot of _____",
+    "t": "Unde sunt multe _____",
+    "pron": "OON-deh SOONT MOOLT-eh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...hotels?",
+    "t": "...hoteluri?",
+    "pron": "ho-TEHL-oor",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...restaurants?",
+    "t": "restaurante?",
+    "pron": "reh-stow-RAHN-teh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...bars?",
+    "t": "...baruri?",
+    "pron": "BAHR-oor",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...sites to see?",
+    "t": "locuri turistice?",
+    "pron": "loh-koor too-REE-stee-cheh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Can you show me on the map?",
+    "t": "Puteți să-mi arătați pe hartă?",
+    "pron": "poo-TEHTZ suhm ah-RUH-tahtz peh HAHR-tuh?",
+    "note": "formal/polite",
+    "section": "Directions"
+   },
+   {
+    "en": "street",
+    "t": "stradă",
+    "pron": "STRAH-duh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn left.",
+    "t": "luați-o la stânga.;",
+    "pron": "loo-ah-tzee-oh lah stoohn-gah",
+    "note": "formal/polite",
+    "section": "Directions"
+   },
+   {
+    "en": "Turn right.",
+    "t": "(formal/polite): luați-o la dreapta.",
+    "pron": "loo-ah-tzee-oh lah DRYAP-tah",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "left",
+    "t": "stânga",
+    "pron": "STOOHN-gah",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "right",
+    "t": "dreapta",
+    "pron": "DRYAP-tah",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "straight ahead",
+    "t": "drept înainte",
+    "pron": "DREHPT oohn-ay-EEN-teh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "towards the _____",
+    "t": "spre _____",
+    "pron": "spreh _____",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "past the _____",
+    "t": "după _____",
+    "pron": "doo-puh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "before the _____",
+    "t": "înainte de_____",
+    "pron": "oohn-ay-EEN-teh deh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Watch for the _____.",
+    "t": "(formal/polite) Așteptați _____. informally, \"Așteaptă _____.\"",
+    "pron": "ahsh-tehp-TAHTZ _____. / ahsh-TYAHP-tuh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "intersection",
+    "t": "intersecție",
+    "pron": "EEN-tehr-sehk-tzee-eh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "north",
+    "t": "nord",
+    "pron": "NOHRD",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "south",
+    "t": "sud",
+    "pron": "SOOD",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "east",
+    "t": "est",
+    "pron": "EHST",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "west",
+    "t": "vest",
+    "pron": "VEHST",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "uphill",
+    "t": "sus",
+    "pron": "SOOS",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "downhill",
+    "t": "jos",
+    "pron": "ZHOHS",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Taxi!",
+    "t": "Taxi!",
+    "pron": "TAH-ksee",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me to _____, please.",
+    "t": "Conduceți-mă la _____, vă rog.",
+    "pron": "CON-doo-cheh-tzee-muh lah _____, vuh ROHG",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "How much does it cost to get to _____?",
+    "t": "Cât costă pentru a ajunge la _____?",
+    "pron": "COOHT COH-stah PEHN-troo ah ah-ZHOON-jeh lah _____?",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me there, please.",
+    "t": "Conduceți-mă acolo, vă rog..",
+    "pron": "CON-doo-cheh-tzee-muh ah-KOH-loh, vuh ROHG",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Do you have any rooms available?",
+    "t": "Aveți camere libere?",
+    "pron": "ah-VEHTZ KAH-meh-reh LEE-beh-reh",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "How much is a room for one person/two people?",
+    "t": "Cât costa o cameră pentru o persoană / pentru doua persoane?",
+    "pron": "COOHT KOH-stah oh KAH-meh-ruh pehn-troo OH pehr-SWAH-nuh... / pehn-troo DOH-wuh pehr-SWAH-neh",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Does the room come with...",
+    "t": "Exista in camere...",
+    "pron": "ex-EES-tuh oon come-ereh...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bedsheets?",
+    "t": "...așternuturi?",
+    "pron": "ahsh-tehr-NOO-toor",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...another blanket?",
+    "t": "...încă o patură",
+    "pron": "OOHN-cuh oh PAH-too-ruh",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a bathroom?",
+    "t": "...baie?",
+    "pron": "BAY-yeh",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a telephone?",
+    "t": "...telefon?",
+    "pron": "teh-leh-FOHN",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a TV?",
+    "t": "...televizor?",
+    "pron": "teh-leh-vee-ZOHR",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "May I see the room first?",
+    "t": "Pot să văd camera întâi?",
+    "pron": "poht suh VUHD CAH-meh-rah oohn-TOOH-ee",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have anything quieter?",
+    "t": "Aveți ceva mai liniștit?",
+    "pron": "ah-VEHTZ CHEH-vah MAY LEE-nee-SHTEET",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bigger?",
+    "t": "...mai mare?",
+    "pron": "MAY MAH-reh",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cleaner?",
+    "t": "...mai curat?",
+    "pron": "MAY koo-RAHT",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cheaper?",
+    "t": "...mai ieftin?",
+    "pron": "MAY yef-TEEN",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "OK, I'll take the room.",
+    "t": "Bine. Vreau camera.",
+    "pron": "BEEN-eh. VRYOW KAH-meh-rah",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I will stay for one night.",
+    "t": "Eu rămân pentru o noapte.",
+    "pron": "Yeh-oo ruh-MOOHN PEHN-troo oh NWAHP-teh",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I will stay for _____ nights.",
+    "t": "Eu rămân ______ nopți. (YEH-oo ruh-MOOHN _____ NOHPTZ",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you suggest another hotel?",
+    "t": "Puteți recomanda alt hotel?",
+    "pron": "poo-TEHTZ reh-coh-MAHN-dah AHLT hoh-TEHL",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have a safe?",
+    "t": "Aveți seif?",
+    "pron": "ah-VETZ SEYF",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...lockers?",
+    "t": "...cuiere?",
+    "pron": "KOO-yeh-reh",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Is breakfast/supper included?",
+    "t": "Prețul include micul dejun / cină?",
+    "pron": "PREH-tzool een-KLOO-deh MEE-kool deh-ZHOON / CHEE-nuh",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "What time is breakfast/supper?",
+    "t": "La ce oră este micul dejun / cina?",
+    "pron": "lah CHEH OH-ruh ye-steh MEE-kool deh-ZHOON / CHEE-nah'",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Please clean my room.",
+    "t": "Curățați camera mea, vă rog.",
+    "pron": "koo-ruh-TZAHTZ CAH-meh-rah MYAH, vuh ROHG",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you wake me at _____?",
+    "t": "Puteți să mă treziți la _____?",
+    "pron": "poo-TEHTZ suh muh treh-ZEETZ lah _____?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I want to check out.",
+    "t": "Aș vrea să achit nota și să plec de la hotel. (ahsh VRYAH suh ah-KEET NOH-tuh shee suh PLEHK deh lah ho-TEHL; the vowel sound in “vrea” is like the “a” in the English “cat”.)",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you accept American/Australian/Canadian dollars?",
+    "t": "Acceptați dolari americani/canadieni/australieni?",
+    "pron": "ock-chep-TAHTS DOH-lah-ree ah-meh-ree-KAHN/kah-nah-dee-EHN/ah-oo-strah-lee-EHN?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept British pounds?",
+    "t": "Acceptați lire sterline?",
+    "pron": "ock-chep-TAHTS LEE-reh stehr-LEE-neh?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept credit cards?",
+    "t": "Acceptați cărți de credit?",
+    "pron": "ock-chep-TAHTS KUHRTZ deh CREH-deet?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change money for me?",
+    "t": "Puteți să schimbați bani pentru mine? or Puteți să schimbați valută pentru mine?",
+    "pron": "poo-TEHTS suh skim-BAHTZ BAHN PEHN-troo MEE-nay? / poo-TEHTS suh skim-BAHTZ vah-LOO-tah PEHN-troo MEE-nay?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get money changed?",
+    "t": "Unde pot să schimb bani? or Unde pot să schimb valuta?",
+    "pron": "OON-deh POHT suh SKIMB BAHN? / OON-deh POHT suh SKIMB vah-LOO-tah?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change a traveler's check for me?",
+    "t": "Puteți să schimbați un cec de calatorie pentru mine?",
+    "pron": "poo-TEHTS suh skim-BAHTZ oon CHECK deh cah-lah-TOH-ree-eh PEHN-troo MEE-nay?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get a traveler's check changed?",
+    "t": "Unde pot să schimb cecul de calatorie?",
+    "pron": "OON-deh POHT suh SKIMB CHE-cool deh cah-lah-TOH-ree-eh",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "What is the exchange rate?",
+    "t": "Cât este rata de schimb?",
+    "pron": "COOHT YES-teh RAH-tah deh SKIMB?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where is an automatic teller machine (ATM)?",
+    "t": "Unde este un bancomat?",
+    "pron": "OON-deh YES-teh OON BAHN-co-MAHT",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "A table for one person/two people, please.",
+    "t": "O masă pentru o persoană / pentru doua persoane, vă rog.",
+    "pron": "OH MAHSS-uh pehn-troo OH pehrss-WAH-nuh... / pehn-troo DOH-ah pehrss-WAH-neh, vuh ROHG",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look at the menu, please?",
+    "t": "Pot să văd meniul, vă rog?",
+    "pron": "POHT suh voohd MEH-nyool, vuh ROHG",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look in the kitchen?",
+    "t": "Pot să mă uit în bucătărie?",
+    "pron": "POHT suh muh OOYT oohn BOO-kah-teh-ree-eh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a house specialty?",
+    "t": "Aveți o specialitate a casei?",
+    "pron": "ah-VETZ oh speh-chee-ah-lee-TAH-teh ah KAH-sey",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a local specialty?",
+    "t": "Aveți o specialitate locală?",
+    "pron": "ah-VETZ oh speh-chee-ah-lee-TAH-teh loh-KAH-luh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I'm a vegetarian.",
+    "t": "Sunt vegetarian.",
+    "pron": "SOONT veh-jeh-tah-ree-AHN",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat pork.",
+    "t": "Nu mănânc carne de porc.",
+    "pron": "NOO muh-NUHNK CAR-neh deh POHRK",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat beef.",
+    "t": "Nu mănânc carne de vită.",
+    "pron": "NOO muh-NUHNK CAR-neh deh VEE-tah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I only eat kosher food.",
+    "t": "Mănânc numai hrană cușer.",
+    "pron": "muh-NUHNK NOO-MY H'RAHUN-uh KOOH-sher",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can you make it \"lite\", please?",
+    "t": "Puteți să o faceți mai puțin grasă, vă rog?",
+    "pron": "poo-TETS suh oh FAH-chetz my poo-TZIN GRAH-suh, vuh ROHG?",
+    "note": "i.e. less oil/butter/lard",
+    "section": "Eating"
+   },
+   {
+    "en": "fixed-price meal",
+    "t": "meniu fix",
+    "pron": "MEN-ee-oo FIX",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "à la carte",
+    "t": "a la carte",
+    "pron": "a la KART",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "breakfast",
+    "t": "micul dejun",
+    "pron": "MEE-kool deh-ZHOON",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "lunch",
+    "t": "dejun",
+    "pron": "deh-ZHOON",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "supper",
+    "t": "cină",
+    "pron": "CHEE-nuh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want _____.",
+    "t": "Vreau _____.",
+    "pron": "VROW",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "More politely, comparable to \"I would like\"",
+    "t": "Aș vrea (AHSH VRAA; this last vowel sound is like the \"a\" in the English word \"cat\")",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want a dish containing _____.",
+    "t": "Vreau o mâncare care conține _____.",
+    "pron": ".VROW oh muhn-KAH-reh KAH-reh con-TZEEN-eh _____",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "chicken",
+    "t": "pui",
+    "pron": "POOY",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "duck",
+    "t": "rață",
+    "pron": "RAH-tzuh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beef",
+    "t": "carne de vită",
+    "pron": "CAR-neh deh VEE-tah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "fish",
+    "t": "pește",
+    "pron": "PESHT-teh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "ham",
+    "t": "jambon or șuncă",
+    "pron": "zhahm-BOHN, SHOON-kuh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "sausage",
+    "t": "cârnați",
+    "pron": "kuhr-NATZ",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "cheese",
+    "t": "brânză",
+    "pron": "BROOHN-zah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "eggs",
+    "t": "ouă",
+    "pron": "O-uh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salad",
+    "t": "salată",
+    "pron": "sa-LAH-tah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) vegetables",
+    "t": "legume (proaspăte)",
+    "pron": "leh-GOO-meh (proh-ah-SPUH-teh)",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tomatoes",
+    "t": "roșii or tomate",
+    "pron": "ROH-shee, to-MA-teh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "mushrooms",
+    "t": "ciuperci",
+    "pron": "choo-PEHRCH",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) fruit",
+    "t": "fructe (proaspete)",
+    "pron": "FROOK-teh (proh-ah-SPEH-teh)",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "bread",
+    "t": "pâine",
+    "pron": "pooh-EEN-eh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "toast",
+    "t": "pâine prăjită",
+    "pron": "pooh-EEN-eh pruh-JEE-tuh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "noodles",
+    "t": "tăiței",
+    "pron": "tuh-EE-tsay",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "rice",
+    "t": "orez",
+    "pron": "ohr-EZZ",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beans",
+    "t": "fasole",
+    "pron": "fah-SOH-leh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a glass of _____?",
+    "t": "(literally: I would like...): Aș dori un pahar de _____.",
+    "pron": "AHsh dohr oohn puh-HAR deh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a cup of _____?",
+    "t": "(literally: I would like...)Aș dori o ceașcă de _____.",
+    "pron": "AHsh dohr o CHEE-ah-shkuh deh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a bottle of _____?",
+    "t": "(literally: I would like...)Aș dori o sticlă de _____.",
+    "pron": "AHsh dohr o STIK-lah deh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "coffee",
+    "t": "cafea",
+    "pron": "kaf-AA",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": "ceai",
+    "pron": "CHY",
+    "note": "drink",
+    "section": "Eating"
+   },
+   {
+    "en": "juice",
+    "t": "suc",
+    "pron": "SOOK",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(bubbly) water",
+    "t": "apă minerală",
+    "pron": "AH-puh mee-neh-RAH-lah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(still) water",
+    "t": "apă plată",
+    "pron": "AH-puh PLAH-tah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "water",
+    "t": "apă",
+    "pron": "AH-puh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beer",
+    "t": "bere",
+    "pron": "BEH-reh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "red/white wine",
+    "t": "vin roșu/alb",
+    "pron": "VEEN ROH-shoo / AHLB",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have some _____?",
+    "t": "(literally: I would like...) Aș dori niște _____?",
+    "pron": "AHsh doh-REE nish-TEH ____?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salt",
+    "t": "sare",
+    "pron": "SAH-reh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "black pepper",
+    "t": "piper",
+    "pron": "PEE-pehr",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "butter",
+    "t": "unt",
+    "pron": "OONT",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Eat well",
+    "t": "Poftă bună (\"PAUF-tuh BOO-nuh\")",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Excuse me, waiter?",
+    "t": "Ospătar!",
+    "pron": "os-puh-TAHR",
+    "note": "getting attention of waiter",
+    "section": "Eating"
+   },
+   {
+    "en": "I'm finished.",
+    "t": "Sunt gata.",
+    "pron": "SOONT gah-tah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "It was delicious.",
+    "t": "A fost delicios.",
+    "pron": "ah fohst deh-lee-CHOHSS",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Please clear the plates.",
+    "t": "Puteți să strangeti farfuriile.",
+    "pron": "POOH-tehtz suh STRUHN-getz far-FOOH-ree-leh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "The check, please",
+    "t": "\"Nota (de plată), vă rog\"",
+    "pron": "NO-tah day PLAT-tuh, vuh ROHG",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Do you serve alcohol?",
+    "t": "Serviți alcool?",
+    "pron": "ser-VEETZ al-KOHL",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Is there table service?",
+    "t": "Este serviciu la masă?",
+    "pron": "YEHS-teh seer-VEE-choo lah MAH-suh?",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A beer/two beers, please.",
+    "t": "O bere / două beri, vă rog.",
+    "pron": "oh BEH-reh / DOH-uh BEHR, vuh ROHG",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A glass of red/white wine, please.",
+    "t": "Un pahar de vin roșu/alb, vă rog",
+    "pron": "oohn pah-HAHR deh VEEN ROH-shoo / AHLB, vuh ROHG",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A pint, please.",
+    "t": "Romania doesn't use pints, but you'll get 0.88 pint (literally, 'half a liter') if you order: Jumătate de litru, vă rog.",
+    "pron": "JOO-muh-TAH-teh de LEE-troo, vuh ROHG",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A bottle, please.",
+    "t": "O sticlă, vă rog.",
+    "pron": "oh STIK-luh, vuh ROHG",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "_____ (hard liquor) and _____ (mixer), please.",
+    "t": "_____ și _____, vă rog.",
+    "pron": "vuh ROHG'",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "whiskey",
+    "t": "whisky",
+    "pron": "WHEESS-kee",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "vodka",
+    "t": "vodka",
+    "pron": "VOHD-kah",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "rum",
+    "t": "rom",
+    "pron": "ROHM",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "water",
+    "t": "apă",
+    "pron": "AH-puh",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "club soda",
+    "t": "sifon",
+    "pron": "see-FOHN",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "tonic water",
+    "t": "apă tonică",
+    "pron": "AH-puh TOH-nee-kuh",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "orange juice",
+    "t": "suc de portocale",
+    "pron": "SOOK deh POHR-to-KAHL-eh",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Coke",
+    "t": "cola",
+    "pron": "KOH-lah",
+    "note": "soda",
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have any bar snacks?",
+    "t": "Aveți ceva gustări?",
+    "pron": "ah-VEHTS CHEH-vah goo-STUHR?",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "One more, please.",
+    "t": "Încă unu, vă rog; also \"Încă una, vă rog\" (depends on the gender, this would be feminine)",
+    "pron": "OOHN-kah OOHN-oo vuh ROHG / OOHN-kah OOHN-ah vuh ROHG",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Another round, please.",
+    "t": "Încă o serie, vă rog.",
+    "pron": "OOHN-kah oh SEH-ree-eh, vuh ROHG",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "When is closing time?",
+    "t": "Când se închide barul ăsta?",
+    "pron": "COOHND seh uhn-KEE-deh BAH-rool AHS-ta",
+    "note": "literally, \"When does this bar close?\"",
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have this in my size?",
+    "t": "Aveți asta în măsura mea?",
+    "pron": "ah-VEHTS AHS-tah oohn MUH-soo-ruh MEH-uh?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "How much is this?",
+    "t": "Cât costă asta?",
+    "pron": "COOHT KOHS-tah AHS-tah?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "That's too expensive.",
+    "t": "Este prea scump.",
+    "pron": "YES-teh PRAA SCOOMP",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Would you take _____?",
+    "t": "Ați accepta _____?",
+    "pron": "ahtz ahk-chehp-TAH _____?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "expensive",
+    "t": "scump",
+    "pron": "SCOOMP",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "cheap",
+    "t": "ieftin",
+    "pron": "yef-TEEN",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I can't afford it.",
+    "t": "Nu-mi permit.",
+    "pron": "NOOM pehr-MEET",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I don't want it.",
+    "t": "Nu vreau aceasta.",
+    "pron": "noo VREH-ow ah-CHA-stuh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "You're cheating me.",
+    "t": "Mă înșelați.",
+    "pron": "muh uhn-sheh-LAHTS",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I'm not interested.",
+    "t": "Nu sunt interesat.",
+    "pron": "noo soont een-teh-reh-SAHT",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "Bine, îl iau.; also \"Bine, o iau\" (depends on the gender, this would be feminine)",
+    "pron": "bee-neh, uhl YA-oo.",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Can I have a bag?",
+    "t": "Îmi puteți da o pungă?",
+    "pron": "UHM poo-TEH-tzee duh oh POON-guh ?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Do you ship (overseas)?",
+    "t": "Trimiteți (în străinătate)?",
+    "pron": "tree-ME-teh-tz(oohn strah-ee-nuh-TAH-teh)?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I need...",
+    "t": "Am nevoie de...",
+    "pron": "AHM neh-VOY-eh deh...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...toothpaste.",
+    "t": "...pastă de dinți.",
+    "pron": "PAH-stuh deh DEENTS",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a toothbrush.",
+    "t": "...periuță de dinți.",
+    "pron": "peh-ree-OO-tsuh deh DEENTS",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...tampons.",
+    "t": "...tampoane.",
+    "pron": "tam-POAH-neh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...soap.",
+    "t": "...săpun.",
+    "pron": "suh-POON",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...shampoo.",
+    "t": "...șampon.",
+    "pron": "shahm-POHN",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...pain reliever.",
+    "t": "anti-inflamator/calmant/analgezic",
+    "pron": "ahnt-eehn-FLAH-mah-tohr/kahl-MAHNT/ahn-ahl-JEH-zzeek",
+    "note": "e.g., aspirin or ibuprofen",
+    "section": "Shopping"
+   },
+   {
+    "en": "...cold medicine.",
+    "t": "...medicamente de răceală.",
+    "pron": "meh-dee-cah-MEN-teh deh ruh-CHA-luh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...stomach medicine.",
+    "t": "...medicamente de stomac.",
+    "pron": "meh-dee-cah-MEN-teh deh stoe-MACK",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a razor.",
+    "t": "o lamă de ras.",
+    "pron": "oh lah-MUH deh RAHS",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an umbrella.",
+    "t": "...o umbrelă.",
+    "pron": "oh oom-BREH-luh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...sunblock lotion.",
+    "t": "...cremă solară/cremă pentru protecție solară",
+    "pron": "CREH-muh soh-LAH-ruh/ CREH-muh PEHN- trooh proh-tehc-tzee-eh soh-LAH-ruh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a postcard.",
+    "t": "...o carte poștală/vedere",
+    "pron": "oh Car-TEH poe-SHTA-luh/ veh-DEH-reh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...postage stamps.",
+    "t": "...timbre",
+    "pron": "TEAM-breh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...batteries.",
+    "t": "...baterii",
+    "pron": "baah-TEH-ree",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...writing paper.",
+    "t": "...hârtie de scris.",
+    "pron": "hoohr-TEE-eh deh SCREESS",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a pen.",
+    "t": "un stilou / un pix",
+    "pron": "OOHN stee-LOW / OOHN PEEKS",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language books.",
+    "t": "...cărți în limba engleză.",
+    "pron": "KAHR-tzee oohn LEEM-bah een-GLEHZ-ah",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language magazines.",
+    "t": "...reviste în limba engleză.",
+    "pron": "reh-VEES-teh oohn LEEM-bah een-GLEHZ-ah",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-language newspaper.",
+    "t": "...un ziar în limba engleză.",
+    "pron": "uhn zee-AHR oohn LEEM-bah een-GLEHZ-ah",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a Romanian-English dictionary.",
+    "t": "...un dicționar român-englez.",
+    "pron": "OOHN deek-tsee-oh-NAHR ro-MOOHN ehn-GLEHZ",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I want to rent a car.",
+    "t": "Aș dori să închiriez o mașină.",
+    "pron": "AH-sh doh-REE sah uhn-KEE-ree-ehz o mah-SHEE-nah...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Can I get insurance?",
+    "t": "Pot obține asigurare?",
+    "pron": "pot ohb-tseen-eh ah-see-goo-RAH-reh?",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "stop",
+    "t": "STOP",
+    "pron": null,
+    "note": "on a street sign",
+    "section": "Driving"
+   },
+   {
+    "en": "one way",
+    "t": "sens unic",
+    "pron": "SEHNS oo-NEEK",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "yield",
+    "t": "cedează trecerea",
+    "pron": "cheh-DAA-zah treh-CHER-aa",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "no parking",
+    "t": "Nu parcați",
+    "pron": "noo pahr-KATS",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "speed limit",
+    "t": "viteza maximă",
+    "pron": "vee-TEH-zah MAH-ksee-mah",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "gas (petrol) station",
+    "t": "stație de benzină",
+    "pron": "STAHTS-see-eh deh ben-ZEE-nuh",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "petrol",
+    "t": "benzină",
+    "pron": "ben-ZEE-nuh",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "diesel",
+    "t": "motorină",
+    "pron": "moh-toh-REE-nah",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "detour",
+    "t": "ocolire",
+    "pron": "oh-mike-LEE-reh",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "I haven't done anything wrong.",
+    "t": "N-am facut nimic rău/greșit.",
+    "pron": "NAHM fah-COOT nee-MEEC RUH-oh/GREH-sheet",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "It was a misunderstanding.",
+    "t": "A fost o neînțelegere.",
+    "pron": "AH fohst oh neh-uhn-tzeh-leh-geh-reh",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Where are you taking me?",
+    "t": "Unde mă duceți?",
+    "pron": "OON-deh muh DOOH-chets",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Am I under arrest?",
+    "t": "Sunt arestat?",
+    "pron": "SOONT ah-rest-AHT",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I am an American/Australian/British/Canadian citizen.",
+    "t": "Sunt cetățean american/canadian/australian/britanic.",
+    "pron": "SOONT cheh-tuh-tseh-AHN ah-meh-ree-KAHN/kah-nah-dee-AHN/ah-oo-strah-lee-AHN/bree-TAH-nik",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to the American/Australian/British/Canadian consulate.",
+    "t": "Vreau să vorbesc cu consulatul american/canadian/australian/britanic.",
+    "pron": "VROW suh vohr-BESK/vor-BEE koo COHN-soo-LAH-tool ah-meh-ree-KAHN/kah-nah-dee-AHN/ah-oo-strah-lee-AHN/bree-TAH-nik",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to the American/Australian/British/Canadian embassy.",
+    "t": "Vreau să vorbesc cu ambasada americană/canadiană/australiană/britanică.",
+    "pron": "VROW suh vohr-BESK/vor-BEE koo AHM-bah-SAH-dah ah-meh-ree-KAHN-uh/kah-nah-dee-AHN-uh/ah-oo-strah-lee-AHN-uh/bree-TAH-nik-uh",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to a lawyer.",
+    "t": "Vreau să vorbesc cu un avocat.",
+    "pron": "VROW suh vohr-BESK/vor-BEE koo oohn ah-voh-CAHT",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Can I just pay a fine now?",
+    "t": "Aș putea să plătesc/plăti doar o amendă acum?",
+    "pron": "AH-sh poo-TEAH sah plah-TEH-sk/plah-TEE DOO-arr oh ah-MEN-duh ah-COOM?",
+    "note": null,
+    "section": "Authority"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

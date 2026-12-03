@@ -1,0 +1,362 @@
+{
+ "id": "glv",
+ "name": "Manx",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "gv",
+ "countries": [
+  {
+   "name": "Isle of Man",
+   "iso2": "IM",
+   "share": 1.8,
+   "cldrStatus": "official",
+   "url": "https://en.wikivoyage.org/wiki/Isle_of_Man",
+   "rev": 5364622,
+   "respect": [
+    "People from the Isle of Man are called \"Manx\". Don't call them British, and never ever English.",
+    "The Isle of Man is fairly socially conservative, has attracted like-minded settlers, and lacks the ethnic diversity of the UK. Its more repressive legislation has been repealed, but social attitudes linger. However, businesses welcome the raucous motley crowds that follow the TT, and anyone that doesn't like them stays home, twitching the net curtains.",
+    "There is a mythology that the word \"rat\" is unlucky here, say \"longtail\" or some such euphemism. This is a modern meme, with a bogus legend of a rat spoiling a medieval event. Do not hesitate to name the beast if it scurries across your accommodation or shows its fuzzy face on the Calf of Man, where an eradication programme is under way."
+   ],
+   "talk": [
+    "English is spoken by all. Manx is not likely to be heard — there isn't a Gaeltacht as in Ireland or Scotland — though the government is trying to promote it, and in one primary school Manx is the language of instruction. You'll see many street signs in Manx."
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Manx Gaelic phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Manx_Gaelic_phrasebook",
+  "rev": 5297915,
+  "pronunciation": [
+   "The Manx spelling system is quite different from either Irish or Scottish Gaelic, particularly the vowels and in the way it uses auxiliary letters. English speakers will find the Manx spelling system considerably easier than that of Irish or Scottish Gaelic.",
+   "a â: (Short) Like \"a\" in \"cat\", (with circumflex) like \"a\" in \"pale\".",
+   "e ê: Like \"e\" in \"bed\", (with circumflex) like \"ea\" in \"fear\".",
+   "i î: Like \"i\" in \"pin\".",
+   "o ô: Like \"o\" in \"hot\", (with circumflex) like \"oa\" in \"moat\".",
+   "u: Like \"a\" in \"cat\" or \"o\" in \"hot\".",
+   "w: Like \"u\" in \"put\".",
+   "y: Like \"u\" in \"hut\" or \"i\" in \"bird\". The word y is pronounced like the \"e\" in \"bed\".",
+   "b: Like \"b\" in \"bat\".",
+   "c: Like \"c\" in \"cat\".",
+   "ch: Like \"ch\" in \"Bach\".",
+   "d: Like \"d\" in \"door\".",
+   "f: Like \"f\" in \"feet\".",
+   "g: Like \"g\" in \"get\".",
+   "h: Like \"h\" in \"hot\".",
+   "l: Like \"l\" in \"late\".",
+   "m: Like \"m\" in \"mud\".",
+   "n: Like \"n\" in \"no\".",
+   "p: Like \"p\" in \"park\".",
+   "ph: Like \"ph\" in \"philosopher\".",
+   "r: Like \"r\" in \"run\" but slightly trilled.",
+   "s: Like \"s\" in \"sat\".",
+   "t: Like \"t\" in \"trip\".",
+   "aa, ea, ai: Like \"ea\" in \"fear\".",
+   "ae, oi: Like \"i\" in \"pin\".",
+   "au, aw, ou, ow: Like \"oo\" in \"food\".",
+   "ay, ei: Like \"e\" in \"bed\".",
+   "ee, iy: Like \"ee\" in \"feet\".",
+   "eo: Like \"ayo\" in \"mayonnaise\".",
+   "eu, iu, ew, iw: Like \"you\".",
+   "ia: Like \"ia\" in \"Victoria\".",
+   "ie: Like \"igh\" in \"high\".",
+   "io: Like \"yo\" in \"yoke\".",
+   "oa, ua, wa: Like \"wha\" in \"whack\".",
+   "oe: Like \"owe\" in \"mower\".",
+   "oh: Like \"oo\" in \"door\".",
+   "oo: Like \"oo\" in \"food\".",
+   "ui, wi: Like \"wi\" in \"with\".",
+   "çh: Like \"ch\" in \"cheese\".",
+   "gh: Like \"ch\" in \"Bach\".",
+   "lh, ll: Like \"lj\" in \"Ljubljana\".",
+   "qu: Like \"c\" in \"cat\".",
+   "rr: Like \"r\" in \"run\" but slightly trilled.",
+   "sh: Like \"sh\" in \"she\".",
+   "ss: Like \"ss\" in \"likeness\".",
+   "th: Like \"t\" in \"trip\".",
+   "aie, eie, eue, oie: Like \"ea\" in \"yeah\".",
+   "aue, iwe, oue: Like \"we\" in \"wet\".",
+   "eau, eoi: Like \"ai\" in \"air\".",
+   "iau: Like \"oo\" in \"food\".",
+   "ieu, iou: Like \"yew\".",
+   "uiy: Like \"we\".",
+   "woa: Like \"wha\" in \"whack\".",
+   "çh: Like \"ch\" in \"cheese\".",
+   "gh, ght: Like \"ch\" in \"bach\".",
+   "iooa: Like \"You what?\" without the \"t\"."
+  ],
+  "register": [
+   "Manx Gaelic (Gaelg) is a language from the Isle of Man. It is mostly only used by the minority of the Manx population who can speak it amongst themselves. A minority of road signs are bilingual, but most place names are in Manx or derive from the language. The language is rarely heard in public except in formal situations such as Tynwald Day and on radio shows for Manx speakers. Manx, in common with Scottish Gaelic, is closely related to Irish, and shares most of its vocabulary and grammar with these languages. Whilst it shares common grammatical features with Welsh, Cornish and Breton it shares very little common vocabulary with these languages. There is one Manx medium primary school in the Isle of Man, and most children on the Isle of Man learn some Manx in primary school. Provision for Manx in secondary school is limited, the number of speakers being far higher in schools with strong community links and the highest academic achievement. All native speakers are bilingual (or multilingual)."
+  ],
+  "phrases": [
+   {
+    "en": "OPEN",
+    "t": "Foshlit",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "CLOSED",
+    "t": "Dooint",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "ENTRANCE",
+    "t": "Entreilys",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "EXIT",
+    "t": "Dorrys magh",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "PUSH",
+    "t": "Seiy",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "PULL",
+    "t": "Tayrn",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "TOILET",
+    "t": "Premmee / Thie veg",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "MEN",
+    "t": "Deiney",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "WOMEN",
+    "t": "Mraane",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "FORBIDDEN",
+    "t": "Neulhiggit",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "Hoi bhoy!",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "Hai.",
+    "pron": null,
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "Kys t'ou?",
+    "pron": "?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Fine, thank you.",
+    "t": "Braew, gura mie ayd. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "Cre'n ennym t'ort?",
+    "pron": "?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "My name is ______.",
+    "t": "Ta'n ennym orrym ______. (Formal): OR / Mish _____. (Informal) / OR / She _______ t'orrym.",
+    "pron": "_____ .",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Nice to meet you.",
+    "t": "S'mie lhiam çheet dty whail. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please.",
+    "t": "My sailt ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you.",
+    "t": "Gura mie ayd. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "You're welcome.",
+    "t": "She dty vea. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes.",
+    "t": "Ta. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No.",
+    "t": "Cha nel. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Hey bhoy! / Ya! ()",
+    "pron": null,
+    "note": "getting attention",
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Gow my leshtal. ()",
+    "pron": null,
+    "note": "begging pardon",
+    "section": "Basics"
+   },
+   {
+    "en": "I'm sorry.",
+    "t": "S'olk lhiam. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "Slane. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "Bai. ()",
+    "pron": null,
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "I can't speak Manx [well].",
+    "t": "Cha nel monney Gaelg aym",
+    "pron": "[]",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak English?",
+    "t": "Vel Baarle ayd?",
+    "pron": "?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Is there someone here who speaks English?",
+    "t": "Vel peiagh erbee aynshoh toiggal Baarle",
+    "pron": "?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Help!",
+    "t": "Cooin Lhiam",
+    "pron": "!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Look out!",
+    "t": "Er dty hwoaie!",
+    "pron": "!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning.",
+    "t": "Moghrey mie!. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good evening.",
+    "t": "Fastye mie. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night.",
+    "t": "Oie vie. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night",
+    "t": "Oie vie, caddill dy mie. ()",
+    "pron": null,
+    "note": "to sleep",
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand.",
+    "t": "Cha nel mee toiggal. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where is the toilet?",
+    "t": "C'raad ta'n premmee? ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

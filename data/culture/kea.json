@@ -1,0 +1,28 @@
+{
+ "id": "kea",
+ "name": "Cape Verdean Creole",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "kea",
+ "countries": [
+  {
+   "name": "Cape Verde",
+   "iso2": "CV",
+   "share": 91,
+   "cldrStatus": null,
+   "url": "https://en.wikivoyage.org/wiki/Cape_Verde",
+   "rev": 5443723,
+   "respect": [
+    "People are polite and friendly. It is good to buy something, but important to bargain."
+   ],
+   "talk": [
+    "The official language is Portuguese, used in all official publications and announcements as well as in business, media and schools, but the local language is Cape Verdean Creole (Kriolu kabuverdianu), a Portuguese-based creole language with 90-95% of the words from Portuguese and the rest mainly from West African languages. It is divided into 9 dialects spoken on various parts of the country. Even though Kriolu is comprehensible to a skilled Portuguese-speaker, almost all people can also speak Portuguese as a second language. A considerable number of Cape Verdeans also speak English; basically, Kriolu is your first option, Portuguese second, English third.",
+    "It is a good idea to know some Kriolu or at least Portuguese, since even though young urban people are often quite proficient in English, this does not apply to old and rural people, and even those who can speak English will highly appreciate any attempt you do to speak Kriolu or Portuguese."
+   ]
+  }
+ ],
+ "phrasebook": null,
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

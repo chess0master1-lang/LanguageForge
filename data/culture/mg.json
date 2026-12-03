@@ -1,0 +1,2521 @@
+{
+ "id": "mg",
+ "name": "Malagasy",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "mg",
+ "countries": [
+  {
+   "name": "Madagascar",
+   "iso2": "MG",
+   "share": 90,
+   "cldrStatus": "official",
+   "url": "https://en.wikivoyage.org/wiki/Madagascar",
+   "rev": 5429765,
+   "respect": [
+    "Everyday life in Madagascar is regulated by numerous fady (taboos) which vary from one region to another. They can forbid foods (lemur, turtle, beef), wearing clothes of a particular colour, bathing in a river or a lake, etc. Observance of \"Fady\" is mostly limited to rural areas, as tourists will most likely not encounter this problem if they stay in the main towns. However, there are Fadys in places such as Antananarivo but most vazaha are exempt.",
+    "Fady are attributed to ancestors, to whom Malagasy adopt a respectful attitude whatever their religion. It is safest to respect these prohibitions and not violate them, even if you feel they don't make sense. Inform yourself about local fady when you arrive in a new place.",
+    "When addressing anyone older than you or in a position of authority (e.g. police, military, customs officials), use the word \"tompoko (toom-pook)\" the same way you would use \"Sir\" or \"Ma'am\" in English. Respect for elders and authority figures is important in Madagascar.",
+    "Do not ever take photos of a tomb without permission. Always ask permission before taking photos. Also, if you go to a remote village or hamlet it is fomba or tradition that you first meet with the head of the village if you have business in the village. Meeting this person can save you a lot of time if you have work to do there."
+   ],
+   "talk": [
+    "The entire island speaks one language: Malagasy, an Austronesian language. \"Malagasy\" refers to both the language and the people of the island. Because the island is so large, there are many different dialects. The Merina dialect is the \"Official Malagasy\" of the island and is spoken around the highlands of Antananarivo. Most Malagasy, however, speak Merina across the island. Attempts by foreigners to learn and speak Malagasy are liked and encouraged by the Malagasy people. Today, Malagasy is the daily language spoken by 98% of the population in Madagascar, and since 1972, Malagasy has been used as the language of instruction in some schools. As an Austronesian language, Malagasy is more closely related to languages spoken in maritime Southeast Asia and the Pacific islands than to other African languages.",
+    "French is the second official language of Madagascar, and most individuals encountered in parks and other touristy areas will speak fluent French.",
+    "English is increasingly common and many hotels and parks will have at least a few English-speaking staff. Italian, German, Spanish and Japanese are understood to a lesser extent in areas where tourists are likely to visit.",
+    "Some basic Malagasy vocabulary that will help relate to the Malagasy people (there are many different regional versions of the Malagasy language across the country):"
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Malagasy phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Malagasy_phrasebook",
+  "rev": 5231072,
+  "pronunciation": [
+   "a: as in \"father\", except that ao, oa are like 'oa' in \"broad\"",
+   "e: as in \"egg\"",
+   "i: as in \"sari\"",
+   "o: as in \"rule\", except that ô, ao, oa are like 'oa' in \"broad*",
+   "y: as in \"any\"",
+   "Malagasy doesn't use C, W, Q or X (and uses Y only as a vowel).",
+   "b: as in \"be\"",
+   "d: as \"do\", except that dr is like 'j' in \"joy\"",
+   "f: as in \"fee\"",
+   "g: as in \"go\"",
+   "h: as in \"hi\"",
+   "j: like 'ds' in \"ads\"",
+   "k: as in \"sky\"",
+   "l: as in \"lie\"",
+   "m: as in \"me\"",
+   "n: as in \"no\"",
+   "p: as in \"spy\"",
+   "r: trilled as in Scottish English",
+   "s: as in \"see\"",
+   "t: as in \"stay\", except that tr is like 'ch' in \"chew\"",
+   "v: as in \"view\"",
+   "z: as in \"zoo\""
+  ],
+  "register": [],
+  "phrases": [
+   {
+    "en": "Hello.",
+    "t": "Salama. (like Arabic 'Salaam') Manao ahoana. (Manow-OWN)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "Mbola tsara.",
+    "pron": "mm-BOOL-uh TSAR-uh",
+    "note": "informal, used mainly in the North",
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "Inona vaovao?",
+    "pron": "ee-nan vow-vow",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Sir/Madam",
+    "t": "tompoko",
+    "pron": "TOOM-pook",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Fine, thank you.",
+    "t": "Tsara be.",
+    "pron": null,
+    "note": "literally 'very good'",
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "Inona ny anaranao?",
+    "pron": "ee-new-na knee a-nair-a-now",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "My name is ______ ny aranako.",
+    "t": "______. (______ knee anaRAkoo.)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Nice to meet you.",
+    "t": "Faly mahafantatra anao ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please.",
+    "t": "azafady.",
+    "pron": "az-a-fad",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where do you come from?",
+    "t": "Avy aiza ianao?",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your nationality?",
+    "t": "Firenena inona no niavinao?",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Are you foreigner?",
+    "t": "Vahiny ve ianao?",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes, I am.",
+    "t": "Eny, Tompoko!",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No, I am not.",
+    "t": "Tsia, Tompoko!",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Welcome!",
+    "t": "Tongasoa!",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you.",
+    "t": "Misaotra.",
+    "pron": "meesh-OW-truh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "You're welcome.",
+    "t": "tsy misy fisaorana ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes.",
+    "t": "Eny. although 'yoh' is more widely used",
+    "pron": "Any",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No.",
+    "t": "Tsia. although 'ahh' is more widely used",
+    "pron": "Tseeya",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Azafady-o ()",
+    "pron": null,
+    "note": "getting attention",
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Aza fady. ()",
+    "pron": null,
+    "note": "begging pardon",
+    "section": "Basics"
+   },
+   {
+    "en": "I'm sorry. Aza fady",
+    "t": ". () formal = miala tsiny",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "Veloma.",
+    "pron": "ve-LOOMa",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "Zay a. ()",
+    "pron": null,
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "I can't speak Malagasy [well].",
+    "t": "Tsy mahay teny malagasy aho",
+    "pron": "tsy MA-high tain-NEY malagasy AH-oh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Help!",
+    "t": "Vonjeo!",
+    "pron": "!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Look out!",
+    "t": "Masiaka! (Mash-YUCK)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Go away!",
+    "t": "Mandehana! (man-day-HAN)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning.",
+    "t": "Salama e. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good evening.",
+    "t": "Salama. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night.",
+    "t": ". Salama()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night",
+    "t": "Tafandria mandry. ()",
+    "pron": null,
+    "note": "to sleep",
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand.",
+    "t": "Tsy azoko. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where is the toilet?",
+    "t": "Aiza Toilety",
+    "pron": "Aizuh twal-YET-ee",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "and",
+    "t": "sy",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "the",
+    "t": "ny",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "there is",
+    "t": "misy",
+    "pron": "mees",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "nothing, not",
+    "t": "tsy",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I don't have anything",
+    "t": "tsy misy",
+    "pron": "tsee-mees",
+    "note": "literally there is not, can be used as a reply to beggars",
+    "section": "Basics"
+   },
+   {
+    "en": "Who are you?",
+    "t": "Iza moa ianao?",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I am _____",
+    "t": "Izaho no/dia _______",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Go away!",
+    "t": "Mandehana (\"man-day-HAN\")",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Beware of dog",
+    "t": "Alika masiaka (\"a-LEEK-ya mash-YUK\")",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Dead End",
+    "t": "Tsy azo aleha.",
+    "pron": null,
+    "note": null,
+    "section": "Warnings"
+   },
+   {
+    "en": "Do not enter",
+    "t": "Tsy azo idirana.",
+    "pron": null,
+    "note": null,
+    "section": "Warnings"
+   },
+   {
+    "en": "Zone under security",
+    "t": "Toerana voaaro.",
+    "pron": null,
+    "note": null,
+    "section": "Warnings"
+   },
+   {
+    "en": "No smoking",
+    "t": "Tsy azo ifohana sigara.",
+    "pron": null,
+    "note": null,
+    "section": "Warnings"
+   },
+   {
+    "en": "Respect the cleanness",
+    "t": "Hajao ny fahadiovana.",
+    "pron": null,
+    "note": null,
+    "section": "Warnings"
+   },
+   {
+    "en": "Hello!",
+    "t": "AllO!",
+    "pron": null,
+    "note": null,
+    "section": "Calling"
+   },
+   {
+    "en": "Who is it please?",
+    "t": "Iza io azafady?",
+    "pron": null,
+    "note": null,
+    "section": "Calling"
+   },
+   {
+    "en": "It is a pleasure to acquire you.",
+    "t": "Faly mandary anao.",
+    "pron": null,
+    "note": null,
+    "section": "Calling"
+   },
+   {
+    "en": "1",
+    "t": "iray",
+    "pron": "I-yrah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2",
+    "t": "roa",
+    "pron": "ROU-ah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "3",
+    "t": "telo",
+    "pron": "TEH-lou",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "4",
+    "t": "efatra",
+    "pron": "EH-fatreh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "5",
+    "t": "dimy",
+    "pron": "DE-mey",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "6",
+    "t": "enina",
+    "pron": "EH-ne",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "7",
+    "t": "fito",
+    "pron": "FEE-tou",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "8",
+    "t": "valo",
+    "pron": "VAH-lou",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "9",
+    "t": "sivy",
+    "pron": "SI-vi",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10",
+    "t": "folo",
+    "pron": "FOU-lou",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "11",
+    "t": "raikambin'ny folo",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "12",
+    "t": "roambin'ny folo",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "13",
+    "t": "teloambin'ny folo",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "14",
+    "t": "efatrambin'ny folo",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "15",
+    "t": "dimiambin'ny folo",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "16",
+    "t": "eninambin'ny folo",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "17",
+    "t": "fitoambin'ny folo",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "18",
+    "t": "valoambin'ny folo",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "19",
+    "t": "siviambin'ny folo",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "20",
+    "t": "roambolo",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "21",
+    "t": "iraikiambiroapolo",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "22",
+    "t": "roambiroapolo",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "23",
+    "t": "teloambiroapolo",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "30",
+    "t": "telompolo",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "40",
+    "t": "efapolo",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "50",
+    "t": "dimampolo",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "60",
+    "t": "enimpolo",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "70",
+    "t": "fitompolo",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "80",
+    "t": "valompolo",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "90",
+    "t": "sivifolo",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100",
+    "t": "zato",
+    "pron": "ZAH-tou",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "200",
+    "t": "roanjato",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "300",
+    "t": "telonjato",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1000",
+    "t": "arivo like in Antananarivo which means \"city of the thousand\"",
+    "pron": "ah-REE-voo",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2000",
+    "t": "roa arivo",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10,000",
+    "t": "iray alina",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100,000",
+    "t": "iray etsy",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000",
+    "t": "iray tapitr'isa",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "Number __",
+    "t": "nomerao __",
+    "pron": null,
+    "note": "train, bus, etc.",
+    "section": "Numbers"
+   },
+   {
+    "en": "Half.",
+    "t": "sasany, antsasany, tapany",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "Less.",
+    "t": "latsaka",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "More.",
+    "t": "mihoatra",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "Now",
+    "t": "izao, ankehitriny",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "Very late",
+    "t": "avy eo, aoriana",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "Before",
+    "t": "talohany",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "Morning",
+    "t": "maraina",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "In the morning",
+    "t": "ny marainany",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "Afternooni",
+    "t": "tolak'andro",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "Evening",
+    "t": "hariva",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "In the evening",
+    "t": "ny ariva",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "Night",
+    "t": "alina",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "One o'clock in the morning",
+    "t": "iray ora maraina",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "Two o'clock in the morning",
+    "t": "roa ora maraina",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "Nine o'clock in the morning",
+    "t": "sivy ora maraina",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "One o'clock in the afternoon",
+    "t": "iray ora antoandro",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "Two o'clock in the afternoon",
+    "t": "roa ora hariva",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "Six o'clock in the evening",
+    "t": "enina ora hariva",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "Seven o'clock in the evening",
+    "t": "fito ora hariva",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "Quarter 'til seven (in the evening), 18:45",
+    "t": "amin'ny fito latsaka fahefany",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "Quarter past seven (in the evening), 19:15",
+    "t": "amin'ny fito sy fahefany",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "Half-past seven, 19:30",
+    "t": "amin'ny fito sy sasany",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "Midnight",
+    "t": "sasakalina",
+    "pron": "X",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "_____ minute",
+    "t": "______ X",
+    "pron": "mini tr",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ hour",
+    "t": "______ X",
+    "pron": "leh-ra",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ day",
+    "t": "______ X",
+    "pron": "and-roe",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ week",
+    "t": "______ X",
+    "pron": "ehrinandro",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ months",
+    "t": "______ X",
+    "pron": "volahnah",
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "_____ year",
+    "t": "______ X",
+    "pron": "taouna",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "weekly",
+    "t": "isan-kerinandro",
+    "pron": null,
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "monthly",
+    "t": "isam-bolana",
+    "pron": null,
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "annually",
+    "t": "isan-taona",
+    "pron": null,
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "Today",
+    "t": "androhany",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Yesterday",
+    "t": "omaly",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Tomorrow",
+    "t": "rahampitso",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "This week",
+    "t": "ity herinandro ity",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Last week",
+    "t": "herinandro ambony",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Next week",
+    "t": "herinandro ho avy",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Sunday",
+    "t": "alahady",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Monday",
+    "t": "alatsinainy",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Tuesday",
+    "t": "talata",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Wednesday",
+    "t": "alarobia",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Thursday",
+    "t": "alakamisy",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Friday",
+    "t": "zoma",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Saturday",
+    "t": "asabotsy",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "January",
+    "t": "janoary",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "February",
+    "t": "febroary",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "March",
+    "t": "martsa",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "April",
+    "t": "aprily",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "May",
+    "t": "mey",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "June",
+    "t": "jona",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "July",
+    "t": "jolay",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "August",
+    "t": "aogositra",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "September",
+    "t": "septambra",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "October",
+    "t": "oktobra",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "November",
+    "t": "novambra",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "December",
+    "t": "desambra",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "Black",
+    "t": "mainty",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "White",
+    "t": "fotsy",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Grey",
+    "t": "volon-davenona",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Red",
+    "t": "mena",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Blue",
+    "t": "manga",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Yellow",
+    "t": "mavo",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Green",
+    "t": "maitso",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Orange",
+    "t": "volom-boasary",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Purple",
+    "t": "ranonombalahy",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Brown",
+    "t": "volontany",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "How much is a ticket to go to ____?",
+    "t": "Ohatrinona ny saran-dalana mankany ____?",
+    "pron": "Ohatrinohna nee sahrah-dalana mankany _____",
+    "note": null,
+    "section": "Bus et Train"
+   },
+   {
+    "en": "A ticket for ____, please.",
+    "t": "Anaovy saran-dalana iray mankany ____.",
+    "pron": "anowvee sahrah-dalana iray mankany ______ azafady",
+    "note": null,
+    "section": "Bus et Train"
+   },
+   {
+    "en": "Where is the train/bus?",
+    "t": "Mankaiza ity masinina/bus ity?",
+    "pron": "Mankayza ee-tee masinina/bus ty?",
+    "note": null,
+    "section": "Bus et Train"
+   },
+   {
+    "en": "Where is the train/fiarakodia for ____?",
+    "t": "Aiza ny masinina/bus mankany ____?",
+    "pron": null,
+    "note": null,
+    "section": "Bus et Train"
+   },
+   {
+    "en": "This train/bus stops at ____?",
+    "t": "Mijanona any _____ ve ty?",
+    "pron": null,
+    "note": null,
+    "section": "Bus et Train"
+   },
+   {
+    "en": "When does the train/bus for ____ leave?",
+    "t": "Amin'ny fïry no mandeha ny masinina/bus mankany_____?",
+    "pron": null,
+    "note": null,
+    "section": "Bus et Train"
+   },
+   {
+    "en": "When will the train/bus arrive at _____?",
+    "t": "Amin'ny fïry ty machine/bus ty no tonga any _____?",
+    "pron": null,
+    "note": null,
+    "section": "Bus et Train"
+   },
+   {
+    "en": "Pouss-pouss!",
+    "t": "Pousse-pousse!",
+    "pron": null,
+    "note": null,
+    "section": "By pousse-pousse or other transportation"
+   },
+   {
+    "en": "How much to go to...?",
+    "t": "Ohatrinona ny mandeha any....?",
+    "pron": null,
+    "note": null,
+    "section": "By pousse-pousse or other transportation"
+   },
+   {
+    "en": "Too expensive!",
+    "t": "Lafo loatra.",
+    "pron": null,
+    "note": null,
+    "section": "By pousse-pousse or other transportation"
+   },
+   {
+    "en": "But how much do you often go there?",
+    "t": "Ohatrinona no fandehananao/nareo any?",
+    "pron": null,
+    "note": null,
+    "section": "By pousse-pousse or other transportation"
+   },
+   {
+    "en": "It's _____",
+    "t": "... Mille (French)",
+    "pron": null,
+    "note": null,
+    "section": "By pousse-pousse or other transportation"
+   },
+   {
+    "en": "Ok, get in!",
+    "t": "Eny ary, midira!",
+    "pron": null,
+    "note": null,
+    "section": "By pousse-pousse or other transportation"
+   },
+   {
+    "en": "Keep the changes",
+    "t": "Tazony ny famerim-bola",
+    "pron": null,
+    "note": null,
+    "section": "By pousse-pousse or other transportation"
+   },
+   {
+    "en": "Here's your money.",
+    "t": "Ity ny famerimbolanao.",
+    "pron": null,
+    "note": null,
+    "section": "By pousse-pousse or other transportation"
+   },
+   {
+    "en": "See you later!",
+    "t": "Mandrampihaona indray/amin'ny manaraka indray!",
+    "pron": null,
+    "note": null,
+    "section": "By pousse-pousse or other transportation"
+   },
+   {
+    "en": "We have almost arrived",
+    "t": "Efa ho tonga isika.",
+    "pron": null,
+    "note": null,
+    "section": "By pousse-pousse or other transportation"
+   },
+   {
+    "en": "Where is the _____?",
+    "t": "Aiza ny _____?",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...train station?",
+    "t": "gara?",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...bus station?",
+    "t": "stationa?",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "... airport?",
+    "t": "seranam-piaramanidina",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...downtown?",
+    "t": "ambonivohitra",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...neighborhood?",
+    "t": "toerana akaiky",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...hotel _____?",
+    "t": "hôtely hatorizana",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the [American/Australian/British/Canadian] embassy?",
+    "t": "ny ambasady [Amerikanina/Aostralianina/Britanika/Kanadianina]?",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Can you show me on the map?",
+    "t": "Afaka asehonao ahy ve ny sarintany?",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Road",
+    "t": "lalana",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn to the left.",
+    "t": "mihodìna havia",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn to the right.",
+    "t": "mihodìna havanana",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Left",
+    "t": "havia, ankavia",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Right",
+    "t": "havanana, ankavanana",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Straight",
+    "t": "mahitsy",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "In the direction of _____",
+    "t": "Aankany ____",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "After the _____",
+    "t": "Aorian'ny ____",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Before the _____",
+    "t": "Alohan'ny ____",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Locate the _____.",
+    "t": "Atoroy ny ____",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Crossroads",
+    "t": "sampan-dalana",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "North",
+    "t": "avaratra",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "South",
+    "t": "atsimo",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "East",
+    "t": "atsinanana",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "West",
+    "t": "andrefana",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "On top",
+    "t": "ambony",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "On bottom",
+    "t": "ambany",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Take me to ___, please.",
+    "t": "Atero any (ary) amin'ny _____ anie aho, azafady.",
+    "pron": null,
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "How much does it cost to go to _____?",
+    "t": "Ohatrinona kay mandeha any (ary) amin'ny _____?",
+    "pron": null,
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me there, please.",
+    "t": "Atero etsy anie aho, azafady.",
+    "pron": null,
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Is it so far away from here?",
+    "t": "Lavitra avy eto ve izany?",
+    "pron": null,
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Thank you in advance!",
+    "t": "Misaotra anao mialoha!",
+    "pron": null,
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Stop here!",
+    "t": "Ajanony eto!",
+    "pron": null,
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Speed it up!",
+    "t": "Malakilaky kely!",
+    "pron": null,
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Keep the change!",
+    "t": "Tazony ny famerimbola!",
+    "pron": null,
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "A table for one/two people, please.",
+    "t": "Latabatra ho an'olona iray/ndroa,azafady.",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I have a menu?",
+    "t": "Afaka mahazo Menio ve?",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "What is the house specialty",
+    "t": "Inona no manavanana ny ato?",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I am vegetarian.",
+    "t": "Tsy mihinan-kena aho.",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I do not eat pork.",
+    "t": "Tsy mihinan-kisoa aho.",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I eat kosher meat.",
+    "t": "Tsy mihinana afatsy hanin-jiosy aho.",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can you cook light?",
+    "t": "Afaka manao nahandro matsatso ve ianao.",
+    "pron": null,
+    "note": "with less oil/butter/fat",
+    "section": "Eating"
+   },
+   {
+    "en": "menu",
+    "t": "Menio",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Breakfast",
+    "t": "Sakafo maraina",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Lunch",
+    "t": "Sakafo antoandro",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Dinner",
+    "t": "Sakafo hariva",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I would like _____",
+    "t": "Te___aho",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I would like a meal with _____.",
+    "t": "Te hiara-sakafo amin'i_____aho.",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Chicken",
+    "t": "henan akoho (EN-ahn a-KOO)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Beef",
+    "t": "henan omby (En-ahn OOMB)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Fish",
+    "t": "Trondro",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Seafood",
+    "t": "Hazandranomasina",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Snails",
+    "t": "Sifotra",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Frogs",
+    "t": "Sahona",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Pork",
+    "t": ". Henakisoa",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Eggs",
+    "t": "Atody",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Vegetables",
+    "t": "anana",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Fruit",
+    "t": "voankazo (vwan KAZoo)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Banana",
+    "t": "kata-kata",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "bread",
+    "t": "mofo (MOOF)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Rice",
+    "t": "vary",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Beans",
+    "t": "Tsaramaso",
+    "pron": "X",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I have a glass of _____?",
+    "t": "zao mety mahazo verra ny ____?",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Coffee",
+    "t": "café",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Tea",
+    "t": "Dite",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Juice",
+    "t": "Ranomboankazo",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Water",
+    "t": "rano",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I have some _____?",
+    "t": "Afaka mahazo______",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Sugar",
+    "t": "sira mamy",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Salt",
+    "t": "sira",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Butter",
+    "t": "Dobera",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Excuse-me?",
+    "t": "azafady (aza-FAD)",
+    "pron": null,
+    "note": "to get attention",
+    "section": "Eating"
+   },
+   {
+    "en": "I'm finished",
+    "t": "Lany!",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "It was delicious",
+    "t": "matsiro be",
+    "pron": null,
+    "note": "literally very tasty",
+    "section": "Eating"
+   },
+   {
+    "en": "I am (very) full",
+    "t": "voki (be) sao",
+    "pron": null,
+    "note": "after having eaten lots of food",
+    "section": "Eating"
+   },
+   {
+    "en": "You can clean the table.",
+    "t": "Afaka diovinao ny latabatra.",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Do you serve alcohol?",
+    "t": "Aiza ny toaka?",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "One beer, please.",
+    "t": "Alefaso aty ny labiera",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "One bottle please.",
+    "t": "Omeo tavoangy iray azafady.",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Rum",
+    "t": "toaka",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Water",
+    "t": "rano",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Orange juice",
+    "t": "ranom-boasary",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Another, please.",
+    "t": "Omeo hafa, azafady.",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "What time do you close?",
+    "t": "Amin'ny firy no mikatona ianareo?",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have this in my size",
+    "t": "Misy antonina ahy ve ny tahak'ity?",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "How much does this cost?",
+    "t": "Hoatrinona?",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "How?",
+    "t": "Ahoana?",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "That's expensive!",
+    "t": "Lafo loatra!",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Drop it!",
+    "t": "Aoka aloha!",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Do you accept [US dollars/Pound Sterling]?",
+    "t": "Mandray Dollar Amerikana ve ianareo?",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Expensive",
+    "t": "lafo",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Cheap",
+    "t": "mora",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I cannot pay.",
+    "t": "Tsy mahavidy aho",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I don't want that",
+    "t": "Tsy mila aho.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "You confused me.",
+    "t": "Fitahinao aho",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I'm not interested.",
+    "t": "Tsy mila aho",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I understand.",
+    "t": "Mazava/Azoko.",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I would like to use a sack?",
+    "t": "Mila harona ve ianao?",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I need ____.",
+    "t": "mila ____ aho",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...toothpaste.",
+    "t": "dentifrice (French)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a toothbrush.",
+    "t": "borosy nify",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...tampons.",
+    "t": "tampô",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...soap.",
+    "t": "savony",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...shampoo.",
+    "t": "savony anasàna loha",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...pain reliever",
+    "t": "aspirinina, ibuprofene",
+    "pron": "ahs-pee-RIN, ee-bew-proh-fay-n",
+    "note": "aspirin, ibuprofen",
+    "section": "Shopping"
+   },
+   {
+    "en": "...a razor.",
+    "t": "fitaovam-piaratana",
+    "pron": "fee-taw-vam-pee-ya-RAH-tan",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...batteries.",
+    "t": "bateria, pila (bah teh REE, peel)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...umbrella",
+    "t": "elo (AY-loo)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...sunscreen.",
+    "t": "fiarovana ny hoditra amin'ny masoandro",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a postcard.",
+    "t": "karatra paositra, kara-paositra",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...stamps.",
+    "t": "kase",
+    "pron": "kah-SEH",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...letter paper.",
+    "t": "taratasy hanoratana",
+    "pron": "tah-ra-TAHS ah-noo-RAH-tan",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a pen.",
+    "t": "penina",
+    "pron": "Pehn",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...books in English",
+    "t": "boky miteny anglisy",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a newspaper in English.",
+    "t": "gazety miteny anglisy",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a Malagasy-English dictionary.",
+    "t": "rakibolana malagasy-anglisy",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I would like to rent a car.",
+    "t": "tia hanofa fiara aho",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "I would like to get insurance?",
+    "t": "aiza no ahazoako fiantohana/assurance",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Stop",
+    "t": "stop",
+    "pron": null,
+    "note": "on a sign",
+    "section": "Driving"
+   },
+   {
+    "en": "Parking prohibited",
+    "t": "tsy az ijanonana",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Speed limit",
+    "t": "fe-kafainganana",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "I did not do anything wrong.",
+    "t": "Tsy nanao ratsy na inona na inona aho",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "It's a mistake.",
+    "t": "Misy diso.",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Where are you taking me?",
+    "t": "Entinareo aiza aho",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Am I under arrest?",
+    "t": "Samborinareo ve aho",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I am a(n) American/Australian/British/Canadian.",
+    "t": "Vazaha amerikanina/aostralianina/britanika/kanadiana aho",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I demand to call the American/Australian/British/Canadian embassy",
+    "t": "Mangataka hiantso ny ambasady amerikanina/aostralianina/britanika/kanadiana aho",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk with a lawyer.",
+    "t": "tia hiteny amy mpisolovava aho.",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Can I simply pay a fine?",
+    "t": "Afaka mandoa ny lamandy/dina ve aho?",
+    "pron": null,
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Could you help me?",
+    "t": "Afaka manampy ahy ve ianao?",
+    "pron": null,
+    "note": null,
+    "section": "Help"
+   },
+   {
+    "en": "What can I help you?",
+    "t": "Inona no azoko anampiana anao?",
+    "pron": null,
+    "note": null,
+    "section": "Help"
+   },
+   {
+    "en": "I'm sick.",
+    "t": "Marary aho.",
+    "pron": null,
+    "note": null,
+    "section": "Help"
+   },
+   {
+    "en": "Could you call a doctor?",
+    "t": "Afaka miantso mpitsabo ve ianao?",
+    "pron": null,
+    "note": null,
+    "section": "Help"
+   },
+   {
+    "en": "Call an Ambulance!",
+    "t": "Miantsoa Ambulance.",
+    "pron": null,
+    "note": null,
+    "section": "Help"
+   },
+   {
+    "en": "I don't know.",
+    "t": "Tsy haiko.",
+    "pron": null,
+    "note": null,
+    "section": "Expressions & Glossary"
+   },
+   {
+    "en": "Ask to someone.",
+    "t": "Anontanio olona.",
+    "pron": null,
+    "note": null,
+    "section": "Expressions & Glossary"
+   },
+   {
+    "en": "Find it!",
+    "t": "Tadiavo!",
+    "pron": null,
+    "note": null,
+    "section": "Expressions & Glossary"
+   },
+   {
+    "en": "Take!",
+    "t": "Alaivo!",
+    "pron": null,
+    "note": null,
+    "section": "Expressions & Glossary"
+   },
+   {
+    "en": "Give back!",
+    "t": "Avereno!",
+    "pron": null,
+    "note": null,
+    "section": "Expressions & Glossary"
+   },
+   {
+    "en": "Why?",
+    "t": "Nahoana?",
+    "pron": null,
+    "note": null,
+    "section": "Expressions & Glossary"
+   },
+   {
+    "en": "Because",
+    "t": "Satria",
+    "pron": null,
+    "note": null,
+    "section": "Expressions & Glossary"
+   },
+   {
+    "en": "Over here!",
+    "t": "Mandehana aty!",
+    "pron": null,
+    "note": null,
+    "section": "Expressions & Glossary"
+   },
+   {
+    "en": "I can't see!",
+    "t": "Tsy hitako!",
+    "pron": null,
+    "note": null,
+    "section": "Expressions & Glossary"
+   },
+   {
+    "en": "Come on!",
+    "t": "Andao e!",
+    "pron": null,
+    "note": null,
+    "section": "Expressions & Glossary"
+   },
+   {
+    "en": "It's enough!",
+    "t": "Ampy izay!",
+    "pron": null,
+    "note": null,
+    "section": "Expressions & Glossary"
+   },
+   {
+    "en": "Make it better!",
+    "t": "Ataovy tsara!",
+    "pron": null,
+    "note": null,
+    "section": "Expressions & Glossary"
+   },
+   {
+    "en": "Good job!",
+    "t": "Tsara be!",
+    "pron": null,
+    "note": null,
+    "section": "Expressions & Glossary"
+   },
+   {
+    "en": "Get in!",
+    "t": "Midira!",
+    "pron": null,
+    "note": null,
+    "section": "Expressions & Glossary"
+   },
+   {
+    "en": "Get out!",
+    "t": "Mivoaha!",
+    "pron": null,
+    "note": null,
+    "section": "Expressions & Glossary"
+   },
+   {
+    "en": "I got it!",
+    "t": "Azoko.",
+    "pron": null,
+    "note": null,
+    "section": "Expressions & Glossary"
+   },
+   {
+    "en": "You're lucky!",
+    "t": "Tsara vintana ianao!",
+    "pron": null,
+    "note": null,
+    "section": "Expressions & Glossary"
+   },
+   {
+    "en": "It's a pity!",
+    "t": "Indrisy!",
+    "pron": null,
+    "note": null,
+    "section": "Expressions & Glossary"
+   },
+   {
+    "en": "Enjoy your meal!",
+    "t": "Mazotoa homana!",
+    "pron": null,
+    "note": null,
+    "section": "Expressions & Glossary"
+   },
+   {
+    "en": "Have a nice day!",
+    "t": "Mirary tontolo andro finaritra!",
+    "pron": null,
+    "note": null,
+    "section": "Expressions & Glossary"
+   },
+   {
+    "en": "Happy new year!",
+    "t": "Tratrin'ny taom-baovao!",
+    "pron": null,
+    "note": null,
+    "section": "Expressions & Glossary"
+   },
+   {
+    "en": "Week End",
+    "t": "Faran'ny herin'andro",
+    "pron": null,
+    "note": null,
+    "section": "Expressions & Glossary"
+   },
+   {
+    "en": "Cool!",
+    "t": "Mahafinaritra!",
+    "pron": null,
+    "note": null,
+    "section": "Expressions & Glossary"
+   },
+   {
+    "en": "I'm too hot!",
+    "t": "Mafana be aho!",
+    "pron": null,
+    "note": null,
+    "section": "Expressions & Glossary"
+   },
+   {
+    "en": "I'm cold!",
+    "t": "Mangatsiaka aho!",
+    "pron": null,
+    "note": null,
+    "section": "Expressions & Glossary"
+   },
+   {
+    "en": "Next time",
+    "t": "Amin'ny manaraka!",
+    "pron": null,
+    "note": null,
+    "section": "Expressions & Glossary"
+   },
+   {
+    "en": "Next Week",
+    "t": "Amin'ny herin'andro",
+    "pron": null,
+    "note": null,
+    "section": "Expressions & Glossary"
+   },
+   {
+    "en": "Come here",
+    "t": "Mandehana aty!",
+    "pron": null,
+    "note": null,
+    "section": "Expressions & Glossary"
+   },
+   {
+    "en": "Can I take a picture here?",
+    "t": "Afaka maka sary eto ve aho?",
+    "pron": null,
+    "note": null,
+    "section": "Expressions & Glossary"
+   },
+   {
+    "en": "No matter",
+    "t": "Tsy maninona.",
+    "pron": null,
+    "note": null,
+    "section": "Expressions & Glossary"
+   },
+   {
+    "en": "It's a pleasure for me",
+    "t": "Tena ho afaliana ho ahy.",
+    "pron": null,
+    "note": null,
+    "section": "Expressions & Glossary"
+   },
+   {
+    "en": "It's done.",
+    "t": "Vita.",
+    "pron": null,
+    "note": null,
+    "section": "Expressions & Glossary"
+   },
+   {
+    "en": "Not yet.",
+    "t": "Mbola",
+    "pron": null,
+    "note": null,
+    "section": "Expressions & Glossary"
+   },
+   {
+    "en": "Already",
+    "t": "Sahady",
+    "pron": null,
+    "note": null,
+    "section": "Expressions & Glossary"
+   },
+   {
+    "en": "Don't worry!",
+    "t": "Aza manahy!",
+    "pron": null,
+    "note": null,
+    "section": "Expressions & Glossary"
+   },
+   {
+    "en": "How to do...?",
+    "t": "Ahoana no manao ny...?",
+    "pron": null,
+    "note": null,
+    "section": "Expressions & Glossary"
+   },
+   {
+    "en": "When are you free?",
+    "t": "Amin'ny oviana ianao no malalaka?",
+    "pron": null,
+    "note": null,
+    "section": "Expressions & Glossary"
+   },
+   {
+    "en": "I'm busy",
+    "t": "Mbola tsy afaka aho.",
+    "pron": null,
+    "note": null,
+    "section": "Expressions & Glossary"
+   },
+   {
+    "en": "I'm free.",
+    "t": "Afaka aho.",
+    "pron": null,
+    "note": null,
+    "section": "Expressions & Glossary"
+   },
+   {
+    "en": "Where are you now?",
+    "t": "Aiza ianao izao?",
+    "pron": null,
+    "note": null,
+    "section": "Expressions & Glossary"
+   },
+   {
+    "en": "I'm at the...",
+    "t": "Efa eto amin'ny...",
+    "pron": null,
+    "note": null,
+    "section": "Expressions & Glossary"
+   },
+   {
+    "en": "TOAMASINA",
+    "t": "Manakory e! Akory lahaly?!",
+    "pron": null,
+    "note": null,
+    "section": "Regional greetings"
+   },
+   {
+    "en": "NORTHERN REGION",
+    "t": "Mbola tsara!",
+    "pron": null,
+    "note": null,
+    "section": "Regional greetings"
+   },
+   {
+    "en": "SOUTHERN REGION",
+    "t": "Akory koahy! Finaritra!",
+    "pron": null,
+    "note": null,
+    "section": "Regional greetings"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

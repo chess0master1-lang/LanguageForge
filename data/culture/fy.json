@@ -1,0 +1,2151 @@
+{
+ "id": "fy",
+ "name": "West Frisian",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "fy",
+ "countries": [
+  {
+   "name": "Netherlands",
+   "iso2": "NL",
+   "share": 4.3,
+   "cldrStatus": "official_regional",
+   "url": "https://en.wikivoyage.org/wiki/Netherlands",
+   "rev": 5440069,
+   "respect": [
+    "The Dutch have a reputation of being among most informal and easy-going people in Europe, and there are few strict social taboos to speak of. It's unlikely that Dutch people will be offended simply by your behaviour or appearance. Similar to their German neighbours, Dutch people value honesty, being straightforward, and not beating around the bush. Visitors from the Anglosphere are often taken aback by the directness of Dutch people in conversations, but rarely do they intend to offend. Nevertheless, the standards for overt rudeness and hostility are similar to those in other western European countries.",
+    "The Dutch have a strong culture of egalitarianism, and it is considered vulgar to ask people about their personal wealth or reveal how rich you are. Service staff such as waiters, cleaners, hotel staff, shop workers and drivers expect that customers will treat them as equals.",
+    "It is not advisable to be forceful about your own religion or to assume a Dutch person you've met is a Catholic or a Calvinist, since in most of the country, religion only plays a modest role and many people are not religious. In urban areas it's not considered rude to ask somebody about this, but you'll generally be expected to be entirely tolerant of whatever the other person believes and not attempt to proselytise in any way. Openly religious behaviour is usually met with bewilderment and ridicule rather than hostility. An exception is the Dutch Bible Belt which runs from Zeeland into South Holland, Utrecht and Gelderland, and consists of towns with many strong Dutch Reformed Christians, who are more likely to be insulted by different religious views.",
+    "Openly nationalist sentiments are likewise viewed with some suspicion among the general public, although there are a number of celebrations like King's Day (Koningsdag, 27 April) and during football championships. Some people dress in orange and/or get drunk, but you don't have to fear hostility to foreigners.",
+    "Never refer to the entire country as \"Holland\", as that name only refers to the two provinces of North and South Holland, and doing so may offend Dutch people from or related to the other provinces. However, the country as a whole calls itself \"Holland\" towards tourists, and at football (soccer) matches nobody will be bothered by an enthusiastic \"Hup, Holland, hup!\" Generally speaking, people from Flevoland and Utrecht won't bother correcting you when you refer to them as \"Hollander\" or their region as \"Holland\". Don't expect anyone from a province other than those four to be flattered when being called a \"Hollander\". It can never hurt to ask whether anyone present minds.",
+    "As in many countries, political polarisation has increased since 2010. Avoid issues like Zwarte Piet, the Freedom Party, immigration and asylum seekers, and, especially in the countryside, the manure crisis.",
+    "In the Netherlands, cheek-kissing is a common way of greeting among women and between women and men. Two men will generally shake hands. Kissing is particularly suitable for informal occasions. For greetings, it's typically used for people who are already acquainted. It's also common practice when congratulating someone, and is common among strangers in that case too. Hand shaking is more appropriate for formal occasions. Trying to shake hands when offered a kiss or refusing a kiss altogether could be considered odd or rude.",
+    "Dutch people will kiss three times alternating right and left cheeks. This could lead to awkward situations for British people and many other Europeans, being used to just two kisses. Also, always kiss on the cheeks instead of giving air-kisses.",
+    "Cycling is a very important part of Dutch culture, and cyclists take precedence over car drivers in many respects. Don't make the mistake of walking on a cycle track, especially when a pavement/sidewalk is available. It will immediately identify you as a tourist, and especially in Amsterdam you are likely to receive a stern rebuke from locals. If you drive a car in the Netherlands, be mindful of cyclists. Cyclists, many of whom are children, ride without helmets. If you go by bicycle yourself, try to blend in with the other cyclists.",
+    "As mentioned above, the Netherlands is liberal when it comes to homosexuality and is considered to be one of the most gay-friendly countries in the world. The Netherlands has a reputation of being the first country to recognise same-sex marriage, and openly displaying your orientation won't cause much upset in the Netherlands.",
+    "However, even a gay friendly country like the Netherlands has room for some criticisms of homosexuality, but this varies depending on where one travels. If you express opposition to LGBT rights, Dutch people might make politely clear to you that they do not agree with your thoughts. Don't get mistaken by Dutch using 'gay' ('homo') as a swearword, it is vastly used by LGBT people themselves. Although most Dutch people are very tolerant of the LGBT community, occasions in which openly gay people are beaten up are not unheard of."
+   ],
+   "talk": [
+    "The national language in the Netherlands is Dutch (Nederlands). It's a charming, lilting language punctuated by phlegm-trembling glottal gs (not in the south) and schs (also found, for example, in Arabic). Dutch, especially in written form, is partially intelligible to someone who knows other Germanic languages (especially German and Afrikaans), and you might be able to get by at least partially in these languages if spoken slowly.",
+    "However, the Dutch merchant tradition and international attitude have left this little country with a strong tradition of multilingualism. The majority of the adult population is able to speak English relatively well, and most younger people speak it fluently, so you should have no trouble getting by. If you attempt to speak Dutch to locals and it does not sound native, do not be surprised if they respond to you in English. Do not take this personally; they are not trying to be rude, but just trying to make communication easier. If you want to practise your Dutch, just tell them and they will usually oblige if they are not in a hurry.",
+    "While less widely spoken than English, basic German is also spoken by many, especially by seniors and those in the regions near the German border. It is a mandatory subject in high school for two years, though German fluency among younger people is marginal at best. French and Spanish are spoken by some as well, but proficiency is rare and usually on a much lower level than English or German. French and especially Spanish are slowly gaining on German in popularity.",
+    "Besides Dutch, several regional languages and dialects are spoken. In the eastern provinces of Groningen, Overijssel, Drenthe and Gelderland people speak a local variety of Low Saxon (including Grunnegs and Tweants). In the southern province of Limburg the majority speaks Limburgish, a regional language unique in Europe because of its use of pitch and tone length to distinguish words. Frisian is the only official language besides Dutch, but only common in the province of Friesland. It's the closest living continental language to English.",
+    "Foreign television programmes and films are almost always shown in their original language with subtitles. Only children's programmes are dubbed into Dutch."
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "West Frisian phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/West_Frisian_phrasebook",
+  "rev": 5294154,
+  "pronunciation": [
+   "West Frisian vowels are similar to Dutch although there are a few substantial differences; for example, accented vowels like â are considered separate letters in West Frisian, not simply a variation of a. Also, there a few sound differences in consonants.",
+   "A a: like 'a' in \"scar\" (but much shorter and sounds a little different) or \"wall\" (but shorter)",
+   "Â â: like 'o' in \"more\" or like 'a' in \"wall\"",
+   "E e: like 'e' in \"let\" or like 'e' in unemphasised \"the\" at word end or like 'ay' as in \"day\" at vowel end",
+   "Ê ê: like 'e' in \"bear\"",
+   "I i: like 'i' in \"it\" or like 'ee' in \"deep\" (but much shorter) at vowel end, when nasalised sounds a bit like 'an' in \"change\"",
+   "O o: like 'o' in \"hope\" at vowel end or as in doll and a sound that sounds a little like 'o' in \"hope\" again, but is clearly different",
+   "Ô ô: like 'o' in \"doll\" but longer",
+   "U u: like 'u' in \"burn\" or like 'e' as in \"the\"",
+   "Û û: like 'oo' as in \"too\"",
+   "Ú ú: like German 'ü' as in \"München\"",
+   "Y y: is the same as 'i' in Frisian and will be included with words starting with an 'i' in Frisian dictionaries. Can only sound like the short \"deep-ee\" variant.",
+   "The letters 'q' and 'x' do not appear in Frisian except for names; the same applies to the letter 'c' when not part of the combination \"ch\".",
+   "B b: like 'b' in \"bat\" or like 'p' in \"map\" at word end",
+   "D d: like 'd' in \"day\" or like 't' in \"tap\" at word end",
+   "F f: like 'f' in \"fire\"",
+   "G g: like 'g' in \"green\" or sometimes like Dutch G, dragged from the throat",
+   "H h: like 'h' in \"hot\", silent when before j or w",
+   "J j: like 'y' in \"yes\"",
+   "K k: like 'k' in \"kit\"",
+   "L l: like 'l' in \"lock\", silent between â and d or t",
+   "M m: like 'm' in \"moon\"",
+   "N n: like 'n' in \"now\" or like 'm' when before the letter p, nasalises preceding vowels when put before s, z, f, v, w, j, l, r and disappears. 'ins' will sound as one single, strange, vowel.",
+   "P p: like 'p' in \"pen\"",
+   "R r: usually silent at the end of the first word in a compound, at the end of a word which is not the last word in the sentence, otherwise usually a single rolled short r, sometimes like in English or French.",
+   "'r' is silent when before t, d, n, l, s, z",
+   "S s: like 's' in \"sit\"",
+   "T t: like 't' in \"tie\"",
+   "V v: like 'f' in \"fire\"",
+   "W w: like 'v' in \"vow\"",
+   "Z z: like 'z' in \"zip\"",
+   "AA aa: like 'a' in \"father\"",
+   "EE ee: like 'ey' in \"hey\"",
+   "EI ei: like 'y' in \"why\" in Wood Frisian, or 'oi' in Clay Frisian and sometimes like 'ey' in \"hey\" in Wood Frisian",
+   "II ii: like 'ee' in \"cheese\"",
+   "OA oa: like 'o' in \"morning\"",
+   "OI oi: like 'oy' in \"boy\" (but shorter o)",
+   "OU ou: like 'ou' in \"loud\"",
+   "CH ch: like Scottish \"loch\"",
+   "IJ ij: like 'i' in \"hi\", sometimes like 'ey' in \"hey\"",
+   "KS ks: ks/x",
+   "SJ sj: like 'sh' in \"shut\"",
+   "TSJ tsj: like 'ch' in \"church\""
+  ],
+  "register": [],
+  "phrases": [
+   {
+    "en": "OPEN",
+    "t": "Iepen",
+    "pron": "Y-pahn",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "CLOSED",
+    "t": "Slúten",
+    "pron": "SLOO-tuhn",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "ENTRANCE",
+    "t": "Yngong",
+    "pron": "EEHN-gong",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "EXIT",
+    "t": "Útgong",
+    "pron": "UYT-gong",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "PUSH",
+    "t": "Triuwe",
+    "pron": "TRYUW-e",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "PULL",
+    "t": "Lûke",
+    "pron": "LUY-keh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "TOILET",
+    "t": "it Húske",
+    "pron": "it HUYS-keh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "MEN",
+    "t": "Manlju",
+    "pron": "MAEN-lyooh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "WOMEN",
+    "t": "Froulju",
+    "pron": "FROW-lyooh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "FORBIDDEN",
+    "t": "Ferbean",
+    "pron": "FAR-been",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "Goeie",
+    "pron": "GOOYA",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "Hoi",
+    "pron": "Oi",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "Hoe is it mei dy?",
+    "pron": "HOO iss et mey dee?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Fine, thank you.",
+    "t": "Goed hear, tige tank!",
+    "pron": "Goot haer, TI-cke taenk!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "Hoe hjitsto?",
+    "pron": "HOO hyes-to?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "My name is ______.",
+    "t": "Ik hjit _____",
+    "pron": "Ick HYET _____",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Nice to meet you.",
+    "t": "(Frisians won't ever say this)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please.",
+    "t": "Asjeblyft",
+    "pron": "ASH-yuh-BLEEFT",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you.",
+    "t": "Tige tank",
+    "pron": "TI-cke taenk",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "You're welcome.",
+    "t": "Jout neat",
+    "pron": "YOOT naet",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes.",
+    "t": "Ja",
+    "pron": "YAH",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No.",
+    "t": "Nee",
+    "pron": "NAY",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Hallo",
+    "pron": "AHL-loh",
+    "note": "getting attention",
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Mei ik jo wat freegje?",
+    "pron": "MEY ick jooh waet FREHG-yuh?",
+    "note": "inquiring information",
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Context dependent, Wat seisto? (What did you say?)",
+    "pron": "WAHT SEYS-too?",
+    "note": "begging pardon",
+    "section": "Basics"
+   },
+   {
+    "en": "I'm sorry.",
+    "t": "It spyt my.",
+    "pron": "It SPEET mee",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye.",
+    "t": "Oant sjen",
+    "pron": "OONT syeen",
+    "note": "formal",
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye.",
+    "t": "Oant sjen / do / hoi",
+    "pron": "OONT syeen / doh / oi",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "I can't speak West Frisian [well].",
+    "t": "Myn Frysk is net sa goed.",
+    "pron": "MEEN freesk is neht sae KOOT",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak English?",
+    "t": "Praatsto ek Ingelsk?",
+    "pron": "PRAHT-stoh ehk INN-hlsk",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Is there someone here who speaks English?",
+    "t": "Binne hjir ek minsken dyt Ingelsk praten?",
+    "pron": "Binne HEEHR ehk MINN-skhen DEET INN-hlsk PRAE-tuhn",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Help!",
+    "t": "Help!",
+    "pron": "HEYLP",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Look out!",
+    "t": "Sjoch út!",
+    "pron": "SOHKT uht",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning.",
+    "t": "Goeie moarn",
+    "pron": "GOO-yuh MAH-rhn",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good evening.",
+    "t": "Goeie jûn",
+    "pron": "GOO-yuh YUUN",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night.",
+    "t": "Goeie jûn/Goeie nacht",
+    "pron": "GOO-yuh YUUN / GOO-yuh NACKT",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night",
+    "t": "Lekker sliepe/Lekker koese",
+    "pron": "LEH-kahr SLY-pah / LEH-kahr KOO-suh",
+    "note": "to sleep",
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand.",
+    "t": "Ik snap it net.",
+    "pron": "ICK snaep it neht",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where is the toilet?",
+    "t": "Wêr is it húske?",
+    "pron": "WEHR iss it HUU-skeh?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Leave me alone.",
+    "t": "Flean op!",
+    "pron": "FLEEN ohp!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Don't touch me!",
+    "t": "Bliuw fan my ôf!",
+    "pron": "BLEE-oow faen MEE oaf!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'll call the police.",
+    "t": "Ik belje de plysje, hear!",
+    "pron": "Ick BEL-yuh deh PLEE-see, haer!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Police!",
+    "t": "Plysje!",
+    "pron": "PLEE-see",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Stop! Thief!",
+    "t": "Stopje! Rôver!",
+    "pron": "STOHP-yah! ROH-vahr",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need your help.",
+    "t": "Soenen jo my kinne helpe?",
+    "pron": "SOO-nahn yo mee kee-nah hal-pah?",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "It's an emergency.",
+    "t": "Dit is in needsituaasje.",
+    "pron": "DIHT iss ihn need-SY-too-AHS-yuh",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm lost.",
+    "t": "Ik bin it paad bjuster.",
+    "pron": "ICK byn it PAAHD byoo-ster",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my bag.",
+    "t": "Ik bin myn tas ferlêrn.",
+    "pron": "ICK byn meen tahs fer-LAER-en",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my wallet.",
+    "t": "Ik bin myn beurs ferlêrn.",
+    "pron": "ICK byn meen beuyhrs fer-LAER-en",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm sick.",
+    "t": "Ik bin siik.",
+    "pron": "ICK byn SEEK",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I've been injured.",
+    "t": "Ik bin ferwûne.",
+    "pron": "ICK byn fer-WUE-neh",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need a doctor.",
+    "t": "Ik haw in dokter nedich.",
+    "pron": "ICK haew en DOHK-tahr NEY-deech",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Can I use your phone?",
+    "t": "Kin ik dyn tillefoan efkes brûke?",
+    "pron": "KIN ick deen TILLAH-fyohn EF-kahs BROO-kah?",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "1",
+    "t": "ien",
+    "pron": "EE-en",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2",
+    "t": "twa",
+    "pron": "TWAH",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "3",
+    "t": "trije",
+    "pron": "TREE-yuh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "4",
+    "t": "fjouwer",
+    "pron": "FYOH-wer",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "5",
+    "t": "fiif",
+    "pron": "FEEF",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "6",
+    "t": "seis",
+    "pron": "SEYS",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "7",
+    "t": "sân",
+    "pron": "SORN",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "8",
+    "t": "acht",
+    "pron": "AHKT",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "9",
+    "t": "njoggen",
+    "pron": "NYOG-hen",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10",
+    "t": "tsien",
+    "pron": "TSEEH-en",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "11",
+    "t": "alve",
+    "pron": "OL-vuh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "12",
+    "t": "tolve",
+    "pron": "TOL-vuh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "13",
+    "t": "trettjin",
+    "pron": "TRE-chin",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "14",
+    "t": "fjirtjin",
+    "pron": "FYIR-chin",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "15",
+    "t": "fyftjin",
+    "pron": "FEEF-chin",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "16",
+    "t": "sechstjin",
+    "pron": "ZEKS-chin",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "17",
+    "t": "santjin",
+    "pron": "SORN-chin",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "18",
+    "t": "achttjin",
+    "pron": "AHKT-chin",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "19",
+    "t": "njoggentjin",
+    "pron": "NYOG-hen-chin",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "20",
+    "t": "tweintich",
+    "pron": "TWYN-tich",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "21",
+    "t": "ienentweintich",
+    "pron": "EE-en-an-TWYN-tich",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "22",
+    "t": "twaentweintich",
+    "pron": "TWAH-an-TWYN-tich",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "23",
+    "t": "trijeentweintich",
+    "pron": "TREE-yahn-TWYN-tich",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "30",
+    "t": "tritich",
+    "pron": "TREE-tich",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "40",
+    "t": "fjirtich",
+    "pron": "FYIR-tich",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "50",
+    "t": "fyftich",
+    "pron": "FEEF-tich",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "60",
+    "t": "sechstich",
+    "pron": "ZEKS-tich",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "70",
+    "t": "santich",
+    "pron": "SAHN-tich",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "80",
+    "t": "tachtich",
+    "pron": "TAHK-tich",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "90",
+    "t": "njoggentich",
+    "pron": "NYOG-hen-tich",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100",
+    "t": "hûndert",
+    "pron": "HOON-duhrt",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "200",
+    "t": "twahûndert",
+    "pron": "TWAH-hoon-durt",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "300",
+    "t": "trijehûndert",
+    "pron": "TREE-yuh-HOON-durt",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1000",
+    "t": "tûzend",
+    "pron": "TUE-zant",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2000",
+    "t": "twatûzend",
+    "pron": "TWAH-tue-zant",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000",
+    "t": "milljoen",
+    "pron": "MYLL-youhn",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000,000",
+    "t": "miljard",
+    "pron": "MYLL-yard",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000,000,000",
+    "t": "biljoen",
+    "pron": "BYLL-yoon",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "number _____",
+    "t": "_____",
+    "pron": "trein, bus...",
+    "note": "train, bus, etc.",
+    "section": "Numbers"
+   },
+   {
+    "en": "half",
+    "t": "heal",
+    "pron": "HAEL",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "less",
+    "t": "minder",
+    "pron": "MIN-dahr",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "more",
+    "t": "mear",
+    "pron": "MEEHR",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "now",
+    "t": "no",
+    "pron": "NOEH",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "later",
+    "t": "letter",
+    "pron": "LEH-tahr",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "before",
+    "t": "foar",
+    "pron": "FAER",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "morning",
+    "t": "moarn",
+    "pron": "MOAHRN",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "afternoon",
+    "t": "middei (mid-day)",
+    "pron": "MID-dey",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "evening",
+    "t": "jûn",
+    "pron": "YUHN",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "night",
+    "t": "nacht",
+    "pron": "NAKHT",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "one o'clock AM",
+    "t": "ien oere (moarns/nachts)",
+    "pron": "EE-en OOH-rah MOAH-rns/NAHKTS",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock AM",
+    "t": "twa oere (moarns/nachts)",
+    "pron": "TWAH OOH-rah MOAH-rns/NAHKTS",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "noon",
+    "t": "tolve oere (middeis)",
+    "pron": "TOL-vuh OOH-rah MID-ays",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "one o'clock PM",
+    "t": "ien oere (middeis)",
+    "pron": "EE-en OOH-rah MID-ays",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock PM",
+    "t": "twa oere (middeis)",
+    "pron": "TWAH OOH-rah MID-ays",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "midnight",
+    "t": "tolve oere (nachts)",
+    "pron": "TOL-vuh OOH-rah NAHCKTS",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "_____ minute",
+    "t": "_____ minút/minuten",
+    "pron": "MEE-noot / MEE-noo-tahn",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ hour",
+    "t": "_____ oere(n)",
+    "pron": "OOHR / OOH-rah",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ day",
+    "t": "_____ dei/dagen",
+    "pron": "DEY / DAE-chen",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ week",
+    "t": "_____ wike(n)",
+    "pron": "WY-kah(n)",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ month",
+    "t": "_____ moanne(n)",
+    "pron": "MOAHN-eh(n)",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ year",
+    "t": "_____ jier(ren)",
+    "pron": "YEER(-ahn)",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "today",
+    "t": "hjoed",
+    "pron": "hyood",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "yesterday",
+    "t": "juster",
+    "pron": "YOO-stahr",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "tomorrow",
+    "t": "moarn",
+    "pron": "MOHRN",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "this week",
+    "t": "dizze wike",
+    "pron": "DIZ-zah WY-kah",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "last week",
+    "t": "ôfrûne wike; foarige wike",
+    "pron": "o-FROO-nah WY-kah / FYOOR-ick-ah WY-kay",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "next week",
+    "t": "oare wike",
+    "pron": "OHR-ae WY-kah",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Sunday",
+    "t": "Snein",
+    "pron": "SNYN",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Monday",
+    "t": "Moandei",
+    "pron": "MOHN-dey",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Tuesday",
+    "t": "Tiisdei",
+    "pron": "TEES-dey",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Wednesday",
+    "t": "Woansdei",
+    "pron": "WOHNS-dey",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Thursday",
+    "t": "Tongersdei",
+    "pron": "TOHNG-ehrs-dey",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Friday",
+    "t": "Freed",
+    "pron": "FREET",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Saturday",
+    "t": "Sneon/Saterdei",
+    "pron": "SNAEN / SAE-tehr-dey",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "January",
+    "t": "Jannewaris",
+    "pron": "YAH-neh-WAH-rihs",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "February",
+    "t": "Febrewaris",
+    "pron": "FEH-bre-WAH-rihs",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "March",
+    "t": "Maart",
+    "pron": "MAEHRT",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "April",
+    "t": "April",
+    "pron": "AH-prihl",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "May",
+    "t": "Maaie",
+    "pron": "MAAY-eh",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "June",
+    "t": "Juny",
+    "pron": "YOO-ney",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "July",
+    "t": "July",
+    "pron": "YOO-ley",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "August",
+    "t": "Augustus",
+    "pron": "AHW-khus-tehs",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "September",
+    "t": "Septimber",
+    "pron": "SEYHP-tihm-bahr",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "October",
+    "t": "Oktober",
+    "pron": "OCK-toh-bahr",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "November",
+    "t": "Novimber",
+    "pron": "NOH-fimm-bahr",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "December",
+    "t": "Desimber",
+    "pron": "DEY-simm-bahr",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "black",
+    "t": "swart",
+    "pron": "SWAHRT",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "white",
+    "t": "wyt",
+    "pron": "WEET",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "gray",
+    "t": "griis",
+    "pron": "KREES",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "red",
+    "t": "read",
+    "pron": "RAET",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "blue",
+    "t": "blau",
+    "pron": "BLAHW",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "yellow",
+    "t": "giel",
+    "pron": "KEEL",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "green",
+    "t": "grien",
+    "pron": "KREEN",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "orange",
+    "t": "oranje",
+    "pron": "OH-rahn-yah",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "purple",
+    "t": "pears",
+    "pron": "PAERS",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "brown",
+    "t": "brún",
+    "pron": "BROON",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "How much is a ticket to _____?",
+    "t": "Wat kostet in kaartsje nei _____?",
+    "pron": "...",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "One ticket to _____, please.",
+    "t": "Ien kaartsje nei _____, asjeblyft.",
+    "pron": "...",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where does this train/bus go?",
+    "t": "Wêr giet dizze trein/bus hinne?",
+    "pron": "...",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where is the train/bus to _____?",
+    "t": "Wêr is de trein/bus te _____?",
+    "pron": "...",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Does this train/bus stop in _____?",
+    "t": "Stoppet dizze trein/bus yn _____?",
+    "pron": "...",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "When does the train/bus for _____ leave?",
+    "t": "Hoe let sil de trein/bus nei _____ (fuort)?",
+    "pron": "...",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "When will this train/bus arrive in _____?",
+    "t": "Hoe let is dizze trein/bus yn _____?",
+    "pron": "...",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "How do I get to _____?",
+    "t": "Hoe kom ik by/yn _____?",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the train station?",
+    "t": "...by it treinstasjon?",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the bus station?",
+    "t": "...by it bushokje?",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the airport?",
+    "t": "...by it fleanfjild?",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...downtown?",
+    "t": "...yn it sintrum?",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the youth hostel?",
+    "t": "...by it hotel/by it bêd en brochje?",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the _____ hotel?",
+    "t": "...by it _____ hotel?",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the American/Canadian/Australian/British consulate?",
+    "t": "...de Amerikaanske/de Kanadeeske/Britske ambassade?",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Where are there a lot of...",
+    "t": "Wêr kin ik in soad... fine?",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...hotels?",
+    "t": "...hotels...",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...restaurants?",
+    "t": "...restaurants...",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...bars?",
+    "t": "...kroegen...",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...sites to see?",
+    "t": "...moaie útsjochten...",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Can you show me... on the map?",
+    "t": "Kinsto me... op de kaart sjen litte?",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "street",
+    "t": "strjitte",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn left.",
+    "t": "Loftsôf.",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn right.",
+    "t": "Rjochtsôf.",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "left",
+    "t": "lofts",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "right",
+    "t": "rjochts",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "straight ahead",
+    "t": "rjochttroch",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "towards the _____",
+    "t": "oan de/it _____",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "past the _____",
+    "t": "foarby de/it _____",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "before the _____",
+    "t": "foar de/it _____",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Watch for the _____.",
+    "t": "Let op de/it _____.",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "intersection",
+    "t": "krusing",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "north",
+    "t": "noard",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "south",
+    "t": "súd",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "east",
+    "t": "east",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "west",
+    "t": "west",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "uphill",
+    "t": "omheech",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "downhill",
+    "t": "del",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Taxi!",
+    "t": "Taksy!",
+    "pron": "...",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me to _____, please.",
+    "t": "Soenen jo my nei (de/it) _____ bringe kinne, asjebleaft.",
+    "pron": "...",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "How much does it cost to get to _____?",
+    "t": "Wat kostet in ritsje nei _____?",
+    "pron": "...",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me there, please.",
+    "t": "Bring my dêr, asjebleaft.",
+    "pron": "...",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Do you have any rooms available?",
+    "t": "Hast jo enig keamers iepen?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "How much is a room for one person/two people?",
+    "t": "Wat kosten it foar ien/twa minkse/n?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Does the room come with...",
+    "t": "Koms de keamer mei...",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bedsheets?",
+    "t": "...laken?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a bathroom?",
+    "t": "...in baaikamer?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a telephone?",
+    "t": "...in telefoan?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a TV?",
+    "t": "...in televyzje?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "May I see the room first?",
+    "t": "Meije ik de keamer sjen earste?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have anything quieter?",
+    "t": "Hawwe jo eat mear stil?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bigger?",
+    "t": "...greater?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cleaner?",
+    "t": "...suverjer?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cheaper?",
+    "t": "...mear in goedkeap?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "Ik sil bruken it.",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I will stay for _____ night(s).",
+    "t": "Ik sil steit foar _____ nacht(en).",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you suggest another hotel?",
+    "t": "Kin jo inoar hotel namme?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have a safe?",
+    "t": "Hast do in safe?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...lockers?",
+    "t": "...kammeneten?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Is breakfast/supper included?",
+    "t": "Is moarniten/junmiel in part fan de diel?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "What time is breakfast/supper?",
+    "t": "Wannear is moarnsiten/junmiel?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Please clean my room.",
+    "t": "As jo wolle, myn kamer suverje.",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I want to check out.",
+    "t": "Ik sil ferlitte.",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you accept American/Australian/Canadian dollars/British pounds?",
+    "t": "Don't ask for it, foreign money is accepted nowhere in the Netherlands.",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept credit cards?",
+    "t": "Kin ik mei in kredytkaart betelje?",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change money for me?",
+    "t": "Kinne jo jild wikselje?",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get money changed?",
+    "t": "Wêr kin ik jild wikselje?",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change a traveler's check for me?",
+    "t": "Kin ik hjir reissjeks ynwikselje?",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get a traveler's check changed?",
+    "t": "Wêr kin ik reissjeks ynwikselje?",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "What is the exchange rate?",
+    "t": "Wat is de wikselkoers?",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where is an automatic teller machine (ATM)?",
+    "t": "Wêr kin ik in PIN-automaat/jildautomaat fine?",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "I'm a vegetarian.",
+    "t": "Ik ite net fleis.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat pork.",
+    "t": "Ik ite net swynfleis.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat beef.",
+    "t": "Ik ite net kowfleis.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I only eat kosher food.",
+    "t": "Ik ite mar kosher fied.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "à la carte",
+    "t": "à la carte",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "breakfast",
+    "t": "brea-iten",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "lunch",
+    "t": "middei miel",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": "tea",
+    "pron": "...",
+    "note": "meal",
+    "section": "Eating"
+   },
+   {
+    "en": "supper",
+    "t": "junmiel",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "chicken",
+    "t": "hinfleis",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beef",
+    "t": "kowfleis",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "fish",
+    "t": "fisk",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "ham",
+    "t": "skon",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "sausage",
+    "t": "wurst",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "cheese",
+    "t": "tsiis",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "eggs",
+    "t": "eggen",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salad",
+    "t": "salaad",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) vegetables",
+    "t": "(farsk) grientes",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) fruit",
+    "t": "(farsk) fruit",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "bread",
+    "t": "brea",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "toast",
+    "t": "toast",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "noodles",
+    "t": "noodles",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "rice",
+    "t": "rys",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beans",
+    "t": "beans",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a glass of _____?",
+    "t": "Meije ik ha in gles fol _____?",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a cup of _____?",
+    "t": "Meije ik ha in kop fol _____?",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a bottle of _____?",
+    "t": "Meije ik ha in flask mei _____?",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "coffee",
+    "t": "koffje",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": "tee",
+    "pron": "...",
+    "note": "drink",
+    "section": "Eating"
+   },
+   {
+    "en": "juice",
+    "t": "sap",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(bubbly) water",
+    "t": "wettter",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "water",
+    "t": "wetter",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beer",
+    "t": "bier",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "red/white wine",
+    "t": "read/wyt wyn",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salt",
+    "t": "salt",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "black pepper",
+    "t": "swart pipper",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "butter",
+    "t": "buter",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Coke",
+    "t": "Coke",
+    "pron": "...",
+    "note": "soda",
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have this in my size?",
+    "t": "Hast dou it in myn gratens?",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "How much is this?",
+    "t": "What kosten it?",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "That's too expensive.",
+    "t": "Dat is ek djoer.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "expensive",
+    "t": "djoer",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "cheap",
+    "t": "goedkeap",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I can't afford it.",
+    "t": "'Tis ek djoer.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Can I have a bag?",
+    "t": "Meije ik in sek hawwe?",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I need...",
+    "t": "...",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...toothpaste.",
+    "t": "...tosk \"paste\".",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a toothbrush.",
+    "t": "...in toskboarstel.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...tampons.",
+    "t": "...tampons.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...soap.",
+    "t": "...sjippe.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...shampoo.",
+    "t": "...sjampo.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...pain reliever.",
+    "t": "....",
+    "pron": "...",
+    "note": "e.g., aspirin or ibuprofen",
+    "section": "Shopping"
+   },
+   {
+    "en": "...cold medicine.",
+    "t": "....",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...stomach medicine.",
+    "t": "....",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a razor.",
+    "t": "....",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an umbrella.",
+    "t": "....",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...sunblock lotion.",
+    "t": "....",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a postcard.",
+    "t": "....",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...postage stamps.",
+    "t": "....",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...batteries.",
+    "t": "....",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...writing paper.",
+    "t": "....",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a pen.",
+    "t": "....",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language books.",
+    "t": "....",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language magazines.",
+    "t": "....",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-language newspaper.",
+    "t": "....",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-English dictionary.",
+    "t": "....",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I haven't done anything wrong.",
+    "t": "Ik haw neat ferkeard dien.",
+    "pron": "...",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "It was a misunderstanding.",
+    "t": "It wie in misferstân.",
+    "pron": "...",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Where are you taking me?",
+    "t": "Wêr bringe jo my hinne?",
+    "pron": "...",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Am I under arrest?",
+    "t": "Wurd ik oppakt?",
+    "pron": "...",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I am an American/Australian/British/Canadian citizen.",
+    "t": "Ik bin Amerikaansk/Australysk/Britsk/Kanadeesk.",
+    "pron": "...",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to the American/Australian/British/Canadian embassy/consulate.",
+    "t": "Ik wol mei de Amerikaanske/Australyske/Britske/Kanadeeske ambassadeur prate.",
+    "pron": "...",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to a lawyer.",
+    "t": "I wol mei in advokaat prate.",
+    "pron": "...",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Can I just pay a fine now?",
+    "t": "Kin ik no net in boete betelje?",
+    "pron": "...",
+    "note": null,
+    "section": "Authority"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

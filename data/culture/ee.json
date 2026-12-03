@@ -1,0 +1,995 @@
+{
+ "id": "ee",
+ "name": "Ewe",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "ee",
+ "countries": [
+  {
+   "name": "Togo",
+   "iso2": "TG",
+   "share": 17,
+   "cldrStatus": null,
+   "url": "https://en.wikivoyage.org/wiki/Togo",
+   "rev": 5332799,
+   "respect": [
+    "Ramadan is the 9th and holiest month in the Islamic calendar and lasts 29–30 days. Muslims fast every day for its duration and most restaurants will be closed until the fast breaks at dusk. Nothing (including water and cigarettes) is supposed to pass through the lips from dawn to sunset. Non-Muslims are exempt from this, but should still refrain from eating or drinking in public as this is considered very impolite. Working hours are decreased as well in the corporate world. Exact dates of Ramadan depend on local astronomical observations and may vary somewhat from country to country. Ramadan concludes with the festival of Eid al-Fitr, which may last several days, usually three in most countries.",
+    "18 February – 19 March 2026 (1447 AH)",
+    "8 February – 8 March 2027 (1448 AH)",
+    "28 January – 25 February 2028 (1449 AH)",
+    "16 January – 12 February 2029 (1450 AH)",
+    "If you're planning to travel to Togo during Ramadan, consider reading Travelling during Ramadan.",
+    "Greetings are a little more elaborate in Togo. Say hello to everyone when coming and going. Handshakes are key. Also, maybe if you try to get to know them, you will fit in. Make sure you make yourself feel like you are at home. Don't make it too homey, though, because you don't want to get on their bad side."
+   ],
+   "talk": [
+    "French is the national language and the lingua franca between ethnic groups. Virtually no English is spoken in the whole of the country, aside from business offices and major banks in the capital.",
+    "Ewe is far and away the most widely spoken native language, with the Ewe people populating the southern half of the country. You may also come across the related Mina language in the area around Aneho. Kabiyè is the predominant language of the north."
+   ]
+  },
+  {
+   "name": "Ghana",
+   "iso2": "GH",
+   "share": 11,
+   "cldrStatus": "official_regional",
+   "url": "https://en.wikivoyage.org/wiki/Ghana",
+   "rev": 5425343,
+   "respect": [
+    "Ramadan is the 9th and holiest month in the Islamic calendar and lasts 29–30 days. Muslims fast every day for its duration and most restaurants will be closed until the fast breaks at dusk. Nothing (including water and cigarettes) is supposed to pass through the lips from dawn to sunset. Non-Muslims are exempt from this, but should still refrain from eating or drinking in public as this is considered very impolite. Working hours are decreased as well in the corporate world. Exact dates of Ramadan depend on local astronomical observations and may vary somewhat from country to country. Ramadan concludes with the festival of Eid al-Fitr, which may last several days, usually three in most countries.",
+    "18 February – 19 March 2026 (1447 AH)",
+    "8 February – 8 March 2027 (1448 AH)",
+    "28 January – 25 February 2028 (1449 AH)",
+    "16 January – 12 February 2029 (1450 AH)",
+    "If you're planning to travel to Ghana during Ramadan, consider reading Travelling during Ramadan.",
+    "Do try to pick up on respectful practice (such as not eating or offering with your left hand), but in general Ghanaians are quite accepting of tourists getting it wrong. Greetings are very important. Ghanaians are not forgiving of people who do not take time to greet others. Sometimes greetings come in the form of a salute accompanied by a \"good morning\" or \"good afternoon\". The expected response is the same (a salute with a \"good morning or afternoon\"). Inquiring how the person is doing is also a good idea.",
+    "The Ghanaian hand shake is a typical handshake, quickly followed by the snapping of thumb and middle finger. The technique will be introduced to you the first time you shake hands; it will take you by surprise as it involves sliding your hand down the other persons hand, taking their middle finger between your thumb and middle finger as they take your middle finger between their thumb and middle finger, then snapping your finger together as they do likewise. It is unique. Smile, make new friends, and give them a Ghanaian handshake: they will smile and nod!",
+    "Travellers are not expected to dress like you are a Ghanaian, but if you are attending a significant event, dress appropriately to convey respect. This could mean wearing black (or black with red), modest clothing to the funeral of an adult, but a brightly coloured dress to a wedding. As a country with many traditions, it may be best and simplest to ask your hosts what will be most suitable. For example, the preferred funeral attire may be white with a few black touches if the person was very old, or normally coloured clothing if the family is Muslim."
+   ],
+   "talk": [
+    "English is both the official language and the lingua franca between Ghana's many peoples. English speakers will have no trouble communicating their needs anywhere in the country; Ghanaians usually speak English quite fluently, albeit with a strong accent and some quirks. Official government documents are in English, but there are over 40 distinct languages spoken in Ghana including Twi/Fante in the Ashanti and Fante regions, Akuapem/Krobo in eastern Ghana, Ga in Greater Accra, Ewe east of Lake Volta, Dagbani, and so on. \"Obruni\", the Akan word for foreigner literally means \"white man\", is generally shouted at any tourist in the more heavily trafficked areas, black or white, male or female.",
+    "In the northern regions and among Ghanaian Muslims in general, the Hausa language is also used as a lingua franca."
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Ewe phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Ewe_phrasebook",
+  "rev": 5260957,
+  "pronunciation": [
+   "Aa /a/",
+   "Bb /b/",
+   "Dd /d/",
+   "Ɖɖ /ɖ/",
+   "Ee /e/,/ə/",
+   "Ɛɛ /ɛ/",
+   "Ff /f/",
+   "Ƒƒ /ɸ/",
+   "Gg /ɡ/",
+   "Ɣɣ /ɣ/",
+   "Hh /h/",
+   "Xx /x/",
+   "Ii /i/",
+   "Kk /k/",
+   "Ll /l/",
+   "Mm /m/",
+   "Nn /n/",
+   "Ŋŋ /ŋ/",
+   "Oo /o/",
+   "Ɔɔ /ɔ/",
+   "Pp /p/",
+   "Rr /r/",
+   "Ss /s/",
+   "Tt /t/",
+   "Uu /u/",
+   "Vv /v/",
+   "Ʋʋ /β/",
+   "Ww /w/",
+   "Yy /j/",
+   "Zz /z/",
+   "a e ɛ i o ɔ u",
+   "Bb Dd Ɖɖ Ff Ƒƒ Gg Ɣɣ Hh Kk Ll Mm Nn Ŋŋ Pp Rr Ss Tt Vv Ʋʋ Ww Xx Yy Z z",
+   "dz, gb, kp, ny, ts,"
+  ],
+  "register": [],
+  "phrases": [
+   {
+    "en": "Welcome.",
+    "t": "Woezɔ (wayzor)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Ok",
+    "t": "Yoo",
+    "pron": null,
+    "note": "response to welcome",
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "Alekee (Alehkay?)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Response to hello",
+    "t": "Mile 'dzi (mileh jee)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "Efɔa? (Ehfoa)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes am fine",
+    "t": "E mɛfɔ",
+    "pron": "ay mehfor",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "Ŋkɔ wo de?",
+    "pron": "n-kɔ wo-day",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "My name is ______.",
+    "t": "ŋkɔ nye enye/ Nye ŋkɔ enye ______.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please.",
+    "t": "Meɖekuku.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thanks.",
+    "t": "Akpe. (Akpeh)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "You're welcome/It's a pleasure",
+    "t": "Me sɔ akpe o:. (Meh sor akpeh o)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes.",
+    "t": "E.",
+    "pron": "ay",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No.",
+    "t": "Ao",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Agoo. ()",
+    "pron": null,
+    "note": "getting attention",
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": ". ()",
+    "pron": null,
+    "note": "begging pardon",
+    "section": "Basics"
+   },
+   {
+    "en": "I'm sorry.",
+    "t": "Baba.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "Me dzo",
+    "pron": "meh jo",
+    "note": "I am going",
+    "section": "Basics"
+   },
+   {
+    "en": "We will meet again",
+    "t": "Mia ga do go",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I can't speak Ewe [well].",
+    "t": "Nye me se 'ʋegbe o (Nyeh meh seh veh gbeh o )",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I'm learning Ewe",
+    "t": "Mɛ lɛ ɛʋɛgbɛ srɔm",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak English?",
+    "t": "Ɛdo na yevugbɛa?/Ɛdoa yevugbɛa (Eh doah Yevugbeh a?) Ɛsɛ yevugbɛa?",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Does anyone here speak English?",
+    "t": "Amɛ adɛ do na yevugbɛ le afisia?",
+    "pron": "?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Help me!",
+    "t": "Xɔnam/Kpɛɖɛ nu nyɛ!",
+    "pron": "!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Look out!",
+    "t": "Kpɔ ɖá!",
+    "pron": "!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning.",
+    "t": "Ŋdi.",
+    "pron": "n-dee",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good afternoon.",
+    "t": "Ŋdɔ.",
+    "pron": "n-doh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good evening.",
+    "t": "Fie.",
+    "pron": "fee-ay",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night",
+    "t": "za nɛnyo/ dɔdɔ nɛnyo (Doh doh neh nyo)",
+    "pron": null,
+    "note": "to sleep",
+    "section": "Basics"
+   },
+   {
+    "en": "I am going to bed/sleep",
+    "t": "Mɛ yina anyi mlɔfe",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand.",
+    "t": "Nyɛ mɛ sɛ ɛgɔmɛo.: nyɛ mɛ sɛ egɔme o",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where is the toilet?",
+    "t": "Fika afɔdzi lɛ?: fikae afɔdzi dɛƒɛ lɛ? / fikae ŋgodo xɔ lɛ?",
+    "pron": "Fee-kah a-foh-le day?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "White person",
+    "t": "Yevu (Yevu comes from Ayevu, meaning a cunning dog)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Visitor",
+    "t": "amedzroe",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I am sick",
+    "t": "mɛdɔlɛm/mɛdzɛdɔ",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Sickness",
+    "t": "dɔlɛlɛ",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Hurt/Injured",
+    "t": "nuvɛviewɔm/mɛxɔabi",
+    "pron": "noo vah vee-ay wohm",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Zero",
+    "t": "nadɛkɛ o,d3k3 o",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "One",
+    "t": "dɛka,ɖɛka,Ɖɛka",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "Two",
+    "t": "eve",
+    "pron": "ev-ee",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "Three",
+    "t": "ɛtor, ɛtɔ̃",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "Four",
+    "t": "ene",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "Five",
+    "t": "ator, atɔ̃",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "Six",
+    "t": "adɛ",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "Seven",
+    "t": "andrɛ, adrɛ",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "Eight",
+    "t": "enyi",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "Nine",
+    "t": "ashieke, asieke",
+    "pron": "a-shee-kee",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "Ten",
+    "t": "ewo",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "Eleven",
+    "t": "wideke, wiɖeke",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "Twelve",
+    "t": "wieve",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "Thirteen",
+    "t": "wietor, wietɔ̃",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "Twenty",
+    "t": "blaeve",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "Twenty-One",
+    "t": "blave vor deke, Blaeve-vɔ-ɖeke",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "Twenty-Two",
+    "t": "blave vor eve,Blaeve-vɔ-eve",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "Thirty",
+    "t": "bla etor, Blaetɔ̃",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "Thirty-One",
+    "t": "blator vor deka, Blaetɔ̃-vɔ-ɖeke",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "Forty",
+    "t": "bla ene, Blaene",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "Fifty",
+    "t": "bla ator, Blaatɔ̃",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "Sixty",
+    "t": "bla ade, Blaade",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "Seventy",
+    "t": "bla andre, Blaadre",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "Eighty",
+    "t": "bla enyi, Blaenyi",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "Ninety",
+    "t": "bla ashieke, Blaasieke",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "One Hundred",
+    "t": "alɔfa, Alɔfã",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "Today",
+    "t": "egba",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "Tomorrow",
+    "t": "etsɔ",
+    "pron": "etch-or",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "MONDAY",
+    "t": "DZOĐA",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "TUESDAY",
+    "t": "BLAĐA",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "WEDNESDAY",
+    "t": "KUĐA",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "THURSDAY",
+    "t": "YAWOĐA",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "FRIDAY",
+    "t": "FIĐA",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "SATURDAY",
+    "t": "MEMLIĐA",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "SUNDAY",
+    "t": "KWASIĐA",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "red, reddish",
+    "t": "dzĩ̍é",
+    "pron": null,
+    "note": null,
+    "section": "Colours---Amadedewo"
+   },
+   {
+    "en": "green",
+    "t": "dáma̍, gbemu",
+    "pron": null,
+    "note": null,
+    "section": "Colours---Amadedewo"
+   },
+   {
+    "en": "Money",
+    "t": "ɛga (Eh-Gah), 3ho",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "How much?",
+    "t": "Ho neni?, Ne nei?",
+    "pron": "Hoh neh-nee?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Food",
+    "t": "nududu, Nuɖuɖu",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Cooking",
+    "t": "nudada, Nuɖaɖa",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Breakfast",
+    "t": "ndi nududu, ŋdi nuɖuɖu",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Lunch",
+    "t": "ndor nududu, ŋdɔ nuɖuɖu",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Dinner",
+    "t": "fie nududu, fiɛnyi nuɖuɖu",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Water",
+    "t": "esi (eh-see), esi",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Milk",
+    "t": "Nyinotsi",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Tea",
+    "t": "tí Ti",
+    "pron": "tea",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Plantain",
+    "t": "ablajo",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Banana",
+    "t": "akɔdu",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Bread",
+    "t": "abolo",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Pineapple",
+    "t": "atortor",
+    "pron": "a-toh-toh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Mango",
+    "t": "mango",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Coconut",
+    "t": "ené",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Papaya",
+    "t": "adiba",
+    "pron": null,
+    "note": "paw paw",
+    "section": "Eating"
+   },
+   {
+    "en": "Tomato",
+    "t": "tomato, Timati",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Maize",
+    "t": "ebli, Bli",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Meat",
+    "t": "La",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Rice",
+    "t": "morlu, Mɔlu",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Fish",
+    "t": "ndonui, Akpa, tomela",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Chicken",
+    "t": "kloklo, Koklo",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Egg",
+    "t": "kloklodzi, Koklozi",
+    "pron": "ko-klo-zee",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Beans",
+    "t": "ayi",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Stew",
+    "t": "tadi, Atadi",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Soup",
+    "t": "detsi (Deh-chee)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Bread",
+    "t": "Akponoh (ah-(k)poh nuh)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Onion",
+    "t": "Sabouleh(sabala)",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Market",
+    "t": "asime",
+    "pron": "ah-see-may",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I want (a) _______",
+    "t": "Medje ______",
+    "pron": "meh-jee _______",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I have (a) _______",
+    "t": "________ le asinye",
+    "pron": "________ luh ah seen yah",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Sell",
+    "t": "nudzra → Ŋudzadzra",
+    "pron": "noo-jra",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Buy",
+    "t": "nupeple → Ŋuƒeƒle",
+    "pron": "noo-pay-play",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Road",
+    "t": "eʋumɔ",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Car",
+    "t": "eʋuvi",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Government",
+    "t": "dzidudu, Dziɖuɖu",
+    "pron": "jee-doo-doo",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Bird",
+    "t": "Xe",
+    "pron": "heh",
+    "note": null,
+    "section": "Animals and Insects"
+   },
+   {
+    "en": "Lizard",
+    "t": "adoglo",
+    "pron": null,
+    "note": null,
+    "section": "Animals and Insects"
+   },
+   {
+    "en": "Mouse",
+    "t": "afi",
+    "pron": null,
+    "note": null,
+    "section": "Animals and Insects"
+   },
+   {
+    "en": "Goat",
+    "t": "Gbɔ",
+    "pron": null,
+    "note": null,
+    "section": "Animals and Insects"
+   },
+   {
+    "en": "Cow",
+    "t": "nyi",
+    "pron": null,
+    "note": null,
+    "section": "Animals and Insects"
+   },
+   {
+    "en": "Cat",
+    "t": "dadi",
+    "pron": null,
+    "note": null,
+    "section": "Animals and Insects"
+   },
+   {
+    "en": "Dog",
+    "t": "avu",
+    "pron": null,
+    "note": null,
+    "section": "Animals and Insects"
+   },
+   {
+    "en": "Monkey",
+    "t": "kese",
+    "pron": null,
+    "note": null,
+    "section": "Animals and Insects"
+   },
+   {
+    "en": "Elephant",
+    "t": "atsiglini, Atsiglinyi",
+    "pron": null,
+    "note": null,
+    "section": "Animals and Insects"
+   },
+   {
+    "en": "Crocodile",
+    "t": "alo, Lo",
+    "pron": null,
+    "note": null,
+    "section": "Animals and Insects"
+   },
+   {
+    "en": "Bee",
+    "t": "anyi",
+    "pron": null,
+    "note": null,
+    "section": "Animals and Insects"
+   },
+   {
+    "en": "Mosquito",
+    "t": "amu, Mu",
+    "pron": null,
+    "note": null,
+    "section": "Animals and Insects"
+   },
+   {
+    "en": "Housefly",
+    "t": "tagbatsutsu",
+    "pron": "tag-bah choo choo",
+    "note": null,
+    "section": "Animals and Insects"
+   },
+   {
+    "en": "Butterfly",
+    "t": "kpakpaluhɔe",
+    "pron": "k-pak-paw-hoo-ay",
+    "note": null,
+    "section": "Animals and Insects"
+   },
+   {
+    "en": "Tse Tse Fly",
+    "t": "togbato",
+    "pron": null,
+    "note": null,
+    "section": "Animals and Insects"
+   },
+   {
+    "en": "Ant",
+    "t": "Anyidi",
+    "pron": null,
+    "note": null,
+    "section": "Animals and Insects"
+   },
+   {
+    "en": "Termite",
+    "t": "Baba",
+    "pron": null,
+    "note": null,
+    "section": "Animals and Insects"
+   },
+   {
+    "en": "sheep",
+    "t": "a̍lẽ́",
+    "pron": null,
+    "note": null,
+    "section": "Animals and Insects"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

@@ -1,0 +1,666 @@
+{
+ "arb-classical": {
+  "cldr": null,
+  "territories": 0
+ },
+ "arb-quranic": {
+  "cldr": null,
+  "territories": 0
+ },
+ "aec": {
+  "cldr": null,
+  "territories": 0
+ },
+ "acm": {
+  "cldr": null,
+  "territories": 0
+ },
+ "afb": {
+  "cldr": null,
+  "territories": 0
+ },
+ "ars": {
+  "cldr": null,
+  "territories": 0
+ },
+ "acw": {
+  "cldr": null,
+  "territories": 0
+ },
+ "ayn": {
+  "cldr": null,
+  "territories": 0
+ },
+ "acq": {
+  "cldr": null,
+  "territories": 0
+ },
+ "ayl": {
+  "cldr": null,
+  "territories": 0
+ },
+ "cop-boh": {
+  "cldr": null,
+  "territories": 0
+ },
+ "cop-sah": {
+  "cldr": null,
+  "territories": 0
+ },
+ "cop-akh": {
+  "cldr": null,
+  "territories": 0
+ },
+ "cop-fay": {
+  "cldr": null,
+  "territories": 0
+ },
+ "cop-lyc": {
+  "cldr": null,
+  "territories": 0
+ },
+ "cop-lit": {
+  "cldr": null,
+  "territories": 0
+ },
+ "syc": {
+  "cldr": null,
+  "territories": 0
+ },
+ "arc": {
+  "cldr": null,
+  "territories": 0
+ },
+ "arc-bib": {
+  "cldr": null,
+  "territories": 0
+ },
+ "aii": {
+  "cldr": null,
+  "territories": 0
+ },
+ "cld": {
+  "cldr": null,
+  "territories": 0
+ },
+ "tru": {
+  "cldr": null,
+  "territories": 0
+ },
+ "amw": {
+  "cldr": null,
+  "territories": 0
+ },
+ "sam": {
+  "cldr": null,
+  "territories": 0
+ },
+ "myz": {
+  "cldr": null,
+  "territories": 0
+ },
+ "egy": {
+  "cldr": null,
+  "territories": 0
+ },
+ "grc": {
+  "cldr": null,
+  "territories": 0
+ },
+ "grc-koine": {
+  "cldr": null,
+  "territories": 0
+ },
+ "hbo": {
+  "cldr": null,
+  "territories": 0
+ },
+ "lat": {
+  "cldr": null,
+  "territories": 0
+ },
+ "lat-eccl": {
+  "cldr": null,
+  "territories": 0
+ },
+ "ang": {
+  "cldr": null,
+  "territories": 0
+ },
+ "akk": {
+  "cldr": null,
+  "territories": 0
+ },
+ "sux": {
+  "cldr": null,
+  "territories": 0
+ },
+ "gez": {
+  "cldr": null,
+  "territories": 0
+ },
+ "chu": {
+  "cldr": null,
+  "territories": 0
+ },
+ "got": {
+  "cldr": null,
+  "territories": 0
+ },
+ "non": {
+  "cldr": null,
+  "territories": 0
+ },
+ "pli": {
+  "cldr": null,
+  "territories": 0
+ },
+ "lzh": {
+  "cldr": null,
+  "territories": 0
+ },
+ "xcl": {
+  "cldr": null,
+  "territories": 0
+ },
+ "peo": {
+  "cldr": null,
+  "territories": 0
+ },
+ "uga": {
+  "cldr": null,
+  "territories": 0
+ },
+ "phn": {
+  "cldr": null,
+  "territories": 0
+ },
+ "hit": {
+  "cldr": null,
+  "territories": 0
+ },
+ "gcf": {
+  "cldr": null,
+  "territories": 0
+ },
+ "bho": {
+  "cldr": null,
+  "territories": 0
+ },
+ "kab": {
+  "cldr": null,
+  "territories": 0
+ },
+ "chr": {
+  "cldr": null,
+  "territories": 0
+ },
+ "ase": {
+  "cldr": null,
+  "territories": 0
+ },
+ "eo": {
+  "cldr": null,
+  "territories": 0
+ },
+ "ace": {
+  "cldr": null,
+  "territories": 0
+ },
+ "azb": {
+  "cldr": null,
+  "territories": 0
+ },
+ "bug": {
+  "cldr": null,
+  "territories": 0
+ },
+ "cjk": {
+  "cldr": null,
+  "territories": 0
+ },
+ "dik": {
+  "cldr": null,
+  "territories": 0
+ },
+ "fur": {
+  "cldr": null,
+  "territories": 0
+ },
+ "hne": {
+  "cldr": null,
+  "territories": 0
+ },
+ "kac": {
+  "cldr": null,
+  "territories": 0
+ },
+ "kam": {
+  "cldr": null,
+  "territories": 0
+ },
+ "kbp": {
+  "cldr": null,
+  "territories": 0
+ },
+ "lmo": {
+  "cldr": null,
+  "territories": 0
+ },
+ "luo": {
+  "cldr": null,
+  "territories": 0
+ },
+ "lus": {
+  "cldr": null,
+  "territories": 0
+ },
+ "mag": {
+  "cldr": null,
+  "territories": 0
+ },
+ "scn": {
+  "cldr": null,
+  "territories": 0
+ },
+ "shn": {
+  "cldr": null,
+  "territories": 0
+ },
+ "sc": {
+  "cldr": null,
+  "territories": 0
+ },
+ "taq": {
+  "cldr": null,
+  "territories": 0
+ },
+ "tok": {
+  "cldr": null,
+  "territories": 0
+ },
+ "tlh": {
+  "cldr": null,
+  "territories": 0
+ },
+ "lfn": {
+  "cldr": null,
+  "territories": 0
+ },
+ "ina": {
+  "cldr": null,
+  "territories": 0
+ },
+ "jbo": {
+  "cldr": null,
+  "territories": 0
+ },
+ "ido": {
+  "cldr": null,
+  "territories": 0
+ },
+ "gos": {
+  "cldr": null,
+  "territories": 0
+ },
+ "ile": {
+  "cldr": null,
+  "territories": 0
+ },
+ "vol": {
+  "cldr": null,
+  "territories": 0
+ },
+ "cor": {
+  "cldr": null,
+  "territories": 0
+ },
+ "rhg": {
+  "cldr": null,
+  "territories": 0
+ },
+ "knc": {
+  "cldr": null,
+  "territories": 0
+ },
+ "nus": {
+  "cldr": null,
+  "territories": 0
+ },
+ "kzj": {
+  "cldr": null,
+  "territories": 0
+ },
+ "dtp": {
+  "cldr": null,
+  "territories": 0
+ },
+ "hoc": {
+  "cldr": null,
+  "territories": 0
+ },
+ "isv": {
+  "cldr": null,
+  "territories": 0
+ },
+ "hrx": {
+  "cldr": null,
+  "territories": 0
+ },
+ "lij": {
+  "cldr": null,
+  "territories": 0
+ },
+ "pam": {
+  "cldr": null,
+  "territories": 0
+ },
+ "wuu": {
+  "cldr": null,
+  "territories": 0
+ },
+ "bzt": {
+  "cldr": null,
+  "territories": 0
+ },
+ "hsb": {
+  "cldr": null,
+  "territories": 0
+ },
+ "rif": {
+  "cldr": null,
+  "territories": 0
+ },
+ "enm": {
+  "cldr": null,
+  "territories": 0
+ },
+ "rom": {
+  "cldr": null,
+  "territories": 0
+ },
+ "ota": {
+  "cldr": null,
+  "territories": 0
+ },
+ "nst": {
+  "cldr": null,
+  "territories": 0
+ },
+ "dsb": {
+  "cldr": null,
+  "territories": 0
+ },
+ "prg": {
+  "cldr": null,
+  "territories": 0
+ },
+ "izh": {
+  "cldr": null,
+  "territories": 0
+ },
+ "mus": {
+  "cldr": null,
+  "territories": 0
+ },
+ "nov": {
+  "cldr": null,
+  "territories": 0
+ },
+ "avk": {
+  "cldr": null,
+  "territories": 0
+ },
+ "chv": {
+  "cldr": null,
+  "territories": 0
+ },
+ "tmr": {
+  "cldr": null,
+  "territories": 0
+ },
+ "orv": {
+  "cldr": null,
+  "territories": 0
+ },
+ "mhr": {
+  "cldr": null,
+  "territories": 0
+ },
+ "tzl": {
+  "cldr": null,
+  "territories": 0
+ },
+ "shy": {
+  "cldr": null,
+  "territories": 0
+ },
+ "pms": {
+  "cldr": null,
+  "territories": 0
+ },
+ "max": {
+  "cldr": null,
+  "territories": 0
+ },
+ "qya": {
+  "cldr": null,
+  "territories": 0
+ },
+ "awa": {
+  "cldr": null,
+  "territories": 0
+ },
+ "afh": {
+  "cldr": null,
+  "territories": 0
+ },
+ "vep": {
+  "cldr": null,
+  "territories": 0
+ },
+ "sjn": {
+  "cldr": null,
+  "territories": 0
+ },
+ "arn": {
+  "cldr": null,
+  "territories": 0
+ },
+ "ltg": {
+  "cldr": null,
+  "territories": 0
+ },
+ "szl": {
+  "cldr": null,
+  "territories": 0
+ },
+ "ldn": {
+  "cldr": null,
+  "territories": 0
+ },
+ "ain": {
+  "cldr": null,
+  "territories": 0
+ },
+ "ttq": {
+  "cldr": null,
+  "territories": 0
+ },
+ "stq": {
+  "cldr": null,
+  "territories": 0
+ },
+ "krl": {
+  "cldr": null,
+  "territories": 0
+ },
+ "rue": {
+  "cldr": null,
+  "territories": 0
+ },
+ "fkv": {
+  "cldr": null,
+  "territories": 0
+ },
+ "oji": {
+  "cldr": null,
+  "territories": 0
+ },
+ "nog": {
+  "cldr": null,
+  "territories": 0
+ },
+ "liv": {
+  "cldr": null,
+  "territories": 0
+ },
+ "bal": {
+  "cldr": null,
+  "territories": 0
+ },
+ "mwl": {
+  "cldr": null,
+  "territories": 0
+ },
+ "cho": {
+  "cldr": null,
+  "territories": 0
+ },
+ "mik": {
+  "cldr": null,
+  "territories": 0
+ },
+ "sco": {
+  "cldr": null,
+  "territories": 0
+ },
+ "tpn": {
+  "cldr": null,
+  "territories": 0
+ },
+ "alt": {
+  "cldr": null,
+  "territories": 0
+ },
+ "ext": {
+  "cldr": null,
+  "territories": 0
+ },
+ "swg": {
+  "cldr": null,
+  "territories": 0
+ },
+ "bvy": {
+  "cldr": null,
+  "territories": 0
+ },
+ "sdh": {
+  "cldr": null,
+  "territories": 0
+ },
+ "egl": {
+  "cldr": null,
+  "territories": 0
+ },
+ "dws": {
+  "cldr": null,
+  "territories": 0
+ },
+ "moh": {
+  "cldr": null,
+  "territories": 0
+ },
+ "cycl": {
+  "cldr": null,
+  "territories": 0
+ },
+ "sma": {
+  "cldr": null,
+  "territories": 0
+ },
+ "njo": {
+  "cldr": null,
+  "territories": 0
+ },
+ "wln": {
+  "cldr": null,
+  "territories": 0
+ },
+ "bfz": {
+  "cldr": null,
+  "territories": 0
+ },
+ "iii": {
+  "cldr": null,
+  "territories": 0
+ },
+ "pdc": {
+  "cldr": null,
+  "territories": 0
+ },
+ "kaa": {
+  "cldr": null,
+  "territories": 0
+ },
+ "jpa": {
+  "cldr": null,
+  "territories": 0
+ },
+ "crh": {
+  "cldr": null,
+  "territories": 0
+ },
+ "tly": {
+  "cldr": null,
+  "territories": 0
+ },
+ "pal": {
+  "cldr": null,
+  "territories": 0
+ },
+ "shs": {
+  "cldr": null,
+  "territories": 0
+ },
+ "lzz": {
+  "cldr": null,
+  "territories": 0
+ },
+ "ngu": {
+  "cldr": null,
+  "territories": 0
+ },
+ "gbm": {
+  "cldr": null,
+  "territories": 0
+ },
+ "fuv": {
+  "cldr": null,
+  "territories": 0
+ },
+ "hyw": {
+  "cldr": null,
+  "territories": 0
+ },
+ "mgm": {
+  "cldr": null,
+  "territories": 0
+ },
+ "ppl": {
+  "cldr": null,
+  "territories": 0
+ },
+ "rap": {
+  "cldr": null,
+  "territories": 0
+ },
+ "drt": {
+  "cldr": null,
+  "territories": 0
+ },
+ "cay": {
+  "cldr": null,
+  "territories": 0
+ }
+}

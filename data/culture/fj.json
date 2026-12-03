@@ -1,0 +1,1164 @@
+{
+ "id": "fj",
+ "name": "Fijian",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "fj",
+ "countries": [
+  {
+   "name": "Fiji",
+   "iso2": "FJ",
+   "share": 39,
+   "cldrStatus": "official",
+   "url": "https://en.wikivoyage.org/wiki/Fiji",
+   "rev": 5432033,
+   "respect": [
+    "Fiji, like many Pacific Island states, has a strong Christian moral society; having been colonised and converted to Protestantism by missionaries during the 19th century. Do not be surprised if shops and other businesses are closed on Sunday. The Sabbath starts at 6PM the day before, and some businesses celebrate the Sabbath on a Saturday instead of a Sunday. Many Indians are Hindu or Muslim.",
+    "Dress modestly and appropriately. While Fiji is a tropical country, beach-wear should be confined to the beach. Take your cues from the locals as to what they consider appropriate dress for the occasion. When visiting towns and villages, you should be sure to cover your shoulders and wear shorts or sulus (sarongs) that cover your knees (both genders). This is especially true for visiting a church, although locals will often lend you a sulu for a church visit.",
+    "There is no nudist/naturist or topless bathing in Fiji."
+   ],
+   "talk": [
+    "Fijian English vocabulary is similar to that of Australian, New Zealand and other Oceanian English dialects.",
+    "flip-flops",
+    "flip-flops (North America); thongs (Australia); jandals (New Zealand)",
+    "no worries",
+    "used the same as in Australia and New Zealand, can mean \"no problem\" or \"you're welcome\"",
+    "soccer",
+    "association football; soccer (North America, South Africa, Australia, PNG); football (rest of the world)",
+    "Fiji has three official languages, namely English, Fijian and Hindi.",
+    "Fijian is the first language of the native Melanesian population, while a local variant of Hindi is mainly spoken by those of Indian descent. English is the lingua franca and medium of instruction in Fijian schools, and is widely spoken across Fiji. Residents of some remote islands may not be fluent in English, so learning some Fijian phrases will come in handy when travelling to those areas. Even in major cities, it is always polite to greet people with bula (meaning \"hello\" or \"life\" in Fijian) as it shows appreciation of the local culture.",
+    "A small number of other indigenous East Fijian and West Fijian regional languages (including Rotuman, a language spoken by the Rotuman people of Rotuma) are spoken on the islands, standard Fijian belonging to the East Fijian group."
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Fijian phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Fijian_phrasebook",
+  "rev": 5333130,
+  "pronunciation": [
+   "a as in father",
+   "e as in bait, but without the 'y' glide at the end",
+   "i as in beat, but without the 'y' glide at the end",
+   "o as in boat, but without the 'w' glide at the end",
+   "u as in boot, but without the 'w' glide at the end",
+   "The consonants that are rather different from in English are:",
+   "b as 'mb' in member",
+   "d as 'nd' in Monday",
+   "q as 'ng' plus 'g' in finger",
+   "g as 'ng' in singer",
+   "c as 'th' in father"
+  ],
+  "register": [],
+  "phrases": [
+   {
+    "en": "TOILET",
+    "t": "valelailai",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "MEN",
+    "t": "turaga",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "WOMEN",
+    "t": "marama",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "FORBIDDEN",
+    "t": "tabu",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "Ni Sa Bula",
+    "pron": "Nnee-Sah-Buhlah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "Bula. literally means \"life\"",
+    "pron": "Buhlah",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "Formal: Sa Vaka eVei tiko? Informal",
+    "pron": "Sah Vaka eVeih?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Fine, thank you.",
+    "t": "Bula Bula Vinaka Tiko, Vinaka",
+    "pron": "Buhlah Buhlah Vee-nah-kah teekoh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "O Cei na yacamu?",
+    "pron": "Oh-they nah ya-tha muuh?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "My name is ______.",
+    "t": "Na yacaqu ko ______.",
+    "pron": "Na ya-tha-ngu koh _____ .",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Nice to meet you.",
+    "t": "La bula la ni bula. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please.",
+    "t": "Kerekere.",
+    "pron": "Kerreh-kerreh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you.",
+    "t": "Vinaka.",
+    "pron": "Vee-Nah-Kah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you very much.",
+    "t": "Vinaka vaka levu!",
+    "pron": "Vee-Nah-Kah Vahkah Le Vuuh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "You're welcome.",
+    "t": "Sa donu",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes.",
+    "t": "Io.",
+    "pron": "Ee-yo",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No.",
+    "t": "Sega.",
+    "pron": "Sengah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Kemuni.",
+    "pron": "Khe-muh-ni",
+    "note": "getting attention",
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Tulou.",
+    "pron": "too-low",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I'm sorry.",
+    "t": "Vosoti au.",
+    "pron": "Vo-so-tee ow",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "ni sa Moce (Formal: Nnee Sah Mow They), Moce (informal: Mow They)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I can't speak Fijian [well].",
+    "t": "Au sega ni vosa vaka Viti [].",
+    "pron": "Ah uuh sen ngah nee vosah vaka Viti' [Formal]",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak English?",
+    "t": "E rawa beka mo vosa vakavalagi?Ko ni kila na vosa Vaka Valagi? (con knee keyla na vossa vakah Viti?)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Is there someone here who speaks English?",
+    "t": "E tiko beka eke edua, e rawa ni vosa vakavalagi?",
+    "pron": "Ee teako bekah ekeh eduah e rahwa knee vosah vakah Viti?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Help!",
+    "t": "Kere veivuke!",
+    "pron": "keh-reh vehi vukhe!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Look out!",
+    "t": "Raica!",
+    "pron": "Rai-tha!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning. Formal",
+    "t": "Ni Sa Yadra!",
+    "pron": "Nee Sa Yandra",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good evening.",
+    "t": "Yakavi vinaka. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night.",
+    "t": "Ni sa moce. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night",
+    "t": "Moce.",
+    "pron": "mo-they",
+    "note": "to sleep",
+    "section": "Basics"
+   },
+   {
+    "en": "I don't know.",
+    "t": "Au sega ni kila.",
+    "pron": "Aah Uuu Senga Nnee kee-lah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand",
+    "t": "Au Sega ni taura rawa",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where is the bathroom?",
+    "t": "Ivei na valelailai?",
+    "pron": "Eeh Vhei nah vahle lahilahi?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No Worries",
+    "t": "Sega na Lega (\"Senga-na-lenga\")",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "How Much?",
+    "t": "E Vica (Eeh-vee-tha?) Formal: E vica na kena i sau",
+    "pron": "Eeh Veetha nah kenah i sah uu?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "See you again",
+    "t": "Sota Tale (Soh-tah-tah-lay)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "0",
+    "t": "Saiva",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1",
+    "t": "Dua",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2",
+    "t": "Rua",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "3",
+    "t": "Tolu",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "4",
+    "t": "Va",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "5",
+    "t": "Lima",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "6",
+    "t": "Ono",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "7",
+    "t": "Vitu",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "8",
+    "t": "Walu",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "9",
+    "t": "Ciwa",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10",
+    "t": "Tini",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "11",
+    "t": "Tini ka dua",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "12",
+    "t": "Tini ka rua",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "13",
+    "t": "Tini ka tolu",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "14",
+    "t": "Tini ka va",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "15",
+    "t": "Tini ka lima",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "16",
+    "t": "Tini ka ono",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "17",
+    "t": "Tini ka vitu",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "18",
+    "t": "Tini ka walu",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "19",
+    "t": "Tini ka ciwa",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "20",
+    "t": "Rua saga vulu",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "21",
+    "t": "Rua saga vulu ka dua",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "30",
+    "t": "Tolu saga vulu",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "40",
+    "t": "Va saga vulu",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "50",
+    "t": "Lima saga vulu",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "60",
+    "t": "Ono saga vulu",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "70",
+    "t": "Vitu saga vulu",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "80",
+    "t": "Walu saga vulu",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "90",
+    "t": "Ciwa saga vulu",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100",
+    "t": "E dua na drau",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "500",
+    "t": "E lima na drau",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1000",
+    "t": "Udolu / Dua na Udolu",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "5000",
+    "t": "Lima na Udolu",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1000000",
+    "t": "milioni",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "Haif",
+    "t": "veimama",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "Now",
+    "t": "sa",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "After",
+    "t": "muri",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "Before",
+    "t": "I liu",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "Morning",
+    "t": "mata'a",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "Afternoon",
+    "t": "ya'avi",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "Night",
+    "t": "bogi",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "1 o'clock",
+    "t": "dua na kaloko",
+    "pron": null,
+    "note": null,
+    "section": "Clock time:"
+   },
+   {
+    "en": "2 o'clock",
+    "t": "rua na kaloko",
+    "pron": null,
+    "note": null,
+    "section": "Clock time:"
+   },
+   {
+    "en": "11 o'clock",
+    "t": "Tini ka dua na kaloko",
+    "pron": null,
+    "note": null,
+    "section": "Clock time:"
+   },
+   {
+    "en": "Minute",
+    "t": "miniti",
+    "pron": null,
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "Hour",
+    "t": "aua",
+    "pron": null,
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "Day",
+    "t": "siga",
+    "pron": null,
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "Week",
+    "t": "macawa",
+    "pron": null,
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "Month",
+    "t": "vula",
+    "pron": null,
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "Year",
+    "t": "yaba'i",
+    "pron": null,
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "yesterday",
+    "t": "nanoa",
+    "pron": null,
+    "note": null,
+    "section": "Days:"
+   },
+   {
+    "en": "today",
+    "t": "nikua",
+    "pron": null,
+    "note": null,
+    "section": "Days:"
+   },
+   {
+    "en": "tomorrow",
+    "t": "nimataka",
+    "pron": null,
+    "note": null,
+    "section": "Days:"
+   },
+   {
+    "en": "Monday",
+    "t": "Moniti [Moh-nee-tee]",
+    "pron": null,
+    "note": null,
+    "section": "Days:"
+   },
+   {
+    "en": "Tuesday",
+    "t": "Tusiti [Too-See-tee]",
+    "pron": null,
+    "note": null,
+    "section": "Days:"
+   },
+   {
+    "en": "Wednesday",
+    "t": "Vukelulu [Vooh-keh-loo-loo]",
+    "pron": null,
+    "note": null,
+    "section": "Days:"
+   },
+   {
+    "en": "Thursday",
+    "t": "Lotulevu [Lo-too-leh-voo]",
+    "pron": null,
+    "note": null,
+    "section": "Days:"
+   },
+   {
+    "en": "Friday",
+    "t": "Vakaraubuka [Vaa-kaa-rah-who-boo-kah]",
+    "pron": null,
+    "note": null,
+    "section": "Days:"
+   },
+   {
+    "en": "Saturday",
+    "t": "Vakarauwai [Va-kah-rah-who-waah-ee]",
+    "pron": null,
+    "note": null,
+    "section": "Days:"
+   },
+   {
+    "en": "Sunday",
+    "t": "Sigatabu [Seenga-ta-boo]",
+    "pron": null,
+    "note": null,
+    "section": "Days:"
+   },
+   {
+    "en": "January",
+    "t": "Vakajanueri",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "February",
+    "t": "Vakafepereuri",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "March",
+    "t": "Vakamaji",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "April",
+    "t": "Vakaepereli",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "May",
+    "t": "Vakame",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "June",
+    "t": "Vakajune",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "July",
+    "t": "Vakajulai",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "August",
+    "t": "Vakaokosita",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "September",
+    "t": "Vakasepiteba",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "October",
+    "t": "Vakaokotova",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "November",
+    "t": "Vakanoveba",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "December",
+    "t": "Vakatiseba",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "Autumn",
+    "t": "vulaimatumatua",
+    "pron": null,
+    "note": null,
+    "section": "Seasons"
+   },
+   {
+    "en": "White",
+    "t": "vulavula",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Black",
+    "t": "loaloa",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Gray",
+    "t": "dravu",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Red",
+    "t": "damudamu",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Blue",
+    "t": "karakarawa",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Yellow",
+    "t": "dromodromo",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Green",
+    "t": "drokadroka",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Pink",
+    "t": "senikavika",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Orange",
+    "t": "seninawanawa",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Brown",
+    "t": "kuvui",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Violet",
+    "t": "lokaloka",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Bus",
+    "t": "basi",
+    "pron": null,
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "Car",
+    "t": "motoka",
+    "pron": null,
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "Train",
+    "t": "sitima ni vanua",
+    "pron": null,
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "Airplane",
+    "t": "waqavuka",
+    "pron": null,
+    "note": null,
+    "section": "Transportation"
+   },
+   {
+    "en": "I will catch a bus",
+    "t": "au na vodo basi",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Left",
+    "t": "mawi",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Rigth",
+    "t": "matau",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "North",
+    "t": "vualiku",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "south",
+    "t": "ceva",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Money",
+    "t": "ilavo",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "I don't have any money",
+    "t": "e sega na noqu ilavo",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "How much does it cost?",
+    "t": "E Vica na kena isau?",
+    "pron": null,
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "I'd like a coffee, please",
+    "t": "au kerea dua na mequ bilo kofi",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Breakfast",
+    "t": "ikatalau",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Bread",
+    "t": "madrai",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Chicken",
+    "t": "toa",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Beef",
+    "t": "bulumakau",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Butter",
+    "t": "bata",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Cheese",
+    "t": "jisi",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Milk",
+    "t": "sucu",
+    "pron": null,
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Two beers, please",
+    "t": "rua na bia, kerekere",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Fiji",
+    "t": "Viti ()",
+    "pron": null,
+    "note": null,
+    "section": "Places"
+   },
+   {
+    "en": "Australia",
+    "t": "Ositerelia ()",
+    "pron": null,
+    "note": null,
+    "section": "Places"
+   },
+   {
+    "en": "New Zealand",
+    "t": "Niusiladi ()",
+    "pron": null,
+    "note": null,
+    "section": "Places"
+   },
+   {
+    "en": "Papua New Guinea",
+    "t": "Papua Niu Kini ()",
+    "pron": null,
+    "note": null,
+    "section": "Places"
+   },
+   {
+    "en": "Sydney",
+    "t": "Serene ()",
+    "pron": null,
+    "note": null,
+    "section": "Places"
+   },
+   {
+    "en": "Melbourne",
+    "t": "Merevani ()",
+    "pron": null,
+    "note": null,
+    "section": "Places"
+   },
+   {
+    "en": "Brisbane",
+    "t": "Perisipani ()",
+    "pron": null,
+    "note": null,
+    "section": "Places"
+   },
+   {
+    "en": "Perth",
+    "t": "Pefa ()",
+    "pron": null,
+    "note": null,
+    "section": "Places"
+   },
+   {
+    "en": "Auckland",
+    "t": "Okaladi ()",
+    "pron": null,
+    "note": null,
+    "section": "Places"
+   },
+   {
+    "en": "Adelaide",
+    "t": "Adelaidi ()",
+    "pron": null,
+    "note": null,
+    "section": "Places"
+   },
+   {
+    "en": "Newcastle",
+    "t": "Niukaseli ()",
+    "pron": null,
+    "note": null,
+    "section": "Places"
+   },
+   {
+    "en": "Canberra",
+    "t": "Kanapera ()",
+    "pron": null,
+    "note": null,
+    "section": "Places"
+   },
+   {
+    "en": "Christchurch",
+    "t": "Keresichechi ()",
+    "pron": null,
+    "note": null,
+    "section": "Places"
+   },
+   {
+    "en": "Wellington",
+    "t": "Weligitoni ()",
+    "pron": null,
+    "note": null,
+    "section": "Places"
+   },
+   {
+    "en": "Port Moresby",
+    "t": "Poti Moresipi ()",
+    "pron": null,
+    "note": null,
+    "section": "Places"
+   },
+   {
+    "en": "I'm going shopping",
+    "t": "au lai volivoli",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Stop",
+    "t": "kele",
+    "pron": null,
+    "note": null,
+    "section": "Driving"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

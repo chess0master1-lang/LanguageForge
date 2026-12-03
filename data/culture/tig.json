@@ -1,0 +1,34 @@
+{
+ "id": "tig",
+ "name": "Tigre",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "tig",
+ "countries": [
+  {
+   "name": "Eritrea",
+   "iso2": "ER",
+   "share": 18,
+   "cldrStatus": null,
+   "url": "https://en.wikivoyage.org/wiki/Eritrea",
+   "rev": 5400929,
+   "respect": [
+    "Eritreans are polite, hospitable and soft-spoken but, due to the language barrier, may keep their distance from foreigners. If approached by an English speaker, try to maintain an innocent topic of conversation and use universal common sense. Avoid displaying disdain, arrogance or harsh criticism towards the country, culture, religion or politics of the country, although most will be tolerant of your \"mistakes\" as you are a passing foreigner. You are in a police state, don't forget it!",
+    "It is rude to take pictures of people or their property without asking for permission. When taking pictures of public buildings beware of government buildings, especially police and military buildings. Taking pictures of these is not always illegal, but, done without permission or supervision, it can be viewed as highly suspect and can result in an uncomfortable arrest and interrogation. Ask the closest official (receptionist or police) for permission.",
+    "Public displays of affection are considered immodest.",
+    "Like in many East African and Middle Eastern countries, use of the left hand to greet, eat or hand something to someone is considered very dirty. When handing something over, using both hands is accepted and even seen as respectful, but not using the left hand alone.",
+    "Dress code is generally Western: women are not required to cover up or wear veils. That said, revealing clothing — low necklines, short skirts or shorts — will attract unwanted attention and be poorly received. Women who appear local rather than foreign may be held to stricter standards in this regard. Smoking is also frowned upon for women, particularly those who look Eritrean.",
+    "It's worth noting that conservative dress norms don't reflect women's status more broadly. Eritrea has a notably high degree of gender equality in public life: women drive all classes of vehicle including military ones, serve in the armed forces at every rank, and hold positions in government on the same basis as men — a legacy of women's prominent role in the country's liberation struggle. Eritrean society is changing quickly, and attitudes don't always keep pace with one another."
+   ],
+   "talk": [
+    "The main languages of the country are Tigrinya, Arabic, and English.",
+    "Tigrinya is the lingua franca of Eritrea, and shares a lot in common with Amharic, the official language and lingua franca of neighbouring Ethiopia. If you know some Amharic, picking up Tigrinya should be easy. Although you can get far with English, learning a few phrases in Tigrinya would go a long way and would most certainly endear you to the locals.",
+    "The use of Italian has diminished drastically since the end of Italian colonialism. Very few people (mostly the elderly, remaining members of the Italian community, and urban businesspeople) now speak the language."
+   ]
+  }
+ ],
+ "phrasebook": null,
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

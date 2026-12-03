@@ -39,7 +39,9 @@ test('gate: attested sections pass, fabricated words and unplanned levels fail, 
   const id = 'sw', c = COURSES[id], b = buildBrief(id, { bands: ['A1', 'A2', 'B1', 'B2', 'C1'] });
   if (!b.sections.length) b.sections = [{ level: 'B2', units: 1, rolePlay: false, text: true }, { level: 'C1', units: 1, rolePlay: false, text: false }];   // the course may already be deep enough; the gate still needs a plan
   const secs = b.sections.flatMap(s => Array.from({ length: s.units }, (_, i) => section(s.level, b, i)));
-  for (const p of b.sections) { const first = secs.find(s => s.level === p.level); if (p.text) first.text = { title: 'T', paras: b.sentences[p.level].slice(20, 23).map(([t, e]) => [t, e]), qs: [{ q: 'q', a: ['a'] }] }; }
+  for (const p of b.sections) { const first = secs.find(s => s.level === p.level); if (p.text) first.text = { title: 'T', paras: b.sentences[p.level].slice(20, 23).map(([t, e]) => [t, e]), qs: [{ q: 'q', a: ['a'] }] };
+    if (p.writing) first.writing = { prompt: 'Write a short message about your week and your plans.', sub: 'Past and future', use: [first.words[0][0]], model: [`${first.words[0][0]} ${b.sentences[p.level].slice(30, 42).map(x => x[0]).join(' ')}`, 'note'] };
+    if (p.register) first.title = 'Formal and informal address'; }
   const r = validate(id, JSON.parse(JSON.stringify(secs)), c, b);
   assert.ok(r.ok, `attested block should pass: ${r.errors.join(' | ')}`);
   assert.ok(r.attested >= 0.95);
@@ -52,6 +54,11 @@ test('gate: attested sections pass, fabricated words and unplanned levels fail, 
   dup[0].words.push([c.vocab.find(v => !v.sentence).t, 'already taught', 'n']);
   const r3 = validate(id, dup, c, b);
   assert.ok(r3.dropped.length >= 1, 'taught word dropped');
+  // plan cells the block must fill: a writing task with a model answer, a unit named as teaching register
+  const noCells = JSON.parse(JSON.stringify(secs)); noCells.forEach(x => { delete x.writing; x.title = 'Plain unit'; });
+  b.sections[0].writing = true; b.sections[0].register = true;
+  const r4 = validate(id, noCells, c, b);
+  assert.ok(r4.errors.some(e => /needs a writing task/.test(e)) && r4.errors.some(e => /needs a unit teaching register/.test(e)), r4.errors.join(' | '));
   const wrongLevel = JSON.parse(JSON.stringify(secs)); wrongLevel[0].level = 'A1';
   assert.ok(!validate(id, wrongLevel, c, b).ok);
 });

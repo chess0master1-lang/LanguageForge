@@ -1,0 +1,757 @@
+{
+ "id": "sm",
+ "name": "Samoan",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "sm",
+ "countries": [
+  {
+   "name": "Samoa",
+   "iso2": "WS",
+   "share": 100,
+   "cldrStatus": "official",
+   "url": "https://en.wikivoyage.org/wiki/Samoa",
+   "rev": 5416047,
+   "respect": [
+    "Samoa is very religious, with most of the population following the Anglican denomination. This means that Sunday is generally respected as a holy day and most shops and businesses are closed. You should not walk through villages on Sundays.",
+    "Many villages have a prayer curfew in place at sundown. This normally lasts around half an hour. You should be careful to avoid walking through villages at this time to avoid causing offence.",
+    "Samoan culture is governed by strict protocols and etiquette. Although allowances are made for foreigners, it is wise to avoid revealing clothing and to comply with village rules which are enforced by the village matai (chiefs), although Apia is quite relaxed in these traditions.",
+    "Women going topless is taboo, and they should only wear swimwear at the beach. Shorts should be knee length. Shirts should be worn when not at the beach. A lavalava (sarong) is nearly always acceptable attire.",
+    "Other simple things, such as removing shoes before entering a house (or, for that matter, budget accommodation), should be observed.",
+    "The main island of Upolu is known as the \"modern\" island, where most northern coast villages are quite relaxed with the old strict traditions, whilst Savai'i is the more traditional island, but has become more relaxed. But nude bathing is definitely taboo."
+   ],
+   "talk": [
+    "The official languages are Samoan and English.",
+    "Samoan is the native language of most of the population. English is widely understood and spoken in the capital Apia as well as many tourist resorts. However, it is less commonly understood in the villages, so learning a few words of Samoan will help you get by and allow you to build a rapport with the locals."
+   ]
+  },
+  {
+   "name": "American Samoa",
+   "iso2": "AS",
+   "share": 99,
+   "cldrStatus": "official",
+   "url": "https://en.wikivoyage.org/wiki/American_Samoa",
+   "rev": 5378163,
+   "respect": [
+    "Except for perhaps a few thousand individuals nearly all inhabitants of American Samoa are indigenous Samoans of Polynesian ancestry. More than any other U.S. or Polynesian peoples, Samoans are oriented toward traditional customs and lifestyles. They closely follow the social customs and hierarchies developed prior to the arrival of the first Europeans in the region. This Samoan way, or fa'asamoa is still deeply ingrained in American Samoa culture.",
+    "The most apparent character is the Samoan matai system of organization and philosophy. In general, each village is made up of a group of aiga, or extended families, which include as many relatives as can be claimed. Each aiga is headed by a chief, or matai, who represents the family on all matters including the village council, or fono. Matais hold title to all assets of the aigas, or families; they represent and are responsible for law enforcement and punishment of infractions occurring in their villages.",
+    "The fono consists of the matais of all the aiga associated with the village. The highest chief of the matais of all the village aigas is the highest chief, or the ali’i, and heads the fono. Also, each village has a pulenu’u (somewhat like a police chief or mayor), and one or more talking chiefs, tulafale.",
+    "Over the centuries, distinct cultural traits emerged that we now call fa'asamoa (fah-ah-SAH-mo-ah). Whether you are a guest or simply passing through a village, please observe these customs as a sign of respect.",
+    "Follow the Samoan Way:",
+    "Always ask villagers for permission before taking photographs, using the beach, or engaging in other activities, however unobtrusive your actions may seem. Permission will almost certainly be granted.",
+    "In a traditional home, called a fale (fah-LAY), sit down on the floor before talking, eating, or drinking. Cross your legs or pull a mat over them; it is impolite to stretch out your legs uncovered.",
+    "Sunday is the day for church, for rest, and especially for quiet around the villages. Activities that are acceptable on other days, such as swimming, may not be permitted on Sunday.",
+    "Each evening around dusk, villagers observe a time for prayers called Sa. If you are entering a village during Sa, stop and wait quietly until Sa ends. You may even be invited to join in a family prayer. It is not necessary to stop for Sa on the main roads.",
+    "It is considered an honor to be asked to share kava (a local drink made from the root of the pepper plant). To show respect, spill a few drops on the ground or mat in front of you, then raise your cup and say \"manuia\" (mahn-ooh-WE-ah) before drinking.",
+    "Do not eat or drink while walking through a village.",
+    "It is very disrespectful to walk in a village when a sacred ritual is in progress."
+   ],
+   "talk": [
+    "The native language is Samoan, a Polynesian language related to Hawaiian and other Pacific island languages. The Samoan language is still in use in daily exchange. English is widely spoken, and most people can at least understand it. Most people are bilingual to some degree.",
+    "Some common words/phrases:",
+    "Hello - Talofa (tah-low-fah)",
+    "Please - Fa'amolemole (fah-ah-moh-lay-moh-lay)",
+    "Thank you - Fa'afetai (fah-ah-feh-tie)"
+   ]
+  },
+  {
+   "name": "Tokelau",
+   "iso2": "TK",
+   "share": 20,
+   "cldrStatus": null,
+   "url": "https://en.wikivoyage.org/wiki/Tokelau",
+   "rev": 5445039,
+   "respect": [],
+   "talk": [
+    "Tokelauan, a Polynesian language closely related to Samoan and Tuvaluan, is the native language, and most people can speak and understand English.",
+    "The name Tokelau is a Polynesian word meaning \"north wind\""
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Samoan phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Samoan_phrasebook",
+  "rev": 4317431,
+  "pronunciation": [
+   "A: ah",
+   "E: eh",
+   "I: aye",
+   "O: oh",
+   "U: oo",
+   "All vowels are pronounced individually. Thus \"ai\" is not pronounced \"eye\" but \"ah-aye\". The use of the apostrophe in spelling of words, e.g. in Samoa's second island of Savai'i, emphasises this point.",
+   "14 consonant sounds written with a phonetic alphabet.",
+   "Note in particular that \"g\" is pronounced \"ng\" as in Singapore or ping-pong (not like in finger). Thus the capital of American Samoa, Pago Pago, is pronounced \"Pahngo Pahngo.\""
+  ],
+  "register": [],
+  "phrases": [
+   {
+    "en": "Hello.",
+    "t": "Talofa. (\"Greetings\" is a closer translation.)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "Malo.",
+    "pron": null,
+    "note": "Informal",
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "'O a mai oe?",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Fine, thank you.",
+    "t": "Manuia, fa'afetai.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "O ai lou suafa? O ai lou igoa?",
+    "pron": "Formal: / Informal:",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "My name is ______.",
+    "t": "O lo'u igoa o ______.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Nice to meet you.",
+    "t": ". ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please.",
+    "t": "Fa'amolemole. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you.",
+    "t": "Fa'afetai. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "You're welcome.",
+    "t": "Fa'afetai fo'i.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes.",
+    "t": "Ioe",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No.",
+    "t": "Leai.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Fa'amolemole.",
+    "pron": null,
+    "note": "getting attention",
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Tulou.",
+    "pron": null,
+    "note": "begging pardon",
+    "section": "Basics"
+   },
+   {
+    "en": "I'm sorry.",
+    "t": ".",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "Tofa soifua.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "Fa.",
+    "pron": null,
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "See you later",
+    "t": "Toe feloa'i. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I can't speak Samoan [well].",
+    "t": "[ ].",
+    "pron": "[ ]",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak English?",
+    "t": "?",
+    "pron": "?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Is there someone here who speaks English?",
+    "t": "?",
+    "pron": "?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Help!",
+    "t": "Fesoasoani!",
+    "pron": "!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Look out!",
+    "t": "!",
+    "pron": "!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning.",
+    "t": "Manuia le aso. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good evening.",
+    "t": "Manuia le afiafi. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night.",
+    "t": "Manuia le po. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night",
+    "t": ". ()",
+    "pron": null,
+    "note": "to sleep",
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand.",
+    "t": "Ou te le malamalama.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where is the toilet?",
+    "t": "?",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "1",
+    "t": "tasi",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2",
+    "t": "lua",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "3",
+    "t": "tolu",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "4",
+    "t": "fa",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "5",
+    "t": "lima",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "6",
+    "t": "ono",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "7",
+    "t": "fitu",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "8",
+    "t": "valu",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "9",
+    "t": "iva",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10",
+    "t": "sefulu",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "11",
+    "t": "sefulu-tasi",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "12",
+    "t": "sefulu-lua",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "13",
+    "t": "sefulu-tolu",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "14",
+    "t": "sefulu-fa",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "15",
+    "t": "sefulu-lima",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "16",
+    "t": "sefulu-ono",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "17",
+    "t": "sefulu-fitu",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "18",
+    "t": "sefulu-valu",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "19",
+    "t": "sefulu-iva",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "20",
+    "t": "lua-sefulu",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "21",
+    "t": "lua-sefulu-tasi",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "22",
+    "t": "lua-sefulu-lua",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "23",
+    "t": "lua-sefulu-tolu, (etc.)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "30",
+    "t": "tolu-sefulu",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "40",
+    "t": "fa-sefulu",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "50",
+    "t": "lima-sefulu, (etc.)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100",
+    "t": "selau, tasi-selau",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "200",
+    "t": "lua-selau",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "300",
+    "t": "tolu-selau, (etc.)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1000",
+    "t": "afe, tasi-afe",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2000",
+    "t": "lua-afe",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2300",
+    "t": "lua-afe-tolu-selau",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2310",
+    "t": "lua-afe-tolu-selau-sefulu",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2315",
+    "t": "lua-afe-tolu-selau-sefulu-lima",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "million",
+    "t": "miliona, tasi-miliona.",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "Sunday",
+    "t": "Aso Sa",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Monday",
+    "t": "Aso Gafua",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Tuesday",
+    "t": "Aso Lua",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Wednesday",
+    "t": "Aso Lulu",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Thursday",
+    "t": "Aso Tofi",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Friday",
+    "t": "Aso Faraile",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Saturday",
+    "t": "Aso To'ana'i",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "January",
+    "t": "Ianuari",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "February",
+    "t": "Fepuari",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "March",
+    "t": "Mati",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "April",
+    "t": "Aperila",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "May",
+    "t": "Me",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "June",
+    "t": "Iuni",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "July",
+    "t": "Iulai",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "August",
+    "t": "Auguso",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "September",
+    "t": "Setema",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "October",
+    "t": "Oketopa",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "November",
+    "t": "Novema",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "December",
+    "t": "Tesema",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "color",
+    "t": "lanu",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "black",
+    "t": "uliuli",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "blue",
+    "t": "lanumoana",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "brown",
+    "t": "enaena",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "green",
+    "t": "lanumeamata",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "orange",
+    "t": "lanumoli",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "pink",
+    "t": "piniki",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "purple",
+    "t": "viole, mumu pa'auli",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "red",
+    "t": "mumu, lanu ula",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "white",
+    "t": "pa'epa'e, sina",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "yellow",
+    "t": "samasama",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Stop here please",
+    "t": "Taofi i, fa'amolemole.",
+    "pron": null,
+    "note": null,
+    "section": "Transportation"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

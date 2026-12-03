@@ -1,0 +1,8313 @@
+{
+ "id": "ig",
+ "name": "Igbo",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "ig",
+ "countries": [
+  {
+   "name": "Nigeria",
+   "iso2": "NG",
+   "share": 13,
+   "cldrStatus": null,
+   "url": "https://en.wikivoyage.org/wiki/Nigeria",
+   "rev": 5391926,
+   "respect": [
+    "Ramadan is the 9th and holiest month in the Islamic calendar and lasts 29–30 days. Muslims fast every day for its duration and most restaurants will be closed until the fast breaks at dusk. Nothing (including water and cigarettes) is supposed to pass through the lips from dawn to sunset. Non-Muslims are exempt from this, but should still refrain from eating or drinking in public as this is considered very impolite. Working hours are decreased as well in the corporate world. Exact dates of Ramadan depend on local astronomical observations and may vary somewhat from country to country. Ramadan concludes with the festival of Eid al-Fitr, which may last several days, usually three in most countries.",
+    "18 February – 19 March 2026 (1447 AH)",
+    "8 February – 8 March 2027 (1448 AH)",
+    "28 January – 25 February 2028 (1449 AH)",
+    "16 January – 12 February 2029 (1450 AH)",
+    "If you're planning to travel to Nigeria during Ramadan, consider reading Travelling during Ramadan.",
+    "Respect for elders is a part of Nigerian culture. If someone in a position of authority (policeman, teacher, someone older than you, and the like) tells you to do something, respect them and do it. There's absolutely nothing wrong with disagreeing with someone older than you so long as you do it respectfully and tactfully.",
+    "Some of the country's languages have different ways for someone to address someone older than themselves. Handing things over to people, especially adults and people older than you, with your left hand is considered an insult.",
+    "You don't cross or jump over someone's legs if they are sitting with the legs extended out. It's considered bad luck.",
+    "Avoid shaking hands with elders and older people in non-Igbo villages. It's disrespectful to do that. Bowing down a little and kneeling or genuflecting for women or prostrating by men (especially among the Yoruba) is the normal thing to do. You may not need to do it either, but just show some form of respect when greeting older people. You can get away with not doing that in big cities or urban areas; they are less traditional there.",
+    "When entering a house in the predominantly Muslim north, you have to let them know in advance that you are visiting so that the women can prepare (cover themselves up). Some Islamic customs require women to cover their hair and bodies to other men and this is practised in the North. Knock on the door and wait to be answered before going in. They will ask you to wait while the women are informed. Wait patiently."
+   ],
+   "talk": [
+    "Like British and Australian English, Nigerian English is non-rhotic, meaning that the 'r' sound is only pronounced if it comes before a vowel. Therefore, words like \"start\" are pronounced as \"staht\", and words like \"paper\" as \"pay-pah\".",
+    "Vowels in the middle of words are not usually pronounced (e.g. \"medicine\" is pronounced as \"med-sin\").",
+    "More than 500 languages are spoken in the country, making Nigeria one of the most linguistically diverse countries in the world. As impressive as that may sound, many of the country's languages are endangered, and many Nigerians are semi-literate or illiterate in their native languages.",
+    "The official and most widely spoken language is English and it serves as the 'lingua franca' of the country. Yet, it's not widely spoken in rural areas, and many Nigerians struggle with it; in 2015, it was reported that over 60% of Nigerian school students received a failing grade in English in Nigeria's most important school leaving examination.",
+    "Nigerian Pidgin, a pidgin derived from English, is mostly used in informal conversations.",
+    "Hausa is the second most spoken language in Nigeria, given that the Hausa make up 30-40% of the population of the country.",
+    "Yoruba is spoken by nearly 42 million Nigerians and you are likely to find a Yoruba speaker in Southwestern Nigeria."
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Igbo phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Igbo_phrasebook",
+  "rev": 5445157,
+  "pronunciation": [
+   "Igbo is a tonal language with a high, mid, and low range, in addition there are rising and falling tones. Accents are used to indicate the high and low tones; an acute accent such as 'ó' is used for high tones, and a grave accent such as 'è' is used for a low tone. There are further accents that indicate nasal or backed vowels. The lower dotted accent such as 'ọ' combined with a grave accent ('ọ̀') is used to indicate a low backed vowel, and an upper dotted accent such as 'ė' or a lower dotted accent with an acute accent ('ọ́') is used for a high backed vowel. The trema (¨) such as 'ö' or a simple dot underneath is used for a mid backed vowel. Other diacritics include the caron (ˇ) for rising tones, the circumflex (ˆ) for falling tones, and the macron (¯) for down-steps or long vowels.",
+   "Vowels in Igbo are very similar to those in English when there is little tone stress on them. Most of the times vowels in Igbo are written with accents indicating this tone.",
+   "Consonants do not have a tone in Igbo apart from 'n' and 'm', which are the only letters that can be written with accent marks."
+  ],
+  "register": [
+   "Igbo dialects are roughly split into a Northern Igbo (NI) and Southern Igbo (SI) class which is defined by the area in southeastern Nigeria where Igbo is spoken. Further classification can split the Northern Igbo dialect into an Inland Western Igbo dialect (areas around Onitsha and Awka), a Northeastern Igbo dialect (around Abakaliki) and a Western Igbo or Niger Igbo dialect (Asaba to Agbor); the Southern Igbo dialect can be split between a South Central or Inland East Igbo dialect (around Owerri and Aba), an Eastern or Cross River Igbo dialect (around Arochukwu and Afikpo), and a Riverine or Niger Delta Igbo dialect (around Bonny Island and Port Harcourt). In reality there are dozens of Igbo dialects all with their own subtleties and the farther one dialect group is from the other, the less they'll probably be able to understand each other. In response to the possible difficulty of Igbo speakers understanding the opposite extremes of the dialects to theirs, a Standard Igbo dialect (Ìgbò ìzùgbé) has since evolved from the early 20th century and is the standard used for official uses and education. In practice, Standard Igbo has no population base in the Igbo speaking world and is largely ignored except for in formal education.",
+   "Formal",
+   "kèdú (kay-DOO): the most common formal greeting equivalent to 'hello'",
+   "ǹdêwó (in-DAY-WOAH): A formal greeting that can be used to greet anyone",
+   "má-ḿmá (MAHM-MA): this is the most common polite term when addressing an elder or important person in society, this is used alongside the persons name and an honorific",
+   "Informal",
+   "ọ̀gị́nị́ kwánụ́/gị́nị́ mẹ̀rẹ̀ (aw-GEE-NEE KU-WA-NOO/GEE-NEE meh-reh): very direct and informal, literally 'what's happening'.",
+   "In Igbo society there are different ways of addressing people depending on their status in society. In order to show good manners and politeness, Igbo speakers are expected to use honorifics to address those who are significantly older than them (usually those old enough to be an uncle or grandparent, and fittingly, 'uncle' is sometimes used as an honorific). Here are some of the basic honorifics used in Igbo society.",
+   "māzị́- (Maa-zị): The most basic honorific for males, about equivalent to Mister. Mazi Ibekwe: Mister Ibekwe",
+   "daa- (DAH): The most basic honorific for females, about equivalent to Misses, Miss, and most similar to madam or ma'am. Daa Mgbechi: Madam Mgbechi",
+   "dedè- (DEH-deh): Another honorific for males, usually used in an informal setting, may be seen as the male equivalent of 'da', it has no equivalent in English, but is similar to saying 'big brother'. It is usually shortened to 'dee'."
+  ],
+  "phrases": [
+   {
+    "en": "OPEN",
+    "t": "Mèpéé (may-pAY)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "OPENED",
+    "t": "mepeela (may-PAY-LAH)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "CLOSED",
+    "t": "Mèchiélé (MAY-chi-EH-LE)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "ENTRANCE",
+    "t": "Ọ̀bụ̀bà (aw-boo-ba)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "EXIT",
+    "t": "Ḿfụ́fụ́ / Úzọ Èzí / Ọ̀pụ̀pụ̀ (MM-FUH-FUH / OO-zor AY-ZEE / aw-puh-puh)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "PUSH",
+    "t": "Núó (noo-OH)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "PULL",
+    "t": "Dọọ (dOR)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "TOILET",
+    "t": "Ḿpósi (M-POH-SEE)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "MEN",
+    "t": "Ụ́mụ̀nwōké (OO-mooh-WOAH-KAY)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "WOMEN",
+    "t": "Umunwañyi (OO-MOO-wa-yi)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "FORBIDDEN",
+    "t": "Ihe Nsọ (I-HYEAH IN-saw)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "STRONG MAN",
+    "t": "Dikē (DI-IKE)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "MIGHTY MAN",
+    "t": "òdogwu (o-DOH-GWU)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "Kèdú.: Keekwanu (Kay -kwa-nu)",
+    "pron": "keh-DO",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "Nice to meet you.",
+    "t": "Ndêwó.",
+    "pron": "n-DAY-WOH",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning.",
+    "t": "Ututu Ọma. / Ị̀ saala chi",
+    "pron": "oo-TUH-tuh AW-MAH / ee-SAH-LAH-chi",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good evening.",
+    "t": "Mgbede Ọma.: ndeewo",
+    "pron": "MM-GBAEDAY AW-MAH / n-DAY-wo",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night",
+    "t": "Kà chí foo: Abalï öma",
+    "pron": "ka CHI FO-OW / AH-bah-lee-AW-MAH",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night",
+    "t": "Kà ọ bọọ",
+    "pron": "kah-AW-baw-AW",
+    "note": "A response to good night",
+    "section": "Basics"
+   },
+   {
+    "en": "Ok",
+    "t": "Ọ dị mma",
+    "pron": "AW-deem-MAH",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Bye / see you later",
+    "t": "Ka ọ dị (Kah-AW dEE)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "And",
+    "t": "na",
+    "pron": "nah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Or",
+    "t": "Maọbụ",
+    "pron": "maw-buh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "This",
+    "t": "Nke a",
+    "pron": "mm-KAY-ah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I",
+    "t": "Mụ",
+    "pron": "muu",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Wait",
+    "t": "Chère",
+    "pron": "Chay-rAY",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Wait for me",
+    "t": "Chère m",
+    "pron": "Chay-RAY m",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Wait for him/her",
+    "t": "Chère ya",
+    "pron": "Chay-RAY YAH",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Wait for us",
+    "t": "Chère anyị",
+    "pron": "Chay-RAY AH-nyi",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Stay",
+    "t": "Nọ̀rọ́",
+    "pron": "naw-RAW",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Wait a bit",
+    "t": "Chetụ/Chetụ obere",
+    "pron": "chay-TUH/chay-TU-OH-BAY-rAY",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand.",
+    "t": "À ghọ́tàghì m.",
+    "pron": "ah GAW-tah-gim",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I understand",
+    "t": "Ághọ̀tàrà m",
+    "pron": "AH-haw-Tar-ram",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Come",
+    "t": "bịa",
+    "pron": "BEE-yah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Come close",
+    "t": "bịa nsō",
+    "pron": "BEE-yah nn-so",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I am coming",
+    "t": "Ana m abịa",
+    "pron": "AH-nah-m AH-be-ah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Come inside",
+    "t": "Bata ime: Bàtá",
+    "pron": "bah-TAH-EE-mAY / bah-TAH",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Come home",
+    "t": "lọta",
+    "pron": "law-TAH",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Come close",
+    "t": "nọ́kètá",
+    "pron": "NAW-kay-TAH",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Start coming home",
+    "t": "Lọtawa: yọámá",
+    "pron": "Law-TAH-WAH / yaw-AH-MAH",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Eat",
+    "t": "Rie (ree-AY): ria (ree-AH)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Start or continue eating",
+    "t": "rīwé (ree-WAY): rīmá (ree-MAH): rīídé (rEE-DAY)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Go",
+    "t": "gaa",
+    "pron": "gah-AH",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Start going",
+    "t": "Gawa: Jema: Jewe",
+    "pron": "gah-WAH / jay-MAH / jay-WAY",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Continue going",
+    "t": "Na-aga: Jeede",
+    "pron": "NAH-ah-GAH / jay-AY-DAY",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Draw",
+    "t": "Sèé (say-AY)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Will",
+    "t": "Ga",
+    "pron": "gah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I will come",
+    "t": "A ga m abịa",
+    "pron": "AH-gah-m-ab-IYA",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Enter",
+    "t": "bàta",
+    "pron": "bah-tar",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Start entering",
+    "t": "Batawa: bàámá",
+    "pron": "bah-TAH-WAH / bah-AH-MAH",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Gather",
+    "t": "gbákọ̀ọ",
+    "pron": "gba-kaw-AW",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Gathering",
+    "t": "ọ́gbakọ̀",
+    "pron": "AWG-BA-kaw",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Start gathering",
+    "t": "Gbákọ̀wá (GBA-kaw-WAH): gbákọ̀má (GBA-kaw-MAH)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Welcome",
+    "t": "Nnộọ: Deeje: Kaa: Leekwaa: jọọkwa",
+    "pron": "n-NOR / day-JAY / Kah / lay-AY-kwaa / jaw-AW-KWA",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Sit down",
+    "t": "Nọdụ àlà: Nọrọ ọ́dụ̀: Tukwuru",
+    "pron": "naw-DOO-ah-lah / naw-RAW-AW-do / TWO-kwu-RU",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Stand",
+    "t": "Gùzó/Gùzóró (gu-ZOH/gu-ZO-ROH): kwụ̀rụ́ ọtọ",
+    "pron": "kwu-RUH-AW-TAW",
+    "note": "up",
+    "section": "Basics"
+   },
+   {
+    "en": "Please",
+    "t": "Bīkó.",
+    "pron": "BEE-KOE",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you",
+    "t": "Dālụ́/Imeelá.",
+    "pron": "DAA-LUh/EE-MAY-LAH",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "You're welcome.",
+    "t": "Ǹdêwó or nnọọ (n-DAY-WOH or nn-NAW-aw)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes",
+    "t": "Éeyi, Ëhh",
+    "pron": "ey, AEH",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No",
+    "t": "Ḿbà.: kpà (KPAH-ah): olo! (oh-OH-loh): ọ̀dị́ghị̀ (aw-DEEG-hee)",
+    "pron": "MM-bah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me",
+    "t": "Biko, chètú",
+    "pron": "BEE-koe, chay-TWO",
+    "note": "getting attention",
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Biko, é weli íwé.",
+    "pron": "BEE-koe, A WELLI-WAY",
+    "note": "begging pardon",
+    "section": "Basics"
+   },
+   {
+    "en": "Sorry.",
+    "t": "Ndo",
+    "pron": "n-DOH",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Forgive me",
+    "t": "Gbághàrám",
+    "pron": "BA-gha-RAM",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No problem",
+    "t": "Ńsògbú adịghị",
+    "pron": "n-SOH-gboo AH-dị-ghị",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "Kà emésíá.",
+    "pron": "kah EH-MEH-SEER",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Go to sleep",
+    "t": "Lábàá(LAH-bah-AH): lākpúó (lah-KPU-OH)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Bend down",
+    "t": "Hútùó: húkpùrú",
+    "pron": "HU-tuh-OH / HU-kpu-RU",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Go down",
+    "t": "Gbatuo/Rituo",
+    "pron": "GBAH-two-OH/REE-two-OH",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Take down",
+    "t": "Wetuo",
+    "pron": "WAY-two-OH",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Carry down",
+    "t": "Butuo",
+    "pron": "BUTT-two-OH",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Stay put",
+    "t": "Nọsie Ike:",
+    "pron": "nau-SEE-AY-EE-KAY",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Show me",
+    "t": "Gosi m( Goh-SEE-m)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Carry",
+    "t": "Bùrú (buh-RUH)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "It's big",
+    "t": "Ó bùrù íbù",
+    "pron": "oh buh-ruh ee-bu",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Throw/drop",
+    "t": "Tụ́pụ̀(TUH-puh)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Before",
+    "t": "Túpú (TUH-PUH)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Raise",
+    "t": "Welie/welite (way-LI-AY/way-LI-TAY)",
+    "pron": null,
+    "note": "up",
+    "section": "Basics"
+   },
+   {
+    "en": "Carry up",
+    "t": "Bulie (",
+    "pron": "bu-LEE-AY",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Spoil",
+    "t": "Mebie (MAY-be-AY): Mélùo (MAY-luh-OH): Lúlùó (LUH-luh-OH)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Repair",
+    "t": "Mezie (may-ZEE-AY): dozie (doh-ZEE-AY)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Remember",
+    "t": "Chètá (chay-TAH)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Forget",
+    "t": "Chéfùó (CHAY-fuh-OH)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "My apologies",
+    "t": "Gbaghara m",
+    "pron": "BAH-hah-rah m",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "It's enough",
+    "t": "O zuola",
+    "pron": "OH-zu-oh-lah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Cross",
+    "t": "gafee",
+    "pron": "GAH-fay-AY",
+    "note": "over",
+    "section": "Basics"
+   },
+   {
+    "en": "Start",
+    "t": "Bido:",
+    "pron": "bee-DOH",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Beginning",
+    "t": "Mbido",
+    "pron": "MM-BEE-DOH",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I will call you",
+    "t": "M ga-akpọ gị▶ⓘ",
+    "pron": "MM gah KPAW gee",
+    "note": null,
+    "section": "Making calls"
+   },
+   {
+    "en": "I missed your call",
+    "t": "Agbaghara m oku gị▶ⓘ",
+    "pron": "AH-gba-gha-ra m oh-ku GEE",
+    "note": null,
+    "section": "Making calls"
+   },
+   {
+    "en": "I called you",
+    "t": "Akpọrọ m gị▶ⓘ",
+    "pron": "AH-kpaw-raw-m GEE",
+    "note": null,
+    "section": "Making calls"
+   },
+   {
+    "en": "You called me",
+    "t": "Ị́ kpọrọ m▶ⓘ",
+    "pron": "EE-kpor-raw-m",
+    "note": null,
+    "section": "Making calls"
+   },
+   {
+    "en": "Did you call me?",
+    "t": "Ị kpọrọ m?▶ⓘ",
+    "pron": "ee-kpaw-RAW-M?",
+    "note": null,
+    "section": "Making calls"
+   },
+   {
+    "en": "Will you call (me)?",
+    "t": "Ị̀ gà-àkpọ (m)?▶ⓘ",
+    "pron": "EE gah KPOR m?",
+    "note": null,
+    "section": "Making calls"
+   },
+   {
+    "en": "Can I have your number?",
+    "t": "enwere m ike ịnweta nọmba gị?▶ⓘ",
+    "pron": "ay-nway-ray m EE-KAY EE-nway-tah NAWM-bah GEE?",
+    "note": null,
+    "section": "Making calls"
+   },
+   {
+    "en": "I want your phone number",
+    "t": "Achọrọ m ákàrà ekwentị gị.▶ⓘ",
+    "pron": "AH-chore-raw-m AH-kah-rah AY-QUAYN-tea GEE",
+    "note": null,
+    "section": "Making calls"
+   },
+   {
+    "en": "Phone",
+    "t": "Ekwentị▶ⓘ fonụ",
+    "pron": "AY-QUAYN-tea / foh-nuh",
+    "note": null,
+    "section": "Making calls"
+   },
+   {
+    "en": "Phone number",
+    "t": "Ákàrà ekwentị▶ⓘ",
+    "pron": "AH-kah-rah AY-QUAYN-tea",
+    "note": null,
+    "section": "Making calls"
+   },
+   {
+    "en": "I can hear you",
+    "t": "Ana m ànụ́ gị▶ⓘ",
+    "pron": "AH-nam ah-NUH-GEE",
+    "note": null,
+    "section": "Making calls"
+   },
+   {
+    "en": "I can't hear you",
+    "t": "Ànaghị m ànụ́ gị",
+    "pron": "AH-NAG-GIM ah-NUH gị",
+    "note": null,
+    "section": "Making calls"
+   },
+   {
+    "en": "Network is bad",
+    "t": "Netwọk adịghị mma▶ⓘ",
+    "pron": "Net-work AH-dịg-im-mah",
+    "note": null,
+    "section": "Making calls"
+   },
+   {
+    "en": "Call me later",
+    "t": "Kpọọ m mà emechaa▶ⓘ",
+    "pron": "Kpaw m mah AY-may-char",
+    "note": null,
+    "section": "Making calls"
+   },
+   {
+    "en": "Call me back",
+    "t": "Kpọghachi m▶ⓘ",
+    "pron": "kpaw-HA-cheem",
+    "note": null,
+    "section": "Making calls"
+   },
+   {
+    "en": "Call me",
+    "t": "Kpọọ m▶ⓘ",
+    "pron": "Kpaw m",
+    "note": null,
+    "section": "Making calls"
+   },
+   {
+    "en": "Let me call you",
+    "t": "Kà m kpọ gị▶ⓘ",
+    "pron": "Kah M KPAW gi",
+    "note": null,
+    "section": "Making calls"
+   },
+   {
+    "en": "Let me call you back",
+    "t": "Kà m kpọghachi gị▶ⓘ",
+    "pron": "kah M KPAW-ha-chee gi",
+    "note": null,
+    "section": "Making calls"
+   },
+   {
+    "en": "Don't call me",
+    "t": "Ákpọla m▶ⓘ",
+    "pron": "AH-kpaw-LAM",
+    "note": null,
+    "section": "Making calls"
+   },
+   {
+    "en": "Call",
+    "t": "Kpọ̀ọ▶ⓘ",
+    "pron": "Kpaw-AW",
+    "note": "verb",
+    "section": "Making calls"
+   },
+   {
+    "en": "Have you called?",
+    "t": "I kpọgo?▶ⓘ/ I kpọọla?▶ⓘ (e-KPAW-GO?/ e-KPAW-AW-LAH?)",
+    "pron": null,
+    "note": null,
+    "section": "Making calls"
+   },
+   {
+    "en": "He/she is calling you",
+    "t": "Ọ na-akpọ gị▶ⓘ",
+    "pron": "AW-nah-KPAW-GI",
+    "note": "singular",
+    "section": "Making calls"
+   },
+   {
+    "en": "He/she is calling you",
+    "t": "Ọ na-akpọ unu▶ⓘ",
+    "pron": "AW-nah-KPAW-OO-noo",
+    "note": "plural",
+    "section": "Making calls"
+   },
+   {
+    "en": "He/she is calling me",
+    "t": "Ọ na-akpọ m▶ⓘ",
+    "pron": "AW-nah-KPAW-m",
+    "note": null,
+    "section": "Making calls"
+   },
+   {
+    "en": "They are calling us",
+    "t": "Ha na-akpọ anyị▶ⓘ",
+    "pron": "HA-na-KPAW-ah-NYI",
+    "note": null,
+    "section": "Making calls"
+   },
+   {
+    "en": "They are calling you",
+    "t": "Ha na-akpọ unu▶ⓘ",
+    "pron": "HA-na-KPAW-OO-noo",
+    "note": "plural",
+    "section": "Making calls"
+   },
+   {
+    "en": "I am afraid",
+    "t": "Ụjọ nà-àtụ m ▶ⓘ",
+    "pron": "OO-JAW nah-ah-too-m",
+    "note": null,
+    "section": "Expressing Feelings"
+   },
+   {
+    "en": "I am scared",
+    "t": "Óbì nà-amapụ m ▶ⓘ",
+    "pron": "OH-be nah-MAH-pu m",
+    "note": null,
+    "section": "Expressing Feelings"
+   },
+   {
+    "en": "I am happy",
+    "t": "Óbì ụ̀tọ́ na-eme m ▶ⓘ: Óbì dị m ụ̀tọ́ ▶ⓘ",
+    "pron": "OH-be uh-TAW nay-MAY-m / OH-be de m uh-TAW",
+    "note": null,
+    "section": "Expressing Feelings"
+   },
+   {
+    "en": "I am not happy",
+    "t": "Óbì adịghị m ụ̀tọ́ ▶ⓘ: Óbì adịghị m mma ▶ⓘ: Óbì ọ́jọ́ọ nà-ème m ▶ⓘ",
+    "pron": "OH-be AH-DIG-GIM uh-TAW / OH-be AH-DIG-GIM-MAH / OH-be AW-JAW nay-may m",
+    "note": null,
+    "section": "Expressing Feelings"
+   },
+   {
+    "en": "You are sad",
+    "t": "Obi adịghị gị mma ▶ⓘ",
+    "pron": "OH-be-AH-DIG-GI-MAH",
+    "note": null,
+    "section": "Expressing Feelings"
+   },
+   {
+    "en": "I am sad",
+    "t": "Anọ m nà nwute ▶ⓘ",
+    "pron": "Ah-naw-m NAM-WOO-TAY",
+    "note": null,
+    "section": "Expressing Feelings"
+   },
+   {
+    "en": "I am not sure",
+    "t": "Ò doghị m anya ▶ⓘ",
+    "pron": "oh dough-ghịm AH-nyah",
+    "note": null,
+    "section": "Expressing Feelings"
+   },
+   {
+    "en": "I am sure",
+    "t": "Ó dòrò m anya ▶ⓘ",
+    "pron": "OH-DOUGH-roam AH-nyah",
+    "note": null,
+    "section": "Expressing Feelings"
+   },
+   {
+    "en": "I am tired",
+    "t": "Íké gwụ̀rụ̀ m ▶ⓘ Íké àgwụla m ▶ⓘ",
+    "pron": "EE-KAY gwụ-RU-m / EE-KAY Ah-gwu-lam",
+    "note": null,
+    "section": "Expressing Feelings"
+   },
+   {
+    "en": "I am angry",
+    "t": "Íwé nà-èwe m ▶ⓘ: Iwe ji m ▶ⓘ",
+    "pron": "EE-way-nay-WAY-m / EE-WAY-gee-M",
+    "note": null,
+    "section": "Expressing Feelings"
+   },
+   {
+    "en": "I am hungry",
+    "t": "Agụụ na-agụ m ▶ⓘ",
+    "pron": "AH-GOO-nah-GOO m",
+    "note": null,
+    "section": "Expressing Feelings"
+   },
+   {
+    "en": "I am crying",
+    "t": "Ánà m èbé ákwá ▶ⓘ",
+    "pron": "AH-nah-m ay-BAY AH-QUAH",
+    "note": null,
+    "section": "Expressing Feelings"
+   },
+   {
+    "en": "I am on the verge of tears",
+    "t": "Ákwá nà-àgụ m ▶ⓘ",
+    "pron": "AQUA-nah-GOO-m",
+    "note": "I feel like crying",
+    "section": "Expressing Feelings"
+   },
+   {
+    "en": "I am sick",
+    "t": "Ahụ na-arịa m/ Ahụ adịghị m ▶ⓘ",
+    "pron": "ah-HỤ-nah-RIAM/ah-HUA-DIG-GIM",
+    "note": null,
+    "section": "Expressing Feelings"
+   },
+   {
+    "en": "Question mark",
+    "t": "akàrà ajụ̀jụ ▶ⓘ",
+    "pron": "AH-kà-rà-AH-jụ̀-jụ",
+    "note": null,
+    "section": "Questions and answers"
+   },
+   {
+    "en": "How are you?",
+    "t": "Kèdú kà ímẹ̀rẹ̀?▶ⓘ: Ị rị kpá ole?▶ⓘ: Ǹdâa?▶ⓘ",
+    "pron": "kAY-Duu kah Ee meh-reh / ee-ri-KPA-OW-LAY? / in-DAH?",
+    "note": null,
+    "section": "Questions and answers"
+   },
+   {
+    "en": "Fine, thank you.",
+    "t": "Ọ́ dị̀ ḿmá.▶ⓘ",
+    "pron": "AW-dee MAA",
+    "note": null,
+    "section": "Questions and answers"
+   },
+   {
+    "en": "I am fine",
+    "t": "Adị m mma▶ⓘ",
+    "pron": "AH deem mmah",
+    "note": null,
+    "section": "Questions and answers"
+   },
+   {
+    "en": "What is your name?",
+    "t": "Kèdú áhà gị́?▶ⓘ: Gini bù aha gi?▶ⓘ (GEE-ni boo AH-ha GEE): Kèdú afa gị́?▶ⓘ: Gini bù afa gi?▶ⓘ (GEE-ni boo AH-fa GEE): Ǹdâa ávà gị?▶ⓘ",
+    "pron": "keh-DO AH-ha GEE / keh-DU AH-fa GEE / in-DAA-AH-va-GEE?",
+    "note": null,
+    "section": "Questions and answers"
+   },
+   {
+    "en": "My name is ______.",
+    "t": "Áhàm bụ̀ ▶ⓘ ______, or Áfàm bụ̀ ▶ⓘ",
+    "pron": "AH-ham boo _____ or AH-FARM boo_____",
+    "note": null,
+    "section": "Questions and answers"
+   },
+   {
+    "en": "Who are you?",
+    "t": "I bụ onye?▶ⓘ (ee-buo-NYAY)",
+    "pron": null,
+    "note": null,
+    "section": "Questions and answers"
+   },
+   {
+    "en": "Are you around?",
+    "t": "Ị nọ?▶ⓘ/Ị nọ ya?▶ⓘ (ee-naw?/ee-naw-YAH?)",
+    "pron": null,
+    "note": null,
+    "section": "Questions and answers"
+   },
+   {
+    "en": "(Yes) I am around",
+    "t": "Anọ m ya▶ⓘ: M nọ ya▶ⓘ: E nọ m▶ⓘ",
+    "pron": "AH- naw-m-YAH / M-naw-YAH / EH-naw-M",
+    "note": null,
+    "section": "Questions and answers"
+   },
+   {
+    "en": "Where are you going to?",
+    "t": "Kedụ ebe Ị na-aga?▶ⓘ: Ị na-aga ebe ole?▶ⓘ: Ǹdâa ebe Ị na-aga?▶ⓘ: Ị na-èjé weee?▶ⓘ",
+    "pron": "kay-DOO-AY-BAY-EE-nah-GAH? / ee-nah-GAY-BOW-LAY / in-DAH-EB-AY-EE-nah-GAH? / ee-nah-ay-JAY-WAY?",
+    "note": null,
+    "section": "Questions and answers"
+   },
+   {
+    "en": "I am going to ___",
+    "t": "A na m aga▶ⓘ ___ (AH- na-ma-GAH___)",
+    "pron": null,
+    "note": null,
+    "section": "Questions and answers"
+   },
+   {
+    "en": "Can you speak Igbo well?",
+    "t": "I na-àsụ́ Igbo ọfụma?▶ⓘ",
+    "pron": "ee-nah-SUH-ig-bo-aw-FU-MAH?",
+    "note": null,
+    "section": "Questions and answers"
+   },
+   {
+    "en": "(Yes) I can speak Igbo [well].",
+    "t": "À náḿ à sụ́ Ìgbò [ọ̀hụ́má].▶ⓘ",
+    "pron": "ah NAHM ah SU eegboh [aw-HOO-MAH]",
+    "note": null,
+    "section": "Questions and answers"
+   },
+   {
+    "en": "(No) I can't speak Igbo well",
+    "t": "Mba, a naghị m asụ Igbo ọfụma▶ⓘ (M-bah ah-NAG-IM ah-SU EE-gboh aw-FU-MAH)",
+    "pron": null,
+    "note": null,
+    "section": "Questions and answers"
+   },
+   {
+    "en": "Have you started coming (home)?",
+    "t": "Ị lọtawala?▶ⓘ: Ị yọámáná?▶ⓘ: I lọtawago?▶ⓘ (ee LAW-TAH-WAH-GOH?)",
+    "pron": "ee-LAW-TAH-WAH-LAH? / ee-YAW-AH-MAH-NAH",
+    "note": null,
+    "section": "Questions and answers"
+   },
+   {
+    "en": "(Yes) I have started coming home",
+    "t": "A lọtawala m▶ⓘ (AH-law-TAH-WAH-LAH-m): a yọámáná m▶ⓘ(AH yọ-AH-MAH NAH-m)",
+    "pron": null,
+    "note": null,
+    "section": "Questions and answers"
+   },
+   {
+    "en": "Have you started coming?",
+    "t": "Ị bịawala?▶ⓘ (ee-BIYA-WAH-LAH?): Ị bịamana?▶ⓘ (ee-BIYA-MAH-NAH?): I bịawago?▶ⓘ (ee BI-YA-WAH-GO?)",
+    "pron": null,
+    "note": null,
+    "section": "Questions and answers"
+   },
+   {
+    "en": "(Yes) I have started coming",
+    "t": "A bịawala m▶ⓘ (AH bi-ya-wa-lah m): A bịawago m▶ⓘ (AH bi-ya-WAH-GO M)",
+    "pron": null,
+    "note": null,
+    "section": "Questions and answers"
+   },
+   {
+    "en": "Do you speak English?/Are you speaking English?",
+    "t": "Ị̀ nà-asụ́ bèkée?▶ⓘ",
+    "pron": "ee nah SOO beh-KEH[bae-KEH]?",
+    "note": null,
+    "section": "Questions and answers"
+   },
+   {
+    "en": "(Yes) I speak English",
+    "t": "Ana m asụ bekee▶ⓘ (AH nah m ah-SUH bay-KAY)",
+    "pron": null,
+    "note": null,
+    "section": "Questions and answers"
+   },
+   {
+    "en": "Do you know how to speak English?",
+    "t": "Ị̀ ma ka e si asụ bekee?▶ⓘ (ee mah kah AY see ah-SUH BAY-KAY?)",
+    "pron": null,
+    "note": null,
+    "section": "Questions and answers"
+   },
+   {
+    "en": "Is there someone here who speaks English?",
+    "t": "Ọ di onye nọ nga nweríkí súfù bèkée?▶ⓘ",
+    "pron": "OR dee on-yeh NOR in-GAH weh-RI-KI SUH-foo beh-KEH?",
+    "note": null,
+    "section": "Questions and answers"
+   },
+   {
+    "en": "Where is the toilet?",
+    "t": "Kée ébé ụlọ ḿpósí dì?▶ⓘ:",
+    "pron": "keh-AY EH-BEH U-law MM-PO-SEE dee?",
+    "note": null,
+    "section": "Questions and answers"
+   },
+   {
+    "en": "This is how it is done",
+    "t": "Lee ụzọ e si eme ya▶ⓘ",
+    "pron": "lay-AY oo-ZOR EH SEE eh-ME YAH",
+    "note": null,
+    "section": "Questions and answers"
+   },
+   {
+    "en": "What is smelling?",
+    "t": "Gịni na-esi?▶ⓘ (GEE-nee NAH-AY-see)",
+    "pron": null,
+    "note": null,
+    "section": "Questions and answers"
+   },
+   {
+    "en": "Where can I ___",
+    "t": "Èbee kà m nwèrè ike▶ⓘ ____",
+    "pron": "AY-bay cam NWAY-ray EE-kay",
+    "note": null,
+    "section": "Questions and answers"
+   },
+   {
+    "en": "___find",
+    "t": "Ịchọta▶ⓘ",
+    "pron": "EE-CHORE-tar",
+    "note": null,
+    "section": "Questions and answers"
+   },
+   {
+    "en": "___see",
+    "t": "Ị́hụ́▶ⓘ",
+    "pron": "EE-hu",
+    "note": null,
+    "section": "Questions and answers"
+   },
+   {
+    "en": "Can you write it down for me?",
+    "t": "I ga-édére m ya?▶ⓘ",
+    "pron": "ee gah-eh-DEH-reh m yah",
+    "note": null,
+    "section": "Questions and answers"
+   },
+   {
+    "en": "Could you say that again?",
+    "t": "Kwugodi ihé ahu ọzọ▶ⓘ",
+    "pron": "KWOO-gor-dee ee-heh ah-hoo aw-zor",
+    "note": null,
+    "section": "Questions and answers"
+   },
+   {
+    "en": "Do you want (need) any assistance?",
+    "t": "I chọrọ enyemaka?▶ⓘ (ee chaw-raw ay-NYAY-m AH-KAH?)",
+    "pron": null,
+    "note": null,
+    "section": "Questions and answers"
+   },
+   {
+    "en": "I need some assistance.",
+    "t": "Achọrọ m enyem aka▶ⓘ",
+    "pron": "AH-chaw-raw-m een-yem AH-kah",
+    "note": null,
+    "section": "Questions and answers"
+   },
+   {
+    "en": "Where is the closest pharmacy?",
+    "t": "Ébée ka e nwere ụlọ mkpụrụ ọ́gwụ̀ kacha dị nso?▶ⓘ",
+    "pron": "EH-BAY kah EN-way-ray U-law m-KPU-RU AW-gwụ kah-CHA DEE nn-SOH",
+    "note": null,
+    "section": "Questions and answers"
+   },
+   {
+    "en": "Is it safe around here?",
+    "t": "Ébé a enwe nchekwa?▶ⓘ:; What is it?: Ọ gịnị?▶ⓘ (OO gee-nee):",
+    "pron": "eh-BAY AH EN-way n-CHE-kwah",
+    "note": null,
+    "section": "Questions and answers"
+   },
+   {
+    "en": "What is the name of this place?",
+    "t": "Gịnị bụ aha ebe a?▶ⓘ ( GEENEE buh AH-hah eh-BAY AH)",
+    "pron": null,
+    "note": null,
+    "section": "Questions and answers"
+   },
+   {
+    "en": "The name of this place is ___",
+    "t": "Aha ebe a bụ▶ⓘ (AH-hah AY-BAY-AH bu___)",
+    "pron": null,
+    "note": null,
+    "section": "Questions and answers"
+   },
+   {
+    "en": "Can I look at the menu, please?",
+    "t": "Biko, ka m hü ndétu aha nri.▶ⓘ",
+    "pron": "BEE-COE, KAHM HOO MEN-yoo",
+    "note": null,
+    "section": "Questions and answers"
+   },
+   {
+    "en": "Can I look in the kitchen?",
+    "t": "M nweríkí ile anya n'usekwü?▶ⓘ",
+    "pron": "mm weh-REE-KAY IL-AY AN-YAH NUU SAY-kwuh",
+    "note": null,
+    "section": "Questions and answers"
+   },
+   {
+    "en": "Can I look in the cupboard?",
+    "t": "M nweríkí hü akpatï nrï?▶ⓘ",
+    "pron": "mm weh-REE-KEE HOO ah-kpa-ti in-REE",
+    "note": null,
+    "section": "Questions and answers"
+   },
+   {
+    "en": "Is there a house specialty?",
+    "t": "Ọ dì íhnyé nani ha ne shi nga?",
+    "pron": "aw dee EE-HEE-YEAH NAH-NEE HAH nay SHEE in-GAH?",
+    "note": null,
+    "section": "Questions and answers"
+   },
+   {
+    "en": "Is there a local specialty?",
+    "t": "Ọ dì ihe ori ha ma ndi ebe nka màkà?",
+    "pron": "aw dee EE-HEE-YEAH oh-REE HAH mah IN-DEE AY-BAY in-KAH-ah mah-kah?",
+    "note": null,
+    "section": "Questions and answers"
+   },
+   {
+    "en": "I'm having trouble finding my way.",
+    "t": "Ana m enwe nsogbu ịchọta ụzọ m.▶ⓘ",
+    "pron": "Ah nam EH-weh n-SOR-gbu ee-CHO-ta OO-zoh m",
+    "note": null,
+    "section": "Questions and answers"
+   },
+   {
+    "en": "When is the next train?",
+    "t": "Kedu mgbe Ụgbọ oloko ọzọ na-abia?▶ⓘ",
+    "pron": "keh-DOO mm-GBEH OO-gboh OR-loh-koh OR-zoh nah-AH-biah",
+    "note": null,
+    "section": "Questions and answers"
+   },
+   {
+    "en": "Can you tell me where the restroom is?",
+    "t": "Gwa m ebe ulọ mposi dị.▶ⓘ",
+    "pron": "gwah mm EH-beh OO-loh mm-POR-see dee",
+    "note": null,
+    "section": "Questions and answers"
+   },
+   {
+    "en": "Where can I wash my hands?",
+    "t": "Kedụ ebe m ga -akwọ aka m?▶ⓘ",
+    "pron": "keh-DOO EH-beh-mm gah- AH-kwo AH-ka-mm",
+    "note": null,
+    "section": "Questions and answers"
+   },
+   {
+    "en": "I am going _______",
+    "t": "Ánà m aga▶ⓘ____",
+    "pron": "AH-NAM-AH-GA",
+    "note": null,
+    "section": "Going out"
+   },
+   {
+    "en": "I want to go to___",
+    "t": "Achọrọ m ịga▶ⓘ",
+    "pron": "AH-CHORE-rum ee-gah",
+    "note": null,
+    "section": "Going out"
+   },
+   {
+    "en": "___to eat",
+    "t": "Írí nri▶ⓘ:",
+    "pron": "EE-RIN-REE",
+    "note": null,
+    "section": "Going out"
+   },
+   {
+    "en": "___to cook",
+    "t": "isi nri▶ⓘ:",
+    "pron": "EE-SIN-REE",
+    "note": null,
+    "section": "Going out"
+   },
+   {
+    "en": "___to drink",
+    "t": "Ị́ñụ́ mmanyị▶ⓘ",
+    "pron": "EE-nu mmah-nyee",
+    "note": null,
+    "section": "Going out"
+   },
+   {
+    "en": "___to dance",
+    "t": "Ị́gbá égwú▶ⓘ",
+    "pron": "EE-gbā AY-GWUH",
+    "note": null,
+    "section": "Going out"
+   },
+   {
+    "en": "___to shop",
+    "t": "Ị́zụ́ íhé▶ⓘ",
+    "pron": "EE-zuh EE-hea",
+    "note": null,
+    "section": "Going out"
+   },
+   {
+    "en": "___ to bath",
+    "t": "ịsa ahụ▶ⓘ",
+    "pron": "EE-sir-HU",
+    "note": null,
+    "section": "Going out"
+   },
+   {
+    "en": "___ to go to church",
+    "t": "ịga na ulo uka▶ⓘ",
+    "pron": "EE-GAH-na-U-LO-u-ka",
+    "note": null,
+    "section": "Going out"
+   },
+   {
+    "en": "___sightseeing",
+    "t": "Ílégharị anya▶ⓘ",
+    "pron": "EE-LAY-HARRY-AH-NYAH",
+    "note": null,
+    "section": "Going out"
+   },
+   {
+    "en": "Where can I get ___",
+    "t": "Èbee kà m nwèrè ike inweta▶ⓘ ___:",
+    "pron": "AY-bay cam NWAY-REE-kay EE-NWAY-tar",
+    "note": null,
+    "section": "Going out"
+   },
+   {
+    "en": "Leave this Place immediately",
+    "t": "Pụọ ebe a ọsiisọ▶ⓘ.",
+    "pron": "Puah-AY-BAY-AH AW-SEA-SAW",
+    "note": null,
+    "section": "Going out"
+   },
+   {
+    "en": "I don't want to go",
+    "t": "Achọghị m ị́ga▶ⓘ",
+    "pron": "AH-CHAWG-GEEM-EE-gar",
+    "note": null,
+    "section": "Going out"
+   },
+   {
+    "en": "I don't want to go out",
+    "t": "Achọghị m ịpụ apụ▶ⓘ",
+    "pron": "AH-CHAWG-gim ee-pua-puh",
+    "note": null,
+    "section": "Going out"
+   },
+   {
+    "en": "I want to go out",
+    "t": "Achọrọ m ị́pụ́ ápụ̀▶ⓘ",
+    "pron": "AH-chore-rum ị-pụ ah-pu",
+    "note": null,
+    "section": "Going out"
+   },
+   {
+    "en": "I'm going out",
+    "t": "Ánà m apụ apụ▶ⓘ",
+    "pron": "Ah-nah m a-po ah-pu",
+    "note": null,
+    "section": "Going out"
+   },
+   {
+    "en": "I'm not going anywhere",
+    "t": "Onweghị ebe m nà-aga▶ⓘ",
+    "pron": "OH-nway-ghi ay-bay m nah-gar",
+    "note": null,
+    "section": "Going out"
+   },
+   {
+    "en": "I'm going somewhere",
+    "t": "Ónwéré ebe m nà-aga▶ⓘ",
+    "pron": "OH-nway-ray AY-BAY m nah-gar",
+    "note": null,
+    "section": "Going out"
+   },
+   {
+    "en": "I'm not going to a far place",
+    "t": "Ànaghị m aga ebe téré aka▶ⓘ",
+    "pron": "AH-nah-ghi m AH-gar A-bay tay-ray a-kah",
+    "note": null,
+    "section": "Going out"
+   },
+   {
+    "en": "I'm going to a far place",
+    "t": "Ébé m nà-àga dị anya▶ⓘ: Ana m aga ebe dị anya",
+    "pron": "AY-BAY m nah-gar dị AH-NYAH / AH-nam ah-gar A-BAY de AH-nyah",
+    "note": null,
+    "section": "Going out"
+   },
+   {
+    "en": "I'm around here",
+    "t": "Ánọ̀ m gbùrùgbúrù ebe a▶ⓘ",
+    "pron": "AH nor m gboo-roo-gboo-roo A-BAY ah",
+    "note": null,
+    "section": "Going out"
+   },
+   {
+    "en": "I'm going to a nearby place",
+    "t": "Ánà m aga ebe dị nso▶ⓘ",
+    "pron": "AH-NAM ah-gar A-BAY de n-so",
+    "note": null,
+    "section": "Going out"
+   },
+   {
+    "en": "I'm close",
+    "t": "Ánọ̀ m ǹsó▶ⓘ",
+    "pron": "Ah-nor m n-so",
+    "note": null,
+    "section": "Going out"
+   },
+   {
+    "en": "I want to take a stroll",
+    "t": "Achọrọ m ịgagharị agagharị▶ⓘ",
+    "pron": "A-chore-rum ee gar-har-ri ah-gar-har-i",
+    "note": null,
+    "section": "Going out"
+   },
+   {
+    "en": "head",
+    "t": "ísí {▶ⓘ",
+    "pron": "ee-sì",
+    "note": null,
+    "section": "Body parts"
+   },
+   {
+    "en": "face",
+    "t": "íhú ▶ⓘ",
+    "pron": "ee-whoo",
+    "note": null,
+    "section": "Body parts"
+   },
+   {
+    "en": "eyes",
+    "t": "ányá ▶ⓘ",
+    "pron": "A-nya",
+    "note": null,
+    "section": "Body parts"
+   },
+   {
+    "en": "ears",
+    "t": "ńtị̀ ▶ⓘ",
+    "pron": "N-te",
+    "note": null,
+    "section": "Body parts"
+   },
+   {
+    "en": "nose",
+    "t": "ímí",
+    "pron": null,
+    "note": null,
+    "section": "Body parts"
+   },
+   {
+    "en": "throat",
+    "t": "ákpị̀rị́ ▶ⓘ",
+    "pron": "AHK-pee-REE",
+    "note": null,
+    "section": "Body parts"
+   },
+   {
+    "en": "chin",
+    "t": "àgbà ▶ⓘ",
+    "pron": "ahg-bah",
+    "note": null,
+    "section": "Body parts"
+   },
+   {
+    "en": "neck",
+    "t": "ólú ▶ⓘ",
+    "pron": "OH-LOO",
+    "note": null,
+    "section": "Body parts"
+   },
+   {
+    "en": "shoulders",
+    "t": "úbú ▶ⓘ",
+    "pron": "OO-BOO",
+    "note": null,
+    "section": "Body parts"
+   },
+   {
+    "en": "chest",
+    "t": "ugwùlùgwù ▶ⓘ",
+    "pron": "ooh-gwoo-loo-gwoo",
+    "note": null,
+    "section": "Body parts"
+   },
+   {
+    "en": "waist",
+    "t": "úkwù ▶ⓘ",
+    "pron": "OO-kwoo",
+    "note": null,
+    "section": "Body parts"
+   },
+   {
+    "en": "forehead",
+    "t": "egedege ihu ▶ⓘ",
+    "pron": "eh-geh-deh-geh EE-hoo",
+    "note": null,
+    "section": "Body parts"
+   },
+   {
+    "en": "belly button",
+    "t": "otuwe ▶ⓘ",
+    "pron": "oh-too-way",
+    "note": null,
+    "section": "Body parts"
+   },
+   {
+    "en": "bone",
+    "t": "ọkpụkpụ ▶ⓘ",
+    "pron": "or-KPOO-KPOO",
+    "note": null,
+    "section": "Body parts"
+   },
+   {
+    "en": "cheek",
+    "t": "nti ▶ⓘ",
+    "pron": "nn-TEE",
+    "note": null,
+    "section": "Body parts"
+   },
+   {
+    "en": "eyebrow",
+    "t": "ikuanya ▶ⓘ",
+    "pron": "EE-coo-ah-NEE-yah",
+    "note": null,
+    "section": "Body parts"
+   },
+   {
+    "en": "hair",
+    "t": "‘’ntutu isi ▶ⓘ",
+    "pron": "N-too-too-esi",
+    "note": null,
+    "section": "Body parts"
+   },
+   {
+    "en": "arms",
+    "t": "ihü áká ▶ⓘ",
+    "pron": "EE-HUE AH-KAH",
+    "note": null,
+    "section": "Body parts"
+   },
+   {
+    "en": "wrists",
+    "t": "nkwekọ áká ▶ⓘ",
+    "pron": "nn-kweh-koh AH-KAH",
+    "note": null,
+    "section": "Body parts"
+   },
+   {
+    "en": "fingers",
+    "t": "m̀kpị́sị́ áká ▶ⓘ",
+    "pron": "mm-KPEE-SEE AH-KAH",
+    "note": null,
+    "section": "Body parts"
+   },
+   {
+    "en": "hands",
+    "t": "áká ▶ⓘ",
+    "pron": "AH-KAH",
+    "note": null,
+    "section": "Body parts"
+   },
+   {
+    "en": "elbow",
+    "t": "ǹkù áká ▶ⓘ",
+    "pron": "in-koo AH-KAH",
+    "note": null,
+    "section": "Body parts"
+   },
+   {
+    "en": "buttocks",
+    "t": "ị́kẹ̀ ▶ⓘ",
+    "pron": "EE-keh",
+    "note": null,
+    "section": "Body parts"
+   },
+   {
+    "en": "thigh",
+    "t": "àpàtà ▶ⓘ",
+    "pron": "ah-pah-tah",
+    "note": null,
+    "section": "Body parts"
+   },
+   {
+    "en": "knee",
+    "t": "íkpèrè ▶ⓘ",
+    "pron": "EEK-peh-reh",
+    "note": null,
+    "section": "Body parts"
+   },
+   {
+    "en": "legs",
+    "t": "úkwụ ▶ⓘ",
+    "pron": "OO-KOOH",
+    "note": null,
+    "section": "Body parts"
+   },
+   {
+    "en": "foot",
+    "t": "ọ̀kpà ▶ⓘ",
+    "pron": "oh-k-pah",
+    "note": null,
+    "section": "Body parts"
+   },
+   {
+    "en": "mouth",
+    "t": "ọnụ ▶ⓘ",
+    "pron": "OH-noo",
+    "note": null,
+    "section": "Body parts"
+   },
+   {
+    "en": "heart",
+    "t": "óbì ▶ⓘ",
+    "pron": "OH-bi",
+    "note": null,
+    "section": "Body parts"
+   },
+   {
+    "en": "stomach",
+    "t": "afọ ▶ⓘ",
+    "pron": "ah-FORE",
+    "note": null,
+    "section": "Body parts"
+   },
+   {
+    "en": "jaw",
+    "t": "agba ▶ⓘ",
+    "pron": "ah-gba",
+    "note": null,
+    "section": "Body parts"
+   },
+   {
+    "en": "lip",
+    "t": "egbugbere ọnụ ▶ⓘ",
+    "pron": "ay-gboo-gbay-ray or-noo",
+    "note": null,
+    "section": "Body parts"
+   },
+   {
+    "en": "thumb",
+    "t": "mkpabi aka ▶ⓘ",
+    "pron": "mm-kpah-BEE ah-cah",
+    "note": null,
+    "section": "Body parts"
+   },
+   {
+    "en": "toes",
+    "t": "mkpisi ụkwụ ▶ⓘ",
+    "pron": "mm-k-pee-SEE OO-COO",
+    "note": null,
+    "section": "Body parts"
+   },
+   {
+    "en": "ankle",
+    "t": "mgbaji ụkwụ ▶ⓘ",
+    "pron": "mm-gba-jee OO-kwoo",
+    "note": null,
+    "section": "Body parts"
+   },
+   {
+    "en": "tongue",
+    "t": "ire ▶ⓘ",
+    "pron": "EH-reh",
+    "note": null,
+    "section": "Body parts"
+   },
+   {
+    "en": "teeth",
+    "t": "eze ▶ⓘ",
+    "pron": "EH-zeh",
+    "note": null,
+    "section": "Body parts"
+   },
+   {
+    "en": "nail \"(of toe or finger)\"",
+    "t": "mbọ ▶ⓘ",
+    "pron": "mm-BOH",
+    "note": null,
+    "section": "Body parts"
+   },
+   {
+    "en": "breast",
+    "t": "árá ▶ⓘ",
+    "pron": "AH-rah",
+    "note": null,
+    "section": "Body parts"
+   },
+   {
+    "en": "Leave me alone.",
+    "t": "Hápụm áká.▶ⓘ",
+    "pron": "HA-Pu-Mu A-KAH",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Don't touch me!",
+    "t": "Ẹ́mẹ́tụ́laḿ áká!▶ⓘ (Eh-meh-Tu-na-mu-a-kah)",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I don't want problem",
+    "t": "Achọghị m ńsògbú▶ⓘ",
+    "pron": "AH-chor-ghi -mu- n-SOh-gboo",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'll call the police.",
+    "t": "Ágà m ị́ kpọ́ ńdị́ ùwé ójíé.▶ⓘ",
+    "pron": "AH gahm EE PORE IN-DI ooh-WEH OH-JEE-YEAH",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Police!",
+    "t": "Poleesi/Uwè ojié!▶ⓘ",
+    "pron": "poe-LEE-see/OO-way oh-JEE!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Stop! Thief!",
+    "t": "Kwụsí! Onye óshi/ohi!▶ⓘ: Gùzó! Onye nzi▶ⓘ (gu-ZOH! OH-NYE-NN-ZI)",
+    "pron": "kwu-SEE! OH-NYE OH-shi",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need your help.",
+    "t": "Áchọ m ka í nyére m aka.▶ⓘ",
+    "pron": "AH chom kee nyeahray-m AH-KAH",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "It's an emergency.",
+    "t": "Ọ bu ihnyé óbì ọsịsọ.▶ⓘ",
+    "pron": "OR boo i-hi-yeh OH-bee OH-si-sor",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Help!",
+    "t": "Nyére ḿ áká!▶ⓘ",
+    "pron": "yay-rAY- M AH-KAH",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Look out!",
+    "t": "Lèmá kwá!▶ⓘ",
+    "pron": "lay-MAH KWA",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm lost.",
+    "t": "Àmághị m ébé m nọ.▶ⓘ",
+    "pron": "AH MAH-gim EH-BEH-m NOR",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my bag.",
+    "t": "Akpá m è fuólé.▶ⓘ",
+    "pron": "ak-pam EH FU-OH-lay",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my wallet.",
+    "t": "Àkpà égó m è fuólé.▶ⓘ",
+    "pron": "ak-pah EH-GOME eh FU-OH-LAY",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm sick.",
+    "t": "Àhụ nà anwụ m.▶ⓘ",
+    "pron": "ah-HOO NAH woom",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I've been injured.",
+    "t": "Á meruolam àhú.▶ⓘ",
+    "pron": "AH MEH-RU-AW-LAM ah-hoo",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need a doctor.",
+    "t": "Onye ògwò orịá kam chọ.▶ⓘ",
+    "pron": "OH-yeh OH-gw-oh OH-ri-ya KAM chor",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Can I use your phone?",
+    "t": "M nwèríkí jítú fonu gí?▶ⓘ",
+    "pron": "IM weh-RI-KI JI-TOO fo-nu GEE",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "There is Problem",
+    "t": "Nsogbu dị▶ⓘ",
+    "pron": "IN-so-GBU-dee",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I am in a hurry",
+    "t": "Ọ dị m ọsịịsọ▶ⓘ",
+    "pron": "AW-deem-AW-SEE-SAW",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Save me",
+    "t": "Zọọ m▶ⓘ",
+    "pron": "zaw-AW-m",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Run and Come",
+    "t": "Gbata ọsọ▶ⓘ",
+    "pron": "gba-TAH-AW-SAW",
+    "note": "emergency",
+    "section": "Problems"
+   },
+   {
+    "en": "Market",
+    "t": "Ahịa ▶️ⓘ (A hia): Avịa (AH-VI-YAH): afịa (AH-FI-YAH): eshịa (EH-SH-AH)",
+    "pron": null,
+    "note": null,
+    "section": "Places"
+   },
+   {
+    "en": "Church",
+    "t": "Ụlọ ụka ▶️ⓘ (ulo u ka)",
+    "pron": null,
+    "note": null,
+    "section": "Places"
+   },
+   {
+    "en": "Office",
+    "t": "Ụlọ ọrụ ▶️ⓘ(ulo o ru)",
+    "pron": null,
+    "note": null,
+    "section": "Places"
+   },
+   {
+    "en": "Bush",
+    "t": "Ọhịa ▶️ⓘ (AW-HI-YAH): Ọfịa (AH-FI-YAH): ọvịa (AW-VI-YA)",
+    "pron": null,
+    "note": null,
+    "section": "Places"
+   },
+   {
+    "en": "School",
+    "t": "Ụlọ Akwụkwọ ▶️ⓘ(U-law Ah-QUU-QUAH)",
+    "pron": null,
+    "note": null,
+    "section": "Places"
+   },
+   {
+    "en": "Museum",
+    "t": "Ụlọ ngosi nka ▶️ⓘ (U-law NGO-cee nn-kah)",
+    "pron": null,
+    "note": null,
+    "section": "Places"
+   },
+   {
+    "en": "Bank",
+    "t": "Ụlọ akụ ▶️ⓘ(U-law ah-ku)",
+    "pron": null,
+    "note": null,
+    "section": "Places"
+   },
+   {
+    "en": "Hospital",
+    "t": "Ụlọ ahụ ike ▶️ⓘ( U-law AHIKE) Ụlọ ọgwụ (U-law o-gu)",
+    "pron": null,
+    "note": null,
+    "section": "Places"
+   },
+   {
+    "en": "Emergency Centre",
+    "t": "Ụlọ gbata gbata ▶️ⓘ(U-law gba-TAH gba-TAH)",
+    "pron": null,
+    "note": null,
+    "section": "Places"
+   },
+   {
+    "en": "Amusement park",
+    "t": "Ogige ntụrụndụ ▶️ⓘ (OO-ge geh N-through-ndu)",
+    "pron": null,
+    "note": null,
+    "section": "Places"
+   },
+   {
+    "en": "Heritage site",
+    "t": "Ebe ihe nketa ▶️ⓘ( Ee -BAY e-hay nke- ta)",
+    "pron": null,
+    "note": null,
+    "section": "Places"
+   },
+   {
+    "en": "Saloon",
+    "t": "Ebe ndozi isi ▶️ⓘ",
+    "pron": "Ee-Bay ndo-zee-isee",
+    "note": null,
+    "section": "Places"
+   },
+   {
+    "en": "Mountain",
+    "t": "Ugwu ukwu ▶️ⓘ",
+    "pron": "oo-gwoo u-KWU",
+    "note": null,
+    "section": "Places"
+   },
+   {
+    "en": "Government House",
+    "t": "Ụlọ Gọọmentị ▶️ⓘ",
+    "pron": "U-law Goo-ment",
+    "note": null,
+    "section": "Places"
+   },
+   {
+    "en": "Legislative House",
+    "t": "Ụlọ Ọmeiwu ▶️ⓘ",
+    "pron": "U-law O- me eWUH",
+    "note": null,
+    "section": "Places"
+   },
+   {
+    "en": "River",
+    "t": "Osimiri ▶️ⓘ",
+    "pron": "oh-she-ME-RE",
+    "note": null,
+    "section": "Places"
+   },
+   {
+    "en": "Lake",
+    "t": "Ezu ▶️ⓘ",
+    "pron": "E-zuu",
+    "note": null,
+    "section": "Places"
+   },
+   {
+    "en": "Cemetery",
+    "t": "Ebe a na-eli ozu ▶️ⓘ",
+    "pron": "Ee-Bay A-NAH el-i oh-zu",
+    "note": null,
+    "section": "Places"
+   },
+   {
+    "en": "Court",
+    "t": "Ụlọ ikpe ▶️ⓘ",
+    "pron": "U-law ee-kpay",
+    "note": null,
+    "section": "Places"
+   },
+   {
+    "en": "Prison",
+    "t": "Ǹga ▶️ⓘ: Ụlọ mkpọrọ",
+    "pron": "n-ga / u-law m-kpor-ro",
+    "note": null,
+    "section": "Places"
+   },
+   {
+    "en": "Library",
+    "t": "Ọba akwụkwọ ▶️ⓘ",
+    "pron": "Or-bar a-kwu-kwor",
+    "note": null,
+    "section": "Places"
+   },
+   {
+    "en": "Restaurant",
+    "t": "Ụlọ oriri ▶️ⓘ: Ụlọ nri",
+    "pron": "U-law o-ri-ri / OOH-loh in-REE",
+    "note": null,
+    "section": "Places"
+   },
+   {
+    "en": "Cinema",
+    "t": "Ụlọ ihe nkiri ▶️ⓘ.",
+    "pron": "U-law e -hay- n-ke-ree",
+    "note": null,
+    "section": "Places"
+   },
+   {
+    "en": "Toilet",
+    "t": "Mkposi ▶️ⓘ",
+    "pron": "MM-PO-SEE",
+    "note": null,
+    "section": "Places"
+   },
+   {
+    "en": "Consulate",
+    "t": "kọnsuleeti ▶️ⓘ",
+    "pron": "Korn- Suu - late",
+    "note": null,
+    "section": "Places"
+   },
+   {
+    "en": "Zoo",
+    "t": "Zuu ▶️ⓘ ( Z-uuu)",
+    "pron": null,
+    "note": null,
+    "section": "Places"
+   },
+   {
+    "en": "Photo Studio",
+    "t": "Ụlọ esem foto ▶️ⓘ",
+    "pron": "U-law e-cee-m fo-to",
+    "note": null,
+    "section": "Places"
+   },
+   {
+    "en": "Shrine",
+    "t": "Ebenchụaja ▶️ⓘ",
+    "pron": "Ee-Bay mm-chu - ajar",
+    "note": null,
+    "section": "Places"
+   },
+   {
+    "en": "Village Square",
+    "t": "Ilo Obodo ▶️ⓘ",
+    "pron": "Ee-Lo Ob-o-door",
+    "note": null,
+    "section": "Places"
+   },
+   {
+    "en": "Desert",
+    "t": "Ọzara ▶️ⓘ",
+    "pron": "Or-zar-ra",
+    "note": null,
+    "section": "Places"
+   },
+   {
+    "en": "Beach",
+    "t": "Biichì ▶️ⓘ",
+    "pron": "Bee-chi",
+    "note": null,
+    "section": "Places"
+   },
+   {
+    "en": "Earthquake",
+    "t": "Ala ọmajiji ▶️ⓘ",
+    "pron": "Alar-omar-ji-ji",
+    "note": null,
+    "section": "Places"
+   },
+   {
+    "en": "Volcano mountain",
+    "t": "Ugwu mgbawa ▶️ⓘ(oo-gwoo mgba-wa)",
+    "pron": null,
+    "note": null,
+    "section": "Places"
+   },
+   {
+    "en": "Bookshop",
+    "t": "Ụlọ ahịa ore akwụkwọ ▶️ⓘ",
+    "pron": "U-law ah-ia o-re a-kwu-kwor",
+    "note": null,
+    "section": "Places"
+   },
+   {
+    "en": "1 One",
+    "t": "Ótù/Ófù ▶ⓘ",
+    "pron": "OH-too/OH-foo",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2 Two",
+    "t": "Àbụ́ọ́▶ⓘ",
+    "pron": "ah[ae]-BWORE",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "3 Three",
+    "t": "Àtọ́▶ⓘ",
+    "pron": "ah[ae]-TOH",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "4 Four",
+    "t": "Ànọ́▶ⓘ",
+    "pron": "ah-NAW",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "5 Five",
+    "t": "Ìsé▶ⓘ (ee-SEH)",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "6 Six",
+    "t": "Ìsîi▶ⓘ",
+    "pron": "ee-SEA",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "7 Seven",
+    "t": "Àsâ▶ⓘ",
+    "pron": "ah[ae]-SAH-ah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "8 Eight",
+    "t": "Àsátọ́▶ⓘ",
+    "pron": "ah[ae]-SAH-TAW",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "9 Nine",
+    "t": "Ìtôlú /Ìtenani▶ⓘ /(ee-TAE-naH-ni)",
+    "pron": "ee-TOE-LOO",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10 Ten",
+    "t": "Ìrí▶ⓘ",
+    "pron": "ee-R[L]EE",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "11 Eleven",
+    "t": "Ìrí nà ótù▶ⓘ",
+    "pron": "ee-R[L]EE nah OH-too",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "12 Twelve",
+    "t": "Ìrí nà àbụ́ọ́▶ⓘ",
+    "pron": "ee-R[L]EE nah ah-BWORE",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "13 Thirteen",
+    "t": "Ìrí nà àtọ́▶ⓘ",
+    "pron": "ee-R[L]EE nah ah-TOH",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "14 Fourteen",
+    "t": "Ìrí nà ànọ́ ▶ⓘ",
+    "pron": "ee-R[L]EE nah ah-NAW",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "15 Fifteen",
+    "t": "Ìrí nà isé ▶ⓘ",
+    "pron": "ee-R[L]EE nah ee-SAY",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "16 Sixteen",
+    "t": "Ìrí nà ìsiî ▶ⓘ",
+    "pron": "ee-R[L]EE nah ee-SEE-e",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "17 Seventeen",
+    "t": "Ìrí nà àsâ ▶ⓘ",
+    "pron": "ee-R[L]EE nah ah-SAH-ah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "18 Eighteen",
+    "t": "Ìrí nà àsátọ́ ▶ⓘ",
+    "pron": "ee-R[L]EE nah ah-SAH-toh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "19 Nineteen",
+    "t": "Ìrí nà Ìtôlú ▶ⓘ",
+    "pron": "ee-R[L]EE nah ee-TOE-LOO",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "20 Twenty",
+    "t": "Ìrí àbụ́ọ́ / Ọ́gụ́ ▶ⓘ",
+    "pron": "ee-REE ah-BWORE / AW-GUH",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "21 Twenty one",
+    "t": "Ìrí àbụ́ọ́ na ótù ▶ⓘ",
+    "pron": "ee-REE ah-BWORE nah OH-too",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "22 Twenty two",
+    "t": "Ìrí àbụ́ọ́ na àbụ́ọ́ ▶ⓘ",
+    "pron": "ee-REE ah-BWORE nah ah-BWORE",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "23 Twenty three",
+    "t": "Ìrí àbụ́ọ́ na àtọ́ ▶ⓘ",
+    "pron": "ee-REE ah-BWORE nah ah-TOH",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "24 Twenty four",
+    "t": "Iri abụọ na anọ ▶ⓘ",
+    "pron": "ee-REE ah-BWORE nah ah-TOH",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "25 Twenty five",
+    "t": "Iri abụọ na ise ▶ⓘ",
+    "pron": "ee-REE ah-BWORE nah ee-SAY",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "26 Twenty six",
+    "t": "Iri abụọ na isii ▶ⓘ",
+    "pron": "ee-REE ah-BWORE nah ee-SEE-e",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "27 Twenty seven",
+    "t": "Iri abụọ na asaa ▶ⓘ",
+    "pron": "ee-REE ah-BWORE nah ah-SAH-ah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "28 Twenty eight",
+    "t": "Iri abụọ na asatọ ▶ⓘ",
+    "pron": "ee-REE ah-BWORE nah ah-SAH-toh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "29 Twenty nine",
+    "t": "Iri abụọ na itoolu ▶ⓘ",
+    "pron": "ee-REE ah-BWORE nah ee-TOE-LOO",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "30 Thirty",
+    "t": "Ìrí àtọ́ ▶ⓘ",
+    "pron": "ee-REE ah-TOH",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "35 Thirty five",
+    "t": "Iri atọ na ise ▶ⓘ",
+    "pron": "ee-REE ah-TOH nah ee-SAY",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "40 Forty",
+    "t": "Ìrí ànọ́ / Ọ́gụ́ àbụ́ọ́ ▶ⓘ",
+    "pron": "ee-REE ah-NAW / AW-GUH ah-BWORE",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "50 Fifty",
+    "t": "Ìrí ìsé ▶ⓘ",
+    "pron": "ee-REE ee-SAY",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "60 Sixty",
+    "t": "Ìrí ìsî ▶ⓘ",
+    "pron": "ee-REE EE-SEE-e",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "70 Seventy",
+    "t": "Ìrí àsâ ▶ⓘ",
+    "pron": "ee-REE ah-SAH-ah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "80 Eighty",
+    "t": "Ìrí àsátọ́ ▶ⓘ",
+    "pron": "ee-REE ah-SAH-toh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "90 Ninety",
+    "t": "Ìrí Ìtôlú ▶ⓘ",
+    "pron": "ee-REE ee-TOE-LOO",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100 Hundred",
+    "t": "Ńnárị́ / Ọ́gụ́ ìsé ▶ⓘ",
+    "pron": "IN-NAH-REE / AW-GUH ee-SAY",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "200 Two hundred",
+    "t": "Ńnárị́ àbụ́ọ́ ▶ⓘ",
+    "pron": "IN-NAH-REE ah-BWORE",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "300 Three hundred",
+    "t": "Ńnárị́ àtọ́ ▶ⓘ",
+    "pron": "IN-NAH-REE ah-TOH",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "400 Four hundred",
+    "t": "Ńnárị́ ànọ́ / Ńnụ̀ ▶ⓘ",
+    "pron": "IN-NAH-REE ah-NAW / IN-nuh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "500 Five Hundred",
+    "t": "Narị ise ▶ⓘ",
+    "pron": "IN-NAH-REE ee-SAY",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "600 Six Hundred",
+    "t": "Nari isii ▶ⓘ",
+    "pron": "IN-NAH-REE ee-SEE-e",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "700 Seven Hundred",
+    "t": "Narị asaa ▶ⓘ",
+    "pron": "IN-NAH-REE ah-SAH-ah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "800 Eight Hundred",
+    "t": "Narị asatọ ▶ⓘ",
+    "pron": "IN-NAH-REE ah-SAH-toh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "900 Nine Hundred",
+    "t": "Narị itoolu ▶ⓘ",
+    "pron": "IN-NAH-REE ee-TOE-LOO",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1000 Thousand",
+    "t": "Púkú ▶ⓘ",
+    "pron": "POO-KOO",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2000 Two Thousand",
+    "t": "Púkú àbụ́ọ́ ▶ⓘ",
+    "pron": "POO-KOO ah-BWORE",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "3000 Three Thousand",
+    "t": "Púkú àtọ́ ▶ⓘ",
+    "pron": "POO-KOO ah-TOH",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10,000 Ten Thousand",
+    "t": "Púkú ìrí ▶ⓘ",
+    "pron": "POO-KOO ee-RE",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100,000 A hundred thousand",
+    "t": "Púkú ńnárí ▶ⓘ",
+    "pron": "POO-KOO IN-NAH-REE",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000 Million",
+    "t": "Ńdè ▶ⓘ",
+    "pron": "IN-day",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100,000,000 A hundred million",
+    "t": "Ńdè ńnárí▶ⓘ",
+    "pron": "IN-day IN-NAH-REE",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000,000 Billion",
+    "t": "Ìjérí ▶ⓘ:",
+    "pron": "ee-JAY-REE",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "time",
+    "t": "ógè▶ⓘ",
+    "pron": "OH-Gay",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "now",
+    "t": "ùgbúà▶ⓘ / kita▶ⓘ / (kee-TAH)",
+    "pron": "oog-BU-wa",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "later",
+    "t": "ómésiá▶ⓘ",
+    "pron": "OH-MEH-SEE-YAH",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "before",
+    "t": "na mbụ▶ⓘ",
+    "pron": "nah-M-BUH",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "daily",
+    "t": "dā▶ⓘ",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "morning",
+    "t": "ụ̀tútụ̀▶ⓘ",
+    "pron": "ooh-TUH-tuh",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "afternoon",
+    "t": "èhíhìè▶ⓘ",
+    "pron": null,
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "evening",
+    "t": "ḿgbèdè▶ⓘ",
+    "pron": "IM-beh-deh",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "dusk",
+    "t": "ùrúlúchí▶ⓘ",
+    "pron": "oo-ROO-LOO-CHEE",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "night",
+    "t": "ábàlì▶ⓘ",
+    "pron": "AH-bah-lee",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "What time is it?",
+    "t": "Gịnị na-akụ?▶ⓘ",
+    "pron": "GIE-ni- kwu",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "sunrise",
+    "t": "owuwa anyanwụ▶ⓘ",
+    "pron": "or-woo-wa ahh-nee-ya-woo",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "sunset",
+    "t": "odida anyanwụ▶ⓘ",
+    "pron": "or-dee-dar ahh-nee-ya-woo",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "tomorrow morning",
+    "t": "ụtụtụ echi▶ⓘ",
+    "pron": "oo-TOO-too AY-CHEE",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "this morning",
+    "t": "ụtụtụ a▶ⓘ",
+    "pron": "oo-TOO-too ar",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "yesterday morning",
+    "t": "ụtụtụ ụnyaahụ▶ⓘ",
+    "pron": "oo-TOO-too OON-YAH-HOO",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "in the morning",
+    "t": "n'ụtụtụ▶ⓘ",
+    "pron": "nah oo-TOO-too",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "Clock",
+    "t": "Élékéré ▶ⓘ",
+    "pron": "AY-LAY-KAY-REH",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "six o'clock in the morning",
+    "t": "élékéré ìsî nà ụ̀tụ́tụ̀ ▶ⓘ",
+    "pron": "AY-LAY-KAY-REH ee-Si- nah oo-TU-tu",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "nine o'clock AM",
+    "t": "élékéré ìtôlú nà ụtútụ ▶ⓘ",
+    "pron": "E-LEY-KE-RE ee-TOE-Lu na oo-TUO-tuo",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "noon",
+    "t": "èhíhìè nàbọ ▶ⓘ",
+    "pron": "ey-HEE-hee-yay nah-BOH",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "one o'clock PM",
+    "t": "élékéré ótù ▶ⓘ",
+    "pron": "È-LEY-KE-RE O-tuo",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock PM",
+    "t": "élékéré abuọ nàbò ▶ⓘ",
+    "pron": "AY-LAY-KAY-REH ah-BWORE nah-BOH",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "three o'clock PM",
+    "t": "élékéré atọ ▶ⓘ",
+    "pron": "AY-LAY-KAY-REH ah-atọ",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "midnight",
+    "t": "ètítì ábàlì ▶ⓘ: ime abalị ▶ⓘ (ee-may AH-bah-lee)",
+    "pron": "ay-Ti-Ti-A-bali",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "Second",
+    "t": "Ńkéjì: timkọm",
+    "pron": "IN-KAY-jee / TEEM-come",
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "Minute",
+    "t": "Mkpìlìkpì ógè: nkeji",
+    "pron": "im-pee-lee-pee OH-gey / IN-KAY-jee",
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "Hour",
+    "t": "Àmànị̀: elekere (AY-LAY-KAY-REH)",
+    "pron": "ah-mah-nee",
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "Day",
+    "t": "Ụ́bọ̀chị̀",
+    "pron": "OO-boh-chee",
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "Week",
+    "t": "Ízù: izuka",
+    "pron": "EE-zoo / EE-zoo-kah",
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "Month",
+    "t": "Ọ́nwạ́",
+    "pron": "AW-WAH",
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "Year",
+    "t": "Áfọ̀",
+    "pron": "AH-fore",
+    "note": null,
+    "section": "Duration"
+   },
+   {
+    "en": "àfọ̀/àhọ̀",
+    "t": "corresponding to the north",
+    "pron": null,
+    "note": "ah-four",
+    "section": "Days"
+   },
+   {
+    "en": "ǹkwọ́",
+    "t": "corresponding to the south",
+    "pron": null,
+    "note": "in-KWOR",
+    "section": "Days"
+   },
+   {
+    "en": "èké",
+    "t": "corresponding to the east",
+    "pron": null,
+    "note": "ay-KAY",
+    "section": "Days"
+   },
+   {
+    "en": "órìè / óyè",
+    "t": "corresponding to the west",
+    "pron": null,
+    "note": "OH-ree-yeah",
+    "section": "Days"
+   },
+   {
+    "en": "today",
+    "t": "tâ, ụ́bọ̀chị̀ tâ",
+    "pron": "TAH, OO-boh-chi TAH",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "yesterday",
+    "t": "ńnyáfụ̀, chí láránị́: ụnyaahụ (OON-YAH-HOO)",
+    "pron": "IN-YAH-fuh, CHI LAH-RAH-NEE",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "tomorrow",
+    "t": "échí",
+    "pron": "AY-CHEE",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "this week",
+    "t": "ízù ǹkâ",
+    "pron": "EE-zoo in-KAH",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "last week",
+    "t": "ízù láránị́",
+    "pron": "EE-zoo LAH-RAH-NEE",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "last night",
+    "t": "abalị gara aga",
+    "pron": "ah-bah-lee ga-ra a-ga",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "tonight",
+    "t": "n’abalị taa",
+    "pron": "nah-bah-lee tar",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "next week",
+    "t": "izù nabia",
+    "pron": "ee-ZOO nah-BYAH",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "weekend",
+    "t": "ngwụchaizuka",
+    "pron": "n-gwoo-cha-ee-ZOO-KAH",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "future",
+    "t": "ọdịnihu",
+    "pron": "or-dee-nee-hoo",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "present",
+    "t": "ugbu a",
+    "pron": "oo-gboo-ar",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "past",
+    "t": "gara aga",
+    "pron": "gah-rah-ar-gah",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Sunday",
+    "t": "Ụbọchị úkà",
+    "pron": "oo-BOH-chi oo-KAH",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Monday",
+    "t": "Mondè",
+    "pron": "MOHN-dae",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Tuesday",
+    "t": "Tuzde",
+    "pron": "toos-dae",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Wednesday",
+    "t": "Wensde",
+    "pron": "WENS-dae",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Thursday",
+    "t": "Tosdè",
+    "pron": "TOHS-dae",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Friday",
+    "t": "Fraidè",
+    "pron": "FRY-dae",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Saturday",
+    "t": "Satode",
+    "pron": "SAHT-dae",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Months",
+    "t": "Gregorian equivalent",
+    "pron": null,
+    "note": "Ọ́nwạ́",
+    "section": "Months"
+   },
+   {
+    "en": "Ọ́nwạ́ M̀bụ́ ▶ⓘ",
+    "t": "3rd week of February",
+    "pron": null,
+    "note": "AW-WAH mm-BOO",
+    "section": "Months"
+   },
+   {
+    "en": "Ọ́nwạ́ Àbụ́ọ́ ▶ⓘ",
+    "t": "March",
+    "pron": null,
+    "note": "AW-WAH ah-BWORE",
+    "section": "Months"
+   },
+   {
+    "en": "Ọ́nwạ́ Ífé Èké ▶ⓘ",
+    "t": "April",
+    "pron": null,
+    "note": "AW-WAH EE-fay ay-KAY",
+    "section": "Months"
+   },
+   {
+    "en": "Ọ́nwạ́ Ànọ́ ▶ⓘ",
+    "t": "May",
+    "pron": null,
+    "note": "AW-WAH ah-NAW",
+    "section": "Months"
+   },
+   {
+    "en": "Ọ́nwạ́ Ágwụ́ ▶ⓘ",
+    "t": "June",
+    "pron": null,
+    "note": "AW-WAH AHG-WOO",
+    "section": "Months"
+   },
+   {
+    "en": "Ọ́nwạ́ Íféjíọ́kụ́ ▶ⓘ",
+    "t": "July",
+    "pron": null,
+    "note": "AW-WAH EE-FAY-JEE-AW-KOO",
+    "section": "Months"
+   },
+   {
+    "en": "Ọ́nwạ́ Alọm Chi ▶ⓘ",
+    "t": "August to early September",
+    "pron": null,
+    "note": "AW-WAH AH-LOHM chi",
+    "section": "Months"
+   },
+   {
+    "en": "Ọ́nwạ́ Ilo Mmụọ ▶ⓘ",
+    "t": "Late September",
+    "pron": null,
+    "note": "AW-WAH EE-low MM-MORE",
+    "section": "Months"
+   },
+   {
+    "en": "Ọ́nwạ́ Ànà ▶ⓘ",
+    "t": "October",
+    "pron": null,
+    "note": "AW-WAH ah-nah",
+    "section": "Months"
+   },
+   {
+    "en": "Ọ́nwạ́ Ókíké ▶ⓘ",
+    "t": "Early November",
+    "pron": null,
+    "note": "AW-WAH OH-kEE-kAY",
+    "section": "Months"
+   },
+   {
+    "en": "Ọ́nwạ́ Ájânà ▶ⓘ",
+    "t": "Late November",
+    "pron": null,
+    "note": "AW-WAH AH-JAH-nah",
+    "section": "Months"
+   },
+   {
+    "en": "Ọ́nwạ́ Ede Ajana ▶ⓘ",
+    "t": "Late November to December",
+    "pron": null,
+    "note": "AW-WAH AY-DAY ah-jah nah",
+    "section": "Months"
+   },
+   {
+    "en": "Ọ́nwạ́ Ụzọ Alụsị ▶ⓘ",
+    "t": "January to Early February",
+    "pron": null,
+    "note": "AW-WAH oo-ZOR AH-LUH-SEE",
+    "section": "Months"
+   },
+   {
+    "en": "January",
+    "t": "Ọ́nwạ́ M̀bụ́▶ⓘ, Januari",
+    "pron": "AW-WAH mm-BOO, JAH-noo-wa-ree",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "February",
+    "t": "Ọnwa Abuọ▶ⓘ, Febureri",
+    "pron": "AW-WAH ah-BWORE, FEH-boo-way-ree",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "March",
+    "t": "Ọnwa Àtọ▶ⓘ, Machi",
+    "pron": "AW-WAH ah-TOH, MAH-chi",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "April",
+    "t": "Ọnwa Ànọ▶ⓘ, Eprulu",
+    "pron": "AW-WAH ah-NORE, AY-prool-oo",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "May",
+    "t": "Ọnwa Ise▶ⓘ, Me",
+    "pron": "AW-WAH ee-SAY, MEH",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "June",
+    "t": "Ọnwa Ishii▶ⓘ, Jun",
+    "pron": "AW-WAH EE-SHE-e, JOON",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "July",
+    "t": "Ọnwa Asaa▶ⓘ, Julai",
+    "pron": "AW-WAH ah-SAH-ah, JOO-lai",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "August",
+    "t": "Ọnwa Asatọ▶ⓘ, Ogost",
+    "pron": "AW-WAH ah-SAH-toh, AW-gost",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "September",
+    "t": "Ọnwa Itoolu▶ⓘ, Seputemba",
+    "pron": "AW-WAH ee-TOE-LOO, SEP-tehm-BAH",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "October",
+    "t": "Ọnwa Iri▶ⓘ, Oktoba",
+    "pron": "AW-WAH ee-REE, OK-toe-BAH",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "November",
+    "t": "Ọnwa Iri na Ótu▶ⓘ, Novemba",
+    "pron": "AW-WAH ee-REE nah OH-too, NO-vehm-BAH",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "December",
+    "t": "Ọnwa Iri na Abuọ▶ⓘ, Disemba",
+    "pron": "AW-WAH ee-REE nah ah-BWORE, DEE-sem-bah",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "Rainy season",
+    "t": "Ùdù ḿmírí (udu me ri)",
+    "pron": null,
+    "note": null,
+    "section": "Seasons"
+   },
+   {
+    "en": "Dry season",
+    "t": "Ọ́kọ́chì (o call chi)",
+    "pron": null,
+    "note": null,
+    "section": "Seasons"
+   },
+   {
+    "en": "harmattan",
+    "t": "ụ́gụ̀rụ̀",
+    "pron": "OO-goo-loo",
+    "note": null,
+    "section": "Seasons"
+   },
+   {
+    "en": "Year",
+    "t": "Áfọ̀: Ahö",
+    "pron": "AH-for / AH-hor",
+    "note": null,
+    "section": "Writing times and dates"
+   },
+   {
+    "en": "Decade",
+    "t": "Áfọ̀ ìrí: Ahö ìrí (AH-hor ee-REE)",
+    "pron": "AH-for ee-REE",
+    "note": null,
+    "section": "Writing times and dates"
+   },
+   {
+    "en": "Century",
+    "t": "óchíê",
+    "pron": "oh-CHAIR",
+    "note": null,
+    "section": "Writing times and dates"
+   },
+   {
+    "en": "next year",
+    "t": "afọ n’abịa abịa",
+    "pron": "AH-for na-bee-ya abee-ya",
+    "note": null,
+    "section": "Writing times and dates"
+   },
+   {
+    "en": "last year",
+    "t": "afọ gara aga",
+    "pron": "AH-for gah-ra agah",
+    "note": null,
+    "section": "Writing times and dates"
+   },
+   {
+    "en": "this year",
+    "t": "afọ a",
+    "pron": "AH-for ah",
+    "note": null,
+    "section": "Writing times and dates"
+   },
+   {
+    "en": "colour attribute, emit",
+    "t": "chä ▶️ⓘ",
+    "pron": "CHAH",
+    "note": "v.",
+    "section": "Colours"
+   },
+   {
+    "en": "It is...",
+    "t": "Ọ́ dị̀ ▶️ⓘ...",
+    "pron": "AW dee",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "To dye cloth...",
+    "t": "Isiji akwa ▶️ⓘ...",
+    "pron": "I-si-ji-A-kwa",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "It is coloured...",
+    "t": "Ọ́ nà chá ▶️ⓘ...",
+    "pron": "AW na CHAH",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "It is fading...",
+    "t": "Ọ́ nà-eme nchagha▶️ⓘ...",
+    "pron": "AW na-eme NCHAGHA",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "black",
+    "t": "ójī ▶️ⓘ",
+    "pron": "OH-JEE",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "white",
+    "t": "ọ̀chá ▶️ⓘ",
+    "pron": "aw-CHA",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "gray",
+    "t": "ntụ ntụ, ▶️ⓘgre",
+    "pron": "in-TOO in-TOO, GREY",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "red",
+    "t": "mmẹ̀-mmẹ̀,▶️ⓘ úhìè",
+    "pron": "m-MEH-m-MEH, OO-hee-ye",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "pink",
+    "t": "iriīrē▶️ⓘ",
+    "pron": "I-ri-īrē",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "blue",
+    "t": "àlùlù,▶️ⓘ blú",
+    "pron": "ah-loo-loo, BLOO",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "yellow",
+    "t": "èdò,▶️ⓘ ògùlù, yélò",
+    "pron": "ey-doe, OH-goo-loo, YEAR-loe",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "green",
+    "t": "ńdụ̀-ńdụ̀▶️ⓘ",
+    "pron": "IN-doo-IN-doo",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "orange",
+    "t": "ḿmánụ́ ḿmánụ́,▶️ⓘ órènjì",
+    "pron": "AW-cha MM-MAH-NOO MM-MAH-NOO, OH-rehn-jee",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "purple",
+    "t": "òdòdò ▶️ⓘ",
+    "pron": "oh-doe-doe",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "brown",
+    "t": "ńchárá,▶️ⓘbùráùnù",
+    "pron": "IN-CHA-RA, AKH-pah-im-manu, bu-RAWN-noo",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "bright",
+    "t": "gbuke ▶️ⓘ",
+    "pron": "GB-U-ke",
+    "note": null,
+    "section": "Colours"
+   },
+   {
+    "en": "parents",
+    "t": "nne na nna▶ⓘ",
+    "pron": "N-nay na N-na",
+    "note": null,
+    "section": "Family/friends"
+   },
+   {
+    "en": "Father",
+    "t": "Ńnà▶ⓘ",
+    "pron": "N-na",
+    "note": null,
+    "section": "Family/friends"
+   },
+   {
+    "en": "Mother",
+    "t": "Ńnẹ́▶ⓘ",
+    "pron": "N-Nay",
+    "note": null,
+    "section": "Family/friends"
+   },
+   {
+    "en": "Older brother/sister",
+    "t": "nwanne Ukwù▶ⓘ",
+    "pron": null,
+    "note": null,
+    "section": "Family/friends"
+   },
+   {
+    "en": "Younger brother",
+    "t": "Nwáńnẹ́ḿ nwōké ńtà▶ⓘ",
+    "pron": "WA-NEM Wo-KAY N-tah",
+    "note": null,
+    "section": "Family/friends"
+   },
+   {
+    "en": "Younger sister",
+    "t": "Nwáńnẹ́ḿ nwânyị̀ ńtà▶ⓘ:",
+    "pron": "WA-M-nem WA-nyii N-tah",
+    "note": null,
+    "section": "Family/friends"
+   },
+   {
+    "en": "young man",
+    "t": "okorọbia▶ⓘ",
+    "pron": "OH-ko-ró-ò-beà",
+    "note": null,
+    "section": "Family/friends"
+   },
+   {
+    "en": "young lady",
+    "t": "agbọghọ▶ⓘ",
+    "pron": "ah-gbo-hore",
+    "note": null,
+    "section": "Family/friends"
+   },
+   {
+    "en": "Siblings",
+    "t": "Nwanne▶ⓘ",
+    "pron": "WAHN-NEH",
+    "note": null,
+    "section": "Family/friends"
+   },
+   {
+    "en": "Grandfather",
+    "t": "Nna nna/nne▶ⓘ",
+    "pron": "NN-nah NN-nah/NN-NEH",
+    "note": null,
+    "section": "Family/friends"
+   },
+   {
+    "en": "Grandmother",
+    "t": "Ńnẹ́ ńnẹ́▶ⓘ",
+    "pron": "NN-NEH NN-NEH",
+    "note": null,
+    "section": "Family/friends"
+   },
+   {
+    "en": "Uncle",
+    "t": "dêdè / dê▶ⓘ",
+    "pron": "DEH-deh / DEH",
+    "note": null,
+    "section": "Family/friends"
+   },
+   {
+    "en": "Aunt",
+    "t": "Dâ, àntí▶ⓘ",
+    "pron": "DAH, ahn-TEE",
+    "note": null,
+    "section": "Family/friends"
+   },
+   {
+    "en": "Husband",
+    "t": "Dí▶ⓘ",
+    "pron": "DEE",
+    "note": null,
+    "section": "Family/friends"
+   },
+   {
+    "en": "Wife",
+    "t": "Nwínyè▶ⓘ::: Co- wife: (WEE-yay Dee)::: First wife: Nwanyị mbụ▶ⓘ (WEE-yay m boo)::: Second wife: Nwanyị nke abụọ▶ⓘ (WEE-yay nkay ah[ae]-BWORE:",
+    "pron": "WEE-yay",
+    "note": null,
+    "section": "Family/friends"
+   },
+   {
+    "en": "Child",
+    "t": "Nwa▶ⓘ",
+    "pron": "NWAH",
+    "note": null,
+    "section": "Family/friends"
+   },
+   {
+    "en": "cousin",
+    "t": "nwa nwanne nwoke/nwanyi▶ⓘ",
+    "pron": "NN-wah NN-wahn-nay NN-woe-kay/NN-wanyee",
+    "note": null,
+    "section": "Family/friends"
+   },
+   {
+    "en": "niece",
+    "t": "nwa nwanyị nwanne nwoke/nwanyi▶ⓘ",
+    "pron": "NN-wah NN-wanyee wan-nay woe-kay/wanyee",
+    "note": null,
+    "section": "Family/friends"
+   },
+   {
+    "en": "nephew",
+    "t": "nwa nwoke nwanne nwoke/nwanyi▶ⓘ",
+    "pron": "NN-wah NN-woe-kay wan-nay woe-kay/wanyee",
+    "note": null,
+    "section": "Family/friends"
+   },
+   {
+    "en": "twins",
+    "t": "ụmụ ejima▶ⓘ (U-muu AY-jee-mah)",
+    "pron": null,
+    "note": null,
+    "section": "Family/friends"
+   },
+   {
+    "en": "sister",
+    "t": "nwanne nwanyị▶ⓘ",
+    "pron": "nn-wahn-nay nn-wanyee",
+    "note": null,
+    "section": "Family/friends"
+   },
+   {
+    "en": "brother",
+    "t": "nwanne nwoke▶ⓘ",
+    "pron": "nn-wahn-nay nn-wokay",
+    "note": null,
+    "section": "Family/friends"
+   },
+   {
+    "en": "Son",
+    "t": "Nwá nwōké▶ⓘ",
+    "pron": "WAHM WOAH-KAY",
+    "note": null,
+    "section": "Family/friends"
+   },
+   {
+    "en": "Daughter",
+    "t": "Nwáḿ nwânyị̀▶ⓘ",
+    "pron": "WAHM WAHN-yee",
+    "note": null,
+    "section": "Family/friends"
+   },
+   {
+    "en": "First son",
+    "t": "Ọ́kpárá▶ⓘ",
+    "pron": "AWK-PAH-RAH",
+    "note": null,
+    "section": "Family/friends"
+   },
+   {
+    "en": "First daughter",
+    "t": "Àdá▶ⓘ",
+    "pron": "ah-DAH",
+    "note": null,
+    "section": "Family/friends"
+   },
+   {
+    "en": "Middle son",
+    "t": "Ụ̀lụ́▶ⓘ",
+    "pron": "ohh-LUH",
+    "note": null,
+    "section": "Family/friends"
+   },
+   {
+    "en": "Last child",
+    "t": "Ọ́dụ̀ nwá▶ⓘ",
+    "pron": "AW-doo WAH",
+    "note": null,
+    "section": "Family/friends"
+   },
+   {
+    "en": "Grandchild",
+    "t": "Nwá nwá▶ⓘ",
+    "pron": "WAH-WAH",
+    "note": null,
+    "section": "Family/friends"
+   },
+   {
+    "en": "In-law",
+    "t": "Ọ́gọ̀▶ⓘ",
+    "pron": "AW-gawh",
+    "note": null,
+    "section": "Family/friends"
+   },
+   {
+    "en": "mother in law",
+    "t": "nne di/nwunye▶ⓘ",
+    "pron": "NN-nay dee/NN-woo-yay",
+    "note": null,
+    "section": "Family/friends"
+   },
+   {
+    "en": "father in law",
+    "t": "nna di/nwunye▶ⓘ",
+    "pron": "NN-nah dee/NN-woo-yay",
+    "note": null,
+    "section": "Family/friends"
+   },
+   {
+    "en": "Daughter in law",
+    "t": "Nwunye nwa▶ⓘ",
+    "pron": "NWOO-nyah NWAH",
+    "note": null,
+    "section": "Family/friends"
+   },
+   {
+    "en": "Son-in-law",
+    "t": "Di nwa▶ⓘ",
+    "pron": "DEE NWAH",
+    "note": null,
+    "section": "Family/friends"
+   },
+   {
+    "en": "Kindred",
+    "t": "Ụmụnna▶ⓘ (OO-MOO-nn-nah)",
+    "pron": null,
+    "note": null,
+    "section": "Family/friends"
+   },
+   {
+    "en": "my child",
+    "t": "nwam▶ⓘ:::: Only Child: Ótù/Ófù nwa▶ⓘ (OH-too/OH-foo WAH)",
+    "pron": "NN-wam",
+    "note": null,
+    "section": "Family/friends"
+   },
+   {
+    "en": "Family",
+    "t": "Ezinụlọ▶ⓘ",
+    "pron": "A-ZEE-NUU-LORE",
+    "note": null,
+    "section": "Family/friends"
+   },
+   {
+    "en": "relatives",
+    "t": "ụmụnne▶ⓘ",
+    "pron": "OO-MOO-nn-nay",
+    "note": "mother’s side",
+    "section": "Family/friends"
+   },
+   {
+    "en": "relatives",
+    "t": "ụmụnna▶ⓘ",
+    "pron": "OO-MOO-nn-nah",
+    "note": "father’s side",
+    "section": "Family/friends"
+   },
+   {
+    "en": "friend",
+    "t": "enyi▶ⓘ",
+    "pron": "ay-nee",
+    "note": null,
+    "section": "Family/friends"
+   },
+   {
+    "en": "boyfriend/male friend",
+    "t": "enyi nwoke▶ⓘ",
+    "pron": "ay-nee nn-wokay",
+    "note": null,
+    "section": "Family/friends"
+   },
+   {
+    "en": "girlfriend/female friend",
+    "t": "enyi nwanyi▶ⓘ",
+    "pron": "ay-nee nn-wanyee",
+    "note": null,
+    "section": "Family/friends"
+   },
+   {
+    "en": "humans/human beings",
+    "t": "ndị mmadụ",
+    "pron": "nn-dee-ma-do",
+    "note": null,
+    "section": "People"
+   },
+   {
+    "en": "person",
+    "t": "mmadụ: onye",
+    "pron": "ma-do / Oo-nye",
+    "note": null,
+    "section": "People"
+   },
+   {
+    "en": "adults",
+    "t": "ndị okenye",
+    "pron": "nn-dee Oo-kay-nye",
+    "note": null,
+    "section": "People"
+   },
+   {
+    "en": "Igbo people",
+    "t": "Ndị Igbo",
+    "pron": "NN-DEE ee-gbo",
+    "note": null,
+    "section": "People"
+   },
+   {
+    "en": "Africans",
+    "t": "Ndị Afrika",
+    "pron": "NN-DEE a-fre-ca",
+    "note": null,
+    "section": "People"
+   },
+   {
+    "en": "Americans",
+    "t": "Ndị Emerika",
+    "pron": "NN-DEE ee-me-re-ca",
+    "note": null,
+    "section": "People"
+   },
+   {
+    "en": "Black person",
+    "t": "onye ojii",
+    "pron": "OH-nee-yay oh-jee",
+    "note": null,
+    "section": "People"
+   },
+   {
+    "en": "Black people",
+    "t": "Ndị ojii",
+    "pron": "NN-DEE oo-jee",
+    "note": null,
+    "section": "People"
+   },
+   {
+    "en": "White person/light skinned person",
+    "t": "onye ocha",
+    "pron": "OH-nee-yay or-cha",
+    "note": null,
+    "section": "People"
+   },
+   {
+    "en": "White people",
+    "t": "Ndị ọcha",
+    "pron": "NN-DEE or-cha",
+    "note": null,
+    "section": "People"
+   },
+   {
+    "en": "boss",
+    "t": "onye isi",
+    "pron": "OH-nee-yay EE-SEE",
+    "note": null,
+    "section": "People"
+   },
+   {
+    "en": "teacher",
+    "t": "onye nkụzị",
+    "pron": "OH-nee-yay nn-coo-zee",
+    "note": null,
+    "section": "People"
+   },
+   {
+    "en": "student",
+    "t": "nwa akwụkwọ: nwata akwụkwọ",
+    "pron": "nn-wah ah-kwoo-kwor / nn-wah-tah ah-kwoo-kwor",
+    "note": null,
+    "section": "People"
+   },
+   {
+    "en": "colleagues/coworkers",
+    "t": "ndị ọrụ",
+    "pron": "NN-DEE or-roo",
+    "note": null,
+    "section": "People"
+   },
+   {
+    "en": "Mrs.",
+    "t": "Lọlọ",
+    "pron": "LOR-lor",
+    "note": null,
+    "section": "People"
+   },
+   {
+    "en": "Mr./Mister",
+    "t": "Mazi",
+    "pron": "mah-zee",
+    "note": null,
+    "section": "People"
+   },
+   {
+    "en": "Children",
+    "t": "Ụmụaka",
+    "pron": "U-muu akar",
+    "note": null,
+    "section": "People"
+   },
+   {
+    "en": "Visitor",
+    "t": "Onye ọbịa",
+    "pron": "OH-nee-yay oo b-i-a",
+    "note": null,
+    "section": "People"
+   },
+   {
+    "en": "Nobody",
+    "t": "Onweghị onye",
+    "pron": "Oo- nwee-ghi- o-nye",
+    "note": null,
+    "section": "People"
+   },
+   {
+    "en": "Everybody",
+    "t": "Mmadụ nile",
+    "pron": "Mma-du ni-le",
+    "note": null,
+    "section": "People"
+   },
+   {
+    "en": "Identity",
+    "t": "Ihe eji amata",
+    "pron": "Ee hey ee-ji ama-tar",
+    "note": null,
+    "section": "People"
+   },
+   {
+    "en": "How much is a ticket to _____?",
+    "t": "Égó òlé ka tiketi nke na ga _____?▶ⓘ",
+    "pron": "AY-GO oh-LEY kah tee-keh-tee dih in-KAY nah gah",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "One ticket to _____, please.",
+    "t": "Nyem ótù tiket nke na ga _____, biko.▶ⓘ",
+    "pron": "YEHM OH-too TEE-keht in-KAY NAH GAH _____, BEE-COE",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where does this train/bus go?",
+    "t": "Ébé òlé ka ụgbo igwẹ/bosu nka na ga?▶ⓘ",
+    "pron": "AY-BOW-LAY kah oog-bow EE-GWEH/BOR-soo in-KAH nah GAH",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where is the train/bus to _____?",
+    "t": "Ébé òlé ka ụgbo igwẹ/bosu dị, nke na ga _____?▶ⓘ",
+    "pron": "AY-BOW-LAY kah oog-bow EE-GWEH/BOR-soo dee, in-KAY NAH GAH _____?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Does this train/bus stop in _____?",
+    "t": "Ụgbo igwẹ/bosu nka, ọ nà kúshí na _____?▶ⓘ",
+    "pron": "oog-bow EE-GWEH/BOR-soo in-KAH, aw nah KOO-SHEE nah _____?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "When does the train/bus for _____ leave?",
+    "t": "Mgbe òle ka ụgbo igwẹ/bosu nke na ga _____? nà fú?▶ⓘ",
+    "pron": "mm-beh OH-LAY kah oog-bow EE-GWEH/BOR-su in-KAY nah GAHH _____?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "When will this train/bus arrive in _____?",
+    "t": "Mgbe òle ka ụgbo igwẹ/bosu nkea ga eru _____?▶ⓘ:",
+    "pron": "mm-beh OH-LAY kah oog-bow EE-GWEH/BOR-su in-KAY GEE- ROO _____?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "road",
+    "t": "okporoụzọ▶ⓘ (o-KPO-roe-oo-zor): ụzọ▶ⓘ (oo-zor):",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "airplane/plane",
+    "t": "ụgbọ elu▶ⓘ (oo-gbor-ay-loo):",
+    "pron": null,
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "bike",
+    "t": "igwe▶ⓘ: Ọ́gbatumtum▶ⓘ",
+    "pron": "EE-gwe / OR-gbah-toom-toom",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "bicycle",
+    "t": "igwe▶ⓘ",
+    "pron": "EE-gwe",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "boat",
+    "t": "ụgbọ mmiri▶ⓘ",
+    "pron": "oo-gbor-mm-MEE-REE",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "bus",
+    "t": "bosu▶ⓘ: ụgbọ ala▶ⓘ (oo-gbor-ar-la)",
+    "pron": "BOR-su",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "train",
+    "t": "ụgbọ igwe▶ⓘ: ụgbọ oloko▶ⓘ:Lorry / gwongworo▶ⓘ / van / ụgbọ ibu▶ⓘ",
+    "pron": "oo-gbor-EE-gwe / oo-gbor-oh-low-co / gwon-gwo-roe / oo-gbor-EE-boo",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "car",
+    "t": "motò▶ⓘ",
+    "pron": "MOR-tor",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "up",
+    "t": "élú ▶ⓘ(A-Lu)",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "down",
+    "t": "nàlà ▶ⓘ",
+    "pron": "na-alah",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "atop",
+    "t": "nà élú ▶ⓘ",
+    "pron": "na A'-lu",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "under",
+    "t": "okpúrù ▶ⓘ",
+    "pron": "O-KPu-ru",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "front",
+    "t": "nà íshí, nà ihü ▶ⓘ",
+    "pron": "nah EE-SHEE, nah EE-HUE",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "back",
+    "t": "nà àzú ▶ⓘ:",
+    "pron": "nah-ah-ZOO",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "How do I get to?",
+    "t": "Òtùòlé kǎm gi rú? ▶ⓘ",
+    "pron": "oh-too-oh-LAY KAHM GEE-RUE",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the train station?",
+    "t": "...ébé ụ̀gbọ́ ígwè nà kụ́shị́? ▶ⓘ",
+    "pron": "AY-BAY oohg-BOW EE-gweh nah KOO-SHEE?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the bus station?",
+    "t": "...ébé bọ́s stéshọ̀n? ▶ⓘ",
+    "pron": "AY-BAY BOS STAY-shon?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the airport?",
+    "t": "... ẹ̄pọ̀tụ̀? ▶ⓘ",
+    "pron": "EH-poh-too?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...uptown?",
+    "t": "...énú ànị? ▶ⓘ",
+    "pron": "AY-NOO ah-nee",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...downtown?",
+    "t": "...àzú obodo? ▶ⓘ",
+    "pron": "ah-ZOO oh-bow-doe",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the youth hostel?",
+    "t": "...ụlọ úmù ndi yut? ▶ⓘ",
+    "pron": "ooh-loh OO-moo IN-DEE YOO-t",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the _____ hotel?",
+    "t": "...ébé hotel? ▶ⓘ",
+    "pron": "AY-BAY hoe-tell",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the American/Canadian/Australian/British consulate?",
+    "t": "...ébé ndi mbiàmbiá Amerika/Kanada/Ostrailia/Briten? ▶ⓘ",
+    "pron": "AY-BAY IN-DEE mm-byah-BYAH...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Where are there a lot of...",
+    "t": "Ébé olé kà Í gí nwétá óké... ▶ⓘ",
+    "pron": "AY-BAY oh-LAY kah EE GEE WEH-TAH O-KAY",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...hotels?",
+    "t": "...ébém gi hï?: ụlọ ọbịa ▶ⓘ",
+    "pron": "AY-BEHM GEE HEE / u-lore or-bi-ah",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...restaurants?",
+    "t": "...úlọ nri? ▶ⓘ",
+    "pron": "OOH-loh in-REE",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...bars?",
+    "t": "...úlọ mmányá? ▶ⓘ",
+    "pron": "OOH-loh IM-MAHN-YAH",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...sites to see?",
+    "t": "...ébé nlènlé kwánú? ▶ⓘ",
+    "pron": "AY-BAY in-lehn-LAY KWA-NOO",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Can you show me on the map?",
+    "t": "Ì gi zim òtú úzọ/map? ▶ⓘ",
+    "pron": "ee GEE zeem oh-TOO OO-zor/MAH-pu",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "street",
+    "t": "okpóló ilo ▶ⓘ",
+    "pron": "ohk-PO-LOK ee-LOW",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn right.",
+    "t": "Gbá na áká nri./Gba raitu.▶ⓘ",
+    "pron": "BAH nah AH-KAH REE./BAH RAI-too",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn left.",
+    "t": "Gbá na áká èkpè./Gba leftu.▶ⓘ",
+    "pron": "BAH nah AH-KAH ehk-peh./BAH LEHF-too",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "right",
+    "t": "áká nri, áká Ikéngà, raitu ▶ⓘ",
+    "pron": "AH-KAH REE, AH-KAH ee-ken-gah, RAI-too",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "left",
+    "t": "áká èkpè, leftu ▶ⓘ",
+    "pron": "AH-KAH ehk-pe, LEHF-too",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "straight ahead",
+    "t": "gàwá na ihü ▶ⓘ",
+    "pron": "gah-WAH nah EE-HUE",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "towards the _____",
+    "t": "nọ̀ nà ụ́zọ̀ ▶ⓘ:",
+    "pron": "noh nah OO-zor",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "past the _____",
+    "t": "gáfè ▶ⓘ(gah-feh)",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "before the",
+    "t": "nà ísí ▶ⓘ",
+    "pron": "nah EE-SEE",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Watch for the _____.",
+    "t": "Lèmá kwá ▶ⓘ",
+    "pron": "leh-MAH KWAH",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "intersection",
+    "t": "ábọ́, jonkshon ▶ⓘ",
+    "pron": "AH-BOH, JONK-shon",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "north",
+    "t": "òlìlé anyanwü, àfọ̀ ▶ⓘ",
+    "pron": "oh-lee-LAY AHN-YAH-WOO, ah-four",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "south",
+    "t": "nlédà anyanwü, ǹkwọ̀ ▶ⓘ",
+    "pron": "in-LAY-dah AHN-YAH-WOO, in-kwor",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "east",
+    "t": "ọwụwà anyanwü, èké ▶ⓘ",
+    "pron": "OH-WOO-WAH AHN-YAH-WOO, ay-KAY",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "west",
+    "t": "ọdịdà anyanwü, órìè ▶ⓘ",
+    "pron": "oh-dee-dah AHN-YAH-WOO, OH-ree-yeah",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "uphill",
+    "t": "élú ụ́gwụ ▶ⓘ(eh-lu -u-gwu )",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "downhill",
+    "t": "ụ́kwụ́ ụ́gwụ ▶ⓘ",
+    "pron": "OO-KWOO OO-GWOOH",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Start",
+    "t": "Bido ▶ⓘ(bee-DOH)",
+    "pron": null,
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Stop",
+    "t": "Kwụsị ▶ⓘ",
+    "pron": "kwu-shii",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Here is fine",
+    "t": "Ebe a dị mma ▶ⓘ",
+    "pron": "ay-bar dee mm-maa",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Taxi!",
+    "t": "Éess, Taịzi ▶ⓘ",
+    "pron": "AY-see, TAH-see",
+    "note": null,
+    "section": "Taxis"
+   },
+   {
+    "en": "I'm going to",
+    "t": "Ana m aga",
+    "pron": "Ah-na-mu-ah-ga",
+    "note": null,
+    "section": "Taxis"
+   },
+   {
+    "en": "Take me to _____, please.",
+    "t": "Wèrém gá _____, biko.",
+    "pron": "weh-re- mu-gah_____, bee-ko.",
+    "note": null,
+    "section": "Taxis"
+   },
+   {
+    "en": "How much does it cost to get to _____?",
+    "t": "Égóle kọ di Í jé _____?",
+    "pron": "AY-GO-LAY KOH dee EE JAY _____?",
+    "note": null,
+    "section": "Taxis"
+   },
+   {
+    "en": "Take me there, please.",
+    "t": "Wèrém jé ébé áhü, biko.",
+    "pron": "way-REHM JAY AY-BAY AH-hoo, BEE-COE.",
+    "note": null,
+    "section": "Taxis"
+   },
+   {
+    "en": "Take me to ______",
+    "t": "Bùga m _____",
+    "pron": null,
+    "note": null,
+    "section": "Taxis"
+   },
+   {
+    "en": "Go to ______",
+    "t": "Gaa ________",
+    "pron": "Gah",
+    "note": null,
+    "section": "Taxis"
+   },
+   {
+    "en": "Go straight __________",
+    "t": "Gaa n'ihu __________",
+    "pron": "gaa n EE-hoo",
+    "note": null,
+    "section": "Taxis"
+   },
+   {
+    "en": "how much is the fare?__________",
+    "t": "onu ego ole? __________",
+    "pron": "OH-noo eh-go OH-leh",
+    "note": null,
+    "section": "Taxis"
+   },
+   {
+    "en": "pay the fare ________",
+    "t": "kwuo ego",
+    "pron": "kwoh eh-go",
+    "note": null,
+    "section": "Taxis"
+   },
+   {
+    "en": "Are you going? ________",
+    "t": "Ị na-aga?",
+    "pron": "E na-aga",
+    "note": null,
+    "section": "Taxis"
+   },
+   {
+    "en": "Do you have any rooms available?",
+    "t": "I nwere ụla di?",
+    "pron": "EE weh-reh oo-lah dee?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "How much is a room for one person/two people?",
+    "t": "Egole kọ di maka ótu madu/madu abụo?",
+    "pron": "AY-GO-LAY core dee mah-kah OH-too MAH-doo/MAH-doo ah-bu-wor?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Does the room come with...",
+    "t": "... ọ di na ụla?",
+    "pron": "aw dee na oo-lah?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bedsheets?",
+    "t": "...ákwà àkwà edinà?",
+    "pron": "AH-KWAH ah-kwah EH-dee-nah?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a bathroom?",
+    "t": "...ụlà I sa ahu?",
+    "pron": "OO-lah EE SAH ah-HOO?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a telephone?",
+    "t": "...telefonu?",
+    "pron": "teh-leh-fo-nu?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a TV?",
+    "t": "...Tivi?",
+    "pron": "TEE-vee?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "May I see the room first?",
+    "t": "I nweriki hu ụla nke na otu mgbe?",
+    "pron": "ee weh-REE-KEE HUH oo-lah nn-kay na OH-too mm-gbay?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have anything quieter?",
+    "t": "I nwere ihe dajụgo?",
+    "pron": "EE weh-reh EE-HEE-NYEH DAH-JOO-GO?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bigger?",
+    "t": "...ukwu?",
+    "pron": "OO-KWOO?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cleaner?",
+    "t": "...di ọcha?",
+    "pron": "DEE aw-CHA?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cheaper?",
+    "t": "...di ọnu ànì?",
+    "pron": "DEE aw-NOO ah-nee?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "Ngwanu, kam wèré ya.",
+    "pron": "NN-GWA-NOO, KAHM way-RAY YAH",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I will stay for _____ night(s).",
+    "t": "M gi nọ nga ábàli rúrú _____.",
+    "pron": "MM GEE NORE nn-GAH AH-bah-lee ROO-ROO _____.",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you suggest another hotel?",
+    "t": "Ọ di hotelu ozor?",
+    "pron": "aw dee hpe-TEH-loo aw-ZOR?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have a safe?",
+    "t": "I nwèrè ebe ha na kpachi ihe ndi madu?",
+    "pron": "ee weh-reh AY-BAY HAH nah PAH-CHI EE-HEE-NYE NN-DEE MAH-doo",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...lockers?",
+    "t": "...akpata mgbachi?",
+    "pron": "...ahk-kpah-tah mm-bah-chi?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Is breakfast/supper included?",
+    "t": "azị ùtútù/nni anyasi ọ di?",
+    "pron": "AH-ZI ooh-TOO-tuh/NN-NI ah-nya-see aw dee?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "What time is breakfast/supper?",
+    "t": "Mgbe ole ka ha ne weta azị ùtútù/nni anyasi?",
+    "pron": "MM-beh oh-LAY kah HAH nay WEY-TAH ah-zee ooh-TOO-tuh/NN-NI ah-nya-see aw dee?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Please clean my room.",
+    "t": "Hicha ụlam biko.",
+    "pron": "hee-CHAH oo-lah BEE-coe",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you wake me at _____?",
+    "t": "I nweriki kpọtem na _____?",
+    "pron": "ee weh-REE-KEE POH-TEHM nah...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I will leave very early",
+    "t": "M gà-ama ụ́zọ́",
+    "pron": "M GAH-AMAH uzor",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I want to check out.",
+    "t": "M chori chekuwe awutu.",
+    "pron": "MM chore-REE CHAY-KWOO AHW-too",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I want to see your boss/manager",
+    "t": "Achọrọ m ịhụ onyeisi gị",
+    "pron": "AH-CHORE-RUM ee-hu oh-nyay ee-see gị",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you accept American/Australian/Canadian dollars?",
+    "t": "I na ná dọla ndi Amerika/Ostreliya/Kanada?",
+    "pron": "ee nah NAH-RAH DOH-lah IN-DEE...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept British pounds?",
+    "t": "I na nárá pandu ndi Buriten?",
+    "pron": "ee nah NAH-RAH PAHN-deu IN-DEE boo-REE-ten?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept credit cards?",
+    "t": "I na nárá kuredit kadu?",
+    "pron": "ee nah NAH-RAH keu-REH-DEET KAH-deu?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change money for me?",
+    "t": "I na tuwari ego?",
+    "pron": "ee nah TOO-WAH-REE AY-GO?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get money changed?",
+    "t": "Ebe ole ka ha na tuwari ego?",
+    "pron": "eh-BOW-LAY kah HA nah TOO-WAH-REE AY-GO?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change a traveler's check for me?",
+    "t": "I nweriki gbanwe cheki turavulas nkem?",
+    "pron": "ee weh-REE-KEE BAH-WEH CHAY-kee too-RAH-VEU-LAHS in-CAME?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get a traveler's check changed?",
+    "t": "Ebe ole ka ha na gbanwe turavulas cheki?",
+    "pron": "AY-BOW-LAY kah HAH nah BAH-WAY too-RAH-VOO-LAHS CHAY-kee?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "What is the exchange rate?",
+    "t": "Gini bu ekuschenji rétụ?",
+    "pron": "GEE-NEE boo ay-keu-SHEE-CHANGE-jee RAY-too?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "I have money",
+    "t": "Énwèrè m ego",
+    "pron": "A-NWAY-ray m AY-GO",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "I don't have money",
+    "t": "Enweghị m ego",
+    "pron": "A-NWAY-GHI-m-ego",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "I have a little money",
+    "t": "Enwèrè m obere ego",
+    "pron": "EH-nway-re-m-oh-bay-ray-ego",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "I have a lot of money",
+    "t": "Énwèrè m nnukwu ego",
+    "pron": "A-NWAY-RAY m N-NU-kwoo AY-GO",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where is an automatic teller machine (ATM)?",
+    "t": "Ebe ole ka ha na wefuta ego (ATM)?",
+    "pron": "AY-BOW-LAY kah HAH nah WAY-foo-TAH AY-GO?",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Money",
+    "t": "ego",
+    "pron": "AY-GO",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "steal money",
+    "t": "zu ego: zùté ego (zuh-TAY GO)",
+    "pron": "ZOO AY-GO",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "bring money",
+    "t": "wèta egō",
+    "pron": "way-tar AY-GO",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "spend money",
+    "t": "ri egō",
+    "pron": "REE AY-GO",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "borrow money",
+    "t": "bì ego",
+    "pron": "bee AY-GO",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "acquire money",
+    "t": "kpata egō",
+    "pron": "kpar-tar AY-GO",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "getting money through dishonest means",
+    "t": "àpìrìko",
+    "pron": "ar-pee-ree-co",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "capital; money required or used to begin a business",
+    "t": "isiegō",
+    "pron": "EE-SEE-AY-GO",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "ATM machine",
+    "t": "Igwe ndọrọ ego",
+    "pron": "Ee -gwe- Mm- dor-lu -ago",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Coin",
+    "t": "Mkpụrụ ego",
+    "pron": "Mm-kpu -ru-ago",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Coupon",
+    "t": "Ihe mgbanwe ego",
+    "pron": "Ee hay -m-gba-nwe-ago",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "wallet",
+    "t": "Obere akpa ego",
+    "pron": "Ọ be -re-akpa-ago",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Dollar",
+    "t": "Dọla",
+    "pron": "Doo ra",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Euro",
+    "t": "Yuro",
+    "pron": "Yul-roo",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Cashiers",
+    "t": "Onye na akwụ ụgwọ",
+    "pron": "O-nye nah a-kwu U gwor",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Online shopping",
+    "t": "Azụmahịa Ịntanetị",
+    "pron": "Azu- m ah-ia inter-net",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Ndo",
+    "t": "In Igbo society, ndo is usually used to console someone whenever something bas happens to them, for example someone may say ndo to you if you trip over, but it generally isn't used to apologise, only in some cases.",
+    "pron": null,
+    "note": "in-DOE",
+    "section": "Food"
+   },
+   {
+    "en": "Biko",
+    "t": "'please', can also be used as an equivalent of 'excuse me'",
+    "pron": null,
+    "note": "bee-coe",
+    "section": "Food"
+   },
+   {
+    "en": "Imeela",
+    "t": "Literally 'you've done it', this is used as a term for gratitude, if someone brings you a meal, this would be a term to use.",
+    "pron": null,
+    "note": "ee-MEH-lah",
+    "section": "Food"
+   },
+   {
+    "en": "Daalu",
+    "t": "'thanks', this is the most similar to the English 'thank you' and is the most polite",
+    "pron": null,
+    "note": "DAH-LOO",
+    "section": "Food"
+   },
+   {
+    "en": "Jisike",
+    "t": "Literally 'use strength', this term is used to show support for someone's hard work; if you see a cook working hard in the kitchen, you can say jisike, usually with an honorific, or if not use their gender ('nwoke' for male, 'nwaanyi' for female), so it would be 'nwaanyi jisike', and you will get a response like 'oh!' which is an expression of acknowledgement.",
+    "pron": null,
+    "note": "jee-SI-kay",
+    "section": "Food"
+   },
+   {
+    "en": "I'm a vegetarian.",
+    "t": "Anaghị m eri anụ ma ṅchá.",
+    "pron": "a-NAG-IM ay-RIA nu man-CHA .",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "I eat pork. ]",
+    "t": "À na m e ri ánú ézì.",
+    "pron": "ah-NAHM eh REE AH-NOO AY-zee.",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "I eat beef.",
+    "t": "À nam e ri ánú efi.",
+    "pron": "ah-NAHM eh REE AH-NOO AY-FEE.",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "I only eat kosher food.",
+    "t": "Nani nri kosha ka m n'eri.",
+    "pron": "NAH-NEE nnh-REE COE-sha KAHM neh REE.",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "fixed-price meal",
+    "t": "Rụ ọnụ ori.",
+    "pron": "rooh AW-NOO oh-REE.",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "à la carte",
+    "t": "Ihnye ori di",
+    "pron": "EE-HEE-YEAH oh-REE dee",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "breakfast",
+    "t": "azị ūtụtù: nri ụtụtụ:",
+    "pron": "ah-ZEE oo-TUH-tuh / en-RI uh-TUH-tuh",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "lunch",
+    "t": "azị efìfìe: nri ehihie",
+    "pron": "ah-ZEE eh-fee-fi-yeah / en-RI eh-he-heay",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "tea",
+    "t": "kwòze",
+    "pron": "kwòze",
+    "note": "meal",
+    "section": "Food"
+   },
+   {
+    "en": "supper",
+    "t": "azị anyàsì: nri abalị",
+    "pron": "AH-ZEE ahn-yah-see / en-RI ah-baa-lee",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "I want _____.",
+    "t": "M chọrọ _____.",
+    "pron": "MM chore-roh.",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "I want more",
+    "t": "Achọkwuru m",
+    "pron": "AH-chore-qwoo-roo m",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "I want a dish containing _____.",
+    "t": "M chọrọ órí _____.",
+    "pron": "MM chore-roh OH-REE",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "Do you have _______",
+    "t": "Unu nwèrè",
+    "pron": "u-nu-nwe-re",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "Give me _____",
+    "t": "Nye m",
+    "pron": "NYAH m",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "I want to eat___",
+    "t": "Achọrọ m iri ___",
+    "pron": "AH-chore-rum EE-ri",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "___food",
+    "t": "___nri",
+    "pron": "nn-ri",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "chicken",
+    "t": "ánú ọkúkọ",
+    "pron": "AH-NOO aw-KOO-koh",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "beef",
+    "t": "ánú efi: ánụ́ ehi",
+    "pron": "AH-NOO ay-FEE / AH-NUH ay-hee",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "lamb",
+    "t": "anụ atụrụ",
+    "pron": "AH-NOO ah-TOO-ROO",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "pork",
+    "t": "anụ ezi",
+    "pron": "AH-NOO ay-ZEE",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "turkey",
+    "t": "anụ torotoro",
+    "pron": "AH-NOO to-roe-to-roe",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "salt",
+    "t": "ńnú",
+    "pron": "IN-NOO",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "black pepper",
+    "t": "ósò oji",
+    "pron": "OH-sow OH-JEE",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "butter",
+    "t": "bọta",
+    "pron": "BOR-tah",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "goat/goat meat",
+    "t": "ánú éwú",
+    "pron": "AH-NOO AY-WOO",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "fish",
+    "t": "azụ",
+    "pron": "AH-zoo",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "shrimp",
+    "t": "ịsha",
+    "pron": "EE-sha",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "ham",
+    "t": "ánú ezi",
+    "pron": "AH-NOO AY-ZEE",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "sausage",
+    "t": "sọseji",
+    "pron": "SOH-seh-jee",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "cheese",
+    "t": "chizu",
+    "pron": "CHEE-zoo",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "yam",
+    "t": "jí",
+    "pron": "JEE",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "onion",
+    "t": "yabasị",
+    "pron": "yah-bars",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "eggs",
+    "t": "àkwá",
+    "pron": "ah-KWAH",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "salad",
+    "t": "saladu: akwụkwọ nri ndụ",
+    "pron": "SAH-LAH-doo / ah-kwoo-kwor nn-ree nn-doo",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "(fresh) vegetables",
+    "t": "abụbo (ndụ)",
+    "pron": "ah-boo-bore (IN-doo)",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "(fresh) fruit",
+    "t": "ạkpạ, mkpuru osisi, frutu (ndụ)",
+    "pron": "ah-kpah, im-POO-roo OH-SEE-SEE, FROO-too (IN-doo)",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "bread",
+    "t": "achicha",
+    "pron": "ah-chee-chah",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "toast",
+    "t": "tosutu",
+    "pron": "TOE-SU-teu",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "noodles",
+    "t": "índomi",
+    "pron": "IN-DOE-mee",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "rice",
+    "t": "osikapa",
+    "pron": "aw[oh]-see-kah-pah",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "Breadfruit",
+    "t": "Ụ́kwá",
+    "pron": "U-qwah",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "Cocoyam",
+    "t": "Édè (AY-Day)",
+    "pron": null,
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "Abacha",
+    "t": "Abacha",
+    "pron": "AH-bah-chah",
+    "note": "made with sliced dried cassava",
+    "section": "Food"
+   },
+   {
+    "en": "soup",
+    "t": "ófé",
+    "pron": "OH-FAY",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "Okro soup",
+    "t": "ófé ọ́kwọrọ",
+    "pron": "OH-FAY OR-kwor-ror",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "Ukazi soup",
+    "t": "ófé ụkazi",
+    "pron": "OH-FAY U-KA-zi",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "Vegetable soup",
+    "t": "ófé ụ́gụ́",
+    "pron": "OH-FAY u-gu",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "Nsálá soup",
+    "t": "ófé nsálá",
+    "pron": "OH-FAY en-sah-la",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "Ọha/Ọra soup",
+    "t": "ófé ọha: ófé ọrá",
+    "pron": "OH-Fay OR-ha / OH-FAY OR-ra",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "stew/soup",
+    "t": "ófé",
+    "pron": "OH-FAY",
+    "note": "like gumbo",
+    "section": "Food"
+   },
+   {
+    "en": "pepper soup",
+    "t": "ófé ǹsàlà",
+    "pron": "OH-FAY in-sah-lah",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "Who cooked this soup?",
+    "t": "Onye siri ofe a?",
+    "pron": "OH-ye SI-ri OH-FAH AH",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "delicious",
+    "t": "ụ̀tọ",
+    "pron": "OO-tor",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "This food is delicious.",
+    "t": "Nri a dị ụtọ.",
+    "pron": "NN-ri AH DEE OO-tor",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "beans",
+    "t": "àgwà",
+    "pron": "ah-gwah",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "plantain",
+    "t": "ogede: ụkọm",
+    "pron": "oh—geh-deh / u-com",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "oil",
+    "t": "mmanu",
+    "pron": "mm-mah-noo",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "honey",
+    "t": "mmanụ añụ",
+    "pron": "mm-mah-noo ah-noo",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "wash plate",
+    "t": "sa ēfērē (sa AY-FAY-RAY)",
+    "pron": null,
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "May I have a glass of _____?",
+    "t": "M nweriki were otu iko _____?",
+    "pron": "mm weh-REE-KEE WEH-REH OH-too AH-GAH oo-geh-beh _____?",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "May I have a cup of _____?",
+    "t": "M nweriki were otu iko _____?",
+    "pron": "mm weh-REE-KEE WEH-REH OH-too EE-koe _____?",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "May I have a bottle of _____?",
+    "t": "M nweriki were otu kalama _____?",
+    "pron": "mm weh-REE-KEE WEH-REH OH-too KAH-lah-mah _____?",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "coffee",
+    "t": "kọfi",
+    "pron": "KOR-fi",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "tea",
+    "t": "ti",
+    "pron": "tee",
+    "note": "drink",
+    "section": "Food"
+   },
+   {
+    "en": "milk",
+    "t": "mmirīara",
+    "pron": "mm-me-REE-AH-ree-ah",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "juice",
+    "t": "ùmì ósísí, jusu",
+    "pron": "oo-mee OH-SEE-SEE, joo-soo",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "(bubbly) water",
+    "t": "mmiri ọgbụgbọ",
+    "pron": "mm-MEE-ree aw-gubu-gubor",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "water",
+    "t": "mmiri",
+    "pron": "mm-MI-ri",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "beer",
+    "t": "biye",
+    "pron": "bee-YEAH",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "cassava",
+    "t": "akpụ",
+    "pron": "ah-k-poo",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "pumpkin",
+    "t": "ụgbọgịrị",
+    "pron": "OO-gbor-gee-ree",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "kolanut",
+    "t": "ọjị",
+    "pron": "or-JEE",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "potato",
+    "t": "nduku",
+    "pron": "nn-doo-koo",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "sandwich",
+    "t": "nri achịcha",
+    "pron": "nn-ree ah-chee-cha",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "peanut/groundnut",
+    "t": "ahụekere",
+    "pron": "ah-hoo-ay-kay-ray",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "ice cream",
+    "t": "udeoyi",
+    "pron": "OO-day-OH-YEE",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "corn/maize",
+    "t": "ọka",
+    "pron": "or-cah",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "red/white wine",
+    "t": "waini ufie/ọcha",
+    "pron": "WINE-nee OO-fi-yeah/aw-CHAH",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "I am full",
+    "t": "Afọ ejula m",
+    "pron": "AH-four ee-ju-lam",
+    "note": "I am satisfied/ have eaten my fill",
+    "section": "Food"
+   },
+   {
+    "en": "I am not satisfied",
+    "t": "Afọ́ ejubeghị m",
+    "pron": "AH-four ee-ju-bay-gheem",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "Food has finished",
+    "t": "Ńrí agwụla",
+    "pron": "N-RI Ah-gwu-lah",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "Wash your hands",
+    "t": "Kwụọ aka gị",
+    "pron": "quor ah-kah gi",
+    "note": null,
+    "section": "Food"
+   },
+   {
+    "en": "cup",
+    "t": "iko",
+    "pron": "EE-ko",
+    "note": null,
+    "section": "Utensils"
+   },
+   {
+    "en": "glass/bottle",
+    "t": "kalama",
+    "pron": "cah-lah-mah",
+    "note": null,
+    "section": "Utensils"
+   },
+   {
+    "en": "pot",
+    "t": "ite",
+    "pron": "EE-tay",
+    "note": null,
+    "section": "Utensils"
+   },
+   {
+    "en": "bowl",
+    "t": "ọkụ",
+    "pron": "or-coo",
+    "note": null,
+    "section": "Utensils"
+   },
+   {
+    "en": "knife",
+    "t": "mma",
+    "pron": "MM-mah",
+    "note": null,
+    "section": "Utensils"
+   },
+   {
+    "en": "plate",
+    "t": "ēfērē",
+    "pron": "AY-FAY-RAY",
+    "note": null,
+    "section": "Utensils"
+   },
+   {
+    "en": "spoon",
+    "t": "ngaji",
+    "pron": "nn-gah-gee",
+    "note": null,
+    "section": "Utensils"
+   },
+   {
+    "en": "fork",
+    "t": "ngaji eze ndụdụ",
+    "pron": "nn-gah-gee AY-ZAY / nn-du-du",
+    "note": null,
+    "section": "Utensils"
+   },
+   {
+    "en": "Mortar",
+    "t": "Íkwè (EE-KWay)",
+    "pron": null,
+    "note": null,
+    "section": "Utensils"
+   },
+   {
+    "en": "Rolling pin",
+    "t": "Otepia",
+    "pron": "Ọ tay- pia",
+    "note": null,
+    "section": "Utensils"
+   },
+   {
+    "en": "Baking Tray",
+    "t": "akpata ngheko",
+    "pron": "Aa-pa-ta ngh-eko",
+    "note": null,
+    "section": "Utensils"
+   },
+   {
+    "en": "Apron.",
+    "t": "Akwa nsachi",
+    "pron": "aqua nsa- chi",
+    "note": null,
+    "section": "Utensils"
+   },
+   {
+    "en": "Take away cup",
+    "t": "Ịko anuchaewere",
+    "pron": "EE-koah nụ cha ee wee -re",
+    "note": null,
+    "section": "Utensils"
+   },
+   {
+    "en": "Take away plate",
+    "t": "Efere erichaewere",
+    "pron": "AY-FAY-RAY eri-cha e were",
+    "note": null,
+    "section": "Utensils"
+   },
+   {
+    "en": "Take away spoon",
+    "t": "Ngaji erichaewere",
+    "pron": "nn-gah-gee eri cha e wee re",
+    "note": null,
+    "section": "Utensils"
+   },
+   {
+    "en": "Sieve",
+    "t": "Ǹyọ̀ (nn-yaw)",
+    "pron": null,
+    "note": null,
+    "section": "Utensils"
+   },
+   {
+    "en": "Tripod",
+    "t": "Ékwú (AYK-WUH)",
+    "pron": null,
+    "note": null,
+    "section": "Utensils"
+   },
+   {
+    "en": "May I have some _____?",
+    "t": "O ka nweturu _____ ntakiri?",
+    "pron": "aw KAHM WEH-TOO-ROO _____ IN-tah-KEE-REE?",
+    "note": null,
+    "section": "Utensils"
+   },
+   {
+    "en": "Excuse me, waiter?",
+    "t": "Biko, onye nọ nga?",
+    "pron": "BEE-COE, oh-YEAH noh in-GAH?",
+    "note": "getting attention of server",
+    "section": "Utensils"
+   },
+   {
+    "en": "I'm through.",
+    "t": "E mechaalam.",
+    "pron": "EH MEH-CHAH-LAHM",
+    "note": null,
+    "section": "Utensils"
+   },
+   {
+    "en": "It was delicious.",
+    "t": "Ọ dị ụtọ́.",
+    "pron": "AW dee uh-TOH",
+    "note": null,
+    "section": "Utensils"
+   },
+   {
+    "en": "Please I want more",
+    "t": "Biko achọkwuru m",
+    "pron": "BEE-koh AH-CHOR-kwoo-room",
+    "note": null,
+    "section": "Utensils"
+   },
+   {
+    "en": "Please clear the plates.",
+    "t": "Biko, nwefu efere ndia.",
+    "pron": "BEE-COE, WAY-foo AY-FAY-RAY IN-DEE-yah.",
+    "note": null,
+    "section": "Utensils"
+   },
+   {
+    "en": "The check, please.",
+    "t": "Ógwọ, biko.",
+    "pron": "OH-GWOR BEE-coe.",
+    "note": null,
+    "section": "Utensils"
+   },
+   {
+    "en": "I want to lick pear.",
+    "t": "Achọrọ m ịracha ube.",
+    "pron": "AH-chore-rom ee-ra-CHAR OO-be",
+    "note": null,
+    "section": "Utensils"
+   },
+   {
+    "en": "I want to eat rice.",
+    "t": "achọrọ m iri osikapa",
+    "pron": "achọrọ -m- iri -osikapa",
+    "note": null,
+    "section": "Utensils"
+   },
+   {
+    "en": "I want to eat bean",
+    "t": "achọrọ m iri àgwà",
+    "pron": "achọrọ- m- iri- osikapa",
+    "note": null,
+    "section": "Utensils"
+   },
+   {
+    "en": "cutting board",
+    "t": "ịcha osisi",
+    "pron": "ịcha-osisi",
+    "note": null,
+    "section": "Utensils"
+   },
+   {
+    "en": "Chef's Knife",
+    "t": "Mma Osiite",
+    "pron": "Mma -oh-SEE-tay",
+    "note": null,
+    "section": "Utensils"
+   },
+   {
+    "en": "I want to drink...",
+    "t": "Á chọm Í ñụ _____",
+    "pron": "AH chore-mm EE g-NOO _____",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Do you serve alcohol?",
+    "t": "Ì nè ré ḿmáñyá?",
+    "pron": "ee NAY ray mm-MAN-YAH?",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Is there table service?",
+    "t": "Hà nè ché tébulu?",
+    "pron": "HAH neh CHAY TEH-boo-loo?",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A beer/two beers, please.",
+    "t": "Ótù ḿmáñyá/ḿmáñyá abụo, biko.",
+    "pron": "OH-too MM-MAHN-YA ah-BWORE, BEE-COE.",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A glass of red/white wine, please.",
+    "t": "Nkalama ḿmáñyá mmẹ mmẹ/ọchá, biko.",
+    "pron": "NN-kah-lah-mah MM-MAHN-YA m-MEH-m-MEH/aw-CHAH, BEE-COE",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A pint, please.",
+    "t": "Ótù paint, biko.",
+    "pron": "OH-too pah-int, BEE-COE",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A bottle, please.",
+    "t": "Ótù aba, biko.",
+    "pron": "OH-too AH-BAH, BEE-COE",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "_____ (hard liquor) and _____ (mixer), please.",
+    "t": "_____ na _____, biko.",
+    "pron": "ḿmáñyá ȯkụ / ihe é jị à gbagwa ya / (MM-MAHN-YA AW-KUH) nah _____ (EE-HEE-YEAH AY jee ah g-BAH-GUAH YA), BEE-COE.",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "stout",
+    "t": "stawt",
+    "pron": "STAH-woot",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "whiskey",
+    "t": "wiski",
+    "pron": "WEE-skee",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "vodka",
+    "t": "vọ́dkà",
+    "pron": "VOHD-kah",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "rum",
+    "t": "rộm",
+    "pron": "ROHM",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Wine/spirit",
+    "t": "ḿmáñyá ọ́kụ́",
+    "pron": "MM-MAHN-YA AW-KUH",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "ice",
+    "t": "ihe oyi",
+    "pron": "EE—hay OH-YEE",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "palm wine",
+    "t": "ḿmáñyá ǹgwọ̀, ḿmáñyá ṅkwú",
+    "pron": "MM-MAHN-YA nn-gwor, MM-MAHN-YA NN-KWOO",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "water",
+    "t": "mmiri",
+    "pron": "MM-MEE-REE",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "drinking water",
+    "t": "mmiri ọñuñu",
+    "pron": "MM-MEE-REE aw-nngoo-goo",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "club soda",
+    "t": "clubu soda",
+    "pron": "CLAW-boo SOE-dah",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "tonic water",
+    "t": "mmiri tawniki",
+    "pron": "MM-MEE-REE TOH-nee-kee",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "orange juice",
+    "t": "jusu òlòlma",
+    "pron": "JOO-SOO aw-loh-mah",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "drink",
+    "t": "íhyẹ́ ọ́ñụ́ñụ́",
+    "pron": "EE-HEE AW-NGOO-NGOO",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "soft drink",
+    "t": "mínàrà",
+    "pron": "MEE-NAH-rah",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Coke",
+    "t": "Kôkù",
+    "pron": "COE-koo",
+    "note": "soda",
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have any bar snacks?",
+    "t": "Ị̀ nwẹ̀rẹ̀ íhyẹ́ há nà táàtá?",
+    "pron": "ee weh-reh EE-HEE-YEAH HA nah TAH-TAH?",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "One more, please.",
+    "t": "Ótù ọ̀zọ́, bíkó.",
+    "pron": "OH-too aw-ZOR, BEE-COE",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Another round, please.",
+    "t": "Wètáriá háníle, biko.",
+    "pron": "weh-TAH-RI-YAH HAH-NEE-LAY, BEE-COE",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "When is closing time?",
+    "t": "Mgbe ole ka Í nè méchí?",
+    "pron": "mm-bay oh-LAY kah EE nay MAY-CHEE?",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Cheers!",
+    "t": "Má mmá nụ̀!",
+    "pron": "MA MMA-noo",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "I am going to drink water",
+    "t": "Ana m eje ịṅụ mmiri",
+    "pron": "AH-nam e-JE EE-g-NOO MM-MEE-REE",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have this in my size?",
+    "t": "Ì nwẹrẹ ihëa na àsàm?/Ì nwẹrẹ ihëa na amàm?: Ì nwèrè nke ga-aha m",
+    "pron": "... / EE-NWAY-RAY nkay gAH-hah m",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I want to buy______",
+    "t": "Achọrọ m ịzụ _______",
+    "pron": "AH-ch-or-rum-i-zur",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "How much is this?",
+    "t": "Égó olé ka Ihe á di?",
+    "pron": "AY-GO o-Lay KA I-HYEN AHH DI",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "That's too expensive.",
+    "t": "Ọ dì óké ọnü.",
+    "pron": "OR dee okay or-NU",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Reduce the price",
+    "t": "Bèlata ego",
+    "pron": "BAY-la-ta AY-GO",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Would you take _____?",
+    "t": "Ì gi wéré _____?",
+    "pron": "ee GEE WAY RAY",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "expensive",
+    "t": "óké ọnü",
+    "pron": "OH-KAY AW-NOO",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "cheap",
+    "t": "ọnü ànì",
+    "pron": "AW-NOO ah-nee",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I can't afford it.",
+    "t": "E nweghim Í ki golu ya.",
+    "pron": "ay WEH-gim EE-KEE GO-LOO YA.",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I don't want it.",
+    "t": "À chom I ya.",
+    "pron": "AH chom E ya.",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "come back again; return",
+    "t": "bịaghàchi",
+    "pron": "BIAAH-haa-chee",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "You're cheating me.",
+    "t": "Ì na è fébém na ányá. /I na ẹ mérém mu jobu..: Ị nà-aghọgbu m",
+    "pron": "EE neh FAY-BAY-M NAH AN-YAH./EE neh MEH-REH-MOO JOH-bu. / i-NAH-hor-gboo-m",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I'm not interested.",
+    "t": "Ányám à nọghị nga áhü.",
+    "pron": "AHN-YAH-M ah noh-gee in-GAH-hoo.",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "Ngwanu, kam weri ya.",
+    "pron": "in-gwah-noo, KAHM weh-REE YAH.",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Can I have a bag?",
+    "t": "Ì nwẹrẹ àkpà?",
+    "pron": "ee weh-reh ahk-pah?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Do you ship (overseas)?",
+    "t": "Ì nè réfù ihnye na ùfèsì?: Ị́ ga-ezigali ya obodo ọzọ?",
+    "pron": "ee neh REH-foo i-hee-yeah nah oo-feh-see? / EE gar-a-zee-gar-lee oh-boh-do or-zor",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I need...",
+    "t": "M chọrọ...",
+    "pron": "MM chore-roh...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a bag.",
+    "t": "...akpa.",
+    "pron": "ah-kpa",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...toothpaste.",
+    "t": "...údé ézé.: ńchá eze",
+    "pron": "OO-DEH AY-ZAE. / nn-char AY-ZAY",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a toothbrush.",
+    "t": "...átụ́.",
+    "pron": "AH-TOO.",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...tampons.",
+    "t": "...ihnye àhú umunwanyi tamponu.",
+    "pron": "ee-hee-yeah ah-HOO OO-moo-WAH-yee TAM-poh-noo.",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...soap.",
+    "t": "...ńchà.",
+    "pron": "NN-cha.",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...shampoo.",
+    "t": "...ńchà ńtùtù.",
+    "pron": "IN-cha IN-too-too.",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...pain reliever.",
+    "t": "...ihnye íshí ọwuwa/ihnye nwéfu ihnye ölulu.. ọgwụ ahụ mgbu",
+    "pron": "EE-HEE-YEAH EE-SHEE oh-WOO-WAH/EE-HEE-YEAH nn-WEH-foo EE-HEE-YEAH ooh-loo-loo. / OR-gwu Ah-huu mgbu",
+    "note": "e.g., aspirin or ibuprofen",
+    "section": "Shopping"
+   },
+   {
+    "en": "...cold medicine.",
+    "t": "...ȯgvụ óyí.",
+    "pron": "OG-voo OH-YEE.",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...stomach medicine.",
+    "t": "...ȯgvụ áfȯ.",
+    "pron": "OG-voo AH-FOUR.",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "dress/clothes",
+    "t": "uweyi",
+    "pron": "OO-way",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "jacket",
+    "t": "uweyi oyi",
+    "pron": "OO-way OH-YEE",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "gloves",
+    "t": "uweyi aka",
+    "pron": "OO-way ah-cah",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "jeans/pants",
+    "t": "uweyi ụkwụ",
+    "pron": "OO-way OO-KWOO",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "shirt",
+    "t": "uweyi ahụ",
+    "pron": "OO-way ah-HOO",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "headtie",
+    "t": "ịchafụ isi",
+    "pron": "EE-cha-foo EE-SEE",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "sweater",
+    "t": "uweyi ichu oyi",
+    "pron": "OO-way EE-choo OH-YEE",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "shoes",
+    "t": "akpụkpụụkwụ",
+    "pron": "ah-kpoo-kpoo-OO-KWOO",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a razor.",
+    "t": "...aguba.",
+    "pron": "ah-goo-bah.",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "bracelet",
+    "t": "mgba aka",
+    "pron": "mm-gba ah-cah",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "earring",
+    "t": "ọla ntị",
+    "pron": "or-lah NN-TEE",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "hat/cap",
+    "t": "okpu",
+    "pron": "OH-KPOO",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "jewelry",
+    "t": "ọla",
+    "pron": "or-lah",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "scarf",
+    "t": "ịchafụ",
+    "pron": "EE-cha-foo",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "tie",
+    "t": "eriri olu",
+    "pron": "AY-REE-REE OH-loo",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "necklace",
+    "t": "ihe onu",
+    "pron": "EE-hay or-noo",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "ring",
+    "t": "ọla aka",
+    "pron": "or-lah ah-cah",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "watch",
+    "t": "elekere aka",
+    "pron": "ay-lay-kay-ray ah-cah",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "eye glasses",
+    "t": "igagbe anya",
+    "pron": "EE-gay-bay ah-nee-ya",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an umbrella.",
+    "t": "...òché anwü.",
+    "pron": "oh-CHE AH-wooh.",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...sunblock lotion.",
+    "t": "...udè màkà ánwú.",
+    "pron": "ooh-day mah-kah AH-WUH.",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a postcard.",
+    "t": "...postu cad.",
+    "pron": "POE-STU cahd",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...postage stamps.",
+    "t": "...stampu nke ózí.",
+    "pron": "STAHMP-oo n-KAY OH-ZEE",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...batteries.",
+    "t": "...batiri.",
+    "pron": "BAH-TEE-ree",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...writing paper.",
+    "t": "...akwukwọ i de ihe.",
+    "pron": "AH-KOO-KWOH EE DEH EE-hee-yeah",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a pen.",
+    "t": "...biki.",
+    "pron": "BEE-kee",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language books.",
+    "t": "...Ákwúkwó há dèrè nà bèké.",
+    "pron": "AH-KOO-KWOH HAH day-ray nah bay-kay",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language magazines.",
+    "t": "...Ákwúkwó magazin nke bèké.",
+    "pron": "AH-KOO-KWOH mah-gah-ZEEN in-KAY bay-kay",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-language newspaper.",
+    "t": "...nuspepa hé dèrè na bèké.",
+    "pron": "NOOS-peh-pah HEY day-ray nah bay-kay",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-English dictionary.",
+    "t": "...dishonari bèké.",
+    "pron": "DEE-SHON-NAH-ree bay-kay",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a mask",
+    "t": "...ihü ékpo.",
+    "pron": "EE-HUE EK-POE",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...souvenir",
+    "t": "...ihe òménàlà.",
+    "pron": "EE-HE-YEAH oh-MEH-nah-lah",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I want to make an order.",
+    "t": "Achọrọ m ịtụ",
+    "pron": "ah-CAW-roh-mm ee-TOO",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I want to rent a car.",
+    "t": "Ḿ chọ̀rị́ gō mótò.",
+    "pron": "MM chore-RI GOO MOE-toe",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Can I get insurance?",
+    "t": "Á chọ̀m̀ íkíké mótò?",
+    "pron": "AH cho-mm I-KEE-KAY MOH-toe",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "stop",
+    "t": "kụ̀shị́",
+    "pron": "koo-SHEE",
+    "note": "on a street sign",
+    "section": "Driving"
+   },
+   {
+    "en": "one way",
+    "t": "ụ́zọ̀ ótù",
+    "pron": "OO-zoh OH-too",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "yield",
+    "t": "chāḿ ụ́zọ̀",
+    "pron": "CHAAM OO-zaw",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "no parking",
+    "t": "É nyèdòlù",
+    "pron": "EH ye-do-loo",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "speed limit",
+    "t": "ézú ọ́sọ́ ụ́zọ̀",
+    "pron": "EH-ZOO AW-SORE OO-zor",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "gas (petrol) station",
+    "t": "ụ́lọ́ petrol",
+    "pron": "OOH-LAW peh-TROLL",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "petrol",
+    "t": "petrol",
+    "pron": "peh-TROLL",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "diesel",
+    "t": "deezulu",
+    "pron": "DEE-zooloo",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "car",
+    "t": "mótò: ügbö ala (OO-GBO-a-la)",
+    "pron": "MOE-toe",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "travel",
+    "t": "njem",
+    "pron": "n-jay-mm",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "I haven't done anything wrong.",
+    "t": "Ọ̀ dị́ghị̀ íhyéḿ mẹ̀rẹ̀.",
+    "pron": "aw DEE-gee EE-HYEM meh-reh",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "It was a misunderstanding.",
+    "t": "Ọ́ bụ̀ ọ́ghóḿ..: Ọ bụ nhọtahie",
+    "pron": "AW boo AW-GOM / OR-bu-nhor-ta-hie",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Where are you taking me?",
+    "t": "Ké ébé í nè dúfūm?: Èbee kà ị kpọ m aga?",
+    "pron": "KAY AY-BAY EE neh DOO-foom / AY-BAY Kar ee kpor-m ah-gar",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Am I under arrest?",
+    "t": "ị̀ nà tụ́ḿ ńkpọ́rọ́?",
+    "pron": "ee nah TOOM IN-POH-ROH",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I am an American/Australian/British/Canadian citizen.",
+    "t": "Á bụ̀m ónyé ḿbà Amirika/Osuterelia/Briten/Kanada.",
+    "pron": "AH boom OH-NYE M-bah",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to the American/Australian/British/Canadian embassy/consulate.",
+    "t": "Á chọ̀m̀ ị́ hụ́ ńdú òché ḿbà Amerika/Osutralia/Britain/Kanada.",
+    "pron": "AH chore-m ee HUH IN-DIH oh-CHAY MM-bah...",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to a lawyer.",
+    "t": "Á chọ̀m̀ ị́ hụ́ ónyé íkpè.",
+    "pron": "AH chore-m EE HUH OWN-YAY EEK-pay",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Can I just pay a fine now?",
+    "t": "M̀ nwèríkí kwụ́ ụ́gwọ́ ńrá ùgbúà?",
+    "pron": "mm we-REE-KEE K-WOO OO-GWOR NN-RAH oo-BU-wah",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I command you",
+    "t": "a na m enye gi iwu",
+    "pron": "a-na-m-enye-gi-iwu",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I am in control",
+    "t": "m na-achị",
+    "pron": "m -na-achị",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Coconut",
+    "t": "Akịbekee",
+    "pron": "ah-kee-BE-kee",
+    "note": null,
+    "section": "Fruits"
+   },
+   {
+    "en": "Banana",
+    "t": "Unèrè",
+    "pron": "OO-NAY-RAY",
+    "note": null,
+    "section": "Fruits"
+   },
+   {
+    "en": "Apple",
+    "t": "Apụl",
+    "pron": "AH-POOL",
+    "note": null,
+    "section": "Fruits"
+   },
+   {
+    "en": "Date",
+    "t": "ọ̀tọbìrì",
+    "pron": "ọ̀-TOH-bì-rì-ri",
+    "note": null,
+    "section": "Fruits"
+   },
+   {
+    "en": "Oil palm",
+    "t": "akwụ (AH-kwụ), nkwu",
+    "pron": "N-kwu",
+    "note": null,
+    "section": "Fruits"
+   },
+   {
+    "en": "African Star Apple",
+    "t": "ụdarà",
+    "pron": "OO-da-rà",
+    "note": null,
+    "section": "Fruits"
+   },
+   {
+    "en": "Black Velvet Tamarind",
+    "t": "ìchekū",
+    "pron": "ì-CHE-kū",
+    "note": null,
+    "section": "Fruits"
+   },
+   {
+    "en": "Tigernut",
+    "t": "akịawụsa",
+    "pron": "AH-kị-a-wụ-sa",
+    "note": null,
+    "section": "Fruits"
+   },
+   {
+    "en": "Lime",
+    "t": "òròmankịrịsị",
+    "pron": "ò-ROO-man-kị-rị-sị",
+    "note": null,
+    "section": "Fruits"
+   },
+   {
+    "en": "Watermelon",
+    "t": "Anyụmmīrī",
+    "pron": "ah-new-mm-MEE-ree",
+    "note": null,
+    "section": "Fruits"
+   },
+   {
+    "en": "Orange",
+    "t": "òròma",
+    "pron": "oh-roh-mah",
+    "note": null,
+    "section": "Fruits"
+   },
+   {
+    "en": "Pawpaw",
+    "t": "Unèrèezì",
+    "pron": "OO-NAY-RI-ZI",
+    "note": null,
+    "section": "Fruits"
+   },
+   {
+    "en": "Mango",
+    "t": "Ugirī",
+    "pron": "OO-GEE-REE",
+    "note": null,
+    "section": "Fruits"
+   },
+   {
+    "en": "Guava",
+    "t": "Govà",
+    "pron": "GO-va",
+    "note": null,
+    "section": "Fruits"
+   },
+   {
+    "en": "Avocado pear",
+    "t": "ùbé bekee",
+    "pron": "OO-bay BE-kee",
+    "note": null,
+    "section": "Fruits"
+   },
+   {
+    "en": "Pear",
+    "t": "ùbe",
+    "pron": "OO-bay",
+    "note": null,
+    "section": "Fruits"
+   },
+   {
+    "en": "Pineapple",
+    "t": "akwụorū",
+    "pron": "ah-KWOO-oh-roo",
+    "note": null,
+    "section": "Fruits"
+   },
+   {
+    "en": "Garden egg",
+    "t": "Añara",
+    "pron": "AH-naa-raa",
+    "note": null,
+    "section": "Fruits"
+   },
+   {
+    "en": "blackberry",
+    "t": "blakberi",
+    "pron": "blak- beri",
+    "note": null,
+    "section": "Fruits"
+   },
+   {
+    "en": "blueberry",
+    "t": "bluberị",
+    "pron": "ˈblo͞o-ˌberē",
+    "note": null,
+    "section": "Fruits"
+   },
+   {
+    "en": "Grapes",
+    "t": "mkpụrụ vaịn",
+    "pron": "mkpụrụ- vaịn",
+    "note": null,
+    "section": "Fruits"
+   },
+   {
+    "en": "Christmas melon",
+    "t": "OGBENWA",
+    "pron": "OGBE-NWA",
+    "note": null,
+    "section": "Fruits"
+   },
+   {
+    "en": "Lime",
+    "t": "oroma nkịrịsị",
+    "pron": "oroma -nkịrịsị",
+    "note": null,
+    "section": "Fruits"
+   },
+   {
+    "en": "Lemon",
+    "t": "oroma ilu",
+    "pron": "oh-roe-mah EE-LOO",
+    "note": null,
+    "section": "Fruits"
+   },
+   {
+    "en": "Pear",
+    "t": "ube",
+    "pron": "ube",
+    "note": null,
+    "section": "Fruits"
+   },
+   {
+    "en": "melon",
+    "t": "egusi",
+    "pron": "eh-goo-see",
+    "note": null,
+    "section": "Fruits"
+   },
+   {
+    "en": "strawberry",
+    "t": "strọberị",
+    "pron": "strọ-berị",
+    "note": null,
+    "section": "Fruits"
+   },
+   {
+    "en": "tangerine",
+    "t": "tanjerịn",
+    "pron": "ˌtanjə-ˈrēn",
+    "note": null,
+    "section": "Fruits"
+   },
+   {
+    "en": "antelope/deer",
+    "t": "mgbada",
+    "pron": "mm-gba-dah",
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "ant",
+    "t": "agbịsị",
+    "pron": "A-gbị-sị",
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "African civet",
+    "t": "Edi Ụra / Edi",
+    "pron": "E-di-u-ra / E-di",
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "bat",
+    "t": "ụsụ",
+    "pron": "OO-SOO",
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "bird",
+    "t": "nnụnụ",
+    "pron": "NN-noo-noo",
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "hen",
+    "t": "Ọkụkọ (aw-KUH-kaw)",
+    "pron": null,
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "bee",
+    "t": "aṅụ",
+    "pron": "A-ṅụ",
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "beetle",
+    "t": "ebe",
+    "pron": "E-be",
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "butterfly",
+    "t": "erembụbara",
+    "pron": "E-rem-bụ-ba-ra",
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "bed bug",
+    "t": "chinchi",
+    "pron": "CHI-nchi",
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "boa constrictor",
+    "t": "eke ọgba",
+    "pron": "E-KEH-AW-gba",
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "cat",
+    "t": "nwamba",
+    "pron": "nn-wam-bah",
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "cow/cattle",
+    "t": "efi / ehi",
+    "pron": "AY-FEE / AY-HEE",
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "cockroach",
+    "t": "ochịcha",
+    "pron": "OO-chị-cha",
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "cod/stock fish",
+    "t": "okporoko",
+    "pron": "OH-Kpo-RO-ko",
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "caterpillar",
+    "t": "eruru",
+    "pron": "E-ru-ru",
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "centipede",
+    "t": "agbakụrụ nwoke",
+    "pron": "AH-gba-kụ-rụ-nwo-ke",
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "crab",
+    "t": "nshikọ",
+    "pron": "nn-she-kor",
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "chameleon",
+    "t": "ogwumagala / ugwumagana / oyimagana",
+    "pron": "OH-gwu-ma-ga-la / U-gwu-ma-ga-na / OH-yi-ma-ga-na",
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "chimpanzee",
+    "t": "adaka",
+    "pron": "ah-DAH-ka",
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "crocodile",
+    "t": "agu iyi",
+    "pron": "A-GU-i-yi",
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "cricket",
+    "t": "mbụzụ (m-BU-zụ",
+    "pron": null,
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "dog",
+    "t": "nkịta",
+    "pron": "NE-KEE-tah",
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "dove",
+    "t": "ndo / nduru (NN-duh-ru)",
+    "pron": "nn-DO",
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "dragon fly",
+    "t": "tatambeneke / ojiikere (oh-jee-EE-kay-ray)",
+    "pron": "ta-TAM-be-ne-ke",
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "donkey/mule",
+    "t": "ịnyịnya ibu",
+    "pron": "EEN-yee-yah EE-boo",
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "duck",
+    "t": "ọbọgwụ / ọkụkọ ụgbala (aw-KUH-KUH-gba-lah)",
+    "pron": "aw-baw-gwoo",
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "eagle",
+    "t": "ugo",
+    "pron": "oo-go",
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "elephant",
+    "t": "enyi",
+    "pron": "AY-nee-yee",
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "egret",
+    "t": "chekeleke",
+    "pron": "CHE-ke-LE-ke",
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "frog",
+    "t": "awọ",
+    "pron": "AH-wore",
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "fish",
+    "t": "azụ",
+    "pron": "AH-zu",
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "goat",
+    "t": "ewu",
+    "pron": "E-WU",
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "goose",
+    "t": "ọkwa",
+    "pron": "or-kwa",
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "gorilla",
+    "t": "ozọdimgba",
+    "pron": "AW-zaw-DIM-GBA",
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "grasscutter",
+    "t": "nchi",
+    "pron": "nn-chi",
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "grasshopper",
+    "t": "Ụkpara",
+    "pron": "uh-kpa-RAH",
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "guinea fowl",
+    "t": "Ọgazị",
+    "pron": "aw-ga-zi",
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "horse",
+    "t": "ịnyịnya",
+    "pron": "een-yee-yah",
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "hippopotamus",
+    "t": "enyi mmiri",
+    "pron": "AYN-YEEM-mi-ri",
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "leopard",
+    "t": "agụ",
+    "pron": "AH-GOO",
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "lion",
+    "t": "ọdụm",
+    "pron": "aw-doom",
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "lizard",
+    "t": "ngwere",
+    "pron": "nn-gway-ray",
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "locust",
+    "t": "igurube",
+    "pron": "i-GU-ru-be",
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "monkey",
+    "t": "enwe",
+    "pron": "en-way",
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "maggot",
+    "t": "ikpuru",
+    "pron": "I-kpu-ru",
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "mouse/rat",
+    "t": "oke",
+    "pron": "oh-KAY",
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "mosquito",
+    "t": "anwụ nta",
+    "pron": "AH-NWU-nta",
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "owl",
+    "t": "ikwikwii",
+    "pron": "ee-kwee-KWEE",
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "ostrich",
+    "t": "enyi nnụnụ",
+    "pron": "AY-nee-yee-NN-noo-noo",
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "pig",
+    "t": "ezi",
+    "pron": "AY-zhee",
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "pigeon",
+    "t": "ndụlị",
+    "pron": "nn-doo-lee",
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "porcupine",
+    "t": "Ebi ogwu",
+    "pron": "E-bi-o-gwu",
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "pony",
+    "t": "nwa ịnyịnya",
+    "pron": "nn-wah EEN-yee-yah",
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "praying mantis",
+    "t": "Oti ọkpọ / osu ọkpọ (oh-SU-AW-kpAW)",
+    "pron": "OH-ti-oo-kpọ",
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "rabbit",
+    "t": "oke ụlọ",
+    "pron": "OH-KAY OO-lor",
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "rooster",
+    "t": "oke ọkụkọ",
+    "pron": "OH-KAY or-coo-core",
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "scorpion",
+    "t": "Akpi",
+    "pron": "AH-kpi",
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "sheep",
+    "t": "atụrụ",
+    "pron": "ah-too-roo",
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "snail",
+    "t": "eju / ejula (AH-joo-lah)",
+    "pron": "AY-joo",
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "snake",
+    "t": "agwọ",
+    "pron": "AH-GWOR",
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "sparrow",
+    "t": "nza",
+    "pron": "NN-za",
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "squirrel",
+    "t": "ọsa",
+    "pron": "or-SAH",
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "tortoise",
+    "t": "mbe",
+    "pron": "MM-beh",
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "turtle",
+    "t": "mbèmmīrī",
+    "pron": "MM-beh-Mmī-rī",
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "turkey",
+    "t": "torotoro",
+    "pron": "to-RO-to-RO",
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "vulture",
+    "t": "udele",
+    "pron": "OO-day-lay",
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "viper",
+    "t": "Ajụala",
+    "pron": "A-JU-a-la",
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "wall gecko",
+    "t": "nche ụlọ / nchekenche ụlọ (nn-chay-KAYn-chay-OO-law)",
+    "pron": "nn-chay OO-lor",
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "wood pecker",
+    "t": "Ọtụrụ kpọkpọ",
+    "pron": "aw-tụ-rụ-KPAW-KPAW",
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "Housefly",
+    "t": "Ijiji (EE-jee-jee)",
+    "pron": null,
+    "note": null,
+    "section": "Animals"
+   },
+   {
+    "en": "Land",
+    "t": "ala",
+    "pron": "ah-lah",
+    "note": null,
+    "section": "Nature/environment"
+   },
+   {
+    "en": "Earth",
+    "t": "ụwa",
+    "pron": "oo-wah",
+    "note": null,
+    "section": "Nature/environment"
+   },
+   {
+    "en": "Bush",
+    "t": "ọhịa",
+    "pron": "or-hee-ar",
+    "note": null,
+    "section": "Nature/environment"
+   },
+   {
+    "en": "Forest",
+    "t": "oke ọhịa",
+    "pron": "oh-kay or-hee-ar",
+    "note": null,
+    "section": "Nature/environment"
+   },
+   {
+    "en": "Stick/Tree/Wood",
+    "t": "osisi",
+    "pron": "oh-see-see",
+    "note": null,
+    "section": "Nature/environment"
+   },
+   {
+    "en": "Palm tree",
+    "t": "osisi nkwụ (oh-see-see oon-KWOO)",
+    "pron": null,
+    "note": null,
+    "section": "Nature/environment"
+   },
+   {
+    "en": "plant",
+    "t": "osisi",
+    "pron": "O-see-see",
+    "note": null,
+    "section": "Nature/environment"
+   },
+   {
+    "en": "leaf",
+    "t": "akwụkwọ",
+    "pron": "ah-kwoo-kwor",
+    "note": null,
+    "section": "Nature/environment"
+   },
+   {
+    "en": "fire",
+    "t": "ọkụ",
+    "pron": "or-coo",
+    "note": null,
+    "section": "Nature/environment"
+   },
+   {
+    "en": "hill",
+    "t": "ugwu",
+    "pron": "oo-gwoo",
+    "note": null,
+    "section": "Nature/environment"
+   },
+   {
+    "en": "mountain",
+    "t": "ugwu ukwu",
+    "pron": "oo-gwoo oo-KWOO",
+    "note": null,
+    "section": "Nature/environment"
+   },
+   {
+    "en": "rock/stone",
+    "t": "okwute",
+    "pron": "oh-KWOO-tay",
+    "note": null,
+    "section": "Nature/environment"
+   },
+   {
+    "en": "river",
+    "t": "osimiri",
+    "pron": "oh-she-mm-MEE-REE",
+    "note": null,
+    "section": "Nature/environment"
+   },
+   {
+    "en": "lake",
+    "t": "ọdọ mmiri",
+    "pron": "U-doh-mee-ree",
+    "note": null,
+    "section": "Nature/environment"
+   },
+   {
+    "en": "farm",
+    "t": "ugbo",
+    "pron": "OO-gbo-o",
+    "note": null,
+    "section": "Nature/environment"
+   },
+   {
+    "en": "farmer",
+    "t": "onye ugbo",
+    "pron": "oh-nee-yay OO-gbo-o",
+    "note": null,
+    "section": "Nature/environment"
+   },
+   {
+    "en": "garden",
+    "t": "mbụbọ",
+    "pron": "mm-boo-bor",
+    "note": null,
+    "section": "Nature/environment"
+   },
+   {
+    "en": "seed",
+    "t": "mkpụrụ",
+    "pron": "mm-kpoo-roo",
+    "note": null,
+    "section": "Nature/environment"
+   },
+   {
+    "en": "soil",
+    "t": "aja",
+    "pron": "ah-jah",
+    "note": null,
+    "section": "Nature/environment"
+   },
+   {
+    "en": "barn",
+    "t": "ọba",
+    "pron": "or-bah",
+    "note": null,
+    "section": "Nature/environment"
+   },
+   {
+    "en": "air/wind",
+    "t": "ikuku",
+    "pron": "EE-COO-COO",
+    "note": null,
+    "section": "Nature/environment"
+   },
+   {
+    "en": "cold",
+    "t": "oyi",
+    "pron": "OH-YEE",
+    "note": null,
+    "section": "Nature/environment"
+   },
+   {
+    "en": "hot",
+    "t": "ọkụ",
+    "pron": "OR-COO",
+    "note": null,
+    "section": "Nature/environment"
+   },
+   {
+    "en": "sky",
+    "t": "elu igwe",
+    "pron": "AY-LOO EE-gway",
+    "note": null,
+    "section": "Nature/environment"
+   },
+   {
+    "en": "rain",
+    "t": "mmiriozuzo",
+    "pron": "mm-MEE-REE-oh-zoo-zo",
+    "note": null,
+    "section": "Nature/environment"
+   },
+   {
+    "en": "sun",
+    "t": "anwụ: anyanwụ (ah-nee-ah-nwoo)",
+    "pron": "ah-nwoo",
+    "note": null,
+    "section": "Nature/environment"
+   },
+   {
+    "en": "moon",
+    "t": "ọnwa",
+    "pron": "or-nwah",
+    "note": null,
+    "section": "Nature/environment"
+   },
+   {
+    "en": "star",
+    "t": "kpakpando",
+    "pron": "kpar-kpar-nn-doe",
+    "note": null,
+    "section": "Nature/environment"
+   },
+   {
+    "en": "valley",
+    "t": "ǹdàgwùrùgwù",
+    "pron": "oon-DAH-gwoo-roo-gwoo",
+    "note": null,
+    "section": "Nature/environment"
+   },
+   {
+    "en": "Green House effect",
+    "t": "Ịrị elu okpomọkụ ụwa",
+    "pron": "mi-ru elu ee-gwe",
+    "note": null,
+    "section": "Nature/environment"
+   },
+   {
+    "en": "Climate change",
+    "t": "Mgbanwe ọnọdụ ìgwè",
+    "pron": "Mm- gbaa- wee ee-gwe",
+    "note": null,
+    "section": "Nature/environment"
+   },
+   {
+    "en": "Pollutants",
+    "t": "Ọmeto",
+    "pron": "O-mee-tor",
+    "note": null,
+    "section": "Nature/environment"
+   },
+   {
+    "en": "Extinction",
+    "t": "Adighizi",
+    "pron": "AH-dee-zee",
+    "note": null,
+    "section": "Nature/environment"
+   },
+   {
+    "en": "Adaptation",
+    "t": "Nnakweta",
+    "pron": "Nah- kwe-tar",
+    "note": null,
+    "section": "Nature/environment"
+   },
+   {
+    "en": "Emissions",
+    "t": "Mmepụtaga",
+    "pron": "Mme-pu-gar",
+    "note": null,
+    "section": "Nature/environment"
+   },
+   {
+    "en": "Recycling",
+    "t": "nnogwoghari",
+    "pron": "Mm-gwo-HA-rii",
+    "note": null,
+    "section": "Nature/environment"
+   },
+   {
+    "en": "Sustainability",
+    "t": "Adịgide",
+    "pron": "AH- the-gi-dare",
+    "note": null,
+    "section": "Nature/environment"
+   },
+   {
+    "en": "Eco -Friendly",
+    "t": "Nke dị mma maka gburugburu",
+    "pron": "Nkar- de Mma ma-kar gbu-ru-gb-ru",
+    "note": null,
+    "section": "Nature/environment"
+   },
+   {
+    "en": "Food waste",
+    "t": "Mmebi nri",
+    "pron": "Mm-bee n-ri",
+    "note": null,
+    "section": "Nature/environment"
+   },
+   {
+    "en": "Wind",
+    "t": "Ikuku",
+    "pron": "ik-ku-ku",
+    "note": null,
+    "section": "Nature/environment"
+   },
+   {
+    "en": "Wave",
+    "t": "Ebiri mmiri",
+    "pron": "Ee- be- rii MM-MEE-REE",
+    "note": null,
+    "section": "Nature/environment"
+   },
+   {
+    "en": "Habitat",
+    "t": "Ebe obibi",
+    "pron": "Ee-Bay obi-bi",
+    "note": null,
+    "section": "Nature/environment"
+   },
+   {
+    "en": "Eco system",
+    "t": "Eko sistemụ",
+    "pron": "Eko- si-si -te- mụ",
+    "note": null,
+    "section": "Nature/environment"
+   },
+   {
+    "en": "Deforestation",
+    "t": "Mgbuchasi Osisi",
+    "pron": "Mm-gbu-cha-si osi-si",
+    "note": null,
+    "section": "Nature/environment"
+   },
+   {
+    "en": "Drought",
+    "t": "Oké ọkọchị",
+    "pron": "O-ke oko-chi",
+    "note": null,
+    "section": "Nature/environment"
+   },
+   {
+    "en": "Land fill",
+    "t": "Mkpọchi ala",
+    "pron": "Mm-kpo- chi a-la",
+    "note": null,
+    "section": "Nature/environment"
+   },
+   {
+    "en": "Famine",
+    "t": "Ugani",
+    "pron": "Ugh-ga- ni",
+    "note": null,
+    "section": "Nature/environment"
+   },
+   {
+    "en": "house",
+    "t": "ụlọ / ụnọ",
+    "pron": "OO-lor / OO-nor",
+    "note": null,
+    "section": "Housing"
+   },
+   {
+    "en": "bedroom",
+    "t": "ime ụlọ",
+    "pron": "EE-MAY OO-lor",
+    "note": null,
+    "section": "Housing"
+   },
+   {
+    "en": "table",
+    "t": "ndokwasa",
+    "pron": "nn-dor-qua-sah",
+    "note": null,
+    "section": "Housing"
+   },
+   {
+    "en": "refrigerator",
+    "t": "igbeoyi",
+    "pron": "EE-gbay-OH-YEE",
+    "note": null,
+    "section": "Housing"
+   },
+   {
+    "en": "pillow",
+    "t": "nhiweisi",
+    "pron": "nn-hee-way-EE-SEE",
+    "note": null,
+    "section": "Housing"
+   },
+   {
+    "en": "mirror",
+    "t": "enyo",
+    "pron": "eh-nn-yow",
+    "note": null,
+    "section": "Housing"
+   },
+   {
+    "en": "mat",
+    "t": "ute",
+    "pron": "OO-tay",
+    "note": null,
+    "section": "Housing"
+   },
+   {
+    "en": "key",
+    "t": "igodo",
+    "pron": "EE-goe-doh",
+    "note": null,
+    "section": "Housing"
+   },
+   {
+    "en": "chair",
+    "t": "oche",
+    "pron": "oh-chay",
+    "note": null,
+    "section": "Housing"
+   },
+   {
+    "en": "box",
+    "t": "igbe",
+    "pron": "EE-gbay",
+    "note": null,
+    "section": "Housing"
+   },
+   {
+    "en": "bed",
+    "t": "akwa",
+    "pron": "AH-kwa",
+    "note": null,
+    "section": "Housing"
+   },
+   {
+    "en": "basket",
+    "t": "nkata",
+    "pron": "nn-cah-tah",
+    "note": null,
+    "section": "Housing"
+   },
+   {
+    "en": "bucket",
+    "t": "ǹchu",
+    "pron": "N-chu",
+    "note": null,
+    "section": "Housing"
+   },
+   {
+    "en": "broom",
+    "t": "azịzà",
+    "pron": "a-ZI-zà",
+    "note": null,
+    "section": "Housing"
+   },
+   {
+    "en": "luggage",
+    "t": "akpàtị̀",
+    "pron": "a-KPAH-tị̀",
+    "note": null,
+    "section": "Housing"
+   },
+   {
+    "en": "window",
+    "t": "mbo",
+    "pron": "mm-boh",
+    "note": null,
+    "section": "Housing"
+   },
+   {
+    "en": "laundry",
+    "t": "ebe ana-asa akwa",
+    "pron": "AY-BAY ah-nah-ah-sah AH-kwa",
+    "note": null,
+    "section": "Housing"
+   },
+   {
+    "en": "door",
+    "t": "ụzọ",
+    "pron": null,
+    "note": null,
+    "section": "Housing"
+   },
+   {
+    "en": "floor",
+    "t": "ala ụlọ",
+    "pron": null,
+    "note": null,
+    "section": "Housing"
+   },
+   {
+    "en": "dining room",
+    "t": "ụlọ erimeri",
+    "pron": "OO-law ay-ree-may-ree",
+    "note": null,
+    "section": "Housing"
+   },
+   {
+    "en": "kitchen",
+    "t": "usekwu",
+    "pron": "OO-say-coo",
+    "note": null,
+    "section": "Housing"
+   },
+   {
+    "en": "neighbour",
+    "t": "àgbàtòobì",
+    "pron": "à-GBA-tò-obì",
+    "note": null,
+    "section": "Housing"
+   },
+   {
+    "en": "doctor",
+    "t": "dibịa",
+    "pron": "DEE—bee-ya",
+    "note": null,
+    "section": "Health"
+   },
+   {
+    "en": "health",
+    "t": "ahụ ike",
+    "pron": "ah-hoo EE-kay",
+    "note": null,
+    "section": "Health"
+   },
+   {
+    "en": "dentist",
+    "t": "dibịa eze",
+    "pron": "DEE-bee-ya ay-zay",
+    "note": null,
+    "section": "Health"
+   },
+   {
+    "en": "Nurse",
+    "t": "nọọ̄sụ",
+    "pron": "NOO-suu",
+    "note": null,
+    "section": "Health"
+   },
+   {
+    "en": "a nurse who is practicing without a license",
+    "t": "nọọ̄sụ elizā",
+    "pron": "NOO-suu EE-lee-zah",
+    "note": null,
+    "section": "Health"
+   },
+   {
+    "en": "hospital",
+    "t": "ụlọ ọgwụ",
+    "pron": "OO-loh or-gwoo",
+    "note": null,
+    "section": "Health"
+   },
+   {
+    "en": "clinic",
+    "t": "ụlọ ọrịa",
+    "pron": "OO-loh or-REE-yah",
+    "note": null,
+    "section": "Health"
+   },
+   {
+    "en": "drug/medicine",
+    "t": "ọgwụ",
+    "pron": "or-gwoo",
+    "note": null,
+    "section": "Health"
+   },
+   {
+    "en": "Liquid medicine/ drug",
+    "t": "Mmiri ogwu",
+    "pron": "mmi-rii or-gwoo",
+    "note": null,
+    "section": "Health"
+   },
+   {
+    "en": "Bandage",
+    "t": "Bandeeji",
+    "pron": "Band-age",
+    "note": null,
+    "section": "Health"
+   },
+   {
+    "en": "sleeping pills",
+    "t": "ọgwụ ụra",
+    "pron": "or-gwoo OO-rah",
+    "note": null,
+    "section": "Health"
+   },
+   {
+    "en": "infection/disease",
+    "t": "ọrịa",
+    "pron": "or-REE-yah",
+    "note": null,
+    "section": "Health"
+   },
+   {
+    "en": "ringworm",
+    "t": "ọ̀kpụīsieringo",
+    "pron": "ọ̀-kpụ-ī-si-E-RI-ngo",
+    "note": null,
+    "section": "Health"
+   },
+   {
+    "en": "mumps",
+    "t": "agbàgaǹtì",
+    "pron": "a-gbà-GA-ǹtì",
+    "note": null,
+    "section": "Health"
+   },
+   {
+    "en": "mouth blister",
+    "t": "àwaka-ọnụ̄",
+    "pron": "à-wa-ka-O-nụ̄",
+    "note": null,
+    "section": "Health"
+   },
+   {
+    "en": "goitre",
+    "t": "akpụ̀olū",
+    "pron": "A-kpụ̀-o-lū",
+    "note": null,
+    "section": "Health"
+   },
+   {
+    "en": "runny nose",
+    "t": "ezìimī",
+    "pron": "E-zì-imī",
+    "note": null,
+    "section": "Health"
+   },
+   {
+    "en": "dementia",
+    "t": "m̀gbàǹchefù",
+    "pron": "m̀-GBA-ǹ-ch-efù",
+    "note": null,
+    "section": "Health"
+   },
+   {
+    "en": "needle",
+    "t": "ntụtụ",
+    "pron": "nn-too-too",
+    "note": null,
+    "section": "Health"
+   },
+   {
+    "en": "glasses",
+    "t": "ugegbe anya",
+    "pron": "OO-gay-bay ah-nee-yah",
+    "note": null,
+    "section": "Health"
+   },
+   {
+    "en": "stomach ache",
+    "t": "afọ ohihi",
+    "pron": "ah-fore oh-hee-hee",
+    "note": null,
+    "section": "Health"
+   },
+   {
+    "en": "cough",
+    "t": "ụkwara",
+    "pron": "OO-kwa-rah",
+    "note": null,
+    "section": "Health"
+   },
+   {
+    "en": "Ambulance",
+    "t": "Ụgbọ ihe mberede dee)",
+    "pron": "U-gbor E Hay mbe-ree",
+    "note": null,
+    "section": "Health"
+   },
+   {
+    "en": "Prescription",
+    "t": "Ndenye ọgwụ",
+    "pron": "Mm Dee yeh or-gwoo",
+    "note": null,
+    "section": "Health"
+   },
+   {
+    "en": "Dizzy",
+    "t": "Anya Ntụgharị",
+    "pron": "A-nya ntu-gha-rii",
+    "note": null,
+    "section": "Health"
+   },
+   {
+    "en": "Band-Aid",
+    "t": "Ihe mmachi ọnyá",
+    "pron": "E-hay Mma- chi O- nya",
+    "note": null,
+    "section": "Health"
+   },
+   {
+    "en": "Toothache",
+    "t": "Eze mgbu",
+    "pron": "Eze mgbuu",
+    "note": null,
+    "section": "Health"
+   },
+   {
+    "en": "Crutches",
+    "t": "Mkpara enye m aka ije",
+    "pron": "m-kpar-ra enye-m aka ejay",
+    "note": null,
+    "section": "Health"
+   },
+   {
+    "en": "Infusion",
+    "t": "Ịbanye ọgwụ na mmiri",
+    "pron": "Ee-Bay -nye oo gwo na Me-ri",
+    "note": null,
+    "section": "Health"
+   },
+   {
+    "en": "Syringe",
+    "t": "Ndụdụ",
+    "pron": "m-du-du",
+    "note": null,
+    "section": "Health"
+   },
+   {
+    "en": "Stethoscope",
+    "t": "Ngwo ọrụ na elele akụkụ obi",
+    "pron": "N-gwo-orlu-nah-ele-le obi",
+    "note": null,
+    "section": "Health"
+   },
+   {
+    "en": "Stretcher",
+    "t": "Ngwo ọrụ ndina mbughari",
+    "pron": "N-gwo orlu ndị- na m- buh- gha- ri",
+    "note": null,
+    "section": "Health"
+   },
+   {
+    "en": "Xrays",
+    "t": "Ụtarị ọkụ ( U- ta-ri o-ku)",
+    "pron": null,
+    "note": null,
+    "section": "Health"
+   },
+   {
+    "en": "Allergy",
+    "t": "Nsọ (N-sor)",
+    "pron": null,
+    "note": null,
+    "section": "Health"
+   },
+   {
+    "en": "Ear plug",
+    "t": "Ọkpọ ntị",
+    "pron": "O-kpor ntị",
+    "note": null,
+    "section": "Health"
+   },
+   {
+    "en": "Eye drop",
+    "t": "Mmiri ọgwụ anya",
+    "pron": "M-mi-rii oo- gwo A-nya",
+    "note": null,
+    "section": "Health"
+   },
+   {
+    "en": "Vaccine",
+    "t": "Ọgwụ mgbochi",
+    "pron": "Or -gwo m-gbo-chi",
+    "note": null,
+    "section": "Health"
+   },
+   {
+    "en": "Aids",
+    "t": "Ọrịa mminwu ((or-REE-yah Mm-ii-wu)",
+    "pron": null,
+    "note": null,
+    "section": "Health"
+   },
+   {
+    "en": "Pharmacy",
+    "t": "Ụlọ ahịa ogwu",
+    "pron": "U-law ah-ia oo gwo",
+    "note": null,
+    "section": "Health"
+   },
+   {
+    "en": "Antibiotic",
+    "t": "Ọgwụ nje",
+    "pron": "Or- gwo n-je",
+    "note": null,
+    "section": "Health"
+   },
+   {
+    "en": "Germs",
+    "t": "Nje (N-je)",
+    "pron": null,
+    "note": null,
+    "section": "Health"
+   },
+   {
+    "en": "Pain killer",
+    "t": "Ọgwụ ahụ mgbu.",
+    "pron": "Oo-gwo Ahụ m- gbu",
+    "note": null,
+    "section": "Health"
+   },
+   {
+    "en": "Vitamin",
+    "t": "Vaịtmin",
+    "pron": "Vee-ta- me",
+    "note": null,
+    "section": "Health"
+   },
+   {
+    "en": "Aspirin",
+    "t": "Ọgwụ aspirini (or-gwo as-pi-ri-ni)",
+    "pron": null,
+    "note": null,
+    "section": "Health"
+   },
+   {
+    "en": "Nauseous",
+    "t": "Afọ Ntụgharị",
+    "pron": "A-for- ntu-gha-rii",
+    "note": null,
+    "section": "Health"
+   },
+   {
+    "en": "Symptoms",
+    "t": "Mgbaama ọrịa",
+    "pron": "Oo-gba -Amar- oo-ria",
+    "note": null,
+    "section": "Health"
+   },
+   {
+    "en": "I swallow",
+    "t": "Ana m elo (Ah Nah -m elo)",
+    "pron": null,
+    "note": null,
+    "section": "Health"
+   },
+   {
+    "en": "Faint",
+    "t": "Ịda mbà (ịdah m ah)",
+    "pron": null,
+    "note": null,
+    "section": "Health"
+   },
+   {
+    "en": "Nightmare",
+    "t": "Nrọ ọjọọ",
+    "pron": "EN-ro or-jo",
+    "note": null,
+    "section": "Health"
+   },
+   {
+    "en": "Psychologist",
+    "t": "Ọka mmụta ọkaramgbawa",
+    "pron": "Ọ -ka -mm-uta nah O- kara-gba-wa",
+    "note": null,
+    "section": "Health"
+   },
+   {
+    "en": "arthritis",
+    "t": "àgbàikpèrè",
+    "pron": "A-GBA-i-kpè-rè",
+    "note": null,
+    "section": "Health"
+   },
+   {
+    "en": "sore throat",
+    "t": "olu gụ̀:",
+    "pron": "O-lu-gụ̀",
+    "note": null,
+    "section": "Health"
+   },
+   {
+    "en": "blindness",
+    "t": "isi",
+    "pron": "EE-SEE",
+    "note": null,
+    "section": "Health"
+   },
+   {
+    "en": "fever",
+    "t": "ahụ ọkụ",
+    "pron": "ah-hoo or-koo",
+    "note": null,
+    "section": "Health"
+   },
+   {
+    "en": "flu",
+    "t": "ịba",
+    "pron": "EE-bah",
+    "note": null,
+    "section": "Health"
+   },
+   {
+    "en": "Malaria",
+    "t": "ịba",
+    "pron": "EE-bah",
+    "note": null,
+    "section": "Health"
+   },
+   {
+    "en": "high blood pressure",
+    "t": "ọ̀bàràmgbalịelū",
+    "pron": "ọ̀-bà-rà-MGBA-lị-elū",
+    "note": null,
+    "section": "Health"
+   },
+   {
+    "en": "cripple",
+    "t": "ǹgwụrọ̄",
+    "pron": "ǹ-GWU-rọ̄",
+    "note": null,
+    "section": "Health"
+   },
+   {
+    "en": "epilepsy",
+    "t": "àkwụkwụ̀",
+    "pron": "A-kwụ-kwụ̀",
+    "note": null,
+    "section": "Health"
+   },
+   {
+    "en": "elephantiasis",
+    "t": "ènyiūrē",
+    "pron": "è-NYI-ūrē",
+    "note": null,
+    "section": "Health"
+   },
+   {
+    "en": "heart attack",
+    "t": "obi mgbafu",
+    "pron": "OH-BEE mm-gba-foo",
+    "note": null,
+    "section": "Health"
+   },
+   {
+    "en": "itch",
+    "t": "ọkọ",
+    "pron": "or-cor",
+    "note": null,
+    "section": "Health"
+   },
+   {
+    "en": "headache",
+    "t": "isiọ̄wụ̄wā",
+    "pron": "I-SI-ọ̄-wụ̄-wā",
+    "note": null,
+    "section": "Health"
+   },
+   {
+    "en": "madness",
+    "t": "ara",
+    "pron": "A-RA",
+    "note": null,
+    "section": "Health"
+   },
+   {
+    "en": "body pain",
+    "t": "àhụm̄gbū",
+    "pron": "à-HUM-gbū",
+    "note": null,
+    "section": "Health"
+   },
+   {
+    "en": "flu",
+    "t": "ịba",
+    "pron": "EE-bah",
+    "note": null,
+    "section": "Health"
+   },
+   {
+    "en": "sneezing",
+    "t": "uzerē::",
+    "pron": "OO-zay-ray",
+    "note": null,
+    "section": "Health"
+   },
+   {
+    "en": "I’m sick",
+    "t": "Ahụ adịghị m",
+    "pron": "ah-hoo ah-dee-gee mm",
+    "note": null,
+    "section": "Health"
+   },
+   {
+    "en": "I have a cold",
+    "t": "Oyi n’ama m",
+    "pron": "OH-YEE nah-ah-mah mm",
+    "note": null,
+    "section": "Health"
+   },
+   {
+    "en": "I am cold",
+    "t": "Oyi na-atụ m",
+    "pron": "OH-YEE nah-ah-tum",
+    "note": null,
+    "section": "Health"
+   },
+   {
+    "en": "I am hot",
+    "t": "Ahụ nà-ekpo m ọkụ",
+    "pron": "AH-HUU nah-e-kpom oku",
+    "note": null,
+    "section": "Health"
+   },
+   {
+    "en": "-kwánụ́",
+    "t": "'though' This is usually added to the end of a question to make something inclusive.",
+    "pron": null,
+    "note": "KWA-NOO",
+    "section": "Expressions and particles"
+   },
+   {
+    "en": "-ụ̀kwá",
+    "t": "'as well' similar to 'kwanu' but is added at the end of any sentence for the same effect.",
+    "pron": null,
+    "note": "ooh-KWA",
+    "section": "Expressions and particles"
+   },
+   {
+    "en": "èwó!",
+    "t": "'oh no!' An exclamation that can be made out of exhaustion, either from laughing at a joke or when work is done, realising a mistake, like leaving the lights in the house on all night, or any other terrible event.",
+    "pron": null,
+    "note": "ay-WOAH",
+    "section": "Expressions and particles"
+   },
+   {
+    "en": "Chínēkè!",
+    "t": "'God!' Chineke is 'God' and is a common expression used for the same purposes as 'Jesus' often is in English.",
+    "pron": null,
+    "note": "CHEE-NAY-kay",
+    "section": "Expressions and particles"
+   },
+   {
+    "en": "ó!",
+    "t": "'Okay, all right' A exclamation that often means agreeing with something, although it can sometimes be used as sarcasm, a common situation where this is used is when someone is arrogant in their knowledge of something. It is often used on its own, but can be attached to another word, e.g 'Chim o!' meaning 'my spirit'.",
+    "pron": null,
+    "note": "OH",
+    "section": "Expressions and particles"
+   },
+   {
+    "en": "héwù!",
+    "t": "'No!' An expression used in a shocking tragic moment.",
+    "pron": null,
+    "note": "HEY-woo",
+    "section": "Expressions and particles"
+   },
+   {
+    "en": "Ọ́ dị̀kwà égwù",
+    "t": "'Impossible' Sometimes used to show absolute rejection of something.",
+    "pron": null,
+    "note": "AW dee-kwah EH-gwoo",
+    "section": "Expressions and particles"
+   },
+   {
+    "en": "tụ̀fíàkwà",
+    "t": "'God forbid!' Extreme rejection or opposition of something, usually followed with clicking fingers over the head as to rid oneself of the thing in question. This is often a reaction to an abomination.",
+    "pron": null,
+    "note": "too-FEE-ya-kwa",
+    "section": "Expressions and particles"
+   },
+   {
+    "en": "Chínēkè é kwélé ị́hyẹ́ ọ́jọ̄",
+    "t": "'God will not allow a bad thing' An exclamation made out of shock when a bad thing happens.",
+    "pron": null,
+    "note": "CHEE-NAY-kay EH KWEH-LEH EE-HEE-YEAH OH-JAW",
+    "section": "Expressions and particles"
+   },
+   {
+    "en": "Eziokwu!",
+    "t": "'Really!' An expression used to affirm reality or truth.",
+    "pron": null,
+    "note": "AY-ZEE-OH-KWOO",
+    "section": "Expressions and particles"
+   },
+   {
+    "en": "Ehe!",
+    "t": "'Yes!' An affirmative exclamation in agreement with someone or something.",
+    "pron": null,
+    "note": "EH-HEH",
+    "section": "Expressions and particles"
+   },
+   {
+    "en": "Nenu!",
+    "t": "'Look at that!' An expression that describes shock, surprise, pleasure, displeasure or disappointment.",
+    "pron": null,
+    "note": "NAY-NOO",
+    "section": "Expressions and particles"
+   },
+   {
+    "en": "Chai!",
+    "t": "An expression that describes shock, surprise, bewilderment, pain, disappointment, pity, regret.",
+    "pron": null,
+    "note": "CHAYI",
+    "section": "Expressions and particles"
+   },
+   {
+    "en": "Arụ emee! (AH-RUH ay-MAY!) /Alụ emee",
+    "t": "Abomination!: An exclamation used to signify that an abominable act has occurred in the particular location",
+    "pron": null,
+    "note": "AH-LUH ay-MAY!",
+    "section": "Expressions and particles"
+   },
+   {
+    "en": "Inukwá",
+    "t": "'can you imagine' This is usually an exclamation to a statement made that is surprising or the least expected thing to hear.",
+    "pron": null,
+    "note": "I-NU-kwá",
+    "section": "Expressions and particles"
+   },
+   {
+    "en": "Conduct",
+    "t": "umerē (UH-me-rē)",
+    "pron": null,
+    "note": null,
+    "section": "Attitudes"
+   },
+   {
+    "en": "Anger",
+    "t": "Íwé (EE-WAY)",
+    "pron": null,
+    "note": null,
+    "section": "Attitudes"
+   },
+   {
+    "en": "Arrogance",
+    "t": "ǹgàǹgà (ǹ-GAN-gà)",
+    "pron": null,
+    "note": null,
+    "section": "Attitudes"
+   },
+   {
+    "en": "Respect",
+    "t": "ǹsopuru (ǹ-SO-pu-ru)",
+    "pron": null,
+    "note": null,
+    "section": "Attitudes"
+   },
+   {
+    "en": "A Gossip",
+    "t": "onyeàsị̀rị̀ (oh-NYAH-à-sị̀-rị̀)",
+    "pron": null,
+    "note": null,
+    "section": "Attitudes"
+   },
+   {
+    "en": "Generosity, bounty",
+    "t": "afọọ̄mā (a-FOO-ọ̄mā)",
+    "pron": null,
+    "note": null,
+    "section": "Attitudes"
+   },
+   {
+    "en": "Good will, Good work",
+    "t": "ọrụọma(OO-rụ-ọ-ma)",
+    "pron": null,
+    "note": null,
+    "section": "Attitudes"
+   },
+   {
+    "en": "Politeness",
+    "t": "ọnụ ọma (OO-nu-ọ-ma)",
+    "pron": null,
+    "note": null,
+    "section": "Attitudes"
+   },
+   {
+    "en": "A hot tempered person/ being hot tempered",
+    "t": "Onye íwé ọkụ (OH-NYAY EE-WAY aw-KUH)",
+    "pron": null,
+    "note": null,
+    "section": "Attitudes"
+   },
+   {
+    "en": "Patience",
+    "t": "Ǹdìdì (nn-dih-dih)",
+    "pron": null,
+    "note": null,
+    "section": "Attitudes"
+   },
+   {
+    "en": "Mutual agreement",
+    "t": "kwekọrịta (kwe-KOO-RI-ta)",
+    "pron": null,
+    "note": null,
+    "section": "Attitudes"
+   },
+   {
+    "en": "Obedience",
+    "t": "nrubiisī (n-ru-BI-isī)",
+    "pron": null,
+    "note": null,
+    "section": "Attitudes"
+   },
+   {
+    "en": "Dis obedience",
+    "t": "nnupụ̀isi (n-nu-PU-isī)",
+    "pron": null,
+    "note": null,
+    "section": "Attitudes"
+   },
+   {
+    "en": "Righteousness",
+    "t": "eziòmùmē (A-ZI-ò-mù-mē)",
+    "pron": null,
+    "note": null,
+    "section": "Attitudes"
+   },
+   {
+    "en": "Be patient",
+    "t": "nwee ndidi (nway-AY nn-dih-dih)",
+    "pron": null,
+    "note": null,
+    "section": "Attitudes"
+   },
+   {
+    "en": "A patient person",
+    "t": "Onye nwere ndidi (OH-NYAY nway -RAY nn-dih-dih)",
+    "pron": null,
+    "note": null,
+    "section": "Attitudes"
+   },
+   {
+    "en": "Humility",
+    "t": "Umeala (UH-MAY-ah-lah)",
+    "pron": null,
+    "note": null,
+    "section": "Attitudes"
+   },
+   {
+    "en": "Being humble",
+    "t": "ịdị umeala (EE-DEE UH-MAY-ah-lah)",
+    "pron": null,
+    "note": null,
+    "section": "Attitudes"
+   },
+   {
+    "en": "Being homely",
+    "t": "Anya iru mmadụ àlà (AH-NYA EE-ruh mm-AH-du ahlah)",
+    "pron": null,
+    "note": null,
+    "section": "Attitudes"
+   },
+   {
+    "en": "Lazy",
+    "t": "Umengwú (UH-may NN-GWU)",
+    "pron": null,
+    "note": null,
+    "section": "Attitudes"
+   },
+   {
+    "en": "Will power, Self Control",
+    "t": "mkpebìsi (m-kpe-BI-si)",
+    "pron": null,
+    "note": null,
+    "section": "Attitudes"
+   },
+   {
+    "en": "Weakness",
+    "t": "adị̄ghīkē (a-DIGH-īkē)",
+    "pron": null,
+    "note": null,
+    "section": "Attitudes"
+   },
+   {
+    "en": "Stinginess",
+    "t": "akantachị (a-KA-nta-chị)",
+    "pron": null,
+    "note": null,
+    "section": "Attitudes"
+   },
+   {
+    "en": "Being lazy",
+    "t": "ịdị Umengwú(EE-DEE UH-MAY- nnGWUH)",
+    "pron": null,
+    "note": null,
+    "section": "Attitudes"
+   },
+   {
+    "en": "Meanness/Wickedness",
+    "t": "afọ ịta mmiri (AH-FAW EE-TAmm-EE-REE)",
+    "pron": null,
+    "note": null,
+    "section": "Attitudes"
+   },
+   {
+    "en": "A wicked person",
+    "t": "Onye obi ọjọọ/onye afọ tàrà mmiri /onye ọjọọ (OH-NYAY OH-be aw-jaw-aw/OH-NYAY AH-FAWt ah-rah mm-EE-REE/OH-NYAY AW-JAW-AW)",
+    "pron": null,
+    "note": null,
+    "section": "Attitudes"
+   },
+   {
+    "en": "Greed",
+    "t": "Anya úkwú(AH-NYAH UK-WUH)",
+    "pron": null,
+    "note": null,
+    "section": "Attitudes"
+   },
+   {
+    "en": "A greedy person",
+    "t": "Onye anya úkwú (OH-NYAY AH-AN-YAH UK-WUH)",
+    "pron": null,
+    "note": null,
+    "section": "Attitudes"
+   },
+   {
+    "en": "Lie",
+    "t": "Ụ̀ghá (oo-HAH): àsị́ (ah-SEE): ǹtụ́ (nn-TUH)",
+    "pron": null,
+    "note": null,
+    "section": "Attitudes"
+   },
+   {
+    "en": "Liar",
+    "t": "Onye ụ̀ghá (OH-NYAY oo-HAH): onye asị (OH-NYAY ah-SEE): onye ǹtụ́ (OH-NYAY nn-TUH)",
+    "pron": null,
+    "note": null,
+    "section": "Attitudes"
+   },
+   {
+    "en": "Cheating",
+    "t": "Ághụ̀ghọ̀ (AH-huh-haw): áwụ̀wọ̀ (AH-wuh-waw)",
+    "pron": null,
+    "note": null,
+    "section": "Attitudes"
+   },
+   {
+    "en": "A cheat",
+    "t": "Onye ághụ̀ghọ̀ (OH-NYAY AH-huh-haw): onye áwụ̀wọ̀ (OH-NYAY AH-wuh-waw)",
+    "pron": null,
+    "note": null,
+    "section": "Attitudes"
+   },
+   {
+    "en": "Stubbornness",
+    "t": "Isi Ike(EE-SEA-KAY)",
+    "pron": null,
+    "note": null,
+    "section": "Attitudes"
+   },
+   {
+    "en": "A stubborn person",
+    "t": "Onye isi Ike (OH-NYAY EE-SEA-KAY)",
+    "pron": null,
+    "note": null,
+    "section": "Attitudes"
+   },
+   {
+    "en": "Pride",
+    "t": "Ḿpákó (MM-PAH-KOH): Ókómókó (OH-KOH-MOH-KOH)",
+    "pron": null,
+    "note": null,
+    "section": "Attitudes"
+   },
+   {
+    "en": "A proud person",
+    "t": "Onye Ḿpákó (OH-NYAY MM-PAH-KOH): Onye Ókómókó (OH-NYAY OH-KOH-MOH-KOH)",
+    "pron": null,
+    "note": null,
+    "section": "Attitudes"
+   },
+   {
+    "en": "Stupid",
+    "t": "Iberibe (ee-bay-REE-bay)",
+    "pron": null,
+    "note": null,
+    "section": "Attitudes"
+   },
+   {
+    "en": "A stupid person",
+    "t": "Onye iberibe (OH-NYAY ee-bay-REE-bay)",
+    "pron": null,
+    "note": null,
+    "section": "Attitudes"
+   },
+   {
+    "en": "Carefulness",
+    "t": "Mkpachapụ-anya (MM-KPAH-chah-PUA-NYAH)",
+    "pron": null,
+    "note": null,
+    "section": "Attitudes"
+   },
+   {
+    "en": "Be careful",
+    "t": "Kpachapụ anya gị (KPAH-chah-PUA-NYAH GEE)",
+    "pron": null,
+    "note": null,
+    "section": "Attitudes"
+   },
+   {
+    "en": "A careful person",
+    "t": "Onye na-akpachapụ anya (OH-NYAY nahKPAH-chah-PUA-NYAH)",
+    "pron": null,
+    "note": null,
+    "section": "Attitudes"
+   },
+   {
+    "en": "Downcast, depressed, frustrated",
+    "t": "Ị́sụ̀ ǹgọ̀ǹgọ̀ (EE-suhn-gone-gaw)",
+    "pron": null,
+    "note": null,
+    "section": "Attitudes"
+   },
+   {
+    "en": "New Yam Festival",
+    "t": "Iri ji (EErEE-GEE)",
+    "pron": null,
+    "note": null,
+    "section": "Festivals"
+   },
+   {
+    "en": "Traditional marriage",
+    "t": "alumdi na nwunye omenala (ahluum-dee nah whu-nye Omhe-nah-lah)",
+    "pron": null,
+    "note": null,
+    "section": "Festivals"
+   },
+   {
+    "en": "Royal Banquet",
+    "t": "oriri eze (O-ree-ree ezeh)",
+    "pron": null,
+    "note": null,
+    "section": "Festivals"
+   },
+   {
+    "en": "New Cocoyam Festival",
+    "t": "Iri édè (EErEE AY-DAY)",
+    "pron": null,
+    "note": null,
+    "section": "Festivals"
+   },
+   {
+    "en": "Awo adịghị agba oso ehihie na efu",
+    "t": "Literal translation: A toad does not run in the daytime for nothing. / Meaning: Every unusual behavior has a reason.",
+    "pron": null,
+    "note": null,
+    "section": "Proverbs"
+   },
+   {
+    "en": "Ura ga-eju onye nwụrụ anwụ afọ",
+    "t": "Literal translation: Sleep will fill the stomach of the dead. / Meaning: The dead have no worries; rest is for the dead.",
+    "pron": null,
+    "note": null,
+    "section": "Proverbs"
+   },
+   {
+    "en": "Gịdị gịdị bụ ugwu eze",
+    "t": "Literal translation: Unity is the pride of a king. / Meaning: There is strength in unity.",
+    "pron": null,
+    "note": null,
+    "section": "Proverbs"
+   },
+   {
+    "en": "Chọọ ewu ojii ka chi dị",
+    "t": "Literal translation: Look for the black goat while it's still day. / Meaning: Do what you need to do while there's still time.",
+    "pron": null,
+    "note": null,
+    "section": "Proverbs"
+   },
+   {
+    "en": "Otu onye tuo izu, o gbue ochu",
+    "t": "Literal translation: If one person alone discusses a matter, he commits murder. / Meaning: Seek advice because consultation prevents mistakes.",
+    "pron": null,
+    "note": null,
+    "section": "Proverbs"
+   },
+   {
+    "en": "Ihe ehi hụrụ gbalaga oso ka okuku hụrụ na-atụ ọnụ",
+    "t": "Literal translation: What the cow saw and ran, the fowl saw and is clucking. / Meaning: Be cautious, not everyone reacts the same way to danger.",
+    "pron": null,
+    "note": null,
+    "section": "Proverbs"
+   },
+   {
+    "en": "Oge adịghị eche mmadụ",
+    "t": "Literal translation: Time does not wait for anyone. / Meaning: Time waits for no one; act promptly.",
+    "pron": null,
+    "note": null,
+    "section": "Proverbs"
+   },
+   {
+    "en": "Ewu nwụrụ n'ọba ji abụghị agụụ gburu ya",
+    "t": "Literal translation: A goat that dies in a barn full of yams was not killed by hunger. / Meaning: Negligence or other factors caused the downfall, not lack",
+    "pron": null,
+    "note": null,
+    "section": "Proverbs"
+   },
+   {
+    "en": "A ma ka mmiri si were baa n'opi ugboguru?",
+    "t": "Literal translation: Who knows how water entered the stalk of the pumpkin? / Meaning: Some situations are mysterious or unexplainable.",
+    "pron": null,
+    "note": null,
+    "section": "Proverbs"
+   },
+   {
+    "en": "Onye nwere ndidi n'eri anụ ukpo",
+    "t": "Literal translation: The patient person eats the meaty bone. / Meaning: Patience gives the best rewards.",
+    "pron": null,
+    "note": null,
+    "section": "Proverbs"
+   },
+   {
+    "en": "Aka ekpe na-akwọ aka nri, aka nri na-akwọ aka ekpe",
+    "t": "Literal translation: The left hand washes the right hand, and the right washes the left. / Meaning: Mutual support leads to success.",
+    "pron": null,
+    "note": null,
+    "section": "Proverbs"
+   },
+   {
+    "en": "Nwata kwọrọ aka na-eso okenye eri nri",
+    "t": "Literal translation: A child who washes his hands is allowed to eat with elders. / Meaning: Good behavior earns respect and inclusion.",
+    "pron": null,
+    "note": null,
+    "section": "Proverbs"
+   },
+   {
+    "en": "Onye ajụjụ adịghị efu ụzọ",
+    "t": "Literal translation: He who asks questions does not miss the road. / Meaning: Seeking knowledge brings guidance and prevents mistakes.",
+    "pron": null,
+    "note": null,
+    "section": "Proverbs"
+   },
+   {
+    "en": "Onye na-emechi ọnụ ya, anaghị egbu ya n'azụ",
+    "t": "Literal translation: He who keeps his mouth shut is not killed from behind. / Meaning: Discretion can prevent trouble.",
+    "pron": null,
+    "note": null,
+    "section": "Proverbs"
+   },
+   {
+    "en": "Mberede ka eji ama dike",
+    "t": "Literal translation: It is in emergency that a hero is known. / Meaning: True character is revealed in times of crisis.",
+    "pron": null,
+    "note": null,
+    "section": "Proverbs"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

@@ -1,0 +1,526 @@
+{
+ "id": "dz",
+ "name": "Dzongkha",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "dz",
+ "countries": [
+  {
+   "name": "Bhutan",
+   "iso2": "BT",
+   "share": 47,
+   "cldrStatus": "official",
+   "url": "https://en.wikivoyage.org/wiki/Bhutan",
+   "rev": 5445466,
+   "respect": [
+    "Much of what is considered good manners in South Asia is applicable to Bhutan.",
+    "The Bhutanese king and royal family enjoy a deserved high level of respect in Bhutan. Speaking ill of them is considered extremely disrespectful.",
+    "As is the case in many countries in Asia, Bhutanese culture is hierarchical, which means that showing respect for the elderly is important. Try to conduct yourself appropriately when conversing with someone older than you or in a position of authority.",
+    "Religion plays an important role in the lives of many Bhutanese people. Although Vajrayana Buddhism is the country's state religion, the Bhutanese constitution prohibits political activities and parties based on religion and allows people the right to freely practice the religion of their choice. This being said, proselytism is illegal and is punishable by imprisonment.",
+    "Sacred objects. Always pass mani stones, stupas and other religious objects with your right side nearest to the object, and turn prayer wheels in a clockwise direction. Never sit on mani stones or stupas.",
+    "Clothing. When visiting temples, remove shoes and headgear and wear clothing that expresses respect for the sacred nature of the site. Shorts and revealing clothes should be avoided. Dress respectfully when visiting temples and Dzongs (fortified buildings, like castles), so that you do not cause offence. Your tour guide will be able to advise.",
+    "Donations. At monasteries, it is custom to make a small donation to the monks as a sign of respect; and also to the Buddhist statues as a means of developing a generous and spacious mind. There are many places in each temple where you can donate, and it is expected that you donate to each place. Remember to carry small notes for this gesture. However, making a donation is not mandatory.",
+    "Smoking. It is illegal to smoke at monasteries and in public places. Larger cafes and restaurants will have a designated smoking area.",
+    "Wildlife, animal products and souvenirs. Environmental conservation is critically important to Bhutan. You could be imprisoned for harming protected species. Littering is illegal in Bhutan",
+    "Photography and video recording are considered disruptive in most temples and monasteries. Ask for permission."
+   ],
+   "talk": [
+    "Bhutan is a linguistically diverse country, with many languages spoken throughout the country.",
+    "Dzongkha, a member of the Tibetic language family, is the national language of the country and the mother tongue of most people residing in Western Bhutan.",
+    "In Eastern Bhutan, the major regional language is Sharchopkha (Tshangla), which derives much of its vocabulary from Classical Tibetan. The language is mostly used as a spoken language rather than a written language.",
+    "In the Bumthang region, the major regional language is Bumthangkha, which is not similar to Dzongkha.",
+    "Nepali is understood by a vast majority of Bhutanese and it is the most widely spoken Indo-Aryan language in the country.",
+    "English is widely understood by the vast majority of Bhutanese, as it is used as the medium of instruction in Bhutanese schools.",
+    "Due to the influence of Bollywood (Hindi-language cinema) and close relations with India, some Bhutanese people can also understand Hindi, but it is not as widely spoken as Nepali.",
+    "Aspects of talking in Bhutan include:",
+    "La. The suffix 'la' is an honorific, and many Bhutanese feel that their remarks sound too harsh if it is not used, and this carries over even into English. So, don't be surprised if you hear expressions such as \"Yes-la\" or \"I'm not sure-la\". It just implies respect.",
+    "Reach. In Bhutan, the verb 'reach' means to 'take' or 'accompany' (a person). For example: \"I'll reach you to the bus station\" means \"I'll take/accompany you to the bus station.\"",
+    "Cousin-brother, Cousin-sister. Extended families living under one roof are common in Bhutan. As a result, the dividing line between siblings and cousins is blurred, and so it is not uncommon to be introduced to a \"cousin-brother\" or \"cousin-sister\". Although these people are just cousins, the English word implies a more distant relationship than is the fact in Bhutan.",
+    "BST. The exact meaning of this phrase is 'Bhutan Standard Time', but as Bhutanese people are notorious for being late or just not turning up at all, it has taken on the meaning of 'Bhutan Stretchable Time'. Therefore, when someone arrives late, they will often excuse themselves by saying that they are running on BST."
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Dzongkha phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Dzongkha_phrasebook",
+  "rev": 5320549,
+  "pronunciation": [
+   "Vowels are [a ɛ e i ø y ɜ ɨ o u]. Diphthongs are [ai au ei øy ɤu/ou iɛ uɔ/yɔ]. The only coda is eng, in /aŋ eŋ oŋ/ and syllabic [ŋ̩]."
+  ],
+  "register": [],
+  "phrases": [
+   {
+    "en": "Hello",
+    "t": "Kuzoozangpo la",
+    "pron": null,
+    "note": "formal",
+    "section": "Basics"
+   },
+   {
+    "en": "Hello",
+    "t": "Kuzoozangpo",
+    "pron": null,
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "Gadaybay Zhu yi Ga?",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I'm fine",
+    "t": "Legshom (Layshom) or Legshom bey rang yoe (full)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "Chhoe gi ming ga chi mo?: What is your name (formal) / Na ge tshen ga chi zhuwu eena?",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "My name is _____",
+    "t": "Nge gi ming _____ in",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I am from ____",
+    "t": "Nga ____ lay in la",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you",
+    "t": "Kadrin chhe",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "See you later",
+    "t": "Shoo lay log jay gay",
+    "pron": null,
+    "note": "formal",
+    "section": "Basics"
+   },
+   {
+    "en": "See you later",
+    "t": "Tama chhay gay",
+    "pron": null,
+    "note": "alternate",
+    "section": "Basics"
+   },
+   {
+    "en": "See you tomorrow",
+    "t": "Naba chhay gay",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where",
+    "t": "Gatey",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "How much",
+    "t": "Gademchi",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is the Problem?",
+    "t": "Choe gi Ka Ngyel ga chi mo?",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Where is the Bank?",
+    "t": "Ngyul Khang Ga teey mo?",
+    "pron": null,
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "0",
+    "t": "leykor",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1",
+    "t": "chi",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2",
+    "t": "nyi",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "3",
+    "t": "sum",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "4",
+    "t": "zhi",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "5",
+    "t": "nga",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "6",
+    "t": "dru",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "7",
+    "t": "dhuen",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "8",
+    "t": "ghay",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "9",
+    "t": "gu",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10",
+    "t": "chutham",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "11",
+    "t": "chu chi",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "12",
+    "t": "chu nyi",
+    "pron": null,
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "time",
+    "t": "(...)",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "o'clock",
+    "t": "bazaar",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "8 o'clock",
+    "t": "bazaar gyed/ chhutsed gyed",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "_____ minute",
+    "t": "karma",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ hour",
+    "t": "chhutsed",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ day",
+    "t": "Zha/nim",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ week",
+    "t": "dhuenthra",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ month",
+    "t": "Daw",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ year",
+    "t": "Lo",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "Monday",
+    "t": "Migmar",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Tuesday",
+    "t": "Lhagpa",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Wednesday",
+    "t": "Phurba",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Thursday",
+    "t": "Pasang",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Friday",
+    "t": "Penpa",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Saturday",
+    "t": "Nima",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Sunday",
+    "t": "Dawa",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "January",
+    "t": "indha dangpa",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "February",
+    "t": "indha nyipa",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "March",
+    "t": "indha sumpa, indha zhipa, indha ngapa, indha drukpa, indha duenpa, indha gyepa, indha gupa and indha chunyepa for December",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "Note",
+    "t": "For the months of lunar calendar the prefix is rangda, indha is used for the months of the international calendar.",
+    "pron": null,
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "Green",
+    "t": "Changkha",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Red",
+    "t": "Marp",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "White",
+    "t": "Karp",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Blue",
+    "t": "Hoem",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Black",
+    "t": "Naap",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Yellow",
+    "t": "Sep",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Orange",
+    "t": "Leewang",
+    "pron": null,
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "Taxi",
+    "t": "la khor",
+    "pron": null,
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Fare",
+    "t": "la",
+    "pron": null,
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "how much",
+    "t": "ga day chi in na la",
+    "pron": null,
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Alcoholic Beverage",
+    "t": "Changg",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Bar",
+    "t": "Changkhang",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Tip",
+    "t": "soera",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "What's the bill?",
+    "t": "Ga de chi mo",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "I am drunk",
+    "t": "changg dang so ye",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Water",
+    "t": "chu",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Local Drink",
+    "t": "Ara",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "It is strong",
+    "t": "ah ni ga tra du",
+    "pron": null,
+    "note": "spirit",
+    "section": "Bars"
+   },
+   {
+    "en": "It is mild",
+    "t": "lha si si du",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

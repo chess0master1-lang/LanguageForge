@@ -1,0 +1,2496 @@
+{
+ "id": "hy",
+ "name": "Armenian",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "hy",
+ "countries": [
+  {
+   "name": "Armenia",
+   "iso2": "AM",
+   "share": 99,
+   "cldrStatus": "official",
+   "url": "https://en.wikivoyage.org/wiki/Armenia",
+   "rev": 5436077,
+   "respect": [
+    "Armenians are like any other Europeans in their manners and lifestyle, though very much on the traditional end of the spectrum. In contrast to Western Europe, Armenia remains deeply religious, and women occupy a place in society that Western Europe has not seen for a number of generations.",
+    "Women are traditionally treated with chivalry. Female travellers should not be surprised or alarmed if their male Armenian friends take the initiative to pay the bills at a restaurant, give up their seat on public transportation for them, open every door in front of them, and/or help them carry items or objects. Male travellers should understand that these nuances will be expected by Armenian women, even if they're not in a romantic relationship with one. The \"ladies first\" rule is considered important.",
+    "Many Armenians believe that Russian rule saved Armenia from complete Turkish extermination, and many Armenians are Russophiles. Almost every Armenian has relatives in Russia, Russians as individuals are very well received, and Russian continues to be widely spoken as a second language (although Armenians still may not necessarily support the Russian government unconditionally, so it might be a good idea to avoid talking about them unless you know the person you are talking to well enough). Similarly, Armenians are generally grateful to the Arabs and Persians for protecting many of their kinsmen from the Turks during the Armenian Genocide.",
+    "Staring is quite common in Armenia; People, both old and young, are likely to stare at you simply for being a foreigner, though this doesn't happen as much in Yerevan as it does in other cities/towns and in out-of-the-way places. Do not be surprised if such curiosity doesn't extend beyond a stare. Staring does not indicate hostility; it indicates curiosity.",
+    "The Armenian Apostolic Church, part of the Oriental Orthodox communion, is the state religion and adhered to by about 95% of the population, though freedom of religion is generally respected. When visiting churches, you are expected to dress modestly (i.e. no shorts, miniskirts, sleeveless shirts/tops), men are required to remove their hats, while women are required to cover hair with a shawl or veil. Since entrance is free, lighting a candle can be a nice, but completely optional gesture.",
+    "Direct personal questions (based on your personal life, salary, education, and lifestyle) are commonly asked. To Armenians, it's not considered impolite, there is just no societal stigma in sharing what some cultures consider personal information.",
+    "Respect for elders is important in Armenia. It's common for Armenian parents to be intimately involved in the life choices of their children, and on buses and trains, you are expected to give up your seat to someone much older than you. Do not say or do anything that would make an older person or an authority figure feel challenged.",
+    "In Armenia, family nearly without exception takes priority over everything else. Do not be surprised if Armenians attend to family matters and end up coming late to something.",
+    "When conversing with Armenians, it is customary to engage in \"small-talk\" before getting straight into something, i.e. asking about how they are feeling, their family, and the like. Immediately diving into something may be seen as impolite.",
+    "It is not rude to discuss Armenian history, Armenian politics, and Armenian culture. As a matter of fact, they are popular conversation topics and Armenians love to talk about them!",
+    "If you've been invited to an Armenian home, do not show up empty-handed. Bring your hosts a small gift as a form of respect. Simple gifts such as chocolates and flowers will suffice. Very expensive gifts are absolutely unnecessary and are not an expectation.",
+    "If you've been invited over for a meal, your hosts will encourage you to take second helpings ad infinitum. Try not to outright refuse something being offered to you as it can get your host(s) to think that you do not appreciate their hospitality. Leaving a little on your plate can be a signal that you're done.",
+    "If you are staying over at an Armenian person's home, make an attempt to socialise with your hosts - even a few small exchanges with all the generations; in Armenia, the home is a place where people are expected to co-exist with one another. Being aloof or spending too much time alone is considered rude.",
+    "It's common for Armenians to turn up to a place unannounced. When this happens, stop what you are doing and attend to your guests. Similarly, you can show up to a friend's house at any point in time. It's completely normal, though it's become less common with the universal spread of mobile phones.",
+    "Given Armenia's long history of enduring turbulent, painful events, you should tread upon the following topics lightly:",
+    "Armenian Genocide — every Armenian person around the world has a relative among the millions who were murdered by the Ottoman Turks. The event is remembered with great pain and is still an open wound in the national consciousness.",
+    "Avoid praising, mentioning, or talking about Turkey. Many Armenians express feelings of bitterness and hatred towards Turkey, mainly because Turkey continues to deny the role it played in Armenian Genocide. Some even extend such feelings towards Turkish people. Calling someone a \"Turk\" is often used as an insult in Armenia.",
+    "The Nagorno-Karabakh conflict — Armenians generally have strong views about it, and some may react acidly if you insist that Nagorno-Karabakh belongs to Azerbaijan. Bringing up the Khojaly massacre is sure to ignite a fierce, passionate, heated discussion."
+   ],
+   "talk": [
+    "Armenian is the official language of Armenia.",
+    "Armenian forms its own branch within the Indo-European language family and it has its own alphabet, in use since 405 A.D., with an extensive set of letters (approximately 38). It is widely regarded as a very difficult language to learn.",
+    "Russian is widely spoken as a second language in Armenia. It is taught in all schools as a compulsory subject.",
+    "English is gradually gaining popularity, especially among the younger generation. Outside Yerevan, English is not that widely spoken. English is usually a third language, rarely a second language, for those who have studied it.",
+    "French is studied in Armenian schools and the country has the largest French-speaking university in a non-French speaking country. You're likely to find a French speaker in Yerevan."
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Armenian phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Armenian_phrasebook",
+  "rev": 5386967,
+  "pronunciation": [
+   "Armenian language has its own unique alphabet of 40 letters (not rather similar to Hebrew characters) invented by Mesrop Mashtots in 405 AD. The appearance of it seems quite complex compared to Latin, but unlike English and many other languages, the spelling of Armenian is quite phonetic, so once you know the pronunciation of each letter, reading should not be a problem. On the other hand the reproduction of some sounds may be a bit difficult for foreigners, since Armenian has several unique consonants.",
+   "Words are stressed on the last syllable.",
+   "Here are the uppercase and lowercase versions of each letter, followed by its name in English and a pronunciation hint.",
+   "Ա/ա ayb: like father",
+   "Ե/ե yech: like pet, but like yet when at the beginning of the word",
+   "Է/է eh: like pet",
+   "Ը/ը ət: like about (schwa)",
+   "Ի/ի ini: like meet",
+   "Ո/ո vo: like dog, but like voice when at the beginning of the word",
+   "Ու/ու oo: like soon:",
+   "Օ/օ o: like dog",
+   "Յ/յ hee: like yes",
+   "Հ/հ hoh: like horse",
+   "Բ/բ ben: like big",
+   "Գ/գ gim: like goat",
+   "Դ/դ da: like dark",
+   "Զ/զ za: like zoo",
+   "Թ/թ toh: like tiger, aspirated",
+   "Ժ/ժ zhe: like measure",
+   "Լ/լ lyun: like light",
+   "Խ/խ kheh: like Scottish loch or German Bach",
+   "Ծ/ծ tsa: like cats, unaspirated",
+   "Կ/կ ken: like keep, unaspirated",
+   "Ձ/ձ dza: like beds",
+   "Ղ/ղ ghat: like French/German r alternatively like Hebrew ר",
+   "Ճ/ճ tcheh: like church",
+   "Մ/մ men: like mouse",
+   "Ն/ն noo: like north",
+   "Շ/շ sha: like shark",
+   "Չ/չ cha: like chicken",
+   "Պ/պ peh: like sport, unaspirated",
+   "Ջ/ջ jeh: like jar",
+   "Ռ/ռ ra: rolled \"r\" as in Spanish",
+   "Ս/ս seh: like swim",
+   "Վ/վ vev: like vote",
+   "Տ/տ tyoon: like stop, unaspirated",
+   "Ր/ր reh: flapped \"r\", like Spanish pero",
+   "Ց/ց tsoh: like tsunami, aspirated",
+   "Փ/փ pyoor: like pot, aspirated",
+   "Ք/ք qeh: like question, aspirated",
+   "Ֆ/ֆ feh: like fork",
+   "ԵՎ/և yev: like Yerevan, but read yev when at the beginning of the word"
+  ],
+  "register": [
+   "One important thing: in Armenian there are two ways of addressing people, informal and formal, like in German, French or Russian. For formal address the plural form of second person (pronoun դուք (douq)) should be used, while the informal is pronoun դու (doo).",
+   "Pronoun Meaning Transliteration եu I Yes դու You (informal, singular) Doo նա He/She/It Nah մենք We Menq դուք You (formal, plural) Dooq նրանք They Nranq"
+  ],
+  "phrases": [
+   {
+    "en": "OPEN",
+    "t": "ԲԱՑ Է. Bats eh",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "CLOSED",
+    "t": "ՓԱԿ Է. Pak eh",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "ENTRANCE",
+    "t": "ՄՈՒՏՔ. Mutq",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "EXIT",
+    "t": "ԵԼՔ. Yelq",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "PUSH",
+    "t": "ԴԵՊԻ ԴՈՒՐՍ. Depi durs",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "PULL",
+    "t": "ԴԵՊԻ ՆԵՐՍ. Depi ners",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "TOILET",
+    "t": "ԶՈՒԳԱՐԱՆ. zugaran",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "MEN",
+    "t": "М (muz)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "WOMEN",
+    "t": "Ж (zhena)",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "FORBIDDEN",
+    "t": "ԱՐԳԵԼՎԱԾ Է. Argelevats eh",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "Բարև ձեզ",
+    "pron": "bah-REV DZEZ",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "Բարև",
+    "pron": "bah-REV",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "Ինչպե՞ս եք",
+    "pron": "inch-PES EHQ?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Fine, thank you.",
+    "t": "Լավ եմ, շնորհակալություն",
+    "pron": "LAV EM, shno-ra-ka-loo-TYOON",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "Ինչպե՞ս է ձեր անունը",
+    "pron": "inch-PES EH DZER ah-NOO-neh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "My name is Vahagn Petrosyan (for example).",
+    "t": "Իմ անունը Վահագն Պետրոսյան է",
+    "pron": "IM ah-NOO-neh Vahagn Petrosyan EH",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Nice to meet you.",
+    "t": "Շատ հաճելի է",
+    "pron": "SHAT ha-che-LIH EH",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please.",
+    "t": "Խնդրեմ",
+    "pron": "khen-TREM",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you.",
+    "t": "Շնորհակալություն \"Merci\" a la French is used more often.",
+    "pron": "shno-ra-ka-loo-TYOON",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "You're welcome.",
+    "t": "Չարժե",
+    "pron": "char-JEE",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes.",
+    "t": "Հա /Այո",
+    "pron": "informal / polite / huh/a-YO",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No.",
+    "t": "Չէ /Ոչ",
+    "pron": "informal / polite / cheh/voch",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Կներե՛ք",
+    "pron": "ke-neh-REHQ",
+    "note": "getting attention",
+    "section": "Basics"
+   },
+   {
+    "en": "I'm sorry.",
+    "t": "Ներողություն",
+    "pron": "neh-ro-ghoo-TYOON",
+    "note": "begging pardon",
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "Ցտեսություն",
+    "pron": "tse-teh-soo-TYOON",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I don't know Armenian.",
+    "t": "Ես հայերեն չգիտեմ",
+    "pron": "YES ha-yeh-REN che-gih-TEM",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Do you know English?",
+    "t": "Դուք անգլերեն գիտե՞ք",
+    "pron": "DOOQ an-gle-REN ghee-TEQ?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Is there someone here who speaks English?",
+    "t": "Այստեղ ինչ-որ մեկն անգլերեն գիտի՞",
+    "pron": "ay-STEGH inch-vor meKEH an-gle-REN ghee-TI?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Help!",
+    "t": "Օգնությու՛ն",
+    "pron": "oq-noo-TYOON!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Look out! / Careful!",
+    "t": "Զգու՛յշ",
+    "pron": "ZGOOYSH!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning.",
+    "t": "Բարի լույս",
+    "pron": "bah-REE LOOYS",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good evening.",
+    "t": "Բարի երեկո",
+    "pron": "bah-REE yeh-reh-KO",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night",
+    "t": "Բարի գիշեր",
+    "pron": "bah-REE ghee-SHERE",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand.",
+    "t": "Ես չեմ հասկանում",
+    "pron": "YES CHEM has-kah-NOOM",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where is the toilet?",
+    "t": "Որտե՞ղ է զուգարանը",
+    "pron": "vor-TEGH EH zoo-qah-RAHNE?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Leave me alone.",
+    "t": "Ինձ հանգի՛ստ թողեք",
+    "pron": "INDZ han-GHEEST toh-GHEQ!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Don't touch me!",
+    "t": "Ինձ մի՛ կպեք",
+    "pron": "INDZ MEE ke-PECK!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'll call the police.",
+    "t": "Ես միլի՛ցիա կկանչեմ",
+    "pron": "YES mee-LIH-tzi-ah ke-kahn-CHEM",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Police!",
+    "t": "Ոստիկանությու՛ն",
+    "pron": "vos-tih-kah-noo-TYOON!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Stop! Thief!",
+    "t": "Բռնե՛ք գողին",
+    "pron": "bihr-NEQ go-GHEEN!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need your help.",
+    "t": "Ես ձեր օգնության կարիքն ունեմ",
+    "pron": "YES DZEHR og-noo-TYAHN kah-RIQN oo-NEM",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "It's an emergency.",
+    "t": "Արտակարգ իրավիճակ է",
+    "pron": "ar-tah-KARQ ee-rah-vih-CHAK EH",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm lost.",
+    "t": "Ես մոլորվել եմ",
+    "pron": "YES mo-lor-VEL EM",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my bag.",
+    "t": "Ես կորցրել եմ պայուսակս",
+    "pron": "YES korts-REL EM pah-yoo-SAKS",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my wallet.",
+    "t": "Ես կորցրել եմ դրամապանակս",
+    "pron": "YES korts-REL EM drah-mah-pah-NAKS",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm sick.",
+    "t": "Ես հիվանդ եմ",
+    "pron": "YES hee-VAND EM",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I've been injured.",
+    "t": "Ես վիրավորված եմ",
+    "pron": "YES vee-rah-vor-VATS EM",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need a doctor.",
+    "t": "Ինձ բժիշկ է հարկավոր",
+    "pron": "INDZ be-ZHISHK EH har-kah-VOR",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Can I use your phone?",
+    "t": "Կարո՞ղ եմ օգտվել ձեր հեռախոսից",
+    "pron": "kah-ROGH EHM oq-TVEHL DZER heh-rah-KHO-sitz?",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "0",
+    "t": "զրո",
+    "pron": "zro",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1",
+    "t": "մեկ",
+    "pron": "mehk",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2",
+    "t": "երկու",
+    "pron": "yer-KOU",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "3",
+    "t": "երեք",
+    "pron": "yeh-REQ",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "4",
+    "t": "չորս",
+    "pron": "chorse",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "5",
+    "t": "հինգ",
+    "pron": "hyng",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "6",
+    "t": "վեց",
+    "pron": "vehts",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "7",
+    "t": "յոթ",
+    "pron": "yote",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "8",
+    "t": "ութ",
+    "pron": "oote",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "9",
+    "t": "ինը",
+    "pron": "eene",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10",
+    "t": "տաս",
+    "pron": "tahs",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "11",
+    "t": "տասնմեկ",
+    "pron": "tahs-ne-MEHK",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "12",
+    "t": "տասներկու",
+    "pron": "tahs-ne-yer-KOU",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "13",
+    "t": "տասներեք",
+    "pron": "tahs-ne-yeh-REQ",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "14",
+    "t": "տասնչորս",
+    "pron": "tahs-ne-CHORSE",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "15",
+    "t": "տասնհինգ",
+    "pron": "tahs-ne-HYNG",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "16",
+    "t": "տասնվեց",
+    "pron": "tahs-ne-VEHTS",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "17",
+    "t": "տասնյոթ",
+    "pron": "tahs-ne-YOTE",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "18",
+    "t": "տասնութ",
+    "pron": "tahs-ne-OOTE",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "19",
+    "t": "տասնինը",
+    "pron": "tahs-ne-EENE",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "20",
+    "t": "քսան",
+    "pron": "QSAHN",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "21",
+    "t": "քսանմեկ",
+    "pron": "qsahn-MEHK",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "22",
+    "t": "քսաներկու",
+    "pron": "qsahn-yer-KOU",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "23",
+    "t": "քսաներեք",
+    "pron": "qsahn-yeh-REQ",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "30",
+    "t": "երեսուն",
+    "pron": "yeh-reh-SOON",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "40",
+    "t": "քառասուն",
+    "pron": "qah-rah-SOON",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "50",
+    "t": "հիսուն",
+    "pron": "hee-SOON",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "60",
+    "t": "վաթսուն",
+    "pron": "vaht-SOON",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "70",
+    "t": "յոթանասուն",
+    "pron": "yoh-tah-nah-SOON",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "80",
+    "t": "ութսուն",
+    "pron": "oote-SOON",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "90",
+    "t": "իննսուն",
+    "pron": "een-ne-SOON",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100",
+    "t": "հարյուր",
+    "pron": "hahr-YOOR",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "200",
+    "t": "երկու հարյուր",
+    "pron": "yer-KOU hahr-YOOR",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "300",
+    "t": "երեք հարյուր",
+    "pron": "yeh-REQ hahr-YOOR",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "500",
+    "t": "հինգ հարյուր",
+    "pron": "heeng hahr-YOOR",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1000",
+    "t": "հազար",
+    "pron": "hah-ZAHR",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2000",
+    "t": "երկու հազար",
+    "pron": "yer-KOU hah-ZAHR",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000",
+    "t": "միլիոն",
+    "pron": "mil-lih-YONE",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000,000",
+    "t": "միլիարդ",
+    "pron": "mil-lih-YARD",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000,000,000",
+    "t": "տրիլիոն",
+    "pron": "tree-lih-YONE",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "Number _____",
+    "t": "Համար _____",
+    "pron": "huh-MAHR",
+    "note": "train, bus, etc.",
+    "section": "Numbers"
+   },
+   {
+    "en": "half",
+    "t": "կես",
+    "pron": "kehs",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "less",
+    "t": "պակաս",
+    "pron": "pah-KAHS",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "more",
+    "t": "ավել",
+    "pron": "ah-VELE",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "now",
+    "t": "հիմա",
+    "pron": "hee-MAH",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "later",
+    "t": "ավելի ուշ",
+    "pron": "ah-VELY OUSH",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "before",
+    "t": "ավելի շուտ",
+    "pron": "ah-VELY SHOOT",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "morning",
+    "t": "առավոտ",
+    "pron": "ah-rah-VOTE",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "afternoon",
+    "t": "ցերեկ",
+    "pron": "tseh-RECK",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "evening",
+    "t": "երեկո",
+    "pron": "yeh-reh-KOH",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "night",
+    "t": "գիշեր",
+    "pron": "ghee-SHERE",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "one o'clock AM",
+    "t": "գիշերվա ժամը մեկը",
+    "pron": "ghee-shere-VAH ZHAH-meh MEH-ke",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock AM",
+    "t": "գիշերվա ժամը երկուսը",
+    "pron": "ghee-shere-VAH ZHAH-meh yehr-KOU-se",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "ten o'clock AM",
+    "t": "առավոտյան ժամը տասը",
+    "pron": "ah-rah-vote-YAHN ZHAH-meh TAH-se",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "noon",
+    "t": "կեսօր",
+    "pron": "kess-ORE",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "one o'clock PM",
+    "t": "ցերեկվա ժամը մեկը",
+    "pron": "tzeh-reck-VAH ZHAH-meh MEH-ke",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock PM",
+    "t": "ցերեկվա ժամը երկուսը",
+    "pron": "tzeh-reck-VAH ZHAH-meh yehr-KOU-se",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "ten o'clock PM",
+    "t": "երեկոյան ժամը տասը",
+    "pron": "yeh-reh-ko-IAN ZHAH-meh TAH-se",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "midnight",
+    "t": "կեսգիշեր",
+    "pron": "kehs-ghee-SHERE",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "_____ second",
+    "t": "_____ վայրկյան",
+    "pron": "vair-kian",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ minute",
+    "t": "_____ րոպե",
+    "pron": "ro-PEH",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ hour",
+    "t": "_____ ժամ",
+    "pron": "zhum",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ day",
+    "t": "_____ օր",
+    "pron": "ore",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ week",
+    "t": "_____ շաբաթ",
+    "pron": "sha-PATT",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ month",
+    "t": "_____ ամիս",
+    "pron": "uh-MEES",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ year",
+    "t": "_____ տարի",
+    "pron": "tah-REE",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "today",
+    "t": "այսօր",
+    "pron": "ice-ORE",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "yesterday",
+    "t": "երեկ",
+    "pron": "yeh-RECK",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "tomorrow",
+    "t": "վաղը",
+    "pron": "vah-GHE",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "this week",
+    "t": "այս շաբաթ",
+    "pron": "ice sha-PATT",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "last week",
+    "t": "անցած շաբաթ",
+    "pron": "un-TZATZ sha-PATT",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "next week",
+    "t": "մյուս շաբաթ",
+    "pron": "myoose sha-PATT",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Monday",
+    "t": "երկուշաբթի",
+    "pron": "yehr-kou-SHUPTY",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Tuesday",
+    "t": "երեքշանթի",
+    "pron": "yeh-reck-SHUPTY",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Wednesday",
+    "t": "չորեքշաբթի",
+    "pron": "choh-reck-SHUPTY",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Thursday",
+    "t": "հինգշաբթի",
+    "pron": "heeng-SHUPTY",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Friday",
+    "t": "ուրբաթ",
+    "pron": "oor-PAHT",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Saturday",
+    "t": "շաբաթ",
+    "pron": "sha-PATT",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Sunday",
+    "t": "կիրակի",
+    "pron": "kih-rah-KEE",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "January",
+    "t": "հունվար",
+    "pron": "hoon-VAHR",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "February",
+    "t": "փետրվար",
+    "pron": "peh-ter-VAHR",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "March",
+    "t": "մարտ",
+    "pron": "mart",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "April",
+    "t": "ապրիլ",
+    "pron": "uh-PREEL",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "May",
+    "t": "մայիս",
+    "pron": "muh-YEES",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "June",
+    "t": "հունիս",
+    "pron": "hoo-NEES",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "July",
+    "t": "հուլիս",
+    "pron": "hoo-LEES",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "August",
+    "t": "օգոստոս",
+    "pron": "oh-gos-TOSE",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "September",
+    "t": "սեպտեմբեր",
+    "pron": "sep-tem-BERE",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "October",
+    "t": "հոկտեմբեր",
+    "pron": "hock-tem-BERE",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "November",
+    "t": "նոյեմբեր",
+    "pron": "no-yem-BERE",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "December",
+    "t": "դեկտեմբեր",
+    "pron": "deck-tem-BERE",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "black",
+    "t": "սև",
+    "pron": "SEV",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "white",
+    "t": "սպիտակ",
+    "pron": "spee-TAK",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "gray",
+    "t": "մոխրագույն",
+    "pron": "mokh-rah-GOOYN",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "red",
+    "t": "կարմիր",
+    "pron": "kar-MEER",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "blue",
+    "t": "կապույտ",
+    "pron": "kah-POOYT",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "blue",
+    "t": "երկնագույն (light-blue or cyan)",
+    "pron": "yer-knah-GOOYN",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "yellow",
+    "t": "դեղին",
+    "pron": "deh-GHEEN",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "green",
+    "t": "կանաչ",
+    "pron": "kah-NACH",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "orange",
+    "t": "նարնջագույն",
+    "pron": "nah-ryn-jah-GOOYN",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "purple",
+    "t": "մանուշակագույն",
+    "pron": "mah-noo-shah-kah-GOOYN",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "pink",
+    "t": "վարդագույն",
+    "pron": "var-dah-GOOYN",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "brown",
+    "t": "շագանակագույն",
+    "pron": "shah-gah-nah-kah-GOOYN",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "How much is a ticket to _____?",
+    "t": "Ի՞նչ արժե տոմսը դեպի _____ ։",
+    "pron": "inch are-ZHEH tom-SE deh-PEE _____?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "One ticket to _____, please.",
+    "t": "Մեկ _____-ի տոմս, խնդրում եմ։",
+    "pron": "meck _____-ee tomse, khend-ROOM ehm",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where does this train/bus go?",
+    "t": "Ու՞ր է գնում այս գնացքը/ավտոբուսը։",
+    "pron": "oore eh gnoome ice GNATZ-qe/af-toh-BOO-se?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Where is the train/bus to _____?",
+    "t": "Որտե՞ղ է _____-ի գնացքը/ավտոբուսը։",
+    "pron": "vore-TEGH eh _____-ee GNATZ-qe/af-toh-BOO-se?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "Does this train/bus stop in _____?",
+    "t": "Այս գնացքը/ավտոբուսը կանգնու՞մ է _____։",
+    "pron": "ice GNATZ-qe/af-toh-BOO-se kung-NOOM eh _____?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "When does the train/bus for _____ leave?",
+    "t": "Ե՞րբ է շարժվում _____-ի գնացքը/ավտոբուսը։",
+    "pron": "yerb eh sharzh-VOOM _____-ee GNATZ-qe/af-toh-BOO-se?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "When will this train/bus arrive in _____?",
+    "t": "Ե՞րբ է այս գնացքը/ավտոբուսը հասնում _____։",
+    "pron": "yerb eh ice GNATZ-qe/af-toh-BOO-se hus-NOOM ____?",
+    "note": null,
+    "section": "Bus and train"
+   },
+   {
+    "en": "How do I get to _____?",
+    "t": "Ինչպե՞ս կարող եմ հասնել _____։",
+    "pron": "inch-PESE kah-ROGH ehm hus-NELE",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the train station?",
+    "t": "...գնացքի կայարան։",
+    "pron": "gnuts-QEEH kah-yah-RUHN?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the bus station?",
+    "t": "...ավտոկայան։",
+    "pron": "uf-toh-kuh-YUHN?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the airport?",
+    "t": "...օդակայան։",
+    "pron": "o-tuck-eye-UHN?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...downtown?",
+    "t": "...կենտրոն։",
+    "pron": "ken-TRONE?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the _____ hotel?",
+    "t": "..._____ հյուրանոցը։",
+    "pron": "hyoo-rah-NO-tze?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the American/Canadian/Australian/British embassy?",
+    "t": "...ամերիկյան/կանադական/ավստրալական/բրիտանական դեսպանատուն։",
+    "pron": "americIAN/canadaKUHN/britanaKUHN des-pah-nah-TOONE?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Where are there a lot of...",
+    "t": "Որտե՞ղ կան շատ...",
+    "pron": "vore-TEGH kuhn shut...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...hotels?",
+    "t": "...հյուրանոցներ։",
+    "pron": "hyoo-ruh-notz-NERE",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...restaurants?",
+    "t": "...ռեստորաններ։",
+    "pron": "res-toh-run-NERE",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...bars?",
+    "t": "...բարեր։",
+    "pron": "bah-RERE",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...sites to see?",
+    "t": "...տեսարժան վայրեր։",
+    "pron": "tess-are-ZHUHN wire-ERE",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Can you show me on the map?",
+    "t": "Կարո՞ղ եք ցույց տալ քարտեզի վրա։",
+    "pron": "kuh-ROGH ehq tsooyts tuhl car-teh-ZEE vrah?",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "street",
+    "t": "փողոց",
+    "pron": "po-GHOTSE",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn left.",
+    "t": "Թեքվեք ձախ։",
+    "pron": "teck-VECK dzakh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn right.",
+    "t": "Թեքվեք աջ։",
+    "pron": "teck-VECK uch",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "left",
+    "t": "ձախ",
+    "pron": "dzakh",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "right",
+    "t": "աջ",
+    "pron": "uch",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "straight ahead",
+    "t": "ուղիղ",
+    "pron": "ou-GHEEGH",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "towards the _____",
+    "t": "դեպի _____",
+    "pron": "deh-PEE",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "past the _____",
+    "t": "_____ անցած",
+    "pron": "un-TZUTZ",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "before the _____",
+    "t": "_____ չհասած",
+    "pron": "che-huh-SUTZ",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Watch for the _____.",
+    "t": "Փնտրեք _____։",
+    "pron": "pen-TREHQ",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "intersection",
+    "t": "խաչմերուկ",
+    "pron": "khach-meh-ROOKE",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "north",
+    "t": "հյուսիս",
+    "pron": "hyoo-SIS",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "south",
+    "t": "հարավ",
+    "pron": "hah-RUFF",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "east",
+    "t": "արևելք",
+    "pron": "ah-rev-ELKE",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "west",
+    "t": "արևմուտք",
+    "pron": "ah-rev-MOOTKE",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "uphill",
+    "t": "վերև",
+    "pron": "veh-REVE",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "downhill",
+    "t": "ներքև",
+    "pron": "ner-KEVE",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Taxi!",
+    "t": "Տաքսի՛։",
+    "pron": "taxi",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me to _____, please.",
+    "t": "Տարեք ինձ _____, խնդրում եմ։",
+    "pron": "tuh-RECK indz _____, khend-ROOM ehm",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "How much does it cost to get to _____?",
+    "t": "Քանիսո՞վ կտանեք _____։",
+    "pron": "kuh-nee-SOVE ke-tuh-NECK _____?",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me there, please.",
+    "t": "Տարեք ինձ այնտեղ, խնդրում եմ։",
+    "pron": "tuh-RECK indz ine-TEGH, khend-ROOM ehm",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Do you have any rooms available?",
+    "t": "Ազատ սենյակներ ունե՞ք։",
+    "pron": "uh-ZUT sen-yuck-NERE ou-NECK?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "How much is a room for one person/two people?",
+    "t": "Որքա՞ն արժե մեկ/երկու հոգանոց սենյակը։",
+    "pron": "vore-CUNN are-ZHEH meck/yer-KOU ho-qa-NOTZE sen-YUCK-e?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Does the room come with...",
+    "t": "Այս սենյակում կա՞...",
+    "pron": "ice sen-yuck-OUM ka",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bedsheets?",
+    "t": "...սավաններ։",
+    "pron": "sa-VAN-nere?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a bathroom?",
+    "t": "...լոգարան։",
+    "pron": "lo-ga-RUN?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a telephone?",
+    "t": "...հեռախոս։",
+    "pron": "heh-ruh-KHOSE?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a TV?",
+    "t": "...հեռուստացույց։",
+    "pron": "heh-roo-sta-TSOOYTS",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "May I see the room first?",
+    "t": "Կարո՞ղ եմ նախօրոք նայել սենյակը։",
+    "pron": "kah-ROGH ehm nah-kho-ROCK nah-YELE sen-YUCK-e",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have anything...?",
+    "t": "Իսկ ունե՞ք ինչ-որ բան ավելի...",
+    "pron": "isk ou-NECK inch-VORE bun ah-veh-LY...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...quieter?",
+    "t": "...հանգիստ։",
+    "pron": "hun-GEEST",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bigger?",
+    "t": "...մեծ։",
+    "pron": "mets",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cleaner?",
+    "t": "...մաքուր։",
+    "pron": "mah-KOORE",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cheaper?",
+    "t": "...էժան։",
+    "pron": "eh-ZHUN",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "Լավ, ես այն վերցնում եմ։",
+    "pron": "luv, yes ine verts-NOOM ehm",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I will stay for _____ night(s).",
+    "t": "Ես կմնամ _____ գիշեր։",
+    "pron": "yes ke-me-NUHM _____ gee-SHERE",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you suggest another hotel?",
+    "t": "Կարո՞ղ եք ուրիշ հյուրանոց առաջարկել։",
+    "pron": "kuh-ROGH ehq ou-REESH hyoo-ruh-NOTS ah-ruh-chur-KELE?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have a safe?",
+    "t": "Դուք ունե՞ք սեյֆ։",
+    "pron": "dooq ou-NECK safe?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...lockers?",
+    "t": "...փակովի պահարան։",
+    "pron": "pah-ko-VEE pa-huh-RUN?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Is breakfast/supper included?",
+    "t": "Նախաճաշը/ընթրիքը ներառվա՞ծ է։",
+    "pron": "nah-khah-CHA-sheh/en-TRICK-e neh-rar-VUTZ eh?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "What time is breakfast/supper?",
+    "t": "Ե՞րբ է նախաճաշը/ընթրիքը։",
+    "pron": "yerp eh nah-khah-CHA-sheh/en-TRICK-e?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Please clean my room.",
+    "t": "Խնդրում եմ, մաքրեք իմ սենյակը։",
+    "pron": "khend-ROOM ehm, muck-RECK eem sen-YUCK-e",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you wake me at _____?",
+    "t": "Կարո՞ղ եք ինձ արթնացնել _____-ին:",
+    "pron": "kuh-ROGH ehq eendz art-nuts-NELE _____-een?",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I want to check out.",
+    "t": "Ես ուզում եմ դուրս գրվել։",
+    "pron": "yes ou-ZOOM ehm dourse ger-VEHL",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you accept American/Australian/Canadian dollars?",
+    "t": "Դուք ընդունու՞մ եք ամերիկյան/ավստրալական/կանադական դոլլարներ",
+    "pron": "DOOQ yn-du-NUM EH americYAN/avstralaKAN/canadaKAN dol-lar-NER",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept British pounds?",
+    "t": "Դուք ընդունու՞մ եք անգլիական ֆունտեր",
+    "pron": "DOOQ yn-du-NUM EH ang-lee-aKAN foon-TER",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept credit cards?",
+    "t": "Դուք ընդունու՞մ եք կրեդիտային քարտեր",
+    "pron": "DOOQ yn-du-NUM EH kre-dit-AYIN qar-TER",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change money for me?",
+    "t": "Կարո՞ղ եք ինձ համար փող փոխանակել",
+    "pron": "Kah-ROGH EH IND ha-MAR POGH pox-an-a-KEHL",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get money changed?",
+    "t": "Որտե՞ղ կարող եմ փոխանակել իմ փողը",
+    "pron": "Or-TEGH kah-ROGH EM pox-a-na-KEHL IM po-GHY",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "A table for one person/two people, please.",
+    "t": "Սեղան մեկ/երկու հոգու համար, խնդրում եմ",
+    "pron": "seh-GHUN meck/yer-KOU ho-KOO ha-MAHR, khent-ROOM ehm",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look at the menu, please?",
+    "t": "Կարո՞ղ եմ նայել մենյուն, խնդրում եմ։",
+    "pron": "kuh-ROGH ehm nah-YELE meh-NEWN?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look in the kitchen?",
+    "t": "Կարո՞ղ եմ նայել խոհանոցը։",
+    "pron": "kuh-ROGH ehm neye-ELE kho-huh-NOTES-e",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a house specialty?",
+    "t": "Դուք ունե՞ք ֆիրմային ուտեստ։",
+    "pron": "dooq ou-NECK firm-eye-IN ou-TEST?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a local specialty?",
+    "t": "Տեղական խոհանոցից ի՞նչ ունեք։",
+    "pron": "teh-gha-KUHN kho-huh-NOTES-its inch ou-NECK?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I'm a vegetarian.",
+    "t": "Ես միս չեմ ուտում։",
+    "pron": "yes miss chem ou-TOOM",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat pork.",
+    "t": "Ես խոզի միս չեմ ուտում։",
+    "pron": "yes kho-ZEE miss chem ou-TOOM",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat beef.",
+    "t": "Ես տավարի միս չեմ ուտում։",
+    "pron": "yes tah-vah-REE miss chem ou-TOOM",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I only eat kosher food.",
+    "t": "Ես ուտում եմ միայն կոշեր ուտելիք։",
+    "pron": "yes ou-TOOM ehm mee-INE ko-SHER ou-teh-LEAK",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can you make it \"lite\", please?",
+    "t": "Կարո՞ղ եք այն պակաս յուղային սարքել։",
+    "pron": "kuh-ROGH eck ine pah-KUS you-gha-YEEN sahr-KELE?",
+    "note": "less oil/butter/lard",
+    "section": "Eating"
+   },
+   {
+    "en": "à la carte",
+    "t": "ընտրությամբ",
+    "pron": "en-true-TYAMBE",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "breakfast",
+    "t": "նախաճաշ",
+    "pron": "nuh-khuh-CHASH",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "lunch",
+    "t": "լանչ",
+    "pron": "lunch",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "supper",
+    "t": "ընթրիք",
+    "pron": "en-TRICK",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want _____.",
+    "t": "Ես ուզում եմ _____։",
+    "pron": "yes ou-ZOOM ehm _____",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want a dish containing _____.",
+    "t": "Ուզում եմ ուտեստ, պարունակող _____։",
+    "pron": "ou-ZOOM ehm ou-TEST, puh-roo-nah-KOGH _____",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "chicken",
+    "t": "հավի միս",
+    "pron": "huVEE miss",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beef",
+    "t": "տավարի միս",
+    "pron": "tuh-vah-REE miss",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "fish",
+    "t": "ձուկ",
+    "pron": "dzouke",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "ham",
+    "t": "խոզի միս",
+    "pron": "kho-ZEE miss",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "sausage",
+    "t": "երշիկ",
+    "pron": "yere-SHICK",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "cheese",
+    "t": "պանիր",
+    "pron": "pah-NEERE",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "eggs",
+    "t": "ձու",
+    "pron": "dzou",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salad",
+    "t": "սալաթ",
+    "pron": "saLAT",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) vegetables",
+    "t": "(թարմ) բանջարեղեն",
+    "pron": "(turm) bun-jar-eh-GHENE",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) fruit",
+    "t": "(թարմ) միրգ",
+    "pron": "(tarm) mirg",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "bread",
+    "t": "հաց",
+    "pron": "hatz",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "toast",
+    "t": "տոստ",
+    "pron": "toast",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "noodles",
+    "t": "մակարոնեղեն",
+    "pron": "ma-ca-ro-ne-GHEN",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "rice",
+    "t": "բրինձ",
+    "pron": "breendz",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beans",
+    "t": "լոբի",
+    "pron": "loBY",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a glass/cup of _____?",
+    "t": "Կարո՞ղ եք բերել ինձ մի բաժակ _____։",
+    "pron": "kuh-ROGH eck beh-RELE eendz mee bah-ZHUCK ______?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a bottle of _____?",
+    "t": "Կարո՞ղ եք բերել ինձ մի շիշ _____։",
+    "pron": "kuh-ROGH eck beh-RELE eendz mee SHISH _____?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "coffee",
+    "t": "սուրճ",
+    "pron": "soorch",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": "թեյ",
+    "pron": "tey",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "juice",
+    "t": "հյութ",
+    "pron": "hyoot",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(bubbly) water",
+    "t": "հանքային ջուր",
+    "pron": "hun-kuh-YEEN joure",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "water",
+    "t": "ջուր",
+    "pron": "joure",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beer",
+    "t": "գարեջուր",
+    "pron": "guh-reh-JOURE",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "red/white wine",
+    "t": "կարմիր/սպիտակ գինի",
+    "pron": "kar-MEERE/spee-TUCK gee-NEE",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have some _____?",
+    "t": "Կբերե՞ք ինձ մի փոքր _____։",
+    "pron": "ke-beh-RECK indz mee poker _____?",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salt",
+    "t": "աղ",
+    "pron": "ugh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "black pepper",
+    "t": "սև բիբար",
+    "pron": "sev bee-BAR",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "butter",
+    "t": "կարագ",
+    "pron": "kuh-RUCK",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Excuse me, waiter?",
+    "t": "Ներեցեք, մատուցող։",
+    "pron": "neh-re-TSECK, ma-too-TSOGH?",
+    "note": "getting attention of server",
+    "section": "Eating"
+   },
+   {
+    "en": "I'm finished.",
+    "t": "Ես ավարտեցի։",
+    "pron": "yes uh-vur-teh-TSEE",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "It was delicious.",
+    "t": "Շատ համեղ եր։",
+    "pron": "shut hum-EGH ehr",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Please clear the plates.",
+    "t": "Կարող եք հավաքել սեղանը։",
+    "pron": "kuh-ROGH eck huh-vuck-ELE seh-GHA-ne",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "The check, please.",
+    "t": "Հաշիվը, խնդրում եմ։",
+    "pron": "huh-SHE-ve, khend-ROOM ehm",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Do you serve alcohol?",
+    "t": "Ալկոհոլ վաճառու՞մ եք",
+    "pron": "alcohole vuh-chuh-ROOM eck?",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Is there table service?",
+    "t": "Այստեղ մատուցողներ կա՞ն",
+    "pron": "ice-TEGH muh-too-tsogh-NERE kuhn?",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A beer/two beers, please.",
+    "t": "Մեկ/երկու հատ գարեջուր, խնդրում եմ",
+    "pron": "meck/yer-KOU hut guh-re-JOURE, khen-TROOM ehm",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A glass of red/white wine, please.",
+    "t": "Մեկ բաժակ կարմիր/սպիտակ գինի, խնդրում եմ",
+    "pron": "meck buh-ZHUCK kuhr-MEER/spee-TUCK gee-NEE, khen-TROOM ehm",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A bottle, please.",
+    "t": "Մեկ շիշ, խնդրում եմ",
+    "pron": "meck shish, khen-TROOM ehm",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "whiskey",
+    "t": "վիսկի",
+    "pron": "whiskey",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "vodka",
+    "t": "օղի",
+    "pron": "o-GHEE",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "rum",
+    "t": "ռոմ",
+    "pron": "rome",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "water",
+    "t": "ջուր",
+    "pron": "joure",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "club soda",
+    "t": "գազավորված ջուր",
+    "pron": "gazavor-VUHTS joure",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "tonic water",
+    "t": "տոնիկ",
+    "pron": "tonic",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "orange juice",
+    "t": "նարնջի հյութ",
+    "pron": "nuh-ren-JEE hyoute",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Coke",
+    "t": "կոլա",
+    "pron": "cola",
+    "note": "soda",
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have any bar snacks?",
+    "t": "Զակուսկի ունե՞ք",
+    "pron": "zuh-koos-KEE ou-NECK?",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "One more, please.",
+    "t": "Մեկ հատ էլ, խնդրում եմ",
+    "pron": "meck hut el, khen-TROOM ehm",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Another round, please.",
+    "t": "Կրկնեք, խնդրում եմ",
+    "pron": "kirk-NECK, khen-TROOM ehm",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "When is closing time?",
+    "t": "Ե՞րբ եք փակվում",
+    "pron": "yerpe eck puck-VOOM?",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Cheers!",
+    "t": "Ձեր կենացը",
+    "pron": "dzere keh-NUTS-e!",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have this in my size?",
+    "t": "Ունե՞ք սրանից իմ չափսի։",
+    "pron": "ou-NECK sruh-NITS eem chup-SEE?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "How much is this?",
+    "t": "Սա ի՞նչ արժե։",
+    "pron": "suh inch are-ZHEH?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "That's too expensive.",
+    "t": "Շատ թանկ է։",
+    "pron": "shut tunk eh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Would you take _____?",
+    "t": "Դուք ընդունու՞մ եք _____։",
+    "pron": "dooq en-too-NOOM eck _____?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "expensive",
+    "t": "թանկ",
+    "pron": "tunk",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "cheap",
+    "t": "էժան",
+    "pron": "eh-ZHUN",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I can't afford it.",
+    "t": "Ես ինձ այն չեմ կարող թույլ տալ։",
+    "pron": "yes indz ine chem kuh-ROGH tooyle tuhl",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I don't want it.",
+    "t": "Ես այն չեմ ուզում։",
+    "pron": "yes ine chem ou-ZOOM",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "You're cheating me.",
+    "t": "Դուք ինձ խաբում եք։",
+    "pron": "dooq indz khuh-POOM eck",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I'm not interested.",
+    "t": "Պետք չէ:",
+    "pron": "petck cheh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "Լավ, վերցնում եմ այն։",
+    "pron": "luv, ver-TSNOOM ehm ine",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Can I have a bag?",
+    "t": "Տոպրակ կտա՞ք։",
+    "pron": "top-RUCK ke-TUCK?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Do you ship (overseas)?",
+    "t": "Առաքում ունե՞ք (արտասահման)",
+    "pron": "uh-ruck-OUM ou-NECK (are-tuh-suh-MUN)?",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I need...",
+    "t": "Ինձ պետք է...",
+    "pron": "eendz petck eh...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...toothpaste.",
+    "t": "...ատամի պաստա։",
+    "pron": "uh-TUMMY pasta",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a toothbrush.",
+    "t": "...ատամի խոզանակ։",
+    "pron": "uh-TUMMY kho-zuh-NUCK",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...tampons.",
+    "t": "...տամպոններ։",
+    "pron": "tum-pone-NERE",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...soap.",
+    "t": "...օճառ։",
+    "pron": "o-CHUR",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...shampoo.",
+    "t": "...շամպուն։",
+    "pron": "sham-POON",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...pain reliever.",
+    "t": "...ցավազրկող։",
+    "pron": "tsuh-vuh-zer-KOGH",
+    "note": "e.g., aspirin or ibuprofen",
+    "section": "Shopping"
+   },
+   {
+    "en": "...cold medicine.",
+    "t": "...մրսածության դեղ։",
+    "pron": "mer-suh-tsoo-TSYUHN degh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...stomach medicine.",
+    "t": "...ստամոքսի դեղ։",
+    "pron": "stuh-moe-XEE degh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a razor.",
+    "t": "...բրիտվա։",
+    "pron": "brit-VUH",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an umbrella.",
+    "t": "...անձրևանոց։",
+    "pron": "un-dzreh-vuh-NOTS",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...sunblock lotion.",
+    "t": "...զագառի քսուք։",
+    "pron": "zuh-guh-REE qsoock",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a postcard.",
+    "t": "...բացիկ։",
+    "pron": "buh-TSICK",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...postage stamps.",
+    "t": "...նամականիշեր։",
+    "pron": "nuh-muh-kuh-nee-SHERE",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...batteries.",
+    "t": "...էլեմենտներ։",
+    "pron": "element-NERE",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...writing paper.",
+    "t": "...թուղթ։",
+    "pron": "tookht",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a pen.",
+    "t": "...գրիչ։",
+    "pron": "greech",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language books.",
+    "t": "...անգլերեն գրքեր։",
+    "pron": "un-gle-RENE ger-KERE",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language magazines.",
+    "t": "...անգլերեն ժուռնալներ։",
+    "pron": "un-gle-RENE zhour-nul-NERE",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-language newspaper.",
+    "t": "... անգլերեն թերթեր։",
+    "pron": "un-gle-RENE ter-TERE",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-Armenian dictionary.",
+    "t": "...անգլերեն-հայերեն բառարան։",
+    "pron": "un-gle-RENE high-eh-RENE buh-ruh-RUN",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an Armenian-English dictionary.",
+    "t": "...հայերեն-անգլերեն բառարան։",
+    "pron": "high-eh-RENE un-gle-RENE buh-ruh-RUN",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I want to rent a car.",
+    "t": "Ես ուզում եմ մեքենա վարձել։",
+    "pron": "yes ou-ZOOM ehm meh-keh-NUH vuhr-TSELE",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Can I get insurance?",
+    "t": "Կարո՞ղ եմ ապահովագրել։",
+    "pron": "kuh-ROGH ehm uh-puh-hove-uh-GRELE?",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "stop",
+    "t": "STOP",
+    "pron": null,
+    "note": "on a street sign",
+    "section": "Driving"
+   },
+   {
+    "en": "one way",
+    "t": "միակողմանի երթևեկություն",
+    "pron": "mia-kogh-muh-NEE yer-teh-veh-kou-TYOON",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "yield",
+    "t": "զիջել ճանապարհը",
+    "pron": "zee-CHELE chuh-nuh-PUR-he",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "no parking",
+    "t": "կանգառն արգելվում է",
+    "pron": "kuhn-GUHRN are-kel-VOOM eh",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "speed limit",
+    "t": "արագության սահմանափակում",
+    "pron": "uh-rug-oot-YUHN suh-muh-nuh-puh-KOOM",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "gas (petrol) station",
+    "t": "բենզալցակայան",
+    "pron": "ben-zuh-le-tsuh-kuh-YUHN",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "petrol",
+    "t": "բենզին",
+    "pron": "ben-ZENE",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "diesel",
+    "t": "դիզել",
+    "pron": "diesel",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "I haven't done anything wrong.",
+    "t": "Ես ոչինչ չեմ արել։",
+    "pron": "yes vo-CHINCH chem a-REHL",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "It was a misunderstanding.",
+    "t": "Տեղի է ունեցել թյուրիմածություն։",
+    "pron": "teh-GHEE eh ou-neh-TSELE tyou-ree-muh-tsoo-TYOON",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Where are you taking me?",
+    "t": "Ու՞ր եք ինձ տանում։",
+    "pron": "oor eck eendz tah-NOOM?",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Am I under arrest?",
+    "t": "Ես ձերբակալվա՞ծ եմ։",
+    "pron": "yes dzer-buh-cuhl-VUHTS ehm?",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I am an American/​Australian/​British/​Canadian citizen.",
+    "t": "Ես ամերիկյան/ավստրալական/​բրիտանական/կանադական քաղաքացի եմ։",
+    "pron": "yes americYAN/avstralaKAN/​britanaKAN/canadaKAN ka-gha-ka-TSEE ehm",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to the American/Australian/​British/Canadian embassy/consulate.",
+    "t": "Ես ուզում եմ խոսել ամերիկյան/ավստրալական/​բրիտանական/կանադական դեսպանատան հետ։",
+    "pron": "yes oo-ZOOM ehm kho-SEL americYAN/avstralaKAN/​britanaKAN/canadaKAN des-pan-a-TAN het",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to a lawyer.",
+    "t": "Ես ուզում եմ խոսել իրավապաշտպանի հետ։",
+    "pron": "yes ou-ZOOM ehm kho-SELE ee-ruh-vuh-puhsht-PUH-nee het",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Can I just pay a fine now?",
+    "t": "Չե՞մ կարող փոխարենը տուգանքը տեղում վճարել։ NB. This is a working and efficient method in this country.",
+    "pron": "chem kuh-ROGH poh-khuh-REH-ne tou-GUN-ke teh-GHOUM ve-chuh-RELE?",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Can I have a receipt?",
+    "t": "Ստացական կտա՞ք։",
+    "pron": "stats-a-kan kuh-TAK?",
+    "note": "if you pay a fine on the spot, insist on one, or you're giving a bribe",
+    "section": "Authority"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

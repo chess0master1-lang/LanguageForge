@@ -1,0 +1,342 @@
+{
+ "id": "tet",
+ "name": "Tetum",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "tet",
+ "countries": [
+  {
+   "name": "Timor-Leste",
+   "iso2": "TL",
+   "share": 59,
+   "cldrStatus": "official",
+   "url": "https://en.wikivoyage.org/wiki/Timor-Leste",
+   "rev": 5442769,
+   "respect": [
+    "Timor-Leste is a deeply conservative and devoutly Catholic country, blended with strong traditional animist beliefs (lulik). Modesty and politeness go a long way:",
+    "Dress code: Dress conservatively, especially outside Dili and when visiting churches or rural villages. Avoid shorts, sleeveless tops, or revealing clothing in religious sites and government buildings. Swimwear is fine at the beach, but cover up when walking through towns or villages.",
+    "Sacred sites (Uma Lulik): Traditional sacred houses (uma lulik) and certain natural sites are revered in local animist traditions. Never enter an uma lulik, touch sacred objects, or take photographs without explicit permission from local elders or guides.",
+    "Photography: Always ask permission before taking photos of people, especially in rural areas, as well as police, military personnel, or government buildings.",
+    "Social etiquette: Elders, community leaders (chefe de suco), and clergy are held in high esteem; greet them politely. Use your right hand (or both hands) when giving or receiving money, gifts, or food, as the left hand is traditionally considered unclean. Public displays of affection are frowned upon.",
+    "Sensitive topics: While Timor-Leste maintains friendly relations with Indonesia today, the 1975–1999 occupation remains a painful memory for many families. Avoid making light of the conflict or praising the Suharto regime."
+   ],
+   "talk": [
+    "Tetum (understood by almost all Timor-Leste people) and Portuguese (spoken by a growing minority, especially in administration, schools, and among younger generations) are the official languages. Under the constitution, Indonesian and English are designated as working languages. There are also around 16–20 indigenous languages; Mambae, Makasae, Baikeno, and Kemak are among the most widely spoken regionally.",
+    "A traveller proficient in Indonesian can get around quite easily, particularly when dealing with older adults and in shops or markets, though younger people born after independence may have limited fluency. Those who speak only English or Portuguese will be fine in Dili and major tourist hubs (such as Atauro Island or Baucau), but will face difficulties in remote rural areas where only Tetum or local languages are spoken.",
+    "Street signs, official notices, and menus are typically in Portuguese, Tetum, or English. Learning a few basic greetings in Tetum goes a long way and is warmly appreciated by locals."
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Tetum phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Tetum_phrasebook",
+  "rev": 5340370,
+  "pronunciation": [
+   "Nasalized a",
+   "Nasalized i",
+   "Nasalized o",
+   "As in moon",
+   "Nasalized u"
+  ],
+  "register": [],
+  "phrases": [
+   {
+    "en": "Hello.",
+    "t": "Ola / Elo ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "Oi ()",
+    "pron": null,
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "Diak ka lai? / O di'ak ka lae? ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Fine, thank you.",
+    "t": "Diak, obrigadu (m)/ obrigada (f) ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "Ita nia naran saida? / O nia naran sa? ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "My name is ______.",
+    "t": "Ha'u nia naran _____. / Men dak narana _____.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Nice to meet you.",
+    "t": ".",
+    "pron": "Obrigo burodo",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please.",
+    "t": "Ibrig./Favór ida.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you.",
+    "t": ".",
+    "pron": "Obrigadu (m), Obrigada (f) (barak.)",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "You're welcome.",
+    "t": "La iha buat ida. / Lalika temi.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes.",
+    "t": "Sin / Lo'os ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No.",
+    "t": "Lae ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Kolisensa. ()",
+    "pron": null,
+    "note": "getting attention",
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Deskupa. ()",
+    "pron": null,
+    "note": "begging pardon",
+    "section": "Basics"
+   },
+   {
+    "en": "I'm sorry.",
+    "t": "Deskupa.",
+    "pron": "days kool pah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": "Ha'u ba lai.",
+    "pron": "Hepeye",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye",
+    "t": ".",
+    "pron": "Heppi",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "I can't speak _____.",
+    "t": "Man sain diaka tocoya _____.",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak English?",
+    "t": "Ita bele ko'alia Inglés? ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Is there someone here who speaks English?",
+    "t": "?",
+    "pron": "?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Help!",
+    "t": "Ajuda!",
+    "pron": "AH-jooh-dah!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Look out!",
+    "t": "! ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good morning.",
+    "t": "Bondia / Dader diak / Boasdias. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good afternoon.",
+    "t": "Botarde / Lorokraik daik / Boastarde. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good evening.",
+    "t": "()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night.",
+    "t": "Bonoite ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night",
+    "t": ". ()",
+    "pron": null,
+    "note": "to sleep",
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand.",
+    "t": "Hau la komprende. ()",
+    "pron": null,
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where is the toilet?",
+    "t": "Sintina iha ne'ebe?",
+    "pron": "seen-tee-NAH ee-hah nih-aybay?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "What day is today?",
+    "t": "Ohin sa loron? / Ohin loron saida?",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Today is ___________.",
+    "t": "Ohin loron ___________.",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "What day will be tomorrow?",
+    "t": "Aban loron saida?",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Tomorrow will be ___________.",
+    "t": "Aban loron ___________.",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "What day was yesterday?",
+    "t": "Horseik loron saida?",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Yesterday was ___________.",
+    "t": "Horseik loron ___________.",
+    "pron": null,
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Do you have rooms available?",
+    "t": "Ita iha ruma mamuk?",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I'd like a single room / a room for two.",
+    "t": "Ha'u hakarak kuartu mesak ida / ida be ema na'in rua.",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "How much for one night?",
+    "t": "Kalan ida selu hira?",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Is there somewhere to wash clothes?",
+    "t": "Iha ne iha fatin ruma atu fasi roupa?",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you change money here?",
+    "t": "Ita troka osan iha ne ka lae?",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I'm checking out.",
+    "t": "Ha'u ba ona.",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can I pay by credit card?",
+    "t": "Ha'u bele selu ho kartaun kréditu ka lae?",
+    "pron": null,
+    "note": null,
+    "section": "Lodging"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

@@ -1,0 +1,2584 @@
+{
+ "id": "el",
+ "name": "Greek (Modern)",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "el",
+ "countries": [
+  {
+   "name": "Greece",
+   "iso2": "GR",
+   "share": 99,
+   "cldrStatus": "official",
+   "url": "https://en.wikivoyage.org/wiki/Greece",
+   "rev": 5436687,
+   "respect": [
+    "Greeks rate politeness with a person's behaviour and not their words. Furthermore, there is an air of informality; everybody is treated like a cousin. They use their hands to gesture a lot. Have fun with this. Sometimes over-emphasizing politeness in spoken language will only make the person dealing with you think you are pretentious. It's nice to learn basic words like \"thank you\" (Ευχαριστώ: ef-khah-rees-TOH) or \"please\" (Παρακαλώ: pah-rah-kah-LOH).",
+    "Greeks generally consider it proper etiquette to let the stranger make the first move. You may find that on entering a cafe or passing a group on the street you feel that you're being ignored, but if you take the initiative by saying hello first, you're likely to find that people suddenly turn friendly. In the countryside it is not uncommon that total strangers will greet you, greet them back in kind. Greeks like to smalltalk, and when they get carried away smalltalking, they might even forget what they were doing to begin with, ending up drinking raki with you.",
+    "Greeks are often incorrectly stereotyped as \"lazy\". In actuality, Greeks take leisure very seriously. Don't take perceived laziness or rudeness harshly. Keep in mind that Greeks have a strong work ethic.",
+    "Dress codes for churches sometimes include covered shoulders for women and knees covered for both sexes, but generally they don't mind about your clothes as long as they are not very provocative. This tends to be lightly enforced during the height of the summer tourist season, simply due to sheer volume! In any case, appropriate clothing is usually available at the entrance of churches and monasteries, especially the ones receiving most tourist traffic. Just pick it up going in and drop it off on the way out.",
+    "Nudism: Tourists are regularly annoying the locals, because too much skin is shown at the beaches. Nudity is not so common in the Greek public. Also topless is not accepted outside the tourist areas. Nevertheless there are on all shores of the mainland and on most of the islands nudist beaches where nudism is tolerated and even nudist hotels in Crete, Rhodes, Kefalonia, and Zakynthos.",
+    "Respect for elders is very important in Greece. Greeks place a high emphasis on family values and it is common for Greek parents to be intimately involved in the lives of their children. Try to act in a mature, sensible fashion around someone older than you and try not do anything that would make an older person or other authority figure feel challenged.",
+    "Greeks value transparency and loyalty. Don't say something if you don't mean it. Don't say \"next time\" if you know there isn't going to be a \"next time\".",
+    "It's common for Greeks to ask you personal questions. It's completely normal for them to ask about your family life, about your vocation, and the like. It may, however, be crass to discuss someone's religious convictions or their salary, matters which are normally considered private in many parts of the world.",
+    "Greeks are hospitable and will go to any length to make you feel comfortable. If you've been offered food by your Greek host(s), sample everything on your plate.",
+    "Never say or imply that a Greek person is untrustworthy or unreliable; this is considered insulting.",
+    "Avoid saying that Greece is part of Eastern Europe. Greece is generally considered part of Southern Europe.",
+    "Avoid saying that Greece is a Balkan country; Greeks generally dislike this label.",
+    "Avoid making disparaging comments about Greek history; Greeks are very proud of their history as one of the greatest civilizations of the ancient world. Unlike many other ancient peoples their ancestors encountered, they did not disappear by evolving into something else. They are still here, and they are still Greeks.",
+    "Discussing politics is not a social faux pas in Greece; in fact, the Greeks may delight you with conversations about how frustrated they are with their government. As is the case in any foreign country, foreign criticism of Greece's government and politicians is seldom appreciated.",
+    "Given Greece's history of enduring turbulent events, the Greeks exhibit sensitivity towards various historical occurrences.",
+    "You should avoid discussing the following topics as they can quickly unsettle people:",
+    "The Macedonian issue: Greeks consider that the name \"Macedonia\" is stolen from them and used by Tito's partisans in southern Yugoslavia to address the country created after World War II as a new constituent republic within Yugoslavia by Tito. The Greeks refer to it as \"FYRoM\" or the \"Former Yugoslav Republic of Macedonia\" when dealing with foreigners and as Skopia (The Greek name of the Macedonian capital Skopje) among themselves. In February 2019, the country was officially renamed the Republic of North Macedonia in order to settle the dispute.",
+    "The military junta of the late 1960s to mid 1970s: some groups suffered severe repression and view its leaders with utter resentment.",
+    "Avoid making strong comments about the Greek debt crisis – during the crisis many Greeks lost a great deal of purchasing power, lost their jobs, and moved abroad in search of better opportunities. Never say or imply that the Greeks \"deserved\" their economic demise; remember there is a clear distinction between Greek people and the Greek government.",
+    "Greece's relationship with Turkey – after centuries of Ottoman occupation and domination, there's still some resentment towards Turkey. If you happen to be the most ardent Turkophile in the world, avoid being overly enthusiastic about Turkey in front of Greeks as it can easily arouse strong emotions.",
+    "In some circles, Greece being under Ottoman rule and the Greek genocide can very easily incite fierce, passionate, emotional debates.",
+    "The Greek Orthodox Church, part of the Eastern Orthodox communion, is the state religion, and nominally adhered to by over 80% of Greeks. However, freedom of religion is also constitutionally guaranteed, and contemporary Greek society is in practice rather secular. Most Greeks do not attend church regularly every Sunday, but instead only show up for important occasions such as Christmas and Easter. That said, the Greek Orthodox Church is still an important part of the Greek national identity, and many Greeks see it as integral to being Greek, so try not to criticise it unless you know your listener well.",
+    "Holding up your palm with your fingers extended outwards is rude in Greece, and is akin to giving someone the middle finger. This gesture, known as Mountza, is thought to originate from the days of the Byzantine Empire.",
+    "Greeks smoke tremendously, and they see cigarettes as a birthright. Smoking is prohibited by law in all public places like restaurants and cafeterias. A hotline (1142) can be used to report people and establishments breaking the smoking ban, and Greeks have not been shy about using it. You will rarely, if ever, see people smoking in such places and it is best to step outside when you want to smoke.",
+    "Greece is subject to frequent forest fires during the dry summer season, so definitely avoid burning in forested areas! The fine can be €200,000.",
+    "There is a strict fire ban in all of Greece from May 1 until October 31, corresponding to the fire-prone dry season, and this includes bans for every outdoor activity that could cause a forest fire, including campfires, bonfires, barbecues/cookouts and fireworks. There are stiff penalties for violating the fire ban, and much stiffer penalties if you start a forest fire, even by accident. Call 112 when observing fire."
+   ],
+   "talk": [
+    "Greek is the official national language and is the native tongue of the vast majority of the population, although the English speaking visitor will encounter no significant language problem. English is the most widely studied and understood foreign language in Greece, followed by French, Italian, and German. Basic knowledge of English can be expected from almost all in the tourism industry and public transport services. Learning a few Greek terms, such as \"hello\" and \"thank you\" will be warmly received.",
+    "The Latin and Cyrillic alphabets were derived from the Greek alphabet and about half of Greek letters look like their Latin counterparts, and most Greek letters resemble their Cyrillic counterparts. With a bit of study it's not too hard to decipher written names. You'll find that place names on road signs throughout the country are often transliterated into Latin letters (some signs, especially on the newer roads, are even outright translated into English).",
+    "As true throughout Greece, you will find multiple spellings for the same place because of the transliteration from the Greek to Roman alphabet and because Greek grammar rules change the word's spelling depending on whether it is the subject or object of a verb, or to indicate possession (each of these also change the pronunciation), and because of the language reform in 1976. You will see road sign and place names on maps that spell the same place different ways. Sometimes a place will be spelled how it is pronounced, sometimes it will be spelled using Roman letter substitutions. So you will see Heraklion, Iraklion, Heraklio and Iraklio for Ηράκλειο and Rethymnon, Rethymno, Rethimnon and Rethimno for Ρέθυμνο."
+   ]
+  },
+  {
+   "name": "Cyprus",
+   "iso2": "CY",
+   "share": 95,
+   "cldrStatus": "official",
+   "url": "https://en.wikivoyage.org/wiki/Cyprus",
+   "rev": 5434788,
+   "respect": [
+    "Generally speaking, both Greek and Turkish Cypriots have a reputation for being hospitable to foreign visitors.",
+    "The various respect tips found in the Greece and Turkey articles may be of help when communicating with Cypriots.",
+    "Cypriots are generally direct communicators. They are generally comfortable with expressing their opinions openly and clearly. Further, Cypriots often take their time when speaking and can draw out conversations.",
+    "Show respect to the elderly and authority figures; do not yawn in front of them, do not use foul language in front of them, and do not do anything that would make them feel challenged.",
+    "Cypriots place a huge emphasis on family values. Be mindful of that when conversing with Cypriots.",
+    "It is common for Cypriots to ask you direct personal questions. Cypriots do this to get to know you better.",
+    "Cypriots value transparency and loyalty. Don't promise something if you don't plan on following through with it. Don't say something if you don't mean it. Don't say \"next time\" if there isn't going to be a \"next time\".",
+    "Try to demonstrate that you're dependable. If a Cypriot asks you for a favour, try to follow through with it.",
+    "Try to be as honest as possible with Cypriots. Indirectness and wishy-washiness aren't appreciated in Cyprus. Remember: to Cypriots, their word is their bond and they will hold you to the same standard.",
+    "Try to demonstrate interest in the people around you. You can easily make a friend or two by doing this.",
+    "Try to demonstrate an interest in the country. Cypriots appreciate the many few that show interest in their country. Political discussions are common and Cypriots take politics seriously.",
+    "If you have been invited to a Cypriot home, do not refuse anything that has been offered to you; it can be seen as insulting to the host.",
+    "Show absolute respect when discussing the country's division. Since the 1970s, the island has been divided into two and every Cypriot has strong views about it.",
+    "Avoid using the terms \"South Cyprus\" and \"North Cyprus\" in front of Greek Cypriots. The accepted terms here are the Republic of Cyprus (the southern portion) and Occupied Cyprus or the Occupied Area (the northern portion)."
+   ],
+   "talk": [
+    "The official languages of the island are Greek and Turkish.",
+    "Greek is spoken by 80-85% of the population, serves as the mother tongue of Greek Cypriots and is spoken in Southern Cyprus.",
+    "Cypriot Greek and the Greek spoken in Greece have many similarities, but there are some distinct differences between the two dialects. The Cypriot dialect includes many loanwords from Turkish, Arabic, and English.",
+    "Turkish, spoken by 15-20% of the population, is spoken in Northern Cyprus and is the mother tongue of Turkish Cypriots.",
+    "The most generally taught foreign language is English, a remnant of British colonial rule, and as many as 70-80% of Cypriots can speak English - less so in Northern Cyprus. English usually serves as people's second language.",
+    "Other commonly spoken languages are Russian (especially in Limassol), as well as French and German."
+   ]
+  }
+ ],
+ "phrasebook": {
+  "title": "Greek phrasebook",
+  "url": "https://en.wikivoyage.org/wiki/Greek_phrasebook",
+  "rev": 5316724,
+  "pronunciation": [
+   "Following are the uppercase and lowercase versions of each letter, followed by its name in English (Latin) and Greek. (You can also see how the transliteration works)",
+   "Α/α alpha (άλφα): as in pat",
+   "Ε/ε epsilon (έψιλον): as in pet",
+   "Η/η eeta (ήτα): as in reed",
+   "Ι/ι iota (ιώτα): as in reed, though when followed by a vowel it can often be pronounced like y - example: its very name, it's either said as iota or yota.",
+   "Ο/ο omicron (όμικρον): as in pot",
+   "Υ/υ eepsilon (ύψιλον): as in reed",
+   "Ω/ω omega (ωμέγα): as in pot",
+   "ΑΙ/αι alpha-iota: as in pet; If you want to pronounce AI as in British English \"icon\" use the ϊ; the same rule applies to all other diphthongs with the I letter.",
+   "ΕΙ/ει epsilon-iota: as in wheat",
+   "ΟΙ/οι omicron-iota: as in wheat",
+   "ΥΙ/υι eepsilon-iota: as in wheat",
+   "ΟΥ/ου omicron-eepsilon: as in pool",
+   "ΑΥ/αυ alpha-eepsilon",
+   "ΕΥ/ευ epsilon-eepsilon: For the last two diphthongs: when followed by a voiceless consonant or a vowel or nothing (end of the word), the upsilon is pronounced as f resulting to 'af' and 'ef'; though, when followed by a voiced consonant the f is voiced as well making it a v.. so we have 'av' and 'ev'. (example: 'aura' and 'tau' in Greek are pronounced as 'avra' and 'taf'.",
+   "Β/β veeta (βήτα): V/v",
+   "Γ/γ gamma (γάμμα): a voiced version of chi, as w in woman, but stronger. Before epsilon (γε) and iota (γι), as in yet and yiddish. Also see consonant clusters.",
+   "Δ/δ thelta (δέλτα): as in those / Spanish nido / Icelandic Ð/ð",
+   "Ζ/ζ zeeta (ζήτα): as in zone",
+   "Θ/θ theeta (θήτα): th as in thorn / Icelandic Þ/þ",
+   "Κ/κ kappa (κάππα): as in kinetic",
+   "Λ/λ lamtha (λάμδα): L/l",
+   "Μ/μ mee (μι): M/m",
+   "Ν/ν nee (νι): N/n",
+   "Ξ/ξ ksee (ξι): X/x as in ax",
+   "Π/π pee (πι): P/p as in ape",
+   "Ρ/ρ rho (ρο): Spanish/Scottish R/r",
+   "Σ/σ/ς sigma (σίγμα): Similar to S/s as in some but further back in the mouth. Before voiced consonants it gets voiced to z",
+   "Τ/τ taf (ταυ): T/t",
+   "Φ/φ fee (φι): F/f",
+   "Χ/χ hee (χι): Scottish ch [loch] / like an H/h but with the tongue touching the palate",
+   "Ψ/ψ psi (ψι): as in lips",
+   "Γκ/γκ gamma-kappa: as in gong",
+   "γγ gamma-gamma: as in gong",
+   "γχ gamma-hee: n+hee / like ngh in Buckingham: Μπάκιγχαμ",
+   "Μπ/μπ mee-pee: as in bumble / B/b. At the beginning of the word is read just as b. Inside the word is pronounced like mb",
+   "Ντ/ντ nee-taf: as in dander / D/d. At the beginning of the word is read just as d. Inside the word is pronounced like nd",
+   "All the above 5 diphthongs can be nasalized more or less depending to the speaker.",
+   "Any other consonant combination is pronounced like their English counterparts.: Just remember which is the proper letter in English!",
+   "The accent (similar in usage as in Spanish), if written, is placed on the vowel of the tonic syllable, or onto the second vowel if there's a diphthong. If there's an accent at the first vowel of a diphthong, or a diaeresis on the second, then it isn't an actual diphthong and the two vowels are pronounced separately. The former occasion is the most common, but since words written in capital letters never get accents, the diaeresis is the only way to note the broken diphthong at all-caps phrases - English such example: naïve. (diairesis = two dots on top of iota or upsilon, Ϊ/ϊ - Ϋ/ϋ)",
+   "All vowels have the same short length. So yes, there are 2 ways to write 'e', 6 to write 'i' and 2 letters to write 'o'!",
+   "Diphthongs 'γγ' and 'γχ' are never found at the start of a word. Vowel diphthong 'υι' is very rare, virtually only in a couple words.",
+   "Greek language lacks a 'sh' sound. Consequently there are only simple unaspirated s, z, ts, j, x 's (no shame, pleasure, luxurious, chin etc.). Also, \"ς\" is the form of Sigma used only when it is the last letter of a word. Graphically it looks like English s.",
+   "The capital letters are more or less the same as those of the English alphabet. Although the small letters seem entirely different (and some of them are indeed) in people's handwriting they can be extremely close to English.",
+   "Note also that Greek punctuation differs a little: The Greek question mark (ερωτηματικό) is just like the Latin semi-colon;. While the Greek semi-colon (άνω τελεία) is like the full stop \"flying\" just above the line •.",
+   "Greek people know they have a difficult language (for foreigners) and don't expect any tourist to know more than a couple words. And even while they think it's easy phonetically, they understand the problems foreigners have pronouncing it. You can say gamma as a hard 'g', chi as 'h', and rho as an unrolled English 'r', you can also say \"au\" or \"eu\" instead of \"av\" and \"ev\" and you'll be totally understood. People in no way expect you to be proficient in any aspect of Greek, so by studying a bit before visiting you can really impress people and win their hearts! Of course, it will require serious effort and dedication to learn to speak Greek fluently, as Greek grammar is admittedly more complex than it is in most other languages (much more demanding than German, for example, which is a language with relatively complex grammar). But still, you can master relatively easily the fundaments of communication and get your meaning across. And even if you don't, don't despair: almost all Greeks (but the oldest) can understand and speak English."
+  ],
+  "register": [],
+  "phrases": [
+   {
+    "en": "OPEN",
+    "t": "Ανοιχτό",
+    "pron": "ah-neekh-TO",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "CLOSED",
+    "t": "Κλειστό",
+    "pron": "klee-STO",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "OPENING HOURS",
+    "t": "Ώρες λειτουργίας",
+    "pron": "O-res lee-toor-GHEE-as",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "ENTRANCE",
+    "t": "Είσοδος",
+    "pron": "EE-so-dhos",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "EXIT",
+    "t": "Έξοδος (a cognate to Exodus in Bible.)",
+    "pron": "EXO-dos",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "PUSH",
+    "t": "Σπρώξτε",
+    "pron": "SPRO-x-teh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "PULL",
+    "t": "Τραβήξτε",
+    "pron": "tra-VEE-x-teh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "TOILET",
+    "t": "Τουαλέτα",
+    "pron": "too-a-LE-ta",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "MEN",
+    "t": "Άνδρες",
+    "pron": "AN-dres",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "WOMEN",
+    "t": "Γυναίκες",
+    "pron": "yee-NEH-kes",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "Γεια σας. (means literally \"your health\")",
+    "pron": "YAH sahss",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Hello.",
+    "t": "Γεια σου.",
+    "pron": "YAH soo",
+    "note": "informal",
+    "section": "Basics"
+   },
+   {
+    "en": "How are you?",
+    "t": "Τι κάνετε;",
+    "pron": "tee KAH-neh-teh?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Fine, thank you.",
+    "t": "Καλά, ευχαριστώ. (Και εσείς;)",
+    "pron": "kah-LAH ef-khah-rees-TOH (keh eh-SEES?)",
+    "note": "And you?",
+    "section": "Basics"
+   },
+   {
+    "en": "What is your name?",
+    "t": "Πώς σε λένε;",
+    "pron": "pohs seh LEH-neh?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "My name is ______.",
+    "t": "Με λένε ______. / Ονομάζομαι _____.",
+    "pron": "Με LE-neh _____ . / Ono-MAH-zo-meh ____ .",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Nice to meet you.",
+    "t": "Χάρηκα / Χαίρω πολύ.",
+    "pron": "HA-ree-ka / ΗEH-ro po-LEE",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Please.",
+    "t": "Παρακαλώ.",
+    "pron": "pah-rah-kah-LOH",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Thank you (very much).",
+    "t": "Ευχαριστώ (πολύ).",
+    "pron": "ef-hah-rees-TOH po-LEE",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "You're welcome.",
+    "t": "Παρακαλώ.",
+    "pron": "Pah-rah-kah-LOH",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Yes.",
+    "t": "Ναι / Μάλιστα (polite).",
+    "pron": "neh / MAH-li-sta",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "No.",
+    "t": "Όχι.",
+    "pron": "OH-hee",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Συγγνώμη / Με συγχωρείτε. (See-GHNO-mee / Meh seen-ho-REE-teh)",
+    "pron": null,
+    "note": "getting attention",
+    "section": "Basics"
+   },
+   {
+    "en": "Excuse me.",
+    "t": "Συγγνώμη.",
+    "pron": "See-GHNO-mee",
+    "note": "begging pardon",
+    "section": "Basics"
+   },
+   {
+    "en": "I'm sorry.",
+    "t": "Λυπάμαι.",
+    "pron": "lee-PAH-meh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "See you later.",
+    "t": "Τα λέμε.",
+    "pron": "Ta LE-me",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Goodbye.",
+    "t": "Αντίο.",
+    "pron": "AHN-dee-oh",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I can't speak Greek [well].",
+    "t": "Δεν μιλώ (καλά) ελληνικά.",
+    "pron": "dhen mee-LOH KAH-lah eh-lee-nee-KAH",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Do you speak English?",
+    "t": "Μιλάτε αγγλικά;",
+    "pron": "mee-LAH-teh ang-glee-KAH?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Is there someone here who speaks English?",
+    "t": "Μιλάει κανείς εδώ αγγλικά;",
+    "pron": "Mee-LAH-ee ka-NEES e-DHO ang-glee-KAH?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Help!",
+    "t": "Βοήθεια!",
+    "pron": "Voh-EE-thee-yah!",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good day. / Good morning.",
+    "t": "Καλημέρα.",
+    "pron": "kah-lee-MEH-rah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good evening.",
+    "t": "Καλησπέρα.",
+    "pron": "kah-lee-SPEH-rah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Good night.",
+    "t": "Καληνύχτα.",
+    "pron": "kah-lee-NEEKΗ-tah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I don't understand.",
+    "t": "Δεν καταλαβαίνω.",
+    "pron": "dhen kah-tah-lah-VEH-no",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Where is the toilet?",
+    "t": "Που είναι η τουαλέτα;",
+    "pron": "poo ΕΕ-ne ee too-ah-LEH-tah?",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "I love you",
+    "t": "Σ'αγαπώ",
+    "pron": "sa-gha-POH",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "You are beautiful/handsome",
+    "t": "Είσαι όμορφη/όμορφος.",
+    "pron": "EE-seh OH-mor-fee/OH-mor-fos",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "You have nice eyes",
+    "t": "Έχεις ωραία μάτια.",
+    "pron": "E-khees or-EH-ah MA-tiah",
+    "note": null,
+    "section": "Basics"
+   },
+   {
+    "en": "Leave me alone.",
+    "t": "Αφήστε με ήσυχο (male)/ ήσυχη (female).",
+    "pron": "a-FIS-te me EE-si-kho / EE-si-khee",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Don't touch me!",
+    "t": "Μην με αγγίζεις!",
+    "pron": "meen meh ang-GEEH-zees",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'll call the police.",
+    "t": "Θα καλέσω την αστυνομία.",
+    "pron": "Tha kah-LEH-soh teen ah-stih-noh-MIH-ah",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Police!",
+    "t": "Αστυνομία!",
+    "pron": "ah-stih-noh-MIH-ah",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Stop! Thief!",
+    "t": "Σταματήστε τον κλέφτη!",
+    "pron": "Stah-mah-TIH-steh ton KLEH-ftee!",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need your help.",
+    "t": "Χρειάζομαι την βοήθειά σας.",
+    "pron": "hreeh-AH-zoh-meh teen voh-EEH-thih-AH sas",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "It's an emergency.",
+    "t": "Είναι επείγον.",
+    "pron": "EEH-neh eh-PEEH-ghon",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm lost.",
+    "t": "Έχω χαθεί.",
+    "pron": "EH-hoh hah-THEEH",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my bag.",
+    "t": "Έχασα την τσάντα μου.",
+    "pron": "EH-hah-sah teen TSAHN-dah mooh",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I lost my wallet.",
+    "t": "Έχασα το πορτοφόλι μου.",
+    "pron": "EH-hah-sah toh por-toh-FOH-leeh mooh",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I'm sick.",
+    "t": "Είμαι άρρωστος/τη.",
+    "pron": "EE-me hah-ROHS-tos/tee",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I've been injured.",
+    "t": "Είμαι τραυματισμένος/νη.",
+    "pron": "EEH-meh trav-mah-tees-MEH-nos/nee",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "I need a doctor.",
+    "t": "Χρειάζομαι γιατρό.",
+    "pron": "hree-AH-zoh-meh yiah-TROH",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "Can I use your phone?",
+    "t": "Μπορώ να χρησιμοποιήσω το τηλέφωνό σας;",
+    "pron": "mboh-ROH nah khree-see-moh-pee-EEH-soh toh tee-LEH-foh-NOH sahs?",
+    "note": null,
+    "section": "Problems"
+   },
+   {
+    "en": "1",
+    "t": "ένας/μία/ένα",
+    "pron": "EH-nahs / MEE-ah / EH-nah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2",
+    "t": "δύο",
+    "pron": "DHEE-oh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "3",
+    "t": "τρεις/τρία",
+    "pron": "trees / TREE-ah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "4",
+    "t": "τέσσερις/τέσσερα",
+    "pron": "TESS-a-reess / TESS-a-rah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "5",
+    "t": "πέντε",
+    "pron": "PEN-deh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "6",
+    "t": "έξι",
+    "pron": "EH-xee",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "7",
+    "t": "επτά",
+    "pron": "ep-TAH",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "8",
+    "t": "οκτώ",
+    "pron": "okh-TOH",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "9",
+    "t": "εννέα",
+    "pron": "en-EH-ah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10",
+    "t": "δέκα",
+    "pron": "DHEH-kah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "11",
+    "t": "έντεκα",
+    "pron": "EN-deh-kah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "12",
+    "t": "δώδεκα",
+    "pron": "DHOH-dheh-kah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "13",
+    "t": "δεκατρείς/δεκατρία",
+    "pron": "dheh-kah-TREES / dheh-kah-TREE-ah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "14",
+    "t": "δεκατέσσερις/δεκατέσσερα",
+    "pron": "dheh-kah-TESS-eh-rees / dheh-kah-TESS-eh-ra",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "15",
+    "t": "δεκαπέντε",
+    "pron": "dheh-kah-PEN-deh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "16",
+    "t": "δεκαέξι",
+    "pron": "dheh-kah-EX-ee",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "17",
+    "t": "δεκαεπτά",
+    "pron": "dheh-kah-ep-TAH",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "18",
+    "t": "δεκαοχτώ",
+    "pron": "dheh-kah-okh-TOH",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "19",
+    "t": "δεκαεννέα",
+    "pron": "dheh-kah-en-EH-ah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "20",
+    "t": "είκοσι",
+    "pron": "EE-koss-ee",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "21",
+    "t": "εικοσιένας/εικοσιμία/εικοσιένα",
+    "pron": "ee-koss-ee-EN-ahs / ee-koss-ee-MEE-ah / ee-koss-ee-EH-nah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "22",
+    "t": "εικοσιδύο",
+    "pron": "ee-koss-ee-DHEE-oh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "23",
+    "t": "εικοσιτρείς/εικοσιτρία",
+    "pron": "ee-koss-ee-TREES / ee-koss-ee-TREE-ah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "30",
+    "t": "τριάντα",
+    "pron": "tree-AHN-dah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "40",
+    "t": "σαράντα",
+    "pron": "sah-RAHN-dah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "50",
+    "t": "πενήντα",
+    "pron": "peh-NEEN-dah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "60",
+    "t": "εξήντα",
+    "pron": "ex-EEN-dah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "70",
+    "t": "εβδομήντα",
+    "pron": "ev-dhoh-MEEN-dah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "80",
+    "t": "ογδόντα",
+    "pron": "ogh-DHON-dah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "90",
+    "t": "ενενήντα",
+    "pron": "en-en-EEN-dah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "100",
+    "t": "εκατό",
+    "pron": "eh-kah-TO",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "200",
+    "t": "διακόσιοι/διακόσιες/διακόσια",
+    "pron": "dhyah-KOH-syah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "300",
+    "t": "τριακόσιοι/τριακόσιες/τριακόσια",
+    "pron": "tryah-KOH-syah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1000",
+    "t": "χίλιοι/χίλιες/χίλια",
+    "pron": "KHEE-lee-ee / KHEE-lyehs / KHEE-lyah",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "2000",
+    "t": "δύο χιλιάδες",
+    "pron": "DHEE-oh khee-lyAH-dhes",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "10,000",
+    "t": "δέκα χιλιάδες",
+    "pron": "DHEH-kah khee-lyAH-dhes",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "1,000,000",
+    "t": "ένα εκατομμύριο",
+    "pron": "EH-nah eh-kah-to-MEE-ryoh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "number _____",
+    "t": "αριθμός _____",
+    "pron": "ah-rith-MOS",
+    "note": "train, bus, etc.",
+    "section": "Numbers"
+   },
+   {
+    "en": "half",
+    "t": "μισός/μισή/μισό",
+    "pron": "mee-SSOHS / mee-SSEE / mee-SSOH",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "less",
+    "t": "λιγότερος/πιο λίγος/λιγότερη/πιο λίγη/λιγότερο/πιο λίγο",
+    "pron": "lee-GHO-teh-rohs / lee-GHO-teh-ree / lee-GHO-teh-roh",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "more",
+    "t": "περισσότερος/πιο πολύς/περισσότερη/πιο πολλή/περισσότερο/πιο πολύ",
+    "pron": "peh-ree-SSOH-teh-rohs / peh-ree-SSOH-teh-ree / peh-ree-SSOH-teh-ro",
+    "note": null,
+    "section": "Numbers"
+   },
+   {
+    "en": "now",
+    "t": "τώρα",
+    "pron": "TOH-rah",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "later",
+    "t": "αργότερα",
+    "pron": "ar-GHOH-teh-rah",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "before",
+    "t": "πριν",
+    "pron": "preen",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "morning",
+    "t": "πρωί",
+    "pron": "proh-EE",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "afternoon",
+    "t": "απόγευμα",
+    "pron": "a-POH-yev-ma",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "evening",
+    "t": "βράδυ",
+    "pron": "VRAH-thee",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "night",
+    "t": "νύχτα",
+    "pron": "NEE-htah",
+    "note": null,
+    "section": "Time"
+   },
+   {
+    "en": "one o'clock AM",
+    "t": "μία η ώρα το πρωί",
+    "pron": "...",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock AM",
+    "t": "δύο η ώρα το πρωί",
+    "pron": "...",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "noon",
+    "t": "το μεσημέρι",
+    "pron": "toh mess-ee-MEHR-ee",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "one o'clock PM",
+    "t": "μία η ώρα το απόγευμα",
+    "pron": "...",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "two o'clock PM",
+    "t": "δύο η ώρα το απόγευμα",
+    "pron": "...",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "midnight",
+    "t": "τα μεσάνυχτα",
+    "pron": "tah meh-SAH-neekh-tah",
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "noon",
+    "t": "μεσημέρι (12.00: δώδεκα το μεσημέρι, δώδεκα το βράδυ/τα μεσάνυχτα)",
+    "pron": null,
+    "note": null,
+    "section": "Clock time"
+   },
+   {
+    "en": "_____ minute",
+    "t": "_____ λεπτό/λεπτά",
+    "pron": "lep-TOH/TAH",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ hour",
+    "t": "_____ ώρα/ώρες",
+    "pron": "OH-rah/res",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ day",
+    "t": "_____ μέρα/μέρες",
+    "pron": "MEH-rah/res",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ week",
+    "t": "_____ εβδομάδα/δες",
+    "pron": "ev-dhoh-MAH-dhah/dhes",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ month",
+    "t": "_____ μήνας/μήνες",
+    "pron": "MEEN / MEE-nes",
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "_____ year",
+    "t": "_____ έτος/χρόνος/χρονιά/έτη/χρόνοι/χρονιές",
+    "pron": null,
+    "note": "s",
+    "section": "Duration"
+   },
+   {
+    "en": "today",
+    "t": "σήμερα",
+    "pron": "SEE-meh-ra",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "yesterday",
+    "t": "χτες",
+    "pron": "khtes",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "tomorrow",
+    "t": "αύριο",
+    "pron": "AHV-ree-oh",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "this week",
+    "t": "αυτή την εβδομάδα",
+    "pron": "...",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "last week",
+    "t": "την προηγούμενη εβδομάδα",
+    "pron": "...",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "next week",
+    "t": "την επόμενη εβδομάδα",
+    "pron": "...",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Sunday",
+    "t": "Κυριακή",
+    "pron": "kee-ree-ah-KEE",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Monday",
+    "t": "Δευτέρα",
+    "pron": "dhef-TEH-rah",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Tuesday",
+    "t": "Τρίτη",
+    "pron": "TREE-tee",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Wednesday",
+    "t": "Τετάρτη",
+    "pron": "teh-TAR-tee",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Thursday",
+    "t": "Πέμπτη",
+    "pron": "PEM-tee",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Friday",
+    "t": "Παρασκευή",
+    "pron": "pah-rah-skeh-VEE",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "Saturday",
+    "t": "Σάββατο",
+    "pron": "SAH-vah-toh",
+    "note": null,
+    "section": "Days"
+   },
+   {
+    "en": "January",
+    "t": "Ιανουάριος",
+    "pron": "Eea-NOOAH-reeos",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "February",
+    "t": "Φεβρουάριος",
+    "pron": "fe-VROOAH-reeos",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "March",
+    "t": "Μάρτιος",
+    "pron": "MAHR-teeos",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "April",
+    "t": "Απρίλιος",
+    "pron": "ah-PREE-leeos",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "May",
+    "t": "Μάϊος",
+    "pron": "MAH-yos",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "June",
+    "t": "Ιούνιος",
+    "pron": "ee-OOH-neeos",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "July",
+    "t": "Ιούλιος",
+    "pron": "ee-OOH-leeos",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "August",
+    "t": "Αύγουστος",
+    "pron": "AHV-ghoo-stos",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "September",
+    "t": "Σεπτέμβριος",
+    "pron": "sep-TEHM-vreeos",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "October",
+    "t": "Οκτώβριος",
+    "pron": "ok-TOH-vreeos",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "November",
+    "t": "Νοέμβριος",
+    "pron": "noh-EM-vreeos",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "December",
+    "t": "Δεκέμβριος",
+    "pron": "the-KHEM-vreeos",
+    "note": null,
+    "section": "Months"
+   },
+   {
+    "en": "deci",
+    "t": "δεκατο (dekato)",
+    "pron": null,
+    "note": null,
+    "section": "Measurement"
+   },
+   {
+    "en": "centi",
+    "t": "εκατοστο (ekatosto)",
+    "pron": null,
+    "note": null,
+    "section": "Measurement"
+   },
+   {
+    "en": "milli",
+    "t": "χιλιοστο (hiliοsto)",
+    "pron": null,
+    "note": null,
+    "section": "Measurement"
+   },
+   {
+    "en": "black",
+    "t": "μαύρος/η/ο or μέλαν/μέλασα/μέλαν [archaic]",
+    "pron": "MAHV-ros/ri/roh or MEH-lan",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "white",
+    "t": "άσπρος or λευκός",
+    "pron": "AHS-prohs or leh-FKOS",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "gray",
+    "t": "γκρι or φαιός [archaic]",
+    "pron": "gree or feh-OHS",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "red",
+    "t": "κόκκινος/η/ο",
+    "pron": "KOH-kih-noh",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "red",
+    "t": "ερυθρός/ά/ό [archaic]",
+    "pron": "eh-ree-thrOHs",
+    "note": "blood",
+    "section": "Colors"
+   },
+   {
+    "en": "red",
+    "t": "πυρρός (not used as an expression)",
+    "pron": "peer-ROHS",
+    "note": "fire",
+    "section": "Colors"
+   },
+   {
+    "en": "blue",
+    "t": "μπλε or κυανός/ή/ούν [archaic]",
+    "pron": "bleh or kyah-NOHS",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "yellow",
+    "t": "κίτρινος/η/ο",
+    "pron": "KIT-ree-noh",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "green",
+    "t": "πράσινο",
+    "pron": "PRAH-si-no",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "orange",
+    "t": "πορτοκαλής/ή/ί",
+    "pron": "por-toh-kah-LEE",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "purple",
+    "t": "μωβ or ιώδης/ης/ες/ [archaic]",
+    "pron": "mov or yOH-thes",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "brown",
+    "t": "καφέ",
+    "pron": "kah-FEH",
+    "note": null,
+    "section": "Colors"
+   },
+   {
+    "en": "How much is a ticket to _____?",
+    "t": "Πόσο κάνει ένα εισιτήριο για _____;",
+    "pron": "...",
+    "note": null,
+    "section": "Bus and Train"
+   },
+   {
+    "en": "One ticket to _____, please.",
+    "t": "Ένα εισιτήριο για _____, παρακαλώ.",
+    "pron": "...",
+    "note": null,
+    "section": "Bus and Train"
+   },
+   {
+    "en": "Where does this train/bus go?",
+    "t": "Που πάει αυτό το τραίνο/λεωφορείο;",
+    "pron": "...",
+    "note": null,
+    "section": "Bus and Train"
+   },
+   {
+    "en": "Where is the train/bus to _____?",
+    "t": "Που είναι το τραίνο/λεωφορείο _____;",
+    "pron": "...",
+    "note": null,
+    "section": "Bus and Train"
+   },
+   {
+    "en": "Does this train/bus stop in _____?",
+    "t": "Σταματάει το τραίνο στο _____;",
+    "pron": "...",
+    "note": null,
+    "section": "Bus and Train"
+   },
+   {
+    "en": "When does the train/bus for _____ leave?",
+    "t": "Πότε φεύγει το τραίνο/λεωφορείο για _____;",
+    "pron": "...",
+    "note": null,
+    "section": "Bus and Train"
+   },
+   {
+    "en": "When will this train/bus arrive in _____?",
+    "t": "Πότε θα φτάσει το τραίνο/λεωφορείο στο _____;",
+    "pron": "...",
+    "note": null,
+    "section": "Bus and Train"
+   },
+   {
+    "en": "I want to rent a car.",
+    "t": "Θέλω να νοικιάσω ένα αυτοκίνητο.",
+    "pron": null,
+    "note": null,
+    "section": "Bus and Train"
+   },
+   {
+    "en": "How do I get to _____?",
+    "t": "Πώς πηγαίνω στο/στην/στον(depending on gender) _____;",
+    "pron": "pos pi-GEH-no sto/stin/ston",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the train station?",
+    "t": "...σιδηροδρομικό σταθμό;",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the bus station?",
+    "t": "...στάση του λεωφορείου;",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the airport?",
+    "t": "...αεροδρόμιο;",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...downtown?",
+    "t": "...κέντρο;",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the youth hostel?",
+    "t": "...ξενώνα για νέους;",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the _____ hotel?",
+    "t": "...το _____ ξενοδοχείο;",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...the American/Canadian/Australian/British consulate?",
+    "t": "...τον Αμερικανό/Καναδό/Αυστραλό/Βρετανό πρόξενο;",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Where are there a lot of...",
+    "t": "Πού υπάρχουν πολλά...",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...hotels?",
+    "t": "...ξενοδοχεία;",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...restaurants?",
+    "t": "...εστιατόρια;",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...bars?",
+    "t": "...μπαρ;",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "...sites to see?",
+    "t": "...αξιοθέατα;",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Can you show me on the map?",
+    "t": "Μπορείτε να μου δείξετε στον χάρτη;",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "street",
+    "t": "οδό",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn left.",
+    "t": "Στρίψτε αριστερά.",
+    "pron": "STREEP-steh ah-riss-teh-RAH",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Turn right.",
+    "t": "Στρίψτε δεξιά.",
+    "pron": "STREEP-steh dheh-xee-AH",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "left",
+    "t": "αριστερά",
+    "pron": "ah-riss-teh-RAH",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "right",
+    "t": "δεξιά",
+    "pron": "dheh-xee-AH",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "straight ahead",
+    "t": "ευθεία",
+    "pron": "eh-fthee-ah",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "towards the _____",
+    "t": "προς το/τον/την _____",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "past the _____",
+    "t": "μετά από _____",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "before the _____",
+    "t": "πριν από _____",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Watch for the _____.",
+    "t": "Προσέξτε το _____.",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "intersection",
+    "t": "διασταύρωσις",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "north",
+    "t": "βορράς",
+    "pron": "vor-RAHS",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "south",
+    "t": "νότος",
+    "pron": "NOH-toss",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "east",
+    "t": "ανατολή",
+    "pron": "ah-nah-TOH-lee",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "west",
+    "t": "δύση",
+    "pron": "DHEE-see",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "uphill",
+    "t": "προς τα πάνω",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "downhill",
+    "t": "προς τα κάτω",
+    "pron": "...",
+    "note": null,
+    "section": "Directions"
+   },
+   {
+    "en": "Taxi!",
+    "t": "Ταξί!",
+    "pron": "Ta-XI",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me to _____, please.",
+    "t": "Πηγαινέ με στο/στην/στον _____, παρακαλώ.",
+    "pron": "...",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "How much does it cost to get to _____?",
+    "t": "Πόσο θα μού στοιχίσει για να πάω στο",
+    "pron": null,
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Take me there, please.",
+    "t": "Πήγαινέ με εκεί παρακαλώ.",
+    "pron": "...",
+    "note": null,
+    "section": "Taxi"
+   },
+   {
+    "en": "Do you have any rooms available?",
+    "t": "Έχετε δωμάτια διαθέσιμα?",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "How much is a room for one person/two people?",
+    "t": "Πόσο έχει το μονόκλινο/δίκλινο;",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Does the room come with...",
+    "t": "Στο δωμάτιο συμπεριλαμβάνεται και...",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bedsheets?",
+    "t": "...σεντόνια;",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a bathroom?",
+    "t": "...ένα μπάνιο;",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a telephone?",
+    "t": "...τηλέφωνο;",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...a TV?",
+    "t": "...τηλεόραση;",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "May I see the room first?",
+    "t": "Μπορώ να δω πρώτα το δωμάτιο;",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have anything quieter?",
+    "t": "Έχετε κάτι ποιο ήσυχο;",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...bigger?",
+    "t": "...μεγαλύτερο;",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cleaner?",
+    "t": "...καθαρότερο;",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...cheaper?",
+    "t": "...φθηνότερο;",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "Εντάξει, θα το πάρω.",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I will stay for _____ night(s).",
+    "t": "Θα μείνω για _____ νύχτα(ες).",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Can you suggest another hotel?",
+    "t": "Μπορείτε να μου συστήσετε ένα άλλο ξενοδοχείο;",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you have a safe?",
+    "t": "Έχετε χρηματοκιβώτιο;",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "...lockers?",
+    "t": "...θυρίδες;",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Is breakfast/supper included?",
+    "t": "Συμπεριλαμβάνεται πρωινό/γεύμα;",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "What time is breakfast/supper?",
+    "t": "Τι ώρα ειναι το πρωινό/γεύμα;",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Please clean my room.",
+    "t": "Παρακαλώ καθαρίστε το δωμάτιό μου.",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "I want to check out.",
+    "t": "Θέλω να φύγω.",
+    "pron": "...",
+    "note": null,
+    "section": "Lodging"
+   },
+   {
+    "en": "Do you accept American/Australian/Canadian dollars?",
+    "t": "Δέχεσθε αμερικανικά/αυστραλιανά/καναδικά δολάρια;",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept British pounds?",
+    "t": "Δέχεσθε βρατανικές λίρες;",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Do you accept credit cards?",
+    "t": "Δέχεσθε πιστωτικές κάρτες;",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change money for me?",
+    "t": "Μπορείτε να μου χαλάσετε/αλλάξετε χρήματα;",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get money changed?",
+    "t": "Πού μπορώ να χαλάσω/αλλάξω χρήματα;",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Can you change a traveler's check for me?",
+    "t": "Μπορείτε να μου χαλάσετε μια ταξιδιωτική επιταγή;",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where can I get a traveler's check changed?",
+    "t": "Πού μπορώ να χαλάσω μια ταξιδιωτική επιταγή;",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "What is the exchange rate?",
+    "t": "Ποια είναι η τιμή συναλλάγματος;",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "Where is an automatic teller machine (ATM)?",
+    "t": "Πού υπάρχει μια Αυτόματη Ταμειακή Μηχανή (ATM);",
+    "pron": "...",
+    "note": null,
+    "section": "Money"
+   },
+   {
+    "en": "A table for one person/two people, please.",
+    "t": "Ένα τραπέζι για ένα άτομο/δύο άτομα, παρακαλώ.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look at the menu, please?",
+    "t": "Μπορώ να έχω έναν κατάλογο, παρακαλώ;",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can I look in the kitchen?",
+    "t": "Μπορώ να επισκεφθώ την κουζίνα;",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a house specialty?",
+    "t": "Yπάρχει καμιά σπιτική σπεσιαλιτέ;",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Is there a local specialty?",
+    "t": "Υπάρχει καμιά τοπική σπεσιαλιτέ;",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I'm a vegetarian.",
+    "t": "Είμαι χορτοφάγος.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I don't eat pork.",
+    "t": "Δεν τρώω χοιρινό.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I only eat kosher food.",
+    "t": "Ακολουθώ εβραϊκή διατροφή.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Can you make it \"lite\", please?",
+    "t": "Μπορείτε να το μαγειρέψετε ελαφρά, παρακαλώ;",
+    "pron": "...",
+    "note": "less oil/butter/lard",
+    "section": "Eating"
+   },
+   {
+    "en": "fixed-price meal",
+    "t": "γεύμα συγκεκριμένης τιμής (not used as an expression)",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "à la carte",
+    "t": "à la carte",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "breakfast",
+    "t": "πρωινό",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "lunch",
+    "t": "μεσημεριανό",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": "απογευματινό (?) (not used as an expression)",
+    "pron": "...",
+    "note": "meal",
+    "section": "Eating"
+   },
+   {
+    "en": "supper",
+    "t": "βραδυνό",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want _____.",
+    "t": "Θέλω _____.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "I want a dish containing _____.",
+    "t": "Θέλω ένα πιάτο που να περιέχει _____.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "chicken",
+    "t": "κοτόπουλο",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beef",
+    "t": "βοδινό",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "fish",
+    "t": "ψάρι",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "ham",
+    "t": "ζαμπόν",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "sausage",
+    "t": "λουκάνικο",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "cheese",
+    "t": "τυρι",
+    "pron": "tee-REE",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "eggs",
+    "t": "αυγά",
+    "pron": "ahv-GHAH",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salad",
+    "t": "σαλατα",
+    "pron": "sah-LAH-tah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) vegetables",
+    "t": "(φρέσκα) λαχανικά lah-ha-ni-KA",
+    "pron": "FREH-ska",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(fresh) fruit",
+    "t": "(fresh) fruit",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "bread",
+    "t": "αρτος, ψωμι",
+    "pron": "AHR-toss / psoh-MEE",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "toast",
+    "t": "φρυγανιά",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "noodles",
+    "t": "φιδές",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "rice",
+    "t": "ρύζι",
+    "pron": "oh-REE-zah",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beans",
+    "t": "φασόλια",
+    "pron": "fah-SOH-lia",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a glass of _____?",
+    "t": "Μπορώ να έχω ένα ποτήρι _____;",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a cup of _____?",
+    "t": "Μπορώ να έχω ένα φλυτζάνι _____;",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have a bottle of _____?",
+    "t": "Μπορώ να έχω ένα μπουκάλι _____;",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "coffee",
+    "t": "καφές",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "tea",
+    "t": "τσάι",
+    "pron": "...",
+    "note": "drink",
+    "section": "Eating"
+   },
+   {
+    "en": "juice",
+    "t": "χυμός",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "(bubbly) water",
+    "t": "ανθρακούχο νερό",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "water",
+    "t": "νερο",
+    "pron": "neh-ROH",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "beer",
+    "t": "μπύρα",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "red/white wine",
+    "t": "κόκκινο/λευκό κρασί",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "May I have some _____?",
+    "t": "Μπορώ να έχω λίγο _____;",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "salt",
+    "t": "αλάτι",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "black pepper",
+    "t": "μαύρο πιπέρι",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "butter",
+    "t": "βουτυρο",
+    "pron": "VOO-tee-roh",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Excuse me, waiter?",
+    "t": "Συγνώμη, σερβιτόρε;",
+    "pron": "...",
+    "note": "getting attention of server",
+    "section": "Eating"
+   },
+   {
+    "en": "I'm finished.",
+    "t": "Τελείωσα.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "It was delicious.",
+    "t": "Ήταν εξαιρετικό.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Please clear the plates.",
+    "t": "Παρακαλώ αδειάστε τα πιάτα.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "The check, please.",
+    "t": "Το λογαριασμό, παρακαλώ.",
+    "pron": "...",
+    "note": null,
+    "section": "Eating"
+   },
+   {
+    "en": "Do you serve alcohol?",
+    "t": "Σερβίρετε οινοπνευματώδη;",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Is there table service?",
+    "t": "Υπάρχουν σερβιτόροι;",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A beer/two beers, please.",
+    "t": "Μία μπύρα/δύο μπύρες, παρακαλώ.",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A glass of red/white wine, please.",
+    "t": "Ένα ποτήρι κόκκινο/λευκό κρασί, παρακαλώ.",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A pint, please.",
+    "t": "Pint does not exist in Greece",
+    "pron": null,
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "A bottle, please.",
+    "t": "Ένα μπουκάλι, παρακαλώ.",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "_____ (hard liquor) and _____ (mixer), please.",
+    "t": "_____ and _____, please.",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "whiskey",
+    "t": "ουίσκι",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "vodka",
+    "t": "βότκα",
+    "pron": "v-O-tka",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "rum",
+    "t": "ρούμι",
+    "pron": "ro-E-mi",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "water",
+    "t": "νερό",
+    "pron": "neh-rO",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "club soda",
+    "t": "σόδα",
+    "pron": "sO-da",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "tonic water",
+    "t": "tonic water",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "orange juice",
+    "t": "χυμός πορτοκάλι",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Coke",
+    "t": "Κόκα Κόλα",
+    "pron": "kOka kOla",
+    "note": "soda",
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have any bar snacks?",
+    "t": "Έχετε bar snacks;",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "One more, please.",
+    "t": "Ένα ακόμα, παρακαλώ.",
+    "pron": "e-na akOma, para-ka-lO",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Another round, please.",
+    "t": "Μια από τα ίδια, παρακαλώ.",
+    "pron": "...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "When is closing time?",
+    "t": "Πότε κλείνετε;",
+    "pron": "pO-te ...",
+    "note": null,
+    "section": "Bars"
+   },
+   {
+    "en": "Do you have this in my size?",
+    "t": "To έχετε αυτό στο δικό μου νούμερο;",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "How much is this?",
+    "t": "Πόσο κάνει αυτό?",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "That's too expensive.",
+    "t": "Αυτό είναι πολύ ακριβό.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Would you take _____?",
+    "t": "Δέχεστε _____;",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "expensive",
+    "t": "ακριβός/ή/ό (depending on gender)",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "cheap",
+    "t": "φθηνός/ή/ό",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I can't afford it.",
+    "t": "Είναι υπερβολικά ακριβό για εμένα.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I don't want it.",
+    "t": "Δεν το θέλω.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "You're cheating me.",
+    "t": "Με εξαπατάτε.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I'm not interested.",
+    "t": "Δεν ενδιαφέρομαι. (..)",
+    "pron": null,
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "OK, I'll take it.",
+    "t": "Καλώς, θα το πάρω.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Can I have a bag?",
+    "t": "Μπορώ να έχω μία τσάντα;",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Do you ship (overseas)?",
+    "t": "Κάνετε αποστολές (στο εξωτερικό);",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "I need...",
+    "t": "Χρειάζομαι...",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...toothpaste.",
+    "t": "...οδοντόκρεμα.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a toothbrush.",
+    "t": "...οδοντόβουρτσα.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...tampons.",
+    "t": "...σερβιέτες.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...soap.",
+    "t": "...σαπούνι.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...shampoo.",
+    "t": "...σαμπουάν.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...pain reliever.",
+    "t": "...παυσίπονο.",
+    "pron": "...",
+    "note": "e.g., aspirin or ibuprofen",
+    "section": "Shopping"
+   },
+   {
+    "en": "...cold medicine.",
+    "t": "...φάρμακο για κρύωμα.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...stomach medicine.",
+    "t": "...φάρμακο για το στομάχι.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a razor.",
+    "t": "... ξυραφάκι.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an umbrella.",
+    "t": "...ομπρέλα.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...sunblock lotion.",
+    "t": "...αντιηλιακό.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a postcard.",
+    "t": "...καρτ-ποστάλ.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...postage stamps.",
+    "t": "...γραμματόσημα.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...batteries.",
+    "t": "...μπαταρίες.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...writing paper.",
+    "t": "...χαρτί.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...a pen.",
+    "t": "...ένα στυλό.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language books.",
+    "t": "...Αγγλόφωνα βιβλία.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...English-language magazines.",
+    "t": "...Αγγλόφωνα περιοδικά.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-language newspaper.",
+    "t": "...αγγλόφωνη εφημερίδα.",
+    "pron": "...",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "...an English-Greek dictionary.",
+    "t": "...ελληνικο-αγγλικο λεξικο.",
+    "pron": "eh-lee-nee-KOH ang-glee-KOH LEX-ee-koh",
+    "note": null,
+    "section": "Shopping"
+   },
+   {
+    "en": "Ι want to rent a car.",
+    "t": "Θέλω να ενοικιάσω ένα αυτοκίνητο.",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "Can I get insurance?",
+    "t": "Μπορώ να έχω ασφάλεια?",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "stop",
+    "t": "stop",
+    "pron": "...",
+    "note": "on a street sign",
+    "section": "Driving"
+   },
+   {
+    "en": "one way",
+    "t": "μονόδρομος",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "yield",
+    "t": "παραχώρηση προτεραιότητος",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "no parking",
+    "t": "Απαγορεύεται η στάθμευση",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "speed limit",
+    "t": "όριο ταχύτητας",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "gas (petrol) station",
+    "t": "πρατήριο βενζίνης",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "petrol",
+    "t": "βενζίνη",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "diesel",
+    "t": "diesel",
+    "pron": "...",
+    "note": null,
+    "section": "Driving"
+   },
+   {
+    "en": "I haven't done anything wrong.",
+    "t": "Δεν έκανα τίποτα επιλήψιμο.",
+    "pron": "...",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "It was a misunderstanding.",
+    "t": "Ήταν μια παρεξήγηση.",
+    "pron": "...",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Where are you taking me?",
+    "t": "Που με πηγαίνετε?",
+    "pron": "...",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Am I under arrest?",
+    "t": "Συνελήφθην?",
+    "pron": "...",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I am an American/Australian/British/Canadian citizen.",
+    "t": "Είμαι Αμερικανός/Αυστραλός/Βρετανός/Καναδός πολίτης.",
+    "pron": "...",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to the American/Australian/British/Canadian embassy/consulate.",
+    "t": "Πρέπει να μιλήσω με τον American/Australian/British/Canadian πρέσβη/πρόξενο.",
+    "pron": "...",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "I want to talk to a lawyer.",
+    "t": "Θέλω να μιλήσω σε δικηγόρο.",
+    "pron": "...",
+    "note": null,
+    "section": "Authority"
+   },
+   {
+    "en": "Can I just pay a fine now?",
+    "t": "Μπορώ απλά να πληρώσω ένα πρόστιμο?",
+    "pron": "...",
+    "note": null,
+    "section": "Authority"
+   }
+  ]
+ },
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}

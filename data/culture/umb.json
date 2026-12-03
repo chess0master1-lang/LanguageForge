@@ -1,0 +1,34 @@
+{
+ "id": "umb",
+ "name": "Umbundu",
+ "license": "CC BY-SA 4.0 (Wikivoyage contributors)",
+ "cldrLanguage": "umb",
+ "countries": [
+  {
+   "name": "Angola",
+   "iso2": "AO",
+   "share": 29,
+   "cldrStatus": null,
+   "url": "https://en.wikivoyage.org/wiki/Angola",
+   "rev": 5393510,
+   "respect": [
+    "Since Angola is rarely visited by tourists, you may attract unwanted attention from the locals. This indicates curiosity rather than hostility.",
+    "As is the case throughout Africa, it is obligatory to show respect for elders (including authority figures) as they're generally viewed as wiser and more experienced. When visiting an Angolan home, it is customary to greet the oldest person first. If you're waiting to enter a building, allow someone older to go in first. If you're on public transportation, give up your seat for someone older than you.",
+    "Angolans are extremely hospitable and they consider it impolite to not give someone a good welcome. Therefore, you can expect to be treated with immense respect as a visitor. If you've been invited for a meal at an Angolan person's home, bear in mind that the oldest person in the house starts eating first.",
+    "Angolans are attentive listeners. They consider it extremely rude to interrupt someone's conversation.",
+    "If travelling to rural areas, take some time to greet the local soba (chief with government-backed authority). Words of kindness will allow you to enjoy your journey in peace.",
+    "Angolans are generally amiable, and it is important to greet everyone respectfully and immediately upon seeing them. A simple hello (\"Bom dia\") will do."
+   ],
+   "talk": [
+    "Portuguese is the official language of Angola, the second-largest Portuguese-speaking country in the world, and is understood by virtually everyone. For clarity, Angolans speak standard Portuguese (European Portuguese).",
+    "Other commonly spoken languages include Umbundu, Kikongo, and Kimbundu. This said, those languages have been largely supplanted by the growth of Portuguese among Angolan youth.",
+    "English is not widely spoken in Angola, even though it is the most commonly studied foreign language in the country. A solid knowledge of Portuguese is essential if you wish to travel outside of Luanda or travel to Angola independently."
+   ]
+  }
+ ],
+ "phrasebook": null,
+ "sources": {
+  "wikivoyage": "https://en.wikivoyage.org — text CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); see each url/rev for page history and authors.",
+  "cldr": "Unicode CLDR territoryInfo (cldr-json 49.0.0), Unicode License v3; data/culture/_src/LICENSE.txt"
+ }
+}
