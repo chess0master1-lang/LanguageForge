@@ -1,41 +1,60 @@
 {
- "tpi": "Corpus is news prose: no attested polite/plain or address contrast (agent check, 3 Dec 2026).",
- "fy": "jo vs dyn/do attested but nothing in the corpus marks politeness; jo is also plural (3 Dec 2026).",
- "yue": "One polite request pair, no plain counterpart or address contrast (3 Dec 2026).",
- "ckb": "تۆ and ئێوە both glossed as plain \"you\": no evidence of polite address (3 Dec 2026).",
- "sn": "No politeness or address-form sentences in the corpus (3 Dec 2026).",
- "km": "No register labels or paired forms; one lexical pair (ញ៉ាំ/បរិភោគ) in unrelated sentences, no pronoun pairs (agent check, 3 Dec 2026).",
- "mg": {
-  "levels": [
-   "B1",
-   "B2"
-  ],
-  "reason": "Only ianao/ry forms, one tompoko and one Azafady: one contrast at most (3 Dec 2026)."
- },
- "si": {
-  "levels": [
-   "B2"
-  ],
-  "reason": "Many ඔබ sentences but two each with ඔයා/ඔයාට: one contrast only (3 Dec 2026)."
- },
- "tt": {
-  "levels": [
-   "B1",
-   "B2"
-  ],
-  "reason": "One син/сез contrast in the corpus, not three distinct ones (3 Dec 2026)."
- },
- "kmr": {
-  "levels": [
-   "B2"
-  ],
-  "reason": "tu/hûn mark number, not politeness (WALS: no politeness distinction); one contrast only: plain imperative vs ji kerema xwe/biborin (3 Dec 2026)."
- },
- "ga": {
-  "levels": [
-   "B1",
-   "B2"
-  ],
-  "reason": "tú/sibh mark number (Irish has no formal you); one contrast only: bare imperative vs le do thoil / an bhféadfainn (3 Dec 2026)."
- }
+  "tpi": "Corpus is news prose: no attested polite/plain or address contrast (agent check, 3 Dec 2026).",
+  "fy": "jo vs dyn/do attested but nothing in the corpus marks politeness; jo is also plural (3 Dec 2026).",
+  "yue": "One polite request pair, no plain counterpart or address contrast (3 Dec 2026).",
+  "ckb": "تۆ and ئێوە both glossed as plain \"you\": no evidence of polite address (3 Dec 2026).",
+  "sn": "No politeness or address-form sentences in the corpus (3 Dec 2026).",
+  "km": "No register labels or paired forms; one lexical pair (ញ៉ាំ/បរិភោគ) in unrelated sentences, no pronoun pairs (agent check, 3 Dec 2026).",
+  "mg": {
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "reason": "Only ianao/ry forms, one tompoko and one Azafady: one contrast at most (3 Dec 2026)."
+  },
+  "si": {
+    "levels": [
+      "B2"
+    ],
+    "reason": "Many ඔබ sentences but two each with ඔයා/ඔයාට: one contrast only (3 Dec 2026)."
+  },
+  "tt": {
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "reason": "One син/сез contrast in the corpus, not three distinct ones (3 Dec 2026)."
+  },
+  "kmr": {
+    "levels": [
+      "B2"
+    ],
+    "reason": "tu/hûn mark number, not politeness (WALS: no politeness distinction); one contrast only: plain imperative vs ji kerema xwe/biborin (3 Dec 2026)."
+  },
+  "ga": {
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "reason": "tú/sibh mark number (Irish has no formal you); one contrast only: bare imperative vs le do thoil / an bhféadfainn (3 Dec 2026)."
+  },
+  "xh": {
+    "levels": [
+      "B2"
+    ],
+    "reason": "Attested sentences show no explicit formal/informal or politeness contrast at B2; the only candidate (obligation verbs in advice texts versus everyday speech) rests on where sentences occur, not on a marked contrast."
+  },
+  "zu": {
+    "levels": [
+      "B2"
+    ],
+    "reason": "Attested sentences show no explicit formal/informal or politeness contrast at B2; the only candidate (obligation verbs in advice texts versus everyday speech) rests on where sentences occur, not on a marked contrast."
+  },
+  "ps": {
+    "levels": [
+      "B1",
+      "B2"
+    ],
+    "reason": "At B1-B2 the corpus offers only personal versus impersonal (passive) phrasing, not an attested address or politeness contrast; plural تاسو as polite address is not shown."
+  }
 }
