@@ -70,6 +70,20 @@ export function attestString(s, corpus) {
   return { share: 1 - unknown.length / units.length, unknown: [...new Set(unknown)] };
 }
 
+// Word transliterations (w[3]) are replaced by the Wiktionary transliteration of the same word when data/dict/<id>.json
+// records one (dict.en: english → [[target, pos, note, translit], …]); the rest stay author-written and are counted.
+export function dictTranslit(sections, dict) {
+  const tr = new Map();
+  for (const rows of Object.values(dict?.en || {})) for (const r of rows) if (r[0] && r[3] && !tr.has(r[0])) tr.set(r[0], r[3]);
+  let fromDict = 0, changed = 0, unverified = 0;
+  for (const s of sections) for (const w of s.words || []) {
+    if (!Array.isArray(w) || !w[3]) continue;
+    const t = tr.get(w[0]);
+    if (t) { fromDict++; if (t !== w[3]) { changed++; w[3] = t; } } else unverified++;
+  }
+  return { fromDict, changed, unverified };
+}
+
 export function validate(id, sections, course, brief) {
   const errors = [], warnings = [], dropped = [];
   const corpus = corpusTokens(id, course, brief.charTokens || course.charTokens || undefined);
@@ -248,6 +262,12 @@ if (process.argv[1] && /(^|[\\/])attest\.mjs$/.test(process.argv[1])) {
   if (!course) { console.error(`no authored course or sentence pack for ${id}`); process.exit(2); }
   let sections;
   try { sections = readJson(path); } catch (e) { console.error(`${id}: sections.json unreadable: ${e.message}`); process.exit(2); }
+  // transliterations are pronunciation guidance: where Wiktionary records one for the word, it replaces the author's
+  const dictPath = new URL(`data/dict/${id}.json`, root);
+  if (course.translit && existsSync(dictPath)) {
+    const t = dictTranslit(Array.isArray(sections) ? sections : sections.sections || [], readJson(dictPath));
+    console.log(`  transliterations: ${t.fromDict} from Wiktionary (${t.changed} corrected), ${t.unverified} author-written (awaiting native-speaker review)`);
+  }
   // A block is judged against the plan it was authored for (the brief.json beside it); gaps found later get their own
   // block. Unit numbers still come from the course as it is now, so blocks never collide.
   const savedBrief = `${dirname(path)}/brief.json`;

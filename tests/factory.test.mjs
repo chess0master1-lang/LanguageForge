@@ -92,3 +92,11 @@ test('register deferral: a course listed in data/register-deferred.json gets no 
     if (COURSES[id]) for (const g of Object.values(gapsFor(COURSES[id], id))) assert.equal(g.need.register, false, id);
   }
 });
+
+test('transliterations: a Wiktionary transliteration replaces the author-written one; unknown words are counted', async () => {
+  const { dictTranslit } = await import('../scripts/curriculum/attest.mjs');
+  const sections = [{ words: [['אײַך', 'you', 'pron', 'ayekh'], ['קלוג', 'clever', 'adj', 'klug'], ['נײַ', 'new', 'adj', 'nay']] }];
+  const r = dictTranslit(sections, { en: { you: [['אײַך', 'pron', '', 'aykh']], clever: [['קלוג', 'adj', '', 'klug']] } });
+  assert.deepEqual(r, { fromDict: 2, changed: 1, unverified: 1 });
+  assert.equal(sections[0].words[0][3], 'aykh');
+});

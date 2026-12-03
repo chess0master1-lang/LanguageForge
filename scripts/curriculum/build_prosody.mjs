@@ -159,7 +159,7 @@ for (const id of ids) {
         examples: rows.filter(test).slice(0, 6).map(ex), exceptions: rows.filter(r => !test(r)).slice(0, 8).map(ex) };
       for (const L of LEVELS) {
         const at = rows.filter(r => r.level === L);
-        if (at.length < MIN_LEVEL_WORDS) { (skipped.levels ||= {})[L] = `${at.length} analysable stressed words in the ${L} frequency band (IPA was extracted for the 3,000 most frequent words)`; continue; }
+        if (at.length < MIN_LEVEL_WORDS) { (skipped.levels ||= {})[L] = `${at.length} analysable stressed words in the ${L} frequency band (IPA was extracted for the 8,000 most frequent words and the taught words)`; continue; }
         // every fourth word is reserved for assessment (never shown in a lesson); the rest are practice
         const reserved = at.filter((_, i) => i % 4 === 3).slice(0, MAX_RESERVED), practice = at.filter((_, i) => i % 4 !== 3).slice(0, MAX_PRACTICE);
         const row = r => [r.w, r.shown, r.n, r.stress, r.full, r.g];
