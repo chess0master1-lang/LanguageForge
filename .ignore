@@ -1,0 +1,20 @@
+# Search exclusions (token efficiency, CLAUDE.md). ripgrep, and so the Grep and Glob tools, skip these generated
+# datasets and binaries in routine searches; pass the directory explicitly (or use `git grep`) when a task needs it.
+data/packs/
+data/vocab/
+data/dict/
+data/belebele/
+data/audio/
+data/texts/
+data/patterns/
+data/paradigms/
+data/topics/
+data/everyday/
+data/profile/
+data/pronunciation/
+data/registry.json
+js/data/pack-index.js
+scratch/
+node_modules/
+**/__pycache__/
+*.pyc

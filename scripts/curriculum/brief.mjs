@@ -44,7 +44,7 @@ const MENU_FOUNDATION = {
 /** A pack-only catalogue language gets a foundation brief: A1 ×6 and A2 ×6 units built from its attested material. */
 export const isFoundation = id => !COURSES[id] && !!CATALOG.find(x => x.id === id && x.pack);
 
-export function buildBrief(id) {
+export function buildBrief(id, opts = {}) {
   const l = CATALOG.find(x => x.id === id);
   const foundation = isFoundation(id);
   const course = COURSES[id] || (foundation ? { name: l.name, script: l.script, translit: l.script !== 'latin', units: [], vocab: [], grammar: [], dialogues: [], texts: [], scenarios: [] } : null);
@@ -59,7 +59,9 @@ export function buildBrief(id) {
   const profile = existsSync(new URL(`data/profile/${id}.json`, root)) ? JSON.parse(readFileSync(new URL(`data/profile/${id}.json`, root), 'utf8')).facts.filter(f => f.src === 'WALS').map(f => `${f.feature}: ${f.value}`) : [];
   // attested sentences by band from the course's packs (foundation: beginner bands, plus everyday utterances and topic examples)
   const lowGap = !foundation && sections.some(x => x.level === 'A1' || x.level === 'A2');
-  const bands = foundation ? ['A1', 'A2', 'B1'] : lowGap ? ['A1', 'A2', 'B1', 'B2', 'C1'] : ['B1', 'B2', 'C1'];
+  // only the bands the plan writes for (C2 draws on C1 material): unplanned bands add prompt tokens, never gate passes
+  const planned = new Set(sections.map(x => x.level === 'C2' ? 'C1' : x.level));
+  const bands = opts.bands || (foundation ? ['A1', 'A2', 'B1'] : (lowGap ? ['A1', 'A2', 'B1', 'B2', 'C1'] : ['B1', 'B2', 'C1']).filter(x => planned.has(x)));
   const codes = [...new Set([l.pack, ...(EXTRA_PACKS[id] || [])].filter(Boolean))];
   const byBand = Object.fromEntries(bands.map(b => [b, []]));
   let charTokens = false, dir = course.dir, bcp47 = null;
@@ -84,7 +86,7 @@ export function buildBrief(id) {
   const patterns = {};
   if (existsSync(new URL(`data/patterns/${id}.json`, root))) for (const p of JSON.parse(readFileSync(new URL(`data/patterns/${id}.json`, root), 'utf8')).patterns) if (bands.includes(p.level) || (foundation && p.level === 'A1')) patterns[`${p.name} (${p.level})`] = p.rows.slice(0, 8).map(r => [r[1], r[2][0]]);
   // core words at the brief's levels
-  const wordBands = foundation ? ['A1', 'A2'] : lowGap ? ['A1', 'A2', 'B1', 'B2', 'C1'] : ['B1', 'B2', 'C1'];
+  const wordBands = foundation ? ['A1', 'A2'] : bands;
   const words = existsSync(new URL(`data/vocab/${id}.json`, root)) ? JSON.parse(readFileSync(new URL(`data/vocab/${id}.json`, root), 'utf8')).words.filter(w => wordBands.includes(w[3])).slice(0, foundation ? 220 : 160).map(w => [w[0], String(w[1]).split(' — ')[0].slice(0, 60), w[2], w[3]]) : [];
   const sample = course.dialogues.find(d => d.level === 'B1' || d.level === 'A2') || course.dialogues[0];
   return { id, name: course.name, script: course.script, dir: dir || 'ltr', bcp47: bcp47 || l.iso, translit: !!course.translit, charTokens: charTokens || !!course.charTokens, major: MAJOR.has(id), foundation, first, gaps, sections, existing, profile, sentences, patterns, words, sample: sample ? { title: sample.title, lines: sample.lines.slice(0, 4) } : null, corpusSize: Object.values(byBand).reduce((s, a) => s + a.length, 0) };

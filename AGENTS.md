@@ -4,7 +4,7 @@ Every agent working in this repository (Claude Code, Codex, subagents) follows t
 
 ## Mission first
 
-Read `docs/MISSION.md` before doing anything. Its **Ultimate mission directive** (2 December 2026) is the standing
+Read `docs/MISSION.md` (its directive sections; see Token efficiency) before doing anything. Its **Ultimate mission directive** (2 December 2026) is the standing
 order: a free platform through which a learner can go from zero toward near-native mastery in as many languages as
 reliable resources allow (target 1,000+), substantially better than Duolingo and Rosetta Stone. Start every session by
 reading `docs/CHECKPOINT.md` and identifying the most significant unresolved deficiency; do not ask the owner which task
@@ -34,3 +34,30 @@ to do next.
 - UI files (`js/ui`, `js/views`, `js/app.js`, `js/main.js`) change only with a hand-over note in
   `docs/COLLABORATION.md`.
 - Keep `docs/BACKLOG.md`, `docs/BLOCKERS.md`, `docs/PROGRESS.md` and `docs/CHECKPOINT.md` current.
+
+## Token efficiency (owner, 2 December 2026)
+
+Maximum completed work per token, never at the cost of testing, security, accuracy, functionality or the mission.
+
+- **Start lean:** read `docs/CHECKPOINT.md` in full; read `docs/MISSION.md` only through the end of its first two
+  directive sections (stop at "## Directive of 1 December 2026") unless a task needs more. Do not reread unchanged files.
+- **Read narrowly:** open only files and line ranges the task needs; prefer targeted Grep/Glob over scanning. Generated
+  datasets (`data/packs`, `data/vocab`, `data/dict`, `data/belebele`, `data/audio`, `data/texts` and the others in
+  `.ignore`), `js/data/pack-index.js`, binaries and `node_modules` are excluded from routine search; name the path
+  explicitly only when the task is about that data. Installed course files (`js/data/courses/*.js`) are large: grep them,
+  do not read them whole.
+- **Scripts, not reasoning:** repetitive or mechanical work goes through deterministic scripts (factory, attest,
+  install_pending, registry, simulate, `scripts/dev/*`); write a new script rather than repeating a manual procedure.
+- **Quiet output:** `node scripts/dev/check.mjs [files]` prints only failures and the summary; filter other command
+  output to errors, counts and the last lines (`| tail`, `| grep`). Long jobs run detached and are read once at the end.
+- **Tests:** targeted test files while implementing; the full suite (`node scripts/dev/check.mjs`) at milestones and
+  before every commit. Commit with `node scripts/dev/ship.mjs "<message>" <paths...>` (full suite, own paths only).
+- **Agents:** one authoring agent per course, given its PROMPT.md and nothing redundant; no duplicate investigations, no
+  subagent for what a few tool calls settle; resume an interrupted agent rather than starting a new one.
+- **Reuse and restraint:** extend existing modules and infrastructure; do not rewrite working code without a measured
+  defect; lowest reasoning effort that does the job.
+- **Communicate briefly:** act instead of narrating; no restated plans, recaps of unchanged state or repeated reasoning.
+- **Finish lines:** every task states a measurable done-criterion (gate PASS, test count, registry figure) and stops when
+  it is met; no open-ended polishing loops.
+- **Resumable state:** after each batch, update `docs/CHECKPOINT.md` (state, in flight, next actions) concisely; record
+  durable facts in `docs/PROGRESS.md` as short dated entries, not narratives.

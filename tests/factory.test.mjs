@@ -22,16 +22,21 @@ test('brief: measured gaps, attested material and a prompt that forbids inventio
     const b = buildBrief(id);
     assert.ok(b.first > 10 && b.first < 100, `${id}: first unit ${b.first}`);
     assert.ok(b.sections.every(s => ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'].includes(s.level) && s.units > 0));
-    assert.ok(b.sentences.B1.length >= 20 && b.sentences.B2.length >= 20, `${id}: attested sentences`);
+    // every planned level gets its own attested material, and only planned levels are listed (prompt tokens)
+    const planned = [...new Set(b.sections.map(x => x.level === 'C2' ? 'C1' : x.level))];
+    assert.deepEqual(Object.keys(b.sentences).sort(), [...planned].sort(), `${id}: sentence bands follow the plan`);
+    for (const L of planned) assert.ok(b.sentences[L].length >= 20, `${id}: attested sentences at ${L}`);
     const p = promptFor(b);
-    assert.ok(/No invented language/.test(p) && /sections\.json/.test(p) && p.includes(b.sentences.B1[0][0]));
+    assert.ok(/No invented language/.test(p) && /sections\.json/.test(p) && (!planned.length || p.includes(b.sentences[planned[0]][0][0])));
+    const full = buildBrief(id, { bands: ['B1', 'B2', 'C1'] });
+    assert.ok(full.sentences.B1.length >= 20 && full.sentences.B2.length >= 20, `${id}: attested sentences on request`);
     const g = gapsFor(COURSES[id], id);
     assert.ok(g.B1 && g.B2 && g.C1);
   }
 });
 
 test('gate: attested sections pass, fabricated words and unplanned levels fail, taught words are dropped', () => {
-  const id = 'sw', c = COURSES[id], b = buildBrief(id);
+  const id = 'sw', c = COURSES[id], b = buildBrief(id, { bands: ['A1', 'A2', 'B1', 'B2', 'C1'] });
   if (!b.sections.length) b.sections = [{ level: 'B2', units: 1, rolePlay: false, text: true }, { level: 'C1', units: 1, rolePlay: false, text: false }];   // the course may already be deep enough; the gate still needs a plan
   const secs = b.sections.flatMap(s => Array.from({ length: s.units }, (_, i) => section(s.level, b, i)));
   for (const p of b.sections) { const first = secs.find(s => s.level === p.level); if (p.text) first.text = { title: 'T', paras: b.sentences[p.level].slice(20, 23).map(([t, e]) => [t, e]), qs: [{ q: 'q', a: ['a'] }] }; }
@@ -59,7 +64,7 @@ test('gate: corpus tokens cover the course’s own sentences; unspaced scripts u
 });
 
 test('builder: a depth block yields units, words, grammar with drills, dialogues, texts and writing tied to units', () => {
-  const b = buildBrief('sw');
+  const b = buildBrief('sw', { bands: ['B2', 'C1'] });
   const secs = [section('B2', b, 0), section('C1', b, 1)];
   secs[0].text = { title: 'T', paras: b.sentences.B2.slice(10, 13).map(([t, e]) => [t, e]), qs: [{ q: 'q', a: ['a'] }] };
   secs[1].writing = { prompt: 'Write about something you did last year and what you learned.', sub: 'Past tense and reasons', use: [secs[1].words[0][0]], model: [`${secs[1].words[0][0]} ${b.sentences.C1.slice(0, 4).map(x => x[0]).join(' ')}`, 'note'] };

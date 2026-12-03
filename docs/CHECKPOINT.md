@@ -9,7 +9,7 @@ Update it whenever a batch finishes or a session may end.
   108 partially functional, 10 curriculum under development (new foundation courses: lfn ber shi zgh gos sat and others),
   170 resources acquired; 840 model-assisted units in 115 courses; 0 human-validated.
 - Gate (attest.mjs) now also requires 60% of grammar examples and 30% of all strings to be verbatim corpus sentences.
-  Commit only through a run with "fail 0" (scratch helper ship.sh does this).
+  Commit only through `node scripts/dev/ship.mjs "<msg>" <paths>` (full suite, quiet, own paths only).
 - Codex: usage limit reached repeatedly (about 6 to 10 courses per window); batch E (46 courses, factory/batchE-codex.txt)
   waits for the limit and skips courses that already have a passing block.
 
@@ -38,6 +38,9 @@ Update it whenever a batch finishes or a session may end.
    scoring (free, no API key), Native-like Mastery pathway, certification preparation, competitive benchmark refresh.
 
 ## Gotchas
+
+- Token efficiency rules: CLAUDE.md. Quiet tests: `node scripts/dev/check.mjs [files]`. Generated datasets are
+  excluded from search by `.ignore`. Briefs list attested sentences only for the plan's levels.
 
 - `js/data/courses/index.js` uses CRLF line endings; the installer handles it.
 - Tool calls time out at 10 minutes: run long batches detached (PowerShell `Start-Process`), never in a foreground call.
