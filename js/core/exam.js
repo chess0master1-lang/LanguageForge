@@ -94,7 +94,7 @@ export function buildExam(course, state, level, { attempt = 1, tts = false } = {
     const sits = heldBackSituations(course, level).filter(w => w.culture === kind);
     if (sits.length) sections.push({ skill: kind, selfScored: true, items: sits.map(w => ({ courseId: course.id, type: 'freewrite', skill: kind, level: ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'].indexOf(level) + 1, input: 'long',
       prompt: w.prompt, sub: 'Answer as you would in the situation (in the language), then explain your choice in a sentence.', instruction: `Write in ${course.name}`, targets: [], mode: 'open', answer: [],
-      rubric: w.criteria, rubricLabel: `${level} situation checklist`, model: w.model || null, explain: `Source: “${w.quote}”`, situation: w.id })) });
+      rubric: w.criteria, rubricLabel: `${level} situation checklist`, model: w.model || null, explain: w.quote ? `Source: “${w.quote}”` : w.explain, situation: w.id })) });
   }
   for (const s of sections) s.items = s.items.filter(Boolean).map(e => ({ ...e, exam: level, cardId: null }));   // exam answers never feed the review scheduler
   const reserved = pool.filter(v => v.reserved).length;

@@ -11,7 +11,10 @@ import { V } from './_make.js';
 //            dialogue?: { title, lines: [[speaker, t, gloss]], qs: [{ q, a: [..] }] },
 //            text?: { title, kind?, paras: [[t, gloss]], qs: [{ q, a }] },
 //            writing?: { prompt, sub, use: [..], model: [t, note] },
-//            scenario?: { title, setting, turns: [{ bot: [t, g], kw: [[..]], model: [t, g] }] } }
+//            scenario?: { title, setting, turns: [{ bot: [t, g], kw: [[..]], model: [t, g] }] },
+//            situations?: [{ prompt, criteria: [..], model: [t, gloss], evidence: [t, gloss] }] }
+// A register unit's situations become register situation tasks (js/data/culture.js): the last is held back for the level
+// examination (`reserved`, never shown in a lesson), the others are practised in the Writing lesson.
 export function advBlock(lang, first, sections, { cat = 'academic' } = {}) {
   const units = [], vocab = [], grammar = [], dialogues = [], texts = [], writing = [], scenarios = [];
   sections.forEach((s, i) => {
@@ -27,6 +30,12 @@ export function advBlock(lang, first, sections, { cat = 'academic' } = {}) {
     if (s.dialogue) dialogues.push({ level: s.level, u: n, title: s.dialogue.title, lines: s.dialogue.lines, qs: s.dialogue.qs || [] });
     if (s.text) texts.push({ title: s.text.title, level: s.level, u: n, kind: s.text.kind || 'Article', source: 'Original (LanguageForge, model-assisted, corpus-attested)', license: 'Original work', paras: s.text.paras, qs: s.text.qs || [] });
     if (s.writing) writing.push({ id: `${lang}-adv-${n}-w`, level: s.level, u: n, ...s.writing });
+    (s.situations || []).forEach((t, k, all) => {
+      const held = k === all.length - 1;
+      writing.push({ id: `${lang}-adv-${n}-s${k + 1}`, level: s.level, u: held ? -1 : n, reserved: held || undefined, culture: 'register',
+        prompt: t.prompt, sub: t.criteria.join(' · '), use: [], model: t.model, criteria: t.criteria,
+        explain: `Taught in “${s.title}”: ${t.evidence[0]} (${t.evidence[1]})` });
+    });
     if (s.scenario) scenarios.push({ level: s.level, u: n, goal: s.goal, ...s.scenario });
   });
   const out = { units, vocab, grammar, dialogues, texts, sources: [{ title: `B1–C2 depth block (model-assisted, corpus-attested; ${sections.length} units)`, use: 'Authored for LanguageForge from the course’s licensed corpora; every target-language string checked against them; awaiting native-speaker review' }] };

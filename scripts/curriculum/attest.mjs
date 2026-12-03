@@ -84,6 +84,26 @@ export function dictTranslit(sections, dict) {
   return { fromDict, changed, unverified };
 }
 
+/** Register situation tasks: [{ prompt, criteria: [2–4], model: [target, gloss], evidence: [target, gloss] }]; the
+ *  model answer and the evidence sentence are attested like every other target string; the last task is held back. */
+export function checkSituations(s, at, errors, strings, chars = false) {
+  const toks = x => { const t = String(x).toLowerCase().normalize('NFC').match(/[\p{L}\p{M}'’-]+/gu) || []; return new Set(chars ? t.join('').match(/../gu) || [] : t); };
+  const sits = s.situations;
+  if (!Array.isArray(sits) || sits.length < 2) { errors.push(`${at}: situations needs ≥2 tasks (practice + held-back)`); return; }
+  sits.forEach((t, k) => {
+    const w = `${at} situation ${k + 1}`;
+    if (!t || typeof t.prompt !== 'string' || t.prompt.length <= 20) errors.push(`${w}: prompt (>20 chars) describing who is addressed and where`);
+    if (!Array.isArray(t?.criteria) || t.criteria.length < 2 || t.criteria.length > 4 || t.criteria.some(c => typeof c !== 'string' || c.length < 8)) errors.push(`${w}: 2–4 observable criteria`);
+    for (const key of ['model', 'evidence']) {
+      if (!Array.isArray(t?.[key]) || !t[key][0] || !t[key][1]) errors.push(`${w}: ${key} needs [target, gloss]`);
+      else strings.push([`${w} ${key}`, t[key][0]]);
+    }
+    if (t?.model?.[0] && t?.evidence?.[0]) { const e = toks(t.evidence[0]); if (![...toks(t.model[0])].some(x => e.has(x))) errors.push(`${w}: the evidence sentence must show the form the model answer uses (no shared word)`); }
+  });
+  const p = sits.map(t => t?.prompt);
+  if (new Set(p).size !== p.length) errors.push(`${at}: situation prompts must differ`);
+}
+
 export function validate(id, sections, course, brief) {
   const errors = [], warnings = [], dropped = [];
   const corpus = corpusTokens(id, course, brief.charTokens || course.charTokens || undefined);
@@ -142,6 +162,7 @@ export function validate(id, sections, course, brief) {
         for (const r of usedTargets(w.model[0], w.use.map(u => wordsHere.get(u)), x => normalize(x, course.script))) if (!r.used) { warnings.push(`${at}: model answer does not use “${r.v.t}”; dropped from targets`); w.use = w.use.filter(u => u !== r.v.t); }
       }
     }
+    if (s.situations !== undefined) checkSituations(s, at, errors, strings, corpus.chars);
     if (s.scenario) { const sc = s.scenario; if (!sc.title || !Array.isArray(sc.turns) || sc.turns.length < 3) errors.push(`${at}: scenario needs title and ≥3 turns`); else sc.turns.forEach(t => { if (!t.bot?.[0] || !t.model?.[0] || !Array.isArray(t.kw)) errors.push(`${at}: scenario turn needs bot, kw, model`); else { strings.push([`${at} scenario`, t.bot[0]]); strings.push([`${at} scenario`, t.model[0]]); } }); }
   });
   // per-level requirements from the plan: dialogue where the level has no role-play, text where it has none, one writing per level
@@ -152,6 +173,7 @@ export function validate(id, sections, course, brief) {
     if (p.writing && !secs.some(s => s.writing)) errors.push(`plan: ${p.level} needs a writing task with a model answer`);
     else if (!secs.some(s => s.writing)) warnings.push(`${p.level}: no writing task in the block`);
     if (p.register && !secs.some(s => REGISTER_RX.test(`${s.title} ${(s.can || []).join(' ')} ${s.grammar?.title || ''}`))) errors.push(`plan: ${p.level} needs a unit teaching register (formal/informal/professional address) named as such`);
+    else if (p.register && !secs.some(s => REGISTER_RX.test(`${s.title} ${(s.can || []).join(' ')} ${s.grammar?.title || ''}`) && (s.situations || []).length >= 2)) errors.push(`plan: ${p.level} register unit needs ≥2 situations (practice + held-back assessment)`);
   }
   // attestation
   const failing = [];

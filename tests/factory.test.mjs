@@ -41,7 +41,10 @@ test('gate: attested sections pass, fabricated words and unplanned levels fail, 
   const secs = b.sections.flatMap(s => Array.from({ length: s.units }, (_, i) => section(s.level, b, i)));
   for (const p of b.sections) { const first = secs.find(s => s.level === p.level); if (p.text) first.text = { title: 'T', paras: b.sentences[p.level].slice(20, 23).map(([t, e]) => [t, e]), qs: [{ q: 'q', a: ['a'] }] };
     if (p.writing) first.writing = { prompt: 'Write a short message about your week and your plans.', sub: 'Past and future', use: [first.words[0][0]], model: [`${first.words[0][0]} ${b.sentences[p.level].slice(30, 42).map(x => x[0]).join(' ')}`, 'note'] };
-    if (p.register) first.title = 'Formal and informal address'; }
+    if (p.register) { first.title = 'Formal and informal address';
+      const [a, z] = first.grammar.ex;
+      first.situations = [{ prompt: 'You greet an older neighbour in the morning.', criteria: ['Uses the respectful form', 'Greets first'], model: a, evidence: a },
+        { prompt: 'You thank a shop assistant you do not know.', criteria: ['Uses the polite form', 'Says thank you'], model: z, evidence: z }]; } }
   const r = validate(id, JSON.parse(JSON.stringify(secs)), c, b);
   assert.ok(r.ok, `attested block should pass: ${r.errors.join(' | ')}`);
   assert.ok(r.attested >= 0.95);
@@ -100,4 +103,26 @@ test('transliterations: a Wiktionary transliteration replaces the author-written
   const r = dictTranslit(sections, { en: { you: [['אײַך', 'pron', '', 'aykh']], clever: [['קלוג', 'adj', '', 'klug']] } });
   assert.deepEqual(r, { fromDict: 2, changed: 1, unverified: 1 });
   assert.equal(sections[0].words[0][3], 'aykh');
+});
+
+test('register situations: the gate checks them, the builder holds the last one back, the exam sets it', async () => {
+  const { checkSituations } = await import('../scripts/curriculum/attest.mjs');
+  const good = { situations: [
+    { prompt: 'You greet your teacher in the corridor before class.', criteria: ['Uses the polite form', 'Greets before asking'], model: ['Bonjour, madame.', 'Hello, madam.'], evidence: ['Bonjour, madame.', 'Hello, madam.'] },
+    { prompt: 'A stranger in the street asks you for directions.', criteria: ['Uses vous', 'Answers the question'], model: ['Vous tournez à gauche.', 'You turn left.'], evidence: ['Vous tournez ici.', 'You turn here.'] }] };
+  let errors = [], strings = [];
+  checkSituations(good, 'u', errors, strings);
+  assert.deepEqual(errors, []);
+  assert.equal(strings.length, 4, 'model and evidence are attested like every target string');
+  for (const bad of [{ situations: [good.situations[0]] }, { situations: [good.situations[0], { ...good.situations[1], criteria: ['x'] }] }, { situations: [good.situations[0], good.situations[0]] }]) {
+    errors = []; checkSituations(bad, 'u', errors, []); assert.ok(errors.length, JSON.stringify(bad).slice(0, 80));
+  }
+  const s = { level: 'B1', title: 'Formal and informal address', goal: 'g', can: ['a', 'b'], words: [], situations: good.situations };
+  const w = advBlock('xx', 40, [s]).xx.writing;
+  assert.equal(w.length, 2);
+  assert.ok(!w[0].reserved && w[0].u === 40 && w[0].culture === 'register', 'first task is practised in the unit');
+  assert.ok(w[1].reserved && w[1].u === -1 && w[1].culture === 'register' && w[1].level === 'B1', 'last task is held back');
+  assert.match(w[1].explain, /Taught in “Formal and informal address”: Vous tournez ici./);
+  const { heldBackSituations } = await import('../js/data/culture.js');
+  assert.deepEqual(heldBackSituations({ writing: w }, 'B1').map(x => x.id), ['xx-adv-40-s2']);
 });
