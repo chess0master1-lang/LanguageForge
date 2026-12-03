@@ -124,41 +124,6 @@
     ],
     "reason": "The attested sentences show who is addressed (one person or several, person, impersonal wording) but never mark a form as formal, polite or colloquial; teaching that as register would be invented. Variant spellings (ye/you, A/Ah/I) are not shown to differ in register."
   },
-  "pcm": {
-    "levels": [
-      "B1",
-      "C1"
-    ],
-    "reason": "B1-C1: only isolated titles (Sir, Doctor + name) with no plain counterpart; madam/oga/abeg already taught at A1-A2."
-  },
-  "tw": {
-    "levels": [
-      "B1",
-      "C1"
-    ],
-    "reason": "B1-C1: only Owura before names with no contrast pair; title register already taught at A2."
-  },
-  "mt": {
-    "levels": [
-      "B1",
-      "C1"
-    ],
-    "reason": "B1-C1: no further politeness contrast in the corpus beyond those taught at A1-B2."
-  },
-  "lo": {
-    "levels": [
-      "B1",
-      "C1"
-    ],
-    "reason": "B1-C1: the only contrasts (ເຈົ້າ/ທ່ານ, ບອກວ່າ/ກ່າວວ່າ) are already taught at B2 and C1-style units; nothing new is attested."
-  },
-  "tg": {
-    "levels": [
-      "B1",
-      "C1"
-    ],
-    "reason": "B1-C1: the only contrasts (намоед/кунед, мебошад/аст) are already taught at B2/C2; ака appears in no sentence."
-  },
   "ina": {
     "levels": [
       "A2",
@@ -168,8 +133,6 @@
   },
   "bos": {
     "levels": [
-      "A2",
-      "B1",
       "C1"
     ],
     "reason": "A2-C1: the only polite forms are already taught at the ti/vi unit; vi in travel advice addresses a generic reader with no ti contrast."
@@ -210,5 +173,17 @@
       "C1"
     ],
     "reason": "B1/C1: impersonal or narrative sentences only; vos fiais is plural; formal Asturian already taught."
+  },
+  "mi": {
+    "levels": [
+      "C1"
+    ],
+    "reason": "C1: academic prose; the only formal markers are connectors already taught, with no everyday counterparts."
+  },
+  "bho": {
+    "levels": [
+      "C1"
+    ],
+    "reason": "C1: no second-person address in the C1 sentences; formal connectors already taught."
   }
 }
