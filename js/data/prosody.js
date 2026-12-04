@@ -43,7 +43,7 @@ function factParagraphs(d) {
 function sentenceParagraphs(d, lv) {
   const q = lv.questions?.length || 0, s = lv.statements?.length || 0;
   if (!q && !s) return [];
-  const out = [`This unit's recordings: ${s} statement${s === 1 ? '' : 's'} and ${q} question${q === 1 ? '' : 's'} (a sentence counts as a question when it is written with a question mark and translated as one). Shadow each recording; compare how questions and statements end.`];
+  const out = [`This unit's recordings: ${s} statement${s === 1 ? '' : 's'} and ${q} question${q === 1 ? '' : 's'} (a sentence counts as a question when it is written with a question mark and translated as one; where the script writes no sentence punctuation, its English translation decides). Shadow each recording; compare how questions and statements end.`];
   for (const x of d.questionFinal || []) out.push(`In the course's recorded sentences, **${x.w}** is the last word of ${x.questions} of ${x.of} questions and of ${x.statements} statements (an observation of these sentences, not a rule).`);
   return out;
 }
@@ -69,7 +69,7 @@ export function prosodyUnits(data, base, course = null) {
     const topics = [words.length && 'word stress', mix.length && 'questions and statements', mix.length && 'shadowing'].filter(Boolean);
     const unit = { n, level: L, section: L, part: 'Pronunciation', k: i + 1, size: drills.length + mix.length, corpus: true, generated: true, prosody: L,
       title: `Pronunciation ${L} · ${topics.join(', ')}`,
-      goal: `${words.length ? `Place the main stress in ${words.length} ${L}-level words from their IPA. ` : ''}${mix.length ? `Shadow ${mix.length} recorded sentences and compare questions with statements. ` : ''}Built from English Wiktionary transcriptions, WALS and Tatoeba recordings.`,
+      goal: `${words.length ? `Place the main stress in ${words.length} ${L}-level words from their IPA. ` : ''}${mix.length ? `Shadow ${mix.length} recorded sentences and compare questions with statements. ` : ''}Built from English Wiktionary transcriptions, WALS and native recordings (Tatoeba, FLEURS).`,
       can: [...(words.length ? ['Find the stressed syllable from an IPA transcription'] : []), ...(mix.length ? ['Repeat a recorded sentence with its rhythm and melody', 'Hear how questions and statements end'] : []), 'Know what the data and databases record about stress and intonation'],
       assess: (lv.reserved || []).map((r, j) => ({ id: `prosody-${data.id}-${L}-r${j}`, kind: 'stress', level: L, ...stressDrill(r), reserved: true, u: -1 })) };
     units.push(unit);

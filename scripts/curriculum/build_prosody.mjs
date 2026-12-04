@@ -77,9 +77,12 @@ export function analyseIpa(raw) {
 // ---- questions and statements ---------------------------------------------------------------------------------------
 const CLOSE = /["'»”’)\]」』\s]+$/u;
 const QMARK = /[?؟？;፧]$/u;   // ?, Arabic ؟, full-width ？, Greek question mark (U+037E), Ethiopic ፧
-const STOP = /[.。।॥։۔።]$/u;
+const STOP = /[.。।॥։۔።။]$/u;   // includes Burmese ။ (U+104B)
+// Scripts that write no sentence punctuation (Thai, Lao, Khmer, Tibetan …): the kind is read from the English translation
+const UNPUNCTUATED = /^[\p{L}\p{M}\p{N}\s]+$/u;
 export function sentenceKind(t, en, code) {
   const tt = String(t).replace(CLOSE, ''), ee = String(en || '').replace(CLOSE, '');
+  if (UNPUNCTUATED.test(tt) && ee) return /\?$/.test(ee) ? 'question' : /\.$/.test(ee) && !/[!?]/.test(ee) ? 'statement' : null;
   const q = QMARK.test(tt) || (code === 'ell' && /;$/.test(tt)) || /՞/.test(tt);
   if (q && /\?$/.test(ee)) return 'question';
   if (!q && STOP.test(tt) && /\.$/.test(ee) && !/[!?]/.test(tt)) return 'statement';
@@ -184,18 +187,24 @@ for (const id of ids) {
     const pack = readJson(packPath);
     const reserved = new Set(chunkPack(pack).reserved.map(([r]) => r[0]));
     const rec = pack.s.filter(r => r[4] && !reserved.has(r[0]));
-    if (!rec.length) skipped.sentences = 'the sentence pack has no recorded (audio) sentences';
+    // FLEURS listening clips (data/packs/lis_<id>.json): native readers of FLORES sentences at B1–C1. The sixth of the pack
+    // that chunkPack reserves for examinations is excluded, so no shadowing sentence is also an exam item.
+    const lp = `data/packs/lis_${id}.json`;
+    let fleurs = [];
+    if (existsSync(lp)) { const lis = readJson(lp); if (lis.s?.length && /fleurs/i.test(lis.source || '')) { const held = new Set(chunkPack(lis).reserved.map(([r]) => r[0])); fleurs = lis.s.filter(r => r[4] && !held.has(r[0])); } }
+    if (!rec.length && !fleurs.length) skipped.sentences = 'the sentence pack has no recorded (audio) sentences';
     else {
-      const all = rec.map(r => [r, sentenceKind(r[1], r[2]?.[0], code)]);
+      const all = [...rec.map(r => [r, sentenceKind(r[1], r[2]?.[0], code), 'tatoeba']), ...fleurs.map(r => [r, sentenceKind(r[1], r[2]?.[0], code), 'fleurs'])];
       // question-final words: an observation of the recorded sentences, not a grammatical claim
       if (!pack.charTokens) {
         const qf = {}, sf = {};
         let nq = 0;
-        for (const [r, k] of all) { const ts = tokensOf(r[1]); const last = ts[ts.length - 1]; if (!last) continue; if (k === 'question') { nq++; qf[last] = (qf[last] || 0) + 1; } else if (k === 'statement') sf[last] = (sf[last] || 0) + 1; }
+        for (const [r, k, src] of all) { if (src !== 'tatoeba') continue; const ts = tokensOf(r[1]); const last = ts[ts.length - 1]; if (!last) continue; if (k === 'question') { nq++; qf[last] = (qf[last] || 0) + 1; } else if (k === 'statement') sf[last] = (sf[last] || 0) + 1; }
         out.questionFinal = nq >= 20 ? Object.entries(qf).filter(([w, c]) => c >= 5 && c / nq >= 0.1 && (sf[w] || 0) <= c * 0.05).sort((a, b) => b[1] - a[1]).slice(0, 3).map(([w, c]) => ({ w, questions: c, of: nq, statements: sf[w] || 0 })) : [];
       }
       for (const L of LEVELS) {
-        const ok = ([r]) => { const n = tokensOf(r[1], pack.charTokens).length; return r[3] === L && (pack.charTokens ? n >= 4 && n <= 30 : n >= 3 && n <= 14); };
+        // FLORES sentences are long (news and encyclopaedic prose): accepted up to 40 tokens for shadowing at B1–C1
+        const ok = ([r, , src]) => { const n = tokensOf(r[1], pack.charTokens).length; return r[3] === L && (src === 'fleurs' ? n >= 3 && n <= (pack.charTokens ? 120 : 40) : pack.charTokens ? n >= 4 && n <= 30 : n >= 3 && n <= 14); };
         const byLen = (a, b) => a[0][1].length - b[0][1].length || a[0][0] - b[0][0];
         const pick = (kind, k) => { const seenT = new Set(); return spread(all.filter(x => x[1] === kind && ok(x)).sort(byLen).filter(([r]) => !seenT.has(r[1]) && seenT.add(r[1])), k).map(([r]) => [r[0], r[1], r[2], r[4], r[5] || []]); };
         const statements = pick('statement', MAX_STATEMENTS), questions = pick('question', MAX_QUESTIONS);
@@ -203,7 +212,8 @@ for (const id of ids) {
         (out.levels[L] ||= {}).statements = statements;
         out.levels[L].questions = questions;
       }
-      out.sources.push({ title: 'Tatoeba sentences and recordings (tatoeba.org)', license: 'sentences CC BY 2.0 FR; each recording under the licence named with it', use: 'recorded sentences for shadowing' });
+      if (rec.length) out.sources.push({ title: 'Tatoeba sentences and recordings (tatoeba.org)', license: 'sentences CC BY 2.0 FR; each recording under the licence named with it', use: 'recorded sentences for shadowing' });
+      if (fleurs.length) out.sources.push({ title: 'FLEURS (Google, 2022): native readers of FLORES-200 sentences', license: 'CC BY 4.0', use: 'recorded sentences for shadowing at B1–C1' });
     }
   }
   skipped.rhythm = 'no rhythm measure is computed: the data has no syllable timing or sentence-level transcriptions';

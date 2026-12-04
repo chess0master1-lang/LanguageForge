@@ -1,4 +1,4 @@
-# Agent instructions for LanguageForge
+# Claude Code instructions for LanguageForge (same as AGENTS.md)
 
 Every agent working in this repository (Claude Code, Codex, subagents) follows these instructions.
 
@@ -9,6 +9,12 @@ order: a free platform through which a learner can go from zero toward near-nati
 reliable resources allow (target 1,000+), substantially better than Duolingo and Rosetta Stone. Start every session by
 reading `docs/CHECKPOINT.md` and identifying the most significant unresolved deficiency; do not ask the owner which task
 to do next.
+
+## Completion metric (owner, 4 December 2026)
+
+Progress is measured by the number of languages whose A0–C1 matrix is complete under the strict audit
+(`data/registry.json` → `matrix.complete`). Finish the nearest languages first, in parallel; a blocker on one language or
+skill never stops the others; never weaken a cell's requirements to close it.
 
 ## Non-negotiables
 

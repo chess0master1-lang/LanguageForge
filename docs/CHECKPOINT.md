@@ -17,6 +17,14 @@ Update it whenever a batch finishes or a session may end.
   ba bo bua csb yua zza sgs xal yi arg ban bjn fon lad mni (Bashkir set removed: it taught Russian customs).
   Thin corpora (no cell blocks): gcf mfe jam nv hil to tet hmn afb haw aeb apd ars acw; yue/ckb need transliteration.
 
+## Completion count (4 December 2026)
+
+Complete A0–C1 matrices (`matrix.complete`): 15 — es fr it pt de nl ca ru pl cs mr tr fi hu ja (was 9). Next nearest:
+39 languages miss only A1–B1 recorded listening (Common Voice, owner downloading to C:/Users/chess/LanguageForge-downloads/commonvoice/);
+zh misses A0 script (logographic: needs a radicals/strokes A0 unit) and B1 listening; th/sr miss B1 pronunciation (i);
+kab and eo have no licensed culture source. Pronunciation B1–C1 (i) now also comes from FLEURS shadowing sentences
+(build_prosody.mjs reads data/packs/lis_<id>.json, excluding the reserved exam sixth).
+
 ## In flight (3 December 2026, later)
 
 Scratch root S = C:/Users/chess/AppData/Local/Temp/claude/0b418fb2f1290b1f/eaeb4de2-2b37-4085-8632-3218f9187427/scratchpad

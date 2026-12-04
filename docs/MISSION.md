@@ -4,7 +4,20 @@ This file is the standing instruction for every development session. Read it bef
 **Ultimate mission directive** (2 December 2026) below supersedes earlier priorities wherever they conflict; the
 earlier directives that follow it remain in force where they do not.
 
-## A0–C1 completion directive (owner, 2 December 2026, night)
+## A0–C1 completion directive (owner, 2 December 2026, night; reaffirmed 4 December 2026)
+
+**4 December 2026 — Complete languages now.** The primary performance metric is the number of languages whose whole
+A0–C1 pathway satisfies the strengthened level-by-skill audit (`node scripts/report/registry.mjs`, `matrix.complete`),
+not exercise or lesson counts. Milestones 5 → 10 → 25 → 50 → 100 → 200 → every language that can support C1 → 500 → 750
+→ 1,000+ are progression marks, never stopping points. Complete the languages nearest to the standard first (reliable
+resources permitting), make them reference curricula, replicate the architecture. A blocker on one language or one
+competency (Common Voice terms, native review, a failed agent) never halts the rest: work the other languages and skills
+in parallel. Use the internet for legitimate open resources (dictionaries, grammars, open textbooks, recordings, corpora,
+open models) when the repository's data is insufficient; respect licences; zero mandatory cost; ≤200 GB. Test whole
+learner journeys in the real app (including mobile), keeping curriculum completeness, technical validation, linguistic
+review, assessment validity and demonstrated human outcomes as separate classifications. No cosmetic work, redesigns or
+secondary features until pathways are complete. Implement, complete, validate, repeat; do not stop at a milestone.
+
 
 Immediate priority: every language with sufficient reliable resources gets a comprehensive, uninterrupted pathway from
 zero knowledge to genuine C1, across all skills. C1 is the minimum target wherever realistically achievable; C2 and
