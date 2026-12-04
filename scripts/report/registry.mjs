@@ -113,7 +113,7 @@ for (const l of CATALOG) {
     bytes += size(path);
     const meta = packByCode[code] || {}, p = JSON.parse(readFileSync(new URL(path, root), 'utf8'));
     if (meta.src === 'fleurs') { fleurs += p.s.length; continue; }
-    if (meta.src === 'openslr') { dictation += p.s.length; continue; }
+    if (meta.src === 'openslr' || meta.src === 'commonvoice') { dictation += p.s.length; continue; }
     for (const s of p.s) { if (!s[2]?.[0]) continue; sentences++; if (s[3] === 'B2' || s[3] === 'C1') upper++; if (s[4]) tatAudio++; bandN[s[3]] = (bandN[s[3]] || 0) + 1; if (s[4]) bandAudio[s[3]] = (bandAudio[s[3]] || 0) + 1; }
   }
   Object.assign(r, { sentences, upperSentences: upper, fleursClips: fleurs, dictationClips: dictation, tatoebaAudio: tatAudio });
@@ -139,7 +139,7 @@ for (const l of CATALOG) {
     const firstCorpus = ordered.find(u => u.corpus && !/^Scripture/.test(u.part || ''));
     r.pathwayStart = firstCorpus ? firstCorpus.part : null;
   }
-  r.storageMB = +((bytes + size(`data/vocab/${l.id}.json`) + size(`data/dict/${l.id}.json`) + dirSize(`data/audio/fleurs/${l.id}`) + dirSize(`data/audio/openslr/${l.id}`) + dirSize(`data/audio/ll/${l.id}`)) / 1e6).toFixed(1);
+  r.storageMB = +((bytes + size(`data/vocab/${l.id}.json`) + size(`data/dict/${l.id}.json`) + dirSize(`data/audio/fleurs/${l.id}`) + dirSize(`data/audio/openslr/${l.id}`) + dirSize(`data/audio/cv/${l.id}`) + dirSize(`data/audio/ll/${l.id}`)) / 1e6).toFixed(1);
   // skills
   r.skills = {
     speaking: r.rolePlayLevels.length >= 5 ? 'yes' : r.rolePlays ? 'part' : 'no',

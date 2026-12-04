@@ -35,8 +35,8 @@ const tokensOf = (text, chars) => chars ? [...text.toLowerCase()].filter(ch => /
 export const reserveCount = n => (n >= 80 ? Math.max(20, Math.floor(n * 0.1)) : n >= 20 ? Math.floor(n * 0.2) : 0);
 /** Recorded sentences a band should hold back for the listening examination: max(4, a tenth of its recorded rows), never more than a quarter of them. */
 export const listenReserveTarget = nAudio => Math.min(Math.max(4, Math.floor(nAudio * 0.1)), Math.floor(nAudio / 4));
-/** Pack of native recordings without CEFR-graded text (FLEURS listening, OpenSLR dictation): 'fleurs', 'openslr' or null. */
-export const nativeAudioSrc = pack => { const src = packByCode[pack.code]?.src; return src === 'fleurs' || src === 'openslr' ? src : null; };
+/** Pack of native recordings without CEFR-graded text (FLEURS listening; OpenSLR and Common Voice dictation): 'fleurs', 'openslr', 'commonvoice' or null. */
+export const nativeAudioSrc = pack => { const src = packByCode[pack.code]?.src; return src === 'fleurs' || src === 'openslr' || src === 'commonvoice' ? src : null; };
 const sample = (arr, k) => { const out = []; if (k <= 0 || !arr.length) return out; const step = arr.length / k; for (let i = 0; i < k && i < arr.length; i++) out.push(arr[Math.floor(i * step + step / 2)]); return out; };   // systematic sample across the (difficulty-ordered) list
 export function chunkPack(pack) {
   if (chunkCache.has(pack)) return chunkCache.get(pack);
@@ -67,7 +67,7 @@ export function chunkPack(pack) {
   } else {
     // FLEURS and OpenSLR clips: a deterministic sixth of the pack is reserved for examinations, never shown in lessons.
     let quota = Math.floor(pack.s.length / 6) - bands.reduce((s, b) => s + b.kept.length, 0);
-    if (native === 'openslr') {
+    if (native === 'openslr' || native === 'commonvoice') {
       // Dictation clips keep their estimated band; give as many bands as possible the four recordings a paper needs
       // (largest bands first, at most a quarter of a band) before spreading the rest.
       for (const b of [...bands].sort((x, y) => y.all.length - x.all.length || BANDS.indexOf(y.band) - BANDS.indexOf(x.band))) {

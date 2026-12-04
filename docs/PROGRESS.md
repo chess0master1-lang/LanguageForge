@@ -10,6 +10,9 @@ This document records what is built, what is verified, what is limited, and what
 - Complete A0–C1 matrices 9 → 15: it pt (A1 reading text + writing models, C2 register), nl (B2–C2 register), pl (C1–C2
   register), mr ja (C1 pronunciation from FLEURS shadowing sentences + WALS facts). el C1 register; culture units sk A1,
   hr A2, mt C1, uz A1/C1, tl A2/C1, th A2/C1 (Wikivoyage, quote-anchored).
+- Common Voice ingestion ready (scripts/listening/build_commonvoice.py → cv_<id> dictation packs, CC0, bands estimated by
+  length, reserved exam sixth; `commonvoice` source recognised by packs.js, registry, brief, make_index); th/my/lo
+  prosody levels via English-translation sentence kinds.
 - build_prosody.mjs: FLEURS clips (not the reserved exam sixth) feed B1–C1 shadowing; pronunciation B1/C1 130/97 → 151/121.
 
 ## 2026-12-03 (night) — register consolidation across the queue

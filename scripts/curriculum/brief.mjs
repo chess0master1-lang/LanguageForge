@@ -86,7 +86,7 @@ export function buildBrief(id, opts = {}) {
     const path = new URL(`data/packs/${code}.json`, root);
     if (!existsSync(path)) continue;
     const meta = packByCode[code] || {};
-    if (meta.src === 'fleurs' || meta.src === 'openslr') continue;
+    if (meta.src === 'fleurs' || meta.src === 'openslr' || meta.src === 'commonvoice') continue;
     const p = JSON.parse(readFileSync(path, 'utf8'));
     charTokens ||= !!p.charTokens; dir ||= p.dir; bcp47 ||= p.bcp47;
     for (const [sid, t, en, band, , , , src] of p.s) if (byBand[band] && en?.[0]) byBand[band].push([t, en[0], src || `Tatoeba #${sid} · CC BY 2.0 FR`]);

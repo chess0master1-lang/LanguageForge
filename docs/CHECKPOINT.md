@@ -22,7 +22,10 @@ Update it whenever a batch finishes or a session may end.
 Complete A0–C1 matrices (`matrix.complete`): 15 — es fr it pt de nl ca ru pl cs mr tr fi hu ja (was 9). Next nearest:
 39 languages miss only A1–B1 recorded listening (Common Voice, owner downloading to C:/Users/chess/LanguageForge-downloads/commonvoice/);
 zh misses A0 script (logographic: needs a radicals/strokes A0 unit) and B1 listening; th/sr miss B1 pronunciation (i);
-kab and eo have no licensed culture source. Pronunciation B1–C1 (i) now also comes from FLEURS shadowing sentences
+kab and eo have no licensed culture source.
+When Common Voice archives land: `python -I scripts/listening/build_commonvoice.py C:/Users/chess/LanguageForge-downloads/commonvoice <ids>`,
+`python -I scripts/tatoeba/make_index.py`, bump sw.js VERSION, registry, commit (data/packs/cv_*.json, data/audio/cv/, index).
+Scripts without sentence punctuation (th my lo) now get prosody levels from the English translation of each recording. Pronunciation B1–C1 (i) now also comes from FLEURS shadowing sentences
 (build_prosody.mjs reads data/packs/lis_<id>.json, excluding the reserved exam sixth).
 
 ## In flight (3 December 2026, later)
