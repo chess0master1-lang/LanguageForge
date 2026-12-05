@@ -14,18 +14,45 @@ Output: data/packs/slr_<id>.json, data/audio/openslr/<id>/<n>.mp3, data/packs/di
 """
 import io, json, os, re, ssl, subprocess, sys, tarfile, tempfile, urllib.request, zipfile
 from collections import defaultdict
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from bands import Bander
 
-MIRROR = 'https://openslr.trmal.net/resources/'
+HOSTS = ['https://openslr.trmal.net/resources/', 'https://www.openslr.org/resources/']   # same files; the retry loop alternates
+MIRROR = HOSTS[0]
 SOURCES = {  # course id -> (resource, files, name, bcp47, script, dir)
     'st': ('SLR32', ['32/st_za.tar.gz'], 'Sesotho', 'st', 'Latn', 'ltr'),
     'tn': ('SLR32', ['32/tn_za.tar.gz'], 'Setswana', 'tn', 'Latn', 'ltr'),
     'si': ('SLR30', ['30/si_lk.tar.gz'], 'Sinhala', 'si', 'Sinh', 'ltr'),   # transcripts in 30/si_lk.lines.txt (see INDEX)
     'su': ('SLR44', ['44/su_id_female.zip', '44/su_id_male.zip'], 'Sundanese', 'su', 'Latn', 'ltr'),
     'eu': ('SLR76', ['76/eu_es_female.zip', '76/eu_es_male.zip'], 'Basque', 'eu', 'Latn', 'ltr'),
+    # verified on openslr.org on 4 Dec 2026: all "High quality TTS" / "Crowdsourced high-quality" sets, CC BY-SA 4.0
+    'af': ('SLR32', ['32/af_za.tar.gz'], 'Afrikaans', 'af', 'Latn', 'ltr'),
+    'xh': ('SLR32', ['32/xh_za.tar.gz'], 'isiXhosa', 'xh', 'Latn', 'ltr'),
+    'bn': ('SLR37', ['37/bn_bd.zip', '37/bn_in.zip'], 'Bengali', 'bn', 'Beng', 'ltr'),
+    'jv': ('SLR41', ['41/jv_id_female.zip', '41/jv_id_male.zip'], 'Javanese', 'jv', 'Latn', 'ltr'),
+    'km': ('SLR42', ['42/km_kh_male.zip'], 'Khmer', 'km', 'Khmr', 'ltr'),
+    'ne': ('SLR43', ['43/ne_np_female.zip'], 'Nepali', 'ne', 'Deva', 'ltr'),
+    'gl': ('SLR77', ['77/gl_es_female.zip', '77/gl_es_male.zip'], 'Galician', 'gl', 'Latn', 'ltr'),
+    'ml': ('SLR63', ['63/ml_in_female.zip', '63/ml_in_male.zip'], 'Malayalam', 'ml', 'Mlym', 'ltr'),
+    'ta': ('SLR65', ['65/ta_in_female.zip', '65/ta_in_male.zip'], 'Tamil', 'ta', 'Taml', 'ltr'),
+    'te': ('SLR66', ['66/te_in_female.zip', '66/te_in_male.zip'], 'Telugu', 'te', 'Telu', 'ltr'),
+    'gu': ('SLR78', ['78/gu_in_female.zip', '78/gu_in_male.zip'], 'Gujarati', 'gu', 'Gujr', 'ltr'),
+    'kn': ('SLR79', ['79/kn_in_female.zip', '79/kn_in_male.zip'], 'Kannada', 'kn', 'Knda', 'ltr'),
+    'my': ('SLR80', ['80/my_mm_female.zip'], 'Burmese', 'my', 'Mymr', 'ltr'),
+    'yo': ('SLR86', ['86/yo_ng_female.zip', '86/yo_ng_male.zip'], 'Yoruba', 'yo', 'Latn', 'ltr'),
 }
-N = 60
-INDEX = {'si': '30/si_lk.lines.txt'}   # transcripts published next to the archive (Festival format)
-FLORES = {'st': 'flo_sot', 'tn': 'flo_tsn', 'si': 'flo_sin', 'su': 'flo_sun', 'eu': 'flo_eus'}   # for the language check
+N = 150   # clips per language; chosen by estimated band (TARGET) so that A1–B1 examinations get their reserved sixth
+TARGET = {'A1': 40, 'A2': 40, 'B1': 40, 'B2': 15, 'C1': 15}
+CHARS = {'my', 'km'}   # scripts without spaces between words: lengths counted in letters
+# transcripts published next to the archive (Festival format, or one line_index tsv per speaker set)
+INDEX = {'si': ['30/si_lk.lines.txt'],
+         'gl': ['77/line_index_female.tsv', '77/line_index_male.tsv'], 'ml': ['63/line_index_female.tsv', '63/line_index_male.tsv'],
+         'ta': ['65/line_index_female.tsv', '65/line_index_male.tsv'], 'te': ['66/line_index_female.tsv', '66/line_index_male.tsv'],
+         'gu': ['78/line_index_female.tsv', '78/line_index_male.tsv'], 'kn': ['79/line_index_female.tsv', '79/line_index_male.tsv'],
+         'my': ['80/line_index_female.tsv'], 'yo': ['86/line_index_female.tsv', '86/line_index_male.tsv']}
+FLORES = {'st': 'flo_sot', 'tn': 'flo_tsn', 'si': 'flo_sin', 'su': 'flo_sun', 'eu': 'flo_eus', 'af': 'flo_afr', 'xh': 'flo_xho', 'bn': 'flo_ben',
+          'jv': 'flo_jav', 'km': 'flo_khm', 'ne': 'flo_npi', 'gl': 'flo_glg', 'ml': 'flo_mal', 'ta': 'flo_tam', 'te': 'flo_tel', 'gu': 'flo_guj',
+          'kn': 'flo_kan', 'my': 'flo_mya', 'yo': 'flo_yor'}   # for the language check
 UA = {'User-Agent': 'LanguageForge-data-build/1.0 (open-source language-learning app)'}
 CTX = ssl.create_default_context()
 BASE = 980_000_000
@@ -78,9 +105,14 @@ def load_lang(cid):
     LANG['tl'], LANG['en'] = tl - en, en - tl
 
 
+CID = ['']
+
+
 def good(text):
     toks = [w.lower() for w in WORD.findall(text)]
-    if not 4 <= len(toks) <= 20: return False
+    if CID[0] in CHARS:
+        return 3 <= len([c for c in text if c.isalpha()]) <= 100
+    if not 2 <= len(toks) <= 20: return False
     if LANG:   # some corpora mix in English prompts: keep a sentence only if it reads as the language, not English
         tl = sum(w in LANG['tl'] for w in toks) / len(toks); en = sum(w in LANG['en'] for w in toks) / len(toks)
         if en >= 0.3 or tl < en: return False
@@ -123,13 +155,19 @@ def from_tar(url, index=None):
     return index, wavs
 
 
-def from_zip(url, need):
+def from_zip(url, nfiles, index=None):
     zf = zipfile.ZipFile(HttpFile(url))
     names = zf.namelist()
-    idx_name = next(n for n in names if n.endswith('line_index.tsv'))
-    index = parse_index(zf.read(idx_name).decode('utf-8'))
+    if index is None:
+        idx_name = next(n for n in names if n.endswith('line_index.tsv'))
+        index = parse_index(zf.read(idx_name).decode('utf-8'))
     wav_of = {os.path.basename(n)[:-4]: n for n in names if n.endswith('.wav')}
-    chosen = spread([f for f in index if f in wav_of and good(index[f])])[:need]
+    # band-aware: short sentences are rare in read-speech corpora, so each band draws its own share of the index
+    by = defaultdict(list)
+    for f in index:
+        if f in wav_of and good(index[f]): by[band(index[f])].append(f)
+    chosen = []
+    for b, q in TARGET.items(): chosen += spread(by[b])[:-(-q * 2 // nfiles)]
     return index, {f: zf.read(wav_of[f]) for f in chosen}
 
 
@@ -142,43 +180,56 @@ def convert(data, dest):
     return r.returncode == 0 and dur and float(dur) <= 15
 
 
+BANDER = [None]
+INDEX_TEXTS = []   # transcripts of the corpus being built, for calibrate()
+
+
 def band(text):
-    n = len(WORD.findall(text))
-    return 'A2' if n <= 6 else 'B1' if n <= 10 else 'B2' if n <= 14 else 'C1'
+    """Estimated band: the higher of the length estimate and the word-frequency estimate (scripts/listening/bands.py)."""
+    if BANDER[0] is None or BANDER[0].cid != CID[0]:
+        BANDER[0] = Bander(CID[0], chars=CID[0] in CHARS); BANDER[0].cid = CID[0]; BANDER[0].calibrate(INDEX_TEXTS)
+    return BANDER[0].band(text)
 
 
 def build(cid):
     res, files, name, bcp47, script, direction = SOURCES[cid]
     index, wavs = {}, {}
-    LANG.clear()
+    LANG.clear(); CID[0] = cid
     if cid in FLORES: load_lang(cid)
     pre = None
     if cid in INDEX:
-        pre = parse_index(urllib.request.urlopen(urllib.request.Request(MIRROR + INDEX[cid], headers=UA), context=CTX, timeout=120).read().decode('utf-8'))
+        pre = {}
+        for f in INDEX[cid]:
+            pre.update(parse_index(urllib.request.urlopen(urllib.request.Request(MIRROR + f, headers=UA), context=CTX, timeout=120).read().decode('utf-8')))
+        INDEX_TEXTS[:] = list(pre.values()); BANDER[0] = None   # calibrate the frequency estimate on this corpus
     for f in files:
         url = MIRROR + f
         if f.endswith('.zip'):
-            i, w = from_zip(url, (N * 2) // len(files))
+            i, w = from_zip(url, len(files), pre)
         else:
             i, w = from_tar(url, pre)
         index.update(i); wavs.update(w)
+    INDEX_TEXTS[:] = list(index.values()); BANDER[0] = None
     chosen = spread([f for f in wavs if f in index and good(index[f])])
     out_dir = f'data/audio/openslr/{cid}'
     os.makedirs(out_dir, exist_ok=True)
     src = f'OpenSLR {res} (Google crowdsourced {name} speech) · CC BY-SA 4.0'
-    rows = []
+    rows, want = [], dict(TARGET)
     for fid in chosen:
         if len(rows) >= N: break
+        b = band(index[fid])
+        if want[b] <= 0: continue
         path = f'{out_dir}/{len(rows)}.mp3'
         if not convert(wavs[fid], path): continue
         text = index[fid]
-        rows.append([BASE + len(rows), text, [], band(text), [path, f'speaker {speaker_of(fid)}', 'CC BY-SA 4.0', f'OpenSLR {res}'], [], None, f'{fid} · {src}'])
-    rows.sort(key=lambda r: ['A2', 'B1', 'B2', 'C1'].index(r[3]))
+        want[b] -= 1
+        rows.append([BASE + len(rows), text, [], b, [path, f'speaker {speaker_of(fid)}', 'CC BY-SA 4.0', f'OpenSLR {res}'], [], None, f'{fid} · {src}'])
+    rows.sort(key=lambda r: ['A1', 'A2', 'B1', 'B2', 'C1'].index(r[3]))
     bands = {b: sum(1 for r in rows if r[3] == b) for b in ['A1', 'A2', 'B1', 'B2', 'C1']}
-    pack = {'code': f'slr_{cid}', 'name': name, 'script': script, 'dir': direction, 'charTokens': False, 'bcp47': bcp47,
+    pack = {'code': f'slr_{cid}', 'name': name, 'script': script, 'dir': direction, 'charTokens': cid in CHARS, 'bcp47': bcp47,
             'totalPairs': len(rows), 'audioCount': len(rows), 'bands': bands, 'source': f'OpenSLR {res} — Google crowdsourced {name} speech corpus',
             'license': 'CC BY-SA 4.0', 'part': 'Dictation',
-            'note': f'{len(rows)} native-speaker recordings with transcripts (OpenSLR {res}, CC BY-SA 4.0). The source has no English translations, so these are listen-and-write exercises only.',
+            'note': f'{len(rows)} native-speaker recordings with transcripts (OpenSLR {res}, CC BY-SA 4.0). Bands are estimates from {BANDER[0].basis()}, not a CEFR measurement. The source has no English translations, so these are listen-and-write exercises only.',
             's': rows, 'words': []}
     with open(f'data/packs/slr_{cid}.json', 'w', encoding='utf-8') as f:
         json.dump(pack, f, ensure_ascii=False, separators=(',', ':'))
@@ -192,8 +243,12 @@ def build(cid):
 
 
 if __name__ == '__main__':
+    import time
     for cid in sys.argv[1:] or list(SOURCES):
-        try:
-            build(cid)
-        except Exception as e:
-            print(cid, 'FAILED', repr(e), flush=True)
+        for attempt in range(4):   # bounded retries: the mirror resets long streams now and then; hosts alternate
+            MIRROR = HOSTS[attempt % len(HOSTS)]
+            try:
+                build(cid); break
+            except Exception as e:
+                print(cid, 'FAILED', f'attempt {attempt + 1}/4', MIRROR, repr(e), flush=True)
+                time.sleep(30 * (attempt + 1))

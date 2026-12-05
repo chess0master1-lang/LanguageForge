@@ -17,16 +17,27 @@ Update it whenever a batch finishes or a session may end.
   ba bo bua csb yua zza sgs xal yi arg ban bjn fon lad mni (Bashkir set removed: it taught Russian customs).
   Thin corpora (no cell blocks): gcf mfe jam nv hil to tet hmn afb haw aeb apd ars acw; yue/ckb need transliteration.
 
-## Completion count (4 December 2026)
+## Completion count (5 December 2026)
 
-Complete A0–C1 matrices (`matrix.complete`): 15 — es fr it pt de nl ca ru pl cs mr tr fi hu ja (was 9). Next nearest:
-39 languages miss only A1–B1 recorded listening (Common Voice, owner downloading to C:/Users/chess/LanguageForge-downloads/commonvoice/);
-zh misses A0 script (logographic: needs a radicals/strokes A0 unit) and B1 listening; th/sr miss B1 pronunciation (i);
-kab and eo have no licensed culture source.
+Complete A0–C1 matrices (`matrix.complete`): 19 at the last run — es fr it pt gl de nl ca ru pl cs bn mr tr fi hu my ja
+th. af and ne fail "A1 listening (a)": under the length + word-frequency band estimate their OpenSLR corpora hold only
+11 / 2 clips estimated A1 (< 24 needed for 4 reserved), so they wait for Common Voice or another A1-level recorded source.
+Depth: `node scripts/report/depth.mjs [complete|all|ids]` → docs/DEPTH.md; the complete languages are thin at B2–C1
+(units, grammar, words), have one writing model per level and one shown culture task per unit. Depth briefs
+(brief.mjs now targets 6 units / 8 grammar topics / 2 writing models per level) live in the scratchpad `deep/<id>`;
+install each PASSing block with `node scripts/curriculum/attest.mjs <id> <dir>/sections.json --install --block auto`,
+then `node scripts/report/depth.mjs complete`.
+Dictation (OpenSLR slr_<id>, Common Voice cv_<id>): bands are estimates (scripts/listening/bands.py: length + core-word
+frequency); `python -I scripts/listening/reband.py [codes]` re-estimates; `node scripts/listening/reindex.mjs` or the builders
+rebuild data/packs/dictation-index.json; then `python -I scripts/tatoeba/make_index.py`, bump sw.js VERSION, registry.
+Still blocked by data: zh A0 script (logographic), sr B1 pronunciation (no WALS profile), km register (deferred in
+data/register-deferred.json) and B1/C1 pronunciation (no stress data), kab/eo culture source, as/ne/jv/kn C1 vocabulary
+(core lists stop early — jv depth block asks 16 words/unit at B2–C1), ta/ml/kn A1–A2 reading (< 100 sentences per band).
 When Common Voice archives land: `python -I scripts/listening/build_commonvoice.py C:/Users/chess/LanguageForge-downloads/commonvoice <ids>`,
-`python -I scripts/tatoeba/make_index.py`, bump sw.js VERSION, registry, commit (data/packs/cv_*.json, data/audio/cv/, index).
-Scripts without sentence punctuation (th my lo) now get prosody levels from the English translation of each recording. Pronunciation B1–C1 (i) now also comes from FLEURS shadowing sentences
-(build_prosody.mjs reads data/packs/lis_<id>.json, excluding the reserved exam sixth).
+make_index, sw.js, registry, commit (data/packs/cv_*.json, data/audio/cv/, index).
+Real-app journey (4 Dec, Italian, browser pane incl. 375px mobile) OK; `node scripts/report/simulate.mjs <ids,comma>`
+(comma-separated, second arg = generated units per level) for the 19 complete: all exams pass; C1 exam lacks a grammar
+section for af bn ja th (pattern-unit cloze material), hu A1/A2 too.
 
 ## In flight (3 December 2026, later)
 

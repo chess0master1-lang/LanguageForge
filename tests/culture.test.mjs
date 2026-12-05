@@ -20,7 +20,8 @@ const unit = (level, kind) => ({ level, kind, title: kind === 'register' ? 'Poli
     point('Use the polite form with people you do not know and with older people.', 'The polite form of address is expected with people you do not know')],
   phrases: [['Bonjour', 'Hello'], ['Bonsoir', 'Good evening'], ['Merci', 'Thank you'], ['Au revoir', 'Goodbye']],
   tasks: [{ prompt: 'You walk into a small bakery in the morning. Say or write what you do and say first, and why.', criteria: ['Greets before asking', 'Uses a polite greeting'], quote: 'greet the shopkeeper before asking for anything', model: ['Bonjour', 'Hello'] },
-    { prompt: 'An older neighbour you have just met asks you a question in the street. Answer appropriately and explain your choice of address.', criteria: ['Uses the polite form', 'Does not use a first name'], quote: 'expected with people you do not know and with older people' }],
+    { prompt: 'An older neighbour you have just met asks you a question in the street. Answer appropriately and explain your choice of address.', criteria: ['Uses the polite form', 'Does not use a first name'], quote: 'expected with people you do not know and with older people' },
+    { prompt: 'You are introduced to a colleague’s parents at a dinner. Say how you address them and greet them appropriately.', criteria: ['Uses the polite form with people just met', 'Opens with a greeting'], quote: 'The polite form of address is expected with people you do not know', model: ['Bonsoir', 'Good evening'] }],
   checks: [{ q: 'What do you do first in a small shop?', choices: ['Greet the shopkeeper', 'Ask for the price', 'Pick up the goods'], answer: 'Greet the shopkeeper', quote: 'customary to greet the shopkeeper before asking for anything' }] });
 
 test('culture gate: quoted, attested units pass; invented claims, unattested phrases and A1 register fail', () => {
@@ -32,7 +33,7 @@ test('culture gate: quoted, attested units pass; invented claims, unattested phr
   bad.units[1].tasks.pop();
   const r = validateCulture('fr', bad, SRC, COURSES.fr);
   assert.ok(!r.ok);
-  for (const rx of [/register units start at A2/, /quote not found verbatim/, /not attested/, /≥2 situation tasks/]) assert.ok(r.errors.some(e => rx.test(e)), `${rx}: ${r.errors.join(' | ')}`);
+  for (const rx of [/register units start at A2/, /quote not found verbatim/, /not attested/, /≥3 situation tasks/]) assert.ok(r.errors.some(e => rx.test(e)), `${rx}: ${r.errors.join(' | ')}`);
 });
 
 test('culture units: instruction with sources, checks, phrases, practice task in the unit and a held-back exam task', () => {
@@ -41,7 +42,7 @@ test('culture units: instruction with sources, checks, phrases, practice task in
   assert.equal(cu.units.length, 1); assert.match(cu.units[0].title, /^Register A2/);
   assert.ok(cu.grammar[0].intro && cu.grammar[0].body.every((b, i) => i === cu.grammar[0].body.length - 1 || /Source: “/.test(b)));
   assert.equal(cu.vocab.length, 4);
-  assert.equal(cu.writing.filter(w => w.u === 901).length, 1);
+  assert.equal(cu.writing.filter(w => w.u === 901).length, 2);   // every task but the last is shown in the unit
   const held = cu.writing.filter(w => w.reserved);
   assert.equal(held.length, 1); assert.equal(held[0].u, -1);
   const course = { ...COURSES.fr, writing: [...(COURSES.fr.writing || []), ...cu.writing] };

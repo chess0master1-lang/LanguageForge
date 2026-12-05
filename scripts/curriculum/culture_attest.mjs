@@ -11,7 +11,7 @@
 //   checks: [ { q, choices: [..], answer, quote } ] // understanding checks, each answer justified by a quote
 // } ] }
 // Rules: ≥3 points per unit; every quote is a verbatim substring (whitespace-normalised) of the language's source text;
-// ≥2 tasks per unit with ≥2 criteria; the last task of every unit is held back for assessment; target strings pass
+// ≥3 tasks per unit with ≥2 criteria (raised from 2 on 4 Dec 2026); the last task of every unit is held back for assessment; target strings pass
 // token attestation (attest.mjs corpusTokens) or are verbatim phrasebook entries; kinds: register only from A2.
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
 globalThis.localStorage ||= { getItem: () => null, setItem() {}, removeItem() {} };
@@ -76,7 +76,7 @@ export function validateCulture(id, doc, src, course) {
     if (u.kind === 'register' && (u.phrases || []).length < 4) errors.push(`${at}: register units need ≥4 contrasting attested phrases`);
     // a register unit teaches register: at least one of its quotes must be about forms of address or politeness levels
     if (u.kind === 'register' && !(u.points || []).some(p => REGISTER_QUOTE.test(p.quote || ''))) errors.push(`${at}: no point quotes the source on register (formal/informal address, politeness, titles); label it culture instead`);
-    if (!Array.isArray(u.tasks) || u.tasks.length < 2) errors.push(`${at}: needs ≥2 situation tasks (the last is held back for assessment)`);
+    if (!Array.isArray(u.tasks) || u.tasks.length < 3) errors.push(`${at}: needs ≥3 situation tasks (two shown in lessons, the last held back for assessment; depth standard of 4 December 2026)`);
     (u.tasks || []).forEach((t, k) => {
       if (!t.prompt || t.prompt.length < 40) errors.push(`${at} task ${k + 1}: prompt under 40 characters`);
       if (!Array.isArray(t.criteria) || t.criteria.length < 2) errors.push(`${at} task ${k + 1}: ≥2 criteria`);

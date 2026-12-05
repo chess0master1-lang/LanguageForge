@@ -4,6 +4,28 @@ _Last updated: 2026-12-03_
 
 This document records what is built, what is verified, what is limited, and what comes next. It is deliberately candid: nothing listed as "done" is a placeholder.
 
+## 2026-12-05 — depth audit, dictation bands, OpenSLR recovery
+
+- Owner directive (4 Dec, second message): verify that "complete" languages are comprehensive; sentence length alone must
+  not set CEFR difficulty; recover interrupted builds; keep parallel work going. All three acted on below.
+- `scripts/report/depth.mjs` → docs/DEPTH.md, data/depth.json: per level × skill quantities against the internal depth
+  standard (≥6 units, ≥8 grammar topics/24 drills, ≥3 dialogues, texts 2/3/8/8/8, ≥2 writing models, taught words
+  150/150/120/120/120, ≥20 recordings, culture ≥2 shown tasks, register ≥2, exam sections). Result for the complete
+  languages: 0 of 95 levels meet every quantity; systematic shortfalls are writing models (1 per level everywhere), culture
+  tasks (1 shown per unit), B2–C1 grammar topics (4–7) and taught words (30–90), A1–A2 reading texts (1). A quantity
+  standard, not a CEFR claim.
+- Factory targets raised to the depth standard: brief.mjs DEPTH 6 units / 8 grammar topics at every level, ≥2 writing
+  models, texts 2/3/8/8/8, 12–16 words per unit from B1; culture_brief/culture_attest ≥3 situation tasks per unit (two
+  shown, one held). Depth briefs for the 18 complete languages + km jv in the session scratchpad; authoring agents run
+  one course each (es it ru ja km jv fr de pt first).
+- Dictation bands: `scripts/listening/bands.py` estimates a clip's band as the higher of a length estimate and a word-
+  frequency estimate from the course's core-word list (85th-percentile band of listed words; lists used only where they
+  cover ≥50% of a corpus's tokens), both builders use it, `reband.py` re-estimated the built packs, pack notes say
+  "estimates … not a CEFR measurement". Consequence: gl/af/ne A1 clips fell under 24, so their A1 listening assessment
+  failed; gl rebuilt to 40 A1 clips, af (11) and ne (2) corpora have too few short frequent-word sentences and wait for Common Voice.
+- OpenSLR builder: bounded retries (4) alternating openslr.trmal.net and www.openslr.org (the mirror resets long range
+  streams); km jv xh my recovered (150/150/137/135 clips). Complete count stays 19: my joined, af left (honest consequence of the better estimate).
+
 ## 2026-12-04 — first complete languages under the strict matrix
 
 - Owner directive (4 Dec): completion count is the metric; persisted in docs/MISSION.md and CLAUDE.md/AGENTS.md.

@@ -16,6 +16,8 @@ js/data/packs.js. Output: data/packs/cv_<course>.json and data/packs/commonvoice
 `python -I scripts/tatoeba/make_index.py` to refresh js/data/pack-index.js.
 """
 import csv, io, json, os, re, subprocess, sys, tarfile, tempfile
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from bands import Bander
 from collections import defaultdict
 
 BASE = 985_000_000          # row ids: distinct from Tatoeba (< 2e7), FLEURS (97e7) and OpenSLR (98e7) packs
@@ -28,18 +30,20 @@ csv.field_size_limit(1 << 20)
 REG = {l['id']: l for l in json.load(open('data/registry.json', encoding='utf-8'))['languages']}
 
 
-def band(text, chars):
-    n = len([c for c in text if c.isalpha()]) if chars else len(WORD.findall(text))
-    if chars:
-        return 'A1' if n <= 6 else 'A2' if n <= 10 else 'B1' if n <= 16 else 'B2' if n <= 24 else 'C1'
-    return 'A1' if n <= 4 else 'A2' if n <= 7 else 'B1' if n <= 10 else 'B2' if n <= 14 else 'C1'
+BANDER = {}
+
+
+def band(text, chars, cid=None):
+    """Estimated band: the higher of the length estimate and the word-frequency estimate (scripts/listening/bands.py)."""
+    b = BANDER.get(cid) or BANDER.setdefault(cid, Bander(cid, chars=chars))
+    return b.band(text)
 
 
 def good(text, script, chars):
     if not text or len(text) > 200 or re.search(r'\d|https?:|[<>{}\[\]|@#*_=~^`]', text): return False
     toks = WORD.findall(text)
     if chars:
-        if not 3 <= len([c for c in text if c.isalpha()]) <= 60: return False
+        if not 3 <= len([c for c in text if c.isalpha()]) <= 100: return False
     elif not 2 <= len(toks) <= 20: return False
     if script != 'latin' and re.search(r'[A-Za-z]{2,}', text): return False   # transliterations and English prompts
     return True
@@ -74,7 +78,7 @@ def read_tsv(src, kind):
     raise FileNotFoundError('validated.tsv')
 
 
-def choose(rows, script, chars):
+def choose(rows, script, chars, cid=None):
     """One clip per sentence, speakers in round-robin, until each band has its target."""
     by_speaker, seen = defaultdict(list), set()
     for r in rows:
@@ -82,12 +86,13 @@ def choose(rows, script, chars):
         if not text or text in seen or not r.get('path') or not good(text, script, chars): continue
         seen.add(text)
         by_speaker[r.get('client_id') or '?'].append((r['path'], text))
+    BANDER.setdefault(cid, Bander(cid, chars=chars)).calibrate([t for l in by_speaker.values() for _, t in l])
     want = dict(TARGET); chosen = []
     lists = sorted(by_speaker.values(), key=len, reverse=True)
     while lists and any(v > 0 for v in want.values()):
         for l in lists:
             while l:
-                path, text = l.pop(0); b = band(text, chars)
+                path, text = l.pop(0); b = band(text, chars, cid)
                 if want[b] > 0:
                     want[b] -= 1; chosen.append((path, text, b)); break
         lists = [l for l in lists if l]
@@ -133,7 +138,7 @@ def build(downloads, cid):
     script, name = lang.get('script', 'latin'), lang.get('name', cid)
     chars = script in CHAR_SCRIPTS
     rows, prefix = read_tsv(src, kind)
-    chosen = choose(rows, script, chars)
+    chosen = choose(rows, script, chars, cid)
     version = version_of(os.path.basename(src) if kind == 'tar' else prefix)
     data = clip_bytes(src, kind, prefix, [c[0] for c in chosen])
     out_dir = f'data/audio/cv/{cid}'
@@ -153,7 +158,7 @@ def build(downloads, cid):
     pack = {'code': f'cv_{cid}', 'name': name, 'script': script, 'dir': 'rtl' if script in ('arabic', 'hebrew', 'syriac') else 'ltr', 'charTokens': chars, 'bcp47': bcp47,
             'totalPairs': len(packrows), 'audioCount': len(packrows), 'bands': bands, 'source': f'Mozilla {version} — crowd-sourced read speech, validated by contributors',
             'license': 'CC0 1.0', 'part': 'Dictation',
-            'note': f'{len(packrows)} native-speaker recordings with transcripts (Mozilla {version}, CC0). Bands are estimates from sentence length. The source has no English translations, so these are listen-and-write exercises only.',
+            'note': f'{len(packrows)} native-speaker recordings with transcripts (Mozilla {version}, CC0). Bands are estimates from {BANDER[cid].basis()}, not a CEFR measurement. The source has no English translations, so these are listen-and-write exercises only.',
             's': packrows, 'words': []}
     with open(f'data/packs/cv_{cid}.json', 'w', encoding='utf-8') as f:
         json.dump(pack, f, ensure_ascii=False, separators=(',', ':'))

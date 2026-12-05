@@ -11,7 +11,10 @@ const { CATALOG, EXTRA_PACKS } = await import(new URL('js/data/catalog.js', root
 const { COURSES } = await import(new URL('js/data/courses/index.js', root));
 const { packByCode } = await import(new URL('js/data/pack-index.js', root));
 
-export const DEPTH = { A1: [6, 5], A2: [6, 5], B1: [6, 5], B2: [4, 3], C1: [4, 3] };   // keep equal to scripts/report/registry.mjs
+// Depth standard per level [authored units, grammar topics] and reading texts; keep equal to scripts/report/depth.mjs
+// (owner, 4 December 2026: comprehensive instruction at every level, B2–C1 included). Writing: ≥2 model answers per level.
+export const DEPTH = { A1: [6, 8], A2: [6, 8], B1: [6, 8], B2: [6, 8], C1: [6, 8] };
+export const TEXTS = { A1: 2, A2: 3, B1: 8, B2: 8, C1: 8 }, WRITING = 2;
 const MAJOR = new Set(['en', 'es', 'fr', 'de', 'it', 'pt', 'zh', 'ja', 'ko', 'ru', 'arb', 'hi', 'tr', 'fa', 'nl', 'el', 'pl', 'sv', 'nb', 'da', 'uk', 'he', 'vi', 'th', 'id']);
 const MENU = {
   B1: ['Narrating past events in sequence (first, then, after that)', 'Plans, intentions and arrangements', 'Real conditions (if it rains, we…)', 'Reporting what someone said or asked', 'Relative clauses (the person who…, the thing that…)', 'Comparing and describing people, places and things', 'Obligation, permission and advice (must, may, should)', 'Purpose and reason (so that, because, in order to)', 'Experiences and results (have you ever…, already, yet)', 'Services: requests, complaints and solutions', 'Expressing opinions with reasons', 'Describing habits, frequency and change'],
@@ -44,11 +47,11 @@ export function gapsFor(course, id) {
     const texts = course.texts.filter(t => t.level === L).length;
     // A0–C1 matrix cells the factory can fill from attested material: writing with a model answer at every level, and
     // explicit register instruction (formal/informal/professional address) from A2 (scripts/report/registry.mjs)
-    const writing = (course.writing || []).filter(w => levelOf(w) === L && w.model).length;
+    const writing = (course.writing || []).filter(w => levelOf(w) === L && w.model && !w.culture).length;   // situation tasks count under culture/register
     // register counts as taught only where the level has a held-back register situation task (the registry's assessment
     // test): a depth-block register unit with situations, or a culture-unit register set; a title alone is not enough
     const register = L !== 'A1' && ((course.writing || []).some(w => w.culture === 'register' && w.reserved && w.level === L) || cultureRegister(id).has(L));
-    out[L] = { have: { units, grammar, rolePlays, texts, writing }, need: { units: Math.max(0, nu - units), grammar: Math.max(0, ng - grammar), rolePlay: rolePlays === 0, text: texts === 0, writing: writing === 0, register: L !== 'A1' && !register && !registerDeferred(id, L) } };
+    out[L] = { have: { units, grammar, rolePlays, texts, writing }, need: { units: Math.max(0, nu - units), grammar: Math.max(0, ng - grammar), rolePlay: rolePlays === 0, text: texts < (TEXTS[L] || 1), writing: writing < WRITING, register: L !== 'A1' && !register && !registerDeferred(id, L) } };
   }
   return out;
 }
@@ -136,7 +139,7 @@ ${transl}
 {
   "level": "B1", "title": "<short title, may contain a ${b.name} key phrase>", "goal": "<one sentence: what the learner can do after this unit>",
   "can": ["<2–3 can-do statements naming the forms>"],
-  "words": [["<${b.name} word or phrase>", "<English gloss>", "<pos: n|v|adj|adv|conj|prep|phrase|particle>"${b.translit ? ', "<transliteration>"' : ''}]  /* 10–14 entries, all attested, none already taught */],
+  "words": [["<${b.name} word or phrase>", "<English gloss>", "<pos: n|v|adj|adv|conj|prep|phrase|particle>"${b.translit ? ', "<transliteration>"' : ''}]  /* ${["A1","A2"].includes(b.sections[0]?.level) ? "10–14" : "12–16"} entries (B1 and above: 12–16), all attested, none already taught */],
   "grammar": {
     "title": "<topic title>", "summary": "<one sentence with one ${b.name} example and its meaning>",
     "body": ["<3–5 paragraphs; **bold** the ${b.name} forms; each paragraph cites or quotes an attested example>"],
