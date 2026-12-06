@@ -15,7 +15,7 @@ Output: data/packs/slr_<id>.json, data/audio/openslr/<id>/<n>.mp3, data/packs/di
 import io, json, os, re, ssl, subprocess, sys, tarfile, tempfile, urllib.request, zipfile
 from collections import defaultdict
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from bands import Bander, tokens
+from bands import BANDS, Bander, tokens
 
 HOSTS = ['https://openslr.trmal.net/resources/', 'https://www.openslr.org/resources/']   # same files; the retry loop alternates
 MIRROR = HOSTS[0]
@@ -174,7 +174,8 @@ def from_tar(url, index=None):
             elif base.endswith('.wav.trn'):
                 first = tf.extractfile(m).read().decode('utf-8', 'replace').splitlines()[:1]
                 if first and not first[0].startswith(('.', '/')):   # train/dev/test copies point back to data/
-                    index[base[:-8]] = re.sub(r'(?<=[　-鿿])\s+(?=[　-鿿])', '', first[0].strip())
+                    index[base[:-8]] = disp = re.sub(r'(?<=[　-鿿])\s+(?=[　-鿿])', '', first[0].strip())
+                    SEGOF[disp] = first[0].strip()   # the word-segmented form, for the frequency estimate
             elif base.endswith('.trans.txt'):
                 for line in tf.extractfile(m).read().decode('utf-8').splitlines():
                     k, _, t = line.strip().partition(' ')
@@ -184,14 +185,14 @@ def from_tar(url, index=None):
                 t = index.get(fid)
                 if t is not None and not good(t): continue
                 if t is not None and not short(t):
-                    if nlong[0] >= N * 3: continue
+                    if nlong[0] >= POOL.get(CID[0], N * 3): continue
                     nlong[0] += 1
                 wavs[fid] = tf.extractfile(m).read(); held[0] += len(wavs[fid])
                 if not index or len(wavs) % 200: continue
                 usable = [f for f in wavs if f in index and good(index[f])]
                 nshort = sum(1 for f in usable if short(index[f]))
                 print(f'  {len(wavs)} clips kept, {len(usable)} usable, {nshort} short', flush=True)
-                if (len(usable) >= N * 3 and nshort >= 200) or ((len(wavs) >= 8000 or held[0] >= 1_500_000_000) and usable): break
+                if (len(usable) >= POOL.get(CID[0], N * 3) and nshort >= 200) or ((len(wavs) >= 8000 or held[0] >= 1_500_000_000) and usable): break
     if not index: raise RuntimeError(f'no transcripts in {url}')
     return index, wavs
 
@@ -227,11 +228,30 @@ BANDER = [None]
 INDEX_TEXTS = []   # transcripts of the corpus being built, for calibrate()
 
 
+POOL = {'zh': 1500}   # candidate clips to hold before stopping (default N * 3); larger where few survive the estimate
+SEGOF = {}        # display text -> word-segmented transcript (THCHS-30), so unspaced Chinese gets a frequency estimate
+WORDB = [None]
+
+
 def band(text):
     """Estimated band: the higher of the length estimate and the word-frequency estimate (scripts/listening/bands.py)."""
     if BANDER[0] is None or BANDER[0].cid != CID[0]:
         BANDER[0] = Bander(CID[0], chars=CID[0] in CHARS); BANDER[0].cid = CID[0]; BANDER[0].calibrate(INDEX_TEXTS)
+    if text in SEGOF:   # characters for length, segmented words for frequency, the same beginner floor as elsewhere
+        if WORDB[0] is None or WORDB[0].cid != CID[0]:
+            WORDB[0] = Bander(CID[0]); WORDB[0].cid = CID[0]; WORDB[0].calibrate(list(SEGOF.values()))
+        seg = SEGOF[text]
+        i = BANDS.index(BANDER[0].length_band(text)); fb = WORDB[0].frequency_band(seg)
+        if fb: i = max(i, BANDS.index(fb))
+        # the list covers too little of this corpus for unknown words to raise a band, so a sentence whose words are
+        # mostly off the list (literary or technical vocabulary) is not called B1 on length alone: it starts at B2
+        if WORDB[0].level and WORDB[0].known_share(seg) < 0.5: i = max(i, BANDS.index('B2'))
+        return BANDS[i]
     return BANDER[0].band(text)
+
+
+def basis():
+    return f'character length and word frequency of the segmented transcript ({WORDB[0].basis()})' if WORDB[0] is not None and WORDB[0].cid == CID[0] else BANDER[0].basis()
 
 
 def build(cid):
@@ -266,21 +286,23 @@ def build(cid):
     lic = LICENSE.get(cid, 'CC BY-SA 4.0'); descr = DESCR.get(cid, f'Google crowdsourced {name} speech')
     src = f'OpenSLR {res} ({descr}) · {lic}'
     rows, want = [], dict(TARGET)
+    seen = set()   # one recording per sentence: corpora with many readers of one prompt would repeat it across lessons and exams
     for fid in chosen:
         if len(rows) >= N: break
+        if index[fid] in seen: continue
         b = band(index[fid])
         if want[b] <= 0: continue
         path = f'{out_dir}/{len(rows)}.mp3'
         if not convert(wavs[fid], path): continue
         text = index[fid]
-        want[b] -= 1
+        want[b] -= 1; seen.add(index[fid])
         rows.append([BASE + len(rows), text, [], b, [path, READER.get(cid) or f'speaker {speaker_of(fid)}', lic, f'OpenSLR {res}'], [], None, f'{fid} · {src}'])
     rows.sort(key=lambda r: ['A1', 'A2', 'B1', 'B2', 'C1'].index(r[3]))
     bands = {b: sum(1 for r in rows if r[3] == b) for b in ['A1', 'A2', 'B1', 'B2', 'C1']}
     pack = {'code': f'slr_{cid}', 'name': name, 'script': script, 'dir': direction, 'charTokens': cid in CHARS, 'bcp47': bcp47,
             'totalPairs': len(rows), 'audioCount': len(rows), 'bands': bands, 'source': f'OpenSLR {res} — {descr} corpus',
             'license': lic, 'part': 'Dictation',
-            'note': f'{len(rows)} native-speaker recordings with transcripts (OpenSLR {res}, {lic}). Bands are estimates from {BANDER[0].basis()}, not a CEFR measurement. The source has no English translations, so these are listen-and-write exercises only.',
+            'note': f'{len(rows)} native-speaker recordings with transcripts (OpenSLR {res}, {lic}). Bands are estimates from {basis()}, not a CEFR measurement. The source has no English translations, so these are listen-and-write exercises only.',
             's': rows, 'words': []}
     with open(f'data/packs/slr_{cid}.json', 'w', encoding='utf-8') as f:
         json.dump(pack, f, ensure_ascii=False, separators=(',', ':'))
