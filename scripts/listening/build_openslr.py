@@ -40,10 +40,22 @@ SOURCES = {  # course id -> (resource, files, name, bcp47, script, dir)
     'kn': ('SLR79', ['79/kn_in_female.zip', '79/kn_in_male.zip'], 'Kannada', 'kn', 'Knda', 'ltr'),
     'my': ('SLR80', ['80/my_mm_female.zip'], 'Burmese', 'my', 'Mymr', 'ltr'),
     'yo': ('SLR86', ['86/yo_ng_female.zip', '86/yo_ng_male.zip'], 'Yoruba', 'yo', 'Latn', 'ltr'),
+    # SLR40 Zeroth-Korean: read speech with LibriSpeech-style transcripts (*.trans.txt) and FLAC audio; CC BY 4.0
+    # (licence verified on openslr.org/40 on 6 Dec 2026). The 10 GB archive is streamed; only chosen clips are kept.
+    'ko': ('SLR40', ['40/zeroth_korean.tar.gz'], 'Korean', 'ko', 'Hang', 'ltr'),
+    # SLR160 Armenian Speech Crowdsourcing Data (Toloka recordings of Yerevan City Magazine texts), CC BY 4.0, verified
+    # on openslr.org/160 on 6 Dec 2026; transcripts in pitched.jsonl ({"text", "audio_filepath"}) ahead of the audio.
+    # SLR18 THCHS-30 (Tsinghua), Apache License 2.0, verified on openslr.org/18 on 6 Dec 2026: read Mandarin with
+    # <id>.wav.trn transcripts (line 1: word-segmented characters). Lengths are counted in characters.
+    'zh': ('SLR18', ['18/data_thchs30.tgz'], 'Chinese (Mandarin)', 'zh', 'Hans', 'ltr'),
+    'hy': ('SLR160', ['160/armenian_speech_crowdsourcing_data.tar.gz'], 'Armenian', 'hy', 'Armn', 'ltr'),
 }
+LICENSE = {'ko': 'CC BY 4.0', 'hy': 'CC BY 4.0', 'zh': 'Apache-2.0'}   # default CC BY-SA 4.0 (Google crowdsourced sets)
+DESCR = {'zh': 'THCHS-30 read Mandarin speech (Tsinghua University)', 'ko': 'Zeroth-Korean read-speech', 'hy': 'Armenian Speech Crowdsourcing Data: recordings of Yerevan City Magazine texts'}
+READER = {'hy': 'crowdsourced native speaker'}   # corpora without speaker ids   # default: Google crowdsourced <name> speech
 N = 150   # clips per language; chosen by estimated band (TARGET) so that A1–B1 examinations get their reserved sixth
 TARGET = {'A1': 40, 'A2': 40, 'B1': 40, 'B2': 15, 'C1': 15}
-CHARS = {'my', 'km'}   # scripts without spaces between words: lengths counted in letters
+CHARS = {'my', 'km', 'zh'}   # scripts without spaces between words: lengths counted in letters
 # transcripts published next to the archive (Festival format, or one line_index tsv per speaker set)
 FILE_INDEX = {'54/asr_nepali_0.zip': '54/utt_spk_text.tsv', '54/asr_nepali_1.zip': '54/utt_spk_text.tsv'}   # transcripts kept outside an archive
 INDEX = {'si': ['30/si_lk.lines.txt'],
@@ -53,7 +65,7 @@ INDEX = {'si': ['30/si_lk.lines.txt'],
          'my': ['80/line_index_female.tsv'], 'yo': ['86/line_index_female.tsv', '86/line_index_male.tsv']}
 FLORES = {'st': 'flo_sot', 'tn': 'flo_tsn', 'si': 'flo_sin', 'su': 'flo_sun', 'eu': 'flo_eus', 'af': 'flo_afr', 'xh': 'flo_xho', 'bn': 'flo_ben',
           'jv': 'flo_jav', 'km': 'flo_khm', 'ne': 'flo_npi', 'gl': 'flo_glg', 'ml': 'flo_mal', 'ta': 'flo_tam', 'te': 'flo_tel', 'gu': 'flo_guj',
-          'kn': 'flo_kan', 'my': 'flo_mya', 'yo': 'flo_yor'}   # for the language check
+          'kn': 'flo_kan', 'my': 'flo_mya', 'yo': 'flo_yor', 'ko': 'flo_kor', 'hy': 'flo_hye'}   # for the language check
 UA = {'User-Agent': 'LanguageForge-data-build/1.0 (open-source language-learning app)'}
 CTX = ssl.create_default_context()
 BASE = 980_000_000
@@ -123,6 +135,7 @@ def good(text):
 
 def speaker_of(fid):
     p = fid.split('_')
+    if CID[0] == 'zh': return p[0]   # THCHS-30: <speaker>_<n>
     return p[1] if len(p) > 2 else fid
 
 
@@ -139,21 +152,47 @@ def spread(cands):
 
 
 def from_tar(url, index=None):
-    """Stream a tar.gz: keep wav bytes until the transcript index shows up, then stop once enough are chosen."""
-    wavs = {}
+    """Stream a tar.gz: keep audio until enough usable clips are known, then stop. Transcripts come from a
+    line_index.tsv or from LibriSpeech-style <chapter>.trans.txt files ("<id> <text>" per line) met along the way.
+    Short sentences (the A1–A2 candidates) are rare in read-speech corpora, so streaming continues until there
+    are enough of them too."""
+    wavs, index, nlong, held = {}, dict(index or {}), [0], [0]
+    short = lambda t: len(tokens(t)) <= 6
     r = urllib.request.urlopen(urllib.request.Request(url, headers=UA), context=CTX, timeout=300)
     with tarfile.open(fileobj=r, mode='r|gz') as tf:
         for m in tf:
             if not m.isfile(): continue
             base = os.path.basename(m.name)
-            if base == 'line_index.tsv':
-                index = parse_index(tf.extractfile(m).read().decode('utf-8'))
-            elif base.endswith('.wav') and len(wavs) < 4000:
-                wavs[base[:-4]] = tf.extractfile(m).read()
-            if index:
+            if base.startswith('._'): continue   # macOS metadata, not audio
+            if base.endswith('.jsonl'):
+                for line in tf.extractfile(m).read().decode('utf-8').splitlines():
+                    try: o = json.loads(line)
+                    except ValueError: continue
+                    if o.get('text') and o.get('audio_filepath'): index[os.path.splitext(os.path.basename(o['audio_filepath']))[0]] = o['text'].strip()
+            elif base == 'line_index.tsv':
+                index.update(parse_index(tf.extractfile(m).read().decode('utf-8')))
+            elif base.endswith('.wav.trn'):
+                first = tf.extractfile(m).read().decode('utf-8', 'replace').splitlines()[:1]
+                if first and not first[0].startswith(('.', '/')):   # train/dev/test copies point back to data/
+                    index[base[:-8]] = re.sub(r'(?<=[　-鿿])\s+(?=[　-鿿])', '', first[0].strip())
+            elif base.endswith('.trans.txt'):
+                for line in tf.extractfile(m).read().decode('utf-8').splitlines():
+                    k, _, t = line.strip().partition(' ')
+                    if k and t: index[k] = t.strip()
+            elif base.endswith(('.wav', '.flac')) and len(wavs) < 8000 and held[0] < 1_500_000_000:
+                fid = os.path.splitext(base)[0]
+                t = index.get(fid)
+                if t is not None and not good(t): continue
+                if t is not None and not short(t):
+                    if nlong[0] >= N * 3: continue
+                    nlong[0] += 1
+                wavs[fid] = tf.extractfile(m).read(); held[0] += len(wavs[fid])
+                if not index or len(wavs) % 200: continue
                 usable = [f for f in wavs if f in index and good(index[f])]
-                if len(usable) >= N * 3 or (len(wavs) >= 4000 and usable): break
-    if not index: raise RuntimeError(f'no line_index.tsv in {url}')
+                nshort = sum(1 for f in usable if short(index[f]))
+                print(f'  {len(wavs)} clips kept, {len(usable)} usable, {nshort} short', flush=True)
+                if (len(usable) >= N * 3 and nshort >= 200) or ((len(wavs) >= 8000 or held[0] >= 1_500_000_000) and usable): break
+    if not index: raise RuntimeError(f'no transcripts in {url}')
     return index, wavs
 
 
@@ -224,7 +263,8 @@ def build(cid):
     chosen = spread([f for f in wavs if f in index and good(index[f])])
     out_dir = f'data/audio/openslr/{cid}'
     os.makedirs(out_dir, exist_ok=True)
-    src = f'OpenSLR {res} (Google crowdsourced {name} speech) · CC BY-SA 4.0'
+    lic = LICENSE.get(cid, 'CC BY-SA 4.0'); descr = DESCR.get(cid, f'Google crowdsourced {name} speech')
+    src = f'OpenSLR {res} ({descr}) · {lic}'
     rows, want = [], dict(TARGET)
     for fid in chosen:
         if len(rows) >= N: break
@@ -234,13 +274,13 @@ def build(cid):
         if not convert(wavs[fid], path): continue
         text = index[fid]
         want[b] -= 1
-        rows.append([BASE + len(rows), text, [], b, [path, f'speaker {speaker_of(fid)}', 'CC BY-SA 4.0', f'OpenSLR {res}'], [], None, f'{fid} · {src}'])
+        rows.append([BASE + len(rows), text, [], b, [path, READER.get(cid) or f'speaker {speaker_of(fid)}', lic, f'OpenSLR {res}'], [], None, f'{fid} · {src}'])
     rows.sort(key=lambda r: ['A1', 'A2', 'B1', 'B2', 'C1'].index(r[3]))
     bands = {b: sum(1 for r in rows if r[3] == b) for b in ['A1', 'A2', 'B1', 'B2', 'C1']}
     pack = {'code': f'slr_{cid}', 'name': name, 'script': script, 'dir': direction, 'charTokens': cid in CHARS, 'bcp47': bcp47,
-            'totalPairs': len(rows), 'audioCount': len(rows), 'bands': bands, 'source': f'OpenSLR {res} — Google crowdsourced {name} speech corpus',
-            'license': 'CC BY-SA 4.0', 'part': 'Dictation',
-            'note': f'{len(rows)} native-speaker recordings with transcripts (OpenSLR {res}, CC BY-SA 4.0). Bands are estimates from {BANDER[0].basis()}, not a CEFR measurement. The source has no English translations, so these are listen-and-write exercises only.',
+            'totalPairs': len(rows), 'audioCount': len(rows), 'bands': bands, 'source': f'OpenSLR {res} — {descr} corpus',
+            'license': lic, 'part': 'Dictation',
+            'note': f'{len(rows)} native-speaker recordings with transcripts (OpenSLR {res}, {lic}). Bands are estimates from {BANDER[0].basis()}, not a CEFR measurement. The source has no English translations, so these are listen-and-write exercises only.',
             's': rows, 'words': []}
     with open(f'data/packs/slr_{cid}.json', 'w', encoding='utf-8') as f:
         json.dump(pack, f, ensure_ascii=False, separators=(',', ':'))
