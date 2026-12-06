@@ -10,6 +10,11 @@ reliable resources allow (target 1,000+), substantially better than Duolingo and
 reading `docs/CHECKPOINT.md` and identifying the most significant unresolved deficiency; do not ask the owner which task
 to do next.
 
+## Project Omega (owner, 6 December 2026)
+
+`docs/MISSION.md` → "Project Omega": a permanent mandate; milestones are never stopping points. Report structural coverage
+and substantive depth separately. Closing briefs for measured depth gaps: `brief.mjs <id> <dir> --close`.
+
 ## Governing directive (owner, 5 December 2026)
 
 `docs/MISSION.md` → "Absolute mastery and autonomous execution directive" governs. Comprehensive means depth, not a

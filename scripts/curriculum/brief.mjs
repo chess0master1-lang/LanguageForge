@@ -1,5 +1,5 @@
 // Authoring brief for one course's B1–C2 depth block (docs/MISSION.md, curriculum factory).
-// Usage: node scripts/curriculum/brief.mjs <course id> [out dir]   → <out dir>/brief.json and <out dir>/PROMPT.md
+// Usage: node scripts/curriculum/brief.mjs <course id> [out dir] [--close]   → <out dir>/brief.json and <out dir>/PROMPT.md
 // The brief gives an authoring agent everything it needs and nothing it may invent: the measured gaps, the topics the
 // course already teaches (no duplicates), the language's documented features (WALS/Grambank), attested sentences with
 // English from the course's licensed corpora (by level and by construction), and core words by level. The agent writes
@@ -56,6 +56,18 @@ export function gapsFor(course, id) {
   return out;
 }
 
+/** Sections that close the shortfalls measured by scripts/report/depth.mjs (data/depth.json), and nothing else. */
+export function closingSections(id, depth = JSON.parse(readFileSync(new URL('data/depth.json', root), 'utf8'))) {
+  const d = depth.languages.find(x => x.id === id), D = depth.standard;
+  if (!d?.levels) throw new Error(`${id}: not in data/depth.json (run scripts/report/depth.mjs ${id})`);
+  return Object.entries(d.levels).map(([L, v]) => {
+    const short = (k, want) => Math.max(0, want - v[k]);
+    const words = short('words', D.words[L]), text = short('texts', D.texts[L]), writing = short('writing', D.writing), register = L !== 'A1' && !registerDeferred(id, L) ? short('registerTasks', D.registerTasks) : 0;
+    const units = Math.max(short('units', D.units), short('grammar', D.grammar), Math.ceil(short('drills', D.drills) / 5), short('dialogues', D.dialogues), Math.ceil(words / 14), text, writing, register);
+    return { level: L, units, rolePlay: false, text: text > 0, texts: text, writing: writing > 0, register: register > 0, words };
+  }).filter(s => s.units > 0);
+}
+
 const MENU_FOUNDATION = {
   A1: ['Greetings, introductions and names', 'Numbers, prices and shopping', 'Family and people', 'Food, drink and ordering', 'Places, directions and transport', 'Time, days and daily routine', 'Likes, wants and needs', 'Describing things (colours, sizes, qualities)', 'Weather and seasons', 'Work, study and nationality', 'Asking simple questions', 'Yes, no and negation'],
   A2: ['Past events and experiences', 'Plans and the future', 'Health and the body', 'Travel and accommodation', 'House and home', 'Invitations and arrangements', 'Comparing and preferences', 'Giving reasons and explanations', 'Instructions and requests', 'Describing people and places', 'Feelings and opinions', 'Telephone, messages and letters'],
@@ -72,6 +84,7 @@ export function buildBrief(id, opts = {}) {
   const gaps = foundation ? {} : gapsFor(course, id);
   const sections = foundation ? [{ level: 'A1', units: 6, rolePlay: true, text: false }, { level: 'A2', units: 6, rolePlay: true, text: true }]
     : Object.entries(gaps).map(([L, g]) => ({ level: L, units: Math.max(g.need.units, g.need.grammar, (g.need.rolePlay || g.need.text || g.need.writing || g.need.register) ? 1 : 0), rolePlay: g.need.rolePlay, text: g.need.text, writing: g.need.writing, register: g.need.register })).filter(s => s.units > 0);
+  if (opts.close && !foundation) sections.splice(0, sections.length, ...closingSections(id));
   const first = foundation ? 1 : Math.max(...course.units.filter(u => u.n < 100).map(u => u.n)) + 1;
   const levelOf = g => g.level || course.units.find(u => u.n === g.u)?.level;
   const existing = {};
@@ -100,7 +113,8 @@ export function buildBrief(id, opts = {}) {
     const tp = new URL(`data/topics/${id}.json`, root);
     if (existsSync(tp)) for (const u of JSON.parse(readFileSync(tp, 'utf8')).units) for (const w of u.words) if (w.ex && byBand[u.level]) byBand[u.level].push([w.ex[0], w.ex[1], 'core-word example']);
   }
-  const pick = (arr, n) => { const a = [...arr].sort((x, y) => x[0].length - y[0].length); const step = Math.max(1, Math.floor(a.length / n)); const out = []; for (let i = 0; i < a.length && out.length < n; i += step) out.push(a[i]); return out; };
+  // a closing block starts the sample at another offset, so it does not see the sentences earlier blocks were built from
+  const pick = (arr, n) => { const a = [...arr].sort((x, y) => x[0].length - y[0].length); const step = Math.max(1, Math.floor(a.length / n)); const out = []; for (let i = opts.close ? (first * 7) % step : 0; i < a.length && out.length < n; i += step) out.push(a[i]); return out; };
   const sentences = Object.fromEntries(Object.entries(byBand).map(([b, a]) => [b, pick(a, foundation ? 90 : 70)]));
   // sentences by construction (pattern units)
   const patterns = {};
@@ -114,7 +128,7 @@ export function buildBrief(id, opts = {}) {
 
 export function promptFor(b) {
   const total = b.sections.reduce((s, x) => s + x.units, 0);
-  const plan = b.sections.map(s => `- ${s.level}: ${s.units} unit${s.units > 1 ? 's' : ''}${s.rolePlay ? ' (one must include a dialogue: this level has no role-play yet)' : ''}${s.text ? ' (one must include a reading text: this level has none yet)' : ''}${s.writing ? ' (one must include a writing task with a model answer: this level has none yet)' : ''}${s.register ? ' (one unit must teach register: formal versus informal or professional address, contrasting attested forms; put "formal", "informal", "polite" or "register" in its title, and give it "situations"; if the course already teaches the language’s register contrasts at another level, this unit applies them at this level’s demand — new attested sentences, harder situations, switching register within one task — rather than inventing a new contrast)' : ''}`).join('\n');
+  const plan = b.sections.map(s => `- ${s.level}: ${s.units} unit${s.units > 1 ? 's' : ''}${s.words ? ` (together at least ${s.words} new words that the course does not teach yet)` : ''}${s.rolePlay ? ' (one must include a dialogue: this level has no role-play yet)' : ''}${s.text ? ` (${s.texts > 1 ? `${s.texts} units` : 'one'} must include a reading text)` : ''}${s.writing ? ' (one must include a writing task with a model answer: this level has none yet)' : ''}${s.register ? ' (one unit must teach register: formal versus informal or professional address, contrasting attested forms; put "formal", "informal", "polite" or "register" in its title, and give it "situations"; if the course already teaches the language’s register contrasts at another level, this unit applies them at this level’s demand — new attested sentences, harder situations, switching register within one task — rather than inventing a new contrast)' : ''}`).join('\n');
   const transl = b.translit ? `\nThis course is transliterated: every word entry gives a transliteration as its 4th element, and every example/dialogue/text gloss is written "transliteration — English" with exactly one " — ".` : `\nThis course uses Latin script: glosses are plain English and never contain " — ".`;
   const intro = b.foundation
     ? `You are writing the first ${total} units of a brand-new ${b.name} course for LanguageForge, a free language-learning app: a complete beginner's foundation (A1, then A2). The learner knows nothing yet. Each unit teaches one everyday competency with its words, one grammar point explained from the attested sentences, and a short dialogue. Unit 1 must start from greetings and names; order the A1 units from the most basic.`
@@ -180,9 +194,9 @@ Write sections.json now. Begin numbering nothing: unit numbers are assigned by t
 }
 
 if (process.argv[1] && import.meta.url.endsWith(process.argv[1].replace(/\\/g, '/').split('/').pop())) {
-  const id = process.argv[2], out = process.argv[3] || `scratch/factory/${id}`;
+  const id = process.argv[2], close = process.argv.includes('--close'), out = process.argv[3] || `scratch/factory/${id}`;
   mkdirSync(out, { recursive: true });
-  const b = buildBrief(id);
+  const b = buildBrief(id, { close });
   writeFileSync(`${out}/brief.json`, JSON.stringify(b, null, 1));
   writeFileSync(`${out}/PROMPT.md`, promptFor(b));
   console.log(`${id}: ${b.sections.map(s => `${s.level}×${s.units}`).join(' ')} first unit ${b.first}; ${b.corpusSize} attested sentences; prompt ${promptFor(b).length} chars → ${out}`);

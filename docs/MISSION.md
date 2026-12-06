@@ -4,6 +4,31 @@ This file is the standing instruction for every development session. Read it bef
 **Ultimate mission directive** (2 December 2026) below supersedes earlier priorities wherever they conflict; the
 earlier directives that follow it remain in force where they do not.
 
+## Project Omega (owner, 6 December 2026) — permanent execution mandate, active until completed or stopped by the owner
+
+Confirms and extends the 5 December directive below; condensed from the owner's text.
+
+1. **Never stop at a milestone.** A commit, a passing suite, a finished language or a report returns to the loop: load state
+   → rank gaps → source → author → validate → test → integrate → registry → checkpoint → next. Stop only for an owner
+   instruction, a usage or technical limit, or a missing permission with no independent work left. Never claim background
+   activity that is not happening; never work around limits, gates or access controls.
+2. **Vertical completion first.** Finish whole languages, nearest first; 25 → 50 → 75 → 100 → 150 → 200 → 250 → 300 → the
+   catalogue → 500 → 750 → 1,000+. Shared work only when it serves named languages. No new metrics in place of fixing gaps.
+3. **Six separate measures, one definition each, never merged:**
+   structural coverage (`data/registry.json` `matrix.complete`: every level × skill cell has instruction, practice and
+   assessment); substantive depth (`data/depth.json` `deep`: every A1–C1 level meets every quantity of
+   `scripts/report/depth.mjs`; quantities are necessary, not proof of quality); technical validation (test suite and
+   `docs/SIMULATION.md`); linguistic review (qualified native reviewers; none yet); assessment validity (exam results
+   checked against external measures; none yet); learner outcomes (real learners, independently assessed; none yet).
+4. **Report education first:** languages structurally complete, substantively deep, C2, near-native, reviewed; then what
+   changed for learners, remaining blockers, and whether work is local, committed, pushed or live.
+5. **Sources are not limited to what is here.** Research each language; judge a source by whether it teaches (a clip that
+   passes a length estimate but is a text fragment is not beginner listening). Log rejected sources in `docs/BLOCKERS.md`.
+6. **C2 and the near-native academy** stay in scope after the C1 foundation; the competitive benchmark against Duolingo
+   (Super, Max) and Rosetta Stone must rest on current evidence.
+7. **Publish** validated commits to GitHub; a local commit is not visible to learners. The site must fit GitHub Pages
+   (1 GB): `scripts/deploy/build_site.mjs`.
+
 ## Absolute mastery and autonomous execution directive (owner, 5 December 2026) — the governing directive
 
 Supersedes earlier directives where they conflict (user data, security and legal duties preserved). Condensed faithfully

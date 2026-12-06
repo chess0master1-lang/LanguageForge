@@ -102,10 +102,10 @@ export default function settings(el) {
     if (b.id === 'ics') downloadICS(S().profile.reminderTime);
     if (b.id === 'dlpacks') {
       b.disabled = true; b.textContent = 'Downloading…';
-      const { packFor } = await import('../data/packs.js');
+      const { packFor } = await import('../data/packs.js'), { dataFetch } = await import('../core/gunzip.js');
       const codes = [...new Set(Object.keys(S().courses).map(id => packFor(id)?.code).filter(Boolean))];
       const cache = typeof caches !== 'undefined' ? await caches.open('lf-packs') : null;
-      for (const c of codes) { try { const r = await fetch(`data/packs/${c}.json`); if (r.ok && cache) await cache.put(`data/packs/${c}.json`, r); } catch { /* offline */ } }
+      for (const c of codes) { try { const r = await dataFetch(`data/packs/${c}.json`); if (r.ok && cache) await cache.put(`data/packs/${c}.json`, r); } catch { /* offline */ } }
       toast(`${codes.length} pack${codes.length === 1 ? '' : 's'} saved for offline use.`); b.disabled = false; b.textContent = 'Download all'; packStatus();
     }
     if (b.id === 'ai-local-load') {

@@ -169,6 +169,9 @@ export function validate(id, sections, course, brief) {
   for (const p of brief.sections) {
     const secs = sections.filter(s => s.level === p.level);
     if (p.text && !secs.some(s => s.text)) errors.push(`plan: ${p.level} needs a reading text`);
+    if (p.texts > 1 && secs.filter(s => s.text).length < p.texts) errors.push(`plan: ${p.level} needs ${p.texts} units with a reading text`);
+    const fresh = secs.reduce((n, s) => n + s.words.length, 0);
+    if (p.words && fresh < p.words) errors.push(`plan: ${p.level} needs ${p.words} new words, got ${fresh} (already taught: ${dropped.join(', ') || 'none'})`);
     if (['B2', 'C1', 'C2'].includes(p.level) && !secs.some(s => s.text)) warnings.push(`${p.level}: no reading text in the block`);
     if (p.writing && !secs.some(s => s.writing)) errors.push(`plan: ${p.level} needs a writing task with a model answer`);
     else if (!secs.some(s => s.writing)) warnings.push(`${p.level}: no writing task in the block`);

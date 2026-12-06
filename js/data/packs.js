@@ -1,5 +1,6 @@
 // Tatoeba sentence packs → courses. Packs are fetched on demand (and cached by the service worker
 // for offline use), so the app stays small while every pack language is fully studiable.
+import { dataFetch } from '../core/gunzip.js';
 import { makeCourse } from './courses/_make.js';
 import { COURSES, extend } from './courses/index.js';
 import { cultureUnits } from './culture.js';
@@ -15,7 +16,7 @@ const BAND_TITLE = {
 const TEXTUAL = new Set(['lat', 'grc', 'hbo', 'ang', 'got', 'non', 'lzh', 'san', 'enm', 'orv', 'ota', 'chu', 'pli']);
 const hueOf = code => [...code].reduce((a, c) => (a * 31 + c.charCodeAt(0)) % 360, 7);
 
-let fetcher = async path => { const r = await fetch(path); if (!r.ok) throw new Error(`Could not load ${path} (${r.status})`); return r.json(); };
+let fetcher = async path => { const r = await dataFetch(path); if (!r.ok) throw new Error(`Could not load ${path} (${r.status})`); return r.json(); };
 export function setPackFetcher(fn) { fetcher = fn; }
 
 const cache = new Map();
