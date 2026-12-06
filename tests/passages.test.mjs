@@ -1,7 +1,7 @@
 // Recorded listening passages (scripts/listening/build_passages.py): FLEURS readings of Belebele passages.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync, existsSync } from 'node:fs';
+import { readFileSync, existsSync, readdirSync } from 'node:fs';
 import { setPackFetcher, ensureCourse } from '../js/data/packs.js';
 import { unitLessons, buildUnitLesson } from '../js/core/lessons.js';
 import { buildExam } from '../js/core/exam.js';
@@ -15,7 +15,7 @@ setPackFetcher(async p => JSON.parse(readFileSync(new URL(p, root), 'utf8')));
 test('every listed passage recording exists and belongs to a Belebele passage of the same level', () => {
   const dir = new URL('data/belebele-audio/', root);
   if (!existsSync(dir)) return;
-  for (const f of ['es']) {
+  for (const f of readdirSync(dir).filter(n => n.endsWith('.json')).map(n => n.slice(0, -5))) {
     const a = JSON.parse(readFileSync(new URL(`${f}.json`, dir), 'utf8'));
     const b = JSON.parse(readFileSync(new URL(`data/belebele/${f}.json`, root), 'utf8'));
     const byId = new Map(b.passages.map(p => [p.id, p]));

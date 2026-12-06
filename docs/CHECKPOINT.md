@@ -53,6 +53,9 @@ Culture top-ups (one new unit per level, ≥3 tasks) installed es fr cs fi; ca t
 existing.txt lists the course's current culture quotes). ne C1 vocabulary closed (ext-adv-ne-4); ne/gl/bn/jv now hinge on
 the OpenSLR rebuild under strict bands (A1/A2 clip counts). Preview server caches modules: after editing JS, refetch with
 `fetch(url,{cache:'reload'})` before reloading the page.
+Complete: 22 (hy, ne added; commit 4ee06b10). OpenSLR: hy SLR160 full; ko Zeroth gives no A1/A2 clips (blocked);
+zh THCHS-30 yields only 28 distinct sentences (6 B1), pack not shipped, zh B1 listening waits on Common Voice (owner:
+"not now", do not re-ask). Nearest by matrix gaps: af ml ta (1 each), then ko. Passage build done (52 languages, committed). Culture top-ups ja ru tr installed; next culture: pl mr ko.
 
 ## In flight (3 December 2026, later)
 

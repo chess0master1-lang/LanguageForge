@@ -13,6 +13,11 @@ This document records what is built, what is verified, what is limited, and what
   held-back B1–C1 exam section; the transcript appears only after answering. Verified in the browser pane (desktop and
   375 px). tests/passages.test.mjs.
 - Depth standard gains "≥3 recorded listening passages per B1–C1 level" (scripts/report/depth.mjs).
+- Recorded listening passages built for 52 languages (199 MB; gl zh be cy ga oc yue lb have no FLEURS config or Belebele
+  match). Culture top-ups ja ru tr (5 units each). af/xh A1 clips: SLR32 exhausted, wait on Common Voice. Depth: levels
+  meeting every quantity 32/110 (was 29).
+- OpenSLR: Armenian (SLR160, CC BY 4.0) and Korean (Zeroth) packs; per-archive band calibration fixed Bengali A1.
+  Chinese THCHS-30 gives 28 distinct sentences (6 B1): not shipped. Complete languages 22 (hy, ne added).
 - Nepali depth block ext-adv-ne-4 (10 sections, 63 new C1 words): C1 vocabulary closed.
 - Culture top-ups, one new unit per level with ≥3 situation tasks, gate PASS: es fr cs fi ca.
 
