@@ -19,7 +19,6 @@
 だ	verb	is, am, are (plain copula)
 です	verb	is, am, are (polite copula)
 ます	aux	polite verb ending
-彼	pron	he; boyfriend (彼氏)
 れ	fragment	(part of a verb ending, not a word on its own)
 る	fragment	(part of a verb ending, not a word on its own)
 い	fragment	(part of an adjective or verb ending, not a word on its own)
@@ -38,5 +37,628 @@
 がい	fragment	(part of a word split by segmentation)
 け	fragment	(part of a word split by segmentation)
 たち	aux	plural suffix for people (私たち = we, 子供たち = children)
-よう	noun	way, manner; like, so that (〜ように); also (greeting) hey
 もの	noun	thing, object; (at the end of a sentence) because, you see
+って	particle	quotes speech (行くって = says he'll go); casual topic marker (as for …)
+こと	noun	thing, matter, fact; turns a verb into a noun (読むこと = reading)
+私	pron	I, me
+な	particle	links な-adjectives to nouns (静かな町 = quiet town); don't … (するな); isn't it?
+彼	pron	he, him; boyfriend
+ない	adj	there is no, not have; not (verb ending: 食べない = not eat)
+する	verb	to do; to play (a sport or game); to make (it) into
+その	det	that … (near you, or just mentioned)
+いる	verb	to be, to exist (people, animals); to be …ing (after て); to need (要る)
+して	verb	doing; do and … (する)
+彼女	pron	she, her; girlfriend
+さ	particle	you know (casual emphasis); -ness (高さ = height)
+わ	particle	sentence ending that softens or adds feeling (often feminine)
+この	det	this … (near the speaker)
+よう	noun	like, as if (夢のよう = like a dream); so that (ように); way, manner
+には	particle	in, at, to, for (に + topic は); in order to
+ば	particle	if (verb or adjective ending: 行けば = if you go)
+し	particle	and what's more (lists reasons); also the stem of する (to do)
+人	noun	person, people; counter for people (三人 = three people)
+ある	verb	to be, to exist (things); to have; a certain … (ある日 = one day)
+いた	verb	was, were (people, animals); was …ing (after て) (いる)
+んだ	particle	it's that … (explains or stresses: 行くんだ = I'm going, you see)
+や	particle	and (among other things: 本やペン = books, pens and so on)
+では	particle	in, at (で + topic は); well then; in ではない: is not
+なかった	adj	there was no, did not have; did not (食べなかった = did not eat) (ない)
+という	particle	called, named (田中という人 = a person called Tanaka); that (says that)
+である	verb	is, am, are (formal written form of だ)
+あなた	pron	you
+それ	pron	that, it (near you, or just mentioned)
+言	noun	say (kanji in 言う to say); word
+なく	adv	not, without (ない): 休みなく = without rest
+自分	pron	oneself, myself, yourself, himself, herself
+だった	verb	was, were (だ)
+なる	verb	to become, to turn into, to get (寒くなる = to get cold)
+あ	interj	ah!, oh!
+見	verb	see, look, watch (stem of 見る)
+何	pron	what; how many (before a counter: 何人 = how many people)
+君	pron	you (casual, to equals or juniors); after a name: Mr, usually for boys or young men
+彼の	det	his
+中	noun	inside, in; middle; during, throughout (as an ending)
+そう	adv	so, that way; that's right; looks like, they say (そうだ)
+これ	pron	this, this one (near the speaker)
+している	verb	is doing, am doing, are doing (する)
+だろう	verb	probably, I suppose; right? (plain form of でしょう)
+ために	conj	for, for the sake of; in order to; because of
+なって	verb	becoming; become and … (なる)
+知	noun	know (kanji in 知る to know); knowledge
+家	noun	house, home; family
+分	noun	minute (五分 = five minutes); part, share, portion
+ならない	verb	does not become (なる); in なければならない: must, have to
+だけ	particle	only, just
+はあ	interj	sigh; huh?; well, yes (hesitant)
+なった	verb	became, turned into (なる)
+入	verb	enter, put in (kanji in 入る to enter and 入れる to put in)
+好き	adj	liked, favourite (犬が好きだ = I like dogs)
+がな	particle	-
+間	noun	between; while, during; space of time
+年	noun	year; age
+かな	particle	I wonder (行くかな = I wonder if he'll go)
+でも	conj	but, however; even (子供でも = even a child); or something
+時間	noun	time; hour (三時間 = three hours)
+けど	conj	but, although (casual)
+僕	pron	I, me (used by men and boys)
+み	verb	try (stem of 〜てみる: 食べてみます = I'll try eating it); seeing (見る)
+でした	verb	was, were (polite, です)
+方	noun	way, direction, side; person (polite); way of doing (読み方 = how to read)
+今	noun	now
+とは	particle	what … is, the thing called … (introduces a definition); with (と + は)
+いい	adj	good, fine, nice; OK
+時	noun	time, when (子供の時 = when I was a child); o'clock (三時 = three o'clock)
+もう	adv	already; (not) any more; another, more (もう一つ = one more)
+なら	particle	if, if it is the case that (明日なら = if it's tomorrow)
+多く	noun	many, much, a lot; most of (多くの人 = many people)
+ここ	pron	here, this place
+気	noun	feeling, mood, mind (気がする = to have a feeling)
+なり	verb	become (stem of なる); or (after a noun or verb)
+ころ	noun	time, when, about (子供のころ = when I was a child)
+をして	verb	doing (object marker を + して: 仕事をして = doing work)
+話	noun	talk, conversation; story
+本	noun	book; counter for long thin things (pens, bottles)
+日	noun	day; sun; day of the month (十日 = the 10th)
+考え	noun	thought, idea, opinion; think (stem of 考える)
+手	noun	hand
+英語	noun	English (language)
+言う	verb	to say, to tell; to call, to name
+問題	noun	problem, question, issue
+つけ	verb	attach, put on, turn on (stem of つける)
+ため	noun	for, for the sake of; because of
+よく	adv	often; well (いい)
+ど	particle	-
+でき	verb	can, be able to (stem of できる)
+また	adv	again; also
+言った	verb	said (言う)
+車	noun	car; vehicle
+出	verb	go out, leave, appear (stem of 出る); kanji also in 出す (to take out)
+でしょう	verb	probably, I suppose; right? (polite)
+にして	particle	making it, choosing (に + する: 静かにして = be quiet); at, as
+くれ	verb	give me, do for me (stem or blunt command of くれる)
+行	noun	go (kanji in 行く to go); line of text
+ッ	particle	-
+行く	verb	to go
+目	noun	eye; -th in order (二つ目 = the second one)
+会	noun	meeting, party, association; meet (kanji in 会う to meet)
+します	verb	do, does; will do (polite, する)
+ト	noun	-
+じゃない	verb	is not, am not, are not (casual); isn't it?
+どう	adv	how, what about
+者	noun	person (often as an ending: 医者 = doctor)
+のだ	particle	it's that …, the fact is … (explains or stresses)
+国	noun	country, nation
+たく	adj	want to (たい before ない or なる: 行きたくない = don't want to go)
+しまった	verb	ended up doing, did completely (忘れてしまった = forgot); oh no!, oops!
+ではない	verb	is not, am not, are not
+ほど	particle	about, to the extent that; (not) as … as
+月	noun	moon; month
+かも	particle	maybe, might (short for かもしれない)
+によって	particle	by, by means of; depending on
+新しい	adj	new
+そんな	det	such, that kind of; no way!
+など	particle	and so on, etc., such as
+しない	verb	does not do, will not do (する)
+思い	noun	thought, feeling; think, feel (stem of 思う)
+される	verb	to be done (passive of する)
+なの	particle	it's that … (explains or asks softly, after a noun or な-adjective)
+前に	adv	before, ago; in front of
+的	adj	-al, -ic (makes adjectives: 歴史的 = historical); target
+食べ	verb	eat (stem of 食べる)
+本当	noun	truth, reality; true, real
+学校	noun	school
+行った	verb	went (行く); did, carried out (行う)
+ひ	noun	day, sun (日); fire (火)
+どこ	pron	where
+かって	adj	selfish, as one pleases, without asking (勝手)
+たら	particle	if, when (雨が降ったら = if it rains); how about …?
+使	verb	use (kanji in 使う to use)
+あの	det	that … over there; um, excuse me
+勉強	noun	study, studying (勉強する = to study)
+いない	verb	is not here, there is no (people, animals); is not …ing (after て) (いる)
+人々	noun	people
+部屋	noun	room
+すか	noun	-
+子	noun	child
+同じ	adj	same
+きて	verb	coming, come and … (来る); wearing (着る)
+いで	interj	-
+すぐ	adv	immediately, at once, soon
+他	noun	other, another, else
+物	noun	thing, object
+先生	noun	teacher; title for teachers and doctors
+ありません	verb	there is no, do not have (polite, ある); in ではありません: is not
+場合	noun	case, situation; if, in case
+明日	noun	tomorrow
+すると	conj	then, thereupon; when (one) does, if (one) does (する + と)
+話し	verb	speak, talk (stem of 話す)
+行き	verb	go (stem of 行く); bound for (東京行き = for Tokyo)
+生	noun	raw, fresh; live; life, birth (kanji in 生きる to live)
+人間	noun	human being, person
+電話	noun	telephone; phone call (電話する = to call)
+前	noun	front, in front; before, ago
+上	noun	top, up, above, on
+なんて	particle	things like, such a thing as (surprise or scorn); how …!, what …!
+べ	particle	-
+できない	verb	cannot, be unable to (できる)
+見て	verb	looking, seeing; look! (見る)
+よりも	particle	than, more than
+なんだ	particle	it's that … (explains, after a noun or な-adjective); what?, oh, is that all?
+数	noun	number, amount
+どんな	det	what kind of
+見た	verb	saw, watched, looked at (見る)
+しか	particle	only, nothing but (with a negative: 一つしかない = there is only one)
+言葉	noun	word, words; language
+下さい	verb	please (do), please give me (下さる)
+私達	pron	we, us
+教え	verb	teach, tell (stem of 教える); a teaching
+とって	particle	for, to (私にとって = for me); taking (取る)
+旅行	noun	trip, travel (旅行する = to travel)
+ちょっと	adv	a little, a bit; a moment; hey, excuse me
+していた	verb	was doing, were doing (する)
+すべて	noun	all, everything
+昨日	noun	yesterday
+なんで	adv	why, how come (casual)
+ては	particle	if, when (warns or forbids: 見てはいけない = must not look)
+イ	noun	-
+そこ	pron	there, that place (near you, or just mentioned)
+何も	adv	(not) anything, nothing (with a negative)
+結婚	noun	marriage (結婚する = to get married)
+聞	verb	hear, listen, ask (kanji in 聞く)
+いと	adv	-
+男	noun	man, male
+早	adj	early, fast (kanji in 早い)
+住	verb	live, reside (kanji in 住む)
+誰	pron	who
+以上	noun	more than, at least; above; that's all
+俺	pron	I, me (rough or casual, used by men)
+ただ	adv	only, just, simply; free of charge; however
+なも	particle	-
+をも	particle	even, also (を + も, marks the object)
+女性	noun	woman, female
+ゃ	particle	-
+変	adj	strange, odd
+しよう	verb	let's do, I'll do (する); in しようとする: try to do
+水	noun	water
+そして	conj	and, and then
+下	noun	under, below, bottom, down
+理解	noun	understanding (理解する = to understand)
+生活	noun	life, daily life, living (生活する = to live)
+どうして	adv	why; how
+世界	noun	world
+あれ	pron	that, that one over there; huh?, what?
+一緒に	adv	together, with
+意味	noun	meaning, sense (意味する = to mean)
+非常	adj	extreme, great (非常に = very, extremely); emergency
+による	particle	by, due to, according to; to depend on
+学生	noun	student (usually at university)
+ばい	particle	-
+作	verb	make (kanji in 作る to make); a work, a piece
+とした	verb	tried to, was about to (行こうとした = tried to go); made it, decided on (とする)
+一人	noun	one person; alone (一人で)
+出来	verb	can, be able to (stem of 出来る); result, quality
+おり	verb	be, be …ing (formal stem for いる: しており = is doing)
+一番	adv	most, best, number one
+見る	verb	to see, to look at, to watch
+いつも	adv	always, usually
+食べた	verb	ate (食べる)
+しく	verb	-
+したい	verb	want to do (する)
+父	noun	father (one's own)
+寝	verb	sleep, go to bed (stem of 寝る)
+どの	det	which
+とも	particle	both, all (二人とも = both people); with (と + も); of course!
+えた	verb	got, obtained (得る)
+後	noun	after, later; behind
+であり	verb	is, and … (formal, である)
+む	interj	-
+成功	noun	success (成功する = to succeed)
+良い	adj	good
+会社	noun	company, firm; office, work
+ニ	noun	-
+ったら	particle	if, when (verb ending: 行ったら = if you go); that …! (annoyed, after a name)
+マ	adj	-
+悪い	adj	bad; wrong, at fault
+道	noun	road, street, way
+氏	noun	Mr, Ms (formal, after a name); family, clan
+合	verb	fit, match, be right (kanji in 合う)
+最初	noun	beginning, first (最初に = at first)
+注意	noun	attention, care; warning (注意する = to be careful, to warn)
+計画	noun	plan (計画する = to plan)
+大きな	det	big, large
+たり	particle	doing things like … (食べたり飲んだり = eating, drinking and so on)
+場所	noun	place, location
+なります	verb	become, will become (polite, なる)
+ロ	noun	-
+来て	verb	coming; come and …; come! (来る)
+えな	noun	-
+病気	noun	illness, sickness, disease
+とす	verb	-
+今日は	interj	hello, good afternoon (こんにちは); as for today (今日 + は)
+着	verb	wear (kanji in 着る to wear); arrive (kanji in 着く to arrive)
+多い	adj	many, much, a lot
+母	noun	mother (one's own)
+わけ	noun	reason, meaning; in わけではない: it doesn't mean that
+はで	adj	flashy, showy (派手)
+犬	noun	dog
+たし	noun	-
+リア	noun	-
+はた	noun	flag (旗)
+次	noun	next, following
+来る	verb	to come
+言語	noun	language
+ド	noun	do (musical note)
+話す	verb	to speak, to talk
+とか	particle	such as, and so on, or something
+名前	noun	name
+飲	verb	drink (kanji in 飲む)
+試験	noun	exam, test
+せる	verb	make or let someone do (causative ending: 行かせる = make someone go)
+大学	noun	university, college
+いな	interj	-
+える	verb	to get, to obtain (得る)
+少年	noun	boy
+ずっと	adv	all the time, the whole time; by far, much (better etc.)
+出て	verb	going out, leaving; go out and … (出る)
+であった	verb	was, were (formal, である); met, came across (出会う)
+すれ	verb	do (in すれば = if one does) (する)
+通り	noun	street; as, in the way that (言う通り = as you say)
+上手	adj	good at, skilful
+欲し	adj	want (stem of 欲しい: 欲しがる = to want)
+関係	noun	relationship, connection (関係する = to be related)
+最近	adv	recently, lately
+夜	noun	night, evening
+一つ	num	one (thing)
+かの	det	that, the well-known (literary); in かのように: as if
+ながら	particle	while doing (食べながら = while eating); although
+伝	verb	tell, pass on (kanji in 伝える)
+回	noun	time, times (三回 = three times); round, episode
+事故	noun	accident
+できます	verb	can, is able to (polite, できる)
+心	noun	heart, mind
+対	prep	versus, against (3対2 = 3 to 2); pair
+さら	noun	plate, dish (皿); in さらに: furthermore
+出し	verb	take out, put out, send (stem of 出す); -だし: begin to
+出した	verb	took out, put out, sent (出す)
+誰も	pron	nobody, (not) anyone (with a negative); everyone
+聞いた	verb	heard, listened to; asked (聞く)
+力	noun	power, strength, force
+だが	conj	but, however
+信じ	verb	believe (stem of 信じる)
+高い	adj	high, tall; expensive
+家族	noun	family
+したら	verb	if one does, when one did (する)
+点	noun	point, dot; score, mark
+顔	noun	face
+だけど	conj	but, however (casual)
+金	noun	money; gold
+結果	noun	result, outcome
+いけない	adj	must not (見てはいけない = must not look); in なければいけない: must; bad
+違い	noun	difference; mistake
+息子	noun	son
+時代	noun	period, era, age
+医者	noun	doctor
+そ	pron	-
+かし	particle	-
+可能性	noun	possibility, chance, likelihood
+来た	verb	came (来る)
+動物	noun	animal
+バス	noun	bus; bath
+足	noun	foot, leg
+初めて	adv	for the first time
+はよ	adv	quickly, hurry up (casual or dialect for 早く)
+写真	noun	photo, picture
+人生	noun	life (a person's whole life)
+落ち	verb	fall, drop (stem of 落ちる)
+声	noun	voice
+十分	adj	enough, sufficient; ten minutes
+ドル	noun	dollar
+女の子	noun	girl
+はず	noun	should be, is expected to (来るはずだ = he should be coming)
+続	verb	continue (kanji in 続く and 続ける)
+だって	particle	even, too (私だって = even I); but, because (casual); I hear that
+なので	conj	because it is, so
+全く	adv	completely; (not) at all (with a negative); good grief!
+現在	noun	now, the present
+利用	noun	use (利用する = to use, to make use of)
+外	noun	outside
+ついて	particle	about, concerning (in について); attaching, following (つく)
+健康	noun	health; healthy
+良	adj	good (kanji in 良い)
+生まれ	verb	be born (stem of 生まれる); birth, birthplace
+朝	noun	morning
+猫	noun	cat
+駅	noun	station (train, underground)
+ハ	noun	-
+こんな	det	this kind of, like this
+頭	noun	head; mind, brains; counter for large animals
+あい	noun	love (愛)
+全部	noun	all, everything, the whole
+危険	adj	dangerous; danger
+近く	noun	near, nearby; nearly
+予定	noun	plan, schedule (予定がある = to have plans)
+じゃ	conj	well then; in じゃない: is not (casual では)
+みたい	adj	like, similar to; it seems (夢みたい = like a dream)
+さえ	particle	even; in さえ…ば: if only
+まって	verb	waiting; wait! (待つ)
+地域	noun	area, region
+説明	noun	explanation (説明する = to explain)
+ぞ	particle	strong sentence ending, I tell you! (rough, mostly men)
+体	noun	body
+お前	pron	you (rough or very familiar)
+やす	noun	-
+ばかり	particle	only, nothing but; just (done) (食べたばかり = have just eaten)
+質問	noun	question (質問する = to ask a question)
+食べる	verb	to eat
+町	noun	town
+がわ	noun	side (側)
+におい	noun	smell, scent
+得	verb	get, gain (stem of 得る); profit, advantage
+コンピュータ	noun	computer
+なし	noun	without, none (無し); pear (梨)
+ものを	noun	thing, things (もの + object marker を); although, if only
+生徒	noun	pupil, student (at school)
+ドア	noun	door
+運転	noun	driving (運転する = to drive)
+大変	adj	hard, tough, terrible; very
+川	noun	river
+上げ	verb	raise, lift, give (stem of 上げる)
+上に	adv	on, on top of, above; besides, as well as
+いなかった	verb	was not there (people, animals); was not …ing (after て) (いる)
+口	noun	mouth
+くない	adj	not (ending of い-adjectives: 高くない = not expensive)
+店	noun	shop, store, restaurant
+高	adj	high, tall, expensive (kanji in 高い); amount
+全て	noun	all, everything
+くらい	particle	about, approximately; to the extent that; dark (暗い)
+努力	noun	effort, hard work (努力する = to make an effort)
+以前	adv	before, formerly, previously
+使う	verb	to use
+失敗	noun	failure, mistake (失敗する = to fail)
+自由	noun	freedom; free
+通	verb	pass, go through, commute (kanji in 通る and 通う)
+わず	verb	-
+小さな	det	small, little
+語	noun	word; language (as an ending: 日本語 = Japanese)
+窓	noun	window
+後に	adv	after, later
+約束	noun	promise, appointment (約束する = to promise)
+んな	det	such, that kind of (casual for そんな)
+飛行機	noun	aeroplane, plane
+意見	noun	opinion
+研究	noun	research, study (研究する = to research)
+遅れ	noun	delay; be late (stem of 遅れる)
+買った	verb	bought (買う)
+立ち	verb	stand (stem of 立つ)
+やる	verb	to do (casual); to give (to a pet, plant or junior)
+東京	name	Tokyo
+難しい	adj	difficult, hard
+料理	noun	cooking, dish, food (料理する = to cook)
+一度	adv	once, one time
+ども	particle	plural or humble ending (私ども = we); in けれども: although
+きない	adj	-
+させる	verb	to make or let someone do (する)
+影響	noun	influence, effect (影響する = to affect)
+見える	verb	to be visible, can see; to look, to seem
+親	noun	parent
+大切	adj	important, precious
+買う	verb	to buy
+状態	noun	state, condition
+つい	adv	without meaning to, by mistake; just (つい最近 = just recently)
+歌	noun	song
+気持ち	noun	feeling, mood
+笑	verb	laugh, smile (kanji in 笑う); lol (in messages)
+有名	adj	famous, well-known
+すべき	verb	should do, ought to do (する + べき)
+関	noun	connection, concern (kanji in 関係, 関する); barrier
+書	verb	write (kanji in 書く); book, document
+音	noun	sound, noise
+来	verb	come (stem of 来る); next (来年 = next year)
+とり	noun	bird (鳥); take (stem of 取る)
+存在	noun	existence, being (存在する = to exist)
+特に	adv	especially, particularly
+心配	noun	worry, concern; worried (心配する = to worry)
+何時	pron	what time
+楽	adj	easy, comfortable; fun (kanji in 楽しい)
+まま	noun	as it is, unchanged, still (そのまま = as it is)
+のう	particle	right?, isn't it? (old-fashioned or dialect form of ね)
+うまく	adv	well, skilfully, smoothly (うまい)
+警察	noun	police
+食事	noun	meal (食事する = to have a meal)
+花	noun	flower
+両親	noun	parents
+買って	verb	buying; buy and … (買う)
+社会	noun	society
+考える	verb	to think, to consider
+ぜ	particle	casual emphatic sentence ending (行くぜ = let's go!; mostly men)
+今夜	noun	tonight, this evening
+電車	noun	train (electric)
+若	adj	young (kanji in 若い)
+出発	noun	departure (出発する = to depart, to leave)
+用	noun	business, something to do; for use as or by (子供用 = for children)
+読む	verb	to read
+ザ	particle	-
+最後	noun	last, end (最後に = finally)
+性	noun	sex, gender; nature; -ness, -ity (as an ending)
+クラス	noun	class
+死	noun	death
+なんか	particle	things like, such as (often scornful); something; somehow
+うと	noun	-
+経験	noun	experience (経験する = to experience)
+教育	noun	education
+昔	noun	long ago, the old days
+政府	noun	government
+内	noun	inside, within; among
+始めた	verb	began, started (始める)
+さま	noun	Mr, Mrs, Ms (very polite, after a name: 様)
+ぁ	particle	-
+ったく	interj	good grief!, honestly! (annoyed)
+都市	noun	city
+対する	verb	towards, against, regarding (in に対する)
+長い	adj	long
+風	noun	wind; style, manner (和風 = Japanese style)
+お母さん	noun	mother, mum
+鳥	noun	bird
+一生懸命	adv	as hard as one can, with all one's might
+州	noun	state, province (アメリカの州 = US state)
+聞き	verb	hear, listen, ask (stem of 聞く)
+男性	noun	man, male
+太陽	noun	the sun
+とし	noun	year, age (年)
+一部	noun	part, portion; one copy
+決して	adv	never, by no means (with a negative)
+間違い	noun	mistake, error
+飲み	verb	drink (stem of 飲む); drinking
+答え	noun	answer; answer (stem of 答える)
+アメリカ人	noun	American (person)
+決め	verb	decide (stem of 決める)
+うん	interj	yeah, uh-huh
+事実	noun	fact, truth
+選	verb	choose (kanji in 選ぶ); selection
+しまい	verb	end up doing, do completely (stem of しまう); end
+行動	noun	action, behaviour (行動する = to act)
+書いて	verb	writing; write and … (書く)
+どち	noun	-
+空	noun	sky; empty
+二人	noun	two people
+ホテル	noun	hotel
+娘	noun	daughter; girl
+引き	verb	pull (stem of 引く); discount (as an ending: 一割引き = 10% off)
+使用	noun	use (使用する = to use)
+座って	verb	sitting; sit and …; sit down! (座る)
+よかった	adj	was good (いい); thank goodness!, I'm glad
+引	verb	pull (kanji in 引く)
+歩	verb	walk (kanji in 歩く); step
+木	noun	tree; wood
+助け	noun	help; help, save (stem of 助ける)
+せな	noun	-
+一般的	adj	general, common
+おう	verb	to chase, to follow (追う); hey!, yeah! (rough, men)
+話した	verb	spoke, talked, told (話す)
+役	noun	role, part; in 役に立つ: to be useful
+限り	noun	limit; as long as, as far as
+翻訳	noun	translation (翻訳する = to translate)
+経済	noun	economy, economics
+大統領	noun	president (of a country)
+たって	verb	even if (食べたって = even if you eat); standing (立つ)
+相手	noun	partner, opponent, the other person
+ランド	noun	land (in names: ディズニーランド = Disneyland)
+探し	verb	look for, search (stem of 探す)
+いつ	adv	when
+山	noun	mountain; pile, heap
+持ち	verb	hold, have, carry (stem of 持つ)
+若い	adj	young
+からの	particle	from (から + の: 友達からの手紙 = a letter from a friend)
+妻	noun	wife
+つく	verb	to arrive (着く); to stick, to be attached (付く); to come on (lights)
+述	verb	state, mention (kanji in 述べる)
+急	adj	sudden, urgent; steep (急に = suddenly)
+雪	noun	snow
+病院	noun	hospital
+にや	particle	-
+身	noun	body, oneself (身につける = to wear, to acquire)
+戦争	noun	war
+書く	verb	to write
+度	noun	time, times (三度 = three times); degree (temperature, angle)
+能力	noun	ability
+書き	verb	write (stem of 書く)
+島	noun	island
+嫌い	adj	disliked, hated (犬が嫌いだ = I dislike dogs)
+乗り	verb	ride, get on (stem of 乗る)
+眠	verb	sleep (kanji in 眠る to sleep and 眠い sleepy)
+違う	verb	to be different; to be wrong; no, that's not it
+夏	noun	summer
+歩いて	verb	walking; on foot (歩く)
+スポーツ	noun	sport, sports
+かなり	adv	quite, fairly, considerably
+他人	noun	other people, stranger
+誰が	pron	who (as the subject: 誰 + が)
+何でも	pron	anything, everything
+幸せ	adj	happy; happiness
+やった	verb	did (やる); hooray!, I did it!
+色	noun	colour
+始め	noun	beginning, start; begin (stem of 始める)
+いわ	noun	rock (岩)
+連絡	noun	contact (連絡する = to get in touch)
+世紀	noun	century
+といって	conj	saying that … (と言って); that said, however
+思い出	noun	memory, recollection
+親切	adj	kind, helpful
+小説	noun	novel
+無	noun	nothing, nothingness; un-, without (as a beginning)
+美しい	adj	beautiful
+授業	noun	class, lesson
+種	noun	seed; kind, species
+いら	noun	-
+今度	noun	this time; next time
+働いて	verb	working; work and … (働く)
+集	verb	gather, collect (kanji in 集まる and 集める); collection
+服	noun	clothes
+はっきり	adv	clearly
+テーブル	noun	table
+明らか	adj	clear, obvious
+嘘	noun	lie; no way!, you're kidding!
+活動	noun	activity (活動する = to be active)
+かかわらず	conj	in にもかかわらず: despite, although; in にかかわらず: regardless of
+選手	noun	player, athlete
+正しい	adj	right, correct
+確か	adj	certain, sure; if I remember correctly
+文	noun	sentence; writing, text
+ネット	noun	the internet, the net; net
+残	verb	remain, leave behind (kanji in 残る and 残す)
+お父さん	noun	father, dad
+万	num	ten thousand, 10,000
+絶対	adv	absolutely, definitely
+座	verb	sit (kanji in 座る); seat
+疲れ	verb	get tired (stem of 疲れる); tiredness
+大好き	adj	loved, favourite (犬が大好きだ = I love dogs)
+離れ	verb	separate, leave, be apart (stem of 離れる)
+知り	verb	know, learn of (stem of 知る)
+長	noun	chief, head (as an ending: 社長 = company president); long (kanji in 長い)
+反対	noun	opposite; opposition (反対する = to oppose)
+円	noun	yen; circle
+先	noun	ahead, first, before; tip, end
+のみ	particle	only; drink (stem of 飲む)
+表現	noun	expression (表現する = to express)
+参加	noun	participation (参加する = to take part, to join)
+レストラン	noun	restaurant
+しまう	verb	to end up doing, to do completely (after て); to put away
+元気	adj	well, healthy, lively
+午後	noun	afternoon, p.m.
+所	noun	place
+今年	noun	this year
+出席	noun	attendance (出席する = to attend)
+おかげ	noun	thanks to (おかげで = thanks to)
+以外	noun	except, other than
+曲	noun	piece of music, song, tune; bend (kanji in 曲がる)
+ぐらい	particle	about, approximately; to the extent that
+道路	noun	road
+歴史	noun	history
+とが	noun	-
+といった	particle	such as, like; said that … (と言った)
+したり	verb	doing things like … (する)
+自転車	noun	bicycle
+やり	verb	do (stem of やる); way of doing (やり方 = how to do it)
+宿題	noun	homework
+確認	noun	confirmation, check (確認する = to confirm, to check)
+ばら	noun	rose

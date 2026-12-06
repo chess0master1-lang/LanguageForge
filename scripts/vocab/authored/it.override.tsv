@@ -1,6 +1,642 @@
 # it: very common words whose dictionary glosses lead with a rare or grammatical-description sense. Authored for
 # LanguageForge, awaiting native-speaker review. These replace the dictionary entries for the listed words only.
 a	prep	to, at, in
-ha	verb	has (form of avere, to have)
 di	prep	of, from
-da	prep	from, by; at (someone's place)
+è	verb	he/she/it is; you are (formal) (essere)
+non	adv	not; makes a verb negative (non so = I don't know)
+il	article	the (masculine singular)
+che	conj	that; who, which; what; than
+ha	verb	he/she/it has; you have (formal) (avere)
+in	prep	in; to; into; by (in treno = by train)
+per	prep	for; in order to; through
+sono	verb	I am; they are (essere)
+e	conj	and
+io	pron	I
+mi	pron	me, to me; myself
+i	article	the (masculine plural)
+si	pron	himself, herself, itself, themselves; each other; one, people (si dice = people say)
+con	prep	with
+ho	verb	I have (avere)
+da	prep	from; by; since, for (time); at (someone's place)
+lei	pron	she; her; you (formal)
+più	adv	more; most; plus; (with non) no longer
+era	verb	he/she/it was (essere); era, age
+questo	det	this; this one
+della	prep	of the (di + la); some
+molto	adv	very; a lot, much; many
+sua	det	his, her, its; your (formal) (feminine of suo)
+suo	det	his, her, its; your (formal)
+come	adv	how; like, as
+perché	conj	why; because
+dei	prep	of the (di + i); some
+detto	verb	said, told (dire); called, known as
+mio	det	my; mine
+alla	prep	to the, at the (a + la)
+vero	adj	true, real; truth
+sta	verb	he/she/it is, stays (stare); sta leggendo = is reading
+questa	det	this; this one (feminine of questo)
+mia	det	my; mine (feminine of mio)
+mai	adv	never; ever
+hanno	verb	they have (avere)
+noi	pron	we; us
+se	conj	if; whether
+cosa	noun	thing; what?
+voi	pron	you (plural)
+casa	noun	house, home
+ancora	adv	still; yet; again; more
+stato	verb	been (essere, stare); state, condition; country
+sei	verb	you are (essere); six
+piace	verb	is pleasing (piacere); mi piace = I like it
+hai	verb	you have (avere)
+me	pron	me
+o	conj	or
+ti	pron	you, to you; yourself (singular informal)
+voglio	verb	I want (volere)
+nella	prep	in the (in + la)
+quando	conj	when
+tu	pron	you (singular informal)
+ad	prep	to, at, in (a before a vowel)
+avete	verb	you (plural) have (avere)
+qui	adv	here
+sia	verb	be, is (subjunctive of essere); sia ... sia = both ... and
+tutti	pron	everyone, everybody; all (plural of tutto)
+fatto	verb	done, made (fare); fact
+così	adv	so; like this, this way
+può	verb	he/she/it can; you can (formal) (potere)
+solo	adv	only, just; alone
+siete	verb	you (plural) are (essere)
+tutto	pron	everything; all, whole
+dove	adv	where
+su	prep	on; about; up
+vi	pron	you, to you; yourselves (plural)
+posso	verb	I can, I may (potere)
+abbiamo	verb	we have (avere)
+quello	det	that; that one
+anche	adv	also, too; even
+ma	conj	but
+siamo	verb	we are (essere)
+ora	adv	now; hour; time
+visto	verb	seen (vedere); visa
+penso	verb	I think (pensare)
+sto	verb	I am, I stay (stare); sto leggendo = I am reading
+prima	adv	before; earlier; first
+bisogno	noun	need; avere bisogno di = to need
+parte	noun	part; side; he/she/it leaves (partire)
+tempo	noun	time; weather
+stata	verb	been (feminine) (essere, stare)
+libro	noun	book
+disse	verb	he/she said (dire)
+lavoro	noun	work, job; I work (lavorare)
+vuole	verb	he/she/it wants; you want (formal) (volere)
+c'è	verb	there is (esserci)
+bene	adv	well; fine, OK; good
+erano	verb	they were (essere)
+suoi	det	his, her, its; your (formal) (masculine plural of suo)
+farlo	verb	to do it, to make it (fare + lo)
+tuo	det	your, yours (singular informal)
+qualcosa	pron	something; anything
+so	verb	I know (sapere)
+aveva	verb	he/she/it had (avere)
+davvero	adv	really, truly
+persone	noun	people (plural of persona)
+francese	adj	French; French person; French language
+favore	noun	favour; per favore = please
+anni	noun	years (plural of anno)
+fa	verb	he/she/it does, makes (fare); ago (due anni fa = two years ago)
+li	pron	them (masculine)
+tra	prep	between, among; in (tra un'ora = in an hour)
+troppo	adv	too; too much; too many
+te	pron	you (singular informal, after a preposition or for emphasis)
+tua	det	your, yours (feminine of tuo)
+giorno	noun	day
+sembra	verb	he/she/it seems, looks (sembrare)
+quella	det	that; that one (feminine of quello)
+spesso	adv	often; thick
+molti	det	many, a lot of (masculine plural of molto)
+devo	verb	I must, I have to (dovere)
+voleva	verb	he/she/it wanted (volere)
+deve	verb	he/she/it must, has to; you must (formal) (dovere)
+piacere	verb	to be pleasing (mi piace = I like it); pleasure; nice to meet you
+vita	noun	life; waist
+dopo	prep	after; later, afterwards
+stati	verb	been (plural) (essere, stare); states
+dice	verb	he/she/it says; you say (formal) (dire)
+senza	prep	without
+sa	verb	he/she/it knows; you know (formal) (sapere)
+scuola	noun	school
+ero	verb	I was (essere)
+sulla	prep	on the; about the (su + la)
+già	adv	already
+nuovo	adj	new
+dire	verb	to say, to tell
+felice	adj	happy
+sarà	verb	he/she/it will be (essere)
+cane	noun	dog
+nessuno	pron	nobody, no one; no, not any
+letto	noun	bed; read (past participle of leggere)
+quel	det	that (quello before a masculine noun)
+stava	verb	he/she/it was, was staying (stare); stava leggendo = was reading
+ciò	pron	this, that; ciò che = what
+possono	verb	they can (potere)
+cose	noun	things (plural of cosa)
+niente	pron	nothing; anything (after non)
+riesco	verb	I manage, I am able (riuscire)
+padre	noun	father
+volta	noun	time, occasion (una volta = once)
+vostro	det	your, yours (plural)
+soldi	noun	money
+fu	verb	he/she/it was (past historic of essere)
+macchina	noun	car; machine
+state	verb	you (plural) are, stay (stare); been (feminine plural)
+puoi	verb	you can (potere)
+nulla	pron	nothing; anything (after non)
+modo	noun	way, manner
+miei	det	my, mine (masculine plural of mio)
+veramente	adv	really, truly; actually
+comprato	verb	bought (comprare)
+tutte	det	all, every (feminine plural of tutto)
+secondo	adj	second; according to (secondo me = in my opinion)
+vostra	det	your, yours (plural) (feminine of vostro)
+andato	verb	gone (andare)
+volte	noun	times, occasions (plural of volta); a volte = sometimes
+altri	det	other; others (masculine plural of altro)
+stanza	noun	room
+stai	verb	you are, you stay (stare); come stai? = how are you?
+problema	noun	problem
+momento	noun	moment
+madre	noun	mother
+piacciono	verb	are pleasing (piacere); mi piacciono = I like them
+sue	det	his, her, its; your (formal) (feminine plural of suo)
+dovuto	verb	had to (past participle of dovere); due, owed
+amo	verb	I love (amare)
+dato	verb	given (dare); piece of data
+computer	noun	computer
+notte	noun	night
+festa	noun	party; holiday, celebration
+mondo	noun	world
+questi	det	these (masculine plural of questo)
+potrebbe	verb	he/she/it could, might (potere)
+queste	det	these (feminine plural of questo)
+cibo	noun	food
+nei	prep	in the (in + i)
+vuoi	verb	you want (volere)
+altro	det	other, another; something else
+dovrebbe	verb	he/she/it should (dovere)
+fino	prep	until, as far as (fino a)
+paese	noun	country; village, small town
+molte	det	many, a lot of (feminine plural of molto)
+libri	noun	books (plural of libro)
+va	verb	he/she/it goes (andare); va bene = OK
+presto	adv	soon; early; quickly
+perso	verb	lost (perdere)
+nuova	adj	new (feminine of nuovo)
+lì	adv	there
+amici	noun	friends (plural of amico)
+pensa	verb	he/she thinks; think! (pensare)
+sicuro	adj	sure, certain; safe
+famiglia	noun	family
+appena	adv	just, only just; as soon as; hardly
+fuori	adv	outside, out
+primo	adj	first
+fosse	verb	were, was (subjunctive of essere); se fosse = if he/she/it were
+sarebbe	verb	he/she/it would be (essere)
+stanno	verb	they are, they stay (stare); stanno leggendo = they are reading
+qual	pron	which, what (qual è? = what is?) (quale)
+caffè	noun	coffee; café
+chiesto	verb	asked (chiedere)
+fine	noun	end; fine, thin
+musica	noun	music
+successo	verb	happened (succedere); success
+genitori	noun	parents (plural of genitore)
+avuto	verb	had (past participle of avere)
+preso	verb	taken (prendere)
+possiamo	verb	we can (potere)
+mangiato	verb	eaten (mangiare)
+piuttosto	adv	rather, quite; instead
+grado	noun	degree; level; essere in grado di = to be able to
+circa	adv	about, approximately
+viene	verb	he/she/it comes (venire)
+avrebbe	verb	he/she/it would have (avere)
+aver	verb	to have (short for avere)
+alcuni	det	some, a few (masculine)
+durante	prep	during
+via	adv	away; street, road
+qualche	det	some, a few (with a singular noun: qualche giorno = a few days)
+posto	noun	place; seat; job
+pensavo	verb	I thought, I was thinking (pensare)
+lavorare	verb	to work
+facendo	verb	doing, making (fare)
+storia	noun	story; history
+però	conj	but, however
+quindi	conj	so, therefore; then
+mentre	conj	while; whereas
+stesso	adj	same; myself, yourself, himself (emphasis)
+porta	noun	door; he/she/it brings, carries (portare)
+cani	noun	dogs (plural of cane)
+mie	det	my, mine (feminine plural of mio)
+treno	noun	train
+importante	adj	important
+leggere	verb	to read
+potete	verb	you (plural) can (potere)
+lingua	noun	language; tongue
+sotto	prep	under, below; down
+fratello	noun	brother
+dobbiamo	verb	we must, we have to (dovere)
+sola	adj	alone; only, single (feminine of solo)
+aiutare	verb	to help
+imparare	verb	to learn
+persona	noun	person
+contro	prep	against
+rispetto	noun	respect; rispetto a = compared to
+chiave	noun	key
+trovato	verb	found (trovare)
+piano	noun	floor, storey; plan; piano; (adverb) slowly, softly
+amico	noun	friend (male)
+difficile	adj	difficult, hard
+dai	prep	from the, by the (da + i); come on!; you give (dare)
+alcune	det	some, a few (feminine)
+parlato	verb	spoken, talked (parlare)
+proprio	adv	really, exactly, just; one's own
+altre	det	other; others (feminine plural of altro)
+figlio	noun	son; child
+abbastanza	adv	enough; quite, fairly
+sorella	noun	sister
+soltanto	adv	only, just
+polizia	noun	police
+male	adv	badly; unwell; evil, harm; pain
+volete	verb	you (plural) want (volere)
+bambini	noun	children (plural of bambino)
+nostra	det	our, ours (feminine of nostro)
+buona	adj	good (feminine of buono)
+venire	verb	to come
+terra	noun	earth, land; ground, soil
+abbia	verb	have, has (subjunctive of avere)
+insegnante	noun	teacher
+avevo	verb	I had (avere)
+pizza	noun	pizza
+gatto	noun	cat
+piedi	noun	feet (plural of piede); in piedi = standing; a piedi = on foot
+sento	verb	I hear; I feel (sentire)
+possibile	adj	possible
+tipo	noun	type, kind; guy
+capelli	noun	hair (on the head)
+cercando	verb	looking for; trying (cercare)
+dovete	verb	you (plural) must, have to (dovere)
+guerra	noun	war
+latte	noun	milk
+spero	verb	I hope (sperare)
+vive	verb	he/she/it lives (vivere)
+tanto	adv	so much, a lot; so; so many
+vino	noun	wine
+sole	noun	sun
+parla	verb	he/she speaks, talks; speak! (parlare)
+facile	adj	easy
+uomo	noun	man; human being
+forte	adj	strong; loud; hard
+telefono	noun	telephone, phone
+sembrava	verb	he/she/it seemed, looked (sembrare)
+tutta	det	all, whole (feminine of tutto)
+odio	noun	hatred; I hate (odiare)
+animali	noun	animals (plural of animale)
+devi	verb	you must, you have to (dovere)
+buon	adj	good (buono before a masculine noun)
+meno	adv	less; least; minus
+sentito	verb	heard; felt (sentire)
+scarpe	noun	shoes (plural of scarpa)
+numero	noun	number
+chiamato	verb	called (chiamare)
+scritto	verb	written (scrivere)
+viaggio	noun	trip, journey
+problemi	noun	problems (plural of problema)
+finito	verb	finished (finire)
+avrei	verb	I would have (avere)
+aspettare	verb	to wait, to wait for
+volevo	verb	I wanted (volere)
+riesce	verb	he/she/it manages, is able (riuscire)
+vista	noun	sight, view; seen (feminine) (vedere)
+mano	noun	hand
+gran	adj	great, big (short for grande)
+ragione	noun	reason; avere ragione = to be right
+pane	noun	bread
+solamente	adv	only, just
+poi	adv	then, afterwards, later
+carne	noun	meat; flesh
+stessa	adj	same; myself, yourself, herself (feminine of stesso)
+fece	verb	he/she/it did, made (fare)
+verso	prep	towards; around (a time); verse
+ed	conj	and (e before a vowel)
+lunedì	noun	Monday
+tardi	adv	late
+tè	noun	tea
+parole	noun	words (plural of parola)
+seguito	verb	followed (seguire); in seguito = later
+dollari	noun	dollars (plural of dollaro)
+dovrei	verb	I should (dovere)
+giovane	adj	young; young person
+giocare	verb	to play (a game or sport)
+bravo	adj	good, skilled, clever; well done!
+un'altra	det	another, another one (feminine)
+sai	verb	you know (sapere)
+probabilmente	adv	probably
+parola	noun	word
+inglese	adj	English; English person; English language
+caso	noun	case; chance; per caso = by chance
+oltre	prep	beyond; over, more than; besides
+negli	prep	in the (in + gli)
+serve	verb	is needed, is useful; he/she serves (servire)
+deciso	verb	decided (decidere); determined
+cena	noun	dinner, evening meal
+provato	verb	tried; felt (provare)
+scorso	adj	last, past (l'anno scorso = last year)
+base	noun	base, basis
+amica	noun	friend (female)
+andando	verb	going (andare)
+conosco	verb	I know (a person or place) (conoscere)
+faccia	noun	face; do, make (subjunctive of fare)
+mani	noun	hands (plural of mano)
+scorsa	adj	last, past (la settimana scorsa = last week) (feminine of scorso)
+biblioteca	noun	library
+alto	adj	tall, high; loud
+maggior	adj	greater; la maggior parte = most (short for maggiore)
+dalle	prep	from the, by the (da + le)
+aiuto	noun	help; I help (aiutare)
+intenzione	noun	intention
+pensi	verb	you think (pensare)
+poco	adv	little, not much; not very; few
+sapere	verb	to know; to know how to
+lasciato	verb	left; let (lasciare)
+ama	verb	he/she loves (amare)
+occupato	adj	busy; occupied, taken
+vivere	verb	to live
+sarò	verb	I will be (essere)
+studenti	noun	students (plural of studente)
+pensate	verb	you (plural) think (pensare)
+finestra	noun	window
+andata	verb	gone (feminine) (andare); outward journey
+gente	noun	people
+sapeva	verb	he/she knew (sapere)
+stiamo	verb	we are, we stay (stare); stiamo leggendo = we are reading
+forse	adv	maybe, perhaps
+mele	noun	apples (plural of mela)
+dovremmo	verb	we should (dovere)
+stavo	verb	I was, I was staying (stare); stavo leggendo = I was reading
+avevano	verb	they had (avere)
+suonare	verb	to play (an instrument); to ring, to sound
+solito	adj	usual; di solito = usually
+bella	adj	beautiful, nice (feminine of bello)
+mangia	verb	he/she/it eats; eat! (mangiare)
+ristorante	noun	restaurant
+riguardo	noun	regard, respect; riguardo a = about, regarding
+grandi	adj	big, large; great (plural of grande)
+quante	det	how many (feminine plural of quanto)
+corso	noun	course; run (past participle of correre); in corso = in progress
+inoltre	adv	also, besides, moreover
+strada	noun	road, street; way
+morte	noun	death; dead (feminine plural of morto)
+dissero	verb	they said (dire)
+credo	verb	I believe, I think (credere)
+dovresti	verb	you should (dovere)
+dormire	verb	to sleep
+nuotare	verb	to swim
+dare	verb	to give
+sicura	adj	sure, certain; safe (feminine of sicuro)
+insieme	adv	together; whole, set
+ritardo	noun	delay; in ritardo = late
+testa	noun	head
+fanno	verb	they do, they make (fare)
+andate	verb	you (plural) go (andare); gone (feminine plural)
+sapete	verb	you (plural) know (sapere)
+stasera	adv	this evening, tonight
+passato	noun	past; passed, spent (past participle of passare)
+bevuto	verb	drunk (past participle of bere)
+gatti	noun	cats (plural of gatto)
+stazione	noun	station
+attenzione	noun	attention; careful!
+seconda	adj	second (feminine of secondo)
+allo	prep	to the, at the (a + lo)
+dichiarato	verb	declared, stated (dichiarare)
+domanda	noun	question; request, application
+morto	adj	dead; died (past participle of morire)
+idea	noun	idea
+regalo	noun	present, gift
+vedo	verb	I see (vedere)
+zucchero	noun	sugar
+conosce	verb	he/she knows (a person or place) (conoscere)
+neve	noun	snow
+auto	noun	car
+governo	noun	government
+uomini	noun	men (plural of uomo)
+diversi	adj	different; several (masculine plural of diverso)
+errore	noun	mistake, error
+sapevo	verb	I knew (sapere)
+bambino	noun	child, little boy; baby
+venuto	verb	come (past participle of venire)
+quanti	det	how many (masculine plural of quanto)
+stia	verb	be, is, stay (subjunctive of stare)
+diventare	verb	to become
+causa	noun	cause; a causa di = because of
+donne	noun	women (plural of donna)
+diverse	adj	different; several (feminine plural of diverso)
+classe	noun	class; classroom
+portato	verb	brought, carried; worn (portare)
+preferito	adj	favourite; preferred (preferire)
+dieci	num	ten
+agli	prep	to the, at the (a + gli)
+fai	verb	you do, you make (fare)
+prossimo	adj	next
+luce	noun	light
+usare	verb	to use
+siano	verb	be, are (subjunctive of essere)
+iniziato	verb	begun, started (iniziare)
+quelle	det	those (feminine plural of quello)
+punto	noun	point; full stop, dot
+periodo	noun	period, time
+uova	noun	eggs (plural of uovo)
+attraverso	prep	through, across
+secolo	noun	century
+farà	verb	he/she/it will do, will make (fare)
+vado	verb	I go, I am going (andare)
+tuoi	det	your, yours (masculine plural of tuo)
+studio	noun	study; office, studio; I study (studiare)
+giusto	adj	right, correct; fair
+dica	verb	say, tell (subjunctive and formal command of dire)
+fiori	noun	flowers (plural of fiore)
+tue	det	your, yours (feminine plural of tuo)
+dite	verb	you (plural) say (dire)
+dispiace	verb	mi dispiace = I'm sorry (dispiacere)
+gioco	noun	game; I play (giocare)
+cercato	verb	looked for; tried (cercare)
+squadra	noun	team; squad
+quali	det	which, what (plural of quale)
+prossima	adj	next (feminine of prossimo)
+nostri	det	our, ours (masculine plural of nostro)
+messo	verb	put (past participle of mettere)
+camera	noun	room, bedroom
+chiama	verb	he/she calls; call! (chiamare); si chiama = his/her name is
+eravamo	verb	we were (essere)
+ore	noun	hours (plural of ora); alle ore due = at two o'clock
+venne	verb	he/she/it came (venire)
+piacerebbe	verb	mi piacerebbe = I would like (piacere)
+minuti	noun	minutes (plural of minuto)
+informazioni	noun	information (plural of informazione)
+milioni	noun	millions (plural of milione)
+d'accordo	adv	in agreement; agreed, OK; essere d'accordo = to agree
+foto	noun	photo, picture
+cucina	noun	kitchen; cooking, cuisine; he/she cooks (cucinare)
+stare	verb	to be (health, position); to stay; stare + -ando/-endo = to be doing
+occhi	noun	eyes (plural of occhio)
+figli	noun	children; sons (plural of figlio)
+fatta	verb	done, made (feminine) (fare)
+torta	noun	cake; pie, tart
+risposta	noun	answer, reply
+negozio	noun	shop, store
+devono	verb	they must, they have to (dovere)
+vinto	verb	won (vincere)
+quelli	det	those (masculine plural of quello)
+lingue	noun	languages; tongues (plural of lingua)
+pranzo	noun	lunch
+vengono	verb	they come (venire)
+esempio	noun	example; per esempio = for example
+ricevuto	verb	received (ricevere)
+arrivato	verb	arrived (arrivare)
+pronto	adj	ready; hello? (on the phone)
+cantare	verb	to sing
+chitarra	noun	guitar
+assieme	adv	together
+mercato	noun	market
+pensava	verb	he/she thought, was thinking (pensare)
+sentiva	verb	he/she heard; felt (sentire)
+completamente	adv	completely
+politica	noun	politics; policy; political (feminine of politico)
+calcio	noun	football, soccer; kick
+sistema	noun	system
+vogliono	verb	they want (volere)
+entrare	verb	to enter, to go in, to come in
+borsa	noun	bag, handbag; stock exchange
+età	noun	age
+dentro	adv	inside, in
+sopra	prep	over, above, on top of
+prezzo	noun	price
+provare	verb	to try; to feel; to try on
+genere	noun	kind, type; gender; genre
+chiese	verb	he/she asked (chiedere); churches (plural of chiesa)
+legge	noun	law; he/she reads (leggere)
+acqua	noun	water
+luna	noun	moon
+furono	verb	they were (past historic of essere)
+isole	noun	islands (plural of isola)
+andiamo	verb	we go; let's go (andare)
+chiedo	verb	I ask (chiedere)
+intelligente	adj	intelligent, clever
+passare	verb	to pass; to spend (time); to come by
+dottore	noun	doctor
+capo	noun	boss, head, chief
+vivo	adj	alive; I live (vivere)
+potresti	verb	you could (potere)
+tratta	verb	he/she/it treats, deals with (trattare); si tratta di = it is about
+voce	noun	voice; rumour
+figlia	noun	daughter
+nello	prep	in the (in + lo)
+potrei	verb	I could, I might (potere)
+piccola	adj	small, little (feminine of piccolo)
+abita	verb	he/she lives, resides (abitare)
+visitare	verb	to visit (a place); to examine (a patient)
+dicono	verb	they say (dire)
+diede	verb	he/she/it gave (dare)
+possibilità	noun	possibility; chance, opportunity
+basta	verb	it is enough (bastare); enough!, stop!
+davanti	adv	in front; davanti a = in front of
+vostri	det	your, yours (plural) (masculine plural of vostro)
+amiche	noun	friends (female) (plural of amica)
+piaceva	verb	was pleasing (piacere); mi piaceva = I liked it
+semplice	adj	simple
+guidare	verb	to drive; to guide, to lead
+banca	noun	bank
+colazione	noun	breakfast
+riso	noun	rice; laughter
+andò	verb	he/she/it went (andare)
+dovreste	verb	you (plural) should (dovere)
+sbagliato	adj	wrong, incorrect
+usato	verb	used (usare); second-hand
+parco	noun	park
+lavora	verb	he/she works (lavorare)
+signor	noun	Mr (short for signore)
+riusciva	verb	he/she/it managed, was able (riuscire)
+situazione	noun	situation
+mondiale	adj	world, worldwide; i Mondiali = the World Cup
+vostre	det	your, yours (plural) (feminine plural of vostro)
+pioggia	noun	rain
+lasciare	verb	to leave; to let, to allow
+cavallo	noun	horse
+aspetto	verb	I wait, I am waiting (aspettare); appearance; aspect
+nato	verb	born (nascere)
+avanti	adv	forward, ahead; come in!
+divertente	adj	funny; fun, entertaining
+marito	noun	husband
+controllo	noun	control; check; I check (controllare)
+spazio	noun	space; room
+poteva	verb	he/she/it could, was able (potere)
+voglia	noun	desire, wish; avere voglia di = to feel like
+cuore	noun	heart
+sangue	noun	blood
+gruppo	noun	group; band
+nuove	adj	new (feminine plural of nuovo)
+dolore	noun	pain; sorrow, grief
+occhiali	noun	glasses, spectacles
+partire	verb	to leave, to depart; to start
+vogliamo	verb	we want (volere)
+compleanno	noun	birthday
+presente	adj	present; the present
+presidente	noun	president; chairperson
+veloce	adj	fast, quick
+fuoco	noun	fire
+ghiaccio	noun	ice
+chiedere	verb	to ask; to ask for
+almeno	adv	at least
+sentire	verb	to hear; to feel; to smell
+anno	noun	year
+importa	verb	it matters (importare); non importa = it doesn't matter
+forma	noun	form, shape
+ucciso	verb	killed (uccidere)
+semplicemente	adv	simply, just
+neanche	adv	not even; neither, not either
+sé	pron	himself, herself, itself, themselves, oneself (after a preposition)
+programma	noun	programme, program; plan
+qualunque	det	any; whatever, whichever
+entrambe	pron	both (feminine)
+felici	adj	happy (plural of felice)
+pronta	adj	ready (feminine of pronto)
+portare	verb	to bring, to carry, to take; to wear
+cambiato	verb	changed (cambiare)
+alta	adj	tall, high (feminine of alto)
+prestito	noun	loan; prendere in prestito = to borrow
+tavolo	noun	table
+molta	det	much, a lot of (feminine of molto)
+esattamente	adv	exactly
+ritorno	noun	return
+chiamata	noun	call; called (feminine) (chiamare)
+cambiare	verb	to change; to exchange
+sanno	verb	they know (sapere)
+senso	noun	sense; meaning; direction
+consiglio	noun	advice, piece of advice; council; I recommend (consigliare)
+spiaggia	noun	beach
+subito	adv	immediately, right away
+gatta	noun	female cat
+maggiore	adj	greater, bigger; older, elder; major
+stavano	verb	they were, were staying (stare); stavano leggendo = they were reading
+vestiti	noun	clothes
+punti	noun	points (plural of punto); stitches
+potrebbero	verb	they could, they might (potere)
+velocità	noun	speed
+miglia	noun	miles (plural of miglio)
+faccio	verb	I do, I make (fare)
+andrò	verb	I will go (andare)
+stanco	adj	tired
+vecchio	adj	old; old man
+venuta	verb	come (feminine) (venire); coming, arrival
+fame	noun	hunger; avere fame = to be hungry
+triste	adj	sad
+com'è	verb	what is he/she/it like?; how is...? (come + è)
+leggi	noun	laws (plural of legge); you read, read! (leggere)
+sito	noun	site; website
+ricco	adj	rich, wealthy

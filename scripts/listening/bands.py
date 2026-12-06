@@ -32,6 +32,7 @@ def abugida(text):
 
 
 BANDS = ['A1', 'A2', 'B1', 'B2', 'C1']
+TAUGHT = json.load(open(os.environ['LF_TAUGHT'], encoding='utf-8')) if os.environ.get('LF_TAUGHT') else {}   # scripts/listening/taught.mjs
 LEN_WORDS = [(5, 'A1'), (8, 'A2'), (11, 'B1'), (15, 'B2')]        # words
 LEN_CHARS = [(15, 'A1'), (25, 'A2'), (40, 'B1'), (60, 'B2')]      # letters, scripts without word spaces
 
@@ -44,6 +45,12 @@ class Bander:
         if os.path.exists(p):
             for w in json.load(open(p, encoding='utf-8'))['words']:
                 self.level.setdefault(w[0].lower(), w[3])
+        self.taught = bool(TAUGHT.get(cid))
+        if cid == 'vi':   # tokens are syllables: grade the parts of listed compounds too
+            for w, b in list(self.level.items()):
+                for t in tokens(w): self.level.setdefault(t, b)
+        for w, b in TAUGHT.get(cid, {}).items():   # the list leaves out what the course teaches (jag, är, inte): the easiest words
+            if b in BANDS and BANDS.index(b) < BANDS.index(self.level.get(w, 'C1')) or w not in self.level: self.level[w] = b if b in BANDS else 'C1'
         self.coverage = None
         self.unknown_counts = True
         self.has_list = bool(self.level) and not chars   # letter-counted scripts have no word boundaries to look up; calibrate() may switch this off
@@ -103,4 +110,4 @@ class Bander:
 
     def basis(self):
         if not self.has_list: return 'sentence length only (the core-word list covers too little of this corpus)'
-        return f'sentence length and word frequency (core-word list, {round(100 * self.coverage)}% token coverage)' if self.coverage is not None else 'sentence length and word frequency (core-word list)'
+        return f'sentence length and word frequency (core-word list{" and taught words" if self.taught else ""}, {round(100 * self.coverage)}% token coverage)' if self.coverage is not None else 'sentence length and word frequency (core-word list)'

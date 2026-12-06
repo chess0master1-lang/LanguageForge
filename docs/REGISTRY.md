@@ -14,13 +14,13 @@ Generated 2026-12-06 by `scripts/report/registry.mjs` from the shipped data. Sta
 - educationally validated: **0**
 - Major languages with any C2 units: **25 of 25**
 - Skill readiness (✓ across languages): speaking 178, listening 109, reading 226, writing 359, grammar 179, vocabulary 173
-- Generated from verified data (counted apart from authored lessons): 5,869 pattern units, 4,854 topic units, 11,370 reading passages, 2,457 forms units, 770 sounds units, 900 everyday units, 15,579 comprehension units, 230 language profiles (WALS/Grambank)
-- Instruction before assessment: every unit's first lesson teaches in 359 of 359 courses (lowest share 100%); 32,470 of 32,470 generated units open with an explanation lesson; 230 generated pathways begin with the language profile
+- Generated from verified data (counted apart from authored lessons): 5,869 pattern units, 4,854 topic units, 11,370 reading passages, 2,457 forms units, 773 sounds units, 900 everyday units, 15,579 comprehension units, 230 language profiles (WALS/Grambank)
+- Instruction before assessment: every unit's first lesson teaches in 359 of 359 courses (lowest share 100%); 32,476 of 32,476 generated units open with an explanation lesson; 230 generated pathways begin with the language profile
 - Model-assisted units (curriculum factory, every string attested in licensed corpora, awaiting native-speaker review): 2,304 in 165 courses
 - Reserved examination material (never shown in lessons): 156,762 sentences; full A1–C1 papers possible in 116 courses, at least short papers in 119
 - Shared writing/speaking task path: 60 writing and 50 speaking tasks, A1–C1, with rubrics (every course)
-- Storage attributable to language data: **0.81 GB** of the 200 GB ceiling
-- **A0–C1 complete across every level and skill (instruction, practice and assessment in every cell): 23 of 379**
+- Storage attributable to language data: **0.82 GB** of the 200 GB ceiling
+- **A0–C1 complete across every level and skill (instruction, practice and assessment in every cell): 24 of 379**
 
 ## A0–C1 level × skill matrix (languages with the cell covered)
 
@@ -28,12 +28,12 @@ A cell is covered only when the shipped data has instruction (i), practice (p) a
 
 | Level | script | pronunciation | vocabulary | speaking | listening | reading | writing | grammar | culture | register |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| A0 | 289 | 124 | 182 | — | — | — | — | — | — | — |
-| A1 | — | 100 | 197 | 129 | 36 | 111 | 125 | 201 | 148 | 359 |
-| A2 | — | 169 | 152 | 116 | 39 | 112 | 117 | 156 | 158 | 155 |
+| A0 | 289 | 125 | 182 | — | — | — | — | — | — | — |
+| A1 | — | 101 | 197 | 129 | 36 | 111 | 125 | 201 | 148 | 359 |
+| A2 | — | 169 | 152 | 116 | 39 | 112 | 117 | 156 | 159 | 155 |
 | B1 | — | 153 | 182 | 159 | 44 | 204 | 161 | 168 | 163 | 150 |
 | B2 | — | 131 | 143 | 158 | 100 | 202 | 159 | 175 | 155 | 139 |
-| C1 | — | 124 | 115 | 154 | 97 | 198 | 153 | 154 | 134 | 110 |
+| C1 | — | 124 | 115 | 154 | 97 | 198 | 153 | 154 | 134 | 111 |
 
 | Language | Target | Status | Written units (A1/A2/B1/B2/C1/C2) | Generated (patterns/topics/passages/profile) | Units · lessons | Words (taught + core) | Sentences (B2–C1) | Audio | Spk Lis Rd Wr Gr Vo | MB | A0–C1 cells | Largest gaps |
 |---|---|---|---|---:|---:|---:|---:|---|---|---:|---:|---|
@@ -348,13 +348,13 @@ A cell is covered only when the shipped data has instruction (i), practice (p) a
 | Bosnian (`bos`) | C1 | technically validated | 6/8/6/5/5/0 | 22/23/60/0 | 394 · 4,236 | 5,654 | 2,618 (1,711) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 3.7 | 43/48 | — |
 | Bulgarian (`bg`) | C1 | technically validated | 9/14/7/5/6/1 | 27/23/60/1 | 795 · 8,249 | 5,759 | 9,307 (4,705) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 5.5 | 45/48 | — |
 | Burmese (`my`) | C1 | technically validated | 9/13/9/9/12/0 | 22/24/60/1 | 565 · 5,302 | 5,903 | 2,507 (1,744) | 80 FLEURS, 135 dictation | ✓ ✓ ✓ ✓ ✓ ✓ | 7.8 | 48/48 | — |
-| Cantonese (`yue`) | C1 | technically validated | 7/12/6/4/4/1 | 27/23/60/1 | 494 · 5,600 | 5,668 | 5,343 (2,353) | 60 FLEURS, 1,636 Tatoeba | ✓ ✓ ✓ ✓ ✓ ✓ | 5.1 | 45/48 | — |
+| Cantonese (`yue`) | C1 | technically validated | 7/12/6/4/4/1 | 27/23/60/1 | 498 · 5,607 | 5,653 | 5,343 (2,353) | 60 FLEURS, 1,636 Tatoeba | ✓ ✓ ✓ ✓ ✓ ✓ | 4.9 | 48/48 | — |
 | Catalan (`ca`) | C1 | technically validated | 10/23/13/9/9/1 | 27/24/60/1 | 694 · 6,830 | 6,014 | 5,159 (2,555) | 80 FLEURS, 111 Tatoeba | ✓ ✓ ✓ ✓ ✓ ✓ | 4.8 | 48/48 | — |
 | Cebuano (`ceb`) | C1 | technically validated | 7/12/7/5/5/0 | 23/21/60/1 | 543 · 5,041 | 5,638 | 2,796 (1,726) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 3.4 | 45/48 | — |
 | Central Kurdish (Sorani) (`ckb`) | C1 | technically validated | 7/11/6/4/4/0 | 27/20/60/1 | 660 · 6,796 | 3,883 | 7,936 (3,508) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 4 | 40/48 | — |
 | Croatian (`hr`) | C1 | technically validated | 8/14/6/5/6/1 | 25/23/60/0 | 630 · 6,153 | 5,768 | 4,937 (2,509) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 3.6 | 45/48 | — |
 | Czech (`cs`) | C1 | technically validated | 9/14/8/8/11/1 | 28/24/60/1 | 1049 · 11,518 | 5,936 | 16,005 (8,204) | 60 FLEURS, 265 Tatoeba | ✓ ✓ ✓ ✓ ✓ ✓ | 5.3 | 48/48 | — |
-| Danish (`da`) | C2 | technically validated | 8/12/6/6/5/5 | 28/23/60/1 | 912 · 9,825 | 5,779 | 12,001 (5,902) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 4.9 | 44/48 | — |
+| Danish (`da`) | C2 | technically validated | 8/12/6/6/5/5 | 28/23/60/1 | 913 · 9,833 | 5,786 | 12,001 (5,902) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 4.9 | 45/48 | — |
 | Dutch (`nl`) | C2 | technically validated | 9/14/8/9/12/5 | 28/23/57/1 | 1287 · 14,645 | 6,003 | 21,986 (10,693) | 60 FLEURS, 8,034 Tatoeba | ✓ ✓ ✓ ✓ ✓ ✓ | 6 | 48/48 | — |
 | Esperanto (`eo`) | C1 | technically validated | 8/25/10/6/7/1 | 28/24/58/0 | 1411 · 17,336 | 5,841 | 30,006 (14,705) | 27,997 Tatoeba | ✓ ✓ ✓ ✓ ✓ ✓ | 6.1 | 43/48 | — |
 | Estonian (`et`) | C1 | technically validated | 8/14/7/5/6/1 | 27/24/60/0 | 658 · 6,462 | 5,764 | 5,513 (2,511) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 3.7 | 45/48 | — |
@@ -368,11 +368,11 @@ A cell is covered only when the shipped data has instruction (i), practice (p) a
 | Hebrew (Modern) (`he`) | C2 | technically validated | 9/13/7/5/5/4 | 28/23/60/1 | 1556 · 18,238 | 5,788 | 29,993 (14,694) | 60 FLEURS, 19 Tatoeba | ✓ ✓ ✓ ✓ ✓ ✓ | 7.4 | 44/48 | — |
 | Hindi (`hi`) | C2 | technically validated | 9/12/7/6/5/4 | 27/23/60/1 | 789 · 8,194 | 5,776 | 8,514 (3,929) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 6.1 | 45/48 | — |
 | Hungarian (`hu`) | C1 | technically validated | 8/15/8/9/12/1 | 28/23/60/1 | 1573 · 18,351 | 5,953 | 29,947 (14,663) | 60 FLEURS, 4,977 Tatoeba | ✓ ✓ ✓ ✓ ✓ ✓ | 7.2 | 48/48 | — |
-| Icelandic (`is`) | C1 | technically validated | 7/13/7/4/6/1 | 28/23/60/1 | 766 · 7,952 | 5,727 | 8,137 (3,558) | 41 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 3.9 | 42/48 | — |
+| Icelandic (`is`) | C1 | technically validated | 7/13/7/4/6/1 | 28/23/60/1 | 766 · 7,952 | 5,727 | 8,137 (3,558) | 41 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 5.6 | 42/48 | — |
 | Indonesian (`id`) | C2 | technically validated | 6/13/6/5/5/4 | 28/23/60/1 | 844 · 8,991 | 5,759 | 10,456 (4,358) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 4.6 | 45/48 | — |
 | Irish (`ga`) | C1 | technically validated | 8/23/11/6/4/1 | 25/23/60/1 | 487 · 5,264 | 5,805 | 4,186 (1,733) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 4.2 | 45/48 | — |
 | Italian (`it`) | C2 | technically validated | 9/13/8/9/9/5 | 28/23/60/1 | 1576 · 18,413 | 6,012 | 29,992 (14,692) | 60 FLEURS, 1,591 Tatoeba | ✓ ✓ ✓ ✓ ✓ ✓ | 8.4 | 48/48 | — |
-| Japanese (`ja`) | C2 | technically validated | 10/12/8/8/9/5 | 28/22/60/1 | 1512 · 17,600 | 5,990 | 28,287 (12,989) | 80 FLEURS, 1,294 Tatoeba | ✓ ✓ ✓ ✓ ✓ ✓ | 10.2 | 48/48 | — |
+| Japanese (`ja`) | C2 | technically validated | 10/12/8/8/9/5 | 28/22/60/1 | 1511 · 17,588 | 5,954 | 28,287 (12,989) | 80 FLEURS, 1,294 Tatoeba | ✓ ✓ ✓ ✓ ✓ ✓ | 10.1 | 48/48 | — |
 | Javanese (`jv`) | C1 | technically validated | 8/12/9/9/10/1 | 21/15/60/1 | 451 · 4,188 | 2,946 | 2,601 (1,713) | 60 FLEURS, 140 dictation | ✓ ✓ ✓ ✓ ✓ ✓ | 4.9 | 48/48 | — |
 | Kabyle (`kab`) | C1 | technically validated | 6/8/7/5/6/0 | 28/23/58/1 | 1088 · 13,315 | 5,600 | 22,009 (10,707) | 14,760 Tatoeba | ✓ ✓ ✓ ✓ ✓ ✓ | 4.2 | 43/48 | — |
 | Kannada (`kn`) | C1 | technically validated | 8/11/6/5/6/0 | 21/20/60/1 | 483 · 4,442 | 3,829 | 2,308 (1,793) | 60 FLEURS, 141 dictation | ✓ ✓ ✓ ✓ ✓ ✓ | 6.5 | 45/48 | — |
@@ -387,7 +387,7 @@ A cell is covered only when the shipped data has instruction (i), practice (p) a
 | Malay (`ms`) | C1 | technically validated | 6/14/7/5/6/1 | 27/24/60/1 | 646 · 6,387 | 5,752 | 4,991 (2,331) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 4 | 45/48 | — |
 | Malayalam (`ml`) | C1 | technically validated | 8/11/7/4/5/0 | 23/23/60/1 | 581 · 5,454 | 5,673 | 2,834 (2,104) | 60 FLEURS, 146 dictation | ✓ ✓ ✓ ✓ ✓ ✓ | 6.7 | 47/48 | — |
 | Maltese (`mt`) | C1 | technically validated | 7/12/8/5/6/0 | 21/24/60/1 | 550 · 5,038 | 5,722 | 2,653 (1,709) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 3.5 | 45/48 | — |
-| Mandarin Chinese (`zh`) | C2 | technically validated | 10/18/14/10/10/4 | 28/21/0/1 | 826 · 8,622 | 6,063 | 9,263 (1,768) | 80 FLEURS, 39 dictation, 59 Tatoeba | ✓ ✓ ✓ ✓ ✓ ✓ | 5.8 | 48/48 | — |
+| Mandarin Chinese (`zh`) | C2 | technically validated | 10/18/14/10/10/4 | 28/21/0/1 | 823 · 8,598 | 6,021 | 9,263 (1,768) | 80 FLEURS, 39 dictation, 59 Tatoeba | ✓ ✓ ✓ ✓ ✓ ✓ | 5.7 | 48/48 | — |
 | Māori (`mi`) | C1 | technically validated | 8/19/7/5/5/0 | 26/25/54/1 | 767 · 7,878 | 5,710 | 8,678 (7,016) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 6.9 | 44/48 | — |
 | Marathi (`mr`) | C1 | technically validated | 9/14/8/10/13/1 | 28/22/60/1 | 1196 · 13,443 | 5,909 | 20,110 (8,824) | 80 FLEURS, 2,326 Tatoeba | ✓ ✓ ✓ ✓ ✓ ✓ | 9.1 | 48/48 | — |
 | Modern Standard Arabic (`arb`) | C2 | technically validated | 7/15/8/8/10/5 | 28/23/60/1 | 933 · 10,030 | 6,029 | 12,001 (5,901) | 80 FLEURS, 107 dictation, 20 words | ✓ ✓ ✓ ✓ ✓ ✓ | 6.9 | 48/48 | — |
@@ -411,10 +411,10 @@ A cell is covered only when the shipped data has instruction (i), practice (p) a
 | Tamil (`ta`) | C1 | technically validated | 8/12/7/5/5/1 | 21/24/60/1 | 572 · 5,300 | 5,707 | 2,571 (1,900) | 60 FLEURS, 148 dictation | ✓ ✓ ✓ ✓ ✓ ✓ | 7 | 47/48 | — |
 | Thai (`th`) | C2 | technically validated | 9/14/8/8/11/5 | 25/24/57/1 | 671 · 6,703 | 6,020 | 5,291 (2,290) | 60 FLEURS, 669 Tatoeba | ✓ ✓ ✓ ✓ ✓ ✓ | 5 | 48/48 | — |
 | Turkish (`tr`) | C2 | technically validated | 8/15/8/9/11/5 | 28/23/60/1 | 1580 · 18,441 | 5,996 | 30,000 (14,701) | 60 FLEURS, 141 Tatoeba | ✓ ✓ ✓ ✓ ✓ ✓ | 6.7 | 48/48 | — |
-| Ukrainian (`uk`) | C2 | technically validated | 9/14/7/5/6/5 | 28/24/60/1 | 1543 · 17,994 | 5,818 | 29,978 (14,683) | 60 FLEURS, 22 Tatoeba | ✓ ✓ ✓ ✓ ✓ ✓ | 8.9 | 45/48 | — |
+| Ukrainian (`uk`) | C2 | technically validated | 9/14/7/5/6/5 | 28/24/60/1 | 1543 · 17,994 | 5,818 | 29,978 (14,683) | 60 FLEURS, 22 Tatoeba | ✓ ✓ ✓ ✓ ✓ ✓ | 11.2 | 45/48 | — |
 | Urdu (`ur`) | C1 | technically validated | 9/12/7/5/6/1 | 26/23/60/1 | 631 · 6,134 | 5,723 | 4,251 (1,820) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 4.1 | 45/48 | — |
 | Uzbek (`uz`) | C1 | technically validated | 7/13/7/5/6/1 | 21/22/60/1 | 542 · 5,005 | 5,750 | 2,584 (1,707) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 3.5 | 45/48 | — |
-| Vietnamese (`vi`) | C2 | technically validated | 7/13/7/5/5/4 | 28/23/59/1 | 825 · 8,767 | 5,680 | 9,970 (3,878) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 4.9 | 45/48 | — |
+| Vietnamese (`vi`) | C2 | technically validated | 7/13/7/5/5/4 | 28/23/59/1 | 825 · 8,767 | 5,680 | 9,970 (3,878) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 6.2 | 45/48 | — |
 | Welsh (`cy`) | C1 | technically validated | 8/24/12/6/4/1 | 24/25/60/1 | 487 · 5,296 | 5,873 | 3,642 (1,754) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 3.9 | 45/48 | — |
 
 ## Varieties studied through a related course

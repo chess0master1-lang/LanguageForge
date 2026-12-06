@@ -1,0 +1,677 @@
+# fr: frequent words whose dictionary glosses lead with a rare, wrong or grammatical-description sense. Model-assisted for
+# LanguageForge, awaiting native-speaker review. These replace the dictionary entries for the listed words only.
+de	prep	of; from; about; also shows possession: la voiture de Paul = Paul's car
+je	pron	I
+à	prep	to; at; in (a town): à Paris = in Paris, to Paris
+pas	adv	not (with ne: je ne sais pas = I don't know); (noun) step
+que	conj	that; than (in comparisons); whom, which; what
+est	verb	is (être); (noun) east
+ne	particle	not; first half of a negative: ne … pas = not, ne … jamais = never
+a	verb	he/she/it has (avoir)
+il	pron	he; it
+un	article	a, an (masculine); one
+vous	pron	you (polite, or more than one person)
+en	prep	in; to (a country); by (transport); (pronoun) some, of it, of them
+des	article	some (plural of un, une; often not translated); of the, from the (de + les)
+et	conj	and
+une	article	a, an (feminine); one
+tu	pron	you (informal, one person)
+nous	pron	we; us
+pour	prep	for; in order to
+dans	prep	in, inside; into
+du	article	of the, from the (de + le); some (masculine): du pain = some bread
+j'ai	verb	I have (je + ai, from avoir)
+suis	verb	I am (être); also I follow (suivre)
+c'est	verb	it is, this is, that is (ce + est)
+elle	pron	she; it; her (after a preposition)
+plus	adv	more; plus; ne … plus = no longer, no more
+sont	verb	they are (être)
+me	pron	me; to me; myself
+au	prep	to the, at the, in the (à + le)
+se	pron	himself, herself, itself, themselves, oneself; each other
+ça	pron	that, this; it
+sur	prep	on; about
+été	noun	summer; also been (past participle of être)
+fait	verb	he/she/it does, makes; done, made (faire); (noun) fact
+tout	det	all, every, the whole; everything; (adverb) very, completely
+si	conj	if, whether; so (si grand = so big); yes (contradicting a negative)
+cette	det	this, that (feminine of ce)
+ont	verb	they have (avoir)
+te	pron	you; to you; yourself (informal)
+était	verb	he/she/it was (être)
+y	pron	there; to it, about it; il y a = there is, there are
+ils	pron	they (masculine or mixed group)
+très	adv	very
+bien	adv	well; good, fine; really
+mais	conj	but
+on	pron	we (informal); people, you, one, someone
+comme	conj	like, as; since; how (comme c'est beau ! = how beautiful!)
+sa	det	his, her, its (before a feminine noun)
+ou	conj	or
+ma	det	my (before a feminine noun)
+veux	verb	I want, you want (vouloir)
+dit	verb	he/she/it says; said (dire)
+temps	noun	time; weather
+cela	pron	that, this; it
+moi	pron	me
+peux	verb	I can, you can (pouvoir)
+deux	num	two
+ici	adv	here
+tous	det	all, every (masculine plural of tout); everyone, all of them
+français	adj	French; (noun) the French language
+s'est	verb	he/she/it has … himself/herself/itself (se + est): il s'est levé = he got up
+beaucoup	adv	a lot, much, many
+peut	verb	he/she/it can, may (pouvoir)
+besoin	noun	need; avoir besoin de = to need
+peu	adv	little, not much; few; un peu = a little
+ses	det	his, her, its (before a plural noun)
+avons	verb	we have (avoir)
+pense	verb	I think; he/she/it thinks (penser)
+avait	verb	he/she/it had (avoir)
+vraiment	adv	really, truly
+va	verb	he/she/it goes, is going (aller); ça va = I'm fine, it's OK
+êtes	verb	you are (polite or plural; être)
+es	verb	you are (informal; être)
+elles	pron	they (all female or feminine); them (after a preposition)
+rien	pron	nothing
+sais	verb	I know, you know (savoir)
+chose	noun	thing
+sommes	verb	we are (être)
+même	adj	same; (adverb) even
+monde	noun	world; people; tout le monde = everyone
+personne	noun	person; (pronoun, with ne) nobody, no one
+mes	det	my (before a plural noun)
+voiture	noun	car
+maison	noun	house, home
+encore	adv	still; again; pas encore = not yet
+ces	det	these, those (plural of ce)
+toi	pron	you (informal, for emphasis or after a preposition)
+quelque	det	some; quelque chose = something
+dire	verb	to say, to tell
+train	noun	train; être en train de = to be in the middle of doing
+sans	prep	without
+fois	noun	time, occasion: une fois = once, deux fois = twice
+aussi	adv	also, too; as (aussi grand que = as big as)
+voir	verb	to see
+as	verb	you have (informal; avoir); (noun) ace
+bon	adj	good; right, correct
+trop	adv	too, too much, too many
+m'a	verb	he/she/it has … me (me + a): il m'a vu = he saw me
+soit	verb	be, is (subjunctive of être); soit … soit … = either … or …
+après	prep	after; afterwards
+pays	noun	country
+maintenant	adv	now
+faut	verb	il faut = it is necessary, one must, you need to (falloir)
+vie	noun	life
+déjà	adv	already; ever, before
+là	adv	there; here
+vais	verb	I go, I am going (aller)
+chez	prep	at or to the home, shop or office of: chez moi = at my place
+travail	noun	work; job
+dois	verb	I must, you must, have to; owe (devoir)
+quoi	pron	what
+trois	num	three
+vu	verb	seen, saw (past participle of voir)
+eu	verb	had (past participle of avoir)
+ta	det	your (informal, before a feminine noun)
+ai	verb	I have (avoir)
+plaît	verb	he/she/it pleases (plaire); s'il vous plaît, s'il te plaît = please
+depuis	prep	since; for (time up to now): depuis un an = for a year
+ans	noun	years (an); j'ai dix ans = I am ten years old
+bonne	adj	good; right, correct (feminine of bon)
+livre	noun	book; pound (weight or money)
+gens	noun	people
+toute	det	all, every, the whole (feminine of tout)
+seul	adj	alone; only, single; lonely
+fais	verb	I do, make; you do, make (faire)
+mal	adv	badly; (noun) pain, harm: avoir mal = to hurt
+qu'elle	conj	that she, that it; than she, than her (que + elle)
+pendant	prep	during; for (a length of time); pendant que = while
+juste	adj	fair, right, correct; (adverb) just, only
+quelle	det	which, what (feminine of quel)
+enfants	noun	children (enfant)
+moins	adv	less; minus; au moins = at least
+peuvent	verb	they can, may (pouvoir)
+personnes	noun	people, persons (personne)
+parle	verb	I speak; he/she/it speaks, talks (parler)
+chien	noun	dog
+avez	verb	you have (polite or plural; avoir)
+heures	noun	hours (heure); o'clock: trois heures = three o'clock
+quelqu'un	pron	someone, somebody; anyone
+porte	noun	door; also wears, carries (porter)
+toutes	det	all, every (feminine plural of tout)
+leurs	det	their (before a plural noun)
+sois	verb	be (subjunctive or command form of être): sois sage = be good
+jour	noun	day
+ceci	pron	this
+manger	verb	to eat
+tes	det	your (informal, before a plural noun)
+nuit	noun	night
+cet	det	this, that (ce before a masculine noun starting with a vowel or silent h)
+puis-je	verb	may I, can I (pouvoir + je)
+raison	noun	reason; avoir raison = to be right
+père	noun	father
+également	adv	also, too; equally
+assez	adv	enough; quite, rather
+peur	noun	fear; avoir peur = to be afraid
+entre	prep	between; also comes in, enters (entrer)
+fut	verb	he/she/it was (literary past tense of être)
+jours	noun	days (jour)
+soir	noun	evening
+homme	noun	man
+soyez	verb	be (polite or plural; subjunctive or command form of être)
+étaient	verb	they were (être)
+dû	verb	had to, must have; owed (past participle of devoir); (adj) due
+autres	adj	other; (pronoun) others (plural of autre)
+grande	adj	big, large; tall; great (feminine of grand)
+vos	det	your (polite or plural, before a plural noun)
+mort	adj	dead; died (mourir); (noun) death
+passé	noun	past; also passed, spent, happened (past participle of passer)
+femme	noun	woman; wife
+choses	noun	things (chose)
+pris	verb	taken, took (past participle of prendre)
+mère	noun	mother
+sous	prep	under
+vers	prep	towards; around, about (a time)
+h	noun	short for heure(s), in clock times: 10 h = 10 o'clock
+a-t-il	verb	has he? does he have? (avoir + il); y a-t-il = is there? are there?
+quelques	det	a few, some
+pouvez	verb	you can, may (polite or plural; pouvoir)
+sens	noun	meaning, sense; direction; also I feel, I smell (sentir)
+contre	prep	against
+doit	verb	he/she/it must, has to; owes (devoir)
+seule	adj	alone; only, single; lonely (feminine of seul)
+terre	noun	earth, ground, soil; land; la Terre = the Earth
+savoir	verb	to know; to know how to; (noun) knowledge
+moment	noun	moment
+peut-être	adv	maybe, perhaps
+partie	noun	part; game, match; also left, gone (feminine of parti, from partir)
+jusqu'à	prep	until; as far as, up to
+amis	noun	friends (ami)
+sera	verb	he/she/it will be (être)
+veut	verb	he/she/it wants (vouloir); veut dire = means
+nos	det	our (before a plural noun)
+lorsque	conj	when
+dernière	adj	last; latest (feminine of dernier)
+sûr	adj	sure, certain; safe; bien sûr = of course
+semaine	noun	week
+parents	noun	parents; relatives (parent)
+nouvelle	adj	new (feminine of nouveau); (noun) piece of news; short story
+qu'ils	conj	that they; than they (que + ils)
+plupart	noun	la plupart de = most, most of
+certains	det	some, certain (masculine plural of certain); (pronoun) some people
+difficile	adj	difficult, hard
+viens	verb	I come, you come; come! (venir); je viens de = I have just
+trouver	verb	to find; to think (have an opinion)
+trouvé	verb	found (past participle of trouver)
+allé	verb	gone, went (past participle of aller)
+acheté	verb	bought (past participle of acheter)
+tellement	adv	so, so much
+famille	noun	family
+chambre	noun	bedroom; hotel room
+mis	verb	put, put on (past participle of mettre)
+reste	verb	stays, remains (rester); (noun) rest, what is left
+question	noun	question; issue, matter
+nombreux	adj	many, numerous
+tête	noun	head
+lire	verb	to read
+arrivé	verb	arrived; happened (past participle of arriver)
+cours	noun	class, lesson, course; also I run, you run (courir)
+retard	noun	delay; en retard = late
+premier	adj	first
+demandé	verb	asked, asked for (past participle of demander)
+ainsi	adv	thus, in this way; ainsi que = as well as
+aucun	det	no, not any; none
+première	adj	first (feminine of premier); (noun) premiere; first class
+langue	noun	language; tongue
+sait	verb	he/she/it knows (savoir)
+voulais	verb	I wanted, you wanted (vouloir)
+petite	adj	small, little; short (feminine of petit)
+devrais	verb	I should, you should (devoir)
+longtemps	adv	a long time, for a long time
+trouve	verb	finds, find; thinks, think (trouver); se trouve = is located
+alors	adv	so, then; at that time
+lit	noun	bed; also he/she reads (lire)
+vrai	adj	true; real
+yeux	noun	eyes (plural of œil)
+matin	noun	morning
+guerre	noun	war
+semble	verb	he/she/it seems (sembler); il semble que = it seems that
+café	noun	coffee; café
+parce	conj	used in parce que = because
+entendu	verb	heard (past participle of entendre); (adj) agreed, understood
+fin	noun	end; (adj) thin, fine
+part	noun	share, portion; also leaves (partir); à part = apart from; quelque part = somewhere
+bus	noun	bus
+ami	noun	friend; boyfriend
+jouer	verb	to play
+dernier	adj	last; latest
+d'autres	det	other, others; some other
+pensais	verb	I thought, you thought, was/were thinking (penser)
+pu	verb	been able to, could (past participle of pouvoir)
+idée	noun	idea
+aime	verb	I like, love; he/she/it likes, loves (aimer)
+mois	noun	month
+rendre	verb	to give back; to make (rendre heureux = to make happy); se rendre = to go; to surrender
+jeune	adj	young; (noun) young person
+police	noun	police
+simplement	adv	simply, just
+aider	verb	to help
+qu'on	conj	that we, that people, that one; than we (que + on)
+seulement	adv	only
+déclaré	verb	declared, stated (past participle of déclarer)
+passer	verb	to pass, to go by; to spend (time); to take (an exam); se passer = to happen
+donné	verb	given, gave (past participle of donner)
+long	adj	long
+est-il	verb	is he? is it? (être + il)
+aucune	det	no, not any; none (feminine of aucun)
+prix	noun	price; prize
+oublié	verb	forgotten, forgot (past participle of oublier)
+déteste	verb	I hate; he/she/it hates (détester)
+journée	noun	day, daytime
+car	conj	because, for; (noun) coach, long-distance bus
+crois	verb	I believe, think; you believe, think (croire)
+devrait	verb	he/she/it should (devoir)
+nourriture	noun	food
+côté	noun	side; à côté de = next to
+voyage	noun	trip, journey; also travels (voyager)
+malade	adj	ill, sick; (noun) sick person, patient
+travaille	verb	I work; he/she/it works (travailler)
+presque	adv	almost, nearly
+dix	num	ten
+comprendre	verb	to understand; to include
+phrase	noun	sentence
+plusieurs	det	several
+devons	verb	we must, have to; owe (devoir)
+pourrait	verb	he/she/it could, might (pouvoir)
+fils	noun	son, sons; also threads, wires (plural of fil)
+demande	verb	asks, asks for (demander); se demande = wonders; (noun) request
+savais	verb	I knew, you knew (savoir)
+dehors	adv	outside
+ensemble	adv	together; (noun) whole, set
+manière	noun	way, manner
+occupé	adj	busy; occupied, taken
+animaux	noun	animals (plural of animal)
+livres	noun	books; pounds (livre)
+confiance	noun	trust, confidence; faire confiance à = to trust
+sœur	noun	sister; nun
+mange	verb	I eat; he/she/it eats (manger)
+vue	noun	view; sight, eyesight; also seen (feminine of vu, from voir)
+téléphone	noun	telephone, phone
+main	noun	hand
+sortir	verb	to go out, to come out; to take out
+compte	noun	account; also counts (compter); se rendre compte = to realise
+dis	verb	I say, tell; you say, tell (dire)
+vérité	noun	truth
+fort	adj	strong; loud; (adverb) hard, loudly
+place	noun	seat; space, room; square (in a town); place
+commencé	verb	begun, started (past participle of commencer)
+possible	adj	possible
+pouvons	verb	we can, may (pouvoir)
+années	noun	years (année)
+film	noun	film, movie
+vite	adv	quickly, fast
+quatre	num	four
+mots	noun	words (mot)
+lieu	noun	place; avoir lieu = to take place; au lieu de = instead of
+connais	verb	I know, you know (a person or place; connaître)
+facile	adj	easy
+heure	noun	hour; time (of day): quelle heure est-il ? = what time is it?
+n'en	pron	ne + en (not … any, not … of it): je n'en ai pas = I don't have any
+colère	noun	anger; en colère = angry
+musique	noun	music
+acheter	verb	to buy
+cinq	num	five
+devenir	verb	to become
+faites	verb	you do, make (polite or plural; faire)
+venu	verb	come, came (past participle of venir)
+demander	verb	to ask, to ask for; se demander = to wonder
+mot	noun	word; note, short message
+coup	noun	blow, knock, hit; shot; tout à coup = suddenly
+classe	noun	class; classroom
+mauvais	adj	bad; wrong
+regarde	verb	looks at, watches; look! (regarder)
+gros	adj	big, fat; thick
+bureau	noun	desk; office
+devez	verb	you must, have to; owe (polite or plural; devoir)
+plutôt	adv	rather, instead; quite
+font	verb	they do, make (faire)
+sécurité	noun	safety, security
+nombreuses	adj	many, numerous (feminine plural of nombreux)
+cas	noun	case; en tout cas = in any case
+lors	adv	lors de = during, at the time of
+prends	verb	I take, you take (prendre)
+propre	adj	clean; own (ma propre maison = my own house)
+allez	verb	you go, are going (polite or plural; aller); come on!
+mangé	verb	eaten, ate (past participle of manger)
+écrit	verb	written, wrote; he/she writes (écrire)
+table	noun	table
+point	noun	point; full stop, dot
+chat	noun	cat
+nombre	noun	number
+essayé	verb	tried (past participle of essayer)
+d'autre	adj	else; other: quoi d'autre ? = what else?
+vient	verb	he/she/it comes (venir); vient de = has just; comes from
+pièce	noun	room; coin; piece, part; play (theatre)
+tant	adv	so much, so many; tant que = as long as
+soleil	noun	sun
+chance	noun	luck; chance; avoir de la chance = to be lucky
+réponse	noun	answer, reply
+serait	verb	he/she/it would be (être)
+peine	noun	sorrow; trouble, effort; penalty; à peine = hardly
+certaines	det	some, certain (feminine plural of certain)
+vit	verb	he/she/it lives (vivre); also saw (literary past of voir)
+vin	noun	wine
+belle	adj	beautiful, lovely (feminine of beau)
+cause	noun	cause; à cause de = because of
+selon	prep	according to; depending on
+nord	noun	north
+voulait	verb	he/she/it wanted (vouloir)
+là-bas	adv	over there, there
+année	noun	year
+cœur	noun	heart; par cœur = by heart
+minutes	noun	minutes (minute)
+problèmes	noun	problems (problème)
+arrête	verb	stops; stop! (arrêter)
+environ	adv	about, around, approximately
+désolé	adj	sorry
+veuillez	verb	please (formal, before a verb): veuillez entrer = please come in (vouloir)
+allons	verb	we go, are going; let's go (aller)
+devant	prep	in front of
+neige	noun	snow; also il neige = it is snowing (neiger)
+vois	verb	I see, you see (voir)
+médecin	noun	doctor
+d'accord	adv	OK, all right; être d'accord = to agree
+parti	verb	left, gone (past participle of partir); (noun) political party
+parlé	verb	spoken, talked (past participle of parler)
+voulez	verb	you want (polite or plural; vouloir)
+passe	verb	passes, goes by; spends (time) (passer); se passe = is happening
+hommes	noun	men (homme)
+frère	noun	brother
+qu'un	conj	that a, that one; than a (que + un); ne … qu'un = only one
+sujet	noun	subject, topic; au sujet de = about
+important	adj	important
+garçon	noun	boy; waiter
+m'en	pron	me + en (me … of it, about it): je m'en souviens = I remember it
+croire	verb	to believe; to think
+décidé	verb	decided (past participle of décider)
+l'un	pron	one (of them); l'un l'autre = each other
+parfois	adv	sometimes
+photo	noun	photo, picture
+marcher	verb	to walk; to work (of a machine)
+probablement	adv	probably
+route	noun	road; way
+écrire	verb	to write
+celui	pron	the one (masculine): celui de Paul = Paul's
+façon	noun	way, manner; de toute façon = anyway
+questions	noun	questions (question)
+eux	pron	them (after a preposition or for emphasis)
+laquelle	pron	which, which one (feminine of lequel)
+prêt	adj	ready; (noun) loan
+appris	verb	learned; taught (past participle of apprendre)
+amie	noun	friend (female); girlfriend
+vivre	verb	to live
+faim	noun	hunger; avoir faim = to be hungry
+chemin	noun	way, path
+autant	adv	as much, as many; so much, so many
+marche	noun	walk, walking; step, stair; also walks; works (marcher)
+né	verb	born (past participle of naître)
+meilleure	adj	better; la meilleure = the best (feminine of meilleur)
+octobre	noun	October
+système	noun	system
+sud	noun	south
+fête	noun	party; festival, holiday; also celebrates (fêter)
+cuisine	noun	kitchen; cooking, food; also cooks (cuisiner)
+fini	verb	finished (past participle of finir)
+visite	noun	visit; also visits (visiter)
+envie	noun	desire, wish; avoir envie de = to want, to feel like; also envy
+nager	verb	to swim
+âge	noun	age
+puis	adv	then, next
+aurait	verb	he/she/it would have (avoir)
+plan	noun	plan; map (of a town)
+attention	noun	attention; attention ! = careful! watch out!
+enfant	noun	child
+mettre	verb	to put; to put on
+chiens	noun	dogs (chien)
+début	noun	beginning, start
+complètement	adv	completely
+bois	noun	wood; small forest; also I drink, you drink (boire)
+d'avoir	verb	of having, to have (de + avoir)
+joue	verb	plays, play (jouer); (noun) cheek
+mer	noun	sea
+déjeuner	noun	lunch; (verb) to have lunch; petit déjeuner = breakfast
+étiez	verb	you were (polite or plural; être)
+généralement	adv	generally, usually
+télévision	noun	television
+étudiants	noun	students (étudiant)
+six	num	six
+gouvernement	noun	government
+pain	noun	bread
+comprends	verb	I understand, you understand (comprendre)
+dormir	verb	to sleep
+laissé	verb	left; let (past participle of laisser)
+langues	noun	languages; tongues (langue)
+vont	verb	they go, are going (aller)
+vêtements	noun	clothes (vêtement)
+chats	noun	cats (chat)
+verre	noun	glass
+gagné	verb	won; earned (past participle of gagner)
+carte	noun	card; map; menu
+dur	adj	hard; difficult, tough
+attendre	verb	to wait, to wait for; s'attendre à = to expect
+bébé	noun	baby
+ligne	noun	line
+doivent	verb	they must, have to; owe (devoir)
+suite	noun	rest, what comes next; tout de suite = right away
+compris	verb	understood (past participle of comprendre); y compris = including
+droit	noun	right; law; (adj) straight; right (side); tout droit = straight ahead
+femmes	noun	women; wives (femme)
+mains	noun	hands (main)
+rapidement	adv	quickly
+situation	noun	situation
+savez-vous	verb	do you know? (polite or plural; savoir)
+montre	noun	watch (on the wrist); also shows (montrer)
+courant	adj	common; current; (noun) current; power; au courant = informed
+certain	adj	certain, sure; some
+groupe	noun	group; band (music)
+cheveux	noun	hair (on the head; plural of cheveu)
+sorte	noun	sort, kind
+dollars	noun	dollars (dollar)
+produit	noun	product; also produces; produced (produire)
+ait	verb	has, have (subjunctive of avoir, with il, elle, on)
+avaient	verb	they had (avoir)
+moyen	noun	way, means; (adj) average, medium
+laisser	verb	to leave; to let
+plein	adj	full; plein de = lots of
+qu'une	conj	that a, that one; than a (que + une); ne … qu'une = only one
+ni	conj	nor; ni … ni … = neither … nor …
+faisait	verb	he/she/it did, made, was doing (faire); il faisait froid = it was cold
+boire	verb	to drink
+ouvert	adj	open; also opened (past participle of ouvrir)
+chercher	verb	to look for; aller chercher = to go and get
+plait	verb	he/she/it pleases (plaire; also written plaît); s'il vous plait = please
+l'une	pron	one (of them; feminine)
+veulent	verb	they want (vouloir)
+dîner	noun	dinner, evening meal; (verb) to have dinner
+aide	noun	help; also helps (aider)
+vaut	verb	he/she/it is worth (valoir); il vaut mieux = it is better to
+resté	verb	stayed, remained (past participle of rester)
+étais	verb	I was, you were (être)
+thé	noun	tea
+réunion	noun	meeting
+rapport	noun	report; connection, relationship; par rapport à = compared with
+scientifiques	noun	scientists; (adj) scientific (plural of scientifique)
+millions	noun	millions (million)
+pouvait	verb	he/she/it could, was able to (pouvoir)
+vélo	noun	bike, bicycle
+rouge	adj	red
+prie	verb	I pray; he/she prays (prier); je vous en prie = you're welcome; please do
+nouvelles	noun	news; (adj) new (feminine plural of nouveau)
+ciel	noun	sky; heaven
+rencontré	verb	met (past participle of rencontrer)
+bras	noun	arm, arms
+d'ici	adv	from here; by (a time): d'ici demain = by tomorrow
+jeux	noun	games (jeu)
+devenu	verb	become, became (past participle of devenir)
+lundi	noun	Monday
+face	noun	face, side; en face de = opposite; face à = facing
+penser	verb	to think
+loi	noun	law
+qu'elles	conj	that they; than they (que + elles)
+ceux	pron	those, the ones (masculine plural of celui)
+laisse	verb	leaves; lets; leave! let! (laisser); (noun) dog lead, leash
+regarder	verb	to look at, to watch
+fleurs	noun	flowers (fleur)
+libre	adj	free
+autour	adv	around; autour de = around (something)
+pieds	noun	feet (pied)
+bas	adj	low; (noun) bottom; stocking; en bas = downstairs, below
+signifie	verb	he/she/it means (signifier)
+facilement	adv	easily
+corps	noun	body
+dès	prep	from, as early as; dès que = as soon as
+arrêté	verb	stopped; arrested (past participle of arrêter)
+voici	prep	here is, here are; this is
+utiliser	verb	to use
+riche	adj	rich
+blessé	adj	injured, wounded, hurt
+japonais	adj	Japanese; (noun) the Japanese language
+entendre	verb	to hear; s'entendre = to get along
+vieille	adj	old (feminine of vieux)
+prochaine	adj	next (feminine of prochain)
+terminé	verb	finished, ended (past participle of terminer)
+haut	adj	high, tall; (noun) top; en haut = upstairs, at the top
+mesure	noun	measure, measurement; step; also measures (mesurer)
+afin	adv	afin de = in order to; afin que = so that
+manque	noun	lack; also misses; lacks (manquer): tu me manques = I miss you
+lait	noun	milk
+feu	noun	fire; traffic light
+s'en	pron	se + en: s'en aller = to go away; il s'en souvient = he remembers it
+fenêtre	noun	window
+bière	noun	beer
+cassé	adj	broken; also broke (past participle of casser)
+exemple	noun	example; par exemple = for example
+erreur	noun	mistake, error
+pleurer	verb	to cry
+aimé	verb	liked, loved (past participle of aimer)
+auparavant	adv	before, previously
+capable	adj	able, capable
+jeunes	adj	young (plural of jeune); (noun) young people
+connu	adj	known, well-known; also knew, known (past participle of connaître)
+puisse	verb	can, may (subjunctive of pouvoir, with je, il, elle, on)
+robe	noun	dress
+gare	noun	train station
+pensé	verb	thought (past participle of penser)
+niveau	noun	level
+siècle	noun	century
+marché	noun	market; bon marché = cheap; also walked; worked (marcher)
+voudrais	verb	I would like, you would like (vouloir)
+triste	adj	sad
+arrive	verb	arrives, arrive; happens (arriver); j'arrive = I'm coming
+serai	verb	I will be (être)
+cher	adj	expensive; dear
+taille	noun	size; height (of a person); waist
+forme	noun	shape, form; en forme = fit, in good shape
+chaussures	noun	shoes (chaussure)
+petits	adj	small, little; short (masculine plural of petit)
+rue	noun	street
+cent	num	hundred, a hundred; cent
+plaisir	noun	pleasure
+essaie	verb	I try; he/she/it tries; try! (essayer)
+appelé	verb	called (past participle of appeler)
+prenez	verb	you take; take! (polite or plural; prendre)
+type	noun	type, kind; guy (informal)
+genre	noun	kind, sort, type; gender
+service	noun	service; favour; department
+utilisé	verb	used (past participle of utiliser)
+nécessaire	adj	necessary
+rend	verb	gives back; makes (il me rend heureux = he makes me happy) (rendre)
+journal	noun	newspaper; diary; news programme
+sûre	adj	sure, certain; safe (feminine of sûr)
+envoyé	verb	sent (past participle of envoyer)
+président	noun	president
+étant	verb	being (être)
+derrière	prep	behind; (noun) back; bottom
+reçu	verb	received, got (past participle of recevoir); (noun) receipt
+réussi	verb	succeeded, managed; passed (an exam) (past participle of réussir)
+ferais	verb	I would do, you would do, would make (faire)
+restez	verb	you stay; stay! (polite or plural; rester)
+roi	noun	king
+faisons	verb	we do, make; let's do (faire)
+boîte	noun	box; tin, can; nightclub
+voulons	verb	we want (vouloir)
+garder	verb	to keep; to look after
+étudier	verb	to study
+règles	noun	rules (règle); menstrual period
+filles	noun	girls; daughters (fille)
+prochain	adj	next
+tombé	verb	fallen, fell (past participle of tomber)
+s'agit	verb	il s'agit de = it is about, it is a matter of (s'agir)
+culture	noun	culture; farming, growing
+centre	noun	centre, middle
+maladie	noun	illness, disease
+venez	verb	you come; come! (polite or plural; venir)
+essayer	verb	to try; to try on
+rarement	adv	rarely, seldom
+dormi	verb	slept (past participle of dormir)
+devoir	verb	must, to have to; to owe; (noun) duty; homework task
+chapeau	noun	hat
+vis	verb	I live, you live (vivre); (noun) screw
+devoirs	noun	homework; duties (devoir)
+sac	noun	bag
+rendu	verb	given back; made (past participle of rendre): ça m'a rendu triste = it made me sad
+étions	verb	we were (être)
+pied	noun	foot; à pied = on foot
+savait	verb	he/she/it knew (savoir)
+bons	adj	good (masculine plural of bon)
+chef	noun	boss, leader, head; chef
+longue	adj	long (feminine of long)
+poste	noun	post office, mail (la poste); job, position (le poste)
+répondre	verb	to answer, to reply
+grands	adj	big, large; tall; great (masculine plural of grand)
+salle	noun	room, hall; salle de bains = bathroom
+endroit	noun	place, spot
+existe	verb	he/she/it exists (exister); il existe = there is, there are
+région	noun	region, area
+théorie	noun	theory
+état	noun	state, condition; État = state (government)
+capitale	noun	capital city, capital
+îles	noun	islands (île)
+changer	verb	to change
+pommes	noun	apples (pomme); pommes de terre = potatoes
+général	adj	general; (noun) general (army); en général = usually
+prend	verb	he/she/it takes (prendre)
+viande	noun	meat
+gâteau	noun	cake
+manteau	noun	coat
+donne-moi	verb	give me (donner + moi)
+tour	noun	turn; tour, trip round (le tour); tower (la tour)
+commence	verb	begins, starts, begin, start (commencer)
+visiter	verb	to visit (a place)
+grandes	adj	big, large; tall; great (feminine plural of grand)
+devriez	verb	you should (polite or plural; devoir)
+pluie	noun	rain
+après-midi	noun	afternoon
+d'entre	prep	of, among: l'un d'entre nous = one of us
+retour	noun	return; être de retour = to be back
+simple	adj	simple, easy; single
+rivière	noun	river
+commencer	verb	to begin, to start
+propos	noun	remarks, words; à propos de = about
+sol	noun	ground, floor; soil
+nature	noun	nature; (adj) plain
+permis	noun	permit, licence; permis de conduire = driving licence; also allowed (permettre)
+durant	prep	during
+porter	verb	to carry; to wear
+parmi	prep	among
+lune	noun	moon
+phrases	noun	sentences (phrase)
+donne	verb	gives, give (donner)
+argent	noun	money; silver
+danger	noun	danger
+vidéo	noun	video
+garçons	noun	boys; waiters (garçon)
+tué	verb	killed (past participle of tuer)
+n'importe	adv	any, no matter: n'importe qui = anyone, n'importe quoi = anything; nonsense
+volé	verb	stolen, stole; flown, flew (past participle of voler)

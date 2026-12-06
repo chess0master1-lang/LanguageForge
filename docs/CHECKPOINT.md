@@ -69,9 +69,11 @@ zh THCHS-30 yields only 28 distinct sentences (6 B1), pack not shipped, zh B1 li
 - After the builds: reindex.mjs, make_index.py, bump sw.js, refresh.mjs, ship (only mp3s the packs reference), then
   `git push origin HEAD:development`. Push `main` only after Pages uses GitHub Actions (BLOCKERS).
 
-- LIVE 6 Dec: lf-v0.10.1060 (7e3540fe) on main. Pages still builds from the branch as well, and that build overwrote the
-  compressed one, so the live site is the uncompressed tree (over the 1 GB limit, accepted this time). Owner must set
-  Settings → Pages → Source: GitHub Actions; then push main again and check that index.html carries the lf-data meta tag.
+- LIVE 6 Dec: lf-v0.10.1079 (8a9fd9a1), uncompressed. Our workflow and the branch build deployed at the same moment and both
+  failed; pages.yml now waits for the branch build. Check after each push to main: sw.js version, lf-data meta tag, .json.gz.
+- IN FLIGHT: meaning review of the top 700 words (it es fr ja done; then de pt ru nl ca pl cs tr fi hu arb hy bn mr th my jv gl,
+  sv nb da uk vi lb is ko); listening packs sv nb da uk vi is lb (run taught.mjs, then the builder with LF_TAUGHT; read every
+  sentence, make_index.py, refresh, ship). Icelandic also lacks B2 register.
 
 ## In flight (3 December 2026, later)
 

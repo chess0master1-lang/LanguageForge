@@ -6,6 +6,13 @@ This document records what is built, what is verified, what is limited, and what
 
 ## 2026-12-06 — abusive lines removed; passages graded; Chinese comprehension
 
+- Core-word meanings: the lists took Wiktionary's first sense, so Mandarin taught 喝 as "to shout" and 太 as "soybean", Cantonese
+  日 with an obscene sense, Italian alla as "-style". zh and yue rebuilt from CC-CEDICT (CC BY-SA 4.0, `fix_han_glosses.py`) plus
+  authored overrides; the 700 most frequent words reviewed for it es fr ja (`scripts/vocab/authored`, `apply_overrides.py`,
+  model-assisted, awaiting native-speaker review). Other languages follow.
+- Cantonese: Sounds unit (IPA and Jyutping, `ipa_yue.py`), two A2 culture units. Danish: C1 register unit.
+- Recordings under open licences found for sv nb da (NST, CC0), uk (Lada, Apache-2.0), vi (FOSD, CC BY 4.0), is (SLR116), lb (LOD
+  female voice, CC0): `build_nst.py`, `build_more.py`; packs not shipped until read through.
 - 1,010 Tatoeba rows with slurs, strong obscenity or (A1–B1) sexual violence removed from 120 packs, 299 word and topic
   examples emptied (scripts/tatoeba/clean_abusive.py, tests/abusive.test.mjs). It reads the English side, so a slur hidden by
   a mild translation can remain.

@@ -52,6 +52,7 @@ SOURCES = {  # course id -> (resource, files, name, bcp47, script, dir)
 }
 LICENSE = {'ko': 'CC BY 4.0', 'hy': 'CC BY 4.0', 'zh': 'Apache-2.0'}   # default CC BY-SA 4.0 (Google crowdsourced sets)
 DESCR = {'zh': 'THCHS-30 read Mandarin speech (Tsinghua University)', 'ko': 'Zeroth-Korean read-speech', 'hy': 'Armenian Speech Crowdsourcing Data: recordings of Yerevan City Magazine texts'}
+ORIGIN = {}   # publisher shown in the attribution (default OpenSLR); set by the builders for other archives
 READER = {'hy': 'crowdsourced native speaker'}   # corpora without speaker ids   # default: Google crowdsourced <name> speech
 N = 150   # clips per language; chosen by estimated band (TARGET) so that A1–B1 examinations get their reserved sixth
 TARGET = {'A1': 40, 'A2': 40, 'B1': 40, 'B2': 15, 'C1': 15}
@@ -276,6 +277,7 @@ def build(cid):
     res, files, name, bcp47, script, direction = SOURCES[cid]
     index, wavs = {}, {}
     LANG.clear(); CID[0] = cid
+    origin = ORIGIN.get(cid, 'OpenSLR')
     if cid in FLORES: load_lang(cid)
     pre = None
     if cid in INDEX:
@@ -302,7 +304,7 @@ def build(cid):
     out_dir = f'data/audio/openslr/{cid}'
     os.makedirs(out_dir, exist_ok=True)
     lic = LICENSE.get(cid, 'CC BY-SA 4.0'); descr = DESCR.get(cid, f'Google crowdsourced {name} speech')
-    src = f'OpenSLR {res} ({descr}) · {lic}'
+    src = f'{origin} {res} ({descr}) · {lic}'
     rows, want = [], dict(TARGET)
     seen = set()   # one recording per sentence: corpora with many readers of one prompt would repeat it across lessons and exams
     for fid in chosen:
@@ -314,13 +316,13 @@ def build(cid):
         if not convert(wavs[fid], path): continue
         text = index[fid]
         want[b] -= 1; seen.add(index[fid])
-        rows.append([BASE + len(rows), text, [], b, [path, READER.get(cid) or f'speaker {speaker_of(fid)}', lic, f'OpenSLR {res}'], [], None, f'{fid} · {src}'])
+        rows.append([BASE + len(rows), text, [], b, [path, READER.get(cid) or f'speaker {speaker_of(fid)}', lic, f'{origin} {res}'], [], None, f'{fid} · {src}'])
     rows.sort(key=lambda r: ['A1', 'A2', 'B1', 'B2', 'C1'].index(r[3]))
     bands = {b: sum(1 for r in rows if r[3] == b) for b in ['A1', 'A2', 'B1', 'B2', 'C1']}
     pack = {'code': f'slr_{cid}', 'name': name, 'script': script, 'dir': direction, 'charTokens': cid in CHARS, 'bcp47': bcp47,
-            'totalPairs': len(rows), 'audioCount': len(rows), 'bands': bands, 'source': f'OpenSLR {res} — {descr} corpus',
+            'totalPairs': len(rows), 'audioCount': len(rows), 'bands': bands, 'source': f'{origin} {res} — {descr} corpus',
             'license': lic, 'part': 'Dictation',
-            'note': f'{len(rows)} native-speaker recordings with transcripts (OpenSLR {res}, {lic}). Bands are estimates from {basis()}, not a CEFR measurement. The source has no English translations, so these are listen-and-write exercises only.',
+            'note': f'{len(rows)} native-speaker recordings with transcripts ({origin} {res}, {lic}). Bands are estimates from {basis()}, not a CEFR measurement. The source has no English translations, so these are listen-and-write exercises only.',
             's': rows, 'words': []}
     with open(f'data/packs/slr_{cid}.json', 'w', encoding='utf-8') as f:
         json.dump(pack, f, ensure_ascii=False, separators=(',', ':'))
