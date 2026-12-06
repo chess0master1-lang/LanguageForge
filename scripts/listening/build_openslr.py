@@ -164,6 +164,8 @@ def from_zip(url, nfiles, index=None):
         idx_name = next(n for n in names if n.endswith('line_index.tsv'))
         index = parse_index(zf.read(idx_name).decode('utf-8'))
     wav_of = {os.path.splitext(os.path.basename(n))[0]: n for n in names if n.endswith(('.wav', '.flac'))}
+    # calibrate the frequency estimate on this archive's own transcripts (never on a previous language's)
+    INDEX_TEXTS[:] = list(index.values()); BANDER[0] = None
     # band-aware: short sentences are rare in read-speech corpora, so each band draws its own share of the index
     by = defaultdict(list)
     for f in index:
