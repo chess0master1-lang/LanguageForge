@@ -31,7 +31,7 @@ SOURCES = {  # course id -> (resource, files, name, bcp47, script, dir)
     'bn': ('SLR37', ['37/bn_bd.zip', '37/bn_in.zip'], 'Bengali', 'bn', 'Beng', 'ltr'),
     'jv': ('SLR41', ['41/jv_id_female.zip', '41/jv_id_male.zip'], 'Javanese', 'jv', 'Latn', 'ltr'),
     'km': ('SLR42', ['42/km_kh_male.zip'], 'Khmer', 'km', 'Khmr', 'ltr'),
-    'ne': ('SLR43 + SLR54', ['43/ne_np_female.zip', '54/asr_nepali_0.zip', '54/asr_nepali_1.zip'], 'Nepali', 'ne', 'Deva', 'ltr'),   # SLR54: Large Nepali ASR set, CC BY-SA 4.0, verified 5 Dec 2026
+    'ne': ('SLR43', ['43/ne_np_female.zip'], 'Nepali', 'ne', 'Deva', 'ltr'),   # not SLR54: its prompts are two- to four-word clippings, not sentences (6 Dec 2026)
     'gl': ('SLR77', ['77/gl_es_female.zip', '77/gl_es_male.zip'], 'Galician', 'gl', 'Latn', 'ltr'),
     'ml': ('SLR63', ['63/ml_in_female.zip', '63/ml_in_male.zip'], 'Malayalam', 'ml', 'Mlym', 'ltr'),
     'ta': ('SLR65', ['65/ta_in_female.zip', '65/ta_in_male.zip'], 'Tamil', 'ta', 'Taml', 'ltr'),
@@ -209,7 +209,7 @@ def from_zip(url, nfiles, index=None):
     # band-aware: short sentences are rare in read-speech corpora, so each band draws its own share of the index
     by = defaultdict(list)
     for f in index:
-        if f in wav_of and good(index[f]): by[band(index[f])].append(f)
+        if f in wav_of and good(index[f]) and usable_clip(index[f], band(index[f])): by[band(index[f])].append(f)
     chosen = []
     for b, q in TARGET.items(): chosen += spread(by[b])[:-(-q * 2 // nfiles)]
     return index, {f: zf.read(wav_of[f]) for f in chosen}
@@ -248,6 +248,24 @@ def band(text):
         if WORDB[0].level and WORDB[0].known_share(seg) < 0.5: i = max(i, BANDS.index('B2'))
         return BANDS[i]
     return BANDER[0].band(text)
+
+
+ENGLISH = {'the', 'it', "it's", 'was', 'is', 'had', 'of', 'and', 'two', 'six', 'seven', 'eight', 'nine', 'four', 'five', 'he', 'she', 'you', 'they', 'with', 'his', 'her', 'that', 'this'}
+
+
+# SLR43 mixes sentences with captions (“town in southern Russia”). A Nepali sentence ends in its finite verb, so a clip
+# must end in one; relative clauses standing alone (जसले …, जुन …) are captions too.
+NE_FINITE = re.compile(r'(^|\s)(\S*(छ|छन्|छु|छौं|छौँ|थियो|थिए|थिइन्|दैन|दैनन्|नुहोस्|न्थ्यो|न्थे)|\S{2,}यो|हो|हुन्|हुँ|होइन|होइनन्|भए|भइन्|गरे|गरिन्|गए|आए|दिए|लिए|पाए|बनाए)[।?!. ]*$')
+NE_CAPTION = re.compile(r'(^|\s)(जसले|जसमा|जसको|जसलाई|जुन)\s')
+
+
+def usable_clip(text, b):
+    """Not an English prompt, not a magazine byline (Yerevan City Magazine: “Text: …”, “Photo: …”), and gradable (bands.py)."""
+    toks = re.findall(r"[\w']+", text.lower())
+    if sum(t in ENGLISH for t in toks) >= max(2, len(toks) / 3): return False
+    if CID[0] == 'ne' and (not NE_FINITE.search(text) or NE_CAPTION.search(text)): return False
+    if re.match('(Տեքստը|Լուսանկար|Լուս)[^ ]*՝', text): return False
+    return text in SEGOF or BANDER[0].gradable(text, b)
 
 
 def basis():
@@ -291,7 +309,7 @@ def build(cid):
         if len(rows) >= N: break
         if index[fid] in seen: continue
         b = band(index[fid])
-        if want[b] <= 0: continue
+        if want[b] <= 0 or not usable_clip(index[fid], b): continue
         path = f'{out_dir}/{len(rows)}.mp3'
         if not convert(wavs[fid], path): continue
         text = index[fid]

@@ -68,6 +68,11 @@ export function chunkPack(pack) {
   } else {
     // FLEURS and OpenSLR clips: a deterministic sixth of the pack is reserved for examinations, never shown in lessons.
     let quota = Math.floor(pack.s.length / 6) - bands.reduce((s, b) => s + b.kept.length, 0);
+    // Bands of 20 or more clips keep a fifth in pass 1; a FLEURS pack returns what exceeds its sixth to the lessons, largest band first.
+    for (; native === 'fleurs' && quota < 0; quota++) {
+      const b = [...bands].sort((x, y) => y.kept.length - x.kept.length)[0], back = b.kept.pop();
+      b.rows = b.all.filter(r => r === back || b.rows.includes(r));
+    }
     if (native === 'openslr' || native === 'commonvoice') {
       // Dictation clips keep their estimated band; give as many bands as possible the four recordings a paper needs
       // (largest bands first, at most a quarter of a band) before spreading the rest.

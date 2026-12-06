@@ -42,6 +42,8 @@ const registry = JSON.parse(readFileSync(new URL('data/registry.json', root), 'u
 const arg = process.argv[2] || 'complete';
 const ids = arg === 'all' ? CATALOG.filter(l => !l.via && !l.parent && (l.course || l.pack)).map(l => l.id)
   : arg === 'complete' ? registry.languages.filter(l => l.matrix?.complete).map(l => l.id) : arg.split(',');
+const unknown = ids.filter(id => !registry.languages.some(l => l.id === id));
+if (unknown.length) { console.error(`unknown course: ${unknown.join(', ')}; usage: depth.mjs [complete|all|id,id]`); process.exit(1); }   // before anything is written
 
 function audit(course, l) {
   const unitLevel = n => course.units.find(u => u.n === n)?.level;

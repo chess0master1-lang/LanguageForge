@@ -258,7 +258,7 @@ export const EXT_ADV_ZH_2 = advBlock('zh', 41, [
     "黑色",
     "black",
     "n",
-    "hek-sek"
+    "hēisè"
    ],
    [
     "貓",
@@ -448,7 +448,7 @@ export const EXT_ADV_ZH_2 = advBlock('zh', 41, [
     "肉",
     "meat",
     "n",
-    "jio̍k / lio̍k / he̍k / hia̍k"
+    "ròu"
    ],
    [
     "有",

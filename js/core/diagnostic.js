@@ -24,8 +24,8 @@ export function itemBank(course, { tts = false, rnd = Math.random } = {}) {
   // Real sentences also measure reading (meaning of a whole sentence) and listening (dictation) at every band.
   perLevel(sents, v => v.lvl, 12, rnd).forEach(v => add('reading', X.vocabExercise(course, v, { state: 'review', s: 20 }, { forceType: 'choose', rnd })));
   if (tts) perLevel(sents, v => v.lvl, 8, rnd).forEach(v => add('listening', X.vocabExercise(course, v, { state: 'review', s: 20 }, { forceType: 'listen', tts, rnd })));
-  course.grammar.forEach(g => X.grammarExercises(course, g).forEach(e => add('grammar', e)));
-  course.grammar.forEach(g => X.errorFixExercises(course, g).forEach(e => add('writing', e)));
+  perLevel(course.grammar.flatMap(g => X.grammarExercises(course, g)), e => e.level ?? 1, 80, rnd).forEach(e => add('grammar', e));
+  perLevel(course.grammar.flatMap(g => X.errorFixExercises(course, g)), e => e.level ?? 1, 40, rnd).forEach(e => add('writing', e));
   course.dialogues.forEach(d => X.comprehensionExercises(course, d, 'dialogue').forEach(e => add(tts ? 'listening' : 'reading', { ...e, listen: tts })));
   course.texts.forEach(t => X.comprehensionExercises(course, t, 'text').forEach(e => add('reading', e)));
   const pool = X.sentencePool(course);

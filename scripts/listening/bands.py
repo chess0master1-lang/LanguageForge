@@ -95,6 +95,12 @@ class Bander:
         if self.level and not self.chars and self.known_share(text) < 0.5: i = max(i, BANDS.index('B1'))
         return BANDS[i]
 
+    def gradable(self, text, band):
+        """False for a clip of beginner length (at most five words) whose estimate is B1 or higher. Its words are only
+        missing from the list or rare; two or three such words are not B1 listening, and nothing shows they are A1 either,
+        so the clip is left out. Scripts measured in letters (chars) have no word list and are graded by length alone."""
+        return self.chars or BANDS.index(band) < BANDS.index('B1') or self.length_band(text) != 'A1'
+
     def basis(self):
         if not self.has_list: return 'sentence length only (the core-word list covers too little of this corpus)'
         return f'sentence length and word frequency (core-word list, {round(100 * self.coverage)}% token coverage)' if self.coverage is not None else 'sentence length and word frequency (core-word list)'

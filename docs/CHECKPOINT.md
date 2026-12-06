@@ -57,6 +57,22 @@ Complete: 22 (hy, ne added; commit 4ee06b10). OpenSLR: hy SLR160 full; ko Zeroth
 zh THCHS-30 yields only 28 distinct sentences (6 B1), pack not shipped, zh B1 listening waits on Common Voice (owner:
 "not now", do not re-ask). Nearest by matrix gaps: af ml ta (1 each), then ko. Passage build done (52 languages, committed). Culture top-ups ja ru tr installed; next culture: pl mr ko.
 
+## Omega state (6 December 2026)
+
+- Depth closing blocks (`brief.mjs <id> S/omega/<id> --close`, then attest --install --block auto):
+  es fr it pt de nl ca ru cs tr fi ja meet every depth quantity A1–C1. Agents on mr zh arb; briefs ready for gl hy, then my th jv bn. FLEURS packs of
+  ca mr my ja zh arb now have 80 clips (C1 recordings 18 → 24).
+- Clip grading fixed (`bands.py` gradable, `build_openslr.py` usable_clip): beginner-length clips no longer count as B1+;
+  `regrade.py` applied to all packs. Nepali SLR54 was clipped fragments, so ne was never truly complete; rebuilt from SLR43.
+- New curated packs: arb from SLR46 (`build_tunisian.py`), zh B1 from AISHELL-3 (`build_aishell3.py`, log in
+  LanguageForge-downloads/openslr/zh.log). Untried next: Icelandic SLR112/116 (CC BY 4.0), Kazakh SLR102, Faroese SLR125.
+- After the builds: reindex.mjs, make_index.py, bump sw.js, refresh.mjs, ship (only mp3s the packs reference), then
+  `git push origin HEAD:development`. Push `main` only after Pages uses GitHub Actions (BLOCKERS).
+
+- LIVE 6 Dec: lf-v0.10.1060 (7e3540fe) on main. Pages still builds from the branch as well, and that build overwrote the
+  compressed one, so the live site is the uncompressed tree (over the 1 GB limit, accepted this time). Owner must set
+  Settings → Pages → Source: GitHub Actions; then push main again and check that index.html carries the lf-data meta tag.
+
 ## In flight (3 December 2026, later)
 
 Scratch root S = C:/Users/chess/AppData/Local/Temp/claude/0b418fb2f1290b1f/eaeb4de2-2b37-4085-8632-3218f9187427/scratchpad

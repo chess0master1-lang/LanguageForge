@@ -93,7 +93,7 @@ def choose(rows, script, chars, cid=None):
         for l in lists:
             while l:
                 path, text = l.pop(0); b = band(text, chars, cid)
-                if want[b] > 0:
+                if want[b] > 0 and BANDER[cid].gradable(text, b):
                     want[b] -= 1; chosen.append((path, text, b)); break
         lists = [l for l in lists if l]
     return chosen
