@@ -22,3 +22,10 @@ test('Mandarin dictionary, topics and course words carry pinyin only', async () 
 test('no language code is shown as a reading', () => {
   for (const p of ['data/dict/nan.json', 'data/topics/nan.json', 'data/vocab/nan.json']) assert.ok(!readFileSync(new URL(p, root), 'utf8').includes('"zh-min-nan"'), p);
 });
+
+test('Croatian, Bosnian, Serbian and Western Punjabi words are in the script the course teaches', () => {
+  for (const [id, wrong] of [['hr', /\p{Script=Cyrillic}/u], ['bos', /\p{Script=Cyrillic}/u], ['sr', /\p{Script=Latin}/u], ['pnb', /\p{Script=Gurmukhi}/u]]) {
+    assert.deepEqual(json(`data/topics/${id}.json`).units.flatMap(u => u.words.map(w => w.t)).filter(t => wrong.test(t)), [], id);
+    if (id !== 'sr') assert.deepEqual(Object.values(json(`data/dict/${id}.json`).en).flat().map(r => r[0]).filter(t => wrong.test(t)), [], id);
+  }
+});

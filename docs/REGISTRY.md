@@ -19,7 +19,7 @@ Generated 2026-12-06 by `scripts/report/registry.mjs` from the shipped data. Sta
 - Model-assisted units (curriculum factory, every string attested in licensed corpora, awaiting native-speaker review): 2,260 in 165 courses
 - Reserved examination material (never shown in lessons): 156,863 sentences; full A1–C1 papers possible in 116 courses, at least short papers in 119
 - Shared writing/speaking task path: 60 writing and 50 speaking tasks, A1–C1, with rubrics (every course)
-- Storage attributable to language data: **0.82 GB** of the 200 GB ceiling
+- Storage attributable to language data: **0.81 GB** of the 200 GB ceiling
 - **A0–C1 complete across every level and skill (instruction, practice and assessment in every cell): 23 of 379**
 
 ## A0–C1 level × skill matrix (languages with the cell covered)
@@ -331,7 +331,7 @@ A cell is covered only when the shipped data has instruction (i), practice (p) a
 | Waray (Philippines) (`war`) | C1 | partially functional | 6/7/7/5/5/0 | 25/17/60/1 | 441 · 4,131 | 2,565 | 3,638 (1,739) | — | ✓ ✗ ✓ ✓ ✓ ✓ | 1.5 | 38/48 | no native audio |
 | West Frisian (`fy`) | C1 | partially functional | 7/11/6/4/5/0 | 7/20/0/1 | 233 · 2,182 | 3,827 | 359 (11) | — | ✓ ✗ ✓ ✓ ✓ ✓ | 0.6 | 22/48 | B1: 4 reserved exam sentences; B2: 0 reserved exam sentences; C1: 0 reserved exam sentences; no native audio |
 | Western Armenian (`hyw`) | C1 | partially functional | 7/6/6/4/5/0 | 0/24/0/1 | 252 · 2,445 | 5,595 | 34 (0) | — | ✓ ✗ ◐ ✓ ✓ ✓ | 1.3 | 3/48 | A1: 6 reserved exam sentences; A2: 0 reserved exam sentences; B1: 0 reserved exam sentences; B2: 0 reserved exam sentences; C1: 0 reserved exam sentences; little B2–C1 reading; no native audio |
-| Western Panjabi (`pnb`) | C1 | partially functional | 7/6/6/4/5/0 | 0/19/0/1 | 122 · 1,081 | 2,084 | 34 (0) | — | ✓ ✗ ✓ ✓ ✓ ◐ | 0.6 | 7/48 | A1: 5 reserved exam sentences; A2: 0 reserved exam sentences; B1: 0 reserved exam sentences; B2: 0 reserved exam sentences; C1: 0 reserved exam sentences; 2,084 glossed words (< 2,500); no native audio |
+| Western Panjabi (`pnb`) | C1 | partially functional | 7/6/6/4/5/0 | 0/19/0/1 | 122 · 1,071 | 2,006 | 34 (0) | — | ✓ ✗ ✓ ✓ ✓ ◐ | 0.3 | 7/48 | A1: 5 reserved exam sentences; A2: 0 reserved exam sentences; B1: 0 reserved exam sentences; B2: 0 reserved exam sentences; C1: 0 reserved exam sentences; 2,006 glossed words (< 2,500); no native audio |
 | Wolof (`wo`) | C1 | partially functional | 8/16/7/5/5/0 | 19/13/60/1 | 355 · 3,074 | 1,924 | 2,009 (1,707) | 60 FLEURS, 20 words | ✓ ✓ ✓ ✓ ✓ ◐ | 2.8 | 27/48 | A1: 0 reserved exam sentences; A2: 0 reserved exam sentences; 1,924 glossed words (< 2,500) |
 | Xhosa (`xh`) | C1 | partially functional | 7/11/7/4/6/0 | 22/23/60/1 | 523 · 4,779 | 5,653 | 2,234 (1,707) | 60 FLEURS, 52 dictation | ✓ ✓ ✓ ✓ ✓ ✓ | 5.4 | 39/48 | A2: 0 reserved exam sentences |
 | Xitsonga (`ts`) | C1 | partially functional | 6/7/7/5/5/0 | 19/23/60/1 | 451 · 4,084 | 4,761 | 2,006 (1,705) | — | ✓ ✗ ✓ ✓ ✓ ✓ | 1.4 | 19/48 | A1: 0 reserved exam sentences; A2: 0 reserved exam sentences; no native audio |
@@ -345,14 +345,14 @@ A cell is covered only when the shipped data has instruction (i), practice (p) a
 | Basque (`eu`) | C1 | technically validated | 7/12/7/5/6/0 | 26/23/60/1 | 603 · 5,770 | 5,700 | 4,203 (2,310) | 53 dictation, 20 words | ✓ ✓ ✓ ✓ ✓ ✓ | 3.3 | 41/48 | — |
 | Belarusian (`be`) | C1 | technically validated | 8/14/7/5/6/1 | 26/23/60/1 | 537 · 5,999 | 5,760 | 6,007 (3,005) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 5 | 45/48 | — |
 | Bengali (`bn`) | C1 | technically validated | 8/13/7/5/5/1 | 27/22/60/1 | 694 · 6,978 | 5,725 | 5,914 (2,912) | 60 FLEURS, 140 dictation | ✓ ✓ ✓ ✓ ✓ ✓ | 7.5 | 48/48 | — |
-| Bosnian (`bos`) | C1 | technically validated | 6/8/6/5/5/0 | 22/23/60/0 | 399 · 4,290 | 5,669 | 2,619 (1,711) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 3.8 | 43/48 | — |
+| Bosnian (`bos`) | C1 | technically validated | 6/8/6/5/5/0 | 22/23/60/0 | 394 · 4,236 | 5,654 | 2,619 (1,711) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 3.7 | 43/48 | — |
 | Bulgarian (`bg`) | C1 | technically validated | 9/14/7/5/6/1 | 27/23/60/1 | 795 · 8,249 | 5,759 | 9,309 (4,707) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 5.5 | 45/48 | — |
 | Burmese (`my`) | C1 | technically validated | 9/12/8/8/8/0 | 22/24/60/1 | 558 · 5,242 | 5,800 | 2,508 (1,744) | 80 FLEURS, 135 dictation | ✓ ✓ ✓ ✓ ✓ ✓ | 7.8 | 48/48 | — |
 | Cantonese (`yue`) | C1 | technically validated | 7/12/6/4/4/1 | 27/23/60/1 | 494 · 5,600 | 5,668 | 5,358 (2,356) | 60 FLEURS, 1,636 Tatoeba | ✓ ✓ ✓ ✓ ✓ ✓ | 5.1 | 45/48 | — |
 | Catalan (`ca`) | C1 | technically validated | 10/23/13/9/9/1 | 27/24/60/1 | 694 · 6,830 | 6,014 | 5,162 (2,558) | 80 FLEURS, 111 Tatoeba | ✓ ✓ ✓ ✓ ✓ ✓ | 4.8 | 48/48 | — |
 | Cebuano (`ceb`) | C1 | technically validated | 7/12/7/5/5/0 | 23/21/60/1 | 543 · 5,041 | 5,638 | 2,797 (1,726) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 3.4 | 45/48 | — |
 | Central Kurdish (Sorani) (`ckb`) | C1 | technically validated | 7/11/6/4/4/0 | 27/20/60/1 | 660 · 6,796 | 3,883 | 7,939 (3,509) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 4 | 40/48 | — |
-| Croatian (`hr`) | C1 | technically validated | 8/14/6/5/6/1 | 25/23/60/0 | 635 · 6,205 | 5,783 | 4,945 (2,512) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 3.8 | 45/48 | — |
+| Croatian (`hr`) | C1 | technically validated | 8/14/6/5/6/1 | 25/23/60/0 | 630 · 6,153 | 5,768 | 4,945 (2,512) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 3.6 | 45/48 | — |
 | Czech (`cs`) | C1 | technically validated | 9/14/8/8/11/1 | 28/24/60/1 | 1049 · 11,518 | 5,936 | 16,009 (8,207) | 60 FLEURS, 265 Tatoeba | ✓ ✓ ✓ ✓ ✓ ✓ | 5.3 | 48/48 | — |
 | Danish (`da`) | C2 | technically validated | 8/12/6/6/5/5 | 28/23/60/1 | 912 · 9,825 | 5,779 | 12,009 (5,907) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 4.9 | 44/48 | — |
 | Dutch (`nl`) | C2 | technically validated | 9/14/8/9/12/5 | 28/23/57/1 | 1287 · 14,645 | 6,003 | 22,009 (10,707) | 60 FLEURS, 8,046 Tatoeba | ✓ ✓ ✓ ✓ ✓ ✓ | 6 | 48/48 | — |
@@ -400,7 +400,7 @@ A cell is covered only when the shipped data has instruction (i), practice (p) a
 | Portuguese (`pt`) | C2 | technically validated | 10/13/8/8/9/5 | 28/23/60/1 | 1578 · 18,437 | 6,007 | 30,009 (14,707) | 60 FLEURS, 7,877 Tatoeba | ✓ ✓ ✓ ✓ ✓ ✓ | 7.7 | 48/48 | — |
 | Romanian (`ro`) | C1 | technically validated | 8/12/7/5/5/1 | 28/24/60/1 | 915 · 9,808 | 5,738 | 12,009 (5,907) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 4.8 | 45/48 | — |
 | Russian (`ru`) | C2 | technically validated | 9/11/9/9/9/5 | 28/22/60/1 | 1573 · 18,389 | 5,993 | 30,009 (14,707) | 60 FLEURS, 9,065 Tatoeba | ✓ ✓ ✓ ✓ ✓ ✓ | 10 | 48/48 | — |
-| Serbian (`sr`) | C1 | technically validated | 8/14/6/5/6/1 | 28/23/60/0 | 893 · 9,547 | 5,784 | 12,009 (5,907) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 5.4 | 44/48 | — |
+| Serbian (`sr`) | C1 | technically validated | 8/14/6/5/6/1 | 28/23/60/0 | 893 · 9,547 | 5,784 | 12,009 (5,907) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 5.3 | 44/48 | — |
 | Slovak (`sk`) | C1 | technically validated | 8/14/7/5/6/1 | 28/24/60/0 | 894 · 9,549 | 5,777 | 12,009 (5,907) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 4.7 | 45/48 | — |
 | Slovenian (`sl`) | C1 | technically validated | 8/12/7/5/6/1 | 24/24/60/1 | 638 · 6,248 | 5,772 | 4,469 (1,719) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 3.4 | 45/48 | — |
 | Spanish (`es`) | C2 | technically validated | 10/16/9/9/9/5 | 28/21/60/1 | 1581 · 18,483 | 6,041 | 30,008 (14,706) | 60 FLEURS, 28,000 Tatoeba | ✓ ✓ ✓ ✓ ✓ ✓ | 7.8 | 48/48 | — |

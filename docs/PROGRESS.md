@@ -9,6 +9,8 @@ This document records what is built, what is verified, what is limited, and what
 - Wiktionary's "Chinese" tables mix Southern Min, Cantonese and Dungan into Mandarin: topic lessons taught 一 as "chi̍t" and
   the dictionary gave bread as "мәмә". scripts/vocab/fix_zh_readings.py checks every reading against Unihan (about 200 words
   corrected or dropped); "zh-min-nan" is no longer shown as a Southern Min reading. tests/zh-readings.test.mjs.
+- Croatian and Bosnian topic and dictionary words in Cyrillic converted to Latin (and known ekavian forms dropped), Serbian
+  topics put into Cyrillic, Gurmukhi rows removed from Western Punjabi (scripts/vocab/fix_scripts.py).
 - The placement bank samples grammar and error-correction items per level (Spanish had outgrown the 2,000-item cap).
 
 ## 2026-12-06 — closing depth blocks; Arabic and Chinese listening; honest clip grading
