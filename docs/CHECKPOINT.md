@@ -43,6 +43,17 @@ Real-app journey (4 Dec, Italian, browser pane incl. 375px mobile) OK; `node scr
 (comma-separated, second arg = generated units per level) for the 19 complete: all exams pass; C1 exam lacks a grammar
 section for af bn ja th (pattern-unit cloze material), hu A1/A2 too.
 
+Listening beyond dictation (6 Dec): `python -I scripts/listening/build_passages.py <ids|all> [B1 B2 C1]` joins FLEURS
+recordings of every sentence of Belebele passages (taken from the END of each level, so reading units keep their numbers)
+into data/audio/fleurs-pass/<id>/ + data/belebele-audio/<id>.json; packs.js turns them into "Listening <level>" units
+(transcript after answering) and exam.js adds a held-back "listening comprehension" section at B1–C1; depth.mjs requires
+≥3 lesson passages per B1–C1 level. es done (30 passages, 4 MB); a background run covers fr…lb (59 ids; streams ~2.3 GB
+of FLEURS per language, keeps ~4 MB). Then commit data/belebele-audio + data/audio/fleurs-pass, bump sw.js, refresh.
+Culture top-ups (one new unit per level, ≥3 tasks) installed es fr cs fi; ca th agents in flight (scratch cul2/<id>,
+existing.txt lists the course's current culture quotes). ne C1 vocabulary closed (ext-adv-ne-4); ne/gl/bn/jv now hinge on
+the OpenSLR rebuild under strict bands (A1/A2 clip counts). Preview server caches modules: after editing JS, refetch with
+`fetch(url,{cache:'reload'})` before reloading the page.
+
 ## In flight (3 December 2026, later)
 
 Scratch root S = C:/Users/chess/AppData/Local/Temp/claude/0b418fb2f1290b1f/eaeb4de2-2b37-4085-8632-3218f9187427/scratchpad

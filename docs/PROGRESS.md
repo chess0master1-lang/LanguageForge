@@ -4,6 +4,18 @@ _Last updated: 2026-12-03_
 
 This document records what is built, what is verified, what is limited, and what comes next. It is deliberately candid: nothing listed as "done" is a placeholder.
 
+## 2026-12-06 — listening comprehension from recorded passages; culture top-ups
+
+- Belebele passages whose every FLORES sentence is recorded in FLEURS become recorded listening passages
+  (scripts/listening/build_passages.py; train+dev+test streamed, only used clips kept). Spanish: 436 of 488 passages are
+  fully recorded; 30 taken (B1 6, B2 12, C1 12; 4 MB). They leave the reading pool (taken from the end of each level so
+  reading units keep their numbers), form "Listening <level>" units with a listening-strategy lesson, and supply a
+  held-back B1–C1 exam section; the transcript appears only after answering. Verified in the browser pane (desktop and
+  375 px). tests/passages.test.mjs.
+- Depth standard gains "≥3 recorded listening passages per B1–C1 level" (scripts/report/depth.mjs).
+- Nepali depth block ext-adv-ne-4 (10 sections, 63 new C1 words): C1 vocabulary closed.
+- Culture top-ups, one new unit per level with ≥3 situation tasks, gate PASS: es fr cs fi ca.
+
 ## 2026-12-05 — depth audit, dictation bands, OpenSLR recovery
 
 - Owner directive (4 Dec, second message): verify that "complete" languages are comprehensive; sentence length alone must
