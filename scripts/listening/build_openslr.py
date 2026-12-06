@@ -15,7 +15,7 @@ Output: data/packs/slr_<id>.json, data/audio/openslr/<id>/<n>.mp3, data/packs/di
 import io, json, os, re, ssl, subprocess, sys, tarfile, tempfile, urllib.request, zipfile
 from collections import defaultdict
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from bands import Bander
+from bands import Bander, tokens
 
 HOSTS = ['https://openslr.trmal.net/resources/', 'https://www.openslr.org/resources/']   # same files; the retry loop alternates
 MIRROR = HOSTS[0]
@@ -31,7 +31,7 @@ SOURCES = {  # course id -> (resource, files, name, bcp47, script, dir)
     'bn': ('SLR37', ['37/bn_bd.zip', '37/bn_in.zip'], 'Bengali', 'bn', 'Beng', 'ltr'),
     'jv': ('SLR41', ['41/jv_id_female.zip', '41/jv_id_male.zip'], 'Javanese', 'jv', 'Latn', 'ltr'),
     'km': ('SLR42', ['42/km_kh_male.zip'], 'Khmer', 'km', 'Khmr', 'ltr'),
-    'ne': ('SLR43', ['43/ne_np_female.zip'], 'Nepali', 'ne', 'Deva', 'ltr'),
+    'ne': ('SLR43 + SLR54', ['43/ne_np_female.zip', '54/asr_nepali_0.zip', '54/asr_nepali_1.zip'], 'Nepali', 'ne', 'Deva', 'ltr'),   # SLR54: Large Nepali ASR set, CC BY-SA 4.0, verified 5 Dec 2026
     'gl': ('SLR77', ['77/gl_es_female.zip', '77/gl_es_male.zip'], 'Galician', 'gl', 'Latn', 'ltr'),
     'ml': ('SLR63', ['63/ml_in_female.zip', '63/ml_in_male.zip'], 'Malayalam', 'ml', 'Mlym', 'ltr'),
     'ta': ('SLR65', ['65/ta_in_female.zip', '65/ta_in_male.zip'], 'Tamil', 'ta', 'Taml', 'ltr'),
@@ -45,6 +45,7 @@ N = 150   # clips per language; chosen by estimated band (TARGET) so that A1–B
 TARGET = {'A1': 40, 'A2': 40, 'B1': 40, 'B2': 15, 'C1': 15}
 CHARS = {'my', 'km'}   # scripts without spaces between words: lengths counted in letters
 # transcripts published next to the archive (Festival format, or one line_index tsv per speaker set)
+FILE_INDEX = {'54/asr_nepali_0.zip': '54/utt_spk_text.tsv', '54/asr_nepali_1.zip': '54/utt_spk_text.tsv'}   # transcripts kept outside an archive
 INDEX = {'si': ['30/si_lk.lines.txt'],
          'gl': ['77/line_index_female.tsv', '77/line_index_male.tsv'], 'ml': ['63/line_index_female.tsv', '63/line_index_male.tsv'],
          'ta': ['65/line_index_female.tsv', '65/line_index_male.tsv'], 'te': ['66/line_index_female.tsv', '66/line_index_male.tsv'],
@@ -100,8 +101,8 @@ LANG = {}
 def load_lang(cid):
     """Word sets for the language check: the course's FLORES sentences and their English side."""
     p = json.load(open(f'data/packs/{FLORES[cid]}.json', encoding='utf-8'))
-    tl = {w.lower() for r in p['s'] for w in WORD.findall(r[1])}
-    en = {w.lower() for r in p['s'] for w in WORD.findall(' '.join(r[2]))}
+    tl = {w.lower() for r in p['s'] for w in tokens(r[1])}
+    en = {w.lower() for r in p['s'] for w in tokens(' '.join(r[2]))}
     LANG['tl'], LANG['en'] = tl - en, en - tl
 
 
@@ -109,7 +110,8 @@ CID = ['']
 
 
 def good(text):
-    toks = [w.lower() for w in WORD.findall(text)]
+    if re.search(r'\d', text): return False   # numerals written as digits have no single spoken form to dictate
+    toks = [w.lower() for w in tokens(text)]
     if CID[0] in CHARS:
         return 3 <= len([c for c in text if c.isalpha()]) <= 100
     if not 2 <= len(toks) <= 20: return False
@@ -161,7 +163,7 @@ def from_zip(url, nfiles, index=None):
     if index is None:
         idx_name = next(n for n in names if n.endswith('line_index.tsv'))
         index = parse_index(zf.read(idx_name).decode('utf-8'))
-    wav_of = {os.path.basename(n)[:-4]: n for n in names if n.endswith('.wav')}
+    wav_of = {os.path.splitext(os.path.basename(n))[0]: n for n in names if n.endswith(('.wav', '.flac'))}
     # band-aware: short sentences are rare in read-speech corpora, so each band draws its own share of the index
     by = defaultdict(list)
     for f in index:
@@ -202,10 +204,17 @@ def build(cid):
         for f in INDEX[cid]:
             pre.update(parse_index(urllib.request.urlopen(urllib.request.Request(MIRROR + f, headers=UA), context=CTX, timeout=120).read().decode('utf-8')))
         INDEX_TEXTS[:] = list(pre.values()); BANDER[0] = None   # calibrate the frequency estimate on this corpus
+    file_idx = {}
     for f in files:
         url = MIRROR + f
+        fi = pre
+        if f in FILE_INDEX:
+            if FILE_INDEX[f] not in file_idx:
+                file_idx[FILE_INDEX[f]] = parse_index(urllib.request.urlopen(urllib.request.Request(MIRROR + FILE_INDEX[f], headers=UA), context=CTX, timeout=300).read().decode('utf-8'))
+            fi = file_idx[FILE_INDEX[f]]
+            INDEX_TEXTS[:] = list(fi.values()); BANDER[0] = None
         if f.endswith('.zip'):
-            i, w = from_zip(url, len(files), pre)
+            i, w = from_zip(url, len(files), fi)
         else:
             i, w = from_tar(url, pre)
         index.update(i); wavs.update(w)

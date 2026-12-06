@@ -4,6 +4,66 @@ This file is the standing instruction for every development session. Read it bef
 **Ultimate mission directive** (2 December 2026) below supersedes earlier priorities wherever they conflict; the
 earlier directives that follow it remain in force where they do not.
 
+## Absolute mastery and autonomous execution directive (owner, 5 December 2026) — the governing directive
+
+Supersedes earlier directives where they conflict (user data, security and legal duties preserved). Condensed faithfully
+from the owner's text; every clause below is a requirement.
+
+1. **Mission.** A comprehensive language-education ecosystem: from zero knowledge to genuine proficiency and, ultimately,
+   near-native mastery, with no textbook or other platform needed. Immediate target: comprehensive A0–C1 in every language
+   with reliable resources; next: C2 for major and supportable languages; then an internal near-native mastery pathway
+   (never presented as a CEFR level). Never guarantee outcomes.
+2. **Success is not** catalogue size, record counts, imported sentences, dictionaries, level tabs, a chatbot, tests passing
+   or a filled matrix. Explanations must teach, exercises must develop the skill, assessments must give credible
+   independent evidence. A course missing depth in any skill is incomplete; never lower the meaning of completion.
+3. **Recovery and resumability.** Interruptions pause work, never reset it: verify state, recover agent outputs, gate
+   and integrate valid work, restart only unfinished work, rebuild only what is needed. Keep a durable task queue
+   (`data/tasks.json`: stable id, language, levels, skill, gap, sources, state pending/active/interrupted/awaiting
+   validation/validation failed/blocked/integrated/completed, worker, next action). Workers save incremental output;
+   bounded retries; integrate each success as it lands.
+4. **Execution.** Finish whole languages vertically (nearest first, in parallel) while fixing shared bottlenecks
+   horizontally only when they serve named languages. Milestones 5→10→25→50→100→200→all→500→750→1,000+ are not stops.
+   Size agent batches by measured throughput (nine at once exhausted the limit on 4 Dec; three at a time now).
+5. **Levels.** A0 = absolute zero (script direction and units, sound–symbol, basic phonetics, survival phrases, numbers,
+   first sentences, listening discrimination), adapted per language. A1–A2 production from the start, not recognition
+   only; targeted remediation after failed tests. B1–B2: extended speaking and multi-paragraph reading/writing,
+   repair and reformulation strategies, varied speakers, register and idiom. C1: demanding texts and recordings that
+   need interpretation, extended discourse (debates, presentations, negotiations; essays, reports, proposals), detailed
+   feedback. Difficulty is never set by length or rarity alone.
+6. **Skills.** Speaking: progressive reduction of scaffolding; honest per-language assessment of speech recognition;
+   no confidence score presented as a pronunciation score. Listening: beyond dictation — main idea, detail, inference,
+   tone, relations, summary, response; multiple speakers and genres; language-aware difficulty estimation; substantial
+   reserved assessment audio. Reading: decoding to authentic literacy; coherent passages, not adjacent corpus lines;
+   intensive and extensive reading with lookup. Writing: original expression with instruction first, models that are
+   not the only right answer, feedback that explains, revision, recurring-error tracking; no claim that keyword matching
+   measures advanced writing. Grammar: a sourced language-specific inventory with prerequisites. Vocabulary: breadth and
+   depth, productive use, distinct lexemes counted honestly. Pronunciation: a continuous pathway (contrasts, stress,
+   tone, intonation, connected speech, optional target accents). Culture/register/pragmatics: sourced, non-homogeneous,
+   assessed by production and interpretation, not only multiple choice.
+7. **Learning experience.** Teach before testing, measured functionally; prerequisite graph with remediation; unlimited
+   adaptive practice without unverified generated claims; diagnostics and realistic personalised schedules.
+8. **Resources.** Use every legitimate source (Wiktionary, Tatoeba, OPUS, UD, Common Voice, OpenSLR, WALS, Grambank,
+   Gutenberg, open textbooks, university and government courses, language-specific archives); verify licences, keep
+   provenance; YouTube embedded or linked with real learning activities, never downloaded; record blockers needing the
+   owner and continue elsewhere. Storage ceiling 200 GB (a maximum, not a target); phones never download everything;
+   no mandatory paid services.
+9. **Factory.** Inventory → progression → audit gaps → evidence → author → validate → integrate → test journey →
+   re-audit, until complete. Never translate an English curriculum wholesale; flag thin evidence for review.
+   Remove arbitrary architectural limits only where they block education; preserve learner data.
+10. **Standards and assessment.** Keep the strict matrix and the depth audit (`scripts/report/depth.mjs`); count
+    authored, generated, authentic, practice and assessment material separately; detect near-duplicates. Independent
+    exams on unseen material with skill-specific rubrics; internal certificates labelled internal. Test real journeys
+    (fresh profile, A0 upward, desktop and iPhone); simulations are not learning evidence.
+11. **Classification and reporting.** Separate resource availability, structural coverage, substantive completeness,
+    technical validation, linguistic review, assessment validity and learner outcomes. Report completed languages,
+    remaining gaps by language and skill, next-nearest languages; a passing depth block is not a complete course.
+    Maintain per-language completion dossiers generated from the registry and audits (`docs/dossiers/<id>.md`).
+12. **Beyond.** 1,000+ pathways including dialects and historical/liturgical languages with appropriate frameworks; no
+    invented material for low-resource languages; C2 and mastery pathways after the C1 foundation; an honest, sourced
+    competitive benchmark against Duolingo (incl. premium) and Rosetta Stone; usability work when it affects learning.
+13. **Authority.** Proceed without routine confirmation; ask only for terms, credentials, expenses, human review or
+    consequential out-of-scope decisions. Spend resources on implementation, not restating the mission.
+
 ## A0–C1 completion directive (owner, 2 December 2026, night; reaffirmed 4 December 2026)
 
 **4 December 2026 — Complete languages now.** The primary performance metric is the number of languages whose whole

@@ -17,7 +17,7 @@ js/data/packs.js. Output: data/packs/cv_<course>.json and data/packs/commonvoice
 """
 import csv, io, json, os, re, subprocess, sys, tarfile, tempfile
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from bands import Bander
+from bands import Bander, tokens
 from collections import defaultdict
 
 BASE = 985_000_000          # row ids: distinct from Tatoeba (< 2e7), FLEURS (97e7) and OpenSLR (98e7) packs
@@ -41,7 +41,7 @@ def band(text, chars, cid=None):
 
 def good(text, script, chars):
     if not text or len(text) > 200 or re.search(r'\d|https?:|[<>{}\[\]|@#*_=~^`]', text): return False
-    toks = WORD.findall(text)
+    toks = tokens(text)
     if chars:
         if not 3 <= len([c for c in text if c.isalpha()]) <= 100: return False
     elif not 2 <= len(toks) <= 20: return False

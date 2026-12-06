@@ -2,6 +2,8 @@
 // shaping engine using ZERO WIDTH JOINER, so they are always typographically genuine.
 // Values: g = glyph (upper/lower or base), n = name, t = transliteration, ipa = approx. IPA.
 
+import { HAN, HAN_SOURCE } from './han.js';
+
 const ZWJ = '‍';
 export function joiningForms(ch, joinsLeft = true) {
   return {
@@ -17,6 +19,12 @@ const row = (g, n, t, ipa, x = {}) => ({ g, n, t, ipa, ...x });
 const abc = str => str.split('|').map(x => { const i = x.indexOf(' '); const g = x.slice(0, i), t = x.slice(i + 1); return row(g, t, t, ''); });
 
 export const SCRIPTS = {
+  han: {
+    id: 'han', name: 'Chinese characters (Hanzi)', dir: 'ltr',
+    intro: 'Chinese is written with characters, not an alphabet: each character is one syllable and usually one unit of meaning, and the sound is written separately in pinyin (romanisation with tone marks: ā á ǎ à; no mark = neutral tone). Most characters contain a component called the radical, under which dictionaries index them. This module teaches the 60 characters that occur most often in this course’s sentences, each with its customary Mandarin reading, its first dictionary sense and its radical. Type the pinyin with tone marks or tone numbers (wǒ or wo3); toneless pinyin is accepted while you learn. Source: ' + HAN_SOURCE + '.',
+    letters: HAN.map(h => row(h.g, h.n, h.t, '', { note: h.note })),
+    extras: [],
+  },
   arabic: {
     id: 'arabic', name: 'Arabic script', dir: 'rtl', cursive: true,
     intro: 'An abjad written right-to-left. 28 letters; most connect to the following letter and change shape by position. Short vowels are optional marks (ḥarakāt), usually omitted outside the Qurʾān, children’s books and dictionaries.',

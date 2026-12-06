@@ -122,7 +122,7 @@ export function unitLessons(course, unit) {
     if (gs.length) { gs.forEach((g, i) => add('grammar', i + 1, g.title)); return L; }
     const letters = SCRIPTS[course.script]?.letters || [];
     if (course.script !== 'latin' && letters.length && unit === course.units[0]) {
-      for (let k = 1; k <= Math.ceil(letters.length / LETTERS_PER_LESSON); k++) add('letters', k, `Letters ${k}: ${letters.slice((k - 1) * LETTERS_PER_LESSON, k * LETTERS_PER_LESSON).map(l => l.g).join(' ')}`);
+      for (let k = 1; k <= Math.ceil(letters.length / LETTERS_PER_LESSON); k++) add('letters', k, `${course.script === 'han' ? 'Characters' : 'Letters'} ${k}: ${letters.slice((k - 1) * LETTERS_PER_LESSON, k * LETTERS_PER_LESSON).map(l => l.g).join(' ')}`);
       add('review', 0, 'Letters review');
     }
     return L;

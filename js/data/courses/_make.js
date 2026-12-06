@@ -1,5 +1,6 @@
 // Normalises a course definition: assigns stable ids, unit levels and a word→entry lookup.
 import { normalize } from '../../core/grading.js';
+import { SCRIPTS } from '../scripts.js';
 
 export const LEVELS = ['Pre-A1', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 export const TEXT_LEVELS = ['Pre-reading', 'Foundations', 'Guided reading', 'Independent reading', 'Standard texts', 'Advanced texts', 'Specialist'];
@@ -23,7 +24,14 @@ export function makeCourse(def) {
   const dialogues = (def.dialogues || []).map((d, i) => ({ ...d, id: d.id || `d${i + 1}`, level: d.level || unitLevel[d.u] || 'A1' }));
   const texts = (def.texts || []).map((t, i) => ({ ...t, id: t.id || `t${i + 1}` }));
   const scenarios = (def.scenarios || []).map((s, i) => ({ ...s, id: s.id || `s${i + 1}` }));
-  const course = { framework: 'cefr', sounds: [], verbs: [], persons: [], articles: [], ui: {}, ...def, vocab, grammar, dialogues, texts, scenarios };
+  // A0 starts at zero: a course in a non-Latin script whose first authored unit already teaches words gets a leading
+  // "Writing system" unit (n 0, no words), so the letter/character lessons come before anything that needs reading.
+  const sc = SCRIPTS[def.script];
+  const first = def.units.reduce((a, u) => (a && a.n < u.n ? a : u), null);
+  const units = def.script !== 'latin' && sc?.letters?.length && first && def.vocab.some(v => v.u === first.n) && !def.units.some(u => u.n === 0)
+    ? [{ n: 0, level: 'A1', title: 'Writing system', goal: `Recognise and read the ${sc.name}: ${sc.letters.length} ${def.script === 'han' ? 'characters' : 'letters'} before the first words.`, can: [def.script === 'han' ? 'Read each character’s pinyin and meaning' : 'Name each letter and give its sound', 'Recognise it among others', 'Recall it from memory'] }, ...def.units]
+    : def.units;
+  const course = { framework: 'cefr', sounds: [], verbs: [], persons: [], articles: [], ui: {}, ...def, units, vocab, grammar, dialogues, texts, scenarios };
 
   // Lookup index for tap-to-define: lemma, listed inflected forms, and transliteration.
   const index = new Map();

@@ -17,11 +17,15 @@ Update it whenever a batch finishes or a session may end.
   ba bo bua csb yua zza sgs xal yi arg ban bjn fon lad mni (Bashkir set removed: it taught Russian customs).
   Thin corpora (no cell blocks): gcf mfe jam nv hil to tet hmn afb haw aeb apd ars acw; yue/ckb need transliteration.
 
-## Completion count (5 December 2026)
+## Completion count (5 December 2026, later)
 
-Complete A0–C1 matrices (`matrix.complete`): 19 at the last run — es fr it pt gl de nl ca ru pl cs bn mr tr fi hu my ja
-th. af and ne fail "A1 listening (a)": under the length + word-frequency band estimate their OpenSLR corpora hold only
-11 / 2 clips estimated A1 (< 24 needed for 4 reserved), so they wait for Common Voice or another A1-level recorded source.
+Governing directive: docs/MISSION.md "Absolute mastery … (5 December 2026)". Queue: `node scripts/dev/tasks.mjs`
+(data/tasks.json, stable ids, states); reports in one go: `node scripts/dev/refresh.mjs` (registry, depth, journeys,
+dossiers in docs/dossiers/, tasks). Complete A0–C1 matrices: 20 (es fr it pt gl de nl ca ru pl cs bn mr tr fi hu my ja th
+jv). Depth blocks installed this session: es-4 it-3 ru-3 jv-3 fr-4 pt-3 ja-3 de-4; in flight: km nl ne (agents, scratch
+deep/<id>, three at a time). zh: A0 script now from Unihan (js/data/han.js via scripts/curriculum/build_han.py, 60
+characters); only B1 listening assessment left (Common Voice zh-CN, or THCHS-30 SLR18 Apache-2.0 6.4 GB stream with a
+character-aware band estimate). ne: SLR54 added to its OpenSLR sources for A1 clips; af A1 listening waits for Common Voice.
 Depth: `node scripts/report/depth.mjs [complete|all|ids]` → docs/DEPTH.md; the complete languages are thin at B2–C1
 (units, grammar, words), have one writing model per level and one shown culture task per unit. Depth briefs
 (brief.mjs now targets 6 units / 8 grammar topics / 2 writing models per level) live in the scratchpad `deep/<id>`;

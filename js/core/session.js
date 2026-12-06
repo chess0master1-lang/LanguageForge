@@ -21,7 +21,9 @@ export function currentUnit(state, course) {
     if (!words.length) {
       // A unit without vocabulary (e.g. “Alphabet”) stays current until the script letters are learned.
       const letters = SCRIPTS[course.script]?.letters || [];
-      if (course.script !== 'latin' && letters.length && u === course.units[0] && letters.some((_, i) => masteryStage(state.cards[cardId(course.id, 'l', `${course.script}:${i}`)]) < 2)) return u;
+      // a learner who already studies this course's words is not sent back to the script unit (it stays in the path)
+      const started = course.vocab.some(v => state.cards[cardId(course.id, 'v', v.id)]);
+      if (course.script !== 'latin' && letters.length && u === course.units[0] && !started && letters.some((_, i) => masteryStage(state.cards[cardId(course.id, 'l', `${course.script}:${i}`)]) < 2)) return u;
       continue;
     }
     const seen = words.filter(v => state.cards[cardId(course.id, 'v', v.id)]).length;

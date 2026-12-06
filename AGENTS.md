@@ -10,6 +10,13 @@ reliable resources allow (target 1,000+), substantially better than Duolingo and
 reading `docs/CHECKPOINT.md` and identifying the most significant unresolved deficiency; do not ask the owner which task
 to do next.
 
+## Governing directive (owner, 5 December 2026)
+
+`docs/MISSION.md` → "Absolute mastery and autonomous execution directive" governs. Comprehensive means depth, not a
+filled matrix: track `scripts/report/depth.mjs` (docs/DEPTH.md) beside the matrix; keep the task queue
+`data/tasks.json` current (`node scripts/dev/tasks.mjs`); per-language evidence in `docs/dossiers/`. Recover interrupted
+work before starting new work; agent batches of about three.
+
 ## Completion metric (owner, 4 December 2026)
 
 Progress is measured by the number of languages whose A0–C1 matrix is complete under the strict audit
@@ -46,7 +53,7 @@ skill never stops the others; never weaken a cell's requirements to close it.
 Maximum completed work per token, never at the cost of testing, security, accuracy, functionality or the mission.
 
 - **Start lean:** read `docs/CHECKPOINT.md` in full; read `docs/MISSION.md` only through the end of its first two
-  directive sections (stop at "## Directive of 1 December 2026") unless a task needs more. Do not reread unchanged files.
+  directive sections (stop at "## Directive of 1 December 2026"; the 5 December directive is first) unless a task needs more. Do not reread unchanged files.
 - **Read narrowly:** open only files and line ranges the task needs; prefer targeted Grep/Glob over scanning. Generated
   datasets (`data/packs`, `data/vocab`, `data/dict`, `data/belebele`, `data/audio`, `data/texts` and the others in
   `.ignore`), `js/data/pack-index.js`, binaries and `node_modules` are excluded from routine search; name the path
