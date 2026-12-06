@@ -21,7 +21,8 @@ SR = 16000
 
 
 def norm(s):
-    return re.sub(r'\s+', ' ', unicodedata.normalize('NFC', s)).strip()
+    """Letters, marks and digits only: FLEURS and Belebele differ in spacing and punctuation (Thai, Chinese, Burmese)."""
+    return ''.join(c for c in unicodedata.normalize('NFKC', s).lower() if unicodedata.category(c)[0] in 'LMN')
 
 
 def tsv(cfg, split):
@@ -48,7 +49,7 @@ def plan(cid, cfg, want):
         for p in reversed(ps):
             if got >= k: break
             t = norm(p['text'])
-            hits = sorted(((t.find(s), s) for s in rec if s and s in t), key=lambda x: x[0])
+            hits = sorted(((t.find(s), s) for s in rec if len(s) > 5 and s in t), key=lambda x: x[0])
             # sentences in passage order, non-overlapping, covering the passage
             seq, end = [], 0
             for pos, s in hits:

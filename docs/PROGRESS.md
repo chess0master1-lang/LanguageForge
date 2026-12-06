@@ -4,6 +4,15 @@ _Last updated: 2026-12-03_
 
 This document records what is built, what is verified, what is limited, and what comes next. It is deliberately candid: nothing listed as "done" is a placeholder.
 
+## 2026-12-06 — abusive lines removed; passages graded; Chinese comprehension
+
+- 1,010 Tatoeba rows with slurs, strong obscenity or (A1–B1) sexual violence removed from 120 packs, 299 word and topic
+  examples emptied (scripts/tatoeba/clean_abusive.py, tests/abusive.test.mjs). It reads the English side, so a slur hidden by
+  a mild translation can remain.
+- Belebele passages of 14 languages had fallen back to B2 (sentence splitting on Western marks only); they now carry the
+  median level of the same passage in the graded languages (scripts/corpus/grade_belebele.py), an estimate. Chinese gained
+  488 passages. build_passages.py matches sentences by letters only, so Thai, Burmese and Chinese passages can be recorded.
+
 ## 2026-12-06 — Mandarin readings repaired
 
 - Wiktionary's "Chinese" tables mix Southern Min, Cantonese and Dungan into Mandarin: topic lessons taught 一 as "chi̍t" and
@@ -15,7 +24,7 @@ This document records what is built, what is verified, what is limited, and what
 
 ## 2026-12-06 — closing depth blocks; Arabic and Chinese listening; honest clip grading
 
-- arb es fr it pt de nl ca ru pl cs mr tr fi hu ja now meet every quantity in docs/DEPTH.md at A1–C1 (none did before). Quantity only: the content is
+- arb es fr it pt de nl ca ru pl cs hy bn mr tr fi hu zh my ja th jv now meet every quantity in docs/DEPTH.md at A1–C1 (none did before). Quantity only: the content is
   authored, corpus-attested and awaiting native-speaker review.
 - Arabic pack from SLR46 (107 hand-selected clips, A1–B1) and Chinese B1 pack from AISHELL-3 (39 clips), both Apache-2.0:
   arb and zh are structurally complete.

@@ -24,7 +24,7 @@ Authored units by level: A1 10, A2 12, B1 8, B2 8, C1 9, C2 5; 1512 units and 17
 | A1 | 10 | 42 (240) | 6 | 2 | 2 | 276 | 485 | 7 (3) | neutral | reading, listening, writing, speaking, culture |
 | A2 | 12 | 79 (448) | 4 | 3 | 3 | 227 | 697 | 5 (3) | 5 (2) | reading, listening, writing, speaking, culture, register |
 | B1 | 8 | 8 (34) | 5 | 35 | 2 | 159 | 104 + 24 FLEURS | 10 (4) | 4 (2) | reading, listening, writing, speaking, listening comprehension, comprehension, culture, register |
-| B2 | 8 | 8 (41) | 7 | 179 | 2 | 140 | 7 + 32 FLEURS | 10 (4) | 8 (2) | reading, listening, writing, speaking, listening comprehension, comprehension, culture, register |
+| B2 | 8 | 8 (41) | 7 | 179 | 2 | 140 | 7 + 32 FLEURS | 10 (4) | 8 (2) | reading, listening, writing, speaking, listening comprehension, comprehension, grammar, culture, register |
 | C1 | 9 | 9 (48) | 9 | 238 | 3 | 128 | 1 + 24 FLEURS | 16 (3) | 12 (2) | reading, listening, writing, speaking, listening comprehension, comprehension, grammar, culture, register |
 
 ## Matrix by level (instruction i · practice p · assessment a)
@@ -43,7 +43,7 @@ Authored units by level: A1 10, A2 12, B1 8, B2 8, C1 9, C2 5; 1512 units and 17
 - B1–C2 depth block (model-assisted, corpus-attested; 4 units) — Authored for LanguageForge from the course’s licensed corpora; every target-language string checked against them; awaiting native-speaker review
 - B1–C2 depth block (model-assisted, corpus-attested; 12 units) — Authored for LanguageForge from the course’s licensed corpora; every target-language string checked against them; awaiting native-speaker review
 - B1–C2 depth block (model-assisted, corpus-attested; 2 units) — Authored for LanguageForge from the course’s licensed corpora; every target-language string checked against them; awaiting native-speaker review
-- Tatoeba (tatoeba.org) — 26,285 graded real sentences (Sentences: CC BY 2.0 FR. Audio: licence shown per recording.) continue the course after the authored units.
+- Tatoeba (tatoeba.org) — 26,278 graded real sentences (Sentences: CC BY 2.0 FR. Audio: licence shown per recording.) continue the course after the authored units.
 - FLORES-200 (NLLB Team, Meta AI, 2022) — 2,009 sentences professionally translated from English Wikinews, Wikijunior and Wikivoyage (FLORES-200, CC BY-SA 4.0); mostly news and encyclopaedia style.
 - FLEURS (Google, 2022) — native speakers reading FLORES sentences — 80 recordings by native speakers reading FLORES-200 sentences (FLEURS, CC BY 4.0), with English translations; news and encyclopaedia style, about B1–C1.
 - Core vocabulary — Wiktionary · LanguageForge (CC BY-SA 4.0 / authored, awaiting native-speaker review) — 4,815 frequent words. Word frequencies from the app’s sentence packs; meanings from English Wiktionary (entries and translation tables, via kaikki.org / wiktextract); a short list authored for LanguageForge (scripts/vocab/authored), awaiting native-speaker review, for words no open dictionary covers. Licences: Wiktionary text CC BY-SA 4.0 and GFDL; LanguageForge authored glosses (original work, awaiting native-speaker review); example sentences keep their pack licences (Tatoeba CC BY 2.0 FR, FLORES-200 / NLLB-Seed / UD CC BY-SA 4.0).

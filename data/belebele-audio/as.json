@@ -1,0 +1,189 @@
+{
+ "id": "as",
+ "fleurs": "as_in",
+ "source": "FLEURS (Google, 2022) recordings of the FLORES-200 sentences of Belebele (Meta AI, 2023) passages, joined in passage order",
+ "license": "Audio CC BY 4.0 (FLEURS); passages and questions CC BY-SA 4.0 (Belebele)",
+ "n": 30,
+ "passages": {
+  "bb486": {
+   "audio": "data/audio/fleurs-pass/as/bb486.mp3",
+   "secs": 42.9,
+   "sentences": 4,
+   "level": "B1"
+  },
+  "bb479": {
+   "audio": "data/audio/fleurs-pass/as/bb479.mp3",
+   "secs": 25.0,
+   "sentences": 2,
+   "level": "B1"
+  },
+  "bb463": {
+   "audio": "data/audio/fleurs-pass/as/bb463.mp3",
+   "secs": 36.7,
+   "sentences": 4,
+   "level": "B1"
+  },
+  "bb416": {
+   "audio": "data/audio/fleurs-pass/as/bb416.mp3",
+   "secs": 23.0,
+   "sentences": 3,
+   "level": "B1"
+  },
+  "bb380": {
+   "audio": "data/audio/fleurs-pass/as/bb380.mp3",
+   "secs": 54.4,
+   "sentences": 4,
+   "level": "B1"
+  },
+  "bb377": {
+   "audio": "data/audio/fleurs-pass/as/bb377.mp3",
+   "secs": 32.4,
+   "sentences": 3,
+   "level": "B1"
+  },
+  "bb488": {
+   "audio": "data/audio/fleurs-pass/as/bb488.mp3",
+   "secs": 41.3,
+   "sentences": 3,
+   "level": "B2"
+  },
+  "bb485": {
+   "audio": "data/audio/fleurs-pass/as/bb485.mp3",
+   "secs": 91.3,
+   "sentences": 5,
+   "level": "B2"
+  },
+  "bb484": {
+   "audio": "data/audio/fleurs-pass/as/bb484.mp3",
+   "secs": 51.0,
+   "sentences": 4,
+   "level": "B2"
+  },
+  "bb482": {
+   "audio": "data/audio/fleurs-pass/as/bb482.mp3",
+   "secs": 60.8,
+   "sentences": 5,
+   "level": "B2"
+  },
+  "bb481": {
+   "audio": "data/audio/fleurs-pass/as/bb481.mp3",
+   "secs": 57.2,
+   "sentences": 4,
+   "level": "B2"
+  },
+  "bb480": {
+   "audio": "data/audio/fleurs-pass/as/bb480.mp3",
+   "secs": 59.1,
+   "sentences": 4,
+   "level": "B2"
+  },
+  "bb477": {
+   "audio": "data/audio/fleurs-pass/as/bb477.mp3",
+   "secs": 45.6,
+   "sentences": 3,
+   "level": "B2"
+  },
+  "bb476": {
+   "audio": "data/audio/fleurs-pass/as/bb476.mp3",
+   "secs": 39.4,
+   "sentences": 3,
+   "level": "B2"
+  },
+  "bb475": {
+   "audio": "data/audio/fleurs-pass/as/bb475.mp3",
+   "secs": 49.9,
+   "sentences": 5,
+   "level": "B2"
+  },
+  "bb471": {
+   "audio": "data/audio/fleurs-pass/as/bb471.mp3",
+   "secs": 43.3,
+   "sentences": 4,
+   "level": "B2"
+  },
+  "bb470": {
+   "audio": "data/audio/fleurs-pass/as/bb470.mp3",
+   "secs": 45.4,
+   "sentences": 4,
+   "level": "B2"
+  },
+  "bb468": {
+   "audio": "data/audio/fleurs-pass/as/bb468.mp3",
+   "secs": 31.9,
+   "sentences": 3,
+   "level": "B2"
+  },
+  "bb478": {
+   "audio": "data/audio/fleurs-pass/as/bb478.mp3",
+   "secs": 82.0,
+   "sentences": 6,
+   "level": "C1"
+  },
+  "bb474": {
+   "audio": "data/audio/fleurs-pass/as/bb474.mp3",
+   "secs": 31.9,
+   "sentences": 3,
+   "level": "C1"
+  },
+  "bb473": {
+   "audio": "data/audio/fleurs-pass/as/bb473.mp3",
+   "secs": 60.0,
+   "sentences": 3,
+   "level": "C1"
+  },
+  "bb472": {
+   "audio": "data/audio/fleurs-pass/as/bb472.mp3",
+   "secs": 57.4,
+   "sentences": 3,
+   "level": "C1"
+  },
+  "bb469": {
+   "audio": "data/audio/fleurs-pass/as/bb469.mp3",
+   "secs": 84.2,
+   "sentences": 4,
+   "level": "C1"
+  },
+  "bb466": {
+   "audio": "data/audio/fleurs-pass/as/bb466.mp3",
+   "secs": 70.5,
+   "sentences": 4,
+   "level": "C1"
+  },
+  "bb465": {
+   "audio": "data/audio/fleurs-pass/as/bb465.mp3",
+   "secs": 67.9,
+   "sentences": 4,
+   "level": "C1"
+  },
+  "bb464": {
+   "audio": "data/audio/fleurs-pass/as/bb464.mp3",
+   "secs": 49.1,
+   "sentences": 3,
+   "level": "C1"
+  },
+  "bb462": {
+   "audio": "data/audio/fleurs-pass/as/bb462.mp3",
+   "secs": 52.3,
+   "sentences": 3,
+   "level": "C1"
+  },
+  "bb459": {
+   "audio": "data/audio/fleurs-pass/as/bb459.mp3",
+   "secs": 82.1,
+   "sentences": 3,
+   "level": "C1"
+  },
+  "bb457": {
+   "audio": "data/audio/fleurs-pass/as/bb457.mp3",
+   "secs": 43.6,
+   "sentences": 3,
+   "level": "C1"
+  },
+  "bb455": {
+   "audio": "data/audio/fleurs-pass/as/bb455.mp3",
+   "secs": 66.5,
+   "sentences": 4,
+   "level": "C1"
+  }
+ }
+}

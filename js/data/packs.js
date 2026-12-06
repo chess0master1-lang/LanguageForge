@@ -39,15 +39,21 @@ export const listenReserveTarget = nAudio => Math.min(Math.max(4, Math.floor(nAu
 /** Pack of native recordings without CEFR-graded text (FLEURS listening; OpenSLR and Common Voice dictation): 'fleurs', 'openslr', 'commonvoice' or null. */
 export const nativeAudioSrc = pack => { const src = packByCode[pack.code]?.src; return src === 'fleurs' || src === 'openslr' || src === 'commonvoice' ? src : null; };
 const sample = (arr, k) => { const out = []; if (k <= 0 || !arr.length) return out; const step = arr.length / k; for (let i = 0; i < k && i < arr.length; i++) out.push(arr[Math.floor(i * step + step / 2)]); return out; };   // systematic sample across the (difficulty-ordered) list
+/** Difficulty of a row inside its band: the rarest word decides, with a small penalty for length. */
+export const rowEase = (r, rank, charTokens) => { const ts = tokensOf(r[1], charTokens); const mx = ts.reduce((m, t) => Math.max(m, rank.get(t) ?? 1e5), 0); return Math.log(1 + mx) + 0.15 * ts.length; };
 export function chunkPack(pack) {
   if (chunkCache.has(pack)) return chunkCache.get(pack);
   const rank = new Map((pack.words || []).map((w, i) => [w[0], i]));
   // Within a band, sentences made only of frequent words come first (the rarest word decides), with a small
   // penalty for length, so learners meet the most useful words early and few new words per sentence.
-  const ease = r => { const ts = tokensOf(r[1], pack.charTokens); const mx = ts.reduce((m, t) => Math.max(m, rank.get(t) ?? 1e5), 0); return Math.log(1 + mx) + 0.15 * ts.length; };
-  const order = pack.s.map((r, i) => [r, i, ease(r)]).sort((a, b) => BANDS.indexOf(a[0][3]) - BANDS.indexOf(b[0][3]) || a[2] - b[2] || a[1] - b[1]).map(x => x[0]);
+  // Rows removed from a pack (scripts/tatoeba/clean_abusive.py) leave a placeholder [index, id, band, ease, recorded?]: units
+  // and reserves are cut as if the row were there, then it is left out, so no other sentence moves between lessons and exams.
+  const gone = new Map((pack.gone || []).map(([i, id, band, e, audio]) => [i, [[id, '', [], band, audio ? [] : null], e]])), ghosts = new Map([...gone.values()]);
+  const live = [...pack.s]; for (const i of [...gone.keys()].sort((a, b) => a - b)) live.splice(i, 0, gone.get(i)[0]);
+  const order = live.map((r, i) => [r, i, ghosts.get(r) ?? rowEase(r, rank, pack.charTokens)]).sort((a, b) => BANDS.indexOf(a[0][3]) - BANDS.indexOf(b[0][3]) || a[2] - b[2] || a[1] - b[1]).map(x => x[0]);
   const seen = new Set();
   const chunks = [];
+  chunks.goneReserved = {};
   chunks.reserved = [];   // held back from every lesson: the examinations draw from these first (docs/MISSION.md)
   const native = nativeAudioSrc(pack);
   // Pass 1: the original reserve per band (unchanged, so existing reserved sentences and units stay as they were).
@@ -67,7 +73,7 @@ export function chunkPack(pack) {
     }
   } else {
     // FLEURS and OpenSLR clips: a deterministic sixth of the pack is reserved for examinations, never shown in lessons.
-    let quota = Math.floor(pack.s.length / 6) - bands.reduce((s, b) => s + b.kept.length, 0);
+    let quota = Math.floor(live.length / 6) - bands.reduce((s, b) => s + b.kept.length, 0);
     // Bands of 20 or more clips keep a fifth in pass 1; a FLEURS pack returns what exceeds its sixth to the lessons, largest band first.
     for (; native === 'fleurs' && quota < 0; quota++) {
       const b = [...bands].sort((x, y) => y.kept.length - x.kept.length)[0], back = b.kept.pop();
@@ -94,12 +100,13 @@ export function chunkPack(pack) {
     res.forEach((r, i) => fleursBand.set(r, i < Math.floor(res.length / 2) ? 'B2' : 'C1'));
   }
   for (const { band, kept, rows, extra } of bands) {
-    chunks.reserved.push(...[...kept, ...rows.filter(r => extra.has(r))].map(r => [r, fleursBand.get(r) || band]));
+    chunks.reserved.push(...[...kept, ...rows.filter(r => extra.has(r))].filter(r => !ghosts.has(r)).map(r => [r, fleursBand.get(r) || band]));
+    chunks.goneReserved[band] = [...kept, ...extra].filter(r => ghosts.has(r)).length;   // removed rows that had been held back
     const parts = [];
     for (let i = 0; i < rows.length; i += UNIT_SIZE) parts.push(rows.slice(i, i + UNIT_SIZE));
     if (parts.length > 1 && parts[parts.length - 1].length < MIN_UNIT) parts[parts.length - 2].push(...parts.pop());
     // units are cut as before and then lose their newly reserved rows, so unit numbers and contents stay stable
-    for (let k = 0; k < parts.length; k++) parts[k] = parts[k].filter(r => !extra.has(r));
+    for (let k = 0; k < parts.length; k++) parts[k] = parts[k].filter(r => !extra.has(r) && !ghosts.has(r));
     for (let k = parts.length - 1; k >= 0; k--) if (!parts[k].length) parts.splice(k, 1);
     parts.forEach((part, k) => {
       const toks = new Set(part.flatMap(r => tokensOf(r[1], pack.charTokens)));

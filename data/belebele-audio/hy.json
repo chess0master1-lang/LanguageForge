@@ -3,8 +3,44 @@
  "fleurs": "hy_am",
  "source": "FLEURS (Google, 2022) recordings of the FLORES-200 sentences of Belebele (Meta AI, 2023) passages, joined in passage order",
  "license": "Audio CC BY 4.0 (FLEURS); passages and questions CC BY-SA 4.0 (Belebele)",
- "n": 12,
+ "n": 30,
  "passages": {
+  "bb396": {
+   "audio": "data/audio/fleurs-pass/hy/bb396.mp3",
+   "secs": 23.1,
+   "sentences": 2,
+   "level": "B1"
+  },
+  "bb395": {
+   "audio": "data/audio/fleurs-pass/hy/bb395.mp3",
+   "secs": 19.4,
+   "sentences": 2,
+   "level": "B1"
+  },
+  "bb387": {
+   "audio": "data/audio/fleurs-pass/hy/bb387.mp3",
+   "secs": 27.2,
+   "sentences": 3,
+   "level": "B1"
+  },
+  "bb378": {
+   "audio": "data/audio/fleurs-pass/hy/bb378.mp3",
+   "secs": 37.6,
+   "sentences": 4,
+   "level": "B1"
+  },
+  "bb351": {
+   "audio": "data/audio/fleurs-pass/hy/bb351.mp3",
+   "secs": 37.1,
+   "sentences": 4,
+   "level": "B1"
+  },
+  "bb342": {
+   "audio": "data/audio/fleurs-pass/hy/bb342.mp3",
+   "secs": 49.0,
+   "sentences": 4,
+   "level": "B1"
+  },
   "bb488": {
    "audio": "data/audio/fleurs-pass/hy/bb488.mp3",
    "secs": 66.5,
@@ -17,15 +53,9 @@
    "sentences": 5,
    "level": "B2"
   },
-  "bb486": {
-   "audio": "data/audio/fleurs-pass/hy/bb486.mp3",
-   "secs": 59.5,
-   "sentences": 5,
-   "level": "B2"
-  },
   "bb485": {
    "audio": "data/audio/fleurs-pass/hy/bb485.mp3",
-   "secs": 24.8,
+   "secs": 32.9,
    "sentences": 3,
    "level": "B2"
   },
@@ -41,22 +71,10 @@
    "sentences": 3,
    "level": "B2"
   },
-  "bb482": {
-   "audio": "data/audio/fleurs-pass/hy/bb482.mp3",
-   "secs": 37.6,
-   "sentences": 3,
-   "level": "B2"
-  },
   "bb481": {
    "audio": "data/audio/fleurs-pass/hy/bb481.mp3",
    "secs": 63.9,
    "sentences": 5,
-   "level": "B2"
-  },
-  "bb480": {
-   "audio": "data/audio/fleurs-pass/hy/bb480.mp3",
-   "secs": 33.5,
-   "sentences": 3,
    "level": "B2"
   },
   "bb479": {
@@ -65,17 +83,107 @@
    "sentences": 3,
    "level": "B2"
   },
-  "bb478": {
-   "audio": "data/audio/fleurs-pass/hy/bb478.mp3",
-   "secs": 46.1,
-   "sentences": 3,
-   "level": "B2"
-  },
   "bb477": {
    "audio": "data/audio/fleurs-pass/hy/bb477.mp3",
    "secs": 40.3,
    "sentences": 3,
    "level": "B2"
+  },
+  "bb473": {
+   "audio": "data/audio/fleurs-pass/hy/bb473.mp3",
+   "secs": 70.7,
+   "sentences": 5,
+   "level": "B2"
+  },
+  "bb471": {
+   "audio": "data/audio/fleurs-pass/hy/bb471.mp3",
+   "secs": 60.1,
+   "sentences": 5,
+   "level": "B2"
+  },
+  "bb469": {
+   "audio": "data/audio/fleurs-pass/hy/bb469.mp3",
+   "secs": 43.4,
+   "sentences": 5,
+   "level": "B2"
+  },
+  "bb466": {
+   "audio": "data/audio/fleurs-pass/hy/bb466.mp3",
+   "secs": 33.7,
+   "sentences": 3,
+   "level": "B2"
+  },
+  "bb486": {
+   "audio": "data/audio/fleurs-pass/hy/bb486.mp3",
+   "secs": 59.5,
+   "sentences": 5,
+   "level": "C1"
+  },
+  "bb482": {
+   "audio": "data/audio/fleurs-pass/hy/bb482.mp3",
+   "secs": 37.6,
+   "sentences": 3,
+   "level": "C1"
+  },
+  "bb480": {
+   "audio": "data/audio/fleurs-pass/hy/bb480.mp3",
+   "secs": 38.9,
+   "sentences": 3,
+   "level": "C1"
+  },
+  "bb478": {
+   "audio": "data/audio/fleurs-pass/hy/bb478.mp3",
+   "secs": 46.1,
+   "sentences": 3,
+   "level": "C1"
+  },
+  "bb476": {
+   "audio": "data/audio/fleurs-pass/hy/bb476.mp3",
+   "secs": 62.5,
+   "sentences": 4,
+   "level": "C1"
+  },
+  "bb475": {
+   "audio": "data/audio/fleurs-pass/hy/bb475.mp3",
+   "secs": 63.2,
+   "sentences": 4,
+   "level": "C1"
+  },
+  "bb474": {
+   "audio": "data/audio/fleurs-pass/hy/bb474.mp3",
+   "secs": 42.0,
+   "sentences": 3,
+   "level": "C1"
+  },
+  "bb472": {
+   "audio": "data/audio/fleurs-pass/hy/bb472.mp3",
+   "secs": 38.8,
+   "sentences": 3,
+   "level": "C1"
+  },
+  "bb470": {
+   "audio": "data/audio/fleurs-pass/hy/bb470.mp3",
+   "secs": 43.7,
+   "sentences": 3,
+   "level": "C1"
+  },
+  "bb468": {
+   "audio": "data/audio/fleurs-pass/hy/bb468.mp3",
+   "secs": 59.2,
+   "sentences": 4,
+   "level": "C1"
+  },
+  "bb467": {
+   "audio": "data/audio/fleurs-pass/hy/bb467.mp3",
+   "secs": 80.0,
+   "sentences": 5,
+   "level": "C1"
+  },
+  "bb464": {
+   "audio": "data/audio/fleurs-pass/hy/bb464.mp3",
+   "secs": 52.1,
+   "sentences": 5,
+   "level": "C1"
   }
  }
 }

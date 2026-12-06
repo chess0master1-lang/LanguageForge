@@ -24,8 +24,8 @@ Authored units by level: A1 8, A2 13, B1 9, B2 8, C1 9, C2 5; 1574 units and 183
 | A1 | 8 | 85 (491) | 7 | 2 | 2 | 257 | 3000 | 4 (3) | neutral | reading, listening, writing, speaking, grammar, culture |
 | A2 | 13 | 36 (193) | 6 | 3 | 3 | 234 | 5000 | 5 (3) | 3 (4) | reading, listening, writing, speaking, grammar, pronunciation, culture, register |
 | B1 | 9 | 9 (35) | 5 | 53 | 2 | 136 | 3144 + 18 FLEURS | 11 (4) | 3 (4) | reading, listening, writing, speaking, listening comprehension, comprehension, grammar, pronunciation, culture, register |
-| B2 | 8 | 8 (43) | 7 | 212 | 2 | 126 | 1981 + 24 FLEURS | 7 (4) | 5 (3) | reading, listening, writing, speaking, listening comprehension, comprehension, grammar, pronunciation, culture, register |
-| C1 | 9 | 9 (49) | 8 | 192 | 3 | 134 | 1600 + 18 FLEURS | 11 (3) | 12 (3) | reading, listening, writing, speaking, listening comprehension, comprehension, grammar, pronunciation, culture, register |
+| B2 | 8 | 8 (43) | 7 | 212 | 2 | 126 | 1980 + 24 FLEURS | 7 (4) | 5 (3) | reading, listening, writing, speaking, listening comprehension, comprehension, grammar, pronunciation, culture, register |
+| C1 | 9 | 9 (49) | 8 | 192 | 3 | 134 | 1599 + 18 FLEURS | 11 (3) | 12 (3) | reading, listening, writing, speaking, listening comprehension, comprehension, grammar, pronunciation, culture, register |
 
 ## Matrix by level (instruction i · practice p · assessment a)
 
@@ -46,7 +46,7 @@ Authored units by level: A1 8, A2 13, B1 9, B2 8, C1 9, C2 5; 1574 units and 183
 - B1–C2 depth block (model-assisted, corpus-attested; 1 units) — Authored for LanguageForge from the course’s licensed corpora; every target-language string checked against them; awaiting native-speaker review
 - B1–C2 depth block (model-assisted, corpus-attested; 10 units) — Authored for LanguageForge from the course’s licensed corpora; every target-language string checked against them; awaiting native-speaker review
 - B1–C2 depth block (model-assisted, corpus-attested; 2 units) — Authored for LanguageForge from the course’s licensed corpora; every target-language string checked against them; awaiting native-speaker review
-- Tatoeba (tatoeba.org) — 28,000 graded real sentences (Sentences: CC BY 2.0 FR. Audio: licence shown per recording.) continue the course after the authored units.
+- Tatoeba (tatoeba.org) — 27,989 graded real sentences (Sentences: CC BY 2.0 FR. Audio: licence shown per recording.) continue the course after the authored units.
 - FLORES-200 (NLLB Team, Meta AI, 2022) — 2,006 sentences professionally translated from English Wikinews, Wikijunior and Wikivoyage (FLORES-200, CC BY-SA 4.0); mostly news and encyclopaedia style.
 - FLEURS (Google, 2022) — native speakers reading FLORES sentences — 60 recordings by native speakers reading FLORES-200 sentences (FLEURS, CC BY 4.0), with English translations; news and encyclopaedia style, about B1–C1.
 - Core vocabulary — Wiktionary (CC BY-SA 4.0) — 4,832 frequent words. Word frequencies from the app’s sentence packs; meanings from English Wiktionary (entries and translation tables, via kaikki.org / wiktextract). Licences: Wiktionary text CC BY-SA 4.0 and GFDL; example sentences keep their pack licences (Tatoeba CC BY 2.0 FR, FLORES-200 / NLLB-Seed / UD CC BY-SA 4.0).
@@ -76,7 +76,7 @@ Authored units by level: A1 8, A2 13, B1 9, B2 8, C1 9, C2 5; 1574 units and 183
 - Wikivoyage: Lithuania — Culture and register notes, quoted (CC BY-SA 4.0 (Wikivoyage contributors)); https://en.wikivoyage.org/wiki/Lithuania
 - Wikivoyage phrasebook — Culture and register notes, quoted (CC BY-SA 4.0 (Wikivoyage contributors)); https://en.wikivoyage.org/wiki/German_phrasebook
 - How the language works — WALS and Grambank — 39 typological facts (CC BY 4.0).
-- Recordings: 14725 Tatoeba, 60 FLEURS
+- Recordings: 14723 Tatoeba, 60 FLEURS
 
 ## Known limitations
 

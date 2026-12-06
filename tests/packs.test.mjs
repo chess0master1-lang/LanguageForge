@@ -175,13 +175,15 @@ test('listening reserve: every band with recordings holds back max(4, a tenth) o
     const entries = sentenceEntries(pack, 0), chunks = chunkPack(pack);
     for (const band of ['A1', 'A2', 'B1', 'B2', 'C1']) {
       const all = pack.s.filter(r => r[3] === band), nAudio = all.filter(r => r[4]).length;
+      const cut = all.length + (pack.gone || []).filter(g => g[2] === band).length;   // units and reserves are cut with placeholders for removed rows
       const res = entries.filter(v => v.reserved && v.lvl === band);
       const resAudio = res.filter(v => v.audio).length;
-      assert.ok(res.length >= reserveCount(all.length), `${meta.code} ${band}: the original reserve is kept`);
+      const held = res.length + chunks.goneReserved[band];   // with the removed rows that had been reserved
+      assert.ok(held >= reserveCount(cut), `${meta.code} ${band}: the original reserve is kept`);
       if (nAudio >= 16) assert.ok(resAudio >= listenReserveTarget(nAudio) && resAudio >= 4, `${meta.code} ${band}: ${resAudio}/${nAudio} recorded reserved`);
-      const extra = res.length - reserveCount(all.length);
+      const extra = held - reserveCount(cut);
       assert.ok(extra <= Math.floor(nAudio / 4), `${meta.code} ${band}: at most a quarter of the recordings added (${extra}/${nAudio})`);
-      assert.equal(chunks.filter(c => c.band === band).length, oldUnits(all.length), `${meta.code} ${band}: unit count unchanged`);
+      assert.equal(chunks.filter(c => c.band === band).length, oldUnits(cut), `${meta.code} ${band}: unit count unchanged`);
       assert.ok(!entries.some(v => v.reserved && v.u !== -1), `${meta.code}: reserved rows belong to no unit`);
       assert.equal(new Set(entries.map(v => v.id)).size, entries.length, `${meta.code}: every sentence once`);
     }

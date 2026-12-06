@@ -23,9 +23,9 @@ Authored units by level: A1 9, A2 15, B1 8, B2 11, C1 13, C2 5; 1071 units and 1
 |---|---:|---:|---:|---:|---:|---:|---|---|---|---|
 | A1 | 9 | 81 (467) | 6 | 2 | 2 | 235 | 648 | 5 (3) | neutral | reading, listening, writing, speaking, grammar, culture |
 | A2 | 15 | 43 (228) | 5 | 3 | 3 | 243 | 888 | 5 (3) | 5 (3) | reading, listening, writing, speaking, grammar, pronunciation, culture, register |
-| B1 | 8 | 8 (41) | 7 | 50 | 2 | 157 | 787 + 18 FLEURS | 11 (3) | 6 (2) | reading, listening, writing, speaking, listening comprehension, comprehension, grammar, pronunciation, culture, register |
+| B1 | 8 | 8 (41) | 7 | 50 | 2 | 157 | 786 + 18 FLEURS | 11 (3) | 6 (2) | reading, listening, writing, speaking, listening comprehension, comprehension, grammar, pronunciation, culture, register |
 | B2 | 11 | 11 (52) | 8 | 198 | 3 | 127 | 594 + 24 FLEURS | 6 (2) | 2 (2) | reading, listening, writing, speaking, listening comprehension, comprehension, grammar, pronunciation, culture, register |
-| C1 | 13 | 13 (59) | 9 | 211 | 3 | 137 | 539 + 18 FLEURS | 8 (3) | 10 (3) | reading, listening, writing, speaking, listening comprehension, comprehension, grammar, pronunciation, culture, register |
+| C1 | 13 | 13 (59) | 9 | 211 | 3 | 137 | 538 + 18 FLEURS | 8 (3) | 10 (3) | reading, listening, writing, speaking, listening comprehension, comprehension, grammar, pronunciation, culture, register |
 
 ## Matrix by level (instruction i · practice p · assessment a)
 
@@ -46,7 +46,7 @@ Authored units by level: A1 9, A2 15, B1 8, B2 11, C1 13, C2 5; 1071 units and 1
 - B1–C2 depth block (model-assisted, corpus-attested; 2 units) — Authored for LanguageForge from the course’s licensed corpora; every target-language string checked against them; awaiting native-speaker review
 - B1–C2 depth block (model-assisted, corpus-attested; 7 units) — Authored for LanguageForge from the course’s licensed corpora; every target-language string checked against them; awaiting native-speaker review
 - B1–C2 depth block (model-assisted, corpus-attested; 9 units) — Authored for LanguageForge from the course’s licensed corpora; every target-language string checked against them; awaiting native-speaker review
-- Tatoeba (tatoeba.org) — 14,000 graded real sentences (Sentences: CC BY 2.0 FR. Audio: licence shown per recording.) continue the course after the authored units.
+- Tatoeba (tatoeba.org) — 13,988 graded real sentences (Sentences: CC BY 2.0 FR. Audio: licence shown per recording.) continue the course after the authored units.
 - FLORES-200 (NLLB Team, Meta AI, 2022) — 2,009 sentences professionally translated from English Wikinews, Wikijunior and Wikivoyage (FLORES-200, CC BY-SA 4.0); mostly news and encyclopaedia style.
 - FLEURS (Google, 2022) — native speakers reading FLORES sentences — 60 recordings by native speakers reading FLORES-200 sentences (FLEURS, CC BY 4.0), with English translations; news and encyclopaedia style, about B1–C1.
 - Core vocabulary — Wiktionary · LanguageForge (CC BY-SA 4.0 / authored, awaiting native-speaker review) — 4,767 frequent words. Word frequencies from the app’s sentence packs; meanings from English Wiktionary (entries and translation tables, via kaikki.org / wiktextract); a short list authored for LanguageForge (scripts/vocab/authored), awaiting native-speaker review, for words no open dictionary covers. Licences: Wiktionary text CC BY-SA 4.0 and GFDL; LanguageForge authored glosses (original work, awaiting native-speaker review); example sentences keep their pack licences (Tatoeba CC BY 2.0 FR, FLORES-200 / NLLB-Seed / UD CC BY-SA 4.0).
@@ -62,7 +62,7 @@ Authored units by level: A1 9, A2 15, B1 8, B2 11, C1 13, C2 5; 1071 units and 1
 - Wikivoyage: Poland — Culture and register notes, quoted (CC BY-SA 4.0 (Wikivoyage contributors)); https://en.wikivoyage.org/wiki/Poland
 - Wikivoyage phrasebook — Culture and register notes, quoted (CC BY-SA 4.0 (Wikivoyage contributors)); https://en.wikivoyage.org/wiki/Polish_phrasebook
 - How the language works — WALS and Grambank — 67 typological facts (CC BY 4.0).
-- Recordings: 3456 Tatoeba, 60 FLEURS
+- Recordings: 3454 Tatoeba, 60 FLEURS
 
 ## Known limitations
 

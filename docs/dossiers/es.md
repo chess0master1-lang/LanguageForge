@@ -22,10 +22,10 @@ Authored units by level: A1 10, A2 16, B1 9, B2 9, C1 9, C2 5; 1581 units and 18
 | Level | Units | Grammar (drills) | Dialogues | Texts | Writing models | Taught words | Recordings | Culture (shown tasks) | Register (shown tasks) | Exam sections |
 |---|---:|---:|---:|---:|---:|---:|---|---|---|---|
 | A1 | 10 | 56 (234) | 8 | 2 | 2 | 285 | 3000 | 4 (3) | neutral | reading, listening, writing, speaking, grammar, culture |
-| A2 | 16 | 75 (320) | 9 | 3 | 3 | 261 | 5000 | 5 (3) | 4 (3) | reading, listening, writing, speaking, grammar, pronunciation, culture, register |
-| B1 | 9 | 12 (44) | 6 | 47 | 2 | 162 | 7000 + 18 FLEURS | 14 (4) | 3 (3) | reading, listening, writing, speaking, listening comprehension, comprehension, grammar, pronunciation, culture, register |
+| A2 | 16 | 75 (320) | 9 | 3 | 3 | 261 | 4999 | 5 (3) | 4 (3) | reading, listening, writing, speaking, grammar, pronunciation, culture, register |
+| B1 | 9 | 12 (44) | 6 | 47 | 2 | 162 | 6996 + 18 FLEURS | 14 (4) | 3 (3) | reading, listening, writing, speaking, listening comprehension, comprehension, grammar, pronunciation, culture, register |
 | B2 | 9 | 11 (50) | 9 | 197 | 3 | 132 | 7000 + 24 FLEURS | 7 (3) | 10 (2) | reading, listening, writing, speaking, listening comprehension, comprehension, grammar, pronunciation, culture, register |
-| C1 | 9 | 12 (56) | 9 | 211 | 3 | 136 | 6000 + 18 FLEURS | 10 (3) | 7 (2) | reading, listening, writing, speaking, listening comprehension, comprehension, grammar, pronunciation, culture, register |
+| C1 | 9 | 12 (56) | 9 | 211 | 3 | 136 | 5998 + 18 FLEURS | 10 (3) | 7 (2) | reading, listening, writing, speaking, listening comprehension, comprehension, grammar, pronunciation, culture, register |
 
 ## Matrix by level (instruction i · practice p · assessment a)
 
@@ -46,7 +46,7 @@ Authored units by level: A1 10, A2 16, B1 9, B2 9, C1 9, C2 5; 1581 units and 18
 - B1–C2 depth block (model-assisted, corpus-attested; 1 units) — Authored for LanguageForge from the course’s licensed corpora; every target-language string checked against them; awaiting native-speaker review
 - B1–C2 depth block (model-assisted, corpus-attested; 7 units) — Authored for LanguageForge from the course’s licensed corpora; every target-language string checked against them; awaiting native-speaker review
 - B1–C2 depth block (model-assisted, corpus-attested; 7 units) — Authored for LanguageForge from the course’s licensed corpora; every target-language string checked against them; awaiting native-speaker review
-- Tatoeba (tatoeba.org) — 28,000 graded real sentences (Sentences: CC BY 2.0 FR. Audio: licence shown per recording.) continue the course after the authored units.
+- Tatoeba (tatoeba.org) — 27,993 graded real sentences (Sentences: CC BY 2.0 FR. Audio: licence shown per recording.) continue the course after the authored units.
 - FLORES-200 (NLLB Team, Meta AI, 2022) — 2,008 sentences professionally translated from English Wikinews, Wikijunior and Wikivoyage (FLORES-200, CC BY-SA 4.0); mostly news and encyclopaedia style.
 - FLEURS (Google, 2022) — native speakers reading FLORES sentences — 60 recordings by native speakers reading FLORES-200 sentences (FLEURS, CC BY 4.0), with English translations; news and encyclopaedia style, about B1–C1.
 - Core vocabulary — Wiktionary (CC BY-SA 4.0) — 4,894 frequent words. Word frequencies from the app’s sentence packs; meanings from English Wiktionary (entries and translation tables, via kaikki.org / wiktextract). Licences: Wiktionary text CC BY-SA 4.0 and GFDL; example sentences keep their pack licences (Tatoeba CC BY 2.0 FR, FLORES-200 / NLLB-Seed / UD CC BY-SA 4.0).
@@ -93,7 +93,7 @@ Authored units by level: A1 10, A2 16, B1 9, B2 9, C1 9, C2 5; 1581 units and 18
 - Wikivoyage: US — Culture and register notes, quoted (CC BY-SA 4.0 (Wikivoyage contributors)); https://en.wikivoyage.org/wiki/United_States
 - Wikivoyage phrasebook — Culture and register notes, quoted (CC BY-SA 4.0 (Wikivoyage contributors)); https://en.wikivoyage.org/wiki/Spanish_phrasebook
 - How the language works — WALS and Grambank — 40 typological facts (CC BY 4.0).
-- Recordings: 28000 Tatoeba, 60 FLEURS
+- Recordings: 27993 Tatoeba, 60 FLEURS
 
 ## Known limitations
 
