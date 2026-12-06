@@ -60,7 +60,7 @@ zh THCHS-30 yields only 28 distinct sentences (6 B1), pack not shipped, zh B1 li
 ## Omega state (6 December 2026)
 
 - Depth closing blocks (`brief.mjs <id> S/omega/<id> --close`, then attest --install --block auto):
-  es fr it pt de nl ca ru cs tr fi ja meet every depth quantity A1–C1. Agents on mr zh arb; briefs ready for gl hy, then my th jv bn. FLEURS packs of
+  arb es fr it pt de nl ca ru pl cs mr tr fi hu ja meet every depth quantity A1–C1. Agents on mr zh arb; briefs ready for gl hy, then my th jv bn. FLEURS packs of
   ca mr my ja zh arb now have 80 clips (C1 recordings 18 → 24).
 - Clip grading fixed (`bands.py` gradable, `build_openslr.py` usable_clip): beginner-length clips no longer count as B1+;
   `regrade.py` applied to all packs. Nepali SLR54 was clipped fragments, so ne was never truly complete; rebuilt from SLR43.
