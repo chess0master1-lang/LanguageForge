@@ -1,0 +1,697 @@
+# sv: frequent words whose dictionary glosses lead with a rare, wrong or grammatical-description sense. Model-assisted for
+# LanguageForge, awaiting native-speaker review. These replace the dictionary entries for the listed words only.
+är	verb	am, is, are (vara)
+jag	pron	I
+det	pron	it; that; the (before an adjective + ett-word); there (det finns = there is)
+en	article	a, an (with en-words); one
+i	prep	in; at; for (a length of time)
+och	conj	and
+på	prep	on; at; in
+inte	adv	not
+du	pron	you (one person)
+har	verb	have, has (ha)
+för	prep	for; too (för stor = too big); because
+av	prep	of; by; from; off
+den	pron	it (en-words); that; the (before an adjective + en-word)
+med	prep	with; by (transport); also, too
+han	pron	he
+till	prep	to; for; until; one more (en till)
+de	pron	they; the (before an adjective + plural noun); those
+var	verb	was, were (vara); where; each
+ett	article	a, an (with ett-words); one
+kan	verb	can, am/is/are able to; know (a language, a skill) (kunna)
+vi	pron	we
+här	adv	here
+mig	pron	me; myself
+hon	pron	she
+sig	pron	himself, herself, itself, themselves, oneself
+dig	pron	you (one person, as object); yourself
+kommer	verb	come, comes; will (kommer att) (komma)
+vad	pron	what
+så	adv	so; like that; then
+eller	conj	or
+från	prep	from
+hur	adv	how
+skulle	verb	would; should; was/were going to (ska)
+ni	pron	you (more than one person)
+hade	verb	had (ha)
+mycket	adv	much, a lot; very
+men	conj	but
+vill	verb	want, wants (vilja)
+ha	verb	to have
+när	conj	when
+där	adv	there; where
+alla	pron	all; everyone, everybody
+många	pron	many
+göra	verb	to do; to make
+under	prep	under; during
+ut	adv	out (movement)
+vid	prep	by, at, next to
+finns	verb	there is, there are; exist, exists (finnas)
+efter	prep	after; behind
+man	pron	one, you, people in general; man; husband
+andra	adj	other, others (annan); second
+detta	pron	this
+bara	adv	only, just
+behöver	verb	need, needs (behöva)
+över	prep	over; above; across; more than
+upp	adv	up
+två	num	two
+tycker	verb	think, thinks (have an opinion); tycker om = like, likes (tycka)
+år	noun	year, years
+bra	adj	good; well
+ta	verb	to take
+varför	adv	why
+vet	verb	know, knows (a fact) (veta)
+nu	adv	now
+ofta	adv	often
+gör	verb	do, does; make, makes (göra)
+honom	pron	him
+sina	det	his/her/its/their own (with plurals) (sin)
+även	adv	also, too; even
+oss	pron	us; ourselves
+också	adv	also, too
+sa	verb	said (säga)
+gå	verb	to walk; to go; to leave
+in	adv	in, into (movement)
+gillar	verb	like, likes (gilla)
+dem	pron	them
+blev	verb	became, got; was/were (with a past participle) (bli)
+någon	pron	someone, anyone; some, any
+mot	prep	towards; against
+få	verb	to get, to receive; to be allowed to; few
+se	verb	to see; to look
+ser	verb	see, sees; look, looks (se)
+människor	noun	people, human beings (människa)
+mitt	pron	my, mine (with ett-words) (min); middle; right (mitt i = in the middle of)
+sitt	det	his/her/its/their own (with ett-words) (sin)
+åt	prep	for; to, towards; ate (äta)
+bli	verb	to become, to get
+utan	prep	without; but (instead)
+gjorde	verb	did; made (göra)
+lite	adv	a little, a bit; some
+fick	verb	got, received; was/were allowed to; had to (få)
+går	verb	walk, walks; go, goes (gå); i går = yesterday
+kom	verb	came; come! (komma)
+väldigt	adv	very, really
+några	pron	some, a few; any
+gick	verb	went; walked; left (gå)
+henne	pron	her (as object)
+genom	prep	through; by (doing something)
+något	pron	something, anything; some, any (with ett-words)
+sedan	adv	then, afterwards; since; ago (för ... sedan)
+barn	noun	child, children
+första	num	first
+tror	verb	think, thinks; believe, believes (tro)
+såg	verb	saw; looked (se); a saw (tool)
+får	verb	get, gets; may, am/is/are allowed to (få); sheep
+allt	pron	everything, all
+tre	num	three
+vem	pron	who
+kunde	verb	could, was/were able to; knew how to (kunna)
+denna	det	this (with en-words)
+tid	noun	time
+dag	noun	day
+hela	adj	the whole, all of (hel)
+tog	verb	took (ta)
+vilket	pron	which, what (with ett-words); which (referring to a whole clause)
+nya	adj	new (with plurals, or after the/my/this) (ny)
+ge	verb	to give
+fortfarande	adv	still (continuing)
+vissa	pron	some, certain (viss)
+mellan	prep	between
+känner	verb	feel, feels; know, knows (a person) (känna)
+alltid	adv	always
+dessa	det	these (denna)
+ditt	pron	your, yours (with ett-words) (din)
+varje	det	every, each
+borde	verb	should, ought to (böra)
+talar	verb	speak, speaks; talk, talks (tala)
+ligger	verb	lie, lies; am/is/are located (ligga)
+bil	noun	car
+igen	adv	again; shut, closed
+sätt	noun	way, manner
+er	pron	you (more than one person, as object); your, yours; yourselves
+deras	pron	their, theirs
+mina	pron	my, mine (with plurals) (min)
+ville	verb	wanted (vilja)
+bor	verb	live, lives (in a place) (bo)
+olika	adj	different, various; differently
+dess	pron	its
+tillbaka	adv	back (returning)
+verkligen	adv	really, truly
+älskar	verb	love, loves (älska)
+grund	noun	ground, foundation, basis; på grund av = because of; shallow
+varit	verb	been (vara)
+innan	conj	before
+sade	verb	said (säga)
+hjälpa	verb	to help
+samma	pron	same, the same
+flesta	adj	most (de flesta = most, most people)
+pratar	verb	talk, talks; speak, speaks (prata)
+inget	pron	no, none (with ett-words); nothing (ingen)
+vilken	det	which, what (with en-words); what a ...!
+del	noun	part; share; en del = some
+då	adv	then, at that time; when; in that case
+trodde	verb	thought, believed (tro)
+flera	det	several; more
+vatten	noun	water
+gav	verb	gave (ge)
+dina	pron	your, yours (with plurals) (din)
+ner	adv	down
+blir	verb	become, becomes; get, gets; will be (bli)
+började	verb	began, started (börja)
+säger	verb	say, says (säga)
+hos	prep	at someone's place, with (hos mig = at my place)
+tidigare	adv	earlier, before, previously; earlier, previous
+ganska	adv	quite, rather, pretty
+särskilt	adv	especially, particularly
+själv	pron	myself, yourself, himself, herself, itself; alone, by oneself
+äter	verb	eat, eats (äta)
+stora	adj	big, large; great (with plurals, or after the/my/this) (stor)
+runt	prep	around
+namn	noun	name
+hjälp	noun	help
+inga	det	no, not any (with plurals) (ingen)
+medan	conj	while
+världen	noun	the world (värld)
+nästan	adv	almost, nearly
+kanske	adv	maybe, perhaps
+tar	verb	take, takes (ta)
+mat	noun	food
+inom	prep	within, in
+äta	verb	to eat
+engelska	noun	English (language); English (adjective) (engelsk)
+språk	noun	language
+djur	noun	animal, animals
+mest	adv	most; mostly (mycket)
+hus	noun	house; building
+bort	adv	away (movement)
+franska	noun	French (language); French (adjective) (fransk)
+land	noun	country; land
+enligt	prep	according to
+länder	noun	countries (land)
+låt	noun	song; let! (låta)
+någonting	pron	something, anything
+längre	adj	longer; taller (lång); further; inte längre = no longer
+mindre	adj	smaller (liten); less (lite)
+staden	noun	the city, the town (stad)
+väg	noun	road; way
+pengar	noun	money
+stort	adj	big, large; great (with ett-words) (stor)
+ur	prep	out of, from
+gjort	verb	done; made (göra)
+plats	noun	place; space, room; seat
+tiden	noun	the time (tid)
+största	adj	biggest, largest; greatest (stor)
+talet	noun	the number; the speech (tal); 1900-talet = the 20th century
+sett	verb	seen (se)
+saker	noun	things (sak)
+länge	adv	for a long time, long
+helt	adv	completely, entirely
+både	conj	both (både ... och = both ... and)
+vilja	verb	to want; will (noun)
+köpa	verb	to buy
+säga	verb	to say; to tell
+kallas	verb	am/is/are called (kalla)
+köpte	verb	bought (köpa)
+ger	verb	give, gives (ge)
+hoppas	verb	to hope; hope, hopes
+skolan	noun	the school; school (skola)
+lätt	adj	easy; light (not heavy); easily
+lära	verb	to teach; lära sig = to learn
+blivit	verb	become, got; been (with a past participle) (bli)
+försökte	verb	tried (försöka)
+fram	adv	forward; out, up to; there (komma fram = arrive)
+enda	pron	only, single (one)
+precis	adv	exactly, precisely; just, just now
+hatar	verb	hate, hates (hata)
+problem	noun	problem, problems
+hund	noun	dog
+tio	num	ten
+tillsammans	adv	together
+bör	verb	should, ought to (böra)
+fråga	noun	question; to ask
+åka	verb	to go (by vehicle), to travel, to ride
+nästa	adj	next
+ibland	adv	sometimes
+använda	verb	to use
+kvinnor	noun	women (kvinna)
+fem	num	five
+gånger	noun	times (tre gånger = three times) (gång)
+senare	adv	later
+större	adj	bigger, larger; greater (stor)
+rätt	adj	right, correct; quite; dish, course (food)
+verkar	verb	seem, seems (verka)
+emot	prep	against; towards
+håller	verb	hold, holds; keep, keeps; håller med = agree, agrees (hålla)
+bästa	adj	best (bra)
+landet	noun	the country; the countryside (land)
+folk	noun	people; a people, nation
+ny	adj	new
+kaffe	noun	coffee
+stanna	verb	to stay; to stop
+liv	noun	life
+dog	verb	died (dö)
+annat	pron	other, another; else (with ett-words) (annan)
+använder	verb	use, uses (använda)
+gång	noun	time, occasion (en gång = once); walking; corridor, aisle
+huset	noun	the house (hus)
+lika	adv	equally, as (lika stor som = as big as)
+ord	noun	word, words
+slut	noun	end; finished, over; sold out
+gammal	adj	old
+jorden	noun	the Earth; the ground, the soil (jord)
+prata	verb	to talk, to speak
+rummet	noun	the room (rum)
+hem	adv	home (going home); home (noun)
+egen	pron	own (min egen = my own)
+heter	verb	am/is/are called (jag heter = my name is) (heta)
+gamla	adj	old (with plurals, or after the/my/this) (gammal)
+fler	det	more (in number)
+fyra	num	four
+ungefär	adv	about, approximately
+förstå	verb	to understand
+hemma	adv	at home
+ingenting	pron	nothing
+lång	adj	long; tall (of a person)
+vacker	adj	beautiful
+svårt	adj	difficult, hard (with ett-words) (svår); severely
+miljoner	num	millions, million (miljon)
+boken	noun	the book (bok)
+börjar	verb	begin, begins; start, starts (börja)
+bilen	noun	the car (bil)
+ned	adv	down
+morgon	noun	morning; i morgon = tomorrow
+annan	pron	other, another; else
+vilka	pron	which, what (with plurals); who (plural) (vilken)
+nog	adv	probably; enough
+båda	det	both
+spanska	noun	Spanish (language); Spanish (adjective) (spansk)
+förra	adj	last, previous (förra veckan = last week)
+används	verb	am/is/are used (använda)
+små	adj	small, little (with plurals) (liten)
+son	noun	son
+ännu	adv	still, yet; even (ännu bättre = even better)
+snabbt	adv	quickly, fast
+står	verb	stand, stands; det står = it says (in writing) (stå)
+skrev	verb	wrote (skriva)
+hitta	verb	to find
+varandra	pron	each other
+först	adv	first, at first
+dagen	noun	the day (dag)
+skriva	verb	to write
+tyska	noun	German (language); German (adjective) (tysk)
+solen	noun	the sun (sol)
+hålla	verb	to hold; to keep; to last
+förstår	verb	understand, understands (förstå)
+gott	adj	good, tasty (with ett-words) (god); well
+hunden	noun	the dog (hund)
+lämna	verb	to leave; to hand in, to hand over
+ihåg	adv	only in komma ihåg = to remember
+resa	verb	to travel; trip, journey
+hand	noun	hand
+vägen	noun	the road; the way (väg)
+gången	noun	the time, the occasion (den här gången = this time) (gång)
+visste	verb	knew (a fact) (veta)
+dagar	noun	days (dag)
+natten	noun	the night (natt)
+dörren	noun	the door (dörr)
+personer	noun	people, persons (person)
+betyder	verb	mean, means (betyda)
+vänner	noun	friends (vän)
+tyckte	verb	thought (had an opinion); tyckte om = liked (tycka)
+livet	noun	the life; life (liv)
+böcker	noun	books (bok)
+snart	adv	soon
+kände	verb	felt; knew (a person) (känna)
+fått	verb	got, received; been allowed to (få)
+exempel	noun	example; till exempel = for example
+norra	adj	northern, north
+bland	prep	among
+vanligtvis	adv	usually
+sluta	verb	to stop, to quit; to end
+vänta	verb	to wait
+just	adv	just; exactly; just nu = right now
+illa	adv	badly, bad
+hittade	verb	found (hitta)
+far	noun	father
+arbetar	verb	work, works (arbeta)
+händer	verb	happen, happens (hända); hands (hand)
+långt	adv	far; long (with ett-words) (lång)
+fanns	verb	there was, there were; existed (finnas)
+våra	pron	our, ours (with plurals) (vår)
+enkelt	adv	simply, easily; simple, easy (with ett-words) (enkel)
+endast	adv	only
+historia	noun	history; story
+omkring	prep	around; about, approximately
+tv	noun	TV, television
+satt	verb	sat, was/were sitting (sitta); put (sätta)
+tro	verb	to believe, to think; faith, belief
+ensam	adj	alone; lonely
+berättade	verb	told (berätta)
+försöker	verb	try, tries (försöka)
+snäll	adj	kind, nice
+berätta	verb	to tell
+person	noun	person
+faktiskt	adv	actually, in fact
+minuter	noun	minutes (minut)
+tidigt	adv	early
+låg	adj	low; lay, was/were located (ligga)
+polisen	noun	the police; the police officer (polis)
+arbeta	verb	to work
+ön	noun	the island (ö)
+fall	noun	case (i så fall = in that case); fall
+s	noun	-
+erbjuder	verb	offer, offers (erbjuda)
+titta	verb	to look, to watch
+riktigt	adv	really, very; properly; real (with ett-words) (riktig)
+spelar	verb	play, plays (a game, sport, music) (spela)
+död	adj	dead; death
+dricker	verb	drink, drinks (dricka)
+spela	verb	to play (a game, sport, music, a role)
+säker	adj	sure, certain; safe
+frågor	noun	questions (fråga)
+helst	adv	preferably, most of all; vem som helst = anyone
+hår	noun	hair
+vårt	pron	our, ours (with ett-words) (vår)
+huvudstad	noun	capital city
+rör	verb	touch, touches; move, moves; concern, concerns (röra); pipe, tube
+slutet	noun	the end (slut)
+platser	noun	places; seats (plats)
+god	adj	good; tasty
+mamma	noun	mum, mom, mother
+vän	noun	friend
+natt	noun	night
+fast	conj	although, though; stuck, fixed, firm
+familj	noun	family
+föräldrar	noun	parents (förälder)
+jobbet	noun	the job; work (the workplace) (jobb)
+upptagen	adj	busy; occupied
+te	noun	tea
+ens	adv	even (inte ens = not even); one's
+kort	adj	short; card; photo
+börja	verb	to begin, to start
+veta	verb	to know (a fact)
+män	noun	men (man)
+barnen	noun	the children (barn)
+timmar	noun	hours (timme)
+vattnet	noun	the water (vatten)
+kräver	verb	demand, demands; require, requires (kräva)
+möjligt	adj	possible (with ett-words) (möjlig)
+vilda	adj	wild (with plurals, or after the/my/this) (vild)
+platsen	noun	the place; the seat (plats)
+året	noun	the year (år)
+längs	prep	along
+lokala	adj	local (with plurals, or after the/my/this) (lokal)
+forskare	noun	researcher, scientist; researchers, scientists
+höra	verb	to hear
+träffa	verb	to meet; to hit (a target)
+tillräckligt	adv	enough, sufficiently
+mannen	noun	the man; the husband (man)
+förlorade	verb	lost (förlora)
+nytt	adj	new (with ett-words) (ny)
+bo	verb	to live (in a place); nest
+viktig	adj	important
+skeppet	noun	the ship (skepp)
+inklusive	prep	including
+senaste	adj	latest, most recent; last (sen)
+består	verb	consist, consists (av = of) (bestå)
+bok	noun	book
+bad	verb	asked (someone to do something); prayed (be); bath, swim
+håll	noun	direction; hold!, keep! (hålla)
+åker	verb	go, goes (by vehicle); travel, travels (åka); field
+dit	adv	there (to that place)
+sjuk	adj	ill, sick
+svenska	noun	Swedish (language); Swedish (adjective) (svensk)
+fel	adj	wrong; mistake, error, fault
+alls	adv	at all (inte alls = not at all)
+sant	adj	true (with ett-words) (sann)
+ont	noun	pain (ha ont = to be in pain); evil
+brukade	verb	used to, usually did (bruka)
+fungerar	verb	work, works; function, functions (fungera)
+katt	noun	cat
+tåget	noun	the train (tåg)
+vann	verb	won (vinna)
+utanför	prep	outside
+vintern	noun	the winter; winter (vinter)
+använde	verb	used (använda)
+mars	noun	March
+delen	noun	the part (del)
+före	prep	before; ahead of
+delar	noun	parts (del); share, shares; divide, divides (dela)
+the	noun	-
+liknande	adj	similar
+sanningen	noun	the truth (sanning)
+hör	verb	hear, hears (höra)
+hämta	verb	to fetch, to get, to pick up
+problemet	noun	the problem (problem)
+hjälper	verb	help, helps (hjälpa)
+hände	verb	happened (hända)
+fru	noun	wife; Mrs
+frågade	verb	asked (fråga)
+satte	verb	put, placed; satte sig = sat down (sätta)
+musik	noun	music
+stod	verb	stood; det stod = it said (in writing) (stå)
+besöka	verb	to visit
+hörde	verb	heard (höra)
+önskar	verb	wish, wishes (önska)
+vinna	verb	to win
+lag	noun	law; team
+utomlands	adv	abroad
+floden	noun	the river (flod)
+högre	adj	higher; louder (hög)
+handlar	verb	shop, shops; handlar om = is about (handla)
+mening	noun	sentence; meaning, point; opinion
+ihop	adv	together
+början	noun	beginning, start
+minst	adv	at least; smallest (liten); least (lite)
+procent	noun	per cent
+amerikanska	adj	American (with plurals, or after the/my/this) (amerikansk)
+såsom	conj	such as, like, as
+råd	noun	advice; ha råd = to be able to afford; council
+köra	verb	to drive
+katter	noun	cats (katt)
+läser	verb	read, reads; study, studies (läsa)
+föll	verb	fell (falla)
+full	adj	full; drunk
+lycklig	adj	happy
+viktigt	adj	important (with ett-words) (viktig)
+dotter	noun	daughter
+kväll	noun	evening; i kväll = tonight
+ifrån	prep	from; away from
+höll	verb	held; kept; höll med = agreed (hålla)
+ben	noun	leg, legs; bone, bones
+själva	pron	ourselves, yourselves, themselves; by themselves; the actual (själv)
+slutade	verb	stopped, quit; ended (sluta)
+dollar	noun	dollar, dollars
+fåglar	noun	birds (fågel)
+föddes	verb	was/were born (föda)
+per	prep	per (per dag = per day)
+visar	verb	show, shows (visa)
+information	noun	information
+trots	prep	despite, in spite of
+beteende	noun	behaviour
+kända	adj	famous, well-known (with plurals, or after the/my/this) (känd)
+sidan	noun	the side; the page (sida)
+kultur	noun	culture
+norr	noun	north
+roligt	adj	fun; funny (with ett-words) (rolig)
+sitter	verb	sit, sits; am/is/are sitting (sitta)
+borta	adv	away, gone
+säg	verb	say!, tell! (säga)
+hjälpte	verb	helped (hjälpa)
+säkert	adv	certainly, surely, probably; safely; safe, certain (with ett-words) (säker)
+tänker	verb	think, thinks; intend, intends to, am/is/are going to (tänka)
+dåligt	adv	badly; bad (with ett-words) (dålig)
+ung	adj	young
+bäst	adj	best (bra)
+visade	verb	showed (visa)
+försök	noun	attempt, try; try! (försöka)
+japanska	noun	Japanese (language); Japanese (adjective) (japansk)
+dö	verb	to die
+dålig	adj	bad; poor (quality); unwell
+huvudet	noun	the head (huvud)
+låter	verb	sound, sounds; let, lets (låta)
+pojken	noun	the boy (pojke)
+närvarande	adj	present, in attendance; för närvarande = at present
+behövde	verb	needed (behöva)
+trettio	num	thirty
+kriget	noun	the war (krig)
+stad	noun	city, town
+mål	noun	goal, aim; meal (mål mat); court case
+havet	noun	the sea, the ocean (hav)
+populära	adj	popular (with plurals, or after the/my/this) (populär)
+cirka	adv	about, approximately
+ledde	verb	led (leda)
+ytterligare	adv	further, additional, another
+europeiska	adj	European (with plurals, or after the/my/this) (europeisk)
+antal	noun	number, quantity
+inkluderar	verb	include, includes (inkludera)
+ute	adv	out, outside, outdoors
+drack	verb	drank (dricka)
+bror	noun	brother
+simma	verb	to swim
+vart	adv	where (to what place)
+dricka	verb	to drink; drink (noun)
+betala	verb	to pay
+kvar	adv	left, remaining; still there
+rädda	verb	to save, to rescue; afraid (with plurals) (rädd)
+bussen	noun	the bus (buss)
+meningen	noun	the sentence; the meaning, the point (mening)
+döda	verb	to kill; dead (with plurals) (död)
+säljer	verb	sell, sells (sälja)
+öppna	verb	to open; open (with plurals) (öppen)
+tänka	verb	to think; to intend to
+tvungen	adj	forced (vara tvungen att = to have to)
+ursäkt	noun	apology; excuse
+brukar	verb	usually do, usually does (bruka)
+tittade	verb	looked, watched (titta)
+sju	num	seven
+föredrar	verb	prefer, prefers (föredra)
+kostar	verb	cost, costs (kosta)
+maten	noun	the food (mat)
+tappade	verb	dropped; lost (tappa)
+säkra	adj	safe; sure, certain (with plurals) (säker); to secure
+direkt	adv	directly, straight away; direct
+tur	noun	luck; turn; trip, tour
+allting	pron	everything
+behöva	verb	to need
+iväg	adv	away, off
+sättet	noun	the way, the manner (sätt)
+högt	adv	loudly; high, highly; high (with ett-words) (hög)
+beslut	noun	decision
+världens	noun	the world's (värld)
+olyckan	noun	the accident (olycka)
+fortsatte	verb	continued (fortsätta)
+misstag	noun	mistake
+hotell	noun	hotel
+någonstans	adv	somewhere, anywhere
+svar	noun	answer, reply
+all	det	all
+månaden	noun	the month (månad)
+relativt	adv	relatively
+skapa	verb	to create
+via	prep	via, through
+viss	det	certain, some
+h	noun	hour (short form, as in km/h)
+pappa	noun	dad, father
+tennis	noun	tennis
+bordet	noun	the table (bord)
+sent	adv	late
+syster	noun	sister
+jobbar	verb	work, works (jobba)
+åkte	verb	went (by vehicle), travelled (åka)
+hundar	noun	dogs (hund)
+vecka	noun	week
+tag	noun	grip, hold; a while (ett tag)
+frukost	noun	breakfast
+fotboll	noun	football, soccer
+söder	noun	south
+vore	verb	would be, were (det vore bra = it would be good) (vara)
+känna	verb	to feel; to know (a person)
+lämnade	verb	left; handed in (lämna)
+okej	adj	okay, OK
+talade	verb	spoke, talked (tala)
+äger	verb	own, owns (äga)
+ägg	noun	egg, eggs
+trädet	noun	the tree (träd)
+tagit	verb	taken (ta)
+skadade	adj	injured, damaged (skadad); injured, damaged (past tense) (skada)
+veckan	noun	the week (vecka)
+stark	adj	strong
+reser	verb	travel, travels (resa)
+besöker	verb	visit, visits (besöka)
+klara	verb	to manage, to cope with; ready, finished; clear (with plurals) (klar)
+tal	noun	speech; number
+goda	adj	good; tasty (with plurals, or after the/my/this) (god)
+slå	verb	to hit, to strike, to beat
+morgonen	noun	the morning (morgon)
+långa	adj	long; tall (with plurals, or after the/my/this) (lång)
+vanliga	adj	common, usual, ordinary (with plurals, or after the/my/this) (vanlig)
+turister	noun	tourists (turist)
+beroende	adj	dependent; addicted; beroende på = depending on
+poäng	noun	point, points; score
+namnet	noun	the name (namn)
+kunskap	noun	knowledge
+högsta	adj	highest (hög)
+östra	adj	eastern, east
+södra	adj	southern, south
+internationella	adj	international (with plurals, or after the/my/this) (internationell)
+områden	noun	areas, regions; fields (område)
+resenärer	noun	travellers (resenär)
+ögon	noun	eyes (öga)
+minns	verb	remember, remembers (minnas)
+gått	verb	gone; walked (gå)
+ringde	verb	called, phoned; rang (ringa)
+sak	noun	thing; matter
+väntar	verb	wait, waits; am/is/are waiting (vänta)
+slog	verb	hit, struck, beat (slå)
+vin	noun	wine
+lade	verb	put, laid (lägga)
+hit	adv	here (to this place)
+bodde	verb	lived (in a place) (bo)
+kör	verb	drive, drives (köra); choir
+fort	adv	fast, quickly
+måndag	noun	Monday
+bryr	verb	bryr sig = care, cares (bry sig)
+försöka	verb	to try
+ställa	verb	to put, to place (standing); ställa en fråga = to ask a question
+vidare	adv	further, on, onwards
+sådana	pron	such, like that (with plurals) (sådan)
+flygplatsen	noun	the airport (flygplats)
+värd	adj	worth; host
+anlände	verb	arrived (anlända)
+verkade	verb	seemed (verka)
+stoppa	verb	to stop; to put (into something)
+bild	noun	picture, image
+kärlek	noun	love
+egna	pron	own (with plurals) (egen)
+haft	verb	had (har haft = have had) (ha)
+studera	verb	to study
+fred	noun	peace
+körde	verb	drove (köra)
+sällan	adv	seldom, rarely
+kvinna	noun	woman
+ordet	noun	the word (ord)
+därför	adv	therefore, that is why; därför att = because
+lättare	adj	easier; lighter (lätt)
+krig	noun	war
+förväg	noun	only in i förväg = in advance
+klass	noun	class
+generellt	adv	generally, in general
+olympiska	adj	Olympic (olympisk)
+åren	noun	the years (år)
+tusentals	adv	thousands of
+antingen	conj	either (antingen ... eller = either ... or)
+heller	adv	either (inte heller = not either, nor)
+undrar	verb	wonder, wonders (undra)
+lita	verb	to trust (lita på = to trust, to rely on)
+sen	adj	late; then, afterwards; since (short for sedan)
+sova	verb	to sleep
+mötet	noun	the meeting (möte)
+skriver	verb	write, writes (skriva)
+bröd	noun	bread
+saknar	verb	miss, misses; lack, lacks (sakna)
+kommit	verb	come (har kommit = have come) (komma)
+sov	verb	slept (sova)
+träffade	verb	met; hit (a target) (träffa)
+fisk	noun	fish
+glömde	verb	forgot (glömma)
+gifta	adj	married (with plurals) (gift); gifta sig = to get married
+idé	noun	idea
+öl	noun	beer
+överens	adv	in agreement (komma överens = to agree, to get along)
+himlen	noun	the sky; heaven (himmel)
+skepp	noun	ship
+sommaren	noun	the summer; summer (sommar)
+gift	adj	married; poison
+litet	adj	small, little (with ett-words) (liten)
+italienska	noun	Italian (language); Italian (adjective) (italiensk)
+barnet	noun	the child (barn)
+intresserad	adj	interested (av = in)
+äpple	noun	apple
+ändå	adv	still, anyway, nevertheless
+nio	num	nine
+fängelse	noun	prison, jail
+flyga	verb	to fly

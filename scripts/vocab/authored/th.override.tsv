@@ -1,6 +1,5 @@
 # th: very common words whose dictionary glosses lead with a grammatical description. Authored for LanguageForge,
 # awaiting native-speaker review. These replace the dictionary entries for the listed words only.
-ที่	particle	that, which, who (relative); at; place
 การ	noun	(prefix turning a verb into a noun: -ing, -tion); also work, affair
 ความ	noun	(prefix turning an adjective or verb into an abstract noun: -ness); also matter, content
 คุณ	pron	you (polite)
@@ -11,3 +10,590 @@
 ระ	fragment	(part of a longer word, e.g. ระหว่าง, ระบบ)
 ติ	fragment	(part of a longer word, e.g. ติดต่อ)
 อร	fragment	(part of a longer word split by segmentation)
+ที่	particle	that, which, who; at; place; (before a number) -th: ที่สอง second
+ใน	prep	in, inside
+และ	conj	and
+นี้	det	this, these (after the noun)
+อยู่	verb	to be (somewhere), to live, to stay; (after a verb) -ing, right now
+กับ	conj	with; and
+จาก	prep	from; to leave, to part from
+อย่าง	noun	kind, type, sort; like, as; (before an adjective) -ly
+ทาง	noun	way, path, route; direction; by way of
+ซึ่ง	pron	which, that, who (joins a clause to a noun)
+ขึ้น	verb	to go up, to rise; to get on (a bus, train); (after a verb) up, more
+โดย	prep	by; by means of
+นั้น	det	that, those (after the noun)
+กัน	pron	each other, together (after a verb)
+มาก	adv	very, very much; a lot, many
+เขา	pron	he, she, they; mountain, hill; horn (of an animal)
+ด้วย	adv	also, too; with, by means of; (in requests) please
+ผู้	noun	person who … (ผู้ + verb: one who does it); male (of animals)
+คือ	verb	to be (defining what something is); that is, namely
+มัน	pron	it; (informal) he, she, they; oily, fatty; potato, yam
+ก็	particle	then, so; also; well … (links ideas)
+สามารถ	verb	can, to be able to
+มา	verb	to come; (after a verb) towards the speaker
+เมื่อ	conj	when; (before a past time) at, on, ago
+เรา	pron	we, us; (informal) I
+สิ่ง	noun	thing
+ทำ	verb	to do; to make
+ประเทศ	noun	country, nation
+ตัว	noun	body; self; counter for animals, clothes, tables, chairs and letters
+ปี	noun	year
+ใช้	verb	to use; to spend (money, time)
+เกิด	verb	to be born; to happen, to occur
+ถึง	verb	to arrive, to reach; to, until; about (someone); even though
+เพื่อ	prep	for, in order to
+ส่วน	noun	part, portion; as for
+ทั้ง	det	all, the whole; both (ทั้ง … และ …: both … and …)
+หนึ่ง	num	one
+เวลา	noun	time; when
+ภาษา	noun	language
+เธอ	pron	she, her; you (informal)
+เดิน	verb	to walk
+นัก	noun	person who does … (นัก + verb or noun: -er, -ist); (after a negative) very, so
+หน้า	noun	face; page; front, in front of; next (week, month); season
+ใหญ่	adj	big, large
+ยัง	adv	still, yet; (with a negative) not yet; to, towards
+ตั้ง	verb	to set up, to establish; to put, to place upright; as much as, as many as
+พวกเขา	pron	they, them
+เมือง	noun	city, town; (older use) country
+ครั้ง	noun	time, occasion (once, twice …)
+อีก	adv	again; more, another
+ทำให้	verb	to cause, to make (something happen)
+ไม่ได้	adv	did not; (after a verb) cannot
+หลาย	det	many, several
+แห่ง	prep	of (formal); place; counter for places
+ดี	adj	good; well
+ที่สุด	adv	the most, -est (after an adjective)
+เห็น	verb	to see
+ต่าง	adj	different; each, separately
+เข้า	verb	to enter, to go in; (after a verb) in, into
+อาจ	verb	may, might
+ชาว	noun	people of … (a place, job or group): ชาวไทย Thai people
+ตาม	verb	to follow; according to; along
+ต่อ	verb	to continue, to extend; per; to, towards; next
+บน	prep	on, on top of; above
+หลัง	prep	behind; after; back (of the body); counter for houses
+เรื่อง	noun	story; matter, subject; about; counter for stories and films
+กล่าว	verb	to say, to state (formal)
+บาง	det	some; thin (not thick)
+ลง	verb	to go down; to get off (a bus, train); (after a verb) down
+เดียว	adj	only one, single; same
+โลก	noun	world; the Earth
+พูด	verb	to speak, to say, to talk
+ภาพ	noun	picture, image; (in compounds) state, condition
+ออก	verb	to go out, to leave; (after a verb) out
+สร้าง	verb	to build, to create
+สอง	num	two
+รถ	noun	car; vehicle
+ช่วง	noun	period (of time); section, stretch
+อาหาร	noun	food; meal
+ต่าง ๆ	adj	various, different
+เท่า	adj	equal, as much as; times (สองเท่า: double)
+เกี่ยว	verb	to be related, to concern (เกี่ยวกับ: about); to hook; to harvest (rice)
+ชีวิต	noun	life
+ของคุณ	det	your, yours
+แบบ	noun	type, style; pattern, model; like, in the manner of
+เที่ยว	verb	to go out for fun, to travel, to visit places; trip
+สถาน	noun	place (in compounds, e.g. สถานที่ place)
+เริ่ม	verb	to begin, to start
+ธรรม	noun	dharma, the Buddha's teaching; virtue, justice
+ผล	noun	result, effect; fruit; counter for fruit
+เหล่า	noun	group; (before a noun) these, those, the various
+สัตว์	noun	animal
+เนื่อง	conj	due to, because (in เนื่องจาก); connected, continuous (in ต่อเนื่อง)
+ของฉัน	det	my, mine
+น้อย	adj	little, few; small in amount
+นั่น	pron	that, that one; there
+ก่อน	prep	before; first (before doing anything else); ago
+ควร	verb	should, ought to
+ดู	verb	to look at, to watch; to seem
+รับ	verb	to receive, to accept; to pick up (someone); to answer (the phone)
+เสีย	verb	broken, spoiled; to lose; to pay, to spend; to pass away
+อื่น ๆ	adj	other, others
+เจ้า	noun	lord, prince, royalty; owner (in เจ้าของ); (old-fashioned) you
+ใหม่	adj	new; again
+ชอบ	verb	to like
+คำ	noun	word; mouthful, bite
+ณ	prep	at, in, on (formal)
+ไว้	verb	to keep, to put; (after a verb) for later, so that it stays
+ที่นี่	adv	here
+ทุก	det	every, each
+หาก	conj	if (formal)
+กลาง	noun	middle, centre; in the middle of; medium
+เล็ก	adj	small, little
+หว่าง	noun	gap, space between (mostly in ระหว่าง: between, during)
+เพียง	adv	only, just
+ชาติ	noun	nation; life, incarnation (ชาติหน้า: next life)
+รวม	verb	to combine, to add up, to include; total
+เรือ	noun	boat, ship
+ด้าน	noun	side, aspect; field, area
+เรียก	verb	to call; to be called, to name
+ตอน	noun	time, period; when, at (a time of day); episode
+กรรม	noun	karma; action, deed; (grammar) object
+กา	noun	crow (bird); kettle; to mark with a cross
+เลย	adv	(with a negative) at all; really, so much; so, therefore; past, beyond
+ฐาน	noun	base, foundation
+เด็ก	noun	child, kid
+เหตุ	noun	cause, reason; incident
+ข้อ	noun	item, point, clause; joint (of the body); counter for questions and rules
+เงิน	noun	money; silver
+แข่ง	verb	to compete, to race
+ท่อง	verb	to recite, to learn by heart; to roam, to travel
+หมาย	verb	to mean, to intend (in หมายความว่า, หมายถึง); warrant
+วิทยา	noun	knowledge, science; (in compounds) -ology
+สำคัญ	adj	important
+หนัง	noun	film, movie; skin, leather
+จำนวน	noun	number, amount
+เร็ว	adj	fast, quick; early, soon
+กระ	noun	freckle, spot; hawksbill turtle
+เกาะ	noun	island; to hold on to, to cling to
+เสียง	noun	sound, voice, noise; vote
+รัฐ	noun	state; government
+จึง	conj	therefore, so
+หมด	verb	to be used up, to run out; (after a verb) all, completely
+วิธี	noun	way, method
+ใด	pron	which, any (formal)
+นี่	pron	this, this one; here; hey, look
+ไม่ใช่	adv	no, is not, not (that)
+ไร	pron	what (short for อะไร)
+ของเขา	det	his, her, their
+บอก	verb	to tell
+แรก	adj	first
+ผ่าน	verb	to pass, to go past; to pass (a test); through, via
+ฝรั่ง	noun	Westerner, white foreigner; guava
+เหนือ	prep	above, over; north
+กิน	verb	to eat; (informal) to drink; to consume, to use up
+แสดง	verb	to show, to display; to perform, to act
+เปล	noun	cradle; hammock; stretcher
+ใจ	noun	heart, mind, feelings
+แตก	verb	to break, to shatter, to crack
+ตก	verb	to fall, to drop; to fail (an exam)
+เหมือน	adj	same, alike; like, as
+ต้น	noun	beginning, early part; plant, tree trunk; counter for trees and plants
+เดือน	noun	month; moon
+ดัง	adj	loud; famous; like, as (formal)
+เล่น	verb	to play
+ขัน	noun	water dipper, bowl; to tighten (a screw); to crow; funny
+พอ	adj	enough; as soon as, when
+เลือก	verb	to choose, to select; to elect
+โรง	noun	building, hall (in compounds: โรงเรียน school, โรงแรม hotel)
+เท	verb	to pour
+โอ	interj	oh!; the letter O
+กลุ่ม	noun	group
+ใต้	prep	under, below; south
+ตะวัน	noun	sun (in ตะวันออก east, ตะวันตก west)
+หา	verb	to look for, to search; to go and see (someone)
+จน	conj	until; so … that; poor
+โทร	verb	to phone, to call
+ยิ่ง	adv	even more, increasingly (ยิ่ง … ยิ่ง …: the more … the more …); extremely
+ชน	verb	to crash into, to hit; (in compounds) people
+ซา	verb	to ease off, to die down
+อัน	noun	piece, thing; counter for small objects
+พยายาม	verb	to try, to make an effort
+ทางการ	adj	official, formal; the authorities
+ข้าง	noun	side; beside, next to; counter for one of a pair (hand, shoe)
+สาม	num	three
+เพิ่ม	verb	to increase, to add; more, extra
+ผิด	adj	wrong, incorrect; guilty
+มหา	adj	great (in compounds, e.g. มหาสมุทร ocean)
+ประมาณ	adv	about, approximately; to estimate
+มัก	adv	usually, often, to tend to
+พวก	noun	group (of people); (before a noun or pronoun) makes it plural
+ฤดู	noun	season
+อื่น	adj	other, another
+ระบบ	noun	system
+ดวง	noun	luck, fortune; counter for stars, eyes, lights and stamps
+หลัก	noun	main, principal; principle; post, pillar; digit
+เชื่อ	verb	to believe
+เข้าใจ	verb	to understand
+ยาก	adj	difficult, hard
+แรง	noun	strength, force; strong, hard, intense
+กฎหมาย	noun	law
+ระดับ	noun	level
+การใช้	noun	use, using (การ + ใช้)
+เปิด	verb	to open; to turn on
+ตรง	adj	straight; exact, on time; at (a spot)
+คิด	verb	to think; to calculate, to charge (a price)
+รายงาน	noun	report; to report
+ก็ตาม	particle	no matter what, -ever; although (in แม้ … ก็ตาม)
+จุ	verb	to hold, to have room for
+ลา	verb	to say goodbye; to take leave (from work or school); donkey
+พระ	noun	Buddhist monk; Buddha image; (before a name or noun) holy, royal
+ค่า	noun	value; cost, fee (ค่า + noun)
+ไหน	pron	which; where
+แค่	adv	only, just
+เซ	verb	to stagger, to lose one's balance
+ปกติ	adj	normal, usual; normally
+ออกจาก	verb	to leave, to go out of
+ทะเล	noun	sea
+กลับ	verb	to go back, to return; to turn over; on the contrary
+นก	noun	bird
+พร้อม	adj	ready; together with, at the same time
+ออ	verb	to crowd around
+จัด	verb	to arrange, to organise; intense, extreme
+สภาพ	noun	condition, state
+ชม	verb	to praise, to compliment; to watch, to view
+วันที่	noun	date (day of the month)
+เส้น	noun	line; strand, noodle; counter for long thin things
+ดาว	noun	star
+ทีม	noun	team
+ภูมิ	noun	land, region (in compounds)
+สู่	prep	to, towards
+ราย	noun	case, individual; counter for people or cases; (in compounds) list, per
+รัก	verb	to love
+สาย	adj	late; line, wire, route; counter for roads, rivers and lines
+ซิ	particle	(after a command or request) come on, do it
+เย	verb	-
+แข็ง	adj	hard, stiff; strong
+มือ	noun	hand
+บริการ	noun	service; to serve
+กำหนด	verb	to set, to fix, to determine; deadline, schedule
+คืน	noun	night; to return, to give back
+ยังคง	adv	still (continuing)
+ประกอบ	verb	to assemble, to put together; to consist (ประกอบด้วย: consist of)
+ร้อง	verb	to cry out, to shout; to sing (in ร้องเพลง); to cry (in ร้องไห้)
+พัก	verb	to rest, to take a break; to stay (at a hotel); a while
+รอบ	noun	round, lap, showing; around
+ศึกษา	verb	to study; education
+แก่	adj	old (of people, animals); strong, dark (of tea, colour); to, for (formal)
+หมู่	noun	group; (in หมู่บ้าน) village; blood group
+คา	verb	to be stuck, to be left in place
+เชื้อ	noun	germ, infection; ancestry, descent (in เชื้อชาติ, เชื้อสาย)
+ไปยัง	prep	to, towards (a place)
+บิน	verb	to fly
+เอง	pron	oneself, by oneself; only, just (emphasis)
+รูปแบบ	noun	form, format, style
+มอง	verb	to look, to look at
+การทำ	noun	doing, making (การ + ทำ)
+เอ	noun	the letter A; (interjection) hmm, I wonder
+เขต	noun	district, zone, area
+นอน	verb	to lie down; to sleep
+ชาย	noun	man, male; edge, border (in ชายแดน border, ชายหาด beach)
+น่า	particle	worth …, -able (น่า + verb: น่ารัก lovable, cute); probably, should
+จักร	noun	wheel, disc; machine; sewing machine
+กิจ	noun	business, activity, duty (mostly in compounds)
+สุด	adv	most, extremely; the end, furthest point
+คะแนน	noun	score, points, marks
+วัฒน	noun	progress, growth (in compounds, e.g. วัฒนธรรม culture)
+ระยะ	noun	distance; period, stage
+วง	noun	circle, ring; band, group; counter for rings and bands
+เกินไป	adv	too, too much
+ยังไม่	adv	not yet
+จำเป็น	adj	necessary; to need to
+เช้า	noun	morning
+วิ	noun	second (informal, short for วินาที)
+ผู้คน	noun	people
+ราว	adv	about, approximately; rail, railing
+ตอนนี้	adv	now, at the moment
+แม่น้ำ	noun	river
+จุด	noun	point, dot, spot; to light (a fire, candle)
+นาน	adj	long (of time), for a long time
+หญิง	noun	woman, female
+ภัย	noun	danger, disaster
+เท้า	noun	foot
+กม	noun	km, kilometre (abbreviation กม.)
+ชั่ว	adj	bad, evil; for the period of (in ชั่วโมง hour, ชั่วคราว temporary)
+ป่า	noun	forest, jungle; wild
+นิยม	verb	to be popular, to favour; (in compounds) -ism
+นับ	verb	to count
+วี	noun	the letter V; to fan
+ติด	verb	to stick, to attach; stuck; addicted to; next to
+ขณะที่	conj	while, when
+โต	adj	big; to grow up
+จ่าย	verb	to pay; to hand out
+บริษัท	noun	company, firm
+บ่อย	adv	often
+ข้อมูล	noun	information, data
+รอง	adj	deputy, vice-; second; to support from below
+ข้อง	verb	to be involved (in เกี่ยวข้อง); to be stuck; fish basket
+สน	noun	pine tree; (short for สนใจ) to be interested, to care
+เดิม	adj	original, former, same as before
+อันดับ	noun	rank, place, order
+ศตวรรษ	noun	century
+เจ็บ	verb	to hurt, to be sore; to be injured
+โรค	noun	disease, illness
+ห่าง	adj	far, distant, apart
+ครัว	noun	kitchen; household (in ครอบครัว family)
+ยุโรป	name	Europe; European
+ล้าน	num	million; bald
+นอกจาก	prep	besides, apart from, except
+ออกไป	verb	to go out, to leave; get out!
+ถนน	noun	road, street
+ตำรวจ	noun	police, police officer
+เฮ	interj	hooray!; to cheer
+หวัง	verb	to hope
+ตา	noun	eye; grandfather (mother's father); turn (in a game)
+คาด	verb	to expect, to predict; to fasten (a belt)
+ตรา	noun	stamp, seal, emblem; brand
+จันทร์	noun	Monday; moon
+เข้าไป	verb	to go in, to enter
+ประสบ	verb	to experience, to meet with (success, an accident)
+นิว	name	New (in place names, e.g. นิวยอร์ก New York)
+ไมล์	noun	mile
+กระทบ	verb	to affect, to have an impact on; to hit, to strike
+เย็น	adj	cold, cool; late afternoon, early evening
+ปด	verb	to lie, to tell lies
+แปลง	verb	to change, to convert; plot (of land)
+ซี	particle	(emphatic) of course, do it; the letter C
+นอก	prep	outside
+ดิน	noun	soil, earth, ground
+รายการ	noun	list, item; programme (TV, radio)
+ประจำ	adj	regular, usual; regularly; stationed at
+พล	noun	force, troops; power (in compounds)
+ดื่ม	verb	to drink
+นม	noun	milk; breast
+เลี้ยง	verb	to raise, to look after; to feed; to treat (someone to a meal)
+นั่ง	verb	to sit
+รู้สึก	verb	to feel
+ยาน	noun	vehicle, craft (in ยานอวกาศ spaceship); to sag
+ยม	noun	Yama, god of the dead
+ควบคุม	verb	to control, to supervise
+ร้าย	adj	bad, evil, fierce
+รา	noun	mould, fungus
+มนุษย์	noun	human, human being
+กีฬา	noun	sport
+ตาย	verb	to die; dead
+ยอด	noun	top, peak; total (amount); excellent
+อ่าน	verb	to read
+อายุ	noun	age; to be … years old
+สม	verb	to suit, to be fitting
+ใบ	noun	leaf; sheet, document; counter for bags, plates, glasses and tickets
+สิ้น	verb	to end, to come to an end
+ร่าง	noun	body, figure; draft; to draft
+ชั้น	noun	floor, storey; class, grade, level; shelf, layer
+ก่อ	verb	to cause, to start; to build
+สมัย	noun	era, period, time
+รี	adj	oval
+กลาย	verb	to turn into, to become (in กลายเป็น)
+ประตู	noun	door, gate; goal (football)
+ต่อไป	adv	next, from now on; (after a verb) to go on, to keep
+ปล่อย	verb	to release, to let go
+รอ	verb	to wait
+ตัวเอง	pron	oneself, myself, yourself
+จีน	name	China; Chinese
+โล	noun	kilo, kilogram (informal)
+สมุทร	noun	ocean, sea (in compounds)
+สาธารณ	adj	public (in compounds, e.g. สาธารณสุข public health)
+สอบ	verb	to take an exam, to test
+ดำเนิน	verb	to carry on, to proceed, to run (a business)
+ภาค	noun	region (of a country); part, sector; term (school)
+ว่าย	verb	to swim (in ว่ายน้ำ)
+เต็ม	adj	full
+พา	verb	to take, to bring (a person somewhere)
+ปลอด	verb	to be free from (in ปลอดภัย: safe)
+พายุ	noun	storm
+โบราณ	adj	ancient, old, old-fashioned
+นา	noun	rice field
+วัย	noun	age, stage of life
+พัฒนา	verb	to develop, to improve
+บุคคล	noun	person, individual
+ได้แก่	verb	namely, that is (introduces a list)
+หาย	verb	to disappear, to be lost; to recover (from illness)
+รู้จัก	verb	to know (a person, place), to be acquainted with
+แต่ง	verb	to dress, to decorate; to compose, to write; to marry (in แต่งงาน)
+ปิด	verb	to close, to shut; to turn off
+ตลอด	adv	throughout, all through; always, all the time
+ยาว	adj	long (in length)
+แนะนำ	verb	to recommend, to advise; to introduce
+หลวง	adj	royal, of the state; great, main (เมืองหลวง: capital city)
+ขณะ	noun	moment; while, during
+ไหว	verb	(after a verb) to be able to manage; to move, to shake
+เชิง	noun	aspect, manner (เชิง + noun: in terms of …); foot (of a hill)
+ไม่รู้	verb	to not know; I don't know
+ร้าน	noun	shop, store, restaurant
+ปรับ	verb	to adjust, to adapt; to fine (make pay a penalty)
+ราคา	noun	price
+ทั่ว	adj	all over, throughout
+เกือบ	adv	almost, nearly
+สิทธิ	noun	right, entitlement
+งบ	noun	budget
+ตำ	verb	to pound (with a pestle); to prick
+จนถึง	prep	until, up to
+แผ่น	noun	sheet, thin flat piece; counter for paper and discs
+ยุค	noun	era, age
+ล้อม	verb	to surround
+แปล	verb	to translate; to mean
+สำเร็จ	verb	to succeed; to be completed
+สัน	noun	ridge; spine (of a book), back (of a knife)
+รักษา	verb	to treat, to cure; to keep, to maintain
+แล	verb	to look; (old-fashioned) and
+ไห	noun	earthenware jar
+ละ	particle	(softening or emphatic) then, what about …?; per, each
+จบ	verb	to end, to finish; to graduate
+สาร	noun	substance, chemical; message
+กอง	noun	pile, heap; division, unit; to pile up
+บริเวณ	noun	area, surroundings
+ข่าว	noun	news
+ฝั่ง	noun	side, bank, shore
+ตอบ	verb	to answer, to reply
+ทำอะไร	verb	to do what?; what are you doing?
+มิ	adv	not (formal, literary)
+ถ่าย	verb	to take (a photo), to film; to transfer
+เลีย	verb	to lick
+ปรากฏ	verb	to appear, to turn out
+พันธุ์	noun	breed, variety, species
+สื่อ	noun	media, medium; to convey
+ลำ	noun	counter for boats and aircraft; trunk, stem
+พลัง	noun	power, energy
+องค์	noun	counter for royalty, gods and Buddha images; (in compounds) body, organ
+คม	adj	sharp
+วิ่ง	verb	to run
+แอป	noun	app
+ลอง	verb	to try, to try out
+ชา	noun	tea; numb
+สวน	noun	garden, park; orchard
+สนาม	noun	field, pitch, court; yard
+เก็บ	verb	to keep, to store; to pick up, to collect
+นาที	noun	minute
+วาน	noun	yesterday (in เมื่อวาน); to ask a favour
+อก	noun	chest, breast
+อี	noun	the letter E; (rude) put before a woman's name
+แยก	verb	to separate, to split; junction
+ศูนย์	num	zero; centre (ศูนย์การค้า: shopping centre)
+ประธาน	noun	president, chairperson; (grammar) subject
+โดยสาร	verb	to travel as a passenger
+แต่ละ	det	each
+วิจัย	verb	to research; research
+องค์กร	noun	organisation
+ตื่น	verb	to wake up, to be awake
+แสง	noun	light, ray
+ป่วย	verb	to be ill, sick
+ไหล	verb	to flow
+เชื่อม	verb	to connect, to join; to weld
+เปล่า	adj	empty, plain; no, not at all; (at the end of a question) or not?
+กลับมา	verb	to come back, to return
+สินค้า	noun	goods, product
+โรงแรม	noun	hotel
+ของเรา	det	our, ours
+คอม	noun	computer (short for คอมพิวเตอร์)
+ทหาร	noun	soldier; the military
+อาทิตย	noun	-
+ฉบับ	noun	issue, edition, version; counter for newspapers, letters and documents
+ก็ได้	particle	(that's) fine, all right; may also, either will do
+เกม	noun	game
+สนับ	noun	covering, guard (mostly in สนับสนุน: to support)
+อาการ	noun	symptom, condition
+มาตร	noun	measure, meter (in compounds)
+พัน	num	thousand; to wrap around
+ตนเอง	pron	oneself
+จำกัด	verb	to limit; limited
+รส	noun	taste, flavour
+เสมอ	adv	always; equal, tied (in a game)
+ล้ม	verb	to fall over; to collapse; to overthrow
+สุนัข	noun	dog (polite, formal)
+อนุญาต	verb	to allow, to permit; permission
+ย้าย	verb	to move (house, place), to transfer
+สงสัย	verb	to wonder, to doubt, to suspect
+บาด	verb	to cut (the skin)
+เอกสาร	noun	document
+สกี	noun	ski, skiing
+อา	noun	aunt or uncle (father's younger sibling); ah!
+พิจาร	verb	-
+พืช	noun	plant, crop
+กระบวน	noun	process (in กระบวนการ); procession
+เมตร	noun	metre
+สนใจ	verb	to be interested (in)
+ได้ยิน	verb	to hear
+หิมะ	noun	snow
+แคนาดา	name	Canada; Canadian
+สมาชิก	noun	member
+นาย	noun	Mr; boss, master; (informal, to a male) you
+แพทย์	noun	doctor, physician
+กองทัพ	noun	army, armed forces
+มน	adj	rounded
+การออก	noun	going out, leaving; issuing (การ + ออก)
+การบิน	noun	flying, aviation
+ค.ศ.	noun	AD, CE (Western calendar year)
+เซลล์	noun	cell (biology)
+ระเบิด	verb	to explode; bomb
+ถือ	verb	to hold, to carry; to regard as
+หลาก	adj	various, many (in หลากหลาย)
+ตน	pron	oneself, self; counter for giants and spirits
+เอา	verb	to take, to get; to want (a thing)
+ให้ฉัน	verb	give me; for me; let me
+แมว	noun	cat
+เพลง	noun	song
+ทันที	adv	immediately, at once
+ของผม	det	my, mine (male speaker)
+เหมาะ	adj	suitable, appropriate
+บ้าง	adv	some, somewhat; (in a question) asks for a list: what, who, where …?
+อุบัติ	verb	to occur, to arise (in อุบัติเหตุ: accident)
+ที	noun	time, occasion; (after a request) please, once
+การให้	noun	giving (การ + ให้)
+สี่	num	four
+มีน	noun	fish (literary); Pisces
+วางแผน	verb	to plan
+คณะ	noun	group, party, committee; faculty (university)
+ผ่านมา	verb	to pass by; (ที่ผ่านมา) past, last
+กรณี	noun	case, instance
+ที่สาม	adj	third
+คดี	noun	(legal) case, lawsuit
+ปริมาณ	noun	quantity, amount
+ไปสู่	prep	to, towards, leading to
+ขั้น	noun	step, stage, level
+แม้	conj	although, even though, even if
+เข้ามา	verb	to come in
+เหรอ	particle	really?, is that so? (question particle)
+รวด	adv	in a row, in one go; (in รวดเร็ว) fast
+เบอร์	noun	number, phone number; size
+กาแฟ	noun	coffee
+สเปน	name	Spain; Spanish
+ว่าน	noun	medicinal or lucky plant
+ที่มา	noun	origin, source
+โอกาส	noun	chance, opportunity; occasion
+ขับรถ	verb	to drive (a car)
+ประชุม	verb	to have a meeting; meeting
+นาม	noun	name (formal); noun
+บางคน	pron	some people, someone
+ค่อน	adv	more than half, mostly; (in ค่อนข้าง) rather, quite
+ปลาย	noun	end, tip
+ป้อง	verb	to shield, to protect (in ป้องกัน: to prevent, to protect)
+กาล	noun	time, period; (grammar) tense
+เติม	verb	to fill up, to top up, to add
+ขนส่ง	verb	to transport; transport
+สภา	noun	council, parliament, assembly
+แถลง	verb	to announce, to make a statement
+ผิว	noun	skin; surface
+ท่า	noun	posture, pose, gesture; pier, port
+คล้าย	adj	similar, like
+หลับ	verb	to sleep, to be asleep
+ฟัง	verb	to listen
+สุข	noun	happiness; happy
+สี	noun	colour; paint
+ไม่ชอบ	verb	to dislike, to not like
+ปาก	noun	mouth
+มาถึง	verb	to arrive
+ไม่เคย	adv	never, to have never (done)
+ตกลง	verb	to agree; OK, agreed
+เหตุผล	noun	reason
+ดอล	noun	dollar (short for ดอลลาร์)
+สังเกต	verb	to notice, to observe
+แจ้ง	verb	to inform, to notify, to report
+ทราบ	verb	to know (polite, formal)
+คู่	noun	pair, couple; counter for pairs
+อิตาลี	name	Italy; Italian
+ภูเขา	noun	mountain
+บันทึก	verb	to record, to note down, to save; note, record
+อ้าง	verb	to claim; to cite, to refer to
+อาณา	noun	authority, power (in compounds, e.g. อาณาจักร kingdom)
+ระวัง	verb	to be careful, to watch out
+ชนะ	verb	to win, to defeat
+กว้าง	adj	wide, broad
+กล้อง	noun	camera
+ยก	verb	to lift, to raise; round (in boxing)
+รูป	noun	picture, photo; shape, form; counter for monks
+ไทย	name	Thai; Thailand
+ดอ	noun	-
+บังคับ	verb	to force, to compel; to control
+ยึด	verb	to seize, to confiscate; to hold on to
+อัตรา	noun	rate
+ล่วง	verb	to pass, to go beyond (in ล่วงหน้า: in advance)
+เศรษฐ	noun	wealth (in compounds, e.g. เศรษฐกิจ economy)
+ราช	adj	royal (in compounds)
+หน่วย	noun	unit
+กษัตร	noun	king, monarch (usually written กษัตริย์)
+คำถาม	noun	question
+ฝัน	verb	to dream; dream
+สัญญา	noun	promise, contract; to promise

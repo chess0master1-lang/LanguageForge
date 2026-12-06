@@ -21,8 +21,13 @@ KNOWN = {'A1': 1, 'A2': 1, 'B1': 0.85, 'B2': 0.7, 'C1': 0}
 POOL = {'A1': 60, 'A2': 60, 'B1': 60, 'B2': 24, 'C1': 24}
 LOD = 'https://download.data.public.lu/resources/audioopname-vun-den-lod-beispillssatz-fraestemm-audio-recordings-of-the-lods-example-sentences-female-voice/20261105-143948/fraestemm.ogg.zip'
 REJECT = {'vi': {'cô ấy biết', 'trả lời tôi biết', 'để nó cho tôi', 'anh có nhớ bóng đá', 'anh có trên tàu không', 'cảm ơn gặp anh sau', 'anh có bánh gì', 'vâng hai', 'tôi là người anh', 'tôi muốn chỉ ra',
-                 'ba tháng cô ấy khá mới', 'anh lại y hệt như ba anh', 'trước tiên tôi phải được phép ứng cử', 'đặc điểm này buộc bạn phải tính đến', 'tôi muốn cho hấp cái này', 'anh đi mấy người', 'tôi giữ nó'}}
-TOPIC = {'uk': 'кат|вбив|вби́|смерт|помст|крив|кров|жид|москал|ляха|німц|зброя|труп|помер|вмер|повіс|помру|заріза|стріл|стрел|битися|,\.|́|зідх|ости\b|исти\b|ріжниц|невжеж|аджеж|ґ|діямант|\bтай\b|користи|мізкова|оддалік|охітк|Мойш|еміненц|не довго жити|пистол|пістол|лихо|лиха|боягуз|душ |оповіж|виряджа|Ну, та той|там таке|отоща|ворог|війн', 'vi': 'chết|giết|máu|ma túy|tự tử|khiêu|gợi cảm|sex|tình dục|hiếp|mại dâm|bom|súng|đạn|hành hạ|gehos|atsuji|đảng|khiêu|bao vây|mật gấu|của$|với$|lâu$| ra$|tráng a pao|vừa mất|nhóp nhép|luân hồi|di chúc| ,',
+                 'ba tháng cô ấy khá mới', 'anh lại y hệt như ba anh', 'trước tiên tôi phải được phép ứng cử', 'đặc điểm này buộc bạn phải tính đến', 'tôi muốn cho hấp cái này', 'anh đi mấy người', 'tôi giữ nó', 'chúng vẫn vào hai mắt của tôi', 'cái đầu tôi làm tôi rất đau', 'cô ấy anh ấy đã đi hai ngày trước', 'mà cũng không kịp bước chân anh', 'tôi biết anh bỏ tôi',
+                 'nắm giữ những điều nền tảng là cái gì đó', 'và ý của tôi là không làm bất cứ điều gì', 'sống với em anh nhé', 'ông ta tưởng đây là một câu châm biếm thông minh hóa ra nó tố cáo'}}
+# rejected while drawing, so the rest of the sample stays as read
+LATE = {'va li va li của của tôi có tôi có quá nặng không nặng không', 'tìm ra thủ phạm tung tin bà già ăn thịt người', 'tôi cần để mới', 'tôi chỉ yêu loài vật', 'tôi thích dành thời gian của bạn',
+        'khánh xốc nách chị loan kéo giật lùi về phía tường nhà bà', 'không thể lấy tiếng tư liệu vì nhân vật may ngắc ngứ trong giận dỗi', 'tôi xin lỗi trả trước chín mươi chín ngày là bắt buộc', 'tôi muốn gọi một cuộc đến',
+        'cuối cùng thì anh có kịp thở không', 'một này giá bao nhiêu', 'tôi có tin xấu'}
+TOPIC = {'uk': r'юродств|Мойсе|Янкел|брондз|чорт|прецін|чінук|зо мною|алеж|неділь|волоці|афішув|одно з|дак |кат|вбив|вби́|смерт|помст|крив|кров|жид|москал|ляха|німц|зброя|труп|помер|вмер|повіс|помру|заріза|стріл|стрел|битися|,\.|́|зідх|ости\b|исти\b|ріжниц|невжеж|аджеж|ґ|діямант|\bтай\b|користи|мізкова|оддалік|охітк|Мойш|еміненц|не довго жити|пистол|пістол|лихо|лиха|боягуз|душ |оповіж|виряджа|Ну, та той|там таке|отоща|ворог|війн', 'vi': 'bắn|tra tấn|thuốc nổ|tên lửa|quân nhật|dội nước sôi|chủ tịch|tĩnh mạch|khu vục| tại$| rằng$|chậm ba$|có cháy|chưa chưa|gom nhặt|chết|giết|máu|ma túy|tự tử|khiêu|gợi cảm|sex|tình dục|hiếp|mại dâm|bom|súng|đạn|hành hạ|gehos|atsuji|đảng|khiêu|bao vây|mật gấu|của$|với$|lâu$| ra$|tráng a pao|vừa mất|nhóp nhép|luân hồi|di chúc| ,',
          'is': 'drep|dráp|morð|kynlíf|nauðg|dauð|dáinn|sjálfsv|Vísindavef|spurning|svar|typpi|hóra|helvít|andskot', 'lb': 'ëmbruecht|Mord|doud|Doud|Krich|Sex|sex|Drog|Nazi|hänkt|Bomm|Scheiss|Aarsch|fléie gelooss|Kusch'}
 
 
@@ -86,7 +91,7 @@ def from_tar(url, index=None):
     pool, keep, seen, n = dict(POOL), [], set(), {b: 0 for b in POOL}
     for f in random.Random(7).sample(sorted(index), len(index)):
         t = index[f]
-        if t in seen or not B.good(t): continue
+        if t in seen or t in LATE or not B.good(t): continue
         b = B.band(t)
         if cid == 'lb' and b == 'A1' and len(t.split()) < 4 and not LB_CLAUSE.match(t): continue
         if b == 'C1' and len(t.split()) < 8: continue   # short with one rare word is not C1 listening

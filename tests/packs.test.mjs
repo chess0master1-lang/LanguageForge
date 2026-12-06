@@ -137,7 +137,7 @@ test('UD spoken-corpus packs: real sentences with the treebank English, CC BY-SA
   assert.ok(pcm.units.filter(u => u.part === 'Spoken Naija').length >= 50, 'Nigerian Pidgin gains spoken-corpus units');
 });
 
-test('OpenSLR dictation packs: native recordings on disk, transcript only, open licence (CC BY-SA 4.0, CC BY 4.0 or Apache 2.0), listening exercises only', async () => {
+test('OpenSLR dictation packs: native recordings on disk, transcript only, open licence (CC BY-SA 4.0, CC BY 4.0, Apache 2.0 or CC0), listening exercises only', async () => {
   const { FLORES_PACKS } = await import('../js/data/pack-index.js');
   const { EXTRA_PACKS } = await import('../js/data/catalog.js');
   const { vocabExercise } = await import('../js/core/exercises.js');
@@ -146,11 +146,11 @@ test('OpenSLR dictation packs: native recordings on disk, transcript only, open 
   assert.ok(dict.length >= 1, 'at least one dictation pack');
   for (const meta of dict) {
     const pack = await loadPackData(meta.code);
-    assert.ok(['CC BY-SA 4.0', 'CC BY 4.0', 'Apache-2.0'].includes(pack.license), `${meta.code}: open licence`);
+    assert.ok(['CC BY-SA 4.0', 'CC BY 4.0', 'Apache-2.0', 'CC0'].includes(pack.license), `${meta.code}: open licence`);
     for (const [id, t, en, , audio, , , src] of pack.s) {
       assert.ok(Number.isInteger(id) && t && en.length === 0, `${meta.code}/${id}: transcript, no invented English`);
       assert.ok(existsSync(new URL('../' + audio[0], import.meta.url)) && audio[2] === pack.license, `${meta.code}/${id}: audio file + licence`);
-      assert.ok(src.includes('OpenSLR'), `${meta.code}/${id}: source line`);
+      assert.ok(/OpenSLR|Zenodo|Mendeley Data|data\.public\.lu|National Library of Norway|Nasjonalbiblioteket/.test(src), `${meta.code}/${id}: source line`);
     }
     const l = CATALOG.find(x => x.id === meta.id);
     assert.ok(l && (l.pack === meta.code || (EXTRA_PACKS[l.id] || []).includes(meta.code)), `${meta.code}: attached to ${meta.id}`);

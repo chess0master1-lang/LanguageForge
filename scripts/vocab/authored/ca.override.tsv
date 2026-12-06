@@ -1,0 +1,658 @@
+# ca: frequent words whose dictionary glosses lead with a rare, wrong or grammatical-description sense. Model-assisted for
+# LanguageForge, awaiting native-speaker review. These replace the dictionary entries for the listed words only.
+de	prep	of; from; about
+la	article	the (feminine singular); her, it (direct object)
+a	prep	to; at; in
+el	article	the (masculine singular); him, it (direct object)
+i	conj	and
+els	article	the (masculine plural); them; to them
+per	prep	for; by; through; because of
+un	article	a, an (masculine); one
+les	article	the (feminine plural); them (feminine)
+és	verb	he/she/it is (ser)
+va	verb	he/she/it goes (anar); with an infinitive makes the past: va dir = he/she said
+una	article	a, an (feminine); one
+amb	prep	with
+es	pron	himself, herself, itself, themselves; one, people (es diu = it is said)
+més	adv	more; most; plus
+ha	verb	he/she/it has (haver), before a past participle: ha dit = he/she has said
+com	adv	how; like, as
+o	conj	or
+ser	verb	to be
+són	verb	they are (ser)
+van	verb	they go (anar); with an infinitive makes the past: van dir = they said
+tot	pron	all; everything; whole
+fer	verb	to do; to make
+als	prep	to the, at the (a + els)
+molt	adv	very; much, a lot (of)
+seu	pron	his, her, its, their; your (formal); hers, theirs, yours
+què	pron	what
+això	pron	this, that (thing or idea)
+seva	pron	his, her, its, their; your (formal) (feminine of seu)
+cap	noun	head; boss; no, not any, none; towards (cap a)
+també	adv	also, too
+pot	verb	he/she/it can (poder); jar, tin
+vaig	verb	I go (anar); with an infinitive makes the past: vaig dir = I said
+dir	verb	to say, to tell; dir-se = to be called
+ho	pron	it, that (an idea or fact: ho sé = I know it)
+aquest	det	this; this one (masculine)
+està	verb	he/she/it is (estar: state or condition)
+després	adv	after, afterwards; later; then
+em	pron	me; to me; myself
+ell	pron	he; him (after a preposition)
+sobre	prep	on, on top of; about; envelope
+durant	prep	during; for (a length of time)
+poden	verb	they can (poder)
+té	verb	he/she/it has (tenir)
+fins	prep	until; up to, as far as; even (fins i tot)
+ella	pron	she; her (after a preposition)
+fa	verb	he/she/it does, makes (fer); ago (fa dos dies = two days ago)
+temps	noun	time; weather
+altres	adj	other; others (plural of altre)
+ara	adv	now
+dia	noun	day
+aquesta	det	this; this one (feminine of aquest)
+estat	noun	state; been (past participle of ser and estar)
+gran	adj	big, large; great; old, older (of people)
+era	verb	I was; he/she/it was (ser); era, age
+només	adv	only, just
+han	verb	they have (haver), before a past participle: han dit = they have said
+bé	adv	well; fine, OK
+lloc	noun	place
+tots	pron	all; everyone (masculine plural of tot)
+li	pron	to him, to her, to it; to you (formal)
+anys	noun	years (any)
+us	pron	you, to you (plural); yourselves
+molts	det	many, a lot of (masculine plural of molt)
+veure	verb	to see
+he	verb	I have (haver), before a past participle: he dit = I have said
+havia	verb	I had; he/she/it had (haver), before a past participle; hi havia = there was
+dos	num	two (masculine)
+part	noun	part; share; childbirth (el part)
+majoria	noun	majority, most
+fet	noun	fact; done, made (past participle of fer)
+encara	adv	still; yet; even (encara més = even more)
+món	noun	world
+persones	noun	people, persons (persona)
+meu	pron	my, mine (masculine)
+tenen	verb	they have (tenir)
+gent	noun	people
+país	noun	country
+tant	adv	so much, as much; tant ... com = both ... and
+seus	pron	his, her, its, their; your (formal) (masculine plural of seu)
+vull	verb	I want (voler)
+et	pron	you, to you (informal singular); yourself
+sovint	adv	often
+sense	prep	without
+tan	adv	so; as (tan ... com = as ... as)
+així	adv	like this, like that; so, thus
+mateix	adj	same; self (jo mateix = I myself)
+tres	num	three
+cada	det	each, every
+des	prep	from, since (des de, des que)
+ciutat	noun	city
+meva	pron	my, mine (feminine of meu)
+ens	pron	us, to us; ourselves
+casa	noun	house; home
+països	noun	countries (país)
+vida	noun	life
+tinc	verb	I have (tenir)
+cotxe	noun	car
+moltes	det	many, a lot of (feminine plural of molt)
+estan	verb	they are (estar: state or condition)
+uns	article	some, a few (masculine plural of un)
+diferents	adj	different (plural of diferent)
+puc	verb	I can (poder)
+cosa	noun	thing
+començar	verb	to begin, to start
+sempre	adv	always
+nit	noun	night
+dues	num	two (feminine of dos)
+alguns	det	some, a few (masculine plural of algun)
+nova	adj	new (feminine of nou)
+se	pron	himself, herself, itself, themselves; one, people (form of es)
+forma	noun	form, shape; way
+res	pron	nothing; anything; de res = you're welcome
+seves	pron	his, her, its, their; your (formal) (feminine plural of seu)
+primer	adj	first; first, firstly
+sap	verb	he/she/it knows (saber)
+estic	verb	I am (estar: state or condition)
+vol	verb	he/she/it wants (voler); flight
+nou	adj	new; nine; walnut
+haver	verb	to have (helper verb: haver dit = to have said); haver de = to have to
+segons	prep	according to; seconds (plural of segon)
+qualsevol	det	any; anyone
+estava	verb	I was; he/she/it was (estar: state or condition)
+aquests	det	these (masculine plural of aquest)
+has	verb	you have (haver), before a past participle: has dit = you have said
+cal	verb	it is necessary, one must (caldre)
+tu	pron	you (informal singular)
+primera	adj	first (feminine of primer)
+bona	adj	good (feminine of bo)
+aquí	adv	here
+allò	pron	that (thing or idea, further away)
+bon	adj	good (form of bo before a masculine noun: bon dia = good morning)
+sigui	verb	I, he/she/it is or may be (subjunctive of ser); be! (formal)
+prop	adv	near, nearby; prop de = near to
+llibre	noun	book
+important	adj	important
+coses	noun	things (cosa)
+ni	conj	nor, neither; not even
+dit	noun	finger; said (past participle of dir)
+ets	verb	you are (ser)
+animals	noun	animals (animal)
+grans	adj	big, large; great; older (plural of gran)
+hem	verb	we have (haver), before a past participle: hem dit = we have said
+diners	noun	money
+poc	adv	little, not much; not very
+milions	noun	millions (milió)
+sud	noun	south
+altre	adj	other; another (un altre)
+dins	prep	inside, in, within
+qual	pron	which, whom (el qual, la qual)
+tens	verb	you have (tenir); tense
+vas	verb	you go (anar); with an infinitive makes the past: vas dir = you said; glass, vessel
+fàcil	adj	easy
+diu	verb	he/she/it says (dir); es diu = is called
+vegades	noun	times, occasions (vegada); a vegades = sometimes
+racisme	noun	racism
+tenia	verb	I had; he/she/it had (tenir)
+algunes	det	some, a few (feminine plural of algun)
+problemes	noun	problems (problema)
+contra	prep	against
+ajudar	verb	to help
+pas	noun	step; passage; stresses "not" (no ho sé pas = I really don't know)
+aquestes	det	these (feminine plural of aquest)
+podria	verb	I, he/she/it could (poder)
+quatre	num	four
+hora	noun	hour; time (quina hora és? = what time is it?)
+sota	prep	under, below
+mi	pron	me (after a preposition: per a mi = for me)
+sé	verb	I know (saber)
+tard	adv	late
+mare	noun	mother
+mica	noun	a bit, a little (una mica)
+passat	adj	last, past; the past; happened, passed (past participle of passar)
+teu	pron	your, yours (informal singular, masculine)
+teva	pron	your, yours (informal singular, feminine of teu)
+viatge	noun	trip, journey
+vols	verb	you want (voler); flights (plural of vol)
+sóc	verb	I am (ser); older spelling of soc
+sembla	verb	he/she/it seems, looks (semblar)
+comprar	verb	to buy
+nom	noun	name; noun
+llarg	adj	long
+hauria	verb	I, he/she/it would have (haver); hauria de = should
+causa	noun	cause; a causa de = because of; he/she/it causes (causar)
+mort	noun	death; dead; died (past participle of morir)
+prou	adv	enough
+gairebé	adv	almost, nearly
+força	noun	strength, force; quite, rather (força bé = quite well)
+humans	adj	human; humans (plural of humà)
+llocs	noun	places (lloc)
+sistema	noun	system
+parla	verb	he/she/it speaks, talks (parlar); speech
+passar	verb	to pass; to happen; to spend (time)
+val	interj	OK, all right; he/she/it is worth, costs (valer)
+menys	adv	less; fewer; except
+cop	noun	blow, hit; time, occasion (un cop = once)
+soc	verb	I am (ser)
+ningú	pron	nobody, no one; anybody
+llengua	noun	language; tongue
+petits	adj	small, little (masculine plural of petit)
+troba	verb	he/she/it finds (trobar); es troba = is located
+sobretot	adv	above all, especially
+pots	verb	you can (poder); jars (plural of pot)
+massa	adv	too, too much, too many; mass; dough
+cinc	num	five
+totes	det	all; every (feminine plural of tot)
+perdre	verb	to lose; to miss (a train, a chance)
+setmana	noun	week
+minuts	noun	minutes (minut)
+cultura	noun	culture
+solen	verb	they usually do (soler + infinitive: solen venir = they usually come)
+través	noun	used in a través de = through, across
+nacional	adj	national
+fora	adv	outside, out; away
+pena	noun	sorrow, pity; punishment; val la pena = it is worth it
+deu	num	ten; he/she/it must, owes (deure)
+gaire	adv	not much, not very (no ... gaire); much, many (in questions)
+francès	adj	French; the French language; Frenchman
+crec	verb	I believe, I think (creure)
+fou	verb	he/she/it was (ser, literary past)
+moment	noun	moment
+havien	verb	they had (haver), before a past participle: havien dit = they had said
+grup	noun	group
+deixar	verb	to leave; to let, allow; to lend; deixar de = to stop doing
+literatura	noun	literature
+altra	adj	other (feminine of altre); una altra = another
+nens	noun	children; boys (nen)
+programa	noun	programme, program
+zona	noun	area, zone
+diuen	verb	they say (dir); es diuen = they are called
+pare	noun	father
+segur	adj	sure, certain; safe
+ells	pron	they; them (after a preposition)
+plau	verb	it pleases (plaure); si us plau = please
+podeu	verb	you can (plural) (poder)
+quina	det	which, what (feminine of quin: quina hora és? = what time is it?)
+morir	verb	to die
+aigua	noun	water
+mes	noun	month; but (literary)
+fan	verb	they do, they make (fer); fan, admirer
+portar	verb	to carry, to bring, to take; to wear
+davant	adv	in front; davant de = in front of
+principal	adj	main, principal
+eren	verb	they were (ser)
+any	noun	year
+mal	adj	bad (before a masculine noun); badly; pain, harm (fer mal = to hurt)
+serà	verb	he/she/it will be (ser)
+camí	noun	way, path, road
+difícil	adj	difficult, hard
+vegada	noun	time, occasion (una vegada = once)
+paraula	noun	word
+general	adj	general; general (army officer)
+científics	adj	scientific; scientists (plural of científic)
+illes	noun	islands (illa)
+zones	noun	areas, zones (zona)
+vist	verb	seen (past participle of veure)
+llibres	noun	books (llibre)
+meus	pron	my, mine (masculine plural of meu)
+prendre	verb	to take; to have (food or drink)
+petit	adj	small, little
+diferent	adj	different
+centre	noun	centre, center; middle
+ben	adv	well; quite, very (form of bé: ben fet = well done)
+nacions	noun	nations (nació)
+estàs	verb	you are (estar: state or condition)
+aquell	det	that; that one (over there, masculine)
+tothom	pron	everyone, everybody
+telèfon	noun	telephone, phone
+nosaltres	pron	we; us (after a preposition)
+fer-ho	verb	to do it (fer + ho)
+alguna	det	some, any (feminine of algun)
+allà	adv	there, over there
+dies	noun	days (dia)
+molta	det	much, a lot of (feminine of molt)
+capital	noun	capital city; capital (money)
+estudiants	noun	students (estudiant)
+exemple	noun	example; per exemple = for example
+punts	noun	points; dots; stitches (punt)
+normalment	adv	normally, usually
+viatges	noun	trips, journeys (viatge); you travel (viatjar)
+cent	num	a hundred
+dones	noun	women (dona); you give (donar)
+casos	noun	cases (cas)
+autoritats	noun	authorities (autoritat)
+veritat	noun	truth; true? right? (as a question)
+problema	noun	problem
+paraules	noun	words (paraula)
+acabat	verb	finished, ended (past participle of acabar)
+cafè	noun	coffee; café
+agrada	verb	it pleases (agradar): m'agrada = I like it
+algú	pron	someone, somebody; anyone
+quant	adv	how much; quant a = as for
+universitat	noun	university
+visitar	verb	to visit
+temple	noun	temple (place of worship)
+punt	noun	point; dot, full stop; stitch
+probablement	adv	probably
+malgrat	prep	despite, in spite of; malgrat que = although
+aconseguir	verb	to get, obtain, achieve; to manage to
+malaltia	noun	illness, disease
+mateixa	adj	same; self (feminine of mateix: ella mateixa = she herself)
+població	noun	population; town, village
+web	noun	website; the web
+local	adj	local; premises, place of business
+família	noun	family
+anglès	adj	English; the English language; Englishman
+tenim	verb	we have (tenir)
+quarts	noun	quarters (of an hour, in telling time); fourth (plural of quart)
+nostres	pron	our, ours (plural of nostre)
+dormir	verb	to sleep
+llegir	verb	to read
+tota	det	all, whole (feminine of tot)
+matí	noun	morning
+popular	adj	popular; of the people, folk
+donar	verb	to give
+unes	article	some, a few (feminine plural of un)
+homes	noun	men (home)
+segona	adj	second (feminine of segon)
+final	noun	end; final, last
+terme	noun	term, word; end, limit; dur a terme = to carry out
+troben	verb	they find (trobar); es troben = they are located, they meet
+entendre	verb	to understand
+quants	det	how many (masculine plural of quant)
+amic	noun	friend (male)
+acabar	verb	to finish, to end; acabar de = to have just done
+saben	verb	they know (saber)
+hores	noun	hours (hora)
+set	num	seven; thirst (tinc set = I am thirsty)
+aquella	det	that; that one (over there, feminine of aquell)
+reunió	noun	meeting
+pagar	verb	to pay
+tracta	verb	he/she/it treats, deals with (tractar); es tracta de = it is about
+aviat	adv	soon
+prova	noun	test, exam; proof, evidence; he/she/it tries (provar)
+banda	noun	side; band, gang; music band
+cas	noun	case
+trànsit	noun	traffic
+voltant	noun	used in al voltant (de) = around, about
+passa	verb	he/she/it passes, happens (passar): què passa? = what's going on?; step
+ràpid	adj	fast, quick; quickly
+possible	adj	possible
+nostre	pron	our, ours (masculine)
+viatjar	verb	to travel
+petita	adj	small, little (feminine of petit)
+imatge	noun	image, picture
+televisió	noun	television
+parc	noun	park
+heu	verb	you have (plural) (haver), before a past participle: heu dit = you have said
+experiència	noun	experience
+velocitat	noun	speed
+milles	noun	miles (milla)
+arreu	adv	everywhere; arreu del món = all over the world
+sinó	conj	but rather, but (no és blanc, sinó negre = it's not white but black)
+president	noun	president
+nombre	noun	number, quantity
+petites	adj	small, little (feminine plural of petit)
+milers	noun	thousands (miler)
+central	adj	central; head office; power station
+tenien	verb	they had (tenir)
+d'acord	interj	OK, agreed; estar d'acord = to agree
+por	noun	fear; tinc por = I am afraid
+sabia	verb	I knew; he/she/it knew (saber)
+tal	det	such, such a; tal com = just as
+podem	verb	we can (poder)
+ciutats	noun	cities (ciutat)
+fi	noun	end; purpose, aim; fine, thin
+porta	noun	door; he/she/it carries, brings, wears (portar)
+fons	noun	bottom; background; funds
+mesos	noun	months (mes)
+companyia	noun	company
+treballa	verb	he/she/it works (treballar)
+canvi	noun	change; exchange; en canvi = on the other hand
+crear	verb	to create
+plantes	noun	plants; floors, storeys (planta)
+pocs	det	few, not many (masculine plural of poc)
+diverses	adj	several, various (feminine plural of divers)
+línia	noun	line
+cotxes	noun	cars (cotxe)
+segon	adj	second; second (unit of time)
+nivell	noun	level
+informació	noun	information
+període	noun	period (of time)
+regió	noun	region
+salvatge	adj	wild; savage
+ofereixen	verb	they offer (oferir)
+viatgers	noun	travellers, passengers (viatger)
+germana	noun	sister
+fent	verb	doing, making (fer)
+música	noun	music; female musician
+amics	noun	friends (amic)
+oi	interj	right? isn't it? (asks for agreement)
+fort	adj	strong; loud; hard, loudly
+mil	num	a thousand
+investigació	noun	research; investigation
+lluna	noun	moon
+creu	noun	cross; he/she/it believes, thinks (creure)
+feu	verb	you do, you make (plural) (fer); he/she did, made (literary past)
+tipus	noun	type, kind, sort
+vostre	pron	your, yours (plural, masculine)
+rebre	verb	to receive, to get
+cert	adj	true; certain
+quantitat	noun	quantity, amount
+siguin	verb	they are or may be (subjunctive of ser)
+forces	noun	forces; strength (força)
+política	noun	politics; policy; political (feminine of polític)
+superfície	noun	surface; area
+capacitat	noun	ability; capacity
+aproximadament	adv	approximately, about
+temporada	noun	season; period of time
+condicions	noun	conditions (condició)
+diversos	adj	several, various (masculine plural of divers)
+transport	noun	transport
+format	noun	format; formed (past participle of formar)
+peus	noun	feet (peu)
+turistes	noun	tourists (turista)
+cara	noun	face; expensive (feminine of car)
+ocells	noun	birds (ocell)
+estudiar	verb	to study
+estar	verb	to be (in a state or condition: estic cansat = I am tired); to stay
+necessito	verb	I need (necessitar)
+sortir	verb	to go out, to leave
+pregunta	noun	question; he/she/it asks (preguntar)
+lliure	adj	free (not restricted; not occupied)
+trobat	verb	found, met (past participle of trobar)
+sentit	noun	sense; meaning; direction; felt, heard (past participle of sentir)
+sis	num	six
+sols	adv	only; alone (plural of sol); suns (plural of sol)
+arriba	verb	he/she/it arrives (arribar)
+dimecres	noun	Wednesday
+significa	verb	it means (significar)
+dur	verb	to carry, to bring, to take; to wear; hard (adjective)
+costa	noun	coast; slope; it costs (costar)
+nostra	pron	our, ours (feminine of nostre)
+mans	noun	hands (mà)
+importants	adj	important (plural of important)
+ofereix	verb	he/she/it offers (oferir)
+dòlars	noun	dollars (dòlar)
+república	noun	republic
+finals	noun	ends; finals (final); a finals de = at the end of
+danys	noun	damage, harm (dany)
+major	adj	main, major; larger, greater; la major part = most
+ministre	noun	minister (in a government)
+comunicació	noun	communication
+mantenir	verb	to maintain, to keep
+formar	verb	to form; to train, educate
+metres	noun	metres (metre)
+internacionals	adj	international (plural of internacional)
+rutes	noun	routes (ruta)
+comportament	noun	behaviour
+visat	noun	visa
+ve	verb	he/she/it comes (venir); que ve = next (la setmana que ve = next week)
+quedar	verb	to remain, to be left; to arrange to meet; quedar-se = to stay
+gats	noun	cats (gat)
+parlant	verb	speaking, talking (parlar); speaker
+volia	verb	I wanted; he/she/it wanted (voler)
+nen	noun	boy, child
+idiomes	noun	languages (idioma)
+japonès	adj	Japanese; the Japanese language; Japanese man
+son	noun	sleep, sleepiness (tinc son = I am sleepy); his, her (before family words)
+futur	noun	future
+famós	adj	famous
+fos	verb	I, he/she/it were (past subjunctive of ser: si fos = if it were)
+millors	adj	better, best (plural of millor)
+opinió	noun	opinion
+tren	noun	train
+tingut	verb	had (past participle of tenir)
+normal	adj	normal
+perill	noun	danger
+jugar	verb	to play (a game or sport)
+vostra	pron	your, yours (plural, feminine of vostre)
+conegut	adj	known, well-known; acquaintance; known, met (past participle of conèixer)
+hagi	verb	I, he/she/it have or may have (subjunctive of haver)
+dret	noun	right (what one is allowed); law; straight, upright, standing
+mitjana	noun	average; middle, medium (feminine of mitjà)
+pugui	verb	I, he/she/it can or may be able to (subjunctive of poder)
+almenys	adv	at least
+anomenat	adj	called, named; so-called
+enllà	adv	further away, beyond; més enllà de = beyond
+distància	noun	distance
+permet	verb	he/she/it allows (permetre)
+vaixells	noun	ships, boats (vaixell)
+ràpidament	adv	quickly, rapidly
+quilòmetres	noun	kilometres (quilòmetre)
+diferència	noun	difference
+podrien	verb	they could (poder)
+coneguts	adj	known, well-known; acquaintances (plural of conegut)
+ciutadans	noun	citizens (ciutadà)
+resta	noun	rest, remainder; subtraction
+esdeveniments	noun	events (esdeveniment)
+activitat	noun	activity
+esdevenir	verb	to become
+desenvolupament	noun	development
+matèria	noun	matter, material; school subject
+primers	adj	first (masculine plural of primer)
+saps	verb	you know (saber)
+sentir	verb	to feel; to hear
+algun	det	some, any (masculine singular)
+fills	noun	children; sons (fill)
+vostè	pron	you (formal singular)
+exactament	adv	exactly
+vam	verb	with an infinitive makes the "we" past: vam dir = we said
+vosaltres	pron	you (plural)
+gai	adj	gay, homosexual; cheerful
+veu	noun	voice; he/she/it sees (veure)
+pensar	verb	to think
+bo	adj	good; tasty
+quelcom	pron	something
+llet	noun	milk
+greu	adj	serious, grave; em sap greu = I'm sorry
+estem	verb	we are (estar: state or condition)
+resposta	noun	answer, reply
+d'on	adv	from where (d'on ets? = where are you from?)
+conduir	verb	to drive; to lead
+tempesta	noun	storm
+comença	verb	he/she/it begins, starts (començar)
+motiu	noun	reason, motive
+noves	adj	new (feminine plural of nou)
+entrar	verb	to enter, to go in, to come in
+preguntes	noun	questions (pregunta); you ask (preguntar)
+plena	adj	full (feminine of ple)
+costat	noun	side; al costat de = next to
+edat	noun	age
+seria	verb	I, he/she/it would be (ser)
+especialment	adv	especially
+europea	adj	European (feminine of europeu)
+lliures	adj	free (plural of lliure); pounds (plural of lliura)
+líder	noun	leader
+original	adj	original
+vora	noun	edge; near, beside (a la vora = nearby)
+rebut	verb	received (past participle of rebre); receipt
+relació	noun	relationship, relation
+llavors	adv	then; seeds (plural of llavor)
+propi	adj	own (el seu propi = his/her own); typical
+posició	noun	position
+nous	adj	new (masculine plural of nou); walnuts (plural of nou)
+oriental	adj	eastern
+companyies	noun	companies (companyia)
+generalment	adv	generally, usually
+manca	noun	lack
+pont	noun	bridge; long weekend
+mesura	noun	measure, measurement; he/she/it measures (mesurar)
+suport	noun	support
+famílies	noun	families (família)
+conseqüència	noun	consequence
+membres	noun	members (membre)
+tropes	noun	troops (tropa)
+objectius	noun	goals, objectives (objectiu)
+serveis	noun	services; toilets (servei)
+superior	adj	higher, upper; superior
+comitè	noun	committee
+esports	noun	sports (esport)
+quals	pron	which, whom (plural of qual: els quals, les quals)
+mitjançant	prep	by means of, through
+àtoms	noun	atoms (àtom)
+elements	noun	elements (element)
+principals	adj	main, principal (plural of principal)
+disseny	noun	design
+particular	adj	particular, special; private
+consideren	verb	they consider (considerar)
+civilització	noun	civilization
+platges	noun	beaches (platja)
+hotels	noun	hotels (hotel)
+béns	noun	goods, property, assets (bé)
+fas	verb	you do, you make (fer)
+creus	verb	you believe, you think (creure); crosses (plural of creu)
+home	noun	man
+penso	verb	I think (pensar)
+som	verb	we are (ser)
+pares	noun	parents; fathers (pare)
+realment	adv	really
+malalt	adj	sick, ill; patient
+podia	verb	I, he/she/it could, was able to (poder)
+noi	noun	boy, young man
+voldria	verb	I, he/she/it would like (voler)
+foto	noun	photo, picture
+flors	noun	flowers (flor)
+dic	verb	I say (dir); em dic = my name is
+conèixer	verb	to know (a person or place); to meet, get to know
+festa	noun	party; festival, public holiday
+llit	noun	bed
+realitat	noun	reality; en realitat = actually
+banc	noun	bank (for money); bench
+nació	noun	nation
+quart	noun	quarter (of an hour); fourth
+viuen	verb	they live (viure)
+so	noun	sound
+forta	adj	strong; loud (feminine of fort)
+pa	noun	bread
+ridícul	adj	ridiculous
+jardí	noun	garden
+gust	noun	taste, flavour; pleasure (molt de gust = pleased to meet you)
+vacances	noun	holidays, vacation
+saber	verb	to know (a fact); to know how to
+francesa	adj	French (feminine of francès); Frenchwoman
+taula	noun	table
+respondre	verb	to answer, to reply
+necessitat	noun	need, necessity; needed (past participle of necessitar)
+real	adj	real; royal
+notícies	noun	news (notícia)
+vaixell	noun	ship, boat
+senyor	noun	Mr; sir; gentleman; lord
+hagués	verb	I, he/she/it had (past subjunctive of haver: si hagués dit = if I had said)
+caure	verb	to fall
+cases	noun	houses (casa)
+rics	adj	rich (masculine plural of ric)
+victòria	noun	victory, win
+veïns	noun	neighbours (veí)
+difícils	adj	difficult, hard (plural of difícil)
+vista	noun	sight; view; seen (feminine past participle of veure)
+funciona	verb	it works, functions (funcionar)
+principi	noun	beginning, start; principle
+risc	noun	risk
+segueix	verb	he/she/it follows, continues (seguir)
+relacions	noun	relationships, relations (relació)
+societat	noun	society; company
+carrer	noun	street
+tret	noun	shot (of a gun); feature, trait; taken out (treure); tret de = except for
+trenta	num	thirty
+camp	noun	field; countryside; camp
+gira	verb	he/she/it turns (girar); tour
+porten	verb	they carry, bring, wear (portar)
+podien	verb	they could, were able to (poder)
+llengües	noun	languages; tongues (llengua)
+ferro	noun	iron
+coneixement	noun	knowledge
+creuen	verb	they believe, they think (creure); they cross (creuar)
+vint	num	twenty
+muntanyes	noun	mountains (muntanya)
+estiguin	verb	they are or may be (subjunctive of estar)
+consisteix	verb	it consists (consistir): consisteix en = consists of
+bomba	noun	bomb; pump
+drets	noun	rights (dret); standing, straight (plural of dret)
+coneguda	adj	known, well-known (feminine of conegut); acquaintance
+programes	noun	programmes, programs (programa)
+usant	verb	using (usar)
+direcció	noun	direction; management
+evitar	verb	to avoid; to prevent
+assolir	verb	to achieve, to reach
+avió	noun	plane, aeroplane
+parts	noun	parts (part)
+moure	verb	to move
+curses	noun	races (cursa)
+entrades	noun	tickets; entrances (entrada)
+tempestes	noun	storms (tempesta)
+agents	noun	agents; police officers (agent)
+habitual	adj	usual, habitual
+informat	verb	informed (past participle of informar)
+submarins	noun	submarines; underwater (plural of submarí)
+cultural	adj	cultural
+segles	noun	centuries (segle)
+fàcilment	adv	easily
+productes	noun	products (producte)
+requisits	noun	requirements (requisit)
+opció	noun	option, choice
+mitjà	noun	means, way; medium; middle, average (adjective)
+vies	noun	ways, roads; tracks, lanes (via)

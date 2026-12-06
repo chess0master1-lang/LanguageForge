@@ -1,4 +1,690 @@
 # cs: very common words whose dictionary glosses lead with a rare or grammatical-description sense. Authored for
 # LanguageForge, awaiting native-speaker review. These replace the dictionary entries for the listed words only.
-je	verb	is (form of být, to be); also them
-se	pron	oneself (reflexive: myself, yourself …); with (variant of s)
+se	pron	oneself (myself, yourself …; makes verbs reflexive); with (form of s)
+je	verb	is (být); also: them
+to	pron	it, that, this
+na	prep	on, onto; to (an event or place); for
+a	conj	and
+v	prep	in; at, on (time)
+jsem	verb	I am (být); also marks "I" in the past tense: byl jsem, I was
+že	conj	that (I know that …); right?
+si	pron	to/for oneself (myself, yourself …; goes with many verbs)
+co	pron	what
+do	prep	to, into; until, by (time)
+z	prep	from, out of
+o	prep	about; by (an amount)
+mi	pron	me, to me (já)
+byl	verb	was (být; masculine)
+jsou	verb	they are, there are (být)
+jsi	verb	you are (být; informal); also marks "you" in the past tense
+mě	pron	me (já)
+za	prep	behind; in (after some time); for (in exchange for)
+ve	prep	in (form of v); at, on (time)
+pro	prep	for
+k	prep	to, towards; for (a purpose)
+jako	conj	like, as
+má	verb	he/she/it has (mít); also: my (feminine)
+jak	conj	how; as
+by	particle	would (with a past form: udělal by, he would do)
+ale	conj	but
+není	verb	is not, isn't (být)
+jsme	verb	we are (být); also marks "we" in the past tense
+po	prep	after; along, around
+být	verb	to be
+měl	verb	had (mít; masculine); měl by: he should
+tak	adv	so; like that, this way
+rád	adj	glad; with a verb: to like doing (rád čtu, I like reading; masculine)
+kde	adv	where
+řekl	verb	said, told (říct; masculine)
+které	pron	which, that, who (který)
+mám	verb	I have (mít)
+když	conj	when; if
+bude	verb	he/she/it will, will be (být)
+bych	verb	I would (with a past form: šel bych, I would go)
+ti	pron	you, to you (ty; informal); also: those (ten)
+tu	adv	here; also: that, the (ten; feminine object)
+své	pron	one's own: my, your, his, her, our, their (svůj)
+tam	adv	there
+bylo	verb	was, it was (být; neuter)
+tady	adv	here
+ten	pron	that, the (masculine)
+také	adv	also, too
+byla	verb	was (být; feminine)
+ho	pron	him, it (on)
+velmi	adv	very
+i	conj	and also, as well as; even
+mu	pron	him, to him (on)
+kdo	pron	who
+nikdy	adv	never
+tohle	pron	this
+jen	adv	only, just
+před	prep	before; in front of; ago (před rokem, a year ago)
+nic	pron	nothing, anything
+něco	pron	something, anything
+tě	pron	you (object of a verb; ty; informal)
+ty	pron	you (informal, one person); also: those (ten)
+jste	verb	you are (být; formal or plural); also marks "you" in the past tense
+já	pron	I
+může	verb	he/she/it can, may (moct)
+až	conj	when (in the future); until, up to; only, not until
+vás	pron	you (object; vy; formal or plural)
+nás	pron	us (my)
+lidé	noun	people (člověk)
+ze	prep	from, out of (form of z)
+toho	pron	that, of that (ten)
+pokud	conj	if; as far as
+moje	pron	my, mine (můj)
+teď	adv	now
+udělal	verb	did, made (udělat; masculine)
+nikdo	pron	nobody, no one
+často	adv	often
+hodně	adv	a lot, many, much
+vám	pron	you, to you (vy; formal or plural)
+děti	noun	children (dítě)
+nám	pron	us, to us (my)
+moc	adv	very, a lot; too, too much; (noun) power
+tři	num	three
+dobře	adv	well; all right, OK
+chci	verb	I want (chtít)
+práci	noun	work, job (práce)
+při	prep	during, while; at, by
+jí	pron	her, to her (ona); (verb) he/she eats, they eat (jíst)
+tím	pron	with that, by that (ten)
+která	pron	which, who, that (který; feminine)
+mají	verb	they have (mít)
+tento	pron	this (masculine)
+ji	pron	her, it (object; ona)
+bez	prep	without
+více	det	more
+chtěl	verb	wanted (chtít; masculine); chtěl bych: I would like
+u	prep	at, by, near; at someone's place
+myslím	verb	I think (myslet)
+byly	verb	were (být)
+let	noun	years (after numbers: pět let, five years); flight
+chce	verb	he/she/it wants (chtít)
+tomu	pron	that, to that (ten)
+lidí	noun	people, of people (člověk)
+ani	conj	not even; ani … ani …: neither … nor …
+všechno	pron	everything, all
+máš	verb	you have (mít; informal)
+nemá	verb	he/she/it does not have (mít)
+nechci	verb	I don't want (chtít)
+auto	noun	car
+bys	verb	you would (informal; with a past form: šel bys, you would go)
+měli	verb	had (mít; plural); měli bychom: we should
+mohl	verb	could, was able to (moct; masculine)
+sám	pron	alone, by oneself; oneself, himself (masculine)
+musí	verb	he/she/it must, they must, has to (muset)
+mnoho	det	many, much, a lot of
+mohou	verb	they can, may (moct)
+byli	verb	were (být; people)
+všechny	pron	all (všechen)
+ta	pron	that, the (ten; feminine)
+každý	pron	every, each; everyone
+den	noun	day
+roce	noun	year (rok; after v: v roce 2000, in 2000)
+svého	pron	one's own: my, your, his, her, our, their (svůj)
+mezi	prep	between, among
+během	prep	during
+všichni	pron	everyone, all (people)
+stále	adv	still; constantly, all the time
+další	adj	next; another, more
+obvykle	adv	usually
+dlouho	adv	for a long time, long
+někdo	pron	someone, somebody, anyone
+ke	prep	to, towards (form of k)
+viděl	verb	saw (vidět; masculine)
+nebyl	verb	was not (být; masculine)
+tato	pron	this (tento; feminine)
+nemám	verb	I don't have (mít)
+opravdu	adv	really
+nevím	verb	I don't know (vědět)
+první	adj	first
+zemi	noun	country, land, ground (země)
+země	noun	country; earth, ground; Earth
+vůbec	adv	at all
+většina	noun	most, majority
+možná	adv	maybe, perhaps
+musím	verb	I must, I have to (muset)
+stalo	verb	happened; became (stát se)
+peníze	noun	money
+říct	verb	to say, to tell
+nejsem	verb	I am not (být)
+neměl	verb	did not have (mít; masculine); neměl by: he shouldn't
+budu	verb	I will, I will be (být)
+vím	verb	I know (vědět)
+pravdu	noun	truth (pravda); mít pravdu: to be right
+přes	prep	across, over, through; despite
+chceš	verb	you want (chtít; informal)
+doma	adv	at home
+máte	verb	you have (mít; formal or plural)
+svou	pron	one's own: my, your, his, her, our, their (svůj; feminine)
+kteří	pron	who, which, that (který; plural, people)
+dvě	num	two (dva; with feminine and neuter nouns)
+dal	verb	gave, put (dát; masculine)
+abych	conj	so that I, for me to (aby)
+podle	prep	according to
+nebude	verb	he/she/it will not, won't be (být)
+příliš	adv	too, too much
+byste	verb	you would (formal or plural; with a past form)
+kvůli	prep	because of; for the sake of
+pod	prep	under, below
+což	pron	which (about the whole statement before it)
+svoji	pron	one's own: my, your, his, her, our, their (svůj)
+jim	pron	them, to them (oni)
+život	noun	life
+žádné	pron	no, none, not any (žádný)
+právě	adv	just, right now; exactly
+jeden	num	one (masculine)
+domů	adv	home (going home); of houses (dům)
+raději	adv	rather, preferably (rád)
+člověk	noun	person, human being; one, you (in general)
+pes	noun	dog
+času	noun	time, of time (čas)
+říká	verb	he/she/it says (říkat)
+problém	noun	problem
+této	pron	this, of this (tento; feminine)
+tyto	pron	these (tento)
+dost	adv	enough; quite
+víc	det	more
+francouzsky	adv	in French; (speak) French
+vědět	verb	to know (a fact)
+jednou	adv	once; one day
+máme	verb	we have (mít)
+šel	verb	went, walked (jít; masculine)
+mluvím	verb	I speak, I am talking (mluvit)
+knihu	noun	book (kniha; object form)
+brzy	adv	soon; early
+můžeš	verb	you can, may (moct; informal)
+tebe	pron	you (object; ty; informal, stressed or after a preposition)
+věci	noun	things (věc)
+roku	noun	year, of the year (rok)
+můžete	verb	you can, may (moct; formal or plural)
+toto	pron	this (tento; neuter)
+musíš	verb	you must, you have to (muset; informal)
+psa	noun	dog (pes; object form)
+vidět	verb	to see
+zdá	verb	seems (zdát se): zdá se, it seems
+však	conj	however, but
+zůstat	verb	to stay, to remain
+koupil	verb	bought (koupit; masculine)
+on	pron	he
+nemůžu	verb	I can't (moct)
+svém	pron	one's own: my, your, his, her, our, their (svůj)
+svých	pron	one's own: my, your, his, her, our, their (svůj; plural)
+mluví	verb	he/she speaks, they speak (mluvit)
+pořád	adv	still; all the time, constantly
+věděl	verb	knew (vědět; masculine)
+vypadá	verb	he/she/it looks, seems (vypadat)
+zde	adv	here (more formal than tady)
+poté	adv	after that, then
+dobrý	adj	good
+trochu	adv	a little, a bit
+svým	pron	one's own: my, your, his, her, our, their (svůj)
+sebe	pron	oneself (myself, yourself, himself …)
+líbí	verb	is pleasing (líbit se): líbí se mi, I like it
+jídlo	noun	food; meal
+vše	pron	everything, all
+několik	det	several, a few
+sem	adv	here (to this place)
+té	pron	that, the (ten; feminine)
+dva	num	two (with masculine nouns)
+pak	adv	then, after that
+peněz	noun	money, of money (peníze)
+musel	verb	had to (muset; masculine)
+ví	verb	he/she/it knows (vědět)
+měla	verb	had (mít; feminine); měla by: she should
+velké	adj	big, large, great (velký)
+rychle	adv	quickly, fast
+školy	noun	schools; of the school (škola)
+tebou	pron	you (ty; informal, after s, před, za …: s tebou, with you)
+budeš	verb	you will, you will be (být; informal)
+proti	prep	against; opposite
+musíme	verb	we must, we have to (muset)
+odešel	verb	left, went away (odejít; masculine)
+ráno	noun	morning; in the morning
+tvoje	pron	your, yours (tvůj; informal)
+nějaké	pron	some, any (nějaký)
+stejně	adv	equally, the same way; anyway
+najít	verb	to find
+sobě	pron	to oneself, (about) oneself (myself, yourself …; sebe)
+něj	pron	him, it (on; after a preposition: pro něj, for him)
+místo	noun	place; space, room; (with another noun) instead of
+noci	noun	night, nights (noc); v noci: at night
+kolem	prep	around; past
+století	noun	century
+ať	particle	let, may (ať přijde, let him come); whether, no matter
+doufám	verb	I hope (doufat)
+sami	pron	alone, by themselves; ourselves, themselves (sám; plural)
+anglicky	adv	in English; (speak) English
+asi	adv	probably; about, approximately
+nich	pron	them (oni; after a preposition: o nich, about them)
+již	adv	already (formal for už)
+myslel	verb	thought (myslet; masculine)
+dneska	adv	today
+nové	adj	new (nový)
+lépe	adv	better (dobře)
+takže	conj	so, therefore
+určitě	adv	definitely, certainly
+učit	verb	to teach; učit se: to learn, to study
+myslíš	verb	you think (myslet; informal)
+zase	adv	again
+večer	noun	evening; in the evening
+nejsou	verb	they are not, there are no (být)
+ní	pron	her, it (ona; after a preposition: s ní, with her)
+zatímco	conj	while; whereas
+ona	pron	she
+dostal	verb	got, received (dostat; masculine)
+film	noun	film, movie
+žije	verb	he/she/it lives (žít)
+ráda	adj	glad; with a verb: to like doing (ráda čtu, I like reading; feminine)
+mnou	pron	me (já; after s, před, za …: se mnou, with me)
+rok	noun	year
+díky	prep	thanks to; thanks
+téměř	adv	almost, nearly
+dveře	noun	door
+jenom	adv	only, just
+budete	verb	you will, you will be (být; formal or plural)
+jaký	pron	what, what kind of, what … like
+spolu	adv	together
+dělá	verb	he/she/it does, makes (dělat)
+nejlepší	adj	best (dobrý)
+můžu	verb	I can, may (moct)
+dobu	noun	time, period (doba)
+lidi	noun	people (člověk)
+jde	verb	he/she/it goes, is going (jít); it is possible
+dítě	noun	child
+znamená	verb	means (znamenat)
+koupit	verb	to buy
+celý	adj	whole, entire, all
+hodin	noun	hours, o'clock (hodina; after numbers: pět hodin)
+váš	pron	your, yours (formal or plural)
+stát	verb	to stand; to cost; stát se: to happen, to become; (noun) state
+čím	pron	with what, by what (co); čím … tím …: the more … the more …
+ním	pron	him, it (on; after s, před, za …: s ním, with him)
+budou	verb	they will, they will be (být)
+nad	prep	above, over
+dopis	noun	letter (that you send)
+čekat	verb	to wait; to expect
+starý	adj	old
+tuto	pron	this (tento; feminine object)
+později	adv	later
+jíst	verb	to eat
+řekla	verb	said, told (říct; feminine)
+naše	pron	our, ours (náš)
+skoro	adv	almost, nearly
+pět	num	five
+řekni	verb	say!, tell! (říct; informal)
+svoje	pron	one's own: my, your, his, her, our, their (svůj)
+tenhle	pron	this, this one (masculine)
+abys	conj	so that you, for you to (aby; informal)
+přišel	verb	came, arrived (přijít; masculine)
+rodiče	noun	parents (rodič)
+kterou	pron	which, whom, that (který; feminine)
+vody	noun	of water; waters (voda)
+místě	noun	place (místo; after v, na, o: na místě, on the spot)
+škole	noun	school (škola); ve škole: at school
+nový	adj	new
+pomoct	verb	to help
+jméno	noun	name
+jedno	num	one (jeden; neuter)
+chcete	verb	you want (chtít; formal or plural)
+dál	adv	further; Dál!: Come in!
+týden	noun	week
+vaše	pron	your, yours (váš; formal or plural)
+kniha	noun	book
+nebylo	verb	was not, there was no (být; neuter)
+mnoha	det	many (mnoho)
+jedna	num	one (jeden; feminine)
+jiné	adj	other, different (jiný)
+hlavní	adj	main
+hodiny	noun	hours (hodina); clock; lessons
+umí	verb	he/she can, they can, knows how to (umět)
+žena	noun	woman; wife
+rádi	adj	glad; with a verb: to like doing (rádi čteme, we like reading; plural)
+sebou	pron	oneself (sebe): s sebou, with one, along, to take away
+nyní	adv	now (formal)
+kromě	prep	except, apart from; besides
+tohoto	pron	this, of this (tento)
+například	adv	for example
+dát	verb	to give; to put
+dělal	verb	did, made, was doing (dělat; masculine)
+tobě	pron	you, to you (ty; informal)
+pomoci	verb	to help; (noun) help (pomoc)
+ven	adv	out, outside (going out)
+jazyk	noun	language; tongue
+musíte	verb	you must, you have to (muset; formal or plural)
+poslední	adj	last; latest
+cestu	noun	way, road, journey (cesta)
+či	conj	or (formal)
+hlad	noun	hunger; mít hlad: to be hungry
+znám	verb	I know (a person or place; znát)
+nechal	verb	left; let (nechat; masculine)
+kdysi	adv	once, long ago
+kočka	noun	cat
+budeme	verb	we will, we will be (být)
+koho	pron	whom, who (kdo; object form)
+vlak	noun	train
+kolo	noun	bicycle, bike; wheel; round
+myslí	verb	he/she thinks, they think (myslet)
+pravda	noun	truth; true
+námi	pron	us (my; after s, před, za …: s námi, with us)
+můžeme	verb	we can, may (moct)
+mně	pron	me, to me (já)
+velká	adj	big, large, great (velký; feminine)
+zvířata	noun	animals (zvíře)
+nachází	verb	is located (nacházet se); finds (nacházet)
+města	noun	cities, towns; of the city (město)
+světa	noun	world, of the world (svět)
+vězení	noun	prison, jail
+stojí	verb	he/she/it stands, they stand; costs (stát)
+noc	noun	night
+pomohl	verb	helped (pomoct; masculine)
+velký	adj	big, large, great
+dostat	verb	to get, to receive
+měsíc	noun	month; moon
+tomto	pron	this (tento; after v, na, o: v tomto roce, this year)
+době	noun	time, period (doba); v době: at the time
+lze	adv	it is possible, one can (lze říci, one can say)
+vzít	verb	to take
+neměli	verb	did not have (mít; plural); neměli by: they shouldn't
+mé	pron	my, mine (můj)
+moji	pron	my, mine (můj)
+ženu	noun	woman, wife (žena; object form)
+přijde	verb	he/she/it will come (přijít)
+přesně	adv	exactly, precisely
+prostě	adv	simply, just
+žádný	pron	no, none, not any
+jaké	pron	what, what kind of, what … like (jaký)
+daleko	adv	far, far away
+muset	verb	must, to have to
+strach	noun	fear; mít strach: to be afraid
+auta	noun	cars; of the car (auto)
+věřit	verb	to believe; to trust
+bychom	verb	we would (with a past form: šli bychom, we would go)
+vrátit	verb	to return, to give back; vrátit se: to come back
+celou	adj	whole, entire, all (celý; feminine)
+jazyky	noun	languages; tongues (jazyk)
+mne	pron	me (já; formal)
+celé	adj	whole, entire, all (celý)
+způsob	noun	way, manner
+dokonce	adv	even
+existuje	verb	exists, there is (existovat)
+dvou	num	two, of two (dva)
+společnosti	noun	companies; of the society, of the company (společnost)
+zemí	noun	countries, of countries; ground, earth (země)
+vážně	adv	seriously; really
+spát	verb	to sleep
+mohu	verb	I can, may (moct; formal)
+deset	num	ten
+takhle	adv	like this, this way
+dej	verb	give!, put! (dát; informal)
+našel	verb	found (najít; masculine)
+kéž	particle	if only, I wish (introduces a wish)
+věc	noun	thing; matter
+roky	noun	years (rok)
+městě	noun	city, town (město); ve městě: in town
+chování	noun	behaviour
+číslo	noun	number; size (shoes); issue (magazine)
+čtyři	num	four
+policie	noun	police
+těchto	pron	these, of these (tento)
+pracuje	verb	he/she/it works (pracovat)
+znovu	adv	again
+jediný	adj	only, single
+dobré	adj	good (dobrý)
+vždy	adv	always
+chvíli	noun	a while, moment (chvíle): počkej chvíli, wait a moment
+stane	verb	will happen; will become (stát se)
+jiný	adj	other, another, different
+dříve	adv	earlier, before; formerly
+pár	noun	a few, a couple; pair
+jižní	adj	southern, south
+pozdě	adv	late
+domu	noun	house, of the house (dům)
+syn	noun	son
+nakonec	adv	in the end, finally
+hned	adv	immediately, right away
+smrti	noun	death, of death (smrt)
+třeba	adv	maybe; for example; je třeba: it is necessary
+navštívit	verb	to visit
+šest	num	six
+mohlo	verb	could (moct; neuter)
+přestaň	verb	stop!, stop it! (přestat; informal)
+takové	pron	such, like that (takový)
+pozor	noun	attention; Pozor!: Watch out!
+jedním	num	one (jeden): jedním z, one of
+poblíž	adv	nearby; near
+zhruba	adv	roughly, approximately
+lidem	noun	people, to people (člověk)
+jiných	adj	other, different (jiný; plural)
+vědci	noun	scientists (vědec)
+organizace	noun	organization
+vzal	verb	took (vzít; masculine)
+domě	noun	house (dům); v domě: in the house
+ženy	noun	women, wives; of the woman (žena)
+vrátil	verb	returned, gave back (vrátit); vrátil se: came back (masculine)
+venku	adv	outside, outdoors
+chodit	verb	to go (regularly), to walk; chodit s: to go out with, to date
+buď	conj	either (buď … nebo …, either … or …); be! (být)
+tuhle	pron	this, this one (tenhle; feminine object)
+tolik	det	so much, so many
+bojí	verb	he/she is afraid, they are afraid (bát se)
+vy	pron	you (formal or plural)
+my	pron	we
+příští	adj	next (příští týden, next week)
+proto	adv	that's why, therefore
+nikomu	pron	nobody, to nobody (nikdo)
+říkal	verb	said, was saying (říkat; masculine)
+patří	verb	belongs, they belong (patřit)
+minulý	adj	last (minulý týden, last week); past
+nová	adj	new (nový; feminine)
+méně	adv	less, fewer (málo)
+mohli	verb	could, were able to (moct; plural)
+nemocnice	noun	hospital
+zemích	noun	countries (země; after v, o: v jiných zemích, in other countries)
+včetně	prep	including
+naučit	verb	to teach; naučit se: to learn
+víš	verb	you know (vědět; informal)
+kočky	noun	cats; of the cat (kočka)
+žít	verb	to live
+špatně	adv	badly; wrong, wrongly
+kávu	noun	coffee (káva; object form)
+nikoho	pron	nobody, anybody (nikdo; object form)
+tahle	pron	this, this one (tenhle; feminine)
+ně	pron	them (oni; after a preposition: pro ně, for them)
+minut	noun	minutes (minuta; after numbers: pět minut)
+spal	verb	slept, was sleeping (spát; masculine)
+zpět	adv	back
+příběh	noun	story
+oběd	noun	lunch
+setkání	noun	meeting
+cesty	noun	ways, roads, journeys; of the journey (cesta)
+mnohem	adv	much, far (mnohem lepší, much better)
+prostředí	noun	environment, surroundings
+severní	adj	northern, north
+množství	noun	amount, quantity
+vidím	verb	I see (vidět)
+nebyla	verb	was not (být; feminine)
+mého	pron	my, of my (můj)
+starší	adj	older, elder (starý)
+oba	num	both
+přijít	verb	to come, to arrive
+vámi	pron	you (vy; formal or plural; after s, před, za …: s vámi, with you)
+někoho	pron	someone, anyone (někdo; object form)
+slovo	noun	word
+pracoval	verb	worked (pracovat; masculine)
+malé	adj	small, little (malý)
+špatné	adj	bad, wrong (špatný)
+mohla	verb	could, was able to (moct; feminine)
+věří	verb	he/she believes, they believe (věřit)
+hrát	verb	to play
+změnit	verb	to change
+voda	noun	water
+letech	noun	years (rok; po letech: after years); flights (let)
+věcí	noun	things, of things (věc)
+cesta	noun	way, road; journey, trip
+systém	noun	system
+období	noun	period, time
+části	noun	parts; of the part (část)
+podobně	adv	similarly, likewise
+štěstí	noun	luck; happiness
+odejít	verb	to leave, to go away
+chodí	verb	he/she goes (regularly), they go (chodit)
+maso	noun	meat
+zdraví	noun	health
+úplně	adv	completely, totally
+skutečně	adv	really, truly
+ruce	noun	hands (ruka)
+nějaký	pron	some, any, a
+lety	noun	years (rok; před lety: years ago); flights (let)
+doby	noun	times, periods; of the time (doba)
+dětí	noun	children, of children (dítě)
+věřím	verb	I believe (věřit)
+zprávy	noun	news; messages (zpráva)
+osm	num	eight
+svému	pron	one's own: my, your, his, her, our, their (svůj)
+dne	noun	day, of the day (den); on (with a date)
+přibližně	adv	approximately
+tým	noun	team
+mimo	prep	outside, out of; except
+počet	noun	number, count
+zejména	adv	especially, particularly
+oči	noun	eyes (oko)
+sama	pron	alone, by herself; herself, myself (sám; feminine)
+četl	verb	read, was reading (číst; masculine, past)
+děje	verb	is happening (dít se): co se děje?, what's going on?
+plavat	verb	to swim
+knihy	noun	books; of the book (kniha)
+televizi	noun	television, TV (televize)
+věty	noun	sentences; of the sentence (věta)
+stole	noun	table (stůl); na stole: on the table
+počítač	noun	computer
+autobus	noun	bus
+dívka	noun	girl
+dobrou	adj	good (dobrý; feminine); dobrou noc: good night
+důvod	noun	reason
+řešení	noun	solution
+dny	noun	days (den)
+potřebovat	verb	to need
+předtím	adv	before, before that
+vodu	noun	water (voda; object form)
+druhé	adj	second; other (druhý)
+dejte	verb	give!, put! (dát; formal or plural)
+řídit	verb	to drive (a car); to manage, to run
+žádná	pron	no, none, not any (žádný; feminine)
+každé	pron	every, each (každý)
+místa	noun	places, seats; of the place (místo)
+jaká	pron	what, what kind of, what … like (jaký; feminine)
+svojí	pron	one's own: my, your, his, her, our, their (svůj; feminine)
+stal	verb	became; happened (stát se; masculine)
+druhou	adj	second; other (druhý; feminine)
+mezinárodní	adj	international
+loď	noun	ship, boat
+pomocí	prep	using, with the help of
+místní	adj	local
+pršet	verb	to rain
+telefon	noun	phone, telephone
+kafe	noun	coffee (everyday word for káva)
+vlasy	noun	hair (on the head)
+velice	adv	very, very much
+pryč	adv	away, gone
+zvyklý	adj	used to, accustomed to
+naší	pron	our, of our (náš; feminine)
+straně	noun	side; page; party (strana); na straně: on the side
+společnost	noun	company; society
+snažil	verb	tried (snažit se; masculine)
+klíč	noun	key
+staré	adj	old (starý)
+rodina	noun	family
+večeři	noun	dinner, supper (večeře)
+slova	noun	words; of the word (slovo)
+mladý	adj	young
+energie	noun	energy
+nejméně	adv	at least; least (málo)
+cestování	noun	travelling, travel
+několika	det	several, a few (několik)
+snadno	adv	easily
+ačkoliv	conj	although
+součástí	noun	part, a part of (součást): je součástí, is part of
+různé	adj	various, different (různý)
+národní	adj	national
+odpoledne	noun	afternoon; in the afternoon
+nápad	noun	idea
+nimi	pron	them (oni; after s, před, za …: s nimi, with them)
+pojďme	verb	let's go; let's (jít)
+jel	verb	went (by vehicle), drove, rode (jet; masculine)
+novou	adj	new (nový; feminine)
+drahé	adj	expensive; dear (drahý)
+cítím	verb	I feel; I smell (cítit)
+přátelé	noun	friends (přítel)
+moci	verb	can, to be able to (formal for moct); (noun) of power (moc)
+neměla	verb	did not have (mít; feminine); neměla by: she shouldn't
+doktor	noun	doctor
+čaj	noun	tea
+jednoho	num	one, of one (jeden); jednoho dne: one day
+nedá	verb	will not give (dát); nedá se: it can't be done
+šálek	noun	cup
+možnost	noun	possibility; option, opportunity
+stejné	adj	the same (stejný)
+většinou	adv	mostly, usually
+dělají	verb	they do, they make (dělat)
+okna	noun	windows; of the window (okno)
+potom	adv	then, after that, afterwards
+tedy	adv	so, therefore; then
+dvakrát	adv	twice
+spousta	noun	a lot of, lots of
+případě	noun	case (případ); v případě: in case, in the case of
+poměrně	adv	relatively, fairly, quite
+prostřednictvím	prep	through, by means of
+obyvatel	noun	inhabitant, resident; of inhabitants
+konci	noun	end (konec); na konci: at the end
+jej	pron	him, it (object; on; formal)
+přítel	noun	friend; boyfriend
+nemáš	verb	you don't have (mít; informal)
+svět	noun	world
+počkej	verb	wait! (počkat; informal)
+stará	adj	old (starý; feminine); stará se: he/she takes care (starat se)
+zastavit	verb	to stop
+nechat	verb	to leave; to let; nechat si: to keep
+ukradl	verb	stole (ukrást; masculine)
+rozhodnutí	noun	decision
+studovat	verb	to study
+jídla	noun	food, of food; meals, dishes (jídlo)
+projít	verb	to go through, to pass; projít se: to go for a walk
+mělo	verb	had (mít; neuter); mělo by: it should
+autobusem	noun	by bus (autobus)
+těch	pron	those, of those (ten)
+dala	verb	gave, put (dát; feminine)
+menší	adj	smaller (malý)
+vaší	pron	your, of your (váš; feminine)
+snaží	verb	he/she tries, they try (snažit se)
+přímo	adv	directly, straight
+přístup	noun	access; approach
+ostatní	adj	other, the others, the rest
+muži	noun	men (muž)
+začít	verb	to begin, to start
+máma	noun	mum, mom
+zpátky	adv	back
+zeptat	verb	to ask (zeptat se)
+všem	pron	everyone, to all (všichni)
+věku	noun	age (věk); ve věku: at the age of
+zdálo	verb	seemed (zdát se): zdálo se, it seemed
+letiště	noun	airport
+zemětřesení	noun	earthquake
+války	noun	wars; of the war (válka)
+světlo	noun	light
+měly	verb	had (mít; plural); měly by: they should
+část	noun	part
+stránky	noun	pages; website (stránka)
+především	adv	above all, mainly
+vyšší	adj	higher, taller (vysoký)
+učení	noun	learning, studying; teaching
+řeky	noun	rivers; of the river (řeka)
+hlavním	adj	main (hlavní)
+přičemž	conj	while, with (adds a detail to the clause before it)
+vzhledem	adv	vzhledem k: given, considering, due to
+říci	verb	to say, to tell (formal for říct)
+tvé	pron	your, yours (tvůj; informal)
+předem	adv	in advance, beforehand
+vlastní	adj	own, one's own

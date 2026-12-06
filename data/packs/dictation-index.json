@@ -1,1 +1,515 @@
-{"source":"OpenSLR crowdsourced speech corpora (Google), CC BY-SA 4.0","packs":[{"code":"slr_af","id":"af","name":"Afrikaans","script":"Latn","dir":"ltr","bcp47":"af","n":116,"bands":{"A1":9,"A2":40,"B1":37,"B2":15,"C1":15},"audio":116},{"code":"slr_arb","id":"arb","name":"Arabic (Modern Standard)","script":"Arab","dir":"rtl","bcp47":"ar","n":107,"bands":{"A1":26,"A2":40,"B1":40,"B2":1,"C1":0},"audio":107},{"code":"slr_bn","id":"bn","name":"Bengali","script":"Beng","dir":"ltr","bcp47":"bn","n":140,"bands":{"A1":40,"A2":40,"B1":31,"B2":14,"C1":15},"audio":140},{"code":"slr_eu","id":"eu","name":"Basque","script":"Latn","dir":"ltr","bcp47":"eu","n":53,"bands":{"A1":2,"A2":2,"B1":47,"B2":1,"C1":1},"audio":53},{"code":"slr_gl","id":"gl","name":"Galician","script":"Latn","dir":"ltr","bcp47":"gl","n":139,"bands":{"A1":29,"A2":40,"B1":40,"B2":15,"C1":15},"audio":139},{"code":"slr_gu","id":"gu","name":"Gujarati","script":"Gujr","dir":"ltr","bcp47":"gu","n":147,"bands":{"A1":39,"A2":40,"B1":38,"B2":15,"C1":15},"audio":147},{"code":"slr_hy","id":"hy","name":"Armenian","script":"Armn","dir":"ltr","bcp47":"hy","n":135,"bands":{"A1":40,"A2":40,"B1":25,"B2":15,"C1":15},"audio":135},{"code":"slr_jv","id":"jv","name":"Javanese","script":"Latn","dir":"ltr","bcp47":"jv","n":140,"bands":{"A1":33,"A2":40,"B1":37,"B2":15,"C1":15},"audio":140},{"code":"slr_km","id":"km","name":"Khmer","script":"Khmr","dir":"ltr","bcp47":"km","n":150,"bands":{"A1":40,"A2":40,"B1":40,"B2":15,"C1":15},"audio":150},{"code":"slr_kn","id":"kn","name":"Kannada","script":"Knda","dir":"ltr","bcp47":"kn","n":141,"bands":{"A1":40,"A2":40,"B1":31,"B2":15,"C1":15},"audio":141},{"code":"slr_ko","id":"ko","name":"Korean","script":"Hang","dir":"ltr","bcp47":"ko","n":70,"bands":{"A1":0,"A2":0,"B1":40,"B2":15,"C1":15},"audio":70},{"code":"slr_ml","id":"ml","name":"Malayalam","script":"Mlym","dir":"ltr","bcp47":"ml","n":146,"bands":{"A1":40,"A2":40,"B1":37,"B2":14,"C1":15},"audio":146},{"code":"slr_my","id":"my","name":"Burmese","script":"Mymr","dir":"ltr","bcp47":"my","n":135,"bands":{"A1":40,"A2":40,"B1":40,"B2":15,"C1":0},"audio":135},{"code":"slr_ne","id":"ne","name":"Nepali","script":"Deva","dir":"ltr","bcp47":"ne","n":104,"bands":{"A1":3,"A2":31,"B1":40,"B2":15,"C1":15},"audio":104},{"code":"slr_si","id":"si","name":"Sinhala","script":"Sinh","dir":"ltr","bcp47":"si","n":59,"bands":{"A1":0,"A2":0,"B1":59,"B2":0,"C1":0},"audio":59},{"code":"slr_st","id":"st","name":"Sesotho","script":"Latn","dir":"ltr","bcp47":"st","n":54,"bands":{"A1":4,"A2":3,"B1":17,"B2":20,"C1":10},"audio":54},{"code":"slr_su","id":"su","name":"Sundanese","script":"Latn","dir":"ltr","bcp47":"su","n":44,"bands":{"A1":5,"A2":3,"B1":20,"B2":15,"C1":1},"audio":44},{"code":"slr_ta","id":"ta","name":"Tamil","script":"Taml","dir":"ltr","bcp47":"ta","n":148,"bands":{"A1":40,"A2":40,"B1":38,"B2":15,"C1":15},"audio":148},{"code":"slr_te","id":"te","name":"Telugu","script":"Telu","dir":"ltr","bcp47":"te","n":134,"bands":{"A1":40,"A2":40,"B1":30,"B2":11,"C1":13},"audio":134},{"code":"slr_tn","id":"tn","name":"Setswana","script":"Latn","dir":"ltr","bcp47":"tn","n":58,"bands":{"A1":0,"A2":8,"B1":34,"B2":12,"C1":4},"audio":58},{"code":"slr_xh","id":"xh","name":"isiXhosa","script":"Latn","dir":"ltr","bcp47":"xh","n":52,"bands":{"A1":10,"A2":4,"B1":27,"B2":10,"C1":1},"audio":52},{"code":"slr_yo","id":"yo","name":"Yoruba","script":"Latn","dir":"ltr","bcp47":"yo","n":144,"bands":{"A1":40,"A2":40,"B1":34,"B2":15,"C1":15},"audio":144},{"code":"slr_zh","id":"zh","name":"Chinese (Mandarin)","script":"Hans","dir":"ltr","bcp47":"zh","n":39,"bands":{"A1":0,"A2":0,"B1":39,"B2":0,"C1":0},"audio":39}]}
+{
+"source": "OpenSLR crowdsourced speech corpora (Google), CC BY-SA 4.0",
+"packs": [
+{
+"code": "slr_af",
+"id": "af",
+"name": "Afrikaans",
+"script": "Latn",
+"dir": "ltr",
+"bcp47": "af",
+"n": 116,
+"bands": {
+"A1": 9,
+"A2": 40,
+"B1": 37,
+"B2": 15,
+"C1": 15
+},
+"audio": 116
+},
+{
+"code": "slr_arb",
+"id": "arb",
+"name": "Arabic (Modern Standard)",
+"script": "Arab",
+"dir": "rtl",
+"bcp47": "ar",
+"n": 107,
+"bands": {
+"A1": 26,
+"A2": 40,
+"B1": 40,
+"B2": 1,
+"C1": 0
+},
+"audio": 107
+},
+{
+"code": "slr_bn",
+"id": "bn",
+"name": "Bengali",
+"script": "Beng",
+"dir": "ltr",
+"bcp47": "bn",
+"n": 140,
+"bands": {
+"A1": 40,
+"A2": 40,
+"B1": 31,
+"B2": 14,
+"C1": 15
+},
+"audio": 140
+},
+{
+"code": "slr_eu",
+"id": "eu",
+"name": "Basque",
+"script": "Latn",
+"dir": "ltr",
+"bcp47": "eu",
+"n": 53,
+"bands": {
+"A1": 2,
+"A2": 2,
+"B1": 47,
+"B2": 1,
+"C1": 1
+},
+"audio": 53
+},
+{
+"code": "slr_gl",
+"id": "gl",
+"name": "Galician",
+"script": "Latn",
+"dir": "ltr",
+"bcp47": "gl",
+"n": 139,
+"bands": {
+"A1": 29,
+"A2": 40,
+"B1": 40,
+"B2": 15,
+"C1": 15
+},
+"audio": 139
+},
+{
+"code": "slr_gu",
+"id": "gu",
+"name": "Gujarati",
+"script": "Gujr",
+"dir": "ltr",
+"bcp47": "gu",
+"n": 147,
+"bands": {
+"A1": 39,
+"A2": 40,
+"B1": 38,
+"B2": 15,
+"C1": 15
+},
+"audio": 147
+},
+{
+"code": "slr_hy",
+"id": "hy",
+"name": "Armenian",
+"script": "Armn",
+"dir": "ltr",
+"bcp47": "hy",
+"n": 135,
+"bands": {
+"A1": 40,
+"A2": 40,
+"B1": 25,
+"B2": 15,
+"C1": 15
+},
+"audio": 135
+},
+{
+"code": "slr_jv",
+"id": "jv",
+"name": "Javanese",
+"script": "Latn",
+"dir": "ltr",
+"bcp47": "jv",
+"n": 140,
+"bands": {
+"A1": 33,
+"A2": 40,
+"B1": 37,
+"B2": 15,
+"C1": 15
+},
+"audio": 140
+},
+{
+"code": "slr_km",
+"id": "km",
+"name": "Khmer",
+"script": "Khmr",
+"dir": "ltr",
+"bcp47": "km",
+"n": 150,
+"bands": {
+"A1": 40,
+"A2": 40,
+"B1": 40,
+"B2": 15,
+"C1": 15
+},
+"audio": 150
+},
+{
+"code": "slr_kn",
+"id": "kn",
+"name": "Kannada",
+"script": "Knda",
+"dir": "ltr",
+"bcp47": "kn",
+"n": 141,
+"bands": {
+"A1": 40,
+"A2": 40,
+"B1": 31,
+"B2": 15,
+"C1": 15
+},
+"audio": 141
+},
+{
+"code": "slr_ko",
+"id": "ko",
+"name": "Korean",
+"script": "Hang",
+"dir": "ltr",
+"bcp47": "ko",
+"n": 70,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 40,
+"B2": 15,
+"C1": 15
+},
+"audio": 70
+},
+{
+"code": "slr_ml",
+"id": "ml",
+"name": "Malayalam",
+"script": "Mlym",
+"dir": "ltr",
+"bcp47": "ml",
+"n": 146,
+"bands": {
+"A1": 40,
+"A2": 40,
+"B1": 37,
+"B2": 14,
+"C1": 15
+},
+"audio": 146
+},
+{
+"code": "slr_my",
+"id": "my",
+"name": "Burmese",
+"script": "Mymr",
+"dir": "ltr",
+"bcp47": "my",
+"n": 135,
+"bands": {
+"A1": 40,
+"A2": 40,
+"B1": 40,
+"B2": 15,
+"C1": 0
+},
+"audio": 135
+},
+{
+"code": "slr_ne",
+"id": "ne",
+"name": "Nepali",
+"script": "Deva",
+"dir": "ltr",
+"bcp47": "ne",
+"n": 104,
+"bands": {
+"A1": 3,
+"A2": 31,
+"B1": 40,
+"B2": 15,
+"C1": 15
+},
+"audio": 104
+},
+{
+"code": "slr_si",
+"id": "si",
+"name": "Sinhala",
+"script": "Sinh",
+"dir": "ltr",
+"bcp47": "si",
+"n": 59,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 59,
+"B2": 0,
+"C1": 0
+},
+"audio": 59
+},
+{
+"code": "slr_st",
+"id": "st",
+"name": "Sesotho",
+"script": "Latn",
+"dir": "ltr",
+"bcp47": "st",
+"n": 54,
+"bands": {
+"A1": 4,
+"A2": 3,
+"B1": 17,
+"B2": 20,
+"C1": 10
+},
+"audio": 54
+},
+{
+"code": "slr_su",
+"id": "su",
+"name": "Sundanese",
+"script": "Latn",
+"dir": "ltr",
+"bcp47": "su",
+"n": 44,
+"bands": {
+"A1": 5,
+"A2": 3,
+"B1": 20,
+"B2": 15,
+"C1": 1
+},
+"audio": 44
+},
+{
+"code": "slr_ta",
+"id": "ta",
+"name": "Tamil",
+"script": "Taml",
+"dir": "ltr",
+"bcp47": "ta",
+"n": 148,
+"bands": {
+"A1": 40,
+"A2": 40,
+"B1": 38,
+"B2": 15,
+"C1": 15
+},
+"audio": 148
+},
+{
+"code": "slr_te",
+"id": "te",
+"name": "Telugu",
+"script": "Telu",
+"dir": "ltr",
+"bcp47": "te",
+"n": 134,
+"bands": {
+"A1": 40,
+"A2": 40,
+"B1": 30,
+"B2": 11,
+"C1": 13
+},
+"audio": 134
+},
+{
+"code": "slr_tn",
+"id": "tn",
+"name": "Setswana",
+"script": "Latn",
+"dir": "ltr",
+"bcp47": "tn",
+"n": 58,
+"bands": {
+"A1": 0,
+"A2": 8,
+"B1": 34,
+"B2": 12,
+"C1": 4
+},
+"audio": 58
+},
+{
+"code": "slr_xh",
+"id": "xh",
+"name": "isiXhosa",
+"script": "Latn",
+"dir": "ltr",
+"bcp47": "xh",
+"n": 52,
+"bands": {
+"A1": 10,
+"A2": 4,
+"B1": 27,
+"B2": 10,
+"C1": 1
+},
+"audio": 52
+},
+{
+"code": "slr_yo",
+"id": "yo",
+"name": "Yoruba",
+"script": "Latn",
+"dir": "ltr",
+"bcp47": "yo",
+"n": 144,
+"bands": {
+"A1": 40,
+"A2": 40,
+"B1": 34,
+"B2": 15,
+"C1": 15
+},
+"audio": 144
+},
+{
+"code": "slr_zh",
+"id": "zh",
+"name": "Chinese (Mandarin)",
+"script": "Hans",
+"dir": "ltr",
+"bcp47": "zh",
+"n": 39,
+"bands": {
+"A1": 0,
+"A2": 0,
+"B1": 39,
+"B2": 0,
+"C1": 0
+},
+"audio": 39
+},
+{
+"code": "slr_da",
+"id": "da",
+"name": "Danish",
+"script": "Latn",
+"dir": "ltr",
+"bcp47": "da",
+"n": 142,
+"bands": {
+"A1": 32,
+"A2": 40,
+"B1": 40,
+"B2": 15,
+"C1": 15
+},
+"audio": 142
+},
+{
+"code": "slr_uk",
+"id": "uk",
+"name": "Ukrainian",
+"script": "Cyrl",
+"dir": "ltr",
+"bcp47": "uk",
+"n": 150,
+"bands": {
+"A1": 40,
+"A2": 40,
+"B1": 40,
+"B2": 15,
+"C1": 15
+},
+"audio": 150
+},
+{
+"code": "slr_vi",
+"id": "vi",
+"name": "Vietnamese",
+"script": "Latn",
+"dir": "ltr",
+"bcp47": "vi",
+"n": 150,
+"bands": {
+"A1": 40,
+"A2": 40,
+"B1": 40,
+"B2": 15,
+"C1": 15
+},
+"audio": 150
+},
+{
+"code": "slr_is",
+"id": "is",
+"name": "Icelandic",
+"script": "Latn",
+"dir": "ltr",
+"bcp47": "is",
+"n": 150,
+"bands": {
+"A1": 40,
+"A2": 40,
+"B1": 40,
+"B2": 15,
+"C1": 15
+},
+"audio": 150
+},
+{
+"code": "slr_lb",
+"id": "lb",
+"name": "Luxembourgish",
+"script": "Latn",
+"dir": "ltr",
+"bcp47": "lb",
+"n": 124,
+"bands": {
+"A1": 14,
+"A2": 40,
+"B1": 40,
+"B2": 15,
+"C1": 15
+},
+"audio": 124
+},
+{
+"code": "slr_sv",
+"id": "sv",
+"name": "Swedish",
+"script": "Latn",
+"dir": "ltr",
+"bcp47": "sv",
+"n": 142,
+"bands": {
+"A1": 32,
+"A2": 40,
+"B1": 40,
+"B2": 15,
+"C1": 15
+},
+"audio": 142
+},
+{
+"code": "slr_nb",
+"id": "nb",
+"name": "Norwegian Bokmål",
+"script": "Latn",
+"dir": "ltr",
+"bcp47": "nb",
+"n": 142,
+"bands": {
+"A1": 32,
+"A2": 40,
+"B1": 40,
+"B2": 15,
+"C1": 15
+},
+"audio": 142
+}
+]
+}

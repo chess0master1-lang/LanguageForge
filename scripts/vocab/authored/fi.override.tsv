@@ -1,0 +1,692 @@
+# fi: frequent words whose dictionary glosses lead with a rare, wrong or grammatical-description sense. Model-assisted for
+# LanguageForge, awaiting native-speaker review. These replace the dictionary entries for the listed words only.
+on	verb	he/she/it is (olla); there is
+ja	conj	and
+hän	pron	he, she
+se	pron	it; that, the (already mentioned)
+en	verb	I don't, I'm not (negative verb ei: en tiedä = I don't know)
+ole	verb	be! (olla); after a negative: en ole = I am not
+oli	verb	he/she/it was (olla); there was
+minä	pron	I
+mitä	pron	what (partitive of mikä); mitä kuuluu? = how are you?
+olen	verb	I am (olla)
+sinä	pron	you (one person, informal)
+kuin	conj	than; as, like (parempi kuin = better than)
+sen	pron	its; it, that (genitive/object form of se)
+minun	pron	my, mine (genitive of minä)
+tämä	pron	this
+ovat	verb	they are (olla); there are
+niin	adv	so; yes, that's right; then (after an if- or when-clause)
+sinun	pron	your, yours (one person; genitive of sinä)
+voi	verb	he/she/it can, may (voida); butter (noun); oh!
+minulle	pron	to me, for me (minä)
+sitä	pron	it, that (partitive of se)
+olla	verb	to be
+onko	verb	is he/she/it? is there? (olla + -ko)
+olet	verb	you are (one person; olla)
+mutta	conj	but
+he	pron	they (people)
+hänen	pron	his, her, hers (genitive of hän)
+kun	conj	when, while; as, since
+paljon	adv	a lot, much, many
+minulla	pron	on me, with me (minä); minulla on = I have
+ollut	verb	been (olla); on ollut = has been
+minua	pron	me (partitive of minä)
+hyvin	adv	well; very
+vain	adv	only, just; ever (kuka vain = anyone)
+tai	conj	or
+kaikki	pron	all, everything, everyone
+ranskaa	noun	French (the language; partitive of ranska)
+me	pron	we
+nyt	adv	now
+tehdä	verb	to do; to make
+et	verb	you don't, you aren't (one person; negative verb ei)
+siitä	pron	about it, from it, of it (se); from there
+todella	adv	really, truly
+sinua	pron	you (one person; partitive of sinä)
+kanssa	prep	with (after the noun: ystävän kanssa = with a friend)
+täällä	adv	here
+haluan	verb	I want (haluta)
+mennä	verb	to go
+hyvä	adj	good
+mitään	pron	anything; with a negative: nothing (mikään)
+myös	adv	also, too
+olisi	verb	he/she/it would be (olla)
+pitää	verb	to hold, keep; to like (pitää + -sta); must, have to (minun pitää = I must)
+kuinka	adv	how
+mä	pron	I (spoken form of minä)
+oletko	verb	are you? (one person; olla + -ko)
+tuo	pron	that (over there); he/she/it brings (tuoda)
+sinulla	pron	on you, with you (sinä); sinulla on = you have
+mikä	pron	what, which
+tämän	pron	this, of this (genitive/object form of tämä)
+sinulle	pron	to you, for you (one person; sinä)
+vielä	adv	still, yet; even (vielä parempi = even better)
+miten	adv	how
+enää	adv	any more, any longer; only (left)
+pitäisi	verb	should, ought to (pitää; minun pitäisi = I should)
+vähän	adv	a little, a bit; few, not much
+ne	pron	they, those (things, animals; in speech also people)
+missä	adv	where; in which
+häntä	pron	him, her (partitive of hän); tail (noun)
+eivät	verb	they don't, they aren't (negative verb ei)
+te	pron	you (several people, or one person politely)
+liian	adv	too (liian iso = too big)
+tulee	verb	he/she/it comes; becomes; will (tulla)
+tietää	verb	to know (a fact); he/she knows
+aina	adv	always
+sanoi	verb	he/she said (sanoa)
+usein	adv	often
+tätä	pron	this (partitive of tämä)
+meidän	pron	our, ours (genitive of me)
+osaa	verb	he/she can, knows how to (osata); part (partitive of osa)
+noin	adv	about, approximately; like that
+ennen	prep	before; in the past
+juuri	adv	just, exactly; root (noun)
+jotka	pron	who, which, that (plural of joka)
+halua	verb	want (haluta, after a negative: en halua = I don't want)
+kaksi	num	two
+olemme	verb	we are (olla)
+tässä	adv	here, right here; in this (tämä)
+tiedä	verb	know (tietää, after a negative: en tiedä = I don't know)
+jälkeen	prep	after (follows the noun: työn jälkeen = after work)
+aikaa	noun	time (partitive of aika: onko sinulla aikaa? = do you have time?)
+yksi	num	one
+olin	verb	I was (olla)
+saa	verb	he/she/it gets; may, is allowed to (saada)
+viime	adj	last (viime viikolla = last week)
+tuli	verb	he/she/it came, became (tulla); fire (noun)
+kolme	num	three
+enemmän	adv	more
+mukaan	adv	along, with (someone); according to (after the noun)
+tiedän	verb	I know (tietää)
+siellä	adv	there
+takaisin	adv	back (to where one was)
+auttaa	verb	to help; he/she/it helps
+siihen	pron	to it, into it (se); there, to that spot
+anna	verb	give!; let! (antaa); after a negative: en anna = I don't give
+pidä	verb	keep! hold! (pitää); after a negative: en pidä = I don't like
+jotain	pron	something (jokin)
+hänet	pron	him, her (object form of hän)
+minusta	pron	in my opinion; about me, from me (minä)
+näyttää	verb	to show; to look, seem (näyttää hyvältä = looks good)
+mun	pron	my, mine (spoken form of minun)
+kotiin	adv	home, to home (koti)
+mies	noun	man; husband
+näin	adv	like this, this way; I saw (verb, nähdä)
+sitten	adv	then; ago (vuosi sitten = a year ago)
+tee	noun	tea; do! make! (verb, tehdä)
+minut	pron	me (object form of minä)
+kukaan	pron	anyone; with a negative: no one
+ilman	prep	without
+tuota	pron	that (partitive of tuo); well, um... (hesitating)
+rahaa	noun	money (partitive of raha)
+meni	verb	he/she/it went (mennä)
+hänelle	pron	to him, to her; for him, for her (hän)
+jonka	pron	whose; whom, which, that (genitive/object form of joka)
+haluat	verb	you want (one person; haluta)
+kertoa	verb	to tell
+eikö	verb	doesn't he/she/it? isn't it? (ei + -kö)
+meillä	pron	with us, at our place (me); meillä on = we have
+olivat	verb	they were (olla)
+olevan	verb	being, to be (participle of olla: sanoi olevan = said to be)
+haluaa	verb	he/she wants (haluta)
+hänellä	pron	on him/her, with him/her (hän); hänellä on = he/she has
+ettei	conj	that ... not (että + ei); so that ... not
+emme	verb	we don't, we aren't (negative verb ei)
+tulla	verb	to come; to become
+puhuu	verb	he/she speaks, talks (puhua)
+yhtä	adv	equally, as (yhtä iso kuin = as big as); one (partitive of yksi)
+pidän	verb	I like (pitää + -sta); I hold, I keep
+varma	adj	sure, certain
+tästä	pron	about this, from this (tämä); from here
+tapahtui	verb	happened (tapahtua)
+luulen	verb	I think, I suppose (luulla)
+voisitko	verb	could you? (one person; voida)
+rakastan	verb	I love (rakastaa)
+aivan	adv	quite, completely; exactly
+tule	verb	come! (tulla); after a negative: en tule = I'm not coming
+totta	adj	true (partitive of tosi); se on totta = it's true
+yhä	adv	still; more and more (yhä enemmän)
+muuta	pron	other, else (partitive of muu); anything else
+sekä	conj	and, as well as; sekä ... että = both ... and
+kello	noun	clock, watch; o'clock; bell
+anteeksi	interj	sorry; excuse me
+teki	verb	he/she/it did, made (tehdä)
+voin	verb	I can (voida)
+vuotta	noun	years (partitive of vuosi, after numbers: kaksi vuotta = two years)
+itse	pron	self, oneself; myself, yourself, etc.
+ikinä	adv	ever; with a negative: never
+sinut	pron	you (one person; object form of sinä)
+yksin	adv	alone
+voit	verb	you can (one person; voida)
+yleensä	adv	usually, generally
+siinä	pron	in it, in that (se); there, right there
+kovin	adv	very; hardest (superlative of kova)
+tuon	pron	that, of that (genitive/object form of tuo); I bring (verb, tuoda)
+kirjan	noun	book, of the book (genitive/object form of kirja)
+pois	adv	away, off
+vai	conj	or (in either-or questions: kahvia vai teetä? = coffee or tea?)
+ihan	adv	quite, really; completely
+päivä	noun	day
+heidän	pron	their, theirs (genitive of he)
+melkein	adv	almost, nearly
+ulos	adv	out, outside (movement)
+sai	verb	he/she/it got, received; was allowed to (saada)
+ette	verb	you don't, you aren't (plural or polite; negative verb ei)
+kaunis	adj	beautiful
+vanha	adj	old
+hyvää	adj	good (partitive of hyvä); hyvää päivää = good day
+pitänyt	verb	liked; held, kept; had to (participle of pitää)
+puhu	verb	speak! (puhua); after a negative: en puhu = I don't speak
+usko	verb	believe! (uskoa); after a negative: en usko = I don't believe; faith (noun)
+pian	adv	soon
+vuoden	noun	year's, of the year; for a year (genitive/object form of vuosi)
+sä	pron	you (one person; spoken form of sinä)
+naimisiin	adv	into marriage; mennä naimisiin = to get married
+haluaisin	verb	I would like (haluta)
+tarpeeksi	adv	enough
+kiinni	adv	closed, shut; attached, fast
+ruokaa	noun	food (partitive of ruoka)
+tehnyt	verb	done, made (participle of tehdä)
+tänä	pron	this (in time phrases: tänä vuonna = this year; tämä)
+töitä	noun	work, jobs (partitive plural of työ)
+ihmiset	noun	people (plural of ihminen)
+ostaa	verb	to buy; he/she buys
+nämä	pron	these (plural of tämä)
+eri	adj	different
+halusi	verb	he/she wanted (haluta)
+taas	adv	again; on the other hand
+syö	verb	he/she/it eats; eat! (syödä)
+saattaa	verb	may, might (saattaa olla = may be); to escort, walk (someone home)
+auto	noun	car
+yhtään	adv	at all; any
+kertaa	noun	times (partitive of kerta: kaksi kertaa = two times, twice)
+voinut	verb	been able to (participle of voida); en voinut = I couldn't
+tahansa	adv	any-, -ever (kuka tahansa = anyone, mikä tahansa = whatever)
+vaikuttaa	verb	to affect, influence; to seem
+voivat	verb	they can (voida)
+mene	verb	go! (mennä); after a negative: en mene = I'm not going
+ota	verb	take! (ottaa); after a negative: en ota = I don't take
+melko	adv	quite, fairly
+antoi	verb	he/she/it gave (antaa)
+käy	verb	he/she goes, visits; it's fine, it works (käydä: se käy = that's OK)
+tekee	verb	he/she/it does, makes (tehdä)
+joten	conj	so, therefore
+jopa	adv	even (more than expected); as much as
+hauskaa	adj	fun, nice (partitive of hauska); pitää hauskaa = to have fun
+kerro	verb	tell! (kertoa); after a negative: en kerro = I won't tell
+ehkä	adv	maybe, perhaps
+parempi	adj	better (comparative of hyvä)
+etkö	verb	don't you? aren't you? (one person; et + -kö)
+suuri	adj	big, large, great
+nähnyt	verb	seen (participle of nähdä)
+kuten	conj	as, like, such as
+sillä	conj	because, for; with it, on it (se)
+eli	conj	that is, in other words; or (another name for the same thing)
+tarvitsen	verb	I need (tarvita)
+kuoli	verb	he/she/it died (kuolla)
+haluatko	verb	do you want? (one person; haluta + -ko)
+edes	adv	even (ei edes = not even); at least
+sinne	adv	there, to there
+ajan	noun	time, of the time (genitive of aika); for (a period); I drive (verb, ajaa)
+osa	noun	part; some (of)
+vaan	conj	but (instead: ei tee vaan kahvi = not tea but coffee)
+sisään	adv	in, inside (movement)
+sanoa	verb	to say
+pitkä	adj	long; tall (person)
+sinusta	pron	in your opinion; about you, from you (sinä)
+tullut	verb	come; become (participle of tulla)
+antaa	verb	to give; to let, allow
+joku	pron	someone, somebody
+erittäin	adv	very, extremely
+jossa	pron	where, in which (joka)
+nopeasti	adv	quickly, fast
+kaiken	pron	everything, all (genitive/object form of kaikki)
+uuden	adj	new (genitive/object form of uusi)
+olette	verb	you are (plural or polite; olla)
+teidän	pron	your, yours (plural or polite; genitive of te)
+englantia	noun	English (the language; partitive of englanti)
+meille	pron	to us, for us; to our place (me)
+saada	verb	to get, receive; to be allowed to, may
+maailman	noun	world's, of the world (genitive of maailma)
+odottaa	verb	to wait (for); to expect
+kuuluu	verb	is heard; belongs (kuulua); mitä kuuluu? = how are you?
+lähteä	verb	to leave, go
+tänne	adv	here, to here
+meitä	pron	us (partitive of me)
+tähän	pron	to this, into this (tämä); here, to this spot
+hänestä	pron	about him/her; in his/her opinion (hän)
+voinko	verb	can I? (voida + -ko)
+tarvitse	verb	need (tarvita, after a negative: en tarvitse = I don't need)
+teen	verb	I do, I make (tehdä); of tea (genitive of tee)
+kertoi	verb	he/she told (kertoa)
+aikana	prep	during (after the noun: päivän aikana = during the day)
+niiden	pron	their, of them, of those (genitive of ne)
+isäni	noun	my father (isä + -ni)
+lisää	adv	more (lisää kahvia = more coffee); adds (verb, lisätä)
+heti	adv	immediately, right away
+asuu	verb	he/she lives, resides (asua)
+nähdä	verb	to see
+myöhemmin	adv	later
+ihmisiä	noun	people (partitive plural of ihminen)
+monet	pron	many, many people (plural of moni)
+koira	noun	dog
+uusi	adj	new
+toivon	verb	I hope, I wish (toivoa); of hope (genitive of toivo)
+ymmärrä	verb	understand (ymmärtää, after a negative: en ymmärrä = I don't understand)
+olemaan	verb	to be, being (form of olla: tulee olemaan = will be)
+jotakin	pron	something (jokin)
+minkä	pron	which, what (genitive/object form of mikä)
+pieni	adj	small, little
+auton	noun	car, of the car (genitive/object form of auto)
+liikaa	adv	too much
+ainoa	adj	only (ainoa lapsi = only child)
+tykkää	verb	he/she likes (tykätä + -sta)
+uudestaan	adv	again
+sun	pron	your, yours (one person; spoken form of sinun)
+oikeasti	adv	really, for real
+menen	verb	I go, I'm going (mennä)
+oikein	adv	right, correctly; very (oikein hyvä = very good)
+ensi	adj	next (ensi viikolla = next week)
+hei	interj	hi, hello; hey
+käyttää	verb	to use; to wear
+mahdollista	adj	possible (partitive of mahdollinen)
+soittaa	verb	to call, phone; to play (an instrument, music)
+alkoi	verb	began, started (alkaa)
+tiennyt	verb	known (participle of tietää); en tiennyt = I didn't know
+monta	pron	many (kuinka monta? = how many?; moni)
+päästä	verb	to get to, reach; to get in or away; from the head (pää)
+niitä	pron	them, those (partitive of ne)
+menee	verb	he/she/it goes (mennä)
+aikaan	prep	at the time of (mihin aikaan? = at what time?; aika)
+valmis	adj	ready; finished, done
+kanssasi	prep	with you (one person; kanssa + -si)
+joskus	adv	sometimes; some day
+tulen	verb	I come, I'm coming; I will (tulla); of the fire (genitive of tuli)
+kauan	adv	for a long time, long
+alkaa	verb	to begin, start
+pysty	verb	can, able to (pystyä, after a negative: en pysty = I can't); upright (adj)
+muista	verb	remember! (muistaa); about others, from others (muu)
+heitä	pron	them (people; partitive of he); throw! (verb, heittää)
+sataa	verb	it rains, it's raining; to rain (sataa lunta = to snow)
+oikeassa	adv	right, correct (olla oikeassa = to be right)
+tein	verb	I did, I made (tehdä)
+mieltä	noun	mind (partitive of mieli); olla sitä mieltä = to be of the opinion
+käynyt	verb	visited, been (to a place); happened (participle of käydä)
+suurin	adj	biggest, largest, greatest (superlative of suuri)
+kahvia	noun	coffee (partitive of kahvi)
+kerran	adv	once, one time
+tarvitsee	verb	he/she/it needs (tarvita)
+äitini	noun	my mother (äiti + -ni)
+tekemään	verb	to do, to make (form of tehdä: mennä tekemään = go to do)
+muita	pron	others, other (partitive plural of muu)
+joita	pron	whom, which, that (partitive plural of joka)
+vettä	noun	water (partitive of vesi)
+ihminen	noun	human being, person
+minulta	pron	from me (minä)
+oliko	verb	was he/she/it? was there? (olla + -ko)
+ottaa	verb	to take
+tulisi	verb	he/she/it would come; should (tulla)
+vihaan	verb	I hate (vihata)
+luulin	verb	I thought, I supposed (luulla)
+aiemmin	adv	earlier, before
+kymmenen	num	ten
+useita	adj	several, many (partitive plural of usea)
+tällä	pron	on this, with this (tämä); tällä viikolla = this week
+näytti	verb	he/she/it showed; looked, seemed (näyttää)
+ranskan	noun	French, of French (the language; genitive of ranska)
+juo	verb	he/she/it drinks; drink! (juoda)
+poika	noun	boy; son
+sain	verb	I got, I received; I was allowed to (saada)
+kouluun	noun	to school (koulu)
+tavata	verb	to meet
+voitko	verb	can you? (one person; voida + -ko)
+yritä	verb	try! (yrittää); after a negative: en yritä = I'm not trying
+pitkään	adv	for a long time
+kissa	noun	cat
+yhden	num	one, of one (genitive/object form of yksi)
+neljä	num	four
+ympäri	prep	around, round
+samaa	pron	the same (partitive of sama)
+menossa	adv	going, on one's way (olen menossa kotiin = I'm on my way home)
+edelleen	adv	still
+täysin	adv	completely, fully
+kiinnostunut	adj	interested (in: + -sta)
+vastaan	prep	against; towards (to meet); I answer (verb, vastata)
+näytät	verb	you look, you seem; you show (one person; näyttää)
+otti	verb	he/she/it took (ottaa)
+jäädä	verb	to stay, remain
+ranskaksi	noun	in French, into French (ranska)
+tiedät	verb	you know (one person; tietää)
+viikolla	noun	in the week (viikko); ensi viikolla = next week
+katso	verb	look! watch! (katsoa); after a negative: en katso = I don't look
+voisi	verb	he/she/it could, might (voida)
+olit	verb	you were (one person; olla)
+tykkään	verb	I like (tykätä + -sta)
+takia	prep	because of (after the noun: sateen takia = because of the rain)
+yhdessä	adv	together
+ostin	verb	I bought (ostaa)
+maksaa	verb	to pay; to cost (mitä se maksaa? = how much is it?)
+kirjoittaa	verb	to write; he/she writes
+halunnut	verb	wanted (participle of haluta)
+vaikeaa	adj	difficult, hard (partitive of vaikea)
+vaikea	adj	difficult, hard
+aikaisemmin	adv	earlier, before
+kirjaa	noun	book, books (partitive of kirja)
+päivän	noun	day's, of the day; for a day (genitive/object form of päivä)
+sanoo	verb	he/she says (sanoa)
+saanut	verb	got, received; been allowed to (participle of saada)
+löytää	verb	to find; to discover
+kiireinen	adj	busy; hurried
+pelkää	verb	he/she is afraid, fears (pelätä)
+yönä	noun	on the night (yö); viime yönä = last night
+molemmat	pron	both
+piti	verb	he/she liked; held, kept; had to (pitää; minun piti = I had to)
+kovasti	adv	very much, a lot; hard
+toinen	adj	second; another, other
+välillä	adv	sometimes, now and then; between (after the noun)
+eikä	conj	and not, nor
+siltä	pron	from it (se); siltä näyttää = it looks that way
+kutsutaan	verb	is called, are called; is invited (kutsua)
+auki	adv	open
+apua	noun	help (partitive of apu); help!
+nuori	adj	young; young person (noun)
+teitä	pron	you (plural or polite; partitive of te); roads (partitive plural of tie)
+huono	adj	bad, poor
+hieman	adv	a little, slightly
+väärin	adv	wrong, wrongly
+jota	pron	whom, which, that (partitive of joka)
+kaupunki	noun	city, town
+yritti	verb	he/she tried (yrittää)
+lapsi	noun	child
+paremmin	adv	better (comparative of hyvin)
+lapset	noun	children (plural of lapsi)
+nainen	noun	woman
+rakastaa	verb	to love; he/she loves
+asioita	noun	things, matters (partitive plural of asia)
+iso	adj	big, large
+syönyt	verb	eaten (participle of syödä)
+minne	adv	where, where to
+olleet	verb	been (plural participle of olla); he ovat olleet = they have been
+laittaa	verb	to put; to make, prepare (food)
+mikään	pron	anything, any; with a negative: nothing, no
+opiskella	verb	to study
+kysyi	verb	he/she asked (kysyä)
+toisen	adj	second; another, the other's (genitive/object form of toinen)
+kiire	noun	hurry, rush (minulla on kiire = I'm in a hurry, I'm busy)
+no	interj	well; so
+maa	noun	country; land, ground, earth
+ketään	pron	anyone; with a negative: no one (partitive of kukaan)
+myöhässä	adv	late (not on time)
+käydä	verb	to visit, go (and come back); to suit, be fine
+ystäväni	noun	my friend, my friends (ystävä + -ni)
+unohda	verb	forget! (unohtaa); älä unohda = don't forget
+aikaisin	adv	early
+tapahtuu	verb	happens, is happening (tapahtua)
+voimme	verb	we can (voida)
+oon	verb	I am (spoken form of olen; olla)
+kieli	noun	language; tongue
+todennäköisesti	adv	probably
+kahden	num	two, of two (genitive of kaksi); kahden viikon = two weeks'
+saattavat	verb	they may, they might (saattaa)
+kuollut	adj	dead; died (participle of kuolla)
+uudelleen	adv	again
+elää	verb	to live, be alive
+laulaa	verb	to sing; he/she sings
+kenen	pron	whose (kuka)
+varmasti	adv	certainly, surely
+yritän	verb	I try, I'm trying (yrittää)
+voisin	verb	I could (voida)
+olemassa	adv	in existence; olla olemassa = to exist
+herra	noun	Mr; gentleman, sir; lord
+monia	pron	many (partitive plural of moni)
+rikas	adj	rich, wealthy
+töihin	noun	to work (mennä töihin = to go to work; työ)
+tapa	noun	way, manner; habit, custom
+jolla	pron	who has (jolla on); with which, on which (joka)
+helposti	adv	easily
+samalla	adv	at the same time
+osti	verb	he/she bought (ostaa)
+menin	verb	I went (mennä)
+sano	verb	say! (sanoa); after a negative: en sano = I don't say
+asia	noun	thing, matter, issue
+aion	verb	I'm going to, I intend to (aikoa)
+olisin	verb	I would be (olla)
+tärkeää	adj	important (partitive of tärkeä)
+päivässä	noun	in a day, per day (päivä)
+kaikkien	pron	everyone's, of all (genitive plural of kaikki)
+kuusi	num	six; spruce tree (noun)
+tarkoittaa	verb	to mean; it means
+voidaan	verb	can be (done), one can (passive of voida)
+esimerkiksi	adv	for example
+lunta	noun	snow (partitive of lumi)
+toimi	verb	it worked; he/she acted; act! (toimia); task, post (noun)
+tulossa	adv	coming, on the way
+asti	prep	until, up to, as far as (after the noun)
+helppo	adj	easy
+osaan	verb	I can, I know how to (osata); into a part (osa)
+ulkona	adv	outside, out
+onnellinen	adj	happy
+koulussa	noun	at school (koulu)
+ylös	adv	up (movement)
+unohdin	verb	I forgot (unohtaa)
+kieltä	noun	language; tongue (partitive of kieli)
+lähti	verb	he/she/it left, went (lähteä)
+teet	verb	you do, you make (one person; tehdä)
+tunnen	verb	I know (a person); I feel (tuntea)
+meidät	pron	us (object form of me)
+kertonut	verb	told (participle of kertoa)
+uida	verb	to swim
+kirjeen	noun	letter, of the letter (genitive/object form of kirje)
+ensin	adv	first, at first
+käytetään	verb	is used, are used (passive of käyttää)
+jokainen	pron	every, each; everyone
+hetkellä	noun	at the moment (hetki); tällä hetkellä = right now
+useimmat	pron	most, most people
+lainata	verb	to borrow; to lend
+helppoa	adj	easy (partitive of helppo)
+onpa	verb	is really! (olla + -pa: onpa kaunis! = how beautiful!)
+asun	verb	I live, I reside (asua)
+tuolla	adv	over there
+ajaa	verb	to drive, ride; he/she drives
+ollenkaan	adv	at all (ei ollenkaan = not at all)
+teillä	pron	with you, at your place (plural or polite; te); teillä on = you have
+iltana	noun	on the evening (ilta); tänä iltana = this evening
+pyysi	verb	he/she asked (for), requested (pyytää)
+syytä	noun	reason, cause; fault (partitive of syy)
+töissä	noun	at work (työ)
+vähemmän	adv	less, fewer
+päällä	prep	on, on top of (after the noun); on (switched on)
+mennessä	prep	by (a time; after the noun: maanantaihin mennessä = by Monday)
+jää	verb	he/she/it stays, remains (jäädä); ice (noun)
+ihmistä	noun	person, people (partitive of ihminen, also after numbers)
+muutaman	pron	a few (genitive/object form of muutama)
+poliisi	noun	police; police officer
+määrä	noun	amount, number, quantity
+joissa	pron	where, in which (plural; joka)
+oppia	verb	to learn
+veljeni	noun	my brother, my brothers (veli + -ni)
+mennyt	verb	gone (participle of mennä); past (adj)
+pidätkö	verb	do you like? (pitää + -sta); do you hold, keep?
+söi	verb	he/she/it ate (syödä)
+olkaa	verb	be! (plural or polite; olla); olkaa hyvä = here you are, please
+päälle	prep	onto, on top of (after the noun); on (clothes, switch)
+loppuun	adv	to the end; completely (loppuun myyty = sold out)
+oven	noun	door, of the door (genitive/object form of ovi)
+tappaa	verb	to kill
+lapsia	noun	children (partitive plural of lapsi)
+harvoin	adv	rarely, seldom
+kolmen	num	three, of three (genitive of kolme)
+juhliin	noun	to the party (juhlat)
+paikka	noun	place, spot; seat
+alueella	noun	in the area, in the region (alue)
+pysy	verb	stay! (pysyä); after a negative: ei pysy = doesn't stay
+jotkut	pron	some, some people (plural of joku)
+sijaitsee	verb	is located, lies (sijaita)
+kautta	prep	via, through, by way of (after the noun)
+kuullut	verb	heard (participle of kuulla)
+nukkumaan	verb	to sleep (form of nukkua); mennä nukkumaan = to go to bed
+tulin	verb	I came; I became (tulla)
+teit	verb	you did, you made (one person; tehdä)
+lopettaa	verb	to stop, end, quit
+näki	verb	he/she saw (nähdä)
+lainkaan	adv	at all (ei lainkaan = not at all)
+tunnin	noun	hour's, of the hour; for an hour (genitive/object form of tunti)
+teetä	noun	tea (partitive of tee)
+saanko	verb	may I? can I have? (saada + -ko)
+tyhmä	adj	stupid, silly
+hyviä	adj	good (partitive plural of hyvä)
+mukava	adj	nice, pleasant; comfortable
+totuuden	noun	truth, of the truth (genitive/object form of totuus)
+tehty	verb	done, made (passive participle of tehdä)
+nimesi	noun	your name (nimi + -si)
+minuun	pron	into me, in me (minä)
+rikki	adv	broken; sulphur (noun)
+päässä	prep	at a distance of, away (after the noun); in the head (pää)
+pääministeri	noun	prime minister
+hyvän	adj	good (genitive/object form of hyvä)
+mieli	noun	mind; mood
+viisi	num	five
+yhteen	adv	together; into one (yksi)
+vuoksi	prep	because of, for the sake of (after the noun)
+maassa	noun	in the country; on the ground (maa)
+mailia	noun	miles (partitive of maili, after numbers)
+istui	verb	he/she sat, was sitting (istua)
+käyn	verb	I visit, I go (käydä)
+oletteko	verb	are you? (plural or polite; olla + -ko)
+paras	adj	best (superlative of hyvä)
+yrittää	verb	to try; he/she tries
+tuntia	noun	hours (partitive of tunti, after numbers: kaksi tuntia = two hours)
+tyttö	noun	girl
+näen	verb	I see (nähdä)
+talon	noun	house, of the house (genitive/object form of talo)
+halusin	verb	I wanted (haluta)
+musta	adj	black; in my opinion, about me (spoken form of minusta)
+kuussa	noun	in the month, per month; on the moon (kuu)
+vanhempi	adj	older (comparative of vanha); parent (noun)
+puhui	verb	he/she spoke, talked (puhua)
+ongelmia	noun	problems (partitive plural of ongelma)
+menet	verb	you go, you're going (one person; mennä)
+työtä	noun	work (partitive of työ)
+vuosi	noun	year
+auttamaan	verb	to help (form of auttaa: tulla auttamaan = come to help)
+tärkeä	adj	important
+lähes	adv	almost, nearly
+tehdään	verb	is done, is made; let's do (passive of tehdä)
+seitsemältä	num	at seven o'clock (seitsemän)
+päivänä	noun	on the day (päivä); eräänä päivänä = one day
+silti	adv	still, nevertheless
+alle	prep	under, less than; to under (after the noun)
+kuulostaa	verb	to sound (kuulostaa hyvältä = sounds good)
+joko	conj	either (joko ... tai = either ... or); already? (jo + -ko)
+vaikutti	verb	he/she/it seemed; affected, influenced (vaikuttaa)
+luvulla	noun	in a century or decade (luku: 1800-luvulla = in the 1800s)
+näytä	verb	show! (näyttää); after a negative: ei näytä = doesn't look, doesn't seem
+lukenut	verb	read (participle of lukea: olen lukenut = I have read)
+tunne	noun	feeling, emotion; en tunne = I don't know, don't feel (verb, tuntea)
+kirjoja	noun	books (partitive plural of kirja)
+ystäviä	noun	friends (partitive plural of ystävä)
+täynnä	adv	full (of)
+saisinko	verb	could I have? may I? (saada)
+vasta	adv	only, not until (vasta huomenna = not until tomorrow)
+poissa	adv	away, absent, gone
+täältä	adv	from here
+ajattelin	verb	I thought, I was thinking (ajatella)
+ulkomailla	adv	abroad
+kenellekään	pron	to anyone; with a negative: to no one (kukaan)
+ymmärtää	verb	to understand; he/she understands
+maitoa	noun	milk (partitive of maito)
+autoa	noun	car, cars (partitive of auto)
+tarvitsemme	verb	we need (tarvita)
+tää	pron	this (spoken form of tämä)
+luottaa	verb	to trust, rely on
+sujuvasti	adv	fluently
+muu	pron	other, else
+maan	noun	country's, of the country; of the ground, earth (genitive of maa)
+varten	prep	for, for the purpose of (after the noun: sinua varten = for you)
+itseään	pron	himself, herself, itself, themselves (partitive of itse)
+vaatii	verb	he/she/it demands, requires (vaatia)
+läpi	prep	through
+veden	noun	water, of the water (genitive/object form of vesi)
+muiden	pron	others', of the others (genitive plural of muu)
+erityisesti	adv	especially, particularly
+uskoa	verb	to believe
+häneltä	pron	from him, from her (hän)
+kanssaan	prep	with him, with her, with them (kanssa + possessive ending)
+silloin	adv	then, at that time
+tavalla	noun	in a way (tapa: tällä tavalla = in this way)
+sanotaan	verb	it is said, people say; let's say (passive of sanoa)
+asiaa	noun	matter, thing (partitive of asia)
+ajatus	noun	thought, idea
+huoneessa	noun	in the room (huone)
+humalassa	adv	drunk
+osaatko	verb	can you? do you know how to? (one person; osata + -ko)
+kaikille	pron	to everyone, for everyone (kaikki)
+kävin	verb	I visited, I went (käydä)
+päätti	verb	he/she decided (päättää)
+olenko	verb	am I? (olla + -ko)
+täydellinen	adj	perfect; complete
+aiheuttaa	verb	to cause
+puhuvat	verb	they speak, they talk (puhua)
+valitettavasti	adv	unfortunately
+kuva	noun	picture, image, photo
+löysi	verb	he/she found (löytää)
+vaimo	noun	wife
+luulet	verb	you think, you suppose (one person; luulla)
+maahan	noun	to the country; to the ground (maa)
+uimaan	verb	to swim (form of uida: mennä uimaan = go swimming)
+muutama	pron	a few, some
+pitävät	verb	they like (+ -sta); they hold, keep (pitää)
+pieniä	adj	small, little (partitive plural of pieni)
+tutkijat	noun	researchers (plural of tutkija)
+niistä	pron	about them, of them, from them (ne)
+ilmoitti	verb	he/she announced, reported (ilmoittaa)
+ovi	noun	door
+uskon	verb	I believe, I think (uskoa); of faith (genitive of usko)
+puhun	verb	I speak, I talk (puhua)
+kävi	verb	he/she visited, went; it happened (käydä)
+korjata	verb	to repair, fix; to correct
+olimme	verb	we were (olla)
+kertoo	verb	he/she tells (kertoa)
+elämä	noun	life
+tylsää	adj	boring (partitive of tylsä)
+kuulla	verb	to hear
+viettää	verb	to spend (time); to celebrate
+oo	verb	be (spoken form of ole: en oo = I'm not)
+huolta	noun	worry; care (partitive of huoli); pitää huolta = to take care
+kerron	verb	I tell, I'll tell (kertoa)
+maanantaina	noun	on Monday (maanantai)
+puhut	verb	you speak, you talk (one person; puhua)
+naimisissa	adv	married (olla naimisissa = to be married)
+voittaa	verb	to win; to beat, defeat
+aio	verb	intend (aikoa, after a negative: en aio = I'm not going to)
+yritin	verb	I tried (yrittää)
+hyvältä	adj	good (hyvä, after verbs of seeming: näyttää hyvältä = looks good)
+kannattaa	verb	to be worth it (kannattaa lukea = it's worth reading); to support
+tarvitset	verb	you need (one person; tarvita)
+pystynyt	verb	been able to (participle of pystyä); en pystynyt = I couldn't
+odottanut	verb	waited; expected (participle of odottaa)
+haluaisitko	verb	would you like? (one person; haluta)
+kunnossa	adv	in order, OK, in good condition
+nykyään	adv	nowadays, these days
+sellaista	pron	such, that kind of (partitive of sellainen)
+kilometrin	noun	kilometre, of a kilometre (genitive/object form of kilometri)
+katsoa	verb	to look at; to watch
+toimii	verb	it works, functions; he/she acts (toimia)
+toista	adj	another, the other; second (partitive of toinen)
+ohi	prep	past, by (after the noun); over, finished
+tiehen	noun	to the road, into the road (tie)
+mukana	adv	along, with (someone); included, taking part
+saapui	verb	he/she/it arrived (saapua)
+jäljellä	adv	left, remaining
+johon	pron	to which, into which, where (joka)
+tekemistä	noun	doing; something to do (partitive of tekeminen)
+alla	prep	under, below (after the noun)
+kaupungissa	noun	in the city, in town (kaupunki)
+miljoonaa	num	million (partitive of miljoona, after numbers: kaksi miljoonaa)
+niihin	pron	to them, into them, to those (ne)
+lopeta	verb	stop! (lopettaa); after a negative: en lopeta = I won't stop
+sanoin	verb	I said (sanoa); in words (sana)
+hiljaa	adv	quietly; quiet, silent
+sanonut	verb	said (participle of sanoa)

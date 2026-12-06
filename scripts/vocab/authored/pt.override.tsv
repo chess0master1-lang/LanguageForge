@@ -1,4 +1,695 @@
 # pt: very common words whose dictionary glosses lead with a rare or grammatical-description sense. Authored for
 # LanguageForge, awaiting native-speaker review. These replace the dictionary entries for the listed words only.
-para	prep	for, to; in order to
 com	prep	with
+de	prep	of; from; about
+que	conj	that; which, who; what?; than (in comparisons)
+é	verb	he/she/it is; you (você) are (ser)
+eu	pron	I
+você	pron	you (one person)
+e	conj	and
+para	prep	for; to; in order to
+em	prep	in; on; at
+uma	article	a, an (feminine); one
+se	pron	himself, herself, itself, themselves, yourself; if
+os	article	the (masculine plural); them
+está	verb	he/she/it is; you (você) are (estar: state or place)
+por	prep	by; for; through; because of
+da	prep	of the, from the (de + a)
+ele	pron	he; it (masculine)
+isso	pron	that (the thing near you or just mentioned)
+no	prep	in the, on the (em + o)
+as	article	the (feminine plural); them
+na	prep	in the, on the (em + a)
+mais	adv	more; most; plus
+me	pron	me; to me; myself
+muito	adv	very; much, a lot; (before a noun) a lot of
+foi	verb	he/she/it was (ser); he/she/it went (ir)
+ela	pron	she; it (feminine)
+como	adv	how; as, like; also: I eat (comer)
+fazer	verb	to do; to make
+são	verb	they are; you (vocês) are (ser); also: Saint (São Paulo); healthy
+tem	verb	he/she/it has; you (você) have (ter); there is/are (Brazil)
+nós	pron	we; us (after a preposition); also: knots (nó)
+estava	verb	I was; he/she/it was (estar)
+eles	pron	they (masculine or mixed group)
+sua	det	your; his, her, its, their (before a feminine noun)
+estou	verb	I am (estar: state or place)
+vocês	pron	you (more than one person)
+à	prep	to the, at the (a + a)
+pode	verb	he/she/it can; you (você) can; may (poder)
+quero	verb	I want (querer)
+minha	det	my; mine (feminine)
+ou	conj	or
+vai	verb	he/she/it goes; you (você) go; is going to, will (ir)
+francês	adj	French; French language; Frenchman
+disse	verb	I said; he/she said (dizer)
+mas	conj	but
+estão	verb	they are; you (vocês) are (estar: state or place)
+casa	noun	house; home
+aqui	adv	here
+tenho	verb	I have (ter)
+era	verb	I was; he/she/it was, used to be (ser); also: era, age
+todos	pron	everyone; all, every (masculine plural)
+há	verb	there is, there are (haver); ago (há dois anos: two years ago)
+já	adv	already; now, right away; ever (in questions)
+nos	pron	us; to us; ourselves; also: in the, on the (em + os)
+sou	verb	I am (ser: identity or lasting quality)
+bem	adv	well; fine; very, quite
+quer	verb	he/she/it wants; you (você) want (querer)
+tempo	noun	time; weather
+ainda	adv	still; yet; even (ainda mais: even more)
+vou	verb	I go; I am going to, I will (ir)
+pessoas	noun	people (plural of pessoa)
+acho	verb	I think, I believe; I find (achar)
+onde	adv	where
+sobre	prep	about (a topic); on, over, above
+nunca	adv	never
+este	det	this; this one (masculine)
+anos	noun	years (plural of ano)
+posso	verb	I can; may I? (poder)
+esta	det	this; this one (feminine)
+tão	adv	so (tão bom: so good); as (tão ... como/quanto: as ... as)
+sei	verb	I know (saber)
+queria	verb	I wanted, he/she wanted; I would like (querer)
+também	adv	also, too, as well
+tudo	pron	everything; all
+seus	det	your; his, her, its, their (before a masculine plural noun)
+nada	pron	nothing; not anything; also: he/she swims (nadar)
+sabe	verb	he/she knows; you (você) know (saber)
+dia	noun	day
+até	prep	until; up to, as far as; even
+mesmo	adj	same; -self (eu mesmo: I myself); really; even
+só	adv	only, just; alone
+tinha	verb	I had; he/she/it had (ter)
+vez	noun	time, occasion (uma vez: once); turn
+ninguém	pron	no one, nobody
+mim	pron	me (after a preposition: para mim: for me)
+sem	prep	without
+mundo	noun	world
+esse	det	that; that one (masculine); in Brazil also: this
+vida	noun	life
+carro	noun	car
+estamos	verb	we are (estar: state or place)
+favor	noun	favour (por favor: please)
+três	num	three
+essa	det	that; that one (feminine); in Brazil also: this
+elas	pron	they (feminine: a group of women, girls or feminine things)
+novo	adj	new; young
+tu	pron	you (one person, informal)
+pouco	adv	little, not much; few (poucos); um pouco: a little
+isto	pron	this (this thing here)
+têm	verb	they have; you (vocês) have (ter)
+foram	verb	they were (ser); they went (ir)
+bom	adj	good
+fez	verb	he/she/it did, made (fazer)
+gosto	verb	I like (gostar de); also: taste
+deveria	verb	should, ought to: I, he/she/it, you (dever)
+vamos	verb	let's go; we go; we are going to, let's (ir)
+lá	adv	there, over there
+dinheiro	noun	money
+parece	verb	it seems; he/she/it looks, seems (parecer)
+todo	det	all, whole; every (masculine)
+trabalho	noun	work; job; also: I work (trabalhar)
+antes	adv	before; earlier, beforehand
+pela	prep	by the, through the, for the (por + a)
+noite	noun	night; evening
+ficar	verb	to stay; to become, to get; to be located
+coisa	noun	thing
+apenas	adv	only, just
+muitas	det	many, a lot of (feminine plural)
+podem	verb	they can; you (vocês) can (poder)
+sabia	verb	I knew; he/she knew (saber)
+ano	noun	year
+ver	verb	to see; to watch
+algo	pron	something
+dois	num	two (masculine)
+suas	det	your; his, her, its, their (before a feminine plural noun)
+água	noun	water
+inglês	adj	English; English language; Englishman
+entre	prep	between; among; also: come in! (entrar)
+dizer	verb	to say; to tell
+gosta	verb	he/she likes; you (você) like (gostar de)
+precisa	verb	he/she/it needs; you (você) need (precisar)
+país	noun	country, nation
+vezes	noun	times, occasions (plural of vez); times (multiplied by)
+assim	adv	like this, like that; so, thus
+temos	verb	we have (ter)
+alguém	pron	someone, somebody; anyone (in questions)
+muitos	det	many, a lot of (masculine plural)
+preciso	verb	I need (precisar); also: necessary; precise
+livro	noun	book
+gostaria	verb	I would like; he/she would like (gostar)
+cidade	noun	city, town
+coisas	noun	things (plural of coisa)
+alguns	det	some, a few (masculine plural)
+algumas	det	some, a few (feminine plural)
+estavam	verb	they were; you (vocês) were (estar)
+depois	adv	after, afterwards; later; then
+poderia	verb	could, would be able to: I, he/she/it, you (poder)
+pai	noun	father, dad
+quase	adv	almost, nearly
+faz	verb	he/she/it does, makes (fazer); ago (faz dois anos: two years ago)
+duas	num	two (feminine)
+parte	noun	part; also: he/she/it leaves (partir)
+lugar	noun	place; seat; room, space
+verdade	noun	truth (é verdade: it's true)
+seja	verb	be! (command); that I, he/she/it be (ser)
+ajudar	verb	to help
+nome	noun	name
+aquilo	pron	that (that thing over there)
+deve	verb	he/she/it must, should; owes (dever)
+alguma	det	some; any (feminine singular)
+mãe	noun	mother, mum
+homem	noun	man
+menos	adv	less; least; except; minus
+outros	det	other; others (masculine plural)
+diz	verb	he/she/it says (dizer)
+fala	verb	he/she speaks; you (você) speak (falar); also: speech
+somos	verb	we are (ser: identity or lasting quality)
+forma	noun	way, manner; form, shape
+será	verb	he/she/it will be (ser); será que...?: I wonder if...
+porque	conj	because
+meus	det	my; mine (masculine plural)
+crianças	noun	children (plural of criança)
+durante	prep	during; for (a length of time)
+escola	noun	school
+havia	verb	there was, there were; had (haver)
+cachorro	noun	dog (Brazil); puppy (Portugal)
+ficou	verb	he/she/it stayed; became, got (ficar)
+todas	pron	all, every (feminine plural); all of them
+realmente	adv	really, truly
+nem	conj	nor; not even; nem ... nem: neither ... nor
+fora	adv	outside, out; away; except for
+certeza	noun	certainty (ter certeza: to be sure; com certeza: certainly)
+nas	prep	in the, on the (em + as)
+problema	noun	problem
+comigo	pron	with me (com + mim)
+hora	noun	hour; time (que horas são?: what time is it?)
+enquanto	conj	while; as long as
+primeira	adj	first (feminine)
+dias	noun	days (plural of dia)
+saber	verb	to know (a fact); to know how to; to find out
+qualquer	det	any; whichever (no matter which)
+amigos	noun	friends (plural of amigo)
+nova	adj	new; young (feminine)
+és	verb	you (tu) are (ser)
+tarde	noun	afternoon; late
+pessoa	noun	person
+primeiro	adj	first (masculine); first of all
+após	prep	after
+demais	adv	too much, too; very much; os demais: the others
+fazendo	verb	doing; making (fazer)
+faça	verb	do!, make! (command); that I, he/she do, make (fazer)
+outro	det	other; another (masculine)
+encontrar	verb	to find; to meet
+semana	noun	week
+comprar	verb	to buy
+sozinho	adj	alone; by oneself
+fui	verb	I went (ir); I was (ser)
+volta	noun	return; turn; also: he/she/it comes back (voltar)
+língua	noun	language; tongue
+então	adv	so; then; well then
+nossa	det	our; ours (feminine); wow! (Brazil)
+acha	verb	he/she thinks; you (você) think; finds (achar)
+manhã	noun	morning
+café	noun	coffee; café; café da manhã: breakfast (Brazil)
+podemos	verb	we can; may we? (poder)
+cada	det	each, every
+aprender	verb	to learn
+espero	verb	I hope; I wait (esperar)
+tanto	adv	so much; as much
+rápido	adj	fast, quick; quickly
+tenha	verb	have! (command); that I, he/she/it have (ter)
+horas	noun	hours; o'clock (plural of hora)
+sido	verb	been (ser)
+maioria	noun	majority, most (a maioria das pessoas: most people)
+mulher	noun	woman; wife
+música	noun	music; song
+fácil	adj	easy
+dar	verb	to give
+eram	verb	they were, used to be; you (vocês) were (ser)
+tipo	noun	type, kind; guy (informal); like (informal filler)
+professor	noun	teacher; professor (man)
+vão	verb	they go; you (vocês) go; are going to, will (ir)
+boa	adj	good (feminine)
+ideia	noun	idea
+querem	verb	they want; you (vocês) want (querer)
+nenhum	det	no, not any, none (masculine)
+sair	verb	to leave, to go out; to come out
+outras	det	other; others (feminine plural)
+aconteceu	verb	it happened (acontecer)
+passado	noun	past; last (ano passado: last year); passed (passar)
+teve	verb	he/she/it had (ter)
+bastante	adv	quite, a lot; enough
+porta	noun	door
+aquele	det	that (over there); that one (masculine)
+dentro	adv	inside (dentro de: inside, within)
+outra	det	other; another (feminine)
+vi	verb	I saw (ver)
+chegar	verb	to arrive; to reach
+num	prep	in a, on a (em + um)
+difícil	adj	difficult, hard
+contra	prep	against
+estudar	verb	to study
+deu	verb	he/she/it gave (dar)
+maneira	noun	way, manner
+algum	det	some; any (masculine singular)
+começou	verb	he/she/it began, started (começar)
+animais	noun	animals (plural of animal)
+feito	verb	done, made (fazer); also: deed, feat
+usar	verb	to use; to wear
+desde	prep	since; from
+precisamos	verb	we need (precisar)
+perto	adv	near, close (perto de: near)
+consigo	verb	I can, I manage to (conseguir); also: with himself, herself, themselves
+lado	noun	side (ao lado de: next to)
+viu	verb	he/she saw; you (você) saw (ver)
+essas	det	those; in Brazil also: these (feminine plural)
+história	noun	story; history
+ajuda	noun	help; also: he/she helps (ajudar)
+toda	det	all, whole; every (feminine)
+cinco	num	five
+fica	verb	he/she/it stays; becomes, gets; is located (ficar)
+vem	verb	he/she/it comes; you (você) come (vir)
+cedo	adv	early; soon
+problemas	noun	problems (plural of problema)
+países	noun	countries (plural of país)
+importante	adj	important
+sendo	verb	being (ser)
+diferentes	adj	different (plural)
+conta	noun	bill; account; sum; also: he/she tells, counts (contar)
+livros	noun	books (plural of livro)
+comida	noun	food; meal
+cerca	adv	cerca de: about, around; also: fence
+tentar	verb	to try; to tempt
+deixar	verb	to leave (something); to let, to allow; deixar de: to stop
+guerra	noun	war
+possível	adj	possible
+filho	noun	son; child
+família	noun	family
+deles	pron	their, theirs; of them (de + eles)
+meio	noun	middle; half; means, way; rather, a bit
+vir	verb	to come
+quarto	noun	bedroom, room; fourth; quarter
+muita	det	much, a lot of (feminine)
+comprou	verb	he/she bought (comprar)
+pais	noun	parents; fathers (plural of pai)
+homens	noun	men (plural of homem)
+mesma	adj	same (feminine); -self (ela mesma: she herself)
+olhos	noun	eyes (plural of olho)
+sul	noun	south
+irmão	noun	brother
+voltar	verb	to return, to come back, to go back
+juntos	adj	together (masculine plural)
+sol	noun	sun; sunshine
+segundo	adj	second (2nd); second (of time); according to
+senhora	noun	lady; Mrs, madam; a senhora: you (formal, to a woman)
+número	noun	number; size (of shoes, clothes)
+gente	noun	people; a gente: we, us (informal)
+fiz	verb	I did; I made (fazer)
+queremos	verb	we want (querer)
+mal	adv	badly; hardly, barely; ill; also: evil, harm
+carta	noun	letter (that you send); playing card
+estado	noun	state; condition; also: been (estar)
+estação	noun	station; season
+mulheres	noun	women (plural of mulher)
+além	adv	beyond; além de: besides, in addition to
+único	adj	only, sole; unique (masculine)
+errado	adj	wrong, incorrect
+provavelmente	adv	probably
+quatro	num	four
+norte	noun	north
+momento	noun	moment
+fosse	verb	were, was (se eu fosse: if I were) (ser); went (ir)
+novamente	adv	again
+seria	verb	would be: I, he/she/it, you (ser)
+mesa	noun	table; desk
+ocupado	adj	busy; occupied, taken
+amigo	noun	friend (male)
+morreu	verb	he/she/it died (morrer)
+teu	det	your; yours (informal, masculine)
+mês	noun	month
+geralmente	adv	usually, generally
+parecia	verb	it seemed; he/she/it looked, seemed (parecer)
+vá	verb	go! (command); that I, he/she go (ir)
+logo	adv	soon; right away; therefore
+medo	noun	fear (ter medo: to be afraid)
+jogo	noun	game, match; also: I play (jogar)
+longe	adv	far, far away
+várias	det	several, various (feminine plural)
+sala	noun	room; living room; classroom
+rio	noun	river; also: I laugh (rir)
+local	noun	place, site; local
+atrás	adv	behind; ago (dois anos atrás: two years ago)
+tomar	verb	to take; to drink; to have (tomar café: to have coffee)
+passar	verb	to pass; to spend (time); to go by; to iron
+ônibus	noun	bus (Brazil)
+amo	verb	I love (amar)
+forte	adj	strong; loud, intense; also: fort
+alto	adj	tall, high; loud
+senhor	noun	gentleman; Mr, sir; lord; o senhor: you (formal, to a man)
+fim	noun	end (fim de semana: weekend)
+tentando	verb	trying (tentar)
+pensei	verb	I thought (pensar)
+dormir	verb	to sleep
+mão	noun	hand
+festa	noun	party; festival
+tentou	verb	he/she tried (tentar)
+palavras	noun	words (plural of palavra)
+caminho	noun	way, path, road
+falando	verb	speaking, talking (falar)
+idade	noun	age (how old someone is)
+indo	verb	going (ir)
+línguas	noun	languages; tongues (plural of língua)
+criança	noun	child
+vinho	noun	wine
+estás	verb	you (tu) are (estar: state or place)
+escrever	verb	to write
+suficiente	adj	enough, sufficient
+h	noun	short for hora(s): o'clock, hours (às 15h: at 3 p.m.)
+entrar	verb	to enter, to go in, to come in
+médico	noun	doctor (man); medical
+tive	verb	I had (ter)
+filhos	noun	children; sons (plural of filho)
+quais	pron	which, which ones, what (plural of qual)
+ouvir	verb	to hear; to listen to
+filme	noun	film, movie
+grandes	adj	big, large; great (plural of grande)
+segunda	adj	second (feminine); Monday (short for segunda-feira)
+apesar	adv	apesar de: despite, in spite of
+significa	verb	it means (significar)
+contar	verb	to tell; to count
+veio	verb	he/she/it came (vir)
+verão	noun	summer
+plano	noun	plan; also: flat, level
+mora	verb	he/she lives; you (você) live (in a place) (morar)
+nadar	verb	to swim
+pergunta	noun	question; also: he/she asks (perguntar)
+acidente	noun	accident
+telefone	noun	telephone, phone
+milhões	noun	millions (plural of milhão)
+velho	adj	old; old man
+ler	verb	to read
+esses	det	those; in Brazil also: these (masculine plural)
+esperando	verb	waiting; hoping (esperar)
+única	adj	only, sole; unique (feminine)
+fique	verb	stay! (command); that I, he/she/it stay, become (ficar)
+amor	noun	love; darling
+próximo	adj	next; near, close (masculine)
+luz	noun	light; electricity
+dizem	verb	they say; you (vocês) say (dizer)
+minhas	det	my; mine (feminine plural)
+certo	adj	right, correct; certain; OK
+sabem	verb	they know; you (vocês) know (saber)
+mãos	noun	hands (plural of mão)
+cuidado	noun	care; be careful!, watch out!
+frente	noun	front (em frente de: in front of)
+gato	noun	cat
+vários	det	several, various (masculine plural)
+existem	verb	there are; they exist (existir)
+frio	adj	cold; also: the cold
+conheço	verb	I know (a person or place) (conhecer)
+diga	verb	say!, tell! (command); that I, he/she say (dizer)
+jogar	verb	to play (a game or sport); to throw
+aquela	det	that (over there); that one (feminine)
+presente	noun	present, gift; the present; present (adjective)
+atenção	noun	attention
+nenhuma	det	no, not any, none (feminine)
+sistema	noun	system
+acordo	noun	agreement (de acordo: agreed); also: I wake up (acordar)
+século	noun	century
+pediu	verb	he/she asked for, ordered (pedir)
+deixe	verb	leave!, let! (command) (deixar)
+conhece	verb	he/she knows; you (você) know (a person or place) (conhecer)
+começar	verb	to begin, to start
+quiser	verb	want, wants (se você quiser: if you want) (querer)
+causa	noun	cause, reason (por causa de: because of)
+cama	noun	bed
+jovem	adj	young; young person
+carne	noun	meat; flesh
+dor	noun	pain, ache
+viagem	noun	trip, journey
+devido	adj	due; proper; devido a: due to, because of
+mudar	verb	to change; to move (house)
+existe	verb	there is; he/she/it exists (existir)
+pensar	verb	to think
+saúde	noun	health; cheers! (toast); bless you!
+jantar	noun	dinner; to have dinner
+hospital	noun	hospital
+gostam	verb	they like; you (vocês) like (gostar de)
+poder	verb	can, may, to be able to; also: power
+próxima	adj	next; near, close (feminine)
+morte	noun	death
+esteja	verb	be! (command); that I, he/she/it be (estar)
+tua	det	your; yours (informal, feminine)
+computador	noun	computer
+esposa	noun	wife
+necessário	adj	necessary
+usando	verb	using; wearing (usar)
+minutos	noun	minutes (plural of minuto)
+grupo	noun	group
+falo	verb	I speak, I talk (falar)
+consegue	verb	he/she can, manages to; you (você) can; gets (conseguir)
+trem	noun	train (Brazil)
+resposta	noun	answer, reply
+nossos	det	our; ours (masculine plural)
+deixou	verb	he/she left (something); let, allowed (deixar)
+viver	verb	to live
+última	adj	last; latest (feminine)
+conversar	verb	to talk, to chat
+loja	noun	shop, store
+segunda-feira	noun	Monday
+irá	verb	he/she/it will go; will (ir)
+pelos	prep	by the, through the, for the (por + os); also: hairs, fur
+seis	num	six
+emprego	noun	job, employment
+sinto	verb	I feel (sentir); sinto muito: I'm sorry
+si	pron	himself, herself, itself, oneself, themselves (after a preposition)
+dólares	noun	dollars (plural of dólar)
+dê	verb	give! (command); that I, he/she/it give (dar)
+olha	verb	look!; he/she looks (olhar)
+televisão	noun	television, TV
+quente	adj	hot; warm
+avião	noun	plane, airplane
+contou	verb	he/she told; counted (contar)
+ali	adv	there, over there
+daqui	adv	from here (de + aqui); daqui a uma hora: in an hour
+razão	noun	reason (ter razão: to be right)
+quantas	det	how many (feminine)
+cabeça	noun	head
+palavra	noun	word
+frase	noun	sentence; phrase
+cabelo	noun	hair
+pare	verb	stop! (command); that I, he/she/it stop (parar)
+completamente	adv	completely, totally
+sob	prep	under
+mar	noun	sea
+ar	noun	air
+desse	prep	of that, from that (de + esse)
+chegou	verb	he/she/it arrived (chegar)
+entender	verb	to understand
+ouvi	verb	I heard; I listened to (ouvir)
+reunião	noun	meeting; reunion
+leite	noun	milk
+dez	num	ten
+possa	verb	can, may (que eu possa: that I can) (poder)
+longo	adj	long
+governo	noun	government
+frequentemente	adv	often, frequently
+estiver	verb	am, is, are (se ele estiver: if he is; quando: when) (estar)
+pois	conj	because, for; well, so; pois é: yes, indeed
+dá	verb	he/she/it gives (dar); dá para: it is possible to
+comprei	verb	I bought (comprar)
+fome	noun	hunger (estar com fome, ter fome: to be hungry)
+idiomas	noun	languages (plural of idioma)
+praia	noun	beach
+pegar	verb	to take, to get, to pick up; to catch; to grab
+fiquei	verb	I stayed; I became, I got (ficar)
+estas	det	these (feminine plural)
+pedir	verb	to ask for; to order (food, drink)
+rua	noun	street
+deste	prep	of this, from this (de + este)
+podia	verb	could, was able to: I, he/she/it, you (poder)
+olhe	verb	look! (command) (olhar)
+pronto	adj	ready; finished
+conosco	pron	with us (com + nós; Brazilian spelling)
+estávamos	verb	we were (estar)
+exemplo	noun	example (por exemplo: for example)
+teria	verb	would have: I, he/she/it, you (ter)
+área	noun	area
+jamais	adv	never, never ever
+caixa	noun	box; checkout, cash desk
+bicicleta	noun	bicycle, bike
+disseram	verb	they said; you (vocês) said (dizer)
+estudo	noun	study; also: I study (estudar)
+idioma	noun	language
+estudantes	noun	students (plural of estudante)
+região	noun	region, area
+presidente	noun	president; chairperson
+quantos	det	how many (masculine)
+flores	noun	flowers (plural of flor)
+comeu	verb	he/she/it ate (comer)
+gatos	noun	cats (plural of gato)
+escritório	noun	office
+principal	adj	main, principal
+ponto	noun	point; dot, full stop; stop (ponto de ônibus: bus stop)
+vejo	verb	I see (ver)
+faço	verb	I do; I make (fazer)
+cara	noun	face; guy (informal, Brazil); also: expensive (feminine of caro)
+coração	noun	heart
+estes	det	these (masculine plural)
+iria	verb	would go; would: I, he/she/it, you (ir)
+tocar	verb	to touch; to play (an instrument); to ring
+odeio	verb	I hate (odiar)
+livre	adj	free (not busy, not restricted)
+cima	noun	top (em cima de: on top of; para cima: up)
+simples	adj	simple
+parque	noun	park
+sete	num	seven
+novas	adj	new; young (feminine plural)
+redor	noun	ao redor de: around
+pé	noun	foot (a pé: on foot)
+visitar	verb	to visit
+parar	verb	to stop
+conseguiu	verb	he/she managed to, was able to; got (conseguir)
+direito	noun	right (a legal right); law; right (opposite of left); properly
+perdeu	verb	he/she/it lost; missed (perder)
+diferente	adj	different
+outubro	noun	October
+cerveja	noun	beer
+venha	verb	come! (command); that I, he/she/it come (vir)
+levou	verb	he/she/it took, carried (levar)
+claro	adj	clear; light, bright; of course!
+precisam	verb	they need; you (vocês) need (precisar)
+vista	noun	view; sight; also: seen (feminine, ver)
+esteve	verb	he/she/it was (estar)
+bolo	noun	cake
+neve	noun	snow
+restaurante	noun	restaurant
+equipe	noun	team (Brazil)
+espanhol	adj	Spanish; Spanish language; Spaniard
+próprio	adj	own (meu próprio carro: my own car); -self (masculine)
+humanos	adj	human (plural); humans
+chamado	adj	called, named (chamar); also: a call
+frases	noun	sentences; phrases (plural of frase)
+entanto	adv	no entanto: however
+encontrei	verb	I found; I met (encontrar)
+filha	noun	daughter
+partir	verb	to leave, to depart; to break; a partir de: from, starting from
+perder	verb	to lose; to miss (a bus, a chance)
+devo	verb	I must, I should; I owe (dever)
+passada	adj	last, past (feminine) (semana passada: last week)
+aniversário	noun	birthday; anniversary
+senhoras	noun	ladies (plural of senhora)
+dirigir	verb	to drive (Brazil); to direct, to run
+professora	noun	teacher; professor (woman)
+carros	noun	cars (plural of carro)
+pergunto	verb	I ask (perguntar); me pergunto: I wonder
+aula	noun	class, lesson
+azul	adj	blue
+sangue	noun	blood
+importa	verb	it matters (não importa: it doesn't matter); imports (importar)
+futuro	noun	future
+experiência	noun	experience; experiment
+trabalhando	verb	working (trabalhar)
+raramente	adv	rarely, seldom
+capaz	adj	capable, able
+sucesso	noun	success; hit (song, film)
+tornar	verb	to make (cause to be); tornar-se: to become
+através	adv	através de: through; by means of
+mil	num	thousand, one thousand
+áreas	noun	areas (plural of área)
+trabalha	verb	he/she works; you (você) work (trabalhar)
+vontade	noun	wish, desire; will (estar com vontade de: to feel like)
+bonita	adj	pretty, beautiful (feminine)
+perguntou	verb	he/she asked (perguntar)
+senhores	noun	gentlemen; sirs (plural of senhor)
+ligar	verb	to phone, to call; to turn on; to connect
+jeito	noun	way, manner; knack
+namorada	noun	girlfriend
+imediatamente	adv	immediately
+foto	noun	photo, picture
+falam	verb	they speak; you (vocês) speak (falar)
+for	verb	be, go (se for: if it is; quando eu for: when I go) (ser, ir)
+devemos	verb	we must, we should; we owe (dever)
+ganhar	verb	to win; to earn; to get, to receive
+paz	noun	peace
+partida	noun	match, game; departure
+capital	noun	capital city; capital (money)
+árvore	noun	tree
+visto	verb	seen (ver); also: visa
+terminou	verb	he/she/it finished, ended (terminar)
+manter	verb	to keep, to maintain
+fizeram	verb	they did, made; you (vocês) did, made (fazer)
+usa	verb	he/she uses; wears; you (você) use (usar)
+xadrez	noun	chess; checked pattern
+perguntas	noun	questions (plural of pergunta)
+devem	verb	they must, should; they owe (dever)
+consegui	verb	I managed to, I was able to; I got (conseguir)
+erros	noun	mistakes, errors (plural of erro)
+cultura	noun	culture
+erro	noun	mistake, error
+acontecer	verb	to happen
+esqueci	verb	I forgot (esquecer)
+tens	verb	you (tu) have (ter)
+energia	noun	energy; electricity
+camisa	noun	shirt
+vindo	verb	coming; come (vir)
+normalmente	adv	normally, usually
+espera	noun	wait, waiting; also: he/she waits, hopes; wait! (esperar)
+alunos	noun	pupils, students (plural of aluno)
+estudando	verb	studying (estudar)
+janela	noun	window
+animal	noun	animal
+tendo	verb	having (ter)
+sapatos	noun	shoes (plural of sapato)
+rei	noun	king
+final	noun	end; final (match); final, last
+roupas	noun	clothes (plural of roupa)
+informações	noun	information (plural of informação)
+nacional	adj	national
+procurando	verb	looking for, searching (procurar)
+pão	noun	bread
+menino	noun	boy
+beber	verb	to drink
+escreveu	verb	he/she wrote (escrever)
+falta	noun	lack; absence; foul (sport); also: is missing (faltar)
+estrada	noun	road, highway
+achou	verb	he/she thought; found (achar)
+época	noun	time, period; season
+mente	noun	mind; also: he/she lies, tells lies (mentir)
+levar	verb	to take (someone or something somewhere); to carry
+nossas	det	our; ours (feminine plural)
+câmera	noun	camera
+lua	noun	moon
+andar	verb	to walk; to ride (andar de bicicleta); also: floor, storey
+deveríamos	verb	we should, we ought to (dever)
+espaço	noun	space; room
+parou	verb	he/she/it stopped (parar)
+estrelas	noun	stars (plural of estrela)
+uso	noun	use; also: I use, I wear (usar)
+milhares	noun	thousands (plural of milhar)
+cientistas	noun	scientists (plural of cientista)
+interessante	adj	interesting
+deixa	verb	he/she leaves; lets; let!, leave! (deixar)
+sono	noun	sleep; sleepiness (estar com sono: to be sleepy)
+tente	verb	try! (command); that I, he/she try (tentar)
+faria	verb	would do, would make: I, he/she/it, you (fazer)
+seguro	adj	safe; sure; also: insurance
+objetivo	noun	goal, aim; objective
+direção	noun	direction; management; steering, driving
+simplesmente	adv	simply, just
+própria	adj	own (feminine); -self (ela própria: she herself)
+real	adj	real; royal; also: real (Brazilian money)
+time	noun	team (Brazil)
+viajar	verb	to travel
+ia	verb	I was going; he/she/it was going, used to go (ir)
+precisava	verb	I needed; he/she/it needed (precisar)
+sorte	noun	luck (boa sorte: good luck)
+alta	adj	tall, high; loud (feminine)
+favorito	adj	favourite
+conhecido	adj	known, well-known; also: acquaintance
+doença	noun	illness, disease
+maiores	adj	bigger, larger; biggest, largest (plural of maior)
+chão	noun	floor; ground
+controle	noun	control; controle remoto: remote control (Brazil)

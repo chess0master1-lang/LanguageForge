@@ -1,5 +1,8 @@
 # Continuation checkpoint
 
+Resume here (6 Dec 2026, usage limit): live is lf-v0.10.1080, compressed. Next: commit/push batch 1081 if not in git log (meanings for 22 more languages, strip_vulgar.py,
+listening packs da sv nb is uk vi lb); lb needs 6 more A1 clips; meanings for nb lb ko.
+
 Read this first in every session, after docs/MISSION.md. It says exactly where work stands and what to do next.
 Update it whenever a batch finishes or a session may end.
 

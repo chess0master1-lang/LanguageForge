@@ -1,11 +1,663 @@
 # arb: common words whose unvocalised spelling matches a rarer dictionary entry first (pronoun-suffixed forms and
 # plurals). Authored for LanguageForge, awaiting native-speaker review. These replace the dictionary entries for the listed words only.
 معي	prep	with me (مع + ـي)
-مني	prep	from me (من + ـي); also than me
 عني	prep	about me; from me (عن + ـي)
-لي	prep	to me, for me; mine (لِـ + ـي)
-عليها	prep	on her, on it (على + ـها)
-عليه	prep	on him, on it (على + ـه)
 إليه	prep	to him, to it (إلى + ـه)
 نساء	noun	women (plural of امرأة)
 باردة	adj	cold (feminine of بارد)
+في	prep	in; at; during
+على	prep	on; on top of; (with a person) must, as in "it is up to me to"
+إلى	prep	to, towards; until
+كان	verb	he/it was; to be (past tense); used to (before another verb)
+ما	pron	what; that which; not (before a past verb)
+ذلك	pron	that (masculine)
+و	conj	and
+عن	prep	about; from, away from
+أو	conj	or
+مع	prep	with, together with
+لقد	particle	has/have already, indeed (stresses that a past action is done)
+هناك	adv	there; there is, there are
+بعد	prep	after; yet, still (بعدُ); distance (بُعد)
+كل	det	every, each; all
+قد	particle	has/have already (before a past verb); may, might (before a present verb)
+هنا	adv	here
+ليس	verb	is not; he/it is not
+أي	pron	which?; any; that is (i.e.)
+أنت	pron	you (one person)
+إن	particle	indeed (opens a statement, often untranslated); if; that (after "say")
+عام	noun	year; general, public
+تلك	det	that (feminine); those (things)
+شيء	noun	thing; something
+بعض	noun	some, some of; each other (repeated: بعضهم بعضا)
+أخرى	adj	other, another (feminine of آخر)
+عند	prep	at; at the time of; with, at someone's place; to have (عندي "I have")
+لي	prep	to me, for me; mine (لـ + ـي)
+حتى	prep	until, up to; even; so that
+أحد	noun	someone, anyone; one (of); Sunday (with الـ)
+قبل	prep	before; ago; to accept (قَبِلَ)
+بين	prep	between, among
+خلال	prep	during; through
+فقط	adv	only, just
+تكون	verb	she/it is, you are (كان); to be formed, to consist of (تكوّن)
+عندما	conj	when
+تم	verb	to be completed, to be done (تم بناؤه "it was built")
+يا	particle	O, hey (used before a name or title when calling someone)
+عليك	prep	on you; you must (على + ـك)
+كما	conj	as, just as; also, as well
+كيف	adv	how
+حيث	conj	where; since, as
+مثل	prep	like, such as; to represent, to act (مثّل); proverb (مَثَل)
+آخر	adj	other, another (آخَر); last (آخِر)
+مجددا	adv	again, once more
+لك	prep	to you, for you; yours (لـ + ـك)
+يعلم	verb	he knows (علم); he teaches (علّم)
+ولكن	conj	but, however (و + لكن)
+لكن	conj	but, however
+قال	verb	to say
+شخص	noun	person
+وقت	noun	time
+منطقة	noun	area, region, zone
+شيئا	noun	something, anything; a thing (شيء, as object)
+أبدا	adv	never (with a negative); ever; always, forever
+منذ	prep	since; for (a length of time); ago
+أفضل	adj	better; best; I prefer (فضّل)
+للغاية	adv	extremely, very
+بدأ	verb	to begin, to start
+عشر	num	ten (with feminine nouns); -teen (in 11 to 19)
+يتم	verb	it is done, it is being carried out (تم)
+عليه	prep	on him, on it; he must (على + ـه)
+عبر	prep	across, through, via; to cross; to express (عبّر)
+تعلم	verb	to learn; learning; you know, she knows (علم)
+أحب	verb	to love, to like; I love, I like
+بسبب	prep	because of
+يوجد	verb	there is, there are; it is found
+كم	adv	how many?; how much?
+لدي	prep	I have (لدى + ـي)
+لدى	prep	at, with; used for "to have" (لديه "he has")
+جميع	noun	all, all of
+لها	prep	to her, for her; hers; she/it has (لـ + ـها)
+بما	conj	with what, by what; since (بما أن); including (بما في ذلك)
+حياة	noun	life
+معظم	noun	most of, the majority of
+واحدة	num	one (feminine of واحد)
+حدث	verb	to happen; event, incident
+فقد	verb	to lose; so he/it has (فـ + قد)
+حول	prep	around; about, concerning; to change, to transfer (حوّل)
+سوف	particle	will (before a present verb, for the future)
+أثناء	prep	during
+كبيرة	adj	big, large, great (feminine of كبير)
+كي	conj	in order to, so that
+حوالي	prep	about, approximately; around
+مرة	noun	a time, once (مرة أخرى "again"); bitter (feminine of مرّ)
+هم	pron	they (men or a mixed group); worry (همّ)
+عدد	noun	number, quantity
+نهاية	noun	end, ending
+له	prep	to him, for him; his; he/it has (لـ + ـه)
+فعل	verb	to do; act, action; verb (grammar)
+وهي	pron	and she, and it (و + هي)
+أعرف	verb	I know (عرف)
+الإنجليزية	noun	English (the language); English (feminine adjective)
+وقد	particle	and has/have (و + قد); and may, and might
+غادر	verb	to leave, to depart
+علي	prep	on me; I must (على + ـي); Ali (man's name)
+ذات	noun	having, with (feminine of ذو); self; same (ذات يوم "one day")
+وفي	prep	and in (و + في); loyal, faithful
+بذلك	prep	with that, by that; thereby (بـ + ذلك)
+كذلك	adv	also, likewise; like that
+أول	adj	first
+نفسه	pron	himself, itself; the same (نفس + ـه)
+تعرف	verb	you know, she knows (عرف); to get to know, to recognise (تعرّف)
+شركة	noun	company, business
+المدينة	noun	the city (مدينة); Medina
+أليس	particle	isn't it?, is he/it not? (أ + ليس)
+حين	conj	when; time, moment
+مجموعة	noun	group; collection, set
+الماضي	adj	last (الأسبوع الماضي "last week"); the past
+الخاصة	adj	the special, the private; belonging to (feminine of خاص)
+مما	conj	from what, of what; than what; which (makes) (من + ما)
+أيضا	adv	also, too, as well
+وجد	verb	to find
+بي	prep	with me, in me, by me (بـ + ـي)
+عادة	adv	usually; habit, custom
+قام	verb	to get up, to stand up; to carry out, to do (with بـ)
+بدون	prep	without
+واصل	verb	to continue, to keep on
+اتصل	verb	to call, to phone, to contact (with بـ)
+جميلة	adj	beautiful, pretty (feminine of جميل)
+نفس	noun	same; self; soul; breath (نَفَس)
+استخدام	noun	use, using
+عاد	verb	to return, to come back, to go back
+منزل	noun	house, home
+أتى	verb	to come
+ساعة	noun	hour; clock, watch; o'clock (with الـ)
+ولا	conj	and not, nor; not even
+سنوات	noun	years (plural of سنة)
+نحو	prep	towards; about, approximately; grammar
+طويلة	adj	long; tall (feminine of طويل)
+تعمل	verb	you work, she works; it works, it runs (عمل)
+عليها	prep	on her, on it; she must (على + ـها)
+خارج	prep	outside, out of
+ألا	conj	not to, that not (أن + لا); don't...? (أ + لا)
+أذهب	verb	I go (ذهب)
+جيدة	adj	good (feminine of جيد)
+حقا	adv	really, truly
+مختلفة	adj	different, various (feminine of مختلف)
+دون	prep	without; below; to write down (دوّن)
+وجود	noun	existence, presence
+البارحة	adv	yesterday; last night
+دخل	verb	to enter, to go in; income
+سمع	verb	to hear; hearing
+أجل	adv	yes, indeed; sake (من أجل "for the sake of"); to postpone (أجّل)
+لأن	conj	because
+موقع	noun	site, location; website
+أبي	noun	my father (أب + ـي)
+أراد	verb	to want
+ثم	conj	then, after that
+الشمس	noun	the sun (شمس)
+بك	prep	with you, in you, by you (بـ + ـك)
+لهذا	adv	for this; that is why, therefore (لـ + هذا)
+وصل	verb	to arrive, to reach; to connect
+رسالة	noun	letter, message; thesis
+غرفة	noun	room
+فهم	verb	to understand; understanding
+بالقرب	prep	near, close to (with من)
+شمال	noun	north; left side (شِمال)
+لما	conj	when (لمّا); for what, because of what (لِما)
+طلب	verb	to ask for, to request, to order; request, order
+النار	noun	the fire (نار); hell
+طريق	noun	road, way, path
+علم	noun	science, knowledge; flag (عَلَم); to know (علِم); to teach (علّم)
+طوال	prep	throughout, all through (طوال اليوم "all day")
+جيد	adj	good
+عدة	det	several, a number of
+صغيرة	adj	small, little; young (feminine of صغير)
+وضع	verb	to put, to place; situation, position
+نهر	noun	river
+تقول	verb	you say, she says (قال)
+عاصمة	noun	capital city
+أخبر	verb	to tell, to inform
+قتل	verb	to kill; killing
+تملك	verb	you own, she owns; you have, she has (ملك); to take possession of (تملّك)
+دقيقة	noun	minute; precise, accurate (feminine of دقيق)
+حالة	noun	condition, state; case
+سبيل	noun	way, path; means
+تفعل	verb	you do, she does (فعل)
+منك	prep	from you; than you (من + ـك)
+ذاك	pron	that (masculine)
+الليل	noun	the night, night-time (ليل)
+كلمة	noun	word; speech, address
+أعلى	adj	higher; highest; top
+لنا	prep	to us, for us; ours; we have (لـ + ـنا)
+أكل	verb	to eat; food, eating
+نظر	verb	to look (with إلى); sight, view
+انتظر	verb	to wait, to wait for
+دان	verb	to owe; to condemn
+فكرة	noun	idea, thought
+أمي	noun	my mother (أم + ـي); illiterate (أمّيّ)
+صوت	noun	sound; voice; vote; to vote (صوّت)
+مني	prep	from me; than me (من + ـي)
+أمام	prep	in front of; facing
+أماكن	noun	places (plural of مكان)
+بواسطة	prep	by, by means of
+علاقة	noun	relationship, connection
+اشترى	verb	to buy
+فتح	verb	to open; opening; conquest
+ليلة	noun	night, a night
+فريد	adj	unique; Farid (man's name)
+طريقة	noun	way, method
+داخل	prep	inside, within
+حد	noun	limit, border; extent (إلى حد ما "to some extent")
+جزيرة	noun	island
+يقول	verb	he says (قال)
+طويل	adj	long; tall
+جيدا	adv	well
+رمضان	noun	Ramadan (the Muslim month of fasting)
+عندي	prep	I have; at my place (عند + ـي)
+العربية	noun	Arabic (the language); Arab, Arabic (feminine adjective)
+مصر	name	Egypt
+فتاة	noun	girl, young woman
+أطلق	verb	to release, to launch; to fire (a shot)
+أيام	noun	days (plural of يوم)
+أني	conj	that I (أن + ـي)
+جزء	noun	part, piece
+تصبح	verb	you become, she/it becomes (أصبح)
+تقديم	noun	presenting, offering; presentation
+ميل	noun	mile; tendency, inclination
+شبه	noun	semi-, almost (شبه جزيرة "peninsula"); similarity; to compare (شبّه)
+عملية	noun	process, operation; practical (feminine of عملي)
+عدم	noun	lack of, not (doing) (عدم الفهم "not understanding")
+مات	verb	to die
+كثيرا	adv	a lot, much; often
+توقف	verb	to stop
+تأكل	verb	you eat, she eats (أكل)
+لكل	prep	for each, for every; per (لـ + كل)
+عيد	noun	holiday, festival; Eid
+أسرع	adj	faster; fastest; to hurry
+مشاهدة	noun	watching, viewing
+شاهد	verb	to watch, to see; witness
+نقل	verb	to move, to transport; transport
+نصف	noun	half
+بالفعل	adv	already; indeed, actually
+طرق	noun	roads, ways (plural of طريق); to knock (طَرَقَ)
+أنحاء	noun	parts, all over (في جميع أنحاء العالم "all over the world")
+درجة	noun	degree; grade, class; step
+جزر	noun	islands (plural of جزيرة); carrots
+باسم	prep	in the name of, on behalf of (بـ + اسم); smiling
+شرب	verb	to drink; drinking
+خرج	verb	to go out, to leave
+بقي	verb	to stay, to remain; to be left
+أخي	noun	my brother (أخ + ـي)
+صحيح	adj	correct, right, true
+كلب	noun	dog
+سبق	verb	to precede, to come before; to have done before (سبق له أن)
+أحضر	verb	to bring
+كانا	verb	the two of them were (كان)
+ظهر	verb	to appear; back (of the body); noon (ظُهر)
+مساعدة	noun	help, assistance; female assistant
+مختلف	adj	different
+رحلة	noun	trip, journey; flight
+سكان	noun	inhabitants, population
+مشاكل	noun	problems (plural of مشكلة)
+زيارة	noun	visit
+رقم	noun	number, figure
+لكي	conj	in order to, so that
+هؤلاء	det	these, these people
+أدى	verb	to lead to, to cause (with إلى); to perform, to carry out
+حصل	verb	to get, to obtain (with على); to happen
+أود	verb	I would like (ودّ)
+السلام	noun	peace; the greeting "peace" (السلام عليكم "peace be upon you", hello)
+رائحة	noun	smell, scent
+يعني	verb	it means; I mean, that is
+فجأة	adv	suddenly
+بجانب	prep	beside, next to
+تذكر	verb	to remember; you mention, she mentions (ذكر)
+فصل	noun	season; class, classroom; chapter; to separate
+رائعة	adj	wonderful, great (feminine of رائع); masterpiece
+أية	pron	any; which? (feminine of أي)
+عرض	noun	offer; show, display; width; to show, to offer (عَرَضَ)
+إليها	prep	to her, to it (إلى + ـها)
+جهاز	noun	device, machine; system
+شراء	noun	buying, purchase
+بل	conj	but rather; in fact
+السيد	noun	Mr.; the gentleman, the master (سيد)
+شبكة	noun	network; net
+نطاق	noun	range, scope (على نطاق واسع "widely")
+خاصة	adv	especially; special, private (feminine of خاص)
+أرى	verb	I see (رأى); to show
+تناول	verb	to eat, to have (a meal), to take (medicine); to deal with (a topic)
+أعمل	verb	I work (عمل)
+تعال	verb	come!, come here!
+أصدقاء	noun	friends (plural of صديق)
+خطأ	noun	mistake, error; wrong
+هكذا	adv	like this, this way; so, thus
+نفسك	pron	yourself; your self (نفس + ـك)
+جاء	verb	to come
+آسف	adj	sorry
+موجودة	adj	present, found, existing (feminine of موجود)
+أرسل	verb	to send; I send
+جلس	verb	to sit, to sit down
+أشهر	noun	months (plural of شهر); more famous, most famous
+ثلاث	num	three (with feminine nouns)
+هيا	interj	come on!, let's go!
+صعبة	adj	difficult, hard (feminine of صعب)
+نوع	noun	kind, type, sort
+أطفال	noun	children (plural of طفل)
+وقع	verb	to fall; to happen; to be located; to sign (وقّع)
+صورة	noun	picture, photo, image
+عالم	noun	world (عالَم); scientist, scholar (عالِم)
+توجد	verb	there is, there are (feminine); it is found (وجد)
+مركز	noun	centre; position, rank
+سبب	noun	reason, cause; to cause (سبّب)
+إعادة	noun	returning, giving back; doing again, re- (إعادة البناء "rebuilding")
+الجزيرة	noun	the island (جزيرة); Al Jazeera (TV channel)
+محطة	noun	station; stop
+تحديد	noun	determining, specifying, setting (a limit or date)
+ولاية	noun	state (of a country), province
+لذا	conj	so, therefore
+وسيلة	noun	means, way (وسيلة نقل "means of transport")
+قريبا	adv	soon; near
+تحدث	verb	to speak, to talk (تحدّث); it happens (feminine, from حدث)
+حياتي	noun	my life (حياة + ـي)
+قيادة	noun	driving; leadership, command
+أفعل	verb	I do (فعل)
+حال	noun	condition, state, situation (كيف الحال "how are you?")
+تصل	verb	you arrive, she/it arrives, reaches (وصل)
+دفع	verb	to pay; to push; payment
+البداية	noun	the beginning, the start (بداية)
+ضرب	verb	to hit, to strike; hitting; multiplication
+مستشفى	noun	hospital
+أجرة	noun	fare, fee (سيارة أجرة "taxi"); rent
+ألف	num	thousand; first letter of the alphabet (ألِف); to write, to compose (ألّف)
+هلا	particle	would you...?, won't you...? (polite request); hi (informal)
+مباشرة	adv	directly, immediately; live (broadcast)
+فيما	conj	while; in what, as for what (في + ما)
+انا	pron	I (common spelling of أنا)
+تغيير	noun	change, changing
+إحدى	noun	one of (feminine)
+تقدم	noun	progress; to advance, to move forward; you offer, she offers (قدّم)
+نظرة	noun	look, glance; view
+برنامج	noun	programme, show; computer program
+أعضاء	noun	members; organs (plural of عضو)
+آلاف	noun	thousands (plural of ألف)
+حسب	prep	according to, depending on; to calculate (حَسَبَ); to think, to suppose (حَسِبَ)
+سطح	noun	surface; roof
+فريق	noun	team
+كيلومتر	noun	kilometre
+ترك	verb	to leave, to let, to give up
+ولد	noun	boy, child; to be born (وُلِدَ)
+بلد	noun	country
+كن	verb	be! (command, from كان)
+أمر	noun	matter, thing; order, command; to order (أَمَرَ)
+كثير	adj	many, much, a lot
+أراك	verb	I see you; see you (رأى + ـك)
+أغلق	verb	to close, to shut
+أعطني	verb	give me (أعطى + ـني)
+سرق	verb	to steal, to rob
+شديد	adj	intense, strong, severe
+غريب	adj	strange; stranger
+أكره	verb	I hate (كره); to force
+مدير	noun	manager, director, boss
+اعتنق	verb	to convert to, to adopt (a religion or belief)
+لوحة	noun	painting; board, sign, plate
+ساعدني	verb	help me (ساعد + ـني)
+سأل	verb	to ask
+انتقل	verb	to move, to move house
+رؤية	noun	seeing, sight; vision
+مشكلة	noun	problem
+عليهم	prep	on them; they must (على + ـهم)
+قناة	noun	channel (TV); canal
+وجه	noun	face; to direct (وجّه)
+حيوانات	noun	animals (plural of حيوان)
+حدود	noun	borders; limits (plural of حد)
+أشعر	verb	I feel (شعر)
+بلا	prep	without (بـ + لا)
+دقائق	noun	minutes (plural of دقيقة)
+عربة	noun	cart, carriage, wagon
+حرب	noun	war
+بناء	noun	building, construction; based on (بناءً على)
+لأي	prep	for any; for which? (لـ + أي)
+جمهورية	noun	republic
+ذو	noun	having, with, possessing (masculine; before a noun)
+مشروع	noun	project, plan; legitimate, lawful
+مواقع	noun	sites, locations; websites (plural of موقع)
+فترة	noun	period, period of time
+رغم	prep	despite, in spite of
+شكل	noun	shape, form; to form (شكّل)
+شديدة	adj	intense, strong, severe (feminine of شديد)
+سباق	noun	race, competition
+مناطق	noun	areas, regions (plural of منطقة)
+شرق	noun	east
+مجلس	noun	council, board
+درجات	noun	degrees; grades, marks; steps (plural of درجة)
+الدولية	adj	international (feminine of دولي, with الـ)
+ها	particle	here!, look!; her, it (attached ending ـها)
+والدي	noun	my father (والد + ـي); my parents (والديّ)
+شخصا	noun	a person, someone (شخص, as object or after a number)
+معا	adv	together
+دراسة	noun	study, studying
+رائع	adj	wonderful, great
+خطر	noun	danger, risk; dangerous
+صادق	adj	honest, truthful, sincere
+يبكي	verb	he cries, he is crying (بكى)
+تكلم	verb	to speak, to talk
+بالأمس	adv	yesterday
+شجرة	noun	tree
+منزلي	noun	my house, my home (منزل + ـي); household, homemade
+خطير	adj	dangerous; serious
+لحظة	noun	moment
+متن	noun	on board (على متن "aboard"); main text
+تشرب	verb	you drink, she drinks (شرب); to absorb (تشرّب)
+قصيرة	adj	short (feminine of قصير)
+ترى	verb	you see, she sees (رأى); I wonder (يا تُرى)
+تبقى	verb	you stay, she/it stays (بقي); to be left over (تبقّى)
+بول	noun	urine; Paul (man's name)
+ساعد	verb	to help
+عما	conj	about what, from what (عن + ما)
+رفع	verb	to raise, to lift; raising
+لعب	verb	to play; playing
+بسهولة	adv	easily
+كيفية	noun	how to, the way of (doing something)
+إيجاد	noun	finding; creating
+قدم	noun	foot (كرة القدم "football"); to present, to offer (قدّم)
+أربع	num	four (with feminine nouns)
+تأثير	noun	effect, influence, impact
+جعل	verb	to make, to cause (someone to do or be something)
+هيئة	noun	organisation, authority, commission; form, appearance
+قائمة	noun	list; menu
+نقطة	noun	point; dot, full stop; drop
+استخدم	verb	to use
+طائرة	noun	aeroplane
+نقاط	noun	points; dots (plural of نقطة)
+بـ	prep	with, by; in, at (attached to the next word)
+منظمة	noun	organisation
+عناصر	noun	elements (plural of عنصر)
+عبارة	noun	phrase, expression; ferry (عبّارة)
+محددة	adj	specific, definite, fixed (feminine of محدد)
+قط	noun	cat; never, ever (with a past negative)
+سعيدة	adj	happy (feminine of سعيد)
+أكون	verb	I am, I be (كان)
+الموت	noun	death (موت)
+غدا	adv	tomorrow
+تماما	adv	completely, exactly
+أخيرا	adv	finally, at last
+مال	noun	money, wealth; to lean
+طفل	noun	child
+قضاء	noun	spending (time); judiciary; district
+خطيرة	adj	dangerous; serious (feminine of خطير)
+ركض	verb	to run; running
+أقرأ	verb	I read (قرأ)
+مهم	adj	important
+موعد	noun	appointment, date, set time
+رفض	verb	to refuse, to reject; refusal
+رجال	noun	men (plural of رجل)
+كوكب	noun	planet
+بدا	verb	to seem, to appear
+آكل	verb	I eat (أكل)
+بحث	verb	to search, to look for (with عن); search, research
+سقط	verb	to fall
+أفهم	verb	I understand (فهم)
+يسير	verb	he walks, it goes, it moves (سار); easy, slight
+الحال	noun	the condition, the situation (كيف الحال "how are you?"); the present
+بكثير	adv	much, by far (أفضل بكثير "much better")
+مشغول	adj	busy
+مهمة	noun	task, mission; important (feminine of مهم)
+رسائل	noun	letters, messages (plural of رسالة)
+يد	noun	hand
+بالتأكيد	adv	certainly, of course
+لهم	prep	to them, for them; theirs; they have (لـ + ـهم)
+إطلاق	noun	launching, releasing; firing (إطلاق النار "shooting")
+عاش	verb	to live
+مطعم	noun	restaurant
+أكتب	verb	I write (كتب)
+صعد	verb	to go up, to climb; to get on
+قطع	verb	to cut; to cut off; pieces (plural of قطعة)
+صور	noun	pictures, photos (plural of صورة); to photograph, to film (صوّر)
+بقية	noun	the rest, the remainder
+وسط	noun	middle, centre; in the middle of
+أغلب	noun	most of, the majority of
+ملايين	noun	millions (plural of مليون)
+مشهورة	adj	famous (feminine of مشهور)
+واسع	adj	wide, spacious, extensive
+مساحة	noun	area, space
+مجرد	adj	mere, just, only (before a noun); abstract
+أمريكي	adj	American
+فلا	particle	so not, then not (فـ + لا)
+تسبب	verb	to cause (with في); you cause, she/it causes (سبّب)
+بداية	noun	beginning, start
+مقابل	prep	in return for, in exchange for; opposite
+يقرب	verb	it comes near; about, nearly (ما يقرب من "approximately")
+موسم	noun	season
+خدمة	noun	service; favour
+سابق	adj	previous, former
+إما	conj	either (إما ... أو "either ... or")
+مربع	noun	square (كيلومتر مربع "square kilometre")
+توفر	verb	to be available; it provides, you provide (وفّر)
+درس	noun	lesson; to study; to teach (درّس)
+حل	noun	solution; to solve
+عشرين	num	twenty (عشرون, after a preposition or as object)
+الأحد	noun	Sunday
+لحم	noun	meat
+جريدة	noun	newspaper
+صاحب	noun	owner; friend, companion; to accompany (صاحَبَ)
+متأكد	adj	sure, certain
+حافلة	noun	bus
+نام	verb	to sleep, to go to sleep
+تفاحة	noun	apple
+وراء	prep	behind; beyond
+غريبة	adj	strange (feminine of غريب)
+زال	verb	to go away, to disappear; still (with a negative: ما زال "he/it still is")
+قل	verb	say! (command, from قال); to decrease, to be few (قلّ)
+اقترب	verb	to approach, to come near (with من)
+حديقة	noun	garden; park
+إليك	prep	to you (إلى + ـك); here is, here you are
+معنى	noun	meaning
+أختي	noun	my sister (أخت + ـي)
+عائلة	noun	family
+نفسها	pron	herself, itself; the same (نفس + ـها)
+قليل	adj	few, little; a little (of)
+رد	noun	reply, answer; to reply (with على)
+وظيفة	noun	job; function
+أقرب	adj	nearer, closer; nearest, closest
+كهذا	adv	like this, such as this (كـ + هذا)
+انها	conj	that she, that it; indeed she/it is (common spelling of أنها, إنها)
+أغنية	noun	song
+بلغ	verb	to reach, to amount to; to inform (بلّغ)
+مغادرة	noun	departure, leaving
+قلم	noun	pen, pencil
+حجز	verb	to book, to reserve; booking, reservation
+نسخة	noun	copy; version
+بالضبط	adv	exactly
+سفينة	noun	ship
+صندوق	noun	box, chest; fund
+واثق	adj	confident, sure
+كعكة	noun	cake
+إسعاف	noun	first aid; ambulance (سيارة إسعاف)
+أمس	adv	yesterday
+لنذهب	verb	let's go (ذهب)
+بضعة	noun	a few, several (with masculine nouns)
+بالكامل	adv	completely, entirely
+ظل	noun	shadow, shade; to remain, to keep on (ظلّ)
+سرعان	particle	soon, quickly (سرعان ما "before long")
+تحقق	verb	to come true; to check, to verify (with من)
+قدر	noun	amount, extent; fate; to be able to; to appreciate, to estimate (قدّر)
+العامة	adj	the public, the general (feminine of عام); the general public
+جمع	verb	to collect, to gather; plural; addition
+علامة	noun	sign, mark; grade; great scholar (علّامة)
+نتائج	noun	results (plural of نتيجة)
+رياضة	noun	sport, exercise
+تمثل	verb	she/it represents, you represent (مثّل); to consist in (تمثّل في)
+تأكد	verb	to make sure (with من); to be confirmed
+حدوث	noun	occurrence, happening
+خاص	adj	special; private; particular (to)
+إنشاء	noun	establishing, creating; construction
+مباراة	noun	match, game (sports)
+قاعدة	noun	rule; base; basis
+حرارة	noun	heat (درجة الحرارة "temperature")
+إدارة	noun	management, administration
+أفاد	verb	to report, to state; to be useful to, to benefit
+إعصار	noun	hurricane, cyclone, tornado
+ضمن	prep	within, among, included in; to guarantee (ضَمِنَ)
+تسمى	verb	she/it is called, is named (سمّى)
+أسهل	adj	easier; easiest
+مرحلة	noun	stage, phase
+مم	particle	from what?, of what? (من + ما)
+حب	noun	love; seeds, grains (حَبّ)
+مبكرا	adv	early
+تفكر	verb	you think, she thinks (فكّر); to reflect (تفكّر)
+زار	verb	to visit
+نسي	verb	to forget
+مسلم	noun	Muslim
+كلبي	noun	my dog (كلب + ـي)
+قديمة	adj	old, ancient (feminine of قديم; of things)
+مسلمة	noun	Muslim woman; Muslim (feminine of مسلم)
+تفقد	verb	you lose, she loses (فقد); to check, to inspect (تفقّد)
+مرات	noun	times (plural of مرة: ثلاث مرات "three times")
+بعيدا	adv	far away, away
+بد	noun	way out, only in لا بد "must, it is certain"
+فورا	adv	immediately, at once
+كسر	verb	to break; a break, a fracture; fraction
+ذاهب	adj	going (أنا ذاهب "I am going"; from ذهب)
+أجد	verb	I find (وجد)
+غسل	verb	to wash; washing
+ركوب	noun	riding, getting on (a bus, horse, bicycle)
+اختفى	verb	to disappear, to vanish
+تحمل	verb	you carry, she/it carries (حمل); to bear, to put up with (تحمّل)
+فهمت	verb	I understood, you understood, she understood; got it (فهم)
+سيئة	adj	bad (feminine of سيئ); bad deed
+هما	pron	they (two people or things); them, their (two)
+هاتفي	noun	my phone (هاتف + ـي); by phone, telephone (adjective)
+خمس	num	five (with feminine nouns); a fifth (خُمس)
+ذكر	verb	to mention; male (ذَكَر); remembrance (of God)
+قرر	verb	to decide
+أعد	verb	to prepare (أعدّ); return!, give back!, do again! (أعاد); I promise (وعد)
+مفاتيح	noun	keys (plural of مفتاح)
+بنى	verb	to build
+معروف	adj	known, well known; favour, kindness
+جبل	noun	mountain
+بعيدة	adj	far, distant (feminine of بعيد)
+زوجي	noun	my husband (زوج + ـي); marital; even (number)
+خلق	verb	to create; creation; character, morals (خُلُق)
+مرور	noun	traffic; passing, passage
+أجنبية	adj	foreign (feminine of أجنبي); foreign woman
+تقتل	verb	you kill, she/it kills (قتل)
+حقيقية	adj	real, true (feminine of حقيقي)
+قواعد	noun	rules; grammar; bases (plural of قاعدة)
+طبيعي	adj	natural; normal
+تخييم	noun	camping
+تدور	verb	she/it turns, goes round, revolves (دار)
+فحص	noun	examination, test, check; to examine
+باستمرار	adv	constantly, continuously
+ثقيلة	adj	heavy (feminine of ثقيل)
+كلا	pron	both (كلا الرجلين "both men"); no!, not at all! (كلّا)
+سريعة	adj	fast, quick (feminine of سريع)
+آثار	noun	ruins, antiquities; traces, effects (plural of أثر)
+أقوى	adj	stronger; strongest
+كثيرة	adj	many, numerous (feminine of كثير)
+سياحي	adj	tourist, touristic (for tourism)
+ألعاب	noun	games; toys (plural of لعبة)
+إرسال	noun	sending; transmission, broadcast
+غرب	noun	west
+محل	noun	shop; place
+تسجيل	noun	registration; recording
+ناحية	noun	side, direction; aspect (من ناحية "on the one hand")
+إلكتروني	adj	electronic (بريد إلكتروني "email")
+مدى	noun	extent, range (مدى الحياة "for life")
+اتصال	noun	call, phone call; contact, connection
+م	noun	short for metre (متر); AD (after a year); p.m. (after a time)
+منع	verb	to prevent, to forbid; prevention, ban
+أشخاص	noun	people, persons (plural of شخص)
+النهاية	noun	the end (نهاية)
+حجم	noun	size, volume
+دول	noun	countries, states (plural of دولة)
+أعلن	verb	to announce, to declare
+بطولة	noun	championship, tournament; heroism; starring role
+وقوع	noun	happening, occurrence; falling
+تقارير	noun	reports (plural of تقرير)
+إذ	conj	since, as, because; when
+حالات	noun	cases; conditions, states (plural of حالة)
+طيران	noun	flying, aviation; airline (شركة طيران)
+شائعة	noun	rumour; common, widespread (feminine of شائع)
+الـ	article	the (attached to the next word)
+ثاني	num	second (2nd)
+بحر	noun	sea
+عامة	adj	general, public (feminine of عام); in general
+أسفل	prep	below, under; bottom; lower, lowest
+جبال	noun	mountains (plural of جبل)
+آمنة	adj	safe (feminine of آمن); Amina (woman's name)
+عندك	prep	you have; at your place (عند + ـك)
+المرأة	noun	the woman; women in general (امرأة)
+أنس	verb	I forget (after لم, from نسي: لم أنس "I did not forget"); Anas (man's name)
+جملة	noun	sentence; total, whole; wholesale (بالجملة)
+مسجد	noun	mosque
+لطيف	adj	nice, kind, pleasant
+تخرج	verb	to graduate (تخرّج); you go out, she goes out (خرج)
+خيار	noun	choice, option; cucumber
+رن	verb	to ring
+شاحنة	noun	truck, lorry
+حقيبة	noun	bag, suitcase
+شك	noun	doubt; to doubt
+كلاب	noun	dogs (plural of كلب)
+نافذة	noun	window
+يبقى	verb	he/it stays, remains (بقي)
+ربح	verb	to win, to earn; profit
+انتهى	verb	to end, to finish, to be over

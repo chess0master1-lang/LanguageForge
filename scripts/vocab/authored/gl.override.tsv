@@ -1,0 +1,590 @@
+# gl: frequent words whose dictionary glosses lead with a rare, wrong or grammatical-description sense. Model-assisted for
+# LanguageForge, awaiting native-speaker review. These replace the dictionary entries for the listed words only.
+de	prep	of; from; about
+a	article	the (feminine singular); to, at (preposition); her, it (object)
+o	article	the (masculine singular); him, it (object)
+e	conj	and
+os	article	the (masculine plural); them (object)
+en	prep	in; on; at
+do	prep	of the, from the (de + o)
+é	verb	he/she/it is; you are (formal) (ser)
+un	article	a, an (masculine); one
+da	prep	of the, from the (de + a)
+para	prep	for; to, in order to; he/she/it stops (parar)
+as	article	the (feminine plural); them (object)
+unha	article	a, an (feminine); one
+máis	adv	more; most; plus
+no	prep	in the, on the (en + o)
+na	prep	in the, on the (en + a)
+por	prep	by; for; through; because of
+dos	prep	of the, from the (de + os)
+con	prep	with
+como	adv	how; like, as; I eat (comer)
+ou	conj	or
+das	prep	of the, from the (de + as)
+son	verb	I am; they are (ser); sound (noun)
+súa	det	his, her, its, their; your (formal) (with a feminine noun)
+seu	det	his, her, its, their; your (formal) (with a masculine noun)
+á	prep	to the, at the (a + a)
+aos	prep	to the, at the (a + os)
+está	verb	he/she/it is (estar: state or place); you are (formal)
+foi	verb	he/she/it was (ser); he/she/it went (ir)
+polo	prep	by the, through the, for the (por + o); chicken (noun)
+pero	conj	but
+ten	verb	he/she/it has (ter); ten que = has to, must
+tamén	adv	also, too, as well
+ser	verb	to be (what someone or something is)
+moi	adv	very
+nos	prep	in the, on the (en + os); us, to us (pronoun)
+cando	adv	when
+pode	verb	he/she/it can, may (poder)
+entre	prep	between, among
+persoas	noun	people, persons (persoa)
+sobre	prep	on, over; about; envelope (noun)
+todo	pron	everything; all, whole, every
+despois	adv	afterwards, later, then; despois de = after
+hai	verb	there is, there are (haber); ago (hai dous anos = two years ago)
+anos	noun	years (ano)
+meu	det	my, mine (with a masculine noun)
+este	det	this (masculine)
+poden	verb	they can, may (poder)
+pola	prep	by the, through the, for the (por + a)
+co	prep	with the (con + o)
+ata	prep	until, up to, as far as; even
+só	adv	only, just; alone (adjective)
+tempo	noun	time; weather
+están	verb	they are (estar: state or place)
+seus	det	his, her, its, their; your (formal) (with a masculine plural noun)
+parte	noun	part, share
+onde	adv	where
+lugar	noun	place; small village
+era	verb	I was; he/she/it was (ser); era, age (noun)
+nas	prep	in the, on the (en + as)
+desde	prep	since; from
+mundo	noun	world
+todos	pron	everyone, all; every (todos os días = every day)
+moitos	det	many, a lot of (masculine plural)
+auga	noun	water
+el	pron	he; him (after a preposition)
+esta	det	this (feminine)
+antes	adv	before, earlier; antes de = before
+sen	prep	without
+nunha	prep	in a, on a (en + unha)
+cidade	noun	city, town
+nun	prep	in a, on a (en + un)
+ela	pron	she; her (after a preposition)
+coa	prep	with the (con + a)
+gran	adj	great, big (short form of grande before a noun); grain (noun)
+primeira	adj	first (feminine)
+xeito	noun	way, manner
+día	noun	day
+teñen	verb	they have (ter); teñen que = they have to
+diferentes	adj	different; various (plural)
+contra	prep	against
+mellor	adj	better; best
+teño	verb	I have (ter); teño que = I have to
+dous	num	two (masculine)
+preto	adv	near, close
+países	noun	countries (país)
+moitas	det	many, a lot of (feminine plural)
+así	adv	like this, like that; so
+cada	det	each, every
+dúas	num	two (feminine)
+estaba	verb	I was; he/she/it was (estar: state or place)
+outros	det	other; others (masculine plural)
+moito	adv	much, a lot; a lot of
+nova	adj	new; young (feminine); piece of news (noun)
+afirmou	verb	he/she stated, claimed (afirmar)
+me	pron	me, to me; myself
+miña	det	my, mine (with a feminine noun)
+ben	adv	well; right, properly; good (noun)
+vida	noun	life
+cara	prep	towards (cara a); face (noun); expensive (feminine of caro)
+foron	verb	they were (ser); they went (ir)
+súas	det	his, her, its, their; your (formal) (with a feminine plural noun)
+menos	adv	less; least; except
+nin	conj	nor, neither (nin ... nin); not even
+norte	noun	north
+estou	verb	I am (estar: state or place)
+casa	noun	house, home; he/she marries (casar)
+maior	adj	bigger, greater; biggest; older, elderly
+tan	adv	so; as (tan ... coma = as ... as)
+calquera	det	any; anyone, anybody
+ese	det	that (masculine)
+coma	conj	like, as; comma (noun)
+lle	pron	to him, to her, to it; to you (formal)
+vez	noun	time, occasion (unha vez = once); turn
+mentres	conj	while; meanwhile
+inglés	adj	English; Englishman; English language
+primeiro	adj	first; firstly (adverb)
+cunha	prep	with a (con + unha)
+agora	adv	now
+algúns	det	some, a few (masculine plural)
+todas	det	all, every (feminine plural)
+tipo	noun	type, kind; guy
+novo	adj	new; young
+nada	pron	nothing, not anything; he/she swims (nadar)
+guerra	noun	war
+noite	noun	night; evening
+cun	prep	with a (con + un)
+momento	noun	moment
+outras	det	other; others (feminine plural)
+coche	noun	car
+porque	conj	because
+debería	verb	I should; he/she/it should (deber)
+animais	noun	animals (animal)
+algo	pron	something, anything; somewhat
+ano	noun	year
+iso	pron	that (thing, idea)
+túa	det	your, yours (one person, informal; with a feminine noun)
+traballo	noun	work, job; I work (traballar)
+debe	verb	he/she/it must, should; owes (deber)
+cos	prep	with the (con + os)
+veces	noun	times (vez); ás veces = sometimes
+estado	noun	state, condition; been (estar)
+ademais	adv	besides, also, moreover
+historia	noun	history; story
+segundo	adj	second; second (of time); according to
+millóns	noun	millions (millón)
+sur	noun	south
+cousas	noun	things (cousa)
+ningún	det	no, not any; none (masculine)
+tanto	adv	so much, as much
+número	noun	number
+bo	adj	good (masculine)
+dicir	verb	to say, to tell
+pouco	adv	little, not much; un pouco = a little
+lugares	noun	places (lugar)
+vai	verb	he/she/it goes, is going (ir); go!
+estes	det	these (masculine)
+grande	adj	big, large; great
+outro	det	other, another (masculine)
+algunhas	det	some, a few (feminine plural)
+hora	noun	hour; time (of day)
+quen	pron	who, whom
+significa	verb	it means (significar)
+chegar	verb	to arrive; to reach; to be enough
+particular	adj	particular, special; private
+estás	verb	you are (one person, informal) (estar: state or place)
+case	adv	almost, nearly
+río	noun	river; I laugh (rir)
+pasado	adj	past, last (o ano pasado = last year); the past (noun)
+equipo	noun	team; equipment
+miúdo	adj	small; a miúdo = often
+podo	verb	I can, may (poder)
+podes	verb	you can, may (one person, informal) (poder)
+viaxe	noun	trip, journey
+xente	noun	people
+sexa	verb	be (subjunctive: que sexa = that he/she/it be) (ser)
+nome	noun	name; noun
+existen	verb	they exist; there are (existir)
+arredor	adv	around; arredor de = around, about
+idade	noun	age
+maneira	noun	way, manner
+debido	adj	due; debido a = because of, due to
+home	noun	man; husband
+ti	pron	you (one person, informal)
+tiña	verb	I had; he/she/it had (ter)
+estar	verb	to be (state or place)
+posto	noun	job, position; stall; put, placed (poñer)
+estudantes	noun	students (estudante)
+científicos	noun	scientists; scientific (adjective) (científico)
+illas	noun	islands (illa)
+polos	prep	by the, through the, for the (por + os); chickens (noun)
+comezou	verb	he/she/it began, started (comezar)
+información	noun	information
+fixo	verb	he/she/it did, made (facer); fixed (adjective)
+lingua	noun	language; tongue
+mar	noun	sea
+forma	noun	form, shape; way
+segunda	adj	second (feminine)
+cultura	noun	culture
+humanos	adj	human; humans (noun) (humano)
+escola	noun	school
+adoita	verb	he/she/it usually does, tends to (adoitar)
+policía	noun	police; police officer
+resultado	noun	result, outcome
+polas	prep	by the, through the, for the (por + as)
+tamaño	noun	size
+resulta	verb	it turns out; it proves to be (resultar)
+boa	adj	good (feminine)
+alí	adv	there
+longo	adj	long (masculine); ao longo de = along, throughout
+punto	noun	point; dot, full stop
+goberno	noun	government
+centro	noun	centre, middle; town centre
+podería	verb	I could; he/she/it could (poder)
+eran	verb	they were (ser)
+uns	article	some, a few; about (with numbers) (masculine)
+medo	noun	fear
+pai	noun	father, dad
+esa	det	that (feminine)
+ca	conj	than (máis ca = more than)
+min	pron	me (after a preposition: para min = for me)
+outra	det	other, another (feminine)
+nosa	det	our, ours (with a feminine noun)
+teu	det	your, yours (one person, informal; with a masculine noun)
+atopar	verb	to find; to meet, come across
+final	noun	end; final (adjective; also a match)
+feito	noun	fact; done, made (facer)
+medio	noun	middle; means, way; half (adjective)
+forte	adj	strong
+illa	noun	island
+fóra	adv	outside, out; away
+grandes	adj	big, large; great (plural)
+transporte	noun	transport
+coas	prep	with the (con + as)
+obter	verb	to get, obtain
+esquí	noun	ski; skiing
+propio	adj	own; typical (of)
+inclúen	verb	they include (incluír)
+luz	noun	light; electricity
+parece	verb	he/she/it seems, looks (parecer)
+real	adj	real; royal
+seguro	adj	safe; sure, certain; insurance (noun)
+noso	det	our, ours (with a masculine noun)
+meus	det	my, mine (with a masculine plural noun)
+nai	noun	mother, mum
+rei	noun	king
+bastante	adv	quite, rather; enough
+zona	noun	area, zone
+morte	noun	death
+libro	noun	book
+tarde	noun	afternoon, evening; late (adverb)
+café	noun	coffee; café
+canto	adv	how much; singing, song (noun); I sing (cantar)
+estas	det	these (feminine)
+ningunha	det	no, not any; none (feminine)
+partido	noun	match, game; political party
+visitar	verb	to visit
+volta	noun	return; turn; walk, stroll
+demasiado	adv	too; too much
+fillo	noun	son, child
+días	noun	days (día)
+aprender	verb	to learn
+será	verb	he/she/it will be (ser)
+igual	adj	equal, the same; in the same way
+tráfico	noun	traffic
+baixo	adj	low; short (person); under (preposition)
+aire	noun	air
+alto	adj	tall, high; loud; stop! (interjection)
+clase	noun	class; lesson; classroom; kind
+xeo	noun	ice
+base	noun	base, basis
+actualidade	noun	present time; na actualidade = nowadays; current affairs
+adoitan	verb	they usually do, tend to (adoitar)
+can	noun	dog
+tes	verb	you have (one person, informal) (ter); tes que = you have to
+dar	verb	to give
+francés	adj	French; Frenchman; French language
+cal	pron	which, what
+acordo	noun	agreement; de acordo = agreed, OK
+te	pron	you (one person, informal; object); yourself
+pasar	verb	to pass; to happen; to spend (time)
+comportamento	noun	behaviour
+media	adj	half (feminine); average (noun); stocking, sock (noun)
+investigación	noun	research; investigation
+estaban	verb	they were (estar: state or place)
+aproximadamente	adv	approximately, about
+enerxía	noun	energy
+condicións	noun	conditions (condición)
+pequenos	adj	small, little (masculine plural)
+corpo	noun	body
+pesar	verb	to weigh; a pesar de = despite, in spite of
+programa	noun	programme, program
+leste	noun	east; you read (past) (ler)
+autoridades	noun	authorities (autoridade)
+áreas	noun	areas (área)
+medida	noun	measure, step; measurement, size
+axuda	noun	help; he/she helps (axudar)
+che	pron	to you, for you (one person, informal)
+sabe	verb	he/she/it knows (saber); it tastes
+homes	noun	men (home)
+paz	noun	peace
+cartos	noun	money
+entrada	noun	entrance, entry; ticket
+normal	adj	normal, usual
+imaxe	noun	image, picture
+rematou	verb	he/she/it finished, ended (rematar)
+man	noun	hand
+evitar	verb	to avoid; to prevent
+palabras	noun	words (palabra)
+parque	noun	park
+milleiros	noun	thousands (milleiro)
+elementos	noun	elements (elemento)
+acadar	verb	to achieve, to reach, to get
+caso	noun	case; I marry (casar)
+uso	noun	use; I use (usar)
+declaración	noun	statement, declaration
+practicamente	adv	practically, almost
+ofrecen	verb	they offer (ofrecer)
+familia	noun	family
+tivo	verb	he/she/it had (ter)
+pé	noun	foot
+amigo	noun	friend (male)
+experiencia	noun	experience
+mesma	adj	same (feminine)
+avión	noun	plane, aeroplane
+difícil	adj	difficult, hard
+templo	noun	temple
+saúde	noun	health; cheers! (interjection)
+deste	prep	of this, from this (de + este); you gave (dar)
+sitio	noun	place, spot; room, space
+poderían	verb	they could (poder)
+estados	noun	states (estado)
+axudar	verb	to help
+menor	adj	smaller, lesser; younger; minor (noun: under 18)
+accidente	noun	accident
+deben	verb	they must, should; they owe (deber)
+barco	noun	boat, ship
+habitual	adj	usual, customary
+única	adj	only; unique (feminine)
+tiñan	verb	they had (ter)
+público	adj	public; audience (noun)
+materia	noun	matter, material; school subject
+viaxes	noun	trips, journeys (viaxe)
+favor	noun	favour; por favor = please
+sei	verb	I know (saber)
+nadar	verb	to swim
+volver	verb	to return, go back, come back; volver + verb = to do again
+irmán	noun	brother
+nenos	noun	children; boys (neno)
+temos	verb	we have (ter); temos que = we have to
+quero	verb	I want; I love (querer)
+irmá	noun	sister
+quere	verb	he/she wants; he/she loves (querer)
+neno	noun	boy, child
+carta	noun	letter; playing card; menu
+debaixo	adv	underneath, below; debaixo de = under
+lles	pron	to them; to you (formal plural)
+ministro	noun	minister (government)
+quedou	verb	he/she/it stayed, remained; was left (quedar)
+música	noun	music; musician (female)
+televisión	noun	television
+paso	noun	step; passage; I pass (pasar)
+busca	noun	search; he/she looks for (buscar)
+política	noun	politics; policy; political (feminine adjective)
+tal	det	such; que tal? = how are things?
+alta	adj	tall, high (feminine)
+obxectivo	noun	goal, aim, objective
+cambio	noun	change; exchange; I change (cambiar)
+antiga	adj	old, ancient; former (feminine)
+existe	verb	he/she/it exists; there is (existir)
+ataque	noun	attack
+rapaces	noun	boys, kids, young people (rapaz)
+levar	verb	to take, to carry; to wear
+había	verb	there was, there were (haber)
+crear	verb	to create
+eses	det	those (masculine)
+toda	det	all, whole, every (feminine)
+cantidade	noun	quantity, amount
+control	noun	control; check; test
+cres	verb	you believe, you think (one person, informal) (crer)
+fala	verb	he/she speaks, talks (falar); speech (noun)
+pais	noun	parents; fathers (pai)
+idea	noun	idea
+ceo	noun	sky; heaven
+amigos	noun	friends (amigo)
+libros	noun	books (libro)
+xogo	noun	game; I play (xogar)
+tomar	verb	to take; to have (food or drink)
+voar	verb	to fly
+cabeza	noun	head
+costa	noun	coast; slope, hill
+espazo	noun	space; room
+cidades	noun	cities, towns (cidade)
+montaña	noun	mountain
+enfermidade	noun	illness, disease
+camiño	noun	way, path, road; I walk (camiñar)
+tempada	noun	season (sport, television); period of time
+comprender	verb	to understand
+principais	adj	main, principal (plural)
+capital	noun	capital (city); capital (money)
+realizar	verb	to carry out, to do
+trata	verb	he/she/it treats, deals with (tratar); trátase de = it is about
+sendo	verb	being (ser)
+vehículo	noun	vehicle
+creo	verb	I think, I believe (crer)
+sería	verb	I would be; he/she/it would be (ser)
+queres	verb	you want; you love (one person, informal) (querer)
+sabes	verb	you know (one person, informal) (saber)
+algún	det	some, any (masculine singular)
+cousa	noun	thing
+eles	pron	they; them (after a preposition)
+cuarto	noun	room, bedroom; quarter; fourth (adjective)
+vive	verb	he/she/it lives (vivir)
+pronto	adv	soon; quickly
+mesa	noun	table
+senón	conj	but rather (non ... senón = not ... but); otherwise
+paxaros	noun	birds (paxaro)
+novos	adj	new; young (masculine plural)
+podemos	verb	we can, may (poder)
+estivo	verb	he/she/it was (estar: state or place)
+cans	noun	dogs (can)
+fondo	noun	bottom; background; fund; deep (adjective)
+capacidade	noun	ability; capacity
+familias	noun	families (familia)
+unhas	article	some, a few; about (with numbers) (feminine)
+importantes	adj	important (plural)
+forza	noun	strength, force
+roupa	noun	clothes, clothing
+grave	adj	serious; low, deep (sound)
+cabo	noun	end; cape (land); cable; levar a cabo = to carry out
+poida	verb	can, may (subjunctive: que poida = that he/she/it can) (poder)
+dispoñibles	adj	available (plural)
+superior	adj	upper, higher; superior
+conta	noun	account; bill; sum; he/she tells, counts (contar)
+pequeno	adj	small, little; young
+cidadáns	noun	citizens (cidadán)
+relacións	noun	relations, relationships (relación)
+período	noun	period
+lei	noun	law
+resultar	verb	to turn out, to prove to be
+obxectivos	noun	goals, aims, objectives (obxectivo)
+xogos	noun	games (xogo)
+fundamentalmente	adv	mainly, basically
+ofrece	verb	he/she/it offers (ofrecer)
+vou	verb	I go, I am going (ir)
+di	verb	he/she/it says (dicir)
+chegou	verb	he/she/it arrived; reached (chegar)
+corazón	noun	heart
+ó	prep	to the, at the (a + o; also written ao)
+moita	det	much, a lot of (feminine singular)
+futuro	noun	future
+leva	verb	he/she/it takes, carries; wears (levar)
+banco	noun	bank (money); bench
+chan	noun	floor, ground; flat (adjective)
+último	adj	last; latest
+dese	prep	of that, from that (de + ese)
+único	adj	only; unique
+nós	pron	we; us (after a preposition)
+estamos	verb	we are (estar: state or place)
+comida	noun	food; meal
+destino	noun	destination; fate, destiny
+puxo	verb	he/she/it put (poñer)
+vella	adj	old (feminine); old woman (noun)
+pés	noun	feet (pé)
+forzas	noun	forces; strength (forza)
+produciu	verb	he/she/it produced, caused (producir)
+novas	noun	news; new, young (feminine plural adjective)
+alá	adv	there, over there
+continuación	noun	continuation; a continuación = next, then
+deberían	verb	they should (deber)
+tras	prep	after; behind
+causa	noun	cause; por causa de = because of
+velocidade	noun	speed
+medios	noun	means, resources; media (medio)
+oeste	noun	west
+presenta	verb	he/she/it presents, shows (presentar)
+central	adj	central; power station, head office (noun)
+actividades	noun	activities (actividade)
+eleccións	noun	elections (elección)
+interior	noun	inside, interior; inner (adjective)
+anunciou	verb	he/she/it announced (anunciar)
+chamado	adj	called, named (chamar)
+independencia	noun	independence
+coñecido	adj	known, well-known; acquaintance (noun)
+carreira	noun	career; race, run; university degree
+átomos	noun	atoms (átomo)
+época	noun	time, period, age; season
+constitúe	verb	he/she/it makes up, constitutes (constituír)
+praias	noun	beaches (praia)
+casas	noun	houses (casa)
+salvaxes	adj	wild; savage (plural)
+tren	noun	train
+debes	verb	you must, should; you owe (one person, informal) (deber)
+gatos	noun	cats (gato)
+es	verb	you are (one person, informal) (ser)
+rápido	adj	fast, quick; quickly (adverb)
+fillos	noun	children; sons (fillo)
+traballa	verb	he/she/it works (traballar)
+oficina	noun	office
+longa	adj	long (feminine)
+viven	verb	they live (vivir)
+pena	noun	pity, sorrow (que pena! = what a pity!); penalty
+preguntas	noun	questions (pregunta); you ask (preguntar)
+próximo	adj	next; near, close
+pagar	verb	to pay
+realidade	noun	reality; en realidade = actually
+tampouco	adv	neither, not either
+coller	verb	to take, to pick up, to catch; to pick (fruit)
+abaixo	adv	down, below; downstairs
+quedar	verb	to stay, to remain; to be left; to arrange to meet
+suposto	adj	supposed, alleged; por suposto = of course
+proba	noun	test; proof, evidence; he/she tries, proves (probar)
+voo	noun	flight; I fly (voar)
+radio	noun	radio; radius
+libre	adj	free
+campo	noun	field; countryside
+diferenza	noun	difference
+metros	noun	metres (metro)
+estea	verb	be (subjunctive: que estea = that he/she/it be) (estar)
+impostos	noun	taxes (imposto)
+usar	verb	to use
+investigadores	noun	researchers; investigators (investigador)
+probable	adj	likely, probable
+termo	noun	term, word
+quilómetros	noun	kilometres (quilómetro)
+relación	noun	relationship, relation
+ferro	noun	iron
+coches	noun	cars (coche)
+europeos	adj	European; Europeans (noun) (europeo)
+rapazada	noun	children, group of kids
+axentes	noun	agents; police officers (axente)
+visitantes	noun	visitors (visitante)
+gozar	verb	to enjoy, to have fun
+carreiras	noun	races; careers; university degrees (carreira)
+mínimo	adj	minimum, minimal; minimum (noun)
+habituais	adj	usual, customary (plural)
+pequenas	adj	small, little (feminine plural)
+alemáns	adj	German; Germans (noun) (masculine plural of alemán)
+cultural	adj	cultural
+lagos	noun	lakes (lago)
+primeiros	adj	first (masculine plural)
+atención	noun	attention
+especialmente	adv	especially
+normalmente	adv	normally, usually
+contorna	noun	surroundings, surrounding area
+internacionais	adj	international (plural)
+fauna	noun	wildlife, animals of an area
+coidado	noun	care; careful!, watch out!
+cantos	det	how many; songs (noun)
+gusta	verb	it is pleasing (gustar); gústame = I like it
+penso	verb	I think (pensar); animal feed (noun)
+mal	adv	badly; wrong; bad (before a masculine noun); evil, harm (noun)
+leite	noun	milk
+pasou	verb	he/she/it passed; it happened (pasar)
+frase	noun	sentence; phrase
+sentido	noun	sense; meaning; direction; felt (sentir)
+xusto	adj	fair, just; exactly, right (adverb)
+contigo	pron	with you (one person, informal)
+xefe	noun	boss; chief, leader
+árbores	noun	trees (árbore)
+estudante	noun	student
+deu	verb	he/she/it gave (dar)
+mans	noun	hands (man)
+dixo	verb	he/she said (dicir)
+estrelas	noun	stars (estrela)
+prezo	noun	price
+quente	adj	hot, warm
+montañas	noun	mountains (montaña)
+dentes	noun	teeth (dente)
+mellores	adj	better; best (plural)
+usa	verb	he/she/it uses (usar)
+dende	prep	from; since
+risco	noun	risk
+miñas	det	my, mine (with a feminine plural noun)
+almorzo	noun	breakfast
+botas	noun	boots (bota)
+suficiente	adj	enough, sufficient
+perdeu	verb	he/she/it lost; missed (perder)
+tratar	verb	to treat; to deal with; tratar de = to try to
+nosos	det	our, ours (with a masculine plural noun)
+común	adj	common; shared
+coñecementos	noun	knowledge (coñecemento)
+doutros	prep	of other, from other; of others (de + outros)
+recibiu	verb	he/she/it received (recibir)
+ameaza	noun	threat; he/she threatens (ameazar)
+sexo	noun	sex, gender (male or female)
+follas	noun	leaves; sheets of paper (folla)
+mellorar	verb	to improve, to get better

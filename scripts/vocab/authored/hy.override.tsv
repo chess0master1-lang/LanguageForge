@@ -1,3 +1,465 @@
 # hy: very common words whose dictionary glosses lead with a rare or grammatical-description sense. Authored for
 # LanguageForge, awaiting native-speaker review. These replace the dictionary entries for the listed words only.
 է	verb	is (form of լինել / to be)
+ես	pron	I; also: you are (informal singular, եմ)
+են	verb	they are (եմ)
+և	conj	and; also
+եք	verb	you are (plural or polite, եմ)
+նա	pron	he, she
+դուք	pron	you (plural or polite)
+դու	pron	you (informal, one person)
+էր	verb	he/she/it was (եմ)
+ինձ	pron	me, to me (ես)
+թե	conj	that; whether, if; or (in questions)
+կարող	adj	able; կարող եմ: I can
+համար	prep	for (after the noun); number
+հետ	prep	with (after the noun); back
+շատ	adv	very; much, many, a lot of
+այն	det	that, those; it
+ի	prep	to, in (old preposition, now mostly in set phrases such as ի վերջո: finally)
+ձեզ	pron	you, to you (plural or polite, դուք)
+ավելի	adv	more; makes comparatives: ավելի մեծ: bigger
+մենք	pron	we
+ձեր	det	your (plural or polite, դուք)
+նրանք	pron	they
+քեզ	pron	you, to you (informal singular, դու)
+ո	pron	-
+պետք	noun	need; պետք է: must, have to, it is necessary
+իմ	pron	my (ես)
+ինչ	pron	what; what kind of
+սա	pron	this, this one
+իր	pron	his, her, its (own)
+քո	pron	your (informal singular, դու)
+կամ	conj	or
+ու	conj	and
+էին	verb	they were (եմ)
+չեմ	verb	I am not; I don't (with a verb: չեմ խոսում: I don't speak)
+չի	verb	doesn't, isn't (he/she/it, with a verb: չի խոսում: he doesn't speak)
+չէ	particle	no; is not (է)
+նրան	pron	him, her; to him, to her (նա)
+վրա	prep	on, upon (after the noun)
+քանի	pron	how many?; as long as, since
+ենք	verb	we are (եմ)
+մասին	prep	about, concerning (after the noun)
+այդ	det	that, those (near the listener or just mentioned)
+որը	pron	which, that (relative); which one?
+նրա	pron	his, her, its (նա)
+նոր	adj	new; just now, only just
+իրենց	det	their (own); them, themselves
+նրանց	pron	them, to them; their (նրանք)
+մեծ	adj	big, large; great
+այստեղ	adv	here
+ունի	verb	he/she/it has (ունենալ)
+անել	verb	to do
+որոնք	pron	which, that, who (relative, plural of որը)
+մեզ	pron	us, to us (մենք)
+այլ	pron	other, another; but rather (after a negative)
+էլ	adv	also, too; else, more; any more (with a negative)
+երկու	num	two
+սիրում	verb	loving, liking (սիրել); սիրում եմ: I love, I like
+մեկ	num	one
+ամեն	pron	every, each
+որպես	conj	as, in the role of
+բան	noun	thing; something
+գիտեմ	verb	I know (գիտենալ)
+բայց	conj	but
+էի	verb	I was (եմ)
+քան	conj	than
+հետո	adv	then, later; after (after the noun)
+հիմա	adv	now
+բոլոր	adj	all
+օգնել	verb	to help
+չեն	verb	they are not; they don't (with a verb)
+չես	verb	you are not; you don't (informal singular, with a verb)
+որևէ	pron	any
+խոսում	verb	speaking, talking (խոսել); խոսում եմ: I speak
+իսկ	conj	and, but, while (contrast: ես..., իսկ դու...: I..., and you...)
+ինչ-որ	pron	some, some kind of
+միայն	adv	only, just
+մեջ	prep	in, inside (after the noun)
+մեր	pron	our (մենք)
+որոշ	pron	some, certain
+մոտ	prep	near, close to; at someone's place; about, approximately
+չեք	verb	you are not; you don't (plural or polite, with a verb)
+այնտեղ	adv	there, over there
+սիրելի	adj	dear, beloved; favourite
+կողմից	prep	by (who did it: after the noun); from the side of (կողմ)
+մեկը	pron	someone; one of, one (մեկ)
+անգամ	noun	time, occasion (երեք անգամ: three times); even
+առաջին	num	first
+գալիս	verb	coming (գալ); գալիս եմ: I am coming
+տեղի	noun	of the place (տեղ); տեղի ունենալ: to take place
+երեք	num	three
+երբեք	adv	never
+ոք	pron	anyone, someone (mostly in ոչ ոք: nobody)
+մարդկանց	noun	people, to people; people's (մարդ)
+դուրս	adv	out, outside
+դրանք	pron	those, they (things)
+հայտնի	adj	famous, well-known; known
+ին	prep	-
+մինչև	prep	until; up to, as far as
+նման	prep	like, similar to; similar
+առաջ	adv	ago; before; forward, ahead
+ցույց	noun	demonstration, protest; ցույց տալ: to show
+եղել	verb	been (լինել); եղել եմ: I have been
+ընթացքում	prep	during (after the noun)
+քիչ	det	little, few, not much
+տարբեր	adj	different, various
+կա	verb	there is
+դեպի	prep	towards, to
+ունեն	verb	they have (ունենալ)
+սովորել	verb	to learn, to study
+չգիտեմ	verb	I don't know (գիտենալ)
+նույնիսկ	particle	even
+տարի	noun	year
+թույլ	adj	weak; թույլ տալ: to allow
+կան	verb	there are (plural of կա)
+չէր	verb	he/she/it was not; didn't (with a verb)
+հասկանում	verb	understanding (հասկանալ); հասկանում եմ: I understand
+մարդիկ	noun	people (plural of մարդ)
+սովորաբար	adv	usually
+բոլորը	pron	everybody, all of them (բոլոր)
+ամբողջ	adj	whole, entire, all
+տարեկան	adj	years old (տասը տարեկան: ten years old); yearly, annual
+այնքան	adv	so much, so many; so
+գնում	verb	going (գնալ), also buying (գնել); purchase
+ոչինչ	pron	nothing; never mind, it's all right
+ովքեր	pron	who (plural)
+կարելի	adj	allowed, possible; կարելի է: one may, is it all right?
+տանը	adv	at home; in the house (տուն)
+վերջին	adj	last, final; latest
+օր	noun	day
+ում	pron	whom, to whom; whose (ով)
+հյուսիսային	adj	northern, north
+մարդ	noun	person, human being; man
+որքան	pron	how much, how; as much as
+միակ	adj	only, sole
+պատճառով	prep	because of (after the noun)
+էիր	verb	you were (informal singular, եմ)
+գիրքը	noun	the book (գիրք)
+բաց	adj	open; light (of colours)
+ցանկացած	det	any, any at all
+հեշտ	adj	easy
+հեռու	adv	far, far away; distant
+վեր	adv	up, upward; above
+ասա	verb	say!, tell! (command, ասել)
+սպասում	verb	waiting (սպասել); սպասում եմ: I am waiting
+ունեք	verb	you have (plural or polite, ունենալ)
+ծնվել	verb	to be born
+հենց	adv	exactly, just, right (հենց հիմա: right now); as soon as
+հիմնական	adj	main, basic
+դուր	noun	used in դուր գալ: to be pleasing (դուր է գալիս: I/you/they like it)
+ինչի	pron	of what, to what (ինչ); why? (colloquial)
+սովորում	verb	learning, studying (սովորել); սովորում եմ: I am learning
+բացի	prep	besides, except, apart from
+կլինի	verb	will be; would be (he/she/it, լինել)
+գրեթե	adv	almost, nearly
+չենք	verb	we are not; we don't (with a verb)
+տալ	verb	to give
+չէի	verb	I was not; I didn't (with a verb)
+եղեք	verb	be! (command, plural or polite, լինել)
+նույն	pron	same, the same
+էիք	verb	you were (plural or polite, եմ)
+բարձր	adj	high, tall; loud
+ապա	conj	then, after that; in that case
+այլևս	adv	no longer, not any more (with a negative)
+պարզապես	adv	simply, just
+նույնպես	adv	also, too, as well
+մյուս	adj	the other, another
+հնարավոր	adj	possible
+ազգային	adj	national
+լեզու	noun	language; tongue
+շաբաթ	noun	week; Saturday
+չկա	verb	there is not, there is no (կա)
+երկրորդ	num	second
+շուրջ	prep	around; about
+սպասել	verb	to wait; to expect
+ճանաչում	verb	knowing, recognizing (ճանաչել); recognition
+պարզ	adj	simple; clear
+ևս	adv	also, too; another, more (ևս մեկ: one more)
+միջև	prep	between, among (after the noun)
+մղոն	noun	mile
+ամուսնացած	adj	married
+շուտ	adv	early; soon, quickly
+կախված	adj	depending (on); hanging
+հուսով	noun	with hope (հույս); հուսով եմ: I hope
+լինի	verb	(that) he/she/it be; may it be (լինել)
+չորս	num	four
+տակ	prep	under, below (after the noun)
+առաջարկում	verb	offering, suggesting (առաջարկել); առաջարկում եմ: I suggest
+ջրի	noun	of water, to the water (ջուր)
+տեղական	adj	local
+մեքենա	noun	car; machine
+ուղղակի	adv	simply, just; directly
+հատկապես	adv	especially
+իմանալ	verb	to find out, to learn; to know
+ման	noun	used in ման գալ: to walk around, to stroll
+իրեն	pron	himself, herself; him, her (ինքը)
+ուշ	adv	late
+մինչ	conj	while; until, before
+այժմ	adv	now, at present
+սովորական	adj	usual, ordinary, common
+որի	pron	whose, of which (relative, որ)
+տուր	verb	give! (command, informal singular, տալ)
+տվեք	verb	give! (command, plural or polite, տալ)
+ուներ	verb	he/she/it had (ունենալ)
+ուտում	verb	eating (ուտել); ուտում եմ: I eat, I am eating
+զգույշ	adj	careful; be careful!
+ներողություն	noun	sorry, excuse me; forgiveness, apology
+դեպքում	noun	in the case (of), in case (դեպք)
+հարցում	noun	survey, poll; inquiry, request
+այնուամենայնիվ	adv	nevertheless, still, however
+սպիտակ	adj	white
+փոքրիկ	adj	little, small; little one
+օգտագործում	verb	using (օգտագործել); use, usage
+ուստի	conj	therefore, so
+զբաղված	adj	busy
+այցելել	verb	to visit
+ընդամենը	adv	only, just; in total
+մեկին	pron	someone, to someone (մեկը)
+իրական	adj	real, actual
+կարիք	noun	need; կարիք ունենալ: to need
+ցածր	adj	low; quiet (of a voice)
+հիվանդանոց	noun	hospital
+երեկոյան	adv	in the evening; evening (adjective)
+այդքան	adv	that much, so much, so
+դեռևս	adv	still, yet
+կապված	adj	connected, related (to); tied
+առկա	adj	present, existing; available
+եղիր	verb	be! (command, informal singular, լինել)
+պես	prep	like, as (after the noun)
+սեփական	adj	own, one's own; private
+մեկն	pron	one, one of; someone (form of մեկը before a vowel)
+կարմիր	adj	red
+կարճ	adj	short
+հիմնականում	adv	mainly, mostly
+մասն	noun	the part (form of մասը before a vowel, մաս)
+կարոտում	verb	missing, longing for (կարոտել); կարոտում եմ: I miss
+հեռուստացույց	noun	television, TV set
+չափազանց	adv	extremely, too; excessive
+պատահել	verb	to happen, to occur
+հանդեպ	prep	towards (feelings, attitude; after the noun)
+ից	prep	-
+այնպիսի	pron	such, such a, that kind of
+լինում	verb	being, happening (լինել); լինում է: it happens, there is (usually)
+բարի	adj	kind, good; in greetings: բարի լույս: good morning
+երջանիկ	adj	happy
+հետաքրքիր	adj	interesting
+ուրիշ	pron	other, another, different; someone else
+առավոտյան	adv	in the morning; morning (adjective)
+հանդիպել	verb	to meet; to come across
+չունի	verb	he/she/it doesn't have (ունենալ)
+արդյոք	particle	whether, if; I wonder (marks a question)
+ամենամեծ	adj	biggest, largest; greatest (մեծ)
+ջուրը	noun	the water (ջուր)
+նախկին	adj	former, previous
+մասնավորապես	adv	in particular, particularly
+շարք	noun	row, line; series
+մշակութային	adj	cultural
+պատրաստ	adj	ready, prepared
+կներեք	interj	sorry, excuse me (plural or polite, ներել)
+ուր	adv	where, where to
+ահա	interj	here is, there is; look!
+նամակ	noun	letter (that you write or send)
+էինք	verb	we were (եմ)
+հազվադեպ	adv	rarely, seldom; rare
+պատմել	verb	to tell (a story), to relate
+նախկինում	adv	before, previously, in the past
+պիտի	particle	must, should, have to
+բաներ	noun	things (plural of բան)
+կերպ	noun	way, manner
+գումար	noun	sum, amount; money
+առանձին	adj	separate; separately, apart
+որոշակի	adj	certain, specific, definite
+սկսած	prep	starting from, since
+կրկին	adv	again, once more
+իրականում	adv	in reality, actually
+պատրաստում	verb	preparing, making (պատրաստել); preparation
+չէին	verb	they were not; they didn't (with a verb)
+իսկապես	adv	really, indeed
+ազատ	adj	free
+գա	verb	(that) he/she/it comes; let him/her come (գալ)
+երիտասարդ	adj	young; young person
+սրանք	pron	these
+թողել	verb	left, let (թողնել); թողել եմ: I have left
+երեխաներ	noun	children (plural of երեխա)
+հստակ	adj	clear, precise; clearly
+նախ	adv	first, first of all
+հիանալի	adj	wonderful, great, excellent
+պարոն	noun	Mr, sir; gentleman
+բավարար	adj	sufficient, enough; satisfactory
+երկրների	noun	of countries, to countries (երկիր)
+նկատմամբ	prep	towards, with regard to (after the noun)
+այնուհետև	adv	then, after that
+կենդանիների	noun	of animals, to animals (կենդանի)
+հարուստ	adj	rich
+լինելու	verb	going to be (լինել); լինելու է: it is going to be
+հարց	noun	question; issue, problem
+ունենք	verb	we have (ունենալ)
+կարդում	verb	reading (կարդալ); կարդում եմ: I read, I am reading
+զանգել	verb	to call (by phone), to ring
+դիտում	verb	watching, viewing (դիտել); viewing, observation
+բավական	adv	quite, rather; enough
+լինեի	verb	(if) I were, I had been (լինել)
+բարդ	adj	complicated, complex, difficult
+վտանգավոր	adj	dangerous
+կենդանի	noun	animal; alive, living
+անվտանգության	noun	of security, of safety (անվտանգություն)
+լինեն	verb	(that) they be; may they be (լինել)
+մնացած	adj	remaining, the rest of; left over
+ապահովում	verb	providing, ensuring (ապահովել); provision
+մարդու	noun	of a person, human; to a person (մարդ)
+կողմ	noun	side; direction; in favour
+երկայնքով	prep	along (after the noun)
+բանից	noun	from a thing, of something (բան)
+ներառյալ	prep	including
+ներքին	adj	internal, inner; domestic
+չունեմ	verb	I don't have (ունենալ)
+գինի	noun	wine
+երեխա	noun	child
+բանալին	noun	the key (բանալի)
+ծանր	adj	heavy; serious, hard
+փոխվել	verb	to change, to become different
+իրոք	adv	really, truly, indeed
+սիրո	noun	of love (սեր)
+դնել	verb	to put, to place
+տեղ	noun	place; seat, room, space
+շնորհակալ	adj	grateful, thankful; շնորհակալ եմ: thank you
+գործում	verb	working, operating (գործել); գործում է: it works, it is in force
+լույսի	noun	of light, to the light (լույս)
+արտաքին	adj	external, outer; foreign (policy); appearance
+անվանում	noun	name, title; calling, naming (անվանել)
+վրայով	prep	over, across (after the noun)
+դաշնային	adj	federal
+միջով	prep	through (after the noun)
+կայուն	adj	stable, steady; sustainable
+թագավորական	adj	royal
+ձուկ	noun	fish
+նրանից	pron	from him, from her; than him, than her (նա)
+ընկերներ	noun	friends (plural of ընկեր)
+գրքեր	noun	books (plural of գիրք)
+ունես	verb	you have (informal singular, ունենալ)
+առողջ	adj	healthy
+գիշեր	noun	night
+ընդունում	verb	accepting, receiving (ընդունել); acceptance
+կներես	interj	sorry, excuse me (informal, to one person, ներել)
+պնդում	verb	insisting, claiming (պնդել); claim, assertion
+ավելին	adv	more, more than that
+անվտանգ	adj	safe, secure
+հսկայական	adj	huge, enormous
+պատճառ	noun	reason, cause
+ունեին	verb	they had (ունենալ)
+հանրային	adj	public
+ծովային	adj	sea, marine, naval
+խաղաղ	adj	peaceful, calm
+ժամանակակից	adj	modern, contemporary
+միջոց	noun	means, way; resource, remedy
+փող	noun	money
+երգել	verb	to sing
+ծաղիկներ	noun	flowers (plural of ծաղիկ)
+կլինեմ	verb	I will be; I would be (լինել)
+խնդրել	verb	to ask for, to request
+անցած	adj	past, last (անցած տարի: last year)
+գնամ	verb	(that) I go; let me go (գնալ)
+ինձնից	pron	from me; than me (ես)
+վերջերս	adv	recently, lately
+կառուցում	verb	building (կառուցել); construction
+խիստ	adj	strict, severe; very, strongly
+նկատել	verb	to notice
+խի	adv	why? (colloquial)
+կառուցվել	verb	to be built (կառուցել)
+իրենք	pron	they, they themselves
+գնահատում	verb	valuing, evaluating (գնահատել); evaluation, assessment
+ժամանակի	noun	of time (ժամանակ)
+հազար	num	thousand
+խոշոր	adj	large, big, major
+գործող	adj	working, operating, active; current, in force (գործել)
+քառակուսի	noun	square
+երթևեկության	noun	of traffic (երթևեկություն)
+հեշտությամբ	adv	easily
+անդամ	noun	member (of a group)
+մեծապես	adv	greatly, very much
+տվյալ	adj	given, this particular
+առևտրի	noun	of trade, of commerce (առևտուր)
+առավել	adv	more, most (formal)
+տարածված	adj	common, widespread
+նախապես	adv	in advance, beforehand
+հարցեր	noun	questions; issues (plural of հարց)
+դրսում	adv	outside, outdoors
+պատմություն	noun	history; story
+վերցնել	verb	to take, to pick up
+անցկացնել	verb	to spend (time); to hold, to conduct (an event)
+քայլել	verb	to walk
+անցել	verb	passed, gone by (անցնել); անցել է: it has passed
+սկզբում	adv	at first, in the beginning
+լեզուներ	noun	languages; tongues (plural of լեզու)
+կերել	verb	eaten (ուտել); կերել եմ: I have eaten
+չուներ	verb	he/she/it didn't have (ունենալ)
+տնային	adj	home, domestic; homework (short for տնային աշխատանք)
+ձմռանը	adv	in winter (ձմեռ)
+եղավ	verb	was, happened (he/she/it, լինել); OK!, agreed!
+հասնել	verb	to reach, to arrive; to achieve
+օտար	adj	foreign, strange; stranger
+ներս	adv	in, inside
+առ	prep	to, towards (formal); by: քայլ առ քայլ: step by step
+ծաղիկները	noun	the flowers (ծաղիկ)
+մայրաքաղաք	noun	capital, capital city
+դաժան	adj	cruel, harsh
+առավոտ	noun	morning
+պարզել	verb	to find out, to clarify
+աշխատող	noun	worker, employee; working (աշխատել)
+տան	noun	of the house, of the home (տուն); also: (that) they give (տալ)
+տեսակ	noun	kind, type, sort; species
+ստանալ	verb	to receive, to get
+ստորջրյա	adj	underwater
+բարակ	adj	thin
+եղող	adj	being, existing; who is, which is (լինել)
+միջին	adj	average, medium; middle
+քնել	verb	to sleep; to fall asleep
+ծխելը	noun	smoking (ծխել)
+կոպիտ	adj	rude; rough, coarse
+գալուստ	noun	coming, arrival; բարի գալուստ: welcome
+կոնկրետ	adj	specific, concrete; specifically
+մնաց	verb	he/she/it stayed, remained; was left (մնալ)
+մտադիր	adj	intending; մտադիր եմ: I intend, I plan to
+ատրճանակ	noun	pistol, handgun
+օգնեմ	verb	(that) I help; let me help (օգնել)
+հպարտ	adj	proud
+տեղյակ	adj	aware, informed
+կերա	verb	I ate (ուտել)
+անջատել	verb	to turn off, to switch off; to disconnect, to separate
+գուշակել	verb	to guess; to predict, to foretell
+բջջային	adj	cell, cellular; mobile phone (short for բջջային հեռախոս)
+դե	interj	well, come on, so
+խնդրեմ	particle	please; you're welcome; here you are
+կղզիներ	noun	islands (plural of կղզի)
+իրավունք	noun	right (that you are entitled to)
+հույն	noun	Greek (person)
+կարգի	noun	of order, of a kind (կարգ); կարգի բերել: to put in order, to fix
+բանի	noun	of a thing, to a thing (բան)
+նվազագույն	adj	minimum, minimal, least
+ամենայն	pron	all, every (formal)
+լիներ	verb	(if) he/she/it were, had been (լինել)
+գործի	noun	of work, to work (գործ)
+այդպիսի	pron	such, such a, that kind of
+ներկա	adj	present; current; the present
+չունեն	verb	they don't have (ունենալ)
+միջոցներ	noun	means, resources; measures (plural of միջոց)
+նախագահական	adj	presidential
+համակարգ	noun	system
+ճանապարհ	noun	road, way, path
+երրորդ	num	third
+սեռի	noun	of the sex, of the gender (սեռ)
+նախնական	adj	preliminary, initial
+օգտագործվել	verb	to be used (օգտագործել)
+մաս	noun	part, piece, share
+գերմանական	adj	German
+լեռնային	adj	mountain, mountainous
+վտանգ	noun	danger, risk
+բաժակ	noun	glass, cup
+ինձանից	pron	from me; than me (ես)
+ուսանող	noun	student (at university)
+գրքերը	noun	the books (գիրք)
+հարցնել	verb	to ask (a question)
+ջնջել	verb	to delete, to erase; to wipe off
+սուր	adj	sharp; sword

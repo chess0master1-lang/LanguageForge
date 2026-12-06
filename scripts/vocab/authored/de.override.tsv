@@ -1,0 +1,697 @@
+# de: frequent words whose dictionary glosses lead with a rare, wrong or grammatical-description sense. Model-assisted for
+# LanguageForge, awaiting native-speaker review. These replace the dictionary entries for the listed words only.
+ich	pron	I
+ist	verb	he/she/it is (sein); has, with some past tenses (er ist gegangen = he has gone)
+die	article	the (feminine and plural); who, which, that
+das	article	the (neuter); that, this; which
+der	article	the (masculine); to/of the (feminine); who, which
+du	pron	you (one person, informal)
+es	pron	it; there (es gibt = there is/are)
+zu	prep	to; at (zu Hause = at home); too (zu groß = too big); closed
+und	conj	and
+in	prep	in; into, to
+er	pron	he; it (for masculine nouns)
+ein	article	a, an (masculine and neuter); one
+hat	verb	he/she/it has (haben); also forms the past (er hat gesagt = he said)
+wir	pron	we
+eine	article	a, an (feminine); one
+den	article	the (masculine object); to the (plural); whom, which
+auf	prep	on, onto; at; open (Tür auf! = open the door!)
+sich	pron	himself, herself, itself, themselves; yourself (formal); each other
+von	prep	from; of; by
+habe	verb	I have (haben); also forms the past (ich habe gesagt = I said)
+mit	prep	with; by (mit dem Bus = by bus)
+sind	verb	we/they are; you are (formal) (sein)
+mir	pron	me, to me (ich)
+was	pron	what; something (short for etwas)
+an	prep	at, on (an der Wand = on the wall); to; on (switched on)
+war	verb	I/he/she/it was (sein)
+mich	pron	me; myself (ich)
+einen	article	a, an (masculine object); one
+bin	verb	I am (sein)
+im	prep	in the (in + dem)
+kann	verb	I/he/she/it can (können)
+für	prep	for
+dem	article	the, to the (masculine/neuter dative); whom, which
+aus	prep	out of; from; made of; off, over
+um	prep	around; at (um drei Uhr = at three o'clock); in order to (um … zu)
+so	adv	so; like this, this way; as (so groß wie = as big as)
+wird	verb	he/she/it will; becomes, gets; is (being done) (werden)
+dich	pron	you; yourself (object form of du)
+nach	prep	after; to (nach Berlin = to Berlin); according to
+dir	pron	you, to you (dative of du)
+noch	adv	still; yet (noch nicht = not yet); another, more (noch ein = one more)
+uns	pron	us, to us; ourselves; each other (wir)
+hier	adv	here
+des	article	of the (masculine and neuter)
+hast	verb	you have (haben); also forms the past (du hast gesagt = you said)
+wurde	verb	became, got; was (done) (werden)
+bist	verb	you are (sein)
+man	pron	one, you, people in general (man sagt = people say)
+oder	conj	or; right? (at the end of a sentence)
+meine	det	my (mein); also: I think, I mean (meinen)
+am	prep	at the, on the (an + dem); am besten = best
+vor	prep	in front of; before; ago (vor zwei Jahren = two years ago)
+werde	verb	I will; I become, get (werden)
+diese	det	this (feminine); these
+einem	article	a, to a (masculine/neuter dative); one
+einer	article	a, to a, of a (feminine); one (person)
+ihn	pron	him; it (object form of er)
+aber	conj	but; however; really (adds emphasis: das ist aber schön!)
+gut	adj	good; well
+auch	adv	also, too; even
+etwas	pron	something; anything; a little, some
+bei	prep	at, near; at the home of; with; during
+über	prep	over, above; about (a topic); across; more than
+da	adv	there; here; then; since, because
+keine	det	no, not any (feminine and plural) (kein)
+nur	adv	only, just
+wo	adv	where
+alle	det	all; everyone; every (alle zwei Tage = every two days)
+warum	adv	why
+mehr	adv	more; nicht mehr = no longer
+ihre	det	her; their; your (formal: Ihre)
+hatte	verb	I/he/she/it had (haben)
+will	verb	I want; he/she/it wants (wollen)
+wer	pron	who; whoever
+gehen	verb	to go; to walk; to leave; to work, be possible (das geht = that works)
+euch	pron	you, to you; yourselves (several people, informal) (ihr)
+immer	adv	always; immer noch = still; immer mehr = more and more
+dieses	det	this (neuter)
+weiß	verb	I know; he/she/it knows (wissen); white
+viel	adv	much, a lot
+gibt	verb	he/she/it gives (geben); es gibt = there is, there are
+tun	verb	to do; to put
+machen	verb	to do; to make
+muss	verb	I/he/she/it must; have to, has to (müssen)
+dieser	det	this (masculine); this one
+seine	det	his; its (sein)
+mal	adv	sometime, once; just (softens requests: komm mal = come here a moment); times (×)
+alles	pron	everything; all
+viele	det	many, a lot of
+deine	det	your (one person, informal) (dein)
+sehen	verb	to see; to look; to watch
+nichts	pron	nothing; not anything
+möchte	verb	I would like; he/she/it would like (mögen)
+jetzt	adv	now
+mag	verb	I like; he/she/it likes; may (mögen)
+daß	conj	that (old spelling of dass: ich weiß, dass … = I know that …)
+ihm	pron	him, to him; it, to it (dative of er and es)
+durch	prep	through; by, by means of
+kannst	verb	you can (können)
+waren	verb	we/they were; you were (formal) (sein)
+gerade	adv	just now, right now; straight; even (of numbers)
+bis	prep	until; up to, as far as; by (bis morgen = by tomorrow)
+nie	adv	never
+sagen	verb	to say; to tell
+sagte	verb	I/he/she/it said (sagen)
+gesagt	verb	said, told (past participle of sagen)
+zwei	num	two
+habt	verb	you have (several people, informal) (haben)
+gerne	adv	gladly; with a verb: like (ich lese gerne = I like reading); you're welcome
+wurden	verb	became, got; were (done) (werden)
+geht	verb	he/she/it goes; works, is possible (gehen); wie geht's? = how are you?
+ab	prep	from … on (ab heute = from today); off, away
+essen	verb	to eat
+wieder	adv	again; back
+wissen	verb	to know (a fact)
+gesehen	verb	seen (past participle of sehen)
+drei	num	three
+helfen	verb	to help
+einmal	adv	once, one time; nicht einmal = not even; noch einmal = once more
+meinen	verb	to think, to mean; also: my (masculine object) (mein)
+sei	verb	be! (to one person); is, be (in reported speech) (sein)
+lange	adv	for a long time; also: long (lang)
+eines	article	of a (masculine and neuter); one
+macht	verb	he/she/it does, makes (machen); macht nichts = it doesn't matter
+oft	adv	often
+seid	verb	you are (several people, informal) (sein)
+seinen	det	his; its (masculine object, plural dative) (sein)
+kommt	verb	he/she/it comes (kommen)
+weg	adv	away; gone
+willst	verb	you want (wollen)
+liebe	verb	I love (lieben); also: dear, kind (lieb)
+dort	adv	there
+seiner	det	his; of his, to his (feminine) (sein)
+keinen	det	no, not any (masculine object) (kein)
+lassen	verb	to let, to allow; to leave; to have something done
+einfach	adj	easy, simple; simply, just; one-way (ticket)
+dann	adv	then
+glaube	verb	I believe, I think (glauben)
+selbst	adv	myself, yourself, himself etc. (ich selbst = I myself); even
+lass	verb	let! leave! (to one person) (lassen); lass uns gehen = let's go
+anderen	adj	other; the others (ander-)
+wollte	verb	I/he/she/it wanted (wollen)
+wann	adv	when (in questions)
+wirklich	adv	really; real
+kam	verb	I/he/she/it came (kommen)
+beim	prep	at the, near the (bei + dem); while (beim Essen = while eating)
+gern	adv	gladly; with a verb: like (ich lese gern = I like reading)
+damit	adv	with it, with that; so that
+ohne	prep	without
+dazu	adv	to it, with it; about that; in addition; for that purpose
+unter	prep	under, below; among
+gab	verb	I/he/she/it gave (geben); es gab = there was, there were
+gemacht	verb	done; made (past participle of machen)
+niemand	pron	nobody, no one
+soll	verb	is supposed to, should; is said to (sollen)
+ihrer	det	her; their; your (formal: Ihrer) (feminine: to/of); of them
+ihren	det	her; their; your (formal: Ihren) (masculine object, plural dative)
+seit	prep	since; for (seit zwei Jahren = for two years now)
+sollte	verb	should, ought to; was supposed to (sollen)
+andere	adj	other; others; different
+einige	det	some, a few, several
+davon	adv	of it, of them; from it; about it
+ging	verb	I/he/she/it went; walked (gehen)
+jeder	pron	everyone; every, each (masculine)
+lernen	verb	to learn; to study
+jemand	pron	someone, somebody; anyone
+diesen	det	this (masculine object); these (plural dative)
+zurück	adv	back
+sah	verb	I/he/she/it saw; looked (sehen)
+dies	pron	this
+sprechen	verb	to speak, to talk
+konnte	verb	I/he/she/it could, was able to (können)
+fast	adv	almost, nearly
+tut	verb	he/she/it does (tun); es tut mir leid = I'm sorry; tut weh = hurts
+sollten	verb	we/they should; were supposed to (sollen)
+sieht	verb	he/she/it sees; looks (sehen)
+wirst	verb	you will; you become, get (werden)
+sicher	adj	sure, certain; safe; certainly
+hin	adv	there, to that place (away from the speaker); hin und zurück = there and back
+diesem	det	this, to this (masculine/neuter dative)
+weißt	verb	you know (wissen)
+geben	verb	to give; es gibt = there is, there are
+brauche	verb	I need (brauchen)
+worden	verb	been (er ist gesehen worden = he has been seen) (werden)
+mach	verb	do! make! (to one person) (machen)
+denn	conj	because, for; then (in questions: was ist denn los? = what's going on?)
+steht	verb	he/she/it stands; is written (es steht im Buch = it says in the book) (stehen)
+ganz	adv	quite; completely; whole, all
+gehört	verb	belongs to (gehören); heard (past participle of hören)
+neue	adj	new (neu)
+gegen	prep	against; around (gegen drei = around three o'clock)
+seinem	det	his, to his; its (masculine/neuter dative) (sein)
+getan	verb	done (past participle of tun)
+weiter	adv	further; on, onwards (weitermachen = to carry on); wider
+finden	verb	to find; to think (ich finde es gut = I think it's good)
+meinem	det	my, to my (masculine/neuter dative) (mein)
+gehe	verb	I go; I walk (gehen)
+komm	verb	come! (to one person) (kommen)
+meiner	det	my; of my, to my (feminine); mine (mein)
+warten	verb	to wait
+kaufen	verb	to buy
+jeden	det	every, each (masculine object); everyone (jeder)
+fragen	verb	to ask
+gefunden	verb	found (past participle of finden)
+meisten	adj	most (die meisten = most people, most of them); am meisten = the most
+allein	adj	alone; by oneself; only
+welche	pron	which, which ones; some
+nehmen	verb	to take
+geh	verb	go! (to one person) (gehen)
+dafür	adv	for it, for that; in favour of it; in return
+paar	det	a few, some (ein paar = a few)
+bleiben	verb	to stay, to remain
+große	adj	big, large; tall; great (groß)
+recht	adj	right; quite, rather; recht haben = to be right
+schnell	adj	fast, quick; quickly
+hatten	verb	we/they had (haben)
+musst	verb	you must, you have to (müssen)
+sagt	verb	he/she/it says (sagen)
+spielen	verb	to play
+unsere	det	our (unser)
+gute	adj	good (gut)
+bringen	verb	to bring; to take (someone or something somewhere)
+darüber	adv	about it, about that; over it, above it
+sollen	verb	should, to be supposed to; to be said to
+gekauft	verb	bought (past participle of kaufen)
+dachte	verb	I/he/she/it thought (denken)
+brauchen	verb	to need; to take (time)
+genug	adv	enough
+gekommen	verb	come (past participle of kommen; ist gekommen = came, has come)
+könnten	verb	we/they could; might (können)
+etwa	adv	about, approximately; for example
+ganze	adj	whole, entire (ganz)
+scheint	verb	he/she/it seems; shines (scheinen)
+deinen	det	your (one person, informal; masculine object, plural dative) (dein)
+wohl	adv	probably; well (sich wohl fühlen = to feel well)
+vielen	det	many; vielen Dank = many thanks
+je	adv	ever; each, per; je … desto = the … the (je mehr, desto besser)
+liegt	verb	he/she/it lies; is located (liegen)
+groß	adj	big, large; tall; great
+gib	verb	give! (to one person) (geben)
+daran	adv	on it, at it; of it, about it (ich denke daran = I'm thinking of it)
+hören	verb	to hear; to listen
+darf	verb	I/he/she/it may, is allowed to (dürfen)
+gegangen	verb	gone; walked (past participle of gehen)
+ihrem	det	her; their; your (formal: Ihrem) (masculine/neuter dative)
+gefällt	verb	is pleasing; es gefällt mir = I like it (gefallen)
+passiert	verb	happens; happened (passieren)
+glücklich	adj	happy
+wahr	adj	true
+braucht	verb	he/she/it needs (brauchen)
+denke	verb	I think (denken)
+dabei	adv	with it, there, present; while doing so; yet, even though
+beschäftigt	adj	busy; employed
+ziemlich	adv	quite, rather, fairly
+schwer	adj	heavy; difficult, hard; serious (illness, injury)
+isst	verb	he/she/it eats; you eat (essen)
+einzige	adj	only, single (das einzige Kind = the only child) (einzig)
+hör	verb	listen! hear! (to one person) (hören); hör auf! = stop it!
+letzten	adj	last; latest (letzte)
+verstehen	verb	to understand
+spät	adj	late
+gegessen	verb	eaten (past participle of essen)
+bekannt	adj	well-known, famous; familiar
+wusste	verb	I/he/she/it knew (wissen)
+könnt	verb	you can (several people, informal) (können)
+kenne	verb	I know (a person or place) (kennen)
+reden	verb	to talk, to speak
+erste	adj	first
+trinken	verb	to drink
+bald	adv	soon
+hasse	verb	I hate (hassen)
+nimm	verb	take! (to one person) (nehmen)
+komme	verb	I come (kommen)
+stehen	verb	to stand; to be (written or placed); to suit (das steht dir = that suits you)
+gewesen	verb	been (past participle of sein)
+mache	verb	I do; I make (machen)
+großen	adj	big, large; tall; great (groß)
+sehe	verb	I see (sehen)
+solltest	verb	you should (sollen)
+bekommen	verb	to get, to receive (not "to become")
+machte	verb	I/he/she/it did; made (machen)
+leid	adj	es tut mir leid = I'm sorry; etwas leid sein = to be tired of something
+sag	verb	say! tell! (to one person) (sagen)
+lang	adj	long; for (zwei Jahre lang = for two years)
+erst	adv	only, not until (erst morgen = not until tomorrow); first
+spricht	verb	he/she/it speaks (sprechen)
+wünschte	verb	wished; ich wünschte = I wish (wünschen)
+fünf	num	five
+gefallen	verb	to please (es gefällt mir = I like it); fallen (past participle of fallen)
+nahm	verb	I/he/she/it took (nehmen)
+ersten	adj	first (erste)
+siehst	verb	you see; you look (sehen)
+müde	adj	tired
+kurz	adj	short; brief; briefly, for a moment
+genau	adj	exact; exactly
+zehn	num	ten
+weh	adj	sore, painful; weh tun = to hurt
+suche	verb	I look for, I'm looking for (suchen)
+jedoch	adv	however
+allen	pron	all, everyone (dative plural of alle)
+krank	adj	ill, sick
+bisschen	pron	a little, a bit (ein bisschen)
+manchmal	adv	sometimes
+hoch	adj	high, tall; up
+verloren	verb	lost (past participle of verlieren)
+verlassen	verb	to leave; to abandon; sich verlassen auf = to rely on
+denken	verb	to think
+bedeutet	verb	means (bedeuten)
+alte	adj	old (alt)
+hoffe	verb	I hope (hoffen)
+fertig	adj	finished, done; ready
+halte	verb	I hold; I stop; I think (ich halte es für gut = I consider it good) (halten)
+schreiben	verb	to write; to spell
+halten	verb	to hold; to keep; to stop; halten für = to consider
+gar	adv	at all (gar nicht = not at all; gar nichts = nothing at all); cooked
+suchen	verb	to look for, to search
+ganzen	adj	whole, entire (ganz)
+möchtest	verb	you would like (mögen)
+schwimmen	verb	to swim; to float
+kennen	verb	to know (a person or place), to be familiar with
+stand	verb	I/he/she/it stood; was written (stehen)
+früh	adj	early; morgen früh = tomorrow morning
+schlecht	adj	bad; badly; mir ist schlecht = I feel sick
+kleine	adj	small, little; short (klein)
+früher	adv	earlier; in the past, used to (früher war es besser = it used to be better)
+kamen	verb	we/they came (kommen)
+sondern	conj	but rather, but instead (nicht rot, sondern blau = not red but blue)
+los	adv	let's go!; loose, off; was ist los? = what's wrong?
+warst	verb	you were (sein)
+finde	verb	I find; I think (ich finde es gut = I think it's good) (finden)
+beiden	det	both; the two (beide)
+lasst	verb	let! leave! (to several people); you let (lassen)
+her	adv	here, towards the speaker (komm her = come here); ago (lange her = long ago)
+denen	pron	them, to them; whom, which (plural dative)
+sagten	verb	we/they said (sagen)
+esse	verb	I eat (essen)
+warte	verb	wait!; I wait (warten)
+wohnt	verb	he/she/it lives (in a place) (wohnen)
+langsam	adj	slow; slowly
+gleich	adv	in a moment, right away; same, equal
+hättest	verb	you would have; if you had (haben)
+nächsten	adj	next; nearest (nächste)
+welches	pron	which, which one (neuter)
+würden	verb	we/they would (werden)
+richtig	adj	right, correct; real; really, properly
+fand	verb	I/he/she/it found; thought (finden)
+neuen	adj	new (neu)
+bereits	adv	already
+getroffen	verb	met; hit (past participle of treffen)
+draußen	adv	outside, outdoors
+möglich	adj	possible
+heißt	verb	is called (er heißt Max = his name is Max); means (heißen)
+gegeben	verb	given (past participle of geben)
+magst	verb	you like (mögen)
+heiß	adj	hot
+stark	adj	strong; heavy (rain, traffic); strongly
+seien	verb	are, were, be (in reported speech) (sein)
+leicht	adj	light (not heavy); easy; slightly
+deiner	det	your; of your, to your (feminine); yours (one person, informal) (dein)
+wenig	adv	little, not much; ein wenig = a little
+geworden	verb	become (past participle of werden)
+könntest	verb	you could (können)
+versuchte	verb	I/he/she/it tried (versuchen)
+jede	det	every, each (feminine) (jeder)
+schlafen	verb	to sleep
+beide	det	both; the two
+arbeitet	verb	he/she/it works (arbeiten)
+eure	det	your (several people, informal) (euer)
+musste	verb	I/he/she/it had to (müssen)
+klein	adj	small, little; short (person)
+denkst	verb	you think (denken)
+fühle	verb	I feel (fühlen)
+sowohl	conj	both (sowohl A als auch B = both A and B)
+lieben	verb	to love; also: dear, kind (lieb)
+fährt	verb	he/she/it drives, goes, travels (fahren)
+neues	adj	new (neuter) (neu)
+vier	num	four
+fest	adj	firm, solid; tight; fixed; firmly
+oben	adv	up, above, at the top; upstairs
+begann	verb	I/he/she/it began (beginnen)
+x	num	-
+reich	adj	rich, wealthy
+guter	adj	good (masculine; also feminine dative) (gut)
+besten	adj	best (beste); am besten = best of all
+eigenen	adj	own (meine eigenen Kinder = my own children) (eigen)
+frei	adj	free; vacant, available; off work
+läuft	verb	he/she/it runs, walks; is on, is working (laufen)
+fiel	verb	I/he/she/it fell (fallen)
+weitere	adj	further, more, additional
+also	conj	so, therefore; well then (not "also")
+besteht	verb	exists; besteht aus = consists of; passes (an exam) (bestehen)
+keiner	pron	nobody, none; no, not any (feminine dative) (kein)
+geboren	adj	born
+kommst	verb	you come (kommen)
+sofort	adv	immediately, at once
+tat	verb	I/he/she/it did (tun)
+sonst	adv	otherwise, or else; else (sonst noch etwas? = anything else?); usually
+falsch	adj	wrong, incorrect; false, fake; wrongly
+raus	adv	out; get out!
+neu	adj	new
+benutzen	verb	to use
+sechs	num	six
+konnten	verb	we/they could, were able to (können)
+mehrere	det	several
+sogar	adv	even (sogar Kinder = even children)
+verstehe	verb	I understand (verstehen)
+kennst	verb	you know (a person or place) (kennen)
+eins	num	one (the number)
+trinkt	verb	he/she/it drinks (trinken)
+findet	verb	he/she/it finds; thinks (finden)
+zwar	adv	it's true (zwar …, aber … = admittedly …, but …); und zwar = namely
+machst	verb	you do; you make (machen)
+mögen	verb	to like; ich möchte = I would like
+geschrieben	verb	written (past participle of schreiben)
+würdest	verb	you would (werden)
+zeigen	verb	to show; to point
+gehst	verb	you go; you walk (gehen)
+jung	adj	young
+darin	adv	in it, in that; inside
+hört	verb	he/she/it hears, listens (hören)
+tragen	verb	to carry; to wear
+sucht	verb	he/she/it looks for (suchen)
+ziehen	verb	to pull; to move (to another place)
+zog	verb	I/he/she/it pulled; moved (to another place) (ziehen)
+versucht	verb	he/she/it tries; tried (versuchen)
+sage	verb	I say (sagen)
+jemanden	pron	someone, anyone (object form of jemand)
+wahrscheinlich	adv	probably; likely, probable
+gebracht	verb	brought; taken (past participle of bringen)
+wem	pron	whom, to whom, who (dative of wer)
+egal	adj	all the same (das ist mir egal = I don't care); no matter
+laufen	verb	to run; to walk; to be on, to work (of a film, machine)
+arbeite	verb	I work (arbeiten)
+verletzt	adj	injured, hurt
+befindet	verb	befindet sich = is located, is (befinden)
+setzte	verb	put, placed; setzte sich = sat down (setzen)
+statt	prep	instead of
+nächste	adj	next; nearest
+gegenüber	prep	opposite, across from; towards (a person)
+weniger	adv	less; fewer; minus
+manche	det	some (but not all); some people
+lebt	verb	he/she/it lives, is alive (leben)
+nun	adv	now; well
+unserer	det	our; of our, to our (feminine); ours (unser)
+jedes	det	every, each (neuter) (jeder)
+spielt	verb	he/she/it plays (spielen)
+sterben	verb	to die
+vorbei	adv	over, finished; past, by
+gewonnen	verb	won (past participle of gewinnen)
+fühlte	verb	I/he/she/it felt (fühlen)
+reisen	verb	to travel
+größte	adj	biggest, largest; greatest; tallest (groß)
+führte	verb	I/he/she/it led; ran, managed (führen)
+seines	det	of his; of its (masculine/neuter) (sein)
+bezeichnet	verb	calls, describes; called, described (bezeichnen)
+gelesen	verb	read (past participle of lesen)
+glaubt	verb	he/she/it believes, thinks (glauben)
+außer	prep	except, apart from
+ließ	verb	I/he/she/it let; left (lassen)
+süß	adj	sweet; cute
+nehme	verb	I take (nehmen)
+erinnern	verb	to remind; sich erinnern = to remember
+aufhören	verb	to stop, to quit
+rauchen	verb	to smoke
+angerufen	verb	called, phoned (past participle of anrufen)
+wollt	verb	you want (several people, informal) (wollen)
+kochen	verb	to cook; to boil; to make (tea, coffee)
+hielt	verb	I/he/she/it held; stopped; considered (halten)
+normalerweise	adv	normally, usually
+rot	adj	red
+völlig	adv	completely, totally
+führen	verb	to lead; to guide; to run (a business)
+häufig	adv	often, frequently; frequent, common
+erhalten	verb	to receive, to get; to preserve; received
+wichtig	adj	important
+überhaupt	adv	at all (überhaupt nicht = not at all); in general; anyway
+beste	adj	best (gut)
+hätten	verb	we/they would have; if we/they had (haben)
+gewinnen	verb	to win; to gain
+stimmt	verb	that's right; is correct, is true (stimmen)
+verrückt	adj	crazy, mad
+schau	verb	look! (to one person) (schauen)
+erwartet	verb	he/she/it expects; expected (erwarten)
+dorthin	adv	there, to that place
+holen	verb	to get, to fetch; to pick up
+besonders	adv	especially, particularly
+gewöhnlich	adv	usually; usual, ordinary
+selten	adj	rare; rarely, seldom
+gelernt	verb	learned; studied (past participle of lernen)
+kleinen	adj	small, little (klein)
+allerdings	adv	however, though; certainly, indeed
+glaubst	verb	you believe, you think (glauben)
+kaum	adv	hardly, barely
+niemals	adv	never
+anders	adv	different, differently; else (jemand anders = someone else)
+deinem	det	your, to your (one person, informal; masculine/neuter dative) (dein)
+hörte	verb	I/he/she/it heard; listened (hören)
+wen	pron	whom, who (object form of wer)
+verliebt	adj	in love
+hab	verb	I have (short for habe) (haben)
+tue	verb	I do (tun)
+zuhause	adv	at home
+klar	adj	clear; of course, sure
+handelt	verb	acts; es handelt sich um = it is about, it is a matter of (handeln)
+bringt	verb	he/she/it brings, takes (bringen)
+genannt	verb	called, named; mentioned (past participle of nennen)
+eher	adv	rather, more likely; sooner, earlier
+kennt	verb	he/she/it knows (a person or place) (kennen)
+gutes	adj	good (neuter) (gut)
+öffnen	verb	to open
+entfernt	adj	away, distant (10 km entfernt = 10 km away); removed
+dumm	adj	stupid, silly
+liest	verb	he/she/it reads; you read (lesen)
+überall	adv	everywhere
+fehlt	verb	is missing; er fehlt mir = I miss him (fehlen)
+tief	adj	deep; low; deeply
+ruhig	adj	quiet, calm; quietly, calmly; feel free to (frag ruhig = feel free to ask)
+dessen	pron	whose, of which (masculine/neuter)
+gleichen	adj	same; equal (gleich)
+alten	adj	old (alt)
+wieviel	det	how much, how many (old spelling of wie viel)
+sowie	conj	as well as; as soon as
+erzählt	verb	he/she/it tells; told (erzählen)
+brauchst	verb	you need (brauchen)
+guten	adj	good (guten Tag = hello, good day) (gut)
+wartet	verb	he/she/it waits (warten)
+tu	verb	do! (to one person) (tun)
+euer	det	your (several people, informal)
+fahre	verb	I drive, I go, I travel (fahren)
+leisten	verb	to achieve, to perform; sich etwas leisten = to afford something
+dreißig	num	thirty
+kaufe	verb	I buy (kaufen)
+bereit	adj	ready; willing
+trägt	verb	he/she/it carries; wears (tragen)
+erreichen	verb	to reach; to achieve; to catch (a train)
+einigen	det	some, a few (einige); sich einigen = to agree
+bleibt	verb	he/she/it stays, remains (bleiben)
+anderes	adj	other, different (neuter); etwas anderes = something else
+traurig	adj	sad
+wessen	pron	whose (in questions)
+trinke	verb	I drink (trinken)
+alleine	adv	alone; by oneself
+wert	adj	worth
+länger	adj	longer; for longer (lang)
+fallen	verb	to fall
+wohin	adv	where, to what place (wohin gehst du? = where are you going?)
+darum	adv	that's why, therefore; around it; about it
+acht	num	eight
+verdient	verb	he/she/it earns, deserves; earned, deserved (verdienen)
+schien	verb	seemed; shone (scheinen)
+fliegen	verb	to fly
+vermissen	verb	to miss (someone or something)
+fragte	verb	I/he/she/it asked (fragen)
+meines	det	of my (masculine/neuter) (mein)
+freue	verb	ich freue mich = I'm glad; ich freue mich auf = I look forward to (freuen)
+ernst	adj	serious; seriously
+herein	adv	in; come in!
+verwendet	verb	he/she/it uses; used (verwenden)
+nett	adj	nice, kind
+froh	adj	glad, happy
+danach	adv	after that, afterwards
+vorsichtig	adj	careful, cautious; carefully
+schwarz	adj	black
+zuvor	adv	before, previously
+singen	verb	to sing
+spreche	verb	I speak (sprechen)
+dagegen	adv	against it; on the other hand
+voller	prep	full of
+stellte	verb	I/he/she/it put, placed; stellte eine Frage = asked a question (stellen)
+hol	verb	get! fetch! (to one person) (holen)
+indem	conj	by doing (indem man übt = by practising)
+fuhr	verb	I/he/she/it drove, went, travelled (fahren)
+schwierig	adj	difficult, hard
+bring	verb	bring! take! (to one person) (bringen)
+lügen	verb	to lie, to tell lies
+leiden	verb	to suffer; jemanden leiden können = to like someone
+benutzt	verb	he/she/it uses; used (benutzen)
+wohne	verb	I live (in a place) (wohnen)
+las	verb	I/he/she/it read (past) (lesen)
+allem	pron	everything, all (dative of alles); vor allem = above all
+tanzen	verb	to dance
+ändern	verb	to change
+ihres	det	of her; of their; of your (formal: Ihres) (masculine/neuter)
+spiele	verb	I play (spielen)
+teilen	verb	to share; to divide
+zufrieden	adj	satisfied, content
+gingen	verb	we/they went; walked (gehen)
+sieben	num	seven
+leider	adv	unfortunately
+schöne	adj	beautiful, lovely, nice (schön)
+beibringen	verb	to teach (someone something)
+zeig	verb	show! (to one person) (zeigen)
+verschiedene	adj	different, various (verschieden)
+liebt	verb	he/she/it loves (lieben)
+gedacht	verb	thought (past participle of denken)
+rein	adv	in, into (short for herein/hinein); pure, clean
+schreibt	verb	he/she/it writes (schreiben)
+gleiche	adj	same; equal (gleich)
+versuche	verb	I try (versuchen)
+trug	verb	I/he/she/it carried; wore (tragen)
+passt	verb	fits; suits; das passt = that's fine (passen)
+nimmt	verb	he/she/it takes (nehmen)
+kostet	verb	costs (kosten)
+besucht	verb	he/she/it visits; visited (besuchen)
+verkauft	verb	he/she/it sells; sold (verkaufen)
+lebe	verb	I live, I am alive (leben)
+weinen	verb	to cry, to weep
+gehören	verb	to belong to; to be part of
+großer	adj	big, large; tall; great (masculine; also feminine dative) (groß)
+lächeln	verb	to smile
+wenige	det	few, not many
+gefährlich	adj	dangerous
+pro	prep	per (pro Tag = per day)
+all	det	all
+hilf	verb	help! (to one person) (helfen)
+möglicherweise	adv	possibly, perhaps
+gebe	verb	I give (geben)
+tot	adj	dead
+bleib	verb	stay! (to one person) (bleiben)
+wären	verb	we/they would be; if we/they were (sein)
+gestorben	verb	died (past participle of sterben)
+enttäuscht	adj	disappointed
+hierher	adv	here, to this place
+blieb	verb	I/he/she/it stayed, remained (bleiben)
+sprich	verb	speak! (to one person) (sprechen); in other words
+vertraut	adj	familiar; he/she/it trusts, trusted (vertrauen)
+klug	adj	clever, smart, wise
+denkt	verb	he/she/it thinks (denken)
+anderer	adj	other, different; another one
+rief	verb	I/he/she/it called, shouted (rufen)
+natürlich	adv	of course, naturally; natural
+jemals	adv	ever
+bat	verb	I/he/she/it asked for, requested (bitten)
+jedem	pron	everyone, to everyone; every, each (masculine/neuter dative) (jeder)
+solche	det	such, like that (solche Leute = such people)
+lag	verb	I/he/she/it lay; was located (liegen)
+hält	verb	he/she/it holds; stops; considers (halten)
+führt	verb	he/she/it leads; runs, manages (führen)
+beeilen	verb	sich beeilen = to hurry
+schwimmt	verb	he/she/it swims; floats (schwimmen)
+befinden	verb	sich befinden = to be located, to be (somewhere)
+direkt	adj	direct; directly, straight
+zufolge	prep	according to (placed after the noun: dem Bericht zufolge)
+gesprochen	verb	spoken (past participle of sprechen)
+lässt	verb	he/she/it lets, leaves; you let, leave (lassen)
+voll	adj	full; crowded; fully
+sieh	verb	look! see! (to one person) (sehen)
+regnet	verb	es regnet = it's raining (regnen)
+unten	adv	down, below, at the bottom; downstairs
+schuldig	adj	guilty; owing (ich bin dir etwas schuldig = I owe you something)
+sauber	adj	clean
+fing	verb	I/he/she/it caught (fangen); fing an = began (anfangen)
+schaffen	verb	to manage, to succeed in doing; to create
+wohnen	verb	to live (in a place)
+bekam	verb	I/he/she/it got, received (bekommen)
+gearbeitet	verb	worked (past participle of arbeiten)
+genommen	verb	taken (past participle of nehmen)
+klingt	verb	sounds (das klingt gut = that sounds good) (klingen)
+nötig	adj	necessary
+könntet	verb	you could (several people, informal) (können)
+zahlen	verb	to pay
+bestimmt	adv	definitely, surely; certain, particular
+ausruhen	verb	sich ausruhen = to rest
+mindestens	adv	at least
+zweiten	adj	second (zweite)
+kleiner	adj	smaller; small, little (klein)
+verschiedenen	adj	different, various (verschieden)
+daher	adv	therefore, that's why; from there
+europäischen	adj	European (europäisch)
+gebeten	verb	asked, requested (past participle of bitten)
+hingehen	verb	to go there
+rufen	verb	to call, to shout
+wütend	adj	angry, furious
+lief	verb	I/he/she/it ran, walked; was on, was working (laufen)
+nervös	adj	nervous
+werdet	verb	you will; you become, get (several people, informal) (werden)
+verstanden	verb	understood (past participle of verstehen)
+hart	adj	hard; tough
+niemandem	pron	nobody, to nobody (dative of niemand)
+besorgt	adj	worried, concerned
+brach	verb	I/he/she/it broke (brechen)
+höre	verb	I hear, I listen (hören)
+welcher	pron	which, which one (masculine)
+regnen	verb	to rain
+saß	verb	I/he/she/it sat (sitzen)
+miteinander	adv	with each other, together
+starb	verb	I/he/she/it died (sterben)
+nennen	verb	to call, to name; to mention
+trinkst	verb	you drink (trinken)
+zieh	verb	pull! (to one person) (ziehen); zieh dich an! = get dressed!
+gilt	verb	is valid, applies; gilt als = is considered (gelten)
+erledigen	verb	to take care of, to get done
+küssen	verb	to kiss
+bezahlen	verb	to pay, to pay for
+schmeckt	verb	tastes; das schmeckt mir = I like the taste (schmecken)

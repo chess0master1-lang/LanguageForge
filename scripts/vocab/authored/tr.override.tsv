@@ -1,0 +1,695 @@
+# tr: frequent words whose dictionary glosses lead with a rare, wrong or grammatical-description sense. Model-assisted for
+# LanguageForge, awaiting native-speaker review. These replace the dictionary entries for the listed words only.
+bir	num	one; a, an
+ve	conj	and
+o	pron	he, she, it; that
+için	prep	for; in order to; because of (comes after its word)
+çok	adv	very; much, many, a lot
+ne	pron	what; (ne … ne …) neither … nor
+onu	pron	him, her, it (object form of o)
+ben	pron	I
+bunu	pron	this (object form of bu)
+daha	adv	more (daha iyi: better); still, yet
+olduğunu	verb	that he/she/it is or was (olmak; used before 'know', 'say', 'think')
+kadar	prep	as … as, as much as; until, up to; about (comes after its word)
+değil	particle	not; is not (iyi değil: not good)
+bana	pron	to me, me (ben)
+iyi	adj	good; well, fine
+şey	noun	thing; um, well (filler word)
+onun	pron	his, her, its (o)
+mi	particle	makes a yes/no question (İyi mi?: Is it good?)
+mı	particle	makes a yes/no question (Sıcak mı?: Is it hot?)
+mu	particle	makes a yes/no question (Doğru mu?: Is it true?)
+mü	particle	makes a yes/no question (Güzel mü?: Is it beautiful?)
+her	det	every, each
+en	adv	most, the -est (en iyi: the best)
+sadece	adv	only, just
+hiç	adv	never, not at all; ever (in questions); none
+neden	adv	why; (noun) reason, cause
+gerçekten	adv	really, truly
+de	conj	also, too; in, at (as an ending: evde, at home); say! (demek)
+da	conj	also, too; in, at (as an ending: odada, in the room)
+burada	adv	here
+sana	pron	to you, you (sen)
+olarak	adv	as (öğretmen olarak: as a teacher)
+gibi	prep	like, as (comes after its word: senin gibi, like you)
+yardım	noun	help
+benim	pron	my, mine; it's me (ben)
+istiyorum	verb	I want (istemek)
+hakkında	prep	about, concerning (comes after its word)
+ona	pron	to him, to her, to it (o)
+ile	prep	with; by (transport); and (comes after its word)
+senin	pron	your, yours (one person, informal; sen)
+önce	adv	before; ago; first
+etti	verb	he/she/it did, made (etmek; used with nouns: yardım etti, helped)
+musun	particle	do you …?, are you …? (question word mu + you)
+misin	particle	are you …?, will you …? (question word mi + you)
+mısın	particle	are you …?, will you …? (question word mı + you)
+musunuz	particle	do you …?, are you …? (question word mu + you, plural or polite)
+miyim	particle	am I …?, shall I …? (question word mi + I)
+nasıl	adv	how; what kind of
+onlar	pron	they; those
+beni	pron	me (object form of ben)
+biz	pron	we
+fazla	adj	too much, too many; more, extra
+sonra	adv	later, then; after
+zorunda	adj	obliged to, having to (gitmek zorunda: has to go)
+sen	pron	you (one person, informal)
+şeyi	noun	the thing (object form of şey)
+seni	pron	you (object form of sen)
+bunun	pron	of this, this one's (bu)
+biraz	adv	a little, a bit, some
+olan	verb	who is, which is; the one that is (olmak)
+üç	num	three
+hâlâ	adv	still
+hala	adv	still (also spelled hâlâ); (noun) aunt, father's sister
+gün	noun	day
+lütfen	adv	please
+geri	adv	back, backwards; (noun) the rest
+hiçbir	det	no, not any (hiçbir şey: nothing)
+başka	adj	other, another, different; else
+ama	conj	but
+oldu	verb	it happened, became; was (olmak); OK, done
+iki	num	two
+etmek	verb	to do, to make (used with nouns: yardım etmek, to help)
+tek	adj	only, single, sole
+asla	adv	never
+olacak	verb	will be, will happen, will become (olmak)
+biliyorum	verb	I know (bilmek)
+birlikte	adv	together
+şekilde	noun	in a … way (bu şekilde: in this way; şekil)
+kim	pron	who
+verdi	verb	he/she/it gave (vermek)
+uzun	adj	long; tall
+birkaç	det	a few, several
+gece	noun	night; at night
+izin	noun	permission; leave, time off
+olmak	verb	to be; to become; to happen
+veya	conj	or
+kişi	noun	person
+güzel	adj	beautiful, nice, good
+bize	pron	to us, us (biz)
+yıl	noun	year
+bütün	det	all, whole
+son	adj	last, final; (noun) end
+yemek	noun	food, meal; (verb) to eat
+tekrar	adv	again; (noun) repetition
+eve	adv	home, to the house (ev)
+doğru	adj	right, correct, true; straight; towards
+hafta	noun	week
+nerede	adv	where
+az	det	little, few, not much
+kız	noun	girl; daughter
+yaptı	verb	he/she/it did, made (yapmak)
+sık	adv	often (sık sık); (adj) frequent, dense
+saat	noun	hour; clock, watch; time, o'clock
+orada	adv	there
+oldukça	adv	quite, rather, fairly
+gitti	verb	he/she/it went, left (gitmek)
+biri	pron	someone, somebody; one of them
+olduğu	verb	that he/she/it is or was; which he/she/it is (olmak)
+tarafından	prep	by (who did it: polis tarafından, by the police)
+bazı	det	some, certain
+artık	adv	now, from now on; (not) any more; (noun) leftover
+tüm	det	all, whole
+olabilir	verb	maybe, it's possible; can be, may be (olmak)
+aynı	adj	same
+aldı	verb	he/she/it took, got, bought (almak)
+satın	adv	used in satın almak: to buy
+geçen	adj	last, past (geçen hafta: last week)
+herhangi	det	any (herhangi bir: any, whichever)
+vardı	verb	there was, there were; had (var); he/she/it arrived (varmak)
+onları	pron	them (object form of onlar)
+şu	det	that, this (pointing at something)
+yer	noun	place; ground, floor; seat
+kötü	adj	bad; badly
+birçok	det	many, a lot of
+ya	particle	what about …?, what if …?; (ya … ya …) either … or; adds emphasis
+kendi	pron	own (kendi evim: my own house); self
+tam	adj	full, complete; (adv) exactly, just
+herkes	pron	everybody, everyone
+kimse	pron	nobody (with a negative verb); anybody
+onların	pron	their, theirs (onlar)
+ediyorum	verb	I do, I am doing (etmek; used with nouns: teşekkür ediyorum, I thank you)
+geldi	verb	he/she/it came, arrived (gelmek)
+evde	adv	at home, in the house (ev)
+para	noun	money
+diğer	adj	other
+hem	conj	both (hem … hem …: both … and …); besides
+kez	noun	time, occasion (iki kez: twice)
+ilk	adj	first
+zor	adj	difficult, hard
+istedi	verb	he/she/it wanted, asked for (istemek)
+bile	adv	even (comes after its word: ben bile, even I)
+zaten	adv	already; anyway, in any case
+kabul	noun	acceptance (kabul etmek: to accept)
+geç	adj	late
+buraya	adv	here, to this place
+önemli	adj	important
+merak	noun	curiosity; worry (merak etmek: to wonder, to worry)
+hemen	adv	immediately, right away
+onlara	pron	to them, them (onlar)
+henüz	adv	yet (henüz değil: not yet); just now
+ki	conj	that (biliyorum ki: I know that); so … that
+sahip	noun	owner (sahip olmak: to have, to own)
+karar	noun	decision
+neredeyse	adv	almost, nearly
+yemeği	noun	the food, the meal (object form); his/her meal (yemek)
+akşam	noun	evening; in the evening
+emin	adj	sure, certain
+bizim	pron	our, ours (biz)
+başladı	verb	he/she/it started, began (başlamak)
+bilmiyorum	verb	I don't know (bilmek)
+erkek	noun	man, male; boy
+üzerinde	prep	on, on top of, over (comes after its word)
+devam	noun	continuation (devam etmek: to continue)
+ister	verb	he/she/it wants (istemek); (ister … ister …) whether … or
+içinde	prep	in, inside, within (comes after its word)
+ancak	conj	but, however; (adv) only, just
+söyle	verb	say!, tell! (söylemek)
+yanlış	adj	wrong, incorrect; (noun) mistake
+farklı	adj	different
+yapmayı	verb	doing, to do (object form: yapmayı severim, I like doing; yapmak)
+yaklaşık	adv	about, approximately
+on	num	ten
+eski	adj	old (of things); former
+süre	noun	period of time, duration
+erken	adj	early
+sanmıyorum	verb	I don't think so (sanmak)
+şarkı	noun	song
+sorun	noun	problem
+ziyaret	noun	visit (ziyaret etmek: to visit)
+fakat	conj	but, however
+olur	verb	it happens, becomes, will be (olmak); OK, all right
+günü	noun	the day (object form); day of (pazar günü: on Sunday; gün)
+kesinlikle	adv	definitely, certainly, absolutely
+karşı	prep	against, towards; opposite, across from
+istemiyor	verb	he/she/it doesn't want (istemek)
+gelecek	noun	future; next (gelecek hafta: next week); will come (gelmek)
+başına	prep	per, each (kişi başına: per person); to his/her head (baş)
+sabah	noun	morning; in the morning
+yapacak	verb	he/she/it will do, will make (yapmak)
+dışarı	adv	out, outside
+yalnız	adj	alone, lonely; (adv) only
+kaç	det	how many (saat kaç?: what time is it?)
+hazır	adj	ready
+meşgul	adj	busy
+oraya	adv	there, to that place
+kısa	adj	short
+nedir	pron	what is …? (ne)
+yalan	noun	lie, untruth (yalan söylemek: to lie)
+çocuk	noun	child, kid
+hızlı	adj	fast, quick
+konuşmak	verb	to speak, to talk
+yaptım	verb	I did, I made (yapmak)
+kolay	adj	easy
+çoğu	det	most, most of
+beri	prep	since (dünden beri: since yesterday)
+kaldı	verb	he/she/it stayed, remained, was left (kalmak)
+ettim	verb	I did, I made (etmek; used with nouns: kabul ettim, I accepted)
+fark	noun	difference (fark etmek: to notice)
+yardımcı	noun	helper, assistant (yardımcı olmak: to help)
+bence	adv	in my opinion, I think
+göre	prep	according to (bana göre: in my opinion); compared to
+et	noun	meat; (verb) do! (etmek)
+dakika	noun	minute
+bilmek	verb	to know
+işe	noun	to work (işe gitmek: to go to work; iş)
+seyahat	noun	travel, trip, journey
+benden	pron	from me; than me (ben)
+gördüm	verb	I saw (görmek)
+gereken	adj	necessary, needed (gerekmek)
+boyunca	prep	along; throughout, during (yol boyunca: along the road)
+böyle	adv	like this, such, so
+çocuklar	noun	children (çocuk)
+gelen	adj	coming, who comes or came (gelmek)
+ver	verb	give! (vermek)
+ilgili	adj	related to, about (ile ilgili: about); interested
+açık	adj	open; on (switched on); clear; light (colour)
+sever	verb	he/she/it likes, loves (sevmek)
+bizi	pron	us (object form of biz)
+genç	adj	young; (noun) young person
+ay	noun	month; moon
+şeyler	noun	things (şey)
+insan	noun	person, human being
+ondan	pron	from him, from her, from it; than him/her/it (o)
+yaşlı	adj	old, elderly (of people)
+dünya	noun	world; Earth
+cevap	noun	answer, reply
+nefret	noun	hatred, hate (nefret etmek: to hate)
+okula	noun	to school (okul)
+gerçek	adj	real, true; (noun) truth, fact
+arasında	prep	between, among (comes after its word)
+seviyorum	verb	I love, I like (sevmek)
+tane	noun	piece, item (used in counting: üç tane, three of them); grain
+yüksek	adj	high; loud
+öldü	verb	he/she/it died (ölmek)
+eder	verb	he/she/it does, makes (etmek; used with nouns: yardım eder, helps)
+harika	adj	great, wonderful
+öğle	noun	noon, midday
+tür	noun	kind, type, sort; species
+yeterince	adv	enough, sufficiently
+anda	noun	at the moment (şu anda: right now; an)
+ederim	verb	I do, I make (etmek; teşekkür ederim: thank you)
+üzgünüm	verb	I'm sorry; I'm sad (üzgün)
+söz	noun	word, remark; promise
+polis	noun	police; police officer
+öğleden	noun	from noon (öğleden sonra: in the afternoon; öğle)
+pek	adv	very; (not) very much (pek iyi değil: not very good)
+geliyor	verb	he/she/it is coming (gelmek)
+terk	noun	leaving, abandoning (terk etmek: to leave, to abandon)
+öyle	adv	like that, so, such
+çıktı	verb	he/she/it went out, came out, left (çıkmak); (noun) output, printout
+insanlar	noun	people (insan)
+arkadaşı	noun	his/her friend; the friend (object form; arkadaş)
+yerde	noun	on the ground, on the floor; in a place (yer)
+zengin	adj	rich, wealthy
+dan	particle	-
+te	particle	-
+yakında	adv	soon; nearby
+kontrol	noun	control, check (kontrol etmek: to check)
+seviyor	verb	he/she/it loves, likes (sevmek)
+sonunda	adv	finally, in the end; at the end of
+babam	noun	my father (baba)
+nereye	adv	where, where to
+size	pron	to you, you (siz; plural or polite)
+etmeyi	verb	doing, to do (object form; used with nouns: yardım etmeyi, helping; etmek)
+istedim	verb	I wanted, I asked for (istemek)
+ikna	noun	persuasion (ikna etmek: to persuade)
+sürü	noun	herd, flock; a lot (bir sürü: lots of)
+yiyecek	noun	food; (verb) he/she/it will eat (yemek)
+yol	noun	road, way, path
+aslında	adv	actually, in fact
+dört	num	four
+sizin	pron	your, yours (siz; plural or polite)
+yoksa	conj	or (in questions: çay mı yoksa kahve mi?); or else, otherwise
+kahve	noun	coffee
+olup	verb	being, becoming and … (olmak; joins to the next verb)
+severim	verb	I like, I love (sevmek)
+kimin	pron	whose (kim)
+beş	num	five
+hangi	det	which
+gelir	verb	he/she/it comes (gelmek); (noun) income
+aptal	adj	stupid; (noun) fool
+hata	noun	mistake, error
+kitabı	noun	the book (object form); his/her book (kitap)
+yere	noun	to the ground; to a place (yer)
+dikkatli	adj	careful
+hasta	adj	sick, ill; (noun) patient
+güçlü	adj	strong, powerful
+buna	pron	to this, this (bu)
+bazen	adv	sometimes
+şeyin	noun	of the thing (şey)
+ciddi	adj	serious
+özellikle	adv	especially, particularly
+ihtiyacı	noun	his/her need (ihtiyacı var: he/she needs; ihtiyaç)
+telefon	noun	telephone, phone
+hayal	noun	dream, imagination (hayal etmek: to imagine)
+dair	prep	about, concerning (comes after its word)
+yapmam	verb	I don't do, I won't do (yapmak); my doing
+konusunda	prep	about, on the subject of (konu)
+işi	noun	the work, the job (object form); his/her job (iş)
+hareket	noun	movement, action
+niçin	adv	why, what for
+teşekkür	noun	thanks (teşekkür etmek: to thank)
+film	noun	film, movie
+soru	noun	question
+uygun	adj	suitable, appropriate; convenient
+dedi	verb	he/she/it said (demek)
+değilsin	verb	you are not (değil)
+değildir	verb	he/she/it is not (değil)
+değilim	verb	I am not (değil)
+değiliz	verb	we are not (değil)
+yaptığı	verb	that he/she/it did or does; what he/she did (yapmak)
+verdim	verb	I gave (vermek)
+yaşında	adj	years old (on yaşında: ten years old; yaş)
+yeterli	adj	enough, sufficient
+yeniden	adv	again, once more
+kardeşim	noun	my brother, my sister (kardeş)
+istemedi	verb	he/she/it didn't want (istemek)
+sorunu	noun	the problem (object form); his/her problem (sorun)
+otuz	num	thirty
+ikisi	pron	the two of them, both (iki)
+nedeniyle	prep	because of, due to (comes after its word)
+yapar	verb	he/she/it does, makes (yapmak)
+ilginç	adj	interesting
+köpek	noun	dog
+aç	adj	hungry; (verb) open! (açmak)
+şehir	noun	city
+zamanı	noun	the time (object form); time of, time for (zaman)
+ödünç	adj	borrowed, on loan (ödünç almak: to borrow; ödünç vermek: to lend)
+kapıyı	noun	the door (object form of kapı)
+yerine	prep	instead of; to its place (yer)
+gördü	verb	he/she/it saw (görmek)
+rahatsız	adj	uncomfortable; unwell (rahatsız etmek: to disturb)
+mümkün	adj	possible
+dans	noun	dance (dans etmek: to dance)
+davet	noun	invitation (davet etmek: to invite)
+ana	adj	main; (noun) mother
+vermek	verb	to give
+tavsiye	noun	advice, recommendation
+arkadaş	noun	friend
+balık	noun	fish
+yedi	num	seven; (verb) he/she/it ate (yemek)
+hoş	adj	nice, pleasant
+ortaya	noun	to the middle (ortaya çıkmak: to appear, to come to light; orta)
+hepsi	pron	all of them, all of it
+boş	adj	empty; free, vacant
+yaşamak	verb	to live
+olsa	verb	if it were, if there were (olmak)
+siz	pron	you (plural or polite)
+edecek	verb	he/she/it will do, will make (etmek; used with nouns: yardım edecek, will help)
+fikir	noun	idea, opinion
+dikkat	noun	attention, care; careful! (dikkat etmek: to pay attention)
+geçti	verb	he/she/it passed, went by (geçmek)
+kalmak	verb	to stay, to remain; to be left
+ifade	noun	expression, statement (ifade etmek: to express)
+inşa	noun	building, construction (inşa etmek: to build)
+tercih	noun	preference, choice (tercih etmek: to prefer)
+göz	noun	eye
+altında	prep	under, below (comes after its word)
+annem	noun	my mother (anne)
+kendine	pron	to himself, to herself, to yourself (kendi)
+gider	verb	he/she/it goes (gitmek); (noun) expense
+yine	adv	again; still, even so
+eden	verb	who does, doing (etmek; used with nouns: yardım eden, who helps)
+el	noun	hand
+hale	noun	to a state, into a condition (bu hale: into this state; hal)
+oldum	verb	I became, I was (olmak)
+akıllı	adj	smart, clever, intelligent
+alır	verb	he/she/it takes, gets, buys (almak)
+benzer	adj	similar, alike
+ikinci	adj	second (2nd)
+yerel	adj	local
+çalışıyorum	verb	I am working, I work; I am studying (çalışmak)
+gittim	verb	I went (gitmek)
+memnun	adj	pleased, glad, satisfied
+doğum	noun	birth (doğum günü: birthday)
+resmi	adj	official, formal; (noun) the picture (object form of resim)
+dışında	prep	outside; except for, apart from (comes after its word)
+anlamına	noun	to the meaning of (anlamına gelmek: to mean; anlam)
+yaygın	adj	common, widespread
+evi	noun	the house (object form); his/her house (ev)
+olursa	verb	if it happens, if it is (olmak)
+üzere	prep	about to (gitmek üzere: about to leave); in order to
+adı	noun	his/her/its name (ad)
+sıra	noun	turn; row, line, queue; order; school desk
+dahil	adj	included, including
+dil	noun	language; tongue
+hayat	noun	life
+bundan	pron	from this; than this (bu)
+sizi	pron	you (object form of siz; plural or polite)
+buradan	adv	from here
+hepimiz	pron	all of us
+yanında	prep	next to, beside; with (comes after its word)
+okulda	noun	at school (okul)
+istemedim	verb	I didn't want (istemek)
+hayatta	adj	alive; in life (hayat); (adv) never, no way
+yapan	verb	who does, who makes; the one who did it (yapmak)
+sırasında	prep	during (comes after its word)
+dünyanın	noun	of the world, the world's (dünya)
+nereden	adv	from where, where from
+yolu	noun	the road, the way (object form); way of (yol)
+tehlikeli	adj	dangerous
+takip	noun	following, pursuit (takip etmek: to follow)
+gitmeyi	verb	going, to go (object form: gitmeyi severim, I like going; gitmek)
+kardeşi	noun	his/her brother or sister; the sibling (object form; kardeş)
+açtı	verb	he/she/it opened, turned on (açmak)
+ettin	verb	you did, you made (etmek; used with nouns: yardım ettin, you helped)
+bilim	noun	science
+senden	pron	from you; than you (sen)
+zamanında	adv	on time, in time; in the time of
+baktı	verb	he/she/it looked (bakmak)
+altı	num	six; its underside, the bottom of (alt)
+televizyon	noun	television
+müzik	noun	music
+kuzey	noun	north
+ara	noun	break, pause; gap, space between; (verb) call!, look for! (aramak)
+önünde	prep	in front of (comes after its word)
+tenis	noun	tennis
+yap	verb	do!, make! (yapmak)
+sonu	noun	the end of, its end (son)
+pazar	noun	Sunday; market
+garip	adj	strange, odd
+siyah	adj	black
+bunlar	pron	these (bu)
+beyaz	adj	white
+gösterdi	verb	he/she/it showed (göstermek)
+savaş	noun	war
+sevmiyorum	verb	I don't like, I don't love (sevmek)
+nadiren	adv	rarely, seldom
+normal	adj	normal
+güvenli	adj	safe, secure
+hikaye	noun	story (also spelled hikâye)
+bilgi	noun	information, knowledge
+sınıf	noun	class; classroom
+ülke	noun	country
+parayı	noun	the money (object form of para)
+ol	verb	be!, become! (olmak)
+konuşur	verb	he/she/it speaks, talks (konuşmak)
+olmadı	verb	it didn't happen, wasn't, didn't work out (olmak)
+korkunç	adj	terrible, awful; scary
+gördün	verb	you saw (görmek)
+masanın	noun	of the table, the table's (masa)
+konuşuyor	verb	he/she/it is speaking, talking (konuşmak)
+değer	noun	value, worth; (verb) it is worth it (değmek)
+deli	adj	crazy, mad
+bilir	verb	he/she/it knows (bilmek)
+çıkmak	verb	to go out, to come out, to leave; to go up
+başıma	noun	to my head; to me (başıma geldi: it happened to me; baş)
+bulmak	verb	to find
+parası	noun	his/her money (para)
+zarar	noun	harm, damage; loss
+üst	noun	top, upper part; (adj) upper
+yerinde	noun	in its place, in place of (yer); (adj) appropriate
+aşırı	adj	excessive, extreme; (adv) extremely, too
+yılında	noun	in the year … (2020 yılında: in 2020; yıl)
+çünkü	conj	because
+buldu	verb	he/she/it found (bulmak)
+özür	noun	apology (özür dilemek: to apologise)
+yüz	num	hundred; (noun) face
+aşık	adj	in love (also spelled âşık; aşık olmak: to fall in love)
+iddia	noun	claim; bet (iddia etmek: to claim)
+bebek	noun	baby; doll
+evli	adj	married
+şans	noun	luck; chance
+eğlenceli	adj	fun, entertaining
+ölü	adj	dead; (noun) dead person
+olma	noun	being, becoming (olmak); (verb) don't be!
+kayak	noun	skiing; ski
+itiraf	noun	confession (itiraf etmek: to confess, to admit)
+komik	adj	funny
+dolar	noun	dollar
+kırmızı	adj	red
+kedi	noun	cat
+tamir	noun	repair (tamir etmek: to repair, to fix)
+mektubu	noun	the letter (object form); his/her letter (mektup)
+buldum	verb	I found; I've got it! (bulmak)
+sarhoş	adj	drunk
+içki	noun	alcoholic drink, alcohol
+ulusal	adj	national
+meydana	noun	to the square (meydana gelmek: to happen, to occur; meydan)
+ardından	prep	after, following (comes after its word)
+sessiz	adj	quiet, silent
+başarısız	adj	unsuccessful, failed
+ettiler	verb	they did, they made (etmek; used with nouns: kabul ettiler, they accepted)
+gideceğim	verb	I will go (gitmek)
+popüler	adj	popular
+gidecek	verb	he/she/it will go (gitmek)
+köpeği	noun	the dog (object form); his/her dog (köpek)
+kaza	noun	accident, crash
+yavaş	adj	slow; slowly
+paraya	noun	to the money, money (paraya ihtiyacım var: I need money; para)
+içeri	adv	in, inside
+çoğunlukla	adv	mostly, usually
+tahmin	noun	guess, estimate, forecast (tahmin etmek: to guess)
+alacağım	verb	I will take, get, buy (almak)
+yabancı	noun	foreigner, stranger; (adj) foreign
+bira	noun	beer
+dolayı	prep	because of, due to (bundan dolayı: because of this)
+çeşitli	adj	various, different kinds of
+derece	noun	degree; level, grade
+hep	adv	always; all
+olun	verb	be!, become! (to several people or polite; olmak)
+babası	noun	his/her father (baba)
+önümüzdeki	adj	next, coming (önümüzdeki hafta: next week)
+anlamıyorum	verb	I don't understand (anlamak)
+ait	prep	belonging to (bana ait: belonging to me)
+alıyor	verb	he/she/it is taking, getting, buying (almak)
+bırak	verb	leave it!, let go!, stop! (bırakmak)
+onlardan	pron	from them; than them (onlar)
+verir	verb	he/she/it gives (vermek)
+evine	noun	to his/her house, to your house (ev)
+birisi	pron	someone, somebody
+önceden	adv	beforehand, in advance; previously
+sıkı	adj	tight, firm; strict; hard (sıkı çalışmak: to work hard)
+edin	verb	do!, make! (to several people or polite; etmek; used with nouns)
+üzerine	prep	onto, on; about, on the subject of (comes after its word)
+merkezi	noun	centre of (şehir merkezi: city centre; merkez); (adj) central
+vakit	noun	time
+parti	noun	party (celebration); political party
+konuşma	noun	talk, conversation, speech; (verb) don't talk! (konuşmak)
+bağlı	adj	tied, connected; depending on (sana bağlı: it depends on you)
+öğrenciler	noun	students (öğrenci)
+dolu	adj	full; (noun) hail
+ağır	adj	heavy; serious, severe; slow
+günde	adv	per day, a day (günde iki kez: twice a day; gün)
+teklif	noun	offer, proposal, suggestion
+bilgisayar	noun	computer
+alan	noun	area, field, space; (verb) who takes or buys (almak)
+hak	noun	right (what you are entitled to); justice
+dünyada	noun	in the world (dünya)
+kendim	pron	myself
+temiz	adj	clean
+oyun	noun	game; play (theatre)
+çift	noun	pair, couple; (adj) double, even (number)
+elma	noun	apple
+geleni	verb	the one who comes or came (object form of gelen; gelmek)
+sebep	noun	reason, cause
+arabasını	noun	his/her car (object form; araba)
+aptalca	adj	stupid, silly, foolish
+konuşmayı	noun	speaking, talking; the conversation, the speech (object form; konuşma)
+suyu	noun	the water (object form); juice of (elma suyu: apple juice; su)
+olmayan	verb	who is not, which is not; without, not having (olmak)
+hatta	adv	even, in fact
+girdi	verb	he/she/it entered, went in (girmek); (noun) input
+olsun	verb	let it be, may it be (olmak); never mind, that's OK
+edeceğim	verb	I will do, I will make (etmek; used with nouns: yardım edeceğim, I will help)
+hediye	noun	gift, present
+şaka	noun	joke
+kilo	noun	kilo, kilogram; weight (kilo almak: to gain weight)
+yaşayan	verb	living, who lives (yaşamak)
+kamp	noun	camp, camping
+yurt	noun	dormitory, student hostel; homeland; yurt (tent)
+unutma	verb	don't forget! (unutmak); (noun) forgetting
+al	verb	take!, get!, buy! (almak); (adj) red
+şiddetli	adj	severe, violent, intense
+verici	noun	transmitter; donor; (adj) giving (heyecan verici: exciting)
+durumu	noun	the situation (object form); his/her/its condition (durum)
+çocukların	noun	of the children, the children's; your children (çocuk)
+etme	verb	don't do! (etmek; used with nouns: merak etme, don't worry); (noun) doing
+sigara	noun	cigarette
+acı	noun	pain; (adj) hot, spicy; bitter
+hızla	adv	quickly, fast
+sene	noun	year
+açıkça	adv	clearly, openly
+sonraki	adj	next, following
+canlı	adj	alive, living; lively; live (broadcast)
+dik	adj	steep; upright, vertical
+alt	noun	bottom, lower part; (adj) lower
+elde	noun	in the hand (elde etmek: to get, to obtain; el)
+hayvanlar	noun	animals (hayvan)
+edilir	verb	is done, is made (edilmek; used with nouns: kabul edilir, is accepted)
+ihtiyaç	noun	need
+uluslararası	adj	international
+ise	conj	as for (ben ise: as for me); if (is)
+birinin	pron	someone's (biri)
+spor	noun	sport, exercise
+ekim	noun	October; sowing, planting
+yapma	verb	don't do it!, don't! (yapmak); (noun) doing, making; (adj) artificial
+söyler	verb	he/she/it says, tells (söylemek)
+yeri	noun	the place (object form); his/her/its place (yer)
+tuhaf	adj	strange, weird, odd
+olmaz	verb	no, that won't do; it doesn't happen, isn't possible (olmak)
+ayakta	adv	standing, on one's feet
+kapalı	adj	closed, shut; off (switched off); overcast
+acele	noun	hurry, rush (acele etmek: to hurry)
+bardak	noun	glass, cup (for drinking)
+neler	pron	what, what things (plural of ne)
+geriye	adv	back, backwards
+geldim	verb	I came, I have arrived (gelmek)
+telefonu	noun	the phone (object form); his/her phone (telefon)
+etrafında	prep	around (comes after its word)
+düşük	adj	low
+orta	noun	middle, centre; (adj) medium, average
+beklemek	verb	to wait, to wait for; to expect
+durum	noun	situation, condition, state
+defa	noun	time, occasion (üç defa: three times)
+uyuyor	verb	he/she/it is sleeping (uyumak); it fits, matches (uymak)
+sevmez	verb	he/she/it doesn't like, doesn't love (sevmek)
+rica	noun	request (rica ederim: you're welcome)
+çocuğu	noun	the child (object form); his/her child (çocuk)
+yaparım	verb	I do, I make; I'll do it (yapmak)
+ödeme	noun	payment
+çekici	adj	attractive; (noun) tow truck
+gitme	verb	don't go! (gitmek); (noun) going
+arabası	noun	his/her car (araba)
+kelime	noun	word
+şeker	noun	sugar; sweet, candy; (adj) cute, sweet
+yüzde	noun	percent (yüzde on: ten percent); on the face (yüz)
+yirmi	num	twenty
+şarap	noun	wine
+gerekli	adj	necessary, needed
+belli	adj	clear, obvious; certain, particular
+sürekli	adv	constantly, all the time; (adj) continuous
+geniş	adj	wide, broad, spacious
+deniz	noun	sea
+heyecan	noun	excitement
+yaşam	noun	life
+araç	noun	vehicle; tool, means
+bilinen	adj	known, well-known
+sağlıklı	adj	healthy
+emekli	adj	retired; (noun) retired person
+üstünde	prep	on, on top of, above (comes after its word)
+bitti	verb	it's over, finished, ended (bitmek)
+mesaj	noun	message, text message
+okumak	verb	to read; to study (at a school or university)
+hatalı	adj	wrong, faulty, mistaken
+çalışır	verb	he/she/it works; studies (çalışmak)
+şanslı	adj	lucky
+kızı	noun	his/her daughter; the girl (object form; kız)
+temel	adj	basic, fundamental; (noun) foundation, basis
+toplantı	noun	meeting
+sence	adv	in your opinion, do you think?
+günlük	adj	daily; (noun) diary
+tamam	interj	OK, all right; (adj) complete
+güvende	adj	safe, in safety
+verin	verb	give! (to several people or polite; vermek)
+söyleme	verb	don't say!, don't tell! (söylemek); (noun) saying
+ses	noun	sound, noise; voice
+arabayı	noun	the car (object form of araba)
+cümle	noun	sentence
+zevk	noun	pleasure, enjoyment; taste
+trafik	noun	traffic
+iç	noun	inside, interior; (adj) inner; (verb) drink! (içmek)
+sağ	adj	right (side); alive (sağ ol: thanks)
+iptal	noun	cancellation (iptal etmek: to cancel)
+sona	noun	to the end (sona ermek: to come to an end; son)
+genel	adj	general
+haline	noun	into, to the state of (haline gelmek: to become; hal)
+ışık	noun	light
+aşağı	adv	down, downwards; (adj) lower
+geleneksel	adj	traditional
+vahşi	adj	wild, savage
+dürüst	adj	honest
+fikrim	noun	my idea, my opinion (hiçbir fikrim yok: I have no idea; fikir)
+şikayet	noun	complaint (also spelled şikâyet; şikayet etmek: to complain)
+sıkıcı	adj	boring
+sordum	verb	I asked (sormak)
+oyunu	noun	the game (object form); game of; his/her game (oyun)
+kalan	adj	remaining, left over; (noun) the rest
+bizden	pron	from us; than us (biz)
+kavga	noun	fight, quarrel
+süt	noun	milk
+giden	verb	going, who goes or went (gitmek)
+ayrılmak	verb	to leave; to separate, to break up
+kan	noun	blood
+sahibi	noun	the owner of, its owner (sahip)
+çıkar	verb	he/she/it goes out, comes out (çıkmak); take off!, take out! (çıkarmak)
+futbol	noun	football, soccer
+izlemek	verb	to watch; to follow
+yapmaz	verb	he/she/it doesn't do, won't do (yapmak)
+verecek	verb	he/she/it will give (vermek)
+anlama	noun	understanding (anlamak); to the meaning (anlam)
+nedeni	noun	the reason for, its reason (neden)
+verebilir	verb	he/she/it can give, may give (vermek)
+bin	num	thousand; (verb) get on!, get in! (binmek)
+sürer	verb	it lasts, takes (time); he/she drives (sürmek)
+üniversite	noun	university
+takım	noun	team; set; suit
+an	noun	moment, instant
+bitirmek	verb	to finish, to complete
+bitirir	verb	he/she/it finishes (bitirmek)
+bitiren	verb	who finishes, finishing (bitirmek)
+kaybol	verb	get lost! (kaybolmak)
+rezil	adj	disgraceful, shameful

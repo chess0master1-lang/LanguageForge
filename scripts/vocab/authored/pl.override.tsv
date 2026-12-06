@@ -1,6 +1,5 @@
 # pl: very common words whose dictionary glosses lead with a rare or grammatical-description sense. Authored for
 # LanguageForge, awaiting native-speaker review. These replace the dictionary entries for the listed words only.
-to	pron	this, it; that's
 z	prep	with; from, out of
 w	prep	in, at
 na	prep	on, onto; at; for
@@ -8,7 +7,689 @@ do	prep	to, into; until
 co	pron	what; every (co tydzień = every week)
 jak	adv	how; as, like
 i	conj	and
-mi	pron	(to) me (short dative of ja)
 o	prep	about; at (o piątej = at five)
-za	prep	behind; for (in exchange); too (za dużo = too much)
-jestem	verb	I am (form of być, to be); here! (answering a roll call)
+się	pron	oneself (myję się = I wash myself); part of many verbs; one, people in general
+jest	verb	he/she/it is; there is (być)
+to	pron	this, it, that; this is, these are (to jest dom = this is a house)
+po	prep	after; around, along; for, to fetch; in (po polsku = in Polish)
+za	prep	behind; for, in exchange for; in (za godzinę = in an hour); too (za dużo = too much)
+są	verb	they are; there are (być)
+jestem	verb	I am (być)
+mnie	pron	me (ja)
+mi	pron	me, to me (short form, from ja)
+ma	verb	he/she/it has (mieć)
+od	prep	from; since, for (a length of time); than (starszy od = older than)
+tego	pron	this, of this; that, of that (ten, to)
+on	pron	he; it (for masculine nouns)
+a	conj	and, but, whereas (contrast: ja czytam, a on śpi = I read and he sleeps)
+tym	pron	this, that (w tym = in this) (ten, to); to these (ci, te)
+bardzo	adv	very; very much, a lot
+mam	verb	I have (mieć)
+jesteś	verb	you are (one person, informal) (być)
+był	verb	he was, it was (być)
+przez	prep	through, across; for, during (a length of time); by; because of
+ten	pron	this, this one; that (with masculine nouns)
+ale	conj	but
+może	verb	maybe, perhaps; he/she/it can, may (móc)
+dla	prep	for (dla ciebie = for you)
+być	verb	to be
+ci	pron	you, to you (short form, from ty); these (groups with men)
+ona	pron	she; it (for feminine nouns)
+tylko	particle	only, just
+gdzie	adv	where
+go	pron	him, it (short form, from on)
+roku	noun	year, of the year (w tym roku = this year) (rok)
+tu	adv	here
+było	verb	it was; there was, there were (być)
+mogę	verb	I can, I may (móc)
+ze	prep	with; from, out of (form of z before some consonant groups)
+które	pron	which, that, who (który)
+kiedy	adv	when
+chcę	verb	I want (chcieć)
+masz	verb	you have (mieć); here you are (handing something over)
+lub	conj	or
+będzie	verb	he/she/it will be; there will be (być)
+domu	noun	house, home (w domu = at home; do domu = to home) (dom)
+cię	pron	you (object, one person, informal) (ty)
+wiem	verb	I know (wiedzieć)
+coś	pron	something; anything (in questions)
+gdy	conj	when, while
+możesz	verb	you can, you may (móc)
+powiedział	verb	he said, he told (powiedzieć)
+by	particle	would (on by chciał = he would like); in order to, so that
+jeśli	conj	if
+tam	adv	there, over there
+nic	pron	nothing; not anything
+nigdy	adv	never
+lat	noun	years, of years (pięć lat = five years) (rok, lata)
+kto	pron	who
+lubię	verb	I like (lubić)
+często	adv	often
+dużo	adv	a lot, much, many
+więcej	adv	more (dużo)
+dobrze	adv	well; OK, all right
+aby	conj	in order to, so that
+była	verb	she was, it was (być)
+można	verb	one can, it is possible, it is allowed
+sobie	pron	oneself, to oneself (myself, yourself, himself, etc.) (siebie)
+tej	pron	this, of this, to this; that (with feminine nouns) (ta)
+wszyscy	pron	everyone, everybody; all (groups with men)
+ta	pron	this, this one; that (with feminine nouns)
+jeszcze	adv	still; yet (jeszcze nie = not yet); more (jeszcze raz = once more)
+chce	verb	he/she/it wants (chcieć)
+ciebie	pron	you (object, stressed or after a preposition) (ty)
+zawsze	adv	always
+wiele	num	many, much, a lot
+pod	prep	under, below; near, just outside (a place)
+przed	prep	before; in front of; ago (przed rokiem = a year ago)
+chcesz	verb	you want (chcieć)
+naprawdę	adv	really, truly
+mu	pron	him, to him; to it (short form, from on)
+moja	pron	my, mine (with feminine nouns) (mój)
+mogą	verb	they can, they may (móc)
+te	pron	these, those (not for groups with men) (ten)
+bez	prep	without; as a noun: lilac
+ja	pron	I
+myślę	verb	I think (myśleć)
+ludzi	noun	people, of people (ludzie)
+byłem	verb	I was (man speaking) (być)
+muszę	verb	I must, I have to (musieć)
+oraz	conj	and, as well as
+je	pron	them; it (one, ono); as a verb: he/she/it eats (jeść)
+moje	pron	my, mine (with neuter or plural nouns) (mój)
+dziś	adv	today
+samochód	noun	car
+jesteśmy	verb	we are (być)
+mówi	verb	he/she/it speaks, says, talks (mówić)
+dzieci	noun	children (dziecko)
+jako	conj	as, in the role of (pracuje jako lekarz = works as a doctor)
+miał	verb	he had; he was supposed to (mieć)
+wielu	num	many, of many (wiele)
+nam	pron	us, to us (my)
+tutaj	adv	here
+mają	verb	they have (mieć)
+lubi	verb	he/she/it likes (lubić)
+nas	pron	us (my)
+musisz	verb	you must, you have to (musieć)
+czasu	noun	time, of time (nie mam czasu = I have no time) (czas)
+podczas	prep	during
+został	verb	he stayed; he became; was (został wybrany = he was chosen) (zostać)
+trzy	num	three
+też	particle	also, too
+nikt	pron	nobody, no one
+musi	verb	he/she/it must, has to (musieć)
+prawda	noun	truth; right?, isn't it? (at the end of a sentence)
+również	particle	also, as well
+ją	pron	her; it (for feminine nouns) (ona)
+ty	pron	you (one person, informal)
+ktoś	pron	someone, somebody; anyone (in questions)
+swoje	pron	one's own (my, your, his, her, our, their: the subject's) (swój)
+albo	conj	or; albo … albo = either … or
+wie	verb	he/she/it knows (wiedzieć)
+pomóc	verb	to help
+ludzie	noun	people (plural of człowiek)
+chciałbym	verb	I would like (man speaking) (chcieć)
+zbyt	adv	too, excessively (zbyt drogi = too expensive)
+pieniędzy	noun	money, of money (pieniądze)
+ponieważ	conj	because
+kilka	num	a few, several
+także	particle	also, too
+wszystkie	pron	all (not for groups with men)
+każdy	pron	every, each; everyone
+pracy	noun	work, job, of work (w pracy = at work) (praca)
+oni	pron	they (groups with at least one man)
+nawet	particle	even (nawet on = even he)
+były	verb	they were, there were (not for groups with men) (być); as an adjective: former
+która	pron	which, who, that (with feminine nouns) (który)
+przy	prep	by, at, next to; while, when doing
+innych	pron	others, of others; other (inny)
+większość	noun	most, the majority
+sam	pron	alone, by oneself; oneself (man or masculine noun); ten sam = the same
+dzień	noun	day
+pan	noun	you (polite, to a man); Mr; gentleman
+możemy	verb	we can, we may (móc)
+mamy	verb	we have (mieć); as a noun: mum's, mums (mama)
+właśnie	particle	just, just now; exactly, precisely
+wszystkich	pron	all, everyone, of all (wszyscy, wszystkie)
+tę	pron	this (object, with feminine nouns) (ta)
+więc	conj	so, therefore
+moim	pron	my, mine (mój)
+nim	pron	him, it (after a preposition: z nim = with him) (on); as a conjunction: before
+u	prep	at someone's place, with (u lekarza = at the doctor's)
+życie	noun	life
+będę	verb	I will be; I will (być)
+wygląda	verb	he/she/it looks, seems (wyglądać)
+siebie	pron	oneself (myself, yourself, himself, etc.); each other
+twoje	pron	your, yours (with neuter or plural nouns) (twój)
+tobą	pron	you (z tobą = with you) (ty)
+stanie	noun	state, condition (w stanie = able to) (stan); as a verb: will stand, will stop (stanąć)
+musimy	verb	we must, we have to (musieć)
+raz	noun	once, one time; time, occasion (jeszcze raz = once more)
+około	prep	about, around, approximately
+trochę	adv	a little, a bit, some
+czemu	adv	why; as a pronoun: to what (co)
+prawie	adv	almost, nearly
+powodu	noun	reason, of a reason (z powodu = because of) (powód)
+mógł	verb	he could, he was able to (móc)
+książkę	noun	book (object) (książka)
+wciąż	adv	still; constantly
+inne	pron	other, others, different (inny)
+osób	noun	people, of people (pięć osób = five people) (osoba)
+jaki	pron	what, what kind of; what a …!
+miejsce	noun	place; seat; space, room
+czego	pron	what, of what (czego chcesz? = what do you want?) (co)
+szybko	adv	quickly, fast
+których	pron	which, whom, of which, whose (który)
+miejscu	noun	place (na miejscu = on the spot) (miejsce)
+zobaczyć	verb	to see
+swoim	pron	one's own (my, your, his, her, our, their: the subject's) (swój)
+nowy	adj	new
+stało	verb	it stood (stać); with się: it happened (co się stało? = what happened?) (stać się)
+tych	pron	these, those, of these (ci, te)
+ojciec	noun	father
+nadzieję	noun	hope (mam nadzieję = I hope) (nadzieja)
+bądź	verb	be! (command to one person) (być); as a conjunction: or
+chciał	verb	he wanted (chcieć)
+bardziej	adv	more, to a greater degree (bardzo)
+we	prep	in, at, on (form of w before some consonant groups: we wtorek = on Tuesday)
+nad	prep	above, over; by, at (water: nad morzem = at the seaside)
+twoja	pron	your, yours (with feminine nouns) (twój)
+potrzebuję	verb	I need (potrzebować)
+mojego	pron	my, of my (mój)
+rzeczy	noun	things; belongings (rzecz)
+wcześniej	adv	earlier, before
+wody	noun	water, of water; waters (woda)
+temu	adv	ago (rok temu = a year ago); as a pronoun: to this (ten, to)
+jednak	conj	however, but, yet; after all
+powinieneś	verb	you should (to a man) (powinien)
+mówić	verb	to speak, to talk; to say, to tell
+niego	pron	him, it (after a preposition: do niego = to him) (on)
+cały	adj	whole, entire, all (cały dzień = all day)
+drzwi	noun	door, doors
+pokoju	noun	room (w pokoju = in the room); peace (pokój)
+myślałem	verb	I thought, I was thinking (man speaking) (myśleć)
+należy	verb	one should, one ought to; he/she/it belongs (należeć)
+czym	pron	what (o czym = about what; z czym = with what) (co)
+którym	pron	which, whom (w którym = in which) (który)
+świecie	noun	world (na świecie = in the world) (świat)
+swoją	pron	one's own (my, your, his, her, etc.; with feminine nouns) (swój)
+robi	verb	he/she/it does, makes (robić)
+choć	conj	although, though; at least
+nich	pron	them (after a preposition: dla nich = for them) (oni, one)
+ziemi	noun	earth, ground, land (na ziemi = on the ground) (ziemia)
+znam	verb	I know (a person, place or language) (znać)
+problem	noun	problem
+sami	pron	alone, by ourselves/yourselves/themselves (groups with men) (sam)
+jeść	verb	to eat
+nocy	noun	night, of the night (w nocy = at night) (noc)
+której	pron	which, whom, of which, whose (with feminine nouns) (która)
+kraju	noun	country (w kraju = in the country) (kraj)
+widziałem	verb	I saw (man speaking) (widzieć)
+myślisz	verb	you think (myśleć)
+znaleźć	verb	to find
+francusku	adv	French, only in: po francusku = in French
+wieku	noun	age (w wieku = at the age of); century (wiek)
+dwóch	num	two, of two (dwa)
+pierwszy	adj	first
+wiesz	verb	you know (wiedzieć)
+jeden	num	one
+zrobił	verb	he did, he made (zrobić)
+pieniądze	noun	money
+mną	pron	me (ze mną = with me) (ja)
+rozumiem	verb	I understand; I see (rozumieć)
+prostu	adv	only in: po prostu = simply, just
+byli	verb	they were (groups with men) (być)
+miasto	noun	city, town
+zwykle	adv	usually
+rano	adv	in the morning; as a noun: morning
+wiedzieć	verb	to know (a fact)
+miałem	verb	I had; I was supposed to (man speaking) (mieć)
+im	pron	them, to them (oni, one); im … tym = the more … the more
+dzięki	interj	thanks; thanks to (dzięki tobie = thanks to you)
+kim	pron	whom, who (z kim = with whom; kim jesteś? = who are you?) (kto)
+idź	verb	go! (command to one person) (iść)
+pracę	noun	work, job (object) (praca)
+samo	pron	itself, by itself; to samo = the same thing (sam)
+takie	pron	such, like that; so (with neuter or plural nouns) (taki)
+swojego	pron	one's own, of one's own (my, your, his, her, our, their) (swój)
+według	prep	according to
+sposób	noun	way, manner, method
+powinienem	verb	I should (man speaking) (powinien)
+tygodniu	noun	week (w tym tygodniu = this week) (tydzień)
+dalej	adv	further; go on, continue; next
+psa	noun	dog, of the dog (pies)
+szkoły	noun	school, of the school (do szkoły = to school); schools (szkoła)
+razy	noun	times (trzy razy = three times) (raz)
+mojej	pron	my, of my, to my (with feminine nouns) (moja)
+swojej	pron	one's own (my, your, his, her, etc.; with feminine nouns) (swój)
+pies	noun	dog
+taki	pron	such, like this, like that; so (taki duży = so big)
+śniadanie	noun	breakfast
+którą	pron	which, whom, that (with feminine nouns) (która)
+niektóre	pron	some, certain ones (not for groups with men) (niektóry)
+którzy	pron	who, that (groups with men) (który)
+kupić	verb	to buy
+długo	adv	long, for a long time
+później	adv	later, afterwards
+sobą	pron	oneself; each other (ze sobą = with each other, with oneself) (siebie)
+mniej	adv	less, fewer (mało)
+nadal	adv	still
+zajęty	adj	busy; occupied, taken
+będziesz	verb	you will be; you will (być)
+porozmawiać	verb	to talk, to have a talk
+życia	noun	life, of life (życie)
+znajduje	verb	he/she/it finds (znajdować); znajduje się = is located
+którego	pron	which, whom, of which, whose (który)
+osoby	noun	people, persons; of a person (osoba)
+przyszedł	verb	he came, he arrived (przyjść)
+mieszka	verb	he/she/it lives, resides (mieszkać)
+książki	noun	books; of a book (książka)
+lubisz	verb	you like (lubić)
+niej	pron	her, it (after a preposition: dla niej = for her) (ona)
+chodzi	verb	he/she/it walks, goes (chodzić); chodzi o = it is about
+mieście	noun	city, town (w mieście = in town) (miasto)
+trzech	num	three, of three (trzy)
+dnia	noun	day, of the day (pewnego dnia = one day) (dzień)
+ponad	prep	over, more than; above
+kocham	verb	I love (kochać)
+miasta	noun	city, of the city; cities (miasto)
+ani	conj	neither, nor (ani … ani); not even
+wydaje	verb	he/she/it spends; publishes (wydawać); wydaje się = it seems
+kiedyś	adv	once, in the past; some day
+dwie	num	two (with feminine nouns) (dwa)
+twoim	pron	your, yours (twój)
+wieczorem	adv	in the evening
+moją	pron	my, mine (with feminine nouns) (moja)
+swoich	pron	one's own (my, your, his, her, etc.; with plural nouns) (swój)
+między	prep	between; among
+wiedziałem	verb	I knew (man speaking) (wiedzieć)
+dobrym	adj	good (dobry)
+trzeba	verb	one must, it is necessary to
+powiedziała	verb	she said, she told (powiedzieć)
+zanim	conj	before
+czasie	noun	time (w czasie = during, at the time of) (czas)
+żebyś	conj	so that you, that you (chcę, żebyś przyszedł = I want you to come) (żeby)
+jednym	num	one (jeden)
+daj	verb	give! (command to one person) (dać)
+aż	conj	until; as far as, as much as
+powiedz	verb	say!, tell! (command to one person) (powiedzieć)
+oczy	noun	eyes (oko)
+wiedział	verb	he knew (wiedzieć)
+słyszałem	verb	I heard (man speaking) (słyszeć)
+mówię	verb	I speak, I say (mówić)
+jedną	num	one (with feminine nouns) (jedna)
+tyle	num	so much, so many; that much, that many
+razem	adv	together
+łatwo	adv	easily; it is easy
+miejsca	noun	places, seats; of a place; room, space (miejsce)
+kot	noun	cat
+musiał	verb	he had to (musieć)
+godziny	noun	hours; of an hour (godzina)
+miała	verb	she had; she was supposed to (mieć)
+jakie	pron	what, what kind of (with neuter or plural nouns) (jaki)
+celu	noun	goal, purpose, aim (w celu = in order to) (cel)
+została	verb	she stayed; she became; was (została wybrana = she was chosen) (zostać)
+zostanie	verb	he/she/it will stay; will become; will be (passive) (zostać)
+podróży	noun	trip, journey, of a journey (podróż)
+nowe	adj	new (with neuter or plural nouns) (nowy)
+poszedł	verb	he went (on foot) (pójść)
+spać	verb	to sleep
+imię	noun	first name, name
+przepraszam	interj	sorry, I'm sorry; excuse me
+pomocy	noun	help, of help; help! (pomoc)
+człowiek	noun	person, human being, man
+telefon	noun	telephone, phone; phone call
+stąd	adv	from here; hence, that is why
+najbardziej	adv	most, the most (bardzo)
+noc	noun	night
+dni	noun	days; of days (dzień)
+nowej	adj	new (with feminine nouns) (nowa)
+zwierzęta	noun	animals (zwierzę)
+zgodnie	adv	in agreement; zgodnie z = according to, in line with
+zostały	verb	they stayed, were left; were (passive; not for groups with men) (zostać)
+km	noun	km, kilometre (short for kilometr)
+kupiłem	verb	I bought (man speaking) (kupić)
+wcześnie	adv	early
+język	noun	language; tongue
+grać	verb	to play (a game, an instrument)
+zostało	verb	it stayed, was left; was (passive) (zostać)
+powiedziałeś	verb	you said, you told (to a man) (powiedzieć)
+wtedy	adv	then, at that time
+znowu	adv	again
+mógłbyś	verb	could you, you could (to a man) (móc)
+gra	noun	game; as a verb: he/she/it plays (grać)
+boli	verb	it hurts (boli mnie głowa = my head hurts) (boleć)
+kilku	num	a few, several, of a few (kilka)
+świata	noun	world, of the world (świat)
+nami	pron	us (z nami = with us) (my)
+stary	adj	old
+pewien	pron	a certain, some; sure, certain (jestem pewien = I am sure)
+pamiętam	verb	I remember (pamiętać)
+prawdę	noun	truth (object: mówić prawdę = to tell the truth) (prawda)
+takiego	pron	such, like that, of such (taki)
+źle	adv	badly, wrongly; unwell
+świat	noun	world
+list	noun	letter (message sent by post)
+nią	pron	her, it (after a preposition: z nią = with her) (ona)
+dolarów	noun	dollars, of dollars (dolar)
+pomoc	noun	help, assistance
+zwierząt	noun	animals, of animals (zwierzę)
+stronie	noun	side; page (na stronie = on the page) (strona)
+jeżeli	conj	if
+poza	prep	outside, beyond; besides, apart from
+żadnych	pron	no, not any, none (żaden)
+różne	adj	various, different (różny)
+nikogo	pron	nobody, not anybody (object) (nikt)
+zeszłym	adj	last (w zeszłym roku = last year) (zeszły)
+widzę	verb	I see (widzieć)
+angielsku	adv	English, only in: po angielsku = in English
+zna	verb	he/she/it knows (a person, place or language) (znać)
+nasze	pron	our, ours (with neuter or plural nouns) (nasz)
+pozwól	verb	let!, allow! (pozwól mi = let me) (pozwolić)
+powiedziałem	verb	I said, I told (man speaking) (powiedzieć)
+sądzę	verb	I think, I believe (sądzić)
+was	pron	you (object, several people) (wy)
+słowa	noun	words; of a word; lyrics (słowo)
+całą	adj	whole, entire, all (with feminine nouns) (cały)
+poniedziałek	noun	Monday
+języku	noun	language (w języku = in the language); tongue (język)
+numer	noun	number (phone, house, ticket)
+koniec	noun	end
+części	noun	parts; of a part (część)
+oznacza	verb	it means; he/she/it marks (oznaczać)
+będą	verb	they will be; they will (być)
+jednego	num	one, of one (jeden)
+cztery	num	four
+muszą	verb	they must, they have to (musieć)
+całym	adj	whole, entire (na całym świecie = all over the world) (cały)
+szczególnie	adv	especially, particularly
+takich	pron	such, like that (with plural nouns) (taki)
+przyjść	verb	to come, to arrive (on foot)
+późno	adv	late
+wyszedł	verb	he went out, he left (wyjść)
+przyjdzie	verb	he/she/it will come (przyjść)
+przestań	verb	stop!, stop it! (command to one person) (przestać)
+uczyć	verb	to teach; with się: to learn, to study
+spotkałem	verb	I met (man speaking) (spotkać)
+padać	verb	to fall; to rain, to snow (pada deszcz = it is raining)
+udało	verb	with się: it worked out (udało mi się = I managed) (udać się)
+potrzebuje	verb	he/she/it needs (potrzebować)
+zaczął	verb	he started, he began (zacząć)
+pytanie	noun	question
+chciałem	verb	I wanted (man speaking) (chcieć)
+matka	noun	mother
+twojego	pron	your, of your (twój)
+nienawidzę	verb	I hate (nienawidzić)
+zupełnie	adv	completely, totally
+minut	noun	minutes, of minutes (pięć minut = five minutes) (minuta)
+temat	noun	topic, subject (na temat = about)
+możliwe	adj	possible (możliwy)
+porządku	noun	order (w porządku = all right, OK) (porządek)
+działa	verb	it works, it functions; he/she/it acts (działać)
+stał	verb	he stood, he was standing (stać); with się: he/it became (stać się)
+film	noun	film, movie
+stronę	noun	side, direction; page (object) (strona)
+strony	noun	sides; pages; of a side or page (strona)
+pomiędzy	prep	between; among
+czyli	conj	that is, in other words, so
+stanowi	verb	it makes up, it constitutes (stanowić)
+czuję	verb	I feel; I smell (czuć)
+parku	noun	park (w parku = in the park) (park)
+będziemy	verb	we will be; we will (być)
+końcu	noun	end (w końcu = finally, at last) (koniec)
+języka	noun	language, of a language; tongue (język)
+kogoś	pron	someone, somebody (object) (ktoś)
+mówisz	verb	you speak, you say (mówić)
+mało	adv	little, few, not much, not many
+przyjaciół	noun	friends, of friends (przyjaciel)
+angielskiego	adj	English, of English (angielski)
+dziesięć	num	ten
+zdanie	noun	sentence; opinion
+pani	noun	you (polite, to a woman); Mrs, Ms; lady
+znać	verb	to know (a person, place or language)
+dzieje	verb	with się: is happening (co się dzieje? = what is going on?) (dziać się)
+one	pron	they (women, children, animals, things; not groups with men)
+umiem	verb	I can, I know how to (umieć)
+historię	noun	story; history (object) (historia)
+wojny	noun	war, of war; wars (wojna)
+wypadku	noun	accident, of an accident (w wypadku = in an accident; in the event of) (wypadek)
+niektórych	pron	some, of some (niektórzy, niektóre)
+rower	noun	bicycle, bike
+wina	noun	fault, guilt (to moja wina = it's my fault); of wine, wines (wino)
+rozmawiać	verb	to talk, to have a conversation
+znasz	verb	you know (a person, place or language) (znać)
+sama	pron	alone, by oneself; oneself (woman or feminine noun); ta sama = the same (sam)
+komputer	noun	computer
+wkrótce	adv	soon
+powinien	verb	he should, he ought to
+południu	noun	noon; south (po południu = in the afternoon) (południe)
+potrafi	verb	he/she/it can, is able to (potrafić)
+tą	pron	this (with feminine nouns: z tą kobietą = with this woman) (ta)
+obok	prep	next to, beside, near
+góry	noun	mountains; of a mountain (góra); z góry = in advance, from above
+wodę	noun	water (object) (woda)
+innego	pron	other, another, different (coś innego = something else) (inny)
+informacji	noun	information, of information (informacja)
+jakieś	pron	some, any; some kind of (with neuter or plural nouns) (jakiś)
+potem	adv	then, later, afterwards
+niektórzy	pron	some people, some (groups with men)
+początku	noun	beginning, start (na początku = at the beginning) (początek)
+poprzez	prep	through, by means of
+przypadku	noun	case (w przypadku = in the case of); chance, coincidence (przypadek)
+jedzenia	noun	food, of food; eating (jedzenie)
+chory	adj	ill, sick
+byłeś	verb	you were (to a man) (być)
+pracuje	verb	he/she/it works (pracować)
+samochodu	noun	car, of the car (samochód)
+codziennie	adv	every day, daily
+natychmiast	adv	immediately, at once
+ważne	adj	important (ważny)
+wziąć	verb	to take
+zjeść	verb	to eat, to eat up
+odpowiedź	noun	answer, reply
+ryby	noun	fish (plural); of a fish (ryba)
+chwilę	noun	a moment, for a moment (chwila)
+pojęcia	noun	idea, notion (nie mam pojęcia = I have no idea) (pojęcie)
+zrób	verb	do!, make! (command to one person) (zrobić)
+telefonu	noun	telephone, of the phone (telefon)
+przyjacielem	noun	friend (jest moim przyjacielem = he is my friend) (przyjaciel)
+głodny	adj	hungry
+miesiącu	noun	month (w tym miesiącu = this month) (miesiąc)
+daleko	adv	far, far away
+nauczycielem	noun	teacher (jest nauczycielem = he is a teacher) (nauczyciel)
+koty	noun	cats (kot)
+duże	adj	big, large (with neuter or plural nouns) (duży)
+zaraz	adv	right away, in a moment
+samym	pron	same (w tym samym czasie = at the same time); alone, oneself (sam)
+rok	noun	year
+głowy	noun	head, of the head; heads (głowa)
+nimi	pron	them (z nimi = with them) (oni, one)
+pociąg	noun	train
+słowo	noun	word
+kiedykolwiek	adv	ever, at any time; whenever
+końca	noun	end, of the end (do końca = to the end) (koniec)
+czasem	adv	sometimes
+wśród	prep	among
+liczba	noun	number; amount
+czegoś	pron	something, of something; anything (coś)
+zrobiłem	verb	I did, I made (man speaking) (zrobić)
+woda	noun	water
+pomysł	noun	idea
+tobie	pron	you, to you (o tobie = about you) (ty)
+umie	verb	he/she/it can, knows how to (umieć)
+jaka	pron	what, what kind of; what a …! (with feminine nouns) (jaki)
+niczego	pron	nothing, not anything (nic)
+uczy	verb	he/she/it teaches; with się: learns, studies (uczyć)
+kogo	pron	whom, who (object) (kto)
+ogóle	adv	mostly in: w ogóle = at all, in general
+dokładnie	adv	exactly; carefully, thoroughly
+mówią	verb	they speak, they say (mówić)
+jedzenie	noun	food; eating
+każdego	pron	every, each, of every (każdego dnia = every day) (każdy)
+niebo	noun	sky; heaven
+całe	adj	whole, entire, all (całe życie = all one's life) (cały)
+przyszłym	adj	next, future (w przyszłym roku = next year) (przyszły)
+potrzebujesz	verb	you need (potrzebować)
+jem	verb	I eat, I am eating (jeść)
+robią	verb	they do, they make (robić)
+wszystkim	pron	everyone, to everyone; everything (przede wszystkim = above all) (wszyscy)
+stole	noun	table (na stole = on the table) (stół)
+znaczy	verb	it means (co to znaczy? = what does this mean?) (znaczyć)
+istnieje	verb	he/she/it exists; there is (istnieć)
+inny	pron	other, another, different
+ciągu	noun	mostly in: w ciągu = within, in the course of; also sequence (ciąg)
+zarówno	conj	both (zarówno … jak i = both … and)
+daje	verb	he/she/it gives (dawać)
+kraj	noun	country
+krajach	noun	countries (w krajach = in the countries) (kraj)
+względu	noun	regard (ze względu na = because of, with regard to) (wzgląd)
+rację	noun	mostly in: mieć rację = to be right (racja)
+myśli	verb	he/she/it thinks (myśleć); as a noun: thoughts (myśl)
+zegarek	noun	watch (worn on the wrist)
+piękna	adj	beautiful (with feminine nouns) (piękny)
+nowego	adj	new (coś nowego = something new) (nowy)
+dał	verb	he gave (dać)
+kawę	noun	coffee (object) (kawa)
+mogłem	verb	I could, I was able to (man speaking) (móc)
+chwili	noun	moment, of a moment (w tej chwili = at the moment) (chwila)
+powinno	verb	it should, it ought to (powinien)
+blisko	adv	near, close, nearby
+kwiaty	noun	flowers (kwiat)
+potrzebujemy	verb	we need (potrzebować)
+pracuję	verb	I work (pracować)
+psy	noun	dogs (pies)
+mówił	verb	he spoke, he was saying (mówić)
+byłam	verb	I was (woman speaking) (być)
+pada	verb	it is raining or snowing; he/she/it falls (padać)
+małe	adj	small, little (with neuter or plural nouns) (mały)
+przyszłości	noun	future (w przyszłości = in the future) (przyszłość)
+problemy	noun	problems (problem)
+wystarczająco	adv	enough, sufficiently
+przeciwko	prep	against
+rodzice	noun	parents (rodzic)
+przykład	noun	example (na przykład = for example)
+sporo	num	quite a lot
+pierwsze	adj	first (with neuter or plural nouns) (pierwszy)
+znacznie	adv	considerably, much (znacznie lepszy = much better)
+lecz	conj	but
+pełen	adj	full, full of (pełny)
+centrum	noun	centre; city centre
+obecnie	adv	currently, at present
+morza	noun	sea, of the sea; seas (morze)
+zazwyczaj	adv	usually
+samochodem	noun	by car; car (samochód)
+jedna	num	one (with feminine nouns) (jeden)
+czymś	pron	something (o czymś = about something) (coś)
+gry	noun	games; of a game (gra)
+światło	noun	light
+czasami	adv	sometimes
+historii	noun	history, of history; story, stories (historia)
+państwa	noun	state, country, of the state; countries; you, your (polite plural) (państwo)
+idę	verb	I am going, I am walking (iść)
+mama	noun	mum, mom
+tydzień	noun	week
+żebym	conj	so that I, that I (chce, żebym przyszedł = he wants me to come) (żeby)
+podoba	verb	with się: is pleasing (podoba mi się = I like it) (podobać się)
+kupił	verb	he bought (kupić)
+szkole	noun	school (w szkole = at school) (szkoła)
+ciągle	adv	still; constantly, all the time
+uważam	verb	I think, I consider; I am careful (uważać)
+nasza	pron	our, ours (with feminine nouns) (nasz)
+nauczyć	verb	to teach; with się: to learn
+wrócił	verb	he came back, he returned (wrócić)
+drodze	noun	road, way (w drodze = on the way) (droga)
+warto	verb	it is worth (warto zobaczyć = it is worth seeing)
+szpitalu	noun	hospital (w szpitalu = in hospital) (szpital)
+uwielbiam	verb	I love, I adore (something or someone) (uwielbiać)
+spróbuj	verb	try! (command to one person) (spróbować)
+zewnątrz	adv	outside (na zewnątrz = outside)
+trudno	adv	it is hard, with difficulty; too bad, oh well
+włosy	noun	hair (włos)
+piękny	adj	beautiful
+wolny	adj	free; vacant, available; slow
+zapomniałem	verb	I forgot (man speaking) (zapomnieć)
+trudne	adj	difficult, hard (with neuter or plural nouns) (trudny)
+muzyki	noun	music, of music (muzyka)
+wyglądasz	verb	you look (wyglądasz dobrze = you look good) (wyglądać)
+francuskiego	adj	French, of French (francuski)
+uważa	verb	he/she/it thinks, considers; is careful (uważać)
+momencie	noun	moment (w tym momencie = at this moment) (moment)
+wiadomości	noun	news; messages (wiadomość)
+dłużej	adv	longer, for a longer time (długo)
+moich	pron	my, of my (with plural nouns) (mój)
+da	verb	he/she/it will give (dać); da się = it can be done
+prawa	noun	rights, laws; of the law (prawo); as an adjective: right, right-hand (prawy)
+uwagę	noun	attention; remark (zwrócić uwagę = to pay attention) (uwaga)
+wyłącznie	adv	only, exclusively
+podróż	noun	trip, journey
+biura	noun	office, of the office (do biura = to the office); offices (biuro)
+doszło	verb	it came to, happened (doszło do wypadku = an accident happened) (dojść)
+firmy	noun	company, of a company; companies (firma)
+prawo	noun	law; right (entitlement); w prawo = to the right
+wraz	adv	together (wraz z = together with)
+iż	conj	that (formal word for że)
+większości	noun	most, majority, of the majority (większość)
+siostra	noun	sister
+my	pron	we
+kocha	verb	he/she/it loves (kochać)
+dobre	adj	good (with neuter or plural nouns) (dobry)
+brat	noun	brother
+książek	noun	books, of books (pięć książek = five books) (książka)
+dobra	adj	good (with feminine nouns) (dobry); OK, all right (informal)
+ręce	noun	hands; arms (ręka)
+gdybym	conj	if I (gdybym miał czas = if I had time) (gdyby)
+ciężko	adv	hard (ciężko pracować = to work hard); heavily; seriously
+wiadomość	noun	message; piece of news
+mnóstwo	noun	lots, plenty, loads
+weź	verb	take! (command to one person) (wziąć)
+samolot	noun	aeroplane, airplane, plane
+przyjaciółmi	noun	friends (z przyjaciółmi = with friends) (przyjaciel)
+kosztuje	verb	it costs (kosztować)
+zamknij	verb	close!, shut! (command to one person) (zamknąć)
+poprosił	verb	he asked for, he requested (poprosić)
+twoją	pron	your, yours (with feminine nouns) (twoja)
+obiad	noun	lunch, dinner (main meal, eaten in the early afternoon)
+zaczęło	verb	it started, it began (zacząć)
+zależy	verb	it depends (zależeć); zależy mi = it matters to me
+pić	verb	to drink
+wolę	verb	I prefer (woleć)
+zmarł	verb	he died, he passed away
+dam	verb	I will give (dać)
+zrobiła	verb	she did, she made (zrobić)
+przynajmniej	particle	at least
+sprawia	verb	he/she/it causes, makes (sprawiać)
+miastem	noun	city, town (jest dużym miastem = is a big city) (miasto)
+ceny	noun	prices; of a price (cena)
+program	noun	programme; computer program; TV show
+pierwszą	adj	first (with feminine nouns) (pierwszy)
+system	noun	system
+firma	noun	company, firm, business
+innymi	pron	other, others (między innymi = among other things) (inny)
+północ	noun	north; midnight
+część	noun	part, piece
+warunki	noun	conditions; terms (warunek)
+znajdują	verb	they find (znajdować); znajdują się = are located
+linii	noun	line, of a line; lines (linia)
+obejmuje	verb	it includes, it covers; he/she hugs (obejmować)
+idzie	verb	he/she/it is going, walking (iść)
+czekać	verb	to wait
+dziewczyna	noun	girl; girlfriend
+ojca	noun	father, of the father (ojciec)
+autobus	noun	bus
+żyje	verb	he/she/it lives, is alive (żyć)
+niech	particle	let, may (niech wejdzie = let him come in)
+mógłbym	verb	I could, could I (man speaking) (móc)
+ogląda	verb	he/she/it watches (oglądać)
+robisz	verb	you do, you make (co robisz? = what are you doing?) (robić)
+widzisz	verb	you see (widzieć)
+śpi	verb	he/she/it is sleeping, sleeps (spać)
+piję	verb	I drink, I am drinking (pić)
+brak	noun	lack, shortage; there is no …, … is missing
+klucz	noun	key
+drogę	noun	road, way (object) (droga)
+żona	noun	wife
+zakupy	noun	shopping; purchases
+sprawy	noun	matters, affairs; of a matter (sprawa)
+jedzą	verb	they eat, they are eating (jeść)
+widziałeś	verb	you saw, have you seen (to a man) (widzieć)
+musiałem	verb	I had to (man speaking) (musieć)

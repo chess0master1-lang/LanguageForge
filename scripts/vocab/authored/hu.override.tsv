@@ -1,0 +1,700 @@
+# hu: frequent words whose dictionary glosses lead with a rare, wrong or grammatical-description sense. Model-assisted for
+# LanguageForge, awaiting native-speaker review. These replace the dictionary entries for the listed words only.
+a	article	the (before a consonant)
+az	article	the (before a vowel); that
+egy	article	a, an; one
+és	conj	and
+van	verb	he/she/it is; there is; with -nak/-nek: has (lenni)
+ez	pron	this
+volt	verb	he/she/it was; there was; with -nak/-nek: had (van)
+meg	conj	and, plus; as a verb prefix: shows the action is completed
+vagy	conj	or; you are (van)
+azt	pron	that, it (object form of az)
+is	adv	also, too; even
+kell	verb	must, have to; is needed
+ezt	pron	this (object form of ez)
+vagyok	verb	I am (van)
+el	adv	away, off (often a verb prefix: elmegy = goes away)
+még	adv	still; yet (még nem = not yet); more, another
+csak	adv	only, just
+nagyon	adv	very; very much
+már	adv	already; with nem: no longer, any more
+én	pron	I
+mit	pron	what (object form of mi)
+ki	pron	who; out (also a verb prefix: kimegy = goes out)
+mint	conj	than; like, as
+itt	adv	here
+ne	adv	don't (with commands: ne menj = don't go)
+nekem	pron	to me, for me; nekem van = I have
+mi	pron	what; we
+sem	conj	neither, not either, nor
+de	conj	but; yes (contradicting a negative: yes, I do!)
+te	pron	you (one person, informal)
+jó	adj	good; all right, OK
+ő	pron	he, she
+olyan	det	such, that kind of; so (olyan szép = so beautiful)
+mindig	adv	always
+most	adv	now
+úgy	adv	so, in that way, like that
+neked	pron	to you, for you (informal); neked van = you have
+tudom	verb	I know it; I can do it (tud)
+minden	det	every, all; everything
+amit	pron	what, which, that (object form of ami)
+sok	det	many, much, a lot of
+hol	adv	where
+volna	particle	would have (after a past verb: mentem volna = I would have gone)
+jól	adv	well; fine
+fel	adv	up (also a verb prefix: felmegy = goes up)
+két	num	two (before a noun: két alma = two apples)
+be	adv	in, into (also a verb prefix: bemegy = goes in)
+lesz	verb	will be; becomes (van)
+nagy	adj	big, large; great
+lehet	verb	may be, is possible; maybe; one can
+három	num	three
+senki	pron	nobody, no one
+új	adj	new
+túl	adv	too (túl nagy = too big); beyond
+neki	pron	to him/her, for him/her; neki van = he/she has
+le	adv	down (also a verb prefix: lemegy = goes down)
+ott	adv	there
+őt	pron	him, her (object form of ő)
+milyen	pron	what kind of, what is it like; how (milyen szép! = how beautiful!)
+más	pron	other, different; someone else, something else
+több	det	more (sok); several
+kellett	verb	had to; was needed (kell)
+amikor	conj	when (amikor jött = when he came)
+vannak	verb	they are; there are (van)
+semmit	pron	nothing, not anything (object form of semmi)
+engem	pron	me (object form of én)
+nap	noun	day; sun
+voltam	verb	I was (van)
+szeretem	verb	I love it/him/her; I like it (szeret)
+elég	adv	enough; quite, rather
+mindenki	pron	everybody, everyone
+akarok	verb	I want (akar)
+valami	pron	something
+kérlek	verb	please (to someone you call te); I ask you (kér)
+tudok	verb	I can; I know (tud)
+tudod	verb	you know it; you can do it (tud)
+gyakran	adv	often
+valamit	pron	something (object form of valami)
+egyedül	adv	alone, by oneself
+rá	pron	onto him/her/it; at him/her/it
+csinálni	verb	to do, to make (csinál)
+ember	noun	person, human being; man
+kellene	verb	should, ought to; would be needed (kell)
+vagyunk	verb	we are (van)
+történt	verb	it happened (történik)
+semmi	pron	nothing
+tudja	verb	he/she knows it; he/she can do it; formal you know it (tud)
+franciául	adv	in French
+mondta	verb	he/she said it (mond)
+szeretnék	verb	I would like (szeret)
+egész	adj	whole, entire; quite
+vissza	adv	back
+néhány	det	a few, some, several
+tud	verb	he/she knows; he/she can, is able to
+így	adv	so, like this, in this way; therefore
+akar	verb	he/she wants
+majd	adv	later, some time (in the future); then, afterwards
+szerint	prep	according to (Anna szerint = according to Anna)
+tudtam	verb	I knew; I could (tud)
+tudsz	verb	you can; you know (tud)
+ide	adv	here, to this place
+akkor	adv	then, at that time; in that case
+vele	pron	with him/her/it
+mindent	pron	everything (object form of minden)
+lenne	verb	would be (van)
+kis	adj	small, little (before a noun)
+hiszem	verb	I believe it, I think so (hisz)
+arra	adv	that way; onto that (az + -ra)
+ilyen	det	such, this kind of, like this; so
+sosem	adv	never
+este	adv	in the evening; evening
+igaz	adj	true
+fogok	verb	I will (fogok menni = I will go); I hold, I catch (fog)
+szereti	verb	he/she loves it/him/her; he/she likes it (szeret)
+ezek	pron	these (ez)
+nehéz	adj	difficult, hard; heavy
+segíteni	verb	to help (segít)
+otthon	adv	at home; home
+emberek	noun	people (ember)
+biztos	adj	sure, certain; safe
+voltak	verb	they were; there were (van)
+nekünk	pron	to us, for us; nekünk van = we have
+általában	adv	usually, generally
+kicsit	adv	a little, a bit
+sokat	adv	a lot, much; many (object form of sok)
+szerintem	adv	in my opinion, I think
+benne	pron	in him/her/it, inside it
+akarsz	verb	you want (akar)
+jobban	adv	better; more (jól)
+idő	noun	time; weather
+láttam	verb	I saw (lát)
+lenni	verb	to be; to become (van)
+ahogy	conj	as, the way; as soon as
+mondd	verb	say it!, tell me! (mond)
+remélem	verb	I hope (remél)
+akarom	verb	I want it (akar)
+menni	verb	to go (megy)
+jobb	adj	better (jó); right (right-hand side)
+miatt	prep	because of
+megyek	verb	I go, I am going (megy)
+mind	pron	all, all of them
+ennek	pron	to this, for this; of this (ez + -nek)
+veled	pron	with you (informal)
+hogyan	adv	how
+legjobb	adj	best (jó)
+tényleg	adv	really; really?
+rossz	adj	bad; wrong; broken, not working
+ment	verb	he/she/it went (megy); he/she saves, rescues
+együtt	adv	together
+tűnik	verb	it seems, appears
+téged	pron	you (informal; object form of te)
+magam	pron	myself
+egyik	pron	one of them; one (of several)
+lett	verb	he/she/it became; there was (lesz); Latvian
+mondtam	verb	I said, I told (mond)
+fogom	verb	I will (+ infinitive, definite object); I am holding it (fog)
+könyvet	noun	book (object form of könyv)
+őket	pron	them (object form of ők)
+első	num	first
+áll	verb	he/she/it stands; it has stopped; chin
+talán	adv	maybe, perhaps
+át	adv	across, through, over (also a verb prefix: átmegy = goes across)
+amely	pron	which, that (az autó, amely... = the car that...)
+valaki	pron	somebody, someone
+ön	pron	you (formal, one person)
+oda	adv	there, to that place
+teljesen	adv	completely, totally
+erre	adv	this way; onto this (ez + -re)
+tenni	verb	to do; to put (tesz)
+éppen	adv	just, just now; exactly
+megy	verb	he/she/it goes; it works, runs
+másik	pron	the other (one); another
+gyorsan	adv	quickly, fast
+ebben	pron	in this (ez + -ben)
+héten	noun	(in a) week: ezen a héten = this week (hét + -en)
+haza	adv	home, homewards; as a noun: homeland
+menj	verb	go! (megy)
+gyere	verb	come! (jön)
+tudni	verb	to know; to be able to (tud)
+hallottam	verb	I heard (hall)
+rád	pron	onto you; at you (informal)
+mivel	conj	since, because; with what, by what means
+igazán	adv	really, truly
+reggel	adv	in the morning; morning
+él	verb	he/she/it lives, is alive
+ezen	pron	on this (ez + -en)
+róla	pron	about him/her/it; off him/her/it
+szép	adj	beautiful, pretty, nice
+legyen	verb	let it be, may it be; he/she should be (van)
+nélkül	prep	without
+voltál	verb	you were (van)
+jött	verb	he/she/it came (jön)
+fekete	adj	black
+saját	adj	own (saját ház = one's own house)
+hosszú	adj	long
+vettem	verb	I bought; I took (vesz)
+ahol	conj	where (a ház, ahol lakom = the house where I live)
+beszélni	verb	to speak, to talk (beszél)
+óta	prep	since; for (évek óta = for years)
+francia	adj	French; French person
+számára	prep	for (someone); for him/her
+között	prep	between, among
+való	adj	real, true; meant for, suitable for; links words to a noun
+egyetlen	adj	only, single, sole
+jön	verb	he/she/it comes
+mondani	verb	to say, to tell (mond)
+egyszer	adv	once; one day, some time
+apám	noun	my father (apa)
+férfi	noun	man; male
+fontos	adj	important
+először	adv	first, at first; for the first time
+rám	pron	onto me; at me
+pénzt	noun	money (object form of pénz)
+akartam	verb	I wanted (akar)
+értem	verb	I understand (it) (ért); for me (érte)
+egyet	num	one (object form of egy)
+hadd	particle	let (hadd menjek = let me go)
+ők	pron	they
+adott	verb	he/she gave (ad); given
+ugye	adv	right?, isn't it?
+éves	adj	... years old (tíz éves = ten years old)
+tudta	verb	he/she knew it; he/she could do it (tud)
+magát	pron	himself, herself, itself; you (formal, object form of maga)
+akarod	verb	you want it (akar)
+tanulni	verb	to study, to learn (tanul)
+kávét	noun	coffee (object form of kávé)
+mész	verb	you go, you are going (megy); as a noun: lime (the mineral)
+újra	adv	again
+enni	verb	to eat (eszik)
+többet	adv	more (object form of több); any more
+angolul	adv	in English
+fogunk	verb	we will (fogunk menni = we will go); we hold (fog)
+hozzá	pron	to him/her/it; to his/her place
+erről	pron	about this; from this direction (ez + -ről)
+vett	verb	he/she bought; he/she took (vesz)
+ritkán	adv	rarely, seldom
+szeretnél	verb	you would like (szeret)
+minket	pron	us (object form of mi)
+annyira	adv	so, so much
+fogsz	verb	you will (fogsz menni = you will go); you hold (fog)
+tette	verb	he/she did it; he/she put it (tesz); his/her deed
+szükségem	noun	my need: szükségem van rá = I need it (szükség)
+sokkal	adv	much, a lot (sokkal jobb = much better)
+egyáltalán	adv	at all
+magad	pron	yourself (informal)
+ezzel	pron	with this (ez + -vel)
+összes	det	all, all the
+igazat	noun	the truth (object form of igaz)
+beszélek	verb	I speak, I am talking (beszél)
+nézd	verb	look!, look at it! (néz)
+akik	pron	who (plural: az emberek, akik... = the people who...) (aki)
+elment	verb	he/she/it left, went away (elmegy); he/she saves (a file)
+majdnem	adv	almost, nearly
+korábban	adv	earlier; previously (korán)
+korán	adv	early
+tovább	adv	further, on; longer
+fehér	adj	white
+leszek	verb	I will be (van)
+később	adv	later
+ezelőtt	adv	ago (két évvel ezelőtt = two years ago)
+vége	noun	its end; it's over, the end (vég)
+könnyű	adj	easy; light (not heavy)
+múlt	noun	past; as an adjective: last (múlt héten = last week)
+jönni	verb	to come (jön)
+venni	verb	to buy; to take (vesz)
+pedig	conj	and, while (mild contrast); although, and yet
+úszni	verb	to swim (úszik)
+szeretek	verb	I love; I like (szeret)
+óra	noun	hour; clock, watch; lesson; o'clock
+levelet	noun	letter; leaf (object form of levél)
+érzem	verb	I feel it (érez)
+tett	verb	he/she did; he/she put (tesz); as a noun: act, deed
+néha	adv	sometimes
+azért	adv	because, for that reason; still, all the same
+éhes	adj	hungry
+érdekel	verb	it interests (érdekel a zene = I am interested in music)
+alig	adv	hardly, barely
+beteg	adj	ill, sick; as a noun: patient
+ismerem	verb	I know him/her/it (ismer)
+barátom	noun	my friend; my boyfriend (barát)
+jár	verb	he/she goes regularly, attends; walks; it runs, works
+mondott	verb	he/she said (mond)
+pár	noun	a few, a couple of; pair, couple
+város	noun	city, town
+ben	particle	-
+kutya	noun	dog
+gondoltam	verb	I thought (gondol)
+maga	pron	himself, herself, itself; you (formal)
+menjünk	verb	let's go (megy)
+iskolába	noun	to school (iskola + -ba)
+autót	noun	car (object form of autó)
+pontosan	adv	exactly; punctually, on time
+dolog	noun	thing, matter; work to do
+mire	pron	onto what, for what; by the time
+azok	pron	those (az)
+kék	adj	blue
+élni	verb	to live (él)
+piros	adj	red
+sincs	verb	is not ... either, there isn't ... either
+világ	noun	world
+legtöbb	det	most, the most (sok)
+maradt	verb	he/she/it stayed, remained; was left (marad)
+japán	adj	Japanese; Japanese person
+fogja	verb	he/she will (+ infinitive, definite object); he/she holds it (fog)
+szabad	adj	free; allowed (szabad? = may I?)
+képes	adj	able, capable; with pictures, illustrated
+abban	pron	in that (az + -ban)
+légy	verb	be! (légy jó = be good) (van); as a noun: fly (insect)
+jövő	noun	future; as an adjective: next (jövő héten = next week)
+ajtót	noun	door (object form of ajtó)
+fiatal	adj	young; young person
+dolgozni	verb	to work (dolgozik)
+biztosan	adv	surely, certainly
+nyelv	noun	language; tongue
+szükséged	noun	your need: szükséged van rá = you need it (szükség)
+annak	pron	to that, for that; of that (az + -nak)
+található	adj	can be found, is located
+hány	pron	how many
+látni	verb	to see (lát)
+add	verb	give it! (ad)
+működik	verb	it works, functions
+esik	verb	it falls; it is raining (esik az eső)
+aludni	verb	to sleep (alszik)
+tűnt	verb	it seemed (tűnik)
+ország	noun	country
+számos	adj	numerous, many
+során	prep	during, in the course of
+magas	adj	tall, high
+gyerek	noun	child, kid
+sajnálom	verb	I'm sorry; I regret it; I feel sorry for him/her (sajnál)
+nekik	pron	to them, for them; nekik van = they have
+vizet	noun	water (object form of víz)
+öt	num	five
+például	adv	for example
+hittem	verb	I believed, I thought (hisz)
+mennem	verb	for me to go: mennem kell = I have to go (megy)
+mondja	verb	he/she says it; formal: tell me! (mond)
+épp	adv	just, just now; exactly (short for éppen)
+szeretném	verb	I would like it; I would like to (definite object) (szeret)
+se	conj	neither, not either, nor (= sem)
+második	num	second (2nd)
+mást	pron	something else, someone else (object form of más)
+ideje	noun	his/her time; it's time to ... (idő)
+fognak	verb	they will (fognak menni = they will go); they hold (fog)
+néz	verb	he/she looks at, watches
+évvel	noun	by ... years: két évvel ezelőtt = two years ago (év + -vel)
+körülbelül	adv	about, approximately
+míg	conj	while; until
+legnagyobb	adj	biggest, largest; greatest (nagy)
+velünk	pron	with us
+akarja	verb	he/she wants it (akar)
+enyém	pron	mine
+régi	adj	old (of things, not people); former
+körül	prep	around; about (öt óra körül = around five)
+elfoglalt	adj	busy; occupied
+ahhoz	pron	to that; for that (az + -hoz)
+gondolom	verb	I think, I suppose (gondol)
+gazdag	adj	rich, wealthy
+többé	adv	any more, never again (with a negative)
+rendben	adv	all right, OK; in order
+mennyi	pron	how much, how many
+erős	adj	strong
+éjjel	adv	at night; night
+gyerekek	noun	children (gyerek)
+pénz	noun	money
+inkább	adv	rather, instead
+sokáig	adv	for a long time
+csináld	verb	do it! (csinál)
+maradj	verb	stay! (marad)
+nektek	pron	to you, for you (plural, informal); nektek van = you have
+akár	conj	even; akár ... akár = whether ... or; might as well
+amíg	conj	while, as long as; until (with nem)
+szinte	adv	almost, practically
+időm	noun	my time: van időm = I have time (idő)
+gondolod	verb	you think so, you think that (gondol)
+tíz	num	ten
+azon	pron	on that (az + -on)
+utolsó	adj	last, final
+nő	noun	woman; as a verb: it grows
+nyelvet	noun	language; tongue (object form of nyelv)
+attól	pron	from that; of that (az + -tól)
+utálom	verb	I hate it/him/her (utál)
+hely	noun	place; space, room; seat
+kívül	prep	outside; besides, apart from (with -n/-on/-en/-ön)
+éve	noun	for ... years, ... years ago (két éve = for two years); his/her year (év)
+megint	adv	again
+szüksége	noun	his/her need: szüksége van rá = he/she needs it (szükség)
+kedves	adj	kind, nice; dear (in letters)
+azzal	pron	with that (az + -val)
+közül	prep	from among, out of, of (a fiúk közül = of the boys)
+legalább	adv	at least
+készen	adv	ready, finished
+mindketten	adv	both (of us, you or them)
+amerikai	adj	American; American person
+mielőtt	conj	before (mielőtt elmegy = before he leaves)
+egymást	pron	each other (object form of egymás)
+maradni	verb	to stay, to remain (marad)
+látom	verb	I see it/him/her (lát)
+emlékszem	verb	I remember (emlékszik)
+sört	noun	beer (object form of sör)
+harminc	num	thirty
+időt	noun	time (object form of idő)
+tart	verb	he/she holds, keeps; it lasts
+lány	noun	girl; daughter
+nagyobb	adj	bigger, larger; greater (nagy)
+munkát	noun	work, job (object form of munka)
+mely	pron	which
+voltunk	verb	we were (van)
+kész	adj	ready, finished, done
+mond	verb	he/she says, tells
+tettem	verb	I did; I put (tesz)
+akart	verb	he/she wanted (akar)
+ért	verb	he/she understands; he/she reached, arrived (ér)
+ezeket	pron	these (object form of ezek)
+hagyd	verb	leave it!, let it be! (hagy)
+adj	verb	give! (ad)
+megvan	verb	I've got it, here it is; it is there, it has been found
+mintha	conj	as if, as though
+hét	num	seven; week
+helyi	adj	local
+miután	conj	after (miután elment = after he left)
+különböző	adj	different, various
+amelyek	pron	which, that (plural of amely)
+éjszaka	noun	night; at night
+egyre	adv	more and more (egyre jobb = better and better); by one o'clock
+szerinted	adv	in your opinion, do you think
+órát	noun	hour; clock, watch; lesson (object form of óra)
+esni	verb	to fall; to rain (esik)
+hamarosan	adv	soon
+szükségünk	noun	our need: szükségünk van rá = we need it (szükség)
+alá	prep	under, to below (movement)
+beszélt	verb	he/she spoke, talked (beszél); spoken
+örülök	verb	I'm glad, I'm happy (örül)
+érted	verb	you understand it (ért); for you (érte)
+hová	adv	where to
+tele	adv	full (of something)
+fogod	verb	you will (+ infinitive, definite object); you are holding it (fog)
+veszélyes	adj	dangerous
+abba	pron	into that (az + -ba)
+csinál	verb	he/she does, makes
+láttad	verb	you saw it/him/her (lát)
+különösen	adv	especially, particularly; strangely
+meghalt	verb	he/she/it died; is dead (meghal)
+jelent	verb	it means; he/she reports
+mindenkinek	pron	to everyone, for everyone (mindenki + -nek)
+kerül	verb	it costs; gets to, ends up somewhere; he/she avoids
+városban	noun	in the city, in town (város + -ban)
+vagytok	verb	you are (plural, informal) (van)
+ti	pron	you (several people, informal)
+várj	verb	wait! (vár)
+bárcsak	particle	if only, I wish
+könnyen	adv	easily
+félek	verb	I'm afraid, I'm scared (fél)
+dolgozom	verb	I work, I am working (dolgozik)
+tőlem	pron	from me
+élet	noun	life
+csinálsz	verb	you do, you are doing (csinál)
+kevés	adj	few, little, not much
+nincsen	verb	there is no, is not (= nincs)
+autó	noun	car
+érkezett	verb	he/she/it arrived (érkezik)
+ismered	verb	you know him/her/it (ismer)
+fő	adj	main, most important; as a verb: it boils, cooks
+tedd	verb	do it!; put it! (tesz)
+hát	interj	well, so; as a noun: back (of the body)
+tudott	verb	he/she knew; he/she could (tud)
+szót	noun	word (object form of szó)
+megcsinálni	verb	to do, to get done; to fix (megcsinál)
+zöld	adj	green
+keresztül	prep	through, across (with -n/-on/-en/-ön)
+élek	verb	I live, I am alive (él)
+beszélj	verb	speak!, talk! (beszél)
+lehetséges	adj	possible
+e	det	this (formal); -e: asks yes/no, whether (tudod-e = do you know)
+része	noun	part of it; his/her/its part (rész)
+tiszta	adj	clean; clear, pure
+fáj	verb	it hurts, aches
+hülye	adj	stupid; idiot (rude)
+olvasni	verb	to read (olvas)
+adni	verb	to give (ad)
+lassan	adv	slowly
+hozzám	pron	to me; to my place
+tudjuk	verb	we know it; we can do it (tud)
+beszélsz	verb	you speak, you are talking (beszél)
+út	noun	road, way; journey, trip
+önnek	pron	to you, for you (formal); önnek van = you have
+szereted	verb	you love it/him/her; you like it (szeret)
+látszik	verb	it can be seen; it seems, looks
+nyerni	verb	to win (nyer)
+hiányzik	verb	is missing, absent; hiányzol = I miss you
+nyitva	adv	open (the shop is open)
+évben	noun	in (a) year (év + -ben)
+szeretsz	verb	you love; you like; you love me (szeret)
+tetszett	verb	was pleasing: tetszett nekem = I liked it (tetszik)
+angol	adj	English; English person
+es	particle	-
+megyünk	verb	we go, we are going (megy)
+tudunk	verb	we can; we know (tud)
+időben	adv	in time, on time
+találtam	verb	I found (talál)
+egyszerű	adj	simple, easy
+vártam	verb	I waited; I expected (vár)
+kapcsolatban	prep	in connection with, about (with -val/-vel); in a relationship, in contact
+valójában	adv	actually, in reality
+részeg	adj	drunk
+halt	verb	he/she/it died (hal)
+zenét	noun	music (object form of zene)
+mindannyian	adv	all of us, all of you, all of them
+késő	adj	late
+kéne	verb	should, ought to (short for kellene) (kell)
+jelenti	verb	it means (that); he/she reports it (jelent)
+elő	adv	out, forward, forth (verb prefix: elővesz = takes out)
+által	prep	by (done by someone), by means of
+következő	adj	next, following
+kérek	verb	I'd like, please (kávét kérek = a coffee, please); I ask for (kér)
+azonnal	adv	immediately, right away
+kicsi	adj	small, little
+ilyet	pron	something like this, such a thing (object form of ilyen)
+szíves	adj	kind: legyen szíves = please, be so kind
+iskolában	noun	at school, in school (iskola + -ban)
+rajta	pron	on him/her/it
+végre	adv	at last, finally
+tőle	pron	from him/her/it
+négy	num	four
+kutyát	noun	dog (object form of kutya)
+csináltam	verb	I did, I made (csinál)
+gondolsz	verb	you think (gondol)
+kíváncsi	adj	curious
+kenyeret	noun	bread (object form of kenyér)
+előre	adv	forward, ahead; in advance
+gyönyörű	adj	beautiful, gorgeous
+vetted	verb	you bought it; you took it (vesz)
+érte	pron	for him/her/it
+szükséges	adj	necessary
+felé	prep	towards; around (a time)
+ellen	prep	against
+egyes	adj	certain, some; individual; number one
+bizonyos	adj	certain, some; sure
+apja	noun	his/her father (apa)
+szívesen	adv	you're welcome; gladly, with pleasure
+kint	adv	outside, outdoors
+rosszul	adv	badly, wrongly; unwell
+jössz	verb	you come, you are coming (jön)
+visel	verb	he/she wears; bears, endures
+rengeteg	adj	a huge amount of, lots of
+teát	noun	tea (object form of tea)
+eléggé	adv	quite, fairly; enough
+mondtad	verb	you said it (mond)
+helyes	adj	correct, right; cute, good-looking (of a person)
+iszom	verb	I drink, I am drinking (iszik)
+tejet	noun	milk (object form of tej)
+elnézést	interj	excuse me, sorry
+tudnak	verb	they can; they know (tud)
+senkinek	pron	to nobody, for nobody (senki + -nek)
+talált	verb	he/she found (talál)
+közben	adv	meanwhile; during
+helyet	noun	place, seat, room (object form of hely)
+részét	noun	part of it (object form of része) (rész)
+írni	verb	to write (ír)
+számomra	pron	for me
+pont	adv	exactly, just; as a noun: point, dot, full stop
+öreg	adj	old (of people and animals)
+állt	verb	he/she/it stood (áll)
+valaha	adv	ever; once, long ago
+igazi	adj	real, genuine
+valóban	adv	really, indeed
+aztán	adv	then, after that
+hanem	conj	but, but rather (after a negative: nem ez, hanem az = not this but that)
+anyám	noun	my mother (anya)
+év	noun	year
+forró	adj	hot, boiling hot
+kórházban	noun	in hospital (kórház + -ban)
+minek	adv	what for, why; to what, of what (mi + -nek)
+eltűnt	verb	he/she/it disappeared (eltűnik); missing
+vette	verb	he/she bought it; he/she took it (vesz)
+hagyta	verb	he/she left it; he/she let it (hagy)
+úton	noun	on the road, on the way (út + -on)
+közelében	prep	near, close to
+dolgok	noun	things (dolog)
+szeretik	verb	they love it/him/her; they like it (szeret)
+egészen	adv	quite, completely; all the way (until)
+háború	noun	war
+ismeri	verb	he/she knows him/her/it (ismer)
+bele	adv	into it, into him/her (also a verb prefix)
+létezik	verb	it exists
+dolgozott	verb	he/she worked (dolgozik)
+olasz	adj	Italian; Italian person
+melyek	pron	which (plural of mely)
+házban	noun	in the house (ház + -ban)
+érdekes	adj	interesting
+dolgot	noun	thing (object form of dolog)
+vedd	verb	take it!; buy it! (vesz)
+nincsenek	verb	there are no, they are not (there) (nincs)
+ehhez	pron	to this; for this (ez + -hez)
+tudják	verb	they know it; they can do it (tud)
+jövök	verb	I come, I am coming (jön)
+mentem	verb	I went (megy)
+helyen	noun	in a place (hely + -en)
+mennyire	adv	how much, how, to what extent
+vezetni	verb	to drive; to lead (vezet)
+élnek	verb	they live (él)
+tanul	verb	he/she studies, learns
+látott	verb	he/she saw (lát)
+használni	verb	to use (használ)
+hat	num	six
+nevét	noun	his/her name (object form of neve) (név)
+végül	adv	finally, in the end
+állat	noun	animal
+rólam	pron	about me
+tartott	verb	he/she held, kept; it lasted (tart)
+amelyet	pron	which, that (object form of amely)
+érdekében	prep	in the interest of, for the sake of
+jelentős	adj	significant, important
+fiam	noun	my son (fiú)
+látta	verb	he/she saw it/him/her (lát)
+macska	noun	cat
+kinek	pron	to whom, for whom; whose (ki + -nek)
+teszi	verb	he/she does it; he/she puts it (tesz)
+szeme	noun	his/her eye, his/her eyes (szem)
+eszem	verb	I eat, I am eating (eszik); my mind (ész)
+képet	noun	picture (object form of kép)
+dühös	adj	angry, furious
+született	verb	he/she was born (születik)
+keményen	adv	hard (keményen dolgozik = works hard); firmly
+barátja	noun	his/her friend; her boyfriend (barát)
+kezdett	verb	he/she/it began, started (kezd)
+találkozunk	verb	we meet, we will meet (találkozik)
+napot	noun	day; sun (object form of nap); jó napot! = good day!
+barátok	noun	friends (barát)
+vár	verb	he/she waits; expects; as a noun: castle
+vegyél	verb	buy!; take! (vesz)
+busszal	noun	by bus (busz + -val)
+meglehetősen	adv	quite, rather, fairly
+lennie	verb	for him/her/it to be: lennie kell = there must be (van)
+rendőrség	noun	police; police station
+életben	adv	alive (életben van = is alive); in life (élet + -ben)
+sötét	adj	dark; darkness
+perc	noun	minute
+beszélnek	verb	they speak, they are talking (beszél)
+hasonló	adj	similar
+lévő	adj	being, located (az asztalon lévő könyv = the book on the table) (van)
+közötti	adj	between (the one between ...)
+nemzeti	adj	national
+muszáj	verb	must, have to
+feleségem	noun	my wife (feleség)
+annyi	pron	so much, so many; that much, that many
+ruhát	noun	clothes; dress (object form of ruha)
+tanulok	verb	I study, I am learning (tanul)
+kutyám	noun	my dog (kutya)
+időnk	noun	our time: van időnk = we have time (idő)
+tudtad	verb	you knew it; you could do it (tud)
+arról	pron	about that; from that direction (az + -ról)
+alszik	verb	he/she sleeps, is asleep
+embert	noun	person, man (object form of ember)
+utat	noun	road, way; journey (object form of út)
+tökéletes	adj	perfect
+délután	adv	in the afternoon; afternoon
+bármit	pron	anything (object form of bármi)
+nézz	verb	look! (néz)
+iskola	noun	school
+étel	noun	food; dish
+országban	noun	in the country (ország + -ban)
+többi	adj	the other, the rest of
+jöttem	verb	I came (jön)
+múlva	prep	in, after (öt perc múlva = in five minutes)
+állatok	noun	animals (állat)
+került	verb	it cost; he/she/it got to, ended up somewhere; avoided (kerül)
+nyilvánvalóan	adv	obviously
+nők	noun	women (nő)
+továbbra	adv	still: továbbra is = still, continuing as before
+valamint	conj	as well as, and also
+vált	verb	he/she changes, exchanges; he/she/it became (válik)
+innen	adv	from here
+esett	verb	he/she/it fell; it rained (esik)
+mondat	noun	sentence (of words)
+egyszerűen	adv	simply
+embereket	noun	people (object form of emberek)
+tőled	pron	from you (informal)
+hirtelen	adv	suddenly; as an adjective: sudden
+mégis	conj	still, yet, nevertheless
+autója	noun	his/her car (autó)
+megérteni	verb	to understand (megért)
+leszel	verb	you will be (van)
+hazudik	verb	he/she lies, tells a lie
+régóta	adv	for a long time
+elmenni	verb	to leave, to go away (elmegy)
+pénzem	noun	my money: nincs pénzem = I have no money (pénz)
+idősebb	adj	older, elder (idős)
+adtam	verb	I gave (ad)
+szeretne	verb	he/she would like (szeret)
+hozzád	pron	to you; to your place (informal)
+várok	verb	I wait, I am waiting (vár)
+csodálatos	adj	wonderful, marvellous
+napja	noun	for ... days, ... days ago (két napja = for two days); his/her day (nap)
+mondj	verb	say!, tell! (mond)
+bort	noun	wine (object form of bor)
+hülyeség	noun	nonsense, stupidity
+hülyeséget	noun	nonsense (object form of hülyeség)

@@ -1,0 +1,672 @@
+# ru: frequent words whose dictionary glosses lead with a rare, wrong or grammatical-description sense. Model-assisted for
+# LanguageForge, awaiting native-speaker review. These replace the dictionary entries for the listed words only.
+не	particle	not; don't
+в	prep	in, at; to, into; on (a day)
+на	prep	on, at; onto, to; for (a period of time)
+и	conj	and; also, too
+с	prep	with; from, off; since
+мне	pron	to me, for me; me (я)
+как	adv	how; like, as
+меня	pron	me; of me (я)
+бы	particle	would (хотел бы = would like)
+тебе	pron	to you, for you; you (ты, informal)
+за	prep	behind; for (in return for); beyond; during
+так	adv	so; like this, this way; so, right then
+по	prep	along, around; according to; by, on (по телефону = by phone)
+был	verb	was (быть, masculine)
+было	verb	was (быть, neuter); there was
+тебя	pron	you; of you (ты, informal)
+вам	pron	to you, for you; you (вы, formal or plural)
+есть	verb	there is, there are (у меня есть = I have); to eat
+вас	pron	you; of you (вы, formal or plural)
+к	prep	to, towards; to see (a person); by (a time)
+сказал	verb	said, told (сказать, masculine)
+всё	pron	everything, all; that's all; still, all the time
+если	conj	if
+о	prep	about, of (a topic)
+от	prep	from (a person, place or cause)
+ещё	adv	still, yet; more, another; else
+все	pron	everyone, everybody; all (весь, plural)
+хочу	verb	I want (хотеть)
+или	conj	or
+здесь	adv	here
+знаю	verb	I know (знать)
+может	verb	he/she/it can (мочь); maybe (short for может быть)
+быть	verb	to be
+а	conj	and, but (contrasting); and what about...?
+но	conj	but
+уже	adv	already; now; (with не) no longer
+могу	verb	I can (мочь)
+хотел	verb	wanted (хотеть, masculine)
+до	prep	until, up to, as far as; before
+нам	pron	to us, for us; us (мы)
+думаю	verb	I think (думать)
+этого	pron	of this, this, that (этот, это)
+то	pron	that (тот, neuter); then (если..., то... = if..., then...)
+будет	verb	he/she/it will be; will (быть)
+этом	pron	this, that (этот, это; after в, на, о)
+ему	pron	to him, for him; him (он)
+нужно	adj	it is necessary, need to (мне нужно = I need); needed (neuter)
+много	adv	a lot, much, many
+нас	pron	us; of us (мы)
+делать	verb	to do; to make
+была	verb	was (быть, feminine)
+только	adv	only, just
+никогда	adv	never
+этот	det	this; that (masculine)
+были	verb	were (быть, plural)
+ей	pron	to her, for her; her (она)
+во	prep	in, at; to, into (в before some consonant clusters)
+со	prep	with; from, off (с before some consonant clusters)
+ничего	pron	nothing; it's all right, never mind; not bad
+просто	adv	just, simply; it is simple, easy
+себя	pron	oneself (myself, yourself, himself, etc.)
+можно	adj	one can, one may; is it allowed?, may I?
+должен	adj	must, have to; owe (masculine)
+хочет	verb	he/she wants (хотеть)
+нравится	verb	is pleasing (нравиться; мне нравится = I like it)
+сделал	verb	did, made (сделать, masculine)
+об	prep	about, of (о before a vowel); against
+день	noun	day; afternoon
+ли	particle	question marker: is/does...?; whether, if
+всегда	adv	always
+знал	verb	knew (знать, masculine)
+него	pron	him, it (он, оно; after a preposition)
+хочешь	verb	you want (хотеть, informal)
+один	num	one; alone; a certain
+там	adv	there
+помочь	verb	to help
+говорит	verb	he/she speaks, says (говорить)
+слишком	adv	too, too much
+три	num	three
+раз	noun	time, occasion (три раза = three times); once; one (when counting)
+можешь	verb	you can (мочь, informal)
+видел	verb	saw, has seen (видеть, masculine)
+им	pron	to them, them (они); by him, by it (он, оно)
+дома	adv	at home; houses; of a house (дом)
+лет	noun	years (год, after numbers: пять лет = five years); of summers (лето)
+того	pron	of that, that (тот, то)
+эту	det	this, that (этот, feminine accusative)
+знает	verb	he/she knows (знать)
+эта	det	this, that (этот, feminine)
+часто	adv	often
+времени	noun	of time, time (время)
+году	noun	year (год; в этом году = this year)
+хотите	verb	you want (хотеть, formal or plural)
+этой	det	this, that; of this (этот, feminine)
+человек	noun	person, human being; man; people (after some numbers)
+ним	pron	him, it (он, оно); them (они); after a preposition
+ни	particle	not a, not any; ни..., ни... = neither... nor...
+которые	pron	who, which, that (который, plural)
+также	adv	also, too, as well
+мной	pron	me (я; со мной = with me)
+домой	adv	home (going home)
+должны	adj	must, have to; owe (должен, plural)
+пойти	verb	to go, to set off (on foot)
+моя	pron	my, mine (мой, feminine)
+эти	det	these, those (этот, plural)
+всего	adv	in total, only; of all, of everything (весь, всё)
+мог	verb	could, was able to (мочь, masculine)
+могут	verb	they can (мочь)
+можете	verb	you can (мочь, formal or plural)
+работу	noun	work, job (работа, accusative)
+свою	pron	one's own: my, your, his, her, etc. (свой, feminine accusative)
+чего	pron	of what, what (что)
+несколько	num	several, a few, some; somewhat
+никто	pron	nobody, no one
+года	noun	of a year; years (год, after 2, 3, 4)
+думал	verb	thought, was thinking (думать, masculine)
+свой	pron	one's own: my, your, his, her, our, their (the subject's own)
+что-то	pron	something; somehow, somewhat
+ней	pron	her, it (она; after a preposition)
+является	verb	is (являться, formal)
+своей	pron	one's own: my, your, his, her, etc. (свой, feminine)
+себе	pron	to oneself, for oneself; oneself (себя)
+люблю	verb	I love, I like (любить)
+вами	pron	you (вы; с вами = with you)
+вот	particle	here is, here are; there, that's it
+знаешь	verb	you know (знать, informal)
+всех	pron	everyone; of all, all (все)
+тобой	pron	you (ты, informal; с тобой = with you)
+через	prep	through, across; in, after (через час = in an hour)
+людей	noun	people; of people (люди)
+надеюсь	verb	I hope (надеяться)
+свои	pron	one's own: my, your, his, her, etc. (свой, plural)
+туда	adv	there, to that place
+почти	adv	almost, nearly
+действительно	adv	really, indeed
+неё	pron	her, it (она; after a preposition; у неё есть = she has)
+скажи	verb	say!, tell me! (сказать, informal)
+говорил	verb	spoke, said, was saying (говорить, masculine)
+машину	noun	car; machine (машина, accusative)
+буду	verb	I will be; I will (быть)
+каждый	pron	every, each; everyone
+такой	det	such, this kind of; so (такой большой = so big)
+купил	verb	bought (купить, masculine)
+книгу	noun	book (книга, accusative)
+сказала	verb	said, told (сказать, feminine)
+люди	noun	people
+под	prep	under, below; near (a town)
+два	num	two
+думаешь	verb	you think (думать, informal)
+немного	adv	a little, a bit, some
+стоит	verb	costs; is worth (стоить); stands, is standing (стоять)
+этим	pron	this, with this (этот, это); to these (эти)
+пока	adv	for now; while, until; bye!
+дверь	noun	door
+них	pron	them (они; after a preposition; у них есть = they have)
+при	prep	at, by, attached to; in the presence of; during, under
+язык	noun	language; tongue
+правда	noun	truth; really?, true
+собой	pron	oneself (себя; с собой = with oneself, to take away)
+теперь	adv	now (unlike before)
+похоже	adv	it seems, it looks like; similar
+перед	prep	in front of; before
+какой	det	what, which, what kind of; what a...!
+назад	adv	back, backwards; ago (год назад = a year ago)
+поговорить	verb	to have a talk, to chat
+найти	verb	to find
+можем	verb	we can (мочь)
+денег	noun	of money, money (деньги; нет денег = no money)
+знаете	verb	you know (знать, formal or plural)
+сюда	adv	here, to this place
+мои	pron	my, mine (мой, plural)
+из-за	prep	because of; from behind
+возможно	adv	perhaps, possibly; it is possible
+место	noun	place, spot; seat; room, space
+одна	num	one; alone (один, feminine)
+быстро	adv	quickly, fast
+уверен	adj	sure, certain (уверенный, masculine: я уверен = I am sure)
+когда-нибудь	adv	ever; someday
+могли	verb	could, were able to (мочь, plural)
+тем	pron	by that, with that (тот, то); to those (те); of topics (тема)
+сказали	verb	said, told (сказать, plural)
+тут	adv	here
+тот	det	that, that one (masculine)
+нами	pron	us (мы; с нами = with us)
+поехать	verb	to go, to set off (by vehicle)
+забыл	verb	forgot (забыть, masculine)
+работает	verb	he/she/it works, is working (работать)
+интересно	adv	it is interesting; I wonder; interestingly
+случилось	verb	happened (случиться: что случилось? = what happened?)
+некоторые	pron	some, certain; some people (некоторый, plural)
+давайте	particle	let's (formal or plural); go ahead
+следует	verb	one should, ought to; follows (следовать)
+дети	noun	children (ребёнок, plural)
+пришёл	verb	came, arrived on foot (прийти, masculine)
+вечером	adv	in the evening
+комнате	noun	room (комната; в комнате = in the room)
+рад	adj	glad, happy (masculine)
+хотя	conj	although, though; at least (хотя бы)
+еще	adv	still, yet; more, another; else (ещё)
+отец	noun	father
+такие	det	such, this kind of; so (такой, plural)
+детей	noun	children; of children (дети)
+любит	verb	he/she loves, likes (любить)
+совсем	adv	completely, quite; (with не) not at all
+ними	pron	them (они; с ними = with them)
+жизнь	noun	life
+спать	verb	to sleep
+оно	pron	it (neuter)
+своего	pron	of one's own: my, your, his, her, etc. (свой)
+правду	noun	truth (правда, accusative)
+говорят	verb	they speak, they say; it is said (говорить)
+воды	noun	of water, some water; waters (вода)
+находится	verb	is located, is (находиться)
+других	adj	other, others; of others (другой, plural)
+снова	adv	again
+будем	verb	we will be; we will (быть)
+скоро	adv	soon
+потому	adv	that is why; потому что = because
+чём	pron	what (что; о чём = about what)
+увидеть	verb	to see, to catch sight of
+произошло	verb	happened, took place (произойти, neuter)
+думаете	verb	you think (думать, formal or plural)
+пошёл	verb	went, set off on foot (пойти, masculine)
+кажется	verb	it seems; seems (казаться)
+около	prep	near, by; about, approximately
+слышал	verb	heard (слышать, masculine)
+другой	adj	other, another, different
+достаточно	adv	enough, sufficiently
+моей	pron	my; of my (мой, feminine)
+своих	pron	one's own: my, your, his, her, etc. (свой, plural)
+делает	verb	he/she/it does, makes (делать)
+весь	det	all, the whole (masculine)
+твоя	pron	your, yours (твой, informal, feminine)
+сам	pron	myself, yourself, himself; by oneself (masculine)
+должно	adj	must, should (должен, neuter); должно быть = probably, must be
+живёт	verb	he/she lives (жить)
+над	prep	above, over; on, at (working on something)
+сделали	verb	did, made (сделать, plural)
+нужна	adj	needed (нужный, feminine: мне нужна... = I need...)
+что-нибудь	pron	something, anything
+месте	noun	place, spot (место; на месте = in place, on the spot)
+лишь	particle	only, just
+многие	pron	many, many people
+письмо	noun	letter (that you write or send); writing
+имя	noun	name, first name
+нельзя	adj	one must not, it is not allowed; it is impossible
+поэтому	adv	so, therefore, that's why
+помощь	noun	help, assistance
+смог	verb	was able to, managed to (смочь, masculine); smog
+имеет	verb	he/she/it has (иметь)
+человека	noun	person; of a person; people (человек, after 2, 3, 4)
+умер	verb	died (умереть, masculine)
+деле	noun	matter, business (дело; на самом деле = actually, in fact)
+довольно	adv	quite, rather; enough
+иногда	adv	sometimes
+которых	pron	whom, which, that; of whom, of which (который, plural)
+понимаю	verb	I understand (понимать)
+ночью	adv	at night
+кто-то	pron	someone, somebody
+часов	noun	hours, o'clock (час, after 5 and up); of a clock, of a watch (часы)
+видели	verb	saw, have seen (видеть, plural)
+помог	verb	helped (помочь, masculine)
+жизни	noun	of life; life (жизнь; в жизни = in life)
+всем	pron	to everyone, everyone (все); with all (весь)
+своё	pron	one's own: my, your, his, her, etc. (свой, neuter)
+давно	adv	long ago; for a long time
+дня	noun	of the day; days (день, after 2, 3, 4); p.m. (after clock times)
+работы	noun	of work; works (работа)
+идёт	verb	he/she/it goes, is going, is coming (on foot) (идти)
+плохо	adv	badly; it is bad
+видеть	verb	to see
+сделала	verb	did, made (сделать, feminine)
+школу	noun	school (школа, accusative; в школу = to school)
+легко	adv	easily; it is easy; lightly
+попросил	verb	asked, requested (попросить, masculine)
+самом	pron	the very; most (самый; на самом деле = actually); oneself (сам)
+дал	verb	gave (дать, masculine)
+книги	noun	books; of a book (книга)
+школе	noun	school (школа; в школе = at school)
+две	num	two (два, with feminine nouns)
+решил	verb	decided; solved (решить, masculine)
+твои	pron	your, yours (твой, informal, plural)
+моё	pron	my, mine (мой, neuter)
+играть	verb	to play
+будешь	verb	you will be; you will (быть, informal)
+руки	noun	hands, arms; of a hand (рука)
+стал	verb	became; began to (стать, masculine)
+нужен	adj	needed (нужный, masculine: мне нужен... = I need...)
+ушёл	verb	left, went away (уйти, masculine)
+выглядит	verb	he/she/it looks, appears (выглядеть)
+которая	pron	who, which, that (который, feminine)
+начал	verb	began, started (начать, masculine)
+пять	num	five
+помощи	noun	of help, help (помощь)
+утром	adv	in the morning
+пор	noun	of time (пора; до сих пор = until now, still; с тех пор = since then)
+мире	noun	world; peace (мир; в мире = in the world)
+вид	noun	view; look, appearance; kind, type, species
+прав	adj	right, correct (правый, masculine: ты прав = you are right); of rights (право)
+будут	verb	they will be; they will (быть)
+глаза	noun	eyes; of an eye (глаз)
+нашёл	verb	found (найти, masculine)
+вообще	adv	in general; at all; actually
+моего	pron	my; of my (мой)
+мою	pron	my (мой, feminine accusative); I wash (мыть)
+друга	noun	friend; of a friend (друг)
+получил	verb	received, got (получить, masculine)
+вижу	verb	I see (видеть)
+делал	verb	did, was doing, made (делать, masculine)
+остаться	verb	to stay, to remain; to be left
+одной	num	one; of one (один, feminine)
+такое	pron	such a thing, something like this (такой, neuter; что такое? = what is?)
+будь	verb	be! (быть, informal)
+долларов	noun	dollars, of dollars (доллар, plural)
+ждать	verb	to wait, to wait for; to expect
+таким	det	such, like this; with such, to such (такой)
+хотела	verb	wanted (хотеть, feminine)
+прошлой	adj	last, past (прошлый; на прошлой неделе = last week)
+этих	det	these, those; of these (этот, plural)
+тех	pron	those; of those (тот, plural)
+однако	conj	however, but
+зовут	verb	they call (звать; меня зовут... = my name is...)
+ваша	pron	your, yours (ваш, formal or plural, feminine)
+помню	verb	I remember (помнить)
+пойду	verb	I will go, I'm off (on foot) (пойти)
+кого	pron	whom, who; of whom (кто)
+какая	det	what, which, what kind of; what a...! (какой, feminine)
+пытался	verb	tried, was trying (пытаться, masculine)
+десять	num	ten
+прошлом	adj	last, past (прошлый; в прошлом году = last year); the past (прошлое)
+трудно	adv	it is difficult, hard; with difficulty
+занят	adj	busy; occupied, taken (занятый, masculine)
+поздно	adv	late; it is late
+ваше	pron	your, yours (ваш, formal or plural, neuter)
+первый	adj	first
+приехал	verb	came, arrived by vehicle (приехать, masculine)
+тогда	adv	then, at that time; in that case
+понять	verb	to understand; to realize
+думает	verb	he/she thinks, is thinking (думать)
+неделе	noun	week (неделя; на этой неделе = this week)
+машине	noun	car; machine (машина; в машине = in the car)
+другие	adj	other, others, different (другой, plural)
+ваши	pron	your, yours (ваш, formal or plural, with plural nouns)
+дай	verb	give! (дать, informal); let
+номер	noun	number; hotel room; issue (of a magazine)
+телевизор	noun	television, TV set
+ночь	noun	night
+наши	pron	our, ours (наш, plural)
+друзья	noun	friends (друг, plural)
+родители	noun	parents (родитель, plural)
+минут	noun	minutes, of minutes (минута, plural)
+мать	noun	mother
+наверное	adv	probably, most likely
+руку	noun	hand, arm (рука, accusative)
+своим	pron	one's own: my, your, his, her, etc. (свой; with one's own, to one's own)
+говорите	verb	you speak, you say; speak! (говорить, formal or plural)
+точно	adv	exactly, precisely; for sure
+готов	adj	ready; willing (готовый, masculine)
+знали	verb	knew (знать, plural)
+придёт	verb	he/she/it will come (прийти)
+долго	adv	for a long time, long
+кем	pron	whom, who (кто; с кем = with whom; by whom)
+часы	noun	clock, watch; hours (час)
+дней	noun	days, of days (день, plural)
+потерял	verb	lost (потерять, masculine)
+ее	pron	her, hers; it, its (её)
+взял	verb	took (взять, masculine)
+знаем	verb	we know (знать)
+фильм	noun	film, movie
+должна	adj	must, have to; owe (должен, feminine)
+последний	adj	last, final; latest
+будете	verb	you will be; you will (быть, formal or plural)
+самое	pron	most; the very (самый, neuter)
+которой	pron	whom, which; of whom, of which (который, feminine)
+страны	noun	countries; of a country (страна)
+примерно	adv	about, approximately
+особенно	adv	especially
+простите	verb	excuse me, sorry; forgive! (простить, formal or plural)
+понял	verb	understood (понять, masculine); got it
+посмотреть	verb	to have a look, to look; to watch
+такая	det	such, this kind of; so (такой, feminine)
+права	noun	rights; driver's license (право); right, correct (of a woman: ты права)
+именно	particle	exactly, precisely; namely
+кто-нибудь	pron	someone, anyone, somebody, anybody
+собака	noun	dog; at sign (@)
+одного	num	one; of one (один)
+какие	det	what, which, what kind of (какой, plural)
+предложение	noun	offer, suggestion, proposal; sentence (grammar)
+четыре	num	four
+двух	num	two; of two (два)
+городе	noun	city, town (город; в городе = in the city)
+пора	noun	it's time (to do something); time, season
+говорю	verb	I speak, I say (говорить)
+любишь	verb	you love, you like (любить, informal)
+доме	noun	house, building (дом; в доме = in the house)
+хотят	verb	they want (хотеть)
+нужны	adj	needed (нужный, plural: мне нужны... = I need...)
+происходит	verb	is happening, happens (происходить)
+знают	verb	they know (знать)
+рождения	noun	of birth (рождение; день рождения = birthday)
+улице	noun	street (улица; на улице = in the street, outside)
+автобус	noun	bus
+ту	det	that (тот, feminine accusative)
+которое	pron	which, that (который, neuter)
+правило	noun	rule
+спросил	verb	asked (a question) (спросить, masculine)
+проблема	noun	problem
+хватит	verb	that's enough!, stop it!; will be enough (хватить)
+пришлось	verb	had to (прийтись: мне пришлось = I had to)
+собираюсь	verb	I am going to, I intend to; I am getting ready (собираться)
+никому	pron	to nobody, nobody (никто)
+такого	det	such, like this; of such (такой)
+настолько	adv	so, so much, to such an extent
+рассказал	verb	told (a story, about something) (рассказать, masculine)
+книг	noun	books, of books (книга, plural)
+слово	noun	word
+мир	noun	world; peace
+поскольку	conj	since, because
+иди	verb	go!, come! (on foot) (идти, informal)
+свет	noun	light; world
+проблемы	noun	problems; of a problem (проблема)
+вещи	noun	things, belongings; of a thing (вещь)
+дайте	verb	give! (дать, formal or plural)
+всю	det	all, the whole (весь, feminine accusative)
+пошли	verb	went, set off on foot (пойти, plural); let's go!
+новую	adj	new (новый, feminine accusative)
+языке	noun	language; tongue (язык; на русском языке = in Russian)
+замуж	adv	выйти замуж = to get married (of a woman)
+являются	verb	are (являться, formal)
+одну	num	one (один, feminine accusative)
+слова	noun	words; of a word (слово)
+прямо	adv	straight, straight ahead; directly, right
+английский	adj	English; the English language
+идея	noun	idea
+ну	particle	well, so; come on
+одно	num	one; one thing (один, neuter)
+потом	adv	then, afterwards, later
+никого	pron	nobody, no one (никто)
+хотели	verb	wanted (хотеть, plural)
+которую	pron	whom, which, that (который, feminine accusative)
+способ	noun	way, method, means
+существует	verb	exists, there is (существовать)
+большую	adj	big, large (большой, feminine accusative)
+одним	num	one; with one (один)
+места	noun	places, seats; of a place (место)
+телефон	noun	telephone, phone; phone number
+умеет	verb	he/she can, knows how to (уметь)
+ко	prep	to, towards (к before some consonant clusters: ко мне = to me)
+равно	adv	equals; equally; всё равно = all the same, it doesn't matter
+оставил	verb	left (behind) (оставить, masculine)
+стол	noun	table, desk
+твоей	pron	your; of your (твой, informal, feminine)
+работал	verb	worked, was working (работать, masculine)
+вышел	verb	went out, came out (выйти, masculine)
+родился	verb	was born (родиться, masculine)
+по-английски	adv	in English
+мужчина	noun	man
+единственный	adj	only, sole
+станет	verb	he/she/it will become; will begin to (стать)
+последнее	adj	last, final; latest (последний, neuter)
+животных	noun	animals; of animals (животное, plural)
+узнал	verb	found out; recognized (узнать, masculine)
+сын	noun	son
+отца	noun	father; of the father (отец)
+говоришь	verb	you speak, you say (говорить, informal)
+часа	noun	of an hour; hours, o'clock (час, after 2, 3, 4)
+вопросы	noun	questions; issues (вопрос, plural)
+другом	adj	other, another (другой; after в, на, о); with a friend, as a friend (друг)
+женщина	noun	woman
+сих	pron	of these (сей, old word for "this"; до сих пор = until now, still)
+своём	pron	one's own: my, your, his, her, etc. (свой; after в, на, о)
+те	det	those (тот, plural)
+любите	verb	you love, you like (любить, formal or plural)
+сильно	adv	strongly, hard; very much
+начала	noun	of the beginning (начало); she began, started (начать)
+друзей	noun	friends; of friends (друг, plural)
+далеко	adv	far, far away
+собаку	noun	dog (собака, accusative)
+разговаривать	verb	to talk, to have a conversation
+мальчик	noun	boy
+удалось	verb	managed to, succeeded (удаться: мне удалось = I managed to)
+час	noun	hour; one o'clock
+важно	adv	it is important
+этому	pron	to this, this, that (этот, это)
+шесть	num	six
+такси	noun	taxi
+намного	adv	much, by far (намного лучше = much better)
+вернуться	verb	to return, to come back
+прежде	adv	before, formerly; прежде всего = first of all
+комнату	noun	room (комната, accusative)
+несмотря	adv	несмотря на = despite, in spite of
+вернулся	verb	returned, came back (вернуться, masculine)
+кому	pron	to whom, whom (кто)
+про	prep	about (a topic, informal)
+столько	adv	so much, so many
+сделаю	verb	I will do, I will make (сделать)
+опять	adv	again
+воду	noun	water (вода, accusative)
+пришли	verb	came, arrived on foot (прийти, plural); send! (прислать)
+принять	verb	to accept; to receive; to take (medicine, a shower, a decision)
+ключ	noun	key; wrench, spanner; spring (of water)
+ненавижу	verb	I hate (ненавидеть)
+велосипед	noun	bicycle, bike
+внимание	noun	attention; attention!
+таких	det	such, like these; of such (такой, plural)
+образом	noun	way, manner (образ; таким образом = in this way, thus)
+случае	noun	case (случай; в этом случае = in this case)
+например	adv	for example, for instance
+ребёнок	noun	child, baby
+девушка	noun	girl, young woman; girlfriend; miss
+пить	verb	to drink
+скажу	verb	I will say, I will tell (сказать)
+хорошая	adj	good (хороший, feminine)
+дело	noun	matter, business, affair; thing to do; case
+совершенно	adv	completely, absolutely
+ответ	noun	answer, reply
+неделю	noun	week (неделя, accusative; for a week)
+нравятся	verb	are pleasing (нравиться; мне нравятся = I like them)
+хотим	verb	we want (хотеть)
+сделает	verb	he/she/it will do, will make (сделать)
+иметь	verb	to have, to possess
+скорее	adv	faster, hurry; rather, more likely; as soon as possible
+страна	noun	country
+кошка	noun	cat (female or in general)
+сложно	adv	it is difficult, complicated; in a complicated way
+насколько	adv	how much, how; as far as
+летом	adv	in summer
+план	noun	plan; map (of a town or building)
+новой	adj	new; of the new (новый, feminine)
+говори	verb	speak!, say!, talk! (говорить, informal)
+твоё	pron	your, yours (твой, informal, neuter)
+написал	verb	wrote (написать, masculine)
+боюсь	verb	I am afraid (бояться)
+рядом	adv	nearby, next to, beside
+значит	verb	means (значить); so, that means
+тридцать	num	thirty
+говорили	verb	spoke, said, were saying (говорить, plural)
+встретил	verb	met (встретить, masculine)
+сообщение	noun	message; report, announcement
+редко	adv	rarely, seldom
+устал	verb	got tired (устать, masculine: я устал = I am tired)
+будьте	verb	be! (быть, formal or plural; будьте добры = please)
+ужин	noun	dinner, supper (evening meal)
+которого	pron	whom, which; of whom, of which (который)
+кот	noun	cat, tomcat
+адрес	noun	address
+увидел	verb	saw, caught sight of (увидеть, masculine)
+вероятно	adv	probably
+нашей	pron	our; of our (наш, feminine)
+необходимо	adj	it is necessary, essential
+большая	adj	big, large (большой, feminine)
+мало	adv	little, few, not enough
+стала	verb	became; began to (стать, feminine)
+имеют	verb	they have (иметь)
+затем	adv	then, after that
+какое	det	what, which, what kind of (какой, neuter)
+придётся	verb	will have to (прийтись: мне придётся = I will have to)
+отсюда	adv	from here
+ходил	verb	went, walked, used to go (on foot) (ходить, masculine)
+следующий	adj	next, following
+воскресенье	noun	Sunday
+какую	det	what, which, what kind of (какой, feminine accusative)
+семь	num	seven
+немедленно	adv	immediately, at once
+мнение	noun	opinion
+пришла	verb	came, arrived on foot (прийти, feminine)
+станции	noun	stations; of a station; station (станция; на станции = at the station)
+двадцать	num	twenty
+собаки	noun	dogs; of a dog (собака)
+вашего	pron	your; of your (ваш, formal or plural)
+еду	verb	I am going (by vehicle) (ехать); food (еда, accusative)
+позвонить	verb	to call, to phone; to ring
+настоящее	noun	the present; real, genuine (настоящий, neuter)
+стране	noun	country (страна; в стране = in the country)
+течение	noun	current, flow; course (в течение = during)
+историю	noun	story; history (история, accusative)
+дочь	noun	daughter
+постоянно	adv	constantly, all the time
+каждое	pron	every, each (каждый, neuter)
+сделано	verb	done, made (сделать, neuter: сделано в... = made in...)
+котором	pron	whom, which (который; в котором = in which)
+км	noun	km, kilometre
+любят	verb	they love, they like (любить)
+хочется	verb	feel like, want (хотеться: мне хочется = I feel like)
+жена	noun	wife
+сами	pron	ourselves, yourselves, themselves; by oneself (сам, plural)
+забудь	verb	forget! (забыть, informal)
+звонил	verb	called, phoned; rang (звонить, masculine)
+ест	verb	he/she/it eats, is eating (есть)
+проблему	noun	problem (проблема, accusative)
+уверена	adj	sure, certain (уверенный, feminine: я уверена = I am sure)
+недели	noun	weeks; of a week (неделя)
+любимый	adj	favourite; beloved; darling
+услышать	verb	to hear
+узнать	verb	to find out, to learn; to recognize
+ел	verb	ate, was eating (есть, masculine)
+быстрее	adv	faster, more quickly (быстро, быстрый)
+моих	pron	my; of my (мой, plural)
+людям	noun	to people, for people (люди)
+поверить	verb	to believe
+вокруг	prep	around
+вашей	pron	your; of your (ваш, formal or plural, feminine)
+очки	noun	glasses, spectacles; points (очко, in a game)
+когда-то	adv	once, at one time, long ago
+означает	verb	means, signifies (означать)
+данный	adj	given; this, present
+стороны	noun	sides; of a side (сторона; с другой стороны = on the other hand)
+города	noun	cities, towns; of a city (город)
+тысячи	num	thousands; thousand (тысяча, after 2, 3, 4)
+миль	noun	miles, of miles (миля, plural)
+результате	noun	result (результат; в результате = as a result)
+дела	noun	things, matters, affairs; of a matter (дело; как дела? = how are you?)
+конечно	adv	of course, certainly
+посмотри	verb	look!, have a look! (посмотреть, informal)
+живу	verb	I live (жить)
+следовало	verb	should have, ought to have; followed (следовать, neuter)
+согласен	adj	agree (согласный, masculine: я согласен = I agree)
+имени	noun	of a name, name (имя); named after
+открыл	verb	opened; discovered (открыть, masculine)
+обещал	verb	promised (обещать, masculine)
+вести	verb	to lead; to drive (a car); to conduct
+конце	noun	end (конец; в конце = at the end)
+изучать	verb	to study, to learn (a subject)
+та	det	that, that one (тот, feminine)
+зонтик	noun	umbrella
+одежду	noun	clothes, clothing (одежда, accusative)
+языка	noun	of a language, of a tongue; languages (язык, after 2, 3, 4)
+чуть	adv	a little, slightly; barely; чуть не = almost
+школы	noun	schools; of a school (школа)
+стали	verb	became; began to (стать, plural); of steel (сталь)
+научиться	verb	to learn (how to do something)
+машины	noun	cars, machines; of a car (машина)
+стало	verb	became; began to (стать, neuter)
+войны	noun	of war; wars (война)
+самая	pron	the most (самый, feminine: самая большая = the biggest)
+полностью	adv	completely, fully
+пути	noun	way, path; of the way; ways (путь; в пути = on the way)
+первым	adj	first; as the first, with the first (первый)
+моим	pron	my; with my, to my (мой)
+мере	noun	measure, extent (мера; по крайней мере = at least)
+части	noun	parts; of a part (часть)
+состоит	verb	consists (состоять; состоит из = consists of)
+сама	pron	myself, yourself, herself; by oneself (сам, feminine)
+смотреть	verb	to look; to watch
+решить	verb	to decide; to solve
+жил	verb	lived (жить, masculine)
+безопасности	noun	of safety, of security; safety (безопасность)
+начали	verb	began, started (начать, plural)
+месяца	noun	of a month; months (месяц, after 2, 3, 4)
+рассказать	verb	to tell (a story, about something)
+поехал	verb	went, set off by vehicle (поехать, masculine)
+ребёнка	noun	child; of a child (ребёнок)
+следующем	adj	next, following (следующий; в следующем году = next year)
+цвет	noun	colour
+поесть	verb	to eat, to have something to eat
+подождать	verb	to wait (for a while)
+цветы	noun	flowers (цветок, plural)
+своими	pron	with one's own: my, your, his, her, etc. (свой, plural)
+нашли	verb	found (найти, plural)
+прочёл	verb	read, finished reading (прочесть, masculine)
+вовремя	adv	on time, in time
+столе	noun	table, desk (стол; на столе = on the table)
+называется	verb	is called, is named (называться)
+животные	noun	animals (животное, plural)
+трёх	num	three; of three (три)
+позже	adv	later
+ели	verb	ate, were eating (есть, plural); fir trees (ель)
+дерево	noun	tree; wood (material)
+странах	noun	countries (страна, plural; в странах = in countries)
+нём	pron	him, it (он, оно; after в, на, о)

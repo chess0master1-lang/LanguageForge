@@ -1,0 +1,672 @@
+# is: frequent words whose dictionary glosses lead with a rare, wrong or grammatical-description sense. Model-assisted for
+# LanguageForge, awaiting native-speaker review. These replace the dictionary entries for the listed words only.
+að	conj	that (joins clauses); to (before a verb: að borða = to eat); at, towards
+í	prep	in, at; into, to
+er	verb	am, is (vera); who, which, that; when
+á	prep	on, at, in; onto; owns, has (eiga); river
+og	conj	and
+ég	pron	I
+ekki	adv	not
+það	pron	it, that; there (það er = there is)
+við	pron	we; (prep.) with, by, at, against
+til	prep	to, towards; until; for
+hann	pron	he; him; it (for masculine nouns)
+þú	pron	you (one person)
+var	verb	was (vera)
+með	prep	with; by means of
+fyrir	prep	for; before, in front of; ago (fyrir ári = a year ago)
+af	prep	of, from, off; by (done by someone)
+eru	verb	are (they are; vera)
+um	prep	about; around; at, in (a time: um kvöldið = in the evening)
+en	conj	but; than
+hún	pron	she; it (for feminine nouns)
+því	conj	because; it, that (dative of það); therefore
+þetta	pron	this, that (þessi)
+eða	conj	or
+mér	pron	me, to me (dative of ég)
+frá	prep	from
+eftir	prep	after; by (written by); along; left, remaining
+þér	pron	you, to you (dative of þú)
+þegar	conj	when; already
+hefur	verb	has (hafa); you have
+hvað	pron	what; how (hvað ertu gamall? = how old are you?)
+hafa	verb	to have; they have
+sér	pron	himself, herself, itself, themselves (dative of sig); sees (sjá)
+vera	verb	to be
+þar	adv	there
+verið	verb	been (vera)
+eins	adv	alike, the same; as, like (eins og = like, as)
+mig	pron	me (accusative of ég)
+svo	adv	so; then
+þess	pron	of it, of that (genitive of það)
+yfir	prep	over, above; across; more than
+verður	verb	becomes, will be; has to (verða)
+voru	verb	were (they were; vera)
+upp	adv	up
+út	adv	out (movement)
+honum	pron	him, to him (dative of hann)
+þig	pron	you (accusative of þú)
+getur	verb	can, is able to (geta)
+þau	pron	they, them (mixed group or neuter); those
+þeir	pron	they (men, or masculine nouns); those
+sé	verb	be, is (subjunctive of vera); I see (sjá)
+mjög	adv	very
+vegna	prep	because of
+allt	pron	everything, all (allur)
+mun	verb	will (munu)
+ertu	verb	are you (ert þú)
+aftur	adv	again; back
+sig	pron	himself, herself, itself, themselves, oneself
+hverju	pron	what, which; each, every (dative of hver)
+dag	noun	day (accusative of dagur); í dag = today
+þessi	pron	this, that; these, those (neuter plural)
+oft	adv	often
+árið	noun	the year; in the year (ár)
+sagði	verb	said (segja)
+fram	adv	forward, forth; fram að = until
+tíma	noun	time; hour; lesson (tími)
+einnig	adv	also, too
+hver	pron	who, which; each, every
+okkur	pron	us, to us (við)
+vel	adv	well
+koma	verb	to come; arrival
+mikið	adv	much, a lot
+maður	noun	man; person; one, you (people in general)
+ert	verb	are (you are; vera)
+ekkert	pron	nothing; no, not any (enginn)
+hægt	adj	possible (það er hægt = it is possible); slowly
+hjá	prep	with, at (someone's place); by, next to
+kom	verb	came (koma)
+of	adv	too (of mikið = too much)
+taka	verb	to take
+hafi	verb	have, has (subjunctive of hafa); sea (dative of haf)
+þeim	pron	them, to them; those (dative)
+meira	adv	more
+áður	adv	before, earlier; áður en = before (something happens)
+þá	adv	then; them (accusative of þeir)
+þarf	verb	need, needs; has to (þurfa)
+væri	verb	would be, were (vera)
+fólk	noun	people
+segja	verb	to say, to tell
+fór	verb	went, left (fara)
+saman	adv	together
+svona	adv	like this, like that; such
+undir	prep	under
+enn	adv	still, yet
+inn	adv	in, into (movement)
+hana	pron	her (accusative of hún); it
+sínum	det	his own, her own, their own (dative of sinn)
+stað	noun	place (staður); af stað = off, on one's way
+gær	adv	yesterday (í gær = yesterday)
+nota	verb	to use
+allir	pron	everyone, all (allur)
+fer	verb	go, goes; leave, leaves (fara)
+get	verb	I can (geta)
+fá	verb	to get, to receive
+sama	pron	same (sami); mér er sama = I don't care
+hvar	adv	where
+heldur	adv	rather, instead; but; holds, thinks (halda)
+mín	det	my, mine (feminine of minn); of me (ég)
+milli	prep	between
+þessu	pron	this, that (dative of þessi)
+þó	adv	though, however, still; þó að = although
+aldrei	adv	never
+aðeins	adv	only, just; a little
+þessa	pron	this, that; these, those (þessi)
+hvort	conj	whether, if; which (of two)
+verða	verb	to become; to have to, must; will be
+alltaf	adv	always
+klukkan	noun	the clock; at ... o'clock (klukkan tvö = at two o'clock)
+bara	adv	just, only
+án	prep	without
+einn	num	one; alone
+ættir	verb	you should, you ought to (eiga); families (ætt)
+má	verb	may, is allowed to (mega)
+halda	verb	to hold, to keep; to think, to believe
+erum	verb	are (we are; vera)
+hversu	adv	how (hversu mikið = how much)
+þær	pron	they, them (women, or feminine nouns); those
+eitt	num	one (neuter of einn)
+öðrum	pron	other, another; others (dative of annar)
+henni	pron	her, to her (dative of hún)
+ætti	verb	should, ought to (eiga)
+læra	verb	to learn, to study
+sá	pron	that, the one (sá sem = the one who); saw (sjá)
+ára	noun	years old (tíu ára = ten years old); of years (ár)
+átt	verb	you have, you own; should (þú átt að = you should) (eiga); direction
+sinni	noun	time, occasion (einu sinni = once); his/her/their own (dative of sinn)
+niður	adv	down
+sjá	verb	to see
+enginn	pron	no one, nobody; no, none
+gert	verb	done, made (gera)
+langar	verb	want, wants (mig langar = I want; langa); long (langur)
+rétt	adj	right, correct (réttur); correctly; just
+hér	adv	here
+þín	det	your, yours (feminine of þinn); of you (þú)
+eitthvað	pron	something, anything; some
+leið	noun	way, route; felt, passed (líða)
+líka	adv	also, too; to like (mér líkar = I like)
+síðan	adv	then, afterwards; since; ago
+hins	pron	of the other (hinn); hins vegar = on the other hand
+þið	pron	you (more than one person)
+heim	adv	home (movement: fara heim = to go home); world (heimur)
+minni	adj	smaller, less (lítill); memory; my (dative of minn)
+ferðast	verb	to travel
+ár	noun	year, years
+jafnvel	adv	even; perhaps even
+hluti	noun	part; things (accusative plural of hlutur)
+mitt	det	my, mine (neuter of minn)
+gerir	verb	does, makes; you do, you make (gera)
+annað	pron	other, another, something else; second (annar)
+hátt	adv	loudly; high; way, manner (háttur)
+núna	adv	now
+áfram	adv	on, onward, forward; still (continuing)
+lengur	adv	longer (time); ekki lengur = no longer
+átti	verb	had, owned; was supposed to (eiga)
+nú	adv	now; well (nú já = oh, I see)
+tók	verb	took (taka)
+nokkuð	adv	quite, rather; anything, at all
+öll	pron	all, whole (allur)
+ganga	verb	to walk, to go; to work out
+eina	num	one (accusative of einn); only (hin eina = the only one)
+börn	noun	children (barn)
+veit	verb	know, knows (vita)
+farið	verb	gone (fara)
+orðið	verb	become (verða); the word (orð)
+yfirleitt	adv	usually, generally; at all
+skal	verb	shall, will (skulu)
+þína	det	your, yours (accusative of þinn)
+sitt	det	his own, her own, its own, their own (neuter of sinn)
+finna	verb	to find; to feel
+þessum	pron	this, that; these, those (dative of þessi)
+meðal	prep	among; medicine; meðal annars = among other things
+öllum	pron	all, everyone (dative of allur)
+einu	num	one (dative of einn); einu sinni = once
+sína	det	his own, her own, their own (accusative of sinn)
+hefði	verb	had, would have (hafa)
+hugsa	verb	to think
+þitt	det	your, yours (neuter of þinn)
+sagt	verb	said, told (segja)
+kaupa	verb	to buy
+áhrif	noun	effect, influence
+hvert	adv	where to; which, each, every (neuter of hver)
+fékk	verb	got, received (fá)
+meiri	adj	more, greater (mikill)
+gegn	prep	against
+tungumál	noun	language
+góður	adj	good
+gott	adj	good (neuter of góður)
+innan	prep	within, inside
+gegnum	prep	through (í gegnum = through)
+búinn	adj	finished, done (ég er búinn að borða = I have eaten)
+hérna	adv	here; um, er (filler word)
+skilja	verb	to understand; to separate, to divorce
+hvers	pron	whose, of what; of each (hver); hvers vegna = why
+frekar	adv	rather, quite; rather, preferably
+morgun	noun	morning (morgunn); á morgun = tomorrow; í morgun = this morning
+tíu	num	ten
+utan	prep	outside; from outside; abroad
+fimm	num	five
+bíl	noun	car (accusative/dative of bíll)
+gerði	verb	did, made (gera)
+mínum	det	my, mine (dative of minn)
+sæti	noun	seat; place (in a ranking)
+tveimur	num	two (dative of tveir)
+fleiri	adj	more (in number; margur)
+margir	adj	many, many people (margur)
+alla	pron	all, everyone (accusative of allur)
+mína	det	my, mine (accusative of minn)
+fyrst	adv	first, at first; since, as
+heima	adv	at home
+næstum	adv	almost
+mundi	verb	would (munu); remembered (muna)
+ykkur	pron	you, to you (more than one person; þið)
+stundum	adv	sometimes
+þann	pron	that, the one (accusative of sá)
+tveggja	num	of two (genitive of tveir)
+kominn	verb	come, arrived (past participle of koma)
+verð	noun	price; I become, I must (verða)
+gefa	verb	to give
+betur	adv	better (from vel)
+fyrr	adv	earlier, sooner, before
+árum	noun	years (dative of ár)
+hverjum	pron	whom, who; each, every (dative of hver)
+áttu	verb	do you have, you have (eiga + þú); they had (eiga)
+býr	verb	lives, resides (búa)
+séð	verb	seen (sjá)
+leggja	verb	to lay, to put; to park
+allan	pron	all, the whole (accusative of allur)
+stór	adj	big, large
+aðra	pron	other, another; others (accusative of annar)
+hinn	pron	the other; the (hinn góði = the good one)
+neitt	pron	anything (ekki neitt = nothing)
+hélt	verb	thought; held, kept (halda)
+lagi	noun	order (í lagi = OK, all right); song, layer (dative of lag)
+elska	verb	to love
+talar	verb	speaks, talks; you speak (tala)
+ensku	noun	English (the language; enska)
+daginn	noun	the day (dagur); góðan daginn = good day, hello
+sex	num	six
+satt	adj	true (sannur)
+öðru	pron	other, another, something else (dative of annar)
+engin	pron	no, none, no one (feminine of enginn)
+bæði	conj	both (bæði ... og = both ... and)
+ein	num	one (feminine of einn); alone
+móti	prep	against, opposite, towards (á móti); meet (dative of mót)
+þínum	det	your, yours (dative of þinn)
+komast	verb	to get (somewhere), to manage to get there
+gamall	adj	old
+ykkar	pron	your, yours (more than one person)
+þennan	pron	this, that (accusative of þessi)
+hefðir	verb	you would have, you had (hafa); traditions (hefð)
+eiga	verb	to own, to have; eiga að = to be supposed to, should
+strax	adv	immediately, right away
+þúsund	num	thousand
+láta	verb	to let; to make (someone do something); to put
+séu	verb	are, be (they; subjunctive of vera)
+hluta	noun	part (hluti); of things (hlutur)
+gaman	noun	fun (það er gaman = it is fun)
+þannig	adv	like that, in that way, so
+lengi	adv	for a long time
+höfum	verb	we have (hafa)
+góða	adj	good (form of góður)
+bað	verb	asked (biðja); bath
+vilja	verb	to want
+mat	noun	food (accusative/dative of matur); assessment
+allar	pron	all (feminine plural of allur)
+efni	noun	material, substance; subject, topic
+samt	adv	still, yet, nevertheless
+þátt	noun	part (taka þátt í = to take part in); episode (þáttur)
+ári	noun	year (dative of ár); á ári = per year
+notað	verb	used (nota)
+hingað	adv	here, to this place (movement)
+hætta	verb	to stop, to quit; danger
+föður	noun	father (form of faðir)
+líta	verb	to look; líta út = to look, to appear
+nema	conj	except, unless
+úti	adv	outside, outdoors
+fætur	noun	feet, legs (fótur); fara á fætur = to get up
+bækur	noun	books (bók)
+lítið	adj	small, little (neuter of lítill); not much
+tvö	num	two (neuter of tveir)
+vandamál	noun	problem
+þessar	pron	these, those (feminine plural of þessi)
+sinnum	noun	times (þrisvar sinnum = three times)
+leita	verb	to search, to look for
+sögu	noun	story; history (form of saga)
+annars	adv	otherwise, or else; of another (annar)
+nokkrum	pron	a few, several, some (dative of nokkur)
+haldið	verb	held, kept; thought (halda)
+skoða	verb	to look at, to examine
+tekið	verb	taken (taka)
+tveir	num	two
+þarna	adv	there, over there
+daga	noun	days (accusative of dagur)
+vita	verb	to know (a fact)
+nóg	adv	enough
+hratt	adv	fast, quickly
+alls	adv	in total, altogether; alls ekki = not at all
+synda	verb	to swim
+byrja	verb	to begin, to start
+annan	pron	another, other; second (accusative of annar)
+þangað	adv	there, to that place (movement)
+þrjú	num	three (neuter of þrír)
+engu	pron	nothing, no, none (dative of enginn)
+annar	pron	another, other; second (2nd)
+barnið	noun	the child (barn)
+nýja	adj	new (form of nýr)
+opna	verb	to open
+nærri	adv	near, close; nearly
+hjálpa	verb	to help
+horfa	verb	to look, to watch (horfa á = to watch)
+smá	adj	a little, a bit; small
+flýta	verb	to hurry, to speed up (flýta sér = to hurry)
+fólki	noun	people (dative of fólk)
+enga	pron	no, none, no one (accusative of enginn)
+þurfa	verb	to need; to have to
+best	adv	best
+sjö	num	seven
+spila	verb	to play (a game, music or an instrument)
+ferð	noun	trip, journey; you go (fara)
+snemma	adv	early
+nemendur	noun	students, pupils (nemandi)
+kunna	verb	to know how to, can; to know (a language, a song)
+öllu	pron	all, everything (dative of allur)
+sömu	pron	same (form of sami)
+ljós	noun	light; (adj.) light-coloured, blond
+veita	verb	to give, to grant, to provide
+sínu	det	his own, her own, its own, their own (dative of sinn)
+sýna	verb	to show
+notuð	verb	used (nota)
+öld	noun	century; age
+virkilega	adv	really
+bíða	verb	to wait
+betra	adj	better (neuter of betri)
+skrifa	verb	to write
+orð	noun	word, words
+myndir	noun	pictures; films (mynd); you would (munu)
+þörf	noun	need
+önnur	pron	another, other; second (form of annar)
+degi	noun	day (dative of dagur)
+verði	verb	become, will be (subjunctive of verða); price (dative of verð)
+aðrar	pron	other, others (feminine plural of annar)
+aðrir	pron	other, others; other people (annar)
+engan	pron	no, none, no one (accusative of enginn)
+te	noun	tea
+ennþá	adv	still, yet
+gat	verb	could, was able to (geta); hole
+hitta	verb	to meet; to hit (a target)
+vissi	verb	knew (vita)
+hugmynd	noun	idea
+leit	verb	looked (líta); search
+fljótt	adv	quickly, soon
+lífið	noun	life, the life (líf)
+nokkur	pron	some, a few, several; any
+hve	adv	how (hve margir = how many)
+borð	noun	table
+landi	noun	land, country (dative of land); fellow countryman
+konur	noun	women; wives (kona)
+nær	adv	nearer, closer; reaches, catches (ná)
+höfuðborg	noun	capital city
+þessari	pron	this, that (dative feminine of þessi)
+sín	det	his own, her own, its own, their own (form of sinn); of oneself
+sú	pron	that, the one (feminine of sá)
+reyna	verb	to try
+tekur	verb	takes; you take (taka)
+lokið	verb	finished, over (ljúka)
+kvöld	noun	evening; í kvöld = tonight
+tuttugu	num	twenty
+gleyma	verb	to forget
+einhvern	pron	someone, some (accusative of einhver)
+sjónvarpið	noun	the television (sjónvarp)
+skrifaði	verb	wrote (skrifa)
+rangt	adj	wrong, incorrect (rangur); wrongly
+handa	prep	for (a person: handa þér = for you)
+næsta	adj	next (form of næstur)
+betri	adj	better (from góður)
+nokkrar	pron	a few, several, some (feminine plural of nokkur)
+líf	noun	life
+tvær	num	two (feminine of tveir)
+eyða	verb	to spend (time, money); to delete, to destroy
+ná	verb	to reach; to get, to catch; to manage
+lauk	verb	finished, ended (ljúka); onion (laukur)
+haft	verb	had (hafa)
+komu	verb	came (they came; koma); arrival
+sumir	pron	some, some people
+menn	noun	men; people (maður)
+yrði	verb	would be, would become (verða)
+staðar	noun	of a place (staður); til staðar = present, available
+upptekinn	adj	busy
+gengur	verb	walks, goes (ganga); hvernig gengur? = how is it going?
+átta	num	eight
+viss	adj	certain, sure
+baka	verb	to bake; pie
+hegðun	noun	behaviour
+þremur	num	three (dative of þrír)
+stóð	verb	stood (standa)
+gekk	verb	walked, went (ganga)
+minna	adv	less; to remind (minna á = to remind of)
+land	noun	country; land
+grein	noun	article (text); branch
+heiminum	noun	the world (dative of heimur)
+sérstaklega	adv	especially, particularly
+þeirri	pron	that, the one (dative feminine of sá)
+draga	verb	to pull, to drag, to draw
+myndi	verb	would (munu)
+notkun	noun	use, usage
+dæmis	noun	example (dæmi); til dæmis = for example
+tími	noun	time; hour; lesson
+bjór	noun	beer; beaver
+nótt	noun	night
+vinnunni	noun	work, the job (dative of vinna); í vinnunni = at work
+held	verb	I think; I hold (halda)
+vildi	verb	wanted; would like (vilja)
+nýtt	adj	new (neuter of nýr)
+síns	det	his own, her own, its own, their own (genitive of sinn)
+þinni	det	your, yours (dative feminine of þinn)
+konar	noun	kind of, sort of (alls konar = all kinds of)
+kannski	adv	maybe, perhaps
+liggur	verb	lies, is lying (liggja)
+telja	verb	to think, to consider; to count
+fóru	verb	went, left (they; fara)
+kosti	noun	advantages; choice (kostur); að minnsta kosti = at least
+fjarlægð	noun	distance
+leiðir	noun	ways, routes (leið); leads (leiða)
+aldar	noun	of a century (genitive of öld)
+hata	verb	to hate
+faðir	noun	father
+vinnu	noun	work, job (form of vinna)
+mistök	noun	mistake, mistakes
+vinnuna	noun	work, the job (accusative of vinna)
+eruð	verb	are (you, more than one person; vera)
+greiða	verb	to pay; to comb; favour (greiði)
+manna	noun	of men, of people (genitive plural of maður)
+mál	noun	matter, issue, case; language
+munum	verb	we will (munu); we remember (muna)
+tvo	num	two (accusative masculine of tveir)
+sinna	verb	to attend to, to take care of; of one's own (sinn)
+sofa	verb	to sleep
+þínu	det	your, yours (dative of þinn)
+lögreglan	noun	the police (lögregla)
+fljúga	verb	to fly
+maðurinn	noun	the man; the person (maður)
+munu	verb	will (they will; future)
+fyrirtæki	noun	company, business
+hóf	verb	began, started (hefja); moderation
+yfirvöld	noun	authorities (yfirvald)
+seinn	adj	late; slow
+hví	adv	why (formal or old-fashioned)
+japönsku	noun	Japanese (the language; japanska)
+einhver	pron	someone, somebody; some, any
+sjálfur	pron	myself, yourself, himself (masculine); self
+gætir	verb	you could, you might (geta)
+hvern	pron	whom, which; each, every (accusative of hver)
+vinir	noun	friends (vinur)
+hringja	verb	to call, to phone; to ring
+ættum	verb	we should, we ought to (eiga)
+ákveða	verb	to decide
+tónlist	noun	music
+afrit	noun	copy
+áhuga	noun	interest (áhugi); hafa áhuga á = to be interested in
+hr	noun	Mr (short for herra)
+senda	verb	to send
+stund	noun	while, moment, short time
+sökum	prep	because of, due to
+löndum	noun	countries, lands (dative plural of land)
+herra	noun	Mr; gentleman, sir; lord, master
+sínar	det	his own, her own, their own (feminine plural of sinn)
+mars	noun	March (month)
+hið	article	the (before an adjective, formal: hið góða = the good)
+leiddi	verb	led (leiða)
+raun	noun	reality (í raun = really, in fact); ordeal, trial
+heimsækja	verb	to visit
+annarra	pron	of others, of other people (genitive plural of annar)
+fólks	noun	of people, people's (genitive of fólk)
+heimi	noun	world (dative of heimur)
+netinu	noun	the internet, the net (dative of net); á netinu = online
+sögn	noun	verb (grammar); account (að sögn = according to)
+ásamt	prep	together with, along with
+skil	verb	I understand (skilja)
+jafn	adv	as, equally (jafn stór og = as big as); (adj.) equal, even
+skoðun	noun	opinion; examination, inspection
+seint	adv	late
+veikur	adj	ill, sick; weak
+vona	verb	to hope
+vin	noun	friend (accusative/dative of vinur); oasis
+loksins	adv	finally, at last
+konan	noun	the woman; the wife (kona)
+man	verb	remember, remembers (muna)
+leyfa	verb	to allow, to let
+þrjátíu	num	thirty
+reyndu	verb	try! (reyna + þú); they tried
+gerð	noun	type, make; making
+hita	noun	heat; fever (hiti); to heat
+nokkra	pron	a few, several, some (accusative of nokkur)
+fréttir	noun	news
+mynd	noun	picture, image; film
+bjó	verb	lived, resided (búa); bjó til = made
+missa	verb	to lose; to drop; missa af = to miss (a bus, a chance)
+ný	adj	new (form of nýr)
+jörðin	noun	the Earth; the ground (jörð)
+dauða	noun	death (form of dauði)
+upplýsingar	noun	information
+mínu	det	my, mine (dative of minn)
+verk	noun	work, piece of work, task; pain (verkur)
+hendi	noun	hand (dative of hönd)
+ríki	noun	state, country; kingdom
+aðallega	adv	mainly, mostly
+setja	verb	to put, to place
+sviði	noun	field, area; stage (dative of svið)
+landinu	noun	the country, the land (dative of land)
+sum	pron	some (form of sumur)
+reykja	verb	to smoke
+geri	verb	I do, I make (gera)
+kem	verb	I come, I am coming (koma)
+vanur	adj	used to, accustomed to; experienced
+falleg	adj	beautiful, pretty (fallegur)
+móður	noun	mother (form of móðir)
+systur	noun	sister (form of systir); sisters
+keyra	verb	to drive
+þrífa	verb	to clean
+deyja	verb	to die
+ofan	adv	from above, down; fyrir ofan = above
+fylla	verb	to fill
+setti	verb	put, placed (setja)
+bauð	verb	offered; invited (bjóða)
+hlusta	verb	to listen
+hafið	verb	you have (more than one person; hafa); the sea (haf); begun (hefja)
+skipti	noun	time, occasion (í fyrsta skipti = for the first time); exchange
+ung	adj	young (form of ungur)
+bílnum	noun	the car (dative of bíll)
+fimmtíu	num	fifty
+fljótlega	adv	soon
+hljóð	noun	sound
+svolítið	adv	a little, a bit
+sat	verb	sat, was sitting (sitja)
+dögum	noun	days (dative plural of dagur)
+vinum	noun	friends (dative plural of vinur)
+yngri	adj	younger (ungur)
+bróður	noun	brother (form of bróðir)
+elda	verb	to cook
+afar	adv	very, extremely; grandfathers (afi)
+þrjá	num	three (accusative masculine of þrír)
+löngu	adv	long (fyrir löngu = long ago); long (form of langur)
+níu	num	nine
+bæta	verb	to improve; to make up for; bæta við = to add
+skipta	verb	to change, to exchange; to divide, to share; to matter
+frábær	adj	great, excellent, fantastic
+lýst	verb	described (lýsa)
+dagur	noun	day
+íbúar	noun	inhabitants, residents (íbúi)
+þætti	noun	episode, part (form of þáttur); would seem, would find (þykja)
+mikill	adj	great, big; much, a lot of
+lengri	adj	longer (langur)
+vörur	noun	goods, products (vara)
+allra	pron	of all, of everyone (genitive plural of allur)
+stórum	adj	big, large (dative of stór)
+mynda	verb	to form; to photograph, to film; of pictures (mynd)
+jörðina	noun	the Earth; the ground (accusative of jörð)
+núverandi	adj	current, present
+nokkrir	pron	a few, several, some (masculine plural of nokkur)
+dæmi	noun	example
+auka	verb	to increase; extra
+uppruna	noun	origin (form of uppruni)
+sett	verb	put, placed (setja); set
+tegund	noun	type, kind; species
+milljón	noun	million
+flokki	noun	group, category; political party (dative of flokkur)
+flug	noun	flight
+kallað	verb	called (kalla)
+skaltu	verb	you shall, you should (skalt þú; skulu)
+vorum	verb	were (we were; vera)
+hjálp	noun	help
+hlakka	verb	to look forward (hlakka til = to look forward to)
+gráta	verb	to cry, to weep
+biðja	verb	to ask (for something), to request; to pray
+svarið	noun	the answer (svar)
+standa	verb	to stand
+númer	noun	number (phone number, house number, size)
+kynna	verb	to introduce, to present
+sækja	verb	to fetch, to pick up; sækja um = to apply for
+hvor	pron	which (of two); each (of two)
+sjálf	pron	myself, yourself, herself (feminine); themselves; self
+borga	verb	to pay
+sonur	noun	son
+trúa	verb	to believe
+þekkt	adj	known, well-known (þekktur)
+liðið	noun	the team (lið); passed, gone by (líða)
+gerast	verb	to happen; to become
+hundrað	num	hundred
+jen	noun	yen (Japanese currency)
+fær	verb	gets, receives (fá); able, skilled
+olli	verb	caused (valda)
+þýða	verb	to translate; to mean
+einni	num	one (dative feminine of einn)
+hverri	pron	which, whom; each, every (dative feminine of hver)
+einhverju	pron	something, some (dative of einhver)
+krefst	verb	demands, requires (krefjast)
+svæði	noun	area, region
+viðkomandi	adj	concerned, relevant; the person concerned
+skip	noun	ship
+tryggja	verb	to ensure, to guarantee; to insure
+enda	conj	and indeed, since, after all; end (form of endi); to end
+röð	noun	row, line, queue; order, series
+för	noun	journey, trip
+umhverfi	noun	environment, surroundings
+hefja	verb	to begin, to start; to raise, to lift
+hlutum	noun	things (dative plural of hlutur); parts (hluti)
+stjórn	noun	control, management; board; government
+leyti	noun	respect, regard (að mörgu leyti = in many ways)
+fela	verb	to hide; to entrust
+hraða	noun	speed (form of hraði); to speed up
+auk	prep	in addition to, besides
+afmæli	noun	birthday; anniversary
+tvisvar	adv	twice
+óvart	adv	accidentally, by accident
+klár	adj	clever, smart; ready
+augu	noun	eyes (auga)
+epli	noun	apple
+æ	interj	oh!, ouch!
+mínar	det	my, mine (feminine plural of minn)
+fáir	adj	few, few people (fár)
+farinn	verb	gone, left (past participle of fara)
+mjólk	noun	milk
+féll	verb	fell (falla)
+spurja	verb	-
+mæta	verb	to meet; to show up, to attend
+sólin	noun	the sun (sól)
+laus	adj	free, available; loose
+morgni	noun	morning (dative of morgunn)
+þínar	det	your, yours (feminine plural of þinn)
+breyta	verb	to change
+barn	noun	child
+göngutúr	noun	walk, stroll
+ungur	adj	young
+ákaflega	adv	extremely, very
+leikinn	noun	the game, the match; the play (accusative of leikur)
+ræða	verb	to discuss; speech
+reykingar	noun	smoking
+fé	noun	money, funds; sheep, livestock
+foreldrar	noun	parents
+yfirgefa	verb	to leave, to abandon
+langa	verb	to want (mig langar í = I want); long (form of langur)
+lokum	noun	end (dative plural of lok); að lokum = finally, in the end
+forseti	noun	president
+árangur	noun	success, results
+samskipti	noun	communication, relations
+nafn	noun	name
+venjulega	adv	usually, normally
+bráð	noun	prey; í bráð = for now
+ráð	noun	advice; council; means, solution
+ána	noun	the river (accusative of á)
+þessir	pron	these, those (masculine plural of þessi)
+trú	noun	faith, belief; religion
+hendur	noun	hands (hönd)
+eigi	verb	own, have (subjunctive of eiga); not (old or formal)
+náð	verb	reached, got, managed (ná); mercy, grace
+lok	noun	end; lid
+jarðar	noun	of the earth (genitive of jörð)
+þriggja	num	of three (genitive of þrír)
+leyfi	noun	permission; licence, permit; leave (time off)
+skapa	verb	to create
+síðari	adj	later, latter, second (of two)
