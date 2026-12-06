@@ -257,6 +257,13 @@ export function comprehensionIntro(course, level, chunk, n) {
     'Source: Belebele (Meta AI, CC BY-SA 4.0), built on FLORES-200 passages from Wikinews, Wikijunior and Wikivoyage.'];
   return { id: `comprehension-intro-${n}`, u: n, level, intro: true, title: `Reading strategy: ${chunk[0].title}`, summary: `How to work through ${chunk.length} ${level} passages and their questions.`, body, examples: [[first, '']], drills: [] };
 }
+export function listeningIntro(course, level, chunk, n) {
+  const body = [`${chunk.length} recorded passages at about ${level} (${chunk.map(t => t.title).join('; ')}), each read sentence by sentence by native speakers of ${course.name}, followed by questions written in ${course.name} with four options.`,
+    'Listen to the whole passage once for the gist: who or what it is about and what happens. Then read the question and listen again for the part it refers to; use “Slower” if you need it. Some questions ask what the passage implies rather than what it states.',
+    'The transcript is shown only after you answer, so you can check what you missed. Readers change between sentences, as in the recordings themselves.',
+    'Sources: FLEURS recordings (Google, CC BY 4.0) of Belebele passages and questions (Meta AI, CC BY-SA 4.0).'];
+  return { id: `listening-intro-${n}`, u: n, level, intro: true, title: `Listening strategy: ${chunk[0].title}`, summary: `How to work through ${chunk.length} ${level} recorded passages and their questions.`, body, examples: [], drills: [] };
+}
 export function patternUnits(data, base, part = 'Patterns') {
   const units = [], vocab = [];
   (data?.patterns || []).forEach((p, i) => {
@@ -376,9 +383,12 @@ async function addGenerated(courseId, catId) {
   { const pr = prosodyUnits(await loadGenerated('prosody', catId), base, course); if (pr.units.length) { add.units.push(...pr.units); add.grammar.push(...pr.grammar); add.vocab.push(...pr.vocab); base += pr.units.length; add.sources.push({ title: 'Pronunciation A2–C1 — stress, intonation, shadowing (data/prosody)', use: `${pr.units.length} “Pronunciation” units: stress computed from English Wiktionary IPA (CC BY-SA 4.0 / GFDL), WALS (CC BY 4.0), Tatoeba recordings.` }); } }
   const comp = [];
   let cn = 0;   // comprehension units numbered after the units added above
+  // recorded passages (scripts/listening/build_passages.py) are taken from the end of each level's list and become
+  // listening comprehension; the reading units, cut from the start, keep their numbers and contents
+  const heard = belebele?.passages?.length ? (await loadGenerated('belebele-audio', catId))?.passages || {} : {};
   if (belebele?.passages?.length) {
-    const byLevel = {};
-    for (const t of belebele.passages) (byLevel[t.level] ||= []).push(t);
+    const byLevel = {}, byLevelL = {};
+    for (const t of belebele.passages) (heard[t.id] ? (byLevelL[t.level] ||= []) : (byLevel[t.level] ||= [])).push(heard[t.id] ? { ...t, audio: heard[t.id].audio, secs: heard[t.id].secs } : t);
     for (const level of ['B1', 'B2', 'C1']) {
       const all = byLevel[level] || [];
       // every sixth passage (at least two when there are six or more) is reserved for the level examination
@@ -395,7 +405,23 @@ async function addGenerated(courseId, catId) {
         add.grammar.push(comprehensionIntro(course, level, chunk, n));
       }
     }
+    for (const level of ['B1', 'B2', 'C1']) {
+      const all = byLevelL[level] || [];
+      const nres = all.length >= 6 ? Math.max(2, Math.floor(all.length / 6)) : 0;
+      const ps = []; let taken = 0;
+      all.forEach((t, i) => { if (taken < nres && i % 6 === 5) { comp.push({ ...t, u: -1, reserved: true }); taken++; } else ps.push(t); });
+      for (let k = 0; k < ps.length; k += 3) {
+        const n = base + (++cn);
+        const chunk = ps.slice(k, k + 3), nq = chunk.reduce((s, t) => s + t.qs.length, 0);
+        add.units.push({ n, level, section: level, part: 'Comprehension', listening: true, k: k / 3 + 1, size: nq, corpus: true, generated: true,
+          title: `Listening ${level} · ${chunk[0].title}`, goal: `Listen to ${chunk.length} passages read by native speakers of ${course.name} and answer ${nq} multiple-choice questions written in ${course.name}; the transcript follows each answer (FLEURS recordings, CC BY 4.0; Belebele questions, CC BY-SA 4.0).`,
+          can: ['Follow a recorded passage without the text', 'Catch the detail a question asks for', 'Infer what the speaker implies'] });
+        for (const t of chunk) comp.push({ ...t, u: n });
+        add.grammar.push(listeningIntro(course, level, chunk, n));
+      }
+    }
     base += cn;
+    if (Object.keys(heard).length) add.sources.push({ title: 'FLEURS recordings of Belebele passages (Google, 2022; Meta AI, 2023)', use: `${Object.keys(heard).length} passages read sentence by sentence by native speakers (CC BY 4.0), with the Belebele questions (CC BY-SA 4.0).` });
     add.sources.push({ title: 'Belebele reading comprehension (Meta AI, 2023)', use: `${belebele.n} FLORES passages with ${belebele.questions} questions in the language (${belebele.license}).` });
   }
   const culture = await loadGenerated('culture-units', catId);   // attested culture/register units (js/data/culture.js)

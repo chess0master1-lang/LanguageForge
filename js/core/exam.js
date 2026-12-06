@@ -77,7 +77,11 @@ export function buildExam(course, state, level, { attempt = 1, tts = false } = {
   sections.push({ skill: 'speaking', items: take(SZ.speaking, SZ.reading + SZ.writing).map(v => X.speakingExercise(course, { t: v.t, en: v.en[0], alts: v.alts, audio: v.audio, tr: v.tr }, 'produce', { rnd })).filter(Boolean) });
   // reading comprehension in the language (Belebele passages not yet opened: the lesson-done record names them)
   const done = new Set(Object.keys(state.courses?.[course.id]?.lessonsDone || {}));
-  const cps = (course.comprehension || []).filter(t => t.level === level && (t.reserved || !done.has(`${t.u}.read.${t.id}`)));
+  const cpsAll = (course.comprehension || []).filter(t => t.level === level && (t.reserved || !done.has(`${t.u}.read.${t.id}`)));
+  const cps = cpsAll.filter(t => !t.audio);
+  // listening comprehension: recorded passages held back for the examination first (native readers, never in a lesson)
+  const lps = cpsAll.filter(t => t.audio), heardPs = [...shuffle(lps.filter(t => t.reserved), rnd), ...shuffle(lps.filter(t => !t.reserved), rnd)].slice(0, 2);
+  if (heardPs.length) sections.push({ skill: 'listening comprehension', ...(heardPs.every(t => t.reserved) ? {} : { independent: false, label: 'recorded passages not all reserved for examinations' }), items: heardPs.flatMap(t => X.mcqComprehension(course, t, rnd)).slice(0, 6) });
   const unseenPassages = [...shuffle(cps.filter(t => t.reserved), rnd), ...shuffle(cps.filter(t => !t.reserved), rnd)].slice(0, 2);
   if (unseenPassages.length) sections.push({ skill: 'comprehension', items: unseenPassages.flatMap(t => X.mcqComprehension(course, t, rnd)).slice(0, 8) });
   // grammar: cloze on unseen pattern-unit sentences of the level (the learner must supply a word the pattern depends on)

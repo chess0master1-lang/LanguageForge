@@ -388,6 +388,13 @@ export function letterExercise(course, idx, type = 'letter', { rnd = Math.random
 
 /** Multiple-choice comprehension in the language itself (Belebele passages): question and four options are in the language. */
 export function mcqComprehension(course, passage, rnd = Math.random) {
+  // A recorded passage (data/belebele-audio): the learner hears native readers (FLEURS) and answers without the text;
+  // the transcript is shown only after answering.
+  if (passage.audio) return passage.qs.map((q, i) => ({
+    courseId: course.id, type: 'choose', skill: 'listening', level: lvl(passage.level), input: 'choice', prompt: q.q, promptTl: true, instruction: 'Listen to the passage, then choose the answer',
+    audioUrl: passage.audio, credit: 'Recording: FLEURS native readers (Google) · CC BY 4.0. Passage and questions: Belebele (Meta AI) · CC BY-SA 4.0.',
+    choices: shuffle(q.choices, rnd), choicesTl: true, answer: [q.a], mode: 'target', cardId: null, explain: `Transcript: ${passage.text}`, belebele: `${passage.id}.${i}`, listenPassage: true,
+  }));
   const ctx = { title: passage.title, level: passage.level, kind: 'Passage', paras: [[passage.text, '']], source: 'Belebele (Meta AI) · CC BY-SA 4.0', license: 'CC BY-SA 4.0' };
   return passage.qs.map((q, i) => ({
     courseId: course.id, type: 'choose', skill: 'reading', level: lvl(passage.level), input: 'choice', prompt: q.q, promptTl: true, instruction: 'Read the passage, then choose the answer',

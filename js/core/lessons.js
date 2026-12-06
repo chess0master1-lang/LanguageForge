@@ -116,7 +116,7 @@ export function unitLessons(course, unit) {
   const add = (kind, k, title) => L.push({ id: `${unit.n}.${kind}${k ? `.${k}` : ''}`, unit: unit.n, kind, k: k || 0, title: title || KIND_TITLE[kind] });
   const sentences = items.filter(v => v.sentence), words = items.filter(v => !v.sentence);
   if (!items.length) {
-    if (unit.part === 'Comprehension') { course.grammar.filter(g => g.u === unit.n && g.intro).forEach((g, i) => add('grammar', i + 1, g.title)); (course.comprehension || []).filter(t => t.u === unit.n).forEach((t, i) => add('read', i + 1, `Passage: ${t.title}`)); if (L.length) { add('test'); return L; } }
+    if (unit.part === 'Comprehension') { course.grammar.filter(g => g.u === unit.n && g.intro).forEach((g, i) => add('grammar', i + 1, g.title)); (course.comprehension || []).filter(t => t.u === unit.n).forEach((t, i) => add('read', i + 1, `${t.audio ? 'Listen' : 'Passage'}: ${t.title}`)); if (L.length) { add('test'); return L; } }
     // a unit that is only grammar (the generated “How <language> works” profile): its topics are its lessons
     const gs = course.grammar.filter(g => g.u === unit.n);
     if (gs.length) { gs.forEach((g, i) => add('grammar', i + 1, g.title)); return L; }
@@ -316,7 +316,7 @@ export function buildUnitLesson(state, course, lessonId, opts = {}) {
     case 'read': {
       if (unit.part === 'Comprehension') {
         const t = (course.comprehension || []).filter(x => x.u === unit.n)[lesson.k - 1];
-        if (t) block('reading', `Read: ${t.title}`, 'input', 'Read the passage in the language and answer the questions in the language.', X.mcqComprehension(course, t, rnd));
+        if (t) block(t.audio ? 'listening' : 'reading', `${t.audio ? 'Listen' : 'Read'}: ${t.title}`, 'input', t.audio ? 'Listen to the recorded passage and answer the questions in the language; the transcript follows each answer.' : 'Read the passage in the language and answer the questions in the language.', X.mcqComprehension(course, t, rnd));
         break;
       }
       if (isCorpus) {
