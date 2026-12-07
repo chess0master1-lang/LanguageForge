@@ -13,7 +13,7 @@ Generated 2026-12-07 by `scripts/report/registry.mjs` from the shipped data. Sta
 - linguistically reviewed: **0**
 - educationally validated: **0**
 - Major languages with any C2 units: **25 of 25**
-- Skill readiness (✓ across languages): speaking 178, listening 109, reading 226, writing 359, grammar 179, vocabulary 173
+- Skill readiness (✓ across languages): speaking 178, listening 109, reading 226, writing 359, grammar 179, vocabulary 172
 - Generated from verified data (counted apart from authored lessons): 5,869 pattern units, 4,831 topic units, 11,370 reading passages, 2,148 forms units, 773 sounds units, 900 everyday units, 15,637 comprehension units, 230 language profiles (WALS/Grambank)
 - Instruction before assessment: every unit's first lesson teaches in 359 of 359 courses (lowest share 100%); 32,364 of 32,364 generated units open with an explanation lesson; 230 generated pathways begin with the language profile
 - Model-assisted units (curriculum factory, every string attested in licensed corpora, awaiting native-speaker review): 2,730 in 165 courses
@@ -32,8 +32,8 @@ A cell is covered only when the shipped data has instruction (i), practice (p) a
 | A1 | — | 102 | 198 | 130 | 61 | 116 | 126 | 202 | 148 | 359 |
 | A2 | — | 171 | 155 | 119 | 62 | 118 | 120 | 159 | 159 | 155 |
 | B1 | — | 153 | 182 | 159 | 65 | 204 | 161 | 166 | 163 | 150 |
-| B2 | — | 130 | 143 | 158 | 101 | 202 | 159 | 162 | 155 | 141 |
-| C1 | — | 124 | 116 | 154 | 98 | 198 | 153 | 154 | 134 | 111 |
+| B2 | — | 130 | 142 | 158 | 101 | 202 | 159 | 162 | 155 | 141 |
+| C1 | — | 124 | 115 | 154 | 98 | 198 | 153 | 154 | 134 | 111 |
 
 | Language | Target | Status | Written units (A1/A2/B1/B2/C1/C2) | Generated (patterns/topics/passages/profile) | Units · lessons | Words (taught + core) | Sentences (B2–C1) | Audio | Spk Lis Rd Wr Gr Vo | MB | A0–C1 cells | Largest gaps |
 |---|---|---|---|---:|---:|---:|---:|---|---|---:|---:|---|
@@ -306,7 +306,7 @@ A cell is covered only when the shipped data has instruction (i), practice (p) a
 | Sepedi (Northern Sotho) (`nso`) | C1 | partially functional | 8/15/7/5/5/0 | 19/20/60/1 | 470 · 4,257 | 4,919 | 2,008 (1,706) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 3.3 | 26/48 | A1: 0 reserved exam sentences; A2: 0 reserved exam sentences |
 | Sesotho (`st`) | C1 | partially functional | 8/15/7/5/5/0 | 19/22/60/1 | 463 · 4,131 | 4,663 | 2,008 (1,706) | 54 dictation | ✓ ✓ ✓ ✓ ✓ ✓ | 2.7 | 27/48 | A1: 0 reserved exam sentences; A2: 0 reserved exam sentences |
 | Setswana (`tn`) | C1 | partially functional | 8/15/7/5/5/0 | 19/23/60/1 | 511 · 4,581 | 5,624 | 2,041 (1,708) | 58 dictation | ✓ ✓ ✓ ✓ ✓ ✓ | 2.8 | 28/48 | A1: 0 reserved exam sentences; A2: 0 reserved exam sentences |
-| Shona (`sn`) | C1 | partially functional | 6/11/6/4/5/0 | 19/15/60/1 | 489 · 4,406 | 5,416 | 2,051 (1,705) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 3 | 24/48 | A1: 8 reserved exam sentences; A2: 0 reserved exam sentences |
+| Shona (`sn`) | C1 | partially functional | 6/11/6/4/5/0 | 19/15/60/1 | 368 · 3,191 | 2,371 | 2,051 (1,705) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ◐ | 3.1 | 22/48 | A1: 8 reserved exam sentences; A2: 0 reserved exam sentences; 2,371 glossed words (< 2,500) |
 | Sicilian (`scn`) | C1 | partially functional | 6/7/7/5/5/0 | 24/21/60/0 | 582 · 6,723 | 5,495 | 8,182 (6,954) | 20 words | ✓ ◐ ✓ ✓ ✓ ✓ | 4.9 | 24/48 | A1: 0 reserved exam sentences; A2: 0 reserved exam sentences; word recordings only |
 | Sindhi (`sd`) | C1 | partially functional | 7/7/7/5/5/0 | 19/13/60/1 | 381 · 3,282 | 2,465 | 2,009 (1,707) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ◐ | 2.7 | 23/48 | A1: 0 reserved exam sentences; A2: 0 reserved exam sentences; 2,465 glossed words (< 2,500) |
 | Sinhala (`si`) | C1 | partially functional | 8/11/7/4/5/0 | 19/19/60/1 | 397 · 3,510 | 3,013 | 2,077 (1,709) | 59 dictation | ✓ ✓ ✓ ✓ ✓ ✓ | 2.9 | 24/48 | A1: 8 reserved exam sentences; A2: 0 reserved exam sentences |

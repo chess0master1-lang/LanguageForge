@@ -4,6 +4,10 @@ _Last updated: 2026-12-03_
 
 This document records what is built, what is verified, what is limited, and what comes next. It is deliberately candid: nothing listed as "done" is a placeholder.
 
+## 2026-12-07 — Shona word list rebuilt
+
+- 4,549 scanned-dictionary entries that occur in no sentence dropped, 1,510 frequent words added from the translated sentences (model-assisted, awaiting native-speaker review), 211 meanings corrected: 1,955 words (A1–B1). B2 and C1 vocabulary stay open.
+
 ## 2026-12-07 — Croatian complete on the structural audit and deep
 
 - Croatian: short everyday sentences recorded in the Croatian parliament (ParlaSpeech-HR, CLARIN.SI, CC BY-SA 4.0; pause on both sides, names left out), depth block, culture and register units, full-length writing models, 4 more C1 clips, core-word meanings reviewed.
