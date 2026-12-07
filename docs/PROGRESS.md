@@ -4,6 +4,10 @@ _Last updated: 2026-12-03_
 
 This document records what is built, what is verified, what is limited, and what comes next. It is deliberately candid: nothing listed as "done" is a placeholder.
 
+## 2026-12-07 — Uzbek complete on the structural audit; Lithuanian deep
+
+- Uzbek: 68 beginner recordings from the Uzbek Speech Corpus's phrasebook (clips checked for cut-off ends), 4 more C1 clips. Lithuanian: depth block, culture units, full-length writing models.
+
 ## 2026-12-07 — other languages' words taken out of the core data
 
 - The Wiktionary extractors read the first lang_code in a line, which can belong to a descendant or translation: French “agir” was a Haitian Creole
@@ -59,7 +63,7 @@ This document records what is built, what is verified, what is limited, and what
 
 ## 2026-12-06 — closing depth blocks; Arabic and Chinese listening; honest clip grading
 
-- arb es fr it pt gl de lb nl af sv nb da is ro ca ru uk pl cs sk sl bg hy fa ur bn gu mr ne ta te kn ml ha tr fi hu ga zh yue my ja ko vi th jv tl sw xh now meet every quantity in docs/DEPTH.md at A1–C1 (none did before). Quantity only: the content is
+- arb es fr it pt gl de lb nl af sv nb da is ro ca ru uk pl cs sk sl bg hy fa ur bn gu mr ne ta te kn ml ha tr fi hu ga lt zh yue my ja ko vi th jv tl sw xh now meet every quantity in docs/DEPTH.md at A1–C1 (none did before). Quantity only: the content is
   authored, corpus-attested and awaiting native-speaker review.
 - Arabic pack from SLR46 (107 hand-selected clips, A1–B1) and Chinese B1 pack from AISHELL-3 (39 clips), both Apache-2.0:
   arb and zh are structurally complete.

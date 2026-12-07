@@ -580,6 +580,23 @@
 "audio": 150
 },
 {
+"code": "slr_uz",
+"id": "uz",
+"name": "Uzbek",
+"script": "Latn",
+"dir": "ltr",
+"bcp47": "uz",
+"n": 68,
+"bands": {
+"A1": 24,
+"A2": 23,
+"B1": 21,
+"B2": 0,
+"C1": 0
+},
+"audio": 68
+},
+{
 "code": "slr_vi",
 "id": "vi",
 "name": "Vietnamese",

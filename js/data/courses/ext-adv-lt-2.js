@@ -1086,15 +1086,15 @@ export const EXT_ADV_LT_2 = advBlock('lt', 36, [
    ]
   },
   "writing": {
-   "prompt": "Write four or five sentences stating general facts: one about most people in a group, one saying nobody is of a kind, and one saying since when you have known someone.",
+   "prompt": "Write a short text of 120–150 words stating general facts: one about most people in a group, one saying nobody is of a kind, and one saying since when you have known someone.",
    "sub": "A good answer uses dauguma with a genitive plural, nėra with a genitive, and nuo with a genitive.",
    "use": [
     "dauguma",
     "nėra"
    ],
    "model": [
-    "Dauguma amerikiečių mėgsta mėsainius. Nepakeičiamų žmonių nėra. Pažinojau Džimą nuo vaikystės. Jis iškirpo skelbimą iš laikraščio.",
-    "The model states a generalisation, a negative fact and a time, using only attested sentences."
+    "Sakoma, kad nepakeičiamų žmonių nėra. Dauguma vadovų šiuo sakiniu tiki, o dauguma darbuotojų jo bijo. Aš pats ilgai maniau, kad tai tiesa, kol iš mūsų biuro išėjo Džimas. Pažįstu jį nuo vaikystės: kartu augome, lankėme tą pačią mokyklą, o vėliau dirbome viename kambaryje. Vieną rytą jis iškirpo iš laikraščio skelbimą apie darbą kitame mieste ir po mėnesio išvažiavo. Jo vietą greitai užėmė jaunas, protingas žmogus, kuris viską daro laiku ir beveik be klaidų. Atrodytų, niekas nepasikeitė. Tačiau dabar biure nėra juoko, nėra ilgų pokalbių prie kavos, ir dauguma kolegų po darbo iš karto skuba namo. Taigi pareigas tikrai gali perimti kas nors kitas, nes darbų, kurių negalima išmokti, beveik nėra. Bet žmogus yra daugiau nei jo pareigos. Dauguma mūsų tai supranta tik tada, kai draugo jau nėra šalia.",
+    "The model tests a common generalisation against one personal story, with dauguma and nėra plus the genitive and nuo vaikystės."
    ]
   }
  }

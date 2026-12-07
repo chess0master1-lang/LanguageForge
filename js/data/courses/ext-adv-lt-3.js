@@ -242,14 +242,14 @@ export const EXT_ADV_LT_3 = advBlock('lt', 41, [
    ]
   },
   "writing": {
-   "prompt": "Write a short note in two parts. First write to a stranger at an office: ask politely whether he could open the window, ask him to open this box and ask whether he is looking for a job. Use galėtumėte, atidarykite and Jūs. Then write two lines to a friend with tu and the bare command: ask him to tell you his real name and say that you would be very grateful if he helped you. Keep the polite level for the stranger and the informal level for the friend and do not mix them inside one sentence. Write about four or five short sentences using frames from this unit. A good answer chooses the level from the listener.",
+   "prompt": "Write a note of 120–150 words in two parts. First write to a stranger at an office: ask politely whether he could open the window, ask him to open this box and ask whether he is looking for a job. Use galėtumėte, atidarykite and Jūs. Then write to a friend with tu and the bare command: ask him to tell you his real name and say that you would be very grateful if he helped you. Keep the polite level for the stranger and the informal level for the friend and do not mix them inside one sentence. A good answer chooses the level from the listener.",
    "sub": "Uses galėtumėte, atidarykite and Jūs for the stranger and the bare command and tu for the friend.",
    "use": [
     "ieškote",
     "langą"
    ],
    "model": [
-    "Atsiprašau, ar galėtumėte atidaryti langą? Prašau atidarykite šią dėžę. Ar Jūs ieškote darbo? Pasakyk man savo tikrą vardą. Aš būčiau labai dėkingas jei tu man padėtum.",
+    "Laba diena! Atsiprašau, kad trukdau. Šiandien biure labai karšta, o aš sėdžiu toli nuo lango. Ar galėtumėte atidaryti langą? Ant Jūsų stalo stovi dėžė su dokumentais. Prašau, atidarykite šią dėžę ir patikrinkite, ar joje yra visos formos. Dar norėčiau Jūsų kai ko paklausti. Ar Jūs ieškote darbo? Mums reikia žmogaus, kuris kalbėtų angliškai, todėl, jei norite, galite rytoj ateiti pasikalbėti su vadovu. Iš anksto Jums dėkoju. O dabar keli žodžiai tau, drauge. Visi čia tave vadina Maiku, bet aš žinau, kad tai ne tavo vardas. Pasakyk man savo tikrą vardą! Pažadu, kad niekam jo nesakysiu. Ir dar vienas dalykas: šeštadienį persikeliu į naują butą, o vienas visko nepanešiu. Aš būčiau labai dėkingas, jei tu man padėtum. Ateik dešimtą valandą ir pasiimk brolį, jei jis laisvas. Po darbo kartu pavalgysime. Iki!",
     "The model uses galėtumėte, atidarykite and Jūs for the stranger and the bare command and tu for the friend."
    ]
   },

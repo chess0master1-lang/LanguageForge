@@ -912,7 +912,7 @@ export const EXT_ADV_LT = advBlock('lt', 29, [
    ]
   },
   "writing": {
-   "prompt": "Write a short paragraph about your travel experiences: places you have been, how many times, a place you visited for the first time, a place you have never been, and something you would like to see one day.",
+   "prompt": "Write a paragraph of 80–100 words about your travel experiences: places you have been, how many times, a place you visited for the first time, a place you have never been, and something you would like to see one day.",
    "sub": "A good answer uses du kartus or pirmą kartą, at least one niekada + negative verb, and kada nors for a wish or a question.",
    "use": [
     "kada nors",
@@ -920,8 +920,8 @@ export const EXT_ADV_LT = advBlock('lt', 29, [
     "nesu buvęs"
    ],
    "model": [
-    "Aš du kartus buvau Paryžiuje. Aš apsilankiau Romoje pirmą kartą savo gyvenime. Bet aš niekada nesu buvęs Turkijoje. Mano tėvas niekada nebuvo užsienyje. Viena mano svajonių - kada nors pamatyti Šiaurės pašvaistę.",
-    "The model counts visits, marks a first time, uses niekada with a negative verb and ends with a wish using kada nors."
+    "Aš labai mėgstu keliauti. Du kartus buvau Paryžiuje: pirmą kartą su tėvais, o antrą kartą su draugais. Praėjusią vasarą apsilankiau Romoje. Ten buvau pirmą kartą gyvenime, ir miestas man labai patiko, nes jame daug senovinių pastatų. Kiekvieną dieną daug vaikščiojau, o vakarais valgiau mažuose restoranuose. Tačiau aš niekada nesu buvęs Turkijoje, nors seniai noriu ten nuvažiuoti. Mano tėvas Turkijoje jau buvo ir sako, kad žmonės ten labai malonūs. Viena mano svajonių – kada nors pamatyti Šiaurės pašvaistę. Gal kitą žiemą pagaliau turėsiu laiko ir pinigų tokiai kelionei. O ar tu kada nors ją matei?",
+    "The model counts visits, marks a first time, uses niekada with a negative verb, and ends with a wish and a question using kada nors."
    ]
   }
  },
@@ -1396,7 +1396,7 @@ export const EXT_ADV_LT = advBlock('lt', 29, [
    ]
   },
   "writing": {
-   "prompt": "Write a short message to a friend reporting what other people have asked, advised, allowed or not allowed you to do recently, and ask your friend for help.",
+   "prompt": "Write a message of 100–130 words to a friend reporting what other people have asked, advised, allowed or not allowed you to do recently, and ask your friend for help.",
    "sub": "A good answer reports at least one piece of advice (patarė + dative), one permission or prohibition (leidžia / neleidžia + dative) and one request (paprašė + genitive).",
    "use": [
     "patarė",
@@ -1404,8 +1404,8 @@ export const EXT_ADV_LT = advBlock('lt', 29, [
     "mesti rūkyti"
    ],
    "model": [
-    "Daktaras man patarė mesti rūkyti. Mano žmona taip pat neleidžia man rūkyti. Ji paprašė tavo pagalbos. Tu neprivalai man padėti, bet tikras draugas būtų padėjęs.",
-    "The model reports advice, a prohibition and a request, each with the right case for the person."
+    "Labas, Tomai! Seniai tau rašiau, nes paskutinės savaitės buvo sunkios. Praėjusį pirmadienį buvau pas gydytoją. Jis man patarė mesti rūkyti ir daugiau vaikščioti. Žmona su juo visiškai sutinka: ji neleidžia man rūkyti namie ir paprašė manęs išmesti visas cigaretes. Net duktė paklausė, kodėl aš vis dar rūkau. Vadovas taip pat nori man padėti, todėl leido man dirbti trumpiau, kol pasijusiu geriau. Žinau, kad jie visi teisūs, bet vienam man labai sunku. Todėl noriu tavęs kai ko paprašyti. Prieš dvejus metus tu pats metei rūkyti. Ar galėtum man papasakoti, kaip tau pavyko? Gal galėtume vakarais kartu eiti pasivaikščioti? Tu neprivalai man padėti, bet būčiau tau labai dėkingas. Paskambink man, kai turėsi laiko.",
+    "The model reports advice, a prohibition, a request and a permission, each with the right case for the person, and then asks a friend for help."
    ]
   }
  },
