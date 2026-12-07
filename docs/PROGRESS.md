@@ -14,7 +14,9 @@ This document records what is built, what is verified, what is limited, and what
 - Mandarin pack, core words, dictionary, topics and two course blocks are in simplified characters (scripts/tatoeba/simplify_cmn.py); the Sounds
   units pair each IPA with the word's own pinyin (scripts/vocab/ipa_zh.py; 有 had been given as yòu).
 - Closing depth blocks and culture units for Slovenian and Irish.
-- Found, being repaired: the German core words hold almost no nouns (the builder took capitalised words for names).
+- The German core words had 21 nouns in 5,000 (the builder took capitalised words for names); fix_nouns.py added them with articles (about 1,700) and gave
+  some 8,700 Luxembourgish, Low German, Alemannic, Bavarian, Pennsylvania German, Hunsrik and Saterland nouns their capital.
+- Recorded listening passages for Irish (25; questions translated with model assistance, awaiting native-speaker review).
 
 ## 2026-12-06 (evening) — storybooks, recorded passages, Phase II depth
 
@@ -52,7 +54,7 @@ This document records what is built, what is verified, what is limited, and what
 
 ## 2026-12-06 — closing depth blocks; Arabic and Chinese listening; honest clip grading
 
-- arb es fr it pt gl de lb nl af sv nb da is ca ru uk pl cs sl hy fa ur bn gu mr ne ta te kn ml ha tr fi hu zh yue my ja ko th jv tl sw xh now meet every quantity in docs/DEPTH.md at A1–C1 (none did before). Quantity only: the content is
+- arb es fr it pt gl de lb nl af sv nb da is ca ru uk pl cs sl hy fa ur bn gu mr ne ta te kn ml ha tr fi hu ga zh yue my ja ko vi th jv tl sw xh now meet every quantity in docs/DEPTH.md at A1–C1 (none did before). Quantity only: the content is
   authored, corpus-attested and awaiting native-speaker review.
 - Arabic pack from SLR46 (107 hand-selected clips, A1–B1) and Chinese B1 pack from AISHELL-3 (39 clips), both Apache-2.0:
   arb and zh are structurally complete.

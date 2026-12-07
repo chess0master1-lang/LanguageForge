@@ -1,13 +1,13 @@
 {
  "generated": "2026-12-07",
- "basedOnCommit": "9abe55c1",
- "version": "lf-v0.10.1167",
+ "basedOnCommit": "ecc7bc70",
+ "version": "lf-v0.10.1168",
  "counts": {
   "catalogue": 379,
   "withCourse": 359,
   "writtenToC1": 179,
   "structurallyComplete": 47,
-  "deep": 45,
+  "deep": 47,
   "nativeReviewed": 0,
   "learnerValidated": 0
  },
@@ -96,11 +96,13 @@
   "tr",
   "fi",
   "hu",
+  "ga",
   "zh",
   "yue",
   "my",
   "ja",
   "ko",
+  "vi",
   "th",
   "jv",
   "tl",
@@ -108,27 +110,10 @@
   "xh"
  ],
  "writingModels": {
-  "all": 551,
-  "fullLength": 531
+  "all": 552,
+  "fullLength": 532
  },
- "depthGaps": {
-  "ga": {
-   "B1": [
-    "listening passages 0/3"
-   ],
-   "B2": [
-    "listening passages 0/3"
-   ],
-   "C1": [
-    "listening passages 0/3"
-   ]
-  },
-  "vi": {
-   "B2": [
-    "grammar topics 7/8"
-   ]
-  }
- },
+ "depthGaps": {},
  "nearest": [
   {
    "id": "az",
@@ -840,8 +825,8 @@
   "A1 writing": 233
  },
  "storageMB": {
-  "appData": 1364,
-  "recordings": 516,
+  "appData": 1369,
+  "recordings": 521,
   "ceiling": 200000
  },
  "blockers": "docs/BLOCKERS.md",

@@ -695,3 +695,166 @@ erledigen	verb	to take care of, to get done
 küssen	verb	to kiss
 bezahlen	verb	to pay, to pay for
 schmeckt	verb	tastes; das schmeckt mir = I like the taste (schmecken)
+# common nouns (fix_nouns.py), model-assisted, awaiting native-speaker review
+Auto	noun	(das) car
+Buch	noun	(das) book
+Haus	noun	(das) house; building
+Hause	noun	zu Hause = at home; nach Hause = (to) home
+Menschen	noun	people, human beings (plural of Mensch)
+Mensch	noun	(der) human being, person
+Geld	noun	(das) money
+Tag	noun	(der) day
+Arbeit	noun	(die) work
+Welt	noun	(die) world
+Hund	noun	(der) dog
+Stadt	noun	(die) town, city
+Mann	noun	(der) man; husband
+Jahr	noun	(das) year
+Kinder	noun	children (plural of Kind)
+Leben	noun	(das) life
+Land	noun	(das) country; land
+Schule	noun	(die) school
+Leute	noun	people (plural only)
+Frau	noun	(die) woman; wife; Mrs, Ms
+Angst	noun	(die) fear; Angst haben = to be afraid
+Woche	noun	(die) week
+Fenster	noun	(das) window
+Tür	noun	(die) door
+Zug	noun	(der) train
+Ende	noun	(das) end
+Mädchen	noun	(das) girl
+Problem	noun	(das) problem
+Bus	noun	(der) bus
+Hilfe	noun	(die) help
+Weg	noun	(der) way; path
+Sprache	noun	(die) language
+Abend	noun	(der) evening
+Wagen	noun	(der) car; wagon
+Hand	noun	(die) hand
+Mal	noun	(das) time, occasion (zum ersten Mal = for the first time)
+Erde	noun	(die) earth; ground, soil
+Wort	noun	(das) word
+Eltern	noun	parents (plural only)
+Freund	noun	(der) friend; boyfriend
+Freundin	noun	(die) friend (female); girlfriend
+Katze	noun	(die) cat
+Tisch	noun	(der) table
+Plan	noun	(der) plan
+Fehler	noun	(der) mistake, error
+Bett	noun	(das) bed
+Schüler	noun	(der) pupil, school student
+Fuß	noun	(der) foot
+Art	noun	(die) kind, sort; way, manner
+Tee	noun	(der) tea
+Lehrer	noun	(der) teacher
+Lehrerin	noun	(die) teacher (female)
+Teil	noun	(der) part
+Bier	noun	(das) beer
+Platz	noun	(der) place, seat; space; square
+Menge	noun	(die) amount, quantity; crowd
+Stunde	noun	(die) hour; lesson
+Essen	noun	(das) food; meal
+Nähe	noun	(die) nearness; in der Nähe = nearby
+Wahrheit	noun	(die) truth
+Spaß	noun	(der) fun
+Seite	noun	(die) side; page
+Nachricht	noun	(die) message; piece of news
+Satz	noun	(der) sentence
+Spiel	noun	(das) game; match
+Licht	noun	(das) light
+Ort	noun	(der) place
+Herr	noun	(der) gentleman; Mr
+Junge	noun	(der) boy
+Milch	noun	(die) milk
+Film	noun	(der) film, movie
+Bild	noun	(das) picture
+Antwort	noun	(die) answer
+Musik	noun	(die) music
+Lage	noun	(die) situation; location
+Telefon	noun	(das) telephone
+Boden	noun	(der) floor; ground
+Weise	noun	(die) way, manner
+Garten	noun	(der) garden
+Reise	noun	(die) journey, trip
+Feuer	noun	(das) fire
+Gott	noun	(der) god; God
+Ordnung	noun	(die) order; in Ordnung = all right
+Regel	noun	(die) rule; in der Regel = usually
+Glas	noun	(das) glass; jar
+Reis	noun	(der) rice
+Eis	noun	(das) ice; ice cream
+Abendessen	noun	(das) dinner, evening meal
+Sinn	noun	(der) sense; meaning
+Gemüse	noun	(das) vegetables
+Gesicht	noun	(das) face
+Monat	noun	(der) month
+Aufgabe	noun	(die) task; exercise
+Sache	noun	(die) thing, matter
+Sachen	noun	things (plural of Sache)
+Raum	noun	(der) room; space
+Firma	noun	(die) company, firm
+Küche	noun	(die) kitchen; cuisine
+Fleisch	noun	(das) meat; flesh
+Fall	noun	(der) case; fall
+Pferd	noun	(das) horse
+Insel	noun	(die) island
+Glück	noun	(das) luck; happiness
+Messer	noun	(das) knife
+Schwierigkeiten	noun	difficulties (plural of Schwierigkeit)
+Luft	noun	(die) air
+Herz	noun	(das) heart
+Regierung	noun	(die) government
+Lust	noun	(die) desire; Lust haben = to feel like (doing something)
+Ausland	noun	(das) foreign countries; im Ausland = abroad
+Moment	noun	(der) moment
+Blick	noun	(der) look, glance; view
+Ziel	noun	(das) goal, aim; destination
+Alter	noun	(das) age
+Haare	noun	hair (plural of Haar)
+Haar	noun	(das) hair
+Gedanken	noun	thoughts (plural of Gedanke)
+Sturm	noun	(der) storm
+Sicherheit	noun	(die) safety, security; certainty
+Bank	noun	(die) bank; bench
+Stück	noun	(das) piece
+Klasse	noun	(die) class; school year
+Typ	noun	(der) type; guy (informal)
+Arm	noun	(der) arm
+Auge	noun	(das) eye
+Mund	noun	(der) mouth
+Laden	noun	(der) shop, store
+Krebs	noun	(der) cancer; crab
+Brille	noun	(die) glasses, spectacles
+Hausaufgaben	noun	homework (plural of Hausaufgabe)
+Bescheid	noun	(der) notice; Bescheid sagen = to let someone know
+Wand	noun	(die) wall
+Prüfung	noun	(die) exam, test
+Tagen	noun	days (dative plural of Tag)
+Informationen	noun	information (plural of Information)
+Lernen	noun	(das) learning
+Rat	noun	(der) advice; council
+Schuld	noun	(die) guilt, blame; debt
+Mühe	noun	(die) effort, trouble
+Thema	noun	(das) topic, subject
+Pflanzen	noun	plants (plural of Pflanze)
+Kurs	noun	(der) course
+Recht	noun	(das) right; law
+Kiste	noun	(die) box, crate
+Rede	noun	(die) speech
+Obst	noun	(das) fruit
+Karte	noun	(die) card; map; ticket
+Ahnung	noun	(die) idea; keine Ahnung = no idea
+Ruhe	noun	(die) quiet, calm; rest
+Reihe	noun	(die) row; series
+Verfügung	noun	(die) disposal; zur Verfügung = available
+Paar	noun	(das) pair, couple
+Geschäft	noun	(das) shop; business; deal
+Golf	noun	golf (das); gulf (der)
+Stein	noun	(der) stone
+Reisen	noun	travelling (das Reisen); trips (plural of Reise)
+See	noun	lake (der See); sea (die See)
+Post	noun	(die) post, mail; post office
+Schachtel	noun	(die) box, packet
+Flug	noun	(der) flight
+Behörden	noun	authorities (plural of Behörde)
+Reisende	noun	traveller(s)
