@@ -6,7 +6,7 @@ import { smartGrade, checkResponse } from '../core/checker.js';
 import { explainMistake } from '../core/feedback.js';
 import { speak, hasTTS, hasSR, recognize, recognizeLong, canRecord, startRecording, pauseStats, voiceFor } from '../core/speech.js';
 import { usedTargets, TYPES } from '../core/exercises.js';
-import { SCRIPTS, drillGlyph } from '../data/scripts.js';
+import { scriptOf, drillGlyph } from '../data/scripts.js';
 import { L, S, store } from '../app.js';
 import { openTutor } from './tutor-panel.js';
 
@@ -33,11 +33,11 @@ const ARABIC_SCRIPT_EXTRA = {
 };
 export function charsFor(course) {
   if (EXTRA_CHARS[course.id]) return EXTRA_CHARS[course.id].split(' ');
-  const sc = SCRIPTS[course.script];
+  const sc = scriptOf(course);
   if (!sc || !sc.letters.length || course.script === 'hangul') return [];
-  const base = [...sc.letters.map(drillGlyph), ...(sc.signs || [])];
+  const base = [...sc.letters.filter(l => !l.combo).map(drillGlyph), ...(sc.signs || [])];
   const extra = course.script === 'arabic' ? ['ء', 'أ', 'إ', 'آ', 'ة', 'ى', 'ئ', 'ؤ', 'ّ', ...(ARABIC_SCRIPT_EXTRA[course.id] || '').split(' ').filter(Boolean)] : course.script === 'hebrew' ? ['ך', 'ם', 'ן', 'ף', 'ץ', ...(course.id === 'yi' ? 'אַ אָ פּ פֿ בֿ כּ תּ שׂ ײַ ױ װ ײ ִ'.split(' ') : [])] : course.script === 'greek' ? ['ς', 'ά', 'έ', 'ή', 'ί', 'ό', 'ύ', 'ώ'] : course.script === 'coptic' ? ['̀', '̄'] : [];
-  return [...base, ...extra];
+  return [...new Set([...base, ...extra])];
 }
 
 /**

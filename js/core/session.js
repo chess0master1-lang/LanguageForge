@@ -3,7 +3,7 @@ import { shuffle } from '../lib/dom.js';
 import { masteryStage, currentR } from './fsrs.js';
 import { ensureCourse, cardId, weakest, overall } from './learner.js';
 import { strandMix } from './curriculum.js';
-import { SCRIPTS } from '../data/scripts.js';
+import { scriptOf, letterRef, letterIndex } from '../data/scripts.js';
 import { levelIndex } from '../data/courses/_make.js';
 import * as X from './exercises.js';
 import { normalize, stripMarks } from './grading.js';
@@ -20,10 +20,10 @@ export function currentUnit(state, course) {
     const words = unitItems(course, u.n);
     if (!words.length) {
       // A unit without vocabulary (e.g. “Alphabet”) stays current until the script letters are learned.
-      const letters = SCRIPTS[course.script]?.letters || [];
+      const letters = scriptOf(course)?.letters || [];
       // a learner who already studies this course's words is not sent back to the script unit (it stays in the path)
       const started = course.vocab.some(v => state.cards[cardId(course.id, 'v', v.id)]);
-      if (course.script !== 'latin' && letters.length && u === course.units[0] && !started && letters.some((_, i) => masteryStage(state.cards[cardId(course.id, 'l', `${course.script}:${i}`)]) < 2)) return u;
+      if (course.script !== 'latin' && letters.length && u === course.units[0] && !started && letters.some((_, i) => masteryStage(state.cards[cardId(course.id, 'l', letterRef(course, i))]) < 2)) return u;
       continue;
     }
     const seen = words.filter(v => state.cards[cardId(course.id, 'v', v.id)]).length;
@@ -50,7 +50,7 @@ export function exerciseForCard(course, id, card, opts) {
     return (kind === 'g' ? X.grammarExercises(course, g) : X.errorFixExercises(course, g))[Number(i)] || null;
   }
   if (kind === 'c') { const [inf, tense, p] = ref.split('|'); const verb = course.verbs.find(v => v.inf === inf); return verb && verb.tenses[tense] ? X.conjugationExercise(course, verb, tense, Number(p)) : null; }
-  if (kind === 'l') { const idx = Number(ref.split(':')[1]); return X.letterExercise(course, idx, Math.random() < 0.5 ? 'letter' : 'letterpick'); }
+  if (kind === 'l') { const idx = letterIndex(course, ref); return idx < 0 ? null : X.letterExercise(course, idx, Math.random() < 0.5 ? 'letter' : 'letterpick'); }
   if (kind === 's') { const s = X.sentencePool(course).find(x => x.t === card.ref || X.hash(x.t) === ref); return s ? X.sentenceExercise(course, s, 'translate') : null; }
   if (kind === 'p') {
     if (!card?.p) return null;
@@ -74,7 +74,7 @@ export function buildDailyLesson(state, course, minutes, { tts = false, sr = fal
   const unit = currentUnit(state, course);
   const opts = { tts, rnd };
   const textual = course.framework === 'textual';
-  const hasScript = SCRIPTS[course.script]?.letters?.length && course.script !== 'latin';
+  const hasScript = scriptOf(course)?.letters?.length && course.script !== 'latin';
   const blocks = [];
 
   // 1. Review — retrieval of due items (language-focused).
@@ -105,12 +105,12 @@ export function buildDailyLesson(state, course, minutes, { tts = false, sr = fal
   // units, already read the script (the placement test is written in it), so lesson time goes to the level instead.
   const readsScript = (cs.placed != null && Math.floor(cs.placed) >= 2) || (cs.skipUnits || 0) > 0 || (cs.legacySkip || 0) > 0;
   if (hasScript && !readsScript) {
-    const letters = SCRIPTS[course.script].letters;
-    const weakLetters = letters.map((_, i) => i).filter(i => masteryStage(state.cards[cardId(course.id, 'l', `${course.script}:${i}`)]) < 3);
+    const letters = scriptOf(course).letters;
+    const weakLetters = letters.map((_, i) => i).filter(i => masteryStage(state.cards[cardId(course.id, 'l', letterRef(course, i))]) < 3);
     if (weakLetters.length) {
       const n = Math.min(weakLetters.length, Math.max(4, Math.round(total * 0.15)));
       const pick = weakLetters.slice(0, n);
-      blocks.push({ id: 'script', title: `${SCRIPTS[course.script].name}`, strand: 'language', objective: `Recognise ${pick.length} letters by name and sound.`, intro: { kind: 'letters', idx: pick },
+      blocks.push({ id: 'script', title: `${scriptOf(course).name}`, strand: 'language', objective: `Recognise ${pick.length} letters by name and sound.`, intro: { kind: 'letters', idx: pick },
         items: shuffle(pick.flatMap(i => [X.letterExercise(course, i, 'letterpick', opts), X.letterExercise(course, i, 'letter', opts)]), rnd) });
     }
   }
@@ -334,7 +334,7 @@ export function practiceGenerator(state, course, { type = 'mixed', cat = '', gra
   const pool = upTo(X.sentencePool(course), s => s.lvl);
   const readings = upTo([...course.dialogues.map(d => [d, 'dialogue']), ...course.texts.map(t => [t, 'text'])].filter(([d]) => d.qs?.length), ([d]) => levelIndex(d.level));
   const grammars = course.grammar.filter(g => !grammarId || g.id === grammarId);
-  const letters = SCRIPTS[course.script]?.letters || [];
+  const letters = scriptOf(course)?.letters || [];
   const verbs = course.verbs;
   let last = null;
   const pick = a => a[Math.floor(rnd() * a.length)];

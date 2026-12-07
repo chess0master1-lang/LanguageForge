@@ -4,7 +4,7 @@ import { byId, TIERS, KINDS } from '../data/catalog.js';
 import { COURSES, levelLabel } from '../data/courses/index.js';
 import { TIMELINES, DAILY, OBJECTIVES, generatePlan, allocateMinutes, levelTimeline, fmtDays } from '../core/curriculum.js';
 import { ensureCourse, blankSkills, SKILLS, SKILL_LABEL, overall } from '../core/learner.js';
-import { SCRIPTS } from '../data/scripts.js';
+import { scriptOf } from '../data/scripts.js';
 import { orderedUnits } from '../core/lessons.js';
 
 const MODES = [
@@ -39,7 +39,7 @@ export default function add(el, [catId, step]) {
         <h1 style="margin-top:10px">${course.name}</h1>
         <p class="sub">${course.variety}</p>
         <p class="small muted" style="margin-top:8px">${TIERS[cat.tier].desc}</p>
-        <div class="row small" style="margin-top:10px"><span class="faint">${course.units.length} units · ${course.vocab.length} words & phrases · ${course.grammar.length} grammar topics · ${course.dialogues.length + course.texts.length} texts${SCRIPTS[course.script]?.letters.length && course.script !== 'latin' ? ` · ${SCRIPTS[course.script].letters.length}-letter script module` : ''}</span></div>
+        <div class="row small" style="margin-top:10px"><span class="faint">${course.units.length} units · ${course.vocab.length} words & phrases · ${course.grammar.length} grammar topics · ${course.dialogues.length + course.texts.length} texts${scriptOf(course)?.letters.length && course.script !== 'latin' ? ` · ${scriptOf(course).letters.length}-letter script module` : ''}</span></div>
         ${course.alias ? '' : ''}
       </div>
       ${cat.alias ? html`<div class="callout" style="margin-top:14px">${icon('info')}<div>${cat.note}</div></div>` : ''}
@@ -88,7 +88,7 @@ const CEFR = ['Pre-A1', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 
 function skillsFor(course) {
   const textual = course.framework === 'textual';
-  const hasScript = SCRIPTS[course.script]?.letters.length && course.script !== 'latin';
+  const hasScript = scriptOf(course)?.letters.length && course.script !== 'latin';
   return SKILLS.filter(s => (textual ? !['speaking', 'listening'].includes(s) : true) && (s !== 'script' || hasScript) && (s !== 'pronunciation'));
 }
 

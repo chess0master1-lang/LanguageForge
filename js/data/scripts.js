@@ -3,6 +3,7 @@
 // Values: g = glyph (upper/lower or base), n = name, t = transliteration, ipa = approx. IPA.
 
 import { HAN, HAN_SOURCE } from './han.js';
+import { ALPHABETS, MORE, MORE_FOR } from './alphabets.js';
 
 const ZWJ = '‍';
 export function joiningForms(ch, joinsLeft = true) {
@@ -117,8 +118,8 @@ export const SCRIPTS = {
     extras: [],
   },
   japanese: {
-    id: 'japanese', name: 'Hiragana', dir: 'ltr',
-    intro: 'Japanese mixes kanji, hiragana and katakana. This module covers the 46 basic hiragana (Hepburn romanisation). Katakana and kanji modules require stroke data (e.g. KanjiVG, CC BY-SA 3.0) — not yet integrated.',
+    id: 'japanese', name: 'Hiragana and katakana', dir: 'ltr',
+    intro: 'Japanese mixes kanji, hiragana and katakana. This module covers hiragana and then katakana, the script of loanwords, with the marks that change a sound (か ka, が ga). Romanisation is Hepburn. Kanji are met in the words.',
     letters: 'あ a|い i|う u|え e|お o|か ka|き ki|く ku|け ke|こ ko|さ sa|し shi|す su|せ se|そ so|た ta|ち chi|つ tsu|て te|と to|な na|に ni|ぬ nu|ね ne|の no|は ha|ひ hi|ふ fu|へ he|ほ ho|ま ma|み mi|む mu|め me|も mo|や ya|ゆ yu|よ yo|ら ra|り ri|る ru|れ re|ろ ro|わ wa|を wo|ん n'
       .split('|').map(s => { const [g, t] = s.split(' '); return row(g, t, t, ''); }),
     extras: [],
@@ -146,7 +147,7 @@ export const SCRIPTS = {
     extras: [],
   },
   thai: {
-    id: 'thai', name: 'Thai consonants', dir: 'ltr',
+    id: 'thai', name: 'Thai script', dir: 'ltr',
     intro: '44 consonants in three tone classes (mid, high, low); vowels are signs written before, after, above or below the consonant, and four tone marks sit above it. ฃ and ฅ are obsolete. Values are initial sounds.',
     letters: abc('ก k|ข kh|ฃ kh|ค kh|ฅ kh|ฆ kh|ง ng|จ ch|ฉ ch|ช ch|ซ s|ฌ ch|ญ y|ฎ d|ฏ t|ฐ th|ฑ th|ฒ th|ณ n|ด d|ต t|ถ th|ท th|ธ th|น n|บ b|ป p|ผ ph|ฝ f|พ ph|ฟ f|ภ ph|ม m|ย y|ร r|ล l|ว w|ศ s|ษ s|ส s|ห h|ฬ l|อ ʔ / o|ฮ h'),
     signs: 'ะ ั า ำ ิ ี ึ ื ุ ู เ แ โ ใ ไ ็ ่ ้ ๊ ๋ ์ ๆ'.split(' ').filter(Boolean),
@@ -209,14 +210,14 @@ export const SCRIPTS = {
     extras: [],
   },
   khmer: {
-    id: 'khmer', name: 'Khmer consonants', dir: 'ltr',
+    id: 'khmer', name: 'Khmer script', dir: 'ltr',
     intro: '33 consonants in two series: first-series letters carry an inherent “a”, second-series letters an inherent “o”, and the series changes how every following vowel sign is read.',
     letters: abc('ក ka|ខ kha|គ ko|ឃ kho|ង ngo|ច ca|ឆ cha|ជ co|ឈ cho|ញ nho|ដ da|ឋ tha|ឌ do|ឍ tho|ណ na|ត ta|ថ tha|ទ to|ធ tho|ន no|ប ba|ផ pha|ព po|ភ pho|ម mo|យ yo|រ ro|ល lo|វ vo|ស sa|ហ ha|ឡ la|អ ʔa'),
     signs: 'ា ិ ី ឹ ឺ ុ ូ ួ ើ ឿ ៀ េ ែ ៃ ោ ៅ ំ ះ ់ ៉ ៊ ្'.split(' ').filter(Boolean),
     extras: [],
   },
   myanmar: {
-    id: 'myanmar', name: 'Myanmar (Burmese) consonants', dir: 'ltr',
+    id: 'myanmar', name: 'Myanmar (Burmese) script', dir: 'ltr',
     intro: '33 consonants with an inherent “a”; vowels and tones are written with signs around the consonant, and medials (ျ ြ ွ ှ) add y, r, w or breathiness.',
     letters: abc('က ka|ခ kha|ဂ ga|ဃ gha|င nga|စ sa|ဆ hsa|ဇ za|ဈ zha|ည nya|ဋ ta|ဌ hta|ဍ da|ဎ dha|ဏ na|တ ta|ထ hta|ဒ da|ဓ dha|န na|ပ pa|ဖ hpa|ဗ ba|ဘ ba|မ ma|ယ ya|ရ ya / ra|လ la|ဝ wa|သ tha|ဟ ha|ဠ la|အ a'),
     signs: 'ာ ါ ိ ီ ု ူ ေ ဲ ံ ့ း ် ျ ြ ွ ှ'.split(' ').filter(Boolean),
@@ -251,7 +252,7 @@ export const SCRIPTS = {
     extras: [],
   },
   lao: {
-    id: 'lao', name: 'Lao consonants', dir: 'ltr',
+    id: 'lao', name: 'Lao script', dir: 'ltr',
     intro: '27 consonants in three tone classes (high, mid, low), close cousins of the Thai letters. Vowels are signs written around the consonant, and tone marks sit above it. Values are initial sounds.',
     letters: abc('ກ k|ຂ kh|ຄ kh|ງ ng|ຈ ch|ສ s|ຊ x|ຍ ny|ດ d|ຕ t|ຖ th|ທ th|ນ n|ບ b|ປ p|ຜ ph|ຝ f|ພ ph|ຟ f|ມ m|ຢ y|ຣ r|ລ l|ວ v|ຫ h|ອ ʔ / o|ຮ h'),
     signs: 'ະ ັ າ ຳ ິ ີ ຶ ື ຸ ູ ົ ຼ ຽ ເ ແ ໂ ໃ ໄ ່ ້ ໊ ໋ ໍ'.split(' ').filter(Boolean),
@@ -261,6 +262,39 @@ export const SCRIPTS = {
 };
 
 /** Lowercase/base glyph for drills (Coptic & Greek pairs → lowercase). */
+// Letters that never join to the one after them (Arabic script)
+const NON_JOINING = new Set('اآأإٱدذرزوؤةىءڈڑژڕۆەډړږڌڏڊڍڙۋۇے');
+const rows = (text, extra) => text.split('\n').map(line => {
+  const [g, n, t, ipa = '', note = ''] = line.split('|');
+  return row(g, n || t, t, ipa, { ...(note && { note }), ...(NON_JOINING.has(g) && { nonJoin: true }), ...([...g].length > 1 && !/^(\p{Lu}\p{Ll})$/u.test(g) && { combo: true }), ...extra });
+});
+const built = new Map();
+/**
+ * The writing-system module of one course: the language's own alphabet when it differs from the script's basic table, then
+ * vowel signs, final forms and the like. Each letter carries `k`, the key its review card is stored under: a letter of the
+ * basic table keeps its old position there, so cards made before 7 December 2026 still belong to the same letter.
+ */
+export function scriptOf(course) {
+  const base = SCRIPTS[course?.script];
+  if (!base?.letters.length) return base;
+  const key = `${course.script}:${course.id}`;
+  if (!built.has(key)) {
+    const own = base.id === 'arabic' || base.id === 'cyrillic' || base.id === 'hebrew' ? ALPHABETS[course.id] : null;
+    const at = new Map(base.letters.map((l, i) => [l.g, i]));
+    const more = [own ? '' : MORE[base.id], MORE_FOR[course.id]].filter(Boolean).flatMap(t => rows(t));
+    const seen = new Set(), letters = [];
+    for (const l of [...(own ? rows(own.letters) : base.letters), ...more]) {
+      if (seen.has(l.g)) continue;
+      seen.add(l.g); letters.push({ ...l, k: at.has(l.g) ? at.get(l.g) : l.g });
+    }
+    built.set(key, { ...base, ...(own && { name: own.name, intro: own.intro }), letters });
+  }
+  return built.get(key);
+}
+/** Where the review card of a letter is stored, and back from a stored reference to the letter's place (-1: no longer taught). */
+export const letterRef = (course, i) => `${course.script}:${scriptOf(course).letters[i].k}`;
+export const letterIndex = (course, ref) => { const k = ref.slice(ref.indexOf(':') + 1); return (scriptOf(course)?.letters || []).findIndex(l => String(l.k) === k); };
+
 export function drillGlyph(letter) {
   const chars = [...letter.g];
   // Only true case pairs (Αα, Ⲁⲁ, Աա) are split; a base letter with a combining mark (য়, ড়) stays whole.

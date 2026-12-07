@@ -4,6 +4,16 @@ _Last updated: 2026-12-03_
 
 This document records what is built, what is verified, what is limited, and what comes next. It is deliberately candid: nothing listed as "done" is a placeholder.
 
+## 2026-12-07 — every language taught its own alphabet
+
+- Ukrainian, Belarusian, Bulgarian, Macedonian, Kazakh, Kyrgyz, Mongolian, Tajik, Tatar and Bashkir were taught the Russian alphabet, and Persian, Urdu, Punjabi (Shahmukhi), Pashto, Sindhi, Sorani, Uyghur and Yiddish the Arabic or Hebrew one. Each now has its own (`js/data/alphabets.js`, `scriptOf`); model-assisted, awaiting native-speaker review.
+- Added: vowel signs for the Indic scripts, Thai, Lao, Khmer, Burmese; hamza forms and short vowels (Arabic); final letters and vowel points (Hebrew); katakana and sound marks (Japanese); compound letters and blocks (Korean); letter pairs (Greek).
+- Letter answers typed without special characters count (ka for kā); a multiple-choice letter question no longer has two right options. Test: tests/alphabets.test.mjs.
+
+## 2026-12-07 — Luganda word list
+
+- 522 frequent words of the sentences added (model-assisted, awaiting native-speaker review), 1,621 second spellings and entries without a meaning merged or dropped (`extend_words.py --keep`): 3,898 words.
+
 ## 2026-12-07 — Occitan, Serbian and Indonesian: recordings, depth blocks, culture units and writing models
 
 - Occitan: 89 clips (ReVoc Corpus, Lo Congrès, CC BY 4.0), 21 recorded passages; the culture set, which was all about Spain, replaced with France and the Aran Valley; unit 30 moved from Gascon to the course's Languedocien forms.

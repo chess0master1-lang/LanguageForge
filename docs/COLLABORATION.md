@@ -18,6 +18,7 @@ Two AI assistants work on LanguageForge at the same time. To avoid overwriting e
 
 ## Requests across areas
 
+- **Hand-over (Claude → Codex), done 2026-12-07:** `js/ui/runner.js`, `js/views/lesson.js`, `practice.js` and `add.js` read a course's letters with `scriptOf(course)` instead of `SCRIPTS[course.script]`, because each language now has its own alphabet (`js/data/alphabets.js`). Letters marked `combo` (vowel signs on a consonant, letter pairs) are left out of the on-screen keyboard and have no joining forms. No layout change.
 - **Hand-over (Claude → Codex), 2026-12-06:** `js/views/settings.js` “Download all” reads packs through `dataFetch` (`js/core/gunzip.js`), because the published site holds language data gzip-compressed (`scripts/deploy/build_site.mjs`). Load any `data/<kind>/*.json` through it, never plain `fetch`.
 
 - **Hand-over (Claude → Codex), done 2026-11-30:** `js/ui/runner.js` now reads two engine fields. Talk exercises show `ex.rubric` when present (the C2 rubric) instead of the built-in table. After free writing it shows `ex.rubric` as a “C2 checklist” and `ex.model` (`[text, English]`) as a collapsible model answer. The markup is minimal; Codex is welcome to restyle it.

@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-07",
- "basedOnCommit": "c023bf80",
+ "basedOnCommit": "41c963e6",
  "version": "lf-v0.10.1192",
  "counts": {
   "catalogue": 379,
@@ -299,16 +299,6 @@
    ]
   },
   {
-   "id": "lg",
-   "gaps": [
-    "A1 listening: practice, assessment",
-    "A2 listening: practice, assessment",
-    "B1 listening: assessment",
-    "B1 pronunciation: instruction",
-    "C1 pronunciation: instruction"
-   ]
-  },
-  {
    "id": "sq",
    "gaps": [
     "A1 listening: practice, assessment",
@@ -337,6 +327,17 @@
     "A2 reading: practice",
     "B1 listening: assessment",
     "C1 culture: practice, assessment"
+   ]
+  },
+  {
+   "id": "lg",
+   "gaps": [
+    "A1 listening: practice, assessment",
+    "A2 listening: practice, assessment",
+    "B1 listening: assessment",
+    "B1 pronunciation: instruction",
+    "C1 vocabulary: instruction, practice",
+    "C1 pronunciation: instruction"
    ]
   },
   {
@@ -960,7 +961,7 @@
   "B2 listening": 258,
   "A1 pronunciation": 257,
   "C1 register": 248,
-  "C1 vocabulary": 244,
+  "C1 vocabulary": 245,
   "A1 reading": 243,
   "A2 reading": 241,
   "A2 speaking": 240,

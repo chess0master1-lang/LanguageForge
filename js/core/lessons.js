@@ -8,7 +8,7 @@ import * as X from './exercises.js';
 import { cardId, ensureCourse } from './learner.js';
 import { masteryStage } from './fsrs.js';
 import { levelIndex } from '../data/courses/_make.js';
-import { SCRIPTS } from '../data/scripts.js';
+import { scriptOf } from '../data/scripts.js';
 import { mistakeItems } from './mistakes.js';
 import { cultureChecks } from '../data/culture.js';
 
@@ -120,7 +120,7 @@ export function unitLessons(course, unit) {
     // a unit that is only grammar (the generated “How <language> works” profile): its topics are its lessons
     const gs = course.grammar.filter(g => g.u === unit.n);
     if (gs.length) { gs.forEach((g, i) => add('grammar', i + 1, g.title)); return L; }
-    const letters = SCRIPTS[course.script]?.letters || [];
+    const letters = scriptOf(course)?.letters || [];
     if (course.script !== 'latin' && letters.length && unit === course.units[0]) {
       for (let k = 1; k <= Math.ceil(letters.length / LETTERS_PER_LESSON); k++) add('letters', k, `${course.script === 'han' ? 'Characters' : 'Letters'} ${k}: ${letters.slice((k - 1) * LETTERS_PER_LESSON, k * LETTERS_PER_LESSON).map(l => l.g).join(' ')}`);
       add('review', 0, 'Letters review');
@@ -269,7 +269,7 @@ export function buildUnitLesson(state, course, lessonId, opts = {}) {
   switch (lesson.kind) {
     case 'audio': break; // played by the audio view (js/views/audio.js), not as exercises
     case 'letters': {
-      const letters = SCRIPTS[course.script]?.letters || [];
+      const letters = scriptOf(course)?.letters || [];
       const idx = [...Array(letters.length).keys()].slice((lesson.k - 1) * LETTERS_PER_LESSON, lesson.k * LETTERS_PER_LESSON);
       block('new', lesson.title, 'language', 'Meet each letter, then recognise and write it.', idx.flatMap(i => [X.letterExercise(course, i, 'letter', o), X.letterExercise(course, i, 'letterpick', o)]), { intro: { kind: 'letters', idx } });
       break;
@@ -361,7 +361,7 @@ export function buildUnitLesson(state, course, lessonId, opts = {}) {
       const fill = shuffled(items, rnd);
       const chosen = [...new Set([...shuffled(due, rnd).slice(0, 8), ...shuffled(weak, rnd).slice(0, 4), ...fill])].slice(0, 12);
       const mist = mistakeItems(state, course, 6, now);
-      const lettersReview = !items.length ? (SCRIPTS[course.script]?.letters || []).map((_, i) => X.letterExercise(course, i, rnd() < 0.5 ? 'letter' : 'letterpick', o)) : [];
+      const lettersReview = !items.length ? (scriptOf(course)?.letters || []).map((_, i) => X.letterExercise(course, i, rnd() < 0.5 ? 'letter' : 'letterpick', o)) : [];
       if (mist.length) block('mistakes', 'Your mistakes', 'language', 'Things you got wrong before. Each comes back until you get it right on separate days.', mist);
       block('review', lesson.title, 'language', 'Retrieve what you learned earlier, the weakest and most overdue first.', [...chosen.map(v => X.vocabExercise(course, v, state.cards[cardId(course.id, 'v', v.id)], o)), ...shuffled(lettersReview, rnd).slice(0, 15)]);
       break;

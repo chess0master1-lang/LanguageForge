@@ -1,12 +1,13 @@
 """Replace a poor dictionary tail with frequent words from the course's own translated sentences.
 
     python -I scripts/vocab/extend_words.py brief <id> <dir> <packs,…> <courses.json> [min count=4]   → <dir>/new.tsv
-    python -I scripts/vocab/extend_words.py apply <id> <packs,…> <wiktionary extracts> [--write]
+    python -I scripts/vocab/extend_words.py apply <id> <packs,…> <wiktionary extracts> [--keep] [--write]
 
 For a language whose PanLex source is an old scanned dictionary (Hausa, Shona), words that occur in no sentence and in no
 Wiktionary entry are dropped: “part of a bird-snare” is not B1 vocabulary. scripts/vocab/authored/<id>.add.tsv
 (word, pos, meaning; model-assisted from the aligned English, awaiting native-speaker review) adds frequent words the
-dictionaries missed. All words with a frequency are then ranked again, so bands follow the sentences.
+dictionaries missed. All words with a frequency are then ranked again, so bands follow the sentences. With --keep (Luganda, whose dictionary words
+are ordinary vocabulary) only entries without a meaning and second spellings of a listed word go (omwaaka beside omwaka).
 """
 import collections, json, os, re, sys
 sys.path.insert(0, 'scripts/vocab')
@@ -34,6 +35,17 @@ if mode == 'brief':
     sys.exit()
 own = {l.split('\t')[0].lower() for d in ('wikt', 'trans') for l in open(f'{sys.argv[4]}/{d}/{cid}.tsv', encoding='utf-8')}
 keep = [r for r in data['words'] if r[4] or r[0].lower() in own]; print(cid, len(data['words']) - len(keep), 'dictionary-only words dropped', end=', ')
+if '--keep' in sys.argv:
+    squeeze = lambda w: re.sub(r'(.)', r'', w.lower())
+    stem = lambda w: re.sub(r'^[aeo](?=[^aeiou])', '', squeeze(w))   # okulima and kulima, omwaaka and omwaka
+    first = lambda g: {x for x in re.split(r'[;,] *', re.sub(r'\([^)]*\)', '', g).strip().lower()) if x}
+    have_, keep = {}, []
+    for r in sorted(data['words'], key=lambda r: (not r[4], r[0].lower() not in own, len(squeeze(r[0])) != len(r[0]), -len(r[0]))):
+        k = stem(r[0]); empty = re.match(r'(base state|simple singular|simple plural|alternative form|.*form of)', r[1])
+        if not r[4] and (empty or first(r[1]) & have_.get(k, set())): continue
+        have_.setdefault(k, set()).update(first(r[1])); keep.append(r)
+    ids = {id(r) for r in keep}; keep = [r for r in data['words'] if id(r) in ids]
+    print('| --keep:', len(data['words']) - len(keep), 'dropped', end=', ')
 gone = {r[0] for r in data['words']} - {r[0] for r in keep}; have = {r[0] for r in keep}; new = []
 add = f'scripts/vocab/authored/{cid}.add.tsv'
 for line in open(add, encoding='utf-8') if os.path.exists(add) else []:

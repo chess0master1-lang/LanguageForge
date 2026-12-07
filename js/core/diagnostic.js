@@ -3,7 +3,7 @@
 // its uncertainty and with a ceiling flag when the learner exceeds the hardest authored items.
 import { shuffle } from '../lib/dom.js';
 import { levelIndex } from '../data/courses/_make.js';
-import { SCRIPTS } from '../data/scripts.js';
+import { scriptOf } from '../data/scripts.js';
 import * as X from './exercises.js';
 import { pSuccess } from './learner.js';
 
@@ -32,7 +32,7 @@ export function itemBank(course, { tts = false, rnd = Math.random } = {}) {
   // Translation items carry the level of the material they come from (sentence bands, unit levels).
   perLevel(pool, s => s.lvl ?? 0, 25, rnd).forEach(s => add('writing', { ...X.sentenceExercise(course, s, 'translate', { rnd }), level: s.lvl ?? (s.src === 'text' ? 2 : 1.5) }));
   if (tts) perLevel(pool.filter(s => !s.lvl || s.lvl <= 2), s => s.lvl ?? 0, 15, rnd).forEach(s => add('listening', { ...X.sentenceExercise(course, s, 'dictation', { rnd }), level: s.lvl ?? 1.8 }));
-  const sc = SCRIPTS[course.script];
+  const sc = scriptOf(course);
   if (sc?.letters?.length && course.script !== 'latin') sc.letters.forEach((_, i) => add('script', X.letterExercise(course, i, 'letter')));
   return bank;
 }

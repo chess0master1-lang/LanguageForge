@@ -14,7 +14,7 @@ const P = await import(new URL('js/data/packs.js', root));
 const EX = await import(new URL('js/core/exam.js', root));
 const Ls = await import(new URL('js/core/lessons.js', root));
 const SP = await import(new URL('js/data/skill-path.js', root));
-const { SCRIPTS } = await import(new URL('js/data/scripts.js', root));
+const { scriptOf } = await import(new URL('js/data/scripts.js', root));
 P.setPackFetcher(async p => JSON.parse(readFileSync(new URL(p, root), 'utf8')));
 
 const CEFR = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
@@ -40,7 +40,7 @@ function levelSkillMatrix(course, l, r, bandN, bandAudio, fleurs, dictation) {
     ...course.grammar.filter(g => lv(g) === L && rx.test(g.title || '')), ...(course.texts || []).filter(t => lv(t) === L && rx.test(t.title || ''))].length;
   const cell = (i, p, a) => ({ i: !!i, p: !!p, a: !!a, ok: !!(i && p && a) });
   const out = {};
-  const letters = course.script !== 'latin' && (SCRIPTS[course.script]?.letters || []).length > 0;
+  const letters = course.script !== 'latin' && (scriptOf(course)?.letters || []).length > 0;
   const sounds = (r.soundUnits || 0) > 0 || existsSync(new URL(`data/pronunciation/${l.id}.json`, root));
   const audio = (r.wordRecordings || 0) > 0 || r.tatoebaAudio > 0 || fleurs > 0 || dictation > 0;
   const survival = course.units.some(u => u.level === 'A1' && /greet|hello|introduc|name|everyday|survival/i.test(`${u.title} ${(u.can || []).join(' ')} ${u.part || ''}`));

@@ -3,7 +3,7 @@
 import { shuffle } from '../lib/dom.js';
 import { masteryStage } from './fsrs.js';
 import { cardId } from './learner.js';
-import { SCRIPTS, drillGlyph } from '../data/scripts.js';
+import { scriptOf, letterRef, drillGlyph } from '../data/scripts.js';
 import { levelIndex } from '../data/courses/_make.js';
 import { alternatives } from './grading.js';
 import { LEVELS, WRITING_PATH, SPEAKING_PATH, TALK_SECONDS, writingRubric, speakingRubric, WRITING_CHECKLIST } from '../data/skill-path.js';
@@ -382,17 +382,26 @@ export function conjugationExercise(course, verb, tense, p) {
   };
 }
 
+// A letter's value typed on an ordinary keyboard: ka for kā, t for ṭ, b for ɓ, ' for ʿ
+const PLAIN = { ɓ: 'b', ɗ: 'd', ʄ: 'j', ɠ: 'g', æ: 'ae', ə: 'e', ɛ: 'e', œ: 'oe', ʰ: 'h', ʷ: 'w', ʾ: "'", ʿ: "'", ʔ: "'", '’': "'" };
+const plainValue = t => [...t.normalize('NFD').replace(/\p{M}/gu, '')].map(c => PLAIN[c] ?? c).join('');
+function letterAnswers(L) {
+  const parts = L.t.split(/\s*\/\s*/).flatMap(x => [x, x.replace(/[()]/g, ''), x.replace(/\s*\([^)]*\)/g, '')]);
+  const full = [L.n, ...parts].filter(Boolean);
+  return [...new Set([...full, ...full.map(plainValue), ...full.map(x => plainValue(x).replace(/'/g, '')), L.n.replace(/\s*\([^)]*\)/g, '')])].filter(x => x.trim());
+}
+
 export function letterExercise(course, idx, type = 'letter', { rnd = Math.random } = {}) {
-  const sc = SCRIPTS[course.script];
+  const sc = scriptOf(course);
   if (!sc || !sc.letters.length) return null;
   const L = sc.letters[idx];
   const glyph = drillGlyph(L);
-  const base = { courseId: course.id, level: 0.5, skill: 'script', cardId: cardId(course.id, 'l', `${course.script}:${idx}`), cardKind: 'l', cardRef: `${course.script}:${idx}`, explain: [L.n, L.t, L.ipa && `[${L.ipa}]`, L.note].filter(Boolean).join(' · ') };
+  const base = { courseId: course.id, level: 0.5, skill: 'script', cardId: cardId(course.id, 'l', letterRef(course, idx)), cardKind: 'l', cardRef: letterRef(course, idx), explain: [L.n, L.t, L.ipa && `[${L.ipa}]`, L.note].filter(Boolean).join(' · ') };
   if (type === 'letterpick') {
-    const others = shuffle(sc.letters.filter((_, i) => i !== idx), rnd).slice(0, 3).map(drillGlyph);
+    const others = shuffle(sc.letters.filter((x, i) => i !== idx && x.t !== L.t && x.n !== L.n), rnd).slice(0, 3).map(drillGlyph);
     return { ...base, type, input: 'choice', instruction: `Which letter is “${L.n}” (${L.t})?`, prompt: null, choices: shuffle([glyph, ...others], rnd), choicesTl: true, answer: [glyph], mode: 'target' };
   }
-  return { ...base, type: 'letter', input: 'text', prompt: glyph, promptTl: true, big: true, instruction: 'Name or transliterate this letter', answer: [L.n, ...L.t.split(/\s*\/\s*/), ...L.t.split(/\s*\/\s*/).map(x => x.replace(/[()]/g, ''))], mode: 'gloss' };
+  return { ...base, type: 'letter', input: 'text', prompt: glyph, promptTl: true, big: true, instruction: 'Name or transliterate this letter', answer: letterAnswers(L), mode: 'gloss' };
 }
 
 /** Multiple-choice comprehension in the language itself (Belebele passages): question and four options are in the language. */

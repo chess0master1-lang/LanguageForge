@@ -7,7 +7,7 @@ import { addStudyTime, retentionStats, overall, weakest, SKILL_LABEL, ensureCour
 import { hasTTS, hasSR, speak } from '../core/speech.js';
 import { createRunner } from '../ui/runner.js';
 import { recorder, celebrate } from '../ui/record.js';
-import { SCRIPTS, joiningForms, drillGlyph } from '../data/scripts.js';
+import { scriptOf, joiningForms, drillGlyph } from '../data/scripts.js';
 import { fmtMorph, srcLine, audioUrlOf } from '../core/exercises.js';
 import { streakState, MILESTONES, earnFreezes } from '../core/streak.js';
 import { buildUnitLesson, markLessonDone, buildJumpTest, markJump, JUMP_PASS } from '../core/lessons.js';
@@ -78,7 +78,7 @@ export default function lesson(el, [courseId, mode]) {
         ${v.note ? html`<div class="tiny muted">${v.note}</div>` : ''}
         ${v.dial ? html`<div class="tiny faint">${Object.entries(v.dial).map(([k, x]) => `${k}: ${x}`).join(' · ')}</div>` : ''}</div>`)}</div>`
       : b.intro.kind === 'grammar' ? grammarIntro(b.intro.g)
-      : html`<div class="letter-grid">${b.intro.idx.map(i => { const L = SCRIPTS[course.script].letters[i]; const g = drillGlyph(L); const f = SCRIPTS[course.script].cursive ? joiningForms(g, !L.nonJoin) : null; return html`<div class="letter" style="cursor:default"><span class="g ${`script-${course.script}`}" dir="${course.dir}">${L.g}</span><span class="n">${L.n} · ${L.t}${L.ipa ? ` [${L.ipa}]` : ''}</span>
+      : html`<div class="letter-grid">${b.intro.idx.map(i => { const L = scriptOf(course).letters[i]; const g = drillGlyph(L); const f = scriptOf(course).cursive && !L.combo ? joiningForms(g, !L.nonJoin) : null; return html`<div class="letter" style="cursor:default"><span class="g ${`script-${course.script}`}" dir="${course.dir}">${L.g}</span><span class="n">${L.n} · ${L.t}${L.ipa ? ` [${L.ipa}]` : ''}</span>
         ${f ? html`<div class="${`script-${course.script}`}" dir="rtl" style="margin-top:4px;font-size:1.25rem;letter-spacing:.35em" title="isolated · initial · medial · final (read right to left)">${[f.isolated, f.initial, f.medial, f.final].filter(Boolean).join(' ')}</div><div class="tiny faint">${L.nonJoin ? 'does not join to the left' : 'alone · start · middle · end ←'}</div>` : ''}${L.note ? html`<div class="tiny faint">${L.note}</div>` : ''}</div>`; })}</div>`}
       <p class="tiny faint" style="margin-top:14px">Look these over, then retrieve them from memory. Recognition comes first; typing from memory follows as they stabilise.</p>
       <div class="row" style="margin-top:16px"><a class="btn ghost" href="${exitHref}">Exit</a><span class="spacer"></span><button class="btn primary lg" id="go">Practise these ${icon('arrow')}</button></div></div>`;
