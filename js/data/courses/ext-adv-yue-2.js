@@ -1759,7 +1759,7 @@ export const EXT_ADV_YUE_2 = advBlock('yue', 34, [
     "誤會"
    ],
    "model": [
-    "阿John今日冇返工，又冇打電話俾我哋。佢個人好準時，所以冇可能係唔記得返工。我估佢實係病咗，如果唔係佢一定會覆我嘅短訊。尋日佢睇落好似好攰噉，仲話頭痛。老闆以為佢想辭工，不過我肯定呢個只不過係誤會。今晚我會去佢屋企睇吓佢。",
+    "阿John今日冇返工，又冇打電話俾我哋。佢個人好準時，從來都唔會遲到，所以冇可能係唔記得返工。我估佢實係病咗，如果唔係佢一定會打電話嚟。佢尋日睇落好似好攰噉，又話頭痛。老闆以為佢想辭工，但係我肯定呢個只不過係誤會。我今晚會去佢屋企睇吓佢。",
     "Each conclusion comes with its evidence: 實係 … 如果唔係 …, 冇可能 …, 睇落好似 … 噉."
    ]
   }
@@ -3219,7 +3219,7 @@ export const EXT_ADV_YUE_2 = advBlock('yue', 34, [
    ]
   },
   "writing": {
-   "prompt": "Is it better to take a well-paid job or one that you love? Write an opinion text (120–150 characters). Reject at least one common reason and replace it with your own, and admit what your choice costs.",
+   "prompt": "Is it better to take a well-paid job or one that you love? Write an opinion text (150–180 characters). Reject at least one common reason and replace it with your own, and admit what your choice costs.",
    "sub": "唔係 … 而係 …, 之所以 …, one concession and a clear conclusion.",
    "use": [
     "之所以",
@@ -3227,7 +3227,7 @@ export const EXT_ADV_YUE_2 = advBlock('yue', 34, [
     "犧牲"
    ],
    "model": [
-    "有人問我，揀工作係咪人工最重要。我覺得唔係。我做呢份工作唔係為錢，而係為自己開心。我之所以放棄以前份工，並唔係因為份工悶，而係因為我冇時間陪屋企人。當然，作出選擇就一定要作出犧牲：而家我人工低咗，唔可以成日出街食飯。不過，就係因為我揀咗自己鍾意嘅嘢，所以我每日返工都好開心。",
+    "好多人話人工係最重要嘅，但係我唔同意。我做呢份工唔係為錢，而係為自己開心。我之所以放棄嗰份人工好高嘅工作，並唔係因為工作好悶，而係因為我冇時間陪我屋企人。當然，作出選擇就一定要作出犧牲。我依家人工低咗，唔可以成日出街食飯，又冇錢去外國旅行。不過，就係因為我揀咗自己鍾意嘅嘢，所以我每日返工都好開心。如果你問我嘅話，我覺得開心重要過有錢。",
     "Rejects the expected reason twice with 唔係 / 並唔係 … 而係 …, concedes the cost, then closes with 就係因為 … 所以 …."
    ]
   }

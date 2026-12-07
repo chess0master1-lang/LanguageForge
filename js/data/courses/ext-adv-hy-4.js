@@ -282,7 +282,7 @@ export const EXT_ADV_HY_4 = advBlock('hy', 38, [
    ]
   },
   "writing": {
-   "prompt": "Describe your home and three things you have: their colour, their size, and whether they are new or old. Then name your favourite colour. Write short sentences (about 8–10 sentences; up to 80 words).",
+   "prompt": "Describe your home and three things you have: their colour, their size, and whether they are new or old. Then name your favourite colour. Write 5–6 short sentences.",
    "sub": "A good answer uses at least three colours, մեծ or փոքր, and նոր or հին, keeps each adjective unchanged, and ends each sentence with the right form of է or են.",
    "use": [
     "սպիտակ",
@@ -290,7 +290,7 @@ export const EXT_ADV_HY_4 = advBlock('hy', 38, [
     "նոր"
    ],
    "model": [
-    "Իմ տունը սպիտակ է։ Այն փոքր է, բայց շատ գեղեցիկ է։ Ես նոր մեքենա ունեմ։ Իմ մեքենան կապույտ է։ Ես մի կատու ունեմ։ Իմ կատուն սև է։ Իմ սիրելի գույնը կանաչն է։",
+    "Իմ տունը սպիտակ է։ Այն փոքր է, բայց շատ գեղեցիկ է։ Իմ նոր մեքենան մեծ է և կապույտ։ Իմ հին սեղանը փոքր է և սև։ Իմ նոր պայուսակը փոքր է և կարմիր։ Իմ սիրելի գույնը կանաչն է։",
     "Short, correct sentences: each adjective keeps one form, and the favourite colour takes the article (կանաչն)."
    ]
   }
@@ -567,7 +567,7 @@ export const EXT_ADV_HY_4 = advBlock('hy', 38, [
    ]
   },
   "writing": {
-   "prompt": "A friend has invited you to a party on Sunday. Write a reply of about 80 words: say thank you, accept, explain that you will come later than the others and why, ask whether you can bring someone, and ask your friend to call you.",
+   "prompt": "A friend has invited you to a party on Sunday. Write a reply of 6–8 sentences: say thank you, accept, explain that you will come later than the others and why, ask whether you can bring someone, and ask your friend to call you.",
    "sub": "A good answer thanks, accepts with սիրով, gives a reason with որովհետև, asks one question, and uses the informal դու forms throughout.",
    "use": [
     "երեկույթ",
@@ -575,7 +575,7 @@ export const EXT_ADV_HY_4 = advBlock('hy', 38, [
     "սիրով"
    ],
    "model": [
-    "Բարև, Թոմ։ Շնորհակալություն, որ ինձ հրավիրել ես։ Կիրակի օրը ես ազատ եմ և սիրով կգամ։ Բայց ես մի քիչ ուշ կգամ, որովհետև մինչև կեսօր պետք է օգնեմ ծնողներիս։ Կարո՞ղ եմ եղբորս հետ գալ։ Նա շատ է սիրում երաժշտություն։ Զանգիր ինձ վաղը երեկոյան և ասա, թե որտեղ է երեկույթը։",
+    "Բարև, Թոմ։ Շնորհակալություն, որ ինձ հրավիրել ես։ Կիրակի օրը ես ազատ եմ և սիրով կգամ։ Բայց ես մի քիչ ուշ կգամ, որովհետև մինչև կեսօր պետք է օգնեմ ծնողներիս։ Կարո՞ղ եմ եղբորս հետ գալ։ Նա շատ է սիրում երաժշտություն և լավ երգում է։ Մենք տորթ կբերենք։ Զանգիր ինձ վաղը երեկոյան և ասա, թե որտեղ է երեկույթը։",
     "Thanks, acceptance, reason, question and request in a natural order, with դու forms (հրավիրել ես, զանգիր, ասա) from start to finish."
    ]
   }
@@ -1181,8 +1181,8 @@ export const EXT_ADV_HY_4 = advBlock('hy', 38, [
     "մտադիր"
    ],
    "model": [
-    "Բարև, Մերի։ Հաջորդ շաբաթ ես պատրաստվում եմ գործերով մեկնել Բոստոն և մտադիր եմ այնտեղ մնալ երեք օր։ Երկուշաբթի օրը խոսելու եմ նոր հաճախորդի հետ, իսկ երեկոյան գնալու եմ համերգի։ Որոշել եմ այս անգամ մեքենայով չգնալ, որովհետև գնացքով ավելի էժան է։ Դեռ չգիտեմ, թե որ հյուրանոցում եմ մնալու։ Կզանգեմ քեզ, հենց որ իմանամ։ Իսկ դու ի՞նչ պլաններ ունես կիրակի օրվա համար։",
-    "Separates settled plans (խոսելու եմ, գնալու եմ), intentions (պատրաստվում եմ, մտադիր եմ) and a decision against something (չգնալ), and closes with a question."
+    "Բարև, Մերի։ Հաջորդ շաբաթ ես պատրաստվում եմ գործերով մեկնել Բոստոն և մտադիր եմ այնտեղ մնալ երեք օր։ Երկուշաբթի օրը խոսելու եմ նոր հաճախորդի հետ, իսկ երեկոյան գնալու եմ համերգի։ Եթե ժամանակ ունենամ, երեքշաբթի օրը կայցելեմ քաղաքի թանգարանը։ Որոշել եմ այս անգամ մեքենայով չգնալ, որովհետև գնացքով ավելի էժան է։ Բացի այդ, գնացքում կարող եմ կարդալ կամ մի քիչ քնել։ Դեռ չգիտեմ, թե որ հյուրանոցում եմ մնալու։ Կզանգեմ քեզ, հենց որ իմանամ։ Կիրակի օրը տանն եմ լինելու և շատ կուզեի քեզ տեսնել։ Իսկ դու ի՞նչ պլաններ ունես հաջորդ շաբաթվա համար։",
+    "Separates settled plans (խոսելու եմ, գնալու եմ), intentions (պատրաստվում եմ, մտադիր եմ) and a decision against something (չգնալ), and asks about the friend’s plans at the end."
    ]
   }
  },
@@ -1480,7 +1480,7 @@ export const EXT_ADV_HY_4 = advBlock('hy', 38, [
     "լուծում"
    ],
    "model": [
-    "Երեկ մենք երկար խոսեցինք նոր պայմանագրի մասին։ Ղեկավարը խնդրեց մեզ լուծում առաջարկել։ Մերին խորհուրդ տվեց սպասել մինչև հաջորդ շաբաթ, բայց Թոմը սկսեց պնդել, որ ժամանակ չկա, և պահանջեց, որ ղեկավարը նույն օրը ստորագրի։ Ես Թոմին խնդրել էի, որ սպասի, բայց նա ինձ չլսեց։ Ի վերջո ղեկավարը որոշեց հետաձգել հանդիպումը։ Թոմը խոստացավ, որ մինչև այդ ավելի լավ առաջարկ կգտնի։",
+    "Երեկ մենք երկար խոսեցինք նոր պայմանագրի մասին։ Ղեկավարը խնդրեց մեզ լուծում առաջարկել և զգուշացրեց, որ սխալը շատ թանկ կարող է լինել։ Մերին խորհուրդ տվեց սպասել մինչև հաջորդ շաբաթ, բայց Թոմը սկսեց պնդել, որ ժամանակ չկա, և պահանջեց, որ ղեկավարը նույն օրը ստորագրի։ Մերին պատասխանեց, որ պայմանագիրը դեռ ոչ ոք մինչև վերջ չի կարդացել։ Ես Թոմին խնդրել էի, որ սպասի, բայց նա ինձ չլսեց։ Նա նույնիսկ պնդեց, որ բոլոր հաճախորդները համաձայն են, թեև ոչ մի նամակ ցույց չտվեց։ Ի վերջո ղեկավարը որոշեց հետաձգել հանդիպումը։ Թոմը խոստացավ, որ մինչև այդ ավելի լավ առաջարկ կգտնի։",
     "Varies the reporting verbs, keeps the order of events clear, and uses պնդել to distance the writer from Tom’s claim."
    ]
   }
@@ -2365,8 +2365,8 @@ export const EXT_ADV_HY_4 = advBlock('hy', 38, [
     "եզրակացություն"
    ],
    "model": [
-    "Հարցմանը մասնակցել է 800 մարդ։ Նրանց 60 տոկոսն ամեն օր կարդում է։ Սակայն այն մարդկանց թիվը, ովքեր թերթ են կարդում, երկու տարվա ընթացքում նվազել է 15 տոկոսով։ Հնարավոր է, որ դրա պատճառը գինն է, բայց այս տվյալները դա չեն ապացուցում։ 15 տոկոսը մեծ փոփոխություն է, սակայն 800 մարդը քիչ է ամբողջ երկրի մասին խոսելու համար։ Այդ պատճառով վերջնական եզրակացություն անել դեռ չի կարելի։ Իմ կարծիքով, անհրաժեշտ է նոր հարցում, որին կմասնակցի առնվազն երկու հազար մարդ։",
-    "Moves from share to change to interpretation, marks the explanation as only possible (հնարավոր է, որ), and names the limit of the sample before refusing a conclusion."
+    "Հարցմանը մասնակցել է 800 մարդ։ Նրանց 60 տոկոսն ամեն օր կարդում է։ Դա 480 մարդ է, այսինքն՝ կեսից ավելին։ Սակայն այն մարդկանց թիվը, ովքեր թերթ են կարդում, երկու տարվա ընթացքում նվազել է 15 տոկոսով։ Այս երկու թվերը տարբեր բաների մասին են. մարդը կարող է ամեն օր կարդալ, բայց թերթ չգնել։ Հնարավոր է, որ նվազման պատճառը թերթերի գինն է, բայց այս տվյալները դա չեն ապացուցում։ 15 տոկոսը մեծ փոփոխություն է, սակայն մենք չգիտենք, թե ովքեր են այս 800 մարդիկ, քանի տարեկան են և որտեղ են ապրում։ Եթե նրանք բոլորը մեծ քաղաքից են, այս թվերը գյուղերի մասին ոչինչ չեն ասում։ Այդ պատճառով վերջնական եզրակացություն անել դեռ չի կարելի։ Իմ կարծիքով, անհրաժեշտ է անցկացնել նոր հարցում, որին կմասնակցեն տարբեր տարիքի մարդիկ երկրի բոլոր մասերից։",
+    "Moves from share to change to interpretation, marks the explanation as only possible (հնարավոր է, որ), and names what is not known about the sample before refusing a conclusion. All figures are invented for the exercise."
    ]
   }
  },

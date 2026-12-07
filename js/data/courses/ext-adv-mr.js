@@ -945,7 +945,7 @@ export const EXT_ADV_MR = advBlock('mr', 27, [
    ]
   },
   "writing": {
-   "prompt": "Write a short paragraph about how your life has changed: where you used to live, what you used to do as a child and how often, and what is different nowadays.",
+   "prompt": "Write a paragraph (80–100 words) about how your life has changed: where you used to live, what you used to do as a child and how often, and what is different nowadays.",
    "sub": "A good answer uses -ायचो or -ायचे for past habits, a frequency word such as दर or खूपदा, and आजकाल or अजूनही for the present.",
    "use": [
     "लहानपणी",
@@ -953,8 +953,8 @@ export const EXT_ADV_MR = advBlock('mr', 27, [
     "राहायचो"
    ],
    "model": [
-    "लहानपणी मी एका गावात राहायचो. आम्ही दर शनिवारी शाळेनंतर टेनिस खेळायचो. लहानपणी आम्ही नदीत पोहायचो. आजकाल मी बॉस्टनमध्ये राहतो. मी अजूनही टेनिस खेळतो, पण आता मी नदीत पोहत नाही.",
-    "The model contrasts past habits (-ायचो, दर शनिवारी) with the present (आजकाल, अजूनही) and ends with a clear change."
+    "लहानपणी मी एका छोट्या गावात राहायचो. आमचं घर नदीजवळ होतं. मी रोज सकाळी चालत शाळेत जायचो. आम्ही दर शनिवारी शाळेनंतर टेनिस खेळायचो, आणि उन्हाळ्यात खूपदा नदीत पोहायचो. संध्याकाळी आजी आम्हाला गोष्टी सांगायची. तेव्हा आमच्या घरी टीव्ही नव्हता, पण मला कधीच कंटाळा यायचा नाही. आजकाल मी बॉस्टनमध्ये राहतो आणि बसने कामाला जातो. मी अजूनही टेनिस खेळतो, पण महिन्यातून फक्त एकदा, कारण मला वेळ मिळत नाही. आता मी नदीत पोहत नाही. संध्याकाळी मी पुस्तक वाचतो किंवा मित्रांना फोन करतो. मला शहर आवडतं, पण कधीकधी मला गावाची खूप आठवण येते.",
+    "The model contrasts past habits (-ायचो, सांगायची, दर शनिवारी, खूपदा) with the present (आजकाल, अजूनही) and ends with a feeling about both."
    ]
   }
  },
@@ -1186,15 +1186,15 @@ export const EXT_ADV_MR = advBlock('mr', 27, [
    ]
   },
   "writing": {
-   "prompt": "A friend has not answered your calls all day. Write a short note guessing where he is and what state he is in, using असावा and a participle with असेल.",
+   "prompt": "A friend has not answered your calls all day. Write a note (100–130 words) guessing where he is and what state he is in, using असावा and a participle with असेल.",
    "sub": "A good answer makes at least one guess with असावा, one with -ली/-ला असेल, softens one guess with कदाचित and ends with how you feel.",
    "use": [
     "असावा",
     "असेल"
    ],
    "model": [
-    "टॉम काय विचार करत होता मला माहीत नाही. तो घरी असावा. टॉमला कदाचित झोप आली असेल. किंवा त्याला भूक लागली असेल. उद्यापर्यंत मी थांबू शकत नाही.",
-    "The model separates a confident guess (असावा) from softer ones (कदाचित … असेल) and closes with the writer's impatience."
+    "प्रिय मेरी, टॉम आज सकाळपासून माझा फोन उचलत नाहीये. मी त्याला पाच वेळा फोन केला आणि एक मेसेजही पाठवला, पण अजून काहीच उत्तर नाही. माझ्या मते तो घरी असावा, कारण त्याची गाडी घरासमोरच उभी आहे. काल रात्री तो उशिरापर्यंत काम करत होता, त्यामुळे तो खूप थकला असेल. कदाचित त्याला झोप लागली असेल आणि फोनचा आवाज ऐकू आला नसेल. किंवा तो फोन ऑफिसमध्येच विसरला असेल; असं खूपदा होतं. आता दुपारचे तीन वाजले आहेत, म्हणजे त्याला भूक तरी लागली असेल! तो आजारी नसावा, कारण काल तो अगदी ठीक होता. तरीही मला थोडी काळजी वाटते. उद्यापर्यंत मी थांबू शकत नाही. संध्याकाळी सहापर्यंत त्याचा फोन आला नाही, तर मी त्याच्या घरी जाईन. तुला काही कळलं तर मला लगेच सांग.",
+    "The model gives a reason for each confident guess (असावा, नसावा), keeps the others softer (कदाचित … असेल) and closes with the writer's worry and a plan."
    ]
   }
  },

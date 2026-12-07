@@ -519,7 +519,7 @@ export const EXT_ADV_FR_5 = advBlock('fr', 50, [
     "avec du recul"
    ],
    "model": [
-    "Cher Tom, l'année dernière, j'ai raté une occasion unique. On m'avait proposé un bon poste à Boston, mais j'ai manqué la date limite. J'aurais dû répondre tout de suite, et j'aurais pu te demander ton avis. Si j'avais suivi tes conseils, je serais peut-être à Boston maintenant ! Pourtant, avec du recul, je ne regrette pas d'être resté. Si j'étais parti, je n'aurais jamais rencontré Marie.",
+    "Cher Tom, l'année dernière, j'ai raté une occasion unique. On m'avait proposé un bon poste à Boston, mais j'ai trop hésité et j'ai manqué la date limite. J'aurais dû répondre tout de suite, ou bien j'aurais pu demander quelques jours de plus. Si j'avais suivi tes conseils, je serais peut-être à Boston maintenant ! Pourtant, avec du recul, je ne regrette pas d'être resté. Si j'étais parti, je n'aurais jamais rencontré Marie. Elle est formidable ! Nous viendrons te voir ensemble cet été.",
     "Separates what should have been done (aurais dû) from what was possible (aurais pu), uses one result about now and one about the past, then turns the regret around."
    ]
   }
@@ -1782,7 +1782,7 @@ export const EXT_ADV_FR_5 = advBlock('fr', 50, [
    ]
   },
   "writing": {
-   "prompt": "You forgot a meeting with a client, Madame Martin. Write two messages about it: a quick text to your colleague Paul, then a formal email to Madame Martin with an apology, a request for a new date and a closing line (80–150 words in all).",
+   "prompt": "You forgot a meeting with a client, Madame Martin. Write two messages about it: a quick text to your colleague Paul, then a formal email to Madame Martin with an apology, a request for a new date and a closing line (100–130 words in all).",
    "sub": "The text message uses informal words; the email has no informal word, keeps every ne, and frames the request.",
    "use": [
     "un coup de fil",
@@ -1790,7 +1790,7 @@ export const EXT_ADV_FR_5 = advBlock('fr', 50, [
     "dans les plus brefs délais"
    ],
    "model": [
-    "Salut Paul ! J'ai oublié la réunion avec Mme Martin, je suis dans de beaux draps ! Passe-moi un coup de fil, j'ai besoin d'un coup de main. Madame, je suis désolé de répondre tardivement à votre e-mail. Veuillez m'excuser de nouveau pour avoir oublié notre réunion. J'aimerais m'entretenir avec vous et vous faire part de mes réflexions à propos du rapport. Seriez-vous assez aimable pour me proposer une autre date ? Je vous répondrai dans les plus brefs délais. Veuillez me faire savoir si vous avez la moindre question.",
+    "Salut Paul ! J'ai complètement oublié la réunion avec Mme Martin, je suis dans de beaux draps ! Passe-moi un coup de fil dès que tu peux, j'ai besoin d'un coup de main pour le rapport. Madame, veuillez m'excuser d'avoir oublié notre réunion d'hier et de répondre si tardivement à votre e-mail. Je regrette sincèrement de vous avoir fait perdre votre temps. J'aimerais m'entretenir avec vous et vous faire part de mes réflexions à propos du rapport. Seriez-vous assez aimable pour me proposer une autre date ? Je vous répondrai dans les plus brefs délais. Si vous avez la moindre question, n'hésitez pas à me contacter. Je vous prie d'agréer, Madame, mes salutations distinguées. Thomas Petit",
     "The same facts twice: the text to Paul is direct and idiomatic, and from “Madame” on every word, verb and request changes register."
    ]
   },

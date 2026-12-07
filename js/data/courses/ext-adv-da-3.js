@@ -212,15 +212,15 @@ export const EXT_ADV_DA_3 = advBlock('da', 41, [
    ]
   },
   "writing": {
-   "prompt": "Write a short piece with two voices. First reassure a friend and offer help. Then write a notice that states an apology and a forecast. Use only the patterns of this unit and let each voice match its audience.",
+   "prompt": "Write a short piece (70–100 words) with two voices. First reassure a friend and offer help. Then write a notice that states an apology and a forecast. Use the patterns of this unit and let each voice match its audience.",
    "sub": "A good answer uses imperatives for the friend and a third-person statement or passive for the notice.",
    "use": [
     "bekymringer",
     "beklager"
    ],
    "model": [
-    "Gør dig ingen bekymringer! Det er ikke så slemt som det ser ud til. Lad mig hjælpe til. Marc beklager sin fejltagelse. I eftermiddag vil vejret blive dårligere.",
-    "The model gives the friend direct imperatives and the notice neutral statements."
+    "Kære Tom! Gør dig ingen bekymringer! Det er ikke så slemt, som det ser ud til. Tag en kop kaffe, og sæt dig ned et øjeblik. Lad mig hjælpe til. Ring til mig, når du er klar, så kommer jeg med det samme. Meddelelse til alle gæster: Koncerten i parken er blevet flyttet. Arrangøren beklager den sene besked. I eftermiddag vil vejret blive dårligere, og der ventes kraftig regn. Koncerten holdes derfor på skolen klokken 19. Købte billetter kan stadig bruges.",
+    "The model gives the friend direct imperatives and the notice neutral statements and passives (er blevet flyttet, ventes, holdes)."
    ]
   },
   "situations": [
@@ -494,14 +494,14 @@ export const EXT_ADV_DA_3 = advBlock('da', 41, [
    ]
   },
   "writing": {
-   "prompt": "Write three short lines: an official record of an event in a year, a plain written regret about a mistake, and a blunt spoken reply to a friend. Use only the patterns of this unit and keep each line in its own register.",
+   "prompt": "Write three short passages (100–130 words in all): an official record of events with their years, a plain written regret about a mistake, and a blunt spoken reply to a friend. Use the patterns of this unit and keep each passage in its own register.",
    "sub": "A good answer uses the passive with a year for the record, beklager for the regret, and an imperative for the reply.",
    "use": [
     "tilføjet"
    ],
    "model": [
-    "I 1990 blev det tilføjet listen over truede verdensarvsteder på grund af truslen fra ørkensandet. Marc beklager sin fejltagelse. Lad mig være.",
-    "The model keeps the official, plain and spoken lines apart."
+    "Timbuktu blev optaget på verdensarvslisten i 1988. I 1990 blev byen tilføjet listen over truede verdensarvssteder på grund af truslen fra ørkensandet. I 2005 blev den fjernet fra denne liste, men i 2012 blev den igen erklæret truet på grund af den væbnede konflikt i landet. Redaktionen beklager, at der stod et forkert årstal i gårsdagens artikel om byen. Fejlen er nu rettet. Marc, som skrev artiklen, beklager sin fejltagelse. Hold nu op, Tom! Ja, jeg skrev et forkert tal. Og hvad så? Det er jo rettet. Læs din egen avis, og lad være med at grine. Har du måske aldrig lavet en fejl? Nej, svar ikke på det. Gå hjem, og lad mig være!",
+    "The model keeps the official, plain and spoken passages apart: passives with years, beklager, then imperatives. The newspaper’s mistake is invented for the exercise."
    ]
   },
   "situations": [

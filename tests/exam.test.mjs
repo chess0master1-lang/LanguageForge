@@ -47,9 +47,10 @@ test('exam: reserved sentences and passages are never in a lesson and keep a pap
     const course = await ensureCourse(id);
     const reserved = course.vocab.filter(v => v.reserved);
     assert.ok(reserved.length >= 60, `${id}: ${reserved.length} reserved sentences`);
-    assert.ok(reserved.every(v => v.u === -1 && v.sentence && v.en?.[0]), `${id}: reserved entries belong to no unit`);
+    // since 6 December 2026 Swahili also has dictation recordings (transcript only, like the other OpenSLR-type packs): these, and only these, may lack English
+    assert.ok(reserved.every(v => v.u === -1 && v.sentence && (v.en?.[0] || v.audio)), `${id}: reserved entries belong to no unit`);
     for (const u of course.units) assert.ok(!Ls.unitItems(course, u.n).some(v => v.reserved), `${id}: unit ${u.n} shows reserved material`);
-    const by = reservedByLevel(course);
+    const by = reservedByLevel({ vocab: course.vocab.filter(v => v.en?.[0]) });   // translated sentences only
     for (const L of ['A1', 'A2', 'B1', 'B2']) assert.ok(by[L] >= 12, `${id}: ${L} has ${by[L]} reserved sentences`);
     // a learner who has studied every unit sentence of the level still gets a paper, drawn from the reserve
     const state = defaultState(); ensureStudy(state, id);

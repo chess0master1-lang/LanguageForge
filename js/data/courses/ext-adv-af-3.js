@@ -239,14 +239,14 @@ export const EXT_ADV_AF_3 = advBlock('af', 38, [
    ]
   },
   "writing": {
-   "prompt": "Write a short note in two parts. First greet a hotel guest you do not know: ask how his stay was, say you have something special for him and offer a proposal, using the polite pronoun u. Then write two questions to a friend, using jy: ask whether he speaks French and whether he has a mobile phone. Keep u in the first part and jy in the second, and do not mix them. Write about four or five short sentences using words and sentence frames from this unit and the examples you have seen. A good answer keeps one pronoun for each person addressed.",
+   "prompt": "Write a short note in two parts (100–130 words in all). First greet a hotel guest you do not know: ask how his stay was, say you have something special for him and offer a proposal, using the polite pronoun u. Then write to a friend, using jy: ask whether he speaks French and whether he has a mobile phone. Keep u in the first part and jy in the second, and do not mix them. A good answer keeps one pronoun for each person addressed.",
    "sub": "Uses u with the guest and jy with the friend, with no mixing inside a part.",
    "use": [
     "verblyf",
     "voorstel"
    ],
    "model": [
-    "Hoe was u verblyf? Ons het iets besonders vir u, meneer. Kan ek u 'n voorstel maak? Praat jy Frans? Het jy 'n selfoon?",
+    "Goeiemiddag, meneer. Hoe was u verblyf? Ek hoop dat u goed geslaap het en dat u tevrede was met die kamer. Ons het iets besonders vir u, meneer. Kan ek u 'n voorstel maak? U vlug vertrek eers vanaand, en ons kan u bagasie solank hier hou. Dan kan u nog rustig in ons restaurant eet voordat u lughawe toe gaan. Laat my asseblief weet of dit u pas. Haai Pieter! Praat jy Frans? Hier is 'n gas uit Parys, en my Frans is maar swak. Het jy 'n selfoon by jou? Ek wil jou graag netnou bel, want jy kan my dalk help om met haar te praat. As jy klaar gewerk het, kan jy sommer hier kom koffie drink. Jy skuld my mos nog een!",
     "The model uses u for the guest and jy for the friend, and keeps each pronoun in its own part."
    ]
   },

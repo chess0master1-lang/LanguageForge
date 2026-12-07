@@ -17,6 +17,7 @@ const out = {
   version: readFileSync(new URL('sw.js', root), 'utf8').match(/lf-v[\d.]+/)?.[0] || null,
   counts: { catalogue: reg.summary.languages, withCourse: reg.summary.target200.withCourse, writtenToC1: reg.summary.target200.writtenToC1, structurallyComplete: complete.length, deep: deep.length, nativeReviewed: reg.summary.byStatus['linguistically reviewed'], learnerValidated: reg.summary.byStatus['educationally validated'] },
   structurallyComplete: complete, deep,
+  writingModels: Object.fromEntries(['writing', 'fullModels'].map(k => [k === 'writing' ? 'all' : 'fullLength', deepRows.filter(l => l.levels).reduce((n, l) => n + Object.values(l.levels).reduce((m, x) => m + (x[k] || 0), 0), 0)])),
   depthGaps: Object.fromEntries(deepRows.filter(l => !l.deep).map(l => [l.id, Object.fromEntries(Object.entries(l.levels || {}).filter(([, x]) => x.thin?.length).map(([L, x]) => [L, x.thin]))])),
   nearest: open.slice(0, 60), commonestGaps: Object.fromEntries(Object.entries(byGap).sort((a, b) => b[1] - a[1]).slice(0, 15)),
   storageMB: { appData: Math.round(bytes('data/') / 1e6), recordings: Math.round(bytes('data/audio/') / 1e6), ceiling: 200000 },

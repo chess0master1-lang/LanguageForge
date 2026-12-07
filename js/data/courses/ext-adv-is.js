@@ -616,15 +616,15 @@ export const EXT_ADV_IS = advBlock('is', 28, [
    ]
   },
   "writing": {
-   "prompt": "Write a short note to a friend who has a lot to do this evening. Give advice with ætti að, say what must be done with verða að, and give a reason for at least one piece of advice.",
+   "prompt": "Write a short note (50–80 words) to a friend who has a lot to do this evening. Give advice with ætti að, say what must be done with verða að, and give a reason for at least one piece of advice.",
    "sub": "A good answer gives two or three pieces of advice with þú ættir að, one obligation with verður að, and a reason such as the time of day.",
    "use": [
     "ættir",
     "verður"
    ],
    "model": [
-    "Það er að verða dimmt. Þú ættir að fara heim. Þú ættir að sjá um veika móður þína. Það verður að gera þetta. Vinsamlegast mundu að póstleggja bréfin.",
-    "The model gives a reason first, then advice with ættir að, a duty with verður að, and a polite reminder."
+    "Kæra Anna! Það er að verða dimmt, svo að þú ættir að fara heim. Þú ættir að borða eitthvað áður en þú ferð, því að kvöldið verður langt. Þú verður að hringja í móður þína, því að hún er veik. Vinsamlegast mundu líka að póstleggja bréfin. Þú ættir ekki að gera allt í kvöld. Gleymdu ekki að læsa dyrunum og farðu vel með þig!",
+    "The model gives advice with ættir að, a duty with verður að, reasons with því að, and two friendly reminders."
    ]
   }
  },
@@ -1061,15 +1061,15 @@ export const EXT_ADV_IS = advBlock('is', 28, [
    ]
   },
   "writing": {
-   "prompt": "Write a short reflection on things you wish were different. Include at least one wish with vildi óska að, one thing you could do if circumstances were different, and one judgement with væri … ef.",
+   "prompt": "Write a short reflection (70–100 words) on things you wish were different. Include at least one wish with vildi óska að, one thing you could do if circumstances were different, and one judgement with væri … ef.",
    "sub": "A good answer uses the subjunctive throughout the unreal parts (væri, gæti, færum), one condition without ef, and ends with a general thought.",
    "use": [
     "óska",
     "gæti"
    ],
    "model": [
-    "Ég vildi óska að ég væri ung aftur. Væri þessi gítar ekki svona dýr gæti ég keypt hann. Ég vildi að ég gæti hjálpað þér. Það væri ósanngjarnt ef við færum svo illa með hann. Við lifum, ekki eins og okkur langar til, heldur eins og við getum.",
-    "The model keeps every unreal clause in the subjunctive and varies between ef and verb-first conditions."
+    "Ég vildi óska að ég væri ung aftur. Þá hefði ég meiri tíma til að læra á gítar. Í gær sá ég fallegan gítar í búð. Væri hann ekki svona dýr gæti ég keypt hann. Ég vildi líka að ég gæti hjálpað bróður mínum meira. Hann er veikur og býr langt í burtu. Ef ég hefði bíl færi ég til hans um hverja helgi. Það væri ósanngjarnt ef við gleymdum honum. En við lifum, ekki eins og okkur langar til, heldur eins og við getum.",
+    "The model keeps every unreal clause in the subjunctive and varies between ef and verb-first conditions. A man would write ungur."
    ]
   }
  },

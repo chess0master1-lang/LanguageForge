@@ -936,7 +936,7 @@ export const EXT_ADV_PL_2 = advBlock('pl', 40, [
    ]
   },
   "writing": {
-   "prompt": "Write four or five short sentences in Polish: two polite ones to a man you do not know (an offer to help and a request) and two plain ones to a friend.",
+   "prompt": "Write 70–100 words in Polish: first speak politely to a man you do not know (an offer to help and a request), then plainly to a friend.",
    "sub": "Uses Panu or pan with a conditional or niech, and ci or the -byś form with the friend.",
    "use": [
     "pomóc",
@@ -944,8 +944,8 @@ export const EXT_ADV_PL_2 = advBlock('pl', 40, [
     "zostaw"
    ],
    "model": [
-    "Czy mogę Panu pomóc? Mógłby to Pan powtórzyć? Niech pan wejdzie. Czy mogę ci pomóc? Zostaw to!",
-    "The model gives three polite sentences to a stranger and two plain ones to a friend."
+    "Dzień dobry, czy mogę Panu pomóc? Widzę, że szuka Pan drogi. Przepraszam, jest tu bardzo głośno. Mógłby to Pan powtórzyć? Ach, dworzec! To niedaleko, pięć minut pieszo. Niech Pan idzie prosto, a potem skręci w lewo. Życzę Panu miłej podróży!\n\nCześć, Tom! Czy mogę ci pomóc? Masz strasznie dużo rzeczy. Zostaw tę ciężką torbę, ja ją wezmę. Mógłbyś mi tylko otworzyć drzwi? Dzięki! Usiądź i opowiedz mi, jak minęła podróż. Zrobię ci herbatę, a ty zadzwoń do mamy, bo na pewno się martwi.",
+    "The same offer in two registers: Panu, mógłby Pan and niech Pan for the stranger; ci, mógłbyś and plain imperatives (zostaw, usiądź) for the friend."
    ]
   },
   "situations": [
@@ -1202,15 +1202,15 @@ export const EXT_ADV_PL_2 = advBlock('pl', 40, [
    ]
   },
   "writing": {
-   "prompt": "Write four or five sentences in Polish that link claims: give a result with dlatego, add a stronger point with co więcej, and draw a conclusion with zatem or tak więc.",
+   "prompt": "Write a short argument in Polish (100–130 words) that links claims: give a result with dlatego, add a stronger point with co więcej, and draw a conclusion with zatem or tak więc.",
    "sub": "Uses dlatego, co więcej and zatem or tak więc in the right positions.",
    "use": [
     "konsekwencje",
     "konkurują"
    ],
    "model": [
-    "Dlatego konkurują na tym samym rynku. Co więcej, zaniechanie tego może mieć poważne konsekwencje. Nie czuje się całkiem dobrze, zatem nie będzie dzisiaj uczestniczył.",
-    "The model links a result, a stronger point and a conclusion with three different connectors."
+    "W naszym mieście są dwie małe piekarnie. Obie sprzedają podobny chleb i mają podobne ceny, dlatego konkurują na tym samym rynku. Kiedy jedna obniżyła ceny, druga musiała zrobić to samo. Stąd coraz mniejsze zyski obu firm. Co więcej, w zeszłym roku otwarto obok duży supermarket, który sprzedaje chleb jeszcze taniej. Właściciele wiedzą, że trzeba coś zmienić. Zaniechanie tego może mieć poważne konsekwencje: ludzie stracą pracę, a miasto straci dobry chleb. Piekarnie mają jednak coś, czego nie ma supermarket: doświadczenie w połączeniu z zaufaniem klientów. Zatem zamiast ze sobą walczyć, powinny zacząć współpracować. Mogłyby na przykład razem kupować mąkę i razem dostarczać chleb do szkół. Tak więc dzisiejszy rywal może się jutro okazać najlepszym partnerem.",
+    "One invented example carries the whole chain: a result (dlatego, stąd), a stronger point (co więcej), a conclusion (zatem) and a closing generalisation (tak więc)."
    ]
   }
  }

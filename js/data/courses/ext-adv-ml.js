@@ -794,7 +794,7 @@ export const EXT_ADV_ML = advBlock('ml', 25, [
    ]
   },
   "writing": {
-   "prompt": "Write a short note about your experiences: a place you have been, somewhere you lived, something you have just done and someone you have not seen for a long time.",
+   "prompt": "Write a short note (80–100 words) about your experiences: a place you have been, somewhere you lived, something you have just done and someone you have not seen for a long time.",
    "sub": "A good answer uses -ഇട്ടുണ്ട് for experience, -അതേയുള്ളൂ for something just done and -ഇട്ട് … ആയി for how long it has been.",
    "use": [
     "പോയിട്ടുണ്ട്",
@@ -802,7 +802,7 @@ export const EXT_ADV_ML = advBlock('ml', 25, [
     "പോയതേയുള്ളൂ"
    ],
    "model": [
-    "ഞാന്‍ റോമില്‍ പോയിട്ടുണ്ട്. ഞങ്ങള്‍ ആറ് വര്ഷം ഒസകയില്‍ താമസിച്ചിരുന്നു. ഞാന്‍ ഇപ്പോള്‍ പോസ്റ്റോഫീസില്‍ പോയതേയുള്ളൂ. ഞാന്‍ എന്റെ അമ്മൂമ്മയെ സന്ദര്‍ശിച്ചിട്ട് കുറെ നാളായി.",
+    "ഞാൻ ഒരിക്കൽ റോമിൽ പോയിട്ടുണ്ട്. അവിടെ ഞാൻ പല പഴയ കെട്ടിടങ്ങളും കണ്ടു. പക്ഷേ ഞാൻ ഇതുവരെ പാരീസിൽ പോയിട്ടില്ല. ഞാൻ ചെറുപ്പത്തിൽ ജപ്പാനിൽ ആയിരുന്നു. ഞങ്ങൾ ആറ് വർഷം ഒസാക്കയിൽ താമസിച്ചിരുന്നു. അച്ഛൻ അവിടെ ഒരു കമ്പനിയിൽ ജോലി ചെയ്തിരുന്നു. അവിടെ എനിക്ക് നല്ല കൂട്ടുകാർ ഉണ്ടായിരുന്നു. ഞാൻ കുറച്ച് ജാപ്പനീസ് പഠിച്ചിട്ടുണ്ട്, പക്ഷേ ഇപ്പോൾ പലതും മറന്നു. ഇപ്പോൾ ഞാൻ കേരളത്തിൽ താമസിക്കുന്നു. ഇന്ന് ഞാൻ എന്റെ അമ്മൂമ്മയ്ക്ക് ഒരു കത്ത് എഴുതി. ഞാൻ ഇപ്പോൾ പോസ്റ്റോഫീസിൽ പോയതേയുള്ളൂ. ഞാൻ എന്റെ അമ്മൂമ്മയെ സന്ദര്‍ശിച്ചിട്ട് കുറെ നാളായി. അമ്മൂമ്മ വളരെ ദൂരെ ഒരു ചെറിയ ഗ്രാമത്തിൽ ആണ് താമസിക്കുന്നത്. ഞങ്ങൾ തമ്മിൽ കണ്ടിട്ട് രണ്ട് വർഷമായി. അടുത്ത മാസം എനിക്ക് അവധി ഉണ്ട്. അപ്പോൾ ഞാൻ ആ ഗ്രാമത്തിൽ പോകും. ഞാൻ ട്രെയിൻ ടിക്കറ്റ് വാങ്ങിയിട്ടുണ്ട്. അമ്മൂമ്മയെ കാണാൻ എനിക്ക് വളരെ ആഗ്രഹമുണ്ട്.",
     "The model moves from experience to a past period, a just-finished action and the time since a visit."
    ]
   }
@@ -1735,7 +1735,7 @@ export const EXT_ADV_ML = advBlock('ml', 25, [
    ]
   },
   "writing": {
-   "prompt": "Write a short paragraph about how things could have turned out differently: one personal situation and one event from history or nature, saying what would or could have happened.",
+   "prompt": "Write a short paragraph (100–130 words) about how things could have turned out differently: one personal situation and one event from history or nature, saying what would or could have happened.",
    "sub": "A good answer uses at least two -ഇരുന്നെങ്കിൽ conditions (one negative), a result with -ഏനെ or -ആമായിരുന്നു, and കഴിയുമായിരുന്നു for a past possibility.",
    "use": [
     "വന്നേനെ",
@@ -1743,8 +1743,8 @@ export const EXT_ADV_ML = advBlock('ml', 25, [
     "കഴിയുമായിരുന്നു"
    ],
    "model": [
-    "മഴ പെയ്തില്ലായിരുന്നെങ്കില്‍ ഞാന്‍ വന്നേനെ. ഞാൻ ഒരു പക്ഷിയായിരുന്നെങ്കിൽ, എനിക്ക് നിന്റെ അടുത്തേക്ക് പറന്നു വരാമായിരുന്നു. സഖ്യകക്ഷികൾ പരാജയപ്പെട്ടിരുന്നു എങ്കിൽ, യൂറോപ്പിന്റെ ബാക്കി ഭാഗങ്ങൾ കയ്യിലുണ്ടായിരുന്നത് കാരണം ജർമ്മനിക്ക്  ബ്രിട്ടനെയും കീഴടക്കാൻ കഴിയുമായിരുന്നു.",
-    "The model moves from a personal regret to a playful wish and then to a historical hypothesis, using three different result endings."
+    "ഇന്നലെ എന്റെ കൂട്ടുകാരി മീരയുടെ പിറന്നാൾ ആയിരുന്നു. എനിക്ക് അവിടെ എത്താൻ കഴിഞ്ഞില്ല. മഴ പെയ്തില്ലായിരുന്നെങ്കില്‍ ഞാൻ വന്നേനെ എന്ന് ഞാൻ അവളോട് പറഞ്ഞു. വഴിയിൽ മുഴുവൻ വെള്ളം ഉണ്ടായിരുന്നു. എനിക്ക് ഒരു വലിയ കാർ ഉണ്ടായിരുന്നെങ്കിൽ, സമയത്ത് അവിടെ എത്താമായിരുന്നു. ഞാൻ ഒരു പക്ഷിയായിരുന്നെങ്കിൽ, എനിക്ക് നിന്റെ അടുത്തേക്ക് പറന്നു വരാമായിരുന്നു എന്നും ഞാൻ പറഞ്ഞു. അത് കേട്ട് അവൾ ചിരിച്ചു.\n\nചരിത്രത്തിൽ നിന്ന് ഒരു ഉദാഹരണം കൂടി പറയാം. രണ്ടാം ലോകമഹായുദ്ധത്തിൽ ജർമ്മനി യൂറോപ്പിന്റെ പല ഭാഗങ്ങളും കീഴടക്കി. അറ്റ്ലാന്റിക് യുദ്ധത്തിൽ സഖ്യകക്ഷികൾ പരാജയപ്പെട്ടിരുന്നു എങ്കിൽ, ജർമ്മനിക്ക് ബ്രിട്ടനെയും കീഴടക്കാൻ കഴിയുമായിരുന്നു എന്ന് ചിലർ പറയുന്നു. അങ്ങനെ സംഭവിച്ചിരുന്നെങ്കിൽ, യുദ്ധം കൂടുതൽ കാലം തുടർന്നേനെ. ഒരുപക്ഷേ ഇന്നത്തെ യൂറോപ്പ് വളരെ വ്യത്യസ്തമായിരുന്നേനെ. പക്ഷേ അത് ആർക്കും ഉറപ്പിച്ച് പറയാൻ കഴിയില്ല. കഴിഞ്ഞ കാര്യങ്ങൾ മാറ്റാനും കഴിയില്ല. എന്നാൽ അടുത്ത വർഷം മഴ പെയ്താലും ഞാൻ മീരയുടെ വീട്ടിൽ എത്തും, കാരണം ഞാൻ ഒരു ദിവസം മുമ്പ് തന്നെ പോകും.",
+    "The model moves from a personal regret to a playful wish and then to a historical hypothesis, using -ഏനെ, -ആമായിരുന്നു and കഴിയുമായിരുന്നു for the results."
    ]
   }
  }

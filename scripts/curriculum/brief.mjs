@@ -163,7 +163,7 @@ ${transl}
   },
   "dialogue": { "title": "<title>", "lines": [["A", "<${b.name}>", "<gloss>"], ["B", "..."]  /* 6–8 lines, natural exchange using this unit's forms */], "qs": [{ "q": "<English question about the dialogue>", "a": ["<short English answer>", "<variant>"] }] },
   "text": { "title": "<title>", "kind": "Article|Opinion|Story|Letter", "paras": [["<${b.name} paragraph of 2–3 sentences>", "<gloss>"]  /* 3 */], "qs": [{ "q": "...", "a": ["..."] }] },
-  "writing": { "prompt": "<task in English, 80–150 words expected>", "sub": "<what a good answer contains>", "use": ["<2–3 ${b.name} words from this unit's words list>"], "model": ["<model answer in ${b.name}, 4–6 sentences built from attested material>", "<one-line English note on what the model does well>"] },
+  "writing": { "prompt": "<task in English; say how much to write: 5–6 short sentences at A1, 6–8 sentences at A2, 80–100 words at B1, 100–130 at B2, 120–150 at C1 and C2>", "sub": "<what a good answer contains>", "use": ["<2–3 ${b.name} words from this unit's words list>"], "model": ["<model answer in ${b.name}, a full answer: at least the lower length the prompt asks for, built from attested material>", "<one-line English note on what the model does well>"] },
   "situations": [{ "prompt": "<English: who the learner addresses, where, and what to say; the right register must follow from the situation>", "criteria": ["<2–4 observable checks, e.g. Uses the polite form X with a stranger>"], "model": ["<attested ${b.name} answer>", "<gloss>"], "evidence": ["<the attested ${b.name} sentence from this unit that uses the form the model answer needs>", "<gloss>"] }  /* register units only: ≥2, the last is held back for the level exam */]
 }
 \`\`\`

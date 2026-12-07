@@ -740,8 +740,8 @@ export const EXT_ADV_UR = advBlock('ur', 29, [
     "پرانے"
    ],
    "model": [
-    "میرے دادا جان سینکڑوں قصے سناتے ہیں۔ کبھی کبھار وہ رات بھر قصے سناتے تھے۔ لوگ پہلے سمجھتے تھے کہ سورج زمین کے گرد گردش کرتا ہے۔ سیاہ اور سفید ٹیلی ویژن سیٹ اب پرانے ہو گئے ہیں۔ برسات کا موسم ہمیشہ جون میں شروع ہوتا ہے۔",
-    "Moves from a present habit (سناتے ہیں) to past habits (سناتے تھے، سمجھتے تھے) and then to a change (اب پرانے ہو گئے ہیں)."
+    "میرے دادا جان ہمارے ساتھ رہتے ہیں۔ وہ ہمیشہ صبح جلدی اٹھتے ہیں اور باغ میں سیر کرتے ہیں۔ انہیں سینکڑوں قصے یاد ہیں اور وہ ہر شام ہمیں ایک قصہ سناتے ہیں۔ جب میں چھوٹا تھا تو کبھی کبھار وہ رات بھر قصے سناتے تھے۔ ان کے بچپن میں گاؤں کے لوگ سمجھتے تھے کہ رات کو درخت کے نیچے سونا خطرناک ہے۔ پہلے پورا محلہ ایک ہی گھر میں ٹیلی ویژن دیکھتا تھا۔ سیاہ اور سفید ٹیلی ویژن سیٹ اب پرانے ہو گئے ہیں اور ہر شخص اپنا فون دیکھتا ہے۔ لیکن دادا جان کے قصے ہمیں آج بھی بہت پسند ہیں۔",
+    "Moves from present habits (اٹھتے ہیں، سناتے ہیں) to past habits and beliefs (سناتے تھے، سمجھتے تھے) and then to a change (اب پرانے ہو گئے ہیں)."
    ]
   }
  },
@@ -977,7 +977,7 @@ export const EXT_ADV_UR = advBlock('ur', 29, [
   "title": "ہی، بھی، جس نے: emphasis and focus",
   "goal": "Put the focus on one person or thing with ہی, یہی and بھی, with 'it was X who…' sentences, and with بلکہ.",
   "can": [
-   "Focus a word with ہی and یہی (میں ہی بیواقوف تھا، یہی ڈاکٹر کا حکم ہے)",
+   "Focus a word with ہی and یہی (میں ہی بیوقوف تھا، یہی ڈاکٹر کا حکم ہے)",
    "Build 'it was X who…' with میں تھا جس نے and میرا ایک دوست تھا جس نے",
    "Correct a claim with بلکہ and نہ کہ"
   ],
@@ -995,7 +995,7 @@ export const EXT_ADV_UR = advBlock('ur', 29, [
     "toṛā"
    ],
    [
-    "بیواقوف",
+    "بیوقوف",
     "foolish; fool",
     "adj",
     "bevaqūf"
@@ -1063,16 +1063,16 @@ export const EXT_ADV_UR = advBlock('ur', 29, [
   ],
   "grammar": {
    "title": "Emphasis and focus: ہی، بھی, clefts and بلکہ",
-   "summary": "ہی spotlights the word before it: میں ہی بیواقوف تھا (I was the fool, nobody else).",
+   "summary": "ہی spotlights the word before it: میں ہی بیوقوف تھا (I was the fool, nobody else).",
    "body": [
-    "**ہی** puts the spotlight on the word just before it, with the sense 'that one and no other': **میں ہی بیواقوف تھا** (I was the fool, nobody else). After **یہ** it fuses into **یہی** 'this very': **یہی ڈاکٹر کا حکم ہے** (that is exactly what the doctor ordered). **ایک ہی** means 'one and the same': **تم جیسے مرضی کرو، اس کا نتیجہ ایک ہی نکلے گا** (however you do it, the result will be the same).",
+    "**ہی** puts the spotlight on the word just before it, with the sense 'that one and no other': **میں ہی بیوقوف تھا** (I was the fool, nobody else). After **یہ** it fuses into **یہی** 'this very': **یہی ڈاکٹر کا حکم ہے** (that is exactly what the doctor ordered). **ایک ہی** means 'one and the same': **تم جیسے مرضی کرو، اس کا نتیجہ ایک ہی نکلے گا** (however you do it, the result will be the same).",
     "Because **ہی** attaches to a single word, it can sit inside a phrase: **ہوائی کی ہی طرح ایک ہی ٹائم زون والے یہ جزیرے** (these islands, with the very same time zone, just like Hawaii). **بھی** 'also, even' follows its word in the same way: **امیزن سطح زمین پر سب سے چوڑا دریا بھی ہے** (the Amazon is also the widest river on Earth).",
     "To say 'it was X who …', Urdu names X with **تھا / تھی** and continues with the relative **جس نے**, in line with its correlative relative clauses: **میں تھا جس نے شیشہ توڑا** (a man speaking) and **میں تھی جس نے شیشہ توڑا** (a woman speaking). The same frame works for any noun, **میرا ایک دوست تھا جس نے فون کیا** (it was a friend of mine who called), and for a time with **جب**: **یہی وقت تھا جب فیشن کیپٹل کا خطاب قسطنطنیہ سے پیرس کو منتقل ہو گیا**.",
     "Not every English cleft needs one in Urdu. 'It was his silence that made her angry' is simply **اس کی خاموشی نے لڑکی کو ناراض کر دیا تھا**, with the focused subject first. To correct a claim, use **بلکہ** 'but rather' after a negative: **کوک جزائر میں کوئی شہر نہیں ہے، بلکہ یہ 15 مختلف جزیروں کا مجموعہ ہے**. **نہ کہ** 'and not' rejects the alternative: **اس کی اہمیت گروہی کوشش پر ہے نہ کہ انفرادی کامیابیوں کی ستائش پر**."
    ],
    "ex": [
     [
-     "میں ہی بیواقوف تھا۔",
+     "میں ہی بیوقوف تھا۔",
      "maĩ hī bevaqūf thā. — I was the foolish one."
     ],
     [
@@ -1124,7 +1124,7 @@ export const EXT_ADV_UR = advBlock('ur', 29, [
     [
      "Say in Urdu (a man speaking), with ہی: I was the fool, nobody else.",
      [
-      "میں ہی بیواقوف تھا۔"
+      "میں ہی بیوقوف تھا۔"
      ]
     ],
     [
@@ -1155,7 +1155,7 @@ export const EXT_ADV_UR = advBlock('ur', 29, [
     ],
     [
      "B",
-     "میں ہی بیواقوف تھا۔",
+     "میں ہی بیوقوف تھا۔",
      "maĩ hī bevaqūf thā. — I was the fool, nobody else."
     ],
     [
@@ -1251,11 +1251,11 @@ export const EXT_ADV_UR = advBlock('ur', 29, [
    "sub": "Uses a cleft with تھا / تھی جس نے, focus with ہی, and a polite closing in the آپ register.",
    "use": [
     "شیشہ",
-    "بیواقوف",
+    "بیوقوف",
     "مشکور"
    ],
    "model": [
-    "میں تھا جس نے شیشہ توڑا۔ میں ہی بیواقوف تھا۔ میرا یقین کریں۔ میں مشکور ہوں آپ کا، جو آپ نے میرے لیے کل کیا۔",
+    "محترم جناب، السلام علیکم۔ پچھلے ہفتے آپ کی کھڑکی کا شیشہ ٹوٹ گیا تھا۔ آپ نے سوچا کہ یہ بچوں کا کام ہے، لیکن ان کی کوئی غلطی نہیں تھی۔ میں تھا جس نے شیشہ توڑا۔ میں گلی میں ان کے ساتھ کرکٹ کھیل رہا تھا۔ بچوں نے مجھے روکا بھی، مگر میں نے ان کی بات نہیں سنی۔ میں ہی بیوقوف تھا۔ میرا یقین کریں، میں آپ کو اسی دن سچ بتانا چاہتا تھا، لیکن مجھے شرم آ رہی تھی۔ نئے شیشے کے پیسے میں ہی دوں گا۔ کل آپ میری بیمار والدہ کو ہسپتال لے گئے۔ میں دل سے مشکور ہوں آپ کا، اس سب کے لیے جو آپ نے کل کیا۔ برائے مہربانی مجھے معاف کر دیں۔",
     "Admits the mistake with a cleft (میں تھا جس نے), stresses sole responsibility with ہی, and closes with polite thanks in the آپ register."
    ]
   }

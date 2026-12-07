@@ -241,14 +241,14 @@ export const EXT_ADV_CA_3 = advBlock('ca', 54, [
    ]
   },
   "writing": {
-   "prompt": "Write a short note in two parts. First write to an interviewee you do not know: ask politely that she answers the question again and wish her a good time on her date. Use si us plau, the polite command and la seva. Then write two lines to a friend with the bare command and teu: ask him to stand up and introduce himself and to lend you his book. Keep the polite level for the interviewee and the informal level for the friend and do not mix them inside one sentence. Write about four short sentences using frames from this unit. A good answer chooses the level from the listener.",
+   "prompt": "Write a note in two parts (100–130 words in all). First write to an interviewee you do not know: ask politely that she answers the question again and wish her a good time on her date. Use si us plau, the polite command and la seva. Then write two or three lines to a friend with the bare command and teu: ask him to stand up and introduce himself and to lend you his book. Keep the polite level for the interviewee and the informal level for the friend and do not mix them inside one sentence. A good answer chooses the level from the listener.",
    "sub": "Uses respongui, passi-ho and seva for the stranger and the bare command and teu for the friend.",
    "use": [
     "cita",
     "pregunta"
    ],
    "model": [
-    "Si us plau respongui un altre cop a la pregunta. Passi-ho bé a la seva cita. Aixeca't i presenta't, si us plau. Deixa'm el teu llibre, si us plau.",
+    "Benvolguda senyora: Moltes gràcies per l'entrevista d'aquest matí. Malauradament, una part de la gravació no se sent bé i ens falta una de les seves respostes. Si us plau, respongui un altre cop a la pregunta sobre la seva feina. No cal que torni a l'oficina: pot escriure'ns o, si ho prefereix, trucar-nos demà al matí. Ja sé que aquesta tarda no té temps, perquè ens ha dit que té una cita. Passi-ho bé a la seva cita i disculpi les molèsties. Hola, Pol! Demà tenim un professor nou i vol conèixer tothom. Quan digui el teu nom, aixeca't i presenta't, si us plau. I deixa'm el teu llibre, que no trobo el meu. Fins demà!",
     "The model uses the polite command and seva for the interviewee and the bare command and teu for the friend."
    ]
   },

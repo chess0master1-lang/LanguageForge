@@ -285,7 +285,7 @@ export const EXT_ADV_RU_3 = advBlock('ru', 38, [
    ]
   },
   "writing": {
-   "prompt": "Introduce yourself in Russian to a new class: greet them, give your name, say where you are from, what you do, and one more thing about yourself. Finish with a friendly phrase. About 80 words in simple sentences.",
+   "prompt": "Introduce yourself in Russian to a new class: greet them, give your name, say where you are from, what you do, and one more thing about yourself. Finish with a friendly phrase. Write 5–6 short sentences.",
    "sub": "A greeting; Меня зовут + name; Я из + place; a job or study word with no verb; Приятно познакомиться or a similar closing.",
    "use": [
     "зовут",
@@ -293,7 +293,7 @@ export const EXT_ADV_RU_3 = advBlock('ru', 38, [
     "познакомиться"
    ],
    "model": [
-    "Здравствуйте! Меня зовут Мэри. Я из Австралии. Я учительница. Я живу в Бостоне. Я говорю по-французски. Приятно познакомиться.",
+    "Здравствуйте, меня зовут Мэри. Я из Австралии, но живу в Бостоне. Я учительница. Я говорю по-английски и по-французски. Я люблю музыку и книги. Приятно познакомиться!",
     "Short verbless sentences in the right order: name, origin (из + genitive), job with the feminine form, a closing phrase."
    ]
   }
@@ -573,7 +573,7 @@ export const EXT_ADV_RU_3 = advBlock('ru', 38, [
    ]
   },
   "writing": {
-   "prompt": "A friend has invited you to a party on Saturday. Write a short reply in Russian: thank them, say whether you can come, and if not, explain briefly and suggest another time. About 80 words.",
+   "prompt": "A friend has invited you to a party on Saturday. Write a short reply in Russian: thank them, say whether you can come, and if not, explain briefly and suggest another time. Write 6–8 sentences.",
    "sub": "Thanks for the invitation; a clear yes or no; К сожалению + reason if declining; a new suggestion with Давай в другой раз or a day.",
    "use": [
     "приглашение",
@@ -581,7 +581,7 @@ export const EXT_ADV_RU_3 = advBlock('ru', 38, [
     "в другой раз"
    ],
    "model": [
-    "Привет, Мэри! Спасибо за приглашение. К сожалению, в субботу я не могу прийти: я работаю. Давай в другой раз. Может, в воскресенье? Увидимся!",
+    "Привет, Мэри! Спасибо за приглашение. К сожалению, в субботу я не могу прийти: я работаю до десяти часов. Мне очень жаль! Давай встретимся в другой раз. Ты свободна в воскресенье? Мы можем пойти в кафе или погулять в парке. Увидимся!",
     "Thanks first, then a polite refusal with a reason, then a concrete alternative; short friendly sentences."
    ]
   }
@@ -873,8 +873,8 @@ export const EXT_ADV_RU_3 = advBlock('ru', 38, [
     "ничего страшного"
    ],
    "model": [
-    "Привет, Том! В воскресенье мы едем за город. Если будет хорошая погода, мы будем плавать в реке. Если пойдёт дождь, мы останемся дома. Если хочешь поехать, скажи мне до пятницы. Если ты не сможешь, ничего страшного.",
-    "Every condition is in the future (будет, пойдёт, сможешь) and the result is either a future statement or an imperative; the ending reassures politely."
+    "Привет, Том! В воскресенье мы с Мэри едем за город. Если будет хорошая погода, мы будем плавать в реке, а потом пообедаем на берегу. Если пойдёт дождь, мы останемся дома и посмотрим какой-нибудь фильм. Если захочешь поехать с нами, скажи мне до пятницы. Мы заедем за тобой в девять часов утра. Возьми тёплую куртку, потому что вечером на реке бывает холодно. Мэри приготовит бутерброды, а я куплю воду и фрукты. Если ты не сможешь, ничего страшного: поедем вместе в другой раз. До встречи!",
+    "Every condition is in the future (будет, пойдёт, захочешь, сможешь) and the result is either a future statement or an imperative; the ending reassures politely."
    ]
   }
  },
@@ -1636,8 +1636,8 @@ export const EXT_ADV_RU_3 = advBlock('ru', 38, [
     "так как"
    ],
    "model": [
-    "Вчера я опоздал на встречу из-за пробки. Из-за этого я не смог поговорить с Томом. Поэтому я написал ему письмо. Так как он был занят, он ответил только сегодня. Вот почему я звоню вам сейчас.",
-    "Each sentence names a cause or a result and links back to the previous one: из-за, из-за этого, поэтому, так как, вот почему."
+    "Здравствуйте, Мэри! Хочу объяснить, почему меня не было на вчерашней встрече. Из-за сильного снега и пробок я ехал до офиса почти три часа. Так как я забыл телефон дома, я не смог Вас предупредить. Когда я наконец приехал, встреча уже закончилась. Из-за этого я не поговорил с клиентом, так что мне пришлось написать ему письмо. Он был занят и ответил только сегодня. Вот почему отчёт ещё не готов. Мне очень неприятно. Я закончу его завтра утром. Ещё раз прошу прощения!",
+    "Each step names a cause or a result and links back to the previous one: из-за, так как, из-за этого, так что, вот почему."
    ]
   }
  },
@@ -2630,7 +2630,7 @@ export const EXT_ADV_RU_3 = advBlock('ru', 38, [
    ]
   },
   "writing": {
-   "prompt": "Write a formal letter of complaint (100–150 words) to an online shop: you paid for a book two weeks ago and nothing has arrived. State the facts, ask for an explanation and a reply within a set time, and close politely. Use Вы with a capital letter.",
+   "prompt": "Write a formal letter of complaint (100–130 words) to an online shop: you paid for a book two weeks ago and nothing has arrived. State the facts, ask for an explanation and a reply within a set time, and close politely. Use Вы with a capital letter.",
    "sub": "A formal opening; the facts with dates; Я бы хотел + noun/infinitive; a request with Не могли бы Вы; a time limit with в течение; a polite closing with заранее.",
    "use": [
     "жалоба",
@@ -2639,8 +2639,8 @@ export const EXT_ADV_RU_3 = advBlock('ru', 38, [
     "заранее"
    ],
    "model": [
-    "Здравствуйте! Это моя жалоба. Я лишь хотел поставить вас в известность о том, что я заплатил за книгу две недели назад, но я еще ничего не получил. Я бы хотел получить объяснение. Не могли бы Вы ответить мне в течение трёх дней? Заранее спасибо вам за помощь.",
-    "Facts first, then the formal wish (Я бы хотел), then the conditional request with a time limit, then a courteous close; Вы is capitalised in the letter."
+    "Здравствуйте! Это моя жалоба на работу Вашего интернет-магазина. Я хотел бы поставить Вас в известность о том, что 1 марта я заказал у Вас книгу и в тот же день заплатил за неё. На сайте было написано, что книга придёт через пять дней. Однако прошло уже две недели, а я ещё ничего не получил. 10 марта я написал Вам письмо, но никто мне не ответил. Я понимаю, что у Вас много заказов, но я бы хотел получить объяснение. Не могли бы Вы проверить, где сейчас моя книга, и ответить мне в течение трёх дней? Если Вы не можете её доставить, я бы хотел получить свои деньги обратно. Копию чека прилагаю. Заранее благодарю Вас за помощь. С уважением, Том Джексон",
+    "Facts with dates first (the dates are invented for the exercise), then the formal wish (Я бы хотел), then the conditional request with a time limit, then a courteous close; Вы is capitalised throughout."
    ]
   }
  },

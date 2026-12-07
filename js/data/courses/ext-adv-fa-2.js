@@ -200,7 +200,7 @@ export const EXT_ADV_FA_2 = advBlock('fa', 38, [
    ]
   },
   "writing": {
-   "prompt": "Write four or five short sentences about what you love, like and need. Use عاشق … هستم, را دوست دارم and احتیاج دارم. Write about 80 words if you can; short sentences are fine.",
+   "prompt": "Write five or six short sentences about what you love, like and need. Use عاشق … هستم, را دوست دارم and احتیاج دارم. Short sentences are fine.",
    "sub": "A good answer puts را after the thing liked and به before the thing needed.",
    "use": [
     "عاشق",
@@ -208,7 +208,7 @@ export const EXT_ADV_FA_2 = advBlock('fa', 38, [
     "احتیاج"
    ],
    "model": [
-    "من عاشق گربه ها هستم. من موسیقی را دوست دارم. من به یک بغل احتیاج دارم. من ترا دوست دارم.",
+    "من عاشق گربه ها هستم. من یک گربه‌ی سفید دارم. من موسیقی را دوست دارم. من چای را هم دوست دارم. امروز خسته هستم و به یک بغل احتیاج دارم. مادر، من تو را خیلی دوست دارم.",
     "The model uses عاشق, را دوست دارم and به احتیاج دارم exactly as in the unit."
    ]
   }
@@ -451,16 +451,16 @@ export const EXT_ADV_FA_2 = advBlock('fa', 38, [
    ]
   },
   "writing": {
-   "prompt": "Write a short note to someone you met. Say you are glad to have met them, apologise for forgetting to call, thank them and ask them to mail a letter. About 80 words if you can; short sentences are fine.",
-   "sub": "A good answer uses با شما تماس بگیرم, آشنا شوم and پست کن with the verbs in the forms shown.",
+   "prompt": "Write a short note to someone you met. Say you are glad to have met them, apologise for forgetting to call, thank them and ask them to mail a letter. Write 6–8 sentences; short sentences are fine.",
+   "sub": "A good answer uses با شما تماس بگیرم, آشنا شوم and پست کنید, the polite request that goes with شما.",
    "use": [
     "تماس",
     "آشنا",
     "نامه"
    ],
    "model": [
-    "خوشحالم که توانستم با شما آشنا شوم. من فراموش کردم که با شما تماس بگیرم. یک تشکر بزرگ برای کمک شما. لطفا این نامه را برای من پست کن.",
-    "The model uses the subjunctive after که in the first two sentences and an imperative in the last."
+    "خانم احمدی عزیز، سلام! خوشحالم که توانستم با شما آشنا شوم. ببخشید، من فراموش کردم که با شما تماس بگیرم. این هفته خیلی کار داشتم. از کمک شما خیلی ممنونم. کتاب شما هم خیلی جالب است. لطفاً این نامه را برای من پست کنید. فردا با شما تماس می‌گیرم.",
+    "The model uses the subjunctive after که (آشنا شوم، تماس بگیرم). Because the note says شما, the request is پست کنید; to a friend you call تو it is پست کن."
    ]
   }
  },
@@ -684,7 +684,7 @@ export const EXT_ADV_FA_2 = advBlock('fa', 38, [
    ]
   },
   "writing": {
-   "prompt": "Write five short sentences: ask a stranger politely to reserve a table, invite a guest to sit, and speak to a friend with تو. Use شما or -ید for the stranger and تو or کن for the friend. About 80 words if you can.",
+   "prompt": "Write three short parts (80–100 words in all): ask a stranger politely to reserve a table, invite a guest to sit, and speak to a friend with تو. Use شما or -ید for the stranger and the guest and تو or کن for the friend.",
    "sub": "A good answer keeps شما with -ید forms and تو with -ی or کن forms, and does not mix them in one sentence.",
    "use": [
     "شما",
@@ -692,8 +692,8 @@ export const EXT_ADV_FA_2 = advBlock('fa', 38, [
     "بنشینید"
    ],
    "model": [
-    "شما تام هستید. این طور نیست؟ لطفاً این میز را برایمان رزرو کنید. بفرمایید بنشینید. تو می‌دانی که این مسئولیت تو است. لطفاً مرا بغل کن.",
-    "The model uses شما with -ید forms for the stranger and تو with -ی and کن for the friend."
+    "به کارمند رستوران: سلام، روز شما بخیر. لطفاً این میز کنار پنجره را برای امشب ساعت هشت برایمان رزرو کنید. ما چهار نفر هستیم. اگر ممکن است، اسم مرا هم بنویسید.\nبه مهمان: شما آقای کریمی هستید، این طور نیست؟ خیلی خوش آمدید. بفرمایید بنشینید. چای میل دارید یا قهوه؟ ببخشید که کمی منتظر ماندید.\nبه دوستم: سلام سارا، چرا این قدر دیر آمدی؟ تو می‌دانی که دعوت مهمان‌ها مسئولیت تو است. عیبی ندارد، بیا کنار من بنشین. از دیدن تو خیلی خوشحالم. لطفاً مرا بغل کن و بعد با من به آشپزخانه بیا.",
+    "The model uses شما with -ید forms (رزرو کنید، بنشینید) for the stranger and the guest, and تو with -ی, بیا, بنشین and کن for the friend."
    ]
   },
   "situations": [
@@ -957,15 +957,15 @@ export const EXT_ADV_FA_2 = advBlock('fa', 38, [
    ]
   },
   "writing": {
-   "prompt": "Write five sentences of advice and history. Use هرگز or هیچوقت with a negative imperative, and one focus sentence with بود که. About 80 words if you can.",
+   "prompt": "Write a short text of advice and history (100–130 words). Use هرگز or هیچوقت with a negative imperative, and one focus sentence with بود که.",
    "sub": "A good answer uses a negative imperative after هرگز or هیچوقت and a time phrase before بود که.",
    "use": [
     "هیچوقت",
     "سال"
    ],
    "model": [
-    "هرگز فرصت خفه شدن را از دست ندهید. هیچوقت به افرادی که لیاقتش را ندارند صداقت نورزید. در سال ۱۹۸۹ بود که دیوار برلین برچیده شد.",
-    "The model uses two never-commands and one بود که focus sentence."
+    "پدربزرگم معلم تاریخ بود و همیشه با یک مثال نصیحت می‌کرد. می‌گفت: «هرگز نگو که هیچ چیز تغییر نمی‌کند. مردم برلین بیست و هشت سال با یک دیوار زندگی کردند و بسیاری فکر می‌کردند که این دیوار همیشه می‌ماند. اما در سال ۱۹۸۹ بود که دیوار برلین فرو ریخت.» من از این داستان چند درس گرفتم. هیچوقت به خاطر یک شکست امیدتان را از دست ندهید. هرگز فکر نکنید که فردا درست مثل امروز خواهد بود. هیچوقت تاریخ را فقط برای امتحان نخوانید؛ آن را بخوانید تا امروز را بهتر بفهمید. و هرگز فرصت گوش دادن به پدربزرگ‌ها و مادربزرگ‌ها را از دست ندهید، زیرا آنها چیزهایی را دیده‌اند که ما فقط در کتاب‌ها می‌خوانیم.",
+    "The model puts the year in focus with در سال ۱۹۸۹ بود که and draws its advice from it with never-commands (هرگز / هیچوقت + negative imperative). The grandfather is invented."
    ]
   }
  }

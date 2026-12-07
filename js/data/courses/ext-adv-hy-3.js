@@ -242,14 +242,14 @@ export const EXT_ADV_HY_3 = advBlock('hy', 37, [
    ]
   },
   "writing": {
-   "prompt": "Write a short note in two parts. First write to a visitor you do not know: tell him he can wait in this room and that you will give him the address, using Դուք and ձեզ. Then write two lines to your friend Tom with Դու and քեզ: tell him he may stay here and that you trusted him. Keep Դուք and ձեզ for the visitor and Դու and քեզ for Tom, and do not mix them inside one sentence. Write about four short sentences using frames from this unit and the examples. A good answer chooses the frame from the listener.",
+   "prompt": "Write a note in two parts (120–150 words in all). First write to a visitor you do not know: tell him he can wait in this room and that you will give him the address, using Դուք and ձեզ. Then write to your friend Tom with Դու and քեզ: tell him he may stay here and that you trusted him. Keep Դուք and ձեզ for the visitor and Դու and քեզ for Tom, and do not mix them inside one sentence. Use frames from this unit and the examples. A good answer chooses the frame from the listener.",
    "sub": "Uses Դուք կարող եք and ձեզ for the visitor and Դու կարող ես and քեզ for Tom.",
    "use": [
     "սենյակում",
     "հասցեն"
    ],
    "model": [
-    "Դուք կարող եք սպասել այս սենյակում։ Ես ձեզ հասցեն կտամ։ Դու կարող ես մնալ այստեղ։ Ես վստահում էի քեզ, Թոմ։",
+    "Բարև ձեզ և բարի գալուստ։ Տնօրենը մի փոքր ուշանում է, որովհետև կարևոր հանդիպում ունի։ Դուք կարող եք սպասել այս սենյակում։ Սեղանի վրա ջուր, սուրճ և թերթեր կան։ Եթե ձեզ որևէ բան պետք լինի, խնդրում եմ, ասեք ինձ։ Հանդիպումից հետո դուք պետք է գնաք մեր մյուս գրասենյակը։ Ես ձեզ հասցեն կտամ և կբացատրեմ, թե որ ավտոբուսն է այնտեղ գնում։ Շնորհակալ եմ, որ սպասում եք։\nԲարև, Թոմ։ Դու կարող ես մնալ այստեղ մինչև կիրակի։ Բանալին սեղանի վրա է, իսկ ուտելիքը սառնարանում է։ Երեկ դու ինձ ասացիր, որ կորցրել ես իմ գիրքը։ Ես վստահում էի քեզ, Թոմ, և հիմա էլ վստահում եմ։ Լավ է, որ դու ինձ ճիշտն ասացիր։ Գիրքը թանկ չէր, և ես բարկացած չեմ։ Երեկոյան ես քեզ կզանգեմ, և մենք միասին կընթրենք։ Եթե ուզում ես, քո եղբորն էլ հրավիրիր։",
     "The model uses Դուք and ձեզ for the visitor and Դու and քեզ for Tom."
    ]
   },

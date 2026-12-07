@@ -11,7 +11,7 @@ export const EXT_ADV_GU_2 = advBlock('gu', 32, [
   "can": [
    "Say હું સમજતો નથી (I do not understand)",
    "Say ઍપાર્ટમેન્ટની અંદર કોઈ ન હતું (No one was inside the apartment)",
-   "Say કયારેય … નથી (never) in a sentence such as મે ટોમ ને આવો ખુસ કયારેય જોયો નથી"
+   "Say ક્યારેય … નથી (never) in a sentence such as મેં ટોમને આવો ખુશ ક્યારેય જોયો નથી"
   ],
   "words": [
    [
@@ -33,7 +33,7 @@ export const EXT_ADV_GU_2 = advBlock('gu', 32, [
     "koī"
    ],
    [
-    "કયારેય",
+    "ક્યારેય",
     "ever, never",
     "adv",
     "kayārey"
@@ -81,7 +81,7 @@ export const EXT_ADV_GU_2 = advBlock('gu', 32, [
     "andar"
    ],
    [
-    "ખુસ",
+    "ખુશ",
     "happy",
     "adj",
     "khusa"
@@ -91,8 +91,8 @@ export const EXT_ADV_GU_2 = advBlock('gu', 32, [
    "title": "Negation: નથી and ન હતું",
    "summary": "Use નથી to deny a present or perfect statement (હું સમજતો નથી, “I do not understand”) and ન હતું / ન હતા for the past (કોઈ ન હતું, “there was no one”).",
    "body": [
-    "The negative word for the present is **નથી**, and it comes last in the sentence, in the place of છે or છું. With a participle it gives a negative present: હું સમજતો **નથી** (I do not understand) and તે કોઇને ગમતો **નથી** (Nobody likes him). The participle ends in -તો because the subject is masculine; you can see the same -તો in ગમતો.",
-    "The same નથી negates the perfect (“has not …”): મે ટોમ ને આવો ખુસ કયારેય જોયો **નથી** (I’ve never seen Tom so happy). **કયારેય** (“ever”) makes the sentence mean “never”, and it stands before the verb. In a sentence about caring, the noun comes first: મને તેની પરવા **નથી** (I don’t care).",
+    "The negative word for the present is **નથી**, and it comes last in the sentence, in the place of છે or છું. With a participle it gives a negative present: હું સમજતો **નથી** (I do not understand) and તે કોઈને ગમતો **નથી** (Nobody likes him). The participle ends in -તો because the subject is masculine; you can see the same -તો in ગમતો.",
+    "The same નથી negates the perfect (“has not …”): મેં ટોમને આવો ખુશ ક્યારેય જોયો **નથી** (I’ve never seen Tom so happy). **ક્યારેય** (“ever”) makes the sentence mean “never”, and it stands before the verb. In a sentence about caring, the noun comes first: મને તેની પરવા **નથી** (I don’t care).",
     "For the past, put **ન** before the past of “to be”: ઍપાર્ટમેન્ટની અંદર કોઈ **ન હતું** (No one was inside the apartment) and તે એટલું સરળ **ન હતું** (It didn’t look that easy). **કોઈ** means “anyone” in a question and “no one” when the verb is negative. The ending of હતું changes with the thing described: neuter હતું above, plural **હતા** in બધા જ મહિલાઓની રેન્કના સમાવેશને સમર્થન આપતા **ન હતા** (Not all were supportive of the inclusion of the women’s ranks)."
    ],
    "ex": [
@@ -101,7 +101,7 @@ export const EXT_ADV_GU_2 = advBlock('gu', 32, [
      "hũ samajato nathī. — I do not understand."
     ],
     [
-     "મે ટોમ ને આવો ખુસ કયારેય જોયો નથી.",
+     "મેં ટોમને આવો ખુશ ક્યારેય જોયો નથી.",
      "me ṭom ne āvo khusa kayārey joyo nathī. — I've never seen Tom so happy."
     ],
     [
@@ -109,7 +109,7 @@ export const EXT_ADV_GU_2 = advBlock('gu', 32, [
      "ĕpārṭmenṭnī andar koī na hatũ. — No one was inside the apartment."
     ],
     [
-     "તે કોઇને ગમતો નથી, હંમેશા પોતાની ડીંગ હાકે છે.",
+     "તે કોઈને ગમતો નથી, હંમેશા પોતાની ડીંગ હાંકે છે.",
      "te koine gamato nathī, hammeśā potānī ḍīṅg hāke che. — Nobody likes him, because he is always blowing his own horn."
     ],
     [
@@ -143,13 +143,13 @@ export const EXT_ADV_GU_2 = advBlock('gu', 32, [
     [
      "Say in Gujarati: “I’ve never seen Tom so happy.”",
      [
-      "મે ટોમ ને આવો ખુસ કયારેય જોયો નથી."
+      "મેં ટોમને આવો ખુશ ક્યારેય જોયો નથી."
      ]
     ],
     [
      "Say in Gujarati: “Nobody likes him, because he is always blowing his own horn.”",
      [
-      "તે કોઇને ગમતો નથી, હંમેશા પોતાની ડીંગ હાકે છે."
+      "તે કોઈને ગમતો નથી, હંમેશા પોતાની ડીંગ હાંકે છે."
      ]
     ]
    ]
@@ -179,12 +179,12 @@ export const EXT_ADV_GU_2 = advBlock('gu', 32, [
     ],
     [
      "A",
-     "મે ટોમ ને આવો ખુસ કયારેય જોયો નથી.",
+     "મેં ટોમને આવો ખુશ ક્યારેય જોયો નથી.",
      "me ṭom ne āvo khusa kayārey joyo nathī. — I've never seen Tom so happy."
     ],
     [
      "B",
-     "તે કોઇને ગમતો નથી, હંમેશા પોતાની ડીંગ હાકે છે.",
+     "તે કોઈને ગમતો નથી, હંમેશા પોતાની ડીંગ હાંકે છે.",
      "te koine gamato nathī, hammeśā potānī ḍīṅg hāke che. — Nobody likes him, because he is always blowing his own horn."
     ]
    ],
@@ -206,14 +206,14 @@ export const EXT_ADV_GU_2 = advBlock('gu', 32, [
    ]
   },
   "writing": {
-   "prompt": "Write four short negative sentences: one about something you do not understand, one about a place where no one was, one saying that something was not easy and one with “never”. Use at least two words from the list. Aim for roughly 80 to 150 words if you can; short sentences are fine.",
+   "prompt": "Write 5–6 short negative sentences, among them one about something you do not understand, one about a place where no one was, one saying that something was not easy and one with “never”. Use at least two words from the list.",
    "sub": "A good answer uses નથી in the present, ન હતું in the past and કોઈ for “no one”.",
    "use": [
-    "કયારેય"
+    "ક્યારેય"
    ],
    "model": [
-    "હું સમજતો નથી. ઍપાર્ટમેન્ટની અંદર કોઈ ન હતું. તે એટલું સરળ ન હતું. મે ટોમ ને આવો ખુસ કયારેય જોયો નથી.",
-    "The model uses નથી twice and ન હતું twice, with કોઈ and કયારેય as the negative words."
+    "હું સમજતો નથી. ઍપાર્ટમેન્ટની અંદર કોઈ ન હતું. તે એટલું સરળ ન હતું. મેં ટોમને આટલો ખુશ ક્યારેય જોયો નથી. હું ચા પીતો નથી. મારી પાસે કાર નથી.",
+    "The model uses નથી in the present and after “never”, and ન હતું in the past, with કોઈ and ક્યારેય as the negative words."
    ]
   }
  },
@@ -222,13 +222,13 @@ export const EXT_ADV_GU_2 = advBlock('gu', 32, [
   "title": "Informal તું and polite તમે: names, homes and ages",
   "goal": "Ask basic questions in the informal તું style (to a friend) and the polite તમે style (to an older or unfamiliar person).",
   "can": [
-   "Ask a friend તારુ નામ શું છે? and a stranger તમારુ નામ શું છે?",
-   "Ask તુ ક્યાં રહે છે? (informal) and તમે … ક્યાં રહો છો? (polite)",
-   "Say તું સારો સહોદર છો to one person and તમે સારા ભાઈ-બહેન છો politely"
+   "Ask a friend તારું નામ શું છે? and a stranger તમારું નામ શું છે?",
+   "Ask તું ક્યાં રહે છે? (informal) and તમે … ક્યાં રહો છો? (polite)",
+   "Say તું સારો સહોદર છે to one person and તમે સારા ભાઈ-બહેન છો politely"
   ],
   "words": [
    [
-    "તારુ",
+    "તારું",
     "your (informal)",
     "pron",
     "tāruṃ"
@@ -240,7 +240,7 @@ export const EXT_ADV_GU_2 = advBlock('gu', 32, [
     "tārī"
    ],
    [
-    "તમારુ",
+    "તમારું",
     "your (polite)",
     "pron",
     "tamāruṃ"
@@ -252,7 +252,7 @@ export const EXT_ADV_GU_2 = advBlock('gu', 32, [
     "tamārī"
    ],
    [
-    "તુ",
+    "તું",
     "you (informal)",
     "pron",
     "tu"
@@ -270,10 +270,10 @@ export const EXT_ADV_GU_2 = advBlock('gu', 32, [
     "raho"
    ],
    [
-    "ઉમર",
+    "ઉંમર",
     "age",
     "n",
-    "umar"
+    "ummar"
    ],
    [
     "શાળા",
@@ -314,23 +314,23 @@ export const EXT_ADV_GU_2 = advBlock('gu', 32, [
   ],
   "grammar": {
    "title": "Two registers for “you”: તું and તમે",
-   "summary": "તું (with તારુ, તારી) is the informal “you” for one friend, and તમે (with તમારુ, તમારી) is the polite one: તારુ નામ શું છે? to a friend, તમારુ નામ શું છે? to a stranger.",
+   "summary": "તું (with તારું, તારી) is the informal “you” for one friend, and તમે (with તમારું, તમારી) is the polite one: તારું નામ શું છે? to a friend, તમારું નામ શું છે? to a stranger.",
    "body": [
-    "Gujarati has an informal and a polite “you”. **તું** and its possessive **તારુ / તારી** are for one person you know well; **તમે** and **તમારુ / તમારી** are polite and also used for several people. The same question about a name shows the pair: **તારુ** નામ શું છે? and **તમારુ** નામ શું છે? (both: What is your name?).",
-    "The verb changes with the pronoun. Compare **તુ** ક્યાં **રહે છે**? (Where do you live? — informal) with **તમે** તુર્કીમાં ક્યાં **રહો છો**? (Where in Turkey do you live? — polite). Informal verbs end in -ે છે here and polite verbs end in -ો છો. For possessives, look at the nouns of the questions: **તારી** ઉમર કેટલી છે? (What is your age?) and **તમારી** શાળા ક્યાં છે? (Where is your school?). The feminine noun takes the feminine -ી in both registers.",
+    "Gujarati has an informal and a polite “you”. **તું** and its possessive **તારું / તારી** are for one person you know well; **તમે** and **તમારું / તમારી** are polite and also used for several people. The same question about a name shows the pair: **તારું** નામ શું છે? and **તમારું** નામ શું છે? (both: What is your name?).",
+    "The verb changes with the pronoun. Compare **તું** ક્યાં **રહે છે**? (Where do you live? — informal) with **તમે** તુર્કીમાં ક્યાં **રહો છો**? (Where in Turkey do you live? — polite). Informal verbs end in -ે છે here and polite verbs end in -ો છો. For possessives, look at the nouns of the questions: **તારી** ઉંમર કેટલી છે? (What is your age?) and **તમારી** શાળા ક્યાં છે? (Where is your school?). The feminine noun takes the feminine -ી in both registers.",
     "The same contrast works for a description: **તું** સારો સહોદર **છો** (You’re a good sibling, to one person) and **તમે** સારા ભાઈ-બહેન **છો** (You’re a good sibling, polite). In both of these sentences the “to be” word is છો. Use તું only with friends, family and children; with strangers, older people and in shops use તમે. If you are unsure, તમે is the safe choice."
    ],
    "ex": [
     [
-     "તારુ નામ શું છે?",
+     "તારું નામ શું છે?",
      "tāruṃ nām śuṃ che? — What is your name?"
     ],
     [
-     "તમારુ નામ શું છે?",
+     "તમારું નામ શું છે?",
      "tamāruṃ nām śuṃ che? — What is your name?"
     ],
     [
-     "તુ ક્યાં રહે છે?",
+     "તું ક્યાં રહે છે?",
      "tu kyāṃ rahe che? — Where do you live?"
     ],
     [
@@ -338,7 +338,7 @@ export const EXT_ADV_GU_2 = advBlock('gu', 32, [
      "tame turkīmāṃ kyāṃ raho cho? — Where in Turkey do you live?"
     ],
     [
-     "તારી ઉમર કેટલી છે?",
+     "તારી ઉંમર કેટલી છે?",
      "tārī umar keṭalī che? — What is your age?"
     ],
     [
@@ -346,7 +346,7 @@ export const EXT_ADV_GU_2 = advBlock('gu', 32, [
      "tamārī śāḷā kyāṃ che? — Where is your school?"
     ],
     [
-     "તું સારો સહોદર છો.",
+     "તું સારો સહોદર છે.",
      "tuṃ sāro sahodar cho. — You're a good sibling."
     ],
     [
@@ -358,19 +358,19 @@ export const EXT_ADV_GU_2 = advBlock('gu', 32, [
     [
      "Ask a friend: “What is your name?”",
      [
-      "તારુ નામ શું છે?"
+      "તારું નામ શું છે?"
      ]
     ],
     [
      "Ask a stranger politely: “What is your name?”",
      [
-      "તમારુ નામ શું છે?"
+      "તમારું નામ શું છે?"
      ]
     ],
     [
      "Ask a friend: “Where do you live?”",
      [
-      "તુ ક્યાં રહે છે?"
+      "તું ક્યાં રહે છે?"
      ]
     ],
     [
@@ -382,7 +382,7 @@ export const EXT_ADV_GU_2 = advBlock('gu', 32, [
     [
      "Ask a friend: “What is your age?”",
      [
-      "તારી ઉમર કેટલી છે?"
+      "તારી ઉંમર કેટલી છે?"
      ]
     ],
     [
@@ -398,7 +398,7 @@ export const EXT_ADV_GU_2 = advBlock('gu', 32, [
    "lines": [
     [
      "A",
-     "તારુ નામ શું છે?",
+     "તારું નામ શું છે?",
      "tāruṃ nām śuṃ che? — What is your name?"
     ],
     [
@@ -408,7 +408,7 @@ export const EXT_ADV_GU_2 = advBlock('gu', 32, [
     ],
     [
      "A",
-     "તુ ક્યાં રહે છે?",
+     "તું ક્યાં રહે છે?",
      "tu kyāṃ rahe che? — Where do you live?"
     ],
     [
@@ -418,7 +418,7 @@ export const EXT_ADV_GU_2 = advBlock('gu', 32, [
     ],
     [
      "A",
-     "તું એકલો છો?",
+     "તું એકલો છે?",
      "tuṃ ekalo cho? — Are you alone?"
     ],
     [
@@ -454,7 +454,7 @@ export const EXT_ADV_GU_2 = advBlock('gu', 32, [
      "tame turkīmāṃ kyāṃ raho cho? — Where in Turkey do you live?"
     ],
     "evidence": [
-     "તુ ક્યાં રહે છે?",
+     "તું ક્યાં રહે છે?",
      "tu kyāṃ rahe che? — Where do you live?"
     ]
    },
@@ -465,7 +465,7 @@ export const EXT_ADV_GU_2 = advBlock('gu', 32, [
      "Uses તમારી with the shopkeeper"
     ],
     "model": [
-     "તારી ઉમર કેટલી છે?",
+     "તારી ઉંમર કેટલી છે?",
      "tārī umar keṭalī che? — What is your age?"
     ],
     "evidence": [
@@ -482,7 +482,7 @@ export const EXT_ADV_GU_2 = advBlock('gu', 32, [
   "can": [
    "Give advice with a -ો command: પીવો, કરો, પહોંચો",
    "Write સલાહ આપવામાં આવે છે (it is advised) for an impersonal notice",
-   "Contrast a formal notice with an informal remark such as તું તારુ કર"
+   "Contrast a formal notice with an informal remark such as તું તારું કર"
   ],
   "words": [
    [
@@ -557,8 +557,8 @@ export const EXT_ADV_GU_2 = advBlock('gu', 32, [
    "summary": "Guides speak to “you” with -ો commands (સંયમ સાથે આલ્કોહોલિક પીણાં પીવો, “Drink alcoholic drinks with moderation”), where speech with a friend would use an informal verb.",
    "body": [
     "In travel guides and notices the writer addresses the reader as **તમે** and gives advice with a command that ends in **-ો**: સંયમ સાથે આલ્કોહોલિક પીણાં **પીવો** (Drink alcoholic drinks with moderation), વહેલા **પહોંચો** (get in early) and તપાસ **કરો** (check). These are the same -ો forms that you met in the unit on commands (આવો, બેસો), used here for a general reader.",
-    "The reader is also addressed with **તમે … હો** or **તમારુ**: જો **તમે** જે ક્રિયા થવાની છે તેની નજીક રહેવા ઇચ્છતા **હો** તો … (If you want to be close to the action …) and **તમારી** મર્યાદા જાણવી ખૂબ જ મહત્વપૂર્ણ (knowing your limit is very important). A more impersonal and strongly formal style avoids “you” altogether: પ્રવાસીઓને … જાગૃત રહેવાની કડક **સલાહ આપવામાં આવે છે** (Travellers are strongly advised to be aware …). This uses the passive -વામાં આવે છે from the B2 passive unit.",
-    "Compare the informal register of speech: **તું તારુ કર** (It’s none of your business) uses તું and the bare verb કર. A formal notice would never use that; it uses તમે, -ો commands or the impersonal passive. When you write for readers you do not know, choose these formal patterns, and keep the same register through the whole text."
+    "The reader is also addressed with **તમે … હો** or **તમારું**: જો **તમે** જે ક્રિયા થવાની છે તેની નજીક રહેવા ઇચ્છતા **હો** તો … (If you want to be close to the action …) and **તમારી** મર્યાદા જાણવી ખૂબ જ મહત્વપૂર્ણ (knowing your limit is very important). A more impersonal and strongly formal style avoids “you” altogether: પ્રવાસીઓને … જાગૃત રહેવાની કડક **સલાહ આપવામાં આવે છે** (Travellers are strongly advised to be aware …). This uses the passive -વામાં આવે છે from the B2 passive unit.",
+    "Compare the informal register of speech: **તું તારું કર** (It’s none of your business) uses તું and the bare verb કર. A formal notice would never use that; it uses તમે, -ો commands or the impersonal passive. When you write for readers you do not know, choose these formal patterns, and keep the same register through the whole text."
    ],
    "ex": [
     [
@@ -578,7 +578,7 @@ export const EXT_ADV_GU_2 = advBlock('gu', 32, [
      "pravāsīone temanā vistārne asar kartā kharāb havāmānnā koīpaṇ jokham viśe jāgṛt rahevānī kaḍak salāh āpavāmāṃ āve che kāraṇ ke teo koī paṇ musāfarī yojanāone asar karī śake che. — Travellers are strongly advised to be aware of any risk of severe weather affecting their area as they may affect any travel plans."
     ],
     [
-     "તું તારુ કર",
+     "તું તારું કર",
      "tuṃ tāruṃ kar. — It's none of your business."
     ]
    ],
@@ -610,7 +610,7 @@ export const EXT_ADV_GU_2 = advBlock('gu', 32, [
     [
      "Say the informal remark “It’s none of your business.”",
      [
-      "તું તારુ કર"
+      "તું તારું કર"
      ]
     ]
    ]
@@ -620,7 +620,7 @@ export const EXT_ADV_GU_2 = advBlock('gu', 32, [
    "lines": [
     [
      "A",
-     "તમારુ નામ શું છે?",
+     "તમારું નામ શું છે?",
      "tamāruṃ nām śuṃ che? — What is your name?"
     ],
     [
@@ -640,7 +640,7 @@ export const EXT_ADV_GU_2 = advBlock('gu', 32, [
     ],
     [
      "B",
-     "તારુ નામ શું છે?",
+     "તારું નામ શું છે?",
      "tāruṃ nām śuṃ che? — What is your name?"
     ],
     [
@@ -659,7 +659,7 @@ export const EXT_ADV_GU_2 = advBlock('gu', 32, [
     {
      "q": "Which form of “your” does A use at the start?",
      "a": [
-      "તમારુ",
+      "તમારું",
       "The polite form"
      ]
     }
@@ -892,15 +892,15 @@ export const EXT_ADV_GU_2 = advBlock('gu', 32, [
    ]
   },
   "writing": {
-   "prompt": "Write three or four sentences that explain how something is done and who does it: say how plants make food, what the aircraft was doing and who operated it. Use દ્વારા in each sentence and at least two words from the list. Aim for roughly 80 to 150 words if you can; short sentences are fine.",
+   "prompt": "Write a short text that explains how something is done and who does it: say how plants make food, what the aircraft was doing and who operated it. Use દ્વારા in most sentences and at least two words from the list. Aim for roughly 80 to 150 words.",
    "sub": "A good answer puts the means or the agent before દ્વારા and keeps the passive verb at the end of the clause.",
    "use": [
     "ફોટોસિન્થેસિસ",
     "સંચાલન"
    ],
    "model": [
-    "વનસ્પતિઓ ફોટોસિન્થેસિસ દ્વારા સૂર્યમાંથી પોતાનો ખોરાક બનાવે છે. તે છાંયડો પણ આપે છે. વિમાન ઇરકુત્સ્ક તરફ જઈ રહ્યું હતું અને આંતરિક દળો દ્વારા તેનું સંચાલન કરવામાં આવી રહ્યું હતું.",
-    "The model gives a means (ફોટોસિન્થેસિસ દ્વારા) and an agent (આંતરિક દળો દ્વારા) in two sentences."
+    "વનસ્પતિઓ ફોટોસિન્થેસિસ દ્વારા પોતાનો ખોરાક બનાવે છે. તેઓ મૂળ દ્વારા જમીનમાંથી પાણી લે છે અને પાંદડાં દ્વારા હવામાંથી કાર્બન ડાયોક્સાઇડ લે છે. સૂર્યના પ્રકાશની મદદથી આ બંનેમાંથી ખાંડ બને છે, અને ઓક્સિજન હવામાં છોડવામાં આવે છે. આમ, વનસ્પતિઓ દ્વારા માત્ર તેમનો જ નહીં, પણ આપણો ખોરાક પણ તૈયાર કરવામાં આવે છે. હવે બીજું ઉદાહરણ જોઈએ. પૂર પછી રસ્તાઓ બંધ હતા, તેથી એક ગામમાં વિમાન દ્વારા દવાઓ મોકલવામાં આવી. વિમાન ઉત્તર તરફ જઈ રહ્યું હતું અને સેના દ્વારા તેનું સંચાલન કરવામાં આવી રહ્યું હતું. પાઇલટને રેડિયો દ્વારા હવામાનની માહિતી આપવામાં આવતી હતી. ગામમાં ડૉક્ટરો દ્વારા આ દવાઓ બીમાર લોકોને આપવામાં આવી. એક કલાક પછી વિમાન સુરક્ષિત રીતે પાછું આવ્યું.",
+    "The model puts means (ફોટોસિન્થેસિસ, મૂળ, વિમાન, રેડિયો) and agents (વનસ્પતિઓ, સેના, ડૉક્ટરો) before દ્વારા, with the passive (-વામાં આવવું) at the end of the clause for agents. The flight is invented for the exercise."
    ]
   }
  }

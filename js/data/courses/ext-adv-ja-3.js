@@ -3306,7 +3306,7 @@ export const EXT_ADV_JA_3 = advBlock('ja', 39, [
    ]
   },
   "writing": {
-   "prompt": "Summarise an article, a lecture or a book you know in four to six sentences: state its thesis in one sentence, restate it in other words, give the crucial point, and conclude.",
+   "prompt": "Summarise an article, a lecture or a book you know in four to six sentences (120–150 words): state its thesis in one sentence, restate it in other words, give the crucial point, and conclude.",
    "sub": "Uses 簡潔に言うと or 一言で, つまり or すなわち, 言い換えれば with ということだ, and 結局 or 肝心なのは.",
    "use": [
     "論点",
@@ -3314,8 +3314,8 @@ export const EXT_ADV_JA_3 = advBlock('ja', 39, [
     "結局"
    ],
    "model": [
-    "簡潔に言うと、この記事の論点は、都市の人口は増えているが、地方は衰退しているということだ。つまり、若者が仕事を求めて都市に移っているのである。言い換えれば、地方には仕事が足りないということだ。肝心なのは、地方に新しい仕事を作れるかどうかだ。結局、人口の問題は仕事の問題なのである。",
-    "Opens with 簡潔に言うと and the 論点, restates with つまり and 言い換えれば…ということだ, names the crux with 肝心なのは, and concludes with 結局."
+    "簡潔に言うと、この記事の論点は、都市の人口は増えているのに、地方は衰退し続けているということだ。筆者によれば、多くの若者は都会の生活にあこがれているというより、仕事を求めて仕方なく故郷を離れているのである。つまり、地方には若者が安心して働ける場所が足りないのだ。言い換えれば、いくら道路や建物を新しくしても、働く場所がなければ若者は戻ってこないということだ。肝心なのは、その土地の自然や伝統を生かして、地方に新しい仕事を作れるかどうかだ。結局、人口の問題は仕事の問題なのである。",
+    "Opens with 簡潔に言うと and the 論点, restates with つまり and 言い換えれば…ということだ, names the crux with 肝心なのは, and concludes with 結局. The article is invented for the exercise."
    ]
   }
  }

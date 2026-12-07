@@ -200,15 +200,15 @@ export const EXT_ADV_JV_2 = advBlock('jv', 32, [
    ]
   },
   "writing": {
-   "prompt": "Write four or five short sentences saying what things are not and what people do not do. Use dudu for at least one noun and ora for at least one verb, and use at least two words from the list. Aim for roughly 80 to 150 words if you can; short sentences are fine.",
+   "prompt": "Write 5 or 6 short sentences saying what things are not and what people do not do. Use dudu for at least one noun and ora for at least one verb, and use at least two words from the list.",
    "sub": "A good answer uses dudu before a noun, ora before a verb, and one strengthening word such as blas or apa-apa.",
    "use": [
     "dudu",
     "baja"
    ],
    "model": [
-    "Iki dudu iwak. Kaé dudu baja. Aku ora isa lunga. Kucing ora ngombé tèh. Dhèwèké ora ngerti apa-apa.",
-    "The model uses dudu twice, ora twice and apa-apa for “not … anything”."
+    "Iki dudu iwak. Kaé dudu baja. Iki dudu kucing, iki asu. Kucing ora ngombé tèh. Dina iki aku ora isa lunga. Tom ora ngerti apa-apa.",
+    "The model uses dudu three times before a noun, ora three times before a verb phrase, and apa-apa for “not … anything”."
    ]
   }
  },
@@ -670,8 +670,8 @@ export const EXT_ADV_JV_2 = advBlock('jv', 32, [
     "segara"
    ],
    "model": [
-    "Wilayah Turki kuwi luwih dawa saka 1.600 kilometer lan ambane 800 km. Segara Ireng ing lor lan Segara Mediterania ing kidul. Turki iku negara paling amba kaping 37 ing donya.",
-    "The model gives dimensions, then compass points, then a rank, in the order a reference text would."
+    "Wilayah Turki kuwi luwih dawa saka 1.600 kilometer lan ambane 800 km, lan sebagean cilik wilayah kasebut, kira-kira 3%, ana ing Eropa. Kanthi amba 783.562 kilometer persegi, kalebu tlaga, Turki iku negara paling amba kaping 37 ing donya. Negara iki diubengi dening segara saka telung sisih: Segara Ireng ing lor, Segara Aegea ing kulon, lan Segara Mediterania ing kidul. Ing sisih wetan ana Georgia, Armenia lan Iran, ing sisih kidul ana Irak lan Suriah, dene Yunani lan Bulgaria dadi tanggane ing sisih lor kulon. Kutha krajane yaiku Ankara, nanging kutha sing paling gedhe yaiku Istanbul, sing dumunung ing Asia lan Eropa, mula kutha iku wiwit biyen dadi papan ketemune wong saka rong bawana.",
+    "The model gives dimensions, then area and rank, then seas and neighbours by compass point, and ends with the cities, in the order a reference text would."
    ]
   }
  }

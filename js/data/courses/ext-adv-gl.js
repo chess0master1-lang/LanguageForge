@@ -223,7 +223,7 @@ export const EXT_ADV_GL = advBlock('gl', 27, [
     "teño que"
    ],
    "model": [
-    "Estiven pensando niso. Debes ir ao médico, porque estás canso. Deberías facelo pronto. O traballo pode esperar. Eu tamén teño que ir durmir agora.",
+    "Ola, Xoán: Estiven pensando no que me contaches e estou preocupada. Debes ir ao médico, porque levas unha semana enfermo e estás moi canso. Deberías facelo pronto, mañá mesmo se podes. Tamén deberías durmir máis e traballar menos. O traballo pode esperar; a saúde, non. Eu teño que traballar mañá, pero podo ir contigo pola tarde. Agora teño que ir durmir. Un bico!",
     "The model moves from firm advice (debes) to softer advice (deberías) and ends with the writer's own obligation (teño que)."
    ]
   }
@@ -1132,7 +1132,7 @@ export const EXT_ADV_GL = advBlock('gl', 27, [
    ]
   },
   "writing": {
-   "prompt": "You come home and notice several clues: the road is wet, a friend has not arrived yet, and you heard some news about a job. Write a short paragraph drawing conclusions and speculating about what has happened.",
+   "prompt": "You come home and notice several clues: the road is wet, a friend has not arrived yet, and you heard some news about a job. Write a short paragraph (70–100 words) drawing conclusions and speculating about what has happened.",
    "sub": "A good answer separates firm deductions (debeu, debe ser) from weaker possibilities (pode que, é posible que, é probable que + subjunctive).",
    "use": [
     "debeu",
@@ -1140,7 +1140,7 @@ export const EXT_ADV_GL = advBlock('gl', 27, [
     "probable"
    ],
    "model": [
-    "Como a estrada está húmida esta mañá, debeu chover esta noite. Tom non está aquí. É posible que veña á nosa festa, pero pode que lle leve un chisco. Tom creu que era probable que Mary obtivese o traballo. Isto debe ser un soño!",
+    "Como a estrada está húmida esta mañá, debeu chover esta noite. Na casa non hai ninguén: Tom aínda non chegou. É posible que veña á nosa festa, pero pode que lle leve un chisco, porque con chuva hai máis tráfico. No autobús escoitei que unha amiga nosa ten un traballo novo. Tom cría que era probable que Mary obtivese o traballo, así que debe ser ela. É probable que os dous estean xuntos agora e que cheguen moi contentos. Unha festa e unha boa noticia no mesmo día: isto debe ser un soño!",
     "The model moves from a firm deduction with debeu to weaker speculation with é posible que and pode que, and reports a past judgement with era probable que + imperfect subjunctive."
    ]
   }

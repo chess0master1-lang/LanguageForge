@@ -214,15 +214,15 @@ export const EXT_ADV_RU_2 = advBlock('ru', 34, [
    ]
   },
   "writing": {
-   "prompt": "Write a few short sentences about what you want, what you love and what you need, and say that a group needs someone. Aim for 80 to 150 words in your own course notes; the model is shorter.",
+   "prompt": "Write 5–6 short sentences about what you want, what you love and what you need, and say that a group needs someone.",
    "sub": "A good answer uses хочу with an object, люблю with её, мне надо, нужен and нуждаемся в.",
    "use": [
     "хочу",
     "люблю"
    ],
    "model": [
-    "Я хочу ещё. Я хочу яйца. Я люблю её. Мне это надо. Ты нужен мне. Мы нуждаемся в вас.",
-    "Uses each pattern of the unit once in a plain sentence."
+    "Я хочу чай и хлеб. Ещё я хочу яйца. Это моя сестра, и я люблю её. Мне надо много работать. Том, ты нужен мне! Мы нуждаемся в вас.",
+    "Uses each pattern of the unit in a plain sentence."
    ]
   }
  },
@@ -436,7 +436,7 @@ export const EXT_ADV_RU_2 = advBlock('ru', 34, [
    ]
   },
   "writing": {
-   "prompt": "Write short sentences saying what you can do, then give permission to a friend and to a group, and say what you can try together. Aim for 80 to 150 words in your own notes; the model is shorter.",
+   "prompt": "Write 6–8 short sentences saying what you can do, then give permission to a friend and to a group, and say what you can try together.",
    "sub": "A good answer uses могу, можешь, можете and можем with a second verb in the dictionary form.",
    "use": [
     "могу",
@@ -444,8 +444,8 @@ export const EXT_ADV_RU_2 = advBlock('ru', 34, [
     "можем"
    ],
    "model": [
-    "Я могу пойти. Я могу поехать. Можешь идти. Можете идти. Можем попробовать. Не может быть!",
-    "Uses each person of мочь once and keeps the second verb in the dictionary form."
+    "Сегодня я могу пойти в магазин. Я могу купить хлеб и молоко. Том, ты устал, можешь идти домой. Ребята, вы тоже можете идти. Завтра мы можем поехать в парк. Можем попробовать поиграть в теннис. Мэри тоже может прийти.",
+    "Uses the singular and plural persons of мочь and keeps the second verb in the dictionary form."
    ]
   }
  },
@@ -655,7 +655,7 @@ export const EXT_ADV_RU_2 = advBlock('ru', 34, [
    ]
   },
   "writing": {
-   "prompt": "Write advice for a friend: say what you must do, what the friend had better do, and what a group must do together. Aim for 80 to 150 words in your own notes; the model is shorter.",
+   "prompt": "Write advice for a friend (80–150 words): say what you must do, what the friend had better do, and what a group must do together.",
    "sub": "A good answer uses должен or должны with an infinitive and Тебе лучше or Тебе надо for advice.",
    "use": [
     "должен",
@@ -663,8 +663,8 @@ export const EXT_ADV_RU_2 = advBlock('ru', 34, [
     "поспать"
    ],
    "model": [
-    "Я должен купить одну. Тебе надо идти в школу. Тебе лучше поспать. Том должен расслабиться. Мы должны ему помочь.",
-    "Mixes must, advice and a group duty, each with an infinitive."
+    "Привет, Том! Мне жаль, что ты плохо себя чувствуешь. Тебе лучше поспать, а завтра тебе надо пойти к врачу. Не думай о работе! Я должен сегодня закончить отчёт, но вечером я приду к тебе и принесу суп. И ещё одна новость: в субботу Мэри переезжает. Мы все должны ей помочь, потому что у неё очень много вещей. Ты можешь взять машину брата, а я попрошу друзей прийти к десяти часам. Но сначала ты должен отдохнуть. Позвони мне, если тебе что-нибудь нужно.",
+    "Mixes must (должен), advice (тебе лучше, тебе надо) and a group duty (должны), each with an infinitive."
    ]
   }
  },

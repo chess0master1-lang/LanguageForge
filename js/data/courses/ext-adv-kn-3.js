@@ -220,15 +220,15 @@ export const EXT_ADV_KN_3 = advBlock('kn', 34, [
    ]
   },
   "writing": {
-   "prompt": "Write a short note with two parts. First say to a friend that Tom probably does not tell them everything. Then write to a respected person and politely apologise for missing their concert. Use only the patterns of this unit, and let the form of you show who you are addressing.",
+   "prompt": "Write a short note with two parts (100–130 words in all). First say to a friend that Tom probably does not tell them everything. Then write to a respected person and politely apologise for missing their concert. Use the patterns of this unit, and let the form of you show who you are addressing.",
    "sub": "A good answer uses ನಿನಗೆ for the friend and ನಿಮ್ಮ with ಕ್ಷಮಿಸಿ for the respected person.",
    "use": [
     "ನಿನಗೆ",
     "ಕ್ಷಮಿಸಿ"
    ],
    "model": [
-    "ಬಹುಷಃ ಟಾಮ್ ನಿನಗೆ ಎಲ್ಲದರ ಬಗ್ಗೆ ಹೇಳಲ್ಲ. ಕ್ಷಮಿಸಿ ನಿಮ್ಮ ಕಛೇರಿಗೆ ಬರುವದಕ್ಕೆ ಆಗಲಿಲ್ಲ. ಟಾಮ್ ನಿಮಗೆ ಗಿಟಾರ್ ಭಾರಿಸುವುದಕ್ಕೆ ಹೇಳಿಕೊಟ್ಟನೆಂದು ನನಗೆ ಮರೆತುಹೋಯಿತು.",
-    "The model uses the familiar ನಿನಗೆ for the friend and the polite ನಿಮ್ಮ for the respected person."
+    "(ಗೆಳೆಯನಿಗೆ) ನಿನ್ನೆ ನಾನು ಟಾಮ್ ಜೊತೆ ಮಾತನಾಡಿದೆ. ಅವನು ಒಂದು ಹೊಸ ಕೆಲಸ ಹುಡುಕುತ್ತಿದ್ದಾನೆ. ಇದು ನಿನಗೆ ಗೊತ್ತಾ? ಬಹುಶಃ ಟಾಮ್ ನಿನಗೆ ಎಲ್ಲದರ ಬಗ್ಗೆ ಹೇಳಲ್ಲ. ಅವನು ನಿನ್ನ ಒಳ್ಳೆಯ ಸ್ನೇಹಿತ, ಆದರೆ ಅವನಿಗೆ ಸ್ವಲ್ಪ ನಾಚಿಕೆ ಇದೆ. ನಿನಗೆ ಸಮಯ ಇದ್ದರೆ ಇವತ್ತು ಸಂಜೆ ಅವನಿಗೆ ಫೋನ್ ಮಾಡು. ಅವನ ಹೊಸ ಕೆಲಸದ ಬಗ್ಗೆ ಕೇಳು, ಆಮೇಲೆ ನನಗೆ ಹೇಳು.\n\n(ಸಂಗೀತ ಶಿಕ್ಷಕರಿಗೆ) ನಮಸ್ಕಾರ. ನೀವು ಹೇಗಿದ್ದೀರಿ? ಕ್ಷಮಿಸಿ, ಶನಿವಾರ ನಿಮ್ಮ ಕಛೇರಿಗೆ ಬರುವುದಕ್ಕೆ ಆಗಲಿಲ್ಲ. ಆ ದಿನ ನನ್ನ ತಾಯಿಯ ಆರೋಗ್ಯ ಚೆನ್ನಾಗಿರಲಿಲ್ಲ, ಆದ್ದರಿಂದ ನಾನು ಅವರ ಜೊತೆ ಆಸ್ಪತ್ರೆಗೆ ಹೋದೆ. ಎಲ್ಲರೂ ನಿಮ್ಮ ಸಂಗೀತವನ್ನು ತುಂಬಾ ಇಷ್ಟಪಟ್ಟರು ಎಂದು ಟಾಮ್ ಹೇಳಿದ. ಅವನು ನಿಮಗೆ ಗಿಟಾರ್ ಬಾರಿಸುವುದಕ್ಕೆ ಹೇಳಿಕೊಟ್ಟನೆಂದು ನನಗೆ ಮರೆತುಹೋಯಿತು. ನಿಮ್ಮ ಮುಂದಿನ ಕಛೇರಿ ಯಾವಾಗ ಎಂದು ದಯವಿಟ್ಟು ನನಗೆ ಹೇಳಿ. ನಾನು ಖಂಡಿತ ಬರುತ್ತೇನೆ. ನಿಮಗೆ ಮತ್ತು ನಿಮ್ಮ ಕುಟುಂಬಕ್ಕೆ ನನ್ನ ಶುಭಾಶಯಗಳು. ಧನ್ಯವಾದಗಳು.",
+    "The model uses the familiar ನಿನಗೆ and ನಿನ್ನ for the friend and the polite ನೀವು, ನಿಮ್ಮ and ನಿಮಗೆ for the music teacher. ಕಛೇರಿ here means a concert."
    ]
   },
   "situations": [
@@ -508,14 +508,14 @@ export const EXT_ADV_KN_3 = advBlock('kn', 34, [
    ]
   },
   "writing": {
-   "prompt": "Write a short piece of advice for a reader who travels abroad for the first time, using the polite forms. Then add one remark to a friend about Tom, using the familiar form. Use only the patterns of this unit and keep the two registers separate.",
+   "prompt": "Write a short piece of advice (120–150 words in all) for a reader who travels abroad for the first time, using the polite forms. Then add one remark to a friend about Tom, using the familiar form. Use the patterns of this unit and keep the two registers separate.",
    "sub": "A good answer uses ನೀವು with a polite command (-ಬೇಡಿ or ದಯವಿಟ್ಟು … ನೆನಪಿಡಿ) for the reader and ನಿನಗೆ for the friend.",
    "use": [
     "ಕಡೆಗಣಿಸಬೇಡಿ"
    ],
    "model": [
-    "ನೀವು ಒಂದು ಅಭಿವೃದ್ಧಿಶೀಲ ದೇಶದಲ್ಲಿ ಪ್ರಥಮ ಬಾರಿಗೆ ಪ್ರಯಾಣಿಸುತಿದ್ದರೆ - ಅಥವಾ ಜಗತ್ತಿನ ಹೊಸ ಭಾಗವೊಂದಕ್ಕೆ ಹೋದರೆ  - ನಿಮಗಾಗಬಹುದಾದ ಸಾಂಸ್ಕೃತಿಕ ಅಚ್ಚರಿಯ ತೀವ್ರತೆಯನ್ನು ಕಡೆಗಣಿಸಬೇಡಿ. ನೀವು ಮೂಲಭೂತವಾಗಿ ಸಾಮೂಹಿಕ ಸಮಾಧಿ ಸ್ಥಳಕ್ಕೆ ಭೇಟಿ ನೀಡುತ್ತಿರುವಿರಿ ಎಂಬುದನ್ನು ದಯವಿಟ್ಟು ನೆನಪಿಡಿ, ಹಾಗೆಯೇ ವಿಶ್ವದ ಜನಸಂಖ್ಯೆಯ ಗಮನಾರ್ಹ ಭಾಗಕ್ಕೆ ಬಹುತೇಕ ಲೆಕ್ಕಿಸಲಾಗದ ಅರ್ಥವನ್ನು ಹೊಂದಿರುವ ಸೈಟ್‌ಗಳಾಗಿವೆ. ಬಹುಷಃ ಟಾಮ್ ನಿನಗೆ ಎಲ್ಲದರ ಬಗ್ಗೆ ಹೇಳಲ್ಲ.",
-    "The model advises the reader with polite commands and ends with a familiar remark to a friend."
+    "ನೀವು ಪ್ರಥಮ ಬಾರಿಗೆ ವಿದೇಶಕ್ಕೆ ಪ್ರಯಾಣಿಸುತ್ತಿದ್ದರೆ - ಅಥವಾ ಜಗತ್ತಿನ ಹೊಸ ಭಾಗವೊಂದಕ್ಕೆ ಹೋದರೆ - ನಿಮಗಾಗಬಹುದಾದ ಸಾಂಸ್ಕೃತಿಕ ಅಚ್ಚರಿಯ ತೀವ್ರತೆಯನ್ನು ಕಡೆಗಣಿಸಬೇಡಿ. ಅಲ್ಲಿನ ಆಹಾರ, ಭಾಷೆ ಮತ್ತು ಪದ್ಧತಿಗಳು ನಿಮಗೆ ವಿಚಿತ್ರವಾಗಿ ಕಾಣಬಹುದು. ಮೊದಲ ಕೆಲವು ದಿನಗಳಲ್ಲಿ ನಿಮಗೆ ದುಃಖ ಅಥವಾ ಕೋಪ ಬರಬಹುದು. ಇದು ಸಾಮಾನ್ಯ ಎಂಬುದನ್ನು ದಯವಿಟ್ಟು ನೆನಪಿಡಿ. ಹೊರಡುವ ಮೊದಲು ಆ ದೇಶದ ಬಗ್ಗೆ ಓದಿ ಮತ್ತು ಸ್ಥಳೀಯ ಭಾಷೆಯ ಕೆಲವು ಪದಗಳನ್ನು ಕಲಿಯಿರಿ. ನಿಮ್ಮ ಪಾಸ್‌ಪೋರ್ಟ್ ಮತ್ತು ಹಣವನ್ನು ಸುರಕ್ಷಿತ ಸ್ಥಳದಲ್ಲಿ ಇಡಿ. ಜನರ ಅನುಮತಿ ಇಲ್ಲದೆ ಅವರ ಫೋಟೋ ತೆಗೆಯಬೇಡಿ. ನೀವು ದೇವಸ್ಥಾನ ಅಥವಾ ಸಮಾಧಿ ಸ್ಥಳಕ್ಕೆ ಭೇಟಿ ನೀಡಿದರೆ, ಅಲ್ಲಿ ಜೋರಾಗಿ ಮಾತನಾಡಬೇಡಿ. ಆ ಸ್ಥಳವು ಅನೇಕ ಜನರಿಗೆ ತುಂಬಾ ಮುಖ್ಯವಾಗಿದೆ ಎಂಬುದನ್ನು ದಯವಿಟ್ಟು ನೆನಪಿಡಿ. ಏನಾದರೂ ಅರ್ಥವಾಗದಿದ್ದರೆ, ಸ್ಥಳೀಯ ಜನರನ್ನು ಕೇಳಿ; ಅವರು ನಿಮಗೆ ಸಹಾಯ ಮಾಡಬಹುದು. ಕೊನೆಯದಾಗಿ, ಪ್ರತಿದಿನ ನಿಮ್ಮ ಕುಟುಂಬದ ಜೊತೆ ಮಾತನಾಡಲು ಮರೆಯಬೇಡಿ. ಆರೋಗ್ಯದ ಸಮಸ್ಯೆಗಳನ್ನು ಕೂಡ ಕಡೆಗಣಿಸಬೇಡಿ ಮತ್ತು ಅಗತ್ಯವಿದ್ದರೆ ಬೇಗ ವೈದ್ಯರನ್ನು ಭೇಟಿ ಮಾಡಿ.\n\n(ಗೆಳೆಯನಿಗೆ) ಟಾಮ್ ತನ್ನ ಪ್ರವಾಸ ತುಂಬಾ ಚೆನ್ನಾಗಿತ್ತು ಎಂದು ಹೇಳಿದನಾ? ಆದರೆ ಅಲ್ಲಿ ಅವನಿಗೆ ಮೊದಲ ವಾರ ತುಂಬಾ ಕಷ್ಟವಾಗಿತ್ತು. ಬಹುಶಃ ಟಾಮ್ ನಿನಗೆ ಎಲ್ಲದರ ಬಗ್ಗೆ ಹೇಳಲ್ಲ.",
+    "The model advises the reader with polite commands (-ಬೇಡಿ, ದಯವಿಟ್ಟು … ನೆನಪಿಡಿ) and ends with a familiar remark to a friend."
    ]
   },
   "situations": [

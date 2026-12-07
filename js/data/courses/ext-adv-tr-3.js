@@ -212,7 +212,7 @@ export const EXT_ADV_TR_3 = advBlock('tr', 37, [
    ]
   },
   "writing": {
-   "prompt": "You meet a new person at a course. Write 4 to 6 short questions to this person. Use the siz endings every time (80 to 150 words are expected in a full answer; keep it short and exact).",
+   "prompt": "You meet a new person at a course. Write 6 to 8 short questions to this person. Use the siz endings every time.",
    "sub": "A good answer uses musunuz, misiniz or mısınız in each question, and no sen endings.",
    "use": [
     "musunuz",
@@ -220,7 +220,7 @@ export const EXT_ADV_TR_3 = advBlock('tr', 37, [
     "mısınız"
    ],
    "model": [
-    "Fransızca konuşur musunuz? Burada kalmak istiyor musunuz? Tom'la birlikte misiniz? Siz yeni misiniz? Pazar günleri çalışmak zorunda mısınız?",
+    "Merhaba! Siz yeni misiniz? Fransızca konuşur musunuz? Tom'la birlikte misiniz? Burada kalmak istiyor musunuz? Pazar günleri çalışmak zorunda mısınız? Dersten sonra bizimle kahve içmek ister misiniz? Yarın da gelecek misiniz?",
     "Every question ends in a siz form: musunuz, misiniz or mısınız."
    ]
   },
@@ -772,7 +772,7 @@ export const EXT_ADV_TR_3 = advBlock('tr', 37, [
    ]
   },
   "writing": {
-   "prompt": "You are an inspector talking to a traveller you do not know. Write 4 to 6 short sentences. Use the siz possessive endings each time (80 to 150 words are expected in a full answer; keep it short and exact).",
+   "prompt": "You are an inspector on a train, talking to a traveller you do not know. Write what you say (80–150 words): the ticket, the luggage and any problem you notice. Use the siz possessive endings throughout.",
    "sub": "A good answer uses -iniz or -ınız forms and no sen endings.",
    "use": [
     "eviniz",
@@ -780,8 +780,8 @@ export const EXT_ADV_TR_3 = advBlock('tr', 37, [
     "yaptığınızı"
    ],
    "model": [
-    "Eviniz güzel. İşte sizin köpeğiniz. Biletinize bakabilir miyim? Ne yaptığınızı biliyoruz. Neden yeni bir televizyona ihtiyacınız var?",
-    "Each sentence uses a siz ending: -iniz, -inize or -ınızı."
+    "İyi günler, efendim. Biletinize bakabilir miyim? Teşekkür ederim. Her şey tamam, ama sizin yeriniz burası değil. Bu köpek sizin köpeğiniz mi? Çok tatlı, fakat onun için de bilet almanız gerekiyor. Peki, bu büyük kutuda ne var? Yeni bir televizyon mu? Anlıyorum, eviniz için aldınız. Yalnız bu kutu kapının önünde duruyor ve diğer yolcular geçemiyor. Ayrıca üzerinde adınız ve telefon numaranız yok, lütfen onları da yazın. Biraz önce ne yaptığınızı da gördüm: Çantanızı yan koltuğa koydunuz. Orası boş değil, lütfen eşyalarınızı yukarı koyun. Yardımıma ihtiyacınız olursa beni çağırın. İyi yolculuklar!",
+    "The possessions and needs carry a siz ending: biletinize, yeriniz, köpeğiniz, eviniz, adınız, ne yaptığınızı, eşyalarınızı."
    ]
   },
   "situations": [

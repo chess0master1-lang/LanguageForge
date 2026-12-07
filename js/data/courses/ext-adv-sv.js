@@ -481,7 +481,7 @@ export const EXT_ADV_SV = advBlock('sv', 31, [
     "bemästra"
    ],
    "model": [
-    "Det är ingalunda lätt att bemästra ett främmande språk. Man måste läsa mellan raderna. Jag tycker att det är värt besväret. Min vän tycker att det inte är värt besväret, men jag tror att hon har fel. Jag hoppas att det hjälper.",
+    "Det är inte lätt att bemästra ett främmande språk. Det tar många år, och man gör fel varje dag. Ändå tycker jag att det är värt besväret, för man får nya vänner och förstår andra länder bättre. Min bror tycker att det inte är värt besväret, eftersom alla kan engelska. Jag tror att han har fel. Många blir glada när man talar deras eget språk. Det har jag själv sett många gånger. Jag hoppas att han ändrar sig en dag.",
     "The model separates opinion (tycker), belief (tror) and hope (hoppas) and keeps inte before the verb in the att clause."
    ]
   }
@@ -1406,8 +1406,8 @@ export const EXT_ADV_SV = advBlock('sv', 31, [
     "ljud"
    ],
    "model": [
-    "En för alla och alla för en, det är vårt motto. Vi ser inte saker som de är, utan som vi är. Det är ingalunda lätt att bemästra ett främmande språk, men det är värt besväret. Man måste läsa mellan raderna. De som styr mest gör minst ljud ifrån sig.",
-    "The model opens with a reversal, uses utan after a negation and men for a plain contrast, and ends on a paradox."
+    "Mina damer och herrar! En för alla och alla för en: det är ett motto som de flesta av oss känner till. Men hur ska vi kunna hålla ihop om vi inte förstår varandra? Det sägs att vi inte ser saker som de är, utan som vi är. Den som lär sig ett främmande språk får därför inte bara nya ord, utan också nya ögon. Det är ingalunda lätt att bemästra ett språk, och ingen ordbok kan läsa mellan raderna åt oss, men det är värt besväret. Vi formar språket, och språket formar oss. Låt oss nu börja debatten, och låt oss minnas att de som styr mest ofta gör minst ljud ifrån sig. Den som vill lära sig tala måste nämligen först lära sig att tiga.",
+    "The model opens with a motto built on a reversal, uses utan after a negation and men for a plain contrast, adds a reversed pair (vi formar språket, och språket formar oss) and ends on a paradox."
    ]
   }
  }

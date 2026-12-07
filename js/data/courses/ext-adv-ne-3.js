@@ -247,12 +247,12 @@ export const EXT_ADV_NE_3 = advBlock('ne', 39, [
    ]
   },
   "writing": {
-   "prompt": "Write a short note in two parts. First address a shopkeeper you do not know: ask whether she is ready, whether she can lower the price, and politely ask her to repeat something. Use तपाईं with -नुहुन्छ and कृपया with -नुहोस्. Then write one question to a friend with तिमी, asking whether he is employed here, and one plain command to him. Keep each level of address in its own part and do not mix pronouns or endings between the two parts. Write about four or five short sentences using frames from this unit and the examples. A good answer keeps one level of address for each person.",
+   "prompt": "Write a note in two parts (120–150 words in all). First address a shopkeeper you do not know: ask whether she is ready, whether she can lower the price, and politely ask her to repeat something. Use तपाईं with -नुहुन्छ and कृपया with -नुहोस्. Then write to a friend with तिमी, asking whether he is employed here and giving him at least one plain command. Keep each level of address in its own part and do not mix pronouns or endings between the two parts. Use frames from this unit and the examples. A good answer keeps one level of address for each person.",
    "sub": "Uses तपाईं with -नुहुन्छ and कृपया for the shopkeeper and तिमी with -छौ for the friend.",
    "use": [],
    "model": [
-    "तपाईं तयार हुनुहुन्छ? तपाईं मूल्य कम गर्न सक्नुहुन्छ? कृपया यसलाई दोहोर्याउनुहोस्। के तिमी यहाँ काम गर्छौ? तिमी मलाई भन।",
-    "The model uses तपाईं with -नुहुन्छ and कृपया for the shopkeeper, then तिमी with -छौ and a plain command for the friend."
+    "1) नमस्ते, दिदी। तपाईं तयार हुनुहुन्छ? म हिजोको रातो टोपी किन्न आएको हुँ। टोपी मलाई धेरै मन पर्‍यो, तर अलि महँगो छ। तपाईं मूल्य कम गर्न सक्नुहुन्छ? म दुईवटा टोपी किन्छु, एउटा मेरी आमाको लागि र एउटा मेरो लागि। माफ गर्नुहोस्, मैले राम्रोसँग सुनिनँ। कृपया मूल्य फेरि एक पटक दोहोर्‍याउनुहोस्। ठीक छ, यो पैसा लिनुहोस्। तपाईंले धेरै मद्दत गर्नुभयो, धन्यवाद। 2) ए विकास! के तिमी यहाँ काम गर्छौ? मलाई त थाहा नै थिएन! तिमीले यो काम कहिले सुरु गर्‍यौ? पहिले त तिमी बैंकमा थियौ, होइन? काम कस्तो छ, मलाई सबै कुरा भन। तर अहिले तिमी व्यस्त छौ, त्यसैले पछि कुरा गरौं। तिमी कति बजे घर जान्छौ? पाँच बजे यो पसलको अगाडि आऊ, अनि हामी सँगै चिया खान जान्छौं। टमलाई पनि फोन गर। अनि हेर, मैले आमाको लागि यो टोपी किनेको छु। उहाँलाई मन पर्छ कि पर्दैन, तिमीलाई के लाग्छ? साँझ भेटौं, नबिर्स है!",
+    "The model uses तपाईं with -नुहुन्छ and -नुहोस् for the shopkeeper (दिदी is a polite way to address her), then तिमी with -छौ and plain commands (भन, आऊ, फोन गर, हेर) for the friend. The writer's mother is still उहाँ."
    ]
   },
   "situations": [

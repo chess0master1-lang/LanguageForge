@@ -86,7 +86,7 @@ export const EXT_ADV_ZH = advBlock('zh', 32, [
    "summary": "他说他赢了。 means “He says he has won.” and illustrates how to report another person’s words and distinguish a belief from a fact.",
    "body": [
     "In **他说他赢了。**, the words after **说** form the reported statement: he has won. There is no extra word corresponding to English “that.” Keep track of who each pronoun refers to; the sentence by itself does not identify the man by name.",
-    "Compare **湯姆說他會等。** with **我以为你知道。** The first reports what Tom said; the second presents the speaker’s previous impression. In this example **以为** leaves room for that impression to have been wrong. Neither reporting verb changes its form to match an English past tense; WALS documents no person marking on Mandarin verbs and no past tense.",
+    "Compare **汤姆说他会等。** with **我以为你知道。** The first reports what Tom said; the second presents the speaker’s previous impression. In this example **以为** leaves room for that impression to have been wrong. Neither reporting verb changes its form to match an English past tense; WALS documents no person marking on Mandarin verbs and no past tense.",
     "A report can contain another judgment. In **汤姆和玛丽说他们不觉得约翰会害怕做那件事。**, the speakers report their own lack of belief that John will be afraid. **不觉得** belongs inside their reported view; it does not say that Tom and Mary said nothing.",
     "In **一些人只买有机的食物，他们认为这样可以使他们的健康不受污染的损害。**, **认为** attributes the health claim to the buyers. Reporting a claim is different from endorsing it. **我从来没有想象到汤姆和玛丽对学车有兴趣。** similarly identifies whose expectation is being described."
    ],
@@ -96,7 +96,7 @@ export const EXT_ADV_ZH = advBlock('zh', 32, [
      "Tā shuō tā yíng le. — He says he has won."
     ],
     [
-     "湯姆說他會等。",
+     "汤姆说他会等。",
      "Tāngmǔ shuō tā huì děng. — Tom said he would wait."
     ],
     [
@@ -126,7 +126,7 @@ export const EXT_ADV_ZH = advBlock('zh', 32, [
     [
      "Say in Mandarin Chinese: Tom said he would wait.",
      [
-      "湯姆說他會等。"
+      "汤姆说他会等。"
      ]
     ],
     [
@@ -193,15 +193,15 @@ export const EXT_ADV_ZH = advBlock('zh', 32, [
    ]
   },
   "writing": {
-   "prompt": "Write an 80–150-word account of a conversation about learning to drive and buying food. Separate what people said from what you previously believed. Use the supplied vocabulary; the model is a shorter structural guide.",
+   "prompt": "Write an 80–150-word account of a conversation about learning to drive and buying food. Separate what people said from what you previously believed. Use the supplied vocabulary.",
    "sub": "Include a speech report, a previous impression, and an attributed opinion. Make the people referred to by pronouns clear.",
    "use": [
     "以为",
     "认为"
    ],
    "model": [
-    "我从来没有想象到汤姆和玛丽对学车有兴趣。我以为你知道。汤姆和玛丽说他们不觉得约翰会害怕做那件事。一些人只买有机的食物，他们认为这样可以使他们的健康不受污染的损害。",
-    "The model distinguishes the narrator’s expectation, a mistaken impression, and other people’s stated beliefs."
+    "昨天我跟汤姆和玛丽一起吃晚饭，我们谈到了学车和买东西的事。我以前以为汤姆和玛丽对学车没有兴趣，可是汤姆说他上个月已经开始学车了。玛丽说她也想学，不过她有点儿害怕。然后我们谈到了食物。玛丽说她只买有机的食物，因为她认为这样对身体更好。汤姆不同意，他觉得有机的食物太贵了。我以为他们的想法差不多，现在才知道，他们对很多事情都有不同的看法。",
+    "以为 marks the narrator’s two mistaken impressions, 说 reports speech, and 认为 and 觉得 attribute opinions; a name comes before each 他 or 她."
    ]
   }
  },
@@ -258,13 +258,13 @@ export const EXT_ADV_ZH = advBlock('zh', 32, [
     "wèi"
    ],
    [
-    "仔細",
+    "仔细",
     "carefully",
     "adv",
     "zǐxì"
    ],
    [
-    "搜尋",
+    "搜寻",
     "to search",
     "v",
     "sōuxún"
@@ -276,7 +276,7 @@ export const EXT_ADV_ZH = advBlock('zh', 32, [
     "cángshēn"
    ],
    [
-    "灌木叢",
+    "灌木丛",
     "bushes; thicket",
     "n",
     "guànmùcóng"
@@ -287,9 +287,9 @@ export const EXT_ADV_ZH = advBlock('zh', 32, [
    "summary": "这是昨天来的那个女孩。 means “This is the girl who came yesterday.” and illustrates how to identify a person, object, or place through a clause placed before its noun.",
    "body": [
     "Start at the noun and read back to its identifying clause. In **这是昨天来的那个女孩。**, **昨天来的** identifies which girl. The clause comes before the noun, as the WALS Relative clause–Noun feature states.",
-    "The person described may be the understood subject of the identifying action. In **在面包房工作的姑娘很可爱。**, the girl works at the bakery. In **她是喂我們的狗的人。**, the person feeds our dog. The second sentence contains two instances of **的**: one links “our” to “dog,” and the other closes the clause describing the person.",
+    "The person described may be the understood subject of the identifying action. In **在面包房工作的姑娘很可爱。**, the girl works at the bakery. In **她是喂我们的狗的人。**, the person feeds our dog. The second sentence contains two instances of **的**: one links “our” to “dog,” and the other closes the clause describing the person.",
     "A relative clause can include its own subject. In **汤姆收到我们寄给他的包裹吗？**, **我们** are the senders and **他** is the recipient. **包裹** is the object being identified. Do not mistake the nearest pronoun for the head noun.",
-    "Long modifiers still precede the noun. In **仔細搜尋敵人可能藏身的灌木叢。**, the hiding clause identifies the bushes. In **自己可以做的事情，他不喜欢去麻烦别人。**, the whole noun phrase is placed first as the topic; the following clause comments on it."
+    "Long modifiers still precede the noun. In **仔细搜寻敌人可能藏身的灌木丛。**, the hiding clause identifies the bushes. In **自己可以做的事情，他不喜欢去麻烦别人。**, the whole noun phrase is placed first as the topic; the following clause comments on it."
    ],
    "ex": [
     [
@@ -305,7 +305,7 @@ export const EXT_ADV_ZH = advBlock('zh', 32, [
      "Tāngmǔ shōudào wǒmen jì gěi tā de bāoguǒ ma? — Did Tom receive the package we sent him?"
     ],
     [
-     "她是喂我們的狗的人。",
+     "她是喂我们的狗的人。",
      "Tā shì wèi wǒmen de gǒu de rén. — She is the person who feeds our dog."
     ],
     [
@@ -313,7 +313,7 @@ export const EXT_ADV_ZH = advBlock('zh', 32, [
      "Zìjǐ kěyǐ zuò de shìqing, tā bù xǐhuan qù máfan biérén. — For things he can do himself, he does not like to bother other people."
     ],
     [
-     "仔細搜尋敵人可能藏身的灌木叢。",
+     "仔细搜寻敌人可能藏身的灌木丛。",
      "Zǐxì sōuxún dírén kěnéng cángshēn de guànmùcóng. — Search carefully through the bushes where the enemy may be hiding."
     ]
    ],
@@ -339,7 +339,7 @@ export const EXT_ADV_ZH = advBlock('zh', 32, [
     [
      "Say in Mandarin Chinese: She is the person who feeds our dog.",
      [
-      "她是喂我們的狗的人。"
+      "她是喂我们的狗的人。"
      ]
     ],
     [
@@ -399,13 +399,13 @@ export const EXT_ADV_ZH = advBlock('zh', 32, [
   "title": "Wishes and unreal alternatives",
   "goal": "Express an unreal wish and reason about an alternative to what happened.",
   "can": [
-   "Use 但願 to state a wish.",
+   "Use 但愿 to state a wish.",
    "Use 要是…就好了 for an unreal desired situation.",
    "Interpret 早已 in an alternative past scenario."
   ],
   "words": [
    [
-    "但願",
+    "但愿",
     "if only; I wish",
     "adv",
     "dànyuàn"
@@ -479,20 +479,20 @@ export const EXT_ADV_ZH = advBlock('zh', 32, [
   ],
   "grammar": {
    "title": "Wishes and unreal alternatives",
-   "summary": "但願我可以幫助你。 means “I wish I could help you.” and illustrates how to express an unreal wish and reason about an alternative to what happened.",
+   "summary": "但愿我可以帮助你。 means “I wish I could help you.” and illustrates how to express an unreal wish and reason about an alternative to what happened.",
    "body": [
-    "**但願我可以幫助你。** presents helping as a wish, not a promise. **但願** introduces the desired situation. Likewise, **我希望我能停止打嗝。** expresses a desired ability without claiming that the hiccups have stopped.",
-    "In **我要是會說英語就好了。**, the speaker imagines a desirable ability they do not present as real. The enclosing pattern **要是…就好了** makes this an “if only” wish. **要是雨停了该多好！** uses **该多好** to evaluate a desired change.",
+    "**但愿我可以帮助你。** presents helping as a wish, not a promise. **但愿** introduces the desired situation. Likewise, **我希望我能停止打嗝。** expresses a desired ability without claiming that the hiccups have stopped.",
+    "In **我要是会说英语就好了。**, the speaker imagines a desirable ability they do not present as real. The enclosing pattern **要是…就好了** makes this an “if only” wish. **要是雨停了该多好！** uses **该多好** to evaluate a desired change.",
     "The basketball example, **如果你把你抱怨的时间用在练习篮球上，你或许早已不必抱怨。**, imagines a different use of time and a different result by now. **早已** supplies the “already by now” perspective, while **或许** makes the result tentative. The sentence does not use an English-style past-perfect verb ending.",
     "In **如果他们必须先学拉丁文的话，是没有时间让罗马人征服世界的对吧。**, the Latin requirement is an imagined obstacle in a historical scenario. Its unreal reading comes from the situation and the consequence, not from a special conjugation. This fits WALS’s documentation of no past tense and no person marking on verbs."
    ],
    "ex": [
     [
-     "但願我可以幫助你。",
+     "但愿我可以帮助你。",
      "Dànyuàn wǒ kěyǐ bāngzhù nǐ. — I wish I could help you."
     ],
     [
-     "我要是會說英語就好了。",
+     "我要是会说英语就好了。",
      "Wǒ yàoshi huì shuō Yīngyǔ jiù hǎo le. — If only I could speak English!"
     ],
     [
@@ -516,13 +516,13 @@ export const EXT_ADV_ZH = advBlock('zh', 32, [
     [
      "Say in Mandarin Chinese: I wish I could help you.",
      [
-      "但願我可以幫助你。"
+      "但愿我可以帮助你。"
      ]
     ],
     [
      "Say in Mandarin Chinese: If only I could speak English!",
      [
-      "我要是會說英語就好了。"
+      "我要是会说英语就好了。"
      ]
     ],
     [
@@ -560,7 +560,7 @@ export const EXT_ADV_ZH = advBlock('zh', 32, [
     ],
     [
      "A",
-     "但願我可以幫助你。",
+     "但愿我可以帮助你。",
      "Dànyuàn wǒ kěyǐ bāngzhù nǐ. — I wish I could help you."
     ],
     [
@@ -570,7 +570,7 @@ export const EXT_ADV_ZH = advBlock('zh', 32, [
     ],
     [
      "A",
-     "你想抱怨嗎？",
+     "你想抱怨吗？",
      "Nǐ xiǎng bàoyuàn ma? — Do you want to complain?"
     ],
     [
@@ -589,15 +589,15 @@ export const EXT_ADV_ZH = advBlock('zh', 32, [
    ]
   },
   "writing": {
-   "prompt": "Write 80–150 words about frustrated plans for sports or language practice. State two wishes, explain what you could have done differently, and imagine the resulting improvement. The model provides a shorter example.",
+   "prompt": "Write 80–150 words about frustrated plans for sports or language practice. State two wishes, explain what you could have done differently, and imagine the resulting improvement.",
    "sub": "Distinguish a wish from a prediction and make the imagined alternative clear.",
    "use": [
     "抱怨",
     "练习"
    ],
    "model": [
-    "要是雨停了该多好！我希望我能停止打嗝。但願你可以跟我們一起來。我想练习篮球，不想抱怨。如果你把你抱怨的时间用在练习篮球上，你或许早已不必抱怨。我希望我能用抱怨的时间练习篮球。",
-    "The model moves from wishes to an imagined alternative and keeps its consequence tentative."
+    "这个周末我本来想跟朋友一起打篮球，可是雨下了两天，我们不得不待在家里。要是雨停了该多好！我希望你下次可以跟我们一起去。不过，我不能只抱怨天气。上个星期天气很好，我有时间练习篮球，但是我没有去，我在家里看电视。如果我把看电视和抱怨的时间用在练习篮球上，我现在或许已经打得很好了，也不必抱怨。从现在开始，我想练习篮球，不想抱怨。",
+    "The two wishes open with 要是…该多好 and 我希望; 如果…或许已经… then imagines another past and keeps its result tentative."
    ]
   }
  },
@@ -828,8 +828,8 @@ export const EXT_ADV_ZH = advBlock('zh', 32, [
   "goal": "Choose wording that makes a claim’s viewpoint and degree of commitment clear.",
   "can": [
    "Use 看来 to frame an inference.",
-   "Use 在我看來 to mark a personal assessment.",
-   "Distinguish 也許 from the stronger stance marker 显然."
+   "Use 在我看来 to mark a personal assessment.",
+   "Distinguish 也许 from the stronger stance marker 显然."
   ],
   "words": [
    [
@@ -839,7 +839,7 @@ export const EXT_ADV_ZH = advBlock('zh', 32, [
     "kànlái"
    ],
    [
-    "在我看來",
+    "在我看来",
     "in my view",
     "phrase",
     "zài wǒ kànlái"
@@ -851,19 +851,19 @@ export const EXT_ADV_ZH = advBlock('zh', 32, [
     "gǎocuò"
    ],
    [
-    "誇張",
+    "夸张",
     "exaggeration; exaggerated",
     "adj",
     "kuāzhāng"
    ],
    [
-    "傾向",
+    "倾向",
     "tendency",
     "n",
     "qīngxiàng"
    ],
    [
-    "不怎麼",
+    "不怎么",
     "not particularly",
     "adv",
     "bù zěnme"
@@ -887,13 +887,13 @@ export const EXT_ADV_ZH = advBlock('zh', 32, [
     "nénglì"
    ],
    [
-    "也許",
+    "也许",
     "perhaps",
     "adv",
     "yěxǔ"
    ],
    [
-    "廣泛",
+    "广泛",
     "widespread",
     "adj",
     "guǎngfàn"
@@ -910,9 +910,9 @@ export const EXT_ADV_ZH = advBlock('zh', 32, [
    "summary": "看来他搞错了。 means “It appears that he is mistaken.” and illustrates how to choose wording that makes a claim’s viewpoint and degree of commitment clear.",
    "body": [
     "**看来他搞错了。** frames the conclusion as how things appear to the speaker. **看来** therefore leaves the basis of the judgment open to examination. It is not evidence by itself: ask what observations would support the claim.",
-    "**在我看來，她有一種誇張的傾向。** locates an assessment in the speaker’s viewpoint. The combination **有一種…傾向** describes a tendency rather than claiming that every statement she makes is exaggerated. This makes the scope of the criticism narrower.",
-    "In **這應該不怎麼難。**, **應該** expresses an expectation about difficulty, and **不怎麼** limits the degree. The speaker does not guarantee that the task is easy. Compare **看来我是这里唯一有能力做这件事的人。**: an inferential opening can still introduce a very strong claim, here the word **唯一**.",
-    "The contrast is commitment, not a numerical probability scale. **显然，今天什么事都有可能发生。** presents the broad assessment as apparent, while the example about English as a medium of international communication inserts **也許** into its comparison. Neither marker proves the underlying claim; preserve this difference when reporting someone else’s assessment."
+    "**在我看来，她有一种夸张的倾向。** locates an assessment in the speaker’s viewpoint. The combination **有一种…倾向** describes a tendency rather than claiming that every statement she makes is exaggerated. This makes the scope of the criticism narrower.",
+    "In **这应该不怎么难。**, **应该** expresses an expectation about difficulty, and **不怎么** limits the degree. The speaker does not guarantee that the task is easy. Compare **看来我是这里唯一有能力做这件事的人。**: an inferential opening can still introduce a very strong claim, here the word **唯一**.",
+    "The contrast is commitment, not a numerical probability scale. **显然，今天什么事都有可能发生。** presents the broad assessment as apparent, while the example about English as a medium of international communication inserts **也许** into its comparison. Neither marker proves the underlying claim; preserve this difference when reporting someone else’s assessment."
    ],
    "ex": [
     [
@@ -920,11 +920,11 @@ export const EXT_ADV_ZH = advBlock('zh', 32, [
      "Kànlái tā gǎocuò le. — It appears that he is mistaken."
     ],
     [
-     "在我看來，她有一種誇張的傾向。",
+     "在我看来，她有一种夸张的倾向。",
      "Zài wǒ kànlái, tā yǒu yì zhǒng kuāzhāng de qīngxiàng. — In my view, she has a tendency to exaggerate."
     ],
     [
-     "這應該不怎麼難。",
+     "这应该不怎么难。",
      "Zhè yīnggāi bù zěnme nán. — This should not be particularly difficult."
     ],
     [
@@ -936,7 +936,7 @@ export const EXT_ADV_ZH = advBlock('zh', 32, [
      "Kànlái wǒ shì zhèlǐ wéiyī yǒu nénglì zuò zhè jiàn shì de rén. — It seems I am the only person here capable of doing this."
     ],
     [
-     "甚至在這些國家以外，英語也許比其他任何語言更廣泛地被使用來當作國際交流的媒介。",
+     "甚至在这些国家以外，英语也许比其他任何语言更广泛地被使用来当作国际交流的媒介。",
      "Shènzhì zài zhèxiē guójiā yǐwài, Yīngyǔ yěxǔ bǐ qítā rènhé yǔyán gèng guǎngfàn de bèi shǐyòng lái dàngzuò guójì jiāoliú de méijiè. — Even outside these countries, English is perhaps used more widely than any other language as a medium of international communication."
     ]
    ],
@@ -950,13 +950,13 @@ export const EXT_ADV_ZH = advBlock('zh', 32, [
     [
      "Say in Mandarin Chinese: In my view, she has a tendency to exaggerate.",
      [
-      "在我看來，她有一種誇張的傾向。"
+      "在我看来，她有一种夸张的倾向。"
      ]
     ],
     [
      "Say in Mandarin Chinese: This should not be particularly difficult.",
      [
-      "這應該不怎麼難。"
+      "这应该不怎么难。"
      ]
     ],
     [
@@ -988,12 +988,12 @@ export const EXT_ADV_ZH = advBlock('zh', 32, [
     ],
     [
      "A",
-     "他說這應該不怎麼難。",
+     "他说这应该不怎么难。",
      "Tā shuō zhè yīnggāi bù zěnme nán. — He said this should not be particularly difficult."
     ],
     [
      "B",
-     "在我看來，他有一種誇張的傾向。",
+     "在我看来，他有一种夸张的倾向。",
      "Zài wǒ kànlái, tā yǒu yì zhǒng kuāzhāng de qīngxiàng. — In my view, he has a tendency to exaggerate."
     ],
     [
@@ -1017,15 +1017,15 @@ export const EXT_ADV_ZH = advBlock('zh', 32, [
    ]
   },
   "writing": {
-   "prompt": "Write an 80–150-word assessment of a difficult shared task. Attribute one claim to another person, state your own view, and distinguish an inference from something you can establish. The shorter model shows the stance choices.",
+   "prompt": "Write an 80–150-word assessment of a difficult shared task. Attribute one claim to another person, state your own view, and distinguish an inference from something you can establish.",
    "sub": "Include an inferential opening, a limited assessment, and a clear indication of whose judgment is expressed.",
    "use": [
     "看来",
     "能力"
    ],
    "model": [
-    "汤姆和玛丽说他们不觉得约翰会害怕做那件事。看来他搞错了。他說這應該不怎麼難。在我看來，他有一種誇張的傾向。看来我是这里唯一有能力做这件事的人。我可以帮助他，但我不知道我能不能做。",
-    "The model separates an attributed expectation from the writer’s inference and practical response."
+    "看来我们的工作比我们想象的难得多。我们必须在星期五之前完成这个计划，可是到目前为止，我们只做了一半，这是事实。约翰说这应该不怎么难，他认为我们可以按时完成工作。在我看来，他有一种夸张的倾向。他昨天没来开会，所以我想他可能不知道我们遇到了什么困难，但是我不能肯定，这只是我的看法。我不认为这件事是不可能的。我们都有能力做这件事，但是我不知道我们能不能在星期五之前做完。我建议我们明天跟约翰谈谈这个问题。",
+    "看来 opens with an inference, 这是事实 marks what is established, 约翰说 and 在我看来 show whose judgment it is, and 我不能肯定 limits the assessment. The people and the situation are invented for the exercise."
    ]
   }
  },
@@ -1476,15 +1476,15 @@ export const EXT_ADV_ZH = advBlock('zh', 32, [
    ]
   },
   "writing": {
-   "prompt": "Write an 80–150-word reflection on books and independent thought. Build a three-part passage with repeated openings, then explain a benefit of reading through a concrete image. The model is a compact guide to the pattern.",
+   "prompt": "Write an 80–150-word reflection on books and independent thought. Build a three-part passage with repeated openings, then explain a benefit of reading through a concrete image.",
    "sub": "Maintain a purposeful progression and keep the figurative meaning coherent.",
    "use": [
     "哀愁",
     "鼓励"
    ],
    "model": [
-    "开心时，书可以给你增加快乐；忧伤时，书可以给你减少哀愁。生活中的朋友弃我们不顾之时，书随时给我们送来友谊、同情和鼓励。每天读一些没有人读的东西。每天想一些没有人想的东西。每天做一些没有人会傻到去做的事。",
-    "The model links a balanced emotional contrast to personification, then builds a three-step rhythm."
+    "开心时，书可以给你增加快乐；忧伤时，书可以给你减少哀愁；朋友不在时，书可以给你送来友谊、同情和鼓励。但是，读书不是为了让别人告诉我们应该想什么。每天读一些没有人读的东西，每天想一些没有人想的东西，每天写一些没有人写过的东西，这样我们就会慢慢地有自己的想法。在我看来，一本好书就像黑暗中的一盏灯。它可以让你看到前面的路，但是它不能代替你走路；你要去哪里，还是由你自己决定。有一天你可能看不到这盏灯，但是走过这条路的人已经不再害怕黑暗了。",
+    "Two three-part passages (…时，书可以… and 每天…) move from comfort to independent thought; the lamp then carries the argument to the end: it lights the road but does not walk it for you."
    ]
   }
  },
@@ -1493,55 +1493,55 @@ export const EXT_ADV_ZH = advBlock('zh', 32, [
   "title": "Precision in definitions and rules",
   "goal": "Read specialist definitions and rules without losing their scope or thresholds.",
   "can": [
-   "Identify the two referents of 兩者 in a definition.",
-   "Preserve the exact threshold in 超過一次.",
-   "Interpret 未經 and 該球員 in a formal rule."
+   "Identify the two referents of 两者 in a definition.",
+   "Preserve the exact threshold in 超过一次.",
+   "Interpret 未经 and 该球员 in a formal rule."
   ],
   "words": [
    [
-    "積分",
+    "积分",
     "integral",
     "n",
     "jīfēn"
    ],
    [
-    "反導函數",
+    "反导函数",
     "antiderivative",
     "n",
     "fǎndǎo hánshù"
    ],
    [
-    "定義",
+    "定义",
     "to define",
     "v",
     "dìngyì"
    ],
    [
-    "微積分基本定理",
+    "微积分基本定理",
     "fundamental theorem of calculus",
     "n",
     "wēijīfēn jīběn dìnglǐ"
    ],
    [
-    "闡述",
+    "阐述",
     "to expound; to state",
     "v",
     "chǎnshù"
    ],
    [
-    "兩者",
+    "两者",
     "the two",
     "phrase",
     "liǎng zhě"
    ],
    [
-    "未經",
+    "未经",
     "without undergoing",
     "prep",
     "wèi jīng"
    ],
    [
-    "該球員",
+    "该球员",
     "that player",
     "phrase",
     "gāi qiúyuán"
@@ -1573,24 +1573,24 @@ export const EXT_ADV_ZH = advBlock('zh', 32, [
   ],
   "grammar": {
    "title": "Precision in definitions and rules",
-   "summary": "積分與反導函數是以兩種不同的方式定義的，而微積分基本定理闡述了兩者之間的關係。 means “The integral and the antiderivative are defined in two different ways, and the fundamental theorem of calculus states the relationship between the two.” and illustrates how to read specialist definitions and rules without losing their scope or thresholds.",
+   "summary": "积分与反导函数是以两种不同的方式定义的，而微积分基本定理阐述了两者之间的关系。 means “The integral and the antiderivative are defined in two different ways, and the fundamental theorem of calculus states the relationship between the two.” and illustrates how to read specialist definitions and rules without losing their scope or thresholds.",
    "body": [
-    "Specialist prose distinguishes objects before relating them. In **積分與反導函數是以兩種不同的方式定義的，而微積分基本定理闡述了兩者之間的關係。**, **兩者** refers to the integral and the antiderivative. The sentence says that a theorem relates them; it does not simply declare the two definitions identical.",
-    "Read a rule’s domain before applying its obligation. **在壁球遊戲中，球員用手擊球後，球必須先彈地一次，再打到牆上。** defines the supplied wall-ball game and orders two events. **一次** sets the allowed bounce count in this example. Do not generalize this quoted rule to every sport played against a wall.",
-    "The continuation **若彈地超過一次，或未經彈地直接打到牆上，則該球員即告出局。** gives two separate disqualifying cases. **超過一次** excludes exactly one bounce; **未經彈地** covers no bounce. **該球員** points back to the player whose strike is under discussion. Preserve both cases and the threshold when summarizing.",
+    "Specialist prose distinguishes objects before relating them. In **积分与反导函数是以两种不同的方式定义的，而微积分基本定理阐述了两者之间的关系。**, **两者** refers to the integral and the antiderivative. The sentence says that a theorem relates them; it does not simply declare the two definitions identical.",
+    "Read a rule’s domain before applying its obligation. **在壁球遊戏中，球员用手击球后，球必须先弹地一次，再打到墙上。** defines the supplied wall-ball game and orders two events. **一次** sets the allowed bounce count in this example. Do not generalize this quoted rule to every sport played against a wall.",
+    "The continuation **若弹地超过一次，或未经弹地直接打到墙上，则该球员即告出局。** gives two separate disqualifying cases. **超过一次** excludes exactly one bounce; **未经弹地** covers no bounce. **该球员** points back to the player whose strike is under discussion. Preserve both cases and the threshold when summarizing.",
     "Technical explanation also needs a specified mechanism or frame of reference. **宇航服保护宇航员们不会因和微小宇宙尘埃碰撞而受伤。** identifies a particular source of injury, rather than every possible danger. The space example beginning **正如我们的数学家所言** names **长度，宽度和厚度** and relates them to three mutually perpendicular planes; those details make its account precise."
    ],
    "ex": [
     [
-     "積分與反導函數是以兩種不同的方式定義的，而微積分基本定理闡述了兩者之間的關係。",
+     "积分与反导函数是以两种不同的方式定义的，而微积分基本定理阐述了两者之间的关系。",
      "Jīfēn yǔ fǎndǎo hánshù shì yǐ liǎng zhǒng bùtóng de fāngshì dìngyì de, ér wēijīfēn jīběn dìnglǐ chǎnshù le liǎng zhě zhī jiān de guānxì. — The integral and the antiderivative are defined in two different ways, and the fundamental theorem of calculus states the relationship between the two."
     ],
     [
-     "在壁球遊戲中，球員用手擊球後，球必須先彈地一次，再打到牆上。",
+     "在壁球遊戏中，球员用手击球后，球必须先弹地一次，再打到墙上。",
      "Zài bìqiú yóuxì zhōng, qiúyuán yòng shǒu jīqiú hòu, qiú bìxū xiān tán dì yí cì, zài dǎ dào qiáng shàng. — In the wall-ball game, after a player hits the ball by hand, it must bounce on the ground once before hitting the wall."
     ],
     [
-     "若彈地超過一次，或未經彈地直接打到牆上，則該球員即告出局。",
+     "若弹地超过一次，或未经弹地直接打到墙上，则该球员即告出局。",
      "Ruò tán dì chāoguò yí cì, huò wèi jīng tán dì zhíjiē dǎ dào qiáng shàng, zé gāi qiúyuán jí gào chūjú. — If it bounces more than once or hits the wall directly without bouncing, that player is immediately out."
     ],
     [
@@ -1598,7 +1598,7 @@ export const EXT_ADV_ZH = advBlock('zh', 32, [
      "Yǔhángfú bǎohù yǔhángyuán men bú huì yīn hé wēixiǎo yǔzhòu chén’āi pèngzhuàng ér shòushāng. — Spacesuits protect astronauts from injury through collisions with tiny particles of cosmic dust."
     ],
     [
-     "我们知道貓科動物的眼睛能夠接受比人類的眼睛多得多的光線，所以夜裡的時候能看得清楚。",
+     "我们知道猫科动物的眼睛能够接受比人类的眼睛多得多的光线，所以夜里的时候能看得清楚。",
      "Wǒmen zhīdào māokē dòngwù de yǎnjing nénggòu jiēshòu bǐ rénlèi de yǎnjing duō de duō de guāngxiàn, suǒyǐ yè lǐ de shíhou néng kàn de qīngchu. — We know that cats’ eyes can receive much more light than human eyes, so they can see clearly at night."
     ],
     [
@@ -1610,19 +1610,19 @@ export const EXT_ADV_ZH = advBlock('zh', 32, [
     [
      "Say in Mandarin Chinese: The integral and the antiderivative are defined in two different ways, and the fundamental theorem of calculus states the relationship between the two.",
      [
-      "積分與反導函數是以兩種不同的方式定義的，而微積分基本定理闡述了兩者之間的關係。"
+      "积分与反导函数是以两种不同的方式定义的，而微积分基本定理阐述了两者之间的关系。"
      ]
     ],
     [
      "Say in Mandarin Chinese: In the wall-ball game, after a player hits the ball by hand, it must bounce on the ground once before hitting the wall.",
      [
-      "在壁球遊戲中，球員用手擊球後，球必須先彈地一次，再打到牆上。"
+      "在壁球遊戏中，球员用手击球后，球必须先弹地一次，再打到墙上。"
      ]
     ],
     [
      "Say in Mandarin Chinese: If it bounces more than once or hits the wall directly without bouncing, that player is immediately out.",
      [
-      "若彈地超過一次，或未經彈地直接打到牆上，則該球員即告出局。"
+      "若弹地超过一次，或未经弹地直接打到墙上，则该球员即告出局。"
      ]
     ],
     [
@@ -1634,13 +1634,13 @@ export const EXT_ADV_ZH = advBlock('zh', 32, [
     [
      "Say in Mandarin Chinese: We know that cats’ eyes can receive much more light than human eyes, so they can see clearly at night.",
      [
-      "我们知道貓科動物的眼睛能夠接受比人類的眼睛多得多的光線，所以夜裡的時候能看得清楚。"
+      "我们知道猫科动物的眼睛能够接受比人类的眼睛多得多的光线，所以夜里的时候能看得清楚。"
      ]
     ]
    ],
    "mistake": [
-    "若彈地一次，則該球員即告出局。",
-    "若彈地超過一次，或未經彈地直接打到牆上，則該球員即告出局。",
+    "若弹地一次，则该球员即告出局。",
+    "若弹地超过一次，或未经弹地直接打到墙上，则该球员即告出局。",
     "For an accurate restatement of the supplied rule, the first version wrongly disqualifies the permitted single bounce and omits the no-bounce case. This is an error in scope, not word order."
    ]
   },
@@ -1649,32 +1649,32 @@ export const EXT_ADV_ZH = advBlock('zh', 32, [
    "lines": [
     [
      "A",
-     "球必須先彈地一次？",
+     "球必须先弹地一次？",
      "Qiú bìxū xiān tán dì yí cì? — The ball must bounce once first?"
     ],
     [
      "B",
-     "在壁球遊戲中，球員用手擊球後，球必須先彈地一次，再打到牆上。",
+     "在壁球遊戏中，球员用手击球后，球必须先弹地一次，再打到墙上。",
      "Zài bìqiú yóuxì zhōng, qiúyuán yòng shǒu jīqiú hòu, qiú bìxū xiān tán dì yí cì, zài dǎ dào qiáng shàng. — In the wall-ball game, after a player hits the ball by hand, it must bounce on the ground once before hitting the wall."
     ],
     [
      "A",
-     "若彈地超過一次？",
+     "若弹地超过一次？",
      "Ruò tán dì chāoguò yí cì? — If it bounces more than once?"
     ],
     [
      "B",
-     "若彈地超過一次，或未經彈地直接打到牆上，則該球員即告出局。",
+     "若弹地超过一次，或未经弹地直接打到墙上，则该球员即告出局。",
      "Ruò tán dì chāoguò yí cì, huò wèi jīng tán dì zhíjiē dǎ dào qiáng shàng, zé gāi qiúyuán jí gào chūjú. — If it bounces more than once or hits the wall directly without bouncing, that player is immediately out."
     ],
     [
      "A",
-     "或未經彈地直接打到牆上？",
+     "或未经弹地直接打到墙上？",
      "Huò wèi jīng tán dì zhíjiē dǎ dào qiáng shàng? — Or if it hits the wall directly without bouncing?"
     ],
     [
      "B",
-     "該球員即告出局。",
+     "该球员即告出局。",
      "Gāi qiúyuán jí gào chūjú. — That player is immediately out."
     ]
    ],
@@ -1695,7 +1695,7 @@ export const EXT_ADV_ZH = advBlock('zh', 32, [
   "can": [
    "Trace the repeated 我们需要 in a call to action.",
    "Explain how 不是…而是 reorders a listener’s priorities.",
-   "Track the delayed response after repeated 懷疑 clauses."
+   "Track the delayed response after repeated 怀疑 clauses."
   ],
   "words": [
    [
@@ -1778,7 +1778,7 @@ export const EXT_ADV_ZH = advBlock('zh', 32, [
     "The sentence beginning **我们需要开发新的能源、创造新的工作岗位** repeats **我们需要** before continuing its list. Repetition gives a listener an audible organizing point. The coordinated actions make a program of work concrete; they do not, on their own, explain how it will be accomplished.",
     "In the Olympic example, **不是胜利，而是参与** replaces a familiar priority with another. The next pair, **不是成功，而是奋斗**, extends that revaluation to life, and **并不是征服，而是奋力拼搏** closes it with an intensified effort phrase. The target is what matters most, not a factual claim that victory never occurs.",
     "**我们必须学会像兄弟一样共同生活，要么就像傻子一样同归于尽。** presents stark alternatives to press the audience toward cooperation. **希望就是当整个世界都在说“不“的时候轻声地说“还有可能”。** instead uses a quiet voice against a collective refusal. These are persuasive framings; neither should be mistaken for an exhaustive factual account of all possible outcomes.",
-    "In the passage beginning **如果外頭還有人懷疑**, repeated **懷疑** clauses delay the main response until **今夜，就是你們要的答案。** The delay creates anticipation, then the short ending answers the accumulated doubts. The election sentence beginning **已经过去了很长时间** similarly contrasts a long wait with a decisive present. Read both as supplied speech excerpts, not as reports about a current election."
+    "In the passage beginning **如果外头还有人怀疑**, repeated **怀疑** clauses delay the main response until **今夜，就是你们要的答案。** The delay creates anticipation, then the short ending answers the accumulated doubts. The election sentence beginning **已经过去了很长时间** similarly contrasts a long wait with a decisive present. Read both as supplied speech excerpts, not as reports about a current election."
    ],
    "ex": [
     [
@@ -1802,7 +1802,7 @@ export const EXT_ADV_ZH = advBlock('zh', 32, [
      "Yǐjīng guòqù le hěn cháng shíjiān, dànshì jīnwǎn, yóuyú wǒmen jīntiān zài zhè chǎng xuǎnjǔ suǒ cǎiqǔ de xíngdòng, zài zhè ge juédìngxìng de shíhou, biàngé láidào le Měiguó. — It has been a long time, but tonight, because of the action we took in this election today, at this decisive moment, change has come to America."
     ],
     [
-     "如果外頭還有人懷疑，美國是否真的是任何事都可能發生的地方，懷疑我們開國先賢的夢想今天是否依然存在，懷疑我們民主的力量；今夜，就是你們要的答案。",
+     "如果外头还有人怀疑，美国是否真的是任何事都可能发生的地方，怀疑我们开国先贤的梦想今天是否依然存在，怀疑我们民主的力量；今夜，就是你们要的答案。",
      "Rúguǒ wàitou hái yǒu rén huáiyí, Měiguó shìfǒu zhēn de shì rènhé shì dōu kěnéng fāshēng de dìfang, huáiyí wǒmen kāiguó xiānxián de mèngxiǎng jīntiān shìfǒu yīrán cúnzài, huáiyí wǒmen mínzhǔ de lìliang; jīnyè, jiù shì nǐmen yào de dá’àn. — If anyone out there still doubts whether America is a place where anything can happen, whether the founders’ dream still exists, or the power of our democracy, tonight is the answer you seek."
     ]
    ],

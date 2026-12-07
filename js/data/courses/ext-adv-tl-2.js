@@ -721,8 +721,8 @@ export const EXT_ADV_TL_2 = advBlock('tl', 35, [
     "klaro"
    ],
    "model": [
-    "Mahalaga ang wika. Mahalaga ang pag-asenso. Klaro na mali ang lalaki. Mabuti na hindi ka pumunta. Sa ganitong paraan nawala ang lahat ng pera niya.",
-    "The model states importance with mahalaga ang and judgement with klaro na and mabuti na."
+    "Mahalaga ang wika, lalo na sa isang pamilyang nakatira sa ibang bansa, at mahalaga rin ang pag-asenso, ngunit hindi kailangang kalimutan ang sariling wika upang umasenso. May mga nagsasabing malilito ang bata kapag dalawang wika ang ginagamit sa bahay. Para sa akin, klaro na mali sila: Ingles ang wika ng mga pamangkin ko sa paaralan at Tagalog naman sa bahay, at hindi sila nahihirapan. Mabuti na sinimulan ito ng kanilang mga magulang noong maliliit pa sila, at mabuti rin na mahilig magkuwento ang kanilang lola, dahil sa ganitong paraan ay natututo sila habang nakikinig. Klaro na kailangan ng tiyaga, sapagkat walang natututo ng wika sa loob ng isang araw. Sa huli, mas mahalaga ang araw-araw na pag-uusap kaysa sa mamahaling mga libro.",
+    "The model states importance with mahalaga ang, gives judgements with klaro na and mabuti na plus a full clause, and supports each one with a reason or an example."
    ]
   }
  }

@@ -281,7 +281,7 @@ export const EXT_ADV_CA_5 = advBlock('ca', 63, [
    ]
   },
   "writing": {
-   "prompt": "You arrived late to something important yesterday. Write to a friend and explain what happened and why (about 80 words).",
+   "prompt": "You arrived late to something important yesterday. Write to a friend and explain what happened and why (6 to 8 sentences).",
    "sub": "Give at least three reasons, using perquè, com que and a causa de, and say what happened in the end with per això.",
    "use": [
     "a causa de",
@@ -289,7 +289,7 @@ export const EXT_ADV_CA_5 = advBlock('ca', 63, [
     "la reunió"
    ],
    "model": [
-    "Ahir vaig arribar tard a la feina. El despertador no va sonar i em vaig despertar a les nou. Com que tenia pressa, vaig sortir sense esmorzar. A causa de la pluja, el tren tenia retard, per això vaig agafar un taxi. Quan vaig arribar, la reunió ja havia començat. Avui vull dormir més perquè estic molt cansat.",
+    "Hola, Anna! Ahir vaig arribar tard a la feina. El despertador no va sonar i em vaig despertar a les nou. Com que tenia pressa, vaig sortir sense esmorzar. A causa de la pluja, el tren tenia retard, per això vaig agafar un taxi. Quan vaig arribar, la reunió ja havia començat. La directora no estava contenta i li vaig demanar perdó. Avui vull dormir més perquè estic molt cansat.",
     "Each event is tied to its cause with a different link, and the story stays in time order."
    ]
   }
@@ -593,7 +593,7 @@ export const EXT_ADV_CA_5 = advBlock('ca', 63, [
     "fer cas"
    ],
    "model": [
-    "Fa un mes estava molt cansat i vaig demanar ajuda a dues persones. La metgessa em va aconsellar que mengés millor i que comencés a fer exercici. La meva germana, en canvi, em va dir que deixés la feina i que tornés a casa dels pares. No podia fer cas a totes dues. Vaig demanar a la directora que em donés dues setmanes de vacances, i ella va acceptar. Ara estic millor i encara tinc feina.",
+    "Fa un mes estava molt cansat perquè treballava massa, i vaig demanar ajuda a dues persones. La metgessa em va aconsellar que mengés millor i que comencés a fer exercici. La meva germana, en canvi, em va dir que deixés la feina i que tornés a casa dels pares. No podia fer cas a totes dues. Al final vaig demanar a la directora que em donés dues setmanes de vacances, i ella va acceptar. Ara camino una hora cada dia, estic millor i encara tinc feina.",
     "Past reporting verbs are followed by the imperfect subjunctive throughout, and the two opinions are contrasted before the decision."
    ]
   }
@@ -898,7 +898,7 @@ export const EXT_ADV_CA_5 = advBlock('ca', 63, [
    ]
   },
   "writing": {
-   "prompt": "A language school plans to replace all its classroom lessons with online ones. Write an opinion piece that concedes one advantage and then challenges the assumption behind the plan (80–150 words).",
+   "prompt": "A language school plans to replace all its classroom lessons with online ones. Write an opinion piece that concedes one advantage and then challenges the assumption behind the plan (100–130 words).",
    "sub": "Use la qual cosa or cosa que for a whole statement, one preposition + el qual and one “whose” construction; qualify your conclusion.",
    "use": [
     "la qual cosa",
@@ -906,7 +906,7 @@ export const EXT_ADV_CA_5 = advBlock('ca', 63, [
     "facilitar"
    ],
    "model": [
-    "L'escola vol fer totes les classes per internet, la qual cosa pot facilitar la vida als alumnes que viuen lluny. És un avantatge la importància del qual ningú no pot negar. Tanmateix, la hipòtesi en la qual es basa la proposta és fàcil de refutar: no tothom disposa d'una bona connexió a casa. A més, hi ha estudiants per als quals la classe és l'únic lloc on poden parlar. No dic que calgui renunciar a internet; dic, més aviat, que convindria mantenir a l'escola les classes en les quals parlar és essencial.",
+    "L'escola vol fer totes les classes per internet, la qual cosa pot facilitar la vida als alumnes que viuen lluny. És un avantatge la importància del qual ningú no pot negar. Tanmateix, la hipòtesi en la qual es basa la proposta és fàcil de refutar: no tothom disposa d'una bona connexió a casa ni d'una habitació tranquil·la per a estudiar. A més, hi ha estudiants per als quals la classe és l'únic lloc on poden parlar. No dic que calgui renunciar a internet; dic, més aviat, que convindria mantenir a l'escola les classes en les quals parlar és essencial i oferir les altres per internet a qui ho prefereixi.",
     "It concedes first, then attacks the assumption rather than the people, and limits the conclusion to certain classes; each qual points to a clear antecedent."
    ]
   }

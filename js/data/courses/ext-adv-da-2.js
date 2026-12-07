@@ -189,7 +189,7 @@ export const EXT_ADV_DA_2 = advBlock('da', 37, [
    ]
   },
   "writing": {
-   "prompt": "Write four or five short sentences about what you love, hate and need. Use the verbs from this unit, for example about animals, work, time or money. Write at least 80 words if you can; short clear sentences are fine.",
+   "prompt": "Write five or six short sentences about what you love, hate and need. Use the verbs from this unit, for example about animals, work, time or money.",
    "sub": "A good answer uses elsker, hader or har brug for with a clear object in each sentence.",
    "use": [
     "elsker",
@@ -197,7 +197,7 @@ export const EXT_ADV_DA_2 = advBlock('da', 37, [
     "har brug for"
    ],
    "model": [
-    "Jeg elsker dyr. Jeg hader mit arbejde. Jeg har brug for tid. Jeg har brug for penge. Jeg kan godt lide skinke.",
+    "Jeg elsker dyr. Jeg elsker min hund. Jeg hader mit arbejde. Jeg hader regn. Jeg har brug for tid. Jeg har også brug for penge.",
     "Each sentence has a subject, a feeling or need verb and a clear object."
    ]
   }
@@ -423,7 +423,7 @@ export const EXT_ADV_DA_2 = advBlock('da', 37, [
    ]
   },
   "writing": {
-   "prompt": "Write a short note to a friend about a rainy day. Say what you had better do, who is older and how you work best. Write about 80 words if you can; short sentences are fine.",
+   "prompt": "Write a short note of six to eight sentences to a friend about a rainy day. Say what you had better do, who is older and how you work best.",
    "sub": "A good answer uses må hellere, bedre and end in correct sentences.",
    "use": [
     "hellere",
@@ -431,8 +431,8 @@ export const EXT_ADV_DA_2 = advBlock('da', 37, [
     "alene"
    ],
    "model": [
-    "Jeg arbejder bedre alene. Tom er ældre end mig. Jeg har det bedre nu. Vi må hellere vente. Jeg må hellere sige det til ham.",
-    "The model uses hellere, bedre and end exactly as in the unit's examples."
+    "Hej Anna! Det regner i dag, så vi må hellere blive hjemme. Tom er her også. Han er ældre end mig, og han vil gerne hjælpe mig med mit arbejde. Men jeg arbejder bedre alene. Jeg må hellere sige det til ham. Vi kan gå en tur i morgen, hvis vejret er bedre. Vi ses!",
+    "The model uses må hellere with an infinitive, bedre for how you work and for the weather, and ældre end for the comparison."
    ]
   }
  },
@@ -653,8 +653,8 @@ export const EXT_ADV_DA_2 = advBlock('da', 37, [
     "rig"
    ],
    "model": [
-    "Gid jeg var rig! Gid vi havde en bil! Jeg ville ønske, jeg var klog. Gid jeg boede alene. Jeg ville ønske jeg kunne hjælpe dig.",
-    "The model gives every wish a past-tense verb, as in the unit."
+    "Gid jeg var rig! Så ville jeg holde op med at arbejde og rejse jorden rundt. Gid vi i det mindste havde en bil, for bussen kommer næsten altid for sent. Nogle gange tænker jeg også: Gid jeg boede alene! Min bror spiller nemlig høj musik hele natten. Jeg ville ønske, at jeg var lige så tålmodig som min mor. Mest af alt ville jeg ønske, at jeg havde lært at spille klaver som barn. Det er ikke for sent endnu, men det havde været lettere dengang.",
+    "The model gives every wish a past-tense verb, as in the unit, and the regret about childhood havde with a participle."
    ]
   }
  },
@@ -865,7 +865,7 @@ export const EXT_ADV_DA_2 = advBlock('da', 37, [
    ]
   },
   "writing": {
-   "prompt": "Write five sentences that put one person or thing in focus and give two strong warnings. Use det er or det var with der or som, and aldrig in the warnings. Aim for about 80 words.",
+   "prompt": "Write a short message of 100–130 words to the people you live with. Put one person or thing in focus in at least five sentences and give two strong warnings. Use det er or det var with der or som, and aldrig in the warnings.",
    "sub": "A good answer uses a cleft with der or som and at least two commands with aldrig.",
    "use": [
     "aldrig",
@@ -873,8 +873,8 @@ export const EXT_ADV_DA_2 = advBlock('da', 37, [
     "slog"
    ],
    "model": [
-    "Det var Tom der slog græsplænen. Det er mig der betaler. Lyv aldrig over for mig igen! Snak aldrig dårligt om freeware. Lad aldrig en god krise gå til spilde.",
-    "The model uses two clefts and three warnings built with aldrig."
+    "Kære alle sammen! Det var Tom, der slog græsplænen i lørdags, og det var Mary, der gjorde køkkenet rent. Det er mig, der betaler regningerne hver måned. Men hvem var det, der lod døren stå åben hele natten? Det var i hvert fald ikke katten, der gjorde det, selv om Peter påstår det. Det er ikke den åbne dør, der gør mig vred. Det er løgnen, som jeg ikke kan holde ud. Lyv aldrig over for mig igen, og lad aldrig døren stå åben, når I går i seng! Det er jo os alle sammen, der skal bo her. Lad os tale om det i aften, når I er kommet hjem. Man skal som bekendt aldrig lade en god krise gå til spilde.",
+    "The model uses clefts with der for the doer and som for the object, and two warnings built with an imperative and aldrig."
    ]
   }
  }

@@ -954,7 +954,7 @@ export const EXT_ADV_TR_5 = advBlock('tr', 42, [
    ]
   },
   "writing": {
-   "prompt": "Write about how your habits have changed: what you do often or rarely now, what you used to do in the past, and something you no longer do.",
+   "prompt": "Write 50–80 words about how your habits have changed: what you do often or rarely now, what you used to do in the past, and something you no longer do.",
    "sub": "Uses at least two frequency words (nadiren, sık sık, haftada), one -ardı form with eskiden and one negative with artık.",
    "use": [
     "eskiden",
@@ -962,7 +962,7 @@ export const EXT_ADV_TR_5 = advBlock('tr', 42, [
     "haftada"
    ],
    "model": [
-    "Haftada dört gün çalışıyorum. Ben sık sık egzersiz yaparım. Eskiden televizyon izlemekten hoşlanırdım. Artık nadiren televizyon izlerim. Bunu yapardım ama artık yapmıyorum.",
+    "Son yıllarda hayatım çok değişti. Şimdi haftada dört gün çalışıyorum ve sık sık egzersiz yapıyorum. Akşamları kitap okurum ya da arkadaşlarımla buluşurum. Eskiden böyle değildi. Eskiden her akşam televizyon izlerdim ve çok geç yatardım. Sabahları kahvaltı yapmazdım ve işe hep arabayla giderdim. Artık nadiren televizyon izlerim. Arabamı sattım, artık işe arabayla gitmiyorum; her gün yürüyorum. Bazen eski günleri özlüyorum, ama şimdi kendimi daha iyi hissediyorum.",
     "It moves from present habits to the past and then to the change, each with its own form."
    ]
   }
@@ -1618,7 +1618,7 @@ export const EXT_ADV_TR_5 = advBlock('tr', 42, [
    ]
   },
   "writing": {
-   "prompt": "A friend has been unwell. Write a message reporting what the people around them told, asked and advised them to do, and finish with your own suggestion.",
+   "prompt": "A friend has been unwell. Write a message (70–100 words) to someone who knows them, reporting what the people around your friend told, asked and advised them to do, and finish with your own suggestion.",
    "sub": "Reports at least two orders or requests with -mesini / -memesini, one piece of advice with tavsiye etti or önerdi, and ends with öneririm.",
    "use": [
     "tavsiye etti",
@@ -1626,8 +1626,8 @@ export const EXT_ADV_TR_5 = advBlock('tr', 42, [
     "derhal"
    ],
    "model": [
-    "Tom Mary'ye hastaneye gitmesini söyledi. Tom, Mary'ye bunu derhal yapmasını söyledi. Tom Mary'ye daha fazla egzersiz yapmasını önerdi. Ayrıca daha fazla sebze yemesini tavsiye etti. Tom'a içmeyi bırakmasını söyledim. Hepimizin sakinleşmesini öneririm.",
-    "Each report keeps the person told in the dative and the action in -mesini, then ends with the writer's own suggestion."
+    "Merhaba Ayşe! Mary'yi sormuşsun, sana kısaca anlatayım. Geçen hafta kendini çok kötü hissetti. Tom ona derhal hastaneye gitmesini söyledi. Doktor önemli bir şey bulmadı, ama Mary'ye bir hafta evde dinlenmesini ve ağır şeyler taşımamasını söyledi. Ayrıca daha fazla sebze yemesini tavsiye etti. Annesi ondan geç saatlere kadar çalışmamasını rica etti. Kardeşi ise her gün biraz yürümesini önerdi. Mary şimdi daha iyi, ama herkes ona başka bir şey söylediği için biraz yoruldu. Ben onun önce doktoru dinlemesini öneririm. Sana da onu hafta sonu ziyaret etmeni öneririm.",
+    "Each report keeps the person told in the dative (or ondan with rica etti) and the action in -mesini / -memesini, then ends with the writer's own suggestions."
    ]
   }
  },

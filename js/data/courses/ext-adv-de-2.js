@@ -195,7 +195,7 @@ export const EXT_ADV_DE_2 = advBlock('de', 36, [
    ]
   },
   "writing": {
-   "prompt": "Write 4 short sentences about who loves, wants or understands whom. Use an object pronoun in each (80 to 150 words are expected in a full answer; keep it short and exact).",
+   "prompt": "Write 5–6 short sentences about who loves, wants or understands whom. Use an object pronoun in each.",
    "sub": "A good answer uses mich, dich, ihn or sie as the object and puts the verb second.",
    "use": [
     "liebt",
@@ -203,8 +203,8 @@ export const EXT_ADV_DE_2 = advBlock('de', 36, [
     "will"
    ],
    "model": [
-    "Sie lieben mich. Er liebt sie. Ich liebe dich dafür. Ich verstehe ihn nicht. Ich will sie alle.",
-    "The model puts the verb second and uses mich, sie and dich as objects."
+    "Meine Eltern lieben mich. Ich liebe sie auch. Tom liebt dich. Er will dich heiraten. Aber du liebst ihn nicht. Ich verstehe dich.",
+    "The model puts the verb second (aber does not count as a place) and uses mich, dich, ihn and sie as objects."
    ]
   }
  },
@@ -396,7 +396,7 @@ export const EXT_ADV_DE_2 = advBlock('de', 36, [
    ]
   },
   "writing": {
-   "prompt": "You talk to someone you do not know. Write 4 short sentences. Use Sie and Ihnen each time (80 to 150 words are expected in a full answer; keep it short and exact).",
+   "prompt": "You talk to someone you do not know. Write 6–8 sentences. Use Sie or Ihnen each time.",
    "sub": "A good answer uses Ihnen and Sie-forms, and no du or dir.",
    "use": [
     "Ihnen",
@@ -404,8 +404,8 @@ export const EXT_ADV_DE_2 = advBlock('de', 36, [
     "alles"
    ],
    "model": [
-    "Ich kann es Ihnen nicht geben. Ich kann Ihnen nicht alles erzählen. Fragen Sie später noch mal. Lassen Sie das mich machen.",
-    "All four sentences address a stranger with Sie or Ihnen."
+    "Guten Tag, kann ich Ihnen helfen? Suchen Sie den Bahnhof? Gehen Sie hier geradeaus und dann nach links. Ich kann Ihnen auch meinen Stadtplan geben. Leider kann ich Ihnen nicht alles erklären, denn mein Bus kommt gleich. Fragen Sie bitte die Frau dort, sie hilft Ihnen gern. Ich wünsche Ihnen einen schönen Tag!",
+    "Every sentence addresses a stranger with Sie or Ihnen: Ihnen after helfen, geben, erklären and wünschen, Sie after the verb in questions and requests."
    ]
   },
   "situations": [
@@ -639,15 +639,15 @@ export const EXT_ADV_DE_2 = advBlock('de', 36, [
    ]
   },
   "writing": {
-   "prompt": "Write 4 short lines of advice to a friend. Use du and the -st verb forms (80 to 150 words are expected in a full answer; keep it short and exact).",
+   "prompt": "Write a message of advice to a friend (80–150 words). Use du and the -st verb forms throughout.",
    "sub": "A good answer uses du-forms such as kannst, machst, and no Sie.",
    "use": [
     "kannst",
     "zählen"
    ],
    "model": [
-    "Du kannst auf sie zählen. Du machst dir Sorgen. Ich gebe dir alles außer dem hier. Ich hoffe, es funktioniert.",
-    "The lines address a friend with du and dir."
+    "Hallo Anna, du machst dir zu viele Sorgen. Du hast für die Prüfung viel gelernt, und du kannst mehr, als du denkst. Geh heute früh ins Bett, dann bist du morgen nicht müde. Wenn du etwas nicht verstehst, kannst du mich jederzeit anrufen. Du kannst auch auf Maria zählen, sie hilft dir bestimmt gern. Trink morgen früh einen Kaffee und iss etwas, bevor du gehst. Und vergiss nicht, dass du am Samstag frei hast: Dann kannst du mit uns feiern!",
+    "The message addresses a friend with du, -st forms (machst, kannst, verstehst) and dir, and uses the short du imperatives geh and vergiss."
    ]
   },
   "situations": [

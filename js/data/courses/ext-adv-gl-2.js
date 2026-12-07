@@ -927,7 +927,7 @@ export const EXT_ADV_GL_2 = advBlock('gl', 32, [
    ]
   },
   "writing": {
-   "prompt": "Write four or five sentences in Galician in which you stress key facts with Foi … cando and Iso é o que …: say when a change happened, name an important match, and state what it means to share the world.",
+   "prompt": "Write a paragraph of 100–130 words in Galician in which you stress key facts with Foi … cando and Iso é o que …: say when a change happened, name an important match, and state what it means to share the world.",
    "sub": "Each sentence opens with foi or é and puts the stressed element before the relative link.",
    "use": [
     "época",
@@ -935,8 +935,8 @@ export const EXT_ADV_GL_2 = advBlock('gl', 32, [
     "compartir"
    ],
    "model": [
-    "Foi nesta época cando o título de capital da moda mudou de Constantinopla a París. Foi o partido final para os All Blacks, que xa gañaran o trofeo había dúas semanas. Iso é o que significa compartir o mundo no século 21.",
-    "The model opens each sentence with a cleft to mark the stressed fact."
+    "Foi Constantinopla a cidade que a Europa feudal consideraba a capital da moda. Foi no século XII cando comezou a perder ese prestixio, e foi nesta época cando o título de capital da moda mudou de Constantinopla a París. Foi en Rustenburg, moitos séculos despois, onde Sudáfrica venceu os All Blacks por un só punto. Foi o partido final para os All Blacks, que xa gañaran o trofeo había dúas semanas. É o trofeo, e non un só partido, o que queda na memoria. É na moda, no deporte e nas viaxes onde atopamos persoas doutros países, e é alí onde aprendemos a respectar outros costumes. Iso é o que significa compartir o mundo no século XXI.",
+    "Almost every sentence opens with a cleft (foi, é or iso é o que) to mark the stressed fact. The facts about fashion and rugby come from the course sentences."
    ]
   }
  }

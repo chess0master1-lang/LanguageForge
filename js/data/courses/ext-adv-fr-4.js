@@ -254,15 +254,15 @@ export const EXT_ADV_FR_4 = advBlock('fr', 44, [
    ]
   },
   "writing": {
-   "prompt": "Describe three things you own (a car, a bag, a book, a jacket): give the colour of each, say whether it is big or small, cheap or expensive, and which colour you prefer. 80–150 words.",
+   "prompt": "Describe three things you own (a car, a bag, a book, a jacket) in 5 or 6 short sentences: give the colour of each, say whether it is big or small, cheap or expensive, and which colour you prefer.",
    "sub": "Colour adjectives after the noun, c'est or elle est + adjective, très / trop / assez, cher and bon marché, quelle couleur and le + colour.",
    "use": [
     "rouge",
     "couleur"
    ],
    "model": [
-    "J'ai une nouvelle voiture rouge. Elle est petite, mais elle est propre et ce n'est pas cher. J'ai aussi un petit livre noir ; c'est très facile à lire. Ma veste est bleue et assez grande. Quelle couleur aimez-vous ? Moi, j'aime le bleu, mais je préfère le rouge. Les livres sont bon marché, mais les voitures sont très chères.",
-    "Places every colour after its noun, uses c'est for a comment and elle est for a named thing, and grades with très and assez."
+    "J'ai une nouvelle voiture rouge. Elle est assez petite, mais elle est très chère. J'ai aussi un petit livre noir ; c'est un livre bon marché et très facile à lire. Ma veste bleue est trop grande, mais elle n'est pas chère. Quelle couleur aimez-vous ? Moi, j'aime le bleu, mais je préfère le rouge.",
+    "Places every colour after its noun, uses c'est + noun for a comment and elle est for a named thing, and grades with assez, très and trop."
    ]
   }
  },
@@ -522,7 +522,7 @@ export const EXT_ADV_FR_4 = advBlock('fr', 44, [
    ]
   },
   "writing": {
-   "prompt": "Write a short message inviting a friend to do something this weekend: ask whether they are free, suggest an activity with veux or peux + infinitive, fix a time and place to meet, and say what to do if they cannot come. 80–150 words.",
+   "prompt": "Write a short message (6 to 8 sentences) inviting a friend to do something this weekend: ask whether they are free, suggest an activity with veux or peux + infinitive, fix a time and place to meet, and say what to do if they cannot come.",
    "sub": "Es-tu libre … ?, a question with veux / peux + infinitive, a time and a meeting place, à la place for an alternative day.",
    "use": [
     "libre",
@@ -530,7 +530,7 @@ export const EXT_ADV_FR_4 = advBlock('fr', 44, [
     "à la place"
    ],
    "model": [
-    "Es-tu libre samedi soir ? Tu peux venir dîner chez moi ? Marie et Tom viennent aussi, et après, nous allons au concert. Si tu ne peux pas venir samedi, tu peux venir dimanche à la place. Rendez-vous chez moi à sept heures. À bientôt !",
+    "Salut Paul, es-tu libre samedi soir ? Tu peux venir dîner chez moi ? Marie et Tom viennent aussi. Après le dîner, nous allons au concert. Rendez-vous chez moi à sept heures. Si tu ne peux pas venir samedi, tu peux venir déjeuner dimanche à la place. Téléphone-moi avant vendredi. À bientôt !",
     "Asks about availability, invites with peux + infinitive, fixes a time and place, and offers an alternative day with à la place."
    ]
   }
@@ -803,7 +803,7 @@ export const EXT_ADV_FR_4 = advBlock('fr', 44, [
     "interdit"
    ],
    "model": [
-    "Bienvenue ! Ici, il y a quelques règles. Tu dois arriver à huit heures, mais tu n'es pas obligé de rester après six heures. Tu as le droit d'apporter ton propre déjeuner. Il est interdit de fumer dans les bureaux, et les chiens sont interdits. Puisque tu es nouveau, tu devrais demander de l'aide : tu ferais mieux de parler avec Marie, elle est très gentille.",
+    "Bienvenue ! Ici, il y a quelques règles. Tu dois arriver à huit heures, mais tu n'es pas obligé de rester après six heures. Tu as le droit d'apporter ton propre déjeuner. Il est interdit de fumer dans les bureaux, et les chiens sont interdits. Puisque tu es nouveau, tu devrais demander de l'aide : tu ferais mieux de parler avec Marie, elle est très gentille. Si tu es malade, tu dois téléphoner avant neuf heures. Et si tu as une question, appelle-moi.",
     "Separates obligation (tu dois), no obligation (tu n'es pas obligé de), permission (tu as le droit de), prohibition (interdit) and advice (tu devrais, tu ferais mieux de)."
    ]
   }
@@ -1081,7 +1081,7 @@ export const EXT_ADV_FR_4 = advBlock('fr', 44, [
     "c'est pourquoi"
    ],
    "model": [
-    "Je suis arrivé en retard à la réunion, car ma voiture est tombée en panne à cause de la pluie. Comme il n'y avait pas de bus, j'ai pris mon vélo. Je suis tombé à vélo, alors j'ai mal à l'épaule ; c'est pourquoi je n'ai pas pu travailler cet après-midi. Grâce à l'aide d'un collègue, la réunion a quand même commencé à l'heure. Par conséquent, nous n'avons rien perdu.",
+    "Je suis arrivé en retard à la réunion de ce matin, car ma voiture est tombée en panne à cause de la pluie. Comme il n'y avait pas de bus, j'ai pris mon vélo. Malheureusement, je suis tombé, alors j'ai mal à l'épaule ; c'est pourquoi je n'ai pas pu travailler cet après-midi. Grâce à l'aide d'un collègue, la réunion a quand même commencé à l'heure. Par conséquent, nous n'avons pas perdu de temps. Je vous prie de m'excuser. Demain, je partirai plus tôt !",
     "Chains two causes (car, à cause de, comme) to their effects (alors, c'est pourquoi, par conséquent) and contrasts a bad cause (à cause de) with a good one (grâce à)."
    ]
   }
@@ -1350,7 +1350,7 @@ export const EXT_ADV_FR_4 = advBlock('fr', 44, [
    ]
   },
   "writing": {
-   "prompt": "Describe the figures of a company, a club or a town over the last few years (members, sales, prices, visitors): give at least three trends with figures, one average and one comparison. 80–150 words.",
+   "prompt": "Describe the figures of a company, a club or a town over the last few years (members, sales, prices, visitors): give at least three trends with figures, one average and one comparison. 100–130 words.",
    "sub": "augmenter / diminuer de + figure, doubler en + time, ne cesse de + infinitive, en moyenne, X fois plus … que, time frames such as cette année and ces dernières années.",
    "use": [
     "augmenter",
@@ -1358,8 +1358,8 @@ export const EXT_ADV_FR_4 = advBlock('fr', 44, [
     "pour cent"
    ],
    "model": [
-    "Le nombre d'adhérents à notre association ne cesse d'augmenter : il a doublé en deux ans. En moyenne, nous avons vingt nouveaux membres par mois. Nos ventes ont augmenté de vingt pour cent cette année, mais nos bénéfices ont légèrement diminué au fil des années, car les prix vont encore augmenter. La salle est maintenant trois fois plus grande que l'ancienne.",
-    "Gives three movements with figures and time frames, an average with en moyenne, a multiple with trois fois plus … que, and keeps the verb singular after le nombre de."
+    "Le nombre d'adhérents à notre association ne cesse d'augmenter : il a doublé en deux ans, passant de trois cents à six cents. En moyenne, nous avons gagné une douzaine de membres par mois. Les étudiants sont aujourd'hui deux fois plus nombreux que les retraités. Nos ventes de billets ont augmenté de vingt pour cent cette année, surtout grâce aux concerts du samedi. En revanche, nos bénéfices ont diminué de trois pour cent, car nous avons dû changer de salle. La nouvelle est trois fois plus grande que l'ancienne, mais le loyer est aussi plus élevé. Ces dernières années, le prix de la carte de membre n'a pas changé. Si les dépenses continuent d'augmenter, il faudra sans doute en parler.",
+    "Gives several movements with figures and time frames, an average with en moyenne, multiples with deux fois and trois fois plus … que, and keeps the verb singular after le nombre de."
    ]
   }
  },
@@ -1623,7 +1623,7 @@ export const EXT_ADV_FR_4 = advBlock('fr', 44, [
    ]
   },
   "writing": {
-   "prompt": "A colleague has proposed a plan you only partly agree with. Write a reply that concedes what is right, states your objection politely with a hedge, and ends with a condition or an alternative. 80–150 words.",
+   "prompt": "A colleague has proposed a plan you only partly agree with. Write a reply that concedes what is right, states your objection politely with a hedge, and ends with a condition or an alternative. 100–130 words.",
    "sub": "dans l'ensemble or pas tout à fait, certes … mais or je reconnais que, il n'en reste pas moins que, je crains que / je doute que + subjunctive, toutefois or même si.",
    "use": [
     "dans l'ensemble",
@@ -1631,8 +1631,8 @@ export const EXT_ADV_FR_4 = advBlock('fr', 44, [
     "toutefois"
    ],
    "model": [
-    "Dans l'ensemble, je suis d'accord avec votre plan, mais je ne suis pas tout à fait convaincu. Certes, il a du sens, et je reconnais que le coût est raisonnable. Il n'en reste pas moins que le délai est très court. Je crains que nous ne puissions pas finir en deux mois, même si toute l'équipe travaille dur. Toutefois, si vous acceptez un délai de trois mois, je soutiens le projet.",
-    "Measures the agreement, concedes with certes and je reconnais que, insists with il n'en reste pas moins que, hedges with je crains que + subjunctive, and closes with a condition after toutefois."
+    "Chère collègue, merci pour votre proposition, que j'ai lue avec intérêt. Dans l'ensemble, je suis d'accord avec votre plan, mais je ne suis pas tout à fait convaincu par le calendrier. Certes, il est logique de commencer avant l'été, et je reconnais que le coût est raisonnable. Il n'en reste pas moins que le délai est très court. Je crains que nous ne puissions pas finir en deux mois, même si toute l'équipe travaille dur, car plusieurs d'entre nous seront en vacances en juillet. Je doute aussi que le client puisse nous répondre aussi vite. Toutefois, si vous acceptez un délai de trois mois, je soutiendrai le projet sans hésiter. Nous pourrions aussi commencer par la partie la plus simple. Qu'en pensez-vous ?",
+    "Measures the agreement, concedes with certes and je reconnais que, insists with il n'en reste pas moins que, hedges with je crains que and je doute que + subjunctive, and closes with a condition after toutefois and an alternative."
    ]
   }
  }

@@ -281,7 +281,7 @@ export const EXT_ADV_NE_4 = advBlock('ne', 40, [
    ]
   },
   "writing": {
-   "prompt": "Describe your home and one thing you own in 4–6 short sentences (about 40–60 words): say what colour, size and quality things are.",
+   "prompt": "Describe your home and one thing you own in 5–6 short sentences: say what colour, size and quality things are.",
    "sub": "Puts adjectives before nouns (सानो कुकुर) and before छ (कोठा सफा छ), and uses धेरै or साँच्चै to make an adjective stronger.",
    "use": [
     "सानो",
@@ -289,7 +289,7 @@ export const EXT_ADV_NE_4 = advBlock('ne', 40, [
     "कालो"
    ],
    "model": [
-    "मेरो घर सानो छ। हरियो छानो भएको घर मेरो हो। मेरो कोठा सफा छ। मसँग एउटा सानो कुकुर छ। कुकुर कालो छ। मेरो कार पुरानो छ, तर कार धेरै सफा छ।",
+    "मेरो घर सानो छ। हरियो छानो भएको घर मेरो हो। मेरो कोठा सफा छ। मसँग एउटा सानो कुकुर छ। कुकुर कालो छ। मेरो कार पुरानो छ, तर धेरै सफा छ।",
     "Every adjective sits before छ or before its noun, and धेरै strengthens सफा in the last sentence."
    ]
   }
@@ -559,7 +559,7 @@ export const EXT_ADV_NE_4 = advBlock('ne', 40, [
    ]
   },
   "writing": {
-   "prompt": "Write a short message (about 60–80 words) to a friend who has not answered your calls: say that you called, ask why they did not answer, and say when you are free.",
+   "prompt": "Write a short message (6–8 sentences) to a friend who has not answered your calls: say that you called, ask why they did not answer, and say when you are free.",
    "sub": "Uses -लाई with फोन गर्नु, asks why with किन, and mentions the number or a time.",
    "use": [
     "फोन",
@@ -567,8 +567,8 @@ export const EXT_ADV_NE_4 = advBlock('ne', 40, [
     "नम्बर"
    ],
    "model": [
-    "मैले तिमीलाई हिजो फोन गरें। तिमीले जवाफ किन नदिएको? मसँग तिम्रो नयाँ नम्बर छैन। म भोलि बिदामा छु। मलाई फोन गर। तिम्रो साथी, मेरी।",
-    "The caller is marked with -ले and the friend with -लाई; the message ends with a clear request."
+    "मैले तिमीलाई हिजो तीन पटक फोन गरें। तिमीले जवाफ किन नदिएको? के तिमी बिरामी छौ? मसँग तिम्रो पुरानो नम्बर मात्र छ। म भोलि बिदामा छु, र दुई बजेपछि घरमा हुन्छु। मलाई फोन गर। हामी सँगै चिया खान सक्छौं। तिम्रो साथी, मेरी।",
+    "The caller is marked with -ले and the friend with -लाई; the message gives a time and ends with a clear request and a friendly offer."
    ]
   }
  },
@@ -850,8 +850,8 @@ export const EXT_ADV_NE_4 = advBlock('ne', 40, [
     "चुरोट"
    ],
    "model": [
-    "तिमी चिन्ता नगर। तिमी हरेक दिन बिहान सबेरै उठ्नु राम्रो हुन्छ। तिमीले आफ्नो काम बिर्सनु हुँदैन। धेरै पानी पिउनु राम्रो हुन्छ, र चुरोट नपिउनु राम्रो हुन्छ। तिमीले सबै कुरा एक्लै गर्नु पर्दैन।",
-    "Each sentence uses one of the three frames, and the friend is addressed consistently with तिमी."
+    "प्रिय माया, नयाँ कामको लागि बधाई छ! सुरुमा सबैलाई गाह्रो हुन्छ, त्यसैले तिमी चिन्ता नगर। तिमी हरेक दिन बिहान सबेरै उठ्नु राम्रो हुन्छ, किनभने ढिलो भयो भने झन् गाह्रो हुन्छ। तिमीले आफ्नो काम बिर्सनु हुँदैन, त्यसैले सबै कुरा एउटा सानो कापीमा लेख्नु राम्रो हुन्छ। तिमीले सबै कुरा एक्लै गर्नु पर्दैन। तिमीले केही बुझिनौ भने साथीहरूलाई सोध। राति अबेरसम्म काम गर्नु हुँदैन। धेरै पानी पिउनु राम्रो हुन्छ, र चुरोट नपिउनु राम्रो हुन्छ। तिमीले पहिलो हप्तामा नै सबै कुरा जान्नु पर्दैन। शनिबार मलाई फोन गर, अनि काम कस्तो छ भन।",
+    "The advice uses all three frames, gives a reason where it helps, and addresses the friend consistently with तिमी."
    ]
   }
  },
@@ -1324,8 +1324,8 @@ export const EXT_ADV_NE_4 = advBlock('ne', 40, [
     "दिनुहोस्"
    ],
    "model": [
-    "नमस्ते। मलाई धेरै कुरा सिकाउनु भएकोमा धन्यवाद। के तपाईं मलाई गितार बजाउन सिकाउन सक्नुहुन्छ? म हरेक दिन अभ्यास गर्नेछु। मलाई सोमबार सम्म सोच्न दिनुहोस्, अनि म तपाईंलाई फोन गर्नेछु।",
-    "The model combines a causative (सिकाउनु), a polite request to be allowed (-न दिनुहोस्) and consistent तपाईं forms."
+    "नमस्ते, शर्मा सर। तपाईंलाई कस्तो छ? मलाई धेरै कुरा सिकाउनु भएकोमा धन्यवाद। पहिले म अरूको अगाडि अंग्रेजी बोल्न डराउँथें, तर तपाईंले मलाई गल्ती गर्न दिनुभयो, र त्यसैले मैले बोल्न सिकें। अहिले म एउटा नयाँ कुरा सिक्न चाहन्छु। के तपाईं मलाई गितार बजाउन सिकाउन सक्नुहुन्छ? मैले विद्यालयको कार्यक्रममा तपाईंको गितार सुनेको थिएँ, र मलाई धेरै मन पर्‍यो। मसँग मेरो दाइको पुरानो गितार छ, त्यसैले नयाँ किन्नु पर्दैन। म हरेक दिन कम्तिमा आधा घण्टा अभ्यास गर्नेछु। कहिले सुरु गर्ने भन्ने मैले अझै निर्णय गरेको छैन, किनभने यो महिना मेरो परीक्षा छ। मलाई सोमबारसम्म सोच्न दिनुहोस्, अनि म तपाईंलाई फोन गर्नेछु। तपाईंलाई कुन दिन सजिलो हुन्छ, कृपया मलाई भन्नुहोस्। तपाईंको विद्यार्थी, अनिल",
+    "The model combines a causative (सिकाउनु), letting (गल्ती गर्न दिनुभयो), a polite request to be allowed (सोच्न दिनुहोस्) and consistent तपाईं forms. The people are invented."
    ]
   }
  },

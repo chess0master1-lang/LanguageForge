@@ -235,7 +235,7 @@ export const EXT_ADV_IT_2 = advBlock('it', 36, [
    ]
   },
   "writing": {
-   "prompt": "Write four or five short sentences about yourself, saying what you are not and what you do not have. Use non before the verb each time. Aim for about 80 words if you can.",
+   "prompt": "Write five or six short sentences about yourself, saying what you are not and what you do not have. Use non before the verb each time.",
    "sub": "Each sentence is negative, with non before the verb, and uses words from this unit.",
    "use": [
     "giovane",
@@ -243,8 +243,8 @@ export const EXT_ADV_IT_2 = advBlock('it', 36, [
     "tempo"
    ],
    "model": [
-    "Non sono giovane. Non sono povero. Non sono brutto. Non ho tempo. Non ho paura. Non ho sonno.",
-    "Every sentence puts non before the verb and uses a word from the unit."
+    "Non sono giovane. Non sono povero, ma non ho una macchina. Non ho fratelli. Oggi non ho tempo. Non ho paura dei cani. La sera non ho mai sonno.",
+    "Every sentence puts non before the verb, and the last one adds mai after it."
    ]
   }
  },
@@ -435,7 +435,7 @@ export const EXT_ADV_IT_2 = advBlock('it', 36, [
    ]
   },
   "writing": {
-   "prompt": "Write four or five short sentences about what you can and cannot do, and ask one polite question with posso. Aim for about 80 words if you can.",
+   "prompt": "Write six to eight short sentences about what you can and cannot do, and ask one polite question with posso.",
    "sub": "Uses posso, puoi or possono with an infinitive, and non for what is not possible.",
    "use": [
     "volare",
@@ -443,8 +443,8 @@ export const EXT_ADV_IT_2 = advBlock('it', 36, [
     "qualcosa"
    ],
    "model": [
-    "Non posso volare. Posso lavorare qui. Posso mangiare qualcosa? Lo puoi fare. I cani possono nuotare.",
-    "The model uses potere with an infinitive, one question for permission, and non for a limit."
+    "So nuotare bene, ma non so cucinare. Oggi non posso nuotare, perché la piscina è chiusa. Anche i miei cani possono nuotare. Gli uccelli possono volare, ma io non posso volare. Stasera posso lavorare a casa. Se vuoi, puoi venire da me. Ho fame: posso mangiare qualcosa?",
+    "The model uses potere with an infinitive for what is possible, sapere for a skill (so nuotare), one question for permission, and non for a limit."
    ]
   }
  },

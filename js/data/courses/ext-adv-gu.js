@@ -1114,7 +1114,7 @@ export const EXT_ADV_GU = advBlock('gu', 25, [
    ]
   },
   "writing": {
-   "prompt": "Write a short email to a friend about your year so far. Say what changes you have made, what has gone well and how you feel now. Use the perfect (past form + છે) at least three times and include હમણાં સુધી or ત્યારથી.",
+   "prompt": "Write an email (80–100 words) to a friend about your year so far. Say what changes you have made, what has gone well and how you feel now. Use the perfect (past form + છે) at least three times and include હમણાં સુધી or ત્યારથી.",
    "sub": "A good answer uses several perfect forms with correct agreement (કર્યા છે, શરૂ કરી છે, રહ્યો છું), one time expression such as હમણાં સુધી, and ends with how the writer feels now.",
    "use": [
     "ફેરફાર",
@@ -1122,8 +1122,8 @@ export const EXT_ADV_GU = advBlock('gu', 25, [
     "હમણાં સુધી"
    ],
    "model": [
-    "આ વર્ષે મેં થોડા ફેરફાર કર્યા છે. મેં નવી નોકરી શરૂ કરી છે. હું ઘણા નવા લોકોને મળ્યો છું. હમણાં સુધી બધું સારું રહ્યું છે. હું મારા કામમાં સફળ રહ્યો છું, પણ હું થોડો થાકી ગયો છું.",
-    "The model keeps the agreement right in every perfect form (ફેરફાર કર્યા છે, નોકરી શરૂ કરી છે) and closes with a present result (થાકી ગયો છું)."
+    "પ્રિય રવિ, તું કેમ છે? આ વર્ષે મેં થોડા ફેરફાર કર્યા છે. મેં નવી નોકરી શરૂ કરી છે, અને ત્યારથી હું શહેરમાં રહું છું. હું ઘણા નવા લોકોને મળ્યો છું, અને તેમાંથી બે મારા સારા મિત્રો બન્યા છે. મેં રોજ સવારે ચાલવાનું પણ શરૂ કર્યું છે. હમણાં સુધી બધું સારું રહ્યું છે. હું મારા કામમાં સફળ રહ્યો છું, પણ હું થોડો થાકી ગયો છું, કારણ કે મેં હજી સુધી એક પણ રજા લીધી નથી. આવતા મહિને હું ઘરે આવવાનો છું. ત્યારે આપણે ચોક્કસ મળીશું. તારું વર્ષ કેવું રહ્યું છે? મને જલદી લખજે.",
+    "The model keeps the agreement right in every perfect form (ફેરફાર કર્યા છે, નોકરી શરૂ કરી છે, ચાલવાનું શરૂ કર્યું છે), gives a present result (થાકી ગયો છું) and ends by asking about the friend's year."
    ]
   }
  },
@@ -1591,7 +1591,7 @@ export const EXT_ADV_GU = advBlock('gu', 25, [
    ]
   },
   "writing": {
-   "prompt": "Write a short opinion paragraph about learning a new skill. Say what is easy, what is hard and what is most important, using verbal nouns (-વું, -વી, -વો, -વા) as subjects and making them agree with their objects.",
+   "prompt": "Write an opinion paragraph (100–130 words) about learning a new skill. Say what is easy, what is hard and what is most important, using verbal nouns (-વું, -વી, -વો, -વા) as subjects and making them agree with their objects.",
    "sub": "A good answer uses at least four verbal nouns as subjects, shows agreement with a feminine or masculine object (મર્યાદા જાણવી, સમય કાઢવો), and ends with advice.",
    "use": [
     "અઘરું",
@@ -1599,8 +1599,8 @@ export const EXT_ADV_GU = advBlock('gu', 25, [
     "મર્યાદા"
    ],
    "model": [
-    "નવું કામ શીખવું સરળ નથી. શરૂઆતમાં બધું સમજવું અઘરું છે. મારા માટે રોજ થોડો સમય કાઢવો સૌથી મહત્વપૂર્ણ છે. તમારી મર્યાદા જાણવી પણ જરૂરી છે. તેથી ચિંતા ન કરો.",
-    "The model varies the agreement of the verbal noun (શીખવું, સમય કાઢવો, મર્યાદા જાણવી) and closes with advice."
+    "નવું કામ શીખવું સરળ નથી, પણ તેમાં ઘણી મજા છે. ગયા વર્ષે મેં ગિટાર શીખવાનું શરૂ કર્યું. વીડિયો જોવા સરળ હતા, પરંતુ શરૂઆતમાં બધું સમજવું અઘરું હતું. મારા માટે રોજ થોડો સમય કાઢવો સૌથી મહત્વપૂર્ણ છે. મને લાગે છે કે અઠવાડિયામાં એક વાર ત્રણ કલાક બેસવા કરતાં રોજ વીસ મિનિટ બેસવું વધારે સારું છે. ભૂલો કરવી પણ જરૂરી છે, કારણ કે આપણે ભૂલોમાંથી જ શીખીએ છીએ. તમારી મર્યાદા જાણવી પણ જરૂરી છે: એક મહિનામાં બધું શીખવું શક્ય નથી. બીજા લોકો તમારા કરતાં ઝડપથી શીખે, તો દુઃખી થવું યોગ્ય નથી. મદદ માંગવી ક્યારેક અઘરી લાગે છે, પણ સારા શિક્ષકની સલાહ લેવી ખૂબ ઉપયોગી છે. તેથી ચિંતા ન કરો. રોજ થોડો અભ્યાસ કરો અને ધીરજ રાખો.",
+    "The model varies the agreement of the verbal noun (શીખવું, સમય કાઢવો, વીડિયો જોવા, મર્યાદા જાણવી, ભૂલો કરવી), gives reasons and closes with advice."
    ]
   }
  }

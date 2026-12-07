@@ -201,14 +201,14 @@ export const EXT_ADV_TR_4 = advBlock('tr', 40, [
    ]
   },
   "writing": {
-   "prompt": "Write four to six sentences: tell a stranger you want to help them and ask when it would be convenient for them (siz forms), then tell a friend you have seen them with him and ask whether Tom told them where he was going (sen forms).",
+   "prompt": "Write 100–130 words in two parts: tell a stranger you want to help them and ask when it would be convenient for them (siz forms), then tell a friend you have seen them with him and ask whether Tom told them where he was going (sen forms).",
    "sub": "Stranger part uses siz, size, sizin; friend part uses sana, seni; no mixing.",
    "use": [
     "uygun"
    ],
    "model": [
-    "Size yardım etmek istiyorum. Ne zaman sizin için uygun olurdu? Seni onunla birlikte gördüm. Tom sana nereye gittiğini söyledi mi? Tom sizin için bir hediye bıraktı.",
-    "I want to help you. When would it be convenient for you? I've seen you with him. Did Tom tell you where he was going? Tom left a gift for you. (The model gives the stranger siz forms and the friend sen forms)"
+    "İyi günler, hanımefendi. Ben üst katta oturuyorum. Bugün taşındığınızı gördüm ve size yardım etmek istiyorum. Bu büyük dolabı tek başınıza taşıyamazsınız. Ne zaman sizin için uygun olurdu? Ben saat beşten sonra evdeyim, ama isterseniz yarın sabah da gelebilirim. Telefon numaramı size yazayım, karar verince beni ararsınız. – Selam Ayşe! Tom'u arıyorum. Dün akşam seni onunla birlikte gördüm. Sana seslendim ama beni duymadın. Bu sabah Tom işe gelmedi, telefonu da kapalı. Annesi onu çok merak ediyor. Tom sana nereye gittiğini söyledi mi? Belki sana bir şey anlatmıştır, çünkü en çok sana güveniyor. Bir haber alırsan beni hemen ara, olur mu? Ben bu akşam evdeyim. İstersen sen de gel, sana çay yaparım ve onu birlikte bekleriz.",
+    "First the words to a new neighbour the speaker does not know (size, sizin için, isterseniz), then a message to a friend (seni, sana, istersen). The dash marks the change; the two forms of address are never mixed."
    ]
   },
   "situations": [
@@ -502,15 +502,15 @@ export const EXT_ADV_TR_4 = advBlock('tr', 40, [
    ]
   },
   "writing": {
-   "prompt": "Write four to six sentences: ask a friend to help and to open the door (informal), then ask a stranger politely to help you and to repeat something.",
+   "prompt": "Write 100–130 words in two parts: ask a friend to help and to open the door (informal), then ask a stranger politely to help you and to repeat something.",
    "sub": "Friend part uses eder misin or a bare command; stranger part uses eder misiniz; no mixing.",
    "use": [
     "tekrar",
     "kapıyı"
    ],
    "model": [
-    "Yardım eder misin, lütfen? Lütfen benim için kapıyı aç. Lütfen bize yardım eder misiniz? Lütfen bunu tekrar eder misiniz?",
-    "Can you help, please? Please open the door for me. Would you please help us? Would you repeat that, please? (The model gives the friend informal forms and the stranger eder misiniz)"
+    "Selam Ali, ben geldim, aşağıdayım! Elimde iki ağır çanta var, anahtarımı da evde unutmuşum. Lütfen benim için kapıyı aç. Sonra aşağı inip bana yardım eder misin? Şu küçük çantayı sen al, ama dikkat et, yumurtalar onun içinde. Hadi, çabuk ol, yağmur başladı! – Affedersiniz, beyefendi, bir dakikanızı alabilir miyim? Arkadaşımla birlikte eczaneyi arıyoruz, ama biz de burada yabancıyız. Lütfen bize yardım eder misiniz? Çok teşekkür ederim, ancak arabaların gürültüsünden son söylediğinizi duyamadım. Zahmet olmazsa bunu tekrar eder misiniz? Anladım, demek ki köprüden sonra sola dönüyoruz. Rica etsem yolu haritada da gösterir misiniz? Harika, eczane buraya çok yakınmış. Çok naziksiniz, size ne kadar teşekkür etsek azdır. İyi günler dilerim, efendim.",
+    "First a friend on the entry phone (aç, yardım eder misin, dikkat et), then a stranger in the street (yardım eder misiniz, tekrar eder misiniz, softened with zahmet olmazsa and rica etsem). The dash marks the change; the stranger’s answers are left out."
    ]
   },
   "situations": [

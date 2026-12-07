@@ -785,8 +785,8 @@ export const EXT_ADV_CA_4 = advBlock('ca', 55, [
     "admiració"
    ],
    "model": [
-    "Tinc un amic que els coneix. La noia que toca el piano és ma germana. És una dona que mereix admiració. Jo sóc qui paga totes les factures. Aquest és el bolígraf que vaig perdre ahir.",
-    "Every sentence adds information after a noun with que or qui, and que is never dropped."
+    "Hola i benvinguda! Visc aquí amb ma germana i un amic. La noia que toca el piano cada tarda és ma germana. És una dona que mereix admiració, perquè també treballa de nit. L'amic que viu amb nosaltres fa el sopar, però jo sóc qui paga totes les factures. Ahir vaig perdre a l'escala un bolígraf que m'agrada molt. Si el trobes, truca a la porta, si us plau. Això és tot el que et volia dir!",
+    "The que clauses add information after a noun, jo sóc qui picks out one person, tot el que closes the note, and que is never dropped."
    ]
   }
  },
@@ -1247,7 +1247,7 @@ export const EXT_ADV_CA_4 = advBlock('ca', 55, [
    ]
   },
   "writing": {
-   "prompt": "Write a short paragraph for a school newsletter explaining what students are allowed to use in tests and what modern tools allow learners to do.",
+   "prompt": "Write a short paragraph (70–100 words) for a school newsletter explaining what students are allowed to use in tests and what modern tools allow learners to do.",
    "sub": "One impersonal permission with se us permet, one permet que + subjunctive, and one permet + infinitive.",
    "use": [
     "permet",
@@ -1255,7 +1255,7 @@ export const EXT_ADV_CA_4 = advBlock('ca', 55, [
     "alumnes"
    ],
    "model": [
-    "Se us permet consultar un diccionari mentre feu la prova. Això permet que els alumnes treballin al seu propi ritme i que controlin del ritme de la informació instructiva. L'ús d'internet i del World Wide Web permet als estudiants de tenir accés a la informació tothora.",
+    "Se us permet consultar un diccionari mentre feu la prova, però no podeu fer servir el telèfon ni parlar amb els companys. Si acabeu abans d'hora, podeu sortir de l'aula en silenci. Fora dels exàmens, les eines modernes ofereixen moltes possibilitats. Internet permet als estudiants de tenir accés a la informació tothora, i els cursos en línia permeten que els alumnes treballin al seu propi ritme i que repeteixin les lliçons difícils. Tot i així, cap eina no permet aprendre sense esforç.",
     "It uses permetre three ways: impersonal se, que + subjunctive, and a person + infinitive."
    ]
   }
@@ -1667,7 +1667,7 @@ export const EXT_ADV_CA_4 = advBlock('ca', 55, [
    ]
   },
   "writing": {
-   "prompt": "Write a short argued paragraph about whether knowing one language makes it unnecessary to study a related one. Use at least three signposts.",
+   "prompt": "Write a short argued paragraph (100–130 words) about whether knowing one language makes it unnecessary to study a related one. Use at least three signposts.",
    "sub": "A claim, a turn with ara bé, a stronger point with de fet, and a conclusion with en conseqüència.",
    "use": [
     "ara bé",
@@ -1675,8 +1675,8 @@ export const EXT_ADV_CA_4 = advBlock('ca', 55, [
     "en conseqüència"
    ],
    "model": [
-    "És útil saber parlar francès a París. Ara bé, les persones que saben parlar una mica de castellà poden concloure precipitadament que el portuguès s'hi assembla tant que no cal estudiar-lo per separat. De fet, això no és cert. En conseqüència, has de començar a veure les coses des d'altres punts de vista.",
-    "Each sentence opens with a marker that tells the reader how it relates to the one before."
+    "Saber una llengua ajuda a entendre'n una altra de la mateixa família: qui parla francès, per exemple, pot reconèixer moltes paraules en un diari italià. Ara bé, les persones que saben parlar una mica de castellà poden concloure precipitadament que el portuguès s'hi assembla tant que no cal estudiar-lo per separat. De fet, això no és cert. Moltes paraules s'escriuen gairebé igual, però la pronunciació és molt diferent, i n'hi ha que semblen les mateixes i volen dir una altra cosa. En canvi, qui estudia el portuguès des del principi aprèn a veure aquestes diferències i comet menys errors. En conseqüència, conèixer una llengua semblant pot estalviar-nos temps, però no ens estalvia pas l'estudi.",
+    "The markers tell the reader how each step relates to the one before: ara bé turns, de fet corrects, en canvi contrasts and en conseqüència concludes."
    ]
   }
  },

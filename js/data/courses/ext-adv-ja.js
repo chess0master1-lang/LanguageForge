@@ -402,8 +402,8 @@ export const EXT_ADV_JA = advBlock('ja', 27, [
     "書物"
    ],
    "model": [
-    "一つの技術を身につけるだけでも、大変な忍耐と、努力が必要です。英語を話すときに間違う事を恐れてはいけません。私達は書物から大きな楽しみを得ることができる。私の特技は、いつでもどこでも誰とでも友達になれちゃうことなの。",
-    "The model moves from the demands of learning to mistakes, enjoyment and a personal ability, keeping each action phrase intact."
+    "一つの技術を身につけるだけでも、大変な忍耐と努力が必要です。例えば、英語を上手に話すことは、一日や二日でできることではありません。毎日少しずつ練習することが大切です。もちろん、間違うこともあります。しかし、英語を話すときに間違う事を恐れてはいけません。間違いに気づくことは、上達するための第一歩だからです。そして、勉強は苦しいことばかりではありません。私達は書物から大きな楽しみを得ることができます。昨日は読めなかった文が今日は読めるということが、私の一番の喜びです。",
+    "The model moves from the demands of learning to mistakes and then to enjoyment; 話すこと, 間違う事 and 気づくこと turn each action into a subject or an object, and the polite style is kept throughout."
    ]
   }
  },
@@ -1013,8 +1013,8 @@ export const EXT_ADV_JA = advBlock('ja', 27, [
     "悟った"
    ],
    "model": [
-    "彼らが最終契約について協議している際、ある裏工作が進んでいた。賄賂が渡されたのだ。彼にとって、飢えというのは抽象的な概念であった。彼には常に十分な食料があったからだ。そのとき初めてそれを悟った。",
-    "The five-sentence model moves from concealed events to an explanation of a viewpoint and ends with a retrospective realization."
+    "彼らが最終契約について協議している際、ある裏工作が進んでいた。会議室では、誰もが笑顔で数字の話をしていた。私もその場にいて、契約は公正に決まるものだと信じていた。ところが、その裏で賄賂が渡されていたのだ。受け取ったのは、貧しい村へ食料を送る仕事の責任者だった。契約の後、村に届く食料は半分に減ったが、彼は平気な顔をしていた。彼にとって、飢えというのは抽象的な概念であった。彼には常に十分な食料があったからだ。数か月後、私は村を訪れ、空の茶碗を持った子供たちに会った。あの会議室の笑顔が何を隠していたのか。そのとき初めて、私はそれを悟った。",
+    "The scene in the past (進んでいた, 信じていた) is followed by disclosure with のだ and the explanation with からだ; そのとき初めて marks the late recognition. The story is invented."
    ]
   }
  },
@@ -1659,8 +1659,8 @@ export const EXT_ADV_JA = advBlock('ja', 27, [
     "抽象的な概念"
    ],
    "model": [
-    "多くの消費者が遺伝子組み換え食品の健康リスクについて懸念を示している。医療専門用語に馴染みのない方のために付け加えると、感染性と伝染性という言葉は、異なる意味を持っています。彼にとって、飢えというのは抽象的な概念であった。彼には常に十分な食料があったからだ。",
-    "The four-sentence model names a reader concern, flags a terminology distinction, and illustrates a viewpoint without inventing medical definitions."
+    "専門家の説明が、一般の読者にうまく伝わらないことがあります。例えば、多くの消費者が遺伝子組み換え食品の健康リスクについて懸念を示していますが、専門用語ばかりの説明では、その不安に答えることはできません。医療専門用語に馴染みのない方のために付け加えると、感染性と伝染性という言葉は、異なる意味を持っています。ここで述べているのは、意味が違うということだけで、それぞれの定義ではありません。また、同じ言葉でも、経験によって受け取り方が変わります。ある人にとって、飢えというのは抽象的な概念でした。彼には常に十分な食料があったからです。ですから、説明するときは、言葉の意味だけでなく、相手の経験も考える必要があります。",
+    "The model names the readers, flags that two terms differ while saying openly that this is not a definition, and gives the hunger example as one person’s viewpoint with its reason."
    ]
   }
  }

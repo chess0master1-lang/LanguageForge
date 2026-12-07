@@ -291,7 +291,7 @@ export const EXT_ADV_DE_5 = advBlock('de', 51, [
    ]
   },
   "writing": {
-   "prompt": "Write an email to a hotel (about 80 words). Ask for a room, say how long you will be there, say when you last stayed there, and ask about breakfast.",
+   "prompt": "Write an email to a hotel (6–8 sentences). Ask for a room, say how long you will be there, say when you last stayed there, and ask about breakfast.",
    "sub": "A greeting, the kind of room, the length of the stay with für, one sentence with vor (ago), one with seit, and a question about breakfast, all with Sie.",
    "use": [
     "ein Zimmer buchen",
@@ -299,7 +299,7 @@ export const EXT_ADV_DE_5 = advBlock('de', 51, [
     "im Preis enthalten"
    ],
    "model": [
-    "Guten Tag! Ich möchte ein Zimmer buchen. Ich komme am Freitag und bin für zwei Nächte in Hamburg. Vor einem Jahr war ich schon einmal in Ihrem Hotel, und mein Zimmer war sehr schön. Haben Sie ein Zimmer mit Dusche frei? Ist das Frühstück im Preis enthalten? Bitte schreiben Sie mir auf Deutsch, ich lerne es seit drei Jahren. Vielen Dank! Tom Miller",
+    "Guten Tag, ich möchte ein Zimmer buchen. Ich komme am Freitag und bin für zwei Nächte in Hamburg. Vor einem Jahr war ich schon einmal in Ihrem Hotel, und mein Zimmer war sehr schön. Haben Sie wieder ein Zimmer mit Dusche frei? Wie viel kostet es pro Nacht? Ist das Frühstück im Preis enthalten? Bitte schreiben Sie mir auf Deutsch, ich lerne es seit drei Jahren. Vielen Dank und freundliche Grüße, Tom Miller",
     "Uses für for the stay, vor for the last visit and seit for something still going on, and keeps Sie and Ihrem throughout."
    ]
   }
@@ -593,7 +593,7 @@ export const EXT_ADV_DE_5 = advBlock('de', 51, [
    ]
   },
   "writing": {
-   "prompt": "Your client’s plan has a serious problem. Write two short messages about it (80–150 words together): one to the client, Frau Schneider, and one to your colleague Tom, whom you call du.",
+   "prompt": "Your client’s plan has a serious problem. Write two short messages about it (100–130 words together): one to the client, Frau Schneider, and one to your colleague Tom, whom you call du.",
    "sub": "The same problem in two registers: softened bad news, a suggested change and a distanced request to the client; a frank opinion to Tom, followed by one tactful request.",
    "use": [
     "die Änderung",
@@ -601,7 +601,7 @@ export const EXT_ADV_DE_5 = advBlock('de', 51, [
     "unter uns"
    ],
    "model": [
-    "Sehr geehrte Frau Schneider, ich fürchte, dass Ihr Plan nicht funktionieren wird, weil wir zu wenig Zeit haben. Ich würde die folgende Änderung vorschlagen: Wir fangen erst im Mai an. Ich wäre Ihnen dankbar, wenn wir das Problem am Montag besprechen könnten. Mit freundlichen Grüßen, Maria Schmidt. – Hallo Tom, der Plan ist Mist, aber das muss unter uns bleiben. Es wäre mir lieber, wenn du in der Sitzung nichts dazu sagen würdest. Könntest du am Montag etwas früher kommen? Maria",
+    "Sehr geehrte Frau Schneider, vielen Dank für Ihren Plan, den wir gründlich geprüft haben. Ich fürchte allerdings, dass er in dieser Form nicht funktionieren wird, weil wir zu wenig Zeit haben. Ich würde daher die folgende Änderung vorschlagen: Wir fangen erst im Mai an. Ich wäre Ihnen dankbar, wenn wir das Problem am Montag besprechen könnten. Mit freundlichen Grüßen, Maria Schmidt. – Hallo Tom, der Plan ist Mist, aber das muss unter uns bleiben. Bis März schaffen wir das nie, das weißt du so gut wie ich. Frau Schneider habe ich es etwas netter gesagt. Es wäre mir lieber, wenn du in der Sitzung nichts dazu sagen würdest. Könntest du am Montag etwas früher kommen? Maria",
     "Gives the client the verdict as a fear and a suggestion, tells Tom bluntly, then turns tactful with him as well, without leaving du."
    ]
   },

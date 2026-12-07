@@ -621,7 +621,7 @@ export const EXT_ADV_XH_2 = advBlock('xh', 32, [
    ]
   },
   "writing": {
-   "prompt": "Write a short report in Xhosa of four or five sentences that describes a change in numbers: say that a number has decreased, that something has grown by a given factor and that a figure is expected to rise. Use the agreement patterns from this unit and give at least one exact figure.",
+   "prompt": "Write a short report in Xhosa (120–150 words) that describes a change in numbers: say that a number has decreased, that something has grown by a given factor and that a figure is expected to rise. Use the agreement patterns from this unit and give at least one exact figure.",
    "sub": "One sentence with lihlile, one with lukhule ngokuphindwe ka-, one with ubuncinci and kulindeleke ukuba linyuke, each with the correct agreement.",
    "use": [
     "inani",
@@ -629,8 +629,8 @@ export const EXT_ADV_XH_2 = advBlock('xh', 32, [
     "kulindeleke"
    ],
    "model": [
-    "Inani labantu abatsha abafunda izibalo lihlile. Ukusukela ngoko, ubungakanani boqoqosho lwase China lukhule ngokuphindwe ka-90. Inani lokufa liyi-15 ubuncinci, nani elo kulindeleke ukuba linyuke.",
-    "The model gives three precise statements: a fall with lihlile, a growth factor with lukhule, and an expected rise with kulindeleke."
+    "Le yingxelo emfutshane malunga nabafundi besikolo sethu. Inani labantu abatsha abafunda izibalo lihlile. Ngo-2020, abafundi abayi-200 babefunda izibalo, kodwa ngoku bayi-150 kuphela. Oku kuthetha ukuba inani labo lihlile ngeepesenti ezingama-25. Ootitshala bathi abafundi abaninzi bacinga ukuba ukufunda izibalo kunzima kakhulu. Kodwa kukho nento entle. Ukusukela ngo-2020, uluhlu lwabafundi abafunda ngeekhompyutha lukhule ngokuphindwe ka-3. Inani labo liyi-60 ubuncinci, nani elo kulindeleke ukuba linyuke kunyaka ozayo. Abafundi bathi bathanda ezi zifundo kuba bafuna ukufumana umsebenzi olungileyo. Utitshala wezibalo ufuna ukuba abafundi abaninzi bafunde izibalo kwakhona. Ngenxa yoko, uza kuba neklasi entsha ngoLwesithathu ngokuhlwa. Abafundi abadala baza kunceda abancinci, kwaye akukho mntu uza kuhlawula. Abazali nabo banokunceda abantwana babo ekhaya. Kulindeleke ukuba inani labantu abafunda izibalo linyuke kwakhona. Ekupheleni konyaka siza kubhala enye ingxelo.",
+    "The verb agrees with its subject each time: inani … lihlile, uluhlu … lukhule, inani … linyuke. The school and all its figures are invented for the exercise."
    ]
   }
  }

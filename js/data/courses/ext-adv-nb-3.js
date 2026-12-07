@@ -218,14 +218,14 @@ export const EXT_ADV_NB_3 = advBlock('nb', 43, [
    ]
   },
   "writing": {
-   "prompt": "Write a short message with three parts: a direct instruction for a customer about the firmware, a softened suggestion for a friend about Tom, and a mild piece of advice about choosing an airline. Use only patterns of this unit and let the choice between må, kanskje and bør show whom you address.",
+   "prompt": "Write a short message (70–100 words) with three parts: a direct instruction for a customer about the firmware, a softened suggestion for a friend about Tom, and a mild piece of advice about choosing an airline. Use the patterns of this unit and let the choice between må, kanskje and bør show whom you address.",
    "sub": "A good answer uses må du for the customer, kanskje du skal for the friend and du bør for the advice.",
    "use": [
     "oppgradere",
     "kanskje"
    ],
    "model": [
-    "For å oppgradere fastvaren, må du gå til nedlastingssiden og laste ned siste versjon. Kanskje du bare skal gi Tom sparken. Du bør være nøye når du velger dine Frequent Flyer- flyselskap i en allianse.",
+    "Kjære kunde! For å oppgradere fastvaren må du gå til nedlastingssiden og laste ned siste versjon. Deretter må du starte maskinen på nytt. Du må ikke slå av strømmen før alt er ferdig. Hei, Anna! Jeg har tenkt på det du fortalte om Tom. Kanskje du bare skal gi ham sparken. Eller kanskje du skal snakke med ham én gang til først? Og så et lite råd før du reiser: Du bør være nøye når du velger flyselskap. Du bør sammenligne prisene og sjekke hvor mye bagasje du kan ta med.",
     "The model goes from a direct step through a softened suggestion to mild advice."
    ]
   },

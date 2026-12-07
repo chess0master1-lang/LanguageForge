@@ -1005,7 +1005,7 @@ export const EXT_ADV_AF_4 = advBlock('af', 39, [
     "gesondheid"
    ],
    "model": [
-    "Ek bekommer my oor jou gesondheid. Jy werk elke dag tot laat, en jy slaap te min. Jy hoef nie alles alleen te doen nie. Jy moes al lank gelede vir jou baas gesê het dat jy moeg is. Jy behoort môre met hom te praat. As hy nie wil luister nie, moet jy eerder 'n ander werk soek. Bel my as jy hulp nodig het.",
+    "Ek bekommer my oor jou gesondheid. Jy werk elke dag tot laat, en jy slaap te min. Jy hoef nie alles alleen te doen nie. Jy moes al lank gelede vir jou baas gesê het dat jy moeg is. Jy behoort môre met hom te praat, en jy behoort vanaand vroeg te gaan slaap. Jy hoef ook nie elke naweek te werk nie. As hy nie wil luister nie, moet jy eerder 'n ander werk soek. Bel my as jy hulp nodig het.",
     "Moves from concern to advice, using hoef nie, moes … het, behoort te and moet eerder once each."
    ]
   }
@@ -1503,8 +1503,8 @@ export const EXT_ADV_AF_4 = advBlock('af', 39, [
     "suiker"
    ],
    "model": [
-    "Wil jy tee maak? Jy moet eers die ketel vol water maak. Daarna word die ketel aangeskakel. Wanneer die water kook, word dit in 'n koppie gegooi. Laat die tee dan 'n paar minute staan. As jy wil, kan jy melk en suiker in die koppie gooi. Uiteindelik is die tee gereed, en al wat jy nog moet doen, is om dit te drink.",
-    "Each step opens with a time word, and the verb follows it directly; word and a participle keep the focus on the tea."
+    "Wil jy tee maak? Jy moet eers die ketel vol water maak. Daarna word die ketel aangeskakel. Sit intussen 'n teesakkie in 'n koppie. Wanneer die water kook, word dit in die koppie gegooi. Wees versigtig, want die water is baie warm. Laat die tee dan 'n paar minute staan en haal die teesakkie uit. As jy wil, kan jy melk en suiker in die koppie gooi. Uiteindelik is die tee gereed, en al wat jy nog moet doen, is om dit te drink.",
+    "Time words such as eers, daarna and dan keep the steps in order; word and a participle keep the focus on the tea."
    ]
   }
  },
@@ -3380,7 +3380,7 @@ export const EXT_ADV_AF_4 = advBlock('af', 39, [
    ]
   },
   "writing": {
-   "prompt": "You stayed in a hotel and several things went wrong. Write a tactful letter of complaint of 100 to 150 words to the manager. Understate two faults, state one point firmly and mention one thing that was good.",
+   "prompt": "You stayed in a hotel and several things went wrong. Write a tactful letter of complaint of 100 to 130 words to the manager. Understate two faults, state one point firmly and mention one thing that was good.",
    "sub": "Addresses the manager with u, understates with nogal, nie so … nie or 'n bietjie te, and makes one firm point.",
    "use": [
     "diens",
@@ -3388,8 +3388,8 @@ export const EXT_ADV_AF_4 = advBlock('af', 39, [
     "ongelukkig"
    ],
    "model": [
-    "Ek skryf aan u oor my verblyf in u hotel. Ek is jammer om te sê, maar die diens was nie so goed nie. Die kamer was nogal klein en die water was 'n bietjie te koud. Ongelukkig is my kredietkaart ook twee keer geweier. Ek wil dit duidelik stel dat dit nie is wat ek van so 'n goeie hotel verwag nie. Die kelner was egter baie hoflik, en ek was tevrede met die ontbyt.",
-    "Keeps u throughout, softens each fault, makes one firm point and ends with fair praise."
+    "Geagte bestuurder, ek skryf aan u oor my verblyf in u hotel verlede naweek. Ek is jammer om te sê, maar die diens was nie so goed nie. Die kamer was nogal klein en die water was 'n bietjie te koud. Ongelukkig is my kredietkaart ook twee keer geweier, en ek moes in die reën na 'n bank gaan soek. Ek wil dit duidelik stel dat dit nie is wat ek van so 'n goeie hotel verwag nie. Die kelner was egter baie hoflik, en ek was tevrede met die ontbyt. Ek sal dit waardeer as u my kan laat weet wat u aan die probleme gaan doen. Vriendelike groete, Anna Smit",
+    "Keeps u throughout, softens each fault, makes one firm point, adds fair praise and ends with a polite request."
    ]
   }
  }

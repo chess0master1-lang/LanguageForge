@@ -916,7 +916,7 @@ export const EXT_ADV_AF_2 = advBlock('af', 34, [
    ]
   },
   "writing": {
-   "prompt": "Write four or five sentences in Afrikaans reporting a rumour without vouching for it: say that it appears someone knows a secret, that it seems a phone credit has run out, that a man allegedly drove into a crowd, and that perhaps it is true.",
+   "prompt": "Write a short text (100–130 words) in Afrikaans reporting rumours without vouching for them: say that it appears someone knows a secret, that it seems a phone credit has run out, that a man allegedly drove into a crowd, and that perhaps it is true.",
    "sub": "Uses dit blyk dat, dit wil voorkom asof and na beweringe, then ends with a hedge.",
    "use": [
     "blyk",
@@ -924,8 +924,8 @@ export const EXT_ADV_AF_2 = advBlock('af', 34, [
     "krediet"
    ],
    "model": [
-    "Dit blyk dat hy die geheim ken. Dit wil voorkom asof die krediet vir my voorafbetaalde foon opgebruik is. Die man het na beweringe met ‘n drie-wiel voertuig, gewapen met plofstof, in ‘n skare in bestuur. Miskien is dit waar.",
-    "The model attributes each claim with a distancing frame and ends with a hedge."
+    "Daar is vandag baie stories in ons straat, en ek weet nie of hulle waar is nie. Dit blyk dat ons buurman die geheim van die verlore geld ken, maar hy wil niks sê nie. Ek wou hom bel om hom daaroor te vra. Dit wil egter voorkom asof die krediet vir my voorafbetaalde foon opgebruik is. Volgens 'n ander gerug het 'n man gisteraand na beweringe met sy motor in 'n skare ingery. Daar word gesê dat niemand ernstig beseer is nie, maar die polisie het dit nog nie bevestig nie. Die man het glo beheer oor sy motor verloor. Miskien is dit waar, maar miskien is dit net 'n storie. Ek sal eers môre se koerant lees voordat ek iets glo.",
+    "The model attributes each claim with a distancing frame (dit blyk dat, dit wil voorkom asof, na beweringe, daar word gesê, glo) and ends with a hedge. The rumours are invented."
    ]
   }
  }

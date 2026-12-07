@@ -1550,7 +1550,7 @@ export const EXT_ADV_YUE = advBlock('yue', 26, [
    ]
   },
   "writing": {
-   "prompt": "Write about a plan that went wrong. Say what you had meant to do, what happened instead, what you wish had been different and what you wish for now.",
+   "prompt": "Write about a plan that went wrong (100–130 words, about 150–195 characters). Say what you had meant to do, what happened instead, what you wish had been different and what you wish for now.",
    "sub": "Uses 本來…點知 for plan versus outcome, 就好喇 for wishes about past and present, and 後悔 for regret.",
    "use": [
     "本來",
@@ -1558,7 +1558,7 @@ export const EXT_ADV_YUE = advBlock('yue', 26, [
     "後悔"
    ],
    "model": [
-    "阿Tom本來諗住朝頭早早啲出發，點知瞓過咗龍。我哋急急腳趕咗去機場，但係班機已經走咗。如果我早啲知道就好喇。我好後悔。你早啲嚟就好喇。我好想你依家喺度陪我。如果你喺我身邊就好喇。",
+    "我同阿Tom本來諗住上個禮拜一齊去日本旅行。我哋打算早啲出發，點知阿Tom瞓過咗龍，我又搵唔到我本護照。我哋急急腳趕咗去機場，但係班機已經走咗。我哋冇去到日本，最後返咗屋企，真係好失望。我好後悔冇打電話叫佢起身。如果我早啲打電話俾佢就好喇。如果我哋早啲出門口就好喇。我依家喺公司做嘢，出面落緊大雨。如果我依家喺日本就好喇。我下次一定會早啲起身，唔會再遲到。",
     "Moves from the failed plan to a past regret and then to a present wish, using time words to keep them apart."
    ]
   }

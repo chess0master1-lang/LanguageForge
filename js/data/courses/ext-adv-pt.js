@@ -236,7 +236,7 @@ export const EXT_ADV_PT = advBlock('pt', 29, [
     "nem mesmo"
    ],
    "model": [
-    "Eu acabei de chegar a Lisboa. Já tinha comido antes de sair, então estou bem. Ainda não vi a casa dos pais do meu amigo. Tom tem estudado muito, mas nós nem mesmo tentamos falar francês. Quando foi a última vez que você viu o Tom?",
+    "Oi, Ana! Acabei de chegar a Lisboa e estou cansado, mas feliz. Já tinha comido antes de sair, então não preciso jantar agora. Ainda não vi a casa dos pais do meu amigo, mas vou lá amanhã. O Tom tem estudado francês todos os dias. Eu nem mesmo abri o livro esta semana! E você, já terminou o seu trabalho? Quando foi a última vez que você viajou?",
     "The model places each event in time with acabei de, já tinha comido, ainda não and tem estudado."
    ]
   }
@@ -704,7 +704,7 @@ export const EXT_ADV_PT = advBlock('pt', 29, [
     "implorou"
    ],
    "model": [
-    "Antes do exame, meu professor me disse para estudar bastante. Ele me disse: “Estude bastante que você passará no teste.” Minha mãe implorou para que eu dormisse cedo. Meu amigo me disse para não beber café à noite. Ninguém me forçou a estudar, mas eu terminei tudo a tempo.",
+    "Antes do exame, todo mundo quis me ajudar. Meu professor me disse para estudar bastante e para ler cada pergunta duas vezes. Ele sempre repetia: “Estude bastante que você passará no teste.” Minha mãe implorou para que eu dormisse cedo, e meu amigo Tom me disse para não beber café à noite. Meu pai só pediu que eu ficasse calmo. Ninguém me forçou a estudar, e meus pais até me deixaram sair no sábado. No dia do exame, eu estava tranquilo e terminei tudo a tempo.",
     "The model mixes a report with dizer para, a direct quotation, and implorar para que + imperfect subjunctive."
    ]
   }
@@ -1179,8 +1179,8 @@ export const EXT_ADV_PT = advBlock('pt', 29, [
     "sobretudo"
    ],
    "model": [
-    "Primeiro de tudo, o lago é importante para todos nós. Como resultado da poluição, o lago está sem qualquer forma de vida. Além disso, os turistas não vêm mais à cidade. Sobretudo, temos que proteger a saúde das crianças. Finalmente, peço à câmara municipal que tome uma decisão agora.",
-    "The model gives each sentence one job and signals it with a connector: opening, cause, addition, highlight and closing request."
+    "Primeiro de tudo, o lago é importante para todos nós e a cidade tem o dever de protegê-lo. Como resultado da poluição, a água está escura e já quase não se veem peixes. Além disso, os turistas não vêm mais à cidade, e os restaurantes e hotéis perdem clientes a cada verão. Há quem diga que limpar o lago custa caro demais. No entanto, não fazer nada vai custar ainda mais. Sobretudo, temos que proteger a saúde das crianças, que sempre nadaram ali e agora só podem olhar a água de longe. Finalmente, peço à câmara municipal que proíba o despejo de lixo no lago e que tome uma decisão antes do próximo verão.",
+    "The model signals each step with a connector: opening, cause, addition, an objection answered with no entanto, highlight and closing request. The town and its lake are invented."
    ]
   }
  },
@@ -1405,8 +1405,8 @@ export const EXT_ADV_PT = advBlock('pt', 29, [
     "deliráveis"
    ],
    "model": [
-    "Sede amigáveis quer dizer sejam amigáveis. Sabeis ler? quer dizer vocês sabem ler? Vós deliráveis quer dizer vocês estavam delirando. Hoje usamos vocês, mas é bom reconhecer vós quando lemos textos antigos.",
-    "The model pairs each vós form with its vocês equivalent and closes with when the older forms matter."
+    "No texto que você encontrou há três formas de vós que hoje quase ninguém usa quando fala. “Sede amigáveis” não tem nada a ver com a sede de quem quer beber água: é o imperativo do verbo ser, e hoje dizemos “sejam amigáveis”. “Sabeis ler?” é uma pergunta no presente; atualmente perguntamos “vocês sabem ler?”. Por fim, “vós deliráveis” está no imperfeito e quer dizer “vocês deliravam” ou, numa conversa, “vocês estavam delirando”. Como você vê, o sentido não muda; o que muda é o pronome e, com ele, o verbo. Não é preciso falar assim, mas convém reconhecer essas formas, pois elas ainda aparecem em orações, na poesia e em muitos textos antigos.",
+    "The model pairs each vós form with its vocês equivalent, names the tense or mood, and closes with when the older forms matter."
    ]
   }
  },

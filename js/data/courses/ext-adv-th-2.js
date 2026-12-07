@@ -228,7 +228,7 @@ export const EXT_ADV_TH_2 = advBlock('th', 36, [
    ]
   },
   "writing": {
-   "prompt": "Write four to six short sentences describing a car and a building: say its colour and its size. Use สี, แดง and ใหญ่ as in the unit. Aim for 80 to 150 words if you can add your own attested sentences.",
+   "prompt": "Write six to eight short sentences describing a car and a building: say the colour and the size of each. Use สี, แดง and ใหญ่ as in the unit.",
    "sub": "A good answer says what colour it is with มันเป็นสี … and uses an adjective after the noun, with มาก or เกินไป.",
    "use": [
     "แดง",
@@ -236,8 +236,8 @@ export const EXT_ADV_TH_2 = advBlock('th', 36, [
     "ขาว"
    ],
    "model": [
-    "ฉันมีรถคันใหม่ มันเป็นสีแดง รถมีสีน้ำเงิน มันเป็นสีขาว ตึกนี้ใหญ่มาก พ่อของคุณสูง",
-    "The model gives a colour with สี and a size with ใหญ่ and สูง, always after the noun."
+    "ฉันมีรถคันใหม่ มันเป็นสีแดง รถของฉันเล็กแต่สวยมาก รถของพ่อมีสีน้ำเงิน มันใหญ่เกินไปสำหรับฉัน ฉันทำงานในตึกสีขาว ตึกนี้ใหญ่มาก ประตูของตึกเป็นสีดำ",
+    "The model gives colours with สี (มันเป็นสีแดง, ตึกสีขาว) and sizes with เล็ก and ใหญ่, always after the noun, with มาก or เกินไป after the adjective."
    ]
   }
  },

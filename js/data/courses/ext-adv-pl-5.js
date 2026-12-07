@@ -270,7 +270,7 @@ export const EXT_ADV_PL_5 = advBlock('pl', 54, [
    ]
   },
   "writing": {
-   "prompt": "You missed two calls, one from a man at an office and one from your friend Tom. Write a short message to each of them (about 40–80 words in all).",
+   "prompt": "You missed two calls, one from a man at an office and one from your friend Tom. Write a short message to each of them (6–8 sentences in all).",
    "sub": "A formal message with pan and an informal one with ty verb forms; a thank-you; a question about calling.",
    "use": [
     "później",
@@ -278,7 +278,7 @@ export const EXT_ADV_PL_5 = advBlock('pl', 54, [
     "numer telefonu"
    ],
    "model": [
-    "Dzień dobry! Dziękuję, że pan zadzwonił. Nie było mnie w domu. Czy może pan zadzwonić później? Tu jest mój nowy numer telefonu. – Cześć, Tom! Przepraszam, zapomniałem komórki. Kiedy mogę do ciebie zadzwonić?",
+    "Dzień dobry! Dziękuję, że pan zadzwonił. Niestety nie było mnie w domu. Czy może pan zadzwonić później? Mój numer telefonu jest ten sam.\n\nCześć, Tom! Przepraszam, zapomniałem komórki. Kiedy mogę do ciebie zadzwonić?",
     "The two messages keep their registers apart: pan zadzwonił and może pan, then Cześć and do ciebie."
    ]
   },
@@ -574,7 +574,7 @@ export const EXT_ADV_PL_5 = advBlock('pl', 54, [
     "szkoda"
    ],
    "model": [
-    "Trzy lata temu skłamałam i do dzisiaj tego żałuję. Szkoda, że od razu nie powiedziałam mamie prawdy. Gdybym wtedy do niej zadzwoniła, sprawy inaczej by się potoczyły. Na szczęście mama dała mi jeszcze jedną szansę. Gdybym znowu była w takiej sytuacji, powiedziałabym jej wszystko.",
+    "Trzy lata temu skłamałam i do dzisiaj tego żałuję. Straciłam pracę, ale mówiłam mamie, że wszystko jest w porządku. Szkoda, że od razu nie powiedziałam jej prawdy. Gdybym wtedy do niej zadzwoniła, sprawy inaczej by się potoczyły: na pewno pomogłaby mi znaleźć coś nowego. Po dwóch miesiącach dowiedziała się o wszystkim od sąsiadki i było jej bardzo przykro. Na szczęście dała mi jeszcze jedną szansę. Gdybym znowu była w takiej sytuacji, powiedziałabym jej wszystko. Dzisiaj wiem, że kłamstwo boli dłużej niż prawda.",
     "A woman writes: the facts after szkoda stay in the ordinary past, and only the unreal clauses take gdyby and -by."
    ]
   }
@@ -2210,7 +2210,7 @@ export const EXT_ADV_PL_5 = advBlock('pl', 54, [
    ]
   },
   "writing": {
-   "prompt": "You bought a computer that stopped working, and the shop has not answered your messages. Write a formal complaint (100–150 words): the facts in order, your dissatisfaction, a fair concession and a precise request.",
+   "prompt": "You bought a computer that stopped working, and the shop has not answered your messages. Write a formal complaint (100–130 words): the facts in order, your dissatisfaction, a fair concession and a precise request.",
    "sub": "Prosiłbym or prosiłabym o with a noun, one phrase of dissatisfaction with the right case, a concession with jednak, ale or mimo że, and a firm closing request with the genitive.",
    "use": [
     "wyjaśnienie",
@@ -2218,8 +2218,8 @@ export const EXT_ADV_PL_5 = advBlock('pl', 54, [
     "wymienić"
    ],
    "model": [
-    "Piszę w sprawie komputera, który kupiłem w państwa sklepie w zeszłym tygodniu. Niestety już następnego dnia był zepsuty. Dwa razy prosiłem o kontakt telefoniczny, jednak nikt do mnie nie zadzwonił. Rozumiem, że mają państwo wielu klientów, ale jestem rozczarowany jakością obsługi. Prosiłbym o wyjaśnienie tej sprawy oraz o nowy komputer. Jeśli nie można go wymienić, chcę zwrotu pieniędzy.",
-    "The letter climbs step by step: facts, concession, polite request with prosiłbym o, and only then the direct chcę with the genitive."
+    "Szanowni Państwo,\n\npiszę w sprawie komputera, który kupiłem w Państwa sklepie 4 maja. Niestety już następnego dnia przestał działać: ekran jest czarny i komputer w ogóle się nie włącza. 6 maja wysłałem do Państwa pierwszą wiadomość, a trzy dni później drugą. Dwa razy prosiłem też o kontakt telefoniczny, jednak nikt do mnie nie zadzwonił. Rozumiem, że mają Państwo wielu klientów, ale jestem rozczarowany jakością obsługi. Komputer jest mi potrzebny do pracy, dlatego nie mogę dłużej czekać. Prosiłbym o wyjaśnienie tej sprawy oraz o nowy komputer tego samego typu. Jeśli nie można go wymienić, żądam zwrotu pieniędzy. Kopię paragonu dołączam do listu. Na odpowiedź czekam do 20 maja.\n\nZ poważaniem\nJan Nowak",
+    "The letter climbs step by step: facts, concession, polite request with prosiłbym o, and only then the firm żądam with the genitive. The name and dates are invented for the exercise."
    ]
   }
  },

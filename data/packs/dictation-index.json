@@ -53,6 +53,23 @@
 "audio": 140
 },
 {
+"code": "slr_da",
+"id": "da",
+"name": "Danish",
+"script": "Latn",
+"dir": "ltr",
+"bcp47": "da",
+"n": 142,
+"bands": {
+"A1": 32,
+"A2": 40,
+"B1": 40,
+"B2": 15,
+"C1": 15
+},
+"audio": 142
+},
+{
 "code": "slr_eu",
 "id": "eu",
 "name": "Basque",
@@ -68,6 +85,23 @@
 "C1": 1
 },
 "audio": 53
+},
+{
+"code": "slr_ga",
+"id": "ga",
+"name": "Irish",
+"script": "Latn",
+"dir": "ltr",
+"bcp47": "ga",
+"n": 66,
+"bands": {
+"A1": 21,
+"A2": 24,
+"B1": 21,
+"B2": 0,
+"C1": 0
+},
+"audio": 66
 },
 {
 "code": "slr_gl",
@@ -104,6 +138,23 @@
 "audio": 147
 },
 {
+"code": "slr_ha",
+"id": "ha",
+"name": "Hausa",
+"script": "Latn",
+"dir": "ltr",
+"bcp47": "ha",
+"n": 67,
+"bands": {
+"A1": 23,
+"A2": 24,
+"B1": 20,
+"B2": 0,
+"C1": 0
+},
+"audio": 67
+},
+{
 "code": "slr_hy",
 "id": "hy",
 "name": "Armenian",
@@ -119,6 +170,23 @@
 "C1": 15
 },
 "audio": 135
+},
+{
+"code": "slr_is",
+"id": "is",
+"name": "Icelandic",
+"script": "Latn",
+"dir": "ltr",
+"bcp47": "is",
+"n": 167,
+"bands": {
+"A1": 40,
+"A2": 40,
+"B1": 40,
+"B2": 27,
+"C1": 20
+},
+"audio": 167
 },
 {
 "code": "slr_jv",
@@ -189,6 +257,23 @@
 "audio": 70
 },
 {
+"code": "slr_lb",
+"id": "lb",
+"name": "Luxembourgish",
+"script": "Latn",
+"dir": "ltr",
+"bcp47": "lb",
+"n": 138,
+"bands": {
+"A1": 28,
+"A2": 40,
+"B1": 40,
+"B2": 15,
+"C1": 15
+},
+"audio": 138
+},
+{
 "code": "slr_ml",
 "id": "ml",
 "name": "Malayalam",
@@ -221,6 +306,23 @@
 "C1": 0
 },
 "audio": 135
+},
+{
+"code": "slr_nb",
+"id": "nb",
+"name": "Norwegian Bokmål",
+"script": "Latn",
+"dir": "ltr",
+"bcp47": "nb",
+"n": 142,
+"bands": {
+"A1": 32,
+"A2": 40,
+"B1": 40,
+"B2": 15,
+"C1": 15
+},
+"audio": 142
 },
 {
 "code": "slr_ne",
@@ -257,6 +359,23 @@
 "audio": 59
 },
 {
+"code": "slr_sl",
+"id": "sl",
+"name": "Slovenian",
+"script": "Latn",
+"dir": "ltr",
+"bcp47": "sl",
+"n": 68,
+"bands": {
+"A1": 22,
+"A2": 23,
+"B1": 23,
+"B2": 0,
+"C1": 0
+},
+"audio": 68
+},
+{
 "code": "slr_st",
 "id": "st",
 "name": "Sesotho",
@@ -289,6 +408,40 @@
 "C1": 1
 },
 "audio": 44
+},
+{
+"code": "slr_sv",
+"id": "sv",
+"name": "Swedish",
+"script": "Latn",
+"dir": "ltr",
+"bcp47": "sv",
+"n": 142,
+"bands": {
+"A1": 32,
+"A2": 40,
+"B1": 40,
+"B2": 15,
+"C1": 15
+},
+"audio": 142
+},
+{
+"code": "slr_sw",
+"id": "sw",
+"name": "Swahili",
+"script": "Latn",
+"dir": "ltr",
+"bcp47": "sw",
+"n": 67,
+"bands": {
+"A1": 22,
+"A2": 23,
+"B1": 22,
+"B2": 0,
+"C1": 0
+},
+"audio": 67
 },
 {
 "code": "slr_ta",
@@ -342,6 +495,40 @@
 "audio": 58
 },
 {
+"code": "slr_uk",
+"id": "uk",
+"name": "Ukrainian",
+"script": "Cyrl",
+"dir": "ltr",
+"bcp47": "uk",
+"n": 150,
+"bands": {
+"A1": 40,
+"A2": 40,
+"B1": 40,
+"B2": 15,
+"C1": 15
+},
+"audio": 150
+},
+{
+"code": "slr_vi",
+"id": "vi",
+"name": "Vietnamese",
+"script": "Latn",
+"dir": "ltr",
+"bcp47": "vi",
+"n": 150,
+"bands": {
+"A1": 40,
+"A2": 40,
+"B1": 40,
+"B2": 15,
+"C1": 15
+},
+"audio": 150
+},
+{
 "code": "slr_xh",
 "id": "xh",
 "name": "isiXhosa",
@@ -391,125 +578,6 @@
 "C1": 0
 },
 "audio": 39
-},
-{
-"code": "slr_da",
-"id": "da",
-"name": "Danish",
-"script": "Latn",
-"dir": "ltr",
-"bcp47": "da",
-"n": 142,
-"bands": {
-"A1": 32,
-"A2": 40,
-"B1": 40,
-"B2": 15,
-"C1": 15
-},
-"audio": 142
-},
-{
-"code": "slr_uk",
-"id": "uk",
-"name": "Ukrainian",
-"script": "Cyrl",
-"dir": "ltr",
-"bcp47": "uk",
-"n": 150,
-"bands": {
-"A1": 40,
-"A2": 40,
-"B1": 40,
-"B2": 15,
-"C1": 15
-},
-"audio": 150
-},
-{
-"code": "slr_vi",
-"id": "vi",
-"name": "Vietnamese",
-"script": "Latn",
-"dir": "ltr",
-"bcp47": "vi",
-"n": 150,
-"bands": {
-"A1": 40,
-"A2": 40,
-"B1": 40,
-"B2": 15,
-"C1": 15
-},
-"audio": 150
-},
-{
-"code": "slr_is",
-"id": "is",
-"name": "Icelandic",
-"script": "Latn",
-"dir": "ltr",
-"bcp47": "is",
-"n": 167,
-"bands": {
-"A1": 40,
-"A2": 40,
-"B1": 40,
-"B2": 27,
-"C1": 20
-},
-"audio": 167
-},
-{
-"code": "slr_lb",
-"id": "lb",
-"name": "Luxembourgish",
-"script": "Latn",
-"dir": "ltr",
-"bcp47": "lb",
-"n": 138,
-"bands": {
-"A1": 28,
-"A2": 40,
-"B1": 40,
-"B2": 15,
-"C1": 15
-},
-"audio": 138
-},
-{
-"code": "slr_sv",
-"id": "sv",
-"name": "Swedish",
-"script": "Latn",
-"dir": "ltr",
-"bcp47": "sv",
-"n": 142,
-"bands": {
-"A1": 32,
-"A2": 40,
-"B1": 40,
-"B2": 15,
-"C1": 15
-},
-"audio": 142
-},
-{
-"code": "slr_nb",
-"id": "nb",
-"name": "Norwegian Bokmål",
-"script": "Latn",
-"dir": "ltr",
-"bcp47": "nb",
-"n": 142,
-"bands": {
-"A1": 32,
-"A2": 40,
-"B1": 40,
-"B2": 15,
-"C1": 15
-},
-"audio": 142
 }
 ]
 }

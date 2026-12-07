@@ -875,7 +875,7 @@ export const EXT_ADV_CS_5 = advBlock('cs', 48, [
    ]
   },
   "writing": {
-   "prompt": "A rumour is going round your workplace that the company will dismiss many people. Write a careful note to a colleague (80–150 words): what is being said, who denies it, what evidence there is, and how likely you think it is.",
+   "prompt": "A rumour is going round your workplace that the company will dismiss many people. Write a careful note to a colleague (100–130 words): what is being said, who denies it, what evidence there is, and how likely you think it is.",
    "sub": "Keeps other people’s claims apart from your own inference (údajně, tvrdí, zřejmě), uses že by after a missing proof, and ends with a graded judgement.",
    "use": [
     "údajně",
@@ -883,7 +883,7 @@ export const EXT_ADV_CS_5 = advBlock('cs', 48, [
     "zřejmě"
    ],
    "model": [
-    "Říká se, že firma propustí polovinu lidí. Šéf to popírá a tvrdí, že je všechno v pořádku. Jeden kolega údajně viděl nějaký dopis, ale jeho vysvětlení nebylo přesvědčivé. Zatím není žádný důkaz toho, že by to byla pravda. Netvrdím, že je to nemožné. Podle mě je to ale zřejmě jen fáma.",
+    "Milá Jano, ptala ses, co si myslím o té zprávě. Říká se, že firma na podzim propustí polovinu lidí. Šéf to popírá a tvrdí, že je všechno v pořádku. Včera navíc řekl, že firma hledá dva nové lidi. Jeden kolega údajně viděl nějaký dopis, ale nikomu ho neukázal a jeho vysvětlení nebylo přesvědčivé. Zatím není žádný důkaz toho, že by to byla pravda. Na druhé straně máme letos méně práce než loni, a proto netvrdím, že je to nemožné. Jedno nebo dvě místa firma možná opravdu zruší. Že by ale propustila polovinu lidí, to je velmi nepravděpodobné. Podle mě je to zřejmě jen fáma. Počkej, prosím, na pondělní schůzi a zatím to nikomu neříkej. Petr",
     "Each claim has an owner, and the writer’s own view comes last and is graded, not absolute."
    ]
   }

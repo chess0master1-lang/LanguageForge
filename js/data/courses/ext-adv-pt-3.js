@@ -467,15 +467,15 @@ export const EXT_ADV_PT_3 = advBlock('pt', 39, [
    ]
   },
   "writing": {
-   "prompt": "Write a short note (80 to 150 words) to a new flatmate about what you like, love, hate and need at home: drinks, food, quiet time, help with something.",
+   "prompt": "Write a short note (five or six short sentences) to a new flatmate about what you like, love, hate and need at home: drinks, food, quiet time, help with something.",
    "sub": "Uses querer, precisar de and gostar de / adorar / odiar with the right preposition; at least one negative; one question for the flatmate.",
    "use": [
     "precisar de",
     "adorar"
    ],
    "model": [
-    "Eu adoro chá. Não gosto de café. Preciso de água e preciso dormir. Odeio matemática, mas eu adoro francês. Você precisa de alguma coisa? Eu preciso da sua ajuda.",
-    "Short sentences; de after precisar and gostar, none after querer or before an infinitive; ends with a question."
+    "Oi! Eu adoro chá, mas não gosto de café. Quero comer peixe hoje. Odeio barulho à noite, porque preciso dormir. Preciso da sua ajuda com a mesa nova. Você vai precisar de alguma coisa? Acho que você vai adorar a casa!",
+    "Short sentences; de after precisar and gostar before a noun, none after querer or before an infinitive; includes a question for the flatmate."
    ]
   }
  },
@@ -733,7 +733,7 @@ export const EXT_ADV_PT_3 = advBlock('pt', 39, [
    ]
   },
   "writing": {
-   "prompt": "Write a message (80 to 150 words) inviting a friend to do something this weekend: say what, suggest a day and time, ask if they are free, and say how they can answer you.",
+   "prompt": "Write a message (six to eight sentences) inviting a friend to do something this weekend: say what, suggest a day and time, ask if they are free, and say how they can answer you.",
    "sub": "An invitation with vamos or você quer; a time with que tal; a question with livre; a polite way to decline or confirm.",
    "use": [
     "que tal",
@@ -741,8 +741,8 @@ export const EXT_ADV_PT_3 = advBlock('pt', 39, [
     "infelizmente"
    ],
    "model": [
-    "Tom, você está livre hoje à noite? Vamos jantar. Adoro este restaurante. Que tal amanhã às nove da noite? Infelizmente, não posso vir na segunda-feira. Vou te ligar hoje mesmo, mais tarde.",
-    "Opens with a question about availability, suggests with que tal, rules out one day with infelizmente and promises a call."
+    "Oi, Tom! Você está livre no fim de semana? Vamos ver um filme e depois jantar. Adoro o restaurante perto do cinema. Que tal no sábado às sete da noite? Infelizmente, não posso no domingo, porque vou trabalhar. Você pode me ligar hoje à noite ou me mandar uma mensagem. Se não puder vir, não tem problema: vamos outro dia!",
+    "Opens with a question about availability, suggests with que tal, rules out one day with infelizmente, says how to answer and makes it easy to decline."
    ]
   }
  },
@@ -999,8 +999,8 @@ export const EXT_ADV_PT_3 = advBlock('pt', 39, [
     "por fim"
    ],
    "model": [
-    "Ontem saí de casa sem tomar café da manhã. Primeiro, fui ao trabalho de carro. Depois, fomos ao cinema. De repente, o céu ficou nublado. Então, fomos a um restaurante. Por fim, fui me deitar à meia-noite.",
-    "Each sentence advances the story with one sequence word; a sudden event breaks the routine; por fim closes it."
+    "Ontem acordei tarde e saí de casa sem tomar café da manhã. Primeiro, perdi o ônibus e tive que ir ao trabalho a pé. Fazia sol e eu não tinha guarda-chuva. De repente, o céu ficou nublado e começou a chover muito. Então entrei numa loja e esperei. Depois de chegar ao escritório, vi que a porta estava fechada: era feriado! Fiquei com raiva, mas depois comecei a rir. Liguei para minha mãe. Por fim, voltei para casa e fui me deitar.",
+    "The sequence words keep the events in order; imperfeito (fazia, tinha, estava) gives the background, a sudden event breaks the walk, and por fim closes the story."
    ]
   }
  },
@@ -1708,8 +1708,8 @@ export const EXT_ADV_PT_3 = advBlock('pt', 39, [
     "a mudança"
    ],
    "model": [
-    "A construção do edifício começará no ano que vem. Foi uma decisão sábia. A destruição das florestas tropicais afeta nosso meio ambiente. A mudança climática não é uma farsa. Como essa decisão poderá nos afetar? Nós aceitamos a decisão dela.",
-    "Every sentence is built around a noun (construção, decisão, destruição, mudança) rather than a verb clause."
+    "A construção do novo edifício da biblioteca começará no ano que vem. A decisão foi tomada depois de uma longa discussão com a população. Durante a obra, haverá barulho e mais trânsito no centro da cidade. A destruição de uma parte do jardim afetará o meio ambiente; por isso, o projeto inclui a proteção das árvores mais antigas e a criação de um pequeno parque. A mudança trará mais segurança para as crianças, mais tranquilidade para a leitura e a possibilidade de estudar à noite.",
+    "Most sentences are built around a noun (construção, decisão, destruição, proteção, mudança) rather than a verb clause, and eu never appears. The project is invented."
    ]
   }
  },
@@ -2625,7 +2625,7 @@ export const EXT_ADV_PT_3 = advBlock('pt', 39, [
    ]
   },
   "writing": {
-   "prompt": "Summarise the article Mudanças em números from the previous unit in 80 to 150 words for a colleague who has not read it: restate its three main points in your own words, mark each restatement, and end with the overall consequence.",
+   "prompt": "Summarise the article Mudanças em números from the previous unit in 100–130 words for a colleague who has not read it: restate its three main points in your own words, mark each restatement, and end with the overall consequence.",
    "sub": "Uses ou seja or em outras palavras to paraphrase, em suma or resumindo to condense, and isso significa que or em última análise for the consequence; no detail copied beyond the figures.",
    "use": [
     "em suma",
@@ -2633,8 +2633,8 @@ export const EXT_ADV_PT_3 = advBlock('pt', 39, [
     "em outras palavras"
    ],
    "model": [
-    "Em suma, o número de carros está aumentando. Isso significa que há mais acidentes a cada dia. Em outras palavras, mais carros, mais problemas. Os preços continuam a aumentar. Em última análise, a cidade precisa de uma solução.",
-    "Each marker signals a move: em suma condenses, isso significa que draws the consequence, em outras palavras rewords, em última análise closes."
+    "O artigo apresenta três grandes mudanças. A primeira diz respeito à Indonésia, que recebeu mais turistas e ganhou mais de três milhões de contribuintes em um ano, ou seja, mais gente visita o país e mais gente paga impostos. A segunda está nas estradas, onde há mais do triplo dos veículos de 1950. Em outras palavras, mais carros, mais trânsito e mais acidentes. A terceira é a nossa própria vida: vivemos, em média, trinta e quatro anos mais que os nossos bisavós e encontramos em inglês oitenta por cento da informação digital, mas há cada vez menos estudantes. Em suma, quase tudo aumenta, menos o número de quem estuda. Isso significa que, em última análise, as cidades e as escolas terão de se adaptar.",
+    "Each marker signals a move: ou seja and em outras palavras reword, em suma condenses, isso significa que and em última análise draw the consequence. The figures come from the article."
    ]
   }
  }

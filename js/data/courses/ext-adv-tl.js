@@ -1317,8 +1317,8 @@ export const EXT_ADV_TL = advBlock('tl', 27, [
     "dahilan"
    ],
    "model": [
-    "Wala nang laman ang ref. Nabulok ang pagkain dahil sa init. Iyon ang dahilan kung bakit kailangan nating ipaayos ang ref. Tatawag ako ngayon.",
-    "The model gives a cause with dahil sa, names the reason and closes with what the writer will do."
+    "Ana, pasensiya na, wala nang laman ang ref. Pag-uwi ko kanina, napansin kong hindi na ito malamig. Nabulok ang karne at ang gulay dahil sa init. Itinapon ko na ang lahat at nilinis ko na ang kusina. Iyon ang dahilan kung bakit kailangan nating ipaayos ang ref. Tatawag ako ngayon sa magkukumpuni. Bibili rin ako ng hapunan natin mamaya.",
+    "The model gives a cause with dahil sa, names the reason with dahilan kung bakit and closes with what the writer will do."
    ]
   }
  },
@@ -1568,8 +1568,8 @@ export const EXT_ADV_TL = advBlock('tl', 27, [
     "katapusan"
    ],
    "model": [
-    "Sana nasa Paris ako. Sana'y walang katapusan ang tag-init! Kung may pera lang sana ako, pupunta ako sa Japan. Sana hindi na lang ninyo sinabi sa akin iyan.",
-    "The model mixes a present wish, an if-only clause and a regret about the past."
+    "Mahal kong Liza, kumusta ka na sa Japan? Tapos na ang bakasyon, at araw-araw na ang ulan dito. Sana'y walang katapusan ang tag-init! Sana nasa Japan din ako ngayon. Kung may pera lang sana ako, pupunta agad ako riyan. May isang bagay din akong pinagsisisihan. Noong umalis ka, nagalit ako at hindi ako pumunta sa airport. Sana nagpaalam ako sa iyo nang maayos. Sana sinabi ko rin na masaya ako para sa iyo. Sumulat ka naman kapag may oras ka. Ang kaibigan mo, Rosa",
+    "The model mixes present wishes, an if-only clause and a regret about the past (sana with the completed verbs nagpaalam and sinabi)."
    ]
   }
  },

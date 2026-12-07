@@ -271,7 +271,7 @@ export const EXT_ADV_FA_3 = advBlock('fa', 42, [
    ]
   },
   "writing": {
-   "prompt": "Write five or six short sentences about your family and your home: who is in the family, what the house is like, and an animal or a thing with its colour. (At A1 about 30 words is enough.)",
+   "prompt": "Write five or six short sentences about your family and your home: who is in the family, what the house is like, and an animal or a thing with its colour.",
    "sub": "Nouns before adjectives, at least one colour, دارم or داریم for what you have, and است for what something is like.",
    "use": [
     "خانواده",
@@ -279,7 +279,7 @@ export const EXT_ADV_FA_3 = advBlock('fa', 42, [
     "باغ"
    ],
    "model": [
-    "من خانواده‌ی بزرگی دارم. مادر من معلم است. مری خواهر کوچک من است. خانه‌ی ما یک باغ زیبا دارد. سقف خانه قرمز است. ما یک گربه‌ی سفید داریم.",
+    "من خانواده‌ی بزرگی دارم. مادر من معلم است و پدر من پزشک است. مری خواهر کوچک من است. خانه‌ی ما یک باغ زیبا دارد. سقف خانه قرمز است. ما یک گربه‌ی سفید داریم.",
     "Every adjective follows its noun, and the model moves simply from people to the house to the cat."
    ]
   }
@@ -555,7 +555,7 @@ export const EXT_ADV_FA_3 = advBlock('fa', 42, [
    ]
   },
   "writing": {
-   "prompt": "Write a message to a friend (50–80 words). Suggest going out on a particular day, say where you want to go, when it starts and how you will get there, and ask your friend to call you.",
+   "prompt": "Write a message to a friend (6–8 sentences). Suggest going out on a particular day, say where you want to go, when it starts and how you will get there, and ask your friend to call you.",
    "sub": "A greeting, one suggestion with پیشنهاد می‌کنم, one with بیا or بگذار, a day, a time and a closing request.",
    "use": [
     "پیشنهاد",
@@ -563,7 +563,7 @@ export const EXT_ADV_FA_3 = advBlock('fa', 42, [
     "سینما"
    ],
    "model": [
-    "سلام علی! حالت خوب است؟ من پیشنهاد می کنم جمعه بیرون برویم. بیا به سینما برویم. فیلم ساعت شش شروع می‌شود. بگذار با اتوبوس برویم. اگر وقت داری، لطفاً به من زنگ بزن.",
+    "سلام علی! حالت خوب است؟ من پیشنهاد می‌کنم جمعه بیرون برویم. بیا به سینما برویم. یک فیلم خوب هست که ساعت شش شروع می‌شود. بگذار با اتوبوس برویم، چون سینما دور است. بعد از فیلم می‌توانیم با هم شام بخوریم. اگر وقت داری، لطفاً به من زنگ بزن.",
     "The suggestion, the place, the time and the transport come in a clear order, and the verbs برویم all carry the “we” ending."
    ]
   }
@@ -1113,7 +1113,7 @@ export const EXT_ADV_FA_3 = advBlock('fa', 42, [
     "سفر"
    ],
    "model": [
-    "سلام علی! من تصمیم گرفته‌ام زبان فارسی یاد بگیرم. قرار است ماه آینده به تهران سفر کنم. در حال حاضر قصد دارم در هتل بمانم، ولی بعد می‌خواهم یک آپارتمان کوچک پیدا کنم. وقتی بهار آمد، قصد دارم ورزش جدیدی را شروع کنم. من همیشه دوست داشتم خلبان شوم، ولی این اتفاق نیفتاد. تو چه تصمیمی گرفته‌ای؟",
+    "سلام علی! من تصمیم گرفته‌ام زبان فارسی یاد بگیرم، چون می‌خواهم با خانواده‌ی همسرم حرف بزنم. قرار است ماه آینده به تهران سفر کنم. بلیت را خریده‌ام و کلاس من روز شنبه شروع می‌شود. در حال حاضر قصد دارم در هتل بمانم، ولی بعد می‌خواهم یک آپارتمان کوچک پیدا کنم. وقتی بهار آمد، قصد دارم ورزش جدیدی را شروع کنم. من همیشه دوست داشتم خلبان شوم، ولی این اتفاق نیفتاد، چون چشم‌هایم ضعیف بود. حالا حداقل می‌توانم با هواپیما سفر کنم! تو برای سال آینده چه تصمیمی گرفته‌ای؟",
     "Decision, arrangement and intention are kept apart (تصمیم گرفته‌ام، قرار است، قصد دارم), and every planned action is in the subjunctive."
    ]
   }
@@ -1851,8 +1851,8 @@ export const EXT_ADV_FA_3 = advBlock('fa', 42, [
     "تمرین"
    ],
    "model": [
-    "من یک سال است که فارسی یاد می‌گیرم. در ابتدا همه چیز سخت بود. اما هر چه بیشتر تمرین می‌کنم، آسان‌تر می‌شود و کمتر اشتباه می‌کنم. البته هر چه بیشتر یاد می‌گیریم، بیشتر جهل‌مان را کشف می‌کنیم. اگر می‌خواهی یک زبان جدید یاد بگیری، امروز شروع کن. هر چه زودتر، بهتر.",
-    "The model pairs practice with ease and with fewer mistakes, admits a difficulty, and ends on a short proportional sentence as advice."
+    "من یک سال است که فارسی یاد می‌گیرم. در ابتدا همه چیز سخت بود و حتی نمی‌توانستم اسم خودم را بنویسم. اما هر چه بیشتر تمرین می‌کنم، آسان‌تر می‌شود و کمتر اشتباه می‌کنم. سرعت هم مهم است: هر چه تندتر حرف می‌زنم، اشتباه‌هایم بیشتر می‌شود. برای همین سعی می‌کنم آرام و واضح صحبت کنم. مادرم هم که شصت سال دارد با من درس می‌خواند. به گفته‌ی او هر چه سن آدم بالاتر می‌رود، یاد گرفتن بیشتر طول می‌کشد، ولی او هیچ روزی تمرین را فراموش نمی‌کند. البته هر چه بیشتر یاد می‌گیریم، بیشتر می‌فهمیم که چقدر کم می‌دانیم. پس اگر می‌خواهی یک زبان جدید یاد بگیری، منتظر وقت بهتر نباش و همین امروز شروع کن. هر چه زودتر، بهتر.",
+    "The model pairs practice with ease, speed with mistakes and age with time, admits a difficulty, and ends on a short proportional sentence as advice."
    ]
   }
  },
@@ -3365,7 +3365,7 @@ export const EXT_ADV_FA_3 = advBlock('fa', 42, [
     "چنین"
    ],
    "model": [
-    "در سال‌های گذشته تعداد ماشین‌ها در شهر ما افزایش یافته است. این امر باعث ترافیک زیادی شده است. علاوه بر ترافیک، هوای آلوده نیز یک مشکل بزرگ است. بعضی از مردم پیشنهاد می‌کنند که مرکز شهر برای ماشین‌ها بسته شود. چنین کاری شکیبائی فراوانی را می طلبد، زیرا بسیاری از مردم به ماشین خود عادت کرده‌اند. با این حال، کسانی که در مرکز شهر زندگی می‌کنند با این پیشنهاد موافق هستند.",
+    "در سال‌های گذشته تعداد ماشین‌ها در شهر ما افزایش یافته است. این امر باعث ترافیک زیادی شده است، به طوری که گاهی رسیدن به محل کار بیش از یک ساعت طول می‌کشد. علاوه بر ترافیک، هوای آلوده نیز یک مشکل بزرگ است. این موضوع به ویژه برای کودکان و افراد مسن خطرناک است. بعضی از مردم پیشنهاد می‌کنند که مرکز شهر برای ماشین‌ها بسته شود و تعداد اتوبوس‌ها بیشتر شود. چنین کاری صبر زیادی می‌خواهد، زیرا بسیاری از مردم به ماشین خود عادت کرده‌اند. صاحبان مغازه‌ها نیز نگران هستند که مشتریان خود را از دست بدهند. با این حال، کسانی که در مرکز شهر زندگی می‌کنند با این پیشنهاد موافق هستند. آنها می‌گویند خیابانی که در آن بتوان راحت قدم زد، برای همه بهتر است.",
     "Each sentence picks up the one before it: این امر sums up the rise, چنین کاری replaces the proposal, and با این حال turns to the opposite view."
    ]
   }

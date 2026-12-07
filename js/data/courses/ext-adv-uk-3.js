@@ -228,15 +228,15 @@ export const EXT_ADV_UK_3 = advBlock('uk', 44, [
    ]
   },
   "writing": {
-   "prompt": "Write four to six sentences: tell a friend you are happy to see them and ask what they think (ти forms), then do the same for a guest you address as ви.",
+   "prompt": "Write 100–130 words: tell a friend you are happy to see them and ask what they think (ти forms), then do the same for a guest you address as ви.",
    "sub": "Friend part uses ти, тебе or тобі; guest part uses ви, вас or вам; no mixing.",
    "use": [
     "знову",
     "думаєте"
    ],
    "model": [
-    "Я такий радий знову тебе бачити. Що ти про неї думаєш? Рада знову вас бачити. Що ви про нас думаєте? Ви вчора були вдома?",
-    "Ya takyi radyi znovu tebe bachyty. Shcho ty pro neï dumaiesh? Rada znovu vas bachyty. Shcho vy pro nas dumaiete? Vy vchora buly vdoma? — I'm so happy to see you again. What do you think about her? I'm happy to see you again. What do you guys think of us? Were you at home yesterday? (The model gives the friend ти forms and the guest ви forms)"
+    "Олено, я така рада знову тебе бачити! Ми не бачилися цілий рік, а ти зовсім не змінилася. Як тобі живеться в новому місті? Учора я познайомилася з нашою гостею, пані Марією. Що ти про неї думаєш? Мені вона здалася трохи суворою, але ти знаєш її краще, тому я хочу почути твою думку.\n\nПані Маріє, рада знову вас бачити! Дякую, що ви знайшли для нас час. Сподіваюся, дорога вас не дуже втомила. Ви вже познайомилися з усіма? Скажіть, будь ласка, що ви про нас думаєте? Нам дуже важлива ваша думка, адже ви маєте великий досвід. Я телефонувала вам увечері, але ніхто не відповів. Ви вчора були вдома? Якщо вам буде щось потрібно, ми з Оленою завжди готові вам допомогти.",
+    "Olena, I'm so happy to see you again! We haven't seen each other for a whole year, and you haven't changed at all. How is life in the new town? Yesterday I met our guest, Ms Maria. What do you think of her? She seemed a little strict to me, but you know her better, so I want to hear your opinion. — Ms Maria, I'm happy to see you again! Thank you for finding time for us. I hope the journey didn't tire you too much. Have you met everyone yet? Please tell me, what do you think of us? Your opinion is very important to us, as you have a lot of experience. I telephoned you in the evening, but nobody answered. Were you at home yesterday? If you need anything, Olena and I are always ready to help you. (The model gives the friend ти forms and the guest ви forms)"
    ]
   },
   "situations": [
@@ -547,7 +547,7 @@ export const EXT_ADV_UK_3 = advBlock('uk', 44, [
    ]
   },
   "writing": {
-   "prompt": "Write four to six sentences: ask a friend to tell Tom the truth and to bring a newspaper (ти commands), then ask a stranger you address as ви to wait a minute and to give you water (ви commands). Open the second request with Перепрошую.",
+   "prompt": "Write 100–130 words: ask a friend to tell Tom the truth and to bring a newspaper (ти commands), then ask a stranger you address as ви to wait a minute and to give you water (ви commands). Open the second request with Перепрошую.",
    "sub": "Friend part uses ти commands; stranger part uses ви commands; Перепрошую opens the second part.",
    "use": [
     "правду",
@@ -555,8 +555,8 @@ export const EXT_ADV_UK_3 = advBlock('uk', 44, [
     "дайте"
    ],
    "model": [
-    "Будь ласка, скажи Тому правду. Принеси мені газету, будь ласка. Перепрошую, Том сьогодні тут? Будь ласка, зачекайте хвилину. Будь ласка, дайте мені води.",
-    "Bud laska, skazhy Tomu pravdu. Prynesy meni hazetu, bud laska. Pereproshuiu, Tom sohodni tut? Bud laska, zachekaite khvylynu. Bud laska, daite meni vody. — Please tell Tom the truth. Bring me the newspaper, please. Excuse me, is Tom here today? Please wait a minute. Please give me some water. (The model gives the friend ти commands and the stranger ви commands)"
+    "Привіт, Олено! Маю до тебе два прохання. Будь ласка, скажи Тому правду про нашу вчорашню розмову. Він однаково про все дізнається, тож нехай краще почує це від тебе, ніж від чужих людей. Тільки не кричи на нього і дай йому час подумати. А коли йтимеш назад, принеси мені, будь ласка, газету. Якщо сьогоднішньої вже немає, візьми вчорашню.\n\nПерепрошую, Том сьогодні тут? Будь ласка, зачекайте хвилину, я зараз покажу вам його фотографію. Ось він, у синій сорочці. Якщо побачите його, передайте йому, будь ласка, що на нього чекає сестра. І ще одне маленьке прохання, якщо ваша ласка: дайте мені води. Надворі дуже спекотно, а я йшла сюди пішки через усе місто. Щиро дякую вам за допомогу!",
+    "Hi, Olena! I have two requests for you. Please tell Tom the truth about our conversation yesterday. He'll find out everything anyway, so it's better that he hears it from you than from strangers. Only don't shout at him, and give him time to think. And when you're on your way back, bring me a newspaper, please. If today's is already gone, take yesterday's. — Excuse me, is Tom here today? Please wait a minute, I'll show you his photograph. Here he is, in the blue shirt. If you see him, please tell him that his sister is waiting for him. And one more small request, if you would be so kind: give me some water. It's very hot outside, and I walked here right across the city. Thank you sincerely for your help! (The model gives the friend ти commands and the stranger ви commands; будь ласка and якщо ваша ласка soften them)"
    ]
   },
   "situations": [

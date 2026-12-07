@@ -1,17 +1,66 @@
 {
  "generated": "2026-12-07",
- "basedOnCommit": "581f197c",
- "version": "lf-v0.10.1101",
+ "basedOnCommit": "dc78bf95",
+ "version": "lf-v0.10.1165",
  "counts": {
   "catalogue": 379,
   "withCourse": 359,
   "writtenToC1": 179,
-  "structurallyComplete": 42,
-  "deep": 40,
+  "structurallyComplete": 47,
+  "deep": 45,
   "nativeReviewed": 0,
   "learnerValidated": 0
  },
  "structurallyComplete": [
+  "arb",
+  "es",
+  "fr",
+  "it",
+  "pt",
+  "gl",
+  "de",
+  "lb",
+  "nl",
+  "af",
+  "sv",
+  "nb",
+  "da",
+  "is",
+  "ca",
+  "ru",
+  "uk",
+  "pl",
+  "cs",
+  "sl",
+  "hy",
+  "fa",
+  "ur",
+  "bn",
+  "gu",
+  "mr",
+  "ne",
+  "ta",
+  "te",
+  "kn",
+  "ml",
+  "ha",
+  "tr",
+  "fi",
+  "hu",
+  "ga",
+  "zh",
+  "yue",
+  "my",
+  "ja",
+  "ko",
+  "vi",
+  "th",
+  "jv",
+  "tl",
+  "sw",
+  "xh"
+ ],
+ "deep": [
   "arb",
   "es",
   "fr",
@@ -42,6 +91,7 @@
   "te",
   "kn",
   "ml",
+  "ha",
   "tr",
   "fi",
   "hu",
@@ -53,54 +103,45 @@
   "vi",
   "th",
   "jv",
-  "tl"
+  "tl",
+  "sw",
+  "xh"
  ],
- "deep": [
-  "arb",
-  "es",
-  "fr",
-  "it",
-  "pt",
-  "gl",
-  "de",
-  "lb",
-  "nl",
-  "af",
-  "sv",
-  "nb",
-  "da",
-  "is",
-  "ca",
-  "ru",
-  "uk",
-  "pl",
-  "cs",
-  "hy",
-  "fa",
-  "ur",
-  "bn",
-  "mr",
-  "ne",
-  "ta",
-  "kn",
-  "ml",
-  "tr",
-  "fi",
-  "hu",
-  "zh",
-  "yue",
-  "my",
-  "ja",
-  "ko",
-  "vi",
-  "th",
-  "jv",
-  "tl"
- ],
+ "writingModels": {
+  "all": 541,
+  "fullLength": 521
+ },
  "depthGaps": {
-  "gu": {
+  "sl": {
    "A1": [
-    "dialogues 2/3",
+    "texts 1/2",
+    "writing models 1/2",
+    "culture tasks 1/2"
+   ],
+   "A2": [
+    "texts 1/3",
+    "register tasks 1/2"
+   ],
+   "B1": [
+    "grammar topics 7/8"
+   ],
+   "B2": [
+    "units 5/6",
+    "grammar topics 5/8",
+    "grammar drills 16/24",
+    "taught words 80/120",
+    "culture tasks 1/2",
+    "register tasks 1/2"
+   ],
+   "C1": [
+    "grammar topics 6/8",
+    "grammar drills 18/24",
+    "taught words 54/120",
+    "culture tasks 1/2"
+   ]
+  },
+  "ga": {
+   "A1": [
     "texts 1/2",
     "writing models 1/2",
     "culture tasks 1/2"
@@ -111,68 +152,35 @@
     "culture tasks 1/2"
    ],
    "B1": [
-    "grammar topics 6/8",
+    "dialogues 2/3",
     "writing models 1/2",
+    "listening passages 0/3",
     "culture tasks 1/2",
     "register tasks 1/2"
    ],
    "B2": [
-    "units 5/6",
-    "grammar topics 5/8",
-    "grammar drills 19/24",
+    "grammar topics 6/8",
+    "grammar drills 20/24",
+    "dialogues 2/3",
     "writing models 1/2",
-    "taught words 70/120",
+    "taught words 77/120",
+    "listening passages 0/3",
     "culture tasks 1/2",
     "register tasks 1/2"
    ],
    "C1": [
-    "grammar topics 6/8",
-    "grammar drills 18/24",
-    "taught words 43/120",
-    "culture tasks 1/2"
-   ]
-  },
-  "te": {
-   "A1": [
-    "dialogues 2/3",
-    "texts 1/2",
-    "writing models 1/2",
-    "culture tasks 1/2"
-   ],
-   "A2": [
-    "dialogues 2/3",
-    "texts 1/3",
-    "writing models 1/2",
-    "culture tasks 1/2",
-    "register tasks 1/2"
-   ],
-   "B2": [
     "units 4/6",
     "grammar topics 4/8",
     "grammar drills 15/24",
     "writing models 1/2",
-    "taught words 58/120",
-    "register tasks 1/2"
-   ],
-   "C1": [
-    "units 5/6",
-    "grammar topics 5/8",
-    "grammar drills 12/24",
-    "dialogues 2/3",
-    "writing models 1/2",
-    "taught words 33/120",
+    "taught words 47/120",
+    "listening passages 0/3",
     "culture tasks 1/2",
     "register tasks 1/2"
    ]
   }
  },
  "nearest": [
-  {
-   "id": "xh",
-   "gaps": [
-    "B2 register: instruction, practice, assessment"
-   ]
-  },
   {
    "id": "az",
    "gaps": [
@@ -223,22 +231,6 @@
   },
   {
    "id": "et",
-   "gaps": [
-    "A1 listening: practice, assessment",
-    "A2 listening: practice, assessment",
-    "B1 listening: assessment"
-   ]
-  },
-  {
-   "id": "ga",
-   "gaps": [
-    "A1 listening: practice, assessment",
-    "A2 listening: practice, assessment",
-    "B1 listening: assessment"
-   ]
-  },
-  {
-   "id": "ha",
    "gaps": [
     "A1 listening: practice, assessment",
     "A2 listening: practice, assessment",
@@ -343,22 +335,6 @@
   },
   {
    "id": "sk",
-   "gaps": [
-    "A1 listening: practice, assessment",
-    "A2 listening: practice, assessment",
-    "B1 listening: assessment"
-   ]
-  },
-  {
-   "id": "sl",
-   "gaps": [
-    "A1 listening: practice, assessment",
-    "A2 listening: practice, assessment",
-    "B1 listening: assessment"
-   ]
-  },
-  {
-   "id": "sw",
    "gaps": [
     "A1 listening: practice, assessment",
     "A2 listening: practice, assessment",
@@ -805,12 +781,102 @@
     "C1 pronunciation: instruction",
     "C1 culture: practice, assessment"
    ]
+  },
+  {
+   "id": "yi",
+   "gaps": [
+    "A0 pronunciation: practice, assessment",
+    "A1 listening: practice, assessment",
+    "A1 pronunciation: assessment",
+    "A1 culture: instruction, practice, assessment",
+    "A2 listening: practice, assessment",
+    "A2 culture: instruction, practice, assessment",
+    "B1 listening: practice, assessment",
+    "B1 culture: practice, assessment",
+    "B2 listening: practice, assessment",
+    "B2 culture: practice, assessment",
+    "C1 listening: practice, assessment",
+    "C1 culture: practice, assessment"
+   ]
+  },
+  {
+   "id": "ht",
+   "gaps": [
+    "A1 listening: practice, assessment",
+    "A2 speaking: assessment",
+    "A2 listening: practice, assessment",
+    "A2 reading: practice, assessment",
+    "A2 writing: assessment",
+    "A2 grammar: assessment",
+    "A2 vocabulary: assessment",
+    "A2 register: practice, assessment",
+    "B1 listening: practice, assessment",
+    "B2 listening: practice, assessment",
+    "B2 pronunciation: instruction",
+    "C1 listening: practice, assessment",
+    "C1 register: assessment"
+   ]
+  },
+  {
+   "id": "lfn",
+   "gaps": [
+    "A0 script: instruction, practice, assessment",
+    "A0 pronunciation: instruction, assessment",
+    "A1 pronunciation: instruction",
+    "A1 culture: instruction, practice, assessment",
+    "A2 pronunciation: instruction",
+    "A2 culture: practice, assessment",
+    "B1 pronunciation: instruction",
+    "B1 culture: practice, assessment",
+    "B2 pronunciation: instruction",
+    "B2 culture: practice, assessment",
+    "C1 listening: practice, assessment",
+    "C1 pronunciation: instruction",
+    "C1 culture: practice, assessment"
+   ]
+  },
+  {
+   "id": "or",
+   "gaps": [
+    "A1 listening: practice, assessment",
+    "A2 speaking: assessment",
+    "A2 listening: practice, assessment",
+    "A2 reading: practice, assessment",
+    "A2 writing: assessment",
+    "A2 grammar: assessment",
+    "A2 vocabulary: assessment",
+    "A2 pronunciation: assessment",
+    "B1 listening: assessment",
+    "B1 pronunciation: instruction",
+    "B2 pronunciation: instruction",
+    "C1 vocabulary: instruction, practice",
+    "C1 pronunciation: instruction"
+   ]
+  },
+  {
+   "id": "ido",
+   "gaps": [
+    "A1 listening: practice",
+    "A1 culture: instruction, practice, assessment",
+    "A2 culture: practice, assessment",
+    "B1 listening: practice, assessment",
+    "B1 culture: practice, assessment",
+    "B2 culture: instruction, practice, assessment",
+    "C1 speaking: assessment",
+    "C1 listening: practice, assessment",
+    "C1 reading: practice, assessment",
+    "C1 writing: assessment",
+    "C1 grammar: assessment",
+    "C1 vocabulary: assessment",
+    "C1 culture: practice, assessment",
+    "C1 register: assessment"
+   ]
   }
  ],
  "commonestGaps": {
-  "A1 listening": 309,
-  "A2 listening": 308,
-  "B1 listening": 305,
+  "A1 listening": 305,
+  "A2 listening": 304,
+  "B1 listening": 301,
   "C1 listening": 261,
   "B2 listening": 258,
   "A1 pronunciation": 257,
@@ -825,8 +891,8 @@
   "A1 writing": 233
  },
  "storageMB": {
-  "appData": 1359,
-  "recordings": 507,
+  "appData": 1369,
+  "recordings": 516,
   "ceiling": 200000
  },
  "blockers": "docs/BLOCKERS.md",

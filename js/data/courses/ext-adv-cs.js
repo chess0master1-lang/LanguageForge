@@ -599,7 +599,7 @@ export const EXT_ADV_CS = advBlock('cs', 29, [
    ]
   },
   "writing": {
-   "prompt": "Write to a friend about what you have achieved, changed or learned this year. Say what you have done, what you still do not know, and one thing you never do.",
+   "prompt": "Write to a friend (50–80 words) about what you have achieved, changed or learned this year. Say what you have done, what you still do not know, and one thing you never do.",
    "sub": "A good answer uses past-tense verbs for results (dosáhl, zlepšil), dosud or ještě with a negative verb, and nikdy with a negative verb.",
    "use": [
     "dosud",
@@ -607,7 +607,7 @@ export const EXT_ADV_CS = advBlock('cs', 29, [
     "zlepšil"
    ],
    "model": [
-    "Letos jsem se hodně zlepšil. Hodně jsem toho dosáhl. Naučil jsem se báseň nazpaměť. Udělal jsem tu práci. Dosud nevím, co budu dělat. Nikdy nechodím pozdě do kanceláře.",
+    "Ahoj Petře, letos jsem se hodně zlepšil v angličtině. Na začátku roku jsem rozuměl jen pár slovům, ale teď už čtu anglické noviny. Hodně jsem toho dosáhl i v práci: udělal jsem důležitou zkoušku a dostal jsem lepší místo. Taky jsem se naučil jednu báseň nazpaměť. Dosud ale nevím, co budu dělat v létě. A jedna věc se nezměnila: nikdy nechodím pozdě do kanceláře. Co je nového u tebe?",
     "The model reports results with perfective past verbs, marks what is still open with dosud, and pairs nikdy with a negative verb."
    ]
   }
@@ -1091,7 +1091,7 @@ export const EXT_ADV_CS = advBlock('cs', 29, [
    ]
   },
   "writing": {
-   "prompt": "Write a short text about things you wish were different in your life now, and what would happen if they were. Use at least three wishes.",
+   "prompt": "Write a short text (70–100 words) about things you wish were different in your life now, and what would happen if they were. Use at least three wishes.",
    "sub": "A good answer uses kéž by or kéž bych with the past form, přeji si or chtěl bych with aby, and bych for a hypothetical result.",
    "use": [
     "kéž",
@@ -1099,8 +1099,8 @@ export const EXT_ADV_CS = advBlock('cs', 29, [
     "schopen"
    ],
    "model": [
-    "Kéž by to bylo dneska. Kéž bych byl ptákem. Přeji si, aby se ochladilo. Měl bych chodit spát dříve. Věřím, že pak bych byl i schopen dříve vstát.",
-    "The model varies its wishes between kéž by, kéž bych and přeji si, aby, and links a habit to its hypothetical result with bych."
+    "Bydlím ve velkém městě a pracuji často až do noci. Kéž bych měl víc času! Chodil bych každý den plavat a večer bych dětem četl pohádky. Kéž by byl náš byt větší. Pak by u nás mohla bydlet i babička. Teď v létě je tu navíc strašné horko, a spát se skoro nedá. Přeji si, aby se konečně ochladilo. Něco ale můžu změnit hned. Měl bych chodit spát dříve. Věřím, že pak bych byl i schopen dříve vstát a v klidu se nasnídat s rodinou.",
+    "The model varies its wishes between kéž by, kéž bych and přeji si, aby, and follows each changed situation with a hypothetical result (chodil bych, by mohla, bych byl schopen)."
    ]
   }
  }

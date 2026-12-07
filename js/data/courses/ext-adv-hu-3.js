@@ -973,7 +973,7 @@ export const EXT_ADV_HU_3 = advBlock('hu', 38, [
    ]
   },
   "writing": {
-   "prompt": "Write to a friend about things you have already done and things you have never done or not done yet, and ask about their experiences.",
+   "prompt": "Write to a friend (50–80 words) about things you have already done and things you have never done or not done yet, and ask about their experiences.",
    "sub": "Uses már with the past, at least one még nem and one még soha / még sosem, and a question with valaha.",
    "use": [
     "valaha",
@@ -981,7 +981,7 @@ export const EXT_ADV_HU_3 = advBlock('hu', 38, [
     "háromszor"
    ],
    "model": [
-    "Jártál már valaha Brazíliában? Én még nem voltam ott. Még soha nem ettem nyers halat. Már háromszor voltam Rómában. Ez a legjobb dolog, amit valaha tettem.",
+    "Szia, Peti! Képzeld, múlt héten megint Rómában voltam! Már háromszor jártam ott, de még mindig nem láttam mindent. Ettem finom halat is, de nyers halat még soha nem ettem. Te már kóstoltad? Jövőre messzebbre szeretnék utazni. Jártál már valaha Brazíliában? Én még nem voltam ott, de már elkezdtem portugálul tanulni. Ez a legjobb dolog, amit valaha tettem! Írj, és mesélj az utazásaidról!",
     "The model mixes a valaha question, még nem, még soha and a count with már, all in the past tense."
    ]
   }
@@ -1431,7 +1431,7 @@ export const EXT_ADV_HU_3 = advBlock('hu', 38, [
    ]
   },
   "writing": {
-   "prompt": "Write a short report for a local news page about a theft: what was stolen, what state the doors were in, what the police did and what people say.",
+   "prompt": "Write a report (70–100 words) for a local news page about a theft: what was stolen, what state the doors were in, what the police did and what people say.",
    "sub": "Uses at least two subjectless they verbs for passive meaning, one -va / -ve van state and azt mondják.",
    "use": [
     "ellopták",
@@ -1439,8 +1439,8 @@ export const EXT_ADV_HU_3 = advBlock('hu', 38, [
     "mondják"
    ],
    "model": [
-    "Tegnap ellopták a biciklimet. Az ajtók zárva voltak. A rendőrség nem tett semmit. Nem találtak bizonyítékot. Azt mondják, ez gyakran megtörténik.",
-    "Every action is told with the subjectless third-person plural, the doors are described with zárva voltak, and azt mondják adds hearsay."
+    "Tegnap éjjel betörtek egy boltba a főutcán. Ellopták az összes új biciklit, sőt a tulajdonos számítógépét is elvitték. Reggel, amikor a tulajdonos megérkezett, az ajtók zárva voltak, de a hátsó ablak nyitva volt. Azonnal kihívták a rendőrséget. A rendőrök több órát töltöttek a boltban, és a szomszédokkal is beszéltek, de eddig nem találtak bizonyítékot. Azt mondják, éjfél után egy fehér autót láttak a ház előtt. Azt is mondják, hogy idén már a harmadik boltot rabolták ki a környéken. A rendőrök azt kérik, hogy aki látott valamit, hívja fel őket.",
+    "The theft is told with the subjectless third-person plural (betörtek, ellopták, kihívták), the doors are described with zárva voltak, and azt mondják adds hearsay. The case is invented for the exercise."
    ]
   }
  },
@@ -2322,7 +2322,7 @@ export const EXT_ADV_HU_3 = advBlock('hu', 38, [
    ]
   },
   "writing": {
-   "prompt": "Write a short report on prices this week for a neighbourhood newsletter: what is going up, what has come down and what the general trend is.",
+   "prompt": "Write a report (100–130 words) on prices this week for a neighbourhood newsletter: what is going up, what has come down and what the general trend is.",
    "sub": "Uses emelkedik / emelkednek and csökken / csökkent with ára, a trend word (folyamatosan, továbbra is or egyre) and one figure.",
    "use": [
     "emelkedik",
@@ -2330,8 +2330,8 @@ export const EXT_ADV_HU_3 = advBlock('hu', 38, [
     "folyamatosan"
    ],
    "model": [
-    "Az árak továbbra is emelkednek. A benzin ára folyamatosan emelkedik, és emelkedik a tojás ára is. Az olaj ára e héten csökkent, és a rizs ára is csökkent. Az infláció csökken.",
-    "The model states the overall trend first, then rises and falls price by price with ára as subject."
+    "Az árak a környékünkön továbbra is emelkednek, de már lassabban, mint a nyáron. A benzin ára folyamatosan emelkedik: egy hónap alatt öt százalékkal lett magasabb. Emelkedik a tojás ára is, és a piacon azt mondják, hogy karácsonyig nem lesz olcsóbb. A kenyér szintén egyre drágább. Vannak azonban jó hírek is. Az olaj ára e héten csökkent, és a rizs ára is csökkent egy kicsit. Az alma most különösen olcsó, hiszen idén sok termett. Az infláció tehát csökken. Ez persze nem azt jelenti, hogy minden olcsóbb lesz, csak azt, hogy az árak lassabban emelkednek. Aki pénzt szeretne megtakarítani, szombaton, zárás előtt menjen a piacra: ilyenkor sokan olcsóbban adják, ami megmaradt. Jövő héten újra megnézzük az árakat, és megírjuk, mi változott.",
+    "The model states the overall trend first, then rises and falls price by price with ára as subject, and explains what falling inflation means. All prices and the five per cent figure are invented for the exercise."
    ]
   }
  }

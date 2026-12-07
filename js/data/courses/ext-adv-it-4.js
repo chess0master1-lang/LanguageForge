@@ -556,8 +556,8 @@ export const EXT_ADV_IT_4 = advBlock('it', 50, [
     "chiave"
    ],
    "model": [
-    "Buongiorno, signora Neri. Apra la porta con la chiave piccola. Il riscaldamento fa un po' di rumore, ma non si preoccupi: funziona bene. Mi chiami se ha bisogno di aiuto. Ciao Anna! Apri la porta con la chiave piccola. Il riscaldamento fa un po' di rumore, ma non preoccuparti. Tu, però, non fare rumore dopo le dieci, per favore! Chiamami se hai bisogno di me.",
-    "Each note keeps one register to the end: apra, non si preoccupi, mi chiami, ha for Mrs Neri; apri, non preoccuparti, chiamami, hai for Anna."
+    "Buongiorno, signora Neri. Apra la porta con la chiave piccola. Il riscaldamento fa un po' di rumore, ma non si preoccupi: funziona bene. Per cortesia, non faccia rumore dopo le dieci di sera. Mi chiami se ha bisogno di aiuto. Grazie e buon fine settimana! Ciao Anna! Apri la porta con la chiave piccola. Il riscaldamento fa un po' di rumore, ma non preoccuparti. Tu, però, non fare rumore dopo le dieci, per favore! Chiamami se hai bisogno di me.",
+    "Each note keeps one register to the end: apra, non si preoccupi, non faccia, mi chiami, ha for Mrs Neri; apri, non preoccuparti, non fare, chiamami, hai for Anna."
    ]
   },
   "situations": [
@@ -881,7 +881,7 @@ export const EXT_ADV_IT_4 = advBlock('it', 50, [
     "rapporto"
    ],
    "model": [
-    "Buongiorno, direttore. Le dispiacerebbe rimandare la riunione a giovedì? Non ho ancora finito di scrivere il rapporto, perché ieri il mio computer non funzionava. Se vuole, potrei parlarle in privato domani mattina. La ringrazio. Ciao Anna, ti dispiace se domani uso la tua scrivania? Saresti anche così gentile da prestarmi il tuo dizionario? Devo tradurre il rapporto in inglese. A domani!",
+    "Buongiorno, direttore. Le dispiacerebbe rimandare la riunione a giovedì? Non ho ancora finito di scrivere il rapporto, perché ieri il mio computer non funzionava. Se vuole, potrei parlarle in privato domani mattina e mostrarle la prima parte. La ringrazio per la comprensione. Ciao Anna, ti dispiace se domani uso la tua scrivania? La mia è vicino alla porta e c'è troppo rumore. Saresti anche così gentile da prestarmi il tuo dizionario? Devo tradurre il rapporto in inglese. Grazie mille! A domani!",
     "The manager gets a request, a reason and an offer, all in Lei; Anna gets the same kind of indirect request with ti, tua and tuo."
    ]
   },

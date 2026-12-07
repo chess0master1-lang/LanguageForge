@@ -264,7 +264,7 @@ export const EXT_ADV_TR_6 = advBlock('tr', 52, [
    ]
   },
   "writing": {
-   "prompt": "You could not reach a Turkish friend by phone yesterday. Write a message (about 80 words): say that you called, say why you are busy today, and arrange when to talk.",
+   "prompt": "You could not reach a Turkish friend by phone yesterday. Write a message (6–8 sentences): say that you called, say why you are busy today, and arrange when to talk.",
    "sub": "Uses aramak with seni / beni and telefon etmek with sana / bana; says what happened yesterday and what you will do tomorrow.",
    "use": [
     "meşgul",
@@ -272,7 +272,7 @@ export const EXT_ADV_TR_6 = advBlock('tr', 52, [
     "telefon etmek"
    ],
    "model": [
-    "Merhaba Mary! Dün seni aradım ama cevap vermedin. Sana bir mesaj gönderdim. Bugün çok meşgul olacağım ve eve geç geleceğim. Bu akşam sana telefon etmek istiyorum. Evde olacak mısın? Görüşürüz!",
+    "Merhaba Ayşe! Dün akşam seni aradım ama cevap vermedin. Sonra sana bir mesaj gönderdim. Bugün çok meşgul olacağım, çünkü önemli bir toplantım var. Eve de geç geleceğim. Bu yüzden yarın akşam sana telefon etmek istiyorum. Saat yedide evde olacak mısın? Evde olmazsan sen beni ara. Görüşürüz!",
     "Keeps the two patterns apart: seni aradım, but sana telefon etmek."
    ]
   }
@@ -560,7 +560,7 @@ export const EXT_ADV_TR_6 = advBlock('tr', 52, [
     "başarmak"
    ],
    "model": [
-    "Bunun zor olduğunu biliyorum. Ailem mutlu olmasa da, gelecek yıl Boston'da yaşamak istiyorum. Orada hiç arkadaşım olmasa bile gideceğim. Tom ne derse desin, fikrimi değiştirmeyeceğim. Ne kadar zor olursa olsun, bunu başarmak istiyorum. Ne olursa olsun, vazgeçmeyeceğim.",
+    "Sevgili anne, mektubunu okudum ve neden endişelendiğini anlıyorum. Bunun zor olduğunu ben de biliyorum. Ailem mutlu olmasa da, gelecek yıl Boston'da yaşamak istiyorum. Orada kimseyi tanımadığımı söylüyorsun. Bu doğru, ama hiç arkadaşım olmasa bile gideceğim, çünkü yeni insanlarla tanışmaktan korkmuyorum. Evet, şehir büyük ve hayat orada pahalı, ama küçük bir oda bana yeter. Üstelik İngilizcem her gün daha iyi olacak. Babam maaşımın az olacağını düşünüyor. Maaşım az olsa da, bu işte çok şey öğreneceğim. Tom ne derse desin, fikrimi değiştirmeyeceğim. Ne kadar zor olursa olsun, bunu başarmak istiyorum. Ne olursa olsun, vazgeçmeyeceğim. Ben artık çocuk değilim, lütfen bana güven. Seni her hafta arayacağım. Kızın Elif",
     "Moves from a conceded fact (olmasa da) to a possible setback (olmasa bile) to a flat refusal (ne olursa olsun)."
    ]
   }
@@ -1405,8 +1405,8 @@ export const EXT_ADV_TR_6 = advBlock('tr', 52, [
     "neyse ki"
    ],
    "model": [
-    "Dürüst olmak gerekirse, şehrimizde ulaşım kolay değil. Otobüsler ucuz, şüphesiz, fakat pek hızlı değil. Ne yazık ki birçok insan her gün işe geç kalıyor. Neyse ki yeni trenler var ve bildiğim kadarıyla her zaman zamanında geliyorlar. Kabul etmeliyim ki ben de bazen arabayla gidiyorum. Ama bu sorunu göz ardı edemeyiz.",
-    "Each frame does its own job: candour, a granted point, regret, relief, the limits of knowledge, an admission."
+    "Dürüst olmak gerekirse, şehrimizde ulaşım kolay değil. Otobüsler şüphesiz ucuz, fakat pek hızlı değil. Sabahları merkeze gitmek bazen bir saat sürüyor. Ne yazık ki birçok insan bu yüzden işe geç kalıyor. Neyse ki yeni trenler var ve bildiğim kadarıyla genellikle zamanında geliyorlar. Ancak istasyon birçok mahalleden uzak; oraya gitmek için yine otobüse binmek gerekiyor. Belediyenin hiçbir şey yapmadığını söylemek doğru olmaz, çünkü geçen yıl yeni otobüsler alındı. Yine de akşam dokuzdan sonra otobüs beklemek, nasıl desem, biraz sabır istiyor. Kabul etmeliyim ki ben de bazen arabayla gidiyorum ve trafiği daha da kötü yapıyorum. Bence çözüm o kadar zor değil: Otobüsler için ayrı bir yol yapılmalı ve geceleri daha çok otobüs olmalı. Her şey bir günde değişmez, ama bu sorunu göz ardı edemeyiz.",
+    "Each frame does its own job: candour, a granted point, regret, relief, the limits of knowledge, an admission; biraz sabır istiyor understates the criticism of the evening buses. The town and its transport are invented for the exercise."
    ]
   }
  }

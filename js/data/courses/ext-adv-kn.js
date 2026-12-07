@@ -281,7 +281,7 @@ export const EXT_ADV_KN = advBlock('kn', 25, [
    ]
   },
   "writing": {
-   "prompt": "Write a short note (about 80 words) to a friend describing your town, today's weather and your room. Use -ಆಗಿದೆ for at least two descriptions and ತರಹ for one comparison.",
+   "prompt": "Write a short note (6–8 sentences) to a friend describing your town, today's weather and your room. Use -ಆಗಿದೆ for at least two descriptions and ತರಹ for one comparison.",
    "sub": "A good answer names the place, describes it with -ಆಗಿದೆ (ಶಾಂತಿಯುತವಾಗಿದೆ, ಚೆನ್ನಾಗಿದೆ), compares one thing with ತರಹ, mentions something heavy or careless, and closes with ಮತ್ತೆ ಸಿಗೋಣ.",
    "use": [
     "ಹಳ್ಳಿ",
@@ -289,7 +289,7 @@ export const EXT_ADV_KN = advBlock('kn', 25, [
     "ಭಾರ"
    ],
    "model": [
-    "ನನ್ನ ಊರು ಮೈಸೂರು. ಇವತ್ತು ವೆದರ್ ಚೆನ್ನಾಗಿದೆ. ಹಳ್ಳಿ ಶಾಂತಿಯುತವಾಗಿದೆ. ಈ ಕೊಠಡಿ ಹಂದಿಮನೆ ತರಹ ಇದೆ. ಈ ಚೀಲ ತುಂಬಾ ಭಾರ. ಮತ್ತೆ ಸಿಗೋಣ!",
+    "ಪ್ರಿಯ ಗೆಳೆಯ, ಹೇಗಿದ್ದೀಯ? ನನ್ನ ಊರು ಮೈಸೂರು. ಇವತ್ತು ಇಲ್ಲಿ ವೆದರ್ ಚೆನ್ನಾಗಿದೆ. ನಮ್ಮ ಮನೆಯ ಹತ್ತಿರ ಒಂದು ಚಿಕ್ಕ ಹಳ್ಳಿ ಇದೆ. ಆ ಹಳ್ಳಿ ಶಾಂತಿಯುತವಾಗಿದೆ. ಆದರೆ ನನ್ನ ಕೊಠಡಿ ಹಂದಿಮನೆ ತರಹ ಇದೆ! ನೆಲದ ಮೇಲೆ ಒಂದು ಚೀಲ ಇದೆ; ಅದು ತುಂಬಾ ಭಾರ. ಮತ್ತೆ ಸಿಗೋಣ!",
     "The model moves from the town to the weather to the room, uses -ಆಗಿದೆ twice, ತರಹ once and ends with a friendly closing."
    ]
   }
@@ -1053,8 +1053,8 @@ export const EXT_ADV_KN = advBlock('kn', 25, [
     "ಓಡೋವಾಗ"
    ],
    "model": [
-    "ನಿನ್ನೆ ನಾನು ಬೇಗ ಎದ್ದೆ. ನಾನು ಕಾಫಿ ಕುಡಿದೆ. ಆಮೇಲೆ ನಾನು ಒಂಟಿಯಾಗಿ ಪಯಣ ಮಾಡಿದೆ. ಈ ಚಕ್ರ ಓಡೋವಾಗ ಅಲ್ಲಾಡುತ್ತೆ. ನಂತರ ನಾನು ಹುರಿದ ಬೆಂಡೆಕಾಯಿ ತಿಂದೆ.",
-    "The model keeps a clear past-tense sequence, moves it on with ಆಮೇಲೆ and ನಂತರ, and adds one spoken 'when' clause."
+    "ನಿನ್ನೆ ನನಗೆ ರಜೆ ಇತ್ತು. ನಾನು ಬೇಗ ಎದ್ದೆ. ಮೊದಲು ನಾನು ಕಾಫಿ ಕುಡಿದೆ. ಆಮೇಲೆ ನಾನು ಒಂಟಿಯಾಗಿ ಒಂದು ಹಳ್ಳಿಗೆ ಪಯಣ ಮಾಡಿದೆ. ನನ್ನ ಹಳೆಯ ಸೈಕಲ್ ತೆಗೆದುಕೊಂಡು ಹೋದೆ. ಅದರ ಒಂದು ಚಕ್ರ ಓಡೋವಾಗ ಅಲ್ಲಾಡುತ್ತೆ, ಆದ್ದರಿಂದ ನಾನು ನಿಧಾನವಾಗಿ ಹೋದೆ. ದಾರಿಯಲ್ಲಿ ಹೋಗುವಾಗ ಒಂದು ಸುಂದರವಾದ ಕೆರೆ ನೋಡಿದೆ. ಅಲ್ಲಿ ಸ್ವಲ್ಪ ಹೊತ್ತು ಕುಳಿತುಕೊಂಡೆ. ನಾನು ಹಳ್ಳಿಗೆ ಬಂದಾಗ ಹನ್ನೆರಡು ಗಂಟೆ ಆಗಿತ್ತು. ಆಮೇಲೆ ನಾನು ನನ್ನ ಅಜ್ಜಿಯ ಮನೆಗೆ ಹೋದೆ. ಅಜ್ಜಿ ನನ್ನನ್ನು ನೋಡಿ ತುಂಬಾ ಸಂತೋಷಪಟ್ಟರು. ಅವರು ನನಗಾಗಿ ಅಡುಗೆ ಮಾಡಿದರು. ನಾನು ಅನ್ನ ಮತ್ತು ಹುರಿದ ಬೆಂಡೆಕಾಯಿ ತಿಂದೆ. ಊಟದ ನಂತರ ನಾವು ಬಹಳ ಹೊತ್ತು ಮಾತನಾಡಿದೆವು. ನಂತರ ಮಳೆ ಬಂತು. ಮಳೆ ನಿಂತ ಮೇಲೆ ನಾನು ಮನೆಗೆ ಹಿಂತಿರುಗಿದೆ. ರಾತ್ರಿ ನಾನು ಬೇಗ ಮಲಗಿದೆ. ನನಗೆ ತುಂಬಾ ಸುಸ್ತಾಗಿತ್ತು, ಆದರೆ ಅದು ಒಳ್ಳೆಯ ದಿನ.",
+    "The model keeps a clear past-tense sequence, moves it on with ಆಮೇಲೆ and ನಂತರ, and uses 'when' and 'while' clauses in spoken (ಓಡೋವಾಗ) and written form (ಹೋಗುವಾಗ, ಬಂದಾಗ)."
    ]
   }
  },
@@ -1509,8 +1509,8 @@ export const EXT_ADV_KN = advBlock('kn', 25, [
     "ಬದಲಾಯಿಸುವುದಕ್ಕೆ"
    ],
    "model": [
-    "ಕಡಿಮೆ ಸಮಯದಲ್ಲಿ ಇಂಗ್ಲಿಷ್ ಕಲಿಯುವುದು ಅಸಾಧ್ಯ. ಯಾರೋ ಯಾರೊಬ್ಬರ ದೃಷ್ಟಿಕೋನವನ್ನು ಬದಲಾಯಿಸುವುದಕ್ಕೆ ತುಂಬಾನೆ ಕಷ್ಟ. ಜಗತ್ತಿನ ಬಹಳ ಭಾಗಗಳಲ್ಲಿ, ಕೈ ಬೀಸುವುದು ಸ್ನೇಹಪೂರ್ವಕ ಸಂಕೇತವಾಗಿದ್ದು, \"ಹಲೋ\" ಎಂಬರ್ಥ ನೀಡುತ್ತದೆ. ಪ್ರತಿದಿನ ನಾನು ಸುಧಾರಿಸುತ್ತಿದ್ದೇನೆ.",
-    "The model states a general claim with a verbal-noun subject, adds a second abstract point with -ಉವುದಕ್ಕೆ, gives a cultural example and closes on a personal note."
+    "ಕಡಿಮೆ ಸಮಯದಲ್ಲಿ ಒಂದು ಭಾಷೆ ಕಲಿಯುವುದು ಅಸಾಧ್ಯ. ಹೊಸ ಪದಗಳನ್ನು ಓದುವುದು ಸುಲಭ, ಆದರೆ ಅವುಗಳನ್ನು ನೆನಪಿನಲ್ಲಿ ಇಟ್ಟುಕೊಳ್ಳುವುದು ಕಷ್ಟ. ಜನರ ಜೊತೆ ಮಾತನಾಡುವುದು ಇನ್ನೂ ಕಷ್ಟ, ಯಾಕೆಂದರೆ ನಾವು ತಪ್ಪು ಮಾಡುವುದಕ್ಕೆ ಹೆದರುತ್ತೇವೆ. ಪ್ರತಿದಿನ ಸ್ವಲ್ಪ ಕಲಿಯುವುದು ಒಳ್ಳೆಯದು; ಒಂದೇ ದಿನದಲ್ಲಿ ಎಲ್ಲವನ್ನೂ ಕಲಿಯುವುದಕ್ಕೆ ಆಗಲ್ಲ.\n\nಭಾಷೆ ಕಲಿಯುವುದು ಎಂದರೆ ಪದಗಳನ್ನು ಕಲಿಯುವುದು ಮಾತ್ರವಲ್ಲ. ಸಂಸ್ಕೃತಿಯನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳುವುದು ಕೂಡ ಮುಖ್ಯ. ಉದಾಹರಣೆಗೆ, ಜಗತ್ತಿನ ಬಹಳ ಭಾಗಗಳಲ್ಲಿ ಕೈ ಬೀಸುವುದು ಸ್ನೇಹಪೂರ್ವಕ ಸಂಕೇತವಾಗಿದ್ದು, \"ಹಲೋ\" ಎಂಬರ್ಥ ನೀಡುತ್ತದೆ.\n\nಹಳೆಯ ಅಭ್ಯಾಸವನ್ನು ಬದಲಾಯಿಸುವುದಕ್ಕೆ ಕೂಡ ತುಂಬಾ ಸಮಯ ಬೇಕು. ಬೆಳಿಗ್ಗೆ ಬೇಗ ಏಳುವುದು ನನಗೆ ಮೊದಲು ತುಂಬಾ ಕಷ್ಟವಾಗಿತ್ತು. ಮೊದಲ ವಾರದಲ್ಲಿ ನಾನು ಎರಡು ಬಾರಿ ಮಾತ್ರ ಬೇಗ ಎದ್ದೆ. ಆದರೆ ನಾನು ಪ್ರಯತ್ನ ಮಾಡುವುದನ್ನು ನಿಲ್ಲಿಸಲಿಲ್ಲ. ಈಗ ನಾನು ಪ್ರತಿದಿನ ಆರು ಗಂಟೆಗೆ ಎದ್ದು ಅರ್ಧ ಗಂಟೆ ಇಂಗ್ಲಿಷ್ ಓದುತ್ತೇನೆ. ಇನ್ನೂ ಅನೇಕ ತಪ್ಪುಗಳನ್ನು ಮಾಡುತ್ತೇನೆ, ಆದರೆ ಈಗ ಚಿಕ್ಕ ಕಥೆಗಳನ್ನು ಓದುವುದಕ್ಕೆ ಆಗುತ್ತದೆ. ನಿಧಾನವಾಗಿ, ಆದರೆ ಪ್ರತಿದಿನ ನಾನು ಸುಧಾರಿಸುತ್ತಿದ್ದೇನೆ.",
+    "The model states a claim with a verbal-noun subject, adds a cultural example, moves to changing a habit with -ಉವುದಕ್ಕೆ and closes on a personal note about progress."
    ]
   }
  },

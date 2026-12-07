@@ -796,7 +796,7 @@ export const EXT_ADV_NE_5 = advBlock('ne', 50, [
    ]
   },
   "writing": {
-   "prompt": "You have been offered a job in another town. Write to a friend about what you have not decided yet, what you think, what you doubt and what you hope.",
+   "prompt": "You have been offered a job in another town. Write to a friend (100–130 words) about what you have not decided yet, what you think, what you doubt and what you hope.",
    "sub": "Contains an open question with भन्ने or भनेर, an impression with भन्ने लाग्छ, a doubt, and a wish with भन्ने चाहन्छु.",
    "use": [
     "भन्ने",
@@ -804,7 +804,7 @@ export const EXT_ADV_NE_5 = advBlock('ne', 50, [
     "परिवार"
    ],
    "model": [
-    "मैले के गर्ने भन्ने निर्णय गरेको छैन। मलाई नयाँ काम राम्रो छ भन्ने लाग्छ। तर नयाँ ठाउँ सुरक्षित छ भन्ने कुरामा म विश्वस्त छैन। मेरो परिवार के चाहन्छ भन्ने कुरा पनि महत्त्वपूर्ण छ। जाने कि नजाने भनेर म मेरो परिवारसँग कुरा गर्नेछु। म यो सफल होस् भन्ने चाहन्छु।",
+    "प्रिय सरिता, मैले अर्को सहरमा एउटा काम पाएको छु, तर मैले के गर्ने भन्ने निर्णय गरेको छैन। मलाई नयाँ काम राम्रो छ भन्ने लाग्छ, किनभने तलब बढी छ र म धेरै नयाँ कुरा सिक्न सक्छु। तर म त्यहाँ खुसी हुन्छु भन्ने कुरामा म विश्वस्त छैन। त्यो सहरमा म कसैलाई चिन्दिनँ, र घरको भाडा कति हुन्छ भन्ने पनि मलाई थाहा छैन। मेरो परिवार के चाहन्छ भन्ने कुरा पनि महत्त्वपूर्ण छ। मेरो बुबा जानुपर्छ भन्नुहुन्छ, तर आमा केही भन्नुहुन्न। मलाई आमा दुखी हुनुहुन्छ भन्ने लाग्छ। जाने कि नजाने भनेर म शनिबार मेरो परिवारसँग कुरा गर्नेछु, किनभने मैले सोमबारसम्म जवाफ दिनुपर्छ। म गएँ भने सबै कुरा सफल होस् भन्ने चाहन्छु। तिमीलाई के लाग्छ? मलाई चाँडै लेख।",
     "Moves from the open question to an impression, a doubt and a wish, each closed with भन्ने or भनेर."
    ]
   }
@@ -1308,7 +1308,7 @@ export const EXT_ADV_NE_5 = advBlock('ne', 50, [
    ]
   },
   "writing": {
-   "prompt": "Write a short opinion piece on learning a language as an adult. Relate effort to progress, compare learning from books with talking to people, and end with the condition for success.",
+   "prompt": "Write an opinion piece (120–150 words) on learning a language as an adult. Relate effort to progress, compare learning from books with talking to people, and end with the condition for success.",
    "sub": "Uses जति … त्यति, जबकि and जबसम्म, each in a full sentence, and keeps one clear line of argument.",
    "use": [
     "जति",
@@ -1316,8 +1316,8 @@ export const EXT_ADV_NE_5 = advBlock('ne', 50, [
     "जबसम्म"
    ],
    "model": [
-    "भाषा सिक्न सजिलो छैन, तर तपाईं जति उमेरको भए पनि सिक्न सक्नुहुन्छ। तपाईं जति धेरै पढ्नुहुन्छ, त्यति राम्रो बोल्नुहुन्छ। किताबबाट व्याकरण सिक्न सकिन्छ जबकि बोल्न सिक्न साथीसँग कुरा गर्नुपर्छ। भाषा मात्र होइन, संस्कृति पनि सिक्नुपर्छ। जबसम्म तपाईं हरेक दिन पढ्नुहुन्छ, तपाईं सफल हुनुहुनेछ।",
-    "Opens with a concession, links effort and progress with जति … त्यति, contrasts with जबकि and closes on a lasting condition."
+    "भाषा सिक्न सजिलो छैन, तर जुनसुकै उमेरमा पनि सिक्न सकिन्छ। धेरै मानिसहरू भन्छन् कि ठूलो भएपछि नयाँ भाषा सिक्न ढिलो हुन्छ। मलाई त्यस्तो लाग्दैन। बच्चाहरूसँग धेरै समय हुन्छ, जबकि ठूला मानिसहरूसँग अनुभव र स्पष्ट लक्ष्य हुन्छ। तपाईं जति धेरै अभ्यास गर्नुहुन्छ, त्यति राम्रो बोल्नुहुन्छ। तर किताब पढ्नु मात्र अभ्यास होइन। किताबबाट व्याकरण सिक्न सकिन्छ, जबकि बोल्न सिक्न मानिसहरूसँग कुरा गर्नुपर्छ। किताबले तपाईंलाई जति पनि समय दिन्छ, तर साथीले तुरुन्तै जवाफ खोज्छ। त्यही बेला हामी साँच्चै बोल्न सिक्छौं। कुरा गर्दा गल्ती पनि हुन्छ, तर गल्तीसँग डराउनु हुँदैन। यसबाहेक, मानिसहरूसँग कुरा गर्दा हामी भाषा मात्र होइन, संस्कृति पनि सिक्छौं। त्यसैले किताब र कुराकानी दुवै चाहिन्छ: बिहान बीस मिनेट पढ्नुहोस्, अनि साँझ कसैसँग नयाँ शब्दहरू प्रयोग गर्नुहोस्। सफल हुन एउटा कुरा नभई हुँदैन। जबसम्म तपाईं हरेक दिन अलिकति भए पनि अभ्यास गर्नुहुन्छ, तबसम्म तपाईं अगाडि बढिरहनुहुन्छ।",
+    "Opens with a concession, links effort and progress with जति … त्यति, contrasts twice with जबकि and closes on a lasting condition with जबसम्म … तबसम्म."
    ]
   }
  }

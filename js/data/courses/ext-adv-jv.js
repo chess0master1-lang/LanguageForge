@@ -1188,8 +1188,8 @@ export const EXT_ADV_JV = advBlock('jv', 25, [
     "kawit"
    ],
    "model": [
-    "Aku ora tau seneng lelungan numpak sepur. Aku kulina tangi ésuk. Wis setaun kapungkur kawit aku teka mréné. Aku wis sinau basa Prancis lawasé setaun. Wingi aku ora sinau blas.",
-    "The model combines never, habit, since and duration, and ends with a contrasting detail."
+    "Aku kulina tangi ésuk, amarga omahku adoh saka kantor. Saben dina aku numpak bis. Wis setaun kapungkur kawit aku teka mréné. Biyèn aku manggon nèng désa lan ora tau numpak bis. Aku uga wis sinau basa Prancis lawasé setaun, nanging aku durung tau lunga menyang Prancis. Wingi aku ora sinau blas, amarga aku kesel banget. Sesuk aku arep sinau menèh.",
+    "The model combines a habit with kulina, never with ora tau and durung tau, since with kawit and a duration with lawasé, and ends with a contrasting detail."
    ]
   }
  },
@@ -1659,8 +1659,8 @@ export const EXT_ADV_JV = advBlock('jv', 25, [
     "katentreman"
    ],
    "model": [
-    "Metune teknologi anyar ngidini kita ndeleng lan nliti sungsunan lan proses ing utek sing durung dingerteni sadurunge. Panggunaan rekaman vidio wis ngasilake panemuan penting. Mlebu Afrika Kidul numpak mobil minangka cara sing sangar kanggo ndeleng kabeh kaendahan derah. Akehe katentreman batin sing diduweni wong iku korelasine sebrang-sebrangan karo akehe kakencengan sajeroning awak lan atine wong iku.",
-    "The model builds every sentence around an abstract noun or a nominalised verb phrase, the core of formal Javanese prose."
+    "Panemuan anyar lan lelungan bisa ngowahi cara kita ndeleng donya. Metune teknologi anyar ngidini kita ndeleng lan nliti proses ing utek sing durung dingerteni sadurunge. Panggunaan rekaman vidio uga wis ngasilake panemuan penting. Nanging, ora kabeh kawruh asale saka piranti. Mlebu Afrika Kidul numpak mobil minangka cara sing apik kanggo ndeleng kabeh kaendahan dhaerah iku. Ndeleng kauripane wong liya uga marakake kita ngerti yen pakulinan kita dhewe dudu siji-sijine pilihan. Saka pangerten iku bisa thukul katentreman batin, amarga kita ora gampang wedi marang bab sing anyar.",
+    "The model links its ideas with abstract nouns (panemuan, kaendahan, pakulinan, katentreman) and twice uses a verb phrase as subject (Mlebu Afrika Kidul …, Ndeleng kauripane wong liya …)."
    ]
   }
  }

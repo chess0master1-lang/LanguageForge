@@ -213,7 +213,7 @@ export const EXT_ADV_CS_3 = advBlock('cs', 39, [
    ]
   },
   "writing": {
-   "prompt": "Write four to six sentences: tell a friend what they should not have done and ask where they want to go (ty forms), then do the same for a guest you address as vy.",
+   "prompt": "Write 100–130 words: tell a friend what they should not have done and ask where they want to go (ty forms), then do the same for a guest you address as vy.",
    "sub": "Friend part uses ty forms; guest part uses vy forms; no mixing.",
    "use": [
     "pravdu",
@@ -221,8 +221,8 @@ export const EXT_ADV_CS_3 = advBlock('cs', 39, [
     "chyba"
    ],
    "model": [
-    "S Tomem jsi mluvit neměl. Kam chceš jít? Prosím, řekni mi pravdu. S Tomem jste mluvit neměli. Kam chcete jet? Můžete tady zůstat přes noc. Řekněte jim, že to byla chyba.",
-    "You shouldn't have talked to Tom. Where do you want to go? Tell me the truth, please. You shouldn't have talked to Tom. Where do you want to go? You can stay here for the night. Tell them it was a mistake. (The model gives the friend ty forms and the guest vy forms)"
+    "Petře, s Tomem jsi včera mluvit neměl. Víš přece, že neumí mlčet. Teď už o naší oslavě ví celá firma a překvapení je pryč. Prosím, řekni mi pravdu: co všechno jsi mu řekl? No nic, už se na tebe nezlobím. Kam chceš jít na večeři? Vyber si restauraci, ty je tady znáš lépe než já.\n\nPane Nováku, omlouvám se, ale s Tomem jste o té smlouvě mluvit neměl. Nemohl jste to vědět, a proto to není vaše vina. Kdyby se vás na to někdo ptal, řekněte mu, prosím, že to byla chyba a že ještě není nic rozhodnuto. A teď něco příjemnějšího. Kam chcete jít dnes večer? Jestli jste unavený, můžete tady zůstat přes noc. Pokoj pro hosty je připravený.",
+    "Petr, you shouldn't have talked to Tom yesterday. You know he can't keep quiet. Now the whole company knows about our party and the surprise is gone. Please tell me the truth: what exactly did you tell him? Never mind, I'm not angry with you any more. Where do you want to go for dinner? Choose a restaurant, you know them here better than I do. — Mr Novák, I'm sorry, but you shouldn't have talked to Tom about that contract. You couldn't have known, so it isn't your fault. If anyone asks you about it, please tell them that it was a mistake and that nothing has been decided yet. And now something more pleasant. Where do you want to go tonight? If you are tired, you can stay here for the night. The guest room is ready. (The model gives the friend ty forms and the guest vy forms; with one man, vy takes the singular participle: jste … neměl)"
    ]
   },
   "situations": [

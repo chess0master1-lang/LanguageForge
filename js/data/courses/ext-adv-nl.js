@@ -426,7 +426,7 @@ export const EXT_ADV_NL = advBlock('nl', 32, [
    ]
   },
   "writing": {
-   "prompt": "Write an email to a shop about something you bought that is broken. Say what you bought and when, what is wrong with it, and what solution you want: a repair, an exchange or your money back.",
+   "prompt": "Write an email (50–80 words) to a shop about something you bought that is broken. Say what you bought and when, what is wrong with it, and what solution you want: a repair, an exchange or your money back.",
    "sub": "A greeting, the product and when you bought it, the problem with kapot, a polite request with Ik zou graag …, and one clear solution.",
    "use": [
     "kapot",
@@ -434,7 +434,7 @@ export const EXT_ADV_NL = advBlock('nl', 32, [
     "terugbetaling"
    ],
    "model": [
-    "Geachte heer, mevrouw, ik heb gisteren bij u een telefoon gekocht. De telefoon is kapot. Kunt u hem repareren? Zo niet, dan zou ik graag mijn geld terug willen. Stuur me alstublieft een terugbetaling.",
+    "Geachte heer, mevrouw, vorige week heb ik bij u een telefoon gekocht. Sinds gisteren is hij kapot: het scherm blijft zwart en ik kan niemand bellen. Ik heb de telefoon niet laten vallen. Kunt u hem deze week repareren? Als dat niet lukt, zou ik graag een terugbetaling willen. Ik heb de bon nog en kan zaterdag naar de winkel komen. Met vriendelijke groet, Anna de Vries",
     "The model names the product and time, states the fault with kapot, asks for a repair first and politely requests a refund as the alternative."
    ]
   },
@@ -931,8 +931,8 @@ export const EXT_ADV_NL = advBlock('nl', 32, [
     "gemeld"
    ],
    "model": [
-    "Toen een buurtbewoner een gaslek meldde, ging een ambtenaar van het gasbedrijf direct naar de plek toe. Volgens getuigen was er daarna een enorme explosie. Er zijn geen ernstige verwondingen gemeld. De politie verklaarde dat vijf mensen voor shocksymptomen werden behandeld. De politie onderzoekt de oorzaak van het ongeval.",
-    "Every fact is tied to a source (getuigen, de politie) or reported impersonally, and the volgens-sentence keeps verb-second order."
+    "Explosie na gaslek, geen ernstig gewonden. In een woonwijk heeft zich gisteravond volgens de politie een zware explosie voorgedaan. Een buurtbewoner meldde rond acht uur dat hij gas rook, waarna het gasbedrijf naar eigen zeggen direct een medewerker stuurde. Volgens getuigen was er kort daarna een enorme knal en stond een leeg huis binnen enkele minuten in brand. Er zijn geen ernstige verwondingen gemeld. Wel verklaarde de brandweer dat vijf mensen ter plaatse voor shock zijn behandeld. Een woordvoerder van de gemeente meldde dat twaalf gezinnen de nacht bij familie of in een hotel hebben doorgebracht. Over de oorzaak is volgens de politie nog niets bekend. Zij onderzoekt de zaak samen met het gasbedrijf en vraagt getuigen om zich te melden.",
+    "Every fact is tied to a source (de politie, getuigen, de brandweer, een woordvoerder) or reported impersonally with er zijn … gemeld, and the volgens-sentences keep verb-second order."
    ]
   }
  },

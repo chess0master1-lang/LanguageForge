@@ -783,7 +783,7 @@ export const EXT_ADV_FI_4 = advBlock('fi', 40, [
    ]
   },
   "writing": {
-   "prompt": "Write a short post for a travel forum about the places you have and have not visited, and ask another traveller about their experience.",
+   "prompt": "Write a post (50–80 words) for a travel forum about the places you have and have not visited, and ask another traveller about their experience.",
    "sub": "A good answer uses the perfect with koskaan or ikinä, counts visits with kertaa or kahdesti, and ends with an Oletko koskaan …? question.",
    "use": [
     "koskaan",
@@ -791,7 +791,7 @@ export const EXT_ADV_FI_4 = advBlock('fi', 40, [
     "ikinä"
    ],
    "model": [
-    "Olen käynyt kaikkialla Euroopassa. Olen käynyt kahdesti Kiotossa. En ole koskaan käynyt Yhdysvalloissa. En ole ikinä ollut Afrikassa. Oletko koskaan käynyt Australiassa?",
+    "Hei kaikki! Rakastan matkustamista, ja olen käynyt melkein kaikkialla Euroopassa. Italiassa olen käynyt ainakin viisi kertaa. Olen käynyt myös kahdesti Kiotossa, ja haluaisin mennä sinne uudelleen, koska kaupunki on niin kaunis. En ole kuitenkaan koskaan käynyt Yhdysvalloissa, enkä ole ikinä ollut Afrikassa. Ensi vuonna aion matkustaa Australiaan ensimmäistä kertaa. Oletko koskaan käynyt siellä? Mikä paikka oli mielestäsi paras, ja kuinka kauan olit siellä? Kiitos jo etukäteen!",
     "The model contrasts places visited and never visited and closes with a question that invites a reply."
    ]
   }
@@ -1003,15 +1003,15 @@ export const EXT_ADV_FI_4 = advBlock('fi', 40, [
    ]
   },
   "writing": {
-   "prompt": "Write a short reflective paragraph about a past decision you regret: what you did, what would have happened otherwise, and what you wish now.",
+   "prompt": "Write a reflective paragraph (70–100 words) about a past decision you regret: what you did, what would have happened otherwise, and what you wish now.",
    "sub": "A good answer contains at least one full jos … olisi + -nut sentence, one olisi voinut sentence and one wish with kunpa or toivon, että.",
    "use": [
     "kunpa",
     "huonommin"
    ],
    "model": [
-    "Toivon, etten minä olisi mennyt niin nuorena naimisiin. Jos olisin tiennyt tuon, en olisi sanonut sellaista hänelle. Olisimme käyneet Tomin luona jos meillä olisi ollut enemmän aikaa. Kunpa olisit soittanut ensin. Se olisi voinut mennä huonommin.",
-    "The model combines a regret, two unreal conditions, a wish with kunpa and a consoling olisi voinut."
+    "Kadun vieläkin sitä, että lopetin opinnot kesken. Olin silloin kaksikymmentävuotias, ja sain hyvän työpaikan ulkomailta. Halusin lähteä heti, enkä kuunnellut ketään. Jos olisin odottanut vuoden, olisin saanut opinnot valmiiksi. Olisin voinut lähteä ulkomaille myöhemminkin. Jos olisin tiennyt, miten vaikeaa on opiskella työn ohella, en olisi tehnyt sellaista päätöstä. Kunpa olisin kysynyt neuvoa vanhemmiltani! Kaikki olisi tietysti voinut mennä paljon huonommin, sillä opin uuden kielen ja tapasin vaimoni. Silti toivon, että lapseni ajattelevat asioita pidempään kuin minä.",
+    "The model combines a regret, two unreal conditions, a wish with kunpa, a consoling olisi voinut and a hope for the future with toivon, että."
    ]
   }
  },
@@ -1719,15 +1719,15 @@ export const EXT_ADV_FI_4 = advBlock('fi', 40, [
    ]
   },
   "writing": {
-   "prompt": "Write a short account of a day when you arrived somewhere and found that things had already happened before you came.",
+   "prompt": "Write an account (100–130 words) of a day when you arrived somewhere and found that things had already happened before you came.",
    "sub": "A good answer keeps the main events in the imperfect, steps back with the pluperfect (oli / olivat + -nut) and links the two with kun or koska.",
    "use": [
     "niinpä",
     "tapahtua"
    ],
    "model": [
-    "Kun tulin lipputoimistoon kahdeksalta aamulla, siellä oli jo monta ihmistä. Jotkut heistä olivat tulleet kuudelta. Niinpä en saanut Peterille lupaamiani lippuja. Olin kadottanut kynäni. Olimme huolissamme että jotakin oli tapahtunut.",
-    "The model keeps two time layers apart: the morning in the imperfect, what had come before in the pluperfect."
+    "Olin luvannut ostaa Peterille ja minulle liput lauantain konserttiin. Kun tulin lipputoimistoon kahdeksalta aamulla, luulin olevani ensimmäinen. Siellä oli kuitenkin jo monta ihmistä. Jotkut heistä olivat tulleet kuudelta, ja eräs nainen oli tuonut mukanaan jopa tuolin. Odotin kaksi tuntia sateessa, koska olin unohtanut sateenvarjoni kotiin. Kun vihdoin pääsin sisään, viimeiset liput oli juuri myyty. Niinpä en saanut Peterille lupaamiani lippuja. Soitin hänelle heti, mutta hän ei vastannut koko päivänä. Olin huolissani ja pelkäsin, että hänelle oli tapahtunut jotakin. Kun illalla menin hänen luokseen, hän avasi oven ja nauroi. Hän oli unohtanut puhelimensa töihin, eikä hän ollut edes huomannut sitä. Sitä paitsi hänen siskonsa oli ostanut meille liput netistä jo edellisenä päivänä.",
+    "The model keeps two time layers apart: the day itself in the imperfect, what had come before in the pluperfect (olivat tulleet, oli tuonut, oli myyty, oli ostanut)."
    ]
   }
  },

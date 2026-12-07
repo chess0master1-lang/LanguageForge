@@ -1273,14 +1273,14 @@ export const EXT_ADV_HU_2 = advBlock('hu', 33, [
    ]
   },
   "writing": {
-   "prompt": "Write four or five sentences in Hungarian about a long trip that has ended. Use végre at least once, front ritkán or soha for emphasis, and finish with a soha ne warning.",
+   "prompt": "Write 100–130 words in Hungarian about a long trip that has ended. Use végre at least once, front ritkán or soha for emphasis, and finish with a soha ne warning.",
    "sub": "Végre for relief, a fronted adverb, and a closing soha ne warning.",
    "use": [
     "ritkán",
     "soha"
    ],
    "model": [
-    "Végre vége. Végre itthon vagyunk! A vonat végre megérkezett. Ritkán látom őt. Soha ne nézz vissza!",
+    "Végre itthon vagyunk! Három hétig utaztunk, és az utolsó nap volt a leghosszabb. Reggel hatkor már az állomáson álltunk, de a vonat csak délben érkezett meg. Ritkán voltam olyan fáradt, mint akkor. A gyerekek a bőröndökön aludtak, a férjem pedig hideg kávét ivott, és nem szólt egy szót sem. Amikor végre felszálltunk, kiderült, hogy mások ülnek a helyünkön. Soha nem felejtem el azt az idős hölgyet, aki azonnal felállt, és átadta a helyét a kislányomnak. Ritkán találkozik az ember ilyen kedves idegennel. Éjfél után értünk haza. A lakásban hideg volt, a hűtő pedig üres, mégis boldogok voltunk. Most már nevetünk az egészen, de egy dolgot megtanultam, és neked is azt tanácsolom: hosszú útra soha ne indulj el ennivaló nélkül!",
     "Végre carries the relief, ritkán is fronted for emphasis and the last sentence is the soha ne warning."
    ]
   }

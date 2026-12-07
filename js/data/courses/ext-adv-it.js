@@ -181,8 +181,8 @@ export const EXT_ADV_IT = advBlock('it', 30, [
     "affrontare"
    ],
    "model": [
-    "Mary dice che ha visto Tom quando era a Boston. Dice che resterà per cena. Ha detto di non essere assetata. Hanno detto che non erano interessati. Tom mi ha detto di affrontare la verità.",
-    "The compact model separates reported information from an instruction addressed to the narrator."
+    "Ciao Anna, ecco i messaggi di oggi. Mary dice che ha visto Tom quando era a Boston. Dice anche che stasera resterà per cena e che porterà un dolce. Ho parlato del viaggio con Luca e Paolo, ma hanno detto che non erano interessati. Tom mi ha detto di affrontare la verità: senza di loro il viaggio costa troppo. Ha ragione, quindi per ora restiamo a casa e ne parliamo a cena. Infine, mi ha detto di chiamare l'albergo entro domani.",
+    "The model names the source of each message and separates a plan (dice che resterà), a refusal (hanno detto che non erano interessati) and instructions addressed to the narrator (mi ha detto di + infinitive)."
    ]
   }
  },
@@ -399,8 +399,8 @@ export const EXT_ADV_IT = advBlock('it', 30, [
     "porterò"
    ],
    "model": [
-    "Dovete essere stanchi. Forse Tom può aiutare. Forse porterò Tom. Forse Tom riesce a vincere. Probabilmente perderei.",
-    "The compact model distinguishes an inferred state, open possibilities, and a probable hypothetical result."
+    "Ciao ragazzi, domani c'è la gara! Dovete essere stanchi: ieri avete corso per tre ore. Anche Tom deve essere un po' nervoso, perché stamattina non ha detto una parola. Però è in ottima forma, e forse riesce a vincere. Io non partecipo: contro di lui probabilmente perderei. Preferisco dare una mano. Forse porterò Tom in macchina, così può riposare durante il viaggio. Forse Mary può aiutare con l'acqua e i panini. Se non piove, partiamo alle sette; se piove, forse prendiamo il treno.",
+    "The model distinguishes inferred states with a reason (dovete essere stanchi, deve essere nervoso), open possibilities with forse and a probable hypothetical result (probabilmente perderei)."
    ]
   }
  },
@@ -610,7 +610,7 @@ export const EXT_ADV_IT = advBlock('it', 30, [
    ]
   },
   "writing": {
-   "prompt": "Write 80–150 words reassessing someone’s reputation. Distinguish a personal impression, an apparent fact, a restricted evaluation, and a view held by only some people. End with a cautious reassessment. Build your response from the supplied vocabulary and sentences.",
+   "prompt": "Write 100–130 words reassessing someone’s reputation. Distinguish a personal impression, an apparent fact, a restricted evaluation, and a view held by only some people. End with a cautious reassessment. Use the supplied sentences as a base.",
    "sub": "Clear differences between personal assessment, apparent evidence, limited scope, and attribution.",
    "use": [
     "apparentemente",
@@ -618,8 +618,8 @@ export const EXT_ADV_IT = advBlock('it', 30, [
     "economisti"
    ],
    "model": [
-    "Lui è un genio in un certo senso. Alcuni economisti la pensano così. Apparentemente, Tom è un uomo occupato. Mi sembra logico. Sembra che mi sia sbagliato su di lei.",
-    "The compact model qualifies both the scope of its evaluation and the source of its claims."
+    "Per anni ho pensato che la professoressa Neri fosse una persona fredda. Molti dicono che è un genio, e in un certo senso è vero: pochi conoscono la storia dei prezzi quanto lei. Alcuni economisti la pensano così; altri, invece, trovano vecchie le sue idee. Apparentemente è sempre occupata, perché la porta del suo ufficio è quasi sempre chiusa. Mi sembrava logico, quindi, pensare che non amasse parlare con gli studenti. La settimana scorsa, però, mi ha dedicato un'ora intera e ha risposto con pazienza a tutte le mie domande. Certo, un solo incontro non basta per conoscere una persona, e forse era semplicemente una buona giornata. Tuttavia, sembra che mi sia sbagliato su di lei, almeno in parte.",
+    "The model limits its evaluation (in un certo senso), attributes a view to some people only (alcuni economisti), marks apparent evidence (apparentemente) and a personal impression (mi sembrava logico), and ends with a cautious reassessment (sembra che mi sia sbagliato, almeno in parte)."
    ]
   }
  },
@@ -1251,7 +1251,7 @@ export const EXT_ADV_IT = advBlock('it', 30, [
    ]
   },
   "writing": {
-   "prompt": "Write 80–150 words explaining the supplied passage about information, simulation models, and mental processes to a reader unfamiliar with the topic. Preserve the difference between resources, models, and the processes they help explain. Use only supplied vocabulary and avoid adding claims about how a particular model works.",
+   "prompt": "Write 80–150 words explaining the supplied passage about information, simulation models, and mental processes to a reader unfamiliar with the topic. Preserve the difference between resources, models, and the processes they help explain. Use the supplied vocabulary as a base and avoid adding claims about how a particular model works.",
    "sub": "An accessible explanation that keeps information and material as resources, models as a method, and understanding as the aim.",
    "use": [
     "informazioni",
@@ -1259,8 +1259,8 @@ export const EXT_ADV_IT = advBlock('it', 30, [
     "processi mentali"
    ],
    "model": [
-    "Abbiamo una grande quantità di informazioni e materiale. Questo ci offre una grande quantità di informazioni e materiale per creare modelli di simulazione che ci aiutino a comprendere i nostri processi mentali. I modelli di simulazione sono un modo per comprendere i nostri processi mentali. Mi sembra logico.",
-    "The compact model restates the technical relationship without inventing details of a simulation."
+    "Che cosa succede nella nostra mente quando pensiamo, ricordiamo o prendiamo una decisione? Non è facile rispondere, perché nessuno può vedere un pensiero. Oggi, però, abbiamo una grande quantità di informazioni e materiale. Da sole, queste risorse non spiegano nulla: sono come i mattoni prima che ci sia una casa. Ci servono per creare modelli di simulazione che ci aiutino a comprendere i nostri processi mentali. Attenzione, però, a non confondere le due cose: il modello non è la mente, così come una carta geografica non è il paese che rappresenta. È un modo per capire, non ciò che vogliamo capire. In poche parole, le informazioni sono il punto di partenza, i modelli lo strumento e la comprensione lo scopo.",
+    "The model explains the technical relationship with two everyday comparisons (bricks and a house, a map and a country), keeps resources, method and aim apart, and invents no details of a simulation."
    ]
   }
  }

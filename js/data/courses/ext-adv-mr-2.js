@@ -217,7 +217,7 @@ export const EXT_ADV_MR_2 = advBlock('mr', 33, [
    ]
   },
   "writing": {
-   "prompt": "Write 4 to 6 short sentences about what you are not and what you do not do. Put नाही or नाहीये in every sentence. Aim for 80 to 150 words if you can add more.",
+   "prompt": "Write 5–6 short sentences about what you are not and what you do not do. Put नाही or नाहीये in every sentence.",
    "sub": "Every sentence is negative; नाही follows the verb; नाहीये follows a describing word; the sentences are short and complete.",
    "use": [
     "तयार",
@@ -225,8 +225,8 @@ export const EXT_ADV_MR_2 = advBlock('mr', 33, [
     "नाहीये"
    ],
    "model": [
-    "मी तयार नाहीये. मी थकलो नाहीये. मी रडत नाही. मला मेरी आवडत नाही. मी खोटं बोलत नाही आहे. मी सांगू शकत नाही.",
-    "mī tayār nāhīye. mī thakalo nāhīye. mī raḍat nāhī. malā Merī āvaḍat nāhī. mī khoṭaṃ bolat nāhī āhe. mī sāṅgū shakat nāhī. — The model puts नाही after the verb and नाहीये after the describing word."
+    "मी तयार नाहीये. मी थकलो नाहीये. मी आजारी नाहीये. मला चहा आवडत नाही. मी खोटं बोलत नाही. मी मांस खात नाही.",
+    "mī tayār nāhīye. mī thakalo nāhīye. mī ājārī nāhīye. malā chahā āvaḍat nāhī. mī khoṭaṃ bolat nāhī. mī māṃs khāt nāhī. — The model puts नाही after the verb and नाहीये after the describing word."
    ]
   }
  },
@@ -466,7 +466,7 @@ export const EXT_ADV_MR_2 = advBlock('mr', 33, [
    ]
   },
   "writing": {
-   "prompt": "Write a short note with two parts: ask an older neighbour how they are and whether they are home, then ask your friend Tom the same. Use तुम्ही and आहात with the neighbour and तू and आहेस with Tom. Aim for 80 to 150 words if you can add more.",
+   "prompt": "Write a short note (6–8 sentences) with two parts: ask an older neighbour how they are and whether they are home, then ask your friend Tom the same. Use तुम्ही and आहात with the neighbour and तू and आहेस with Tom.",
    "sub": "The neighbour part uses तुम्ही and आहात; the part for Tom uses तू and आहेस; every question is complete.",
    "use": [
     "तुम्ही",
@@ -474,8 +474,8 @@ export const EXT_ADV_MR_2 = advBlock('mr', 33, [
     "आहेस"
    ],
    "model": [
-    "तुम्ही कसे आहात? तुम्ही घरी आहात का? तुम्ही एकटे आहात? टॉम, तू कसा आहेस? तू घरी आहेस का?",
-    "tumhī kase āhāt? tumhī gharī āhāt kā? tumhī ekaṭe āhāt? Ṭom, tū kasā āhes? tū gharī āhes kā? — The model uses तुम्ही with आहात for the neighbour and तू with आहेस for Tom."
+    "नमस्कार, काका! तुम्ही कसे आहात? तुम्ही आज संध्याकाळी घरी आहात का? मला तुम्हाला भेटायचं आहे. टॉम, तू कसा आहेस? तू आज घरी आहेस का? मला तुझ्याशी बोलायचं आहे. मला फोन कर!",
+    "namaskār, kākā! tumhī kase āhāt? tumhī āj sandhyākāḷī gharī āhāt kā? malā tumhālā bheṭāychaṃ āhe. Ṭom, tū kasā āhes? tū āj gharī āhes kā? malā tujhyāshī bolāychaṃ āhe. malā phon kar! — The model uses तुम्ही with आहात for the neighbour (काका, 'uncle') and तू with आहेस for Tom."
    ]
   },
   "situations": [
@@ -1323,8 +1323,8 @@ export const EXT_ADV_MR_2 = advBlock('mr', 33, [
     "पत्र"
    ],
    "model": [
-    "तुम्हाला माझी सगळी पत्र मिळाली का? मी टॉमची माफी मागितली. तुम्ही मला माफ कराल का? कृपया एका व्यक्तीला निवडा. तुमचे खूप आभार.",
-    "tumhālā mājhī sagaḷī patra miḷālī kā? mī Ṭomchī māphī māgitlī. tumhī malā māph karāl kā? kṛpayā ekā vyaktīlā nivaḍā. tumche khūp ābhār. — The model keeps the polite तुम्ही forms from the first question to the thanks."
+    "आदरणीय जोशी सर, नमस्कार. तुम्हाला माझी सगळी पत्रं मिळाली का? गेल्या महिन्यात मी तुम्हाला दोन पत्रं पाठवली होती. मागच्या आठवड्यातल्या बैठकीला मी येऊ शकलो नाही आणि तुम्हाला आधी कळवलंही नाही, याबद्दल मी तुमची मनापासून माफी मागतो. त्या दिवशी माझी आई अचानक आजारी पडली आणि मला तिला दवाखान्यात घेऊन जावं लागलं. आता तिची तब्येत बरी आहे. तरीही तुम्हाला माझी वाट पाहावी लागली, याचं मला वाईट वाटतं. कृपया मला माफ करा. बैठकीत कोणते निर्णय झाले, हे तुम्ही मला थोडक्यात सांगितलं, तर मी माझं काम वेळेवर पूर्ण करू शकेन. तुम्हाला वेळ असेल, तर पुढच्या आठवड्यात मी तुमच्या ऑफिसमध्ये येऊन तुम्हाला भेटेन. तुमच्या सोयीचा दिवस कृपया मला कळवा. तुम्ही मला नेहमीच मदत केली आहे, त्याबद्दल तुमचे खूप आभार. तुमचा, अमित",
+    "The letter keeps the polite तुम्ही forms from the first question to the thanks, explains the absence before asking forgiveness (माफी मागतो, कृपया मला माफ करा) and makes its request with a soft condition (… तर मी … शकेन). The people are invented."
    ]
   }
  }

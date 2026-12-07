@@ -1299,15 +1299,15 @@ export const EXT_ADV_NE_2 = advBlock('ne', 34, [
    ]
   },
   "writing": {
-   "prompt": "Write a short formal note of four sentences in which you state a problem, add a second point, and draw a conclusion. Use यसबाहेक to add a point and यसर्थ or त्यसकारण to conclude. Keep the sentences in the formal style of the examples and put each connector at the beginning of the sentence it introduces (or after the noun it joins, for यसर्थ).",
+   "prompt": "Write a formal note (120–150 words) in which you state a problem, add a second point, and draw a conclusion. Use यसबाहेक to add a point and यसर्थ or त्यसकारण to conclude. Keep the sentences in the formal style of the examples and put each connector at the beginning of the sentence it introduces (or after the noun it joins, for यसर्थ).",
    "sub": "A good answer states a problem, adds a point with यसबाहेक, and ends with a conclusion introduced by यसर्थ or त्यसकारण.",
    "use": [
     "यसर्थ",
     "त्यसकारण"
    ],
    "model": [
-    "पिसाउने बरफका साथसाथै चरम मौसमका कारण उद्धार कार्यमा बाधा पुर्‍याइरहेको छ। यसबाहेक, त्यस्तो गर्न असफल हुँदा गम्भीर परिणामहरू हुन्छन्: मानसिक चिन्तामा वृद्धि, कुपोषण र अन्ततः मृत्यु हुन्छ। तिनीहरू गुप्तीकरण गरिएका हुन्छन् र यसर्थ जासुसी गर्न कठिन हुन्छ। त्यसकारण, मे महिनामा कुनै पनि सुरु मितिका लागि एउटा ब्याककन्ट्री अनुमति 1 जनवरीमा उपलब्ध हुन्छ।",
-    "The model states a problem, adds a point with यसबाहेक, and concludes with यसर्थ and त्यसकारण."
+    "विद्यालयको पुस्तकालय भवनको छाना पुरानो भएकाले वर्षाको समयमा कोठामा पानी आउने गरेको छ। गत महिनाको वर्षाका कारण धेरै पुस्तकहरू भिजेका छन् र दुईवटा कोठा प्रयोग गर्न नसकिने अवस्थामा छन्। फलस्वरूप, विद्यार्थीहरूले पढ्न पर्याप्त ठाउँ पाएका छैनन्। यसबाहेक, भवनको बिजुलीको तार पनि पुरानो भएकाले आगलागीको जोखिम बढेको छ। विद्यालयले यसअघि दुई पटक सानो मर्मत गरेको थियो, तर त्यसले समस्या समाधान गरेन। यस्तो मर्मतमा हरेक वर्ष खर्च हुन्छ र यसर्थ यो उपाय लामो समयका लागि महँगो हुन्छ। नयाँ छानाका लागि सुरुमा बढी रकम आवश्यक हुनेछ, तर त्यसपछि धेरै वर्षसम्म ठूलो मर्मत गर्नुपर्ने छैन। त्यसकारण, अर्को वर्षा सुरु हुनुभन्दा पहिले छाना र बिजुलीको तार दुवै फेर्न विद्यालय व्यवस्थापन समितिलाई अनुरोध गरिन्छ। काम पूरा नभएसम्म पुस्तकहरू मुख्य भवनको सुरक्षित कोठामा राख्नु राम्रो हुनेछ। यसका लागि शिक्षक र अभिभावक दुवैको सहयोग आवश्यक छ।",
+    "The note states one problem (a leaking school library), adds a risk with यसबाहेक, weighs the cheap repair with यसर्थ and draws the request as its conclusion with त्यसकारण. The school and the details are invented for the exercise."
    ]
   }
  }

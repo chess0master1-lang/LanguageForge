@@ -269,7 +269,7 @@ export const EXT_ADV_JV_4 = advBlock('jv', 45, [
    ]
   },
   "writing": {
-   "prompt": "You want to go to the market tomorrow. Write two short messages (30–50 words together): a polite one to your older neighbour, Bu Sari, and an informal one to your friend Ann. Ask each of them what time she goes to the market and say what you are going to buy.",
+   "prompt": "You want to go to the market tomorrow. Write two short messages (6–8 sentences together): a polite one to your older neighbour, Bu Sari, and an informal one to your friend Ann. Ask each of them what time she goes to the market and say what you are going to buy.",
    "sub": "Krama to Bu Sari (panjenengan, tindak, peken) and ngoko to Ann (kowé, lunga, pasar), with no mixing inside a message.",
    "use": [
     "peken",
@@ -277,7 +277,7 @@ export const EXT_ADV_JV_4 = advBlock('jv', 45, [
     "kowé"
    ],
    "model": [
-    "Sugeng enjing, Bu Sari. Jam pinten panjenengan tindak dhateng peken? Kula badhe tumbas woh-wohan. Matur nuwun, Bu. / Ann, jam pira kowé lunga menyang pasar? Aku arep tuku gedhang. Suwun!",
+    "Sugeng enjing, Bu Sari. Mbenjing jam pinten panjenengan tindak dhateng peken? Kula badhe tumbas woh-wohan. Matur nuwun, Bu. / Ann, sesuk jam pira kowé lunga menyang pasar? Aku arep tuku gedhang. Suwun, ya!",
     "The same question is asked twice, and every word that depends on the listener changes; kula takes tumbas, not an honorific verb."
    ]
   },
@@ -572,8 +572,8 @@ export const EXT_ADV_JV_4 = advBlock('jv', 45, [
     "didandani"
    ],
    "model": [
-    "Ana sing klèru nèng omah sing anyar. Temboké reged lan kulkas iki ora adhem. Kayané kulkas iki isa didandani, nanging aku ora ngerti piye carane. Kowé isa ngéwangi aku sesuk, ora? Aku bakal ngresiki tembok dhéwé. Mengko bengi kowé tak tilpun, ya? Suwun!",
-    "Names the problems, separates what the writer will do (ngresiki tembok dhéwé) from what the friend is asked to do, promises a call with tak, and stays in ngoko. Your own answer should give more detail."
+    "Piyé kabaré? Aku wis pindhah, nanging ana sing klèru nèng omah sing anyar. Temboké reged lan kulkas iki ora adhem. Wingi aku tuku iwak, nanging saiki wis mambu. Kayané kulkas iki isa didandani, nanging aku ora ngerti piyé carané. Aku bakal ngresiki tembok dhéwé, banjur tak cèt putih. Kowé isa ngéwangi aku ndandani kulkas sesuk, ora? Aja lali nggawa piranti, ya, amarga aku durung duwé. Aku sing masak, dadi awak dhéwé isa mangan bareng. Mengko bengi kowé tak tilpun, ya? Suwun!",
+    "Names the two problems, separates what the writer will do (ngresiki tembok dhéwé, tak cèt putih) from what the friend is asked to do, promises a call with tak, and stays in ngoko."
    ]
   }
  },
@@ -873,8 +873,8 @@ export const EXT_ADV_JV_4 = advBlock('jv', 45, [
     "dipunanggé"
    ],
    "model": [
-    "Dina Minggu ayo masak bareng ing omah. Tekaa jam lima sore, aja telat! Anggona jus limun katimbang werak. / Bu Sari ingkang kinurmatan, dinten Minggu kula badhe masak wonten griya. Sumangga rawuh jam gangsal sonten. Sumangga jus limunipun dipunanggé, sanes werakipun. Matur nuwun sanget, Bu.",
-    "The orders tekaa and anggona become sumangga rawuh and sumangga … dipunanggé, and the writer’s own actions stay at plain krama. It shows the frame; add more detail of your own."
+    "Dina Minggu ayo masak bareng ing omah. Tekaa jam lima sore, aja telat! Awake dhewe arep masak iwak. Aja lali nggawa lombok sethithik, ya. Anggona jus limun katimbang werak, supaya rasane luwih seger. Sawise iku, ayo mangan bareng! / Bu Sari ingkang kinurmatan, dinten Minggu kula badhe masak ulam wonten griya kaliyan kanca-kanca. Menawi wonten wekdal, sumangga rawuh jam gangsal sonten. Panjenengan boten perlu ngasta punapa-punapa. Sumangga jus limunipun dipunanggé, sanes werakipun, supados raosipun langkung seger. Kula saestu remen menawi panjenengan saged rawuh. Matur nuwun sanget, Bu.",
+    "The orders tekaa and anggona become sumangga rawuh and sumangga … dipunanggé; the honorific verbs rawuh and ngasta are only for Bu Sari, and the writer’s own actions stay at plain krama."
    ]
   },
   "situations": [
@@ -1225,8 +1225,8 @@ export const EXT_ADV_JV_4 = advBlock('jv', 45, [
     "dudu ateges"
    ],
    "model": [
-    "Intine, tulisan iki ngandhakake menawa blog bisa ngewangi siswa supaya nulis luwih apik. Salah siji alesan yaiku anane pamaca, sing umume marakake tulisane siswa owah. Kanthi tembung liya, dudu mung blog sing penting, nanging uga pamaca. Nanging, iku dudu ateges blog bisa ngganti guru. Miturut aku, isih ana siji masalah: kritig uga bisa marakake siswa wedi nulis. Mula, guru tetep penting.",
-    "The paraphrase shifts the focus from the blog to its readers without strengthening the claim, and miturut aku marks where the summary stops and the opinion starts. Develop both parts further in your own answer."
+    "Intine, tulisan iki ngandhakake menawa blog bisa ngewangi siswa supaya nulis luwih apik. Salah siji alesan yaiku anane pamaca. Wiwitane, tulisane siswa kerep isih akeh salahe, nanging umume dadi luwih tliti yen ana wong liya sing maca. Kanthi tembung liya, dudu mung blog sing penting, nanging uga pamaca. Miturut tulisan kasebut, blog uga bisa nyengkuyung siswa sinau bareng ing njaban jam sekolah lan ngandharake panemune dhewe. Nanging, iku dudu ateges blog bisa ngganti guru, amarga pamaca durung mesthi bisa nerangake salahe.\n\nSaiki panemuku dhewe. Miturut aku, tulisan iki migunani, nanging isih ana siji masalah sing ora dirembug: kritig uga bisa marakake siswa wedi nulis. Mula, aku luwih seneng yen blog kasebut wiwitane mung diwaca dening kanca sakelas. Sawise siswa wani, lagi dibukak kanggo wong akeh. Kanthi cara iki, guru tetep penting, lan siswa tetep seneng nulis.",
+    "The paraphrase shifts the focus from the blog to its readers without strengthening the claim (bisa, umume and durung mesthi are kept), and Saiki panemuku dhewe and miturut aku mark where the summary stops and the opinion starts."
    ]
   }
  },

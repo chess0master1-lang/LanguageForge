@@ -183,7 +183,7 @@ export const EXT_ADV_FR_2 = advBlock('fr', 39, [
    ]
   },
   "writing": {
-   "prompt": "Write 4 short sentences about a family at home: who is hungry, what you have, what is needed and what you must do (80 to 150 words are expected in a full answer; keep it short and exact).",
+   "prompt": "Write 5 or 6 short sentences about a family at home: who is hungry, what you have, what is needed and what you must do.",
    "sub": "A good answer uses avoir faim, avoir besoin de and il me faut.",
    "use": [
     "besoin",
@@ -191,7 +191,7 @@ export const EXT_ADV_FR_2 = advBlock('fr', 39, [
     "nourriture"
    ],
    "model": [
-    "J'ai de la nourriture. Les enfants ont faim. Nous avons besoin de vous. Il me faut rester ici.",
+    "Nous sommes à la maison. Les enfants ont faim. J'ai de la nourriture, mais je n'ai pas de pain. Nous avons besoin de pain et de lait. Il me faut aller au magasin. Mon mari reste avec les enfants.",
     "The model uses avoir faim, avoir besoin de and il me faut."
    ]
   }
@@ -393,7 +393,7 @@ export const EXT_ADV_FR_2 = advBlock('fr', 39, [
    ]
   },
   "writing": {
-   "prompt": "You meet a guest you do not know. Write 4 short questions to this person. Use vous each time (80 to 150 words are expected in a full answer; keep it short and exact).",
+   "prompt": "You meet a guest you do not know. Write 6 to 8 short questions to this person. Use vous each time.",
    "sub": "A good answer uses vous with the right verb, e.g. avez-vous, êtes-vous, voulez-vous, and no tu.",
    "use": [
     "avez-vous",
@@ -401,8 +401,8 @@ export const EXT_ADV_FR_2 = advBlock('fr', 39, [
     "tout"
    ],
    "model": [
-    "Avez-vous tout lu ? Êtes-vous chez moi ? Pourquoi le voulez-vous ? Est-ce que vous voulez manger ?",
-    "All four questions use vous for a stranger."
+    "Comment vous appelez-vous ? Êtes-vous un ami de Marie ? D'où venez-vous ? Avez-vous trouvé la maison facilement ? Voulez-vous boire quelque chose ? Est-ce que vous voulez manger avec nous ? Est-ce que vous mangez de tout ? Avez-vous froid ?",
+    "All eight questions use vous for a stranger, with inversion (avez-vous, voulez-vous) or est-ce que."
    ]
   },
   "situations": [

@@ -281,7 +281,7 @@ export const EXT_ADV_PT_4 = advBlock('pt', 50, [
    ]
   },
   "writing": {
-   "prompt": "Tomorrow you travel by train. Write two short messages (about 80 words together): one to the woman who runs your hotel, whom you have never met, and one to a friend who can meet you at the station.",
+   "prompt": "Tomorrow you travel by train. Write two short messages (three or four sentences each, plus greetings): one to the woman who runs your hotel, whom you have never met, and one to a friend who can meet you at the station.",
    "sub": "The first message uses a senhora throughout and opens and closes politely; the second uses você and friendly words such as Oi and Tchau.",
    "use": [
     "o hotel",
@@ -289,7 +289,7 @@ export const EXT_ADV_PT_4 = advBlock('pt', 50, [
     "tchau"
    ],
    "model": [
-    "Bom dia, senhora. Eu tenho uma reserva para amanhã e chego às oito da noite. A senhora pode me dizer se o hotel fica perto da estação de trem? Muito obrigado. Oi, Tom! Como vai? Amanhã chego às oito com duas malas. Você pode me esperar? Eu vou estar na frente da estação. Tchau!",
+    "Bom dia, senhora. Eu tenho uma reserva para amanhã e chego às oito da noite. A senhora pode me dizer se o hotel fica perto da estação de trem? Eu também gostaria de jantar no hotel, se for possível. Muito obrigado. Oi, Tom! Como vai? Amanhã chego às oito com duas malas. Você pode me esperar? Eu vou estar na frente da estação. Tchau!",
     "The same arrival is told twice: a senhora pode to the hotel owner, você pode to the friend, with a matching greeting each time."
    ]
   },
@@ -584,7 +584,7 @@ export const EXT_ADV_PT_4 = advBlock('pt', 50, [
     "reclamar"
    ],
    "model": [
-    "Bom dia, senhora. Desculpe-me por incomodá-la, mas o telefone que eu comprei ontem na sua loja não funciona. A senhora poderia consertar o telefone ou devolver o meu dinheiro? Preciso de uma solução até amanhã, porque uso o telefone para trabalhar. Muito obrigada. Oi, Tom! O meu telefone novo já está quebrado. Eu não gosto de reclamar, mas que dia horrível! Você me ajuda a escolher outro?",
+    "Bom dia, senhora. Desculpe-me por incomodá-la, mas o telefone que eu comprei ontem na sua loja não funciona: não consigo ouvir nada. A senhora poderia consertar o telefone ou devolver o meu dinheiro? Preciso de uma solução até amanhã, porque uso o telefone para trabalhar. Muito obrigada. Oi, Tom! O meu telefone novo já está quebrado. Eu não gosto de reclamar, mas que dia horrível! Já escrevi para a gerente e agora estou esperando a resposta. Você me ajuda a escolher outro?",
     "The complaint opens with an apology and offers two solutions; the note to Tom drops a senhora and says the same thing bluntly."
    ]
   },
@@ -937,7 +937,7 @@ export const EXT_ADV_PT_4 = advBlock('pt', 50, [
     "o prazo"
    ],
    "model": [
-    "Oi, Ana! A reunião de amanhã foi adiada, tá? Agora a gente tem mais dois dias pra terminar tudo, então você não precisa ficar até tarde hoje. Bom dia, senhor Wang. A reunião de amanhã foi adiada, pois o relatório ainda está incompleto. Há alguns detalhes que precisamos discutir com o senhor antes que o prazo termine. O senhor poderia vir ao nosso escritório na quinta-feira às duas e meia?",
+    "Oi, Ana! A reunião de amanhã foi adiada, tá? O relatório ainda não tá pronto. Agora a gente tem mais dois dias pra terminar tudo, então você não precisa ficar até tarde hoje. Bom dia, senhor Wang. Lamento informar que a reunião de amanhã foi adiada, pois o relatório ainda está incompleto. Há alguns detalhes que precisamos discutir com o senhor antes que o prazo termine. O senhor poderia vir ao nosso escritório na quinta-feira às duas e meia? Se esse horário não for conveniente, podemos marcar a reunião para sexta-feira de manhã. O relatório completo será enviado ao senhor na véspera, para que possa lê-lo com toda a calma. Peço desculpas por qualquer inconveniente. Agradeço desde já a sua compreensão.",
     "The fact is the same; tá, a gente and pra in the chat give way to há, precisamos and o senhor poderia in the message to the client."
    ]
   },
@@ -1296,8 +1296,8 @@ export const EXT_ADV_PT_4 = advBlock('pt', 50, [
     "a fatura"
    ],
    "model": [
-    "Senhora Lee: agradecemos a pronta resposta ao nosso lembrete. Entendemos as dificuldades que a senhora descreve, mas lamentamos não poder dar mais tempo à senhora, uma vez que a fatura está atrasada há dois meses. Estamos, no entanto, dispostos a dividir o valor devido: a metade agora e o resto em janeiro. Caso a senhora esteja de acordo com esta proposta, pedimos que nos escreva até sexta-feira. Oi, Tom! Falei com a cliente: mais tempo, não, mas ela pode pagar a metade agora. A gente fala disso mais tarde, tá?",
-    "Thanks, concession, refusal, reason and offer follow in that order; the note to Tom keeps only the decision."
+    "Senhora Lee: agradecemos a pronta resposta ao nosso lembrete. Entendemos as dificuldades que a senhora descreve, mas lamentamos não poder conceder-lhe mais tempo, uma vez que a fatura está atrasada há dois meses e que, como empresa pequena, também temos contas a pagar. Estamos, no entanto, dispostos a dividir o valor devido: a metade agora e o resto em janeiro, sem juros. Caso a senhora esteja de acordo com esta proposta, pedimos que nos escreva até sexta-feira. Enviaremos então uma nova fatura com as duas datas de pagamento. Se não recebermos uma resposta até esse dia, teremos de exigir o pagamento do valor total. Esperamos, porém, que isso não seja necessário, pois a senhora é nossa cliente há muitos anos. Continuamos à sua disposição para qualquer dúvida. Atenciosamente, Ana Silva. Oi, Tom! Falei com a cliente: mais tempo, não, mas ela pode pagar a metade agora. A gente fala disso mais tarde, tá?",
+    "Thanks, concession, refusal, reason and offer follow in that order; the note to Tom keeps only the decision. The company, the client and the debt are invented."
    ]
   },
   "situations": [

@@ -1613,15 +1613,15 @@ export const EXT_ADV_NL_4 = advBlock('nl', 45, [
    ]
   },
   "writing": {
-   "prompt": "A friend's ticket never arrived and the sender has not replied. Write a message in Dutch saying what must have happened, what the sender is probably doing, and what cannot be true. Use moeten wel, zullen wel, vast and kan niet.",
+   "prompt": "A friend's ticket never arrived and the sender has not replied. Write a message in Dutch (70–100 words) saying what must have happened, what the sender is probably doing, and what cannot be true. Use moeten wel, zullen wel, vast and kan niet.",
    "sub": "Four to six sentences: at least one deduction about the past (moet + participle + hebben/zijn), one confident guess with zal wel or vast, one exclusion with kan niet, and one weaker speculation with waarschijnlijk.",
    "use": [
     "kloppen",
     "ongetwijfeld"
    ],
    "model": [
-    "Tom heeft nooit gereageerd. Het moet een vergissing zijn geweest. Hij is waarschijnlijk druk. Hij zal wel moe zijn na een lange dag. Dat kan niet kloppen. Ze zijn ongetwijfeld meer dan alleen vrienden.",
-    "Moves from a past deduction through confident guesses to an exclusion, grading certainty with moet, zal wel, waarschijnlijk and kan niet."
+    "Hoi Lisa, wat vervelend dat je kaartje nooit is aangekomen! Het moet wel een vergissing zijn geweest. Tom moet het naar je oude adres hebben gestuurd, want je bent pas verhuisd. Hij heeft nog niet gereageerd, maar hij is waarschijnlijk druk, en na zijn werk zal hij wel moe zijn. Dat hij je vergeten is, kan niet kloppen: gisteren vroeg hij me nog hoe laat jij komt. Hij leest je bericht vast vanavond, en dan stuurt hij je ongetwijfeld meteen een nieuw kaartje.",
+    "Moves from past deductions (moet … zijn geweest, moet … hebben gestuurd) through guesses to an exclusion, grading certainty with moet wel, ongetwijfeld, vast, zal wel, waarschijnlijk and kan niet."
    ]
   }
  },
@@ -1916,15 +1916,15 @@ export const EXT_ADV_NL_4 = advBlock('nl', 45, [
    ]
   },
   "writing": {
-   "prompt": "Summarise a set of figures in Dutch for a report: one quantity that has risen, one that has fallen (with start and end values or a share), one average, and one hedged total. Use stijgen, dalen, procent, gemiddeld and ruim precisely.",
+   "prompt": "Summarise a set of figures in Dutch for a report (100–130 words): one quantity that has risen, one that has fallen (with start and end values or a share), one average, and one hedged total. Use stijgen, dalen, procent, gemiddeld and ruim precisely.",
    "sub": "Four to six sentences; perfect tense with zijn for completed changes (zijn gestegen, is gedaald), van … naar or met for the size of a change, a share with procent van and a singular verb, and a hedged total with ruim or meer dan.",
    "use": [
     "gemiddeld",
     "ruim"
    ],
    "model": [
-    "De prijzen zijn gestegen. De temperaturen zijn flink gedaald. In dit land is het gemiddeld aantal kinderen per gezin gedaald van 2 naar 1,5. Slechts zestien procent van de leraren van deze school is vrouwelijk. In Nederland leven ruim 2,5 miljoen mensen onder de armoedegrens.",
-    "Each sentence states one figure precisely: direction, degree, start and end values, a share with its singular verb, and a hedged total."
+    "In de afgelopen vijf jaar is het aantal leden van onze bibliotheek gestegen van 4.000 naar 5.000, een toename van 25 procent. Vooral onder jongeren was de groei groot: inmiddels is veertig procent van de leden jonger dan achttien jaar. Het aantal geleende boeken is daarentegen flink gedaald: vijf jaar geleden leende een lid gemiddeld twaalf boeken per jaar, nu zijn dat er nog maar negen. De kosten zijn in dezelfde periode met tien procent gestegen, vooral doordat de energieprijzen hoger zijn geworden. In totaal kwamen er vorig jaar ruim 60.000 bezoekers. Daaruit blijkt dat de bibliotheek niet alleen meer een plek is om boeken te lenen, maar ook om te studeren en anderen te ontmoeten.",
+    "Each figure is stated precisely: start and end values (van … naar), the size of a change (met tien procent), a share with its singular verb, an average and a hedged total with ruim. The figures are invented for the exercise."
    ]
   }
  }

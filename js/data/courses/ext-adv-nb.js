@@ -690,7 +690,7 @@ export const EXT_ADV_NB = advBlock('nb', 31, [
    ]
   },
   "writing": {
-   "prompt": "Write a short message to a friend about your plans for the coming weeks: one trip you have decided on, one thing you cannot postpone, and one thing you are postponing and why.",
+   "prompt": "Write a short message (50–80 words) to a friend about your plans for the coming weeks: one trip you have decided on, one thing you cannot postpone, and one thing you are postponing and why.",
    "sub": "A good answer uses the present tense with neste for a fixed plan, bestemt meg for å for a decision, utsette for a postponement, and gives a reason or a time with til.",
    "use": [
     "utsette",
@@ -698,7 +698,7 @@ export const EXT_ADV_NB = advBlock('nb', 31, [
     "presis"
    ],
    "model": [
-    "Jeg reiser til Chicago neste lørdag morgen. Jeg har bestemt meg for å besøke en slektning der. Vi kan ikke utsette møtet på fredag, så jeg skal prøve å være der presis. Turen min til Skottland utsetter jeg til det er varmere.",
+    "Hei, Anna! Jeg reiser til Chicago neste lørdag morgen. Jeg har bestemt meg for å besøke en slektning der, og jeg blir der i en uke. Vi kan ikke utsette møtet på fredag, så jeg skal prøve å være der presis. Turen min til Skottland utsetter jeg til det er varmere, for jeg liker ikke å reise når det er kaldt. Har du lyst til å bli med da?",
     "The model gives a fixed plan, a decision, an obligation and a postponement with its condition, each with the unit's form."
    ]
   }
@@ -1623,7 +1623,7 @@ export const EXT_ADV_NB = advBlock('nb', 31, [
    ]
   },
   "writing": {
-   "prompt": "Write the opening of a short speech for a celebration or a debate. Use at least three rhetorical figures from this unit: a triad, a mirror sentence, a jo … jo sentence and a rising list ending in til syvende og sist.",
+   "prompt": "Write the opening of a short speech (100–130 words) for a celebration or a debate. Use at least three rhetorical figures from this unit: a triad, a mirror sentence, a jo … jo sentence and a rising list ending in til syvende og sist.",
    "sub": "A strong answer sets the figures in a clear order, uses flere and mer(e) correctly in the jo … jo sentence, inverts the verb in the second jo-clause and ends on its strongest point.",
    "use": [
     "til syvende og sist",
@@ -1631,8 +1631,8 @@ export const EXT_ADV_NB = advBlock('nb', 31, [
     "lever"
    ],
    "model": [
-    "Vi kommer til å lage historie i dag. Jeg kom, jeg så, jeg erobret. Jeg lever ikke for å spise, men jeg spiser for å leve. Jeg hater aldri folk; jeg lar dem hate seg selv. Jo mere ost, jo flere hull, og til syvende og sist: jo mere ost det er, jo mindre ost har vi.",
-    "The model opens with a promise, then stacks a triad, two mirror sentences and the jo … jo paradox, saving the punchline for til syvende og sist."
+    "Kjære venner! I dag fyller osteklubben vår ti år, og vi kommer til å lage historie i kveld. Vi kom, vi så, vi spiste. Noen tror at vi lever for å spise. Nei, vi lever ikke for å spise, vi spiser for å leve, men vi gjør det gjerne med et glass vin. Alle her vet at jo mere ost det er, jo flere hull er det, og jo flere hull det er, jo mindre ost har vi. Med vennskap er det heldigvis omvendt: Jo mer vi deler, jo mer får vi igjen. Vi har delt ost, vi har delt brød, vi har delt sorger og gleder, og til syvende og sist har vi delt livet med hverandre.",
+    "The model opens with a promise, then stacks a triad, a mirror sentence and the jo … jo paradox, with the verb first after the second jo-phrase, and saves its strongest point for til syvende og sist. The cheese club is invented."
    ]
   }
  }

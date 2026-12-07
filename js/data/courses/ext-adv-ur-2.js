@@ -1218,7 +1218,7 @@ export const EXT_ADV_UR_2 = advBlock('ur', 34, [
    ]
   },
   "writing": {
-   "prompt": "Write three or four sentences in Urdu: add a fact about a person with کے علاوہ, give a cause with کے نتیجے میں and state a feeling with افسوس ہے کہ.",
+   "prompt": "Write a short text in Urdu (120–150 words) about a person you invent: add a fact about the person with کے علاوہ, give a cause with کے نتیجے میں and state a feeling with افسوس ہے کہ.",
    "sub": "Uses کے علاوہ to add and کے نتیجے میں to name a result.",
    "use": [
     "کے علاوہ",
@@ -1226,8 +1226,8 @@ export const EXT_ADV_UR_2 = advBlock('ur', 34, [
     "افسوس"
    ],
    "model": [
-    "ڈاکٹر ہونے کے علاوہ وہ ایک مشہور مصنف بھی تھا۔ طوفان کے نتیجے میں افریقہ کے بہت سے لوگ ہلاک ہو گئے تھے۔ افسوس ہے کہ وہ اتنے لمبے عرصے سے بیمار ہے۔",
-    "The model adds with کے علاوہ, names a cause with کے نتیجے میں and states regret with افسوس ہے کہ."
+    "ڈاکٹر سلیم ہمارے شہر کے ایک چھوٹے ہسپتال میں کام کرتے تھے۔ ڈاکٹر ہونے کے علاوہ وہ ایک مشہور مصنف بھی تھے۔ وہ دن میں مریضوں کا علاج کرتے تھے اور رات کو بچوں کے لیے کہانیاں لکھتے تھے۔ دس سال پہلے ہمارے علاقے میں ایک خطرناک طوفان آیا۔ طوفان کے نتیجے میں بہت سے لوگ بے گھر ہو گئے اور کئی سڑکیں بند ہو گئیں۔ ڈاکٹر صاحب نے تین دن تک آرام نہیں کیا۔ علاج کے علاوہ انہوں نے اپنا گھر بھی ان لوگوں کے لیے کھول دیا جن کے پاس رہنے کی جگہ نہیں تھی۔ اس طرح انہوں نے کئی لوگوں کی جان بچائی۔ لیکن اتنی محنت کے نتیجے میں ان کی اپنی صحت خراب ہو گئی۔ افسوس ہے کہ وہ اتنے لمبے عرصے سے بیمار ہیں۔ اب وہ لکھ نہیں سکتے، مگر بچے آج بھی ان کی کہانیاں پڑھتے ہیں۔",
+    "The model adds facts with کے علاوہ, names causes with کے نتیجے میں, draws a conclusion with اس طرح and states regret with افسوس ہے کہ. The doctor and the storm are invented."
    ]
   }
  }

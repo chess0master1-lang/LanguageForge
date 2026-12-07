@@ -942,7 +942,7 @@ export const EXT_ADV_HU = advBlock('hu', 28, [
     "szerintem"
    ],
    "model": [
-    "Én a francia filmeket jobban szeretem, mert kedvelem a francia nyelvet. Sajnos még nem beszélem jól. Tom szerint ez túlzás, de szerintem nem az. Általában milyen filmeket nézel?",
+    "Szia, Mari! Kérdezted, milyen filmeket nézek. Én a francia filmeket jobban szeretem, mint az amerikaiakat, mert kedvelem a francia nyelvet. Sajnos még nem beszélem jól, ezért nem mindig értek mindent. A vígjátékokat is szeretem, de a háborús filmeket nem, mert túl szomorúak. Tom szerint a francia filmek unalmasak, mert túl sokat beszélnek bennük. Szerintem nincs igaza. Azt hiszem, egy jó film akkor is érdekes, ha kevés dolog történik benne. Tegnap este is vitatkoztunk erről, de végül együtt megnéztünk egy régi francia filmet. Te általában milyen filmeket nézel, és miért?",
     "States a preference with a reason, reports Tom's view and disagrees with it, then asks the friend back."
    ]
   }
@@ -1215,8 +1215,8 @@ export const EXT_ADV_HU = advBlock('hu', 28, [
     "biztos"
    ],
    "model": [
-    "Tom nem figyelt. Elfoglalt lehet, vagy éhes. Tom biztos mérges, mert az útlevelem hiányzik. Óvakodnunk kell, és valószínűleg sietni fogunk.",
-    "Moves from an observation to two deductions with lehet and biztos, then gives advice with kell and a probable next step with valószínűleg."
+    "Szia, Mari! Nem tudom, mi történt Tommal. Egész nap nem figyelt rám: kétszer is kérdeztem tőle valamit, de csak nézett ki az ablakon. Elfoglalt lehet, mert holnap utazunk, és még sok dolga van. Éhes is lehet, mert ma nem ebédelt. Vagy talán haragszik rám. Igen, biztos mérges, mert nem találom az útlevelemet, pedig tegnap is mondta, hogy keressem meg. Ha este felhív téged, kedvesnek kell lenned hozzá, és nem szabad az útlevélről kérdezned. Vacsora után valószínűleg bocsánatot kérek tőle, és holnap már együtt nevetünk az egészen.",
+    "Moves from an observation to deductions with lehet and biztos, each with a reason, then gives advice with kedvesnek kell lenned and a probable next step with valószínűleg."
    ]
   }
  }

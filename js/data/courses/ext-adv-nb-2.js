@@ -191,14 +191,14 @@ export const EXT_ADV_NB_2 = advBlock('nb', 38, [
    ]
   },
   "writing": {
-   "prompt": "Write four to six short sentences saying what you do not know, do not want and never do. Use ikke, ingen and aldri as in the unit. Aim for 80 to 150 words if you can add your own attested sentences.",
+   "prompt": "Write five or six short sentences saying what you do not know, do not want and never do. Use ikke, ingen and aldri as in the unit.",
    "sub": "A good answer puts ikke or aldri after the verb and uses ingen or ingenting as the subject at least once.",
    "use": [
     "ingen",
     "ingenting"
    ],
    "model": [
-    "Jeg vet ikke. Jeg vil ikke snakke med deg. Jeg vil aldri hjelpe deg. Ingen forstår meg. Ingenting skjedde. Nei, det er ikke varmt.",
+    "Nei, jeg vet ikke. Jeg vil ikke snakke i dag. Jeg drikker aldri kaffe. Jeg spiser aldri kjøtt. Ingen forstår meg. Ingenting skjedde.",
     "The model puts ikke and aldri after the verb and uses ingen and ingenting as subjects."
    ]
   }
@@ -449,7 +449,7 @@ export const EXT_ADV_NB_2 = advBlock('nb', 38, [
    ]
   },
   "writing": {
-   "prompt": "Write an invitation of four to six sentences to a friend: say who you have invited, ask whether the friend wants to come and offer something to drink. Use lyst, invitert and kopp. Aim for 80 to 150 words if you can add your own attested sentences.",
+   "prompt": "Write an invitation of six to eight sentences to a friend: say who you have invited, ask whether the friend wants to come and offer something to drink. Use lyst, invitert and kopp.",
    "sub": "A good answer says who is invited, asks Har du lyst …? and offers something with Vil du ha …?",
    "use": [
     "lyst",
@@ -457,7 +457,7 @@ export const EXT_ADV_NB_2 = advBlock('nb', 38, [
     "kopp"
    ],
    "model": [
-    "Jeg har invitert alle vennene mine. Vi er invitert på middag. Har du lyst å komme? Vil du ha en kopp te? Det er hyggelig å se deg her.",
+    "Hei, Mary! Jeg har invitert alle vennene mine til middag på lørdag. Har du lyst til å komme? Vi skal spise klokka sju. Du kan ta med søsteren din også. Etter middagen drikker vi kaffe. Vil du ha en kopp te i stedet? Det blir hyggelig å se deg!",
     "The model says who is invited, asks Har du lyst and offers tea with Vil du ha."
    ]
   }
@@ -927,7 +927,7 @@ export const EXT_ADV_NB_2 = advBlock('nb', 38, [
     "trylle"
    ],
    "model": [
-    "Jeg skulle ønske jeg var rik. Jeg skulle ønske Tom var her. Jeg skulle ønske jeg kunne trylle. Jeg skulle ønske du hadde vært der. Til og med vi ville ha hjulpet deg.",
+    "Jeg skulle ønske jeg var rik. Da ville jeg kjøpe et hus ved sjøen til foreldrene mine. Jeg skulle også ønske jeg kunne trylle, for da slapp jeg å vaske opp. Andre ønsker er mer alvorlige. Jeg skulle ønske du hadde vært der da bestefar fylte åtti år. Hvis været hadde vært bedre, ville flyet ha gått som planlagt, og vi ville ha feiret ham sammen. Han spurte etter deg hele kvelden. Jeg skulle ønske du bodde litt nærmere oss, så vi kunne møtes oftere.",
     "The model uses var and kunne for present wishes, hadde vært for a past one and ville ha for the result."
    ]
   }
@@ -1138,7 +1138,7 @@ export const EXT_ADV_NB_2 = advBlock('nb', 38, [
    ]
   },
   "writing": {
-   "prompt": "Write four to six sentences that put one thing in focus each: who does something, when it happened, and what is clear. Use Det er … som, Det var … at and Det er klart at. Aim for 80 to 150 words if you can add your own attested sentences.",
+   "prompt": "Write a short text of 100–130 words that puts one thing in focus in several of its sentences: who does something, when it happened, and what is clear. Use Det er … som, Det var … at and Det er klart at.",
    "sub": "A good answer uses Det er … som for the doer and Det er klart at or Det var … at for a fact.",
    "use": [
     "betaler",
@@ -1146,7 +1146,7 @@ export const EXT_ADV_NB_2 = advBlock('nb', 38, [
     "tilfeldig"
    ],
    "model": [
-    "Det er jeg som betaler. Det var igår jeg gjorde det. Det er klart at han er skyldig. Det var helt tilfeldig at han vant kampen. Likevel er jeg ekstremt stolt.",
+    "I går vant Tom kampen, og i kveld skal vi feire. Det er jeg som betaler, selv om det er han som har fått pengepremien. Noen sier at det var helt tilfeldig at han vant. Det er jeg ikke enig i. Det er Tom som har trent hver morgen i to år, og det er han som har sagt nei til alle festene våre. Det var først i fjor høst at treneren begynte å tro på ham. Det er klart at litt flaks også hører med, og motstanderen var dessuten forkjølet. Likevel er det ikke flaksen jeg tenker på i dag. Det er viljen hans jeg beundrer, og det er den som gjør meg så stolt.",
     "The model focuses the doer with som, the time with Det var and the facts with at."
    ]
   }

@@ -866,8 +866,8 @@ export const EXT_ADV_JV_3 = advBlock('jv', 35, [
     "akir-akir iki"
    ],
    "model": [
-    "Aku kulina tangi ésuk saben dina. Aku kerep mangan gedhang lan ngombé tèh. Saben dina Kemis, awak dhéwé ngombé bir. Akir-akir iki aku arang numpak bis, aku mendhing mlaku. Jumlah montor ing kutha saya mundhak, mula dalan kerep padhet.",
-    "Frequency adverbs before the verb, saben + time noun, kulina for a routine, and saya mundhak with mula to describe a recent change and its effect."
+    "Aku kulina tangi ésuk saben dina. Aku kerep mangan gedhang lan ngombé tèh sadurungé mangkat kerja. Biyèn aku tansah numpak bis, nanging akir-akir iki aku arang numpak bis, aku mendhing mlaku. Jumlah montor ing kutha saya mundhak, mula dalan kerep padhet. Toko-toko anyar uga wis thukul ing cedhak omahku. Saben dina Kemis, aku lan kanca-kancaku mangan bareng ing warung. Warungé saiki saya ramé, mula awak dhéwé kudu teka luwih gasik. Wiwitané aku ora seneng karo swarané montor, nanging saiki aku wis kulina.",
+    "Frequency adverbs before the verb, saben + time noun, kulina for a routine, and wis thukul, saya mundhak and saya ramé with mula to describe recent changes and their effects."
    ]
   }
  },
@@ -1966,7 +1966,7 @@ export const EXT_ADV_JV_3 = advBlock('jv', 35, [
     "dipesen"
    ],
    "model": [
-    "Hotel kudu dipesen luwih dhisik, kanthi cara onlen. Priksa manawa paspormu isih sah lan nggawa pertalan princian kontak asuransimu. Aja lali nggawa obat sing sampeyan butuh. Bis saka stasiun digunakake kanggo menyang tengah kutha. Kanthi cara iki, sampeyan bakal ora krasa kesel banget.",
+    "Hotel kudu dipesen luwih dhisik, kanthi cara onlen, amarga kamar ing tengah kutha cepet kebak. Priksa manawa paspor sampeyan isih sah. Gawe salinan paspor kasebut lan simpen ing tas liyane. Aja lali nggawa obat sing sampeyan butuhake lan jaket, amarga ing kene kerep udan. Bis saka stasiun digunakake kanggo menyang tengah kutha. Pertimbangke tuku karcis kanggo sedina, amarga regane luwih murah. Priksa uga jam bukake museum sadurunge mangkat. Yen sampeyan teka bengi, tilpun aku dhisik. Kanthi cara iki, sampeyan ora bakal krasa kesel banget.",
     "Each step opens with a bare verb or a kudu di- passive, aja lali warns, digunakake kanggo explains what the bus is for, and kanthi cara iki closes the procedure."
    ]
   }
@@ -2224,8 +2224,8 @@ export const EXT_ADV_JV_3 = advBlock('jv', 35, [
     "pungkasane"
    ],
    "model": [
-    "Minggu wingi, pamarentah ngumumake rencana anyar kanggo dalan ing tengah kutha. Wiwitane, akeh warga ora setuju karo rencana kasebut. Sabanjure, pamarentah menehi pratelan sing luwih cetha, lan sebagean gedhe warga wiwit ngerti. Pungkasane, rencana kasebut ditampa, kajaba dening sawetara bakul ing pasar. Sawise ditimbang, aku mikir yen iki pilihan sing bener.",
-    "The plan is named once, then tracked with rencana kasebut and iki; wiwitane, sabanjure and pungkasane stage the shift in opinion; kajaba partitions the residents; sawise ditimbang frames the verdict."
+    "Telung sasi kapungkur, pamarentah kutha ngumumake rencana anyar: dalan ing ngarep pasar bakal ditutup kanggo mobil. Wiwitane, akeh warga ora setuju karo bab kasebut. Para bakul wedi yen sing tuku bakal saya sethithik, dene para sopir sumelang yen dalan liyane dadi padhet. Sabanjure, pamarentah menehi pratelan sing luwih cetha lan ngajak warga rembugan. Sawise iku, sebagean gedhe warga wiwit ngerti apa tujuane. Pungkasane, usul iki ditampa, kajaba dening sawetara bakul ing pasar. Panemune wong-wong kasebut uga kudu dirungokake, amarga dheweke sing paling rugi. Nanging, saiki bocah-bocah bisa mlaku menyang sekolah kanthi aman, lan hawane luwih resik. Sawise ditimbang, aku mikir yen iki pilihan sing bener, angger pamarentah gelem mbantu para bakul mau.",
+    "The plan is named once, then tracked with bab kasebut, usul iki and iki; wiwitane, sabanjure and pungkasane stage the shift in opinion; sebagean gedhe and kajaba partition the residents; sawise ditimbang frames the verdict."
    ]
   }
  },

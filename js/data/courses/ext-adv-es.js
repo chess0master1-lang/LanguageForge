@@ -278,8 +278,8 @@ export const EXT_ADV_ES = advBlock('es', 36, [
     "a lo mejor"
    ],
    "model": [
-    "Tom no ha contestado en dos días y no sé qué pensar. Supongo que tiene mucho trabajo: siempre dice que tiene trabajo el miércoles. Puede que esté enfermo, o a lo mejor se le ha roto el teléfono. No puede ser un atasco de dos días, así que eso tiene que ser mentira. Debe de estar bien; si no, su madre nos habría llamado. Le llamaré esta noche.",
-    "Moves from a confident guess (supongo, debe de estar) to a tentative one (puede que esté, a lo mejor + indicative), rejects one explanation (no puede ser, tiene que ser mentira) and ends with a decision."
+    "Hace dos días que Tom no contesta a mis mensajes y no sé qué pensar. Supongo que tiene mucho trabajo, porque esta semana tiene que terminar un informe. Puede que esté enfermo, o a lo mejor se le ha roto el teléfono. Su hermano dice que está en un atasco, pero eso tiene que ser mentira: ningún atasco dura dos días. De todos modos, debe de estar bien; si no, su madre nos habría llamado. Esta noche lo llamaré a casa y, si nadie contesta, mañana iré a verlo.",
+    "Moves between confident guesses (supongo, debe de estar) and tentative ones (puede que esté, a lo mejor + indicative), rejects one explanation with a reason (tiene que ser mentira) and ends with a decision."
    ]
   }
  },
@@ -550,7 +550,7 @@ export const EXT_ADV_ES = advBlock('es', 36, [
    ]
   },
   "writing": {
-   "prompt": "Write a short opinion piece (80–150 words) on whether the cellphone is really an invention we cannot live without. Hedge your claims: attribute at least one to others, limit at least one with hasta cierto punto or en alguna medida, and mark one with me temo que.",
+   "prompt": "Write a short opinion piece (100–130 words) on whether the cellphone is really an invention we cannot live without. Hedge your claims: attribute at least one to others, limit at least one with hasta cierto punto or en alguna medida, and mark one with me temo que.",
    "sub": "A clear opinion; one attributed claim (según, según parece, supuestamente or dicen que); one limited claim; one pessimistic stance with me temo que; a hedged conclusion rather than an absolute one.",
    "use": [
     "según parece",
@@ -558,8 +558,8 @@ export const EXT_ADV_ES = advBlock('es', 36, [
     "hasta cierto punto"
    ],
    "model": [
-    "El teléfono móvil es, según parece, una invención imprescindible. Supuestamente no podemos vivir sin él, y hasta cierto punto es verdad: lo usamos para trabajar, para hablar con la familia y para encontrar el camino. Sin embargo, me temo que también nos quita mucho tiempo. En mi casa, por ejemplo, nadie habla durante la cena. Parece que debería haberlo pensado antes de comprar uno a mi hijo. En alguna medida, el problema no es el teléfono, sino nosotros.",
-    "Attributes the received view (según parece, supuestamente), concedes it only partly (hasta cierto punto), states the writer's own worry with me temo que and closes with a scaled-down conclusion (en alguna medida) instead of an absolute one."
+    "El teléfono móvil es, según parece, una invención imprescindible. Supuestamente no podemos vivir sin él, y hasta cierto punto es verdad: lo usamos para trabajar, para hablar con la familia y para encontrar el camino. Sin embargo, me temo que también nos quita mucho tiempo. En mi casa, por ejemplo, casi nadie habla durante la cena, y quizá debería haberlo pensado antes de comprarle uno a mi hijo. Por otra parte, nuestros abuelos vivieron sin móvil y, que yo sepa, no eran menos felices. Diría, pues, que es un invento muy útil, pero no indispensable. En alguna medida, el problema no es el teléfono, sino el uso que hacemos de él.",
+    "Attributes the received view (según parece, supuestamente), concedes it only partly (hasta cierto punto), states the writer's own worry with me temo que, limits a claim with que yo sepa and closes with a scaled-down conclusion (diría, en alguna medida) instead of an absolute one."
    ]
   }
  },
@@ -1367,8 +1367,8 @@ export const EXT_ADV_ES = advBlock('es', 36, [
     "término medio"
    ],
    "model": [
-    "¿A quién queremos engañar? Nuestras calles están sucias y nadie hace nada. Podemos quedarnos en casa o podemos salir y limpiar la calle, pero no hay término medio. Hagamos esto antes que nada: el sábado, a las nueve, en la plaza. Démonos la mano y seamos vecinos de verdad. Si no es ahora, ¿cuándo?",
-    "Opens on a rhetorical question, poses a two-way choice with no middle ground (antithesis), gives a concrete time and place, uses three nosotros commands and closes on an attested maxim."
+    "¿A quién queremos engañar? Nuestra calle está sucia, todos lo vemos cada mañana y todos esperamos que la limpie otro. Ese otro, vecinos, no va a venir. Podemos quedarnos en casa y quejarnos o podemos salir y limpiar la calle, pero no hay término medio. No os pido un milagro; os pido dos horas, una escoba y un poco de orgullo. Hagamos, antes que nada, lo más sencillo: encontrémonos el sábado, a las nueve, en la plaza. Habrá guantes y bolsas para todos, y café para quienes odien madrugar. Démonos la mano, seamos vecinos de verdad y demostremos a nuestros hijos que lo que es de todos también es nuestro. Quien quiere una calle limpia empieza por su puerta. Si no es ahora, ¿cuándo?",
+    "Opens on a rhetorical question, poses a two-way choice with no middle ground (antithesis), gives a concrete time and place, uses nosotros commands (hagamos, encontrémonos, démonos, seamos, demostremos) and closes on a maxim and a short question."
    ]
   }
  }

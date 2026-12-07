@@ -678,7 +678,7 @@ export const EXT_ADV_TE_2 = advBlock('te', 31, [
    ]
   },
   "writing": {
-   "prompt": "Write four or five lines of two short greetings: first to an elder or stranger and then to a friend or child. Ask how they are and their name, with the right form of you each time.",
+   "prompt": "Write two short greetings (80–100 words in all): first to an elder or stranger and then to a friend or child. Ask how they are and their name, with the right form of you each time.",
    "sub": "A good answer keeps మీరు with -ారు and నువ్వు with -ావు, and uses తమ పేరు ఏమండి? for the polite name question.",
    "use": [
     "నువ్వు",
@@ -686,8 +686,8 @@ export const EXT_ADV_TE_2 = advBlock('te', 31, [
     "నీకు"
    ],
    "model": [
-    "మీరు ఎలా వున్నారు? తమ పేరు ఏమండి? నువ్వు ఎలా వున్నావు? నీ పేరు ఏమి? నీకు నచ్చితే ముందే వెళ్లిపోవచ్చు",
-    "The model asks an elder politely and a friend familiarly, keeping each pronoun with its own verb ending."
+    "(పెద్ద వారితో) నమస్కారం. మీరు ఎలా వున్నారు? నేను బాగానే ఉన్నాను. నా పేరు మేరీ. తమ పేరు ఏమండి? మీరు ఎక్కడ నుండి వచ్చారు? మీరు ఇక్కడకు ఎప్పుడు వచ్చారు? దయచేసి ఇక్కడ కూర్చోండి. మీకు కాఫీ కావాలా, టీ కావాలా? మీకు ఏదైనా సహాయం కావాలంటే నాకు చెప్పండి. మిమ్మల్ని కలవడం చాలా సంతోషంగా ఉంది.\n\n(చిన్న పిల్లవాడితో) హాయ్! నువ్వు ఎలా వున్నావు? నీ పేరు ఏమి? నీ వయసు ఎంత? నువ్వు ఏ పాఠశాలకు వెళ్తున్నావు? నీకు ఆకలి వేస్తోందా? ఈ పండు తిను. నువ్వు ఒంటరిగా వచ్చావా? మీ అమ్మ ఎక్కడ ఉంది? నీకు ఆటలు ఇష్టమా? మా అబ్బాయి బయట ఆడుతున్నాడు. నువ్వు కూడా వెళ్ళు. నీకు నచ్చితే సాయంత్రం వరకు ఇక్కడే ఉండవచ్చు. నువ్వు ఐదు గంటలకు ఇంటికి వెళ్ళు. రేపు మళ్ళీ రా!",
+    "The model asks an elder politely (మీరు, తమ) and a child familiarly (నువ్వు, నీ), keeping each pronoun with its own verb ending."
    ]
   },
   "situations": [
@@ -955,7 +955,7 @@ export const EXT_ADV_TE_2 = advBlock('te', 31, [
    ]
   },
   "writing": {
-   "prompt": "Write a short news-style summary of three or four sentences reporting a past growth, a forecast and a minimum figure. Keep the figures in the patterns taught in this unit.",
+   "prompt": "Write a short news-style summary (120–150 words) reporting a past growth, a forecast and a minimum figure. Keep the figures in the patterns taught in this unit.",
    "sub": "A good answer uses పెరిగింది with a multiplier, కనీసం for a floor and ends a forecast clause with … అంచనా.",
    "use": [
     "పెరిగింది",
@@ -963,8 +963,8 @@ export const EXT_ADV_TE_2 = advBlock('te', 31, [
     "అంచనా"
    ],
    "model": [
-    "అప్పటి నుండి, చైనా ఆర్థిక పరిమాణం 90 రెట్లు పెరిగింది. మృతుల సంఖ్య కనీసం 15కు చేరుకుంటుందని అంచనా. మరో 2 దశాబ్దాలలో చైనా యొక్క GDP యునైటెడ్ స్టేట్స్ కంటే ఎక్కువగా ఉండవచ్చు.",
-    "The model reports a past growth, then a forecast with a minimum, then a possible future comparison, each in an attested news pattern."
+    "గత పది సంవత్సరాలలో మా నగరం చాలా వేగంగా పెరిగింది. పది సంవత్సరాల క్రితం ఇక్కడ సుమారు రెండు లక్షల మంది ప్రజలు నివసించేవారు. అప్పటి నుండి, నగర జనాభా 3 రెట్లు పెరిగింది. ఇప్పుడు ఇక్కడ సుమారు ఆరు లక్షల మంది ఉన్నారు. కొత్త పరిశ్రమలు ఇందుకు ప్రధాన కారణమని అధికారులు చెప్పారు.\n\nజనాభాతో పాటు నీటి అవసరం కూడా పెరిగింది. నగరానికి ప్రతి రోజు కనీసం 80 మిలియన్ లీటర్ల నీరు అవసరం. కానీ ప్రస్తుతం 60 మిలియన్ లీటర్లు మాత్రమే అందుబాటులో ఉంది. ఇదే సమయంలో ఇళ్ల ధరలు 2 రెట్లు పెరిగాయి. దీని వలన చాలా కుటుంబాలు నగరం బయట నివసిస్తున్నాయి.\n\nమరో 2 దశాబ్దాలలో జనాభా కనీసం పది లక్షలకు చేరుకుంటుందని అంచనా. అప్పుడు నీటి అవసరం ఇప్పటి కంటే చాలా ఎక్కువగా ఉండవచ్చు. అందువల్ల నగరానికి కనీసం రెండు కొత్త నీటి ట్యాంకులు అవసరమని నిపుణులు చెబుతున్నారు. వచ్చే సంవత్సరం మొదటి ట్యాంకు నిర్మాణం ప్రారంభమవుతుంది. ఈ పని పూర్తి కావడానికి కనీసం మూడు సంవత్సరాలు పడుతుందని అంచనా. ఖర్చు కూడా క్రమంగా పెరుగుతుందని అధికారులు హెచ్చరించారు.",
+    "The model reports past growth with a multiplier (3 రెట్లు పెరిగింది), gives minimum figures with కనీసం and ends its forecasts with … అంచనా. The city and all its figures are invented for the exercise."
    ]
   }
  }

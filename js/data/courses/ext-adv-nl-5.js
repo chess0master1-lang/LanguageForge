@@ -287,7 +287,7 @@ export const EXT_ADV_NL_5 = advBlock('nl', 52, [
    ]
   },
   "writing": {
-   "prompt": "Describe your room or your home for a friend who has never seen it (about 60–90 words). Say which rooms there are and where five things are.",
+   "prompt": "Describe your room or your home for a friend who has never seen it (6–8 sentences). Say which rooms there are and where five things are.",
    "sub": "Uses staan, liggen and hangen for different things, at least one sentence with er, and says what you think of your home.",
    "use": [
     "de muur",
@@ -295,7 +295,7 @@ export const EXT_ADV_NL_5 = advBlock('nl', 52, [
     "de kast"
    ],
    "model": [
-    "Ik woon in een klein huis met een tuin. De slaapkamer is boven. Daar staat een groot bed en aan de muur hangt een klok. Mijn boeken staan in de kast, maar er liggen ook altijd boeken op mijn bed. Mijn fiets staat in de tuin. Ik vind mijn huis gezellig.",
+    "Ik woon in een klein huis met een tuin. Beneden zijn de keuken en de woonkamer, en boven zijn de badkamer en de slaapkamer. In de slaapkamer staat een groot bed en aan de muur hangt een klok. Mijn boeken staan in de kast, maar er liggen ook altijd boeken op mijn bed. In de woonkamer staat een oude tafel met vier stoelen. Mijn fiets staat in de tuin. Ik vind mijn huis gezellig.",
     "Each thing gets the verb that fits it (staan, hangen, liggen), and some sentences start with the place so that they do not all sound the same."
    ]
   }
@@ -604,7 +604,7 @@ export const EXT_ADV_NL_5 = advBlock('nl', 52, [
     "van tevoren"
    ],
    "model": [
-    "Beste Tom, vanmorgen belde de manager. Hij vroeg of we de vergadering op vrijdag konden houden. Ik vroeg hem waarom dat nodig was. Hij antwoordde dat twee collega's ziek waren en vroeg ons om het rooster te veranderen. Ik heb gezegd dat ik het voorstel goed vond, maar dat jij vrijdag pas om twee uur kunt komen. Hij raadde ons aan om van tevoren een lijst met vragen te maken. Kun je me vanavond laten weten of dat lukt?",
+    "Beste Tom, vanmorgen belde de manager. Hij vroeg of we de vergadering op vrijdag konden houden. Ik vroeg hem waarom dat nodig was. Hij antwoordde dat twee collega's ziek waren en vroeg ons om het rooster te veranderen. Ik heb gezegd dat ik het voorstel goed vond, maar dat jij vrijdag pas om twee uur kunt komen. Hij raadde ons aan om van tevoren een lijst met vragen te maken. Ik heb beloofd dat we dat morgen doen. Kun jij het rooster aanpassen en me vanavond laten weten of dat lukt? Dan begin ik alvast met de vragen. Groetjes, Sanne",
     "Each reporting verb (vroeg of, vroeg waarom, vroeg om … te, antwoordde dat, raadde aan om … te) tells Tom whether he is reading a question, a request, an answer or advice."
    ]
   }
@@ -1471,8 +1471,8 @@ export const EXT_ADV_NL_5 = advBlock('nl', 52, [
     "voor zover ik weet"
    ],
    "model": [
-    "Vorige week las ik in de krant dat de laatste bus naar ons dorp verdwijnt. Het spreekt voor zich dat een bus geld kost. Voor zover ik weet is er echter geen andere manier om ’s avonds thuis te komen, tenzij je een auto hebt. Kennelijk denkt men dat iedereen er een heeft. We kunnen natuurlijk ook fietsen, zegt men. Dat is gezond, en in de winter ronduit gevaarlijk. Eerlijk gezegd zou ik de burgemeester graag eens met ons naar huis zien fietsen. Wellicht wordt het probleem dan duidelijk.",
-    "The writer concedes the cost first, marks an inference with kennelijk, and ends with a polite wellicht that is clearly ironic."
+    "Vorige week las ik in de krant dat de laatste bus naar ons dorp verdwijnt. Het spreekt voor zich dat een bus geld kost, en ik geef toe dat hij niet elke avond vol zit. Er zou echter \"nauwelijks iemand\" gebruik van maken. Merkwaardig genoeg moet ik op vrijdag meestal staan. Voor zover ik weet is er geen andere manier om ’s avonds thuis te komen, tenzij je een auto hebt. Kennelijk denkt men dat iedereen er een heeft. We kunnen natuurlijk ook fietsen, zegt men. Dat is gezond, en in de winter ronduit gevaarlijk. Eerlijk gezegd zou ik de burgemeester graag eens in januari met ons naar huis zien fietsen. Wellicht wordt het dan duidelijk waarom deze bus moet blijven.",
+    "The writer concedes the cost first, questions the claim that nobody takes the bus with merkwaardig genoeg, marks an inference with kennelijk, and states the position only in the last line, after an ironic wellicht."
    ]
   }
  },

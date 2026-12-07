@@ -264,7 +264,7 @@ export const EXT_ADV_CS_4 = advBlock('cs', 40, [
    ]
   },
   "writing": {
-   "prompt": "Write a short description of your family for a new friend: who is in it, what they do and where they live (80–150 words expected).",
+   "prompt": "Write a short description of your family for a new friend: who is in it, what they do and where they live (5–6 short sentences).",
    "sub": "Names at least four family members, uses můj / moje, one possessive such as Tomův or Tomova, and mám with the object form of a family word.",
    "use": [
     "rodina",
@@ -272,8 +272,8 @@ export const EXT_ADV_CS_4 = advBlock('cs', 40, [
     "manžel"
    ],
    "model": [
-    "Moje rodina není moc velká. Můj manžel je učitel. Moje dcera je zdravotní sestra a můj syn studuje v zahraničí. Tom je můj bratr a Tomův syn je doktor. Můj strýc a moje teta žijí ve Francii.",
-    "Uses short attested sentences, possessives můj / moje and one Tomův, and names five relatives."
+    "Moje rodina není moc velká. Můj manžel je učitel. Moje dcera je zdravotní sestra a můj syn studuje v zahraničí. Mám jednoho bratra, Toma. Tomův syn je doktor. Můj strýc a moje teta žijí ve Francii.",
+    "Uses short sentences, possessives můj / moje and one Tomův, and mám with the object form (jednoho bratra)."
    ]
   }
  },
@@ -530,7 +530,7 @@ export const EXT_ADV_CS_4 = advBlock('cs', 40, [
    ]
   },
   "writing": {
-   "prompt": "Write a message inviting a friend to dinner for your birthday: say what, when and where, who else is coming, and ask them to reply (80–150 words expected).",
+   "prompt": "Write a message inviting a friend to dinner for your birthday: say what, when and where, who else is coming, and ask them to reply (6–8 sentences).",
    "sub": "Uses pozvat na + accusative, a day with v, a meeting place with Sejdeme se, and a closing with Těším se.",
    "use": [
     "pozvat",
@@ -538,8 +538,8 @@ export const EXT_ADV_CS_4 = advBlock('cs', 40, [
     "sejdeme se"
    ],
    "model": [
-    "Ahoj Mary, chci tě pozvat na večeři. V sobotu mám narozeniny a pozval jsem jen své nejbližší přátele. Sejdeme se v sobotu v sedm u mě doma. Jestli nemůžeš přijít, napiš mi. Těším se na tebe!",
-    "States the event, the day, the time and the place, and closes warmly with Těším se na tebe."
+    "Ahoj Mary! Chci tě pozvat na večeři, protože mám v sobotu narozeniny. Pozval jsem jen své nejbližší přátele. Přijde Tom a taky moje sestra. Sejdeme se v sobotu v sedm u mě doma. Prosím, napiš mi do pátku, jestli můžeš přijít. Těším se na tebe!",
+    "States the event, the day, the time, the place and the other guests, asks for a reply, and closes warmly with Těším se na tebe."
    ]
   }
  },
@@ -815,7 +815,7 @@ export const EXT_ADV_CS_4 = advBlock('cs', 40, [
    ]
   },
   "writing": {
-   "prompt": "Write a short story about a trip or an unexpected day, telling the events in the order they happened (80–150 words expected).",
+   "prompt": "Write a short story (80–150 words) about a trip or an unexpected day, telling the events in the order they happened.",
    "sub": "Orders at least four events with nejprve / nejdřív, pak / potom, one clause with poté, co or předtím, než, and one with jakmile.",
    "use": [
     "nejprve",
@@ -823,7 +823,7 @@ export const EXT_ADV_CS_4 = advBlock('cs', 40, [
     "jakmile"
    ],
    "model": [
-    "Nejprve jsem jel vlakem, a pak autobusem. Krátce potom, co jsem přijel, začalo pršet. Jakmile jsem vešel dovnitř, posadil jsem se a dal si kávu. Potom přestalo pršet. Večer jsem jel domů.",
+    "V sobotu jsem jel na výlet do hor. Nejprve jsem jel vlakem, a pak autobusem. Krátce potom, co jsem přijel, začalo pršet. Neměl jsem deštník, a tak jsem běžel do malé kavárny. Jakmile jsem vešel dovnitř, uviděl jsem starého kamaráda ze školy! Dali jsme si kávu a dlouho jsme si povídali. Potom přestalo pršet a šli jsme spolu do lesa. Našli jsme tam spoustu hub a domluvili jsme se, že příští víkend pojedeme na výlet spolu. Večer mě kamarád odvezl autem domů.",
     "Each sentence moves the story forward with a sequence word, and the clauses with potom, co and jakmile tie events together."
    ]
   }
@@ -1041,7 +1041,7 @@ export const EXT_ADV_CS_4 = advBlock('cs', 40, [
    ]
   },
   "writing": {
-   "prompt": "A colleague did not come to an important meeting and nobody knows why. Write a note to your team guessing what must have, might have and cannot have happened (80–150 words expected).",
+   "prompt": "A colleague did not come to an important meeting and nobody knows why. Write a note to your team (80–150 words) guessing what must have, might have and cannot have happened.",
    "sub": "Makes at least one strong guess with určitě or musel, one weaker guess with možná, and rules one possibility out with nemohl.",
    "use": [
     "určitě",
@@ -1049,8 +1049,8 @@ export const EXT_ADV_CS_4 = advBlock('cs', 40, [
     "nemohl"
    ],
    "model": [
-    "Tom dnes do práce nepřišel. Určitě zmeškal vlak, nebo možná jel špatným vlakem. Na schůzku nemohl zapomenout, protože jsem mu včera volal. Musel mít nějaký problém. Tom je určitě nemocný, a tak mu zavolám.",
-    "Moves from a strong guess (určitě, musel) to a weaker one (možná) and rules one cause out with nemohl."
+    "Milí kolegové, Tom dnes nepřišel na důležitou schůzku a nikdo neví proč. Zapomenout na ni nemohl, protože jsem s ním včera večer mluvil a všechno měl připravené. Musel mít nějaký problém. Možná zmeškal vlak, nebo jel špatným vlakem. Taky je možné, že je nemocný, protože už včera nevypadal dobře. Telefon nebere, takže ho určitě nechal doma. Za chvíli zavolám jeho ženě a hned vám napíšu, co jsem se dozvěděl. Snad se mu nic nestalo. Začněte zatím bez něj, prosím. Petr",
+    "Moves between strong guesses (musel, určitě) and weaker ones (možná, je možné) and rules one cause out with nemohl."
    ]
   }
  },
@@ -1999,7 +1999,7 @@ export const EXT_ADV_CS_4 = advBlock('cs', 40, [
    ]
   },
   "writing": {
-   "prompt": "Write a formal account of an incident at work or while travelling for a report, linking the events in long sentences (80–150 words expected).",
+   "prompt": "Write a formal account of an incident at work or while travelling for a report, linking the events in long sentences (100–130 words).",
    "sub": "Uses zatímco for simultaneous or contrasting actions, aniž + the right conditional form, and a formal reason with jelikož or neboť.",
    "use": [
     "zatímco",
@@ -2007,8 +2007,8 @@ export const EXT_ADV_CS_4 = advBlock('cs', 40, [
     "jelikož"
    ],
    "model": [
-    "Zatímco jsem byl na výletě, zloděj se vloupal do mého domu. Ukradl mi peněženku, aniž by ho někdo viděl. Jelikož jsem nevěděl, co udělat, požádal jsem Toma o radu. Tom zavolal policii, zatímco já jsem čekal doma. Ačkoliv policie přijela rychle, zloděje nenašla.",
-    "Each sentence joins two events with a different linker, and aniž takes the conditional by to match the subject."
+    "Dne 12. května jsem byl na služební cestě v Brně. Zatímco jsem byl odpoledne na jednání, zloděj se vloupal do mého pokoje v hotelu. Ukradl mi počítač a peněženku, aniž by ho někdo viděl. Když jsem se kolem šesté hodiny vrátil, byly dveře pokoje otevřené. Jelikož v počítači byly důležité dokumenty, zavolal jsem nejprve svému vedoucímu a hned potom policii. Zatímco policisté prohlíželi pokoj, napsal jsem seznam ukradených věcí. Žena z recepce řekla, že si ničeho nevšimla, neboť měla celé odpoledne mnoho práce. Ačkoliv policie přijela rychle, zloděje zatím nenašla. Musím přiznat, že jsem ráno odešel, aniž bych zkontroloval, zda jsou dveře opravdu zamčené. Za tuto chybu se omlouvám. Všechna hesla jsem ještě ten večer změnil.",
+    "The sentences join events with different linkers, and aniž takes the conditional that matches its subject (by for the thief, bych for the writer). The date and the incident are invented for the exercise."
    ]
   }
  }

@@ -833,7 +833,7 @@ export const EXT_ADV_ES_4 = advBlock('es', 45, [
    ]
   },
   "writing": {
-   "prompt": "A friend is visiting your city next weekend. Write them a message with advice: what to do if it rains, what to do if they have little time, and where to eat if they want to eat well. Use si + present in every piece of advice.",
+   "prompt": "A friend is visiting your city next weekend. Write them a message (50–80 words) with advice: what to do if it rains, what to do if they have little time, and where to eat if they want to eat well. Use si + present in every piece of advice.",
    "sub": "A good answer has four or five real conditions with si + present, main clauses in the present, future or a command, and the si-clause both first and last at least once.",
    "use": [
     "pronto",
@@ -841,8 +841,8 @@ export const EXT_ADV_ES_4 = advBlock('es', 45, [
     "el tráfico"
    ],
    "model": [
-    "Si llueve el sábado, podemos ir al museo. Si sales pronto de casa, puedes evitar el tráfico de la hora punta. Si quieres comer bien, te llevo a un restaurante muy bueno. Si tienes poco tiempo, nos vemos en la estación. Y si tienes algún problema, llámame.",
-    "Every condition keeps the present after si, and the main clauses vary between present (podemos, puedes), present for a near plan (te llevo, nos vemos) and a command (llámame)."
+    "¡Hola, Ana! Si sales pronto de casa, puedes evitar el tráfico de la hora punta. Si llueve el sábado, podemos ir al museo. Si tienes poco tiempo, visita solo el centro, porque todo está muy cerca. Te llevaré a un restaurante muy bueno al lado de la plaza si quieres comer bien. Y si tienes algún problema, llámame. ¡Hasta el sábado!",
+    "Every condition keeps the present after si, and the main clauses vary between present (puedes, podemos), future (te llevaré) and a command (visita, llámame); one si-clause comes last."
    ]
   }
  },
@@ -1344,8 +1344,8 @@ export const EXT_ADV_ES_4 = advBlock('es', 45, [
     "del todo"
    ],
    "model": [
-    "Comprendo lo que dices, pero no puedo estar de acuerdo del todo. Tienes razón en que trabajar en casa evita el tráfico de la hora punta. Sin embargo, no comparto tu opinión sobre las reuniones: en la oficina hablamos más y mejor. Estoy convencido de que lo mejor es un término medio. Espero que cambies de opinión.",
-    "The reply concedes before disagreeing, limits agreement with del todo, gives a reason for each position and closes with espero que + subjunctive."
+    "Comprendo lo que dices y hasta cierto punto estoy de acuerdo, pero no del todo. Tienes razón en que trabajar en casa evita el tráfico de la hora punta: yo mismo gano casi una hora al día. Sin embargo, no comparto tu opinión sobre las reuniones, porque en la oficina hablamos más y nos entendemos mejor. Además, no todos tienen en casa un lugar tranquilo para trabajar. Estoy convencido de que lo mejor es un término medio. Espero que lo pienses y que podamos hablar de ello el lunes.",
+    "The reply concedes before disagreeing, limits agreement with hasta cierto punto and del todo, gives a reason for each position and closes with espero que + subjunctive."
    ]
   }
  },
@@ -1849,7 +1849,7 @@ export const EXT_ADV_ES_4 = advBlock('es', 45, [
    ]
   },
   "writing": {
-   "prompt": "Compare two cities, courses or jobs you know well in 100–150 words. Avoid repeating the nouns: refer back with ésta, la otra, ambos, los demás, lo mismo, este último and el primero, and set the two against each other with por el contrario.",
+   "prompt": "Compare two cities, courses or jobs you know well in 100–130 words. Avoid repeating the nouns: refer back with ésta, la otra, ambos, los demás, lo mismo, este último and el primero, and set the two against each other with por el contrario.",
    "sub": "A good answer names each thing once and then refers back with pronouns and substitute phrases, uses ambos or los demás at least once, and contrasts the two with por el contrario.",
    "use": [
     "ambos",
@@ -1857,8 +1857,8 @@ export const EXT_ADV_ES_4 = advBlock('es', 45, [
     "lo mismo"
    ],
    "model": [
-    "Conozco bien dos ciudades: Madrid y Barcelona. Ambas son grandes, pero la primera es más cara y la segunda está cerca del mar. Los demás viajeros prefieren esta última; yo, por el contrario, prefiero la otra. En ambas se puede comer bien y hacer lo mismo por la noche. Al final, lo que importa es dónde viven tus amigos.",
-    "The cities are named once, then referred to with ambas, la primera, la segunda, esta última and la otra; los demás and lo mismo substitute for groups and actions, and por el contrario sets the two views against each other."
+    "Conozco bien dos ciudades: Madrid y Barcelona. Ambas son grandes y en las dos he vivido varios años. La primera está en el centro del país; la segunda, a orillas del mar, y quizá por eso casi todos mis amigos prefieren esta última. Yo, por el contrario, me quedo con la otra. No es por la vida nocturna, pues en las dos se puede hacer lo mismo: cenar tarde y pasear hasta la medianoche. La razón es ésta: allí viven todavía Ana y Luis. Ambos me ayudaron cuando llegué sin conocer a nadie; los demás vinieron después. Al final, lo que importa no es el tamaño de un lugar ni su clima, sino quién te espera en él.",
+    "The cities are named once, then referred to with ambas, la primera, la segunda, esta última and la otra; ésta points forward to the reason, ambos and los demás stand for people, lo mismo for actions, and por el contrario sets the two views against each other."
    ]
   }
  }

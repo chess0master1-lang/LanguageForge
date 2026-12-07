@@ -430,7 +430,7 @@ export const EXT_ADV_FI = advBlock('fi', 29, [
    ]
   },
   "writing": {
-   "prompt": "Write a short message to a friend about your plans for the summer holiday: what you intend to do, what you have decided, and who has promised to help. Ask your friend about their plans too.",
+   "prompt": "Write a message (50–80 words) to a friend about your plans for the summer holiday: what you intend to do, what you have decided, and who has promised to help. Ask your friend about their plans too.",
    "sub": "A good answer asks with aikoa, states a decision with olen päättänyt + infinitive, and reports a promise with lupasi + infinitive.",
    "use": [
     "aiot",
@@ -438,8 +438,8 @@ export const EXT_ADV_FI = advBlock('fi', 29, [
     "lupasi"
    ],
    "model": [
-    "Mitä aiot tehdä kesäloman aikana? Olen päättänyt mennä teatteriin. Tom lupasi auttaa minua. Tiedätkö sinä, missä huomisen tapaaminen tulee olemaan? Ota minut mukaasi.",
-    "The model combines a question with aikoa, a decision, a promise and an arrangement with tulee olemaan."
+    "Hei Mari! Kesäloma alkaa pian, ja olen päättänyt matkustaa Lappiin. Aion vaeltaa siellä viikon ja nukkua teltassa. En ole koskaan ennen tehnyt niin pitkää matkaa yksin, mutta en pelkää. Tom lupasi auttaa minua: hän lainaa minulle teltan ja vie minut asemalle. Matkan jälkeen aion vain levätä ja lukea kirjoja. Entä sinä? Mitä aiot tehdä kesäloman aikana? Jos sinulla on aikaa heinäkuussa, lähde mukaan! Terveisin Anna",
+    "The model states a decision with olen päättänyt, plans with aion, a promise with lupasi, and closes with a question and an invitation."
    ]
   }
  },
@@ -1188,7 +1188,7 @@ export const EXT_ADV_FI = advBlock('fi', 29, [
    ]
   },
   "writing": {
-   "prompt": "Something of yours has gone missing and a friend is suspected. Write a short message speculating about what happened: what may be true, what must be true, and what seemed to be going on.",
+   "prompt": "Something of yours has gone missing and a friend is suspected. Write a message (70–100 words) speculating about what happened: what may be true, what must be true, and what seemed to be going on.",
    "sub": "A good answer states the problem, uses saattaa for possibility, täytyy olla for a firm conclusion, näyttää + olevan for an inference, and ends with a cautious ehkä.",
    "use": [
     "saattaa",
@@ -1196,7 +1196,7 @@ export const EXT_ADV_FI = advBlock('fi', 29, [
     "näytti olevan"
    ],
    "model": [
-    "Minua suututtaa, koska joku varasti polkupyöräni. Tomi näytti olevan pulassa. Se saattaa olla väärinkäsitys. Tässä täytyy olla jokin väärinkäsitys. Ehkä olin väärässä.",
+    "Hei Laura! Minua suututtaa, koska polkupyöräni on kadonnut. Jätin sen eilen illalla pihalle, ja aamulla se oli poissa. Naapurit epäilevät Tomia, koska hän kävi täällä myöhään illalla. Hän näytti olevan pulassa, mutta ei halunnut puhua siitä. Hän on kuitenkin vanha ystäväni, eikä hän varastaisi minulta mitään. Tässä täytyy olla jokin väärinkäsitys. Tomi on saattanut lainata pyörää, koska hänen omansa on rikki. Puhelimessani saattaa olla viesti, jota en ole vielä nähnyt. Soitan hänelle heti töiden jälkeen. Ehkä olin väärässä, kun suutuin niin nopeasti. Terveisin Mikko",
     "The model moves from a fact to an inference, then grades certainty from saattaa to täytyy and closes with a hedge."
    ]
   }

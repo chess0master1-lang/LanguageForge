@@ -206,7 +206,7 @@ export const EXT_ADV_CA_2 = advBlock('ca', 50, [
    ]
   },
   "writing": {
-   "prompt": "Write 4 to 6 short sentences about what you do not have and do not want. Use no before every verb and at least one of mai, res or cap. Aim for 80 to 150 words if you can add more.",
+   "prompt": "Write 5 or 6 short sentences about what you do not have and do not want. Use no before every verb and at least one of mai, res or cap.",
    "sub": "Each sentence puts no before the verb; one sentence uses mai, res or cap; the sentences are short and complete.",
    "use": [
     "família",
@@ -214,8 +214,8 @@ export const EXT_ADV_CA_2 = advBlock('ca', 50, [
     "cap"
    ],
    "model": [
-    "No tinc família. No tinc cap gat. No vull sucre. No vull treballar. No em canso mai de parlar.",
-    "The model puts no before every verb and uses cap and mai after it."
+    "No tinc família en aquesta ciutat. No tinc cap gat. No vull sucre. No vull treballar avui. No tinc res a la cuina. No em canso mai de parlar.",
+    "The model puts no before every verb and uses cap, res and mai after it."
    ]
   }
  },
@@ -460,7 +460,7 @@ export const EXT_ADV_CA_2 = advBlock('ca', 50, [
    ]
   },
   "writing": {
-   "prompt": "Write two short requests, one to Mr Smith and one to your friend Tom. Use the polite command for Mr Smith and the informal command for Tom. Aim for 80 to 150 words if you can add more.",
+   "prompt": "Write two short requests, one to Mr Smith and one to your friend Tom (6 to 8 sentences in all). Use the polite command for Mr Smith and the informal command for Tom.",
    "sub": "The note to Mr Smith uses escrigui and senyor; the note to Tom uses escriu; both say please.",
    "use": [
     "senyor",
@@ -468,8 +468,8 @@ export const EXT_ADV_CA_2 = advBlock('ca', 50, [
     "escriu"
    ],
    "model": [
-    "Bon dia, senyor Smith. Escrigui el que sap, si us plau. Moltes gràcies. Tom, escriu el que saps. Deixa'm el teu llibre, si us plau.",
-    "The model uses escrigui with senyor and escriu with Tom, and says please in both."
+    "Bon dia, senyor Smith. Escrigui el seu nom i la seva adreça en aquest paper, si us plau. Escrigui també el seu número de telèfon. Moltes gràcies per la seva ajuda. Hola, Tom! Escriu el que saps del viatge, si us plau. Deixa'm també el teu llibre, perquè no trobo el meu. Gràcies i fins demà!",
+    "The model uses escrigui and seu with senyor, escriu and teu with Tom, and says please in both."
    ]
   },
   "situations": [
@@ -953,14 +953,14 @@ export const EXT_ADV_CA_2 = advBlock('ca', 50, [
    ]
   },
   "writing": {
-   "prompt": "Write a short polite note to a man you do not know, Mr Smith. Greet him with his title, ask what he would like, and thank him. Keep vostè and the third-person verb throughout. Aim for 80 to 150 words if you can add more.",
+   "prompt": "Write a polite note (80–150 words) to a man you do not know, Mr Smith. Greet him with his title, ask what he would like, and thank him. Keep vostè and the third-person verb throughout.",
    "sub": "The note uses senyor, vostè and the third-person verb desitja or necessita, with no tu forms.",
    "use": [
     "còpia",
     "informe"
    ],
    "model": [
-    "Bon dia, senyor Smith. Què desitja vostè? Vostè ho necessita. Voldria una còpia de l'informe. Moltes gràcies.",
+    "Bon dia, senyor Smith. Hem rebut el seu missatge, però no hem entès del tot què desitja vostè. Necessita una còpia de l'informe o prefereix parlar abans amb la directora? Si vol la còpia, la podem enviar avui mateix a la seva adreça. Si, en canvi, desitja parlar amb ella, pot venir a l'oficina dijous a les deu del matí. Digui'ns, si us plau, què li va més bé. Estem a la seva disposició. Disculpi les molèsties i moltes gràcies per la seva paciència.",
     "The model keeps vostè and the third-person verb from the greeting to the thanks."
    ]
   },

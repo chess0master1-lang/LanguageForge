@@ -1,10 +1,14 @@
 # Continuation checkpoint
 
+Latest (7 Dec 2026): listening packs sw ha ga sl, depth blocks and culture units gu xh te sw ha, and full-length writing models are in. Every complete language now has full-length
+writing models (models.mjs; never lower a B1+ prompt's word figure). Next: data/packs/cmn.json is half traditional characters in a simplified course (the course blocks are converted). Then depth blocks for ga and sl.
+Reviewed corrections to Tatoeba packs: scripts/tatoeba/fix_pack.py with fixes/<code>.json (guj done).
+
 Resume here (6 Dec 2026, night, Phase II): state in numbers is data/progress.json (scripts/report/progress.mjs, run by refresh.mjs).
-Depth blocks and culture units in: sv nb da uk vi yue is ta lb ur ko af ne ml tl fa kn. Being authored: gu xh te (briefs: brief.mjs --close, culture_brief.mjs).
+Depth blocks and culture units in: sv nb da uk vi yue is ta lb ur ko af ne ml tl fa kn gu xh te sw ha.
 Extra clips: scripts/listening/append_picks.py, more_fleurs.py. Storybooks: scripts/corpus/build_stories.py (downloads/storybooks; every sentence judged in
 scripts/corpus/stories/<id>.tsv first); done ta ml kn fa ur ko tl gu te zu xh; next the other ids in scripts/corpus/stories.json.
-Structurally complete since the last note: fa tl gu te kn. Still open: xh B2 register; about 25 languages lack only beginner listening and need an open corpus of simple recorded sentences (OpenSLR 102 kk is CC BY 4.0, 19 GB; SLR32 also holds st and tn). NCHLT speech corpora for zu xh nso
+Open repair: most writing models were excerpts, shorter than their task asks (the old brief said 4-6 sentences). New blocks are refused if the model is short (scripts/curriculum/model_length.mjs); old ones are extended per language with scripts/curriculum/models.mjs export|check|install (done: es fr it de nl sv pt ca gl da nb is af lb; docs/DEPTH.md counts full models). Beginner listening is the only gap of about 25 languages: sources checked in docs/BLOCKERS.md (WAXAL: sw ha in; build_studio.py: ga in, sl being chosen). NCHLT speech corpora for zu xh nso
 st tn ts ss nr ve (SADiLaR repository, CC BY 3.0, direct download, 4.5 GB each) hold 3-5 word prompts, mostly fragments: pick whole sentences by hand.
 Passages for languages without Belebele: scripts/listening/flores_passages.py (gl lb yue done; next oc ast cy ga bos).
 Do not use globalstorybooks.net (blocked by the owner’s antivirus); the GitHub/GitLab repositories are the source.
@@ -69,7 +73,7 @@ zh THCHS-30 yields only 28 distinct sentences (6 B1), pack not shipped, zh B1 li
 ## Omega state (6 December 2026)
 
 - Depth closing blocks (`brief.mjs <id> S/omega/<id> --close`, then attest --install --block auto):
-  arb es fr it pt gl de lb nl af sv nb da is ca ru uk pl cs hy fa ur bn mr ne ta kn ml tr fi hu zh yue my ja ko vi th jv tl meet every depth quantity A1–C1. All 23 complete courses have closing blocks; next: languages missing only listening cells. FLEURS packs of
+  arb es fr it pt gl de lb nl af sv nb da is ca ru uk pl cs hy fa ur bn gu mr ne ta te kn ml ha tr fi hu zh yue my ja ko vi th jv tl sw xh meet every depth quantity A1–C1. All 23 complete courses have closing blocks; next: languages missing only listening cells. FLEURS packs of
   ca mr my ja zh arb now have 80 clips (C1 recordings 18 → 24).
 - Clip grading fixed (`bands.py` gradable, `build_openslr.py` usable_clip): beginner-length clips no longer count as B1+;
   `regrade.py` applied to all packs. Nepali SLR54 was clipped fragments, so ne was never truly complete; rebuilt from SLR43.

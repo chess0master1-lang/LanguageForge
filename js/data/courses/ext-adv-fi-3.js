@@ -218,7 +218,7 @@ export const EXT_ADV_FI_3 = advBlock('fi', 39, [
    ]
   },
   "writing": {
-   "prompt": "Write four to six sentences: ask a friend for help and tell them to give something back (sinä forms), then ask a guest you address politely for help and tell them to wait (te forms).",
+   "prompt": "Write 100–130 words in two parts: ask a friend for help and tell them to give something back (sinä forms), then ask a guest you address politely for help and tell them to wait (te forms).",
    "sub": "Friend part uses sinä forms; guest part uses te forms; no mixing.",
    "use": [
     "takaisin",
@@ -226,8 +226,8 @@ export const EXT_ADV_FI_3 = advBlock('fi', 39, [
     "kirje"
    ],
    "model": [
-    "Voitko auttaa minua? Anna se takaisin. Voitteko auttaa minua? Antakaa se kirje minulle. Odottakaa tässä.",
-    "Can you help me? Give it back. Can you help me? Hand me the letter. Wait here. (The model gives the friend sinä forms and the guest te forms)"
+    "Hei Tomi! Voitko auttaa minua tänään? Minulle tulee illalla tärkeä vieras, ja asunto on vielä ihan sekaisin. Tule tänne viideltä, jos ehdit. Muistatko muuten sen sanakirjan, jonka lainasin sinulle keväällä? Anna se takaisin, kun tulet, sillä tarvitsen sitä illalla. Älä huoli, saat työn jälkeen kahvia ja kakkua. – Hyvää iltaa, rouva Virtanen, ja tervetuloa! Olkaa hyvä ja istukaa. Voisitteko auttaa minua eräässä asiassa? Sain eilen kirjeen Ruotsista, mutta en ymmärrä sitä kokonaan edes sanakirjan avulla. Te osaatte ruotsia paljon paremmin kuin minä. Voisitteko kääntää minulle viimeisen kappaleen? Odottakaa tässä hetki, niin haen sen. Kirje on keittiön pöydällä. Ottakaa sillä aikaa kupillinen teetä, jos haluatte. Älkää pitäkö kiirettä, meillä on koko ilta aikaa.",
+    "First a message to a friend (voitko, tule, anna, älä huoli), then the words spoken to a guest (voisitteko, istukaa, odottakaa, älkää pitäkö kiirettä). The dash marks the change; the two forms of address are never mixed."
    ]
   },
   "situations": [

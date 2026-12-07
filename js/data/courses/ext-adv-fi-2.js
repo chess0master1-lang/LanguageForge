@@ -1333,14 +1333,14 @@ export const EXT_ADV_FI_2 = advBlock('fi', 34, [
    ]
   },
   "writing": {
-   "prompt": "Write four or five sentences in Finnish about a week that ended well. Use vihdoinkin at least once, front harvoin or koskaan once for emphasis, and end with a warning using älä koskaan.",
+   "prompt": "Write 100–130 words in Finnish about a week that ended well. Use vihdoinkin at least once, front harvoin or koskaan once for emphasis, and end with a warning using älä koskaan.",
    "sub": "At least one fronted adverb, vihdoinkin used for relief, and a closing älä koskaan warning.",
    "use": [
     "vihdoinkin",
     "harvoin"
    ],
    "model": [
-    "Vihdoinkin perjantai! Olen vihdoinkin vapaa. Sain vihdoinkin työpaikan. Harvoin minä häntä tapaan. Älä koskaan menetä toivoa.",
+    "Vihdoinkin on viikonloppu! Viikko alkoi huonosti. Maanantaina myöhästyin junasta, ja tiistaina tietokoneeni meni rikki kesken tärkeän työn. Harvoin olen ollut niin väsynyt kuin keskiviikkona. Olin etsinyt uutta työpaikkaa jo puoli vuotta, eikä kukaan ollut vastannut hakemuksiini. Torstaina puhelin kuitenkin soi, ja ystävällinen ääni pyysi minua haastatteluun heti seuraavana aamuna. Koskaan ennen en ollut jännittänyt mitään niin paljon. Haastattelu kesti melkein tunnin, ja jo iltapäivällä sain kuulla tuloksen: minulla on vihdoinkin uusi työpaikka! Illalla söin vanhempieni luona. Harvoin minä heitä tapaan, sillä he asuvat kaukana, mutta nyt oli syytä juhlia. Isä ei sanonut paljon, hän vain hymyili ja kaatoi lisää kahvia. Jos sinullakin on ollut raskas viikko, muista tämä: älä koskaan menetä toivoa keskiviikkona.",
     "Vihdoinkin carries the relief, harvoin is fronted for emphasis and the last sentence is the älä koskaan warning."
    ]
   }

@@ -471,7 +471,7 @@ export const EXT_ADV_AF = advBlock('af', 29, [
     "later"
    ],
    "model": [
-    "Die laaste keer wat ek China toe was, het ek Shanghai besoek. Tydens die reis het ek baie probleme ondervind. My beursie het verdwyn toe ek in die hotel was. Ons het oral gekyk. Toe, 'n paar dae later, het die hotel dit gevind.",
+    "Die laaste keer wat ek China toe was, het ek saam met my suster Shanghai besoek. Tydens die reis het ek baie probleme ondervind. My beursie het verdwyn toe ek in die hotel was. Ons het oral gekyk, maar ons kon dit nie vind nie. My suster moes vir alles betaal. Toe, 'n paar dae later, het die hotel dit gevind. Dit was in die restaurant! Ons het die mense bedank en saam daar gaan eet. Ek was baie bly.",
     "The model frames the story with die laaste keer wat, inverts het ek after it, and sequences events with tydens, toe and later."
    ]
   }
@@ -1173,8 +1173,8 @@ export const EXT_ADV_AF = advBlock('af', 29, [
     "moes"
    ],
    "model": [
-    "Tom is nie hier nie. Dalk is hy besig, of miskien het hy die bus geneem. Sy kar is nie hier nie, so hy moes met die kar gegaan het. Tom het heelwaarskynlik huis toe gegaan. Mary weet seker. Ek sou nie verbaas wees as Tom vroeg verlaat het nie.",
-    "The model moves from open guesses (dalk, miskien) to a firm conclusion (moes … gegaan het) and keeps the verb right after each opening adverb."
+    "Tom is nog nie hier nie, en hy antwoord nie sy foon nie. Ons afspraak was om sewe, en dit is al halfagt. Dalk is hy nog besig by die werk, of miskien het hy die bus gemis. Sy buurman sê egter dat Tom se kar nie by die huis is nie, so hy moes met die kar gery het. Dan sit hy heelwaarskynlik in die verkeer vas. Ek sal nog tien minute wag. Daarna bel ek vir Mary, want sy weet seker waar hy is.",
+    "The model moves from open guesses (dalk, miskien) to a firm conclusion (moes … gery het) and a likely explanation (heelwaarskynlik), and keeps the verb right after each opening adverb."
    ]
   }
  }

@@ -20,6 +20,7 @@ const { grade, normalize } = await import(new URL('js/core/grading.js', root));
 const { usedTargets } = await import(new URL('js/core/exercises.js', root));
 const { buildBrief, isFoundation, REGISTER_RX } = await import(new URL('brief.mjs', import.meta.url));
 import { spawnSync } from 'node:child_process';
+import { modelLength } from './model_length.mjs';
 
 const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 const MIN = { words: 8, body: 3, ex: 3, drills: 4, lines: 5, paras: 2, tokenShare: 0.9, stringShare: 0.6, exVerbatim: 0.6, verbatim: 0.3 };
@@ -156,6 +157,8 @@ export function validate(id, sections, course, brief) {
       const w = s.writing;
       if (!w.prompt || w.prompt.length <= 20 || !w.sub || !Array.isArray(w.use) || !Array.isArray(w.model) || !w.model[0] || w.model[0].length <= 80) errors.push(`${at}: writing needs prompt (>20 chars), sub, use[], model[>80 chars, note]`);
       else {
+        const len = modelLength(w, s.level, corpus.chars);
+        if (!len.full) errors.push(`${at}: the writing model has ${len.have} words; a full answer needs ${len.need}`);
         strings.push([`${at} writing model`, w.model[0]]);
         const wordsHere = new Map(s.words.map(x => [x[0], { t: x[0] }]));
         w.use = w.use.filter(u => { if (!wordsHere.has(u)) { warnings.push(`${at}: writing target “${u}” is not among this unit's words; dropped`); return false; } return true; });

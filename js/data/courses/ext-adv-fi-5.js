@@ -260,14 +260,14 @@ export const EXT_ADV_FI_5 = advBlock('fi', 48, [
    ]
   },
   "writing": {
-   "prompt": "Your friend Mari called you, but you could not answer. Write her a message (40–60 words): say you got her message, explain why you did not answer, and arrange the next call.",
+   "prompt": "Your friend Mari called you, but you could not answer. Write her a message (6–8 sentences): say you got her message, explain why you did not answer, and arrange the next call.",
    "sub": "A greeting, an apology, a reason with koska, the person you call with -lle, and a time for the next call.",
    "use": [
     "myöhemmin",
     "iltapäivällä"
    ],
    "model": [
-    "Hei Mari! Sain viestisi. Anteeksi, en voinut vastata puhelimeen, koska olin töissä. Voinko soittaa sinulle myöhemmin tänään? Jos sinulla on kiire, soita minulle huomenna iltapäivällä. Tomi",
+    "Hei Mari! Sain viestisi, kiitos. Anteeksi, en voinut vastata puhelimeen, koska olin töissä. Meillä oli pitkä kokous. Voinko soittaa sinulle myöhemmin tänään? Olen kotona kuudelta. Jos sinulla on silloin kiire, soita minulle huomenna iltapäivällä. Minulla on huomenna vapaapäivä. Terveisin Tomi",
     "The model gives a reason with koska and offers two possible times, each tied to a person in -lle."
    ]
   }
@@ -1052,7 +1052,7 @@ export const EXT_ADV_FI_5 = advBlock('fi', 48, [
     "sinuna"
    ],
    "model": [
-    "Hei Mari! Kuulin, että haluat käydä Grönlannissa ensi kesänä. Suosittelen sitä lämpimästi. Sinun kannattaa ottaa mukaan tarpeeksi lämmintä vaatetusta, koska siellä voi olla kylmä kesälläkin. Hotelli olisi parasta varata etukäteen. Sinuna tekisin sen heti. Kesällä kannattaa myös varoa hyttysiä, sillä ne voivat olla ärsyttäviä. Jos sinulla on aikaa, ehdotan, että soitat minulle ennen matkaa.",
+    "Hei Mari! Kuulin, että haluat käydä Grönlannissa ensi kesänä. Suosittelen sitä lämpimästi, sillä luonto on siellä upea. Sinun kannattaa ottaa mukaan tarpeeksi lämpimiä vaatteita, koska siellä voi olla kylmä kesälläkin. Hotelli olisi parasta varata etukäteen. Sinuna tekisin sen heti, koska kesällä matkailijoita on paljon. Silloin kannattaa myös varoa hyttysiä, sillä ne voivat olla todella ärsyttäviä. Jos sinulla on aikaa, ehdotan, että tulet käymään luonani ennen matkaa. Voin näyttää sinulle valokuvia ja lainata hyvän kartan. Kerro, mikä päivä sopii sinulle! Terveisin Anna",
     "The model varies the strength of its advice, from kannattaa to olisi parasta and sinuna, and gives reasons with koska and sillä."
    ]
   }
@@ -2114,8 +2114,8 @@ export const EXT_ADV_FI_5 = advBlock('fi', 48, [
     "onneksi"
    ],
    "model": [
-    "Melkein kaikki valittavat liikennejärjestelmistä, ja ymmärrän heitä hyvin. Bussi on usein myöhässä, kun taas juna tulee yleensä ajallaan. Ikävä kyllä lippu jälkimmäiseen on monille liian kallis. Kyse ei kuitenkaan ole siitä, että kuskit olisivat epäpäteviä, sillä he tekevät parhaansa. Ongelma johtuu siitä, että kaupungissa on liikaa autoja. Onneksi asialle voi tehdä jotain. Jos bussi on halvempi kuin oma auto, monet jättävät autonsa kotiin.",
-    "The model rejects the easy explanation with kyse ei ole siitä, että, gives the real cause, and uses jälkimmäiseen instead of repeating juna."
+    "Melkein kaikki kaupungissamme valittavat liikenteestä, ja ymmärrän heitä hyvin. Aamuisin matka keskustaan kestää joskus melkein tunnin. Bussi on usein myöhässä, kun taas juna tulee yleensä ajallaan. Ikävä kyllä lippu jälkimmäiseen on monille liian kallis. Usein syytetään bussien kuljettajia. Tämä selitys on helppo mutta väärä. Kyse ei ole siitä, että kuljettajat olisivat epäpäteviä, sillä he tekevät parhaansa. Ongelma johtuu siitä, että kaupungissa on liikaa autoja ja bussit seisovat samassa ruuhkassa kuin kaikki muutkin. Valitettavasti uudet tiet eivät auta, jos ne vain tuovat lisää autoja keskustaan. Onneksi asialle voi tehdä jotain. Ensinnäkin bussit tarvitsevat oman kaistan, jotta ne pysyvät aikataulussa. Toiseksi lippujen hintoja pitäisi laskea. Kumpikin maksaa rahaa, mutta niin maksavat ruuhkatkin. Jos bussi on halvempi ja nopeampi kuin oma auto, monet jättävät autonsa mielellään kotiin.",
+    "The model rejects the easy explanation with kyse ei ole siitä, että, gives the real cause, uses jälkimmäiseen instead of repeating juna, and kumpikin for the two proposals. The town and its problems are invented for the exercise."
    ]
   }
  }

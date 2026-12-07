@@ -948,7 +948,7 @@ export const EXT_ADV_LB_2 = advBlock('lb', 31, [
    ]
   },
   "writing": {
-   "prompt": "Write a short news-style report of three or four sentences. Contrast two situations with wärend, start one sentence with Wärend, and say how something was done with andeem. Keep the verb at the end of each wärend or andeem clause, as in the examples from the lesson, and keep each sentence close to the model sentences so that you do not invent forms. Give each sentence its own subject so that the contrast is clear to the reader.",
+   "prompt": "Write a short news-style review of past events (100–130 words). Contrast two situations with wärend, start one sentence with Wärend, and say how something was done with andeem. Keep the verb at the end of each wärend or andeem clause, as in the examples from the lesson, and keep each sentence close to the model sentences so that you do not invent forms. Give each sentence its own subject so that the contrast is clear to the reader.",
    "sub": "A good answer uses wärend in mid-sentence and sentence-initial position, and andeem for means, with verbs at the end of each clause.",
    "use": [
     "wärend",
@@ -956,8 +956,8 @@ export const EXT_ADV_LB_2 = advBlock('lb', 31, [
     "verletzt"
    ],
    "model": [
-    "Den Edgar Veguilla gouf um Aarm an um Kifer verletzt, wärend de Kristoffer Schneider eng rekonstruktiv Operatioun am Gesiicht néideg hat. Awer d'Entdeckung vu sengem Graf am Joer 1922 huet hien zu enger Berüümtheet gemaach. Wärend vill Griewer aus der Vergaangenheet ausgeraibert goufen, war dëst Graf praktesch ongestéiert gelooss ginn. E fréiere philippinnesche Polizist huet Touristen aus Hongkong als Geisele geholl, andeem en hire Bus zu Manila, der philippinnescher Haaptstad, entféiert huet.",
-    "Model: wärend contrasts two situations, once mid-sentence and once at the start, and andeem gives the means; each subordinate clause ends with its verbs."
+    "Dëse Réckbléck weist, wéi verschidden d'Noriichte kënne sinn. De Pharao Tutenchamun gouf an der Antik net als esou wichteg ugesinn. D'Entdeckung vu sengem Graf am Joer 1922 huet hien awer zu enger Berüümtheet gemaach. Wärend vill Griewer aus der Vergaangenheet ausgeraibert goufen, war dëst Graf praktesch ongestéiert gelooss ginn. Den Apple-CEO Steve Jobs huet den iPhone enthüllt, andeem hien op d'Bün komm ass an den Apparat aus senger Täsch geholl huet. E fréiere philippinnesche Polizist huet Touristen aus Hongkong als Geisele geholl, andeem en hire Bus zu Manila, der philippinnescher Haaptstad, entféiert huet. Bei engem aneren Ugrëff goufen zwee Männer verletzt. Esou verschidde Geschichte stinn an deem selwechte Réckbléck. Si weisen, datt eng Noriicht aus der Vergaangenheet haut nach ëmmer interessant ka sinn.",
+    "Model: wärend contrasts two situations, once at the start and once mid-sentence, and andeem gives the means; each subordinate clause ends with its verbs. The events come from the news sentences of the lesson material."
    ]
   }
  }

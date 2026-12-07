@@ -937,7 +937,7 @@ export const EXT_ADV_XH = advBlock('xh', 25, [
    ]
   },
   "writing": {
-   "prompt": "Write a short news report about an accident or event. Say what happened, when it happened in relation to other events, and whether anyone was hurt or present.",
+   "prompt": "Write a short news report (80–100 words) about an accident or event. Say what happened, when it happened in relation to other events, and whether anyone was hurt or present.",
    "sub": "An opening with ngokweengxelo, a xa clause for timing, a result sentence and a closing remark.",
    "use": [
     "ngokweengxelo",
@@ -945,8 +945,8 @@ export const EXT_ADV_XH = advBlock('xh', 25, [
     "isakhiwo"
    ],
    "model": [
-    "Kwenzeka ntoni? Ngokweengxelo, indlu kwistrato Macbeth yadubula ngenxa yokuvuza kwegesi. Xa igosa lifika, isakhiwo saqhushumba. Akukho mntu owayengaphakathi kwindlu.",
-    "The model sets the scene with a source, times the event with xa, and closes with the outcome."
+    "Kwenzeka ntoni izolo? Ngokweengxelo, indlu kwistrato Macbeth yadubula ngenxa yokuvuza kwegesi. Ummelwane wakhalaza malunga nokuvuza kwegesi. Inkampani yegesi yathumela igosa kuloo ndawo. Xa igosa lifika, isakhiwo saqhushumba. Akukho mntu owayengaphakathi kwindlu, kuba abantu abahlala apho babesemsebenzini. Umntu omnye owayehamba kufuphi nendlu wonzakala, waza wasiwa esibhedlele. Emva koko inqwelo yezigulane namapolisa zeza kunceda. Abacimi-mlilo bakwazi ukuwucima umlilo ngaphambi kokuba ufike kwezinye izindlu. Ngoxa abacimi-mlilo babesebenza, amapolisa acela abantu ukuba bahlale kude nesakhiwo. Akukho mntu uswelekileyo, kwaye umntu owonzakeleyo uza kubuyela ekhaya ngomso. Amapolisa aphanda ngale ngozi ngoku. Enkosi kwabo baye banceda.",
+    "The model names its source with ngokweengxelo, orders the events with xa, emva koko, ngaphambi kokuba and ngoxa, and closes with the outcome. The details are invented for the exercise."
    ]
   }
  },
@@ -1371,7 +1371,7 @@ export const EXT_ADV_XH = advBlock('xh', 25, [
    ]
   },
   "writing": {
-   "prompt": "Write a short paragraph for a school newsletter on how the Internet and blogging help learners. Make verb-nouns (uku-) the subjects of your sentences.",
+   "prompt": "Write a short paragraph (100–130 words) for a school newsletter on how the Internet and blogging help learners. Make verb-nouns (uku-) the subjects of your sentences.",
    "sub": "At least three sentences with uku- subjects (ukusetyenziswa, ukubhloga, ukumanyana) and correct ku- agreement or a copula.",
    "use": [
     "ukubhloga",
@@ -1379,7 +1379,7 @@ export const EXT_ADV_XH = advBlock('xh', 25, [
     "inkcazelo"
    ],
    "model": [
-    "Ukusetyenziswa kwe-Intanethi kwenza abafundi bakwazi ukufikelela kwinkcazelo ngamaxesha onke. Ukubhloga sisixhobo esikhuthaza intsebenziswano, kwaye kukhuthaza abafundi ukuba bandise ukufunda nangaphaya kwesiko lesiqhelo leskolo. Ivumela abafundi ukuba bakwazi ukusebenza ngesantya abasifunayo baze balawule isantya semfundiso. Ukumanyana emsebenzini kubalulekile, kubethelela umgudu weqela endaweni yokuncoma okuphunyezwe ngumntu ngamnye.",
+    "Ukusetyenziswa kwe-Intanethi kwenza abafundi bakwazi ukufikelela kwinkcazelo ngamaxesha onke. I-Intanethi ivumela abafundi ukuba bakwazi ukusebenza ngesantya abasifunayo. Ukubhloga sisixhobo esikhuthaza intsebenziswano, kwaye kukhuthaza abafundi ukuba bandise ukufunda nangaphaya kwesiko lesiqhelo leskolo. Ukubhloga kunceda ukuphucula ukubhala kwabafundi. Xa umfundi esazi ukuba abanye abantu baza kufunda umsebenzi wakhe, uzama ukubhala amagama achanileyo. Ukufunda iibhlogi zabanye abafundi kubanika izimvo ezintsha. Ukubuza imibuzo kulula, kuba abafundi banokubhalela utitshala nangaliphi na ixesha. Ukumanyana emsebenzini kubalulekile, kubethelela umgudu weqela endaweni yokuncoma okuphunyezwe ngumntu ngamnye. Kodwa ukusebenzisa i-Intanethi kufuna inkathalo. Ukukhetha inkcazelo echanileyo kubalulekile, kuba kukho izinto ezingeyonyani kwi-Intanethi. Ukuba nawe ufuna ukubhala kwibhlogi yesikolo sethu, thetha notitshala wakho. Ukusebenza kunye kuya kusinceda sonke sifunde ngakumbi.",
     "The model keeps uku- nouns as subjects and shows ku- agreement and the si- copula."
    ]
   }

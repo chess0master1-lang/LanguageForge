@@ -237,7 +237,7 @@ export const EXT_ADV_PT_2 = advBlock('pt', 36, [
    ]
   },
   "writing": {
-   "prompt": "Write four or five short sentences about yourself, saying what you are not and what you never do. Use não or nunca before the verb each time. Aim for about 80 words if you can.",
+   "prompt": "Write five or six short sentences about yourself, saying what you are not and what you never do. Use não or nunca before the verb each time.",
    "sub": "Each sentence is negative, with não, nunca or ninguém before the verb, and uses words from this unit.",
    "use": [
     "alto",
@@ -245,7 +245,7 @@ export const EXT_ADV_PT_2 = advBlock('pt', 36, [
     "nunca"
    ],
    "model": [
-    "Não sou alto. Não sou careca. Não estou velho. Nunca choro. Ninguém me viu. Não faz frio.",
+    "Não sou alto. Não sou velho e não sou careca. Nunca choro. Nunca bebo café à noite. Não trabalho no domingo. Ninguém me chama de senhor.",
     "Every sentence is negative and puts the negative word before the verb."
    ]
   }
@@ -432,14 +432,14 @@ export const EXT_ADV_PT_2 = advBlock('pt', 36, [
    ]
   },
   "writing": {
-   "prompt": "Write four or five short sentences about what you can and cannot do, and ask one question with posso. Aim for about 80 words if you can.",
+   "prompt": "Write six to eight short sentences about what you can and cannot do, and ask one question with posso.",
    "sub": "Uses posso, pode or podemos with an infinitive, saber for a skill, and não for what is not possible.",
    "use": [
     "cantar",
     "esquiar"
    ],
    "model": [
-    "Eu posso esperar. Eu sei cantar. Eu não sei esquiar. Posso usar isso? Ela pode vir.",
+    "Eu sei cantar e sei tocar piano. Não sei esquiar, mas quero aprender. Hoje não posso sair, porque tenho que trabalhar. Amanhã posso ajudar você. Minha irmã também pode vir. Ela sabe cozinhar muito bem. Nós podemos jantar juntos. Posso usar a sua cozinha?",
     "The model uses poder and saber with an infinitive, one permission question, and não for a limit."
    ]
   }

@@ -429,8 +429,8 @@ export const EXT_ADV_LB = advBlock('lb', 25, [
     "Reeszäit"
    ],
    "model": [
-    "Wann Dir nëmme mat Schëffausflich u Land gitt, da braucht Dir kee separate Visa (ab 2009). Dat abrupt Optriede vun de Paräiser verflitt séier, wann Dir e bëssen héiflech sidd. Onnéideg ze soen, wann Dir eng romanesch Sprooch kennt, gëtt et méi einfach Portugisesch ze léieren. Wann Dir zousätzlech Reeszäit hutt, dann iwwerpréift, wéi Äre Gesamttarif fir Afrika géint e Weltreestarif ofschneit.",
-    "Each piece of advice is a real condition: the verb closes every wann-clause and the main clause starts with its verb."
+    "Moie Madame Schneider! Wann Dir laang an engem frieme Land bleiwe wëllt, da musst Dir am Viraus e Visa ufroen. Vergiesst net, Äre Pass matzebréngen! Wann Dir bëlleg reese wëllt, da vergläicht d'Präisser, ier Dir en Ticket kaaft. Wann Dir e bëssen héiflech sidd, da sinn d'Leit och héiflech mat Iech. Wann Dir zousätzlech Reeszäit hutt, da besicht och eng zweet Stad. Wann Dir eppes net verstitt, da frot d'Leit am Hotel. Wann Dir Hëllef braucht, da rufft mech un. Gutt Rees!",
+    "Each piece of advice is a real condition: the verb closes every wann-clause and the main clause starts with da and its verb."
    ]
   }
  },
@@ -1116,8 +1116,8 @@ export const EXT_ADV_LB = advBlock('lb', 25, [
     "Klima"
    ],
    "model": [
-    "Am waarme Klima vum Noen Oste waren Haiser net esou wichteg. Et gouf keng grouss Bëscher a Kanaan, deemno war Holz extreem deier. D'Babylonier hu jiddwerengem vun hire Gëtter e Primärtempel gebaut, deen als Heemecht vum Gott gegollt huet. Jiddwer Tempel hat en oppenen Tempelhaff an dann e bannescht Hellegtum, dat nëmmen d'Paschtéier betrieden dierften.",
-    "It moves from causes (climate, lack of forests) to consequences, with deemno followed directly by the verb."
+    "Am waarme Klima vum Noen Oste waren Haiser net esou wichteg. Doduerch huet sech de gréissten Deel vum Liewe vun der hebräescher Famill am Fräien ofgespillt. Et gouf keng grouss Bëscher a Kanaan, deemno war Holz extreem deier. Well Holz esou deier war, war Steen e wichtegt Material fir d'Haiser. Am alen Ägypten war de Nil wichteg, well de Reen do rar war. D'Iwwerschwemmunge vum Nil hunn all Joer fruchtbar Äerd op d'Felder bruecht. Als Folleg dovu konnten d'Baueren do Liewensmëttel fir vill Leit produzéieren.",
+    "It moves from causes (climate, lack of forests, the Nile floods) to consequences, with doduerch, deemno and als Folleg dovu followed directly by the verb."
    ]
   }
  },

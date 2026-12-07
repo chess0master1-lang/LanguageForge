@@ -11,7 +11,7 @@ export const EXT_ADV_KN_2 = advBlock('kn', 32, [
   "can": [
    "Say ಬಾದಲಿಯಲ್ಲಿ ಏನೂ ಇಲ್ಲ (There’s nothing in the bucket)",
    "Say ಯಾರೂ ಇರಲಿಲ್ಲ (No one was there) and ಅವನ ಹೆಸರು ಗೊತ್ತಿಲ್ಲ (I don’t know his name)",
-   "Say ನನ್ನದಿಲ್ಲ (not mine) and ನಾನು ಶ್ರೀಮಂತ ಅಲ್ಲ (I am not rich)"
+   "Say ನನ್ನದಲ್ಲ (not mine) and ನಾನು ಶ್ರೀಮಂತ ಅಲ್ಲ (I am not rich)"
   ],
   "words": [
    [
@@ -75,10 +75,10 @@ export const EXT_ADV_KN_2 = advBlock('kn', 32, [
     "bādaliyalli"
    ],
    [
-    "ನನ್ನದಿಲ್ಲ",
+    "ನನ್ನದಲ್ಲ",
     "is not mine",
     "phrase",
-    "nannadilla"
+    "nannadalla"
    ],
    [
     "ಇರಲಿಲ್ಲ",
@@ -93,7 +93,7 @@ export const EXT_ADV_KN_2 = advBlock('kn', 32, [
    "body": [
     "Use **ಅಲ್ಲ** to deny what a person or thing is. It comes after the noun or adjective, where English would put “is not”: ನಾನು ಶ್ರೀಮಂತ **ಅಲ್ಲ** (I am not rich). There is no separate word for “am” in the positive sentence, so the negative is simply the description plus ಅಲ್ಲ.",
     "Use **ಇಲ್ಲ** for “there is not” and for negative verbs. In the examples it ends the sentence: ಬಾದಲಿಯಲ್ಲಿ ಏನೂ **ಇಲ್ಲ** (There’s nothing in the bucket) and ಮೂರ್ಖತನಕ್ಕೆ ಯಾವ ಕ್ಷಮೆಯು **ಇಲ್ಲ** (Stupidity is no excuse). In the past it becomes **ಇರಲಿಲ್ಲ**: ಒಳಗಡೆ ಯಾರೂ **ಇರಲಿಲ್ಲ** (No one was inside). After a verb ending in -ಲೇ it denies an action: ಸಾಮಿ ನನ್ನ ಜೊತೆ ಮಾತಾಡಲೇ **ಇಲ್ಲ** (Sami never talked to me). ಇಲ್ಲವೇ ಇಲ್ಲ adds emphasis: ಅದು ಪರಿಹಾರ **ಇಲ್ಲವೇ ಇಲ್ಲ** (That’s not really a solution).",
-    "**ಏನೂ** (“nothing”) and **ಯಾರೂ** (“no one”) are the question words ಏನು and ಯಾರು with the ending -ಊ, and they always go with a negative: ಏನೂ ಇಲ್ಲ, ಯಾರೂ ಇರಲಿಲ್ಲ. Possession is denied by adding -ಇಲ್ಲ to the possessive pronoun: ಇದು ಟಾಮಿನ ಕನ್ನಡಕ, **ನನ್ನದಿಲ್ಲ** (These are Tom’s glasses, not mine), and knowledge with **ಗೊತ್ತಿಲ್ಲ**: ಅವನ ಹೆಸರು **ಗೊತ್ತಿಲ್ಲ** (I don’t know his name)."
+    "**ಏನೂ** (“nothing”) and **ಯಾರೂ** (“no one”) are the question words ಏನು and ಯಾರು with the ending -ಊ, and they always go with a negative: ಏನೂ ಇಲ್ಲ, ಯಾರೂ ಇರಲಿಲ್ಲ. “Not mine” says what something is not, so it takes ಅಲ್ಲ, joined to the possessive pronoun (ನನ್ನದು + ಅಲ್ಲ): ಇದು ಟಾಮಿನ ಕನ್ನಡಕ, **ನನ್ನದಲ್ಲ** (These are Tom’s glasses, not mine). “Do not know” is **ಗೊತ್ತಿಲ್ಲ**: ಅವನ ಹೆಸರು **ಗೊತ್ತಿಲ್ಲ** (I don’t know his name)."
    ],
    "ex": [
     [
@@ -117,8 +117,8 @@ export const EXT_ADV_KN_2 = advBlock('kn', 32, [
      "apārṭmeṇṭna oḷagaḍe yārū iralilla. — No one was inside the apartment."
     ],
     [
-     "ಇದು ಟಾಮಿನ ಕನ್ನಡಕ, ನನ್ನದಿಲ್ಲ.",
-     "idu ṭāmina kannaḍaka, nannadilla. — These are Tom's glasses, not mine."
+     "ಇದು ಟಾಮಿನ ಕನ್ನಡಕ, ನನ್ನದಲ್ಲ.",
+     "idu ṭāmina kannaḍaka, nannadalla. — These are Tom's glasses, not mine."
     ],
     [
      "ಅವನ ಹೆಸರು ಗೊತ್ತಿಲ್ಲ.",
@@ -147,7 +147,7 @@ export const EXT_ADV_KN_2 = advBlock('kn', 32, [
     [
      "Say in Kannada: “These are Tom’s glasses, not mine.”",
      [
-      "ಇದು ಟಾಮಿನ ಕನ್ನಡಕ, ನನ್ನದಿಲ್ಲ."
+      "ಇದು ಟಾಮಿನ ಕನ್ನಡಕ, ನನ್ನದಲ್ಲ."
      ]
     ],
     [
@@ -184,8 +184,8 @@ export const EXT_ADV_KN_2 = advBlock('kn', 32, [
     ],
     [
      "B",
-     "ಇಲ್ಲ, ನನ್ನದಿಲ್ಲ.",
-     "illa, nannadilla. — No, it is not mine."
+     "ಇಲ್ಲ, ನನ್ನದಲ್ಲ.",
+     "illa, nannadalla. — No, it is not mine."
     ],
     [
      "A",
@@ -215,14 +215,14 @@ export const EXT_ADV_KN_2 = advBlock('kn', 32, [
    ]
   },
   "writing": {
-   "prompt": "Write four or five short sentences about things that are absent or that you do not know: say that there is nothing somewhere, that no one was there, that something is not yours and that you do not know a name. Use at least two words from the list. Aim for roughly 80 to 150 words if you can; short sentences are fine.",
-   "sub": "A good answer uses ಇಲ್ಲ for absence (with ಏನೂ or ಯಾರೂ), ನನ್ನದಿಲ್ಲ for “not mine” and ಗೊತ್ತಿಲ್ಲ for “I don’t know”.",
+   "prompt": "Write five or six short sentences about things that are absent or that you do not know: say that there is nothing somewhere, that no one was there, that something is not yours and that you do not know a name. Use at least two words from the list.",
+   "sub": "A good answer uses ಇಲ್ಲ for absence (with ಏನೂ or ಯಾರೂ), ನನ್ನದಲ್ಲ for “not mine” and ಗೊತ್ತಿಲ್ಲ for “I don’t know”.",
    "use": [
     "ಗೊತ್ತಿಲ್ಲ"
    ],
    "model": [
-    "ಬಾದಲಿಯಲ್ಲಿ ಏನೂ ಇಲ್ಲ. ಅಪಾರ್ಟ್‍ಮೆಂಟ್‌ನ ಒಳಗಡೆ  ಯಾರೂ ಇರಲಿಲ್ಲ. ಅವನ ಹೆಸರು ಗೊತ್ತಿಲ್ಲ. ಇದು ಟಾಮಿನ ಕನ್ನಡಕ, ನನ್ನದಿಲ್ಲ.",
-    "The model gives four short negative sentences, each with a different kind of ಇಲ್ಲ."
+    "ಬಾಟಲಿಯಲ್ಲಿ ಏನೂ ಇಲ್ಲ. ಮನೆಯ ಒಳಗಡೆ ಯಾರೂ ಇರಲಿಲ್ಲ. ಇದು ಟಾಮಿನ ಕನ್ನಡಕ, ನನ್ನದಲ್ಲ. ಅಲ್ಲಿ ಒಬ್ಬ ಹುಡುಗ ಇದ್ದಾನೆ. ಅವನ ಹೆಸರು ಗೊತ್ತಿಲ್ಲ.",
+    "The model uses ಇಲ್ಲ with ಏನೂ and ಯಾರೂ for absence and ಗೊತ್ತಿಲ್ಲ for “I don’t know”. For “not mine” it uses ನನ್ನದಲ್ಲ, the standard form with ಅಲ್ಲ; you may also meet ನನ್ನದಲ್ಲ in this unit."
    ]
   }
  },
@@ -388,8 +388,8 @@ export const EXT_ADV_KN_2 = advBlock('kn', 32, [
     ],
     [
      "B",
-     "ಇದು ಟಾಮಿನ ಕನ್ನಡಕ, ನನ್ನದಿಲ್ಲ.",
-     "idu ṭāmina kannaḍaka, nannadilla. — These are Tom's glasses, not mine."
+     "ಇದು ಟಾಮಿನ ಕನ್ನಡಕ, ನನ್ನದಲ್ಲ.",
+     "idu ṭāmina kannaḍaka, nannadalla. — These are Tom's glasses, not mine."
     ],
     [
      "A",
@@ -428,15 +428,15 @@ export const EXT_ADV_KN_2 = advBlock('kn', 32, [
    ]
   },
   "writing": {
-   "prompt": "Write two or three short sentences that name things the way a reference text does: say what a group calls its religion, and what we call a process. Use ಎಂದು ಕರೆ- in each sentence and at least two words from the list. Aim for roughly 80 to 150 words if you can; short sentences are fine.",
+   "prompt": "Write a short text (100–150 words) that names things the way a reference text does: say what a group calls its religion, and what we call a process. Use ಎಂದು ಕರೆ- for each name and at least two words from the list.",
    "sub": "A good answer places the thing, then the quoted name, then ಎಂದು and a form of ಕರೆ-.",
    "use": [
     "ಕರೆದರು",
     "ಕರೆಯುತ್ತೇವೆ"
    ],
    "model": [
-    "ಸಿಖ್ಖರು ತಮ್ಮ ಧರ್ವಮನ್ನು ಗುರುಮತ ಎಂದು ಕರೆದರು. ನಾವು ಈ ಪ್ರಕ್ರಿಯೆಯನ್ನು ಪ್ರಭೇಧೀಕರಣ ಎಂದು ಕರೆಯುತ್ತೇವೆ. ಜರ್ಮನಿಯು ಈ ದಾಳಿಗೆ “ಅಪರೇಷನ್ ಸೀಲಯನ್” ಎಂದು ರಹಸ್ಯ ಹೆಸರನ್ನು ಇಟ್ಟಿತು.",
-    "The model uses two forms of ಕರೆ- (past and present) and the code-name pattern with ಹೆಸರನ್ನು ಇಟ್ಟಿತು."
+    "ಒಂದು ವಿಷಯವನ್ನು ವಿವರಿಸಲು ಅದಕ್ಕೆ ಸರಿಯಾದ ಹೆಸರನ್ನು ನೀಡುವುದು ಮುಖ್ಯ. ಧರ್ಮದ ಹೆಸರು ಇದಕ್ಕೆ ಒಂದು ಉದಾಹರಣೆ. ಸಿಖ್ಖರು ತಮ್ಮ ಧರ್ಮವನ್ನು ಗುರುಮತ ಎಂದು ಕರೆದರು. ಇತರ ಜನರು ಇದೇ ಧರ್ಮವನ್ನು ಸಿಖ್ ಧರ್ಮ ಎಂದು ಕರೆಯುತ್ತಾರೆ. ಹೀಗೆ, ಒಂದೇ ಧರ್ಮಕ್ಕೆ ಎರಡು ಹೆಸರುಗಳಿವೆ.\n\nವಿಜ್ಞಾನಿಗಳು ಕೂಡ ಅನೇಕ ಪ್ರಕ್ರಿಯೆಗಳನ್ನು ವಿಶೇಷ ಹೆಸರುಗಳಿಂದ ಕರೆಯುತ್ತಾರೆ. ಒಂದು ಪ್ರಾಣಿಯ ಗುಂಪು ಎರಡು ಭಾಗವಾದರೆ, ಬಹಳ ಕಾಲದ ನಂತರ ಹೊಸ ಪ್ರಭೇದಗಳು ಉಂಟಾಗಬಹುದು. ನಾವು ಈ ಪ್ರಕ್ರಿಯೆಯನ್ನು ಪ್ರಭೇದೀಕರಣ ಎಂದು ಕರೆಯುತ್ತೇವೆ. ಸಸ್ಯಗಳು ಸೂರ್ಯನ ಬೆಳಕಿನಿಂದ ತಮ್ಮ ಆಹಾರವನ್ನು ತಯಾರಿಸಿಕೊಳ್ಳುತ್ತವೆ. ಈ ಪ್ರಕ್ರಿಯೆಯನ್ನು ದ್ಯುತಿಸಂಶ್ಲೇಷಣೆ ಎಂದು ಕರೆಯಲಾಗುತ್ತದೆ.\n\nಇತಿಹಾಸದಲ್ಲಿ ರಹಸ್ಯ ಹೆಸರುಗಳು ಸಹ ಇವೆ. ಎರಡನೇ ಮಹಾಯುದ್ಧದ ಸಮಯದಲ್ಲಿ ಜರ್ಮನಿಯು ಬ್ರಿಟನ್ ಮೇಲೆ ದಾಳಿ ಮಾಡಲು ಒಂದು ಯೋಜನೆಯನ್ನು ತಯಾರಿಸಿತು. ಜರ್ಮನಿಯು ಈ ದಾಳಿಗೆ \"ಆಪರೇಷನ್ ಸೀಲಯನ್\" ಎಂದು ರಹಸ್ಯ ಹೆಸರನ್ನು ಇಟ್ಟಿತು. ಆದರೆ ಆ ದಾಳಿ ಎಂದಿಗೂ ನಡೆಯಲಿಲ್ಲ ಎಂಬುದು ಮುಖ್ಯ ವಿಷಯ. ಒಟ್ಟಾರೆಯಾಗಿ, ಸರಿಯಾದ ಹೆಸರು ನಮಗೆ ಒಂದು ವಿಷಯದ ಬಗ್ಗೆ ಸ್ಪಷ್ಟ ಮಾಹಿತಿಯನ್ನು ನೀಡುತ್ತದೆ ಮತ್ತು ಅದನ್ನು ನೆನಪಿನಲ್ಲಿ ಇಡಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ.",
+    "The model uses several forms of ಕರೆ- (ಕರೆದರು, ಕರೆಯುತ್ತಾರೆ, ಕರೆಯುತ್ತೇವೆ, ಕರೆಯಲಾಗುತ್ತದೆ), the code-name pattern with ಹೆಸರನ್ನು ಇಟ್ಟಿತು, and ಎಂಬುದು."
    ]
   }
  }

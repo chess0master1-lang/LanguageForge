@@ -1310,7 +1310,7 @@ export const EXT_ADV_CS_2 = advBlock('cs', 34, [
    ]
   },
   "writing": {
-   "prompt": "Write four or five sentences in Czech about a long effort that ended well. Use vedle or kromě to add or exclude something, nakonec and konečně to mark the end, and finish with a piece of advice using především.",
+   "prompt": "Write 100–130 words in Czech about a long effort that ended well. Use vedle or kromě to add or exclude something, nakonec and konečně to mark the end, and finish with a piece of advice using především.",
    "sub": "Vedle or kromě once, nakonec and konečně once each, and a closing sentence with především.",
    "use": [
     "nakonec",
@@ -1318,7 +1318,7 @@ export const EXT_ADV_CS_2 = advBlock('cs', 34, [
     "kromě"
    ],
    "model": [
-    "Vedle angličtiny se učím i francouzsky. Kromě Toma tam nikdo nebyl. Nakonec se mu to podařilo. Konečně jsme se dostali do Kalifornie. A především nelži.",
+    "Před pěti lety se můj bratr rozhodl, že bude pracovat jako lékař ve Vídni. Vedle práce v nemocnici se proto každý večer učil německy. Kromě mě nikdo nevěřil, že to dokáže. První zkoušku neudělal, druhou také ne, a dokonce i rodiče mu říkali, aby toho nechal. On se však nevzdal a změnil způsob učení. Každý den mluvil hodinu s kolegyní z Rakouska a všechna nová slova si zapisoval. Nakonec se mu to podařilo a loni na jaře zkoušku udělal. Potom ještě půl roku čekal na potřebné dokumenty. V září jsme ho konečně odvezli do Vídně, kde teď pracuje v dětské nemocnici. Když se ho mladší kolegové ptají na radu, odpovídá vždycky stejně: učte se každý den, nebojte se chyb a především se nikdy nevzdávejte.",
     "Each marker has its role: vedle adds, kromě excludes, nakonec and konečně close the sequence, and především ends with advice."
    ]
   }

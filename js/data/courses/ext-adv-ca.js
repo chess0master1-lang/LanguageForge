@@ -247,7 +247,7 @@ export const EXT_ADV_CA = advBlock('ca', 46, [
     "feia tres dies"
    ],
    "model": [
-    "En Tom m'ha comunicat la bona notícia. El Tom va dir que va intentar ajudar la Mary. La meva mare em va demanar si podia portar-li una mica de llet. Li vas dir que havies enllestit la feina feia tres dies. Li vaig dir que podia marxar. Li preguntaré on va anar el diumenge.",
+    "Ahir vaig parlar amb el Tom i em va comunicar una bona notícia: la Mary ja té feina nova. El Tom va dir que va intentar ajudar la Mary amb les caixes, però que ella ja ho havia fet tot. Després em va trucar la meva mare i em va demanar si podia portar-li una mica de llet. Li vaig dir que sí, perquè havia enllestit la feina feia tres dies i tenia temps. La Mary no va venir a sopar. Li preguntaré on va anar el diumenge.",
     "The compact model distinguishes statements, a request, permission and a future question; expand the context for the full task."
    ]
   }
@@ -868,7 +868,7 @@ export const EXT_ADV_CA = advBlock('ca', 46, [
    ]
   },
   "writing": {
-   "prompt": "Write an 80–150-word note about an organisation’s funding rule and Mary’s request for help. State the rule, specify exactly which organisations it affects, and distinguish what Mary wants from what you do not know about her knowledge. Use an embedded report and a restrictive clause; keep the prohibition’s scope precise.",
+   "prompt": "Write a 100–130-word note about an organisation’s funding rule and Mary’s request for help. State the rule, specify exactly which organisations it affects, and distinguish what Mary wants from what you do not know about her knowledge. Use an embedded report and a restrictive clause; keep the prohibition’s scope precise.",
    "sub": "An outer statement about adopting the rule, a clause explaining the rule, a clause restricting affected organisations, and a separate expression of uncertainty.",
    "use": [
     "havia adoptat",
@@ -876,8 +876,8 @@ export const EXT_ADV_CA = advBlock('ca', 46, [
     "finançament"
    ],
    "model": [
-    "L'organització havia adoptat una nova regla que no permet de concedir subvencions ni finançament a organitzacions que estiguin immerses en una investigació legal. Em pregunto si la Mary sap que l'organització havia adoptat una nova regla. La Mary vol que l'ajudem. És important entendre les intencions dels altres, però amb això no n'hi ha prou. Crec que la Mary vol ajuda per a entendre la nova regla que no permet de concedir subvencions ni finançament a organitzacions que estiguin immerses en una investigació legal.",
-    "The model preserves the restricted prohibition and separates Mary’s request from uncertainty and interpretation."
+    "Abans que la Mary ens escrivís, l'organització havia adoptat una nova regla que no permet de concedir subvencions ni finançament a organitzacions que estiguin immerses en una investigació legal. La prohibició, doncs, no afecta totes les organitzacions, sinó només les que es troben en aquesta situació. La Mary ens ha dit que vol que l'ajudem, i això és tot el que sé del cert. No sé, en canvi, si sap que la regla existeix, i em pregunto si algú li ha explicat què significa. És possible que només vulgui ajuda per a entendre-la, però això és una interpretació meva. Abans de prendre cap decisió, cal preguntar-li què necessita i si la seva organització està immersa en una investigació legal.",
+    "The model preserves the restricted prohibition and separates Mary’s request from uncertainty and interpretation. Mary’s case is invented for the exercise."
    ]
   }
  }

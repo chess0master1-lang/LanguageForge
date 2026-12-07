@@ -298,7 +298,7 @@ export const EXT_ADV_YUE_3 = advBlock('yue', 51, [
    ]
   },
   "writing": {
-   "prompt": "Choose an article or a news story you have read and summarise it in spoken-style Cantonese for a friend who hasn’t seen it (about 100–150 characters). Give the main point, explain one key term, rule out one possible misreading, and end with your own view.",
+   "prompt": "Choose an article or a news story you have read and summarise it in spoken-style Cantonese for a friend who hasn’t seen it (about 150–180 characters). Give the main point, explain one key term, rule out one possible misreading, and end with your own view.",
    "sub": "Keep the author’s view and your own apart. Use 大致上 or 大概 for the gist and 所謂 or … 噉解 for the term.",
    "use": [
     "作者",
@@ -306,8 +306,8 @@ export const EXT_ADV_YUE_3 = advBlock('yue', 51, [
     "大致上"
    ],
    "model": [
-    "呢篇文章大致上係話，內容重要過表達方法。所謂「內容」，就係你想講嘅嘢；「表達方法」啫係你點樣講噉解。作者唔係話點寫都冇所謂，而係話你要有自己嘅諗法。我未必同意佢嘅睇法，但係至少佢解釋得好清楚。",
-    "It gives the gist first, defines both key terms, rules out a misreading with 唔係 … 而係 …, and keeps the writer’s own view for the last sentence."
+    "我尋日睇咗一篇好有意思嘅文章，內容大致上係話，你講乜嘢重要過你點樣講。所謂「內容」，就係你想講嘅嘢；「表達方法」就係你點樣講噉解。作者認為有好多人唔知自己想講乜嘢，所以佢哋寫嘅嘢冇人想睇。佢唔係話點寫都冇所謂，而係話你一定要有自己嘅諗法。我唔係完全同意佢嘅睇法，因為如果你寫得唔夠清楚，人哋就唔會明白你嘅意思。但係我覺得佢都解釋得好清楚。",
+    "It gives the gist first, defines both key terms, rules out a misreading with 唔係 … 而係 …, and keeps the writer’s own view (我唔係完全同意 …) for the end. The article is invented for the exercise."
    ]
   }
  }

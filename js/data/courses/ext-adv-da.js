@@ -1168,7 +1168,7 @@ export const EXT_ADV_DA = advBlock('da', 30, [
    ]
   },
   "writing": {
-   "prompt": "Write a short factual note in a science or public-information register: define a substance, classify it, and report what a source says, using består af, betragtes som and ifølge.",
+   "prompt": "Write a short factual note (100–130 words) in a science or public-information register: define a substance, classify it, and report what a source says, using består af, betragtes som and ifølge.",
    "sub": "A good answer defines with består af, classifies with betragtes som, attributes with ifølge followed directly by the verb, and keeps a neutral, impersonal tone with no personal opinion.",
    "use": [
     "består af",
@@ -1176,8 +1176,8 @@ export const EXT_ADV_DA = advBlock('da', 30, [
     "ifølge"
    ],
    "model": [
-    "Vand består af ilt og brint. Elementer som kalcium og kalium betragtes som metaller. Selvfølgelig er der også metaller såsom sølv og guld. Ifølge den seneste bulletin indikerer målinger af havniveauet, at en tsunami var opstået. Forskerne ønsker flere data.",
-    "The model defines, classifies and attributes in turn, and puts the verb straight after the ifølge phrase."
+    "Vand består af ilt og brint. Et vandmolekyle består af to brintatomer og ét iltatom og er så lille, at det ikke kan ses med det blotte øje. Ved normalt tryk fryser rent vand ved 0 grader og koger ved 100 grader. I naturen findes stoffet som is, væske og damp. Vand betragtes som en kemisk forbindelse, mens ilt og brint er grundstoffer. Til sammenligning betragtes kalcium og kalium som metaller ligesom sølv og guld. Drikkevand er ikke helt rent vand, da det også indeholder små mængder salte og mineraler. Ifølge vandværkets seneste rapport indeholder vandet i kommunen en del kalk. Ifølge samme rapport er kalken ikke skadelig, og vandet kan drikkes af både børn og voksne. Der foretages nye målinger til foråret.",
+    "The model defines, classifies and attributes in turn, and puts the verb straight after the ifølge phrase. The waterworks report is invented for the exercise."
    ]
   }
  },

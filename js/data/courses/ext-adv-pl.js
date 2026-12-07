@@ -897,8 +897,8 @@ export const EXT_ADV_PL = advBlock('pl', 33, [
     "w końcu"
    ],
    "model": [
-    "Poniedziałek był wyjątkowy. Przyjechałem za późno i spóźniłem się na pociąg. Grupa ludzi czekała na zewnątrz. Tom przybył zbyt późno. W końcu przyszła moja kolej.",
-    "The model tells five events in order with perfective past forms and closes the story with w końcu."
+    "W poniedziałek wszystko szło źle. Rano nie usłyszałem budzika i wstałem dopiero o ósmej. Kiedy przyjechałem na dworzec, było już za późno: spóźniłem się na pociąg. Następny przyjechał po godzinie, ale był pełen ludzi i musiałem stać. Potem zaczął padać deszcz, a ja nie miałem parasola. Do biura przyszedłem cały mokry. Szef tylko się roześmiał i zrobił mi herbatę. Wypiłem ją powoli i od razu poczułem się lepiej. Było mi ciepło. W końcu usiadłem przy biurku i wtedy zauważyłem, że zapomniałem okularów.",
+    "The model tells the events in order with perfective past forms, links them with kiedy, po, potem and wtedy, and closes the story with w końcu."
    ]
   }
  },
@@ -1374,8 +1374,8 @@ export const EXT_ADV_PL = advBlock('pl', 33, [
     "służy"
    ],
    "model": [
-    "Choroba zakaźna to choroba łatwo przenoszona, jeżeli przebywamy blisko osoby zakażonej. Mózg jest organem, który znajdziemy tylko u zwierząt, a i tak nie u wszystkich, np. meduzy nie posiadają mózgu. Czas służy nam również do porównywania okresu trwania wydarzeń (ich długości w czasie).",
-    "The model uses both defining patterns (to + nominative, jest + instrumental) and the generic we, as reference works do."
+    "Choroba zakaźna to choroba, którą wywołują na przykład wirusy lub bakterie. Wiele takich chorób łatwo się przenosi, jeżeli przebywamy blisko osoby zakażonej.\n\nMózg jest organem, który znajdziemy tylko u zwierząt, a i tak nie u wszystkich, np. meduzy nie posiadają mózgu. U człowieka odpowiada on między innymi za myślenie, pamięć i ruch.\n\nCzas jest wielkością fizyczną, którą mierzymy w sekundach. Służy nam do określania kolejności wydarzeń, a także do porównywania okresu ich trwania (ich długości w czasie).\n\nWoda to związek chemiczny wodoru i tlenu. W temperaturze zera stopni Celsjusza zamienia się w lód, a w temperaturze stu stopni wrze i zamienia się w parę. Wartości te podaje się dla normalnego ciśnienia: wysoko w górach woda wrze w niższej temperaturze.",
+    "Four fields (medicine, biology, physics, chemistry). The model uses both defining patterns (to + nominative, jest + instrumental), the generic we and impersonal się (podaje się), as reference works do."
    ]
   }
  },

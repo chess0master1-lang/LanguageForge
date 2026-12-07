@@ -261,7 +261,7 @@ export const EXT_ADV_VI_3 = advBlock('vi', 42, [
    ]
   },
   "writing": {
-   "prompt": "Describe where you live: what your home is near, what is in one room and where two things are. Write 30 to 50 words.",
+   "prompt": "Describe where you live: what your home is near, what is in one room and where two things are. Write 5 or 6 short sentences.",
    "sub": "ở with a place word, one sentence with place + có + thing, short complete sentences",
    "use": [
     "trong",
@@ -269,7 +269,7 @@ export const EXT_ADV_VI_3 = advBlock('vi', 42, [
     "dưới"
    ],
    "model": [
-    "Nhà tôi ở gần thư viện. Trong phòng khách có một cái bàn. Bản đồ ở trên tường. Con mèo của tôi ở dưới bàn. Tôi thích ở nhà.",
+    "Nhà tôi ở gần thư viện. Trong phòng khách có một cái bàn và hai cái ghế. Bản đồ ở trên tường. Con mèo của tôi ở dưới bàn. Quyển sách ở trên ghế. Tôi thích ở nhà.",
     "Uses ở + place word for position and place + có for what is there."
    ]
   }
@@ -527,7 +527,7 @@ export const EXT_ADV_VI_3 = advBlock('vi', 42, [
    ]
   },
   "writing": {
-   "prompt": "Write a short message inviting a friend to a party or to the cinema. Say what, when and where, and ask for an answer. Write 40 to 70 words.",
+   "prompt": "Write a short message inviting a friend to a party or to the cinema. Say what, when and where, and ask for an answer. Write 6 to 8 sentences.",
    "sub": "a question with rảnh, the verb mời, a time, a place and a friendly ending with nhé",
    "use": [
     "rảnh",
@@ -535,8 +535,8 @@ export const EXT_ADV_VI_3 = advBlock('vi', 42, [
     "bữa tiệc"
    ],
    "model": [
-    "Chào bạn! Thứ Bảy bạn có rảnh không? Tôi muốn mời bạn đến dự bữa tiệc sinh nhật của tôi. Bữa tiệc bắt đầu lúc bảy giờ tối ở nhà tôi. Nếu bạn bận, hãy gọi cho tôi nhé.",
-    "Checks that the friend is free, then gives the event, time and place, and closes softly with nhé."
+    "Chào Lan! Thứ Bảy này bạn có rảnh không? Tôi muốn mời bạn đến dự bữa tiệc sinh nhật của tôi. Bữa tiệc bắt đầu lúc bảy giờ tối ở nhà tôi. Chúng ta sẽ ăn tối và nghe nhạc. Nếu bạn bận, hãy gọi cho tôi. Trả lời tôi trước thứ Sáu nhé!",
+    "Checks that the friend is free, then gives the event, time and place, asks for an answer and closes softly with nhé."
    ]
   }
  },
@@ -1095,7 +1095,7 @@ export const EXT_ADV_VI_3 = advBlock('vi', 42, [
     "không còn"
    ],
    "model": [
-    "Trước đây tôi sống ở một ngôi làng nhỏ. Bây giờ tôi sống ở thành phố, và công việc của tôi ngày càng nhiều. Tôi không còn đi bộ đến văn phòng nữa, tôi đi xe buýt. Ban đầu thì rất khó, nhưng bây giờ thì tôi đã quen rồi. Tôi hiếm khi gặp bạn bè cũ, nhưng chúng tôi thường xuyên gọi điện cho nhau. Tôi nghĩ cuộc sống mới của tôi tốt hơn.",
+    "Trước đây tôi sống ở một ngôi làng nhỏ. Bây giờ tôi sống ở thành phố, và công việc của tôi ngày càng nhiều. Tôi không còn đi bộ đến văn phòng nữa, tôi đi xe buýt. Xe đến rất sớm, nên tôi phải dậy lúc năm giờ rưỡi. Ban đầu thì rất khó, nhưng bây giờ thì tôi đã quen rồi. Tôi hiếm khi gặp bạn bè cũ, nhưng chúng tôi thường xuyên gọi điện cho nhau. Tôi nghĩ cuộc sống mới của tôi bận hơn nhưng cũng thú vị hơn.",
     "Contrasts past and present, marks what stopped with không còn … nữa and ends with an opinion."
    ]
   }
@@ -1591,8 +1591,8 @@ export const EXT_ADV_VI_3 = advBlock('vi', 42, [
     "trừ khi"
    ],
    "model": [
-    "Tôi đã quyết định học tiếng Việt. Nhiều người nói rằng nó quá khó, nhưng cho dù họ nói gì đi nữa, tôi cũng sẽ không từ bỏ. Tôi học mỗi ngày, ngay cả khi tôi rất mệt. Hễ gặp một từ mới thì tôi lại viết nó ra. Tôi sẽ không thay đổi suy nghĩ của mình, trừ khi tôi không còn thời gian để học nữa. Miễn là tôi tiếp tục cố gắng, tôi tin rằng một ngày nào đó tôi sẽ nói tiếng Việt thật tốt.",
-    "States the decision, concedes the doubts with cho dù … cũng and limits the promise with trừ khi."
+    "Tôi đã quyết định học tiếng Việt. Nhiều người nói rằng nó quá khó, nhưng cho dù họ nói gì đi nữa, tôi cũng sẽ không từ bỏ. Lý do rất đơn giản: tôi muốn nói chuyện với ông bà của vợ tôi bằng tiếng mẹ đẻ của họ. Tôi học mỗi ngày, ngay cả khi tôi rất mệt. Hễ gặp một từ mới thì tôi lại viết nó ra. Tôi sẽ không thay đổi suy nghĩ của mình, trừ khi tôi không còn thời gian để học nữa. Miễn là tôi tiếp tục cố gắng, tôi tin rằng một ngày nào đó tôi sẽ nói tiếng Việt thật tốt.",
+    "States the decision and the reason for it, concedes the doubts with cho dù … cũng and limits the promise with trừ khi."
    ]
   }
  },
@@ -2381,8 +2381,8 @@ export const EXT_ADV_VI_3 = advBlock('vi', 42, [
     "liên tục"
    ],
    "model": [
-    "Đây là một ví dụ về doanh số của một công ty nhỏ. Trong ba năm qua, doanh số đã liên tục tăng. Năm nay, doanh số tăng 10% so với năm ngoái, còn số lượng khách hàng đã tăng gấp đôi. Tuy nhiên, chi phí cũng tăng đáng kể: chi phí sản xuất chiếm một phần ba kinh phí. Do đó, thu nhập của công ty chỉ tăng 2%. Theo tôi, nếu công ty không giảm chi phí, tình hình sẽ trở nên khó khăn hơn.",
-    "Labels the figures as an example, states each change with an exact amount and ends with an interpretation."
+    "Đây là một ví dụ về doanh số của một công ty nhỏ; các con số không có thật. Trong ba năm qua, doanh số đã liên tục tăng. Năm nay, doanh số tăng 10% so với năm ngoái, còn số lượng khách hàng đã tăng gấp đôi. Điều đó có nghĩa là mỗi khách hàng mua ít hơn trước. Tuy nhiên, chi phí cũng tăng đáng kể, nhất là chi phí quảng cáo, hiện chiếm một phần ba tổng chi phí. Do đó, lợi nhuận của công ty chỉ tăng 2%, thấp hơn nhiều so với doanh số. Theo tôi, quảng cáo đã giúp công ty tìm được khách hàng mới, nhưng chưa làm cho họ mua nhiều hơn. Nếu công ty không giảm chi phí, tình hình sẽ trở nên khó khăn hơn.",
+    "The figures are invented for the exercise and the text says so; it states each change with an exact amount, gives one share with chiếm and ends with an interpretation."
    ]
   }
  },

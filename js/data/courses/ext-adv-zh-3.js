@@ -4081,8 +4081,8 @@ export const EXT_ADV_ZH_3 = advBlock('zh', 46, [
     "推迟"
    ],
    "model": [
-    "各位同事，你们好！为了避开交通拥堵，我们的旅行将推迟一个小时，上午九点从公司出发。请大家按时到公司门口，以免耽误出行。山上天气很冷，请多穿衣服，以免感冒。如果您不能参加，请尽快告诉我，以便我们重新安排。谢谢大家的支持！",
-    "The reason comes first with 为了; each request is followed by 以便 or 以免, so every reader knows what it is for."
+    "各位同事，你们好！很抱歉，我们不得不改变这个周末的计划。为了避开交通拥堵，我们决定推迟到星期天去旅行。我们将在早上九点从公司出发，请注意时间，以免耽误您的出行。星期天可能会下雨，请不要忘记带雨伞。如果您不能参加，请在明天下午以前告诉我，以便我们重新安排。如果您有问题，可以给我打电话。谢谢您的帮助！",
+    "The reason comes first with 为了; 以免 says what the request prevents and 以便 what it makes possible, so every reader knows what each one is for."
    ]
   }
  },
@@ -4924,7 +4924,7 @@ export const EXT_ADV_ZH_3 = advBlock('zh', 46, [
     "工作日"
    ],
    "model": [
-    "您好！我们公司上个月按时预定了你们的产品。然而，你们告诉我们，要到下个月后才能发货。我上个星期给你们写过信，到目前还没有得到回复。这次延迟给我们的工作造成了很大的不便，因此我们不得不推迟其他任务。如果你们不能尽快发货，我们希望你们把钱还给我们。请在三个工作日内回复这封信。谢谢您的帮助！",
+    "您好！我们公司上个月预订了你们的产品，而且我们已经付钱了。按照合同，你们应该在两个星期内发货。然而，到目前为止，我们还没有收到产品。我上个星期给你们写过信，也没有得到回复。这次延迟给我们的工作带来了很大的不便，因此我们不得不推迟其他任务。请你们在三个工作日内回复这封信，并告诉我们什么时候可以发货。如果你们不能尽快发货，我们希望你们把钱还给我们。谢谢您的帮助！",
     "Facts, consequence, request and deadline follow in that order; 然而 and 因此 carry the argument, so no angry words are needed."
    ]
   }

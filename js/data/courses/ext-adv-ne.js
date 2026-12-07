@@ -951,7 +951,7 @@ export const EXT_ADV_NE = advBlock('ne', 27, [
    ]
   },
   "writing": {
-   "prompt": "Describe your daily routine and the habits of someone in your family: what they always or often do, how many times a day you do something, and one thing you are not used to doing.",
+   "prompt": "Describe in 80–100 words your daily routine and the habits of someone in your family: what they always or often do, how many times a day you do something, and one thing you are not used to doing.",
    "sub": "A good answer uses at least two frequency words, one count with पटक, and one sentence with बानी.",
    "use": [
     "सधैं",
@@ -959,7 +959,7 @@ export const EXT_ADV_NE = advBlock('ne', 27, [
     "बानी"
    ],
    "model": [
-    "म सामान्यतया दिनमा कम्तिमा दुई पटक भात खान्छु। मेरी आमा सधैं बिहान सबेरै उठ्नुहुन्छ। म प्राय टमसँग काम गर्छु। मलाई सार्वजनिक रूपमा भाषण गर्ने बानी छैन। आजकल म धेरै कडा मेहनत गर्छु।",
+    "म सामान्यतया बिहान छ बजे उठ्छु। मेरी आमा सधैं मभन्दा सबेरै उठ्नुहुन्छ र हामी सबैका लागि चिया बनाउनुहुन्छ। म दिनमा कम्तिमा दुई पटक भात खान्छु, र तीन पटक चिया पिउँछु। खाना खाएपछि म बसमा काममा जान्छु। म प्राय टमसँग काम गर्छु। साँझ मेरो बुबा प्राय बगैंचामा काम गर्नुहुन्छ, र कहिलेकाहीं छिमेकीहरूसँग कुरा गर्नुहुन्छ। हप्तामा एक पटक हामी सबै सँगै बजार जान्छौं। मलाई सार्वजनिक रूपमा भाषण गर्ने बानी छैन। तर आजकल मैले कार्यालयमा धेरै मानिसहरूको अगाडि बोल्नुपर्छ, त्यसैले म हरेक दिन घरमा अभ्यास गर्छु। आमा सधैं मेरो कुरा सुन्नुहुन्छ, र प्राय हाँस्नुहुन्छ।",
     "Frequency words stand before the verb, and the habit noun बानी is used with छैन."
    ]
   }
@@ -1408,7 +1408,7 @@ export const EXT_ADV_NE = advBlock('ne', 27, [
    ]
   },
   "writing": {
-   "prompt": "Write a short reflection on a past situation you regret: what you wish you had not done, what someone could have done, and how you behaved afterwards.",
+   "prompt": "Write a reflection (100–130 words) on a past situation you regret: what you wish you had not done, what someone could have done, and how you behaved afterwards.",
    "sub": "A good answer opens with a काश sentence, uses at least one 'could have' form with सक्थ्यो / सक्थे / सक्नुहुन्थ्यो, and ends with what you can or cannot do now.",
    "use": [
     "काश",
@@ -1416,8 +1416,8 @@ export const EXT_ADV_NE = advBlock('ne', 27, [
     "सक्थे"
    ],
    "model": [
-    "काश मैले टमलाई विश्वास नगरेको भए। मैले सोचेँ कि हामीले त्यसो गर्नु पर्दैन। टमले गर्न सक्थे। उहाँले आफ्ना जनताको लागि धेरै गर्नुभयो, तर उहाँले अझ धेरै गर्न सक्नुहुन्थ्यो। अब म केही भएको छैन जस्तो व्यवहार गर्न सक्दिन।",
-    "It moves from regret (काश) to an unrealised possibility (सक्थे, सक्नुहुन्थ्यो) to a present consequence."
+    "काश मैले टमलाई विश्वास नगरेको भए। गत वर्ष हामीले सँगै एउटा सानो पसल खोल्यौं। टमले पैसाको सबै काम गर्थे, र मैले एक पटक पनि हिसाब हेरिनँ। केही महिनापछि मैले थाहा पाएँ कि उनले पसलको भाडा तिरेका थिएनन्। उनले मलाई यो समस्याको बारेमा पहिले नै भन्न सक्थे, तर उनी चुप बसे। गल्ती मेरो पनि थियो। मैले हरेक महिना हिसाब हेर्न सक्थें, तर मैले त्यसो गरिनँ। त्यो दिन म धेरै रिसाएँ, र त्यसपछि मैले धेरै दिनसम्म उनको फोन पनि उठाइनँ। काश मैले त्यस्तो व्यवहार नगरेको भए। मेरी दिदीले हामीलाई मद्दत गर्न सक्नुहुन्थ्यो, तर हामीले उहाँलाई केही भनेनौं। अब पसल बन्द भइसकेको छ। म केही भएको छैन जस्तो व्यवहार गर्न सक्दिनँ, तर म टमलाई भेटेर माफी माग्न सक्छु।",
+    "It moves from regret (काश … भए) to unrealised possibilities (सक्थे, सक्थें, सक्नुहुन्थ्यो), tells how the writer behaved and ends with what is possible now. The story is invented."
    ]
   }
  },

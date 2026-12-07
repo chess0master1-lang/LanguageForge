@@ -36,7 +36,8 @@ test('brief: measured gaps, attested material and a prompt that forbids inventio
 });
 
 test('gate: attested sections pass, fabricated words and unplanned levels fail, taught words are dropped', () => {
-  const id = 'sw', c = COURSES[id], b = buildBrief(id, { bands: ['A1', 'A2', 'B1', 'B2', 'C1'] });
+  // Zulu since 7 December 2026: the Swahili course now teaches so many of its corpus words that too few are left for a test block
+  const id = 'zu', c = COURSES[id], b = buildBrief(id, { bands: ['A1', 'A2', 'B1', 'B2', 'C1'] });
   if (!b.sections.length) b.sections = [{ level: 'B2', units: 1, rolePlay: false, text: true }, { level: 'C1', units: 1, rolePlay: false, text: false }];   // the course may already be deep enough; the gate still needs a plan
   const secs = b.sections.flatMap(s => Array.from({ length: s.units }, (_, i) => section(s.level, b, i)));
   for (const p of b.sections) { const first = secs.find(s => s.level === p.level); if (p.text) first.text = { title: 'T', paras: b.sentences[p.level].slice(20, 23).map(([t, e]) => [t, e]), qs: [{ q: 'q', a: ['a'] }] };

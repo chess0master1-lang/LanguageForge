@@ -219,14 +219,14 @@ export const EXT_ADV_MR_3 = advBlock('mr', 38, [
    ]
   },
   "writing": {
-   "prompt": "Write four to six sentences that give advice to two people: a friend, whom you address with तू (use ठेव and नकोस), and a client, whom you address with तुम्ही. Keep each person's forms consistent.",
+   "prompt": "Write 120–150 words that give advice to two people: a friend, whom you address with तू (use ठेव and नकोस), and a client, whom you address with तुम्ही. Keep each person's forms consistent.",
    "sub": "Friend part uses तू forms and a bare command; client part uses तुम्ही / तुम्हाला; no mixing inside one part.",
    "use": [
     "नकोस"
    ],
    "model": [
-    "माझ्यासाठी केकचा एक तुकडा बाजूला करून ठेव. मला जायचं आहे. त्यांना तिथेच रोखून ठेव! त्यांना शहरात यायला देऊ नकोस! ती तुम्हाला जे काही सांगेल ते तुम्ही केलं पाहिजेत.",
-    "mājhyāsāṭhī kekacā ek tukaḍā bājūlā karūn ṭhev. malā jāyacaṃ āhe. tyānnā tithech rokhūn ṭhev! tyānnā shaharāt yāylā deū nakos! tī tumhālā je kāhī sāṅgel te tumhī kelaṃ pāhijet. — Put a piece of cake aside for me. I have to go. Hold them there! Don't let them into the city! You must do whatever she tells you. (The model gives a friend two tū commands and a client a polite sentence)"
+    "1) राहुल, उद्याच्या मुलाखतीची इतकी काळजी करू नकोस. तुझी सगळी कागदपत्रं आज रात्रीच बॅगेत भरून ठेव, म्हणजे सकाळी घाई होणार नाही. उशिरापर्यंत जागू नकोस; लवकर झोप आणि नाश्ता करूनच घरातून निघ. त्यांनी एखादा अवघड प्रश्न विचारला, तर घाबरू नकोस. थोडा विचार कर आणि मग शांतपणे उत्तर दे. आणि एक गोष्ट लक्षात ठेव: जे तुला येत नाही, ते येतं असं कधीही सांगू नकोस. 2) नमस्कार, देशमुख मॅडम. तुम्ही पाठवलेला करार मी काळजीपूर्वक वाचला. माझ्या मते, तुम्ही त्यावर लगेच सही करू नये. पैसे कधी मिळतील हे त्यात स्पष्ट लिहिलेलं नाही, त्यामुळे पुढे तुम्हाला अडचण येऊ शकते. तुम्ही त्यांना आधी ती तारीख लिहून द्यायला सांगावं, असा माझा सल्ला आहे. त्यांनी घाई केली, तरी तुम्ही तुमचा वेळ घ्या. कराराची एक प्रत तुमच्याकडे नक्की ठेवा. काही प्रश्न असतील, तर मला कधीही फोन करा.",
+    "1) Rahul, don’t worry so much about tomorrow’s interview. Pack all your papers in your bag tonight, so there’s no rush in the morning. Don’t stay up late; go to bed early and don’t leave home without breakfast. If they ask a difficult question, don’t panic. Think a little and then answer calmly. And remember one thing: never say you can do something you can’t. 2) Hello, Mrs Deshmukh. I have read carefully the contract you sent. In my opinion you should not sign it straight away. It does not state clearly when you will get the money, so you may have difficulty later. My advice is that you first ask them to put that date in writing. Even if they hurry you, take your time. Be sure to keep a copy of the contract. If you have any questions, call me at any time. (The friend gets bare tū commands and नकोस; the client gets tumhī forms, करू नये and सांगावं. The people are invented.)"
    ]
   },
   "situations": [

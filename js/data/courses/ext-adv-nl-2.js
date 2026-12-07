@@ -744,7 +744,7 @@ export const EXT_ADV_NL_2 = advBlock('nl', 38, [
    ]
   },
   "writing": {
-   "prompt": "Write four or five short sentences in Dutch using laten: let someone do something, show someone something and say that something was dropped by accident.",
+   "prompt": "Write a short message or story in Dutch (70–100 words) using laten: let someone do something, show someone something and say that something was dropped by accident.",
    "sub": "Uses laat, liet or laten with an infinitive: laten zien, laten vallen and laten gaan.",
    "use": [
     "laat",
@@ -752,8 +752,8 @@ export const EXT_ADV_NL_2 = advBlock('nl', 38, [
     "vallen"
    ],
    "model": [
-    "Laat me eens zien. Misschien kan ik het je laten zien. Tom liet zijn glas vallen. Ik liet hen gaan. We laten het u weten.",
-    "The model uses laat, laten zien, liet vallen and liet gaan in short attested patterns."
+    "Hoi Anna, gisteren was Tom bij ons. Ik wilde hem mijn nieuwe camera laten zien. \"Laat mij eens kijken\", zei hij, en ik liet hem een paar foto's maken. Dat had ik beter niet kunnen doen, want even later liet hij de camera vallen. Het was natuurlijk een ongeluk, dus ik was niet boos. Hij wilde hem meteen laten repareren, maar ik liet hem eerst naar huis gaan, want het was al laat. Morgen breng ik de camera naar de winkel. Ik laat je weten wat het kost!",
+    "The model uses laten for letting (liet hem foto's maken, liet hem gaan), showing (laten zien), dropping (liet vallen), having something done (laten repareren) and letting someone know (laat je weten)."
    ]
   }
  },
@@ -985,7 +985,7 @@ export const EXT_ADV_NL_2 = advBlock('nl', 38, [
    ]
   },
   "writing": {
-   "prompt": "Write four or five sentences in Dutch that put one thing in focus with a cleft: what rules the world, what makes the difference and who left early.",
+   "prompt": "Write a short reflection in Dutch (100–130 words) that puts one thing at a time in focus with a cleft: what rules the world, what makes the difference and who left early.",
    "sub": "Uses Het is … die / dat and degene die, with die after a de noun and dat after a het noun.",
    "use": [
     "liefde",
@@ -993,8 +993,8 @@ export const EXT_ADV_NL_2 = advBlock('nl', 38, [
     "verschil"
    ],
    "model": [
-    "Het is de liefde die de wereld regeert. Het is het karakter dat het verschil maakt. Tom was degene die vroeg wegging. Het is geen geheim dat Tom het niet met je eens is.",
-    "The model builds three clefts, with die after liefde and dat after karakter."
+    "Men zegt vaak dat geld de wereld regeert. Ik geloof dat niet. Het is de liefde die de wereld regeert, ook al zie je dat niet elke dag in de krant. Vorige week vierde mijn oma haar negentigste verjaardag. Het was mijn broer die de dure cadeaus had gekocht, maar hij was ook degene die vroeg wegging, omdat hij nog moest werken. Het was mijn nichtje van zes dat de hele avond naast oma bleef zitten en haar hand vasthield. Toen ik oma later vroeg wat ze het mooiste cadeau vond, hoefde ze niet lang na te denken. Het zijn niet de dingen die we ons herinneren, zei ze, maar de mensen. Uiteindelijk is het dus het karakter dat het verschil maakt, en niet de prijs.",
+    "The model builds its argument on clefts, with die after de words and plurals (de liefde die, de dingen die), dat after het words (het karakter dat, mijn nichtje dat) and degene die for a person."
    ]
   }
  }

@@ -262,7 +262,7 @@ export const EXT_ADV_HU_4 = advBlock('hu', 48, [
    ]
   },
   "writing": {
-   "prompt": "You called a friend, but there was no answer. Write a short message (40–60 words): say that you called, why, and when your friend can call you back.",
+   "prompt": "You called a friend, but there was no answer. Write a message (6–8 sentences): say that you called, why, and when your friend can call you back.",
    "sub": "A greeting, a past-tense sentence with hív or felhív, one reason, and a request with hívj vissza.",
    "use": [
     "hívj vissza",
@@ -270,7 +270,7 @@ export const EXT_ADV_HU_4 = advBlock('hu', 48, [
     "irodában"
    ],
    "model": [
-    "Szia, Tomi! Ma délután hívtalak, de nem vetted fel a telefont. Szeretnék holnap moziba menni veled. Most még az irodában vagyok, de később itthon leszek. Kérlek, hívj vissza este hétkor! Mari",
+    "Szia, Tomi! Ma délután kétszer hívtalak, de nem vetted fel a telefont. Szeretnék holnap moziba menni veled. Van egy új magyar film, és azt mondják, nagyon jó. Most még az irodában vagyok, de később otthon leszek. Kérlek, hívj vissza este hétkor! Ha nem tudsz telefonálni, írj egy üzenetet! Mari",
     "Says “I called you” in one word (hívtalak), gives the reason and the time, and puts vissza after the verb."
    ]
   }
@@ -541,7 +541,7 @@ export const EXT_ADV_HU_4 = advBlock('hu', 48, [
     "köszönhetően"
    ],
    "model": [
-    "Kedves Mari! Sajnos a hétvégi utazás a vihar miatt elmaradt. Mivel a vonatok több órát késtek, végül itthon maradtam. Emiatt a szállodában a foglalásomat is le kellett mondanom. Szerencsére nem lett komoly következménye: egy kedves hölgynek köszönhetően a szálloda visszaadta a pénzt. Remélem, hogy jövő héten jobb idő lesz, és végre találkozunk!",
+    "Kedves Mari! Sajnos a hétvégi utazás a vihar miatt elmaradt. Már az állomáson voltam, amikor megtudtam, hogy a vonatok több órát késnek. Mivel nem akartam éjszaka érkezni, végül hazamentem. Emiatt a szállodában a foglalásomat is le kellett mondanom, és a színházba sem jutottunk el. Nagyon sajnálom, hogy hiába vártál rám! Biztosan te is csalódott voltál. Szerencsére egy kedves hölgynek köszönhetően a szálloda visszaadta a pénzt, így jövő héten újra megpróbálhatjuk. Remélem, hogy akkor jobb idő lesz, és végre találkozunk. Ráérsz szombaton? Ölel: Anna",
     "Uses a noun cause (a vihar miatt), a clause (Mivel …) and a link to the previous sentence (Emiatt), and keeps köszönhetően for the good result."
    ]
   }
@@ -871,7 +871,7 @@ export const EXT_ADV_HU_4 = advBlock('hu', 48, [
     "tisztelettel"
    ],
    "model": [
-    "Tisztelt Igazgató Úr! Két héttel ezelőtt új bútort rendeltem önöknél, de sajnos nem azt kaptam, amit kértem. Azóta többször is telefonáltam, válasz azonban nem érkezett. Remélem, hogy hamarosan találunk egy mindenki számára jó megoldást. Szíveskedjenek tájékoztatni arról, hogy mikor kapom meg azt a bútort, amelyet rendeltem. Válaszát előre is köszönöm. Tisztelettel: Tom Jackson. – Szia, Mari! Képzeld, nem azt a bútort kaptam, amit kértem, úgyhogy panaszt tettem!",
+    "Tisztelt Igazgató Úr! Két héttel ezelőtt egy barna íróasztalt rendeltem az önök üzletében. A bútor pénteken megérkezett, de sajnos nem azt kaptam, amit kértem: íróasztal helyett egy fehér konyhaasztalt hoztak. Ez az asztal ráadásul túl nagy, és nem fér be a szobámba. Azóta ötször telefonáltam önöknek, válasz azonban nem érkezett. Mivel otthon dolgozom, sürgősen szükségem van az íróasztalra. Jelenleg az ágyon ülve dolgozom, ami nagyon kényelmetlen. Remélem, hogy hamarosan találunk egy mindenki számára jó megoldást. Kérem, hogy vigyék el a konyhaasztalt, és még ezen a héten küldjék el azt a bútort, amelyet rendeltem. A konyhaasztalt nem használtam, és még mindig az eredeti dobozában van. Szíveskedjenek arról is tájékoztatni, hogy melyik napon érkezik. Ha ez nem lehetséges, kérem, hogy adják vissza a teljes vételárat. Válaszát előre is köszönöm. Tisztelettel: Kovács Tamás – Szia, Mari! Képzeld, íróasztal helyett konyhaasztalt kaptam, úgyhogy panaszt tettem, te pedig addig is gyere át hozzám vacsorázni!",
     "States the facts before the request, keeps the formal forms to the end of the letter, and switches completely with Szia and Képzeld."
    ]
   }

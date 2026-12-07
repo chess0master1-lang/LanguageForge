@@ -1240,15 +1240,15 @@ export const EXT_ADV_BN_2 = advBlock('bn', 34, [
    ]
   },
   "writing": {
-   "prompt": "Write four or five sentences in Bengali that link results to causes: state a result with ফলে, draw a conclusion with কাজেই and sum up with এভাবে.",
+   "prompt": "Write 120–150 words in Bengali that link results to causes: state a result with ফলে, draw a conclusion with কাজেই and sum up with এভাবে.",
    "sub": "Uses ফলে for a result, কাজেই for a conclusion and এভাবে for a summary.",
    "use": [
     "ফলে",
     "কাজেই"
    ],
    "model": [
-    "ফলে আমাদের জন্য বাংলাদেশ খুবই গুরুত্বপূর্ণ। ফলে অনেক ক্রেতা স্বাভাবিকভাবেই বাংলাদেশে আসেন না। কাজেই বাংলাদেশ, নেপালসহ অন্য দেশগুলো তা করতে পারে। এভাবে কলম মানুষের কাছের বন্ধুতে পরিণত হল।",
-    "The model states results with ফলে, a conclusion with কাজেই and a summary with এভাবে."
+    "গত কয়েক বছরে আমাদের শহরে গাড়ির সংখ্যা অনেক বেড়েছে, অথচ রাস্তা একটুও চওড়া হয়নি। ফলে সকালে অফিসে পৌঁছাতে এখন আগের চেয়ে অনেক বেশি সময় লাগে। বাসও সময়মতো আসতে পারে না, তাই যাদের সামর্থ্য আছে তারা বাস ছেড়ে নিজের গাড়ি কিনছে। এতে রাস্তায় গাড়ি আরও বাড়ছে, আর শব্দ ও ধোঁয়ায় সবচেয়ে বেশি কষ্ট পাচ্ছে শিশু ও বয়স্ক মানুষ। অনেকে মনে করেন, নতুন রাস্তা তৈরি করলেই সমস্যার সমাধান হবে। কিন্তু রাস্তা বাড়লে মানুষ আরও গাড়ি কেনে, সমস্যার মূল কারণ থেকেই যায়। কাজেই গাড়ির জন্য জায়গা বাড়ানোর আগে বাসের সংখ্যা ও মান বাড়ানো দরকার। বাসের জন্য আলাদা পথ থাকলে বাস সময়মতো চলবে, ফলে মানুষ আবার বাসে উঠতে চাইবে। রাস্তার পাশে হাঁটার ভালো জায়গা থাকলে অনেকে কাছের পথটুকু হেঁটেই যাবে। এভাবে কয়েকটি ছোট সিদ্ধান্ত থেকে ধীরে ধীরে পুরো শহরের জীবন বদলে যেতে পারে।",
+    "One chain of cause and effect about traffic in an unnamed town: ফলে states each result, কাজেই draws the conclusion and এভাবে sums up. The situation is invented for the exercise."
    ]
   }
  }

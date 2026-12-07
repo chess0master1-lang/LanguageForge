@@ -559,7 +559,7 @@ export const EXT_ADV_GL_4 = advBlock('gl', 38, [
    ]
   },
   "writing": {
-   "prompt": "Write a message to a friend in Galician inviting them to your birthday: say which day it is, name three things you are going to do, and ask them to come (50–80 words).",
+   "prompt": "Write a message to a friend in Galician inviting them to your birthday: say which day it is, name three things you are going to do, and ask them to come (6 to 8 sentences).",
    "sub": "At least four forms of ir + infinitive with no “a” in between; a day and a time; an invitation such as Queres vir?",
    "use": [
     "celebrar",
@@ -567,7 +567,7 @@ export const EXT_ADV_GL_4 = advBlock('gl', 38, [
     "dar un paseo"
    ],
    "model": [
-    "Ola, María: O sábado vou celebrar o meu aniversario. Primeiro imos xantar na miña casa coa familia. Pola tarde imos dar un paseo polo centro e despois imos ver unha película. A cea vai ser ás nove. Queres vir? Ata o sábado!",
+    "Ola, María: O sábado vou celebrar o meu aniversario. Primeiro imos xantar na miña casa coa familia. Pola tarde imos dar un paseo polo centro e despois imos ver unha película. A cea vai ser ás nove. O meu irmán vai facer unha torta de chocolate. Queres vir? Podes traer a túa irmá tamén. Ata o sábado!",
     "Orders the plans with primeiro, pola tarde and despois, and uses ir + infinitive throughout."
    ]
   }
@@ -1096,7 +1096,7 @@ export const EXT_ADV_GL_4 = advBlock('gl', 38, [
     "dúas veces"
    ],
    "model": [
-    "Ola, Xoán: Acabo de volver a casa despois da excursión e estou moi cansa. Xa falei coa miña tía e xa visitei o museo, pero aínda non vin as fotos. Tampouco respondín a túa carta porque non tiven tempo. Estiveches algunha vez en París? Eu estiven alí dúas veces e quero volver contigo. Vémonos o sábado e cóntame todo!",
+    "Ola, Xoán: Acabo de volver a casa despois da viaxe e estou moi cansa. Xa falei coa miña tía e xa lavei a roupa, pero aínda non vin as fotos. Tampouco respondín á túa carta, porque non tiven tempo. Estiveches algunha vez en París? Eu estiven alí dúas veces e quero volver contigo. É unha cidade moi bonita, pero hai moita xente en todas partes. Merquei un libro para ti. Vémonos o sábado na miña casa e falamos de todo!",
     "Uses the simple past for every result and experience, and keeps the friendly ti form from start to finish."
    ]
   }

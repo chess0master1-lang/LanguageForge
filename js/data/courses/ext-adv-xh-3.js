@@ -233,15 +233,15 @@ export const EXT_ADV_XH_3 = advBlock('xh', 35, [
    ]
   },
   "writing": {
-   "prompt": "Write a short phone scene with two parts. First you phone a friend and ask to speak with him plainly. Then you phone a senior person with a title and ask politely, using a softener. Finish with a polite request to a stranger. Keep each register apart.",
+   "prompt": "Write a short phone scene with two parts (120–150 words in all). First you phone a friend and ask to speak with him plainly. Then you phone a senior person with a title and ask politely, using a softener. Finish with a polite request to a stranger. Keep each register apart.",
    "sub": "A good answer uses the plain Ndingathetha form for the friend, Mnumzana plus nceda for the senior person, and Uxolo for the stranger.",
    "use": [
     "noMnumzana",
     "ndingavula"
    ],
    "model": [
-    "Ndingathetha noBill? Molo. Ndingathetha noMnumzana Johnson, nceda? Uxolo! Ndingavula ifestile na? Nceda uvale ifestile.",
-    "The model keeps the friend plain, gives the senior person a title and nceda, and opens with Uxolo for the stranger."
+    "1) Molo! NguJoe lo. Ndingathetha noBill? – Molo, Joe! NguBill lo. Unjani? – Ndiphilile, enkosi. Mamela, ndifuna ukubona umdlalo ngomso. Uyeza? – Ewe! Uqala nini umdlalo? – Uqala emva kwemini, kwaye umhlobo wam uJohn naye uza kuba lapho. Masidibane kwisitishi sebhasi. Ungalibali imali yokutya! – Kulungile, sobonana ngomso! 2) Molo. NguJoe Carlton lo. Ndingathetha noMnumzana Johnson, nceda? – Khawubambe njalo. – Molo, nguJohnson lo. Ndingakunceda ngantoni? – Molo, Mnumzana Johnson. Ndicela ukuthetha nawe malunga nomsebenzi, ukuba unexesha. Ndifunde ileta yakho izolo. Ndingeza kwiofisi yakho ngoLwesibini, nceda? – Uxolo, ndixakeke kakhulu ngoLwesibini. Ungeza ngoLwesithathu kusasa. – Enkosi kakhulu, Mnumzana. Ndiza kufika ngexesha. – Kulungile, sobonana ngoLwesithathu. 3) Uxolo! Kushushu kakhulu apha. Ndingavula ifestile na? – Ewe, ungayivula. – Enkosi kakhulu. Uxolo kwakhona! Ngoku kuyabanda kakhulu, kwaye umntwana wam uyagula. Nceda uvale ifestile. – Kulungile. – Enkosi ngoncedo lwakho. Ube nosuku oluhle!",
+    "The model keeps the friend plain (Ndingathetha noBill?, Mamela), gives the senior person a title, nceda and Ndicela, and opens with Uxolo for the stranger. The people are invented."
    ]
   },
   "situations": [

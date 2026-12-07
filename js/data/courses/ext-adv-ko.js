@@ -186,7 +186,7 @@ export const EXT_ADV_KO = advBlock('ko', 27, [
    ]
   },
   "writing": {
-   "prompt": "Write 80–150 words for a book-exchange notice identifying a book, a useful contact, and an object. Put identifying information before the relevant noun. Use the supplied Korean material; the short model demonstrates the structure rather than the full target length.",
+   "prompt": "Write 80–150 words for a book-exchange notice identifying a book, a useful contact, and an object. Put identifying information before the relevant noun. Use the supplied Korean material.",
    "sub": "A clear referent after each descriptive clause, with descriptions of a book, a person, and an object.",
    "use": [
     "설명하는",
@@ -194,8 +194,8 @@ export const EXT_ADV_KO = advBlock('ko', 27, [
     "기타를"
    ],
    "model": [
-    "별에 대해 설명하는 책이야. 난 불어를 할 줄 아는 사람이 필요하다. 톰은 자신이 좋아하는 직업을 찾았다. 톰은 한국에서 만들어진 기타를 가지고 있다.",
-    "The model preserves the source wording and the distinctions practised in this unit."
+    "책을 바꿔 읽고 싶은 사람을 찾습니다. 제가 바꾸고 싶은 책은 별에 대해 설명하는 책입니다. 작년에 친구가 준 책인데, 그림이 많고 어렵지 않아서 아이들도 재미있게 읽을 수 있습니다. 저는 요즘 불어를 배우고 있습니다. 그래서 불어로 쓴 쉬운 책을 찾고 있습니다. 그리고 불어를 할 줄 아는 사람이 필요합니다. 제가 모르는 단어를 가르쳐 주시면 정말 고맙겠습니다. 책에 대해 물어보고 싶은 것이 있으면 톰에게 말해 주세요. 톰은 도서관에서 일하는 제 친구입니다. 토요일 오후에는 도서관 앞에서 기타를 치고 있을 겁니다. 톰은 한국에서 만들어진 기타를 가지고 있습니다. 갈색 기타를 들고 있는 사람을 보면 인사하세요. 많이 와 주세요. 기다리겠습니다.",
+    "Each description stands before its noun: 별에 대해 설명하는 책, 불어를 할 줄 아는 사람, 도서관에서 일하는 제 친구, 한국에서 만들어진 기타. The notice is invented for the exercise."
    ]
   }
  },
@@ -589,7 +589,7 @@ export const EXT_ADV_KO = advBlock('ko', 27, [
    ]
   },
   "writing": {
-   "prompt": "Write 80–150 words as a collection of short incident-report extracts. Describe cancellation, rescue, warning, and an employment outcome. Keep the agent unnamed when the source leaves it unnamed. Use only the supplied Korean material; the model gives six compact report statements.",
+   "prompt": "Write 80–150 words as a collection of short incident-report extracts. Describe cancellation, rescue, warning, and an employment outcome. Keep the agent unnamed when the source leaves it unnamed. Use the supplied Korean material.",
    "sub": "Affected subjects remain clear; missing agents are not guessed; the report fragments remain distinct.",
    "use": [
     "취소되었다",
@@ -597,8 +597,8 @@ export const EXT_ADV_KO = advBlock('ko', 27, [
     "해고당했다"
    ],
    "model": [
-    "미팅이 취소되었다. 우린 경고 받았었어. 그들은 헬리콥터로 구조됐다. 톰은 해고당했다. 나는 유죄 판결을 받았다. 이 티비는 한국에서 만들어졌습니다.",
-    "The model preserves the source wording and the distinctions practised in this unit."
+    "1) 어제 오후에 하기로 한 미팅이 취소되었다. 취소된 이유는 아직 알려지지 않았다. 다음 미팅 날짜도 아직 결정되지 않았다. 2) 길을 잃은 두 사람이 오늘 아침에 산에서 발견되었다. 그들은 헬리콥터로 구조됐다. 두 사람은 곧 병원으로 이송되었다. 한 사람은 다리를 다쳤다. 3) 어제 이 지역에 눈이 많이 왔다. 두 사람은 산에 가면 위험하다는 경고를 받았었다. 그 경고는 며칠 전에 있었다. 4) 톰은 어제 회사에서 해고당했다. 지난주에 회사의 중요한 서류가 사라진 것이 발견되었다. 톰은 의심을 받았다. 그러나 톰은 유죄 판결을 받지 않았다. 누가 서류를 훔쳤는지 아직 밝혀지지 않았다. 5) 도난당한 텔레비전이 어제 공원에서 발견되었다. 이 텔레비전은 한국에서 만들어졌다.",
+    "Five separate extracts keep the person or thing affected as the subject (취소되었다, 구조됐다, 경고를 받았었다, 해고당했다) and never guess who acted. The incidents are invented for the exercise."
    ]
   }
  },
@@ -1356,7 +1356,7 @@ export const EXT_ADV_KO = advBlock('ko', 27, [
    ]
   },
   "writing": {
-   "prompt": "Write 80–150 words as a reader’s quantitative fact sheet based only on the supplied extracts. Preserve one range, one approximation, one exact source-time count, and the precise populations in a comparison. Present these as source statements, not as newly verified current facts. The compact model illustrates four distinct entries.",
+   "prompt": "Write 80–150 words as a reader’s quantitative fact sheet based only on the supplied extracts. Preserve one range, one approximation, one exact source-time count, and the precise populations in a comparison. Present these as source statements, not as newly verified current facts.",
    "sub": "Numerals keep their classifiers and qualifiers; comparison groups stay explicit; historical source claims are not silently updated.",
    "use": [
     "동족",
@@ -1364,8 +1364,8 @@ export const EXT_ADV_KO = advBlock('ko', 27, [
     "인구"
    ],
    "model": [
-    "무리는 1~3마리의 동족 성인 수컷과 무려 30마리에 이르는 암컷과 새끼로 구성됩니다. 이 제도는 남극반도 북쪽으로 약 120km 떨어져 있으며, 가장 큰 곳은 빌라 라스 에스트렐라가 정착한 킹 조지 섬이다. 현재 다토에바에는 몽골어 문장이 여섯 개다. 많은 사람을 깜짝 놀라게 할 인구 비교: 미국에 사는 아프리카계 미국인이 캐나다 국민보다 많습니다.",
-    "The model preserves the source wording and the distinctions practised in this unit."
+    "여기에 나오는 숫자는 모두 제가 읽은 문장에 있는 숫자입니다. 이 숫자가 지금도 정확하다고 할 수 없습니다. 첫째, 범위가 있는 문장입니다. 무리는 1~3마리의 동족 성인 수컷과 무려 30마리에 이르는 암컷과 새끼로 구성됩니다. 이 말은 암컷과 새끼가 항상 30마리 있다는 것을 의미하지 않습니다. 둘째, 정확하지 않은 숫자가 있는 문장입니다. 이 제도는 남극반도 북쪽으로 약 120km 떨어져 있습니다. 또 다른 문장에 따르면 국제적으로 200개에 가까운 여행 조직이 있습니다. 이 말은 조직이 정확하게 200개 있다는 것을 의미하지 않습니다. 셋째, 문장을 쓴 때의 정확한 숫자입니다. 현재 다토에바에는 몽골어 문장이 여섯 개다. 여기에서 현재는 오늘이 아니라 이 문장을 쓴 때를 의미합니다. 넷째, 인구 비교입니다. 미국에 사는 아프리카계 미국인이 캐나다 국민보다 많다고 합니다. 미국의 모든 사람을 캐나다 국민과 비교하는 것이 아닙니다.",
+    "The opening says that the figures come from the extracts and cannot be taken as correct today; each entry then keeps its qualifier (1~3마리, 약, 200개에 가까운, 현재) and the two groups compared."
    ]
   }
  },
@@ -1580,7 +1580,7 @@ export const EXT_ADV_KO = advBlock('ko', 27, [
    ]
   },
   "writing": {
-   "prompt": "Write 80–150 words for a specialist reading handout. Organise the supplied descriptions into mechanism, classification, and possible interacting factors. Keep technical participants and uncertainty explicit. The model shows four source statements that can serve as the handout’s core.",
+   "prompt": "Write 80–150 words for a specialist reading handout. Organise the supplied descriptions into mechanism, classification, and possible interacting factors. Keep technical participants and uncertainty explicit.",
    "sub": "A mechanism has clear causal roles, a classification stays distinct from causation, and possible outcomes remain possible.",
    "use": [
     "공명에서",
@@ -1588,8 +1588,8 @@ export const EXT_ADV_KO = advBlock('ko', 27, [
     "개체 수를"
    ],
    "model": [
-    "이 공명에서, 자기장 및 전파는 원자가 미세한 무선 신호를 내보내도록 합니다. 자연적 요인들은 이 조류의 개체 수를 극적으로 증가시키며 이상적인 환경을 조성하기 위해 교차될 수 있다. AI는 공상 과학을 강력히 떠올리게 하지만, 컴퓨터의 행동, 학습 및 지능적 적응을 다루는 컴퓨터 과학에서 매우 중요한 분야를 이루고 있습니다. 하위문화는 구성원의 연령, 민족, 계급, 위치 및/또는 성별 때문에 구별될 수 있다.",
-    "The model preserves the source wording and the distinctions practised in this unit."
+    "이런 글을 읽을 때는 원인, 분류, 가능성을 구별하는 것이 중요합니다. 첫째, 원리를 설명하는 문장입니다. 이 공명에서, 자기장 및 전파는 원자가 미세한 무선 신호를 내보내도록 합니다. 신호를 보내는 것은 원자입니다. 자기장 및 전파는 그렇게 하도록 만드는 원인입니다. 둘째, 분류에 대한 문장입니다. AI는 공상 과학을 강력히 떠올리게 하지만, 컴퓨터의 행동, 학습 및 지능적 적응을 다루는 컴퓨터 과학에서 매우 중요한 분야를 이루고 있습니다. 여기에는 AI의 작동 원리에 대한 설명이 없습니다. 셋째, 여러 요인에 대한 문장입니다. 자연적 요인들은 서로 교차하여 이상적인 환경을 조성하고 이 조류의 개체 수를 극적으로 증가시킬 수 있습니다. 여기에서 조류는 새가 아니라 물에 사는 생물을 의미합니다. 하위문화는 구성원의 연령, 민족, 계급, 위치 또는 성별 때문에 구별될 수 있습니다. 이 두 문장은 가능성을 말할 뿐, 항상 그렇다는 것을 의미하지 않습니다.",
+    "내보내도록 합니다 gives the causal roles, 분야를 이루고 있습니다 only classifies, and -(으)ㄹ 수 있습니다 keeps the outcomes possible; 조류 here means algae, not birds."
    ]
   }
  },

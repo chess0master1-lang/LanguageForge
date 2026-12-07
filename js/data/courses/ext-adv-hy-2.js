@@ -913,15 +913,15 @@ export const EXT_ADV_HY_2 = advBlock('hy', 33, [
    ]
   },
   "writing": {
-   "prompt": "Write four or five sentences describing a country or a city: where you live, where the country is and what it is, with one definition using է.",
+   "prompt": "Write 120–150 words describing a country or a city: where you live, where the country is and what it is, with one definition using է.",
    "sub": "A good answer says where you live with -ում, describes a place with գտնվող and defines a thing with է.",
    "use": [
     "երկիր",
     "գիտություն"
    ],
    "model": [
-    "Ես ապրում եմ Կոլումբիայում։ Սերբիան Բալկանյան թերակղզում գտնվող երկիր է։ Մենք կառուցեցինք այս քաղաքը։ Ֆիզիոլոգիան գիտություն է։",
-    "The model places a country, says where its writer lives and defines a thing, with attested sentences."
+    "Ես ապրում եմ Երևանում։ Երևանը Հայաստանի մայրաքաղաքն է։ Հայաստանը Հարավային Կովկասում գտնվող փոքր երկիր է։ Այն ծով չունի, բայց ունի բարձր լեռներ և մի մեծ լիճ՝ Սևանը։ Քաղաքի կենտրոնում գտնվող հրապարակում երեկոյան միշտ շատ մարդ կա։ Մեր տունը գտնվում է համալսարանի մոտ, և պարզ օրերին պատուհանից երևում է Արարատ լեռը։ Ես սովորում եմ երկրաբանություն։ Երկրաբանությունը գիտություն է, որն ուսումնասիրում է Երկիր մոլորակը, նրա լեռներն ու քարերը։ Այս գիտությունը մեզ համար շատ կարևոր է, որովհետև մեր երկրում երբեմն երկրաշարժեր են լինում։ Ամռանը քաղաքում շատ շոգ է, և մենք հաճախ գնում ենք Սևան։ Ձմռանը ցուրտ է, և երբեմն ձյուն է գալիս։ Իմ կարծիքով, Երևանը ամենից գեղեցիկ է աշնանը, երբ այգիների ծառերը դեղին են։ Եթե մի օր այստեղ գաք, ես սիրով ցույց կտամ ձեզ իմ սիրելի փողոցները։",
+    "The model says where its writer lives with -ում, places a country and a square with գտնվող, and defines geology with գիտություն է, որն … . The writer is invented."
    ]
   }
  }

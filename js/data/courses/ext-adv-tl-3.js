@@ -524,7 +524,7 @@ export const EXT_ADV_TL_3 = advBlock('tl', 38, [
    ]
   },
   "writing": {
-   "prompt": "Write a message to a friend about a trip you are planning (about 40–60 words): when you leave, who is coming, where you will stay and when you will be back.",
+   "prompt": "Write a message to a friend about a trip you are planning (6–8 sentences): when you leave, who is coming, where you will stay and when you will be back.",
    "sub": "A good answer has at least three plan verbs (aalis, sasama, tutuloy, babalik) and two time expressions.",
    "use": [
     "aalis",
@@ -532,8 +532,8 @@ export const EXT_ADV_TL_3 = advBlock('tl', 38, [
     "otel"
    ],
    "model": [
-    "Aalis ako bukas ng umaga. Sasama sa akin ang ate ko. Tutuloy kami sa isang otel malapit sa istasyon. Pupunta kami sa bagong museo sa Lunes. Babalik ako sa susunod na linggo. Tatawagan kita mamayang gabi.",
-    "Each sentence gives one step of the plan, and the verbs all show an action that has not begun."
+    "Kumusta ka? Aalis ako bukas ng umaga. Sasama sa akin ang ate ko. Tutuloy kami sa isang otel malapit sa istasyon. Pupunta kami sa bagong museo sa Lunes. Babalik ako sa susunod na linggo. May pasalubong ako para sa iyo! Tatawagan kita mamayang gabi.",
+    "Each step of the plan has its own sentence, and the plan verbs all show an action that has not begun."
    ]
   }
  },
@@ -1064,8 +1064,8 @@ export const EXT_ADV_TL_3 = advBlock('tl', 38, [
     "nasanay"
    ],
    "model": [
-    "Guro ako dati. Madalas akong magpuyat dahil sa trabaho, at bihira akong lumabas kapag Linggo. Ngayon, nagtatrabaho ako para sa isang pahayagan. Hindi na ako nakatira sa siyudad. Nasanay na akong manirahan dito. Naglalangoy ako araw-araw. Paminsan-minsan naglalaro ako ng tenis bilang libangan.",
-    "Contrasts before and now clearly, with dati for the old situation and hindi na for what has stopped."
+    "Guro ako dati sa isang malaking paaralan sa siyudad. Madalas akong magpuyat dahil sa trabaho, at bihira akong lumabas kapag Linggo. Palagi akong pagod noon. Ngayon, nagtatrabaho ako para sa isang maliit na pahayagan. Hindi na ako nakatira sa siyudad, at hindi na ako nagpupuyat. Noong una, nahirapan ako dahil masyadong tahimik dito, pero nasanay na akong manirahan malapit sa dagat. Naglalangoy ako araw-araw bago pumasok sa trabaho. Paminsan-minsan, naglalaro ako ng tenis bilang libangan. Mas maliit ang suweldo ko ngayon, pero mas marami akong oras para sa pamilya ko.",
+    "Contrasts before and now clearly, with dati and noon for the old situation, hindi na for what has stopped and nasanay na for the new habit."
    ]
   }
  },
@@ -1297,7 +1297,7 @@ export const EXT_ADV_TL_3 = advBlock('tl', 38, [
     "pinayagan"
    ],
    "model": [
-    "Pinayuhan ng doktor si Tatay na bawasan ang alak. Sinabihan din siya ng doktor na huwag magpuyat. Pinayagan siya ng boss niya na umuwi nang maaga ngayong araw. Hayaan natin siyang magpahinga. Sinabihan ko si Nanay na huwag mag-alala.",
+    "Magandang gabi sa inyong lahat. Pumunta si Tatay sa doktor kaninang umaga. Mabuti naman ang lagay niya, pero kailangan niyang magpahinga. Pinayuhan siya ng doktor na bawasan ang alak at maglakad tuwing umaga. Sinabihan din siya ng doktor na huwag magpuyat. Pagkatapos, kinausap ni Tatay ang boss niya. Pinayagan siya ng boss niya na umuwi nang maaga ngayong linggo, at sinabihan siyang huwag munang magbuhat ng mabibigat na kahon. Sinabihan ko naman si Nanay na huwag mag-alala. Hayaan muna nating magpahinga si Tatay, at huwag natin siyang tawagan kapag gabi na.",
     "Each report keeps the listener as the topic and the speaker in the ng form, with huwag for what not to do."
    ]
   }
@@ -2250,7 +2250,7 @@ export const EXT_ADV_TL_3 = advBlock('tl', 38, [
     "inyong"
    ],
    "model": [
-    "Magandang umaga po, Ginoong Jackson. Natanggap ko po ang inyong panukala kahapon. Maraming salamat po. Sa tingin ko po, magandang panukala ito. Gayunpaman, dapat po nating isipin ang mga aspektong pinansiyal ng proyektong ito. Bigyan po ninyo ako ng oras para pag-isipan ito. Di ko po makakalimutan ang inyong kagandahang-loob.",
+    "Magandang umaga po, Ginoong Jackson. Natanggap ko po ang inyong panukala kahapon. Maraming salamat po sa inyong tiwala. Binasa ko po ito nang mabuti, at sa tingin ko po ay magandang panukala ito. Malinaw po ang mga layunin, at nakikita ko po ang pakinabang nito para sa aming kompanya. Gayunpaman, dapat po nating isipin ang mga aspektong pinansiyal ng proyektong ito, lalo na po ang gastos sa unang taon. Kung maaari po, nais ko sanang makita ang mas detalyadong badyet. Bigyan po sana ninyo ako ng dalawang linggo para pag-isipan ito at makausap ang aking mga kasamahan. Tatawag po ako sa inyong opisina pagkatapos. Di ko po makakalimutan ang inyong kagandahang-loob. Lubos na gumagalang, Ana Reyes",
     "Keeps one formal register from greeting to close, and raises the concern as a shared task with nating."
    ]
   },

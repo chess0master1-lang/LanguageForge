@@ -541,7 +541,7 @@ export const EXT_ADV_TR = advBlock('tr', 29, [
    ]
   },
   "writing": {
-   "prompt": "Write an 80–150-word review of a summer placement or trial period. Explain what has ended, how much time has passed, what experience matters and whether you have enough evidence for a decision. Use the supplied sentences as anchors, expanding only with attested vocabulary and forms. The short model illustrates the core structure rather than the full requested length.",
+   "prompt": "Write an 80–150-word review of a summer placement or trial period. Explain what has ended, how much time has passed, what experience matters and whether you have enough evidence for a decision.",
    "sub": "Give a clear time boundary, distinguish a duration from a count, and connect the evidence to an explicit decision.",
    "use": [
     "sona erdi",
@@ -549,8 +549,8 @@ export const EXT_ADV_TR = advBlock('tr', 29, [
     "kabul ettim"
    ],
    "model": [
-    "Yaz sona erdi. Bir hafta oldu. Yeterince gördük. Ben bunu kabul ettim. Cevabını bekliyorum.",
-    "The compact model moves from an endpoint and elapsed time to sufficient evidence, a decision and a pending reply."
+    "Yaz sona erdi ve benim stajım da bitti. Son iş günümden bu yana bir hafta oldu. Üç ay boyunca küçük bir şirkette çalıştım. İlk günler zordu, çünkü kimseyi tanımıyordum. Sonra iki kez önemli bir toplantıya katıldım ve çok şey öğrendim. Bence en önemli tecrübe müşterilerle konuşmaktı. Onları sabırla dinlemeyi ve her soruya açık bir cevap vermeyi öğrendim. Şirketi ve işi yeterince gördüm. Artık karar verebilirim: Müdür bana iş teklif etti, ben de bunu kabul ettim. Ona ne zaman başlayacağımı sordum. Şimdi cevabını bekliyorum.",
+    "The model moves from an endpoint and elapsed time (bir hafta oldu) through a duration (üç ay boyunca) and a count (iki kez) to sufficient evidence, a decision and a pending reply."
    ]
   }
  },
@@ -759,7 +759,7 @@ export const EXT_ADV_TR = advBlock('tr', 29, [
    ]
   },
   "writing": {
-   "prompt": "Write 80–150 words to accompany a photograph from a performance. Introduce the person and photograph explicitly, then refer back to a speech and your experience of it. Include a question inviting the reader to remember something. Use only the supplied vocabulary and attested forms. The compact model shows the reference chain, not the full target length.",
+   "prompt": "Write 100–150 words to accompany a photograph from a performance. Introduce the person and photograph explicitly, then refer back to a speech and your experience of it. Include a question inviting the reader to remember something.",
    "sub": "Make every pronoun recoverable; keep the camera, picture, speaker and experience distinct.",
    "use": [
     "resim",
@@ -767,8 +767,8 @@ export const EXT_ADV_TR = advBlock('tr', 29, [
     "baştan sona"
    ],
    "model": [
-    "Tom kamerasını almak için koştu. Bu resim Tom tarafından çekildi. Onun konuşması mükemmeldi. Ben bundan baştan sona zevk aldım. Bu sana neyi hatırlatıyor?",
-    "The model names the person and picture before referring back to the speech and experience."
+    "Bu resim geçen cumartesi, okulumuzdaki konserin sonunda çekildi. Sahnede duran kadın, müzik öğretmenimiz Mary. Resmi ise Tom çekti: Mary konuşmaya başlayınca Tom kamerasını almak için koştu ve tam zamanında geri döndü. Bu yüzden kendisi resimde görünmüyor. Mary o akşam çok yorgundu, ama onun konuşması mükemmeldi. Bize okulun ilk konserini anlattı: O gün salonda sadece on kişi varmış ve ışıklar iki kez sönmüş. Yine de kimse eve gitmemiş. Ben bu konuşmadan baştan sona zevk aldım; hem güldüm hem de biraz ağladım. Resme her baktığımda Mary'nin sesini yeniden duyuyorum. Ön sırada çiçek tutan küçük kız ise onun kızı. Peki, bu resim sana neyi hatırlatıyor? Sen de o akşam salonda mıydın, yoksa aklına başka bir konser mi geliyor?",
+    "The model names the picture, the speaker and the photographer before referring back to them (kendisi, onun konuşması, bu konuşmadan). The concert is invented for the exercise."
    ]
   }
  },
@@ -1402,7 +1402,7 @@ export const EXT_ADV_TR = advBlock('tr', 29, [
    ]
   },
   "writing": {
-   "prompt": "Write an 80–150-word public appeal about children's well-being. Open with a shared value, identify a gap between a humane standard and reality, and invite the audience to consider action before closing with a collective commitment. Use only attested vocabulary and forms. The compact model illustrates the argument sequence rather than the full requested length.",
+   "prompt": "Write an 80–150-word public appeal about children's well-being. Open with a shared value, identify a gap between a humane standard and reality, and invite the audience to consider action before closing with a collective commitment.",
    "sub": "Connect the value to a specific concern; preserve the force of the question and use a collective closing without treating the listener as an opponent.",
    "use": [
     "eşsizdir",
@@ -1410,7 +1410,7 @@ export const EXT_ADV_TR = advBlock('tr', 29, [
     "elimizden gelen her şeyi"
    ],
    "model": [
-    "Her insan eşsizdir. Çocukların hiçbiri; koruyucu, şefkatli ve eğitici olmayan yerlerde büyümemeli fakat maalesef gerçek böyle değil. Yapabileceğimiz bir şey yok mu? Onlara yardım etmeliyiz. Şiddetle nerede olursa olsun savaşmak için elimizden gelen her şeyi yapmalıyız.",
+    "Her insan eşsizdir ve her çocuk güven içinde büyümeyi hak eder. Çocukların hiçbiri; koruyucu, şefkatli ve eğitici olmayan yerlerde büyümemeli, fakat maalesef gerçek böyle değil. Bazı çocuklar her gece korkuyla uyuyor, bazıları ise okula aç gidiyor. Çoğu zaman bunu kimseye anlatamıyorlar. Onların sessizliği bizi rahatlatmamalı; tam tersine, bizi uyandırmalı. Yapabileceğimiz bir şey yok mu? Elbette var. Bir çocuğa nasıl olduğunu sorabilir, cevabını sabırla dinleyebiliriz. Tehlikede olan bir çocuk gördüğümüzde susmak yerine yardım isteyebiliriz. Okullarımızda çocukları dinleyecek ve onlara inanacak insanlar olmasını sağlayabiliriz. Bunların hiçbiri tek başına yeterli değil, ama her biri bir başlangıçtır. Bugün burada kimseyi suçlamak için değil, birlikte çalışmak için toplandık. Çocuklara yardım etmeliyiz. Şiddetle nerede olursa olsun savaşmak için elimizden gelen her şeyi yapmalıyız.",
     "The model progresses from a universal value through a reality gap and an invitation to a shared commitment."
    ]
   }

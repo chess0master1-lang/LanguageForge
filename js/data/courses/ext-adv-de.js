@@ -513,7 +513,7 @@ export const EXT_ADV_DE = advBlock('de', 30, [
     "wohl"
    ],
    "model": [
-    "Tom ist nicht zur Besprechung gekommen. Er muss den Termin vergessen haben, denn sonst ist er immer pünktlich. Vielleicht ist er krank, oder er hat den Bus verpasst. Er ist vermutlich noch zu Hause. Sein Telefon ist bestimmt aus. Das war wohl unvermeidlich: Er hatte eine schwierige Woche.",
+    "Tom ist heute nicht zur Besprechung gekommen, und er geht auch nicht ans Telefon. Er muss den Termin vergessen haben, denn sonst ist er immer pünktlich. Im Büro kann er nicht sein, weil sein Mantel nicht da ist. Vermutlich ist er noch zu Hause und schläft, denn er hat gestern bis spät in die Nacht gearbeitet. Sein Telefon ist bestimmt aus. Vielleicht ist er aber auch krank, denn er sah gestern schon müde aus. Die letzte Woche war wohl einfach zu viel für ihn. Ich rufe ihn später noch einmal an.",
     "The model moves from a firm deduction (muss … vergessen haben) through probable explanations (vermutlich, bestimmt, wohl) to a mere possibility (vielleicht), and backs each guess with a reason."
    ]
   }
@@ -1025,7 +1025,7 @@ export const EXT_ADV_DE = advBlock('de', 30, [
    ]
   },
   "writing": {
-   "prompt": "Describe in 80–150 words how rents, prices and incomes in your town have changed over the last ten years. Give at least three figures or proportions, say over what period each change happened, and end with a prediction.",
+   "prompt": "Describe in 100–130 words how rents, prices and incomes in your town have changed over the last ten years. Give at least three figures or proportions, say over what period each change happened, and end with a prediction.",
    "sub": "A good answer uses steigen / sinken in the Perfekt with sein, quantifies with um … Prozent or die Hälfte, places changes in time with in den letzten Jahren, compares with im Vergleich zu and closes with langfristig + werden.",
    "use": [
     "rund",
@@ -1033,8 +1033,8 @@ export const EXT_ADV_DE = advBlock('de', 30, [
     "steigen"
    ],
    "model": [
-    "In meiner Stadt sind die Mieten in den letzten zehn Jahren stark gestiegen. Mein Einkommen ist dagegen nur um fünf Prozent gestiegen. Rund die Hälfte meines Geldes geht für die Miete weg. Die Zahl der Studenten nimmt jedes Jahr zu, deshalb wird die Lage nicht besser. Langfristig werden die Preise weiter steigen. Im Vergleich zu anderen Städten ist das Leben hier teuer.",
-    "The model quantifies each change (stark, um fünf Prozent, rund die Hälfte), dates it (in den letzten zehn Jahren, jedes Jahr), compares (im Vergleich zu) and ends with a long-term prediction using werden."
+    "In meiner Stadt sind die Mieten in den letzten zehn Jahren um rund vierzig Prozent gestiegen. Auch Lebensmittel sind teurer geworden, vor allem in den letzten drei Jahren: Für denselben Einkauf zahlt man heute etwa ein Viertel mehr. Die Einkommen sind seit 2016 dagegen nur um fünfzehn Prozent gestiegen. Viele Familien geben deshalb inzwischen die Hälfte ihres Geldes für die Wohnung aus, während es vor zehn Jahren noch ein Drittel war. Im Vergleich zu anderen Städten in der Region ist das Leben hier teuer. Gesunken ist nur die Zahl der freien Wohnungen, denn jedes Jahr kommen mehr Studenten in die Stadt, und es wird kaum gebaut. Langfristig werden die Mieten daher weiter steigen, wenn auch vermutlich etwas langsamer als bisher.",
+    "The model quantifies each change (um rund vierzig Prozent, ein Viertel mehr, die Hälfte), dates it (in den letzten zehn Jahren, seit 2016), compares (im Vergleich zu) and ends with a long-term prediction using werden. The figures are invented for the exercise."
    ]
   }
  },
@@ -1558,7 +1558,7 @@ export const EXT_ADV_DE = advBlock('de', 30, [
     "begrüßen"
    ],
    "model": [
-    "Meine Damen und Herren, wir begrüßen Sie alle. Die Mieten sind in den letzten Jahren stark gestiegen, und das Geld reicht oft nicht. Wenn nicht jetzt, wann? Wir brauchen nicht nur neue Häuser, sondern auch bessere Gesetze. Lassen Sie uns hier zusammenarbeiten, denn gemeinsam sind wir stark. Ich verspreche Ihnen, dass ich die Verantwortung übernehmen werde.",
+    "Meine Damen und Herren, liebe Nachbarinnen und Nachbarn, ich freue mich, Sie heute Abend hier begrüßen zu dürfen. Wir alle kennen den Grund für dieses Treffen: Die Mieten sind in den letzten Jahren stark gestiegen, und bei vielen von uns reicht das Geld am Ende des Monats nicht mehr. Wollen wir wirklich warten, bis die Letzten von uns ausziehen müssen? Wir brauchen nicht nur neue Wohnungen, sondern auch bessere Gesetze. Allein wird keiner von uns gehört, gemeinsam aber sind wir nicht zu überhören. Lassen Sie uns deshalb noch heute einen Brief an die Stadt schreiben, den wir alle unterschreiben. Ich verspreche Ihnen, dass ich ihn persönlich übergeben und nicht ohne eine Antwort zurückkommen werde.",
     "The model addresses and welcomes the audience, states the problem, asks a rhetorical question, pairs two demands with nicht nur … sondern auch, calls for joint action and closes with a first-person promise."
    ]
   }

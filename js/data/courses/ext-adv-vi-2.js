@@ -1241,7 +1241,7 @@ export const EXT_ADV_VI_2 = advBlock('vi', 37, [
    ]
   },
   "writing": {
-   "prompt": "Write four or five sentences in Vietnamese that use focus: say who did something, what the thing exactly is, why you were late and what matters most.",
+   "prompt": "Write 100 to 130 words in Vietnamese that use focus: say who did something, what the thing exactly is, why you were late and what matters most.",
    "sub": "Uses là or chính là for focus, do … mà for a cause and quan trọng nhất là for the main point.",
    "use": [
     "chính là",
@@ -1249,8 +1249,8 @@ export const EXT_ADV_VI_2 = advBlock('vi', 37, [
     "lỗi"
    ],
    "model": [
-    "Là Tom làm đấy. Rõ ràng là anh ta muốn hôn cô ấy. Do lỗi của Tom mà bọn này bị trễ đó. Đấy chính là bộ phim mà tôi muốn xem. Quan trọng nhất là, hãy giữ bình tĩnh!",
-    "The model focuses the doer with là, states the obvious with rõ ràng là and gives a cause with do … mà."
+    "Bạn hỏi ai đã đổi vé xem phim tối qua. Là Tom làm đấy, không phải tôi. Rõ ràng là anh ấy muốn giúp, vì vé buổi chiều rẻ hơn. Nhưng anh ấy lại quên báo cho chúng tôi. Do lỗi của Tom mà chúng tôi bị trễ một tiếng và không được vào rạp. Đáng tiếc là đấy chính là bộ phim mà tôi muốn xem từ lâu. Tuy vậy, tôi không giận anh ấy. Chính tôi cũng có lỗi, bởi vì tôi đã không xem lại vé trước khi đi. Điều chúng tôi cần bây giờ không phải là tìm người để trách, mà là chọn một ngày khác. Quan trọng nhất là hãy giữ bình tĩnh: ngày mai rạp vẫn còn chiếu phim đó!",
+    "The model focuses the doer with là and chính, identifies the film with chính là, gives the cause of the delay with do … mà and saves the main point for quan trọng nhất là."
    ]
   }
  }

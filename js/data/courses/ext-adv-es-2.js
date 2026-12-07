@@ -192,7 +192,7 @@ export const EXT_ADV_ES_2 = advBlock('es', 41, [
    ]
   },
   "writing": {
-   "prompt": "Write 4 to 6 short sentences about your day: what you have to do, what you feel like doing, and one thing you do not want. Use only the patterns of this unit (80 to 150 words are expected in a full answer; keep it short and exact).",
+   "prompt": "Write 5 or 6 short sentences about your day: what you have to do, what you feel like doing, and one thing you do not want. Use only the patterns of this unit.",
    "sub": "A good answer uses tengo ganas de + infinitive, one object word with a verb, and no quiero + nada.",
    "use": [
     "necesito",
@@ -200,8 +200,8 @@ export const EXT_ADV_ES_2 = advBlock('es', 41, [
     "nada"
    ],
    "model": [
-    "Hoy tengo muchas cosas que hacer. Tengo ganas de ir de viaje. Lo necesito. No quiero comprar nada de eso.",
-    "The model uses tengo ganas de, lo necesito and no quiero … nada, all from the unit."
+    "Hoy tengo muchas cosas que hacer. Tengo que comprar un libro. Lo necesito para la clase. Tengo ganas de ver a mis amigos. También tengo ganas de dormir. No quiero comer nada.",
+    "The model uses tengo que, tengo ganas de + infinitive, lo necesito and no quiero … nada."
    ]
   }
  },
@@ -397,7 +397,7 @@ export const EXT_ADV_ES_2 = advBlock('es', 41, [
    ]
   },
   "writing": {
-   "prompt": "You work at a clinic. Write 4 short polite instructions to a patient you do not know. Use the usted form each time (80 to 150 words are expected in a full answer; keep it short and exact).",
+   "prompt": "You work at a clinic. Write 6 to 8 short polite instructions to a patient you do not know. Use the usted form each time.",
    "sub": "A good answer uses only usted commands: espere, póngase, diga, cuéntenos.",
    "use": [
     "espere",
@@ -405,8 +405,8 @@ export const EXT_ADV_ES_2 = advBlock('es', 41, [
     "cuéntenos"
    ],
    "model": [
-    "Por favor, espere. Póngase una bata. Cuéntenos más. Por favor, diga que sí. Cuéntennos más.",
-    "All five instructions use the usted command form for a stranger."
+    "Buenos días, pase y siéntese, por favor. Diga su nombre. Espere aquí un momento. Ahora póngase esta bata. Abra la boca, por favor. Cuéntenos más sobre el dolor. Tome esta medicina por la noche. Llame a la clínica si tiene fiebre.",
+    "Every instruction uses the usted command form for a stranger; the pronoun is attached in siéntese, póngase and cuéntenos."
    ]
   },
   "situations": [
@@ -653,7 +653,7 @@ export const EXT_ADV_ES_2 = advBlock('es', 41, [
    ]
   },
   "writing": {
-   "prompt": "Write 4 short lines to a friend. Use the informal tú and a second-person verb every time (80 to 150 words are expected in a full answer; keep it short and exact).",
+   "prompt": "Write a message (80–150 words) inviting a friend to something. Use the informal tú and second-person verbs throughout.",
    "sub": "A good answer uses tú or a second-person verb such as tienes and crees, and no usted.",
    "use": [
     "tienes",
@@ -661,8 +661,8 @@ export const EXT_ADV_ES_2 = advBlock('es', 41, [
     "sabes"
    ],
    "model": [
-    "¿Tienes alguna duda? ¿Crees que significa algo? Tú lo sabes. Veo que tú te acuerdas de mí.",
-    "All four lines address a friend with tú and second-person verbs."
+    "¡Hola, Luis! ¿Cómo estás? Ya sabes que el sábado es mi cumpleaños, y quiero que vengas a cenar a mi casa. ¿Tienes tiempo? ¿Crees que puedes llegar a las ocho? Si quieres, trae a tu hermana. ¿Te acuerdas de la pizza del restaurante italiano? Pues vas a probar una todavía mejor. Tú no tienes que traer nada. Después de cenar podemos ver una película o salir a bailar, lo que tú prefieras. Hace mucho que no te veo. Si tienes alguna duda, llámame.",
+    "Every sentence addresses a friend with tú or a second-person verb (sabes, vengas, tienes, crees, te acuerdas) or a tú command (trae, llámame)."
    ]
   },
   "situations": [

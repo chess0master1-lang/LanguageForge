@@ -763,7 +763,7 @@ export const EXT_ADV_PL_4 = advBlock('pl', 47, [
    ]
   },
   "writing": {
-   "prompt": "Write to a friend about your plans for next year: what you intend to do, what you have already decided and one arrangement that is already fixed.",
+   "prompt": "Write to a friend (50–80 words) about your plans for next year: what you intend to do, what you have already decided and one arrangement that is already fixed.",
    "sub": "Uses zamierzam or planuję with an infinitive, postanowiłem / postanowiłam for a decision, and the present tense with w przyszłym tygodniu / miesiącu / roku.",
    "use": [
     "zamierzam",
@@ -771,8 +771,8 @@ export const EXT_ADV_PL_4 = advBlock('pl', 47, [
     "postanowiłem"
    ],
    "model": [
-    "Mam plany na przyszły rok. Zamierzam uczyć się angielskiego i planuję spędzić urlop w Bostonie. Jadę tam w przyszłym miesiącu. Postanowiłem też kupić nowy samochód. Mam nadzieję, że zobaczymy się w przyszłym roku.",
-    "Separates an intention (zamierzam), a plan (planuję), a fixed arrangement (jadę) and a decision (postanowiłem)."
+    "Cześć, Mary! Mam już plany na przyszły rok. Zamierzam uczyć się angielskiego, bo potrzebuję go w pracy. Pierwszą lekcję mam już w przyszłym tygodniu. Planuję też spędzić urlop w Bostonie, ale jeszcze nie kupiłem biletu. Postanowiłem również kupić nowy samochód, bo stary ciągle się psuje. A jakie ty masz plany? Mam nadzieję, że zobaczymy się w przyszłym roku.",
+    "Separates an intention (zamierzam), a plan (planuję), a fixed arrangement in the present tense (mam w przyszłym tygodniu) and a decision (postanowiłem)."
    ]
   }
  },
@@ -1229,7 +1229,7 @@ export const EXT_ADV_PL_4 = advBlock('pl', 47, [
    ]
   },
   "writing": {
-   "prompt": "A colleague sends you a proposal for a new project. Reply: say what you fully agree with, what you agree with only partly, and what you do not accept.",
+   "prompt": "A colleague sends you a proposal for a new project. Reply in 70–100 words: say what you fully agree with, what you agree with only partly, and what you do not accept.",
    "sub": "Uses zgadzam się z (with the person) and zgadzam się na or nie zgadzam się na (to a proposal), and at least one partial form such as częściowo or nie do końca.",
    "use": [
     "całkowicie",
@@ -1237,7 +1237,7 @@ export const EXT_ADV_PL_4 = advBlock('pl', 47, [
     "do końca"
    ],
    "model": [
-    "Myślę, że masz rację i zgadzam się z tobą całkowicie. Zgadzamy się na twoją propozycję. Nie jestem jednak do końca przekonany do tego pomysłu z samochodem. To częściowo moja wina, ale nie zgadzam się na to.",
+    "Cześć, Adam! Dziękuję za propozycję nowego projektu. Zgadzam się z tobą całkowicie, że potrzebujemy nowej strony internetowej. Zgadzam się też na spotkanie w poniedziałek. Jeśli chodzi o reklamę, zgadzam się z tobą tylko częściowo: reklama w internecie to dobry pomysł, ale reklama w gazecie kosztuje za dużo. Nie jestem też do końca przekonany, że skończymy przed latem. Nie zgadzam się natomiast na kupno nowego samochodu. Mamy już dwa i to nam wystarczy. Porozmawiajmy o tym jutro. Pozdrawiam, Tom",
     "Moves from full agreement through partial doubt to a clear refusal, keeping z for the person and na for the proposal."
    ]
   }
@@ -1749,7 +1749,7 @@ export const EXT_ADV_PL_4 = advBlock('pl', 47, [
    ]
   },
   "writing": {
-   "prompt": "Write a short report on how your town or region has changed over the past twenty years: the number of inhabitants, a proportion given in percent, and the cost of living.",
+   "prompt": "Write a short report (100–130 words) on how your town or region has changed over the past twenty years: the number of inhabitants, a proportion given in percent, and the cost of living.",
    "sub": "Uses liczba + genitive with a verb agreeing with liczba, procent + genitive with a singular verb, and wzrosła / wzrosły agreeing with the subject; marks precision with ponad or około.",
    "use": [
     "liczba",
@@ -1757,8 +1757,8 @@ export const EXT_ADV_PL_4 = advBlock('pl', 47, [
     "ponad"
    ],
    "model": [
-    "W ciągu ostatnich dwóch dekad znacznie wzrosła liczba mieszkańców miasta. Ponad 40 procent mieszkańców pracuje w centrum miasta. Wzrosły też koszty utrzymania. Wzrost populacji stał się prawdziwym problemem, dlatego miasto potrzebuje coraz więcej mieszkań.",
-    "Agrees each verb with its true subject (liczba → wzrosła, koszty → wzrosły) and qualifies the figure with ponad."
+    "W ciągu ostatnich dwóch dekad nasze miasto bardzo się zmieniło. Liczba mieszkańców wzrosła z 80 do 100 tysięcy, czyli o 25 procent. Najszybciej rosła liczba młodych rodzin, które przyjeżdżają tu do pracy. Ponad 40 procent mieszkańców pracuje dziś w centrum miasta, a około 15 procent pracuje w domu. Wzrosły też koszty utrzymania. Ceny mieszkań są ponad dwa razy wyższe niż dwadzieścia lat temu, natomiast pensje wzrosły tylko o około 60 procent. Wzrost populacji stał się prawdziwym problemem, ponieważ brakuje mieszkań, szkół i miejsc w przedszkolach. Dlatego miasto chce zbudować około dwóch tysięcy nowych mieszkań. Czy to wystarczy? Jeśli liczba mieszkańców będzie rosła tak szybko jak dotychczas, prawdopodobnie nie. Trzeba zatem już dziś myśleć o następnych dwudziestu latach.",
+    "Agrees each verb with its true subject (liczba → wzrosła, koszty → wzrosły, 40 procent → pracuje) and qualifies figures with ponad and około. All figures are invented for the exercise."
    ]
   }
  }

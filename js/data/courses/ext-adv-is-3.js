@@ -243,15 +243,15 @@ export const EXT_ADV_IS_3 = advBlock('is', 38, [
    ]
   },
   "writing": {
-   "prompt": "Write a short scene. First tell a close friend to come here, bluntly. Then ask a stranger politely for the time, and ask a waiter politely for one more beer. Finish by asking your colleague, softly, to open the door. Keep the registers apart.",
+   "prompt": "Write a short scene (100–130 words). First tell a close friend to come here, bluntly. Then ask a stranger politely for the time, and ask a waiter politely for one more beer. Finish by asking your colleague, softly, to open the door. Keep the registers apart.",
    "sub": "A good answer uses a bare Komdu for the friend, Afsakið for the stranger, and Gæti ég vinsamlegast or Mundirðu vinsamlegast for the waiter and colleague.",
    "use": [
     "hingað",
     "dyrnar"
    ],
    "model": [
-    "Komdu hingað. Afsakið mig, hvað er klukkan? Gæti ég vinsamlegast fengið annan bjór? Mundirðu vinsamlegast opna dyrnar?",
-    "The model uses a bare command only for the friend, and Afsakið, Gæti ég vinsamlegast and Mundirðu vinsamlegast for everyone else."
+    "„Komdu hingað, Jón! Flýttu þér, við erum of sein!“ Jón er besti vinur minn, svo að ég þarf ekki að vera kurteis við hann. Úti á götu sé ég konu sem ég þekki ekki. „Afsakið mig, hvað er klukkan?“ „Hún er sjö.“ „Þakka þér kærlega fyrir.“ Síðan förum við á veitingastað og borðum fisk. Þjónninn kemur að borðinu. „Gæti ég vinsamlegast fengið annan bjór? Og gæti ég líka fengið reikninginn?“ Eftir matinn man ég að taskan mín er enn á skrifstofunni. Anna, sem vinnur með mér, er ennþá þar. „Fyrirgefðu að ég trufla þig, Anna. Mundirðu vinsamlegast opna dyrnar? Ég gleymdi lyklinum mínum heima.“ Hún opnar og brosir. Þá byrjar Jón að syngja. „Þegiðu, Jón! Sérðu ekki að hún er að vinna?“",
+    "The model uses bare commands only for the friend, and Afsakið, Gæti ég vinsamlegast and Mundirðu vinsamlegast for everyone else."
    ]
   },
   "situations": [

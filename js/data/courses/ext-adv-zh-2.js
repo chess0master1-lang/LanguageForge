@@ -189,7 +189,7 @@ export const EXT_ADV_ZH_2 = advBlock('zh', 41, [
    ]
   },
   "writing": {
-   "prompt": "Write 4 to 6 short sentences to a friend about how you feel and what you will do. Use 你 as the object at least twice (80 to 150 words are expected in a full answer; keep it short and exact).",
+   "prompt": "Write 5 to 6 short sentences to a friend about how you feel and what you will do. Use 你 as the object at least twice.",
    "sub": "A good answer uses 我 … 你 with a verb and no invented words.",
    "use": [
     "喜欢",
@@ -197,18 +197,18 @@ export const EXT_ADV_ZH_2 = advBlock('zh', 41, [
     "决定"
    ],
    "model": [
-    "我也喜欢你。我知道你难过。我不会丢下你。没人问你这个。我想让你穿这件。由你决定。我想让你知道你对我有多重要。我認為你真的是一個好人。请跟我来。你現在可以回家了。谢谢，我讲完了。",
-    "The model puts 你 after the verb and uses 让 and 由 correctly; a few attested closing lines are added."
+    "我很喜欢你这个朋友。我知道你今天很难过，我也有点儿难过。我不会丢下你，明天下午我去看你。我想请你吃晚饭，吃什么由你决定。我还想让你看看我的小猫。我今天晚上在家，你可以打电话给我。",
+    "The model puts 你 after the verb (喜欢你, 丢下你, 看你) and uses 请, 让 and 由 correctly."
    ]
   }
  },
  {
   "level": "A2",
   "title": "Asking about someone's life: 你 questions",
-  "goal": "Ask a friend about lunch, language, likes and home with 你 and 嗎.",
+  "goal": "Ask a friend about lunch, language, likes and home with 你 and 吗.",
   "can": [
-   "Ask a friend whether they like something with 你喜歡…嗎",
-   "Ask whether they ate with 你吃飽了嗎",
+   "Ask a friend whether they like something with 你喜欢…吗",
+   "Ask whether they ate with 你吃饱了吗",
    "Ask where they live with 你住在什么地方"
   ],
   "words": [
@@ -219,13 +219,13 @@ export const EXT_ADV_ZH_2 = advBlock('zh', 41, [
     "duōjiǔ"
    ],
    [
-    "國外",
+    "国外",
     "abroad",
     "n",
     "guówài"
    ],
    [
-    "會",
+    "会",
     "can, know how to",
     "v",
     "huì"
@@ -249,7 +249,7 @@ export const EXT_ADV_ZH_2 = advBlock('zh', 41, [
     "zhōngwǔ"
    ],
    [
-    "午飯",
+    "午饭",
     "lunch",
     "n",
     "wǔfàn"
@@ -261,7 +261,7 @@ export const EXT_ADV_ZH_2 = advBlock('zh', 41, [
     "hēisè"
    ],
    [
-    "貓",
+    "猫",
     "cat",
     "n",
     "māo"
@@ -280,33 +280,33 @@ export const EXT_ADV_ZH_2 = advBlock('zh', 41, [
    ]
   ],
   "grammar": {
-   "title": "Asking a friend with 你 and 嗎",
-   "summary": "你喜歡黑色的貓嗎？ means Do you like black cats?",
+   "title": "Asking a friend with 你 and 吗",
+   "summary": "你喜欢黑色的猫吗？ means Do you like black cats?",
    "body": [
-    "To ask a friend about habits and likes, start with **你** and finish with **嗎**: **你喜歡黑色的貓嗎？** (Do you like black cats?) and **你吃飽了嗎？** (Are you full?).",
-    "Time words stand before the verb: **你中午十二點吃午飯嗎？** means Do you have lunch at 12 p.m.?",
-    "For ability, put 會 before the verb: **你會說流利的中文嗎?** means Do you speak Chinese well?",
-    "For a question word, drop 嗎: **行。你住在什么地方？** and **你在國外多久了？** (How long have you been abroad?)"
+    "To ask a friend about habits and likes, start with **你** and finish with **吗**: **你喜欢黑色的猫吗？** (Do you like black cats?) and **你吃饱了吗？** (Are you full?).",
+    "Time words stand before the verb: **你中午十二点吃午饭吗？** means Do you have lunch at 12 p.m.?",
+    "For ability, put 会 before the verb: **你会说流利的中文吗?** means Do you speak Chinese well?",
+    "For a question word, drop 吗: **行。你住在什么地方？** and **你在国外多久了？** (How long have you been abroad?)"
    ],
    "ex": [
     [
-     "你喜歡黑色的貓嗎？",
+     "你喜欢黑色的猫吗？",
      "nǐ xǐhuan hēisè de māo ma — Do you like black cats?"
     ],
     [
-     "你吃飽了嗎？",
+     "你吃饱了吗？",
      "nǐ chī bǎo le ma — Are you full?"
     ],
     [
-     "你中午十二點吃午飯嗎？",
+     "你中午十二点吃午饭吗？",
      "nǐ zhōngwǔ shí'èr diǎn chī wǔfàn ma — Do you have lunch at 12 p.m.?"
     ],
     [
-     "你會說流利的中文嗎?",
+     "你会说流利的中文吗?",
      "nǐ huì shuō liúlì de zhōngwén ma — Do you speak Chinese well?"
     ],
     [
-     "你在國外多久了？",
+     "你在国外多久了？",
      "nǐ zài guówài duōjiǔ le — How long have you been abroad?"
     ],
     [
@@ -318,31 +318,31 @@ export const EXT_ADV_ZH_2 = advBlock('zh', 41, [
     [
      "Ask a friend in Mandarin Chinese: Do you like black cats?",
      [
-      "你喜歡黑色的貓嗎？"
+      "你喜欢黑色的猫吗？"
      ]
     ],
     [
      "Ask a friend in Mandarin Chinese: Are you full?",
      [
-      "你吃飽了嗎？"
+      "你吃饱了吗？"
      ]
     ],
     [
      "Ask a friend in Mandarin Chinese: Do you have lunch at 12 p.m.?",
      [
-      "你中午十二點吃午飯嗎？"
+      "你中午十二点吃午饭吗？"
      ]
     ],
     [
      "Ask a friend in Mandarin Chinese: Do you speak Chinese well?",
      [
-      "你會說流利的中文嗎?"
+      "你会说流利的中文吗?"
      ]
     ],
     [
      "Ask a friend in Mandarin Chinese: How long have you been abroad?",
      [
-      "你在國外多久了？"
+      "你在国外多久了？"
      ]
     ]
    ]
@@ -352,27 +352,27 @@ export const EXT_ADV_ZH_2 = advBlock('zh', 41, [
    "lines": [
     [
      "A",
-     "你在國外多久了？",
+     "你在国外多久了？",
      "nǐ zài guówài duōjiǔ le — How long have you been abroad?"
     ],
     [
      "B",
-     "你會說流利的中文嗎?",
+     "你会说流利的中文吗?",
      "nǐ huì shuō liúlì de zhōngwén ma — Do you speak Chinese well?"
     ],
     [
      "A",
-     "你中午十二點吃午飯嗎？",
+     "你中午十二点吃午饭吗？",
      "nǐ zhōngwǔ shí'èr diǎn chī wǔfàn ma — Do you have lunch at 12 p.m.?"
     ],
     [
      "B",
-     "你吃飽了嗎？",
+     "你吃饱了吗？",
      "nǐ chī bǎo le ma — Are you full?"
     ],
     [
      "A",
-     "你喜歡黑色的貓嗎？",
+     "你喜欢黑色的猫吗？",
      "nǐ xǐhuan hēisè de māo ma — Do you like black cats?"
     ],
     [
@@ -398,15 +398,15 @@ export const EXT_ADV_ZH_2 = advBlock('zh', 41, [
    ]
   },
   "writing": {
-   "prompt": "Write 4 to 6 short questions to a friend you have not seen for a long time. Ask about their life with 你 (80 to 150 words are expected in a full answer; keep it short and exact).",
-   "sub": "A good answer uses 你 at the start and 嗎 or a question word, with time words before the verb.",
+   "prompt": "Write 6 to 8 short questions to a friend you have not seen for a long time. Ask about their life with 你.",
+   "sub": "A good answer uses 你 at the start and 吗 or a question word, with time words before the verb.",
    "use": [
-    "午飯",
+    "午饭",
     "地方"
    ],
    "model": [
-    "你在國外多久了？你會說流利的中文嗎? 你中午十二點吃午飯嗎？你喜歡黑色的貓嗎？你吃飽了嗎？行。你住在什么地方？你的房子有幾個廁所？你關心他們在想什麼嗎？你現在可以回家了。",
-    "The model asks questions to a friend, each with 你 and a natural question form."
+    "你最近过得好吗？你现在住在什么地方？你的新房子大不大？你还在以前那家公司工作吗？你中午在哪儿吃午饭？你有空的时候喜欢做什么？你会说流利的中文吗？你什么时候可以来我家玩？",
+    "Each question starts with 你 and has 吗, a question word or the 大不大 pattern."
    ]
   }
  },
@@ -415,8 +415,8 @@ export const EXT_ADV_ZH_2 = advBlock('zh', 41, [
   "title": "Polite and informal you: 您 and 你 in questions",
   "goal": "Choose 您 for a stranger and 你 for a friend in a simple question.",
   "can": [
-   "Ask a stranger with 您 + verb: 您有圓珠筆嗎？",
-   "Ask a friend with 你 + verb: 你吃飽了嗎？",
+   "Ask a stranger with 您 + verb: 您有圆珠笔吗？",
+   "Ask a friend with 你 + verb: 你吃饱了吗？",
    "Keep the rest of the sentence unchanged"
   ],
   "words": [
@@ -427,7 +427,7 @@ export const EXT_ADV_ZH_2 = advBlock('zh', 41, [
     "nín"
    ],
    [
-    "圓珠筆",
+    "圆珠笔",
     "ballpoint pen",
     "n",
     "yuánzhūbǐ"
@@ -483,16 +483,16 @@ export const EXT_ADV_ZH_2 = advBlock('zh', 41, [
   ],
   "grammar": {
    "title": "您 and 你",
-   "summary": "您有圓珠筆嗎？ is polite; 你吃飽了嗎？ is informal.",
+   "summary": "您有圆珠笔吗？ is polite; 你吃饱了吗？ is informal.",
    "body": [
-    "Mandarin has a polite **您** and a plain **你**. The rest of the sentence stays the same. Compare **您有圓珠筆嗎？** (Do you have a ballpoint pen?) with **你喜歡黑色的貓嗎？**",
-    "The verb does not change with the pronoun: **您成家了吗？** (Are you married?) and **你吃飽了嗎？** (Are you full?) both use the same structure.",
+    "Mandarin has a polite **您** and a plain **你**. The rest of the sentence stays the same. Compare **您有圆珠笔吗？** (Do you have a ballpoint pen?) with **你喜欢黑色的猫吗？**",
+    "The verb does not change with the pronoun: **您成家了吗？** (Are you married?) and **你吃饱了吗？** (Are you full?) both use the same structure.",
     "A choice question uses the verb twice: **您吃不吃肉？** means Do you eat meat?",
     "**但是您有孩子。** shows 您 in a statement: But you have kids. Use 您 for a stranger and 你 for a friend."
    ],
    "ex": [
     [
-     "您有圓珠筆嗎？",
+     "您有圆珠笔吗？",
      "nín yǒu yuánzhūbǐ ma — Do you have a ballpoint pen?"
     ],
     [
@@ -504,15 +504,15 @@ export const EXT_ADV_ZH_2 = advBlock('zh', 41, [
      "nín chī bu chī ròu — Do you eat meat?"
     ],
     [
-     "你喜歡黑色的貓嗎？",
+     "你喜欢黑色的猫吗？",
      "nǐ xǐhuan hēisè de māo ma — Do you like black cats?"
     ],
     [
-     "你吃飽了嗎？",
+     "你吃饱了吗？",
      "nǐ chī bǎo le ma — Are you full?"
     ],
     [
-     "你會說流利的中文嗎?",
+     "你会说流利的中文吗?",
      "nǐ huì shuō liúlì de zhōngwén ma — Do you speak Chinese well?"
     ]
    ],
@@ -520,7 +520,7 @@ export const EXT_ADV_ZH_2 = advBlock('zh', 41, [
     [
      "To a stranger (polite), say in Mandarin Chinese: Do you have a ballpoint pen?",
      [
-      "您有圓珠筆嗎？"
+      "您有圆珠笔吗？"
      ]
     ],
     [
@@ -538,19 +538,19 @@ export const EXT_ADV_ZH_2 = advBlock('zh', 41, [
     [
      "To a friend (informal), say in Mandarin Chinese: Do you like black cats?",
      [
-      "你喜歡黑色的貓嗎？"
+      "你喜欢黑色的猫吗？"
      ]
     ],
     [
      "To a friend (informal), say in Mandarin Chinese: Are you full?",
      [
-      "你吃飽了嗎？"
+      "你吃饱了吗？"
      ]
     ],
     [
      "To a friend (informal), say in Mandarin Chinese: Do you speak Chinese well?",
      [
-      "你會說流利的中文嗎?"
+      "你会说流利的中文吗?"
      ]
     ]
    ]
@@ -560,7 +560,7 @@ export const EXT_ADV_ZH_2 = advBlock('zh', 41, [
    "lines": [
     [
      "A",
-     "您有圓珠筆嗎？",
+     "您有圆珠笔吗？",
      "nín yǒu yuánzhūbǐ ma — Do you have a ballpoint pen?"
     ],
     [
@@ -607,7 +607,7 @@ export const EXT_ADV_ZH_2 = advBlock('zh', 41, [
    ]
   },
   "writing": {
-   "prompt": "You meet someone you do not know. Write 4 short questions to this person. Use 您 each time (80 to 150 words are expected in a full answer; keep it short and exact).",
+   "prompt": "You meet someone you do not know. Introduce yourself and ask this person 4 short questions, saying why you ask. Use 您 each time (80 to 150 words).",
    "sub": "A good answer uses 您 at the start of each question and no 你.",
    "use": [
     "您",
@@ -615,8 +615,8 @@ export const EXT_ADV_ZH_2 = advBlock('zh', 41, [
     "吃"
    ],
    "model": [
-    "您有圓珠筆嗎？您成家了吗？您吃不吃肉？但是您有孩子。您回答了什么？您怎么回答的？请您原谅。您不会受罚。让我为您做这件事！能否请您给我看一下您的护照？您的这张照片是在北大图书馆照的吗？",
-    "Every sentence addresses a stranger with 您 and never with 你."
+    "您好！很高兴认识您。我叫李明，是您的新邻居。我有几个问题想问您。您在这里住了多久了？我是昨天才来的，所以我不知道附近有没有好的饭店。您星期六晚上有时间吗？我想请您和您的家人来我家吃晚饭。您吃不吃肉？我会做很多中国菜，但是我不知道您喜欢吃什么。如果您不介意的话，我还想知道一件事：您成家了吗？我有两个孩子。如果您也有孩子，他们可以一起玩。谢谢您！",
+    "Every question starts with 您 and never with 你. 您成家了吗 is a personal question, so 如果您不介意的话 softens it."
    ]
   },
   "situations": [
@@ -627,11 +627,11 @@ export const EXT_ADV_ZH_2 = advBlock('zh', 41, [
      "Does not use 你"
     ],
     "model": [
-     "您有圓珠筆嗎？",
+     "您有圆珠笔吗？",
      "nín yǒu yuánzhūbǐ ma — Do you have a ballpoint pen?"
     ],
     "evidence": [
-     "您有圓珠筆嗎？",
+     "您有圆珠笔吗？",
      "nín yǒu yuánzhūbǐ ma — Do you have a ballpoint pen?"
     ]
    },
@@ -642,11 +642,11 @@ export const EXT_ADV_ZH_2 = advBlock('zh', 41, [
      "Does not use 您"
     ],
     "model": [
-     "你吃飽了嗎？",
+     "你吃饱了吗？",
      "nǐ chī bǎo le ma — Are you full?"
     ],
     "evidence": [
-     "你吃飽了嗎？",
+     "你吃饱了吗？",
      "nǐ chī bǎo le ma — Are you full?"
     ]
    },
@@ -669,14 +669,14 @@ export const EXT_ADV_ZH_2 = advBlock('zh', 41, [
     "prompt": "Ask your friend whether he likes black cats.",
     "criteria": [
      "Uses the plain pronoun 你",
-     "Ends with 嗎"
+     "Ends with 吗"
     ],
     "model": [
-     "你喜歡黑色的貓嗎？",
+     "你喜欢黑色的猫吗？",
      "nǐ xǐhuan hēisè de māo ma — Do you like black cats?"
     ],
     "evidence": [
-     "你喜歡黑色的貓嗎？",
+     "你喜欢黑色的猫吗？",
      "nǐ xǐhuan hēisè de māo ma — Do you like black cats?"
     ]
    }
@@ -753,13 +753,13 @@ export const EXT_ADV_ZH_2 = advBlock('zh', 41, [
     "fángzi"
    ],
    [
-    "綁",
+    "绑",
     "to tie",
     "v",
     "bǎng"
    ],
    [
-    "廁所",
+    "厕所",
     "toilet",
     "n",
     "cèsuǒ"
@@ -771,8 +771,8 @@ export const EXT_ADV_ZH_2 = advBlock('zh', 41, [
    "body": [
     "For a polite request, put **请您** before the verb: **请您原谅。** means Please forgive me. The longer **能否请您给我看一下您的护照？** asks Will you show me your passport, please?",
     "To offer help, use **为您**: **让我为您做这件事！** means Let me do that for you. Here 您 follows 为.",
-    "The possessive with 您 is **您的** (your passport) in the passport sentence. With a friend it is **你的**: **你的房子有幾個廁所？** means How many toilets does your building have?",
-    "A friend hears plain requests with 你: **你能把我綁起來嗎？** (Can you tie me up?). A stranger hears **您不会受罚。** (You won't be punished)."
+    "The possessive with 您 is **您的** (your passport) in the passport sentence. With a friend it is **你的**: **你的房子有几个厕所？** means How many toilets does your building have?",
+    "A friend hears plain requests with 你: **你能把我绑起来吗？** (Can you tie me up?). A stranger hears **您不会受罚。** (You won't be punished)."
    ],
    "ex": [
     [
@@ -792,11 +792,11 @@ export const EXT_ADV_ZH_2 = advBlock('zh', 41, [
      "nín bú huì shòu fá — You won't be punished."
     ],
     [
-     "你的房子有幾個廁所？",
+     "你的房子有几个厕所？",
      "nǐ de fángzi yǒu jǐ ge cèsuǒ — How many toilets does your building have?"
     ],
     [
-     "你能把我綁起來嗎？",
+     "你能把我绑起来吗？",
      "nǐ néng bǎ wǒ bǎng qǐlái ma — Can you tie me up?"
     ]
    ],
@@ -828,13 +828,13 @@ export const EXT_ADV_ZH_2 = advBlock('zh', 41, [
     [
      "To a friend (informal), say in Mandarin Chinese: How many toilets does your building have?",
      [
-      "你的房子有幾個廁所？"
+      "你的房子有几个厕所？"
      ]
     ],
     [
      "To a friend (informal), say in Mandarin Chinese: Can you tie me up?",
      [
-      "你能把我綁起來嗎？"
+      "你能把我绑起来吗？"
      ]
     ]
    ]
@@ -864,12 +864,12 @@ export const EXT_ADV_ZH_2 = advBlock('zh', 41, [
     ],
     [
      "A",
-     "你的房子有幾個廁所？",
+     "你的房子有几个厕所？",
      "nǐ de fángzi yǒu jǐ ge cèsuǒ — How many toilets does your building have?"
     ],
     [
      "B",
-     "你能把我綁起來嗎？",
+     "你能把我绑起来吗？",
      "nǐ néng bǎ wǒ bǎng qǐlái ma — Can you tie me up?"
     ]
    ],
@@ -903,7 +903,7 @@ export const EXT_ADV_ZH_2 = advBlock('zh', 41, [
      "ràng wǒ wèi nín zuò zhè jiàn shì! nín bú huì shòu fá. — Let me do that for you. You won't be punished."
     ],
     [
-     "你的房子有幾個廁所？你能把我綁起來嗎？",
+     "你的房子有几个厕所？你能把我绑起来吗？",
      "nǐ de fángzi yǒu jǐ ge cèsuǒ? nǐ néng bǎ wǒ bǎng qǐlái ma? — How many toilets does your building have? Can you tie me up?"
     ]
    ],
@@ -977,11 +977,11 @@ export const EXT_ADV_ZH_2 = advBlock('zh', 41, [
      "Does not use 您的"
     ],
     "model": [
-     "你的房子有幾個廁所？",
+     "你的房子有几个厕所？",
      "nǐ de fángzi yǒu jǐ ge cèsuǒ — How many toilets does your building have?"
     ],
     "evidence": [
-     "你的房子有幾個廁所？",
+     "你的房子有几个厕所？",
      "nǐ de fángzi yǒu jǐ ge cèsuǒ — How many toilets does your building have?"
     ]
    }
@@ -1010,37 +1010,37 @@ export const EXT_ADV_ZH_2 = advBlock('zh', 41, [
     "túshūguǎn"
    ],
    [
-    "透過",
+    "透过",
     "through, via",
     "prep",
     "tòuguò"
    ],
    [
-    "手機",
+    "手机",
     "mobile phone",
     "n",
     "shǒujī"
    ],
    [
-    "電腦",
+    "电脑",
     "computer",
     "n",
     "diànnǎo"
    ],
    [
-    "傳輸",
+    "传输",
     "to transfer",
     "v",
     "chuánshū"
    ],
    [
-    "用戶",
+    "用户",
     "user",
     "n",
     "yònghù"
    ],
    [
-    "體驗",
+    "体验",
     "experience",
     "n",
     "tǐyàn"
@@ -1051,9 +1051,9 @@ export const EXT_ADV_ZH_2 = advBlock('zh', 41, [
    "summary": "您的这张照片是在北大图书馆照的吗？ asks a teacher a question with 您.",
    "body": [
     "In the passage with **林老师**, the student asks with 您: **您的这张照片是在北大图书馆照的吗？** (Is this picture of you taken in the Beijing University Library?).",
-    "A message to a user uses 您 too: **您如果透過 USB 將手機連接到電腦，則甚至可以傳輸檔案和照片。** Here 您 is followed by 如果.",
-    "The same sentence can hold both pronouns: **因為我們愛你，我們正在更新Tatoeba以便為您帶來更好的用戶體驗。** The affectionate clause uses 你, the update announcement uses 您.",
-    "In advice to a friend, 你 repeats: **如果你把你抱怨的时间用在练习篮球上，你或许早已不必抱怨。** and **打噴嚏是因為有人在想你。**"
+    "A message to a user uses 您 too: **您如果透过 USB 将手机连接到电脑，则甚至可以传输档案和照片。** Here 您 is followed by 如果.",
+    "The same sentence can hold both pronouns: **因为我们爱你，我们正在更新Tatoeba以便为您带来更好的用户体验。** The affectionate clause uses 你, the update announcement uses 您.",
+    "In advice to a friend, 你 repeats: **如果你把你抱怨的时间用在练习篮球上，你或许早已不必抱怨。** and **打喷嚏是因为有人在想你。**"
    ],
    "ex": [
     [
@@ -1061,11 +1061,11 @@ export const EXT_ADV_ZH_2 = advBlock('zh', 41, [
      "xiǎo dīng názhe yì zhāng zhàopiàn wèn lín lǎoshī: “nín de zhè zhāng zhàopiàn shì zài běidà túshūguǎn zhào de ma?” — Xiaoding asked Teacher Lin while holding a picture: \"Is this picture of you taken in the Beijing University Library?\""
     ],
     [
-     "您如果透過 USB 將手機連接到電腦，則甚至可以傳輸檔案和照片。",
+     "您如果透过 USB 将手机连接到电脑，则甚至可以传输档案和照片。",
      "nín rúguǒ tòuguò USB jiāng shǒujī liánjiē dào diànnǎo, zé shènzhì kěyǐ chuánshū dàng'àn hé zhàopiàn — If you connect your phone to your PC via USB, you can even transfer files and photos."
     ],
     [
-     "因為我們愛你，我們正在更新Tatoeba以便為您帶來更好的用戶體驗。看吧？我們愛你吧？",
+     "因为我们爱你，我们正在更新Tatoeba以便为您带来更好的用户体验。看吧？我们爱你吧？",
      "yīnwèi wǒmen ài nǐ, wǒmen zhèngzài gēngxīn Tatoeba yǐbiàn wèi nín dàilái gèng hǎo de yònghù tǐyàn. kàn ba? wǒmen ài nǐ ba? — Because we love you, we are updating Tatoeba to bring you a better user experience. See? We love you huh?"
     ],
     [
@@ -1073,7 +1073,7 @@ export const EXT_ADV_ZH_2 = advBlock('zh', 41, [
      "rúguǒ nǐ bǎ nǐ bàoyuàn de shíjiān yòng zài liànxí lánqiú shàng, nǐ huòxǔ zǎo yǐ bú bì bàoyuàn — If you used the time you spent complaining practicing your basketball, then maybe you would have stopped complaining a long time ago."
     ],
     [
-     "打噴嚏是因為有人在想你。",
+     "打喷嚏是因为有人在想你。",
      "dǎ pēntì shì yīnwèi yǒu rén zài xiǎng nǐ — When you sneeze, it means someone is thinking of you."
     ]
    ],
@@ -1087,13 +1087,13 @@ export const EXT_ADV_ZH_2 = advBlock('zh', 41, [
     [
      "To a user of your service (polite), say in Mandarin Chinese: If you connect your phone to your PC via USB, you can even transfer files and photos.",
      [
-      "您如果透過 USB 將手機連接到電腦，則甚至可以傳輸檔案和照片。"
+      "您如果透过 USB 将手机连接到电脑，则甚至可以传输档案和照片。"
      ]
     ],
     [
      "To a friend (informal), say in Mandarin Chinese: When you sneeze, it means someone is thinking of you.",
      [
-      "打噴嚏是因為有人在想你。"
+      "打喷嚏是因为有人在想你。"
      ]
     ],
     [
@@ -1129,7 +1129,7 @@ export const EXT_ADV_ZH_2 = advBlock('zh', 41, [
     ],
     [
      "A",
-     "您有圓珠筆嗎？",
+     "您有圆珠笔吗？",
      "nín yǒu yuánzhūbǐ ma — Do you have a ballpoint pen?"
     ],
     [
@@ -1165,11 +1165,11 @@ export const EXT_ADV_ZH_2 = advBlock('zh', 41, [
      "xiǎo dīng názhe yì zhāng zhàopiàn wèn lín lǎoshī: “nín de zhè zhāng zhàopiàn shì zài běidà túshūguǎn zhào de ma?” — Xiaoding asked Teacher Lin while holding a picture: \"Is this picture of you taken in the Beijing University Library?\""
     ],
     [
-     "您如果透過 USB 將手機連接到電腦，則甚至可以傳輸檔案和照片。",
+     "您如果透过 USB 将手机连接到电脑，则甚至可以传输档案和照片。",
      "nín rúguǒ tòuguò USB jiāng shǒujī liánjiē dào diànnǎo, zé shènzhì kěyǐ chuánshū dàng'àn hé zhàopiàn — If you connect your phone to your PC via USB, you can even transfer files and photos."
     ],
     [
-     "打噴嚏是因為有人在想你。",
+     "打喷嚏是因为有人在想你。",
      "dǎ pēntì shì yīnwèi yǒu rén zài xiǎng nǐ — When you sneeze, it means someone is thinking of you."
     ]
    ],
@@ -1213,11 +1213,11 @@ export const EXT_ADV_ZH_2 = advBlock('zh', 41, [
      "Mentions USB, phone and computer"
     ],
     "model": [
-     "您如果透過 USB 將手機連接到電腦，則甚至可以傳輸檔案和照片。",
+     "您如果透过 USB 将手机连接到电脑，则甚至可以传输档案和照片。",
      "nín rúguǒ tòuguò USB jiāng shǒujī liánjiē dào diànnǎo, zé shènzhì kěyǐ chuánshū dàng'àn hé zhàopiàn — If you connect your phone to your PC via USB, you can even transfer files and photos."
     ],
     "evidence": [
-     "您如果透過 USB 將手機連接到電腦，則甚至可以傳輸檔案和照片。",
+     "您如果透过 USB 将手机连接到电脑，则甚至可以传输档案和照片。",
      "nín rúguǒ tòuguò USB jiāng shǒujī liánjiē dào diànnǎo, zé shènzhì kěyǐ chuánshū dàng'àn hé zhàopiàn — If you connect your phone to your PC via USB, you can even transfer files and photos."
     ]
    },
@@ -1228,11 +1228,11 @@ export const EXT_ADV_ZH_2 = advBlock('zh', 41, [
      "Does not use 您"
     ],
     "model": [
-     "打噴嚏是因為有人在想你。",
+     "打喷嚏是因为有人在想你。",
      "dǎ pēntì shì yīnwèi yǒu rén zài xiǎng nǐ — When you sneeze, it means someone is thinking of you."
     ],
     "evidence": [
-     "打噴嚏是因為有人在想你。",
+     "打喷嚏是因为有人在想你。",
      "dǎ pēntì shì yīnwèi yǒu rén zài xiǎng nǐ — When you sneeze, it means someone is thinking of you."
     ]
    }

@@ -540,7 +540,7 @@ export const EXT_ADV_DE_4 = advBlock('de', 41, [
    ]
   },
   "writing": {
-   "prompt": "Write a short message (80 to 150 words) to a friend about a film or a new place: say how you feel, what you think of it with finden, and what you like with gefallen.",
+   "prompt": "Write a short message (6–8 sentences) to a friend about a film or a new place: say how you feel, what you think of it with finden, and what you like with gefallen.",
    "sub": "Uses sein + feeling adjective; at least one finden + adjective opinion; at least one gefällt mir / gefällt dir; one froh, dass clause.",
    "use": [
     "traurig",
@@ -548,7 +548,7 @@ export const EXT_ADV_DE_4 = advBlock('de', 41, [
     "gefällt mir"
    ],
    "model": [
-    "Ich lebe jetzt hier und ich bin sehr glücklich. Mir gefällt es hier. Ich finde die Leute nett und die Schule toll. Nur mein Bruder ist nicht hier, und das finde ich traurig. Ich bin froh, dass du bald kommst. Wie gefällt dir deine neue Schule?",
+    "Hallo Anna, ich wohne jetzt in Hamburg und bin sehr glücklich. Die Stadt gefällt mir gut, und die Leute sind nett. Am Samstag war ich mit Tom am Hafen, das war schön. Ich finde meine neue Schule toll, aber die Hausaufgaben finde ich schwer. Nur mein Bruder ist nicht hier, und deshalb bin ich manchmal traurig. Ich bin froh, dass du bald kommst. Wie gefällt dir deine neue Wohnung?",
     "Pairs feelings with sein, opinions with finden + adjective and liking with gefällt mir; closes with a question using gefallen."
    ]
   }
@@ -822,8 +822,8 @@ export const EXT_ADV_DE_4 = advBlock('de', 41, [
     "jemals"
    ],
    "model": [
-    "Ich habe schon einmal in einer großen Stadt gelebt und ich habe schon einmal eine Pizza gebacken. Ich habe Tom einmal getroffen, aber ich habe ihn noch nie in Jeans gesehen. Ein Bankkonto habe ich noch nicht eröffnet. Und du? Hast du jemals einen Autounfall gesehen?",
-    "Mixes haben and sein in the Perfekt, places schon einmal / noch nie / noch nicht after the subject or object, and ends with a jemals question."
+    "Ich habe schon einmal in einer großen Stadt gelebt, und ich bin schon einmal allein nach Italien gereist. Dort habe ich zum ersten Mal selbst eine Pizza gebacken. Aber ich bin noch nie geflogen, weil ich ein bisschen Angst davor habe. Den Führerschein habe ich auch noch nicht gemacht, aber nächstes Jahr fange ich damit an. Außerdem habe ich noch nie im Meer gebadet, obwohl ich sehr gern schwimme. Und du? Bist du jemals allein in ein anderes Land gereist?",
+    "Mixes haben and sein in the Perfekt, keeps schon einmal, noch nie and noch nicht between the auxiliary and the participle, and ends with a jemals question."
    ]
   }
  },
@@ -1096,8 +1096,8 @@ export const EXT_ADV_DE_4 = advBlock('de', 41, [
     "da"
    ],
    "model": [
-    "Gestern bin ich zu spät zur Arbeit gekommen. Ich hatte verschlafen, deswegen habe ich den Bus verpasst. Ich nahm mir ein Taxi, da der Bus Verspätung hatte. Das Taxi kam aber auch nicht schnell, denn es gab einen Stau in der Stadt. Da ich mein Telefon zu Hause vergessen hatte, konnte ich niemanden anrufen. Daher war ich eine Stunde zu spät.",
-    "Three cause and effect links with three different connectors; verb second after deswegen and daher, unchanged after denn, final after da."
+    "Gestern bin ich zu spät zur Arbeit gekommen. Ich hatte verschlafen, deswegen habe ich den Bus verpasst. Da der nächste Bus Verspätung hatte, nahm ich mir ein Taxi. Das Taxi war aber auch nicht schneller, denn es gab einen Stau in der Stadt. Da ich mein Telefon zu Hause vergessen hatte, konnte ich niemanden anrufen. Daher war ich eine Stunde zu spät, und die Besprechung war schon vorbei. Ein Kollege hat mir später erzählt, was sie ohne mich besprochen hatten. Heute habe ich zwei Wecker gestellt und bin pünktlich gekommen. Mein Chef war zum Glück nicht böse, denn sonst bin ich immer pünktlich.",
+    "Each cause leads to the next, with four different connectors; verb second after deswegen and daher, unchanged order after denn, verb final after da."
    ]
   }
  },
@@ -1825,7 +1825,7 @@ export const EXT_ADV_DE_4 = advBlock('de', 41, [
    ]
   },
   "writing": {
-   "prompt": "Write a formal complaint e-mail (100 to 150 words) to a company about a late or damaged delivery: say what you ordered and when, what went wrong, what you expect them to do, and by when. Use the register of business correspondence (Sie, Ihnen) throughout.",
+   "prompt": "Write a formal complaint e-mail (100–130 words) to a company about a late or damaged delivery: say what you ordered and when, what went wrong, what you expect them to do, and by when. Use the register of business correspondence (Sie, Ihnen) throughout.",
    "sub": "Opens with a formal address and refers to the order with bezüglich; names the defect; one Konjunktiv II request (Ich wäre Ihnen dankbar, wenn …); a deadline with spätestens; closes with Mit freundlichen Grüßen.",
    "use": [
     "einreichen",
@@ -1833,7 +1833,7 @@ export const EXT_ADV_DE_4 = advBlock('de', 41, [
     "spätestens"
    ],
    "model": [
-    "Guten Tag, ich schreibe Ihnen bezüglich meiner Bestellung vom 2. Mai. Die Ware ist beschädigt angekommen, und ich würde gerne eine Beschwerde einreichen. Ich wäre Ihnen dankbar, wenn Sie mir umgehend eine neue Lieferung schicken würden. Ich erwarte, spätestens am Montag von Ihnen zu hören. Vielen Dank im Voraus. Mit freundlichen Grüßen, Tom Müller",
+    "Sehr geehrte Damen und Herren, ich schreibe Ihnen bezüglich meiner Bestellung vom 2. Mai. Ich hatte bei Ihnen einen Schreibtisch und zwei Stühle bestellt, die innerhalb einer Woche geliefert werden sollten. Die Ware ist jedoch erst gestern angekommen, und der Tisch ist stark beschädigt. Außerdem fehlt einer der beiden Stühle. Daher möchte ich hiermit eine Beschwerde einreichen. Ich wäre Ihnen dankbar, wenn Sie mir umgehend einen neuen Tisch und den fehlenden Stuhl schicken und den beschädigten Tisch kostenlos abholen würden. Bitte teilen Sie mir bis spätestens Freitag mit, wann ich mit der Lieferung rechnen kann. Sollte dies nicht möglich sein, erwarte ich, dass Sie mir den vollen Preis erstatten. Fotos des Schadens finden Sie im Anhang. Mit freundlichen Grüßen, Tom Müller",
     "Keeps Sie and Ihnen throughout, refers to the order with bezüglich + genitive, files the complaint as a noun, requests with Konjunktiv II and sets a spätestens deadline."
    ]
   }

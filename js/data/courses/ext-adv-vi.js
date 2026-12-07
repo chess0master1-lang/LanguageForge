@@ -268,8 +268,8 @@ export const EXT_ADV_VI = advBlock('vi', 28, [
     "cuối cùng"
    ],
    "model": [
-    "Hôm qua là một ngày rất dài. Đầu tiên, tôi đã làm bài tập về nhà. Sau đó, tôi đã bắt gặp Mary đang nghỉ ăn trưa. Tôi đã vẫy tay, và chúng tôi đi uống cà phê. Cuối cùng, tôi về nhà rất muộn.",
-    "Each step has its own sequencing word, and đã marks every finished event."
+    "Hôm qua là một ngày rất dài, nhưng cũng là một ngày vui. Đầu tiên, tôi đã làm bài tập về nhà ở thư viện. Sau đó, tôi đã bắt gặp Mary đang nghỉ ăn trưa. Tôi đã vẫy tay, và chúng tôi đã đi uống cà phê. Mary nói rằng công ty của cô ấy đang cần người. Buổi chiều, tôi đã đến đó và nói chuyện với giám đốc. Cuối cùng, tôi đã có một công việc mới!",
+    "Đầu tiên, sau đó and cuối cùng order the story, buổi chiều marks one more step, and đã marks the finished events."
    ]
   }
  },
@@ -1086,8 +1086,8 @@ export const EXT_ADV_VI = advBlock('vi', 28, [
     "lời đề nghị"
    ],
    "model": [
-    "Năm ngoái, một công ty đã gửi cho tôi một lời đề nghị. Tôi đã không chấp nhận. Nếu tôi chấp nhận, giờ thì tôi đã có một công việc mới. Tôi hiểu ý của bố mẹ tôi, nhưng lúc đó tôi đã sợ. Ước gì tôi đã trả lời khác.",
-    "It contrasts what happened with an unreal alternative and ends with a wish."
+    "Năm ngoái, một công ty ở thành phố khác đã gửi cho tôi một lời đề nghị. Lương rất tốt, nhưng tôi không quen ai ở đó, nên tôi đã không chấp nhận. Nếu tôi chấp nhận, giờ thì tôi đã có một công việc mới và đã không phải làm việc đến khuya mỗi ngày. Bố mẹ khuyên tôi nên đi. Tôi hiểu ý của bố mẹ tôi, nhưng lúc đó tôi đã sợ. Ước gì tôi đã trả lời khác. Ước gì họ gọi cho tôi một lần nữa!",
+    "It contrasts what happened with an unreal alternative and ends with two wishes, one about the past and one about now."
    ]
   }
  },
@@ -1987,8 +1987,8 @@ export const EXT_ADV_VI = advBlock('vi', 28, [
     "văn hóa"
    ],
    "model": [
-    "Thưa các bạn, văn hóa là điều gì còn lại sau khi người ta đã quên tất cả những điều người ta đã học. Sách vở tựa như bầy ong, đem tinh hoa từ trí tuệ này sang trí tuệ khác. Chỉ những câu trả lời kéo theo nhiều câu hỏi khác mới là câu trả lời hay. Chúng ta không dừng học vì già đi; mà già đi vì ngừng học. Vì vậy, đừng bao giờ ngừng học.",
-    "It moves from a paradox to a simile, a restriction and a reversal, then closes with a direct appeal."
+    "Thưa thầy cô, thưa các bạn, trước hết, tôi xin chúc mừng những bạn được nhận giải thưởng hôm nay. Nhưng giải thưởng không phải là điểm kết thúc mà là một lời nhắc rằng con đường vẫn còn dài. Có người nói văn hóa là điều gì còn lại sau khi người ta đã quên tất cả những điều người ta đã học. Sách vở tựa như bầy ong, đem tinh hoa từ trí tuệ này sang trí tuệ khác. Chỉ những câu trả lời kéo theo nhiều câu hỏi khác mới là câu trả lời hay. Chúng ta không ngừng học vì già đi, mà già đi vì ngừng học. Vì vậy, tối nay, khi về đến nhà, các bạn hãy mở một cuốn sách mới. Đừng bao giờ ngừng học!",
+    "It congratulates the audience, moves from a paradox to a simile, a restriction and a reversal, then closes with a direct appeal."
    ]
   }
  }

@@ -9,8 +9,8 @@ export const EXT_ADV_GU_3 = advBlock('gu', 36, [
   "title": "Informal and polite register under pressure: friend, stranger and interview",
   "goal": "Choose between the informal તું / તને forms for a friend and the polite તમે / તમને forms for strangers and interviewees, and switch between them within one task.",
   "can": [
-   "Ask a friend તારુ નામ શું છે? and a stranger તમારુ નામ શું છે?",
-   "Use the informal તને (હું તને પ્રેમ કરુ છુ) against the polite તમને (કેટલાક બાળકો તમને વાર્તા કહેશે)",
+   "Ask a friend તારું નામ શું છે? and a stranger તમારું નામ શું છે?",
+   "Use the informal તને (હું તને પ્રેમ કરું છું) against the polite તમને (કેટલાક બાળકો તમને વાર્તા કહેશે)",
    "Ask a longer polite question such as તમે નાના હતા ત્યારે …? and switch within one task"
   ],
   "words": [
@@ -35,7 +35,7 @@ export const EXT_ADV_GU_3 = advBlock('gu', 36, [
     "n"
    ],
    [
-    "કરુ",
+    "કરું",
     "I do",
     "v"
    ],
@@ -77,20 +77,20 @@ export const EXT_ADV_GU_3 = advBlock('gu', 36, [
   ],
   "grammar": {
    "title": "Informal તું and polite તમે in longer sentences",
-   "summary": "A friend gets તારુ નામ શું છે? and હું તને પ્રેમ કરુ છુ.; a stranger or interviewee gets તમારુ નામ શું છે? and તમે નાના હતા ત્યારે … કેવો હતો?",
+   "summary": "A friend gets તારું નામ શું છે? and હું તને પ્રેમ કરું છું.; a stranger or interviewee gets તમારું નામ શું છે? and તમે નાના હતા ત્યારે … કેવો હતો?",
    "body": [
-    "The course teaches the pair **તું / તારુ / તારી** for one person you know and **તમે / તમારુ / તમારી** for the polite 'you'. With a friend: **તારુ નામ શું છે?** and **તુ ક્યાં રહે છે?** With a stranger: **તમારુ નામ શું છે?** and **તમે તુર્કીમાં ક્યાં રહો છો?** The verb changes too: **રહે છે** against **રહો છો**.",
-    "The pair also shows in the object. In **હું તને પ્રેમ કરુ છુ.** (I love you) and **ખુબ દિલગીર છું, હું તને વધુ નહિ કહું.** (I'm sorry I can't tell you more) the sentence has **તને**, while **થોડા પૈસા માટે કેટલાક બાળકો તમને વાર્તા કહેશે.** (For a few pennies some children will tell you the story) has **તમને**. Both mean 'you'.",
-    "A harder, more formal question stays in the polite register throughout: **તમે નાના હતા ત્યારે તમારા પિતા સાથે તમારો સંબંધ કેવો હતો?** (What was your relationship with your father like when you were a kid?). Here **તમે**, **તમારા** and **તમારો** all stay polite. Compare **તું સારો સહોદર છો.** (informal, to one person) with **તમે સારા ભાઈ-બહેન છો.** (polite).",
+    "The course teaches the pair **તું / તારું / તારી** for one person you know and **તમે / તમારું / તમારી** for the polite 'you'. With a friend: **તારું નામ શું છે?** and **તું ક્યાં રહે છે?** With a stranger: **તમારું નામ શું છે?** and **તમે તુર્કીમાં ક્યાં રહો છો?** The verb changes too: **રહે છે** against **રહો છો**.",
+    "The pair also shows in the object. In **હું તને પ્રેમ કરું છું.** (I love you) and **ખૂબ દિલગીર છું, હું તને વધુ નહીં કહી શકું.** (I'm sorry I can't tell you more) the sentence has **તને**, while **થોડા પૈસા માટે કેટલાક બાળકો તમને વાર્તા કહેશે.** (For a few pennies some children will tell you the story) has **તમને**. Both mean 'you'.",
+    "A harder, more formal question stays in the polite register throughout: **તમે નાના હતા ત્યારે તમારા પિતા સાથે તમારો સંબંધ કેવો હતો?** (What was your relationship with your father like when you were a kid?). Here **તમે**, **તમારા** and **તમારો** all stay polite. Compare **તું સારો સહોદર છે.** (informal, to one person) with **તમે સારા ભાઈ-બહેન છો.** (polite).",
     "In one task you may turn from one listener to another: ask the friend with **તું / તારી**, the interviewee with **તમે / તમારી**. Use the informal forms only with friends and family; with strangers, older people and in interviews use the polite forms."
    ],
    "ex": [
     [
-     "તારુ નામ શું છે?",
+     "તારું નામ શું છે?",
      "What is your name? (informal, to a friend)"
     ],
     [
-     "તમારુ નામ શું છે?",
+     "તમારું નામ શું છે?",
      "What is your name? (polite)"
     ],
     [
@@ -98,7 +98,7 @@ export const EXT_ADV_GU_3 = advBlock('gu', 36, [
      "Where in Turkey do you live? (polite)"
     ],
     [
-     "હું તને પ્રેમ કરુ છુ.",
+     "હું તને પ્રેમ કરું છું.",
      "I love you. (informal object તને)"
     ],
     [
@@ -114,13 +114,13 @@ export const EXT_ADV_GU_3 = advBlock('gu', 36, [
     [
      "Ask a friend: What is your name?",
      [
-      "તારુ નામ શું છે?"
+      "તારું નામ શું છે?"
      ]
     ],
     [
      "Ask a stranger: What is your name?",
      [
-      "તમારુ નામ શું છે?"
+      "તમારું નામ શું છે?"
      ]
     ],
     [
@@ -132,7 +132,7 @@ export const EXT_ADV_GU_3 = advBlock('gu', 36, [
     [
      "Say informally: I love you.",
      [
-      "હું તને પ્રેમ કરુ છુ."
+      "હું તને પ્રેમ કરું છું."
      ]
     ],
     [
@@ -154,17 +154,17 @@ export const EXT_ADV_GU_3 = advBlock('gu', 36, [
    "lines": [
     [
      "A",
-     "તારુ નામ શું છે?",
+     "તારું નામ શું છે?",
      "What is your name? (informal, to a friend)"
     ],
     [
      "B",
-     "તું સારો સહોદર છો.",
+     "તું સારો સહોદર છે.",
      "You're a good sibling. (informal, to one person)"
     ],
     [
      "A",
-     "તમારુ નામ શું છે?",
+     "તમારું નામ શું છે?",
      "What is your name? (polite)"
     ],
     [
@@ -174,7 +174,7 @@ export const EXT_ADV_GU_3 = advBlock('gu', 36, [
     ],
     [
      "A",
-     "તારી ઉમર કેટલી છે?",
+     "તારી ઉંમર કેટલી છે?",
      "What is your age? (informal)"
     ],
     [
@@ -187,14 +187,14 @@ export const EXT_ADV_GU_3 = advBlock('gu', 36, [
     {
      "q": "Which line is a polite question about a person's name?",
      "a": [
-      "તમારુ નામ શું છે?",
+      "તમારું નામ શું છે?",
       "What is your name (polite)"
      ]
     },
     {
      "q": "Which line is informal and says 'You're a good sibling'?",
      "a": [
-      "તું સારો સહોદર છો",
+      "તું સારો સહોદર છે",
       "the one with તું"
      ]
     }
@@ -205,11 +205,11 @@ export const EXT_ADV_GU_3 = advBlock('gu', 36, [
    "kind": "Article",
    "paras": [
     [
-     "તારુ નામ શું છે? તુ ક્યાં રહે છે?",
+     "તારું નામ શું છે? તું ક્યાં રહે છે?",
      "What is your name? (informal, to a friend) Where do you live? (informal)"
     ],
     [
-     "તમારુ નામ શું છે? તમે તુર્કીમાં ક્યાં રહો છો?",
+     "તમારું નામ શું છે? તમે તુર્કીમાં ક્યાં રહો છો?",
      "What is your name? (polite) Where in Turkey do you live? (polite)"
     ],
     [
@@ -233,45 +233,45 @@ export const EXT_ADV_GU_3 = advBlock('gu', 36, [
    ]
   },
   "writing": {
-   "prompt": "Write a short scene with two parts. First ask a friend his name, his age and how you love him, using the informal forms. Then ask an interviewee politely where she lives and where her school is. Keep the two registers apart.",
-   "sub": "A good answer uses તારુ, તારી and તને for the friend and તમારુ, તમે and તમારી for the interviewee.",
+   "prompt": "Write a scene (120–150 words) with two parts. First ask a friend his name and his age and tell him that you love him, using the informal forms. Then ask an interviewee politely where she lives and where her school is. Keep the two registers apart.",
+   "sub": "A good answer uses તારું, તારી and તને for the friend and તમારું, તમે and તમારી for the interviewee.",
    "use": [
     "તને",
     "પ્રેમ"
    ],
    "model": [
-    "તારુ નામ શું છે? તારી ઉમર કેટલી છે? હું તને પ્રેમ કરુ છુ. તમે તુર્કીમાં ક્યાં રહો છો? તમારી શાળા ક્યાં છે?",
-    "The model keeps the friend informal with તારુ, તારી and તને and the interviewee polite with તમે and તમારી."
+    "1) ચાલ, આપણે એક રમત રમીએ. હું સવાલ પૂછીશ અને તું જવાબ આપજે. તારું નામ શું છે? મને ખબર છે, પણ તારે કહેવું પડશે! તારી ઉંમર કેટલી છે? તને શું ગમે છે, ક્રિકેટ કે ફૂટબોલ? તારો સૌથી સારો મિત્ર કોણ છે? હું? વાહ! હું પણ તને ખૂબ પ્રેમ કરું છું. હવે જા, હાથ ધોઈ આવ, પછી આપણે સાથે જમીશું. 2) નમસ્તે, બહેન. આવો, બેસો. તમે અમારા માટે સમય કાઢ્યો, તે માટે તમારો આભાર. તમે ક્યાં રહો છો? તમારી શાળા ક્યાં છે, અને તમે ત્યાં કેવી રીતે જાઓ છો? તમે કેટલા વર્ષથી બાળકોને ભણાવો છો? મેં સાંભળ્યું છે કે તમે શાળામાં એક નાનું પુસ્તકાલય શરૂ કર્યું છે. તમને આ વિચાર ક્યાંથી આવ્યો? માફ કરજો, મને તમારો જવાબ બરાબર સંભળાયો નહીં. કૃપા કરીને ફરીથી કહેશો? ઉતાવળ કરવાની જરૂર નથી; શાંતિથી વિચારીને જવાબ આપો. અંતે, તમે અમારા વાચકોને શું કહેવા માંગો છો?",
+    "A game with a young friend stays informal (તું, તારું, તારી, તને, plain commands જા and આવ); the interview with a teacher stays polite (તમે, તમારી, આવો, કહેશો?). The standard spellings are તારું and તમારું, often written તારું and તમારું."
    ]
   },
   "situations": [
    {
     "prompt": "You meet a school friend and ask what his name is. Use the informal form.",
     "criteria": [
-     "Uses તારુ",
+     "Uses તારું",
      "Uses informal તું forms"
     ],
     "model": [
-     "તારુ નામ શું છે?",
+     "તારું નામ શું છે?",
      "What is your name? (informal, to a friend)"
     ],
     "evidence": [
-     "તારુ નામ શું છે?",
+     "તારું નામ શું છે?",
      "What is your name? (informal, to a friend)"
     ]
    },
    {
     "prompt": "You interview an older stranger and ask politely what her name is.",
     "criteria": [
-     "Uses તમારુ",
+     "Uses તમારું",
      "Uses polite તમે forms"
     ],
     "model": [
-     "તમારુ નામ શું છે?",
+     "તમારું નામ શું છે?",
      "What is your name? (polite)"
     ],
     "evidence": [
-     "તમારુ નામ શું છે?",
+     "તમારું નામ શું છે?",
      "What is your name? (polite)"
     ]
    },
@@ -294,16 +294,16 @@ export const EXT_ADV_GU_3 = advBlock('gu', 36, [
    {
     "prompt": "You speak first to a friend, then to a stranger. Ask the friend informally where he lives, then ask the stranger politely where in Turkey she lives.",
     "criteria": [
-     "Uses તુ ક્યાં રહે છે for the friend",
+     "Uses તું ક્યાં રહે છે for the friend",
      "Uses તમે … રહો છો for the stranger",
      "Switches register inside one task"
     ],
     "model": [
-     "તુ ક્યાં રહે છે? તમે તુર્કીમાં ક્યાં રહો છો?",
+     "તું ક્યાં રહે છે? તમે તુર્કીમાં ક્યાં રહો છો?",
      "Where do you live? (informal) Where in Turkey do you live? (polite)"
     ],
     "evidence": [
-     "તુ ક્યાં રહે છે? તમે તુર્કીમાં ક્યાં રહો છો?",
+     "તું ક્યાં રહે છે? તમે તુર્કીમાં ક્યાં રહો છો?",
      "Where do you live? (informal) Where in Turkey do you live? (polite)"
     ]
    }

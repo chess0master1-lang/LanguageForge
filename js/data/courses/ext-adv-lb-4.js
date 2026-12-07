@@ -1078,7 +1078,7 @@ export const EXT_ADV_LB_4 = advBlock('lb', 36, [
     "wannechgelift"
    ],
    "model": [
-    "Gudde Moien, ech hunn eng Fro. Wéini kann ech d'Autoen ofhuelen? Kéint Dir de Präis widderhuelen, wannechgelift? Villmools Merci am Viraus! Moien Tom, kéints du muer Mëtsche matbréngen? Merci a bis geschwënn!",
+    "Gudde Moien, ech hunn eng Fro. Mäin Auto ass zanter gëschter bei Iech. Wéini kann ech en ofhuelen? Kéint Dir och de Präis widderhuelen, wannechgelift? Ech hunn en net gutt verstanen. Villmools Merci am Viraus! Moien Tom, mir hu muer de Moien eng Reunioun. Kéints du wannechgelift Mëtsche matbréngen? Mir si fënnef Leit. Ech bréngen de Kaffi mat. Hues du keng Zäit? Da ruff mech haut den Owend un. Da kafen ech selwer eppes um Wee. Merci a bis geschwënn!",
     "The garage is addressed with kéint Dir, the colleague with kéints du."
    ]
   },
@@ -1352,7 +1352,7 @@ export const EXT_ADV_LB_4 = advBlock('lb', 36, [
     "lues"
    ],
    "model": [
-    "Am Musée sinn dacks interessant Expoen. Et gëtt empfuel, e puer Deeg am Viraus en Ticket ze kafen. Dir sollt eng gülteg Identitéitskaart bei Iech hunn. Ier een iwwer d'Strooss geet, kuckt ee fir d'éischt no lénks an dann no riets. Moien Tom, komm mam Bus! Du fiers ze séier. Du muss méi lues fueren!",
+    "De Musée ass all Dag vun zéng bis fënnef Auer op. Et gëtt empfuel, e puer Deeg am Viraus en Ticket ze kafen. Wann Dir Student sidd, sollt Dir eng gülteg Kaart bei Iech hunn. Am Musée soll een net iessen an net ze haart schwätzen. Mir wënschen Iech e schéine Besuch! Moien Tom, komm mam Bus, well et hei keng Parkplaz gëtt! Wann dat net geet, muss du lues fueren, well d'Strooss ganz kleng ass. Kaf keen Ticket, ech hu schonn ee fir dech. Bis muer!",
     "The notice stays impersonal or uses Dir; the last lines change completely to du."
    ]
   },
@@ -2637,7 +2637,7 @@ export const EXT_ADV_LB_4 = advBlock('lb', 36, [
    ]
   },
   "writing": {
-   "prompt": "You manage a post office. Write a short formal report (80–150 words) on a complaint: what residents said they had not received, what your colleague replied, and what you will do.",
+   "prompt": "You manage a post office. Write a short formal report (100–130 words) on a complaint: what residents said they had not received, what your colleague replied, and what you will do.",
    "sub": "Reports claims with hätt, wier or géif, and keeps the ordinary verb form for what is certain.",
    "use": [
     "beschwéieren",
@@ -2645,8 +2645,8 @@ export const EXT_ADV_LB_4 = advBlock('lb', 36, [
     "reegelméisseg"
    ],
    "model": [
-    "De Problem ass den 1. Januar ugaang. Dose vun Awunner hunn ugefaangen, sech ze beschwéieren, datt se hir traditionell a reegelméisseg Neijooschkaarten net kritt hätten. Eng Fra sot, si hätt keng Kaart kritt. Mäi Kolleg huet gesot, dat wier net schlëmm. Mir mussen erausfannen, wou d'Kaarte sinn. Mir entschëllegen eis fir d'Verspéidung.",
-    "Claims stand in the conditional; the date, the plan and the apology stand in the ordinary form."
+    "De Problem ass den 1. Januar ugaang. Dose vun Awunner hunn ugefaangen, sech bei eiser Postfilial ze beschwéieren, datt se hir traditionell a reegelméisseg Neijooschkaarten net kritt hätten. Eng Fra sot, si hätt keng eenzeg Kaart kritt, obwuel hir Schwëster all Joer eng schécke géif. E Mann huet gesot, hien hätt zweemol ugeruff, mee et wier keen do gewiescht. Mäi Kolleg huet geäntwert, dat wier net schlëmm an d'Kaarte géife geschwënn kommen. Dës Äntwert war net richteg. Mir mussen elo erausfannen, wou d'Kaarte sinn. Ech schwätzen haut mat de Bréifdréier. Duerno ruffen ech all Awunner un, déi sech beschwéiert hunn. Wa mir d'Kaarte fonnt hunn, gi se nach de selwechten Dag verdeelt. Mir entschëllegen eis fir d'Verspéidung.",
+    "Claims stand in the conditional; the date, the plan and the apology stand in the ordinary form. The people and their statements are invented for the exercise."
    ]
   }
  },

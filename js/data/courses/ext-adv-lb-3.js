@@ -224,15 +224,15 @@ export const EXT_ADV_LB_3 = advBlock('lb', 35, [
    ]
   },
   "writing": {
-   "prompt": "Write four or five sentences for two travellers. First ask a friend where he was born and whether he has packed his suitcase, using du forms. Then ask someone you address formally the same questions with Dir forms, and offer help.",
+   "prompt": "Write what you say to two travellers (100–130 words in all). First ask a friend where he was born and whether he has packed his suitcase, using du forms. Then ask someone you address formally the same questions with Dir forms, and offer help.",
    "sub": "A good answer keeps du, bass, hues and däi for the friend, uses Dir, sidd, hutt and Äre for the formal listener, and does not mix the two.",
    "use": [
     "gebuer",
     "Koffer"
    ],
    "model": [
-    "Wou bass du gebuer? Hues du däi Koffer scho gepaakt? Wou sidd Dir gebuer? Hutt Dir Äre Koffer scho gepaak? Wéi kann ech Iech hëllefen?",
-    "It asks the same questions twice, first with du forms and then with the matching formal Dir forms."
+    "Moien Tom! Wéi geet et dir? Wouhi gees du? Wou bass du gebuer, zu Lëtzebuerg oder an der Belsch? Hues du däi Koffer scho gepaakt? Vergiess däi Pass net! Mäin Zuch fiert an zéng Minutten. Kënns du mat? Hues du Honger? Da kënne mir am Zuch eppes iessen. Gudde Moien, Madame Schneider! Wéi geet et Iech? Wouhi gitt Dir? Wou sidd Dir gebuer? Hutt Dir Äre Koffer scho gepaakt? Vergiesst wannechgelift Äre Pass net. Hutt Dir schonn en Ticket oder soll ech Iech ee kafen? Äre Bus ass nach net do, Dir hutt also nach Zäit. Wëllt Dir e Kaffi drénken? Wann Dir midd sidd, kann ech Äre Koffer droen. Wéi kann ech Iech soss nach hëllefen?",
+    "It asks the same questions twice, first with du forms and then with the matching formal Dir forms, and offers help only in the polite part."
    ]
   },
   "situations": [

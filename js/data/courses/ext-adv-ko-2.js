@@ -1140,7 +1140,7 @@ export const EXT_ADV_KO_2 = advBlock('ko', 37, [
    ]
   },
   "writing": {
-   "prompt": "Describe a short trip you took. Say where you went and why, how you travelled, how long it took and how long you stayed. At A2 aim for 50–90 words.",
+   "prompt": "Describe a short trip you took in 6 to 8 sentences. Say where you went and why, how you travelled, how long it took and how long you stayed.",
    "sub": "까지 and 걸리다 for the journey, 동안 for the stay and -(으)러 for the reason.",
    "use": [
     "기차",
@@ -1148,7 +1148,7 @@ export const EXT_ADV_KO_2 = advBlock('ko', 37, [
     "호텔"
    ],
    "model": [
-    "저는 지난 여름에 친구를 만나러 일본에 갔어요. 저는 기차를 타고 공항에 갔어요. 그리고 비행기를 타고 일본에 갔어요. 두 시간 걸렸어요. 우리는 일주일 동안 일본에 있었어요. 호텔이 아주 마음에 들었어요. 우리는 매일 시내에서 맛있는 음식을 먹었어요. 정말 재미있었어요. 다음에 또 가고 싶어요.",
+    "저는 지난 여름에 친구를 만나러 일본에 갔어요. 먼저 기차를 타고 공항까지 갔어요. 그리고 비행기를 탔어요. 공항에서 일본까지 두 시간 걸렸어요. 우리는 일주일 동안 호텔에 있었어요. 호텔이 아주 마음에 들었어요. 매일 시내에서 맛있는 음식을 먹었어요. 정말 재미있어서 다음에 또 가고 싶어요.",
     "The reason, the journey time and the length of the stay each get their own form."
    ]
   }
@@ -1403,8 +1403,8 @@ export const EXT_ADV_KO_2 = advBlock('ko', 37, [
     "처음 뵙겠습니다"
    ],
    "model": [
-    "처음 뵙겠습니다. 자기소개를 하겠습니다. 제 이름은 메리입니다. 저는 호주에서 왔습니다. 저는 회사원입니다. 일본어를 할 수 있습니다. 지금은 한국어를 배우고 있습니다. 한국어를 잘 못합니다. 천천히 말씀해 주십시오. 제 발음을 고쳐 주십시오. 저는 한국 음식과 한국 영화를 아주 좋아합니다. 최선을 다하겠습니다. 감사합니다.",
-    "Every sentence keeps the formal ending, and -겠습니다 marks the opening and the promise. The compact model can be expanded with more background."
+    "여러분, 안녕하십니까? 처음 뵙겠습니다. 저는 오늘부터 여러분과 함께 일하게 된 메리입니다. 잠깐 자기소개를 하겠습니다. 저는 호주에서 왔습니다. 대학에서 경제를 공부했고, 졸업 후에는 호주에서 삼 년 동안 회사원으로 일했습니다. 저는 영어와 일본어를 할 수 있습니다. 한국어는 작년부터 배우고 있지만 아직 잘 못합니다. 그래서 부탁이 하나 있습니다. 저와 이야기할 때는 조금 천천히 말씀해 주십시오. 그리고 제 발음이 틀리면 고쳐 주십시오. 저는 한국 음식과 한국 영화를 아주 좋아합니다. 이 근처에 좋은 식당이 있으면 저에게 알려 주십시오. 아직 모르는 것이 많지만 열심히 배우겠습니다. 여러분께 도움이 되는 동료가 되도록 최선을 다하겠습니다. 앞으로 잘 부탁드립니다. 감사합니다.",
+    "Every sentence keeps the formal ending, and -겠습니다 marks the opening and the promise."
    ]
   },
   "situations": [
@@ -2823,8 +2823,8 @@ export const EXT_ADV_KO_2 = advBlock('ko', 37, [
     "건강"
    ],
    "model": [
-    "안녕하세요? 저는 이 아파트에 살고 있습니다. 요즘 소음 때문에 잠을 잘 수가 없습니다. 소음 원인은 아직 모르겠습니다. 그 결과 저는 어제 회의에 갈 수 없었습니다. 수면 부족은 건강에 영향을 미칩니다. 저는 이 소음을 더 이상 참을 수 없습니다. 원인을 찾아 주십시오. 그리고 저에게 전화해 주십시오. 감사합니다.",
-    "The report moves from cause to result to request, and each step has its own signal. It is compact; add dates and details to reach the full length."
+    "안녕하세요? 저는 이 아파트 5층에 살고 있는 메리입니다. 밤에 들리는 소음 때문에 이 글을 씁니다. 소음은 지난 월요일 밤에 시작되었습니다. 그 후 매일 밤 새벽 두 시까지 큰 소리가 납니다. 소리는 위에서 들리는 것 같습니다. 그러나 6층에는 지금 아무도 살지 않습니다. 그래서 제 생각에는 지붕 위에 있는 오래된 기계가 원인일 것 같습니다. 이 소음으로 인해 저는 일주일 동안 잠을 제대로 잘 수가 없었습니다. 그 결과 어제는 늦게 일어나서 중요한 회의에 갈 수 없었습니다. 수면 부족은 건강에 나쁜 영향을 미칩니다. 저는 요즘 머리가 자주 아프고 일에 집중할 수가 없습니다. 옆집에 사는 사람도 같은 문제가 있다고 합니다. 이번 주 안에 소음의 원인을 찾아 주십시오. 저는 낮에 집에 없기 때문에 저녁 일곱 시 이후에 전화해 주시기 바랍니다. 감사합니다.",
+    "The report moves from the facts (dates and times) to the likely cause with 인 것 같습니다, the results with 으로 인해 and 그 결과, and one clear request with a time limit."
    ]
   }
  },
@@ -3070,8 +3070,8 @@ export const EXT_ADV_KO_2 = advBlock('ko', 37, [
     "답장"
    ],
    "model": [
-    "안녕하세요? 제 이름은 메리입니다. 저는 지난 주말에 호텔에 머물렀습니다. 방은 마음에 들었습니다. 그러나 소음 때문에 잠을 잘 수가 없었습니다. 저는 도움을 요청했습니다. 하지만 아무도 오지 않았습니다. 첨부파일을 확인해 주십시오. 조치를 취해 주십시오. 저는 일주일 내내 집에 있을 예정입니다. 답장을 기다리겠습니다. 나중에 이메일로 연락 바랍니다. 감사합니다.",
-    "The complaint keeps to facts, separates praise from criticism, and makes its requests in writing style. The compact model leaves room for dates and room numbers."
+    "안녕하십니까? 저는 지난 주말에 이 호텔에 머물렀던 메리입니다. 호텔에서 생긴 문제에 대해 말씀드릴 것이 있어서 이메일을 보냅니다. 저는 금요일 오후에 도착하여 이틀 동안 302호에 머물렀습니다. 방은 마음에 들었고 직원들은 친절했습니다. 그러나 이틀 모두 소음 때문에 잠을 잘 수가 없었습니다. 제 방 바로 아래에 있는 식당에서 새벽 세 시까지 시끄러운 음악 소리가 났습니다. 저는 밤 열두 시에 전화를 해서 도움을 요청했습니다. 직원이 곧 오겠다고 했지만, 아무도 오지 않았습니다. 다음 날 아침에 다른 방을 부탁했지만, 빈 방이 없다고 했습니다. 그 결과 저는 그날 오후 중요한 회의에 집중할 수 없었습니다. 같은 문제가 다시 생기지 않도록 필요한 조치를 취해 주십시오. 또한 제가 낸 돈의 절반을 돌려주시기 바랍니다. 그날 밤의 소리를 이메일과 함께 보내 드리니 첨부파일을 확인해 주십시오. 저는 이번 주 내내 집에 있을 예정입니다. 오전 아홉 시 이후에 전화나 이메일로 연락 바랍니다. 수요일까지 답장을 주시면 감사하겠습니다. 안녕히 계십시오. 메리 드림",
+    "The complaint keeps to facts with times and a room number, separates praise from criticism, and makes its requests with -아/어 주십시오 and -시기 바랍니다. The case is invented for the exercise."
    ]
   },
   "situations": [

@@ -281,8 +281,8 @@ export const EXT_ADV_FR = advBlock('fr', 33, [
     "sans"
    ],
    "model": [
-    "Salut Marie ! Si tu es en retard, on peut commencer sans toi. Si tu as faim, mange quelque chose avant de venir. Des tickets sont toujours disponibles si tu te dépêches. Je ne sais pas si Tom peut venir. Et s'il dit non ? Je vais voir s'il est là ce soir.",
-    "Every condition is si + present; the results move from pouvoir to an imperative to a present statement, and the last two lines show si as whether and Et si as What if."
+    "Salut Marie ! Le concert commence à huit heures. Si tu es en retard, on entrera sans toi, mais je te garderai une place. Si tu as faim, mange quelque chose avant de venir. Des tickets sont toujours disponibles si tu te dépêches. Je ne sais pas si Tom peut venir : il travaille souvent le samedi. Et s'il dit non ? Si tu veux, on peut inviter ta sœur. Après le concert, nous irons boire un verre près de la gare. À ce soir !",
+    "Every condition is si + present; the results move from a future (on entrera) to an imperative (mange) to a present, and je ne sais pas si and et s'il … ? show si as whether and as What if."
    ]
   }
  },
@@ -558,7 +558,7 @@ export const EXT_ADV_FR = advBlock('fr', 33, [
     "plus ou moins"
    ],
    "model": [
-    "Tom n'est pas au bureau ce matin. Ça doit être la grippe : il avait l'air fatigué hier. Il viendra peut-être cet après-midi. Peut-être devrions-nous parler à la patronne. Je suppose qu'elle dispose d'un plan. Je vais probablement commencer la réunion sans lui ; nous sommes plus ou moins prêts, et ce n'est pas nécessairement une mauvaise chose.",
+    "Il est dix heures et Tom n'est toujours pas au bureau. Il n'a même pas appelé. Ça doit être la grippe : il avait l'air fatigué hier. Il a peut-être éteint son téléphone pour dormir. Peut-être devrions-nous parler à la patronne. Je suppose qu'elle a un plan. Elle le connaît bien. S'il n'arrive pas avant onze heures, je vais probablement commencer la réunion sans lui ; nous sommes plus ou moins prêts. Son absence est gênante, mais ce n'est pas nécessairement une catastrophe.",
     "Moves from a firm deduction with devoir to softer guesses, uses peut-être in both positions, and closes with a graded judgement."
    ]
   }
@@ -814,7 +814,7 @@ export const EXT_ADV_FR = advBlock('fr', 33, [
    ]
   },
   "writing": {
-   "prompt": "Write 80–150 words reviewing a study or article you distrust: say what it seems to show, what it allegedly claims, where it is right in a sense, and where appearance differs from reality.",
+   "prompt": "Write 100–130 words reviewing a study or article you distrust: say what it seems to show, what it allegedly claims, where it is right in a sense, and where appearance differs from reality.",
    "sub": "A good answer uses il semble que + subjunctive, prétendument between auxiliary and participle, en un sens or dans un certain sens followed by mais, and the frame sembler … mais en vérité.",
    "use": [
     "prétendument",
@@ -822,8 +822,8 @@ export const EXT_ADV_FR = advBlock('fr', 33, [
     "la vérité"
    ],
    "model": [
-    "L'étude est partiale. Il semble que l'auteur connaisse déjà la vérité avant de commencer. Les chiffres ont l'air justes, et c'est vrai, en un sens. Mais l'entreprise a prétendument payé la recherche. Dans un certain sens, les critiques ont raison : ce n'est pas ce que l'on croit. L'auteur semble honnête mais il a en vérité une forte volonté de vendre.",
-    "Each sentence hedges differently: subjunctive after il semble que, prétendument in the verb slot, a concession with en un sens, and the appearance-versus-reality frame at the end."
+    "À première vue, cette étude sur le chocolat est convaincante. Elle a prétendument prouvé que deux carrés par jour rendent plus heureux. Les chiffres ont l'air justes et, en un sens, ils le sont, mais il semble que l'auteur connaisse la réponse avant de poser la question. Il n'a interrogé que quarante personnes, qui aimaient toutes le chocolat. De plus, la recherche aurait été payée par un fabricant, et l'article n'en dit pas un mot. Dans un certain sens, l'auteur a raison de rappeler que le plaisir compte, mais cela ne prouve rien sur la santé. Il semble chercher la vérité, mais en vérité il cherche surtout à vendre. Je ne parlerais pas de mensonge ; je dirais plutôt que l'étude est partiale.",
+    "Each claim is hedged differently: prétendument between auxiliary and participle, il semble que + subjunctive, a concession with en un sens … mais, the conditional aurait été payée for an unconfirmed report, and the appearance-versus-reality frame sembler … mais en vérité."
    ]
   }
  },
@@ -1357,8 +1357,8 @@ export const EXT_ADV_FR = advBlock('fr', 33, [
     "initialement"
    ],
    "model": [
-    "Le navire de 100 mètres était en chemin pour récupérer sa cargaison d'engrais habituelle. Les autorités redoutaient initialement qu'il ne déverse son carburant dans la mer, a déclaré le ministre. Lors de son discours le mois dernier, Adam Cuerden, directeur du port, a exprimé sa frustration quant aux décisions qui avaient été prises. Un ancien marin a affirmé que le capitaine « se comportait comme l'ami des autorités ». En outre, le capitaine a été placé en isolement après avoir été reconnu coupable de corruption.",
-    "Opens with the event, inverts the attribution, names an official with an appositive title, frames time with lors de and topic with quant aux, and quotes in guillemets."
+    "Un navire de 100 mètres s'est échoué mardi soir à l'entrée du port, alors qu'il était en chemin pour récupérer sa cargaison d'engrais habituelle. Les autorités redoutaient initialement qu'il ne déverse son carburant dans la mer, mais aucune fuite n'a été constatée, a déclaré le ministre des Transports. Lors de sa conférence de presse, Paul Martin, directeur du port, a exprimé sa frustration quant aux décisions qui avaient été prises malgré la tempête. « Ce navire n'aurait jamais dû essayer d'entrer dans le port », a-t-il affirmé. Quant au capitaine, il a été conduit à l'hôpital après avoir été secouru par hélicoptère. Le reste de l'équipage est sain et sauf. Une enquête a été ouverte, et le port restera fermé jusqu'à nouvel ordre.",
+    "Opens with the event, inverts the attribution (a déclaré le ministre), names an invented official with an appositive title, frames time with lors de and topic with quant aux and quant au, and quotes in guillemets."
    ]
   }
  },

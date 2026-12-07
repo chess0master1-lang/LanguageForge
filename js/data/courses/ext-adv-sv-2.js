@@ -193,7 +193,7 @@ export const EXT_ADV_SV_2 = advBlock('sv', 37, [
    ]
   },
   "writing": {
-   "prompt": "Write four or five short sentences about what you love, like and want. Use älskar, gillar, tycker om and vill ha. Write about 80 words if you can; short sentences are fine.",
+   "prompt": "Write 5–6 short sentences about what you love, like and want. Use älskar, gillar, tycker om and vill ha.",
    "sub": "A good answer uses älskar, gillar, tycker om or vill ha with a clear object each time.",
    "use": [
     "älskar",
@@ -201,7 +201,7 @@ export const EXT_ADV_SV_2 = advBlock('sv', 37, [
     "vill ha"
    ],
    "model": [
-    "Jag älskar dig. Jag gillar hundar. Jag gillar jazz. Jag tycker om vin. Jag vill ha vin.",
+    "Jag älskar min familj. Jag gillar hundar. Min syster gillar katter. Vi tycker om musik. Jag vill ha en hund. Min syster vill ha två katter.",
     "Each sentence uses a verb from the unit and a simple object."
    ]
   }
@@ -434,7 +434,7 @@ export const EXT_ADV_SV_2 = advBlock('sv', 37, [
    ]
   },
   "writing": {
-   "prompt": "Write a short exchange for a visit to an office. Ask a stranger for the toilet, ask to talk to a person by title, and write the notice for visitors. Aim for about 80 words; short sentences are fine.",
+   "prompt": "Write a short exchange for a visit to an office (6–8 sentences). Ask a stranger for the toilet, ask to talk to a person by title, and write the notice for visitors.",
    "sub": "A good answer uses ursäkta for the stranger, a title with a polite request, and vänligen on the notice.",
    "use": [
     "ursäkta",
@@ -442,7 +442,7 @@ export const EXT_ADV_SV_2 = advBlock('sv', 37, [
     "varsågod"
    ],
    "model": [
-    "Ursäkta, finns det en toalett i närheten? Skulle jag kunna få tala med fröken Brown? Vänligen uppge ditt namn. Varsågod och sitt ner. Förlåt, jag missförstod.",
+    "– Ursäkta, finns det en toalett i närheten? – Ja, den ligger till höger, bredvid hissen. – Tack! Skulle jag kunna få tala med doktor Lind? – Ja, hon kommer snart. Varsågod och sitt ner så länge. På skylten: Vänligen skriv ditt namn i besöksboken.",
     "The model uses ursäkta, a title, vänligen and varsågod, each in its own situation."
    ]
   },
@@ -719,8 +719,8 @@ export const EXT_ADV_SV_2 = advBlock('sv', 37, [
     "lika"
    ],
    "model": [
-    "Jag önskar att jag hade en bil. Jag önskar att alla gillade mig. Jag önskar att jag var lika lång som Tom. Jag önskar att det vore så enkelt. Vi önskar dig lycka till.",
-    "The model uses att with hade, gillade, var and vore, then a wish for someone else."
+    "Hej Sara! Nu sitter jag på bussen igen, och den är sen som vanligt. Jag önskar att jag hade en bil, men det är för dyrt. Jag önskar också att jag bodde närmare dig, så att vi kunde träffas oftare. På jobbet har vi fått en ny chef, och jag önskar att jag var lika lugn som hon. Ibland önskar jag att jag vore modig nog att byta jobb, precis som du. Men det är inte så enkelt. Jag önskar dig lycka till på din första dag i morgon!",
+    "The model uses att with hade, bodde, var and vore for what is not true, gives each wish a reason or a setting, and ends with önska + person for a real good wish."
    ]
   }
  },
@@ -920,15 +920,15 @@ export const EXT_ADV_SV_2 = advBlock('sv', 37, [
    ]
   },
   "writing": {
-   "prompt": "Write five sentences that use emphasis. Use endast då or det var inte förrän … som for time, one det var … som sentence, and two warnings with aldrig. Aim for about 80 words.",
+   "prompt": "Write a short story with a moral (100–130 words) that uses emphasis. Use endast då or det var inte förrän … som for time, one det var … som sentence, and two warnings with aldrig.",
    "sub": "A good answer fronts the time word, keeps the verb before the subject, and puts aldrig after the command verb.",
    "use": [
     "endast",
     "förrän"
    ],
    "model": [
-    "Endast då förstod jag vad han menade. Det var inte förrän i går som jag nåddes av nyheten. Det var hans bil, inte min, som gick sönder igår. Ljug aldrig igen. Vänd aldrig ryggen mot Tom.",
-    "The model fronts the time, uses the som frame once and ends with two aldrig commands."
+    "I våras köpte jag en bil av en granne. Han sa att den var i perfekt skick, men att jag måste bestämma mig samma dag. Priset var lågt, så jag ställde inga frågor. Allt gick bra i två månader. Det var inte förrän i juli, mitt på motorvägen, som motorn plötsligt dog. På verkstaden berättade de att bilen hade varit med om en allvarlig olycka. Endast då förstod jag varför grannen hade haft så bråttom. Det var hans lögn, inte min otur, som kostade mig tjugo tusen kronor. Två saker har jag lärt mig av detta. Köp aldrig en bil utan att låta en mekaniker titta på den. Och lita aldrig på någon som inte ger dig tid att tänka.",
+    "The model fronts the time (endast då förstod jag), uses the som frame for a time and for a cause, and ends with two aldrig commands."
    ]
   }
  }

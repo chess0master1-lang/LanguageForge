@@ -222,14 +222,14 @@ export const EXT_ADV_UR_3 = advBlock('ur', 39, [
    ]
   },
   "writing": {
-   "prompt": "Write four to six sentences: ask a friend whether they are all right and who they are going with (تم), then ask a respected person whether they could elaborate and ask them politely to wait (آپ).",
+   "prompt": "Write two short parts (120–150 words in all): ask a friend whether they are all right and who they are going with (تم), then ask a respected person whether they could elaborate and ask them politely to wait (آپ).",
    "sub": "Friend part uses تم and ہو; respected-person part uses آپ, ہیں and a polite command; no mixing.",
    "use": [
     "تفصیل"
    ],
    "model": [
-    "کیا تم ٹھیک ہو؟ تم کس کے ساتھ جا رہے ہو؟ آپ ذرا تفصیل میں جا سکتی ہیں؟ برائے مہربانی ان کی واپسی تک انتظار فرمائیے۔",
-    "kyā tum ṭhīk ho? tum kis ke sāth jā rahe ho? āp zarā tafṣīl mẽ jā saktī haĩ? barāe mehrbānī un kī vāpsī tak intizār farmāiye. — Are you all right? Who are you going with? Could you please elaborate? Please wait till he comes back. (The model gives the friend تم forms and the respected person آپ forms)"
+    "1) سارہ، کیا تم ٹھیک ہو؟ کل تم کلاس میں نہیں آئیں اور تمہارا فون بھی بند تھا، اس لیے میں پریشان ہو گئی۔ میں نے سنا ہے کہ تم جمعہ کو لاہور جا رہی ہو۔ تم کس کے ساتھ جا رہی ہو؟ اگر تم اکیلی ہو تو مجھے بتاؤ، میں بھی تمہارے ساتھ چلوں گی۔ اپنا خیال رکھو اور مجھے فون کرو۔\n2) السلام علیکم، پروفیسر صاحبہ۔ آپ نے کل نئے منصوبے کے بارے میں بتایا تھا، لیکن ایک بات میری سمجھ میں نہیں آئی۔ کیا آپ ذرا تفصیل میں جا سکتی ہیں؟ میں جاننا چاہتی ہوں کہ ہمیں کام کب شروع کرنا ہے۔ ڈائریکٹر صاحب بھی آپ سے ملنا چاہتے ہیں، مگر وہ ابھی باہر گئے ہیں۔ برائے مہربانی ان کی واپسی تک انتظار فرمائیے۔ آپ یہاں بیٹھیے، میں آپ کے لیے چائے لاتی ہوں۔",
+    "1) Sara, are you all right? You did not come to class yesterday and your phone was off too, so I got worried. I have heard that you are going to Lahore on Friday. Who are you going with? If you are alone, tell me and I will go with you. Take care of yourself and call me. 2) Assalamu alaikum, Professor. Yesterday you told us about the new project, but there is one thing I did not understand. Could you elaborate a little? I would like to know when we have to start the work. The director also wants to meet you, but he has just gone out. Please wait till he comes back. Please sit here; I will bring you some tea. (The friend gets تم with ہو, بتاؤ, رکھو; the professor gets آپ with ہیں, فرمائیے, بیٹھیے.)"
    ]
   },
   "situations": [

@@ -198,15 +198,15 @@ export const EXT_ADV_UK_2 = advBlock('uk', 39, [
    ]
   },
   "writing": {
-   "prompt": "Write four or five short sentences about what you are not and never do. Use не before the word and ніколи не for never. About 80 words if you can; short sentences are fine.",
+   "prompt": "Write 5–6 short sentences about what you are not and never do. Use не before the word and ніколи не for never.",
    "sub": "A good answer puts не directly before the word negated and uses ніколи не at least once.",
    "use": [
     "не",
     "ніколи"
    ],
    "model": [
-    "Я не їм. Я не п'ю. Це не ми. Я не Том. Просто скажи \"ні\". Я ніколи не перемагаю. Думаю, ні.",
-    "Each sentence negates with не, and the last one uses ніколи не."
+    "Я не Том. Я не лікар. Я не їм м'яса. Я не п'ю кави. Я ніколи не палю. Я ніколи не запізнююся.",
+    "Each sentence negates with не, and the last two use ніколи не."
    ]
   }
  },
@@ -436,7 +436,7 @@ export const EXT_ADV_UK_2 = advBlock('uk', 39, [
    ]
   },
   "writing": {
-   "prompt": "Write a short exchange of five lines: first speak to a friend with ти, then speak politely to one person you do not know well with Ви. Use знаєш and знаєте. About 80 words if you can.",
+   "prompt": "Write a short exchange of 6–8 sentences: first speak to a friend with ти, then speak politely to one person you do not know well with Ви. Use знаєш and знаєте.",
    "sub": "A good answer keeps ти with -ш verbs and Ви with -те verbs, and does not mix them in one sentence.",
    "use": [
     "знаєш",
@@ -444,7 +444,7 @@ export const EXT_ADV_UK_2 = advBlock('uk', 39, [
     "зайнята"
    ],
    "model": [
-    "Ти знаєш, хто я? Ти маєш телефон. Ви знаєте, де я живу. Ви зайнята? Ви добра людина, Томе.",
+    "Привіт, Томе! Ти знаєш, де живе Марія? Ти маєш її номер телефону? Дякую, ти справжній друг. Добрий день, пані Маріє! Ви зайнята? Ви знаєте, коли починається урок? Дуже дякую, Ви добра людина.",
     "The model uses ти with знаєш and маєш, then Ви with знаєте and a singular adjective."
    ]
   },
@@ -948,7 +948,7 @@ export const EXT_ADV_UK_2 = advBlock('uk', 39, [
    ]
   },
   "writing": {
-   "prompt": "Write four or five formal lines for the opening of a reception: greet the guests, introduce a person, and offer help to a guest. Use пане or пані and дозвольте. About 80 words if you can.",
+   "prompt": "Write formal lines (80–150 words) for the opening of a reception: greet the guests, introduce a person, and offer help to a guest. Use пане or пані and дозвольте.",
    "sub": "A good answer uses a formal form of address and the polite дозвольте with вам or вас.",
    "use": [
     "дозвольте",
@@ -956,8 +956,8 @@ export const EXT_ADV_UK_2 = advBlock('uk', 39, [
     "пані"
    ],
    "model": [
-    "Доброго ранку, пані та панове! Дозвольте мені представити Тома. Пане Грін, вас до телефону. Як я вам можу допомогти, пане?",
-    "The model addresses the guests formally and uses the polite дозвольте with вам and вас."
+    "Добрий вечір, пані та панове! Дуже рада вітати вас на нашому святі. Дозвольте мені представити головного гостя, пана Тома Гріна. Пан Грін багато років працює лікарем, а сьогодні він розповість нам про свою нову книжку. Потім він відповість на ваші запитання. А тепер прошу всіх до столу!\n\nДозвольте вам допомогти, пані. Ваше пальто можна залишити тут. Пане Джексоне, ви когось шукаєте? Як я можу вам допомогти? Ваша дружина вже в залі, вона сидить біля вікна. Вона чекає на вас. Бажаю вам приємного вечора!",
+    "The model addresses the guests formally and uses the polite дозвольте twice: to introduce a person and to offer help."
    ]
   },
   "situations": [
@@ -1218,14 +1218,14 @@ export const EXT_ADV_UK_2 = advBlock('uk', 39, [
    ]
   },
   "writing": {
-   "prompt": "Write five rules for a house using ніколи не and the imperative. Use the ти form for a friend and the ви form for guests. About 80 words if you can.",
+   "prompt": "Write five rules for a house (100–130 words), with a short reason for each, using ніколи не and the imperative. Use the ти form for a friend and the ви form for guests.",
    "sub": "A good answer keeps ніколи не before every imperative and does not mix ти and ви forms in one sentence.",
    "use": [
     "натискай"
    ],
    "model": [
-    "Ніколи не довіряйте ворогові. Ніколи не натискай на цю кнопку. Ніколи не годуйте кішку собачим кормом. Ніколи не відкривай йому двері. Ніколи не бійся робити помилки.",
-    "The model uses ви forms for guests and ти forms for a friend, always after ніколи не."
+    "Томе, ти житимеш у моєму домі цілий місяць, тому ось три правила для тебе. Ніколи не натискай на червону кнопку біля дверей, бо тоді в усьому будинку зникне світло. Ніколи не відчиняй двері людям, яких ти не знаєш, навіть якщо вони усміхаються. Ніколи не бійся дзвонити мені, якщо маєш запитання: я завжди знайду для тебе час.\n\nДорогі гості, для вас є ще два правила. Ніколи не годуйте кішку собачим кормом, навіть якщо вона дуже голодна. Ніколи не залишайте вікна відчиненими вночі, бо взимку в нас дуже холодно. Якщо ви все-таки щось розіб'єте, нічого страшного. Чай, каву й печиво на кухні можна брати без дозволу. Сподіваюся, що вам тут буде так само добре, як і мені.",
+    "The model uses ти forms for the friend and ви forms for the guests; every imperative stands after ніколи не, and everything else is said without an imperative."
    ]
   }
  }

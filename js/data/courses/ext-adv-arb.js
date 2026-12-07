@@ -224,7 +224,7 @@ export const EXT_ADV_ARB = advBlock('arb', 28, [
    ]
   },
   "writing": {
-   "prompt": "Write 80–150 words as a study journal with advice quoted from a friend. State your duties, explain which duty does not apply today, and include advice about rest and family. Use only the supplied Arabic material; reuse complete sentences where needed.",
+   "prompt": "Write 80–150 words as a study journal with advice quoted from a friend. State your duties, explain which duty does not apply today, and include advice about rest and family. Build on the supplied Arabic sentences and connect them with simple sentences of your own.",
    "sub": "A clear difference between a personal duty, advice and absence of obligation.",
    "use": [
     "عليك",
@@ -232,8 +232,8 @@ export const EXT_ADV_ARB = advBlock('arb', 28, [
     "أخذ استراحة"
    ],
    "model": [
-    "عليّ أن أدرس. عليَّ أن أسأل. لا يتوجب عليك العمل اليوم. عليك أخذ استراحة. عليك أن تفكر في عائلتك.",
-    "The short model separates personal duties from relief and advice; expand it to the requested length."
+    "عليّ أن أدرس. عندي اختبار يوم الأحد، ولم أفهم الدرس الأخير جيدا. عليَّ أن أسأل المعلمة عنه غدا. جلست أمام كتبي خمس ساعات، وأنا الآن متعب جدا. اتصلت بي صديقتي سارة وقالت: «لا يتوجب عليك العمل اليوم، لأن اليوم عطلة. عليك أخذ استراحة.» قلت لها: «يتوجب علي الذهاب الآن إلى المكتبة.» قالت سارة: «المكتبة مفتوحة غدا أيضا. عليك أن تفكر في عائلتك.» أعتقد أنها على حق. العمل في المكتب ليس ضروريا اليوم، لكن الدراسة ضرورية قبل الاختبار. لذلك سوف أدرس ساعة واحدة فقط، وبعد ذلك سأتناول العشاء مع عائلتي وأنام مبكرا.",
+    "The model separates the writer’s own duties (عليّ أن، يتوجب علي) from the friend’s advice (عليك) and from the duty that does not apply today (لا يتوجب عليك), and ends with a decision."
    ]
   }
  },
@@ -457,7 +457,7 @@ export const EXT_ADV_ARB = advBlock('arb', 28, [
    ]
   },
   "writing": {
-   "prompt": "Write 80–150 words reconstructing an unresolved incident involving forgotten keys. Distinguish possible explanations from a probable judgement and a strong inference, then suggest a response. Use the supplied sentences as your evidence and language bank.",
+   "prompt": "Write 80–150 words reconstructing an unresolved incident involving forgotten keys. Distinguish possible explanations from a probable judgement and a strong inference, then suggest a response. Build on the supplied sentences as your evidence and language bank.",
    "sub": "Uncertainty remains explicit and no possible explanation is presented as an established fact.",
    "use": [
     "من الممكن",
@@ -465,7 +465,7 @@ export const EXT_ADV_ARB = advBlock('arb', 28, [
     "من المحتمل"
    ],
    "model": [
-    "من الممكن أنّي نسيت مفاتيحي. لربما تركتها على الطاولة. ربما توم يعرف شيئاً. من المحتمل أنّ سامي محقّ. لا بد أنها غاضبة مني. ربّما ينبغي أن ننسى الأمر.",
+    "عدت إلى البيت مساء أمس ولم أجد مفاتيحي في الحقيبة. من الممكن أنّي نسيت مفاتيحي في المكتب. لربما تركتها على الطاولة بعد الاجتماع، لكني لا أتذكر ذلك جيدا. ربما توم يعرف شيئاً، فهو آخر من خرج من المكتب. أما سامي فيظن أن المفاتيح في السيارة. من المحتمل أنّ سامي محقّ، لأني أضعها هناك أحيانا. انتظرتني أختي ساعة أمام الباب، ثم دخلت ولم تقل كلمة واحدة. لا بد أنها غاضبة مني. حتى الآن لا نعرف أين المفاتيح. أقترح أن نبحث في السيارة أولا، ثم نسأل توم. وإذا لم نجدها، فربّما ينبغي أن ننسى الأمر ونغير القفل.",
     "The model keeps possibility, probability, inference and a tentative recommendation distinct."
    ]
   }
@@ -1061,7 +1061,7 @@ export const EXT_ADV_ARB = advBlock('arb', 28, [
    ]
   },
   "writing": {
-   "prompt": "Write 80–150 words as three short observations for an editor: colony behaviour, regional pastries and a particular towel. Preserve each reference chain, and make the referent of any backward-pointing expression recoverable from the preceding sentence. Use the supplied material.",
+   "prompt": "Write 80–150 words as three short observations for an editor: colony behaviour, regional pastries and a particular towel. Preserve each reference chain, and make the referent of any backward-pointing expression recoverable from the preceding sentence. Build on the supplied material.",
    "sub": "The colony phase is introduced before it is referred to; each change of subject begins a new paragraph.",
    "use": [
     "المستعمرة",
@@ -1069,8 +1069,8 @@ export const EXT_ADV_ARB = advBlock('arb', 28, [
     "المنشفة"
    ],
    "model": [
-    "تبدأ المستعمرة في مرحلة الترحال عندما يقل الغذاء المتاح. خلال هذه المرحلة، تقوم المستعمرة بعمل أعشاش مؤقتة تتغير كل يوم. المعجنات الألمانية جيدة للغاية، وفي بافاريا هي غنية جداً ومتنوعة، تشبه معجنات جارتها الجنوبية، النمسا. لدى هذه المنشفة رائحة كريهة كريهة. لقد رأيت ذلك من قبل.",
-    "The model introduces a phase before referring back to it and leaves the final backward reference adjacent to its referent."
+    "تبدأ المستعمرة في مرحلة الترحال عندما يقل الغذاء المتاح. خلال هذه المرحلة، تقوم المستعمرة بعمل أعشاش مؤقتة تتغير كل يوم. ولذلك قد لا نجدها غدا في المكان الذي كانت فيه اليوم.\nالمعجنات الألمانية جيدة للغاية، وفي بافاريا هي غنية جداً ومتنوعة، تشبه معجنات جارتها الجنوبية، النمسا. كلمة «هي» تعود هنا إلى المعجنات، أما الجارة فهي جارة بافاريا، وقد ذكرت اسمها حتى يكون المعنى واضحا.\nوجدت في المطبخ منشفة قديمة. لدى هذه المنشفة رائحة كريهة جدا. غسلتها مرتين، لكن الرائحة ما زالت موجودة. لقد رأيت ذلك من قبل مع منشفة أخرى، ولم أجد حلا. كلمة «ذلك» واضحة هنا، لأن الجملة السابقة تقول ما حدث. أما دون تلك الجملة، فلا يعرف القارئ ماذا رأيت.",
+    "The model introduces the phase before هذه المرحلة refers back to it, starts a new paragraph for each subject, and puts the event that ذلك denotes in the sentence just before it."
    ]
   }
  },
@@ -1296,7 +1296,7 @@ export const EXT_ADV_ARB = advBlock('arb', 28, [
    ]
   },
   "writing": {
-   "prompt": "Write 80–150 words as an annotated collection of specialist statements for a general reader. Include a relationship supporting research, a disciplinary classification and a purpose-based definition. Group related statements and preserve the scope of each source claim. Use only the supplied material.",
+   "prompt": "Write 80–150 words as an annotated collection of specialist statements for a general reader. Include a relationship supporting research, a disciplinary classification and a purpose-based definition. Group related statements and preserve the scope of each source claim. Quote the supplied statements and add short comments of your own.",
    "sub": "Clear grouping and accurate retention of what each statement actually claims.",
    "use": [
     "الترابط",
@@ -1304,8 +1304,8 @@ export const EXT_ADV_ARB = advBlock('arb', 28, [
     "تداخل"
    ],
    "model": [
-    "يدعم الترابط بين علم أمراض الدماغ والسلوك العلماء في أبحاثهم. هناك عوامل كثيرة. يوجد تداخل كبير ما بين الهندسة والمجالات الأخرى وتشمل التخطيط الحضري والهندسة المدنية والفنون الزخرفية والتصميم الداخلي وتصميم المناظر الطبيعية. تُعرف السياحة الثقافية بأنها السياحة التي يكون فيها الهدف من زيارة أحد الأفراد إلى مكان معين هو التعرف على تاريخه وثقافته.",
-    "The compact model preserves the relationship, classification and defining criterion without adding a causal explanation."
+    "أولا، علاقة تدعم البحث: يدعم الترابط بين علم أمراض الدماغ والسلوك العلماء في أبحاثهم. لا تقول هذه الجملة إن مرضا معينا يسبب سلوكا معينا، فهناك عوامل كثيرة.\nثانيا، تصنيف المجالات: يوجد تداخل كبير ما بين الهندسة والمجالات الأخرى وتشمل التخطيط الحضري والهندسة المدنية والفنون الزخرفية والتصميم الداخلي وتصميم المناظر الطبيعية. والتداخل لا يعني أن هذه المجالات مجال واحد، فلكل منها عمله الخاص.\nثالثا، تعريف بحسب الهدف: تُعرف السياحة الثقافية بأنها السياحة التي يكون فيها الهدف من زيارة أحد الأفراد إلى مكان معين هو التعرف على تاريخه وثقافته. فمن يزور المدينة نفسها من أجل العمل فقط لا يدخل في هذا التعريف، لأن المهم هنا هو هدف الزيارة وليس المكان.",
+    "The model groups the statements under three headings and adds to each a comment that marks its limit: a relationship is not a cause, overlap is not identity, and the definition depends on the purpose of the visit."
    ]
   }
  },

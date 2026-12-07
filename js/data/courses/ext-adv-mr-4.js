@@ -833,7 +833,7 @@ export const EXT_ADV_MR_4 = advBlock('mr', 39, [
    ]
   },
   "writing": {
-   "prompt": "Write 5–6 sentences about your plans for the coming days: what you are going to do, one thing you are not going to do, and a decision you have taken.",
+   "prompt": "Write 80–100 words about your plans for the coming days: what you are going to do, one thing you are not going to do, and a decision you have taken.",
    "sub": "Uses -णार आहे with the right आहे-form, one negative -णार नाही(ये), and one -ायचं ठरवलं.",
    "use": [
     "रात्रभर",
@@ -841,8 +841,8 @@ export const EXT_ADV_MR_4 = advBlock('mr', 39, [
     "शुक्रवारी"
    ],
    "model": [
-    "मी शुक्रवारी रात्रभर अभ्यास करणार आहे. उद्या गणिताची परीक्षा असणार आहे. आज रात्री आपण चर्चला जाणार आहोत. मी नवीन गाडी विकत घेणार नाही. मी एक नवीन छत्री घ्यायचं ठरवलं.",
-    "The model mixes plans (-णार आहे / आहोत), a negative plan (-णार नाही) and a past decision (-ायचं ठरवलं)."
+    "या आठवड्यात मला खूप काम आहे. शनिवारी गणिताची परीक्षा असणार आहे, म्हणून मी शुक्रवारी रात्रभर अभ्यास करणार आहे. माझा मित्र टॉमही माझ्यासोबत अभ्यास करणार आहे. परीक्षेनंतर आम्ही दोघं बाहेर जेवायला जाणार आहोत. रविवारी सकाळी मी उशिरापर्यंत झोपणार आहे, आणि संध्याकाळी आजीला भेटायला जाणार आहे. मी यावर्षी नवीन गाडी विकत घेणार नाही, कारण माझ्याकडे तेवढे पैसे नाहीत. पण मी एक नवीन छत्री घ्यायचं ठरवलं आहे, कारण पावसाळा लवकरच सुरू होणार आहे. मी रोज सकाळी लवकर उठायचंही ठरवलं आहे. बघूया, किती दिवस जमतं!",
+    "The model mixes plans (-णार आहे / आहोत), a negative plan (-णार नाही) and decisions (-ायचं ठरवलं आहे), and gives a reason for each with म्हणून or कारण."
    ]
   }
  },
@@ -1545,7 +1545,7 @@ export const EXT_ADV_MR_4 = advBlock('mr', 39, [
    ]
   },
   "writing": {
-   "prompt": "Write 5–6 sentences reporting instructions and advice people gave recently: who told whom to do what, and one piece of advice.",
+   "prompt": "Write 100–130 words reporting instructions and advice people gave recently: who told whom to do what, and one piece of advice.",
    "sub": "Uses -ला for the person told, the -ायला form with सांगितलं at least twice, -ने on a past teller, and one -ायचा सल्ला दिला.",
    "use": [
     "सांगितलं",
@@ -1553,8 +1553,8 @@ export const EXT_ADV_MR_4 = advBlock('mr', 39, [
     "दार"
    ],
    "model": [
-    "टॉमच्या आईने त्याला कुत्र्याला भरवायला सांगितलं. मी माझ्या मुलाला दार दुरुस्त करायला सांगितलं. मी त्याला जे करायला सांगितलं ते त्याने केलं. तिने त्याला धुम्रपान सोडून द्यायचा सल्ला दिला. त्याला सल्ला देण्यात काही अर्थ नाही.",
-    "The model reports two instructions with -ायला सांगितलं, links one to its result with जे … ते, and reports advice with -ायचा सल्ला दिला."
+    "गेल्या आठवड्यात सगळेच एकमेकांना काहीतरी सांगत होते. सोमवारी टॉमच्या आईने त्याला कुत्र्याला भरवायला सांगितलं, पण तो विसरला. मंगळवारी मी माझ्या मुलाला दार दुरुस्त करायला सांगितलं. मी त्याला जे करायला सांगितलं ते त्याने केलं, आणि आता दार नीट बंद होतं. बुधवारी माझ्या बॉसने मला एक अहवाल पुन्हा लिहायला सांगितलं, कारण त्यात काही चुका होत्या. मी माझ्या मैत्रिणीला मदत करायला सांगितलं, आणि आम्ही ते काम संध्याकाळपर्यंत पूर्ण केलं. गुरुवारी डॉक्टरांनी माझ्या भावाला रोज अर्धा तास चालायला सांगितलं. त्यांनी त्याला धूम्रपान सोडून द्यायचा सल्लाही दिला. पहिल्या दिवशी तो चालायला गेला, पण दुसऱ्या दिवशी पाऊस पडत होता. मी त्याला छत्री घेऊन जायला सांगितलं, तेव्हा तो फक्त हसला. कधीकधी मला वाटतं, त्याला सल्ला देण्यात काही अर्थ नाही. तरीही मी त्याला रोज आठवण करून देणार आहे.",
+    "The model reports several instructions with -ायला सांगितलं, links one to its result with जे … ते, reports advice with -ायचा सल्ला दिला and tells what happened afterwards."
    ]
   }
  },

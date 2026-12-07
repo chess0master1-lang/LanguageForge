@@ -230,7 +230,7 @@ export const EXT_ADV_JA_2 = advBlock('ja', 35, [
    ]
   },
   "writing": {
-   "prompt": "Write a list of questions you would ask a new friend using a question word, mixing casual and polite endings. Aim for 80 to 150 words in your own notes; the model is shorter.",
+   "prompt": "Write 5 to 6 short questions you would ask a new friend, each with a question word, mixing casual and polite endings.",
    "sub": "A good answer uses 誰, 何 and どこ and ends questions with ですか, ますか, の or a rising tone.",
    "use": [
     "誰",
@@ -238,8 +238,8 @@ export const EXT_ADV_JA_2 = advBlock('ja', 35, [
     "どこ"
    ],
    "model": [
-    "これ誰のですか？何を食べた？どこ行ってきたの？誰がそんなこと言ったの？お父さんはお元気ですか？新聞どこ？英語、わかりますか？これ、私のですか？トムは元気してる？トムは行った？",
-    "One question word in each sentence; polite and casual endings are kept apart."
+    "お名前は何ですか？今、日本のどこに住んでいますか？いつも誰と日本語を話しますか？一番好きな食べ物は何？昨日は誰と晩ご飯を食べたの？日曜日は友達とどこへ遊びに行くの？",
+    "One question word in each sentence; the three polite questions come first and the three casual ones after them."
    ]
   }
  },
@@ -453,14 +453,14 @@ export const EXT_ADV_JA_2 = advBlock('ja', 35, [
    ]
   },
   "writing": {
-   "prompt": "Write short sentences about a friend's character and your own feeling today. Use an intensifier and one feeling or a past feeling. Aim for 80 to 150 words in your own notes; the model is shorter.",
+   "prompt": "Write 6 to 8 short sentences about a friend's character and your own feeling today. Use an intensifier and one feeling or a past feeling.",
    "sub": "A good answer uses とても or 大変, a bare い-adjective, 自信がある and one past feeling.",
    "use": [
     "大変",
     "自信"
    ],
    "model": [
-    "トムはとても親切だ。彼は健康だ。トムって、頼もしい。彼、自信があるね。私は大変疲れています。怖い。後ろめたかった。自信があるんだ。トムは目が悪い。ゆっくり休んでね。",
+    "友達のトムはとても親切で、頼もしい。いつも元気で、自分に自信がある。トムは目が悪いから、眼鏡をかけている。昨日、私はトムの前で日本語の歌を歌った。とても恥ずかしかった。今日は大変疲れている。でも、気分はいい。明日はもっと上手に歌う自信がある。",
     "Describes a person and then a feeling, with an intensifier in each part."
    ]
   }
@@ -681,7 +681,7 @@ export const EXT_ADV_JA_2 = advBlock('ja', 35, [
    ]
   },
   "writing": {
-   "prompt": "Write a short report of an incident: say what was found, who was hurt, what was stolen and who helped. Aim for 80 to 150 words in your own notes; the model is shorter.",
+   "prompt": "Write a short report of an incident: say what was found, who was hurt, what was stolen and who helped. Aim for 80 to 150 words in your own notes.",
    "sub": "A good answer puts clauses before nouns and uses のは to name who or what.",
    "use": [
     "財布",
@@ -689,8 +689,8 @@ export const EXT_ADV_JA_2 = advBlock('ja', 35, [
     "残念"
    ],
    "model": [
-    "これは、俺が見つけた財布だぞ。怪我した選手はどうしてる？盗まれたのは彼のノートだった。ドアを閉めたのは、お前らか？彼が来れないのは残念だ。メアリーの命を救ったのはトムだった。",
-    "Uses clauses before nouns and のは to name the person or thing in each sentence."
+    "昨日の夕方、駅の近くのスポーツクラブに泥棒が入りました。練習をしていた選手たちは、大きな音を聞いて外に出ました。泥棒を止めようとした選手が一人、足に怪我をしました。怪我をした選手を病院に連れて行ったのは、近くにいたトムさんです。盗まれたのは、コーチのかばんと財布でした。今朝、公園で財布が見つかりましたが、中に入っていたお金はなくなっていました。怪我は軽いそうですが、その選手が次の試合に出られないのは残念です。",
+    "Clauses before nouns (練習をしていた選手, 中に入っていたお金) identify people and things; のは names who helped and what was stolen. The incident is invented."
    ]
   }
  },

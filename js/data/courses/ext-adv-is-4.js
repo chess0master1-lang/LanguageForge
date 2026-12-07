@@ -1122,7 +1122,7 @@ export const EXT_ADV_IS_4 = advBlock('is', 39, [
     "að lokum"
    ],
    "model": [
-    "Einn daginn ætlaði ég að heimsækja vin minn. Ég borðaði morgunmat áður en ég fór. Rétt þegar ég var að fara hringdi síminn. Það var vinur minn og hann var veikur. Síðan fór ég í apótek og keypti lyf. Að lokum kom ég til hans og þá leið honum betur.",
+    "Einn daginn ætlaði ég að heimsækja vin minn. Ég borðaði morgunmat áður en ég fór. Rétt þegar ég var að fara hringdi síminn. Það var vinur minn og hann var veikur. Hann sagði að ég ætti ekki að koma, en ég vildi hjálpa honum. Síðan fór ég í apótek og keypti lyf. Að lokum kom ég til hans og þá leið honum betur. Hann þakkaði mér fyrir hjálpina og brosti. Ég var lengi hjá honum. Við drukkum te og horfðum á sjónvarpið.",
     "Each event is placed in time, and the verb follows directly after einn daginn, síðan and að lokum."
    ]
   }
@@ -1876,8 +1876,8 @@ export const EXT_ADV_IS_4 = advBlock('is', 39, [
     "sjúkrahús"
    ],
    "model": [
-    "Ég var alltaf þreyttur og fór á sjúkrahús í gær. Læknirinn ráðlagði mér að taka mér hvíld. Hún ráðlagði mér líka að stunda líkamsrækt og borða ekki á milli mála. Mamma bað mig um að hætta að reykja. Vinur minn lagði til að við færum saman í langt frí. Ég lofaði þeim að fara betur með sjálfan mig.",
-    "Three people’s words are reported with three different verbs, each with its own case. A woman would write þreytt and sjálfa mig."
+    "Kæri Jón! Ég hef verið þreyttur í margar vikur og fór á sjúkrahús í gær. Læknirinn ráðlagði mér að taka mér hvíld. Hún ráðlagði mér líka að stunda líkamsrækt og borða ekki á milli mála. Mamma bað mig um að hætta að reykja og pabbi bað mig um að fara fyrr að sofa. Vinur minn lagði til að við færum saman í langt frí. Ég lofaði þeim að fara betur með sjálfan mig. Á morgun ætla ég að ganga í vinnuna. Viltu koma með mér í sund um helgina?",
+    "Four people’s words are reported with ráðleggja, biðja and leggja til, each with its own case. A woman would write þreytt and sjálfa mig."
    ]
   }
  },
@@ -2649,7 +2649,7 @@ export const EXT_ADV_IS_4 = advBlock('is', 39, [
    ]
   },
   "writing": {
-   "prompt": "Write a short report (80–150 words) on a company’s year. State how sales changed, why customers became fewer or more, what the company did about its prices, and what is expected next.",
+   "prompt": "Write a short report (100–130 words) on a company’s year. State how sales changed, why customers became fewer or more, what the company did about its prices, and what is expected next.",
    "sub": "At least four figures or trends, um before the size of a change, the dative with fækka or fjölga, and one forecast with gert er ráð fyrir að.",
    "use": [
     "undanfarið",
@@ -2657,8 +2657,8 @@ export const EXT_ADV_IS_4 = advBlock('is', 39, [
     "lækkað um helming"
    ],
    "model": [
-    "Fyrirtækið varð fyrir fimmtán prósenta lækkun í sölu. Viðskiptavinum fækkaði um þriðjung eftir að nýja verslunarmiðstöðin hóf starfsemi. Verðið á mörgum bókum hefur þess vegna verið lækkað um helming. Fjöldi viðskiptavina hefur verið að aukast undanfarið. Gert er ráð fyrir að sú tala muni hækka.",
-    "It moves from figure to cause, response and forecast, with the dative viðskiptavinum after fækkaði."
+    "Síðasta ár var erfitt fyrir fyrirtækið, sem selur bækur og blöð. Fyrirtækið varð fyrir fimmtán prósenta lækkun í sölu. Viðskiptavinum fækkaði um þriðjung eftir að nýja verslunarmiðstöðin hóf starfsemi í mars. Auk þess sögðu margir að bækurnar væru of dýrar. Verðið á mörgum bókum hefur þess vegna verið lækkað um helming. Einnig var ákveðið að hafa verslunina opna á sunnudögum. Þetta virðist hafa hjálpað, því að fjöldi viðskiptavina hefur verið að aukast undanfarið. Í nóvember fjölgaði þeim um tíu prósent miðað við mánuðinn á undan. Starfsmönnum hefur hins vegar hvorki fjölgað né fækkað á árinu. Gert er ráð fyrir að salan muni aukast um fimm prósent á næsta ári. Verðið verður ekki hækkað aftur fyrr en næsta haust.",
+    "It moves from figure to cause, response and forecast, with the dative viðskiptavinum after fækkaði. The company and its figures are invented for the exercise."
    ]
   }
  },

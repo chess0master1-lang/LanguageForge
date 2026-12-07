@@ -284,7 +284,7 @@ export const EXT_ADV_IT_3 = advBlock('it', 39, [
    ]
   },
   "writing": {
-   "prompt": "Write a short description of your family for a new classmate (80–150 words): who is in it, how old two of them are, and where they live.",
+   "prompt": "Write a short description of your family for a new classmate (5 or 6 short sentences): who is in it, how old two of them are, and where they live.",
    "sub": "Names at least four family members with the right -o / -a form, gives two ages with avere (ha … anni), and says where someone lives.",
    "use": [
     "sorella",
@@ -292,7 +292,7 @@ export const EXT_ADV_IT_3 = advBlock('it', 39, [
     "nonna"
    ],
    "model": [
-    "Questa è la mia famiglia. I miei genitori vivono a Boston. Mio padre è medico. Ho una sorella. Mia sorella ha tre anni. Mia nonna ha ottantaquattro anni.",
+    "Questa è la mia famiglia. I miei genitori vivono a Boston. Mio padre è medico e mia madre è insegnante. Ho un fratello e una sorella. Mia sorella ha tredici anni. Mia nonna ha ottantaquattro anni e vive con i miei genitori.",
     "Introduces the family with Questa è, keeps mio / mia matched to each noun, and gives ages with avere, not essere."
    ]
   }
@@ -565,7 +565,7 @@ export const EXT_ADV_IT_3 = advBlock('it', 39, [
    ]
   },
   "writing": {
-   "prompt": "Write a message (80–150 words) inviting a friend to do something this weekend: suggest the activity, propose a day and a time, and ask whether they are free.",
+   "prompt": "Write a message (6 to 8 sentences) inviting a friend to do something this weekend: suggest the activity, propose a day and a time, and ask whether they are free.",
    "sub": "Uses Perché non … ? or Che ne dici di … ? for the suggestion, asks Sei libero … ?, and fixes a time with Ci vediamo alle … or verso le …",
    "use": [
     "insieme",
@@ -573,8 +573,8 @@ export const EXT_ADV_IT_3 = advBlock('it', 39, [
     "che ne dici di"
    ],
    "model": [
-    "Ciao Tom! Sei libero domani? Perché non andiamo insieme al mare? Che ne dici di una pizza dopo? Ci vediamo alle 7. Chiamami quando vuoi.",
-    "Checks availability first, suggests with perché non and che ne dici di, and closes with a fixed time."
+    "Ciao Tom, sei libero sabato? Perché non andiamo insieme al mare? Possiamo prendere il treno delle nove. Che ne dici di una pizza dopo? Conosco un buon ristorante vicino alla spiaggia. Ci vediamo alle otto e mezza alla stazione. Se sabato non puoi, possiamo andare domenica. Chiamami quando vuoi!",
+    "Checks availability first, suggests with perché non and che ne dici di, fixes a time and place with ci vediamo alle, and offers another day."
    ]
   }
  },
@@ -859,8 +859,8 @@ export const EXT_ADV_IT_3 = advBlock('it', 39, [
     "alla fine"
    ],
    "model": [
-    "L'anno scorso ero in Australia. Prima di tutto sono andata a vedere un film con Tom. Poi abbiamo mangiato della pizza. Più tardi siamo andati a camminare al parco. All'improvviso è cominciato a piovere. Alla fine siamo andati a casa in macchina.",
-    "Anchors the story with l'anno scorso, chains the events with poi and più tardi, marks the turn with all'improvviso and closes with alla fine."
+    "L'anno scorso ero in Australia con Tom. Ricordo bene una domenica: era una bella giornata e faceva caldo. Prima di tutto siamo andati a vedere un film. Poi abbiamo mangiato una pizza vicino al mare. Più tardi siamo andati a camminare al parco. All'improvviso è cominciato a piovere, e non avevamo l'ombrello. Abbiamo corso fino alla macchina, ma eravamo già tutti bagnati. Tom, però, rideva come un bambino. Alla fine siamo tornati a casa e abbiamo bevuto un tè caldo.",
+    "Anchors the story with l'anno scorso, sets the background in the imperfetto (era, faceva, non avevamo), chains the events with poi and più tardi, marks the turn with all'improvviso and closes with alla fine."
    ]
   }
  },
@@ -1585,7 +1585,7 @@ export const EXT_ADV_IT_3 = advBlock('it', 39, [
     "in ogni caso"
    ],
    "model": [
-    "Prima di tutto voglio chiarire la mia posizione: secondo me un lavoro è una buona idea. Per prima cosa, si impara molto. Inoltre, si guadagna un po' di denaro. Per esempio, mia sorella lavora in un ristorante e paga i suoi libri. Alcuni genitori, invece, pensano che sia un errore. In ogni caso, dipende dalla persona.",
+    "Prima di tutto voglio chiarire la mia posizione: secondo me, per uno studente un lavoro part-time è una buona idea. Per prima cosa, si impara molto: a essere puntuali e a parlare con persone diverse. Inoltre, si guadagna un po' di denaro. Per esempio, mia sorella lavora in un ristorante il sabato e paga i suoi libri da sola. Alcuni genitori, invece, pensano che sia un errore, perché resta meno tempo per studiare. Hanno ragione, se le ore di lavoro sono troppe. In ogni caso, dipende dalla persona.",
     "Announces the position, numbers the reasons with per prima cosa and inoltre, illustrates with per esempio, concedes with invece and closes with in ogni caso."
    ]
   }
@@ -2540,7 +2540,7 @@ export const EXT_ADV_IT_3 = advBlock('it', 39, [
    ]
   },
   "writing": {
-   "prompt": "Describe in 80–150 words a chart showing how your town or country has changed over the last ten years (population, prices, jobs): report at least three figures and compare two periods.",
+   "prompt": "Describe in 100–130 words a chart showing how your town or country has changed over the last ten years (population, prices, jobs): report at least three figures and compare two periods.",
    "sub": "Uses aumentare / diminuire / crescere with essere and participle agreement, gives sizes with di + per cento, uses la maggior parte or il numero di, and compares with rispetto a.",
    "use": [
     "aumentare",
@@ -2548,8 +2548,8 @@ export const EXT_ADV_IT_3 = advBlock('it', 39, [
     "rispetto a"
    ],
    "model": [
-    "Negli ultimi anni la popolazione della mia città è aumentata del 5 per cento. Il numero di studenti è cresciuto rispetto al 2015. I prezzi continuano ad aumentare, soprattutto gli affitti. La produzione, invece, è diminuita del 10 per cento. Secondo i dati, la maggior parte dei giovani lavora nel settore dei servizi.",
-    "Frames the period with negli ultimi anni, gives each change with essere + agreeing participle and di + per cento, and compares with rispetto a."
+    "Il grafico mostra com'è cambiata la mia città negli ultimi dieci anni. La popolazione è aumentata del 5 per cento: oggi gli abitanti sono 84.000, rispetto agli 80.000 di dieci anni fa. È cresciuto anche il numero di studenti, soprattutto dopo l'apertura di una nuova scuola. I prezzi continuano ad aumentare, in particolare gli affitti: nei primi cinque anni sono cresciuti del 10 per cento, negli ultimi cinque del 25 per cento. I posti di lavoro nell'industria, invece, sono diminuiti del 12 per cento. Secondo i dati, la maggior parte dei giovani lavora ormai nel settore dei servizi. In breve, rispetto al passato la città è più grande, ma anche molto più cara. Se gli affitti continuano a crescere, molte famiglie dovranno trasferirsi.",
+    "Frames the period with negli ultimi dieci anni, gives each change with essere + agreeing participle and di + per cento, compares two five-year periods and sets today against the past with rispetto a. The figures are invented for the exercise."
    ]
   }
  },

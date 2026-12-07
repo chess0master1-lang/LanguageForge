@@ -925,15 +925,15 @@ export const EXT_ADV_IS_2 = advBlock('is', 34, [
    ]
   },
   "writing": {
-   "prompt": "Write four or five sentences in Icelandic reacting to a shocking story. Open two sentences with aldrei, judge someone’s behaviour with Það var … af …, and finish by saying it is no wonder that someone won a prize.",
+   "prompt": "Write a short text (100–130 words) in Icelandic reacting to a shocking story. Open two sentences with aldrei, judge someone’s behaviour with Það var … af …, and finish by saying it is no wonder that someone won a prize.",
    "sub": "Aldrei opens two sentences with the verb next; one sentence uses adjective + af; the last uses Það er engin furða að.",
    "use": [
     "kjánalegt",
     "furða"
    ],
    "model": [
-    "Aldrei hefi ég séð slíkt. Aldrei hef ég heyrt svo hrikalega sögu. Það var barnalegt af honum að haga sér þannig. Það er kjánalegt af mér að hugsa ekki fyrir því. Það er engin furða að hún hafi fengið verðlaunin.",
-    "The model fronts aldrei twice, judges behaviour with af and ends with the unsurprising result."
+    "Í gær sagði vinkona mín mér frá því sem gerðist við höfnina. Maður nokkur skildi son sinn eftir einan við sjóinn á meðan hann keypti sér kaffi. Drengurinn datt út í. Aldrei hef ég heyrt svo hrikalega sögu. Það var kærulaust af föðurnum að skilja barnið eftir, og það var barnalegt af honum að segja að þetta væri ekki honum að kenna. Gömul kona heyrði í drengnum, stökk út í kaldan sjóinn og bjargaði honum. Aldrei hef ég heyrt um svo hugrakka konu. Fyrst hélt ég að vinkona mín væri að grínast. Það var kjánalegt af mér að trúa henni ekki. Nú líður drengnum vel og allir í bænum tala um konuna. Það er engin furða að hún hafi fengið verðlaunin.",
+    "The model fronts aldrei twice with the verb next, judges behaviour with af and ends with the unsurprising result. The story is invented."
    ]
   }
  }

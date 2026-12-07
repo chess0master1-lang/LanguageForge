@@ -458,7 +458,7 @@ export const EXT_ADV_BN = advBlock('bn', 28, [
    ]
   },
   "writing": {
-   "prompt": "Write a short message to a friend you have not seen for a long time. Say where you have been, how long you spent there and what you saw, mention someone who has not come yet, and invite your friend to dinner.",
+   "prompt": "Write a message (80–100 words) to a friend you have not seen for a long time. Say where you have been, how long you spent there and what you saw, mention someone who has not come yet, and invite your friend to dinner.",
    "sub": "Perfect forms (কাটিয়েছি, দেখেছি), এখনো + -নি for 'not yet', অনেকদিন হয়ে গেছে, and an invitation.",
    "use": [
     "কাটিয়েছি",
@@ -466,8 +466,8 @@ export const EXT_ADV_BN = advBlock('bn', 28, [
     "আমন্ত্রণ"
    ],
    "model": [
-    "আমরা একসাথে দুপুরের খাবার খেয়েছি অনেকদিন হয়ে গেছে। আমি অস্ট্রেলিয়ায় তিন সপ্তাহ কাটিয়েছি। আমি ওখানে তিনটে জাদুঘর দেখেছি। টম এখনো আসেনি। তুমি আজ রাতে খাবারের জন্য আমার বাসায় আসো না কেন? আমি আমার বন্ধুদের আমন্ত্রণ জানিয়েছি।",
-    "Opens with অনেকদিন হয়ে গেছে, reports experiences in the perfect, uses এখনো … আসেনি and ends with a natural invitation."
+    "প্রিয় রিতা, কেমন আছো? আমরা একসাথে দুপুরের খাবার খেয়েছি অনেকদিন হয়ে গেছে। আমি অস্ট্রেলিয়ায় গিয়েছিলাম, ওখানে তিন সপ্তাহ কাটিয়েছি। আমি তিনটে জাদুঘর দেখেছি, আর সমুদ্রের ধারে অনেক হেঁটেছি। আমি অনেক ছবিও তুলেছি, কিন্তু এখনো কাউকে দেখাইনি। তুমি আজ রাতে আমার বাসায় খেতে আসো না! আমি আমার বন্ধুদের আমন্ত্রণ জানিয়েছি। মিনা এসে গেছে, কিন্তু টম এখনো আসেনি। আমি মাছ আর ভাত রান্না করেছি, আর তোমার জন্য একটা ছোট উপহারও এনেছি। রাত আটটার মধ্যে চলে এসো। আমরা খেতে খেতে গল্প করব আর ছবিগুলো দেখব।",
+    "Opens with অনেকদিন হয়ে গেছে, reports experiences in the perfect, uses এখনো … দেখাইনি / আসেনি and makes the invitation warm with আসো না!"
    ]
   }
  },
@@ -1138,7 +1138,7 @@ export const EXT_ADV_BN = advBlock('bn', 28, [
    ]
   },
   "writing": {
-   "prompt": "Write to a friend about an event you missed. Say what you wish had been possible, what you could have done, why it did not happen, what you should have done, and what you will do if all goes well next time.",
+   "prompt": "Write to a friend (100–130 words) about an event you missed. Say what you wish had been possible, what you could have done, why it did not happen, what you should have done, and what you will do if all goes well next time.",
    "sub": "A wish with যদি … পারতাম, a 'could have … but' sentence with কিন্তু, a 'should have' sentence with উচিত ছিল, and a real condition with -লে.",
    "use": [
     "পারতাম",
@@ -1146,8 +1146,8 @@ export const EXT_ADV_BN = advBlock('bn', 28, [
     "উচিত ছিল"
    ],
    "model": [
-    "যদি আমি তোমার সাথে পার্টিতে যেতে পারতাম। আমি তোমার সাথে যেতে পারতাম, কিন্তু আমার সময় ছিল না। আমার আগেই তোমাকে বলা উচিত ছিল। সবকিছু ঠিকঠাক থাকলে আমি তোমার সাথে দেখা করব।",
-    "Moves from an unreal wish to a real plan, contrasting -তাম forms with the real condition থাকলে."
+    "প্রিয় রানা, তোমার পার্টির ছবিগুলো দেখে আমার মন খারাপ হয়ে গেল। যদি আমি তোমার সাথে পার্টিতে যেতে পারতাম! তাহলে পুরোনো বন্ধুদের সাথে দেখা হতো, আর আমরা আগের মতো একসাথে গান গাইতাম। আমি কাজ শেষ করে একটু দেরিতে যেতে পারতাম, কিন্তু সেদিন অফিসে অনেক কাজ ছিল, আর বাড়ি ফিরতে রাত এগারোটা বেজে গেল। তখন এত ক্লান্ত ছিলাম যে তোমাকে ফোনও করিনি। আসলে আমার আগেই তোমাকে বলা উচিত ছিল যে আমি হয়তো আসতে পারব না। তুমি আমার জন্য অপেক্ষা করেছ শুনে আরও খারাপ লাগছে। দয়া করে রাগ কোরো না। সামনের মাসে তোমার বোনের জন্মদিন, তাই না? সবকিছু ঠিকঠাক থাকলে আমি সেদিন সবার আগে এসে তোমাকে রান্নায় সাহায্য করব। আর কোনো সমস্যা হলে অন্তত দুই দিন আগে তোমাকে জানাব। ভালো থেকো।",
+    "Moves from an unreal wish to a real plan, contrasting the unreal forms পারতাম, হতো and গাইতাম with the real conditions থাকলে and হলে."
    ]
   }
  },

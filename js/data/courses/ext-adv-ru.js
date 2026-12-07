@@ -431,8 +431,8 @@ export const EXT_ADV_RU = advBlock('ru', 28, [
     "бледная"
    ],
    "model": [
-    "Том утверждает, что он не плакал. Она настаивает на том, что говорит правду. Том сказал, что я бледная. Я была нечестной с ним. Я действительно об этом сожалею.",
-    "The model separates two attributed claims from the female narrator’s report and her own admission."
+    "Вчера вечером Том и Мэри поссорились, и теперь каждый рассказывает свою историю. Том утверждает, что он не плакал. Мэри говорит, что видела слёзы у него на глазах. Она настаивает на том, что говорит правду. Я не знаю, кто из них прав, потому что я пришла позже. Потом Том сказал, что я бледная. Я ответила, что просто устала, но это была неправда. На самом деле я боялась, что они поссорились из-за меня. Я была нечестной с Томом. Я действительно об этом сожалею и завтра всё ему расскажу.",
+    "The model separates the attributed claims (утверждает, говорит, настаивает) from the female narrator’s report and her own admission; she gives no verdict on who is right."
    ]
   }
  },
@@ -884,7 +884,7 @@ export const EXT_ADV_RU = advBlock('ru', 28, [
    ]
   },
   "writing": {
-   "prompt": "Write 80–150 words as a short explanatory note for a discussion group. Use a geographical cause, a historical process and a carefully scoped warning to illustrate different relationships between clauses. Keep each example’s content intact. You may reuse the full supplied sentences, adding a brief closing stance from the attested material.",
+   "prompt": "Write 100–130 words as a short explanatory note for a discussion group. Use a geographical cause, a historical process and a carefully scoped warning to illustrate different relationships between clauses. Keep each example’s content intact. You may reuse the full supplied sentences, adding a brief closing stance from the attested material.",
    "sub": "A good answer preserves cause versus time, the parallel development in the historical example, and the difference between an absent guarantee and certain failure.",
    "use": [
     "поскольку",
@@ -892,8 +892,8 @@ export const EXT_ADV_RU = advBlock('ru', 28, [
     "гарантировать"
    ],
    "model": [
-    "Поскольку Монтевидео находится к югу от экватора, там лето, когда в Северном полушарии зима, и наоборот. По мере того как знание греческого языка ухудшалось, Запад оказался отрезанным от своих философских и научных греческих корней. Он предупреждает: \"Никто не может гарантировать, что какой-либо план действий в Ираке в текущей ситуации сможет остановить религиозную войну, растущее насилие или надвигающийся хаос\". Опыт важен.",
-    "The model keeps three different clause relationships intact and retains the warning’s limited claim."
+    "Вот три примера того, как могут быть связаны части длинного предложения. Первый пример объясняет причину: «Поскольку Монтевидео находится к югу от экватора, там лето, когда в Северном полушарии зима, и наоборот». Слово «когда» указывает здесь только на время. Во втором примере два процесса идут вместе: «По мере того как знание греческого языка ухудшалось, Запад оказался отрезанным от своих философских и научных греческих корней». В третьем примере автор предупреждает: «Никто не может гарантировать, что какой-либо план действий в Ираке в текущей ситуации сможет остановить религиозную войну, растущее насилие или надвигающийся хаос». Это не значит, что любой план обязательно закончится неудачей. Автор говорит только о том, что гарантии нет. Поэтому читайте такие предложения медленно и не спешите с выводами. Опыт важен, но внимание ещё важнее.",
+    "The model keeps three different clause relationships intact, names each one, and separates an absent guarantee from certain failure."
    ]
   }
  },
@@ -1345,8 +1345,8 @@ export const EXT_ADV_RU = advBlock('ru', 28, [
     "бактерии"
    ],
    "model": [
-    "По сообщениям полиции, водителю автомобиля, сбившего фотографа, скорее всего, не будет предъявлено уголовное обвинение. Как говорится в иске, отходы из лагеря ООН не прошли надлежащую санитарную обработку, в результате чего бактерии попали в приток реки Артибонит, одной из крупнейших в Гаити. Они анализировали результаты. Опыт важен.",
-    "The model retains the reported sources, the likelihood qualifier, and the lawsuit’s causal chain."
+    "Коротко о двух сообщениях, которые легко понять неправильно. Первое касается дорожной аварии. По сообщениям полиции, водителю автомобиля, сбившего фотографа, скорее всего, не будет предъявлено уголовное обвинение. Это не означает, что водитель невиновен: полиция говорит лишь о том, что обвинение маловероятно. Второе сообщение касается судебного дела. Как говорится в иске, отходы из лагеря ООН не прошли надлежащую санитарную обработку, в результате чего бактерии попали в приток реки Артибонит, одной из крупнейших в Гаити. Подчеркнём, что это утверждают авторы иска, а сам по себе иск ещё ничего не доказывает. В обоих случаях важно помнить, кто говорит и насколько он уверен. Мы не делаем собственных выводов, а только передаём то, что сказано в источниках.",
+    "The model retains the reported sources, the likelihood qualifier and the lawsuit’s causal chain, and says openly what each report does not establish."
    ]
   }
  }

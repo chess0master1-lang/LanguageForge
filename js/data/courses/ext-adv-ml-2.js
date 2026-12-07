@@ -212,13 +212,13 @@ export const EXT_ADV_ML_2 = advBlock('ml', 32, [
    ]
   },
   "writing": {
-   "prompt": "Write four short polite requests that you might say or write in a house: ask someone to wait, to open something and to write about their home. Use ദയവായി in each request and at least two words from the list. Aim for roughly 80 to 150 words if you can; short sentences are fine.",
+   "prompt": "Write five or six short polite requests that you might say or write in a house: for example, ask someone to wait, to open something and to write about their home. Use ദയവായി in each request and at least two words from the list.",
    "sub": "A good answer starts every request with ദയവായി and uses -ഊ for spoken requests and -ക for written instructions.",
    "use": [
     "ജനാല"
    ],
    "model": [
-    "ദയവായി ഇവിടെ കാത്തിരിക്കൂ. ദയവായി ആ ജനാല തുറക്കൂ. ദയവായി ഈ കുപ്പി തുറക്കുക. ദയവായി നിങ്ങളുടെ വീടിനെ പറ്റി എഴുതുക.",
+    "ദയവായി ഇവിടെ കാത്തിരിക്കൂ. ദയവായി ആ ജനാല തുറക്കൂ. ദയവായി എനിക്ക് വെള്ളം തരൂ. ദയവായി ഈ കുപ്പി തുറക്കുക. ദയവായി നിങ്ങളുടെ വീടിനെ പറ്റി എഴുതുക.",
     "The model opens each request with ദയവായി and shows both the spoken -ഊ and the written -ക endings."
    ]
   }
@@ -662,14 +662,14 @@ export const EXT_ADV_ML_2 = advBlock('ml', 32, [
    ]
   },
   "writing": {
-   "prompt": "Write four or five short sentences giving reasons for what you did or did not do, for example staying inside or closing a window. Use -തിനാൽ at least once and കാരണം once, and use at least two words from the list. Aim for roughly 80 to 150 words if you can; short sentences are fine.",
+   "prompt": "Write a short text (100–150 words) giving reasons for what you did or did not do, for example staying inside or closing a window. Use -തിനാൽ at least once and കാരണം once, and use at least two words from the list.",
    "sub": "A good answer puts each reason before its result, uses -തിനാൽ after a clause and കാരണം after a noun.",
    "use": [
     "തണുപ്പായതിനാൽ"
    ],
    "model": [
-    "വളരെ തണുപ്പായതിനാൽ ഞാൻ പുറത്തു പോയില്ല. കൊതുകുകൾ കാരണം ഞങ്ങൾക്ക് ജനാല അടയ്ക്കേണ്ടി വന്നു. മാരിയോ എന്നോട് കളവു പറഞ്ഞതിനാൽ, മേലിൽ അവനോടു ഞാൻ സംസാരിക്കുകയില്ല.",
-    "The model gives three reasons, each before its result, with both -തിനാൽ and കാരണം."
+    "കഴിഞ്ഞ ശനിയാഴ്ച ഞാൻ ദിവസം മുഴുവൻ വീട്ടിൽ തന്നെ ആയിരുന്നു. വളരെ തണുപ്പായതിനാൽ ഞാൻ പുറത്തു പോയില്ല. ശക്തമായ മഴ ഉണ്ടായിരുന്നതിനാൽ വഴിയിൽ ആരും ഉണ്ടായിരുന്നില്ല. മഴ കാരണം ഞങ്ങളുടെ ഗ്രാമത്തിൽ വൈദ്യുതി ഇല്ലായിരുന്നു. വൈദ്യുതി ഇല്ലാതിരുന്നതിനാൽ എനിക്ക് കമ്പ്യൂട്ടർ ഉപയോഗിക്കാൻ കഴിഞ്ഞില്ല. അതുകൊണ്ട് ഞാൻ ഒരു പഴയ പുസ്തകം വായിച്ചു.\n\nവൈകുന്നേരം മഴ നിന്നു. മുറിയിൽ നല്ല ചൂട് ഉണ്ടായിരുന്നതിനാൽ ഞാൻ ജനാല തുറന്നു. പക്ഷേ കൊതുകുകൾ കാരണം ഞങ്ങൾക്ക് ജനാല അടയ്ക്കേണ്ടി വന്നു.\n\nഅപ്പോൾ എന്റെ സുഹൃത്ത് മാരിയോ എന്നെ ഫോണിൽ വിളിച്ചു. ഞങ്ങൾ ഞായറാഴ്ച ഒരു സിനിമ കാണാൻ തീരുമാനിച്ചിരുന്നു. സുഖമില്ലാത്തതിനാൽ തനിക്ക് വരാൻ കഴിയില്ല എന്ന് അവൻ പറഞ്ഞു. എന്നാൽ ഞായറാഴ്ച ഞാൻ അവനെ കടൽത്തീരത്ത് കണ്ടു! മാരിയോ എന്നോട് കളവു പറഞ്ഞതിനാൽ എനിക്ക് വളരെ ദേഷ്യം വന്നു. അവൻ ക്ഷമ ചോദിക്കാത്തതിനാൽ, മേലിൽ അവനോടു ഞാൻ സംസാരിക്കുകയില്ല. അവന് മറ്റൊരു കാരണം ഉണ്ടായിരുന്നോ എന്ന് എനിക്ക് അറിയില്ല. എന്തായാലും, വിശ്വാസം സൗഹൃദത്തിന്റെ ഒരു പ്രധാന ഭാഗമായതിനാൽ, ഇത്തരം ചെറിയ കളവ് പോലും എനിക്ക് ഇഷ്ടമല്ല.",
+    "The model tells one weekend and puts each reason before its result, with -തിനാൽ after a clause and കാരണം after a noun."
    ]
   }
  }
