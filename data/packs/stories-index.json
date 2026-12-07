@@ -1,0 +1,192 @@
+{
+"source": "Pratham Books, African Storybook and Global African Storybook Project (CC BY 4.0 or public domain)",
+"packs": [
+{
+"code": "sto_fa",
+"name": "Persian (Farsi)",
+"script": "arabic",
+"dir": "rtl",
+"bcp47": "fa",
+"bands": {
+"A1": 23,
+"A2": 105,
+"B1": 171,
+"B2": 16,
+"C1": 0
+},
+"id": "fa",
+"n": 315,
+"audio": 299
+},
+{
+"code": "sto_gu",
+"name": "Gujarati",
+"script": "gujarati",
+"dir": "ltr",
+"bcp47": "gu",
+"bands": {
+"A1": 7,
+"A2": 86,
+"B1": 110,
+"B2": 29,
+"C1": 0
+},
+"id": "gu",
+"n": 232,
+"audio": 0
+},
+{
+"code": "sto_kn",
+"name": "Kannada",
+"script": "kannada",
+"dir": "ltr",
+"bcp47": "kn",
+"bands": {
+"A1": 41,
+"A2": 210,
+"B1": 317,
+"B2": 52,
+"C1": 0
+},
+"id": "kn",
+"n": 620,
+"audio": 0
+},
+{
+"code": "sto_ko",
+"name": "Korean",
+"script": "hangul",
+"dir": "ltr",
+"bcp47": "ko",
+"bands": {
+"A1": 21,
+"A2": 104,
+"B1": 236,
+"B2": 24,
+"C1": 0
+},
+"id": "ko",
+"n": 385,
+"audio": 382
+},
+{
+"code": "sto_ml",
+"name": "Malayalam",
+"script": "malayalam",
+"dir": "ltr",
+"bcp47": "ml",
+"bands": {
+"A1": 8,
+"A2": 54,
+"B1": 66,
+"B2": 21,
+"C1": 0
+},
+"id": "ml",
+"n": 149,
+"audio": 0
+},
+{
+"code": "sto_ta",
+"name": "Tamil",
+"script": "tamil",
+"dir": "ltr",
+"bcp47": "ta",
+"bands": {
+"A1": 10,
+"A2": 50,
+"B1": 89,
+"B2": 30,
+"C1": 0
+},
+"id": "ta",
+"n": 179,
+"audio": 0
+},
+{
+"code": "sto_te",
+"name": "Telugu",
+"script": "telugu",
+"dir": "ltr",
+"bcp47": "te",
+"bands": {
+"A1": 12,
+"A2": 178,
+"B1": 244,
+"B2": 64,
+"C1": 0
+},
+"id": "te",
+"n": 498,
+"audio": 0
+},
+{
+"code": "sto_tl",
+"name": "Tagalog",
+"script": "latin",
+"dir": "ltr",
+"bcp47": "tl",
+"bands": {
+"A1": 16,
+"A2": 66,
+"B1": 160,
+"B2": 27,
+"C1": 0
+},
+"id": "tl",
+"n": 269,
+"audio": 266
+},
+{
+"code": "sto_ur",
+"name": "Urdu",
+"script": "arabic",
+"dir": "rtl",
+"bcp47": "ur",
+"bands": {
+"A1": 23,
+"A2": 72,
+"B1": 124,
+"B2": 10,
+"C1": 0
+},
+"id": "ur",
+"n": 229,
+"audio": 226
+},
+{
+"code": "sto_xh",
+"name": "Xhosa",
+"script": "latin",
+"dir": "ltr",
+"bcp47": "xh",
+"bands": {
+"A1": 18,
+"A2": 95,
+"B1": 197,
+"B2": 46,
+"C1": 0
+},
+"id": "xh",
+"n": 356,
+"audio": 0
+},
+{
+"code": "sto_zu",
+"name": "Zulu",
+"script": "latin",
+"dir": "ltr",
+"bcp47": "zu",
+"bands": {
+"A1": 28,
+"A2": 110,
+"B1": 174,
+"B2": 32,
+"C1": 0
+},
+"id": "zu",
+"n": 344,
+"audio": 0
+}
+]
+}

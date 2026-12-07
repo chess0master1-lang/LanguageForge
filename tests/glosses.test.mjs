@@ -17,7 +17,7 @@ test('frequent words open with their usual meaning, not a rare or archaic one', 
 
 test('every reviewed meaning is the one installed', () => {
   const dir = new URL('scripts/vocab/authored/', root), off = [];
-  for (const id of ['zh', 'yue', 'it', 'es', 'ja', 'fr', 'pt', 'de', 'ru', 'nl', 'pl', 'arb', 'tr', 'cs', 'hu', 'ca', 'fi', 'bn', 'hy', 'gl', 'mr', 'th', 'my', 'jv', 'da', 'nb', 'uk', 'is', 'sv', 'vi']) {
+  for (const id of ['zh', 'yue', 'it', 'es', 'ja', 'fr', 'pt', 'de', 'ru', 'nl', 'pl', 'arb', 'tr', 'cs', 'hu', 'ca', 'fi', 'bn', 'hy', 'gl', 'mr', 'th', 'my', 'jv', 'da', 'nb', 'uk', 'is', 'sv', 'vi', 'lb', 'ko']) {
     assert.ok(readdirSync(dir).includes(`${id}.override.tsv`));
     const g = new Map(words(id).map(w => [w[0], w[1]]));
     const last = new Map(readFileSync(new URL(`${id}.override.tsv`, dir), 'utf8').split(/\r?\n/).filter(l => l && l[0] !== '#').map(l => l.split('\t')).map(p => [p[0], p[2]]));

@@ -4,6 +4,19 @@ This file is the standing instruction for every development session. Read it bef
 **Ultimate mission directive** (2 December 2026) below supersedes earlier priorities wherever they conflict; the
 earlier directives that follow it remain in force where they do not.
 
+## Project Omega Phase II (owner, 6 December 2026, evening) — active; supplements Project Omega below
+
+- The loop: read docs/CHECKPOINT.md, take the highest-value task, build, validate, commit, publish, checkpoint, take the next. A
+  finished task, language, test run, release or report is not a stopping point. Stop only for the owner, a real usage, permission or
+  legal limit, or no independent work left; then leave exact continuation notes. Never claim work continues after a session ends.
+- Finish whole languages first. Milestones are counted on the DEPTH standard (25, 30, 40, 50, 75, 100, 150, 200, … 1,000+);
+  structural coverage, depth, technical validation, linguistic review, assessment validity and learner outcomes stay separate.
+- Meeting a count is not enough: explanations must teach, tasks must need original language, levels follow real demands, not length.
+- Beginner drills carry no slurs, obscenity or explicit words; advanced, labelled, optional teaching about them is allowed.
+- Agents save partial work; recover it before restarting. Search for further legitimate sources per gap; one blocked source never
+  stops the rest. Then C2, the near-native pathway and the benchmark against Duolingo and Rosetta Stone, claims only with evidence.
+- data/progress.json is the machine-readable progress record (scripts/report/progress.mjs). 200 GB ceiling, no mandatory costs.
+
 ## Project Omega (owner, 6 December 2026) — permanent execution mandate, active until completed or stopped by the owner
 
 Confirms and extends the 5 December directive below; condensed from the owner's text.

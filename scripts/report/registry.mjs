@@ -139,7 +139,7 @@ for (const l of CATALOG) {
     const firstCorpus = ordered.find(u => u.corpus && !/^Scripture/.test(u.part || ''));
     r.pathwayStart = firstCorpus ? firstCorpus.part : null;
   }
-  r.storageMB = +((bytes + size(`data/vocab/${l.id}.json`) + size(`data/dict/${l.id}.json`) + dirSize(`data/audio/fleurs/${l.id}`) + dirSize(`data/audio/openslr/${l.id}`) + dirSize(`data/audio/cv/${l.id}`) + dirSize(`data/audio/ll/${l.id}`)) / 1e6).toFixed(1);
+  r.storageMB = +((bytes + size(`data/vocab/${l.id}.json`) + size(`data/dict/${l.id}.json`) + dirSize(`data/audio/fleurs/${l.id}`) + dirSize(`data/audio/openslr/${l.id}`) + dirSize(`data/audio/cv/${l.id}`) + dirSize(`data/audio/stories/${l.id}`) + dirSize(`data/audio/ll/${l.id}`)) / 1e6).toFixed(1);
   // skills
   r.skills = {
     speaking: r.rolePlayLevels.length >= 5 ? 'yes' : r.rolePlays ? 'part' : 'no',

@@ -117,9 +117,18 @@ export function pickDistractors(items, target, rnd = Math.random, n = 3, { text 
   const out = [];
   for (const ok of [...tiers, () => true]) {
     if (out.length >= n) break;
-    const cand = items.filter(x => x !== target && x.id !== target.id && ok(x) && !seen.has(text(x)));
-    const near = shuffle(cand, rnd).sort((a, b) => Math.abs((text(a) || '').length - goal) - Math.abs((text(b) || '').length - goal)).slice(0, 10);
-    for (const x of shuffle(near, rnd)) { if (out.length >= n) break; if (seen.has(text(x))) continue; seen.add(text(x)); out.push(x); }
+    // the ten items closest in length, ties broken at random, in one pass: large courses have 28,000 items
+    const near = [];
+    for (const x of items) {
+      if (x === target || x.id === target.id || !ok(x)) continue;
+      const s = text(x), d = Math.abs((s || '').length - goal);
+      if (near.length === 10 && d > near[9].d || seen.has(s)) continue;
+      const r = rnd();
+      if (near.length === 10) { if (d === near[9].d && r >= near[9].r) continue; near.pop(); }
+      let k = near.length; while (k && (near[k - 1].d > d || near[k - 1].d === d && near[k - 1].r > r)) k--;
+      near.splice(k, 0, { x, d, r });
+    }
+    for (const { x } of shuffle(near, rnd)) { if (out.length >= n) break; if (seen.has(text(x))) continue; seen.add(text(x)); out.push(x); }
   }
   return out;
 }
@@ -131,7 +140,7 @@ function sentenceExercise2(course, v, card, stage, { rnd = Math.random, tts = fa
   // Dictation-only sentences (native recordings whose source has no English translation): listening practice only.
   if (!v.en?.[0]) return base.audioUrl ? { ...base, explain: 'The source has no English translation for this recording: listen and write what you hear.', type: 'listen', skill: 'listening', input: 'text', prompt: null, audio: v.t, autoplay: true, instruction: 'Type what you hear', answer: [v.t, ...(v.alts || [])], mode: 'target' } : null;
   const toks = sentTokens(course, v.t);
-  const distract = pickDistractors(course.vocab, v, rnd, 3, { text: x => x.en?.[0] ?? x.g, tiers: [x => x.sentence && x.en?.[0] && x.lvl === v.lvl, x => x.sentence && x.en?.[0]] });
+  const distract = () => pickDistractors(course.vocab, v, rnd, 3, { text: x => x.en?.[0] ?? x.g, tiers: [x => x.sentence && x.en?.[0] && x.lvl === v.lvl, x => x.sentence && x.en?.[0]] });
   let type = forceType;
   if (!type || ['recognize', 'cloze'].includes(type) && toks.length < 3) {
     const opts = stage === 0 ? ['choose'] : stage === 1 ? [toks.length >= 3 && toks.length <= 12 ? 'order' : 'choosetl', 'choosetl']
@@ -142,9 +151,9 @@ function sentenceExercise2(course, v, card, stage, { rnd = Math.random, tts = fa
   if (type === 'recognize') type = 'choose';
   switch (type) {
     case 'choose':
-      return { ...base, type: 'choose', skill: 'reading', skill2: 'vocabulary', input: 'choice', prompt: v.t, promptTl: true, choices: shuffle([v, ...distract], rnd).map(x => x.en?.[0] ?? x.g), answer: [v.en[0]], mode: 'gloss', audio: v.t, instruction: 'What does this sentence mean?' };
+      return { ...base, type: 'choose', skill: 'reading', skill2: 'vocabulary', input: 'choice', prompt: v.t, promptTl: true, choices: shuffle([v, ...distract()], rnd).map(x => x.en?.[0] ?? x.g), answer: [v.en[0]], mode: 'gloss', audio: v.t, instruction: 'What does this sentence mean?' };
     case 'choosetl':
-      return { ...base, type: 'choosetl', skill: 'grammar', skill2: 'vocabulary', input: 'choice', prompt: v.en[0], choices: shuffle([v, ...distract], rnd).map(x => x.t), choicesTl: true, answer: [v.t], mode: 'target', instruction: `Which is the ${course.name} sentence?` };
+      return { ...base, type: 'choosetl', skill: 'grammar', skill2: 'vocabulary', input: 'choice', prompt: v.en[0], choices: shuffle([v, ...distract()], rnd).map(x => x.t), choicesTl: true, answer: [v.t], mode: 'target', instruction: `Which is the ${course.name} sentence?` };
     case 'order': {
       if (toks.length < 3) return sentenceExercise2(course, v, card, 0, { rnd, tts, forceType: 'choose' });
       let sh = shuffle(toks, rnd); let n = 0; while (sh.join('') === toks.join('') && n++ < 5) sh = shuffle(toks, rnd);
@@ -392,10 +401,10 @@ export function mcqComprehension(course, passage, rnd = Math.random) {
   // the transcript is shown only after answering.
   if (passage.audio) return passage.qs.map((q, i) => ({
     courseId: course.id, type: 'choose', skill: 'listening', level: lvl(passage.level), input: 'choice', prompt: q.q, promptTl: true, instruction: 'Listen to the passage, then choose the answer',
-    audioUrl: passage.audio, credit: 'Recording: FLEURS native readers (Google) · CC BY 4.0. Passage and questions: Belebele (Meta AI) · CC BY-SA 4.0.',
+    audioUrl: passage.audio, credit: 'Recording: FLEURS native readers (Google) · CC BY 4.0. Passage and questions: ' + (passage.own ? 'FLORES-200 and Belebele (Meta AI), questions translated for this course, awaiting native-speaker review · CC BY-SA 4.0.' : 'Belebele (Meta AI) · CC BY-SA 4.0.'),
     choices: shuffle(q.choices, rnd), choicesTl: true, answer: [q.a], mode: 'target', cardId: null, explain: `Transcript: ${passage.text}`, belebele: `${passage.id}.${i}`, listenPassage: true,
   }));
-  const ctx = { title: passage.title, level: passage.level, kind: 'Passage', paras: [[passage.text, '']], source: 'Belebele (Meta AI) · CC BY-SA 4.0', license: 'CC BY-SA 4.0' };
+  const ctx = { title: passage.title, level: passage.level, kind: 'Passage', paras: [[passage.text, '']], source: passage.own ? 'FLORES-200 and Belebele (Meta AI); questions translated for this course, awaiting native-speaker review · CC BY-SA 4.0' : 'Belebele (Meta AI) · CC BY-SA 4.0', license: 'CC BY-SA 4.0' };
   return passage.qs.map((q, i) => ({
     courseId: course.id, type: 'choose', skill: 'reading', level: lvl(passage.level), input: 'choice', prompt: q.q, promptTl: true, instruction: 'Read the passage, then choose the answer',
     choices: shuffle(q.choices, rnd), choicesTl: true, answer: [q.a], mode: 'target', context: ctx, contextKind: 'text', cardId: null, explain: `Passage: ${passage.title}`, belebele: `${passage.id}.${i}`,

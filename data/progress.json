@@ -1,0 +1,792 @@
+{
+ "generated": "2026-12-07",
+ "basedOnCommit": "c7486af2",
+ "version": "lf-v0.10.1095",
+ "counts": {
+  "catalogue": 379,
+  "withCourse": 359,
+  "writtenToC1": 179,
+  "structurallyComplete": 37,
+  "deep": 34,
+  "nativeReviewed": 0,
+  "learnerValidated": 0
+ },
+ "structurallyComplete": [
+  "arb",
+  "es",
+  "fr",
+  "it",
+  "pt",
+  "gl",
+  "de",
+  "lb",
+  "nl",
+  "af",
+  "sv",
+  "nb",
+  "da",
+  "is",
+  "ca",
+  "ru",
+  "uk",
+  "pl",
+  "cs",
+  "hy",
+  "ur",
+  "bn",
+  "mr",
+  "ne",
+  "ta",
+  "ml",
+  "tr",
+  "fi",
+  "hu",
+  "zh",
+  "yue",
+  "my",
+  "ja",
+  "ko",
+  "vi",
+  "th",
+  "jv"
+ ],
+ "deep": [
+  "arb",
+  "es",
+  "fr",
+  "it",
+  "pt",
+  "gl",
+  "de",
+  "lb",
+  "nl",
+  "sv",
+  "nb",
+  "da",
+  "is",
+  "ca",
+  "ru",
+  "uk",
+  "pl",
+  "cs",
+  "hy",
+  "ur",
+  "bn",
+  "mr",
+  "ta",
+  "tr",
+  "fi",
+  "hu",
+  "zh",
+  "yue",
+  "my",
+  "ja",
+  "ko",
+  "vi",
+  "th",
+  "jv"
+ ],
+ "depthGaps": {
+  "af": {
+   "A1": [
+    "texts 1/2",
+    "writing models 1/2",
+    "culture tasks 1/2"
+   ],
+   "A2": [
+    "dialogues 2/3",
+    "texts 1/3",
+    "writing models 1/2"
+   ],
+   "B1": [
+    "writing models 1/2",
+    "listening passages 0/3"
+   ],
+   "B2": [
+    "units 5/6",
+    "grammar topics 5/8",
+    "grammar drills 18/24",
+    "writing models 1/2",
+    "taught words 74/120",
+    "listening passages 1/3"
+   ],
+   "C1": [
+    "grammar topics 6/8",
+    "grammar drills 18/24",
+    "taught words 46/120"
+   ]
+  },
+  "ne": {
+   "A1": [
+    "culture tasks 1/2"
+   ],
+   "A2": [
+    "texts 2/3",
+    "culture tasks 1/2"
+   ],
+   "B1": [
+    "culture tasks 1/2"
+   ],
+   "B2": [
+    "taught words 100/120",
+    "culture tasks 1/2"
+   ],
+   "C1": [
+    "taught words 97/120",
+    "culture tasks 1/2"
+   ]
+  },
+  "ml": {
+   "A1": [
+    "dialogues 2/3",
+    "texts 1/2",
+    "writing models 1/2"
+   ],
+   "A2": [
+    "dialogues 2/3",
+    "texts 1/3",
+    "writing models 1/2",
+    "register tasks 1/2"
+   ],
+   "B1": [
+    "writing models 1/2"
+   ],
+   "B2": [
+    "units 4/6",
+    "writing models 1/2",
+    "taught words 67/120",
+    "register tasks 1/2"
+   ],
+   "C1": [
+    "units 5/6",
+    "grammar topics 5/8",
+    "grammar drills 12/24",
+    "dialogues 2/3",
+    "writing models 1/2",
+    "taught words 29/120",
+    "culture tasks 1/2",
+    "register tasks 1/2"
+   ]
+  }
+ },
+ "nearest": [
+  {
+   "id": "fa",
+   "gaps": [
+    "A1 listening: practice, assessment"
+   ]
+  },
+  {
+   "id": "gu",
+   "gaps": [
+    "A1 reading: practice"
+   ]
+  },
+  {
+   "id": "kn",
+   "gaps": [
+    "C1 vocabulary: instruction, practice"
+   ]
+  },
+  {
+   "id": "tl",
+   "gaps": [
+    "A1 listening: practice, assessment"
+   ]
+  },
+  {
+   "id": "az",
+   "gaps": [
+    "A1 listening: practice, assessment",
+    "A2 listening: practice, assessment",
+    "B1 listening: assessment"
+   ]
+  },
+  {
+   "id": "be",
+   "gaps": [
+    "A1 listening: practice, assessment",
+    "A2 listening: practice, assessment",
+    "B1 listening: assessment"
+   ]
+  },
+  {
+   "id": "bg",
+   "gaps": [
+    "A1 listening: practice, assessment",
+    "A2 listening: practice, assessment",
+    "B1 listening: assessment"
+   ]
+  },
+  {
+   "id": "ceb",
+   "gaps": [
+    "A1 listening: practice, assessment",
+    "A2 listening: practice, assessment",
+    "B1 listening: assessment"
+   ]
+  },
+  {
+   "id": "cy",
+   "gaps": [
+    "A1 listening: practice, assessment",
+    "A2 listening: practice, assessment",
+    "B1 listening: assessment"
+   ]
+  },
+  {
+   "id": "el",
+   "gaps": [
+    "A1 listening: practice, assessment",
+    "A2 listening: practice, assessment",
+    "B1 listening: assessment"
+   ]
+  },
+  {
+   "id": "et",
+   "gaps": [
+    "A1 listening: practice, assessment",
+    "A2 listening: practice, assessment",
+    "B1 listening: assessment"
+   ]
+  },
+  {
+   "id": "ga",
+   "gaps": [
+    "A1 listening: practice, assessment",
+    "A2 listening: practice, assessment",
+    "B1 listening: assessment"
+   ]
+  },
+  {
+   "id": "ha",
+   "gaps": [
+    "A1 listening: practice, assessment",
+    "A2 listening: practice, assessment",
+    "B1 listening: assessment"
+   ]
+  },
+  {
+   "id": "hi",
+   "gaps": [
+    "A1 listening: practice, assessment",
+    "A2 listening: practice, assessment",
+    "B1 listening: assessment"
+   ]
+  },
+  {
+   "id": "hr",
+   "gaps": [
+    "A1 listening: practice, assessment",
+    "A2 listening: practice, assessment",
+    "B1 listening: assessment"
+   ]
+  },
+  {
+   "id": "id",
+   "gaps": [
+    "A1 listening: practice, assessment",
+    "A2 listening: practice, assessment",
+    "B1 listening: assessment"
+   ]
+  },
+  {
+   "id": "ka",
+   "gaps": [
+    "A1 listening: practice, assessment",
+    "A2 listening: practice, assessment",
+    "B1 listening: assessment"
+   ]
+  },
+  {
+   "id": "lt",
+   "gaps": [
+    "A1 listening: practice, assessment",
+    "A2 listening: practice, assessment",
+    "B1 listening: assessment"
+   ]
+  },
+  {
+   "id": "lv",
+   "gaps": [
+    "A1 listening: practice, assessment",
+    "A2 listening: practice, assessment",
+    "B1 listening: assessment"
+   ]
+  },
+  {
+   "id": "mk",
+   "gaps": [
+    "A1 listening: practice, assessment",
+    "A2 listening: practice, assessment",
+    "B1 listening: assessment"
+   ]
+  },
+  {
+   "id": "mn",
+   "gaps": [
+    "A1 listening: practice, assessment",
+    "A2 listening: practice, assessment",
+    "B1 listening: assessment"
+   ]
+  },
+  {
+   "id": "ms",
+   "gaps": [
+    "A1 listening: practice, assessment",
+    "A2 listening: practice, assessment",
+    "B1 listening: assessment"
+   ]
+  },
+  {
+   "id": "mt",
+   "gaps": [
+    "A1 listening: practice, assessment",
+    "A2 listening: practice, assessment",
+    "B1 listening: assessment"
+   ]
+  },
+  {
+   "id": "oc",
+   "gaps": [
+    "A1 listening: practice, assessment",
+    "A2 listening: practice, assessment",
+    "B1 listening: assessment"
+   ]
+  },
+  {
+   "id": "ro",
+   "gaps": [
+    "A1 listening: practice, assessment",
+    "A2 listening: practice, assessment",
+    "B1 listening: assessment"
+   ]
+  },
+  {
+   "id": "sk",
+   "gaps": [
+    "A1 listening: practice, assessment",
+    "A2 listening: practice, assessment",
+    "B1 listening: assessment"
+   ]
+  },
+  {
+   "id": "sl",
+   "gaps": [
+    "A1 listening: practice, assessment",
+    "A2 listening: practice, assessment",
+    "B1 listening: assessment"
+   ]
+  },
+  {
+   "id": "sw",
+   "gaps": [
+    "A1 listening: practice, assessment",
+    "A2 listening: practice, assessment",
+    "B1 listening: assessment"
+   ]
+  },
+  {
+   "id": "uz",
+   "gaps": [
+    "A1 listening: practice, assessment",
+    "A2 listening: practice, assessment",
+    "B1 listening: assessment"
+   ]
+  },
+  {
+   "id": "xh",
+   "gaps": [
+    "A1 listening: assessment",
+    "A2 listening: assessment",
+    "B2 register: instruction, practice, assessment"
+   ]
+  },
+  {
+   "id": "as",
+   "gaps": [
+    "A1 listening: practice, assessment",
+    "A2 listening: practice, assessment",
+    "B1 listening: assessment",
+    "C1 vocabulary: instruction, practice"
+   ]
+  },
+  {
+   "id": "he",
+   "gaps": [
+    "A1 listening: practice, assessment",
+    "A2 listening: practice, assessment",
+    "B1 listening: assessment",
+    "C1 register: assessment"
+   ]
+  },
+  {
+   "id": "mi",
+   "gaps": [
+    "A1 listening: practice, assessment",
+    "A2 listening: practice, assessment",
+    "B1 listening: assessment",
+    "C1 register: assessment"
+   ]
+  },
+  {
+   "id": "sr",
+   "gaps": [
+    "A1 listening: practice, assessment",
+    "A2 listening: practice, assessment",
+    "B1 listening: assessment",
+    "B1 pronunciation: instruction"
+   ]
+  },
+  {
+   "id": "bos",
+   "gaps": [
+    "A1 listening: practice, assessment",
+    "A2 listening: practice, assessment",
+    "B1 listening: assessment",
+    "B1 register: assessment",
+    "C1 register: assessment"
+   ]
+  },
+  {
+   "id": "eo",
+   "gaps": [
+    "A1 culture: instruction, practice, assessment",
+    "A2 culture: practice, assessment",
+    "B1 culture: practice, assessment",
+    "B2 culture: practice, assessment",
+    "C1 culture: practice, assessment"
+   ]
+  },
+  {
+   "id": "kab",
+   "gaps": [
+    "A1 culture: practice, assessment",
+    "A2 culture: practice, assessment",
+    "B1 culture: practice, assessment",
+    "B2 culture: practice, assessment",
+    "C1 culture: practice, assessment"
+   ]
+  },
+  {
+   "id": "km",
+   "gaps": [
+    "B1 pronunciation: instruction",
+    "B1 register: assessment",
+    "B2 pronunciation: instruction",
+    "B2 register: assessment",
+    "C1 register: assessment"
+   ]
+  },
+  {
+   "id": "lg",
+   "gaps": [
+    "A1 listening: practice, assessment",
+    "A2 listening: practice, assessment",
+    "B1 listening: assessment",
+    "B1 pronunciation: instruction",
+    "C1 pronunciation: instruction"
+   ]
+  },
+  {
+   "id": "sq",
+   "gaps": [
+    "A1 listening: practice, assessment",
+    "A2 listening: practice, assessment",
+    "B1 listening: practice, assessment",
+    "B2 listening: practice, assessment",
+    "C1 listening: practice, assessment"
+   ]
+  },
+  {
+   "id": "zu",
+   "gaps": [
+    "A1 listening: practice, assessment",
+    "A2 listening: practice, assessment",
+    "A2 culture: practice, assessment",
+    "B1 listening: assessment",
+    "B2 register: assessment"
+   ]
+  },
+  {
+   "id": "ky",
+   "gaps": [
+    "A1 listening: practice, assessment",
+    "A1 culture: instruction, practice, assessment",
+    "A2 listening: practice, assessment",
+    "A2 reading: practice",
+    "B1 listening: assessment",
+    "C1 culture: practice, assessment"
+   ]
+  },
+  {
+   "id": "su",
+   "gaps": [
+    "A1 listening: assessment",
+    "A2 listening: assessment",
+    "B2 listening: assessment",
+    "C1 listening: assessment",
+    "C1 vocabulary: instruction, practice",
+    "C1 pronunciation: instruction"
+   ]
+  },
+  {
+   "id": "eu",
+   "gaps": [
+    "A1 listening: assessment",
+    "A2 listening: assessment",
+    "B1 pronunciation: instruction",
+    "B2 listening: assessment",
+    "B2 pronunciation: instruction",
+    "C1 listening: assessment",
+    "C1 pronunciation: instruction"
+   ]
+  },
+  {
+   "id": "kmr",
+   "gaps": [
+    "A1 listening: practice, assessment",
+    "A2 listening: practice, assessment",
+    "B1 listening: practice, assessment",
+    "B2 listening: practice, assessment",
+    "B2 register: instruction, practice, assessment",
+    "C1 listening: practice, assessment",
+    "C1 register: assessment"
+   ]
+  },
+  {
+   "id": "nno",
+   "gaps": [
+    "A0 pronunciation: practice, assessment",
+    "A1 listening: practice, assessment",
+    "A1 pronunciation: assessment",
+    "A2 listening: practice, assessment",
+    "B1 listening: practice, assessment",
+    "B2 listening: practice, assessment",
+    "C1 listening: practice, assessment"
+   ]
+  },
+  {
+   "id": "qu",
+   "gaps": [
+    "A1 listening: practice, assessment",
+    "A2 listening: practice, assessment",
+    "B1 listening: practice, assessment",
+    "B1 pronunciation: instruction",
+    "B2 listening: practice, assessment",
+    "C1 listening: practice, assessment",
+    "C1 register: assessment"
+   ]
+  },
+  {
+   "id": "te",
+   "gaps": [
+    "A0 vocabulary: assessment",
+    "A1 speaking: assessment",
+    "A1 reading: practice, assessment",
+    "A1 writing: assessment",
+    "A1 grammar: assessment",
+    "A1 vocabulary: assessment",
+    "A1 pronunciation: assessment"
+   ]
+  },
+  {
+   "id": "ckb",
+   "gaps": [
+    "A1 listening: practice, assessment",
+    "A2 listening: practice, assessment",
+    "A2 register: practice, assessment",
+    "B1 listening: assessment",
+    "B1 register: instruction, practice, assessment",
+    "B2 register: assessment",
+    "C1 vocabulary: instruction, practice",
+    "C1 register: assessment"
+   ]
+  },
+  {
+   "id": "gd",
+   "gaps": [
+    "A0 pronunciation: practice, assessment",
+    "A1 listening: practice, assessment",
+    "A1 pronunciation: assessment",
+    "A2 listening: practice, assessment",
+    "B1 listening: practice, assessment",
+    "B2 listening: practice, assessment",
+    "C1 listening: practice, assessment",
+    "C1 register: assessment"
+   ]
+  },
+  {
+   "id": "pcm",
+   "gaps": [
+    "A1 listening: practice, assessment",
+    "A2 listening: practice, assessment",
+    "B1 listening: practice, assessment",
+    "B1 pronunciation: instruction",
+    "B2 listening: practice, assessment",
+    "B2 vocabulary: instruction, practice",
+    "C1 listening: practice, assessment",
+    "C1 vocabulary: instruction, practice"
+   ]
+  },
+  {
+   "id": "am",
+   "gaps": [
+    "A1 listening: practice, assessment",
+    "A2 speaking: assessment",
+    "A2 listening: practice, assessment",
+    "A2 reading: practice, assessment",
+    "A2 writing: assessment",
+    "A2 grammar: assessment",
+    "A2 vocabulary: assessment",
+    "B1 listening: assessment",
+    "C1 vocabulary: instruction, practice"
+   ]
+  },
+  {
+   "id": "arz",
+   "gaps": [
+    "A0 pronunciation: practice, assessment",
+    "A1 listening: practice, assessment",
+    "A1 pronunciation: assessment",
+    "A2 listening: practice, assessment",
+    "B1 listening: practice, assessment",
+    "B2 listening: practice, assessment",
+    "B2 register: assessment",
+    "C1 listening: practice, assessment",
+    "C1 register: assessment"
+   ]
+  },
+  {
+   "id": "ilo",
+   "gaps": [
+    "A0 pronunciation: practice, assessment",
+    "A1 listening: practice, assessment",
+    "A1 pronunciation: assessment",
+    "A2 listening: practice, assessment",
+    "B1 listening: practice, assessment",
+    "B2 listening: practice, assessment",
+    "C1 listening: practice, assessment",
+    "C1 vocabulary: instruction, practice",
+    "C1 pronunciation: practice, assessment"
+   ]
+  },
+  {
+   "id": "tk",
+   "gaps": [
+    "A0 pronunciation: practice, assessment",
+    "A1 listening: practice, assessment",
+    "A1 pronunciation: assessment",
+    "A2 listening: practice, assessment",
+    "B1 listening: practice, assessment",
+    "B2 listening: practice, assessment",
+    "C1 listening: practice, assessment",
+    "C1 pronunciation: assessment",
+    "C1 culture: practice, assessment"
+   ]
+  },
+  {
+   "id": "war",
+   "gaps": [
+    "A0 pronunciation: practice, assessment",
+    "A1 listening: practice, assessment",
+    "A1 pronunciation: assessment",
+    "A2 listening: practice, assessment",
+    "B1 listening: practice, assessment",
+    "B2 listening: practice, assessment",
+    "B2 pronunciation: instruction, practice, assessment",
+    "C1 listening: practice, assessment",
+    "C1 vocabulary: instruction, practice",
+    "C1 pronunciation: instruction, practice, assessment"
+   ]
+  },
+  {
+   "id": "fao",
+   "gaps": [
+    "A0 pronunciation: practice, assessment",
+    "A1 listening: practice, assessment",
+    "A1 pronunciation: assessment",
+    "A1 culture: instruction, practice, assessment",
+    "A2 listening: practice, assessment",
+    "A2 register: practice, assessment",
+    "B1 listening: practice, assessment",
+    "B2 listening: practice, assessment",
+    "C1 listening: practice, assessment",
+    "C1 culture: practice, assessment",
+    "C1 register: assessment"
+   ]
+  },
+  {
+   "id": "kk",
+   "gaps": [
+    "A0 vocabulary: assessment",
+    "A1 speaking: assessment",
+    "A1 listening: practice, assessment",
+    "A1 reading: practice, assessment",
+    "A1 writing: assessment",
+    "A1 grammar: assessment",
+    "A1 vocabulary: assessment",
+    "A1 pronunciation: assessment",
+    "A1 culture: instruction, practice, assessment",
+    "A2 listening: practice, assessment",
+    "B1 listening: assessment"
+   ]
+  },
+  {
+   "id": "lat",
+   "gaps": [
+    "A1 listening: practice, assessment",
+    "A1 culture: instruction, practice, assessment",
+    "A2 listening: practice, assessment",
+    "A2 culture: practice, assessment",
+    "B1 listening: practice, assessment",
+    "B1 culture: practice, assessment",
+    "B2 listening: practice, assessment",
+    "B2 culture: instruction, practice, assessment",
+    "C1 listening: practice, assessment",
+    "C1 culture: practice, assessment",
+    "C1 register: assessment"
+   ]
+  },
+  {
+   "id": "lo",
+   "gaps": [
+    "A0 vocabulary: assessment",
+    "A1 speaking: assessment",
+    "A1 listening: practice, assessment",
+    "A1 reading: practice, assessment",
+    "A1 writing: assessment",
+    "A1 grammar: assessment",
+    "A1 vocabulary: assessment",
+    "A1 pronunciation: assessment",
+    "A2 listening: practice, assessment",
+    "A2 reading: practice",
+    "B1 listening: assessment"
+   ]
+  }
+ ],
+ "commonestGaps": {
+  "A1 listening": 312,
+  "A2 listening": 309,
+  "B1 listening": 305,
+  "C1 listening": 261,
+  "B2 listening": 258,
+  "A1 pronunciation": 258,
+  "C1 register": 248,
+  "A1 reading": 245,
+  "C1 vocabulary": 244,
+  "A2 reading": 241,
+  "A2 speaking": 240,
+  "A2 writing": 239,
+  "C1 pronunciation": 235,
+  "A0 pronunciation": 234,
+  "A1 writing": 234
+ },
+ "storageMB": {
+  "appData": 1337,
+  "recordings": 484,
+  "ceiling": 200000
+ },
+ "blockers": "docs/BLOCKERS.md",
+ "tests": "scripts/dev/ship.mjs commits only when the full suite passes"
+}

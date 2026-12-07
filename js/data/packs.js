@@ -263,18 +263,20 @@ export function topicIntro(course, t, n, facts) {
   return { id: `topics-intro-${t.id}-${n}`, u: n, level: t.level, intro: true, title: `Words: ${t.title}`, summary: `${t.words.length} words for ${t.title.toLowerCase()}, with how this language treats ${verbs > nouns ? 'verbs' : 'nouns'}.`, body, examples: ex.map(w => [w.ex[0], w.ex[1]]),
     drills: t.words.slice(0, 3).map(w => ({ p: `${w.g} → ${course.name}?`, a: [w.t], x: `${w.t}: ${w.g}` })) };
 }
+// Languages Belebele does not cover (scripts/listening/flores_passages.py, own: true): the same FLORES passages, with the questions translated for the course.
+const qsBy = own => own ? 'Belebele questions, Meta AI, translated for this course with model assistance and awaiting native-speaker review' : 'Belebele questions';
 export function comprehensionIntro(course, level, chunk, n) {
   const first = chunk[0].text.split(/(?<=[.!?。！？])\s+/)[0] || chunk[0].text.slice(0, 120);
   const body = [`${chunk.length} passages at about ${level} (${chunk.map(t => t.title).join('; ')}), each followed by questions written in ${course.name} with four options.`,
     'Read the whole passage once without stopping; then read the question and find the sentence it refers to; reject options that contradict the passage before choosing. Nothing is translated: this is how a reading examination works.',
-    'Source: Belebele (Meta AI, CC BY-SA 4.0), built on FLORES-200 passages from Wikinews, Wikijunior and Wikivoyage.'];
+    chunk[0].own ? `Source: FLORES-200 passages from Wikinews, Wikijunior and Wikivoyage (CC BY-SA 4.0); ${qsBy(true)} (CC BY-SA 4.0).` : 'Source: Belebele (Meta AI, CC BY-SA 4.0), built on FLORES-200 passages from Wikinews, Wikijunior and Wikivoyage.'];
   return { id: `comprehension-intro-${n}`, u: n, level, intro: true, title: `Reading strategy: ${chunk[0].title}`, summary: `How to work through ${chunk.length} ${level} passages and their questions.`, body, examples: [[first, '']], drills: [] };
 }
 export function listeningIntro(course, level, chunk, n) {
   const body = [`${chunk.length} recorded passages at about ${level} (${chunk.map(t => t.title).join('; ')}), each read sentence by sentence by native speakers of ${course.name}, followed by questions written in ${course.name} with four options.`,
     'Listen to the whole passage once for the gist: who or what it is about and what happens. Then read the question and listen again for the part it refers to; use “Slower” if you need it. Some questions ask what the passage implies rather than what it states.',
     'The transcript is shown only after you answer, so you can check what you missed. Readers change between sentences, as in the recordings themselves.',
-    'Sources: FLEURS recordings (Google, CC BY 4.0) of Belebele passages and questions (Meta AI, CC BY-SA 4.0).'];
+    chunk[0].own ? `Sources: FLEURS recordings (Google, CC BY 4.0) of FLORES-200 passages; ${qsBy(true)} (CC BY-SA 4.0).` : 'Sources: FLEURS recordings (Google, CC BY 4.0) of Belebele passages and questions (Meta AI, CC BY-SA 4.0).'];
   return { id: `listening-intro-${n}`, u: n, level, intro: true, title: `Listening strategy: ${chunk[0].title}`, summary: `How to work through ${chunk.length} ${level} recorded passages and their questions.`, body, examples: [], drills: [] };
 }
 export function patternUnits(data, base, part = 'Patterns') {
@@ -412,7 +414,7 @@ async function addGenerated(courseId, catId) {
         const n = base + (++cn);
         const chunk = ps.slice(k, k + 3);
         add.units.push({ n, level, section: level, part: 'Comprehension', k: k / 3 + 1, size: chunk.reduce((s, t) => s + t.qs.length, 0), corpus: true, generated: true,
-          title: `Comprehension ${level} · ${chunk[0].title}`, goal: `Read ${chunk.length} passages in ${course.name} and answer ${chunk.reduce((s, t) => s + t.qs.length, 0)} multiple-choice questions written in ${course.name} (Belebele, CC BY-SA 4.0).`,
+          title: `Comprehension ${level} · ${chunk[0].title}`, goal: `Read ${chunk.length} passages in ${course.name} and answer ${chunk.reduce((s, t) => s + t.qs.length, 0)} multiple-choice questions written in ${course.name} (${chunk[0].own ? qsBy(true) : 'Belebele'}, CC BY-SA 4.0).`,
           can: ['Understand a short passage without translation', 'Find the detail a question asks for', 'Reject distractors'] });
         for (const t of chunk) comp.push({ ...t, u: n });
         add.grammar.push(comprehensionIntro(course, level, chunk, n));
@@ -427,15 +429,15 @@ async function addGenerated(courseId, catId) {
         const n = base + (++cn);
         const chunk = ps.slice(k, k + 3), nq = chunk.reduce((s, t) => s + t.qs.length, 0);
         add.units.push({ n, level, section: level, part: 'Comprehension', listening: true, k: k / 3 + 1, size: nq, corpus: true, generated: true,
-          title: `Listening ${level} · ${chunk[0].title}`, goal: `Listen to ${chunk.length} passages read by native speakers of ${course.name} and answer ${nq} multiple-choice questions written in ${course.name}; the transcript follows each answer (FLEURS recordings, CC BY 4.0; Belebele questions, CC BY-SA 4.0).`,
+          title: `Listening ${level} · ${chunk[0].title}`, goal: `Listen to ${chunk.length} passages read by native speakers of ${course.name} and answer ${nq} multiple-choice questions written in ${course.name}; the transcript follows each answer (FLEURS recordings, CC BY 4.0; ${qsBy(chunk[0].own)}, CC BY-SA 4.0).`,
           can: ['Follow a recorded passage without the text', 'Catch the detail a question asks for', 'Infer what the speaker implies'] });
         for (const t of chunk) comp.push({ ...t, u: n });
         add.grammar.push(listeningIntro(course, level, chunk, n));
       }
     }
     base += cn;
-    if (Object.keys(heard).length) add.sources.push({ title: 'FLEURS recordings of Belebele passages (Google, 2022; Meta AI, 2023)', use: `${Object.keys(heard).length} passages read sentence by sentence by native speakers (CC BY 4.0), with the Belebele questions (CC BY-SA 4.0).` });
-    add.sources.push({ title: 'Belebele reading comprehension (Meta AI, 2023)', use: `${belebele.n} FLORES passages with ${belebele.questions} questions in the language (${belebele.license}).` });
+    if (Object.keys(heard).length) add.sources.push({ title: 'FLEURS recordings of Belebele passages (Google, 2022; Meta AI, 2023)', use: `${Object.keys(heard).length} passages read sentence by sentence by native speakers (CC BY 4.0), with the ${qsBy(belebele.own)} (CC BY-SA 4.0).` });
+    add.sources.push({ title: belebele.own ? belebele.source : 'Belebele reading comprehension (Meta AI, 2023)', use: `${belebele.n} FLORES passages with ${belebele.questions} questions in the language (${belebele.license}).` });
   }
   const culture = await loadGenerated('culture-units', catId);   // attested culture/register units (js/data/culture.js)
   if (culture?.units?.length) {

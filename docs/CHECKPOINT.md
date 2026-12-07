@@ -1,7 +1,13 @@
 # Continuation checkpoint
 
-Resume here (6 Dec 2026, usage limit): live is lf-v0.10.1080, compressed. Next: commit/push batch 1081 if not in git log (meanings for 22 more languages, strip_vulgar.py,
-listening packs da sv nb is uk vi lb); lb needs 6 more A1 clips; meanings for nb lb ko.
+Resume here (6 Dec 2026, night, Phase II): state in numbers is data/progress.json (scripts/report/progress.mjs, run by refresh.mjs).
+Depth blocks and culture units in: sv nb da uk vi yue is ta lb ur ko. Next: closing briefs for af and ne (A1 clips from NCHLT and SLR54 via
+scripts/listening/append_picks.py). Storybooks: scripts/corpus/build_stories.py (downloads/storybooks; every sentence judged in
+scripts/corpus/stories/<id>.tsv first); done ta ml kn fa ur ko tl; next te gu zu xh, then the other ids in scripts/corpus/stories.json.
+Still open: ml A1 reading (88/100), fa and tl A1 listening (13 and 15 recorded, need 20), kn C1 vocabulary. NCHLT speech corpora for zu xh nso
+st tn ts ss nr ve (SADiLaR repository, CC BY 3.0, direct download, 4.5 GB each) hold 3-5 word prompts, mostly fragments: pick whole sentences by hand.
+Passages for languages without Belebele: scripts/listening/flores_passages.py (gl lb yue done; next oc ast cy ga bos).
+Do not use globalstorybooks.net (blocked by the owner’s antivirus); the GitHub/GitLab repositories are the source.
 
 Read this first in every session, after docs/MISSION.md. It says exactly where work stands and what to do next.
 Update it whenever a batch finishes or a session may end.
@@ -63,7 +69,7 @@ zh THCHS-30 yields only 28 distinct sentences (6 B1), pack not shipped, zh B1 li
 ## Omega state (6 December 2026)
 
 - Depth closing blocks (`brief.mjs <id> S/omega/<id> --close`, then attest --install --block auto):
-  arb es fr it pt de nl ca ru pl cs hy bn mr tr fi hu zh my ja th jv meet every depth quantity A1–C1. All 23 complete courses have closing blocks; next: languages missing only listening cells. FLEURS packs of
+  arb es fr it pt gl de lb nl sv nb da is ca ru uk pl cs hy ur bn mr ta tr fi hu zh yue my ja ko vi th jv meet every depth quantity A1–C1. All 23 complete courses have closing blocks; next: languages missing only listening cells. FLEURS packs of
   ca mr my ja zh arb now have 80 clips (C1 recordings 18 → 24).
 - Clip grading fixed (`bands.py` gradable, `build_openslr.py` usable_clip): beginner-length clips no longer count as B1+;
   `regrade.py` applied to all packs. Nepali SLR54 was clipped fragments, so ne was never truly complete; rebuilt from SLR43.

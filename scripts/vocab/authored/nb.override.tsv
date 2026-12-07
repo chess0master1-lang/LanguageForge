@@ -1,2 +1,586 @@
-slutten	noun	the end (slutt)
 skitten	adj	dirty
+slutten	noun	the end (slutt)
+er	verb	am, are, is (være)
+i	prep	in; at; for (a length of time)
+jeg	pron	I
+det	pron	it; that; the (neuter)
+og	conj	and
+å	particle	to (before a verb: å spise: to eat)
+en	article	a, an; one
+på	prep	on; at, in
+til	prep	to; until; for; more (en til: one more)
+ikke	adv	not
+av	prep	of; by; from; off
+du	pron	you (one person)
+for	prep	for; too (for stor: too big); because
+har	verb	have, has (ha)
+de	pron	they; the, those (plural)
+den	pron	it; that; the
+et	article	a, an (neuter)
+kan	verb	can, may (kunne)
+var	verb	was, were (være)
+om	prep	about; if, whether; in (a future time)
+ble	verb	became; was, were (done); stayed (bli)
+meg	pron	me; myself
+hun	pron	she
+vil	verb	want(s) to; will (ville)
+seg	pron	himself, herself, itself, themselves
+så	adv	so; then; also: saw (se)
+vi	pron	we
+deg	pron	you (object form of du); yourself
+dette	pron	this (neuter)
+men	conj	but
+hadde	verb	had (ha)
+ha	verb	to have
+noen	pron	someone, anyone; some, any
+alle	pron	everyone; all
+noe	pron	something, anything; some, any
+mange	adj	many
+denne	det	this
+ut	adv	out
+når	conj	when, whenever
+andre	adj	other, others; second
+må	verb	must, have to (måtte)
+hvor	adv	where; how (hvor mye: how much)
+over	prep	over, above; across; past
+mer	adv	more (mye)
+gjøre	verb	to do; to make
+kommer	verb	come(s), is coming (komme)
+bli	verb	to become; to be (done); to stay
+blir	verb	become(s); is, are (done); stay(s) (bli)
+ved	prep	by, at, near; also: firewood
+også	adv	also, too
+selv	pron	self (myself, himself, …); even
+opp	adv	up
+går	verb	go(es), walk(s) (gå); i går: yesterday
+man	pron	one, you, people in general
+bare	adv	only, just; if only
+vet	verb	know(s) (vite)
+veldig	adv	very
+mye	adv	much, a lot
+liker	verb	like(s) (like)
+siden	adv	since; ago; later; also: the page, the side (side)
+sa	verb	said (si)
+sine	det	his, her, its, their own (with plural nouns; sin)
+ville	verb	wanted to; would; to want to
+nå	adv	now; also: to reach
+dag	noun	day
+få	verb	to get, to receive; to be allowed to; also: few
+år	noun	year, years
+ta	verb	to take
+ingen	pron	nobody; no, not any
+gjør	verb	do(es); make(s) (gjøre)
+skulle	verb	should, would, was going to
+gå	verb	to go; to walk
+blitt	verb	become; been (done) (bli)
+da	conj	when (in the past); then
+vært	verb	been (være)
+mot	prep	towards; against
+før	conj	before
+hans	det	his
+inn	adv	in, into
+rundt	prep	around
+flere	adj	more; several
+aldri	adv	never
+ofte	adv	often
+se	verb	to see; to look
+disse	det	these
+dere	pron	you (several people)
+under	prep	under, below; during
+tror	verb	think(s), believe(s) (tro)
+dem	pron	them
+bør	verb	should, ought to (burde)
+tre	num	three; also: tree, wood
+ser	verb	see(s); look(s) (se)
+henne	pron	her (object form of hun)
+gang	noun	time, occasion (en gang: once); hallway
+første	adj	first
+la	verb	to let; put, laid (legge)
+land	noun	country; land
+alt	pron	everything, all; already
+folk	noun	people
+hele	adj	whole, all (hel)
+trenger	verb	need(s) (trenge)
+igjen	adv	again; left, remaining
+litt	adv	a little, a bit
+komme	verb	to come
+mennesker	noun	people, human beings (menneske)
+grunn	noun	reason; ground; also: shallow
+mens	conj	while
+mellom	prep	between; among
+fleste	adj	most (de fleste: most people)
+bor	verb	live(s), reside(s) (bo)
+sammen	adv	together
+godt	adv	well; good (god)
+sier	verb	say(s) (si)
+sitt	det	his, her, its, their own (with neuter nouns; sin)
+nok	adv	enough; probably
+tok	verb	took (ta)
+ganger	noun	times (tre ganger: three times) (gang)
+snakker	verb	speak(s), talk(s) (snakke)
+alltid	adv	always
+gi	verb	to give
+fortsatt	adv	still
+mindre	adj	smaller; less
+landet	noun	the country; the countryside (land)
+store	adj	big, large, great (stor)
+mitt	det	my, mine (with neuter nouns; min)
+helt	adv	completely, quite; also: hero
+gjorde	verb	did; made (gjøre)
+god	adj	good
+samme	det	same
+språk	noun	language
+ditt	det	your, yours (with neuter nouns; din)
+ned	adv	down
+finne	verb	to find
+mest	adv	most; mostly
+penger	noun	money
+mine	det	my, mine (with plural nouns; min)
+finnes	verb	to exist; there is, there are
+sett	verb	seen (se); also: put! (sette); set
+slik	adv	like this, like that; such
+både	conj	both (både … og: both … and)
+si	verb	to say; also: his, her, their own (sin)
+ganske	adv	quite, fairly
+vann	noun	water; lake
+verden	noun	world, the world
+dine	det	your, yours (with plural nouns; din)
+bilen	noun	the car (bil)
+fikk	verb	got, received; was allowed to (få)
+byen	noun	the town, the city (by)
+nye	adj	new (ny)
+gir	verb	give(s) (gi); also: gear
+gikk	verb	went; walked (gå)
+løpet	noun	the run, the course (i løpet av: during, in the course of)
+ønske	verb	to wish, to want; a wish
+gjort	verb	done; made (gjøre)
+huset	noun	the house (hus)
+kjent	adj	well-known, familiar; known
+tidligere	adj	earlier, former; previously
+ulike	adj	different, various (ulik)
+begynte	verb	began, started (begynne)
+beste	adj	best (god)
+hjem	noun	home
+ting	noun	thing, things
+største	adj	biggest, largest (stor)
+svært	adv	very
+tar	verb	take(s) (ta)
+annet	det	other, else (with neuter nouns; annen)
+engelsk	adj	English
+del	noun	part, share
+lett	adj	easy; light (not heavy)
+døde	verb	died (dø); also: dead (død)
+mann	noun	man; husband
+gamle	adj	old (gammel)
+jobber	verb	work(s) (jobbe); also: jobs
+ønsker	verb	want(s), wish(es) (ønske); wishes
+tiden	noun	the time (tid)
+laget	verb	made (lage); also: the team (lag)
+ligger	verb	lie(s); is located (ligge)
+siste	adj	last, latest
+hvert	det	each, every (with neuter nouns; hver)
+fant	verb	found (finne)
+lenger	adv	longer; any more (ikke lenger: no longer)
+får	verb	get(s); may, is allowed to (få); also: sheep
+gammel	adj	old
+fortalte	verb	told (fortelle)
+bruke	verb	to use; to spend
+elsker	verb	love(s) (elske); also: lover
+morgen	noun	morning (i morgen: tomorrow)
+fransk	adj	French
+rett	adj	right, correct; straight; also: dish, court
+visste	verb	knew (vite)
+dra	verb	to go, to leave; to pull
+ny	adj	new
+hjelp	noun	help
+akkurat	adv	exactly; just, just now
+måte	noun	way, manner
+én	num	one
+tillegg	noun	addition (i tillegg: in addition)
+virkelig	adv	really; real
+klar	adj	ready; clear
+stedet	noun	the place (sted)
+millioner	noun	millions (million)
+mistet	verb	lost (miste)
+betyr	verb	mean(s) (bety)
+frem	adv	forward, forth
+amerikanske	adj	American (amerikansk)
+mat	noun	food
+hjelpe	verb	to help
+holde	verb	to hold; to keep
+funnet	verb	found (finne)
+like	verb	to like; also: equally, just as
+ga	verb	gave (gi)
+ett	num	one (with neuter nouns)
+klokken	noun	the clock, the watch; o'clock (klokken to: at two)
+steder	noun	places (sted)
+ingenting	pron	nothing
+heller	adv	rather; either (ikke … heller: not … either)
+ord	noun	word, words
+dagen	noun	the day (dag)
+annen	det	other, another, different
+vant	verb	won (vinne); also: used to, accustomed
+fort	adv	fast, quickly
+feil	adj	wrong; mistake, error
+personer	noun	people, persons (person)
+lære	verb	to learn; to teach
+venner	noun	friends (venn)
+reise	verb	to travel; journey, trip
+politiet	noun	the police (politi)
+senere	adv	later
+tatt	verb	taken (ta)
+brukt	verb	used (bruke); second-hand
+plass	noun	place, seat; room, space
+hater	verb	hate(s) (hate)
+sant	adj	true (sann); ikke sant?: right?
+natten	noun	the night (natt)
+holdt	verb	held; kept (holde)
+lite	adj	little, not much; small (liten)
+fire	num	four
+inkludert	adj	included, including
+bruk	noun	use
+deretter	adv	then, after that
+skjer	verb	happen(s) (skje)
+lage	verb	to make
+livet	noun	the life, life (liv)
+gått	verb	gone; walked (gå)
+gode	adj	good (god)
+enda	adv	even (enda bedre: even better); still, yet
+nytt	adj	new (ny); news
+fortelle	verb	to tell
+neste	adj	next
+kort	adj	short; also: card
+lyst	noun	desire (ha lyst på: to feel like, to want); also: light, bright
+bil	noun	car
+klarte	verb	managed (klare)
+mannen	noun	the man; the husband (mann)
+dårlig	adj	bad, poor; ill; badly
+vei	noun	road, way
+tross	prep	despite (til tross for: in spite of)
+veien	noun	the road, the way (vei)
+navnet	noun	the name (navn)
+står	verb	stand(s); is written (stå)
+kjøpte	verb	bought (kjøpe)
+dager	noun	days (dag)
+bruker	verb	use(s) (bruke); also: user
+små	adj	small, little (plural of liten)
+utenfor	prep	outside
+vanlige	adj	common, usual, ordinary (vanlig)
+tallet	noun	the number (tall)
+stort	adj	big, large (stor)
+skjedde	verb	happened (skje)
+prøvde	verb	tried (prøve)
+hjemme	adv	at home
+ennå	adv	yet; still
+toget	noun	the train (tog)
+sent	adv	late (sen)
+kjøre	verb	to drive; to ride
+dro	verb	went, left; pulled (dra)
+gitt	verb	given (gi)
+satt	verb	sat (sitte); put, set (sette)
+finner	verb	find(s) (finne)
+lokale	adj	local (lokal)
+britiske	adj	British (britisk)
+barna	noun	the children (barn)
+trodde	verb	thought, believed (tro)
+historie	noun	history; story
+snart	adv	soon
+føler	verb	feel(s) (føle)
+spille	verb	to play
+skolen	noun	the school, school (skole)
+fått	verb	got, received (få)
+nærheten	noun	the vicinity (i nærheten: nearby)
+startet	verb	started (starte)
+fremdeles	adv	still
+jorden	noun	the Earth; the ground, the soil (jord)
+hører	verb	hear(s) (høre)
+faren	noun	the father (far); the danger (fare)
+boken	noun	the book (bok)
+stå	verb	to stand
+spurte	verb	asked (spørre)
+kjente	verb	knew; felt (kjenne); also: well-known (kjent)
+særlig	adv	especially, particularly
+reiser	verb	travel(s) (reise); journeys
+våre	det	our, ours (with plural nouns; vår)
+lever	verb	live(s), is alive (leve); also: liver
+forskere	noun	researchers, scientists (forsker)
+varer	noun	goods (vare); also: lasts (vare)
+basert	adj	based (on)
+området	noun	the area (område)
+viser	verb	show(s) (vise)
+spiller	verb	play(s) (spille); player
+middag	noun	dinner; noon
+snakket	verb	spoke, talked; spoken (snakke)
+ordet	noun	the word (ord)
+sover	verb	sleep(s), is sleeping (sove)
+leve	verb	to live, to be alive
+egen	det	own
+natt	noun	night
+stille	adj	quiet, silent; also: to put, to ask (a question)
+timer	noun	hours; lessons (time)
+helst	adv	preferably, most of all
+faktisk	adv	actually, in fact
+holder	verb	hold(s); keep(s) (holde)
+raskt	adv	quickly, fast
+problemer	noun	problems (problem)
+kvinner	noun	women (kvinne)
+viste	verb	showed (vise)
+kalt	verb	called, named (kalle)
+brukes	verb	is used, are used (bruke)
+områder	noun	areas (område)
+reisende	noun	traveller, travellers
+slutt	noun	end
+forstår	verb	understand(s) (forstå)
+spiste	verb	ate (spise)
+par	noun	pair, couple (et par: a couple of)
+hørte	verb	heard (høre)
+drar	verb	go(es), leave(s); pull(s) (dra)
+tro	verb	to believe, to think; faith, belief
+minutter	noun	minutes (minutt)
+heter	verb	is called (jeg heter: my name is) (hete)
+forrige	adj	last, previous
+hatt	verb	had (ha); also: hat
+måned	noun	month
+lange	adj	long (lang)
+tusen	num	thousand
+betale	verb	to pay
+årene	noun	the years (år)
+lagt	verb	put, laid (legge)
+nord	noun	north
+enkelte	det	some, certain, individual
+mener	verb	mean(s); think(s), is of the opinion (mene)
+kjørte	verb	drove (kjøre)
+foreldrene	noun	the parents (forelder)
+klare	verb	to manage, to be able to; also: clear, ready (klar)
+japansk	adj	Japanese
+kjenner	verb	know(s) (a person); feel(s) (kjenne)
+sikker	adj	sure, certain; safe
+bort	adv	away
+spørre	verb	to ask
+studere	verb	to study
+gav	verb	gave (gi)
+skrevet	verb	written (skrive)
+enten	conj	either (enten … eller: either … or)
+støtte	verb	to support; support
+sendt	verb	sent (sende)
+egne	adj	own (egen)
+består	verb	consist(s) (of) (bestå)
+menn	noun	men (mann)
+måten	noun	the way, the manner (måte)
+hus	noun	house
+ringte	verb	called, phoned; rang (ringe)
+prøver	verb	try, tries (prøve); also: tests
+prøve	verb	to try; test
+tenker	verb	think(s) (tenke)
+varmt	adj	warm, hot (varm); warmly
+regnet	noun	the rain (regn); also: rained; calculated (regne)
+slo	verb	hit, beat (slå)
+møte	verb	to meet; meeting
+pengene	noun	the money (penger)
+skrev	verb	wrote (skrive)
+moren	noun	the mother (mor)
+lager	verb	make(s) (lage); also: warehouse, stock
+råd	noun	advice (ha råd til: to be able to afford)
+bøker	noun	books (bok)
+født	adj	born
+bordet	noun	the table (bord)
+bilder	noun	pictures (bilde)
+foran	prep	in front of; ahead
+vannet	noun	the water; the lake (vann)
+moderne	adj	modern
+falt	verb	fell; fallen (falle)
+klart	adj	clear (klar); clearly; also: managed (klare)
+minst	adv	at least; least; smallest
+poeng	noun	point
+dens	det	its
+kalles	verb	is called, are called (kalle)
+bok	noun	book
+dit	adv	there, to that place
+skje	verb	to happen; also: spoon
+norsk	adj	Norwegian
+egentlig	adv	actually, really
+jobben	noun	the job, work (jobb)
+himmelen	noun	the sky; heaven (himmel)
+reiste	verb	travelled, left (reise)
+kjøtt	noun	meat
+arbeidet	noun	the work (arbeid); also: worked (arbeide)
+setninger	noun	sentences (setning)
+likevel	adv	still, nevertheless, anyway
+bildet	noun	the picture (bilde)
+høyere	adj	higher; louder (høy)
+død	adj	dead; also: death
+mente	verb	meant; thought (mene)
+krigen	noun	the war (krig)
+liv	noun	life
+oppdaget	verb	discovered (oppdage)
+bestemt	adj	certain, definite; also: decided (bestemme)
+besøke	verb	to visit
+vårt	det	our, ours (with neuter nouns; vår)
+unngå	verb	to avoid
+forteller	verb	tell(s) (fortelle); also: narrator
+året	noun	the year (år)
+flyet	noun	the plane (fly)
+hos	prep	at (someone's home), with
+begynner	verb	begin(s), start(s) (begynne); also: beginner
+krever	verb	demand(s), require(s) (kreve)
+by	noun	town, city; also: to offer
+deler	noun	parts (del); also: share(s), divide(s) (dele)
+form	noun	form, shape
+sette	verb	to put, to place, to set
+hovedstaden	noun	the capital city (hovedstad)
+begrenset	adj	limited
+antall	noun	number, amount
+likte	verb	liked (like)
+drikke	verb	to drink; a drink
+hund	noun	dog
+ute	adv	out, outside, outdoors
+gutten	noun	the boy (gutt)
+møtet	noun	the meeting (møte)
+vis	verb	show! (vise); also: wise; way, manner
+katten	noun	the cat (katt)
+opptatt	adj	busy, occupied
+hunden	noun	the dog (hund)
+hørt	verb	heard (høre)
+pleide	verb	used to (do something) (pleie)
+kvelden	noun	the evening (kveld)
+inne	adv	inside, indoors
+fortalt	verb	told (fortelle)
+sende	verb	to send
+forskjell	noun	difference
+endret	verb	changed (endre)
+månen	noun	the moon (måne)
+historien	noun	the story; history (historie)
+nødvendig	adj	necessary
+starter	verb	start(s) (starte)
+mi	det	my, mine (with feminine nouns; min)
+enkelt	adj	simple, easy (enkel); single, individual
+trengs	verb	is needed, are needed (trenge)
+førte	verb	led (føre)
+bygget	noun	the building (bygg); also: built (bygge)
+mål	noun	goal, aim; measurement; language
+levende	adj	alive, living
+innebærer	verb	involve(s), mean(s) (innebære)
+samt	conj	and also, as well as
+internasjonale	adj	international (internasjonal)
+leser	verb	read(s) (lese); also: reader
+skipet	noun	the ship (skip)
+løp	noun	run, race; also: ran, run! (løpe)
+spist	verb	eaten (spise)
+vite	verb	to know (a fact)
+jobbet	verb	worked (jobbe)
+svar	noun	answer, reply
+ventet	verb	waited (vente); expected
+kaldt	adj	cold (kald)
+broren	noun	the brother (bror)
+jente	noun	girl
+trengte	verb	needed (trenge)
+skjedd	verb	happened (skje)
+problemet	noun	the problem (problem)
+rommet	noun	the room; space (rom)
+bussen	noun	the bus (buss)
+hjelper	verb	help(s) (hjelpe); also: helper
+vel	adv	well; probably, I suppose
+sommeren	noun	the summer (sommer)
+fortsatte	verb	continued (fortsette)
+hvit	adj	white
+døren	noun	the door (dør)
+røde	adj	red (rød)
+ringe	verb	to call, to phone; to ring
+maten	noun	the food (mat)
+fare	noun	danger
+flytte	verb	to move; to move house
+bilde	noun	picture
+hagen	noun	the garden (hage)
+kampen	noun	the fight; the match (kamp)
+delen	noun	the part (del)
+setningen	noun	the sentence (setning)
+meste	adj	most (det meste: most of it)
+bestemte	verb	decided (bestemme); also: certain, definite
+øyer	noun	islands (øy)
+populære	adj	popular (populær)
+språket	noun	the language (språk)
+benyttet	verb	used (benytte)
+prosessen	noun	the process (prosess)
+sannheten	noun	the truth (sannhet)
+unnskyld	interj	excuse me; sorry
+håper	verb	hope(s) (håpe)
+ba	verb	asked (for), requested; prayed (be)
+drikker	verb	drink(s) (drikke)
+spørsmålet	noun	the question (spørsmål)
+vente	verb	to wait; to expect
+gift	adj	married; also: poison
+virker	verb	seem(s); work(s), function(s) (virke)
+brevet	noun	the letter (brev)
+endelig	adv	finally, at last; final
+drept	verb	killed (drepe)
+sto	verb	stood (stå)
+studenter	noun	students (student)
+gjøres	verb	is done, are done (gjøre)
+reglene	noun	the rules (regel)
+skader	noun	injuries, damage (skade); also: harm(s) (skade)
+film	noun	film, movie
+uansett	adv	anyway, in any case; regardless of
+ankom	verb	arrived (ankomme)
+flink	adj	good (at something), clever
+vare	verb	to last; also: product, item
+lys	noun	light; candle; also: bright, light (not dark)
+besøk	noun	visit
+spis	verb	eat! (spise)
+uken	noun	the week (uke)
+lav	adj	low
+faller	verb	fall(s) (falle)
+samtidig	adv	at the same time
+lille	adj	little, small (liten)
+resten	noun	the rest (rest)
+varme	noun	warmth, heat; also: warm, hot (varm)
+flyttet	verb	moved (flytte)
+timen	noun	the hour; the lesson (time)
+spansk	adj	Spanish
+viktigste	adj	most important (viktig)
+skade	noun	injury, damage; to harm, to damage
+solen	noun	the sun (sol)
+forhold	noun	relationship; conditions, circumstances
+kunnskap	noun	knowledge
+lik	adj	like, similar, equal; also: corpse
+forårsaket	verb	caused (forårsake)
+europeiske	adj	European (europeisk)
+inkluderer	verb	include(s) (inkludere)
+tyske	adj	German (tysk)
+sørlige	adj	southern (sørlig)
+nasjoner	noun	nations (nasjon)
+studerer	verb	study, studies (studere)
+melk	noun	milk
+venter	verb	wait(s), is waiting; expect(s) (vente)
+hodet	noun	the head (hode)
+kommet	verb	come, arrived (komme)
+elsket	verb	loved (elske); beloved
+hardt	adv	hard (hard)
+glemte	verb	forgot (glemme)
+fjor	noun	last year (i fjor: last year)
+leter	verb	look(s) for, search(es) (lete)
+røyke	verb	to smoke
+riktig	adj	right, correct; correctly
+lettere	adj	easier; lighter (lett); slightly
+morgenen	noun	the morning (morgen)
+presidenten	noun	the president (president)
+te	noun	tea
+bakken	noun	the ground; the hill (bakke)
+ski	noun	ski, skis (gå på ski: to ski)
+bryr	verb	care(s) (bry seg om: to care about)
+øynene	noun	the eyes (øye)
+fugler	noun	birds (fugl)
+lurer	verb	wonder(s) (lure på); trick(s) (lure)
+sluttet	verb	stopped, quit, ended (slutte)
+nektet	verb	refused; denied (nekte)
+ønsket	verb	wanted, wished (ønske); desired
+åpne	verb	to open; also: open (åpen)
+eldre	adj	older; elderly (gammel)
+frokost	noun	breakfast
+ansatte	noun	employees, staff
+pris	noun	price; prize
+planlegger	verb	plan(s), is planning (planlegge)
+foreldre	noun	parents (forelder)
+traff	verb	met; hit (treffe)
+ekte	adj	real, genuine
+slags	noun	kind, sort (en slags: a kind of)
+stadig	adv	constantly; still (stadig vekk: all the time)

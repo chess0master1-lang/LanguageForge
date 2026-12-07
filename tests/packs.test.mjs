@@ -137,7 +137,7 @@ test('UD spoken-corpus packs: real sentences with the treebank English, CC BY-SA
   assert.ok(pcm.units.filter(u => u.part === 'Spoken Naija').length >= 50, 'Nigerian Pidgin gains spoken-corpus units');
 });
 
-test('OpenSLR dictation packs: native recordings on disk, transcript only, open licence (CC BY-SA 4.0, CC BY 4.0, Apache 2.0 or CC0), listening exercises only', async () => {
+test('OpenSLR dictation packs: native recordings on disk, transcript only, open licence (CC BY-SA 4.0, CC BY 4.0, CC BY 3.0, Apache 2.0 or CC0), listening exercises only', async () => {
   const { FLORES_PACKS } = await import('../js/data/pack-index.js');
   const { EXTRA_PACKS } = await import('../js/data/catalog.js');
   const { vocabExercise } = await import('../js/core/exercises.js');
@@ -146,11 +146,13 @@ test('OpenSLR dictation packs: native recordings on disk, transcript only, open 
   assert.ok(dict.length >= 1, 'at least one dictation pack');
   for (const meta of dict) {
     const pack = await loadPackData(meta.code);
-    assert.ok(['CC BY-SA 4.0', 'CC BY 4.0', 'Apache-2.0', 'CC0'].includes(pack.license), `${meta.code}: open licence`);
+    // a pack may hold clips from two sources: the pack declares every licence, and each clip carries and names its own
+    const licences = pack.license.split('; ');
+    assert.ok(licences.every(l => ['CC BY-SA 4.0', 'CC BY 4.0', 'CC BY 3.0', 'Apache-2.0', 'CC0'].includes(l)), `${meta.code}: open licence`);
     for (const [id, t, en, , audio, , , src] of pack.s) {
       assert.ok(Number.isInteger(id) && t && en.length === 0, `${meta.code}/${id}: transcript, no invented English`);
-      assert.ok(existsSync(new URL('../' + audio[0], import.meta.url)) && audio[2] === pack.license, `${meta.code}/${id}: audio file + licence`);
-      assert.ok(/OpenSLR|Zenodo|Mendeley Data|data\.public\.lu|National Library of Norway|Nasjonalbiblioteket/.test(src), `${meta.code}/${id}: source line`);
+      assert.ok(existsSync(new URL('../' + audio[0], import.meta.url)) && licences.includes(audio[2]) && src.includes(audio[2]), `${meta.code}/${id}: audio file + licence`);
+      assert.ok(/OpenSLR|Zenodo|Mendeley Data|data\.public\.lu|SADiLaR|National Library of Norway|Nasjonalbiblioteket/.test(src), `${meta.code}/${id}: source line`);
     }
     const l = CATALOG.find(x => x.id === meta.id);
     assert.ok(l && (l.pack === meta.code || (EXTRA_PACKS[l.id] || []).includes(meta.code)), `${meta.code}: attached to ${meta.id}`);
@@ -214,5 +216,29 @@ test('FLEURS and OpenSLR clips: a deterministic sixth reserved for examinations,
       assert.ok(Math.abs(b2.length - c1.length) <= 1 && (res.length < 8 || (b2.length >= 4 && c1.length >= 4)), `${meta.code}: ${b2.length} B2 and ${c1.length} C1 clips`);   // a sixth of 48+ clips assesses both levels
       assert.ok(Math.max(...b2.map(len)) <= Math.min(...c1.map(len)), `${meta.code}: B2 clips are the shorter ones`);
     } else assert.ok(['A1', 'A2', 'B1', 'B2', 'C1'].some(L => res.filter(v => v.lvl === L).length >= 4), `${meta.code}: at least one level with four reserved recordings`);
+  }
+});
+
+test('storybook packs: every pair read, openly licensed (never non-commercial), credited, recordings on disk', async () => {
+  const { FLORES_PACKS } = await import('../js/data/pack-index.js');
+  const { EXTRA_PACKS } = await import('../js/data/catalog.js');
+  const { existsSync, readFileSync } = await import('node:fs');
+  const stories = FLORES_PACKS.filter(p => p.src === 'stories');
+  assert.ok(stories.length >= 1, 'storybook packs indexed');
+  const OPEN = /^(CC BY 4\.0|CC BY \(3\.0 or 4\.0\)|CC0|public domain)$/;
+  for (const meta of stories) {
+    const pack = await loadPackData(meta.code);
+    const judged = new Map(readFileSync(new URL(`../scripts/corpus/stories/${meta.id}.tsv`, import.meta.url), 'utf8').trim().split(/\r?\n/).map(l => l.split('\t')));
+    assert.ok(pack.s.length >= 60 && !/NC/.test(pack.license), `${meta.code}: ${pack.s.length} rows, ${pack.license}`);
+    assert.equal(new Set(pack.s.map(r => r[0])).size, pack.s.length, `${meta.code}: ids are unique`);
+    for (const [id, t, en, band, audio, , , src] of pack.s) {
+      assert.ok(id >= 940000000 && id < 950000000 && t && en[0], `${meta.code}/${id}: text + English`);
+      assert.equal(judged.get(String(id)), band, `${meta.code}/${id}: the band given by the reader`);
+      assert.match(src.split(' · ').pop(), OPEN, `${meta.code}/${id}: licence`);
+      assert.ok(/ by /.test(src), `${meta.code}/${id}: author credited`);
+      if (audio) assert.ok(audio[1] && OPEN.test(audio[2]) && existsSync(new URL('../' + audio[0], import.meta.url)), `${meta.code}/${id}: recording, reader and licence`);
+    }
+    const l = CATALOG.find(x => x.id === meta.id);
+    assert.ok(l && (l.pack === meta.code || (EXTRA_PACKS[l.id] || []).includes(meta.code)), `${meta.code}: attached to ${meta.id}`);
   }
 });

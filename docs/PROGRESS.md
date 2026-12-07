@@ -4,6 +4,15 @@ _Last updated: 2026-12-03_
 
 This document records what is built, what is verified, what is limited, and what comes next. It is deliberately candid: nothing listed as "done" is a placeholder.
 
+## 2026-12-06 (evening) — storybooks, recorded passages, Phase II depth
+
+- Storybook packs (Pratham Books, African Storybook; CC BY or public domain, never NC) for ta ml kn fa ur ko tl: each sentence pair was read
+  and banded or rejected (about half rejected) with model assistance; fa ur ko tl also have the narrators’ recordings, cut at clear pauses.
+- Recorded listening passages for da is (Belebele), yue (FLEURS text, Belebele’s Traditional Chinese questions), gl lb (questions translated
+  for the course, awaiting native-speaker review; items without one clear answer left out). Extra clips chosen by hand: lb A1, is B2.
+- Depth blocks sv nb da uk vi; culture units sv nb da uk; everyday meanings nb lb ko. All model-assisted, awaiting native-speaker review.
+- data/progress.json: machine-readable state, coverage and depth counted apart.
+
 ## 2026-12-06 — abusive lines removed; passages graded; Chinese comprehension
 
 - Core-word meanings: the lists took Wiktionary's first sense, so Mandarin taught 喝 as "to shout" and 太 as "soybean", Cantonese
@@ -31,7 +40,7 @@ This document records what is built, what is verified, what is limited, and what
 
 ## 2026-12-06 — closing depth blocks; Arabic and Chinese listening; honest clip grading
 
-- arb es fr it pt de nl ca ru pl cs hy bn mr tr fi hu zh my ja th jv now meet every quantity in docs/DEPTH.md at A1–C1 (none did before). Quantity only: the content is
+- arb es fr it pt gl de lb nl sv nb da is ca ru uk pl cs hy ur bn mr ta tr fi hu zh yue my ja ko vi th jv now meet every quantity in docs/DEPTH.md at A1–C1 (none did before). Quantity only: the content is
   authored, corpus-attested and awaiting native-speaker review.
 - Arabic pack from SLR46 (107 hand-selected clips, A1–B1) and Chinese B1 pack from AISHELL-3 (39 clips), both Apache-2.0:
   arb and zh are structurally complete.

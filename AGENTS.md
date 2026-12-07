@@ -12,7 +12,7 @@ to do next.
 
 ## Project Omega (owner, 6 December 2026)
 
-`docs/MISSION.md` → "Project Omega": a permanent mandate; milestones are never stopping points. Report structural coverage
+`docs/MISSION.md` → "Project Omega Phase II" and "Project Omega": a permanent mandate; milestones are never stopping points. Report structural coverage
 and substantive depth separately. Closing briefs for measured depth gaps: `brief.mjs <id> <dir> --close`.
 
 ## Governing directive (owner, 5 December 2026)

@@ -11,3 +11,4 @@ console.log('depth:', run('scripts/report/depth.mjs', 'complete'));
 console.log('journeys:', run('scripts/report/simulate.mjs', done.join(','), '3'));
 console.log('dossiers:', run('scripts/report/dossier.mjs', 'complete'));
 console.log('tasks:', execFileSync('node', ['scripts/dev/tasks.mjs'], { encoding: 'utf8' }).trim().split('\n').join(' | '));
+console.log(run('scripts/report/progress.mjs'));
