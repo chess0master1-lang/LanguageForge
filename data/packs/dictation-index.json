@@ -70,6 +70,23 @@
 "audio": 140
 },
 {
+"code": "slr_cy",
+"id": "cy",
+"name": "Welsh",
+"script": "Latn",
+"dir": "ltr",
+"bcp47": "cy",
+"n": 75,
+"bands": {
+"A1": 25,
+"A2": 24,
+"B1": 26,
+"B2": 0,
+"C1": 0
+},
+"audio": 75
+},
+{
 "code": "slr_da",
 "id": "da",
 "name": "Danish",

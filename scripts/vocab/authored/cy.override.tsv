@@ -1,0 +1,803 @@
+# cy: the most frequent core words whose merged dictionary meaning led with a rare, wrong or grammatical-jargon sense. Model-assisted for LanguageForge,
+# awaiting native-speaker review. These replace the dictionary entries for the listed words only.
+yn	particle	in; links "to be" to what follows (dw i'n mynd = I'm going)
+y	article	the; that (before a verb in a clause)
+i	prep	to, for; I, me (after a verb or preposition)
+o	prep	of, from; he, him (North Wales)
+mae	verb	is, are; there is, there are (from bod)
+ar	prep	on
+a	conj	and; who, which, that (before a verb)
+ei	det	his, her, its
+yr	article	the (before a vowel or h)
+ac	conj	and (before a vowel)
+gan	prep	by, from; with (mae gan ... = ... has)
+wedi	prep	after; have, has (marks a completed action); past (time)
+mewn	prep	in (in a, in some)
+bod	verb	to be; that (... is, ... are)
+fel	prep	like, as
+roedd	verb	was, were; there was (from bod)
+fod	verb	to be; that ... is (from bod, after a soft mutation)
+neu	conj	or
+un	num	one
+dw	verb	am (from bod; dw i = I am)
+oedd	verb	was, were (from bod)
+yw	verb	is, are (from bod)
+ôl	noun	track, trace; ar ôl = after; yn ôl = back, ago
+chi	pron	you (plural or polite)
+hyn	pron	this, these
+ddim	particle	not (from dim, after a soft mutation)
+nid	adv	not (before a verb or a stressed word)
+hyd	prep	until; along; length (o hyd = still, always)
+sydd	verb	who is, which is, that are (from bod)
+bydd	verb	will be (from bod)
+iawn	adv	very; right, OK
+gyda	prep	with
+gael	verb	to get, to have (from cael, after a soft mutation)
+ni	pron	we, us; not (before a verb)
+nhw	pron	they, them
+wrth	prep	by, beside; while (with a verb)
+hi	pron	she, her; it
+na	particle	no, not; than; nor (fan 'na = there)
+eraill	adj	other, others (plural of arall)
+cafodd	verb	got, had; was (in passives) (from cael)
+rhai	det	some; ones
+oes	verb	is there?, are there?; age, lifetime (noun)
+hwn	det	this (with masculine nouns); this one
+nad	conj	that ... not
+fe	pron	he, him; marks a positive statement (before a verb)
+ym	prep	in (form of yn before m)
+fwyaf	adj	most, biggest (from mwyaf, after a soft mutation)
+wyt	verb	are (from bod; wyt ti = you are, are you?)
+llawer	pron	a lot, many, much
+hoffi	verb	to like
+pan	conj	when
+bobl	noun	people (from pobl, after a soft mutation)
+yng	prep	in (form of yn before ng or ngh)
+oed	noun	age; years old
+byd	noun	world; dim byd = nothing
+fy	det	my
+ti	pron	you (one person, informal)
+maen	verb	are (from bod; maen nhw = they are)
+lle	noun	place; where
+bob	det	each, every (from pob, after a soft mutation)
+wnaeth	verb	did, made (from gwneud, after a soft mutation)
+beth	pron	what
+wneud	verb	to do, to make (from gwneud, after a soft mutation)
+dywedodd	verb	said (he, she or a named person; from dweud)
+aml	adj	frequent; yn aml = often
+hynny	pron	that, those
+cynnwys	verb	to include, to contain; contents (noun)
+amser	noun	time
+arall	adj	other, another
+angen	noun	need
+unig	adj	only (before a noun); lonely (after a noun)
+ystod	noun	range; yn ystod = during
+dim	pron	nothing; no, not any; zero
+ffordd	noun	way; road
+cyn	prep	before; as (cyn ... â = as ... as); former
+heb	prep	without; have not, has not (with a verb)
+tua	prep	about, approximately; towards
+fwy	adj	more, bigger (from mwy, after a soft mutation)
+ydych	verb	are (from bod; ydych chi = are you?, you are)
+allan	adv	out
+da	adj	good; 'da = with (short for gyda)
+fydd	verb	will be (from bydd, after a soft mutation)
+bynnag	particle	-ever (beth bynnag = whatever; fodd bynnag = however)
+ychydig	noun	a little, a few
+arfer	verb	to be used to; used to; custom, habit (noun)
+pobl	noun	people
+hun	pron	self (ei hun = himself, herself)
+cyntaf	adj	first
+de	noun	south; right (opposite of left)
+mwyaf	adj	most; biggest
+defnyddio	verb	to use
+rhwng	prep	between
+erbyn	prep	by (a time); yn erbyn = against
+wlad	noun	country (from gwlad, after a soft mutation)
+dan	prep	under
+tu	noun	side (y tu mewn = inside; y tu allan = outside)
+gallai	verb	could, might (he, she, it; from gallu)
+fodd	noun	way, means (from modd); fodd bynnag = however
+gwybod	verb	to know (a fact)
+fynd	verb	to go (from mynd, after a soft mutation)
+dal	verb	to catch, to hold; still (with a verb)
+fawr	adj	big, great (from mawr, after a soft mutation)
+aros	verb	to wait; to stay
+dda	adj	good (from da, after a soft mutation)
+mor	adv	so; as (mor ... â = as ... as)
+ddaear	noun	earth, ground (from daear, after a soft mutation)
+iddo	prep	to him, for him (from i)
+hon	det	this (with feminine nouns); this one
+awr	noun	hour
+gall	verb	can, is able to (from gallu)
+ddefnyddio	verb	to use (from defnyddio, after a soft mutation)
+teithio	verb	to travel
+ddod	verb	to come (from dod, after a soft mutation)
+pob	det	each, every
+dych	verb	are (from bod; dych chi = you are, are you?)
+yma	adv	here; this (after y + noun)
+dysgu	verb	to learn; to teach
+prif	adj	main, chief
+ydy	verb	is, are; is it?, yes it is (from bod)
+yna	adv	there; then; that (after y + noun)
+gogledd	noun	north
+anifeiliaid	noun	animals (plural of anifail)
+gwahanol	adj	different
+mi	pron	me, I; marks a positive statement (before a verb)
+nos	noun	night
+edrych	verb	to look
+byddwch	verb	you will be; be! (from bod)
+golygu	verb	to mean; to edit
+helpu	verb	to help
+dydd	noun	day
+ben	noun	head, top, end (from pen, after a soft mutation)
+gweld	verb	to see
+rydych	verb	are (from bod; rydych chi = you are)
+awyr	noun	sky, air
+cynnig	verb	to offer; offer, proposal (noun)
+bron	adv	almost, nearly; breast (noun)
+llai	adj	less, fewer; smaller
+mai	conj	that (it is ...; stresses what follows); Mai = May
+gynnwys	verb	to include, including (from cynnwys, after a soft mutation)
+daeth	verb	came (he, she or a named person; from dod)
+oddi	prep	from (oddi wrth = from; oddi ar = off, since)
+ail	adj	second; re-, again (before a verb)
+enwedig	adj	particular; yn enwedig = especially
+ogystal	adv	yn ogystal = as well; yn ogystal â = as well as
+byddai	verb	would be; used to be (from bod)
+ardaloedd	noun	areas, districts (plural of ardal)
+gen	prep	with (from gan; mae gen i = I have)
+plant	noun	children (plural of plentyn)
+dyn	noun	man
+lawer	pron	a lot, many, much (from llawer, after a soft mutation)
+ynysoedd	noun	islands (plural of ynys)
+gilydd	noun	other (ei gilydd = each other; gyda'i gilydd = together)
+ddydd	noun	day (from dydd, after a soft mutation)
+wahanol	adj	different (from gwahanol, after a soft mutation)
+ddau	num	two (from dau, after a soft mutation)
+chafodd	verb	got, had; was (from cafodd; ni chafodd = did not get)
+gafodd	verb	got, had; was (from cafodd, after a soft mutation)
+dechreuodd	verb	began, started (he, she or a named person; from dechrau)
+fath	noun	kind, sort, type (from math, after a soft mutation)
+gwledydd	noun	countries (plural of gwlad)
+rai	det	some; ones (from rhai, after a soft mutation)
+cyfnod	noun	period, era
+di	pron	you (informal; form of ti)
+car	noun	car
+mwyn	noun	er mwyn = in order to, for the sake of; mineral, ore
+leiaf	adj	smallest, least (from lleiaf); o leiaf = at least
+gyntaf	adj	first (from cyntaf, after a soft mutation)
+cymryd	verb	to take
+eithaf	adv	quite, rather; extreme (adjective)
+pa	det	which, what (before a noun)
+weld	verb	to see (from gweld, after a soft mutation)
+sawl	det	several; how many?
+gellir	verb	one can, it can be (from gallu)
+dylai	verb	should, ought to (he, she, it, they)
+dynol	adj	human
+gwmpas	noun	o gwmpas = around, about (from cwmpas)
+gemau	noun	games (plural of gêm); gems (plural of gem)
+ffyrdd	noun	roads; ways (plural of ffordd)
+hunain	pron	selves (eu hunain = themselves)
+gadael	verb	to leave; to let, to allow
+ddwy	num	two (with feminine nouns; from dwy, after a soft mutation)
+well	adj	better (from gwell, after a soft mutation)
+gorau	adj	best (from da)
+ddigon	adv	enough (from digon, after a soft mutation)
+debyg	adj	similar, like; likely (from tebyg, after a soft mutation)
+cwmni	noun	company
+modd	noun	way, means (does dim modd = it isn't possible)
+gofyn	verb	to ask; request (noun)
+dylech	verb	you should, you ought to
+fewn	prep	in, inside (from mewn; o fewn = within; i fewn = into)
+cynnal	verb	to hold (an event); to support, to maintain
+penodol	adj	specific, particular
+rhy	adv	too (too much)
+bwrw	verb	to hit, to throw (bwrw glaw = to rain)
+union	adj	exact, direct; yn union = exactly
+ymddangos	verb	to appear; to seem
+nac	particle	no, not; nor (before a vowel)
+flynyddoedd	noun	years (from blynyddoedd, after a soft mutation)
+achosion	noun	cases; causes (plural of achos)
+caniatáu	verb	to allow, to permit
+does	verb	there isn't, there aren't (from bod)
+dro	noun	turn, time; walk (from tro; am dro = for a walk)
+ennill	verb	to win; to earn, to gain
+iddi	prep	to her, for her (from i)
+lawr	adv	down (i lawr = down)
+bethau	noun	things (from pethau, after a soft mutation)
+myfyrwyr	noun	students (plural of myfyriwr)
+cyrraedd	verb	to arrive; to reach
+uchaf	adj	highest (from uchel)
+gwyddonwyr	noun	scientists (plural of gwyddonydd)
+gartref	adv	at home; home (from cartref, after a soft mutation)
+cant	num	hundred (y cant = per cent)
+darparu	verb	to provide; to prepare
+bwysig	adj	important (from pwysig, after a soft mutation)
+tynnu	verb	to pull; to take off, to remove; to take (a photo)
+dwy	num	two (with feminine nouns)
+rydyn	verb	are (from bod; rydyn ni = we are)
+ceisio	verb	to try, to attempt; to seek
+brif	adj	main, chief (from prif, after a soft mutation)
+nwyddau	noun	goods, merchandise
+diwrnod	noun	day
+pe	conj	if (for something unlikely or imagined)
+ffwrdd	adv	i ffwrdd = away, off
+diwethaf	adj	last, most recent
+maes	noun	field, area (maes awyr = airport)
+ran	noun	part (from rhan; o ran = as regards)
+ras	noun	race (contest)
+rhag	prep	from, against (after verbs like hide, protect, stop)
+sgïo	verb	to ski; skiing
+nawr	adv	now
+byth	adv	never, ever
+ardd	noun	garden (from gardd, after a soft mutation)
+aeth	verb	went (he, she or a named person; from mynd)
+iddyn	prep	to them, for them (from i; iddyn nhw)
+gyflym	adj	fast, quick (from cyflym, after a soft mutation)
+ai	particle	is it ...? (asks about a stressed word); whether
+gwbl	noun	whole, all (from cwbl; o gwbl = at all)
+ymlaen	adv	on, forward, ahead
+ddechrau	verb	to begin, to start (from dechrau, after a soft mutation)
+unwaith	adv	once (ar unwaith = at once)
+adeg	noun	time, period, occasion
+dydy	verb	isn't, doesn't (from bod; dydy hi ddim = she isn't)
+brynu	verb	to buy (from prynu, after a soft mutation)
+gyrru	verb	to drive; to send
+bryd	noun	time (from pryd; pa bryd = when; ar hyn o bryd = now)
+uwch	adj	higher (from uchel); above (uwchben = above)
+waith	noun	work (from gwaith, after a soft mutation); time, occasion
+erioed	adv	ever, never (up to now)
+golau	noun	light; light, bright (adjective)
+iddynt	prep	to them, for them (from i)
+aelod	noun	member
+flaen	noun	front, tip (from blaen; o flaen = in front of)
+lefel	noun	level
+tebyg	adj	similar, alike; likely
+adar	noun	birds (plural of aderyn)
+wledydd	noun	countries (from gwledydd, after a soft mutation)
+gwisgo	verb	to wear; to get dressed
+bwrdd	noun	table; board
+gwnaeth	verb	did, made (he, she or a named person; from gwneud)
+ieithoedd	noun	languages (plural of iaith)
+barod	adj	ready (from parod; yn barod = already, ready)
+hir	adj	long
+fyw	verb	to live; living (from byw, after a soft mutation)
+adnabod	verb	to know (a person); to recognise
+ddysgu	verb	to learn, to teach (from dysgu, after a soft mutation)
+codi	verb	to get up, to rise; to lift, to raise
+ddeg	num	ten (from deg, after a soft mutation)
+gorllewin	noun	west
+adeiladu	verb	to build
+mlynedd	noun	years (after a number; from blynedd)
+atal	verb	to stop, to prevent
+tro	noun	turn; time, occasion (bob tro = every time)
+gymryd	verb	to take (from cymryd, after a soft mutation)
+bennaf	adj	main (from pennaf; yn bennaf = mainly, mostly)
+adnabyddus	adj	well-known
+amgylch	noun	o amgylch = around, about
+deithio	verb	to travel (from teithio, after a soft mutation)
+cenhedloedd	noun	nations (plural of cenedl)
+rydw	verb	am (from bod; rydw i = I am)
+gar	noun	car (from car, after a soft mutation)
+ganddo	prep	with him (from gan; mae ganddo = he has)
+gennych	prep	with you (from gan; mae gennych chi = you have)
+fan	noun	place (from man; fan hyn = here); van
+adael	verb	to leave; to let (from gadael, after a soft mutation)
+credu	verb	to believe, to think
+fuan	adj	soon (from buan, after a soft mutation; yn fuan = soon)
+nag	conj	than (before a vowel)
+medru	verb	to be able to, can
+le	noun	place (from lle, after a soft mutation)
+flwyddyn	noun	year (from blwyddyn, after a soft mutation)
+beidio	verb	not to, to stop (from peidio, after a soft mutation)
+fyddwch	verb	you will be (from byddwch, after a soft mutation)
+draw	adv	over, over there
+orsaf	noun	station (from gorsaf, after a soft mutation)
+gwirionedd	noun	truth (mewn gwirionedd = really, in fact)
+blaen	noun	front; tip, point (o'r blaen = before)
+digwyddiadau	noun	events (plural of digwyddiad)
+allai	verb	could, might (from gallai, after a soft mutation)
+ganlyniad	noun	result (from canlyniad, after a soft mutation)
+cychwyn	verb	to start, to set off; start (noun)
+hwnt	adv	beyond (y tu hwnt i = beyond)
+menywod	noun	women (plural of menyw)
+gath	noun	cat (from cath, after a soft mutation)
+dyma	adv	here is, here are; this is
+brifysgol	noun	university (from prifysgol, after a soft mutation)
+pethau	noun	things (plural of peth)
+chwilio	verb	to look for, to search
+hanner	noun	half
+ddamwain	noun	accident (from damwain, after a soft mutation)
+tair	num	three (with feminine nouns)
+ceir	noun	cars (plural of car); is found, is had (verb, from cael)
+blant	noun	children (from plant, after a soft mutation)
+hytrach	adv	yn hytrach = rather, instead (yn hytrach na = rather than)
+wahân	noun	ar wahân = apart, separate (from gwahân)
+planhigion	noun	plants (plural of planhigyn)
+deml	noun	temple (from teml, after a soft mutation)
+ganddyn	prep	with them (from gan; mae ganddyn nhw = they have)
+mwynhau	verb	to enjoy
+ganddi	prep	with her (from gan; mae ganddi = she has)
+poeth	adj	hot
+gyrraedd	verb	to arrive, to reach (from cyrraedd, after a soft mutation)
+bell	adj	far, distant (from pell, after a soft mutation)
+digwyddodd	verb	happened (from digwydd)
+dynion	noun	men (plural of dyn)
+swyddogion	noun	officers, officials (plural of swyddog)
+cymorth	noun	help, aid, support
+profiad	noun	experience
+daith	noun	journey, trip (from taith, after a soft mutation)
+roi	verb	to give; to put (from rhoi, after a soft mutation)
+gosod	verb	to put, to set, to place
+sylw	noun	attention; comment, remark
+wybodaeth	noun	information, knowledge (from gwybodaeth, soft mutation)
+amodau	noun	conditions (plural of amod)
+genedl	noun	nation (from cenedl, after a soft mutation)
+cyflwyno	verb	to present, to introduce; to submit
+farw	verb	to die; dead (from marw; bu farw = he, she died)
+arnoch	prep	on you (from ar)
+safleoedd	noun	sites, positions (plural of safle)
+llongau	noun	ships (plural of llong)
+haws	adj	easier (from hawdd)
+bymtheg	num	fifteen (from pymtheg, after a soft mutation)
+ddrud	adj	expensive (from drud, after a soft mutation)
+ydw	verb	am (from bod; ydw i = am I?); yes, I am
+adref	adv	home, homewards
+broblem	noun	problem (from problem, after a soft mutation)
+honno	det	that (with feminine nouns); that one
+digon	noun	enough, plenty
+man	noun	place, spot
+dref	noun	town (from tref, after a soft mutation)
+gefn	noun	back (from cefn, after a soft mutation)
+milwyr	noun	soldiers, troops (plural of milwr)
+cryf	adj	strong
+ddaeth	verb	came (from daeth, after a soft mutation)
+rhain	pron	these (y rhain = these ones)
+gynnig	verb	to offer; offer (noun) (from cynnig, after a soft mutation)
+meddai	verb	said, says (he or she; with quoted words)
+adeiladau	noun	buildings (plural of adeilad)
+nesaf	adj	next; nearest
+rhyw	det	some, some ... or other; sex, gender (noun)
+ddweud	verb	to say, to tell (from dweud, after a soft mutation)
+sefydlog	adj	stable, fixed, settled
+dibynnu	verb	to depend, to rely
+awdurdodau	noun	authorities (plural of awdurdod)
+adroddiadau	noun	reports (plural of adroddiad)
+gwasanaeth	noun	service
+ymosodiad	noun	attack, assault
+gweithredu	verb	to act, to operate; to put into effect
+gwrs	noun	course (from cwrs; wrth gwrs = of course)
+hanfodol	adj	essential, vital
+wreiddiol	adj	original (from gwreiddiol, after a soft mutation)
+gwyliau	noun	holidays; festivals (plural of gŵyl)
+paid	verb	don't!, stop! (to one person; from peidio)
+rwyt	verb	are (from bod; rwyt ti = you are)
+stori	noun	story
+aur	noun	gold
+pawb	pron	everyone, everybody
+ddosbarth	noun	class (from dosbarth, after a soft mutation)
+reolaeth	noun	control (from rheolaeth, after a soft mutation)
+chael	verb	to get, to have (from cael, after an aspirate mutation)
+geisio	verb	to try, to seek (from ceisio, after a soft mutation)
+enillodd	verb	won; earned (he, she or a named person; from ennill)
+roedden	verb	were (from bod; roedden ni, nhw = we, they were)
+storm	noun	storm
+llwyr	adj	complete, total; yn llwyr = completely
+pwysig	adj	important
+effeithio	verb	to affect, to have an effect
+dyfodol	noun	future
+ymwneud	verb	to concern, to have to do with (ymwneud â)
+ddewis	verb	to choose; choice (noun) (from dewis, after a soft mutation)
+llif	noun	flow, flood; saw (tool)
+lluniau	noun	pictures, photos (plural of llun)
+posibl	adj	possible
+teithwyr	noun	travellers, passengers (plural of teithiwr)
+gychwyn	verb	to start, to set off (from cychwyn, after a soft mutation)
+busnes	noun	business
+fil	num	thousand (from mil, after a soft mutation)
+wybod	verb	to know (from gwybod, after a soft mutation)
+ferch	noun	girl, daughter (from merch, after a soft mutation)
+dwlu	verb	to be mad about, to love (usually dwlu ar)
+gloch	noun	bell (from cloch; o'r gloch = o'clock)
+cariad	noun	love; darling, boyfriend, girlfriend
+wir	adj	true; really, indeed (from gwir, after a soft mutation)
+ddŵr	noun	water (from dŵr, after a soft mutation)
+arno	prep	on him, on it (from ar)
+wefan	noun	website (from gwefan, after a soft mutation)
+amdano	prep	about him, about it (from am)
+cywir	adj	correct, right
+hwnnw	det	that (with masculine nouns); that one
+rhybudd	noun	warning, notice
+ohonynt	prep	of them, from them (from o)
+araf	adj	slow
+dalu	verb	to pay (from talu, after a soft mutation)
+dyddiau	noun	days (plural of dydd)
+tai	noun	houses (plural of tŷ)
+ynghylch	prep	about, concerning
+gwaethaf	adj	worst (from drwg); er gwaethaf = despite
+sylweddol	adj	substantial, considerable
+annog	verb	to encourage, to urge
+rheini	pron	those (y rheini = those ones)
+llys	noun	court
+swyddog	noun	officer, official
+cyhoeddus	adj	public
+aelodau	noun	members (plural of aelod)
+anafiadau	noun	injuries (plural of anaf)
+filoedd	noun	thousands (from miloedd, after a soft mutation)
+defnydd	noun	use; material, fabric
+ganfod	verb	to find, to discover (from canfod, after a soft mutation)
+problemau	noun	problems (plural of problem)
+nwy	noun	gas
+rhaglen	noun	programme, program
+effeithiau	noun	effects (plural of effaith)
+afiechyd	noun	illness, disease
+iau	adj	younger (from ifanc); liver (noun); dydd Iau = Thursday
+geir	noun	cars (from ceir, soft mutation); a geir = which is found
+garw	adj	rough, harsh
+brodorol	adj	native, indigenous
+megis	conj	such as, like
+ladd	verb	to kill (from lladd, after a soft mutation)
+lleoedd	noun	places (plural of lle)
+twristiaid	noun	tourists (plural of twrist)
+ogof	noun	cave
+weriniaeth	noun	republic (from gweriniaeth, after a soft mutation)
+mynyddoedd	noun	mountains (plural of mynydd)
+lyfrau	noun	books (from llyfrau, after a soft mutation)
+cinio	noun	lunch, dinner
+wnest	verb	did, made (you, informal; from gwneud, soft mutation)
+anghywir	adj	wrong, incorrect
+braf	adj	fine, nice, pleasant
+fach	adj	small, little (from bach, after a soft mutation)
+adre	adv	home, homewards (spoken form of adref)
+gwelwch	verb	you see (from gweld; os gwelwch yn dda = please)
+es	verb	went (from mynd; es i = I went)
+hŷn	adj	older (from hen)
+bachgen	noun	boy
+anhygoel	adj	incredible, amazing
+prawf	noun	test; proof; trial
+gennym	prep	with us (from gan; mae gennym ni = we have)
+phen	noun	head (from pen; ar ei phen ei hun = on her own)
+gyd	noun	i gyd = all, whole (from cyd)
+cyfrif	noun	account; to count (verb)
+synnwyr	noun	sense
+cyfoethog	adj	rich, wealthy
+dyw	verb	isn't, doesn't (from bod; dyw e ddim = he isn't)
+bawb	pron	everyone, everybody (from pawb, after a soft mutation)
+dail	noun	leaves (plural of deilen)
+coed	noun	trees, wood (plural of coeden)
+redeg	verb	to run (from rhedeg, after a soft mutation)
+marw	verb	to die; dead (adjective)
+farchnad	noun	market (from marchnad, after a soft mutation)
+cwrs	noun	course
+haearn	noun	iron
+beryglus	adj	dangerous (from peryglus, after a soft mutation)
+mlwydd	noun	years (of age) (from blwydd; ugain mlwydd oed = 20 years old)
+wych	adj	great, excellent (from gwych, after a soft mutation)
+cau	verb	to close, to shut
+gynnar	adj	early (from cynnar, after a soft mutation)
+symudol	adj	mobile, portable (ffôn symudol = mobile phone)
+feddwl	verb	to think; mind (noun) (from meddwl, after a soft mutation)
+addas	adj	suitable, appropriate
+deg	num	ten
+grwpiau	noun	groups (plural of grŵp)
+cwsg	noun	sleep
+ysgogi	verb	to stimulate, to trigger, to motivate
+gwrw	noun	beer (from cwrw, after a soft mutation); guru
+bu	verb	was, has been (from bod; bu farw = he, she died)
+fyny	adv	i fyny = up
+corwynt	noun	hurricane, tornado
+bont	noun	bridge (from pont, after a soft mutation)
+canolog	adj	central
+dwyn	verb	to steal; to bear, to carry
+swm	noun	sum, amount
+saethu	verb	to shoot
+fis	noun	month (from mis, after a soft mutation)
+awyrennau	noun	aeroplanes (plural of awyren)
+cytundeb	noun	agreement, contract
+gwasanaethau	noun	services (plural of gwasanaeth)
+bom	noun	bomb
+ymwelwyr	noun	visitors (plural of ymwelydd)
+canfod	verb	to find, to discover; to perceive
+gynharach	adj	earlier (from cynharach, after a soft mutation)
+trin	verb	to treat, to handle
+law	noun	rain (from glaw); hand (from llaw), after a soft mutation
+agwedd	noun	attitude; aspect
+sgiliau	noun	skills (plural of sgìl)
+profi	verb	to test, to prove; to experience, to taste
+hwy	pron	they, them (formal); longer (adjective, from hir)
+gywir	adj	correct, right (from cywir, after a soft mutation)
+miloedd	noun	thousands (plural of mil)
+led	noun	width (from lled; 10 metr o led = 10 metres wide)
+sain	noun	sound
+ansawdd	noun	quality
+crefyddol	adj	religious
+cofiwch	verb	remember! (plural or polite; from cofio)
+gwersylla	verb	to camp; camping
+dewis	verb	to choose; choice (noun)
+fywyd	noun	life (from bywyd, after a soft mutation)
+hela	verb	to hunt
+teithiwr	noun	traveller, passenger
+rhithiol	adj	virtual; illusory
+cwmnïau	noun	companies (plural of cwmni)
+ailadeiladu	verb	to rebuild
+bwa	noun	bow; arch
+dydyn	verb	aren't, don't (from bod; dydyn ni, nhw ddim = we, they aren't)
+myfyrio	verb	to meditate, to reflect
+ga	verb	may I?, can I have? (ga i; from cael, soft mutation)
+gwin	noun	wine
+dri	num	three (from tri, after a soft mutation)
+llyfrau	noun	books (plural of llyfr)
+cathod	noun	cats (plural of cath)
+ysbrydol	adj	spiritual
+ffilmiau	noun	films, movies (plural of ffilm)
+ffrindiau	noun	friends (plural of ffrind)
+dwyt	verb	aren't, don't (from bod; dwyt ti ddim = you aren't)
+sy	verb	who is, which is, that are (short for sydd, from bod)
+brifddinas	noun	capital city (from prifddinas, after a soft mutation)
+canu	verb	to sing; to play (an instrument); to ring
+cymaint	adv	so much, so many; as much, as many
+gynulleidfa	noun	audience (from cynulleidfa, after a soft mutation)
+ugain	num	twenty
+llyn	noun	lake
+phlant	noun	children (from plant, after an aspirate mutation)
+llinell	noun	line
+hardd	adj	beautiful
+bodoli	verb	to exist
+cefnfor	noun	ocean
+mewnol	adj	internal, inner
+gerdded	verb	to walk (from cerdded, after a soft mutation)
+ffliw	noun	flu
+rheolwr	noun	manager
+dir	noun	land (from tir, after a soft mutation)
+arwydd	noun	sign, signal
+pum	num	five (before a noun; from pump)
+hollol	adv	completely, totally; complete (adjective)
+ddangos	verb	to show (from dangos, after a soft mutation)
+brys	noun	hurry, haste; urgency, emergency
+adnoddau	noun	resources (plural of adnodd)
+yrru	verb	to drive (from gyrru, after a soft mutation)
+weithio	verb	to work (from gweithio, after a soft mutation)
+anffodus	adj	unfortunate; yn anffodus = unfortunately
+ynddo	prep	in him, in it (from yn)
+chwech	num	six
+gyfraith	noun	law (from cyfraith, after a soft mutation)
+drydedd	adj	third (with feminine nouns; from trydedd, soft mutation)
+gorwedd	verb	to lie, to lie down
+fwyd	noun	food (from bwyd, after a soft mutation)
+ddwyn	verb	to steal; to bear (from dwyn, after a soft mutation)
+rhydd	adj	free
+siaradwyr	noun	speakers (plural of siaradwr)
+arweinydd	noun	leader; guide; conductor
+ymateb	verb	to respond, to react; response (noun)
+heibio	adv	past, by (mynd heibio = to go past)
+chwaraewr	noun	player
+estyn	verb	to extend, to stretch; to reach for, to pass
+cofnodi	verb	to record, to note down
+cynhyrchu	verb	to produce, to generate
+gallent	verb	they could, they might (from gallu)
+teuluoedd	noun	families (plural of teulu)
+plu	noun	feathers (plural of pluen)
+chwyddo	verb	to swell, to inflate; to magnify
+ariannol	adj	financial
+isaf	adj	lowest (from isel)
+seren	noun	star
+lluoedd	noun	forces, troops (plural of llu)
+golli	verb	to lose; to miss (from colli, after a soft mutation)
+cymdeithas	noun	society, association
+cyfuno	verb	to combine
+gyrwyr	noun	drivers (plural of gyrrwr)
+sefyllfa	noun	situation, position
+newidiadau	noun	changes (plural of newid)
+bellach	adv	now, by now; any more, any longer
+bôn	noun	base, stem (yn y bôn = basically)
+mân	adj	small, fine, minor
+cludo	verb	to transport, to carry
+rhieni	noun	parents (plural of rhiant)
+sêr	noun	stars (plural of seren)
+dde	noun	south; right (not left) (from de, after a soft mutation)
+cyfnodau	noun	periods, phases (plural of cyfnod)
+lai	adj	less, fewer, smaller (from llai, after a soft mutation)
+prin	adj	rare, scarce; hardly, scarcely
+rhannau	noun	parts (plural of rhan)
+safonau	noun	standards (plural of safon)
+teml	noun	temple
+ymwybodol	adj	aware, conscious
+adfer	verb	to restore, to recover
+corfforol	adj	physical, bodily
+unfed	adj	first (in numbers: unfed ganrif ar bymtheg = 16th century)
+anifail	noun	animal
+niwed	noun	harm, injury, damage
+mynediad	noun	access, entry, admission
+broblemau	noun	problems (from problemau, after a soft mutation)
+longau	noun	ships (from llongau, after a soft mutation)
+cychod	noun	boats (plural of cwch)
+serch	prep	despite (serch hynny = nevertheless); love (noun)
+barciau	noun	parks (from parciau, after a soft mutation)
+geiriau	noun	words (plural of gair)
+go	adv	fairly, rather (go iawn = real)
+teithiau	noun	journeys, trips (plural of taith)
+cyfeirio	verb	to refer; to direct, to point
+treth	noun	tax
+oedolion	noun	adults (plural of oedolyn)
+cludiant	noun	transport
+term	noun	term (word or expression)
+cŵn	noun	dogs (plural of ci)
+pren	noun	wood; wooden (pren mesur = ruler)
+mesur	verb	to measure; measure, bill (proposed law) (noun)
+mab	noun	son
+afalau	noun	apples (plural of afal)
+hoffwn	verb	I would like (from hoffi)
+rhyfedd	adj	strange, odd
+dŷ	noun	house (from tŷ, after a soft mutation)
+frecwast	noun	breakfast (from brecwast, after a soft mutation)
+nesa	adj	next (spoken form of nesaf)
+nes	conj	until; nearer; nes i = I did (spoken)
+proffesiynol	adj	professional
+ddyn	noun	man (from dyn, after a soft mutation)
+smwddio	verb	to iron
+ydyn	verb	are (from bod; ydyn nhw = are they?); yes, they are
+cewch	verb	you may; you will get (from cael)
+hugain	num	twenty (from ugain; pump ar hugain = twenty-five)
+clywed	verb	to hear
+blodau	noun	flowers (plural of blodyn)
+gyfrifol	adj	responsible (from cyfrifol, after a soft mutation)
+treulio	verb	to spend (time); to digest; to wear out
+eiliad	noun	second, moment
+eiddo	noun	property, belongings
+ganol	noun	middle, centre (from canol, after a soft mutation)
+bryn	noun	hill
+meysydd	noun	fields, areas (plural of maes)
+farn	noun	opinion (from barn, after a soft mutation)
+bagiau	noun	bags (plural of bag)
+wyau	noun	eggs (plural of wy)
+wnaethon	verb	did, made (we, you, they; from gwneud, soft mutation)
+draffig	noun	traffic (from traffig, after a soft mutation)
+naw	num	nine
+bai	noun	fault, blame; pe bai = if ... were (verb, from bod)
+ati	prep	to her, towards her (from at)
+difrod	noun	damage
+oedden	verb	were (from bod; oedden ni, nhw = we, they were)
+gymorth	noun	help, aid (from cymorth, after a soft mutation)
+pwysau	noun	weight; pressure
+celloedd	noun	cells (plural of cell)
+afiechydon	noun	illnesses, diseases (plural of afiechyd)
+symudodd	verb	moved (he, she or a named person; from symud)
+blaid	noun	political party (from plaid, after a soft mutation)
+gyflawni	verb	to achieve, to accomplish (from cyflawni, soft mutation)
+cyhuddiadau	noun	accusations, charges (plural of cyhuddiad)
+gôl	noun	goal
+olau	noun	light (from golau, after a soft mutation)
+rhediad	noun	run (in sport)
+ddarllen	verb	to read (from darllen, after a soft mutation)
+gyfres	noun	series (from cyfres, after a soft mutation)
+gyrrwr	noun	driver
+gyson	adj	regular, consistent, constant (from cyson, soft mutation)
+sifil	adj	civil
+gwreiddiol	adj	original
+deledu	noun	television (from teledu, after a soft mutation)
+achub	verb	to save, to rescue
+cysylltiad	noun	connection, contact, link
+ymchwiliad	noun	investigation, inquiry
+gwyntoedd	noun	winds (plural of gwynt)
+cerrig	noun	stones (plural of carreg)
+brin	adj	rare, scarce (from prin, after a soft mutation)
+rym	noun	force, power (from grym, after a soft mutation)
+lleiaf	adj	smallest, least (from bach)
+hadrodd	verb	to report, to tell, to recite (from adrodd, with h added)
+camp	noun	sport; feat, achievement
+cwbl	adv	completely, totally; the whole, everything (noun)
+anweledig	adj	invisible
+arnynt	prep	on them (from ar)
+pwyso	verb	to weigh; to press, to lean
+lan	adv	up (South Wales); shore, bank (noun, from glan)
+gwaelod	noun	bottom
+cardiau	noun	cards (plural of cerdyn)
+trwm	adj	heavy
+diogel	adj	safe, secure
+gymdeithas	noun	society, association (from cymdeithas, soft mutation)
+arolwg	noun	survey; inspection
+modur	noun	motor; car
+ynglŷn	adv	ynglŷn â = about, concerning
+ffenestri	noun	windows (plural of ffenestr)
+datrys	verb	to solve, to resolve
+aer	noun	air
+gwell	adj	better (from da)
+pedair	num	four (with feminine nouns)
+hwylio	verb	to sail
+heblaw	prep	except, apart from, besides
+llynnoedd	noun	lakes (plural of llyn)
+cysylltu	verb	to connect, to link; to contact
+maith	adj	long, lengthy
+gwareiddiad	noun	civilisation
+rhanbarthau	noun	regions (plural of rhanbarth)
+dyfalu	verb	to guess, to speculate
+cyfeiriad	noun	address; direction; reference
+gallant	verb	they can (from gallu)
+drin	verb	to treat, to handle (from trin, after a soft mutation)
+anaml	adv	seldom, rarely; infrequent (adjective)
+gamp	noun	sport; feat (from camp, after a soft mutation)
+lleihau	verb	to reduce, to decrease
+gelloedd	noun	cells (from celloedd, after a soft mutation)
+ddeall	verb	to understand (from deall, after a soft mutation)
+bedair	num	four (with feminine nouns; from pedair, soft mutation)
+trefi	noun	towns (plural of tref)
+ddillad	noun	clothes (from dillad, after a soft mutation)
+atyniad	noun	attraction
+arnyn	prep	on them (from ar; arnyn nhw)
+dynnu	verb	to pull, to take off, to remove (from tynnu, soft mutation)
+arhosiad	noun	stay
+siopau	noun	shops (plural of siop)
+dderbyn	verb	to receive, to accept (from derbyn, after a soft mutation)
+teimlo	verb	to feel
+mannau	noun	places (plural of man)
+ffiniau	noun	borders, boundaries (plural of ffin)
+darn	noun	piece, part
+ffonau	noun	phones (plural of ffôn)
+afonydd	noun	rivers (plural of afon)
+ychwanegu	verb	to add
+nod	noun	aim, goal; mark
+anghenion	noun	needs (plural of angen)
+maeth	noun	nutrition, nourishment; foster (gofal maeth = foster care)
+golygfeydd	noun	views, scenes, sights (plural of golygfa)
+dogfennau	noun	documents (plural of dogfen)
+fab	noun	son (from mab, after a soft mutation)
+blino	verb	to get tired, to tire (wedi blino = tired)
+prynhawn	noun	afternoon
+ginio	noun	lunch, dinner (from cinio, after a soft mutation)
+cas	adj	nasty, unpleasant; case, cover (noun)
+pensiliau	noun	pencils (plural of pensil)
+garu	verb	to love (from caru, after a soft mutation)
+llaeth	noun	milk
+esgusodwch	verb	excuse! (esgusodwch fi = excuse me; from esgusodi)
+lân	adj	clean (from glân, after a soft mutation)
+caru	verb	to love
+ffyn	noun	sticks (plural of ffon)
+boeth	adj	hot (from poeth, after a soft mutation)
+roeddwn	verb	was (from bod; roeddwn i = I was)
+fam	noun	mother (from mam, after a soft mutation)
+fenthyg	verb	to borrow, to lend (from benthyg, after a soft mutation)
+penblwydd	noun	birthday (usually written pen-blwydd)
+arnaf	prep	on me (from ar)
+dwedodd	verb	said (he, she or a named person; from dweud)
+feddygol	adj	medical (from meddygol, after a soft mutation)
+gysgu	verb	to sleep (from cysgu, after a soft mutation)
+ddianc	verb	to escape (from dianc, after a soft mutation)
+llawr	noun	floor, ground
+goch	adj	red (from coch, after a soft mutation)
+do	adv	yes (answering a question about the past)
+oriau	noun	hours (plural of awr)
+fo	pron	he, him (North Wales)
+gi	noun	dog (from ci, after a soft mutation)
+ceffylau	noun	horses (plural of ceffyl)
+ceffyl	noun	horse
+dylet	verb	you should, you ought to (informal)
+amau	verb	to doubt, to suspect
+ddigwyddodd	verb	happened (from digwyddodd, after a soft mutation)
+gwahaniaeth	noun	difference
+gerddoriaeth	noun	music (from cerddoriaeth, after a soft mutation)
+gwelodd	verb	saw (he, she or a named person; from gweld)
+wlyb	adj	wet (from gwlyb, after a soft mutation)
+dipyn	noun	a bit, quite a bit (from tipyn, after a soft mutation)
+sŵn	noun	noise, sound
+dawel	adj	quiet, calm (from tawel, after a soft mutation)
+goll	noun	ar goll = lost, missing (from coll)
+cyllid	noun	finance, funding
+ddigwydd	verb	to happen (from digwydd, after a soft mutation)
+dwylo	noun	hands (plural of llaw)
+wael	adj	bad, poor; ill (from gwael, after a soft mutation)
+efo	prep	with (North Wales)
+benderfynu	verb	to decide (from penderfynu, after a soft mutation)
+bapur	noun	paper (from papur, after a soft mutation)
+pêl	noun	ball (pêl-droed = football)
+droed	noun	foot (from troed, soft mutation; pêl droed = football)
+fer	adj	short (feminine form of byr, after a soft mutation)
+dyna	adv	that is, there is, there are
+organebau	noun	organisms (plural of organeb)
+hawl	noun	right, permission, claim
+tocynnau	noun	tickets (plural of tocyn)
+dilys	adj	valid, genuine
+campau	noun	sports; feats (plural of camp)
+gwahardd	verb	to ban, to forbid
+nodweddiadol	adj	typical, characteristic
+elfen	noun	element

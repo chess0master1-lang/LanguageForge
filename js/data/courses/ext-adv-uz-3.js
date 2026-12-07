@@ -233,15 +233,15 @@ export const EXT_ADV_UZ_3 = advBlock('uz', 39, [
    ]
   },
   "writing": {
-   "prompt": "Write a short scene with two parts. First tell a friend you will wait for him and ask him politely to come. Then speak to a stranger: say you do not understand him and thank the audience for their attention. Keep informal and polite forms apart.",
+   "prompt": "Write a short scene with two parts (120–150 words). First tell a friend you will wait for him and ask him politely to come. Then speak to a stranger: say you do not understand him and thank the audience for their attention. Keep informal and polite forms apart.",
    "sub": "A good answer uses seni and Iltimos kel for the friend, and sizni and -ingiz for the stranger.",
    "use": [
     "kutaman",
     "tushunmayman"
    ],
    "model": [
-    "Seni kutaman. Iltimos kel. Sizni tushunmayman. Yoshingiz nechada? Diqqatingiz uchun rahmat. Pivo ichasizmi?",
-    "The model keeps seni and the bare request for the friend and sizni and -ingiz for the stranger and the audience."
+    "1) Telefonda. Salom, Tom! Nima gap? Bugun men kutubxonada yangi kitob haqida nutq so'zlayman. Men ozgina qo'rqyapman, shuning uchun menga sening yordaming kerak. Iltimos kel. Sen birinchi savolni berasan, keyin boshqalar uchun ham oson bo'ladi. Seni eshik yonida kutaman. Kech qolma! 2) Kutubxonada. Hurmatli mehmonlar, endi savollar uchun vaqt bor. Marhamat! Kechirasiz, men sizni tushunmayman. Bu yerda ovoz juda past. Iltimos, buni yana bir marta ayting. Rahmat, endi tushunaman. Siz mutlaqo haqsiz: bu kitobni o'qish oson emas. Men uni uch marta o'qidim va hali ham hamma narsani tushunmayman. Siz uchun bir maslahat bor: avval faqat birinchi qismini o'qing. Keyin boshqa qismlarini o'qish ancha oson bo'ladi. Bu savolingizga javob berdimi? Juda yaxshi. Kitob kutubxonada bor, uni bugun olish mumkin. Boshqa savollar bo'lsa, men yana yarim soat shu yerda bo'laman. Sizlar bilan gaplashish men uchun katta baxt edi. Diqqatingiz uchun rahmat!",
+    "The model uses seni, sening and the bare request kel for the friend, and sizni, haqsiz and -ingiz for the stranger and the audience."
    ]
   },
   "situations": [

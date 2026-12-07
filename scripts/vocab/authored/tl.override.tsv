@@ -1,0 +1,501 @@
+# tl: the most frequent core words whose merged dictionary meaning led with a rare, wrong or grammatical-jargon sense. Model-assisted for LanguageForge,
+# awaiting native-speaker review. These replace the dictionary entries for the listed words only.
+ang	article	the (marks the topic or focus of the sentence)
+sa	prep	to, at, in, on (marks place, direction or recipient)
+ng	particle	of; a, some (marks an owner, object or doer)
+na	particle	already, now; that, which (linker)
+mga	particle	-s (plural marker); about, approximately
+ay	particle	is, am, are (links a subject put first to what is said)
+at	conj	and
+ko	pron	my; I, by me (doer of the action)
+si	article	(marks the name of one person, as in "si Tom")
+ako	pron	I, me
+ito	pron	this, it
+ni	prep	of, by (before a person's name)
+mo	pron	your; you, by you (one person)
+isang	num	one; a, an (isa + linker)
+ba	particle	(makes a yes/no question)
+para	prep	for; in order to, so that
+niya	pron	his, her; he, she (doer of the action)
+siya	pron	he, she; him, her
+nang	conj	when (in the past); so that; -ly (before a manner word)
+ka	pron	you (one person; after another word)
+ninyo	pron	your; you (plural or polite, doer of the action)
+iyon	pron	that (over there, far from both of us)
+pa	particle	still, yet; more, else
+mas	adv	more, -er (in comparisons)
+o	conj	or
+lahat	pron	all, everyone, everything
+iyan	pron	that (near you)
+pong	particle	sir, ma'am (po + linker; shows respect)
+mula	prep	from, since
+tao	noun	person, human being; people
+alam	verb	to know (something)
+isa	num	one
+kayo	pron	you (plural or polite)
+nasa	prep	is in, is on, is at
+rin	adv	also, too (form of din after a vowel)
+nito	pron	of this, its; this (doer or object)
+ano	pron	what
+sila	pron	they, them
+namin	pron	our; we, by us (not including you)
+kay	prep	to, for (before a person's name); how...! (with adjectives)
+natin	pron	our; we, by us (including you)
+gawin	verb	to do, to make (something)
+bilang	noun	number, count; as, in the role of
+niyo	pron	your; you (plural or polite; short for ninyo)
+kaya	conj	so, therefore; can, able to; I wonder (in questions)
+ilang	num	a few, some; how many (ilan + linker)
+nila	pron	their; they, by them
+araw	noun	day; sun
+iyong	det	your (iyo + linker); that (iyon + linker)
+bang	particle	(makes a yes/no question; ba + linker)
+taon	noun	year
+taong	noun	person, people (tao + linker); year (taon + linker)
+baka	noun	cow, beef; (as adverb) maybe, might
+naging	verb	became, was (from maging)
+pamamagitan	noun	means (sa pamamagitan ng: by means of, through)
+gamit	noun	thing, tool, belongings; use
+kang	pron	you (one person; ka + linker)
+ilalim	noun	space under, bottom (sa ilalim: under)
+buhay	noun	life; alive, living
+nakita	verb	saw, was seen, found (from makita)
+sabi	verb	said (as in "sabi ni Tom": Tom said)
+ginawa	verb	did, made (from gawin)
+maaari	adj	can, may, possible
+halos	adv	almost, nearly
+lalaki	noun	man, boy, male
+sabihin	verb	to say, to tell (something)
+paraan	noun	way, method, means
+tayong	pron	we, us (including you; tayo + linker)
+kita	pron	I ... you (I do it to you, as in "mahal kita": I love you)
+din	adv	also, too
+nguni't	conj	but, however (older spelling of ngunit)
+di	particle	not (short for hindi)
+kasama	noun	companion; together with
+linggo	noun	week; Sunday (Linggo)
+kilala	verb	to know (a person); well-known
+rito	adv	here (form of dito after a vowel)
+buwan	noun	month; moon
+talaga	adv	really, truly
+higit	adv	more (than)
+matapos	verb	to be finished; after
+bumili	verb	to buy; bought
+mahilig	adj	fond of, keen on
+naman	particle	(softens or contrasts) on the other hand; too; really
+silang	pron	they, them (sila + linker)
+batang	noun	child, young (bata + linker)
+sina	article	(marks the names of two or more people)
+ikaw	pron	you (one person)
+madalas	adv	often; frequent
+makita	verb	to see, to find; to be seen
+paano	adv	how
+lang	adv	only, just
+tayo	pron	we, us (including you)
+tingin	noun	look, glance; view, opinion (sa tingin ko: I think)
+sana	particle	I hope, hopefully; I wish, if only
+nga	particle	indeed, really; (with requests) please
+sakit	noun	illness, disease; pain
+doon	adv	there, over there (far from both of us)
+gawa	noun	work, deed; made (gawa sa: made of)
+parang	adv	like, as if, it seems (para + linker)
+puno	noun	tree; full (punô)
+ika	particle	-th (forms ordinals: ika-18, 18th)
+magiging	verb	will be, will become (from maging)
+ginagawa	verb	is doing, is making (from gawin)
+laban	noun	fight, match, contest; against
+pagkain	noun	food; eating
+kailan	adv	when (in questions)
+inyo	pron	your, yours; you (after sa; plural or polite)
+malaki	adj	big, large
+mabilis	adj	fast, quick
+raw	particle	they say, reportedly (form of daw after a vowel)
+nakikita	verb	is seen, can see (from makita); visible
+nina	article	of, by (before the names of two or more people)
+pagitan	noun	space between (sa pagitan ng: between)
+noon	adv	then, in those days; on, in (a past date)
+talagang	adv	really, truly (talaga + linker)
+tingnan	verb	to look at, to check
+ayon	adv	according (ayon sa, ayon kay: according to)
+gaano	adv	how (much, big, far, often...)
+dati	adv	before, formerly; former
+dami	noun	amount, quantity; (ang dami) so many, so much
+gaya	prep	like, such as (gaya ng)
+madaling	adj	easy; quick (madali + linker)
+ilan	pron	how many; some, a few
+akala	verb	thought, assumed wrongly (akala ko: I thought)
+kanila	pron	them (after sa); their, theirs
+man	particle	even, even if, although; -ever (sino man: whoever)
+yata	particle	I think, it seems, maybe
+marunong	adj	knows how to, able, skilled
+ating	det	our (including you; atin + linker)
+sobrang	adv	very, so, too (sobra + linker)
+umaga	noun	morning
+nangyari	verb	happened (from mangyari)
+nagkaroon	verb	had, got, there was (from magkaroon)
+malamang	adv	probably, likely
+kumakain	verb	is eating, eats (from kumain)
+roon	adv	there, over there (form of doon after a vowel)
+atin	pron	us (after sa); ours (including you)
+karne	noun	meat
+bayan	noun	town; country, nation; people
+maliliit	adj	small (plural of maliit)
+maganda	adj	beautiful, pretty; nice, good
+tama	adj	correct, right; enough
+asawa	noun	husband, wife, spouse
+daan	noun	road, way, path; hundred
+galing	prep	from, coming from; (noun) skill, excellence
+halaman	noun	plant
+simula	noun	start, beginning; since, starting from
+lalo	adv	even more; especially (lalo na)
+gamitin	verb	to use (something)
+mahalaga	adj	important; valuable
+namatay	verb	died (from mamatay)
+yelo	noun	ice
+kaso	noun	case, lawsuit; but, the problem is
+mali	adj	wrong, incorrect; mistake
+tulungan	verb	to help (someone)
+bulaklak	noun	flower
+mahigit	adv	more than, over
+kumuha	verb	to get, to take; got, took
+tapos	adj	finished, done; then, after that
+papunta	adv	on the way to, going to
+ibig	verb	to want, to like (ibig sabihin: meaning)
+inaasahan	verb	is expecting, hopes; expected (from asahan)
+patungo	prep	toward, heading to
+ibabaw	noun	top, surface (sa ibabaw ng: on top of)
+silid	noun	room
+naniniwala	verb	believes, is believing (from maniwala)
+nais	verb	to want, to wish; (noun) wish, desire
+gulang	noun	age (years old, as in "labinlimang taong gulang")
+mag-aaral	noun	student; (verb) will study (from mag-aral)
+muna	adv	first, for now
+pag-uugali	noun	behaviour, conduct, manners
+balahibo	noun	fur, feather, body hair
+nagiging	verb	is becoming, becomes (from maging)
+dating	adj	former, used to (dati + linker); (noun) arrival
+tulad	prep	like, such as (tulad ng)
+araw-araw	adv	every day, daily
+madali	adj	easy; quick
+amin	pron	us (after sa); ours (not including you)
+halimbawa	noun	example; for example
+una	num	first
+patuloy	adv	continuously, still going on
+estado	noun	state (country, or part of one); condition
+subukan	verb	to try, to test
+isda	noun	fish
+gumagamit	verb	is using, uses (from gumamit)
+kakaiba	adj	different, unusual, strange
+hapunan	noun	dinner, supper
+kalimutan	verb	to forget (on purpose, or in "don't forget")
+paggawa	noun	making, doing; labour
+yan	pron	that (near you; short for iyan)
+pati	conj	including, as well as, even
+ibaba	noun	below, bottom, downstairs; (verb) to lower
+pader	noun	wall
+kanina	adv	earlier today, a while ago
+pansin	noun	attention, notice
+pahayag	noun	statement, declaration
+antas	noun	level, degree, rank
+kasunod	adj	next, following
+trapiko	noun	traffic
+buksan	verb	to open; to turn on
+niyan	pron	of that; that (near you; doer or object)
+sundalo	noun	soldier
+inumin	noun	drink, beverage; (verb) to drink (something)
+kompyuter	noun	computer
+matanda	adj	old (of people and animals); old person, elder
+tawagan	verb	to call, to phone (someone)
+hukbo	noun	army, troops
+papasok	verb	will enter, will go in (from pumasok); on the way in
+tahanan	noun	home
+bakuran	noun	yard
+laki	noun	size, bigness
+karot	noun	carrot
+pakiramdam	noun	feeling, how one feels
+braso	noun	arm
+kuwento	noun	story
+sanhi	noun	cause, reason
+itaas	noun	top, upper part, upstairs; (verb) to raise
+labis	adv	too much, excessively; excess
+riyan	adv	there, near you (form of diyan after a vowel)
+patay	adj	dead; (of lights, machines) off
+suot	noun	what someone is wearing; worn
+tsaa	noun	tea
+kainin	verb	to eat (something)
+kunin	verb	to get, to take (something)
+kailanman	adv	ever, never (with hindi)
+a	intj	ah, oh
+binasa	verb	read (past; from basahin); wet, soaked (from basain)
+uling	noun	charcoal; again (ulî + linker)
+kumpara	prep	compared (kumpara sa: compared to)
+pinuno	noun	leader, chief; (verb) filled (from punuin)
+yugto	noun	stage, phase
+kabisera	noun	capital city
+baybayin	noun	coast, shore; old Tagalog script; (verb) to spell
+sikat	adj	famous, popular; (noun) sunshine
+kahabaan	noun	length, stretch (of a road or river)
+bumagsak	verb	to fall, to crash; to fail (an exam)
+binili	verb	bought (from bilhin)
+nag-aaral	verb	is studying, studies (from mag-aral)
+umupo	verb	to sit down; sat down
+ina	noun	mother
+ayos	adj	fine, OK; (noun) order, arrangement
+sasama	verb	will come along, will go with (from sumama)
+masama	adj	bad, evil
+dinala	verb	brought, took, carried (from dalhin)
+kalan	noun	stove
+makakita	verb	to see, to be able to see
+bituin	noun	star
+pag-iisip	noun	thinking, mind, way of thinking
+saka	conj	and also, besides; then
+sulat	noun	letter; writing
+depende	adv	depending, it depends (depende sa: depending on)
+daungan	noun	port, harbour, pier
+ipagbawal	verb	to ban, to forbid
+koponan	noun	team
+banta	noun	threat
+kaganapan	noun	event, happening
+pula	adj	red
+karamihan	noun	most, the majority
+banda	noun	band (of musicians); around, about (a place or time)
+labanan	noun	battle, fight; (verb) to fight against, to resist
+karaniwan	adj	common, ordinary, usual
+kapwa	noun	fellow human being, others; (adv) both
+malaman	verb	to know, to find out
+laman	noun	flesh, meat; contents
+puso	noun	heart
+bato	noun	stone, rock; kidney
+nangangailangan	verb	needs, is in need (from mangailangan)
+mesa	noun	table
+mahusay	adj	excellent, skilled, good
+tumigil	verb	to stop; stopped
+salamin	noun	mirror; glass; eyeglasses
+kaniya	pron	him, her (after sa); his, hers
+ideya	noun	idea
+manatili	verb	to stay, to remain
+karera	noun	race; career
+nahanap	verb	found (from mahanap)
+masyado	adv	too, too much; very (with hindi: not very)
+nakakita	verb	saw, was able to see (from makakita)
+balita	noun	news
+kabila	noun	the other side (sa kabila ng: despite)
+huli	adj	last, final; late
+gumamit	verb	to use; used
+base	adj	based (base sa: based on); (noun) base
+ipaliwanag	verb	to explain
+tanggapan	noun	office
+dugo	noun	blood
+alin	pron	which, which one
+natutuwa	verb	is glad, is pleased (from matuwa)
+mababa	adj	low
+daanan	noun	path, passage; (verb) to pass by, to pass through
+bidyo	noun	video
+bawa't	det	each, every (older spelling of bawat)
+kinain	verb	ate, was eaten (from kainin)
+pasensiya	noun	patience; (as apology) sorry, please bear with me
+umiinom	verb	is drinking, drinks (from uminom)
+alagaan	verb	to take care of, to look after
+lumangoy	verb	to swim; swam
+tumawag	verb	to call, to phone; called
+ganoon	adv	like that, that way; so, that (much)
+likas	adj	natural, innate
+pangungusap	noun	sentence (in grammar)
+liwanag	noun	light, brightness
+halip	noun	place, stead (sa halip: instead)
+batay	adj	based (batay sa: based on)
+larangan	noun	field, area (of work or study)
+pulo	noun	island
+yari	adj	made (yari sa: made of); finished
+tanggalin	verb	to remove, to take off
+tinamaan	verb	was hit, got struck (from tamaan)
+kinalaman	noun	connection, involvement (may kinalaman sa: related to)
+balot	noun	wrapping; wrapped, covered
+magnanakaw	noun	thief, robber
+kausapin	verb	to talk to, to speak with (someone)
+pumili	verb	to choose; chose
+preso	noun	prisoner
+bumaba	verb	to go down, to get off; went down
+makilala	verb	to meet, to get to know; to recognize
+tawag	noun	call, phone call; name, what something is called
+kinakausap	verb	is talking to (someone) (from kausapin)
+kulang	adj	lacking, not enough, incomplete
+bulak	noun	cotton
+responsibilidad	noun	responsibility
+nasira	verb	was broken, was damaged, was ruined (from masira)
+tubo	noun	pipe, tube; growth; profit
+taas	noun	height; top
+no	particle	right?, isn't it? (short for ano, at the end)
+pagbabasa	noun	reading
+ligaw	adj	stray, lost, wild; (noun) courtship
+makuha	verb	to get, to be able to get
+lagay	noun	condition, state; putting, placing
+nakagawa	verb	was able to do or make (from makagawa)
+kuryente	noun	electricity
+dala	noun	something carried or brought; carried by
+aktibo	adj	active
+militar	noun	the military, army; (adj) military
+pinakamahusay	adj	best, most skilled (from mahusay)
+potensyal	noun	potential
+alinman	pron	any, either, whichever
+kontento	adj	contented, satisfied
+ama	noun	father
+tumawa	verb	to laugh; laughed
+dagdagan	verb	to add to, to increase
+koreo	noun	mail, post
+dalang	verb	carried, brought (dala + linker)
+makakain	verb	to be able to eat; (noun) something to eat
+bibe	noun	duck
+kumot	noun	blanket
+sumuko	verb	to give up, to surrender
+makina	noun	machine, engine
+titi	noun	-
+ahas	noun	snake
+mais	noun	corn, maize
+bag	noun	bag
+maigi	adv	well, thoroughly, carefully; good
+gulo	noun	trouble, mess, fight
+kuwerdas	noun	string (of an instrument)
+ari	noun	property, possession; genitals
+kapareho	adj	the same as, identical to
+malalaki	adj	big, large (plural of malaki)
+palamigin	verb	to cool, to chill
+baba	noun	chin; lowness (babà)
+hukay	noun	hole, pit, grave
+kaugalian	noun	custom, tradition, habit
+tabi	noun	side (sa tabi ng: beside, next to)
+mismo	adv	itself, himself, herself; exactly, very
+mabuhay	verb	to live; (as greeting) welcome!, long live!
+pagtitipon	noun	gathering, meeting
+sobra	adv	too much, excessively; (noun) excess
+talampakan	noun	sole of the foot; foot (unit of length)
+korte	noun	court (of law); shape
+ani	noun	harvest, crop
+karwahe	noun	carriage
+operasyon	noun	operation; surgery
+suporta	noun	support
+ganap	adv	completely, fully; complete
+hinggil	prep	about, concerning (hinggil sa)
+kalaunan	adv	eventually, later on
+saklaw	noun	scope, range; covered by
+katunayan	noun	fact, proof (sa katunayan: in fact)
+pag-unawa	noun	understanding
+empleyado	noun	employee
+silya	noun	chair
+nagkakamali	verb	is mistaken, is making a mistake (from magkamali)
+palitan	verb	to change, to replace; (noun) exchange
+ngumiti	verb	to smile; smiled
+mantikilya	noun	butter
+uulan	verb	will rain (from umulan)
+sanay	adj	used to, accustomed; trained
+ninakaw	verb	stole, was stolen (from nakawin)
+naglalakad	verb	is walking, walks (from maglakad)
+lubid	noun	rope
+maluwag	adj	loose; spacious, roomy
+isipin	verb	to think about, to imagine
+palapag	noun	floor, storey (of a building)
+magsasaka	noun	farmer
+tapusin	verb	to finish, to complete
+tapat	noun	place in front or across; (adj) honest, loyal
+alisin	verb	to remove, to take off
+paminta	noun	pepper (the spice)
+kainan	noun	place to eat, restaurant
+berde	adj	green
+lahi	noun	race, breed, lineage
+katao	noun	people, persons (after a number)
+aksyon	noun	action
+minatamis	noun	sweets, fruit preserved in sugar
+nabubuhay	verb	is living, lives (from mabuhay)
+panulat	noun	pen, writing tool
+ipahayag	verb	to express, to declare, to announce
+kriminal	noun	criminal
+komportable	adj	comfortable
+matalo	verb	to lose, to be defeated
+amerikana	noun	suit jacket, coat; American woman
+putulin	verb	to cut, to cut off
+pulong	noun	meeting
+kabuluhan	noun	meaning, value, importance
+puwesto	noun	position, place; market stall
+liwasan	noun	plaza, park, square
+kanser	noun	cancer
+himala	noun	miracle
+patatas	noun	potato
+diyan	adv	there (near you)
+niyon	pron	of that; that (over there; doer or object)
+babalik	verb	will return, will come back (from bumalik)
+sira	noun	damage, defect; (adj) broken, out of order
+pala	particle	so!, it turns out (shows surprise at something new)
+bote	noun	bottle
+putik	noun	mud
+dalhin	verb	to bring, to carry, to take
+kambing	noun	goat
+kinakain	verb	is eating, eats, is eaten (from kainin)
+ibinigay	verb	gave, was given (from ibigay)
+aling	det	which (alin + linker)
+maintindihan	verb	to understand
+bala	noun	bullet
+pagsabog	noun	explosion
+bumuo	verb	to form, to build; formed
+haba	noun	length
+gayon	adv	like that, so, thus
+panig	noun	side (in a dispute or contest)
+kopya	noun	copy
+pabalik	adv	back, on the way back
+pamamaraan	noun	method, procedure, approach
+ganyan	adv	like that (as you have there)
+dilaw	adj	yellow
+tauhan	noun	staff, personnel; character (in a story)
+patunayan	verb	to prove
+pwede	adj	can, may, allowed (also spelled puwede)
+hiramin	verb	to borrow
+nayon	noun	village
+pumatay	verb	to kill; killed
+pakialam	noun	concern (walang pakialam: not care)
+amo	noun	boss, employer, master
+ibahin	verb	to change, to make different
+lumaki	verb	to grow, to grow up; grew up
+matuto	verb	to learn
+eskwela	noun	school (also spelled eskuwela)
+lamig	noun	cold, coldness
+payong	noun	umbrella
+uli	adv	again
+bababa	verb	will go down, will get off (from bumaba)
+yaman	noun	wealth, riches
+himpapawid	noun	air, sky, atmosphere
+droga	noun	drug (usually illegal)
+repolyo	noun	cabbage
+gas	noun	gas; gasoline, petrol
+produkto	noun	product
+pagkakaiba	noun	difference
+porsyento	noun	percent (also spelled porsiyento)
+tila	adv	it seems, apparently
+puti	adj	white
+agham	noun	science
+timbang	noun	weight
+espada	noun	sword
+pizza	noun	pizza
+hilig	noun	liking, interest, hobby
+itik	noun	duck
+anuman	pron	anything, whatever
+meron	verb	there is, there are; to have (short for mayroon)
+tumakas	verb	to escape; escaped
+lasa	noun	taste, flavour
+gulay	noun	vegetable
+sundin	verb	to follow, to obey
+daga	noun	rat, mouse
+pag-inom	noun	drinking
+gawain	noun	task, work, activity
+magkakaroon	verb	will have, there will be (from magkaroon)
+nagkakaroon	verb	is having, is getting (from magkaroon)
+magsuot	verb	to wear, to put on
+pagsisiyasat	noun	investigation, inquiry
+administrasyon	noun	administration
+suriin	verb	to examine, to analyse
+paningin	noun	sight, eyesight, vision
+simbahan	noun	church
+singil	noun	charge, fee; collecting payment
+layo	noun	distance
+muntik	adv	almost, nearly
+lambak	noun	valley
+pilak	noun	silver
+matatag	adj	stable, firm, steady

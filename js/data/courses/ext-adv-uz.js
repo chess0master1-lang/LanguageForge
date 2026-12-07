@@ -254,15 +254,15 @@ export const EXT_ADV_UZ = advBlock('uz', 27, [
    ]
   },
   "writing": {
-   "prompt": "Your friend is not at home, so you leave a phone message (80–150 words). Ask whether you can leave a message, say what you cannot do tomorrow, and tell your friend they can come to you.",
+   "prompt": "Your friend is not at home, so you leave a phone message (6–8 sentences). Ask whether you can leave a message, say what you cannot do tomorrow, and tell your friend they can come to you.",
    "sub": "A greeting, a permission question with -olamanmi, one can't sentence, one can sentence, your phone number and a goodbye.",
    "use": [
     "xabar qoldirolamanmi",
     "kelolasan"
    ],
    "model": [
-    "Assalomu alaykum! Xabar qoldirolamanmi? Men ertaga kelmayman. Sen ham kelolasan: mening uyim bu qishloqda. Telefon raqamim 9876-5432. Rahmat! Xayr!",
-    "The model asks permission before leaving the message and uses both a fused can form (kelolasan) and a polite -olamanmi question."
+    "Assalomu alaykum! Xabar qoldirolamanmi? Bu xabar Tom uchun. Salom, Tom! Men ertaga kelolmayman, chunki ishim bor. Sen ham kelolasan: mening uyim bu qishloqda. Seni kutaman. Telefon raqamim 9876-5432. Rahmat! Xayr!",
+    "The model asks permission before leaving the message (qoldirolamanmi), then uses a can't form (kelolmayman) and a can form (kelolasan) for the friend."
    ]
   }
  },
@@ -923,7 +923,7 @@ export const EXT_ADV_UZ = advBlock('uz', 27, [
     "ishlaganman"
    ],
    "model": [
-    "Men Toshkentda yashayman. Bungacha men taksi haydovchisi bo'lib ishlaganman. Men uch yil ofitsiant bo'lib ishladim. O'sha vaqtda uylangan edim. Men allaqachon O'zbekistonga bordim.",
+    "Men Toshkentda yashayman va hozir oshpaz bo'lib ishlayman. Bungacha men taksi haydovchisi bo'lib ishlaganman. Undan oldin men uch yil ofitsiant bo'lib ishladim. O'sha vaqtda uylangan edim va bir qizim bor edi. Men ingliz tilini maktabda o'rgangan edim, shuning uchun mehmonlar bilan gaplashish oson edi. Yigirma besh yoshda men allaqachon ikki kasbni o'rgangan edim. O'tgan yili men Buxoroga bordim. U yerda bir muammo bo'ldi: pasportimni yo'qotib qo'ydim! Men juda qo'rqdim, lekin bir odam uni topdi va menga berdi. Men oldin uni ko'rgan edim: u ham taksi haydovchisi bo'lib ishlagan. Endi u mening yaxshi do'stim.",
     "The model sets the time frame with bungacha, then contrasts -ganman (experience) with -gan edim (earlier state) and the simple past."
    ]
   }
@@ -1571,7 +1571,7 @@ export const EXT_ADV_UZ = advBlock('uz', 27, [
     "erkin"
    ],
    "model": [
-    "Shifokor bo'lishga qaror qildim. Erta turish oson emas, lekin men bekor yurishni yoqtirmayman. Menga kitob o'qish yoqadi. Mening bir do'stim bor: u erta turishga odatlangan. Erkin va baxtli bo'lishni xohlayman.",
+    "Men shifokor bo'lishga qaror qildim. Bu oson emas, chunki shifokor ko'p yil o'qishi kerak. Menga kitob o'qish yoqadi, lekin tibbiyot kitoblarini tushunish hali ham qiyin. Erta turish ham oson emas, lekin men bekor yurishni yoqtirmayman. Mening bir do'stim bor: u erta turishga odatlangan. U har kuni soat oltida menga telefon qiladi va biz birga o'qishni boshlaymiz. Kechqurun men televizor ko'rishni to'xtatdim va ingliz tilini o'rganishga qaror qildim. Otam ba'zan dam olish ham kerak, deydi. U haq: charchagan odam yaxshi o'qiy olmaydi. Shuning uchun yakshanba kuni sayr qilishni yaxshi ko'raman. Men odamlarga yordam berishni xohlayman. Erkin va baxtli bo'lishni xohlayman.",
     "The model varies the case of the verbal noun with each main verb: -ishga with qaror qilmoq and odatlanmoq, -ishni with yoqtirmaslik and xohlamoq."
    ]
   }

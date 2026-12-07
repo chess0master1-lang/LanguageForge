@@ -303,7 +303,7 @@ export const EXT_ADV_HA = advBlock('ha', 25, [
     "adv"
    ],
    [
-    "daga karshe",
+    "daga ƙarshe",
     "finally, at last",
     "adv"
    ],
@@ -355,7 +355,7 @@ export const EXT_ADV_HA = advBlock('ha', 25, [
     "**Da farko** means at first and sets the scene: **Mutane suna adawa da Uwar Teresa da farko, amma ba ta taɓa gajiyawa ba** (people were against Mother Teresa at first, but she never gave up).",
     "**Sannan** (then) links the next event. Look at the pronouns: the first event uses the ordinary completive **mun**, and the event after sannan uses **muka**: **Ranar Asabar, mun je kallon fim sannan muka je gidan cin abinci**. The same happens with they: **Sun haƙa tsaunin dutsen sannan kuma suka gina rami** (they dug through the mountain and built a tunnel).",
     "**Bayan haka** (after that) and **daga baya** (later) move the story forward in time: **Bayan haka na fahimci cewa Charles ba shine mafi mahimmanci a lokacin ba** (afterwards I realised that Charles was not the most important at that time); **Da yawa daga baya, ya koyi kaɗa ganguna** (much later, he learned to play the drums).",
-    "**A ƙarshe** and **daga karshe** (finally) close the story, again often with muka / suka: **Mun jira shi har zuwa ƙarfe biyu sannan a ƙarshe muka kwanta** (we waited up for him until two o'clock and then finally went to bed); **Daga karshe alkalan kotun suka dawo tare da yanke hukunci** (the jury finally came back with a verdict)."
+    "**A ƙarshe** and **daga ƙarshe** (finally) close the story, again often with muka / suka: **Mun jira shi har zuwa ƙarfe biyu sannan a ƙarshe muka kwanta** (we waited up for him until two o'clock and then finally went to bed); **Daga ƙarshe alƙalan kotun suka dawo tare da yanke hukunci** (the jury finally came back with a verdict)."
    ],
    "ex": [
     [
@@ -379,7 +379,7 @@ export const EXT_ADV_HA = advBlock('ha', 25, [
      "Afterwards I realised that Charles was not the most important at that time."
     ],
     [
-     "Daga karshe alkalan kotun suka dawo tare da yanke hukunci.",
+     "Daga ƙarshe alƙalan kotun suka dawo tare da yanke hukunci.",
      "The jury finally came back with a verdict."
     ]
    ],
@@ -405,7 +405,7 @@ export const EXT_ADV_HA = advBlock('ha', 25, [
     [
      "Say in Hausa: The jury finally came back with a verdict.",
      [
-      "Daga karshe alkalan kotun suka dawo tare da yanke hukunci."
+      "Daga ƙarshe alƙalan kotun suka dawo tare da yanke hukunci."
      ]
     ],
     [
@@ -784,7 +784,7 @@ export const EXT_ADV_HA = advBlock('ha', 25, [
     "n"
    ],
    [
-    "tukuru",
+    "tuƙuru",
     "hard (work hard)",
     "adv"
    ],
@@ -803,9 +803,9 @@ export const EXT_ADV_HA = advBlock('ha', 25, [
    "title": "Habits with kan, kullum and wasu lokuta",
    "summary": "Kan after the pronoun marks a habit: Irin wannan abu yakan faru sau da yawa (this type of thing happens quite often).",
    "body": [
-    "Hausa marks a habit with **kan** after the subject pronoun, often written together with it: **yakan** (he tends to), **sukan** (they tend to), **nakan** or **na kan** (I often). **Irin wannan abu yakan faru sau da yawa** (this type of thing happens quite often); **Matasa sukan dauki abubuwa da nisa sosai** (young people tend to take things too far).",
+    "Hausa marks a habit with **kan** after the subject pronoun, often written together with it: **yakan** (he tends to), **sukan** (they tend to), **nakan** or **na kan** (I often). **Irin wannan abu yakan faru sau da yawa** (this type of thing happens quite often); **Matasa sukan ɗauki abubuwa da nisa sosai** (young people tend to take things too far).",
     "**Kullum** means every day or always, and is often used with the continuous: **Yana zuwa nan kusan kullum** (he comes here almost every day); **Kullum kuna dariya** (you're always laughing).",
-    "**Ko yaushe** (also written **koyaushe**) means always: **Ko yaushe tana aiki tukuru** (she always works hard); **Manoma ko yaushe na kokawa kan yanayin** (farmers always complain about the weather).",
+    "**Ko yaushe** (also written **koyaushe**) means always: **Ko yaushe tana aiki tuƙuru** (she always works hard); **Manoma ko yaushe na kokawa kan yanayin** (farmers always complain about the weather).",
     "For sometimes use **wasu lokuta** or **wasu lokutan**: **Wasu lokutan maza ma na kuka** (men sometimes cry, too). **Yawanci** and **galibi** mean usually and combine well with kan: **Galibi yakan ci abinci a waje daddadaren Asabar** (he often eats out on Saturday nights)."
    ],
    "ex": [
@@ -814,11 +814,11 @@ export const EXT_ADV_HA = advBlock('ha', 25, [
      "This type of thing happens quite often."
     ],
     [
-     "Matasa sukan dauki abubuwa da nisa sosai.",
+     "Matasa sukan ɗauki abubuwa da nisa sosai.",
      "Young people tend to take things too far."
     ],
     [
-     "Ko yaushe tana aiki tukuru.",
+     "Ko yaushe tana aiki tuƙuru.",
      "She always works hard."
     ],
     [
@@ -838,13 +838,13 @@ export const EXT_ADV_HA = advBlock('ha', 25, [
     [
      "Say in Hausa: Young people tend to take things too far.",
      [
-      "Matasa sukan dauki abubuwa da nisa sosai."
+      "Matasa sukan ɗauki abubuwa da nisa sosai."
      ]
     ],
     [
      "Say in Hausa: She always works hard.",
      [
-      "Ko yaushe tana aiki tukuru."
+      "Ko yaushe tana aiki tuƙuru."
      ]
     ],
     [
@@ -1130,7 +1130,7 @@ export const EXT_ADV_HA = advBlock('ha', 25, [
    ]
   },
   "writing": {
-   "prompt": "Write a short message to a friend about your plans: what you have already decided, what you are planning to do soon, and what you intend to try.",
+   "prompt": "Write a message of 80–100 words to a friend about your plans: what you have already decided, what you are planning to do soon, and what you intend to try.",
    "sub": "A good answer reports a decision with yanke shawarar, a plan with ina shirin + verbal noun, and an intention with ina da niyyar.",
    "use": [
     "yanke shawarar",
@@ -1138,7 +1138,7 @@ export const EXT_ADV_HA = advBlock('ha', 25, [
     "niyyar"
    ],
    "model": [
-    "Mun riga mun yanke shawarar zuwa Boston a watan Oktoba. Na yanke shawarar siyan sabuwar lema. Yau da yamma, ina shirin yin nazarin Turanci. Ina da niyyar gwadawa.",
+    "Assalamu alaikum, Musa. Ina fatan kana lafiya. Mun riga mun yanke shawarar zuwa Boston a watan Oktoba, ni da ƙanwata. Na kuma yanke shawarar siyan sabuwar lema, domin tsohuwar ta lalace. Yau da yamma, ina shirin yin nazarin Turanci. Gobe kuma ina shirin zuwa kasuwa, saboda muna buƙatar babbar jaka. Ban taɓa hawan jirgin sama ba, don haka ina ɗan jin tsoro. Duk da haka, ina da niyyar gwadawa. Ina kuma da niyyar rubuta maka wasiƙa kowane mako. Kai fa, me kake shirin yi a watan Oktoba? Ka gaida iyayenka. Sai an jima.",
     "The model separates a decision already made, a plan for today and an intention, each with its own construction."
    ]
   }
@@ -1225,7 +1225,7 @@ export const EXT_ADV_HA = advBlock('ha', 25, [
    "body": [
     "Instead of a passive verb form, these sentences use an impersonal subject that means roughly \"one\" or \"they\", and leave the doer unnamed. For a completed event it is **an**: **An gina fadar akan tsauni** (the royal palace was built on a hill); **An buga binciken a cikin mujallar kimiyya** (the study was published in the journal Science).",
     "The person affected stays an object after the verb: **An tilasta min barin wajen** (I was forced to leave), literally \"one forced me to leave the place\". Compare **An tilasta mata barin aiki** (she was forced to resign).",
-    "For what is done in general or regularly, use **ana** with a verbal noun or verb phrase: **Ana magana da faransanci a Switzerland** (French is spoken in Switzerland); **Ana gudanar da gwaje-gwaje a dakin gwaje-gwaje** (experiments are carried out in a laboratory). **Ana iya** means can be: **Ana iya ganin wannan hoton a matsayin agwagwa ko zomo** (this image can be seen as a duck or as a rabbit).",
+    "For what is done in general or regularly, use **ana** with a verbal noun or verb phrase: **Ana magana da faransanci a Switzerland** (French is spoken in Switzerland); **Ana gudanar da gwaje-gwaje a ɗakin gwaje-gwaje** (experiments are carried out in a laboratory). **Ana iya** means can be: **Ana iya ganin wannan hoton a matsayin agwagwa ko zomo** (this image can be seen as a duck or as a rabbit).",
     "After the relative **da** and in focus sentences with **ne**, completed an becomes **aka**: **Ina zaune a cikin gidan da aka gina a 2013** (I live in a house that was built in 2013); **A shekarar 1989 ne aka cire katangar Berlin** (it was in 1989 that the Berlin Wall was taken down). In a question the continuous form is **ake**: **Ina ake gudanar da gwaje-gwaje?**"
    ],
    "ex": [
@@ -1242,7 +1242,7 @@ export const EXT_ADV_HA = advBlock('ha', 25, [
      "French is spoken in Switzerland."
     ],
     [
-     "Ana gudanar da gwaje-gwaje a dakin gwaje-gwaje.",
+     "Ana gudanar da gwaje-gwaje a ɗakin gwaje-gwaje.",
      "Experiments are carried out in a laboratory."
     ],
     [
@@ -1318,7 +1318,7 @@ export const EXT_ADV_HA = advBlock('ha', 25, [
     ],
     [
      "B",
-     "Ana gudanar da gwaje-gwaje a dakin gwaje-gwaje.",
+     "Ana gudanar da gwaje-gwaje a ɗakin gwaje-gwaje.",
      "Experiments are carried out in a laboratory."
     ],
     [
@@ -1368,7 +1368,7 @@ export const EXT_ADV_HA = advBlock('ha', 25, [
      "French is spoken in Switzerland. Spanish is spoken in Central and South America."
     ],
     [
-     "Ana kawo wasikun al'amuran cikin gida sau hudu a rana. Ana gabatar da wasiƙu anan misalin azahar.",
+     "Ana kawo wasiƙun al'amuran cikin gida sau huɗu a rana. Ana gabatar da wasiƙu anan misalin azahar.",
      "Domestic mail was delivered four times a day. Letters are delivered here about noon."
     ]
    ],
@@ -1400,7 +1400,7 @@ export const EXT_ADV_HA = advBlock('ha', 25, [
   "title": "Da na sani: unreal conditions and wishes",
   "goal": "Talk about what would have happened and what you wish with da … da …, idan da, da ma and ina ma.",
   "can": [
-   "Build unreal conditions with da in both halves: Da ya kokarta kadan, da ya yi nasara",
+   "Build unreal conditions with da in both halves: Da ya ƙoƙarta kaɗan, da ya yi nasara",
    "Say what you would do in someone's place: Da nine kai, ba zan …",
    "Express wishes and regrets with da ma, dama, ina ma and ina fata"
   ],
@@ -1416,12 +1416,12 @@ export const EXT_ADV_HA = advBlock('ha', 25, [
     "phrase"
    ],
    [
-    "kokarta",
+    "ƙoƙarta",
     "try hard, make an effort",
     "v"
    ],
    [
-    "kadan",
+    "kaɗan",
     "a little",
     "adv"
    ],
@@ -1463,16 +1463,16 @@ export const EXT_ADV_HA = advBlock('ha', 25, [
   ],
   "grammar": {
    "title": "Unreal conditions and wishes with da and ina ma",
-   "summary": "An unreal condition puts da in front of both clauses: Da ya kokarta kadan, da ya yi nasara (with a little more effort, he would have succeeded).",
+   "summary": "An unreal condition puts da in front of both clauses: Da ya ƙoƙarta kaɗan, da ya yi nasara (with a little more effort, he would have succeeded).",
    "body": [
-    "For something that did not happen, Hausa marks both the condition and the result with **da**: **Da ya kokarta kadan, da ya yi nasara** (with a little more effort, he would have succeeded). The completive pronoun (ya, na) appears in both halves. With a future pronoun in the condition: **Da za ki zo yau, da zan ba ki franc dubu ɗaya** (if you had come today, I would have given you a thousand francs).",
+    "For something that did not happen, Hausa marks both the condition and the result with **da**: **Da ya ƙoƙarta kaɗan, da ya yi nasara** (with a little more effort, he would have succeeded). The completive pronoun (ya, na) appears in both halves. With a future pronoun in the condition: **Da za ki zo yau, da zan ba ki franc dubu ɗaya** (if you had come today, I would have given you a thousand francs).",
     "The condition can also open with **idan da**: **Idan da zan sami lokacin, da na yi hakan** (if I'd had the time, I would have done that). The result clause can stand alone: **Da zan siye shi** (I would have bought it).",
     "For an unreal present, **da** + noun + **ne** sets up the condition: **Da ni mai kuɗi ne, da na yi hakan** (if I were rich, I would do so). To advise from someone else's place: **Da nine kai, ba zan ɗauki wannan haɗarin ba** (I wouldn't take that risk if I were you).",
     "Wishes and regrets use **da ma**, **dama** or **ina ma**: **Da ma ban fita da wuri ba** (I wish I hadn't left early); **Dama ina da amsar** (I wish I had the answer); **Ina ma ban aure shi ba** (I wish I hadn't married him). **Ina fata in** + subjunctive also expresses a wish: **Ina fata in yi abin da ya dace** (I wish I'd done the right thing)."
    ],
    "ex": [
     [
-     "Da ya kokarta kadan, da ya yi nasara.",
+     "Da ya ƙoƙarta kaɗan, da ya yi nasara.",
      "With a little more effort, he would have succeeded."
     ],
     [
@@ -1500,7 +1500,7 @@ export const EXT_ADV_HA = advBlock('ha', 25, [
     [
      "Say in Hausa: With a little more effort, he would have succeeded.",
      [
-      "Da ya kokarta kadan, da ya yi nasara."
+      "Da ya ƙoƙarta kaɗan, da ya yi nasara."
      ]
     ],
     [
@@ -1535,13 +1535,13 @@ export const EXT_ADV_HA = advBlock('ha', 25, [
     ]
    ],
    "mistake": [
-    "Da ya kokarta kadan, ya yi nasara.",
-    "Da ya kokarta kadan, da ya yi nasara.",
+    "Da ya ƙoƙarta kaɗan, ya yi nasara.",
+    "Da ya ƙoƙarta kaɗan, da ya yi nasara.",
     "In an unreal condition the result clause is also introduced by da."
    ]
   },
   "dialogue": {
-   "title": "Da ya kokarta kadan",
+   "title": "Da ya ƙoƙarta kaɗan",
    "lines": [
     [
      "A",
@@ -1550,7 +1550,7 @@ export const EXT_ADV_HA = advBlock('ha', 25, [
     ],
     [
      "B",
-     "A'a. Da ya kokarta kadan, da ya yi nasara.",
+     "A'a. Da ya ƙoƙarta kaɗan, da ya yi nasara.",
      "No. With a little more effort, he would have succeeded."
     ],
     [
@@ -1598,16 +1598,16 @@ export const EXT_ADV_HA = advBlock('ha', 25, [
    ]
   },
   "writing": {
-   "prompt": "Write a short paragraph about a missed chance: say what would have happened under other conditions, and what you wish you had or hadn't done.",
+   "prompt": "Write a paragraph of 100–130 words about a missed chance: say what would have happened under other conditions, and what you wish you had or hadn't done.",
    "sub": "A good answer uses da … da … for an unreal condition, idan da for a condition with a future pronoun, and da ma or ina ma for a wish or regret.",
    "use": [
     "da ma",
     "ina ma",
-    "kokarta"
+    "ƙoƙarta"
    ],
    "model": [
-    "Da ma ban fita da wuri ba. Idan da zan sami lokacin, da na yi hakan. Da ya kokarta kadan, da ya yi nasara. Ina ma ina da abin da zan faɗa.",
-    "The model combines a regret, two unreal conditions marked with da in both halves, and a closing wish with ina ma."
+    "A makon da ya gabata, na rasa wata babbar dama. An gayyace ni hira don neman aiki a wani kamfani, amma na isa a makare. Da na tashi da wuri, da mota ba ta tafi ta bar ni ba. Da na kira ofishin, da sun jira ni. Abokina Sani ma bai samu aikin ba, domin bai shirya sosai ba. Da ya ƙoƙarta kaɗan, da ya yi nasara. Kamfanin yana neman wani ma'aikaci a wani gari mai nisa. Idan da zan sami lokacin, da na je can, amma ina kula da mahaifiyata. Da ma ban zauna ina kallon talabijin har tsakar dare ba. Jiya mahaifina ya tambaye ni dalili, sai na yi shiru. Ina ma ina da abin da zan faɗa masa! Daga yanzu, zan riƙa tashi da wuri.",
+    "The model combines unreal conditions marked with da in both halves, one with idan da and a future pronoun, a regret with da ma and a wish with ina ma."
    ]
   }
  }

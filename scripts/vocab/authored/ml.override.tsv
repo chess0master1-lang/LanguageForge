@@ -1,0 +1,414 @@
+# ml: the most frequent core words whose merged dictionary meaning led with a rare, wrong or grammatical-jargon sense. Model-assisted for LanguageForge,
+# awaiting native-speaker review. These replace the dictionary entries for the listed words only.
+ഒരു	det	a, an; one
+ഈ	det	this, these (before a noun)
+ഇത്	pron	this, it (thing nearby)
+അത്	pron	that, it
+അല്ലെങ്കിൽ	conj	or; otherwise, if not
+നിങ്ങൾ	pron	you (plural or polite)
+എന്ന്	particle	that (marks what is said or thought); when, on which day
+വളരെ	adv	very
+എനിക്ക്	pron	to me, for me (from ഞാൻ; "I have", "I want", "I can")
+കൂടുതൽ	adv	more
+ഞാൻ	pron	I
+ആണ്	verb	am, is, are (from ആകുക)
+പറഞ്ഞു	verb	said, told (past of പറയുക)
+അവ	pron	those, they (things)
+എന്ന	particle	called, named; that (links a name or statement to a noun)
+അദ്ദേഹം	pron	he (respectful)
+രണ്ട്	num	two
+അവർ	pron	they (people); he, she (respectful)
+ആ	det	that, those (before a noun)
+കഴിയും	verb	can, is able to (from കഴിയുക)
+എന്റെ	det	my, mine (from ഞാൻ)
+ശേഷം	postp	after, afterwards
+അവൻ	pron	he (familiar)
+പ്രധാന	adj	main, chief; important
+പോലെ	postp	like, as
+വരെ	postp	until, up to, as far as
+തന്നെ	particle	itself (adds emphasis); oneself (object form of താൻ)
+മുതൽ	postp	from, since, starting from
+മികച്ച	adj	excellent, best
+മുമ്പ്	postp	before; ago
+മിക്ക	det	most
+പല	det	many, several, various
+ഓരോ	det	each, every
+ആളുകൾ	noun	people (plural of ആൾ)
+അവൾ	pron	she (familiar)
+ഏകദേശം	adv	approximately, about
+ഉണ്ട്	verb	there is, there are; have (with "to me" etc.)
+ആയിരുന്നു	verb	was, were (past of ആണ്)
+ഒപ്പം	postp	along with, together with
+നല്ല	adj	good, nice
+കുറച്ച്	det	a little, a few, some
+കുറിച്ച്	postp	about, concerning
+ഞങ്ങൾ	pron	we (not including the listener)
+എന്നത്	particle	that, the fact that (turns a statement into a noun)
+നീ	pron	you (familiar, to one person)
+കൊണ്ട്	postp	with, by means of; because of
+യാത്ര	noun	journey, trip, travel
+മൂന്ന്	num	three
+എന്നെ	pron	me (object form of ഞാൻ)
+കഴിഞ്ഞ	adj	last, past (as in last week)
+ഓഫ്	adj	off (switched off); of (in English names)
+ധാരാളം	adv	plenty, a lot, many
+ഉള്ള	adj	having, with; that is, that exists (from ഉണ്ട്)
+അടുത്ത	adj	next; near, close
+ലോക	adj	world, global (from ലോകം)
+വഴി	noun	way, path, road; by way of, via
+ഇതുവരെ	adv	until now, so far, yet
+ഒന്നും	pron	nothing, (not) anything (with a negative verb)
+മുൻ	adj	former, previous; front
+ശതമാനം	noun	percent; percentage
+അവന്	pron	to him, for him (from അവൻ; also "he has", "he knows")
+കാർ	noun	car
+പേർ	noun	people (when counting); name
+കഴിയുന്ന	adj	able to, that can (from കഴിയുക)
+മഞ്ഞ്	noun	snow; mist, dew
+രാജ്യം	noun	country; kingdom
+പഴയ	adj	old (of things), former
+വടക്കൻ	adj	northern
+വീണ്ടും	adv	again
+പുറത്ത്	adv	outside, out
+എല്ലാം	pron	everything, all
+തവണ	noun	time, occasion (how many times); instalment
+എളുപ്പത്തിൽ	adv	easily
+ആയ	adj	who is, which is, being (from ആകുക); nanny
+പിന്നീട്	adv	later, afterwards
+സ്വന്തം	adj	own, one's own
+ഏക	adj	only, sole, single
+വാഗ്ദാനം	noun	promise; offer
+രണ്ടാം	adj	second (in order)
+ദശലക്ഷം	num	million (ten lakhs)
+ശ്രദ്ധ	noun	attention, care
+ചിലത്	pron	some, some of them (things)
+കാര്യം	noun	matter, thing, affair
+അഞ്ച്	num	five
+രാവിലെ	adv	in the morning
+രണ്ടാമത്തെ	adj	second (in order)
+അതായത്	adv	that is, namely
+കായിക	adj	sports, athletic; physical
+സ്ഥാനം	noun	position, place, rank
+മുൻപ്	postp	before, earlier; ago
+അറിയപ്പെടുന്ന	adj	known, well-known
+ചുഴലിക്കാറ്റ്	noun	cyclone, hurricane, whirlwind
+അതുപോലെ	adv	like that; likewise, similarly
+അങ്ങനെ	adv	like that, in that way; so, thus
+ബുക്ക്	noun	book; booking (with ചെയ്യുക: to book)
+ഇടയിൽ	postp	between, among
+അവസാനം	noun	end; finally, at last
+പെട്ടെന്ന്	adv	suddenly; quickly
+അപകടം	noun	accident; danger
+എണ്ണം	noun	number, count
+എപ്പോഴും	adv	always
+കഴിഞ്ഞു	verb	was over, finished; after (past of കഴിയുക)
+താരതമ്യേന	adv	relatively, comparatively
+നമ്മൾ	pron	we (including the listener)
+രണ്ടു	num	two (variant of രണ്ട്)
+ബാങ്ക്	noun	bank; Muslim call to prayer
+ആയി	verb	became, was, has been (past of ആകുക)
+കഴിഞ്ഞ്	postp	after, later (from കഴിയുക)
+താഴെ	adv	below, down, under
+അധികം	adv	much, many, too much
+ഏറെ	adv	much, many, a lot
+ഒന്ന്	num	one
+പതിവ്	adj	usual, regular; habit, routine
+മിനിറ്റ്	noun	minute (of time)
+നദി	noun	river
+നേരത്തെ	adv	early, earlier
+അത്ര	adv	so, that much
+കണ്ടു	verb	saw (past of കാണുക)
+സൂക്ഷിക്കുക	verb	to keep, to store; to be careful
+നാല്	num	four
+ഒരിക്കൽ	adv	once, one day
+സെന്റ്	noun	cent; Saint (in names)
+കൊടുങ്കാറ്റ്	noun	storm, hurricane
+മുന്നിൽ	postp	in front of, before
+എതിരെ	postp	against; opposite
+മുകളിൽ	postp	above, on top of, over
+മൂലം	postp	because of, due to
+കടുത്ത	adj	severe, harsh, intense
+പരമാവധി	adj	maximum; as much as possible
+അറിവ്	noun	knowledge, information
+അത്തരം	det	such, that kind of
+ഇവ	pron	these (things)
+പദം	noun	word, term
+അല്ല	verb	is not, am not, are not; no
+ഏഴ്	num	seven
+കണക്ക്	noun	mathematics; calculation, account
+പത്ത്	num	ten
+ആദ്യമായി	adv	for the first time; first of all
+ആറ്	num	six
+നടന്നു	verb	walked; took place, happened (past of നടക്കുക)
+ബന്ധം	noun	relationship, connection
+അഥവാ	conj	or, or in other words
+ഓളം	particle	about, as many as (after a number); wave, ripple
+യൂണിയൻ	noun	union
+സംവിധാനം	noun	system, arrangement; direction (of a film)
+തുടക്കം	noun	beginning, start
+ക്ഷേത്രം	noun	temple (Hindu)
+അടി	noun	foot (12 inches); bottom; blow, beating
+ഉചിതം	adj	appropriate, suitable, proper
+തിരികെ	adv	back (returning)
+ശരിക്കും	adv	really, truly
+നിന്നെ	pron	you (object form of നീ)
+നിയമം	noun	law, rule
+നേരെ	adv	straight; towards, at
+പഞ്ചസാര	noun	sugar
+ഭൂമിയുടെ	noun	of the earth, the earth's (from ഭൂമി)
+മത്സരം	noun	competition, match, contest
+പറ്റി	postp	about, concerning; happened (past of പറ്റുക)
+മോശം	adj	bad, poor
+പക്ഷെ	conj	but (variant of പക്ഷേ)
+അയാൾ	pron	he, that man
+കള്ളം	noun	lie, falsehood
+മേൽ	postp	on, over, upon
+പ്രകടനം	noun	performance; demonstration, march
+റൺ	noun	run (in cricket)
+നിർമ്മാണം	noun	construction, manufacture, production
+പെരുമാറ്റം	noun	behaviour, manners
+താൻ	pron	oneself, he himself, she herself; you (informal)
+സമീപം	postp	near, close to
+തമ്മിൽ	postp	between, with each other
+ഏറെക്കുറെ	adv	almost, more or less
+പോസ്റ്റ്	noun	post (mail, online post or pole)
+ദക്ഷിണ	adj	southern, south; offering to a priest or teacher
+സംഖ്യ	noun	number, figure
+കുറവ്	noun	lack, shortage; less
+എൻ	det	-
+കാലത്ത്	adv	during the time of; in the morning
+സൂര്യൻ	noun	sun
+പകരം	adv	instead, in place of
+പാലം	noun	bridge
+ജനസംഖ്യ	noun	population
+അംഗീകൃത	adj	approved, recognized, authorized
+താമസം	noun	stay, residence; delay
+ഫിലിം	noun	film (movie or camera film)
+കൂടെ	postp	with, together with; also
+തെറ്റ്	noun	mistake, error; wrong
+എന്ത്	pron	what
+പൂച്ച	noun	cat
+കൈ	noun	hand, arm
+വരും	verb	will come (future of വരുക)
+അത്താഴം	noun	dinner, supper
+വൈകുന്നേരം	noun	evening, late afternoon; in the evening
+പ്രിയപ്പെട്ട	adj	favourite; dear, beloved
+തിരിച്ച്	adv	back (returning)
+രാജാവ്	noun	king
+ലക്ഷ്യം	noun	goal, aim, target
+പ്രഥമ	adj	first, primary
+വിദ്യാഭ്യാസ	adj	educational (from വിദ്യാഭ്യാസം)
+കിഴക്ക്	noun	east
+ജീവൻ	noun	life, state of being alive
+നടക്കുന്ന	adj	taking place; walking (from നടക്കുക)
+മുഖ്യ	adj	main, chief
+അവസ്ഥ	noun	condition, state, situation
+പ്രത്യേകം	adv	separately; specially
+സ്വാതന്ത്ര്യം	noun	freedom, independence
+പദ്ധതി	noun	plan, project, scheme
+ഉടനീളം	postp	throughout, all over, all along
+പകർച്ചവ്യാധി	noun	epidemic, contagious disease
+പ്രവർത്തനം	noun	activity, work, functioning
+ഗായകൻ	noun	singer (male)
+തൊഴിൽ	noun	job, occupation, employment
+നിശ്ചിത	adj	fixed, certain, specified
+ശാരീരിക	adj	physical, bodily
+ഘടന	noun	structure
+ഭീമൻ	adj	giant, huge; a giant
+പരിഹാരം	noun	solution, remedy
+പ്രവേശനം	noun	entry, admission, access
+എം	det	-
+ബാക്ടീരിയ	noun	bacteria
+നൂറ്	num	hundred
+പുകവലി	noun	smoking
+അതീവ	adv	extremely, very
+കത്ത്	noun	letter (that you write or send)
+എന്നോട്	pron	to me, with me (from ഞാൻ; with ask, tell)
+പിന്നെ	adv	then, later, afterwards; and also
+മന്ത്രി	noun	minister; queen (in chess)
+ഉത്തരം	noun	answer, reply
+എട്ട്	num	eight
+അവധിക്കാലം	noun	holidays, vacation
+കുറെ	det	a lot of, quite a few, some
+പതിനഞ്ചാം	adj	fifteenth
+എനിക്കറിയില്ല	phrase	I don't know
+മാ	particle	-
+നേട്ടം	noun	achievement; gain, advantage
+ചരിത്രം	noun	history
+ക്ഷമ	noun	patience; forgiveness
+പദവി	noun	position, rank, title
+മർദ്ദം	noun	pressure
+മുതിർന്ന	adj	adult, grown-up; senior, elder
+പുറകിൽ	postp	behind
+വ്യവസ്ഥ	noun	system; condition, term
+അടുത്ത്	postp	near, close to
+ഒരാളുടെ	pron	one person's, someone's (from ഒരാൾ)
+കാലം	noun	time, period, era; season
+മനഃപൂർവ്വം	adv	deliberately, on purpose
+നാടോടി	noun	nomad, wanderer; folk (as in folk song)
+നിർഭാഗ്യവശാൽ	adv	unfortunately
+ആദ്യത്തേത്	pron	the first one
+സിഖ്	noun	Sikh
+സംഘം	noun	group, team, gang
+ദൈർഘ്യം	noun	duration, length
+സങ്കീർണ്ണത	noun	complexity
+പകൽ	noun	daytime; by day
+നാഡി	noun	nerve; pulse
+നേരം	noun	time, while
+ആശയവിനിമയം	noun	communication
+വെള്ളച്ചാട്ടം	noun	waterfall
+പ്രവാഹം	noun	flow, stream
+അൽപ്പം	adv	a little, slightly
+ഉറപ്പാക്കുക	verb	to make sure, to ensure
+വ്യക്തമായി	adv	clearly
+ഇടത്തരം	adj	medium, middling, average
+ഉള്ളത്	pron	what there is, what one has (from ഉള്ള)
+വെറും	adj	mere, just, only
+തങ്ങൾ	pron	themselves, they themselves; a Muslim title
+നടപടി	noun	action, measure, step; proceedings
+ഒൻപതാം	adj	ninth
+രേഖ	noun	document, record; line
+വലുത്	adj	big, a big one
+ഉം	particle	and, also, too (added after each item); mm, yes
+കഠിനമായ	adj	hard, severe, harsh
+ഇരുമ്പ്	noun	iron
+ആമസോൺ	noun	the Amazon (river)
+വന്ന്	verb	having come, coming (from വരുക)
+പതുക്കെ	adv	slowly; softly, quietly
+വിരൽ	noun	finger; toe
+നടക്കുക	verb	to walk; to happen, to take place
+കേട്ടു	verb	heard, listened (past of കേൾക്കുക)
+കളി	noun	game, play, sport
+ഊണ്	noun	meal, rice lunch
+കുറ്റം	noun	crime, offence; fault, blame
+എന്താ	pron	what?; what is it? (spoken form of എന്ത്)
+ഹിന്ദി	noun	Hindi (language)
+പച്ച	adj	green; raw, unripe
+തടി	noun	wood, timber; body fat
+ഇരട്ടി	noun	double, twice as much
+തനിയെ	adv	by itself, by oneself, alone
+മാർക്ക്	noun	mark, grade (in an exam)
+എന്തിന്	adv	why, what for
+ഓടി	verb	ran (past of ഓടുക)
+പരീക്ഷ	noun	exam, test
+പത്തു	num	ten (variant of പത്ത്)
+പാകം	noun	cooking (with ചെയ്യുക: to cook); ripeness, right degree
+താക്കോൽ	noun	key
+അഞ്ചു	num	five (variant of അഞ്ച്)
+ലക്ഷം	num	hundred thousand, lakh
+അസുഖം	noun	illness, sickness
+മുമ്പിൽ	postp	in front of, before
+താത്പര്യം	noun	interest, wish (variant of താൽപ്പര്യം)
+കൊക്ക്	noun	heron, egret, crane; beak
+കുതിര	noun	horse
+തിരക്ക്	noun	crowd, rush; being busy
+വരുത്തുക	verb	to bring about, to cause (from വരുക)
+കാവൽ	noun	guard, guarding, watch
+അവകാശം	noun	right, claim
+സഭ	noun	church; assembly, council
+കുരിശ്	noun	cross
+യോഗം	noun	meeting; luck, fate
+ഒൻപത്	num	nine
+തത്സമയ	adj	live, real-time
+നേതാവ്	noun	leader
+മെയ്	noun	May (month); body (literary)
+ഉടമ്പടി	noun	agreement, treaty, contract
+ശൃംഖല	noun	chain, network
+മൊത്തം	noun	total, whole; in total
+തെളിവ്	noun	evidence, proof
+ഉറപ്പ്	noun	assurance, guarantee, certainty
+നൂതന	adj	new, innovative, modern
+ഗുരുതര	adj	serious, critical
+വെള്ളി	noun	silver; Friday
+ആദിവാസി	noun	tribal or indigenous person, Adivasi
+ഉത്തരവാദിത്തം	noun	responsibility
+ആശങ്ക	noun	worry, concern, anxiety
+ആൻ	noun	-
+താരം	noun	star, celebrity, star player
+രംഗം	noun	scene; stage, field
+നാം	pron	we (including the listener; formal)
+കാലഘട്ടം	noun	period, era, age
+പിന്നാലെ	postp	after, behind, following
+വലത്	adj	right (opposite of left)
+പണ്ട്	adv	long ago, in the past
+അവിടം	pron	that place, there
+പോരായ്മ	noun	shortcoming, drawback
+പ്രഭു	noun	lord, nobleman
+ഗുരു	noun	teacher, guru
+അമിത	adj	excessive, too much
+സ്വപ്നം	noun	dream
+നടത്തുക	verb	to conduct, to run, to carry out
+ഓട്ടം	noun	running, run; trip (of a vehicle)
+പങ്ക്	noun	role, part; share
+ഘടകം	noun	factor, component, element
+അപകട	adj	accident, danger (as in accident risk; from അപകടം)
+ജീവ	adj	life, living (first part of compounds)
+ജൈവ	adj	biological; organic
+സാന്ദ്രത	noun	density
+എന്നിട്ടും	conj	even so, and yet, still
+പത്തൊൻപതാം	adj	nineteenth
+വണ്ടി	noun	vehicle, car, cart
+അധിഷ്ഠിത	adj	based (on)
+പരുക്കൻ	adj	rough, coarse
+ഊഷ്മള	adj	warm (often of a welcome)
+വ്യാപാരം	noun	trade, business
+സ്ഥിരം	adj	permanent, regular; always
+അനേകം	det	many, numerous
+മതപരമായ	adj	religious
+ഇരു	adj	both, two (before a noun)
+ഇവർ	pron	these people, they (nearby)
+മറ്റും	particle	and so on, etc.
+ഇല്ലാത്ത	adj	without, not having, that is not there (from ഇല്ല)
+മയക്കുമരുന്ന്	noun	drug, narcotic
+റോസ്	noun	rose; pink
+തർജ്ജമ	noun	translation
+അൽപം	adv	a little, slightly
+മതി	verb	is enough, that will do
+പ്രകടമായ	adj	evident, visible, obvious
+ഇടം	noun	place, space
+ഇങ്ങനെ	adv	like this, in this way
+മാനദണ്ഡം	noun	criterion, standard
+ഭരണ	adj	government, administrative, ruling (from ഭരണം)
+വിപ്ലവം	noun	revolution
+ക്രമീകരണം	noun	arrangement; setting, adjustment
+നിർമ്മിക്കുക	verb	to make, to build, to produce
+കൂട്ടുകെട്ട്	noun	partnership, alliance; company one keeps
+ചുവട്	noun	step, footstep; foot, base
+നില	noun	level, state, condition; floor, storey
+പൈപ്പ്	noun	pipe; tap
+തീ	noun	fire
+മത്സ്യ	adj	fish (as in fish species; from മത്സ്യം)
+അന്തിമ	adj	final, last
+അന്യായം	noun	injustice; complaint, lawsuit
+പ്രചാരണം	noun	campaign; spreading, propaganda
+മതിൽ	noun	wall (around a yard or city)
+സംഗീത	adj	musical, music (from സംഗീതം)
+ആലിപ്പഴം	noun	hail, hailstone
+ആകെ	adv	in total, altogether
+പ്രമാണം	noun	document, deed; principle, rule
+ചുമതല	noun	responsibility, duty, charge
+കനം	noun	thickness; weight, heaviness
+ചക്രം	noun	wheel
+അലർച്ച	noun	roar, scream
+മൂർച്ചയുള്ള	adj	sharp
+മാപ്പ്	noun	pardon, forgiveness; map
+ധാരണ	noun	understanding, idea, notion
+ഉപരോധം	noun	blockade, siege; sanctions
+അടയാളം	noun	sign, mark, symbol
+വില്ല്	noun	bow (weapon or for a violin)
+ഓർക്കുക	verb	to remember, to recall
+മാരി	noun	-
+അവഗണന	noun	neglect, disregard
+വിശ്വസനീയമായ	adj	reliable, trustworthy, credible
+വ്യതിയാനം	noun	variation, deviation, change
+മൃഗ	adj	animal (as in animal life; from മൃഗം)
+ദ്രാവകം	noun	liquid
+ശാസ്ത്രം	noun	science
+ശ്രേണി	noun	series, range
+ഗവേഷണ	adj	research (as in research centre; from ഗവേഷണം)
+രചന	noun	writing, composition, work
+കൈമാറ്റം	noun	exchange, transfer
+ഭയാനകമായ	adj	terrible, horrible, frightening
+ശ്രദ്ധിക്കുക	verb	to pay attention, to be careful, to notice
+അന്തരീക്ഷ	adj	atmospheric (from അന്തരീക്ഷം)
+ക്രിസ്ത്യൻ	adj	Christian

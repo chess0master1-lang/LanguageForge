@@ -1,0 +1,923 @@
+# ga: the most frequent core words whose merged dictionary meaning led with a rare, wrong or grammatical-jargon sense. Model-assisted for LanguageForge,
+# awaiting native-speaker review. These replace the dictionary entries for the listed words only.
+a	particle	who, which, that; his, her, their; to (before a verbal noun)
+an	article	the; (before a verb) makes a question
+ar	prep	on
+na	article	the (plural; or feminine "of the")
+is	particle	is, are (the copula); also short for agus, "and"
+go	conj	that; to, until; (before an adjective) -ly
+tá	verb	is, are, am (from bí, "to be")
+i	prep	in
+ag	prep	at; (before a verbal noun) -ing
+sé	pron	he, it; six
+de	prep	of, from, off
+le	prep	with; to, for (with verbs)
+seo	det	this, these
+sin	det	that, those
+atá	verb	who is, which is, that are (relative form of tá)
+bhfuil	verb	is, are (after an, go, nach; from bí)
+bhí	verb	was, were (from bí)
+do	prep	to, for; your (one person)
+leis	pron	with him, with it (le + é); with the (leis an); also
+nó	conj	or
+féidir	noun	possible (is féidir le: can, be able to)
+ann	adv	there; in him, in it (i + é); in ann: able
+níos	particle	more, -er (before a comparative: níos mó, bigger)
+ina	prep	in his, in her, in their (i + a); in which
+siad	pron	they
+gur	conj	that (before a past verb); that it is
+bheith	verb	to be, being (verbal noun of bí)
+iad	pron	them, they
+as	prep	out of, from
+raibh	verb	was, were (after an, go, nach, ní; from bí)
+níl	verb	is not, are not (ní + bhfuil)
+eile	det	other, another, else
+nach	conj	that ... not; isn't?, doesn't? (negative question)
+ba	particle	was; would be (past and conditional of is)
+ná	conj	than; nor; don't (before a command)
+san	prep	in the (i + an, before a vowel or fh)
+féin	pron	self, own (mé féin: myself)
+faoi	prep	under; about
+dhéanamh	noun	doing, making, to do (lenited déanamh, from déan)
+mó	adj	bigger, more; biggest, most (from mór)
+dul	noun	going, to go (verbal noun of téigh)
+daoine	noun	people (plural of duine)
+amach	adv	out (moving outwards)
+ón	prep	from the (ó + an)
+don	prep	to the, for the (do + an)
+cé	pron	who; which (cé go: although)
+liom	pron	with me (le + mé); is maith liom: I like
+acu	pron	at them, of them (ag + iad); tá ... acu: they have
+amháin	adj	one; only
+éis	noun	after (only in tar éis, "after")
+leor	adj	enough (go leor: plenty, many, enough)
+chuid	noun	part, share, some (lenited cuid)
+chur	noun	putting, to put (lenited cur, from cuir)
+tháinig	verb	came (from tar)
+leat	pron	with you (le + tú); is maith leat: you like
+air	pron	on him, on it (ar + é)
+dúirt	verb	said (from abair)
+agat	pron	at you (ag + tú); tá ... agat: you have
+dtí	prep	to, up to, until (only in go dtí)
+orthu	pron	on them (ar + iad)
+ea	pron	it (nach ea?: isn't it?; is ea: yes, it is)
+bíonn	verb	is usually, are usually (from bí)
+á	pron	him, her, it, them (object before a verbal noun)
+bhíonn	verb	is usually, are usually (lenited bíonn, from bí)
+linn	pron	with us (le + muid); le linn: during
+lena	prep	with his, with her, with their (le + a)
+chuir	verb	put, sent (past; from cuir)
+sna	prep	in the (i + na, before a plural)
+roinnt	noun	some, a few; sharing, dividing
+mhaith	adj	good (lenited maith; ba mhaith liom: I would like)
+dhá	num	two (before a noun)
+chéad	num	first (lenited céad); hundred
+fháil	noun	getting, to get (lenited fáil, from faigh)
+áirithe	adj	certain, particular (in áirithe: booked)
+iarraidh	noun	wanting, asking, trying (verbal noun of iarr)
+úsáid	noun	use; using, to use
+orm	pron	on me (ar + mé)
+rinne	verb	did, made (from déan)
+níor	particle	did not (before a past verb)
+bith	noun	existence, world (ar bith: any, at all)
+cad	pron	what
+leo	pron	with them (le + iad)
+ort	pron	on you (ar + tú)
+chéile	noun	each other, together (le chéile); spouse (lenited céile)
+fearr	adj	better, best (from maith)
+mbeidh	verb	will be (eclipsed beidh, from bí)
+duit	pron	to you, for you (do + tú)
+teacht	noun	coming, to come (verbal noun of tar)
+réir	noun	accord (de réir: according to)
+thug	verb	gave, brought, took (from tabhair)
+láthair	noun	place, presence (faoi láthair: at present)
+aige	pron	at him, at it (ag + é); tá ... aige: he has
+dó	pron	to him, for him (do + é); two (in counting)
+fáil	noun	getting (verbal noun of faigh); ar fáil: available
+thabhairt	noun	giving, to give (lenited tabhairt, from tabhair)
+beidh	verb	will be (from bí)
+fiú	adv	even; (is fiú) worth
+fhios	noun	knowledge (lenited fios; tá a fhios agam: I know)
+bhaint	noun	taking, removing; connection (lenited baint, from bain)
+cosúil	adj	like, similar; (is cosúil) it seems
+bhrí	noun	meaning, force (lenited brí; de bhrí: because)
+bharr	noun	top (lenited barr; de bharr: because of)
+thuaidh	adv	in the north, north, northern
+leith	noun	half, side (from leath; ar leith: special, separate)
+aghaidh	noun	face; (ar aghaidh) ahead, forward
+tír	noun	country, land
+chuaigh	verb	went (from téigh)
+fuair	verb	got, found (from faigh; fuair bás: died)
+suas	adv	up (moving upwards)
+thar	prep	over, past, beyond
+timpeall	adv	around, about
+dóibh	pron	to them, for them (do + iad)
+cheann	noun	head; one (of things) (lenited ceann)
+gcónaí	noun	always (i gcónaí); living, dwelling (eclipsed cónaí)
+mbeadh	verb	would be (eclipsed bheadh, from bí)
+mbíonn	verb	is usually, are usually (eclipsed bíonn, from bí)
+scríobh	verb	to write, writing; wrote
+gcuid	noun	part, share, some (eclipsed cuid)
+bia	noun	food
+rudaí	noun	things (plural of rud)
+nár	conj	that ... not (past); didn't? (negative past question)
+leanaí	noun	children, babies (plural of leanbh)
+mhór	adj	big, large, great (lenited mór)
+dhaoine	noun	people (lenited daoine, from duine)
+chóir	adj	right, proper (lenited cóir; ba chóir: should)
+rá	noun	saying, to say (verbal noun of abair)
+rinneadh	verb	was done, was made (from déan)
+measc	noun	midst (i measc: among)
+uaim	pron	from me (ó + mé); tá ... uaim: I want
+céanna	adj	same
+cur	noun	putting, sending (verbal noun of cuir)
+éigin	det	some, some kind of (rud éigin: something)
+háirithe	adj	particular (from áirithe; go háirithe: especially)
+ithe	noun	eating, to eat (verbal noun of ith)
+teanga	noun	language; tongue
+airde	noun	height; (adj) higher, highest (from ard)
+feadh	noun	extent, length (ar feadh: for, during)
+cuairt	noun	visit
+fáth	noun	reason, cause (cén fáth: why)
+léinn	noun	learning (genitive of léann; mac léinn: student)
+fear	noun	man
+déanta	adj	done, made (from déan)
+toisc	conj	because (toisc go); (noun) factor, circumstance
+dtugtar	verb	is called, is given (eclipsed tugtar, from tabhair)
+éagsúla	adj	various, different (plural of éagsúil)
+rith	verb	to run, running; ran
+mura	conj	if not, unless
+eolas	noun	knowledge, information
+gcéad	num	hundred (eclipsed céad; faoin gcéad: per cent)
+gheall	verb	promised (from geall); mar gheall ar: because of, about
+gceist	noun	question (eclipsed ceist; i gceist: meant, involved)
+againn	pron	at us (ag + muid); tá ... againn: we have
+thosaigh	verb	began, started (from tosaigh)
+déanamh	noun	doing, making (verbal noun of déan)
+tíortha	noun	countries (plural of tír)
+siúd	pron	that, those (over there)
+mian	noun	wish, desire (is mian liom: I want)
+dom	pron	to me, for me (do + mé)
+bhain	verb	took, removed (from bain; bhain amach: reached)
+d'fhéadfadh	verb	could, might (from féad)
+formhór	noun	most, the majority
+tharla	verb	happened (from tarlaigh)
+labhairt	noun	speaking, to speak (verbal noun of labhair)
+chathair	noun	city (lenited cathair)
+ainmhithe	noun	animals (plural of ainmhí)
+lán	adj	full; (a lán) a lot
+cinn	noun	heads; ones (plural of ceann)
+faide	adj	longer, longest (from fada)
+mhí	noun	month (lenited mí)
+amhail	prep	like, as
+cúpla	noun	a couple, a few; twins
+éasca	adj	easy
+cheart	adj	right, correct (lenited ceart; ba cheart: should)
+móra	adj	big, large (plural of mór)
+fud	noun	extent (ar fud: throughout, all over)
+lucht	noun	people, group (lucht éisteachta: audience)
+deir	verb	says (from abair)
+líon	noun	number, amount; net; (verb) to fill
+tuiscint	noun	understanding (verbal noun of tuig)
+bliana	noun	of a year (genitive of bliain); years (after 3 to 10)
+bhean	noun	woman, wife (lenited bean)
+bhliain	noun	year (lenited bliain)
+sibh	pron	you (plural)
+léamh	noun	reading, to read (verbal noun of léigh)
+léi	pron	with her, with it (le + í)
+taisteal	noun	travel, travelling
+déanann	verb	does, makes (from déan)
+uaireanta	adv	sometimes; (noun) hours, times
+tugtar	verb	is called, is given (from tabhair)
+tugadh	verb	was given, was brought (from tabhair)
+gcás	noun	case (eclipsed cás; i gcás: in the case of)
+aici	pron	at her, at it (ag + í); tá ... aici: she has
+ábhar	noun	subject, matter, material
+domhain	adj	deep; (noun) of the world (genitive of domhan)
+anuas	adv	down (towards the speaker); (le bliain anuas) for the past
+fheiceáil	noun	seeing, to see (lenited feiceáil, from feic)
+siúl	noun	walking, walk (ar siúl: going on, happening)
+chaitheamh	noun	spending, throwing, wearing (lenited caitheamh, from caith)
+fanacht	noun	waiting, staying (verbal noun of fan)
+ama	noun	of time (genitive of am)
+chúis	noun	cause, reason (lenited cúis)
+iomlán	adj	whole, complete, full; (noun) total
+laghad	noun	smallness (ar a laghad: at least)
+lú	adj	smaller, less; smallest, least (from beag)
+ghnáth	noun	custom (lenited gnáth; de ghnáth: usually)
+muid	pron	we, us
+aithne	noun	acquaintance (tá aithne agam ar: I know someone)
+síos	adv	down (moving downwards)
+ab	particle	that is, that was (relative is; ab fhearr: best)
+iompar	noun	carrying, transport; behaviour
+suite	adj	situated, located
+tugann	verb	gives, brings (from tabhair)
+thugann	verb	gives, brings (lenited tugann, from tabhair)
+suíomh	noun	site, location (suíomh gréasáin: website)
+maidir	prep	regarding, as for (only in maidir le)
+roimhe	pron	before him, before it (roimh + é); before that, previously
+tríd	prep	through it, through him (trí + é); through the (tríd an)
+cuireann	verb	puts, sends (from cuir)
+mórchuid	noun	most, the greater part
+fad	noun	length; (conj) while, as long as
+taistil	verb	to travel; (noun) of travel (genitive of taisteal)
+turas	noun	journey, trip, tour
+déan	verb	to do, to make; do!, make!
+cheannaigh	verb	bought (from ceannaigh)
+mac	noun	son
+shin	adv	ago (only in ó shin)
+ndiaidh	noun	after (only in i ndiaidh)
+mórán	noun	much, many
+mbun	noun	base (eclipsed bun; i mbun: engaged in, in charge of)
+talún	noun	of land, of earth (genitive of talamh)
+dhiaidh	noun	after (ina dhiaidh sin: after that)
+d'éirigh	verb	rose, got up, became (from éirigh); d'éirigh le: succeeded
+mbliana	noun	years (eclipsed bliana, after 7 to 10); i mbliana: this year
+athrú	noun	change, changing
+éirí	noun	rising, becoming, getting up (verbal noun of éirigh)
+cheannach	noun	buying, to buy (lenited ceannach, from ceannaigh)
+eitilt	noun	flight; flying, to fly
+póilíní	noun	police, policemen (plural of póilín)
+ré	noun	era, period (roimh ré: in advance)
+déanaí	noun	lateness (le déanaí: recently; ar a dhéanaí: at the latest)
+trasna	prep	across
+luath	adj	early, soon; quick
+ionas	conj	so that (only in ionas go)
+bhealach	noun	way, road (lenited bealach)
+dtreo	noun	direction (eclipsed treo; i dtreo: towards)
+iompair	noun	of transport (genitive of iompar); (verb) to carry
+bhfeidhm	noun	function (eclipsed feidhm; i bhfeidhm: in force)
+thagann	verb	comes (lenited tagann, from tar)
+shampla	noun	example (lenited sampla; mar shampla: for example)
+réasúnta	adv	reasonably, fairly; (adj) reasonable
+litir	noun	letter (message or character)
+más	conj	if it is (má + is)
+staidéar	noun	study, studying
+cuma	noun	appearance, look; (is cuma) it doesn't matter
+d'aois	phrase	of age, years old (de + aois)
+dhéanann	verb	does, makes (lenited déanann, from déan)
+oiread	noun	amount (ach oiread: either; an oiread: so much)
+oibríonn	verb	works (from oibrigh)
+dhuine	noun	person (lenited duine)
+solais	noun	of light (genitive of solas)
+dtíortha	noun	countries (eclipsed tíortha, from tír)
+tslí	noun	way (slí after an, "the")
+filleadh	noun	returning, return (verbal noun of fill)
+grá	noun	love
+rachaidh	verb	will go (from téigh)
+smaoineamh	noun	idea, thought; thinking
+suí	noun	sitting, to sit (verbal noun of suigh)
+bí	verb	to be; be!
+triail	noun	test, trial; trying
+bheadh	verb	would be (from bí)
+mí	noun	month
+siar	adv	west, westwards; back
+thír	noun	country, land (lenited tír)
+dheireadh	noun	end (lenited deireadh; ar deireadh: at last)
+saoire	noun	holiday, vacation
+thaobh	noun	side (lenited taobh; ó thaobh: regarding)
+cinnte	adj	certain, sure
+déantar	verb	is done, is made (from déan)
+gcoinne	noun	against (only in i gcoinne)
+gurbh	conj	that it was, that it would be (from is)
+cionn	noun	head (old dative of ceann; os cionn: above, over)
+thógáil	noun	building, taking, raising (lenited tógáil, from tóg)
+laistigh	adv	inside, within (laistigh de)
+plandaí	noun	plants (plural of planda)
+beaga	adj	small, little (plural of beag)
+bealaí	noun	ways, roads (plural of bealach)
+chonaic	verb	saw (from feic)
+bhfaca	verb	saw (after an, go, nach; eclipsed faca, from feic)
+bhfuair	verb	got, found (eclipsed fuair, from faigh)
+charr	noun	car (lenited carr)
+bheidh	verb	will be (lenited beidh, from bí)
+imeacht	noun	leaving, going away; event
+tiomáint	noun	driving, to drive (verbal noun of tiomáin)
+páistí	noun	children (plural of páiste)
+chónaí	noun	living, dwelling (lenited cónaí; i mo chónaí: I live)
+chaoi	noun	way, manner (lenited caoi; cén chaoi: how)
+cailleadh	verb	was lost; died (from caill)
+turasóirí	noun	tourists (plural of turasóir)
+caite	adj	spent, worn, past, last (from caith)
+féachaint	noun	looking, watching (verbal noun of féach)
+dúinn	pron	to us, for us (do + muid)
+deirtear	verb	it is said, people say (from abair)
+eolaithe	noun	scientists (plural of eolaí)
+áireamh	noun	counting (san áireamh: included)
+mílte	noun	thousands; miles (plural of míle)
+bhíodh	verb	used to be (from bí)
+arb	particle	whose ... is, for whom ... is (relative form of is)
+slí	noun	way, road
+ainneoin	prep	in spite of, despite (in ainneoin)
+uirthi	pron	on her, on it (ar + í)
+os	prep	over, above (os cionn: above; os comhair: opposite)
+bhfad	noun	length (eclipsed fad; i bhfad: far, a long time)
+cuireadh	noun	invitation; (verb) was put, was sent (from cuir)
+stáit	noun	states; of a state (from stát)
+gurb	conj	that it is (from is)
+áiteanna	noun	places (plural of áit)
+bhaile	noun	home, town (lenited baile; obair bhaile: homework)
+iontu	pron	in them (i + iad)
+airgid	noun	of money, of silver (genitive of airgead)
+tusa	pron	you (emphatic form of tú)
+mise	pron	I, me (emphatic form of mé)
+réidh	adj	ready, finished; smooth, level
+caitheamh	noun	spending, wearing, throwing, smoking (from caith)
+lae	noun	of a day (genitive of lá)
+tapa	adj	quick, fast
+aice	noun	nearness (in aice le: near, beside)
+tabhairt	noun	giving, bringing, taking (verbal noun of tabhair)
+spéir	noun	sky
+talamh	noun	land, ground, earth
+díobh	pron	of them, from them (de + iad)
+ndéantar	verb	is done, is made (eclipsed déantar, from déan)
+rialú	noun	control, ruling, governing
+gréasáin	noun	of a web, networks (from gréasán; suíomh gréasáin: website)
+raon	noun	range; track
+chéanna	adj	same (lenited céanna)
+gheofar	verb	will be found, will be got (from faigh)
+cúramach	adj	careful
+labhraím	verb	I speak (from labhair)
+chara	noun	friend (lenited cara)
+tabharfaidh	verb	will give, will bring (from tabhair)
+táimid	verb	we are (from bí)
+tsín	noun	China (an tSín)
+fágtha	adj	left, remaining (from fág)
+fadhbanna	noun	problems (plural of fadhb)
+torthaí	noun	results; fruit (plural of toradh)
+chuige	pron	to him, to it (chuig + é)
+titim	noun	falling, a fall (verbal noun of tit)
+téann	verb	goes (from téigh)
+baile	noun	home; town
+thiar	adv	in the west, western; (taobh thiar) behind
+sheoladh	noun	sending, to send; address (lenited seoladh, from seol)
+labhraítear	verb	is spoken (from labhair)
+lár	noun	middle, centre
+turais	noun	journeys, trips; of a journey (from turas)
+ospidéal	noun	hospital
+bhuail	verb	hit, struck (from buail); bhuail le: met
+tíre	noun	of a country (genitive of tír)
+chríochnaigh	verb	finished (past of críochnaigh)
+aird	noun	attention; direction
+earraí	noun	goods, items (plural of earra)
+ionad	noun	centre, place
+feiceáil	noun	seeing (verbal noun of feic; le feiceáil: to be seen)
+chloig	noun	of a clock (lenited, from clog; uair an chloig: an hour)
+staid	noun	state, condition; stadium
+fios	noun	knowledge, knowing
+leibhéal	noun	level
+éineacht	noun	company (in éineacht le: together with)
+aonair	adj	single, individual, solo (genitive of aonar)
+lasmuigh	adv	outside (lasmuigh de)
+ársa	adj	ancient
+réimse	noun	field, range, area
+turasóireachta	noun	of tourism (genitive of turasóireacht)
+sciáil	noun	skiing
+hálainn	adj	beautiful (from álainn; go hálainn: beautifully)
+mháthair	noun	mother (lenited máthair)
+liomsa	pron	with me (emphatic liom; is liomsa é: it is mine)
+cuir	verb	to put, to send
+beirt	noun	two people, a pair
+leabhair	noun	books; of a book (from leabhar)
+féach	verb	to look, to watch
+mbéal	noun	mouth (eclipsed béal)
+madra	noun	dog
+thoil	noun	will (lenited toil; le do thoil: please)
+glúine	noun	of a knee (genitive of glúin; ríomhaire glúine: laptop)
+bheag	adj	small, little (lenited beag)
+curtha	adj	put, placed, sent (from cuir)
+troid	noun	fight, fighting; (verb) to fight
+gréine	noun	of the sun (genitive of grian)
+laethanta	noun	days (plural of lá)
+théann	verb	goes (lenited téann, from téigh)
+trácht	noun	traffic; mention, comment
+sách	adv	quite, fairly, enough
+ndaoine	noun	people (eclipsed daoine, from duine)
+taithí	noun	experience, practice
+breise	adj	extra, additional (genitive of breis)
+deiridh	adj	last, final (genitive of deireadh)
+galar	noun	disease, illness
+mheas	verb	thought, estimated, judged (from meas)
+spreagadh	noun	encouragement, motivation, stimulus (from spreag)
+foghlama	noun	of learning (genitive of foghlaim)
+éin	noun	birds; of a bird (from éan)
+muintir	noun	family, people (muintir na háite: the locals)
+líne	noun	line (ar líne: online)
+di	pron	to her, for her (do + í)
+bean	noun	woman, wife
+scannán	noun	film, movie
+chor	noun	turn, twist (lenited cor; ar chor ar bith: at all)
+caint	noun	talk, talking, speech
+taitneamh	noun	enjoyment (bain taitneamh as: enjoy)
+tseachtain	noun	week (seachtain after an, "the")
+reatha	adj	current, present; of running (genitive of rith)
+ghlacadh	noun	accepting, taking, to take (lenited glacadh, from glac)
+mic	noun	sons; of a son (from mac; mic léinn: students)
+cait	noun	cats; of a cat (from cat)
+oighir	noun	of ice (genitive of oighear)
+teangacha	noun	languages; tongues (plural of teanga)
+oibre	noun	of work (genitive of obair)
+clár	noun	programme; board; table (of contents)
+bhogadh	noun	moving, to move (lenited bogadh, from bog)
+tábhachtach	adj	important
+araon	adv	both
+tagann	verb	comes (from tar)
+seasamh	noun	standing, to stand (verbal noun of seas)
+tuairiscí	noun	reports (plural of tuairisc)
+céim	noun	step, stage; degree
+imeachtaí	noun	events, proceedings (plural of imeacht)
+oirthear	noun	east
+chumas	noun	ability, capacity (lenited cumas)
+deara	noun	notice (only in faoi deara; tabhair faoi deara: notice)
+sábháilte	adj	safe; saved
+radharc	noun	view, sight; scene
+eol	adj	known (is eol dom: I know)
+eolaíochta	noun	of science (genitive of eolaíocht)
+tosú	noun	beginning, to start (verbal noun of tosaigh)
+gortaíodh	verb	was injured, was hurt (from gortaigh)
+tharraingt	noun	pulling, drawing (lenited tarraingt, from tarraing)
+dtír	noun	country, land (eclipsed tír; i dtír: ashore)
+nósanna	noun	customs, habits (plural of nós)
+dheartháir	noun	brother (lenited deartháir)
+bainne	noun	milk
+uait	pron	from you (ó + tú); tá ... uait: you want
+t-am	noun	the time (am after an, "the")
+thóg	verb	took, built, raised (from tóg)
+itheann	verb	eats (from ith)
+uainn	pron	from us (ó + muid); tá ... uainn: we want
+chodladh	noun	sleep, sleeping (lenited codladh; ina chodladh: asleep)
+soiléir	adj	clear, obvious
+léir	adj	clear, evident (go léir: all)
+cabhrú	noun	helping, to help (verbal noun of cabhraigh)
+réiteach	noun	solution, solving, settlement (from réitigh)
+pictiúir	noun	pictures; of a picture (from pictiúr)
+beo	adj	alive, living, live
+labhraíonn	verb	speaks, talks (from labhair)
+fusa	adj	easier, easiest (from furasta)
+insint	noun	telling, to tell (verbal noun of inis)
+mhuintir	noun	family, people (lenited muintir)
+staidéir	noun	of study (genitive of staidéar)
+amhlaidh	adv	so, thus, like that
+bus	noun	bus
+teastáil	noun	being needed (ag teastáil ó: needed by, wanted by)
+sléibhte	noun	mountains (plural of sliabh)
+thuiscint	noun	understanding, to understand (lenited tuiscint, from tuig)
+b'fhéidir	adv	maybe, perhaps
+thoradh	noun	result; fruit (lenited toradh)
+bun	noun	base, bottom (ar bun: set up, going on)
+baint	noun	connection; taking, removing (verbal noun of bain)
+cuirtear	verb	is put, is sent (from cuir)
+cumhachta	noun	of power (genitive of cumhacht)
+brath	noun	depending (ag brath ar); perceiving, feeling (from braith)
+baineann	verb	takes, removes (from bain; baineann le: concerns); (adj) female
+foirne	noun	teams; of a team (from foireann)
+sular	conj	before (with a past verb)
+gealaí	noun	of the moon (genitive of gealach)
+mbíodh	verb	used to be (eclipsed bíodh, from bí)
+cheantar	noun	area, district (lenited ceantar)
+dearadh	noun	design, designing
+tóir	noun	pursuit, search (tóir ar: demand for, interest in)
+gcumas	noun	ability, capacity (eclipsed cumas)
+ionann	adj	the same, equal, identical
+tránna	noun	beaches (plural of trá)
+fhaightear	verb	is found, is got (lenited faightear, from faigh)
+éisteacht	noun	listening, hearing (verbal noun of éist)
+rugadh	verb	was born (from beir)
+dtuigeann	verb	understands (eclipsed tuigeann, from tuig)
+mhéad	noun	amount (lenited méad; cé mhéad: how much, how many)
+ólann	verb	drinks (from ól)
+scoile	noun	of a school (genitive of scoil)
+haon	num	one (aon with h, in counting: a haon)
+teilifís	noun	television
+déanfaidh	verb	will do, will make (from déan)
+theanga	noun	language; tongue (lenited teanga)
+thit	verb	fell (from tit)
+scríbe	noun	of a journey's end (ceann scríbe: destination)
+thíos	adv	below, down (static position)
+briseadh	noun	breaking, break; (verb) was broken, was dismissed (from bris)
+d'fhág	verb	left (past of fág)
+déanach	adj	late; last
+bac	noun	obstacle, hindrance; (verb) to bother with, to block
+lorg	verb	to look for, to search; (noun) trace, track
+meas	noun	respect; (verb) to think, to estimate
+cliste	adj	clever, smart
+mban	noun	of women (eclipsed ban, genitive plural of bean)
+maireachtáil	noun	living, surviving (verbal noun of mair)
+chorp	noun	body (lenited corp)
+shiúl	verb	walked; (noun) walking (lenited siúl); ar shiúl: away
+blianta	noun	years (plural of bliain)
+mhéid	noun	amount, extent (lenited méid)
+fhágáil	noun	leaving, to leave (lenited fágáil, from fág)
+cúis	noun	reason, cause
+aimsiú	noun	finding, locating, hitting a target (from aimsigh)
+rialtais	noun	governments; of a government (from rialtas)
+toghcháin	noun	elections; of an election (from toghchán)
+cairr	noun	of a car (genitive of carr)
+inar	particle	in which, where (before a past verb)
+mhair	verb	lived, lasted, survived (from mair)
+scaoileadh	noun	releasing, shooting; (verb) was released (from scaoil)
+buailte	adj	beaten, struck (from buail)
+faisnéise	noun	of information, of intelligence (genitive of faisnéis)
+teilifíse	noun	of television (genitive of teilifís)
+nithe	noun	things (plural of ní)
+láir	noun	of the middle, central (genitive of lár); mare
+luaithe	adj	earlier, sooner; earliest (from luath)
+aitheanta	adj	recognized, known (from aithin)
+bogadh	noun	moving, movement; (verb) was moved (from bog)
+fuarthas	verb	was found, was got (from faigh)
+ollmhór	adj	huge, enormous
+breis	noun	extra, addition (breis agus: more than)
+cáil	noun	fame, reputation
+pobal	noun	community, people, public
+éagsúil	adj	different, various
+codanna	noun	parts (plural of cuid)
+náisiúin	noun	nations; of a nation (from náisiún)
+léargas	noun	insight; visibility
+mhic	noun	sons; of a son (lenited mic, from mac)
+hiondúil	adj	usual (from iondúil; go hiondúil: usually)
+óga	adj	young (plural of óg)
+ábhair	noun	subjects, materials; of a subject (from ábhar)
+chineál	noun	kind, sort, type (lenited cineál)
+maireann	verb	lives, lasts (from mair)
+seiceáil	verb	to check; checking
+milliúin	noun	millions (plural of milliún)
+teastaíonn	verb	is needed, is wanted (teastaíonn ... uaim: I need)
+bhris	verb	broke (from bris)
+luaidhe	noun	lead (metal; peann luaidhe: pencil)
+ithim	verb	I eat (from ith)
+hé	pron	he, him, it (é with h, as in "ní hé")
+ndearna	verb	did, made (after ní, an, go, nach; from déan)
+imirt	noun	playing, to play (verbal noun of imir)
+cheist	noun	question (lenited ceist)
+seachtaine	noun	of a week (genitive of seachtain)
+bain	verb	to take, to remove, to win (with many set phrases)
+leath	noun	half; side; (verb) to spread
+éirigh	verb	to get up, to rise; to become
+láidre	adj	stronger, strongest (from láidir)
+casadh	noun	turning, twisting (verbal noun of cas; casadh le: meet)
+breá	adj	fine, lovely (is breá liom: I love)
+tosaíonn	verb	begins, starts (from tosaigh)
+siúcra	noun	sugar
+dóigh	noun	likelihood (is dóigh liom: I think); way; (verb) to burn
+lear	noun	sea (thar lear: abroad, overseas)
+cathracha	noun	cities (plural of cathair)
+cheap	verb	thought (from ceap)
+láithreach	adv	immediately, at once; (adj) present
+oscailt	noun	opening, to open (verbal noun of oscail)
+son	noun	sake (only in ar son: for the sake of, in favour of)
+bhfear	noun	man; of men (eclipsed fear)
+faoina	prep	under his, her, their; about his, her, their (faoi + a)
+tuilleadh	noun	more, additional amount
+réim	noun	regime, range (réim bia: diet)
+iúl	noun	knowledge (cuir in iúl: let know, inform)
+fir	noun	men; of a man (from fear)
+leighis	noun	of medicine, of healing (genitive of leigheas)
+tráchtála	adj	commercial, of commerce (genitive of tráchtáil)
+aistriú	noun	moving, transfer; translation (from aistrigh)
+bhog	verb	moved (from bog)
+pointe	noun	point
+agóidí	noun	protests (plural of agóid)
+chúl	noun	back; goal (in sport) (lenited cúl)
+suntasach	adj	significant, notable, remarkable
+spreag	verb	to encourage, to inspire, to prompt
+limistéar	noun	area, territory
+dhiúltaigh	verb	refused (past of diúltaigh)
+measa	adj	worse, worst (from olc and dona, "bad")
+thalamh	noun	land, ground (lenited talamh)
+ísle	adj	lower, lowest (from íseal)
+tagtha	adj	come, arrived (from tar)
+íomhá	noun	image, picture
+méadú	noun	increase, growth (from méadaigh)
+fianaise	noun	evidence, testimony
+cruinne	noun	universe, world; accuracy
+cabhlach	noun	navy, fleet
+thuras	noun	journey, trip (lenited turas)
+léirigh	verb	to show, to illustrate, to produce
+seirbhísí	noun	services (plural of seirbhís)
+gceann	noun	head; one (of things) (eclipsed ceann; i gceann: in, after)
+páirteach	adj	taking part, involved
+ceaptha	adj	meant, supposed, designed (from ceap)
+gcathair	noun	city (eclipsed cathair)
+d'fhógair	verb	announced, declared (from fógair)
+thoir	adv	in the east, eastern
+focail	noun	words; of a word (from focal)
+réaltaí	noun	stars (plural of réalta)
+aeir	noun	of air (genitive of aer)
+tanaí	adj	thin; shallow
+hiomlán	adj	complete, whole (from iomlán; go hiomlán: completely)
+ionsaí	noun	attack, attacking
+longa	noun	ships (plural of long)
+tógtha	adj	built, taken, raised (from tóg)
+gcaoi	noun	way, manner (eclipsed caoi; i gcaoi go: so that)
+báistí	noun	of rain (genitive of báisteach)
+riachtanach	adj	necessary, essential
+íoc	verb	to pay; (noun) payment
+iompraíocht	noun	behaviour
+láimhe	noun	of a hand (genitive of lámh)
+páirceanna	noun	parks, fields (plural of páirc)
+féadfaidh	verb	can, may, will be able to (from féad)
+réimsí	noun	fields, areas, ranges (plural of réimse)
+deis	noun	opportunity, chance
+léiriú	noun	illustration, representation; production
+tsamhraidh	noun	of the summer (genitive of samhradh, after an)
+costais	noun	costs (plural of costas)
+teorainneacha	noun	borders, limits (plural of teorainn)
+annamh	adj	rare, seldom (go hannamh: rarely)
+taistealaí	noun	traveller
+crith	noun	shaking, trembling (crith talún: earthquake)
+mhac	noun	son (lenited mac)
+brón	noun	sorrow, sadness (tá brón orm: I am sorry)
+feoil	noun	meat, flesh
+ghairdín	noun	garden (lenited gairdín)
+chailín	noun	girl; girlfriend (lenited cailín)
+tuigeann	verb	understands (from tuig)
+t-uisce	noun	the water (uisce after an, "the")
+luí	noun	lying, to lie down (verbal noun of luigh)
+deas	adj	nice, pretty; right (not left)
+sine	adj	older, oldest (from sean); (noun) nipple
+fosta	adv	also, too (Ulster)
+chugainn	pron	to us (chuig + muid); (seo chugainn) next
+réitigh	verb	to solve, to settle, to prepare
+páirt	noun	part, role (páirt a ghlacadh: take part)
+las	verb	to light, to switch on
+fhearr	adj	better, best (lenited fearr, from maith)
+codladh	noun	sleep, sleeping
+breathnú	noun	looking, watching (verbal noun of breathnaigh)
+inti	pron	in her, in it (i + í)
+dearmad	noun	mistake, forgetting (déan dearmad: forget)
+bhfocal	noun	words (eclipsed focal, after 7 to 10)
+faire	noun	watching, guard; wake (focal faire: password)
+oideachas	noun	education
+cártaí	noun	cards (plural of cárta)
+bhriseadh	noun	breaking, to break (lenited briseadh, from bris)
+chaill	verb	lost (from caill)
+fágáil	noun	leaving, to leave (verbal noun of fág)
+huaire	noun	of the hour (from uair; i láthair na huaire: at the moment)
+tábhacht	noun	importance
+madraí	noun	dogs (plural of madra)
+chloisteáil	noun	hearing, to hear (lenited cloisteáil, from clois)
+cead	noun	permission
+bonn	noun	base, foundation; tyre; coin, medal
+sonraí	noun	data, details (plural of sonra)
+síneann	verb	stretches, extends (from sín)
+shábháil	verb	saved; to save (lenited sábháil)
+ghlac	verb	took, accepted (from glac)
+aisce	noun	gift, favour (saor in aisce: free of charge)
+glacann	verb	takes, accepts (from glac)
+habhann	noun	of the river (genitive of abhainn, after na)
+caidreamh	noun	relationship, relations
+tearmann	noun	sanctuary, refuge
+leagan	noun	version; laying, knocking down (from leag)
+uathu	pron	from them (ó + iad); tá ... uathu: they want
+gheobhaidh	verb	will get, will find (from faigh)
+comhair	noun	presence (os comhair: in front of, opposite)
+seoladh	noun	address; sending, launching, sailing (from seol)
+cealla	noun	cells (plural of cill)
+tráchta	noun	of traffic (genitive of trácht)
+sceitheadh	noun	leak, leaking, discharge
+thaispeáin	verb	showed (from taispeáin)
+mhol	verb	recommended, suggested, praised (from mol)
+cúl	noun	back, rear; goal (in sport)
+scéalta	noun	stories (plural of scéal)
+gcuireann	verb	puts, sends (eclipsed cuireann, from cuir)
+dheas	adj	nice (lenited deas); (ó dheas) south, southwards
+soir	adv	east, eastwards
+gafa	adj	caught, captured, engaged, busy (from gabh)
+smacht	noun	control, discipline
+nochtadh	noun	revealing, exposure (from nocht)
+teaghlach	noun	family, household
+dtaca	noun	support (eclipsed taca; i dtaca le: regarding)
+t-ainm	noun	the name (ainm after an, "the")
+feabhas	noun	improvement, excellence
+brú	noun	pressure, pushing; hostel
+gabháil	noun	taking, capture, going (verbal noun of gabh)
+lonnaithe	adj	located, settled, based
+bunaíodh	verb	was founded, was established (from bunaigh)
+ócáid	noun	occasion, event
+ealaíne	noun	of art (genitive of ealaín)
+mara	noun	of the sea (genitive of muir)
+tharlaíonn	verb	happens (lenited tarlaíonn, from tarlaigh)
+dteannta	noun	support (eclipsed teannta; i dteannta: along with)
+cáiliúil	adj	famous
+oideachais	noun	of education, educational (genitive of oideachas)
+leas	noun	benefit, interest, welfare
+ghabh	verb	took, captured, arrested (from gabh)
+spóirt	noun	sports; of sport (from spórt)
+laghdú	noun	reduction, decrease (from laghdaigh)
+scriosadh	verb	was destroyed (from scrios); (noun) destroying
+dromchla	noun	surface
+ós	conj	since it is (ó + is)
+céimeanna	noun	steps, stages; degrees (plural of céim)
+tarlaíonn	verb	happens (from tarlaigh)
+fhada	adj	long (lenited fada)
+iarthar	noun	west
+tuaisceart	noun	north
+deisceart	noun	south
+lochanna	noun	lakes (plural of loch)
+fuaime	noun	of sound (genitive of fuaim)
+ligean	noun	letting, to let, to allow (verbal noun of lig)
+eispéireas	noun	experience
+míochaine	noun	medicine; of medicine, medical
+díriú	noun	focusing, aiming, directing (from dírigh)
+bunúsach	adj	basic, fundamental
+súl	noun	of an eye, of eyes (genitive of súil)
+láithreacha	noun	places, sites (plural of láthair)
+measartha	adj	moderate; (adv) fairly
+cumas	noun	ability, capacity
+machnamh	noun	reflection, thinking, contemplation
+campáil	noun	camping
+tarraingt	noun	pulling, drawing; attraction (from tarraing)
+mhóra	adj	big, large (lenited móra, plural of mór)
+teaghlaigh	noun	families; of a family (from teaghlach)
+shlí	noun	way (lenited slí)
+modh	noun	method, way, manner
+dtrí	num	three (eclipsed trí)
+mná	noun	women; of a woman (from bean)
+feithidí	noun	insects (plural of feithid)
+inchinne	noun	of a brain (genitive of inchinn)
+éagsúlacht	noun	variety, diversity, difference
+fhírinne	noun	truth (lenited fírinne)
+d'ith	verb	ate (from ith)
+t-arán	noun	the bread (arán after an, "the")
+léim	verb	to jump, jumped; (noun) jump; also léim: I read (léigh)
+tuirse	noun	tiredness (tá tuirse orm: I am tired)
+fhaca	verb	saw (after ní; lenited faca, from feic)
+thaitin	verb	pleased (thaitin sé liom: I liked it; from taitin)
+meisce	noun	drunkenness (ar meisce: drunk)
+mharú	noun	killing, to kill (lenited marú, from maraigh)
+éisc	noun	fish (plural); of a fish (from iasc)
+b'fhearr	phrase	would be better (b'fhearr liom: I would prefer)
+ceoil	noun	of music (genitive of ceol)
+ceisteanna	noun	questions (plural of ceist)
+tábla	noun	table
+phoist	noun	of the post (lenited, from post; oifig an phoist: post office)
+dtéann	verb	goes (eclipsed téann, from téigh)
+chomhairle	noun	advice; council (lenited comhairle)
+mhian	noun	wish, desire (lenited mian; ní mhian liom: I don't want)
+thiocfaidh	verb	will come (lenited tiocfaidh, from tar)
+cupán	noun	cup
+dtiocfaidh	verb	will come (eclipsed tiocfaidh, from tar)
+freagairt	noun	answering, to answer (verbal noun of freagair)
+linne	pron	with us (emphatic linn; is linne é: it is ours)
+cruinniú	noun	meeting; gathering
+caitheann	verb	spends, wears, throws, smokes (from caith)
+cinneadh	noun	decision
+fóill	adv	yet, still (go fóill); easy, gentle
+fás	noun	growth, growing; (verb) to grow
+cosúla	adj	more like, more similar (from cosúil)
+aimsire	noun	of weather, of time (genitive of aimsir)
+athraíonn	verb	changes (from athraigh)
+eaglais	noun	church
+thuilleadh	noun	more (lenited tuilleadh; a thuilleadh: any more)
+gceart	noun	right (eclipsed ceart; i gceart: right, properly)
+buataisí	noun	boots (plural of buatais)
+triúr	noun	three people
+bhfaighidh	verb	will get, will find (eclipsed faighidh, from faigh)
+aisteach	adj	strange, odd, peculiar
+chabhraigh	verb	helped (past of cabhraigh)
+chuma	noun	appearance, look (lenited cuma)
+uaidh	pron	from him, from it (ó + é); tá ... uaidh: he wants
+tráth	noun	time, occasion; (adv) once, at one time
+mbaile	noun	home, town (eclipsed baile)
+saibhre	adj	richer, richest (from saibhir)
+dúnadh	noun	closing; (verb) was closed (from dún)
+agóid	noun	protest, objection
+scóráil	verb	to score; scoring
+fásta	adj	grown, adult (from fás; duine fásta: adult)
+dleathach	adj	legal, lawful
+leanúint	noun	following, continuing (verbal noun of lean)
+líonra	noun	network
+trínar	particle	through which (before a past verb)
+creideann	verb	believes (from creid)
+cogaidh	noun	of war (genitive of cogadh)
+gabhadh	verb	was arrested, was captured (from gabh)
+gníomhartha	noun	actions, acts (plural of gníomh)
+baill	noun	members; parts (plural of ball)
+bheatha	noun	life (lenited beatha)
+cúiseanna	noun	reasons, causes (plural of cúis)
+bhun	noun	base, bottom (lenited bun; faoi bhun: below)
+éifeacht	noun	effect, effectiveness
+baineadh	verb	was taken, was removed (from bain; baineadh úsáid as: was used)
+chósta	noun	coast (lenited cósta)
+um	prep	about, around, at (um thráthnóna: in the evening)
+sult	noun	enjoyment, fun (bain sult as: enjoy)
+comharthaí	noun	signs, signals (plural of comhartha)
+imscrúdú	noun	investigation, inquiry
+airm	noun	weapons, armies; of an army (from arm)
+mhara	noun	of the sea (lenited mara, from muir)
+drugaí	noun	drugs (plural of druga)
+teocht	noun	temperature
+tuairteáil	verb	to crash, crashing
+stoirmeacha	noun	storms (plural of stoirm)
+tuirlingt	noun	landing, getting off (verbal noun of tuirling)
+mhná	noun	women; of a woman (lenited mná, from bean)
+gníomhaíocht	noun	activity, action
+slua	noun	crowd
+spáis	noun	of space (genitive of spás)
+saothair	noun	works; of work, of labour (from saothar)
+dian	adj	intense, hard, strict
+trádála	noun	of trade (genitive of trádáil)
+dhul	noun	going, to go (lenited dul, from téigh)
+ionfhabhtaithe	adj	infected (from ionfhabhtaigh)
+gcaithfidh	verb	must, has to (eclipsed caithfidh, from caith)
+eagraithe	adj	organized, arranged (from eagraigh)
+hainmhithe	noun	animals (ainmhithe after na, "the")
+sléibhe	noun	of a mountain (genitive of sliabh)
+gaotha	noun	winds; of wind (from gaoth)
+nótaí	noun	notes (plural of nóta)
+fuinneoga	noun	windows (plural of fuinneog)
+teannas	noun	tension
+feidhmiú	noun	functioning, operating, carrying out (from feidhmigh)
+géara	adj	sharp (plural of géar)
+screamh	noun	crust, coating
+ceapadh	verb	was thought, was appointed (from ceap); (noun) thinking
+laethúil	adj	daily
+arm	noun	army; weapon
+tuama	noun	tomb, grave
+rothaí	noun	wheels (plural of roth); cyclist
+eatarthu	pron	between them (idir + iad)
+leithead	noun	width, breadth
+thrí	num	three (lenited trí); also through
+tógáil	noun	building, taking, raising (verbal noun of tóg)
+bíodh	verb	let ... be (from bí; bíodh is go: although)
+gné	noun	aspect, feature; species
+oibrithe	noun	workers (plural of oibrí)
+stopadh	noun	stopping; (verb) was stopped (from stop)
+crainn	noun	trees; of a tree (from crann)
+giorra	adj	shorter, shortest (from gearr)
+braitheann	verb	feels, perceives; depends (braitheann ar) (from braith)
+turasóireacht	noun	tourism
+scoth	noun	the best, the pick (den scoth: excellent)
+diúltach	adj	negative
+ainmhí	noun	animal
+fúthu	pron	under them, about them (faoi + iad)
+oscailte	adj	open, opened (from oscail)
+ceadanna	noun	permits, permissions (plural of cead)
+láimh	noun	hand (old dative of lámh)
+báid	noun	boats; of a boat (from bád)
+dtagann	verb	comes (eclipsed tagann, from tar)
+crochta	adj	hung, hanging (from croch)
+t-oileán	noun	the island (oileán after an, "the")
+siopaí	noun	shops (plural of siopa)
+gheimhreadh	noun	winter (lenited geimhreadh)
+freastal	noun	attending, attendance; serving
+féilte	noun	festivals, feast days (plural of féile)
+fóin	noun	phones; of a phone (from fón)
+bóithre	noun	roads (plural of bóthar)
+mba	particle	was, would be (eclipsed ba; dá mba: if it were)
+eitilte	noun	of flight (genitive of eitilt)
+cásanna	noun	cases (plural of cás)
+clúdach	noun	cover, covering; envelope
+leoin	noun	lions; of a lion (from leon)
+fiáin	adj	wild
+teicneolaíochta	noun	of technology (genitive of teicneolaíocht)
+pháirc	noun	park, field (lenited páirc)
+ndeachaigh	verb	went (after an, go, nach; from téigh)
+sílim	verb	I think (from síl)
+hiontach	adj	wonderful (from iontach; go hiontach: wonderful, great)
+ceapaim	verb	I think (from ceap)
+inis	verb	to tell; (noun) island
+úlla	noun	apples (plural of úll)
+fuath	noun	hatred (is fuath liom: I hate)
+oraibh	pron	on you (plural) (ar + sibh)
+agaibh	pron	at you (plural) (ag + sibh); tá ... agaibh: you have
+chat	noun	cat (lenited cat)
+fhad	noun	length (lenited fad; cén fhad: how long)
+ghearr	verb	cut (past of gearr); (adj) short (lenited gearr)
+hocht	num	eight (ocht with h, in counting: a hocht)
+fhuinneog	noun	window (lenited fuinneog)
+tinn	adj	sick, ill; sore
+beorach	noun	of beer (genitive of beoir)
+tinneas	noun	sickness, illness; ache, soreness
+ngrá	noun	love (eclipsed grá; i ngrá: in love)
+scaradh	noun	separating, separation, parting (from scar)
+ticéid	noun	tickets (plural of ticéad)
+mharaigh	verb	killed (past of maraigh)
+bláthanna	noun	flowers (plural of bláth)
+leithscéal	noun	excuse, apology (gabh mo leithscéal: excuse me)
+chreid	verb	believed (from creid)
+dhéanfaidh	verb	will do, will make (lenited déanfaidh, from déan)
+naimhde	noun	enemies (plural of namhaid)
+cainte	noun	of talk, of speech (genitive of caint)
+chuirfeadh	verb	would put, would send (from cuir)
+phost	noun	job; post, mail (lenited post)
+foilsíodh	verb	was published (from foilsigh)
+shona	adj	happy (lenited sona)
+gáire	noun	laugh, laughing
+halla	noun	hall
+thaitníonn	verb	pleases (thaitníonn sé liom: I like it; from taitin)
+níorbh	particle	was not, would not be (before a vowel; from is)
+theacht	noun	coming, to come (lenited teacht, from tar)
+gol	noun	crying, weeping
+deoch	noun	drink
+héin	noun	birds (éin after na, "the"; plural of éan)
+thuas	adv	above, up (static position)
+rabhthas	verb	people were (after an, go, nach; from bí)
+bhás	noun	death (lenited bás)
+tí	noun	of a house (genitive of teach; bean tí: housewife)
+cosc	noun	ban, prohibition
+líofa	adj	fluent; sharpened
+leithéid	noun	the like, such (a leithéid: such a thing)
+ollamh	noun	professor
+leasú	noun	amending, amendment, improvement; fertilizer
+éiríonn	verb	gets up, rises; becomes (from éirigh)

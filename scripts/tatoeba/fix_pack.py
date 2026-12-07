@@ -15,7 +15,7 @@ words = lambda t: set(re.findall(r"[^\W\d_](?:[\w\u0A80-\u0AFF]|[\u0300-\u036F])
 for r in pack['s']:
     if r[0] in fix and fix[r[0]] != r[1]: old[bare(r[1])] = bare(fix[r[0]])
 gone = {bare(r[1]): r[0] for r in pack['s'] if r[0] in drop}
-cid = {'guj': 'gu'}[code]
+cid = {'guj': 'gu', 'cym': 'cy'}[code]
 files = {f: open(f, encoding='utf-8', newline='').read() for f in glob.glob(f'js/data/courses/ext-*-{cid}*.js') + glob.glob(f'data/culture-units/{cid}.json')}
 keep = [r for r in pack['s'] if r[0] not in drop]
 for r in keep: r[1] = fix.get(r[0], r[1])

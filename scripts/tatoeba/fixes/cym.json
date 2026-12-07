@@ -1,0 +1,6 @@
+{
+"note": "Missing mutations corrected; dropped: vulgar idioms, a literal rendering that is not Welsh, and pairs whose sides disagree. 7 December 2026, model-assisted, awaiting native-speaker review.",
+"fix": {"1571073":"Mathemateg ydy ein gwers gyntaf ni.","8657682":"Rydyn ni'n chwilio am drysor.","3562304":"Dim problem, wrth gwrs, os dych chi'n mynd.","3116507":"Mae'r dyn yn gryf."},
+"words": {},
+"drop": [7431979,8806606,8804342,8804326,8804334,8118029,8766551,7353391,8766563]
+}

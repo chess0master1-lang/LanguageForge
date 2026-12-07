@@ -656,7 +656,7 @@ export const EXT_ADV_SL_2 = advBlock('sl', 34, [
    ]
   },
   "writing": {
-   "prompt": "Write four short requests: two to a friend and two to a stranger. Include an invitation to come in and a request for help.",
+   "prompt": "Write two short scenes (80–100 words in all) with at least four requests: two to a friend and two to a stranger. Include an invitation to come in and a request for help.",
    "sub": "A good answer uses the bare imperative and pomagaš for the friend and the -te forms and pomagate for the stranger.",
    "use": [
     "vstopi",
@@ -664,8 +664,8 @@ export const EXT_ADV_SL_2 = advBlock('sl', 34, [
     "pomagate"
    ],
    "model": [
-    "Vstopi, prosim. Mi lahko pomagaš? Prosim, vstopite. Mi lahko pomagate? Ali lahko ponovite, prosim?",
-    "The model gives the same two requests in the informal and the polite register."
+    "Prijatelju: Živjo, Marko! Vstopi, prosim. Sedi k mizi. Mi lahko pomagaš? Jutri se selim in imam preveč stvari. Prosim, pridi ob devetih in prinesi kavo. Pokliči me, če ne moreš priti. Hvala, res si prijazen! Neznanki: Dober dan, gospa. Prosim, vstopite, zunaj dežuje. Ali lahko ponovite svoje ime, prosim? Nisem vas dobro slišal. Mi lahko pomagate? Dobil sem to pismo, ampak ne razumem vsega, saj slovenščine še ne govorim dobro. Ali bi mi lahko razložili drugi stavek? Prosim, govorite počasi. Najlepša hvala za vašo pomoč!",
+    "The model makes the same two requests, to come in and to help, in the informal and the polite register, and adds one with ali bi lahko for the stranger."
    ]
   },
   "situations": [
@@ -890,15 +890,15 @@ export const EXT_ADV_SL_2 = advBlock('sl', 34, [
    ]
   },
   "writing": {
-   "prompt": "Write three sentences: two in a formal guide addressing the reader with vi, and one informal sentence to a friend.",
+   "prompt": "Write two short texts (100–130 words in all): part of a formal guide addressing the reader with vi, and an informal message to a friend about the same thing.",
    "sub": "A good answer keeps ste and vaš in the formal sentences and nočeš and ti in the informal one.",
    "use": [
     "vaša",
     "nočeš"
    ],
    "model": [
-    "Je vaša žena še vedno v Ameriki? Kaj je za vas sreča? Če nočeš odgovoriti, ti ni treba.",
-    "The model asks two formal questions and gives one informal reassurance."
+    "Vodnik za nove člane knjižnice: Če ste v naši knjižnici prvič, najprej preberite ta vodnik. S seboj imejte osebni dokument. Vaša izkaznica bo pripravljena v nekaj minutah. Z njo si lahko izposodite knjige, revije in filme. Če ste izkaznico izgubili, nas čim prej obvestite, da je ne bo mogel uporabiti nihče drug. Prosimo vas, da knjige vrnete pravočasno. Če potrebujete pomoč, vam bomo z veseljem pomagali. Sporočilo prijatelju: Živjo, Luka! Danes sem se vpisal v knjižnico. Pojdi jutri z mano in ti bom vse pokazal. Ne pozabi osebne izkaznice, drugače te ne bodo vpisali. Če nočeš brati knjig, ti ni treba, saj imajo tudi filme. Če si jutri zaposlen, mi piši in greva v soboto.",
+    "The model keeps ste, vaša and vam in the guide, and nočeš, si and ti in the message to a friend. Greva is the dual: the two of us."
    ]
   },
   "situations": [
@@ -1151,7 +1151,7 @@ export const EXT_ADV_SL_2 = advBlock('sl', 34, [
    ]
   },
   "writing": {
-   "prompt": "Write a short news-style summary of three sentences giving a minimum figure, a percentage and a running total.",
+   "prompt": "Write a short news-style summary (120–150 words) giving a minimum figure, a percentage and a running total. Invent the events and figures and label the text as practice.",
    "sub": "A good answer uses vsaj, odstotkov or odstotki and a total with v … tekmah.",
    "use": [
     "vsaj",
@@ -1159,8 +1159,8 @@ export const EXT_ADV_SL_2 = advBlock('sl', 34, [
     "tekmah"
    ],
    "model": [
-    "Nekaj talcev so rešili in do zdaj je potrjenih vsaj šest mrtvih. Newt Gingrich je bil z 32 odstotki na drugem mestu. Od takrat je Brazilec za klub igral v 53 tekmah.",
-    "The model gives a minimum, a percentage and a total, each in an attested news pattern."
+    "Izmišljena novica za vajo. Nogometni klub iz našega mesta je v soboto zvečer zmagal z 2 : 1. Tekmo si je ogledalo vsaj tri tisoč gledalcev, kar je največ v tej sezoni. Število gledalcev je v primerjavi z lani naraslo za dvajset odstotkov, zato klub razmišlja o novi tribuni. Oba gola je dosegel mladi napadalec, ki je v klub prišel pred dvema letoma. Od takrat je za klub igral v 53 tekmah in dosegel 24 golov. Na spletni strani kluba so navijači izbirali najboljšega igralca meseca. Napadalec je bil z 32 odstotki glasov na drugem mestu, zmagal pa je vratar, ki je dobil 41 odstotkov glasov. Trener je po tekmi povedal, da je z rezultatom zadovoljen, vendar je opozoril, da sta do konca sezone ostali še dve težki tekmi. Če bo ekipa dobila vsaj eno od njiju, bo končala med prvimi tremi.",
+    "An invented practice report. The model gives a minimum with vsaj, a rise with naraslo za, shares with odstotki and odstotkov, and a total with v 53 tekmah. Two remaining matches take the dual: sta ostali dve težki tekmi."
    ]
   }
  }

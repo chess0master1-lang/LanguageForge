@@ -49,6 +49,8 @@ test('FSRS: difficulty stays within 1..10 under repeated ratings', () => {
 test('grading: Latin accents, articles, typos, glosses', () => {
   assert.equal(grade('Hablo', ['hablo']).verdict, 'correct');
   assert.equal(grade('esta', ['está']).verdict, 'accent');
+  assert.equal(grade('daya', ['ɗaya']).verdict, 'accent');   // hooked letters typed on a plain keyboard
+  assert.equal(grade('zloty', ['złoty']).verdict, 'accent');
   assert.equal(grade('libro', ['el libro'], { articles: ['el', 'la'] }).verdict, 'close');
   assert.equal(grade('trabajamso', ['trabajamos']).verdict, 'close');
   assert.equal(grade('perro', ['pero']).verdict, 'wrong', 'single-letter minimal pair in a short word is not a typo');

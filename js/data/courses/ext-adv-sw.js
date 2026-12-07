@@ -241,15 +241,15 @@ export const EXT_ADV_SW = advBlock('sw', 47, [
   },
   "writing": {
    "prompt": "Write 80–150 words for a colleague about a choice, a report deadline and a necessary conversation. Distinguish what must happen, what you recommend and what needs no explanation. Reuse the supplied vocabulary and sentence patterns.",
-   "sub": "Include a concrete deadline, a necessary next step, an optional visit and a clear statement that an explanation is not required. The model is a short scaffold to expand.",
+   "sub": "Include a concrete deadline, a necessary next step, an optional visit and a clear statement that an explanation is not required.",
    "use": [
     "napaswa kuchagua",
     "itabidi",
     "sina haja"
    ],
    "model": [
-    "Napaswa kuchagua. Lazima uwasilishe ripoti Jumatatu. Yanipasa kukuambia kitu. Itabidi umwulize. Sina haja ya kujieleza mwenyewe. Unapaswa kuja wakati fulani.",
-    "The model separates a deadline, a necessary conversation, absence of need and a softer invitation."
+    "Habari Asha, napaswa kuchagua kati ya kusafiri wiki ijayo na kubaki ofisini. Bado sijaamua. Lazima uwasilishe ripoti Jumatatu kabla ya saa nne asubuhi, kwa sababu meneja anaihitaji. Yanipasa kukuambia kitu: ukurasa wa mwisho una makosa mawili. Itabidi umwulize Juma kuhusu namba hizo, kwa sababu yeye ndiye aliyeziandika. Nakushauri uzungumze naye kesho. Ni bora pia usome ripoti yote mara moja zaidi. Kuhusu safari yangu, sina haja ya kujieleza, na wewe pia huna haja ya kueleza kwa nini ulichelewa jana. Kama una nafasi, unaweza kuja ofisini kwangu Ijumaa mchana, lakini si lazima.",
+    "The model separates a deadline (lazima), a necessary conversation (itabidi), advice (nakushauri, ni bora), absence of need (sina haja, huna haja) and an optional visit (si lazima)."
    ]
   }
  },
@@ -883,8 +883,8 @@ export const EXT_ADV_SW = advBlock('sw', 47, [
     "akikimbia"
    ],
    "model": [
-    "Alipoamka, alikumbuka ndoto hiyo kama kisa kibaya, na tangu siku hiyo kuendelea, alianza kusahau idadi kubwa ya maelezo muhimu sana ya maisha yake. Katika ndoto hiyo, wanandoa hao walikuwa wameoana katika Texas mwaka mmoja uliopita na wakaja Buffalo kusherehekea na marafiki na jamaa. Bwana harusi alikuwa anasitasita dakika chache kabla ya harusi, lakini marafiki na jamaa walikuwa tayari kuja. Ghafla, mlango ulifungwa kwa mpigo, na msichana huyo alikuja akikimbia huku macho yaking'aa. Ilikuwa aibu.",
-    "The model establishes waking as the reference point, then explicitly moves into a dream with earlier background and simultaneous detail."
+    "Alipoamka, alikumbuka ndoto hiyo kama kisa kibaya. Chumba kilikuwa kimya, na jua lilikuwa bado halijachomoza. Katika ndoto hiyo, wanandoa wawili walikuwa wameoana Texas mwaka mmoja kabla, kisha wakaja Buffalo kusherehekea na marafiki na jamaa. Yeye alikuwa mmoja wa wageni, akiwatazama wote kutoka nyuma ya ukumbi. Wageni walikuwa wakicheka, lakini bwana harusi alikuwa akisitasita mlangoni. Ghafla, mlango ulifungwa kwa kishindo, na msichana mmoja akaja akikimbia huku macho yake yaking'aa. Kwa mtazamo wa msichana huyo, ilikuwa siku ya furaha, kwa sababu alikuwa amewatafuta wanandoa hao kwa muda mrefu. Kwa mtazamo wa bwana harusi, ilikuwa aibu, kwa sababu alikuwa amesahau jina la msichana huyo. Hapo ndipo ndoto ilipoisha. Tangu siku hiyo, mwotaji alianza kusahau maelezo muhimu ya maisha yake mwenyewe, lakini hakuisahau ndoto hiyo.",
+    "The model establishes waking as the reference point, moves into the dream with earlier background (walikuwa wameoana) and simultaneous detail (akikimbia, yaking'aa), marks each change of viewpoint with kwa mtazamo wa, and returns to the aftermath with tangu siku hiyo."
    ]
   }
  }

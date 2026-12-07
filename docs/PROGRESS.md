@@ -4,6 +4,13 @@ _Last updated: 2026-12-03_
 
 This document records what is built, what is verified, what is limited, and what comes next. It is deliberately candid: nothing listed as "done" is a placeholder.
 
+## 2026-12-07 — Welsh complete on the structural audit; core-word meanings reviewed
+
+- Core-word meanings read row by row (most frequent 1,200 or so per language, model-assisted, awaiting native-speaker review) for ha xh sw tl ga te ta kn uz lt sl ml gu ne ur fa af bg ro sk cy: wrong homographs no longer lead (Tagalog nakita “handsaw”, Irish don “misfortune”). `scripts/vocab/review_brief.py`, `authored/<id>.override.tsv`.
+- Hausa: 3,253 obscure words from an old scanned dictionary dropped, 1,313 frequent words of the sentences added, hooked letters (ɓ ɗ ƙ) corrected; answers typed without hooks count as an accent slip.
+- 446 sexually explicit sentences removed from 75 packs; 484 beginner words taught with a killing or an insult got another example (`new_example.py --grim`).
+- Welsh: 75 clips of natural conversation (Lleisiau ARFOR, CC0), 25 recorded passages with questions, 4 more C1 clips, depth block, culture units and writing models. Uzbek: depth block, culture units, writing models.
+
 ## 2026-12-07 — Uzbek complete on the structural audit; Lithuanian deep
 
 - Uzbek: 68 beginner recordings from the Uzbek Speech Corpus's phrasebook (clips checked for cut-off ends), 4 more C1 clips. Lithuanian: depth block, culture units, full-length writing models.
@@ -63,7 +70,7 @@ This document records what is built, what is verified, what is limited, and what
 
 ## 2026-12-06 — closing depth blocks; Arabic and Chinese listening; honest clip grading
 
-- arb es fr it pt gl de lb nl af sv nb da is ro ca ru uk pl cs sk sl bg hy fa ur bn gu mr ne ta te kn ml ha tr fi hu ga lt zh yue my ja ko vi th jv tl sw xh now meet every quantity in docs/DEPTH.md at A1–C1 (none did before). Quantity only: the content is
+- arb es fr it pt gl de lb nl af sv nb da is ro ca ru uk pl cs sk sl bg hy fa ur bn gu mr ne ta te kn ml ha tr uz fi hu cy ga lt zh yue my ja ko vi th jv tl sw xh now meet every quantity in docs/DEPTH.md at A1–C1 (none did before). Quantity only: the content is
   authored, corpus-attested and awaiting native-speaker review.
 - Arabic pack from SLR46 (107 hand-selected clips, A1–B1) and Chinese B1 pack from AISHELL-3 (39 clips), both Apache-2.0:
   arb and zh are structurally complete.

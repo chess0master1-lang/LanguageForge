@@ -1,3 +1,820 @@
 # lt: very common words whose dictionary glosses lead with a rare or grammatical-description sense. Authored for
 # LanguageForge, awaiting native-speaker review. These replace the dictionary entries for the listed words only.
 su	prep	with
+ir	conj	and; also, too
+yra	verb	is, are; there is, there are (from būti)
+jis	pron	he; it
+buvo	verb	was, were; there was (from būti)
+tai	pron	this, that, it; then, so
+tu	pron	you (one person, informal)
+gali	verb	can, may (you, he, she, they; from galėti)
+kai	conj	when, as; kai kurie: some
+nuo	prep	from, off; since
+man	pron	to me, for me (from aš)
+ką	pron	what, whom (from kas)
+o	conj	and, but, while (shows contrast)
+labai	adv	very, very much
+per	prep	through, across; during; too (per daug: too much)
+daug	adv	much, many, a lot
+turi	verb	has, have; must (from turėti)
+dėl	prep	because of, due to; for
+tik	particle	only, just
+mes	pron	we
+po	prep	after; under; around
+to	pron	that, of that (from tas)
+pat	particle	same (taip pat: also; toks pat: the same); right, very
+dar	adv	still, yet; more, another
+nėra	verb	is not, are not; there is no (from būti)
+nei	conj	than; neither … nor
+už	prep	behind; for; than (in comparisons)
+kurie	pron	which, who (plural, from kuris); kai kurie: some
+tau	pron	to you, for you (from tu)
+iki	prep	until, up to, as far as
+tą	pron	that (object form, from tas)
+prieš	prep	before, ago; in front of; against
+reikia	verb	it is necessary; need, needs (from reikėti)
+jį	pron	him, it (from jis)
+metu	noun	during; at the time (from metas)
+daugiau	adv	more (from daug)
+prie	prep	at, by, near; to
+žmonių	noun	of people, people's (from žmogus)
+visi	pron	all, everybody (from visas)
+esu	verb	I am (from būti)
+nori	verb	wants, want (you, he, she, they; from norėti)
+žmonės	noun	people (plural of žmogus)
+turiu	verb	I have; I must (from turėti)
+jam	pron	to him, for him (from jis)
+jūs	pron	you (plural or polite)
+paprastai	adv	usually; simply
+esi	verb	you are (from būti)
+būtų	verb	would be (from būti)
+kalba	noun	language; speech; speaks, speak (from kalbėti)
+bei	conj	and, as well as
+tam	pron	to that, for that (from tas)
+bus	verb	will be (from būti)
+mane	pron	me (from aš)
+viena	num	one; alone (feminine of vienas)
+ją	pron	her, it (from ji)
+noriu	verb	I want (from norėti)
+vieną	num	one (object form of vienas)
+vandens	noun	of water; water's (from vanduo)
+kuri	pron	which, who (feminine of kuris)
+ši	pron	this (feminine of šis)
+jūsų	pron	your, yours; of you (from jūs)
+patinka	verb	like, is pleasing (man patinka: I like; from patikti)
+laiko	noun	of time (from laikas); holds, keeps (from laikyti)
+oro	noun	of air, of weather (from oras); oro uostas: airport
+juos	pron	them (from jie)
+pasakė	verb	he, she, they said, told (from pasakyti)
+visą	pron	all, the whole (object form of visas)
+tada	adv	then
+kurios	pron	which, who; of which (feminine, from kuris)
+ko	pron	what, of what (from kas)
+jai	pron	to her, for her (from ji)
+tarp	prep	between, among
+kalbos	noun	of a language; languages (from kalba)
+tave	pron	you (object form of tu)
+tuo	pron	with that, by that (from tas)
+galite	verb	you can, you may (plural or polite, from galėti)
+dieną	noun	day (object form); during the day (from diena)
+pasaulio	noun	of the world, world's (from pasaulis)
+padaryti	verb	to do, to make (completed)
+pasakyti	verb	to say, to tell
+mums	pron	to us, for us (from mes)
+gana	adv	quite, rather; enough
+prašau	intj	please; you're welcome; I ask (from prašyti)
+šie	pron	these (plural of šis)
+šiaurės	noun	of the north, northern (from šiaurė)
+manęs	pron	me, of me (from aš)
+jiems	pron	to them, for them (from jie)
+daugelis	pron	many, most (people or things)
+galiu	verb	I can, I may (from galėti)
+jums	pron	to you, for you (plural or polite, from jūs)
+knygą	noun	book (object form of knyga)
+nežinau	verb	I don't know (from žinoti)
+kartą	noun	once, one time (from kartas)
+tėvas	noun	father
+nesu	verb	I am not (from būti)
+namo	adv	home, homewards; of a house (from namas)
+pasaulyje	noun	in the world (from pasaulis)
+geriau	adv	better (from gerai)
+buvau	verb	I was (from būti)
+tavęs	pron	you, of you (from tu)
+kuo	pron	with what, with whom; kuo … tuo: the … the (from kas)
+dvi	num	two (feminine of du)
+greitai	adv	quickly, fast; soon
+turėjo	verb	he, she, they had; had to (from turėti)
+tapo	verb	he, she, they became (from tapti)
+pavyzdžiui	adv	for example
+daryti	verb	to do, to make
+niekas	pron	nobody; nothing
+rasti	verb	to find
+labiau	adv	more (from labai)
+šiuo	pron	with this, at this (from šis); šiuo metu: now
+žino	verb	he, she, they know (from žinoti)
+darbo	noun	of work, work (from darbas)
+anksčiau	adv	earlier, before (from anksti)
+kol	conj	while, as long as; until
+šio	pron	of this (from šis)
+mokytis	verb	to learn, to study
+tiesiog	adv	simply, just; straight
+pakankamai	adv	enough, sufficiently
+padėti	verb	to help; to put, to place
+sakė	verb	he, she, they said (from sakyti)
+naktį	noun	at night; night (object form of naktis)
+kiti	pron	others, other (plural of kitas)
+kurio	pron	of which, whose (from kuris)
+turite	verb	you have; you must (plural or polite, from turėti)
+mokyklą	noun	school (object form of mokykla)
+automobilį	noun	car (object form of automobilis)
+kokia	pron	what, what kind of (feminine of koks)
+žinai	verb	you know (from žinoti)
+suprasti	verb	to understand
+vėliau	adv	later (from vėlai)
+kalbą	noun	language (object form of kalba)
+mažiau	adv	less, fewer (from mažai)
+gyvūnai	noun	animals (plural of gyvūnas)
+šalis	noun	country; side
+visų	pron	of all, everyone's (from visas)
+pagalbos	noun	of help, help (from pagalba)
+kurią	pron	which, whom (feminine object form of kuris)
+metus	noun	years; for a year (from metai)
+juo	pron	with him, with it (from jis)
+turime	verb	we have; we must (from turėti)
+kelias	noun	road, way; a few (feminine, from keli)
+virš	prep	above, over; more than
+kuriame	pron	in which (from kuris)
+norite	verb	you want (plural or polite, from norėti)
+esate	verb	you are (plural or polite, from būti)
+tiesą	noun	truth (object form of tiesa)
+norėčiau	verb	I would like (from norėti)
+toliau	adv	further, farther; next
+visai	adv	quite, completely, at all
+žmogus	noun	person, human being, man
+visus	pron	all, everyone (object form of visi)
+turėtų	verb	should; would have (he, she, they; from turėti)
+kuriose	pron	in which (feminine plural, from kuris)
+mieste	noun	in the city, in town (from miestas)
+alkanas	adj	hungry
+šalia	prep	next to, beside; nearby
+kalnų	noun	of the mountains (from kalnas)
+tikras	adj	real, true; sure, certain
+gera	adj	good (feminine of geras)
+koks	pron	what, what kind of
+manau	verb	I think (from manyti)
+pats	pron	self: himself, myself, yourself; the very; same
+miesto	noun	of the city, city's (from miestas)
+žinau	verb	I know (from žinoti)
+anglų	noun	English; of the English (anglų kalba: English)
+ilgai	adv	for a long time, long
+daro	verb	he, she, they do, make (from daryti)
+namuose	noun	at home; in the houses (from namas)
+tapti	verb	to become
+laiku	noun	on time; at a time (from laikas)
+gyvūnų	noun	of animals (from gyvūnas)
+galėjo	verb	he, she, they could (from galėti)
+pasiekti	verb	to reach; to achieve
+esame	verb	we are (from būti)
+didelis	adj	big, large; great
+draugų	noun	of friends (from draugas)
+pati	pron	self: herself, myself, yourself; the very; same
+manai	verb	you think (from manyti)
+karo	noun	of war, military (from karas)
+kartus	noun	times (tris kartus: three times; from kartas)
+dienos	noun	of the day; days (from diena)
+būdas	noun	way, manner; character (of a person)
+gyventojai	noun	residents, inhabitants (plural of gyventojas)
+mačiau	verb	I saw (from matyti)
+myliu	verb	I love (from mylėti)
+vaikus	noun	children (object form, from vaikas)
+ta	pron	that (feminine of tas)
+keletas	num	a few, several
+vyrai	noun	men; husbands (plural of vyras)
+jūros	noun	of the sea; seas (from jūra)
+vieno	num	of one (from vienas)
+kelių	noun	of a few (from keli); of the roads (from kelias)
+dėmesio	noun	attention! (from dėmesys)
+labiausiai	adv	most, most of all (from labai)
+žmonėms	noun	to people, for people (from žmogus)
+turbūt	adv	probably
+kam	pron	to whom, for whom; what for (from kas)
+laikas	noun	time
+pasaulį	noun	world (object form of pasaulis)
+rytų	noun	of the east, eastern (from rytai)
+galėtų	verb	he, she, they could (would be able to; from galėti)
+žmones	noun	people (object form, from žmogus)
+mažų	adj	of small (plural, from mažas)
+lengvai	adv	easily; lightly
+pasikalbėti	verb	to have a talk, to talk
+atsakyti	verb	to answer, to reply
+pasakiau	verb	I said, I told (from pasakyti)
+tavimi	pron	with you (from tu)
+mokykloje	noun	at school (from mokykla)
+namą	noun	house (object form of namas)
+mus	pron	us (from mes)
+laukti	verb	to wait (for); to expect
+gal	adv	maybe, perhaps
+mirė	verb	he, she, they died (from mirti)
+katės	noun	cat's, of the cat; cats (from katė)
+gyvenimas	noun	life
+sunkiai	adv	hard, with difficulty; heavily
+patikėti	verb	to believe; to entrust
+kelią	noun	way, road (object form of kelias)
+gavo	verb	he, she, they got, received (from gauti)
+gauti	verb	to get, to receive
+namų	noun	of home, of the houses (from namas)
+kalbų	noun	of languages (from kalba)
+metais	noun	in the year (kitais metais: next year; from metai)
+moterys	noun	women (plural of moteris)
+atlikti	verb	to carry out, to perform, to do
+pačios	pron	same, very; themselves (feminine, from pati)
+komanda	noun	team; command
+ispanų	noun	Spanish; of the Spanish (ispanų kalba: Spanish)
+esančios	verb	being, that are (feminine, from būti)
+panašiai	adv	similarly, alike
+jūrų	noun	of the seas, naval, marine (from jūra)
+mažiausiai	adv	at least; least (from mažai)
+paukščių	noun	of birds (from paukštis)
+štai	particle	here is, there is; look
+prancūzų	noun	French; of the French (prancūzų kalba: French)
+paliko	verb	he, she, they left (from palikti)
+ja	pron	with her, by her (from ji)
+seniai	adv	long ago, for a long time
+šuo	noun	dog
+kalbu	verb	I speak (from kalbėti)
+pasakyk	verb	tell!, say! (from pasakyti)
+kalbėjo	verb	he, she, they spoke, talked (from kalbėti)
+jus	pron	you (object form of jūs)
+išmokti	verb	to learn (and know)
+sako	verb	he, she, they say (from sakyti)
+knygų	noun	of books (from knyga)
+žaisti	verb	to play (a game)
+duris	noun	door (object form of durys)
+mirti	verb	to die
+automobiliu	noun	by car (from automobilis)
+vienos	num	of one; alone (feminine, from vienas)
+baigė	verb	he, she, they finished (from baigti)
+vyrų	noun	of men, men's (from vyras)
+kurias	pron	which, whom (feminine plural object, from kuris)
+jame	pron	in him, in it (from jis)
+jas	pron	them (feminine, from jos)
+visame	pron	in all, in the whole (from visas)
+karą	noun	war (object form of karas)
+skirti	verb	to assign, to devote; to distinguish; meant for
+esant	verb	when there is, being (from būti)
+tautos	noun	of the nation; nations (from tauta)
+siūlo	verb	he, she, they offer, suggest (from siūlyti)
+teisus	adj	right (about something)
+nesuprantu	verb	I don't understand (from suprasti)
+mumis	pron	with us, by us (from mes)
+duok	verb	give! (from duoti)
+graži	adj	beautiful (feminine of gražus)
+matyti	verb	to see
+aplankyti	verb	to visit
+tie	pron	those (plural of tas)
+pasakei	verb	you said, you told (from pasakyti)
+istorija	noun	story; history
+policija	noun	police
+kates	noun	cats (object form, from katė)
+visos	pron	all (feminine plural, from visas)
+arbatos	noun	of tea, tea (from arbata)
+buvęs	adj	former; having been (from būti)
+energijos	noun	of energy (from energija)
+vasarą	noun	in summer; summer (object form of vasara)
+visa	pron	all, the whole (feminine of visas)
+daugybė	noun	a great many, lots
+vos	adv	hardly, barely; as soon as
+upę	noun	river (object form of upė)
+žinomas	adj	known, well-known, famous
+esanti	verb	being, that is (feminine, from būti)
+kultūros	noun	of culture; cultures (from kultūra)
+sporto	noun	of sport, sports (from sportas)
+pradeda	verb	he, she, they begin (from pradėti)
+kuria	verb	creates, create (from kurti); by which (from kuris)
+dažniausiai	adv	most often, mostly (from dažnai)
+norėjo	verb	he, she, they wanted (from norėti)
+valgo	verb	he, she, they eat (from valgyti)
+eik	verb	go! (from eiti)
+myli	verb	loves, love (you, he, she, they; from mylėti)
+šito	pron	of this, this (from šitas)
+visas	pron	all, the whole
+atėjo	verb	he, she, they came (from ateiti)
+maniau	verb	I thought (from manyti)
+tuoj	adv	soon, right away (tuoj pat: immediately)
+mašina	noun	car; machine
+berniukas	noun	boy
+dienas	noun	days (object form, from diena)
+rūkyti	verb	to smoke
+diena	noun	day
+išskyrus	prep	except
+alkana	adj	hungry (feminine of alkanas)
+kartas	noun	time, occasion (pirmas kartas: the first time)
+katę	noun	cat (object form of katė)
+žodžio	noun	of a word (from žodis)
+upės	noun	of the river; rivers (from upė)
+atsiprašau	intj	excuse me, I'm sorry
+norėtum	verb	you would like (from norėti)
+namus	noun	home; houses (object form, from namas)
+paukščiai	noun	birds (plural of paukštis)
+geri	adj	good (plural of geras); you drink (from gerti)
+būkite	verb	be! (plural or polite, from būti)
+anksti	adv	early
+žiemą	noun	in winter; winter (object form of žiema)
+lyg	conj	as if, like
+policijai	noun	to the police (from policija)
+atsisėsti	verb	to sit down
+sniego	noun	of snow, snow (from sniegas)
+vykti	verb	to go, to travel; to take place, to happen
+gavai	verb	you got, you received (from gauti)
+kalno	noun	of the mountain, of the hill (from kalnas)
+kaina	noun	price, cost
+parko	noun	of the park (from parkas)
+kalbomis	noun	in languages (from kalba)
+atrado	verb	he, she, they discovered (from atrasti)
+daugiausiai	adv	most; mostly; at most (from daug)
+vokiečių	noun	German; of the Germans (vokiečių kalba: German)
+šiol	adv	now (only in iki šiol: until now; nuo šiol: from now on)
+vandenį	noun	water (object form of vanduo)
+moterų	noun	of women, women's (from moteris)
+greičiausiai	adv	most likely; fastest (from greitai)
+rugpjūčio	noun	of August (from rugpjūtis)
+britų	noun	British; of the British (from britas)
+žmogaus	noun	person's, human (from žmogus)
+manimi	pron	with me, by me (from aš)
+kavos	noun	of coffee, coffee (from kava)
+jumis	pron	with you (plural or polite, from jūs)
+kalbi	verb	you speak (from kalbėti)
+tėvai	noun	parents; fathers (plural of tėvas)
+ateis	verb	he, she, they will come (from ateiti)
+matei	verb	you saw (from matyti)
+šunį	noun	dog (object form of šuo)
+greičiau	adv	faster, sooner; rather (from greitai)
+žaidžia	verb	he, she, they play (from žaisti)
+šitas	pron	this, this one
+draugai	noun	friends (plural of draugas)
+žinote	verb	you know (plural or polite, from žinoti)
+knygos	noun	of the book; books (from knyga)
+matėte	verb	you saw (plural or polite, from matyti)
+einame	verb	we go, we are going (from eiti)
+žodžiai	noun	words (plural of žodis)
+lengviau	adv	more easily, easier (from lengvai)
+būčiau	verb	I would be (from būti)
+kelio	noun	of the road, way (from kelias)
+galėčiau	verb	I could (would be able to; from galėti)
+motiną	noun	mother (object form of motina)
+liko	verb	he, she, they stayed; was left (from likti)
+žodžių	noun	of words (from žodis)
+matai	verb	you see (from matyti)
+žiemos	noun	of winter, winter (from žiema)
+tampa	verb	he, she, they become (from tapti)
+nerūpi	verb	doesn't matter (man nerūpi: I don't care; from rūpėti)
+centre	noun	in the centre (from centras)
+veikti	verb	to work, to function; to do, to act
+mokėti	verb	to pay; to know how, can
+banko	noun	of the bank, bank (from bankas)
+tų	pron	of those (from tas)
+meno	noun	of art, art (from menas)
+karas	noun	war
+keli	num	a few, several
+uostą	noun	port, harbour (object form of uostas)
+laikomas	verb	considered; being kept, held (from laikyti)
+keliaujant	verb	while travelling (from keliauti)
+gyvūnus	noun	animals (object form, from gyvūnas)
+vakarus	noun	the west; evenings (object form, from vakarai)
+juda	verb	he, she, it, they move (from judėti)
+pateikti	verb	to present, to submit, to provide
+pagrindinis	adj	main, principal, basic
+sumažinti	verb	to reduce
+pakeisti	verb	to change, to replace
+kultūrą	noun	culture (object form of kultūra)
+norėjau	verb	I wanted (from norėti)
+galime	verb	we can, we may (from galėti)
+sakiau	verb	I said, I told (from sakyti)
+mergina	noun	girl, young woman; girlfriend
+katinas	noun	cat, tomcat
+nekenčia	verb	he, she, they hate (from nekęsti)
+supratau	verb	I understood (from suprasti)
+sveiki	intj	hello (to several people, or polite); healthy
+turėčiau	verb	I should; I would have (from turėti)
+būsiu	verb	I will be (from būti)
+bijo	verb	he, she, they fear, are afraid (from bijoti)
+galėtum	verb	you could (would be able to; from galėti)
+suprantu	verb	I understand (from suprasti)
+nekenčiu	verb	I hate (from nekęsti)
+rašo	verb	he, she, they write (from rašyti)
+pinigai	noun	money
+akis	noun	eye; eyes (object form)
+gero	adj	of good, good (from geras)
+žodis	noun	word
+skaito	verb	he, she, they read (from skaityti)
+rado	verb	he, she, they found (from rasti)
+sakau	verb	I say, I am saying (from sakyti)
+žaidimas	noun	game; playing
+sėdi	verb	he, she, they sit (from sėdėti)
+pas	prep	at, to (someone's place); with
+tarsi	conj	as if, like
+sužinoti	verb	to find out, to learn
+ateina	verb	he, she, they come (from ateiti)
+mokyklos	noun	of the school; schools (from mokykla)
+maži	adj	small, little (plural of mažas)
+vienu	num	with one, by one (from vienas)
+mažą	adj	small, little (object form of mažas)
+omenyje	noun	in mind (turėti omenyje: to mean; from omuo)
+gale	noun	at the end (from galas)
+rankomis	noun	with hands, by hand (from ranka)
+link	prep	towards
+asmuo	noun	person
+gaminti	verb	to make, to produce; to cook
+dingo	verb	he, she, they disappeared (from dingti)
+meilės	noun	of love, love (from meilė)
+formą	noun	form, shape (object form of forma)
+gerokai	adv	considerably, much
+vakarų	noun	of the west, western (from vakarai)
+būdavo	verb	used to be (from būti)
+asmenų	noun	of persons, of people (from asmuo)
+formos	noun	of the form, shape; forms (from forma)
+priešais	prep	in front of, opposite
+pirmasis	adj	the first (from pirmas)
+kompiuterių	noun	of computers (from kompiuteris)
+turintis	verb	having, who has (from turėti)
+tarnyba	noun	service, office; job
+geriausiai	adv	best (from gerai)
+esantis	verb	being, that is (from būti)
+asmenys	noun	persons, people (plural of asmuo)
+vasaros	noun	of summer, summer (from vasara)
+galėsite	verb	you will be able to (plural or polite, from galėti)
+variantas	noun	option, version, variant
+skirtumų	noun	of differences (from skirtumas)
+pirma	adv	first, firstly; first (feminine of pirmas)
+saugu	adj	safe, it is safe (from saugus)
+katalonų	noun	Catalan; of the Catalans (katalonų kalba: Catalan)
+įdomu	adj	interesting, it is interesting; I wonder (from įdomus)
+eina	verb	he, she, they go (from eiti)
+šita	pron	this, this one (feminine of šitas)
+buvai	verb	you were (from būti)
+turėjau	verb	I had; I had to (from turėti)
+patiko	verb	liked, was pleasing (man patiko: I liked; from patikti)
+radau	verb	I found (from rasti)
+tuos	pron	those (object form, from tas)
+blogo	adj	of bad, bad (from blogas)
+žiūrėk	verb	look! (from žiūrėti)
+nustoti	verb	to stop (doing something)
+draugais	noun	with friends, as friends (from draugas)
+atidarė	verb	he, she, they opened (from atidaryti)
+eini	verb	you go, you are going (from eiti)
+būtum	verb	you would be (from būti)
+name	noun	in the house (from namas)
+plaukai	noun	hair (on the head)
+vienam	num	to one, for one; alone (from vienas)
+padėkite	verb	help!; put! (plural or polite, from padėti)
+paukštis	noun	bird
+geria	verb	he, she, they drink (from gerti)
+likti	verb	to stay, to remain, to be left
+viso	pron	of all (iš viso: in total; from visas)
+ieškoti	verb	to look for, to search
+atsakė	verb	he, she, they answered (from atsakyti)
+akių	noun	of the eyes, eye (from akis)
+namai	noun	home; houses (plural of namas)
+autobusu	noun	by bus (from autobusas)
+palaukti	verb	to wait (a while)
+norėtų	verb	he, she, they would like (from norėti)
+žinome	verb	we know (from žinoti)
+knygoje	noun	in the book (from knyga)
+žmogui	noun	to a person, for a person (from žmogus)
+dainavo	verb	he, she, they sang (from dainuoti)
+mirties	noun	of death, death (from mirtis)
+laikytis	verb	to keep to, to follow (a rule); to hold on
+tariant	verb	saying (kitaip tariant: in other words; from tarti)
+jūroje	noun	in the sea, at sea (from jūra)
+tinka	verb	he, she, it, they suit, fit (from tikti)
+prancūzai	noun	the French, French people (plural of prancūzas)
+būk	verb	be! (from būti)
+uosto	noun	of the port; oro uosto: of the airport (from uostas)
+kelyje	noun	on the road, on the way (from kelias)
+pastebėjo	verb	he, she, they noticed (from pastebėti)
+palikti	verb	to leave (something or someone)
+kiekviena	pron	each, every (feminine of kiekvienas)
+amerikiečių	noun	of Americans, American (from amerikietis)
+literatūros	noun	of literature, literary (from literatūra)
+įvykio	noun	of the event, of the incident (from įvykis)
+partijos	noun	of the party; parties (political; from partija)
+turto	noun	of property, of wealth (from turtas)
+parkas	noun	park
+valstijos	noun	of the state; states (as in the USA; from valstija)
+taps	verb	he, she, it, they will become (from tapti)
+pora	noun	pair, couple
+kurti	verb	to create, to build; to light (a fire)
+vadovas	noun	leader, head, manager; guidebook
+sudaryti	verb	to make up, to form; to draw up
+esančią	verb	being, that is (feminine object form, from būti)
+kelis	num	a few, several (object form of keli); knee
+netrukus	adv	soon, shortly
+energija	noun	energy
+jėga	noun	force, power, strength
+nedaug	adv	not much, not many, few
+įvykiai	noun	events (plural of įvykis)
+valdyti	verb	to control, to manage; to rule
+metro	noun	underground, metro; of a metre (from metras)
+audros	noun	of the storm; storms (from audra)
+įvertinti	verb	to assess, to evaluate; to appreciate
+garsus	adj	famous; loud; sounds (object form, from garsas)
+rezultatus	noun	results (object form, from rezultatas)
+pereiti	verb	to cross; to pass, to switch (to)
+kieme	noun	in the yard (from kiemas)
+jungia	verb	he, she, it, they connect, join (from jungti)
+juose	pron	in them (from jie)
+skaičių	noun	number (object form); of numbers (from skaičius)
+kuriomis	pron	with which, by which (feminine plural, from kuris)
+atvejais	noun	in cases (from atvejis)
+turėtumėte	verb	you should; you would have (plural or polite, from turėti)
+terminas	noun	term (word); deadline
+matau	verb	I see (from matyti)
+durų	noun	of the door, door (from durys)
+einu	verb	I go, I am going (from eiti)
+davė	verb	he, she, they gave (from duoti)
+gražią	adj	beautiful (feminine object form of gražus)
+šunis	noun	dogs (object form, from šuo)
+šunų	noun	of dogs (from šuo)
+žodžius	noun	words (object form, from žodis)
+tame	pron	in that (from tas)
+turėtum	verb	you should; you would have (from turėti)
+kieno	pron	whose
+kaltas	adj	guilty, to blame; chisel
+daryk	verb	do!, make! (from daryti)
+suprato	verb	he, she, they understood (from suprasti)
+karto	noun	of a time, time (iš karto: at once; from kartas)
+buvome	verb	we were (from būti)
+ranką	noun	hand, arm (object form of ranka)
+bloga	adj	bad (feminine of blogas)
+šunys	noun	dogs (plural of šuo)
+sakant	verb	saying (tiesą sakant: to tell the truth; from sakyti)
+matote	verb	you see (plural or polite, from matyti)
+būsi	verb	you will be (from būti)
+darai	verb	you do, you make (from daryti)
+arbatą	noun	tea (object form of arbata)
+gėlių	noun	of flowers (from gėlė)
+lijo	verb	it rained (from lyti)
+suvalgė	verb	he, she, they ate (up) (from suvalgyti)
+moko	verb	he, she, they teach (from mokyti)
+gavau	verb	I got, I received (from gauti)
+vedęs	adj	married (of a man)
+širdies	noun	of the heart (from širdis)
+aukštas	adj	tall, high; floor, storey
+aišku	adj	clear, it is clear; of course (from aiškus)
+blogas	adj	bad
+akys	noun	eyes (plural of akis)
+pažinti	verb	to know, to get to know
+kraujo	noun	of blood, blood (from kraujas)
+minutę	noun	for a minute; minute (object form of minutė)
+picą	noun	pizza (object form of pica)
+banke	noun	in the bank, at the bank (from bankas)
+laikaisi	verb	kaip laikaisi?: how are you? (from laikytis)
+patarė	verb	he, she, they advised (from patarti)
+supras	verb	he, she, they will understand (from suprasti)
+tuščia	adj	empty (feminine of tuščias)
+vaikščioti	verb	to walk, to stroll
+skrenda	verb	he, she, it, they fly (from skristi)
+gatvę	noun	street (object form of gatvė)
+paukščius	noun	birds (object form, from paukštis)
+vieni	pron	alone; some, only (plural of vienas)
+neblogai	adv	not bad, fairly well
+gerą	adj	good (object form of geras)
+ateinu	verb	I come, I am coming (from ateiti)
+daviau	verb	I gave (from duoti)
+žodį	noun	word (object form of žodis)
+auksas	noun	gold
+laikė	verb	he, she, they held, kept; considered (from laikyti)
+daiktus	noun	things (object form, from daiktas)
+ryšys	noun	connection, link; relationship
+galvos	noun	of the head; heads (from galva); will think (from galvoti)
+tiems	pron	to those, for those (from tas)
+ekonomika	noun	economy; economics
+ežero	noun	of the lake (from ežeras)
+ponas	noun	Mr, sir; gentleman
+žvaigždžių	noun	of stars (from žvaigždė)
+bažnyčia	noun	church
+supranta	verb	he, she, they understand (from suprasti)
+trūkumas	noun	lack, shortage; flaw, drawback
+maudytis	verb	to swim, to bathe
+uždarytas	adj	closed, shut (from uždaryti)
+ministro	noun	of the minister (from ministras)
+neseniai	adv	recently
+vakaro	noun	of the evening, evening (from vakaras)
+joje	pron	in her, in it (from ji)
+dangų	noun	sky (object form of dangus)
+asmenims	noun	to persons, for people (from asmuo)
+narys	noun	member
+avarija	noun	accident, crash
+esantį	verb	being, that is (object form, from būti)
+esančius	verb	being, that are (object form, from būti)
+ugnikalnio	noun	of the volcano (from ugnikalnis)
+žvaigždės	noun	of the star; stars (from žvaigždė)
+mažesni	adj	smaller (plural, from mažas)
+lotynų	adj	Latin (lotynų kalba: Latin)
+kare	noun	in the war (from karas)
+santykis	noun	relationship, relation; ratio
+bėgant	verb	running; passing (laikui bėgant: with time; from bėgti)
+miestu	noun	as a city, with the city (from miestas)
+turėsite	verb	you will have; you will have to (polite or plural)
+išlaikyti	verb	to keep, to maintain; to pass (an exam)
+srautą	noun	flow, stream (object form of srautas)
+kūno	noun	of the body, body (from kūnas)
+branduolys	noun	nucleus, core; kernel
+medžiaga	noun	material, substance; fabric
+tautų	noun	of nations, of peoples (from tauta)
+turint	verb	having, if one has (from turėti)
+gautų	verb	he, she, they would get (from gauti)
+valdžia	noun	government, authorities; power
+aplinka	noun	environment, surroundings
+esančiame	verb	being in, located in (from būti)
+keliai	noun	roads, ways (plural of kelias); knees (from kelis)
+esantys	verb	being, that are (from būti)
+maža	adj	small, little (feminine of mažas)
+vaistų	noun	of medicine, of drugs (from vaistas)
+varžybos	noun	competition, contest, match
+bombos	noun	bombs; of the bomb (from bomba)
+mažesnių	adj	of smaller (plural, from mažas)
+upių	noun	of rivers (from upė)
+pluta	noun	crust
+parkus	noun	parks (object form, from parkas)
+šitie	pron	these (plural of šitas)
+laukia	verb	he, she, they wait (from laukti)
+eisiu	verb	I will go (from eiti)
+išspręsti	verb	to solve, to resolve
+laukiau	verb	I waited (from laukti)
+motinai	noun	to mother, for mother (from motina)
+supranti	verb	you understand (from suprasti)
+būsime	verb	we will be (from būti)
+aiškiai	adv	clearly
+atleisti	verb	to forgive; to dismiss, to fire
+duoną	noun	bread (object form of duona)
+būtinai	adv	certainly, without fail, definitely
+malonu	adj	nice, it is pleasant (from malonus)
+parke	noun	in the park (from parkas)
+knygas	noun	books (object form, from knyga)
+raudona	adj	red (feminine of raudonas)
+privalo	verb	he, she, they must (from privalėti)
+sakai	verb	you say (from sakyti)
+radai	verb	you found (from rasti)
+kaimo	noun	of the village, rural (from kaimas)
+seserį	noun	sister (object form of sesuo)
+tėvų	noun	of the parents, parents' (from tėvas)
+katei	noun	to the cat, for the cat (from katė)
+turėsi	verb	you will have; you will have to (from turėti)
+tuomet	adv	then, at that time
+turės	verb	he, she, they will have; will have to (from turėti)
+žodyną	noun	dictionary (object form of žodynas)
+mesti	verb	to throw; to quit (mesti rūkyti: to quit smoking)
+kompiuteriu	noun	with a computer, by computer (from kompiuteris)
+kompiuterio	noun	of the computer (from kompiuteris)
+moterimi	noun	with a woman (from moteris)
+kačių	noun	of cats (from katė)
+radome	verb	we found (from rasti)
+debesis	noun	cloud; clouds (object form)
+jais	pron	with them, by them (from jie)
+nužudyti	verb	to kill, to murder
+kalta	adj	guilty, to blame (feminine of kaltas)
+nakties	noun	of the night; labos nakties: good night (from naktis)
+norėjai	verb	you wanted (from norėti)
+minutes	noun	minutes (object form, from minutė)
+žinojo	verb	he, she, they knew (from žinoti)
+palauksiu	verb	I will wait (from palaukti)
+ėjo	verb	he, she, they went, walked (from eiti)
+vaiko	noun	of the child, child's (from vaikas)
+rankas	noun	hands, arms (object form, from ranka)
+arklio	noun	of the horse (from arklys)
+teka	verb	it flows, they flow; runs (from tekėti)
+gražesnė	adj	more beautiful (feminine, from gražus)
+daktarė	noun	doctor (woman)
+sapnų	noun	of dreams (from sapnas)
+mirs	verb	he, she, they will die (from mirti)
+mato	verb	he, she, they see (from matyti)
+grojo	verb	he, she, they played (music; from groti)
+keisti	verb	to change, to exchange; strange (plural of keistas)
+įvykių	noun	of events (from įvykis)
+svajonių	noun	of dreams (wishes; from svajonė)
+rezultatu	noun	with the result (from rezultatas)
+puslapyje	noun	on the page (from puslapis)
+kompiuterį	noun	computer (object form of kompiuteris)
+ėda	verb	he, she, they eat (of animals; from ėsti)
+lankyti	verb	to visit; to attend
+sveika	adj	healthy (feminine of sveikas); hello (to a woman)
+laikus	noun	times (object form, from laikas)
+šoko	verb	he, she, they danced; jumped (from šokti)
+ponia	noun	Mrs, madam; lady
+plotas	noun	area
+joks	pron	no, not any
+vandeniu	noun	with water (from vanduo)
+mėnulyje	noun	on the moon (from mėnulis)
+rezultatą	noun	result (object form of rezultatas)
+tema	noun	topic, subject, theme
+siekti	verb	to seek, to aim for; to reach
+valstybę	noun	state, country (object form of valstybė)
+atskleisti	verb	to reveal, to disclose
+žala	noun	damage, harm
+skrydis	noun	flight
+pėsčiomis	adv	on foot
+leistis	verb	to go down, to descend; to set off
+olimpinis	adj	Olympic
+šakas	noun	branches (object form, from šaka)
+mirčių	noun	of deaths (from mirtis)
+daliai	noun	to a part, for a part (from dalis)
+atstovė	noun	representative (woman)
+balsų	noun	of votes; of voices (from balsas)
+gyvūnais	noun	with animals (from gyvūnas)
+centro	noun	of the centre, central (from centras)
+pačiūžos	noun	skates, ice skates (plural of pačiūža)
+tipas	noun	type, kind
+stebėjo	verb	he, she, they watched, observed (from stebėti)
+karui	noun	to the war, for the war (from karas)
+jūrą	noun	sea (object form of jūra)
+daiktų	noun	of things (from daiktas)
+pietvakarių	noun	of the southwest, southwestern (from pietvakariai)
+skaičiaus	noun	of the number (from skaičius)
+mažesnė	adj	smaller (feminine, from mažas)
+neleisti	verb	not to allow, to forbid
+skirtas	adj	intended for, meant for (from skirti)
+dalių	noun	of parts (from dalis)
+baimė	noun	fear
+dienų	noun	of days (from diena)
+pagrindas	noun	basis, foundation, base
+kūną	noun	body (object form of kūnas)
+procentai	noun	per cent; percentages (plural of procentas)
+lieka	verb	he, she, it, they stay, remain (from likti)
+kompiuterius	noun	computers (object form, from kompiuteris)
+zonose	noun	in zones (from zona)
+tvarka	noun	order; procedure
+padėtis	noun	situation; position
+kopti	verb	to climb
+nedidelis	adj	small, not large
+mažesnės	adj	smaller; of a smaller (feminine, from mažas)
+rinktis	verb	to choose; to gather
+keliaujate	verb	you travel (plural or polite, from keliauti)
+praleisti	verb	to spend (time); to miss, to skip
+esančių	verb	of those being, located (from būti)
+kalnus	noun	mountains (object form, from kalnas)
+keliuose	noun	on the roads (from kelias)
+paleisti	verb	to release, to let go; to launch
+žmonėmis	noun	with people (from žmogus)
+keliais	noun	by roads, on roads (from kelias)
+esančio	verb	of the one being, located (from būti)
+minutės	noun	minutes; of a minute (from minutė)
+antra	adj	second (feminine of antras); secondly
+programa	noun	programme, program
+moterims	noun	to women, for women (from moteris)
+įveikti	verb	to overcome, to defeat
+skirtumai	noun	differences (plural of skirtumas)
+sėdint	verb	while sitting (from sėdėti)
+gautas	adj	received, obtained (from gauti)
+vyrams	noun	to men, for men (from vyras)
+sugadinti	verb	to spoil, to damage
+pašalinti	verb	to remove, to eliminate
+vilkų	noun	of wolves (from vilkas)
+pasiekiamas	adj	reachable, accessible, available
+kelius	noun	roads; knees (object form, from kelias and kelis)
+vartoja	verb	he, she, they use (from vartoti)
+senosios	adj	the old (feminine; from senas)
+rašymas	noun	writing
+auditorija	noun	audience; lecture room
+portugalų	noun	Portuguese; of the Portuguese (from portugalas)
+kultūrų	noun	of cultures (from kultūra)
+draugė	noun	friend (woman); girlfriend
+patarimo	noun	of advice, advice (from patarimas)
+medžio	noun	of the tree; of wood (from medis)
+brolį	noun	brother (object form of brolis)
+eilė	noun	queue, line, row; turn
+abejoju	verb	I doubt (from abejoti)
+auga	verb	he, she, it, they grow (from augti)
+eisi	verb	you will go (from eiti)
+amžinai	adv	forever, eternally
+eikite	verb	go! (plural or polite, from eiti)
+vesti	verb	to lead; to marry (of a man)
+juoda	adj	black (feminine of juodas)
+drauge	adv	together; friend! (addressing someone; from draugas)
+galėsiu	verb	I will be able to (from galėti)
+valgau	verb	I eat (from valgyti)
+turėsiu	verb	I will have; I will have to (from turėti)
+sėdėjo	verb	he, she, they sat (from sėdėti)
+įdomi	adj	interesting (feminine of įdomus)
+atidaryk	verb	open! (from atidaryti)
+lis	verb	it will rain (from lyti)
+laikrodis	noun	clock, watch
+žuvis	noun	fish
+kažkoks	pron	some, some kind of
+tėvo	noun	of father, father's (from tėvas)
+sakei	verb	you said (from sakyti)
+draugo	noun	of a friend, friend's (from draugas)
+šuns	noun	of a dog, dog's (from šuo)
+metas	noun	time, period
+norime	verb	we want (from norėti)
+senelis	noun	grandfather; old man
+keltis	verb	to get up, to rise
+šneka	verb	he, she, they talk (from šnekėti); speech
+vandenyje	noun	in the water (from vanduo)
+kapitonas	noun	captain
+darysiu	verb	I will do, I will make (from daryti)
+liūtas	noun	lion
+gyvas	adj	alive, living
+rūšis	noun	kind, sort; species
+judėjimas	noun	movement; traffic
+abu	noun	-

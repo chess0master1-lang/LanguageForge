@@ -1,0 +1,835 @@
+# sw: the most frequent core words whose merged dictionary meaning led with a rare, wrong or grammatical-jargon sense. Model-assisted for LanguageForge,
+# awaiting native-speaker review. These replace the dictionary entries for the listed words only.
+ya	prep	of (classes 9, 4 and 6)
+wa	prep	of (classes 1, 2, 3 and 11)
+kwa	prep	for, to; by, with (means); at (someone's place)
+ni	verb	is, are, am (present of kuwa "to be", all persons)
+za	prep	of (classes 10 and 11 plural)
+la	prep	of (class 5); no (formal answer)
+kuwa	verb	to be, to become; that (after say, know, think)
+cha	prep	of (class 7)
+kwenye	prep	at, in, on, to (a place)
+wakati	noun	time, period; when, while
+vya	prep	of (class 8)
+sana	adv	very, very much; a lot
+watu	noun	people (plural of mtu)
+nyingi	adj	many, much (classes 9 and 10, from -ingi)
+yake	det	his, her, its (classes 9, 4 and 6, from -ake)
+hivyo	adv	so, thus, like that; those (class 8)
+moja	num	one
+mara	noun	time, occasion (mara moja: once, at once); times
+hiyo	det	that, that one already mentioned (class 9); those (class 4)
+hii	det	this (class 9); these (class 4)
+ambayo	pron	which, that (relative, classes 9, 4 and 6)
+juu	adv	up, above, on top; juu ya: on, about
+kawaida	adj	usual, normal, ordinary; usually; custom
+sababu	noun	reason, cause; kwa sababu: because
+kati	prep	between, among (kati ya); middle
+kuna	verb	there is, there are
+hata	adv	even; not even (with a negative)
+hali	noun	condition, state, situation
+wake	det	his, her, its (classes 1, 2, 3 and 11, from -ake)
+alikuwa	verb	he or she was (from kuwa)
+siku	noun	day
+kubwa	adj	big, large, great (classes 9, 10 and 5)
+ndani	adv	inside, in; ndani ya: inside, within
+baada	prep	after (baada ya)
+mnamo	prep	in, on (before a date or year)
+miaka	noun	years (plural of mwaka)
+ambao	pron	who, which, that (relative, classes 2, 3 and 11)
+kufanya	verb	to do, to make (from -fanya)
+yako	det	your (one person; classes 9, 4 and 6, from -ako)
+saa	noun	hour, o'clock; clock, watch
+kwanza	adv	first, at first; -a kwanza: first
+ikiwa	conj	if
+mwa	prep	of (inside or beside a place, class 18)
+yangu	det	my (classes 9, 4 and 6, from -angu)
+mahali	noun	place
+muda	noun	time, period, length of time
+unaweza	verb	you can (one person, from -weza)
+huko	adv	there, over there
+wengi	adj	many (people, class 2, from -ingi)
+huwa	verb	usually is or are; usually (habit, from kuwa)
+yao	det	their (classes 9, 4 and 6, from -ao)
+eneo	noun	area, region
+huo	det	that, that one already mentioned (classes 3 and 11)
+si	verb	is not, are not, am not (negative of ni)
+wao	pron	they, them; their (classes 1, 2, 3 and 11)
+hakuna	verb	there is no, there are no; there is none
+kupata	verb	to get, to obtain, to find (from -pata)
+mbili	num	two (classes 9 and 10 and in counting)
+nje	adv	outside, out
+kitu	noun	thing, something
+baadhi	noun	some (baadhi ya: some of)
+kabla	prep	before (kabla ya)
+mpya	adj	new (classes 1, 3, 9, 10 and 11, from -pya)
+bora	adj	better, best; excellent
+vile	adv	that way, thus; kama vile: such as; those (class 8)
+hilo	det	that, that one already mentioned (class 5)
+huu	det	this (classes 3 and 11)
+nguvu	noun	strength, power, force
+mbaya	adj	bad (classes 1, 3, 9, 10 and 11, from -baya)
+kaskazini	noun	north
+alisema	verb	he or she said (from -sema)
+wengine	adj	others, other people; some people (class 2, from -ingine)
+wangu	det	my (classes 1, 2, 3 and 11, from -angu)
+watoto	noun	children (plural of mtoto)
+mkubwa	adj	big, large, great; elder (classes 1, 3 and 11, from -kubwa)
+inaweza	verb	it can, it may (class 9); they can (class 4) (from -weza)
+ina	verb	it has (class 9); they have (class 4)
+wako	det	your (one person; classes 1, 2, 3 and 11, from -ako)
+kusini	noun	south
+mwingine	adj	another, other (classes 1, 3 and 11, from -ingine)
+maeneo	noun	areas, regions (plural of eneo)
+nini	pron	what?; kwa nini: why?
+kadhaa	adj	several, a number of
+nyingine	adj	another, other, others (classes 9 and 10, from -ingine)
+zote	adj	all (class 10, from -ote)
+usiku	noun	night; at night
+ambazo	pron	which, that (relative, class 10)
+yeye	pron	he, she; him, her
+sio	verb	is not, are not
+sawa	adj	same, equal; right, OK
+kidogo	adv	a little, a bit; small (class 7, from -dogo)
+mengi	adj	many, much; many things (class 6, from -ingi)
+upande	noun	side, direction
+yote	adj	all, the whole (classes 4, 6 and 9, from -ote)
+ndogo	adj	small, little (classes 9 and 10, from -dogo)
+wanyama	noun	animals (plural of mnyama)
+hizi	det	these (class 10)
+fulani	adj	certain, particular; so-and-so
+tena	adv	again; any more (with a negative)
+dunia	noun	world, earth
+kuu	adj	main, chief, great
+vitu	noun	things (plural of kitu)
+walikuwa	verb	they were (people, from kuwa)
+yenye	adj	having, with (classes 9, 4 and 6, from -enye)
+kutumia	verb	to use; to spend (from -tumia)
+mambo	noun	things, matters, affairs (plural of jambo); hi! (slang)
+ana	verb	he or she has (from kuwa na)
+kweli	adj	true; truly, really; truth
+kupitia	prep	through, by way of, via (from -pitia)
+zao	det	their (class 10, from -ao)
+huku	conj	while; here, around here (class 17)
+nafasi	noun	chance, opportunity; space, room; position
+meli	noun	ship
+wote	adj	all, everyone (classes 1, 2, 3 and 11, from -ote)
+mmoja	num	one (person, or class 3 noun)
+hivi	adv	like this, thus; these (class 8); hivi karibuni: recently
+wanaweza	verb	they can (people, from -weza)
+mkuu	adj	main, chief, great; head, leader
+nyumbani	noun	at home, home (from nyumba)
+hapo	adv	there, at that place; then
+vizuri	adv	well; good, nice (class 8, from -zuri)
+huyo	det	that person, that one already mentioned (class 1)
+bwana	noun	Mr, sir; gentleman; lord, master; husband
+hapa	adv	here
+hili	det	this (class 5)
+wenye	adj	having, with (people; classes 2, 3 and 11, from -enye)
+ambapo	conj	where, when (relative, place or time)
+mwezi	noun	month; moon
+shida	noun	problem, difficulty, trouble
+zamani	adv	long ago, in the past; -a zamani: old, former
+bidhaa	noun	goods, product, merchandise
+jinsi	noun	how, the way (jinsi ya: how to)
+mapema	adv	early
+kwani	conj	because, for; why? (opening a question)
+moto	noun	fire; heat; hot (of things)
+kusafiri	verb	to travel (from -safiri)
+pesa	noun	money
+lake	det	his, her, its (class 5, from -ake)
+haraka	adv	quickly, fast; hurry, haste
+tabia	noun	behaviour, habit; character
+dhidi	prep	against (dhidi ya)
+yoyote	adj	any, whichever (classes 9, 4 and 6)
+una	verb	you have (one person); it has (classes 3 and 11)
+farasi	noun	horse
+huduma	noun	service; care, aid
+mwisho	noun	end; -a mwisho: last, final
+kilomita	noun	kilometre
+duniani	noun	in the world, on earth (from dunia)
+wanafunzi	noun	students, pupils (plural of mwanafunzi)
+nyuma	adv	behind, back; ago, past
+zake	det	his, her, its (class 10, from -ake)
+ambacho	pron	which, that (relative, class 7)
+msingi	noun	foundation, basis; -a msingi: basic, primary
+hatua	noun	step; stage; measure, action
+awali	noun	beginning; -a awali: initial, earlier; hapo awali: before
+kufikia	verb	to reach, to arrive at; by (a time) (from -fikia)
+tayari	adv	ready; already
+kutoa	verb	to give, to offer; to take out, to remove (from -toa)
+mrefu	adj	tall, long (classes 1, 3 and 11, from -refu)
+halisi	adj	real, genuine, actual
+mdogo	adj	small, little; younger (classes 1, 3 and 11, from -dogo)
+haya	det	these (class 6); all right, OK; shame, modesty
+kuona	verb	to see (from -ona)
+visiwa	noun	islands (plural of kisiwa)
+mashariki	noun	east
+hizo	det	those, those already mentioned (class 10)
+kulingana	prep	according to (kulingana na); to match, to be equal
+maalum	adj	special, particular
+magari	noun	cars, vehicles (plural of gari)
+nina	verb	I have (from kuwa na)
+jambo	noun	matter, thing, affair; hello (greeting)
+nchini	noun	in the country (from nchi)
+kipindi	noun	period, time; programme (radio, TV); lesson period
+magharibi	noun	west
+hiki	det	this (class 7)
+mwenye	adj	having, with (one person, from -enye); owner
+pili	num	second (with -a: -a pili)
+sita	num	six
+pekee	adj	only, sole, unique; alone
+basi	conj	so, then, well; that's all; bus (noun)
+kuchukua	verb	to take, to carry (from -chukua)
+yetu	det	our (classes 9, 4 and 6, from -etu)
+ndio	intj	yes; it is indeed (emphasis)
+ambalo	pron	which, that (relative, class 5)
+mfano	noun	example; kwa mfano: for example
+shirika	noun	organisation, agency; company
+mataifa	noun	nations (plural of taifa)
+wale	det	those (people, class 2)
+bei	noun	price
+kujua	verb	to know, to find out (from -jua)
+hicho	det	that, that one already mentioned (class 7)
+wana	verb	they have (people); children, sons (plural of mwana)
+kurudi	verb	to return, to come or go back (from -rudi)
+mbio	noun	race, running; fast, quickly
+mbele	adv	in front, forward, ahead
+shughuli	noun	activity, business, work
+wanaume	noun	men (plural of mwanamume)
+mabadiliko	noun	changes, change
+pa	prep	of (a place, class 16); give (verb -pa)
+kutokana	prep	because of, as a result of (kutokana na)
+mzuri	adj	good, nice, beautiful (classes 1, 3 and 11, from -zuri)
+kali	adj	sharp; fierce, severe, strict
+umri	noun	age (of a person or thing)
+hayo	det	those, those already mentioned (class 6)
+kasi	noun	speed; quickly
+kura	noun	vote, ballot
+kikuu	adj	main, chief, great (class 7, from -kuu)
+matukio	noun	events, incidents (plural of tukio)
+zenye	adj	having, with (class 10, from -enye)
+kimataifa	adj	international; internationally
+gani	det	what?, which?, what kind of?
+wiki	noun	week
+chochote	adj	any, anything (class 7)
+jeshi	noun	army, military
+zina	verb	they have (class 10, from kuwa na)
+chake	det	his, her, its (class 7, from -ake)
+mamlaka	noun	authority, power; the authorities
+dhoruba	noun	storm
+kuanza	verb	to begin, to start (from -anza)
+afya	noun	health
+kuishi	verb	to live (from -ishi)
+kukaa	verb	to stay, to live, to sit (from -kaa)
+uhusiano	noun	relationship, connection
+maoni	noun	opinion, opinions, views, comments
+ziada	adj	extra, additional; surplus
+kuingia	verb	to enter, to go in (from -ingia)
+miguu	noun	legs, feet (plural of mguu)
+wanawake	noun	women (plural of mwanamke)
+hasa	adv	especially, particularly; exactly
+watalii	noun	tourists (plural of mtalii)
+kuelewa	verb	to understand (from -elewa)
+mchana	noun	daytime, afternoon; chakula cha mchana: lunch
+ujenzi	noun	construction, building
+asili	noun	origin, nature; -a asili: original, natural, traditional
+yeyote	adj	any, anyone, whoever (class 1)
+mahitaji	noun	needs, requirements, demand
+ugonjwa	noun	disease, illness
+kupiga	verb	to hit, to beat; to play (music); to make (a call)
+wageni	noun	guests, visitors, strangers, foreigners (plural of mgeni)
+makubwa	adj	big, large, great (class 6, from -kubwa)
+chuo	noun	college, school; chuo kikuu: university
+takribani	adv	about, approximately
+kutembea	verb	to walk; to go for a walk, to visit (from -tembea)
+ngumu	adj	hard, difficult (classes 9 and 10, from -gumu)
+maana	noun	meaning, sense; because
+wawili	num	two (people, class 2)
+pengine	adv	perhaps, maybe; sometimes
+taarifa	noun	information, report, notice, news
+wetu	det	our (classes 1, 2, 3 and 11, from -etu)
+huru	adj	free, independent
+mfupi	adj	short (classes 1, 3 and 11, from -fupi)
+mimea	noun	plants (plural of mmea)
+akili	noun	mind, intelligence, sense
+athari	noun	effect, impact
+wanasayansi	noun	scientists (plural of mwanasayansi)
+alama	noun	mark, sign, symbol; marks, score
+bahati	noun	luck, fortune
+urahisi	noun	ease, easiness; kwa urahisi: easily
+jumla	noun	total, sum; kwa jumla: in total, in general
+mwenyewe	pron	oneself, myself, yourself, himself, herself; owner
+viwango	noun	levels, standards, rates (plural of kiwango)
+mbuga	noun	park, game reserve; grassland
+kundi	noun	group; herd, flock
+walio	verb	who are, those who are (people, from kuwa)
+kale	adj	ancient, old (-a kale); ancient times
+kamwe	adv	never (with a negative)
+kusema	verb	to say, to speak (from -sema)
+anaweza	verb	he or she can (from -weza)
+mafuta	noun	oil, fat; fuel, petrol
+maneno	noun	words (plural of neno)
+wowote	adj	any (classes 2, 3 and 11)
+zile	det	those (class 10)
+badala	prep	instead (badala ya: instead of)
+kulala	verb	to sleep, to lie down (from -lala)
+hadithi	noun	story, tale
+vifaa	noun	equipment, tools (plural of kifaa)
+urefu	noun	length, height
+mengine	adj	other, others (class 6, from -ingine)
+wasafiri	noun	travellers, passengers (plural of msafiri)
+onyesho	noun	show, performance, exhibition
+salama	adj	safe, secure; safely; peace
+unahitaji	verb	you need (one person, from -hitaji)
+nambari	noun	number
+ile	det	that (class 9); those (class 4)
+nyota	noun	star
+zako	det	your (one person; class 10, from -ako)
+wanadamu	noun	human beings, people (plural of mwanadamu)
+umma	noun	the public
+miji	noun	towns, cities (plural of mji)
+angani	noun	in the sky, in the air (from anga)
+upya	adv	again, afresh, anew; newness
+yuko	verb	he or she is (somewhere)
+uko	verb	you are (somewhere); it is (somewhere, classes 3 and 11)
+tunaweza	verb	we can (from -weza)
+kunywa	verb	to drink (from -nywa)
+vingi	adj	many (class 8, from -ingi)
+sifa	noun	quality, characteristic; reputation; praise
+kikubwa	adj	big, large, great (class 7, from -kubwa)
+faida	noun	profit, benefit, advantage
+miezi	noun	months (plural of mwezi)
+kadi	noun	card
+pande	noun	sides (plural of upande)
+anga	noun	sky, air
+mawe	noun	stones, rocks (plural of jiwe)
+kwake	pron	to him or her; at his or her place
+damu	noun	blood
+milima	noun	mountains, hills (plural of mlima)
+huyu	det	this, this person (class 1)
+filamu	noun	film, movie
+thamani	noun	value, worth
+unataka	verb	you want (one person, from -taka)
+miwili	num	two (class 4)
+kigeni	adj	foreign; strange (class 7, from -geni)
+kusaidia	verb	to help (from -saidia)
+kando	adv	aside, beside; kando ya: beside, along
+maziwa	noun	milk; lakes (plural of ziwa)
+mwitu	noun	forest; -a mwitu: wild
+taifa	noun	nation
+nakala	noun	copy
+vyakula	noun	foods (plural of chakula)
+maafisa	noun	officers, officials (plural of afisa)
+kina	noun	depth; it has (class 7, from kuwa na)
+kusababisha	verb	to cause (from -sababisha)
+machache	adj	few, a few (class 6, from -chache)
+uzoefu	noun	experience
+imara	adj	firm, strong, stable
+kutosha	verb	to be enough; -a kutosha: enough, sufficient
+mazoezi	noun	exercise, exercises, practice (plural of zoezi)
+shuleni	noun	at school, to school (from shule)
+haki	noun	right, rights; justice
+ulimwenguni	noun	in the world (from ulimwengu)
+umeme	noun	electricity; lightning
+sahihi	adj	correct, accurate; signature
+kuweka	verb	to put, to place, to keep (from -weka)
+kikundi	noun	group, small group
+lenye	adj	having, with (class 5, from -enye)
+kuzuia	verb	to prevent, to stop, to block (from -zuia)
+licha	prep	despite (licha ya: despite, in spite of)
+vikundi	noun	groups (plural of kikundi)
+kuunda	verb	to create, to form, to build (from -unda)
+maelfu	noun	thousands (plural of elfu)
+seli	noun	cell
+marafiki	noun	friends (plural of rafiki)
+mvulana	noun	boy
+sukari	noun	sugar
+hakika	noun	certainty; certainly, surely
+fedha	noun	money, finance; silver
+kanuni	noun	rule, regulation, principle
+mawasiliano	noun	communication, contact
+kwako	pron	to you; at your place (one person)
+askari	noun	soldier, police officer, guard
+kupunguza	verb	to reduce, to lessen (from -punguza)
+kuanzisha	verb	to start, to establish, to found (from -anzisha)
+kujaribu	verb	to try, to test (from -jaribu)
+wenyewe	pron	themselves, ourselves; owners
+mwingi	adj	much, a lot of (classes 3 and 11, from -ingi)
+kimsingi	adv	basically, fundamentally; basic, fundamental
+mashua	noun	boat
+peke	adv	alone (peke yangu: by myself; peke yake: by himself)
+akiwa	verb	while he or she is, being (from kuwa)
+juhudi	noun	effort, efforts
+lengo	noun	aim, goal, target
+mashtaka	noun	charges, accusations (plural of shtaka)
+kuelekea	prep	towards; to head for (from -elekea)
+mwishoni	noun	at the end (from mwisho)
+mafunzo	noun	training, lessons (plural of funzo)
+mipaka	noun	borders, limits, boundaries (plural of mpaka)
+kote	adv	everywhere, all over
+matumizi	noun	use, usage; expenses, spending
+visa	noun	visa; incidents, stories (plural of kisa)
+sina	verb	I do not have (from kuwa na)
+sisi	pron	we, us
+ajabu	noun	wonder, marvel; -a ajabu: strange, amazing
+zetu	det	our (class 10, from -etu)
+uso	noun	face; surface
+kahawa	noun	coffee
+maelezo	noun	explanation, description, details
+kutazama	verb	to look at, to watch (from -tazama)
+vyombo	noun	utensils, dishes, instruments; vessels (plural of chombo)
+ndiye	verb	he or she is the one, it is he or she
+kuendesha	verb	to drive, to operate, to run (from -endesha)
+ubongo	noun	brain
+ushahidi	noun	evidence, testimony
+majani	noun	leaves; grass (plural of jani)
+bali	conj	but, but rather (after a negative)
+uliopita	adj	last, past (classes 3 and 11, from -pita)
+kuleta	verb	to bring (from -leta)
+kuteleza	verb	to slip, to slide (from -teleza)
+sinema	noun	film, movie; cinema
+mapato	noun	income, revenue, earnings
+vikosi	noun	troops, forces, units (plural of kikosi)
+kadiri	conj	as, to the extent that; amount; to estimate
+hawa	det	these, these people (class 2)
+baharini	noun	in the sea, at sea (from bahari)
+mawimbi	noun	waves (plural of wimbi)
+giza	noun	darkness
+majengo	noun	buildings (plural of jengo)
+dhana	noun	concept, idea; assumption
+makazi	noun	residence, settlement, housing; habitat
+upigaji	noun	hitting, making; upigaji kura: voting
+mwanga	noun	light
+ambavyo	pron	which, that (relative, class 8)
+manyoya	noun	feathers, fur (plural of unyoya)
+maonyesho	noun	shows, exhibition, fair (plural of onyesho)
+vilevile	adv	also, likewise; in the same way
+kutengeneza	verb	to make, to repair (from -tengeneza)
+ama	conj	or, either
+vituo	noun	stations, centres, stops (plural of kituo)
+tarehe	noun	date (day of the month)
+kuvuka	verb	to cross (from -vuka)
+maua	noun	flowers (plural of ua)
+kuendelea	verb	to continue, to go on (from -endelea)
+isipokuwa	conj	except, unless
+lina	verb	it has (class 5, from kuwa na)
+barabarani	noun	on the road, in the street (from barabara)
+kuanguka	verb	to fall (from -anguka)
+hazina	noun	treasure, treasury; they do not have (class 10)
+mashindano	noun	competition, contest
+miti	noun	trees (plural of mti)
+mipango	noun	plans, arrangements (plural of mpango)
+kuonekana	verb	to be seen, to appear, to seem (from -onekana)
+sera	noun	policy
+kutafuta	verb	to look for, to search for (from -tafuta)
+enzi	noun	era, age; power, rule; kiti cha enzi: throne
+fursa	noun	opportunity, chance
+wakala	noun	agent, agency
+bara	noun	continent; mainland
+vitabu	noun	books (plural of kitabu)
+lako	det	your (one person; class 5, from -ako)
+moyo	noun	heart
+nia	noun	intention, aim, will
+kukutana	verb	to meet (from -kutana)
+wadogo	adj	small, young, little (people, class 2, from -dogo)
+wafanyakazi	noun	workers, employees, staff (plural of mfanyakazi)
+vigumu	adj	difficult, hard (class 8, from -gumu)
+vibaya	adv	badly; bad (class 8, from -baya)
+kusikia	verb	to hear (from -sikia)
+nyakati	noun	times, periods (plural of wakati)
+safi	adj	clean, pure, fresh; great, fine (reply to a greeting)
+ukiwa	verb	if you are, when you are; loneliness (noun)
+chombo	noun	vessel, container; tool, device; ship
+jimbo	noun	state, province; constituency
+kukosa	verb	to miss, to lack, to fail to get (from -kosa)
+uwepo	noun	presence, existence
+ujao	adj	next, coming (classes 3 and 11, from -ja)
+majeraha	noun	injuries, wounds (plural of jeraha)
+utoaji	noun	giving out, delivery, provision
+nzima	adj	whole, entire (classes 9 and 10, from -zima)
+majimbo	noun	states, provinces (plural of jimbo)
+nyeusi	adj	black (classes 9 and 10, from -eusi)
+kumbukumbu	noun	memory, memories; record, records
+ngome	noun	fort, fortress, castle
+ndivyo	adv	that is how, that is the way
+kushinda	verb	to win, to beat, to overcome (from -shinda)
+atomu	noun	atom
+wenyeji	noun	locals, residents, natives; hosts (plural of mwenyeji)
+kutembelea	verb	to visit (from -tembelea)
+tuna	verb	we have (from kuwa na)
+mzee	noun	old person, elder; old (of a person)
+kufikiria	verb	to think about, to consider, to imagine (from -fikiria)
+siri	noun	secret
+wala	conj	nor, and not
+sivyo	adv	not so; isn't it? (question tag)
+letu	det	our (class 5, from -etu)
+vijana	noun	young people, youths (plural of kijana)
+zangu	det	my (class 10, from -angu)
+wazo	noun	idea, thought
+dereva	noun	driver
+thabiti	adj	firm, stable, solid
+kuruka	verb	to jump, to fly (from -ruka)
+wazazi	noun	parents (plural of mzazi)
+pale	adv	there, over there
+kushughulikia	verb	to deal with, to handle (from -shughulikia)
+kwangu	pron	to me, for me; at my place
+ukumbi	noun	hall, auditorium
+bandia	adj	fake, artificial; doll, puppet
+kusimama	verb	to stand, to stand up, to stop (from -simama)
+viungo	noun	body parts, organs, joints; spices (plural of kiungo)
+kufuatia	prep	following, as a result of (from -fuatia)
+kudhibiti	verb	to control, to regulate (from -dhibiti)
+hawana	verb	they do not have (people, from kuwa na)
+masaa	noun	hours (plural of saa)
+hai	adj	alive, living
+kufa	verb	to die (from -fa)
+maombi	noun	requests, application; prayers (plural of ombi)
+shimo	noun	hole, pit
+vingine	adj	other, others (class 8, from -ingine)
+bendi	noun	band (music)
+mgeni	noun	guest, visitor; stranger, foreigner
+jukwaa	noun	stage, platform, forum
+pointi	noun	point (in a game or score)
+utawala	noun	administration, government, rule
+vipindi	noun	periods; programmes; lessons (plural of kipindi)
+mazoea	noun	habit, custom, practice
+angalia	verb	look!, watch, check (from -angalia)
+wadudu	noun	insects (plural of mdudu)
+anataka	verb	he or she wants (from -taka)
+kuchekesha	verb	to make laugh, to amuse; -a kuchekesha: funny
+changu	det	my (class 7, from -angu)
+chako	det	your (one person; class 7, from -ako)
+mgumu	adj	hard, difficult (classes 1, 3 and 11, from -gumu)
+popote	adv	anywhere, wherever
+liko	verb	it is (somewhere, class 5)
+mwimbaji	noun	singer
+nzito	adj	heavy, thick (classes 9 and 10, from -zito)
+mawili	num	two (class 6)
+alianza	verb	he or she began, started (from -anza)
+ule	det	that (classes 3 and 11)
+kuzunguka	verb	to go round, to surround; around (from -zunguka)
+kuondoka	verb	to leave, to depart (from -ondoka)
+kifalme	adj	royal
+kuongea	verb	to talk, to speak (from -ongea)
+magurudumu	noun	wheels (plural of gurudumu)
+mzima	adj	whole, entire; healthy, well; adult (from -zima)
+mwangaza	noun	light, brightness
+kushiriki	verb	to take part, to share (from -shiriki)
+hakikisha	verb	make sure, ensure (from -hakikisha)
+likizo	noun	holiday, vacation, leave
+ujumla	noun	kwa ujumla: in general, generally, altogether
+mwenyeji	noun	host; resident, local person
+baa	noun	bar, pub; disaster, plague
+kubeba	verb	to carry (from -beba)
+hao	det	those, those people already mentioned (class 2)
+milango	noun	doors, gates (plural of mlango)
+vurugu	noun	chaos, disorder, violence
+iwe	verb	let it be, whether it be, so that it is (from kuwa)
+kile	det	that (class 7); what (kile unacho-: what you ...)
+maalumu	adj	special, particular
+mjini	noun	in town, in the city (from mji)
+mingi	adj	many (class 4, from -ingi)
+ila	conj	except, but, unless
+utendaji	noun	performance, action, functioning
+kijamii	adj	social
+jadi	noun	tradition, ancestry; -a jadi: traditional
+abiria	noun	passenger, passengers
+asilia	adj	original, natural, native
+orodha	noun	list
+virusi	noun	virus, viruses
+tamaduni	noun	cultures, traditions (plural of utamaduni)
+vipengele	noun	elements, aspects, features (plural of kipengele)
+toka	prep	from, since; go out!, get out! (from -toka)
+uendeshaji	noun	driving, riding, operation, running
+kuzungumza	verb	to talk, to speak (from -zungumza)
+hana	verb	he or she does not have (from kuwa na)
+anakula	verb	he or she is eating, eats (from -la)
+sijui	verb	I don't know (from -jua)
+langu	det	my (class 5, from -angu)
+mauzo	noun	sales
+kutokea	verb	to happen, to appear; from (a place) (from -tokea)
+kulipa	verb	to pay (from -lipa)
+wakubwa	adj	big, large; adults, elders, bosses (class 2, from -kubwa)
+malipo	noun	payment, payments, fee
+mkali	adj	sharp; fierce, strict, severe (classes 1, 3 and 11)
+ahadi	noun	promise
+mweusi	adj	black (classes 1, 3 and 11, from -eusi)
+kupanda	verb	to climb, to go up, to board; to plant (from -panda)
+kuuza	verb	to sell (from -uza)
+kuharibu	verb	to destroy, to damage, to spoil (from -haribu)
+kupoteza	verb	to lose, to waste (from -poteza)
+kutegemea	verb	to depend on, to rely on (from -tegemea)
+kucheza	verb	to play; to dance (from -cheza)
+kuzaliwa	verb	to be born; siku ya kuzaliwa: birthday
+msitu	noun	forest
+mikono	noun	hands, arms (plural of mkono)
+gurudumu	noun	wheel
+maamuzi	noun	decisions, decision (plural of uamuzi)
+ununuzi	noun	buying, purchase, shopping
+mgonjwa	noun	patient, sick person; ill, sick
+majira	noun	season, time of year
+chupa	noun	bottle
+waandishi	noun	writers, authors; waandishi wa habari: journalists
+suala	noun	issue, matter, question
+ardhini	noun	on the ground, in the ground (from ardhi)
+heshima	noun	respect, honour
+mtaalamu	noun	expert, specialist, professional
+madogo	adj	small, little (class 6, from -dogo)
+kuamua	verb	to decide, to determine (from -amua)
+kupita	verb	to pass, to go past; more than (from -pita)
+viwili	num	two (class 8)
+madereva	noun	drivers (plural of dereva)
+kana	conj	kana kwamba: as if, as though
+ufanisi	noun	efficiency, effectiveness; success
+jaribu	verb	to try, to test; trial, temptation (noun)
+kuongeza	verb	to increase, to add (from -ongeza)
+maduka	noun	shops, stores (plural of duka)
+kuonyesha	verb	to show (from -onyesha)
+masomo	noun	studies, lessons, subjects (plural of somo)
+mali	noun	property, wealth
+watatu	num	three (people, class 2)
+kusafirisha	verb	to transport, to ship, to export (from -safirisha)
+makundi	noun	groups (plural of kundi)
+sayari	noun	planet
+mradi	noun	project; as long as, provided that
+janga	noun	disaster, calamity; pandemic
+busara	noun	wisdom, good sense
+ngozi	noun	skin; leather
+mvuto	noun	attraction, appeal; pull, gravity
+vifo	noun	deaths (plural of kifo)
+madirisha	noun	windows (plural of dirisha)
+ajili	noun	sake; kwa ajili ya: for, for the sake of
+kuanzia	prep	from, starting from (from -anzia)
+uvumbuzi	noun	discovery, invention, innovation
+mwendo	noun	speed, pace; distance, journey
+usimamizi	noun	management, supervision
+tata	adj	complex, complicated
+imekuwa	verb	it has been, it has become (from kuwa)
+miundo	noun	structures, forms (plural of muundo)
+kimoja	num	one (class 7)
+awamu	noun	phase, stage
+ujuzi	noun	skill, knowledge, expertise
+wavuti	noun	the Web; website
+walakini	conj	however, but, nevertheless; defect (noun)
+uhifadhi	noun	conservation, preservation, storage
+wanyamapori	noun	wildlife, wild animals
+mifumo	noun	systems (plural of mfumo)
+pasi	noun	iron (for clothes); pass (in sport)
+kuvutia	verb	to attract, to interest; -a kuvutia: attractive
+pepe	noun	barua pepe: email
+mawazo	noun	thoughts, ideas (plural of wazo)
+mjinga	noun	fool, ignorant person; foolish
+meza	noun	table; to swallow
+mdomo	noun	mouth, lip; beak
+uwe	verb	may you be, so that you are; be (from kuwa)
+wateja	noun	customers, clients (plural of mteja)
+kupigana	verb	to fight (from -pigana)
+kuvaa	verb	to wear, to put on (from -vaa)
+kubadilisha	verb	to change, to exchange (from -badilisha)
+kushangaza	verb	to surprise, to amaze; -a kushangaza: surprising
+mno	adv	too, too much, very much
+mabaya	adj	bad (class 6, from -baya)
+haramu	adj	forbidden, illegal, unlawful
+tamu	adj	sweet, tasty, delicious
+nguruwe	noun	pig
+vyote	adj	all (class 8, from -ote)
+rekodi	noun	record; recording
+nyeupe	adj	white (classes 9 and 10, from -eupe)
+kukata	verb	to cut (from -kata); kukata tamaa: to despair
+nyasi	noun	grass
+kilima	noun	hill
+mnyama	noun	animal
+fikira	noun	thought, idea, thinking
+taa	noun	lamp, light
+kazini	noun	at work, to work (from kazi)
+pana	adj	wide, broad; there is (here, class 16)
+mada	noun	topic, theme, subject
+kinyume	noun	opposite, contrary; kinyume cha: against
+ukingo	noun	edge, brink, bank (of a river)
+maandishi	noun	writing, text, writings
+mwake	det	his, her, its (inside a place, class 18, from -ake)
+viti	noun	chairs, seats (plural of kiti)
+usawa	noun	equality, balance; level
+watano	num	five (people, class 2)
+nayo	phrase	with it, and it (class 9); with them (classes 4 and 6)
+ziwa	noun	lake
+starehe	noun	comfort, leisure, pleasure
+mbao	noun	wood, timber, planks (plural of ubao)
+maadui	noun	enemies (plural of adui)
+kikosi	noun	squad, team, unit (of troops)
+wanandoa	noun	married couple, spouses
+mtetemeko	noun	shaking, tremor; mtetemeko wa ardhi: earthquake
+kibali	noun	permit, permission, approval
+sura	noun	face, appearance; chapter
+wanajeshi	noun	soldiers (plural of mwanajeshi)
+maumbile	noun	nature, natural form; physical make-up
+kuta	noun	walls (plural of ukuta); to find, to come upon (verb)
+ramani	noun	map
+matatizo	noun	problems, difficulties (plural of tatizo)
+hewani	noun	in the air; on air (from hewa)
+wachezaji	noun	players (plural of mchezaji)
+kuboresha	verb	to improve (from -boresha)
+majeshi	noun	armies, forces, troops (plural of jeshi)
+walinzi	noun	guards (plural of mlinzi)
+chuma	noun	iron, steel, metal; to pick, to earn (verb)
+kitambo	noun	a while, some time ago; a short time
+mitatu	num	three (class 4)
+ndipo	adv	that is when, that is where; then
+inchi	noun	inch
+yaani	conj	that is, in other words, I mean
+lolote	adj	any, whatever (class 5)
+mamilioni	noun	millions (plural of milioni)
+jinsia	noun	gender, sex
+hospitalini	noun	in hospital, at the hospital (from hospitali)
+uzima	noun	life, health; utu uzima: adulthood
+msururu	noun	series, line, queue
+kwao	pron	to them; at their place, their home
+mashambani	noun	in the countryside, in the fields
+watafiti	noun	researchers (plural of mtafiti)
+kuashiria	verb	to indicate, to signal, to mark (from -ashiria)
+dinosau	noun	dinosaur
+ambako	conj	where (relative, class 17)
+chanya	adj	positive
+kiasili	adj	natural, naturally; traditional
+kizuizi	noun	barrier, obstacle
+elementi	noun	element (chemistry)
+kumaanisha	verb	to mean (from -maanisha)
+kutumika	verb	to be used; to serve (from -tumika)
+hasi	adj	negative
+kienyeji	adj	local, traditional, native
+vibali	noun	permits (plural of kibali)
+maporomoko	noun	waterfall, falls (maporomoko ya maji); landslide
+kihistoria	adj	historical, historic; historically
+mitindo	noun	styles, fashions (plural of mtindo)
+michoro	noun	drawings, pictures (plural of mchoro)
+wasichana	noun	girls (plural of msichana)
+mayai	noun	eggs (plural of yai)
+afadhali	adv	better, preferably, rather
+njema	adj	good, fine (classes 9 and 10, from -ema)
+kipya	adj	new (class 7, from -pya)
+bata	noun	duck; bata mzinga: turkey
+kamari	noun	gambling, bet
+tupu	adj	empty, bare
+kusonga	verb	to move, to move along (from -songa)
+pombe	noun	alcohol, beer
+nyoka	noun	snake
+jamaa	noun	relative, relatives, family; guy
+ijayo	adj	next, coming (classes 9 and 4, from -ja)
+kuchoma	verb	to burn, to roast; to stab (from -choma)
+kushirikiana	verb	to cooperate, to work together (from -shirikiana)
+leseni	noun	licence
+mpenzi	noun	lover, boyfriend, girlfriend; darling
+masikini	adj	poor; poor person
+ninataka	verb	I want (from -taka)
+kumaliza	verb	to finish, to complete (from -maliza)
+nitakuwa	verb	I will be (from kuwa)
+kuenda	verb	to go (usually kwenda, from -enda)
+yule	det	that, that person (class 1)
+kanisani	noun	in church, to church (from kanisa)
+mkononi	noun	in the hand; simu ya mkononi: mobile phone
+utulivu	noun	calm, calmness, quiet
+bia	noun	beer
+ulinzi	noun	protection, security, defence
+awe	verb	he or she should be, so that he or she is (from kuwa)
+kutoroka	verb	to escape, to run away (from -toroka)
+kutatua	verb	to solve, to resolve (from -tatua)
+tamaa	noun	desire, greed, longing
+maagizo	noun	instructions, orders (plural of agizo)
+kutisha	verb	to frighten, to threaten; -a kutisha: frightening
+kengele	noun	bell
+masuala	noun	issues, matters (plural of suala)
+kule	adv	there, over there
+akisema	verb	saying, if or when he or she says (from -sema)
+wazuri	adj	good, nice, beautiful (people, class 2, from -zuri)
+alifanya	verb	he or she did, made (from -fanya)
+urembo	noun	beauty; decoration
+mwangalifu	adj	careful (person)
+kuondoa	verb	to remove, to take away (from -ondoa)
+mitano	num	five (class 4)
+vyake	det	his, her, its (class 8, from -ake)
+kushindwa	verb	to be defeated, to fail, to be unable (from -shindwa)
+wanachama	noun	members (plural of mwanachama)
+kutia	verb	to put in; kutia saini: to sign (from -tia)
+kubaki	verb	to remain, to stay behind (from -baki)
+vinginevyo	conj	otherwise, or else
+majaribio	noun	experiments, tests, trials (plural of jaribio)
+wafungwa	noun	prisoners (plural of mfungwa)
+ombi	noun	request; prayer
+nyimbo	noun	songs (plural of wimbo)
+ndefu	adj	long, tall (classes 9 and 10, from -refu)
+majina	noun	names (plural of jina)
+kukusanya	verb	to collect, to gather (from -kusanya)
+fasihi	noun	literature
+mapigano	noun	fighting, fights, battle
+wacha	verb	let, leave, stop (wacha tuone: let's see; from -acha)
+kuchagua	verb	to choose, to select (from -chagua)
+hitaji	noun	need; to need (verb)
+lao	det	their (class 5, from -ao)
+zana	noun	tool, tools, equipment
+uchungu	noun	pain, bitterness, grief
+kuhifadhi	verb	to keep, to preserve, to store (from -hifadhi)
+michache	adj	few, a few (class 4, from -chache)
+yale	det	those (class 6)
+ushirika	noun	cooperative, union, partnership
+matangazo	noun	announcements, advertisements, broadcasts
+mbalimbali	adj	various, different
+vikuu	adj	main, chief, great (class 8, from -kuu)
+vinywaji	noun	drinks, beverages (plural of kinywaji)
+yana	verb	they have (class 6, from kuwa na)
+kuwasili	verb	to arrive (from -wasili)
+kuwepo	verb	to be present, to exist; presence
+mawindo	noun	prey, game (hunted animals)
+mwanzo	noun	beginning, start
+mifano	noun	examples, models (plural of mfano)
+makao	noun	residence, home; makao makuu: headquarters
+kuepuka	verb	to avoid (from -epuka)
+kuchukuliwa	verb	to be taken, to be considered (from -chukuliwa)
+kupanua	verb	to widen, to expand, to extend (from -panua)
+msimamo	noun	position, stand, standpoint
+taswira	noun	image, picture
+kuwezesha	verb	to enable, to make possible (from -wezesha)
+kurekebisha	verb	to correct, to adjust, to repair (from -rekebisha)
+vimbunga	noun	cyclones, hurricanes, tornadoes (plural of kimbunga)
+mashirika	noun	organisations, agencies, companies (plural of shirika)
+marekebisho	noun	amendments, corrections, reforms
+wanne	num	four (people, class 2)
+kushikilia	verb	to hold on to, to hold (from -shikilia)
+midogo	adj	small, little (class 4, from -dogo)
+matandiko	noun	bedding
+huhitaji	verb	you do not need (one person, from -hitaji)
+miungu	noun	gods (plural of mungu)
+kipengele	noun	element, aspect, feature
+nyanja	noun	fields, areas (of activity); grounds (plural of uwanja)
+kuzingatia	verb	to consider, to pay attention to (from -zingatia)
+milimani	noun	in the mountains (from milima)
+buti	noun	boot
+misitu	noun	forests (plural of msitu)
+mrembo	adj	beautiful (person); beautiful woman
+kingine	adj	another, other (class 7, from -ingine)
+unafikiri	verb	you think (one person, from -fikiri)
+mwaminifu	adj	faithful, honest, loyal (person)
+magumu	adj	hard, difficult (class 6, from -gumu)
+kwanini	adv	why?
+vyema	adv	well, properly; good (class 8, from -ema)
+mahusiano	noun	relationships, relations
+mkahawa	noun	café, restaurant
+huna	verb	you do not have (one person, from kuwa na)
+mweupe	adj	white (classes 1, 3 and 11, from -eupe)
+kulinda	verb	to protect, to guard (from -linda)
+siyo	verb	is not, it is not; no; isn't it? (question tag)
+raha	noun	pleasure, joy, comfort
+kiwanda	noun	factory, plant
+jukumu	noun	responsibility, duty, role
+tarakilishi	noun	computer
+lile	det	that (class 5)
+jipya	adj	new (class 5, from -pya)
+kugundua	verb	to discover, to notice, to realise (from -gundua)
+ng'ombe	noun	cow, ox, cattle
+kusudi	noun	purpose, intention, aim
+vitendo	noun	actions, deeds (plural of kitendo)
+machungwa	noun	oranges (plural of chungwa); rangi ya machungwa: orange
+haina	verb	it does not have (class 9); they do not have (class 4)
+anasema	verb	he or she says, is saying (from -sema)
+mayowe	noun	shouts, screams (plural of yowe)
+kukupa	verb	to give you (one person, from -pa)

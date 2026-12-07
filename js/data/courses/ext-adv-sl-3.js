@@ -233,15 +233,15 @@ export const EXT_ADV_SL_3 = advBlock('sl', 39, [
    ]
   },
   "writing": {
-   "prompt": "Write a short scene with two parts. First greet a guest politely with a title, invite him inside and say you are ready to help him. Then speak to a friend and invite him in informally and ask him to stand up and introduce himself. Keep the two registers apart.",
+   "prompt": "Write a short scene (120–150 words) with two parts. First greet a guest politely with a title, invite him inside and say you are ready to help him. Then speak to a friend and invite him in informally and ask him to stand up and introduce himself. Keep the two registers apart.",
    "sub": "A good answer uses vstopite, vam and gospod for the guest, and vstopi, vstani and predstavi for the friend.",
    "use": [
     "gospod",
     "vstani"
    ],
    "model": [
-    "Dober dan, ste gospod Ogawa? Prosim, vstopite. Pripravljen sem vam pomagati. Vstopi, prosim. Vstani in se predstavi prosim.",
-    "The model keeps the guest polite with -ite, vam and gospod, and the friend informal with -i."
+    "Pri vratih, z gostom: Dober dan, ste gospod Ogawa? Veseli me, da ste prišli. Prosim, vstopite. Upam, da ste imeli prijetno pot. Vem, da ste v našem mestu prvič. Pripravljen sem vam pomagati, kadar koli boste kaj potrebovali. Predavanje se začne čez dvajset minut. Boste medtem kavo ali čaj? Če želite, lahko počakate v tej sobi. Izvolite, ta stol je za vas. Pet minut pozneje, s prijateljem: O, Jan, končno! Kje si bil tako dolgo? Vstopi, prosim, in zapri vrata, saj je zunaj mrzlo. Sedi sem, poleg mene. Vidiš tistega moškega? To je naš gost in tukaj še nikogar ne pozna. Ne bodi sramežljiv! Vstani in se predstavi, prosim. Povej mu, da se učiš japonščine, to ga bo gotovo zanimalo. Če ti bo zmanjkalo besed, me samo poglej in ti pridem pomagat. Po predavanju pa greva midva na pivo, prav?",
+    "The model keeps the guest polite with vstopite, vam and gospod, and the friend informal with vstopi, vstani and se predstavi. Greva midva is the dual for the two friends."
    ]
   },
   "situations": [

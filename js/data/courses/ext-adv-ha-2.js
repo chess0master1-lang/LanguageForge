@@ -25,7 +25,7 @@ export const EXT_ADV_HA_2 = advBlock('ha', 32, [
     "pron"
    ],
    [
-    "bukatar",
+    "buƙatar",
     "need of",
     "n"
    ],
@@ -85,7 +85,7 @@ export const EXT_ADV_HA_2 = advBlock('ha', 32, [
    "summary": "Hausa puts Babu before what does not exist (Babu wanda ya gan ni., “Nobody saw me.”) and uses Ba ta nan. to say a person is not here.",
    "body": [
     "**Babu** starts a sentence that says nothing or nobody exists: **Babu** wanda ya gan ni. (Nobody saw me.), **Babu** abin da zai taimaka. (Nothing will help.), **Babu** komai nawa anan. (There is nothing for me here.). It works like an opposite of akwai (there is).",
-    "With **kowa** (anyone) babu says the place is empty: **Babu kowa** yanzu a gidan. (The house is not occupied now.). With a noun it says there is none of it: **Babu** wahala yin magana da Faransanci. (It isn't difficult to speak French.) and **Babu** bukatar kiran suna. (There's no need for name calling.).",
+    "With **kowa** (anyone) babu says the place is empty: **Babu kowa** yanzu a gidan. (The house is not occupied now.). With a noun it says there is none of it: **Babu** wahala yin magana da Faransanci. (It isn't difficult to speak French.) and **Babu** buƙatar kiran suna. (There's no need for name calling.).",
     "To say a particular person is not here, use ba plus the subject pronoun plus nan: **Ba ta nan.** (She's not here.). The pronoun agrees with the person (ta for a woman, ya for a man).",
     "So the two patterns differ: babu names the missing thing after it, while ba … nan denies the presence of a named person. The word order stays subject first in both."
    ],
@@ -111,7 +111,7 @@ export const EXT_ADV_HA_2 = advBlock('ha', 32, [
      "Nothing will help."
     ],
     [
-     "Babu bukatar kiran suna.",
+     "Babu buƙatar kiran suna.",
      "There's no need for name calling."
     ]
    ],
@@ -149,7 +149,7 @@ export const EXT_ADV_HA_2 = advBlock('ha', 32, [
     [
      "Say in Hausa: There's no need for name calling.",
      [
-      "Babu bukatar kiran suna."
+      "Babu buƙatar kiran suna."
      ]
     ]
    ]
@@ -449,16 +449,16 @@ export const EXT_ADV_HA_2 = advBlock('ha', 32, [
  },
  {
   "level": "B1",
-  "title": "Polite address: yallabai, malama, Mista and plain sannu, yaro (register)",
+  "title": "Polite address: yallaɓai, malama, Mista and plain sannu, yaro (register)",
   "goal": "Address a man, a woman or a child with the right form of address.",
   "can": [
-   "Add yallabai when you speak to a man you address as sir",
+   "Add yallaɓai when you speak to a man you address as sir",
    "Use malama for a woman and -ki in taimakonki",
    "Greet a child with Sannu, yaro"
   ],
   "words": [
    [
-    "yallabai",
+    "yallaɓai",
     "sir",
     "n"
    ],
@@ -519,17 +519,17 @@ export const EXT_ADV_HA_2 = advBlock('ha', 32, [
    ]
   ],
   "grammar": {
-   "title": "Forms of address: yallabai, malama, Mista and yaro",
-   "summary": "The word you add to a sentence shows whom you are addressing: Taron ya kusan karewa, yallabai. (The conference is already over, sir.) and Zan iya taimakonki malama? (May I help you, ma'am?).",
+   "title": "Forms of address: yallaɓai, malama, Mista and yaro",
+   "summary": "The word you add to a sentence shows whom you are addressing: Taron ya kusan karewa, yallaɓai. (The conference is already over, sir.) and Zan iya taimakonki malama? (May I help you, ma'am?).",
    "body": [
-    "Hausa pronouns carry no politeness, so the title does the work. To a man you address with respect, add **yallabai**: Taron ya kusan karewa, **yallabai.** (The conference is already over, sir.). The same word can open a request: **Yallabai** Ji mana, ko za ka iya kiyaye wasu canje-canje? (Excuse me sir, could you spare some change?).",
+    "Hausa pronouns carry no politeness, so the title does the work. To a man you address with respect, add **yallaɓai**: Taron ya kusan karewa, **yallaɓai.** (The conference is already over, sir.). The same word can open a request: **Yallaɓai** Ji mana, ko za ka iya kiyaye wasu canje-canje? (Excuse me sir, could you spare some change?).",
     "To a woman, use **malama**: Wannan hanyar, don Allah, **malama.** (This way, please, ma'am.). The word taimakonki carries the feminine -ki: Zan iya taimako**nki** malama? (May I help you ma'am?).",
-    "A foreign title is written before the name: **Mista** Brown na da yara guda hudu. (Mr. Brown has four children.). Barka. Zan iya magana da Mr. Jackson? uses Mr. on the phone.",
-    "A child is greeted with the plain form: Sannu, **yaro.** Na yarda kana warke mai kyau. (Hello, son. I trust you're healing well.) and Sannu ku, **yara!** (Hey there, boys!). So choose the address word to match the person: yallabai, malama, or yaro."
+    "A foreign title is written before the name: **Mista** Brown na da yara guda huɗu. (Mr. Brown has four children.). Barka. Zan iya magana da Mr. Jackson? uses Mr. on the phone.",
+    "A child is greeted with the plain form: Sannu, **yaro.** Na yarda kana warke mai kyau. (Hello, son. I trust you're healing well.) and Sannu ku, **yara!** (Hey there, boys!). So choose the address word to match the person: yallaɓai, malama, or yaro."
    ],
    "ex": [
     [
-     "Taron ya kusan karewa, yallabai.",
+     "Taron ya kusan karewa, yallaɓai.",
      "The conference is already over, sir."
     ],
     [
@@ -541,7 +541,7 @@ export const EXT_ADV_HA_2 = advBlock('ha', 32, [
      "May I help you ma'am?"
     ],
     [
-     "Yallabai Ji mana, ko za ka iya kiyaye wasu canje-canje?",
+     "Yallaɓai Ji mana, ko za ka iya kiyaye wasu canje-canje?",
      "Excuse me sir, could you spare some change?"
     ],
     [
@@ -549,7 +549,7 @@ export const EXT_ADV_HA_2 = advBlock('ha', 32, [
      "Hello, son. I trust you're healing well."
     ],
     [
-     "Mista Brown na da yara guda hudu.",
+     "Mista Brown na da yara guda huɗu.",
      "Mr. Brown has four children."
     ]
    ],
@@ -557,7 +557,7 @@ export const EXT_ADV_HA_2 = advBlock('ha', 32, [
     [
      "Tell a man you address as sir: The conference is already over, sir.",
      [
-      "Taron ya kusan karewa, yallabai."
+      "Taron ya kusan karewa, yallaɓai."
      ]
     ],
     [
@@ -581,13 +581,13 @@ export const EXT_ADV_HA_2 = advBlock('ha', 32, [
     [
      "Say: Mr. Brown has four children.",
      [
-      "Mista Brown na da yara guda hudu."
+      "Mista Brown na da yara guda huɗu."
      ]
     ],
     [
      "Stop a man you do not know and ask him politely for change.",
      [
-      "Yallabai Ji mana, ko za ka iya kiyaye wasu canje-canje?"
+      "Yallaɓai Ji mana, ko za ka iya kiyaye wasu canje-canje?"
      ]
     ]
    ]
@@ -646,15 +646,15 @@ export const EXT_ADV_HA_2 = advBlock('ha', 32, [
    {
     "prompt": "You tell a man you must address with respect that the conference is almost over.",
     "criteria": [
-     "Ends the sentence with yallabai",
+     "Ends the sentence with yallaɓai",
      "States that the conference is almost over"
     ],
     "model": [
-     "Taron ya kusan karewa, yallabai.",
+     "Taron ya kusan karewa, yallaɓai.",
      "The conference is already over, sir."
     ],
     "evidence": [
-     "Taron ya kusan karewa, yallabai.",
+     "Taron ya kusan karewa, yallaɓai.",
      "The conference is already over, sir."
     ]
    },
@@ -706,7 +706,7 @@ export const EXT_ADV_HA_2 = advBlock('ha', 32, [
     "n"
    ],
    [
-    "karkashin",
+    "ƙarƙashin",
     "under",
     "prep"
    ],
@@ -770,7 +770,7 @@ export const EXT_ADV_HA_2 = advBlock('ha', 32, [
      "Could you just sign right here, please?"
     ],
     [
-     "Za a iya nuna mani tashar jirgin karkashin kasa mafi kusa, don Allah?",
+     "Za a iya nuna mani tashar jirgin ƙarƙashin kasa mafi kusa, don Allah?",
      "Would you show me to the nearest underground station, please?"
     ],
     [
@@ -802,7 +802,7 @@ export const EXT_ADV_HA_2 = advBlock('ha', 32, [
     [
      "Ask a stranger politely: Would you show me to the nearest underground station, please?",
      [
-      "Za a iya nuna mani tashar jirgin karkashin kasa mafi kusa, don Allah?"
+      "Za a iya nuna mani tashar jirgin ƙarƙashin kasa mafi kusa, don Allah?"
      ]
     ],
     [
@@ -888,7 +888,7 @@ export const EXT_ADV_HA_2 = advBlock('ha', 32, [
      "I'm sorry, but we don't have much time. Could you just sign right here, please?"
     ],
     [
-     "Za a iya nuna mani tashar jirgin karkashin kasa mafi kusa, don Allah? Na gode.",
+     "Za a iya nuna mani tashar jirgin ƙarƙashin kasa mafi kusa, don Allah? Na gode.",
      "Would you show me to the nearest underground station, please? Thank you."
     ]
    ],
@@ -947,11 +947,11 @@ export const EXT_ADV_HA_2 = advBlock('ha', 32, [
      "Includes don Allah"
     ],
     "model": [
-     "Za a iya nuna mani tashar jirgin karkashin kasa mafi kusa, don Allah?",
+     "Za a iya nuna mani tashar jirgin ƙarƙashin kasa mafi kusa, don Allah?",
      "Would you show me to the nearest underground station, please?"
     ],
     "evidence": [
-     "Za a iya nuna mani tashar jirgin karkashin kasa mafi kusa, don Allah?",
+     "Za a iya nuna mani tashar jirgin ƙarƙashin kasa mafi kusa, don Allah?",
      "Would you show me to the nearest underground station, please?"
     ]
    }
@@ -959,11 +959,11 @@ export const EXT_ADV_HA_2 = advBlock('ha', 32, [
  },
  {
   "level": "C1",
-  "title": "Adding and concluding: baya ga, bugu da kari, don haka",
-  "goal": "Add a point with baya ga or bugu da kari and conclude with don haka.",
+  "title": "Adding and concluding: baya ga, bugu da ƙari, don haka",
+  "goal": "Add a point with baya ga or bugu da ƙari and conclude with don haka.",
   "can": [
-   "Say Baya ga kudin, … (Apart from the cost, …)",
-   "Add a sentence with Bugu da kari, …",
+   "Say Baya ga kuɗin, … (Apart from the cost, …)",
+   "Add a sentence with Bugu da ƙari, …",
    "Conclude with Don haka …"
   ],
   "words": [
@@ -973,7 +973,7 @@ export const EXT_ADV_HA_2 = advBlock('ha', 32, [
     "phrase"
    ],
    [
-    "bugu da kari",
+    "bugu da ƙari",
     "in addition",
     "phrase"
    ],
@@ -983,7 +983,7 @@ export const EXT_ADV_HA_2 = advBlock('ha', 32, [
     "phrase"
    ],
    [
-    "kwararren",
+    "ƙwararren",
     "expert, excellent",
     "adj"
    ],
@@ -998,7 +998,7 @@ export const EXT_ADV_HA_2 = advBlock('ha', 32, [
     "v"
    ],
    [
-    "kudin",
+    "kuɗin",
     "the cost, the money",
     "n"
    ],
@@ -1008,7 +1008,7 @@ export const EXT_ADV_HA_2 = advBlock('ha', 32, [
     "n"
    ],
    [
-    "madaurin",
+    "maɗaurin",
     "the strap of",
     "n"
    ],
@@ -1029,17 +1029,17 @@ export const EXT_ADV_HA_2 = advBlock('ha', 32, [
    ]
   ],
   "grammar": {
-   "title": "Adding and concluding in writing: baya ga, bugu da kari, don haka",
-   "summary": "Hausa writing adds with Baya ga … (apart from) or Bugu da kari, … (in addition), and concludes with Don haka … (so).",
+   "title": "Adding and concluding in writing: baya ga, bugu da ƙari, don haka",
+   "summary": "Hausa writing adds with Baya ga … (apart from) or Bugu da ƙari, … (in addition), and concludes with Don haka … (so).",
    "body": [
-    "**Baya ga** is followed by a noun and opens the sentence: **Baya ga** kudin, kalar madaurin wuyan bai dace da ni ba. (Apart from the cost, the color of the tie doesn't suit me.) and **Baya ga** wata gawurtaccen hazo, akwai kumburi mai nauyi. (In addition to a thick fog, there was a heavy swell.).",
-    "**Bugu da kari** begins a new sentence that adds one more fact: Shi kwararren makidin fiyano ne. **Bugu da kari,** ya iya waka da kuma rawa sosai. (He is an excellent piano player. In addition, he is a good singer and a very good dancer.).",
+    "**Baya ga** is followed by a noun and opens the sentence: **Baya ga** kuɗin, kalar maɗaurin wuyan bai dace da ni ba. (Apart from the cost, the color of the tie doesn't suit me.) and **Baya ga** wata gawurtaccen hazo, akwai kumburi mai nauyi. (In addition to a thick fog, there was a heavy swell.).",
+    "**Bugu da ƙari** begins a new sentence that adds one more fact: Shi ƙwararren makidin fiyano ne. **Bugu da ƙari,** ya iya waƙa da kuma rawa sosai. (He is an excellent piano player. In addition, he is a good singer and a very good dancer.).",
     "**Don haka** draws a conclusion from the earlier sentence: Ina da kwamfutoci guda biyu, amma duk sun lalace. **Don haka** yanzu ina amfani da 'yar uwata yayin da ba ta nan. (I have two computers, but they're both broken. So now I'm using my sister's while she's away.). It can also open a question: **Don haka** ku da Hanna kuna shirin yin aure? (So are you and Hanna planning on getting married?).",
-    "In an essay add with baya ga or bugu da kari first, then conclude with don haka; the order shows how the points connect."
+    "In an essay add with baya ga or bugu da ƙari first, then conclude with don haka; the order shows how the points connect."
    ],
    "ex": [
     [
-     "Baya ga kudin, kalar madaurin wuyan bai dace da ni ba.",
+     "Baya ga kuɗin, kalar maɗaurin wuyan bai dace da ni ba.",
      "Apart from the cost, the color of the tie doesn't suit me."
     ],
     [
@@ -1047,7 +1047,7 @@ export const EXT_ADV_HA_2 = advBlock('ha', 32, [
      "In addition to a thick fog, there was a heavy swell."
     ],
     [
-     "Shi kwararren makidin fiyano ne. Bugu da kari, ya iya waka da kuma rawa sosai.",
+     "Shi ƙwararren makidin fiyano ne. Bugu da ƙari, ya iya waƙa da kuma rawa sosai.",
      "He is an excellent piano player. In addition, he is a good singer and a very good dancer."
     ],
     [
@@ -1061,15 +1061,15 @@ export const EXT_ADV_HA_2 = advBlock('ha', 32, [
    ],
    "drills": [
     [
-     "Write the phrase that opens a sentence before a noun and means “apart from”: ___ kudin, kalar madaurin wuyan bai dace da ni ba.",
+     "Write the phrase that opens a sentence before a noun and means “apart from”: ___ kuɗin, kalar maɗaurin wuyan bai dace da ni ba.",
      [
       "Baya ga"
      ]
     ],
     [
-     "Write the sentence-opening phrase meaning “In addition,” in: Shi kwararren makidin fiyano ne. ___, ya iya waka da kuma rawa sosai.",
+     "Write the sentence-opening phrase meaning “In addition,” in: Shi ƙwararren makidin fiyano ne. ___, ya iya waƙa da kuma rawa sosai.",
      [
-      "Bugu da kari"
+      "Bugu da ƙari"
      ]
     ],
     [
@@ -1081,7 +1081,7 @@ export const EXT_ADV_HA_2 = advBlock('ha', 32, [
     [
      "Write in Hausa: Apart from the cost, the color of the tie doesn't suit me.",
      [
-      "Baya ga kudin, kalar madaurin wuyan bai dace da ni ba."
+      "Baya ga kuɗin, kalar maɗaurin wuyan bai dace da ni ba."
      ]
     ],
     [
@@ -1099,11 +1099,11 @@ export const EXT_ADV_HA_2 = advBlock('ha', 32, [
    ]
   },
   "dialogue": {
-   "title": "Madaurin wuya",
+   "title": "Maɗaurin wuya",
    "lines": [
     [
      "A",
-     "Nawa ne wannan madaurin wuyan?",
+     "Nawa ne wannan maɗaurin wuyan?",
      "How much is this tie?"
     ],
     [
@@ -1113,7 +1113,7 @@ export const EXT_ADV_HA_2 = advBlock('ha', 32, [
     ],
     [
      "A",
-     "Baya ga kudin, kalar madaurin wuyan bai dace da ni ba.",
+     "Baya ga kuɗin, kalar maɗaurin wuyan bai dace da ni ba.",
      "Apart from the cost, the color of the tie doesn't suit me."
     ],
     [
@@ -1153,11 +1153,11 @@ export const EXT_ADV_HA_2 = advBlock('ha', 32, [
    "kind": "Article",
    "paras": [
     [
-     "Shi kwararren makidin fiyano ne. Bugu da kari, ya iya waka da kuma rawa sosai.",
+     "Shi ƙwararren makidin fiyano ne. Bugu da ƙari, ya iya waƙa da kuma rawa sosai.",
      "He is an excellent piano player. In addition, he is a good singer and a very good dancer."
     ],
     [
-     "Baya ga kudin, kalar madaurin wuyan bai dace da ni ba. Baya ga wata gawurtaccen hazo, akwai kumburi mai nauyi.",
+     "Baya ga kuɗin, kalar maɗaurin wuyan bai dace da ni ba. Baya ga wata gawurtaccen hazo, akwai kumburi mai nauyi.",
      "Apart from the cost, the color of the tie doesn't suit me. In addition to a thick fog, there was a heavy swell."
     ],
     [
@@ -1169,7 +1169,7 @@ export const EXT_ADV_HA_2 = advBlock('ha', 32, [
     {
      "q": "Which connector adds the singing and dancing?",
      "a": [
-      "Bugu da kari",
+      "Bugu da ƙari",
       "In addition"
      ]
     },
@@ -1183,16 +1183,16 @@ export const EXT_ADV_HA_2 = advBlock('ha', 32, [
    ]
   },
   "writing": {
-   "prompt": "Write four short sentences about a person and a problem. Add a second fact with bugu da kari and draw a conclusion with don haka. Keep each sentence short and put the connector at the start.",
-   "sub": "A good answer adds a fact with Bugu da kari and ends with a conclusion introduced by Don haka.",
+   "prompt": "Write a paragraph of 120–150 words about a person and a problem. Add a second fact with bugu da ƙari and draw a conclusion with don haka. Keep each sentence short and put the connector at the start.",
+   "sub": "A good answer adds a fact with bugu da ƙari and ends with a conclusion introduced by Don haka.",
    "use": [
-    "bugu da kari",
+    "bugu da ƙari",
     "don haka",
     "lalace"
    ],
    "model": [
-    "Shi kwararren makidin fiyano ne. Bugu da kari, ya iya waka da kuma rawa sosai. Ina da kwamfutoci guda biyu, amma duk sun lalace. Don haka yanzu ina amfani da 'yar uwata yayin da ba ta nan.",
-    "The model adds with bugu da kari and concludes with don haka."
+    "Yayana Bala ƙwararren makaɗin fiyano ne. Bugu da ƙari, ya iya waƙa da kuma rawa sosai. Baya ga haka, yana koya wa yaran unguwarmu kiɗa kowace Asabar. A watan gobe zai yi wasa a wani babban biki. Don haka ya roƙe ni in taimaka masa. Ina rubuta wasiƙun gayyata a kwamfuta. Yanzu kuma akwai matsala. Ina da kwamfutoci guda biyu, amma duk sun lalace. Ta farko ta faɗi ƙasa, ta biyun kuma ba ta aiki. Bugu da ƙari, mai gyara ya ce aikin zai ɗauki makonni biyu. Don haka yanzu ina amfani da ta 'yar uwata yayin da ba ta nan. Za ta dawo ranar Juma'a, kuma za ta buƙaci kwamfutarta. Saboda haka, dole ne in gama wasiƙun kafin ta dawo. Na koyi darasi daga wannan matsala. Kada mutum ya ajiye muhimmin aiki a wuri ɗaya kawai.",
+    "The model adds facts with bugu da ƙari and baya ga haka, and concludes with don haka and saboda haka."
    ]
   }
  }

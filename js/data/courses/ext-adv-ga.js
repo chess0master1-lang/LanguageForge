@@ -710,15 +710,15 @@ export const EXT_ADV_GA = advBlock('ga', 47, [
    ]
   },
   "writing": {
-   "prompt": "Write four to six sentences about your day in order. Say what you do after dinner, what you do after you come home, and what will not be known until next year. Use tar éis, nuair a and go dtí.",
+   "prompt": "Write a short account (80–100 words) of your day in order. Say what you do after dinner, what you do after you come home, and what will not be known until next year. Use tar éis, nuair a and go dtí.",
    "sub": "A good answer uses tar éis with a noun and a verbal noun, nuair a with a full clause, and go dtí for until.",
    "use": [
     "tar éis",
     "go dtí"
    ],
    "model": [
-    "Tar éis an dinnéir, siúlaim ar an dtrá. Déanfaidh mé staidéar tar éis teacht abhaile dom. Phós sí é nuair a bhí sí 20 d'aois. Ní bheidh a fhios againn go dtí an bhliain seo chugainn.",
-    "The model uses tar éis twice, nuair a once and go dtí for until."
+    "Éirím ar a seacht a chlog gach maidin. Nuair a bhíonn an aimsir go maith, siúlaim ar scoil. Bím ar scoil go dtí a ceathair a chlog. Tar éis teacht abhaile dom, ólaim cupán tae agus léim leabhar. Nuair a thagann mo dheirfiúr abhaile, ithimid an dinnéar le chéile. Tar éis an dinnéir, siúlaim ar an trá leis an madra. Anocht, déanfaidh mé staidéar go dtí a deich a chlog, mar tá scrúdú agam amárach. Ba mhaith liom dul go dtí an ollscoil. An éireoidh liom? Ní bheidh a fhios againn go dtí an bhliain seo chugainn.",
+    "The model uses tar éis with a noun (tar éis an dinnéir) and with a verbal noun (tar éis teacht abhaile dom), nuair a with a full clause, and go dtí for until."
    ]
   }
  },
@@ -907,14 +907,14 @@ export const EXT_ADV_GA = advBlock('ga', 47, [
    ]
   },
   "writing": {
-   "prompt": "Write four to six sentences about a future event. Say what is probable, what is only possible and what is certain, using is dócha go, b'fhéidir go and go cinnte.",
+   "prompt": "Write a short paragraph (100–130 words) about a future event. Say what is probable, what is only possible and what is certain, using is dócha go, b'fhéidir go and go cinnte.",
    "sub": "A good answer grades each claim with a different expression and keeps go or gur after each opening.",
    "use": [
     "go cinnte"
    ],
    "model": [
-    "Is dócha go mbuafaidh Tom. Seans maith nach mbeidh sé róshásta le na pictiúir. B'fhéidir gur tréatúir é Tomás. Tá go leor ann do thosaitheoirí ansin, go cinnte.",
-    "The model moves from probable to possible to certain: is dócha, b'fhéidir, go cinnte."
+    "Beidh cluiche mór ag foireann na scoile Dé Sathairn seo chugainn. Is dócha go mbuafaidh siad, mar d'imir siad go han-mhaith an mhí seo caite. Is dócha freisin go mbeidh slua mór ann, mar tá an cluiche ar siúl inár mbaile féin. B'fhéidir go mbeidh sé ag cur báistí, áfach, agus b'fhéidir nach mbeidh an captaen ábalta imirt, mar ghortaigh sé a chos Dé Luain. Seans maith nach mbeidh sé róshásta má bhíonn air fanacht sa bhaile. B'fhéidir gurb é seo an cluiche deireanach a imreoidh sé don scoil. Tá rud amháin cinnte: beidh mé ann, mar tá an ticéad ceannaithe agam cheana. Má bhuann siad, beidh ceol agus damhsa ann an oíche sin, go cinnte. Má chailleann siad, beidh brón orainn, ach beidh lá maith againn mar sin féin.",
+    "The model grades its claims: is dócha go for the probable, b'fhéidir go, nach and gurb é for the possible, and go cinnte for the certain."
    ]
   }
  },
@@ -1307,14 +1307,14 @@ export const EXT_ADV_GA = advBlock('ga', 47, [
    ]
   },
   "writing": {
-   "prompt": "Write a short formal paragraph of four sentences in which each sentence states a result of the one before. Use dá bharr sin, dá réir sin, mar sin and agus mar sin. Use only the facts of this unit.",
+   "prompt": "Write a short formal paragraph (120–150 words) about a problem in an invented town, in which each step is a result of the one before. Use dá bharr sin, dá réir sin, mar sin and agus mar sin. Label the text as practice.",
    "sub": "A good answer places a connector with a comma at the start of each result sentence and uses agus mar sin once inside a sentence.",
    "use": [
     "mar sin"
    ],
    "model": [
-    "Tá siad criptithe agus mar sin tá sé níos deacra spiaireacht a dhéanamh orthu. Dá bharr sin, tá dhá speiceas d'éisc atá díofa anois, agus dhá cheann eile atá i mbaol, an plobán dronnach san áireamh. Dá réir sin, caitheann na taibheoirí toitíní cannabais ar stáitse, agus is é an téatar féin a mholann don lucht féachana déanamh amhlaidh. Mar sin, tagann cead cúltíre d’aon dáta tosaigh i mí na Bealtaine chun bheith ar fáil ar an 1 Eanáir.",
-    "The model chains results with agus mar sin, dá bharr sin, dá réir sin and mar sin."
+    "Cleachtadh: níl an baile seo ann i ndáiríre. Dúnadh an siopa deireanach sa bhaile anuraidh, agus mar sin bhí ar na daoine dul go dtí an chathair chun bia a cheannach. Dá bharr sin, tháinig méadú mór ar líon na gcarranna ar an mbóthar agus bhí an trácht an-mhall gach maidin. Dá réir sin, bhí páistí agus múinteoirí déanach ar scoil go minic, agus rinne na tuismitheoirí gearán leis an gcomhairle. Mar sin, shocraigh an chomhairle bus nua a chur ar fáil do mhuintir na háite. Thaitin an tseirbhís nua go mór leis na daoine, agus tá an bóthar níos ciúine anois. Níl an fhadhb réitithe go hiomlán, áfach, mar níl bus ar bith ann tar éis a sé a chlog. Dá bharr sin, bíonn ar dhaoine a oibríonn go déanach carr a úsáid fós. Ba chóir bus a chur ar fáil san oíche freisin.",
+    "An invented practice text. The model chains results with agus mar sin inside a sentence and with dá bharr sin, dá réir sin and mar sin, each with a comma, at the start of a sentence."
    ]
   }
  },

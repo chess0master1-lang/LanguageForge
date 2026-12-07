@@ -1,0 +1,817 @@
+# sk: the most frequent core words whose merged dictionary meaning led with a rare, wrong or grammatical-jargon sense. Model-assisted for LanguageForge,
+# awaiting native-speaker review. These replace the dictionary entries for the listed words only.
+je	verb	is; there is (from byť, to be); eats (from jesť)
+sa	pron	oneself (reflexive: myself, yourself …); each other
+v	prep	in, at; on (days)
+na	prep	on, onto; to; for; at
+som	verb	I am (from byť); also marks the past: robil som = I did
+si	verb	you are (from byť); pronoun: to or for oneself
+to	pron	it; that, this
+že	conj	that (viem, že … = I know that …)
+ako	conj	as, like; how; than
+sú	verb	they are; there are (from byť, to be)
+s	prep	with
+z	prep	from, out of; of
+do	prep	to, into; until, by
+o	prep	about; at (a time); in (o hodinu = in an hour)
+ste	verb	you are (plural or polite, from byť, to be)
+by	particle	would (marks the conditional: chcel by = he would like)
+po	prep	after; along, around; up to
+mi	pron	(to) me
+má	verb	he, she, it has (from mať, to have)
+aby	conj	so that, in order to; that (wanting, asking)
+bol	verb	he was, I was (masculine past of byť); noun: pain
+aj	conj	also, too; and; even
+pre	prep	for; because of
+za	prep	behind; for; in, within (a time)
+kde	adv	where
+sme	verb	we are (from byť, to be)
+mám	verb	I have (from mať, to have)
+k	prep	to, towards
+bola	verb	she was, it was (feminine past of byť, to be)
+boli	verb	they were, we were (plural past of byť, to be)
+vo	prep	in, at (form of v before some consonants)
+mestom	noun	city, town (after s, or as a role: je mestom = is a city; from mesto)
+tu	adv	here
+ale	conj	but
+ho	pron	him, it (object)
+toto	pron	this, this one (neuter of tento)
+rád	adj	glad; mám rád = I like; rád čítam = I like reading
+pri	prep	near, by, next to; at, while
+tak	adv	so; like this, that way; well, then
+ti	pron	(to) you (informal)
+roku	noun	of the year, in the year (from rok)
+ťa	pron	you (object, informal)
+ma	pron	me (object)
+veľa	adv	a lot, much, many
+bolo	verb	it was, there was (neuter past of byť, to be)
+kto	pron	who
+nikdy	adv	never
+ja	pron	I
+vám	pron	(to) you (plural or polite)
+vás	pron	you (object, plural or polite)
+so	prep	with (form of s before some consonants)
+bude	verb	he, she, it will be; will (from byť, to be)
+pred	prep	before; in front of; ago
+viac	adv	more
+iba	particle	only, just
+mu	pron	(to) him, (to) it
+majú	verb	they have (from mať, to have)
+ľudí	noun	people (object); of people (from ľudia, človek)
+ešte	adv	still, yet; even; more
+ju	pron	her, it (object form of ona)
+tento	pron	this, this one (masculine)
+hovorí	verb	he, she, it says or speaks (from hovoriť)
+všetko	pron	everything, all
+mal	verb	he had, I had; mal by = should (masculine past of mať)
+chcem	verb	I want (from chcieť)
+toho	pron	of that, that (form of ten, to)
+máš	verb	you have (from mať, to have)
+ľudia	noun	people (plural of človek)
+máte	verb	you have (plural or polite, from mať, to have)
+mali	verb	they had, we had; mali by = should (plural past of mať)
+zo	prep	from, out of; of (form of z before some consonants)
+rada	noun	advice; council; adjective: glad (mám rada = I like, a woman)
+táto	pron	this, this one (feminine of tento)
+až	particle	until, only when; as far as, up to
+neviem	verb	I don't know (from vedieť)
+niekedy	adv	sometimes; sometime, ever
+moja	pron	my, mine (feminine of môj)
+rokov	noun	years (after numbers from 5); of years (from rok)
+každý	pron	every, each; everyone
+domov	adv	home (going home); noun: home
+stále	adv	still; all the time, always
+ani	conj	neither, nor; not even, not either
+cez	prep	through, across, over; during
+všetci	pron	everyone, all (people)
+on	pron	he
+meno	noun	name
+potom	adv	then, after that, later
+viem	verb	I know; I can (from vedieť)
+pravdu	noun	the truth (object form of pravda); mať pravdu = to be right
+knihu	noun	book (object form of kniha)
+chcete	verb	you want (plural or polite, from chcieť)
+deti	noun	children (plural of dieťa)
+väčšina	noun	most, the majority
+tým	pron	with that, by that; to those (form of ten)
+okolo	prep	around; about; past
+francúzsky	adj	French; adverb: in French
+vody	noun	of water (from voda)
+videl	verb	he saw, I saw; seen (masculine past of vidieť)
+dve	num	two (feminine and neuter of dva)
+sám	pron	alone; oneself, myself, himself
+máme	verb	we have (from mať, to have)
+nad	prep	above, over
+chceš	verb	you want (from chcieť)
+mňa	pron	me (stressed or after a preposition)
+nám	pron	(to) us
+pod	prep	under, below
+znamená	verb	it means (from znamenať)
+hovoríš	verb	you say, you speak (from hovoriť)
+mala	verb	she had, I had; mala by = should (feminine past of mať)
+ten	pron	that, that one, the (masculine)
+list	noun	letter; leaf; sheet (of paper)
+im	pron	(to) them
+doma	adv	at home
+aký	pron	what, what kind of; what a …!
+ona	pron	she
+nich	pron	them (after a preposition: pre nich = for them)
+ráno	noun	morning; adverb: in the morning
+jazyk	noun	language; tongue
+nás	pron	us (object)
+vieš	verb	you know; you can (from vedieť)
+ide	verb	he, she, it goes or is going (from ísť)
+povedať	verb	to say, to tell
+svete	noun	world (after na, o: na svete = in the world; from svet)
+mačka	noun	cat
+prišiel	verb	he came, I came (masculine past of prísť)
+knihy	noun	books; of the book (from kniha)
+času	noun	of time (from čas)
+teba	pron	you (object, stressed or after a preposition)
+úplne	adv	completely, totally
+chcel	verb	he wanted, I wanted; chcel by = would like (past of chcieť)
+nemá	verb	he, she, it does not have (from mať)
+miesto	noun	place; space, seat; preposition: instead of
+budem	verb	I will be; I will (from byť, to be)
+predtým	adv	before, earlier
+proti	prep	against
+vie	verb	he, she, it knows; can (from vedieť)
+chce	verb	he, she, it wants (from chcieť)
+kým	conj	while; until; pronoun: with whom (from kto)
+vďaka	noun	thanks; preposition: thanks to
+dvoch	num	two, of two (form of dva, dvaja)
+krajiny	noun	countries; of the country (from krajina)
+skôr	adv	sooner, earlier; rather
+neho	pron	him, it (after a preposition: pre neho = for him)
+asi	adv	probably, perhaps; about (roughly)
+kvôli	prep	because of, for the sake of
+budete	verb	you will be; you will (plural or polite, from byť)
+buď	conj	either (buď … alebo = either … or); verb: be! (from byť)
+množstvo	noun	amount, quantity; a lot (of)
+mnou	pron	me (after s, za: so mnou = with me)
+človek	noun	person, human being, man; one (people in general)
+no	particle	well; yeah; conjunction: but
+budú	verb	they will be; they will (from byť, to be)
+lepšie	adv	better; adjective: better (neuter, plural of lepší)
+spolu	adv	together
+dieťa	noun	child
+iné	adj	other, different; something else (form of iný)
+seba	pron	oneself (myself, yourself … after a preposition)
+celý	adj	whole, entire, all
+mesiac	noun	month; moon
+taktiež	adv	also, likewise
+spoločnosť	noun	company; society
+hovoríte	verb	you say, you speak (plural or polite, from hovoriť)
+práve	adv	just, right now; exactly
+viete	verb	you know; you can (plural or polite, from vedieť)
+nové	adj	new (neuter or plural of nový)
+dosť	adv	enough; quite, rather
+ďalšie	adj	another, more, further; next (neuter or plural of ďalší)
+krajina	noun	country, land; landscape
+kávu	noun	coffee (object form of káva)
+taký	pron	such, like that, so (masculine)
+hovorím	verb	I say, I speak (from hovoriť)
+trochu	adv	a little, a bit
+vodu	noun	water (object form of voda)
+mieste	noun	place (after na, v: na mieste = on the spot; from miesto)
+ľahko	adv	easily; lightly
+iných	adj	of others, other (plural form of iný)
+storočia	noun	of the century; centuries (from storočie)
+psa	noun	dog (object); of the dog (from pes)
+dobré	adj	good (neuter or plural of dobrý)
+šiel	verb	he went, I went (masculine past of ísť)
+dobrá	adj	good (feminine of dobrý)
+naučiť	verb	to teach; naučiť sa = to learn
+nájsť	verb	to find
+skoro	adv	early; soon; almost
+jedno	num	one (neuter of jeden)
+nej	pron	her (after a preposition: o nej = about her)
+krajín	noun	of countries (from krajina)
+krajine	noun	country (after v: v krajine = in the country; from krajina)
+ďalších	adj	of other, further, more (plural form of ďalší)
+rady	adj	glad (mať rady = to like, women); noun: pieces of advice, rows
+patrí	verb	he, she, it belongs (from patriť)
+budeš	verb	you will be; you will (from byť, to be)
+príde	verb	he, she, it will come (from prísť)
+peňazí	noun	of money (from peniaze)
+čím	pron	with what; čím … tým = the … the (form of čo)
+jedna	num	one (feminine of jeden)
+aká	pron	what, what kind of (feminine of aký)
+ženy	noun	women; of the woman (from žena)
+hodiny	noun	hours (from hodina); clock
+sem	adv	here (to this place)
+malé	adj	small, little (neuter or plural of malý)
+časti	noun	parts; of the part (from časť)
+miesta	noun	places; of the place (from miesto)
+meste	noun	city, town (after v: v meste = in town; from mesto)
+volá	verb	he, she calls; volá sa = is called (from volať)
+hudbu	noun	music (object form of hudba)
+išiel	verb	he went, I went (masculine past of ísť)
+zostať	verb	to stay, to remain
+jedia	verb	they eat (from jesť)
+mesta	noun	of the city, of the town (from mesto)
+cestu	noun	road, way, journey (object form of cesta)
+jedného	num	one, of one (form of jeden)
+troch	num	three, of three (form of tri)
+čase	noun	time (after v, o: v tom čase = at that time; from čas)
+sveta	noun	of the world (from svet)
+hovoria	verb	they say, they speak (from hovoriť)
+istý	adj	sure, certain; a certain
+jedlo	noun	food; meal
+vedia	verb	they know; they can (from vedieť)
+vaše	pron	your, yours (neuter or plural of váš)
+vlády	noun	of the government; governments (from vláda)
+ňu	pron	her, it (after a preposition: pre ňu = for her)
+vy	pron	you (plural or polite)
+hore	adv	up, upstairs; at the top
+mne	pron	(to) me (stressed or after a preposition)
+tebou	pron	you (after s, za: s tebou = with you)
+oni	pron	they
+mimo	prep	outside, out of; aside from
+moju	pron	my (object form of moja)
+ruky	noun	hands, arms; of the hand (from ruka)
+takže	conj	so, therefore
+treba	adv	it is necessary, one must; treba mi = I need
+nimi	pron	them (after s, za: s nimi = with them)
+oveľa	adv	much, far (oveľa viac = much more)
+zemi	noun	ground, earth (after na, v: na zemi = on the ground; from zem)
+matka	noun	mother
+ním	pron	him, it (after s, za: s ním = with him)
+vedel	verb	he knew, I knew; could (masculine past of vedieť)
+idem	verb	I go, I am going (from ísť)
+mačky	noun	cats; of the cat (from mačka)
+stať	verb	stať sa = to become; to happen
+prísť	verb	to come, to arrive
+pár	noun	pair, couple; a few
+vojny	noun	of the war; wars (from vojna)
+dostať	verb	to get, to receive; dostať sa = to get to (a place)
+strane	noun	side, page, party (after na, v; from strana)
+dňa	noun	of the day; on (a date; from deň)
+sama	pron	alone; herself, myself (feminine of sám)
+nemecky	adv	in German
+robí	verb	he, she, it does or makes (from robiť)
+ňou	pron	her (after s, za: s ňou = with her)
+dobrú	adj	good (feminine object form of dobrý)
+ceste	noun	road, way, trip (after na, po; from cesta)
+jednu	num	one (feminine object form of jeden)
+tá	pron	that, that one, the (feminine of ten)
+sebe	pron	oneself (to oneself, in oneself; form of seba)
+lebo	conj	because
+vôbec	adv	at all
+jedným	num	one (after s, or as a role; form of jeden)
+rokoch	noun	years (after v, po: po rokoch = after years; from rok)
+obdobie	noun	period, time; season
+cesty	noun	roads, journeys; of the road (from cesta)
+krajinách	noun	countries (after v: v krajinách = in countries; from krajina)
+jem	verb	I eat (from jesť)
+celkom	adv	quite, fairly; completely
+láska	noun	love
+správne	adv	correctly, right; adjective: right (from správny)
+zavolať	verb	to call, to phone
+vedomý	adj	aware, conscious
+hladná	adj	hungry (feminine of hladný)
+dajte	verb	give!, let! (plural or polite, from dať)
+žiadny	pron	no, not any; none
+celú	adj	whole, all (feminine object form of celý)
+dvoma	num	two (pred dvoma rokmi = two years ago; form of dva)
+druhej	adj	second, other (form of druhá, from druhý)
+malo	verb	it had; malo by = it should (neuter past of mať)
+konci	noun	end (na konci = at the end; from koniec)
+jednou	num	one (feminine, after s or as a role; from jeden)
+miest	noun	of places; of cities (from miesto, mesto)
+nerozumiem	verb	I don't understand (from rozumieť)
+prácu	noun	work, job (object form of práca)
+chcela	verb	she wanted, I wanted; chcela by = would like (past of chcieť)
+počul	verb	he heard, I heard (masculine past of počuť)
+vlasy	noun	hair (on the head)
+jazyky	noun	languages; tongues (plural of jazyk)
+nami	pron	us (after s, za: s nami = with us)
+tebe	pron	(to) you (stressed or after a preposition)
+viacej	adv	more (colloquial for viac)
+učiť	verb	to teach; učiť sa = to learn, to study
+navzájom	adv	each other, one another, mutually
+farba	noun	colour; paint
+kvety	noun	flowers (plural of kvet)
+oči	noun	eyes (plural of oko)
+detí	noun	of children; children (after 5 and more; from dieťa)
+zmysel	noun	sense, meaning, point
+psov	noun	dogs (object); of dogs (from pes)
+silný	adj	strong
+inak	adv	otherwise; differently
+ďalej	adv	further, on; next
+nového	adj	of the new, new (form of nový)
+človeka	noun	person, man (object); of a person (from človek)
+jazykom	noun	language, tongue (after s, or as a role; from jazyk)
+mnohé	adj	many (form of mnohý)
+rýchlosť	noun	speed; gear
+slovensky	adv	in Slovak
+pero	noun	pen; feather
+ryby	noun	fish (plural); of the fish (from ryba)
+hneď	adv	immediately, right away
+raz	adv	once; one day; noun: time (tento raz = this time)
+zdravím	verb	hello!, I greet (from zdraviť)
+budeme	verb	we will be; we will (from byť, to be)
+roky	noun	years (plural of rok)
+chceli	verb	they wanted, we wanted; chceli by = would like (past of chcieť)
+stáť	verb	to stand; to cost
+slová	noun	words (plural of slovo)
+tisíc	num	thousand
+ňom	pron	him, it (after o, v, na: o ňom = about him)
+pozor	noun	attention; careful!, watch out!
+ku	prep	to, towards (form of k before k, g)
+ľuďom	noun	to people, for people (from ľudia, človek)
+jazykmi	noun	languages (with, in languages; from jazyk)
+obyvateľov	noun	inhabitants (after numbers); of inhabitants (from obyvateľ)
+jednej	num	one (feminine form of jeden); o jednej = at one o'clock
+získať	verb	to get, to gain, to obtain
+lode	noun	ships, boats; of the ship (from loď)
+deje	verb	deje sa = is happening (from diať sa)
+jablká	noun	apples (plural of jablko)
+istá	adj	sure, certain (feminine of istý)
+isté	adj	certain, sure; to isté = the same thing (neuter of istý)
+pôjdem	verb	I will go (from ísť)
+brata	noun	brother (object); of the brother (from brat)
+budúci	adj	next; future
+čoskoro	adv	soon
+málo	adv	little, few, not much
+čokoľvek	pron	anything, whatever
+najviac	adv	most, the most
+zelená	adj	green (feminine of zelený)
+teda	conj	so, therefore; that is
+vodou	noun	with water (from voda)
+obchod	noun	shop, store; trade, business
+výber	noun	choice, selection
+smerom	noun	in the direction (smerom k = towards; from smer)
+jazykov	noun	of languages (from jazyk)
+zeme	noun	of the earth, of the land (from zem)
+cestujúci	noun	passenger, passengers; traveller
+najmenej	adv	at least; least
+odísť	verb	to leave, to go away
+jediná	adj	only, the only one (feminine of jediný)
+štát	noun	state, country
+jedla	noun	of food, of the meal (from jedlo)
+robia	verb	they do, they make (from robiť)
+naposledy	adv	last, the last time
+išla	verb	she went, I went (feminine past of ísť)
+zmenil	verb	he changed, I changed (masculine past of zmeniť)
+išli	verb	they went, we went (plural past of ísť)
+mladší	adj	younger (from mladý)
+chybu	noun	mistake (object form of chyba)
+práci	noun	work (v práci = at work; from práca)
+dni	noun	days (plural of deň)
+medvede	noun	bears (plural of medveď)
+daj	verb	give!, let! (from dať)
+španielsky	adj	Spanish; adverb: in Spanish
+novú	adj	new (feminine object form of nový)
+dome	noun	house (v dome = in the house; from dom)
+celé	adj	whole, all (neuter or plural of celý)
+okná	noun	windows (plural of okno)
+nakoniec	adv	in the end, finally
+nových	adj	of the new, new (plural form of nový)
+patria	verb	they belong (from patriť)
+cestovanie	noun	travelling, travel
+minimálne	adv	at least; minimally
+zhruba	adv	roughly, about
+oblasť	noun	area, region; field
+prístup	noun	access; approach
+miestom	noun	place (after s, or as a role; from miesto)
+neskoro	adv	late
+chorý	adj	ill, sick
+hovoril	verb	he said, he spoke; I said (masculine past of hovoriť)
+krásne	adv	beautifully; adjective: beautiful (form of krásny)
+nohy	noun	legs, feet (plural of noha)
+bolí	verb	hurts (bolí ma hlava = I have a headache; from bolieť)
+biele	adj	white (neuter or plural of biely)
+chuť	noun	taste; appetite; mám chuť = I feel like
+čaká	verb	he, she, it waits or is waiting (from čakať)
+zmrzlinu	noun	ice cream (object form of zmrzlina)
+kníh	noun	of books (from kniha)
+dcéru	noun	daughter (object form of dcéra)
+buďte	verb	be! (plural or polite, from byť)
+vami	pron	you (after s, za: s vami = with you, plural or polite)
+vnútri	adv	inside
+čierna	adj	black (feminine of čierny)
+more	noun	sea
+čomu	pron	to what (form of čo)
+obľúbený	adj	favourite; popular
+ťažký	adj	difficult, hard; heavy
+nejaký	pron	some, any, a
+naspäť	adv	back
+možnosť	noun	possibility, option; opportunity
+preklad	noun	translation
+muži	noun	men; husbands (plural of muž)
+strany	noun	sides, pages, parties; of the side (from strana)
+celom	adj	whole (v celom meste = in the whole town; from celý)
+údajne	adv	allegedly, reportedly
+stav	noun	state, condition
+skupina	noun	group
+lodí	noun	of ships, of boats (from loď)
+mačku	noun	cat (object form of mačka)
+volám	verb	I call; volám sa = my name is (from volať)
+hmyz	noun	insects
+žijú	verb	they live (from žiť)
+večera	noun	dinner, supper
+von	adv	out, outside (going out)
+jedol	verb	he ate, I ate (masculine past of jesť)
+vzal	verb	he took, I took (masculine past of vziať)
+domáce	adj	home, domestic, home-made (domáce úlohy = homework)
+pripravený	adj	ready, prepared
+nádherný	adj	beautiful, gorgeous, wonderful
+hovorila	verb	she said, she spoke; I said (feminine past of hovoriť)
+slova	noun	of the word (from slovo)
+angličtiny	noun	of English; do angličtiny = into English (from angličtina)
+najlepší	adj	best, the best (from dobrý)
+koňa	noun	horse (object); of the horse (from kôň)
+zemiaky	noun	potatoes (plural of zemiak)
+sobota	noun	Saturday
+študentka	noun	(female) student
+koláč	noun	cake, pie, pastry
+vlakom	noun	by train (from vlak)
+prišli	verb	they came, we came (plural past of prísť)
+vážne	adv	seriously; adjective: serious (form of vážny)
+mori	noun	sea (v mori = in the sea; from more)
+chceme	verb	we want (from chcieť)
+právo	noun	right (entitlement); law
+farbu	noun	colour (object form of farba)
+nová	adj	new (feminine of nový)
+vzduchu	noun	of air (from vzduch)
+stromy	noun	trees (plural of strom)
+cestujete	verb	you travel (plural or polite, from cestovať)
+pozornosť	noun	attention
+predmet	noun	subject (at school); object
+prejsť	verb	to cross, to go through; to pass
+deťmi	noun	children (s deťmi = with children; from dieťa)
+malá	adj	small, little (feminine of malý)
+pokiaľ	conj	if, as long as; as far as (pokiaľ viem = as far as I know)
+rieku	noun	river (object form of rieka)
+kráľa	noun	king (object); of the king (from kráľ)
+prítomnosť	noun	the present; presence
+auta	noun	of the car (from auto)
+volieb	noun	of the elections (from voľby)
+druhý	adj	second; other, another
+krajinou	noun	country (after s, or as a role; from krajina)
+počet	noun	number, count
+predovšetkým	adv	above all, especially, mainly
+vytvoriť	verb	to create, to make
+čítanie	noun	reading
+tancovať	verb	to dance
+taliansky	adj	Italian; adverb: in Italian
+príležitosť	noun	opportunity, chance; occasion
+modrá	adj	blue (feminine of modrý)
+jediné	adj	only, the only (neuter or plural of jediný)
+starší	adj	older, elder (from starý)
+otca	noun	father (object); of the father (from otec)
+kričať	verb	to shout, to scream
+ideme	verb	we go, we are going (from ísť)
+šla	verb	she went, I went (feminine past of ísť)
+číta	verb	he, she reads (from čítať)
+hviezd	noun	of stars (from hviezda)
+smiať	verb	smiať sa = to laugh
+tenis	noun	tennis
+trvať	verb	to last, to take (time); trvať na = to insist on
+učiteľka	noun	(female) teacher
+chcú	verb	they want (from chcieť)
+syna	noun	son (object); of the son (from syn)
+prestať	verb	to stop (doing something)
+pijeme	verb	we drink (from piť)
+ukázať	verb	to show; to point
+mrkvu	noun	carrot, carrots (object form of mrkva)
+pijem	verb	I drink (from piť)
+cieľ	noun	goal, aim; destination, finish
+choďte	verb	go! (plural or polite, from ísť, chodiť)
+hodinky	noun	(wrist) watch
+východ	noun	east; exit; východ slnka = sunrise
+slov	noun	of words (from slovo)
+utiecť	verb	to run away, to escape
+dní	noun	days (after numbers from 5); of days (from deň)
+zuby	noun	teeth (plural of zub)
+použiť	verb	to use
+pokoj	noun	peace, calm, quiet
+veku	noun	of age (vo veku = at the age of; from vek)
+skúška	noun	exam, test; rehearsal, trial
+piatich	num	five, of five (form of päť)
+plávanie	noun	swimming
+ponuku	noun	offer (object form of ponuka)
+slovesá	noun	verbs (plural of sloveso)
+oheň	noun	fire
+veda	noun	science
+svetlá	noun	lights (plural of svetlo)
+iný	adj	other, another, different
+koncom	noun	at the end of; with an end (from koniec)
+smrti	noun	of death (from smrť)
+používať	verb	to use
+známy	adj	well-known, famous; noun: acquaintance
+nutné	adj	necessary (neuter of nutný)
+druhom	adj	second, other (form of druhý); jedno po druhom = one by one
+snehu	noun	of snow (from sneh)
+ročný	adj	annual, yearly; -year-old (64-ročný)
+roka	noun	of the year (from rok)
+organizácia	noun	organisation
+priamo	adv	directly, straight
+vyššie	adv	higher; above; adjective: higher (form of vyšší)
+civilizácia	noun	civilisation
+celého	adj	of the whole, whole (form of celý)
+pobyt	noun	stay (in a place)
+cestách	noun	roads, trips (na cestách = on the road; from cesta)
+prišla	verb	she came, I came (feminine past of prísť)
+čakám	verb	I wait, I am waiting (from čakať)
+vlastne	adv	actually, in fact
+priateľka	noun	(female) friend; girlfriend
+piješ	verb	you drink (from piť)
+veriť	verb	to believe; to trust
+ticho	noun	silence, quiet; adverb: quietly
+dievčatá	noun	girls (plural of dievča)
+obrázok	noun	picture, drawing
+hady	noun	snakes (plural of had)
+ovce	noun	sheep (plural of ovca)
+preložiť	verb	to translate; to move, to postpone
+plus	conj	plus; noun: advantage
+čítate	verb	you read (plural or polite, from čítať)
+cesta	noun	road, way; journey, trip
+spieva	verb	he, she, it sings (from spievať)
+idú	verb	they go, they are going (from ísť)
+niekde	adv	somewhere, anywhere
+vec	noun	thing; matter
+takto	adv	like this, this way
+volajú	verb	they call; volajú sa = they are called (from volať)
+človeku	noun	to a person, for a person (from človek)
+srdca	noun	of the heart (from srdce)
+bál	verb	bál sa = he was afraid, I was afraid (from báť sa); noun: ball (dance)
+ruku	noun	hand, arm (object form of ruka)
+bije	verb	he, she, it beats or hits (from biť)
+poďakovať	verb	poďakovať (sa) = to thank
+vyššia	adj	higher, taller (feminine of vyšší, from vysoký)
+sťažovať	verb	sťažovať sa = to complain; to make difficult
+dosiahnuť	verb	to reach, to achieve
+slovami	noun	with words, in words (from slovo)
+tela	noun	of the body (from telo)
+zápas	noun	match, game; struggle
+pochopiť	verb	to understand, to grasp
+vojne	noun	war (vo vojne = in the war; from vojna)
+steny	noun	walls; of the wall (from stena)
+mestá	noun	cities, towns (plural of mesto)
+príbeh	noun	story
+známa	noun	(female) acquaintance; adjective: well-known (feminine)
+teplotu	noun	temperature (object form of teplota)
+cena	noun	price; prize
+celej	adj	whole, of the whole (feminine form of celý)
+lete	noun	summer (v lete = in summer; from leto)
+učenie	noun	learning, studying; teaching
+hlavou	noun	with the head (from hlava)
+význam	noun	meaning; importance
+korene	noun	roots (plural of koreň)
+preteky	noun	race, races
+nedostatku	noun	of the lack, shortage (from nedostatok)
+ľuďmi	noun	people (s ľuďmi = with people; from ľudia, človek)
+predsedu	noun	chairman (object); of the chairman (from predseda)
+išlo	verb	it went; išlo o = it was about (neuter past of ísť)
+autá	noun	cars (plural of auto)
+ďalším	adj	next, another, further (form of ďalší)
+stredu	noun	of the centre (from stred); Wednesday (v stredu = on Wednesday)
+svetla	noun	of light (from svetlo)
+predseda	noun	chairman, president (of an organisation)
+let	noun	flight
+úrad	noun	office, authority
+mestách	noun	cities, towns (v mestách = in cities; from mesto)
+pôvodne	adv	originally
+nim	pron	them (k nim = to them)
+strán	noun	of sides, pages, parties (from strana)
+viesť	verb	to lead; to run, to conduct
+pochopenie	noun	understanding
+siete	noun	networks, nets; of the network (from sieť)
+jedál	noun	of meals, of dishes (from jedlo)
+korisť	noun	prey; loot
+robíš	verb	you do, you make (from robiť)
+poľsky	adv	in Polish; adjective: Polish
+jazyku	noun	language (v jazyku = in the language; from jazyk)
+čakal	verb	he waited, I waited; expected (masculine past of čakať)
+pijú	verb	they drink (from piť)
+mladá	adj	young (feminine of mladý)
+trpezlivosť	noun	patience
+modré	adj	blue (neuter or plural of modrý)
+počula	verb	she heard, I heard (feminine past of počuť)
+klame	verb	he, she lies (tells lies; from klamať)
+vedela	verb	she knew, I knew; could (feminine past of vedieť)
+odpovedať	verb	to answer, to reply
+prší	verb	it is raining (from pršať)
+prídem	verb	I will come (from prísť)
+teta	noun	aunt
+plán	noun	plan
+istí	adj	sure, certain (masculine plural of istý)
+domu	noun	of the house, to the house (from dom)
+očividne	adv	obviously, clearly
+robil	verb	he did, he made; I did (masculine past of robiť)
+zlato	noun	gold; darling
+grécky	adj	Greek; adverb: in Greek
+domom	noun	house (pred domom = in front of the house; from dom)
+pekné	adj	nice, pretty (neuter or plural of pekný)
+vieme	verb	we know; we can (from vedieť)
+moc	noun	power; adverb: very, much (colloquial)
+samozrejme	adv	of course, naturally
+čierne	adj	black (neuter or plural of čierny)
+rozprávať	verb	to talk, to speak; to tell (a story)
+pekne	adv	nicely, beautifully
+spraviť	verb	to do, to make
+hra	noun	game; play
+varí	verb	he, she cooks; is cooked, boils (from variť)
+ruke	noun	hand (v ruke = in the hand; from ruka)
+časovať	verb	to conjugate (a verb)
+ruka	noun	hand; arm
+pôjdete	verb	you will go (plural or polite, from ísť)
+fínsky	adj	Finnish; adverb: in Finnish
+účet	noun	bill; account
+dobrí	adj	good (masculine plural of dobrý)
+chodil	verb	he used to go, he went; I used to go (past of chodiť)
+zaplatiť	verb	to pay
+čakaj	verb	wait! (from čakať)
+zdravie	noun	health
+tromi	num	three (pred tromi rokmi = three years ago; form of tri)
+mená	noun	names (plural of meno)
+vlani	adv	last year
+rukách	noun	hands (v rukách = in the hands; from ruka)
+zime	noun	winter (v zime = in winter; from zima)
+dobrým	adj	good (after s, or as a role; form of dobrý)
+krajinu	noun	country (object form of krajina)
+porozprávať	verb	to tell; porozprávať sa = to talk, to have a chat
+kamene	noun	stones (plural of kameň)
+prešiel	verb	he crossed, went through or passed (past of prejsť)
+aute	noun	car (v aute = in the car; from auto)
+čakala	verb	she waited, I waited; expected (feminine past of čakať)
+zbraň	noun	weapon
+viery	noun	of faith, of belief (from viera)
+žiaľ	particle	unfortunately; noun: grief, sorrow
+starý	adj	old
+rade	noun	row (v prvom rade = first of all; from rad)
+prijať	verb	to accept, to receive
+druhé	adj	second; other (neuter or plural of druhý)
+zoznam	noun	list
+návrh	noun	proposal, suggestion; design
+malej	adj	small, little (feminine form of malý)
+ovládať	verb	to control; to master, to know well
+leta	noun	of the summer (from leto)
+vlastní	verb	he, she, it owns (from vlastniť)
+študentom	noun	to the students; as a student (from študent)
+traja	num	three (men or mixed group)
+dvaja	num	two (men or mixed group)
+voľbách	noun	elections (vo voľbách = in the elections; from voľby)
+voľby	noun	elections, election (from voľba, choice)
+bunky	noun	cells; of the cell (from bunka)
+predávajú	verb	they sell; predávajú sa = are sold (from predávať)
+pšenicu	noun	wheat (object form of pšenica)
+druh	noun	kind, type; species
+jazdiť	verb	to ride; to drive
+konať	verb	to act; konať sa = to take place
+mnohí	adj	many, many people (masculine plural of mnohý)
+mora	noun	of the sea (from more)
+nohách	noun	legs, feet (na nohách = on one's feet; from noha)
+vládu	noun	government (object form of vláda)
+vyrobiť	verb	to make, to produce
+názov	noun	name, title (of a thing)
+vetra	noun	of the wind (from vietor)
+juhu	noun	south (na juhu = in the south; from juh)
+osôb	noun	people, persons (after numbers from 5; from osoba)
+použitie	noun	use
+obavy	noun	worries, fears, concerns (plural of obava)
+ďalšími	adj	with other, further, more (plural form of ďalší)
+hovorca	noun	spokesman, spokesperson
+počtu	noun	of the number (from počet)
+výkon	noun	performance; power, output
+naďalej	adv	still, further, as before
+typ	noun	type, kind
+iní	adj	other, others (masculine plural of iný)
+menom	noun	by name, called (from meno)
+postupne	adv	gradually, step by step
+kultúrny	adj	cultural; cultured
+inej	adj	other, another (feminine form of iný)
+vedy	noun	of science; sciences (from veda)
+údolí	noun	valley (v údolí = in the valley; from údolie)
+cestou	noun	on the way; by way of (from cesta)
+film	noun	film, movie
+pravdepodobnosť	noun	probability, likelihood
+novej	adj	new, of the new (feminine form of nový)
+poskytnúť	verb	to provide, to give
+ďalší	adj	another, further; next
+mačkovité	adj	feline, of the cat family (mačkovité šelmy = big cats)
+dokumentu	noun	of the document (from dokument)
+celých	adj	whole, full (plural form of celý)
+riek	noun	of rivers (from rieka)
+voláš	verb	you call; voláš sa = your name is (from volať)
+piatej	adj	fifth (form of piaty); o piatej = at five o'clock
+okamžite	adv	immediately, at once
+zvedavý	adj	curious
+ješ	verb	you eat (from jesť)
+varím	verb	I cook (from variť)
+šli	verb	they went, we went (plural past of ísť)
+ulici	noun	street (na ulici = in the street; from ulica)
+skutočný	adj	real, actual, true
+pije	verb	he, she, it drinks (from piť)
+lekárka	noun	(female) doctor
+mier	noun	peace
+šach	noun	chess; check (in chess)
+klamal	verb	he lied, I lied (masculine past of klamať)
+hovoríme	verb	we say, we speak (from hovoriť)
+pôjde	verb	he, she, it will go (from ísť)
+hej	particle	yeah, yes (informal); hey!
+aha	intj	oh, I see; aha; look!
+práce	noun	of work; jobs, works (from práca)
+jedli	verb	they ate, we ate (plural past of jesť)
+ideš	verb	you go, you are going (from ísť)
+cestujem	verb	I travel (from cestovať)
+bojíš	verb	bojíš sa = you are afraid (from báť sa)
+idete	verb	you go, you are going (plural or polite, from ísť)
+rukopis	noun	handwriting; manuscript
+toľko	adv	so much, so many
+hovor	verb	speak!, talk! (from hovoriť); noun: phone call
+zle	adv	badly, wrong
+robíme	verb	we do, we make (from robiť)
+spokojný	adj	satisfied, content
+futbal	noun	football (soccer)
+skákať	verb	to jump
+chodí	verb	he, she goes (regularly), walks (from chodiť)
+zmeniť	verb	to change
+rob	verb	do!, make! (from robiť)
+neustále	adv	constantly, all the time
+myš	noun	mouse (animal or computer)
+pyšný	adj	proud; haughty
+robila	verb	she did, she made; I did (feminine past of robiť)
+zdraví	verb	he, she greets (from zdraviť)
+vstúpiť	verb	to enter, to go in
+rokmi	noun	years (pred rokmi = years ago; from rok)
+gruzínsky	adj	Georgian; adverb: in Georgian
+staré	adj	old (neuter or plural of starý)
+čakáte	verb	you wait, you are waiting (plural or polite, from čakať)
+okamih	noun	moment, instant
+cestujú	verb	they travel (from cestovať)
+rýb	noun	of fish (plural, from ryba)
+kuchárka	noun	(female) cook; cookbook
+medveďa	noun	bear (object); of the bear (from medveď)
+opraviť	verb	to repair, to fix; to correct
+vedeli	verb	they knew, we knew; could (plural past of vedieť)
+fazuľu	noun	beans (object form of fazuľa)
+čakáš	verb	you wait, you are waiting (from čakať)
+volala	verb	she called; volala sa = her name was (past of volať)
+hodne	adv	a lot, much, quite (colloquial)
+názoru	noun	of the opinion (podľa môjho názoru = in my opinion; from názor)
+vegetariánka	noun	(female) vegetarian
+zimu	noun	winter (object form of zima)
+živý	adj	alive, living; lively
+spoločne	adv	together, jointly
+lietajú	verb	they fly (from lietať)
+čítala	verb	she read, I read (feminine past of čítať)
+novým	adj	new (after s, or as a role; form of nový)
+zákaz	noun	ban, prohibition (zákaz parkovania = no parking)
+slovies	noun	of verbs (from sloveso)
+krabica	noun	box
+neni	verb	is not (colloquial; standard: nie je)
+iná	adj	other, another, different (feminine of iný)
+vybrať	verb	to choose, to pick; to take out
+pripraviť	verb	to prepare; pripraviť sa = to get ready
+zrazu	adv	suddenly, all of a sudden
+druhú	adj	second, other (feminine object form of druhý)
+dokázať	verb	to manage, to be able to; to prove
+malú	adj	small, little (feminine object form of malý)
+predstavenie	noun	performance, show; introduction
+suché	adj	dry (neuter or plural of suchý)
+druhá	adj	second; other (feminine of druhý)
+nechať	verb	to leave; to let, to allow
+neporiadok	noun	mess, disorder
+ohňa	noun	of the fire (from oheň)
+vek	noun	age
+ciele	noun	goals, aims (plural of cieľ)
+nedostatok	noun	lack, shortage; flaw
+divadlo	noun	theatre
+zmien	noun	of changes (from zmena)
+zvonček	noun	bell, doorbell
+okne	noun	window (pri okne = by the window; from okno)
+okna	noun	of the window (from okno)
+jestvuje	verb	exists, there is (from jestvovať)
+pitie	noun	drinking; drink, something to drink
+karty	noun	cards (plural of karta); hrať karty = to play cards
+prispôsobiť	verb	to adapt; prispôsobiť sa = to adjust
+ľadom	noun	with ice (from ľad)
+strachu	noun	of fear (from strach)
+hovoriaci	noun	speaker; adjective: speaking
+dne	noun	bottom (na dne = at the bottom; from dno)
+dane	noun	taxes; of the tax (from daň)
+iného	adj	other, else, different (form of iný)
+osoby	noun	people, persons; of the person (from osoba)
+spojenie	noun	connection, link
+momentálne	adv	at the moment, currently
+zmenila	verb	she changed, I changed (feminine past of zmeniť)
+veže	noun	towers; of the tower (from veža)
+osobe	noun	person (o osobe = about a person; from osoba)
+zistiť	verb	to find out
+neba	noun	of the sky, of heaven (from nebo)
+zabezpečiť	verb	to ensure, to provide; to secure
+ciest	noun	of roads, of journeys (from cesta)
+cítiť	verb	to feel; to smell
+podozrenie	noun	suspicion
+fotografií	noun	of photos, photographs (from fotografia)
+presvedčenie	noun	conviction, belief
+hlavy	noun	heads; of the head (from hlava)
+golf	noun	golf
+trieda	noun	class; classroom
+štýl	noun	style
+pohľad	noun	look, glance; view
+menu	noun	menu; to the name (napriek svojmu menu = despite its name; from meno)
+ne	pron	them (things, women; after a preposition: na ne = for them)

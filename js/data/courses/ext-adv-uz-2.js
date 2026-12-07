@@ -691,7 +691,7 @@ export const EXT_ADV_UZ_2 = advBlock('uz', 34, [
    ]
   },
   "writing": {
-   "prompt": "Write four short questions: two polite questions to a stranger about age and surname, and two informal questions to a friend about a house and some birds.",
+   "prompt": "Write two short messages with questions (80–100 words in all): in the first, ask a stranger two polite questions about age and surname; in the second, ask a friend two informal questions about a house and some birds.",
    "sub": "A good answer keeps -ingiz with siz and -ing with sen.",
    "use": [
     "yoshingiz",
@@ -699,8 +699,8 @@ export const EXT_ADV_UZ_2 = advBlock('uz', 34, [
     "sening"
    ],
    "model": [
-    "Yoshingiz nechada? Familiyangiz nima? Sening uying bormi? Mening qushlarimni ko'rmadingmi?",
-    "The model pairs two polite questions with two informal ones."
+    "1) Assalomu alaykum! Men maktabda o'qituvchi bo'lib ishlayman. Siz bizning maktabda o'qimoqchisiz, shuning uchun sizga ikki savolim bor. Familiyangiz nima? Yoshingiz nechada? Iltimos, menga bugun javob bering. Telefon raqamim 9876-5432. Diqqatingiz uchun rahmat! 2) Salom, Tom! Nima gap? Mening bir muammom bor. Mening qushlarimni ko'rmadingmi? Ular ikkita: biri oq, biri qora. Men kecha derazani ochdim va ular uchib ketdi. Sen hozir qayerda yashaysan? Sening uying bormi? Uying maktab yaqinida bo'lsa, qushlarim o'sha yerda bo'lishi mumkin. Iltimos, daraxtlarga qara. Ularni ko'rsang, menga telefon qil. Seni kutaman!",
+    "The model keeps -ingiz and siz in every sentence to the stranger, and -ing and sen in every sentence to the friend."
    ]
   },
   "situations": [
@@ -927,7 +927,7 @@ export const EXT_ADV_UZ_2 = advBlock('uz', 34, [
    ]
   },
   "writing": {
-   "prompt": "Write two sentences for a travel guide that speak to the reader politely: one obligation and one condition. Then add one informal command to a friend.",
+   "prompt": "Write a short text for a travel guide (100–130 words) that speaks to the reader politely, with at least one obligation and one condition. Then add one informal command to a friend.",
    "sub": "A good answer uses siz with -ishingiz kerak or -sangiz for the guide, and the bare command for the friend.",
    "use": [
     "bron",
@@ -935,8 +935,8 @@ export const EXT_ADV_UZ_2 = advBlock('uz', 34, [
     "ishingni"
    ],
    "model": [
-    "Barcha hollarda siz aviakompaniyaga bevosita telefon qilish orqali bron qilishingiz kerak. Ishingni qil!",
-    "The model gives a formal obligation to the reader and an informal command to a friend."
+    "Hurmatli sayohatchi! Sayohatdan oldin bir necha qoidani bilishingiz kerak. Barcha hollarda siz aviakompaniyaga bevosita telefon qilish orqali bron qilishingiz kerak. Agar siz chiptani oldindan sotib olsangiz, u arzonroq bo'lishi mumkin. Aeroportga kamida ikki soat oldin kelishingiz kerak. Pasportingizni uyda qoldirmang va undan nusxa oling. Agar siz dori ichsangiz, shifokor bergan hujjatni ham olib keling. Mehmonxonaga kechqurun yetib borsangiz, bu haqda oldindan xabar bering. Boshqa mamlakatda mahalliy qoidalarni ham bilishingiz kerak. Masalan, odamlarni suratga olishdan avval ulardan ruxsat olishingiz kerak. Agar siz bir oz iltifot qilsangiz, odamlar sizga yordam beradi. Va eng muhimi: shoshilmang, chunki sayohat nafaqat yangi joylar, balki yangi do'stlar hamdir. Oq yo'l! Do'stim Tom uchun: sen hali ham uydasan va kitob o'qiyapsan. Ishingni qil!",
+    "The model keeps the guide formal with siz, -ishingiz kerak and -sangiz, and changes to sen and a bare command only for the friend at the end."
    ]
   },
   "situations": [
@@ -1189,7 +1189,7 @@ export const EXT_ADV_UZ_2 = advBlock('uz', 34, [
    ]
   },
   "writing": {
-   "prompt": "Write a short news-style summary of three sentences: a growth with a multiplier, an expected rise and a minimum figure.",
+   "prompt": "Write a short news bulletin (120–150 words; the local news may be invented) with a growth with a multiplier, an expected rise and a minimum figure.",
    "sub": "A good answer uses martaga o'sdi, kutilmoqda and kamida.",
    "use": [
     "o'sdi",
@@ -1197,8 +1197,8 @@ export const EXT_ADV_UZ_2 = advBlock('uz', 34, [
     "kamida"
    ],
    "model": [
-    "O'sha vaqtlardan buyon Xitoyning iqtisodiy hajmi 90 martaga o'sdi. Qurbonlar soni 15 ta, bu sonning o'sishi kutilmoqda. Hozirga qadar kamida olti kishi o'lgani tasdiqlangan.",
-    "The model reports a past growth, an expected rise and a confirmed minimum, in attested news patterns."
+    "1) Iqtisodiyot. Xitoyda iqtisodiyotdagi ilk islohotlar Den Syaoping rahbarligi ostida amalga oshirilgan. O'sha vaqtlardan buyon Xitoyning iqtisodiy hajmi 90 martaga o'sdi. 2) Mahalliy xabarlar. Kecha kechqurun kuchli yomg'ir tufayli daryo suvi ikki qishloqqa yetib keldi. Qurbonlar soni 15 ta, bu sonning o'sishi kutilmoqda. Hozirga qadar kamida olti kishi qutqarib olindi. Kamida yuzta uy suv ostida, taxminan 300 ta uy esa elektr tokisiz qoldi. Qidiruv ishlari yomon ob-havoga duch kelmoqda. Mahalliy shifoxonadagi bemorlar soni bir kunda uch martaga o'sdi. Rasmiylar aholiga suv va ovqat berilayotganini ma'lum qildi. Maktablar dushanba kuniga qadar yopiq bo'ladi. 3) Ob-havo. Keyingi ikki kunda yomg'ir davom etishi kutilmoqda. Bugun harorat taxminan o'n daraja bo'ladi, shamol tezligi esa soatiga 80 kilometrga yetishi mumkin. Haydovchilarga ehtiyot bo'lish va daryo yaqinidagi yo'llardan foydalanmaslik tavsiya etiladi. Keyingi xabarlar kechki soat oltida e'lon qilinadi. Diqqatingiz uchun rahmat.",
+    "The model reports growth twice with martaga o'sdi, marks expectations with kutilmoqda and gives minimum figures with kamida; the flood and the weather are invented for practice."
    ]
   }
  }

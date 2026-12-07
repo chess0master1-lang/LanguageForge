@@ -1,0 +1,715 @@
+# af: the most frequent core words whose merged dictionary meaning led with a rare, wrong or grammatical-jargon sense. Model-assisted for LanguageForge,
+# awaiting native-speaker review. These replace the dictionary entries for the listed words only.
+die	article	the
+is	verb	am, is, are (from wees, to be); was, were (in the passive)
+het	verb	have, has (from hê); marks the past tense (het gesien: saw)
+nie	adv	not (usually repeated at the end of the sentence)
+van	prep	of; from; surname (as a noun)
+en	conj	and
+in	prep	in, into
+te	prep	to (before a verb: om te gaan); too (te groot: too big)
+om	prep	at (a time); around (om te: to, in order to)
+ek	pron	I
+dit	pron	it; this, that
+jy	pron	you (singular, as subject)
+vir	prep	for; to (before a person who receives something)
+was	verb	was, were (from wees, to be); to wash
+word	verb	to become; is, are being (forms the passive)
+op	prep	on, upon; up
+met	prep	with
+dat	conj	that (joining clauses)
+hy	pron	he
+ons	pron	we, us; our
+jou	pron	you (singular, as object); your
+of	conj	or; whether, if
+sy	pron	she; his, its
+my	pron	me; my
+na	prep	after; to, towards
+hierdie	det	this, these
+aan	prep	on, at; to
+baie	adv	very; many, much, a lot
+wees	verb	to be; orphan (as a noun)
+daar	adv	there
+oor	prep	over, about; because (as a conjunction); ear (as a noun)
+gaan	verb	to go; going to, will
+maar	conj	but; only, just (as an adverb)
+by	prep	at, with, by; bee (as a noun)
+hul	pron	their; they, them (short form of hulle)
+ander	adj	other, others
+meer	adv	more; lake (as a noun)
+mense	noun	people (plural of mens)
+soos	conj	like, as, such as
+tot	prep	until, to, up to
+ook	adv	also, too
+een	num	one
+toe	conj	when (in the past); then; closed, shut
+gebruik	verb	to use; used; use, custom (as a noun)
+so	adv	so, like this, in this way
+haar	pron	her; hair (as a noun)
+hoe	adv	how
+sou	verb	would (from sal)
+uit	prep	out, out of, from
+kom	verb	to come; let's (kom ons)
+gesê	verb	said, told (from sê)
+groot	adj	big, large, great
+begin	verb	to begin, start; beginning (as a noun)
+net	adv	only, just; net (as a noun)
+hou	verb	to hold, keep (hou van: to like)
+hom	pron	him
+teen	prep	against; by (a time); at (a speed)
+jaar	noun	year
+tyd	noun	time
+laat	verb	to let, allow; to make, have (done); late (as an adjective)
+bly	verb	to stay, live (somewhere); glad, happy (as an adjective)
+geen	det	no, not any, none
+nuwe	adj	new (before a noun; from nuut)
+land	noun	country, land
+nou	adv	now; narrow (as an adjective)
+af	adv	off, down; finished
+gemaak	verb	made (from maak)
+onder	prep	under, below; among
+goed	adj	good, well; things, stuff (as a noun)
+voor	prep	before; in front of
+daardie	det	that, those
+kinders	noun	children (plural of kind)
+deel	noun	part, share; to share, divide
+gehad	verb	had (from hê, to have)
+alle	det	all, every
+help	verb	to help
+nodig	adj	necessary, needed (nodig hê: to need)
+lande	noun	countries, lands (plural of land)
+goeie	adj	good (before a noun; from goed)
+kry	verb	to get, receive; to find
+hier	adv	here
+kon	verb	could (from kan)
+u	pron	you, your (formal)
+gedoen	verb	done, did (from doen)
+klein	adj	small, little
+party	noun	party (political); some (people or things)
+dalk	adv	perhaps, maybe
+plek	noun	place, spot; room, space
+stel	verb	to put, set; set (as a noun) (stel belang: be interested)
+gevolg	noun	result, consequence; followed (from volg)
+leer	verb	to learn; to teach; leather, ladder (as a noun)
+mees	adv	most
+verstaan	verb	to understand
+gesien	verb	seen, saw (from sien)
+bekend	adj	known, well-known, familiar
+dag	noun	day; hello (as a greeting)
+maklik	adj	easy, easily
+paar	noun	pair, couple; few ('n paar: a few)
+drie	num	three
+moontlik	adj	possible; possibly
+gevind	verb	found (from vind)
+lewe	noun	life; to live (as a verb)
+genoeg	adv	enough
+staat	noun	state (in staat wees: to be able)
+diere	noun	animals (plural of dier)
+kos	noun	food; to cost (as a verb)
+bestaan	verb	to exist (bestaan uit: to consist of)
+mens	noun	person, human being; one, you (people in general)
+aangesien	conj	since, because, as
+gegaan	verb	gone, went (from gaan)
+beter	adj	better (from goed)
+grootste	adj	biggest, largest, greatest (from groot)
+niks	pron	nothing
+eilande	noun	islands (plural of eiland)
+koop	verb	to buy
+binne	prep	inside, within
+kar	noun	car; cart
+sluit	verb	to close, shut, lock (sluit in: to include)
+lyk	verb	to look, seem, appear; corpse (as a noun)
+verwag	verb	to expect
+beste	adj	best; dear (opening a letter)
+moes	verb	had to, must have; should (from moet)
+geword	verb	become, became (from word)
+myl	noun	mile
+pad	noun	road, path, way
+weg	adv	away, gone
+studente	noun	students (plural of student)
+plekke	noun	places (plural of plek)
+algemeen	adj	general, common
+dra	verb	to carry; to wear; to bear (fruit)
+slaap	verb	to sleep; sleep (as a noun)
+gebou	noun	building; built (from bou)
+gekom	verb	come, came (from kom)
+gevra	verb	asked (from vra)
+voëls	noun	birds (plural of voël)
+ou	adj	old (before a noun; from oud); guy (as a noun)
+anders	adv	different, differently; else, otherwise
+rivier	noun	river
+dinge	noun	things (plural of ding)
+nasionale	adj	national (before a noun; from nasionaal)
+nadat	conj	after
+reg	adj	right, correct; ready; law, right (as a noun)
+soek	verb	to look for, search; to want
+moeilik	adj	difficult, hard
+beweeg	verb	to move
+span	noun	team
+sit	verb	to sit; to put, place
+enigste	adj	only, sole
+dan	adv	then; than (in older comparisons)
+bietjie	adv	a little, a bit ('n bietjie)
+sin	noun	sentence; sense, meaning
+kort	adj	short; to need, lack (as a verb)
+koning	noun	king
+hoof	noun	head, chief; main (in compounds: hoofrede)
+vorm	noun	form, shape; to form (as a verb)
+gehoor	verb	heard (from hoor); hearing, audience (as a noun)
+vlieg	verb	to fly; fly (insect, as a noun)
+maand	noun	month
+verlaat	verb	to leave, abandon
+groter	adj	bigger, larger, greater (from groot)
+week	noun	week
+bring	verb	to bring, take
+ouers	noun	parents (plural of ouer)
+gepraat	verb	talked, spoke, spoken (from praat)
+tipe	noun	type, kind
+trek	verb	to pull, draw; to move house (trek aan: to put on)
+geskryf	verb	written, wrote (from skryf)
+man	noun	man; husband
+the	article	-
+heel	adj	whole, entire; quite, very (as an adverb)
+lig	noun	light; light, not heavy (as an adjective); to lift
+mans	noun	men, husbands (plural of man)
+gelei	verb	led, guided (from lei)
+streek	noun	region, area; trick, prank
+nag	noun	night
+agter	prep	behind
+self	pron	self; myself, yourself, himself...
+ontmoet	verb	to meet; met
+vriende	noun	friends (plural of vriend)
+skryf	verb	to write
+minute	noun	minutes (plural of minuut)
+probleme	noun	problems (plural of probleem)
+rede	noun	reason; speech
+dae	noun	days (plural of dag)
+tale	noun	languages (plural of taal)
+vlug	noun	flight; to flee (as a verb)
+oop	adj	open; free, vacant
+motor	noun	car; motor, engine
+vroeg	adj	early
+waarvan	adv	of which, from which, about which
+hoor	verb	to hear
+belangrik	adj	important
+hand	noun	hand
+raak	verb	to get, become; to touch, hit
+gebly	verb	stayed, lived (from bly)
+gekry	verb	got, received; found (from kry)
+park	noun	park
+maatskappy	noun	company, firm
+gedink	verb	thought (from dink)
+lang	adj	long (before a noun; from lank)
+beheer	noun	control, management; to manage, control
+jare	noun	years (plural of jaar)
+kant	noun	side, edge; lace
+hoë	adj	high, tall (before a noun; from hoog)
+gedrag	noun	behaviour, conduct
+gebaseer	adj	based (on) (from baseer)
+area	noun	area, region
+skoon	adj	clean
+hospitaal	noun	hospital
+bank	noun	bank; bench, sofa
+skool	noun	school
+stede	noun	cities, towns (plural of stad)
+klas	noun	class
+woorde	noun	words (plural of woord)
+eers	adv	first, at first; only (nie eers: not even)
+aanvaar	verb	to accept
+vroue	noun	women, wives (plural of vrou)
+sekere	det	certain, some
+ondersoek	noun	investigation, inquiry; to investigate, examine
+wetenskaplike	noun	scientist; scientific (before a noun)
+lief	adj	fond, loving, dear (lief wees vir: to love)
+haat	verb	to hate; hatred (as a noun)
+gehelp	verb	helped (from help)
+wou	verb	wanted to (from wil)
+ys	noun	ice
+bevolking	noun	population
+doel	noun	goal, aim, purpose
+tye	noun	times (plural of tyd)
+ontwikkel	verb	to develop
+ondersteun	verb	to support
+burgers	noun	citizens; burgers (plural of burger)
+nasies	noun	nations (plural of nasie)
+reisigers	noun	travellers (plural of reisiger)
+gekoop	verb	bought (from koop)
+wonder	verb	to wonder; wonder, miracle (as a noun)
+dom	adj	stupid, dumb
+oud	adj	old
+musiek	noun	music
+dog	verb	thought (wrongly; old past of dink); but (formal)
+los	adj	loose; to leave, let go (as a verb)
+meter	noun	metre; meter (measuring device)
+loop	verb	to walk; to go, leave
+geloof	noun	faith, belief, religion
+vuur	noun	fire
+betrokke	adj	involved, concerned
+want	conj	because, for
+huidige	adj	current, present
+toneel	noun	stage, theatre, drama; scene
+materie	noun	matter, substance
+jammer	adj	sorry; a pity
+laas	adv	last, the last time
+aangekom	verb	arrived (from aankom)
+gegee	verb	given, gave (from gee)
+waarom	adv	why
+bel	verb	to call, phone, ring
+nat	adj	wet
+boeke	noun	books (plural of boek)
+katte	noun	cats (plural of kat)
+hoop	verb	to hope; hope; heap, pile (as a noun)
+lekker	adj	nice, pleasant, enjoyable; tasty
+slegte	adj	bad (before a noun; from sleg)
+ware	adj	true, real (before a noun; from waar)
+teenoor	prep	towards (a person); opposite; compared with
+hoër	adj	higher, taller (from hoog)
+regte	noun	rights (plural of reg); right, real (before a noun)
+weermag	noun	army, defence force
+gebied	noun	area, region; field
+program	noun	programme, program
+verklaar	verb	to declare, state; to explain
+waarin	adv	in which
+bekende	adj	well-known, famous (before a noun); acquaintance (as a noun)
+toelaat	verb	to allow, let
+selle	noun	cells (plural of sel)
+families	noun	families (plural of familie)
+film	noun	film, movie
+gevorm	verb	formed, shaped (from vorm)
+atome	noun	atoms (plural of atoom)
+elemente	noun	elements (plural of element)
+skep	verb	to create; to scoop, dish up
+ontwerp	noun	design, plan; to design (as a verb)
+eeue	noun	centuries (plural of eeu)
+verskil	noun	difference; to differ (as a verb)
+wilde	adj	wild (before a noun; from wild)
+kind	noun	child
+geëet	verb	eaten, ate (from eet)
+steek	verb	to stab, sting; stitch, sting (as a noun)
+vraag	noun	question; demand
+gelees	verb	read (past; from lees)
+omtrent	adv	about, approximately
+bespreek	verb	to discuss; to book, reserve
+eens	adv	once (dit eens wees: to agree; nie eens: not even)
+natuurlik	adv	of course, naturally; natural
+aantal	noun	number ('n aantal: a number of, several)
+hoogste	adj	highest, tallest (from hoog)
+berig	noun	report, news item, message
+voorkom	verb	to occur, appear (VOORkom); to prevent (voorKOM)
+ruimte	noun	space; room
+basis	noun	base; basis
+berge	noun	mountains (plural of berg)
+verkeer	noun	traffic
+tuiste	noun	home
+middel	noun	means; remedy; middle, waist
+reeks	noun	series
+storm	noun	storm
+oos	adv	east
+vroeër	adv	earlier; formerly (from vroeg)
+behalwe	prep	except, besides
+nes	conj	just like, just as; nest (as a noun)
+besoekers	noun	visitors (plural of besoeker)
+geplaas	verb	placed, put, posted (from plaas)
+spesiale	adj	special (before a noun; from spesiaal)
+hoofsaaklik	adv	mainly, mostly
+inligting	noun	information
+makliker	adj	easier, more easily (from maklik)
+vrae	noun	questions (plural of vraag)
+dronk	adj	drunk
+brand	verb	to burn; fire (as a noun)
+kook	verb	to cook; to boil
+ouer	noun	parent; older (from oud, as an adjective)
+skaars	adv	hardly, barely; scarce, rare
+idee	noun	idea
+voël	noun	bird
+gesit	verb	sat; put (from sit)
+bome	noun	trees (plural of boom)
+eintlik	adv	actually, really
+gou	adv	quickly, soon
+hard	adj	hard; loud
+saak	noun	matter, case; business
+huise	noun	houses (plural of huis)
+volle	adj	full, whole (before a noun; from vol)
+ry	verb	to drive, ride; row, line (as a noun)
+tree	noun	step, pace; to step (as a verb)
+foon	noun	phone
+eiers	noun	eggs (plural of eier)
+draai	verb	to turn; turn, bend (as a noun)
+radio	noun	radio
+oorlede	adj	deceased, passed away
+blare	noun	leaves (plural of blaar)
+pas	verb	to fit, suit; pass, step (as a noun); only just
+uiteindelik	adv	eventually, finally, in the end
+wedstryd	noun	match, game, competition
+verslae	noun	reports (plural of verslag)
+koue	noun	cold; cold (before a noun; from koud)
+oorsee	adv	overseas, abroad
+politieke	adj	political (before a noun; from polities)
+daarna	adv	after that, afterwards
+lede	noun	members (plural of lid)
+stop	verb	to stop
+vroeë	adj	early (before a noun; from vroeg)
+hawe	noun	harbour, port
+gemeenskap	noun	community
+resies	noun	race
+aanval	noun	attack
+krag	noun	power, force, strength; electricity
+inwoners	noun	inhabitants, residents (plural of inwoner)
+geheel	noun	whole (geheel en al: completely)
+sterre	noun	stars (plural of ster)
+skepe	noun	ships (plural of skip)
+strande	noun	beaches (plural of strand)
+paaie	noun	roads, paths (plural of pad)
+gewees	verb	been, was (from wees)
+stem	noun	voice; vote; to vote (as a verb)
+hardloop	verb	to run
+dié	det	this, these, that, those (stressed)
+gewoond	adj	used to, accustomed to
+jonk	adj	young
+moeite	noun	trouble, effort
+gevaarlike	adj	dangerous (before a noun; from gevaarlik)
+geweet	verb	known, knew (from weet)
+ligte	noun	lights (plural of lig); light (before a noun)
+plaas	noun	farm; to place, put (as a verb)
+gevoel	noun	feeling; felt (from voel)
+gewerk	verb	worked (from werk)
+gooi	verb	to throw; to pour
+baba	noun	baby
+iemand	pron	someone, somebody; anyone
+gedryf	verb	driven; floated, drifted (from dryf)
+lewende	adj	living, live (from leef)
+gang	noun	passage, corridor (aan die gang: going on)
+voete	noun	feet (plural of voet)
+sel	noun	cell
+ure	noun	hours (plural of uur)
+voort	adv	on, onwards, forth
+stadium	noun	stage, phase; stadium
+winde	noun	winds (plural of wind)
+verhoor	noun	trial, hearing
+lid	noun	member
+bron	noun	source; spring (of water)
+toon	verb	to show; toe; tone (as a noun)
+verwant	adj	related
+skiereiland	noun	peninsula
+verskaf	verb	to provide, supply
+beweging	noun	movement, motion
+jong	adj	young (before a noun; from jonk)
+kamp	noun	camp
+geboue	noun	buildings (plural of gebou)
+visa	noun	visa
+grot	noun	cave
+insekte	noun	insects (plural of insek)
+bed	noun	bed
+oë	noun	eyes (plural of oog)
+mond	noun	mouth
+hande	noun	hands (plural of hand)
+stadig	adj	slow, slowly
+ekskuus	intj	sorry, excuse me; pardon?
+oopmaak	verb	to open
+voorstel	verb	to introduce; to suggest; proposal (as a noun)
+wens	verb	to wish; wish (as a noun)
+stil	adj	quiet, silent; still
+kêrel	noun	boyfriend; fellow, chap
+pak	noun	suit; pack, parcel; to pack (as a verb)
+jonger	adj	younger (from jonk)
+verblyf	noun	stay; accommodation
+bure	noun	neighbours (plural of buur)
+geloop	verb	walked (from loop)
+gesondheid	noun	health; cheers!, bless you!
+lê	verb	to lie (be lying down, be situated); to lay
+verantwoordelik	adj	responsible
+partytjie	noun	party, celebration
+helder	adj	clear, bright
+regter	noun	judge; right, right-hand (as in regterarm)
+heen	adv	away, to (a place) (waarheen: where to)
+beweer	verb	to claim, allege
+veronderstel	verb	to suppose, assume (veronderstel om te: supposed to)
+druk	verb	to press, push; to hug; pressure (as a noun); busy
+kies	verb	to choose, elect
+militêre	adj	military (before a noun; from militêr)
+vinniger	adj	faster, quicker (from vinnig)
+korrekte	adj	correct (before a noun; from korrek)
+ooreenkoms	noun	agreement; similarity
+tuin	noun	garden
+spring	verb	to jump
+honde	noun	dogs (plural of hond)
+vry	adj	free; to kiss and cuddle (as a verb)
+belasting	noun	tax
+inhoud	noun	contents, content
+gewen	verb	won (from wen)
+nader	verb	to approach; closer, nearer (from naby)
+elkeen	pron	each one, everyone
+magte	noun	powers, forces (plural of mag)
+voorsien	verb	to provide, supply; to foresee
+oue	noun	old one; -old (4-maand oue: 4-month-old)
+maande	noun	months (plural of maand)
+kerk	noun	church
+geslag	noun	sex, gender; generation
+vlak	noun	level, surface; shallow (as an adjective)
+virus	noun	virus
+rugby	noun	rugby
+metode	noun	method
+pond	noun	pound (weight or money)
+berg	noun	mountain
+protone	noun	protons (plural of proton)
+duikbote	noun	submarines (plural of duikboot)
+verhoudings	noun	relationships; proportions (plural of verhouding)
+mere	noun	lakes (plural of meer)
+groepe	noun	groups (plural of groep)
+karre	noun	cars; carts (plural of kar)
+perseel	noun	premises, site; plot of land
+wette	noun	laws (plural of wet)
+winkels	noun	shops (plural of winkel)
+treine	noun	trains (plural of trein)
+verkiesings	noun	elections (plural of verkiesing)
+miljoene	noun	millions (plural of miljoen)
+gelyk	adj	equal; level, even; looked like, seemed (from lyk)
+blomme	noun	flowers (plural of blom)
+honger	adj	hungry; hunger (as a noun)
+vertrou	verb	to trust
+susters	noun	sisters (plural of suster)
+daai	det	that, those (spoken form of daardie)
+ongelukkig	adv	unfortunately; unhappy, unlucky
+vlerke	noun	wings (plural of vlerk)
+vel	noun	skin; sheet (of paper)
+tande	noun	teeth (plural of tand)
+uitgevind	verb	invented; found out (from uitvind)
+motors	noun	cars; engines (plural of motor)
+drome	noun	dreams (plural of droom)
+voer	verb	to feed; to conduct, carry on; fodder (as a noun)
+hang	verb	to hang (hang af van: to depend on)
+aandete	noun	dinner, supper
+arm	noun	arm; poor (as an adjective)
+vertrek	verb	to leave, depart; departure; room (as a noun)
+drank	noun	alcohol, liquor; drink
+getalle	noun	numbers (plural of getal)
+bene	noun	legs; bones (plural of been)
+oorwin	verb	to defeat, overcome
+gewoon	adj	ordinary, usual; lived (from woon, as a verb)
+kaarte	noun	maps; cards (plural of kaart)
+gedra	verb	worn, carried (from dra); to behave
+uitdaging	noun	challenge
+streke	noun	regions; tricks (plural of streek)
+stroom	noun	stream, current, flow; to flow (as a verb)
+verby	adv	past, over, by
+baan	noun	lane, track; court, course (in sport)
+vou	verb	to fold
+ernstig	adj	serious, seriously
+doodgemaak	verb	killed (from doodmaak)
+tans	adv	at present, currently
+voorbeelde	noun	examples (plural of voorbeeld)
+gedagtes	noun	thoughts (plural of gedagte)
+name	noun	names (plural of naam)
+boom	noun	tree
+drankies	noun	drinks (plural of drankie)
+gereedskap	noun	tools
+drasties	adj	drastic, drastically
+beskryf	verb	to describe
+waarmee	adv	with which
+vlugte	noun	flights (plural of vlug)
+dokumente	noun	documents (plural of dokument)
+huidiglik	adv	currently, at present
+vas	adj	firm, tight, fixed; to fast (as a verb)
+persoonlike	adj	personal (before a noun; from persoonlik)
+finansiële	adj	financial (before a noun; from finansieel)
+erken	verb	to admit, acknowledge; to recognise
+duim	noun	thumb; inch
+kus	noun	coast; to kiss (as a verb)
+impak	noun	impact, effect
+gas	noun	guest; gas
+grafte	noun	graves, tombs (plural of graf)
+karakter	noun	character
+laer	adj	lower (from laag); circle of wagons (as a noun)
+lae	adj	low (before a noun; from laag); layers (plural of laag)
+opname	noun	recording; survey; admission (to hospital)
+rekenaars	noun	computers (plural of rekenaar)
+restaurante	noun	restaurants (plural of restaurant)
+beperk	verb	to limit, restrict; limited
+sentrum	noun	centre
+vrye	adj	free (before a noun; from vry)
+parke	noun	parks (plural of park)
+kroeë	noun	pubs, bars (plural of kroeg)
+grense	noun	borders, limits (plural of grens)
+afgeleë	adj	remote, isolated
+kursus	noun	course (of study)
+effekte	noun	effects (plural of effek)
+bokke	noun	goats; antelope, buck (plural of bok)
+lei	verb	to lead
+ruiter	noun	rider, horseman
+huil	verb	to cry, weep
+dik	adj	thick; fat
+groente	noun	vegetables
+seuns	noun	sons; boys (plural of seun)
+tog	adv	after all, still, yet; do (please); trip (as a noun)
+gewag	verb	waited (from wag)
+vermoor	verb	to murder, kill
+enigiemand	pron	anyone, anybody
+gekyk	verb	looked, watched (from kyk)
+pla	verb	to bother, annoy
+wel	adv	indeed, certainly (the opposite of nie); well
+myself	pron	myself
+boks	noun	box; to box (as a verb)
+mis	verb	to miss; fog, mist; dung (as a noun)
+winkel	noun	shop, store
+geluk	noun	happiness; luck (veels geluk: congratulations)
+meisies	noun	girls (plural of meisie)
+sny	verb	to cut
+trappe	noun	stairs, steps (plural of trap)
+waai	verb	to blow (of wind); to wave
+sitplek	noun	seat
+muise	noun	mice (plural of muis)
+lys	noun	list
+rys	noun	rice; to rise (as a verb)
+gelieg	verb	lied, told a lie (from lieg)
+las	noun	burden, load
+gebreek	verb	broke, broken (from breek)
+keuse	noun	choice
+stof	noun	dust; substance, material, fabric
+kuier	verb	to visit (socially), spend time with people
+bal	noun	ball
+s'n	particle	's, of (shows the owner: Tom s'n: Tom's)
+wolf	noun	wolf
+produkte	noun	products (plural of produk)
+dop	noun	shell, cap, lid; drink, tot (dop hou: to keep an eye on)
+gebruike	noun	customs, habits; uses (plural of gebruik)
+onlangs	adv	recently
+verdien	verb	to earn; to deserve
+lyn	noun	line
+straat	noun	street
+verhaal	noun	story
+besit	verb	to own, possess; possession (as a noun)
+afstand	noun	distance
+kulture	noun	cultures (plural of kultuur)
+orkes	noun	band; orchestra
+minuut	noun	minute
+moord	noun	murder
+samelewing	noun	society
+strate	noun	streets (plural of straat)
+produseer	verb	to produce
+vrouens	noun	women, wives (plural of vrou)
+e-pos	noun	email
+weke	noun	weeks (plural of week)
+konsentrasie	noun	concentration
+soldate	noun	soldiers (plural of soldaat)
+golf	noun	wave; gulf; golf
+uitvoer	verb	to carry out, perform; to export
+maatskappye	noun	companies (plural of maatskappy)
+proteste	noun	protests (plural of protes)
+orkaan	noun	hurricane
+versamel	verb	to collect, gather
+slagoffers	noun	victims (plural of slagoffer)
+bepaal	verb	to determine, decide
+aktief	adj	active
+stryd	noun	struggle, fight, battle
+waens	noun	wagons, carriages (plural of wa)
+goud	noun	gold
+verhouding	noun	relationship, relation; proportion
+bewys	noun	proof, evidence; to prove (as a verb)
+slaan	verb	to hit, strike, beat
+oog	noun	eye
+graad	noun	degree; grade (school year)
+gaste	noun	guests (plural of gas)
+reël	noun	rule; line (of text); to arrange (as a verb)
+onderrig	noun	teaching, instruction; to teach (as a verb)
+weens	prep	because of, due to
+hitte	noun	heat
+lem	noun	blade
+prent	noun	picture; film, movie
+kanaal	noun	canal; channel
+navigeer	verb	to navigate
+lengte	noun	length; height (of a person)
+orde	noun	order
+positiewe	adj	positive (before a noun; from positief)
+teks	noun	text
+spelers	noun	players (plural of speler)
+optrede	noun	performance; action, conduct
+kern	noun	core, centre, nucleus
+vergelyking	noun	comparison; equation
+tegnieke	noun	techniques (plural of tegniek)
+veld	noun	field; open country, bush
+oorweeg	verb	to consider
+tempels	noun	temples (plural of tempel)
+fotografie	noun	photography
+kopieë	noun	copies (plural of kopie)
+nommers	noun	numbers (plural of nommer)
+konteks	noun	context
+sig	noun	sight, visibility
+breed	adj	wide, broad
+vertalings	noun	translations (plural of vertaling)
+riviere	noun	rivers (plural of rivier)
+sittende	adj	sitting, seated (from sit)
+leeus	noun	lions (plural of leeu)
+piramides	noun	pyramids (plural of piramide)
+buurman	noun	neighbour
+skiet	verb	to shoot
+stukkend	adj	broken, out of order; torn
+smaak	noun	taste; to taste (as a verb)
+klink	verb	to sound
+bloed	noun	blood
+vuil	adj	dirty
+waag	verb	to dare, risk
+huiswerk	noun	homework
+dame	noun	lady
+gemors	noun	mess; spilled, wasted (from mors)
+rol	noun	role, part; roll; to roll (as a verb)
+rond	adj	round; around, about (as an adverb)
+oefen	verb	to practise, exercise, train
+skedule	noun	schedule, timetable
+oudste	adj	oldest, eldest (from oud)
+koppie	noun	cup; small hill
+neus	noun	nose
+sleutel	noun	key
+baklei	verb	to fight, quarrel
+polisieman	noun	policeman
+gasse	noun	gases (plural of gas)
+slim	adj	clever, smart
+oulik	adj	cute, nice
+oral	adv	everywhere
+sinne	noun	sentences (plural of sin)
+appels	noun	apples (plural of appel)
+groet	verb	to greet; to say goodbye; greeting (as a noun)
+skat	verb	to estimate, judge; treasure, darling (as a noun)
+visvang	verb	to fish, fishing
+put	noun	pit, well
+vlag	noun	flag
+myn	noun	mine
+gebaar	noun	gesture
+eiendom	noun	property
+operasie	noun	operation
+vliegtuie	noun	aeroplanes (plural of vliegtuig)
+boere	noun	farmers (plural of boer)
+slange	noun	snakes (plural of slang)
+gelê	verb	lay, was lying; laid (from lê)
+verdwyn	verb	to disappear
+luiperds	noun	leopards (plural of luiperd)
+speletjie	noun	game
+balle	noun	balls (plural of bal)
+kroon	noun	crown
+selfde	adj	same
+dryf	verb	to float; to drive, push
+adres	noun	address
+waardigheid	noun	dignity
+elk	pron	each, each one
+kamers	noun	rooms (plural of kamer)
+regerings	noun	governments (plural of regering)
+biljoen	num	trillion (a million million)
+tema	noun	theme, topic
+gate	noun	holes (plural of gat)
+jaarlikse	adj	annual, yearly (before a noun; from jaarliks)
+huwelike	noun	marriages (plural of huwelik)
+geslaan	verb	hit, struck, beat (from slaan)
+korrupsie	noun	corruption
+lewer	verb	to deliver, supply; liver (as a noun)
+uitspraak	noun	pronunciation; verdict, ruling
+ru-olie	noun	crude oil
+beskadig	verb	to damage
+loods	verb	to launch; pilot (of ships); shed (as a noun)
+ontstaan	verb	to arise, come into being; origin (as a noun)
+rapporteer	verb	to report
+veldtog	noun	campaign
+onderskeidelik	adv	respectively
+skole	noun	schools (plural of skool)
+depressie	noun	depression
+berigte	noun	reports, news items, messages (plural of berig)
+gestem	verb	voted (from stem)
+silwer	noun	silver

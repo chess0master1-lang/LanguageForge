@@ -1,0 +1,593 @@
+# sl: the most frequent core words whose merged dictionary meaning led with a rare, wrong or grammatical-jargon sense. Model-assisted for LanguageForge,
+# awaiting native-speaker review. These replace the dictionary entries for the listed words only.
+je	verb	is (from biti; also forms the past); eats (from jesti)
+so	verb	they are (from biti; also forms the past)
+se	pron	oneself: myself, yourself, himself (reflexive)
+da	conj	that; so that; yes
+za	prep	for; behind, after
+pa	conj	and, but; as for (links or contrasts)
+po	prep	after; around, along; by; in (po slovensko: in Slovene)
+to	pron	this, that, it
+iz	prep	from, out of
+ni	verb	is not; there is no (from biti)
+sem	verb	I am (from biti; also forms the past); here, to here
+do	prep	to, until, up to; by
+ko	conj	when
+bo	verb	will be, will (he, she, it; from biti)
+tako	adv	so, like this, in this way
+zaradi	prep	because of, due to
+si	verb	you are (from biti; also forms the past); to oneself
+med	prep	between, among; during
+leta	noun	years; of the year; in the year (from leto)
+pri	prep	at, by, near; at someone's place
+ga	pron	him, it (from on); Mrs (as ga.)
+več	adv	more; several
+vse	pron	everything, all
+o	prep	about, concerning
+veliko	adv	a lot, much, many; big (from velik)
+ta	det	this, this one
+ima	verb	has (from imeti)
+nekaj	pron	something; some, a few
+sta	verb	the two are (from biti; also forms the past)
+pred	prep	before, in front of; ago
+niso	verb	they are not (from biti; also forms the past)
+mi	pron	we; to me (from jaz)
+ti	pron	you (one person, informal); to you; these
+bodo	verb	they will, they will be (from biti)
+me	pron	me (from jaz); we (women)
+samo	adv	only, just
+boste	verb	you will, you will be (plural or polite, from biti)
+bolj	adv	more (bolj kot: more than)
+ljudje	noun	people (plural of človek)
+proti	prep	against; towards
+dan	noun	day; given (from dati)
+dobro	adv	well; good (from dober)
+mogoče	adv	maybe, perhaps; possible
+let	noun	of years (pet let: five years; from leto); flight
+okoli	prep	around; about, approximately
+približno	adv	about, approximately
+pod	prep	under, below
+imajo	verb	they have (from imeti)
+drugi	adj	other, another; second
+kdo	pron	who; anyone
+biti	verb	to be
+država	noun	country, state
+a	conj	but; (starts a yes-no question)
+jezik	noun	language; tongue
+najbolj	adv	most (the most)
+primer	noun	example; case
+vsi	pron	all, everyone
+prav	adv	right (imeti prav: to be right); all right; exactly
+nisem	verb	I am not (from biti; also forms the past)
+ste	verb	you are (plural or polite, from biti; also forms the past)
+imam	verb	I have (from imeti)
+mestu	noun	in the city; place (from mesto)
+ona	pron	she
+način	noun	way, manner, method
+poti	noun	ways, paths; on the way (from pot)
+on	pron	he
+eden	num	one; someone
+vode	noun	of water; waters (from voda)
+bom	verb	I will, I will be (from biti)
+smo	verb	we are (from biti; also forms the past)
+pot	noun	way, path; trip, journey
+celo	adv	even; whole (from cel)
+vam	pron	to you, for you (plural or polite, from vi)
+čez	prep	across, over; in, after (time)
+k	prep	to, towards
+oziroma	conj	or rather, that is; or
+kateri	pron	which, which one
+malo	adv	little, few; a little
+sicer	adv	otherwise; in sicer: namely
+vas	pron	you (object form of vi); village
+precej	adv	quite, rather, considerably
+leto	noun	year
+mesta	noun	cities, places; of the city (from mesto)
+dva	num	two
+vem	verb	I know (from vedeti)
+prek	prep	through, via; across
+en	num	one (before a noun); a, some
+imel	verb	had (he, you; from imeti)
+všeč	adv	pleasing (všeč mi je: I like it)
+svet	noun	world; council; holy
+bolje	adv	better (from dobro)
+star	adj	old
+rad	adj	glad, liking (rad imam: I like, love; rad bi: I'd like)
+človek	noun	person, human being, man
+konec	noun	end
+ženske	noun	women; of a woman (from ženska)
+pomemben	adj	important
+znotraj	prep	inside, within
+h	prep	to, towards (form of k before k and g)
+koncu	noun	at the end (from konec)
+prej	adv	before, earlier; rather
+deset	num	ten
+boš	verb	you will, you will be (from biti)
+francosko	adv	in French; French
+nemško	adv	in German; German
+špansko	adv	in Spanish; Spanish
+angleško	adv	in English; English
+noč	noun	night
+pomoč	noun	help
+naprej	adv	forward, ahead, on; še naprej: still
+največji	adj	biggest, greatest (from velik)
+stran	noun	side; page; away
+skupina	noun	group
+predsednik	noun	president; chairman
+pet	num	five
+oči	noun	eyes (from oko); daddy
+šest	num	six
+moški	noun	man; male, men's
+imate	verb	you have (plural or polite, from imeti)
+smrti	noun	of death; deaths (from smrt)
+dolgo	adv	for a long time, long (from dolg)
+kraj	noun	place, town
+prejšnji	adj	previous, last
+morala	verb	had to, should (she; from morati); morality
+obdobje	noun	period, era
+nebo	noun	sky
+težek	adj	heavy; difficult
+kdor	pron	whoever, he who
+vsak	pron	every, each; everyone
+bomo	verb	we will, we will be (from biti)
+imela	verb	had (she, you, the two; from imeti)
+najprej	adv	first, first of all
+katero	pron	which, which one (from kateri)
+pozneje	adv	later (from pozno)
+pomagal	verb	helped (he, you; from pomagati)
+švedsko	noun	Sweden (object form of Švedska); Swedish
+najboljši	adj	best (from dober)
+imaš	verb	you have (from imeti)
+žena	noun	wife
+pes	noun	dog
+knjigo	noun	book (object form of knjiga)
+igra	noun	game, play; plays (from igrati)
+reko	noun	river (object form of reka)
+tisti	pron	that, that one; those
+slabo	adv	badly; slabo mi je: I feel sick
+nekoliko	adv	a little, somewhat
+imeli	verb	had (we, you, they; from imeti)
+družba	noun	society; company; friends, company
+razen	prep	except
+reke	noun	of the river; rivers (from reka)
+otrok	noun	child; of children
+mati	noun	mother
+ženska	noun	woman
+slovensko	adv	in Slovene, in Slovenian; Slovenian
+nizozemsko	adv	in Dutch; Dutch
+list	noun	leaf; sheet of paper; potni list: passport
+vojna	noun	war
+postati	verb	to become
+podjetje	noun	company, business
+torej	adv	so, therefore
+zahteva	noun	demand, request; demands, requires (from zahtevati)
+reka	noun	river
+postaja	noun	station, stop; becomes (from postajati)
+oseba	noun	person
+promet	noun	traffic; turnover (business)
+policija	noun	police
+most	noun	bridge
+dejavnosti	noun	activities; of an activity (from dejavnost)
+konca	noun	of the end (do konca: to the end; from konec)
+postopek	noun	procedure, process
+prvič	adv	for the first time; firstly
+medtem	adv	meanwhile; medtem ko: while
+mest	noun	of cities, of places (from mesto)
+lep	adj	beautiful, nice, handsome
+jezikov	noun	of languages (from jezik)
+rusko	adv	in Russian; Russian
+nočem	verb	I don't want (from hoteti)
+turško	adv	in Turkish; Turkish
+stranka	noun	customer, client; political party
+hočem	verb	I want (from hoteti)
+barva	noun	colour; paint
+vi	pron	you (plural or polite)
+ves	det	all, whole (ves dan: all day)
+meni	pron	to me, me (from jaz); menu; thinks (from meniti)
+sam	adj	alone; himself, oneself
+učenje	noun	learning, studying
+strah	noun	fear (strah me je: I'm afraid); ghost
+prostor	noun	space, room, place
+južno	adv	south, to the south; southern
+zakon	noun	law; marriage
+najbolje	adv	best (from dobro)
+zagotoviti	verb	to ensure, to provide; to assure
+potrebno	adj	necessary, it is necessary
+kraja	noun	theft; of the place (from kraj)
+mož	noun	husband; man
+latvijsko	adv	in Latvian; Latvian
+poljsko	adv	in Polish; Polish
+irsko	adv	in Irish; Irish
+italijansko	adv	in Italian; Italian
+norveško	adv	in Norwegian; Norwegian
+finsko	adv	in Finnish; Finnish
+albansko	adv	in Albanian; Albanian
+estonsko	adv	in Estonian; Estonian
+grško	adv	in Greek; Greek
+malteško	adv	in Maltese; Maltese
+češko	adv	in Czech; Czech
+slovaško	adv	in Slovak; Slovak
+madžarsko	adv	in Hungarian; Hungarian
+portugalsko	adv	in Portuguese; Portuguese
+dansko	adv	in Danish; Danish
+litovsko	adv	in Lithuanian; Lithuanian
+bolgarsko	adv	in Bulgarian; Bulgarian
+romunsko	adv	in Romanian; Romanian
+imamo	verb	we have (from imeti)
+vedeti	verb	to know
+vaš	det	your, yours (plural or polite)
+imata	verb	the two have (from imeti)
+žal	adv	unfortunately; žal mi je: I'm sorry
+dobra	adj	good (feminine of dober)
+največ	adv	the most; at most
+oko	noun	eye
+sedem	num	seven
+cilj	noun	goal, aim; finish line
+jeziki	noun	languages (plural of jezik)
+katera	pron	which, which one (feminine of kateri)
+njihov	det	their, theirs
+drug	adj	other, another, different
+sredi	prep	in the middle of
+vrsta	noun	kind, type, species; queue, row
+vir	noun	source
+meje	noun	borders; of the border (from meja)
+majhna	adj	small, little (feminine of majhen)
+modro	adj	blue (from moder); wisely
+moč	noun	power, strength
+desno	adv	right, to the right
+naslov	noun	address; title
+red	noun	order
+kolikor	conj	as much as, as far as
+prepovedano	adj	forbidden, prohibited
+boljši	adj	better (from dober)
+jeziku	noun	in the language (from jezik)
+izven	prep	outside, out of
+pravi	adj	right, correct, real; says (from praviti)
+las	noun	a hair (of the head)
+dobe	noun	of the era; eras (from doba)
+reki	noun	river (after ob, na, v; from reka)
+varna	adj	safe (feminine of varen)
+namen	noun	purpose, intention
+osemnajst	num	eighteen
+preveč	adv	too much, too many, too
+telesu	noun	in the body (from telo)
+tek	noun	running, run; appetite (dober tek: enjoy your meal)
+ulici	noun	street (after na, v; from ulica)
+moči	noun	of power; powers, strength (from moč); can
+opozorilo	noun	warning
+bodite	verb	be! (plural or polite, from biti)
+poročilo	noun	report
+stanje	noun	state, condition
+znan	adj	known, well-known; familiar
+oba	num	both
+obe	num	both (feminine and neuter)
+krat	adv	times (10-krat: ten times)
+manjši	adj	smaller (from majhen)
+spodaj	adv	below, down there, at the bottom
+dolga	adj	long (feminine of dolg)
+drugače	adv	differently; otherwise
+film	noun	film, movie
+pregled	noun	examination, check; overview
+letala	noun	planes; of the plane (from letalo)
+prisotnost	noun	presence
+možnost	noun	possibility, option, chance
+tečaj	noun	course, class; pole (južni tečaj: South Pole)
+hočeš	verb	you want (from hoteti)
+ostal	verb	stayed, remained (he, you; from ostati)
+prost	adj	free, available
+mir	noun	peace, quiet
+zajemalko	noun	ladle (object form of zajemalka)
+cena	noun	price
+narava	noun	nature
+imena	noun	names; of the name (from ime)
+noče	verb	he, she doesn't want (from hoteti)
+najvišji	adj	highest, tallest (from visok)
+hotel	noun	hotel; wanted (he, you; from hoteti)
+jezika	noun	of the language (from jezik)
+starejši	adj	older, elder (from star)
+tista	pron	that, that one (feminine of tisti)
+voznik	noun	driver
+znak	noun	sign, signal, symbol
+naravni	adj	natural
+virus	noun	virus
+mnogo	adv	much, many, a lot
+ven	adv	out, outside (motion)
+kakšen	pron	what kind of, what … like; some
+grad	noun	castle
+koder	adv	where (od koder: from where); curl
+igralec	noun	player; actor
+komisar	noun	commissioner; commissar
+direktor	noun	director, manager
+žrtev	noun	victim; sacrifice
+sredo	noun	Wednesday (v sredo: on Wednesday; from sreda)
+vrst	noun	of kinds, of species, of rows (from vrsta)
+lune	noun	of the moon; moons (from luna)
+vedo	verb	they know (from vedeti)
+oblast	noun	power, authority; the authorities
+dom	noun	home
+letu	noun	in the year (from leto)
+vrhunec	noun	peak, climax, high point
+oprijem	noun	grip, hold
+znanje	noun	knowledge
+težava	noun	problem, difficulty
+vedenje	noun	behaviour; knowledge
+telesa	noun	bodies; of the body (from telo)
+okrog	prep	around; about
+prizorišče	noun	scene, venue
+sposobnost	noun	ability, capability
+pogled	noun	look, glance; view
+gora	noun	mountain
+številko	noun	number (object form of številka)
+upoštevati	verb	to take into account; to obey, to follow
+hitreje	adv	faster, more quickly (from hitro)
+vrniti	verb	to return, to give back; vrniti se: to come back
+krdelo	noun	pack (of wolves, dogs); pride (of lions)
+lok	noun	bow (weapon or for a violin); arc
+nositi	verb	to carry; to wear
+sreča	noun	luck; happiness
+žensko	noun	woman (object form of ženska)
+kam	adv	where, where to; somewhere
+zelena	adj	green (feminine of zelen); celery
+učiti	verb	to teach; učiti se: to learn
+punca	noun	girl; girlfriend
+tole	pron	this, this here (from tale)
+nisi	verb	you are not (from biti; also forms the past)
+rdeča	adj	red (feminine of rdeč)
+inženirka	noun	engineer (woman)
+klopi	noun	benches (from klop, bench); ticks (from klop, tick)
+abeceda	noun	alphabet
+hoče	verb	he, she wants (from hoteti)
+najboljše	adj	best (vse najboljše: all the best; from dober)
+popraviti	verb	to repair, to fix; to correct
+ljubi	verb	he, she loves (from ljubiti); dear
+povedati	verb	to tell, to say
+jedo	verb	they eat (from jesti)
+narediti	verb	to do, to make
+zdravo	intj	hello; healthy, healthily (from zdrav)
+peš	adv	on foot
+kri	noun	blood
+isto	pron	the same, the same thing (from isti)
+imele	verb	had (they, we, women; from imeti)
+krog	noun	circle; lap, round
+avgust	noun	August
+pas	noun	belt; waist; lane; zone
+globoko	adv	deep, deeply (from globok)
+pojem	verb	I sing (from peti); concept, notion
+bodi	verb	be! (from biti)
+dokler	conj	as long as, while; dokler ne: until
+rok	noun	deadline; of hands (from roka)
+smel	verb	was allowed to, might (he, you; from smeti)
+ve	verb	he, she knows (from vedeti); you (women)
+mlajši	adj	younger (from mlad)
+štirinajst	num	fourteen
+srce	noun	heart
+niste	verb	you are not (plural or polite, from biti)
+rešiti	verb	to solve; to save, to rescue
+levo	adv	left, to the left
+zaposlen	adj	busy; employed
+seznamu	noun	on the list (from seznam)
+jajca	noun	eggs; of the egg (from jajce)
+gledati	verb	to watch, to look
+kakor	conj	as, like
+kos	noun	piece; blackbird; biti kos: to be a match for
+stezo	noun	path, track (object form of steza)
+sloga	noun	unity, harmony; of style (from slog)
+zmagal	verb	won (he, you; from zmagati)
+tretji	adj	third
+nizek	adj	low; short
+policist	noun	policeman, police officer
+motor	noun	engine; motorbike
+nafta	noun	oil, petroleum
+učinek	noun	effect
+padel	verb	fell, fallen (he, you; from pasti)
+sporazum	noun	agreement
+kolega	noun	colleague
+zveza	noun	connection; union, alliance; relationship
+dogovor	noun	agreement, arrangement
+prednost	noun	advantage; priority
+program	noun	programme, program
+sila	noun	force
+varno	adv	safely; safe (from varen)
+tekoče	adv	fluently; tekoč: liquid, running
+stavka	noun	strike; of the sentence (from stavek)
+para	noun	steam, vapour; of the couple, pair (from par)
+ostala	verb	stayed, remained (she, the two; from ostati); other
+oceniti	verb	to estimate, to assess; to grade
+časih	noun	in times (from čas)
+kraljev	adj	king's, royal; of kings (from kralj)
+mestom	noun	with the city, as a city; place (from mesto)
+najpogosteje	adv	most often (from pogosto)
+ujeli	verb	caught (we, you, they; from ujeti)
+bosta	verb	the two will, will be (from biti)
+preteklost	noun	past, the past
+pristop	noun	approach; access
+vredno	adj	worth, worthwhile; valuable (from vreden)
+hoteli	noun	hotels (from hotel); wanted (they, we; from hoteti)
+prevoz	noun	transport; ride, lift
+dovoljenje	noun	permission, permit
+sredstvo	noun	means, resource; agent
+praktično	adv	practically; in practice
+zavarovanje	noun	insurance
+delež	noun	share, proportion
+drog	noun	pole, bar; of drugs (from droga)
+pomen	noun	meaning; importance
+dragi	adj	dear; expensive (plural of drag)
+pete	noun	heels; of the heel (from peta)
+letalom	noun	by plane (from letalo)
+vami	pron	with you (plural or polite, from vi)
+peres	noun	of feathers; of pens (from pero)
+hotelo	verb	wanted (it; from hoteti)
+volivci	noun	voters (plural of volivec)
+tema	noun	topic, theme; darkness
+nista	verb	the two are not (from biti; also forms the past)
+trije	num	three (masculine)
+prosto	adj	free, freely; time off (from prost)
+levi	adj	left; lions (plural of lev)
+srednji	adj	middle, central, medium
+slog	noun	style
+opazovanje	noun	watching, observation
+plavanje	noun	swimming
+blago	noun	goods; fabric, cloth
+hči	noun	daughter
+prijateljica	noun	friend (woman); girlfriend
+sva	verb	we two are (from biti; also forms the past)
+debela	adj	thick, fat (feminine of debel)
+slovenska	adj	Slovenian, Slovene (feminine of slovenski)
+jajce	noun	egg
+srečno	adv	happily; good luck!, safe journey!; happy
+jem	verb	I eat (from jesti)
+pajki	noun	spiders (plural of pajek)
+škoda	noun	damage; a pity (res škoda: a real pity)
+dežuje	verb	it is raining (from deževati)
+banko	noun	bank (object form of banka)
+lici	noun	two cheeks (from lice)
+resnično	adv	really, truly
+riž	noun	rice
+varni	adj	safe (from varen)
+žiti	noun	two cereals, grains (from žito)
+črk	noun	of letters (of the alphabet; from črka)
+zdravnica	noun	doctor (woman)
+pripravljen	adj	ready, prepared; willing
+bolan	adj	ill, sick
+študentka	noun	student (woman)
+angleška	adj	English (feminine of angleški)
+ključe	noun	keys (object form, from ključ)
+dolge	adj	long (from dolg); debts (object form, from dolg)
+sovražnica	noun	enemy (woman)
+oni	pron	they; that one over there
+enajst	num	eleven
+očem	noun	to the eyes (from oko)
+božati	verb	to stroke, to pet
+piha	verb	blows; it is windy (from pihati)
+smisel	noun	sense, meaning, point
+držati	verb	to hold, to keep; to be true
+dama	noun	lady; queen (cards, chess)
+stavek	noun	sentence
+brati	verb	to read
+vedel	verb	knew, known (he, you; from vedeti)
+pade	verb	he, she, it falls (from pasti)
+skril	verb	hid, hidden (he, you; from skriti)
+naglas	noun	accent, stress; loudly, aloud (as an adverb)
+hoditi	verb	to walk, to go
+pozor	intj	attention!, watch out!
+odrasla	adj	grown-up, adult (feminine); grew up (from odrasti)
+dolg	adj	long; debt (noun)
+profesorica	noun	professor, secondary-school teacher (woman)
+pridem	verb	I come, I will come (from priti)
+doktor	noun	doctor
+sedemnajst	num	seventeen
+devetnajst	num	nineteen
+gost	noun	guest; dense, thick
+račun	noun	bill; account
+vera	noun	faith, belief, religion
+noči	noun	of the night; nights (from noč)
+stojimo	verb	we stand (from stati)
+rak	noun	cancer; crab, crayfish
+bank	noun	of banks (from banka)
+gol	noun	goal (in sport); naked, bare
+tik	adv	right, just (tik pred: just before)
+vzhod	noun	east; sončni vzhod: sunrise
+jedrski	adj	nuclear
+reševanje	noun	rescue, rescuing; solving
+kratek	adj	short, brief
+raven	noun	level; straight, flat (as an adjective)
+e	intj	-
+banka	noun	bank (for money)
+banke	noun	of the bank; banks (from banka)
+ločena	adj	separate, separated; divorced (feminine of ločen)
+priča	noun	witness; testifies, shows (from pričati)
+ameriška	adj	American (feminine of ameriški)
+pristati	verb	to land; to agree
+poskus	noun	attempt, try; experiment
+zdravljenje	noun	treatment (medical)
+širjenje	noun	spreading, expansion
+pač	particle	well, just, simply (it's just so)
+zatočišče	noun	shelter, refuge
+gosti	noun	guests (plural of gost); dense (from gost)
+predstavnica	noun	representative (woman)
+tovor	noun	cargo, load
+smrtjo	noun	with death, by death (from smrt)
+prizor	noun	scene, sight
+naloga	noun	task; domača naloga: homework
+rob	noun	edge, border
+najpomembnejši	adj	most important (from pomemben)
+srca	noun	of the heart; hearts (from srce)
+jedli	verb	ate, eaten (we, you, they; from jesti)
+stoji	verb	he, she, it stands (from stati)
+prehod	noun	crossing, passage; transition
+hitrejše	adj	faster, quicker (from hiter)
+široko	adv	widely, wide (from širok)
+nižji	adj	lower, shorter (from nizek)
+braniti	verb	to defend
+večer	noun	evening
+povečati	verb	to increase, to enlarge
+ostanki	noun	remains, remnants, leftovers (plural of ostanek)
+krvi	noun	of blood, blood (from kri)
+igranje	noun	playing; acting
+stopnja	noun	degree, level, stage
+zid	noun	wall
+načrt	noun	plan
+naboj	noun	charge (electric); cartridge, bullet
+slučajno	adv	by chance, accidentally
+občutek	noun	feeling, sensation
+hotela	verb	wanted (she, the two; from hoteti); of the hotel
+stroški	noun	costs, expenses (plural of strošek)
+zlate	adj	golden, gold (from zlat)
+notranja	adj	inner, internal, inside (feminine of notranji)
+notranje	adj	inner, internal (from notranji); internally
+izpolniti	verb	to fill in (a form); to fulfil
+losi	noun	moose, elks (plural of los)
+dražji	adj	more expensive; dearer (from drag)
+dno	noun	bottom
+agencija	noun	agency
+hotele	noun	hotels (object form, from hotel)
+dopust	noun	holiday, leave from work
+peto	noun	heel (object form of peta); fifth (from peti)
+ostre	adj	sharp (from oster)
+pametni	adj	smart, clever (pametni telefon: smartphone)
+vložiti	verb	to put in, to invest; to file (a form, a claim)
+meji	verb	borders (on) (from mejiti); border (from meja)
+slovo	noun	goodbye, farewell
+maha	verb	he, she waves (from mahati); of moss (from mah)
+gozd	noun	forest, wood
+scenarij	noun	scenario; screenplay, script
+puh	noun	down (soft feathers)
+žensk	noun	of women (from ženska)
+rib	noun	of fish (from riba)
+končni	adj	final
+peti	verb	to sing; fifth (as a number)
+tekma	noun	match, game, competition
+center	noun	centre
+odra	noun	of the stage; of the scaffold (from oder)
+toča	noun	hail (ice from the sky)
+enak	adj	equal, same
+ženski	adj	female, women's; woman (after pri, k; from ženska)
+višji	adj	higher, taller; senior (from visok)
+praksa	noun	practice; work placement
+spor	noun	dispute, conflict
+teme	noun	topics; of the topic (from tema); top of the head
+učinkovitost	noun	efficiency, effectiveness
+štirje	num	four (masculine)
+mrtvih	adj	of the dead, dead (from mrtev)
+odkritje	noun	discovery
+oblikovati	verb	to shape, to form, to design
+noben	det	no, none, not any
+latinski	adj	Latin
+predmet	noun	object, thing; subject (at school)
+obnova	noun	renovation, reconstruction; summary (of a text)
+pravo	noun	law (as a subject); right, real (from pravi)
+množica	noun	crowd, multitude; set (mathematics)
+nabor	noun	set, range; conscription
+odri	noun	stages; scaffolds (plural of oder)
+napetost	noun	tension; voltage
+ulic	noun	of streets (from ulica)
+rek	noun	saying, proverb; of rivers (from reka)
+vsakdanji	adj	everyday, daily
+vodstvo	noun	leadership, management; lead
+področje	noun	area, field
+zapustiti	verb	to leave, to abandon; to bequeath
+kabina	noun	cabin, booth
+led	noun	ice
+peljati	verb	to drive, to take (someone somewhere)
+vstop	noun	entry, entrance
+volja	noun	will

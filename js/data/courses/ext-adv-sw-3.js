@@ -201,15 +201,15 @@ export const EXT_ADV_SW_3 = advBlock('sw', 55, [
    ]
   },
   "writing": {
-   "prompt": "Write four to six sentences: offer a friend something to eat and say that you want tea (plain wording), then politely offer a guest coffee and ask for the bill with tafadhali.",
+   "prompt": "Write two short scenes (120–150 words in all): offer a friend something to eat and say that you want tea (plain wording), then politely offer a guest coffee and ask for the bill with tafadhali.",
    "sub": "Friend part uses unataka and ninataka; guest part uses ungependa, ningependa or tafadhali.",
    "use": [
     "kikombe",
     "matunda"
    ],
    "model": [
-    "Unataka matunda? Ninataka kunywa chai. Je, ungependa kikombe kingine cha kahawa? Naweza kupata bili, tafadhali?",
-    "Do you want fruit? I want to drink tea. Would you like another cup of coffee? Could I have the bill, please? (The model keeps plain wording for the friend and polite wording for the guest)"
+    "1) Kwa rafiki, nyumbani: Karibu, Juma! Kaa hapa. Una njaa? Unataka matunda? Nina maembe, ndizi na papai. Chukua unachotaka, na nipe hicho kisu. Ninataka kunywa chai. Unataka chai pia, au unataka maji? Weka sukari mwenyewe; najua unapenda chai tamu. Usioshe vyombo, nitaviosha baadaye. Kesho ninataka kwenda sokoni. Unataka kuja nami? 2) Kwa mgeni, mkahawani: Bi. Fatuma, natumaini umekipenda chakula. Je, ungependa kikombe kingine cha kahawa, au ungependa kitu baridi? Keki ya hapa ni nzuri sana; ningependa uionje, kama una nafasi. Ningependa pia kukushukuru kwa kuja leo, kwa sababu najua una kazi nyingi. Tafadhali usiwe na wasiwasi kuhusu malipo; wewe ni mgeni wetu. Samahani, kaka, naweza kupata bili, tafadhali? Ningependa pia kupata risiti. Asante sana. Bi. Fatuma, ungependa nikuitie teksi, au ungependa kutembea kidogo?",
+    "1) To a friend, at home: Welcome, Juma! Sit here. Are you hungry? Do you want fruit? I have mangoes, bananas and papaya. Take what you want, and give me that knife. I want to drink tea. Do you want tea too, or do you want water? Put the sugar in yourself; I know you like sweet tea. Don’t wash the dishes, I’ll wash them later. Tomorrow I want to go to the market. Do you want to come with me? 2) To a guest, in a café: Ms Fatuma, I hope you liked the food. Would you like another cup of coffee, or would you like something cold? The cake here is very good; I would like you to taste it, if you have time. I would also like to thank you for coming today, because I know you have a lot of work. Please don’t worry about paying; you are our guest. (To the waiter) Excuse me, could I have the bill, please? I would also like a receipt. Thank you very much. Ms Fatuma, would you like me to call you a taxi, or would you like to walk a little? (The model keeps plain unataka, ninataka and nipe for the friend and ungependa, ningependa and tafadhali for the guest and the waiter.)"
    ]
   },
   "situations": [

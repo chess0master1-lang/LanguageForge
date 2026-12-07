@@ -1,4 +1,918 @@
 # hr: very common words whose dictionary glosses lead with a rare or grammatical-description sense. Authored for
 # LanguageForge, awaiting native-speaker review. These replace the dictionary entries for the listed words only.
-je	verb	is (form of biti, to be); also her (short form)
+je	verb	is (short form of biti, to be); also: her, it (short form)
 se	pron	oneself (reflexive: myself, yourself …)
+u	prep	in, at (+ locative); into, to (+ accusative)
+i	conj	and; also, too
+na	prep	on, at (+ locative); onto, to (+ accusative)
+su	verb	are; have (they; short form of biti, to be)
+za	prep	for; in (future time); behind (+ instrumental)
+od	prep	from; of; than (in comparisons)
+s	prep	with (+ instrumental); from, off (+ genitive)
+što	pron	what; that, which
+to	pron	that, it, this (neuter of taj)
+sam	verb	am; have (I; short form of biti); also: alone (adj)
+a	conj	and, while, but (mild contrast)
+li	particle	(makes a yes/no question); whether
+nije	verb	is not; has not, did not (from biti)
+bi	verb	would (from biti; with the -o/-la participle)
+koje	pron	which, that, who (form of koji)
+kao	conj	like, as; as if
+o	prep	about, concerning (+ locative)
+iz	prep	from, out of (+ genitive)
+te	pron	you (short form of ti); also: and (linking clauses)
+do	prep	to, until, by; next to (+ genitive)
+kako	adv	how; as; so that
+će	verb	will (he, she, it, they; short form of htjeti)
+mogu	verb	I can; they can (from moći)
+koja	pron	which, who, that (feminine or neuter plural of koji)
+mi	pron	we; also: to me, me (short form of meni)
+može	verb	can, may (he, she, it; from moći); OK!
+bio	verb	was, been (masculine; from biti, to be)
+više	adv	more; (with a negative) no longer, any more
+biti	verb	to be
+sve	pron	everything, all; (sve više) more and more
+ljudi	noun	people (plural of čovjek)
+si	verb	are; have (you; short form of biti); also: to oneself
+ti	pron	you (singular, informal); to you; also: those
+još	adv	still, yet; more, another
+bilo	verb	was, been (neuter; from biti); also: any- (bilo tko)
+prije	adv	before, earlier; ago (+ genitive)
+često	adv	often
+samo	adv	only, just
+prema	prep	towards; according to (+ dative)
+ovo	pron	this (neuter of ovaj)
+godine	noun	years; of the year, in the year (from godina)
+gdje	adv	where
+ja	pron	I
+ga	pron	him, it (short form of njega)
+no	conj	but, however
+dobro	adv	well; good, OK; also: the good (noun)
+kad	conj	when; if
+smo	verb	are; have (we; short form of biti, to be)
+zbog	prep	because of, due to
+također	adv	also, too
+bila	verb	was, been (feminine; from biti, to be)
+rekao	verb	said, told (masculine; from reći, to say)
+ona	pron	she; also: that (feminine of onaj)
+kada	conj	when; also: bathtub (noun)
+oko	prep	around, about; also: eye (noun)
+po	prep	around, along; by; per, each
+vrlo	adv	very
+godina	noun	year; of years (genitive plural)
+nisam	verb	am not; have not, did not (I; from biti)
+sa	prep	with; from, off (form of s before s, z, š, ž)
+nisu	verb	are not; have not, did not (they; from biti)
+svoje	pron	one's own (my, your, his, her ... own; from svoj)
+nekoliko	adv	several, a few
+radi	verb	works, does (from raditi); also: for the sake of (prep)
+ih	pron	them (short form of njih)
+imaju	verb	they have (from imati, to have)
+želim	verb	I want, I wish (from željeti)
+me	pron	me (short form of mene)
+pa	conj	and then, so; well, ...
+bili	verb	were, been (masculine plural; from biti, to be)
+nešto	pron	something; somewhat, a little
+svi	pron	all, everyone
+ovaj	pron	this, this one
+imam	verb	I have (from imati, to have)
+možete	verb	you can (plural or formal; from moći)
+kod	prep	at, by, with; at someone's home (+ genitive)
+poput	prep	like, such as (+ genitive)
+mjesto	noun	place, spot; seat; small town
+prvi	adj	first
+čak	adv	even; as much as
+jesi	verb	are you?; you are (stressed form; from biti)
+mnogo	adv	much, many, a lot
+možeš	verb	you can (singular; from moći)
+sada	adv	now
+svoju	pron	one's own (feminine accusative of svoj)
+nema	verb	does not have; there is no (from nemati)
+mora	verb	must, has to (from morati); also: of the sea, seas
+dvije	num	two (feminine)
+znam	verb	I know (from znati)
+treba	verb	is needed, should, needs (from trebati)
+mu	pron	to him, him (short form of njemu)
+preko	prep	over, across; via, through
+dana	noun	of the day; days (from dan)
+gotovo	adv	almost; also: finished, done
+vremena	noun	of time; times (from vrijeme)
+ću	verb	I will (short form of hoću, from htjeti)
+trebao	verb	should have, needed (masculine; from trebati)
+uz	prep	next to, along; with, alongside
+izjavio	verb	stated, declared (masculine; from izjaviti)
+mogao	verb	could, was able to (masculine; from moći)
+vam	pron	to you, you (plural or formal; short form of vama)
+neće	verb	will not; does not want to (from htjeti)
+volim	verb	I love, I like (from voljeti)
+puno	adv	a lot, much, many
+zemlji	noun	country, land (dative/locative of zemlja)
+taj	pron	that, that one
+živi	verb	lives (from živjeti); also: living, alive (from živ)
+ova	pron	this (feminine of ovaj)
+vode	noun	of water; waters (from voda); also: they lead (voditi)
+zemlja	noun	country, land; earth, soil
+nas	pron	us (genitive/accusative of mi)
+pod	prep	under; also: floor (noun)
+njih	pron	them (stressed form; from oni)
+postoje	verb	they exist, there are (from postojati)
+ići	verb	to go
+vidjeti	verb	to see
+vas	pron	you (plural or formal; genitive/accusative of vi)
+nam	pron	to us, us (short form of nama)
+mnoge	adj	many (form of mnogi)
+jedna	num	one; a, a certain (feminine of jedan)
+ćete	verb	will (you, plural or formal; from htjeti)
+imao	verb	had (masculine; from imati, to have)
+ta	pron	that (feminine of taj); those (neuter plural)
+učiniti	verb	to do, to make
+postoji	verb	exists, there is (from postojati)
+dalje	adv	further, farther; on, onward
+koju	pron	which, that, whom (feminine accusative of koji)
+kojem	pron	which, whom (dative/locative of koji)
+neke	pron	some, certain (form of neki)
+milijuna	noun	million, millions (form of milijun)
+mjesta	noun	places; of the place (from mjesto)
+oni	pron	they; those
+mislim	verb	I think, I mean (from misliti)
+ste	verb	are; have (you, plural or formal; from biti)
+drugi	adj	other, another; second
+svijetu	noun	world (dative/locative of svijet)
+zatim	adv	then, after that
+želiš	verb	you want, you wish (from željeti)
+teško	adv	with difficulty, hard; heavily, seriously
+čovjek	noun	man, person, human being
+puta	noun	times (tri puta: three times); of the way (from put)
+moguće	adj	possible; possibly (from moguć)
+mnogi	adj	many, many people
+zemlje	noun	of the country, of land; countries (from zemlja)
+doći	verb	to come, to arrive
+tu	adv	here, there; also: that (feminine accusative of taj)
+knjiga	noun	book
+francuski	adj	French; the French language
+čini	verb	does, makes; (čini se) it seems (from činiti)
+žene	noun	women, wives; of the woman (from žena)
+riječ	noun	word
+zove	verb	calls; (zove se) is called (from zvati)
+vidio	verb	saw, seen (masculine; from vidjeti, to see)
+ovu	pron	this (feminine accusative of ovaj)
+malo	adv	a little, a bit; few, little
+toga	pron	of that, that (genitive of to, taj)
+država	noun	state, country
+osim	prep	except, besides, apart from (+ genitive)
+mjestu	noun	place (dative/locative of mjesto)
+biste	verb	would (you, plural or formal; from biti)
+ono	pron	that (neuter of onaj); it
+bolje	adv	better (from dobro, well)
+engleski	adj	English; the English language
+put	noun	way, road, trip; time (prvi put: the first time)
+ju	pron	her, it (short form of nju, from ona)
+tamo	adv	there, over there
+velika	adj	big, large, great (feminine of velik)
+otišao	verb	left, went away (masculine; from otići)
+im	pron	to them, them (short form of njima)
+među	prep	among, between
+kroz	prep	through; in, within (time)
+knjigu	noun	book (accusative of knjiga)
+došao	verb	came, come (masculine; from doći, to come)
+imaš	verb	you have (from imati, to have)
+gradu	noun	city, town (dative/locative of grad)
+govori	verb	speaks, says (from govoriti); also: speeches (noun)
+lako	adv	easily, easy
+ime	noun	name
+svaki	pron	every, each
+putem	prep	by means of, via; also: on the way (from put)
+novac	noun	money
+želi	verb	wants, wishes (from željeti)
+bih	verb	would (I; from biti)
+kući	noun	home, at home; house (dative/locative of kuća)
+jezik	noun	language; tongue
+joj	pron	to her, her (short form of njoj)
+života	noun	of life; lives (genitive of život)
+budući	adj	future; (budući da) since, because
+posebno	adv	especially, particularly; separately
+napraviti	verb	to make, to do
+zna	verb	knows (from znati)
+sviđa	verb	is pleasing (sviđa mi se: I like it; from sviđati se)
+jednom	adv	once; also: one (dative/locative of jedan)
+rano	adv	early
+vrata	noun	door, doors; also: of the neck (from vrat)
+doba	noun	age, era, time; (godišnje doba) season
+različite	adj	different, various (form of različit)
+nekim	pron	some, certain (form of neki); with someone (from netko)
+uključujući	prep	including (from uključivati)
+novi	adj	new (masculine of nov)
+kuće	noun	of the house; houses (from kuća)
+sat	noun	hour; clock, watch
+kojeg	pron	which, whom, that (genitive/accusative of koji)
+dugo	adv	for a long time, long
+ni	particle	not even; neither, nor
+osobe	noun	persons, people; of a person (from osoba)
+pri	prep	at, by, near; during (+ locative)
+ljude	noun	people (accusative of ljudi)
+mogli	verb	could, were able to (plural; from moći)
+mačka	noun	cat
+pas	noun	dog
+kaže	verb	says (from kazati); (kaže se) one says
+vodu	noun	water (accusative of voda)
+baš	adv	just, exactly; really, quite
+kupiti	verb	to buy
+možemo	verb	we can (from moći)
+žive	verb	they live (from živjeti); also: living (adj, from živ)
+svog	pron	one's own (genitive/accusative of svoj)
+jednostavno	adv	simply; simple, easy
+svojim	pron	one's own (form of svoj)
+tim	noun	team; also: that, those (form of taj)
+posjetiti	verb	to visit
+najmanje	adv	at least; least
+nudi	verb	offers (from nuditi)
+svih	pron	of all, all (genitive plural of sav)
+kasnije	adv	later, afterwards
+pomoću	prep	with the help of, by means of, using
+grada	noun	of the city, of the town (genitive of grad)
+posto	adv	percent
+znaš	verb	you know (from znati)
+voli	verb	loves, likes (from voljeti)
+strane	noun	sides; of the side (from strana); foreign (from stran)
+ovom	pron	this (form of ovaj)
+završio	verb	finished, ended (masculine; from završiti)
+novog	adj	new (genitive/accusative of nov)
+minuta	noun	minute; minutes (genitive plural)
+tih	pron	of those, those (from taj); also: quiet (adj)
+stvarno	adv	really, truly
+novca	noun	of money, money (genitive of novac)
+dobar	adj	good
+hranu	noun	food (accusative of hrana)
+došlo	verb	came; (došlo je do) there was, it came to (from doći)
+toliko	adv	so much, so many, that much
+imate	verb	you have (plural or formal; from imati)
+brzo	adv	quickly, fast
+radio	verb	worked, did (masculine; from raditi); also: radio (noun)
+mene	pron	me (stressed genitive/accusative of ja)
+nemaju	verb	they do not have (from nemati)
+naći	verb	to find
+rat	noun	war
+sigurno	adv	surely, certainly; safely; safe
+nove	adj	new (form of nov)
+smatraju	verb	they consider, they think (from smatrati)
+poznat	adj	well-known, famous, familiar
+koriste	verb	they use (from koristiti)
+nad	prep	over, above
+odnosno	conj	that is, or rather; respectively
+znao	verb	knew (masculine; from znati, to know)
+uopće	adv	at all; in general
+moram	verb	I must, I have to (from morati)
+budi	verb	be! (command, from biti); also: wakes (from buditi)
+dobio	verb	got, received (masculine; from dobiti)
+pismo	noun	letter (message); script, alphabet
+misliš	verb	you think, you mean (from misliti)
+njemački	adj	German; the German language
+otići	verb	to leave, to go away
+ćeš	verb	will (you, singular; from htjeti)
+ćemo	verb	will (we; from htjeti)
+noći	noun	nights; of the night, at night (from noć)
+španjolski	adj	Spanish; the Spanish language
+igre	noun	games; of the game (from igra)
+žele	verb	they want, they wish (from željeti)
+vodi	verb	leads (from voditi); also: water (dative/locative of voda)
+ranije	adv	earlier, before
+niz	noun	series, row, a number of; also: down, along (prep)
+tima	noun	of the team (genitive of tim)
+prvo	adv	first, firstly; also: first (neuter of prvi)
+oluja	noun	storm
+zemlju	noun	country, land, earth (accusative of zemlja)
+hrane	noun	of food, food (from hrana); also: they feed (hraniti)
+veće	adj	bigger, larger (form of veći, from velik)
+moći	verb	can, to be able to; also: powers, of power (from moć)
+nalaze	verb	they find; (nalaze se) are located (from nalaziti)
+velikih	adj	big, large, great (genitive plural of velik)
+životinja	noun	animal; of animals
+rata	noun	of the war (from rat); also: instalment
+sjeverno	adv	north, to the north (sjeverno od: north of)
+pravo	noun	right; law; also: straight (adv)
+postati	verb	to become
+god	particle	-ever (tko god: whoever); (dok god) as long as
+poslije	adv	after, afterwards, later
+nemam	verb	I do not have (from nemati)
+kuću	noun	house (accusative of kuća)
+misli	verb	thinks (from misliti); also: thoughts (noun, from misao)
+kralj	noun	king
+drugu	adj	other, second (feminine accusative of drugi)
+niti	conj	nor, neither; (niti jedan) not a single
+mačke	noun	cats; of the cat (from mačka)
+rade	verb	they work, they do (from raditi)
+kraja	noun	of the end, end (genitive of kraj)
+sebe	pron	oneself (myself, yourself, himself ...)
+njega	pron	him (stressed form; from on); also: care, nursing (noun)
+ponovno	adv	again, once more
+knjige	noun	books; of the book (from knjiga)
+druga	adj	other, second (feminine of drugi)
+putovanje	noun	journey, trip, travel
+isto	adv	the same; also, likewise
+obzirom	noun	(s obzirom na) considering, given (from obzir, regard)
+stanovnika	noun	inhabitants; of the inhabitant (from stanovnik)
+mogućnost	noun	possibility, opportunity, option
+prilikom	prep	during, when, on the occasion of (+ genitive)
+vrste	noun	kinds, species; of the kind (from vrsta)
+voliš	verb	you love, you like (from voljeti)
+spreman	adj	ready, prepared
+napravio	verb	made, did (masculine; from napraviti)
+vi	pron	you (plural or formal)
+imamo	verb	we have (from imati, to have)
+sad	adv	now
+gore	adv	up, above; worse (from loše); also: they burn (gorjeti)
+došli	verb	came (plural; from doći, to come)
+poznato	adj	known, well-known, familiar (neuter of poznat)
+platiti	verb	to pay, to pay for
+kraju	noun	end (na kraju: in the end); area (from kraj)
+putovati	verb	to travel
+bolest	noun	illness, disease
+loše	adv	badly; also: bad (form of loš)
+ponašanje	noun	behaviour
+govore	verb	they speak, they say (from govoriti)
+sebi	pron	to oneself, oneself (dative/locative of sebe)
+svom	pron	one's own (dative/locative of svoj)
+ljudima	noun	to people, with people (from ljudi)
+potpuno	adv	completely, entirely
+prava	noun	rights; law studies (from pravo); also: real, true (adj)
+trenutku	noun	moment (dative/locative of trenutak)
+ipak	adv	still, however, nevertheless
+tek	adv	only, only just, not until
+stopa	noun	rate; foot (unit of length); footstep
+kojim	pron	which, with which (form of koji)
+emisija	noun	radio or TV programme; emission
+manji	adj	smaller, lesser (from malen/mali, small)
+divlje	adj	wild (form of divlji); wildly
+ostale	adj	other, remaining (form of ostali)
+unaprijed	adv	in advance, beforehand
+mala	adj	small, little (feminine of mali)
+sastanak	noun	meeting, appointment; date
+radiš	verb	you work, you do (from raditi)
+čekati	verb	to wait, to wait for
+film	noun	film, movie
+najbolje	adv	best, the best (from dobro)
+plivati	verb	to swim
+smrt	noun	death
+igra	noun	game, play; also: plays (from igrati)
+uzeti	verb	to take
+učiti	verb	to learn, to study; to teach
+sina	noun	son, of the son (genitive/accusative of sin)
+jesu	verb	are (they; stressed form, from biti)
+dobri	adj	good (masculine plural of dobar)
+tebe	pron	you (stressed genitive/accusative of ti)
+roditelji	noun	parents (plural of roditelj)
+upravo	adv	just now, right now; exactly
+ide	verb	goes, is going (from ići)
+umro	verb	died (masculine; from umrijeti, to die)
+ruke	noun	hands, arms; of the hand (from ruka)
+nova	adj	new (feminine of nov)
+naš	pron	our, ours
+tisuću	num	thousand, a thousand (accusative of tisuća)
+sunca	noun	of the sun (genitive of sunce)
+slika	noun	picture, image, painting
+mjesec	noun	month; moon
+nebo	noun	sky, heaven
+nismo	verb	are not; have not, did not (we; from biti)
+kraj	noun	end; area, region; also: next to (prep)
+pravi	adj	real, true; right; also: makes (from praviti)
+prijedlog	noun	proposal, suggestion; preposition
+sata	noun	hours (dva sata: two hours); of the hour (from sat)
+ptice	noun	birds; of the bird (from ptica)
+utorak	noun	Tuesday
+pravila	noun	rules; of the rule (from pravilo)
+par	noun	pair, couple; a few
+turska	adj	Turkey (Turska); Turkish (feminine of turski)
+američki	adj	American
+zrakoplov	noun	aircraft, aeroplane
+brod	noun	ship, boat
+djece	noun	of children, children (genitive of djeca)
+ovoj	pron	this (feminine dative/locative of ovaj)
+jedu	verb	they eat (from jesti)
+godinu	noun	year (accusative of godina)
+svjetski	adj	world (as in world champion), global
+male	adj	small, little (form of mali)
+imali	verb	had (plural; from imati, to have)
+bile	verb	were, been (feminine plural; from biti, to be)
+budu	verb	they are, they will be (future/da-form of biti)
+lokalnom	adj	local (form of lokalan)
+poznati	adj	well-known, famous (plural of poznat); to know (verb)
+izvor	noun	source, origin; spring (of water)
+utakmica	noun	match, game (sport)
+promet	noun	traffic; turnover, trade
+veze	noun	connections; of the connection (from veza)
+kreće	verb	sets off; (kreće se) moves (from kretati)
+rezultat	noun	result; score
+putu	noun	way, road, trip (dative/locative of put)
+važna	adj	important (feminine of važan)
+svim	pron	all (dative/locative/instrumental plural of sav)
+predsjednik	noun	president; chairman
+usluga	noun	service; favour
+traje	verb	lasts, takes (time; from trajati)
+zovu	verb	they call; (zovu se) are called (from zvati)
+one	pron	those (form of onaj); they (feminine)
+ovisno	adv	depending (ovisno o: depending on)
+pristup	noun	access; approach
+putujete	verb	you travel (plural or formal; from putovati)
+de	pron	-
+želite	verb	you want, you wish (plural or formal; from željeti)
+piramida	noun	pyramid
+vole	verb	they love, they like (from voljeti)
+neću	verb	I will not; I do not want to (from htjeti)
+ubiti	verb	to kill
+vratio	verb	returned, gave back (masculine; from vratiti)
+noć	noun	night
+rekla	verb	said, told (feminine; from reći, to say)
+spavati	verb	to sleep
+nećeš	verb	you will not; you do not want to (from htjeti)
+uspio	verb	succeeded, managed (masculine; from uspjeti)
+stara	adj	old (feminine of star)
+živjeli	verb	lived (plural; from živjeti); Živjeli! Cheers!
+jest	verb	is (stressed form of je, from biti)
+gospodin	noun	gentleman; Mr, sir
+boli	verb	hurts (from boljeti); also: pains (noun, from bol)
+počinje	verb	begins, starts (from počinjati)
+dosta	adv	enough; quite, rather
+vidimo	verb	we see (from vidjeti); (vidimo se) see you
+star	adj	old
+jezici	noun	languages, tongues (plural of jezik)
+zimi	adv	in winter; also: winter (dative/locative of zima)
+zato	adv	so, that is why; (zato što) because
+pogled	noun	look, glance; view
+ruku	noun	hand, arm (accusative of ruka); of hands
+svaka	pron	every, each (feminine of svaki)
+sobu	noun	room (accusative of soba)
+doma	adv	home, at home; also: of the home (from dom)
+strana	noun	side; page; also: foreign (feminine of stran)
+sobom	pron	oneself (instrumental; sa sobom: with oneself)
+imala	verb	had (feminine; from imati, to have)
+učenje	noun	learning, studying; teaching, doctrine
+program	noun	programme, program
+stanice	noun	stations, stops; cells (from stanica)
+ispred	prep	in front of, ahead of
+tisuća	num	thousand
+skupina	noun	group
+većinu	noun	most, the majority (accusative of većina)
+ceste	noun	roads; of the road (from cesta)
+snage	noun	forces; of strength (from snaga)
+čega	pron	of what, what (genitive of što)
+rujna	noun	of September, in September (genitive of rujan)
+zakon	noun	law
+ožujka	noun	of March, in March (genitive of ožujak)
+počeli	verb	began, started (plural; from početi)
+navodi	verb	states, cites (from navoditi); also: claims (noun)
+utjecaj	noun	influence, impact
+kolovoza	noun	of August, in August (genitive of kolovoz)
+kojih	pron	of which, of whom (genitive plural of koji)
+premda	conj	although, though
+olimpijske	adj	Olympic (form of olimpijski)
+rad	noun	work, labour; paper (study)
+bivši	adj	former, ex-
+jedina	adj	only, sole (feminine of jedini)
+njegove	pron	his, its (form of njegov)
+morem	noun	sea, by sea (instrumental of more)
+m	noun	-
+značajno	adv	significantly, considerably
+ljeti	adv	in summer
+nositi	verb	to carry; to wear
+plijen	noun	prey; loot, booty
+tobom	pron	you (instrumental of ti; s tobom: with you)
+računalo	noun	computer
+meso	noun	meat
+sobi	noun	room (dative/locative of soba)
+idem	verb	I go, I am going (from ići)
+lijep	adj	beautiful, nice, pretty
+vidim	verb	I see (from vidjeti)
+vaš	pron	your, yours (plural or formal)
+prevesti	verb	to translate; to take across
+talijanski	adj	Italian; the Italian language
+ideja	noun	idea
+pao	verb	fell, fallen (masculine; from pasti, to fall)
+odlazi	verb	goes, leaves (from odlaziti); also: go away!
+cijelo	adj	whole, entire, all (neuter of cijeli)
+toj	pron	that (feminine dative/locative of taj)
+ribe	noun	fish (plural); of the fish (from riba)
+redu	noun	order, row, queue (u redu: OK; from red)
+očito	adv	obviously, evidently
+priča	noun	story; also: talks, tells (from pričati)
+društvo	noun	society; company, group of friends; association
+dvoje	num	two (people, a man and a woman, or children)
+pitao	verb	asked (masculine; from pitati, to ask)
+volio	verb	loved, liked (volio bih: I would like; from voljeti)
+srce	noun	heart
+njim	pron	him, it (instrumental of on; s njim: with him)
+njemu	pron	to him, him (stressed dative/locative of on)
+dom	noun	home
+jezero	noun	lake
+dati	verb	to give; to let
+oči	noun	eyes (plural of oko)
+crkva	noun	church
+poslati	verb	to send
+utakmice	noun	matches, games; of the match (from utakmica)
+zlato	noun	gold
+iznosi	verb	amounts to (from iznositi); also: amounts (noun, iznos)
+zrak	noun	air
+tjedna	noun	weeks (dva tjedna: two weeks); of the week (from tjedan)
+došla	verb	came, come (feminine; from doći, to come)
+budućnosti	noun	future, of the future (from budućnost)
+bismo	verb	would (we; from biti)
+budite	verb	be! (plural or formal command, from biti)
+mali	adj	small, little
+uvjetima	noun	conditions (dative/locative/instrumental of uvjet)
+luke	noun	ports; of the port (from luka; zračna luka: airport)
+osjećaj	noun	feeling, sense
+nesreća	noun	accident; misfortune
+podrazumijeva	verb	implies; (podrazumijeva se) it goes without saying
+građani	noun	citizens (plural of građanin)
+inače	adv	otherwise; usually; by the way
+neka	particle	let, may (neka dođe: let him come); also: some (neki)
+bit	verb	will be (bit će; from biti); also: essence (noun)
+proći	verb	to pass, to go through
+početak	noun	beginning, start
+sezone	noun	seasons; of the season (from sezona)
+premijera	noun	of the prime minister (from premijer); also: premiere
+tvrdi	verb	claims (from tvrditi); also: hard (from tvrd)
+pred	prep	in front of; before
+naziv	noun	name, title
+struje	noun	of electricity; currents (from struja)
+e	intj	-
+glasnogovornik	noun	spokesman, spokesperson
+većini	noun	most, the majority (dative/locative of većina)
+igrama	noun	games (dative/locative/instrumental plural of igra)
+površini	noun	surface, area (dative/locative of površina)
+mjesecu	noun	month; moon (dative/locative of mjesec)
+pitanju	noun	question, issue (dative/locative of pitanje)
+potresa	noun	of the earthquake, earthquakes (from potres)
+međusobno	adv	mutually, each other, among themselves
+čija	pron	whose (feminine of čiji)
+čast	noun	honour
+sposobnost	noun	ability, capability
+predstavljaju	verb	they represent, they present (from predstavljati)
+duž	prep	along (+ genitive)
+most	noun	bridge
+diljem	prep	throughout, all over (+ genitive)
+opasnost	noun	danger
+dozvole	noun	permits, licences; of the permit (from dozvola)
+pruža	verb	provides, offers; stretches (from pružati)
+posebice	adv	especially, in particular
+građevina	noun	building, structure
+doživjeti	verb	to experience; to live to see
+putnički	adj	passenger, traveller's (of travellers)
+mjestima	noun	places (dative/locative/instrumental plural of mjesto)
+savjetnik	noun	adviser, counsellor
+mama	noun	mum, mom
+gladan	adj	hungry
+lijepo	adv	nicely, beautifully; also: nice, beautiful (neuter)
+jeo	verb	ate, eaten (masculine; from jesti, to eat)
+večeras	adv	tonight, this evening
+bolestan	adj	ill, sick
+mnom	pron	me (instrumental of ja; sa mnom: with me)
+pričati	verb	to talk; to tell (a story)
+onaj	pron	that, that one (over there); the one
+crna	adj	black (feminine of crn)
+sama	adj	alone, by herself; herself (feminine of sam)
+vino	noun	wine
+reci	verb	say!, tell! (command, from reći)
+pravu	noun	(u pravu) right, correct; law (from pravo)
+proveo	verb	spent (time); carried out (masculine; from provesti)
+dječaka	noun	boy, of the boy; of boys (from dječak)
+mrtav	adj	dead
+novine	noun	newspaper, newspapers
+morao	verb	had to (masculine; from morati)
+zaustaviti	verb	to stop
+strah	noun	fear
+takav	pron	such, like that
+krivu	adj	(u krivu) wrong, mistaken; wrong (from kriv)
+mraku	noun	dark, darkness (dative/locative of mrak)
+natrag	adv	back
+kasno	adv	late
+čemu	pron	what, to what (dative/locative of što)
+zanima	verb	interests (zanima me: I am interested in; from zanimati)
+rođen	adj	born
+kažu	verb	they say (from kazati)
+važno	adj	important (neuter of važan)
+jede	verb	eats, is eating (from jesti)
+jasno	adv	clearly; clear
+plavo	adj	blue (neuter of plav)
+zvijezda	noun	star
+vama	pron	you, to you (plural or formal; from vi)
+strašno	adv	terribly, awfully; terrible
+nemoguće	adj	impossible (neuter of nemoguć)
+stari	adj	old (form of star)
+visoko	adv	high, highly
+ponovo	adv	again
+vozač	noun	driver
+njima	pron	them, to them (from oni; s njima: with them)
+trenutno	adv	currently, at the moment
+zadovoljan	adj	satisfied, pleased
+stare	adj	old (form of star)
+jelo	noun	food, dish, meal; also: ate (neuter; from jesti)
+otoci	noun	islands (plural of otok)
+teže	adj	heavier; harder, more difficult (from težak, teško)
+paket	noun	package, parcel
+ukupno	adv	in total, altogether; total
+naslutiti	verb	to sense, to suspect, to guess
+mnoštvo	noun	a multitude, a great number; crowd
+trgovina	noun	shop, store; trade, commerce
+mača	noun	of the sword (genitive of mač)
+pridružiti	verb	(pridružiti se) to join; to attach, to add
+ratu	noun	war (dative/locative of rat)
+ugodno	adv	pleasantly; pleasant (neuter of ugodan)
+točan	adj	correct, exact; punctual
+ista	adj	same (feminine of isti)
+leta	noun	of the flight (genitive of let)
+novom	adj	new (form of nov)
+istom	adj	same (form of isti)
+mozga	noun	of the brain, brain (genitive of mozak)
+obale	noun	coasts, shores; of the coast (from obala)
+godišnje	adv	per year, annually
+pored	prep	beside, next to; besides
+mozak	noun	brain
+bude	verb	is, will be (he, she, it; future/da-form of biti)
+lica	noun	faces; of the face; persons (from lice)
+situacija	noun	situation
+izum	noun	invention
+otkriće	noun	discovery
+stope	noun	rates; feet (length); footsteps (from stopa)
+južno	adv	south, to the south (južno od: south of)
+slučaj	noun	case; chance, coincidence
+svojeg	pron	one's own (genitive/accusative of svoj)
+novu	adj	new (feminine accusative of nov)
+zastupnik	noun	member of parliament; representative, agent
+odluka	noun	decision
+noge	noun	legs, feet; of the leg (from noga)
+sporazum	noun	agreement, accord
+snaga	noun	strength, power, force
+zamijeniti	verb	to replace; to exchange, to swap
+stigao	verb	arrived (masculine; from stići, to arrive)
+olimpijski	adj	Olympic
+sportovi	noun	sports (plural of sport)
+objavila	verb	announced, published (feminine; from objaviti)
+najavio	verb	announced (masculine; from najaviti)
+novo	adj	new (neuter of nov)
+drugom	adj	other, second (form of drugi)
+vrhu	noun	top, peak (dative/locative of vrh)
+prošli	adj	last, past, previous
+sitne	adj	tiny, small (form of sitan)
+potom	adv	then, after that
+površine	noun	surfaces, areas; of the surface (from površina)
+ostala	verb	stayed, remained (from ostati); also: other (ostali)
+kola	noun	cart, wagon; car (colloquial); also: cola
+europski	adj	European
+slike	noun	pictures; of the picture (from slika)
+naposljetku	adv	finally, in the end
+dolini	noun	valley (dative/locative of dolina)
+znanje	noun	knowledge
+njihovom	pron	their (form of njihov)
+obali	noun	coast, shore (dative/locative of obala)
+prijeći	verb	to cross, to go over
+smatrati	verb	to consider, to regard; to think
+grobnica	noun	tomb
+skladu	noun	harmony (u skladu s: in accordance with; from sklad)
+las	noun	-
+odredište	noun	destination
+divlja	adj	wild (form of divlji)
+fotografija	noun	photograph; photography
+pića	noun	drinks; of the drink (from piće)
+preuzeti	verb	to take over; to download
+time	pron	by that, with that, thereby (instrumental of to)
+važan	adj	important
+gudalo	noun	bow (for a violin etc.)
+koze	noun	goats; of the goat (from koza)
+išao	verb	went, was going (masculine; from ići, to go)
+voziti	verb	to drive; to ride
+težak	adj	heavy; difficult, hard
+čuo	verb	heard (masculine; from čuti, to hear)
+stići	verb	to arrive, to reach; to have time to
+oprosti	verb	sorry!, forgive me! (to a friend; from oprostiti)
+veoma	adv	very
+živio	verb	lived (masculine; from živjeti); Živio! Long live!
+jutro	noun	morning
+znali	verb	knew (plural; from znati, to know)
+očima	noun	eyes (dative/locative/instrumental plural of oko)
+nama	pron	us, to us (from mi; s nama: with us)
+kakav	pron	what kind of, what (a)
+išli	verb	went, were going (plural; from ići, to go)
+zoveš	verb	you call (kako se zoveš?: what's your name?; from zvati)
+vodom	noun	water, with water (instrumental of voda)
+bojati	verb	(bojati se) to be afraid; to colour, to paint
+strani	noun	side, page (from strana); also: foreign (from stran)
+šalica	noun	cup
+student	noun	student (at university)
+pokušaj	noun	attempt, try; also: try! (from pokušati)
+slobodno	adv	freely; also: free (neuter of slobodan)
+sjedi	verb	sits, is sitting (from sjediti)
+zaboraviti	verb	to forget
+onda	adv	then
+zelena	adj	green (feminine of zelen)
+pušiti	verb	to smoke
+jesam	verb	I am; I have; yes, I am (stressed form, from biti)
+muškarac	noun	man, male
+plan	noun	plan
+odabrati	verb	to choose, to select
+nemamo	verb	we do not have (from nemati)
+sretno	adv	happily; Sretno! Good luck!
+nekad	adv	once, in the past; sometimes
+našao	verb	found (masculine; from naći, to find)
+briga	noun	worry, care (nije me briga: I don't care)
+more	noun	sea
+idu	verb	they go, they are going (from ići)
+vidi	verb	sees (from vidjeti); also: look!
+nebom	noun	sky, across the sky (instrumental of nebo)
+ljubavi	noun	of love, love; loves (from ljubav)
+zanimljivo	adv	interestingly; interesting
+boji	verb	(boji se) is afraid (from bojati se); colour (boja)
+gledati	verb	to watch, to look at
+ušao	verb	entered, came in (masculine; from ući)
+razgovarati	verb	to talk, to converse
+rješenje	noun	solution; official decision
+rukama	noun	hands, arms (dative/locative/instrumental of ruka)
+profesor	noun	professor; secondary-school teacher
+savjet	noun	advice, piece of advice; council
+promijeniti	verb	to change
+dječak	noun	boy
+ruci	noun	hand, arm (dative/locative of ruka)
+jedini	adj	only, sole
+dobiti	verb	to get, to receive
+moru	noun	sea (dative/locative of more)
+primili	verb	received (plural; from primiti)
+poslao	verb	sent (masculine; from poslati, to send)
+stoji	verb	stands (from stajati); costs
+papira	noun	of paper; papers (from papir)
+nju	pron	her (stressed accusative of ona)
+početkom	prep	at the beginning of (+ genitive)
+mira	noun	of peace, peace (genitive of mir)
+boje	noun	colours; of the colour (from boja); they fear (boje se)
+pomaže	verb	helps (from pomagati)
+gospođa	noun	lady, madam; Mrs
+sudjelovao	verb	took part, participated (masculine; from sudjelovati)
+ostao	verb	stayed, remained (masculine; from ostati)
+gledali	verb	watched, looked at (plural; from gledati)
+daju	verb	they give (from davati or dati)
+kakva	pron	what kind of, what (a) (feminine of kakav)
+kiše	noun	of rain, rain; rains (from kiša)
+malom	adj	small, little (form of mali)
+stigli	verb	arrived (plural; from stići, to arrive)
+primio	verb	received (masculine; from primiti)
+njegovim	pron	his, its (form of njegov)
+razlikovati	verb	to distinguish, to tell apart; (+ se) to differ
+navečer	adv	in the evening
+ušli	verb	entered, came in (plural; from ući)
+igru	noun	game (accusative of igra)
+odmor	noun	rest, break; holiday, vacation
+naučiti	verb	to learn; to teach
+godinama	noun	for years; years (form of godina)
+tražiti	verb	to look for; to ask for, to demand
+staze	noun	paths, trails; of the path (from staza)
+paziti	verb	to be careful, to watch out; (+ na) to look after
+lav	noun	lion
+napao	verb	attacked (masculine; from napasti)
+hrana	noun	food
+lipnja	noun	of June, in June (genitive of lipanj)
+staza	noun	path, trail, track
+rada	noun	of work, work (genitive of rad)
+jedinica	noun	unit; the number one; (kći jedinica) only daughter
+iste	adj	same (form of isti)
+razred	noun	class, grade (school); classroom
+leda	noun	of ice, ice (genitive of led)
+dokazi	noun	proofs, evidence (plural of dokaz)
+luka	noun	port, harbour; also: of the onion (from luk)
+četvrti	adj	fourth
+igrač	noun	player
+čime	pron	with what, by which (instrumental of što)
+trenutačno	adv	currently, at the moment; instantly
+prikaza	noun	of the depiction, depictions (from prikaz); apparition
+postane	verb	becomes (from postati)
+nastup	noun	performance, appearance
+praksa	noun	practice; internship, work experience
+listopada	noun	of October, in October (genitive of listopad)
+barela	noun	barrels, of a barrel (from barel)
+gospodarstvo	noun	economy; farm, estate
+voditelj	noun	head, manager, leader; presenter, host
+konkretno	adv	specifically, concretely
+studenti	noun	students (plural of student)
+domaćin	noun	host
+lišća	noun	of leaves, leaves (genitive of lišće)
+tržište	noun	market
+broda	noun	of the ship; ships (after 2, 3, 4) (from brod)
+otoku	noun	island (dative/locative of otok)
+luci	noun	port, harbour (dative/locative of luka)
+obrazovanje	noun	education
+odbor	noun	committee, board
+licu	noun	face (na licu mjesta: on the spot; from lice)
+obalu	noun	coast, shore (accusative of obala)
+siječnja	noun	of January, in January (genitive of siječanj)
+prijevoz	noun	transport; lift, ride
+kontrola	noun	control; check, inspection
+pravilo	noun	rule
+sredstva	noun	means; funds, resources (from sredstvo)
+pokret	noun	movement, motion
+prethodno	adv	previously, beforehand
+stvoriti	verb	to create
+završila	verb	finished, ended (feminine; from završiti)
+mogla	verb	could, was able to (feminine; from moći)
+cilj	noun	goal, aim; finish line
+postigli	verb	achieved (plural; from postići)
+imale	verb	had (feminine plural; from imati, to have)
+ograničen	adj	limited, restricted; narrow-minded
+dizajn	noun	design
+potreban	adj	necessary, needed
+izgovor	noun	pronunciation; excuse
+ponuda	noun	offer; supply
+reda	noun	of the order, of the row, queue (genitive of red)
+pristupiti	verb	to approach, to access; to join
+smanjiti	verb	to reduce, to decrease
+faza	noun	phase, stage
+utjecati	verb	to influence, to affect (+ na)
+pogledajte	verb	look!, have a look! (plural or formal; from pogledati)
+proučavanje	noun	study, studying, research
+neku	pron	some, a certain (feminine accusative of neki)
+stanju	noun	state, condition (u stanju: able; from stanje)
+nekog	pron	some, a certain (from neki); someone (from netko)
+vlastiti	adj	own, one's own
+let	noun	flight
+južni	adj	southern, south
+većinom	adv	mostly, mainly
+središte	noun	centre
+većine	noun	of most, of the majority (genitive of većina)
+plemena	noun	tribes; of the tribe (from pleme)
+naroda	noun	of the people, of the nation; peoples (from narod)
+ostalo	verb	stayed, was left (from ostati); also: the rest
+okruženje	noun	environment, surroundings
+nose	verb	they carry; they wear (from nositi)
+tlu	noun	ground, soil (dative/locative of tlo)
+prijevod	noun	translation
+viza	noun	visa
+luku	noun	port, harbour (from luka); also: onion, bow (from luk)
+nijedan	pron	not one, no, none
+liječenje	noun	treatment, healing
+vrijednost	noun	value, worth
+sredstava	noun	of means; of funds (genitive plural of sredstvo)
+pravio	verb	made; (pravio se) pretended (masculine; from praviti)
+dijeljenje	noun	sharing; division
+čiji	pron	whose
+satelit	noun	satellite
+novoj	adj	new (feminine dative/locative of nov)
+sedla	noun	saddles; of the saddle (from sedlo)
+brata	noun	brother, of the brother (genitive/accusative of brat)
+istina	noun	truth; true
+evo	particle	here is, here are, here (you are)
+vidiš	verb	you see (from vidjeti)
+igrati	verb	to play (a game, sport)
+želimo	verb	we want, we wish (from željeti)
+vidjeli	verb	saw, seen (plural; from vidjeti, to see)
+ljeta	noun	of summer; summers (from ljeto)
+svako	pron	every, each (neuter of svaki)
+ko	conj	like, as (colloquial for kao); who (Serbian; Croatian: tko)
+viši	adj	taller, higher (from visok)
+popodne	noun	afternoon; in the afternoon
+konj	noun	horse
+sin	noun	son
+pametan	adj	smart, clever
+crvena	adj	red (feminine of crven)
+sinoć	adv	last night, yesterday evening
+cijena	noun	price
+oca	noun	father, of the father (genitive/accusative of otac)
+podmititi	verb	to bribe
+ustajati	verb	to get up, to stand up
+nećemo	verb	we will not; we do not want to (from htjeti)
+živite	verb	you live (plural or formal; from živjeti)
+krv	noun	blood
+jaja	noun	eggs (plural of jaje)
+zraka	noun	of air, air (from zrak); also: ray, beam
+brinuti	verb	to worry; (brinuti se za) to take care of
+pitati	verb	to ask
+nastavnik	noun	teacher
+crn	adj	black
+iskren	adj	sincere, honest
+jači	adj	stronger (from jak, strong)
+piše	verb	writes (from pisati); it says (in writing)
+pojeo	verb	ate, eaten up (masculine; from pojesti)
+slobodan	adj	free; vacant, available
+djeda	noun	grandfather, of the grandfather (from djed)
+djed	noun	grandfather
+čula	verb	heard (feminine; from čuti); also: senses (noun)
+jednako	adv	equally, the same; (math) equals
+tečno	adv	fluently
+vojnik	noun	soldier
+vjerujem	verb	I believe (from vjerovati)
+tajna	noun	secret
+odgovorio	verb	answered, replied (masculine; from odgovoriti)
+popraviti	verb	to repair, to fix; to improve
+pozornost	noun	attention
+zube	noun	teeth (accusative plural of zub)
+grožđe	noun	grapes
+napokon	adv	finally, at last
+početi	verb	to begin, to start
+sol	noun	salt
+odjednom	adv	suddenly; at once, at one time
+glupa	adj	stupid, silly (feminine of glup)
+ocu	noun	father, to the father (dative/locative of otac)
+stabla	noun	trees; of the tree (from stablo)
+koga	pron	whom, who (genitive/accusative of tko)
+obaviti	verb	to do, to carry out, to complete
+mirno	adv	peacefully, calmly; also: peaceful (neuter of miran)
+tebi	pron	to you, you (stressed dative/locative of ti)
+muž	noun	husband
+idemo	verb	we go, we are going; let's go! (from ići)
+grčki	adj	Greek; the Greek language
+njen	pron	her, hers

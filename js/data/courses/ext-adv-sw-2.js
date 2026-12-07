@@ -178,7 +178,7 @@ export const EXT_ADV_SW_2 = advBlock('sw', 51, [
    ]
   },
   "writing": {
-   "prompt": "Write four or five short sentences about what you need, want, love and have. Use nahitaji, ninataka, ninapenda and nina. Write about 80 words if you can; short sentences are fine.",
+   "prompt": "Write five or six short sentences about what you need, want, love and have. Use nahitaji, ninataka, ninapenda and nina.",
    "sub": "A good answer uses each verb once with a clear object.",
    "use": [
     "nahitaji",
@@ -186,7 +186,7 @@ export const EXT_ADV_SW_2 = advBlock('sw', 51, [
     "nina"
    ],
    "model": [
-    "Ninataka mkate. Nahitaji hii. Ninapenda bacon! Napenda mchezo wa chess. Nina paka. Nina mbwa.",
+    "Nahitaji maji. Ninataka mkate. Ninapenda samaki. Napenda mchezo wa chess. Nina paka. Nina mbwa mdogo.",
     "Each sentence is a verb with the subject inside it and one object."
    ]
   }
@@ -413,7 +413,7 @@ export const EXT_ADV_SW_2 = advBlock('sw', 51, [
    ]
   },
   "writing": {
-   "prompt": "Write a short note comparing two foods, two people and two things you need. Use kuliko in at least three sentences and zaidi once. Aim for about 80 words; short sentences are fine.",
+   "prompt": "Write a short note of six to eight sentences comparing two foods, two people and two things you need. Use kuliko in at least three sentences and zaidi once. Short sentences are fine.",
    "sub": "A good answer uses kuliko between the two things compared and zaidi after a noun.",
    "use": [
     "kuliko",
@@ -421,8 +421,8 @@ export const EXT_ADV_SW_2 = advBlock('sw', 51, [
     "bora"
    ],
    "model": [
-    "Napenda samaki kuliko nyama. Ni bora kuliko filamu. Yeye ni maarufu kuliko mimi. Tunahitaji wakati zaidi. Ni bora nami niondoke.",
-    "The model uses kuliko three times and zaidi once, as in the unit."
+    "Napenda samaki kuliko nyama. Chai ni tamu kuliko kahawa. Dada yangu ni mrefu kuliko mimi. Kwangu, kitabu hiki ni bora kuliko filamu. Tunahitaji pesa na wakati. Wakati ni muhimu kuliko pesa. Tunahitaji wakati zaidi. Sasa ni bora niondoke.",
+    "The model uses kuliko five times, between the two things compared, and zaidi once, after a noun."
    ]
   }
  },
@@ -626,7 +626,7 @@ export const EXT_ADV_SW_2 = advBlock('sw', 51, [
    ]
   },
   "writing": {
-   "prompt": "Write four short polite sentences for a visit to a shop: ask a stranger for help, ask for the bill and address a man and a woman with a title. Use samahani, tafadhali and a title. About 80 words if you can.",
+   "prompt": "Write what you say, in short polite sentences, during a visit to a shop: ask a stranger for help, ask for the bill and address a man and a woman with a title. Use samahani, tafadhali and a title. Write about 80 words.",
    "sub": "A good answer opens with samahani or tafadhali, asks with naweza or unaweza and ends with a title.",
    "use": [
     "samahani",
@@ -634,8 +634,8 @@ export const EXT_ADV_SW_2 = advBlock('sw', 51, [
     "bwana"
    ],
    "model": [
-    "Samahani, unaweza kuniinulia sanduku tafadhali? Naweza kupata bili, tafadhali? Tafadhali jitambulishe, bwana. Naweza chukua kipimo chako, Mama?",
-    "The model uses samahani and tafadhali in questions and puts the title at the end."
+    "Samahani, bwana, unaweza kunisaidia? Sanduku hili ni zito sana. Unaweza kuniinulia, tafadhali? Asante sana, bwana. Samahani, mama, ninatafuta shati jeupe kwa ajili ya kaka yangu. Naweza kuona lile, tafadhali? Ni zuri, lakini ni dogo kidogo. Tafadhali nionyeshe shati kubwa zaidi, mama. Hili ni bei gani? Sawa, nitalichukua. Unaweza kuliweka kwenye mfuko, tafadhali? Naweza kupata bili, tafadhali? Samahani, mama, naweza kulipa kwa simu? Asante kwa msaada wako. Samahani, bwana, mlango wa kutokea uko wapi? Asante, bwana. Kwaheri, mama, na siku njema!",
+    "The model opens with samahani or tafadhali, asks with naweza or unaweza, and addresses the man as bwana and the woman as mama."
    ]
   },
   "situations": [
@@ -901,8 +901,8 @@ export const EXT_ADV_SW_2 = advBlock('sw', 51, [
     "usubiri"
    ],
    "model": [
-    "Ningependa kukujulisha kwa rafiki yangu Luis. Ningependa kukupa ushauri. Samahani kwa kukufanya usubiri. Tafadhali pokea pongezi zangu kwa mafanikio yako leo.",
-    "The model keeps one formal form in each sentence, as in the unit."
+    "Mheshimiwa mgeni wetu, habari za jioni. Samahani kwa kukufanya usubiri; gari letu lilichelewa kwa sababu ya mvua kubwa. Naomba radhi pia kwa sababu sikukupigia simu mapema. Ningependa kumtambulisha kwako rafiki yangu Luis, ambaye atakuwa mwenyeji wako leo. Yeye ni mwalimu na anaujua mji huu vizuri. Tafadhali pokea pongezi zangu kwa mafanikio yako leo; hotuba yako ya asubuhi ilitufundisha mengi. Luis amesoma kitabu chako na angependa kuuliza maswali machache, kama una nafasi. Baada ya chakula, ningependa kukuonyesha maktaba yetu. Tafadhali tuambie kama unahitaji chochote. Kwa heshima, Amina.",
+    "The model uses ningependa + infinitive to introduce and offer, samahani kwa and naomba radhi to apologise, and tafadhali before each courteous command."
    ]
   },
   "situations": [

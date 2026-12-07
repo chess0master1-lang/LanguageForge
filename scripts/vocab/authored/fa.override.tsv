@@ -6,12 +6,827 @@
 می	particle	verb prefix for the present and continuous (می‌روم = I go, I am going)
 بود	verb	was (past of بودن, to be)
 کرد	verb	did, made (past of کردن, to do)
-به	prep	to
+به	prep	to; at, on (in set phrases)
 را	particle	object marker (after a definite direct object)
 که	conj	that, which, who
 از	prep	from; than
-هم	adv	also, too
+هم	adv	also, too; even
 شد	verb	became (past of شدن, to become)
-یک	num	one, a
-او	pron	he, she
-کل	det	all, whole, total (kol); also bald (kal)
+یک	num	one; a, an
+او	pron	he, she; him, her
+کل	det	whole, all, total
+در	prep	in, at, on; door (as a noun)
+این	det	this
+من	pron	I, me; my (after a noun)
+آن	det	that; it
+دارد	verb	has (from داشتن, to have); is -ing (with another verb)
+خود	pron	self, oneself; own (his own, her own...)
+تا	conj	until, up to; so that; than; counting word for things
+آنها	pron	they, them
+هستند	verb	are, they are (from بودن, to be)
+شما	pron	you (plural or polite); your
+ما	pron	we, us; our
+کند	verb	does, may do (from کردن, to do); slow, blunt (as kond)
+سال	noun	year
+می‌کند	verb	does, makes; is doing (from کردن, to do)
+وجود	noun	existence (وجود دارد: there is)
+کنید	verb	do, do! (plural or polite you; from کردن)
+بر	prep	on, upon; take (from بردن, as a verb)
+تو	pron	you (familiar singular); in, inside (spoken, as a preposition)
+روی	prep	on, on top of; face (as a noun)
+دو	num	two
+می‌کنند	verb	they do, they make (from کردن, to do)
+چه	pron	what?; what a...!
+قرار	noun	appointment, arrangement (قرار گرفتن: to be placed)
+دیگر	adv	other, another; any more, no longer; else
+دارند	verb	they have; they are -ing (from داشتن)
+کنند	verb	they do, they may do (from کردن, to do)
+همه	pron	all, everyone, every
+بسیار	adv	very; many, much
+انجام	noun	doing, carrying out (انجام دادن: to do)
+پس	conj	so, then; after, behind (پس از: after)
+هیچ	det	no, none; nothing, any (with a negative verb)
+ها	particle	plural ending, -s
+زندگی	noun	life, living
+داشت	verb	had (from داشتن, to have)
+خیلی	adv	very; a lot, many
+کنم	verb	I do, I may do (from کردن, to do)
+داد	verb	gave (from دادن, to give); shout (as a noun)
+داشته	verb	had (past participle of داشتن, to have)
+ممکن	adj	possible (ممکن است: maybe, may)
+کردند	verb	they did, they made (from کردن, to do)
+مورد	noun	case, instance; subject (در مورد: about)
+کرده	verb	done, made (past participle of کردن)
+دوست	noun	friend (دوست داشتن: to like, love)
+روز	noun	day
+یکی	pron	one, someone
+حال	noun	state, condition, mood; present time
+دست	noun	hand, arm; set (of clothes, furniture)
+چیزی	pron	something, anything
+توسط	prep	by (doer of an action)
+تنها	adj	alone, lonely; only (as an adverb)
+گفت	verb	said (from گفتن, to say)
+بین	prep	between, among
+دارم	verb	I have; I am -ing (from داشتن)
+نظر	noun	opinion, view; look (به نظر: it seems)
+زمان	noun	time, period
+آنجا	adv	there
+همچنین	adv	also, as well
+شهر	noun	city, town
+کشور	noun	country
+بودند	verb	they were (from بودن, to be)
+وقتی	conj	when, whenever
+زمین	noun	earth, ground, land; field
+نشان	noun	sign, mark; badge (نشان دادن: to show)
+زبان	noun	language; tongue
+داده	verb	given (past participle of دادن); data item (as a noun)
+ولی	conj	but
+بعد	adv	then, later, next (بعد از: after)
+قبل	adv	before, ago; previous (قبل از: before)
+پیش	adv	ago, before; with, in front of (پیش از: before)
+شروع	noun	beginning, start (شروع کردن: to begin)
+افراد	noun	people, individuals (plural of فرد)
+کسی	pron	someone, somebody; anyone
+فکر	noun	thought, idea (فکر کردن: to think)
+صحبت	noun	talk, conversation
+نیاز	noun	need
+کن	verb	do! (to one person; from کردن)
+حدود	adv	about, approximately; limits (plural of حد)
+ماه	noun	month; moon
+چند	det	how many?; some, a few, several
+سه	num	three
+تمام	det	all, whole; finished, complete
+حتی	adv	even
+هستم	verb	I am (from بودن, to be)
+رو	noun	face, surface; on (spoken); go (from رفتن, as a verb)
+مانند	prep	like, such as
+ای	particle	a, an, some (ending after ه); O! (calling someone)
+کردم	verb	I did, I made (from کردن, to do)
+بار	noun	time, occasion; load, burden
+کنی	verb	you do, you may do (from کردن, to do)
+نفر	noun	person (counting word for people)
+اصلی	adj	main, principal; original
+سایر	adj	other, the rest of
+جهان	noun	world, universe
+زیادی	adv	a lot of, much, many; too much
+بیش	adv	more (بیش از: more than)
+ایجاد	noun	creation (ایجاد کردن: to create)
+گرفت	verb	took, got (from گرفتن, to take)
+زمانی	conj	when, at a time when; of time
+هنوز	adv	still; yet
+سفر	noun	journey, trip, travel
+قهوه	noun	coffee
+خوبی	noun	goodness, kindness (به خوبی: well)
+چیز	noun	thing
+بازی	noun	game, play
+وقت	noun	time
+پول	noun	money
+طی	prep	during, over, in the course of
+باز	adj	open; again (as an adverb)
+درست	adj	correct, right (درست کردن: to make, fix)
+ندارد	verb	does not have (from داشتن, to have)
+زیاد	adv	much, many, a lot; too much
+دلیل	noun	reason, cause; proof
+صورت	noun	face; form, way; case (در صورت: in case of)
+ارائه	noun	presentation, providing
+حیوانات	noun	animals (plural of حیوان)
+حرکت	noun	movement, motion
+خارج	noun	outside; abroad
+سمت	noun	side, direction (به سمت: towards)
+اکثر	det	most, the majority of
+پیدا	adj	visible, found (پیدا کردن: to find)
+مرد	noun	man; died (from مردن, as a verb)
+هرگز	adv	never; ever
+سرعت	noun	speed
+قابل	adj	-able, worthy of (قابل قبول: acceptable)
+کمی	adv	a little, a bit; few
+وارد	adj	entering, arrived (وارد شدن: to enter)
+نبود	verb	was not (from بودن, to be); lack (as a noun)
+شرایط	noun	conditions, circumstances
+جهانی	adj	world, global, international
+تشکیل	noun	formation (تشکیل دادن: to form)
+ایالات	noun	states (ایالات متحده: United States)
+تقریباً	adv	almost, about, approximately
+یاد	noun	memory (یاد گرفتن: to learn)
+بهترین	adj	best
+کنیم	verb	we do, let us do (from کردن, to do)
+برنامه	noun	programme, plan, schedule
+انسان	noun	human being, person
+شمال	noun	north
+محل	noun	place, location
+داری	verb	you have; you are -ing (from داشتن)
+می‌کنم	verb	I do, I make; I am doing (from کردن, to do)
+کم	adj	little, few, low; a little
+آغاز	noun	beginning, start
+طریق	noun	way, means (از طریق: through, by means of)
+بازدید	noun	visit; inspection
+واقع	adj	located, situated (در واقع: in fact)
+گروه	noun	group, team, band
+مناطق	noun	areas, regions (plural of منطقه)
+دنبال	prep	after, behind; looking for (به دنبال)
+شب	noun	night, evening
+مایل	adj	willing, inclined; mile (as a noun)
+مهم	adj	important
+ترک	noun	leaving, giving up; Turk (as tork); crack (as tarak)
+رفت	verb	went, left (from رفتن, to go)
+وی	pron	he, she (formal)
+پایین	adv	down, below; low
+همان	det	the same, that very
+نمایش	noun	show, play, display
+نسبت	noun	relation, ratio (نسبت به: towards, compared with)
+سخت	adj	hard, difficult; severe
+مدرسه	noun	school
+مرا	pron	me (as object; من + را)
+جمله	noun	sentence (از جمله: including, such as)
+دارید	verb	you have; you are -ing (plural or polite; from داشتن)
+مسیر	noun	route, path, way
+تعداد	noun	number, quantity
+مسابقه	noun	competition, match, race
+تلاش	noun	effort, attempt
+تر	adj	wet, moist; -er, more (comparative ending)
+شرکت	noun	company, firm; participation (شرکت کردن: to take part)
+کاری	noun	some work, something to do; work-related, effective
+کنار	prep	beside, next to; side, edge (as a noun)
+یعنی	conj	that is, meaning, in other words
+همراه	adv	with, together with; companion; mobile phone
+بیرون	adv	out, outside
+بخش	noun	part, section, department
+کافی	adj	enough, sufficient
+گفته	verb	said (past participle of گفتن); statement (as a noun)
+رفتار	noun	behaviour, conduct
+دریافت	noun	receiving, receipt
+خواب	noun	sleep; dream; asleep
+صلح	noun	peace
+باعث	noun	cause, reason (باعث شدن: to cause)
+جنوب	noun	south
+اسکی	noun	skiing, ski
+اتفاق	noun	event, incident (اتفاق افتادن: to happen)
+سعی	noun	effort, attempt (سعی کردن: to try)
+اکنون	adv	now
+بودن	verb	to be, to exist; being
+هنگام	noun	time, moment; when, during
+حداقل	adv	at least; minimum
+فرهنگ	noun	culture; dictionary
+خاص	adj	special, particular, specific
+اول	adj	first; at first, beginning
+شکل	noun	shape, form; picture
+آمد	verb	came (from آمدن, to come)
+نکن	verb	don't, don't do it (from کردن)
+اندازه	noun	size, measure, amount
+دوباره	adv	again
+شیر	noun	milk; lion; tap
+خطر	noun	danger, risk
+مثل	prep	like, such as
+داشتند	verb	they had (from داشتن, to have)
+پر	adj	full; feather (as par, noun)
+کمتر	adv	less, fewer
+هوایی	adj	air, aerial (پست هوایی: airmail)
+می‌کردند	verb	they were doing, they used to do (from کردن)
+سپس	adv	then, afterwards
+تیم	noun	team
+عمل	noun	action, act; operation, surgery
+ماشین	noun	car; machine
+ندارم	verb	I do not have (from داشتن, to have)
+می‌آید	verb	comes, is coming (from آمدن, to come)
+می‌کنید	verb	you do, you make (plural or polite; from کردن)
+طوفان	noun	storm
+رسید	verb	arrived, reached (from رسیدن); receipt (as a noun)
+همین	det	this very, this same; that's all
+خاطر	noun	mind, memory (به خاطر: because of, for the sake of)
+بررسی	noun	examination, check, study
+کشف	noun	discovery
+باش	verb	be! (to one person; from بودن)
+دنیا	noun	world
+حرف	noun	speech, words, talk; letter (of the alphabet)
+کودکان	noun	children (plural of کودک)
+پارک	noun	park; parking
+واقعاً	adv	really, truly
+چنین	det	such, such a; like this
+زیر	prep	under, below
+شناخته	adj	known, recognised (from شناختن, to know)
+رودخانه	noun	river
+هست	verb	is, exists, there is (from بودن)
+زن	noun	woman; wife
+بزرگی	noun	size, greatness; a big, a great (بزرگ + ی)
+پشت	prep	behind; back (as a noun)
+حالت	noun	state, condition, mode
+تماس	noun	contact; phone call
+خورشید	noun	sun
+بیان	noun	expression, statement
+چین	noun	China; wrinkle, fold, pleat
+نتیجه	noun	result, conclusion
+فرد	noun	person, individual
+ساله	adj	-year-old, years old (سه ساله: three years old)
+محلی	adj	local
+حد	noun	limit, extent
+می‌کرد	verb	was doing, used to do (from کردن)
+زد	verb	hit, struck; played (from زدن)
+هدف	noun	goal, aim, target
+سگ	noun	dog
+چیست	phrase	what is?, what is it? (چه + است)
+اند	verb	are; have (they; ending of the perfect tense)
+گل	noun	flower; goal (in sport); mud (as gel)
+نگاه	noun	look, glance (نگاه کردن: to look)
+سبب	noun	cause, reason
+اطلاعات	noun	information, data
+دوم	adj	second (2nd)
+ابتدا	noun	beginning, start; at first
+جان	noun	life, soul; dear (after a name)
+بخاطر	prep	because of, for the sake of
+توسعه	noun	development, expansion
+مدت	noun	period, duration
+برابر	adj	equal; times, -fold (as a noun)
+گرچه	conj	although, though
+سراسر	adv	all over, throughout
+بچه	noun	child, kid
+غذا	noun	food; meal
+طولانی	adj	long (in time or distance)
+بی	prep	without, -less
+ادامه	noun	continuation (ادامه دادن: to continue)
+دادن	verb	to give
+آن‌ها	pron	they, them; those
+مرکز	noun	centre
+حق	noun	right, entitlement; truth
+دریایی	adj	marine, sea
+جمعیت	noun	population; crowd
+محیط	noun	environment, surroundings
+داشتن	verb	to have
+داخل	prep	inside, in; interior (as a noun)
+روش	noun	method, way
+مربوط	adj	related, relevant (مربوط به: related to)
+ترتیب	noun	order, arrangement (به این ترتیب: in this way)
+تأثیر	noun	influence, effect, impact
+جزایر	noun	islands (plural of جزیره)
+فرانسوی	adj	French; French person
+هستی	verb	you are (from بودن); existence, being (as a noun)
+عشق	noun	love
+کشتی	noun	ship, boat; wrestling (as koshti)
+بالا	adv	up, above; high
+رخ	noun	face; rook (in chess) (رخ دادن: to happen)
+دهم	adj	tenth; I give (from دادن, as a verb)
+تلفن	noun	telephone, phone
+قصد	noun	intention
+جریان	noun	flow, current; course of events
+گاهی	adv	sometimes
+احساس	noun	feeling, emotion
+تبدیل	noun	conversion, change (تبدیل شدن: to turn into)
+گونه	noun	kind, type; species; cheek
+طبق	prep	according to
+دانشمندان	noun	scientists (plural of دانشمند)
+پسر	noun	boy; son
+چقدر	adv	how much?; how...!
+اجازه	noun	permission
+می‌نوشد	verb	drinks, is drinking (from نوشیدن)
+زدن	verb	to hit, strike; to play (an instrument)
+احتمال	noun	probability, chance
+ماده	noun	substance, material; female (of animals, as māde)
+کشورها	noun	countries (plural of کشور)
+میان	prep	between, among; middle (as a noun)
+می‌گیرد	verb	takes, gets (from گرفتن)
+دوره	noun	period, era; course (of study)
+غیر	prep	other than, except; non-, un-
+کی	pron	when? (as key); who? (spoken, as ki)
+جای	noun	place, instead of (joined form of جا)
+خوش	adj	pleasant, happy, good
+آتش	noun	fire
+قدیمی	adj	old, ancient
+نیستم	verb	I am not (from بودن, to be)
+ازدواج	noun	marriage
+خانواده	noun	family
+منتظر	adj	waiting (for)
+آینده	noun	future; next, coming
+مطالعه	noun	study, reading
+برد	verb	took, carried; won (from بردن)
+تصویر	noun	picture, image
+موضوع	noun	subject, topic, matter
+آنچه	pron	what, that which
+زده	verb	hit, struck (past participle of زدن); -stricken
+خط	noun	line; handwriting, script
+معبد	noun	temple
+حفظ	noun	preserving, protecting; memorising
+بلکه	conj	but rather, but also
+دوران	noun	period, era
+شبیه	adj	similar, like
+برگزار	adj	held (برگزار کردن: to hold an event)
+معنی	noun	meaning, sense
+مکان	noun	place, location
+امتیاز	noun	point, score; privilege
+کسب	noun	gaining, earning; business
+زنده	adj	alive, living; live
+حاضر	adj	present; ready
+واقعی	adj	real, true
+شنا	noun	swimming
+شکست	noun	defeat, failure; broke (from شکستن, as a verb)
+گیاهان	noun	plants (plural of گیاه)
+گرفتن	verb	to take, get, catch
+اطراف	noun	surroundings, around
+حمل	noun	carrying, transport
+اقامت	noun	stay; residence
+مقابل	adj	opposite, facing (در مقابل: in front of, against)
+رسیدن	verb	to arrive, to reach
+رئیس	noun	boss, head, chief
+پرندگان	noun	birds (plural of پرنده)
+مشاهده	noun	observation, seeing
+حالی	noun	state (در حالی که: while, whereas)
+نقل	noun	quoting, telling; moving (نقل قول: quotation)
+فراهم	adj	provided, available (فراهم کردن: to provide)
+ثبت	noun	recording, registration
+مقامات	noun	officials, authorities (plural of مقام)
+موجود	adj	existing, available; creature, being (as a noun)
+کلمه	noun	word
+ساخت	noun	making, construction; made, built (from ساختن)
+می‌رسد	verb	arrives, reaches (from رسیدن)
+چگونه	adv	how?
+دیگران	noun	others, other people
+برخورد	noun	collision; treatment, encounter
+شاید	adv	maybe, perhaps
+لغو	noun	cancellation (لغو کردن: to cancel)
+شدید	adj	severe, intense; you became (from شدن, as a verb)
+قسمت	noun	part, section; fate, destiny
+اضافه	adj	extra, additional (اضافه کردن: to add)
+قبلی	adj	previous, former
+هزینه	noun	cost, expense
+آنقدر	adv	so much, so, that much
+وحشی	adj	wild, savage
+بومی	adj	native, indigenous, local
+بیمارستان	noun	hospital
+هستیم	verb	we are (from بودن, to be)
+بد	adj	bad
+دوستان	noun	friends (plural of دوست)
+باغ	noun	garden, orchard
+مطمئن	adj	sure, certain; reliable
+ماند	verb	stayed, remained (from ماندن)
+کردیم	verb	we did, we made (from کردن, to do)
+جا	noun	place, space; seat
+متوقف	adj	stopped, halted
+آموزش	noun	teaching, education, training
+می‌رود	verb	goes, is going (from رفتن)
+خاموش	adj	off, out (of a light, fire or machine); silent
+آخر	noun	end; last, final
+چندین	det	several, many
+وضعیت	noun	situation, condition, status
+پنج	num	five
+وزیر	noun	minister; queen (in chess)
+انتخابات	noun	election, elections
+تند	adj	fast; spicy, hot; sharp, steep
+غرب	noun	west
+دانش	noun	knowledge (دانش آموز: pupil)
+کره	noun	Korea; butter (as kare); globe, sphere (as kore)
+میزان	noun	amount, rate, level
+فعالیت	noun	activity
+فاصله	noun	distance, gap, space
+پیشنهاد	noun	suggestion, offer, proposal
+خرید	noun	shopping, purchase; bought (from خریدن)
+بسته	noun	package, parcel; closed, shut
+حساب	noun	account; calculation, bill
+دشمن	noun	enemy
+عاشق	adj	in love; lover
+شوید	verb	you become (from شدن); dill (as shevid, noun)
+تمایل	noun	inclination, tendency, wish
+شماره	noun	number
+بگیرد	verb	(that) he or she take, get (from گرفتن)
+نامه	noun	letter (mail)
+نوشته	verb	written (past participle of نوشتن); text (as a noun)
+سقوط	noun	fall, crash, collapse
+خیابان	noun	street
+قدم	noun	step (قدم زدن: to walk, stroll)
+بلند	adj	tall, high, long; loud
+دیده	verb	seen (past participle of دیدن); eye (literary noun)
+وحش	noun	wild animals (باغ وحش: zoo)
+معمول	adj	usual, common
+دید	verb	saw (from دیدن); sight, view (as a noun)
+لحاظ	noun	respect, point of view (از لحاظ: in terms of)
+مشکلات	noun	problems, difficulties (plural of مشکل)
+نقاط	noun	points, places (plural of نقطه)
+تعیین	noun	determining, fixing, setting
+زنان	noun	women (plural of زن)
+فرهنگی	adj	cultural
+حیات	noun	life (حیات وحش: wildlife)
+گوش	noun	ear (گوش دادن: to listen)
+بیدار	adj	awake
+عوض	noun	exchange (عوض کردن: to change; در عوض: instead)
+سیب	noun	apple
+لطفا	adv	please
+عادت	noun	habit
+لذت	noun	pleasure, enjoyment
+می‌کنیم	verb	we do, we make (from کردن, to do)
+فراموش	adj	forgotten (فراموش کردن: to forget)
+سن	noun	age; stage (in a theatre)
+مراقب	adj	careful, watching out (for)
+فارسی	noun	Persian, Farsi (language)
+بگیرید	verb	take!, get! (plural or polite you; from گرفتن)
+حمایت	noun	support, protection
+نقد	noun	cash; criticism, review
+موقع	noun	time, moment, occasion
+پنهان	adj	hidden, secret
+سبک	noun	style; light, not heavy (as sabok, adjective)
+شش	num	six
+جهت	noun	direction; for, in order to
+اشاره	noun	pointing, hint, reference, gesture
+آورد	verb	brought (from آوردن, to bring)
+اوقات	noun	times, hours (plural of وقت)
+رسیده	verb	arrived, reached (from رسیدن); ripe (as an adjective)
+عضو	noun	member; organ, limb
+متوجه	adj	aware (متوجه شدن: to realise, notice, understand)
+آمریکایی	adj	American
+منابع	noun	sources, resources (plural of منبع)
+هزار	num	thousand
+دسته	noun	group, category, bunch; handle
+پزشکی	noun	medicine (the field); medical
+نظیر	prep	such as, like; equal, match (as a noun)
+نزدیکی	noun	nearness, closeness, vicinity
+گسترده	adj	widespread, extensive
+طراحی	noun	design, drawing
+اسب	noun	horse
+خواست	verb	wanted, asked (from خواستن); wish, will (as a noun)
+پرنده	noun	bird
+ببینم	verb	(that) I see, let me see (from دیدن)
+زیبا	adj	beautiful
+آدم	noun	person, human being; Adam
+سیاه	adj	black
+داریم	verb	we have; we are -ing (from داشتن)
+می‌کنی	verb	you do, you make (familiar; from کردن)
+کننده	adj	-ing, doing; doer (قانع کننده: convincing)
+قوانین	noun	laws, rules (plural of قانون)
+ماهی	noun	fish
+آلمانی	adj	German (person, language)
+جلوی	prep	in front of
+پیاده	adv	on foot; pawn (as a noun)
+راحت	adj	comfortable; easy
+مثال	noun	example
+خبر	noun	news
+پست	noun	post, mail; post, position; low, mean (as past)
+تصمیم	noun	decision
+عکس	noun	photo, picture; opposite, reverse
+سند	noun	document, deed
+پای	noun	foot, leg (joined form of پا); pie
+مسافران	noun	passengers, travellers (plural of مسافر)
+اواخر	noun	the last part, the end (of a period)
+دانش‌آموزان	noun	pupils, school students (plural of دانش‌آموز)
+می‌گیرند	verb	they take, they get (from گرفتن)
+علیه	prep	against
+قطب	noun	pole (قطب شمال: North Pole)
+زمینه	noun	field, area; background, context
+مردان	noun	men (plural of مرد)
+پخش	noun	broadcast, distribution, spreading
+درجه	noun	degree; rank, grade
+گرفتند	verb	they took, they caught (from گرفتن)
+هند	noun	India
+انواع	noun	kinds, types (plural of نوع)
+بدست	adv	in hand (بدست آوردن: to obtain)
+درک	noun	understanding
+پوشش	noun	cover, covering, coverage; clothing
+می‌خواهم	verb	I want (from خواستن)
+روم	noun	Rome; I go (from رفتن, as a verb)
+شوم	verb	I become (from شدن); sinister, ominous (as an adjective)
+سوال	noun	question
+منو	noun	menu; me (spoken, من + را)
+جلسه	noun	meeting, session
+آخرین	adj	last, final; latest
+شعر	noun	poem, poetry
+تحسین	noun	admiration, praise
+دستگاه	noun	machine, device
+بزرگتر	adj	bigger, larger; older, elder
+شبکه	noun	network; channel (TV)
+تاریک	adj	dark
+دیگه	adv	other, next; any more (spoken form of دیگر)
+جمع	noun	gathering, group; sum, plural (جمع کردن: to collect)
+تشکر	noun	thanks, gratitude
+حل	noun	solution, solving
+کلمات	noun	words (plural of کلمه)
+می‌کشد	verb	pulls, draws; takes (time); kills (as mikoshad)
+تحقیق	noun	research, investigation
+نجات	noun	rescue, saving
+ویژه	adj	special (به ویژه: especially)
+ناشی	adj	resulting, caused (by); clumsy, inexperienced
+روابط	noun	relations, relationships (plural of رابطه)
+تمرکز	noun	concentration, focus
+آموزشی	adj	educational
+داخلی	adj	internal, domestic
+منتقل	adj	transferred, moved
+مربع	noun	square
+نمونه	noun	sample, example
+عملکرد	noun	performance, functioning
+رفتم	verb	I went (from رفتن, to go)
+قوی	adj	strong
+کامل	adj	complete, full; perfect
+حس	noun	feeling, sense
+روشن	adj	bright, light; on (of a light or machine); clear
+بستگی	noun	dependence (بستگی دارد: it depends)
+گوشت	noun	meat
+بیا	verb	come!, let's (from آمدن)
+گردش	noun	outing, walk; circulation, turning
+ببر	noun	tiger; take! (from بردن, as bebar)
+دقیقاً	adv	exactly, precisely
+دار	verb	have, keep (from داشتن); -holder; gallows (as a noun)
+کیفیت	noun	quality
+مثبت	adj	positive
+معرض	noun	exposure (در معرض: exposed to)
+تنهایی	noun	loneliness, solitude (به تنهایی: alone)
+تجارت	noun	trade, commerce, business
+دروغ	noun	lie
+حین	noun	moment (در حین: during, while)
+موجب	noun	cause, reason (موجب شدن: to cause)
+راحتی	noun	comfort, ease (به راحتی: easily)
+بازار	noun	market, bazaar
+چشم	noun	eye; certainly! (polite yes)
+شناخت	noun	knowledge, recognition; knew (from شناختن)
+دریا	noun	sea
+آزمایش	noun	test, experiment
+می‌زند	verb	hits; plays (an instrument) (from زدن)
+ترافیک	noun	traffic, traffic jam
+اطلاع	noun	information, notice
+گاز	noun	gas; bite
+جرم	noun	crime (as jorm); mass (as jerm)
+منظور	noun	purpose, intention, meaning
+شوروی	noun	Soviet Union; Soviet
+بدن	noun	body
+اطلس	noun	atlas; Atlantic; satin
+تهیه	noun	preparation, providing
+شاهد	noun	witness
+مبتلا	adj	suffering (from), affected (by)
+رایج	adj	common, widespread
+سلسله	noun	dynasty; series, chain
+دره	noun	valley
+مرتبط	adj	related, connected
+مسافر	noun	passenger, traveller
+گریه	noun	crying, weeping
+دیر	adv	late
+خالی	adj	empty
+دختر	noun	girl; daughter
+واقعا	adv	really, truly
+تازه	adj	fresh, new; just now, only just (as an adverb)
+کشیدن	verb	to pull; to draw; to smoke (cigarettes)
+سنگین	adj	heavy
+اندکی	adv	a little, a few, slightly
+سختی	noun	hardship, difficulty (به سختی: hardly, with difficulty)
+نیستی	verb	you are not (from بودن); non-existence (as a noun)
+ده	num	ten; village (as deh, noun)
+صدا	noun	sound, voice, noise
+می‌نوشید	verb	you drink (plural or polite); was drinking (from نوشیدن)
+تمیز	adj	clean
+زنگ	noun	bell, ring (زنگ زدن: to phone); rust
+برنده	noun	winner
+قایق	noun	boat
+قبول	noun	acceptance, agreement (قبول کردن: to accept)
+تعریف	noun	definition; telling, praise (تعریف کردن: to tell)
+خیر	noun	good, goodness (شب به خیر: good night); no (polite)
+متعلق	adj	belonging (متعلق به: belonging to)
+متن	noun	text
+نگرانی	noun	worry, concern
+آمدن	verb	to come
+نیمه	noun	half, middle
+سیاست	noun	politics; policy
+بیمار	noun	patient; sick, ill
+مراقبت	noun	care, looking after
+سوار	adj	on board, riding (سوار شدن: to get on); rider
+نقطه	noun	point, dot; full stop
+گشت	noun	patrol; stroll, tour; turned (from گشتن)
+سرزمین	noun	land, territory
+بگیرند	verb	(that) they take, they get (from گرفتن)
+علاوه	noun	addition (علاوه بر: in addition to)
+قادر	adj	able, capable
+سوم	adj	third (3rd)
+اثر	noun	effect; trace; work (of art)
+انتشار	noun	publication; spread, release
+حفاظت	noun	protection, conservation
+برقرار	adj	established, in place (برقرار کردن: to establish)
+وزن	noun	weight
+خانگی	adj	domestic, household, home-made (حیوان خانگی: pet)
+بالاتر	adj	higher, above
+سابق	adj	former, previous
+نگهداری	noun	keeping, care, maintenance
+مهاجرت	noun	migration, emigration, immigration
+حاصل	noun	result, product (حاصل شدن: to be obtained)
+مرحله	noun	stage, phase
+اعتراضات	noun	protests (plural of اعتراض)
+روبرو	adv	opposite, facing (روبرو شدن: to face)
+روزانه	adj	daily
+اصل	noun	principle, origin; genuine, original (as an adjective)
+اصطلاح	noun	term, expression, idiom
+دستور	noun	order, command; instructions (دستور زبان: grammar)
+هسته	noun	stone, pit (of fruit); core, nucleus
+اختلاف	noun	difference, disagreement
+مراسم	noun	ceremony
+اساسی	adj	basic, fundamental, essential
+سواحل	noun	coasts, beaches (plural of ساحل)
+فیزیکی	adj	physical
+مقام	noun	position, rank; official (person)
+تغییرات	noun	changes (plural of تغییر)
+نخستین	adj	first, earliest
+ایالت	noun	state (of a federal country)
+میلاد	noun	birth (قبل از میلاد: BC)
+حالا	adv	now
+بگیرم	verb	(that) I take, I get (from گرفتن)
+رد	noun	trace, track; rejection (رد شدن: to pass, to fail)
+سیگار	noun	cigarette
+بروی	verb	(that) you go (familiar; from رفتن)
+می‌نوشی	verb	you drink (familiar; from نوشیدن)
+احتیاط	noun	caution, care
+توان	noun	ability, power, strength
+ماندن	verb	to stay, remain
+زود	adv	early; soon, quickly
+دقیق	adj	exact, precise, accurate
+قرمز	adj	red
+موش	noun	mouse, rat
+ایشان	pron	he, she (respectful); they
+جاده	noun	road
+شکر	noun	sugar (as shekar); thanks to God (as shokr)
+رفتند	verb	they went, they left (from رفتن)
+کردی	verb	you did, you made (from کردن); Kurdish (as kordi)
+شام	noun	dinner, evening meal
+شاه	noun	king, shah
+شرط	noun	condition; bet
+پوشیده	adj	covered; worn, dressed (from پوشیدن)
+اون	pron	that; he, she, it (spoken form of آن and او)
+نهایت	noun	utmost, end (در نهایت: finally)
+روزی	noun	one day, some day; a day, per day; daily bread
+رنج	noun	suffering, pain
+حزب	noun	political party
+انتقال	noun	transfer, moving
+جلو	adv	forward, ahead, in front
+ارتش	noun	army
+شواهد	noun	evidence (plural of شاهد)
+نفس	noun	breath (as nafas); self, soul (as nafs)
+برده	noun	slave; taken, won (from بردن, as a verb)
+اعمال	noun	acts, deeds (plural of عمل); applying, imposing
+سود	noun	profit, benefit
+عصبی	adj	nervous, irritable; nerve, neural
+درآمد	noun	income
+پایه	noun	base, basis; leg, stand; grade (at school)
+فرود	noun	landing (of an aircraft); down
+تأیید	noun	confirmation, approval
+قیمت	noun	price
+می‌روند	verb	they go, they are going (from رفتن)
+خبری	noun	some news, any news (خبر + ی)
+شبه	noun	semi-, quasi- (شبه جزیره: peninsula)
+ایمنی	noun	safety; immunity
+سرویس	noun	service; set; shuttle bus
+زمینی	adj	ground, land, earthly (سیب زمینی: potato)
+زیست	noun	life, living (محیط زیست: environment)
+تور	noun	net; tour
+جهش	noun	leap, jump; mutation
+رومی	adj	Roman
+جدی	adj	serious
+سنت	noun	tradition; saint (in names); cent
+صنعت	noun	industry
+کنگره	noun	congress
+فعال	adj	active; activist (as a noun)
+همچنان	adv	still, as before
+تصویب	noun	approval, passing (of a law)
+پرتاب	noun	throw, launch
+مجلس	noun	parliament; gathering
+عدم	noun	lack, absence, non-
+ثابت	adj	fixed, constant (ثابت کردن: to prove)
+اضافی	adj	extra, additional
+عملیات	noun	operation, operations
+عبارت	noun	phrase, expression (عبارت است از: consists of)
+خواستار	adj	wanting, demanding
+متمایز	adj	distinct, different
+دسترس	noun	reach, access (در دسترس: available)
+فراتر	adv	beyond, further
+محیطی	adj	environmental
+مارپیچ	adj	spiral, winding; spiral (as a noun)
+اتو	noun	iron (for clothes)
+تحمل	noun	tolerance, bearing, endurance
+رود	noun	river; goes (from رفتن, as a verb)
+عصر	noun	late afternoon, evening; age, era
+مشغول	adj	busy, occupied
+فریاد	noun	shout, cry
+بدترین	adj	worst
+کنه	verb	does (spoken form of کند, from کردن); tick (insect, as a noun)
+علت	noun	cause, reason
+حیوان	noun	animal
+فوراً	adv	immediately, at once
+خراب	adj	broken, out of order; ruined, spoiled
+خواننده	noun	singer; reader
+کیک	noun	cake
+می‌خورد	verb	eats, is eating; hits (from خوردن)
+صرف	noun	spending, using (صرف کردن: to spend); mere
+محکوم	adj	condemned, convicted
+سوء	noun	bad, mis-, mal- (سوء تفاهم: misunderstanding)
+ظاهر	noun	appearance, look (ظاهر شدن: to appear)
+افتاده	verb	fallen, happened (past participle of افتادن)
+آهنگ	noun	song, tune
+نمک	noun	salt
+بروید	verb	go! (plural or polite you; from رفتن)
+فیل	noun	elephant; bishop (in chess)
+مانده	verb	left, remaining; stayed (past participle of ماندن)
+سوراخ	noun	hole
+زندانی	noun	prisoner
+مرتب	adj	tidy, organised; regularly (as an adverb)
+پروژه	noun	project
+ملت	noun	nation, people
+داشتم	verb	I had; I was -ing (from داشتن)
+انجمن	noun	association, society
+کمبود	noun	shortage, lack
+تکان	noun	shake, movement, jolt
+ضعیف	adj	weak, poor
+حذف	noun	removal, deletion, elimination
+نقاشی	noun	painting, drawing
+اطمینان	noun	certainty, confidence, trust
+پرت	adj	thrown, off (پرت کردن: to throw); remote
+شیب	noun	slope
+درگیر	adj	involved, engaged, caught up (in)
+می‌گویند	verb	they say, people say (from گفتن)
+گذر	noun	passing, passage
+صد	num	hundred
+برسد	verb	(that) he, she or it arrive, reach (from رسیدن)
+حشرات	noun	insects (plural of حشره)
+جنگی	adj	of war, military
+آژانس	noun	agency; taxi (booked by phone)
+بقیه	noun	the rest, the others
+کوچکتر	adj	smaller; younger
+عقب	adv	back, behind
+رقیب	noun	rival, competitor
+پرورش	noun	raising, bringing up, training
+پی	prep	after, following (پی بردن: to realise); foundation (noun)
+کشیده	verb	pulled, drawn (from کشیدن); long, stretched; slap
+غالب	adj	dominant, prevailing
+می‌گذارد	verb	puts; lets, allows (from گذاشتن)
+بزنید	verb	hit!, press! (plural or polite you; from زدن)
+معروف	adj	famous, well-known
+ایستاده	adj	standing (from ایستادن)
+خدایان	noun	gods (plural of خدا)
+نقشه	noun	map; plan
+می‌گوید	verb	says, tells (from گفتن)
+حاوی	adj	containing
+روند	noun	process, trend; they go (from رفتن, as ravand)
+قدیم	noun	old times, the past; old, former
+مستلزم	adj	requiring, involving
+برتر	adj	superior, better, top
+چاپ	noun	printing, print, edition
+منفجر	adj	exploded (منفجر شدن: to explode)
+وسایل	noun	things, equipment, means (plural of وسیله)
+صادر	adj	issued; exported (صادر کردن: to issue, export)
+اقدامات	noun	actions, measures (plural of اقدام)
+فشار	noun	pressure
+نفت	noun	oil, petroleum
+اتحادیه	noun	union
+مجوز	noun	permit, licence
+عدد	noun	number, figure; piece (counting word)
+شوک	noun	shock
+برخوردار	adj	having, enjoying (برخوردار بودن از: to have, enjoy)
+بروز	noun	emergence, outbreak, appearance
+جانوران	noun	animals (plural of جانور)
+قرون	noun	centuries (قرون وسطی: Middle Ages)
+ماهواره	noun	satellite
+ملل	noun	nations (سازمان ملل: United Nations)
+می‌گذارند	verb	they put; they let, allow (from گذاشتن)
+نو	adj	new
+مال	noun	belonging to (مال من: mine); property, wealth
+خورد	verb	ate, drank; hit (from خوردن)
+کشت	noun	farming, cultivation (kesht); killed (kosht, from کشتن)
+گذاشت	verb	put; let, allowed (from گذاشتن)
+گرفتم	verb	I took, I got (from گرفتن)
+پیشرفت	noun	progress, improvement
+روغن	noun	oil (for cooking or machines), fat
+می‌نوشم	verb	I drink (from نوشیدن)
+محکم	adj	firm, strong, tight
+ندرت	noun	rarity (به ندرت: rarely)
+قربانی	noun	victim; sacrifice
+صفحه	noun	page; screen
+آشکار	adj	obvious, clear, evident
+شگفت	adj	amazing, wonderful (شگفت زده: amazed)
+بگذارید	verb	let!, put! (plural or polite you; from گذاشتن)
+آمدید	verb	you came (from آمدن) (خوش آمدید: welcome)

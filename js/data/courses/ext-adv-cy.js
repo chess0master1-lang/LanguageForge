@@ -507,7 +507,7 @@ export const EXT_ADV_CY = advBlock('cy', 47, [
    ]
   },
   "writing": {
-   "prompt": "You asked two friends whether they want to come to a match. Write a short message to a third friend reporting what each of them said and what you think about it.",
+   "prompt": "You asked two friends whether they want to come to a match. Write a short message (80–100 words) to a third friend reporting what each of them said and what you think about it.",
    "sub": "Reports at least two statements with bod and the right pronoun forms (ei fod e, ei bod hi), uses dweud wrth, and adds your own view with Dw i ddim yn siŵr bod …",
    "use": [
     "ei bod hi",
@@ -515,8 +515,8 @@ export const EXT_ADV_CY = advBlock('cy', 47, [
     "yn siŵr"
    ],
    "model": [
-    "Dywedais wrth Tomas am y gêm. Mae e'n dweud ei fod e'n brysur. Mae Mary yn dweud ei bod hi eisiau ennill. Dw i ddim yn siŵr bod Tomas yn hoffi hynny. Mae'n amlwg i bawb ei fod e eisiau aros adref.",
-    "The model reports two people's words with ei fod e and ei bod hi, says who was told with dweud wrth, and gives the writer's stance with bod."
+    "Shwmae, Siân! Dywedais wrth Tomas a Mary am y gêm nos Sadwrn. Mae Tomas yn dweud ei fod e'n brysur. Mae e'n dweud bod gormod o waith cartref gyda fe hefyd. Dw i ddim yn siŵr bod hynny'n wir. Mae'n amlwg i bawb ei fod e eisiau aros gartref! Gofynnais i Mary wedyn. Mae hi'n dweud ei bod hi eisiau dod. Dywedodd hi hefyd ei bod hi'n gallu gyrru, felly does dim rhaid i ni brynu tocyn trên. Dw i'n meddwl bod hynny'n syniad da. Wyt ti eisiau dod gyda ni? Gad i mi wybod!",
+    "The model reports two people's words with ei fod e, ei bod hi and bod, says who was told with dweud wrth, and gives the writer's doubt with Dw i ddim yn siŵr bod."
    ]
   }
  },
@@ -727,7 +727,7 @@ export const EXT_ADV_CY = advBlock('cy', 47, [
    ]
   },
   "writing": {
-   "prompt": "Write a short, carefully hedged news summary of a health story in which the cause is not yet confirmed. Make clear which points are certain, which are likely and which are only someone's opinion.",
+   "prompt": "Write a short, carefully hedged news summary (120–150 words) of a health story in which the cause is not yet confirmed. Make clear which points are certain, which are likely and which are only someone's opinion.",
    "sub": "Uses at least three different hedges (efallai, mae'n debygol, yn sicr, gallai … fod wedi), attributes a claim with yn nhyb, and mentions remaining doubt.",
    "use": [
     "yn nhyb",
@@ -735,8 +735,8 @@ export const EXT_ADV_CY = advBlock('cy', 47, [
     "amheuaeth"
    ],
    "model": [
-    "Gallai rhai cleifion fod wedi dal yr haint yn yr ysbyty, yn nhyb Dr Moll. Mae'n debygol fod hyn yn wir, ond mae amheuaeth o hyd. Mae'r ysbyty wedi dilyn protocol ar gyfer rheoli heintiau. Yn sicr, mae'n bwysig nawr o safbwynt iechyd y cyhoedd. Efallai y bydd angen tystiolaeth newydd.",
-    "The model separates opinion (yn nhyb), likelihood (mae'n debygol), certainty (yn sicr) and possibility (efallai y bydd), and names the remaining doubt."
+    "Gallai rhai cleifion fod wedi dal yr haint yn yr ysbyty, yn nhyb Dr Moll. Mae'n debygol fod hyn yn wir, gan fod o leiaf ddau ohonynt yn weithwyr iechyd yr ysbyty, ond mae amheuaeth o hyd. Nid yw'r achos wedi cael ei gadarnhau eto. Mae'r ysbyty wedi dilyn protocol ar gyfer rheoli heintiau. Efallai fod rhai cleifion wedi dal yr haint cyn cyrraedd yr ysbyty, ond nid oes tystiolaeth o hynny ar hyn o bryd. Mae'n bosibl hefyd y bydd nifer y cleifion yn codi yn ystod y dyddiau nesaf. Yn sicr, mae'r mater yn bwysig o safbwynt iechyd y cyhoedd, ac mae angen i bawb olchi eu dwylo'n ofalus. Mae'n debyg y bydd angen rhagor o brofion cyn y gellir dweud beth achosodd yr haint. Tan hynny, barn yn unig yw unrhyw esboniad.",
+    "The model separates opinion (yn nhyb), likelihood (mae'n debygol, mae'n debyg), possibility (gallai … fod wedi, efallai, mae'n bosibl) and certainty (yn sicr), and says plainly what has not been confirmed."
    ]
   }
  },

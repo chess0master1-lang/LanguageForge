@@ -25,9 +25,13 @@ export function arabicFold(s) {
     .replace(/ئ/g, 'ي');
 }
 
+// hooked, stroked and special letters that do not decompose: a learner on a plain keyboard types the base letter (daya for ɗaya)
+const LETTER_BASE = { ɓ: 'b', ɗ: 'd', ɖ: 'd', đ: 'd', ƙ: 'k', ƴ: 'y', ŋ: 'n', ɲ: 'n', ɛ: 'e', ɔ: 'o', ł: 'l', ø: 'o', ħ: 'h', ŧ: 't', ı: 'i' };
+const LETTERS = new RegExp(`[${Object.keys(LETTER_BASE).join('')}]`, 'g');
+
 /** Strip diacritics entirely (used to detect "accent-only" errors). */
 export function stripMarks(s) {
-  return s.normalize('NFD').replace(COMBINING, '').replace(SYRIAC_MARKS, '').replace(HEBREW_MARKS, '').normalize('NFC');
+  return s.normalize('NFD').replace(COMBINING, '').replace(SYRIAC_MARKS, '').replace(HEBREW_MARKS, '').normalize('NFC').replace(LETTERS, c => LETTER_BASE[c]);
 }
 
 /** Normalise by script. strictMarks=false removes marks that learners commonly omit. */

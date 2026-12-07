@@ -847,12 +847,12 @@ export const EXT_ADV_CY_2 = advBlock('cy', 52, [
    ]
   },
   "writing": {
-   "prompt": "Write four to six short sentences. First greet a stranger politely, asking where they are from and whether they speak Welsh. Then say a short sentence about yourself in the spoken form. Use only the patterns of this unit.",
+   "prompt": "Write 100–130 words in short sentences: what you say when you meet a stranger on a train. First greet the stranger politely, asking where they are from and whether they speak Welsh. Then say several things about yourself in the spoken form, and ask two more polite questions. Use only the patterns of this unit.",
    "sub": "A good answer uses ydych chi or dych chi consistently for the stranger, and dw i'n for yourself, and does not mix registers within a sentence.",
    "use": [],
    "model": [
-    "Esgusodwch fi, ond o ble ydych chi'n dod? Ydych chi'n siarad Cymraeg? Sut dych chi? Dw i'n hoffi garddio.",
-    "The model asks politely with ydych chi, uses the short form dych chi once, and ends with the spoken dw i'n."
+    "Bore da. Esgusodwch fi, ond o ble ydych chi'n dod? Ydych chi'n siarad Cymraeg? Mae'n braf cwrdd â chi. Tom dw i. Dw i'n dod o Loegr, ond nawr dw i'n byw yng Nghaerdydd. Dw i'n gweithio mewn banc yn y ddinas. Dw i'n dysgu Cymraeg bob dydd ar y trên, ac mae llyfr newydd gen i. Dw i'n hoffi siarad Cymraeg gyda phobl newydd. Dw i'n hoffi garddio hefyd, ac mae gardd fach gen i. Ydych chi'n hoffi garddio? Oes gennych chi ardd? Dw i'n hoffi cerddoriaeth, ac mae cyngerdd yn y dref heno. Dw i'n mynd gyda ffrind. Ydych chi'n hoffi cerddoriaeth? Dw i'n mynd i'r gwaith nawr. Diolch yn fawr am siarad gyda fi. Da bo chi!",
+    "The model keeps ydych chi and gennych chi for every question to the stranger and the spoken dw i'n and gen i for every sentence about the speaker."
    ]
   },
   "situations": [

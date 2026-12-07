@@ -24,7 +24,7 @@ Authored units by level: A1 9, A2 14, B1 8, B2 9, C1 12, C2 5; 1288 units and 14
 | A1 | 9 | 90 (508) | 7 | 2 | 2 | 246 | 1781 | 5 (3) | neutral | reading, listening, writing, speaking, grammar, culture |
 | A2 | 14 | 33 (170) | 4 | 3 | 3 | 258 | 2851 | 7 (3) | 3 (3) | reading, listening, writing, speaking, grammar, pronunciation, culture, register |
 | B1 | 8 | 8 (40) | 6 | 46 | 2 | 171 | 1720 + 18 FLEURS | 13 (3) | 3 (2) | reading, listening, writing, speaking, listening comprehension, comprehension, grammar, pronunciation, culture, register |
-| B2 | 9 | 9 (41) | 6 | 216 | 3 | 128 | 1052 + 24 FLEURS | 7 (4) | 5 (3) | reading, listening, writing, speaking, listening comprehension, comprehension, grammar, pronunciation, culture, register |
+| B2 | 9 | 9 (41) | 6 | 216 | 3 | 128 | 1051 + 24 FLEURS | 7 (4) | 5 (3) | reading, listening, writing, speaking, listening comprehension, comprehension, grammar, pronunciation, culture, register |
 | C1 | 12 | 12 (53) | 8 | 191 | 3 | 132 | 630 + 18 FLEURS | 10 (3) | 9 (3) | reading, listening, writing, speaking, listening comprehension, comprehension, grammar, pronunciation, culture, register |
 
 ## Matrix by level (instruction i · practice p · assessment a)
@@ -46,7 +46,7 @@ Authored units by level: A1 9, A2 14, B1 8, B2 9, C1 12, C2 5; 1288 units and 14
 - B1–C2 depth block (model-assisted, corpus-attested; 3 units) — Authored for LanguageForge from the course’s licensed corpora; every target-language string checked against them; awaiting native-speaker review
 - B1–C2 depth block (model-assisted, corpus-attested; 7 units) — Authored for LanguageForge from the course’s licensed corpora; every target-language string checked against them; awaiting native-speaker review
 - B1–C2 depth block (model-assisted, corpus-attested; 6 units) — Authored for LanguageForge from the course’s licensed corpora; every target-language string checked against them; awaiting native-speaker review
-- Tatoeba (tatoeba.org) — 19,977 graded real sentences (Sentences: CC BY 2.0 FR. Audio: licence shown per recording.) continue the course after the authored units.
+- Tatoeba (tatoeba.org) — 19,962 graded real sentences (Sentences: CC BY 2.0 FR. Audio: licence shown per recording.) continue the course after the authored units.
 - FLORES-200 (NLLB Team, Meta AI, 2022) — 2,009 sentences professionally translated from English Wikinews, Wikijunior and Wikivoyage (FLORES-200, CC BY-SA 4.0); mostly news and encyclopaedia style.
 - FLEURS (Google, 2022) — native speakers reading FLORES sentences — 60 recordings by native speakers reading FLORES-200 sentences (FLEURS, CC BY 4.0), with English translations; news and encyclopaedia style, about B1–C1.
 - Core vocabulary — Wiktionary (CC BY-SA 4.0) — 4,794 frequent words. Word frequencies from the app’s sentence packs; meanings from English Wiktionary (entries and translation tables, via kaikki.org / wiktextract). Licences: Wiktionary text CC BY-SA 4.0 and GFDL; example sentences keep their pack licences (Tatoeba CC BY 2.0 FR, FLORES-200 / NLLB-Seed / UD CC BY-SA 4.0).
@@ -68,7 +68,7 @@ Authored units by level: A1 9, A2 14, B1 8, B2 9, C1 12, C2 5; 1288 units and 14
 - Wikivoyage: Sint Maarten — Culture and register notes, quoted (CC BY-SA 4.0 (Wikivoyage contributors)); https://en.wikivoyage.org/wiki/Saint_Martin
 - Wikivoyage phrasebook — Culture and register notes, quoted (CC BY-SA 4.0 (Wikivoyage contributors)); https://en.wikivoyage.org/wiki/Dutch_phrasebook
 - How the language works — WALS and Grambank — 61 typological facts (CC BY 4.0).
-- Recordings: 8034 Tatoeba, 60 FLEURS
+- Recordings: 8033 Tatoeba, 60 FLEURS
 
 ## Known limitations
 

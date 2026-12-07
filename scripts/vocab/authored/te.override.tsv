@@ -1,0 +1,781 @@
+# te: the most frequent core words whose merged dictionary meaning led with a rare, wrong or grammatical-jargon sense. Model-assisted for LanguageForge,
+# awaiting native-speaker review. These replace the dictionary entries for the listed words only.
+ఒక	article	a, an; one
+ఈ	det	this, these (before a noun)
+యొక్క	postp	of, 's (possessive marker)
+లేదా	conj	or; isn't it?, isn't there?
+చాలా	adv	very; many, much, a lot
+ఇది	pron	this, this one; it
+లో	prep	in, inside (attached to a noun)
+నుండి	prep	from; since
+మీరు	pron	you (plural or polite)
+ఇంకా	adv	still, yet; more, else
+అని	particle	that; saying that (marks what is said or thought)
+ఉంది	verb	is, there is; she/it is (from ఉండు, to be)
+కొన్ని	det	some, a few (things)
+మీ	det	your (plural or polite)
+వారు	pron	they (people); he, she (very respectful)
+వారి	pron	their; his, her (respectful)
+తరువాత	adv	after, afterwards, later; next
+కు	particle	to, for (case ending)
+మంది	noun	people (used when counting persons)
+అతను	pron	he
+తన	adj	his own, her own, one's own
+దాని	det	its, of it, of that
+ఆ	det	that, those (before a noun)
+వరకు	prep	until, up to, as far as
+నుంచి	prep	from; since
+వల్ల	prep	because of, due to
+మధ్య	postp	between, among; middle
+అది	pron	that, that one; it; she (informal)
+అవసరం	noun	need, necessity; necessary
+రెండు	num	two
+అనే	adj	called, named; that says
+ముందు	postp	before, in front of; front
+ప్రతి	det	each, every; copy (of a book, document)
+తర్వాత	adv	after, afterwards, later
+మొదటి	adj	first
+అత్యంత	adv	most, extremely
+పాటు	postp	for (a duration); along with (with -తో)
+ఏ	det	which, what (before a noun); any
+ఎక్కువగా	adv	mostly, more, a lot
+తయారు	noun	ready, prepared; making, preparation
+పై	postp	on, upon, over; upper
+చేశారు	verb	they/you did, made (from చేయు, to do)
+ఆమె	pron	she; her
+సమయం	noun	time
+కేవలం	adv	only, merely, just
+సంవత్సరాల	noun	of years (from సంవత్సరం, year)
+ఒకటి	pron	one
+వద్ద	prep	at, near
+మీద	prep	on, upon, on top of
+లేకుండా	postp	without
+జరిగిన	verb	that happened, that took place (from జరుగు)
+నువ్వు	pron	you (singular, informal)
+మంచి	adj	good
+గత	adj	last, past, previous
+దాదాపు	adv	almost, nearly, about
+అతని	pron	his
+చేసింది	verb	she/it did, made (from చేయు, to do)
+ఉత్తర	adj	north, northern
+దేశం	noun	country, nation
+చేస్తుంది	verb	she/it does, will do (from చేయు, to do)
+మనం	pron	we (including you)
+దక్షిణ	adj	south, southern
+కాలం	noun	time, period; season; tense
+చుట్టూ	adv	around, all around
+మేము	pron	we (not including you)
+నాకు	pron	to me, for me (from నేను, I)
+నా	det	my
+పిల్లలు	noun	children (from పిల్ల, child)
+మార్గం	noun	way, path, route
+మొత్తం	adj	whole, total, all
+రెండవ	adj	second
+ప్రకారం	postp	according to, as per
+వచ్చిన	verb	that came, who came (from వచ్చు, to come)
+ఇప్పుడు	adv	now
+అయిన	adj	that is, that became (from అగు, to be, become)
+విభిన్న	adj	different, diverse
+మా	pron	our (not including you); my (family, home)
+ఉన్నారు	verb	they/you are, were; there are (people) (from ఉండు)
+గల	adj	having, possessing; able to
+ఆయన	pron	he (respectful)
+ప్రత్యేక	adj	special, particular; separate
+దగ్గర	postp	near, at; with (in someone's possession)
+చెప్పారు	verb	they/you said, told (from చెప్పు, to say)
+సంబంధించిన	adj	related to, concerning
+అంతర్జాతీయ	adj	international
+ప్రమాదం	noun	accident; danger
+ఆర్థిక	adj	economic, financial
+వ్యవస్థ	noun	system
+యుద్ధం	noun	war
+కొంతమంది	pron	some people
+కొంచెం	det	a little, a bit
+వచ్చింది	verb	she/it came (from వచ్చు, to come)
+అధికారులు	noun	officials, officers (from అధికారి)
+దేశాలు	noun	countries (from దేశం)
+లేని	adj	without, -less; that is not there (from లేదు)
+నీటి	adj	of water, water (from నీరు)
+వ్యక్తులు	noun	persons, individuals (from వ్యక్తి)
+కింద	prep	under, below; down
+శాస్త్రవేత్తలు	noun	scientists (from శాస్త్రవేత్త)
+రవాణా	noun	transport, transportation
+వ్యక్తి	noun	person, individual
+జాతీయ	adj	national
+భూమి	noun	earth, the Earth; land, ground
+సంవత్సరం	noun	year
+కనీసం	adv	at least
+నది	noun	river
+మూడు	num	three
+గొప్ప	adj	great
+పదం	noun	word
+పూర్తి	adj	full, complete; completion
+అంచనా	noun	estimate, estimation; guess
+జంతువులు	noun	animals (from జంతువు)
+రకాల	noun	kinds of, types of (from రకం, kind)
+ఒకే	adj	the same; only one, a single
+పైన	prep	above, on top of; up
+కారు	noun	car; (as a verb) to drip, flow
+అందిస్తుంది	verb	she/it provides, offers (from అందించు)
+వేగంగా	adv	fast, quickly
+పాత	adj	old (of things)
+ఏర్పాటు	noun	arrangement; setting up, establishment
+యూరోపియన్	adj	European
+శాతం	noun	percent
+మద్దతు	noun	support, backing
+భాగం	noun	part, portion
+అంత	adj	that much, so, so much
+చేశాడు	verb	he did, made (from చేయు, to do)
+మన	pron	our (including you)
+దృష్టి	noun	sight, vision; attention, focus
+ఉత్పత్తి	noun	production; product
+సంబంధం	noun	relation, relationship, connection
+ఆహారం	noun	food
+కారణం	noun	reason, cause
+ప్రస్తుతం	adv	now, at present, currently
+ప్రాంతం	noun	area, region
+నీరు	noun	water
+జర్మన్	noun	German (person, language)
+అర్ధం	noun	meaning (also spelled అర్థం); half
+కష్టం	noun	difficulty, hardship; difficult
+నమోదు	noun	registration, recording, entry
+జాతి	noun	race, ethnic group, nation; species
+ప్రముఖ	adj	prominent, famous, leading
+చేస్తారు	verb	they/you do, will do (from చేయు, to do)
+లాటిన్	noun	Latin
+విద్యార్థులు	noun	students (from విద్యార్థి)
+అరుదుగా	adv	rarely, seldom
+సమూహం	noun	group
+కొంత	det	some, a certain amount, a little
+అ	intj	oh!, ah!; first letter of the Telugu alphabet
+నిజంగా	adv	really, truly
+పోలీసులు	noun	the police, police officers (from పోలీసు)
+తాను	pron	himself, herself, oneself
+అసలు	adv	actually, at all; original, real
+చట్టం	noun	law, act
+వారం	noun	week
+నేడు	adv	today
+ప్రభావం	noun	effect, influence, impact
+కిలోమీటర్ల	noun	of kilometres (from కిలోమీటరు)
+అంతరాయం	noun	interruption, disruption
+భారీ	adj	huge, massive, heavy
+వ్యాధి	noun	disease, illness
+మిమ్మల్ని	pron	you (object; plural or polite) (from మీరు)
+ప్రవర్తన	noun	behaviour, conduct
+ఇంటి	adj	of the house, home (from ఇల్లు, house)
+నాలుగు	num	four
+ఐదు	num	five
+స్పష్టంగా	adv	clearly
+విజయం	noun	victory, success
+స్వాధీనం	noun	possession, takeover; seizure
+కేంద్రం	noun	centre; central government
+చరిత్ర	noun	history
+రోమన్	adj	Roman
+పట్టణం	noun	town
+రద్దు	noun	cancellation, abolition
+తగిన	adj	suitable, appropriate, proper
+లోపల	postp	inside, within
+కలిగిన	adj	having, possessing (from కలుగు)
+కనిపిస్తుంది	verb	she/it appears, is seen (from కనిపించు)
+ఏకైక	adj	only, sole
+విషయం	noun	matter, thing, subject
+గవర్నర్	noun	governor
+బస	noun	stay, lodging
+అధ్యక్షుడు	noun	president, chairman
+మీటర్ల	noun	of metres (from మీటరు)
+మొక్కలు	noun	plants (from మొక్క)
+పెంపుడు	adj	pet, tame, domesticated; foster, adopted
+పార్టీ	noun	party (political or celebration)
+ఎప్పుడూ	adv	always; never (with a negative verb)
+కొందరు	pron	some people
+జరిగింది	verb	it happened, took place (from జరుగు)
+అమెరికన్	noun	American
+సంతకం	noun	signature
+ఒకవేళ	adv	if, in case; perhaps
+ఇద్దరు	det	two people
+గ్రీకు	noun	Greek
+పశ్చిమ	adj	west, western
+గాయాలు	noun	injuries, wounds (from గాయం)
+బుధవారం	noun	Wednesday
+బయట	prep	outside
+దూరం	noun	distance; far
+కనుక	adv	so, therefore; since, because
+బృందం	noun	team, group
+ప్రారంభించారు	verb	they/you started, began (from ప్రారంభించు)
+సరైన	adj	right, correct, proper
+ద్వీపం	noun	island
+వస్తువులు	noun	things, objects, goods (from వస్తువు)
+శతాబ్దం	noun	century
+వీలు	noun	possibility, convenience; possible
+దాన్ని	pron	it, that (object) (from అది)
+పురుషుల	noun	men's, of men (from పురుషుడు)
+విమానం	noun	aeroplane, aircraft
+ప్రదేశం	noun	place, location
+నన్ను	pron	me (object) (from నేను, I)
+మాకు	pron	to us, for us (from మేము, we)
+ఇంటికి	adv	(to) home, to the house (from ఇల్లు)
+గట్టిగా	adv	loudly; firmly, tightly, hard
+మహిళల	noun	women's, of women (from మహిళ)
+ముప్పై	num	thirty
+చేస్తున్నారు	verb	they/you are doing (from చేయు, to do)
+భాషలు	noun	languages (from భాష)
+వేరే	adj	other, another, different
+వెంట	postp	along, along with; after, behind
+చెప్పాడు	verb	he said, told (from చెప్పు, to say)
+ఉన్నాడు	verb	he is, was (from ఉండు, to be)
+మార్పు	noun	change
+విడుదల	noun	release
+జారీ	noun	issuing, issue (of a permit, order)
+స్థాయి	noun	level, standard, rank
+చేయి	noun	hand, arm; do! (from చేయు)
+మునుపటి	adj	previous, former, earlier
+సైనిక	adj	military
+బాంబు	noun	bomb
+ప్రతినిధి	noun	representative, delegate
+ఓ	intj	a, an, one (short for ఒక); oh!, hey!
+పదార్థం	noun	substance, material, matter
+తీవ్ర	adj	severe, serious, intense
+కొద్ది	det	a little, a few, some
+జట్టు	noun	team
+నాడు	noun	on the day (of), day; (old) land, region
+నష్టం	noun	loss, damage
+మానవ	adj	human
+లేవు	verb	there are no, are not (things) (from లేదు)
+అణువులు	noun	atoms; molecules (from అణువు)
+సూర్యుని	noun	the sun's; the sun (object) (from సూర్యుడు)
+మాత్రం	adv	only; but, as for
+నేరుగా	adv	directly, straight
+టర్కీ	noun	Turkey (country); turkey (bird)
+ఉండి	verb	being, having been, staying (from ఉండు, to be)
+రోజులు	noun	days (from రోజు)
+భౌతిక	adj	physical, material
+సమస్యలు	noun	problems (from సమస్య)
+ప్రయాణికులు	noun	passengers, travellers (from ప్రయాణికుడు)
+విషయాలు	noun	things, matters, subjects (from విషయం)
+జాతులు	noun	species; races, peoples (from జాతి)
+వచ్చాడు	verb	he came (from వచ్చు, to come)
+నీ	pron	your (singular, informal)
+అతడు	pron	he
+మంచిది	adj	good, a good one; it is good
+సహాయం	noun	help, aid, assistance
+పది	num	ten
+లేక	conj	or; without, not having
+ఏడు	num	seven; year (old); cry! (from ఏడ్చు)
+పదాలు	noun	words (from పదం)
+చేపలు	noun	fish, fishes (from చేప)
+ప్రపంచవ్యాప్తంగా	adv	worldwide, around the world
+లా	noun	law (English loan); like, as (suffix)
+దళాలు	noun	forces, troops (from దళం)
+నిర్మాణం	noun	construction, building; structure
+కుటుంబాలు	noun	families (from కుటుంబం)
+ఈకలు	noun	feathers (from ఈక)
+వేరు	noun	root; separate, different
+సామర్థ్యం	noun	ability, capacity, capability
+సంభావ్య	adj	potential, possible, probable
+కార్యాలయం	noun	office
+కార్యక్రమం	noun	programme, event, show
+గుర్తు	noun	sign, mark, symbol; memory
+శాంతి	noun	peace, calm
+ఇరవై	num	twenty
+వచ్చారు	verb	they/you came (from వచ్చు, to come)
+పట్ల	postp	towards, with regard to
+గుర్తింపు	noun	recognition, identity
+మంగళవారం	noun	Tuesday
+నిజానికి	adv	actually, in fact
+సిద్ధాంతం	noun	theory, principle, doctrine
+పౌరులు	noun	citizens (from పౌరుడు)
+ముప్పు	noun	threat, danger
+స్థలం	noun	place, site, space
+ప్రక్రియ	noun	process, procedure
+తోటి	adj	fellow (as in fellow student)
+చిత్రం	noun	picture, image; film
+క్రీడ	noun	sport, game
+అడుగుల	noun	of feet (length) (from అడుగు, foot, step)
+పూట	noun	part of the day, time of day; mealtime
+సెల్	noun	cell; mobile phone
+ప్రవాహం	noun	flow, stream, current
+వ్యాప్తి	noun	spread, spreading
+అనుగుణంగా	adv	according to, in keeping with
+ఆఫ్రికన్	adj	African
+పరిశోధన	noun	research
+పిల్లులు	noun	cats (from పిల్లి)
+ఏమీ	pron	nothing, anything (with a negative verb)
+భోజనం	noun	meal, food, lunch
+సులభం	adj	easy
+ఇష్టం	noun	liking, fondness; (one) likes
+చెప్పింది	verb	she/it said, told (from చెప్పు, to say)
+వెలుపల	noun	outside
+సంగీతం	noun	music
+ఆకులు	noun	leaves (from ఆకు)
+అనుమతి	noun	permission
+పన్నులు	noun	taxes (from పన్ను)
+ఆరోపణలు	noun	allegations, accusations (from ఆరోపణ)
+ఆకాశం	noun	sky
+గాలులు	noun	winds (from గాలి)
+ఇప్పటివరకు	adv	until now, so far
+అమలు	noun	implementation, enforcement
+సాధ్యం	adj	possible
+పౌర	adj	civil, civic, public
+సమావేశం	noun	meeting, conference
+తప్ప	prep	except, other than; unless
+దశ	noun	phase, stage; condition
+చేత	postp	by (the doer); deed, doing
+చమురు	noun	oil, petroleum
+వార్తా	noun	news (in compounds, as in news agency)
+సహజ	adj	natural
+గణనీయంగా	adv	considerably, significantly
+బంగారం	noun	gold
+కృషి	noun	effort, hard work; agriculture
+వయస్సు	noun	age
+చర్య	noun	action, act, measure
+మార్పులు	noun	changes (from మార్పు)
+మనుషులు	noun	people, men, humans (from మనిషి)
+మహిళలు	noun	women (from మహిళ)
+చంద్రుని	noun	the moon's; the moon (object) (from చంద్రుడు)
+వీరు	pron	these people, they
+వేడుకలు	noun	celebrations, festivities (from వేడుక)
+రావడం	noun	coming, arriving (from వచ్చు, to come)
+సైన్యం	noun	army
+ఒకటిగా	adv	as one, together
+వేగం	noun	speed
+చిన	adj	small, little; younger (short for చిన్న)
+మతం	noun	religion
+వెనక్కి	adv	back, backwards
+శరీరం	noun	body
+కేంద్ర	adj	central
+ఆలోచన	noun	thought, idea, thinking
+మార్గాలు	noun	ways, paths, routes (from మార్గం)
+చల్లగా	adv	cool, cold; coolly
+ప్రయాణం	noun	journey, travel
+అయినా	adv	even so, still; even if, although
+సంస్థలు	noun	organizations, companies (from సంస్థ)
+ప్రకృతి	noun	nature
+ప్రకటన	noun	announcement, statement; advertisement
+పరుగులు	noun	runs, running (from పరుగు)
+నిమిషాలు	noun	minutes (from నిమిషం)
+వెనుక	adv	behind, at the back
+అధికారం	noun	authority, power
+తప్పు	noun	mistake, fault; wrong
+అందంగా	adv	beautifully
+మొదలు	noun	start, beginning
+వాక్యం	noun	sentence
+చాల	det	very; many, much (usually చాలా)
+జాగ్రత్త	noun	care, caution; be careful!
+వేడిగా	adv	hot, warm
+ఆటలు	noun	games, sports (from ఆట)
+ప్రధాని	noun	prime minister
+ఇటీవల	adv	recently, lately
+పాకిస్తాన్	noun	Pakistan
+విశ్వవిద్యాలయం	noun	university
+ఒకప్పుడు	adv	once, at one time, formerly
+అధికారి	noun	officer, official
+వరుస	noun	row, series, order; in a row
+వివాహం	noun	marriage, wedding
+నిరంతరం	adv	constantly, always
+హాజరు	noun	attendance; present, attending
+చూపించింది	verb	she/it showed (from చూపించు, to show)
+రెండో	adj	second
+రష్యన్	noun	Russian
+ముడి	noun	knot; raw, crude (as in crude oil)
+విదేశీ	adj	foreign
+లైట్	noun	light, lamp
+తీరం	noun	shore, coast, bank
+చురుకుగా	adv	actively, briskly
+హెచ్చరిక	noun	warning
+ప్రజా	adj	public, people's
+కమిటీ	noun	committee
+ఓటు	noun	vote
+ఉనికి	noun	existence, presence
+జన్మించిన	verb	born, who was born (from జన్మించు)
+అగ్నిపర్వతం	noun	volcano
+విద్య	noun	education, learning
+సంవత్సరాలు	noun	years (from సంవత్సరం)
+కఠినమైన	adj	hard, tough, harsh, strict
+పొరుగు	noun	neighbouring; neighbourhood
+నైపుణ్యం	noun	skill, expertise
+నిర్మించారు	verb	they/you built (from నిర్మించు, to build)
+గోడలు	noun	walls (from గోడ)
+ప్రభుత్వాలు	noun	governments (from ప్రభుత్వం)
+హిందూ	adj	Hindu; Indian (in హిందూ మహాసముద్రం, Indian Ocean)
+వెంబడి	postp	along; behind, following
+ప్రణాళిక	noun	plan
+క్రీడాకారులు	noun	players, sportspeople (from క్రీడాకారుడు)
+నిర్మాణాలు	noun	structures, constructions (from నిర్మాణం)
+సంఘటన	noun	incident, event
+చిత్రాలు	noun	pictures, images; films (from చిత్రం)
+నెలల	noun	of months (from నెల)
+చట్టాలు	noun	laws, acts (from చట్టం)
+సరిహద్దు	noun	border, boundary
+సరస్సు	noun	lake
+స్వదేశీ	adj	indigenous, native, home-grown
+వసతి	noun	accommodation, lodging; facility
+గుంపు	noun	crowd, group, herd
+పరిమితం	adj	limited, restricted
+పిల్లల	noun	children's, of children (from పిల్ల)
+బూట్లు	noun	shoes, boots (from బూటు)
+పద్ధతి	noun	method, way, system
+కుటుంబం	noun	family
+వెనుకకు	adv	back, backwards
+ప్రారంభం	noun	beginning, start
+వ్యాప్తంగా	adv	throughout, all over
+వేట	noun	hunting, hunt
+పురుషులు	noun	men (from పురుషుడు)
+సామాజిక	adj	social
+అడవులు	noun	forests (from అడవి)
+అమెరికన్లు	noun	Americans (from అమెరికన్)
+నిర్లక్ష్యం	noun	neglect, negligence, carelessness
+ప్రా	adj	-
+ఇనుప	adj	iron, made of iron
+బస్సులు	noun	buses (from బస్సు)
+ఇస్త్రీ	noun	ironing, pressing clothes; iron (for clothes)
+బొమ్మ	noun	doll, toy; picture, drawing
+కావాలని	adv	on purpose, deliberately; wanting
+ఆకలి	noun	hunger
+లాభం	noun	profit, gain, benefit
+ఆవిడ	pron	she, that lady (respectful)
+చేతులు	noun	hands, arms (from చేయి)
+జీవితం	noun	life
+పరీక్ష	noun	exam, test
+ఈరోజు	adv	today
+ఈత	noun	swimming; wild date palm
+క్షయ	noun	tuberculosis (TB); decay
+విమానాలు	noun	aeroplanes, flights (from విమానం)
+వాహనం	noun	vehicle
+నాయకులు	noun	leaders (from నాయకుడు)
+సాధించారు	verb	they/you achieved, won (from సాధించు)
+ఇంధనం	noun	fuel
+ఉద్యానవనం	noun	park, garden
+కొరత	noun	shortage, lack
+కిలోమీటర్లు	noun	kilometres (from కిలోమీటరు)
+ఉపగ్రహం	noun	satellite
+కోర్టు	noun	court (of law)
+కేసు	noun	case (legal, medical)
+సభ్యుడు	noun	member
+సభ్యులు	noun	members (from సభ్యుడు)
+వాస్తవ	adj	real, actual
+పక్షి	noun	bird
+తొమ్మిది	num	nine
+ఆధారం	noun	basis, support; evidence
+ప్రారంభించింది	verb	she/it started, began (from ప్రారంభించు)
+నిధులు	noun	funds (from నిధి)
+సహజంగా	adv	naturally
+జాతీయం	noun	nationalisation (with చేయు); idiom
+ధర	noun	price, cost
+ఒత్తిడి	noun	pressure, stress
+చర్యలు	noun	actions, measures (from చర్య)
+ప్రదేశాలు	noun	places (from ప్రదేశం)
+బ్రెజిలియన్	noun	Brazilian
+పరిస్థితి	noun	situation, condition
+ఒకసారి	adv	once, one time
+అనుకూలంగా	adv	favourably, in favour (of)
+క్రీడలు	noun	sports, games (from క్రీడ)
+సంఘటనలు	noun	events, incidents (from సంఘటన)
+తల్లి	noun	mother
+యాత్ర	noun	journey, tour; pilgrimage
+అన్నీ	pron	all, everything (things)
+చిరుతపులులు	noun	leopards; cheetahs (from చిరుతపులి)
+అడుగు	noun	foot (length); step; bottom; ask! (verb)
+అంచు	noun	edge, border
+పదునైన	adj	sharp
+క్రమం	noun	order, sequence
+లోహాలు	noun	metals (from లోహం)
+చక్రాలు	noun	wheels (from చక్రం)
+సంబంధిత	adj	related, concerned
+వారసుడు	noun	heir, successor
+ఆలయం	noun	temple
+గురి	noun	aim, target; subjected to (with అవు)
+మరి	adj	then, so, and (what about); more
+భావన	noun	feeling, notion, concept
+స్వభావం	noun	nature, character
+మూల	adj	corner; original, root, basic
+పాదం	noun	foot
+సమానంగా	adv	equally
+ఎముకలు	noun	bones (from ఎముక)
+చేతి	adj	of the hand, hand (from చేయి)
+ఆట	noun	game, play
+ప్రాంతాలు	noun	areas, regions (from ప్రాంతం)
+లక్ష్యం	noun	goal, aim, target
+పోరాట	noun	struggle, fight (from పోరాటం)
+తేడా	noun	difference
+ప్రయోజనం	noun	benefit, use, purpose
+మానవులు	noun	humans, human beings (from మానవుడు)
+బదిలీ	noun	transfer
+ఘన	adj	solid; great, grand
+భవిష్యత్తు	noun	future
+ఆలోచనలు	noun	thoughts, ideas (from ఆలోచన)
+సమాధానాలు	noun	answers (from సమాధానం)
+శాస్త్రం	noun	science, branch of learning
+చేస్తాము	verb	we do, will do (from చేయు, to do)
+అనుమతులు	noun	permissions, permits (from అనుమతి)
+ఆకర్షణ	noun	attraction
+దృశ్యం	noun	scene, view, sight
+రాజ	adj	royal, of a king
+చారిత్రక	adj	historical, historic
+పడవలు	noun	boats (from పడవ)
+పర్యటన	noun	tour, trip, visit
+మహాసముద్రం	noun	ocean
+యాత్రికులు	noun	travellers, pilgrims (from యాత్రికుడు)
+రోడ్లు	noun	roads (from రోడ్డు)
+కాల్షియం	noun	calcium
+అనుకూలమైన	adj	favourable, suitable, convenient
+అందిస్తారు	verb	they/you provide, offer (from అందించు)
+చెట్లు	noun	trees (from చెట్టు)
+సంపూర్ణ	adj	complete, full, total
+సూర్యుడు	noun	sun
+వర్గం	noun	class, category, group
+ఒకడు	pron	one man, someone
+శత్రువులు	noun	enemies (from శత్రువు)
+నలుగురు	noun	four people; people in general
+ఒప్పందం	noun	agreement, contract, treaty
+రాణి	noun	queen
+పొడి	noun	powder; dry
+స్త్రీలు	noun	women (from స్త్రీ)
+పత్రం	noun	document, paper; leaf
+తిరుగు	verb	to turn, go round; to roam, wander
+సమాజం	noun	society, community
+పర్వతాలు	noun	mountains (from పర్వతం)
+పెన్సిల్	noun	pencil
+బిడ్డ	noun	child, baby
+మేకలు	noun	goats (from మేక)
+చెక్క	noun	wood, piece of wood; wooden
+నాశనం	noun	destruction, ruin
+కప్పి	verb	covering, having covered (from కప్పు); pulley
+ఖండం	noun	continent
+పొడుగు	noun	length, height; long, tall
+పాప	noun	baby, little girl
+ఇవ్వు	verb	to give; give!
+మళ్ళీ	adv	again
+చేస్తాను	verb	I do, will do (from చేయు, to do)
+ఎర్ర	adj	red
+ఫ్రెంచి	adj	French
+పళ్ళు	noun	teeth (from పన్ను); fruits (from పండు)
+చెప్పిన	adj	that (someone) said, told (from చెప్పు, to say)
+పిచ్చి	noun	madness; mad, crazy
+మామిడిపండ్లు	noun	mangoes (from మామిడిపండు)
+కుక్కలు	noun	dogs (from కుక్క)
+మాట	noun	word; speech, something said
+కొన్నది	verb	she bought (from కొను, to buy)
+సారి	noun	time, occasion (as in "this time")
+అతిథులు	noun	guests (from అతిథి)
+పొట్టి	adj	short (in height or length)
+ఆదాయం	noun	income
+కోరారు	verb	they/you asked for, requested (from కోరు)
+వంతు	noun	share, part; turn
+రాజీనామా	noun	resignation
+నిప్పు	noun	fire, live coal
+జైలు	noun	prison, jail
+కిరణాలు	noun	rays, beams (from కిరణం)
+ఇబ్బంది	noun	trouble, difficulty, inconvenience
+జడ్జి	noun	judge
+దాఖలు	noun	filing, submitting (a document, case)
+బిల్లు	noun	bill (to pay; draft law)
+కుంభకోణం	noun	scandal, scam
+బే	noun	bay (English loan)
+న్యాయవాదులు	noun	lawyers (from న్యాయవాది)
+స్థిర	adj	fixed, steady, stable
+నిర్ణయం	noun	decision
+రక్త	adj	blood (in compounds)
+పంజా	noun	paw, claw
+ఆటంకం	noun	obstacle, hindrance
+వార్తలు	noun	news (from వార్త)
+భద్రత	noun	security, safety
+దళం	noun	force, squad, troop; petal
+విఫలం	noun	failure; failed, unsuccessful
+వ్యాఖ్యలు	noun	comments, remarks (from వ్యాఖ్య)
+నాయకుడు	noun	leader
+బద్దలు	noun	broken, burst, in pieces (with అవు or కొట్టు)
+చారు	noun	-
+బదులు	postp	instead (of)
+సముద్రపు	adj	of the sea, marine
+వాయువు	noun	gas; air
+ఆయుధాలు	noun	weapons (from ఆయుధం)
+భరోసా	noun	assurance, confidence, trust
+ఆరోగ్యం	noun	health
+ముఖ్యం	adj	important
+శనివారం	noun	Saturday
+పదకొండు	num	eleven
+గాయం	noun	injury, wound
+వర్షాలు	noun	rains, rainfall (from వర్షం)
+అందించారు	verb	they/you provided, handed over (from అందించు)
+ప్రసూతి	noun	childbirth, maternity
+ఫిర్యాదు	noun	complaint
+స్వయం	adj	self-, one's own (in compounds)
+పరిశ్రమ	noun	industry
+మూలం	noun	source, origin, root
+సుంకం	noun	customs duty, tax, toll
+చివర	noun	end, tip; at the end
+ఆలస్యం	noun	delay; late
+పటం	noun	picture, map, chart
+మేఘాలు	noun	clouds (from మేఘం)
+చిరుతలు	noun	leopards, cheetahs (from చిరుత)
+కాలేయం	noun	liver
+వృత్తి	noun	profession, occupation
+ఆరోపించారు	verb	they/you alleged, accused (from ఆరోపించు)
+నాల్గవ	adj	fourth
+గాయకులు	noun	singers (from గాయకుడు)
+అంచులు	noun	edges, borders (from అంచు)
+రక్తం	noun	blood
+మొక్క	noun	plant
+చెట్టు	noun	tree
+గ్రహాలు	noun	planets (from గ్రహం)
+శబ్దాలు	noun	sounds (from శబ్దం)
+పశ్చిమం	noun	west
+ఆక్రమణ	noun	occupation, invasion, encroachment
+ఓడలు	noun	ships (from ఓడ)
+జర్మన్లు	noun	Germans (from జర్మన్)
+రథాలు	noun	chariots (from రథం)
+సిద్ధం	adj	ready, prepared
+సాహిత్యం	noun	literature; lyrics
+హిందీ	noun	Hindi (language)
+జత	noun	pair, set; match
+మై	noun	miles, mi. (abbreviation)
+ఆక్రమించింది	verb	she/it occupied, invaded (from ఆక్రమించు)
+బెల్జియన్	noun	Belgian
+శక్తివంతమైన	adj	powerful, strong
+దండయాత్ర	noun	invasion, military campaign
+ఉత్తరం	noun	north; letter (message)
+సిక్కులు	noun	Sikhs (from సిక్కు)
+గురువు	noun	teacher, guru
+కార్మికులు	noun	workers, labourers (from కార్మికుడు)
+ప్రారంభించాడు	verb	he started, began (from ప్రారంభించు)
+మత్తు	noun	intoxication; anaesthesia, drowsiness
+మడతలు	noun	folds (from మడత)
+అంతే	adj	that's all, only that much; just as much
+కలలు	noun	dreams (from కల)
+ప్రయత్నం	noun	attempt, effort, try
+రంధ్రాలు	noun	holes (from రంధ్రం)
+రంధ్రం	noun	hole
+ఆటుపోట్లు	noun	tides, ebb and flow; ups and downs
+పరుగు	noun	run, running
+కేంద్రకం	noun	nucleus
+దిగువ	noun	lower, bottom; below
+కవాతు	noun	parade, march, drill
+చీమలు	noun	ants (from చీమ)
+పగలు	noun	daytime, by day
+సెల్లా	noun	-
+కణం	noun	cell (biology); particle
+ప్రమాణం	noun	standard, measure; oath
+జీవులు	noun	living beings, organisms (from జీవి)
+కణాలు	noun	cells; particles (from కణం)
+అడ్డంకులు	noun	obstacles, hurdles (from అడ్డంకి)
+సుడిగాలి	noun	tornado, whirlwind
+సుడిగాలులు	noun	tornadoes, whirlwinds (from సుడిగాలి)
+రసాయన	adj	chemical
+విలువలు	noun	values (from విలువ)
+తర్కం	noun	logic, reasoning
+క్షేత్రం	noun	field, area; holy place
+వ్యాధులు	noun	diseases (from వ్యాధి)
+మే	noun	May (month)
+ఆసక్తి	noun	interest
+నైరుతి	noun	southwest
+శాఖ	noun	department; branch
+కొన	noun	tip, end, point
+ఏటవాలు	noun	slope; sloping, steep
+క్రింద	prep	under, below; down
+దారులు	noun	ways, paths, roads (from దారి)
+సంఘం	noun	association, society, community
+వృద్ధ	adj	old, aged
+అమరిక	noun	arrangement, setting
+భవనం	noun	building
+ధనికులు	noun	rich people (from ధనికుడు)
+ప్రయాణికుల	noun	travellers', of passengers (from ప్రయాణికుడు)
+దేవాలయం	noun	temple
+ఉత్సవాలు	noun	festivals, celebrations (from ఉత్సవం)
+నిజం	noun	truth; true
+ధరలు	noun	prices (from ధర)
+సాయం	noun	help, aid
+ఘటనలు	noun	incidents, events (from ఘటన)
+అంధత్వం	noun	blindness
+విలక్షణమైన	adj	distinctive, unusual, peculiar
+ఆకృతి	noun	shape, form, figure
+కావు	verb	are not (things) (from కాదు)
+కొద్దిగా	adv	a little, slightly
+తప్పనిసరిగా	adv	necessarily, without fail, compulsorily
+పాశ్చాత్య	adj	western, Western
+క్రిమి	noun	insect, worm; germ
+విందు	noun	feast, dinner party, banquet
+అంటు	noun	infection, contagion; to touch, stick
+అంటువ్యాధి	noun	infectious disease, epidemic
+ద్వీపకల్పం	noun	peninsula
+అడుగులు	noun	feet (length); steps (from అడుగు)
+ఉప్పు	noun	salt
+టెలిఫోన్	noun	telephone
+ఫోటో	noun	photo
+శోధన	noun	search, investigation
+దీర్ఘకాలం	noun	a long time, long period
+వంగిన	adj	bent, curved (from వంగు, to bend)
+ఎలుకలు	noun	rats, mice (from ఎలుక)
+మందులు	noun	medicines, drugs (from మందు)
+కోడి	noun	chicken, hen, fowl
+నక్షత్రం	noun	star
+రేడియోలు	noun	radios (from రేడియో)
+ముద్ర	noun	stamp, seal, impression
+ఆర్ధిక	adj	economic, financial
+తక్షణం	adv	immediately, at once
+శ్రీమతి	noun	Mrs; wife
+ఏర్పాట్లు	noun	arrangements, preparations (from ఏర్పాటు)
+వంద	num	hundred
+పెట్టిన	adj	put, placed (from పెట్టు, to put)
+అబద్ధం	noun	lie, falsehood
+నిరోధక	adj	resistant, preventive, anti-
+మరణాల	noun	of deaths (from మరణం)
+ఫలితం	noun	result, outcome
+గృహాలు	noun	houses, homes (from గృహం)
+పంట	noun	crop, harvest
+ఖైదీలు	noun	prisoners (from ఖైదీ)
+దోపిడి	noun	robbery, looting; exploitation
+నాలుగో	adj	fourth
+ప్రమాదాలు	noun	accidents; dangers (from ప్రమాదం)
+ప్రాణాలు	noun	lives (from ప్రాణం, life)
+బాబా	noun	baba (title for a holy man); father
+గురువారం	noun	Thursday
+బోర్డ్	noun	board
+నిమిషం	noun	minute
+న్యాయం	noun	justice
+మంటలు	noun	flames, fire (from మంట)
+వాయిదా	noun	postponement, adjournment; instalment
+తోకచుక్కలు	noun	comets (from తోకచుక్క)
+రసాయనం	noun	chemical
+క్షార	adj	alkaline
+తేమ	noun	moisture, dampness
+అనేకం	noun	many, numerous
+ఆడ	adj	female
+కుక్కల	noun	dogs', of dogs (from కుక్క)
+సింహం	noun	lion
+శబ్దం	noun	sound, noise
+రోమన్లు	noun	Romans (from రోమన్)
+పేద	adj	poor
+పూజారులు	noun	priests (from పూజారి)
+తెగలు	noun	tribes (from తెగ)
+నిధి	noun	fund; treasure
+విముక్తి	noun	liberation, release, freedom
+ఎత్తు	noun	height; to lift, raise
+అడ్డంగా	adv	across, crosswise; in the way
+ప్రవేశం	noun	entry, entrance, admission
+ధ్యానం	noun	meditation
+సమాధులు	noun	tombs, graves (from సమాధి)
+దురదృష్టం	noun	misfortune, bad luck
+సంరక్షణ	noun	care, protection, conservation
+సంతృప్తి	noun	satisfaction, contentment
+బౌద్ధం	noun	Buddhism
+పూర్వపు	adj	former, previous, earlier
+గొర్రెల	noun	of sheep (from గొర్రె)
+ఖనిజం	noun	mineral, ore
+ఇనుము	noun	iron (metal)
+పాదాలు	noun	feet (from పాదం)
+ప్రయోగం	noun	experiment; use, application
+ప్రశ్నలు	noun	questions (from ప్రశ్న)
+గడియారాలు	noun	clocks, watches (from గడియారం)
+సౌర	adj	solar
+కదా	particle	isn't it?, right? (asks for agreement)
+పొటాషియం	noun	potassium
+తెలివైన	adj	intelligent, clever
+నేలలు	noun	soils, lands (from నేల)
+అఖాతం	noun	gulf, bay
+అరువు	noun	loan, borrowing (of things)
+కూర	noun	curry, vegetable dish; vegetables
+గుర్రం	noun	horse
+దుమ్ము	noun	dust
+క్రియలు	noun	verbs; actions (from క్రియ)
+తొమ్మిదో	adj	ninth
+భారతీయ	adj	Indian

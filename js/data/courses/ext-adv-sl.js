@@ -931,7 +931,7 @@ export const EXT_ADV_SL = advBlock('sl', 28, [
    ]
   },
   "writing": {
-   "prompt": "Write a short paragraph about places you have and have not visited. Say where you have never been, where you have been several times and what you have just done.",
+   "prompt": "Write a short paragraph (80–100 words) about places you have and have not visited. Say where you have never been, where you have been several times and what you have just done.",
    "sub": "At least one še nikoli sentence with a negated verb, one že večkrat sentence, one pravkar sentence and a short comment on how it was.",
    "use": [
     "še nikoli",
@@ -939,7 +939,7 @@ export const EXT_ADV_SL = advBlock('sl', 28, [
     "pravkar"
    ],
    "model": [
-    "Še nikoli nisem bil v Teheranu, v Ljubljani pa sem bil že večkrat. Ljubljana je lepo mesto. Pravkar sem prišel nazaj. Bilo je zelo lepo. Še nisem videl vsega, zato moram iti spet.",
+    "Rad potujem, ampak veliko krajev še ne poznam. Še nikoli nisem bil v Teheranu in še nikoli nisem videl oceana. V Ljubljani pa sem bil že večkrat, saj tam živi moja sestra. Ljubljana je lepo mesto in zvečer je ob reki zelo prijetno. Enkrat sva s sestro šla tudi na Bled. Tam sva jedla kremne rezine in se sprehajala ob jezeru. Pravkar sem prišel nazaj iz Ljubljane in sem še malo utrujen. Bilo je zelo lepo, čeprav je ves čas deževalo. Še nisem videl vsega, zato moram iti spet. Naslednjič bi rad obiskal grad.",
     "The model contrasts še nikoli with že večkrat, uses pravkar for a fresh result and še + negative for not yet."
    ]
   }
@@ -1384,7 +1384,7 @@ export const EXT_ADV_SL = advBlock('sl', 28, [
    ]
   },
   "writing": {
-   "prompt": "Write a short paragraph about a problem in your town, such as traffic in winter. Name the main cause, explain its effects and add a reason with saj.",
+   "prompt": "Write a short paragraph (100–130 words) about a problem in your town, such as traffic in winter. Name the main cause, explain its effects and add a reason with saj.",
    "sub": "A cause with vzrok or zaradi + genitive, a result linked with zaradi tega or posledično, a reason with saj and a closing opinion.",
    "use": [
     "vzrok",
@@ -1392,8 +1392,8 @@ export const EXT_ADV_SL = advBlock('sl', 28, [
     "posledično"
    ],
    "model": [
-    "Pozimi so ceste v mojem mestu pogosto spolzke. Glavni vzrok je sneg. Zaradi tega je na cestah veliko nesreč. Posledično ljudje raje ostanejo doma ali se vozijo z avtobusom. Promet je zato počasen, saj vsi vozijo previdno.",
-    "The model names a cause, links two effects across sentences with zaradi tega and posledično, and closes with a saj reason."
+    "Pozimi so ceste v mojem mestu pogosto spolzke. Glavni vzrok je sneg, ki zjutraj še leži na cestah. Zaradi tega je veliko nesreč, posebno ob sedmih, ko gredo ljudje v službo. Posledično mnogi raje ostanejo doma ali se vozijo z avtobusom. Toda tudi avtobusi imajo zamudo, ker je na cesti preveč avtomobilov. Promet je zelo počasen, saj vsi vozijo previdno. Zelo težko je tudi za starejše ljudi, ki si zaradi ledu na pločnikih ne upajo iz hiše. Po mojem mnenju bi moralo mesto najprej očistiti pločnike in ceste pred šolo in pred bolnišnico. To bi stalo nekaj denarja, vendar je varnost pomembnejša. Snega ne moremo ustaviti, lahko pa se nanj bolje pripravimo.",
+    "The model names a cause with vzrok, links two effects across sentences with zaradi tega and posledično, gives a reason with saj and closes with an opinion."
    ]
   }
  }

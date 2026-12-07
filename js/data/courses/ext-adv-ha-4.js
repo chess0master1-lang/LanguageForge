@@ -934,12 +934,12 @@ export const EXT_ADV_HA_4 = advBlock('ha', 38, [
     ],
     [
      "A",
-     "Eh. Barka da yamma, yallabai. Zan iya magana da manajan?",
+     "Eh. Barka da yamma, yallaɓai. Zan iya magana da manajan?",
      "Yes. Good evening, sir. May I speak to the manager?"
     ],
     [
      "C",
-     "Ni ne manajan, yallabai. Da fatan za a nuna mini rasit ɗin.",
+     "Ni ne manajan, yallaɓai. Da fatan za a nuna mini rasit ɗin.",
      "I am the manager, sir. Please show me the receipt."
     ],
     [
@@ -949,7 +949,7 @@ export const EXT_ADV_HA_4 = advBlock('ha', 38, [
     ],
     [
      "C",
-     "Ku yi haƙuri, yallabai. Za mu gyara agogon cikin gaggawa.",
+     "Ku yi haƙuri, yallaɓai. Za mu gyara agogon cikin gaggawa.",
      "I'm sorry, sir. We will repair the watch urgently."
     ],
     [
@@ -2297,7 +2297,7 @@ export const EXT_ADV_HA_4 = advBlock('ha', 38, [
      "Give the Hausa phrase: ten per cent",
      [
       "kashi goma cikin ɗari",
-      "kashi goma cikin dari"
+      "kashi goma cikin ɗari"
      ]
     ],
     [
