@@ -18,6 +18,11 @@ This document records what is built, what is verified, what is limited, and what
   some 8,700 Luxembourgish, Low German, Alemannic, Bavarian, Pennsylvania German, Hunsrik and Saterland nouns their capital.
 - Recorded listening passages for Irish (25; questions translated with model assistance, awaiting native-speaker review).
 
+## 2026-12-07 (later) — Bulgarian, Romanian, Slovak and Lithuanian listening
+
+- Beginner recordings for bg ro sk (OHF-Voice, CC0) and lt (LIEPA, CC BY 4.0): 69–71 clips each, chosen by reading; 51 languages complete on the structural audit.
+- Closing depth blocks, culture units and full-length writing models for bg ro sk; four more C1 recordings for bg ro sk lt. Model-assisted, awaiting native-speaker review.
+
 ## 2026-12-06 (evening) — storybooks, recorded passages, Phase II depth
 
 - Storybook packs (Pratham Books, African Storybook; CC BY or public domain, never NC) for ta ml kn fa ur ko tl: each sentence pair was read
@@ -54,7 +59,7 @@ This document records what is built, what is verified, what is limited, and what
 
 ## 2026-12-06 — closing depth blocks; Arabic and Chinese listening; honest clip grading
 
-- arb es fr it pt gl de lb nl af sv nb da is ca ru uk pl cs sl hy fa ur bn gu mr ne ta te kn ml ha tr fi hu ga zh yue my ja ko vi th jv tl sw xh now meet every quantity in docs/DEPTH.md at A1–C1 (none did before). Quantity only: the content is
+- arb es fr it pt gl de lb nl af sv nb da is ro ca ru uk pl cs sk sl bg hy fa ur bn gu mr ne ta te kn ml ha tr fi hu ga zh yue my ja ko vi th jv tl sw xh now meet every quantity in docs/DEPTH.md at A1–C1 (none did before). Quantity only: the content is
   authored, corpus-attested and awaiting native-speaker review.
 - Arabic pack from SLR46 (107 hand-selected clips, A1–B1) and Chinese B1 pack from AISHELL-3 (39 clips), both Apache-2.0:
   arb and zh are structurally complete.

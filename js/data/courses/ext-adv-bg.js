@@ -756,7 +756,7 @@ export const EXT_ADV_BG = advBlock('bg', 29, [
    ]
   },
   "writing": {
-   "prompt": "A friend is tired and stressed before an exam. Write a short note of advice: what they must do, what they should not do and what they may do.",
+   "prompt": "A friend is tired and stressed before an exam. Write a note of advice of 80–100 words: what they must do, what they should not do and what they may do.",
    "sub": "A good answer uses трябва да with the right verb endings, at least one не трябва да, one можеш да, and a softer recommendation with по-добре е да.",
    "use": [
     "трябва да",
@@ -764,7 +764,7 @@ export const EXT_ADV_BG = advBlock('bg', 29, [
     "по-добре"
    ],
    "model": [
-    "Мисля, че трябва да спиш повече. Не трябва да учиш толкова много. Трябва да ядеш повече зеленчуци. Можеш да отидеш на кино с приятели. Мисля, че е по-добре да си почиваш малко.",
+    "Здравей, Мария! Знам, че изпитът е в петък и че си много уморена. Първо, трябва да спиш повече, защото без сън не можеш да учиш добре. Не трябва да учиш цяла нощ и не трябва да пиеш толкова много кафе. Трябва да ядеш повече зеленчуци и да пиеш вода. Тази вечер можеш да отидеш на кино с приятели или да слушаш музика. Ако имаш въпроси, можеш да ми звъннеш утре сутринта. Мисля, че е по-добре да си почиваш малко всеки ден, отколкото да учиш без почивка. Не се притеснявай, ще се справиш!",
     "The model moves from obligation to prohibition, permission and a gentle recommendation, always with да + the \"you\" form."
    ]
   }
@@ -1668,7 +1668,7 @@ export const EXT_ADV_BG = advBlock('bg', 29, [
    ]
   },
   "writing": {
-   "prompt": "Write a message to a colleague passing on what your boss asked you both to do and what she warned you against, and offer to help.",
+   "prompt": "Write a message of 100–130 words to a colleague passing on what your boss asked you both to do and what she warned you against, and offer to help.",
    "sub": "A good answer reports a request with помоли … да, a warning with предупреди … да не, and offers help with нека or позволи ми да.",
    "use": [
     "помоли",
@@ -1676,7 +1676,7 @@ export const EXT_ADV_BG = advBlock('bg', 29, [
     "нека"
    ],
    "model": [
-    "Шефът ни помоли да преведем доклада на френски. Предупреди ни да не закъсняваме. Искам да ми кажеш, ако имаш въпроси. Нека ти помогна с първата част. Позволи ми да обясня какво трябва да направим.",
+    "Здравей, Иван! Днес те нямаше на срещата, затова ти пиша накратко какво стана. Шефката ни помоли да преведем доклада на френски до петък. Помоли ме също да ти кажа, че новите данни трябва да бъдат в първата част. Предупреди ни да не закъсняваме, защото клиентите чакат превода в понеделник сутринта. Освен това ни предупреди да не променяме нищо в текста, без да я питаме. Знам, че тази седмица си много зает. Нека ти помогна с първата част, а ти можеш да започнеш с втората. Ако нещо не е ясно, позволи ми да обясня какво точно трябва да направим. Свободен съм утре следобед и можем да поработим заедно един час. Искам да ми кажеш, ако имаш други въпроси. До утре! Том",
     "The model reports a request and a warning, then moves to нека and позволи ми да to offer help politely."
    ]
   }

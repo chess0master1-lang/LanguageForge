@@ -870,7 +870,7 @@ export const EXT_ADV_RO = advBlock('ro', 30, [
    ]
   },
   "writing": {
-   "prompt": "Write about a habit that you or someone you know used to have and how things have changed since then. Say how often things happen now.",
+   "prompt": "Write 80–100 words about a habit that you or someone you know used to have and how things have changed since then. Say how often things happen now.",
    "sub": "A good answer uses obișnuia să for the past habit, a frequency word such as rar or ori de câte ori for the present, and a short comment on the change.",
    "use": [
     "obișnuia",
@@ -878,8 +878,8 @@ export const EXT_ADV_RO = advBlock('ro', 30, [
     "rar"
    ],
    "model": [
-    "Tom obișnuia să cânte la pian când era mai tânăr. Acum rar iese duminica. Avem cinci antrenamente pe săptămână. Este obositor! Acum mă doare capul ori de câte ori folosesc calculatorul.",
-    "The model contrasts a past habit (obișnuia să) with present frequency (rar, pe săptămână, ori de câte ori)."
+    "Fratele meu obișnuia să cânte la pian în fiecare seară, iar eu obișnuiam să-l ascult din camera mea. Pe atunci eram elevi și aveam mult timp liber. Acum lucrurile s-au schimbat. El lucrează într-un alt oraș și cântă foarte rar, poate o dată pe lună. Eu lucrez la calculator și mă doare capul ori de câte ori stau prea mult la birou. De aceea merg la înot de două ori pe săptămână. Ne vedem mai rar decât înainte, dar ori de câte ori vine acasă, îl rog să cânte ceva. Îmi este dor de serile acelea!",
+    "The model contrasts past habits (obișnuia să, obișnuiam să) with present frequency (rar, o dată pe lună, ori de câte ori) and comments on the change."
    ]
   }
  }

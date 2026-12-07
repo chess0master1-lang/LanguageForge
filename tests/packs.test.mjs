@@ -152,7 +152,7 @@ test('OpenSLR dictation packs: native recordings on disk, transcript only, open 
     for (const [id, t, en, , audio, , , src] of pack.s) {
       assert.ok(Number.isInteger(id) && t && en.length === 0, `${meta.code}/${id}: transcript, no invented English`);
       assert.ok(existsSync(new URL('../' + audio[0], import.meta.url)) && licences.includes(audio[2]) && src.includes(audio[2]), `${meta.code}/${id}: audio file + licence`);
-      assert.ok(/OpenSLR|Zenodo|Mendeley Data|data\.public\.lu|SADiLaR|WAXAL|Living Audio Dataset|CLARIN.SI|National Library of Norway|Nasjonalbiblioteket/.test(src), `${meta.code}/${id}: source line`);
+      assert.ok(/OpenSLR|Zenodo|Mendeley Data|data\.public\.lu|SADiLaR|WAXAL|Living Audio Dataset|OHF-Voice|Vilnius University|CLARIN.SI|National Library of Norway|Nasjonalbiblioteket/.test(src), `${meta.code}/${id}: source line`);
     }
     const l = CATALOG.find(x => x.id === meta.id);
     assert.ok(l && (l.pack === meta.code || (EXTRA_PACKS[l.id] || []).includes(meta.code)), `${meta.code}: attached to ${meta.id}`);

@@ -222,15 +222,15 @@ export const EXT_ADV_BG_3 = advBlock('bg', 41, [
    ]
   },
   "writing": {
-   "prompt": "Write four to six sentences: thank a friend and tell the friend you believe them (use ти), then thank a stranger you address politely and say you believe them (use ви).",
+   "prompt": "Write two short messages, 120–150 words together: thank a friend and tell the friend you believe them (use ти), then thank a stranger you address politely and say you believe them (use ви).",
    "sub": "Friend part uses ти forms; stranger part uses ви forms; no mixing.",
    "use": [
     "вярвам",
     "всичко"
    ],
    "model": [
-    "Вярвам ти. Благодаря ти за всичко. Моля те, кажи истината. Вярвам ви. Много ви благодаря! Моля ви, кажете истината.",
-    "Vyarvam ti. Blagodarya ti za vsichko. Molya te, kazhi istinata. Vyarvam vi. Mnogo vi blagodarya! Molya vi, kazhete istinata. — I believe you. Thank you for everything. Please tell the truth. I believe you. Thank you very much! Please tell the truth. (The model gives the friend ти forms and the stranger ви forms)"
+    "Здравей, Елена! Благодаря ти за всичко, което направи за мен миналата седмица. Без твоята помощ нямаше да се справя. Иван твърди, че ти си забравила да изпратиш писмото, но аз ти вярвам. Моля те, кажи му истината и не се притеснявай какво мислят другите. Ако искаш, ще дойда с теб. Обади ми се довечера! Добър ден, господине! Много Ви благодаря, че намерихте чантата ми и я донесохте в хотела. Вътре беше всичко, от което имам нужда за пътуването. Чух, че един служител на хотела Ви е задал неприятни въпроси, и много съжалявам за това. Искам да знаете, че аз Ви вярвам напълно. Моля Ви, кажете му къде намерихте чантата, за да няма недоразумения. Ако имате време, позволете ми да Ви поканя на кафе. Още веднъж благодаря за помощта Ви!",
+    "Two complete messages: ти, те, твоята, кажи and обади се to the friend; Ви, намерихте, знаете, кажете and позволете to the stranger. Each thanks, says вярвам with the right pronoun and asks for the truth to be told."
    ]
   },
   "situations": [

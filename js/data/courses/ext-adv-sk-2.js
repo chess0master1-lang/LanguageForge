@@ -216,7 +216,7 @@ export const EXT_ADV_SK_2 = advBlock('sk', 36, [
    ]
   },
   "writing": {
-   "prompt": "Write 4 to 6 short sentences about what you do not have, do not know and are not. Use ne- on the verb or nie with byť in every sentence. Aim for 80 to 150 words if you can add more.",
+   "prompt": "Write 5 to 6 short sentences about what you do not have, do not know and are not. Use ne- on the verb or nie with byť in every sentence.",
    "sub": "Every sentence is negative; verbs carry ne-; byť takes nie; at least one sentence uses nič or nikdy.",
    "use": [
     "nemám",
@@ -224,7 +224,7 @@ export const EXT_ADV_SK_2 = advBlock('sk', 36, [
     "nič"
    ],
    "model": [
-    "Nemám mačku. Nemám deti. Neviem anglicky. Nie som chorý. Nič nemám. Nikdy tu nie je.",
+    "Nemám deti a nemám ani mačku. Nie som učiteľ. Neviem dobre anglicky. Nepijem kávu a nejem mäso. Nikdy nie som chorý. Dnes nič nerobím.",
     "The model glues ne- to the verbs, uses nie with som, and keeps the verb negative after nič and nikdy."
    ]
   }
@@ -1254,8 +1254,8 @@ export const EXT_ADV_SK_2 = advBlock('sk', 36, [
     "máte pravdu"
    ],
    "model": [
-    "Ďakujem vám za pomoc. Ďakujem za pozvanie. Môžete mi pomôcť, prosím? Áno, máte pravdu. Ďakujem, že ste mi povedali pravdu.",
-    "The model thanks with za, asks with môžete, and agrees with máte pravdu."
+    "Vážená pani Kováčová, ďakujem vám za pozvanie na jesenné stretnutie učiteľov. Veľmi rada prídem. Ďakujem vám aj za pomoc s mojou prednáškou. Minulý týždeň ste mi povedali, že text je príliš dlhý a že v ňom chýbajú príklady. Prečítala som si ho ešte raz a musím priznať, že máte pravdu. Ďakujem, že ste mi to povedali tak úprimne. Prvú časť som už skrátila a pridala som dva príklady z našej školy. Stále však neviem, ako mám prednášku zakončiť. Môžete mi pomôcť, prosím? Nový text vám posielam spolu s týmto listom a budem vďačná za každú radu. Ak tento týždeň nemáte čas, môžeme sa stretnúť aj neskôr. Teším sa na vašu odpoveď. S pozdravom Jana Nováková",
+    "The message thanks with za, agrees with máte pravdu, gives the background before it asks with Môžete mi pomôcť, prosím?, and keeps vy forms throughout."
    ]
   }
  }

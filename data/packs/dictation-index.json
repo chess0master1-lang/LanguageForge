@@ -36,6 +36,23 @@
 "audio": 107
 },
 {
+"code": "slr_bg",
+"id": "bg",
+"name": "Bulgarian",
+"script": "Cyrl",
+"dir": "ltr",
+"bcp47": "bg",
+"n": 69,
+"bands": {
+"A1": 23,
+"A2": 23,
+"B1": 23,
+"B2": 0,
+"C1": 0
+},
+"audio": 69
+},
+{
 "code": "slr_bn",
 "id": "bn",
 "name": "Bengali",
@@ -274,6 +291,23 @@
 "audio": 138
 },
 {
+"code": "slr_lt",
+"id": "lt",
+"name": "Lithuanian",
+"script": "Latn",
+"dir": "ltr",
+"bcp47": "lt",
+"n": 71,
+"bands": {
+"A1": 22,
+"A2": 24,
+"B1": 25,
+"B2": 0,
+"C1": 0
+},
+"audio": 71
+},
+{
 "code": "slr_ml",
 "id": "ml",
 "name": "Malayalam",
@@ -342,6 +376,23 @@
 "audio": 126
 },
 {
+"code": "slr_ro",
+"id": "ro",
+"name": "Romanian",
+"script": "Latn",
+"dir": "ltr",
+"bcp47": "ro",
+"n": 70,
+"bands": {
+"A1": 22,
+"A2": 24,
+"B1": 24,
+"B2": 0,
+"C1": 0
+},
+"audio": 70
+},
+{
 "code": "slr_si",
 "id": "si",
 "name": "Sinhala",
@@ -357,6 +408,23 @@
 "C1": 0
 },
 "audio": 59
+},
+{
+"code": "slr_sk",
+"id": "sk",
+"name": "Slovak",
+"script": "Latn",
+"dir": "ltr",
+"bcp47": "sk",
+"n": 69,
+"bands": {
+"A1": 22,
+"A2": 23,
+"B1": 24,
+"B2": 0,
+"C1": 0
+},
+"audio": 69
 },
 {
 "code": "slr_sl",

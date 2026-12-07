@@ -962,15 +962,15 @@ export const EXT_ADV_RO_2 = advBlock('ro', 34, [
    ]
   },
   "writing": {
-   "prompt": "Write four or five polite sentences in Romanian for a visit to a café: call the waiter, order a drink with aș dori and vă rog, and ask the waiter politely to speak more slowly or to write something down.",
+   "prompt": "Write what you say, politely, during a visit to a café (100–130 words in Romanian): call the waiter, order a drink with aș dori and vă rog, and ask the waiter politely to speak more slowly or to write something down.",
    "sub": "Uses the formal forms: aș dori, vă rog and ați putea, with no te rog.",
    "use": [
     "aș dori",
     "ați putea"
    ],
    "model": [
-    "Scuzați! Aș dori o cafea, vă rog. Ați putea vorbi mai încet? Ați putea scrie asta? Vin roșu, vă rog.",
-    "Every request uses the formal vă rog, aș dori or ați putea."
+    "Bună ziua! Scuzați-mă, masa de lângă fereastră este liberă? Mulțumesc. Aș dori să văd meniul, vă rog. Îmi pare rău, nu am înțeles tot ce ați spus, pentru că învăț limba română de puțin timp. Ați putea vorbi puțin mai încet, vă rog? Acum am înțeles, vă mulțumesc. Aș dori o cafea cu lapte, fără zahăr, și un pahar cu apă rece. Prietena mea ajunge în zece minute și ar dori un ceai. Ce prăjitură ne recomandați? Numele acesta este nou pentru mine. Ați putea să-l scrieți pe o bucată de hârtie, vă rog? Sună foarte bine, aș dori două, vă rog. La sfârșit, ați putea să ne aduceți nota de plată? Aș vrea să plătesc cu cardul, dacă se poate. Vă mulțumesc pentru răbdare!",
+    "One side of a whole café visit; every request uses the formal vă rog, aș dori or ați putea."
    ]
   },
   "situations": [
@@ -1258,7 +1258,7 @@ export const EXT_ADV_RO_2 = advBlock('ro', 34, [
    ]
   },
   "writing": {
-   "prompt": "Write four or five sentences in Romanian that give two reasons in order, add a further point, restate it and close with a relieved sentence. Use în primul rând, în al doilea rând, în plus and în sfârșit.",
+   "prompt": "Write a text of 120–150 words in Romanian, for example about a decision you made, in which you give two reasons in order, add a further point, restate it and close with a relieved sentence. Use în primul rând, în al doilea rând, în plus and în sfârșit.",
    "sub": "The two reasons are ordered, the further point is marked with în plus, and the closing sentence uses în sfârșit.",
    "use": [
     "în plus",
@@ -1266,8 +1266,8 @@ export const EXT_ADV_RO_2 = advBlock('ro', 34, [
     "în primul rând"
    ],
    "model": [
-    "În primul rând, nu am bani. În al doilea rând, nu am timp. Vremea era rece. În plus, a plouat mult. Mă bucur să fiu în sfârșit acasă.",
-    "The reasons are ordered, în plus adds a point and în sfârșit closes the text."
+    "Prietenii mei m-au întrebat de ce nu am mers cu ei la munte săptămâna trecută. Decizia nu a fost ușoară, dar am avut motive serioase. În primul rând, nu aveam destui bani: tocmai plătisem chiria, iar hotelul pe care îl aleseseră era foarte scump. În al doilea rând, nu aveam timp, deoarece trebuia să termin un proiect important până luni dimineață. În plus, vremea era rece și se anunța ploaie pentru toată săptămâna, așa că nu am fi putut face nicio drumeție. Cu alte cuvinte, aș fi cheltuit bani pe care nu îi aveam ca să stau într-o cameră de hotel și să mă gândesc la serviciu. Am rămas deci în oraș și am lucrat în liniște. Duminică seara am trimis proiectul, am închis calculatorul și mi-am făcut un ceai. În sfârșit, eram liber!",
+    "The reasons are ordered, în plus adds a point, cu alte cuvinte restates the argument and în sfârșit closes the text with relief."
    ]
   }
  }

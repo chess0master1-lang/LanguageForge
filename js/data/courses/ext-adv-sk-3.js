@@ -220,15 +220,15 @@ export const EXT_ADV_SK_3 = advBlock('sk', 41, [
    ]
   },
   "writing": {
-   "prompt": "Write four to six sentences with a message to a friend (use ty forms) and a message to a guest or manager you address as vy. Offer something, ask what they want, and tell them something.",
+   "prompt": "Write 120–150 words: a message to a friend (use ty forms) and a message to a guest or manager you address as vy. Offer something, ask what they want, and tell them something.",
    "sub": "Friend part uses ty forms (chceš, povedz); guest part uses vy forms (chcete, povedzte); no mixing.",
    "use": [
     "odísť",
     "všetko"
    ],
    "model": [
-    "Chceš kávu alebo čaj? Chcete chlieb? Povedz mu, že chceš odísť. Povedzte mu všetko.",
-    "Do you want coffee or tea? Would you like bread? Tell him you'd like to leave. Tell him everything. (The model offers a friend and a guest something and gives each a command in the right form)"
+    "Ahoj Peter! Dnes večer som doma, tak príď ku mne. Chceš kávu alebo čaj? Mám aj koláč od mamy. Tom mi povedal, že v práci nie si šťastný. Ak chceš odísť, nečakaj a povedz to šéfovi hneď zajtra. Povedz mu pokojne, prečo chceš zmenu, a nehnevaj sa na neho. Ak budeš potrebovať pomoc, zavolaj mi. Tvoja Eva. Dobrý deň, pán Novák, vitajte v našom hoteli. Chcete kávu alebo si dáte radšej čaj? Môžem vám priniesť aj chlieb a syr. Vaša izba bude pripravená o desať minút. Ak chcete zajtra odísť skoro ráno, povedzte to, prosím, mojej kolegyni a ona vám zavolá taxík. Raňajky sú od siedmej. Môj kolega Tomáš vám rád pomôže, ak budete mať nejaký problém. Povedzte mu všetko, čo potrebujete. Prajem vám príjemný večer.",
+    "The same acts in two registers: the friend gets chceš, povedz, zavolaj; the hotel guest gets chcete, povedzte, vám, with no mixing inside either message."
    ]
   },
   "situations": [

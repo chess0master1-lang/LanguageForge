@@ -225,15 +225,15 @@ export const EXT_ADV_BG_2 = advBlock('bg', 36, [
    ]
   },
   "writing": {
-   "prompt": "Write four to six short sentences saying what you are not and what no one does. Use не, никой and никога, as in the unit. Aim for 80 to 150 words if you can add your own attested sentences.",
+   "prompt": "Write 5–6 short sentences saying what you are not and what no one does. Use не, никой and никога, as in the unit.",
    "sub": "A good answer uses не before the verb in every sentence and at least one of никой, никога or нищо.",
    "use": [
     "никой",
     "нищо"
    ],
    "model": [
-    "Не съм сляп. Том не е зает. Никой не знае. Не беше лесно. Не съм казал нищо. Никога не се отказвай!",
-    "The model puts не before every verb and uses никой, нищо and никога with it."
+    "Днес не съм зает, но никой не е вкъщи. Том не е тук и аз не знам къде е. Мери никога не идва рано. Никой не говори с мен. Не правя нищо. Не е лесно!",
+    "The model describes one lonely day, puts не before the verb in every sentence and uses никой, никога and нищо with it."
    ]
   }
  },
@@ -1235,8 +1235,8 @@ export const EXT_ADV_BG_2 = advBlock('bg', 36, [
     "значение"
    ],
    "model": [
-    "Аз съм този, който спаси Том. Алистър е този, който уби Барбара. От значение е не какво четеш, а как четеш. Не толкова болестта го повали, колкото мързелът. Тогава посетих музея за първи път.",
-    "The model focuses the doer with е този, който and the idea with не … а and не толкова … колкото."
+    "Миналата зима в нашата къща избухна пожар и всички казваха, че баща ми е този, който ни е спасил. Той обаче винаги повтаря, че не той, а малката ми сестра е тази, която първа е забелязала дима и е събудила цялото семейство. Аз съм този, който се обади на пожарната, но признавам, че треперех не толкова от студ, колкото от страх. По-късно разбрахме, че причината за пожара е била не старата печка, а една забравена свещ в хола. Изгубихме много вещи, но от значение е не какво сме изгубили, а че всички сме живи и здрави. Оттогава смятам, че в труден момент на човек му помага не толкова силата, колкото спокойствието.",
+    "The model tells one story in six connected sentences, focuses the doer with е този, който and е тази, която, and contrasts ideas with не … а and не толкова … колкото."
    ]
   }
  }

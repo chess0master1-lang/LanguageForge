@@ -252,7 +252,7 @@ export const EXT_ADV_SK = advBlock('sk', 30, [
    ]
   },
   "writing": {
-   "prompt": "Write a short note to a friend (80-150 words): say that you got their letter, apologise for not calling, give your phone number and ask them to write.",
+   "prompt": "Write a short note to a friend (6–8 sentences): say that you got their letter, apologise for not calling, give your phone number and ask them to write.",
    "sub": "Mentions the letter with dostať, apologises, gives a phone number, and uses dative pronouns such as ti and mi with zavolať and napísať.",
    "use": [
     "list",
@@ -260,7 +260,7 @@ export const EXT_ADV_SK = advBlock('sk', 30, [
     "telefónne číslo"
    ],
    "model": [
-    "Včera som dostal tvoj list. Mám pre teba dobré správy. Prepáč, zabudol som ti zavolať. Moje telefónne číslo je 9876 5432. Zavolám ti neskôr. Hneď ako tam dorazíš, napíš mi.",
+    "Ahoj Eva! Včera som dostal tvoj list. Mám pre teba dobré správy: v sobotu prídem k vám do mesta. Prepáč, zabudol som ti zavolať. Celý týždeň som mal veľa práce. Moje telefónne číslo je 9876 5432. Teraz musím ísť na stanicu, ale zavolám ti neskôr. Napíš mi, prosím, kde sa stretneme. Tomáš",
     "The model puts the person in the dative (ti, mi) and the thing in the accusative (tvoj list)."
    ]
   }
@@ -918,7 +918,7 @@ export const EXT_ADV_SK = advBlock('sk', 30, [
     "niekedy"
    ],
    "model": [
-    "Už som navštívil Kjóto, ale v Mexiku som ešte nebol. Nikdy predtým som nehral tú hru. Skúšal som mätový čaj a je to naozaj dobré. Veľrybu som ešte nevidel. Už si niekedy videl veľrybu?",
+    "Rád cestujem a skúšam nové veci. Už som navštívil Kjóto, ale v Mexiku som ešte nebol. V Kjóte som býval u priateľa a každý večer sme hrali jednu starú hru. Nikdy predtým som ju nehral, a preto som vždy prehral. Minulý mesiac som v malej kaviarni prvýkrát skúšal mätový čaj. Bol veľmi sladký, ale naozaj dobrý. Teraz ho pijem každé ráno. Niektoré veci ma ešte len čakajú. Ešte som nevidel more v zime a veľrybu som videl iba v televízii. Budúci rok by som chcel ísť na Island. A čo ty? Už si niekedy videl veľrybu?",
     "The model contrasts už (already) with ešte + negative (not yet) and ends with an experience question using niekedy."
    ]
   }
@@ -1352,7 +1352,7 @@ export const EXT_ADV_SK = advBlock('sk', 30, [
     "neurobil"
    ],
    "model": [
-    "Zrazu všetky svetlá zhasli a niekto rozbil vázu. Mama si myslela, že to Tom rozbil vázu. Ale Tom povedal: „Ja som to neurobil.“ Nebol to Tom, kto rozbil vázu. Bola to mačka.",
+    "V nedeľu večer sme boli v kuchyni a rozprávali sme sa. Zrazu všetky svetlá zhasli a vedľa v izbe niečo spadlo na zem. Keď sa svetlo vrátilo, mamina obľúbená váza bola rozbitá. „To Tom rozbil vázu!“ povedala mama, lebo iba Tom nebol s nami pri stole. „Ja som to neurobil,“ odpovedal Tom. „Ja som bol celý čas v kúpeľni.“ Nikto mu neveril, veď minulý týždeň to bol on, kto rozbil okno. Potom si otec všimol na podlahe mokré stopy. Viedli k posteli, na ktorej sedela naša mačka. Nebol to Tom, kto rozbil vázu. Bola to mačka! Mama sa Tomovi ospravedlnila a mačka nedostala večeru.",
     "The model moves from a fronted to to a full cleft and uses a stressed ja for the denial."
    ]
   }
