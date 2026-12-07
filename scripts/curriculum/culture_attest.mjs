@@ -35,7 +35,9 @@ const SIGN_EN = new Set(['open', 'closed', 'entrance', 'exit', 'push', 'pull', '
 export const swappedRow = p => !!(p.en && p.t && p.en === p.en.toUpperCase() && p.en !== p.en.toLowerCase() && SIGN_EN.has(p.t.trim().toLowerCase()));
 // The Cantonese phrasebook prints one entry as “simplified/traditional romanisation”: each written form is the entry itself.
 const hanForms = t => /\p{Script=Han}/u.test(t) && /\/| or /.test(t) ? t.split(/\/| or /).map(x => x.replace(/[\p{Script=Latin}\p{M}'’*.]+/gu, ' ').replace(/\s[\s,?!]*$/, '').trim()).filter(x => /\p{Script=Han}/u.test(x)) : [];
-export const phrasebookTargets = src => (src.phrasebook?.phrases || []).map(p => swappedRow(p) ? p.en : p.t).filter(Boolean).flatMap(t => [t, ...hanForms(t)]);
+// Entries that run the native script and its romanisation together (“नमस्ते।Namaste”): the native part is the entry itself.
+const nativePart = t => { const m = /^([^\p{Script=Latin}]*[^\p{Script=Latin}\P{L}][^\p{Script=Latin}]*)\p{Script=Latin}[\p{Script=Latin}\p{M}\s'’.,?!()-]*$/u.exec(t); return m ? [m[1].trim()] : []; };
+export const phrasebookTargets = src => (src.phrasebook?.phrases || []).map(p => swappedRow(p) ? p.en : p.t).filter(Boolean).flatMap(t => [t, ...hanForms(t), ...nativePart(t)]);
 
 export function validateCulture(id, doc, src, course) {
   const errors = [], warnings = [];
