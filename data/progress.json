@@ -1,7 +1,7 @@
 {
  "generated": "2026-12-07",
- "basedOnCommit": "dc78bf95",
- "version": "lf-v0.10.1165",
+ "basedOnCommit": "9abe55c1",
+ "version": "lf-v0.10.1167",
  "counts": {
   "catalogue": 379,
   "withCourse": 359,
@@ -80,6 +80,7 @@
   "uk",
   "pl",
   "cs",
+  "sl",
   "hy",
   "fa",
   "ur",
@@ -100,7 +101,6 @@
   "my",
   "ja",
   "ko",
-  "vi",
   "th",
   "jv",
   "tl",
@@ -108,75 +108,24 @@
   "xh"
  ],
  "writingModels": {
-  "all": 541,
-  "fullLength": 521
+  "all": 551,
+  "fullLength": 531
  },
  "depthGaps": {
-  "sl": {
-   "A1": [
-    "texts 1/2",
-    "writing models 1/2",
-    "culture tasks 1/2"
-   ],
-   "A2": [
-    "texts 1/3",
-    "register tasks 1/2"
-   ],
+  "ga": {
    "B1": [
-    "grammar topics 7/8"
+    "listening passages 0/3"
    ],
    "B2": [
-    "units 5/6",
-    "grammar topics 5/8",
-    "grammar drills 16/24",
-    "taught words 80/120",
-    "culture tasks 1/2",
-    "register tasks 1/2"
+    "listening passages 0/3"
    ],
    "C1": [
-    "grammar topics 6/8",
-    "grammar drills 18/24",
-    "taught words 54/120",
-    "culture tasks 1/2"
+    "listening passages 0/3"
    ]
   },
-  "ga": {
-   "A1": [
-    "texts 1/2",
-    "writing models 1/2",
-    "culture tasks 1/2"
-   ],
-   "A2": [
-    "texts 1/3",
-    "writing models 1/2",
-    "culture tasks 1/2"
-   ],
-   "B1": [
-    "dialogues 2/3",
-    "writing models 1/2",
-    "listening passages 0/3",
-    "culture tasks 1/2",
-    "register tasks 1/2"
-   ],
+  "vi": {
    "B2": [
-    "grammar topics 6/8",
-    "grammar drills 20/24",
-    "dialogues 2/3",
-    "writing models 1/2",
-    "taught words 77/120",
-    "listening passages 0/3",
-    "culture tasks 1/2",
-    "register tasks 1/2"
-   ],
-   "C1": [
-    "units 4/6",
-    "grammar topics 4/8",
-    "grammar drills 15/24",
-    "writing models 1/2",
-    "taught words 47/120",
-    "listening passages 0/3",
-    "culture tasks 1/2",
-    "register tasks 1/2"
+    "grammar topics 7/8"
    ]
   }
  },
@@ -891,7 +840,7 @@
   "A1 writing": 233
  },
  "storageMB": {
-  "appData": 1369,
+  "appData": 1364,
   "recordings": 516,
   "ceiling": 200000
  },

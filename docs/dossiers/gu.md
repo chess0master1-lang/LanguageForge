@@ -21,8 +21,8 @@ Authored units by level: A1 9, A2 14, B1 8, B2 9, C1 12, C2 0; 561 units and 509
 
 | Level | Units | Grammar (drills) | Dialogues | Texts | Writing models | Taught words | Recordings | Culture (shown tasks) | Register (shown tasks) | Exam sections |
 |---|---:|---:|---:|---:|---:|---:|---|---|---|---|
-| A1 | 9 | 57 (322) | 3 | 2 | 2 | 243 | 0 + 39 dictation (estimated bands) | 4 (3) | neutral | reading, listening, writing, speaking, grammar, culture |
-| A2 | 14 | 65 (360) | 6 | 3 | 2 | 232 | 0 + 40 dictation (estimated bands) | 7 (3) | 4 (2) | reading, listening, writing, speaking, grammar, pronunciation, culture, register |
+| A1 | 9 | 58 (328) | 3 | 2 | 2 | 243 | 0 + 39 dictation (estimated bands) | 4 (3) | neutral | reading, listening, writing, speaking, grammar, culture |
+| A2 | 14 | 64 (354) | 6 | 3 | 2 | 232 | 0 + 40 dictation (estimated bands) | 7 (3) | 4 (2) | reading, listening, writing, speaking, grammar, pronunciation, culture, register |
 | B1 | 8 | 8 (36) | 7 | 41 | 2 | 168 | 0 + 18 FLEURS + 38 dictation (estimated bands) | 11 (3) | 7 (5) | reading, listening, writing, speaking, listening comprehension, comprehension, grammar, pronunciation, culture, register |
 | B2 | 9 | 9 (39) | 8 | 214 | 2 | 140 | 0 + 24 FLEURS + 15 dictation (estimated bands) | 6 (3) | 6 (4) | reading, listening, writing, speaking, listening comprehension, comprehension, grammar, pronunciation, culture, register |
 | C1 | 12 | 12 (48) | 9 | 196 | 3 | 145 | 0 + 18 FLEURS + 15 dictation (estimated bands) | 14 (3) | 6 (3) | reading, listening, writing, speaking, listening comprehension, comprehension, pronunciation, culture, register |

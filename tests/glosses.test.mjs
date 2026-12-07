@@ -32,3 +32,14 @@ test('no core-word list opens a word with an obscenity or a slur (scripts/vocab/
     for (const w of words(e.id)) if (/^(to )?(fuck|cunt|twat|nigger|faggot|motherfuck|shit\b|whore|slut)/i.test(w[1] || '')) off.push(`${e.id} ${w[0]}: ${w[1]}`);
   assert.deepEqual(off, []);
 });
+
+test('no course holds another language’s words (the extractor once took the first lang_code in a Wiktionary line); Mandarin is in simplified characters', () => {
+  const heads = id => new Set(words(id).map(w => w[0]));
+  for (const [id, w] of [['ht', 'agir'], ['ht', 'rire'], ['mi', 'dot'], ['sw', 'andala'], ['vi', 'malin'], ['ga', 'messe']]) assert.ok(!heads(id).has(w), `${id} ${w}`);
+  for (const id of ['ht', 'mi', 'vi', 'zh']) assert.ok(!readdirSync(new URL('data/paradigms/', root)).includes(`${id}.json`), `${id} has no inflection tables of its own`);
+  const trad = /[們說這個來時會對學國發經現過還進開關問間長東車馬見買賣讓請謝誰課語話讀書寫電腦飯館錢點嗎歡樂聽覺愛裡裏妳]/;
+  assert.deepEqual([...heads('zh')].filter(w => trad.test(w)), []);
+  assert.deepEqual(JSON.parse(readFileSync(new URL('data/packs/cmn.json', root), 'utf8')).s.filter(r => trad.test(r[1])).map(r => r[1]), []);
+  const said = new Map(JSON.parse(readFileSync(new URL('data/pronunciation/zh.json', root), 'utf8')).units.flatMap(u => u.words).map(w => [w.w, w.ipa[0][1][0]]));
+  assert.equal(said.get('有'), 'pinyin yǒu'); assert.equal(said.get('说'), 'pinyin shuō');
+});

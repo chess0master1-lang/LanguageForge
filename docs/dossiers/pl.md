@@ -21,8 +21,8 @@ Authored units by level: A1 9, A2 15, B1 8, B2 11, C1 13, C2 5; 1071 units and 1
 
 | Level | Units | Grammar (drills) | Dialogues | Texts | Writing models | Taught words | Recordings | Culture (shown tasks) | Register (shown tasks) | Exam sections |
 |---|---:|---:|---:|---:|---:|---:|---|---|---|---|
-| A1 | 9 | 81 (467) | 6 | 2 | 2 | 235 | 648 | 5 (3) | neutral | reading, listening, writing, speaking, grammar, culture |
-| A2 | 15 | 43 (228) | 5 | 3 | 3 | 243 | 888 | 5 (3) | 5 (3) | reading, listening, writing, speaking, grammar, pronunciation, culture, register |
+| A1 | 9 | 77 (444) | 6 | 2 | 2 | 235 | 648 | 5 (3) | neutral | reading, listening, writing, speaking, grammar, culture |
+| A2 | 15 | 47 (252) | 5 | 3 | 3 | 243 | 888 | 5 (3) | 5 (3) | reading, listening, writing, speaking, grammar, pronunciation, culture, register |
 | B1 | 8 | 8 (41) | 7 | 50 | 2 | 157 | 786 + 18 FLEURS | 11 (3) | 6 (2) | reading, listening, writing, speaking, listening comprehension, comprehension, grammar, pronunciation, culture, register |
 | B2 | 11 | 11 (52) | 8 | 198 | 3 | 127 | 594 + 24 FLEURS | 6 (2) | 2 (2) | reading, listening, writing, speaking, listening comprehension, comprehension, grammar, pronunciation, culture, register |
 | C1 | 13 | 13 (59) | 9 | 211 | 3 | 137 | 538 + 18 FLEURS | 8 (3) | 10 (3) | reading, listening, writing, speaking, listening comprehension, comprehension, grammar, pronunciation, culture, register |

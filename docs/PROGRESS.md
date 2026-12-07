@@ -4,6 +4,18 @@ _Last updated: 2026-12-03_
 
 This document records what is built, what is verified, what is limited, and what comes next. It is deliberately candid: nothing listed as "done" is a placeholder.
 
+## 2026-12-07 — other languages' words taken out of the core data
+
+- The Wiktionary extractors read the first lang_code in a line, which can belong to a descendant or translation: French “agir” was a Haitian Creole
+  core word, Japanese 日曜 meant “bright, well lit”, Māori drilled English verbs. Fixed in extract_language.py and extract_forms.py.
+  scripts/vocab/fix_leaks.py removed 11,317 words and corrected 476 meanings in 237 languages (words met in sentences reviewed one by one:
+  scripts/vocab/authored/leaks.tsv, awaiting native-speaker review), then their dictionary rows and topic words.
+- Forms units rebuilt: 201 languages (248 before; 48 had only other languages' tables, English is new); common words the bug had hidden are back (dar, boire, hän).
+- Mandarin pack, core words, dictionary, topics and two course blocks are in simplified characters (scripts/tatoeba/simplify_cmn.py); the Sounds
+  units pair each IPA with the word's own pinyin (scripts/vocab/ipa_zh.py; 有 had been given as yòu).
+- Closing depth blocks and culture units for Slovenian and Irish.
+- Found, being repaired: the German core words hold almost no nouns (the builder took capitalised words for names).
+
 ## 2026-12-06 (evening) — storybooks, recorded passages, Phase II depth
 
 - Storybook packs (Pratham Books, African Storybook; CC BY or public domain, never NC) for ta ml kn fa ur ko tl: each sentence pair was read
@@ -40,7 +52,7 @@ This document records what is built, what is verified, what is limited, and what
 
 ## 2026-12-06 — closing depth blocks; Arabic and Chinese listening; honest clip grading
 
-- arb es fr it pt gl de lb nl af sv nb da is ca ru uk pl cs hy fa ur bn gu mr ne ta te kn ml ha tr fi hu zh yue my ja ko vi th jv tl sw xh now meet every quantity in docs/DEPTH.md at A1–C1 (none did before). Quantity only: the content is
+- arb es fr it pt gl de lb nl af sv nb da is ca ru uk pl cs sl hy fa ur bn gu mr ne ta te kn ml ha tr fi hu zh yue my ja ko th jv tl sw xh now meet every quantity in docs/DEPTH.md at A1–C1 (none did before). Quantity only: the content is
   authored, corpus-attested and awaiting native-speaker review.
 - Arabic pack from SLR46 (107 hand-selected clips, A1–B1) and Chinese B1 pack from AISHELL-3 (39 clips), both Apache-2.0:
   arb and zh are structurally complete.

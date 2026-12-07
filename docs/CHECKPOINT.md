@@ -1,7 +1,7 @@
 # Continuation checkpoint
 
 Latest (7 Dec 2026): listening packs sw ha ga sl, depth blocks and culture units gu xh te sw ha, and full-length writing models are in. Every complete language now has full-length
-writing models (models.mjs; never lower a B1+ prompt's word figure). Next: data/packs/cmn.json is half traditional characters in a simplified course (the course blocks are converted). Then depth blocks for ga and sl.
+writing models (models.mjs; never lower a B1+ prompt's word figure). Wrong-language words removed from 237 core-word lists (PROGRESS, 7 Dec; raw Wiktionary in LanguageForge-downloads/kaikki, extracts in LanguageForge-data/kaikki and /forms). Next: German core words lack nouns, Luxembourgish nouns are lower case. Depth blocks for ga and sl are in.
 Reviewed corrections to Tatoeba packs: scripts/tatoeba/fix_pack.py with fixes/<code>.json (guj done).
 
 Resume here (6 Dec 2026, night, Phase II): state in numbers is data/progress.json (scripts/report/progress.mjs, run by refresh.mjs).
@@ -73,7 +73,7 @@ zh THCHS-30 yields only 28 distinct sentences (6 B1), pack not shipped, zh B1 li
 ## Omega state (6 December 2026)
 
 - Depth closing blocks (`brief.mjs <id> S/omega/<id> --close`, then attest --install --block auto):
-  arb es fr it pt gl de lb nl af sv nb da is ca ru uk pl cs hy fa ur bn gu mr ne ta te kn ml ha tr fi hu zh yue my ja ko vi th jv tl sw xh meet every depth quantity A1–C1. All 23 complete courses have closing blocks; next: languages missing only listening cells. FLEURS packs of
+  arb es fr it pt gl de lb nl af sv nb da is ca ru uk pl cs sl hy fa ur bn gu mr ne ta te kn ml ha tr fi hu zh yue my ja ko th jv tl sw xh meet every depth quantity A1–C1. All 23 complete courses have closing blocks; next: languages missing only listening cells. FLEURS packs of
   ca mr my ja zh arb now have 80 clips (C1 recordings 18 → 24).
 - Clip grading fixed (`bands.py` gradable, `build_openslr.py` usable_clip): beginner-length clips no longer count as B1+;
   `regrade.py` applied to all packs. Nepali SLR54 was clipped fragments, so ne was never truly complete; rebuilt from SLR43.
