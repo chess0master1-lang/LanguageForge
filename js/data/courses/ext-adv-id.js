@@ -745,7 +745,7 @@ export const EXT_ADV_ID = advBlock('id', 30, [
     "akhirnya"
    ],
    "model": [
-    "Aku menikah saat berusia 19 tahun. Kemudian kami pindah ke Paris. Di Paris aku harus bekerja. Aku sudah menunggu sejak pukul enam dan masih belum mendapat giliran. Akhirnya, aku mendapat pekerjaan.",
+    "Aku menikah saat berusia 19 tahun. Pada tahun 2015, kami pindah ke Paris. Ketika kami tiba, kami tidak punya teman dan aku belum bisa berbahasa Prancis. Suamiku mulai bekerja di sebuah restoran, lalu aku juga mencari pekerjaan. Suatu hari, aku pergi ke sebuah kantor untuk melamar kerja. Aku sudah menunggu sejak pukul enam pagi, tetapi pada pukul sebelas aku masih belum mendapat giliran. Aku lapar, capek, dan ingin pulang. Kemudian seorang perempuan tua duduk di sebelahku dan memberiku roti. Kami berbicara pelan-pelan, dan ternyata dia punya toko buku. Akhirnya, aku mendapat pekerjaan di tokonya.",
     "It orders events with saat, kemudian and akhirnya, and uses sejak with masih belum for a wait, without any past-tense verb."
    ]
   }
@@ -1225,8 +1225,8 @@ export const EXT_ADV_ID = advBlock('id', 30, [
     "berarti"
    ],
    "model": [
-    "Peradaban merupakan sebuah kebudayaan tunggal yang dijalankan bersama oleh sekelompok orang yang hidup dan bekerja bersama, sebagai masyarakat. Kata peradaban berasal dari Bahasa Latin civilis, yang berarti sipil. Kata itu berkaitan dengan Bahasa Latin civis, yang artinya warga negara, dan civitas, artinya kota atau kota-negara. Peradaban bukanlah sebuah kota tetapi lebih merupakan sebuah masyarakat.",
-    "It classes the term with merupakan and a yang-clause, gives a layered etymology, and ends with a bukanlah … tetapi lebih merupakan contrast."
+    "Peradaban merupakan sebuah kebudayaan yang dijalankan bersama oleh sekelompok besar orang yang hidup dan bekerja bersama sebagai masyarakat. Istilah ini biasanya digunakan untuk masyarakat yang memiliki kota, pemerintahan, dan pembagian kerja. Kata peradaban dibentuk dari kata adab, yang berasal dari bahasa Arab dan berarti kesopanan atau tata krama. Dalam bahasa Inggris, istilah yang sepadan adalah civilization. Kata tersebut berasal dari kata Latin civilis, yang berarti sipil. Kata civilis berkaitan dengan civis, yang artinya warga negara, dan civitas, yang artinya kota atau negara kota. Meskipun kedua istilah itu memiliki asal kata yang berbeda, keduanya mengacu pada kehidupan bersama yang teratur. Peradaban bukanlah sebuah kota, tetapi lebih merupakan sebuah masyarakat. Dengan demikian, sebuah kota dapat hancur, sedangkan peradabannya masih bertahan di tempat lain.",
+    "It classes the term with merupakan and a yang-clause, gives the origin of the Indonesian word and of its English equivalent separately, and closes with a bukanlah … tetapi lebih merupakan contrast."
    ]
   }
  },

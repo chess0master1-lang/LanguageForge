@@ -206,15 +206,15 @@ export const EXT_ADV_SR_2 = advBlock('sr', 36, [
    ]
   },
   "writing": {
-   "prompt": "Write four to six short sentences about what you do not see, do not know and never do. Use ne, niko, nikad and ništa as in the unit. Aim for 80 to 150 words if you can add your own attested sentences.",
+   "prompt": "Write 5–6 short sentences about what you do not see, do not know and never do. Use ne, niko, nikad and ništa as in the unit.",
    "sub": "A good answer puts ne before every verb and uses at least one of niko, nikad or ništa with it.",
    "use": [
     "niko",
     "ništa"
    ],
    "model": [
-    "Nisam bogata. Ne vidim ništa. Ništa nisam video. Niko me ne zna u Bostonu. Nikad ne reci nikad. Ne znam skoro ništa o tebi.",
-    "The model puts ne or nisam before every verb and combines it with niko, ništa and nikad."
+    "Nisam bogata. Ne znam nikoga u ovom gradu. Niko me ne zove. Ništa ne vidim bez svetla. Nikad ne pijem kafu. Ne znam skoro ništa o tebi.",
+    "The model puts ne or nisam before every verb and combines it with niko, nikoga, ništa and nikad."
    ]
   }
  },
@@ -895,15 +895,15 @@ export const EXT_ADV_SR_2 = advBlock('sr', 36, [
    ]
   },
   "writing": {
-   "prompt": "Write four to six sentences about something that has just happened and something that finally happened. Use upravo, konačno and nikada više. Aim for 80 to 150 words if you can add your own attested sentences.",
+   "prompt": "Write 120–150 words about something that has just happened and something that finally happened. Use upravo, konačno and nikada više.",
    "sub": "A good answer uses upravo for a very recent event and konačno for a long-awaited one.",
    "use": [
     "konačno",
     "nikada"
    ],
    "model": [
-    "Upravo smo večerali. Konačno je zaspala. Tom se konačno složio da otkrije tajnu Meri. Upravo sam mislio na tebe. Nikada je više neću videti.",
-    "The model marks the recent event with upravo, the long-awaited one with konačno and ends with nikada više."
+    "Upravo smo večerali i u kući je konačno tišina. Ćerka je zaspala pre pet minuta, posle tri priče i dve čaše vode. Muž pere sudove, a ja sedim za stolom i pišem ti ovo pismo. Imam lepu vest: konačno sam našla posao! Tražila sam ga skoro godinu dana i već sam mislila da nikada neću uspeti. Jutros me je pozvala direktorka jedne male škole i rekla da mogu da počnem u ponedeljak. Upravo sam htela da odustanem kada je zazvonio telefon. Odmah sam pozvala majku, koja je plakala od sreće. Predavaću francuski, baš ono što sam oduvek želela. Znaš koliko sam se plašila razgovora za posao. E pa, nikada više neću reći da nemam sreće. Sada me čeka drugi problem: nemam šta da obučem! Dođi u subotu da zajedno idemo u kupovinu.",
+    "The model marks very recent events with upravo, the long-awaited ones with konačno, and turns nikada više into a promise. It is a letter to a close friend, so ti is used throughout."
    ]
   }
  }

@@ -10,7 +10,7 @@ const pct = (n, d) => `${Math.round((100 * n) / d)}%`;
 /** One “which syllable is stressed?” drill from a stored row [word, shown IPA, syllables, stressed, full IPA, gloss]. */
 export function stressDrill([w, shown, n, s, full, g]) {
   return { p: `${w} /${shown}/ (${n} syllables${g ? `, “${g}”` : ''}): which syllable carries the main stress? Type its number, 1 = first.`,
-    a: [String(s), `${s}${SUF(s)}`, ORD[s] || String(s)], x: `${w} /${full}/: the main stress (ˈ) is on the ${ORD[s] || `${s}${SUF(s)}`} syllable of ${n}, as English Wiktionary transcribes it.` };
+    a: [String(s), `${s}${SUF(s)}`, ORD[s] || String(s)], x: `${w} /${full}/: the main stress (${full.includes('ˈ') ? 'ˈ' : 'the vowel with the accent mark: ˆ falling, ˇ rising'}) is on the ${ORD[s] || `${s}${SUF(s)}`} syllable of ${n}, as English Wiktionary transcribes it.` };
 }
 
 const GENERAL = [
@@ -26,6 +26,7 @@ function stressParagraphs(d) {
   const out = [`**What the data shows for ${d.name}** (computed, not a rule): of ${N} frequent ${d.name} words of two or more syllables whose English Wiktionary transcription marks one main stress, ${st[1]} (${pct(st[1], N)}) are stressed on the first syllable, ${st[2]} (${pct(st[2], N)}) on the second, ${st[3]} (${pct(st[3], N)}) on the third and ${st['4+']} (${pct(st['4+'], N)}) later. Counted from the end: last syllable ${pct(en.final, N)}, second-to-last ${pct(en.penultimate, N)}, third-to-last ${pct(en.antepenultimate, N)}, earlier ${pct(en.earlier, N)}.`];
   const dom = { first: 'the first syllable', second: 'the second syllable', final: 'the last syllable', penultimate: 'the second-to-last syllable', antepenultimate: 'the third-to-last syllable' }[s.dominant.position];
   out.push(`The most frequent position in this sample is ${dom} (${pct(s.dominant.n, N)}). ${s.dominant.share >= 0.95 ? 'Almost every analysed word follows it.' : 'Many words do not, so learn each word with its stress.'}`);
+  if (s.pitch) out.push('In these transcriptions the accent is written on the stressed vowel and not with ˈ: ˆ (as in û) for a falling accent, ˇ (as in ǔ) for a rising one; ː marks a long vowel.');
   if (s.examples.length) out.push(`Examples: ${s.examples.map(([w, ipa]) => `**${w}** ${ipa}`).join(', ')}.`);
   if (s.exceptions.length) out.push(`Words stressed elsewhere: ${s.exceptions.map(([w, ipa]) => `**${w}** ${ipa}`).join(', ')}.`);
   return out;

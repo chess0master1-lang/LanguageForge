@@ -1,4 +1,741 @@
 # id: very common words whose dictionary glosses lead with a rare or grammatical-description sense. Authored for
 # LanguageForge, awaiting native-speaker review. These replace the dictionary entries for the listed words only.
 di	prep	at, in, on
-bisa	verb	can, be able to; also venom
+bisa	verb	can, be able to; venom
+aku	pron	I, me, my (familiar)
+dia	pron	he, she; him, her
+saya	pron	I, me, my (neutral or polite)
+untuk	prep	for; to, in order to
+kamu	pron	you, your (singular, familiar)
+adalah	verb	is, are (links two nouns)
+ke	prep	to (a place)
+pada	prep	on, at, in (time or formal); to
+mereka	pron	they, them, their
+dalam	prep	in, inside; deep
+apa	pron	what; (opens a yes/no question)
+tahun	noun	year
+bahasa	noun	language
+kita	pron	we, us, our (including the person spoken to)
+kami	pron	we, us, our (not including the person spoken to)
+ingin	verb	to want, to wish
+telah	adv	already, have/has done (formal; marks a completed action)
+harus	adv	must, have to
+tahu	verb	to know; tofu
+hari	noun	day
+saat	noun	moment, time; when, during
+menjadi	verb	to become, to be (from jadi)
+dapat	verb	can, be able to; to get
+seperti	prep	like, as
+oleh	prep	by (shows who does a passive action)
+sebuah	det	a, an, one (for things)
+suka	verb	to like; to often do
+beberapa	det	some, several, a few
+seorang	det	a, an, one (for people)
+hal	noun	thing, matter
+kota	noun	city, town
+ia	pron	he, she, it
+mana	pron	which; where (in di mana, ke mana)
+hanya	adv	only, just
+pernah	adv	ever, once (have done before)
+sini	pron	here (di sini: here, in this place)
+melihat	verb	to see, to look at (from lihat)
+waktu	noun	time; when
+atas	prep	on, upon; for; top, upper part
+lagi	adv	again; more; (informal) in the middle of doing
+sama	adj	same; (informal) with
+lalu	conj	then, and then; past, ago (yang lalu)
+tinggal	verb	to live, to stay; to remain
+secara	adv	in a ... way, -ly (forms adverbs)
+saja	adv	just, only
+salah	adj	wrong, mistaken; salah satu: one of
+bulan	noun	month; moon
+para	particle	(marks a group of people as plural: para siswa, the students)
+jam	noun	hour; o'clock; clock, watch
+mobil	noun	car
+sendiri	adv	alone, by oneself; own; self
+buku	noun	book
+membuat	verb	to make, to create (from buat)
+tidur	verb	to sleep
+malam	noun	night, evening
+tentang	prep	about, concerning
+perlu	verb	to need; necessary
+bagian	noun	part, section, share
+mulai	verb	to begin, to start; starting from
+hidup	verb	to live, to be alive; life
+berada	verb	to be (somewhere), to be located
+kali	noun	time, occasion (dua kali: twice); times (x)
+musim	noun	season
+sekali	adv	very (after an adjective); once
+sampai	prep	until, up to; to arrive
+jalan	noun	street, road, way
+terjadi	verb	to happen, to occur
+tak	adv	not (short form of tidak)
+kata	noun	word
+hingga	prep	until, up to
+bermain	verb	to play
+selalu	adv	always
+digunakan	verb	to be used (passive of menggunakan, from guna)
+masuk	verb	to enter, to come in, to go in
+lakukan	verb	to do (base form of melakukan)
+ibu	noun	mother; Mrs, ma'am
+laut	noun	sea
+antara	prep	between, among
+tapi	conj	but (short form of tetapi)
+sana	pron	there, over there (di sana)
+berbeda	adj	different, to differ (from beda)
+lama	adj	long (of time); old, former
+diri	noun	self, oneself
+orang-orang	noun	people (plural of orang)
+tua	adj	old (of living things); dark (of colours)
+manusia	noun	human being, person; mankind
+utama	adj	main, principal
+depan	noun	front (di depan: in front of); next, coming
+berkata	verb	to say (from kata)
+penting	adj	important
+pulau	noun	island
+sungai	noun	river
+cepat	adj	fast, quick; quickly
+serta	conj	and, as well as
+tetap	adv	still, remain, keep on; fixed, permanent
+boleh	verb	may, be allowed to
+bumi	noun	the Earth; ground
+kapal	noun	ship, boat
+ulang	verb	to repeat; again, re- (ulang tahun: birthday)
+kemudian	adv	then, after that, later
+memberikan	verb	to give (from beri)
+sepanjang	prep	along, throughout
+jadi	conj	so, therefore; to become, to be
+menunggu	verb	to wait, to wait for (from tunggu)
+pagi	noun	morning
+perang	noun	war
+mari	intj	let's; come on, please
+puluh	num	tens (dua puluh: twenty)
+kucing	noun	cat
+perempuan	noun	woman, female
+mengambil	verb	to take, to fetch (from ambil)
+terbesar	adj	biggest, largest (from besar)
+mencoba	verb	to try (from coba)
+masa	noun	time, period, era
+benar	adj	true, right, correct
+seharusnya	adv	should, ought to (from harus)
+menarik	adj	interesting, attractive; to pull (from tarik)
+kaki	noun	foot, leg
+kedua	num	second (2nd); both
+sebelumnya	adv	before, previously
+termasuk	verb	including; to be included (from masuk)
+abad	noun	century
+mati	verb	to die; dead; off (of power, lights)
+minggu	noun	week; Minggu: Sunday
+taman	noun	park, garden
+memberi	verb	to give (from beri)
+berhenti	verb	to stop, to quit (from henti)
+rasa	noun	taste; feeling, sense
+akibat	noun	result, consequence; as a result of
+disebut	verb	to be called, to be mentioned (from sebut)
+meninggal	verb	to die, to pass away (from tinggal)
+berjalan	verb	to walk; to run, to go (from jalan)
+tepat	adj	exact, precise, right; exactly
+seseorang	pron	someone, somebody
+film	noun	film, movie
+sulit	adj	difficult, hard
+umum	adj	general, common; public
+selamat	intj	congratulations; (in greetings: selamat pagi); safe
+mendapatkan	verb	to get, to obtain (from dapat)
+perusahaan	noun	company, firm
+sistem	noun	system
+pulang	verb	to go home, to come home
+biasa	adj	usual, ordinary; used to
+pria	noun	man, male
+membawa	verb	to bring, to carry, to take (from bawa)
+ditemukan	verb	to be found, to be discovered (passive of menemukan)
+tim	noun	team
+budaya	noun	culture
+akhirnya	adv	finally, in the end
+teman	noun	friend
+menit	noun	minute
+suara	noun	voice, sound; vote
+panjang	adj	long; length
+begitu	adv	like that, so; as soon as
+kecelakaan	noun	accident
+kelas	noun	class; classroom
+guru	noun	teacher
+pohon	noun	tree
+tiba	verb	to arrive
+duduk	verb	to sit, to sit down
+kalimat	noun	sentence
+situs	noun	site, website
+melalui	prep	through, via; to pass through (from lalu)
+mata	noun	eye
+kasih	noun	love, affection; (informal) to give; terima kasih: thank you
+seekor	det	a, an, one (for animals; from ekor, tail)
+mencari	verb	to look for, to search for (from cari)
+terakhir	adj	last, final; latest
+walau	conj	although, even though
+bilang	verb	to say, to tell (informal)
+meminta	verb	to ask for, to request (from minta)
+laki-laki	noun	man, male, boy
+jatuh	verb	to fall
+mendapat	verb	to get, to receive (from dapat)
+es	noun	ice
+lihat	verb	to see, to look (base form of melihat)
+pikir	verb	to think (base form of berpikir)
+mendengar	verb	to hear (from dengar)
+memahami	verb	to understand (from paham)
+jumlah	noun	number, amount, total
+satu-satunya	adj	the only, the only one
+badai	noun	storm
+siang	noun	daytime, midday, early afternoon
+terus	adv	keep on, continuously; straight on; (informal) then
+toko	noun	shop, store
+dimulai	verb	to be started, to begin (passive of memulai, from mulai)
+lahir	verb	to be born
+dilakukan	verb	to be done, to be carried out (passive of melakukan)
+naik	verb	to go up, to climb; to ride, to go by (a vehicle)
+dikenal	verb	to be known (passive, from kenal)
+mampu	verb	able, capable; can afford
+acara	noun	event; programme, show
+suatu	det	a, a certain, some
+mil	noun	mile
+sisi	noun	side
+lokasi	noun	location
+butuh	verb	to need
+komputer	noun	computer
+apa-apa	pron	anything, (with a negative) nothing; something
+katakan	verb	to say, to tell (base form of mengatakan)
+hotel	noun	hotel
+berlangsung	verb	to take place, to go on, to last
+sejumlah	det	a number of, some
+penyakit	noun	disease, illness
+area	noun	area
+berarti	verb	to mean; meaningful (from arti)
+terima	verb	to receive, to accept; terima kasih: thank you
+ayah	noun	father
+terbang	verb	to fly
+segera	adv	soon, immediately
+telepon	noun	telephone, phone call
+memakan	verb	to eat; to take up, to consume (from makan)
+mempunyai	verb	to have, to own (from punya)
+menuju	verb	to head for, to go towards (from tuju)
+lintas	verb	to cross, to pass; lalu lintas: traffic
+penuh	adj	full
+akhir	noun	end
+kebanyakan	adv	most, mostly; (informal) too much (from banyak)
+menyebabkan	verb	to cause (from sebab)
+pusat	noun	centre, middle
+per	prep	per, each
+warga	noun	citizen, resident, member
+barang	noun	thing, item, goods
+menerima	verb	to receive, to accept (from terima)
+milik	noun	property, possession; belonging to
+turun	verb	to go down, to get off; to fall, to drop
+mengetahui	verb	to know, to find out (from tahu)
+bola	noun	ball
+terletak	verb	to be located, situated (from letak)
+alam	noun	nature; world, realm
+sejarah	noun	history
+cahaya	noun	light, glow
+kasus	noun	case
+siswa	noun	pupil, student
+bintang	noun	star
+surat	noun	letter; document
+jelas	adj	clear, obvious; clearly
+kehilangan	verb	to lose; loss (from hilang)
+berdiri	verb	to stand, to stand up
+hukum	noun	law
+anggota	noun	member
+indah	adj	beautiful
+bunga	noun	flower; interest (on money)
+berwarna	verb	to be coloured, to have a colour (from warna)
+sebaiknya	adv	had better, it is best to, should (from baik)
+menyelesaikan	verb	to finish, to complete; to solve (from selesai)
+menonton	verb	to watch (TV, a film, a show)
+maka	conj	so, therefore, then
+menawarkan	verb	to offer (from tawar)
+bicara	verb	to speak, to talk
+berhasil	verb	to succeed, to manage to (from hasil)
+kaya	adj	rich, wealthy
+kurang	adv	less, not enough, not very
+halaman	noun	page; yard
+tanah	noun	land, ground, soil
+pemain	noun	player (from main)
+kondisi	noun	condition, state
+kuil	noun	temple, shrine
+proses	noun	process
+mengerti	verb	to understand
+pasti	adv	surely, must be; certain, sure
+berat	adj	heavy; serious, hard; weight
+semuanya	pron	all of it, all of them, everyone, everything
+nanti	adv	later
+api	noun	fire
+pertandingan	noun	match, game, contest
+batu	noun	stone, rock
+bus	noun	bus
+daerah	noun	area, region
+populasi	noun	population
+menurut	prep	according to; to obey
+kecepatan	noun	speed (from cepat)
+apel	noun	apple; roll call, assembly
+dulu	adv	in the past, formerly; first (before doing something else)
+gelap	adj	dark
+membunuh	verb	to kill (from bunuh)
+menikah	verb	to marry, to get married
+yakin	adj	sure, convinced
+video	noun	video
+mengenai	prep	about, concerning; to hit, to touch (from kena)
+muncul	verb	to appear, to emerge
+gambar	noun	picture, drawing, image
+harga	noun	price
+penduduk	noun	inhabitant, resident; population
+terdapat	verb	there is, there are; to be found (from dapat)
+biaya	noun	cost, fee
+tambahan	noun	addition, extra; additional
+atom	noun	atom
+meninggalkan	verb	to leave, to leave behind (from tinggal)
+menyukai	verb	to like (from suka)
+berpikir	verb	to think (from pikir)
+kesehatan	noun	health (from sehat)
+sesuai	adj	suitable, in accordance (sesuai dengan: according to)
+ekonomi	noun	economy; economics; economic
+informasi	noun	information
+jarang	adv	rarely, seldom
+hasil	noun	result, outcome; product
+asal	noun	origin, from; provided that, as long as
+memperoleh	verb	to obtain, to get (from oleh)
+kelompok	noun	group
+demi	prep	for the sake of; by (satu demi satu: one by one)
+daya	noun	power, capacity
+energi	noun	energy
+populer	adj	popular
+pasukan	noun	troops, force
+bahagia	adj	happy
+warna	noun	colour
+memutuskan	verb	to decide; to break off, to cut (from putus)
+berangkat	verb	to leave, to depart, to set off
+hati	noun	heart (feelings); liver
+setuju	verb	to agree
+bank	noun	bank
+belakang	noun	back, rear (di belakang: behind)
+mengikuti	verb	to follow; to take part in (from ikut)
+nomor	noun	number
+terdiri	verb	to consist (terdiri dari: to consist of)
+asli	adj	original, genuine; native
+melewati	verb	to pass, to go through, to cross (from lewat)
+menyatakan	verb	to state, to declare (from nyata)
+dibuat	verb	to be made (passive of membuat, from buat)
+visa	noun	visa
+bentuk	noun	form, shape
+tingkat	noun	level, degree; floor, storey
+apabila	conj	if, when (formal)
+terutama	adv	especially, mainly
+roti	noun	bread
+selesai	adj	finished, done, over
+berlari	verb	to run (from lari)
+asing	adj	foreign, strange, unfamiliar
+berikan	verb	to give (base form of memberikan, from beri)
+pesta	noun	party, celebration
+kuda	noun	horse
+bila	conj	if, when
+menghabiskan	verb	to spend; to finish, to use up (from habis)
+olahraga	noun	sport, exercise
+kartu	noun	card
+aman	adj	safe, secure
+bulu	noun	feather, fur, body hair; bulu tangkis: badminton
+usia	noun	age
+televisi	noun	television
+pengetahuan	noun	knowledge (from tahu)
+angkasa	noun	sky; luar angkasa: outer space
+langsung	adv	directly, straight away; live (broadcast)
+persen	noun	percent
+standar	noun	standard
+tadi	adv	just now, earlier (today)
+kan	particle	right?, you know (informal; from bukan)
+memasak	verb	to cook (from masak)
+keras	adj	hard; loud; harsh
+buka	verb	to open; open (base form of membuka)
+siap	adj	ready
+hangat	adj	warm
+gas	noun	gas; accelerator
+presiden	noun	president
+bergabung	verb	to join (from gabung)
+semakin	adv	more and more, increasingly
+cocok	adj	suitable, matching
+dahulu	adv	in the past, formerly; first (terlebih dahulu)
+bahan	noun	material, ingredient
+tubuh	noun	body
+masyarakat	noun	society, community, the public
+dokumen	noun	document
+rendah	adj	low
+negara-negara	noun	countries (plural of negara)
+lingkungan	noun	environment; neighbourhood
+menjawab	verb	to answer (from jawab)
+menelepon	verb	to phone, to call (from telepon)
+cerita	noun	story
+terluka	adj	injured, wounded, hurt (from luka)
+tentara	noun	soldier; army
+sebelah	noun	side (di sebelah: beside, next to)
+masing-masing	pron	each, respectively
+seni	noun	art
+pilihan	noun	choice, option (from pilih)
+dasar	noun	base, basis, bottom; (informal insult opener) you ...!
+ribuan	num	thousands (from ribu)
+nyaman	adj	comfortable
+membangun	verb	to build (from bangun)
+berdasarkan	prep	based on (from dasar)
+tangan	noun	hand, arm
+sekolah	noun	school
+tata	noun	order, system (tata bahasa: grammar; Tata Surya: Solar System)
+izin	noun	permission; permit, licence
+ilmiah	adj	scientific
+otak	noun	brain
+sumber	noun	source (sumber daya: resource)
+menghasilkan	verb	to produce, to yield, to earn (from hasil)
+dianggap	verb	to be considered, to be regarded (passive of menganggap)
+lokal	adj	local
+sel	noun	cell
+sedangkan	conj	while, whereas
+piramida	noun	pyramid
+rapat	noun	meeting; close together, tight
+ikut	verb	to go along, to join in, to take part
+membuka	verb	to open (from buka)
+sepak	noun	kick; sepak bola: football (soccer)
+segala	det	all, every
+keadaan	noun	condition, situation, state (from ada)
+diketahui	verb	to be known (passive of mengetahui, from tahu)
+ruang	noun	room, space
+membayar	verb	to pay (from bayar)
+puncak	noun	peak, summit, top
+gempa	noun	earthquake (also gempa bumi)
+tuan	noun	Mr, sir; master, lord
+melawan	verb	to fight, to oppose; against (from lawan)
+suhu	noun	temperature
+raya	adj	great, grand (jalan raya: main road; hari raya: holy day)
+ahli	noun	expert
+lari	verb	to run, to run away
+arus	noun	current, flow
+pajak	noun	tax
+setempat	adj	local
+guna	noun	use, usefulness; in order to, for
+urutan	noun	order, sequence, rank (from urut)
+sibuk	adj	busy
+mendengarkan	verb	to listen to (from dengar)
+berbohong	verb	to lie, to tell a lie (from bohong)
+kebakaran	noun	fire (that burns buildings or forests; from bakar)
+tentu	adv	certainly, of course (tentu saja); certain
+daftar	noun	list; (informal) to register
+pindah	verb	to move (to another place)
+menjaga	verb	to look after, to guard, to keep (from jaga)
+basah	adj	wet
+bersih	adj	clean
+lepas	adj	loose, free, off (lepas landas: to take off)
+jawab	verb	to answer (tanggung jawab: responsibility)
+bebas	adj	free
+nilai	noun	value; mark, grade
+teori	noun	theory
+petugas	noun	officer, official, staff member
+ketiga	num	third (3rd)
+gaya	noun	style; force (physics)
+maskapai	noun	airline (maskapai penerbangan); company
+serangan	noun	attack (from serang)
+korban	noun	victim
+berkembang	verb	to develop, to grow (from kembang)
+materi	noun	material, subject matter; matter
+khususnya	adv	especially, in particular
+mengenal	verb	to know, to be acquainted with (from kenal)
+baca	verb	to read (base form of membaca)
+bernyanyi	verb	to sing (from nyanyi)
+beli	verb	to buy (base form of membeli)
+cantik	adj	pretty, beautiful
+agak	adv	rather, somewhat, a bit
+novel	noun	novel
+tas	noun	bag
+ujian	noun	exam, test
+museum	noun	museum
+ketakutan	adj	frightened, terrified; fear (from takut)
+murid	noun	pupil, student
+sungguh	adv	really, truly
+mengemudi	verb	to drive (from kemudi)
+pasar	noun	market
+pos	noun	post, mail (kantor pos: post office); guard post
+jembatan	noun	bridge
+meter	noun	metre (unit); meter (device)
+kematian	noun	death (from mati)
+alat	noun	tool, device, instrument
+zaman	noun	era, age, times
+bom	noun	bomb
+satelit	noun	satellite
+mendukung	verb	to support (from dukung)
+terlibat	verb	to be involved (from libat)
+pihak	noun	side, party (in a matter)
+positif	adj	positive
+gua	noun	cave; (informal, Jakarta) I, me
+cenderung	verb	to tend to; inclined
+membentuk	verb	to form, to shape (from bentuk)
+tertarik	adj	interested, attracted (from tarik)
+anggur	noun	grape; wine
+pak	noun	Mr, sir (short for bapak)
+sebentar	adv	for a moment, a short while
+akal	noun	mind, reason (masuk akal: to make sense)
+penyanyi	noun	singer (from nyanyi)
+kiri	adj	left
+menari	verb	to dance (from tari)
+beri	verb	to give (base form of memberi); berry
+kue	noun	cake, biscuit, pastry
+kira	verb	to think, to suppose, to guess
+adanya	noun	existence, the presence of (from ada)
+peraturan	noun	rule, regulation (from atur)
+ilmu	noun	knowledge, science
+pacar	noun	boyfriend, girlfriend
+jus	noun	juice
+kekuatan	noun	strength, power (from kuat)
+taksi	noun	taxi
+gereja	noun	church
+kejadian	noun	event, incident (from jadi)
+hak	noun	right, entitlement; heel (of a shoe)
+pemeriksaan	noun	examination, inspection, check (from periksa)
+mengatasi	verb	to overcome, to deal with (from atas)
+benua	noun	continent
+rusa	noun	deer
+mengeluarkan	verb	to take out, to give off, to issue (from keluar)
+operasi	noun	operation, surgery
+wisata	noun	tourism, trip, sightseeing
+spesies	noun	species
+perbatasan	noun	border, frontier (from batas)
+roda	noun	wheel
+ratus	num	hundreds (dua ratus: two hundred)
+luas	adj	wide, extensive; area
+menyediakan	verb	to provide, to supply (from sedia)
+perangkat	noun	device, set of equipment (perangkat lunak: software)
+saraf	noun	nerve
+kebijakan	noun	policy (from bijak)
+ialah	verb	is, are (links two nouns; formal)
+agen	noun	agent, agency
+rute	noun	route
+baju	noun	clothes; shirt, top
+menang	verb	to win
+bangun	verb	to wake up, to get up
+bodoh	adj	stupid, foolish
+teh	noun	tea
+mengingat	verb	to remember; considering (from ingat)
+hati-hati	adj	careful; be careful!
+lampu	noun	lamp, light
+semalam	adv	last night; one night
+dimakan	verb	to be eaten (passive of makan)
+tangga	noun	stairs, ladder
+keputusan	noun	decision (from putus)
+pemandangan	noun	view, scenery (from pandang)
+pekan	noun	week (akhir pekan: weekend)
+pengacara	noun	lawyer
+menyembunyikan	verb	to hide, to conceal (from sembunyi)
+sayang	noun	love, affection; dear, darling; what a pity
+berlaku	verb	to be valid, to apply
+memecahkan	verb	to break; to solve (from pecah)
+masakan	noun	cooking, dish, cuisine (from masak)
+terkena	verb	to be hit by, to be affected by, to catch (from kena)
+balik	verb	to turn, to go back; reverse side (di balik: behind)
+bea	noun	duty, tax (Bea dan Cukai: customs)
+bertahan	verb	to hold out, to survive, to last (from tahan)
+kanker	noun	cancer
+situasi	noun	situation
+aplikasi	noun	app, application
+diterima	verb	to be accepted, to be received (passive of menerima)
+bakar	verb	to burn, to grill; grilled (bahan bakar: fuel)
+mengakibatkan	verb	to cause, to result in (from akibat)
+benda	noun	thing, object
+hukuman	noun	punishment, sentence (from hukum)
+garis	noun	line
+kini	adv	now, at present
+grup	noun	group; band
+persegi	noun	square (persegi panjang: rectangle)
+kunjungan	noun	visit (from kunjung)
+angkatan	noun	force (angkatan laut: navy); year group, generation
+istilah	noun	term, expression
+sifat	noun	nature, character, quality
+pemerintahan	noun	government, administration (from perintah)
+mencakup	verb	to include, to cover (from cakup)
+kawasan	noun	area, region, zone
+terbentuk	verb	to be formed (from bentuk)
+dewa	noun	god, deity
+penelitian	noun	research, study (from teliti)
+pendakian	noun	climb, ascent, hike (from daki)
+tur	noun	tour
+mabuk	adj	drunk; sick from travelling (mabuk laut: seasick)
+memberitahu	verb	to tell, to inform (from beri tahu)
+minta	verb	to ask for, to request
+cokelat	noun	chocolate; brown
+malu	adj	ashamed, embarrassed, shy
+miskin	adj	poor
+pisang	noun	banana
+ditulis	verb	to be written (passive of menulis, from tulis)
+koran	noun	newspaper
+beruang	noun	bear (animal)
+bisnis	noun	business
+jeruk	noun	orange, citrus fruit
+tulis	verb	to write (base form of menulis)
+sehari	adv	a day, one day, per day
+melompat	verb	to jump (from lompat)
+lanjut	adj	further, advanced (lanjut usia: elderly)
+alamat	noun	address
+angka	noun	number, figure, digit
+pikiran	noun	thought, mind (from pikir)
+bersalah	adj	guilty (from salah)
+habis	adj	used up, finished, all gone
+politik	noun	politics; political
+kata-kata	noun	words (plural of kata)
+meletakkan	verb	to put, to place (from letak)
+diadakan	verb	to be held, to take place (passive, from ada)
+meminum	verb	to drink (from minum)
+teks	noun	text
+semacam	prep	a kind of, such as (from macam)
+tajam	adj	sharp
+bangsa	noun	nation, people
+memperlihatkan	verb	to show (from lihat)
+penemuan	noun	discovery, invention (from temu)
+pemimpin	noun	leader (from pimpin)
+kerajaan	noun	kingdom; royal (from raja)
+jalur	noun	lane, track, path, route
+derajat	noun	degree; rank, status
+dilihat	verb	to be seen, to be looked at (passive of melihat)
+tergantung	verb	to depend (on); hanging (from gantung)
+pendek	adj	short
+cedera	noun	injury; injured
+reguler	adj	regular
+selam	verb	to dive (kapal selam: submarine)
+rakyat	noun	the people, citizens
+menahan	verb	to hold back, to withstand; to detain (from tahan)
+undang-undang	noun	law, act
+media	noun	media (media sosial: social media)
+pribadi	adj	personal, private; person
+publik	noun	the public; public
+elemen	noun	element
+benci	verb	to hate
+berdua	adv	the two of, both together (from dua)
+menyenangkan	adj	pleasant, fun; to please (from senang)
+gadis	noun	girl, young woman
+berencana	verb	to plan (from rencana)
+jalanan	noun	street, road (from jalan)
+seminggu	adv	a week, one week, per week
+mengira	verb	to think, to suppose (often wrongly; from kira)
+kanan	adj	right (side)
+payung	noun	umbrella
+serigala	noun	wolf
+menangkap	verb	to catch, to arrest (from tangkap)
+mandi	verb	to bathe, to take a bath or shower
+berteriak	verb	to shout, to scream (from teriak)
+mengajar	verb	to teach (from ajar)
+permisi	intj	excuse me; permission
+lebar	adj	wide, broad; width
+bangga	adj	proud
+tugas	noun	task, duty, assignment
+jiwa	noun	soul, spirit; person (counting population)
+mematikan	verb	to turn off; to kill; deadly (from mati)
+kolam	noun	pond, pool (kolam renang: swimming pool)
+diberi	verb	to be given (passive of memberi, from beri)
+saudara	noun	brother or sister, relative; you (formal)
+hilang	verb	lost, missing; to disappear
+mengerjakan	verb	to do, to work on (from kerja)
+tahan	verb	to bear, to withstand; durable
+tulisan	noun	writing, something written (from tulis)
+tepi	noun	edge, side, bank
+sang	det	the (respectful or literary, before a person)
+dijadwalkan	verb	to be scheduled (passive, from jadwal)
+akar	noun	root
+menghemat	verb	to save, to economize (from hemat)
+meledak	verb	to explode (from ledak)
+aktif	adj	active
+mengajukan	verb	to submit, to put forward (from aju)
+pemilihan	noun	election, selection (from pilih)
+klub	noun	club
+mi	noun	noodles
+pasien	noun	patient (in medical care)
+ujung	noun	end, tip
+titik	noun	point, dot; full stop
+negatif	adj	negative
+nyata	adj	real; clear, evident
+terlepas	verb	to come loose (terlepas dari: regardless of; from lepas)
+galaksi	noun	galaxy
+teknik	noun	technique; engineering
+nuklir	adj	nuclear
+partai	noun	(political) party
+pengadilan	noun	court (of law; from adil)
+usaha	noun	effort, attempt; business
+memenuhi	verb	to fulfil, to meet; to fill (from penuh)
+generasi	noun	generation
+pasir	noun	sand
+merdeka	adj	independent, free
+objek	noun	object
+aspek	noun	aspect
+keamanan	noun	security, safety (from aman)
+pesisir	noun	coast, shore
+militer	adj	military
+metode	noun	method
+diberikan	verb	to be given (passive of memberikan, from beri)
+fase	noun	phase
+potensi	noun	potential
+menyebut	verb	to mention, to call (from sebut)
+raksasa	noun	giant; gigantic
+pesiar	noun	pleasure trip (kapal pesiar: cruise ship)
+kenal	verb	to know (a person), to be acquainted with
+pandai	adj	clever, good at
+bersembunyi	verb	to hide (oneself; from sembunyi)
+kebun	noun	garden, plantation
+dimana	adv	where (common misspelling of di mana)
+semangka	noun	watermelon
+motor	noun	motorcycle; motor, engine
+badan	noun	body; agency, board
+sengaja	adv	on purpose, deliberately
+soal	noun	question, problem, matter; about
+tenggelam	verb	to sink, to drown; to set (of the sun)
+kesulitan	noun	difficulty; to have difficulty (from sulit)
+mengundang	verb	to invite (from undang)
+berharga	adj	valuable, precious (from harga)
+tampak	verb	to seem, to look; visible
+krim	noun	cream (es krim: ice cream)
+inginkan	verb	to want (base form of menginginkan, from ingin)
+keuntungan	noun	profit, advantage, benefit (from untung)
+pelajaran	noun	lesson, school subject (from ajar)
+buta	adj	blind (buta huruf: illiterate)
+menutup	verb	to close, to shut, to cover (from tutup)
+sehat	adj	healthy
+adik	noun	younger brother or sister
+tambahkan	verb	to add (base form of menambahkan, from tambah)
+mengangkat	verb	to lift, to raise; to appoint (from angkat)
+pakai	verb	to wear, to use; with, using
+manis	adj	sweet
+menginap	verb	to stay the night (from inap)
+kesempatan	noun	chance, opportunity (from sempat)
+botol	noun	bottle
+kasar	adj	rough, rude, coarse
+kacamata	noun	glasses, spectacles
+mengandung	verb	to contain; to be pregnant (from kandung)
+kering	adj	dry
+dikatakan	verb	to be said (passive of mengatakan, from kata)
+ditangkap	verb	to be arrested, to be caught (passive of menangkap)
+sambil	conj	while (doing something else at the same time)
+nasihat	noun	advice
+menjalani	verb	to undergo, to go through (from jalan)
+banjir	noun	flood; to flood
+medali	noun	medal
+penjaga	noun	guard, keeper (from jaga)
+volume	noun	volume
+putri	noun	daughter; princess; female
+sains	noun	science
+mulut	noun	mouth
+global	adj	global, worldwide
+mendirikan	verb	to set up, to found, to build (from diri)
+berupa	verb	to be in the shape of, to consist of (from rupa)
+gol	noun	goal (in sport)
+total	noun	total
+menimbulkan	verb	to cause, to give rise to (from timbul)
+pasangan	noun	couple, pair; partner
+gerakan	noun	movement (from gerak)
+gubernur	noun	governor
+suku	noun	ethnic group, tribe
+pemilu	noun	general election (short for pemilihan umum)
+fasilitas	noun	facility, facilities
+pejabat	noun	official, office holder
+darurat	adj	emergency
+armada	noun	fleet
+atlet	noun	athlete
+desain	noun	design
+menampilkan	verb	to show, to present, to perform (from tampil)
+proton	noun	proton

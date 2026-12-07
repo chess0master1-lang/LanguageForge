@@ -51,7 +51,7 @@ def conv(cid, w):
     return None if GUR.search(w) else w
 
 
-for cid in ('hr', 'bos', 'sr', 'pnb'):
+for cid in ('hr', 'bos', 'pnb'):   # sr: scripts/tatoeba/latinise_sr.py (the course is in Latin)
     stats, sample, ek = {}, [], []
     words = json.load(open(f'data/vocab/{cid}.json', encoding='utf-8'))['words']
     used = {w[0] for w in words if w[4]}   # attested in the course's own sentences

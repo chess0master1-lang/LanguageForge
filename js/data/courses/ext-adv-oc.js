@@ -194,7 +194,7 @@ export const EXT_ADV_OC = advBlock('oc', 24, [
    ]
   },
   "writing": {
-   "prompt": "Write five or six short sentences about yourself: one thing you want, two things you like, one thing you do not like and one thing you need. Aim for 80–150 words if you can; short sentences are fine.",
+   "prompt": "Write five or six short sentences about yourself: one thing you want, two things you like, one thing you do not like and one thing you need.",
    "sub": "A good answer uses vòli, m’agrada or m’agradan, a negative with pas, and me cal.",
    "use": [
     "vòli",
@@ -202,7 +202,7 @@ export const EXT_ADV_OC = advBlock('oc', 24, [
     "me cal"
    ],
    "model": [
-    "Vòli un chuc. M’agrada la musica. Aimi la lenga occitana. M’agrada pas lo cafè fred. Me cal un capèl. Nos agradan las arts.",
+    "Vòli un chuc. M’agrada la musica. Aimi la lenga occitana e m’agradan las arts. M’agrada pas lo cafè fred. Me cal un capèl. Vòli tanben de pan.",
     "Uses want, like, dislike and need in short, correct sentences."
    ]
   }
@@ -442,7 +442,7 @@ export const EXT_ADV_OC = advBlock('oc', 24, [
    ]
   },
   "writing": {
-   "prompt": "You are in a café with a friend. Write four to six sentences: order politely from the waiter, ask your friend informally whether he is on vacation, ask him informally to turn off the light, and beg him once. Aim for 80–150 words if you can; short sentences are fine.",
+   "prompt": "You are in a café with a friend. Write six to eight sentences: order politely from the waiter, ask your friend informally whether he is on vacation, ask him informally to turn off the light, and beg him once.",
    "sub": "A good answer uses se vos plai with the waiter, siás and se te plai with the friend, and keeps tu and vos separate.",
    "use": [
     "se vos plai",
@@ -450,7 +450,7 @@ export const EXT_ADV_OC = advBlock('oc', 24, [
     "siás"
    ],
    "model": [
-    "Cafè, se vos plai. Dos cafès, se vos plai. Soi en vacanças. Siás en vacanças ? Atuda lo lum, se te plai. Te prègui.",
+    "Bonjorn ! Dos cafès, se vos plai. E un pauc de pastís, se vos plai. Paul, siás en vacanças ? Ieu, trabalhi cada jorn e soi plan fatigat. Atuda lo lum, se te plai. Te prègui !",
     "Uses vos with the waiter and tu with the friend."
    ]
   },
@@ -684,7 +684,7 @@ export const EXT_ADV_OC = advBlock('oc', 24, [
     "pensi"
    ],
    "model": [
-    "Tom diguèt qu’èra trist. Mary ditz que li agrada. Pensi que siás fòl. Pensi qu’èra just. Nos demandèt d’ajuda.",
+    "Tom diguèt qu’èra trist, perque sa sòrre demòra luènh e li parla pas sovent. Mary ditz que li agrada son trabalh novèl, mas que comença tròp d’ora lo matin e qu’es totjorn fatigada lo ser. Ièr, nos demandèt d’ajuda per portar un paquet plan pesuc fins a la gara. Mon fraire li diguèt que la podiá ajudar, e faguèron lo camin ensemble. Pensi qu’èra just, perque Mary nos a ajudats fòrça còps. Ara, Tom ditz que vòl far una fèsta amb totes sos amics, e pensi qu’es una bona idèa.",
     "Reports speech, opinion and a request with que."
    ]
   }
@@ -1335,21 +1335,21 @@ export const EXT_ADV_OC = advBlock('oc', 24, [
  },
  {
   "level": "B2",
-  "title": "Wishes and unreal situations: m’agradaré, volerí, auriá",
+  "title": "Wishes and unreal situations: m’agradariá, voldriái, auriá",
   "goal": "Express wishes and say what would have happened or what should have been done.",
   "can": [
-   "Say a wish with M’agradaré d’estar …",
-   "Say Que volerí estar … for “I wish I were …”",
-   "Say what would have or should have been done with auriá and deuriás degut"
+   "Say a wish with M’agradariá d’èsser …",
+   "Say Voldriái èsser … for “I wish I were …”",
+   "Say what would have or should have been done with auriá and auriás degut"
   ],
   "words": [
    [
-    "m'agradaré",
+    "m'agradariá",
     "I would like; I wish",
     "phrase"
    ],
    [
-    "volerí",
+    "voldriái",
     "I would want",
     "v"
    ],
@@ -1379,7 +1379,7 @@ export const EXT_ADV_OC = advBlock('oc', 24, [
     "adj"
    ],
    [
-    "joen",
+    "jove",
     "young",
     "adj"
    ],
@@ -1406,28 +1406,28 @@ export const EXT_ADV_OC = advBlock('oc', 24, [
   ],
   "grammar": {
    "title": "Wishes and unreal situations",
-   "summary": "M’agradaré d’estar ric. means “I wish I were rich.”",
+   "summary": "M’agradariá d’èsser ric. means “I wish I were rich.”",
    "body": [
-    "A wish uses **m’agradaré** followed by **de** and an infinitive: **M’agradaré d’estar ric.** (“I wish I were rich.”), **M’agradaré d’aver ua veitura.** (“I wish I had a car.”) and **M’agradaré de’t poder ajudar.** (“I wish I could help you.”).",
-    "Another wish is **Que volerí estar joen.** (“I wish I were young.”): **volerí** (“I would want”) plus an infinitive. A question with the imperfect asks about a past wish: **Me voliás veire ?** (“You wished to see me?”).",
+    "A wish uses **m’agradariá** followed by **de** and an infinitive: **M’agradariá d’èsser ric.** (“I wish I were rich.”), **M’agradariá d’aver una veitura.** (“I wish I had a car.”) and **M’agradariá de te poder ajudar.** (“I wish I could help you.”).",
+    "Another wish is **Voldriái èsser jove.** (“I wish I were young.”): **voldriái** (“I would want”) plus an infinitive. A question with the imperfect asks about a past wish: **Me voliás veire ?** (“You wished to see me?”).",
     "What would have happened uses **auriá** with a participle: **Tom auriá caminat.** (“Tom would’ve walked.”).",
-    "A missed duty is **deuriás degut** plus **o far aital**: **Deuriás degut o far aital.** (“You should’ve done so.”)."
+    "A missed duty is **auriás degut** plus **o far aital**: **Auriás degut o far aital.** (“You should’ve done so.”)."
    ],
    "ex": [
     [
-     "M'agradaré d'estar ric.",
+     "M'agradariá d'èsser ric.",
      "I wish I were rich."
     ],
     [
-     "M'agradaré d’aver ua veitura.",
+     "M'agradariá d’aver una veitura.",
      "I wish I had a car."
     ],
     [
-     "Que volerí estar joen.",
+     "Voldriái èsser jove.",
      "I wish I were young."
     ],
     [
-     "M'agradaré de't poder ajudar.",
+     "M'agradariá de te poder ajudar.",
      "I wish I could help you."
     ],
     [
@@ -1435,7 +1435,7 @@ export const EXT_ADV_OC = advBlock('oc', 24, [
      "Tom would’ve walked."
     ],
     [
-     "Deuriás degut o far aital.",
+     "Auriás degut o far aital.",
      "You should’ve done so."
     ]
    ],
@@ -1443,19 +1443,19 @@ export const EXT_ADV_OC = advBlock('oc', 24, [
     [
      "Say in Occitan: I wish I were rich.",
      [
-      "M'agradaré d'estar ric."
+      "M'agradariá d'èsser ric."
      ]
     ],
     [
      "Say in Occitan: I wish I had a car.",
      [
-      "M'agradaré d’aver ua veitura."
+      "M'agradariá d’aver una veitura."
      ]
     ],
     [
      "Say in Occitan: I wish I were young.",
      [
-      "Que volerí estar joen."
+      "Voldriái èsser jove."
      ]
     ],
     [
@@ -1467,7 +1467,7 @@ export const EXT_ADV_OC = advBlock('oc', 24, [
     [
      "Say in Occitan: You should’ve done so.",
      [
-      "Deuriás degut o far aital."
+      "Auriás degut o far aital."
      ]
     ],
     [
@@ -1479,26 +1479,26 @@ export const EXT_ADV_OC = advBlock('oc', 24, [
    ]
   },
   "dialogue": {
-   "title": "M’agradaré",
+   "title": "M’agradariá",
    "lines": [
     [
      "A",
-     "M'agradaré d'estar ric.",
+     "M'agradariá d'èsser ric.",
      "I wish I were rich."
     ],
     [
      "B",
-     "M'agradaré d’aver ua veitura.",
+     "M'agradariá d’aver una veitura.",
      "I wish I had a car."
     ],
     [
      "A",
-     "Que volerí estar joen.",
+     "Voldriái èsser jove.",
      "I wish I were young."
     ],
     [
      "B",
-     "M'agradaré de't poder ajudar.",
+     "M'agradariá de te poder ajudar.",
      "I wish I could help you."
     ],
     [
@@ -1508,7 +1508,7 @@ export const EXT_ADV_OC = advBlock('oc', 24, [
     ],
     [
      "B",
-     "Deuriás degut o far aital.",
+     "Auriás degut o far aital.",
      "You should’ve done so."
     ]
    ],
@@ -1529,15 +1529,15 @@ export const EXT_ADV_OC = advBlock('oc', 24, [
   },
   "writing": {
    "prompt": "Write five or six sentences about wishes and regrets: two things you wish you were or had, one thing a friend would have done, and one thing someone should have done. Aim for 80–150 words if you can; short sentences are fine.",
-   "sub": "A good answer uses m’agradaré d’ plus an infinitive, volerí, auriá with a participle and deuriás degut.",
+   "sub": "A good answer uses m’agradariá d’ plus an infinitive, voldriái, auriá with a participle and auriás degut.",
    "use": [
-    "m'agradaré",
-    "volerí",
+    "m'agradariá",
+    "voldriái",
     "auriá"
    ],
    "model": [
-    "M'agradaré d'estar ric. M'agradaré d’aver ua veitura. Que volerí estar joen. Tom auriá caminat. Deuriás degut o far aital.",
-    "Combines wishes with the conditional forms and a past obligation."
+    "Sovent, quand soi fatigat, me disi : « Voldriái èsser mai jove ! » M’agradariá d’èsser ric, e m’agradariá tanben d’aver una veitura novèla per viatjar en Euròpa amb ma familha. Voldriái tanben veire la mar cada estiu e cada ivèrn. Ièr ser, manquèrem lo darrièr bus, e nos calguèt tornar a l’ostal en taxi. Tom auriá caminat, perque li agrada de caminar la nuèch, mas ieu èri plan fatigat. Mon fraire auriá degut venir amb sa veitura, mas aviá oblidat son telefòn al trabalh.",
+    "Uses m’agradariá de and voldriái with an infinitive for wishes, auriá with a participle for what would have happened, and auriá degut for a past duty."
    ]
   }
  },
@@ -1976,8 +1976,8 @@ export const EXT_ADV_OC = advBlock('oc', 24, [
     "mentre que"
    ],
    "model": [
-    "L’anóncia foguèt facha aprèp que Trump aguèsse una conversacion telefonica amb lo President turc. Un arquet naut genèra un son mai doç, mentre qu’un arquet bas es mai fòrt. Tre que telefonatz a qualqu’un, utilizatz un satellit.",
-    "Orders events, contrasts two clauses and opens with a time clause."
+    "Aprèp que la pluèja se foguèsse arrestada, mos dos fraires e ieu sortiguèrem de l’ostal per anar caminar dins la montanha, estant que voliam veire lo vièlh castèl qu’es a la cima. Mon fraire grand s’estima mai caminar viste e parla pas gaire, mentre que lo pichon s’arrèsta totjorn per agachar las flors, los aucèls e los nívols, e demanda lo nom de cada causa. Tre que sortiguèrem de la selva, lo solelh tornèt, e vegèrem lo castèl, lo riu e totes los ostals de la vila. Demorèrem aquí pendent una ora, e puèi tornèrem a l’ostal, fatigats mas contents, estant que la nuèch arribava e qu’aviam pas cap de fanal.",
+    "Orders events with aprèp que, contrasts two people with mentre que, and opens the third sentence with a tre que clause."
    ]
   }
  }

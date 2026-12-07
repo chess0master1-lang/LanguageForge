@@ -218,7 +218,7 @@ export const EXT_ADV_SR_3 = advBlock('sr', 40, [
    ]
   },
   "writing": {
-   "prompt": "Write four to six sentences: ask a friend what they wrote and ask them to look again (ti forms), then ask a guest you address politely what they wrote and ask them to look again (Vi forms).",
+   "prompt": "Write 120–150 words in two short messages about texts for a school magazine: ask a friend what they wrote and ask them to look again (ti forms), then ask a guest you address politely what they wrote and ask them to look again (Vi forms).",
    "sub": "Friend part uses ti forms; guest part uses Vi forms; no mixing.",
    "use": [
     "pogledajte",
@@ -226,8 +226,8 @@ export const EXT_ADV_SR_3 = advBlock('sr', 40, [
     "napisali"
    ],
    "model": [
-    "Reci mi šta si napisao. Pogledaj opet. Recite mi šta ste napisali. Pogledajte opet. Molim te, dođi. Molim vas, dođite.",
-    "Tell me what you wrote. Check again. Tell me what you wrote. Check again. Please come. Please come. (The model gives the friend ti forms and the guest Vi forms)"
+    "Zdravo, Marko! Reci mi šta si napisao za naš časopis. Pročitala sam prvu stranu i mnogo mi se sviđa, ali mislim da si na kraju napravio grešku. Pogledaj opet poslednju rečenicu, molim te. Ako ti treba pomoć, pozovi me večeras. Možeš i da dođeš kod mene, pa ćemo zajedno da završimo tvoj tekst. Ponesi svoj računar, jer moj ne radi. Vidimo se! Dobar dan, gospodine Petroviću! Hvala Vam što ste pisali za naš časopis. Molim Vas, recite mi šta ste napisali na drugoj strani, jer ne mogu da pročitam dve reči. Pogledajte opet i datum: da li ste mislili na maj ili na mart? Ako Vam treba još vremena, slobodno mi javite. Ako ste u petak slobodni, dođite u školu da zajedno pogledamo Vaš tekst. Bila bih Vam veoma zahvalna. Doviđenja!",
+    "The first message keeps ti forms (reci, pogledaj, ti, tvoj), the second keeps Vi forms (recite, pogledajte, Vam, Vaš) with a capital letter, and the greetings and farewells match: zdravo and vidimo se, dobar dan and doviđenja."
    ]
   },
   "situations": [

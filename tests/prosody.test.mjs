@@ -3,7 +3,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
-import { analyseIpa, sentenceKind } from '../scripts/curriculum/build_prosody.mjs';
+import { analyseIpa, sentenceKind, PITCH } from '../scripts/curriculum/build_prosody.mjs';
 import { prosodyUnits, stressDrill } from '../js/data/prosody.js';
 import { setPackFetcher, ensureCourse, chunkPack } from '../js/data/packs.js';
 import { unitLessons, buildUnitLesson } from '../js/core/lessons.js';
@@ -45,7 +45,7 @@ test('prosody data: answers match the IPA, reserved words are disjoint, sources 
       const seen = new Set((lv.stress || []).map(r => r[0]));
       for (const r of [...(lv.stress || []), ...(lv.reserved || [])]) {
         const [w, shown, n, s, full] = r;
-        const a = analyseIpa(`/${full}/`);
+        const a = analyseIpa(`/${full}/`, PITCH.has(f.replace('.json', '')));   // hr sr bos: accent marked on the vowel
         assert.deepEqual([a.n, a.stress], [n, s], `${f} ${L} ${w}`);
         assert.ok(n >= 2 && s >= 1 && s <= n && !/[ˈˌ]/.test(shown), `${f} ${w}`);
       }

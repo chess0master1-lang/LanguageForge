@@ -256,7 +256,7 @@ export const EXT_ADV_SR = advBlock('sr', 29, [
    ]
   },
   "writing": {
-   "prompt": "Write a short message (80 to 150 words) inviting a friend to meet. Ask whether they are free, suggest a day and a place, offer another option and say goodbye.",
+   "prompt": "Write a short message of 6–8 sentences inviting a friend to meet. Ask whether they are free, suggest a day and a place, offer another option and say goodbye.",
    "sub": "A good answer asks Da li si slobodan …?, invites with dođi da + present, proposes Hajde da se nađemo …, and closes with vidimo se.",
    "use": [
     "slobodan",
@@ -264,7 +264,7 @@ export const EXT_ADV_SR = advBlock('sr', 29, [
     "na piće"
    ],
    "model": [
-    "Zdravo, Tome! Da li si slobodan u utorak? Imaš li vremena da dođeš posle posla? Hajde da se nađemo na piće. Ako ne možeš u utorak, dođi da me vidiš uskoro. Vidimo se kasnije!",
+    "Zdravo, Tome! Da li si slobodan u utorak? Dođi da me vidiš posle posla. Hajde da se nađemo na piće u kafiću blizu stanice. Ako ne možeš u utorak, ja sam slobodna i u petak. Možemo i da večeramo kod mene. Pozovi me uskoro i reci mi šta misliš. Vidimo se!",
     "The model asks, invites with dođi da + present, offers an alternative with ako and closes politely."
    ]
   }
@@ -928,8 +928,8 @@ export const EXT_ADV_SR = advBlock('sr', 29, [
     "nameru"
    ],
    "model": [
-    "Sledećeg vikenda planiram da idem na more. Već sam odlučila da ostanem tri dana. Tom planira da ide na pecanje, ali ja nemam nameru da idem sa njim. Bila je to teška odluka.",
-    "The model links each plan verb to da + present and adds a time phrase and a clear decision."
+    "Sledećeg vikenda planiram da idem na more sa sestrom. Već sam odlučila da ostanem tri dana, jer mi je potreban odmor. Bila je to teška odluka, zato što imam mnogo posla. U subotu planiramo da plivamo i da večeramo u malom restoranu blizu plaže. U nedelju hoću da spavam do deset i da čitam knjigu. Tom planira da ide na pecanje, ali ja nemam nameru da idem sa njim. Pecanje mi je dosadno, a on ustaje u pet ujutru! Nemam nameru ni da radim, pa ću računar ostaviti kod kuće. U ponedeljak se vraćamo vozom, umorne ali srećne.",
+    "The model links each plan verb to da + present, explains the decision with jer and zato što, and says twice what she does not intend to do."
    ]
   }
  },
@@ -1627,7 +1627,7 @@ export const EXT_ADV_SR = advBlock('sr', 29, [
     "palo na pamet"
    ],
    "model": [
-    "Bila je odlična zabava, ali ja nisam bila tamo. Mislila sam da ću da budem zauzeta. Trebalo je da kažem Tomu da sam slobodna. Mogla sam da dođem posle posla. Volela bih da mi je to palo na pamet ranije.",
+    "Prošle subote je Tom organizovao zabavu za svoj rođendan. Bila je to odlična zabava, ali ja nisam bila tamo. Mislila sam da ću da budem zauzeta, pa sam mu rekla da ne mogu da dođem. Na kraju sam završila posao u šest i celo veče sedela sama kod kuće. Trebalo je da pozovem Toma i da mu kažem da sam slobodna. Mogla sam da dođem posle posla, makar na sat vremena. Da sam došla, upoznala bih njegovu sestru, koja živi u Australiji i koju retko viđa. Volela bih da mi je to palo na pamet ranije. Sada mogu samo da mu se izvinim i da ga pozovem na večeru.",
     "The model moves from the facts to a reproach (trebalo je da), a missed possibility (mogla sam da) and a wish (volela bih da)."
    ]
   }

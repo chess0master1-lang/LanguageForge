@@ -1,13 +1,13 @@
 {
  "generated": "2026-12-07",
- "basedOnCommit": "652af555",
- "version": "lf-v0.10.1186",
+ "basedOnCommit": "c023bf80",
+ "version": "lf-v0.10.1192",
  "counts": {
   "catalogue": 379,
   "withCourse": 359,
   "writtenToC1": 179,
-  "structurallyComplete": 54,
-  "deep": 54,
+  "structurallyComplete": 57,
+  "deep": 57,
   "nativeReviewed": 0,
   "learnerValidated": 0
  },
@@ -35,6 +35,7 @@
   "sk",
   "sl",
   "bg",
+  "sr",
   "hr",
   "hy",
   "fa",
@@ -54,6 +55,7 @@
   "hu",
   "cy",
   "ga",
+  "oc",
   "lt",
   "zh",
   "yue",
@@ -62,6 +64,7 @@
   "ko",
   "vi",
   "th",
+  "id",
   "jv",
   "tl",
   "sw",
@@ -91,6 +94,7 @@
   "sk",
   "sl",
   "bg",
+  "sr",
   "hr",
   "hy",
   "fa",
@@ -110,6 +114,7 @@
   "hu",
   "cy",
   "ga",
+  "oc",
   "lt",
   "zh",
   "yue",
@@ -118,14 +123,15 @@
   "ko",
   "vi",
   "th",
+  "id",
   "jv",
   "tl",
   "sw",
   "xh"
  ],
  "writingModels": {
-  "all": 631,
-  "fullLength": 631
+  "all": 662,
+  "fullLength": 662
  },
  "depthGaps": {},
  "nearest": [
@@ -171,14 +177,6 @@
   },
   {
    "id": "hi",
-   "gaps": [
-    "A1 listening: practice, assessment",
-    "A2 listening: practice, assessment",
-    "B1 listening: assessment"
-   ]
-  },
-  {
-   "id": "id",
    "gaps": [
     "A1 listening: practice, assessment",
     "A2 listening: practice, assessment",
@@ -234,14 +232,6 @@
    ]
   },
   {
-   "id": "oc",
-   "gaps": [
-    "A1 listening: practice, assessment",
-    "A2 listening: practice, assessment",
-    "B1 listening: assessment"
-   ]
-  },
-  {
    "id": "as",
    "gaps": [
     "A1 listening: practice, assessment",
@@ -266,15 +256,6 @@
     "A2 listening: practice, assessment",
     "B1 listening: assessment",
     "C1 register: assessment"
-   ]
-  },
-  {
-   "id": "sr",
-   "gaps": [
-    "A1 listening: practice, assessment",
-    "A2 listening: practice, assessment",
-    "B1 listening: assessment",
-    "B1 pronunciation: instruction"
    ]
   },
   {
@@ -904,12 +885,77 @@
     "C1 pronunciation: instruction",
     "C1 culture: practice, assessment"
    ]
+  },
+  {
+   "id": "ug",
+   "gaps": [
+    "A0 pronunciation: practice, assessment",
+    "A1 listening: practice, assessment",
+    "A1 pronunciation: assessment",
+    "A1 culture: instruction, practice, assessment",
+    "A2 listening: practice, assessment",
+    "A2 pronunciation: assessment",
+    "A2 culture: practice, assessment",
+    "B1 listening: practice, assessment",
+    "B1 pronunciation: instruction, practice, assessment",
+    "B1 culture: practice, assessment",
+    "B2 listening: practice, assessment",
+    "B2 pronunciation: instruction, practice, assessment",
+    "B2 culture: practice, assessment",
+    "C1 listening: practice, assessment",
+    "C1 pronunciation: instruction, practice, assessment",
+    "C1 culture: practice, assessment"
+   ]
+  },
+  {
+   "id": "ig",
+   "gaps": [
+    "A0 vocabulary: assessment",
+    "A1 speaking: assessment",
+    "A1 listening: practice, assessment",
+    "A1 reading: practice, assessment",
+    "A1 writing: assessment",
+    "A1 grammar: assessment",
+    "A1 vocabulary: assessment",
+    "A1 pronunciation: assessment",
+    "A2 speaking: assessment",
+    "A2 listening: practice, assessment",
+    "A2 reading: practice, assessment",
+    "A2 writing: assessment",
+    "A2 grammar: assessment",
+    "A2 vocabulary: assessment",
+    "A2 pronunciation: assessment",
+    "B1 listening: assessment",
+    "C1 vocabulary: instruction, practice"
+   ]
+  },
+  {
+   "id": "yo",
+   "gaps": [
+    "A0 vocabulary: assessment",
+    "A1 speaking: assessment",
+    "A1 reading: practice, assessment",
+    "A1 writing: assessment",
+    "A1 grammar: assessment",
+    "A1 vocabulary: assessment",
+    "A1 pronunciation: assessment",
+    "A2 speaking: assessment",
+    "A2 reading: practice, assessment",
+    "A2 writing: assessment",
+    "A2 grammar: assessment",
+    "A2 vocabulary: assessment",
+    "A2 pronunciation: assessment",
+    "A2 culture: practice, assessment",
+    "B2 culture: practice, assessment",
+    "C1 vocabulary: instruction, practice",
+    "C1 culture: practice, assessment"
+   ]
   }
  ],
  "commonestGaps": {
-  "A1 listening": 298,
-  "A2 listening": 297,
-  "B1 listening": 294,
+  "A1 listening": 295,
+  "A2 listening": 294,
+  "B1 listening": 291,
   "C1 listening": 261,
   "B2 listening": 258,
   "A1 pronunciation": 257,
@@ -924,8 +970,8 @@
   "A1 writing": 233
  },
  "storageMB": {
-  "appData": 1377,
-  "recordings": 529,
+  "appData": 1387,
+  "recordings": 540,
   "ceiling": 200000
  },
  "blockers": "docs/BLOCKERS.md",

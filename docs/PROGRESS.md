@@ -4,6 +4,14 @@ _Last updated: 2026-12-03_
 
 This document records what is built, what is verified, what is limited, and what comes next. It is deliberately candid: nothing listed as "done" is a placeholder.
 
+## 2026-12-07 — Occitan, Serbian and Indonesian: recordings, depth blocks, culture units and writing models
+
+- Occitan: 89 clips (ReVoc Corpus, Lo Congrès, CC BY 4.0), 21 recorded passages; the culture set, which was all about Spain, replaced with France and the Aran Valley; unit 30 moved from Gascon to the course's Languedocien forms.
+- Serbian: 92 clips (AI-SPEAK, CC BY 4.0), 30 recorded passages; sentences, words, topics and drills are now all in Latin script (`scripts/tatoeba/latinise_sr.py`), the longer texts stay in Cyrillic; 690 words added from Wiktionary.
+- Croatian, Serbian and Bosnian: about 400 dialect, archaic or other-standard words removed from each list (`clean_sh.py`); stress drills now come from the pitch-accent marks of standard words.
+- Indonesian: beginner clips from the ID2 Indonesian Dataset (CC BY 4.0), speakers from several regions.
+- Core-word meanings reviewed for oc sr id (model-assisted, awaiting native-speaker review).
+
 ## 2026-12-07 — Shona word list rebuilt
 
 - 4,549 scanned-dictionary entries that occur in no sentence dropped, 1,510 frequent words added from the translated sentences (model-assisted, awaiting native-speaker review), 211 meanings corrected: 1,955 words (A1–B1). B2 and C1 vocabulary stay open.
@@ -78,7 +86,7 @@ This document records what is built, what is verified, what is limited, and what
 
 ## 2026-12-06 — closing depth blocks; Arabic and Chinese listening; honest clip grading
 
-- arb es fr it pt gl de lb nl af sv nb da is ro ca ru uk pl cs sk sl bg hr hy fa ur bn gu mr ne ta te kn ml ha tr uz fi hu cy ga lt zh yue my ja ko vi th jv tl sw xh now meet every quantity in docs/DEPTH.md at A1–C1 (none did before). Quantity only: the content is
+- arb es fr it pt gl de lb nl af sv nb da is ro ca ru uk pl cs sk sl bg sr hr hy fa ur bn gu mr ne ta te kn ml ha tr uz fi hu cy ga oc lt zh yue my ja ko vi th id jv tl sw xh now meet every quantity in docs/DEPTH.md at A1–C1 (none did before). Quantity only: the content is
   authored, corpus-attested and awaiting native-speaker review.
 - Arabic pack from SLR46 (107 hand-selected clips, A1–B1) and Chinese B1 pack from AISHELL-3 (39 clips), both Apache-2.0:
   arb and zh are structurally complete.

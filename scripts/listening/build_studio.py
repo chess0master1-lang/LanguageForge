@@ -14,6 +14,11 @@
       speakers, colloquial forms kept as said; clips screened for pace, level and clean ends: <downloads>/arfor/ok/<id>.wav
   hr  ParlaSpeech-HR 2.0 (CLARIN.SI, hdl 11356/1914), CC BY-SA 4.0: short everyday, non-political sentences said in the Croatian parliament, with a pause on
       both sides (gaps between segments in the corpus file); speakers' names left out: <downloads>/parlaspeech/clips/<ParlaMint id>.wav
+  oc  ReVoc Corpus (Lo Congrès permanent de la lenga occitana, doi 10.5281/zenodo.11566430), CC BY 4.0: Languedocien sentences read by adult
+      volunteers (recordings by children are left out): <downloads>/revoc/clips/<recording time>.mp3
+  sr  AI-SPEAK (Stojičić et al., doi 10.5281/zenodo.20310208), CC BY 4.0: five native speakers reading single sentences: <downloads>/aispeak/clips/
+  id  ID2 Indonesian Dataset (Endah, Suprapto and Suyanto, doi 10.5281/zenodo.15946165), CC BY 4.0: adults from several regions of Indonesia
+      (Javanese, Sundanese, Batak, Balinese, Minang) reading single sentences: <downloads>/id2/clips/
 
 studio_picks.json holds {id: {band: [[clip, text]…]}}, every sentence and band chosen by reading. Capitals and the final stop, which
 the sources leave out, are added; the words stay as recorded. Model-assisted, awaiting native-speaker review. Packs are rebuilt whole.
@@ -35,8 +40,11 @@ SETS = {
     'cy': ('Welsh', 'arfor/ok/{}.wav', 'anonymous speaker', 'CC0', 'Lleisiau ARFOR', 'Lleisiau ARFOR — Cymen, funded by ARFOR, with the Language Technologies Unit, Bangor University'),
     'hr': ('Croatian', 'parlaspeech/clips/{}.wav', 'speaker in parliament', 'CC BY-SA 4.0', 'ParlaSpeech-HR, CLARIN.SI', 'ParlaSpeech-HR 2.0 — CLARIN.SI, hdl 11356/1914'),
 }
+SETS['oc'] = ('Occitan', 'revoc/clips/{}.mp3', 'volunteer reader', 'CC BY 4.0', 'ReVoc Corpus, Lo Congrès', 'ReVoc Corpus — Lo Congrès permanent de la lenga occitana, doi 10.5281/zenodo.11566430')
+SETS['sr'] = ('Serbian', 'aispeak/clips/{}.wav', 'native speaker', 'CC BY 4.0', 'AI-SPEAK', 'AI-SPEAK Serbian dataset — Stojičić et al., doi 10.5281/zenodo.20310208')
+SETS['id'] = ('Indonesian', 'id2/clips/{}.wav', 'native speaker', 'CC BY 4.0', 'ID2 Indonesian Dataset', 'ID2 Indonesian Dataset — Endah, Suprapto and Suyanto, Zenodo, doi 10.5281/zenodo.15946165')
 SCRIPT = {'bg': 'Cyrl', 'hi': 'Deva'}
-CROWD = {'uz', 'cy', 'hr'}   # several speakers, recorded on their own devices
+CROWD = {'uz', 'cy', 'hr', 'oc', 'sr', 'id'}   # several speakers, recorded on their own devices
 
 
 def even(clip):

@@ -228,14 +228,14 @@ export const EXT_ADV_ID_3 = advBlock('id', 38, [
    ]
   },
   "writing": {
-   "prompt": "Write four or five sentences in Indonesian: apologise formally to a manager for being late, thank the manager for help, then apologise to a close friend informally.",
+   "prompt": "Write two messages in Indonesian (100–130 words in all): apologise formally to a manager for being late, thank the manager for help, then apologise to a close friend informally.",
    "sub": "Uses mohon maaf, saya and Anda with the manager and aku with the friend.",
    "use": [
     "terlambat"
    ],
    "model": [
-    "Saya mohon maaf sudah terlambat. Terima kasih untuk pertolongan Anda. Silakan datang jika Anda berkenan. Maafkan aku.",
-    "The model uses saya, Anda and mohon for the manager and aku for the friend."
+    "Selamat siang, Bu Ratna. Saya mohon maaf sudah terlambat datang ke rapat pagi ini. Kereta yang saya naiki berhenti selama hampir satu jam karena ada masalah di stasiun. Saya sudah membaca catatan rapat tersebut dan akan mengirim laporan saya sebelum pukul lima sore. Terima kasih atas bantuan Anda. Tanpa penjelasan Anda kepada pelanggan, rapat itu pasti harus ditunda. Saya akan berangkat lebih awal mulai besok. Hormat saya, Andi.\n\nHai, Dito! Maafkan aku, ya. Aku terlambat lagi tadi malam, dan kamu harus menunggu sendirian di depan bioskop. Aku lupa melihat jam, lalu ponselku mati. Kamu pasti kesal banget. Besok malam aku yang bayar makan, deh. Kamu mau makan apa? Aku janji datang jam tujuh tepat!",
+    "The first message keeps saya, Anda, mohon maaf and full formal sentences for the manager; the second keeps aku and kamu, with casual banget and deh for the friend. The two styles are never mixed."
    ]
   },
   "situations": [
@@ -515,7 +515,7 @@ export const EXT_ADV_ID_3 = advBlock('id', 38, [
    ]
   },
   "writing": {
-   "prompt": "Write four or five sentences in Indonesian that link a cause to its result: say why you were late, describe a flood and its delays, and sum up the week.",
+   "prompt": "Write a short report in Indonesian (120–150 words) that links causes to their results: say why you were late, describe a flood and its delays, and sum up the week.",
    "sub": "Uses akibat or akibatnya for the cause and result and secara umum for the summary.",
    "use": [
     "akibat",
@@ -523,8 +523,8 @@ export const EXT_ADV_ID_3 = advBlock('id', 38, [
     "secara umum"
    ],
    "model": [
-    "Kami terlambat akibat dari kemacetan lalu lintas. Beberapa jalan raya banjir. Akibatnya terdapat penundaan yang lama. Secara umum cuaca minggu ini dalam keadaan baik. di atas segalanya, bersabarlah.",
-    "The model names a cause with akibat, states the result with akibatnya and sums up with secara umum."
+    "Pada hari Senin, kami terlambat tiba di kantor akibat kemacetan lalu lintas. Kemacetan itu sendiri disebabkan oleh hujan deras yang turun sejak malam sebelumnya. Beberapa jalan raya di dekat sungai banjir dan tidak dapat dilewati mobil. Akibatnya, terdapat penundaan yang lama, baik bagi bus maupun bagi kereta. Banyak pegawai baru tiba pada pukul sebelas, sehingga rapat pagi harus ditunda hingga hari Rabu. Pada hari Selasa, air mulai surut, tetapi satu jalan masih ditutup karena sebuah pohon tumbang. Dengan demikian, sebagian pegawai tetap bekerja dari rumah. Untungnya, tidak ada orang yang terluka akibat banjir tersebut. Mulai hari Rabu, cuaca kembali cerah dan semua kereta berjalan seperti biasa. Secara umum, minggu ini sulit pada awalnya, tetapi berakhir dengan baik. Kita tidak dapat mengatur cuaca. Oleh karena itu, di atas segalanya, bersabarlah dan berangkatlah lebih awal.",
+    "The model names causes with akibat and disebabkan oleh, states results with akibatnya, sehingga and dengan demikian, and sums up with secara umum."
    ]
   }
  }

@@ -44,7 +44,8 @@ function segments(s) {
  * joined by a tie bar are one nucleus. Two syllabic vowels in a row with no syllable mark between them are ambiguous
  * (diphthong or two syllables?) and the word is not used.
  */
-export function analyseIpa(raw) {
+export function analyseIpa(raw, pitch = false) {
+  if (pitch) return analysePitch(raw);
   let s = String(raw).trim();
   if (!/^[/[]/.test(s)) return { bad: 'format' };
   s = s.replace(/^[/[]|[/\]]$/g, '');
@@ -72,6 +73,27 @@ export function analyseIpa(raw) {
   const fully = (dotted.match(/\./g) || []).length === n - 1 && /\./.test(s.replace(/[ˈˌ]/g, ''));
   const shown = fully ? dotted : s.replace(/[ˈˌ]/g, '');
   return { n, stress, shown, full: s };
+}
+
+/**
+ * Croatian, Bosnian and Serbian: Wiktionary writes the accent on the vowel itself (falling û, rising ǔ) and not with ˈ; the
+ * marked vowel is the stressed one. These languages have no diphthongs in careful speech, so two vowels are two syllables.
+ */
+export const PITCH = new Set(['hr', 'sr', 'bos']);
+function analysePitch(raw) {
+  const s = String(raw).trim();
+  if (!/^\//.test(s)) return { bad: 'format' };
+  const t = s.replace(/^\/|\/$/g, '').normalize('NFD');
+  if (/[()⁽⁾\sˈ]/.test(t)) return { bad: 'not one word with an accent mark' };
+  let n = 0, stress = 0, marks = 0;
+  for (const seg of segments(t)) {
+    if (!VOWELS.has(seg[0]) && !SYLLABIC.test(seg)) continue;
+    if (!VOWELS.has(seg[0]) && !/[rlʎ]/.test(seg[0])) return { bad: 'unusual syllabic consonant' };
+    n++;
+    if (/[\u0302\u030c]/.test(seg)) { stress = n; marks++; }
+  }
+  if (marks !== 1) return { bad: marks ? 'several accents' : 'no accent mark' };
+  return { n, stress, shown: t.replace(/[\u0302\u030c]/g, '').normalize('NFC'), full: t.normalize('NFC') };
 }
 
 // ---- questions and statements ---------------------------------------------------------------------------------------
@@ -130,12 +152,14 @@ for (const id of ids) {
       if (!band.has(e.w) || seen.has(e.w) || /\s/.test(e.w)) continue;
       if (english(e)) { skip('English-accent tags (likely an English homograph)'); continue; }
       const ipas = (e.ipa || []).map(x => x[0]).filter(Boolean);
-      const pick = ipas.find(i => /^\//.test(i) && i.includes('ˈ')) || ipas.find(i => i.includes('ˈ'));
+      const pitch = PITCH.has(id);
+      const pick = pitch ? ipas.find(i => !analyseIpa(i, true).bad) : ipas.find(i => /^\//.test(i) && i.includes('ˈ')) || ipas.find(i => i.includes('ˈ'));
       if (!pick) { skip('no stress mark'); continue; }
       if (rare(pick)) { skip('symbol rare in this language (possible homograph from another language)'); continue; }
       seen.add(e.w);
       marked++;
-      const a = analyseIpa(pick);
+      const a = analyseIpa(pick, pitch);
+      if (pitch && !a.bad && /ije/i.test(e.w) && !a.full.includes('ij')) { skip('written ije, transcribed as one syllable'); continue; }
       if (a.bad) { why[a.bad] = (why[a.bad] || 0) + 1; continue; }
       if (a.n < 2) continue;
       poly++;
@@ -157,7 +181,7 @@ for (const id of ids) {
         ['penultimate', r => r.n - r.stress === 1, byEnd.penultimate], ['antepenultimate', r => r.n - r.stress === 2, byEnd.antepenultimate]];
       const [dom, test, cnt] = cands.sort((a, b) => b[2] - a[2])[0];
       const ex = r => [r.w, r.full, r.n, r.stress, r.g];
-      stress = { analysed: rows.length, marked, excluded: why, byStart, byEnd, bySyllables: bySyll,
+      stress = { ...(PITCH.has(id) && { pitch: true }), analysed: rows.length, marked, excluded: why, byStart, byEnd, bySyllables: bySyll,
         dominant: { position: dom, n: cnt, share: +(cnt / rows.length).toFixed(3) },
         examples: rows.filter(test).slice(0, 6).map(ex), exceptions: rows.filter(r => !test(r)).slice(0, 8).map(ex) };
       for (const L of LEVELS) {

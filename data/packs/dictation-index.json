@@ -223,6 +223,23 @@
 "audio": 135
 },
 {
+"code": "slr_id",
+"id": "id",
+"name": "Indonesian",
+"script": "Latn",
+"dir": "ltr",
+"bcp47": "id",
+"n": 91,
+"bands": {
+"A1": 30,
+"A2": 30,
+"B1": 31,
+"B2": 0,
+"C1": 0
+},
+"audio": 91
+},
+{
 "code": "slr_is",
 "id": "is",
 "name": "Icelandic",
@@ -410,6 +427,23 @@
 "audio": 126
 },
 {
+"code": "slr_oc",
+"id": "oc",
+"name": "Occitan",
+"script": "Latn",
+"dir": "ltr",
+"bcp47": "oc",
+"n": 89,
+"bands": {
+"A1": 29,
+"A2": 30,
+"B1": 30,
+"B2": 0,
+"C1": 0
+},
+"audio": 89
+},
+{
 "code": "slr_ro",
 "id": "ro",
 "name": "Romanian",
@@ -476,6 +510,23 @@
 "C1": 0
 },
 "audio": 68
+},
+{
+"code": "slr_sr",
+"id": "sr",
+"name": "Serbian",
+"script": "Latn",
+"dir": "ltr",
+"bcp47": "sr",
+"n": 92,
+"bands": {
+"A1": 29,
+"A2": 32,
+"B1": 31,
+"B2": 0,
+"C1": 0
+},
+"audio": 92
 },
 {
 "code": "slr_st",
