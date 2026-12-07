@@ -477,7 +477,7 @@ export const EXT_ADV_HR = advBlock('hr', 29, [
    ]
   },
   "writing": {
-   "prompt": "A friend is starting a new course. Write them some advice: what they must do, what they don't have to do, and what they should keep in mind.",
+   "prompt": "A friend is starting a new course. Write them some advice in 80–100 words: what they must do, what they don't have to do, and what they should keep in mind.",
    "sub": "A good answer uses moraš at least twice, includes one ne moraš for something optional, and ends with encouragement.",
    "use": [
     "moraš",
@@ -485,7 +485,7 @@ export const EXT_ADV_HR = advBlock('hr', 29, [
     "strpljenja"
    ],
    "model": [
-    "Moraš slušati. Moraš više raditi. Ne moraš se cifrati. Imaj malo strpljenja s tim što radiš. Nemoj se bojati grešaka.",
+    "Bok, Ana! Čujem da počinješ učiti hrvatski. Imam nekoliko savjeta za tebe. Prvo, moraš slušati. Slušaj učitelja, glazbu i ljude u autobusu. Moraš i govoriti svaki dan, makar samo pet minuta. Ne moraš znati sve riječi i ne moraš govoriti savršeno. Nemoj se bojati grešaka, jer svi griješimo. Trebala bi zapisati nove riječi i ponoviti ih navečer. Ako nešto ne razumiješ, pitaj. Ne moraš kupiti skupe knjige, u knjižnici ih ima mnogo. Imaj malo strpljenja s tim što radiš. Na početku je teško, ali poslije će biti lakše. Sigurna sam da ćeš uspjeti. Sretno!",
     "The model separates real obligations (moraš) from something optional (ne moraš) and closes with encouragement."
    ]
   }
@@ -1628,7 +1628,7 @@ export const EXT_ADV_HR = advBlock('hr', 29, [
    ]
   },
   "writing": {
-   "prompt": "Write a short paragraph about a problem and its effects: what caused it, what it led to, and what the consequences were.",
+   "prompt": "Write a paragraph of 100–130 words about a problem and its effects: what caused it, what it led to, and what the consequences were.",
    "sub": "A good answer names a cause with zbog, links a result with što je prouzročilo or što je dovelo do, and lists consequences.",
    "use": [
     "neuspjeh",
@@ -1636,8 +1636,8 @@ export const EXT_ADV_HR = advBlock('hr', 29, [
     "zbog"
    ],
    "model": [
-    "Dapače, neuspjeh ima ozbiljne posljedice. Ti su planovi odgođeni zbog manjka sredstava. Ledenjaci nisu stabilni, već teku niz planinu. To može uzrokovati pukotine i provalije. Kiša je tako jako padala da smo odlučili ostati kod kuće.",
-    "The model states a consequence, gives a cause with zbog, and shows both a possible effect (može uzrokovati) and a result clause (tako … da)."
+    "Neuspjeh naše školske predstave imao je više uzroka. Najprije smo zbog manjka sredstava odgodili početak priprema, što je dovelo do toga da smo imali samo tri tjedna za učenje teksta. Zbog toga su svi bili umorni i nervozni. Osim toga, na dan predstave snijeg je tako jako padao da su neki autobusi stali. Polovica publike ostala je kod kuće, a glavni glumac stigao je sat vremena prekasno, što je prouzročilo pravu paniku. Posljedice su bile ozbiljne: prodali smo malo karata, izgubili smo novac i nekoliko se prijatelja posvađalo. Ipak, iz toga smo nešto naučili. Ove smo godine počeli na vrijeme i podijelili posao. Ako opet bude padao snijeg, predstavu ćemo jednostavno održati drugi dan.",
+    "The model names causes with zbog, links results with što je dovelo do and što je prouzročilo, adds a result clause (tako … da) and lists the consequences."
    ]
   }
  }

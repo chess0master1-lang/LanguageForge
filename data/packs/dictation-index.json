@@ -189,6 +189,23 @@
 "audio": 67
 },
 {
+"code": "slr_hr",
+"id": "hr",
+"name": "Croatian",
+"script": "Latn",
+"dir": "ltr",
+"bcp47": "hr",
+"n": 82,
+"bands": {
+"A1": 28,
+"A2": 28,
+"B1": 26,
+"B2": 0,
+"C1": 0
+},
+"audio": 82
+},
+{
 "code": "slr_hy",
 "id": "hy",
 "name": "Armenian",

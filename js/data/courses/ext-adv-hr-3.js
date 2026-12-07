@@ -215,15 +215,15 @@ export const EXT_ADV_HR_3 = advBlock('hr', 40, [
    ]
   },
   "writing": {
-   "prompt": "Write four to six sentences with two requests: one to a friend, whom you address as ti with molim te, and one to a hotel clerk, whom you address as vi with molim vas. Keep each part in one register.",
+   "prompt": "Write 120–150 words with two requests: one to a friend, whom you address as ti with molim te, and one to a hotel clerk, whom you address as vi with molim vas. Keep each part in one register.",
    "sub": "Friend part uses ti forms and molim te; clerk part uses vi forms and molim vas; no mixing.",
    "use": [
     "pripazi",
     "fotografirajte"
    ],
    "model": [
-    "Molim te pripazi na moj kofer. Molim vas, ne fotografirajte tu. Možete li mi poslati brošuru?",
-    "Please keep an eye on my suitcase. Please do not take photos here. Could you send me a brochure? (The model gives the friend a bare command and the clerk polite forms)"
+    "1) Bok, Marko! Imam jednu molbu. Idem na recepciju i ne mogu nositi sve stvari. Molim te, pripazi na moj kofer, vraćam se za deset minuta. U njemu su putovnica i računalo, pa te molim da ne ideš nikamo dok se ne vratim. Ako si žedan, uzmi moju vodu, u torbi je. I nazovi me ako dođe taksi. Hvala ti, ti si pravi prijatelj! 2) Dobra večer, gospodine. Oprostite što smetam, ali imam jedno pitanje. Čula sam da večeras fotografirate goste za stranicu hotela. Molim vas, ne fotografirajte moju djecu. Ako ste nas već snimili, možete li, molim vas, izbrisati te slike? Možete li mi također reći u koliko sati počinje večera i imate li slobodan stol za četiri osobe? Hvala vam na razumijevanju i želim vam ugodnu večer.",
+    "To Marko, the friend: please keep an eye on my suitcase, take my water if you are thirsty, call me if the taxi comes. To the clerk: please do not photograph my children, could you delete any pictures, when is dinner, and is there a table for four? (The model gives the friend bare commands with molim te and the clerk polite forms with molim vas)"
    ]
   },
   "situations": [

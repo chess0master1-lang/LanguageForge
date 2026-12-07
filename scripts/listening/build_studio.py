@@ -12,6 +12,8 @@
       <downloads>/usc/clips/<sentence number>.wav (the corpus's reader numbers are left out); loudness is evened first
   cy  Lleisiau ARFOR (Cymen, with Bangor University's Language Technologies Unit), CC0: everyday conversation and podcasts, many anonymous
       speakers, colloquial forms kept as said; clips screened for pace, level and clean ends: <downloads>/arfor/ok/<id>.wav
+  hr  ParlaSpeech-HR 2.0 (CLARIN.SI, hdl 11356/1914), CC BY-SA 4.0: short everyday, non-political sentences said in the Croatian parliament, with a pause on
+      both sides (gaps between segments in the corpus file); speakers' names left out: <downloads>/parlaspeech/clips/<ParlaMint id>.wav
 
 studio_picks.json holds {id: {band: [[clip, text]…]}}, every sentence and band chosen by reading. Capitals and the final stop, which
 the sources leave out, are added; the words stay as recorded. Model-assisted, awaiting native-speaker review. Packs are rebuilt whole.
@@ -31,9 +33,10 @@ SETS = {
     'lt': ('Lithuanian', 'liepa-tts/wav/{}.wav', 'voice Regina', 'CC BY 4.0', 'LIEPA, Vilnius University', 'LIEPA speech — Vilnius University and the LIEPA project; edition by MEL DYNAMICS (meldynamics/liepa-tts)'),
     'uz': ('Uzbek', 'usc/clips/{}.wav', 'volunteer reader', 'CC BY 4.0', 'Uzbek Speech Corpus', 'Uzbek Speech Corpus — ISSAI (Nazarbayev University) and TUIT, doi 10.48342/drss-8q87'),
     'cy': ('Welsh', 'arfor/ok/{}.wav', 'anonymous speaker', 'CC0', 'Lleisiau ARFOR', 'Lleisiau ARFOR — Cymen, funded by ARFOR, with the Language Technologies Unit, Bangor University'),
+    'hr': ('Croatian', 'parlaspeech/clips/{}.wav', 'speaker in parliament', 'CC BY-SA 4.0', 'ParlaSpeech-HR, CLARIN.SI', 'ParlaSpeech-HR 2.0 — CLARIN.SI, hdl 11356/1914'),
 }
 SCRIPT = {'bg': 'Cyrl', 'hi': 'Deva'}
-CROWD = {'uz', 'cy'}   # several speakers, recorded on their own devices
+CROWD = {'uz', 'cy', 'hr'}   # several speakers, recorded on their own devices
 
 
 def even(clip):
@@ -54,7 +57,7 @@ if __name__ == '__main__':
         bands = {b: sum(r[3] == b for r in s) for b in BANDS}
         pack = {'code': f'slr_{cid}', 'name': name, 'script': SCRIPT.get(cid, 'Latn'), 'dir': 'ltr', 'charTokens': False, 'bcp47': cid, 'totalPairs': len(s), 'audioCount': len(s), 'bands': bands,
                 'source': long, 'license': lic, 'part': 'Dictation',
-                'note': f'{len(s)} ' + ('clips of natural conversation by many Welsh speakers (northern and southern, colloquial forms as spoken)' if cid == 'cy' else 'recordings by volunteer native speakers' if cid in CROWD else 'studio recordings by one native speaker') + f', with transcripts ({short}, {lic}; silence at the ends removed, capitals and punctuation added where the source leaves them out). Bands are judged from the sentence (model-assisted, awaiting native-speaker review), not a CEFR measurement. The source has no English translations, so these are listen-and-write exercises only.',
+                'note': f'{len(s)} ' + ('clips of natural conversation by many Welsh speakers (northern and southern, colloquial forms as spoken)' if cid == 'cy' else 'short sentences by many native speakers, recorded in the Croatian parliament' if cid == 'hr' else 'recordings by volunteer native speakers' if cid in CROWD else 'studio recordings by one native speaker') + f', with transcripts ({short}, {lic}; silence at the ends removed, capitals and punctuation added where the source leaves them out). Bands are judged from the sentence (model-assisted, awaiting native-speaker review), not a CEFR measurement. The source has no English translations, so these are listen-and-write exercises only.',
                 's': s, 'words': []}
         json.dump(pack, open(f'data/packs/slr_{cid}.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
         ip = 'data/packs/dictation-index.json'; idx = json.load(open(ip, encoding='utf-8'))

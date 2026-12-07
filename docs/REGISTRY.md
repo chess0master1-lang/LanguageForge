@@ -15,12 +15,12 @@ Generated 2026-12-07 by `scripts/report/registry.mjs` from the shipped data. Sta
 - Major languages with any C2 units: **25 of 25**
 - Skill readiness (✓ across languages): speaking 178, listening 109, reading 226, writing 359, grammar 179, vocabulary 173
 - Generated from verified data (counted apart from authored lessons): 5,869 pattern units, 4,831 topic units, 11,370 reading passages, 2,148 forms units, 773 sounds units, 900 everyday units, 15,637 comprehension units, 230 language profiles (WALS/Grambank)
-- Instruction before assessment: every unit's first lesson teaches in 359 of 359 courses (lowest share 100%); 32,357 of 32,357 generated units open with an explanation lesson; 230 generated pathways begin with the language profile
-- Model-assisted units (curriculum factory, every string attested in licensed corpora, awaiting native-speaker review): 2,717 in 165 courses
+- Instruction before assessment: every unit's first lesson teaches in 359 of 359 courses (lowest share 100%); 32,364 of 32,364 generated units open with an explanation lesson; 230 generated pathways begin with the language profile
+- Model-assisted units (curriculum factory, every string attested in licensed corpora, awaiting native-speaker review): 2,730 in 165 courses
 - Reserved examination material (never shown in lessons): 157,262 sentences; full A1–C1 papers possible in 120 courses, at least short papers in 123
 - Shared writing/speaking task path: 60 writing and 50 speaking tasks, A1–C1, with rubrics (every course)
 - Storage attributable to language data: **0.86 GB** of the 200 GB ceiling
-- **A0–C1 complete across every level and skill (instruction, practice and assessment in every cell): 53 of 379**
+- **A0–C1 complete across every level and skill (instruction, practice and assessment in every cell): 54 of 379**
 
 ## A0–C1 level × skill matrix (languages with the cell covered)
 
@@ -29,9 +29,9 @@ A cell is covered only when the shipped data has instruction (i), practice (p) a
 | Level | script | pronunciation | vocabulary | speaking | listening | reading | writing | grammar | culture | register |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | A0 | 289 | 125 | 183 | — | — | — | — | — | — | — |
-| A1 | — | 102 | 198 | 130 | 60 | 116 | 126 | 202 | 148 | 359 |
-| A2 | — | 171 | 155 | 119 | 61 | 118 | 120 | 159 | 159 | 155 |
-| B1 | — | 153 | 182 | 159 | 64 | 204 | 161 | 166 | 163 | 150 |
+| A1 | — | 102 | 198 | 130 | 61 | 116 | 126 | 202 | 148 | 359 |
+| A2 | — | 171 | 155 | 119 | 62 | 118 | 120 | 159 | 159 | 155 |
+| B1 | — | 153 | 182 | 159 | 65 | 204 | 161 | 166 | 163 | 150 |
 | B2 | — | 130 | 143 | 158 | 101 | 202 | 159 | 162 | 155 | 141 |
 | C1 | — | 124 | 116 | 154 | 98 | 198 | 153 | 154 | 134 | 111 |
 
@@ -348,7 +348,7 @@ A cell is covered only when the shipped data has instruction (i), practice (p) a
 | Catalan (`ca`) | C1 | technically validated | 10/23/13/9/9/1 | 27/24/60/1 | 692 · 6,812 | 5,969 | 5,158 (2,555) | 80 FLEURS, 111 Tatoeba | ✓ ✓ ✓ ✓ ✓ ✓ | 4.8 | 48/48 | — |
 | Cebuano (`ceb`) | C1 | technically validated | 7/12/7/5/5/0 | 23/21/60/1 | 537 · 4,981 | 5,523 | 2,796 (1,726) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 3.4 | 45/48 | — |
 | Central Kurdish (Sorani) (`ckb`) | C1 | technically validated | 7/11/6/4/4/0 | 27/20/60/1 | 659 · 6,793 | 3,877 | 7,935 (3,508) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 4 | 40/48 | — |
-| Croatian (`hr`) | C1 | technically validated | 8/14/6/5/6/1 | 25/23/60/0 | 630 · 6,148 | 5,626 | 4,937 (2,509) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 3.6 | 45/48 | — |
+| Croatian (`hr`) | C1 | technically validated | 9/15/8/8/12/1 | 25/23/60/0 | 649 · 6,319 | 5,861 | 4,937 (2,509) | 64 FLEURS, 82 dictation | ✓ ✓ ✓ ✓ ✓ ✓ | 4.3 | 48/48 | — |
 | Czech (`cs`) | C1 | technically validated | 9/14/8/8/11/1 | 28/24/60/1 | 1048 · 11,507 | 5,909 | 16,002 (8,202) | 60 FLEURS, 265 Tatoeba | ✓ ✓ ✓ ✓ ✓ ✓ | 5.3 | 48/48 | — |
 | Danish (`da`) | C2 | technically validated | 9/14/8/10/11/5 | 28/23/60/1 | 936 · 10,042 | 6,007 | 11,997 (5,898) | 60 FLEURS, 142 dictation | ✓ ✓ ✓ ✓ ✓ ✓ | 6.7 | 48/48 | — |
 | Dutch (`nl`) | C2 | technically validated | 9/14/8/9/12/5 | 28/23/57/1 | 1288 · 14,644 | 6,000 | 21,971 (10,679) | 60 FLEURS, 8,033 Tatoeba | ✓ ✓ ✓ ✓ ✓ ✓ | 6 | 48/48 | — |

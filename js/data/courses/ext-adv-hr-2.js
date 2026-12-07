@@ -215,14 +215,14 @@ export const EXT_ADV_HR_2 = advBlock('hr', 36, [
    ]
   },
   "writing": {
-   "prompt": "Write 4 to 6 short sentences about what you do not know, do not want, do not have and cannot do. Put ne, nemam or nisam in every sentence. Aim for 80 to 150 words if you can add more.",
+   "prompt": "Write 5–6 short sentences about what you do not know, do not want, do not have and cannot do. Put ne, nemam or nisam in every sentence.",
    "sub": "Every sentence is negative; at least one uses nemam; one uses ništa or nikad; sentences are short and complete.",
    "use": [
     "nemam",
     "ništa"
    ],
    "model": [
-    "Ne znam. Ne želim meso. Nemam novca. Nemam ništa. Ne mogu. Nikad je prije nisam vidio.",
+    "Ne znam koliko je sati. Ne želim meso. Nemam novca. Nemam ništa. Ne mogu ići u školu. Nikad nisam vidio more.",
     "The model uses ne before the verb, the fused nemam, and ništa and nikad with a negative verb."
    ]
   }
@@ -473,7 +473,7 @@ export const EXT_ADV_HR_2 = advBlock('hr', 36, [
    ]
   },
   "writing": {
-   "prompt": "Write a short exchange with a stranger you address politely, then one line for a friend. Use vi forms with the stranger and ti forms with the friend. Aim for 80 to 150 words if you can add more.",
+   "prompt": "Write a short exchange with a stranger you address politely, then one line for a friend: 6–8 sentences in all. Use vi forms with the stranger and ti forms with the friend.",
    "sub": "The exchange with the stranger uses vi, ste, možete or oprostite; the friend's line uses ti, si or možeš.",
    "use": [
     "oprostite",
@@ -481,8 +481,8 @@ export const EXT_ADV_HR_2 = advBlock('hr', 36, [
     "možeš"
    ],
    "model": [
-    "Oprostite, tko ste vi? Možete li doći? Sjednite na trenutak, molim. Tko si ti? Možeš li doći?",
-    "The model uses oprostite and možete with the stranger and ti, si and možeš with the friend."
+    "– Oprostite, možete li mi reći gdje je kolodvor? – Idite ravno, a zatim lijevo. – Možete li to ponoviti, molim vas? – Naravno. Ravno, pa lijevo. – Hvala vam, vi ste vrlo ljubazni. – Bok, Marko, možeš li me čekati na kolodvoru?",
+    "The model uses oprostite, možete, molim vas and vi ste with the stranger, and bok and možeš with the friend."
    ]
   },
   "situations": [
@@ -1051,8 +1051,8 @@ export const EXT_ADV_HR_2 = advBlock('hr', 36, [
     "informaciji"
    ],
    "model": [
-    "Želim unajmiti auto, pokažite mi molim Vas cjenik. Možete li mi poslati brošuru? Hvala na informaciji. Ispričavam se.",
-    "The model states the need, asks politely with -ite and Možete li, then thanks and apologises."
+    "Poštovani, od 12. do 15. svibnja boravit ću u Vašem hotelu. Soba je rezervirana na ime Ana Horvat. Tijekom boravka želim unajmiti auto na dva dana. Pošaljite mi, molim Vas, cjenik i uvjete najma. Možete li mi poslati i brošuru s izletima? Molim Vas i da mi javite je li doručak uključen u cijenu sobe te gdje mogu parkirati. Hvala na informaciji da je recepcija otvorena cijelu noć, jer moj vlak stiže tek oko ponoći. Ispričavam se zbog tako kasnog dolaska. Žao mi je i što Vam pišem u zadnjem trenutku, ali datum putovanja saznala sam tek jučer. Ako trebate dodatne informacije, možete mi odgovoriti na ovu adresu. Unaprijed zahvaljujem na pomoći. S poštovanjem, Ana Horvat",
+    "The model states the need, asks politely with -ite, Možete li and molim Vas da, thanks the hotel and apologises, with Vi capitalised throughout as in a letter to one reader."
    ]
   }
  }
