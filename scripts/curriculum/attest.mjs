@@ -289,7 +289,8 @@ if (process.argv[1] && /(^|[\\/])attest\.mjs$/.test(process.argv[1])) {
   try { sections = readJson(path); } catch (e) { console.error(`${id}: sections.json unreadable: ${e.message}`); process.exit(2); }
   // transliterations are pronunciation guidance: where Wiktionary records one for the word, it replaces the author's
   const dictPath = new URL(`data/dict/${id}.json`, root);
-  if (course.translit && existsSync(dictPath)) {
+  // Persian: Wiktionary mixes classical, Dari and Iranian readings (safēd beside sefid), so the author's Iranian form stands.
+  if (course.translit && id !== 'fa' && existsSync(dictPath)) {
     const t = dictTranslit(Array.isArray(sections) ? sections : sections.sections || [], readJson(dictPath));
     console.log(`  transliterations: ${t.fromDict} from Wiktionary (${t.changed} corrected), ${t.unverified} author-written (awaiting native-speaker review)`);
   }

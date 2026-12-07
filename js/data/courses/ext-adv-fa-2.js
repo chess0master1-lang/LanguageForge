@@ -18,19 +18,19 @@ export const EXT_ADV_FA_2 = advBlock('fa', 38, [
     "عاشق",
     "in love, lover",
     "adj",
-    "āšiq"
+    "āšeq"
    ],
    [
     "احتیاج",
     "need",
     "n",
-    "ehteyâj"
+    "ehtiyāj"
    ],
    [
     "دوست",
     "friend, dear (as in دوست دارم)",
     "n",
-    "dōst"
+    "dust"
    ],
    [
     "گربه",
@@ -42,13 +42,13 @@ export const EXT_ADV_FA_2 = advBlock('fa', 38, [
     "موسیقی",
     "music",
     "n",
-    "musiġi"
+    "musiqi"
    ],
    [
     "بغل",
     "hug, embrace",
     "n",
-    "baġal"
+    "baqal"
    ],
    [
     "همه",
@@ -60,13 +60,13 @@ export const EXT_ADV_FA_2 = advBlock('fa', 38, [
     "چیز",
     "thing",
     "n",
-    "čīz"
+    "čiz"
    ],
    [
     "ترا",
     "you (object)",
     "pron",
-    "tu-rā"
+    "to-rā"
    ],
    [
     "دارم",
@@ -233,13 +233,13 @@ export const EXT_ADV_FA_2 = advBlock('fa', 38, [
     "آشنا",
     "acquainted",
     "adj",
-    "âšnâ"
+    "āšnā"
    ],
    [
     "نامه",
     "letter",
     "n",
-    "nāma"
+    "nāme"
    ],
    [
     "پست",
@@ -251,7 +251,7 @@ export const EXT_ADV_FA_2 = advBlock('fa', 38, [
     "پاسخ",
     "answer",
     "n",
-    "pāsux"
+    "pāsox"
    ],
    [
     "سوال",
@@ -263,19 +263,19 @@ export const EXT_ADV_FA_2 = advBlock('fa', 38, [
     "تشکر",
     "thanks",
     "n",
-    "tašakkur"
+    "tašakkor"
    ],
    [
     "کمک",
     "help",
     "n",
-    "kumak"
+    "komak"
    ],
    [
     "فراموش",
     "forgotten",
     "adj",
-    "farâmuš"
+    "farāmuš"
    ],
    [
     "یادم",
@@ -478,7 +478,7 @@ export const EXT_ADV_FA_2 = advBlock('fa', 38, [
     "شما",
     "you (polite)",
     "pron",
-    "šumā"
+    "šomā"
    ],
    [
     "تو",
@@ -520,7 +520,7 @@ export const EXT_ADV_FA_2 = advBlock('fa', 38, [
     "میز",
     "table",
     "n",
-    "mēz"
+    "miz"
    ],
    [
     "رزرو",
@@ -770,7 +770,7 @@ export const EXT_ADV_FA_2 = advBlock('fa', 38, [
     "خفه",
     "quiet, choked",
     "adj",
-    "xafa"
+    "xafe"
    ],
    [
     "دست",
@@ -806,19 +806,19 @@ export const EXT_ADV_FA_2 = advBlock('fa', 38, [
     "سال",
     "year",
     "n",
-    "sâl"
+    "sāl"
    ],
    [
     "دیوار",
     "wall",
     "n",
-    "divâr"
+    "divār"
    ],
    [
     "هموار",
     "smooth",
     "adj",
-    "hamvâr"
+    "hamvār"
    ]
   ],
   "grammar": {

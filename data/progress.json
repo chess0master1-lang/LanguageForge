@@ -1,13 +1,13 @@
 {
  "generated": "2026-12-07",
- "basedOnCommit": "2f3d1371",
- "version": "lf-v0.10.1097",
+ "basedOnCommit": "581f197c",
+ "version": "lf-v0.10.1101",
  "counts": {
   "catalogue": 379,
   "withCourse": 359,
   "writtenToC1": 179,
-  "structurallyComplete": 40,
-  "deep": 36,
+  "structurallyComplete": 42,
+  "deep": 40,
   "nativeReviewed": 0,
   "learnerValidated": 0
  },
@@ -39,6 +39,8 @@
   "mr",
   "ne",
   "ta",
+  "te",
+  "kn",
   "ml",
   "tr",
   "fi",
@@ -74,11 +76,14 @@
   "pl",
   "cs",
   "hy",
+  "fa",
   "ur",
   "bn",
   "mr",
   "ne",
   "ta",
+  "kn",
+  "ml",
   "tr",
   "fi",
   "hu",
@@ -89,41 +94,10 @@
   "ko",
   "vi",
   "th",
-  "jv"
+  "jv",
+  "tl"
  ],
  "depthGaps": {
-  "fa": {
-   "A1": [
-    "dialogues 2/3",
-    "texts 1/2",
-    "writing models 1/2",
-    "culture tasks 1/2"
-   ],
-   "A2": [
-    "texts 1/3",
-    "writing models 1/2",
-    "culture tasks 1/2",
-    "register tasks 1/2"
-   ],
-   "B1": [
-    "writing models 1/2"
-   ],
-   "B2": [
-    "units 5/6",
-    "taught words 89/120",
-    "culture tasks 1/2"
-   ],
-   "C1": [
-    "units 5/6",
-    "grammar topics 5/8",
-    "grammar drills 14/24",
-    "dialogues 2/3",
-    "writing models 1/2",
-    "taught words 38/120",
-    "culture tasks 1/2",
-    "register tasks 1/2"
-   ]
-  },
   "gu": {
    "A1": [
     "dialogues 2/3",
@@ -139,7 +113,6 @@
    "B1": [
     "grammar topics 6/8",
     "writing models 1/2",
-    "listening passages 0/3",
     "culture tasks 1/2",
     "register tasks 1/2"
    ],
@@ -149,7 +122,6 @@
     "grammar drills 19/24",
     "writing models 1/2",
     "taught words 70/120",
-    "listening passages 0/3",
     "culture tasks 1/2",
     "register tasks 1/2"
    ],
@@ -157,29 +129,29 @@
     "grammar topics 6/8",
     "grammar drills 18/24",
     "taught words 43/120",
-    "listening passages 0/3",
     "culture tasks 1/2"
    ]
   },
-  "ml": {
+  "te": {
    "A1": [
     "dialogues 2/3",
     "texts 1/2",
-    "writing models 1/2"
+    "writing models 1/2",
+    "culture tasks 1/2"
    ],
    "A2": [
     "dialogues 2/3",
     "texts 1/3",
     "writing models 1/2",
+    "culture tasks 1/2",
     "register tasks 1/2"
-   ],
-   "B1": [
-    "writing models 1/2"
    ],
    "B2": [
     "units 4/6",
+    "grammar topics 4/8",
+    "grammar drills 15/24",
     "writing models 1/2",
-    "taught words 67/120",
+    "taught words 58/120",
     "register tasks 1/2"
    ],
    "C1": [
@@ -188,42 +160,7 @@
     "grammar drills 12/24",
     "dialogues 2/3",
     "writing models 1/2",
-    "taught words 29/120",
-    "culture tasks 1/2",
-    "register tasks 1/2"
-   ]
-  },
-  "tl": {
-   "A1": [
-    "texts 1/2",
-    "writing models 1/2",
-    "culture tasks 1/2"
-   ],
-   "A2": [
-    "texts 1/3",
-    "writing models 1/2",
-    "culture tasks 1/2",
-    "register tasks 1/2"
-   ],
-   "B1": [
-    "writing models 1/2",
-    "culture tasks 1/2"
-   ],
-   "B2": [
-    "units 5/6",
-    "grammar topics 5/8",
-    "grammar drills 22/24",
-    "writing models 1/2",
-    "taught words 84/120",
-    "culture tasks 1/2"
-   ],
-   "C1": [
-    "units 5/6",
-    "grammar topics 5/8",
-    "grammar drills 13/24",
-    "dialogues 2/3",
-    "writing models 1/2",
-    "taught words 36/120",
+    "taught words 33/120",
     "culture tasks 1/2",
     "register tasks 1/2"
    ]
@@ -231,9 +168,9 @@
  },
  "nearest": [
   {
-   "id": "kn",
+   "id": "xh",
    "gaps": [
-    "C1 vocabulary: instruction, practice"
+    "B2 register: instruction, practice, assessment"
    ]
   },
   {
@@ -437,14 +374,6 @@
    ]
   },
   {
-   "id": "xh",
-   "gaps": [
-    "A1 listening: assessment",
-    "A2 listening: assessment",
-    "B2 register: instruction, practice, assessment"
-   ]
-  },
-  {
    "id": "as",
    "gaps": [
     "A1 listening: practice, assessment",
@@ -618,18 +547,6 @@
     "B2 listening: practice, assessment",
     "C1 listening: practice, assessment",
     "C1 register: assessment"
-   ]
-  },
-  {
-   "id": "te",
-   "gaps": [
-    "A0 vocabulary: assessment",
-    "A1 speaking: assessment",
-    "A1 reading: practice, assessment",
-    "A1 writing: assessment",
-    "A1 grammar: assessment",
-    "A1 vocabulary: assessment",
-    "A1 pronunciation: assessment"
    ]
   },
   {
@@ -854,28 +771,62 @@
     "B1 register: assessment",
     "C1 register: assessment"
    ]
+  },
+  {
+   "id": "br",
+   "gaps": [
+    "A1 listening: practice, assessment",
+    "A1 culture: instruction, practice, assessment",
+    "A2 listening: practice, assessment",
+    "A2 culture: practice, assessment",
+    "B1 listening: practice, assessment",
+    "B1 culture: practice, assessment",
+    "B2 listening: practice, assessment",
+    "B2 culture: practice, assessment",
+    "C1 listening: practice, assessment",
+    "C1 vocabulary: instruction, practice",
+    "C1 pronunciation: instruction",
+    "C1 culture: practice, assessment"
+   ]
+  },
+  {
+   "id": "sat",
+   "gaps": [
+    "A1 listening: practice, assessment",
+    "A1 culture: instruction, practice, assessment",
+    "A2 listening: practice",
+    "B1 listening: practice, assessment",
+    "B1 pronunciation: instruction",
+    "B2 listening: practice, assessment",
+    "B2 vocabulary: instruction, practice",
+    "B2 pronunciation: instruction",
+    "C1 listening: practice, assessment",
+    "C1 vocabulary: instruction, practice",
+    "C1 pronunciation: instruction",
+    "C1 culture: practice, assessment"
+   ]
   }
  ],
  "commonestGaps": {
-  "A1 listening": 310,
-  "A2 listening": 309,
+  "A1 listening": 309,
+  "A2 listening": 308,
   "B1 listening": 305,
   "C1 listening": 261,
   "B2 listening": 258,
-  "A1 pronunciation": 258,
+  "A1 pronunciation": 257,
   "C1 register": 248,
-  "C1 vocabulary": 244,
-  "A1 reading": 244,
+  "C1 vocabulary": 243,
+  "A1 reading": 243,
   "A2 reading": 241,
   "A2 speaking": 240,
   "A2 writing": 239,
   "C1 pronunciation": 235,
   "A0 pronunciation": 234,
-  "A1 writing": 234
+  "A1 writing": 233
  },
  "storageMB": {
-  "appData": 1345,
-  "recordings": 493,
+  "appData": 1359,
+  "recordings": 507,
   "ceiling": 200000
  },
  "blockers": "docs/BLOCKERS.md",

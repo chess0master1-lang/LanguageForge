@@ -51,12 +51,21 @@ def af_nchlt():
     return out, lambda f: z.read(path[f]), lambda f: f'speaker {f.split("_")[2]}', ('CC BY 3.0', 'NCHLT, SADiLaR'), 'NCHLT Afrikaans Speech Corpus (CSIR Meraka Institute, SADiLaR) · CC BY 3.0'
 
 
-OTHER = {'ne': ne54, 'af': af_nchlt}   # picks from a second source, credited to it
+def xh32():
+    """High quality TTS data for four South African languages (North-West University and Google, OpenSLR SLR32, CC BY-SA 4.0), slr32-xh/xh_za.tar.gz."""
+    import tarfile
+    t = tarfile.open(f'{M.DIR}/slr32-xh/xh_za.tar.gz'); rows = [[x.strip() for x in l.split(chr(9)) if x.strip()] for l in t.extractfile('xh_za/za/xho/line_index.tsv').read().decode('utf-8').splitlines()]
+    return {r[0]: r[-1] for r in rows if len(r) > 1}, lambda f: t.extractfile(f'xh_za/za/xho/wavs/{f}.wav').read(), lambda f: f'speaker {f.split("_")[1]}', ('CC BY-SA 4.0', 'OpenSLR SLR32'), 'OpenSLR SLR32 (Google crowdsourced isiXhosa speech) · CC BY-SA 4.0'
+
+
+OTHER = {'ne': ne54, 'af': af_nchlt, 'xh': xh32}   # picks from a second source, credited to it
 MORE += [('ne', 'A1', ['म चिया खान्छु', 'मलाई थाहा छ', 'मलाई थाहा छैन', 'मलाई पनि थाहा छैन', 'यो मेरो देश हो', 'मेरो घर रामेछाप हो', 'मेरो नाम ललिता हो', 'धेरै नै सुन्दर छ', 'अहिले कहाँ छ', 'तपाईँ के चाहनुहुन्छ',
                        'एउटा मन्दिर छ', 'केही समस्या छैन', 'समस्या के हो', 'सानो भाइ थियो', 'नेपाल आउँदै छु', 'धेरै राम्रो थियो', 'यस्तो किन हुन्छ', 'बजार राम्रो छ', 'राम्रो कुरा हो', 'सुन्दर सहर हो',
                        'अहिले त्यहाँ छैन', 'धन्यवाद दिन चाहन्छु']),
          ('af', 'A1', ['Ek weet nie.', 'Ek was daar.', 'Hy was daar.', 'Dis heeltemal reg.', 'Ek kan nie.', 'Ons kan nie.', 'Waar was dit?', 'Daar was niks.', 'Asseblief, kom nader.', 'Baie dankie, mevrou.', 'Goed, baie dankie.',
                        'Dankie, sit gerus.', 'Hulle was vriende.', 'Dit is belangrik.', 'Dit is korrek.', 'Ja, dis reg.', 'Ons gaan ook.', 'Is dit belangrik?'])]
+MORE += [('xh', 'A1', ['Unjani?', 'Yenzeke nini?', 'Jikela ekhohlo.', 'Jikela ekunene.', 'Iphi ibhola yam?', 'Ingaba uza kutya?', 'Iya kubiza malini?', 'Thula, mhlobo wam.', 'Khawuleza uze apha!', 'Yintoni oza kuyitya?', 'Ndileqa ikayiti yam.', 'Uphi utitshala wethu?', 'Yimini entle kakhulu!', 'Ndidlala ibhola noZuko.', 'Igama lam ndinguPauline.', 'Igama lam nguSimilo.', 'Uneminyaka esixhenxe ubudala.', 'Umhlobo wam uZuko uthanda ibhola.', 'Iphi ibhola yam ngoku?', 'Yinto entle leyo!', 'Mingaphi iminyaka yakho, tata?']),
+         ('xh', 'A2', ['Yiza, uzofunda nathi!', 'Yintoni oza kuyenza ngomso?', 'Ingaba ufuna ukuya ngomso?', 'Ndatya isidlo sam sakusasa.', 'Leliphi ilizwe ohlala kulo?', 'Ndikhangele emva kocango.', 'Ndilikhangele phantsi kwebhedi.', 'Yiza, uzodlala ibhola nathi.', 'Unini umhla wakhe wokuzalwa?', 'Kutheni ufuna ukusebenza apha?', 'Yeyiphi indlela eya emlanjeni?', 'Ngowuphi umbala oyintandane yakho?', 'Ingaba unganceda ugqithise ityuwa?', 'Uyipheka njani inyama yenkomo?', 'Utata wakhe uya nini kwiholide?', 'Uya kumtyelela nini umama wakho?', 'Ileta yakho ifike kwangexesha.', 'Ingaba iphi ikayiti yam ngoku?', 'Ingaba utata wakhe uya kwiholide?', 'Uya kulicoca nini ikhitshi?', 'Bonke bajonga kutitshala.', 'USantie uyazithanda iilokhwe.', 'Uza kudlalwa nini umdlalo?', 'Ingaba ungaluvula ucango?', 'Hayi Nomvula, sukudlala ngamanzi.'])]
 
 for cid, band, texts in [(c, *v) for c, v in PICKS.items()] + MORE:
     p = f'data/packs/slr_{cid}.json'; pack = json.load(open(p, encoding='utf-8')); have = {r[1] for r in pack['s']}
@@ -64,7 +73,7 @@ for cid, band, texts in [(c, *v) for c, v in PICKS.items()] + MORE:
     if not todo: print(cid, 'nothing to add'); continue
     index, get, who, lic, src = OTHER[cid]() if cid in OTHER else (*M.SETS[cid][0](), None, None, None); fid = {}
     for f, t in sorted(index.items()): fid.setdefault(t, f)
-    sample = pack['s'][0]; src = src or sample[7].split(' · ', 1)[1]; n = max(r[0] for r in pack['s']) - B.BASE
+    sample = pack['s'][0]; src = src or sample[7].split(' · ', 1)[1]; n = max([r[0] - B.BASE for r in pack['s']] + [int(f[:-4]) for f in os.listdir(f'data/audio/openslr/{cid}') if f[:-4].isdigit()])
     for t in todo:
         f = fid[t]; path = f'data/audio/openslr/{cid}/{n + 1}.mp3'
         if not B.convert(get(f), path): print('  no clip', t); continue
