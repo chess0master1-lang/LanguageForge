@@ -711,3 +711,4 @@ Guarani, Nahuatl, the Pacific languages and others. The largest open source that
 Common Voice (CC0). Its downloads now need an account and acceptance of its terms, so getting it is a decision for the
 project owner. Learners in those courses get device text-to-speech where a voice exists, and word recordings where
 Lingua Libre has them.
+- 7 Dec 2026: Azerbaijani, Georgian and Mongolian complete (60 languages): Peace Corps lesson sentences for A1 and A2, cut with a speech recogniser and heard again; everyday FLEURS sentences for B1, none met earlier in the course. Macedonian has A1 and B1 clips. Mongolian has 30 recorded passages.

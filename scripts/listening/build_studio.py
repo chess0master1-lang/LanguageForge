@@ -19,6 +19,11 @@
   sr  AI-SPEAK (Stojičić et al., doi 10.5281/zenodo.20310208), CC BY 4.0: five native speakers reading single sentences: <downloads>/aispeak/clips/
   id  ID2 Indonesian Dataset (Endah, Suprapto and Suyanto, doi 10.5281/zenodo.15946165), CC BY 4.0: adults from several regions of Indonesia
       (Javanese, Sundanese, Batak, Balinese, Minang) reading single sentences: <downloads>/id2/clips/
+  az ka mk mn (A1, A2)  Peace Corps language lessons (files.peacecorps.gov, US Government work, public domain; the agency asks for credit and no logo):
+      sentences found with cut_sentences.py and heard again with verify_clips.py: <downloads>/peacecorps/cut/<id>/
+  el  Greek Basic Course (Foreign Service Institute, US Department of State, public domain), 1960s studio tapes, same two scripts: <downloads>/fsi/cut/el/
+  B1 of those courses: FLEURS (Google, CC BY 4.0), everyday sentences chosen one by one from fetch_fleurs.py: <downloads>/fleurs/clips/<id>/
+      (none is in the course's lis_ pack, its recorded passages or its B1 reading passages)
 
 studio_picks.json holds {id: {band: [[clip, text]…]}}, every sentence and band chosen by reading. Capitals and the final stop, which
 the sources leave out, are added; the words stay as recorded. Model-assisted, awaiting native-speaker review. Packs are rebuilt whole.
@@ -43,8 +48,12 @@ SETS = {
 SETS['oc'] = ('Occitan', 'revoc/clips/{}.mp3', 'volunteer reader', 'CC BY 4.0', 'ReVoc Corpus, Lo Congrès', 'ReVoc Corpus — Lo Congrès permanent de la lenga occitana, doi 10.5281/zenodo.11566430')
 SETS['sr'] = ('Serbian', 'aispeak/clips/{}.wav', 'native speaker', 'CC BY 4.0', 'AI-SPEAK', 'AI-SPEAK Serbian dataset — Stojičić et al., doi 10.5281/zenodo.20310208')
 SETS['id'] = ('Indonesian', 'id2/clips/{}.wav', 'native speaker', 'CC BY 4.0', 'ID2 Indonesian Dataset', 'ID2 Indonesian Dataset — Endah, Suprapto and Suyanto, Zenodo, doi 10.5281/zenodo.15946165')
-SCRIPT = {'bg': 'Cyrl', 'hi': 'Deva'}
-CROWD = {'uz', 'cy', 'hr', 'oc', 'sr', 'id'}   # several speakers, recorded on their own devices
+PC = ('{}', 'native speaker', 'Public domain', 'Peace Corps language lessons', 'Peace Corps language lessons — United States Peace Corps')
+FSI = ('{}', 'native speaker', 'Public domain', 'Foreign Service Institute', 'Basic Course recordings — Foreign Service Institute, US Department of State')
+FLEURS = ('native speaker', 'CC BY 4.0', 'FLEURS', 'FLEURS — Google')   # clips whose path starts with fleurs/
+SETS.update(az=('Azerbaijani', *PC), ka=('Georgian', *PC), mk=('Macedonian', *PC), mn=('Mongolian', *PC), el=('Greek', *FSI))
+SCRIPT = {'bg': 'Cyrl', 'hi': 'Deva', 'ka': 'Geor', 'mk': 'Cyrl', 'mn': 'Cyrl', 'el': 'Grek'}
+CROWD = {'uz', 'cy', 'hr', 'oc', 'sr', 'id', 'az', 'ka', 'mk', 'mn', 'el'}   # several speakers, recorded on their own devices
 
 
 def even(clip):
@@ -57,12 +66,14 @@ if __name__ == '__main__':
         name, where, who, lic, short, long = SETS[cid]; out = f'data/audio/openslr/{cid}'
         shutil.rmtree(out, ignore_errors=True); os.makedirs(out); s = []
         for band in BANDS:
-            for clip, text in picks[cid].get(band, []):
+            for clip, text, *ref in picks[cid].get(band, []):   # ref: where in the source the clip comes from, when the path does not say
+                by, li, sh = FLEURS[:3] if clip.startswith('fleurs/') else (who, lic, short)
                 n = len(s) + 1; mp3 = f'{out}/{n}.mp3'
                 raw = open(f'{down}/{where.format(clip)}', 'rb').read()
                 if not B.convert(trim(even(raw) if cid in CROWD else raw), mp3): raise SystemExit(f'no clip: {clip} {text}')
-                s.append([B.BASE + n, text, [], band, [mp3, who, lic, short], [], None, f'{clip} · {short} · {lic}'])
+                s.append([B.BASE + n, text, [], band, [mp3, by, li, sh], [], None, f'{ref[0] if ref else clip} · {sh} · {li}'])
         bands = {b: sum(r[3] == b for r in s) for b in BANDS}
+        if any(r[4][3] == 'FLEURS' for r in s): long, lic = f'{long}; {FLEURS[3]}', f'{lic}; {FLEURS[1]}'
         pack = {'code': f'slr_{cid}', 'name': name, 'script': SCRIPT.get(cid, 'Latn'), 'dir': 'ltr', 'charTokens': False, 'bcp47': cid, 'totalPairs': len(s), 'audioCount': len(s), 'bands': bands,
                 'source': long, 'license': lic, 'part': 'Dictation',
                 'note': f'{len(s)} ' + ('clips of natural conversation by many Welsh speakers (northern and southern, colloquial forms as spoken)' if cid == 'cy' else 'short sentences by many native speakers, recorded in the Croatian parliament' if cid == 'hr' else 'recordings by volunteer native speakers' if cid in CROWD else 'studio recordings by one native speaker') + f', with transcripts ({short}, {lic}; silence at the ends removed, capitals and punctuation added where the source leaves them out). Bands are judged from the sentence (model-assisted, awaiting native-speaker review), not a CEFR measurement. The source has no English translations, so these are listen-and-write exercises only.',

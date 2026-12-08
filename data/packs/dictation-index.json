@@ -36,6 +36,23 @@
 "audio": 107
 },
 {
+"code": "slr_az",
+"id": "az",
+"name": "Azerbaijani",
+"script": "Latn",
+"dir": "ltr",
+"bcp47": "az",
+"n": 86,
+"bands": {
+"A1": 32,
+"A2": 32,
+"B1": 22,
+"B2": 0,
+"C1": 0
+},
+"audio": 86
+},
+{
 "code": "slr_bg",
 "id": "bg",
 "name": "Bulgarian",
@@ -274,6 +291,23 @@
 "audio": 140
 },
 {
+"code": "slr_ka",
+"id": "ka",
+"name": "Georgian",
+"script": "Geor",
+"dir": "ltr",
+"bcp47": "ka",
+"n": 85,
+"bands": {
+"A1": 32,
+"A2": 28,
+"B1": 25,
+"B2": 0,
+"C1": 0
+},
+"audio": 85
+},
+{
 "code": "slr_km",
 "id": "km",
 "name": "Khmer",
@@ -359,6 +393,23 @@
 "audio": 71
 },
 {
+"code": "slr_mk",
+"id": "mk",
+"name": "Macedonian",
+"script": "Cyrl",
+"dir": "ltr",
+"bcp47": "mk",
+"n": 55,
+"bands": {
+"A1": 30,
+"A2": 0,
+"B1": 25,
+"B2": 0,
+"C1": 0
+},
+"audio": 55
+},
+{
 "code": "slr_ml",
 "id": "ml",
 "name": "Malayalam",
@@ -374,6 +425,23 @@
 "C1": 15
 },
 "audio": 146
+},
+{
+"code": "slr_mn",
+"id": "mn",
+"name": "Mongolian",
+"script": "Cyrl",
+"dir": "ltr",
+"bcp47": "mn",
+"n": 65,
+"bands": {
+"A1": 20,
+"A2": 23,
+"B1": 22,
+"B2": 0,
+"C1": 0
+},
+"audio": 65
 },
 {
 "code": "slr_my",
