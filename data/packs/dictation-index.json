@@ -53,6 +53,23 @@
 "audio": 86
 },
 {
+"code": "slr_be",
+"id": "be",
+"name": "Belarusian",
+"script": "Cyrl",
+"dir": "ltr",
+"bcp47": "be",
+"n": 87,
+"bands": {
+"A1": 30,
+"A2": 32,
+"B1": 25,
+"B2": 0,
+"C1": 0
+},
+"audio": 87
+},
+{
 "code": "slr_bg",
 "id": "bg",
 "name": "Bulgarian",

@@ -243,14 +243,14 @@ export const EXT_ADV_BE_3 = advBlock('be', 40, [
    ]
   },
   "writing": {
-   "prompt": "Write a short scene with two parts. First greet a customer, offer help politely and ask politely that he show you another one. Then speak to a friend: ask him to wait and tell him you can help him. Keep the polite and informal forms apart.",
+   "prompt": "Write a short scene with two parts (120–150 words). First greet a customer, offer help politely and ask politely that he show you another one. Then speak to a friend: ask him to wait and tell him you can help him. Keep the polite and informal forms apart.",
    "sub": "A good answer uses Вам and -це imperatives for the customer, and табе and the bare imperative for the friend.",
    "use": [
     "пакажыце",
     "пачакаць"
    ],
    "model": [
-    "Чым я магу Вам дапамагчы? Калі ласка, пакажыце мне іншы. Калі ласка, скажыце яму пачакаць. Калі ласка, пачакай паўгадзіны. Мы можам табе дапамагчы.",
+    "1) У майстэрні. — Добры дзень! Праходзьце, калі ласка. Чым я магу Вам дапамагчы? — Вітаю! У мяне зламаўся гадзіннік. Ён спыніўся ўчора ўвечары. Вось чэк. — Дзякуй. На жаль, гэта не той чэк. Калі ласка, пакажыце мне іншы. — Прабачце, вось ён. — Цяпер усё добра. Рамонт будзе для Вас бясплатны. Пакіньце, калі ласка, свой нумар тэлефона, і мы Вам патэлефануем, калі гадзіннік будзе гатовы. — Вялікі дзякуй! — Калі ласка. Усяго Вам добрага!  2) Праз хвіліну заходзіць сябар. — Прывітанне, Антось! Што здарылася? — Прывітанне! Мой тэлефон не працуе, а праз дзве гадзіны ў мяне цягнік. — Не хвалюйся, мы можам табе дапамагчы. Толькі табе трэба крыху пачакаць: спачатку я павінен скончыць іншую працу. Калі ласка, пачакай паўгадзіны. Сядай вось тут і выпі кавы. — А ты паспееш? — Вядома, паспею. Дай мне тэлефон і адпачні!",
     "The model keeps the customer polite with Вам and -це forms, and the friend informal with табе and the bare imperative."
    ]
   },

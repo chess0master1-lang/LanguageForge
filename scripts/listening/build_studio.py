@@ -50,10 +50,11 @@ SETS['sr'] = ('Serbian', 'aispeak/clips/{}.wav', 'native speaker', 'CC BY 4.0', 
 SETS['id'] = ('Indonesian', 'id2/clips/{}.wav', 'native speaker', 'CC BY 4.0', 'ID2 Indonesian Dataset', 'ID2 Indonesian Dataset — Endah, Suprapto and Suyanto, Zenodo, doi 10.5281/zenodo.15946165')
 PC = ('{}', 'native speaker', 'Public domain', 'Peace Corps language lessons', 'Peace Corps language lessons — United States Peace Corps')
 FSI = ('{}', 'native speaker', 'Public domain', 'Foreign Service Institute', 'Basic Course recordings — Foreign Service Institute, US Department of State')
+DLI = ('{}', 'native speaker', 'Public domain', 'Defense Language Institute', 'Belorussian Basic Course recordings — Defense Language Institute, US Department of Defense')
 FLEURS = ('native speaker', 'CC BY 4.0', 'FLEURS', 'FLEURS — Google')   # clips whose path starts with fleurs/
-SETS.update(az=('Azerbaijani', *PC), ka=('Georgian', *PC), mk=('Macedonian', *PC), mn=('Mongolian', *PC), sq=('Albanian', *PC), el=('Greek', *FSI), he=('Hebrew', *FSI))
-SCRIPT = {'bg': 'Cyrl', 'hi': 'Deva', 'ka': 'Geor', 'mk': 'Cyrl', 'mn': 'Cyrl', 'el': 'Grek', 'he': 'Hebr'}
-CROWD = {'uz', 'cy', 'hr', 'oc', 'sr', 'id', 'az', 'ka', 'mk', 'mn', 'el', 'sq', 'he'}   # several speakers, recorded on their own devices
+SETS.update(az=('Azerbaijani', *PC), ka=('Georgian', *PC), mk=('Macedonian', *PC), mn=('Mongolian', *PC), sq=('Albanian', *PC), el=('Greek', *FSI), he=('Hebrew', *FSI), be=('Belarusian', *DLI))
+SCRIPT = {'bg': 'Cyrl', 'hi': 'Deva', 'ka': 'Geor', 'mk': 'Cyrl', 'mn': 'Cyrl', 'el': 'Grek', 'he': 'Hebr', 'be': 'Cyrl'}
+CROWD = {'uz', 'cy', 'hr', 'oc', 'sr', 'id', 'az', 'ka', 'mk', 'mn', 'el', 'sq', 'he', 'be'}   # several speakers, recorded on their own devices
 
 
 def even(clip):

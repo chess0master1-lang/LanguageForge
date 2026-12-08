@@ -1142,15 +1142,15 @@ export const EXT_ADV_BE_2 = advBlock('be', 35, [
    ]
   },
   "writing": {
-   "prompt": "Write four or five sentences in Belarusian telling a short story: say that the train finally arrived, that you finally found a solution, restate your situation in other words and give an exact date with гэта значыць.",
+   "prompt": "Write a short story in Belarusian (120–150 words): say that the train finally arrived, that you finally found a solution, restate your situation in other words and give an exact date with гэта значыць.",
    "sub": "Uses нарэшце, інакш кажучы and гэта значыць, each with its comma.",
    "use": [
     "нарэшце",
     "вечарына"
    ],
    "model": [
-    "Цягнік нарэшце прыехаў. Я нарэшце знайшоў рашэнне гэтай праблемы. Я далёкі ад грошай; інакш кажучы, я бедны. Вечарына адбудзецца ў наступную суботу, гэта значыць, 25 жніўня.",
-    "The model finishes the story with a restatement and an exact date."
+    "Увесь месяц я шукаў месца, дзе магла б прайсці вечарына для маіх старых сяброў. Рэстараны, якія мне падабаліся, каштавалі надта дорага, а я далёкі ад багацця; інакш кажучы, я бедны студэнт. Сябар параіў мне паглядзець стары дом за горадам, які належыць яго бабулі. Учора раніцай я пайшоў на вакзал, але майго цягніка не было. Я чакаў дзве гадзіны і ўжо збіраўся вярнуцца дадому. Цягнік нарэшце прыехаў, і ў вагоне я пазнаёміўся з жанчынай, якая працуе ў клубе ў суседняй вёсцы. Я расказаў ёй пра свой клопат, і яна адразу прапанавала нам вялікую залу, прычым зусім бясплатна. Так я нарэшце знайшоў рашэнне гэтай праблемы. Вечарына адбудзецца ў наступную суботу, гэта значыць 25 жніўня. Дом я так і не ўбачыў, але не шкадую. Інакш кажучы, гэтае спазненне прынесла мне ўдачу.",
+    "The model tells a complete story, with a restatement after інакш кажучы and an exact date after гэта значыць."
    ]
   }
  }

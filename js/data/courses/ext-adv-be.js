@@ -1012,7 +1012,7 @@ export const EXT_ADV_BE = advBlock('be', 28, [
    ]
   },
   "writing": {
-   "prompt": "Write to a friend about your experiences: something you have never done, something you have already done, and something you have just done. Ask them about one experience too.",
+   "prompt": "Write to a friend about your experiences: something you have never done, something you have already done, and something you have just done. Ask them about one experience too. (80–100 words)",
    "sub": "Past tense with калісьці, ніколі не with a double negative, ужо / ўжо, and толькі што, plus one question to the friend.",
    "use": [
     "калісьці",
@@ -1020,8 +1020,8 @@ export const EXT_ADV_BE = advBlock('be', 28, [
     "толькі што"
    ],
    "model": [
-    "Я ніколі не быў у Мексіцы, але я ўжо купіў білет. Я толькі што паглядзеў на твой блог — ён, здаецца, цікавы. Ты калісьці чытала творы Мілтана? Гэта найлепшая кніга, якую я калісьці чытаў.",
-    "The model combines a never, an already, a just and an ever question in natural order."
+    "Прывітанне, Ганна! Як твае справы? У мяне шмат навін. Я ніколі не быў у Мексіцы, але вельмі хачу туды паехаць. Я ўжо купіў білет і нават пачаў вучыць іспанскую мову. Праўда, я яшчэ ніколі не лятаў на самалёце, таму крыху хвалююся. А ты калісьці была ў Мексіцы? Можа, ты ведаеш, што там варта паглядзець? Я толькі што прачытаў твой блог — ён вельмі цікавы. Асабліва мне спадабаліся здымкі з гор. Я таксама калісьці хадзіў у горы, але гэта было вельмі даўно. Напішы мне, калі будзеш мець час. Твой Алесь",
+    "The model combines a never, an already, a just and an ever question in a complete friendly letter."
    ]
   }
  },
@@ -1448,7 +1448,7 @@ export const EXT_ADV_BE = advBlock('be', 28, [
    ]
   },
   "writing": {
-   "prompt": "Write a message to a friend about an evening that went wrong: say what you regret, what you should have done differently, and what you wish had happened.",
+   "prompt": "Write a message to a friend about an evening that went wrong: say what you regret, what you should have done differently, and what you wish had happened. (100–130 words)",
    "sub": "A regret with мне шкада, што, a missed chance with трэба было or варта было, and a wish with вось бы.",
    "use": [
     "шкада",
@@ -1456,7 +1456,7 @@ export const EXT_ADV_BE = advBlock('be', 28, [
     "вось бы"
    ],
    "model": [
-    "Мне шкада, што я туды пайшоў. Там не было месца: мне сказалі, што трэба было патэлефанаваць загадзя. Табе варта было пайсці са мной. Вось бы ты была там!",
+    "Прывітанне! Учора ўвечары ўсё пайшло не так. Мы з Паўлам вырашылі павячэраць у новым рэстаране, і цяпер мне шкада, што я туды пайшоў. Спачатку я спазніўся на аўтобус і пайшоў пешшу, а потым пачаўся дождж. Трэба было ўзяць парасон! Калі я нарэшце прыйшоў, вольных месцаў не было: мне сказалі, што трэба было патэлефанаваць загадзя. Павел чакаў мяне амаль гадзіну, пакрыўдзіўся і паехаў дадому. Мне вельмі шкада, што я не папярэдзіў яго. У выніку я вячэраў адзін на кухні, мокры і злы. Табе варта было пайсці з намі: ты заўсёды ўсё плануеш загадзя. Вось бы ты была там! Мы б хоць смяяліся разам. Давай павячэраем утраіх у наступную суботу. На гэты раз я ўжо заказаў месцы!",
     "The model moves from regret to a missed chance to a wish, each with its own construction."
    ]
   }
