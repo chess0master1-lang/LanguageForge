@@ -46,10 +46,12 @@ for (const id of ids) {
   const unit = n => c.units.find(u => u.n === n)?.level, lv = x => x.level || unit(x.u);
   const bank = SP.questionBank(c), talk = json(`data/talk/${id}.json`, { levels: {} }).levels, speech = json(`data/speech/${id}.json`, { items: [] }).items, sup = support[id] || {};
   const vocab = json(`data/vocab/${id}.json`, { words: [] }).words, levels = {};
-  let cumulative = 0;
+  const families = new Set(); let cumulative = 0;
   for (const L of LEVELS) {
     const texts = [...(c.texts || []).filter(t => lv(t) === L).map(t => count((t.paras || []).map(p => Array.isArray(p) ? p[0] : p).join(' '), id)), ...(c.comprehension || []).filter(t => !t.reserved && t.level === L).map(t => count(t.text, id))];
-    cumulative += new Set([...c.vocab.filter(v => !v.sentence && !v.reserved && !String(v.cat || '').startsWith('core words') && (v.lvl === L || unit(v.u) === L)).map(v => v.t), ...vocab.filter(w => w[3] === L).map(w => w[0])]).size;
+// word families, not forms: brindar and brindan are one (until 7 December 2026 every listed form counted)
+    for (const v of c.vocab) if (!v.sentence && !v.reserved && !v.talk && (v.lvl === L || unit(v.u) === L)) families.add(String(v.lemma || v.t).toLowerCase());
+    cumulative = families.size;
     const f = {
       talk: (talk[L]?.phrases || []).length, scenarios: (talk[L]?.talks || []).length, dialogues: [...(c.dialogues || []), ...(c.scenarios || [])].filter(d => d.level === L).length,
       questions: bank[L].length, heard: bank[L].filter(q => q.url).length, oral: ORAL_TASKS.filter(t => t.level === L).length,

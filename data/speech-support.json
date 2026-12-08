@@ -38,12 +38,14 @@
    "partners": {
     "gemma-4-E2B": {
      "model": "gemma-4-E2B",
-     "attested": 0.974,
-     "grammar": 0.375,
-     "falseAlarms": 0,
+     "attested": 0.986,
+     "grammar": 0.45,
+     "falseAlarms": 0.04,
+     "caught": 0.92,
      "n": [
       10,
       40,
+      25,
       25
      ],
      "date": "2026-12-08",
@@ -52,12 +54,14 @@
    },
    "partner": {
     "model": "gemma-4-E2B",
-    "attested": 0.974,
-    "grammar": 0.375,
-    "falseAlarms": 0,
+    "attested": 0.986,
+    "grammar": 0.45,
+    "falseAlarms": 0.04,
+    "caught": 0.92,
     "n": [
      10,
      40,
+     25,
      25
     ],
     "date": "2026-12-08",
@@ -68,13 +72,15 @@
    "partners": {
     "gemma-4-E2B": {
      "model": "gemma-4-E2B",
-     "attested": 0.803,
+     "attested": 0.805,
      "grammar": 0.025,
-     "falseAlarms": 0.56,
+     "falseAlarms": 0.52,
+     "caught": null,
      "n": [
       10,
       40,
-      25
+      25,
+      3
      ],
      "date": "2026-12-08",
      "pass": false
@@ -82,13 +88,15 @@
    },
    "partner": {
     "model": "gemma-4-E2B",
-    "attested": 0.803,
+    "attested": 0.805,
     "grammar": 0.025,
-    "falseAlarms": 0.56,
+    "falseAlarms": 0.52,
+    "caught": null,
     "n": [
      10,
      40,
-     25
+     25,
+     3
     ],
     "date": "2026-12-08",
     "pass": false
@@ -1585,6 +1593,686 @@
      40,
      25,
      3
+    ],
+    "date": "2026-12-08",
+    "pass": false
+   }
+  },
+  "fi": {
+   "partners": {
+    "gemma-4-E2B": {
+     "model": "gemma-4-E2B",
+     "attested": 0.958,
+     "grammar": 0.3,
+     "falseAlarms": 0.16,
+     "caught": null,
+     "n": [
+      10,
+      40,
+      25,
+      6
+     ],
+     "date": "2026-12-08",
+     "pass": false
+    }
+   },
+   "partner": {
+    "model": "gemma-4-E2B",
+    "attested": 0.958,
+    "grammar": 0.3,
+    "falseAlarms": 0.16,
+    "caught": null,
+    "n": [
+     10,
+     40,
+     25,
+     6
+    ],
+    "date": "2026-12-08",
+    "pass": false
+   }
+  },
+  "hu": {
+   "partners": {
+    "gemma-4-E2B": {
+     "model": "gemma-4-E2B",
+     "attested": 0.947,
+     "grammar": 0.325,
+     "falseAlarms": 0.08,
+     "caught": 0.625,
+     "n": [
+      10,
+      40,
+      25,
+      8
+     ],
+     "date": "2026-12-08",
+     "pass": false
+    }
+   },
+   "partner": {
+    "model": "gemma-4-E2B",
+    "attested": 0.947,
+    "grammar": 0.325,
+    "falseAlarms": 0.08,
+    "caught": 0.625,
+    "n": [
+     10,
+     40,
+     25,
+     8
+    ],
+    "date": "2026-12-08",
+    "pass": false
+   }
+  },
+  "ka": {
+   "partners": {
+    "gemma-4-E2B": {
+     "model": "gemma-4-E2B",
+     "attested": 0.895,
+     "grammar": 0.375,
+     "falseAlarms": 0,
+     "caught": null,
+     "n": [
+      10,
+      40,
+      25,
+      6
+     ],
+     "date": "2026-12-08",
+     "pass": false
+    }
+   },
+   "partner": {
+    "model": "gemma-4-E2B",
+    "attested": 0.895,
+    "grammar": 0.375,
+    "falseAlarms": 0,
+    "caught": null,
+    "n": [
+     10,
+     40,
+     25,
+     6
+    ],
+    "date": "2026-12-08",
+    "pass": false
+   }
+  },
+  "cy": {
+   "partners": {
+    "gemma-4-E2B": {
+     "model": "gemma-4-E2B",
+     "attested": 0.965,
+     "grammar": 0.1,
+     "falseAlarms": 0.32,
+     "caught": 1,
+     "n": [
+      10,
+      40,
+      25,
+      18
+     ],
+     "date": "2026-12-08",
+     "pass": false
+    }
+   },
+   "partner": {
+    "model": "gemma-4-E2B",
+    "attested": 0.965,
+    "grammar": 0.1,
+    "falseAlarms": 0.32,
+    "caught": 1,
+    "n": [
+     10,
+     40,
+     25,
+     18
+    ],
+    "date": "2026-12-08",
+    "pass": false
+   }
+  },
+  "ga": {
+   "partners": {
+    "gemma-4-E2B": {
+     "model": "gemma-4-E2B",
+     "attested": 0.931,
+     "grammar": 0.075,
+     "falseAlarms": 0.52,
+     "caught": 1,
+     "n": [
+      10,
+      40,
+      25,
+      11
+     ],
+     "date": "2026-12-08",
+     "pass": false
+    }
+   },
+   "partner": {
+    "model": "gemma-4-E2B",
+    "attested": 0.931,
+    "grammar": 0.075,
+    "falseAlarms": 0.52,
+    "caught": 1,
+    "n": [
+     10,
+     40,
+     25,
+     11
+    ],
+    "date": "2026-12-08",
+    "pass": false
+   }
+  },
+  "oc": {
+   "partners": {
+    "gemma-4-E2B": {
+     "model": "gemma-4-E2B",
+     "attested": 0.513,
+     "grammar": 0.4,
+     "falseAlarms": 0.76,
+     "caught": 1,
+     "n": [
+      10,
+      40,
+      25,
+      12
+     ],
+     "date": "2026-12-08",
+     "pass": false
+    }
+   },
+   "partner": {
+    "model": "gemma-4-E2B",
+    "attested": 0.513,
+    "grammar": 0.4,
+    "falseAlarms": 0.76,
+    "caught": 1,
+    "n": [
+     10,
+     40,
+     25,
+     12
+    ],
+    "date": "2026-12-08",
+    "pass": false
+   }
+  },
+  "lt": {
+   "partners": {
+    "gemma-4-E2B": {
+     "model": "gemma-4-E2B",
+     "attested": 0.925,
+     "grammar": 0,
+     "falseAlarms": 0.36,
+     "caught": null,
+     "n": [
+      10,
+      40,
+      25,
+      5
+     ],
+     "date": "2026-12-08",
+     "pass": false
+    }
+   },
+   "partner": {
+    "model": "gemma-4-E2B",
+    "attested": 0.925,
+    "grammar": 0,
+    "falseAlarms": 0.36,
+    "caught": null,
+    "n": [
+     10,
+     40,
+     25,
+     5
+    ],
+    "date": "2026-12-08",
+    "pass": false
+   }
+  },
+  "zh": {
+   "partners": {
+    "gemma-4-E2B": {
+     "model": "gemma-4-E2B",
+     "attested": 0.85,
+     "grammar": 0.35,
+     "falseAlarms": 0.04,
+     "caught": 1,
+     "n": [
+      10,
+      40,
+      25,
+      13
+     ],
+     "date": "2026-12-08",
+     "pass": false
+    }
+   },
+   "partner": {
+    "model": "gemma-4-E2B",
+    "attested": 0.85,
+    "grammar": 0.35,
+    "falseAlarms": 0.04,
+    "caught": 1,
+    "n": [
+     10,
+     40,
+     25,
+     13
+    ],
+    "date": "2026-12-08",
+    "pass": false
+   }
+  },
+  "yue": {
+   "partners": {
+    "gemma-4-E2B": {
+     "model": "gemma-4-E2B",
+     "attested": 0.768,
+     "grammar": 0.3,
+     "falseAlarms": 0.12,
+     "caught": 0.846,
+     "n": [
+      10,
+      40,
+      25,
+      13
+     ],
+     "date": "2026-12-08",
+     "pass": false
+    }
+   },
+   "partner": {
+    "model": "gemma-4-E2B",
+    "attested": 0.768,
+    "grammar": 0.3,
+    "falseAlarms": 0.12,
+    "caught": 0.846,
+    "n": [
+     10,
+     40,
+     25,
+     13
+    ],
+    "date": "2026-12-08",
+    "pass": false
+   }
+  },
+  "my": {
+   "partners": {
+    "gemma-4-E2B": {
+     "model": "gemma-4-E2B",
+     "attested": 1,
+     "grammar": 0.175,
+     "falseAlarms": 0.12,
+     "caught": 1,
+     "n": [
+      10,
+      40,
+      25,
+      22
+     ],
+     "date": "2026-12-08",
+     "pass": false
+    }
+   },
+   "partner": {
+    "model": "gemma-4-E2B",
+    "attested": 1,
+    "grammar": 0.175,
+    "falseAlarms": 0.12,
+    "caught": 1,
+    "n": [
+     10,
+     40,
+     25,
+     22
+    ],
+    "date": "2026-12-08",
+    "pass": false
+   }
+  },
+  "ko": {
+   "partners": {
+    "gemma-4-E2B": {
+     "model": "gemma-4-E2B",
+     "attested": 0.734,
+     "grammar": 0.325,
+     "falseAlarms": 0.04,
+     "caught": null,
+     "n": [
+      10,
+      40,
+      25,
+      7
+     ],
+     "date": "2026-12-08",
+     "pass": false
+    }
+   },
+   "partner": {
+    "model": "gemma-4-E2B",
+    "attested": 0.734,
+    "grammar": 0.325,
+    "falseAlarms": 0.04,
+    "caught": null,
+    "n": [
+     10,
+     40,
+     25,
+     7
+    ],
+    "date": "2026-12-08",
+    "pass": false
+   }
+  },
+  "vi": {
+   "partners": {
+    "gemma-4-E2B": {
+     "model": "gemma-4-E2B",
+     "attested": 1,
+     "grammar": 0.475,
+     "falseAlarms": 0,
+     "caught": 1,
+     "n": [
+      10,
+      40,
+      25,
+      21
+     ],
+     "date": "2026-12-08",
+     "pass": false
+    }
+   },
+   "partner": {
+    "model": "gemma-4-E2B",
+    "attested": 1,
+    "grammar": 0.475,
+    "falseAlarms": 0,
+    "caught": 1,
+    "n": [
+     10,
+     40,
+     25,
+     21
+    ],
+    "date": "2026-12-08",
+    "pass": false
+   }
+  },
+  "th": {
+   "partners": {
+    "gemma-4-E2B": {
+     "model": "gemma-4-E2B",
+     "attested": 1,
+     "grammar": 0.6,
+     "falseAlarms": 0,
+     "caught": 1,
+     "n": [
+      10,
+      40,
+      25,
+      23
+     ],
+     "date": "2026-12-08",
+     "pass": false
+    }
+   },
+   "partner": {
+    "model": "gemma-4-E2B",
+    "attested": 1,
+    "grammar": 0.6,
+    "falseAlarms": 0,
+    "caught": 1,
+    "n": [
+     10,
+     40,
+     25,
+     23
+    ],
+    "date": "2026-12-08",
+    "pass": false
+   }
+  },
+  "id": {
+   "partners": {
+    "gemma-4-E2B": {
+     "model": "gemma-4-E2B",
+     "attested": 0.984,
+     "grammar": 0.55,
+     "falseAlarms": 0.04,
+     "caught": 1,
+     "n": [
+      10,
+      40,
+      25,
+      12
+     ],
+     "date": "2026-12-08",
+     "pass": false
+    }
+   },
+   "partner": {
+    "model": "gemma-4-E2B",
+    "attested": 0.984,
+    "grammar": 0.55,
+    "falseAlarms": 0.04,
+    "caught": 1,
+    "n": [
+     10,
+     40,
+     25,
+     12
+    ],
+    "date": "2026-12-08",
+    "pass": false
+   }
+  },
+  "jv": {
+   "partners": {
+    "gemma-4-E2B": {
+     "model": "gemma-4-E2B",
+     "attested": 0.976,
+     "grammar": 0.25,
+     "falseAlarms": 0.44,
+     "caught": 1,
+     "n": [
+      10,
+      40,
+      25,
+      11
+     ],
+     "date": "2026-12-08",
+     "pass": false
+    }
+   },
+   "partner": {
+    "model": "gemma-4-E2B",
+    "attested": 0.976,
+    "grammar": 0.25,
+    "falseAlarms": 0.44,
+    "caught": 1,
+    "n": [
+     10,
+     40,
+     25,
+     11
+    ],
+    "date": "2026-12-08",
+    "pass": false
+   }
+  },
+  "tl": {
+   "partners": {
+    "gemma-4-E2B": {
+     "model": "gemma-4-E2B",
+     "attested": 0.944,
+     "grammar": 0.2,
+     "falseAlarms": 0.04,
+     "caught": 0.667,
+     "n": [
+      10,
+      40,
+      25,
+      15
+     ],
+     "date": "2026-12-08",
+     "pass": false
+    }
+   },
+   "partner": {
+    "model": "gemma-4-E2B",
+    "attested": 0.944,
+    "grammar": 0.2,
+    "falseAlarms": 0.04,
+    "caught": 0.667,
+    "n": [
+     10,
+     40,
+     25,
+     15
+    ],
+    "date": "2026-12-08",
+    "pass": false
+   }
+  },
+  "mn": {
+   "partners": {
+    "gemma-4-E2B": {
+     "model": "gemma-4-E2B",
+     "attested": 1,
+     "grammar": 0.175,
+     "falseAlarms": 0,
+     "caught": 0.889,
+     "n": [
+      10,
+      40,
+      25,
+      9
+     ],
+     "date": "2026-12-08",
+     "pass": false
+    }
+   },
+   "partner": {
+    "model": "gemma-4-E2B",
+    "attested": 1,
+    "grammar": 0.175,
+    "falseAlarms": 0,
+    "caught": 0.889,
+    "n": [
+     10,
+     40,
+     25,
+     9
+    ],
+    "date": "2026-12-08",
+    "pass": false
+   }
+  },
+  "sw": {
+   "partners": {
+    "gemma-4-E2B": {
+     "model": "gemma-4-E2B",
+     "attested": 0.961,
+     "grammar": 0.325,
+     "falseAlarms": 0.12,
+     "caught": 1,
+     "n": [
+      10,
+      40,
+      25,
+      13
+     ],
+     "date": "2026-12-08",
+     "pass": false
+    }
+   },
+   "partner": {
+    "model": "gemma-4-E2B",
+    "attested": 0.961,
+    "grammar": 0.325,
+    "falseAlarms": 0.12,
+    "caught": 1,
+    "n": [
+     10,
+     40,
+     25,
+     13
+    ],
+    "date": "2026-12-08",
+    "pass": false
+   }
+  },
+  "zu": {
+   "partners": {
+    "gemma-4-E2B": {
+     "model": "gemma-4-E2B",
+     "attested": 0.913,
+     "grammar": 0.025,
+     "falseAlarms": 0.44,
+     "caught": null,
+     "n": [
+      8,
+      40,
+      25,
+      6
+     ],
+     "date": "2026-12-08",
+     "pass": false
+    }
+   },
+   "partner": {
+    "model": "gemma-4-E2B",
+    "attested": 0.913,
+    "grammar": 0.025,
+    "falseAlarms": 0.44,
+    "caught": null,
+    "n": [
+     8,
+     40,
+     25,
+     6
+    ],
+    "date": "2026-12-08",
+    "pass": false
+   }
+  },
+  "xh": {
+   "partners": {
+    "gemma-4-E2B": {
+     "model": "gemma-4-E2B",
+     "attested": 0.797,
+     "grammar": 0.1,
+     "falseAlarms": 0.28,
+     "caught": null,
+     "n": [
+      10,
+      40,
+      25,
+      6
+     ],
+     "date": "2026-12-08",
+     "pass": false
+    }
+   },
+   "partner": {
+    "model": "gemma-4-E2B",
+    "attested": 0.797,
+    "grammar": 0.1,
+    "falseAlarms": 0.28,
+    "caught": null,
+    "n": [
+     10,
+     40,
+     25,
+     6
     ],
     "date": "2026-12-08",
     "pass": false

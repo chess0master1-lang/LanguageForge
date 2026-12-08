@@ -452,6 +452,14 @@ async function addGenerated(courseId, catId) {
   if (pu) { add.units.push(pu.unit); add.grammar.push(pu.grammar); add.sources.push({ title: 'How the language works — WALS and Grambank', use: `${profile.facts.length} typological facts (${profile.license}).` }); }
   const talk = await loadGenerated('talk', catId);   // conversation phrases, questions and branching talks (js/core/talk.js)
   if (talk?.levels) { const tu = talkUnits(talk, base + 1, course.name); add.units.push(...tu.units); add.grammar.push(...tu.grammar); add.vocab.push(...tu.vocab); add.sources.push({ title: 'Conversation phrases and talks', use: `${talk.review}. Every word is attested in the course's licensed sources.` }); }
+  // words beyond the 5,000 core words (scripts/vocab/add_words.py): last, so every earlier unit keeps its number
+  const more = await loadGenerated('vocab-more', catId);
+  if (more?.words?.length) {
+    const taught = new Set(course.vocab.filter(v => !v.sentence).map(v => String(v.t).toLowerCase())), last = Math.max(base, 0, ...add.units.map(u => u.n));
+    const mu = vocabUnits({ ...more, words: more.words.filter(r => !taught.has(r[0].toLowerCase())) }, last, 'cx');
+    mu.units.forEach(u => { u.title = u.title.replace(/^Core words (\w\d)/, 'More $1 words'); u.goal = `Learn ${u.size} less common words that real texts and conversations use.`; });
+    add.units.push(...mu.units); add.vocab.push(...mu.vocab);
+  }
   const skills = await loadGenerated('skills', catId);   // model dialogues, graded texts and full writing models (scripts/curriculum/skills.mjs)
   if (skills?.levels) {
     const all = k => Object.entries(skills.levels).flatMap(([level, d]) => (d[k] || []).map((x, i) => ({ id: `sk-${k[0]}-${level}-${i + 1}`, level, source: 'Original (LanguageForge)', license: `Original work. ${skills.review}`, ...x })));
@@ -463,7 +471,7 @@ async function addGenerated(courseId, catId) {
   if (talk?.levels) COURSES[courseId].talk = talk;
   if (comp.length) COURSES[courseId].comprehension = [...(course.comprehension || []), ...comp];
 }
-export function vocabUnits(data, base) {
+export function vocabUnits(data, base, key = 'cw') {
   const units = [], vocab = [];
   const rows = data?.words || [];
   for (const band of BANDS) {
@@ -478,7 +486,7 @@ export function vocabUnits(data, base) {
         goal: `Learn ${part.length} of the most frequent words in real ${band}-level text (frequency band is an automatic estimate).`,
         can: ['Recognise each word and its meaning', 'Understand it in a real sentence', 'Recall and write it'] });
       for (const [[w, g, pos, b, freq, ex, exEn, lemma, tr, au], i] of part) {
-        vocab.push({ id: `cw${i}`, t: w, g, pos: pos || 'word', cat: `core words ${b}`, u: n, lvl: b, freq,
+        vocab.push({ id: `${key}${i}`, t: w, g, pos: pos || 'word', cat: `core words ${b}`, u: n, lvl: b, freq,
           ex: ex ? [ex, exEn] : null, lemma: lemma || null, src: data.credit || 'Wiktionary (CC BY-SA)', ...(tr ? { tr } : {}), ...(au ? { audio: au } : {}) });
       }
     }

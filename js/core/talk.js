@@ -73,7 +73,7 @@ export function talkUnits(data, base, name = 'the language') {
     grammar.push({ id: `talk-intro-${L}`, u: n, level: L, intro: true, title: `Conversation ${L}: staying in the language`, summary: HOW[L][0], body: [...HOW[L], ...by.map(([k, ps]) => `${USES[k]}: ${ps.map(p => `${p.t} (${p.en})`).join(' · ')}`)], examples: by.slice(0, 4).map(([, ps]) => [ps[0].t, ps[0].en]),
       drills: d.phrases.filter(p => p.use === 'repair').concat(d.phrases.filter(p => p.use !== 'repair')).slice(0, 4).map(p => ({ p: `Say it in ${name}: ${p.en}`, a: [p.t, ...(p.tr ? [p.tr] : [])], x: p.t })) });
     d.phrases.forEach((p, i) => vocab.push({ id: `tk${L}${i}`, t: p.t, g: p.en, ...(p.tr ? { tr: p.tr } : {}), pos: 'phrase', cat: 'conversation', u: n, lvl: L, note: USES[p.use] || '', src: data.review }));
-    d.questions?.forEach((q, i) => vocab.push({ id: `tq${L}${i}`, t: q.t, g: q.en, en: [q.en], ...(q.tr ? { tr: q.tr } : {}), sentence: true, pos: 'sentence', cat: 'conversation', u: n, lvl: L, src: data.review }));
+    d.questions?.forEach((q, i) => vocab.push({ id: `tq${L}${i}`, t: q.t, g: q.en, en: [q.en], ...(q.tr ? { tr: q.tr } : {}), sentence: true, alts: [], pos: 'sentence', cat: 'conversation', u: n, lvl: L, src: data.review }));
   }
   return { units, vocab, grammar };
 }
