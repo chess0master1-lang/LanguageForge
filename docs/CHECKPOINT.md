@@ -1,5 +1,14 @@
 # Continuation checkpoint
 
+## State, 8 December 2026 (morning): read this first
+
+D = C:/Users/chess/LanguageForge-data, L = C:/Users/chess/LanguageForge-downloads. Spanish passes speaking and writing; nobody passes all four.
+- Agents: Korean talk (B1-C1 being enriched), Standard Arabic talk, Portuguese literature. Next: skills arb ko nl pl tr; talks nl pl tr sv uk el (briefs in D/talk, D/skills); literature it (D/lit/it), then nl.
+- Speech: `bash D/speech/run2.sh [ids]` transcribes the picks on the graphics card (slow on purpose: Commons limits downloads), then `node scripts/speech/build_picks.mjs D/speech <ids>`. Read the FSI dialogues (1960s) before shipping; meant to fill Spanish A2-B1. Same for other languages.
+- Melody: `measure_melody.mjs L/tatoeba-melody 32 <ids>` (log D/speech/melody.log), resumable.
+- Partner: D/llm, Qwen3.5-4B on port 8099; partner_eval.mjs takes ids separated by commas (log D/llm/eval_q4b4.log). No small model is good enough outside Spanish so far: try a larger one on the graphics card when it is free.
+- Korean, Turkish and Arabic word checks understand endings (scripts/curriculum/affix.mjs). Before briefing fi hu uz az ky ka ta te ml kn zu xh sw, calibrate them too, or authors flatten their text.
+
 **Resume here (7 Dec 2026, night): speaking first.** MISSION "Educational re-evaluation" governs; catalogue expansion is suspended.
 Gate: `node scripts/report/readiness.mjs` (docs/READINESS.md): 0 of 67 filled languages pass. Order of work:
 1. Conversation blocks, three authors at a time: `talk.mjs brief <id> C:/Users/chess/LanguageForge-data/talk/<id>`, author, read a sample (`talk/show.py`), `talk.mjs install`.

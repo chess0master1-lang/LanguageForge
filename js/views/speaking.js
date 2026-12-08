@@ -7,7 +7,8 @@ import { addStudyTime, ensureCourse } from '../core/learner.js';
 import { hasTTS, speak, canRecord, startRecording, pauseStats } from '../core/speech.js';
 import { audioUrlOf } from '../core/exercises.js';
 import { SPEAK_LEVELS, ANSWER_SECONDS, ANSWER_DEMAND, interview, questionBank, fluencyTask, liveDialogues, dialogueTurns, partnerSession, comparable, spokenSeconds } from '../core/speaking.js';
-import { decode, analyse, observations, melodySVG } from '../core/voice.js';
+import { decode, analyse, measured, observations, melodySVG } from '../core/voice.js';
+import { loadGenerated } from '../data/packs.js';
 
 const WEEK = 7 * 864e5;
 const mmss = s => `${Math.floor(s / 60)}:${String(Math.max(0, Math.round(s % 60))).padStart(2, '0')}`;
@@ -19,6 +20,7 @@ export default function speaking(el, [courseId]) {
   const est = Math.round(S().courses[course.id]?.skills?.speaking?.est || 1);
   let level = SPEAK_LEVELS[Math.max(0, Math.min(4, est - 1))];
   let ctl = null, timer = null, audio = null, dead = false, run = 0;   // run: the activity on screen; late callbacks of an older one are ignored
+  let stored = null;   // measured melodies of streamed recordings
   const tts = hasTTS(course), mic = canRecord();
 
   const hush = () => { try { audio?.pause(); } catch { /* none */ } try { speechSynthesis.cancel(); } catch { /* none */ } };
@@ -49,7 +51,7 @@ export default function speaking(el, [courseId]) {
   function home() {
     reset();
     const secs = spokenSeconds(S().log, course.id, Date.now() - WEEK);
-    const nQ = questionBank(course)[level].length, nD = liveDialogues(course, level).length, nC = comparable(course).length;
+    const nQ = questionBank(course)[level].length, nD = liveDialogues(course, level).length, nC = comparable(course, stored).length;
     const card = (a, ic, title, text, off) => html`<button class="opt" data-a="${a}" ${off ? 'disabled' : ''}><strong>${icon(ic, 18)} ${title}</strong><span>${off || text}</span></button>`;
     el.innerHTML = html`<div class="page">
       <div class="page-head"><div><h1>Speaking Studio</h1><p>${course.name}: understand, answer and keep talking, without a script.</p></div></div>
@@ -176,7 +178,7 @@ export default function speaking(el, [courseId]) {
   // ---------- Melody and rhythm beside a native recording ----------
   function melody() {
     reset();
-    const at = SPEAK_LEVELS.indexOf(level), all = shuffle(comparable(course));
+    const at = SPEAK_LEVELS.indexOf(level), all = shuffle(comparable(course, stored));
     const list = all.sort((a, b) => Math.abs(SPEAK_LEVELS.indexOf(a.lvl) - at) - Math.abs(SPEAK_LEVELS.indexOf(b.lvl) - at)).slice(0, 10);
     let i = 0, model = null, me = null, rec = null, state = 'ready', msg = '';
     const draw = () => {
@@ -190,7 +192,7 @@ export default function speaking(el, [courseId]) {
           <p class="tiny faint">Native audio: ${v.audio[1]} · ${v.audio[2]}${v.audio[3] ? ` · ${v.audio[3]}` : ''}. This shows melody and timing, not whether each sound was right.</p>
           <div class="ex-actions"><span class="spacer"></span><button class="btn" data-a="next">Next ${icon('arrow')}</button></div></div></div>`;
     };
-    const load = async () => { model = me = rec = null; msg = ''; state = 'ready'; draw(); const my = run, v = list[i]; let m = null; try { m = analyse(await decode(audioUrlOf(v))); } catch { m = null; } if (my !== run || dead || list[i] !== v) return; model = m; if (!m) msg = 'This recording could not be analysed. You can still listen and imitate it.'; if (state === 'ready') draw(); };
+    const load = async () => { model = me = rec = null; msg = ''; state = 'ready'; draw(); const my = run, v = list[i]; let m = null; try { m = measured(stored?.m?.[v.audio[0]]) || analyse(await decode(audioUrlOf(v))); } catch { m = null; } if (my !== run || dead || list[i] !== v) return; model = m; if (!m) msg = 'This recording could not be analysed. You can still listen and imitate it.'; if (state === 'ready') draw(); };
     on(async a => {
       if (a === 'play') say(list[i].t, audioUrlOf(list[i]));
       if (a === 'stop') talk.stop?.();
@@ -224,5 +226,7 @@ export default function speaking(el, [courseId]) {
   }
 
   home();
+  const opened = run;
+  loadGenerated('melody', course.catalogId || course.id).then(m => { stored = m; if (m && run === opened && !dead) home(); }).catch(() => {});
   return () => { dead = true; reset(); };
 }

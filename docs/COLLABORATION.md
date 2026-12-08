@@ -121,3 +121,4 @@ them; the "Original work" label stays the default for the rest. Those blocks quo
 `#/oral/<course>/<level>` (unseen situations, led and rated by a person; results in `state.courses[id].orals`). Both are linked
 from the Speaking Studio. js/app.js: the library no longer calls a course a "complete" C1 route.
 - 7 Dec 2026 (night), UI: js/views/exam.js (spoken section shown as “sentences aloud”, link to the oral examination), js/views/course.js (exam card text), js/views/status.js (per-skill readiness card from data/readiness.json).
+- 8 Dec 2026, UI: js/views/talk.js (recordings of connected speech with level, kind and a tappable automatic transcript), js/views/immersion.js (`#/immersion/<course>/lit/<id>`: whole works of literature with a LibriVox recording, choice questions and talking points; data/literature), js/views/speaking.js (Match the melody also uses streamed Tatoeba recordings whose melody is stored in data/melody).

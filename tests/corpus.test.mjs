@@ -192,3 +192,19 @@ test('whole stories: English page by page, questions with answers, author credit
   const de = await ensureCourse('de'), s = de.texts.filter(t => t.id.startsWith('story'));
   assert.ok(s.length >= 25 && s.every(t => de.units.some(u => u.n === t.u && u.level === t.level)), 'German stories join written units of their level');
 });
+
+test('Literature: whole works with narration, notes found in the text, choice questions and talking points', async () => {
+  const { readdirSync, readFileSync } = await import('node:fs');
+  for (const f of readdirSync(new URL('../data/literature/', import.meta.url))) for (const t of JSON.parse(readFileSync(new URL(`../data/literature/${f}`, import.meta.url), 'utf8')).texts) {
+    const all = t.paras.join(' ').toLowerCase();
+    assert.ok(t.words >= 700 && t.audio.url.startsWith('https://') && t.page && t.text && t.license && t.talk.length >= 3, `${f} ${t.name}`);
+    for (const [w] of t.notes) assert.ok(all.includes(w.toLowerCase()), `${f} ${t.name}: ${w}`);
+    for (const q of t.qs) assert.ok(q.options.length === 4 && q.options[q.a], `${f} ${t.name}: ${q.q}`);
+    assert.ok(!/=\S[^=]*=/.test(all), `${f} ${t.name}: markup`);
+  }
+});
+
+test('Stored melodies: every one has a usable curve', async () => {
+  const { readdirSync, readFileSync } = await import('node:fs'), { measured } = await import('../js/core/voice.js');
+  for (const f of readdirSync(new URL('../data/melody/', import.meta.url))) { const m = Object.values(JSON.parse(readFileSync(new URL(`../data/melody/${f}`, import.meta.url), 'utf8')).m).map(measured); for (const x of m) assert.ok(x.seconds >= 0.3 && x.curve.filter(v => v != null).length >= 5 && x.curve.every(v => v == null || Math.abs(v) <= 14), f); }
+});

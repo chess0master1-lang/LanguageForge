@@ -4,6 +4,7 @@
 //   node scripts/curriculum/talk.mjs install <id> <file>   gate, then data/talk/<id>.json
 // Every target-language word must be attested in the course's licensed sources; talks must branch, end and understand
 // their own model replies. Model-assisted content, marked as awaiting native-speaker review.
+import { AFFIX, affixCheck } from './affix.mjs';
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 globalThis.localStorage ||= { getItem: () => null, setItem() {}, removeItem() {} };
 const root = new URL('../../', import.meta.url);
@@ -53,7 +54,8 @@ export function tokenCheck(id, course) {
   const c = corpusTokens(id, course), set = c.set || c.tokens || c, chars = !!c.chars;
   if (chars) return charCheck(id, course, set);
   const split = t => (String(t).normalize('NFC').match(/[\p{L}\p{M}'’-]+/gu) || []).map(x => x.replace(/^[-'’]+|[-'’]+$/g, '')).filter(Boolean);
-  return { chars, size: t => split(t).length, missing: t => split(t).filter((x, i) => !set.has(x.toLowerCase()) && !(i > 0 && /^\p{Lu}/u.test(x))) };
+  const ends = AFFIX[id] ? affixCheck(id, set) : null, low = x => x.toLowerCase().replace(/i̇/g, 'i');   // Korean and Turkish: stem plus attested ending
+  return { chars, size: t => split(t).length, missing: t => split(t).filter((x, i) => !set.has(x.toLowerCase()) && !ends?.ok(low(x)) && !(i > 0 && /^\p{Lu}/u.test(x))) };
 }
 // Scripts without spaces: a pair of neighbouring characters is attested when the sources contain it, when it lies inside a
 // listed word, or when it is only the seam between two listed words (two bare characters count as words side by side only

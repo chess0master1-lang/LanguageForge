@@ -22,6 +22,7 @@ export const GATE = {
   heard: 10,           // … of which asked by a recorded native speaker
   dialogues: 8,        // model conversations
   oral: 6,             // unseen situations kept for the oral examination
+  compareEasy: 40,     // of them at A1 and A2: added 8 December 2026, when the large courses turned out to have none below B1
   compare: 100,        // native sentences whose melody and rhythm the learner's recording can be laid beside
   // listening
   clips: 100,          // recorded sentences
@@ -44,11 +45,11 @@ for (const id of ids) {
   const l = CATALOG.find(x => x.id === id), c = await P.ensureCourse(l?.course || id);
   if (!c) { console.error('no course', id); continue; }
   const unit = n => c.units.find(u => u.n === n)?.level, lv = x => x.level || unit(x.u);
-  const bank = SP.questionBank(c), talk = json(`data/talk/${id}.json`, { levels: {} }).levels, speech = json(`data/speech/${id}.json`, { items: [] }).items, sup = support[id] || {};
+  const bank = SP.questionBank(c), talk = json(`data/talk/${id}.json`, { levels: {} }).levels, speech = json(`data/speech/${id}.json`, { items: [] }).items, sup = support[id] || {}, lit = json(`data/literature/${id}.json`, { texts: [] }).texts;
   const vocab = json(`data/vocab/${id}.json`, { words: [] }).words, levels = {};
   const families = new Set(); let cumulative = 0;
   for (const L of LEVELS) {
-    const texts = [...(c.texts || []).filter(t => lv(t) === L).map(t => count((t.paras || []).map(p => Array.isArray(p) ? p[0] : p).join(' '), id)), ...(c.comprehension || []).filter(t => !t.reserved && t.level === L).map(t => count(t.text, id))];
+    const texts = [...(c.texts || []).filter(t => lv(t) === L).map(t => count((t.paras || []).map(p => Array.isArray(p) ? p[0] : p).join(' '), id)), ...lit.filter(t => t.level === L).map(t => t.words), ...(c.comprehension || []).filter(t => !t.reserved && t.level === L).map(t => count(t.text, id))];
 // word families, not forms: brindar and brindan are one (until 7 December 2026 every listed form counted)
     for (const v of c.vocab) if (!v.sentence && !v.reserved && !v.talk && (v.lvl === L || unit(v.u) === L)) families.add(String(v.lemma || v.t).toLowerCase());
     cumulative = families.size;
@@ -70,7 +71,7 @@ for (const id of ids) {
   // facts about the language rather than a level: measured, never assumed (data/speech-support.json holds the measurements)
   // Automatic scoring of single sounds was measured and rejected (docs/SPEAKING.md: two native readers disagree on 24% of sounds or more), so what counts is
   // a pronunciation unit at every level and enough native sentences to compare one's own recording with
-  const partner = sup.partner?.pass === true, pronunciation = SP.comparable(c).length >= GATE.compare && LEVELS.every(L => depth[id]?.levels?.[L]?.pronunciation);
+  const partner = sup.partner?.pass === true, near = SP.comparable(c, json(`data/melody/${id}.json`, null)), pronunciation = near.length >= GATE.compare && near.filter(v => v.lvl === 'A1' || v.lvl === 'A2').length >= GATE.compareEasy && LEVELS.every(L => depth[id]?.levels?.[L]?.pronunciation);
   const passes = Object.fromEntries(['speaking', 'listening', 'reading', 'writing'].map(k => [k, LEVELS.filter(L => !levels[L].missing[k].length)]));
   const ok = k => passes[k].length === 5 && (k !== 'speaking' || (partner && pronunciation)) && (k !== 'writing' || partner);
   rows.push({ id, name: l.name, structural: !!reg.languages.find(x => x.id === id)?.matrix?.complete, deep: !!depth[id]?.deep, partner, pronunciation, passes, levels,
@@ -88,7 +89,7 @@ writeFileSync(new URL('docs/READINESS.md', root), [
   `Generated ${summary.generated} by \`scripts/report/readiness.mjs\` for the ${rows.length} languages whose A0–C1 matrix is filled. Thresholds are the project's own teaching judgement (GATE in the script), not a CEFR measurement.`, '',
   '| Question | Languages |', '|---|---|',
   `| Structural coverage (matrix filled) | ${summary.structural} |`, `| Instructional depth (minimum quantities) | ${summary.deep} |`, `| **Speaking ready** | **${summary.speaking}** |`, `| Listening / reading / writing ready | ${summary.listening} / ${summary.reading} / ${summary.writing} |`, `| **Comprehensive (all four)** | **${summary.comprehensive}** |`,
-  `| Free conversation partner measured good enough | ${summary.partner} |`, `| Pronunciation taught at every level, with 100+ native sentences to compare with | ${summary.pronunciation} |`, '| Reviewed by native speakers | 0 |', '| Demonstrated with real learners | 0 |', '',
+  `| Free conversation partner measured good enough | ${summary.partner} |`, `| Pronunciation taught at every level, with 100+ native sentences to compare with (40+ at A1–A2) | ${summary.pronunciation} |`, '| Reviewed by native speakers | 0 |', '| Demonstrated with real learners | 0 |', '',
   'Levels that meet the material requirements (before partner and pronunciation):', ...['speaking', 'listening', 'reading', 'writing'].map(k => `- ${k}: ${worst(k)}`), '',
   '## Per language: levels met, then what is missing at the first level not met', '',
   '| Language | Speaking | Listening | Reading | Writing | First speaking gap | First listening gap | First reading gap |', '|---|---|---|---|---|---|---|---|',

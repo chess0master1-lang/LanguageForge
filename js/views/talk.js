@@ -8,14 +8,18 @@ import { addStudyTime, ensureCourse } from '../core/learner.js';
 import { loadGenerated } from '../data/packs.js';
 import { matchReply, TALK_LEVELS, USES, turnsOf, pathsOf } from '../core/talk.js';
 
-// listen without pausing, then retell aloud: the retelling is the exercise, so there is no transcript to lean on
-const listenCard = (v, course) => html`<div class="card stack" style="margin-top:12px"><h3>${v.title}</h3><video controls preload="none" playsinline src="${v.url}" style="width:100%;max-height:320px;border-radius:10px"></video>
-  <ol class="small"><li>Watch once without stopping. What is it about?</li><li>Watch again and say three things you understood, in ${course.name}.</li><li>Close it and retell it aloud for a minute, as if to a friend.</li><li>Copy one sentence you like: its speed, melody and pauses.</li></ol>
-  <div class="tiny faint">${Math.max(1, Math.round(v.seconds / 60))} min · <a href="${v.page}" target="_blank" rel="noopener">${v.credit}, ${v.license}</a> · streamed from Wikimedia Commons</div></div>`;
+// listen without pausing, then retell aloud: the retelling is the exercise, so the transcript (where there is one) stays closed until after it
+const clock = n => `${Math.floor(n / 60)}:${String(n % 60).padStart(2, '0')}`;
+const listenCard = (v, course) => html`<div class="card stack" data-listen style="margin-top:12px"><h3>${v.title}</h3><div class="tiny faint">${v.level} · ${v.kind} · ${Math.max(1, Math.round(v.seconds / 60))} min</div>
+  <video controls preload="none" playsinline style="width:100%;${v.audio ? 'height:54px' : 'max-height:320px'};border-radius:10px">${[...new Set([...(v.src || []), v.url])].map(u => html`<source src="${u}" ${/\.mov$/.test(u) ? 'type=video/quicktime' : /\.mp3$/.test(u) ? 'type=audio/mpeg' : ''}>`)}</video>
+  <ol class="small"><li>Listen once without stopping. What is it about?</li><li>Listen again and say three things you understood, in ${course.name}.</li><li>Close it and retell it aloud for a minute, as if to a friend.</li><li>Copy one sentence you like: its speed, melody and pauses.</li></ol>
+  ${v.script ? html`<details><summary>Check what you heard</summary><p class="tiny faint">Written by speech recognition, so a word here and there may be wrong. Tap a line to hear it again.</p><div class="stack" style="gap:2px;max-height:360px;overflow:auto">${v.script.map(([at, t]) => html`<button class="btn ghost sm" data-at="${at}" style="justify-content:flex-start;text-align:start;white-space:normal;height:auto"><span class="tiny faint">${clock(at)}</span> ${tl(t, course)}</button>`)}</div></details>` : ''}
+  <div class="tiny faint"><a href="${v.page}" target="_blank" rel="noopener">${v.credit}, ${v.license}</a> · streamed from ${/archive\.org/.test(v.url) ? 'the Internet Archive' : 'Wikimedia Commons'}</div></div>`;
 
 export default async function talk(el) {
   const course = activeCourse(), data = course?.talk, speech = course ? (await loadGenerated('speech', course.catalogId || course.id))?.items || [] : [];
-  const native = speech.length ? html`<h2 style="margin:26px 0 4px">Real people talking</h2><p class="muted small">Unscripted, at full speed. Hard before B2, and worth hearing from the start.</p>${speech.map(v => listenCard(v, course))}` : '';
+  const native = speech.length ? html`<h2 style="margin:26px 0 4px">Real people talking</h2><p class="muted small">Interviews, stories, talks and radio at full speed. Hard before B2, and worth hearing from the start.</p>${speech.map(v => listenCard(v, course))}` : '';
+  el.addEventListener('click', e => { const b = e.target.closest('[data-at]'), v = b?.closest('[data-listen]').querySelector('video'); if (v) { v.currentTime = +b.dataset.at; v.play().catch(() => {}); } });
   if (!data) { el.innerHTML = html`<div class="page narrow"><h1>Reacting conversations</h1><div class="callout">${icon('info')}<div>${course ? `No reacting conversations have been written for ${course.name} yet.` : 'Add a language first.'} <a href="#/conversation">Open Conversation</a></div></div>${native}</div>`.toString(); return; }
   const weak = () => S().custom[`${course.id}:talkweak`] || [];
   const home = () => {

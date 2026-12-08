@@ -7,11 +7,13 @@ import { cardId, addStudyTime, ensureCourse } from '../core/learner.js';
 import { comprehensionExercises } from '../core/exercises.js';
 import { createRunner } from '../ui/runner.js';
 import { recorder } from '../ui/record.js';
+import { loadGenerated } from '../data/packs.js';
 
 export default function immersion(el, [courseId, kind, id]) {
   const course = COURSES[courseId] || activeCourse();
   if (!course) { el.innerHTML = html`<div class="page narrow"><div class="card empty"><a class="btn primary" href="#/library">Add a language</a></div></div>`; return; }
   if (kind === 'band') return bandReader(el, course, id);
+  if (kind === 'lit') return literature(el, course, id);
   if (kind) return reader(el, course, kind, id);
   const items = [...course.texts.map(t => ({ ...t, k: 'text' })), ...course.dialogues.map(d => ({ source: 'Original (LanguageForge)', license: 'Original work', ...d, k: 'dialogue', kind: 'Dialogue' }))];
   const imm = S().profile.immersion || 0;
@@ -20,6 +22,7 @@ export default function immersion(el, [courseId, kind, id]) {
     <div class="card" style="margin-bottom:18px"><div class="setting"><div class="txt"><strong>Progressive interface immersion</strong><small>Gradually replaces navigation and buttons with ${course.name}${course.ui && Object.keys(course.ui).length ? '' : ' (no interface translation authored for this language yet)'}.</small></div>
       <div class="seg">${['Off', 'Navigation', '+ Buttons', 'Maximum'].map((l, i) => html`<button data-imm="${i}" aria-pressed="${imm === i}">${l}</button>`)}</div></div></div>
     ${course.vocab.some(v => v.sentence) ? html`<h2 style="margin:6px 0 12px">Real sentences by level <span class="tag verified">Tatoeba</span></h2><div class="grid auto" style="margin-bottom:22px">${['A1', 'A2', 'B1', 'B2', 'C1'].map(b => { const n = course.vocab.filter(v => v.sentence && v.lvl === b).length; return n ? html`<a class="lang-card" style="--hue:${course.hue};min-height:120px" href="#/immersion/${course.id}/band/${b}"><span class="tag">${b}</span><h3>Read ${b} sentences</h3><div class="meta">${n} human-translated sentences · ${course.vocab.filter(v => v.sentence && v.lvl === b && v.audio).length} with native audio</div></a>` : ''; })}</div>` : ''}
+    <div id="lit"></div>
     <div class="callout" style="margin-bottom:18px">${icon('spark')}<div>Ready for authentic text? The <a href="#/advanced/${course.id}">Advanced Lab</a> opens real Wikipedia articles in ${course.name} with tap-to-define.</div></div>
     ${items.length ? html`<div class="grid auto">${items.map(t => html`<a class="lang-card" style="--hue:${course.hue}" href="#/immersion/${course.id}/${t.k}/${t.id}">
       <div class="row"><span class="tag">${t.level}</span><span class="tag">${t.kind}</span></div><h3>${t.title}</h3>
@@ -30,6 +33,7 @@ export default function immersion(el, [courseId, kind, id]) {
     <div class="callout" style="margin-top:20px">${icon('info')}<div>Every text lists its source and licence. Only original, public-domain or openly licensed material is included. News, podcasts, audiobooks and songs require licensed sources and are not bundled; integrating openly licensed corpora (e.g. Tatoeba sentences, CC BY 2.0 FR) is on the roadmap.</div></div>
   </div>`;
   el.onclick = e => { const b = e.target.closest('[data-imm]'); if (b) { store.update(s => { s.profile.immersion = Number(b.dataset.imm); }); location.reload(); } };
+  loadGenerated('literature', course.catalogId || course.id).then(d => { const box = el.querySelector('#lit'); if (d && box) box.innerHTML = html`<h2 style="margin:6px 0 4px">Literature, read aloud</h2><p class="small muted">Whole works by well-known authors, each with a recording by a volunteer reader.</p><div class="grid auto" style="margin-bottom:22px">${d.texts.map(t => html`<a class="lang-card" style="--hue:${course.hue}" href="#/immersion/${course.id}/lit/${t.id}"><div class="row"><span class="tag">${t.level}</span>${S().courses[course.id]?.seen?.[t.id] ? html`<span class="tag">Read</span>` : ''}</div><h3>${tl(t.name, course)}</h3><div class="meta">${t.title} · ${t.author}</div><div class="tiny faint" style="margin-top:auto">${t.words.toLocaleString('en')} words · ${Math.round(t.audio.sec / 60)} min recording</div></a>`)}</div>`.toString(); });
   Promise.all([import('../data/packs.js'), import('../core/web.js')]).then(async ([P, W]) => {
     const dict = await P.loadDict(course.dictId || course.id);
     const box = el.querySelector('#media-links'); if (!box) return;
@@ -38,6 +42,32 @@ export default function immersion(el, [courseId, kind, id]) {
 }
 
 function tokens(text) { return text.split(/(\s+|[.,!?;:¡¿«»"“”()·،؛؟]+)/u).filter(x => x !== ''); }
+
+/** A whole work of literature with its LibriVox recording: read, check, then talk about it. The text has no English beside it; words open as usual. */
+async function literature(el, course, id) {
+  const d = await loadGenerated('literature', course.catalogId || course.id), item = d?.texts.find(t => t.id === id);
+  if (!item) { el.innerHTML = '<div class="page narrow"><p>Text not found.</p></div>'; return; }
+  const t0 = Date.now(), answers = {}, word = tok => (/^\s+$/.test(tok) || /^[.,!?;:¡¿«»"“”()·،؛؟—–-]+$/u.test(tok) ? tok : html`<span class="w" data-w="${tok}" tabindex="0">${tok}</span>`);
+  const right = () => item.qs.filter((q, i) => answers[i] === q.a).length;
+  const quiz = () => html`<h2>What did you understand?</h2>${item.qs.map((q, i) => html`<div class="card flat stack" style="margin-top:10px"><strong>${tl(q.q, course)}</strong>${q.options.map((o, k) => html`<button class="btn" data-q="${i}" data-k="${k}" ${answers[i] != null ? 'disabled' : ''} style="justify-content:flex-start;text-align:start;white-space:normal;height:auto">${answers[i] != null && k === q.a ? '✓ ' : answers[i] === k ? '✗ ' : ''}${tl(o, course)}</button>`)}</div>`)}
+    ${Object.keys(answers).length === item.qs.length ? html`<p style="margin-top:12px"><strong>${right()} of ${item.qs.length} right.</strong> ${right() < item.qs.length ? 'Go back to the passages behind the ones you missed.' : ''}</p>` : ''}`;
+  el.innerHTML = html`<div class="page narrow"><a class="btn ghost sm" href="#/immersion">${icon('back', 16)} Immersion</a>
+    <div class="row" style="margin-top:12px"><span class="tag">${item.level}</span><span class="tag">${item.words.toLocaleString('en')} words</span></div>
+    <h1 style="margin:8px 0 4px">${tl(item.name, course)}</h1><p class="muted">${item.author} · ${item.title}</p><p>${item.intro}</p>
+    <audio controls preload="none" src="${item.audio.url}" style="width:100%;margin:10px 0"></audio><p class="tiny faint">Read by ${item.audio.by} for <a href="${item.page}" target="_blank" rel="noopener">LibriVox</a>, streamed from the Internet Archive. Text: <a href="${item.text}" target="_blank" rel="noopener">${/wikisource/.test(item.text) ? 'Wikisource' : 'Project Gutenberg'}</a>. ${item.license}. The reader may follow a slightly different edition.</p>
+    <details class="disc"><summary>Words to know first</summary><ul class="small">${item.notes.map(([w, g]) => html`<li>${tl(w, course)}: ${g}</li>`)}</ul></details>
+    <article class="reader card" dir="${course.dir}" lang="${course.bcp47}" style="margin-top:14px">${item.paras.map(p => html`<p><span class="${`script-${course.script}`}">${tokens(p).map(word)}</span></p>`)}</article>
+    <div id="quiz" style="margin-top:18px">${quiz()}</div>
+    <div class="card stack" style="margin-top:18px"><h2>Now talk about it</h2><p class="small muted">Two minutes each, aloud, without notes. Use at least two words from the text.</p><ol>${item.talk.map(q => html`<li style="margin:6px 0">${tl(q, course)}</li>`)}</ol><a class="btn" href="#/speaking/${course.id}">${icon('mic', 16)} Speaking Studio</a></div>
+    <p class="tiny faint">${d.review}.</p></div>`.toString();
+  el.onclick = e => {
+    const w = e.target.closest('[data-w]'); if (w) return wordSheet(course, w.dataset.w);
+    const b = e.target.closest('[data-q]'); if (!b || answers[b.dataset.q] != null) return;
+    answers[b.dataset.q] = +b.dataset.k; el.querySelector('#quiz').innerHTML = quiz().toString();
+    if (Object.keys(answers).length === item.qs.length) store.update(s => { ensureCourse(s, course.id); addStudyTime(s, course.id, Math.min(90, (Date.now() - t0) / 60000)); s.courses[course.id].seen[item.id] = (s.courses[course.id].seen[item.id] || 0) + 1; s.log.push({ t: Date.now(), c: course.id, type: 'reading-done', ok: right() === item.qs.length ? 1 : 0 }); });
+  };
+  el.onkeydown = e => { const w = e.target.closest('[data-w]'); if (w && e.key === 'Enter') wordSheet(course, w.dataset.w); };
+}
 
 function reader(el, course, kind, id) {
   const item = kind === 'text' ? course.texts.find(t => t.id === id) : course.dialogues.find(d => d.id === id);

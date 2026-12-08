@@ -53,6 +53,9 @@ export function analyse(x) {
   return { seconds: (last - first + 1) * HOP / RATE, pauses, pauseSeconds: pauseFrames * HOP / RATE, range: vals.length ? vals[Math.floor(vals.length * 0.95)] - vals[Math.floor(vals.length * 0.05)] : 0, curve };
 }
 
+/** A stored measurement (scripts/speech/measure_melody.mjs) in the shape analyse() returns. */
+export const measured = r => r && ({ seconds: r[0], pauses: r[1], pauseSeconds: r[2], range: r[3], curve: r[4].split(',').map(x => (x === '' ? null : x / 2)) });
+
 /** Plain observations from two analyses. Thresholds are wide: native speakers differ from each other too. */
 export function observations(me, model) {
   const out = [], ratio = me.seconds / model.seconds;

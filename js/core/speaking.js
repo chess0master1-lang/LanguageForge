@@ -118,7 +118,8 @@ export function partnerSession(course, level, { rnd = Math.random } = {}) {
 }
 
 /** Native recordings the browser may analyse: bundled files only (Tatoeba's server does not allow other sites to read its audio). */
-export const comparable = course => course.vocab.filter(v => v.sentence && !v.reserved && v.audio && !/^https?:/.test(audioUrlOf(v)));
+// bundled recordings are analysed on the device; streamed ones count when their melody has been measured (data/melody/<id>.json)
+export const comparable = (course, melody) => course.vocab.filter(v => v.sentence && !v.reserved && v.audio && (!/^https?:/.test(audioUrlOf(v)) || melody?.m?.[v.audio[0]]));
 
 /** Seconds the learner has spoken aloud in recorded activities since a time. */
 export const spokenSeconds = (log, courseId, since = 0) => (log || []).reduce((a, x) => a + (x.type === 'timed' && x.c === courseId && x.t >= since ? x.dur || 0 : 0), 0);
