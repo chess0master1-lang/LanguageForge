@@ -4,6 +4,12 @@ _Last updated: 2026-12-03_
 
 This document records what is built, what is verified, what is limited, and what comes next. It is deliberately candid: nothing listed as "done" is a placeholder.
 
+## 2026-12-08 — slurs behind neutral English removed; Macedonian conversations; French C1 listening complete
+
+- The abuse filter read only the English side. A search of the original text in about 45 languages with a list of well-known slurs found 12 sentences and 5 accepted answers (hu fr mk ar tl uk); removed. About 20 word entries whose meaning is a slur or sexual insult went too, and about 20 glosses or examples were corrected (several were simply wrong: Serbian picu is pizza, Urdu کلو is kilo). The list covers only the best-known words.
+- Conversations for Macedonian (30 languages now). Await native-speaker review.
+- French: ten more repaired dialogues and two interviews; C1 speech 56 of 45 minutes, A2 4 of 5. Misheard words are corrected in scripts/speech/heard.json.
+
 ## 2026-12-08 — Italian literature and listening, five more conversation blocks, sentence corrections
 
 - Conversations for Bulgarian, Slovenian, Serbian, Danish, Norwegian and Catalan (29 languages now); four-skills texts for Hungarian, Croatian, Bulgarian, Slovenian, Serbian, Danish, Norwegian and Catalan. Await native-speaker review.

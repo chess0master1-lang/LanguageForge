@@ -16,7 +16,9 @@ EXPLICIT = re.compile(r"\b(dicks?|dick-\w+|puss(y|ies)|blow ?jobs?|hand ?jobs?|c
                       r"suck\w* .{0,12}(cocks?|penis(es)?)|real cocks|(my|your|his|her|their|girlfriend's|small|big|large|huge|love|like|appreciate|of) (penis(es)?|vaginas?|clitoris|vulvas?)|(love|want|like|have)\b.{0,20}\b(anal|oral) sex|performed oral sex)\b", re.I)
 NOT = re.compile(r"\bDick(?! (of|in) )\b|\bDicks\b|[Pp]uss(y|ies) ?(cat|willow)|[Pp]uss in")   # the name Dick, cats, catkins
 EARLY = re.compile(r"\b(rap(e|ed|es|ing|ists?)|porn\w*|penis(es)?|vaginas?|vulvas?|clitoris|masturbation|(anal|oral) sex|(have|had|has|having) sex|sex with|sex toys?)\b", re.I)
-ROWS = {8289633}   # Burmese proverb with slurs for Indians and Arakanese
+ROWS = {8289633,   # Burmese proverb with slurs for Indians and Arakanese
+        # slurs and insults behind a neutral English line: Arabic, French, Hungarian, Macedonian, Tagalog, Ukrainian
+        7040216, 10508120, 800736, 10121203, 8909372, 10021777, 8750071, 12938919, 4059947, 4105985, 11575288, 558769}
 
 
 def bad(english, band):
