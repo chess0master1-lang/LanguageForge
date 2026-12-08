@@ -96,7 +96,7 @@ This document records what is built, what is verified, what is limited, and what
 
 ## 2026-12-06 — closing depth blocks; Arabic and Chinese listening; honest clip grading
 
-- arb es fr it pt gl de lb nl af sv nb da is ro ca ru uk pl cs sk sl bg sr hr hy fa ur bn gu mr ne ta te kn ml ha tr az uz fi hu ka cy ga oc lt zh yue my ja ko vi th id jv tl mn sw xh now meet every quantity in docs/DEPTH.md at A1–C1 (none did before). Quantity only: the content is
+- arb es fr it pt gl de lb nl af sv nb da is ro ca ru uk pl cs sk sl bg sr hr el hy fa ur bn gu mr ne ta te kn ml he ha tr az uz fi hu ka cy ga oc lt zh yue my ja ko vi th id jv tl mn sw xh now meet every quantity in docs/DEPTH.md at A1–C1 (none did before). Quantity only: the content is
   authored, corpus-attested and awaiting native-speaker review.
 - Arabic pack from SLR46 (107 hand-selected clips, A1–B1) and Chinese B1 pack from AISHELL-3 (39 clips), both Apache-2.0:
   arb and zh are structurally complete.
@@ -713,3 +713,4 @@ project owner. Learners in those courses get device text-to-speech where a voice
 Lingua Libre has them.
 - 7 Dec 2026: Azerbaijani, Georgian and Mongolian complete (60 languages): Peace Corps lesson sentences for A1 and A2, cut with a speech recogniser and heard again; everyday FLEURS sentences for B1, none met earlier in the course. Macedonian has A1 and B1 clips. Mongolian has 30 recorded passages.
 - 7 Dec 2026: Greek complete (61 languages): FSI Greek Basic Course sentences for A1 and A2, FLEURS for B1. Azerbaijani, Georgian and Mongolian meet the depth standard (units, culture tasks, full-length writing models). Albanian has 42 A1 clips from the Peace Corps lessons. More US Government courses with audio found for Belarusian, Amharic, Lao and about twelve African languages (BLOCKERS).
+- 7 Dec 2026: Hebrew complete (62 languages), all at the depth standard: FSI Hebrew Basic Course for A1 and A2, FLEURS for B1, 30 recorded passages, depth block, culture units, full-length models. Greek depth block in.

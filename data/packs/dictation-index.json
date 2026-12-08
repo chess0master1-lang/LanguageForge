@@ -223,6 +223,23 @@
 "audio": 67
 },
 {
+"code": "slr_he",
+"id": "he",
+"name": "Hebrew",
+"script": "Hebr",
+"dir": "rtl",
+"bcp47": "he",
+"n": 63,
+"bands": {
+"A1": 22,
+"A2": 20,
+"B1": 21,
+"B2": 0,
+"C1": 0
+},
+"audio": 63
+},
+{
 "code": "slr_hr",
 "id": "hr",
 "name": "Croatian",

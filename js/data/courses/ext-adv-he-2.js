@@ -1287,14 +1287,14 @@ export const EXT_ADV_HE_2 = advBlock('he', 37, [
    ]
   },
   "writing": {
-   "prompt": "Write four or five sentences in Hebrew about one person’s day and abilities. Give a cause with כתוצאה מ-, add a point with בנוסף ל-, add another with חוץ מ-, and end with a contrast using בניגוד ל-.",
+   "prompt": "Write a paragraph of 120–150 words in Hebrew about one person’s day and abilities. Give a cause with כתוצאה מ-, add a point with בנוסף ל-, add another with חוץ מ-, and end with a contrast using בניגוד ל-.",
    "sub": "Uses כתוצאה מ-, בנוסף ל-, חוץ מ- and בניגוד ל- once each in correct form.",
    "use": [
     "כתוצאה",
     "בניגוד ל-"
    ],
    "model": [
-    "הוא איחר כתוצאה מהתאונה. בנוסף לכך, הוא נכשל בבחינה. בנוסף לאנגלית הוא מדבר צרפתית. חוץ מזה אינני יודע לרקוד. בניגוד לך, אני מסוגל לזהות את הטעויות שלי.",
+    "מרי היא מתרגמת, ואתמול עבר עליה יום ארוך במיוחד. היא יצאה מהבית מוקדם, אך כתוצאה מהתאונה שהייתה בכביש הראשי היא איחרה כמעט בשעה לפגישה חשובה. הלקוחות כבר היו חסרי סבלנות, אבל היא ביקשה סליחה, ישבה לידם ומיד התחילה לעבוד. במשך שלוש שעות תרגמה את השיחה מאנגלית לעברית ובחזרה, כמעט בלי לעצור. בנוסף לאנגלית היא מדברת צרפתית וספרדית, ולכן ביקשו ממנה להישאר גם אחר הצהריים כדי לתרגם כמה מכתבים. בערב חזרה הביתה עייפה, ובכל זאת בישלה ארוחה לכל המשפחה. חוץ מזה היא יודעת לנגן בפסנתר, וגם אתמול היא ניגנה חצי שעה לפני השינה. אבל מה שמרשים אותי יותר מכול הוא לא הכישרון שלה, אלא היחס שלה לטעויות. כשהיא טועה, היא אומרת זאת מיד, מתקנת וממשיכה הלאה. בניגוד לי, היא מסוגלת לזהות את הטעויות שלה ואפילו לצחוק עליהן.",
     "Cause, addition, further point and contrast each have their own marker."
    ]
   }

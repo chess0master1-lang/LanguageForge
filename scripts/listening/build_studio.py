@@ -51,9 +51,9 @@ SETS['id'] = ('Indonesian', 'id2/clips/{}.wav', 'native speaker', 'CC BY 4.0', '
 PC = ('{}', 'native speaker', 'Public domain', 'Peace Corps language lessons', 'Peace Corps language lessons — United States Peace Corps')
 FSI = ('{}', 'native speaker', 'Public domain', 'Foreign Service Institute', 'Basic Course recordings — Foreign Service Institute, US Department of State')
 FLEURS = ('native speaker', 'CC BY 4.0', 'FLEURS', 'FLEURS — Google')   # clips whose path starts with fleurs/
-SETS.update(az=('Azerbaijani', *PC), ka=('Georgian', *PC), mk=('Macedonian', *PC), mn=('Mongolian', *PC), sq=('Albanian', *PC), el=('Greek', *FSI))
-SCRIPT = {'bg': 'Cyrl', 'hi': 'Deva', 'ka': 'Geor', 'mk': 'Cyrl', 'mn': 'Cyrl', 'el': 'Grek'}
-CROWD = {'uz', 'cy', 'hr', 'oc', 'sr', 'id', 'az', 'ka', 'mk', 'mn', 'el', 'sq'}   # several speakers, recorded on their own devices
+SETS.update(az=('Azerbaijani', *PC), ka=('Georgian', *PC), mk=('Macedonian', *PC), mn=('Mongolian', *PC), sq=('Albanian', *PC), el=('Greek', *FSI), he=('Hebrew', *FSI))
+SCRIPT = {'bg': 'Cyrl', 'hi': 'Deva', 'ka': 'Geor', 'mk': 'Cyrl', 'mn': 'Cyrl', 'el': 'Grek', 'he': 'Hebr'}
+CROWD = {'uz', 'cy', 'hr', 'oc', 'sr', 'id', 'az', 'ka', 'mk', 'mn', 'el', 'sq', 'he'}   # several speakers, recorded on their own devices
 
 
 def even(clip):
@@ -74,12 +74,12 @@ if __name__ == '__main__':
                 s.append([B.BASE + n, text, [], band, [mp3, by, li, sh], [], None, f'{ref[0] if ref else clip} · {sh} · {li}'])
         bands = {b: sum(r[3] == b for r in s) for b in BANDS}
         if any(r[4][3] == 'FLEURS' for r in s): long, lic = f'{long}; {FLEURS[3]}', f'{lic}; {FLEURS[1]}'
-        pack = {'code': f'slr_{cid}', 'name': name, 'script': SCRIPT.get(cid, 'Latn'), 'dir': 'ltr', 'charTokens': False, 'bcp47': cid, 'totalPairs': len(s), 'audioCount': len(s), 'bands': bands,
+        pack = {'code': f'slr_{cid}', 'name': name, 'script': SCRIPT.get(cid, 'Latn'), 'dir': 'rtl' if cid == 'he' else 'ltr', 'charTokens': False, 'bcp47': cid, 'totalPairs': len(s), 'audioCount': len(s), 'bands': bands,
                 'source': long, 'license': lic, 'part': 'Dictation',
                 'note': f'{len(s)} ' + ('clips of natural conversation by many Welsh speakers (northern and southern, colloquial forms as spoken)' if cid == 'cy' else 'short sentences by many native speakers, recorded in the Croatian parliament' if cid == 'hr' else 'recordings by volunteer native speakers' if cid in CROWD else 'studio recordings by one native speaker') + f', with transcripts ({short}, {lic}; silence at the ends removed, capitals and punctuation added where the source leaves them out). Bands are judged from the sentence (model-assisted, awaiting native-speaker review), not a CEFR measurement. The source has no English translations, so these are listen-and-write exercises only.',
                 's': s, 'words': []}
         json.dump(pack, open(f'data/packs/slr_{cid}.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
         ip = 'data/packs/dictation-index.json'; idx = json.load(open(ip, encoding='utf-8'))
-        idx['packs'] = sorted([x for x in idx['packs'] if x['code'] != pack['code']] + [{'code': pack['code'], 'id': cid, 'name': name, 'script': SCRIPT.get(cid, 'Latn'), 'dir': 'ltr', 'bcp47': cid, 'n': len(s), 'bands': bands, 'audio': len(s)}], key=lambda x: x['code'])
+        idx['packs'] = sorted([x for x in idx['packs'] if x['code'] != pack['code']] + [{'code': pack['code'], 'id': cid, 'name': name, 'script': SCRIPT.get(cid, 'Latn'), 'dir': 'rtl' if cid == 'he' else 'ltr', 'bcp47': cid, 'n': len(s), 'bands': bands, 'audio': len(s)}], key=lambda x: x['code'])
         json.dump(idx, open(ip, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
         print(cid, len(s), bands, flush=True)
