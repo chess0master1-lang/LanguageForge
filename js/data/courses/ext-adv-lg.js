@@ -1296,7 +1296,7 @@ export const EXT_ADV_LG = advBlock('lg', 24, [
    ]
   },
   "writing": {
-   "prompt": "Write about your daily habits in Luganda. Say what you do every day, what you read, what you like to do and one thing that has changed recently.",
+   "prompt": "Write about your daily habits in Luganda. Say what you do every day, what you read, what you like to do and one thing that has changed recently. Write 80 to 100 words.",
    "sub": "Habit sentences with buli lunaku, one sentence with -kya- or si-kya- (still / no longer), and a lasting state with -beera.",
    "use": [
     "buli lunaku",
@@ -1304,8 +1304,8 @@ export const EXT_ADV_LG = advBlock('lg', 24, [
     "amannyo"
    ],
    "model": [
-    "Nsenya amannyo gange buli lunaku. Nsoma amawulire buli lunaku. Njagala okuzannya omupiira. Sikyali mulwadde. Katonda abeera mwesigwa.",
-    "The model repeats the habit frame buli lunaku and marks a change with Sikyali."
+    "Buli lunaku nzuukuka ku makya ne nsaba. Nsenya amannyo gange, ne nnaaba, ne nnywa caayi. Nkolera mu ddwaliro, era njagala nnyo omulimu gwange. Ku ssaawa musanvu ndya ekyemisana ne mikwano gyange. Buli lunaku nsoma amawulire, naye ku Ssande nsoma ebitabo. Akawungeezi nfumba emmere ne ndya n'abaana bange. Njagala okuzannya omupiira n'okuwuliriza ennyimba. Omwezi oguwedde nnali mulwadde, nga sisobola kuzannya. Kati sikyali mulwadde, era mpulira bulungi. Nkyayiga Olungereza, era buli lunaku mpandiika ebigambo ebipya bitaano. Ekiro nneebaka ku ssaawa nnya. Bulijjo mbeera musanyufu, kubanga abaana bange bali bulungi.",
+    "The model repeats the habit frame buli lunaku, marks a change with sikyali and something still going on with nkyayiga, and closes with a lasting state (mbeera musanyufu)."
    ]
   }
  },
@@ -1494,7 +1494,7 @@ export const EXT_ADV_LG = advBlock('lg', 24, [
    ]
   },
   "writing": {
-   "prompt": "A friend has not arrived. Write a short paragraph in Luganda speculating about where they are and why, and end with what you think will happen.",
+   "prompt": "A friend has not arrived. Write a short paragraph in Luganda speculating about where they are and why, and end with what you think will happen. Write 100 to 130 words.",
    "sub": "A question, at least two guesses with oba osanga and -yinza oku-, a contrast with naye, and a closing opinion with ndowooza nti.",
    "use": [
     "ayinza",
@@ -1502,7 +1502,7 @@ export const EXT_ADV_LG = advBlock('lg', 24, [
     "oyinza"
    ],
    "model": [
-    "Tom ali wa? Simanyi. Oba osanga ali mu kibuga. Ayinza okuba mulwadde. Oyinza okulowooza nti Tom munafu, naye Tom mukozi nnyo. Ndowooza nti Tom ajja kujja.",
+    "Tom ali wa? Twalagaanye okusisinkana ku ssaawa munaana, naye kati ssaawa kkumi era tannajja. Simanyi ki ekibaddewo. Mmukubidde essimu emirundi esatu, naye tagikutte. Oba osanga ali mu kibuga, era ku luguudo waliwo emmotoka nnyingi. Oba osanga essimu ye eweddeko omuliro. Ayinza okuba ku mulimu, kubanga leero balina emirimu mingi. Ayinza n'okuba omulwadde, kubanga jjo yagambye nti omutwe gumuluma. Oyinza okulowooza nti Tom munafu oba nti yeerabidde, naye ekyo sikikkiriza. Tom mukozi nnyo, era bulijjo ajja nga bukyali. Wabweru enkuba etonnya, era ayinza okuba mu bbaasi. Njagala okulinda ekitundu ky'essaawa, era oluvannyuma nja kugenda ku nnyumba ye. Ndowooza nti Tom ajja kujja, era ajja kutubuulira ekibaddewo.",
     "The model layers guesses of different strength (oba osanga, ayinza) before a final opinion."
    ]
   }

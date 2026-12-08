@@ -96,7 +96,7 @@ This document records what is built, what is verified, what is limited, and what
 
 ## 2026-12-06 — closing depth blocks; Arabic and Chinese listening; honest clip grading
 
-- arb es fr it pt gl de lb nl af sv nb da is ro ca ru uk be pl cs sk sl bg sr hr el hy fa ur bn gu mr ne ta te kn ml he ha tr az uz fi hu ka cy ga oc lt zh yue my ja ko vi th id jv tl mn sw zu xh now meet every quantity in docs/DEPTH.md at A1–C1 (none did before). Quantity only: the content is
+- arb es fr it pt gl de lb nl af sv nb da is ro ca ru uk be pl cs sk sl bg sr hr el hy fa ur bn gu mr ne ta te kn ml he ha tr az uz fi hu ka cy ga oc lt zh yue my ja ko vi th id jv tl mn sw zu xh lg now meet every quantity in docs/DEPTH.md at A1–C1 (none did before). Quantity only: the content is
   authored, corpus-attested and awaiting native-speaker review.
 - Arabic pack from SLR46 (107 hand-selected clips, A1–B1) and Chinese B1 pack from AISHELL-3 (39 clips), both Apache-2.0:
   arb and zh are structurally complete.
@@ -716,3 +716,4 @@ Lingua Libre has them.
 - 7 Dec 2026: Hebrew complete (62 languages), all at the depth standard: FSI Hebrew Basic Course for A1 and A2, FLEURS for B1, 30 recorded passages, depth block, culture units, full-length models. Greek depth block in.
 - 7 Dec 2026: Belarusian complete (63 languages, all at the depth standard): Defense Language Institute tapes for A1 and A2, FLEURS for B1, 27 recorded passages with translated questions, depth block, culture units, full-length models.
 - 7 Dec 2026: Zulu complete (64 languages, all at the depth standard): Peace Corps lessons for A1 and A2 (phrases matched to the published lesson text, heard again with the recogniser), FLEURS for B1, 30 recorded passages, depth block, culture and register units, full-length models.
+- 7 Dec 2026: Luganda complete and at the depth standard: FSI Luganda Basic Course tapes for A1 and A2, FLEURS for B1 (spelling standardised), 30 recorded passages, two pronunciation units from the course’s tone synopsis, culture and register units, full-length models. Macedonian complete (66 languages): its A2 clips are short sentences cut out of longer FLEURS readings. The same method can fill A2 and B1 for et lv ms mt ceb hi bos ky; their A1 cells still need everyday speech.

@@ -427,6 +427,23 @@
 "audio": 138
 },
 {
+"code": "slr_lg",
+"id": "lg",
+"name": "Luganda",
+"script": "Latn",
+"dir": "ltr",
+"bcp47": "lg",
+"n": 105,
+"bands": {
+"A1": 46,
+"A2": 38,
+"B1": 21,
+"B2": 0,
+"C1": 0
+},
+"audio": 105
+},
+{
 "code": "slr_lt",
 "id": "lt",
 "name": "Lithuanian",
@@ -450,15 +467,15 @@
 "script": "Cyrl",
 "dir": "ltr",
 "bcp47": "mk",
-"n": 55,
+"n": 84,
 "bands": {
 "A1": 30,
-"A2": 0,
+"A2": 29,
 "B1": 25,
 "B2": 0,
 "C1": 0
 },
-"audio": 55
+"audio": 84
 },
 {
 "code": "slr_ml",

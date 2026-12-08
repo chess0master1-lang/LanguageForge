@@ -22,6 +22,8 @@
   az ka mk mn zu (A1, A2), sq (A1)  Peace Corps language lessons (files.peacecorps.gov, US Government work, public domain; the agency asks for credit and no logo):
       sentences found with cut_sentences.py and heard again with verify_clips.py: <downloads>/peacecorps/cut/<id>/
   el  Greek Basic Course (Foreign Service Institute, US Department of State, public domain), 1960s studio tapes, same two scripts: <downloads>/fsi/cut/el/
+  lg  Luganda Basic Course (Foreign Service Institute, 1968, public domain), phrases matched by place to the printed lessons: <downloads>/fsi/cut/lg/
+  mk A2  short sentences cut out of longer FLEURS readings with cut_sentences.py: <downloads>/fleurs/cut2/mk/
   B1 of those courses: FLEURS (Google, CC BY 4.0), everyday sentences chosen one by one from fetch_fleurs.py: <downloads>/fleurs/clips/<id>/
       (none is in the course's lis_ pack, its recorded passages or its B1 reading passages)
 
@@ -52,9 +54,9 @@ PC = ('{}', 'native speaker', 'Public domain', 'Peace Corps language lessons', '
 FSI = ('{}', 'native speaker', 'Public domain', 'Foreign Service Institute', 'Basic Course recordings — Foreign Service Institute, US Department of State')
 DLI = ('{}', 'native speaker', 'Public domain', 'Defense Language Institute', 'Belorussian Basic Course recordings — Defense Language Institute, US Department of Defense')
 FLEURS = ('native speaker', 'CC BY 4.0', 'FLEURS', 'FLEURS — Google')   # clips whose path starts with fleurs/
-SETS.update(az=('Azerbaijani', *PC), ka=('Georgian', *PC), mk=('Macedonian', *PC), mn=('Mongolian', *PC), sq=('Albanian', *PC), zu=('Zulu', *PC), el=('Greek', *FSI), he=('Hebrew', *FSI), be=('Belarusian', *DLI))
+SETS.update(az=('Azerbaijani', *PC), ka=('Georgian', *PC), mk=('Macedonian', *PC), mn=('Mongolian', *PC), sq=('Albanian', *PC), zu=('Zulu', *PC), el=('Greek', *FSI), he=('Hebrew', *FSI), lg=('Luganda', *FSI), be=('Belarusian', *DLI))
 SCRIPT = {'bg': 'Cyrl', 'hi': 'Deva', 'ka': 'Geor', 'mk': 'Cyrl', 'mn': 'Cyrl', 'el': 'Grek', 'he': 'Hebr', 'be': 'Cyrl'}
-CROWD = {'uz', 'cy', 'hr', 'oc', 'sr', 'id', 'az', 'ka', 'mk', 'mn', 'el', 'sq', 'he', 'be', 'zu'}   # several speakers, recorded on their own devices
+CROWD = {'uz', 'cy', 'hr', 'oc', 'sr', 'id', 'az', 'ka', 'mk', 'mn', 'el', 'sq', 'he', 'be', 'zu', 'lg'}   # several speakers, recorded on their own devices
 
 
 def even(clip):

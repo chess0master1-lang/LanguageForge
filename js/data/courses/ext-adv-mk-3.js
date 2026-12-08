@@ -241,15 +241,15 @@ export const EXT_ADV_MK_3 = advBlock('mk', 40, [
    ]
   },
   "writing": {
-   "prompt": "Write a short thank-you message in two parts. First thank a respected host, using Вие forms, for inviting you, and politely ask the guests to sign at the bottom with Ве молам. Then write to your friend Tom with Ти forms: ask him not to be mad and thank him for doing this. Keep Вие forms for the host and Ти forms for the friend and do not mix them inside one sentence. Write about four or five short sentences using frames from this unit and the examples. A good answer picks Ви and Ве for the host and ти and те for the friend.",
+   "prompt": "Write a short thank-you message in two parts. First thank a respected host, using Вие forms, for inviting you, and politely ask the guests to sign at the bottom with Ве молам. Then write to your friend Tom with Ти forms: ask him not to be mad and thank him for doing this. Keep Вие forms for the host and Ти forms for the friend and do not mix them inside one sentence. Write 120–150 words, using frames from this unit and the examples. A good answer picks Ви and Ве for the host and ти and те for the friend.",
    "sub": "Uses Ви благодарам and Ве молам for the host and Фала ти and Те молам for Tom.",
    "use": [
     "доле",
     "ракувајте"
    ],
    "model": [
-    "Ви благодарам што ме поканивте тука. Потпишете се доле, Ве молам. Те молам, не се лути. Фала ти што го направи ова, Том. Ве молам ракувајте се.",
-    "The model uses Ви благодарам and Ве молам for the host and Те молам and Фала ти for the friend Tom."
+    "Почитувана госпоѓо Петровска, Ви благодарам што ме поканивте на вечера во Вашиот дом. Ви благодарам и што ме запознавте со Вашите пријатели. Ве молам да ми простите што морам да си одам порано, бидејќи имам воз. Ќе ми биде мило ако и Вие дојдете кај мене на гости. Драги гости, ве молам, потпишете се доле, под мојата порака, за да ѝ заблагодариме на домаќинката сите заедно. На крајот, ве молам, ракувајте се со неа и поздравете ја и од мое име. Со почит, Марко.  Здраво, Том! Те молам, не се лути што си одам без тебе. Знам дека ти ветив дека ќе си одиме заедно, но возот тргнува во десет. Фала ти што го направи ова за мене: без твојата помош немаше да најдам убав подарок за домаќинката. Ако имаш време во сабота, дојди кај мене, па ќе ти раскажам сѐ. Поздрав, Марко.",
+    "The model uses Ви благодарам and Ве молам for the host and Те молам and Фала ти for the friend Tom. Polite Вие to one person takes a capital; ве молам to several guests does not."
    ]
   },
   "situations": [

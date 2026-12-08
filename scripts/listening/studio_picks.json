@@ -5092,6 +5092,153 @@
     "lesson 9, 103.99 s"
    ]
   ],
+  "A2": [
+   [
+    "fleurs/cut2/mk/1_1.wav",
+    "Апија е главниот град на Самоа.",
+    "sentence 1684, part from 0 s"
+   ],
+   [
+    "fleurs/cut2/mk/2_2.wav",
+    "Главен град на Молдавија е Кишињев.",
+    "sentence 1905, part from 0.71 s"
+   ],
+   [
+    "fleurs/cut2/mk/3_1.wav",
+    "Пливањето е безбедно.",
+    "sentence 1944, part from 7.05 s"
+   ],
+   [
+    "fleurs/cut2/mk/4_2.wav",
+    "Тие даваат и сенка.",
+    "sentence 1746, part from 5.75 s"
+   ],
+   [
+    "fleurs/cut2/mk/5_1.wav",
+    "Другото локално пиво се вика „Манта“.",
+    "sentence 1590, part from 9.23 s"
+   ],
+   [
+    "fleurs/cut2/mk/7_1.wav",
+    "Моментално не правиме ништо.",
+    "sentence 1322, part from 1.93 s"
+   ],
+   [
+    "fleurs/cut2/mk/8_1.wav",
+    "Засега, тоа секако е доволно.",
+    "sentence 1322, part from 11.56 s"
+   ],
+   [
+    "fleurs/cut2/mk/9_1.wav",
+    "Водата е друг пример.",
+    "sentence 603, part from 0 s"
+   ],
+   [
+    "fleurs/cut2/mk/10_1.wav",
+    "Немаше никој во апартманот.",
+    "sentence 213, part from 0 s"
+   ],
+   [
+    "fleurs/cut2/mk/11_2.wav",
+    "Тој почина во вторникот во Осака.",
+    "sentence 308, part from 0 s"
+   ],
+   [
+    "fleurs/cut2/mk/12_1.wav",
+    "Тоа е мое мислење.",
+    "sentence 220, part from 9.49 s"
+   ],
+   [
+    "fleurs/cut2/mk/13_2.wav",
+    "Тогаш сијалицата треба да се смени.",
+    "sentence 364, part from 0 s"
+   ],
+   [
+    "fleurs/cut2/mk/14_1.wav",
+    "Што е клетка?",
+    "sentence 577, part from 0 s"
+   ],
+   [
+    "fleurs/cut2/mk/15_1.wav",
+    "Сепак, ова не е евтино.",
+    "sentence 1192, part from 0 s"
+   ],
+   [
+    "fleurs/cut2/mk/16_1.wav",
+    "Сепак, ова не е вистина.",
+    "sentence 1935, part from 1.23 s"
+   ],
+   [
+    "fleurs/cut2/mk/17_1.wav",
+    "Личеле на соби.",
+    "sentence 600, part from 1.04 s"
+   ],
+   [
+    "fleurs/cut2/mk/18_2.wav",
+    "Оцелотите сакаат да јадат мали животни.",
+    "sentence 1362, part from 1.0 s"
+   ],
+   [
+    "fleurs/cut2/mk/19_1.wav",
+    "Жените готвеле во дворот.",
+    "sentence 1299, part from 0 s"
+   ],
+   [
+    "fleurs/cut2/mk/22_1.wav",
+    "Се промени законот во Франција.",
+    "sentence 303, part from 0 s"
+   ],
+   [
+    "fleurs/cut2/mk/23_1.wav",
+    "Може да се извитка во мали форми.",
+    "sentence 1479, part from 3.81 s"
+   ],
+   [
+    "fleurs/cut2/mk/24_1.wav",
+    "Ќе почне да се однесува како вода.",
+    "sentence 237, part from 0 s"
+   ],
+   [
+    "fleurs/cut2/mk/25_2.wav",
+    "Секако не беше фер.",
+    "sentence 1577, part from 3.82 s"
+   ],
+   [
+    "fleurs/cut2/mk/26_1.wav",
+    "Монтевидео има суптропска клима.",
+    "sentence 1157, part from 0 s"
+   ],
+   [
+    "fleurs/cut2/mk/27_1.wav",
+    "Популацијата на Ватикан е околу 800 луѓе.",
+    "sentence 1975, part from 0 s"
+   ],
+   [
+    "fleurs/cut2/mk/28_1.wav",
+    "Животните се составени од голем број клетки.",
+    "sentence 593, part from 0.4 s"
+   ],
+   [
+    "fleurs/cut2/mk/29_1.wav",
+    "Зајат не беше повреден во инцидентот.",
+    "sentence 341, part from 0.4 s"
+   ],
+   [
+    "fleurs/cut2/mk/30_1.wav",
+    "Повеќето од нив работат независно.",
+    "sentence 816, part from 5.83 s"
+   ],
+   [
+    "fleurs/cut2/mk/31_1.wav",
+    "Сè во Универзумот е создадено од материја.",
+    "sentence 1698, part from 0 s"
+   ],
+   [
+    "fleurs/cut2/mk/32_1.wav",
+    "Најпопуларните се наоѓаат во три области.",
+    "sentence 1646, part from 6.07 s"
+   ]
+  ],
   "B1": [
    [
     "fleurs/clips/mk/109_2.wav",
@@ -7123,6 +7270,539 @@
     "fleurs/clips/zu/997_1.wav",
     "Kuzo zonke izimo, kumelwe ubhukhe ngefoni ngokuqondile nenkampani yezindiza.",
     "sentence 997"
+   ]
+  ]
+ },
+ "lg": {
+  "A1": [
+   [
+    "fsi/cut/lg/1_1.wav",
+    "Wasuze otya nno?",
+    "Luganda Basic Course, lesson 13-14, 90.40 s"
+   ],
+   [
+    "fsi/cut/lg/2_1.wav",
+    "Nasuze bulungi.",
+    "Luganda Basic Course, lesson 13-14, 98.46 s"
+   ],
+   [
+    "fsi/cut/lg/3_1.wav",
+    "Mwasuze mutya nno?",
+    "Luganda Basic Course, lesson 13-14, 159.27 s"
+   ],
+   [
+    "fsi/cut/lg/4_1.wav",
+    "Twasuze bulungi.",
+    "Luganda Basic Course, lesson 13-14, 167.62 s"
+   ],
+   [
+    "fsi/cut/lg/5_1.wav",
+    "Osiibye otya nno?",
+    "Luganda Basic Course, lesson 15-16, 43.10 s"
+   ],
+   [
+    "fsi/cut/lg/6_1.wav",
+    "Nsiibye bulungi.",
+    "Luganda Basic Course, lesson 15-16, 17.03 s"
+   ],
+   [
+    "fsi/cut/lg/7_1.wav",
+    "Musiibye mutya nno?",
+    "Luganda Basic Course, lesson 15-16, 90.03 s"
+   ],
+   [
+    "fsi/cut/lg/8_1.wav",
+    "Tusiibye bulungi.",
+    "Luganda Basic Course, lesson 15-16, 102.25 s"
+   ],
+   [
+    "fsi/cut/lg/9_1.wav",
+    "Agaffaayo?",
+    "Luganda Basic Course, lesson 15-16, 159.71 s"
+   ],
+   [
+    "fsi/cut/lg/10_1.wav",
+    "Ekyali nnungi.",
+    "Luganda Basic Course, lesson 15-16, 163.60 s"
+   ],
+   [
+    "fsi/cut/lg/11_1.wav",
+    "Weebale emirimu.",
+    "Luganda Basic Course, lesson 15-16, 178.29 s"
+   ],
+   [
+    "fsi/cut/lg/12_1.wav",
+    "Yee, abeera yekka.",
+    "Luganda Basic Course, lesson 21, 84.41 s"
+   ],
+   [
+    "fsi/cut/lg/13_1.wav",
+    "Nedda, tabeera yekka.",
+    "Luganda Basic Course, lesson 21, 90.01 s"
+   ],
+   [
+    "fsi/cut/lg/14_1.wav",
+    "Mbeera mu Kampala.",
+    "Luganda Basic Course, lesson 21, 192.05 s"
+   ],
+   [
+    "fsi/cut/lg/15_1.wav",
+    "Obeera wekka?",
+    "Luganda Basic Course, lesson 21, 196.77 s"
+   ],
+   [
+    "fsi/cut/lg/16_1.wav",
+    "Nedda, sibeera nzekka.",
+    "Luganda Basic Course, lesson 21, 200.95 s"
+   ],
+   [
+    "fsi/cut/lg/17_1.wav",
+    "Obeera n'ani?",
+    "Luganda Basic Course, lesson 21, 209.58 s"
+   ],
+   [
+    "fsi/cut/lg/18_1.wav",
+    "Mbeera ne Mukasa.",
+    "Luganda Basic Course, lesson 21, 213.83 s"
+   ],
+   [
+    "fsi/cut/lg/19_1.wav",
+    "Maama, erinnya lyo ggwe ani?",
+    "Luganda Basic Course, lesson 22, 66.44 s"
+   ],
+   [
+    "fsi/cut/lg/20_1.wav",
+    "Ova wa?",
+    "Luganda Basic Course, lesson 22, 107.98 s"
+   ],
+   [
+    "fsi/cut/lg/21_1.wav",
+    "Nva mu Amereka.",
+    "Luganda Basic Course, lesson 22, 129.04 s"
+   ],
+   [
+    "fsi/cut/lg/22_1.wav",
+    "Ngolokoka.",
+    "Luganda Basic Course, lesson 23, 5.60 s"
+   ],
+   [
+    "fsi/cut/lg/23_1.wav",
+    "Ngenda mu kibiina.",
+    "Luganda Basic Course, lesson 23, 20.73 s"
+   ],
+   [
+    "fsi/cut/lg/24_1.wav",
+    "Njiga Oluganda.",
+    "Luganda Basic Course, lesson 23, 25.46 s"
+   ],
+   [
+    "fsi/cut/lg/25_1.wav",
+    "Nva mu kibiina.",
+    "Luganda Basic Course, lesson 23, 30.33 s"
+   ],
+   [
+    "fsi/cut/lg/26_1.wav",
+    "Nzira eka.",
+    "Luganda Basic Course, lesson 23, 35.22 s"
+   ],
+   [
+    "fsi/cut/lg/27_1.wav",
+    "Okola ki?",
+    "Luganda Basic Course, lesson 23, 42.99 s"
+   ],
+   [
+    "fsi/cut/lg/28_1.wav",
+    "Nnyambala.",
+    "Luganda Basic Course, lesson 23, 47.56 s"
+   ],
+   [
+    "fsi/cut/lg/29_1.wav",
+    "Ndya ekyemisana.",
+    "Luganda Basic Course, lesson 24, 8.31 s"
+   ],
+   [
+    "fsi/cut/lg/30_1.wav",
+    "Nzannya.",
+    "Luganda Basic Course, lesson 24, 29.33 s"
+   ],
+   [
+    "fsi/cut/lg/31_1.wav",
+    "Mpummula.",
+    "Luganda Basic Course, lesson 24, 33.08 s"
+   ],
+   [
+    "fsi/cut/lg/32_1.wav",
+    "Nnaaba.",
+    "Luganda Basic Course, lesson 24, 36.81 s"
+   ],
+   [
+    "fsi/cut/lg/33_1.wav",
+    "Neebaka.",
+    "Luganda Basic Course, lesson 24, 50.71 s"
+   ],
+   [
+    "fsi/cut/lg/34_1.wav",
+    "Erinnya lyange nze Nnakafeero.",
+    "Luganda Basic Course, lesson 25, 69.80 s"
+   ],
+   [
+    "fsi/cut/lg/35_1.wav",
+    "Ndi Muganda.",
+    "Luganda Basic Course, lesson 25, 185.04 s"
+   ],
+   [
+    "fsi/cut/lg/36_1.wav",
+    "Ogenda wa?",
+    "Luganda Basic Course, lesson 25, 346.00 s"
+   ],
+   [
+    "fsi/cut/lg/37_1.wav",
+    "Ngenda Masaka.",
+    "Luganda Basic Course, lesson 25, 363.62 s"
+   ],
+   [
+    "fsi/cut/lg/38_1.wav",
+    "Olidda ddi?",
+    "Luganda Basic Course, lesson 25, 284.30 s"
+   ],
+   [
+    "fsi/cut/lg/39_1.wav",
+    "Erinnya lyo ggwe ani, ssebo?",
+    "Luganda Basic Course, lesson 28, 46.61 s"
+   ],
+   [
+    "fsi/cut/lg/40_1.wav",
+    "Erinnya lyange nze Mukasa.",
+    "Luganda Basic Course, lesson 28, 68.95 s"
+   ],
+   [
+    "fsi/cut/lg/41_1.wav",
+    "Erinnya lyo ddungi.",
+    "Luganda Basic Course, lesson 28, 261.07 s"
+   ],
+   [
+    "fsi/cut/lg/42_1.wav",
+    "Ekibuga kino kirungi.",
+    "Luganda Basic Course, lesson 28, 272.33 s"
+   ],
+   [
+    "fsi/cut/lg/43_1.wav",
+    "Ensi eno nnungi.",
+    "Luganda Basic Course, lesson 28, 293.88 s"
+   ],
+   [
+    "fsi/cut/lg/44_1.wav",
+    "Ooo, nga kirungi!",
+    "Luganda Basic Course, lesson 41, 262.69 s"
+   ],
+   [
+    "fsi/cut/lg/45_1.wav",
+    "Sitegeera bulungi.",
+    "Luganda Basic Course, lesson 34, 614.11 s"
+   ],
+   [
+    "fsi/cut/lg/46_1.wav",
+    "Sinywa kaawa.",
+    "Luganda Basic Course, lesson 34, 707.02 s"
+   ]
+  ],
+  "A2": [
+   [
+    "fsi/cut/lg/47_1.wav",
+    "Ggwe ne Mukasa mubeera kumpi n'ani?",
+    "Luganda Basic Course, lesson 21, 217.14 s"
+   ],
+   [
+    "fsi/cut/lg/48_1.wav",
+    "Oluvannyuma okola ki?",
+    "Luganda Basic Course, lesson 23, 77.32 s"
+   ],
+   [
+    "fsi/cut/lg/49_1.wav",
+    "Musoke agolokoka.",
+    "Luganda Basic Course, lesson 23, 92.67 s"
+   ],
+   [
+    "fsi/cut/lg/50_1.wav",
+    "Oluvannyuma ayambala.",
+    "Luganda Basic Course, lesson 23, 96.75 s"
+   ],
+   [
+    "fsi/cut/lg/51_1.wav",
+    "Oluvannyuma alya ekyenkya.",
+    "Luganda Basic Course, lesson 23, 101.70 s"
+   ],
+   [
+    "fsi/cut/lg/52_1.wav",
+    "Oluvannyuma agenda mu kibiina.",
+    "Luganda Basic Course, lesson 23, 107.20 s"
+   ],
+   [
+    "fsi/cut/lg/53_1.wav",
+    "Oluvannyuma ayiga Oluganda.",
+    "Luganda Basic Course, lesson 23, 112.18 s"
+   ],
+   [
+    "fsi/cut/lg/54_1.wav",
+    "Oluvannyuma adda eka.",
+    "Luganda Basic Course, lesson 23, 122.84 s"
+   ],
+   [
+    "fsi/cut/lg/55_1.wav",
+    "Nnyumya ne mikwano gyange.",
+    "Luganda Basic Course, lesson 24, 45.18 s"
+   ],
+   [
+    "fsi/cut/lg/56_1.wav",
+    "Kaakati, nnyabo, ogenda wa?",
+    "Luganda Basic Course, lesson 25, 212.14 s"
+   ],
+   [
+    "fsi/cut/lg/57_1.wav",
+    "Kaakati ngenda eyo Masaka.",
+    "Luganda Basic Course, lesson 25, 233.96 s"
+   ],
+   [
+    "fsi/cut/lg/58_1.wav",
+    "Ngenda kukomawo ku Lwokubiri.",
+    "Luganda Basic Course, lesson 25, 310.97 s"
+   ],
+   [
+    "fsi/cut/lg/59_1.wav",
+    "Ggwe Mukasa, ewammwe ludda wa?",
+    "Luganda Basic Course, lesson 31, 96.65 s"
+   ],
+   [
+    "fsi/cut/lg/60_1.wav",
+    "Ewaffe Kyebando, awo kumpi ne Kampala.",
+    "Luganda Basic Course, lesson 31, 133.44 s"
+   ],
+   [
+    "fsi/cut/lg/61_1.wav",
+    "Okola mulimu ki, ssebo?",
+    "Luganda Basic Course, lesson 31, 163.72 s"
+   ],
+   [
+    "fsi/cut/lg/62_1.wav",
+    "Nsomesa mu ssomero ly'e Kibuli.",
+    "Luganda Basic Course, lesson 31, 193.76 s"
+   ],
+   [
+    "fsi/cut/lg/63_1.wav",
+    "Osomesa Kibuli mu kibiina kya kumeka?",
+    "Luganda Basic Course, lesson 31, 231.05 s"
+   ],
+   [
+    "fsi/cut/lg/64_1.wav",
+    "Mu kibiina ky'omusanvu.",
+    "Luganda Basic Course, lesson 31, 252.55 s"
+   ],
+   [
+    "fsi/cut/lg/65_1.wav",
+    "Olina abaana bameka mu kibiina?",
+    "Luganda Basic Course, lesson 31, 282.79 s"
+   ],
+   [
+    "fsi/cut/lg/66_1.wav",
+    "Nnina abaana kumpi amakumi ataano.",
+    "Luganda Basic Course, lesson 31, 319.75 s"
+   ],
+   [
+    "fsi/cut/lg/67_1.wav",
+    "Ekibiina kyammwe kiri ludda wa?",
+    "Luganda Basic Course, lesson 31, 521.55 s"
+   ],
+   [
+    "fsi/cut/lg/68_1.wav",
+    "Ova mu kitundu ki mu Amereka?",
+    "Luganda Basic Course, lesson 34, 159.81 s"
+   ],
+   [
+    "fsi/cut/lg/69_1.wav",
+    "Najja kuno kusomesa.",
+    "Luganda Basic Course, lesson 34, 172.19 s"
+   ],
+   [
+    "fsi/cut/lg/70_1.wav",
+    "Osomesa wa?",
+    "Luganda Basic Course, lesson 34, 248.86 s"
+   ],
+   [
+    "fsi/cut/lg/71_1.wav",
+    "Nsomesa Gayaza.",
+    "Luganda Basic Course, lesson 34, 260.97 s"
+   ],
+   [
+    "fsi/cut/lg/72_1.wav",
+    "Mukasa ne Musoke baggula oluggi.",
+    "Luganda Basic Course, lesson 34, 481.73 s"
+   ],
+   [
+    "fsi/cut/lg/73_1.wav",
+    "John ne George beebaka mangu.",
+    "Luganda Basic Course, lesson 34, 533.75 s"
+   ],
+   [
+    "fsi/cut/lg/74_1.wav",
+    "John tategeera bulungi.",
+    "Luganda Basic Course, lesson 34, 627.07 s"
+   ],
+   [
+    "fsi/cut/lg/75_1.wav",
+    "Musisi tanywa kaawa.",
+    "Luganda Basic Course, lesson 34, 718.57 s"
+   ],
+   [
+    "fsi/cut/lg/76_1.wav",
+    "Olina abaana bameka mu kibiina ekyo?",
+    "Luganda Basic Course, lesson 37, 62.47 s"
+   ],
+   [
+    "fsi/cut/lg/77_1.wav",
+    "Nnina abaana amakumi asatu.",
+    "Luganda Basic Course, lesson 37, 87.52 s"
+   ],
+   [
+    "fsi/cut/lg/78_1.wav",
+    "Osomesa abawala n'abalenzi?",
+    "Luganda Basic Course, lesson 37, 114.84 s"
+   ],
+   [
+    "fsi/cut/lg/79_1.wav",
+    "Ekkalaamu zonna ziri ku mmeeza.",
+    "Luganda Basic Course, lesson 37, 352.73 s"
+   ],
+   [
+    "fsi/cut/lg/80_1.wav",
+    "Ebitabo byonna biri ku mmeeza.",
+    "Luganda Basic Course, lesson 37, 365.55 s"
+   ],
+   [
+    "fsi/cut/lg/81_1.wav",
+    "Engatto zonna ziri ku mmeeza.",
+    "Luganda Basic Course, lesson 37, 393.10 s"
+   ],
+   [
+    "fsi/cut/lg/82_1.wav",
+    "Ova ludda wa?",
+    "Luganda Basic Course, lesson 41, 139.71 s"
+   ],
+   [
+    "fsi/cut/lg/83_1.wav",
+    "Olinayo omukyala?",
+    "Luganda Basic Course, lesson 41, 193.17 s"
+   ],
+   [
+    "fsi/cut/lg/84_1.wav",
+    "Yee, nninayo omukyala omu.",
+    "Luganda Basic Course, lesson 41, 214.24 s"
+   ]
+  ],
+  "B1": [
+   [
+    "fleurs/clips/lg/1339_2.wav",
+    "Omuvuzi wa kirole ow'emyaka 64 teyalumiziddwa mu kabenje.",
+    "sentence 1339"
+   ],
+   [
+    "fleurs/clips/lg/1342_2.wav",
+    "Biba binyogovu okusinga ebifo bye byetoolodde emisana, ate ekiro biba bibuguma.",
+    "sentence 1342"
+   ],
+   [
+    "fleurs/clips/lg/1473_2.wav",
+    "Bonna badduka okuddayo akabenje gye kaali kagudde.",
+    "sentence 1473"
+   ],
+   [
+    "fleurs/clips/lg/1554_1.wav",
+    "Yazimba akade k'oluggi aka WiFi, bwe yagamba.",
+    "sentence 1554"
+   ],
+   [
+    "fleurs/clips/lg/1581_1.wav",
+    "Omugga Amazon era gwe gusinga obugazi ku nsi yonna; awamu, obugazi buwera mayiro mukaaga.",
+    "sentence 1581"
+   ],
+   [
+    "fleurs/clips/lg/1720_2.wav",
+    "Kyokuleeti ayokya ali ku mutindo gw'e Belgium. Ebyokunywa by'ebibala bya bbeeyi, naye bisukkulumu.",
+    "sentence 1720"
+   ],
+   [
+    "fleurs/clips/lg/1737_2.wav",
+    "Empologoma ze kkapa ezikyasinze okubeera awamu, nga zibeera mu bibinja ebinene ebiyitibwa pulayidi.",
+    "sentence 1737"
+   ],
+   [
+    "fleurs/clips/lg/1746_1.wav",
+    "Ebimera bikola emmere yaabyo okuva mu musana. Biwa n'ekisiikirize.",
+    "sentence 1746"
+   ],
+   [
+    "fleurs/clips/lg/1770_1.wav",
+    "Kino tekikola makulu, kubanga ensi terabika nga etambula, si kyo?",
+    "sentence 1770"
+   ],
+   [
+    "fleurs/clips/lg/1778_1.wav",
+    "Amawulire ga terefayina galaga omukka omweru nga guva mu kkolero.",
+    "sentence 1778"
+   ],
+   [
+    "fleurs/clips/lg/1853_2.wav",
+    "Giancarlo Fisichella yalemererwa emmotoka, n'ava mu mpaka mangu ddala nga zaakatandika.",
+    "sentence 1853"
+   ],
+   [
+    "fleurs/clips/lg/1889_1.wav",
+    "Kituletedde eggaali y'omukka, emmotoka, n'ebirala bingi ebikozesebwa mu by'entambula.",
+    "sentence 1889"
+   ],
+   [
+    "fleurs/clips/lg/2005_1.wav",
+    "Naye waliwo ebintu bingi ebikwata ku binyonyi ebifaanana nga dayinoso.",
+    "sentence 2005"
+   ],
+   [
+    "fleurs/clips/lg/213_1.wav",
+    "Tewali yabadde munda mu kizimbe.",
+    "sentence 213"
+   ],
+   [
+    "fleurs/clips/lg/246_2.wav",
+    "Ndi musanyufu olw'okuba nti waliwo abantu abeetegese okumpagira.",
+    "sentence 246"
+   ],
+   [
+    "fleurs/clips/lg/308_1.wav",
+    "Yafiira mu Osaka ku Lwokubiri.",
+    "sentence 308"
+   ],
+   [
+    "fleurs/clips/lg/331_2.wav",
+    "Tewali mulala yali alabiseeko oba yateeba ggoolo za kiraabu zisinga za Bobek.",
+    "sentence 331"
+   ],
+   [
+    "fleurs/clips/lg/341_2.wav",
+    "Zayat teyalumiziddwa mu kabenje.",
+    "sentence 341"
+   ],
+   [
+    "fleurs/clips/lg/347_3.wav",
+    "Abantu baali bakuba emitayimbwa n'entebe, naye amadirisa gabadde tegasobola kumenyeka.",
+    "sentence 347"
+   ],
+   [
+    "fleurs/clips/lg/377_2.wav",
+    "Omukka gukendeera buli lwe weeyongerayo okuva mu masekkati g'omusana.",
+    "sentence 377"
+   ],
+   [
+    "fleurs/clips/lg/692_1.wav",
+    "Bw'oba ogenda okukyalayo, oyinza okufunayo eryato erikutambuza ku nnyanja.",
+    "sentence 692"
    ]
   ]
  }

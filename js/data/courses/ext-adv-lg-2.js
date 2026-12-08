@@ -187,15 +187,15 @@ export const EXT_ADV_LG_2 = advBlock('lg', 32, [
    ]
   },
   "writing": {
-   "prompt": "Write a short exchange of requests with a friend. Ask permission to ask something, say go ahead, ask whether your friend can cook, and thank your friend. Use one polite question and one bare command, and keep the sentences short. Aim for about 80 to 100 words in English if you were writing it freely; here, build your answer only from forms you have met in this unit.",
+   "prompt": "Write a short exchange of requests with a friend. Ask permission to ask something, say go ahead, ask whether your friend can cook, and thank your friend. Use one polite question and one bare command, and keep the sentences short. Write 6 to 8 sentences, and build your answer only from forms you have met in this unit.",
    "sub": "A good answer uses Mbeeko kye nkubuza? and Osobola ...? as polite questions, a bare command for contrast, and a closing thanks.",
    "use": [
     "mbeeko",
     "genda"
    ],
    "model": [
-    "Mbeeko kye nkubuza? Genda masso. Osobola okufumba? Kandabe. Webale buli kimu. Nzikiriza.",
-    "The model opens politely, uses one bare command, asks a question and closes with thanks."
+    "Mbeeko kye nkubuuza? Genda mu maaso. Osobola okufumba? Yee, nsobola okufumba. Osobola okufumba leero? Ka ndabe. Yee, nzikiriza. Webale buli kimu.",
+    "The two friends take turns: a polite opening, one bare command (Genda mu maaso), two questions with Osobola, and thanks. The model uses the standard spellings nkubuuza, mu maaso and ka ndabe; the collected sentences in the unit write nkubuza, masso and kandabe."
    ]
   },
   "situations": [
@@ -433,8 +433,8 @@ export const EXT_ADV_LG_2 = advBlock('lg', 32, [
     "linda"
    ],
    "model": [
-    "Mu buli mbeera yonna, oteekeddwa okubukinga buteerevu n'abennyonyi ng'okozesa essimu. Otekedwa okulonda enyonyi ekutambuza mu kibiina kyazo nobwegendereza. Linda akatono! Tobeera na nsonyi!",
-    "The model gives two pieces of formal advice and then two short informal commands."
+    "Ssebo oba nnyabo, bw'oba oyagala okutambula n'ennyonyi, waliwo ebintu bibiri by'olina okumanya. Ekisooka, mu buli mbeera yonna, oteekeddwa okubukinga ekifo kyo butereevu ne kkampuni y'ennyonyi ng'okozesa essimu. Mu ssimu eyo oteekeddwa okubuuza ssente mmeka, era n'okubuuza ennyonyi egenda ku ssaawa mmeka. Ekyokubiri, otekedwa okulonda kkampuni y'ennyonyi n'obwegendereza. Kkampuni ezimu zisaba ssente ntono, naye ennyonyi zaazo ziyinza okukeerewa. N'olwekyo oteekeddwa okusoma ebiwandiiko bya kkampuni eyo byonna nga tonnaba kusasula. Nkwagaliza olugendo olulungi. Mukwano gwange, linda akatono! Tosasula kati. Kuba essimu, era buuza ebibuuzo byo byonna. Tobeera na nsonyi!",
+    "The model gives the formal advice first, addressed to ssebo oba nnyabo, and then short informal commands to a friend. Oteekeddwa is the standard spelling; otekedwa is the same word as one of the collected sentences writes it."
    ]
   },
   "situations": [
@@ -700,8 +700,8 @@ export const EXT_ADV_LG_2 = advBlock('lg', 32, [
     "gwe"
    ],
    "model": [
-    "Abalwadde abamu balabika bafunye ekiwuka mu ddwaliro, omusawo Moll bwalowooza, ate nga ekitono babiri baali bakola mu ddwaliro. Enkola y'emirimu y'Abajapaani ey'obuwangwa egoberera ebitiibwa n'ebikolwa mu butongole okusinga abava Ebugwanjuba gye bamanyidde. Gwe asinga. Nkwagaliza ekisinga.",
-    "The model keeps the formal sentences first, with a titled speaker, and ends with two friendly lines."
+    "Omusawo Moll alowooza nti abalwadde abamu bayinza okuba nga baafuna obulwadde mu ddwaliro. Waakiri babiri ku bo baali bakola mu ddwaliro. Kikulu nnyo abasawo okwegendereza. Enkola y'emirimu y'Abajapaani egoberera ebitiibwa, era ya mu butongole okusinga abava Ebugwanjuba gye bamanyidde. Abakozi batera okwambala essuuti, era bayitagana amannya gaabwe ag'ekika oba ag'emirimu gyabwe. Batera okusaba olukusa okuva ku bakulu baabwe nga tebannaba kusalawo. Okukolera awamu kukulu okusinga okutendereza omuntu omu. Abakozi basuubirwa okugoberera ebiragiro bya bakulu baabwe awatali kubuuza. Mukwano gwange, ggwe asinga! Nsiimye nnyo obuyambi bwo ku mulimu. Leero emirimu gibadde mingi, naye kati buli kimu kiri bulungi. Enkya tujja kunywa caayi, era tujja kwogera ku bintu ebirala. Funa akawungeezi akalungi. Nkwagaliza ekisinga.",
+    "The model keeps the formal, impersonal sentences first, with a titled speaker, and ends with friendly lines to a colleague. Ggwe is the standard spelling of gwe (you)."
    ]
   },
   "situations": [
@@ -972,8 +972,8 @@ export const EXT_ADV_LG_2 = advBlock('lg', 32, [
     "mubiwe"
    ],
    "model": [
-    "Ekisookerwaako wetaaga engato elina soole egwaanidde. Ebyo nga by'ogeddwa, suubira okugweebwaako omukka, era weegendereze mu bisirikko, naddala ewabisi, kubanga wayinza okuba awoobulabe mu bwangu Yadde nga ensolo nyingi zamanyiilwa okulaba abantu mukuumiro lino, ebyomunsiko bisigala byamunsiiko era tolina biriisa oba okubisumbuwa. Buli mwaka, ebikumi n'ebikumi by'abagenyi bifuna ebisago kubanga tebamanyi kwesuula akabanga. Ebisolo bino binene ate bya munsiko, ate bya mutawaana, kati mubiwe akabanga.",
-    "The model opens with a need, adds a caution and a prohibition, and ends with a plural instruction."
+    "Omugenyi omwagalwa, okusooka wetaaga engatto ennungi ezirina soole engumu, amazzi agamala, emmere, ne ssimu okuyita obuyambi singa wabaawo obuzibu. Nga tonnaba kugenda, kebera embeera y'obudde n'ekkubo, kubanga mu budde bw'enkuba amayinja gayinza okuseerera, era omuntu ayinza okugwa n'afuna ebisago eby'amaanyi. Bw'oba otambula mu nsiko, weegendereze nnyo, naddala awali omuddo omungi, kubanga emisota giyinza okuba okumpi ennyo naawe nga tosobola kugiraba. Ensolo nnyingi mu kkuumiro lino zimanyidde okulaba abantu, naye zisigala nsolo za mu nsiko, era tolina kuziwa mmere, kuzikwatako wadde okuzisumbuwa, ne bwe ziba okumpi n'ekkubo. Buli mwaka abagenyi bangi bafuna obuzibu kubanga baagala okusemberera ennyo ebisolo, n'olwekyo mmwe abatambulira mu kibinja, mubeere wamu, mutambule mpola mu kkubo lyokka, era ebisolo mubiwe akabanga akamala, kubanga binene, bya mu nsiko era bya bulabe.",
+    "The model opens with a need, adds two cautions with their reasons and a prohibition, and ends with a plural instruction to a group. Wetaaga is spelt as in the unit; the standard spelling is weetaaga."
    ]
   }
  }
