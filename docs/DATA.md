@@ -61,6 +61,8 @@ Each sentence keeps its Tatoeba ID (`s[i][0]`), so attribution to the individual
 | Data | Source | Licence |
 |---|---|---|
 | Native-speaker sentence audio | Tatoeba audio (`https://tatoeba.org/audio/download/<id>`) | Per recording — the contributor and licence (e.g. CC BY 4.0, CC BY-NC 4.0, CC BY-NC-ND 3.0) are stored with each sentence and shown in the app. Recordings without a stated licence are not used. |
+| Native speakers talking freely (`data/speech`) | Wikitongues videos on Wikimedia Commons, streamed, not stored (`scripts/speech/build_speech.mjs`) | CC BY 3.0 and similar; each video links to its page |
+| Conversation phrases and branching talks (`data/talk`) | Model-assisted, words checked against the licensed sources (`scripts/curriculum/talk.mjs`) | Original work, awaiting native-speaker review |
 | Authentic reading (Advanced Lab) | Wikipedia via the MediaWiki API | CC BY-SA 4.0 — each article links to its source |
 | Dictionary look-ups | Wiktionary REST API | CC BY-SA 4.0 — each definition links to its entry |
 

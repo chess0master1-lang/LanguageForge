@@ -114,3 +114,9 @@ them; the "Original work" label stays the default for the rest. Those blocks quo
 - Practice shadowing and the Pronunciation Lab used a Tatoeba address for bundled clips, which could not play; both now use `audioUrlOf`,
   and neither shows recordings reserved for examinations.
 - Conversation: link to the Studio, and "Voice conversation" (hands-free) for the AI partner.
+
+### Hand-over (Claude, 7 Dec): js/views/talk.js, js/views/oral.js, routes and labels
+
+`#/talk` (branching conversations from data/talk, phrase drill, replies to repeat, Wikitongues videos from data/speech) and
+`#/oral/<course>/<level>` (unseen situations, led and rated by a person; results in `state.courses[id].orals`). Both are linked
+from the Speaking Studio. js/app.js: the library no longer calls a course a "complete" C1 route.

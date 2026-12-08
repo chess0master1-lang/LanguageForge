@@ -4,6 +4,24 @@ This file is the standing instruction for every development session. Read it bef
 **Ultimate mission directive** (2 December 2026) below supersedes earlier priorities wherever they conflict; the
 earlier directives that follow it remain in force where they do not.
 
+## Educational re-evaluation, speaking first (owner, 7 December 2026) — active; governs before everything below
+
+- The question for every language: could someone who knows nothing, using only LanguageForge, realistically reach advanced
+  fluency in speaking, listening, reading and writing? Filled cells, passing tests, unit and word counts do not answer it.
+- **Speaking is the first priority**: original sentences, unexpected questions, extended unscripted conversation, repair,
+  opinions, pronunciation, rhythm and intonation, at every level from A0 to C1, then C2. A prompt, a sentence read aloud, a
+  repeated recording, a transcription, a prerecorded dialogue, a self-rating or a model answer is not by itself speaking education.
+- A language is comprehensive only when speaking, listening, reading and writing each pass on their own in
+  `scripts/report/readiness.mjs` (docs/READINESS.md). Strong reading never makes up for weak speaking. Withdraw the designation
+  where it fails; keep the content. Five genuinely comprehensive languages are worth more than a hundred filled matrices.
+- Report apart: structural coverage, instructional depth, speaking readiness, comprehensive readiness, technical validation,
+  linguistic review, independent assessment, human outcomes.
+- Catalogue expansion, cosmetics, gamification and secondary features wait until the framework can give this education.
+- Free conversation partner, pronunciation feedback and speech models are used only where measured good enough for that language
+  (data/speech-support.json), must work on an iPhone, cost nothing, and say plainly where they are missing. No invented scores.
+- Oral examinations use unseen situations; what software cannot judge, a person does (js/data/oral.js).
+- Historical, liturgical and sign languages get adapted requirements, never invented modern conversation.
+
 ## Project Omega Phase II (owner, 6 December 2026, evening) — active; supplements Project Omega below
 
 - The loop: read docs/CHECKPOINT.md, take the highest-value task, build, validate, commit, publish, checkpoint, take the next. A

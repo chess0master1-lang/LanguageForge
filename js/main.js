@@ -18,7 +18,7 @@ const VIEWS = {
   audio: () => import('./views/audio.js'),
   practice: () => import('./views/practice.js'),
   conversation: () => import('./views/conversation.js'),
-  speaking: () => import('./views/speaking.js'),
+  speaking: () => import('./views/speaking.js'), talk: () => import('./views/talk.js'), oral: () => import('./views/oral.js'),
   immersion: () => import('./views/immersion.js'),
   grammar: () => import('./views/grammar.js'),
   vault: () => import('./views/vault.js'),

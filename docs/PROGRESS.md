@@ -4,6 +4,12 @@ _Last updated: 2026-12-03_
 
 This document records what is built, what is verified, what is limited, and what comes next. It is deliberately candid: nothing listed as "done" is a placeholder.
 
+## 2026-12-07 — speaking-first re-evaluation
+
+- The 67 languages with a filled A0–C1 matrix were measured again by what a learner needs to speak, understand, read and write (docs/READINESS.md): **none passes**. They are no longer called comprehensive; nothing was removed.
+- Worst findings: guided conversation at every level in 4 languages and the same next line whatever was said; the exam's speaking section is translation aloud; under 100 words of connected A1 text; no natural conversation to listen to.
+- Built: branching conversations (fr, es, ja: 25 each), conversation phrases as units, oral examination with a human examiner, 109 languages with videos of people talking freely, a measured test for free conversation models.
+
 ## 2026-12-07 — every language taught its own alphabet
 
 - Ukrainian, Belarusian, Bulgarian, Macedonian, Kazakh, Kyrgyz, Mongolian, Tajik, Tatar and Bashkir were taught the Russian alphabet, and Persian, Urdu, Punjabi (Shahmukhi), Pashto, Sindhi, Sorani, Uyghur and Yiddish the Arabic or Hebrew one. Each now has its own (`js/data/alphabets.js`, `scriptOf`); model-assisted, awaiting native-speaker review.

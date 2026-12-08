@@ -10,6 +10,12 @@ reliable resources allow (target 1,000+), substantially better than Duolingo and
 reading `docs/CHECKPOINT.md` and identifying the most significant unresolved deficiency; do not ask the owner which task
 to do next.
 
+## Speaking first (owner, 7 December 2026)
+
+`docs/MISSION.md` → "Educational re-evaluation" governs. Speaking is the first priority; a language counts as comprehensive only when all
+four skills pass `node scripts/report/readiness.mjs` (docs/READINESS.md). The matrix and depth figures below are inputs, not the goal, and
+catalogue expansion waits. Conversation blocks: `scripts/curriculum/talk.mjs brief|check|install <id> <path>`.
+
 ## Project Omega (owner, 6 December 2026)
 
 `docs/MISSION.md` → "Project Omega Phase II" and "Project Omega": a permanent mandate; milestones are never stopping points. Report structural coverage

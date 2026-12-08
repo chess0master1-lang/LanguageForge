@@ -61,6 +61,8 @@ export default function speaking(el, [courseId]) {
         ${card('fluency', 'flame', 'Say it three times', 'One talk, three rounds, less time in each.')}
         ${card('melody', 'mic', 'Match the melody', 'See your pitch, pace and pauses beside a native recording.', !nC ? `No ${course.name} recordings can be compared yet.` : !mic ? 'Needs a microphone.' : '')}
         ${card('partner', 'globe', 'Talk with a person', 'A ready 30-minute plan for a tutor, friend or exchange partner.')}
+        <a class="opt" href="#/talk"><strong>${icon('chat', 18)} Conversations that react</strong><span>${course.talk ? 'Your partner answers what you really said. 25 situations, A1 to C1.' : 'Hear real people talking, where recordings exist.'}</span></a>
+        <a class="opt" href="#/oral/${course.id}/${level}"><strong>${icon('mic', 18)} Oral examination</strong><span>Unseen situations, rated by someone who speaks ${course.name}.</span></a>
         <a class="opt" href="#/conversation"><strong>${icon('spark', 18)} Open conversation</strong><span>Role-plays, or talk hands-free with the optional AI partner.</span></a>
       </div>
       <p class="tiny faint" style="margin-top:16px">Recordings stay on this device and are not saved. Nothing here is scored by a machine: the free sound recogniser we tested marked native speakers wrong too often to use.</p></div>`;

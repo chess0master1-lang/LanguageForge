@@ -1,5 +1,17 @@
 # Continuation checkpoint
 
+**Resume here (7 Dec 2026, night): speaking first.** MISSION "Educational re-evaluation" governs; catalogue expansion is suspended.
+Gate: `node scripts/report/readiness.mjs` (docs/READINESS.md): 0 of 67 filled languages pass. Order of work:
+1. Conversation blocks, three authors at a time: `talk.mjs brief <id> C:/Users/chess/LanguageForge-data/talk/<id>`, author, read a sample (`talk/show.py`), `talk.mjs install`.
+   In: fr es ja. Being written: de it arz. Briefed: pt ru zh ko. Then the rest of the 67.
+2. Reading and listening at length: LibriVox list in downloads/librivox.json (2,772 public-domain recordings with texts; de es fr nl pt it ru ja el pl zh he …);
+   natural speech is Wikitongues only (data/speech, 109 languages, 1-20 minutes each). Find more: FSI/DLI dialogues, VOA's own material.
+3. Free conversation partner: `partner_eval.mjs` (model runner and models in LanguageForge-data/llm, CPU only, the GPU belongs to the owner's own server). gemma-4-E2B passes
+   Spanish so far. js/core/localai.js still offers older models; change it only after loading the new one in a browser.
+4. Model dialogues (8 per level), full writing models (4 per level), C1 words to 7,500.
+Parked, not lost: C:/Users/chess/LanguageForge-data/suspended (Amharic listening patch and scripts, Khmer units, FLEURS fragments).
+Speaking Studio (js/views/speaking.js, docs/SPEAKING.md) was built in the side chat; sound-by-sound scoring was measured and rejected.
+
 Latest (7 Dec 2026): listening packs sw ha ga sl, depth blocks and culture units gu xh te sw ha, and full-length writing models are in. Every complete language now has full-length
 writing models (models.mjs; never lower a B1+ prompt's word figure). Wrong-language words removed from 237 core-word lists (PROGRESS, 7 Dec; raw Wiktionary in LanguageForge-downloads/kaikki, extracts in LanguageForge-data/kaikki and /forms). German core words have their nouns (fix_nouns.py). Depth blocks for ga sl bg ro sk are in; listening packs bg ro sk lt uz are in (build_studio.py); lt depth is in. uz depth is in; Welsh pack, passages and depth are in. Core-word meanings were reviewed for 21 languages (review_brief.py → override.tsv → apply_overrides.py); next: the languages close to complete; the Shona list is rebuilt
 (extend_words.py); the other PanLex tails (largest near-complete: lg 4,038 of 4,997 words) remain. Croatian is complete and deep (ParlaSpeech-HR clips). Next: other beginner listening sources (be mk el hi mt az et ka oc lv id ms ceb mn lack only that); Serbian has ParlaSpeech-RS (CC BY 4.0) but also lacks B1 pronunciation; sources and rejections are in docs/BLOCKERS.md (Estonian needs the owner to accept a licence form).

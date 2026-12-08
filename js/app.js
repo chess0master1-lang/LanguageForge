@@ -100,6 +100,7 @@ export function contentCeiling(l) {
 }
 /**
  * Honest C1 readiness for a catalogue entry: what this app offers on the way to C1 in that language.
+ * None of these says a learner can reach C1 here: docs/READINESS.md (scripts/report/readiness.mjs) answers that.
  *  full       authored units to C1 + plenty of authentic reading (or graded C1 material where no Wikipedia exists)
  *  selfstudy  no authored C1 units, but large B2/C1 graded sentence bands + a sizeable Wikipedia + grammar reference
  *  course     authored units to C1, but speaking role-plays or extra reading don’t yet cover every level
@@ -132,11 +133,11 @@ export function c1Readiness(l) {
   else if (ok('graded') === 'yes' && (ok('reading') !== 'no' || authored >= 3)) verdict = 'selfstudy';
   return { verdict, checks, authored: authored >= 0 ? CEFR[authored] : null, articles, bands };
 }
-export const READINESS_LABEL = { full: 'C1 route: complete (speaking, reading, writing)', course: 'C1 route: reading & writing', selfstudy: 'C1 route: self-study', partial: '' };
+export const READINESS_LABEL = { full: 'Units to C1, still being deepened', course: 'Units to C1, less speaking', selfstudy: 'Self-study material to C1', partial: '' };
 export function readinessTag(l) {
   const r = c1Readiness(l);
   if (!r || r.verdict === 'partial') return '';
-  return html`<span class="tag ${r.verdict === 'full' ? 'verified' : ''}" title="${r.checks.map(c => `${c.ok === 'yes' ? '✓' : c.ok === 'part' ? '◐' : '✗'} ${c.label}`).join(' · ')}">${READINESS_LABEL[r.verdict]}</span>`;
+  return html`<span class="tag" title="${r.checks.map(c => `${c.ok === 'yes' ? '✓' : c.ok === 'part' ? '◐' : '✗'} ${c.label}`).join(' · ')}">${READINESS_LABEL[r.verdict]}</span>`;
 }
 
 export function ceilingTag(l) {

@@ -4,6 +4,7 @@ import { dataFetch } from '../core/gunzip.js';
 import { makeCourse } from './courses/_make.js';
 import { COURSES, extend } from './courses/index.js';
 import { cultureUnits } from './culture.js';
+import { talkUnits } from '../core/talk.js';
 import { prosodyUnits } from './prosody.js';
 import { packByCode } from './pack-index.js';
 import { CATALOG, byId, EXTRA_PACKS } from './catalog.js';
@@ -447,9 +448,12 @@ async function addGenerated(courseId, catId) {
   }
   const pu = profileUnit(profile, course, base + 1);
   if (pu) { add.units.push(pu.unit); add.grammar.push(pu.grammar); add.sources.push({ title: 'How the language works — WALS and Grambank', use: `${profile.facts.length} typological facts (${profile.license}).` }); }
+  const talk = await loadGenerated('talk', catId);   // conversation phrases, questions and branching talks (js/core/talk.js)
+  if (talk?.levels) { const tu = talkUnits(talk, base + 1, course.name); add.units.push(...tu.units); add.grammar.push(...tu.grammar); add.vocab.push(...tu.vocab); add.sources.push({ title: 'Conversation phrases and talks', use: `${talk.review}. Every word is attested in the course's licensed sources.` }); }
   if (!add.units.length) return;
   COURSES[courseId] = extend(course, { ...add, meta: { generated: add.units.length } });
   COURSES[courseId].generated = add.units.length;
+  if (talk?.levels) COURSES[courseId].talk = talk;
   if (comp.length) COURSES[courseId].comprehension = [...(course.comprehension || []), ...comp];
 }
 export function vocabUnits(data, base) {
