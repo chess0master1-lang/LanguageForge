@@ -1,13 +1,13 @@
 {
  "generated": "2026-12-08",
- "basedOnCommit": "9881d6f1",
- "version": "lf-v0.10.1205",
+ "basedOnCommit": "97ebdc19",
+ "version": "lf-v0.10.1207",
  "counts": {
   "catalogue": 379,
   "withCourse": 359,
   "writtenToC1": 179,
-  "structurallyComplete": 63,
-  "deep": 63,
+  "structurallyComplete": 64,
+  "deep": 64,
   "nativeReviewed": 0,
   "learnerValidated": 0
  },
@@ -74,6 +74,7 @@
   "tl",
   "mn",
   "sw",
+  "zu",
   "xh"
  ],
  "deep": [
@@ -139,11 +140,12 @@
   "tl",
   "mn",
   "sw",
+  "zu",
   "xh"
  ],
  "writingModels": {
-  "all": 727,
-  "fullLength": 727
+  "all": 738,
+  "fullLength": 738
  },
  "depthGaps": {},
  "nearest": [
@@ -266,16 +268,6 @@
     "B2 pronunciation: instruction",
     "B2 register: assessment",
     "C1 register: assessment"
-   ]
-  },
-  {
-   "id": "zu",
-   "gaps": [
-    "A1 listening: practice, assessment",
-    "A2 listening: practice, assessment",
-    "A2 culture: practice, assessment",
-    "B1 listening: assessment",
-    "B2 register: assessment"
    ]
   },
   {
@@ -1055,12 +1047,38 @@
     "C1 culture: practice, assessment",
     "C1 register: assessment"
    ]
+  },
+  {
+   "id": "apc",
+   "gaps": [
+    "A1 listening: practice, assessment",
+    "A1 reading: instruction",
+    "A1 writing: instruction",
+    "A2 speaking: assessment",
+    "A2 listening: practice, assessment",
+    "A2 reading: practice, assessment",
+    "A2 writing: instruction, assessment",
+    "A2 grammar: assessment",
+    "A2 vocabulary: assessment",
+    "A2 pronunciation: assessment",
+    "A2 register: instruction, practice, assessment",
+    "B1 listening: practice, assessment",
+    "B1 writing: instruction",
+    "B1 register: assessment",
+    "B2 listening: practice, assessment",
+    "B2 writing: instruction",
+    "B2 register: instruction, practice, assessment",
+    "C1 listening: practice, assessment",
+    "C1 writing: instruction",
+    "C1 vocabulary: instruction, practice",
+    "C1 register: assessment"
+   ]
   }
  ],
  "commonestGaps": {
-  "A2 listening": 288,
-  "A1 listening": 287,
-  "B1 listening": 284,
+  "A2 listening": 287,
+  "A1 listening": 286,
+  "B1 listening": 283,
   "C1 listening": 261,
   "B2 listening": 258,
   "A1 pronunciation": 257,
@@ -1075,8 +1093,8 @@
   "A1 writing": 233
  },
  "storageMB": {
-  "appData": 1406,
-  "recordings": 558,
+  "appData": 1414,
+  "recordings": 566,
   "ceiling": 200000
  },
  "blockers": "docs/BLOCKERS.md",

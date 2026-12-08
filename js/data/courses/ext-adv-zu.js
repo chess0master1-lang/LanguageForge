@@ -518,15 +518,15 @@ export const EXT_ADV_ZU = advBlock('zu', 47, [
    ]
   },
   "writing": {
-   "prompt": "Report a conversation you had with a friend or relative: say what they said, what they told someone else, and what you think about it.",
+   "prompt": "Report a conversation you had with a friend or relative (80–100 words): say what they said, what they told someone else, and what you think about it.",
    "sub": "Uses uthe for at least two reported statements, utshele … ukuthi once, and ngicabanga ukuthi for your own view.",
    "use": [
     "uthe",
     "utshele"
    ],
    "model": [
-    "Umngane wami uthe ufuna ukuhlala emaphandleni. Uthe edolobheni kunabantu abaningi kakhulu. Utshele umama wami ukuthi uzobuya ngoMsombuluko. Ngicabanga ukuthi uthe iqiniso.",
-    "Reports three statements with uthe and utshele … ukuthi, then adds the writer's own view with ngicabanga ukuthi."
+    "Izolo umngane wami ukhulume nami ngocingo. Uthe ufuna ukuhlala emaphandleni. Uthe edolobheni kunabantu abaningi kakhulu futhi kunomsindo omkhulu. Uthe ufuna ukutshala imifino nokuthengisa amaqanda. Utshele umama wami ukuthi uzobuya ngoMsombuluko. Umama uthe ujabule kakhulu ngoba uzobona umngane wami futhi. Uthe impilo yasemaphandleni inzima uma kungekho manzi. Umngane wami uthe uyazi, kodwa uzimisele ukusebenza kanzima. Ngicabanga ukuthi ukhuluma iqiniso. Ngicabanga futhi ukuthi kungcono aqale ahlale khona isikhathi esifushane. Uma ethanda leyo ndawo, angathenga indlu khona. Mina ngithanda ukuhlala edolobheni, ngoba umsebenzi wami ukhona lapha, kodwa ngizovakashela umngane wami ngamaholide.",
+    "Reports several statements with uthe and one with utshele … ukuthi, then adds the writer's own view with ngicabanga ukuthi."
    ]
   }
  },
@@ -721,7 +721,7 @@ export const EXT_ADV_ZU = advBlock('zu', 47, [
    ]
   },
   "writing": {
-   "prompt": "Write a short, cautious report on a study or forecast, keeping apart what is certain, what is probable and what is only possible.",
+   "prompt": "Write a short, cautious report (120–150 words) on a study or forecast, keeping apart what is certain, what is probable and what is only possible.",
    "sub": "Attributes the main claim to a source (lukhombisa ukuthi), uses at least two hedges (mhlawumbe, kunamathuba okuthi, kungenzeka) and one marker of certainty (nakanjani).",
    "use": [
     "mhlawumbe",
@@ -729,7 +729,7 @@ export const EXT_ADV_ZU = advBlock('zu', 47, [
     "nakanjani"
    ],
    "model": [
-    "Olunye ucwaningo lukhombisa ukuthi isimo sezulu siyashintsha. Kunamathuba okuthi ihlobo lizoba nzima kakhulu. Mhlawumbe izinsuku ezinde zingaholela ezinkingeni zokulala. Kungenzeka abanye bangavumi, futhi ucwaningo lusanda kuqala. Nokho, kubalulekile ukulungiselela nakanjani.",
+    "Olunye ucwaningo lukhombisa ukuthi isimo sezulu siyashintsha. Abacwaningi bathi izinsuku ezishisayo ziningi manje. Kunamathuba okuthi ihlobo elilandelayo lizoba nzima kakhulu, ikakhulukazi kubantu abadala kanye nezingane ezincane. Mhlawumbe ukushisa kwasebusuku kungaholela ezinkingeni zokulala, kodwa lokho akukaqinisekiswa. Kungenzeka futhi ukuthi kwezinye izindawo kube nenkinga yamanzi uma kungekho mvula eyanele. Nokho, kubalulekile ukuqaphela lapho sifunda imiphumela yocwaningo. Ucwaningo lusanda kuqala, futhi kungenzeka abanye ososayensi bangavumi. Akukaziwa nokuthi isimo sizofana yini kuzo zonke izindawo. Okuqinisekile ukuthi ukulungiselela kusenesikhathi kungcono kunokulinda inkinga. Ngakho-ke, kubalulekile ukulungiselela nakanjani. Okokuqala, kumelwe sisebenzise amanzi ngokucophelela. Okwesibili, kuhle ukutshala izihlahla eduze kwezindlu nezikole. Okwesithathu, abantu abadala kanye nabantu abahlala bodwa badinga ukunakekelwa uma kushisa kakhulu. Uma ihlobo lingabi nzima, lo msebenzi uzobe usasiza umphakathi. Okwamanje, kuhle ukulinda olunye ucwaningo ngaphambi kokuthatha izinqumo ezinkulu. Kodwa ukunakekela abantu kungaqala namuhla.",
     "Moves from an attributed finding through graded hedges to one firm recommendation marked with nakanjani."
    ]
   }

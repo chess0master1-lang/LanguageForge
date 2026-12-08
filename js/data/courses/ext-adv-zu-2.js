@@ -615,7 +615,7 @@ export const EXT_ADV_ZU_2 = advBlock('zu', 52, [
    ]
   },
   "writing": {
-   "prompt": "Write a short formal notice of four or five sentences in Zulu for travellers. Say what must be arranged in advance, how to book, and what to obey. Use kumelwe at least twice and finish with a sentence that begins Noma kunjalo.",
+   "prompt": "Write a formal notice of 100–130 words in Zulu for travellers. Say what must be arranged in advance, how to book, and what to obey. Use kumelwe at least twice and finish with a sentence that begins Noma kunjalo.",
    "sub": "At least two sentences with kumelwe and one with noma kunjalo, in a formal, impersonal style.",
    "use": [
     "kumelwe",
@@ -623,8 +623,8 @@ export const EXT_ADV_ZU_2 = advBlock('zu', 52, [
     "iseluleko"
    ],
    "model": [
-    "Izimvume kumelwe zitholwe kusengaphambili. Kuzo zonke izimo, kumelwe ubhukhe ngefoni ngokuqondile nenkampani yezindiza. Noma kunjalo, thatha iseluleko seziphathimandla, ulandele zonke izinkomba futhi unakisise izixwayiso sokuphepha.",
-    "The model uses kumelwe twice and ends with a softened piece of advice introduced by noma kunjalo."
+    "Isaziso sezivakashi. Izimvume zokungena epaki kumelwe zitholwe kusengaphambili, ngoba inani lezimvume lincane. Izicelo kumelwe zifakwe okungenani inyanga eyodwa ngaphambi kosuku lokufika. Kuzo zonke izimo, kumelwe ubhukhe ngefoni ngokuqondile nenkampani yezindiza. Ukubhukha indawo yokulala kwenziwa ehhovisi lepaki. Lapho ubhukha, kumelwe unikeze igama eligcwele, inombolo yocingo kanye nosuku ozofika ngalo. Akuvunyelwe ukungena epaki ngaphandle kwemvume. Ngaphakathi epaki, kumelwe kulandelwe yonke imithetho. Akuvunyelwe ukunikeza izilwane ukudla, ukubasa umlilo noma ukushiya udoti. Izingane kumelwe zihambe nabantu abadala ngaso sonke isikhathi. Eminye imigwaqo ingavalwa uma isimo sezulu sisibi, ngakho-ke kuhle ukubuza ngaphambi kokuhamba. Abasebenzi bepaki bazozama ukusiza zonke izivakashi. Noma kunjalo, thatha iseluleko seziphathimandla, ulandele zonke izinkomba futhi unakisise izixwayiso zokuphepha.",
+    "The model keeps an impersonal tone with kumelwe and passive verbs, and ends with advice introduced by noma kunjalo."
    ]
   }
  }

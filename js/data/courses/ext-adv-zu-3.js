@@ -214,14 +214,14 @@ export const EXT_ADV_ZU_3 = advBlock('zu', 55, [
    ]
   },
   "writing": {
-   "prompt": "Write a short scene. A shop assistant greets a customer and offers help, the customer asks politely for something, then a stranger on the street is asked politely where something is. End by quoting one blunt remark so that the polite and blunt voices are clear.",
+   "prompt": "Write a short scene (120–150 words). A shop assistant greets a customer and offers help, the customer asks politely for something, then a stranger on the street is asked politely where something is. End by quoting one blunt remark so that the polite and blunt voices are clear.",
    "sub": "A good answer uses Ngingakusiza and Ngicela or Uxolo for the polite parts, and keeps wena talk only as the blunt contrast.",
    "use": [
     "uxolo",
     "nesinkwa"
    ],
    "model": [
-    "Sawubona. Ngingakusiza? Ngicela ikhofi nesinkwa. Uxolo, liphi ibhange? Uweta, ngicela imenyu. Wena ukhulumisa okwesilima.",
+    "Ekuseni umama wangena esitolo esincane. Umthengisi wathi: “Sawubona, mama. Ngingakusiza ngani?” Umama waphendula wathi: “Sawubona. Ngicela ikhofi nesinkwa. Ngicela futhi ubisi olusha.” Umthengisi wathi: “Yebo, mama. Ngicela uqaphele, ikhofi liyashisa. Ufuna okunye futhi?” “Cha, ngiyabonga,” kusho umama. Wakhokha, wathi: “Sala kahle.” “Hamba kahle, mama,” kuphendula umthengisi. Ngaphandle kwesitolo umama wabona indoda endala esitobhini. Wayengazi ukuthi ibhange likuphi, ngakho wakhuluma nayo ngenhlonipho. “Sawubona, baba. Uxolo, ngicela ukubuza. Liphi ibhange?” Indoda endala yathi: “Yebo, sawubona, mama. Hamba uqonde phambili, bese ujika ngakwesokudla. Uzobona ibhange eduze kwesikole.” “Ngiyabonga kakhulu, baba. Sala kahle,” kusho umama. Eduze kwabo kwakukhona umfana. Walalela yonke ingxoxo yabo. Akazange athi sawubona, futhi akazange athi uxolo. Umama wabuza umfana ngomusa: “Uxolo, ngingakusiza?” Umfana wahleka, wabuka umama, wathi: “Wena ukhulumisa okwesilima.”",
     "The model keeps every request softened with Ngicela or Uxolo and uses wena talk only as the blunt contrast."
    ]
   },
