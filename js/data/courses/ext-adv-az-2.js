@@ -1125,15 +1125,15 @@ export const EXT_ADV_AZ_2 = advBlock('az', 34, [
    ]
   },
   "writing": {
-   "prompt": "Write four or five sentences stating facts: where a place is, where someone was born, and what a country is rich in.",
+   "prompt": "Write 120–150 words stating facts: where a place is, where someone was born, and what a country is rich in.",
    "sub": "A good answer uses yerləşir with a place in -da, doğulub or anadan olub, and zəngindir with -lə.",
    "use": [
     "yerləşir",
     "zəngindir"
    ],
    "model": [
-    "Sea Breeze Nardaranda yerləşir. Amerika neftlə zəngindir. Mənim atam Miçiqanda doğulub. Məhəmməd Əmin Rəsulzadə 1884-cü ildə Novxanıda anadan olub.",
-    "The model states where a place is, what a country is rich in, and where two people were born, with attested sentences."
+    "Azərbaycan Cənubi Qafqazda, Xəzər dənizinin sahilində yerləşir. Ölkənin paytaxtı Bakı Abşeron yarımadasının cənub sahilindədir. Azərbaycan neft və qazla zəngindir, buna görə neft ölkənin iqtisadiyyatında mühüm rol oynayır. Abşeronda çoxlu kənd var. Onlardan biri Novxanıdır: Məhəmməd Əmin Rəsulzadə 1884-cü ildə orada anadan olub. Sea Breeze isə Nardaranda yerləşir. İndi başqa bir ölkəyə baxaq. Amerika Birləşmiş Ştatları Şimali Amerikada yerləşir. Bu ölkə təbii sərvətlərlə, o cümlədən neftlə zəngindir. Mənim atam da orada, Miçiqanda doğulub. Miçiqan ölkənin şimalında, böyük göllərin sahilində yerləşir. Atam gənc yaşlarında Bakıya gəlib və burada anamla tanış olub. Anam isə Gəncədə anadan olub. Gəncə Azərbaycanın qərbində yerləşir və məşhur şair Nizami Gəncəvinin vətəni kimi tanınır. Nənəm və babam hələ də həmin şəhərdə yaşayırlar. Mən özüm Bakıda doğulmuşam. Evimiz şəhərin mərkəzində, dənizdən bir az uzaqda yerləşir. Buna görə hər yay ailəmlə birlikdə sahilə gedirik.",
+    "The model states where places are, what countries are rich in, and where several people were born; the family details belong to an imagined writer."
    ]
   }
  }

@@ -251,14 +251,14 @@ export const EXT_ADV_AZ_3 = advBlock('az', 39, [
    ]
   },
   "writing": {
-   "prompt": "Write a short note in two parts. First write to a guest you do not know: ask him politely to enter his name and to give you an ashtray, using zəhmət olmasa and the -ın command. Then write two lines to a friend with the bare command and sən: ask him to water the flowers and tell him that you know he does not know either. Keep the polite level for the guest and the bare level for the friend and do not mix them inside one sentence. Write about four short sentences using frames from this unit and the examples. A good answer chooses the level from the listener.",
+   "prompt": "Write a note of 120–150 words in two parts. First write to a guest you do not know: ask him politely to enter his name and to give you an ashtray, using zəhmət olmasa and the -ın command. Then write to a friend with the bare command and sən: ask him to water the flowers and tell him that you know he does not know either. Keep the polite level for the guest and the bare level for the friend and do not mix them inside one sentence. Write short sentences using frames from this unit and the examples. A good answer chooses the level from the listener.",
    "sub": "Uses -ın commands and adınızı for the guest and the bare command and sən for the friend.",
    "use": [
     "külqabı",
     "gülləri"
    ],
    "model": [
-    "Zəhmət olmasa, adınızı daxil edin. Zəhmət olmasa, mənə külqabı verin. Zəhmət olmasa, gülləri sula. Mən bilirəm ki, sən də bilmirsən.",
+    "1) Hörmətli qonaq, xoş gəlmisiniz! Zəhmət olmasa, adınızı daxil edin. Sonra telefon nömrənizi yazın. Zəhmət olmasa, mənə külqabı verin. O, sizin otağınızda, masanın üstündədir. Evdə siqaret çəkməyin, balkona çıxın. Mən külqabını ora qoyacağam. Açarı özünüzdə saxlayın və çıxanda qapını bağlayın. Səhər yeməyi saat səkkizdə hazır olacaq. Sizə bir şey lazım olsa, mənə zəng edin. Yaxşı istirahət edin!  2) Salam, Elçin! Mən bu gün evə gec gələcəyəm. Zəhmət olmasa, gülləri sula. Böyük gülə çox su vermə. Sonra pəncərəni aç, amma pişiyi bayıra buraxma. Evdə yeni qonaq var. Onunla tanış ol və ona çay ver. O nə vaxt gedəcək? Mən bunu bilmirəm. Mən bilirəm ki, sən də bilmirsən. Ona görə axşam ondan soruş və mənə yaz. Soyuducuda yemək var, ac qalma. Pişiyə də yemək verməyi unutma. Mən gələndə birlikdə çay içərik. Sağ ol, dostum!",
     "The model uses the -ın command and adınızı for the guest and the bare command and sən for the friend."
    ]
   },

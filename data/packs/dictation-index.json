@@ -121,6 +121,23 @@
 "audio": 142
 },
 {
+"code": "slr_el",
+"id": "el",
+"name": "Greek",
+"script": "Grek",
+"dir": "ltr",
+"bcp47": "el",
+"n": 64,
+"bands": {
+"A1": 20,
+"A2": 20,
+"B1": 24,
+"B2": 0,
+"C1": 0
+},
+"audio": 64
+},
+{
 "code": "slr_eu",
 "id": "eu",
 "name": "Basque",
@@ -578,6 +595,23 @@
 "C1": 0
 },
 "audio": 68
+},
+{
+"code": "slr_sq",
+"id": "sq",
+"name": "Albanian",
+"script": "Latn",
+"dir": "ltr",
+"bcp47": "sq",
+"n": 42,
+"bands": {
+"A1": 42,
+"A2": 0,
+"B1": 0,
+"B2": 0,
+"C1": 0
+},
+"audio": 42
 },
 {
 "code": "slr_sr",

@@ -200,8 +200,8 @@ export const EXT_ADV_EL = advBlock('el', 26, [
     "έχουμε αποτύχει"
    ],
    "model": [
-    "Μόλις επέστρεψα από την Αυστραλία. Έχω ήδη πάει εκεί. Αυτό είναι ένα από τα πιο απίστευτα πράγματα που έχουμε κάνει ποτέ. Έχουμε αποτύχει. Θα συνεχίσουμε.",
-    "The short model links a return, previous experience and a present result before looking ahead."
+    "Γεια σου, Μαρία! Μόλις επέστρεψα από την Αυστραλία. Όπως ξέρεις, έχω ήδη πάει εκεί δύο φορές, αλλά αυτό το ταξίδι ήταν διαφορετικό. Ο Τομ κι εγώ θέλαμε να περάσουμε την έρημο με τα ποδήλατα. Είναι ένα από τα πιο απίστευτα πράγματα που έχουμε κάνει ποτέ. Τις πρώτες μέρες όλα πήγαν καλά. Μετά χάλασε το ποδήλατό μου και γυρίσαμε πίσω. Έτσι, μέχρι τώρα έχουμε αποτύχει. Είμαι λίγο λυπημένος, αλλά θα συνεχίσουμε. Έχουμε ήδη αρχίσει να μαζεύουμε λεφτά και θέλουμε να πάμε ξανά του χρόνου. Εσύ έχεις πάει ποτέ στην Αυστραλία; Γράψε μου σύντομα! Νίκος",
+    "The model links a return (μόλις), previous experience (έχω ήδη πάει) and a present result (έχουμε αποτύχει) before looking ahead."
    ]
   }
  },
@@ -1232,8 +1232,8 @@ export const EXT_ADV_EL = advBlock('el', 26, [
     "έξοδα"
    ],
    "model": [
-    "Ο Τομ είναι αυτός που το οργάνωσε όλο αυτό. Γλίτωσαν και κόπο και έξοδα κάνοντάς το μόνοι τους. Πήρε ακόμα και τις θήκες για τα παγάκια απ' την κατάψυξη. Αυτό είναι απίθανο αποτέλεσμα.",
-    "The short model focuses the organiser, balances two savings and highlights an unexpected detail."
+    "Αγαπητοί συνάδελφοι, η γιορτή του γραφείου πήγε πολύ καλά και θέλω να πω δυο λόγια γι' αυτήν. Ο Τομ είναι αυτός που το οργάνωσε όλο αυτό. Δεν ήταν ο διευθυντής που είχε την ιδέα, όπως νόμιζαν πολλοί. Ο Τομ και οι φίλοι του δεν ζήτησαν βοήθεια από καμία εταιρεία. Γλίτωσαν και κόπο και έξοδα κάνοντάς το μόνοι τους. Και κάτι που δεν περίμενε κανείς: για να έχουμε κρύα ποτά, ο Τομ πήρε ακόμα και τις θήκες για τα παγάκια απ' την κατάψυξη του σπιτιού του. Τότε ήταν που κατάλαβα πόσο σοβαρά το είχε πάρει. Το αποτέλεσμα ήταν απίθανο. Προτείνω να οργανώσουμε και την επόμενη γιορτή με τον ίδιο τρόπο.",
+    "The model focuses the organiser (είναι αυτός που), balances two savings (και κόπο και έξοδα) and highlights an unexpected detail (ακόμα και)."
    ]
   }
  },
@@ -1470,7 +1470,7 @@ export const EXT_ADV_EL = advBlock('el', 26, [
   "can": [
    "Read είχαν ήδη κερδίσει with νωρίτερα as anterior to a past event.",
    "Distinguish καθώς ταξίδευε from the main narrative events.",
-   "Contrast από … ως … with present-linked έχω ζήσει."
+   "Contrast από … ως … with the present tense + από for something still going on."
   ],
   "words": [
    [
@@ -1551,8 +1551,8 @@ export const EXT_ADV_EL = advBlock('el', 26, [
    "summary": "Έχει ζήσει για εννέα δεκαετίες. means “He has lived for nine decades,” linking duration to the present.",
    "body": [
     "The match report **Ήταν ο τελικός αγώνας για τους Ολ Μπλακς, οι οποίοι είχαν ήδη κερδίσει το τρόπαιο δύο εβδομάδες νωρίτερα.** establishes a past match and then moves further back. **είχαν ήδη κερδίσει** marks the prior win; **δύο εβδομάδες νωρίτερα** measures its distance from that match, not from today.",
-    "**Ο Νταν και η Λίντα ήταν παντρεμένοι από το 1994 ως το 2002.** gives both endpoints of a past interval. In contrast, **Έχω ζήσει στο Realengo από το 1993.** uses a starting point in a present-linked account of residence. Do not silently add an end date to the latter.",
-    "**Έχει ζήσει για εννέα δεκαετίες.** measures a duration, whereas **Έχω ζήσει στο Realengo από το 1993.** identifies its starting point. These two attested phrases offer different answers to the reader’s question about time.",
+    "**Ο Νταν και η Λίντα ήταν παντρεμένοι από το 1994 ως το 2002.** gives both endpoints of a past interval. In contrast, **Ζω στο Realengo από το 1993.** uses the **present tense** with a starting point, because the residence still goes on. English says “I have lived”; Greek says “I live … since”.",
+    "**Έχει ζήσει για εννέα δεκαετίες.** measures a duration, whereas **Ζω στο Realengo από το 1993.** identifies its starting point. The perfect έχει ζήσει sums up a life so far; the present ζω … από says what is still true.",
     "In the Greenland account, **Η Γροιλανδία ήταν αραιοκατοικημένη.** sets the scene. The same example uses **καθώς ταξίδευε προς τα δυτικά** as background to **βρήκε τη Γροιλανδία** and **της έδωσε αυτή την ονομασία**. Track the travel as the ongoing frame and the finding and naming as the advancing events."
    ],
    "ex": [
@@ -1569,8 +1569,8 @@ export const EXT_ADV_EL = advBlock('el', 26, [
      "Échi zísi gia ennéa dekaetíes. — He has lived for nine decades."
     ],
     [
-     "Έχω ζήσει στο Realengo από το 1993.",
-     "Écho zísi sto Realengo apó to 1993. — I've lived in Realengo since 1993."
+     "Ζω στο Realengo από το 1993.",
+     "Zo sto Realengo apó to 1993. — I've lived in Realengo since 1993."
     ],
     [
      "Η Γροιλανδία ήταν αραιοκατοικημένη. Στη σκανδιναβική σάγκα αναφέρεται ότι ο Έρικ ο Ερυθρός εξορίστηκε από την Ισλανδία για φόνο και, καθώς ταξίδευε προς τα δυτικά, βρήκε τη Γροιλανδία και της έδωσε αυτή την ονομασία.",
@@ -1599,7 +1599,7 @@ export const EXT_ADV_EL = advBlock('el', 26, [
     [
      "Say in Greek: I've lived in Realengo since 1993.",
      [
-      "Έχω ζήσει στο Realengo από το 1993."
+      "Ζω στο Realengo από το 1993."
      ]
     ],
     [
@@ -1625,8 +1625,8 @@ export const EXT_ADV_EL = advBlock('el', 26, [
     ],
     [
      "A",
-     "Έχω ζήσει στο Realengo από το 1993.",
-     "Écho zísi sto Realengo apó to 1993. — I've lived in Realengo since 1993."
+     "Ζω στο Realengo από το 1993.",
+     "Zo sto Realengo apó to 1993. — I've lived in Realengo since 1993."
     ],
     [
      "B",
@@ -1668,8 +1668,8 @@ export const EXT_ADV_EL = advBlock('el', 26, [
      "O Dan ke i Línda ítan pandreméni apó to 1994 os to 2002. Échi zísi gia ennéa dekaetíes. — Dan and Linda were married from 1994 to 2002. He has lived for nine decades."
     ],
     [
-     "Έχω ζήσει στο Realengo από το 1993. Πέρασα πολύ δύσκολα, αλλά δεν τα παράτησα.",
-     "Écho zísi sto Realengo apó to 1993. Pérasa polí dískola, allá den ta parátisa. — I've lived in Realengo since 1993. I went through a very difficult time, but I didn't give up."
+     "Ζω στο Realengo από το 1993. Πέρασα πολύ δύσκολα, αλλά δεν τα παράτησα.",
+     "Zo sto Realengo apó to 1993. Pérasa polí dískola, allá den ta parátisa. — I've lived in Realengo since 1993. I went through a very difficult time, but I didn't give up."
     ],
     [
      "Ήταν ο τελικός αγώνας για τους Ολ Μπλακς, οι οποίοι είχαν ήδη κερδίσει το τρόπαιο δύο εβδομάδες νωρίτερα. Κατέφτασε τελικά!",
@@ -1700,8 +1700,8 @@ export const EXT_ADV_EL = advBlock('el', 26, [
     "έχω ζήσει"
    ],
    "model": [
-    "Ο Νταν και η Λίντα ήταν παντρεμένοι από το 1994 ως το 2002. Έχω ζήσει στο Realengo από το 1993. Πέρασα πολύ δύσκολα, αλλά δεν τα παράτησα. Ήταν ο τελικός αγώνας για τους Ολ Μπλακς, οι οποίοι είχαν ήδη κερδίσει το τρόπαιο δύο εβδομάδες νωρίτερα.",
-    "The short model keeps a closed interval, present-linked experience and a past-before-past event distinct."
+    "Κάποιες ιστορίες έχουν τελειώσει και κάποιες συνεχίζονται. Ο Νταν και η Λίντα ήταν παντρεμένοι από το 1994 ως το 2002. Εκείνα τα χρόνια ανήκουν πια στο παρελθόν. Η δική μου ιστορία, αντίθετα, δεν έχει κλείσει ακόμα. Μένω στο Realengo από το 1993 και έχω ζήσει εδώ και χαρές και λύπες. Πέρασα πολύ δύσκολα, αλλά δεν τα παράτησα. Όταν παντρεύτηκαν ο Νταν και η Λίντα, εγώ είχα ήδη έρθει εδώ· όταν τελείωσε ο γάμος τους, ήμουν ακόμα στο ίδιο σπίτι. Στον αθλητισμό, πάλι, το τέλος δεν έρχεται πάντα τελευταίο. Θυμάμαι ένα παιχνίδι που είδα κάποτε στην τηλεόραση. Ήταν ο τελικός αγώνας για τους Ολ Μπλακς, οι οποίοι είχαν ήδη κερδίσει το τρόπαιο δύο εβδομάδες νωρίτερα. Ήξερα, λοιπόν, ποιος είχε το τρόπαιο πριν αρχίσει ο αγώνας, κι όμως τον είδα μέχρι το τέλος.",
+    "The model keeps a closed interval (ήταν παντρεμένοι από … ως …), present-linked experience (μένω … από το 1993, έχω ζήσει) and a past-before-past event (είχαν ήδη κερδίσει) distinct."
    ]
   }
  },
@@ -2446,8 +2446,8 @@ export const EXT_ADV_EL = advBlock('el', 26, [
     "κυνηγήσουν"
    ],
    "model": [
-    "Τα δέντρα είναι ζωντανοί οργανισμοί. Τα ψάρια συχνά πεθαίνουν λόγω υψηλών συγκεντρώσεων της τοξίνης στο νερό. Ως αποτέλεσμα της ρύπανσης, η λίμνη είναι χωρίς καμία μορφή ζωής. Οι επιστήμονες πιστεύουν ότι οι οσελότοι ακολουθούν και βρίσκουν ζώα για να τραφούν (να κυνηγήσουν) μέσω της όσφρησης, μυρίζοντας το έδαφος για να δουν που βρίσκονται.",
-    "The short model retains frequency, causal detail and attribution while using the supplied parenthetical clarification."
+    "Τι μας λέει η επιστήμη για τον κόσμο γύρω μας; Ας δούμε τρία παραδείγματα. Πρώτον, τα ψάρια συχνά πεθαίνουν λόγω υψηλών συγκεντρώσεων της τοξίνης στο νερό. Προσέξτε δύο σημεία: αυτό συμβαίνει συχνά, όχι πάντα, και η αιτία εδώ δεν είναι η ρύπανση γενικά, αλλά οι υψηλές συγκεντρώσεις μιας τοξίνης. Δεύτερον, ο χυμός του λάχανου αλλάζει χρώμα ανάλογα με το πόσο όξινη ή βασική (αλκαλική) είναι η χημική ουσία. Η λέξη «βασική» δεν σημαίνει εδώ «σημαντική»· σημαίνει το ίδιο με τη λέξη «αλκαλική». Τρίτον, οι επιστήμονες πιστεύουν ότι οι οσελότοι βρίσκουν τα ζώα που θα κυνηγήσουν μέσω της όσφρησης, μυρίζοντας το έδαφος για να δουν πού βρίσκονται. Το ρήμα «πιστεύουν» έχει σημασία: πρόκειται για την ερμηνεία των επιστημόνων, και έτσι πρέπει να τη διαβάσουμε.",
+    "The model retains frequency (συχνά), causal detail (υψηλών συγκεντρώσεων) and attribution (οι επιστήμονες πιστεύουν) while using the supplied parenthetical clarification βασική (αλκαλική)."
    ]
   }
  }

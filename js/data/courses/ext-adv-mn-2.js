@@ -755,7 +755,7 @@ export const EXT_ADV_MN_2 = advBlock('mn', 32, [
    ]
   },
   "writing": {
-   "prompt": "Write a short passage of four sentences in Mongolian that names something (for example a group of animals or several theories) and then points back to it with эдгээр and тэдгээр. Build your sentences from material you have met in this unit, and keep the second sentence of each pair short.",
+   "prompt": "Write a passage of 120–150 words in Mongolian that names several things (for example a group of animals or several theories) and then points back to them with эдгээр and тэдгээр. Build your sentences from material you have met in this unit, and keep the second sentence of each pair short.",
    "sub": "A good answer names the group once, then refers back with эдгээр or тэдгээр, and uses онол in a sentence about theories.",
    "use": [
     "эдгээр",
@@ -763,8 +763,8 @@ export const EXT_ADV_MN_2 = advBlock('mn', 32, [
     "тэдгээр"
    ],
    "model": [
-    "Бар нь арслан, ирвэс, шар цоохор ирвэс зэрэгтэй ижил бүлэгт (Генус Пантера) байдаг. Эдгээр дөрвөн муур бол архирч чаддаг төрөл зүйл юм. Санскрит хэл яаж бий болсон тухай олон онол байдаг. Тэдгээр онолын нэг нь баруун Энэтхэгээс ирсэн Аричуудын шилжилт хөдөлгөөн ба тэд өөрсдийн хэл яриаг авчирсан гэж үздэг.",
-    "Each pair names a group first (the big cats, the theories) and then points back with эдгээр or тэдгээр."
+    "Бар нь арслан, ирвэс, шар цоохор ирвэс зэрэгтэй ижил бүлэгт (Генус Пантера) байдаг. Эдгээр дөрвөн муур бол архирч чаддаг төрөл зүйл юм. Гэхдээ тэдгээрийн дуу адилхан биш. Барын архиралт нь арслангийн бүтэн хоолойгоор архиралт шиг биш байдаг. Санскрит бол эртний хэл бөгөөд энэ хэл яаж бий болсон тухай олон онол байдаг. Тэдгээр онолын нэг нь Аричууд баруун зүгээс Энэтхэгт ирэхдээ өөрсдийн хэлийг авчирсан гэж үздэг. Философич Аристотель бүх зүйл дөрвөн элементийн нэг юм уу хэд хэдэн элементийн холимгоос бүтсэн байдаг гэсэн онолыг гаргажээ. Эдгээр нь шороо, ус, агаар, гал юм. Тэрээр эдгээр элемент өөрчлөгдөж, шинэ бодис болдог гэж бас үзжээ. Хүний хэрэгцээний тухай ч хэд хэдэн онол бий. Масловын онол болон Херцбергийн онол бол тэдгээрийн түгээмэл хоёр нь юм. Эдгээр онол нь хүний дотор тодорхой хүсэл, хэрэгцээ байдаг гэж үздэг.",
+    "Each group is named first (the big cats, the theories, the elements) and then pointed back to with эдгээр or тэдгээр."
    ]
   }
  }

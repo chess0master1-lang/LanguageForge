@@ -533,15 +533,15 @@ export const EXT_ADV_MN = advBlock('mn', 25, [
    ]
   },
   "writing": {
-   "prompt": "Write a short paragraph about your travel experiences: where you have been, how often, and something you have not done yet.",
+   "prompt": "Write a paragraph of 80–100 words about your travel experiences: where you have been, how often, and something you have not done yet.",
    "sub": "Uses -ж байсан for experiences, ганц л удаа for frequency and хараахан … -аагүй байна for “not yet”.",
    "use": [
     "хараахан",
     "ганц л удаа"
    ],
    "model": [
-    "Би аялах дуртай. Би Японд очиж байсан, гэвч би Токиод ганц л удаа байсан. Би Испаниар амархан уншиж чаддаг. Сүүлийн үед би завгүй байлаа. Би өрөөгөө хараахан цэвэрлээгүй байна.",
-    "The model separates a past experience (очиж байсан) from an unfinished task (хараахан цэвэрлээгүй байна)."
+    "Би аялах дуртай. Би Японд очиж байсан, гэвч Токиод ганц л удаа байсан. Тэнд би найзтайгаа хамт долоо хоног байсан. Бид хотоор алхаж, олон зураг авсан. Хоол нь их амттай байсан. Би бас Солонгост хоёр удаа очиж байсан. Өнгөрсөн зун би гэр бүлийнхээ хамт Хөвсгөл нуур явсан. Ус нь хүйтэн байсан учраас бид усанд сэлээгүй. Би онгоцоор олон удаа явж байсан, гэвч Европт хараахан очоогүй байна. Сүүлийн үед би завгүй байгаа. Ирэх жил би Испани явахыг хүсэж байна, тиймээс одоо испани хэл сурч байна. Би тийзээ хараахан аваагүй байна.",
+    "The model separates past experiences (очиж байсан, явж байсан) from what has not happened yet (хараахан очоогүй байна, хараахан аваагүй байна)."
    ]
   }
  },
@@ -1410,15 +1410,15 @@ export const EXT_ADV_MN = advBlock('mn', 25, [
    ]
   },
   "writing": {
-   "prompt": "Write a short card to a friend who could not join you on a trip. Say what you wish had been different, what you hope for, and end with a blessing.",
+   "prompt": "Write a card of 100–130 words to a friend who could not join you on a trip. Say what you wish had been different, what you hope for, and end with a blessing.",
    "sub": "Uses -сан ч болоосой for unreal wishes, гэж хүсч байна for wishes about the friend, and closes with болтугай.",
    "use": [
     "болоосой",
     "болтугай"
    ],
    "model": [
-    "Би дахиад залуу байсан ч болоосой. Чамайг бидэнтэй хамт явсан ч болоосой гэж хүсч байна. Бид амар амгаланг хүсэж байна. Бүх зүйл сайхан болно. Тайван амгалан байх болтугай.",
-    "The model moves from a personal wish to a wish about the reader and closes with a formal blessing."
+    "Сайн уу, Сараа? Бид өчигдөр аяллаасаа буцаж ирлээ. Чамайг бидэнтэй хамт явсан ч болоосой гэж хүсэж байна. Бид нуурын эрэг дээр гурван өдөр байсан. Өглөө бүр эрт босож, нар гарахыг харсан. Орой нь цай ууж, дуу дуулсан. Чиний дуртай дууг дуулах үед бид бүгд чамайг санасан. Бидэнд цаг ахиухан байсан ч болоосой, учир нь бид ууланд гарч чадаагүй. Чи тэр өдөр өвдөөгүй байсан ч болоосой! Одоо чиний бие дээр байгаа гэж найдаж байна. Сайн амраарай. Бид ирэх зун дахиад тийшээ явна. Тэр үед чи бидэнтэй хамт яваасай гэж хүсэж байна. Би олон зураг авсан, уулзахдаа чамд үзүүлнэ. Чи үргэлж эрүүл, аз жаргалтай байх болтугай. Тайван амгалан байх болтугай.",
+    "The model moves from wishes about what did not happen (-сан ч болоосой) to a hope for next summer (яваасай гэж хүсэж байна) and closes with a formal blessing."
    ]
   }
  },

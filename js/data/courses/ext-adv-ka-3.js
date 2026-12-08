@@ -238,15 +238,15 @@ export const EXT_ADV_KA_3 = advBlock('ka', 36, [
    ]
   },
   "writing": {
-   "prompt": "Write a short scene with two parts. First speak to a friend: hand him his key and say he has many books. Then speak to an official: hand him his key, say after you, and ask politely how he is. Keep informal and polite forms apart.",
+   "prompt": "Write a scene of 120–150 words with two parts. First speak to a friend: hand him his key and say he has many books. Then speak to an official: hand him his key, say after you, and ask politely how he is. Keep informal and polite forms apart.",
    "sub": "A good answer uses შენი and გაქვს for the friend, and თქვენი, შემდეგ and ბრძანდებით for the official.",
    "use": [
     "გასაღები",
     "შემდეგ"
    ],
    "model": [
-    "აი, შენი გასაღები. შენ გაქვს ბევრი წიგნი. აი, თქვენი გასაღები. თქვენ შემდეგ. როგორ ბრძანდებით?",
-    "The model keeps შენ forms for the friend and თქვენ forms with ბრძანდებით for the official."
+    "მეგობართან: გამარჯობა, ტომ! როგორ ხარ? აი, შენი გასაღები. გუშინ ჩემთან, მაგიდაზე დაგრჩა. რა ლამაზი ოთახი გაქვს! შენ ბევრი წიგნი გაქვს. ყველა წაკითხული გაქვს? ეს რომანი მეც ძალიან მიყვარს. თუ ახლა არ გჭირდება, მათხოვე ერთი კვირით, კარგი? შაბათს აუცილებლად დაგიბრუნებ. ახლა უნდა წავიდე, რადგან სამსახურში ვჩქარობ. საღამოს დამირეკე და ჩემთან მოდი, ყავა დავლიოთ. აბა, კარგად იყავი! მინისტრთან: გამარჯობათ, ბატონო გიორგი! როგორ ბრძანდებით? მაპატიეთ, რომ გაწუხებთ. აი, თქვენი გასაღები. გუშინ, შეხვედრის შემდეგ, დარბაზში დაგრჩათ. თქვენი ოთახი მეორე სართულზე არის, მარჯვნივ. კარი უკვე ღიაა. გთხოვთ, შებრძანდით, მე თქვენ შემდეგ. დოკუმენტები თქვენს მაგიდაზე დევს. როცა დრო გექნებათ, გთხოვთ, ნახოთ. დღეს შეხვედრა თორმეტ საათზე დაიწყება და ყველა სტუმარი უკვე ქალაქშია. მე მთელი დღე აქ, პირველ სართულზე ვიქნები. თუ რამე დაგჭირდებათ, დამირეკეთ. კარგ დღეს გისურვებთ! ნახვამდის!",
+    "The model keeps შენ forms (შენი, გაქვს, დამირეკე) for the friend and თქვენ forms (თქვენი, ბრძანდებით, დამირეკეთ) for the official."
    ]
   },
   "situations": [

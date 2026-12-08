@@ -480,10 +480,10 @@ export const EXT_ADV_KA_2 = advBlock('ka', 33, [
  },
  {
   "level": "C1",
-  "title": "ვაზა მან მოტეხა: focus before the verb",
+  "title": "ვაზა მან გატეხა: focus before the verb",
   "goal": "Highlight the word you want to stress by placing it directly before the verb.",
   "can": [
-   "I can focus the doer: ვაზა მან მოტეხა.",
+   "I can focus the doer: ვაზა მან გატეხა.",
    "I can focus the time: ალისა კონცერტზე გუშინ წავიდა.",
    "I can ask who did something with ეს ვინ გააკეთა?."
   ],
@@ -495,10 +495,10 @@ export const EXT_ADV_KA_2 = advBlock('ka', 33, [
     "vaza"
    ],
    [
-    "მოტეხა",
+    "გატეხა",
     "broke",
     "verb",
-    "mot'ekha"
+    "gat'ekha"
    ],
    [
     "კონცერტზე",
@@ -551,17 +551,17 @@ export const EXT_ADV_KA_2 = advBlock('ka', 33, [
   ],
   "grammar": {
    "title": "Emphasis: the focused word before the verb",
-   "summary": "To stress one part of the sentence, Georgian puts it right before the verb: ვაზა მან მოტეხა is “It was him who broke the vase”.",
+   "summary": "To stress one part of the sentence, Georgian puts it right before the verb: ვაზა მან გატეხა is “It was him who broke the vase”.",
    "body": [
-    "The documented basic word order of Georgian is SOV, and subject pronouns can stand in different positions. In emphasis the corpus shows a clear pattern: the word that English highlights with “It was … who/that” stands immediately before the verb. In **ვაზა მან მოტეხა** (“It was him who broke the vase”) the doer **მან** sits right before **მოტეხა**.",
+    "The documented basic word order of Georgian is SOV, and subject pronouns can stand in different positions. In emphasis the corpus shows a clear pattern: the word that English highlights with “It was … who/that” stands immediately before the verb. In **ვაზა მან გატეხა** (“It was him who broke the vase”) the doer **მან** sits right before **გატეხა**.",
     "The same works for time: **ალისა კონცერტზე გუშინ წავიდა** is glossed “It was yesterday that Alice went to a concert”, and **გუშინ** stands directly before **წავიდა**. In the formal example **ზუსტად ამ პერიოდში გადავიდა …** (“It was at this time that the transfer … was made”) the stressed phrase **ზუსტად ამ პერიოდში** opens the sentence directly before **გადავიდა**.",
     "Question words behave alike: **ეს ვინ გააკეთა?** (“Who did this?”) puts ვინ right before the verb, in line with the documented fact that Georgian question words are not required to be sentence-initial.",
     "Emphasis can also be lexical: **მე თვითონ ვუთხარი მას** is “I told him myself”, with თვითონ marking the speaker. Use these patterns in argument and narrative to answer a claim: first the corrected word, then the verb."
    ],
    "ex": [
     [
-     "ვაზა მან მოტეხა.",
-     "Vaza man mot'ekha. — It was him who broke the vase."
+     "ვაზა მან გატეხა.",
+     "Vaza man gat'ekha. — It was him who broke the vase."
     ],
     [
      "ალისა კონცერტზე გუშინ წავიდა.",
@@ -584,7 +584,7 @@ export const EXT_ADV_KA_2 = advBlock('ka', 33, [
     [
      "Say in Georgian, stressing who did it: It was him who broke the vase.",
      [
-      "ვაზა მან მოტეხა."
+      "ვაზა მან გატეხა."
      ]
     ],
     [
@@ -623,8 +623,8 @@ export const EXT_ADV_KA_2 = advBlock('ka', 33, [
     ],
     [
      "B",
-     "ვაზა მან მოტეხა.",
-     "Vaza man mot'ekha. — It was him who broke the vase."
+     "ვაზა მან გატეხა.",
+     "Vaza man gat'ekha. — It was him who broke the vase."
     ],
     [
      "A",
@@ -674,14 +674,14 @@ export const EXT_ADV_KA_2 = advBlock('ka', 33, [
    ]
   },
   "writing": {
-   "prompt": "Someone has made wrong claims about who did something and when. Write four or five sentences in Georgian in which you correct them by placing the corrected word directly before the verb: say who broke something, when someone went to a concert, and add that you told the person yourself.",
+   "prompt": "Someone has made wrong claims about who did something and when. Write a message of 120–150 words in Georgian in which you correct them by placing the corrected word directly before the verb: say who broke something, when someone went to a concert, and add that you told the person yourself.",
    "sub": "The focused word stands right before the verb in each sentence; the model also uses თვითონ for “myself”.",
    "use": [
     "ვაზა"
    ],
    "model": [
-    "ვაზა მან მოტეხა. ალისა კონცერტზე გუშინ წავიდა. ეს ვინ გააკეთა? მე თვითონ ვუთხარი მას. მე ეს ვიცი.",
-    "The model puts the stressed word (მან, გუშინ) directly before the verb and closes with თვითონ."
+    "ანა, გუშინ შენი წერილი წავიკითხე და ძალიან მიკვირს. შენ წერ, რომ ვაზა ტომმა გატეხა. ეს სიმართლე არ არის. ტომი იმ დღეს ჩვენთან არ იყო. ვაზა გიორგიმ გატეხა. ის ოთახში ბურთს თამაშობდა, ვაზა კი მაგიდაზე იდგა. მე ეს ჩემი თვალით დავინახე. შენ ასევე წერ, რომ ალისა კონცერტზე შაბათს წავიდა. არც ეს არის სწორი. ალისა კონცერტზე კვირას წავიდა. შაბათს ის მთელი დღე სახლში იყო და სწავლობდა. ბილეთი მან მხოლოდ კვირას დილით იყიდა. ბოლოს, შენ ფიქრობ, რომ ტომს ეს ამბავი მარიამ უთხრა. არა, ტომს ეს მე თვითონ ვუთხარი. გუშინ საღამოს დავურეკე და შენი წერილი წავუკითხე. ის შენზე გაბრაზებული არ არის, მაგრამ ძალიან ეწყინა, რომ ჯერ მას არ ჰკითხე. გთხოვ, დღეს დაურეკე და ბოდიში მოუხადე. სხვა დროს ჯერ მე მკითხე და მხოლოდ მერე დაწერე, ვინ რა გააკეთა.",
+    "Each correction puts the corrected word directly before the verb: გიორგიმ გატეხა, კვირას წავიდა, მე თვითონ ვუთხარი."
    ]
   }
  }

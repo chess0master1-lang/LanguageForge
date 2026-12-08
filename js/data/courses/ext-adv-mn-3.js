@@ -250,15 +250,15 @@ export const EXT_ADV_MN_3 = advBlock('mn', 35, [
    ]
   },
   "writing": {
-   "prompt": "Write four or five sentences. First tell a friend you trust him and ask if he is all right, with чи forms. Then speak politely to an older guest: ask if she is all right, say you trust her, and ask her to wait a moment.",
+   "prompt": "Write 120–150 words in two parts. First tell a friend you trust him and ask if he is all right, with чи forms. Then speak politely to an older guest: ask if she is all right, say you trust her, and ask her to wait a moment.",
    "sub": "A good answer keeps чи and чамд for the friend, uses та and танд for the guest, and ends the request with -ээрэй.",
    "use": [
     "түр",
     "итгэх"
    ],
    "model": [
-    "Чи зүгээр үү? Би чамд итгэдэг. Та зүгээр үү? Би танд итгэж байна. Түр хүлээгээрэй.",
-    "chi zügeer üü? bi chamd itgedeg. ta zügeer üü? bi tand itgej baina. tür khüleegeerei. — It keeps чи and чамд for the friend and switches to та, танд and a polite -ээрэй request for the guest."
+    "Сайн уу, Бат аа? Чи зүгээр үү? Чи өнөөдөр бараг юм ярьсангүй. Чамд ямар нэгэн асуудал байвал надад хэл. Би чамд итгэдэг. Чамд итгэх амархан, учир нь чи үргэлж үнэнээ хэлдэг. Чи ч бас надад итгэж болно, би хэнд ч хэлэхгүй. Маргааш чи завтай юу? Манай гэрт ир, хамт хоол идье. Битгий санаа зов, бүх зүйл сайхан болно. Сайн байна уу, Дулмаа гуай? Манай буудалд тавтай морилно уу. Та хол замаас ирсэн байна. Та зүгээр үү? Та ядарсангүй юу? Та энд суугаарай, би танд халуун цай авчирч өгье. Та өрөөнийхөө мөнгийг маргааш төлж болно. Би танд итгэж байна. Таны цүнхийг би өрөөнд тань оруулж өгье. Танд өөр юм хэрэгтэй бол надад хэлээрэй. Одоо таны өрөөг цэвэрлэж байна. Уучлаарай, та энд түр хүлээгээрэй.",
+    "The first part keeps чи, чамд and bare commands (хэл, ир) for the friend; the second switches to гуай, та, танд, таны and polite -аарай/-ээрэй requests for the guest."
    ]
   },
   "situations": [

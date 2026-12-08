@@ -240,15 +240,15 @@ export const EXT_ADV_EL_3 = advBlock('el', 42, [
    ]
   },
   "writing": {
-   "prompt": "Write a short message in two parts. First ask one stranger (an older neighbour or a customer) two polite questions or requests, using the polite forms (-ετε / -ατε, σας). Then ask a friend for one favour and give one piece of advice, using the singular forms (-ες / -εις, σε, σου). Keep each part in one register. Use at least two words from the unit.",
+   "prompt": "Write a message of 120–150 words in two parts. First ask one stranger (an older neighbour or a customer) two polite questions or requests, using the polite forms (-ετε / -ατε, σας). Then ask a friend for one favour and give one piece of advice, using the singular forms (-ες / -εις, σε, σου). Keep each part in one register. Use at least two words from the unit.",
    "sub": "A good answer uses polite forms with the stranger (με συγχωρείτε, θα μπορούσατε, σας παρακαλώ) and singular forms with the friend (θα μπορούσες, μπορείς, σου), without mixing them inside one part.",
    "use": [
     "με συγχωρείτε",
     "θα μπορούσατε"
    ],
    "model": [
-    "Με συγχωρείτε, τι ώρα είναι; Θα μπορούσατε να μου μάθετε Γαλλικά; Θα μπορούσες να κουβαλήσεις τις τσάντες μου για εμένα; Μου φαίνεται ότι μπορείς να το κάνεις αυτό μόνος σου.",
-    "The first two sentences stay polite for one stranger, the last two stay informal for a friend."
+    "Καλημέρα σας, κυρία Ελένη. Είμαι ο καινούργιος γείτονας από τον δεύτερο όροφο. Με συγχωρείτε που σας ενοχλώ. Την Παρασκευή φεύγω για λίγες μέρες και περιμένω ένα πακέτο. Θα μπορούσατε, σας παρακαλώ, να το κρατήσετε μέχρι να γυρίσω; Τι ώρα θα θέλατε να περάσω για να σας δώσω το τηλέφωνό μου; Αν δεν μπορείτε, μην ανησυχείτε. Σας ευχαριστώ πολύ για τη βοήθειά σας.\n\nΓεια σου, Νίκο! Τι κάνεις; Θέλω να σου ζητήσω μια χάρη. Θα μπορούσες να κουβαλήσεις τις τσάντες μου ως το αυτοκίνητο την Παρασκευή το πρωί; Πονάει η πλάτη μου και δεν μπορώ να το κάνω μόνος μου. Και άκου μια συμβουλή από έναν φίλο: μη δουλεύεις κάθε βράδυ μέχρι τα μεσάνυχτα. Πρέπει να ξεκουραστείς λίγο, γιατί μου φαίνεσαι πολύ κουρασμένος. Πες μου αν μπορείς να έρθεις. Όταν γυρίσω, θα σε κεράσω καφέ. Τα λέμε!",
+    "The first part stays polite for one older neighbour (θα μπορούσατε, σας); the second stays informal for a friend (θα μπορούσες, σου)."
    ]
   },
   "situations": [

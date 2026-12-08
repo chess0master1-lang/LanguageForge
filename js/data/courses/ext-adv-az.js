@@ -482,7 +482,7 @@ export const EXT_ADV_AZ = advBlock('az', 27, [
    ]
   },
   "writing": {
-   "prompt": "Write about places you have been to and things you have done, and about one place you have never been to. Say how many times you did something.",
+   "prompt": "Write 80–100 words about places you have been to and things you have done, and about one place you have never been to. Say how many times you did something.",
    "sub": "A good answer uses at least three -mışam forms, one heç vaxt … -mamışam, and bir dəfə or onlarla dəfə.",
    "use": [
     "heç vaxt",
@@ -490,7 +490,7 @@ export const EXT_ADV_AZ = advBlock('az', 27, [
     "onlarla dəfə"
    ],
    "model": [
-    "Mən Yaponiyada olmuşam. Mən ora onlarla dəfə getmişəm. Bir dəfə panda görmüşəm. Mən heç vaxt İspaniyada olmamışam. Amma İtaliyada olmuşam. İtaliya çox gözəl ölkədir.",
+    "Mən səyahət etməyi çox sevirəm. Mən Yaponiyada olmuşam. Qardaşım orada yaşayır, ona görə mən ora onlarla dəfə getmişəm. Orada dadlı yeməklər yemişəm, maraqlı insanlarla danışmışam və bir dəfə panda görmüşəm. İtaliyada da olmuşam. Ora iki dəfə getmişəm: əvvəlcə ailəmlə, sonra dostumla. İtaliya çox gözəl ölkədir. Biz Romada köhnə binalara baxmışıq və çoxlu dondurma yemişik. Amma mən heç vaxt İspaniyada olmamışam. Bu ölkə haqqında çox kitab oxumuşam və bir az ispan dili öyrənmişəm. Ancaq ispanlarla heç vaxt danışmamışam, ona görə bir az qorxuram. Gələn yay dostumla Barselonaya getmək istəyirəm. Orada dənizdə çiməcəyəm və çoxlu şəkil çəkəcəyəm.",
     "The model mixes positive and negative experiences and counts them with onlarla dəfə and bir dəfə."
    ]
   }
@@ -1411,14 +1411,14 @@ export const EXT_ADV_AZ = advBlock('az', 27, [
    ]
   },
   "writing": {
-   "prompt": "Write a short paragraph about how your life would be different if one thing were not as it is. Use at least two unreal conditions and one wish.",
+   "prompt": "Write a paragraph of 100–130 words about how your life would be different if one thing were not as it is. Use at least two unreal conditions and one wish.",
    "sub": "A good answer uses -saydı … -ardı at least twice, one kaş ki sentence, and a could with bilərdim.",
    "use": [
     "kaş ki",
     "varlı"
    ],
    "model": [
-    "Əgər varlı olsaydım özümə İspaniyada ev alardım. Kaş ki, daha arıq olaydım. Əgər həqiqətən istəsəydim, bunu edə bilərdim. Əgər dünya hazırki formasında olmasaydı, mən hər kəsə güvənə bilərdim.",
+    "Mən kiçik bir mənzildə yaşayıram və çox işləyirəm. Əgər varlı olsaydım, həyatım tamam başqa cür olardı. Əvvəlcə özümə İspaniyada, dənizin yanında ev alardım. Hər səhər dənizi görərdim, axşamlar isə dostlarımı yeməyə dəvət edərdim. Əgər hər gün işə getməsəydim, daha çox vaxtım olardı. Onda ispan dilini öyrənə bilərdim. Valideynlərimə də kömək edərdim və tez-tez onlarla birlikdə səyahət edərdim. Kaş ki, bu arzum bir gün həqiqət olaydı! Amma düşünürəm ki, pul hər şeyi dəyişməzdi. Varlı olsaydım da, köhnə dostlarımı unutmazdım. Bəlkə də yeni tanışlarıma güvənə bilməzdim, çünki onların məni, yoxsa pulumu sevdiyini bilməzdim. Əslində, həyatımı dəyişmək üçün varlı olmaq vacib deyil. Əgər həqiqətən istəsəydim, bunu indi də edə bilərdim. Həyatda ailə və sağlamlıq puldan daha vacibdir.",
     "The model combines unreal conditions, a could with bilərdim and a wish with kaş ki."
    ]
   }

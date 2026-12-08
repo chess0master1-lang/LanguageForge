@@ -293,7 +293,7 @@ export const EXT_ADV_KA = advBlock('ka', 26, [
    ]
   },
   "writing": {
-   "prompt": "Write a short letter (about 80 words) describing a place you know and one person who lives there. Say what the place and the person are like.",
+   "prompt": "Write a short letter (6–8 sentences) describing a place you know and one person who lives there. Say what the place and the person are like.",
    "sub": "A good answer names the place and the person, describes them with at least three short -ა forms (მწვანეა, ცხელია, ახალგაზრდაა), and uses არიან once for “they are”.",
    "use": [
     "ზღვა",
@@ -301,8 +301,8 @@ export const EXT_ADV_KA = advBlock('ka', 26, [
     "ახალგაზრდა"
    ],
    "model": [
-    "ჩემი სახლი აქ არის. ზღვა მწვანეა. სოფელში ხუთი ძროხაა. ჩემი ბიძაშვილი ჟურნალისტია. ის ჯერ კიდევ ახალგაზრდაა და ის ყოველთვის დაკავებულია.",
-    "Every description uses the short -ა form, and the last sentence joins two descriptions of the same person with და."
+    "გამარჯობა, ტომ! მე ახლა ბათუმში ვარ. ბათუმი ლამაზი ქალაქია. ზღვა დღეს მწვანეა და წყალი თბილია. ჩემი ბიძაშვილი ნინო აქ ცხოვრობს. ის ჟურნალისტია. ნინო ჯერ კიდევ ახალგაზრდაა, მაგრამ ყოველთვის დაკავებულია. მისი მეგობრები ძალიან კეთილები არიან.",
+    "Every description of one person or thing uses the short -ა form (მწვანეა, თბილია, ახალგაზრდაა); არიან appears once, for the friends."
    ]
   }
  },
@@ -1282,8 +1282,8 @@ export const EXT_ADV_KA = advBlock('ka', 26, [
     "დავკარგე"
    ],
    "model": [
-    "დღეს მე რძე ვიყიდე. მერე ქალაქში წავედი. სამწუხაროდ პასპორტი დავკარგე. შეხვედრის შემდეგ ტომი პირდაპირ სახლში წავიდა. ამ შუადღეს ბევრი თევზი დავიჭირეთ. მერე ტომი წავიდა დასაძინებლად.",
-    "The model keeps every event in the aorist and marks the order with მერე and შეხვედრის შემდეგ."
+    "გუშინ გრძელი დღე მქონდა. დილით ადრე ავდექი და საუზმის შემდეგ ავტობუსით ქალაქში წავედი. ჯერ მაღაზიაში რძე, პური და ყველი ვიყიდე. მერე პარკში ჩემი მეგობარი ანა ვნახე. ჩვენ ერთი საათი ვისაუბრეთ. სანამ ანა სახლში წავიდოდა, რესტორანში ჩაი დავლიეთ. სამწუხაროდ, იქ პასპორტი დავკარგე. შეხვედრის შემდეგ სასტუმროში დავბრუნდი და პასპორტი ვერ ვიპოვე. მაშინვე ანას დავურეკე. მან მითხრა, რომ ჩემი პასპორტი მას ჰქონდა. ძალიან ბედნიერი ვიყავი! მერე ანა სასტუმროში მოვიდა და პასპორტი მომცა. მე მას მადლობა ვუთხარი და ყვავილები ვაჩუქე. ბოლოს დედას დავურეკე და ყველაფერი ვუამბე. იმ ღამით კარგად მეძინა.",
+    "The model tells the main events in the aorist and marks the order with ჯერ, მერე and შეხვედრის შემდეგ; სანამ + წავიდოდა means “before she left”."
    ]
   }
  },
@@ -1526,8 +1526,8 @@ export const EXT_ADV_KA = advBlock('ka', 26, [
     "გააგრძელოთ"
    ],
    "model": [
-    "გამარჯობათ! როგორ ბრძანდებით? ჩემი სახელია ჯეიმსი. ინგლისურად ლაპარაკობთ? გთხოვთ გააგრძელოთ ეს ვიზა. გთხოვთ მაჩვენოთ ის დოკუმენტები.",
-    "The model never slips into შენ forms: the greeting, the question and both requests all use the polite -თ forms."
+    "გამარჯობათ! როგორ ბრძანდებით? ჩემი სახელია ჯეიმსი. მე ამერიკელი ვარ და თბილისში ვცხოვრობ. აქ ერთ სკოლაში ვმუშაობ და ქართულ ენას ვსწავლობ. გწერთ, რადგან ჩემს ვიზას მალე ვადა გაუვა. საქართველოში კიდევ სამი თვე მინდა დარჩენა, რადგან ჩემი სამუშაო სკოლაში მხოლოდ ივნისში მთავრდება. თქვენთან ორი თხოვნა მაქვს. პირველი: გთხოვთ, გააგრძელოთ ეს ვიზა სამი თვით. მეორე: გთხოვთ, მითხრათ, რომელი დოკუმენტები არის საჭირო. პასპორტი და სკოლის წერილი უკვე მაქვს. თუ საჭიროა, ხვალ დილით თქვენთან მოსვლა შემიძლია. მაპატიეთ შეცდომები, რადგან ქართულად ჯერ კარგად ვერ ვწერ. დიდი მადლობა დახმარებისთვის. პატივისცემით, ჯეიმსი",
+    "The model never slips into შენ forms: the greeting, the question and both requests (გააგრძელოთ, მითხრათ) all use the polite -თ forms."
    ]
   },
   "situations": [
