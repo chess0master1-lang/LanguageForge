@@ -6,6 +6,7 @@ import { existsSync, readFileSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
 import { plainForm } from '../../js/core/forms.js';
 const DIR = process.env.WIKT_FORMS || 'C:/Users/chess/LanguageForge-data/kaikki/forms', cache = new Map();
+const FREQ = process.env.FREQ_WORDS || 'C:/Users/chess/LanguageForge-downloads/freqwords', MIN = +process.env.FREQ_MIN || 20;
 const OUT = /obsolete|archaic|misspelling|dialectal|romanization|rare|dated|nonstandard|table-tags|inflection-template|class/;
 export function wiktForms(id) {
   if (cache.has(id)) return cache.get(id);
@@ -13,6 +14,14 @@ export function wiktForms(id) {
   if (existsSync(f)) for (const line of readFileSync(f, 'utf8').split('\n')) {
     if (!line) continue;
     const x = JSON.parse(line); for (const [w, tags] of [[x.w, []], ...(x.forms || [])]) if (!tags.some(t => OUT.test(t))) for (const p of plainForm(id, w).toLowerCase().match(/[\p{L}\p{M}'’-]+/gu) || []) set.add(p.normalize('NFC'));
+  }
+  // Film-subtitle word counts (FrequencyWords, CC BY-SA 4.0), for the many inflected forms that no table lists. Rare strings are
+  // typing errors, and a spelling without its accents is left out when the accented one is eight times as common.
+  const q = `${FREQ}/${id}.txt`;
+  if (existsSync(q)) {
+    const rows = readFileSync(q, 'utf8').split('\n').map(l => l.trim().split(' ')).filter(r => +r[1] >= MIN && /^[\p{L}\p{M}'’-]+$/u.test(r[0])), bare = w => w.normalize('NFD').replace(/\p{M}/gu, '').replace(/đ/g, 'd').replace(/ı/g, 'i').replace(/ł/g, 'l'), top = new Map();
+    for (const [w, n] of rows) { const b = bare(w); if (!(top.get(b) >= +n)) top.set(b, +n); }
+    for (const [w, n] of rows) if (top.get(bare(w)) < 8 * n) set.add(w.normalize('NFC'));
   }
   return set;
 }

@@ -3,7 +3,7 @@
 //   node scripts/speech/build_picks.mjs <work dir> <ids…>
 // A recording enters only when the recogniser heard the course's language (80%+, so music at the start doesn’t lose a recording) with clear speech. Its level is the higher
 // of two measures: how fast it is (letters a second while someone speaks) and how much of it the course has shown by then
-// (90% of the running words, names left out). Nothing is hosted: Commons streams a small WebM, and a QuickTime copy for iPhones.
+// (90% of the running words, names left out; 80% for the short dialogues on course tapes, where one shopping list is a fifth of the text). Nothing is hosted: Commons streams a small WebM, and a QuickTime copy for iPhones.
 import { readFileSync, writeFileSync, existsSync, readdirSync } from 'node:fs';
 import { CATALOG } from '../../js/data/catalog.js';
 import * as P from '../../js/data/packs.js';
@@ -12,19 +12,36 @@ P.setPackFetcher(async p => JSON.parse(readFileSync(new URL(p, root), 'utf8')));
 const [work, ...ids] = process.argv.slice(2), LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1'], SPEED = [0, 10, 12.5, 15, Infinity];   // fastest letters a second for each level
 const toks = (s, id) => [...new Intl.Segmenter(id === 'arb' || id === 'arz' ? 'ar' : id, { granularity: 'word' }).segment(s)].filter(x => x.isWordLike).map(x => x.segment);
 const wait = ms => new Promise(r => setTimeout(r, ms));
-async function sources(title) {   // the copies Commons has made for browsers
-  const u = `https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=videoinfo&viprop=derivatives&titles=${encodeURIComponent(title)}`;
-  await wait(5000);
-  const r = await fetch(u, { headers: { 'user-agent': 'LanguageForge-build/1.0 (educational; generic client)' } }); if (!r.ok) throw new Error(`Commons ${r.status}`);
-  const d = Object.values((await r.json()).query.pages)[0].videoinfo?.[0]?.derivatives || [], by = k => d.find(x => x.transcodekey === k)?.src.split('?')[0];
-  return [by('480p.vp9.webm') || by('360p.vp9.webm') || by('240p.vp9.webm'), by('360p.mpeg4.mov') || by('144p.mjpeg.mov'), by('mp3')].filter(Boolean);
+// The copies Commons has made for browsers: twenty titles to a request, answers kept, and the wait that Commons asks for respected.
+const keep = `${work}/sources.json`, got = existsSync(keep) ? JSON.parse(readFileSync(keep, 'utf8')) : {};
+async function ask(titles) {
+  for (let i = 0; i < titles.length; i += 20) {
+    const u = `https://commons.wikimedia.org/w/api.php?action=query&format=json&formatversion=2&maxlag=5&prop=videoinfo&viprop=derivatives&titles=${encodeURIComponent(titles.slice(i, i + 20).join('|'))}`;
+    let r; for (let n = 0; n < 4; n++) { await wait(5000); r = await fetch(u, { headers: { 'user-agent': 'LanguageForge-build/1.0 (educational; generic client)' } }); if (r.status !== 429) break; const s = +r.headers.get('retry-after') || 600; console.log('Commons asks for a pause:', s, 's'); await wait(s * 1000); }
+    if (!r.ok) throw new Error(`Commons ${r.status}`);
+    const j = await r.json(); if (j.error || j.continue) throw new Error(`Commons ${j.error?.code || 'incomplete answer'}`);
+    for (const p of j.query.pages) {
+      const d = p.videoinfo?.[0]?.derivatives || [], by = k => d.find(x => x.transcodekey === k)?.src.split('?')[0];
+      got[p.title] = [by('480p.vp9.webm') || by('360p.vp9.webm') || by('240p.vp9.webm'), by('360p.mpeg4.mov') || by('144p.mjpeg.mov'), by('mp3')].filter(Boolean);
+    }
+    writeFileSync(keep, JSON.stringify(got));
+  }
 }
+const sources = title => got[title.replace(/_/g, ' ')] || [];
 // Course tapes: only the conversation or reading itself, from the end of the English announcement to the start of the drills.
-const ENGLISH = /(lesson|conversation|dialogue|listening in|fluency|closer look|practice|the end of|unit|selection|this is|listen|repeat)/i;
+const ENGLISH = /\b(lesson|conversation\W+(listening|fluency|pronunciation)|listening in|fluency|closer look|practice|the end of|foreign service|metropolitan|familiari[sz]ation|short.term|days of the week|unit \d|selection \d|this is|listen|repeat)\b|^\W*(conversation|setting|pronunciation|numbers)\W*$/i;
+const TAPES = json('scripts/speech/tapes.json', {});   // tapes read and titled by hand; once a language is listed, its other tapes stay out (cut off, or only the setting)
+const plain = s => s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim(), count = s => plain(s).split(' ').length;
 function tape(segs) {
-  let i = 0; while (i < segs.length && ENGLISH.test(segs[i][2])) i++;
-  let j = i; for (; j < segs.length; j++) if (ENGLISH.test(segs[j][2]) || (segs.slice(j, j + 4).length === 4 && segs.slice(j, j + 4).every(s => s[2].split(/\s+/).length === 1)) || segs.slice(i, j).some(s => s[2] === segs[j][2] && s[2].split(/\s+/).length > 2)) break;
-  return segs.slice(i, j);
+  const best = []; let cur = [], said = new Set();
+  const end = () => { if (cur.reduce((n, s) => n + count(s[2]), 0) > best.reduce((n, s) => n + count(s[2]), 0)) best.splice(0, best.length, ...cur); cur = []; };
+  for (let k = 0; k < segs.length; k++) {
+    const t = segs[k][2], p = plain(t), next = segs.slice(k, k + 4);
+    if (ENGLISH.test(t)) { end(); continue; }
+    if ((count(t) > 2 && [...said].some(x => x === p || (count(t) > 3 && x.includes(p)))) || (next.length === 4 && next.every(s => count(s[2]) <= 3))) { end(); if (best.length) break; continue; }   // the drills repeat the conversation in pieces
+    cur.push(segs[k]); said.add(p);
+  }
+  end(); return best;
 }
 for (const id of ids) {
   const l = CATALOG.find(x => x.id === id), c = await P.ensureCourse(l.course || id), unit = n => c.units.find(u => u.n === n)?.level;
@@ -34,15 +51,16 @@ for (const id of ids) {
   for (const t of c.texts || []) for (const p of t.paras || []) see(Array.isArray(p) ? p[0] : p, t.level || unit(t.u));
   for (const d of c.dialogues || []) for (const x of d.lines || []) see(x.t || x[1], d.level || unit(d.u));
   const old = json(`data/speech/${id}.json`, { id, items: [] }), have = new Map(old.items.filter(x => x.script).map(x => [x.page, x])), out = [], chars = ['zh', 'yue', 'ja'].includes(id);
+  await ask(readdirSync(`${work}/${id}`).filter(f => f.endsWith('.json')).map(f => JSON.parse(readFileSync(`${work}/${id}/${f}`, 'utf8'))).filter(x => !/archive.org/.test(x.url)).map(x => x.title.replace(/_/g, ' ')).filter(t => !got[t]));
   for (const f of readdirSync(`${work}/${id}`).filter(f => f.endsWith('.json'))) {
-    const x = JSON.parse(readFileSync(`${work}/${id}/${f}`, 'utf8')), ia = /archive\.org/.test(x.url), segs = ia ? tape(x.segs.filter(s => s[2])) : x.segs.filter(s => s[2]), text = segs.map(s => s[2]).join(' ');
+    const x = JSON.parse(readFileSync(`${work}/${id}/${f}`, 'utf8')), ia = /archive\.org/.test(x.url), segs = ia ? tape(x.segs.filter(s => s[2])) : x.segs.filter(s => s[2]), text = segs.map(s => s[2]).join(' '), no = ia && x.name.match(/\((\d+)\)/)?.[1], named = no && TAPES[id]?.[no]; if (ia && TAPES[id] && !named) { console.log(id, 'LEFT OUT', x.name); continue; }
     const words = toks(text, id), talk = segs.reduce((n, s) => n + s[1] - s[0], 0), clear = segs.reduce((n, s) => n + (s[1] - s[0]) * s[3], 0) / Math.max(talk, 1);
     if ((!ia && (x.lang !== x.want || x.p < 0.8)) || words.length < (ia ? 30 : 60) || clear < -0.6) { console.log(id, 'OUT', x.name, x.lang, x.p, words.length, clear.toFixed(2)); continue; }
     const run = words.filter(w => /\p{L}/u.test(w) && !(/^\p{Lu}/u.test(w) && !first.has(w.toLowerCase()))).map(w => w.toLowerCase()), share = LEVELS.map((_, i) => run.filter(w => first.get(w) <= i).length / run.length);
-    const rate = words.join('').length / talk * (chars ? 2.6 : 1), known = share.findIndex(s => s >= 0.9), level = LEVELS[Math.max(1, SPEED.findIndex(s => rate <= s), known < 0 ? 4 : known)];
-    const page = ia ? `${x.page}#${encodeURIComponent(x.title.replace(/.mp3$/i, "").slice(-14))}` : `https://commons.wikimedia.org/wiki/${encodeURIComponent(x.title.replace(/ /g, '_'))}`, src = ia ? [] : have.get(page)?.src || await sources(x.title);
+    const rate = words.join('').length / (ia ? segs.at(-1)[1] - segs[0][0] : talk) * (chars ? 2.6 : 1), known = share.findIndex(s => s >= (ia ? 0.8 : 0.9)), level = LEVELS[Math.max(1, SPEED.findIndex(s => rate <= s), known < 0 ? 4 : known)];
+    const page = ia ? `${x.page}#${encodeURIComponent(x.title.replace(/.mp3$/i, "").slice(-14))}` : `https://commons.wikimedia.org/wiki/${encodeURIComponent(x.title.replace(/ /g, '_'))}`, src = ia ? [] : have.get(page)?.src || sources(x.title);
     console.log(id, level, x.name, 'rate', rate.toFixed(1), 'known', share.map(s => Math.round(s * 100)).join('/'), 'clear', clear.toFixed(2), src.length);
-    out.push({ title: x.name, level, seconds: Math.round(talk), kind: x.kind, url: x.url.split('?')[0] + (ia ? `#t=${Math.max(0, Math.floor(segs[0][0]))},${Math.ceil(segs.at(-1)[1]) + 1}` : ''), src, audio: /^audio|ogg$/.test(x.mime) || undefined, page, credit: String(x.by || 'Wikimedia Commons').replace(/\s+/g, ' ').slice(0, 90), license: x.lic, script: segs.map(s => [Math.round(s[0]), s[2]]) });
+    out.push({ title: named || x.name, level, seconds: Math.round(talk), kind: x.kind, url: x.url.split('?')[0] + (ia ? `#t=${Math.max(0, Math.floor(segs[0][0]))},${Math.ceil(segs.at(-1)[1]) + 1}` : ''), src, audio: /^audio|ogg$/.test(x.mime) || undefined, page, credit: String(x.by || 'Wikimedia Commons').replace(/\s+/g, ' ').slice(0, 90), license: x.lic, script: segs.map(s => [Math.round(s[0]), s[2]]) });
   }
   const items = [...out, ...old.items.filter(x => !x.script)].sort((a, b) => LEVELS.indexOf(a.level) - LEVELS.indexOf(b.level) || a.seconds - b.seconds);
   writeFileSync(new URL(`data/speech/${id}.json`, root), JSON.stringify({ id, items }));

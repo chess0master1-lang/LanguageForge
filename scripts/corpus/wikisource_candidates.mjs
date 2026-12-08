@@ -17,7 +17,7 @@ async function api(id, q) {
   const r = await fetch(u, { headers: { 'user-agent': 'LanguageForge-build/1.0 (educational; generic client)' } }); if (r.status === 429) { await new Promise(r => setTimeout(r, 60000)); return api(id, q); } if (!r.ok) return null;
   const j = await r.json(); writeFileSync(f, JSON.stringify(j)); return j;
 }
-const ent = s => s.replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n)).replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16))).replace(/&nbsp;/g, ' ').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&amp;/g, '&');
+const ent = s => s.replace(/\xad|&shy;|&#173;/g, '').replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n)).replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16))).replace(/&nbsp;/g, ' ').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&amp;/g, '&');
 const norm = s => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/ё/g, 'е').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
 const text = h => [...h.replace(/<(style|script|table|sup)\b[\s\S]*?<\/\1>/g, '').replace(/<span[^>]*class="[^"]*(pagenum|mw-editsection|ws-noexport|numeropagina)[^"]*"[\s\S]*?<\/span>/g, '').matchAll(/<(p|dd)\b[^>]*>([\s\S]*?)(?=<\/\1>|<dd|<\/dl>)/g)].map(m => ent(m[2].replace(/<br ?\/?>/g, ' ').replace(/<[^>]+>/g, '')).replace(/\[\d+\]/g, '').replace(/\s+/g, ' ').trim()).filter(Boolean);
 for (const id of ids) {

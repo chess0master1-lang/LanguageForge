@@ -248,7 +248,7 @@ async function phrasebook(title) {
         phrases.push({ en: t, t: en, pron: tr || pr.filter(Boolean).join(' / ') || null, note: null, section: head });
         continue;
       }
-      if (/^(Ozor dilerem|Korushkoncho)/.test(t)) continue;   // Kyrgyz page: not Kyrgyz, and “see you” glossed “I'm sorry”
+      if (/^(Ozor dilerem|Korushkoncho)\b/.test(t)) continue;   // Kyrgyz page: not Kyrgyz, and “see you” glossed “I'm sorry”
       phrases.push({ en, t, pron: pr.filter(Boolean).join(' / ') || null, note: noteM ? noteM[1].trim() : null, section: head });
       continue;
     }

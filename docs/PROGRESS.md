@@ -4,6 +4,14 @@ _Last updated: 2026-12-03_
 
 This document records what is built, what is verified, what is limited, and what comes next. It is deliberately candid: nothing listed as "done" is a placeholder.
 
+## 2026-12-08 — French listening, Portuguese literature, four more conversation blocks
+
+- French: about 2 h 20 min of real speech with transcripts (Commons interviews and talks; 28 everyday dialogues from the public-domain FSI tapes, cut to the conversation and titled by hand in scripts/speech/tapes.json). Still short: 2 minutes at A2, 11 at C1, about 400 words of B1–B2 reading.
+- Portuguese: nine whole stories by Machado de Assis and Artur de Azevedo with LibriVox narration (Wikisource text; spelling slips corrected, two missing street names marked […]). Questions await native-speaker review.
+- Conversations for Greek, Ukrainian, Czech and Romanian; four-skills texts for Greek and Ukrainian. Await native-speaker review.
+- The check on authored text also knows film-subtitle word counts (FrequencyWords, CC BY-SA 4.0, build data only): Slovak forms recognised 16% → 71%, Hungarian 47% → 83%; one-letter errors let through 1–4% (Hebrew 8%).
+- No language passes speaking yet: no conversation partner has passed inside the app.
+
 ## 2026-12-08 — what the conversation-partner test really measured
 
 - Withdrawn: the Spanish speaking and writing pass of this morning. It counted on-device models that the app did not offer, measured in another runner (llama.cpp). In the browser, Qwen3.5-9B answered with invented words and loops; so did every model under WebLLM 0.2.89, which was live for about half an hour (0.10.1222) before 0.2.79 was restored. The gate now counts only models that the app offers, measured through the app in Chrome (scripts/report/browser_model.mjs). Passing all requirements of speaking: 0 languages; Spanish, French and German meet them except for the partner.

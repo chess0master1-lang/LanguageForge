@@ -41,7 +41,7 @@ if '--keep' in sys.argv:
     first = lambda g: {x for x in re.split(r'[;,] *', re.sub(r'\([^)]*\)', '', g).strip().lower()) if x}
     have_, keep = {}, []
     for r in sorted(data['words'], key=lambda r: (not r[4], r[0].lower() not in own, len(squeeze(r[0])) != len(r[0]), -len(r[0]))):
-        k = stem(r[0]); empty = re.match(r'(base state|simple singular|simple plural|alternative form|.*form of)', r[1])
+        k = stem(r[0]); empty = re.match(r'(base state|simple singular|simple plural|alternative form|.*\bform of)', r[1])
         if not r[4] and (empty or first(r[1]) & have_.get(k, set())): continue
         have_.setdefault(k, set()).update(first(r[1])); keep.append(r)
     ids = {id(r) for r in keep}; keep = [r for r in data['words'] if id(r) in ids]
