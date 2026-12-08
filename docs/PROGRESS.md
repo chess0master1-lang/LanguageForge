@@ -4,6 +4,12 @@ _Last updated: 2026-12-03_
 
 This document records what is built, what is verified, what is limited, and what comes next. It is deliberately candid: nothing listed as "done" is a placeholder.
 
+## 2026-12-08 — four more conversation blocks; French and Portuguese reading complete
+
+- Conversations for Finnish, Slovak, Hungarian and Croatian (23 languages now); four-skills texts for Czech, Romanian, Finnish and Slovak. Await native-speaker review.
+- Six stories close the last reading gaps of French and Portuguese. French lacks 2 minutes of A2 speech, 11 of C1 speech and a partner.
+- 0.10.1224 never went live: both GitHub Pages deployments hit their ten-minute limit. The branch build deploys 1.49 GB uncompressed; owner action: Settings → Pages → Source: GitHub Actions.
+
 ## 2026-12-08 — French listening, Portuguese literature, four more conversation blocks
 
 - French: about 2 h 20 min of real speech with transcripts (Commons interviews and talks; 28 everyday dialogues from the public-domain FSI tapes, cut to the conversation and titled by hand in scripts/speech/tapes.json). Still short: 2 minutes at A2, 11 at C1, about 400 words of B1–B2 reading.
