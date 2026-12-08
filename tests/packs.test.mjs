@@ -242,3 +242,20 @@ test('storybook packs: every pair read, openly licensed (never non-commercial), 
     assert.ok(l && (l.pack === meta.code || (EXTRA_PACKS[l.id] || []).includes(meta.code)), `${meta.code}: attached to ${meta.id}`);
   }
 });
+
+test('short-sentence packs: credited, openly licensed, never a dictation clip of the same course', async () => {
+  const { FLORES_PACKS } = await import('../js/data/pack-index.js');
+  const short = FLORES_PACKS.filter(p => p.src === 'short');
+  assert.ok(short.length >= 1);
+  const key = t => t.toLowerCase().replace(/[^\p{L}\p{M}\p{N}]/gu, '');
+  for (const meta of short) {
+    const pack = await loadPackData(meta.code), dict = FLORES_PACKS.find(p => p.id === meta.id && p.src === 'openslr');
+    const heard = new Set(dict ? (await loadPackData(dict.code)).s.map(r => key(r[1])) : []);
+    assert.equal(new Set(pack.s.map(r => key(r[1]))).size, pack.s.length, `${meta.code}: no repeats`);
+    for (const [id, t, en, , , , , src] of pack.s) {
+      assert.ok(id >= 955000000 && id < 956000000 && t && en[0], `${meta.code}/${id}: text + English`);
+      assert.match(src, / · (Public domain|CC BY \(3\.0 or 4\.0\)|CC BY-SA 4\.0)$/, `${meta.code}/${id}: licence`);
+      assert.ok(!heard.has(key(t)), `${meta.code}/${id}: also a dictation clip`);
+    }
+  }
+});

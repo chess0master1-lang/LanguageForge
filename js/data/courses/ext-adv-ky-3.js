@@ -258,15 +258,15 @@ export const EXT_ADV_KY_3 = advBlock('ky', 36, [
    ]
   },
   "writing": {
-   "prompt": "Write four or five sentences. First ask a friend whether he is married and what his name is, using сен forms. Then speak politely to a guest: welcome her, ask the same questions and thank her.",
+   "prompt": "Write 120–150 words in two parts. First speak to a new friend of your own age, using сен forms: ask whether he is married and what his name is, and invite him home. Then speak politely to a guest: welcome him, ask the same questions, offer him tea and thank him.",
    "sub": "A good answer keeps сен, сенин and -сың for the friend, uses сиз, -сыз and -ыңыз for the guest, and does not mix the endings.",
    "use": [
     "үйлөнгөнсүңбү",
     "атыңыз"
    ],
    "model": [
-    "Сен үйлөнгөнсүңбү? Сенин атың ким? Келиңиз. Сиз үйлөнгөнсүзбү? Атыңыз ким? Сизге ыракмат.",
-    "sen üylöngönsüñbü? senin atıñ kim? keliñiz. siz üylöngönsüzbü? atıñız kim? sizge ırakmat. — It keeps сен forms for the friend and switches to сиз forms for the guest."
+    "Салам! Сенин атың ким? Сен кайдансың? Азыр кайда жашайсың жана кайда иштейсиң? Үйлөнгөнсүңбү? Балдарың барбы? Менин эки балам бар, ошондуктан сурап жатам. Сен кыргызча жакшы сүйлөйсүң, аны кайда үйрөндүң? Эртең кечинде биздин үйгө кел. Үй-бүлөң болсо, алар менен чогуу кел. Биз чогуу чай ичебиз жана музыка угабыз. Саламатсызбы! Кош келиңиз, үйгө кириңиз. Бул жерге отуруңуз. Жолуңуз кандай болду? Кечиресиз, атыңыз ким? Сиз кайсы шаардан келдиңиз? Ал жакта эмне иш кыласыз? Сиз үйлөнгөнсүзбү? Балдарыңыз барбы? Мына чай, нан да алыңыз. Биздин шаар сизге жактыбы? Эртең убактыңыз болсо, мен сизге шаардын борборун жана эски базарды көрсөтөм. Эгер сизге бир нерсе керек болсо, мага айтыңыз, мен жардам берем. Бүгүн биздин үйдө калсаңыз, абдан жакшы болот. Жолуңуз алыс болсо да, бизге келдиңиз. Ошол үчүн сизге чоң ыракмат. Биздин үйдүн эшиги сиз үчүн ар дайым ачык!",
+    "It keeps сен forms (атың, үйлөнгөнсүңбү, кел) for the friend and switches to сиз forms (атыңыз, үйлөнгөнсүзбү, келиңиз) for the guest. The verb үйлөн- is used of a man who marries."
    ]
   },
   "situations": [

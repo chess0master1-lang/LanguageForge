@@ -15,6 +15,7 @@ import { V } from './_make.js';
 //            situations?: [{ prompt, criteria: [..], model: [t, gloss], evidence: [t, gloss] }] }
 // A register unit's situations become register situation tasks (js/data/culture.js): the last is held back for the level
 // examination (`reserved`, never shown in a lesson), the others are practised in the Writing lesson.
+const CREDIT = { source: 'LanguageForge, model-assisted; quotes sentences from Tatoeba (CC BY 2.0 FR) and FLORES-200 (CC BY-SA 4.0)', license: 'CC BY-SA 4.0' };
 export function advBlock(lang, first, sections, { cat = 'academic' } = {}) {
   const units = [], vocab = [], grammar = [], dialogues = [], texts = [], writing = [], scenarios = [];
   sections.forEach((s, i) => {
@@ -27,8 +28,8 @@ export function advBlock(lang, first, sections, { cat = 'academic' } = {}) {
       if (g.mistake) gr.mistakes = [{ wrong: g.mistake[0], right: g.mistake[1], why: g.mistake[2] }];
       grammar.push(gr);
     }
-    if (s.dialogue) dialogues.push({ level: s.level, u: n, title: s.dialogue.title, lines: s.dialogue.lines, qs: s.dialogue.qs || [] });
-    if (s.text) texts.push({ title: s.text.title, level: s.level, u: n, kind: s.text.kind || 'Article', source: 'Original (LanguageForge, model-assisted, corpus-attested)', license: 'Original work', paras: s.text.paras, qs: s.text.qs || [] });
+    if (s.dialogue) dialogues.push({ level: s.level, u: n, title: s.dialogue.title, ...CREDIT, lines: s.dialogue.lines, qs: s.dialogue.qs || [] });
+    if (s.text) texts.push({ title: s.text.title, level: s.level, u: n, kind: s.text.kind || 'Article', ...CREDIT, paras: s.text.paras, qs: s.text.qs || [] });
     if (s.writing) writing.push({ id: `${lang}-adv-${n}-w`, level: s.level, u: n, ...s.writing });
     (s.situations || []).forEach((t, k, all) => {
       const held = k === all.length - 1;

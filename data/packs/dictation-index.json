@@ -410,6 +410,23 @@
 "audio": 70
 },
 {
+"code": "slr_ky",
+"id": "ky",
+"name": "Kyrgyz",
+"script": "Cyrl",
+"dir": "ltr",
+"bcp47": "ky",
+"n": 84,
+"bands": {
+"A1": 33,
+"A2": 27,
+"B1": 24,
+"B2": 0,
+"C1": 0
+},
+"audio": 84
+},
+{
 "code": "slr_lb",
 "id": "lb",
 "name": "Luxembourgish",

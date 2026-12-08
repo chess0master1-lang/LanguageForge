@@ -13,7 +13,7 @@ export default function immersion(el, [courseId, kind, id]) {
   if (!course) { el.innerHTML = html`<div class="page narrow"><div class="card empty"><a class="btn primary" href="#/library">Add a language</a></div></div>`; return; }
   if (kind === 'band') return bandReader(el, course, id);
   if (kind) return reader(el, course, kind, id);
-  const items = [...course.texts.map(t => ({ ...t, k: 'text' })), ...course.dialogues.map(d => ({ ...d, k: 'dialogue', kind: 'Dialogue', source: 'Original (LanguageForge)', license: 'Original work' }))];
+  const items = [...course.texts.map(t => ({ ...t, k: 'text' })), ...course.dialogues.map(d => ({ source: 'Original (LanguageForge)', license: 'Original work', ...d, k: 'dialogue', kind: 'Dialogue' }))];
   const imm = S().profile.immersion || 0;
   el.innerHTML = html`<div class="page">
     <div class="page-head"><div><h1>Immersion</h1><p>Level-appropriate reading and listening. Tap any word for its meaning, pronunciation and grammar, and save it to your reviews in one tap.</p></div></div>

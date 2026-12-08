@@ -159,7 +159,7 @@ def build(cid):
     if REVIEW:
         rows = [r for r in rows if str(r[0]) not in judged]   # only what nobody has read yet
         rows = [r for r in rows if b.length_band(r[1]) in ('A1', 'A2', 'B1') or any(c[0] is r for c in clips)]
-        with open(f'{sys.argv[-1]}/{cid}.in.tsv', 'w', encoding='utf-8', newline='') as f: f.writelines(f'{r[0]}\t{r[1]}\t{r[2][0]}\n' for r in rows)
+        with open(f'{sys.argv[-1]}/{cid}.in.tsv', 'w', encoding='utf-8', newline='') as f: f.writelines(f'{r[0]}\t{r[1]}\t{r[2][0]}\t{r[7]}\n' for r in rows)
         print(cid, len(rows), 'to read,', len(clips), 'recorded'); return
     rows = [r for r in rows if judged.get(str(r[0])) in BANDS]
     for r in rows: r[3] = judged[str(r[0])]

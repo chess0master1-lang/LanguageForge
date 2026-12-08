@@ -213,15 +213,15 @@ export const EXT_ADV_AM_2 = advBlock('am', 32, [
    ]
   },
   "writing": {
-   "prompt": "Write four or five short sentences about yourself. Say one thing you are, one thing you are not, and one thing you do not want or cannot do. Use at least two of the words below. Aim for about 80 to 150 words if you can; short sentences are fine.",
+   "prompt": "Write five or six short sentences about yourself. Say one thing you are, one thing you are not, and one thing you do not want or cannot do. Use at least two of the words below.",
    "sub": "A good answer has an identity sentence with ነኝ, a denial with አይደለሁም, and a verb denied with አል- … -ም.",
    "use": [
     "ውጭ",
     "ከቶ"
    ],
    "model": [
-    "እኔ ተማሪ ነኝ። ሐኪም አይደለሁም። ወደ ትምህርት ቤት እሄዳለሁ። ውጭ ሀገር መኖር አልችልም። ከቶ ወደ ትምህርት ቤት መሄድ አልፈልግም።",
-    "The model pairs ነኝ with አይደለሁም and ends with two አል- verbs."
+    "እኔ ተማሪ ነኝ። ሐኪም አይደለሁም። ወደ ትምህርት ቤት እሄዳለሁ። ሁለት ድመቶች አሉኝ። ውጭ ሀገር መኖር አልችልም። ሥጋ ከቶ አልበላም።",
+    "The model pairs ነኝ with አይደለሁም and ends with two አል- verbs; ከቶ makes the last one “never”."
    ]
   }
  },
@@ -1104,15 +1104,15 @@ export const EXT_ADV_AM_2 = advBlock('am', 32, [
    ]
   },
   "writing": {
-   "prompt": "Write four or five sentences that sum up a short situation: say what is true, then state what that means with ማለት ነው. Use at least two words from the list. Aim for roughly 80 to 150 words if you can; short sentences are fine.",
+   "prompt": "Write a paragraph that sums up a short situation: say what is true, then state what that means with ማለት ነው. Use at least two words from the list. Aim for roughly 80 to 150 words if you can; short sentences are fine.",
    "sub": "A good answer states a fact, restates it with ማለት ነው, and glosses one term with X ማለት Y ማለት ነው.",
    "use": [
     "ማለት",
     "ዋልታዊ"
    ],
    "model": [
-    "ዋልታዊ ምሽቶችን ማየት ይችላሉ። ከባድ በረዶ አለ። ይህ መንገዱ አደገኛ ነው ማለት ነው። ዛሬ ወደ ሱቅ መሄድ አልፈልግም። ወደ ትምህርት ቤት እሄዳለሁ።",
-    "The model states a fact, restates it with ማለት ነው and finishes with a plain negative."
+    "በክረምት ወደ አርክቲክ አካባቢ የሚጓዙ ሰዎች ዋልታዊ ምሽቶችን ማየት ይችላሉ። ዋልታዊ ምሽት ማለት ፀሃይ ቀኑን ሙሉ ከአድማሱ በላይ የማትወጣበት ጊዜ ማለት ነው። ወደ ሰሜን በሄዱ ቁጥር የዚህ ጊዜ ርዝመት ይጨምራል፤ በዋልታው አካባቢ ለብዙ ወራት ይቆያል። ይህ ማለት ግን ሁልጊዜ ፍጹም ጨለማ ነው ማለት አይደለም፤ በአንዳንድ ቦታዎች እኩለ ቀን ላይ ትንሽ ብርሃን ይታያል። ቅዝቃዜው ከባድ ሲሆን ብዙ ቦታ በበረዶ ይሸፈናል። በበረዶ ላይ መኪና በፍጥነት ማቆም አይቻልም፤ ይህ መንገዱ አደገኛ ነው ማለት ነው። ስለዚህ ጎብኚዎች ሙቅ ልብስ እና ጥሩ ጫማ ያስፈልጋቸዋል፤ ከጉዞው በፊትም የአየር ሁኔታውን ማረጋገጥ አለባቸው። በሌላ በኩል፣ ሌሊቱ ረጅም ስለሆነ ከዋክብትን ለብዙ ሰዓታት ማየት ይቻላል። በአጭሩ፣ ዋልታዊ ምሽት አስቸጋሪ ቢሆንም አስደናቂ ነው፤ በደንብ የተዘጋጀ ሰው ሊደሰትበት ይችላል፣ ያልተዘጋጀ ሰው ግን ሊጎዳ ይችላል ማለት ነው።",
+    "The model glosses ዋልታዊ ምሽት with X ማለት Y ማለት ነው, rules out a wrong conclusion with ማለት አይደለም, draws a consequence with ይህ … ማለት ነው and sums up after በአጭሩ."
    ]
   }
  }

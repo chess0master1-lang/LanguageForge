@@ -224,15 +224,15 @@ export const EXT_ADV_AM_3 = advBlock('am', 37, [
    ]
   },
   "writing": {
-   "prompt": "Write a short scene with three parts. First ask a man you know and a woman you know who they are. Then politely ask an official when he is going to Addis Ababa and whether he has a pencil. Finish by politely asking where the American Embassy is. Keep each register apart.",
+   "prompt": "Write a short scene (120–150 words) with three parts. First ask a man you know and a woman you know who they are. Then politely ask an official when he is going to Addis Ababa and whether he has a pencil. Finish by politely asking where the American Embassy is. Keep each register apart.",
    "sub": "A good answer uses አንተ ... ነህ and አንቺ ... ነሽ for friends and እርስዎ, አለዎት and እባክዎ for the official.",
    "use": [
     "አንተ",
     "እርስዎ"
    ],
    "model": [
-    "አንተ ማን ነህ? አንቺ ማን ነሽ? እርስዎ ወደ አዲስ አበባ መቸ ይሄዳሉ? እርሳስ አለዎት? እባክዎ፣ ያሜሪካን ኤምባሲ የት ነው?",
-    "The model keeps አንተ and አንቺ for friends and uses እርስዎ with polite endings for the official."
+    "ማታ ነው። በሩ ላይ ሁለት ሰዎች አሉ። — አንተ ማን ነህ? ጨለማ ስለሆነ ማየት አልችልም። — እኔ ዳዊት ነኝ። — ዳዊት! ይቅርታ፣ ግባ። አንቺ ማን ነሽ? — እኔ ሳራ ነኝ። — ሳራ፣ እንኳን ደህና መጣሽ! ቡና እና ሻይ አለ። ዳዊት፣ አንተ ምን ትፈልጋለህ? — ቡና እፈልጋለሁ። — አንቺስ? — እኔ ሻይ እፈልጋለሁ፤ አመሰግናለሁ። በሚቀጥለው ቀን፣ በአንድ ቢሮ ውስጥ፦ — ጤና ይስጥልኝ። ይቅርታ፣ አንድ ጥያቄ አለኝ። እርስዎ ወደ አዲስ አበባ መቼ ይሄዳሉ? — ሰኞ ጠዋት እሄዳለሁ። እርስዎስ? — እኔም ሰኞ እሄዳለሁ። እዚያ ጥሩ ሆቴል ያውቃሉ? — አዎ፣ አንድ ጥሩ ሆቴል አውቃለሁ። ስልክ ቁጥሩም አለኝ። — በጣም ጥሩ ነው። ቁጥሩን መጻፍ እፈልጋለሁ፤ እርሳስ አለዎት? — አዎ፣ አለኝ። — በጣም አመሰግናለሁ። ደህና ይሁኑ። ሰኞ ከሰዓት በኋላ፣ በአዲስ አበባ መንገድ ላይ፦ — ጤና ይስጥልኝ። ለዚህ ከተማ እንግዳ ነኝ፤ መንገዱን በደንብ አላውቅም። ካርታ አለኝ፣ ነገር ግን ቦታውን ማግኘት አልቻልኩም። እባክዎ፣ የአሜሪካ ኤምባሲ የት ነው?",
+    "The model keeps አንተ, አንቺ and forms such as ግባ and መጣሽ for friends, and uses እርስዎ, አለዎት, እባክዎ and polite verbs (ይሄዳሉ, ያውቃሉ) for the official and the stranger."
    ]
   },
   "situations": [

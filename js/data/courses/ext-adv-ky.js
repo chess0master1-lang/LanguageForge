@@ -924,7 +924,7 @@ export const EXT_ADV_KY = advBlock('ky', 25, [
    ]
   },
   "writing": {
-   "prompt": "Write a short warning for travellers in winter: explain why driving is hard and what can happen in a storm.",
+   "prompt": "Write a warning for travellers in winter (80–100 words): explain why driving is hard and what can happen in a storm.",
    "sub": "Gives at least one reason with -гандыктан, one cause with -дан улам or себеп болот, and a conclusion with ошондуктан.",
    "use": [
     "сүрүлүү",
@@ -932,8 +932,8 @@ export const EXT_ADV_KY = advBlock('ky', 25, [
     "даярдык"
    ],
    "model": [
-    "Тоңгон жана кардуу жолдордо сүрүлүү аз болгондуктан, ал жерде унааңыз асфальттагыдай жүрө албайт. Бороондуу мезгилде абдан көп кар жаап, эң кыска убакта тыгылып калууңуз мүмкүн. Суук аба ырайы балким даярдык көрбөгөндөр туш боло турган жалгыз чыныгы коркунуч. Ошондуктан бүгүн жөө барам.",
-    "The model states a reason with -гандыктан, adds a consequence with мүмкүн, and closes with ошондуктан."
+    "Урматтуу жолоочулар! Тоңгон жана кардуу жолдордо сүрүлүү аз болгондуктан, ал жерде унааңыз асфальттагыдай жүрө албайт. Унааны тез токтотуу да кыйын, ошондуктан жай айдаңыз. Бороондуу мезгилде абдан көп кар жаап, эң кыска убакта тыгылып калууңуз мүмкүн. Күчтүү шамалдан улам жол жакшы көрүнбөйт. Суук аба ырайы даярдык көрбөгөндөр үчүн өзгөчө коркунучтуу. Жолго чыгардан мурун аба ырайы жөнүндө маалыматты караңыз. Жылуу кийим, тамак жана суу алууну унутпаңыз. Эгер жолдо калсаңыз, унаадан алыс кетпеңиз жана жардам чакырыңыз. Бүгүн кечинде күчтүү бороон болушу мүмкүн. Ошондуктан жолго чыкпай, үйдө калганыңыз жакшы.",
+    "The model states a reason with -гандыктан, names a cause with -дан улам, gives consequences with мүмкүн, and closes with ошондуктан."
    ]
   }
  },
@@ -1575,7 +1575,7 @@ export const EXT_ADV_KY = advBlock('ky', 25, [
    ]
   },
   "writing": {
-   "prompt": "Write a short, polite welcome for a group of new learners: greet them, ask what they learned, and say that you want them to understand.",
+   "prompt": "Write a polite welcome for a group of new learners (100–130 words): greet them, ask what they learned, and say that you want them to understand.",
    "sub": "Uses the polite plural (сиздер) consistently in pronouns, verb endings and the greeting.",
    "use": [
     "кош келиңиздер",
@@ -1583,7 +1583,7 @@ export const EXT_ADV_KY = advBlock('ky', 25, [
     "түшүнүшүңүздөрдү"
    ],
    "model": [
-    "Кош келиңиздер! Бүгүн мектепте эмнени үйрөндүңүздөр? Сиздерге эрежени түшүндүрө албайм, бирок түшүнүшүңүздөрдү каалайм. Рахмат!",
+    "Саламатсыздарбы! Кош келиңиздер! Мен бүгүн абдан кубанычтамын, анткени бизге жаңы окуучулар келди. Бүгүн мектепте эмнени үйрөндүңүздөр? Сиздерге кайсы эреже кыйын болду? Тил үйрөнүү ар дайым эле оңой эмес, бирок бул абдан кызыктуу иш. Мен сиздерге ар бир эрежени жөнөкөй сөздөр менен түшүндүрүп берем, анткени аны жакшы түшүнүшүңүздөрдү каалайм. Эгер бир нерсе түшүнүксүз болсо, мага айтыңыздар. Ката кетирүүдөн коркпоңуздар, анткени каталар да тил үйрөнүүгө жардам берет. Сиздерге күн сайын бир аз окуу жана көбүрөөк сүйлөө керек. Биз сабакта чогуу окуп, жаңы сөздөрдү үйрөнөбүз. Сабактан кийин да мага суроо берсеңиздер болот. Сиздердин оюңуздар мен үчүн абдан маанилүү. Эми мен сиздер жөнүндө көбүрөөк билгим келет. Сиздер кайдан келдиңиздер жана эмне үчүн кыргыз тилин үйрөнүп жатасыздар? Бүгүн келгениңиздер үчүн чоң рахмат! Сиздерге ийгилик каалайм!",
     "Every pronoun and ending stays in the polite plural, so the register never slips."
    ]
   },

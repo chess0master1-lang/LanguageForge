@@ -7,20 +7,20 @@ Generated 2026-12-08 by `scripts/report/registry.mjs` from the shipped data. Sta
 - resources acquired: **134**
 - generated pathway: **1**
 - curriculum under development: **45**
-- partially functional: **96**
+- partially functional: **95**
 - curriculum complete: **0**
-- technically validated: **83**
+- technically validated: **84**
 - linguistically reviewed: **0**
 - educationally validated: **0**
 - Major languages with any C2 units: **25 of 25**
 - Skill readiness (✓ across languages): speaking 178, listening 110, reading 226, writing 359, grammar 179, vocabulary 172
-- Generated from verified data (counted apart from authored lessons): 5,869 pattern units, 4,831 topic units, 11,370 reading passages, 2,148 forms units, 773 sounds units, 900 everyday units, 15,660 comprehension units, 230 language profiles (WALS/Grambank)
-- Instruction before assessment: every unit's first lesson teaches in 359 of 359 courses (lowest share 100%); 32,449 of 32,449 generated units open with an explanation lesson; 230 generated pathways begin with the language profile
-- Model-assisted units (curriculum factory, every string attested in licensed corpora, awaiting native-speaker review): 2,883 in 165 courses
-- Reserved examination material (never shown in lessons): 157,240 sentences; full A1–C1 papers possible in 120 courses, at least short papers in 123
+- Generated from verified data (counted apart from authored lessons): 5,869 pattern units, 4,831 topic units, 11,370 reading passages, 2,148 forms units, 773 sounds units, 900 everyday units, 15,662 comprehension units, 230 language profiles (WALS/Grambank)
+- Instruction before assessment: every unit's first lesson teaches in 359 of 359 courses (lowest share 100%); 32,463 of 32,463 generated units open with an explanation lesson; 230 generated pathways begin with the language profile
+- Model-assisted units (curriculum factory, every string attested in licensed corpora, awaiting native-speaker review): 2,928 in 165 courses
+- Reserved examination material (never shown in lessons): 157,260 sentences; full A1–C1 papers possible in 121 courses, at least short papers in 124
 - Shared writing/speaking task path: 60 writing and 50 speaking tasks, A1–C1, with rubrics (every course)
 - Storage attributable to language data: **0.87 GB** of the 200 GB ceiling
-- **A0–C1 complete across every level and skill (instruction, practice and assessment in every cell): 66 of 379**
+- **A0–C1 complete across every level and skill (instruction, practice and assessment in every cell): 67 of 379**
 
 ## A0–C1 level × skill matrix (languages with the cell covered)
 
@@ -29,11 +29,11 @@ A cell is covered only when the shipped data has instruction (i), practice (p) a
 | Level | script | pronunciation | vocabulary | speaking | listening | reading | writing | grammar | culture | register |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | A0 | 289 | 125 | 183 | — | — | — | — | — | — | — |
-| A1 | — | 102 | 198 | 130 | 74 | 116 | 126 | 202 | 148 | 359 |
-| A2 | — | 171 | 155 | 119 | 74 | 118 | 120 | 159 | 160 | 155 |
-| B1 | — | 155 | 182 | 159 | 77 | 204 | 161 | 166 | 163 | 150 |
+| A1 | — | 102 | 198 | 130 | 75 | 116 | 126 | 202 | 149 | 359 |
+| A2 | — | 171 | 156 | 120 | 75 | 120 | 121 | 160 | 160 | 155 |
+| B1 | — | 155 | 182 | 159 | 78 | 204 | 161 | 166 | 163 | 150 |
 | B2 | — | 130 | 142 | 158 | 101 | 202 | 159 | 162 | 155 | 142 |
-| C1 | — | 125 | 115 | 154 | 98 | 198 | 153 | 154 | 134 | 112 |
+| C1 | — | 125 | 116 | 154 | 98 | 198 | 153 | 154 | 135 | 112 |
 
 | Language | Target | Status | Written units (A1/A2/B1/B2/C1/C2) | Generated (patterns/topics/passages/profile) | Units · lessons | Words (taught + core) | Sentences (B2–C1) | Audio | Spk Lis Rd Wr Gr Vo | MB | A0–C1 cells | Largest gaps |
 |---|---|---|---|---:|---:|---:|---:|---|---|---:|---:|---|
@@ -237,7 +237,6 @@ A cell is covered only when the shipped data has instruction (i), practice (p) a
 | Udmurt (`udm`) | C1 | curriculum under development | 1/0/0/0/0/0 | 9/14/0/1 | 114 · 1,104 | 1,510 | 489 (0) | — | ✗ ✗ ◐ ✓ ◐ ◐ | 0.4 | 10/48 | A1: 1/6 units, no role-play; A2: 0/6 units, 2/5 grammar topics, no role-play, no reading text; B1: 0/6 units, 0/5 grammar topics, no role-play, no reading text; B2: 0/4 units, 0/3 grammar topics, no role-play, no reading text, 0 reserved exam sentences; C1: 0/4 units, 0/3 grammar topics, no role-play, no reading text, 0 reserved exam sentences; written lessons stop at A1; 1,510 glossed words (< 2,500); little B2–C1 reading; no native audio; role-plays not at every level |
 | Wu Chinese (`wuu`) | C1 | curriculum under development | 1/0/0/0/0/0 | 20/14/0/1 | 93 · 1,122 | 479 | 1,225 (25) | — | ✗ ✗ ◐ ✓ ◐ ✗ | 0.3 | 6/48 | A1: 1/6 units, 1/5 grammar topics, no role-play; A2: 0/6 units, 0/5 grammar topics, no role-play, no reading text; B1: 0/6 units, 0/5 grammar topics, no role-play, no reading text; B2: 0/4 units, 0/3 grammar topics, no role-play, no reading text, 4 reserved exam sentences; C1: 0/4 units, 0/3 grammar topics, no role-play, no reading text, 0 reserved exam sentences; written lessons stop at A1; 479 glossed words (< 2,500); little B2–C1 reading; no native audio; role-plays not at every level |
 | Yakut (`sah`) | C1 | curriculum under development | 1/0/0/0/0/0 | 5/22/0/1 | 165 · 1,593 | 3,381 | 128 (0) | — | ✗ ✗ ◐ ✓ ◐ ✓ | 0.7 | 4/48 | A1: 1/6 units, no role-play, 5 reserved exam sentences; A2: 0/6 units, no role-play, no reading text, 4 reserved exam sentences; B1: 0/6 units, no role-play, no reading text; B2: 0/4 units, 2/3 grammar topics, no role-play, no reading text, 0 reserved exam sentences; C1: 0/4 units, 0/3 grammar topics, no role-play, no reading text, 0 reserved exam sentences; written lessons stop at A1; little B2–C1 reading; no native audio; role-plays not at every level |
-| Amharic (`am`) | C1 | partially functional | 8/12/7/5/6/0 | 21/20/60/1 | 452 · 4,101 | 3,140 | 2,234 (1,707) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 3.1 | 39/48 | A2: 0 reserved exam sentences |
 | Ancient Greek (Attic) (`grc`) | C1 | partially functional | 4/5/2/2/4/0 | 25/25/0/1 | 437 · 4,311 | 5,478 | 3,980 (1,519) | 4 words | ✓ ◐ ✓ ✓ ✓ ✓ | 3 | 26/48 | A1: 4/6 units; A2: 5/6 units; B1: 2/6 units, 2/5 grammar topics, no reading text; B2: 2/4 units, 2/3 grammar topics, no reading text; word recordings only |
 | Antillean Creole (`gcf`) | C1 | partially functional | 7/14/4/2/4/0 | 4/5/0/0 | 75 · 662 | 823 | 166 (0) | 20 words | ✓ ◐ ✗ ✓ ✓ ✗ | 0.2 | 12/48 | B1: 4/6 units, 4/5 grammar topics, no reading text, 0 reserved exam sentences; B2: 2/4 units, 2/3 grammar topics, no reading text, 0 reserved exam sentences; C1: 0 reserved exam sentences; 823 glossed words (< 2,500); little B2–C1 reading; word recordings only |
 | Asturian (`ast`) | C1 | partially functional | 6/7/6/5/5/0 | 21/22/60/0 | 380 · 3,985 | 5,471 | 2,258 (1,714) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 3.4 | 36/48 | A1: 10 reserved exam sentences |
@@ -335,6 +334,7 @@ A cell is covered only when the shipped data has instruction (i), practice (p) a
 | Yoruba (`yo`) | C1 | partially functional | 7/11/7/5/6/0 | 19/18/60/1 | 443 · 3,974 | 3,977 | 2,066 (1,707) | 60 FLEURS, 144 dictation | ✓ ✓ ✓ ✓ ✓ ✓ | 5.1 | 31/48 | A1: 10 reserved exam sentences; A2: 0 reserved exam sentences |
 | Afrikaans (`af`) | C1 | technically validated | 9/14/7/9/12/1 | 25/23/60/0 | 630 · 6,183 | 5,011 | 4,785 (1,787) | 60 FLEURS, 134 dictation | ✓ ✓ ✓ ✓ ✓ ✓ | 5 | 48/48 | — |
 | Albanian (`sq`) | C1 | technically validated | 7/10/7/5/5/1 | 24/25/60/1 | 587 · 5,564 | 5,712 | 3,220 (1,777) | 42 dictation, 45 words | ✓ ✓ ✓ ✓ ✓ ✓ | 2.6 | 44/48 | — |
+| Amharic (`am`) | C1 | technically validated | 9/14/8/10/13/0 | 21/20/60/1 | 475 · 4,337 | 3,394 | 2,347 (1,707) | 64 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 3.3 | 45/48 | — |
 | Armenian (`hy`) | C1 | technically validated | 9/14/8/8/12/0 | 27/24/60/1 | 907 · 9,707 | 5,463 | 12,007 (5,905) | 60 FLEURS, 135 dictation | ✓ ✓ ✓ ✓ ✓ ✓ | 8.7 | 48/48 | — |
 | Assamese (`as`) | C1 | technically validated | 8/11/7/5/5/0 | 28/20/60/1 | 746 · 7,725 | 4,425 | 9,244 (4,694) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 5.1 | 44/48 | — |
 | Azerbaijani (`az`) | C1 | technically validated | 8/15/8/8/12/1 | 27/23/60/1 | 822 · 8,529 | 5,929 | 9,099 (4,517) | 64 FLEURS, 86 dictation | ✓ ✓ ✓ ✓ ✓ ✓ | 5.8 | 48/48 | — |
@@ -375,12 +375,12 @@ A cell is covered only when the shipped data has instruction (i), practice (p) a
 | Kannada (`kn`) | C1 | technically validated | 9/13/8/10/12/0 | 21/20/60/1 | 523 · 4,891 | 4,017 | 2,928 (1,845) | 60 FLEURS, 141 dictation | ✓ ✓ ✓ ✓ ✓ ✓ | 6.8 | 48/48 | — |
 | Khmer (`km`) | C1 | technically validated | 9/12/8/8/8/0 | 24/24/60/1 | 582 · 5,604 | 5,835 | 3,314 (1,777) | 60 FLEURS, 150 dictation | ✓ ✓ ✓ ✓ ✓ ✓ | 7.6 | 43/48 | — |
 | Korean (`ko`) | C2 | technically validated | 11/13/7/9/10/4 | 28/22/60/1 | 830 · 8,693 | 5,950 | 9,205 (4,719) | 60 FLEURS, 70 dictation, 382 Tatoeba | ✓ ✓ ✓ ✓ ✓ ✓ | 12.9 | 48/48 | — |
-| Kyrgyz (`ky`) | C1 | technically validated | 8/12/7/4/6/0 | 21/22/60/1 | 523 · 4,761 | 5,648 | 2,203 (1,706) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 3.8 | 42/48 | — |
+| Kyrgyz (`ky`) | C1 | technically validated | 9/14/8/9/12/0 | 21/22/60/1 | 547 · 4,923 | 5,873 | 2,221 (1,706) | 64 FLEURS, 84 dictation | ✓ ✓ ✓ ✓ ✓ ✓ | 4.9 | 48/48 | — |
 | Latvian (`lv`) | C1 | technically validated | 8/13/7/5/6/1 | 28/23/60/1 | 809 · 8,511 | 5,750 | 9,295 (4,699) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 4.6 | 45/48 | — |
 | Lithuanian (`lt`) | C1 | technically validated | 9/16/8/8/11/1 | 28/24/60/1 | 687 · 6,792 | 5,958 | 5,866 (3,005) | 64 FLEURS, 71 dictation | ✓ ✓ ✓ ✓ ✓ ✓ | 4.2 | 48/48 | — |
 | Luganda (`lg`) | C1 | technically validated | 7/14/9/9/12/0 | 22/23/60/1 | 500 · 4,582 | 4,771 | 2,525 (1,707) | 64 FLEURS, 105 dictation | ✓ ✓ ✓ ✓ ✓ ✓ | 4.4 | 48/48 | — |
 | Luxembourgish (`lb`) | C1 | technically validated | 8/13/8/8/11/0 | 22/25/59/0 | 447 · 4,716 | 5,929 | 2,911 (1,710) | 60 FLEURS, 138 dictation | ✓ ✓ ✓ ✓ ✓ ✓ | 4.6 | 48/48 | — |
-| Macedonian (`mk`) | C1 | technically validated | 8/14/7/5/6/1 | 28/23/60/1 | 1043 · 11,412 | 5,752 | 15,992 (8,201) | 60 FLEURS, 84 dictation | ✓ ✓ ✓ ✓ ✓ ✓ | 6.8 | 48/48 | — |
+| Macedonian (`mk`) | C1 | technically validated | 9/16/8/8/13/1 | 28/23/60/1 | 1053 · 11,516 | 5,952 | 15,992 (8,201) | 64 FLEURS, 84 dictation | ✓ ✓ ✓ ✓ ✓ ✓ | 6.9 | 48/48 | — |
 | Malay (`ms`) | C1 | technically validated | 6/14/7/5/6/1 | 27/24/60/1 | 642 · 6,368 | 5,724 | 4,991 (2,331) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 4 | 45/48 | — |
 | Malayalam (`ml`) | C1 | technically validated | 9/13/8/8/12/0 | 23/23/60/1 | 604 · 5,699 | 5,894 | 2,983 (2,125) | 60 FLEURS, 146 dictation | ✓ ✓ ✓ ✓ ✓ ✓ | 6.8 | 48/48 | — |
 | Maltese (`mt`) | C1 | technically validated | 7/12/8/5/6/0 | 21/24/60/1 | 546 · 4,996 | 5,615 | 2,653 (1,709) | 60 FLEURS | ✓ ✓ ✓ ✓ ✓ ✓ | 3.5 | 45/48 | — |

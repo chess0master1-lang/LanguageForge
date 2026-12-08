@@ -1,0 +1,39 @@
+{
+"source": "Public-domain course books, African Storybook (CC BY) and FLORES-200 (CC BY-SA 4.0)",
+"packs": [
+{
+"code": "sho_am",
+"name": "Amharic",
+"script": "ethiopic",
+"dir": "ltr",
+"bcp47": "am",
+"bands": {
+"A1": 8,
+"A2": 105,
+"B1": 0,
+"B2": 0,
+"C1": 0
+},
+"id": "am",
+"n": 113,
+"audio": 0
+},
+{
+"code": "sho_ky",
+"name": "Kyrgyz",
+"script": "cyrillic",
+"dir": "ltr",
+"bcp47": "ky",
+"bands": {
+"A1": 0,
+"A2": 18,
+"B1": 0,
+"B2": 0,
+"C1": 0
+},
+"id": "ky",
+"n": 18,
+"audio": 0
+}
+]
+}

@@ -493,7 +493,7 @@ export const EXT_ADV_AM = advBlock('am', 25, [
    ]
   },
   "writing": {
-   "prompt": "Write a short news summary for a friend about a storm. Report what at least three different organisations or people said, naming each source, and finish with your own one-line reaction.",
+   "prompt": "Write a short news summary (80–100 words) for a friend about a storm. Report what at least three different organisations or people said, naming each source, and finish with your own one-line reaction.",
    "sub": "A good answer names each source, uses እንደገለጸው once, closes other reports with ተናግሯል or ብሏል, and uses እንደሌለ or እንደሆነ for “that …”.",
    "use": [
     "እንደገለጸው",
@@ -501,7 +501,7 @@ export const EXT_ADV_AM = advBlock('am', 25, [
     "ብሏል"
    ],
    "model": [
-    "ዛሬ ምን ሆነ? የብሔራዊ አውሎ ነፋሳት ማዕከል (NHC) እንደገለጸው በዚህ ጊዜ ጄሪ ለመሬት ሥጋት የለውም። እንዲሁም የፓስፊክ ሱናሚ ማስጠንቀቂያ ማዕከል የሱናሚ ምልክት እንደሌለ ተናግሯል። የሰሜን ማሪያናስ ድንገተኛ አደጋዎች ማኔጅመንት ጽሕፈት ቤት፣ በሃገሪቱ ውስጥ ሪፖርት የተደረጉ ጉዳቶች የሉም ብሏል። በጣም ጥሩ ነው።",
+    "ሰላም! ትናንት ማታ በከተማው ውስጥ ትልቅ አውሎ ነፋስ ነበር። የአየር ትንበያ ማዕከሉ እንደገለጸው፣ ከባድ ዝናብ እና ኃይለኛ ነፋስ የጀመረው ከምሽቱ ሁለት ሰዓት ላይ ነው። ማዕከሉ ዛሬ ነፋሱ እየተዳከመ እንደሆነ አስታውቋል። ፖሊስ በሰው ላይ የደረሰ ጉዳት እንደሌለ ተናግሯል። ነገር ግን ሁለት ትላልቅ ዛፎች ስለወደቁ ዋናው መንገድ እስከ ነገ ድረስ ዝግ ነው ብሏል። የከተማው አስተዳደር ደግሞ ጎርፍ ሊኖር ስለሚችል ሰዎች ወደ ወንዙ እንዳይሄዱ ጠይቋል። ትምህርት ቤቱ ዛሬ ትምህርት የለም፣ ነገ ግን እንደገና ይጀምራል ብሏል። አንድ ጎረቤቴም «እንደዚህ ያለ ነፋስ አይቼ አላውቅም» ብሏል። እኔ ግን ማንም ሰው ስላልተጎዳ በጣም ደስ ብሎኛል።",
     "The model varies the reporting frame: source first with እንደገለጸው, then እንደሌለ … ተናግሯል, then a statement closed by ብሏል."
    ]
   }
@@ -1659,7 +1659,7 @@ export const EXT_ADV_AM = advBlock('am', 25, [
    ]
   },
   "writing": {
-   "prompt": "Write a short paragraph for a local newsletter on the effects of cars on a city. Give at least one good effect and one harmful effect, show how one effect leads to another, and explain why traffic is hard to plan for.",
+   "prompt": "Write a short paragraph (100–130 words) for a local newsletter on the effects of cars on a city. Give at least one good effect and one harmful effect, show how one effect leads to another, and explain why traffic is hard to plan for.",
    "sub": "A good answer uses ያስከትላል or ያመራል / ይመራል for results, a ስለ- clause for a reason, and ይህም or ስለሆነም to carry a cause across clauses.",
    "use": [
     "ያስከትላል",
@@ -1667,8 +1667,8 @@ export const EXT_ADV_AM = advBlock('am', 25, [
     "ስለማይቻል"
    ],
    "model": [
-    "ለምሳሌ፣ የሞተር መኪና በግድ ወደ መንገድ ልማት ይመራል ሊባል ይችላል፡፡ የብዙ መኪና ባለቤት መሆን እንዲሁ በመንገድ ላይ ከፍተኛ የአደጋ አጋጣሚዎችን ያስከትላል፤ ይህም ጉዳት የደረሰባቸውን አካላት ለመጠገን አዳዲስ ቴክኒኮችን ወደ መፍጠር ያመራል። ይህ ምክንያታዊ ይመስላል። እንደ አለመታደል ሆኖ የሹፌርን ባህሪ መቶ በመቶ በእርግጠኝነት መተንበይ ስለማይቻል የትራፊክ ፍሰትን ማጥናት ከባድ ነው።",
-    "The model moves from a good effect (ይመራል) to a harmful chain (ያስከትላል … ይህም … ያመራል) and closes with a ስለ- reason clause."
+    "መኪኖች ለአንድ ከተማ ጥቅምም ጉዳትም አላቸው። የመኪኖች ቁጥር መጨመር ብዙውን ጊዜ ወደ መንገድ ልማት ይመራል፤ ጥሩ መንገዶች ሲኖሩ ደግሞ ሰዎች ወደ ሥራ፣ ወደ ገበያ እና ወደ ሆስፒታል በፍጥነት መድረስ ይችላሉ። በሌላ በኩል፣ የመኪኖች መብዛት ከፍተኛ የትራፊክ መጨናነቅ ያስከትላል፤ ይህም ወደ አየር ብክለት ያመራል። የተበከለ አየር መተንፈስ ጎጂ ስለሆነ ብዙ ሰዎች፣ በተለይ ሕፃናት፣ ሊታመሙ ይችላሉ። ከዚህ በተጨማሪ የመኪኖች መብዛት በመንገድ ላይ ብዙ አደጋዎችን ያስከትላል። ስለሆነም ብዙ ሰዎች አዳዲስ መንገዶች ያስፈልጋሉ ይላሉ። ሆኖም አዲስ መንገድ ተጨማሪ መኪኖችን ሊስብ ስለሚችል ችግሩ ተመልሶ ሊመጣ ይችላል። እንደ አለመታደል ሆኖ፣ የሹፌርን ባህሪ መቶ በመቶ በእርግጠኝነት መተንበይ ስለማይቻል የትራፊክ ፍሰትን አስቀድሞ ማቀድ ከባድ ነው። ስለዚህ ወደ ቅርብ ቦታ በእግር ወይም በብስክሌት መሄድ ለሁሉም ሰው ጥሩ ነው።",
+    "The model moves from a good effect (ይመራል) to a harmful chain (ያስከትላል … ይህም … ያመራል), draws a conclusion with ስለሆነም, explains the planning problem with ስለማይቻል and closes with advice."
    ]
   }
  }

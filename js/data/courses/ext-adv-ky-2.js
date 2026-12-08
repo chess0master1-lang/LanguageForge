@@ -892,7 +892,7 @@ export const EXT_ADV_KY_2 = advBlock('ky', 32, [
    ]
   },
   "writing": {
-   "prompt": "Write a short factual paragraph of four sentences in formal Kyrgyz. Each sentence must name its source with ылайык or боюнча, or say what something depends on with жараша. Use only the patterns and facts of this unit.",
+   "prompt": "Write a short factual news digest of 120–150 words in formal Kyrgyz. Each sentence must name its source with ылайык or боюнча, or say what something depends on with жараша. Use the patterns of this unit and facts you have read in this course.",
    "sub": "A good answer places a source phrase with ылайык or боюнча at the start of a sentence, uses жараша for a dependency, and ends each phrase with a comma before the claim.",
    "use": [
     "ылайык",
@@ -900,8 +900,8 @@ export const EXT_ADV_KY_2 = advBlock('ky', 32, [
     "жараша"
    ],
    "model": [
-    "Берилген маалыматтарга ылайык, Макбет көчөсүндөгү батир газ чыкканынан улам жарылды. Питтмандын божомолу боюнча, жагдайлар кийинки аптага чейин жакшырмак эмес. Суюктуктун өлчөмүнө жараша карри \"суюк\" же \"кургак\" боло алат. Организмдин талаптарына жараша көздүн ар түрдүү татаалдыктагы көптөгөн түзүлүштөрү бар.",
-    "The model opens with ылайык and боюнча to name sources, then uses жараша twice to show dependence."
+    "Берилген маалыматтарга ылайык, Макбет көчөсүндөгү батир газ чыкканынан улам жарылды. Деңиздеги муздун абалы тууралуу Питтмандын божомолу боюнча, жагдайлар кийинки аптага чейин жакшырмак эмес. География, топография жана атмосфералык шарттарга жараша, катаал аба ырайы дүйнөнүн ар кайсы жеринде ар кандай болушу мүмкүн. Жалпы эреже боюнча, башка өлкөдө узак убакыт туруу үчүн алдын ала виза алып коюу керек. Жүргүнчүнүн кайсы өлкөдөн келгенине жараша, визанын талаптары жана баалары да ар кандай болот. Авиокомпаниянын эрежелерине ылайык, багажды жүргүнчүсүз жөнөтүүгө болбойт. Баалоолорго ылайык, хинди тили дүйнөдө кеңири колдонулган тилдердин арасынан экинчи менен төртүнчү орундун ортосунда турат. Жакын диалекттердин саналганына же саналбаганына жараша, бул тилде сүйлөгөн адамдардын саны өзгөрөт. Суюктуктун өлчөмүнө жараша, карри \"суюк\" же \"кургак\" боло алат. Организмдин талаптарына жараша, көздүн ар түрдүү татаалдыктагы көптөгөн түзүлүштөрү бар.",
+    "The model opens sentences with ылайык and боюнча to name sources, uses жараша to show dependence, and sets off each phrase with a comma."
    ]
   }
  }

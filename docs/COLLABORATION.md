@@ -99,3 +99,9 @@ Generated units now carry an explanation entry in `course.grammar` flagged `intr
 `patternIntro`, `topicIntro`, `comprehensionIntro`). Grammar Academy lists the authored topics as before (`!g.intro`) and
 the explanations in a collapsed "Unit explanations" section per level. Topic pages (`#/grammar/<course>/<id>`) open
 either kind unchanged. `js/views/lesson.js` was not touched: the explanation renders through the existing `grammarIntro`.
+
+### Hand-over (Claude, 7 Dec): js/views/immersion.js dialogue credits
+
+Dialogues that carry their own `source` and `license` (model-assisted blocks, `js/data/courses/_adv.js` `CREDIT`) now show
+them; the "Original work" label stays the default for the rest. Those blocks quote Tatoeba and FLORES-200 sentences, so
+"Original work" was wrong for them. No other behaviour changed.
