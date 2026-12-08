@@ -8,6 +8,7 @@ detected from the sound; a recording in another language is dropped later by bui
 import json, os, re, subprocess, sys, time, urllib.parse, urllib.request
 import numpy as np
 from faster_whisper import WhisperModel
+from faster_whisper.vad import get_speech_timestamps, VadOptions
 cat, work, models, *ids = sys.argv[1:]
 CODE = {'arb': 'ar', 'arz': 'ar', 'nb': 'no', 'yue': 'yue'}
 META = {}
@@ -45,7 +46,14 @@ for cid in ids:
         model = model or WhisperModel('large-v3-turbo', device=os.environ.get('ASR_DEVICE', 'cpu'), compute_type='int8_float16' if os.environ.get('ASR_DEVICE') == 'cuda' else 'int8', cpu_threads=10, download_root=models, local_files_only=True)
         pcm = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", wav, "-f", "s16le", "-"], capture_output=True, check=True).stdout, np.int16).astype(np.float32) / 32768
         ia = q[1].startswith('ia:')   # course tapes open in English; the silence filter swallowed the first lines after it
-        segs, info = model.transcribe(pcm, language=CODE.get(cid, cid) if ia else None, beam_size=2, vad_filter=not ia, condition_on_previous_text=False)
+        if ia:   # phrase by phrase, first five minutes: in one long pass the announcement cost the conversation its first half minute
+            pcm = pcm[:300 * 16000]; clips = []
+            for t in get_speech_timestamps(pcm, VadOptions(min_silence_duration_ms=500, speech_pad_ms=200)):
+                f, e = t['start'] / 16000, t['end'] / 16000
+                if clips and e - clips[-1][0] < 5: clips[-1][1] = e
+                else: clips.append([f, e])
+            segs, info = model.transcribe(pcm, language=CODE.get(cid, cid), beam_size=2, condition_on_previous_text=False, clip_timestamps=[v for c in clips for v in c])
+        else: segs, info = model.transcribe(pcm, language=None, beam_size=2, vad_filter=True, condition_on_previous_text=False)
         rows = [[round(s.start, 1), round(s.end, 1), s.text.strip(), round(s.avg_logprob, 2)] for s in segs]
         json.dump({**x, 'kind': q[2], 'name': q[3], 'lang': info.language, 'p': round(info.language_probability, 3), 'want': CODE.get(cid, cid), 'segs': rows}, open(out, 'w', encoding='utf-8'), ensure_ascii=False)
         words = sum(len(r[2].split()) for r in rows); talk = sum(r[1] - r[0] for r in rows)

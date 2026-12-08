@@ -4,6 +4,13 @@ _Last updated: 2026-12-03_
 
 This document records what is built, what is verified, what is limited, and what comes next. It is deliberately candid: nothing listed as "done" is a placeholder.
 
+## 2026-12-08 — Italian literature and listening, five more conversation blocks, sentence corrections
+
+- Conversations for Bulgarian, Slovenian, Serbian, Danish, Norwegian and Catalan (29 languages now); four-skills texts for Hungarian, Croatian, Bulgarian, Slovenian, Serbian, Danish, Norwegian and Catalan. Await native-speaker review.
+- Italian: seven stories by Pirandello and Verga with LibriVox narration (184 minutes), and real speech with transcripts. More real speech for French, Spanish, German and Portuguese.
+- 881 corrections to sentences (typing errors, Latin letters inside Cyrillic and Greek words, doubled quotation marks) and seven broken ones removed. The corrections were judged by a model, not by native speakers. Corrected sentences keep their old difficulty rank (pin_ease.mjs), so none moves between lessons and examinations.
+- No AI partner was tested: the graphics card was in use.
+
 ## 2026-12-08 — four more conversation blocks; French and Portuguese reading complete
 
 - Conversations for Finnish, Slovak, Hungarian and Croatian (23 languages now); four-skills texts for Czech, Romanian, Finnish and Slovak. Await native-speaker review.

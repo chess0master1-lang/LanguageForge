@@ -26,7 +26,7 @@ for (const id of ids) {
     if (!names.includes(b.lang) || !b.authors.length || b.authors.some(a => +a.died > 1955)) continue;
     const sur = norm(b.authors[0].name || '').split(' ').at(-1), list = b.sections.length === 1 ? [{ ...b.sections[0], t: b.title }, b.sections[0]] : b.sections;
     for (const s of list) {
-      const t = s.t.replace(/^\s*(\d+|[IVXLC]+)\s*[-–.:]+\s*/, '').replace(/\s*[-–,(]\s*(de|by|di|von|par)\b.*$/i, '').trim(); if (t.length < 3 || /^(cap[ií]tulo|capitolo|chapter|kapitel|глава|\d+)/i.test(t) || !s.sec || s.sec < 300 || s.sec > 2700 || seen.has(t)) continue;
+      const t = String(s.t || "").replace(/^\s*(\d+|[IVXLC]+)\s*[-–.:]+\s*/, '').replace(/\s*[-–,(]\s*(de|by|di|von|par)\b.*$/i, '').trim(); if (t.length < 3 || /^(cap[ií]tulo|capitolo|chapter|kapitel|глава|\d+)/i.test(t) || !s.sec || s.sec < 300 || s.sec > 2700 || seen.has(t)) continue;
       seen.add(t); tried++;
       const hits = (await api(id, `action=query&list=search&srlimit=8&srsearch=${encodeURIComponent(`intitle:"${t}"`)}`))?.query?.search || [];
       const hit = hits.map(h => h.title).filter(h => { const k = norm(h.replace(/\(.*\)/, '')), br = norm(/\((.*)\)/.exec(h)?.[1] || ''); return (k === norm(t) && (!br || !sur || br.includes(sur) || !/[a-zа-я]{4}/.test(br))) || (h.includes('/') && norm(h.split('/').at(-1)) === norm(t)); });

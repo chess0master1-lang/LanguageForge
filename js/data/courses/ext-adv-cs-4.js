@@ -1414,7 +1414,7 @@ export const EXT_ADV_CS_4 = advBlock('cs', 40, [
     [
      "Say in Czech with a tak: Tom forgot his umbrella, so I lent him mine.",
      [
-      "Tom si zapomněl dešník, a tak jsem mu půjčil svůj."
+      "Tom si zapomněl deštník, a tak jsem mu půjčil svůj."
      ]
     ],
     [

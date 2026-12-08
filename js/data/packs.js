@@ -52,7 +52,8 @@ export function chunkPack(pack) {
   // and reserves are cut as if the row were there, then it is left out, so no other sentence moves between lessons and exams.
   const gone = new Map((pack.gone || []).map(([i, id, band, e, audio]) => [i, [[id, '', [], band, audio ? [] : null], e]])), ghosts = new Map([...gone.values()]);
   const live = [...pack.s]; for (const i of [...gone.keys()].sort((a, b) => a - b)) live.splice(i, 0, gone.get(i)[0]);
-  const order = live.map((r, i) => [r, i, ghosts.get(r) ?? rowEase(r, rank, pack.charTokens)]).sort((a, b) => BANDS.indexOf(a[0][3]) - BANDS.indexOf(b[0][3]) || a[2] - b[2] || a[1] - b[1]).map(x => x[0]);
+  // A sentence corrected later keeps the ease it had before (pack.ease, scripts/tatoeba/pin_ease.mjs), for the same reason.
+  const order = live.map((r, i) => [r, i, ghosts.get(r) ?? pack.ease?.[r[0]] ?? rowEase(r, rank, pack.charTokens)]).sort((a, b) => BANDS.indexOf(a[0][3]) - BANDS.indexOf(b[0][3]) || a[2] - b[2] || a[1] - b[1]).map(x => x[0]);
   const seen = new Set();
   const chunks = [];
   chunks.goneReserved = {};
