@@ -37,6 +37,7 @@ export function stripMarks(s) {
 /** Normalise by script. strictMarks=false removes marks that learners commonly omit. */
 export function normalize(s, script = 'latin') {
   let x = baseNormalize(s);
+  if (/[а-яіїє]/u.test(x)) x = x.normalize('NFD').replace(/([аеиоуыэюяіїє]̈?)́/gu, '$1').normalize('NFC');   // dictionary stress marks: nobody types them
   if (script === 'arabic') x = arabicFold(x);
   if (script === 'coptic' || script === 'syriac' || script === 'hebrew') x = stripMarks(x);
   if (script === 'coptic') x = x.replace(/[ⲋ]/g, 'ⲋ');

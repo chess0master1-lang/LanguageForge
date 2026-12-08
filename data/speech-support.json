@@ -31,6 +31,21 @@
      ],
      "date": "2026-12-08",
      "pass": true
+    },
+    "Qwen3.5-9B": {
+     "model": "Qwen3.5-9B",
+     "attested": 0.965,
+     "grammar": 0.9,
+     "falseAlarms": 0.16,
+     "caught": 1,
+     "n": [
+      10,
+      40,
+      25,
+      16
+     ],
+     "date": "2026-12-08",
+     "pass": false
     }
    },
    "partner": {
@@ -80,19 +95,34 @@
      ],
      "date": "2026-12-08",
      "pass": false
+    },
+    "Qwen3.5-9B": {
+     "model": "Qwen3.5-9B",
+     "attested": 0.997,
+     "grammar": 0.425,
+     "falseAlarms": 0.16,
+     "caught": 1,
+     "n": [
+      10,
+      40,
+      25,
+      22
+     ],
+     "date": "2026-12-08",
+     "pass": false
     }
    },
    "partner": {
-    "model": "Qwen3.5-4B",
-    "attested": 0.994,
-    "grammar": 0.35,
-    "falseAlarms": 0.36,
+    "model": "Qwen3.5-9B",
+    "attested": 0.997,
+    "grammar": 0.425,
+    "falseAlarms": 0.16,
     "caught": 1,
     "n": [
      10,
      40,
      25,
-     25
+     22
     ],
     "date": "2026-12-08",
     "pass": false
@@ -163,13 +193,28 @@
      ],
      "date": "2026-12-08",
      "pass": false
+    },
+    "Qwen3.5-9B": {
+     "model": "Qwen3.5-9B",
+     "attested": 1,
+     "grammar": 0.725,
+     "falseAlarms": 0.4,
+     "caught": 1,
+     "n": [
+      10,
+      40,
+      25,
+      8
+     ],
+     "date": "2026-12-08",
+     "pass": false
     }
    },
    "partner": {
-    "model": "Qwen3.5-4B",
-    "attested": 0.913,
-    "grammar": 0.625,
-    "falseAlarms": 0.68,
+    "model": "Qwen3.5-9B",
+    "attested": 1,
+    "grammar": 0.725,
+    "falseAlarms": 0.4,
     "caught": 1,
     "n": [
      10,
@@ -212,22 +257,37 @@
      ],
      "date": "2026-12-08",
      "pass": false
+    },
+    "Qwen3.5-9B": {
+     "model": "Qwen3.5-9B",
+     "attested": 0.98,
+     "grammar": 0.875,
+     "falseAlarms": 0.04,
+     "caught": 1,
+     "n": [
+      10,
+      40,
+      25,
+      21
+     ],
+     "date": "2026-12-08",
+     "pass": true
     }
    },
    "partner": {
-    "model": "Qwen3.5-4B",
-    "attested": 0.991,
-    "grammar": 0.7,
-    "falseAlarms": 0.12,
+    "model": "Qwen3.5-9B",
+    "attested": 0.98,
+    "grammar": 0.875,
+    "falseAlarms": 0.04,
     "caught": 1,
     "n": [
      10,
      40,
      25,
-     17
+     21
     ],
     "date": "2026-12-08",
-    "pass": false
+    "pass": true
    }
   },
   "it": {
@@ -261,13 +321,28 @@
      ],
      "date": "2026-12-08",
      "pass": false
+    },
+    "Qwen3.5-9B": {
+     "model": "Qwen3.5-9B",
+     "attested": 0.981,
+     "grammar": 0.8,
+     "falseAlarms": 0.44,
+     "caught": 1,
+     "n": [
+      10,
+      40,
+      25,
+      15
+     ],
+     "date": "2026-12-08",
+     "pass": false
     }
    },
    "partner": {
-    "model": "Qwen3.5-4B",
-    "attested": 0.99,
-    "grammar": 0.4,
-    "falseAlarms": 0.28,
+    "model": "Qwen3.5-9B",
+    "attested": 0.981,
+    "grammar": 0.8,
+    "falseAlarms": 0.44,
     "caught": 1,
     "n": [
      10,
@@ -310,13 +385,28 @@
      ],
      "date": "2026-12-08",
      "pass": false
+    },
+    "Qwen3.5-9B": {
+     "model": "Qwen3.5-9B",
+     "attested": 0.989,
+     "grammar": 0.65,
+     "falseAlarms": 0,
+     "caught": 1,
+     "n": [
+      10,
+      40,
+      25,
+      17
+     ],
+     "date": "2026-12-08",
+     "pass": false
     }
    },
    "partner": {
-    "model": "Qwen3.5-4B",
-    "attested": 0.991,
-    "grammar": 0.675,
-    "falseAlarms": 0.04,
+    "model": "Qwen3.5-9B",
+    "attested": 0.989,
+    "grammar": 0.65,
+    "falseAlarms": 0,
     "caught": 1,
     "n": [
      10,
@@ -393,19 +483,34 @@
      ],
      "date": "2026-12-08",
      "pass": false
+    },
+    "Qwen3.5-9B": {
+     "model": "Qwen3.5-9B",
+     "attested": 0.995,
+     "grammar": 0.675,
+     "falseAlarms": 0.08,
+     "caught": 1,
+     "n": [
+      10,
+      40,
+      25,
+      15
+     ],
+     "date": "2026-12-08",
+     "pass": false
     }
    },
    "partner": {
-    "model": "Qwen3.5-4B",
-    "attested": 0.991,
-    "grammar": 0.7,
-    "falseAlarms": 0.12,
-    "caught": 0.917,
+    "model": "Qwen3.5-9B",
+    "attested": 0.995,
+    "grammar": 0.675,
+    "falseAlarms": 0.08,
+    "caught": 1,
     "n": [
      10,
      40,
      25,
-     12
+     15
     ],
     "date": "2026-12-08",
     "pass": false
@@ -476,12 +581,27 @@
      ],
      "date": "2026-12-08",
      "pass": false
+    },
+    "Qwen3.5-9B": {
+     "model": "Qwen3.5-9B",
+     "attested": 0.996,
+     "grammar": 0.65,
+     "falseAlarms": 0.16,
+     "caught": null,
+     "n": [
+      10,
+      40,
+      25,
+      7
+     ],
+     "date": "2026-12-08",
+     "pass": false
     }
    },
    "partner": {
-    "model": "Qwen3.5-4B",
-    "attested": 0.991,
-    "grammar": 0.675,
+    "model": "Qwen3.5-9B",
+    "attested": 0.996,
+    "grammar": 0.65,
     "falseAlarms": 0.16,
     "caught": null,
     "n": [
@@ -544,12 +664,42 @@
      ],
      "date": "2026-12-08",
      "pass": false
+    },
+    "Qwen3.5-4B": {
+     "model": "Qwen3.5-4B",
+     "attested": 0.987,
+     "grammar": 0.3,
+     "falseAlarms": 0.24,
+     "caught": 1,
+     "n": [
+      10,
+      40,
+      25,
+      12
+     ],
+     "date": "2026-12-08",
+     "pass": false
+    },
+    "Qwen3.5-9B": {
+     "model": "Qwen3.5-9B",
+     "attested": 0.991,
+     "grammar": 0.625,
+     "falseAlarms": 0.08,
+     "caught": 1,
+     "n": [
+      10,
+      40,
+      25,
+      12
+     ],
+     "date": "2026-12-08",
+     "pass": false
     }
    },
    "partner": {
-    "model": "gemma-4-E2B",
-    "attested": 0.98,
-    "grammar": 0.4,
+    "model": "Qwen3.5-9B",
+    "attested": 0.991,
+    "grammar": 0.625,
     "falseAlarms": 0.08,
     "caught": 1,
     "n": [
@@ -680,13 +830,43 @@
      ],
      "date": "2026-12-08",
      "pass": false
+    },
+    "Qwen3.5-4B": {
+     "model": "Qwen3.5-4B",
+     "attested": 0.991,
+     "grammar": 0.375,
+     "falseAlarms": 0.12,
+     "caught": 1,
+     "n": [
+      10,
+      40,
+      25,
+      14
+     ],
+     "date": "2026-12-08",
+     "pass": false
+    },
+    "Qwen3.5-9B": {
+     "model": "Qwen3.5-9B",
+     "attested": 0.962,
+     "grammar": 0.575,
+     "falseAlarms": 0.16,
+     "caught": 1,
+     "n": [
+      10,
+      40,
+      25,
+      14
+     ],
+     "date": "2026-12-08",
+     "pass": false
     }
    },
    "partner": {
-    "model": "gemma-4-E2B",
-    "attested": 0.995,
-    "grammar": 0.35,
-    "falseAlarms": 0.2,
+    "model": "Qwen3.5-9B",
+    "attested": 0.962,
+    "grammar": 0.575,
+    "falseAlarms": 0.16,
     "caught": 1,
     "n": [
      10,
@@ -714,14 +894,44 @@
      ],
      "date": "2026-12-08",
      "pass": false
+    },
+    "Qwen3.5-4B": {
+     "model": "Qwen3.5-4B",
+     "attested": 0.958,
+     "grammar": 0.575,
+     "falseAlarms": 0,
+     "caught": 0.95,
+     "n": [
+      10,
+      40,
+      25,
+      20
+     ],
+     "date": "2026-12-08",
+     "pass": false
+    },
+    "Qwen3.5-9B": {
+     "model": "Qwen3.5-9B",
+     "attested": 0.97,
+     "grammar": 0.625,
+     "falseAlarms": 0.12,
+     "caught": 1,
+     "n": [
+      10,
+      40,
+      25,
+      20
+     ],
+     "date": "2026-12-08",
+     "pass": false
     }
    },
    "partner": {
-    "model": "gemma-4-E2B",
-    "attested": 0.942,
-    "grammar": 0.45,
-    "falseAlarms": 0.36,
-    "caught": 0.95,
+    "model": "Qwen3.5-9B",
+    "attested": 0.97,
+    "grammar": 0.625,
+    "falseAlarms": 0.12,
+    "caught": 1,
     "n": [
      10,
      40,
@@ -763,13 +973,28 @@
      ],
      "date": "2026-12-08",
      "pass": false
+    },
+    "Qwen3.5-9B": {
+     "model": "Qwen3.5-9B",
+     "attested": 0.938,
+     "grammar": 0.275,
+     "falseAlarms": 0,
+     "caught": 1,
+     "n": [
+      10,
+      40,
+      25,
+      12
+     ],
+     "date": "2026-12-08",
+     "pass": false
     }
    },
    "partner": {
-    "model": "Qwen3.5-4B",
-    "attested": 0.913,
-    "grammar": 0.15,
-    "falseAlarms": 0.08,
+    "model": "Qwen3.5-9B",
+    "attested": 0.938,
+    "grammar": 0.275,
+    "falseAlarms": 0,
     "caught": 1,
     "n": [
      10,
@@ -797,14 +1022,44 @@
      ],
      "date": "2026-12-08",
      "pass": false
+    },
+    "Qwen3.5-4B": {
+     "model": "Qwen3.5-4B",
+     "attested": 0.96,
+     "grammar": 0.1,
+     "falseAlarms": 0.24,
+     "caught": 1,
+     "n": [
+      10,
+      40,
+      25,
+      16
+     ],
+     "date": "2026-12-08",
+     "pass": false
+    },
+    "Qwen3.5-9B": {
+     "model": "Qwen3.5-9B",
+     "attested": 0.989,
+     "grammar": 0.15,
+     "falseAlarms": 0.08,
+     "caught": 0.938,
+     "n": [
+      10,
+      40,
+      25,
+      16
+     ],
+     "date": "2026-12-08",
+     "pass": false
     }
    },
    "partner": {
-    "model": "gemma-4-E2B",
-    "attested": 0.94,
-    "grammar": 0.125,
-    "falseAlarms": 0.04,
-    "caught": 1,
+    "model": "Qwen3.5-9B",
+    "attested": 0.989,
+    "grammar": 0.15,
+    "falseAlarms": 0.08,
+    "caught": 0.938,
     "n": [
      10,
      40,
@@ -880,13 +1135,28 @@
      ],
      "date": "2026-12-08",
      "pass": false
+    },
+    "Qwen3.5-9B": {
+     "model": "Qwen3.5-9B",
+     "attested": 0.967,
+     "grammar": 0.6,
+     "falseAlarms": 0.12,
+     "caught": 1,
+     "n": [
+      10,
+      40,
+      25,
+      11
+     ],
+     "date": "2026-12-08",
+     "pass": false
     }
    },
    "partner": {
-    "model": "Qwen3.5-4B",
-    "attested": 0.956,
-    "grammar": 0.575,
-    "falseAlarms": 0.2,
+    "model": "Qwen3.5-9B",
+    "attested": 0.967,
+    "grammar": 0.6,
+    "falseAlarms": 0.12,
     "caught": 1,
     "n": [
      10,
@@ -914,13 +1184,43 @@
      ],
      "date": "2026-12-08",
      "pass": false
+    },
+    "Qwen3.5-4B": {
+     "model": "Qwen3.5-4B",
+     "attested": 0.938,
+     "grammar": 0.7,
+     "falseAlarms": 0.16,
+     "caught": 1,
+     "n": [
+      10,
+      40,
+      25,
+      15
+     ],
+     "date": "2026-12-08",
+     "pass": false
+    },
+    "Qwen3.5-9B": {
+     "model": "Qwen3.5-9B",
+     "attested": 0.942,
+     "grammar": 0.8,
+     "falseAlarms": 0.16,
+     "caught": 1,
+     "n": [
+      10,
+      40,
+      25,
+      15
+     ],
+     "date": "2026-12-08",
+     "pass": false
     }
    },
    "partner": {
-    "model": "gemma-4-E2B",
-    "attested": 0.94,
-    "grammar": 0.525,
-    "falseAlarms": 0.2,
+    "model": "Qwen3.5-9B",
+    "attested": 0.942,
+    "grammar": 0.8,
+    "falseAlarms": 0.16,
     "caught": 1,
     "n": [
      10,
@@ -1152,14 +1452,44 @@
      ],
      "date": "2026-12-08",
      "pass": false
+    },
+    "Qwen3.5-4B": {
+     "model": "Qwen3.5-4B",
+     "attested": 0.973,
+     "grammar": 0.6,
+     "falseAlarms": 0.2,
+     "caught": 1,
+     "n": [
+      10,
+      40,
+      25,
+      10
+     ],
+     "date": "2026-12-08",
+     "pass": false
+    },
+    "Qwen3.5-9B": {
+     "model": "Qwen3.5-9B",
+     "attested": 0.957,
+     "grammar": 0.775,
+     "falseAlarms": 0.28,
+     "caught": 1,
+     "n": [
+      10,
+      40,
+      25,
+      10
+     ],
+     "date": "2026-12-08",
+     "pass": false
     }
    },
    "partner": {
-    "model": "gemma-4-E2B",
-    "attested": 0.965,
-    "grammar": 0.725,
-    "falseAlarms": 0.2,
-    "caught": 0.9,
+    "model": "Qwen3.5-9B",
+    "attested": 0.957,
+    "grammar": 0.775,
+    "falseAlarms": 0.28,
+    "caught": 1,
     "n": [
      10,
      40,
@@ -1560,14 +1890,44 @@
      ],
      "date": "2026-12-08",
      "pass": false
+    },
+    "Qwen3.5-4B": {
+     "model": "Qwen3.5-4B",
+     "attested": 0.973,
+     "grammar": 0.675,
+     "falseAlarms": 0.24,
+     "caught": 1,
+     "n": [
+      10,
+      40,
+      25,
+      14
+     ],
+     "date": "2026-12-08",
+     "pass": false
+    },
+    "Qwen3.5-9B": {
+     "model": "Qwen3.5-9B",
+     "attested": 0.975,
+     "grammar": 0.6,
+     "falseAlarms": 0.16,
+     "caught": 1,
+     "n": [
+      10,
+      40,
+      25,
+      14
+     ],
+     "date": "2026-12-08",
+     "pass": false
     }
    },
    "partner": {
-    "model": "gemma-4-E2B",
-    "attested": 0.984,
-    "grammar": 0.5,
-    "falseAlarms": 0.08,
-    "caught": 0.929,
+    "model": "Qwen3.5-9B",
+    "attested": 0.975,
+    "grammar": 0.6,
+    "falseAlarms": 0.16,
+    "caught": 1,
     "n": [
      10,
      40,
@@ -1643,13 +2003,28 @@
      ],
      "date": "2026-12-08",
      "pass": false
+    },
+    "Qwen3.5-9B": {
+     "model": "Qwen3.5-9B",
+     "attested": 0.976,
+     "grammar": 0.775,
+     "falseAlarms": 0.08,
+     "caught": 1,
+     "n": [
+      10,
+      40,
+      25,
+      14
+     ],
+     "date": "2026-12-08",
+     "pass": false
     }
    },
    "partner": {
-    "model": "Qwen3.5-4B",
-    "attested": 0.978,
-    "grammar": 0.675,
-    "falseAlarms": 0.32,
+    "model": "Qwen3.5-9B",
+    "attested": 0.976,
+    "grammar": 0.775,
+    "falseAlarms": 0.08,
     "caught": 1,
     "n": [
      10,
@@ -2032,12 +2407,27 @@
      ],
      "date": "2026-12-08",
      "pass": false
+    },
+    "Qwen3.5-9B": {
+     "model": "Qwen3.5-9B",
+     "attested": 1,
+     "grammar": 0.75,
+     "falseAlarms": 0.12,
+     "caught": 1,
+     "n": [
+      10,
+      40,
+      25,
+      19
+     ],
+     "date": "2026-12-08",
+     "pass": false
     }
    },
    "partner": {
-    "model": "Qwen3.5-4B",
-    "attested": 0.989,
-    "grammar": 0.65,
+    "model": "Qwen3.5-9B",
+    "attested": 1,
+    "grammar": 0.75,
     "falseAlarms": 0.12,
     "caught": 1,
     "n": [
@@ -2149,19 +2539,34 @@
      ],
      "date": "2026-12-08",
      "pass": false
+    },
+    "Qwen3.5-9B": {
+     "model": "Qwen3.5-9B",
+     "attested": 0.979,
+     "grammar": 0.4,
+     "falseAlarms": 0.16,
+     "caught": 1,
+     "n": [
+      10,
+      40,
+      25,
+      8
+     ],
+     "date": "2026-12-08",
+     "pass": false
     }
    },
    "partner": {
-    "model": "Qwen3.5-4B",
-    "attested": 0.969,
-    "grammar": 0.35,
-    "falseAlarms": 0.12,
-    "caught": null,
+    "model": "Qwen3.5-9B",
+    "attested": 0.979,
+    "grammar": 0.4,
+    "falseAlarms": 0.16,
+    "caught": 1,
     "n": [
      10,
      40,
      25,
-     7
+     8
     ],
     "date": "2026-12-08",
     "pass": false
@@ -2183,13 +2588,43 @@
      ],
      "date": "2026-12-08",
      "pass": false
+    },
+    "Qwen3.5-4B": {
+     "model": "Qwen3.5-4B",
+     "attested": 0.997,
+     "grammar": 0.475,
+     "falseAlarms": 0.08,
+     "caught": 1,
+     "n": [
+      10,
+      40,
+      25,
+      21
+     ],
+     "date": "2026-12-08",
+     "pass": false
+    },
+    "Qwen3.5-9B": {
+     "model": "Qwen3.5-9B",
+     "attested": 0.997,
+     "grammar": 0.7,
+     "falseAlarms": 0.28,
+     "caught": 1,
+     "n": [
+      10,
+      40,
+      25,
+      21
+     ],
+     "date": "2026-12-08",
+     "pass": false
     }
    },
    "partner": {
-    "model": "gemma-4-E2B",
-    "attested": 1,
-    "grammar": 0.475,
-    "falseAlarms": 0,
+    "model": "Qwen3.5-9B",
+    "attested": 0.997,
+    "grammar": 0.7,
+    "falseAlarms": 0.28,
     "caught": 1,
     "n": [
      10,
@@ -2217,13 +2652,43 @@
      ],
      "date": "2026-12-08",
      "pass": false
+    },
+    "Qwen3.5-4B": {
+     "model": "Qwen3.5-4B",
+     "attested": 1,
+     "grammar": 0.725,
+     "falseAlarms": 0.04,
+     "caught": 1,
+     "n": [
+      10,
+      40,
+      25,
+      23
+     ],
+     "date": "2026-12-08",
+     "pass": false
+    },
+    "Qwen3.5-9B": {
+     "model": "Qwen3.5-9B",
+     "attested": 1,
+     "grammar": 0.9,
+     "falseAlarms": 0.08,
+     "caught": 1,
+     "n": [
+      10,
+      40,
+      25,
+      23
+     ],
+     "date": "2026-12-08",
+     "pass": true
     }
    },
    "partner": {
-    "model": "gemma-4-E2B",
+    "model": "Qwen3.5-9B",
     "attested": 1,
-    "grammar": 0.6,
-    "falseAlarms": 0,
+    "grammar": 0.9,
+    "falseAlarms": 0.08,
     "caught": 1,
     "n": [
      10,
@@ -2232,7 +2697,7 @@
      23
     ],
     "date": "2026-12-08",
-    "pass": false
+    "pass": true
    }
   },
   "id": {
@@ -2251,13 +2716,43 @@
      ],
      "date": "2026-12-08",
      "pass": false
+    },
+    "Qwen3.5-4B": {
+     "model": "Qwen3.5-4B",
+     "attested": 0.987,
+     "grammar": 0.625,
+     "falseAlarms": 0.04,
+     "caught": 1,
+     "n": [
+      10,
+      40,
+      25,
+      12
+     ],
+     "date": "2026-12-08",
+     "pass": false
+    },
+    "Qwen3.5-9B": {
+     "model": "Qwen3.5-9B",
+     "attested": 0.975,
+     "grammar": 0.625,
+     "falseAlarms": 0,
+     "caught": 1,
+     "n": [
+      10,
+      40,
+      25,
+      12
+     ],
+     "date": "2026-12-08",
+     "pass": false
     }
    },
    "partner": {
-    "model": "gemma-4-E2B",
-    "attested": 0.984,
-    "grammar": 0.55,
-    "falseAlarms": 0.04,
+    "model": "Qwen3.5-9B",
+    "attested": 0.975,
+    "grammar": 0.625,
+    "falseAlarms": 0,
     "caught": 1,
     "n": [
      10,

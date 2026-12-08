@@ -41,7 +41,7 @@ const [cmd, id, path] = process.argv.slice(2);
 if (cmd && process.argv[1].replace(/\\/g, '/').endsWith('/skills.mjs')) {
   P.setPackFetcher(async p => JSON.parse(readFileSync(new URL(p, root), 'utf8')));
   const l = CATALOG.find(x => x.id === id), course = await P.ensureCourse(l.course || id), ready = JSON.parse(readFileSync(new URL('data/readiness.json', root), 'utf8'));
-  const tokens = tokenCheck(id, course), chars = tokens.chars, translit = !!course.translit;
+  const tokens = tokenCheck(id, course, true), chars = tokens.chars, translit = !!course.translit;
   if (cmd === 'brief') {
     const need = needs(ready.languages.find(x => x.id === id).levels, ready.gate), g = translit ? 'romanisation — English' : 'English';
     mkdirSync(path, { recursive: true }); writeFileSync(`${path}/need.json`, JSON.stringify(need));

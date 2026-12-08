@@ -19,6 +19,13 @@ async function sources(title) {   // the copies Commons has made for browsers
   const d = Object.values((await r.json()).query.pages)[0].videoinfo?.[0]?.derivatives || [], by = k => d.find(x => x.transcodekey === k)?.src.split('?')[0];
   return [by('480p.vp9.webm') || by('360p.vp9.webm') || by('240p.vp9.webm'), by('360p.mpeg4.mov') || by('144p.mjpeg.mov'), by('mp3')].filter(Boolean);
 }
+// Course tapes: only the conversation or reading itself, from the end of the English announcement to the start of the drills.
+const ENGLISH = /(lesson|conversation|dialogue|listening in|fluency|closer look|practice|the end of|unit|selection|this is|listen|repeat)/i;
+function tape(segs) {
+  let i = 0; while (i < segs.length && ENGLISH.test(segs[i][2])) i++;
+  let j = i; for (; j < segs.length; j++) if (ENGLISH.test(segs[j][2]) || (segs.slice(j, j + 4).length === 4 && segs.slice(j, j + 4).every(s => s[2].split(/\s+/).length === 1)) || segs.slice(i, j).some(s => s[2] === segs[j][2] && s[2].split(/\s+/).length > 2)) break;
+  return segs.slice(i, j);
+}
 for (const id of ids) {
   const l = CATALOG.find(x => x.id === id), c = await P.ensureCourse(l.course || id), unit = n => c.units.find(u => u.n === n)?.level;
   const first = new Map();   // word → index of the first level that shows it
@@ -28,14 +35,14 @@ for (const id of ids) {
   for (const d of c.dialogues || []) for (const x of d.lines || []) see(x.t || x[1], d.level || unit(d.u));
   const old = json(`data/speech/${id}.json`, { id, items: [] }), have = new Map(old.items.filter(x => x.script).map(x => [x.page, x])), out = [], chars = ['zh', 'yue', 'ja'].includes(id);
   for (const f of readdirSync(`${work}/${id}`).filter(f => f.endsWith('.json'))) {
-    const x = JSON.parse(readFileSync(`${work}/${id}/${f}`, 'utf8')), segs = x.segs.filter(s => s[2]), text = segs.map(s => s[2]).join(' ');
+    const x = JSON.parse(readFileSync(`${work}/${id}/${f}`, 'utf8')), ia = /archive\.org/.test(x.url), segs = ia ? tape(x.segs.filter(s => s[2])) : x.segs.filter(s => s[2]), text = segs.map(s => s[2]).join(' ');
     const words = toks(text, id), talk = segs.reduce((n, s) => n + s[1] - s[0], 0), clear = segs.reduce((n, s) => n + (s[1] - s[0]) * s[3], 0) / Math.max(talk, 1);
-    if (x.lang !== x.want || x.p < 0.8 || words.length < 60 || clear < -0.6) { console.log(id, 'OUT', x.name, x.lang, x.p, words.length, clear.toFixed(2)); continue; }
+    if ((!ia && (x.lang !== x.want || x.p < 0.8)) || words.length < (ia ? 30 : 60) || clear < -0.6) { console.log(id, 'OUT', x.name, x.lang, x.p, words.length, clear.toFixed(2)); continue; }
     const run = words.filter(w => /\p{L}/u.test(w) && !(/^\p{Lu}/u.test(w) && !first.has(w.toLowerCase()))).map(w => w.toLowerCase()), share = LEVELS.map((_, i) => run.filter(w => first.get(w) <= i).length / run.length);
     const rate = words.join('').length / talk * (chars ? 2.6 : 1), known = share.findIndex(s => s >= 0.9), level = LEVELS[Math.max(1, SPEED.findIndex(s => rate <= s), known < 0 ? 4 : known)];
-    const ia = /archive\.org/.test(x.url), page = ia ? `${x.page}#${encodeURIComponent(x.title.slice(0, 12))}` : `https://commons.wikimedia.org/wiki/${encodeURIComponent(x.title.replace(/ /g, '_'))}`, src = ia ? [] : have.get(page)?.src || await sources(x.title);
+    const page = ia ? `${x.page}#${encodeURIComponent(x.title.replace(/.mp3$/i, "").slice(-14))}` : `https://commons.wikimedia.org/wiki/${encodeURIComponent(x.title.replace(/ /g, '_'))}`, src = ia ? [] : have.get(page)?.src || await sources(x.title);
     console.log(id, level, x.name, 'rate', rate.toFixed(1), 'known', share.map(s => Math.round(s * 100)).join('/'), 'clear', clear.toFixed(2), src.length);
-    out.push({ title: x.name, level, seconds: Math.round(talk), kind: x.kind, url: x.url.split('?')[0], src, audio: /^audio|ogg$/.test(x.mime) || undefined, page, credit: String(x.by || 'Wikimedia Commons').replace(/\s+/g, ' ').slice(0, 90), license: x.lic, script: segs.map(s => [Math.round(s[0]), s[2]]) });
+    out.push({ title: x.name, level, seconds: Math.round(talk), kind: x.kind, url: x.url.split('?')[0] + (ia ? `#t=${Math.max(0, Math.floor(segs[0][0]))},${Math.ceil(segs.at(-1)[1]) + 1}` : ''), src, audio: /^audio|ogg$/.test(x.mime) || undefined, page, credit: String(x.by || 'Wikimedia Commons').replace(/\s+/g, ' ').slice(0, 90), license: x.lic, script: segs.map(s => [Math.round(s[0]), s[2]]) });
   }
   const items = [...out, ...old.items.filter(x => !x.script)].sort((a, b) => LEVELS.indexOf(a.level) - LEVELS.indexOf(b.level) || a.seconds - b.seconds);
   writeFileSync(new URL(`data/speech/${id}.json`, root), JSON.stringify({ id, items }));

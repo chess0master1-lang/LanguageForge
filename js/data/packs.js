@@ -1,5 +1,6 @@
 // Tatoeba sentence packs → courses. Packs are fetched on demand (and cached by the service worker
 // for offline use), so the app stays small while every pack language is fully studiable.
+import { wordForms } from '../core/forms.js';
 import { dataFetch } from '../core/gunzip.js';
 import { makeCourse } from './courses/_make.js';
 import { COURSES, extend } from './courses/index.js';
@@ -341,7 +342,7 @@ export function profileUnit(data, course, n) {
     examples: sample ? [[sample.t, sample.en[0]]] : [], drills: [...data.facts.filter(f => f.src === 'WALS'), ...data.facts.filter(f => f.src === 'Grambank')].slice(0, 6).map(f => ({ p: f.src === 'WALS' ? `${course.name}: ${f.feature.toLowerCase()}?` : `${course.name}: ${f.feature} (yes/no)`, a: [f.value], x: f.why || f.ref })) };
   return { unit, grammar };
 }
-export function paradigmUnits(data, base) {
+export function paradigmUnits(data, base, course = data?.id) {
   const units = [], grammar = [];
   (data?.units || []).forEach((p, i) => {
     const n = base + i + 1;
@@ -351,9 +352,10 @@ export function paradigmUnits(data, base) {
       goal: `The inflection tables of ${p.words.length} frequent ${posName}, as English Wiktionary records them, with drills that ask for a form from its description.`,
       can: ['Read an inflection table', 'Produce a form from its description', 'Recognise forms in real sentences'] });
     for (const w of p.words) {
-      grammar.push({ id: `forms-${p.id}-${w.w}`, u: n, level: p.level, title: `${w.w}${w.ipa ? ` /${w.ipa.replace(/^\/|\/$/g, '')}/` : ''} — forms`, summary: `${w.forms.length} recorded forms of ${w.w} (${p.pos}).`,
-        body: [w.forms.map(([lab, fs]) => `**${lab}**: ${fs.join(' / ')}`).join('; ') + '.', 'Source: English Wiktionary (CC BY-SA 4.0 / GFDL), via kaikki.org. The table is shown as recorded; variants are separated by “/”.'],
-        examples: [], drills: w.forms.slice(0, 6).map(([lab, fs]) => ({ p: `${w.w} — ${lab} → ?`, a: fs, x: `${lab}: ${fs.join(' / ')}` })) });
+      const f = wordForms(course, p.pos, w); if (!f?.forms.length) continue;
+      grammar.push({ id: `forms-${p.id}-${w.w}`, u: n, level: p.level, title: `${w.w}${w.ipa ? ` /${w.ipa.replace(/^\/|\/$/g, '')}/` : ''} — forms`, summary: `${f.forms.length} recorded forms of ${w.w} (${p.pos}).`,
+        body: [f.forms.map(([lab, fs]) => `**${lab}**: ${fs.join(' / ')}`).join('; ') + '.', 'Source: English Wiktionary (CC BY-SA 4.0 / GFDL), via kaikki.org. Variants are separated by “/”; stress marks that only dictionaries print are not needed in your answers.'],
+        examples: [], drills: f.drills });
     }
   });
   return { units, grammar };

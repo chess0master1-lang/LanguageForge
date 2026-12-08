@@ -5,6 +5,7 @@ import { normalize, translitFold, isLatin } from '../core/grading.js';
 import { hasTTS, hasSR, speak, recognize } from '../core/speech.js';
 import { overall, addStudyTime, ensureCourse } from '../core/learner.js';
 import { askAI, aiReady, systemPrompt } from '../core/tutor.js';
+import { partnersFor } from '../core/localai.js';
 
 const CORR = [['every', 'Correct every mistake'], ['significant', 'Correct significant mistakes'], ['after', 'Corrections after the conversation'], ['immersion', 'Full immersion (no interruptions)']];
 const AI_SCENARIOS = ['Introducing myself', 'Ordering food', 'Meeting new people', 'Talking with friends', 'Making a telephone call', 'Asking for directions', 'Shopping', 'Travelling', 'Discussing politics and history', 'An academic discussion', 'A job interview', 'A friendly debate', 'Telling a story', 'Discussing personal interests', 'Talking with family members', 'A professional meeting'];
@@ -18,7 +19,7 @@ export default function conversation(el) {
   const course = activeCourse();
   if (!course) { el.innerHTML = html`<div class="page narrow"><div class="card empty"><p>Add a language first.</p><a class="btn primary" href="#/library">Open the Language Library</a></div></div>`; return; }
   const s = S();
-  const ai = aiReady(s.ai);
+  const ai = aiReady(s.ai), good = partnersFor(course.id);
   let corr = s.profile.correction || 'significant';
   const custom = s.custom[`${course.id}:scenarios`] || [];
   const draw = () => {
@@ -30,6 +31,7 @@ export default function conversation(el) {
       ${course.scenarios.length ? html`<div class="grid auto">${course.scenarios.map(sc => html`<button class="lang-card" style="--hue:${course.hue};text-align:left;cursor:pointer;font:inherit" data-sc="${sc.id}"><span class="tag">${sc.level}</span><h3>${sc.title}</h3><div class="meta">${sc.setting}</div><div class="meta">Goal: ${sc.goal}</div></button>`)}</div>`
         : html`<p class="muted">No guided scenarios have been authored for ${course.name} yet.</p>`}
       <h2 style="margin:30px 0 12px">Open conversation <span class="tag ai">AI partner</span></h2>
+      ${s.ai.provider === 'claude' && ai ? '' : html`<p class="small muted" style="margin:0 0 12px">${good.length ? `Free on-device models that passed our ${course.name} test (natural words, grammar, few false corrections): ${good.map(m => m.label.split(' — ')[0]).join(', ')}. They need a computer with a recent graphics card; on a phone, use the branching conversations and a human partner.` : `No free on-device model has passed our ${course.name} test yet, so expect mistakes and false corrections. The branching conversations and a human partner are the safer practice.`}</p>`}
       ${ai ? html`<div class="grid auto">${[...AI_SCENARIOS, ...custom].map(t => html`<button class="opt" data-ai="${t}"><strong>${t}</strong><span>Adapts to ${levelLabel(course, overall(s.courses[course.id]?.skills || {}, course.framework).est || 1)}</span></button>`)}</div>
         <form id="cust" class="row nowrap" style="margin-top:14px"><input class="input" id="cust-t" placeholder="Create a custom scenario, e.g. “Negotiating rent with a landlord in Alexandria”"><button class="btn">${icon('plus')} Add</button></form>`
       : html`<div class="callout">${icon('info')}<div>Open-ended conversation needs a conversation partner that can respond to anything you say. LanguageForge doesn’t fake this: it is available only with the optional AI tutor (the free on-device model or your own Anthropic API key, Settings → AI tutor). Without it, use the guided scenarios above — their model answers are verified.</div></div>`}

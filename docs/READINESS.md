@@ -6,25 +6,25 @@ Generated 2026-12-08 by `scripts/report/readiness.mjs` for the 67 languages whos
 |---|---|
 | Structural coverage (matrix filled) | 67 |
 | Instructional depth (minimum quantities) | 67 |
-| **Speaking ready** | **1** |
-| Listening / reading / writing ready | 0 / 2 / 1 |
+| **Speaking ready** | **0** |
+| Listening / reading / writing ready | 0 / 2 / 0 |
 | **Comprehensive (all four)** | **0** |
-| Free conversation partner measured good enough | 1 |
-| Pronunciation taught at every level, with 100+ native sentences to compare with (40+ at A1–A2) | 40 |
+| Free conversation partner measured good enough | 0 |
+| Pronunciation taught at every level, with 100+ native sentences to compare with (40+ at A1–A2) | 55 |
 | Reviewed by native speakers | 0 |
 | Demonstrated with real learners | 0 |
 
 Levels that meet the material requirements (before partner and pronunciation):
-- speaking: A1 7 · A2 7 · B1 6 · B2 5 · C1 5
+- speaking: A1 8 · A2 8 · B1 7 · B2 7 · C1 7
 - listening: A1 14 · A2 0 · B1 0 · B2 0 · C1 0
-- reading: A1 9 · A2 9 · B1 6 · B2 10 · C1 3
-- writing: A1 8 · A2 8 · B1 8 · B2 8 · C1 11
+- reading: A1 13 · A2 13 · B1 8 · B2 10 · C1 3
+- writing: A1 12 · A2 12 · B1 12 · B2 12 · C1 15
 
 ## Per language: levels met, then what is missing at the first level not met
 
 | Language | Speaking | Listening | Reading | Writing | First speaking gap | First listening gap | First reading gap |
 |---|---|---|---|---|---|---|---|
-| Modern Standard Arabic (`arb`) | 0/5 | 0/5 | 0/5 | 0/5 | A1: taught conversation phrases 0/12, reacting conversations 0/5, model conversations 5/8, open questions 32/40, questions asked by a native voice 0/10 | A1: recorded sentences 26/100 | A1: running words to read 210/500 |
+| Modern Standard Arabic (`arb`) | 0/5 | 0/5 | 3/5 | 5/5 | A1: questions asked by a native voice 0/10 | A1: recorded sentences 26/100 | B2: running words to read 19100/20000 |
 | Spanish (`es`) | 5/5 | 1/5 | 5/5 | 5/5 | — | A2: minutes of natural speech 0/5 | — |
 | French (`fr`) | 5/5 | 1/5 | 3/5 | 5/5 | — | A2: minutes of natural speech 0/5 | B1: running words to read 7730/8000 |
 | Italian (`it`) | 3/5 | 1/5 | 4/5 | 5/5 | B2: questions asked by a native voice 7/10 | A2: minutes of natural speech 0/5 | C1: running words to read 19759/40000, longest text, words 207/900 |
@@ -32,7 +32,7 @@ Levels that meet the material requirements (before partner and pronunciation):
 | Galician (`gl`) | 0/5 | 0/5 | 0/5 | 0/5 | A1: taught conversation phrases 0/12, reacting conversations 0/5, model conversations 4/8, open questions 13/40, questions asked by a native voice 0/10 | A1: recorded sentences 29/100 | A1: running words to read 70/500 |
 | German (`de`) | 5/5 | 1/5 | 5/5 | 5/5 | — | A2: minutes of natural speech 0/5 | — |
 | Luxembourgish (`lb`) | 0/5 | 0/5 | 0/5 | 0/5 | A1: taught conversation phrases 0/12, reacting conversations 0/5, model conversations 3/8, questions asked by a native voice 0/10 | A1: recorded sentences 28/100 | A1: running words to read 64/500, longest text, words 38/40 |
-| Dutch (`nl`) | 0/5 | 1/5 | 0/5 | 0/5 | A1: taught conversation phrases 0/12, reacting conversations 0/5, model conversations 7/8 | A2: minutes of natural speech 0/5 | A1: running words to read 267/500 |
+| Dutch (`nl`) | 5/5 | 1/5 | 2/5 | 5/5 | — | A2: minutes of natural speech 0/5 | B1: running words to read 5726/8000 |
 | Afrikaans (`af`) | 0/5 | 0/5 | 0/5 | 0/5 | A1: taught conversation phrases 0/12, reacting conversations 0/5, model conversations 5/8, open questions 35/40, questions asked by a native voice 0/10 | A1: recorded sentences 27/100 | A1: running words to read 245/500 |
 | Swedish (`sv`) | 0/5 | 0/5 | 0/5 | 0/5 | A1: taught conversation phrases 0/12, reacting conversations 0/5, model conversations 5/8, questions asked by a native voice 0/10 | A1: recorded sentences 32/100 | A1: running words to read 273/500 |
 | Norwegian (Bokmål) (`nb`) | 0/5 | 0/5 | 0/5 | 0/5 | A1: taught conversation phrases 0/12, reacting conversations 0/5, model conversations 5/8, questions asked by a native voice 0/10 | A1: recorded sentences 32/100 | A1: running words to read 264/500 |
@@ -43,7 +43,7 @@ Levels that meet the material requirements (before partner and pronunciation):
 | Russian (`ru`) | 5/5 | 1/5 | 2/5 | 5/5 | — | A2: minutes of natural speech 0/5 | B1: running words to read 6565/8000 |
 | Ukrainian (`uk`) | 0/5 | 0/5 | 0/5 | 0/5 | A1: taught conversation phrases 0/12, reacting conversations 0/5, model conversations 5/8, questions asked by a native voice 0/10 | A1: recorded sentences 47/100 | A1: running words to read 234/500 |
 | Belarusian (`be`) | 0/5 | 0/5 | 0/5 | 0/5 | A1: taught conversation phrases 0/12, reacting conversations 0/5, model conversations 3/8, questions asked by a native voice 0/10 | A1: recorded sentences 30/100 | A1: running words to read 62/500 |
-| Polish (`pl`) | 0/5 | 1/5 | 0/5 | 0/5 | A1: taught conversation phrases 0/12, reacting conversations 0/5, model conversations 6/8 | A2: minutes of natural speech 0/5 | A1: running words to read 226/500 |
+| Polish (`pl`) | 2/5 | 1/5 | 0/5 | 0/5 | A1: model conversations 6/8 | A2: minutes of natural speech 0/5 | A1: running words to read 226/500 |
 | Czech (`cs`) | 0/5 | 0/5 | 0/5 | 1/5 | A1: taught conversation phrases 0/12, reacting conversations 0/5, model conversations 5/8, questions asked by a native voice 4/10 | A1: recorded sentences 28/100 | A1: running words to read 60/500 |
 | Slovak (`sk`) | 0/5 | 0/5 | 0/5 | 0/5 | A1: taught conversation phrases 0/12, reacting conversations 0/5, model conversations 4/8, questions asked by a native voice 0/10 | A1: recorded sentences 22/100 | A1: running words to read 81/500 |
 | Slovenian (`sl`) | 0/5 | 0/5 | 0/5 | 0/5 | A1: taught conversation phrases 0/12, reacting conversations 0/5, model conversations 4/8, open questions 28/40, questions asked by a native voice 0/10 | A1: recorded sentences 22/100 | A1: running words to read 60/500, longest text, words 39/40 |
@@ -65,7 +65,7 @@ Levels that meet the material requirements (before partner and pronunciation):
 | Malayalam (`ml`) | 0/5 | 0/5 | 0/5 | 0/5 | A1: taught conversation phrases 0/12, reacting conversations 0/5, model conversations 3/8, open questions 6/40, questions asked by a native voice 0/10 | A1: recorded sentences 40/100 | A1: running words to read 45/500, longest text, words 28/40 |
 | Hebrew (Modern) (`he`) | 0/5 | 0/5 | 0/5 | 0/5 | A1: taught conversation phrases 0/12, reacting conversations 0/5, model conversations 4/8, questions asked by a native voice 0/10 | A1: recorded sentences 23/100 | A1: running words to read 56/500, longest text, words 37/40 |
 | Hausa (`ha`) | 0/5 | 0/5 | 0/5 | 0/5 | A1: taught conversation phrases 0/12, reacting conversations 0/5, model conversations 3/8, open questions 36/40, questions asked by a native voice 0/10 | A1: recorded sentences 23/100 | A1: running words to read 183/500 |
-| Turkish (`tr`) | 0/5 | 0/5 | 0/5 | 0/5 | A1: taught conversation phrases 0/12, reacting conversations 0/5, model conversations 7/8, questions asked by a native voice 1/10 | A1: recorded sentences 22/100 | A1: running words to read 208/500 |
+| Turkish (`tr`) | 0/5 | 0/5 | 3/5 | 5/5 | A1: questions asked by a native voice 1/10 | A1: recorded sentences 22/100 | B2: running words to read 16032/20000 |
 | Azerbaijani (`az`) | 0/5 | 0/5 | 0/5 | 0/5 | A1: taught conversation phrases 0/12, reacting conversations 0/5, model conversations 3/8, open questions 15/40, questions asked by a native voice 0/10 | A1: recorded sentences 32/100 | A1: running words to read 41/500, longest text, words 22/40 |
 | Kyrgyz (`ky`) | 0/5 | 0/5 | 0/5 | 0/5 | A1: taught conversation phrases 0/12, reacting conversations 0/5, model conversations 3/8, open questions 7/40, questions asked by a native voice 0/10 | A1: recorded sentences 33/100 | A1: running words to read 49/500, longest text, words 28/40 |
 | Uzbek (`uz`) | 0/5 | 0/5 | 0/5 | 0/5 | A1: taught conversation phrases 0/12, reacting conversations 0/5, model conversations 3/8, open questions 5/40, questions asked by a native voice 0/10 | A1: recorded sentences 24/100 | A1: running words to read 62/500 |
@@ -80,7 +80,7 @@ Levels that meet the material requirements (before partner and pronunciation):
 | Cantonese (`yue`) | 0/5 | 1/5 | 0/5 | 0/5 | A1: taught conversation phrases 0/12, reacting conversations 0/5, model conversations 3/8 | A2: minutes of natural speech 0/5 | A1: running words to read 236/500 |
 | Burmese (`my`) | 0/5 | 0/5 | 3/5 | 0/5 | A1: taught conversation phrases 0/12, reacting conversations 0/5, model conversations 3/8, open questions 5/40, questions asked by a native voice 0/10 | A1: recorded sentences 40/100 | B2: words taught so far 4245/4500 |
 | Japanese (`ja`) | 2/5 | 1/5 | 4/5 | 5/5 | B1: questions asked by a native voice 4/10 | A2: minutes of natural speech 0/5 | C1: running words to read 31961/40000, longest text, words 279/900 |
-| Korean (`ko`) | 0/5 | 0/5 | 0/5 | 0/5 | A1: taught conversation phrases 0/12, reacting conversations 0/5, model conversations 5/8, open questions 29/40, questions asked by a native voice 0/10 | A1: recorded sentences 20/100 | A1: running words to read 187/500 |
+| Korean (`ko`) | 0/5 | 0/5 | 2/5 | 5/5 | A1: questions asked by a native voice 0/10 | A1: recorded sentences 20/100 | B1: running words to read 7181/8000 |
 | Vietnamese (`vi`) | 0/5 | 0/5 | 2/5 | 0/5 | A1: taught conversation phrases 0/12, reacting conversations 0/5, model conversations 4/8, questions asked by a native voice 0/10 | A1: recorded sentences 40/100 | A1: running words to read 352/500 |
 | Thai (`th`) | 0/5 | 1/5 | 0/5 | 0/5 | A1: taught conversation phrases 0/12, reacting conversations 0/5, model conversations 3/8, open questions 35/40 | A2: recorded sentences 45/100, minutes of natural speech 0/5 | A1: running words to read 123/500 |
 | Indonesian (`id`) | 0/5 | 0/5 | 0/5 | 0/5 | A1: taught conversation phrases 0/12, reacting conversations 0/5, model conversations 3/8, questions asked by a native voice 0/10 | A1: recorded sentences 30/100 | A1: running words to read 79/500 |

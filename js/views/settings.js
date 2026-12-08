@@ -5,6 +5,7 @@ import { DAILY } from '../core/curriculum.js';
 import { COURSES } from '../data/courses/index.js';
 import { voiceFor } from '../core/speech.js';
 import { LOCAL_MODELS, localSupported } from '../core/localai.js';
+import { CATALOG } from '../data/catalog.js';
 
 const MODELS = [['claude-opus-5-5', 'Claude Opus 5.5 — most capable (default)'], ['claude-sonnet-5-5', 'Claude Sonnet 5.5 — faster, lower cost'], ['claude-haiku-5-5', 'Claude Haiku 5.5 — fastest, lowest cost']];
 
@@ -52,7 +53,7 @@ export default function settings(el) {
         <div class="setting"><div class="txt"><strong>Enable AI features</strong></div><label class="switch"><input type="checkbox" id="ai-on" ${s.ai.enabled ? 'checked' : ''} aria-label="Enable AI"><span></span></label></div>
         <div class="field" style="margin-top:8px"><label for="ai-provider">AI source</label><select class="input" id="ai-provider"><option value="local" ${s.ai.provider === 'local' ? 'selected' : ''}>On this device — free and private (WebGPU)</option><option value="claude" ${s.ai.provider !== 'local' ? 'selected' : ''}>Claude — your own Anthropic API key (billed to you)</option></select></div>
         <div class="field" style="margin-top:8px"><label for="ai-local">On-device model</label><select class="input" id="ai-local">${LOCAL_MODELS.map(m => html`<option value="${m.id}" ${s.ai.localModel === m.id ? 'selected' : ''}>${m.label}</option>`)}</select>
-          <p class="tiny faint" style="margin-top:6px">${localSupported() ? 'WebGPU is available in this browser.' : 'This browser has no WebGPU, so the on-device model can’t run here. Try current Chrome or Edge on a computer, or use an API key.'} Open models are good in widely used languages and noticeably weaker in low-resource ones; answers are labelled AI-generated.</p>
+          <p class="tiny faint" style="margin-top:6px">${localSupported() ? 'WebGPU is available in this browser.' : 'This browser has no WebGPU, so the on-device model can’t run here. Try current Chrome or Edge on a computer, or use an API key.'} ${LOCAL_MODELS.some(m => m.passed?.length) ? `Passed our conversation test: ${LOCAL_MODELS.filter(m => m.passed?.length).map(m => `${m.label.split(' — ')[0]} in ${m.passed.map(id => CATALOG.find(l => l.id === id)?.name || id).join(', ')}`).join('; ')}. Elsewhere expect more mistakes.` : 'None of these has passed our conversation test in any language yet: expect mistakes and false corrections.'} Answers are labelled AI-generated.</p>
           <div class="row" style="margin-top:6px"><button class="btn" id="ai-local-load">Download &amp; test on-device model</button><span id="ai-local-res" class="small"></span></div></div>
         <div class="field" style="margin-top:8px"><label for="ai-key">Anthropic API key</label><input class="input" id="ai-key" type="password" autocomplete="off" placeholder="sk-ant-…" value="${s.ai.apiKey}"></div>
         <div class="field" style="margin-top:10px"><label for="ai-model">Model</label><select class="input" id="ai-model">${MODELS.map(([k, l]) => html`<option value="${k}" ${s.ai.model === k ? 'selected' : ''}>${l}</option>`)}</select></div>

@@ -208,3 +208,9 @@ test('Stored melodies: every one has a usable curve', async () => {
   const { readdirSync, readFileSync } = await import('node:fs'), { measured } = await import('../js/core/voice.js');
   for (const f of readdirSync(new URL('../data/melody/', import.meta.url))) { const m = Object.values(JSON.parse(readFileSync(new URL(`../data/melody/${f}`, import.meta.url), 'utf8')).m).map(measured); for (const x of m) assert.ok(x.seconds >= 0.3 && x.curve.filter(v => v != null).length >= 5 && x.curve.every(v => v == null || Math.abs(v) <= 14), f); }
 });
+
+test('On-device models: the languages each is said to have passed are exactly the measured ones', async () => {
+  const { readFileSync } = await import('node:fs'), { LOCAL_MODELS } = await import('../js/core/localai.js');
+  const sup = JSON.parse(readFileSync(new URL('../data/speech-support.json', import.meta.url), 'utf8')).languages;
+  for (const m of LOCAL_MODELS.filter(m => m.tested)) assert.deepEqual([...m.passed].sort(), Object.keys(sup).filter(id => sup[id].partners?.[m.tested]?.pass).sort(), m.tested);
+});

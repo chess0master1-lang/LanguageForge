@@ -4,14 +4,19 @@
 // Small open models are good in widely used languages and much weaker in low-resource ones; every answer is labelled
 // AI-generated, exactly like the cloud tutor.
 
-const WEBLLM_URL = 'https://cdn.jsdelivr.net/npm/@mlc-ai/web-llm@0.2.79/+esm';
+const WEBLLM_URL = 'https://cdn.jsdelivr.net/npm/@mlc-ai/web-llm@0.2.89/+esm';
 
+// `tested` is the model's name in data/speech-support.json. It counts only when measured here, in the browser
+// (scripts/report/browser_model.mjs with partner_eval.mjs): Qwen 3.5 9B did well in another runner and talked nonsense in this one;
+// `passed` lists the languages in which it met the whole standard (tests/corpus.test.mjs keeps the two equal).
 export const LOCAL_MODELS = [
   { id: 'Qwen2.5-7B-Instruct-q4f16_1-MLC', label: 'Qwen 2.5 7B — best balance (about 5 GB of GPU memory and a similar download)', gb: 5.1 },
   { id: 'gemma-2-9b-it-q4f16_1-MLC', label: 'Gemma 2 9B — strongest, slowest (about 6.4 GB)', gb: 6.4 },
   { id: 'Llama-3.1-8B-Instruct-q4f16_1-MLC', label: 'Llama 3.1 8B (about 5 GB)', gb: 5.0 },
   { id: 'Qwen2.5-3B-Instruct-q4f16_1-MLC', label: 'Qwen 2.5 3B — for smaller GPUs and phones (about 2.5 GB, weaker)', gb: 2.5 },
 ];
+/** The offered models that met the conversation standard in a language, lightest first. */
+export const partnersFor = id => LOCAL_MODELS.filter(m => m.passed?.includes(id)).sort((a, b) => a.gb - b.gb);
 export const DEFAULT_LOCAL_MODEL = LOCAL_MODELS[0].id;
 
 /** WebGPU is required (current Chrome and Edge on desktop and Android; Safari where WebGPU is enabled). */
@@ -29,7 +34,12 @@ export async function loadLocal(model = DEFAULT_LOCAL_MODEL, onProgress = null) 
   const promise = (async () => {
     lib = lib || await import(WEBLLM_URL);
     if (engine) { try { await engine.unload(); } catch { /* ignore */ } engine = null; }
-    const e = await lib.CreateMLCEngine(model, { initProgressCallback: r => onProgress?.({ progress: r.progress ?? 0, text: r.text || '' }) });
+    let e = null, top = 0;
+    for (let stuck = 0; !e;) {   // a download of gigabytes breaks off now and then: what has arrived stays cached, so go on from there
+      let best = top;
+      try { e = await lib.CreateMLCEngine(model, { initProgressCallback: r => { best = Math.max(best, r.progress ?? 0); onProgress?.({ progress: r.progress ?? 0, text: r.text || '' }); } }); }
+      catch (err) { if (!/cache|fetch|network/i.test(String(err)) || (stuck = best > top ? 0 : stuck + 1) > 3) throw err; top = best; await new Promise(r => setTimeout(r, 3000)); }
+    }
     engine = e; engineModel = model;
     return e;
   })();
@@ -45,8 +55,8 @@ export async function localCached(model = DEFAULT_LOCAL_MODEL) {
 /** Same contract as askClaude: returns { text, usage, truncated }. */
 export async function askLocal({ model = DEFAULT_LOCAL_MODEL, system, messages, maxTokens = 1500, onProgress = null }) {
   const e = await loadLocal(model, onProgress);
-  const res = await e.chat.completions.create({ messages: [{ role: 'system', content: system }, ...messages], max_tokens: maxTokens, temperature: 0.3 });
+  const res = await e.chat.completions.create({ messages: [{ role: 'system', content: system }, ...messages], max_tokens: maxTokens, temperature: 0.3, ...(/^Qwen3/.test(model) ? { extra_body: { enable_thinking: false } } : {}) });
   const choice = res.choices?.[0];
-  const text = (choice?.message?.content || '').trim();
+  const text = (choice?.message?.content || '').replace(/<think>[\s\S]*?<\/think>/g, '').trim();
   return { text: text || '(no text returned)', usage: res.usage, truncated: choice?.finish_reason === 'length', local: true };
 }

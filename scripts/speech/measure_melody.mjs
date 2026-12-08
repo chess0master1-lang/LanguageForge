@@ -22,7 +22,7 @@ for (const id of ids) {
       try {
         if (!existsSync(mp3)) { await wait(1500); const r = await fetch(`https://tatoeba.org/en/audio/download/${v.audio[0]}`, { headers: { 'user-agent': 'LanguageForge-build/1.0 (educational; generic client)' } }); if (r.status === 429) { await wait(300000); errors++; continue; } if (!r.ok) { errors++; continue; } writeFileSync(mp3, Buffer.from(await r.arrayBuffer())); }
         const b = execFileSync('ffmpeg', ['-v', 'error', '-i', mp3, '-f', 'f32le', '-ac', '1', '-ar', '16000', '-'], { maxBuffer: 1e8 }), a = analyse(new Float32Array(b.buffer.slice(b.byteOffset, b.byteOffset + (b.length & ~3))));
-        if (!a || a.seconds > 9 || a.curve.filter(x => x != null).length < Math.max(16, a.curve.length * 0.3)) continue;   // noisy or mostly unvoiced: no usable melody
+        if (!a || a.seconds < 0.3 || a.seconds > 9 || a.curve.some(x => x != null && Math.abs(x) > 14) || a.curve.filter(x => x != null).length < Math.max(16, a.curve.length * 0.3)) continue;   // noisy or mostly unvoiced: no usable melody
         m[v.audio[0]] = [+a.seconds.toFixed(2), a.pauses, +a.pauseSeconds.toFixed(2), +a.range.toFixed(1), a.curve.filter((_, i) => i % 2 === 0).map(x => (x == null ? '' : Math.round(x * 2))).join(',')]; n++;
       } catch { errors++; }
     }

@@ -3,8 +3,12 @@
 ## State, 8 December 2026 (morning): read this first
 
 D = C:/Users/chess/LanguageForge-data, L = C:/Users/chess/LanguageForge-downloads. Spanish passes speaking and writing; nobody passes all four.
-- Agents: Korean talk (B1-C1 being enriched), Standard Arabic talk, Portuguese literature. Next: skills arb ko nl pl tr; talks nl pl tr sv uk el (briefs in D/talk, D/skills); literature it (D/lit/it), then nl.
-- Speech: `bash D/speech/run2.sh [ids]` transcribes the picks on the graphics card (slow on purpose: Commons limits downloads), then `node scripts/speech/build_picks.mjs D/speech <ids>`. Read the FSI dialogues (1960s) before shipping; meant to fill Spanish A2-B1. Same for other languages.
+- Live: lf-v0.10.1221. Installed here, not committed: talks ko nl arb tr pl, skills ko nl arb; js/core/forms.js (form drills: no headword answers, no dictionary stress marks demanded, wrong labels out), Cyrillic stress ignored in grading, on-device models in localai.js/settings/conversation, readiness counts only models that the app offers, wiktforms.mjs (Wiktionary inflections for checking authored text), tests/forms.test.mjs.
+- Before committing: D/llm/browser-test.log must show both models answering in Chrome (4B still to run: `node edge.mjs` in the scratchpad, blank Chrome profile D/llm/chrome-profile, delete it afterwards); D/llm/retest9.log and retest4.log (after the drill fix) decide `passed` in localai.js; then bump sw.js and run the suite.
+- Agents: Turkish skills, Polish skills, Swedish talk. Next talks uk el (briefs written), then the rest of the 67. Arabic talks address the learner as a man only: add women.
+- Speech: transcribe_picks.py fetches files whole and refuses short ones (earlier ones were cut off). Order: es fr de it pt, then el hu arb sw (public-domain course tapes: 40 French dialogues, Greek, Hungarian and Arabic readings, ten Swahili units as a sample). Then `node scripts/speech/build_picks.mjs D/speech <ids>`; read the tapes' text first (drills or English in them = leave out).
+- Literature from Wikisource: log L/librivox-lit/ws.log (pt ru it nl pl).
+- Partner, next test: Qwen3.5-9B (D/llm/Q9B.gguf; also exists for browsers), on the graphics card after the transcription. Same pass line.
 - Melody: `measure_melody.mjs L/tatoeba-melody 32 <ids>` (log D/speech/melody.log), resumable.
 - Partner: D/llm, Qwen3.5-4B on port 8099; partner_eval.mjs takes ids separated by commas (log D/llm/eval_q4b4.log). No small model is good enough outside Spanish so far: try a larger one on the graphics card when it is free.
 - Korean, Turkish and Arabic word checks understand endings (scripts/curriculum/affix.mjs). Before briefing fi hu uz az ky ka ta te ml kn zu xh sw, calibrate them too, or authors flatten their text.

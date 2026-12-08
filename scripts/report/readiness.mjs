@@ -34,6 +34,7 @@ export const GATE = {
 };
 const CHARS = new Set(['zh', 'yue', 'ja', 'th', 'my', 'km', 'lo']);
 const count = (t, id) => CHARS.has(id) ? Math.round([...String(t || '').replace(/[\s\p{P}]/gu, '')].length / 1.7) : String(t || '').split(/\s+/).filter(Boolean).length;
+const { partnersFor } = await import(new URL('js/core/localai.js', root));
 const reg = json('data/registry.json'), support = json('data/speech-support.json', { languages: {} }).languages;
 const arg = process.argv[2] || 'covered';
 const ids = arg === 'covered' ? reg.languages.filter(l => l.matrix?.complete).map(l => l.id) : arg.split(',');
@@ -71,7 +72,8 @@ for (const id of ids) {
   // facts about the language rather than a level: measured, never assumed (data/speech-support.json holds the measurements)
   // Automatic scoring of single sounds was measured and rejected (docs/SPEAKING.md: two native readers disagree on 24% of sounds or more), so what counts is
   // a pronunciation unit at every level and enough native sentences to compare one's own recording with
-  const partner = sup.partner?.pass === true, near = SP.comparable(c, json(`data/melody/${id}.json`, null)), pronunciation = near.length >= GATE.compare && near.filter(v => v.lvl === 'A1' || v.lvl === 'A2').length >= GATE.compareEasy && LEVELS.every(L => depth[id]?.levels?.[L]?.pronunciation);
+  const partner = partnersFor(id).some(m => sup.partners?.[m.tested]?.pass === true),   // only a model that the app offers counts
+     near = SP.comparable(c, json(`data/melody/${id}.json`, null)), pronunciation = near.length >= GATE.compare && near.filter(v => v.lvl === 'A1' || v.lvl === 'A2').length >= GATE.compareEasy && LEVELS.every(L => depth[id]?.levels?.[L]?.pronunciation);
   const passes = Object.fromEntries(['speaking', 'listening', 'reading', 'writing'].map(k => [k, LEVELS.filter(L => !levels[L].missing[k].length)]));
   const ok = k => passes[k].length === 5 && (k !== 'speaking' || (partner && pronunciation)) && (k !== 'writing' || partner);
   rows.push({ id, name: l.name, structural: !!reg.languages.find(x => x.id === id)?.matrix?.complete, deep: !!depth[id]?.deep, partner, pronunciation, passes, levels,

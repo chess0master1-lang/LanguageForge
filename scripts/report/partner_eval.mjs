@@ -22,13 +22,14 @@ const ask = async (system, user, n = 120) => {
 let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
 const pick = (a, n) => a.map(x => [rnd(), x]).sort((p, q) => p[0] - q[0]).slice(0, n).map(x => x[1]);
 const reg = JSON.parse(readFileSync(new URL('data/registry.json', root), 'utf8'));
+const N = +process.env.DRILLS || 40;   // DRILLS=120 confirms a pass: with 40 questions the figure moves by several points by chance
 const ids = list === 'covered' ? reg.languages.filter(l => l.matrix?.complete).map(l => l.id) : list.split(',');
 for (const id of ids) {
   const l = CATALOG.find(x => x.id === id), c = await P.ensureCourse(l.course || id), tok = tokenCheck(id, c), bank = questionBank(c); seed = 7;
   const name = `${l.name}${c.variety ? ` (${c.variety})` : ''}`, qs = pick(Object.values(bank).flat(), 10);
   let size = 0, miss = 0; const odd = [];
   for (const q of qs) { const r = await ask(`You are a friendly native speaker of ${name}. Reply only in ${l.name}, in two or three short natural sentences, and end with a question.`, q.t); const m = tok.missing(r); size += tok.size(r); miss += m.length; odd.push(...m); }
-  const drills = pick(c.grammar.filter(g => !g.intro).flatMap(g => (g.drills || []).filter(d => /___|→ \?/.test(d.p) && d.a[0].split(/\s+/).length < 4).map(d => ({ ...d, title: g.title }))), 40);
+  const drills = pick(c.grammar.filter(g => !g.intro).flatMap(g => (g.drills || []).filter(d => /___|→ \?/.test(d.p) && d.a[0].split(/\s+/).length < 4).map(d => ({ ...d, title: g.title }))), N);
   let right = 0; for (const d of drills) { const r = (await ask(`You are an expert in ${name}. Answer with only the missing ${l.name} word or form, nothing else.`, `${d.title}\n${d.p}`, 30)).split('\n')[0].replace(/^["“]|["”.]$/g, ''); if (grade(r, d.a, c)?.verdict === 'correct' || d.a.some(a => a.toLowerCase() === r.toLowerCase())) right++; }
   const good = pick(c.vocab.filter(v => v.sentence && !v.reserved && v.tatoeba && ['A1', 'A2', 'B1'].includes(v.lvl)), 25); let alarms = 0;
   for (const v of good) { const r = await ask(`You teach ${name}. Is the learner's sentence grammatical and natural? Answer only YES or NO.`, v.t, 8); if (!/^\W*yes/i.test(r)) alarms++; }

@@ -1,6 +1,6 @@
 // Attestation for languages that build words by adding endings (Korean, Turkish, Standard Arabic): a form is also accepted when it is a
 // dictionary stem plus an ending that the sources use with at least MIN other stems. Nothing about endings is written by
-// hand except Korean vowel contractions. Stems: lexicon/<id>.txt ("v" verb or adjective, "n" other; Wiktionary, CC BY-SA 4.0).
+// hand except Korean vowel contractions and the closed list of conversational endings (KO_END). Stems: lexicon/<id>.txt ("v" verb or adjective, "n" other; Wiktionary, CC BY-SA 4.0).
 // Calibration: node scripts/curriculum/affix.mjs <id>: real forms seen only once, judged without themselves, and the same
 // forms with one syllable or letter changed, which should be caught.
 import { readFileSync } from 'node:fs';
@@ -51,6 +51,12 @@ function variants(id, kind, w) {
   if (end(/\u11C2$/)) out.push([cut(1), 'h'], [s.slice(0, -2) + '\u1162', 'hae']);   // 그렇 → 그런, 그래
   return out;
 }
+// Korean endings of ordinary conversation that a sentence corpus shows with too few stems: a closed list, for verb and adjective stems only
+const KO_END = '거든 거든요 잖아 잖아요 더라 더라고 더라고요 던데 던데요 더라도 네 네요 군요 는군요 구나 는구나 니까 니까요 으니까 으니까요 는데 는데요 는데도 은데 은데요 지만 지만요 든지 자마자 려고 려고요 으려고 으려고요 길래 다면 는다면 다면서 다면서요 다고 다고요 는다고 는다고요 고요 면서 으면서 면서도 으면서도 도록 기는 기는요 기도 는지 은지 을지 을지도 을수록 을까요 을게요 을래요 을걸요 ㄴ데 ㄴ데요 ㄴ지 ㄴ다면 ㄴ다고 ㄹ지 ㄹ지도 ㄹ수록 ㄹ까요 ㄹ게요 ㄹ래요 ㄹ걸요 시네요 시거든요 시잖아요 시더라고요 시니까요 시는데 시는군요'
+  .split(' ').map(e => e.replace(/^ㄴ/, 'ᆫ').replace(/^ㄹ/, 'ᆯ').normalize('NFD'));
+// after the past marker only the endings that can follow it
+const KO_PAST = '거든 거든요 잖아 잖아요 더라 더라고 더라고요 던데 던데요 더라도 네 네요 군요 구나 으니까 으니까요 는데 는데요 는데도 지만 지만요 든지 길래 다면 다면서 다면서요 다고 다고요 고요 으면서도 는지 을지 을지도 을까요 을걸요'.split(' ').map(e => e.normalize('NFD'));
+const koEnds = new Set([...KO_END.map(e => `v|${e}`), ...KO_PAST.flatMap(e => [...['ae', 'yeo', 'wa', 'wo', 'hae', 'v'].map(c => `${c}|ᆻ${e}`), ...['었', '았'].flatMap(m => ['v', 'd'].map(c => `${c}|${m.normalize('NFD')}${e}`)), `b|${'웠'.normalize('NFD')}${e}`])]);
 export function affixCheck(id, set) {
   if (id === 'arb') return arabicCheck(id, set);
   const stems = new Map(), ends = new Map();
@@ -58,7 +64,7 @@ export function affixCheck(id, set) {
   const splits = w => { const f = form(id, w), out = []; for (let i = 2; i <= f.length; i++) for (const c of stems.get(f.slice(0, i)) || []) out.push([f.slice(0, i), `${c}|${f.slice(i)}`]); return out; };
   // an ending is credited to the longest stem only, so that chance prefixes don't invent endings
   for (const w of set) { const s = splits(w), top = s.at(-1)?.[0].length, r = s.filter(x => x[0].length === top || x[0].length >= LONG[id]); for (const [p, e] of r) { if (!ends.has(e)) ends.set(e, new Set()); ends.get(e).add(p); } }
-  const ok = (w, own = false) => splits(w).some(([p, e]) => { const n = ends.get(e); return n && n.size - (own && n.has(p) ? 1 : 0) >= AFFIX[id] && (p.length >= 3 || n.size >= 12); });
+  const ok = (w, own = false) => splits(w).some(([p, e]) => { const n = ends.get(e); return (id === 'ko' && koEnds.has(e)) || n && n.size - (own && n.has(p) ? 1 : 0) >= AFFIX[id] && (p.length >= 3 || n.size >= 12); });
   return { ok };
 }
 if (import.meta.url === pathToFileURL(process.argv[1] || '').href) {

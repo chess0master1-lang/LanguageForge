@@ -4,6 +4,12 @@ _Last updated: 2026-12-03_
 
 This document records what is built, what is verified, what is limited, and what comes next. It is deliberately candid: nothing listed as "done" is a placeholder.
 
+## 2026-12-08 — what the conversation-partner test really measured
+
+- Withdrawn: the Spanish speaking and writing pass of this morning. It counted on-device models that the app did not offer, measured in another runner (llama.cpp). In the browser, Qwen3.5-9B answered with invented words and loops. The gate now counts only models that the app offers, measured through the app in Chrome (scripts/report/browser_model.mjs). Passing all requirements of speaking: 0 languages; Spanish, French and German meet them except for the partner.
+- Form drills in about 200 languages (js/core/forms.js): the headword is never the answer (13,306 were), dictionary stress marks are not demanded (Italian, Lithuanian, Slovene, Croatian, Serbian, Cyrillic), wrong or colloquial table cells are out (있는다, мавши as "past", schwomm). Cyrillic answers without stress marks count as correct everywhere.
+- Conversations for Korean, Dutch, Standard Arabic, Turkish and Polish; four-skills blocks for Korean, Dutch, Standard Arabic and Turkish. Authored text is checked against Wiktionary inflections too (wiktforms.mjs; 1-2% of altered forms slip through).
+
 ## 2026-12-07 — speaking-first re-evaluation
 
 - The 67 languages with a filled A0–C1 matrix were measured again by what a learner needs to speak, understand, read and write (docs/READINESS.md): **none passes**. They are no longer called comprehensive; nothing was removed.

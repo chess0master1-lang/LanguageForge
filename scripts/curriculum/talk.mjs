@@ -5,6 +5,7 @@
 // Every target-language word must be attested in the course's licensed sources; talks must branch, end and understand
 // their own model replies. Model-assisted content, marked as awaiting native-speaker review.
 import { AFFIX, affixCheck } from './affix.mjs';
+import { wiktForms } from './wiktforms.mjs';
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 globalThis.localStorage ||= { getItem: () => null, setItem() {}, removeItem() {} };
 const root = new URL('../../', import.meta.url);
@@ -50,12 +51,14 @@ export function checkTalk(data, course, tokens, have = {}) {
   return { ok: !errors.length, errors, share, unknown: [...unknown] };
 }
 /** Attestation helper over corpusTokens' sets: names and numbers are free, everything else must occur in the sources. */
-export function tokenCheck(id, course) {
+/** authored: also accept the inflected forms that Wiktionary lists (the conversation-partner test doesn't, so its standard stays as it was). */
+export function tokenCheck(id, course, authored = false) {
   const c = corpusTokens(id, course), set = c.set || c.tokens || c, chars = !!c.chars;
   if (chars) return charCheck(id, course, set);
   const split = t => (String(t).normalize('NFC').match(/[\p{L}\p{M}'’-]+/gu) || []).map(x => x.replace(/^[-'’]+|[-'’]+$/g, '')).filter(Boolean);
+  const listed = authored ? wiktForms(id) : null;
   const ends = AFFIX[id] ? affixCheck(id, set) : null, low = x => x.toLowerCase().replace(/i̇/g, 'i');   // Korean and Turkish: stem plus attested ending
-  return { chars, size: t => split(t).length, missing: t => split(t).filter((x, i) => !set.has(x.toLowerCase()) && !ends?.ok(low(x)) && !(i > 0 && /^\p{Lu}/u.test(x))) };
+  return { chars, size: t => split(t).length, missing: t => split(t).filter((x, i) => !set.has(x.toLowerCase()) && !listed?.has(x.toLowerCase()) && !ends?.ok(low(x)) && !(i > 0 && /^\p{Lu}/u.test(x))) };
 }
 // Scripts without spaces: a pair of neighbouring characters is attested when the sources contain it, when it lies inside a
 // listed word, or when it is only the seam between two listed words (two bare characters count as words side by side only
@@ -107,7 +110,7 @@ if (cmd && import.meta.url.endsWith(process.argv[1].replace(/\\/g, '/').split('/
       `Course samples: ${[...(course.dialogues || [])].slice(0, 3).flatMap(d => d.lines.slice(0, 3).map(x => `${x[1]} (${x[2]})`)).join(' / ')}`].filter(x => x !== '').join('\n'));
     console.log('wrote', `${path}/PROMPT.md`, JSON.stringify(have));
   } else {
-    const data = JSON.parse(readFileSync(path, 'utf8')), r = checkTalk(data, course, tokenCheck(id, course), have);
+    const data = JSON.parse(readFileSync(path, 'utf8')), r = checkTalk(data, course, tokenCheck(id, course, true), have);
     console.log(r.ok ? 'PASS' : 'FAIL', `attested ${(r.share * 100).toFixed(1)}%`); r.errors.slice(0, 60).forEach(e => console.log(' -', e));
     if (r.unknown.length) console.log('unknown words:', r.unknown.slice(0, 120).map(([w, at]) => `${w} (${at})`).join('; '));
     if (cmd === 'install') {

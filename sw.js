@@ -1,11 +1,11 @@
 // LanguageForge service worker — offline-first.
 // Bump VERSION whenever app files change so clients pick up the new build.
-const VERSION = 'lf-v0.10.1221';
+const VERSION = 'lf-v0.10.1222';
 const PRECACHE = [
   './', 'index.html', 'manifest.webmanifest', 'css/app.css',
   'assets/icon.svg', 'assets/icon-192.png', 'assets/icon-512.png', 'assets/apple-touch-icon.png',
   'js/main.js', 'js/app.js', 'js/lib/dom.js',
-  'js/core/checker.js', 'js/core/gunzip.js', 'js/core/exam.js', 'js/core/streak.js', 'js/core/curriculum.js', 'js/core/diagnostic.js', 'js/core/exercises.js', 'js/core/fsrs.js', 'js/core/grading.js', 'js/core/learner.js',
+  'js/core/checker.js', 'js/core/gunzip.js', 'js/core/forms.js', 'js/core/exam.js', 'js/core/streak.js', 'js/core/curriculum.js', 'js/core/diagnostic.js', 'js/core/exercises.js', 'js/core/fsrs.js', 'js/core/grading.js', 'js/core/learner.js',
   'js/core/session.js', 'js/core/lessons.js', 'js/core/mistakes.js', 'js/core/feedback.js', 'js/core/report.js', 'js/core/social.js', 'js/core/audio.js', 'js/core/speech.js', 'js/core/speaking.js', 'js/core/voice.js', 'js/core/store.js', 'js/core/tutor.js', 'js/core/localai.js',
   'js/data/catalog.js', 'js/data/skill-path.js', 'js/data/comparisons.js', 'js/data/science.js', 'js/data/scripts.js', 'js/data/alphabets.js', 'js/data/han.js',
   'js/data/courses/_make.js', 'js/data/courses/index.js', 'js/data/courses/es.js', 'js/data/courses/fr.js', 'js/data/courses/arz.js', 'js/data/courses/arb.js',
