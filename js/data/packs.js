@@ -222,8 +222,10 @@ export async function loadTexts(id) {
 async function addTexts(courseId, catId) {
   const course = COURSES[courseId];
   if (!course || course.corpusTexts) return;
-  const data = await loadTexts(catId);
-  if (!data?.texts?.length) return;
+  // whole stories (data/stories/<id>.json, scripts/corpus/build_readers.py) follow the passages, so earlier reading lessons keep their place
+  const [flo, tales] = await Promise.all([loadTexts(catId), loadGenerated('stories', catId)]);
+  const data = { ...flo, texts: [...(flo?.texts || []), ...(tales?.texts || [])] };
+  if (!data.texts.length) return;
   const have = new Set(course.texts.map(t => t.id));
   const byLevel = {};
   for (const u of course.units.filter(u => u.n < 100 && !u.corpus)) (byLevel[u.level] ||= []).push(u.n);
@@ -233,7 +235,7 @@ async function addTexts(courseId, catId) {
     const u = units.length ? units[(counter[t.level] = (counter[t.level] || 0) + 1) % units.length] : undefined;
     return { ...t, ...(u ? { u } : {}) };
   });
-  COURSES[courseId] = extend(course, { texts, sources: [{ title: data.source, use: `${texts.length} short passages (${data.license}) with English, as reading lessons and in Immersion.` }], meta: { corpusTexts: texts.length } });
+  COURSES[courseId] = extend(course, { texts, sources: [...(flo?.texts?.length ? [{ title: flo.source, use: `${flo.texts.length} short passages (${flo.license}) with English, as reading lessons and in Immersion.` }] : []), ...(tales ? [{ title: 'African Storybook and Global African Storybook Project', use: `${tales.n} whole stories (CC BY) with English page by page; author and translator named on each.` }] : [])], meta: { corpusTexts: texts.length } });
   COURSES[courseId].corpusTexts = texts.length;
 }
 // Pattern units (data/patterns/<id>.json, scripts/corpus/build_patterns.py): real translated sentences grouped by a
@@ -450,6 +452,11 @@ async function addGenerated(courseId, catId) {
   if (pu) { add.units.push(pu.unit); add.grammar.push(pu.grammar); add.sources.push({ title: 'How the language works — WALS and Grambank', use: `${profile.facts.length} typological facts (${profile.license}).` }); }
   const talk = await loadGenerated('talk', catId);   // conversation phrases, questions and branching talks (js/core/talk.js)
   if (talk?.levels) { const tu = talkUnits(talk, base + 1, course.name); add.units.push(...tu.units); add.grammar.push(...tu.grammar); add.vocab.push(...tu.vocab); add.sources.push({ title: 'Conversation phrases and talks', use: `${talk.review}. Every word is attested in the course's licensed sources.` }); }
+  const skills = await loadGenerated('skills', catId);   // model dialogues, graded texts and full writing models (scripts/curriculum/skills.mjs)
+  if (skills?.levels) {
+    const all = k => Object.entries(skills.levels).flatMap(([level, d]) => (d[k] || []).map((x, i) => ({ id: `sk-${k[0]}-${level}-${i + 1}`, level, source: 'Original (LanguageForge)', license: `Original work. ${skills.review}`, ...x })));
+    (add.dialogues ||= []).push(...all('dialogues')); (add.texts ||= []).push(...all('texts')); (add.writing ||= []).push(...all('writing'));
+  }
   if (!add.units.length) return;
   COURSES[courseId] = extend(course, { ...add, meta: { generated: add.units.length } });
   COURSES[courseId].generated = add.units.length;

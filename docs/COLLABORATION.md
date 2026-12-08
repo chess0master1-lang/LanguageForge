@@ -120,3 +120,4 @@ them; the "Original work" label stays the default for the rest. Those blocks quo
 `#/talk` (branching conversations from data/talk, phrase drill, replies to repeat, Wikitongues videos from data/speech) and
 `#/oral/<course>/<level>` (unseen situations, led and rated by a person; results in `state.courses[id].orals`). Both are linked
 from the Speaking Studio. js/app.js: the library no longer calls a course a "complete" C1 route.
+- 7 Dec 2026 (night), UI: js/views/exam.js (spoken section shown as “sentences aloud”, link to the oral examination), js/views/course.js (exam card text), js/views/status.js (per-skill readiness card from data/readiness.json).

@@ -181,3 +181,14 @@ test('instruction precedes assessment: generated units open with an explanation 
     assert.ok(L.blocks.some(b => b.intro?.g?.intro), `${id}: intro lesson carries its explanation`);
   }
 });
+
+test('whole stories: English page by page, questions with answers, author credited, read after the passages', async () => {
+  const d = new URL('../data/stories/', import.meta.url), files = readdirSync(d);
+  assert.ok(files.length >= 50, `${files.length} languages with stories`);
+  for (const f of files) for (const t of JSON.parse(readFileSync(new URL(f, d), 'utf8')).texts) {
+    assert.ok(t.paras.length >= 4 && t.paras.every(p => p[0] && p[1]) && t.qs.length >= 2 && t.qs.every(q => q.q && q.a[0]), `${f}/${t.id}`);
+    assert.ok(/^CC BY \(/.test(t.license) && /Storybook.*: \S/.test(t.source), `${f}/${t.id}: licence and author`);
+  }
+  const de = await ensureCourse('de'), s = de.texts.filter(t => t.id.startsWith('story'));
+  assert.ok(s.length >= 25 && s.every(t => de.units.some(u => u.n === t.u && u.level === t.level)), 'German stories join written units of their level');
+});

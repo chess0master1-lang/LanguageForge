@@ -11,6 +11,8 @@ export default async function status(el) {
   let reg = null;
   try { reg = await (await fetch('data/registry.json')).json(); } catch { /* no registry yet */ }
   if (!reg) { el.innerHTML = '<div class="page narrow"><div class="card empty"><p>No registry file. Run <code>node scripts/report/registry.mjs</code>.</p></div></div>'; return; }
+  let ready = null;
+  try { ready = await (await fetch('data/readiness.json')).json(); } catch { /* optional */ }
   const f = { q: '', status: '', gap: '' };
   const langs = reg.languages.filter(l => l.status !== 'via');
   const draw = () => {
@@ -20,6 +22,9 @@ export default async function status(el) {
     el.innerHTML = html`<div class="page">
       <div class="page-head"><div><div class="eyebrow">Development status</div><h1>Language completion</h1>
         <p>Measured from the shipped data on ${s.generated}. Statuses follow the project mission; the top two rungs need native speakers and real learners, so no language holds them yet. <strong>Nothing here claims that a learner reaches a certified level.</strong></p></div></div>
+      ${ready ? html`<div class="card" style="margin-bottom:16px"><h2 style="margin:0 0 6px">Is everything there for all four skills, A1 to C1?</h2>
+        <p class="muted small">A language counts only when every level has enough to learn each skill. Full lesson outlines are not the same thing.</p>
+        <div class="grid auto" style="margin-top:10px">${[['Full lesson outline', 'structural'], ['Speaking', 'speaking'], ['Listening', 'listening'], ['Reading', 'reading'], ['Writing', 'writing'], ['All four skills', 'comprehensive'], ['Tested AI partner', 'partner'], ['Checked by native speakers', 'linguisticReview']].map(([n, k]) => html`<div><div class="tiny faint">${n}</div><strong style="font-size:1.4rem">${ready.summary[k]}</strong></div>`)}</div></div>` : ''}
       <div class="grid auto" style="margin-bottom:16px">
         ${ORDER.map(st => html`<div class="card flat"><div class="tiny faint">${st}</div><div style="font-size:1.6rem;font-weight:700">${s.byStatus[st] || 0}</div></div>`)}
       </div>
