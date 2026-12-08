@@ -4,7 +4,9 @@
 // Small open models are good in widely used languages and much weaker in low-resource ones; every answer is labelled
 // AI-generated, exactly like the cloud tutor.
 
-const WEBLLM_URL = 'https://cdn.jsdelivr.net/npm/@mlc-ai/web-llm@0.2.89/+esm';
+// 0.2.89 answered with invented words and loops with every model tried (8 December 2026): change the version only after
+// reading real replies in several languages through scripts/report/browser_model.mjs.
+const WEBLLM_URL = 'https://cdn.jsdelivr.net/npm/@mlc-ai/web-llm@0.2.79/+esm';
 
 // `tested` is the model's name in data/speech-support.json. It counts only when measured here, in the browser
 // (scripts/report/browser_model.mjs with partner_eval.mjs): Qwen 3.5 9B did well in another runner and talked nonsense in this one;

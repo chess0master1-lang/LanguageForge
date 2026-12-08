@@ -5,7 +5,7 @@
 import { spawn } from 'node:child_process';
 import { createServer } from 'node:http';
 const [model, profile, port = '8097', app = 'http://localhost:5173'] = process.argv.slice(2), debug = +port + 1000, wait = ms => new Promise(r => setTimeout(r, ms));
-const chrome = spawn(process.env.CHROME || 'C:/Program Files/Google/Chrome/Application/chrome.exe', ['--headless=new', '--enable-unsafe-webgpu', '--no-first-run', '--no-default-browser-check', '--disable-sync', '--disable-extensions', '--disable-background-timer-throttling', '--disable-renderer-backgrounding', `--remote-debugging-port=${debug}`, `--user-data-dir=${profile}`, `${app}/manifest.webmanifest`], { stdio: 'ignore' });
+const chrome = spawn(process.env.CHROME || 'C:/Program Files/Google/Chrome/Application/chrome.exe', [...(process.env.CHROME_FLAGS || '--headless=new --enable-unsafe-webgpu').split(' ').filter(Boolean), '--no-first-run', '--no-default-browser-check', '--disable-sync', '--disable-extensions', '--disable-background-timer-throttling', '--disable-renderer-backgrounding', `--remote-debugging-port=${debug}`, `--user-data-dir=${profile}`, `${app}/manifest.webmanifest`], { stdio: 'ignore' });
 const stop = () => { spawn('taskkill', ['/PID', String(chrome.pid), '/T', '/F']); setTimeout(() => process.exit(0), 1500); };
 process.on('SIGINT', stop);
 let tab; for (let i = 0; i < 60 && !tab; i++) { await wait(1000); tab = await fetch(`http://127.0.0.1:${debug}/json`).then(r => r.json()).then(l => l.find(x => x.type === 'page' && x.url.startsWith(app))).catch(() => null); }
