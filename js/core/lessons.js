@@ -6,6 +6,7 @@
 // unit test. Every lesson is a fixed set of exercises (seeded by its id), so it can be repeated and completed.
 import * as X from './exercises.js';
 import { cardId, ensureCourse } from './learner.js';
+import { questionExercise } from './speaking.js';
 import { masteryStage } from './fsrs.js';
 import { levelIndex } from '../data/courses/_make.js';
 import { scriptOf } from '../data/scripts.js';
@@ -297,9 +298,11 @@ export function buildUnitLesson(state, course, lessonId, opts = {}) {
     case 'speak': {
       const src = shuffled(speakable, rnd).slice(0, 10);
       const ex = src.map((s, i) => X.speakingExercise(course, s, i % 2 ? 'produce' : 'shadow', o));
+      // Two real questions to answer freely, where the course has them (js/core/speaking.js).
+      if (course.framework !== 'textual') { const a = questionExercise(course, levelIndex(unit.level), { rnd }), b = questionExercise(course, levelIndex(unit.level), { rnd }); if (a) ex.push(a); if (b && b.prompt !== a.prompt) ex.push(b); }
       // Every speaking lesson ends with a timed talk from the shared A1–C1 speaking path at the unit's level.
       if (course.framework !== 'textual') ex.push(X.talkExercise(course, levelIndex(unit.level), { rnd }));
-      block('speaking', 'Speaking', 'output', 'Shadow the model voice, say sentences from English, then talk freely on a set task.', ex);
+      block('speaking', 'Speaking', 'output', 'Shadow the model voice, say sentences from English, answer real questions in your own words, then talk freely on a set task.', ex);
       break;
     }
     case 'write': {

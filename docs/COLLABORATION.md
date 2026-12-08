@@ -105,3 +105,12 @@ either kind unchanged. `js/views/lesson.js` was not touched: the explanation ren
 Dialogues that carry their own `source` and `license` (model-assisted blocks, `js/data/courses/_adv.js` `CREDIT`) now show
 them; the "Original work" label stays the default for the rest. Those blocks quote Tatoeba and FLORES-200 sentences, so
 "Original work" was wrong for them. No other behaviour changed.
+
+### Hand-over (Claude, 7 Dec): Speaking Studio, js/views/speaking.js, js/main.js, js/app.js, js/ui/runner.js, js/views/conversation.js, practice.js, pronunciation.js
+
+- New route and navigation entry `#/speaking` (docs/SPEAKING.md); engine `js/core/speaking.js`, measurements `js/core/voice.js`.
+- Runner: new exercise type `question` (uses the `talk` input); a recogniser that refuses no longer ends the recording; "say it"
+  items play the native recording (`nativeUrl`); recorded talks are logged as `timed` so spoken time can be shown.
+- Practice shadowing and the Pronunciation Lab used a Tatoeba address for bundled clips, which could not play; both now use `audioUrlOf`,
+  and neither shows recordings reserved for examinations.
+- Conversation: link to the Studio, and "Voice conversation" (hands-free) for the AI partner.

@@ -150,7 +150,7 @@ export function createRunner(el, o) {
     }
     if (e.input === 'speak' && e.speakMode === 'talk') {
       const sr = hasSR(course), rec = canRecord();
-      return html`<div class="card flat"><p class="small">Plan for 20 seconds if you like, then press Start and keep talking for about ${e.seconds} seconds. Aim for connected sentences, not single words.${e.connectors?.length ? html` Try to use some of: ${e.connectors.map(c => html`<span class="chip">${tl(c, course)}</span> `)}` : ''}</p>
+      return html`<div class="card flat"><p class="small">${e.type === 'question' ? 'Press Start as soon as you have understood the question' : 'Plan for 20 seconds if you like, then press Start'} and keep talking for about ${e.seconds} seconds. ${e.type === 'question' ? '' : 'Aim for connected sentences, not single words.'}${e.connectors?.length ? html` Try to use some of: ${e.connectors.map(c => html`<span class="chip">${tl(c, course)}</span> `)}` : ''}</p>
         <div class="row" style="margin-top:8px">${sr || rec ? html`<button class="btn primary lg" data-act="talk">${icon('mic')} Start</button><span id="talk-timer" class="tiny faint"></span>` : html`<span class="muted small">No microphone here: speak aloud with a timer, then rate yourself.</span>`}</div>
         <div id="speak-out"></div>
         <p class="tiny faint" style="margin-top:6px">${sr ? 'Your speech is transcribed by the browser’s recogniser to measure length, speed, variety and connectors. These are fluency indicators, not a full assessment.' : 'Automatic transcription isn’t available here, so only duration and pauses are measured.'}</p></div>`;
@@ -221,7 +221,7 @@ export function createRunner(el, o) {
       if (act === 'record') doRecord(t);
       if (act === 'ai-feedback') aiFeedback(t);
       if (act === 'ai-model') aiModel(t);
-      if (act === 'play-target') { if (ex.audioUrl) play(1); else speak(ex.audioAfter || ex.audio || ex.answer?.[0], course); }
+      if (act === 'play-target') { if (ex.audioUrl) play(1); else if (ex.nativeUrl) new Audio(ex.nativeUrl).play().catch(() => speak(ex.audioAfter || ex.answer?.[0], course)); else speak(ex.audioAfter || ex.audio || ex.answer?.[0], course); }
     };
     const inp = el.querySelector('#ans');
     if (inp && inp.tagName === 'INPUT') inp.onkeydown = e => { if (e.key === 'Enter' && !e.isComposing) { e.preventDefault(); e.stopPropagation(); answered ? (idx++, show()) : check(); } };
@@ -307,7 +307,7 @@ export function createRunner(el, o) {
       const { askAI, systemPrompt } = await import('../core/tutor.js');
       const s = S();
       const lvl = ex.rubricLabel ? ex.rubricLabel.split(' ')[0] : 'the learner’s level';
-      const kind = ex.type === 'talk' ? `a natural spoken answer of about ${ex.seconds} seconds (as a transcript)` : `a model text${ex.words ? ` of ${ex.words[0]}–${ex.words[1]} words` : ''}`;
+      const kind = ex.speakMode === 'talk' ? `a natural spoken answer of about ${ex.seconds} seconds (as a transcript)` : `a model text${ex.words ? ` of ${ex.words[0]}–${ex.words[1]} words` : ''}`;
       const res = await askAI(s.ai, { system: systemPrompt({ course, levelLabel: lvl, mode: s.profile.tutorMode }), maxTokens: 1500,
         messages: [{ role: 'user', content: `Task: ${ex.prompt}${ex.sub ? `
 ${ex.sub}` : ''}
@@ -372,7 +372,7 @@ Write ${kind} in ${course.name} at CEFR ${lvl}, as a strong learner at that leve
       const r = await recCtl.stop(); recCtl = null;
       btn.innerHTML = `${icon('mic')} Record again`;
       out.innerHTML = html`<div class="card flat" style="margin-top:10px"><div class="row"><span class="small faint">You (${r.duration.toFixed(1)} s)</span><audio controls src="${r.url}" style="max-width:100%"></audio></div>
-        ${tts ? html`<div class="row" style="margin-top:6px"><span class="small faint">Model</span><button class="btn sm" data-act="play">${icon('volume', 16)} Play</button><button class="btn sm" data-act="slow">Slow</button></div>` : ''}
+        ${ex.nativeUrl ? html`<div class="row" style="margin-top:6px"><span class="small faint">Native recording</span><button class="btn sm" data-act="play-target">${icon('volume', 16)} Play</button></div>` : tts || ex.audioUrl ? html`<div class="row" style="margin-top:6px"><span class="small faint">Model</span><button class="btn sm" data-act="${ex.speakMode === 'shadow' || !tts ? 'play' : 'play-target'}">${icon('volume', 16)} Play</button><button class="btn sm" data-act="slow">Slow</button></div>` : ''}
         ${ex.speakMode === 'produce' || ex.speakMode === 'respond' ? html`<div style="margin-top:8px"><span class="small faint">${ex.speakMode === 'respond' ? 'A model reply' : 'Model answer'}:</span> <span style="font-size:1.1rem">${tl(ex.answer[0], course)}</span></div>` : ''}
         <p class="tiny faint">Compare the two. Rate yourself below — LanguageForge does not invent scores it cannot measure.</p></div>`;
       if (hasSR(course)) el.querySelector('#acts').innerHTML = html`<span class="muted small">Rate yourself:</span>${selfButtons()}`.toString();
@@ -392,7 +392,8 @@ Write ${kind} in ${course.name} at CEFR ${lvl}, as a strong learner at that leve
     const until = () => new Promise(res => { const iv = setInterval(() => { if (btn.dataset.stop || performance.now() - t0 > (ex.seconds + 30) * 1000) { clearInterval(iv); res(); } }, 200); });
     let transcript = '';
     try {
-      if (hasSR(course)) { const r = await recognizeLong(course, { stopWhen: until }); transcript = r.transcript; }
+      // a recogniser that refuses (no permission, unsupported language) must not end the recording
+      if (hasSR(course)) { const r = await recognizeLong(course, { stopWhen: until }).catch(async err => { if (!recP) throw err; await until(); return { transcript: '' }; }); transcript = r.transcript; }
       else await until();
     } catch (err) { out.innerHTML = html`<div class="callout warn">${err.message}</div>`.toString(); }
     clearInterval(tick);
@@ -404,6 +405,7 @@ Write ${kind} in ${course.name} at CEFR ${lvl}, as a strong learner at that leve
     const usedConn = (ex.connectors || []).filter(c => lower.includes(normalize(c, course.script)));
     const pauses = rec ? pauseStats(rec.envelope) : null;
     current.given = transcript || '(spoken)';
+    if (rec) store.update(st => { st.log.push({ t: Date.now(), c: course.id, type: 'timed', skill: 'speaking', ok: 1, dur: rec.duration, mode: ex.type }); });
     const wpm = words.length && secs > 5 ? Math.round(words.length / (secs / 60)) : null;
     out.innerHTML = html`<div class="card flat" style="margin-top:10px">
       ${rec ? html`<div class="row"><span class="small faint">Your recording (${secs.toFixed(0)} s)</span><audio controls src="${rec.url}" style="max-width:100%"></audio></div>` : ''}
@@ -469,7 +471,7 @@ Write ${kind} in ${course.name} at CEFR ${lvl}, as a strong learner at that leve
         ${ex.explain ? html`<div class="small" style="margin-top:4px">${ex.explain}</div>` : ''}
         ${ex.item && ex.mode === 'gloss' && ex.item.tr ? html`<div class="small muted">${ex.item.tr}</div>` : ''}
         <div class="row" style="margin-top:8px">
-          ${(ex.audioAfter || (ex.mode === 'target' && ex.answer?.[0])) && (tts || ex.audioUrl) ? html`<button class="btn sm" data-act="play-target">${icon('volume', 16)} Hear it</button>` : ''}
+          ${(ex.audioAfter || (ex.mode === 'target' && ex.answer?.[0])) && (tts || ex.audioUrl || ex.nativeUrl) ? html`<button class="btn sm" data-act="play-target">${icon('volume', 16)} Hear it</button>` : ''}
           ${!ok && ex.input === 'text' && current.given ? html`<button class="btn sm ghost" data-act="accept">My answer was right</button>` : ''}
           <button class="btn sm ghost" data-act="ask">${icon('bulb', 16)} Why?</button>
         </div></div></div>`;

@@ -8,7 +8,7 @@ import { createRunner } from '../ui/runner.js';
 import { recorder } from '../ui/record.js';
 import { PAIRS } from '../data/comparisons.js';
 import { scriptOf, drillGlyph } from '../data/scripts.js';
-import { comprehensionExercises } from '../core/exercises.js';
+import { comprehensionExercises, audioUrlOf } from '../core/exercises.js';
 import { mountTrace } from '../ui/trace.js';
 
 const GROUPS = [
@@ -93,8 +93,8 @@ function runPractice(el, course, type, o) {
 }
 
 function shadow(el, course) {
-  const nativeV = shuffle(course.vocab.filter(v => v.audio)).slice(0, 12);
-  const urls = Object.fromEntries(nativeV.map(v => [v.t, `https://tatoeba.org/audio/download/${v.audio[0]}`]));
+  const nativeV = shuffle(course.vocab.filter(v => v.audio && !v.reserved)).slice(0, 12);
+  const urls = Object.fromEntries(nativeV.map(v => [v.t, audioUrlOf(v)]));
   const lines = nativeV.length ? nativeV.map(v => v.t) : shuffle([...course.dialogues.flatMap(d => d.lines.map(l => l[1])), ...course.vocab.filter(v => v.ex).map(v => v.ex[0])]).slice(0, 12);
   const say = (t, rate = 1) => { if (urls[t]) { const a = new Audio(urls[t]); a.playbackRate = rate; return a.play().catch(() => speak(t, course, { rate })); } return speak(t, course, { rate }); };
   let i = 0, ctl = null;

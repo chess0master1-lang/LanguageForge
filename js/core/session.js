@@ -6,6 +6,7 @@ import { strandMix } from './curriculum.js';
 import { scriptOf, letterRef, letterIndex } from '../data/scripts.js';
 import { levelIndex } from '../data/courses/_make.js';
 import * as X from './exercises.js';
+import { questionExercise } from './speaking.js';
 import { normalize, stripMarks } from './grading.js';
 import { orderedUnits, skippedUnits, unitBelowLearner, unitItems } from './lessons.js';
 import { mistakeItems } from './mistakes.js';
@@ -209,6 +210,7 @@ export function buildDailyLesson(state, course, minutes, { tts = false, sr = fal
     const rp = [...course.dialogues.filter(near).map(d => ({ d, k: 'd' })), ...course.scenarios.filter(near).map(d => ({ d, k: 's' }))]
       .sort((a, b) => (cs.seen[`sp:${a.d.id}`] || 0) - (cs.seen[`sp:${b.d.id}`] || 0) || levelIndex(b.d.level || 'A1') - levelIndex(a.d.level || 'A1'))[0];
     if (rp) sp.push(...(rp.k === 'd' ? X.dialogueResponses(course, rp.d) : X.scenarioResponses(course, rp.d)).slice(0, 3).map(x => ({ ...x, seenKey: `sp:${rp.d.id}` })));
+    const ask = questionExercise(course, Math.max(1, lvl), opts); if (ask) sp.push(ask);
     if (minutes >= 15) sp.push(X.talkExercise(course, Math.max(1, lvl), { ...opts, done: cs.production || null }));
     // C2: recite a line of the course's own C2 reading (a classic where there is one) after the model voice, for
     // rhythm and prosody. It is practice, not vocabulary, so it creates no review card.

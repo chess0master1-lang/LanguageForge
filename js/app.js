@@ -16,6 +16,7 @@ export const NAV = [
   { id: 'course', label: 'Course map', icon: 'path', group: 'Learn' },
   { id: 'path', label: 'Learning Path', icon: 'path', group: 'Learn' },
   { id: 'practice', label: 'Practice', icon: 'practice', group: 'Learn' },
+  { id: 'speaking', label: 'Speaking Studio', icon: 'mic', group: 'Learn' },
   { id: 'conversation', label: 'Conversation', icon: 'chat', group: 'Learn' },
   { id: 'immersion', label: 'Immersion', icon: 'book', group: 'Learn' },
   { id: 'advanced', label: 'Advanced Lab (B2→C2)', icon: 'spark', group: 'Learn' },

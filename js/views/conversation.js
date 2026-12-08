@@ -25,6 +25,7 @@ export default function conversation(el) {
     el.innerHTML = html`<div class="page">
       <div class="page-head"><div><h1>Conversation</h1><p>Practise real exchanges by text or voice. Guided scenarios use verified model answers; open conversation uses the optional AI partner.</p></div></div>
       <div class="card" style="margin-bottom:18px"><div class="field"><label>Correction style</label><div class="seg">${CORR.map(([k, l]) => html`<button data-corr="${k}" aria-pressed="${k === corr}">${l}</button>`)}</div></div></div>
+      ${course.framework !== 'textual' ? html`<a class="card row" href="#/speaking/${course.id}" style="margin-bottom:18px;text-decoration:none;color:inherit">${icon('mic')}<div><strong>Speaking Studio</strong><div class="small muted">Interviews, live dialogues and timed talks. No AI needed.</div></div><span class="spacer"></span>${icon('arrow')}</a>` : ''}
       <h2 style="margin-bottom:12px">Guided scenarios <span class="tag verified">Verified content</span></h2>
       ${course.scenarios.length ? html`<div class="grid auto">${course.scenarios.map(sc => html`<button class="lang-card" style="--hue:${course.hue};text-align:left;cursor:pointer;font:inherit" data-sc="${sc.id}"><span class="tag">${sc.level}</span><h3>${sc.title}</h3><div class="meta">${sc.setting}</div><div class="meta">Goal: ${sc.goal}</div></button>`)}</div>`
         : html`<p class="muted">No guided scenarios have been authored for ${course.name} yet.</p>`}
@@ -110,6 +111,21 @@ function aiChat(el, course, topic, corr) {
   const lvl = levelLabel(course, overall(s.courses[course.id]?.skills || {}, course.framework).est || 1);
   const msgs = [];
   const t0 = Date.now();
+  const canVoice = hasSR(course) && hasTTS(course);
+  let voice = false, hearing = false;
+  const onScreen = () => location.hash.startsWith('#/conversation') && el.querySelector('#voice')?.dataset.k === String(t0);
+  // Hands-free: the partner speaks, then the app listens and sends what it heard. Two silent turns end it.
+  async function listen(quiet = 0) {
+    if (!voice || hearing || !onScreen()) return;
+    hearing = true; const st = el.querySelector('#voice'); st.textContent = 'Listening…';
+    let heard = '', fail = '';
+    try { heard = (await recognize(course, { timeout: 20000 })).transcript.trim(); } catch (err) { if (!/no-speech/.test(err.message)) fail = err.message; }
+    hearing = false;
+    if (!voice || !onScreen()) return;
+    if (heard) return turn(heard);
+    if (fail || quiet >= 1) { voice = false; draw(); el.querySelector('#voice').textContent = fail || 'Voice conversation paused: nothing was heard.'; return; }
+    listen(quiet + 1);
+  }
   const sys = systemPrompt({ course, levelLabel: lvl, mode: 'native', extra: [
     `You are role-playing a conversation partner in this scenario: “${topic}”. Stay in character and speak ${course.name} (${course.variety}).`,
     `Adapt vocabulary, grammar, sentence length and complexity to a ${lvl} learner. Keep each turn short (1–3 sentences) and end with something the learner can respond to.`,
@@ -125,7 +141,7 @@ function aiChat(el, course, topic, corr) {
       <div class="chat card" style="margin-top:14px;min-height:260px" id="chat">${msgs.map(m => m.role === 'user' ? html`<div class="msg me" dir="auto">${m.content}</div>` : renderBot(m.content))}${busy ? html`<div class="msg bot">…</div>` : ''}
         ${!msgs.length && !busy ? html`<p class="muted small">Say hello to begin — or press “Let them start”.</p>` : ''}</div>
       <form id="f" class="row nowrap" style="margin-top:12px"><input class="input" id="in" dir="auto" lang="${course.bcp47}" placeholder="Write in ${course.name}…" ${busy ? 'disabled' : ''}>${hasSR(course) ? html`<button type="button" class="btn icon" data-a="mic">${icon('mic')}</button>` : ''}<button class="btn primary" ${busy ? 'disabled' : ''}>Send</button></form>
-      <div class="row" style="margin-top:10px">${!msgs.length ? html`<button class="btn sm" data-a="start">Let them start</button>` : ''}<span class="spacer"></span>${msgs.length >= 2 ? html`<button class="btn sm" data-a="end">End & get report</button>` : ''}</div>
+      <div class="row" style="margin-top:10px">${!msgs.length ? html`<button class="btn sm" data-a="start">Let them start</button>` : ''}${canVoice ? html`<button class="btn sm" data-a="voice" aria-pressed="${voice}" ${busy ? 'disabled' : ''}>${icon('mic', 16)} ${voice ? 'Stop voice conversation' : 'Voice conversation'}</button>` : ''}<span id="voice" data-k="${t0}" class="tiny faint" role="status"></span><span class="spacer"></span>${msgs.length >= 2 ? html`<button class="btn sm" data-a="end">End & get report</button>` : ''}</div>
       <div id="report"></div></div>`;
     el.querySelector('#chat').lastElementChild?.scrollIntoView({ block: 'nearest' });
     el.querySelector('#f').onsubmit = e => { e.preventDefault(); const v = el.querySelector('#in').value.trim(); if (v) turn(v); };
@@ -145,13 +161,16 @@ function aiChat(el, course, topic, corr) {
       if (!msgs.length) msgs.push({ role: 'user', content: '(Start the conversation in character.)' });
       msgs.push({ role: 'assistant', content: r.text });
       const main = r.text.split('\n').filter(l => !/^(✎|EN:)/.test(l.trim())).join(' ');
-      if (hasTTS(course)) speak(main, course);
-    } catch (err) { msgs.push({ role: 'assistant', content: `⚠️ ${err.message}` }); }
+      draw();
+      if (hasTTS(course) && onScreen()) { await speak(main, course); listen(); }
+      return;
+    } catch (err) { voice = false; msgs.push({ role: 'assistant', content: `⚠️ ${err.message}` }); }
     draw();
   }
   el.onclick = async e => {
     const b = e.target.closest('[data-a],[data-say]'); if (!b) return;
     if (b.dataset.say) speak(b.dataset.say, course);
+    if (b.dataset.a === 'voice') { voice = !voice; if (!voice) { try { speechSynthesis.cancel(); } catch { /* none */ } } draw(); if (voice) { if (msgs.length) listen(); else turn(null); } }
     if (b.dataset.a === 'start') turn(null);
     if (b.dataset.a === 'mic') { try { const r = await recognize(course); el.querySelector('#in').value = r.transcript; } catch { /* */ } }
     if (b.dataset.a === 'end') {

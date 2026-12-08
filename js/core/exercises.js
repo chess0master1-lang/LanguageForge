@@ -13,6 +13,7 @@ export const TYPES = {
   sayit: { label: 'Speaking: say it from English', skill: 'speaking' },
   respond: { label: 'Speaking: reply out loud', skill: 'speaking' },
   talk: { label: 'Speaking: talk for a minute', skill: 'speaking' },
+  question: { label: 'Speaking: answer a question', skill: 'speaking' },
   recall: { label: 'Recall (English → target)', skill: 'vocabulary' },
   recognize: { label: 'Recognition (target → English)', skill: 'vocabulary' },
   choose: { label: 'Meaning choice', skill: 'vocabulary' },
