@@ -9,6 +9,7 @@ import { createRunner } from '../ui/runner.js';
 import { recorder } from '../ui/record.js';
 import { loadGenerated } from '../data/packs.js';
 import { explainWord, meaningOf, entryOf, wordSources } from '../core/own.js';
+import { CYRILLIC, cyrillicOf } from '../core/cyrillic.js';
 import { latinOf } from '../core/forms.js';
 
 export default function immersion(el, [courseId, kind, id]) {
@@ -78,17 +79,17 @@ function reader(el, course, kind, id) {
   const t0 = Date.now();
   const rows = kind === 'text' ? item.paras.map(([t, g]) => ({ t, g })) : item.lines.map(([sp, t, g]) => ({ sp, t, g }));
   const tts = hasTTS(course);
-  const known = w => { const v = lookupWord(course, w); return v && S().cards[cardId(course.id, 'v', v.id)]; };
-  let showTr = false;
+  const known = w => { const v = entryOf(course, w); return v && S().cards[cardId(course.id, 'v', v.id)]; };
+  let showTr = false, cyr = false; const shown = t => (cyr ? cyrillicOf(t) : t);
   const draw = () => {
     el.innerHTML = html`<div class="page narrow">
       <a class="btn ghost sm" href="#/immersion">${icon('back', 16)} Immersion</a>
       <div class="row" style="margin-top:12px"><span class="tag">${item.level}</span><span class="tag">${kind === 'text' ? item.kind : 'Dialogue'}</span></div>
       <h1 style="margin:8px 0 4px">${item.title}</h1><p class="tiny faint">${item.source || 'Original (LanguageForge)'} · ${item.license || 'Original work'}</p>
       <div class="row" style="margin:14px 0">${tts ? html`<button class="btn sm" data-a="all">${icon('play', 16)} Read aloud</button>` : html`<span class="tiny faint">No ${course.name} voice on this device.</span>`}
-        <button class="btn sm" data-a="tr">${showTr ? 'Hide' : 'Show'} translations</button><span class="tiny faint">Tap a word. Dotted = already in your reviews.</span></div>
+        <button class="btn sm" data-a="tr">${showTr ? 'Hide' : 'Show'} translations</button>${CYRILLIC.includes(course.id) ? html`<button class="btn sm" data-a="cyr" aria-pressed="${cyr}">${cyr ? 'Latin letters' : 'Cyrillic letters'}</button>` : ''}<span class="tiny faint">Tap a word. Dotted = already in your reviews.</span></div>
       <article class="reader card" dir="${course.dir}" lang="${course.bcp47}">
-        ${rows.map((r, i) => html`<p>${r.sp ? html`<strong>${r.sp}: </strong>` : ''}<span class="${`script-${course.script}`}">${tokens(r.t).map(tok => /^\s+$/.test(tok) || /^[.,!?;:¡¿«»"“”()·،؛؟]+$/u.test(tok) ? tok : html`<span class="w ${known(tok) ? 'known' : ''}" data-w="${tok}" tabindex="0">${tok}</span>`)}</span>
+        ${rows.map((r, i) => html`<p>${r.sp ? html`<strong>${shown(r.sp)}: </strong>` : ''}<span class="${`script-${course.script}`}">${tokens(shown(r.t)).map(tok => /^\s+$/.test(tok) || /^[.,!?;:¡¿«»"“”()·،؛؟]+$/u.test(tok) ? tok : html`<span class="w ${known(tok) ? 'known' : ''}" data-w="${tok}" tabindex="0">${tok}</span>`)}</span>
           ${tts ? html` <button class="btn ghost icon sm" data-line="${i}" aria-label="Play line">${icon('volume', 16)}</button>` : ''}</p>${showTr ? html`<span class="tr" dir="ltr">${r.g}</span>` : ''}`)}
       </article>
       ${item.qs?.length ? html`<div class="row" style="margin-top:16px"><span class="spacer"></span><button class="btn primary lg" data-a="quiz">Check comprehension ${icon('arrow')}</button></div>` : ''}
@@ -99,6 +100,7 @@ function reader(el, course, kind, id) {
     const ln = e.target.closest('[data-line]'); if (ln) return speak(rows[Number(ln.dataset.line)].t, course);
     const a = e.target.closest('[data-a]')?.dataset.a;
     if (a === 'tr') { showTr = !showTr; draw(); }
+    if (a === 'cyr') { cyr = !cyr; draw(); }
     if (a === 'all') (async () => { for (const r of rows) if (!(await speak(r.t, course, { rate: 0.92 }))) break; })();
     if (a === 'quiz') {
       store.update(s => { ensureCourse(s, course.id); addStudyTime(s, course.id, (Date.now() - t0) / 60000); s.courses[course.id].seen[item.id] = (s.courses[course.id].seen[item.id] || 0) + 1; });

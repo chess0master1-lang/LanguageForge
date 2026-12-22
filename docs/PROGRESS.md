@@ -4,6 +4,11 @@ _Last updated: 2026-12-03_
 
 This document records what is built, what is verified, what is limited, and what comes next. It is deliberately candid: nothing listed as "done" is a placeholder.
 
+## 2026-12-22 — Serbian: reading Cyrillic (0.10.1237)
+
+- `#/cyrillic/sr`: 30 letters in five steps, words made only of letters already met, then whole sentences; the texts in Immersion switch between Latin and Cyrillic letters (js/core/cyrillic.js).
+- The conversion was measured on the course's original Cyrillic passages and texts: 2 of 16,798 different words came out otherwise, both Roman numerals. The step words are chosen by letters and level only.
+
 ## 2026-12-22 — Free writing is checked without AI (0.10.1236)
 
 - After a free text: words and sentences against the task's range, sentences without a capital, words written twice, and words that look misspelled with the word probably meant; "Improve my text" opens the same text again and the next check says what changed (js/core/writing.js).

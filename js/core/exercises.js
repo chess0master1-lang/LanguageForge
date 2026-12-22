@@ -37,6 +37,7 @@ export const TYPES = {
   freewrite: { label: 'Free writing', skill: 'writing' },
   picture: { label: 'Picture description', skill: 'writing' },
   trace: { label: 'Handwriting', skill: 'script' },
+  cyrillic: { label: 'Reading Cyrillic', skill: 'script' },
   letterhear: { label: 'Script: hear and find', skill: 'script' },
   spell: { label: 'Spelling', skill: 'script' },
 };

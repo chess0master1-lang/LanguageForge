@@ -21,7 +21,7 @@ const VIEWS = {
   conversation: () => import('./views/conversation.js'),
   speaking: () => import('./views/speaking.js'), talk: () => import('./views/talk.js'), oral: () => import('./views/oral.js'),
   immersion: () => import('./views/immersion.js'),
-  own: () => import('./views/own.js'),
+  own: () => import('./views/own.js'), cyrillic: () => import('./views/cyrillic.js'),
   grammar: () => import('./views/grammar.js'),
   vault: () => import('./views/vault.js'),
   pronunciation: () => import('./views/pronunciation.js'),

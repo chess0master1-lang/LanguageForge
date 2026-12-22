@@ -18,6 +18,7 @@ Two AI assistants work on LanguageForge at the same time. To avoid overwriting e
 
 ## Requests across areas
 
+- **Claude, 22 Dec (0.10.1237), UI files changed:** js/views/cyrillic.js (new, route `cyrillic` in js/main.js), course.js (link card for Serbian), immersion.js (Latin/Cyrillic button in texts), css/app.css (`.cy-table`).
 - **Claude, 22 Dec (0.10.1236), UI files changed:** js/ui/runner.js (free writing: checks from js/core/writing.js in `#wr`, “Improve my text”), css/app.css (`.wr-list`).
 - **Claude, 22 Dec (0.10.1233), UI files changed:** analytics.js (table “Shown, not estimated”), course.js, exam.js, today.js, welcome.js (goal chips), js/ui/runner.js (“Can’t listen now” on multiple-choice listening and recorded passages), css/app.css (`.skill-ticks`), js/lib/dom.js (true and false are written out in `aria-…` attributes).
 - **Claude, 22 Dec (0.10.1232), UI files changed:** runner.js (handwriting pad), lesson.js (sound pair intro, redirects with location.replace, `wordsMet`), talk.js (unit conversations, Next link), course.js (goal chips), add.js, practice.js, pronunciation.js, conversation.js (partner level, kept conversations and corrections), tutor-panel.js (kept chat, facts), main.js (a link to the open page starts it afresh). tests/lessons.test.mjs now skips `talk` steps as it already skipped `audio`: both open their own screen and have no exercise blocks; talk steps are tested in tests/goals.test.mjs instead.
