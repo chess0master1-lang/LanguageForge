@@ -9,13 +9,14 @@ docs/BLOCKERS.md. Nothing here lowers an audit standard or claims a learner reac
 Full list with fixes: docs/COMPARISON.md, "Feature matrix, audit of 22 December 2026". High-impact gaps still open, in order:
 
 - [x] Explain my answer: examples, other accepted answers and a follow-up exercise, for every course; words in the feedback open on tap.
-- [ ] Tap a word in the question itself; dictionary fallback for forms the course lacks (data/dict is English to language, so it needs a reverse index).
+- [x] Tap a word in the question itself (counts as a hint); dictionary fallback for words the course lacks.
 - [x] Say-it-from-memory stack at the end of vocabulary lessons.
 - [ ] Pronunciation pairs and conversations as steps of the unit.
 - [x] Each word tracked apart for reading, recall, spelling, listening and saying; exercise chosen by the weakest (js/core/facets.js).
 - [x] One explained next step on Today; memory check of words not seen for 7, 30 or 90 days (js/core/next.js).
 - [ ] Goals that change words, scenarios and order; proven level beside the estimate.
-- [ ] Own articles, books, subtitles and audio in Immersion, tap to review.
+- [x] Own articles, books, subtitles and audio (`#/own/<course>`, js/core/own.js), tap to review.
+- [ ] Own material: EPUB and PDF, words of a text as a review set, inflected forms found through their base word.
 - [x] Connect a model on the learner's own PC (tried with qwen3.5:9b through Ollama: 3 to 4 s an answer).
 - [ ] A tutor that remembers past conversations; conversation levels and saved corrections.
 - [ ] Letters: writing and hearing them; feedback on free writing without AI.

@@ -95,6 +95,8 @@ export function createRunner(el, o) {
   const promptHTML = e => {
     if (e.prompt == null) return '';
     const cls = `ex-prompt ${e.big ? 'big' : ''}`;
+    // A word of the question opens its entry, which counts as a hint. Not in tests, and not when that word is the question.
+    if (e.promptTl && e.type !== 'letter' && !isTest(e) && !/_{2,}|—/.test(e.prompt) && sentTokens(course, e.prompt).length >= 3) return html`<div class="${cls}">${tappable(e.prompt)}</div>`;
     return e.promptTl ? html`<div class="${cls}">${tl(e.prompt, course)}</div>` : html`<div class="${cls}">${e.prompt}</div>`;
   };
 
@@ -200,7 +202,9 @@ export function createRunner(el, o) {
   const selfButtons = () => html`<button class="btn sm" data-self="1">Couldn’t</button><button class="btn sm" data-self="2">Hard</button><button class="btn sm" data-self="3">Good</button><button class="btn sm" data-self="4">Easy</button>`;
 
   function wire() {
-    const openWord = async w => { const { wordSheet } = await import('../views/immersion.js'); wordSheet(course, w.dataset.w); };
+    const openWord = async w => {
+      if (!answered && w.closest('.ex-prompt')) hinted = true;
+      const { wordSheet } = await import('../views/immersion.js'); wordSheet(course, w.dataset.w); };
     el.onclick = async e => {
       const w = e.target.closest('[data-w]'); if (w) return openWord(w);
       const t = e.target.closest('button');

@@ -4,6 +4,12 @@ _Last updated: 2026-12-03_
 
 This document records what is built, what is verified, what is limited, and what comes next. It is deliberately candid: nothing listed as "done" is a placeholder.
 
+## 2026-12-22 — Your own texts; words in questions open on tap
+
+- `#/own/<course>`: paste or open text, .srt or .vtt, optionally with sound; subtitles play line by line; share of learned words per page. Kept in IndexedDB on the device, not in the backup.
+- Words the course lacks are looked up backwards in the bundled dictionary (exact spelling). In a question a tapped word counts as a hint; tests have none.
+- First real job of the local models: qwen3.5:9b on German beginner sentences. Of the first 11 flags one was a real flaw. See docs/LOCAL_WORKFORCE.md before using flags.
+
 ## 2026-12-22 — Local workforce, five strengths per word, one next step, memory checks
 
 - The owner authorised the local models for development. AI Command Center stays the orchestrator (coding tasks: its own queue); scripts/local/workforce.py adds only bulk language data on top of its scheduler: resumable queue, strict answer check, quarantine, pause/resume/stop, no start while another program uses the graphics card or another model is loaded. How to use it and measured results: docs/LOCAL_WORKFORCE.md.

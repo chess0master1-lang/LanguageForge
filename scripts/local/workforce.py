@@ -54,7 +54,7 @@ def bench_items(code, n):
     rnd = random.Random(f"bench-{code}")
     rows = [r for r in pack(code)["s"] if len(r) > 2 and len(r[2]) > 1 and 3 <= len(words(r[2][1])) <= 16]
     rnd.shuffle(rows)
-    pool, out = [(words(r[2][0]), r) for r in rows[:4000]], []
+    pool, out = [(words(r[2][0]), {plain(x) for x in r[2]}, r) for r in rows[:4000]], []
     for r in rows:
         if len(out) >= n:
             break
@@ -62,11 +62,9 @@ def bench_items(code, n):
             out.append({"t": r[1], "en": r[2][1], "gold": True}); continue
         mine, own = words(r[2][0]), {plain(x) for x in r[2]}
         best, score = None, 0
-        for w, o in pool:
-            if o[1] == r[1] or own & {plain(x) for x in o[2]}:
-                continue
+        for w, all_en, o in pool:
             j = len(mine & w) / len(mine | w)
-            if score < j < 1:
+            if score < j < 1 and o[1] != r[1] and not own & all_en:
                 best, score = o, j
         if best and score >= 0.34:
             out.append({"t": r[1], "en": best[2][0], "gold": False})

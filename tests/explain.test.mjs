@@ -62,3 +62,13 @@ test('a model on the learner’s computer: lists models, answers, hides reasonin
   assert.equal(pcBase('http://x:1/v1/'), 'http://x:1');
   assert.ok(!aiReady({ enabled: true, provider: 'pc', pcUrl: 'http://x' }) && aiReady({ enabled: true, provider: 'pc', pcUrl: 'http://x', pcModel: 'm' }));
 });
+
+test('the dictionary is read backwards for words the course lacks, by exact spelling only', async () => {
+  const { lookupReverse } = await import('../js/data/packs.js'), { readFileSync } = await import('node:fs');
+  const small = { en: { house: [['Haus', 'noun', 'building', '']], home: [['Haus', 'noun', '', '']], out: [['aus', 'adv', '', '']] } };
+  assert.deepEqual(lookupReverse(small, 'haus').map(x => x.en), ['house', 'home']);
+  assert.deepEqual(lookupReverse(small, 'Häus'), []); assert.deepEqual(lookupReverse(null, 'x'), []);
+  const de = JSON.parse(readFileSync(new URL('../data/dict/de.json', import.meta.url), 'utf8')), t0 = performance.now();
+  assert.ok(lookupReverse(de, 'Spiegel').some(x => /^mirror$/i.test(x.en)));
+  assert.ok(performance.now() - t0 < 1500, 'the index is built fast enough for a tap');
+});

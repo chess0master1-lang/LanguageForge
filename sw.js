@@ -1,18 +1,18 @@
 // LanguageForge service worker — offline-first.
 // Bump VERSION whenever app files change so clients pick up the new build.
-const VERSION = 'lf-v0.10.1230';
+const VERSION = 'lf-v0.10.1231';
 const PRECACHE = [
   './', 'index.html', 'manifest.webmanifest', 'css/app.css',
   'assets/icon.svg', 'assets/icon-192.png', 'assets/icon-512.png', 'assets/apple-touch-icon.png',
   'js/main.js', 'js/app.js', 'js/lib/dom.js',
-  'js/core/checker.js', 'js/core/facets.js', 'js/core/next.js', 'js/core/gunzip.js', 'js/core/forms.js', 'js/core/exam.js', 'js/core/streak.js', 'js/core/curriculum.js', 'js/core/diagnostic.js', 'js/core/exercises.js', 'js/core/fsrs.js', 'js/core/grading.js', 'js/core/learner.js',
+  'js/core/checker.js', 'js/core/facets.js', 'js/core/next.js', 'js/core/own.js', 'js/core/gunzip.js', 'js/core/forms.js', 'js/core/exam.js', 'js/core/streak.js', 'js/core/curriculum.js', 'js/core/diagnostic.js', 'js/core/exercises.js', 'js/core/fsrs.js', 'js/core/grading.js', 'js/core/learner.js',
   'js/core/session.js', 'js/core/lessons.js', 'js/core/mistakes.js', 'js/core/feedback.js', 'js/core/report.js', 'js/core/social.js', 'js/core/audio.js', 'js/core/speech.js', 'js/core/speaking.js', 'js/core/voice.js', 'js/core/store.js', 'js/core/offline.js', 'js/core/tutor.js', 'js/core/localai.js',
   'js/data/catalog.js', 'js/data/skill-path.js', 'js/data/comparisons.js', 'js/data/science.js', 'js/data/scripts.js', 'js/data/alphabets.js', 'js/data/han.js',
   'js/data/courses/_make.js', 'js/data/courses/registry.js', 'js/data/courses/parts.js', 
   'js/data/cando.js', 'js/data/pack-index.js', 'js/data/glotto.js', 'js/data/wiki-stats.js', 'js/data/packs.js', 'js/data/culture.js', 'js/data/prosody.js', 'js/core/web.js', 'js/views/advanced.js', 'js/views/library.js', 'js/views/selfassess.js',
   'js/ui/charts.js', 'js/ui/record.js', 'js/ui/runner.js', 'js/ui/trace.js', 'js/ui/tutor-panel.js',
   'js/views/achievements.js', 'js/views/add.js', 'js/views/analytics.js', 'js/views/assess.js', 'js/views/compare.js', 'js/views/conversation.js', 'js/views/speaking.js', 'js/views/talk.js', 'js/views/oral.js', 'js/core/talk.js', 'js/data/oral.js',
-  'js/views/grammar.js', 'js/views/immersion.js', 'js/views/languages.js', 'js/views/lesson.js', 'js/views/path.js', 'js/views/course.js', 'js/views/social.js', 'js/views/audio.js', 'js/views/practice.js',
+  'js/views/grammar.js', 'js/views/immersion.js', 'js/views/own.js', 'js/views/languages.js', 'js/views/lesson.js', 'js/views/path.js', 'js/views/course.js', 'js/views/social.js', 'js/views/audio.js', 'js/views/practice.js',
   'js/views/pronunciation.js', 'js/views/science.js', 'js/views/status.js', 'js/views/exam.js', 'js/views/settings.js', 'js/views/today.js', 'js/views/vault.js', 'js/views/welcome.js',
 ];
 const FONT_CACHE = 'lf-fonts', DATA_CACHE = 'lf-packs';   // both outlive a version: course data stays available offline after an update

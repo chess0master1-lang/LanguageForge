@@ -7,7 +7,7 @@ import { cardId, addStudyTime, ensureCourse } from '../core/learner.js';
 import { comprehensionExercises } from '../core/exercises.js';
 import { createRunner } from '../ui/runner.js';
 import { recorder } from '../ui/record.js';
-import { loadGenerated } from '../data/packs.js';
+import { loadGenerated, loadDict, lookupReverse } from '../data/packs.js';
 
 export default function immersion(el, [courseId, kind, id]) {
   const course = COURSES[courseId] || activeCourse();
@@ -22,6 +22,7 @@ export default function immersion(el, [courseId, kind, id]) {
     <div class="card" style="margin-bottom:18px"><div class="setting"><div class="txt"><strong>Progressive interface immersion</strong><small>Gradually replaces navigation and buttons with ${course.name}${course.ui && Object.keys(course.ui).length ? '' : ' (no interface translation authored for this language yet)'}.</small></div>
       <div class="seg">${['Off', 'Navigation', '+ Buttons', 'Maximum'].map((l, i) => html`<button data-imm="${i}" aria-pressed="${imm === i}">${l}</button>`)}</div></div></div>
     ${course.vocab.some(v => v.sentence) ? html`<h2 style="margin:6px 0 12px">Real sentences by level <span class="tag verified">Tatoeba</span></h2><div class="grid auto" style="margin-bottom:22px">${['A1', 'A2', 'B1', 'B2', 'C1'].map(b => { const n = course.vocab.filter(v => v.sentence && v.lvl === b).length; return n ? html`<a class="lang-card" style="--hue:${course.hue};min-height:120px" href="#/immersion/${course.id}/band/${b}"><span class="tag">${b}</span><h3>Read ${b} sentences</h3><div class="meta">${n} human-translated sentences · ${course.vocab.filter(v => v.sentence && v.lvl === b && v.audio).length} with native audio</div></a>` : ''; })}</div>` : ''}
+    <a class="card row nowrap" href="#/own/${course.id}" style="margin-bottom:18px;text-decoration:none;color:inherit">${icon('plus')}<div><strong>My own texts</strong><div class="small muted">Add an article, a book or subtitles with sound. Tap any word.</div></div><span class="spacer"></span>${icon('arrow')}</a>
     <div id="lit"></div>
     <div class="callout" style="margin-bottom:18px">${icon('spark')}<div>Ready for authentic text? The <a href="#/advanced/${course.id}">Advanced Lab</a> opens real Wikipedia articles in ${course.name} with tap-to-define.</div></div>
     ${items.length ? html`<div class="grid auto">${items.map(t => html`<a class="lang-card" style="--hue:${course.hue}" href="#/immersion/${course.id}/${t.k}/${t.id}">
@@ -127,9 +128,16 @@ export function wordSheet(course, word, onChange) {
       <span class="tag verified" style="margin-top:12px">Course glossary</span>
       <div class="row" style="margin-top:16px">${hasTTS(course) ? html`<button class="btn" data-a="say">${icon('volume')} Pronounce</button>` : ''}
         <button class="btn primary" data-a="save" ${saved ? 'disabled' : ''}>${saved ? 'In your reviews' : 'Save to reviews'}</button></div>`
-    : html`<p class="muted">This form isn’t in the verified glossary yet. LanguageForge won’t guess a translation.</p>
+    : html`<div id="cw-dict"><p class="muted">Looking in the dictionary…</p></div>
       <form id="cw" class="stack" style="margin-top:10px"><div class="field"><label>Add it to your personal vault with your own meaning</label><input class="input" id="cw-g" placeholder="Meaning (from a dictionary you trust)"></div><button class="btn">Save personal entry</button></form>
       <p class="tiny faint" style="margin-top:8px">Try the tutor’s reference search or a dictionary such as ${course.sources[0]?.title || 'a standard dictionary'}.</p>`}`.toString(), { label: 'Word details' });
+  const box = el.querySelector('#cw-dict');
+  if (box) loadDict(course.dictId || course.id).then(dict => {
+    const hits = lookupReverse(dict, word), inp = el.querySelector('#cw-g');
+    if (hits.length && inp && !inp.value) inp.value = [...new Set(hits.map(h => h.en))].slice(0, 3).join('; ');
+    box.innerHTML = (hits.length ? html`<ul class="small" style="padding-left:18px">${hits.map(h => html`<li><strong>${h.en}</strong> <span class="faint">${[h.pos, h.sense].filter(Boolean).join(' · ')}</span></li>`)}</ul><p class="tiny faint">${dict.source} · ${dict.license}</p>`
+      : html`<p class="muted">This form is in neither the course glossary nor the dictionary. LanguageForge won’t guess a translation.</p>`).toString();
+  });
   el.querySelector('[data-a=say]')?.addEventListener('click', () => speak(v.t, course));
   el.querySelector('[data-a=save]')?.addEventListener('click', () => { store.update(s => { s.cards[id] = { ...newCard(), courseId: course.id, kind: 'v', ref: v.id, saved: true }; }); close(); onChange?.(); });
   el.querySelector('#cw')?.addEventListener('submit', e => { e.preventDefault(); const g = el.querySelector('#cw-g').value.trim(); if (!g) return; store.update(s => { const k = `${course.id}:words`; (s.custom[k] = s.custom[k] || []).push({ t: word, g, added: Date.now() }); }); close(); });

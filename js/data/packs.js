@@ -205,6 +205,19 @@ export function lookupEnglish(dict, q, max = 12) {
   const hits = [k in dict.en ? k : null, ...keys.filter(x => x !== k && x.startsWith(k)).sort((a, b) => a.length - b.length)].filter(Boolean);
   return hits.slice(0, max).map(en => ({ en, rows: dict.en[en] }));
 }
+/** Word in the language → [{ en, pos, sense, rom }] from the same dictionary, by exact spelling (capitals aside). */
+const reverseCache = new WeakMap();
+export function lookupReverse(dict, word, max = 8) {
+  if (!dict?.en || !word) return [];
+  const key = s => String(s || '').toLowerCase().normalize('NFC').trim();
+  let m = reverseCache.get(dict);
+  if (!m) {
+    m = new Map();
+    for (const [en, rows] of Object.entries(dict.en)) for (const [w, pos, sense, rom] of rows) { const k = key(w); if (!m.has(k)) m.set(k, []); m.get(k).push({ en, pos: pos || '', sense: sense || '', rom: rom || '' }); }
+    reverseCache.set(dict, m);
+  }
+  return (m.get(key(word)) || []).slice(0, max);
+}
 /** Word in the language → the course's own entries (authored and core words), exact and accent-insensitive first. */
 export function lookupTarget(course, q, max = 20) {
   const k = fold(q);

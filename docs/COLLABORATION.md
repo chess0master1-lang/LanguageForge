@@ -133,3 +133,4 @@ js/main.js clears the handlers a view put on <main>, shows a retry card when a c
 js/ui/runner.js: `exam: true` or `ex.test`/`ex.diag` means no Ask, hints or second tries; `stop()` ends recording and sound, so views must return it as cleanup. index.html holds the loading and failure message (#boot).
 js/ui/runner.js also: Explain panel, `[data-w]` words, `ex.stack` (say from memory), `ex.follow` (outside count and score). js/views/settings.js: AI source `pc` (`ai.pcUrl`, `ai.pcModel`). js/views/conversation.js: text.
 js/views/today.js: `nextStep` (js/core/next.js) replaces the next-lesson link. js/views/lesson.js: mode `memory`. js/views/vault.js: strengths of a word. js/views/analytics.js: memory checks.
+New page js/views/own.js (route `own`); js/views/immersion.js links to it and its word sheet uses the dictionary; js/ui/runner.js: words of the question open on tap.
