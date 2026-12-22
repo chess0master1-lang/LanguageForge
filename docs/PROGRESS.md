@@ -4,6 +4,13 @@ _Last updated: 2026-12-03_
 
 This document records what is built, what is verified, what is limited, and what comes next. It is deliberately candid: nothing listed as "done" is a placeholder.
 
+## 2026-12-22 — Free writing is checked without AI (0.10.1236)
+
+- After a free text: words and sentences against the task's range, sentences without a capital, words written twice, and words that look misspelled with the word probably meant; "Improve my text" opens the same text again and the next check says what changed (js/core/writing.js).
+- A word is questioned only when no source knows it and a common course word is one letter or its marks away. Known words: data/words (32 languages, 9 MB, Bloom filters built from Wiktionary forms and FrequencyWords by scripts/vocab/build_words.mjs).
+- Measured with `scripts/report/spelling.mjs` on the reading passages, with those passages and their sentences taken out of the lists: mean 0.26 false alarms per 1,000 correct words; 83 % of single slips questioned, 79 % with the right word; of 325 typing errors real people made, 189 corrected as an editor did. Languages over 1.0 per 1,000 (18 of 50 with a list) get no spelling check, and the app says so.
+- Not checked: grammar, word choice, style. The self-rating stays.
+
 ## 2026-12-22 — Own texts: books, base words, word sets; Serbian and Uzbek in one script (0.10.1235)
 
 - My texts opens EPUB books on the device (js/core/epub.js; copy-protected ones are refused, not opened), and "New words on this page" makes a review set with the sentence each word stood in.

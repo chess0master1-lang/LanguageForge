@@ -27,7 +27,8 @@ Full list with fixes: docs/COMPARISON.md, "Feature matrix, audit of 22 December 
 - [x] Connect a model on the learner's own PC (tried with qwen3.5:9b through Ollama: 3 to 4 s an answer).
 - [x] A tutor that remembers past conversations; conversation levels and saved corrections (js/core/memory.js).
 - [x] Letters: tracing them, hearing a word's first letter, building words from known letters.
-- [ ] Stroke order; feedback on free writing without AI. Sound pairs for Hebrew and Persian need better transcriptions (too few match the accent taught).
+- [x] Feedback on free writing without AI: length, sentences, spelling in 32 languages (0.10.1236). Open: grammar patterns; spelling for the other languages needs larger word lists.
+- [ ] Stroke order. Sound pairs for Hebrew and Persian need better transcriptions (too few match the accent taught).
 
 ## 0. A0–C1 completion across all skills (owner's directive, 2 December night: top priority)
 

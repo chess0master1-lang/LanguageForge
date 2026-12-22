@@ -243,6 +243,7 @@ export function createRunner(el, o) {
       if (act === 'record') doRecord(t);
       if (act === 'ai-feedback') aiFeedback(t);
       if (act === 'ai-model') aiModel(t);
+      if (act === 'redraft') redraft();
       if (act === 'play-target') { if (ex.audioUrl) play(1); else if (ex.nativeUrl) new Audio(ex.nativeUrl).play().catch(() => speak(ex.audioAfter || ex.answer?.[0], course)); else speak(ex.audioAfter || ex.audio || ex.answer?.[0], course); }
     };
     const inp = el.querySelector('#ans');
@@ -326,24 +327,41 @@ export function createRunner(el, o) {
     submit({ ...r, given });
   }
 
-  function checkLong() {
-    const text = el.querySelector('#ans').value.trim();
-    if (!text) return;
+  async function checkLong() {
+    const text = el.querySelector('#ans').value.trim(), at = ex;
+    if (!text || answered) return;
+    answered = true;
+    const W = await import('../core/writing.js'); if (ex !== at) return;
     current.given = text;
-    const words = text.split(/\s+/).filter(Boolean).length;
+    const { words, sentences, small, doubled } = W.mechanics(course, text), [lo, hi] = ex.words || [];
     const used = usedTargets(text, ex.targets || [], s => normalize(s, course.script));
     const ai = S().ai;
-    answered = true;
     el.querySelector('#ans').readOnly = true;
     el.querySelector('#fb').innerHTML = html`<div class="feedback meh"><div class="body">
-      <strong>${words} words.</strong> ${used.length ? html`Target words used: ${used.filter(u => u.used).length}/${used.length} ${used.map(u => html`<span class="tag ${u.used ? 'verified' : ''}">${u.v.t}</span>`)}` : ''}
+      <strong>${words} word${words === 1 ? '' : 's'}, ${sentences} sentence${sentences === 1 ? '' : 's'}.</strong> ${lo && words < lo ? `The task asks for at least ${lo} words.` : hi && words > hi * 1.2 ? `The task asks for no more than ${hi} words.` : ''} ${used.length ? html`Target words used: ${used.filter(u => u.used).length}/${used.length} ${used.map(u => html`<span class="tag ${u.used ? 'verified' : ''}">${u.v.t}</span>`)}` : ''}
+      <div id="wr" aria-live="polite"></div>
       ${ex.rubric ? html`<details style="margin-top:8px"><summary>${ex.rubricLabel || 'C2 checklist'}: did your text do this?</summary><ul style="margin:6px 0 0;padding-left:18px">${ex.rubric.map(x => html`<li>${x}</li>`)}</ul></details>` : ''}
       ${ex.model ? html`<details style="margin-top:8px"><summary>Model answer (one good version, not the only one)</summary><p lang="${course.bcp47}" dir="${course.dir}" style="margin:6px 0">${ex.model[0]}</p>${ex.model[1] ? html`<p class="small muted">${ex.model[1]}</p>` : ''}</details>` : ''}
-      <p class="small" style="margin-top:8px">Free writing can’t be auto-graded reliably from fixed answers. ${aiReady(ai) ? 'Get AI feedback below (clearly labelled), or compare with your own knowledge and rate yourself.' : 'Rate yourself honestly — or enable the optional AI tutor in Settings for written corrections.'}</p>
+      <p class="small" style="margin-top:8px">Grammar, word choice and style are not checked here. ${aiReady(ai) ? 'Get AI feedback below (clearly labelled), or compare with your own knowledge and rate yourself.' : 'Rate yourself honestly — or enable the optional AI tutor in Settings for written corrections.'}</p>
       ${aiReady(ai) ? html`<button class="btn sm" data-act="ai-feedback">${icon('spark', 16)} AI feedback</button>${ex.model ? '' : html` <button class="btn sm" data-act="ai-model">${icon('spark', 16)} Model answer (AI)</button>`}<div id="ai-out" style="margin-top:10px"></div>` : ''}
-      <div class="row" style="margin-top:10px">${selfButtons()}</div></div></div>`;
+      <div class="row" style="margin-top:10px">${isTest(ex) ? '' : html`<button class="btn sm" data-act="redraft">Improve my text</button>`}</div>
+      <p class="small faint" style="margin:10px 0 4px">How well did you do the task?</p><div class="row">${selfButtons()}</div></div></div>`;
     el.querySelector('#acts').innerHTML = '';
     el.querySelectorAll('[data-self]').forEach(b => b.onclick = () => { answered = false; selfRate(Number(b.dataset.self), true); });
+    const box = el.querySelector('#wr'), quoted = ws => [...new Set(ws)].map((w, i) => html`${i ? ', ' : ''}“${tl(w, course)}”`), sources = await W.writingSources(course); if (!box.isConnected) return;
+    const slips = W.spelling(course, text, sources), before = current.slips || [], fixed = before.filter(b => !slips.some(s => s.word === b.word) && !text.includes(b.word)); current.slips = [...before, ...slips.filter(s => !before.some(b => b.word === s.word))];
+    box.innerHTML = html`${fixed.length ? html`<p style="margin-top:8px">Changed since the last check: ${quoted(fixed.map(f => f.word))}.</p>` : ''}
+      ${slips.length ? html`<div style="margin-top:8px"><strong>Look at the spelling again</strong><ul class="wr-list">${slips.map(s => html`<li>${tl(s.word, course)}: ${s.marks ? 'are the accents right? Compare' : 'did you mean'} <span class="w" data-w="${s.to}" tabindex="0" role="button">${tl(s.to, course)}</span>${s.marks ? '' : '?'}</li>`)}</ul><p class="tiny faint">These words are in none of the word lists here. Names and rare words can be right all the same.</p></div>` : ''}
+      ${small.length ? html`<p style="margin-top:8px">A sentence starts with a small letter: ${quoted(small)}.</p>` : ''}
+      ${doubled.length ? html`<p style="margin-top:8px">Written twice in a row: ${quoted(doubled)}.</p>` : ''}
+      ${sources.words && !slips.length && !small.length && !doubled.length ? html`<p class="small" style="margin-top:8px">No misspelled word found. The check misses about one slip in five, and a wrong word that exists looks right to it.</p>` : ''}
+      ${sources.words ? '' : html`<p class="small faint" style="margin-top:8px">${sources.offline ? 'The word lists could not be loaded, so spelling was not checked.' : `Spelling is not checked in ${course.name}: the check is not reliable enough there.`}</p>`}`.toString();
+  }
+
+  // the same task again with the text as it is: writing gets better by revising, and only the last version is rated
+  function redraft() {
+    answered = false; const inp = el.querySelector('#ans'); inp.readOnly = false;
+    el.querySelector('#fb').innerHTML = ''; el.querySelector('#acts').innerHTML = actionsHTML().toString(); inp.focus();
   }
 
   // A model answer for a writing task or talk at the task's level, written by the AI in the course language, for
