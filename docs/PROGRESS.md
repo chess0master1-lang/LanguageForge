@@ -4,6 +4,17 @@ _Last updated: 2026-12-03_
 
 This document records what is built, what is verified, what is limited, and what comes next. It is deliberately candid: nothing listed as "done" is a placeholder.
 
+## 2026-12-22 — Examination sentences are really unseen; recordings for a second paper (0.10.1234)
+
+- Measured: part of the examination reserve also stood in lessons as a duplicate in a second pack, a word's example, a pattern sentence or inside a reading passage (Spanish: about 850 of 3,019). exam.js `metTexts` now leaves out every sentence the learner has met in another place, and scripts/curriculum/build_holdback.mjs takes the twins of protected sentences out of the lessons (data/holdback, 67 courses; usually a few dozen items each, none in seven large courses).
+- More recordings held back (packs.js pass 3): FLEURS ten each for B2 and C1, dictation twelve (B1 eleven or ten) where that is at most 40 % of the band. Nothing held back before returned to a lesson; unit numbers unchanged. Small pools are halved over two papers and are not used up as reading text.
+- Levels where listening can be shown: 78 of 335 before, 268 now by count; 188 for a learner who has done every lesson, counted strictly (graded texts, daily lessons and copies of a sentence included).
+- An independent review found more ways a sentence could be known already; all fixed with tests (tests/holdback.test.mjs): sentences answered in daily lessons, graded texts, wrong options in lessons and papers, the Vault's word examples, copies under a second id, passages already read (wrong lesson id, an old fault), grammar gaps in sentences read minutes before. Learners who began before this release keep what they had met on record.
+- Learners keep their place: a sentence or passage held back later no longer moves the others into another lesson; review cards whose sentence left the course no longer fill the daily review.
+- fix_english.py also corrects copies in patterns, everyday units and word examples (8 found).
+- Shadowing sentences (data/prosody) chosen again so that none is an examination clip (`SHADOWING=1`, build_prosody.mjs).
+- Sentence checks by the local model read for est, slv, vie, npi, epo, cat: 200 each; 20 English sides corrected, awaiting native-speaker review.
+
 ## 2026-12-22 — A level shown, apart from the level estimated (0.10.1233)
 
 - js/core/proof.js: reading, listening, writing and speaking each hold a level only after two passes at least seven days apart on at least twelve fresh questions, with no fail since. Listening counts only from recordings kept for examinations; speaking only from an oral examination held by a person. The whole language gets the lowest of the four, or nothing.

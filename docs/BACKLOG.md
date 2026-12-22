@@ -16,7 +16,8 @@ Full list with fixes: docs/COMPARISON.md, "Feature matrix, audit of 22 December 
 - [x] One explained next step on Today; memory check of words not seen for 7, 30 or 90 days (js/core/next.js).
 - [x] Goals that change words, scenarios, texts and sound work (js/core/goals.js).
 - [x] Shown level beside the estimate (js/core/proof.js: two passes on fresh questions a week apart, per skill); optional goals question in the quick start.
-- [ ] More recordings kept for examinations: 76 of 145 levels measured have fewer than the 12 questions a shown listening level needs, so the whole-language level cannot be reached there.
+- [x] More recordings kept for examinations: 268 of 335 levels now have the 12 questions a shown listening level needs (78 before); 188 for a learner who has done every lesson.
+- [ ] Listening still cannot be shown at 28 A1, 20 A2, 18 B1 and 1 B2 levels: too few recordings exist (openly licensed sources searched, BLOCKERS).
 - [ ] Shown writing rests on single sentences and shown speaking on a person's rating: a longer writing task judged against criteria.
 - [x] Own articles, books, subtitles and audio (`#/own/<course>`, js/core/own.js), tap to review.
 - [ ] Own material: EPUB and PDF, words of a text as a review set, inflected forms found through their base word.

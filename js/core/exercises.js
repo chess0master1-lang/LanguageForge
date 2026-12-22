@@ -126,7 +126,7 @@ function meaningKeyOf(x) {
   return k;
 }
 
-export function pickDistractors(items, target, rnd = Math.random, n = 3, { text = x => x.g, tiers = [] } = {}) {
+export function pickDistractors(items, target, rnd = Math.random, n = 3, { text = x => x.g, tiers = [], not = null } = {}) {
   const goal = (text(target) || '').length;
   const seen = new Set([text(target)]);
   const out = [];
@@ -135,7 +135,7 @@ export function pickDistractors(items, target, rnd = Math.random, n = 3, { text 
     // the ten items closest in length, ties broken at random, in one pass: large courses have 28,000 items
     const near = [];
     for (const x of items) {
-      if (x === target || x.id === target.id || !ok(x)) continue;
+      if (x === target || x.id === target.id || !ok(x) || not?.(x)) continue;
       const s = text(x), d = Math.abs((s || '').length - goal);
       if (near.length === 10 && d > near[9].d || seen.has(s)) continue;
       const r = rnd();
@@ -155,7 +155,7 @@ function sentenceExercise2(course, v, card, stage, { rnd = Math.random, tts = fa
   // Dictation-only sentences (native recordings whose source has no English translation): listening practice only.
   if (!v.en?.[0]) return base.audioUrl ? { ...base, explain: 'The source has no English translation for this recording: listen and write what you hear.', type: 'listen', skill: 'listening', input: 'text', prompt: null, audio: v.t, autoplay: true, instruction: 'Type what you hear', answer: [v.t, ...(v.alts || [])], mode: 'target' } : null;
   const toks = sentTokens(course, v.t);
-  const distract = () => pickDistractors(course.vocab, v, rnd, 3, { text: x => x.en?.[0] ?? x.g, tiers: [x => x.sentence && x.en?.[0] && x.lvl === v.lvl, x => x.sentence && x.en?.[0]] });
+  const distract = () => pickDistractors(course.vocab, v, rnd, 3, { text: x => x.en?.[0] ?? x.g, tiers: [x => x.sentence && x.en?.[0] && x.lvl === v.lvl, x => x.sentence && x.en?.[0]], not: x => x.reserved });   // a held-back sentence is never shown, not even as a wrong option
   let type = forceType;
   if (!type || ['recognize', 'cloze'].includes(type) && toks.length < 3) {
     const opts = stage === 0 ? ['choose'] : stage === 1 ? [toks.length >= 3 && toks.length <= 12 ? 'order' : 'choosetl', 'choosetl']

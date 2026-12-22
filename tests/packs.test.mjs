@@ -149,8 +149,8 @@ test('OpenSLR dictation packs: native recordings on disk, transcript only, open 
   }
 });
 
-test('listening reserve: every band with recordings holds back max(4, a tenth) of them for examinations (at most a quarter), without moving units', async () => {
-  const { sentenceEntries, chunkPack, reserveCount, listenReserveTarget, nativeAudioSrc, UNIT_SIZE } = await import('../js/data/packs.js');
+test('listening reserve: every band with recordings holds back max(4, a tenth) of them for examinations, twelve where the band can spare them (never over 40 %), without moving units', async () => {
+  const { sentenceEntries, chunkPack, reserveCount, listenReserveTarget, proofReserveTarget, nativeAudioSrc, UNIT_SIZE } = await import('../js/data/packs.js');
   const oldUnits = n => { const rows = n - reserveCount(n); const k = Math.ceil(rows / UNIT_SIZE); return k > 1 && rows - (k - 1) * UNIT_SIZE < 10 ? k - 1 : k; };   // the unit count before this reserve existed
   let checked = 0;
   for (const meta of PACKS.filter(m => m.audio > 0)) {
@@ -165,8 +165,9 @@ test('listening reserve: every band with recordings holds back max(4, a tenth) o
       const held = res.length + chunks.goneReserved[band];   // with the removed rows that had been reserved
       assert.ok(held >= reserveCount(cut), `${meta.code} ${band}: the original reserve is kept`);
       if (nAudio >= 16) assert.ok(resAudio >= listenReserveTarget(nAudio) && resAudio >= 4, `${meta.code} ${band}: ${resAudio}/${nAudio} recorded reserved`);
-      const extra = held - reserveCount(cut);
-      assert.ok(extra <= Math.floor(nAudio / 4), `${meta.code} ${band}: at most a quarter of the recordings added (${extra}/${nAudio})`);
+      const extra = held - reserveCount(cut), proof = proofReserveTarget(nAudio, band);   // 22 Dec 2026: twelve recordings let two papers ask new questions (js/core/proof.js); the lessons still keep 60 %
+      assert.ok(resAudio >= proof, `${meta.code} ${band}: ${resAudio} of ${proof} recordings for two papers`);
+      assert.ok(extra <= Math.max(Math.floor(nAudio / 4), proof) && proof <= nAudio * 0.4, `${meta.code} ${band}: no more recordings added than needed (${extra}/${nAudio})`);
       assert.equal(chunks.filter(c => c.band === band).length, oldUnits(cut), `${meta.code} ${band}: unit count unchanged`);
       assert.ok(!entries.some(v => v.reserved && v.u !== -1), `${meta.code}: reserved rows belong to no unit`);
       assert.equal(new Set(entries.map(v => v.id)).size, entries.length, `${meta.code}: every sentence once`);
@@ -176,9 +177,9 @@ test('listening reserve: every band with recordings holds back max(4, a tenth) o
   assert.ok(checked >= 20, `${checked} packs with recordings checked`);
 });
 
-test('FLEURS and OpenSLR clips: a deterministic sixth reserved for examinations, never in lessons; FLEURS exam clips at B2/C1 by length', async () => {
+test('FLEURS and OpenSLR clips: at least a deterministic sixth reserved for examinations, never in lessons; FLEURS exam clips at B2/C1 by length', async () => {
   const { FLORES_PACKS } = await import('../js/data/pack-index.js');
-  const { sentenceEntries, chunkPack, reserveCount, UNIT_SIZE } = await import('../js/data/packs.js');
+  const { sentenceEntries, chunkPack, reserveCount, fleursReserveTarget, proofReserveTarget, UNIT_SIZE } = await import('../js/data/packs.js');
   const oldUnits = n => { const rows = n - reserveCount(n); if (rows <= 0) return 0; const k = Math.ceil(rows / UNIT_SIZE); return k > 1 && rows - (k - 1) * UNIT_SIZE < 10 ? k - 1 : k; };
   const native = FLORES_PACKS.filter(p => p.src === 'fleurs' || p.src === 'openslr');
   assert.ok(native.length >= 50, `${native.length} native-recording packs`);
@@ -191,13 +192,14 @@ test('FLEURS and OpenSLR clips: a deterministic sixth reserved for examinations,
     assert.deepEqual(sentenceEntries(pack, 0).filter(v => v.reserved).map(v => v.id), res.map(v => v.id), `${meta.code}: deterministic`);
     for (const band of ['A1', 'A2', 'B1', 'B2', 'C1']) assert.equal(chunkPack(pack).filter(c => c.band === band).length, oldUnits(pack.s.filter(r => r[3] === band).length), `${meta.code} ${band}: unit count unchanged`);
     if (meta.src === 'fleurs') {
-      assert.equal(res.length, Math.floor(pack.s.length / 6), `${meta.code}: exactly a sixth`);
+      assert.equal(res.length, fleursReserveTarget(pack.s.length), `${meta.code}: ten for B2 and ten for C1 where the pack can spare them`); assert.ok(res.length <= pack.s.length * 0.35, `${meta.code}: lessons keep most clips`);   // a sixth until 22 Dec 2026: too few for a second paper
       assert.ok(res.every(v => (v.lvl === 'B2' || v.lvl === 'C1') && v.bandBy === 'length'), `${meta.code}: B2/C1 by length`);
       const len = v => [...v.t].length;
       const b2 = res.filter(v => v.lvl === 'B2'), c1 = res.filter(v => v.lvl === 'C1');
       assert.ok(Math.abs(b2.length - c1.length) <= 1 && (res.length < 8 || (b2.length >= 4 && c1.length >= 4)), `${meta.code}: ${b2.length} B2 and ${c1.length} C1 clips`);   // a sixth of 48+ clips assesses both levels
       assert.ok(Math.max(...b2.map(len)) <= Math.min(...c1.map(len)), `${meta.code}: B2 clips are the shorter ones`);
-    } else assert.ok(['A1', 'A2', 'B1', 'B2', 'C1'].some(L => res.filter(v => v.lvl === L).length >= 4), `${meta.code}: at least one level with four reserved recordings`);
+    } else for (const L of ['A1', 'A2', 'B1', 'B2', 'C1']) assert.ok(res.filter(v => v.lvl === L).length >= proofReserveTarget(pack.s.filter(r => r[3] === L).length, L), `${meta.code} ${L}: recordings for two papers`);
+    if (meta.src !== 'fleurs') assert.ok(['A1', 'A2', 'B1', 'B2', 'C1'].some(L => res.filter(v => v.lvl === L).length >= 4), `${meta.code}: at least one level with four reserved recordings`);
   }
 });
 

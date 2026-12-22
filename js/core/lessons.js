@@ -63,6 +63,10 @@ function index(course) {
   indexCache.set(course, ix);
   return ix;
 }
+/** Dialogues, role-plays and texts by the unit that teaches them. */
+export const materialByUnit = course => { const { dialogues, scenarios, texts } = index(course); return { dialogues, scenarios, texts }; };
+// A sentence keeps its place in the unit (`at`) when others are held back later, so a lesson already done never stands for sentences not yet met.
+const learnPart = (v, i) => Math.floor((v.at ?? i) / LEARN_SENTENCES) + 1;
 /** The reacting conversation behind a unit lesson id like “3.talk.1”, or null. */
 export function talkOf(course, lessonId) {
   const m = /^(\d+)\.talk\.(\d+)$/.exec(lessonId || ''), t = m && index(course).talks.get(Number(m[1]))?.[m[2] - 1];
@@ -143,7 +147,7 @@ export function unitLessons(course, unit) {
   const add = (kind, k, title, extra = false) => L.push({ id: `${unit.n}.${kind}${k ? `.${k}` : ''}`, unit: unit.n, kind, k: k || 0, title: title || KIND_TITLE[kind], ...(extra ? { extra } : {}) });
   const sentences = items.filter(v => v.sentence), words = items.filter(v => !v.sentence);
   if (!items.length) {
-    if (unit.part === 'Comprehension') { course.grammar.filter(g => g.u === unit.n && g.intro).forEach((g, i) => add('grammar', i + 1, g.title)); (course.comprehension || []).filter(t => t.u === unit.n).forEach((t, i) => add('read', i + 1, `${t.audio ? 'Listen' : 'Passage'}: ${t.title}`)); if (L.length) { add('test'); return L; } }
+    if (unit.part === 'Comprehension') { course.grammar.filter(g => g.u === unit.n && g.intro).forEach((g, i) => add('grammar', i + 1, g.title)); (course.comprehension || []).filter(t => t.u === unit.n).forEach((t, i) => add('read', t.nth ?? i + 1, `${t.audio ? 'Listen' : 'Passage'}: ${t.title}`)); if (L.length) { add('test'); return L; } }
     // a unit that is only grammar (the generated “How <language> works” profile): its topics are its lessons
     const gs = course.grammar.filter(g => g.u === unit.n);
     if (gs.length) { gs.forEach((g, i) => add('grammar', i + 1, g.title)); return L; }
@@ -158,8 +162,8 @@ export function unitLessons(course, unit) {
   const intro = course.grammar.filter(g => g.u === unit.n && g.intro);
   intro.forEach((g, i) => add('grammar', i + 1, g.title));
   if (sentences.length && !words.length) {
-    const n = Math.ceil(sentences.length / LEARN_SENTENCES);
-    for (let k = 1; k <= n; k++) add('learn', k, `Learn ${k} of ${n}`);
+    const parts = [...new Set(sentences.map(learnPart))], n = Math.max(...parts);
+    for (const k of parts) add('learn', k, `Learn ${k} of ${n}`);
     // Dictation-only units (native recordings without English): listening lessons only.
     if (sentences.every(v => !v.en?.[0])) { add('listen'); if (hasAudio(course, items)) add('audio'); add('review'); add('test'); return L; }
     add('words'); add('listen'); add('speak'); if (hasAudio(course, items)) add('audio'); add('write'); add('read'); add('review'); add('test');
@@ -320,8 +324,7 @@ export function buildUnitLesson(state, course, lessonId, opts = {}) {
       break;
     }
     case 'learn': {
-      const size = isCorpus ? LEARN_SENTENCES : LEARN_WORDS;
-      const slice = pool.slice((lesson.k - 1) * size, lesson.k * size);
+      const slice = isCorpus ? pool.filter((v, i) => learnPart(v, i) === lesson.k) : pool.slice((lesson.k - 1) * LEARN_WORDS, lesson.k * LEARN_WORDS);
       const types = isCorpus ? ['choose', 'order', 'listen', 'recall'] : ['choose', 'recognize', 'listen', 'recall'];
       const ex = types.flatMap(t => slice.map(v => forced(course, state, v, t === 'listen' && !opts.tts && !v.audio ? (isCorpus ? 'cloze' : 'recall') : t, o)));
       block('new', lesson.title, 'language', isCorpus ? 'Meet five real sentences, then understand, rebuild, hear and recall each one.' : 'Meet the new words, then recognise, hear and recall each one.', ex, { intro: { kind: 'vocab', items: slice, newWords: Object.fromEntries(slice.filter(v => v.nw).map(v => [v.id, v.nw])), lookup: true } });
@@ -365,7 +368,7 @@ export function buildUnitLesson(state, course, lessonId, opts = {}) {
     }
     case 'read': {
       if (unit.part === 'Comprehension') {
-        const t = (course.comprehension || []).filter(x => x.u === unit.n)[lesson.k - 1];
+        const t = (course.comprehension || []).filter(x => x.u === unit.n).find((x, i) => (x.nth ?? i + 1) === lesson.k);
         if (t) block(t.audio ? 'listening' : 'reading', `${t.audio ? 'Listen' : 'Read'}: ${t.title}`, 'input', t.audio ? 'Listen to the recorded passage and answer the questions in the language; the transcript follows each answer.' : 'Read the passage in the language and answer the questions in the language.', X.mcqComprehension(course, t, rnd));
         break;
       }

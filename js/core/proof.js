@@ -1,7 +1,7 @@
 // What the learner has shown, kept apart from what the app estimates (docs/MISSION.md: a level only from unseen, delayed,
 // per-skill assessment). The estimate moves with every answer; this changes only through examination papers and oral
 // examinations. A skill holds a level after two passes on fresh material at least a week apart, with no fail since.
-import { unseenSentences, recordedReserved, usedInExams, voidPaper, EXAM_PASS, EXAM_MIN, LISTEN_MIN } from './exam.js';
+import { unseenSentences, recordedReserved, usedInExams, askedBefore, onceEach, voidPaper, EXAM_PASS, EXAM_MIN, LISTEN_MIN } from './exam.js';
 import { ORAL_MINUTES } from '../data/oral.js';
 
 const DAY = 86400000;
@@ -53,8 +53,9 @@ export function provenText(state, course) {
 export function confirmable(state, course, skill, level) {
   if (skill === 'speaking') return !!ORAL_MINUTES[level];
   const used = usedInExams(state, course.id);
-  if (skill !== 'listening') return unseenSentences(course, state, level).filter(v => !used.has(v.id)).length >= EXAM_MIN;
-  const all = recordedReserved(course, level), clips = all.length >= LISTEN_MIN ? all.filter(v => !used.has(v.id)).length : 0;
+  const fresh = list => onceEach(list).filter(v => !asked(v)).length, asked = askedBefore(course, used);
+  if (skill !== 'listening') return fresh(unseenSentences(course, state, level)) >= EXAM_MIN;
+  const all = recordedReserved(course, level, state), clips = all.length >= LISTEN_MIN ? fresh(all) : 0;
   const passages = (course.comprehension || []).filter(t => t.level === level && t.audio && t.reserved).flatMap(t => t.qs.map((_, i) => `${t.id}.${i}`)).filter(k => !used.has(k)).length;
   return clips + passages > 0 && (proofAt(state, course.id, skill, level).n || 0) + clips + passages >= PROOF_ITEMS;
 }

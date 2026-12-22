@@ -7,6 +7,7 @@ import { goalsOf, goalNames, goalFirst, fitsGoal } from './goals.js';
 import { scriptOf, letterRef, letterIndex } from '../data/scripts.js';
 import { levelIndex } from '../data/courses/_make.js';
 import * as X from './exercises.js';
+import { COURSES } from '../data/courses/registry.js';
 import { questionExercise } from './speaking.js';
 import { normalize, stripMarks } from './grading.js';
 import { orderedUnits, skippedUnits, unitBelowLearner, unitItems } from './lessons.js';
@@ -35,9 +36,19 @@ export function currentUnit(state, course) {
   return order[order.length - 1];
 }
 
+const poolCache = new WeakMap();
+/** A card whose sentence has left the course (replaced or held back for examinations) can no longer be asked: it is not due. Only a fully loaded course can tell. */
+function outOfCourse(course, id) {
+  const [, kind, ...rest] = id.split('|'), ref = rest.join('|');
+  if (kind === 'v') return !course.byVocabId[ref];
+  if (kind !== 's') return false;
+  if (!poolCache.has(course)) poolCache.set(course, new Set(X.sentencePool(course).map(x => X.hash(x.t))));
+  return !poolCache.get(course).has(ref);
+}
 export function dueCards(state, courseId, now = Date.now()) {
+  const course = COURSES[courseId]?.complete ? COURSES[courseId] : null;
   return Object.entries(state.cards)
-    .filter(([, c]) => c.courseId === courseId && c.state !== 'new' && c.due <= now)
+    .filter(([id, c]) => c.courseId === courseId && c.state !== 'new' && c.due <= now && !(course && outOfCourse(course, id)))
     .sort((a, b) => (currentR(a[1], now) ?? 1) - (currentR(b[1], now) ?? 1));
 }
 

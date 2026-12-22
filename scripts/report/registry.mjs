@@ -123,7 +123,7 @@ for (const l of CATALOG) {
   r.texts = course?.texts?.length || 0; r.corpusTexts = course?.corpusTexts || 0; r.patternUnits = course?.patternUnits || 0; r.topicUnits = course ? course.units.filter(u => u.part === 'Topics').length : 0; r.formUnits = course ? course.units.filter(u => u.part === 'Forms').length : 0; r.soundUnits = course ? course.units.filter(u => u.part === 'Sounds').length : 0; r.everydayUnits = course ? course.units.filter(u => u.part === 'Everyday').length : 0; r.comprehensionUnits = course ? course.units.filter(u => u.part === 'Comprehension').length : 0; r.profileFacts = course ? (course.units.find(u => u.part === 'Profile')?.size || 0) : 0;
   r.generatedUnits = r.patternUnits + r.topicUnits + r.formUnits + r.soundUnits + r.everydayUnits + r.comprehensionUnits + (r.profileFacts ? 1 : 0) + r.corpusTexts;
   // Reserved examination material: sentences (and comprehension passages) no lesson shows, per level
-  r.reserved = course ? Object.fromEntries(CEFR.slice(0, 5).map(L => [L, course.vocab.filter(v => v.reserved && v.en?.[0] && v.lvl === L).length])) : {};   // with English: what exam.js can use beyond listening (dictation-only clips count for listening only)
+  r.reserved = course ? Object.fromEntries(CEFR.slice(0, 5).map(L => [L, course.vocab.filter(v => v.reserved && !v.twin && v.en?.[0] && v.lvl === L).length])) : {};   // with English: what exam.js can use beyond listening (dictation-only clips count for listening only)
   r.reservedPassages = course ? (course.comprehension || []).filter(t => t.reserved).length : 0;
   const outline = course ? Ls.courseOutline(course) : null;
   r.units = outline?.units ?? 0; r.lessons = outline?.lessons ?? 0;

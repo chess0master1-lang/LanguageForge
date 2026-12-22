@@ -3,7 +3,8 @@
 ## State, 22 December 2026: read this first
 
 D = C:/Users/chess/LanguageForge-data, L = C:/Users/chess/LanguageForge-downloads.
-- **0.10.1233 (22 Dec):** shown level (proof.js), goals in the quick start (PROGRESS). Local queue: 200 sentence checks each for est slv vie npi epo cat, processor only; read `flags.jsonl` of each job when done.
+- **0.10.1234 (22 Dec):** exam sentences really unseen (data/holdback; run `node scripts/curriculum/build_holdback.mjs` again after packs, patterns, passages or word lists change, `--check` tells), more recordings held back (PROGRESS). Local sentence checks read for est slv vie npi epo cat; the queue is empty.
+- **0.10.1233 (22 Dec):** shown level (proof.js), goals in the quick start (PROGRESS). Exams scored 0 in 0.10.1231–1232 and are fixed.
 - **0.10.1232 (22 Dec):** sound pairs and conversations as unit steps, goals.js, memory.js, letters by hand (PROGRESS). Next: BACKLOG section 00, first open item. Publish in one push: a second push soon after cancels the first deployment.
 - **0.10.1231 (22 Dec):** own texts page; before it, 0.10.1230: five strengths per word (facets.js), one next step and memory checks (next.js), local workforce (docs/LOCAL_WORKFORCE.md: read before using a local model; the graphics card is reserved for StudioForge while `status` or the hold says so). Queue: benchmarks of 9B models per language, then `check` jobs; review `flags.jsonl`.
 - **0.10.1228 (22 Dec):** lazy course registry, strict marking, three-tap start (PROGRESS). After changing js/data/courses/index.js or a course file run `node scripts/dev/course_parts.mjs` (attest --install does). Test server: scripts/dev/serve.py (Python's own http.server cuts files off under load). 0.10.1229: Explain panel, say-it stack, own-computer model (`ai.provider` pc). Next: BACKLOG section 00, first open item.

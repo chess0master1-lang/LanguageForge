@@ -1,11 +1,39 @@
 {
 "note": "English sides that did not match the sentence. Read one by one on 22 December 2026, model-assisted, awaiting native-speaker review. en replaces the list of translations, alts the other accepted answers.",
+"data/packs/cat.json": {
+  "6018357": { "t": "Vaig entendre el que has dit", "en": ["I understood what you said."], "alts": [] },
+  "9722746": { "t": "És bisexual.", "en": ["He is bisexual.", "She is bisexual."] },
+  "8287485": { "t": "Què si diuen que no?", "en": ["What if they say no?"] },
+  "9722392": { "t": "No ens hem cansat.", "en": ["We didn't get tired.", "We haven't got tired."] }
+},
 "data/packs/deu.json": { "1341137": { "t": "Sie liebt ihn.", "en": ["She loves him."], "alts": [] } },
+"data/packs/est.json": {
+  "467631": { "t": "Mul on sind väga vaja.", "en": ["I need you very much."] },
+  "4649024": { "t": "Tal on mõned sõbrad.", "en": ["He has a few friends.", "She has a few friends."] }
+},
 "data/packs/ita.json": { "12059425": { "t": "I lavoratori lavorarono nel magazzino.", "en": ["The workers worked in the warehouse."], "alts": [] } },
 "data/packs/pol.json": {
   "2829769": { "t": "Tylko dwudziestu studentów przeczytało książkę", "en": ["Only twenty students read the book."] },
   "2832413": { "t": "Ja chcę butelkę perfum z Grasse", "en": ["I want a bottle of perfume from Grasse."] }
 },
 "data/packs/tur.json": { "6811940": { "t": "Tom müthiş bir koçtu.", "en": ["Tom was a terrific coach."] } },
+"data/packs/npi.json": {
+  "11763979": { "t": "म शाकाहारी हुँ।", "en": ["I am a vegetarian."] },
+  "11765990": { "t": "उपन्यास पढेँ ।", "en": ["I read the novel.", "I read a novel."] },
+  "1897961": { "t": "मैले बुझिन।", "en": ["I didn't understand.", "I don't understand."] }
+},
+"data/packs/vie.json": {
+  "12538140": { "t": "Tôi không biết bạn nghĩ gì", "en": ["I don't know what you think.", "I don't know what you're thinking."], "alts": [] },
+  "5911248": { "t": "Tom muốn hỏi Mary vài điều.", "en": ["Tom wants to ask Mary a few things.", "Tom wanted to ask Mary a few things."] },
+  "6275369": { "t": "Mình vẫn muốn nói tiếp.", "en": ["I still want to go on talking.", "I still want to keep talking."], "patterns": false },
+  "13924472": { "t": "Mỗi mùa có mười hai tập.", "en": ["Each season has twelve episodes."] },
+  "12547652": { "t": "Nó không thể", "en": ["It can't."] },
+  "5772434": { "t": "Các bạn đến từ đâu?", "en": ["Where are you from?", "Where do you come from?"] },
+  "14034899": { "t": "Hãy thử chúng.", "en": ["Try them."] },
+  "14036572": { "t": "Anh ấy cần không gian.", "en": ["He needs space.", "He needed space."], "patterns": false },
+  "14036569": { "t": "Họ cần không gian.", "en": ["They need space.", "They needed space."] },
+  "13340989": { "t": "Có ai đang nghe không?", "en": ["Is anybody listening?", "Was anybody listening?"] },
+  "13726712": { "t": "Bạn không hiểu đâu.", "en": ["You don't understand.", "You didn't understand."] }
+},
 "data/everyday/es.json": { "988014335": { "t": "acción de bbva", "en": ["bbva stock"] } }
 }

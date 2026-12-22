@@ -41,6 +41,11 @@ export const reserveCount = n => (n >= 80 ? Math.max(20, Math.floor(n * 0.1)) : 
 export const listenReserveTarget = nAudio => Math.min(Math.max(4, Math.floor(nAudio * 0.1)), Math.floor(nAudio / 4));
 /** Pack of native recordings without CEFR-graded text (FLEURS listening; OpenSLR and Common Voice dictation): 'fleurs', 'openslr', 'commonvoice' or null. */
 export const nativeAudioSrc = pack => { const src = packByCode[pack.code]?.src; return src === 'fleurs' || src === 'openslr' || src === 'commonvoice' ? src : null; };
+/** Recorded sentences a band holds back so that listening can be shown there: two papers of new recordings, twelve questions in all (js/core/proof.js).
+ * B1 does with eleven or ten, since its papers add one or two questions on recorded passages. Only where that is at most 40 % of the band's recordings; otherwise nothing more is taken from the lessons. */
+export const proofReserveTarget = (nAudio, band) => { const most = Math.floor(nAudio * 0.4); return band === 'B1' ? (most >= 10 ? Math.min(most, 11) : 0) : most >= 12 ? 12 : 0; };
+/** FLEURS clips are examined at B2 and C1 only: ten for each, beside the recorded passages, at most 35 % of the pack. */
+export const fleursReserveTarget = n => Math.max(Math.floor(n / 6), Math.min(20, Math.floor(n * 0.35)));
 const sample = (arr, k) => { const out = []; if (k <= 0 || !arr.length) return out; const step = arr.length / k; for (let i = 0; i < k && i < arr.length; i++) out.push(arr[Math.floor(i * step + step / 2)]); return out; };   // systematic sample across the (difficulty-ordered) list
 /** Difficulty of a row inside its band: the rarest word decides, with a small penalty for length. */
 export const rowEase = (r, rank, charTokens) => { const ts = tokensOf(r[1], charTokens); const mx = ts.reduce((m, t) => Math.max(m, rank.get(t) ?? 1e5), 0); return Math.log(1 + mx) + 0.15 * ts.length; };
@@ -95,6 +100,15 @@ export function chunkPack(pack) {
     const rest = bands.flatMap(b => b.rows.filter(r => !b.extra.has(r)).map(r => [r, b]));
     for (const [r, b] of sample(rest, Math.max(0, quota))) b.extra.add(r);
   }
+  for (const b of bands) b.early = new Set(b.extra);
+  // Pass 3: enough recordings for a second paper on new questions. It only adds, so nothing held back before returns to a lesson.
+  if (native === 'fleurs') {
+    const rest = bands.flatMap(b => b.rows.filter(r => !b.extra.has(r)).map(r => [r, b]));
+    for (const [r, b] of sample(rest, fleursReserveTarget(live.length) - (live.length - rest.length))) b.extra.add(r);
+  } else for (const b of bands) {
+    const open = r => r[4] && !ghosts.has(r), held = [...b.kept, ...b.extra].filter(open).length, want = proofReserveTarget(b.all.filter(open).length, b.band);
+    for (const r of sample(b.rows.filter(r => open(r) && !b.extra.has(r)), want - held)) b.extra.add(r);
+  }
   // FLEURS sentences are FLORES-200 sentences from English Wikinews, Wikijunior and Wikivoyage read aloud by native
   // speakers: encyclopaedic, not graded learner material. Their reserved clips are therefore placed only at B2 or C1,
   // split by length (the shorter half B2, the longer half C1); exam.js says so in its note. An estimate, not a grading.
@@ -103,21 +117,25 @@ export function chunkPack(pack) {
     const res = bands.flatMap(b => [...b.kept, ...b.extra]).sort((x, y) => [...x[1]].length - [...y[1]].length || x[0] - y[0]);
     res.forEach((r, i) => fleursBand.set(r, i < Math.floor(res.length / 2) ? 'B2' : 'C1'));
   }
-  for (const { band, kept, rows, extra } of bands) {
+  for (const { band, kept, rows, extra, early } of bands) {
     chunks.reserved.push(...[...kept, ...rows.filter(r => extra.has(r))].filter(r => !ghosts.has(r)).map(r => [r, fleursBand.get(r) || band]));
     chunks.goneReserved[band] = [...kept, ...extra].filter(r => ghosts.has(r)).length;   // removed rows that had been held back
     const parts = [];
     for (let i = 0; i < rows.length; i += UNIT_SIZE) parts.push(rows.slice(i, i + UNIT_SIZE));
     if (parts.length > 1 && parts[parts.length - 1].length < MIN_UNIT) parts[parts.length - 2].push(...parts.pop());
     // units are cut as before and then lose their newly reserved rows, so unit numbers and contents stay stable
-    for (let k = 0; k < parts.length; k++) parts[k] = parts[k].filter(r => !extra.has(r) && !ghosts.has(r));
+    const place = new Map();   // rows of pass 3 left units that learners already had: the others keep their place, and so their lesson
+    for (let k = 0; k < parts.length; k++) {
+      const had = parts[k].filter(r => !early.has(r) && !ghosts.has(r));
+      parts[k] = had.filter(r => !extra.has(r)); if (parts[k].length < had.length) had.forEach((r, i) => place.set(r, i));
+    }
     for (let k = parts.length - 1; k >= 0; k--) if (!parts[k].length) parts.splice(k, 1);
     parts.forEach((part, k) => {
       const toks = new Set(part.flatMap(r => tokensOf(r[1], pack.charTokens)));
       const fresh = [...toks].filter(t => !seen.has(t) && rank.has(t) && t.length > (pack.charTokens ? 0 : 1)).sort((a, b) => rank.get(a) - rank.get(b)).slice(0, 3);
       // Words each sentence brings in for the first time in the course (shown as “New” when it is introduced).
       const newIn = part.map(r => { const out = []; for (const t of tokensOf(r[1], pack.charTokens)) if (!seen.has(t) && !out.includes(t)) { out.push(t); seen.add(t); } return out.filter(t => t.length > (pack.charTokens ? 0 : 1)).slice(0, 6); });
-      chunks.push({ band, k: k + 1, rows: part, keywords: fresh, newIn });
+      chunks.push({ band, k: k + 1, rows: part, keywords: fresh, newIn, at: part.map(r => place.get(r)) });
     });
   }
   chunkCache.set(pack, chunks);
@@ -129,7 +147,7 @@ export function sentenceEntries(pack, unitBase = 0) {
   const chunks = chunkPack(pack);
   const entry = ([sid, t, en, band, audio, alts, morph, src]) => ({ id: `s${sid}`, t, g: en.join('; '), pos: 'sentence', cat: `sentences ${band}`, lvl: band, sentence: true, en, audio: audio || null, alts: alts || [], tatoeba: src ? null : sid, morph: morph || null, src: src || null });
   return [
-    ...chunks.flatMap((c, i) => c.rows.map((r, j) => ({ ...entry(r), u: unitBase + i + 1, nw: c.newIn[j]?.length ? c.newIn[j] : null }))),
+    ...chunks.flatMap((c, i) => c.rows.map((r, j) => ({ ...entry(r), u: unitBase + i + 1, ...(c.at[j] != null ? { at: c.at[j] } : {}), nw: c.newIn[j]?.length ? c.newIn[j] : null }))),
     // reserved sentences belong to no unit (u: -1): never shown in a lesson, drawn by the level examinations
     // (a FLEURS clip carries the examination band chunkPack gave it, B2 or C1 by length, and says so in `bandBy`)
     ...chunks.reserved.map(([r, band]) => ({ ...entry(r), ...(band !== r[3] ? { lvl: band, cat: `sentences ${band}` } : {}), ...(nativeAudioSrc(pack) === 'fleurs' ? { bandBy: 'length' } : {}), u: -1, reserved: true })),
@@ -416,7 +434,8 @@ async function addGenerated(courseId, catId) {
     add.sources.push({ title: 'Pronunciation — English Wiktionary IPA via kaikki.org', use: `${units.length} “Sounds” units (${sounds.license}).` });
   }
   { const pr = prosodyUnits(await loadGenerated('prosody', catId), base, course); if (pr.units.length) { add.units.push(...pr.units); add.grammar.push(...pr.grammar); add.vocab.push(...pr.vocab); base += pr.units.length; add.sources.push({ title: 'Pronunciation A2–C1 — stress, intonation, shadowing (data/prosody)', use: `${pr.units.length} “Pronunciation” units: stress computed from English Wiktionary IPA (CC BY-SA 4.0 / GFDL), WALS (CC BY 4.0), Tatoeba recordings.` }); } }
-  const comp = [];
+  const withheld = new Set((await loadGenerated('holdback', catId))?.passages || []);   // reading passages that contain an examination sentence
+  const comp = [], left = [];
   let cn = 0;   // comprehension units numbered after the units added above
   // recorded passages (scripts/listening/build_passages.py) are taken from the end of each level's list and become
   // listening comprehension; the reading units, cut from the start, keep their numbers and contents
@@ -432,7 +451,9 @@ async function addGenerated(courseId, catId) {
       all.forEach((t, i) => { if (taken < nres && i % 6 === 5) { comp.push({ ...t, u: -1, reserved: true }); taken++; } else ps.push(t); });
       for (let k = 0; k < ps.length; k += 3) {
         const n = base + (++cn);
-        const chunk = ps.slice(k, k + 3);
+        const three = ps.slice(k, k + 3).map((t, i) => ({ ...t, nth: i + 1 })), chunk = three.filter(t => !withheld.has(t.id));   // a passage keeps its lesson number
+        for (const t of three) if (withheld.has(t.id)) left.push({ u: n, text: t.text });
+        if (!chunk.length) continue;
         add.units.push({ n, level, section: level, part: 'Comprehension', k: k / 3 + 1, size: chunk.reduce((s, t) => s + t.qs.length, 0), corpus: true, generated: true,
           title: `Comprehension ${level} · ${chunk[0].title}`, goal: `Read ${chunk.length} passages in ${course.name} and answer ${chunk.reduce((s, t) => s + t.qs.length, 0)} multiple-choice questions written in ${course.name} (${chunk[0].own ? qsBy(true) : 'Belebele'}, CC BY-SA 4.0).`,
           can: ['Understand a short passage without translation', 'Find the detail a question asks for', 'Reject distractors'] });
@@ -491,6 +512,7 @@ async function addGenerated(courseId, catId) {
   COURSES[courseId].generated = add.units.length;
   if (soundPairs) COURSES[courseId].soundPairs = soundPairs;
   if (talk?.levels) COURSES[courseId].talk = talk;
+  if (left.length) COURSES[courseId].withheld = left;   // for learners who read them before (exam.js)
   if (comp.length) COURSES[courseId].comprehension = [...(course.comprehension || []), ...comp];
 }
 export function vocabUnits(data, base, key = 'cw') {
@@ -535,6 +557,20 @@ export function packFor(id) {
   return cat?.pack || EXTRA_PACKS[cat?.id] ? { cat, code: cat.pack || null } : null;
 }
 
+/**
+ * Keep the sentences chosen for examinations out of the lessons (data/holdback/<id>.json, scripts/curriculum/build_holdback.mjs): the same sentence
+ * can stand in a second pack or be the example of a word. A twin leaves its unit; cards a learner already has for it stay.
+ */
+async function holdBack(courseId, catId) {
+  const course = COURSES[courseId], d = course && await loadGenerated('holdback', catId); if (!d) return;
+  const twins = d.twins.map(id => course.byVocabId[id]).filter(Boolean), from = new Set(twins.map(v => v.u)), rows = {};
+  for (const v of course.vocab) if (v.sentence && from.has(v.u)) (rows[v.u] ||= []).push(v);
+  for (const n in rows) rows[n].forEach((v, i) => { v.at ??= i; });   // the others keep their place, and so their lesson
+  for (const v of twins) Object.assign(v, { u: -1, reserved: true, twin: true });
+  for (const u of course.units) if (from.has(u.n)) { const size = rows[u.n].filter(v => !v.twin).length; u.goal = String(u.goal).replace(new RegExp(`\\b${u.size}(?= (real )?sentences)`), size); u.size = size; }
+  for (const id of d.examples) { const v = course.byVocabId[id]; if (v?.ex) { v.exHeld = v.ex; v.ex = null; } }
+}
+
 const loaded = new Set();
 const inFlight = new Map();
 /** Make sure the course for `id` (catalogue or course id) is complete: its written units, then its packs. Calls made meanwhile share the work. */
@@ -550,7 +586,7 @@ async function completeCourse(id, written) {
   if (!pf) {
     const cat = byId[id] || CATALOG.find(l => l.course === id);
     const courseId = cat?.course || cat?.id || id;
-    if (cat && !loaded.has(cat.id) && COURSES[courseId]) { loaded.add(cat.id); await addCoreWords(courseId, cat.id); await addTexts(courseId, cat.id); await addPatterns(courseId, cat.id); await addGenerated(courseId, cat.id); }
+    if (cat && !loaded.has(cat.id) && COURSES[courseId]) { loaded.add(cat.id); await addCoreWords(courseId, cat.id); await addTexts(courseId, cat.id); await addPatterns(courseId, cat.id); await addGenerated(courseId, cat.id); await holdBack(courseId, cat.id); COURSES[courseId].complete = true; }
     return COURSES[courseId] || null;
   }
   if (loaded.has(pf.cat.id)) return COURSES[pf.cat.course || id] || null;
@@ -574,6 +610,8 @@ async function completeCourse(id, written) {
   await addTexts(courseId, pf.cat.id);
   await addPatterns(courseId, pf.cat.id);
   await addGenerated(courseId, pf.cat.id);
+  await holdBack(courseId, pf.cat.id);
+  COURSES[courseId].complete = true;
   loaded.add(pf.cat.id);
   return COURSES[courseId];
 }

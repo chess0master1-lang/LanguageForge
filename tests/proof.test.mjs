@@ -61,6 +61,13 @@ test('listening left out is neither passed nor failed', async () => {
   assert.equal(R.proofAt(st, 'es', 'listening', 'A1').state, 'held'); assert.equal(R.proofAt(st, 'es', 'reading', 'A1').last, T0 + 20 * DAY);
 });
 
+test('small pools of recordings are shared by two papers, and a clip met in a lesson is not unseen', async () => {
+  const [c, st] = await fresh('vi'), clips = E.recordedReserved(c, 'A1'); assert.ok(clips.length >= 12 && clips.length < 16);
+  const a = sit(st, c, 'A1', T0), b = sit(st, c, 'A1', T0 + 8 * DAY), hear = x => x.sections.find(s => s.skill === 'listening').items; assert.ok(hear(b).every(e => !e.again)); assert.ok(hear(a).length + hear(b).length >= 12);
+  assert.equal(R.proven(st, c).skills.listening.held, 'A1');
+  const { cardId } = await import('../js/core/learner.js'); st.cards[cardId('vi', 'v', clips[0].id)] = { state: 'review' }; assert.equal(E.recordedReserved(c, 'A1', st).length, clips.length - 1);
+});
+
 test('a course with too few recordings says so and does not suggest a paper that can prove nothing', async () => {
   const [c, st] = await fresh('sw'); sit(st, c, 'A1', T0); assert.equal(R.proven(st, c).skills.listening.stuck, true); assert.match(R.provenText(st, c), /too few questions left to confirm it: listening A1/);
   assert.match(R.proofDue(st, c, T0 + 8 * DAY).why, /passed reading and writing at A1/); sit(st, c, 'A1', T0 + 8 * DAY); assert.equal(R.proven(st, c).skills.reading.held, 'A1');

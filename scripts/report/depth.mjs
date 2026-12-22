@@ -81,7 +81,7 @@ function audit(course, l) {
       pronunciation: titled(L, RX.pronunciation) + (L === 'A1' && (course.sounds?.length ? 1 : 0)),
       culture: titled(L, RX.culture), cultureTasks: (course.writing || []).filter(w => w.culture === 'culture' && w.level === L && !w.reserved).length,
       register: titled(L, RX.register), registerTasks: (course.writing || []).filter(w => w.culture === 'register' && w.level === L && !w.reserved).length,
-      reserved: course.vocab.filter(v => v.reserved && v.en?.[0] && v.lvl === L).length,
+      reserved: course.vocab.filter(v => v.reserved && !v.twin && v.en?.[0] && v.lvl === L).length,
     };
     let ex = null; try { ex = E.buildExam(course, state, L); } catch { ex = null; }
     d.examSections = ex ? ex.sections.map(s => s.skill) : [];

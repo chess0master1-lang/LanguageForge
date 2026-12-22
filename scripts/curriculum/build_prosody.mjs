@@ -3,6 +3,7 @@
 // Usage: node scripts/curriculum/build_prosody.mjs <ipa_dir> [out_dir] [ids...]
 //   <ipa_dir>: output of scripts/vocab/extract_ipa.py (<id>.jsonl lines {"w","ipa":[[ipa,tags]…],"audio":[…]}),
 //   English Wiktionary IPA via kaikki.org (CC BY-SA 4.0 / GFDL).
+// With SHADOWING=1 only the recorded sentences of existing files are chosen again (after the examination reserve changed).
 //
 // Everything language-specific is computed from shipped or extracted data, never written by hand or by a model:
 //  (a) stress statistics: for each core word (data/vocab/<id>.json) whose Wiktionary transcription marks exactly one
@@ -247,7 +248,14 @@ for (const id of ids) {
   for (const L of Object.keys(out.levels)) if (!out.levels[L].stress?.length && !out.facts.length) { skipped[`level ${L}`] = 'recorded sentences only, with no stress data or WALS fact to teach'; delete out.levels[L]; }
   if (!Object.keys(out.levels).length) { summary[id] = null; continue; }
   out.attribution = out.sources.map(s => `${s.title} — ${s.license}`).join('; ');
-  writeFileSync(`${OUT}/${id}.json`, JSON.stringify(out));
+  const file = `${OUT}/${id}.json`;
+  if (process.env.SHADOWING) {
+    if (!existsSync(file)) continue;
+    const old = readJson(file);
+    for (const L of Object.keys(old.levels)) { const n = out.levels[L]; for (const k of ['statements', 'questions']) { delete old.levels[L][k]; if (n?.[k]) old.levels[L][k] = n[k]; } }
+    writeFileSync(file, JSON.stringify(old)); summary[id] = Object.keys(old.levels); continue;
+  }
+  writeFileSync(file, JSON.stringify(out));
   summary[id] = Object.keys(out.levels);
 }
 const covered = Object.entries(summary).filter(([, v]) => v);
