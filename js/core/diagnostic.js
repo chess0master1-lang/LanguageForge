@@ -48,8 +48,10 @@ const pItem = (theta, item) => { const p = pSuccess(theta, item.level ?? 1); ret
 function moments(post) { const m = post.reduce((a, w, i) => a + w * GRID[i], 0); const v = post.reduce((a, w, i) => a + w * (GRID[i] - m) ** 2, 0); return { mean: m, sd: Math.sqrt(v) }; }
 
 /** Create a diagnostic run. selfLevels: { skill: 0..6 } starting guesses. */
-export function createDiagnostic(course, { selfLevels = {}, perSkill = 5, tts = false, skills = null, exclude = new Set(), rnd = Math.random } = {}) {
-  const bank = shuffle(itemBank(course, { tts, rnd }).filter(b => ![b.prompt, b.audio, b.card, b.answer?.[0]].some(x => x && exclude.has(x))), rnd);
+export function createDiagnostic(course, { selfLevels = {}, perSkill = 5, tts = false, skills = null, exclude = new Set(), met = null, rnd = Math.random } = {}) {
+  // `met` (metTexts of exam.js): sentences and texts of lessons already done, read in Immersion or asked in an examination; grammar questions are not covered by it
+  const texts = b => (b.context ? (b.context.paras || b.context.lines || []).slice(0, 3).map(l => (b.contextKind === 'dialogue' ? l[1] : l[0])) : [b.audio, b.mode === 'gloss' ? b.prompt : b.answer?.[0], course.byVocabId?.[b.cardRef]?.sentence ? course.byVocabId[b.cardRef].t : null]);
+  const bank = shuffle(itemBank(course, { tts, rnd }).filter(b => ![b.prompt, b.audio, b.card, b.answer?.[0]].some(x => x && exclude.has(x)) && !(met && b.skill !== 'grammar' && texts(b).some(t => t && met(t)))), rnd);
   const list = (skills || skillsIn(bank)).filter(s => bank.some(b => b.skill === s));
   const state = Object.fromEntries(list.map(s => [s, { est: selfLevels[s] ?? 1.5, sd: 1.6, post: prior(selfLevels[s] ?? 1.5), asked: 0, correct: 0, history: [] }]));
   const used = new Set();

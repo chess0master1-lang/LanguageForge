@@ -131,3 +131,11 @@ test('exam listening: OpenSLR dictation clips (no English) give a recorded liste
   }
   assert.ok(built >= 1, 'a Sesotho paper with dictation clips');
 });
+
+test('the monthly assessment leaves out sentences and texts already met', async () => {
+  const { createDiagnostic } = await import('../js/core/diagnostic.js'), { metTexts } = await import('../js/core/exam.js'), { loadCourse } = await import('../js/data/courses/registry.js'), { defaultState } = await import('../js/core/store.js');
+  const c = await loadCourse('it'), s = defaultState(), text = c.texts.find(t => t.qs?.length), dlg = c.dialogues.find(d => d.qs?.length); s.courses.it = { addedAt: Date.now(), seen: { [text.id]: 1, [dlg.id]: 1 } };
+  const run = met => { const d = createDiagnostic(c, { perSkill: 400, met }), out = []; for (let x; (x = d.next());) out.push(x); return out; };
+  const all = run(null), left = run(metTexts(c, s)), has = (l, it) => l.some(x => x.context?.id === it.id);
+  assert.ok(has(all, text) && has(all, dlg)); assert.ok(!has(left, text) && !has(left, dlg)); assert.ok(left.length > all.length / 2);
+});

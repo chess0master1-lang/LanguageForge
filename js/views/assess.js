@@ -2,6 +2,7 @@ import { html, icon } from '../lib/dom.js';
 import { store, S, go } from '../app.js';
 import { COURSES, levelLabel } from '../data/courses/registry.js';
 import { createDiagnostic, profileFrom } from '../core/diagnostic.js';
+import { metTexts } from '../core/exam.js';
 import { ensureCourse, SKILL_LABEL, uncertainty } from '../core/learner.js';
 import { hasTTS } from '../core/speech.js';
 import { createRunner } from '../ui/runner.js';
@@ -20,13 +21,13 @@ export default function assess(el, [courseId, kind = 'placement']) {
 
   el.innerHTML = html`<div class="page narrow">
     <div class="eyebrow">${course.name}</div><h1 style="margin:6px 0 8px">${monthly ? 'Monthly assessment' : 'Placement assessment'}</h1>
-    <p class="muted">Each skill is measured separately and the difficulty adapts to your answers. ${monthly ? 'Items you have already studied are excluded, so this measures transfer to unfamiliar material.' : 'It’s fine to get things wrong — that’s how it finds your level.'}</p>
+    <p class="muted">Each skill is measured separately and the difficulty adapts to your answers. ${monthly ? 'Words, sentences and texts you have met in lessons are left out, so this measures how far your skills carry to new material. Grammar questions can come back.' : 'It’s fine to get things wrong — that’s how it finds your level.'}</p>
     <div class="callout" style="margin-top:12px">${icon('info')}<div>Results are internal CEFR-style estimates${course.framework === 'textual' ? ' (textual competency stages for this language)' : ''}, not certified proficiency. Measurement is limited to the levels for which content exists (${course.units.map(u => u.level).filter((v, i, a) => a.indexOf(v) === i).join(', ')}); if you exceed them, the result says so.</div></div>
     <div class="row" style="margin-top:18px"><button class="btn primary lg" id="start">Begin ${icon('arrow')}</button><a class="btn ghost" href="#/today">Not now</a></div></div>`;
   el.querySelector('#start').onclick = () => run();
 
   function run() {
-    const diag = createDiagnostic(course, { selfLevels, perSkill: 6, tts: hasTTS(course), exclude });
+    const diag = createDiagnostic(course, { selfLevels, perSkill: 6, tts: hasTTS(course), exclude, met: monthly ? metTexts(course, S()) : null });
     if (!diag.skills.length) { el.innerHTML = '<div class="page narrow"><p>Not enough content to assess this language yet.</p></div>'; return; }
     const host = document.createElement('div'); host.className = 'page';
     el.innerHTML = ''; el.append(host);
