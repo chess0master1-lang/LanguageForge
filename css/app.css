@@ -406,4 +406,5 @@ details.disc[open] summary::after { content: '–'; }
 .next-step { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 10px; padding: 11px 14px; border-radius: 12px; background: var(--surface-2); color: inherit; text-decoration: none; }
 .next-step b, .next-step span span { display: block; } .next-step:hover b { text-decoration: underline; }
 @media (max-width: 560px) { .plan-row { display: block; } .plan-row > .row { margin-top: 12px; } .plan-row > .row .btn { flex: 1; justify-content: center; } }
+.own-set { list-style: none; padding: 0; margin: 0; display: grid; gap: 4px; } .own-set label { display: flex; gap: 12px; align-items: flex-start; padding: 10px 4px; min-height: 44px; cursor: pointer; } .own-set input { width: 20px; height: 20px; flex: none; margin-top: 2px; } .own-set label > span { min-width: 0; overflow-wrap: anywhere; }
 .own-line { display: flex; gap: 8px; align-items: flex-start; } .own-line > button { flex: none; } .own-line > span { min-width: 0; overflow-wrap: anywhere; }

@@ -7,6 +7,7 @@ import { cardId } from './learner.js';
 import { scriptOf, letterRef, drillGlyph } from '../data/scripts.js';
 import { levelIndex } from '../data/courses/_make.js';
 import { alternatives, unspaced } from './grading.js';
+import { latinOf } from './forms.js';
 import { LEVELS, WRITING_PATH, SPEAKING_PATH, TALK_SECONDS, writingRubric, speakingRubric, WRITING_CHECKLIST } from '../data/skill-path.js';
 
 export const TYPES = {
@@ -252,13 +253,15 @@ export function vocabExercise(course, v, card, { rnd = Math.random, tts = false,
  */
 export function personalExercise(course, p, type, pool = [], rnd = Math.random) {
   const g = String(p.g || '').slice(0, 140);
-  const form = p.form || p.t;
+  const form = p.form || p.t, spelled = (...ws) => [...new Set([...ws.map(w => latinOf(course.id, w)), ...ws])];   // a word from a Cyrillic text of a course taught in Latin letters: both are right
   const base = { courseId: course.id, level: 4, cardId: cardId(course.id, 'p', hash(p.t)), cardKind: 'p', cardRef: p.t,
     cardExtra: { p: { t: p.t, g: p.g, form: p.form || null, ctx: p.ctx || null, src: p.src || null } }, explain: p.ctx ? `From your reading: ${p.ctx}` : (p.src ? `Source: ${p.src}` : '') };
-  const blankable = p.ctx && p.ctx.includes(form);
-  if (type === 'cloze' && blankable) return { ...base, type: 'cloze', skill: 'vocabulary', skill2: 'reading', input: 'text', prompt: p.ctx.replace(form, '_____'), promptTl: true, sub: g, instruction: 'Fill the gap: a sentence from your own reading', answer: [form, p.t], mode: 'target', audioAfter: p.ctx };
+  // the word itself, not the same letters inside another one
+  const whole = !p.ctx || course.charTokens || unspaced(course) ? null : new RegExp(`(^|[^\\p{L}\\p{M}])${form.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?![\\p{L}\\p{M}])`, 'u').exec(p.ctx), spot = whole ? whole.index + whole[1].length : p.ctx && (course.charTokens || unspaced(course)) ? p.ctx.indexOf(form) : -1;
+  const blankable = p.ctx && spot >= 0;
+  if (type === 'cloze' && blankable) return { ...base, type: 'cloze', skill: 'vocabulary', skill2: 'reading', input: 'text', prompt: `${p.ctx.slice(0, spot)}_____${p.ctx.slice(spot + form.length)}`, promptTl: true, sub: g, instruction: 'Fill the gap: a sentence from your own reading', answer: spelled(form, p.t), mode: 'target', audioAfter: p.ctx };
   const others = shuffle(pool.filter(x => x && x.t !== p.t && x.g && String(x.g).slice(0, 140) !== g), rnd).slice(0, 3).map(x => String(x.g).slice(0, 140));
-  if (type === 'recall' || others.length < 2) return { ...base, type: 'recall', skill: 'vocabulary', skill2: 'writing', input: 'text', prompt: g, instruction: `Write the ${course.name} word`, hint: hintFor(p.t), answer: [p.t, form], mode: 'target', audioAfter: p.t };
+  if (type === 'recall' || others.length < 2) return { ...base, type: 'recall', skill: 'vocabulary', skill2: 'writing', input: 'text', prompt: g, instruction: `Write the ${course.name} word`, hint: hintFor(latinOf(course.id, p.t)), answer: spelled(p.t, form), mode: 'target', audioAfter: p.t };
   return { ...base, type: 'choose', skill: 'vocabulary', input: 'choice', prompt: form, promptTl: true, choices: shuffle([g, ...others], rnd), answer: [g], mode: 'gloss', audio: form, instruction: 'What does this mean?' };
 }
 

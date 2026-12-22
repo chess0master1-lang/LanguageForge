@@ -3,6 +3,7 @@
 ## State, 22 December 2026: read this first
 
 D = C:/Users/chess/LanguageForge-data, L = C:/Users/chess/LanguageForge-downloads.
+- **0.10.1235 (22 Dec):** own texts: EPUB, word sets, base words (data/forms: `extract_forms.py --dict` then `build_forms.mjs`); Serbian and Uzbek data in Latin letters (after rebuilding them: `latin_script.mjs`, `pin_ease.mjs`, `build_holdback.mjs sr uz`).
 - **0.10.1234 (22 Dec):** exam sentences really unseen (data/holdback; run `node scripts/curriculum/build_holdback.mjs` again after packs, patterns, passages or word lists change, `--check` tells), more recordings held back (PROGRESS). Local sentence checks read for est slv vie npi epo cat; the queue is empty.
 - **0.10.1233 (22 Dec):** shown level (proof.js), goals in the quick start (PROGRESS). Exams scored 0 in 0.10.1231–1232 and are fixed.
 - **0.10.1232 (22 Dec):** sound pairs and conversations as unit steps, goals.js, memory.js, letters by hand (PROGRESS). Next: BACKLOG section 00, first open item. Publish in one push: a second push soon after cancels the first deployment.

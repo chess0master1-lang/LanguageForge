@@ -138,3 +138,4 @@ js/ui/runner.js also: Explain panel, `[data-w]` words, `ex.stack` (say from memo
 js/views/today.js: `nextStep` (js/core/next.js) replaces the next-lesson link. js/views/lesson.js: mode `memory`. js/views/vault.js: strengths of a word. js/views/analytics.js: memory checks.
 New page js/views/own.js (route `own`); js/views/immersion.js links to it and its word sheet uses the dictionary; js/ui/runner.js: words of the question open on tap.
 js/views/vault.js: frequent-word examples leave out sentences held back for examinations (0.10.1234).
+js/views/own.js: panel `#own-words` (new words of a page, practice), EPUB input. js/views/immersion.js `wordSheet(course, word, onChange, { ctx, src })` explains a form through its base word (0.10.1235).

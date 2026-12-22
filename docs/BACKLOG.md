@@ -20,7 +20,10 @@ Full list with fixes: docs/COMPARISON.md, "Feature matrix, audit of 22 December 
 - [ ] Listening still cannot be shown at 28 A1, 20 A2, 18 B1 and 1 B2 levels: too few recordings exist (openly licensed sources searched, BLOCKERS).
 - [ ] Shown writing rests on single sentences and shown speaking on a person's rating: a longer writing task judged against criteria.
 - [x] Own articles, books, subtitles and audio (`#/own/<course>`, js/core/own.js), tap to review.
-- [ ] Own material: EPUB and PDF, words of a text as a review set, inflected forms found through their base word.
+- [x] Own material: EPUB, words of a page as a review set, inflected forms found through their base word (0.10.1235).
+- [ ] Published site: 897 MB of the 950 MB guard (GitHub allows 1 GB). Before the next large data set, find what can shrink (largest folders first, e.g. recordings at a lower bit rate).
+- [ ] Own material: PDF (needs a reader library; none vendored yet).
+- [ ] Serbian: teach reading Cyrillic as well (the course and, since 0.10.1235, all its passages are in Latin letters; real life uses both).
 - [x] Connect a model on the learner's own PC (tried with qwen3.5:9b through Ollama: 3 to 4 s an answer).
 - [x] A tutor that remembers past conversations; conversation levels and saved corrections (js/core/memory.js).
 - [x] Letters: tracing them, hearing a word's first letter, building words from known letters.

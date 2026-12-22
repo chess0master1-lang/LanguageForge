@@ -1,6 +1,8 @@
 """Inflection paradigms from kaikki's raw English-Wiktionary dump, for every course language.
 
-Usage: python -I scripts/vocab/extract_forms.py <courses.json> <out_dir> [local copy of raw-wiktextract-data.jsonl.gz]
+`--dict` also takes the words of data/dict/<id>.json and keeps up to 400 forms of each (for scripts/vocab/build_forms.mjs).
+
+Usage: python -I scripts/vocab/extract_forms.py [--dict] <courses.json> <out_dir> [local copy of raw-wiktextract-data.jsonl.gz]
 Streams https://kaikki.org/dictionary/raw-wiktextract-data.jsonl.gz once. For each course language it keeps the
 `forms` tables (form + tags, as Wiktionary gives them) of entries whose headword is among the course's core words or
 taught words (data/vocab/<id>.json), so the output stays bounded. Output: <out_dir>/<id>.jsonl, one line per entry:
@@ -8,7 +10,11 @@ taught words (data/vocab/<id>.json), so the output stays bounded. Output: <out_d
 Licence: CC BY-SA 4.0 / GFDL (English Wiktionary). The paradigm units built from this (build_paradigms.py) show the
 tables as Wiktionary records them and drill the learner on producing forms; nothing is invented.
 """
-import gzip, json, os, re, ssl, sys, urllib.request
+import gzip, json, os, re, ssl, sys, unicodedata, urllib.request
+
+DICT = '--dict' in sys.argv
+if DICT: sys.argv.remove('--dict')
+bare = lambda s: unicodedata.normalize('NFC', re.sub('(?<=[аеиоуыэюяіїєАЕИОУЫЭЮЯІЇЄ])[\u0300\u0301]', '', unicodedata.normalize('NFD', s)))   # headwords carry no stress marks
 
 COURSES, OUT = sys.argv[1], sys.argv[2]
 URL = 'https://kaikki.org/dictionary/raw-wiktextract-data.jsonl.gz'
@@ -24,6 +30,9 @@ for c in courses:
     vp = f'data/vocab/{cid}.json'
     words = {r[0] for r in json.load(open(vp, encoding='utf-8'))['words'][:4000]} if os.path.exists(vp) else set()
     words |= {w for w in c.get('known', [])}
+    dp = f'data/dict/{cid}.json'
+    if DICT and os.path.exists(vp): words |= {r[0] for r in json.load(open(vp, encoding='utf-8'))['words']}
+    if DICT and os.path.exists(dp): words |= {bare(r[0]) for rows in json.load(open(dp, encoding='utf-8'))['en'].values() for r in rows if ' ' not in r[0]}
     want[cid] = words
     code_to.setdefault(CODE.get(cid, cid), []).append(cid)
 os.makedirs(OUT, exist_ok=True)
@@ -44,9 +53,9 @@ with (open(sys.argv[3], 'rb') if len(sys.argv) > 3 else urllib.request.urlopen(r
         if not targets: continue
         w = e.get('word', '')
         forms = [[f['form'], [t for t in f.get('tags', []) if t not in SKIP_TAGS]] for f in e.get('forms', []) if f.get('form') and f.get('tags') and not (set(f['tags']) & SKIP_TAGS)]
-        if len(forms) < 3: continue
+        if len(forms) < (1 if DICT else 3): continue
         ipa = next((s['ipa'] for s in e.get('sounds', []) if s.get('ipa')), '')
-        line = json.dumps({'w': w, 'pos': e.get('pos', ''), 'forms': forms[:80], 'ipa': ipa}, ensure_ascii=False) + '\n'
+        line = json.dumps({'w': w, 'pos': e.get('pos', ''), 'forms': forms[:400 if DICT else 80], 'ipa': ipa}, ensure_ascii=False) + '\n'
         for cid in targets:
             if w in want[cid]:
                 files[cid].write(line); kept += 1

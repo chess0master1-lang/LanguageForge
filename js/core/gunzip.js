@@ -24,7 +24,11 @@ export function gunzipSync(b) {
   if (flags & 8) while (b[p++]);
   if (flags & 16) while (b[p++]);
   if (flags & 2) p += 2;
-  const n = b.length, size = new DataView(b.buffer, b.byteOffset, n).getUint32(n - 4, true), out = new Uint8Array(size);
+  return inflateSync(b, p, new DataView(b.buffer, b.byteOffset, b.length).getUint32(b.length - 4, true));
+}
+/** Raw deflate data from byte `p` on, `size` bytes when unpacked. */
+export function inflateSync(b, p, size) {
+  const n = b.length, out = new Uint8Array(size);
   let o = 0, hold = 0, have = 0, last = 0;
   const bits = k => { while (have < k) { if (p >= n) throw new Error('truncated gzip data'); hold |= b[p++] << have; have += 8; } const v = hold & ((1 << k) - 1); hold >>>= k; have -= k; return v; };
   const symbol = t => { let code = 0, first = 0, at = 0; for (let l = 1; l < 16; l++) { code |= bits(1); const c = t.count[l]; if (code - first < c) return t.symbols[at + code - first]; at += c; first = (first + c) << 1; code <<= 1; } throw new Error('bad gzip code'); };
@@ -46,6 +50,7 @@ export function gunzipSync(b) {
       lit = table(ls.slice(0, nl)); dist = table(ls.slice(nl, nl + nd));
     }
     for (let s; (s = symbol(lit)) !== 256;) {
+      if (o >= size) throw new Error('more data than declared');
       if (s < 256) { out[o++] = s; continue; }
       s -= 257; let l = LEN[s] + bits(LEX[s]); const d = symbol(dist), back = DST[d] + bits(DEX[d]);
       while (l--) { out[o] = out[o - back]; o++; }

@@ -7,7 +7,9 @@ import { cardId, addStudyTime, ensureCourse } from '../core/learner.js';
 import { comprehensionExercises } from '../core/exercises.js';
 import { createRunner } from '../ui/runner.js';
 import { recorder } from '../ui/record.js';
-import { loadGenerated, loadDict, lookupReverse } from '../data/packs.js';
+import { loadGenerated } from '../data/packs.js';
+import { explainWord, meaningOf, entryOf, wordSources } from '../core/own.js';
+import { latinOf } from '../core/forms.js';
 
 export default function immersion(el, [courseId, kind, id]) {
   const course = COURSES[courseId] || activeCourse();
@@ -110,8 +112,9 @@ function reader(el, course, kind, id) {
   draw();
 }
 
-export function wordSheet(course, word, onChange) {
-  const v = lookupWord(course, word);
+/** `from`: { ctx, src } — the sentence and the title of the text the word was met in, kept with a personal entry. */
+export function wordSheet(course, word, onChange, from = {}) {
+  const v = entryOf(course, word), entryFor = (t, g) => ({ t, form: word, g, added: Date.now(), ...(from.ctx ? { ctx: from.ctx } : {}), ...(from.src ? { src: from.src } : {}) });
   const id = v ? cardId(course.id, 'v', v.id) : null;
   const saved = id && S().cards[id];
   const related = v ? course.vocab.filter(x => x.cat === v.cat && x.id !== v.id).slice(0, 6) : [];
@@ -132,15 +135,29 @@ export function wordSheet(course, word, onChange) {
       <form id="cw" class="stack" style="margin-top:10px"><div class="field"><label>Add it to your personal vault with your own meaning</label><input class="input" id="cw-g" placeholder="Meaning (from a dictionary you trust)"></div><button class="btn">Save personal entry</button></form>
       <p class="tiny faint" style="margin-top:8px">Try the tutor’s reference search or a dictionary such as ${course.sources[0]?.title || 'a standard dictionary'}.</p>`}`.toString(), { label: 'Word details' });
   const box = el.querySelector('#cw-dict');
-  if (box) loadDict(course.dictId || course.id).then(dict => {
-    const hits = lookupReverse(dict, word), inp = el.querySelector('#cw-g');
-    if (hits.length && inp && !inp.value) inp.value = [...new Set(hits.map(h => h.en))].slice(0, 3).join('; ');
+  if (box) wordSources(course).then(sources => {
+    const x = explainWord(course, word, sources) || {}, dict = sources.dict, hits = x.hits || [], inp = el.querySelector('#cw-g');
+    if (!x.hits && !x.bases && sources.offline) { box.innerHTML = '<p class="muted">The dictionary could not be loaded. Connect to the internet and tap the word again.</p>'; return; }
+    if (x.v) x.bases = [{ base: x.v.t, v: x.v }];
+    if (x.bases) {   // the word it is a form of, or contains; several are possibilities, and only the sentence decides
+      const many = x.bases.length > 1, had = b => b.v && S().cards[cardId(course.id, 'v', b.v.id)];
+      box.innerHTML = html`<p>${many ? 'This word can come from:' : html`“${tl(word, course)}” ${x.bases[0].guess ? 'may contain' : x.bases[0].part ? 'contains' : 'is a form of'}:`}</p>
+        ${x.bases.map((b, i) => html`<div class="card flat stack" style="margin-top:8px"><div><strong>${tl(b.v ? b.v.t : b.base, course)}</strong>${many && b.part ? html` <span class="small faint">as a part of it</span>` : ''}<br>${meaningOf(b)}</div>
+          <div class="row"><button class="btn sm" data-base="${i}" ${had(b) ? 'disabled' : ''}>${had(b) ? 'In your reviews' : 'Save to reviews'}</button></div></div>`)}
+        <p class="tiny faint" style="margin-top:8px">${[sources.forms?.source, x.bases.some(b => b.hits) && dict?.source].filter(Boolean).join(' · ')} · CC BY-SA 4.0</p>`.toString();
+      box.onclick = e => {
+        const k = e.target.closest('[data-base]'); if (!k) return; const b = x.bases[+k.dataset.base];
+        store.update(s => { if (b.v) s.cards[cardId(course.id, 'v', b.v.id)] ||= { ...newCard(), courseId: course.id, kind: 'v', ref: b.v.id, saved: true }; else (s.custom[`${course.id}:words`] ||= []).push(entryFor(latinOf(course.id, b.base), meaningOf(b))); });
+        close(); onChange?.();
+      };
+      return;
+    }
     box.innerHTML = (hits.length ? html`<ul class="small" style="padding-left:18px">${hits.map(h => html`<li><strong>${h.en}</strong> <span class="faint">${[h.pos, h.sense].filter(Boolean).join(' · ')}</span></li>`)}</ul><p class="tiny faint">${dict.source} · ${dict.license}</p>`
       : html`<p class="muted">This form is in neither the course glossary nor the dictionary. LanguageForge won’t guess a translation.</p>`).toString();
   });
   el.querySelector('[data-a=say]')?.addEventListener('click', () => speak(v.t, course));
   el.querySelector('[data-a=save]')?.addEventListener('click', () => { store.update(s => { s.cards[id] = { ...newCard(), courseId: course.id, kind: 'v', ref: v.id, saved: true }; }); close(); onChange?.(); });
-  el.querySelector('#cw')?.addEventListener('submit', e => { e.preventDefault(); const g = el.querySelector('#cw-g').value.trim(); if (!g) return; store.update(s => { const k = `${course.id}:words`; (s.custom[k] = s.custom[k] || []).push({ t: word, g, added: Date.now() }); }); close(); });
+  el.querySelector('#cw')?.addEventListener('submit', e => { e.preventDefault(); const g = el.querySelector('#cw-g').value.trim(); if (!g) return; store.update(s => { const k = `${course.id}:words`; (s.custom[k] = s.custom[k] || []).push(entryFor(latinOf(course.id, word), g)); }); close(); onChange?.(); });
 }
 
 function bandReader(el, course, band) {

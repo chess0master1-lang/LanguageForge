@@ -10,6 +10,7 @@ import { talkUnits } from '../core/talk.js';
 import { prosodyUnits } from './prosody.js';
 import { packByCode } from './pack-index.js';
 import { CATALOG, byId, EXTRA_PACKS } from './catalog.js';
+import { wordKey } from '../core/forms.js';
 
 export const BANDS = ['A1', 'A2', 'B1', 'B2', 'C1'];
 const BAND_TITLE = {
@@ -19,7 +20,13 @@ const BAND_TITLE = {
 const TEXTUAL = new Set(['lat', 'grc', 'hbo', 'ang', 'got', 'non', 'lzh', 'san', 'enm', 'orv', 'ota', 'chu', 'pli']);
 const hueOf = code => [...code].reduce((a, c) => (a * 31 + c.charCodeAt(0)) % 360, 7);
 
-let fetcher = async path => { const r = await dataFetch(path); if (!r.ok) throw new Error(`Could not load ${path} (${r.status})`); return r.json(); };
+let fetcher = async path => { const r = await dataFetch(path); if (!r.ok) throw Object.assign(new Error(`Could not load ${path} (${r.status})`), { status: r.status }); return r.json(); };
+/** Files that could not be reached (no connection), as opposed to files that do not exist. They are asked for again next time. */
+export const unreachable = new Set();
+function optional(cache, key, path) {
+  if (!cache.has(key)) cache.set(key, fetcher(path).then(d => { unreachable.delete(path); return d; }, e => { if (e?.status !== 404) { cache.delete(key); unreachable.add(path); } return null; }));
+  return cache.get(key);
+}
 export function setPackFetcher(fn) { fetcher = fn; }
 
 const cache = new Map();
@@ -211,8 +218,7 @@ export async function loadVocabData(id) {
 // course's core-word meanings. Loaded only when the learner searches it.
 const dictCache = new Map();
 export async function loadDict(id) {
-  if (!dictCache.has(id)) dictCache.set(id, fetcher(`data/dict/${id}.json`).catch(() => null));
-  return dictCache.get(id);
+  return optional(dictCache, id, `data/dict/${id}.json`);
 }
 const fold = s => String(s || '').toLowerCase().normalize('NFD').replace(/\p{M}/gu, '').trim();
 /** English query → [{ en, rows: [[word, pos, sense, romanisation], …] }]: the exact entry first, then entries starting with it. */
@@ -223,11 +229,11 @@ export function lookupEnglish(dict, q, max = 12) {
   const hits = [k in dict.en ? k : null, ...keys.filter(x => x !== k && x.startsWith(k)).sort((a, b) => a.length - b.length)].filter(Boolean);
   return hits.slice(0, max).map(en => ({ en, rows: dict.en[en] }));
 }
-/** Word in the language → [{ en, pos, sense, rom }] from the same dictionary, by exact spelling (capitals aside). */
+/** Word in the language → [{ en, pos, sense, rom }] from the same dictionary, by exact spelling (capitals and dictionary marks aside). */
 const reverseCache = new WeakMap();
 export function lookupReverse(dict, word, max = 8) {
   if (!dict?.en || !word) return [];
-  const key = s => String(s || '').toLowerCase().normalize('NFC').trim();
+  const key = s => wordKey(dict.id, s);
   let m = reverseCache.get(dict);
   if (!m) {
     m = new Map();
@@ -346,9 +352,7 @@ async function addPatterns(courseId, catId) {
 // WALS + Grambank, CC BY 4.0). Labelled as generated; the registry counts them apart from authored lessons.
 const genCache = new Map();
 export async function loadGenerated(kind, id) {
-  const k = `${kind}/${id}`;
-  if (!genCache.has(k)) genCache.set(k, fetcher(`data/${kind}/${id}.json`).catch(() => null));
-  return genCache.get(k);
+  return optional(genCache, `${kind}/${id}`, `data/${kind}/${id}.json`);
 }
 export function topicUnits(data, base) {
   const units = [], vocab = [];

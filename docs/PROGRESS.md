@@ -4,6 +4,14 @@ _Last updated: 2026-12-03_
 
 This document records what is built, what is verified, what is limited, and what comes next. It is deliberately candid: nothing listed as "done" is a placeholder.
 
+## 2026-12-22 — Own texts: books, base words, word sets; Serbian and Uzbek in one script (0.10.1235)
+
+- My texts opens EPUB books on the device (js/core/epub.js; copy-protected ones are refused, not opened), and "New words on this page" makes a review set with the sentence each word stood in.
+- An inflected word is explained through its base word (data/forms, 209 languages, from the Wiktionary tables already on disk, at most 4 MB a language). Words of real passages explained for certain: 62 % before, 71 % now, mean of 67 courses (Belebele passages); weakest xh 29, ml 32, kn 34, zu 35 (no usable tables). Forms with several possible base words are shown as possibilities and never enter a set by themselves. Grammar labels are not shown: the Turkish table is shifted by one person, Arabic carries internal tags.
+- Serbian passages (488) and texts (293 paragraphs), and 145 Uzbek sentences, were in Cyrillic although both courses teach Latin letters; rewritten by the official letter rules (scripts/curriculum/latin_script.mjs, `--check`). Cyrillic texts a learner adds are looked up too.
+- A lost connection is no longer remembered as "no dictionary".
+- Reviewed by two independent reviewers; all 13 findings reproduced and fixed with tests.
+
 ## 2026-12-22 — Examination sentences are really unseen; recordings for a second paper (0.10.1234)
 
 - Measured: part of the examination reserve also stood in lessons as a duplicate in a second pack, a word's example, a pattern sentence or inside a reading passage (Spanish: about 850 of 3,019). exam.js `metTexts` now leaves out every sentence the learner has met in another place, and scripts/curriculum/build_holdback.mjs takes the twins of protected sentences out of the lessons (data/holdback, 67 courses; usually a few dozen items each, none in seven large courses).
