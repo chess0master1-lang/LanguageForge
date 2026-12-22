@@ -34,30 +34,60 @@ Right accepted / wrong caught, in %.
 
 | Language | Ornith-1.5-9B-uncensored-GGUF:Q8_0 | qwen3.5:9b |
 |---|---|---|
-| Arabic (Standard) |  | 90 / 100 |
-| Bengali |  | 80 / 85 |
+| Afrikaans |  | 90 / 100 |
+| Arabic (Standard) | 85 / 95 | 90 / 100 |
+| Azerbaijani |  | 65 / 95 |
+| Belarusian |  | 85 / 95 |
+| Bengali | 90 / 90 | 80 / 85 |
+| Bulgarian |  | 95 / 90 |
+| Catalan |  | 95 / 95 |
 | Czech |  | 100 / 95 |
 | Mandarin Chinese | 95 / 100 | 95 / 100 |
-| Welsh |  | 90 / 100 |
+| Welsh | 85 / 100 | 90 / 100 |
 | Danish |  | 85 / 95 |
 | German | 80 / 100 | 95 / 100 |
+| Modern Greek (1453-) |  | 85 / 95 |
+| Esperanto |  | 95 / 100 |
+| Estonian |  | 100 / 100 |
 | Finnish |  | 95 / 100 |
 | French |  | 80 / 90 |
-| Hebrew |  | 95 / 90 |
-| Hungarian |  | 85 / 90 |
-| Icelandic |  | 90 / 95 |
+| Hebrew | 95 / 90 | 95 / 90 |
+| Hindi |  | 100 / 85 |
+| Croatian |  | 100 / 90 |
+| Hungarian | 90 / 90 | 85 / 90 |
+| Armenian |  | 94 / 100 |
+| Indonesian |  | 90 / 100 |
+| Icelandic | 100 / 95 | 90 / 95 |
 | Italian |  | 95 / 100 |
 | Japanese | 90 / 85 | 95 / 95 |
+| Kabyle |  | 80 / 70 |
+| Northern Kurdish |  | 95 / 95 |
+| Korean |  | 75 / 85 |
+| Ladino |  | 85 / 75 |
+| Latin |  | 90 / 95 |
+| Luxembourgish |  | 70 / 95 |
+| Standard Latvian |  | 95 / 85 |
+| Marathi |  | 85 / 90 |
+| Macedonian |  | 75 / 95 |
 | Dutch |  | 100 / 90 |
 | Norwegian Bokmål |  | 100 / 95 |
+| Nepali (individual language) |  | 95 / 100 |
 | Polish |  | 90 / 90 |
 | Portuguese |  | 85 / 95 |
 | Romanian |  | 95 / 100 |
-| Russian |  | 90 / 95 |
+| Russian | 95 / 90 | 90 / 95 |
+| Slovak |  | 95 / 90 |
+| Slovenian |  | 100 / 95 |
 | Spanish | 85 / 100 | 85 / 100 |
+| Serbian |  | 90 / 95 |
 | Swedish |  | 90 / 95 |
-| Turkish |  | 75 / 100 |
+| Tatar |  | 85 / 100 |
+| Tagalog |  | 85 / 95 |
+| Tigre |  | 25 / 75 |
+| Turkish | 60 / 100 | 75 / 100 |
 | Ukrainian |  | 90 / 75 |
+| Vietnamese |  | 95 / 100 |
+| Yiddish |  | 75 / 95 |
 
 <!-- end -->
 

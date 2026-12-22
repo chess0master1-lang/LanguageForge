@@ -1,4 +1,5 @@
 // The one thing to do next, with its reason; and the memory check: words not seen for 7, 30 or 90 days, tested without help.
+import { proofDue, provenText } from './proof.js';
 import * as X from './exercises.js';
 import { mistakeStats, ERROR_LABEL } from './mistakes.js';
 import { nextLesson } from './lessons.js';
@@ -77,6 +78,7 @@ export function learnerFacts(state, course, now = Date.now()) {
   const top = Object.entries(kinds).sort((a, b) => b[1] - a[1])[0];
   if (ms.open) out.push({ text: `${ms.open} open mistake${ms.open === 1 ? '' : 's'}${top && top[1] >= 2 ? `, most often: ${ERROR_LABEL[top[0]] || top[0]}` : ''}.`, href: `#/lesson/${id}/mistakes` });
   const due = dueCards(state, id, now).length; if (due) out.push({ text: `${due} review${due === 1 ? '' : 's'} due.`, href: `#/lesson/${id}/review` });
+  if (course.framework !== 'textual') { out.push({ text: provenText(state, course), href: `#/analytics/${course.id}` }); const paper = proofDue(state, course, now); if (paper) out.push({ text: `${paper.title}: ${paper.why}`, href: paper.href }); }
   const checks = cs.retention || []; if (checks.length) { const r = checks.at(-1); out.push({ text: `Last memory check: ${r.k} of ${r.n} words stayed for ${r.days} days.` }); }
   return out;
 }

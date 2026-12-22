@@ -280,7 +280,8 @@ table.t tr:last-child td { border-bottom: 0; }
 .heat i[data-l="4"] { background: var(--accent); }
 .heat i.rest { outline: 1px dashed var(--line-2); outline-offset: -1px; }
 .skill-row { display: grid; grid-template-columns: 120px 1fr 120px; gap: 12px; align-items: center; padding: 7px 0; font-size: .92rem; }
-@media (max-width: 520px) { .skill-row { grid-template-columns: 90px 1fr; } .skill-row .r { grid-column: 2; font-size: .78rem; } }
+.skill-ticks { margin: 0 132px; }
+@media (max-width: 520px) { .skill-ticks { margin: 0 0 0 102px; } .skill-row { grid-template-columns: 90px 1fr; } .skill-row .r { grid-column: 2; font-size: .78rem; } }
 .range-bar { position: relative; height: 10px; border-radius: 99px; background: var(--surface-3); }
 .range-bar .rg { position: absolute; top: 0; bottom: 0; border-radius: 99px; background: color-mix(in srgb, var(--accent) 26%, transparent); }
 .range-bar .pt { position: absolute; top: -3px; width: 16px; height: 16px; margin-left: -8px; border-radius: 50%; background: var(--accent); border: 3px solid var(--surface); box-shadow: var(--shadow-1); }

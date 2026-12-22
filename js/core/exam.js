@@ -19,6 +19,12 @@ export function unseenSentences(course, state, level) {
   const pool = course.vocab.filter(v => v.sentence && v.en?.[0] && v.lvl === level && (v.reserved || !cards[cardId(course.id, 'v', v.id)]));
   return pool.sort((a, b) => (b.reserved ? 1 : 0) - (a.reserved ? 1 : 0));
 }
+/** Everything earlier papers of the course asked, at any level, papers left half-way included: asked again only when nothing else is left. */
+export const usedInExams = (state, courseId) => new Set([...(state.courses?.[courseId]?.exams || []).flatMap(e => e.used || []), ...(state.courses?.[courseId]?.examSeen || [])]);
+/** An answered question is used at once: the solution has been on screen, whether or not the paper is finished. */
+export function noteExamAnswer(state, courseId, ex) { const cs = (state.courses[courseId] ||= {}); if (ex.examKey != null && !(cs.examSeen ||= []).includes(ex.examKey)) cs.examSeen.push(ex.examKey); }
+/** Papers of 22 December 2026 (0.10.1231 and 0.10.1232) were all scored 0 by a fault of the app; they say nothing about the learner. */
+export const voidPaper = e => !e.used && Object.values(e.bySkill || {}).every(x => !x.correct);
 /** Reserved sentences per level (examination material no lesson shows). */
 export const reservedByLevel = course => Object.fromEntries(LEVELS.map(L => [L, course.vocab.filter(v => v.reserved && v.lvl === L).length]));
 export const EXAM_MIN = 12;   // a paper needs at least this many unseen sentences; under 20 it is a short paper, labelled as such
@@ -35,8 +41,9 @@ export const recordedReserved = (course, level) => course.vocab.filter(v => v.se
 export function buildExam(course, state, level, { attempt = 1, tts = false } = {}) {
   if (!LEVELS.includes(level)) return null;
   const rnd = seeded(`${course.id}|exam|${level}|${attempt}`);
-  const reservedFirst = unseenSentences(course, state, level);
-  const pool = [...shuffle(reservedFirst.filter(v => v.reserved), rnd), ...shuffle(reservedFirst.filter(v => !v.reserved), rnd)];
+  const reservedFirst = unseenSentences(course, state, level), used = usedInExams(state, course.id);
+  const newFirst = (list, was = v => used.has(v.id)) => [...list.filter(v => !was(v)), ...list.filter(was)], usedPassage = t => t.qs.some((_, i) => used.has(`${t.id}.${i}`));
+  const pool = newFirst([...shuffle(reservedFirst.filter(v => v.reserved), rnd), ...shuffle(reservedFirst.filter(v => !v.reserved), rnd)]);
   if (pool.length < EXAM_MIN) return null;
   const short = pool.length < 20;
   const SZ = short ? { reading: 4, listening: 3, writing: 3, speaking: 2, grammar: 3 } : EXAM_SIZE;
@@ -47,7 +54,7 @@ export function buildExam(course, state, level, { attempt = 1, tts = false } = {
   // (“which sentence did you hear?”) at every level, alternating with dictation from B1. Without enough of them the
   // section falls back to unseen sentences (device voice if needed) and is labelled a practice estimate.
   let listening = null;
-  const recorded = shuffle(recordedReserved(course, level), rnd);
+  const recorded = newFirst(shuffle(recordedReserved(course, level), rnd));
   if (recorded.length >= LISTEN_MIN) {
     const sentences = course.vocab.filter(x => x.sentence && x.t);
     const listen = v => X.vocabExercise(course, v, card, { forceType: 'listen', rnd });
@@ -74,15 +81,15 @@ export function buildExam(course, state, level, { attempt = 1, tts = false } = {
   sections.push({ skill: 'reading', items: reading });
   if (listening) { const { vs, ...s } = listening; sections.push(s); }
   sections.push({ skill: 'writing', items: take(SZ.writing, SZ.reading).map(v => X.vocabExercise(course, v, card, { forceType: 'recall', rnd })) });
-  sections.push({ skill: 'speaking', items: take(SZ.speaking, SZ.reading + SZ.writing).map(v => X.speakingExercise(course, { t: v.t, en: v.en[0], alts: v.alts, audio: v.audio, tr: v.tr }, 'produce', { rnd })).filter(Boolean) });
+  sections.push({ skill: 'speaking', items: take(SZ.speaking, SZ.reading + SZ.writing).map(v => { const e = X.speakingExercise(course, { t: v.t, en: v.en[0], alts: v.alts, audio: v.audio, tr: v.tr }, 'produce', { rnd }); return e && { ...e, examKey: v.id }; }).filter(Boolean) });
   // reading comprehension in the language (Belebele passages not yet opened: the lesson-done record names them)
   const done = new Set(Object.keys(state.courses?.[course.id]?.lessonsDone || {}));
   const cpsAll = (course.comprehension || []).filter(t => t.level === level && (t.reserved || !done.has(`${t.u}.read.${t.id}`)));
   const cps = cpsAll.filter(t => !t.audio);
   // listening comprehension: recorded passages held back for the examination first (native readers, never in a lesson)
-  const lps = cpsAll.filter(t => t.audio), heardPs = [...shuffle(lps.filter(t => t.reserved), rnd), ...shuffle(lps.filter(t => !t.reserved), rnd)].slice(0, 2);
+  const lps = cpsAll.filter(t => t.audio), heardPs = newFirst([...shuffle(lps.filter(t => t.reserved), rnd), ...shuffle(lps.filter(t => !t.reserved), rnd)], usedPassage).slice(0, 2);
   if (heardPs.length) sections.push({ skill: 'listening comprehension', ...(heardPs.every(t => t.reserved) ? {} : { independent: false, label: 'recorded passages not all reserved for examinations' }), items: heardPs.flatMap(t => X.mcqComprehension(course, t, rnd)).slice(0, 6) });
-  const unseenPassages = [...shuffle(cps.filter(t => t.reserved), rnd), ...shuffle(cps.filter(t => !t.reserved), rnd)].slice(0, 2);
+  const unseenPassages = newFirst([...shuffle(cps.filter(t => t.reserved), rnd), ...shuffle(cps.filter(t => !t.reserved), rnd)], usedPassage).slice(0, 2);
   if (unseenPassages.length) sections.push({ skill: 'comprehension', items: unseenPassages.flatMap(t => X.mcqComprehension(course, t, rnd)).slice(0, 8) });
   // grammar: cloze on unseen pattern-unit sentences of the level (the learner must supply a word the pattern depends on)
   const patt = rest.filter(v => String(v.cat || '').startsWith('patterns')).slice(0, SZ.grammar);
@@ -100,7 +107,8 @@ export function buildExam(course, state, level, { attempt = 1, tts = false } = {
       prompt: w.prompt, sub: 'Answer as you would in the situation (in the language), then explain your choice in a sentence.', instruction: `Write in ${course.name}`, targets: [], mode: 'open', answer: [],
       rubric: w.criteria, rubricLabel: `${level} situation checklist`, model: w.model || null, explain: w.quote ? `Source: “${w.quote}”` : w.explain, situation: w.id })) });
   }
-  for (const s of sections) s.items = s.items.filter(Boolean).map(e => ({ ...e, exam: level, cardId: null }));   // exam answers never feed the review scheduler
+  let examNo = 0;
+  for (const s of sections) s.items = s.items.filter(Boolean).map(e => { const examKey = e.examKey ?? e.item?.id ?? e.belebele ?? null; return { ...e, exam: level, cardId: null, examNo: ++examNo, examKey, again: used.has(examKey) }; });   // exam answers never feed the review scheduler
   const reserved = pool.filter(v => v.reserved).length;
   const ls = sections.find(s => s.skill === 'listening');
   const fleurs = ls?.items.some(e => e.item?.bandBy === 'length' || String(e.item?.audio?.[0] || '').startsWith('data/audio/fleurs/'));
@@ -109,22 +117,24 @@ export function buildExam(course, state, level, { attempt = 1, tts = false } = {
   return { level, sections, short, reserved, listening: ls ? { source: ls.source, independent: ls.independent, label: ls.label } : null, items: sections.flatMap(s => s.items), note: `Independent ${level} check on ${course.name} material you have not studied${reserved ? ` (${reserved} sentences reserved for examinations, never shown in lessons)` : ''}.${short ? ` Short paper: the course has only ${pool.length} unseen sentences at this level.` : ''}${listenNote} Pass mark ${Math.round(EXAM_PASS * 100)}% in every section. This is LanguageForge’s internal estimate, not an accredited certificate.` };
 }
 
-/** Score a finished exam from the runner's results [{ ex, ok, verdict }]. */
+/** Score a finished exam from the runner's results [{ ex, ok, verdict }]. Questions are matched by number, because the runner may hold copies.
+ * A section with questions left out (listening or speaking paused) is `incomplete`: neither passed nor failed. */
 export function scoreExam(exam, results) {
   const good = r => r.ok ?? (r.verdict === 'correct' || r.verdict === 'close' || r.verdict === 'accent');
   const bySkill = {};
   for (const s of exam.sections) {
-    const rs = results.filter(r => s.items.includes(r.ex || r.item));
-    const n = s.items.length, c = rs.filter(good).length;
-    bySkill[s.skill] = { correct: c, total: n, score: n ? c / n : 0, pass: n ? c / n >= EXAM_PASS : false, ...(s.independent === false ? { independent: false, label: s.label } : {}), ...(s.selfScored ? { selfScored: true } : {}) };
+    const nos = new Set(s.items.map(e => e.examNo)), rs = results.filter(r => nos.has((r.ex || r.item).examNo));
+    const n = s.items.length, c = rs.filter(good).length, fresh = s.items.filter(e => !e.again), freshNos = new Set(fresh.map(e => e.examNo)), incomplete = rs.length < n;
+    bySkill[s.skill] = { correct: c, total: n, score: n ? c / n : 0, pass: n && !incomplete ? c / n >= EXAM_PASS : false, ...(incomplete ? { incomplete: true } : {}), fresh: { total: fresh.length, correct: rs.filter(r => good(r) && freshNos.has((r.ex || r.item).examNo)).length }, ...(s.independent === false ? { independent: false, label: s.label } : {}), ...(s.selfScored ? { selfScored: true } : {}) };
   }
   const passed = Object.values(bySkill).length > 0 && Object.values(bySkill).every(x => x.pass);
-  return { level: exam.level, bySkill, passed, when: Date.now() };
+  return { level: exam.level, bySkill, passed, when: Date.now(), used: [...new Set(exam.items.map(e => e.examKey).filter(k => k != null))] };
 }
 
 /** Record an exam result on the learner's course state. */
 export function recordExam(state, courseId, result) {
   const cs = (state.courses[courseId] ||= {});
   (cs.exams ||= []).push(result);
+  if (cs.examSeen) { const used = new Set(result.used); cs.examSeen = cs.examSeen.filter(k => !used.has(k)); }   // now kept with the paper
   return cs.exams;
 }

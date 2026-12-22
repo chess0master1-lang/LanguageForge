@@ -9,7 +9,7 @@ export function html(strings, ...vals) {
   let out = '';
   strings.forEach((s, i) => {
     out += s;
-    if (i < vals.length) out += render(vals[i]);
+    if (i < vals.length) out += typeof vals[i] === 'boolean' && /\saria-[a-z]+="$/.test(s) ? String(vals[i]) : render(vals[i]);   // aria-pressed="false" says something, an empty value does not
   });
   return new Raw(out);
 }

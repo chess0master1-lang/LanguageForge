@@ -4,6 +4,16 @@ _Last updated: 2026-12-03_
 
 This document records what is built, what is verified, what is limited, and what comes next. It is deliberately candid: nothing listed as "done" is a placeholder.
 
+## 2026-12-22 — A level shown, apart from the level estimated (0.10.1233)
+
+- js/core/proof.js: reading, listening, writing and speaking each hold a level only after two passes at least seven days apart on at least twelve fresh questions, with no fail since. Listening counts only from recordings kept for examinations; speaking only from an oral examination held by a person. The whole language gets the lowest of the four, or nothing.
+- **Fault fixed:** since the release of 11:03 the same day (aba8ce4b) every paper taken in the app was scored 0, because the screen handed copies of the questions to the runner and scoring compared them by identity. Questions are matched by number now, the tests use copies as the screen does, and the zero papers count for nothing. Found by the independent review.
+- A section with listening or speaking left out is neither passed nor failed; “Can’t listen now” is offered on every listening question and covers recorded passages too; the questions of a paper left half-way no longer count as unseen. Where a course has too few recordings to confirm a level (76 of the 145 level papers measured in 29 courses), the app says so and does not suggest another paper.
+- Examination papers now remember what they asked: a retake takes other questions first, and repeated ones do not count as proof.
+- Recommendations and the tutor suggest the confirming paper, or a paper for the level the exercises suggest.
+- Quick start: optional "What for?" (no extra tap needed). Analytics no longer wider than a phone; buttons that are off now say so to screen readers.
+- Six English sides corrected (scripts/tatoeba/fix_english.py, fixes/english.json; run again after a pack is rebuilt).
+
 ## 2026-12-22 — Sound pairs and conversations in the units, goals that count, a tutor that remembers, letters by hand (0.10.1232)
 
 - **Fixed, in the app since 30 November:** every lesson of the Letters kind stopped after its last question ("Continue" did nothing, the lesson was never recorded). Found in the browser, not by the tests; `wordsMet` in lessons.js is now tested.

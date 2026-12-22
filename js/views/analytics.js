@@ -1,3 +1,4 @@
+import { proven, proofDue, PROOF_BASIS } from '../core/proof.js';
 import { html, icon, fmtMin, dayKey } from '../lib/dom.js';
 import { S, activeCourse, myCourses } from '../app.js';
 import { COURSES, levelLabel } from '../data/courses/registry.js';
@@ -30,6 +31,7 @@ export default function analytics(el, [courseId]) {
   const convs = s.conversations.filter(c => c.courseId === course.id);
   const reads = logs.filter(l => l.type === 'reading-done' && l.ok).length;
   const speaking = logs.filter(l => l.type === 'timed').length;
+  const proof = proven(s, course), due = proofDue(s, course);
   const wk = weakest(cs.skills, shown), st = strongest(cs.skills, shown);
   const TK = textual ? ['Pre', 'Fnd', 'Guid', 'Ind', 'Std', 'Adv', 'Spec'] : ['Pre', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 
@@ -46,10 +48,15 @@ export default function analytics(el, [courseId]) {
     <div class="grid g2" style="margin-top:16px">
       <div class="card"><div class="card-head"><h3>Skills</h3><span class="tiny faint">dot = estimate · band = uncertainty</span></div>
         ${shown.map(k => { const sk = cs.skills[k]; return html`<div class="skill-row"><span>${SKILL_LABEL[k]}</span>${rangeBar(sk.est, uncertainty(sk), sk.n)}<span class="r tiny faint">${sk.n ? `${levelLabel(course, sk.est)} · ${evidenceLabel(sk)}` : 'no evidence yet'}</span></div>`; })}
-        <div style="margin-left:132px;margin-right:132px">${ticks(TK)}</div></div>
+        <div class="skill-ticks">${ticks(TK)}</div></div>
       <div class="card"><h3>Profile</h3>${radar(shown.map(k => cs.skills[k].est), shown.map(k => SKILL_LABEL[k]))}
         <p class="small muted">Strongest: ${st.map(k => SKILL_LABEL[k]).join(', ') || '—'} · Weakest: ${wk.map(k => SKILL_LABEL[k]).join(', ') || '—'}</p></div>
     </div>
+
+    ${textual ? '' : html`<div class="card" style="margin-top:16px"><h3>Shown, not estimated</h3><p class="small muted">The levels above are estimates from your exercises. This table changes only through examinations on material you have never seen: two passes at least a week apart, with no fail since.</p>
+      <div class="table-wrap" style="margin-top:8px"><table class="t"><thead><tr><th>Skill</th><th>Estimate</th><th>Shown</th></tr></thead><tbody>${Object.entries(proof.skills).map(([k, p]) => html`<tr><td>${SKILL_LABEL[k]}<div class="tiny faint">${PROOF_BASIS[k]}</div></td><td class="muted">${cs.skills[k]?.n >= 8 ? `about ${levelLabel(course, cs.skills[k].est)}` : 'too few answers'}</td><td>${p.held ? html`<strong>${p.held}</strong>` : 'not yet'}${p.once ? html`<div class="tiny faint">${p.once} passed once; ${p.stuck ? 'too few questions left in this course to confirm it' : html`confirm ${p.again > Date.now() ? `from ${new Date(p.again).toLocaleDateString()}` : 'now'}`}</div>` : ''}</td></tr>`)}</tbody></table></div>
+      <p class="small" style="margin-top:10px">${proof.overall ? html`All four skills together: <strong>${proof.overall}</strong>, the lowest of the four.` : 'A level for the language as a whole appears once all four skills have one.'} Not an accredited certificate.</p>
+      <div class="row" style="flex-wrap:wrap;gap:8px;margin-top:10px">${due ? html`<a class="btn sm primary" href="${due.href}">${due.title}</a>` : ''}<a class="btn sm" href="#/course/${course.id}">All papers</a><a class="btn sm" href="#/oral/${course.id}/${proof.skills.speaking.once || 'A1'}">Oral examination</a></div></div>`}
 
     ${(cs.retention || []).length ? html`<div class="card" style="margin-top:16px"><h3>Memory checks</h3><p class="small muted">Measured, not predicted: words you had not seen for that long, answered without help.</p>
       <div class="table-wrap" style="margin-top:8px"><table class="t"><thead><tr><th>Date</th><th>Not seen for</th><th>Remembered</th></tr></thead><tbody>${cs.retention.slice(-8).reverse().map(r => html`<tr><td>${new Date(r.t).toLocaleDateString()}</td><td>${r.days}+ days</td><td>${r.k} of ${r.n}</td></tr>`)}</tbody></table></div></div>` : ''}

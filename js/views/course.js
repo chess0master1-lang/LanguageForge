@@ -8,6 +8,7 @@ import { courseOutline, courseProgress, lessonsDone, skippedUnits, unitComplete,
 import { mistakeList, mistakeStats, mistakeDue, MASTER_STREAK } from '../core/mistakes.js';
 import { OBJECTIVES } from '../core/curriculum.js';
 import { goalsOf } from '../core/goals.js';
+import { provenText } from '../core/proof.js';
 import { weeklyReport, reportLines, recommendations } from '../core/report.js';
 
 const PAGE = 30;
@@ -34,7 +35,7 @@ export default function course(el, [courseId, focus]) {
       <div class="grid g3">
         <div class="card"><div class="stat"><div class="v">${prog.lessonsDone.toLocaleString()} / ${prog.lessons.toLocaleString()}</div><div class="k">lessons done</div></div><div class="bar" style="margin-top:10px"><i style="width:${Math.min(100, (prog.lessonsDone / Math.max(1, prog.lessons)) * 100)}%"></i></div></div>
         <div class="card"><div class="stat"><div class="v">${prog.unitsDone.toLocaleString()} / ${prog.units.toLocaleString()}</div><div class="k">units complete${prog.unitsSkipped ? ` · ${prog.unitsSkipped.toLocaleString()} skipped` : ''}</div></div><p class="tiny faint" style="margin-top:8px">A unit is complete when its test is passed with 80% or every lesson is done.</p></div>
-        <div class="card"><div class="k" style="margin-bottom:6px">Level examinations</div><div class="row" style="gap:6px;flex-wrap:wrap">${['A1', 'A2', 'B1', 'B2', 'C1'].map(L => html`<a class="btn sm${(S().courses[course.id]?.exams || []).some(e => e.level === L && e.passed) ? ' primary' : ''}" href="#/exam/${course.id}/${L}" title="Unseen ${L} material, pass mark 80% per section">${L}</a>`)}</div><div class="tiny faint" style="margin-top:6px">The paper can’t test conversation: a level also needs the <a href="#/oral/${course.id}/A1">oral examination</a>. Internal estimates, not accredited certificates.</div></div>
+        <div class="card"><div class="k" style="margin-bottom:6px">Level examinations</div><div class="row" style="gap:6px;flex-wrap:wrap">${['A1', 'A2', 'B1', 'B2', 'C1'].map(L => html`<a class="btn sm${(S().courses[c.id]?.exams || []).some(e => e.level === L && e.passed) ? ' primary' : ''}" href="#/exam/${c.id}/${L}" title="Unseen ${L} material, pass mark 80% per section">${L}</a>`)}</div><div class="tiny faint" style="margin-top:6px">The paper can’t test conversation: a level also needs the <a href="#/oral/${c.id}/A1">oral examination</a>. Not accredited certificates.</div>${c.framework === 'textual' ? '' : html`<div class="small" style="margin-top:6px">${provenText(s, c)}</div>`}</div>
         <div class="card"><div class="stat"><div class="v">${ms.open}</div><div class="k">mistakes in your notebook · ${ms.fixed} fixed</div></div>
           ${ms.due ? html`<a class="btn sm primary" style="margin-top:10px" href="#/lesson/${c.id}/mistakes">Fix ${ms.due} now</a>` : html`<p class="tiny faint" style="margin-top:8px">${ms.open ? 'Partly fixed items come back tomorrow.' : 'Anything you get wrong is noted here and comes back until you get it right on separate days.'}</p>`}</div>
       </div>

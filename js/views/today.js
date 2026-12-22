@@ -81,7 +81,7 @@ export default function today(el) {
       const step = c.status === 'maintenance' || c.status === 'mastered' ? null : nextStep(s, c.course);
       return html`<div class="plan-row">
         <div style="min-width:0">
-          <div class="row" style="gap:8px"><span style="width:10px;height:10px;border-radius:3px;background:hsl(${c.course.hue} 55% 48%)"></span><strong>${c.course.name}</strong><span class="tag">${STATUS[c.status]?.label}</span><span class="tiny faint">${levelLabel(c.course, o.est)}${o.n < 8 ? ' (provisional)' : ''}</span></div>
+          <div class="row" style="gap:8px"><span style="width:10px;height:10px;border-radius:3px;background:hsl(${c.course.hue} 55% 48%)"></span><strong>${c.course.name}</strong><span class="tag">${STATUS[c.status]?.label}</span><span class="tiny faint">${o.n < 8 ? 'level not yet known' : `about ${levelLabel(c.course, o.est)} (estimate)`}</span></div>
           <div class="small" style="margin-top:4px;font-weight:600">${nextLevelText(c.id, o.est, mins, s.profile.known, c.course)}</div>
           <div class="small muted" style="margin-top:2px">${c.status === 'maintenance' || c.status === 'mastered' ? 'Maintenance session: reviews + one input text.' : html`<a href="#/course/${c.id}">${u.title}</a>`} · ${mins} min${dueN ? ` · ${dueN} due` : ''}${mist.due ? html` · <a href="#/lesson/${c.id}/mistakes">${mist.due} mistake${mist.due > 1 ? 's' : ''} to fix</a>` : ''}${weak.length ? ` · extra focus: ${weak.map(w => SKILL_LABEL[w].toLowerCase()).join(', ')}` : ''}</div>
           ${step ? html`<a class="next-step" href="${step.href}" data-act="${c.id}"><span><b>Next: ${step.title}</b><span class="small muted">${step.why}</span></span>${icon('arrow', 18)}</a>` : ''}

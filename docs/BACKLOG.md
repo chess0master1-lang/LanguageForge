@@ -15,7 +15,9 @@ Full list with fixes: docs/COMPARISON.md, "Feature matrix, audit of 22 December 
 - [x] Each word tracked apart for reading, recall, spelling, listening and saying; exercise chosen by the weakest (js/core/facets.js).
 - [x] One explained next step on Today; memory check of words not seen for 7, 30 or 90 days (js/core/next.js).
 - [x] Goals that change words, scenarios, texts and sound work (js/core/goals.js).
-- [ ] Proven level beside the estimate; the goals question in the quick start.
+- [x] Shown level beside the estimate (js/core/proof.js: two passes on fresh questions a week apart, per skill); optional goals question in the quick start.
+- [ ] More recordings kept for examinations: 76 of 145 levels measured have fewer than the 12 questions a shown listening level needs, so the whole-language level cannot be reached there.
+- [ ] Shown writing rests on single sentences and shown speaking on a person's rating: a longer writing task judged against criteria.
 - [x] Own articles, books, subtitles and audio (`#/own/<course>`, js/core/own.js), tap to review.
 - [ ] Own material: EPUB and PDF, words of a text as a review set, inflected forms found through their base word.
 - [x] Connect a model on the learner's own PC (tried with qwen3.5:9b through Ollama: 3 to 4 s an answer).

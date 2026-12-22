@@ -1,5 +1,6 @@
 // Weekly progress report and personal recommendations, computed only from what the learner actually did on this
 // device (answer log, study days, lessons, cards, mistake notebook). No comparisons with other people.
+import { proofDue } from './proof.js';
 import { dayKey } from '../lib/dom.js';
 import { retentionStats, overall, weakest, SKILL_LABEL } from './learner.js';
 import { masteryStage } from './fsrs.js';
@@ -81,12 +82,14 @@ export function reportLines(r) {
  * Up to four suggestions for what to do next, each { href, label, why }: the next lesson on the path, a failed unit
  * test to retake, due mistakes, and a lesson aimed at the weakest skill in the current unit.
  */
+/** Up to four things to do next, each with its reason. */
 export function recommendations(state, course, now = Date.now()) {
   const id = course.id;
   const out = [];
   const done = lessonsDone(state, id);
   const next = nextLesson(state, course);
   if (next) out.push({ href: `#/lesson/${id}/U${next.id}`, label: next.title, why: 'Next lesson on your path.' });
+  const paper = proofDue(state, course, now); if (paper) out.push({ href: paper.href, label: paper.title, why: paper.why });
   const failed = Object.entries(done).filter(([lid, x]) => /\.test$/.test(lid) && (x.best || 0) < 0.8).sort((a, b) => b[1].t - a[1].t)[0];
   if (failed) out.push({ href: `#/lesson/${id}/U${failed[0]}`, label: `Retake unit test (best ${Math.round((failed[1].best || 0) * 100)}%)`, why: 'Score 80% to complete the unit.' });
   const ms = mistakeStats(state, id, now);

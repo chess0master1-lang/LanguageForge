@@ -55,7 +55,7 @@ export function createRunner(el, o) {
 
   // “Can’t speak / can’t listen now”: skip those items for an hour (like being on a bus), without penalty.
   const paused = kind => { const p = S().profile; return (kind === 'speak' ? p.noSpeakUntil : p.noAudioUntil) > Date.now(); };
-  const needsAudio = e => !e.prompt && (e.audio || e.audioUrl) || e.type === 'listen' || e.type === 'dictation';
+  const needsAudio = e => !e.prompt && (e.audio || e.audioUrl) || e.type === 'listen' || e.type === 'dictation' || !!e.listenPassage;
   const skippable = e => e && ((e.input === 'speak' && paused('speak')) || (needsAudio(e) && paused('audio')));
   let trace = null, traceTries = 0;   // the handwriting pad of the open exercise
   let extra = null, parts = null;   // “Try a similar one”: asked between two items, outside the score
@@ -196,7 +196,7 @@ export function createRunner(el, o) {
 
   function actionsHTML() {
     if (answered) return html`<span class="spacer"></span><button class="btn primary lg" data-act="next" id="next">${L('Continue', 2)} ${icon('arrow')}</button>`;
-    if (ex.input === 'choice') return html`<button class="btn ghost" data-act="skip">I don’t know</button>`;
+    if (ex.input === 'choice') return html`<button class="btn ghost" data-act="skip">I don’t know</button>${needsAudio(ex) ? html`<button class="btn ghost sm" data-act="no-audio">Can’t listen now</button>` : ''}`;
     if (ex.input === 'trace') return html`<button class="btn ghost" data-act="skip">Skip</button><span class="spacer"></span><button class="btn primary lg" data-act="check" id="check">${L('Check', 2)}</button>`;
     if (ex.input === 'speak' && !hasSR(course)) return html`<button class="btn ghost sm" data-act="no-speak">Can’t speak now</button><span class="muted small">How did it go?</span>${selfButtons()}`;
     if (ex.input === 'long') return html`<button class="btn ghost" data-act="skip">Skip</button><span class="spacer"></span><button class="btn primary lg" data-act="check">${L('Check', 2)}</button>`;

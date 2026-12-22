@@ -1,0 +1,11 @@
+{
+"note": "English sides that did not match the sentence. Read one by one on 22 December 2026, model-assisted, awaiting native-speaker review. en replaces the list of translations, alts the other accepted answers.",
+"data/packs/deu.json": { "1341137": { "t": "Sie liebt ihn.", "en": ["She loves him."], "alts": [] } },
+"data/packs/ita.json": { "12059425": { "t": "I lavoratori lavorarono nel magazzino.", "en": ["The workers worked in the warehouse."], "alts": [] } },
+"data/packs/pol.json": {
+  "2829769": { "t": "Tylko dwudziestu studentów przeczytało książkę", "en": ["Only twenty students read the book."] },
+  "2832413": { "t": "Ja chcę butelkę perfum z Grasse", "en": ["I want a bottle of perfume from Grasse."] }
+},
+"data/packs/tur.json": { "6811940": { "t": "Tom müthiş bir koçtu.", "en": ["Tom was a terrific coach."] } },
+"data/everyday/es.json": { "988014335": { "t": "acción de bbva", "en": ["bbva stock"] } }
+}
