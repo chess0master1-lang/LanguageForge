@@ -331,14 +331,15 @@ export function createRunner(el, o) {
     const text = el.querySelector('#ans').value.trim(), at = ex;
     if (!text || answered) return;
     answered = true;
-    const W = await import('../core/writing.js'); if (ex !== at) return;
+    let W; try { W = await import('../core/writing.js'); } catch { if (ex === at) { answered = false; el.querySelector('#fb').innerHTML = '<p class="callout warn">The check could not be loaded. Your text is still here: try again in a moment.</p>'; } return; }
+    if (ex !== at) return;
     current.given = text;
     const { words, sentences, small, doubled } = W.mechanics(course, text), [lo, hi] = ex.words || [];
     const used = usedTargets(text, ex.targets || [], s => normalize(s, course.script));
     const ai = S().ai;
     el.querySelector('#ans').readOnly = true;
     el.querySelector('#fb').innerHTML = html`<div class="feedback meh"><div class="body">
-      <strong>${words} word${words === 1 ? '' : 's'}, ${sentences} sentence${sentences === 1 ? '' : 's'}.</strong> ${lo && words < lo ? `The task asks for at least ${lo} words.` : hi && words > hi * 1.2 ? `The task asks for no more than ${hi} words.` : ''} ${used.length ? html`Target words used: ${used.filter(u => u.used).length}/${used.length} ${used.map(u => html`<span class="tag ${u.used ? 'verified' : ''}">${u.v.t}</span>`)}` : ''}
+      <strong>${words} word${words === 1 ? '' : 's'}${sentences == null ? '' : `, ${sentences} sentence${sentences === 1 ? '' : 's'}`}.</strong> ${lo && words < lo ? `The task asks for at least ${lo} words.` : hi && words > hi * 1.2 ? `The task asks for no more than ${hi} words.` : ''} ${used.length ? html`Target words used: ${used.filter(u => u.used).length}/${used.length} ${used.map(u => html`<span class="tag ${u.used ? 'verified' : ''}">${u.v.t}</span>`)}` : ''}
       <div id="wr" aria-live="polite"></div>
       ${ex.rubric ? html`<details style="margin-top:8px"><summary>${ex.rubricLabel || 'C2 checklist'}: did your text do this?</summary><ul style="margin:6px 0 0;padding-left:18px">${ex.rubric.map(x => html`<li>${x}</li>`)}</ul></details>` : ''}
       ${ex.model ? html`<details style="margin-top:8px"><summary>Model answer (one good version, not the only one)</summary><p lang="${course.bcp47}" dir="${course.dir}" style="margin:6px 0">${ex.model[0]}</p>${ex.model[1] ? html`<p class="small muted">${ex.model[1]}</p>` : ''}</details>` : ''}
@@ -347,14 +348,15 @@ export function createRunner(el, o) {
       <div class="row" style="margin-top:10px">${isTest(ex) ? '' : html`<button class="btn sm" data-act="redraft">Improve my text</button>`}</div>
       <p class="small faint" style="margin:10px 0 4px">How well did you do the task?</p><div class="row">${selfButtons()}</div></div></div>`;
     el.querySelector('#acts').innerHTML = '';
-    el.querySelectorAll('[data-self]').forEach(b => b.onclick = () => { answered = false; selfRate(Number(b.dataset.self), true); });
+    el.querySelectorAll('[data-self]').forEach(b => b.onclick = () => { if (b.disabled) return; el.querySelectorAll('#fb [data-self], #fb [data-act=redraft]').forEach(x => { x.disabled = true; }); answered = false; selfRate(Number(b.dataset.self), true); });   // one rating a text
     const box = el.querySelector('#wr'), quoted = ws => [...new Set(ws)].map((w, i) => html`${i ? ', ' : ''}“${tl(w, course)}”`), sources = await W.writingSources(course); if (!box.isConnected) return;
-    const slips = W.spelling(course, text, sources), before = current.slips || [], fixed = before.filter(b => !slips.some(s => s.word === b.word) && !text.includes(b.word)); current.slips = [...before, ...slips.filter(s => !before.some(b => b.word === s.word))];
+    const { slips, unknown } = W.spelling(course, text, sources), now = new Set(text.match(/[\p{L}\p{M}'’-]+/gu)), fixed = (current.slips || []).filter(b => !now.has(b.word)); current.slips = slips;
     box.innerHTML = html`${fixed.length ? html`<p style="margin-top:8px">Changed since the last check: ${quoted(fixed.map(f => f.word))}.</p>` : ''}
       ${slips.length ? html`<div style="margin-top:8px"><strong>Look at the spelling again</strong><ul class="wr-list">${slips.map(s => html`<li>${tl(s.word, course)}: ${s.marks ? 'are the accents right? Compare' : 'did you mean'} <span class="w" data-w="${s.to}" tabindex="0" role="button">${tl(s.to, course)}</span>${s.marks ? '' : '?'}</li>`)}</ul><p class="tiny faint">These words are in none of the word lists here. Names and rare words can be right all the same.</p></div>` : ''}
       ${small.length ? html`<p style="margin-top:8px">A sentence starts with a small letter: ${quoted(small)}.</p>` : ''}
-      ${doubled.length ? html`<p style="margin-top:8px">Written twice in a row: ${quoted(doubled)}.</p>` : ''}
-      ${sources.words && !slips.length && !small.length && !doubled.length ? html`<p class="small" style="margin-top:8px">No misspelled word found. The check misses about one slip in five, and a wrong word that exists looks right to it.</p>` : ''}
+      ${doubled.length ? html`<p style="margin-top:8px">Written twice in a row, on purpose? ${quoted(doubled)}</p>` : ''}
+      ${unknown.length ? html`<p class="small" style="margin-top:8px">In none of the word lists here, so not checked: ${quoted(unknown.slice(0, 8))}${unknown.length > 8 ? ` and ${unknown.length - 8} more` : ''}. Look them up if you are not sure.</p>` : ''}
+      ${sources.words && !slips.length && !unknown.length ? html`<p class="small" style="margin-top:8px">No misspelled word found. The check does not see everything: a missing accent can pass, and a wrong word that exists looks right to it.</p>` : ''}
       ${sources.words ? '' : html`<p class="small faint" style="margin-top:8px">${sources.offline ? 'The word lists could not be loaded, so spelling was not checked.' : `Spelling is not checked in ${course.name}: the check is not reliable enough there.`}</p>`}`.toString();
   }
 

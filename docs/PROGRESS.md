@@ -4,6 +4,15 @@ _Last updated: 2026-12-03_
 
 This document records what is built, what is verified, what is limited, and what comes next. It is deliberately candid: nothing listed as "done" is a placeholder.
 
+## 2026-12-22 — Review fixes, wrong topic meanings, conversations for Persian, Swahili and Afrikaans (0.10.1238)
+
+- An independent review of 0.10.1236 and 0.10.1237 found 20 faults that a second reader reproduced; all are fixed with tests. The gravest: a written answer in an examination could be rated twice, which could turn a fail into a pass. Each question now counts once, with its first rating.
+- Writing check: letter openings, lists, direct speech, dots and addresses are no longer called sentences without a capital; Greek, Burmese, Tibetan and Ethiopic sentence marks count; Greek double accents and capitals are left alone; German nouns are suggested with their capital, Serbian words in the alphabet used. Words in no list are named instead of passing as right. Measured again (`spelling.mjs`): no language over 1.0 false alarm per 1,000 correct words, 72–89 % of single slips questioned.
+- Cyrillic: another letter is a wrong answer (ć for č), dj counts for đ, foreign names and abbreviations stay in Latin letters, study time is counted once a round.
+- Monthly assessment: met material is left out before the sample is drawn, so a skill no longer runs out of questions while new sentences remain; examination sentences count as met.
+- Topic units (numbers, family, body …) taught wrong meanings, because a dictionary's first translation had been taken: Spanish ir as "head", German man as "one". Of 26,100 topic words 1,301 contradicted the course's own meaning. Each was judged by an agent that knows the language, not by a native speaker: 720 replaced, 215 taken out, 366 right as they were (data/topic-decisions.json; `fix_topics.mjs --check`). Words whose meaning the course does not give elsewhere were not examined.
+- Conversations for fa, sw, af: 25 each, A1–C1; 38 courses now have them. Awaiting native-speaker review.
+
 ## 2026-12-22 — Conversations for Lithuanian, Indonesian and Vietnamese (0.10.1237)
 
 - 25 branching conversations, 90 or more phrases and the missing open questions each, A1–C1 (data/talk/lt, id, vi): 35 courses now have them. Written by one agent, read line by line by a second that changed 78, 60 and 59 entries; gate PASS (97.8 %, 99.8 %, 100 % of words attested). Awaiting native-speaker review.

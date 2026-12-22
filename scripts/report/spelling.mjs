@@ -15,14 +15,14 @@ export async function measure(id) {
   // the course teaches sentences of these passages too: they leave the word list with the passages, or the check would be measured on its own source
   const all = J(f).passages.map(p => p.text).join('\n'), course = { ...full, texts: [], vocab: full.vocab.filter(v => !/belebele|flores/i.test(`${v.src} ${v.source} ${v.id}`) && !(v.sentence && all.includes(v.t))) };
   let seed = 7, words = 0, alarms = 0, found = 0, right = 0, n = 0, real = 0, reals = 0, caps = 0; const rnd = k => (seed = (seed * 16807) % 2147483647) % k, seen = [];
-  for (const { text } of J(f).passages.slice(0, 120)) { const m = W.mechanics(course, text), r = W.spelling(course, text, src); words += m.words; alarms += r.length; caps += m.small.length + m.doubled.length; seen.push(...r.map(x => `${x.word}>${x.to}`), ...m.small.map(x => `^${x}`), ...m.doubled.map(x => `${x} ${x}`)); }
+  for (const { text } of J(f).passages.slice(0, 120)) { const m = W.mechanics(course, text), r = W.spelling(course, text, src).slips; words += m.words; alarms += r.length; caps += m.small.length + m.doubled.length; seen.push(...r.map(x => `${x.word}>${x.to}`), ...m.small.map(x => `^${x}`), ...m.doubled.map(x => `${x} ${x}`)); }
   const lex = W.lexicon(course), common = [...lex.n].filter(x => x[1] >= 8 && [...x[0]].length >= 5).map(x => x[0]);
   for (let i = 0; i < 300; i++) {
     const was = common[rnd(common.length)], w = [...was], j = 1 + rnd(w.length - 1), kind = rnd(4);
     if (kind === 0) w.splice(j, 1); else if (kind === 1) w.splice(j, 0, w[j]); else if (kind === 2) w[j] = lex.abc[rnd(lex.abc.length)]; else if (j < w.length - 1) [w[j], w[j + 1]] = [w[j + 1], w[j]];
-    if (w.join('') === was) continue; n++; const r = W.spelling(course, w.join(''), src)[0]; if (r) { found++; if (r.to === was) right++; }
+    if (w.join('') === was) continue; n++; const r = W.spelling(course, w.join(''), src).slips[0]; if (r) { found++; if (r.to === was) right++; }
   }
-  if (existsSync(`${TYPOS}/${id}.fix.tsv`)) for (const l of readFileSync(`${TYPOS}/${id}.fix.tsv`, 'utf8').split(/\r?\n/)) { const [, a, b] = l.split('\t'); if (!a || !b || /\s/.test(a + b)) continue; reals++; if (W.spelling(course, a, src)[0]?.to === b) real++; }
+  if (existsSync(`${TYPOS}/${id}.fix.tsv`)) for (const l of readFileSync(`${TYPOS}/${id}.fix.tsv`, 'utf8').split(/\r?\n/)) { const [, a, b] = l.split('\t'); if (!a || !b || /\s/.test(a + b)) continue; reals++; if (W.spelling(course, a, src).slips[0]?.to === b) real++; }
   return { id, words, alarms: 1000 * alarms / words, caps: 1000 * caps / words, found: found / n, right: right / n, real, reals, seen };
 }
 for (const id of ids.length ? ids : readdirSync(at('data/words')).map(f => f.replace('.json', ''))) {

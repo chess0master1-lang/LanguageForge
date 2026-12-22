@@ -3,6 +3,7 @@
 //    missing word, extra word, word order, wrong word. Optional subject pronouns are accepted.
 //  - English answers: contractions, spelling variants, light synonyms, articles ignored; a meaning
 //    match (token F1) is accepted unless negation or key words differ.
+import { gradeLetters } from './cyrillic.js';
 import { normalize, stripMarks, levenshtein, alternatives, grade, isLatin, answerTokens } from './grading.js';
 
 // ——— English normalisation for meaning answers ———
@@ -203,6 +204,7 @@ export function checkTarget(input, accepted, course) {
  * Combines the established checks (transliteration, missing article, accents) with the diagnosis above.
  */
 export function smartGrade(input, ex, course) {
+  if (ex.strict === 'letters') return gradeLetters(input, ex.answer);
   if (ex.mode === 'gloss') {
     if (ex.type === 'letter') return grade(input, ex.answer, { mode: 'gloss', script: course.script });
     const m = checkMeaning(input, ex.answer);

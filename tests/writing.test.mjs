@@ -7,10 +7,10 @@ const root = new URL('../', import.meta.url), P = await import('../js/data/packs
 P.setPackFetcher(async p => { if (!existsSync(new URL(p, root))) throw Object.assign(new Error(p), { status: 404 }); return JSON.parse(readFileSync(new URL(p, root), 'utf8')); });
 
 test('a misspelled word is questioned with the word meant; right words, names and elided words are not', async () => {
-  const it = await P.ensureCourse('it'), s = await W.writingSources(it), q = t => W.spelling(it, t, s).map(x => `${x.word}>${x.to}`);
+  const it = await P.ensureCourse('it'), s = await W.writingSources(it), q = t => W.spelling(it, t, s).slips.map(x => `${x.word}>${x.to}`);
   assert.deepEqual(q('Ieri ho mangatо'.replace('о', 'o') + ' una pizza con la mia famigla.'), ['mangato>mangiato', 'famigla>famiglia']);
   assert.deepEqual(q("L'uomo cercò il cerco della ruota e i tasti. Vado con Tizianella dall'amico."), []);
-  const es = await P.ensureCourse('es'), e = await W.writingSources(es), r = W.spelling(es, 'Mañana voy al jardin con mi familia.', e); assert.deepEqual(r, [{ word: 'jardin', to: 'jardín', marks: true }]);
+  const es = await P.ensureCourse('es'), e = await W.writingSources(es), r = W.spelling(es, 'Mañana voy al jardin con mi familia.', e).slips; assert.deepEqual(r, [{ word: 'jardin', to: 'jardín', marks: true }]);
 });
 
 test('sentences, small letters and doubled words are counted, dates and abbreviations left alone', async () => {
@@ -21,7 +21,7 @@ test('sentences, small letters and doubled words are counted, dates and abbrevia
 });
 
 test('without a word list nothing is questioned, and the app says why', async () => {
-  const sw = await P.ensureCourse('sw'), s = await W.writingSources(sw); assert.equal(s.words, null); assert.equal(s.offline, false); assert.deepEqual(W.spelling(sw, 'Ninapenda kusomaa vitabuu', s), []);
+  const sw = await P.ensureCourse('sw'), s = await W.writingSources(sw); assert.equal(s.words, null); assert.equal(s.offline, false); assert.deepEqual(W.spelling(sw, 'Ninapenda kusomaa vitabuu', s).slips, []);
 });
 
 test('every word put into a list is found again, and few others', () => {
@@ -29,4 +29,23 @@ test('every word put into a list is found again, and few others', () => {
   for (const w of words) for (const i of W.bloomBits(w, m * 8, 5)) { assert.ok(i >= 0 && i < m * 8 && Number.isInteger(i)); b[i >> 3] |= 1 << (i & 7); }
   const data = { k: 5, bits: Buffer.from(b).toString('base64') }; assert.ok(words.every(w => W.inWords(data, w))); assert.ok(words.filter(w => W.inWords(data, `${w}x`)).length < 320);
   for (const f of readdirSync(new URL('data/words/', root))) { const d = JSON.parse(readFileSync(new URL(`data/words/${f}`, root), 'utf8')); assert.equal(`${d.id}.json`, f); assert.ok(d.license && d.source && d.n >= 20000 && d.bits.length < 420000, f); }
+});
+
+test('letters, direct speech, dots and addresses are not mistaken for sentences without a capital', async () => {
+  const m = async (id, t) => { const x = W.mechanics(await P.ensureCourse(id), t); return [x.sentences, x.small]; };
+  for (const [id, t, n] of [['de', 'Liebe Anna,\nwie geht es dir? Mir geht es gut.', 2], ['de', '- frische Milch\n- brot', 1], ['de', '„Komm her!“ rief er laut.', 1], ['cs', '„Pojď sem!“ řekl otec.', 1], ['fr', '« Viens ! » dit-il.', 1], ['es', '—¡Ven aquí! —dijo Juan.', 1],
+    ['ru', '— Привет! — сказал он.', 1], ['pl', '– Chodź! – powiedział.', 1], ['de', 'Ich weiß nicht... vielleicht morgen.', 1], ['ru', 'Я не знаю… может быть.', 1], ['de', 'Meine Adresse ist www.beispiel.de und anna@example.com, bitte.', 1], ['el', 'Τι ώρα είναι; Πού είσαι; Θέλω νερό.', 3], ['my', 'ကျွန်တော် ကျောင်းသားပါ။ နေကောင်းလား။', 2]])
+    assert.deepEqual(await m(id, t), [n, []], `${id}: ${t}`);
+  assert.deepEqual(await m('de', 'Wir gehen! dann essen wir.'), [2, ['dann']]); assert.equal((await m('th', 'ผมชอบกินข้าว ผมไปตลาด'))[0], null);
+  for (const [id, t] of [['vi', 'Trời xanh xanh.'], ['tl', 'Nag-aaral ako araw araw.'], ['it', 'Un caffè caldo caldo.'], ['hu', 'Már már kész.']]) assert.deepEqual(W.mechanics(await P.ensureCourse(id), t).doubled, [], t);
+});
+
+test('Greek accents, capitals, nouns, the alphabet of the writer, and words nobody knows', async () => {
+  const go = async (id, t) => { const c = await P.ensureCourse(id), r = W.spelling(c, t, await W.writingSources(c)); return [r.slips.map(x => `${x.word}>${x.to}`), r.unknown]; };
+  assert.deepEqual((await go('el', 'Ποιος είναι ο άνθρωπός σου; Το πρόβλημά μου είναι μεγάλο. ΚΑΛΗΜΕΡΑ ΦΙΛΟΙ ΜΟΥ. ΕΙΜΑΙ ΕΔΩ.'))[0], []);
+  assert.deepEqual((await go('de', 'Das ist meine famlie und mein freunt.'))[0], ['famlie>Familie', 'freunt>Freund']);
+  assert.deepEqual((await go('sr', 'Ја волим шкоклу.'))[0], ['шкоклу>школу']);
+  assert.deepEqual(await go('de', 'asdfgh lkjhg'), [[], ['asdfgh', 'lkjhg']]);
+  assert.ok((await go('it', 'La mia citta è bella e il caffe è buono.'))[0].includes('citta>città'));
+  assert.deepEqual(await go('it', 'Scrivimi a maria.rossi@esempio.it, grazie.'), [[], []]);
 });

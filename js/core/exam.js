@@ -160,7 +160,7 @@ export function scoreExam(exam, results) {
   const good = r => r.ok ?? (r.verdict === 'correct' || r.verdict === 'close' || r.verdict === 'accent');
   const bySkill = {};
   for (const s of exam.sections) {
-    const nos = new Set(s.items.map(e => e.examNo)), rs = results.filter(r => nos.has((r.ex || r.item).examNo));
+    const nos = new Set(s.items.map(e => e.examNo)), rs = [...new Map(results.filter(r => nos.has((r.ex || r.item).examNo)).reverse().map(r => [(r.ex || r.item).examNo, r])).values()];   // the first answer to a question counts, once
     const n = s.items.length, c = rs.filter(good).length, fresh = s.items.filter(e => !e.again), freshNos = new Set(fresh.map(e => e.examNo)), incomplete = rs.length < n;
     bySkill[s.skill] = { correct: c, total: n, score: n ? c / n : 0, pass: n && !incomplete ? c / n >= EXAM_PASS : false, ...(incomplete ? { incomplete: true } : {}), fresh: { total: fresh.length, correct: rs.filter(r => good(r) && freshNos.has((r.ex || r.item).examNo)).length }, ...(s.independent === false ? { independent: false, label: s.label } : {}), ...(s.selfScored ? { selfScored: true } : {}) };
   }

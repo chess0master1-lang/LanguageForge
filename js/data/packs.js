@@ -355,13 +355,13 @@ export async function loadGenerated(kind, id) {
   return optional(genCache, `${kind}/${id}`, `data/${kind}/${id}.json`);
 }
 export function topicUnits(data, base) {
-  const units = [], vocab = [];
+  const units = [], vocab = []; let at = 0;   // `x`: a wrong word taken out, `r`: replaced (scripts/curriculum/fix_topics.mjs); the others keep their numbers
   (data?.units || []).forEach((t, i) => {
     const n = base + i + 1;
-    units.push({ n, level: t.level, section: t.level, part: 'Topics', k: i + 1, size: t.words.length, corpus: true, generated: true, topic: t.id,
-      title: `Topics ${t.level} · ${t.title}`, goal: `Learn ${t.words.length} words for “${t.title.toLowerCase()}”. (Built from the course dictionary — Wiktionary translation tables and core-word meanings — with real example sentences where the sentence packs have one.)`,
+    units.push({ n, level: t.level, section: t.level, part: 'Topics', k: i + 1, size: t.words.filter(w => !w.x).length, corpus: true, generated: true, topic: t.id,
+      title: `Topics ${t.level} · ${t.title}`, goal: `Learn ${t.words.filter(w => !w.x).length} words for “${t.title.toLowerCase()}”. (Built from the course dictionary — Wiktionary translation tables and core-word meanings — with real example sentences where the sentence packs have one.)`,
       can: ['Recognise each word', 'Recall and write it', 'Use it in a sentence'] });
-    for (const w of t.words) vocab.push({ id: `tp${t.id}${vocab.length}`, t: w.t, g: w.g, pos: w.pos || 'word', cat: `topics ${t.level}`, u: n, lvl: t.level, ex: w.ex || null, src: 'Wiktionary (CC BY-SA)', ...(w.tr ? { tr: w.tr } : {}) });
+    for (const w of t.words) if (w.x) at++; else vocab.push({ id: `tp${t.id}${at++}${w.r ? 'r' : ''}`, t: w.t, g: w.g, pos: w.pos || 'word', cat: `topics ${t.level}`, u: n, lvl: t.level, ex: w.ex || null, src: 'Wiktionary (CC BY-SA)', ...(w.tr ? { tr: w.tr } : {}) });
   });
   return { units, vocab };
 }

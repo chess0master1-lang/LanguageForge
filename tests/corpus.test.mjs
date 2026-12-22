@@ -214,3 +214,10 @@ test('On-device models: the languages each is said to have passed are exactly th
   const sup = JSON.parse(readFileSync(new URL('../data/speech-support.json', import.meta.url), 'utf8')).languages;
   for (const m of LOCAL_MODELS.filter(m => m.tested)) assert.deepEqual([...m.passed].sort(), Object.keys(sup).filter(id => sup[id].partners?.[m.tested]?.pass).sort(), m.tested);
 });
+
+test('topic words: no undecided conflict with the course’s own meaning, and cards keep their numbers', async () => {
+  const { topicUnits } = await import('../js/data/packs.js'), dec = JSON.parse(readFileSync(new URL('../data/topic-decisions.json', import.meta.url), 'utf8'));
+  const u = topicUnits({ units: [{ id: 'a', level: 'A1', title: 'A', words: [{ t: 'x', g: 'x' }, { t: 'y', g: 'y', x: 1 }, { t: 'z', g: 'z', r: 1 }, { t: 'w', g: 'w' }] }] }, 0);
+  assert.deepEqual(u.vocab.map(v => v.id), ['tpa0', 'tpa2r', 'tpa3']); assert.equal(u.units[0].size, 3);
+  const es = JSON.parse(readFileSync(new URL('../data/topics/es.json', import.meta.url), 'utf8')).units.flatMap(x => x.words).filter(w => !w.x); assert.ok(!es.some(w => w.t === 'ir' && w.g === 'head')); assert.ok(Object.keys(dec).length >= 60);
+});

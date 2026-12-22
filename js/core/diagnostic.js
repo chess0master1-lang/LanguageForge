@@ -15,11 +15,11 @@ function perLevel(list, levelOf, n, rnd) {
   return [...by.values()].flatMap(xs => (xs.length <= n ? xs : shuffle(xs, rnd).slice(0, n)));
 }
 
-export function itemBank(course, { tts = false, rnd = Math.random } = {}) {
+export function itemBank(course, { tts = false, rnd = Math.random, skip = () => false } = {}) {   // `skip`: words and sentences already met, left out before the sample is drawn
   const bank = [];
   const add = (skill, ex) => ex && bank.push({ ...ex, skill, diag: true, card: ex.cardId, cardId: null });
   // Sentence entries are measured with typed gap-fills (no 25% guessing as with multiple choice).
-  const words = course.vocab.filter(v => !v.sentence), sents = course.vocab.filter(v => v.sentence && !v.reserved && v.en?.[0]);
+  const words = course.vocab.filter(v => !v.sentence && !skip(v)), sents = course.vocab.filter(v => v.sentence && !v.reserved && v.en?.[0] && !skip(v));
   [...perLevel(words, v => v.lvl, 60, rnd), ...perLevel(sents, v => v.lvl, 30, rnd)].forEach(v => add('vocabulary', X.vocabExercise(course, v, { state: 'review', s: 20 }, { forceType: v.sentence ? 'cloze' : 'recognize', rnd })));
   // Real sentences also measure reading (meaning of a whole sentence) and listening (dictation) at every band.
   perLevel(sents, v => v.lvl, 12, rnd).forEach(v => add('reading', X.vocabExercise(course, v, { state: 'review', s: 20 }, { forceType: 'choose', rnd })));
@@ -28,7 +28,7 @@ export function itemBank(course, { tts = false, rnd = Math.random } = {}) {
   perLevel(course.grammar.flatMap(g => X.errorFixExercises(course, g)), e => e.level ?? 1, 40, rnd).forEach(e => add('writing', e));
   course.dialogues.forEach(d => X.comprehensionExercises(course, d, 'dialogue').forEach(e => add(tts ? 'listening' : 'reading', { ...e, listen: tts })));
   course.texts.forEach(t => X.comprehensionExercises(course, t, 'text').forEach(e => add('reading', e)));
-  const pool = X.sentencePool(course);
+  const pool = X.sentencePool(course).filter(s => !skip(s));
   // Translation items carry the level of the material they come from (sentence bands, unit levels).
   perLevel(pool, s => s.lvl ?? 0, 25, rnd).forEach(s => add('writing', { ...X.sentenceExercise(course, s, 'translate', { rnd }), level: s.lvl ?? (s.src === 'text' ? 2 : 1.5) }));
   if (tts) perLevel(pool.filter(s => !s.lvl || s.lvl <= 2), s => s.lvl ?? 0, 15, rnd).forEach(s => add('listening', { ...X.sentenceExercise(course, s, 'dictation', { rnd }), level: s.lvl ?? 1.8 }));
@@ -51,7 +51,8 @@ function moments(post) { const m = post.reduce((a, w, i) => a + w * GRID[i], 0);
 export function createDiagnostic(course, { selfLevels = {}, perSkill = 5, tts = false, skills = null, exclude = new Set(), met = null, rnd = Math.random } = {}) {
   // `met` (metTexts of exam.js): sentences and texts of lessons already done, read in Immersion or asked in an examination; grammar questions are not covered by it
   const texts = b => (b.context ? (b.context.paras || b.context.lines || []).slice(0, 3).map(l => (b.contextKind === 'dialogue' ? l[1] : l[0])) : [b.audio, b.mode === 'gloss' ? b.prompt : b.answer?.[0], course.byVocabId?.[b.cardRef]?.sentence ? course.byVocabId[b.cardRef].t : null]);
-  const bank = shuffle(itemBank(course, { tts, rnd }).filter(b => ![b.prompt, b.audio, b.card, b.answer?.[0]].some(x => x && exclude.has(x)) && !(met && b.skill !== 'grammar' && texts(b).some(t => t && met(t)))), rnd);
+  const skip = v => exclude.has(v.t) || exclude.has(v.id) || ((v.sentence || !v.id) && !!met?.(v.t));   // single words count as met only by their card
+  const bank = shuffle(itemBank(course, { tts, rnd, skip }).filter(b => ![b.prompt, b.audio, b.card, b.answer?.[0]].some(x => x && exclude.has(x)) && !(met && b.skill !== 'grammar' && texts(b).some(t => t && met(t)))), rnd);
   const list = (skills || skillsIn(bank)).filter(s => bank.some(b => b.skill === s));
   const state = Object.fromEntries(list.map(s => [s, { est: selfLevels[s] ?? 1.5, sd: 1.6, post: prior(selfLevels[s] ?? 1.5), asked: 0, correct: 0, history: [] }]));
   const used = new Set();

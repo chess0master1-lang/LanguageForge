@@ -18,12 +18,12 @@ export default function cyrillic(el, [courseId, n]) {
       <p class="small faint" style="margin-top:14px">In Immersion, every text has a button that shows it in Cyrillic.</p></div>`.toString();
     return;
   }
-  const i = Math.max(0, Math.min(last, Number(n) || 0)), step = CYRILLIC_STEPS[i], t0 = Date.now();
+  const i = Math.max(0, Math.min(last, Number(n) || 0)), step = CYRILLIC_STEPS[i]; let t0 = Date.now();
   const run = () => {
     const items = cyrillicSession(course, i), box = el.querySelector('#cy');
     createRunner(box, { course, items, onAnswer: () => {}, onFinish: sm => {
       const share = sm.total ? sm.correct / sm.total : 0;
-      store.update(s => { ensureCourse(s, course.id); const c = s.courses[course.id]; c.cyrillic = { ...c.cyrillic, [i]: Math.max(share, c.cyrillic?.[i] || 0) }; addStudyTime(s, course.id, Math.min(30, (Date.now() - t0) / 60000)); });
+      store.update(s => { ensureCourse(s, course.id); const c = s.courses[course.id]; c.cyrillic = { ...c.cyrillic, [i]: Math.max(share, c.cyrillic?.[i] || 0) }; addStudyTime(s, course.id, Math.min(30, (Date.now() - t0) / 60000)); }); t0 = Date.now();
       box.innerHTML = html`<div class="card stack"><h2>${sm.correct} of ${sm.total}</h2><p>${share >= 0.8 ? 'You can read these.' : 'Another round will help: the words change each time.'}</p><div class="row">
         ${share >= 0.8 && i < last ? html`<a class="btn primary" href="#/cyrillic/${course.id}/${i + 1}">Next step</a>` : ''}<button class="btn" data-again>Again</button><a class="btn ghost" href="#/cyrillic/${course.id}">All steps</a></div></div>`.toString();
       box.querySelector('[data-again]').onclick = run;

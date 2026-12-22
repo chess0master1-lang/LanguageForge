@@ -2,7 +2,7 @@ import { html, icon } from '../lib/dom.js';
 import { store, S, go } from '../app.js';
 import { COURSES, levelLabel } from '../data/courses/registry.js';
 import { createDiagnostic, profileFrom } from '../core/diagnostic.js';
-import { metTexts } from '../core/exam.js';
+import { askedBefore, metTexts, usedInExams } from '../core/exam.js';
 import { ensureCourse, SKILL_LABEL, uncertainty } from '../core/learner.js';
 import { hasTTS } from '../core/speech.js';
 import { createRunner } from '../ui/runner.js';
@@ -26,8 +26,11 @@ export default function assess(el, [courseId, kind = 'placement']) {
     <div class="row" style="margin-top:18px"><button class="btn primary lg" id="start">Begin ${icon('arrow')}</button><a class="btn ghost" href="#/today">Not now</a></div></div>`;
   el.querySelector('#start').onclick = () => run();
 
+  // met in lessons, in Immersion or in an examination paper
+  function metNow() { const met = metTexts(course, S()), asked = askedBefore(course, usedInExams(S(), courseId)); return t => met(t) || asked({ t }); }
+
   function run() {
-    const diag = createDiagnostic(course, { selfLevels, perSkill: 6, tts: hasTTS(course), exclude, met: monthly ? metTexts(course, S()) : null });
+    const diag = createDiagnostic(course, { selfLevels, perSkill: 6, tts: hasTTS(course), exclude, met: monthly ? metNow() : null });
     if (!diag.skills.length) { el.innerHTML = '<div class="page narrow"><p>Not enough content to assess this language yet.</p></div>'; return; }
     const host = document.createElement('div'); host.className = 'page';
     el.innerHTML = ''; el.append(host);
@@ -55,7 +58,7 @@ export default function assess(el, [courseId, kind = 'placement']) {
       <div class="eyebrow">${course.name} · results</div><h1 style="margin:6px 0 14px">Your proficiency profile</h1>
       <div class="card">${Object.entries(res).map(([k, r]) => html`<div class="skill-row"><strong>${SKILL_LABEL[k]}</strong>${rangeBar(r.est, uncertainty({ n: r.n * 2 }), r.n)}<span class="r small">${levelLabel(course, r.est)}${r.ceiling ? '+ (ceiling)' : ''} · ${Math.round(r.accuracy * 100)}%</span></div>`)}
         <div style="margin-left:132px">${ticks(course.framework === 'textual' ? ['Pre', 'Fnd', 'Guid', 'Ind', 'Std', 'Adv', 'Spec'] : ['Pre', 'A1', 'A2', 'B1', 'B2', 'C1', 'C2'])}</div></div>
-      ${(() => { const missing = (course.framework === 'textual' ? [] : ['listening', 'speaking']).filter(k => !res[k]); return missing.length ? html`<div class="callout" style="margin-top:12px">${icon('info')}<div>Not measured here: ${missing.map(k => SKILL_LABEL[k]).join(', ')}. ${missing.includes('listening') ? `Listening needs a ${course.name} voice on this device. ` : ''}Speaking can’t be scored reliably by a browser; use Conversation and Timed speaking to build evidence.</div></div>` : ''; })()}
+      ${(() => { const missing = (course.framework === 'textual' ? [] : ['reading', 'listening', 'writing', 'speaking']).filter(k => !res[k]); return missing.length ? html`<div class="callout" style="margin-top:12px">${icon('info')}<div>Not measured here: ${missing.map(k => SKILL_LABEL[k]).join(', ')}. ${missing.includes('listening') && !hasTTS(course) ? `Listening needs a ${course.name} voice on this device. ` : ''}${monthly && missing.some(k => k !== 'speaking' && (k !== 'listening' || hasTTS(course))) ? 'You have met all the material here that could measure the rest, so nothing new was left to ask. ' : ''}Speaking can’t be scored reliably by a browser; use Conversation and Timed speaking to build evidence.</div></div>` : ''; })()}
       ${Object.values(res).some(r => r.ceiling) ? html`<div class="callout warn" style="margin-top:12px">${icon('info')}<div>You answered the hardest available items correctly in at least one skill. Your true level there may be higher than LanguageForge can currently measure.</div></div>` : ''}
       <div class="grid g2" style="margin-top:16px">
         <div class="card"><h3>Strengths</h3><p class="muted">${prof.strong.map(k => SKILL_LABEL[k]).join(', ') || '—'}</p></div>

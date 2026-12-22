@@ -139,3 +139,16 @@ test('the monthly assessment leaves out sentences and texts already met', async 
   const all = run(null), left = run(metTexts(c, s)), has = (l, it) => l.some(x => x.context?.id === it.id);
   assert.ok(has(all, text) && has(all, dlg)); assert.ok(!has(left, text) && !has(left, dlg)); assert.ok(left.length > all.length / 2);
 });
+
+test('a question answered twice counts once, with its first answer', async () => {
+  const { scoreExam } = await import('../js/core/exam.js'), items = [{ examNo: 1, examKey: 'a' }, { examNo: 2, examKey: 'b' }], a = (n, ok) => ({ ex: items[n], ok });
+  const s = rs => scoreExam({ level: 'A1', items, sections: [{ skill: 'writing', items }] }, rs).bySkill.writing;
+  assert.equal(s([a(0, true), a(0, true), a(1, false)]).pass, false); assert.equal(s([a(0, false), a(0, true), a(1, true)]).correct, 1); assert.equal(s([a(0, true), a(0, true)]).incomplete, true);
+});
+
+test('with nearly everything met, the monthly assessment still finds the sentences that are new', async () => {
+  const { createDiagnostic } = await import('../js/core/diagnostic.js'), { ensureCourse } = await import('../js/data/packs.js'), c = await ensureCourse('sr');
+  const sents = c.vocab.filter(v => v.sentence && !v.reserved), fresh = new Set(sents.filter((_, i) => i % 25 === 0).map(v => v.t)); assert.ok(fresh.size > 50);
+  const d = createDiagnostic(c, { perSkill: 6, met: t => !fresh.has(t) }), n = {}; for (let x; (x = d.next());) { n[x.skill] = (n[x.skill] || 0) + 1; d.answer(x, true); }
+  assert.ok(n.reading >= 5, JSON.stringify(n));
+});

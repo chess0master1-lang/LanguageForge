@@ -25,3 +25,14 @@ test('thirty letters once each; words use only letters met; the Latin answer is 
   }
   const s = cyrillicSession(sr, 5); assert.equal(s.length, 10); for (const x of s) { assert.ok(!/[a-zčćšžđ]/i.test(x.prompt), x.prompt); assert.equal(smartGrade(x.answer[0], x, sr).verdict, 'correct'); }
 });
+
+test('another letter is another answer; a plain keyboard and dj are accepted', () => {
+  const g = (a, t) => smartGrade(t, { strict: 'letters', answer: [a], mode: 'target' }, { script: 'latin' }).verdict;
+  assert.deepEqual([['kuća', 'kuća'], ['kuća', 'kuca'], ['kuća', 'kuča'], ['sutra', 'cutra'], ['vreme', 'breme'], ['među', 'medju'], ['Dođe.', 'dodje'], ['među', 'medu'], ['kuća', '']].map(x => g(...x)), ['correct', 'accent', 'wrong', 'wrong', 'wrong', 'correct', 'correct', 'accent', 'wrong']);
+});
+
+test('foreign names and abbreviations stay in Latin letters; meanings are whole and belong to the word', async () => {
+  for (const [a, b] of [['Cirque du Soleil je cirkus', 'Cirque du Soleil је циркус'], ['u emisiji Shark Tank', 'у емисији Shark Tank'], ['Raju Xandelval', 'Raju Xandelval'], ['piše PECTOPAH', 'пише РЕСТОРАН'], ['DNK i SAD', 'ДНК и САД'], ['5 km', '5 km'], ['ip', 'ип']]) assert.equal(cyrillicOf(a), b);
+  const sr = await P.ensureCourse('sr'), wrong = /Meaning: (girl|evening|month|finger|big|man|please|welcome)$/;
+  for (let k = 0; k < 60; k++) for (const x of cyrillicSession(sr, k % 6)) { const s = x.sub || ''; assert.equal((s.match(/\(/g) || []).length, (s.match(/\)/g) || []).length, s); if (wrong.test(s)) assert.ok(!['treba', 'jesen', 'datum', 'opipati', 'bre', 'svideti', 'primiti'].includes(x.answer[0]), `${x.answer[0]} ${s}`); }
+});
