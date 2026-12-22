@@ -3,7 +3,7 @@
 ## State, 22 December 2026: read this first
 
 D = C:/Users/chess/LanguageForge-data, L = C:/Users/chess/LanguageForge-downloads.
-- **0.10.1237 (22 Dec):** Serbian Cyrillic reading (js/core/cyrillic.js); conversations for lt, id, vi in work (workflow talk-blocks-lt-id-vi, files in LanguageForge-data/talk/<id>).
+- **0.10.1237 (22 Dec):** Serbian Cyrillic reading (js/core/cyrillic.js); conversations for lt, id, vi installed; fa, sw, af in work (workflow talk-blocks-fa-sw-af, files in LanguageForge-data/talk/<id>).
 - **0.10.1236 (22 Dec):** free writing checked without AI (data/words; `build_words.mjs <ids>` then `spelling.mjs --prune`).
 - **0.10.1235 (22 Dec):** own texts: EPUB, word sets, base words (data/forms: `extract_forms.py --dict` then `build_forms.mjs`); Serbian and Uzbek data in Latin letters (after rebuilding them: `latin_script.mjs`, `pin_ease.mjs`, `build_holdback.mjs sr uz`).
 - **0.10.1234 (22 Dec):** exam sentences really unseen (data/holdback; run `node scripts/curriculum/build_holdback.mjs` again after packs, patterns, passages or word lists change, `--check` tells), more recordings held back (PROGRESS). Local sentence checks read for est slv vie npi epo cat; the queue is empty.

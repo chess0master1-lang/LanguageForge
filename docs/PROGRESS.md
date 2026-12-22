@@ -4,6 +4,12 @@ _Last updated: 2026-12-03_
 
 This document records what is built, what is verified, what is limited, and what comes next. It is deliberately candid: nothing listed as "done" is a placeholder.
 
+## 2026-12-22 — Conversations for Lithuanian, Indonesian and Vietnamese (0.10.1237)
+
+- 25 branching conversations, 90 or more phrases and the missing open questions each, A1–C1 (data/talk/lt, id, vi): 35 courses now have them. Written by one agent, read line by line by a second that changed 78, 60 and 59 entries; gate PASS (97.8 %, 99.8 %, 100 % of words attested). Awaiting native-speaker review.
+- Speaking gate still not met at A1 in the three: model conversations (3–4 of 8) and questions asked by a native voice (0 of 10).
+- The monthly assessment leaves out sentences and texts already met (it said so before without doing it).
+
 ## 2026-12-22 — Serbian: reading Cyrillic (0.10.1237)
 
 - `#/cyrillic/sr`: 30 letters in five steps, words made only of letters already met, then whole sentences; the texts in Immersion switch between Latin and Cyrillic letters (js/core/cyrillic.js).
