@@ -1,7 +1,7 @@
 // Tutor panel: reachable from any exercise without leaving it.
 import { html, raw, icon, tl } from '../lib/dom.js';
 import { sheet, S, md } from '../app.js';
-import { referenceAnswer, askAI, aiReady, systemPrompt } from '../core/tutor.js';
+import { referenceAnswer, askAI, aiReady, systemPrompt, learnerBrief } from '../core/tutor.js';
 import { overall } from '../core/learner.js';
 import { mistakeList } from '../core/mistakes.js';
 import { levelLabel } from '../data/courses/registry.js';
@@ -29,7 +29,7 @@ export function openTutor({ course, context = null, initial = '' } = {}) {
       <div id="ref-out" class="stack" style="margin-top:12px"></div>
     </div>
     <div id="tab-ai" hidden>
-      ${aiOn ? html`<p class="tiny faint">${s.ai.provider === 'local' ? `Answers come from the on-device model (${s.ai.localModel}); nothing leaves this device and nothing is billed.` : `Answers come from Claude (${s.ai.model}) using your own API key; usage is billed to your Anthropic account.`} They are labelled AI-generated and can be wrong — especially for low-resource languages.</p>
+      ${aiOn ? html`<p class="tiny faint">${s.ai.provider === 'pc' ? `Answers come from ${s.ai.pcModel} on your own computer. Nothing is billed.` : s.ai.provider === 'local' ? `Answers come from the on-device model (${s.ai.localModel}); nothing leaves this device and nothing is billed.` : `Answers come from Claude (${s.ai.model}) using your own API key; usage is billed to your Anthropic account.`} They are labelled AI-generated and can be wrong — especially for low-resource languages.</p>
         <div class="chat" id="ai-chat" style="margin:10px 0"></div>
         <form id="ai-form" class="row nowrap"><input class="input" id="ai-q" placeholder="Ask anything about ${course.name}…"><button class="btn primary">Ask</button></form>`
       : html`<div class="callout">${icon('info')}<div>The AI tutor is optional and off. Turn it on in Settings → AI tutor, with the free on-device model or your own Anthropic API key. Without it, the reference tutor answers from verified course content only.</div></div>`}
@@ -72,7 +72,7 @@ export function openTutor({ course, context = null, initial = '' } = {}) {
       chat.insertAdjacentHTML('beforeend', '<div class="msg bot" id="typing">…</div>');
       try {
         const mistakes = mistakeList(S(), course.id).slice(0, 8).map(m => `“${m.given || '(no answer)'}” for “${m.want}”${m.cat ? ` (${m.cat})` : ''}`);
-        const res = await askAI(S().ai, { system: systemPrompt({ course, levelLabel: lvl, mode: S().profile.tutorMode, mistakes }), messages: msgs.filter(m => !m.failed).map(m => ({ role: m.role, content: m.content })) });
+        const res = await askAI(S().ai, { system: systemPrompt({ course, levelLabel: lvl, mode: S().profile.tutorMode, mistakes, extra: learnerBrief(S(), course) }), messages: msgs.filter(m => !m.failed).map(m => ({ role: m.role, content: m.content })) });
         msgs.push({ role: 'assistant', content: res.text });
       } catch (err) { msgs.push({ role: 'assistant', content: `⚠️ ${err.message}`, failed: true }); }
       draw();

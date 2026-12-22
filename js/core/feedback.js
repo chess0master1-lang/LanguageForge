@@ -1,6 +1,7 @@
 // Explanations for a wrong answer, built only from the course's own data (verb tables, genders, glosses, grammar
 // topics) and the learner's history. Nothing is guessed: when the data cannot explain an error, nothing is said.
-import { normalize } from './grading.js';
+import { normalize, answerTokens } from './grading.js';
+import { sentTokens, sentencePool, sentenceExercise, grammarExercises, errorFixExercises, vocabExercise } from './exercises.js';
 import { lookupWord } from '../data/courses/_make.js';
 
 const LABEL = { inflection: 'word-ending', article: 'article and gender', order: 'word-order', missing: 'missing-word', extra: 'extra-word', word: 'word-choice', typo: 'spelling', accent: 'accent', negation: 'negation', meaning: 'meaning' };
@@ -116,4 +117,37 @@ export function explainMistake(course, ex, r, state = null) {
     if (week >= 3) lines.push(`${week} ${LABEL[cat]} mistakes this week: your daily lesson adds targeted practice for them.`);
   }
   return { lines, grammar };
+}
+
+const bare = w => w.replace(/^[\p{P}\p{S}]+|[\p{P}\p{S}]+$/gu, '');
+/**
+ * Everything the course can say about one answered exercise, for the “Explain” panel: other accepted answers, the words
+ * of the answer with their meanings, further examples of the point missed, the grammar topic, and one similar exercise.
+ * Built from the course's own data; a part it has nothing for is left empty.
+ */
+export function explainParts(course, ex, r = {}, { rnd = Math.random } = {}) {
+  const want = String(r.expected || ex.answer?.[0] || ''), open = ex.mode === 'open';
+  const target = open ? '' : ex.mode === 'gloss' ? String(ex.item?.t || ex.audio || (ex.promptTl ? ex.prompt : '') || '') : want;
+  const same = (a, b) => normalize(a, course.script) === normalize(b, course.script);
+  const also = open ? [] : [...new Set(ex.answer || [])].filter(a => a && !same(a, want)).slice(0, 3);
+  const words = [], seen = new Set();
+  for (const w of target ? sentTokens(course, target).map(bare).filter(Boolean) : []) {
+    const v = lookupWord(course, w);
+    if (v && !seen.has(v.id)) { seen.add(v.id); words.push({ w, base: v.t, g: meaningOf(v) }); }
+  }
+  const missed = (r.errors || []).find(e => e.e)?.e;
+  const focus = missed || (ex.item && !ex.item.sentence ? ex.item.t : [...sentTokens(course, target)].map(bare).sort((a, b) => b.length - a.length)[0] || '');
+  const key = answerTokens(focus, course).join(' '), level = ex.level ?? 1;
+  const near = !key ? [] : sentencePool(course)
+    .filter(s => s.en && !same(s.t, target) && (s.lvl == null || s.lvl <= level + 1) && ` ${answerTokens(s.t, course).join(' ')} `.includes(` ${key} `))
+    .sort((a, b) => a.t.length - b.t.length).slice(0, 12);
+  const examples = near.slice(0, 2).map(s => ({ t: s.t, en: s.en }));
+  const topic = (course.grammar || []).find(g => g.id === ex.grammarId) || null;
+  const grammar = topic ? { id: topic.id, title: topic.title, summary: topic.summary } : (() => { const e = (r.errors || []).find(x => ['inflection', 'article', 'order'].includes(x.type)); const g = e && grammarFor(course, e.e || '', e.type), full = g && course.grammar.find(x => x.id === g.id); return full ? { id: full.id, title: full.title, summary: full.summary } : null; })();
+  let follow = null;
+  if (topic) { const more = [...grammarExercises(course, topic), ...errorFixExercises(course, topic)].filter(e => e.prompt !== ex.prompt); follow = more[Math.floor(rnd() * more.length)] || null; }
+  if (!follow && near[2]) follow = sentenceExercise(course, near[2], 'order', { rnd }) || sentenceExercise(course, near[2], 'translate', { rnd });
+  if (!follow && ex.item && ex.type !== 'recall') follow = vocabExercise(course, ex.item, null, { rnd, forceType: 'recall' });
+  if (follow) follow = { ...follow, cardId: null, cardKind: null, cardRef: null, hint: null, retry: true, follow: true };
+  return { want, also, words: words.slice(0, 12), examples, grammar, follow };
 }

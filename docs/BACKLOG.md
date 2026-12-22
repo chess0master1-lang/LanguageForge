@@ -8,12 +8,15 @@ docs/BLOCKERS.md. Nothing here lowers an audit standard or claims a learner reac
 
 Full list with fixes: docs/COMPARISON.md, "Feature matrix, audit of 22 December 2026". High-impact gaps still open, in order:
 
-- [ ] Explain my answer: examples, other accepted answers and a follow-up exercise, for every course; tap a word for its meaning in any exercise.
-- [ ] Say-it-from-memory stack at the end of vocabulary lessons; pronunciation pairs and conversations as steps of the unit.
+- [x] Explain my answer: examples, other accepted answers and a follow-up exercise, for every course; words in the feedback open on tap.
+- [ ] Tap a word in the question itself; dictionary fallback for forms the course lacks (data/dict is English to language, so it needs a reverse index).
+- [x] Say-it-from-memory stack at the end of vocabulary lessons.
+- [ ] Pronunciation pairs and conversations as steps of the unit.
 - [ ] Each word tracked apart for reading, recall, spelling, listening and saying; exercise chosen by the weakest.
 - [ ] Goals that change words, scenarios and order; one explained next step on Today; retention tests after 7, 30 and 90 days; proven level beside the estimate.
 - [ ] Own articles, books, subtitles and audio in Immersion, tap to review.
-- [ ] Connect a model on the learner's own PC; a tutor that remembers; conversation levels and saved corrections.
+- [~] Connect a model on the learner's own PC (built; try a real model when the graphics card is free).
+- [ ] A tutor that remembers past conversations; conversation levels and saved corrections.
 - [ ] Letters: writing and hearing them; feedback on free writing without AI.
 
 ## 0. A0–C1 completion across all skills (owner's directive, 2 December night: top priority)

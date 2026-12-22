@@ -131,4 +131,4 @@ Text only: which free on-device models passed the conversation test in the learn
 App modules import courses from js/data/courses/registry.js, never index.js (scripts and tests only). A course is a stub until `ensureCourse` or `loadCourse` has run.
 js/main.js clears the handlers a view put on <main>, shows a retry card when a course did not load and warns when saving fails. js/views/welcome.js is the new first visit; Settings opens the same page as a profile editor.
 js/ui/runner.js: `exam: true` or `ex.test`/`ex.diag` means no Ask, hints or second tries; `stop()` ends recording and sound, so views must return it as cleanup. index.html holds the loading and failure message (#boot).
-
+js/ui/runner.js also: Explain panel, `[data-w]` words, `ex.stack` (say from memory), `ex.follow` (outside count and score). js/views/settings.js: AI source `pc` (`ai.pcUrl`, `ai.pcModel`). js/views/conversation.js: text.

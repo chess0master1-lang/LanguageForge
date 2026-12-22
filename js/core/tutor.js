@@ -91,10 +91,44 @@ export async function askClaude({ apiKey, model = 'claude-opus-5-5', system, mes
 }
 
 /** Is an AI backend configured? Cloud needs the learner's key; on-device needs a chosen model (and WebGPU at call time). */
-export const aiReady = ai => !!ai?.enabled && (ai.provider === 'local' ? !!ai.localModel : !!ai.apiKey);
+export const aiReady = ai => !!ai?.enabled && (ai.provider === 'pc' ? !!(ai.pcUrl && ai.pcModel) : ai.provider === 'local' ? !!ai.localModel : !!ai.apiKey);
 
-/** One entry point for every AI feature: the learner's own Claude key, or the optional on-device model. */
+/** The address of an OpenAI-compatible server (Ollama, LM Studio, llama.cpp) without a trailing /v1. */
+export const pcBase = url => String(url || '').trim().replace(/\/+$/, '').replace(/\/v1$/, '');
+async function pcFetch(url, path, body = null, ms = 180000) {
+  const stop = new AbortController(), timer = setTimeout(() => stop.abort(), ms);
+  try {
+    const r = await fetch(`${pcBase(url)}/v1/${path}`, { signal: stop.signal, ...(body ? { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) } : {}) });
+    const j = await r.json().catch(() => null);
+    if (!r.ok) throw new Error(`The model server answered with an error (${r.status}): ${j?.error?.message || j?.error || 'no details'}`);
+    return j;
+  } catch (e) {
+    if (e.name === 'AbortError') throw new Error('The model took too long to answer. A smaller model may fit your computer better.');
+    if (e instanceof TypeError) throw new Error('No answer from the model server. Check that it is running and that it accepts requests from this page (Settings explains how).');
+    throw e;
+  } finally { clearTimeout(timer); }
+}
+/** The models the learner's own server offers. */
+export const pcModels = async url => ((await pcFetch(url, 'models', null, 8000))?.data || []).map(m => m.id).filter(id => !/embed/i.test(id)).sort();
+/** Ask a model on the learner's own computer. Its private reasoning, when it writes any, is left out. */
+export async function askPC({ url, model, system, messages, maxTokens = 1500 }) {
+  const j = await pcFetch(url, 'chat/completions', { model, stream: false, max_tokens: maxTokens, messages: [...(system ? [{ role: 'system', content: system }] : []), ...messages] });
+  const c = j?.choices?.[0], text = String(c?.message?.content || '').replace(/<think>[\s\S]*?(<\/think>|$)/g, '').trim();
+  if (!text) throw new Error('The model returned no answer. Try again or choose another model.');
+  return { text, truncated: c.finish_reason === 'length' };
+}
+
+/** What the tutor should know about this learner: goals, weak skills and the unit they are on. */
+export function learnerBrief(state, course) {
+  const cs = state.courses?.[course.id]; if (!cs) return '';
+  const weak = Object.entries(cs.skills || {}).filter(([, s]) => s.n >= 8).sort((a, b) => a[1].est - b[1].est).slice(0, 2).map(([k]) => k);
+  const goals = cs.path?.objectives || [];
+  return [weak.length ? `Weakest measured skills: ${weak.join(', ')}.` : '', goals.length ? `Learning goals: ${goals.join(', ')}.` : ''].filter(Boolean).join(' ');
+}
+
+/** One entry point for every AI feature: the learner's own Claude key, the on-device model, or a model on their own computer. */
 export async function askAI(ai, { system, messages, maxTokens = 8000, effort = 'low', onProgress = null }) {
+  if (ai?.provider === 'pc') return askPC({ url: ai.pcUrl, model: ai.pcModel, system, messages, maxTokens: Math.min(maxTokens, 3000) });
   if (ai?.provider === 'local') {
     const { askLocal } = await import('./localai.js');
     return askLocal({ model: ai.localModel, system, messages, maxTokens: Math.min(maxTokens, 2000), onProgress });

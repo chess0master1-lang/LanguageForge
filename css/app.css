@@ -394,3 +394,9 @@ details.disc[open] summary::after { content: '–'; }
 .streak-banner svg { color: var(--accent); }
 .streak-banner.milestone { background: var(--accent); color: var(--on-accent); }
 .streak-banner.milestone svg { color: var(--on-accent); }
+/* Explain panel inside the feedback, and words that open their entry */
+.explain { margin-top: 12px; padding-top: 4px; border-top: 1px solid var(--line); }
+.explain .xp { margin-top: 10px; } .explain h4 { font-size: .8rem; margin: 0 0 3px; color: var(--ink-2); }
+.explain ul { margin: 0; padding-left: 0; list-style: none; } .explain li { padding: 3px 0; }
+.runner [data-w] { cursor: pointer; text-decoration: underline dotted; text-underline-offset: 4px; text-decoration-thickness: 1px; }
+.runner [data-w]:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }

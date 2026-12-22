@@ -74,25 +74,7 @@ test('FLEURS listening packs: native audio on disk, English, CC BY 4.0, attached
   }
 });
 
-test('every studiable language builds a course with lessons, practice and a placement test', async () => {
-  const ids = CATALOG.filter(l => l.pack && !l.alias && !l.parent).map(l => l.id);
-  assert.ok(ids.length >= 200, `${ids.length} pack languages`);
-  for (const id of ids) {
-    const c = await ensureCourse(id);
-    assert.ok(c && c.vocab.length >= 30, `${id}: course built`);
-    const s = defaultState(); ensureStudy(s, c.id);
-    const L = buildDailyLesson(s, c, 30, { rnd: rng(3) });
-    const items = L.blocks.flatMap(b => b.items);
-    assert.ok(items.length >= 3, `${id}: daily lesson has items`);
-    for (const ex of items) { assert.ok(ex.mode === 'open' || ex.answer.length, `${id}/${ex.type}`); recordAnswer(s, ex, { verdict: 'correct' }); }
-    for (const [cid, card] of Object.entries(s.cards)) assert.ok(exerciseForCard(c, cid, card, {}) || cid.includes('|m|'), `${id}: rebuild ${cid}`);
-    const gen = practiceGenerator(s, c, { type: 'mixed', rnd: rng(5) });
-    for (let i = 0; i < 25; i++) assert.ok(gen(), `${id}: practice item ${i}`);
-    const d = createDiagnostic(c, { perSkill: 3, rnd: rng(1) });
-    let n = 0; for (let it = d.next(); it && n < 40; it = d.next(), n++) d.answer(it, true);
-    assert.ok(n >= 3, `${id}: placement test has items`);
-  }
-});
+// “every studiable language builds a course …” runs in tests/languages-1.test.mjs to languages-6.test.mjs.
 
 test('sentence answers: the original and every alternative grade as correct', async () => {
   const c = await ensureCourse('es');

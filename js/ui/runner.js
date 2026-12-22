@@ -3,9 +3,9 @@ import { html, raw, esc, icon, tl, shuffle, toast } from '../lib/dom.js';
 import { aiReady } from '../core/tutor.js';
 import { grade, normalize, compareTranscript, unspaced } from '../core/grading.js';
 import { smartGrade, checkResponse } from '../core/checker.js';
-import { explainMistake } from '../core/feedback.js';
+import { explainMistake, explainParts } from '../core/feedback.js';
 import { speak, hasTTS, hasSR, recognize, recognizeLong, canRecord, startRecording, pauseStats, voiceFor } from '../core/speech.js';
-import { usedTargets, TYPES } from '../core/exercises.js';
+import { usedTargets, TYPES, sentTokens } from '../core/exercises.js';
 import { scriptOf, drillGlyph } from '../data/scripts.js';
 import { L, S, store } from '../app.js';
 import { openTutor } from './tutor-panel.js';
@@ -47,6 +47,7 @@ export function charsFor(course) {
 export function createRunner(el, o) {
   const course = o.course;
   const results = [];
+  let last = {};
   let idx = 0, ex = null, answered = false, itemStart = 0, hinted = false, current = null, recCtl = null, wrongStreak = 0;
   const items = o.items ? o.items.slice() : null;
   const tts = hasTTS(course);
@@ -56,7 +57,12 @@ export function createRunner(el, o) {
   const paused = kind => { const p = S().profile; return (kind === 'speak' ? p.noSpeakUntil : p.noAudioUntil) > Date.now(); };
   const needsAudio = e => !e.prompt && (e.audio || e.audioUrl) || e.type === 'listen' || e.type === 'dictation';
   const skippable = e => e && ((e.input === 'speak' && paused('speak')) || (needsAudio(e) && paused('audio')));
+  let extra = null, parts = null;   // “Try a similar one”: asked between two items, outside the score
+  const advance = () => { if (!ex?.follow) idx++; show(); };
+  // The words of a sentence, each one opening its entry when tapped.
+  const tappable = text => html`<bdi dir="${course.dir}" lang="${course.bcp47}" class="${`script-${course.script}`}">${raw(sentTokens(course, text).map(w => (/\p{L}/u.test(w) ? html`<span class="w" data-w="${w.replace(/^[\p{P}\p{S}]+|[\p{P}\p{S}]+$/gu, '')}" tabindex="0" role="button">${w}</span>` : esc(w)).toString()).join(unspaced(course) ? '' : ' '))}</bdi>`;
   function nextItem() {
+    if (extra) { const e = extra; extra = null; return e; }
     if (items) { while (skippable(items[idx])) idx++; return items[idx] || null; }
     for (let i = 0; i < 20; i++) { const e = o.next(); if (!skippable(e)) return e; }
     return o.next();
@@ -194,7 +200,9 @@ export function createRunner(el, o) {
   const selfButtons = () => html`<button class="btn sm" data-self="1">Couldn’t</button><button class="btn sm" data-self="2">Hard</button><button class="btn sm" data-self="3">Good</button><button class="btn sm" data-self="4">Easy</button>`;
 
   function wire() {
+    const openWord = async w => { const { wordSheet } = await import('../views/immersion.js'); wordSheet(course, w.dataset.w); };
     el.onclick = async e => {
+      const w = e.target.closest('[data-w]'); if (w) return openWord(w);
       const t = e.target.closest('button');
       if (!t) return;
       const act = t.dataset.act;
@@ -207,17 +215,19 @@ export function createRunner(el, o) {
       if (act === 'play-ctx') { for (const [, line] of ex.context.lines) { if (!(await speak(line, course))) break; } }
       if (act === 'hint') { hinted = true; el.querySelector('#hint').textContent = ex.hint; }
       if (act === 'check') check();
-      if (act === 'skip') { if (ex.input === 'speak' || (ex.audio && !tts && !ex.audioUrl && !ex.prompt)) { idx++; show(); } else submit({ verdict: 'wrong', given: '' }); }   // no voice or no microphone is not a mistake
-      if (act === 'next') { idx++; show(); }
+      if (act === 'skip') { if (ex.input === 'speak' || (ex.audio && !tts && !ex.audioUrl && !ex.prompt)) { advance(); } else submit({ verdict: 'wrong', given: '' }); }   // no voice or no microphone is not a mistake
+      if (act === 'next') { advance(); }
       if (act === 'accept') accept();
       if (act === 'ask') { if (!answered) hinted = true; openTutor({ course, context: answered ? { prompt: ex.prompt || ex.audio, expected: ex.answer?.[0], given: current.given, explain: ex.explain, type: typeLabel(ex) } : { prompt: ex.prompt, type: typeLabel(ex), open: true } }); }
+      if (act === 'explain') explain(t);
+      if (act === 'follow' && parts?.follow) { idx += ex.follow ? 0 : 1; extra = parts.follow; show(); }
       if (act === 'listen') doListen(t);
       if (act === 'talk') doTalk(t);
       if (act === 'no-speak' || act === 'no-audio') {
         const until = Date.now() + 60 * 60 * 1000;
         store.update(st => { st.profile[act === 'no-speak' ? 'noSpeakUntil' : 'noAudioUntil'] = until; });
         toast(act === 'no-speak' ? 'Speaking items paused for an hour. No penalty.' : 'Listening items paused for an hour. No penalty.');
-        idx++; show();
+        advance();
       }
       if (act === 'record') doRecord(t);
       if (act === 'ai-feedback') aiFeedback(t);
@@ -225,12 +235,29 @@ export function createRunner(el, o) {
       if (act === 'play-target') { if (ex.audioUrl) play(1); else if (ex.nativeUrl) new Audio(ex.nativeUrl).play().catch(() => speak(ex.audioAfter || ex.answer?.[0], course)); else speak(ex.audioAfter || ex.audio || ex.answer?.[0], course); }
     };
     const inp = el.querySelector('#ans');
-    if (inp && inp.tagName === 'INPUT') inp.onkeydown = e => { if (e.key === 'Enter' && !e.isComposing) { e.preventDefault(); e.stopPropagation(); answered ? (idx++, show()) : check(); } };
+    if (inp && inp.tagName === 'INPUT') inp.onkeydown = e => { if (e.key === 'Enter' && !e.isComposing) { e.preventDefault(); e.stopPropagation(); answered ? advance() : check(); } };
     el.onkeydown = e => {
-      if (answered && e.key === 'Enter' && !e.target.closest('textarea, button, a, audio')) { e.preventDefault(); idx++; show(); }
+      if (e.key === 'Enter' && e.target.closest('[data-w]')) { e.preventDefault(); return openWord(e.target.closest('[data-w]')); }
+      if (answered && e.key === 'Enter' && !e.target.closest('textarea, button, a, audio, [data-w]')) { e.preventDefault(); advance(); }
       if (!answered && ex.input === 'choice' && /^[1-9]$/.test(e.key)) { const i = Number(e.key) - 1; if (i < ex.choices.length) pickChoice(i); }
     };
     if (!el.hasAttribute('tabindex')) el.setAttribute('tabindex', '-1');
+  }
+
+  function explain(btn) {
+    const box = el.querySelector('#explain'); if (!box) return;
+    if (box.innerHTML) { box.innerHTML = ''; btn.setAttribute('aria-expanded', 'false'); return; }
+    parts = explainParts(course, ex, last);
+    const p = parts, row = (h, body) => html`<div class="xp"><h4>${h}</h4>${body}</div>`;
+    box.innerHTML = html`<div class="explain">
+      ${last.given && last.verdict !== 'correct' ? row('Your answer', html`<div>${last.given}</div>`) : ''}
+      ${p.also.length ? row('Also accepted', p.also.map(a => html`<div>${ex.mode === 'gloss' ? a : tappable(a)}</div>`)) : ''}
+      ${p.words.length ? row('Word by word', html`<ul>${p.words.map(w => html`<li><span class="w" data-w="${w.w}" tabindex="0" role="button">${tl(w.w, course)}</span> ${w.g}${normalize(w.base, course.script) === normalize(w.w, course.script) ? '' : html` <span class="faint">(from ${tl(w.base, course)})</span>`}</li>`)}</ul>`) : ''}
+      ${p.grammar ? row('The rule', html`<div><strong>${p.grammar.title}</strong>${p.grammar.summary ? html`: ${p.grammar.summary}` : ''}</div>`) : ''}
+      ${p.examples.length ? row('More examples', p.examples.map(x => html`<div style="margin-bottom:6px">${tappable(x.t)}<div class="small muted">${x.en}</div></div>`)) : ''}
+      ${!p.words.length && !p.grammar && !p.examples.length && !p.also.length ? html`<p class="small muted">The course has nothing more on this one. The tutor can search it for related words.</p>` : ''}
+      <div class="row" style="margin-top:10px">${p.follow ? html`<button class="btn sm" data-act="follow">Try a similar one</button>` : ''}<button class="btn sm ghost" data-act="ask">Ask the tutor</button></div></div>`.toString();
+    btn.setAttribute('aria-expanded', 'true');
   }
 
   function insertChar(ch) {
@@ -444,9 +471,13 @@ Write ${kind} in ${course.name} at CEFR ${lvl}, as a strong learner at that leve
     current.given = r.given ?? current.given;
     const ok = r.verdict === 'correct' || r.verdict === 'accent' || r.verdict === 'close';
     const res = { ex, ok, verdict: r.verdict, given: current.given, expected: r.expected || ex.answer?.[0], ms, hinted, self: r.self, noSkill: r.noSkill, category: r.category };
-    results.push(res);
+    if (!ex.follow) results.push(res);
+    parts = null;
     o.onAnswer?.(ex, { verdict: r.verdict, hinted, ms, self: r.self, noSkill: r.noSkill || ex.retry, category: r.category, given: current.given });
     wrongStreak = ok ? 0 : wrongStreak + 1;
+    last = { given: current.given, verdict: r.verdict, errors: r.errors, expected: r.expected };
+    // From memory, out loud: a word that did not come goes to the back of the stack, twice at most.
+    if (!ok && items && ex.stack && (ex.stack < 3)) items.push({ ...ex, stack: ex.stack + 1, retry: true });
     // Mistakes come back once at the end of the block (successive relearning), without re-scoring the card.
     if (!ok && items && o.requeue !== false && !ex.retry && !r.selfRated && ex.input !== 'long' && ex.input !== 'speak' && !isTest(ex)) {
       const again = { ...ex, retry: true, cardId: null, instruction: `Try again · ${ex.instruction || ''}` };
@@ -467,15 +498,15 @@ Write ${kind} in ${course.name} at CEFR ${lvl}, as a strong learner at that leve
       if (fb && !r.long) fb.innerHTML = html`<div class="feedback ${cls}">${icon(ok ? 'check' : 'x', 22)}<div class="body">
         <strong>${head}.</strong> ${r.note || ''}
         ${more.lines.length ? html`<ul class="small" style="margin:6px 0 0;padding-left:18px">${more.lines.map(l => html`<li>${l}</li>`)}</ul>` : ''}        ${r.diff && r.diff.some(d => d.kind !== 'ok') ? html`<div class="diff" dir="${course.dir}" lang="${course.bcp47}" aria-label="Your answer, word by word">${r.diff.map(d => html`<span class="dw dw-${d.kind}" title="${d.kind === 'missing' ? 'missing' : d.fix ? `→ ${d.fix}` : d.kind}">${d.t}</span> `)}</div>` : ''}
-        ${showExp && expectedText && ex.mode !== 'open' ? html`<div class="exp">${ex.mode === 'gloss' ? expectedText : tl(expectedText, course)}</div>` : ''}
+        ${showExp && expectedText && ex.mode !== 'open' ? html`<div class="exp">${ex.mode === 'gloss' ? expectedText : tappable(expectedText)}</div>` : ''}
         ${ex.reveal ? html`<div class="small muted">${ex.reveal}</div>` : ''}
         ${ex.explain ? html`<div class="small" style="margin-top:4px">${ex.explain}</div>` : ''}
         ${ex.item && ex.mode === 'gloss' && ex.item.tr ? html`<div class="small muted">${ex.item.tr}</div>` : ''}
         <div class="row" style="margin-top:8px">
           ${(ex.audioAfter || (ex.mode === 'target' && ex.answer?.[0])) && (tts || ex.audioUrl || ex.nativeUrl) ? html`<button class="btn sm" data-act="play-target">${icon('volume', 16)} Hear it</button>` : ''}
           ${!ok && !isTest(ex) && ['text', 'order', 'speak'].includes(ex.input) && current.given ? html`<button class="btn sm ghost" data-act="accept">My answer was right</button>` : ''}
-          <button class="btn sm ghost" data-act="ask">${icon('bulb', 16)} Why?</button>
-        </div></div></div>`;
+          ${o.exam || ex.diag || ex.mode === 'open' ? '' : html`<button class="btn sm ghost" data-act="explain" aria-expanded="false">${icon('bulb', 16)} Explain</button>`}
+        </div><div id="explain"></div></div></div>`;
     }
     el.querySelector('#acts').innerHTML = actionsHTML();
     setTimeout(() => el.querySelector('#next')?.focus({ preventScroll: true }), 30);

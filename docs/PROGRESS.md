@@ -4,6 +4,13 @@ _Last updated: 2026-12-03_
 
 This document records what is built, what is verified, what is limited, and what comes next. It is deliberately candid: nothing listed as "done" is a placeholder.
 
+## 2026-12-22 — Explain, words you can tap, say it from memory, a model on your own computer
+
+- Explain (after right and wrong answers, not in examinations): the learner's answer, other accepted answers, each word with its meaning, the rule, further examples with the missed word, and a similar exercise outside the score. From course data only (js/core/feedback.js `explainParts`); tests/explain.test.mjs tries six languages.
+- Words in the feedback open their entry when tapped. New-words lessons end with a say-it-from-memory stack; a miss returns at the end.
+- AI source "On my computer" (Ollama, LM Studio or similar). Tested against a stand-in server only: the graphics card was busy, so no real model has answered yet. The AI tutor is now told the actual recent mistakes, weak skills and goals.
+- The slowest test runs in six parts at once (tests/languages-*.test.mjs), same coverage.
+
 ## 2026-12-22 — starts in seconds, stricter marking, three taps to the first lesson
 
 - Start: the first page loaded all 187 courses (1,043 files, 32 MB) and stayed blank when one file failed. It now loads summaries and then only the learner's own course (js/data/courses/registry.js, parts.js; 38 files, 0.76 MB measured). tests/registry.test.mjs proves every course is identical either way. A failed start shows a message with "Try again".

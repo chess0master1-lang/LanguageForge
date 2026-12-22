@@ -281,6 +281,9 @@ export function buildUnitLesson(state, course, lessonId, opts = {}) {
       const types = isCorpus ? ['choose', 'order', 'listen', 'recall'] : ['choose', 'recognize', 'listen', 'recall'];
       const ex = types.flatMap(t => slice.map(v => forced(course, state, v, t === 'listen' && !opts.tts && !v.audio ? (isCorpus ? 'cloze' : 'recall') : t, o)));
       block('new', lesson.title, 'language', isCorpus ? 'Meet five real sentences, then understand, rebuild, hear and recall each one.' : 'Meet the new words, then recognise, hear and recall each one.', ex, { intro: { kind: 'vocab', items: slice, newWords: Object.fromEntries(slice.filter(v => v.nw).map(v => [v.id, v.nw])), lookup: true } });
+      // From memory, out loud (or typed when speaking is paused): the words just learned, one after another. A miss returns at the end.
+      if (!isCorpus && course.framework !== 'textual') block('say', 'Say it from memory', 'output', 'See the meaning, say the word. What does not come yet returns at the end of the stack.',
+        shuffled(slice, rnd).slice(0, 5).map(v => ({ ...X.speakingExercise(course, { t: v.t, en: String(v.g).split(';')[0], tr: v.tr || null, lvl: levelIndex(v.lvl || unit.level) }, 'produce', o), stack: 1 })));
       break;
     }
     case 'words': {

@@ -45,13 +45,17 @@ export default function settings(el) {
 
       <h2 style="margin:26px 0 10px">AI tutor <span class="tag ai">optional</span></h2>
       <div class="card">
-        <p class="small">LanguageForge works fully without AI. For open conversation, corrections of your writing and talks, and a chat tutor, choose either a <strong>free on-device model</strong> (runs in this browser, private, no key; a one-time download of several GB and a computer with a recent GPU work best) or <strong>your own</strong> Anthropic API key (strongest, especially for smaller languages).</p>
+        <p class="small">LanguageForge works fully without AI. For open conversation, corrections of your writing and talks, and a chat tutor, choose a <strong>model on your own computer</strong> (Ollama or LM Studio, free and private), a <strong>free on-device model</strong> (runs in this browser, private, no key; a one-time download of several GB and a computer with a recent GPU work best) or <strong>your own</strong> Anthropic API key (strongest, especially for smaller languages).</p>
         <ul class="small muted" style="padding-left:18px"><li>The key is stored only in this browser’s local storage and sent only to Anthropic’s API. It is never included in backups.</li>
           <li><strong>Usage is billed to your Anthropic account.</strong> Nothing is called unless you use an AI feature.</li>
           <li>AI answers are always labelled. They can be wrong, especially for Coptic, Aramaic and other low-resource languages.</li>
           <li>Keep keys private — anyone with access to this device and browser profile could read it.</li></ul>
         <div class="setting"><div class="txt"><strong>Enable AI features</strong></div><label class="switch"><input type="checkbox" id="ai-on" ${s.ai.enabled ? 'checked' : ''} aria-label="Enable AI"><span></span></label></div>
-        <div class="field" style="margin-top:8px"><label for="ai-provider">AI source</label><select class="input" id="ai-provider"><option value="local" ${s.ai.provider === 'local' ? 'selected' : ''}>On this device — free and private (WebGPU)</option><option value="claude" ${s.ai.provider !== 'local' ? 'selected' : ''}>Claude — your own Anthropic API key (billed to you)</option></select></div>
+        <div class="field" style="margin-top:8px"><label for="ai-provider">AI source</label><select class="input" id="ai-provider"><option value="pc" ${s.ai.provider === 'pc' ? 'selected' : ''}>On my computer: Ollama, LM Studio or similar (free)</option><option value="local" ${s.ai.provider === 'local' ? 'selected' : ''}>On this device — free and private (WebGPU)</option><option value="claude" ${s.ai.provider === 'claude' ? 'selected' : ''}>Claude — your own Anthropic API key (billed to you)</option></select></div>
+        <div class="card flat" style="margin-top:10px"><div class="field"><label for="ai-pc-url">Model on my computer: server address</label><input class="input" id="ai-pc-url" inputmode="url" autocomplete="off" value="${s.ai.pcUrl}"></div>
+          <div class="field" style="margin-top:8px"><label for="ai-pc-model">Model</label><select class="input" id="ai-pc-model">${s.ai.pcModel ? html`<option selected>${s.ai.pcModel}</option>` : html`<option value="">Press “Find models”</option>`}</select></div>
+          <div class="row" style="margin-top:8px"><button class="btn" id="ai-pc-find">Find models</button><span id="ai-pc-res" class="small" role="status"></span></div>
+          <details class="small muted" style="margin-top:8px"><summary>If it does not connect</summary><p style="margin-top:6px">The server must allow this page. For Ollama, set the environment variable <code>OLLAMA_ORIGINS</code> to <code>${location.origin}</code> and restart Ollama. For LM Studio, turn on CORS in the server settings. This works in a browser on the same computer; a phone cannot reach it from the published site.</p><p>These models are not tested by LanguageForge for your language: expect mistakes.</p></details></div>
         <div class="field" style="margin-top:8px"><label for="ai-local">On-device model</label><select class="input" id="ai-local">${LOCAL_MODELS.map(m => html`<option value="${m.id}" ${s.ai.localModel === m.id ? 'selected' : ''}>${m.label}</option>`)}</select>
           <p class="tiny faint" style="margin-top:6px">${localSupported() ? 'WebGPU is available in this browser.' : 'This browser has no WebGPU, so the on-device model can’t run here. Try current Chrome or Edge on a computer, or use an API key.'} ${LOCAL_MODELS.some(m => m.passed?.length) ? `Passed our conversation test: ${LOCAL_MODELS.filter(m => m.passed?.length).map(m => `${m.label.split(' — ')[0]} in ${m.passed.map(id => CATALOG.find(l => l.id === id)?.name || id).join(', ')}`).join('; ')}. Elsewhere expect more mistakes.` : 'None of these has passed our conversation test in any language yet: expect mistakes and false corrections.'} Answers are labelled AI-generated.</p>
           <div class="row" style="margin-top:6px"><button class="btn" id="ai-local-load">Download &amp; test on-device model</button><span id="ai-local-res" class="small"></span></div></div>
@@ -121,9 +125,19 @@ export default function settings(el) {
       b.disabled = false;
       return;
     }
+    if (b.id === 'ai-pc-find') {
+      const out = el.querySelector('#ai-pc-res'), box = el.querySelector('#ai-pc-model'), url = el.querySelector('#ai-pc-url').value; b.disabled = true; out.textContent = 'Looking…';
+      try {
+        const { pcModels } = await import('../core/tutor.js'), list = await pcModels(url), was = S().ai.pcModel;
+        box.innerHTML = list.map(m => html`<option ${m === was ? 'selected' : ''}>${m}</option>`.toString()).join('') || '<option value="">No models installed</option>';
+        if (list.length) el.querySelector('#ai-provider').value = 'pc';
+        out.textContent = list.length ? `${list.length} model${list.length === 1 ? '' : 's'} found. Choose one, turn on “Enable AI features” and save.` : 'The server is running but has no models.';
+      } catch (err) { out.textContent = err.message; }
+      b.disabled = false; return;
+    }
     if (b.id === 'ai-save' || b.id === 'ai-test') {
       const key = el.querySelector('#ai-key').value.trim();
-      store.update(s => { s.ai.enabled = el.querySelector('#ai-on').checked; s.ai.apiKey = key; s.ai.model = el.querySelector('#ai-model').value; s.ai.provider = el.querySelector('#ai-provider').value; s.ai.localModel = el.querySelector('#ai-local').value; });
+      store.update(s => { s.ai.enabled = el.querySelector('#ai-on').checked; s.ai.apiKey = key; s.ai.model = el.querySelector('#ai-model').value; s.ai.provider = el.querySelector('#ai-provider').value; s.ai.pcUrl = el.querySelector('#ai-pc-url').value.trim(); s.ai.pcModel = el.querySelector('#ai-pc-model').value; s.ai.localModel = el.querySelector('#ai-local').value; });
       if (b.id === 'ai-save') { toast('AI settings saved.'); return; }
       const out = el.querySelector('#ai-res'); out.textContent = 'Testing…';
       try { const { askAI } = await import('../core/tutor.js'); const r = await askAI(S().ai, { system: 'Reply with the single word OK.', messages: [{ role: 'user', content: 'ping' }], maxTokens: 2000 }); out.textContent = `Connected ✓ (${r.text.slice(0, 20)})`; }
