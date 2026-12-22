@@ -20,3 +20,9 @@ test('attestation by stem and ending: ordinary Korean and Turkish forms pass, ma
     for (const s of bad) assert.ok(t.missing(s).length, s);
   }
 });
+
+test('Swahili verbs are read as prefixes, stem and ending: right forms pass, impossible ones are caught', async () => {
+  const { affixCheck } = await import('../scripts/curriculum/affix.mjs'), a = affixCheck('sw', new Set());   // nothing attested: the rules alone
+  for (const w of ['nitakuletea', 'nikaanguka', 'atakayepoteza', 'hamkuniambia', 'tulibishana', 'haihitaji', 'asiowajua', 'kuwaondoa']) assert.ok(a.ok(w), w);
+  for (const w of ['niliaenda', 'watakakuja', 'nilikuwenda', 'sinakwenda', 'hajua', 'hawajua', 'wanasomi', 'utalipi', 'niliandiki']) assert.ok(!a.ok(w), w);
+});

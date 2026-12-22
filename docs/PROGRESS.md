@@ -4,6 +4,10 @@ _Last updated: 2026-12-03_
 
 This document records what is built, what is verified, what is limited, and what comes next. It is deliberately candid: nothing listed as "done" is a placeholder.
 
+## 2026-12-22 — The word check reads Swahili verbs
+
+- scripts/curriculum/affix.mjs takes a Swahili verb apart (closed rows of prefixes, a listed stem, regular endings; 3,173 stems in lexicon/sw.txt from Wiktionary, CC BY-SA 4.0, and the course’s own lists). Real forms seen once and hidden from it: 66% accepted (many of the rest are foreign names); the same forms with one letter changed: 7%. It judges single words, not agreement between them. The installed Swahili texts: 97.0% → 100% known; conversations 99.9%.
+
 ## 2026-12-22 — Conversations for Belarusian, Armenian and Luxembourgish; texts for Persian, Swahili and Afrikaans (0.10.1240)
 
 - 25 branching conversations and 89 to 95 phrases each, A1–C1 (data/talk/be, hy, lb): 41 courses now have them. A second editor changed 63, 47 and 47 entries. Sentences such as "my chest hurts" and "I cannot breathe", typed at the start of the medical conversations, were run through the app’s matcher: each leads to emergency help or to a question about it. Awaiting native-speaker review.
