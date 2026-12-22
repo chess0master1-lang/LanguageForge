@@ -51,6 +51,9 @@ export default function analytics(el, [courseId]) {
         <p class="small muted">Strongest: ${st.map(k => SKILL_LABEL[k]).join(', ') || '—'} · Weakest: ${wk.map(k => SKILL_LABEL[k]).join(', ') || '—'}</p></div>
     </div>
 
+    ${(cs.retention || []).length ? html`<div class="card" style="margin-top:16px"><h3>Memory checks</h3><p class="small muted">Measured, not predicted: words you had not seen for that long, answered without help.</p>
+      <div class="table-wrap" style="margin-top:8px"><table class="t"><thead><tr><th>Date</th><th>Not seen for</th><th>Remembered</th></tr></thead><tbody>${cs.retention.slice(-8).reverse().map(r => html`<tr><td>${new Date(r.t).toLocaleDateString()}</td><td>${r.days}+ days</td><td>${r.k} of ${r.n}</td></tr>`)}</tbody></table></div></div>` : ''}
+
     <div class="grid g2" style="margin-top:16px">
       <div class="card"><h3>Weekly study time</h3>${weekBars(weeks)}</div>
       <div class="card"><h3>Memory</h3>

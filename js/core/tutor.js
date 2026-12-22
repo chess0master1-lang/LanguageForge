@@ -112,7 +112,9 @@ async function pcFetch(url, path, body = null, ms = 180000) {
 export const pcModels = async url => ((await pcFetch(url, 'models', null, 8000))?.data || []).map(m => m.id).filter(id => !/embed/i.test(id)).sort();
 /** Ask a model on the learner's own computer. Its private reasoning, when it writes any, is left out. */
 export async function askPC({ url, model, system, messages, maxTokens = 1500 }) {
-  const j = await pcFetch(url, 'chat/completions', { model, stream: false, max_tokens: maxTokens, messages: [...(system ? [{ role: 'system', content: system }] : []), ...messages] });
+  const body = { model, stream: false, max_tokens: maxTokens, messages: [...(system ? [{ role: 'system', content: system }] : []), ...messages] };
+  // Without this, a reasoning model can spend the whole budget thinking and leave the answer cut off. Servers that do not know it get the plain request.
+  const j = await pcFetch(url, 'chat/completions', { ...body, reasoning_effort: 'none' }).catch(e => { if (/\((400|422)\)/.test(e.message)) return pcFetch(url, 'chat/completions', body); throw e; });
   const c = j?.choices?.[0], text = String(c?.message?.content || '').replace(/<think>[\s\S]*?(<\/think>|$)/g, '').trim();
   if (!text) throw new Error('The model returned no answer. Try again or choose another model.');
   return { text, truncated: c.finish_reason === 'length' };

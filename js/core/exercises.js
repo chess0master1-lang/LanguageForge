@@ -1,5 +1,6 @@
 // Procedural exercise generators. Every exercise is built from verified course entries, so the
 // expected answer and explanation always come from content — never invented at runtime.
+import { pickType } from './facets.js';
 import { shuffle } from '../lib/dom.js';
 import { masteryStage } from './fsrs.js';
 import { cardId } from './learner.js';
@@ -192,7 +193,7 @@ function sentenceExercise2(course, v, card, stage, { rnd = Math.random, tts = fa
   }
 }
 
-export function vocabExercise(course, v, card, { rnd = Math.random, tts = false, forceType = null } = {}) {
+export function vocabExercise(course, v, card, { rnd = Math.random, tts = false, sr = false, forceType = null } = {}) {
   const stage = masteryStage(card);
   if (v.sentence) return sentenceExercise2(course, v, card, stage, { rnd, tts, forceType });
   const base = { courseId: course.id, level: lvl(v.lvl), cardId: cardId(course.id, 'v', v.id), cardKind: 'v', cardRef: v.id, item: v, explain: v.note || '' };
@@ -212,10 +213,11 @@ export function vocabExercise(course, v, card, { rnd = Math.random, tts = false,
     if (stage === 0) type = 'choose';
     else if (stage === 1) type = rnd() < 0.5 && !vague ? 'recall' : 'recognize';
     else {
-      const opts = vague ? ['recognize', 'recognize'] : ['recall', 'recall', 'recognize'];
+      const opts = vague ? ['recognize'] : ['recall', 'recognize'];
       if (tts || native) opts.push('listen');
       if (exHas) opts.push('cloze');
-      type = opts[Math.floor(rnd() * opts.length)];
+      if (sr && !vague && course.framework !== 'textual') opts.push('say');
+      type = pickType(opts, card?.f, rnd);
     }
   }
   if (type === 'recall' && vague) type = 'recognize';   // also when a lesson asks for recall explicitly
@@ -228,6 +230,8 @@ export function vocabExercise(course, v, card, { rnd = Math.random, tts = false,
       const hint = stage <= 1 ? hintFor(v.t) : null;
       return { ...base, type, skill: 'vocabulary', skill2: 'writing', input: 'text', prompt: v.g, instruction: `Write in ${course.name}`, hint, answer: targetAnswers(v), mode: 'target', audioAfter: v.t };
     }
+    case 'say':
+      return { ...speakingExercise(course, { t: v.t, en: String(v.g).split(';')[0], tr: v.tr || null, lvl: base.level }, 'produce', { rnd }), cardId: base.cardId, cardKind: 'v', cardRef: v.id, item: v };
     case 'recognize':
       return { ...base, type, skill: 'vocabulary', skill2: 'reading', input: 'text', prompt: v.t, promptTl: true, sub: stage <= 1 ? v.tr : null, instruction: 'Type the meaning in English', answer: meaningAnswers(v.g), mode: 'gloss', audio: v.t, ...heard };
     case 'listen':

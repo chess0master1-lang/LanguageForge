@@ -3,6 +3,7 @@ import { store, S, activeCourse, sheet } from '../app.js';
 import { COURSES } from '../data/courses/registry.js';
 import { masteryStage, STAGE_LABEL, currentR } from '../core/fsrs.js';
 import { cardId } from '../core/learner.js';
+import { FACETS } from '../core/facets.js';
 import { vocabExercise } from '../core/exercises.js';
 import { hasTTS, speak } from '../core/speech.js';
 import { createRunner } from '../ui/runner.js';
@@ -123,6 +124,7 @@ function detail(course, v) {
     ${v.note ? html`<p class="small">${v.note}</p>` : ''}
     ${v.dial ? html`<h3 style="margin-top:12px">Dialect differences</h3><ul class="small">${Object.entries(v.dial).map(([k, x]) => html`<li><strong>${k}</strong>: ${x}</li>`)}</ul>` : ''}
     <h3 style="margin-top:12px">Memory</h3><p class="small muted">${c && c.state !== 'new' ? `Stage: ${STAGE_LABEL[masteryStage(c)]} · stability ${c.s.toFixed(1)} days · difficulty ${c.d.toFixed(1)}/10 · ${c.reps} reviews, ${c.lapses} lapses · next ${new Date(c.due).toLocaleString()}` : 'Not learned yet.'}</p>
+    ${c?.f ? html`<div class="facets">${Object.entries(FACETS).map(([k, l]) => { const x = c.f[k]; return html`<div><span>${l}</span><span class="bar"><i style="width:${x ? Math.round(x[1] * 100) : 0}%"></i></span><span class="tiny faint">${x ? `${x[0]} answer${x[0] === 1 ? '' : 's'}` : 'not tried'}</span></div>`; })}</div>` : ''}
     ${hasTTS(course) ? html`<button class="btn" data-a="say">${icon('volume')} Pronounce</button>` : ''}`.toString(), { label: 'Word' });
   el.querySelector('[data-a=say]')?.addEventListener('click', () => speak(v.t, course));
 }

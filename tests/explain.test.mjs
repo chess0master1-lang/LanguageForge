@@ -46,6 +46,7 @@ test('a model on the learner’s computer: lists models, answers, hides reasonin
   const seen = [];
   const srv = createServer((q, a) => { let b = ''; q.on('data', d => b += d); q.on('end', () => { seen.push([q.url, b && JSON.parse(b)]); a.setHeader('Content-Type', 'application/json');
     if (q.url === '/v1/models') return a.end(JSON.stringify({ data: [{ id: 'b' }, { id: 'nomic-embed-text' }, { id: 'a' }] }));
+    if (JSON.parse(b).model === 'old' && JSON.parse(b).reasoning_effort) { a.statusCode = 400; return a.end(JSON.stringify({ error: { message: 'unknown field' } })); }
     if (JSON.parse(b).model === 'gone') { a.statusCode = 404; return a.end(JSON.stringify({ error: { message: 'model not found' } })); }
     a.end(JSON.stringify({ choices: [{ message: { content: '<think>hm</think>Hola' }, finish_reason: 'stop' }] })); }); });
   await new Promise(r => srv.listen(0, '127.0.0.1', r)); const url = `http://127.0.0.1:${srv.address().port}/v1/`;
@@ -53,6 +54,8 @@ test('a model on the learner’s computer: lists models, answers, hides reasonin
     assert.deepEqual(await pcModels(url), ['a', 'b']);
     assert.equal((await askPC({ url, model: 'a', system: 'S', messages: [{ role: 'user', content: 'x' }] })).text, 'Hola');
     assert.equal(seen.at(-1)[1].messages[0].role, 'system');
+    assert.equal(seen.at(-1)[1].reasoning_effort, 'none');
+    assert.equal((await askPC({ url, model: 'old', messages: [] })).text, 'Hola');   // a server that refuses the option still answers
     await assert.rejects(askPC({ url, model: 'gone', messages: [] }), /model not found/);
   } finally { srv.close(); srv.closeAllConnections(); }
   await assert.rejects(pcModels(url), /No answer from the model server/);

@@ -400,3 +400,8 @@ details.disc[open] summary::after { content: '–'; }
 .explain ul { margin: 0; padding-left: 0; list-style: none; } .explain li { padding: 3px 0; }
 .runner [data-w] { cursor: pointer; text-decoration: underline dotted; text-underline-offset: 4px; text-decoration-thickness: 1px; }
 .runner [data-w]:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+/* One word's separate strengths */
+.facets { margin: 10px 0 14px; display: grid; gap: 6px; } .facets > div { display: grid; grid-template-columns: 72px 1fr 84px; gap: 10px; align-items: center; font-size: .88rem; }
+.next-step { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 10px; padding: 11px 14px; border-radius: 12px; background: var(--surface-2); color: inherit; text-decoration: none; }
+.next-step b, .next-step span span { display: block; } .next-step:hover b { text-decoration: underline; }
+@media (max-width: 560px) { .plan-row { display: block; } .plan-row > .row { margin-top: 12px; } .plan-row > .row .btn { flex: 1; justify-content: center; } }

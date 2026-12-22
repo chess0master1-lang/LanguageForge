@@ -12,6 +12,7 @@ import { fmtMorph, srcLine, audioUrlOf } from '../core/exercises.js';
 import { streakState, MILESTONES, earnFreezes } from '../core/streak.js';
 import { buildUnitLesson, markLessonDone, buildJumpTest, markJump, JUMP_PASS } from '../core/lessons.js';
 import { mistakeItems, mistakeStats } from '../core/mistakes.js';
+import { memoryCheck, saveMemoryCheck } from '../core/next.js';
 
 const STRAND = { language: 'Language-focused learning', input: 'Meaning-focused input', output: 'Meaning-focused output', fluency: 'Fluency development' };
 
@@ -38,6 +39,9 @@ export default function lesson(el, [courseId, mode]) {
   } else if (mode === 'review') {
     const due = dueCards(s0, courseId).slice(0, 80).map(([id, c]) => exerciseForCard(course, id, c, opts)).filter(Boolean);
     plan = { blocks: due.length ? [{ id: 'review', title: 'Spaced review', strand: 'language', objective: `${due.length} items due — retrieve them before they fade.`, items: due }] : [], unit: null };
+  } else if (mode === 'memory') {
+    const m = memoryCheck(s0, course, opts);
+    plan = { memory: m?.days, blocks: m ? [{ id: 'memory', title: `Memory check: ${m.days} days later`, strand: 'language', objective: `${m.items.length} words you have not seen for at least ${m.days} days. No hints and no second tries, so the result is honest.`, items: m.items }] : [], unit: null };
   } else plan = buildDailyLesson(s0, course, minutes, opts);
 
   const rec = recorder();
@@ -47,7 +51,7 @@ export default function lesson(el, [courseId, mode]) {
   const t0 = Date.now();
 
   if (!plan.blocks.length) {
-    el.innerHTML = html`<div class="page narrow"><div class="card pad-lg empty">${icon('check', 32)}<h2>Nothing due right now</h2><p>${mode === 'review' ? 'All reviews are done. ' : mode === 'mistakes' ? 'No mistakes are due: partly fixed ones come back tomorrow. ' : unitLessonId ? 'This lesson has no exercises on this device yet. ' : ''}Keep learning with new material or free practice.</p>
+    el.innerHTML = html`<div class="page narrow"><div class="card pad-lg empty">${icon('check', 32)}<h2>Nothing due right now</h2><p>${mode === 'review' ? 'All reviews are done. ' : mode === 'memory' ? 'No memory check is due: it needs ten words you have not seen for a week. ' : mode === 'mistakes' ? 'No mistakes are due: partly fixed ones come back tomorrow. ' : unitLessonId ? 'This lesson has no exercises on this device yet. ' : ''}Keep learning with new material or free practice.</p>
       <div class="row" style="justify-content:center;margin-top:14px"><a class="btn primary" href="#/lesson/${courseId}">Today’s lesson</a><a class="btn" href="#/practice">Practice</a></div></div></div>`;
     return;
   }
@@ -127,7 +131,7 @@ export default function lesson(el, [courseId, mode]) {
   function finish() {
     const score = all.total ? all.correct / all.total : 0;
     let lessonRec = null, jumped = false;
-    store.update(s => { const k = dayKey(); s.days[k] = s.days[k] || { minutes: 0, items: 0, correct: 0, courses: {}, lessons: 0 }; s.days[k].lessons++; s.courses[courseId].lessons++; if (unitLessonId) lessonRec = markLessonDone(s, courseId, unitLessonId, score); if (plan.jump) jumped = markJump(s, course, plan.jump, score); });
+    store.update(s => { const k = dayKey(); s.days[k] = s.days[k] || { minutes: 0, items: 0, correct: 0, courses: {}, lessons: 0 }; s.days[k].lessons++; s.courses[courseId].lessons++; if (unitLessonId) lessonRec = markLessonDone(s, courseId, unitLessonId, score); if (plan.jump) jumped = markJump(s, course, plan.jump, score); if (plan.memory) saveMemoryCheck(s, courseId, plan.memory, all.correct, all.total); });
     const isTest = plan.lesson?.kind === 'test';
     const nextHref = plan.jump ? (jumped ? `#/course/${courseId}` : `#/lesson/${courseId}/J${plan.jump.sectionIndex}`) : unitLessonId ? (isTest && score < 0.8 ? `#/lesson/${courseId}/U${unitLessonId}` : plan.next ? `#/lesson/${courseId}/U${plan.next.id}` : null) : null;
     const msNow = mistakeStats(S(), courseId);
@@ -150,6 +154,7 @@ export default function lesson(el, [courseId, mode]) {
         <h1 style="margin-top:6px">${all.total ? Math.round((all.correct / all.total) * 100) : 0}% accuracy across ${all.total} items</h1>
         ${extended ? html`<div class="streak-banner ${milestone ? 'milestone' : ''}">${icon('flame', 28)}<div><strong>${milestone ? `${sa.current}-day milestone!` : `Streak extended: ${sa.current} day${sa.current === 1 ? '' : 's'}`}</strong><div class="small">${milestone ? 'A real habit. Keep it going.' : `${sa.toNext} more to the ${sa.next}-day milestone.`}${earned ? ` You earned a streak freeze (${sa.freezes} available).` : ''}</div></div></div>` : ''}
         <p class="sub">${fmtMin(all.ms / 60000)} of focused practice. ${all.mistakes.length ? 'The items you missed are scheduled to come back soon — that’s the system working.' : 'Clean run.'}</p></div>
+      ${plan.memory ? html`<div class="card" style="margin-top:16px"><h3>${all.correct} of ${all.total} words stayed for ${plan.memory} days</h3><p class="small muted">You had not seen them for at least that long. The ones you missed come back sooner.</p></div>` : ''}
       ${plan.jump ? html`<div class="card" style="margin-top:16px"><h3>${jumped ? `You start at ${plan.jump.name}` : `Not yet: ${Math.round(score * 100)}%`}</h3><p class="small muted">${jumped ? 'Everything before it is marked as known. Those items stay in Practice and the Vault, and anything you get wrong later comes back through the mistake notebook.' : `You need ${Math.round(JUMP_PASS * 100)}% to jump. The mistakes below are now in your notebook; review them and try again, or keep going unit by unit.`}</p><div class="row" style="margin-top:8px"><a class="btn sm" href="#/course/${courseId}">Course map</a></div></div>` : ''}
       ${unitLessonId && plan.lesson ? html`<div class="card" style="margin-top:16px"><h3>${plan.lesson.title} · ${plan.unit.title}</h3>
         <p class="small muted">${isTest ? (score >= 0.8 ? `Unit test passed with ${Math.round(score * 100)}%. The unit is complete.` : `Unit test: ${Math.round(score * 100)}%. Score 80% or more to complete the unit — review the mistakes below and try again.`) : `Lesson done${lessonRec?.n > 1 ? ` (${lessonRec.n} times, best ${Math.round((lessonRec.best || 0) * 100)}%)` : ''}.`}${plan.next ? ` Next: ${plan.next.title}.` : ''}</p>

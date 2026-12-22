@@ -1,5 +1,6 @@
 // Learner model: per-skill proficiency estimates (Elo-style, with uncertainty), review recording,
 // study-time tracking, streaks, retention and achievements. All derived from real logged events.
+import { facetEvidence, updateFacets } from './facets.js';
 import { review, newCard, currentR, masteryStage } from './fsrs.js';
 import { toRating } from './grading.js';
 import { dayKey } from '../lib/dom.js';
@@ -47,6 +48,9 @@ export function recordAnswer(state, ex, result, now = Date.now()) {
     const g = result.self ?? toRating(result.verdict, { hinted: result.hinted, fast });
     state.cards[ex.cardId] = { ...review(prev, g, now), courseId: ex.courseId, kind: ex.cardKind, ref: ex.cardRef };
   }
+  // Reading, recall, spelling, listening and saying of a word are kept apart (facets.js); an exercise outside the schedule names its word in facetOf.
+  const word = state.cards[ex.cardId || ex.facetOf];
+  if (word?.kind === 'v') { const ev = facetEvidence(ex, result); if (Object.keys(ev).length) word.f = updateFacets(word.f, ev); }
   if (ex.skill && course.skills[ex.skill] && !result.noSkill) course.skills[ex.skill] = updateSkill(course.skills[ex.skill], ex.level ?? 1, outcome);
   if (ex.skill2 && course.skills[ex.skill2] && !result.noSkill) course.skills[ex.skill2] = updateSkill(course.skills[ex.skill2], ex.level ?? 1, outcome);
   // Writing and speaking path: remember which A1–C1 tasks were done (and the best self-rating) so lessons offer new ones.

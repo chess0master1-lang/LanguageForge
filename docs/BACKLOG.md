@@ -12,10 +12,11 @@ Full list with fixes: docs/COMPARISON.md, "Feature matrix, audit of 22 December 
 - [ ] Tap a word in the question itself; dictionary fallback for forms the course lacks (data/dict is English to language, so it needs a reverse index).
 - [x] Say-it-from-memory stack at the end of vocabulary lessons.
 - [ ] Pronunciation pairs and conversations as steps of the unit.
-- [ ] Each word tracked apart for reading, recall, spelling, listening and saying; exercise chosen by the weakest.
-- [ ] Goals that change words, scenarios and order; one explained next step on Today; retention tests after 7, 30 and 90 days; proven level beside the estimate.
+- [x] Each word tracked apart for reading, recall, spelling, listening and saying; exercise chosen by the weakest (js/core/facets.js).
+- [x] One explained next step on Today; memory check of words not seen for 7, 30 or 90 days (js/core/next.js).
+- [ ] Goals that change words, scenarios and order; proven level beside the estimate.
 - [ ] Own articles, books, subtitles and audio in Immersion, tap to review.
-- [~] Connect a model on the learner's own PC (built; try a real model when the graphics card is free).
+- [x] Connect a model on the learner's own PC (tried with qwen3.5:9b through Ollama: 3 to 4 s an answer).
 - [ ] A tutor that remembers past conversations; conversation levels and saved corrections.
 - [ ] Letters: writing and hearing them; feedback on free writing without AI.
 

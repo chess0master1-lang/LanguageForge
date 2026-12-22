@@ -73,7 +73,7 @@ export function buildDailyLesson(state, course, minutes, { tts = false, sr = fal
   const weak = [...new Set([...weakest(cs.skills), ...(cs.focus || [])])];
   const mix = strandMix(cs.path?.objectives, weak, overall(cs.skills, course.framework).est);
   const unit = currentUnit(state, course);
-  const opts = { tts, rnd };
+  const opts = { tts, sr, rnd };
   const textual = course.framework === 'textual';
   const hasScript = scriptOf(course)?.letters?.length && course.script !== 'latin';
   const blocks = [];
@@ -335,7 +335,7 @@ export function remediationItems(state, course, opts, rnd = Math.random, now = D
 
 /** Unlimited practice: returns a next() generator over the chosen exercise type/topic. */
 export function practiceGenerator(state, course, { type = 'mixed', cat = '', grammarId = '', level = null, reg = '', tts = false, sr = false, rnd = Math.random, pair = null } = {}) {
-  const opts = { tts, rnd };
+  const opts = { tts, sr, rnd };
   const open = course.vocab.filter(v => !v.reserved);   // reserved sentences stay unseen for examinations
   let vocab = open.filter(v => (!cat || v.cat === cat) && (!reg || v.reg === reg || (reg === 'idiom' && v.cat === 'idiom') || (reg === 'slang' && v.cat === 'slang')) && (level == null || levelIndex(v.lvl) <= level + 0.5));
   if (!vocab.length) vocab = open;
