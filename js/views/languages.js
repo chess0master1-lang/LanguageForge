@@ -1,7 +1,7 @@
 import { html, icon, toast } from '../lib/dom.js';
 import { store, S, go, myCourses, tierTag, ceilingTag, readinessTag, c1Readiness, setActive } from '../app.js';
 import { CATALOG, byId } from '../data/catalog.js';
-import { levelLabel } from '../data/courses/index.js';
+import { levelLabel } from '../data/courses/registry.js';
 import { STATUS, allocateMinutes, levelTimeline, fmtDays } from '../core/curriculum.js';
 import { overall } from '../core/learner.js';
 import { dueCards } from '../core/session.js';

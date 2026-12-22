@@ -2,7 +2,7 @@ import { html, icon, toast } from '../lib/dom.js';
 import { store, S, go } from '../app.js';
 import { MODES } from '../core/tutor.js';
 import { DAILY } from '../core/curriculum.js';
-import { COURSES } from '../data/courses/index.js';
+import { COURSES } from '../data/courses/registry.js';
 import { voiceFor } from '../core/speech.js';
 import { LOCAL_MODELS, localSupported } from '../core/localai.js';
 import { CATALOG } from '../data/catalog.js';
@@ -67,11 +67,11 @@ export default function settings(el) {
         <div class="setting"><div class="txt"><strong>Sync</strong><small>There is no cloud sync server (to avoid accounts and recurring costs). To sync, export here and import on the other device — e.g. via iCloud Drive or AirDrop.</small></div></div>
         <div class="setting"><div class="txt"><strong>Offline</strong><small>${sw}. All lessons, content and progress work offline; fonts are cached after first use. AI features need a connection.</small></div></div>
         <div class="setting"><div class="txt"><strong>Language packs offline</strong><small id="packstat">Checking…</small></div><button class="btn sm" id="dlpacks">${icon('download', 16)} Download all</button></div>
-        <div class="setting"><div class="txt"><strong>Voices on this device</strong><small>${Object.values(COURSES).map(c => `${c.name}: ${voiceFor(c) ? voiceFor(c).lang : c.tts.length ? 'none installed' : 'not supported'}`).join(' · ')}</small></div></div>
+        <div class="setting"><div class="txt"><strong>Voices on this device</strong><small>${Object.keys(S().courses).map(id => COURSES[id]).filter(Boolean).map(c => `${c.name}: ${voiceFor(c) ? voiceFor(c).lang : c.tts.length ? 'none installed' : 'not supported'}`).join(' · ')}</small></div></div>
         <div class="setting"><div class="txt"><strong style="color:var(--bad)">Reset all progress</strong><small>Deletes all learning data on this device. Export first if unsure.</small></div><button class="btn sm danger" id="reset">Reset…</button></div>
       </div>
       <p class="tiny faint" style="margin-top:18px">Sentences for 296 languages: <a href="https://tatoeba.org" target="_blank" rel="noopener">Tatoeba</a> contributors, CC BY 2.0 FR. Native audio: individual Tatoeba contributors under the licence shown with each recording. Authentic reading: Wikipedia, and definitions: Wiktionary (CC BY-SA 4.0). <a href="docs/DATA.md" target="_blank" rel="noopener">Data sources & licences</a>.</p>
-      <p class="tiny faint">LanguageForge v0.3 · local-first PWA · <a href="#/science">How it teaches</a> · <a href="docs/PROGRESS.md" target="_blank" rel="noopener">Development progress</a></p>
+      <p class="tiny faint">LanguageForge <span id="ver"></span> · local-first PWA · <a href="#/science">How it teaches</a> · <a href="docs/PROGRESS.md" target="_blank" rel="noopener">Development progress</a></p>
     </div>`;
   };
   const packStatus = async () => {
@@ -83,6 +83,7 @@ export default function settings(el) {
     box.textContent = `${have.filter(Boolean).length} of ${codes.length} packs for your languages are stored on this device. Native-speaker audio streams from Tatoeba and needs a connection.`;
   };
   setTimeout(packStatus, 50);
+  if (typeof caches !== 'undefined') caches.keys().then(ks => { const v = ks.filter(k => k.startsWith('lf-v')).pop(), out = el.querySelector('#ver'); if (v && out) out.textContent = v.slice(3); }).catch(() => {});
   el.onchange = e => {
     const t = e.target;
     if (t.dataset.p) store.update(s => { s.profile[t.dataset.p] = t.type === 'checkbox' ? t.checked : isNaN(Number(t.value)) ? t.value : Number(t.value); });
@@ -97,17 +98,16 @@ export default function settings(el) {
     const b = e.target.closest('button'); if (!b) return;
     if (b.dataset.theme) { store.update(s => { s.profile.theme = b.dataset.theme; }); draw(); }
     if (b.dataset.fs) { store.update(s => { s.profile.fontScale = Number(b.dataset.fs); }); draw(); }
-    if (b.id === 'known') { store.update(s => { s.profile.onboarded = false; }); go('#/welcome'); }
+    if (b.id === 'known') go('#/welcome');
     if (b.id === 'exp') { const blob = new Blob([store.exportJSON()], { type: 'application/json' }); const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = `languageforge-backup-${new Date().toISOString().slice(0, 10)}.json`; a.click(); }
     if (b.id === 'reset' && confirm('Permanently delete all LanguageForge progress on this device? This cannot be undone.')) { store.reset(); toast('Progress reset.'); go('#/welcome'); }
     if (b.id === 'ics') downloadICS(S().profile.reminderTime);
     if (b.id === 'dlpacks') {
       b.disabled = true; b.textContent = 'Downloading…';
-      const { packFor } = await import('../data/packs.js'), { dataFetch } = await import('../core/gunzip.js');
-      const codes = [...new Set(Object.keys(S().courses).map(id => packFor(id)?.code).filter(Boolean))];
-      const cache = typeof caches !== 'undefined' ? await caches.open('lf-packs') : null;
-      for (const c of codes) { try { const r = await dataFetch(`data/packs/${c}.json`); if (r.ok && cache) await cache.put(`data/packs/${c}.json`, r); } catch { /* offline */ } }
-      toast(`${codes.length} pack${codes.length === 1 ? '' : 's'} saved for offline use.`); b.disabled = false; b.textContent = 'Download all'; packStatus();
+      const { ensureCourses } = await import('../data/packs.js'), { keepOffline } = await import('../core/offline.js');
+      await ensureCourses(Object.keys(S().courses));
+      const r = await keepOffline();
+      toast(r.failed ? `${r.failed} file${r.failed === 1 ? '' : 's'} could not be saved. Check your connection and try again.` : 'Your languages are saved for offline use.'); b.disabled = false; b.textContent = 'Download all'; packStatus();
     }
     if (b.id === 'ai-local-load') {
       const model = el.querySelector('#ai-local').value;

@@ -137,10 +137,19 @@ export function toRating(verdict, { hinted = false, fast = false } = {}) {
   return fast ? 4 : 3;
 }
 
-/** Compare a speech-recognition transcript with the target: word-level alignment. */
-export function compareTranscript(transcript, target, script = 'latin') {
-  const t = normalize(target, script).split(' ').filter(Boolean);
-  const h = normalize(transcript, script).split(' ').filter(Boolean);
+// Languages written without spaces between words. Their answers are compared sign by sign: split on spaces, a whole
+// sentence would count as one word, so one misheard sign would fail it and one wrong particle would pass as a typo.
+const UNSPACED = new Set(['ja', 'zh', 'yue', 'cmn', 'wuu', 'nan', 'lzh', 'th', 'lo', 'km', 'my']);
+export const unspaced = course => !!course?.charTokens || UNSPACED.has(course?.id);
+/** The units an answer is compared by: words, or letters with their vowel signs where words are not separated. */
+export function answerTokens(s, course) {
+  const n = normalize(s, course?.script);
+  return unspaced(course) ? n.match(/[a-z0-9]+|[^\s]\p{M}*/gu) || [] : n.split(' ').filter(Boolean);
+}
+
+/** Compare a speech-recognition transcript with the target: word-level alignment (sign by sign without spaces). */
+export function compareTranscript(transcript, target, course = {}) {
+  const t = answerTokens(target, course), h = answerTokens(transcript, course);
   // LCS for word alignment
   const dp = Array.from({ length: t.length + 1 }, () => new Array(h.length + 1).fill(0));
   for (let i = t.length - 1; i >= 0; i--)
@@ -154,5 +163,5 @@ export function compareTranscript(transcript, target, script = 'latin') {
     else { words.push({ w: t[i], ok: false }); i++; }
   }
   const matched = words.filter(w => w.ok).length;
-  return { words, accuracy: t.length ? matched / t.length : 0, heard: h.join(' ') };
+  return { words, accuracy: t.length ? matched / t.length : 0, heard: h.join(unspaced(course) ? '' : ' ') };
 }

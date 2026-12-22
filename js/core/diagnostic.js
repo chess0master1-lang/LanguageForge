@@ -17,7 +17,7 @@ function perLevel(list, levelOf, n, rnd) {
 
 export function itemBank(course, { tts = false, rnd = Math.random } = {}) {
   const bank = [];
-  const add = (skill, ex) => ex && bank.push({ ...ex, skill, diag: true, cardId: null });
+  const add = (skill, ex) => ex && bank.push({ ...ex, skill, diag: true, card: ex.cardId, cardId: null });
   // Sentence entries are measured with typed gap-fills (no 25% guessing as with multiple choice).
   const words = course.vocab.filter(v => !v.sentence), sents = course.vocab.filter(v => v.sentence && !v.reserved && v.en?.[0]);
   [...perLevel(words, v => v.lvl, 60, rnd), ...perLevel(sents, v => v.lvl, 30, rnd)].forEach(v => add('vocabulary', X.vocabExercise(course, v, { state: 'review', s: 20 }, { forceType: v.sentence ? 'cloze' : 'recognize', rnd })));
@@ -49,7 +49,7 @@ function moments(post) { const m = post.reduce((a, w, i) => a + w * GRID[i], 0);
 
 /** Create a diagnostic run. selfLevels: { skill: 0..6 } starting guesses. */
 export function createDiagnostic(course, { selfLevels = {}, perSkill = 5, tts = false, skills = null, exclude = new Set(), rnd = Math.random } = {}) {
-  const bank = shuffle(itemBank(course, { tts, rnd }).filter(b => !exclude.has(b.prompt)), rnd);
+  const bank = shuffle(itemBank(course, { tts, rnd }).filter(b => ![b.prompt, b.audio, b.card, b.answer?.[0]].some(x => x && exclude.has(x))), rnd);
   const list = (skills || skillsIn(bank)).filter(s => bank.some(b => b.skill === s));
   const state = Object.fromEntries(list.map(s => [s, { est: selfLevels[s] ?? 1.5, sd: 1.6, post: prior(selfLevels[s] ?? 1.5), asked: 0, correct: 0, history: [] }]));
   const used = new Set();

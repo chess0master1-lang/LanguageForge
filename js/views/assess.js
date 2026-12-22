@@ -1,6 +1,6 @@
 import { html, icon } from '../lib/dom.js';
 import { store, S, go } from '../app.js';
-import { COURSES, levelLabel } from '../data/courses/index.js';
+import { COURSES, levelLabel } from '../data/courses/registry.js';
 import { createDiagnostic, profileFrom } from '../core/diagnostic.js';
 import { ensureCourse, SKILL_LABEL, uncertainty } from '../core/learner.js';
 import { hasTTS } from '../core/speech.js';
@@ -15,7 +15,7 @@ export default function assess(el, [courseId, kind = 'placement']) {
   const cs = s.courses[courseId];
   const monthly = kind === 'monthly';
   const exclude = new Set();
-  if (monthly) for (const c of Object.values(s.cards)) if (c.courseId === courseId) { const v = course.byVocabId[c.ref]; if (v) exclude.add(v.t); }
+  if (monthly) for (const c of Object.entries(s.cards).map(([id, x]) => ({ ...x, id }))) if (c.courseId === courseId && c.reps) { exclude.add(c.id); const v = course.byVocabId[c.ref]; if (v) { exclude.add(v.t); if (v.ex) exclude.add(v.ex[0]); } else if (c.kind === 's') exclude.add(c.ref); }
   const selfLevels = cs ? Object.fromEntries(Object.entries(cs.skills).map(([k, v]) => [k, v.est])) : {};
 
   el.innerHTML = html`<div class="page narrow">

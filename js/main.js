@@ -1,5 +1,6 @@
 // Boot, shell rendering and hash router.
 import { store, S, NAV, L, go, sheet, activeCourse, myCourses, setActive, closeAllSheets } from './app.js';
+import { COURSES } from './data/courses/registry.js';
 import { html, raw, icon, toast } from './lib/dom.js';
 import { streakState, autoFreeze, earnFreezes } from './core/streak.js';
 
@@ -44,6 +45,7 @@ function applyPrefs() {
 }
 
 function renderShell(route) {
+  document.getElementById('app').classList.toggle('first-visit', !S().profile.onboarded);   // no menus that lead nowhere before a language is chosen
   const groups = [...new Set(NAV.map(n => n.group))];
   const courses = myCourses();
   const active = activeCourse();
@@ -74,7 +76,7 @@ function openMore() {
     ${courses.length > 1 ? html`<div class="field" style="margin-bottom:14px"><label for="m-lang">Active language</label><select id="m-lang" class="input">${courses.map(c => html`<option value="${c.id}" ${active?.id === c.id ? 'selected' : ''}>${c.course.name}</option>`)}</select></div>` : ''}
     <div class="list">${NAV.map(n => html`<a class="list-item" href="#/${n.id}" data-close>${icon(n.icon)}<span>${L(n.label)}</span></a>`)}
     <a class="list-item" href="#/science" data-close>${icon('flask')}<span>Learning science</span></a></div>`.toString(), { label: 'Menu' });
-  el.querySelector('#m-lang')?.addEventListener('change', e => { setActive(e.target.value); close(); go(location.hash); });
+  el.querySelector('#m-lang')?.addEventListener('change', e => { const was = active?.id; setActive(e.target.value); close(); const h = location.hash, next = was ? h.replace(new RegExp(`^(#/[a-z]+/)${was}(/.*)?$`), `$1${e.target.value}`) : h; next === h ? route() : go(next); });
   el.querySelectorAll('a').forEach(a => a.addEventListener('click', close));
 }
 
@@ -93,6 +95,12 @@ async function route() {
   try { const { ensureCourses } = await import('./data/packs.js'); await ensureCourses([...Object.keys(s.courses), s.profile.active, params[0]]); } catch (e) { console.warn(e); }
   clearTimeout(slow);
   if (token !== renderToken) return;
+  // Without the course's own files (no connection on a first visit) no lesson can be built: say so and offer another try.
+  const missing = [params[0], activeCourse()?.id].map(id => COURSES[id]).find(c => c?.stub);
+  if (missing && !['welcome', 'library', 'settings', 'science', 'status', 'languages'].includes(r)) {
+    document.getElementById('main').innerHTML = html`<div class="page narrow"><div class="card"><h2>${missing.name} did not load</h2><p class="muted">Check your connection and try again. Your progress is safe.</p><button type="button" class="btn primary" id="retry">Try again</button></div></div>`.toString();
+    document.getElementById('retry').onclick = route; return;
+  }
   try { cleanup?.(); } catch { /* */ }
   cleanup = null;
   try { window.speechSynthesis?.cancel(); } catch { /* */ }
@@ -101,8 +109,9 @@ async function route() {
   try {
     const mod = await VIEWS[r]();
     if (token !== renderToken) return;
-    main.innerHTML = '';
+    main.innerHTML = ''; main.onclick = main.onchange = main.oninput = main.onkeydown = main.onsubmit = null;   // the last page's handlers go with it
     cleanup = (await mod.default(main, params)) || null;
+    try { sessionStorage.removeItem('lf-retried'); } catch { /* private mode */ }   // index.html may retry a failed start again later
     main.focus({ preventScroll: true });
     window.scrollTo({ top: 0, behavior: 'instant' in window ? 'instant' : 'auto' });
   } catch (e) {
@@ -114,13 +123,14 @@ async function route() {
 // Streak upkeep on launch: earn freezes, and use one automatically for a missed day.
 { let used = false; store.update(st => { earnFreezes(st); used = autoFreeze(st); }); if (used) setTimeout(() => toast('A streak freeze covered yesterday: your streak is safe.'), 600); }
 
+{ let last = 0; window.addEventListener('lf-save-failed', () => { if (Date.now() - last > 60000) { last = Date.now(); toast('Your progress could not be saved: this device’s storage is full. Export a backup in Settings, then free some space.'); } }); }
 window.addEventListener('hashchange', route);
 store.subscribe(() => applyPrefs());
 applyPrefs();
 route();
 
 // Help screen readers & keyboard users
-document.addEventListener('keydown', e => { if (e.key === '/' && !/input|textarea|select/i.test(document.activeElement?.tagName)) { e.preventDefault(); go('#/practice'); } });
+document.addEventListener('keydown', e => { if (e.key === '/' && !/input|textarea|select/i.test(document.activeElement?.tagName) && !document.querySelector('.runner')) { e.preventDefault(); go('#/practice'); } });
 
 // Persist immediately when the app is hidden (iOS may kill the page without unload).
 document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') store.saveNow(); });
@@ -131,7 +141,9 @@ navigator.storage?.persist?.().catch(() => {});
 
 // Service worker for offline use.
 if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+  const first = !navigator.serviceWorker.controller;
   navigator.serviceWorker.register('sw.js').then(reg => {
+    if (first) navigator.serviceWorker.ready.then(() => import('./core/offline.js')).then(m => m.keepOffline()).catch(() => {});
     reg.addEventListener('updatefound', () => {
       const nw = reg.installing;
       nw?.addEventListener('statechange', () => { if (nw.state === 'installed' && navigator.serviceWorker.controller) toast('An update is ready — reopen the app to use it.'); });

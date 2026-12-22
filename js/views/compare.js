@@ -1,6 +1,6 @@
 import { html, icon, tl } from '../lib/dom.js';
 import { S } from '../app.js';
-import { COURSES } from '../data/courses/index.js';
+import { COURSES, loadCourse } from '../data/courses/registry.js';
 import { PAIRS, pairById } from '../data/comparisons.js';
 import { dialectExercise } from '../core/exercises.js';
 import { PACKS, packByCode } from '../data/pack-index.js';
@@ -10,8 +10,9 @@ import { createRunner } from '../ui/runner.js';
 
 const nameOf = (id, fallback) => COURSES[id]?.name || fallback || id;
 
-export default function compare(el, [pairId, a, b]) {
+export default async function compare(el, [pairId, a, b]) {
   if (pairId === 'parallel') return parallel(el, a, b);
+  await Promise.all(PAIRS.map(p => loadCourse(p.a)));   // the word lists come from these courses
   if (pairId && pairById[pairId]) return detail(el, pairById[pairId]);
   const known = new Set([...S().profile.known.map(k => k.id), ...Object.keys(S().courses)]);
   const packLangs = PACKS.map(p => ({ code: p.code, name: CATALOG.find(l => l.pack === p.code)?.name || p.name })).sort((x, y) => x.name.localeCompare(y.name));

@@ -1,6 +1,6 @@
 import { html, raw, icon, tl } from '../lib/dom.js';
 import { store, S, activeCourse, md } from '../app.js';
-import { levelLabel } from '../data/courses/index.js';
+import { levelLabel } from '../data/courses/registry.js';
 import { normalize, translitFold, isLatin } from '../core/grading.js';
 import { hasTTS, hasSR, speak, recognize } from '../core/speech.js';
 import { overall, addStudyTime, ensureCourse } from '../core/learner.js';

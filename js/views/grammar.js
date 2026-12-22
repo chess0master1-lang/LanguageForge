@@ -1,6 +1,6 @@
 import { html, raw, icon, tl } from '../lib/dom.js';
 import { S, activeCourse, md } from '../app.js';
-import { COURSES, LEVELS } from '../data/courses/index.js';
+import { COURSES, LEVELS } from '../data/courses/registry.js';
 import { grammarExercises, errorFixExercises, conjugationExercise } from '../core/exercises.js';
 import { masteryStage } from '../core/fsrs.js';
 import { hasTTS, speak } from '../core/speech.js';

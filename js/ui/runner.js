@@ -1,7 +1,7 @@
 // Exercise runner: renders one exercise at a time, grades input, shows feedback, and reports results.
 import { html, raw, esc, icon, tl, shuffle, toast } from '../lib/dom.js';
 import { aiReady } from '../core/tutor.js';
-import { grade, normalize, compareTranscript } from '../core/grading.js';
+import { grade, normalize, compareTranscript, unspaced } from '../core/grading.js';
 import { smartGrade, checkResponse } from '../core/checker.js';
 import { explainMistake } from '../core/feedback.js';
 import { speak, hasTTS, hasSR, recognize, recognizeLong, canRecord, startRecording, pauseStats, voiceFor } from '../core/speech.js';
@@ -92,6 +92,7 @@ export function createRunner(el, o) {
     return e.promptTl ? html`<div class="${cls}">${tl(e.prompt, course)}</div>` : html`<div class="${cls}">${e.prompt}</div>`;
   };
 
+  const isTest = e => !!(o.exam || e?.test || e?.diag);   // no help and no second tries: the result must be the learner's own
   function render() {
     const n = total();
     const pct = n ? Math.round((idx / n) * 100) : null;
@@ -102,7 +103,7 @@ export function createRunner(el, o) {
         <div class="runner-top">
           ${o.exitHref ? html`<a class="btn ghost icon sm" href="${o.exitHref}" aria-label="Exit">${icon('x')}</a>` : ''}
           ${n ? html`<div class="bar" role="progressbar" aria-valuenow="${pct}" aria-valuemin="0" aria-valuemax="100"><i style="width:${pct}%"></i></div><span class="tiny faint">${idx + 1}/${n}</span>` : html`<div class="spacer"></div><span class="tiny faint">${results.length} done · ${results.filter(r => r.ok).length} correct</span>`}
-          <button class="btn ghost sm" data-act="ask" title="Ask the tutor about this exercise">${icon('bulb', 18)} Ask</button>
+          ${isTest(ex) ? '' : html`<button class="btn ghost sm" data-act="ask" title="Ask the tutor about this exercise">${icon('bulb', 18)} Ask</button>`}
         </div>
         ${o.header ? raw(o.header(ex)) : ''}
         <section class="ex" aria-live="polite">
@@ -125,9 +126,9 @@ export function createRunner(el, o) {
     wire();
     if (ex.autoplay && audioAvail) { const mine = ex; setTimeout(() => { if (ex === mine && !answered) play(1); }, 250); }
     const inp = el.querySelector('.answer-input');
-    if (inp && !matchMedia('(hover: none)').matches) inp.focus();
+    if (!matchMedia('(hover: none)').matches) (inp || el).focus({ preventScroll: true });   // number keys work at once
     // Adaptive support: after two misses in a row, open the hint straight away.
-    if (wrongStreak >= 2 && ex.hint) { hinted = true; const h = el.querySelector('#hint'); if (h) h.textContent = ex.hint; }
+    if (wrongStreak >= 2 && ex.hint && !isTest(ex)) { hinted = true; const h = el.querySelector('#hint'); if (h) h.textContent = ex.hint; }
   }
 
   function contextHTML(e) {
@@ -206,10 +207,10 @@ export function createRunner(el, o) {
       if (act === 'play-ctx') { for (const [, line] of ex.context.lines) { if (!(await speak(line, course))) break; } }
       if (act === 'hint') { hinted = true; el.querySelector('#hint').textContent = ex.hint; }
       if (act === 'check') check();
-      if (act === 'skip') submit({ verdict: 'wrong', given: '' });
+      if (act === 'skip') { if (ex.input === 'speak' || (ex.audio && !tts && !ex.audioUrl && !ex.prompt)) { idx++; show(); } else submit({ verdict: 'wrong', given: '' }); }   // no voice or no microphone is not a mistake
       if (act === 'next') { idx++; show(); }
       if (act === 'accept') accept();
-      if (act === 'ask') openTutor({ course, context: { prompt: ex.prompt, expected: ex.answer?.[0], given: current.given, explain: ex.explain, type: typeLabel(ex) } });
+      if (act === 'ask') { if (!answered) hinted = true; openTutor({ course, context: answered ? { prompt: ex.prompt || ex.audio, expected: ex.answer?.[0], given: current.given, explain: ex.explain, type: typeLabel(ex) } : { prompt: ex.prompt, type: typeLabel(ex), open: true } }); }
       if (act === 'listen') doListen(t);
       if (act === 'talk') doTalk(t);
       if (act === 'no-speak' || act === 'no-audio') {
@@ -226,7 +227,7 @@ export function createRunner(el, o) {
     const inp = el.querySelector('#ans');
     if (inp && inp.tagName === 'INPUT') inp.onkeydown = e => { if (e.key === 'Enter' && !e.isComposing) { e.preventDefault(); e.stopPropagation(); answered ? (idx++, show()) : check(); } };
     el.onkeydown = e => {
-      if (answered && e.key === 'Enter' && e.target.tagName !== 'TEXTAREA') { e.preventDefault(); idx++; show(); }
+      if (answered && e.key === 'Enter' && !e.target.closest('textarea, button, a, audio')) { e.preventDefault(); idx++; show(); }
       if (!answered && ex.input === 'choice' && /^[1-9]$/.test(e.key)) { const i = Number(e.key) - 1; if (i < ex.choices.length) pickChoice(i); }
     };
     if (!el.hasAttribute('tabindex')) el.setAttribute('tabindex', '-1');
@@ -356,7 +357,7 @@ Write ${kind} in ${course.name} at CEFR ${lvl}, as a strong learner at that leve
     }
     try {
       const r = await recognize(course);
-      const best = (r.alternatives.length ? r.alternatives : [{ transcript: r.transcript }]).map(a => compareTranscript(a.transcript, ex.answer[0], course.script)).sort((a, b) => b.accuracy - a.accuracy)[0];
+      const best = (r.alternatives.length ? r.alternatives : [{ transcript: r.transcript }]).map(a => compareTranscript(a.transcript, ex.answer[0], course)).sort((a, b) => b.accuracy - a.accuracy)[0];
       current.given = best?.heard || '';
       out.innerHTML = html`<div class="card flat" style="margin-top:10px"><div class="small faint">Recognised (${course.sr}):</div><div style="font-size:1.1rem">${best?.heard || '— nothing recognised —'}</div>
         <div style="margin-top:8px">${best?.words.map(w => html`<span class="tag ${w.ok ? 'verified' : ''}" style="${w.ok ? '' : 'background:var(--bad-soft);color:var(--bad)'}">${w.w}</span> `)}</div>
@@ -399,7 +400,7 @@ Write ${kind} in ${course.name} at CEFR ${lvl}, as a strong learner at that leve
     clearInterval(tick);
     const rec = recP ? await recP.stop() : null;
     const secs = rec?.duration || (performance.now() - t0) / 1000;
-    const words = course.charTokens ? [...transcript].filter(ch => /\p{L}/u.test(ch)) : transcript.split(/\s+/).filter(w => /\p{L}/u.test(w));
+    const words = unspaced(course) ? [...transcript].filter(ch => /\p{L}/u.test(ch)) : transcript.split(/\s+/).filter(w => /\p{L}/u.test(w));
     const uniq = new Set(words.map(w => normalize(w, course.script))).size;
     const lower = normalize(transcript, course.script);
     const usedConn = (ex.connectors || []).filter(c => lower.includes(normalize(c, course.script)));
@@ -412,7 +413,7 @@ Write ${kind} in ${course.name} at CEFR ${lvl}, as a strong learner at that leve
       ${transcript ? html`<div class="small faint" style="margin-top:6px">Transcript (recogniser):</div><div dir="${course.dir}">${transcript}</div>` : ''}
       <div class="grid g3" style="margin-top:8px">
         <div><strong>${secs.toFixed(0)} s</strong><div class="tiny faint">speaking time (target ${ex.seconds} s)</div></div>
-        ${transcript ? html`<div><strong>${words.length}</strong> ${course.charTokens ? 'characters' : 'words'}${wpm ? html` · <strong>${wpm}</strong>/min` : ''}<div class="tiny faint">${course.charTokens ? '' : `${Math.round((uniq / Math.max(1, words.length)) * 100)}% different words`}</div></div>` : ''}
+        ${transcript ? html`<div><strong>${words.length}</strong> ${unspaced(course) ? 'characters' : 'words'}${wpm ? html` · <strong>${wpm}</strong>/min` : ''}<div class="tiny faint">${course.charTokens ? '' : `${Math.round((uniq / Math.max(1, words.length)) * 100)}% different words`}</div></div>` : ''}
         ${pauses ? html`<div><strong>${pauses.pauses}</strong> pauses<div class="tiny faint">longest ${(pauses.longest / 1000).toFixed(1)} s</div></div>` : ''}
       </div>
       ${ex.connectors?.length ? html`<p class="small" style="margin-top:6px">Connectors used: ${usedConn.length ? usedConn.map(c => html`<span class="tag verified">${c}</span> `) : 'none yet. Try one next time.'}</p>` : ''}
@@ -447,7 +448,7 @@ Write ${kind} in ${course.name} at CEFR ${lvl}, as a strong learner at that leve
     o.onAnswer?.(ex, { verdict: r.verdict, hinted, ms, self: r.self, noSkill: r.noSkill || ex.retry, category: r.category, given: current.given });
     wrongStreak = ok ? 0 : wrongStreak + 1;
     // Mistakes come back once at the end of the block (successive relearning), without re-scoring the card.
-    if (!ok && items && o.requeue !== false && !ex.retry && !r.selfRated && ex.input !== 'long' && ex.input !== 'speak' && !ex.diag) {
+    if (!ok && items && o.requeue !== false && !ex.retry && !r.selfRated && ex.input !== 'long' && ex.input !== 'speak' && !isTest(ex)) {
       const again = { ...ex, retry: true, cardId: null, instruction: `Try again · ${ex.instruction || ''}` };
       if (again.choices) again.choices = shuffle(again.choices);
       if (again.tokens) again.tokens = shuffle(again.tokens);
@@ -472,7 +473,7 @@ Write ${kind} in ${course.name} at CEFR ${lvl}, as a strong learner at that leve
         ${ex.item && ex.mode === 'gloss' && ex.item.tr ? html`<div class="small muted">${ex.item.tr}</div>` : ''}
         <div class="row" style="margin-top:8px">
           ${(ex.audioAfter || (ex.mode === 'target' && ex.answer?.[0])) && (tts || ex.audioUrl || ex.nativeUrl) ? html`<button class="btn sm" data-act="play-target">${icon('volume', 16)} Hear it</button>` : ''}
-          ${!ok && ex.input === 'text' && current.given ? html`<button class="btn sm ghost" data-act="accept">My answer was right</button>` : ''}
+          ${!ok && !isTest(ex) && ['text', 'order', 'speak'].includes(ex.input) && current.given ? html`<button class="btn sm ghost" data-act="accept">My answer was right</button>` : ''}
           <button class="btn sm ghost" data-act="ask">${icon('bulb', 16)} Why?</button>
         </div></div></div>`;
     }
@@ -481,5 +482,5 @@ Write ${kind} in ${course.name} at CEFR ${lvl}, as a strong learner at that leve
   }
 
   show();
-  return { summary, stop: () => { try { recCtl?.stop(); } catch { /* */ } } };
+  return { summary, stop: () => { try { recCtl?.stop(); } catch { /* */ } try { audioEl?.pause(); } catch { /* */ } ex = null; } };
 }

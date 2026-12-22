@@ -81,7 +81,7 @@ export function createStore(store = storage()) {
     catch (e) {
       // Quota: trim the event log and retry once.
       state.log = state.log.slice(-1000);
-      try { store.setItem(KEY, JSON.stringify(state)); } catch { console.error('LanguageForge: could not save progress', e); }
+      try { store.setItem(KEY, JSON.stringify(state)); } catch { console.error('LanguageForge: could not save progress', e); globalThis.dispatchEvent?.(new Event('lf-save-failed')); }
     }
   };
   return {

@@ -1,6 +1,6 @@
 import { html, icon, tl, shuffle } from '../lib/dom.js';
 import { store, S, go, activeCourse } from '../app.js';
-import { COURSES, levelLabel } from '../data/courses/index.js';
+import { COURSES, levelLabel } from '../data/courses/registry.js';
 import { practiceGenerator } from '../core/session.js';
 import { addStudyTime, ensureCourse } from '../core/learner.js';
 import { hasTTS, hasSR, speak, canRecord, startRecording, recognize, pauseStats } from '../core/speech.js';
@@ -55,11 +55,13 @@ export default function practice(el, [courseId, type]) {
       ? html`<button class="opt" data-type="${k}"><strong>${label}</strong></button>`
       : html`<button class="opt" disabled style="opacity:.5"><strong>${label}</strong><span>Unavailable: ${why(k)}</span></button>`)}</div>`)}
   </div>`;
+  let leave = null;   // stops the microphone, the timer and the sound of the activity being left
   el.onclick = e => {
     const b = e.target.closest('[data-type]'); if (!b) return;
     const o = { cat: el.querySelector('#p-cat').value, grammarId: el.querySelector('#p-g').value, level: el.querySelector('#p-l').value, length: el.querySelector('#p-n').value };
-    runPractice(el, course, b.dataset.type, o);
+    leave = runPractice(el, course, b.dataset.type, o);
   };
+  return () => leave?.();
 }
 
 function runPractice(el, course, type, o) {
@@ -78,11 +80,13 @@ function runPractice(el, course, type, o) {
   const rec = recorder();
   const host = document.createElement('div'); host.className = 'page';
   el.innerHTML = ''; el.append(host);
-  createRunner(host, {
+  let pending = 0;
+  const runner = createRunner(host, {
     course, exitHref: '#/practice',
     next: () => (limit && n++ >= limit ? null : gen()),
-    onAnswer: (ex, r) => ex.type === 'dialect' ? null : rec.onAnswer(ex, r), onOverride: rec.onOverride,
+    onAnswer: (ex, r) => { pending += Math.min(r.ms || 0, 180000); return ex.type === 'dialect' ? null : rec.onAnswer(ex, r); }, onOverride: rec.onOverride,
     onFinish: sm => {
+      pending = 0;
       store.update(s => addStudyTime(s, course.id, sm.ms / 60000));
       host.innerHTML = html`<div class="runner"><div class="card pad-lg"><h2>${sm.total ? `${sm.correct}/${sm.total} correct` : 'No items available'}</h2>
         <p class="muted">${sm.total ? 'Missed items are scheduled for review automatically.' : 'There is not enough verified content for this combination yet. Try different filters.'}</p>
@@ -90,6 +94,7 @@ function runPractice(el, course, type, o) {
       host.querySelector('#again').onclick = () => runPractice(el, course, type, o);
     },
   });
+  return () => { runner.stop(); if (pending) store.update(s => addStudyTime(s, course.id, pending / 60000)); };
 }
 
 function shadow(el, course) {
@@ -118,6 +123,7 @@ function shadow(el, course) {
     if (a === 'next') { i = (i + 1) % lines.length; draw(); }
   };
   draw();
+  return () => { ctl?.stop(); };
 }
 
 function speedRead(el, course) {

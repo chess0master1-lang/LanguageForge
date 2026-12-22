@@ -1,6 +1,6 @@
 import { html, icon } from '../lib/dom.js';
 import { store, S, go } from '../app.js';
-import { COURSES } from '../data/courses/index.js';
+import { COURSES } from '../data/courses/registry.js';
 import { ensureCourse } from '../core/learner.js';
 import { hasTTS } from '../core/speech.js';
 import { createRunner } from '../ui/runner.js';
@@ -32,7 +32,7 @@ export default function exam(el, [courseId, level = 'A1']) {
   el.querySelector('#start')?.addEventListener('click', () => {
     const results = [];
     const host = document.createElement('div'); el.innerHTML = ''; el.append(host);
-    createRunner(host, { course, items: ex.items, exitHref: `#/course/${courseId}`, title: `${level} examination`,
+    createRunner(host, { course, items: ex.items.map(x => ({ ...x, hint: null })), exam: true, requeue: false, exitHref: `#/course/${courseId}`, title: `${level} examination`,
       onAnswer: (e, r) => results.push({ ex: e, ok: r.ok ?? ['correct', 'close', 'accent'].includes(r.verdict), verdict: r.verdict }),
       onFinish: () => {
         const result = scoreExam(ex, results);

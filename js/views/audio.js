@@ -1,7 +1,7 @@
 // Hands-free audio lesson player (#/audio/<course>/<lesson id>). Engine: js/core/audio.js.
 import { html, icon, tl, toast } from '../lib/dom.js';
 import { store, S, go } from '../app.js';
-import { COURSES } from '../data/courses/index.js';
+import { COURSES } from '../data/courses/registry.js';
 import { addStudyTime } from '../core/learner.js';
 import { lessonById, markLessonDone } from '../core/lessons.js';
 import { audioItems, audioSteps, audioMinutes, audioAvailable } from '../core/audio.js';

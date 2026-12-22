@@ -1,7 +1,7 @@
 import { html, icon, tl } from '../lib/dom.js';
 import { store, S, go, tierTag, setActive } from '../app.js';
 import { byId, TIERS, KINDS } from '../data/catalog.js';
-import { COURSES, levelLabel } from '../data/courses/index.js';
+import { COURSES, levelLabel } from '../data/courses/registry.js';
 import { TIMELINES, DAILY, OBJECTIVES, generatePlan, allocateMinutes, levelTimeline, fmtDays } from '../core/curriculum.js';
 import { ensureCourse, blankSkills, SKILLS, SKILL_LABEL, overall } from '../core/learner.js';
 import { scriptOf } from '../data/scripts.js';

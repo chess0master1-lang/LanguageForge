@@ -1,7 +1,7 @@
 import { html, icon, tl, toast, dayKey, fmtMin } from '../lib/dom.js';
 import { aiReady } from '../core/tutor.js';
 import { store, S, activeCourse, sheet } from '../app.js';
-import { COURSES, levelLabel } from '../data/courses/index.js';
+import { COURSES, levelLabel } from '../data/courses/registry.js';
 import { wikiCode, fetchArticle, fetchCandidates, textCoverage, wiktionary, wiktionaryCodes, makeCTest, scoreCTest } from '../core/web.js';
 import { knownTokens, normWord } from '../core/session.js';
 import { overall, updateSkill, addStudyTime, ensureCourse } from '../core/learner.js';

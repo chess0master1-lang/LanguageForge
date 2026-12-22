@@ -6,7 +6,7 @@ import { dueCards, currentUnit } from '../core/session.js';
 import { mistakeStats } from '../core/mistakes.js';
 import { nextLesson } from '../core/lessons.js';
 import { dailyQuests, weeklyGoal, xpToday } from '../core/social.js';
-import { levelLabel } from '../data/courses/index.js';
+import { levelLabel } from '../data/courses/registry.js';
 import { heatmap, ring } from '../ui/charts.js';
 import { byId } from '../data/catalog.js';
 import { nextLevelText } from './languages.js';

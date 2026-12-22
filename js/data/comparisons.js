@@ -1,9 +1,9 @@
 // Language-comparison data. Vocabulary rows for dialect pairs are derived automatically from the
 // `dial` fields of the verified course entries; the rest is curated here.
-import { COURSES } from './courses/index.js';
+import { COURSES } from './courses/registry.js';
 
 function fromDial(courseId, key) {
-  const c = COURSES[courseId];
+  const c = COURSES[courseId];   // empty until loadCourse has run (packs.js ensureCourse, views/compare.js)
   return c.vocab.filter(v => v.dial && v.dial[key]).map(v => ({ gloss: v.g, a: v.t, aTr: v.tr, b: v.dial[key] }));
 }
 

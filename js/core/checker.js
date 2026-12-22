@@ -3,7 +3,7 @@
 //    missing word, extra word, word order, wrong word. Optional subject pronouns are accepted.
 //  - English answers: contractions, spelling variants, light synonyms, articles ignored; a meaning
 //    match (token F1) is accepted unless negation or key words differ.
-import { normalize, stripMarks, levenshtein, alternatives, grade, isLatin } from './grading.js';
+import { normalize, stripMarks, levenshtein, alternatives, grade, isLatin, answerTokens } from './grading.js';
 
 // ——— English normalisation for meaning answers ———
 const CONTRACTIONS = {
@@ -77,19 +77,19 @@ const PRO_DROP = {
 };
 
 function tokensOf(s, course) {
-  const n = normalize(s, course?.script);
-  if (course?.charTokens) return [...n].filter(ch => /\S/u.test(ch));
-  return n.split(' ').filter(Boolean);
+  return answerTokens(s, course);
 }
 
 /** LCS alignment producing ops: {op:'eq'|'sub'|'del'|'ins', e, g}. del = missing from answer, ins = extra in answer. */
 export function alignTokens(exp, giv) {
   const n = exp.length, m = giv.length;
+  // words that differ only in accents are lined up with each other, so the note says “esta should be está”, not two errors
+  const bare = exp.map(stripMarks), bareG = giv.map(stripMarks), same = exp.map((e, i) => giv.map((g, j) => e === g || (bare[i] === bareG[j] && bare[i] !== '')));
   const dp = Array.from({ length: n + 1 }, () => new Array(m + 1).fill(0));
-  for (let i = n - 1; i >= 0; i--) for (let j = m - 1; j >= 0; j--) dp[i][j] = exp[i] === giv[j] ? dp[i + 1][j + 1] + 1 : Math.max(dp[i + 1][j], dp[i][j + 1]);
+  for (let i = n - 1; i >= 0; i--) for (let j = m - 1; j >= 0; j--) dp[i][j] = same[i][j] ? dp[i + 1][j + 1] + 1 : Math.max(dp[i + 1][j], dp[i][j + 1]);
   const raw = []; let i = 0, j = 0;
   while (i < n || j < m) {
-    if (i < n && j < m && exp[i] === giv[j]) { raw.push({ op: 'eq', e: exp[i], g: giv[j] }); i++; j++; }
+    if (i < n && j < m && same[i][j]) { raw.push({ op: exp[i] === giv[j] ? 'eq' : 'sub', e: exp[i], g: giv[j] }); i++; j++; }
     else if (j < m && (i >= n || dp[i][j + 1] >= dp[i + 1][j])) { raw.push({ op: 'ins', g: giv[j] }); j++; }
     else { raw.push({ op: 'del', e: exp[i] }); i++; }
   }
@@ -158,7 +158,8 @@ export function analyseTarget(input, expected, course) {
   const minorOnly = errors.every(x => x.type === 'accent' || x.type === 'typo');
   const tolerance = Math.max(1, Math.floor(exp.length / 6));
   let verdict = 'wrong';
-  if (minorOnly && errors.length <= tolerance) verdict = errors.every(x => x.type === 'accent') ? 'accent' : 'close';
+  if (errors.every(x => x.type === 'accent')) verdict = 'accent';
+  else if (minorOnly && errors.length <= tolerance) verdict = 'close';
   const order = ['inflection', 'article', 'missing', 'extra', 'word', 'typo', 'accent'];
   const main = [...errors].sort((a, b) => order.indexOf(a.type) - order.indexOf(b.type))[0];
   const note = errors.slice(0, 3).map(x => (x.type === 'missing' ? MSG.missing(x.e) : x.type === 'extra' ? MSG.extra(x.g) : MSG[x.type](x.e, x.g))).join(' ');
@@ -170,7 +171,7 @@ export function analyseTarget(input, expected, course) {
  * Scores word overlap (F1) with the closest model reply; never claims more precision than that.
  */
 export function checkResponse(input, models, course) {
-  const toks = s => (course?.charTokens ? [...normalize(s, course.script)].filter(ch => /\p{L}/u.test(ch)) : normalize(s, course?.script).split(/\s+/).filter(Boolean));
+  const toks = s => answerTokens(s, course);
   const giv = toks(input);
   if (!giv.length) return { verdict: 'wrong', note: 'Nothing was recognised.', score: 0 };
   let best = { score: 0, expected: models[0] };
@@ -214,7 +215,10 @@ export function smartGrade(input, ex, course) {
   if (!t) return base;
   if (t.verdict === 'correct') return { ...base, verdict: 'correct', expected: t.expected, note: t.note, diff: t.diff };
   const rank = { correct: 0, accent: 1, close: 2, wrong: 3 };
-  let verdict = rank[base.verdict] <= rank[t.verdict] ? base.verdict : t.verdict;
+  // Two words or more: the word-by-word analysis decides. Counting letters over the whole sentence would accept “yo” for
+  // “no” or “tu” for “mi”, which change the meaning. Single words, and an article left out, keep the lenient reading.
+  const words = tokensOf(t.expected, course).length, onlyArticle = t.errors.length === 1 && t.errors[0].type === 'missing' && (course.articles || []).some(a => normalize(a, course.script) === t.errors[0].e);
+  let verdict = words > 1 && !onlyArticle ? t.verdict : rank[base.verdict] <= rank[t.verdict] ? base.verdict : t.verdict;
   // A wrong article/case form (ein → einen, el → la) or ending (okula → okulda) is a grammar error, not a near miss.
   // (Leaving an article out of a single vocabulary answer stays lenient via grade().)
   if (verdict === 'close' && t.errors?.some(e => e.type === 'article' || e.type === 'inflection')) verdict = 'wrong';

@@ -1,6 +1,6 @@
 import { html, raw, icon, tl } from '../lib/dom.js';
 import { S, activeCourse } from '../app.js';
-import { COURSES } from '../data/courses/index.js';
+import { COURSES } from '../data/courses/registry.js';
 import { hasTTS, hasSR, speak, canRecord, startRecording, recognize, voiceFor } from '../core/speech.js';
 import { compareTranscript } from '../core/grading.js';
 import { minimalPairExercise, audioUrlOf } from '../core/exercises.js';
@@ -66,7 +66,7 @@ export default function pronunciation(el, [courseId]) {
       const out = r.closest('.card').querySelector('.rec-out');
       if (sr) {
         r.disabled = true; out.innerHTML = '<p class="small muted">Listening…</p>';
-        try { const res = await recognize(course); const cmp = compareTranscript(res.transcript, r.dataset.rec, course.script); out.innerHTML = html`<p class="small">Heard: <strong>${res.transcript || '—'}</strong> · ${cmp.accuracy === 1 ? 'understood as the target word ✓' : 'not recognised as the target word'}</p><p class="tiny faint">Intelligibility check only.</p>`.toString(); }
+        try { const res = await recognize(course); const cmp = compareTranscript(res.transcript, r.dataset.rec, course); out.innerHTML = html`<p class="small">Heard: <strong>${res.transcript || '—'}</strong> · ${cmp.accuracy === 1 ? 'understood as the target word ✓' : 'not recognised as the target word'}</p><p class="tiny faint">Intelligibility check only.</p>`.toString(); }
         catch (err) { out.innerHTML = `<p class="small">${err.message}</p>`; }
         r.disabled = false;
       } else if (!ctl) { try { ctl = await startRecording(); r.innerHTML = `${icon('stop', 14)} Stop`; } catch { out.innerHTML = '<p class="small">Microphone unavailable.</p>'; } }

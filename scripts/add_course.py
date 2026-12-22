@@ -1,4 +1,4 @@
-"""Register an authored course file: import in courses/index.js, mark the catalogue entry structured, precache in sw.js.
+"""Register an authored course file: import in courses/index.js, mark the catalogue entry structured, new version in sw.js (then run scripts/dev/course_parts.mjs).
 Usage: python -I scripts/add_course.py <id> [<id> ...]   (file js/data/courses/<id>.js must exist; default export)."""
 import re, sys
 
@@ -26,8 +26,6 @@ for cid in sys.argv[1:]:
         return s.replace(line, new, 1)
     rw('js/data/catalog.js', cat)
     def sw(s):
-        if f"'js/data/courses/{cid}.js'" in s: return s
-        s = s.replace("'js/data/courses/el.js',", f"'js/data/courses/el.js', 'js/data/courses/{cid}.js',", 1)
         return re.sub(r"lf-v0\.(\d+)\.(\d+)", lambda m: f"lf-v0.{m.group(1)}.{int(m.group(2)) + 1}", s, count=1)
     rw('sw.js', sw)
     print('registered', cid)

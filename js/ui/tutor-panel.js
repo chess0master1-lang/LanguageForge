@@ -3,8 +3,10 @@ import { html, raw, icon, tl } from '../lib/dom.js';
 import { sheet, S, md } from '../app.js';
 import { referenceAnswer, askAI, aiReady, systemPrompt } from '../core/tutor.js';
 import { overall } from '../core/learner.js';
-import { levelLabel } from '../data/courses/index.js';
+import { mistakeList } from '../core/mistakes.js';
+import { levelLabel } from '../data/courses/registry.js';
 
+const about = new Map(); // per-course: the exercise the AI was last told about
 const history = new Map(); // per-course AI chat, kept in memory for this session only
 
 export function openTutor({ course, context = null, initial = '' } = {}) {
@@ -49,7 +51,8 @@ export function openTutor({ course, context = null, initial = '' } = {}) {
     refOut.querySelectorAll('[data-close]').forEach(a => a.addEventListener('click', () => el.previousSibling?.click?.()));
   };
   el.querySelector('#ref-form').onsubmit = e => { e.preventDefault(); runRef(el.querySelector('#ref-q').value); };
-  runRef(initial);
+  if (context?.open && !initial) refOut.innerHTML = '<p class="muted small">Search for a word or a rule. The answer to this exercise appears here after you have tried it.</p>';
+  else runRef(initial);
 
   if (aiOn) {
     const chat = el.querySelector('#ai-chat');
@@ -61,14 +64,17 @@ export function openTutor({ course, context = null, initial = '' } = {}) {
       e.preventDefault();
       const inp = el.querySelector('#ai-q'); const q = inp.value.trim(); if (!q) return;
       inp.value = '';
-      const content = context && !msgs.length ? `Context — exercise (${context.type}): "${context.prompt}". Expected: "${context.expected || ''}". My answer: "${context.given || ''}". Course explanation: "${context.explain || ''}".\n\nQuestion: ${q}` : q;
+      const now = context && JSON.stringify(context), fresh = now && about.get(course.id) !== now;
+      if (fresh) about.set(course.id, now);
+      const content = !fresh ? q : context.open ? `Context — I have not answered this exercise yet (${context.type}): "${context.prompt || ''}". Help me think, but do not give the answer.\n\nQuestion: ${q}`
+        : `Context — exercise (${context.type}): "${context.prompt}". Expected: "${context.expected || ''}". My answer: "${context.given || ''}". Course explanation: "${context.explain || ''}".\n\nQuestion: ${q}`;
       msgs.push({ role: 'user', content }); draw();
       chat.insertAdjacentHTML('beforeend', '<div class="msg bot" id="typing">…</div>');
       try {
-        const mistakes = S().log.filter(l => l.c === course.id && !l.ok).slice(-8).map(l => l.type);
-        const res = await askAI(S().ai, { system: systemPrompt({ course, levelLabel: lvl, mode: S().profile.tutorMode, mistakes }), messages: msgs.map(m => ({ role: m.role, content: m.content })) });
+        const mistakes = mistakeList(S(), course.id).slice(0, 8).map(m => `“${m.given || '(no answer)'}” for “${m.want}”${m.cat ? ` (${m.cat})` : ''}`);
+        const res = await askAI(S().ai, { system: systemPrompt({ course, levelLabel: lvl, mode: S().profile.tutorMode, mistakes }), messages: msgs.filter(m => !m.failed).map(m => ({ role: m.role, content: m.content })) });
         msgs.push({ role: 'assistant', content: res.text });
-      } catch (err) { msgs.push({ role: 'assistant', content: `⚠️ ${err.message}` }); }
+      } catch (err) { msgs.push({ role: 'assistant', content: `⚠️ ${err.message}`, failed: true }); }
       draw();
     };
   }

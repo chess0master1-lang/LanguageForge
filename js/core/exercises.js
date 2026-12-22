@@ -5,7 +5,7 @@ import { masteryStage } from './fsrs.js';
 import { cardId } from './learner.js';
 import { scriptOf, letterRef, drillGlyph } from '../data/scripts.js';
 import { levelIndex } from '../data/courses/_make.js';
-import { alternatives } from './grading.js';
+import { alternatives, unspaced } from './grading.js';
 import { LEVELS, WRITING_PATH, SPEAKING_PATH, TALK_SECONDS, writingRubric, speakingRubric, WRITING_CHECKLIST } from '../data/skill-path.js';
 
 export const TYPES = {
@@ -17,6 +17,7 @@ export const TYPES = {
   recall: { label: 'Recall (English → target)', skill: 'vocabulary' },
   recognize: { label: 'Recognition (target → English)', skill: 'vocabulary' },
   choose: { label: 'Meaning choice', skill: 'vocabulary' },
+  hear: { label: 'Listening: choose the meaning', skill: 'listening' },
   listen: { label: 'Listening: type what you hear', skill: 'listening' },
   cloze: { label: 'Fill in the blank', skill: 'vocabulary' },
   translate: { label: 'Translation into target', skill: 'writing' },
@@ -62,8 +63,18 @@ export function sentTokens(course, text) {
     }
     return out;
   }
+  if (unspaced(course) && typeof Intl.Segmenter === 'function') {
+    // No spaces between words: cut into words with the browser's own word list, punctuation stays on the word before it.
+    const out = [];
+    for (const { segment, isWordLike } of new Intl.Segmenter(course.bcp47 || course.id, { granularity: 'word' }).segment(text)) {
+      if (!segment.trim()) continue;
+      if (!isWordLike && out.length) out[out.length - 1] += segment; else out.push(segment);
+    }
+    return out;
+  }
   return text.split(/\s+/).filter(Boolean);
 }
+const joinerOf = course => (unspaced(course) ? '' : ' ');
 
 /** Exercises for real sentences (Tatoeba). Meaning first, then rebuilding, listening, gap-fill and recall. */
 /** “ⲁⲥⲕⲁⲁϥ = ⲁ (AUX) + ⲥ (PRON, ⲛⲧⲟⲥ) + ⲕⲁⲁ (VERB, ⲕⲱ) + ϥ (PRON, ⲛⲧⲟϥ)” from Coptic SCRIPTORIUM annotations. */
@@ -158,19 +169,22 @@ function sentenceExercise2(course, v, card, stage, { rnd = Math.random, tts = fa
     case 'order': {
       if (toks.length < 3) return sentenceExercise2(course, v, card, 0, { rnd, tts, forceType: 'choose' });
       let sh = shuffle(toks, rnd); let n = 0; while (sh.join('') === toks.join('') && n++ < 5) sh = shuffle(toks, rnd);
-      return { ...base, type: 'order', skill: 'grammar', input: 'order', prompt: v.en[0], instruction: 'Put the words in order', tokens: sh, joiner: course.charTokens ? '' : ' ', answer: [v.t, ...v.alts], mode: 'target', audioAfter: v.t };
+      return { ...base, type: 'order', skill: 'grammar', input: 'order', prompt: v.en[0], instruction: 'Put the words in order', tokens: sh, joiner: joinerOf(course), answer: [v.t, ...v.alts], mode: 'target', audioAfter: v.t };
     }
+    case 'hear':   // understand by ear: no text until the answer
+      if (!hasAudio) return sentenceExercise2(course, v, card, stage, { rnd, tts, forceType: 'choose' });
+      return { ...base, type: 'hear', skill: 'listening', input: 'choice', prompt: null, audio: v.t, audioAfter: v.t, autoplay: true, choices: shuffle([v, ...distract()], rnd).map(x => x.en?.[0] ?? x.g), answer: [v.en[0]], mode: 'gloss', instruction: 'Listen: what does it mean?', reveal: v.t };
     case 'listen': case 'dictation':
       if (!hasAudio) return sentenceExercise2(course, v, card, stage, { rnd, tts, forceType: 'order' });
       return { ...base, type: 'listen', skill: 'listening', input: 'text', prompt: null, audio: v.t, autoplay: true, instruction: 'Type what you hear', answer: [v.t, ...v.alts], mode: 'target', reveal: v.en[0] };
     case 'cloze': {
       const words = course.words || [];
       const rankOf = w => { const i = words.findIndex(x => x[0] === w.toLowerCase()); return i < 0 ? 1e6 : i; };
-      const cand = toks.map((w, i) => ({ w: w.replace(/[.,!?;:¡¿"“”«»。、！？]/gu, ''), i })).filter(x => x.w.length > (course.charTokens ? 0 : 2));
+      const cand = toks.map((w, i) => ({ w: w.replace(/[.,!?;:¡¿"“”«»。、！？]/gu, ''), i })).filter(x => x.w.length > (unspaced(course) ? 0 : 2));
       if (!cand.length) return sentenceExercise2(course, v, card, stage, { rnd, tts, forceType: 'choose' });
       cand.sort((a, b) => Math.abs(rankOf(a.w) - 400) - Math.abs(rankOf(b.w) - 400));
       const pick = cand[Math.floor(rnd() * Math.min(2, cand.length))];
-      const shown = toks.map((w, i) => (i === pick.i ? w.replace(pick.w, '_____') : w)).join(course.charTokens ? '' : ' ');
+      const shown = toks.map((w, i) => (i === pick.i ? w.replace(pick.w, '_____') : w)).join(joinerOf(course));
       return { ...base, type: 'cloze', skill: 'vocabulary', skill2: 'grammar', input: 'text', prompt: shown, promptTl: true, sub: v.en[0], instruction: 'Fill in the missing word', answer: [pick.w], mode: 'target', audioAfter: v.t };
     }
     default: // recall
@@ -262,10 +276,14 @@ export function sentencePool(course) {
   return out.filter(s => !seen.has(s.t) && seen.add(s.t));
 }
 
-export function sentenceExercise(course, s, type, { rnd = Math.random } = {}) {
-  const base = { courseId: course.id, level: 1.5, cardId: cardId(course.id, 's', hash(s.t)), cardKind: 's', cardRef: s.t, explain: s.tr ? `Transliteration: ${s.tr}` : '', audioUrl: audioUrlOf(s), credit: audioCredit(s) };
+export function sentenceExercise(course, s, type, { rnd = Math.random, pool = null } = {}) {
+  const base = { courseId: course.id, level: s.lvl ?? 1.5, cardId: cardId(course.id, 's', hash(s.t)), cardKind: 's', cardRef: s.t, explain: s.tr ? `Transliteration: ${s.tr}` : '', audioUrl: audioUrlOf(s), credit: audioCredit(s) };
   const alts = s.alts || [];
   if (type === 'translate') return { ...base, type, skill: 'writing', skill2: 'grammar', input: 'text', prompt: s.en, instruction: `Translate into ${course.name}`, answer: [s.t, ...alts, ...(s.tr ? [s.tr] : [])], mode: 'target', audioAfter: s.t };
+  if (type === 'hear') {
+    const others = shuffle((pool || sentencePool(course)).filter(x => x.en && x.en !== s.en && x.t !== s.t), rnd).slice(0, 3);
+    return others.length < 2 ? null : { ...base, type, skill: 'listening', input: 'choice', prompt: null, audio: s.t, audioAfter: s.t, autoplay: true, choices: shuffle([s, ...others], rnd).map(x => x.en), answer: [s.en], mode: 'gloss', instruction: 'Listen: what does it mean?', reveal: s.t };
+  }
   if (type === 'dictation') return { ...base, type, skill: 'listening', input: 'text', audio: s.t, autoplay: true, instruction: 'Write the sentence you hear', answer: [s.t], mode: 'target', reveal: s.en };
   if (type === 'order') {
     const tokens = sentTokens(course, s.t);
@@ -273,7 +291,7 @@ export function sentenceExercise(course, s, type, { rnd = Math.random } = {}) {
     if (tokens.length < 3) return null;
     let sh = shuffle(tokens, rnd); let tries = 0;
     while (sh.join(' ') === tokens.join(' ') && tries++ < 5) sh = shuffle(tokens, rnd);
-    return { ...base, type, skill: 'grammar', input: 'order', prompt: s.en, instruction: 'Put the words in order', tokens: sh, joiner: course.charTokens ? '' : ' ', answer: [s.t, ...alts], mode: 'target', audioAfter: s.t };
+    return { ...base, type, skill: 'grammar', input: 'order', prompt: s.en, instruction: 'Put the words in order', tokens: sh, joiner: joinerOf(course), answer: [s.t, ...alts], mode: 'target', audioAfter: s.t };
   }
   if (type === 'speak') return { ...base, type, skill: 'speaking', skill2: 'pronunciation', input: 'speak', prompt: s.t, promptTl: true, sub: s.tr || s.en, instruction: 'Listen, then say it aloud', audio: s.t, answer: [s.t], mode: 'target' };
   return null;
@@ -286,7 +304,7 @@ export function sentenceExercise(course, s, type, { rnd = Math.random } = {}) {
  */
 export function speakingExercise(course, s, mode, { rnd = Math.random } = {}) {
   if (mode === 'shadow') { const e = sentenceExercise(course, s, 'speak', { rnd }); return e && { ...e, speakMode: 'shadow', instruction: 'Listen, then say it aloud (shadowing)', autoplay: true }; }
-  const base = { courseId: course.id, level: 2, cardId: null, explain: s.tr ? `Transliteration: ${s.tr}` : '', audioUrl: null, credit: audioCredit(s) };
+  const base = { courseId: course.id, level: s.lvl ?? 2, cardId: null, explain: s.tr ? `Transliteration: ${s.tr}` : '', audioUrl: null, credit: audioCredit(s) };
   return { ...base, type: 'sayit', speakMode: 'produce', skill: 'speaking', skill2: 'grammar', input: 'speak', prompt: splitGloss(s.en).en, instruction: `Say it in ${course.name}, out loud`, answer: [s.t, ...(s.alts || [])], mode: 'target', audioAfter: s.t, nativeUrl: audioUrlOf(s) };
 }
 

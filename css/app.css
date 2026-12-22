@@ -347,6 +347,9 @@ details.disc[open] summary::after { content: '–'; }
 /* Reduced motion */
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: 1ms !important; transition-duration: 1ms !important; } }
 :root[data-motion="reduce"] *, :root[data-motion="reduce"] *::before, :root[data-motion="reduce"] *::after { animation-duration: 1ms !important; transition-duration: 1ms !important; }
+/* First visit: only the language choice, no navigation yet */
+.app.first-visit .sidebar, .app.first-visit .tabbar { display: none; }
+.app.first-visit { grid-template-columns: 1fr; }
 @media print { .sidebar, .tabbar, .fab { display: none; } }
 
 @media (max-width: 599px) { .tier-desc { display: none; } }

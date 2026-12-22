@@ -12,6 +12,6 @@ const git = (...a) => spawnSync('git', a, { encoding: 'utf8' });
 let add = git('add', '--', ...paths);
 for (let i = 0; i < 5 && add.status !== 0 && /Permission denied/.test(add.stderr); i++) add = git('add', '--', ...paths);
 if (add.status !== 0) { console.log(add.stderr.trim()); process.exit(1); }
-const c = git('commit', '-q', '-m', `${msg}\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`);
+const c = git('commit', '-q', '-m', `${msg}\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>`);
 if (c.status !== 0) { console.log((c.stdout + c.stderr).trim().slice(-600)); process.exit(1); }
 console.log(git('log', '--oneline', '-1').stdout.trim());

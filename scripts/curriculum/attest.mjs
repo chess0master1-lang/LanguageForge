@@ -19,7 +19,8 @@ const { packByCode } = await import(new URL('js/data/pack-index.js', root));
 const { grade, normalize } = await import(new URL('js/core/grading.js', root));
 const { usedTargets } = await import(new URL('js/core/exercises.js', root));
 const { buildBrief, isFoundation, REGISTER_RX } = await import(new URL('brief.mjs', import.meta.url));
-import { spawnSync } from 'node:child_process';
+import { spawnSync, execFileSync } from 'node:child_process';
+import { fileURLToPath } from 'node:url';
 import { modelLength } from './model_length.mjs';
 
 const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
@@ -202,7 +203,7 @@ export function validate(id, sections, course, brief) {
   return { ok: errors.length === 0, errors, warnings, dropped, attested: +share.toFixed(3), verbatim: +verbatim.toFixed(3), tokens, sections: sections.length, words: sections.reduce((n, s) => n + s.words.length, 0) };
 }
 
-/** Write the data-only extension file and register it (index.js import + chain, sw.js precache + VERSION). */
+/** Write the data-only extension file and register it (index.js import + chain, sw.js VERSION; parts.js follows, course_parts.mjs). */
 export function install(id, sections, first, brief, report, block = 1) {
   if (brief?.foundation) return installFoundation(id, sections, brief, report);
   // block 2, 3 … are further blocks for a course that already has one (for example an A1 gap found later)
@@ -226,8 +227,6 @@ export function install(id, sections, first, brief, report, block = 1) {
   writeFileSync(ip, s);
   const sp = new URL('sw.js', root);
   let t = readFileSync(sp, 'utf8');
-  const entry = `'js/data/courses/${stem}.js'`;
-  if (!t.includes(entry)) t = t.replace("'js/data/courses/ext-speaking3.js'", `'js/data/courses/ext-speaking3.js', ${entry}`);
   t = t.replace(/const VERSION = '(.*?)(\d+)'/, (m, a, n) => `const VERSION = '${a}${+n + 1}'`);
   writeFileSync(sp, t);
   return stem;
@@ -268,7 +267,7 @@ export default makeCourse({
     writeFileSync(cp, c);
     const sp = new URL('sw.js', root);
     let t = readFileSync(sp, 'utf8');
-    if (!t.includes(`'js/data/courses/${id}.js'`)) t = t.replace("'js/data/courses/el.js',", `'js/data/courses/el.js', 'js/data/courses/${id}.js',`).replace(/const VERSION = '(.*?)(\d+)'/, (x, a, n) => `const VERSION = '${a}${+n + 1}'`);
+    t = t.replace(/const VERSION = '(.*?)(\d+)'/, (x, a, n) => `const VERSION = '${a}${+n + 1}'`);
     writeFileSync(sp, t);
   }
   return id;
@@ -320,6 +319,6 @@ if (process.argv[1] && /(^|[\\/])attest\.mjs$/.test(process.argv[1])) {
   console.log(`${id}: ${r.ok ? 'PASS' : 'FAIL'} — ${r.sections} sections, ${r.words} words, ${Math.round((r.attested || 0) * 100)}% attested (${Math.round((r.verbatim || 0) * 100)}% verbatim), ${r.dropped.length} words already taught dropped, ${r.errors.length} errors, ${r.warnings.length} warnings`);
   for (const e of r.errors.slice(0, 25)) console.log('  ✗', e);
   for (const w of r.warnings.slice(0, 10)) console.log('  ·', w);
-  if (r.ok && doInstall) { const stem = install(id, sections, brief.first, brief, r, block); writeFileSync(`${dirname(path)}/report.json`, JSON.stringify({ id, ...r, first: brief.first, installedAs: stem }, null, 1)); console.log(`  installed js/data/courses/${stem}.js (units ${brief.first}–${brief.first + sections.length - 1}${brief.foundation ? ', new base course' : ''})`); }
+  if (r.ok && doInstall) { const stem = install(id, sections, brief.first, brief, r, block); execFileSync(process.execPath, ['--no-warnings', fileURLToPath(new URL('scripts/dev/course_parts.mjs', root))]); writeFileSync(`${dirname(path)}/report.json`, JSON.stringify({ id, ...r, first: brief.first, installedAs: stem }, null, 1)); console.log(`  installed js/data/courses/${stem}.js (units ${brief.first}–${brief.first + sections.length - 1}${brief.foundation ? ', new base course' : ''})`); }
   process.exit(r.ok ? 0 : 1);
 }

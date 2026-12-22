@@ -1,6 +1,6 @@
 import { html, raw, icon, tl, fmtMin, dayKey } from '../lib/dom.js';
 import { store, S, go, myCourses, md } from '../app.js';
-import { COURSES, levelLabel } from '../data/courses/index.js';
+import { COURSES, levelLabel } from '../data/courses/registry.js';
 import { buildDailyLesson, dueCards, exerciseForCard, practiceGenerator } from '../core/session.js';
 import { allocateMinutes } from '../core/curriculum.js';
 import { addStudyTime, retentionStats, overall, weakest, SKILL_LABEL, ensureCourse } from '../core/learner.js';
@@ -34,7 +34,7 @@ export default function lesson(el, [courseId, mode]) {
   else if (unitLessonId) plan = buildUnitLesson(s0, course, unitLessonId, opts);
   else if (mode === 'mistakes') {
     const items = mistakeItems(s0, course, 20, Date.now(), opts);
-    plan = { blocks: items.length ? [{ id: 'mistakes', title: 'Fix your mistakes', strand: 'language', objective: `${items.length} item${items.length > 1 ? 's' : ''} you got wrong before. Each comes back until you get it right three times on separate days.`, items }] : [], unit: null };
+    plan = { blocks: items.length ? [{ id: 'mistakes', title: 'Fix your mistakes', strand: 'language', objective: `${items.length} item${items.length > 1 ? 's' : ''} you got wrong before. Each comes back until you get it right three times in a row, on at least two days.`, items }] : [], unit: null };
   } else if (mode === 'review') {
     const due = dueCards(s0, courseId).slice(0, 80).map(([id, c]) => exerciseForCard(course, id, c, opts)).filter(Boolean);
     plan = { blocks: due.length ? [{ id: 'review', title: 'Spaced review', strand: 'language', objective: `${due.length} items due — retrieve them before they fade.`, items: due }] : [], unit: null };
@@ -105,14 +105,17 @@ export default function lesson(el, [courseId, mode]) {
       <p class="tiny faint" style="margin-top:10px"><a href="#/grammar/${course.id}/${g.id}">Full topic in Grammar Academy</a></p>`;
   }
 
+  let runner = null, pending = 0;   // answer time in the open block: kept when the learner leaves before its end
+  const bank = () => { const ms = pending; pending = 0; if (ms) store.update(s => addStudyTime(s, courseId, ms / 60000)); };
   function runBlock(b) {
     const host = document.createElement('div'); host.className = 'page';
     el.innerHTML = ''; el.append(host);
-    createRunner(host, {
+    runner = createRunner(host, {
       course, items: b.items, exitHref,
       header: () => header(b).toString(),
-      onAnswer: rec.onAnswer, onOverride: rec.onOverride,
+      onAnswer: (ex, r) => { pending += Math.min(r.ms || 0, 180000); rec.onAnswer(ex, r); }, onOverride: rec.onOverride,
       onFinish: sm => {
+        pending = 0;
         all.total += sm.total; all.correct += sm.correct; all.ms += sm.ms; all.mistakes.push(...sm.mistakes);
         if (b.id === 'new') all.newWords.push(...b.intro.items);
         store.update(s => { addStudyTime(s, courseId, sm.ms / 60000); if (b.context) s.courses[courseId].seen[b.context.d.id] = (s.courses[courseId].seen[b.context.d.id] || 0) + 1; const sk = b.items.find(x => x.seenKey)?.seenKey; if (sk) s.courses[courseId].seen[sk] = (s.courses[courseId].seen[sk] || 0) + 1; });
@@ -151,7 +154,7 @@ export default function lesson(el, [courseId, mode]) {
       ${unitLessonId && plan.lesson ? html`<div class="card" style="margin-top:16px"><h3>${plan.lesson.title} · ${plan.unit.title}</h3>
         <p class="small muted">${isTest ? (score >= 0.8 ? `Unit test passed with ${Math.round(score * 100)}%. The unit is complete.` : `Unit test: ${Math.round(score * 100)}%. Score 80% or more to complete the unit — review the mistakes below and try again.`) : `Lesson done${lessonRec?.n > 1 ? ` (${lessonRec.n} times, best ${Math.round((lessonRec.best || 0) * 100)}%)` : ''}.`}${plan.next ? ` Next: ${plan.next.title}.` : ''}</p>
         <div class="row" style="margin-top:8px"><a class="btn sm" href="#/course/${courseId}">Course map</a></div></div>` : ''}
-      ${msNow.open ? html`<div class="callout" style="margin-top:16px">${icon('bulb')}<div><strong>Mistake notebook: ${msNow.open} open, ${msNow.fixed} fixed.</strong> Everything you missed today is noted and will come back in your lessons until you get it right three times on separate days.${msNow.due ? html` <a href="#/lesson/${courseId}/mistakes">Practise ${msNow.due} now</a>.` : ''}</div></div>` : ''}
+      ${msNow.open ? html`<div class="callout" style="margin-top:16px">${icon('bulb')}<div><strong>Mistake notebook: ${msNow.open} open, ${msNow.fixed} fixed.</strong> Everything you missed today is noted and will come back in your lessons until you get it right three times in a row, on at least two days.${msNow.due ? html` <a href="#/lesson/${courseId}/mistakes">Practise ${msNow.due} now</a>.` : ''}</div></div>` : ''}
       <div class="grid g2" style="margin-top:16px">
         <div class="card"><h3>Now in long-term review</h3><p class="muted small">${mastered.length ? `${mastered.length} item${mastered.length > 1 ? 's' : ''} graduated from short-term learning.` : 'None graduated yet — items move to long-term review after a successful delayed recall.'}</p></div>
         <div class="card"><h3>New vocabulary</h3>${all.newWords.length ? html`<div class="row" style="margin-top:6px">${all.newWords.map(v => html`<span class="chip">${tl(v.t, course)}</span>`)}</div>` : html`<p class="muted small">No new words this session.</p>`}</div>
@@ -170,7 +173,7 @@ export default function lesson(el, [courseId, mode]) {
   }
 
   nextBlock();
-  return () => { const mins = 0; void mins; };
+  return () => { runner?.stop(); bank(); };
 }
 
 function snapshot(courseId) {

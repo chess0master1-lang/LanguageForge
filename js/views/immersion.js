@@ -1,6 +1,6 @@
 import { html, icon, tl, esc } from '../lib/dom.js';
 import { store, S, activeCourse, sheet } from '../app.js';
-import { COURSES, lookupWord } from '../data/courses/index.js';
+import { COURSES, lookupWord } from '../data/courses/registry.js';
 import { hasTTS, speak } from '../core/speech.js';
 import { newCard } from '../core/fsrs.js';
 import { cardId, addStudyTime, ensureCourse } from '../core/learner.js';
@@ -136,7 +136,7 @@ export function wordSheet(course, word, onChange) {
 }
 
 function bandReader(el, course, band) {
-  const all = course.vocab.filter(v => v.sentence && v.lvl === band);
+  const all = course.vocab.filter(v => v.sentence && !v.reserved && v.lvl === band);
   let page = 0; const per = 25; let shown = new Set();
   const draw = () => {
     const rows = all.slice(page * per, page * per + per);

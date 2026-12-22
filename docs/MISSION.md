@@ -4,6 +4,26 @@ This file is the standing instruction for every development session. Read it bef
 **Ultimate mission directive** (2 December 2026) below supersedes earlier priorities wherever they conflict; the
 earlier directives that follow it remain in force where they do not.
 
+## Ultimate objective: zero to C1, research and reuse first (owner, 22 December 2026) — active; every session and agent inherits it
+
+- **A complete beginner with no knowledge of a language reaches genuine C1 in as many languages as possible, and C2 in select ones, with
+  LanguageForge as the primary platform.** Every decision serves this. The success metric is a learner who functions independently, confidently,
+  spontaneously and accurately, not coverage, XP or lesson counts. Duolingo is the reference for efficiency and experience, never the ceiling.
+- Road: Pre-A1 (sounds, script, first words), A1, A2, B1, B2, C1, C2. Hints and game elements fade as the learner rises; from B2 the work is
+  authentic: unscripted talk, native-speed listening, literature, debate, essays with corrections, presentations, humour and implied meaning,
+  professional and academic situations, summaries, instruction in the target language.
+- Order of building: reuse what LanguageForge has, then what is on the owner's PC, then mature open-source libraries, then adapted components;
+  custom code only for what is left. Licences, attribution and security are checked first (docs/DEPENDENCIES.md).
+- Clean room: study only public behaviour of other apps; no private endpoints, no bypassed limits, none of their code, courses, art or audio.
+  Mark findings as documented, observed or inferred. Our identity stays our own.
+- The learner model keeps skills apart: knowing a word's meaning is not saying, spelling, hearing or using it. Every wrong answer can be explained,
+  questioned and practised again. No energy, ads, paywalls or waiting. Dialects are separate targets and never mixed silently.
+- No level is shown for finished lessons or XP: only unseen, delayed, per-skill assessment, worded as an estimate and never as certification.
+- Local models: optional, free, one at a time, never against the owner's running work; deterministic checks first; generated teaching is validated.
+- Living documents: state and next session docs/CHECKPOINT.md; feature matrix docs/COMPARISON.md; research docs/RESEARCH_FINDINGS.md; queue
+  docs/BACKLOG.md; dependencies docs/DEPENDENCIES.md; test results docs/PROGRESS.md. Do not create second copies.
+- Speaking first (below) still decides which gap closes first. Interface and engagement work is allowed again where it helps people learn.
+
 ## Educational re-evaluation, speaking first (owner, 7 December 2026) — active; governs before everything below
 
 - The question for every language: could someone who knows nothing, using only LanguageForge, realistically reach advanced

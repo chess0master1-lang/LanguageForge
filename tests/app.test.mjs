@@ -17,7 +17,10 @@ const walk = d => readdirSync(d).flatMap(f => { const p = join(d, f); return sta
 test('offline: service worker precaches every app file', () => {
   const sw = readFileSync(join(root, 'sw.js'), 'utf8');
   const files = [...walk(join(root, 'js')), join(root, 'css', 'app.css'), join(root, 'index.html')].map(p => relative(root, p).replace(/\\/g, '/'));
-  for (const f of files) assert.ok(sw.includes(`'${f}'`), `sw.js PRECACHE is missing ${f}`);
+  // Course files are the exception since 22 December 2026: listing all of them made every phone download 32 MB of other
+  // languages before the first lesson. They are cached when a course is opened (the COURSE rule), which this still checks.
+  const rule = new RegExp(sw.match(/const COURSE = \/(.+?)\/, OWN/)[1]);
+  for (const f of files) assert.ok(sw.includes(`'${f}'`) || rule.test(`/${f}`), `sw.js neither precaches ${f} nor keeps it with its course`);
   for (const m of sw.matchAll(/'((?:js|css|assets)\/[^']+)'/g)) assert.ok(existsSync(join(root, m[1])), `precached file does not exist: ${m[1]}`);
 });
 

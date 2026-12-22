@@ -1,6 +1,6 @@
 import { html, icon, tl } from '../lib/dom.js';
 import { store, S, activeCourse, sheet } from '../app.js';
-import { COURSES } from '../data/courses/index.js';
+import { COURSES } from '../data/courses/registry.js';
 import { masteryStage, STAGE_LABEL, currentR } from '../core/fsrs.js';
 import { cardId } from '../core/learner.js';
 import { vocabExercise } from '../core/exercises.js';
@@ -17,6 +17,7 @@ export default function vault(el, [courseId]) {
     const s = S();
     const card = v => s.cards[cardId(course.id, 'v', v.id)];
     const list = course.vocab.filter(v => {
+      if (v.reserved) return false;   // kept unseen for examinations
       const c = card(v); const st = masteryStage(c);
       if (f.scope === 'learned' && (!c || c.state === 'new')) return false;
       if (f.cat && v.cat !== f.cat) return false;

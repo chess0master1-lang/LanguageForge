@@ -1,7 +1,7 @@
 import { masteryStage } from '../core/fsrs.js';
 import { html, icon } from '../lib/dom.js';
 import { store, S, activeCourse } from '../app.js';
-import { COURSES, levelLabel } from '../data/courses/index.js';
+import { COURSES, levelLabel } from '../data/courses/registry.js';
 import { generatePlan, TIMELINES, OBJECTIVES, levelTimeline, fmtDays } from '../core/curriculum.js';
 import { overall, cardId, weakest, SKILL_LABEL, productionProgress } from '../core/learner.js';
 import { WRITING_PATH, SPEAKING_PATH, LEVELS } from '../data/skill-path.js';

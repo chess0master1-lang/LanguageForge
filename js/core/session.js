@@ -87,7 +87,7 @@ export function buildDailyLesson(state, course, minutes, { tts = false, sr = fal
   // 1. Mistake notebook — everything answered wrongly comes back until it is right on separate days.
   const inReview = new Set(reviewItems.map(e => e.cardId));
   const mist = mistakeItems(state, course, Math.max(4, Math.round(total * 0.15)) + inReview.size, now, opts).filter(e => !inReview.has(e.cardId)).slice(0, Math.max(4, Math.round(total * 0.15)));
-  if (mist.length) blocks.push({ id: 'mistakes', title: 'Fix your mistakes', strand: 'language', objective: `${mist.length} item${mist.length > 1 ? 's' : ''} you got wrong before. Each comes back until you get it right three times on separate days.`, items: mist });
+  if (mist.length) blocks.push({ id: 'mistakes', title: 'Fix your mistakes', strand: 'language', objective: `${mist.length} item${mist.length > 1 ? 's' : ''} you got wrong before. Each comes back until you get it right three times in a row, on at least two days.`, items: mist });
 
   // 1a. Words you saved from authentic reading enter spaced review (first meeting: meaning, then the gap in their own sentence).
   const personal = state.custom?.[`${course.id}:words`] || [];
@@ -179,7 +179,12 @@ export function buildDailyLesson(state, course, minutes, { tts = false, sr = fal
   //    when there are enough of them (this keeps “Estoy en casa.” out of a C2 lesson and C2 idioms out of an A2 one),
   //    and a little longer at C1+.
   const nearLevel = arr => { const near = arr.filter(s => s.lvl == null || (s.lvl >= ul - 2 && s.lvl <= ul + 1)); return near.length >= 6 ? near : arr; };
-  const pool = nearLevel(X.sentencePool(course).filter(s => s.t.split(/\s+/).length <= (ul >= 5 ? 14 : 9)));
+  // A beginner is only asked to produce what was taught: sentences made of words already met or new in this lesson. Where
+  // there are none yet, the new words themselves are practised instead.
+  const beginner = overall(cs.skills, course.framework).est < 1 && ul <= 1;
+  const taught = new Set(beginner ? course.vocab.filter(v => state.cards[cardId(course.id, 'v', v.id)]?.reps || fresh.includes(v)).flatMap(v => [v.t, ...(v.alts || [])]).flatMap(t => tokenKey(course, t)) : []);
+  const teachable = arr => (beginner ? arr.filter(s => tokenKey(course, s.t).every(w => taught.has(w))) : arr);
+  const pool = nearLevel(teachable(X.sentencePool(course)).filter(s => s.t.split(/\s+/).length <= (ul >= 5 ? 14 : 9)));
   const outN = Math.max(2, Math.round(total * mix.output * 0.6));
   const outItems = [];
   const sents = shuffle(pool, rnd).slice(0, outN);
@@ -188,6 +193,7 @@ export function buildDailyLesson(state, course, minutes, { tts = false, sr = fal
     const e = X.sentenceExercise(course, s, t, opts) || X.sentenceExercise(course, s, 'translate', opts);
     if (e) outItems.push(e);
   });
+  if (beginner && sents.length < outN) outItems.push(...shuffle(fresh, rnd).slice(0, outN - sents.length).map(v => X.vocabExercise(course, v, null, { ...opts, forceType: 'recall' })).filter(Boolean));
   const writeLevel = Math.max(cs.skills.writing.est || 1, levelIndex(unit.level) - 0.5);
   if (!textual && minutes >= 15) outItems.push(X.freeWriteExercise(course, writeLevel, rnd, cs.production || null));
   if (outItems.length) blocks.push({ id: 'output', title: textual ? 'Construction' : 'Speak & write', strand: 'output', objective: textual ? 'Build correct sentences from their parts.' : 'Produce your own sentences — the strand most apps skip.', items: outItems });
@@ -198,11 +204,12 @@ export function buildDailyLesson(state, course, minutes, { tts = false, sr = fal
     const lvl = overall(cs.skills, course.framework).est;
     const sp = [];
     const metSents = course.vocab.filter(v => v.sentence && v.en?.[0] && state.cards[cardId(course.id, 'v', v.id)] && state.cards[cardId(course.id, 'v', v.id)].state !== 'new');
-    const poolS = nearLevel(X.sentencePool(course).filter(s => s.t.split(/\s+/).length <= (lvl >= 3 ? 16 : 9)));
-    const asS = v => ({ t: v.t, en: v.en?.[0] ?? v.g, alts: v.alts, audio: v.audio, tr: v.tr });
-    const known = shuffle(metSents.length >= 3 ? metSents.map(asS) : poolS, rnd);
+    const poolS = nearLevel(teachable(X.sentencePool(course)).filter(s => s.t.split(/\s+/).length <= (lvl >= 3 ? 16 : 9)));
+    const asS = v => ({ t: v.t, en: v.en?.[0] ?? v.g, alts: v.alts, audio: v.audio, tr: v.tr, lvl: v.lvl });
+    const words = beginner && metSents.length < 3 && !poolS.length;   // single words have their own cards: no sentence card for them
+    const known = shuffle(metSents.length >= 3 ? metSents.map(asS) : words ? fresh.map(asS) : poolS, rnd);
     const nSay = Math.max(2, Math.round(total * 0.08)), nShadow = Math.max(1, Math.round(total * 0.05));
-    known.slice(0, nShadow).forEach(s => { const e = X.speakingExercise(course, s, 'shadow', opts); if (e) sp.push(e); });
+    known.slice(0, nShadow).forEach(s => { const e = X.speakingExercise(course, s, 'shadow', opts); if (e) sp.push(words ? { ...e, cardId: null, cardKind: null, cardRef: null } : e); });
     known.slice(nShadow, nShadow + nSay).forEach(s => { const e = X.speakingExercise(course, s, 'produce', opts); if (e) sp.push(e); });
     // Role-play at the learner's level: the higher of the current unit and the speaking estimate.
     const spLevel = Math.max(levelIndex(unit.level), Math.round(cs.skills.speaking?.est ?? 0));
@@ -321,7 +328,7 @@ export function remediationItems(state, course, opts, rnd = Math.random, now = D
   } else if (cat === 'accent' || cat === 'typo') {
     items.push(...shuffle(course.vocab.filter(v => !v.sentence && (cat === 'typo' || stripMarks(v.t) !== v.t)), rnd).slice(0, 4).map(v => X.vocabExercise(course, v, null, { ...opts, forceType: 'recall' })));
   } else {
-    items.push(...shuffle(course.vocab, rnd).slice(0, 4).map(v => X.vocabExercise(course, v, state.cards[cardId(course.id, 'v', v.id)], { ...opts, forceType: 'choose' })));
+    items.push(...shuffle(course.vocab.filter(v => !v.reserved), rnd).slice(0, 4).map(v => X.vocabExercise(course, v, state.cards[cardId(course.id, 'v', v.id)], { ...opts, forceType: 'choose' })));
   }
   return { items: items.filter(Boolean).slice(0, 6).map(x => ({ ...x, remedial: true })), label: REMEDY[cat] || cat, count, cat };
 }
@@ -329,8 +336,9 @@ export function remediationItems(state, course, opts, rnd = Math.random, now = D
 /** Unlimited practice: returns a next() generator over the chosen exercise type/topic. */
 export function practiceGenerator(state, course, { type = 'mixed', cat = '', grammarId = '', level = null, reg = '', tts = false, sr = false, rnd = Math.random, pair = null } = {}) {
   const opts = { tts, rnd };
-  let vocab = course.vocab.filter(v => (!cat || v.cat === cat) && (!reg || v.reg === reg || (reg === 'idiom' && v.cat === 'idiom') || (reg === 'slang' && v.cat === 'slang')) && (level == null || levelIndex(v.lvl) <= level + 0.5));
-  if (!vocab.length) vocab = course.vocab;
+  const open = course.vocab.filter(v => !v.reserved);   // reserved sentences stay unseen for examinations
+  let vocab = open.filter(v => (!cat || v.cat === cat) && (!reg || v.reg === reg || (reg === 'idiom' && v.cat === 'idiom') || (reg === 'slang' && v.cat === 'slang')) && (level == null || levelIndex(v.lvl) <= level + 0.5));
+  if (!vocab.length) vocab = open;
   // A chosen maximum level applies to sentences and readings as well as words (falling back to everything if too few).
   const upTo = (arr, lv) => { if (level == null) return arr; const f = arr.filter(x => { const l = lv(x); return l == null || l <= level + 0.5; }); return f.length >= 5 ? f : arr; };
   const pool = upTo(X.sentencePool(course), s => s.lvl);

@@ -2,7 +2,7 @@
 import { html, icon } from '../lib/dom.js';
 import { store, S, activeCourse } from '../app.js';
 import { ensureCourse } from '../core/learner.js';
-import { COURSES } from '../data/courses/index.js';
+import { COURSES } from '../data/courses/registry.js';
 import { ORAL_CRITERIA, ORAL_MINUTES, oralResult, pickOral } from '../data/oral.js';
 
 export default function oral(el, [id, lv] = []) {

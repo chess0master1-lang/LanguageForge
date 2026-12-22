@@ -57,12 +57,25 @@
 
   <div id="app" class="app">
     <aside class="sidebar" id="sidebar" aria-label="Main navigation"></aside>
-    <main id="main" class="main" tabindex="-1"></main>
+    <main id="main" class="main" tabindex="-1"><div class="page narrow" id="boot" role="status"><p class="muted" style="padding:40px 0">Loading LanguageForge…</p></div></main>
     <nav class="tabbar" id="tabbar" aria-label="Primary"></nav>
   </div>
   <div id="sheet-root"></div>
   <div id="toasts" class="toasts" aria-live="polite"></div>
   <noscript><p style="padding:2rem;font-family:system-ui">LanguageForge needs JavaScript enabled.</p></noscript>
+  <script>
+    // A file that fails to load must not leave an empty page: say so and offer another try.
+    (function () {
+      var told = false, tell = function () {
+        var b = document.getElementById('boot'); if (!b || told) return; told = true;
+        try { if (navigator.onLine && !sessionStorage.getItem('lf-retried')) { sessionStorage.setItem('lf-retried', '1'); location.reload(); return; } } catch (e) { /* private mode: go on to the message */ }
+        b.innerHTML = '<div class="card"><h2>LanguageForge did not start</h2><p class="muted">Part of the app could not be downloaded. Check your connection and try again. Your progress is safe on this device.</p><button type="button" class="btn primary" onclick="location.reload()">Try again</button></div>';
+      };
+      window.addEventListener('error', function (e) { if (!e.target || e.target === window || (e.target.tagName === 'SCRIPT')) tell(); }, true);
+      window.addEventListener('unhandledrejection', tell);
+      setTimeout(tell, 45000);
+    })();
+  </script>
   <script type="module" src="js/main.js"></script>
 </body>
 </html>

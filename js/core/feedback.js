@@ -110,7 +110,7 @@ export function explainMistake(course, ex, r, state = null) {
   // 3. History: the mistake notebook and recent patterns.
   const cs = state?.courses?.[ex.courseId];
   const m = ex.cardId && cs?.mistakes?.[ex.cardId];
-  if (m) lines.push(m.misses > 1 ? `Missed ${m.misses} times so far. It stays in your mistake notebook until you get it right three times on separate days.` : 'Added to your mistake notebook: it will come back until you have it.');
+  if (m) lines.push(m.misses > 1 ? `Missed ${m.misses} times so far. It stays in your mistake notebook until you get it right three times in a row, on at least two days.` : 'Added to your mistake notebook: it will come back until you have it.');
   if (cat && LABEL[cat] && cs?.errors) {
     const week = cs.errors.filter(e => e.cat === cat && Date.now() - e.t < 7 * 864e5).length;
     if (week >= 3) lines.push(`${week} ${LABEL[cat]} mistakes this week: your daily lesson adds targeted practice for them.`);

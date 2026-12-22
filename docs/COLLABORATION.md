@@ -125,3 +125,10 @@ from the Speaking Studio. js/app.js: the library no longer calls a course a "com
 
 ### Hand-over (Claude, 8 Dec): js/views/conversation.js and js/views/settings.js on-device models
 Text only: which free on-device models passed the conversation test in the learner's language (`partnersFor` and `LOCAL_MODELS` in js/core/localai.js, measured in data/speech-support.json).
+
+### Hand-over (Claude, 22 Dec): start-up, first visit, exercise runner
+
+App modules import courses from js/data/courses/registry.js, never index.js (scripts and tests only). A course is a stub until `ensureCourse` or `loadCourse` has run.
+js/main.js clears the handlers a view put on <main>, shows a retry card when a course did not load and warns when saving fails. js/views/welcome.js is the new first visit; Settings opens the same page as a profile editor.
+js/ui/runner.js: `exam: true` or `ex.test`/`ex.diag` means no Ask, hints or second tries; `stop()` ends recording and sound, so views must return it as cleanup. index.html holds the loading and failure message (#boot).
+

@@ -2,7 +2,7 @@
 // recogniser or AI. Engine: js/core/speaking.js (material), js/core/voice.js (melody and rhythm measurements).
 import { html, raw, icon, tl, shuffle } from '../lib/dom.js';
 import { store, S, activeCourse } from '../app.js';
-import { COURSES } from '../data/courses/index.js';
+import { COURSES } from '../data/courses/registry.js';
 import { addStudyTime, ensureCourse } from '../core/learner.js';
 import { hasTTS, speak, canRecord, startRecording, pauseStats } from '../core/speech.js';
 import { audioUrlOf } from '../core/exercises.js';

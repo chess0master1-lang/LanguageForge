@@ -1,7 +1,7 @@
 import { html, icon } from '../lib/dom.js';
 import { store, S, go } from '../app.js';
 import { byId } from '../data/catalog.js';
-import { COURSES, levelLabel } from '../data/courses/index.js';
+import { COURSES, levelLabel } from '../data/courses/registry.js';
 import { candoSkills } from '../data/cando.js';
 import { ensureCourse, SKILL_LABEL } from '../core/learner.js';
 import { levelTimeline, fmtDays } from '../core/curriculum.js';

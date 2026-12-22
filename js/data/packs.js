@@ -3,7 +3,8 @@
 import { wordForms } from '../core/forms.js';
 import { dataFetch } from '../core/gunzip.js';
 import { makeCourse } from './courses/_make.js';
-import { COURSES, extend } from './courses/index.js';
+import { COURSES, extend, loadCourse } from './courses/registry.js';
+import { PAIRS } from './comparisons.js';
 import { cultureUnits } from './culture.js';
 import { talkUnits } from '../core/talk.js';
 import { prosodyUnits } from './prosody.js';
@@ -517,8 +518,16 @@ export function packFor(id) {
 }
 
 const loaded = new Set();
-/** Make sure the course for `id` (catalogue or course id) exists, loading its pack if needed. */
-export async function ensureCourse(id) {
+const inFlight = new Map();
+/** Make sure the course for `id` (catalogue or course id) is complete: its written units, then its packs. Calls made meanwhile share the work. */
+export function ensureCourse(id) {
+  const known = byId[id] || CATALOG.find(l => l.course === id), written = known?.course || known?.alias || known?.id || id;
+  if (!inFlight.has(written)) inFlight.set(written, completeCourse(id, written).finally(() => inFlight.delete(written)));
+  return inFlight.get(written);
+}
+async function completeCourse(id, written) {
+  // a comparison takes its words from the other dialect’s course (PAIRS), so that one is loaded too
+  await Promise.all([written, ...PAIRS.filter(p => p.b === written).map(p => p.a)].map(x => loadCourse(x)));
   const pf = packFor(id);
   if (!pf) {
     const cat = byId[id] || CATALOG.find(l => l.course === id);

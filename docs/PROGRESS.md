@@ -4,6 +4,16 @@ _Last updated: 2026-12-03_
 
 This document records what is built, what is verified, what is limited, and what comes next. It is deliberately candid: nothing listed as "done" is a placeholder.
 
+## 2026-12-22 — starts in seconds, stricter marking, three taps to the first lesson
+
+- Start: the first page loaded all 187 courses (1,043 files, 32 MB) and stayed blank when one file failed. It now loads summaries and then only the learner's own course (js/data/courses/registry.js, parts.js; 38 files, 0.76 MB measured). tests/registry.test.mjs proves every course is identical either way. A failed start shows a message with "Try again".
+- Offline: the service worker keeps the shell plus the languages opened; the old version kept every course. Tested with the server stopped: next lesson opened.
+- Marking: a wrong word in a sentence passed as a "small slip" ("Yo tengo hambre" for "No tengo hambre"). Sentences are now judged word by word; languages without spaces sign by sign (tests/strict.test.mjs). The old test "precaches every app file" was changed because course files are now cached on use; it still checks every file is one or the other.
+- Lessons: "hear it, choose the meaning"; a beginner produces only taught words; Japanese, Lao, Khmer and Burmese get word order and gap exercises; tests, placement and examinations give no help and no second tries; reserved exam sentences no longer appear in practice, Immersion, the vault or the tutor.
+- First visit: language, start, lesson (three taps). A whole Spanish lesson was completed in the browser and 23 pages opened without an error.
+- Audit of 89 features, each checked twice, with research: docs/COMPARISON.md (matrix), docs/RESEARCH_FINDINGS.md, docs/DEPENDENCIES.md. Conversations for Icelandic and Galician and Macedonian texts are published with this release.
+- Not tested: real microphone, iPhone, a device with a Spanish voice (the test browser's voice support was not checked).
+
 ## 2026-12-08 — slurs behind neutral English removed; Macedonian conversations; French C1 listening complete
 
 - The abuse filter read only the English side. A search of the original text in about 45 languages with a list of well-known slurs found 12 sentences and 5 accepted answers (hu fr mk ar tl uk); removed. About 20 word entries whose meaning is a slur or sexual insult went too, and about 20 glosses or examples were corrected (several were simply wrong: Serbian picu is pizza, Urdu کلو is kilo). The list covers only the best-known words.

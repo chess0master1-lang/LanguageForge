@@ -1,6 +1,6 @@
 import { html, icon, fmtMin, dayKey } from '../lib/dom.js';
 import { S, activeCourse, myCourses } from '../app.js';
-import { COURSES, levelLabel } from '../data/courses/index.js';
+import { COURSES, levelLabel } from '../data/courses/registry.js';
 import { SKILLS, SKILL_LABEL, overall, uncertainty, evidenceLabel, retentionStats, weeklyMinutes, weakest, strongest, computeStreak } from '../core/learner.js';
 import { STAGE_LABEL } from '../core/fsrs.js';
 import { hoursBetween, difficulty, transfer } from '../core/curriculum.js';
@@ -74,8 +74,8 @@ export default function analytics(el, [courseId]) {
         <p class="tiny faint" style="margin-top:8px">Monthly assessments use items you haven’t studied, so they test transfer rather than memory of drills.</p></div>
     </div>
     <div class="card" style="margin-top:16px"><h3>Study calendar</h3>${heatmap(s.days, { weeks: 26, restDays: s.profile.restDays, courseId: course.id })}</div>
-    ${assessments.length > 1 ? html`<div class="card" style="margin-top:16px"><h3>Assessment history</h3><div class="table-wrap"><table class="t"><thead><tr><th>Date</th><th>Type</th>${Object.keys(assessments[0].result).map(k => html`<th>${SKILL_LABEL[k]}</th>`)}</tr></thead><tbody>
-      ${assessments.map(a => html`<tr><td>${new Date(a.t).toLocaleDateString()}</td><td>${a.kind}</td>${Object.keys(assessments[0].result).map(k => html`<td>${a.result[k] ? levelLabel(course, a.result[k].est) : '—'}</td>`)}</tr>`)}</tbody></table></div></div>` : ''}
+    ${assessments.filter(a => a.result).length > 1 ? html`<div class="card" style="margin-top:16px"><h3>Assessment history</h3><div class="table-wrap"><table class="t"><thead><tr><th>Date</th><th>Type</th>${Object.keys(assessments.find(a => a.result).result).map(k => html`<th>${SKILL_LABEL[k]}</th>`)}</tr></thead><tbody>
+      ${assessments.filter(a => a.result).map(a => html`<tr><td>${new Date(a.t).toLocaleDateString()}</td><td>${a.kind}</td>${Object.keys(assessments.find(a => a.result).result).map(k => html`<td>${a.result[k] ? levelLabel(course, a.result[k].est) : '—'}</td>`)}</tr>`)}</tbody></table></div></div>` : ''}
   </div>`;
   el.querySelector('#sel')?.addEventListener('change', e => { location.hash = `#/analytics/${e.target.value}`; });
 }

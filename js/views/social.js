@@ -2,7 +2,7 @@
 // Engine: js/core/social.js.
 import { html, icon, toast } from '../lib/dom.js';
 import { store, S } from '../app.js';
-import { COURSES } from '../data/courses/index.js';
+import { COURSES } from '../data/courses/registry.js';
 import { dailyQuests, weeklyGoal, xpByDay, xpToday, leaderboard, friendCode, addFriend, removeFriend, shareText, XP } from '../core/social.js';
 
 const names = () => Object.fromEntries(Object.keys(S().courses).map(id => [id, COURSES[id]?.name || id]));

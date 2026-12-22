@@ -1,6 +1,6 @@
 // Shared application context (store, routing helpers, active course, UI helpers).
 import { createStore } from './core/store.js';
-import { COURSES } from './data/courses/index.js';
+import { COURSES } from './data/courses/registry.js';
 import { EXTRA_PACKS } from './data/catalog.js';
 import { packByCode } from './data/pack-index.js';
 import { wikiCode, wikiArticles } from './core/web.js';

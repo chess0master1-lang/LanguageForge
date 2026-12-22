@@ -19,7 +19,7 @@ export function referenceAnswer(course, query) {
   for (const v of course.vocab) {
     const direct = nq && (normalize(v.t, course.script) === nq || (v.tr && normalizeGloss(v.tr) === q));
     const s = direct ? 10 : score(v.g);
-    if (s) hits.push({ kind: v.sentence ? 'sentence' : 'vocab', score: v.sentence ? s * 0.9 : s, title: v.t, text: v.sentence ? `${v.en.join(' · ')}${v.src ? ` — ${v.src}` : v.tatoeba ? ` — Tatoeba #${v.tatoeba}` : ''}` : `${v.tr ? v.tr + ' — ' : ''}${v.g}${v.note ? `. ${v.note}` : ''}`, item: v });
+    if (s && !v.reserved) hits.push({ kind: v.sentence ? 'sentence' : 'vocab', score: v.sentence ? s * 0.9 : s, title: v.t, text: v.sentence ? `${v.en.join(' · ')}${v.src ? ` — ${v.src}` : v.tatoeba ? ` — Tatoeba #${v.tatoeba}` : ''}` : `${v.tr ? v.tr + ' — ' : ''}${v.g}${v.note ? `. ${v.note}` : ''}`, item: v });
   }
   for (const p of PAIRS.filter(p => p.a === course.id || p.b === course.id)) {
     const s = score(`${p.title} ${p.history} ${p.grammar.map(r => r.join(' ')).join(' ')}`);

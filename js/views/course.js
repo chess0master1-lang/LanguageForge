@@ -2,7 +2,7 @@
 // Engine: js/core/lessons.js (structure, lessons, progress) and js/core/mistakes.js (notebook).
 import { html, icon, toast, tl } from '../lib/dom.js';
 import { store, S, activeCourse } from '../app.js';
-import { COURSES } from '../data/courses/index.js';
+import { COURSES } from '../data/courses/registry.js';
 import { ensureCourse } from '../core/learner.js';
 import { courseOutline, courseProgress, lessonsDone, skippedUnits, unitComplete, KIND_SKILL } from '../core/lessons.js';
 import { mistakeList, mistakeStats, mistakeDue, MASTER_STREAK } from '../core/mistakes.js';

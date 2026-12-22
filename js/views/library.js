@@ -1,7 +1,7 @@
 import { html, icon, tl, toast } from '../lib/dom.js';
 import { store, S, go, tierTag, ceilingTag, readinessTag, c1Readiness } from '../app.js';
 import { CATALOG, TIERS, KINDS, facets, searchCatalog } from '../data/catalog.js';
-import { COURSES } from '../data/courses/index.js';
+import { COURSES } from '../data/courses/registry.js';
 import { ensureCourse } from '../core/learner.js';
 import { packByCode } from '../data/pack-index.js';
 

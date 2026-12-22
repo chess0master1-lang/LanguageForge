@@ -1,6 +1,6 @@
 // Personalised curriculum planning. Estimates are deliberately conservative and always reported
 // with their assumptions. Nothing here guarantees a level by a date.
-import { levelLabel } from '../data/courses/index.js';
+import { levelLabel } from '../data/courses/registry.js';
 
 // Cumulative guided-learning hours to reach each level (index 0..6 = Pre-A1..C2), using midpoints of
 // Cambridge English guidance for a Category-I language with instruction.

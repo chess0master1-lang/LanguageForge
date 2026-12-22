@@ -10,6 +10,11 @@ reliable resources allow (target 1,000+), substantially better than Duolingo and
 reading `docs/CHECKPOINT.md` and identifying the most significant unresolved deficiency; do not ask the owner which task
 to do next.
 
+## Ultimate objective (owner, 22 December 2026)
+
+Zero to genuine C1 in as many languages as possible, C2 in select ones, with LanguageForge as the learner's primary platform. `docs/MISSION.md` →
+"Ultimate objective" governs: research what works, reuse before building, implement the rest independently, verify in the running app.
+
 ## Speaking first (owner, 7 December 2026)
 
 `docs/MISSION.md` → "Educational re-evaluation" governs. Speaking is the first priority; a language counts as comprehensive only when all

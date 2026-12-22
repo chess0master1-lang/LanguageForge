@@ -24,6 +24,7 @@ export function noteOutcome(cs, ex, result, now = Date.now()) {
   const verdict = result.verdict;
   const clean = verdict === 'correct' && !result.hinted;
   let m = cs.mistakes[id];
+  if (verdict === 'close' && ex.mode === 'gloss') return cs.mistakes[id] || null;   // another way to say it in English is no mistake
   if (!clean && verdict !== 'correct') {
     // A miss (wrong, skipped, or only nearly right): write it down or reset its progress.
     const prompt = short(ex.prompt) || short(ex.audio) || null;

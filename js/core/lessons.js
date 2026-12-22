@@ -290,9 +290,9 @@ export function buildUnitLesson(state, course, lessonId, opts = {}) {
     }
     case 'listen': {
       const src = isCorpus ? shuffled(sentences, rnd).slice(0, 10) : [];
-      const ex = isCorpus ? src.map(v => forced(course, state, v, opts.tts || v.audio ? 'listen' : 'choose', o))
-        : shuffled(examples, rnd).slice(0, 10).map(s => X.sentenceExercise(course, s, opts.tts ? 'dictation' : 'translate', o));
-      block('listen', 'Listening', 'input', opts.tts ? 'Listen and write what you hear; check the meaning after each one.' : 'No voice is available for this language on this device, so this lesson trains reading for meaning instead.', ex);
+      const ex = isCorpus ? src.map((v, i) => forced(course, state, v, opts.tts || v.audio ? (i % 2 ? 'listen' : 'hear') : 'choose', o))
+        : shuffled(examples, rnd).slice(0, 10).map((s, i) => (opts.tts && i % 2 === 0 && X.sentenceExercise(course, s, 'hear', { ...o, pool: examples })) || X.sentenceExercise(course, s, opts.tts ? 'dictation' : 'translate', o));
+      block('listen', 'Listening', 'input', opts.tts ? 'Understand by ear first, then write what you hear.' : 'No voice is available for this language on this device, so this lesson trains reading for meaning instead.', ex);
       break;
     }
     case 'speak': {
