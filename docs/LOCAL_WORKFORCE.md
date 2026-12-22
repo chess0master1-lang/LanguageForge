@@ -45,4 +45,4 @@ Right accepted / wrong caught, in %.
 
 A model may flag pairs in a language only where it accepts at least 80 % of the right ones and catches at least 90 % of the wrong ones. Below that its flags are noise.
 
-Even above it most flags are false, because our sentence pairs are already mostly right: in the first German check (qwen3.5:9b, beginner sentences) 1 of 11 flags was a real flaw ("Sie liebt ihn": "She likes him"). So a flag is a reason to look, never a reason to change. Have a second model family judge the flags before Claude reads them.
+Even above it most flags are false, because our sentence pairs are already mostly right: in the first German check (qwen3.5:9b, 130 beginner sentences) 1 of 16 flags was a real flaw ("Sie liebt ihn": "She likes him"). So a flag is a reason to look, never a reason to change. Have a second model family judge the flags before Claude reads them.

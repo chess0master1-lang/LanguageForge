@@ -8,7 +8,7 @@ This document records what is built, what is verified, what is limited, and what
 
 - `#/own/<course>`: paste or open text, .srt or .vtt, optionally with sound; subtitles play line by line; share of learned words per page. Kept in IndexedDB on the device, not in the backup.
 - Words the course lacks are looked up backwards in the bundled dictionary (exact spelling). In a question a tapped word counts as a hint; tests have none.
-- First real job of the local models: qwen3.5:9b on German beginner sentences. Of the first 11 flags one was a real flaw. See docs/LOCAL_WORKFORCE.md before using flags.
+- First real job of the local models: qwen3.5:9b on German beginner sentences. Of 16 flags in 130 sentences one was a real flaw. See docs/LOCAL_WORKFORCE.md before using flags.
 
 ## 2026-12-22 — Local workforce, five strengths per word, one next step, memory checks
 
