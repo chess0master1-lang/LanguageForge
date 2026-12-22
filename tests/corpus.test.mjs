@@ -221,3 +221,16 @@ test('topic words: no undecided conflict with the course’s own meaning, and ca
   assert.deepEqual(u.vocab.map(v => v.id), ['tpa0', 'tpa2r', 'tpa3']); assert.equal(u.units[0].size, 3);
   const es = JSON.parse(readFileSync(new URL('../data/topics/es.json', import.meta.url), 'utf8')).units.flatMap(x => x.words).filter(w => !w.x); assert.ok(!es.some(w => w.t === 'ir' && w.g === 'head')); assert.ok(Object.keys(dec).length >= 60);
 });
+
+test('a word taken out of a topic unit leaves the introduction, moves no other word to another lesson, and its old mistakes are closed', async () => {
+  const { mistakeStats, noteOutcome } = await import('../js/core/mistakes.js'), { cardId } = await import('../js/core/learner.js'), J = p => JSON.parse(readFileSync(new URL(`../${p}`, import.meta.url), 'utf8'));
+  const de = await ensureCourse('de'), topics = J('data/topics/de.json').units; let gone = null;
+  for (const t of topics) {
+    const u = de.units.find(x => x.topic === t.id), g = de.grammar.find(x => x.u === u.n && x.intro), out = t.words.filter(w => w.x), left = t.words.filter(w => !w.x);
+    assert.ok(g.body[0].startsWith(`${left.length} words`)); if (out.length) gone ||= [t, out[0]];
+    for (const d of g.drills) assert.ok(left.some(w => w.t === d.a[0] && d.p.startsWith(w.g)), d.p);
+    for (const v of de.vocab.filter(x => x.u === u.n)) assert.equal(t.words[v.at].t, v.t);
+  }
+  assert.ok(gone); const cs = { mistakes: {} }, st = { cards: {}, courses: { de: cs } }, id = `tp${gone[0].id}${topics.slice(0, topics.indexOf(gone[0])).reduce((a, t) => a + t.words.length, 0) + gone[0].words.indexOf(gone[1])}`; assert.ok(!de.byVocabId[id]);
+  noteOutcome(cs, { cardId: cardId('de', 'v', id), cardKind: 'v', cardRef: id, type: 'recall', answer: ['x'] }, { verdict: 'wrong', given: 'y' }); assert.equal(Object.keys(cs.mistakes).length, 1); assert.equal(mistakeStats(st, 'de').due, 0);
+});

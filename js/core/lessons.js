@@ -66,7 +66,7 @@ function index(course) {
 /** Dialogues, role-plays and texts by the unit that teaches them. */
 export const materialByUnit = course => { const { dialogues, scenarios, texts } = index(course); return { dialogues, scenarios, texts }; };
 // A sentence keeps its place in the unit (`at`) when others are held back later, so a lesson already done never stands for sentences not yet met.
-const learnPart = (v, i) => Math.floor((v.at ?? i) / LEARN_SENTENCES) + 1;
+const learnPart = (v, i) => Math.floor((v.at ?? i) / LEARN_SENTENCES) + 1, wordPart = (v, i) => Math.floor((v.at ?? i) / LEARN_WORDS) + 1;
 /** The reacting conversation behind a unit lesson id like “3.talk.1”, or null. */
 export function talkOf(course, lessonId) {
   const m = /^(\d+)\.talk\.(\d+)$/.exec(lessonId || ''), t = m && index(course).talks.get(Number(m[1]))?.[m[2] - 1];
@@ -169,10 +169,10 @@ export function unitLessons(course, unit) {
     add('words'); add('listen'); add('speak'); if (hasAudio(course, items)) add('audio'); add('write'); add('read'); add('review'); add('test');
     return L;
   }
-  const n = Math.ceil(words.length / LEARN_WORDS);
+  const parts = new Map(); words.forEach((v, i) => parts.set(wordPart(v, i), [...(parts.get(wordPart(v, i)) || []), v])); const n = Math.max(0, ...parts.keys());
   // Titles name the first words: in the language for Latin-script courses, by meaning otherwise (mixed-direction titles read badly).
   const name = v => (course.script === 'latin' ? v.t : String(v.g || v.t).split(/[;(]/)[0].trim());
-  for (let k = 1; k <= n; k++) add('learn', k, `New words ${k} of ${n}: ${words.slice((k - 1) * LEARN_WORDS, k * LEARN_WORDS).slice(0, 3).map(name).join(', ')}…`);
+  for (const [k, ws] of parts) add('learn', k, `New words ${k} of ${n}: ${ws.slice(0, 3).map(name).join(', ')}…`);
   course.grammar.filter(g => g.u === unit.n && !g.intro).forEach((g, i) => add('grammar', intro.length + i + 1, `Grammar: ${g.title}`));
   (ix.dialogues.get(unit.n) || []).forEach((d, i) => add('dialogue', i + 1, `Dialogue: ${d.title}`));
   (ix.scenarios.get(unit.n) || []).forEach((sc, i) => add('roleplay', i + 1, `Role-play: ${sc.title}`));
@@ -324,7 +324,7 @@ export function buildUnitLesson(state, course, lessonId, opts = {}) {
       break;
     }
     case 'learn': {
-      const slice = isCorpus ? pool.filter((v, i) => learnPart(v, i) === lesson.k) : pool.slice((lesson.k - 1) * LEARN_WORDS, lesson.k * LEARN_WORDS);
+      const slice = pool.filter((v, i) => (isCorpus ? learnPart : wordPart)(v, i) === lesson.k);
       const types = isCorpus ? ['choose', 'order', 'listen', 'recall'] : ['choose', 'recognize', 'listen', 'recall'];
       const ex = types.flatMap(t => slice.map(v => forced(course, state, v, t === 'listen' && !opts.tts && !v.audio ? (isCorpus ? 'cloze' : 'recall') : t, o)));
       block('new', lesson.title, 'language', isCorpus ? 'Meet five real sentences, then understand, rebuild, hear and recall each one.' : 'Meet the new words, then recognise, hear and recall each one.', ex, { intro: { kind: 'vocab', items: slice, newWords: Object.fromEntries(slice.filter(v => v.nw).map(v => [v.id, v.nw])), lookup: true } });

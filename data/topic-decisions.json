@@ -47,7 +47,143 @@
   },
   "abstract|سبب": {
    "swap": "تأثير"
-  }
+  },
+  "numbers|أَرْبَعَة": "keep",
+  "numbers|سِتَّة": "keep",
+  "numbers|سَبْعَة": "keep",
+  "numbers|ثَمَانِيَة": "keep",
+  "numbers|عَشَرَة": "keep",
+  "numbers|أَحَد عَشَر": "keep",
+  "numbers|اِثْنَا عَشَرَ": "keep",
+  "numbers|ثَلَاثَةَ عَشَرَ": "keep",
+  "numbers|أَرْبَعَةَ عَشَرَ": "keep",
+  "numbers|خَمْسَةَ عَشَرَ": "keep",
+  "numbers|سِتَّةَ عَشَرَ": "keep",
+  "numbers|سَبْعَةَ عَشَرَ": "keep",
+  "numbers|ثَمَانِيَةَ عَشَرَ": "keep",
+  "numbers|عِشْرُونَ": "keep",
+  "numbers|أَلْف": "keep",
+  "numbers|صِفْر": "keep",
+  "greetings|صَبَاح الْخَيْر": "keep",
+  "greetings|تُصْبِح عَلَى خَيْر": "keep",
+  "people|اِبْن": "keep",
+  "people|اِمْرَأَة": "keep",
+  "people|جَدَّة": "keep",
+  "people|جَدّ": "keep",
+  "people|عَمَّة": "keep",
+  "body|رَأْس": "keep",
+  "body|أُذُن": "keep",
+  "body|أَنْف": "keep",
+  "body|إِصْبَع": "keep",
+  "body|جِلْد": "keep",
+  "body|عَظْم": "keep",
+  "food|بَيْض": {
+   "swap": "بيضة"
+  },
+  "food|خُضَر": "drop",
+  "food|مِلْح": "keep",
+  "food|سُكَّر": "keep",
+  "food|شَاي": "keep",
+  "food|بِيرَة": "keep",
+  "food|نَبِيذ": "keep",
+  "food|شُورَبَة": "keep",
+  "food|جُبْن": "keep",
+  "food|بَطَاطَا": "keep",
+  "food|دَجَاجَة": {
+   "swap": "دجاج"
+  },
+  "food|عَطْشَان": "keep",
+  "home|حَمَّام": "keep",
+  "home|حَائِط": "keep",
+  "home|أَرْضِيَّة": "keep",
+  "time|أُسْبُوع": "keep",
+  "time|شَهْر": "keep",
+  "colours|أَحْمَر": "keep",
+  "colours|أَزْرَق": "keep",
+  "colours|أَخْضَر": "keep",
+  "colours|أَصْفَر": "keep",
+  "town|دُكَّان": "keep",
+  "town|سُوق": "keep",
+  "town|كَنِيسَة": "keep",
+  "town|مَطْعَم": "keep",
+  "work|فَلَّاح": "keep",
+  "work|تَعَلَّمَ": "keep",
+  "work|دَرْس": "keep",
+  "work|رَئِيس": {
+   "swap": "مدير"
+  },
+  "weather|سَحَاب": "keep",
+  "weather|سَمَاء": "keep",
+  "weather|طَائِر": "keep",
+  "weather|بَقَرَة": "keep",
+  "clothes|قَمِيص": "keep",
+  "clothes|لَبِسَ": {
+   "swap": "فستان"
+  },
+  "clothes|حِذَاء": "keep",
+  "clothes|قُبَّعَة": "keep",
+  "clothes|مِعْطَف": "keep",
+  "clothes|بَاعَ": "keep",
+  "clothes|رَخِيص": "keep",
+  "clothes|غَالٍ": "keep",
+  "clothes|قُطْن": "keep",
+  "health|مُتْعَب": "keep",
+  "health|حَزِين": "keep",
+  "health|غَاضِب": "keep",
+  "health|خَائِف": "keep",
+  "health|أَمَلَ": "keep",
+  "health|قَلِقَ": "keep",
+  "health|ضَعِيف": "keep",
+  "travel|جَوَاز سَفَر": "keep",
+  "travel|أَمْتِعَة": "keep",
+  "travel|ضَيْف": "keep",
+  "society|حُكُومَة": "keep",
+  "society|مَلِك": "keep",
+  "society|اِنْتِخَاب": "keep",
+  "society|قَاضٍ": "keep",
+  "economy|اِقْتِصاد": "keep",
+  "economy|دَيْن": "keep",
+  "economy|فَقِير": "keep",
+  "economy|صِنَاعَة": "keep",
+  "economy|عَامِل": "keep",
+  "science|عِلْم": "keep",
+  "science|تَجْرِبَة": "keep",
+  "science|آلَة": "keep",
+  "science|مُحَرِّك": "keep",
+  "science|بَحْث": "keep",
+  "science|نَظَرِيَّة": "keep",
+  "science|كِيمِيَاء": "keep",
+  "science|فِيزِيَاء": "keep",
+  "science|مَرَض": "keep",
+  "culture|غَنَّى": "keep",
+  "culture|لَوْحَة": "keep",
+  "culture|عِيد": {
+   "swap": "مهرجان"
+  },
+  "culture|مَكْتَبَة": "keep",
+  "mind|شَكَّ": "keep",
+  "mind|سَبَب": "keep",
+  "mind|ذَابَ": {
+   "swap": "حل"
+  },
+  "environment|بِيئَة": "keep",
+  "environment|تَلْوِيث": {
+   "swap": "تلوث"
+  },
+  "environment|نَوْع": "keep",
+  "environment|طُوفَان": "drop",
+  "environment|دَرَجَةْ الْحَرَارَة": "drop",
+  "environment|كَرْبُون": "keep",
+  "environment|سُكَّان": "keep",
+  "relations|سَامَحَ": "keep",
+  "relations|غَيُور": "keep",
+  "relations|أَقْنَعَ": "keep",
+  "relations|اِحْتِرَام": "keep",
+  "relations|سَبَّ": "keep",
+  "relations|مُذْنِب": "keep",
+  "relations|بَرِيء": "keep",
+  "abstract|عَدْل": "keep",
+  "abstract|عَلَاقَة": "keep"
  },
  "es": {
   "greetings|lo": {
@@ -120,6 +256,12 @@
   "mind|dejar": "drop",
   "relations|esperar": {
    "swap": "confiar"
+  },
+  "food|patata": "keep",
+  "time|véspero": "drop",
+  "health|odiar": "keep",
+  "relations|disculpar": {
+   "swap": "perdonar"
   }
  },
  "fr": {
@@ -174,7 +316,16 @@
   },
   "abstract|sujet": {
    "swap": "but"
-  }
+  },
+  "greetings|bonne nuit": "keep",
+  "food|avoir soif": "keep",
+  "home|salle de bains": "keep",
+  "health|haïr": "keep",
+  "society|délit m crime": {
+   "swap": "crime"
+  },
+  "science|Internet": "keep",
+  "mind|être d'accord": "keep"
  },
  "it": {
   "numbers|uno": "keep",
@@ -214,7 +365,19 @@
   "environment|specie": "keep",
   "abstract|comportamento": {
    "swap": "atteggiamento"
-  }
+  },
+  "greetings|buona notte": "keep",
+  "food|assetato": "keep",
+  "clothes|scarpa": "keep",
+  "clothes|cotone": "keep",
+  "health|con paura": "drop",
+  "health|odiare": "keep",
+  "society|tassa": "keep",
+  "economy|lavoratore": "keep",
+  "science|Internet": "keep",
+  "mind|essere d'accordo": "keep",
+  "mind|non concordare": "drop",
+  "environment|polluzione": "drop"
  },
  "pt": {
   "numbers|um": "keep",
@@ -260,7 +423,20 @@
   },
   "environment|matar": {
    "swap": "lixo"
-  }
+  },
+  "numbers|dezassete": {
+   "swap": "dezessete"
+  },
+  "greetings|bom dia": "keep",
+  "greetings|boa noite": "keep",
+  "food|faminto": "drop",
+  "food|sequioso": "drop",
+  "health|com medo": "keep",
+  "economy|dívida": "keep",
+  "economy|trabalhador": "keep",
+  "science|Internet": "keep",
+  "mind|discordar": "keep",
+  "mind|lembrar-se": "keep"
  },
  "gl": {
   "food|galo": {
@@ -295,7 +471,46 @@
   "culture|xornal": "keep",
   "environment|deserto": {
    "swap": "lixo"
-  }
+  },
+  "greetings|boa noite": "keep",
+  "food|arrós": {
+   "swap": "arroz"
+  },
+  "food|ovo": "keep",
+  "food|vexetal": "drop",
+  "food|sopa": "keep",
+  "food|ter sede": "keep",
+  "colours|amarelo": "keep",
+  "work|granxeiro": "keep",
+  "weather|terra": "keep",
+  "weather|lúa": "keep",
+  "weather|vaca": "keep",
+  "clothes|vender": "keep",
+  "clothes|algodón": "keep",
+  "society|elección": "keep",
+  "society|cidadán": "keep",
+  "society|delito": "keep",
+  "economy|débeda": "keep",
+  "science|Internet": "keep",
+  "science|máquina": "keep",
+  "culture|filmar": {
+   "swap": "filme"
+  },
+  "culture|poema": "keep",
+  "mind|parecer": "keep",
+  "environment|reciclar": "keep",
+  "environment|seca": "keep",
+  "relations|perdoar": "keep",
+  "relations|traizoar": "keep",
+  "relations|ciumento": {
+   "swap": "celoso"
+  },
+  "relations|negociar": "keep",
+  "relations|culpar": "keep",
+  "relations|inocente": "keep",
+  "abstract|igualdade": "keep",
+  "argument|xustificar": "keep",
+  "argument|hipótese": "keep"
  },
  "de": {
   "greetings|traurig": {
@@ -408,7 +623,68 @@
   },
   "abstract|unterscheiden": {
    "swap": "Unterschied"
-  }
+  },
+  "greetings|Entschuldigung?": {
+   "swap": "Entschuldigung"
+  },
+  "greetings|guten Morgen": "keep",
+  "greetings|gute Nacht": "keep",
+  "people|Vater": "keep",
+  "people|Bruder": "keep",
+  "people|Schwester": "keep",
+  "people|adoptieren": {
+   "swap": "das Kind"
+  },
+  "people|Bub": {
+   "swap": "Junge"
+  },
+  "people|Familie": "keep",
+  "food|Ei": "keep",
+  "food|Frucht": {
+   "swap": "Obst"
+  },
+  "food|Öl": "keep",
+  "food|Teeblatt": {
+   "swap": "Tee"
+  },
+  "home|Wall": {
+   "swap": "Wand"
+  },
+  "home|feuern": {
+   "swap": "Feuer"
+  },
+  "time|h": {
+   "swap": "Stunde"
+  },
+  "time|Uhr": "keep",
+  "town|Straße": "keep",
+  "town|Hotel": "keep",
+  "work|Papier": "keep",
+  "work|Pferch": {
+   "swap": "Kugelschreiber"
+  },
+  "work|Lehrstunde": {
+   "swap": "Unterrichtsstunde"
+  },
+  "weather|Sonne": "keep",
+  "weather|Himmel": "keep",
+  "weather|Baum": "keep",
+  "weather|Mond": "keep",
+  "clothes|Hemd": "keep",
+  "clothes|Kopfbedeckung": {
+   "swap": "Hut"
+  },
+  "society|Gesetz": "keep",
+  "society|Straftat": {
+   "swap": "Verbrechen"
+  },
+  "culture|Musikstück": {
+   "swap": "Musik"
+  },
+  "culture|Erzählung": "keep",
+  "culture|Geschichte": "keep",
+  "mind|Meinung": "keep",
+  "mind|Idee": "keep"
  },
  "lb": {
   "greetings|Moien": "drop",
@@ -425,7 +701,12 @@
   },
   "argument|deemno": {
    "swap": "dofir"
-  }
+  },
+  "greetings|gutt Nuecht": "keep",
+  "work|Buschtaf": "keep",
+  "environment|dréchent": "drop",
+  "environment|dreeën": "drop",
+  "argument|hypothees": "drop"
  },
  "nl": {
   "numbers|ooit": {
@@ -480,7 +761,16 @@
   "mind|zeker": "keep",
   "abstract|recht": {
    "swap": "gerechtigheid"
-  }
+  },
+  "body|vinger": "keep",
+  "food|dorstig": "keep",
+  "weather|wolk": "keep",
+  "clothes|schoen": "keep",
+  "health|haten": "keep",
+  "economy|arbeider": "keep",
+  "science|natuurkunde": "keep",
+  "mind|niet overeenkomen": "drop",
+  "relations|redetwisten": "drop"
  },
  "af": {
   "body|gee": {
@@ -499,7 +789,35 @@
    "swap": "brief"
   },
   "mind|seker": "keep",
-  "relations|baklei": "drop"
+  "relations|baklei": "drop",
+  "numbers|nul": "keep",
+  "greetings|goeie môre": {
+   "swap": "goeiemôre"
+  },
+  "people|tante": "keep",
+  "body|vinger": "keep",
+  "body|nek": "keep",
+  "food|eier": "keep",
+  "work|boer": "keep",
+  "weather|koei": "keep",
+  "clothes|skoen": "keep",
+  "travel|bagasie": "keep",
+  "society|burger": "keep",
+  "society|predikant": "drop",
+  "economy|lening": "keep",
+  "economy|werker": "keep",
+  "science|enjin": "keep",
+  "science|chemie": "keep",
+  "science|fisika": "keep",
+  "culture|gedig": "keep",
+  "culture|skrywer": "keep",
+  "environment|klimaat": "keep",
+  "environment|omgewingsbesoedeling": "keep",
+  "environment|droogte": "keep",
+  "abstract|outwikkeling": {
+   "swap": "ontwikkeling"
+  },
+  "abstract|geheue": "keep"
  },
  "sv": {
   "numbers|ingen": {
@@ -566,7 +884,25 @@
   "environment|feber": {
    "swap": "temperatur"
   },
-  "abstract|förhållande": "keep"
+  "abstract|förhållande": "keep",
+  "greetings|god natt": "keep",
+  "body|mun": "keep",
+  "home|dörr": "keep",
+  "home|nyckel": "keep",
+  "town|kyrka": "keep",
+  "town|bank": "keep",
+  "work|lära sig": "keep",
+  "work|lektion": "keep",
+  "weather|himmel": "keep",
+  "weather|blomma": "keep",
+  "society|nation": "keep",
+  "society|skatt": "keep",
+  "culture|festival": "keep",
+  "culture|fjernsyn": {
+   "swap": "tv"
+  },
+  "mind|inte hålla med": "keep",
+  "abstract|fördel": "keep"
  },
  "nb": {
   "body|viser": {
@@ -595,7 +931,55 @@
   "environment|feber": "drop",
   "formal|fortelle": {
    "swap": "opplyse"
-  }
+  },
+  "numbers|fjorten": "keep",
+  "numbers|seksten": "keep",
+  "numbers|sytten": "keep",
+  "greetings|god morgen": "keep",
+  "greetings|god natt": "keep",
+  "people|bestemor": "keep",
+  "people|forelder": "keep",
+  "body|øre": "keep",
+  "body|munn": "keep",
+  "body|arm": "keep",
+  "body|hals": "keep",
+  "food|grønnsak": "keep",
+  "food|suppe": "keep",
+  "food|potet": "keep",
+  "home|gulv": "keep",
+  "home|nøkkel": "keep",
+  "time|klokke": "keep",
+  "town|gate": "keep",
+  "town|landsby": "keep",
+  "town|marked": "keep",
+  "town|kirke": "keep",
+  "town|bro": "keep",
+  "work|bokstav": "keep",
+  "weather|himmel": "keep",
+  "weather|blomst": "keep",
+  "weather|skog": "keep",
+  "weather|ku": "keep",
+  "clothes|veske": "keep",
+  "clothes|bomullsplante": "drop",
+  "travel|ankomme": "keep",
+  "society|prest": "drop",
+  "economy|profitt": "keep",
+  "economy|vekst": "keep",
+  "culture|radio": "keep",
+  "culture|bibliotek": "keep",
+  "mind|(være) uenig": "keep",
+  "environment|ødsle": {
+   "swap": "avfall"
+  },
+  "relations|kompromiss": "keep",
+  "relations|skjelle ut": "drop",
+  "relations|rose": "keep",
+  "abstract|holdning": "keep",
+  "formal|gå av": "keep",
+  "formal|tidsfrist": "keep",
+  "formal|rådspørre": "keep",
+  "formal|godkjenne": "keep",
+  "formal|anmode": "keep"
  },
  "da": {
   "numbers|ingen": {
@@ -645,7 +1029,33 @@
   "abstract|gør": {
    "swap": "årsag"
   },
-  "abstract|holdning": "keep"
+  "abstract|holdning": "keep",
+  "greetings|hvad sagde du": "drop",
+  "people|forælder": "keep",
+  "people|tante": "keep",
+  "food|kartoffel": "keep",
+  "time|sen": "keep",
+  "town|gade": "keep",
+  "town|langt borte": "keep",
+  "work|bogstav": {
+   "swap": "et brev"
+  },
+  "weather|bjerg": "keep",
+  "clothes|have på": "keep",
+  "society|borger": "keep",
+  "economy|gæld": "keep",
+  "economy|overskud": "keep",
+  "science|opdage": "keep",
+  "culture|bibliotek": "keep",
+  "mind|være enig": "keep",
+  "environment|forurening": "keep",
+  "environment|oversvømmelse": "keep",
+  "environment|carbon": {
+   "swap": "kulstof"
+  },
+  "relations|skylde": {
+   "swap": "bebrejde"
+  }
  },
  "is": {
   "greetings|takk": {
@@ -702,7 +1112,56 @@
   "abstract|minni": "keep",
   "abstract|ætla": {
    "swap": "tilgangur"
-  }
+  },
+  "numbers|nítján": "keep",
+  "greetings|góða nótt": "keep",
+  "people|foreldri": "keep",
+  "body|eyra": "keep",
+  "body|nef": "keep",
+  "body|fótur": "keep",
+  "body|fingur": "keep",
+  "food|hrís": {
+   "swap": "hrísgrjón"
+  },
+  "food|súpa": "keep",
+  "food|kartafla": "keep",
+  "food|hænsn": {
+   "swap": "kjúklingur"
+  },
+  "home|garður": "keep",
+  "time|mínúta": "keep",
+  "colours|gulur": "keep",
+  "town|kirkja": "keep",
+  "town|brú": "keep",
+  "work|bóndi": "keep",
+  "weather|haf": "keep",
+  "weather|stjarna": "keep",
+  "clothes|vera í": "keep",
+  "clothes|baðmull": {
+   "swap": "bómull"
+  },
+  "clothes|leður": "keep",
+  "travel|gestur": "keep",
+  "society|dómstóll": "keep",
+  "society|prestur": "drop",
+  "economy|hagur": {
+   "swap": "efnahagslíf"
+  },
+  "economy|iðnaður": "keep",
+  "economy|starfsmaður": "keep",
+  "economy|hagnaður": "keep",
+  "science|vísindi": "keep",
+  "science|finna upp": "keep",
+  "science|efnafræði": "keep",
+  "science|eðlisfræði": "keep",
+  "culture|ljóð": "keep",
+  "culture|útvarp": "keep",
+  "culture|bókasafn": "keep",
+  "environment|drasl": "drop",
+  "relations|fyrirgefa": "keep",
+  "relations|svíkja": "keep",
+  "relations|afbrýðisamur": "keep",
+  "relations|saklaus": "keep"
  },
  "ro": {
   "body|vârf": {
@@ -739,7 +1198,45 @@
   "abstract|legătură": "keep",
   "formal|adresa": {
    "swap": "consulta"
-  }
+  },
+  "greetings|bună dimineața": "keep",
+  "greetings|noapte bună": "keep",
+  "people|bunic": "keep",
+  "people|mătușă": "keep",
+  "body|deget": "keep",
+  "body|os": "keep",
+  "food|fruct": "keep",
+  "food|cartof": "keep",
+  "food|setos": "keep",
+  "work|țarc": {
+   "swap": "pix"
+  },
+  "weather|nor": "keep",
+  "weather|vacă": "keep",
+  "clothes|mantou": {
+   "swap": "palton"
+  },
+  "clothes|bumbac": "keep",
+  "travel|graniță": "keep",
+  "economy|datorie": "keep",
+  "economy|sărăcie": "keep",
+  "science|Internet": "keep",
+  "science|chimie": "keep",
+  "culture|poem": "keep",
+  "mind|fi de acord": "keep",
+  "mind|nu fi de acord": "keep",
+  "environment|climă": "keep",
+  "relations|discuta": {
+   "swap": "certa"
+  },
+  "relations|compromis": "keep",
+  "relations|convinge": "keep",
+  "relations|inculpa": "drop",
+  "formal|contract": "keep",
+  "formal|timp limită": {
+   "swap": "termen"
+  },
+  "formal|a aproba": "keep"
  },
  "ca": {
   "numbers|deu": "keep",
@@ -805,7 +1302,57 @@
   },
   "relations|confiar": "keep",
   "relations|demostrar": "drop",
-  "formal|termini": "keep"
+  "formal|termini": "keep",
+  "greetings|adeu": "keep",
+  "greetings|bona nit": "keep",
+  "people|tia": "keep",
+  "body|cama": "keep",
+  "body|estómac": "keep",
+  "food|ou": "keep",
+  "food|verdura": "keep",
+  "food|sopa": "keep",
+  "food|afamat": "keep",
+  "food|assedegat": "keep",
+  "town|església": "keep",
+  "town|esquerre": {
+   "swap": "esquerra"
+  },
+  "work|granger": {
+   "swap": "pagès"
+  },
+  "weather|núvol": "keep",
+  "clothes|camisa": "keep",
+  "clothes|sabata": "keep",
+  "clothes|cotó": "keep",
+  "health|enrabiat": {
+   "swap": "enfadat"
+  },
+  "health|amb por": {
+   "swap": "por"
+  },
+  "health|odiar": "keep",
+  "society|ciutadà": "keep",
+  "economy|deute": "keep",
+  "economy|treballador": "keep",
+  "economy|benefici": "keep",
+  "science|màquina": "keep",
+  "science|pila": "drop",
+  "culture|artista": "keep",
+  "environment|augmentar": "keep",
+  "relations|discutir": "keep",
+  "relations|gelós": "keep",
+  "relations|persuadir": "keep",
+  "relations|insultar": "keep",
+  "relations|innocent": "keep",
+  "abstract|positura": {
+   "swap": "actitud"
+  },
+  "formal|dimitir": "keep",
+  "formal|contracte": "keep",
+  "formal|posposar": {
+   "swap": "ajornar"
+  },
+  "formal|recomanar": "keep"
  },
  "ru": {
   "numbers|ты": {
@@ -834,7 +1381,111 @@
   "travel|самолёт": "keep",
   "science|опыт": "keep",
   "science|болезнь": "keep",
-  "abstract|связь": "keep"
+  "abstract|связь": "keep",
+  "numbers|ты́сяча": "keep",
+  "greetings|приве́т": "keep",
+  "greetings|проща́й": {
+   "swap": "до свидания"
+  },
+  "greetings|ра́довать": {
+   "swap": "пожалуйста"
+  },
+  "greetings|спаси́бо": "keep",
+  "greetings|жа́лкий": {
+   "swap": "простите"
+  },
+  "greetings|что вы сказа́ли?": {
+   "swap": "прошу прощения"
+  },
+  "greetings|до́брое у́тро": "keep",
+  "greetings|споко́йной но́чи": "keep",
+  "people|сестра́": "keep",
+  "body|во́лос": {
+   "swap": "волосы"
+  },
+  "body|па́лец": "keep",
+  "body|желу́док": "keep",
+  "body|ко́жа": "keep",
+  "body|ше́я": "keep",
+  "food|вода́": "keep",
+  "food|молоко́": "keep",
+  "food|плод": {
+   "swap": "фрукты"
+  },
+  "food|са́хар": "keep",
+  "food|ко́фе": "keep",
+  "food|карто́фель": "keep",
+  "food|жа́ждущий": "drop",
+  "home|ва́нная": "keep",
+  "home|стена́": "keep",
+  "time|неде́ля": "keep",
+  "time|сего́дня": "keep",
+  "time|за́втра": "keep",
+  "time|зима́": "keep",
+  "time|часы́": "keep",
+  "colours|си́ний": "keep",
+  "colours|но́вый": "keep",
+  "colours|ста́рый": "keep",
+  "colours|хоро́ший": "keep",
+  "verbs|говори́ть": {
+   "swap": "сказать"
+  },
+  "town|у́лица": "keep",
+  "town|магази́н": "keep",
+  "town|больни́ца": "keep",
+  "town|биле́т": "keep",
+  "town|ле́вый": "keep",
+  "work|заго́н": {
+   "swap": "ручка"
+  },
+  "work|бу́ква": "keep",
+  "work|уро́к": "keep",
+  "weather|со́лнце": "keep",
+  "weather|ве́тер": "keep",
+  "weather|мо́ре": "keep",
+  "weather|лес": "keep",
+  "weather|по́ле": "keep",
+  "weather|звезда́": "keep",
+  "weather|живо́тное": "keep",
+  "weather|коро́ва": "keep",
+  "weather|пого́да": "keep",
+  "clothes|руба́шка": "keep",
+  "clothes|шля́па": "keep",
+  "clothes|носи́ть": "keep",
+  "clothes|дешёвый": "keep",
+  "clothes|дорого́й": "keep",
+  "health|здоро́вый": "keep",
+  "health|лека́рство": "keep",
+  "health|уста́лый": "keep",
+  "health|счастли́вый": "keep",
+  "health|испу́ганный": "drop",
+  "health|беспоко́иться": "keep",
+  "health|сла́бый": "keep",
+  "health|умира́ть": "keep",
+  "society|президе́нт": "keep",
+  "society|свобо́да": "keep",
+  "society|а́рмия": "keep",
+  "society|судья́": "keep",
+  "society|граждани́н": "keep",
+  "society|нало́г": "keep",
+  "society|преступле́ние": "keep",
+  "society|свяще́нник": "drop",
+  "economy|усе́рдие": "drop",
+  "economy|рабо́тник": "keep",
+  "science|маши́на": "keep",
+  "science|электри́чество": "keep",
+  "science|дви́гатель": "keep",
+  "culture|худо́жник": "keep",
+  "culture|газе́та": "keep",
+  "culture|телеви́дение": "keep",
+  "mind|пра́вда": "keep",
+  "mind|возмо́жный": "keep",
+  "mind|уве́ренный": "keep",
+  "relations|ревни́вый": "keep",
+  "relations|вино́вный": "keep",
+  "relations|неви́нный": "keep",
+  "abstract|зна́ние": "keep",
+  "abstract|преиму́щество": "keep"
  },
  "uk": {
   "verbs|чи": "drop",
@@ -853,7 +1504,228 @@
   },
   "relations|погоджуватися": {
    "swap": "приймати"
-  }
+  },
+  "numbers|чотирна́дцять": {
+   "swap": "чотирнадцять"
+  },
+  "numbers|п’ятна́дцять": {
+   "swap": "п'ятнадцять"
+  },
+  "greetings|приві́т": "keep",
+  "greetings|до поба́чення": {
+   "swap": "до побачення"
+  },
+  "greetings|дя́кую": {
+   "swap": "дякую"
+  },
+  "greetings|перепро́шую": {
+   "swap": "перепрошую"
+  },
+  "greetings|до́брого ра́нку": "keep",
+  "greetings|на добра́ніч": {
+   "swap": "добраніч"
+  },
+  "greetings|ласка́во про́симо": "keep",
+  "people|сестра́": {
+   "swap": "сестра"
+  },
+  "people|роди́тель": "drop",
+  "body|нога́": {
+   "swap": "нога"
+  },
+  "body|па́лець": {
+   "swap": "палець"
+  },
+  "body|шкі́ра": {
+   "swap": "шкіра"
+  },
+  "body|кі́стка": {
+   "swap": "кістка"
+  },
+  "body|ши́я": "keep",
+  "food|о́воч": "keep",
+  "food|ка́ва": {
+   "swap": "кава"
+  },
+  "food|курча́": {
+   "swap": "курка"
+  },
+  "food|спра́глий": {
+   "swap": "спраглий"
+  },
+  "home|вікно́": {
+   "swap": "вікно"
+  },
+  "home|лі́жко": {
+   "swap": "ліжко"
+  },
+  "home|стіле́ць": {
+   "swap": "стілець"
+  },
+  "home|ку́хня": {
+   "swap": "кухня"
+  },
+  "home|ва́нна кімна́та": {
+   "swap": "ванна кімната"
+  },
+  "home|стіна́": "keep",
+  "time|сього́дні": {
+   "swap": "сьогодні"
+  },
+  "time|за́втра": {
+   "swap": "завтра"
+  },
+  "time|хвили́на": {
+   "swap": "хвилина"
+  },
+  "time|лі́то": {
+   "swap": "літо"
+  },
+  "time|зима́": {
+   "swap": "зима"
+  },
+  "colours|си́ній": {
+   "swap": "синій"
+  },
+  "verbs|чита́ти": {
+   "swap": "читати"
+  },
+  "town|крамни́ця": {
+   "swap": "магазин"
+  },
+  "town|ри́нок": {
+   "swap": "ринок"
+  },
+  "town|ліка́рня": {
+   "swap": "лікарня"
+  },
+  "town|авто́бус": {
+   "swap": "автобус"
+  },
+  "town|квито́к": {
+   "swap": "квиток"
+  },
+  "town|лі́вий": {
+   "swap": "лівий"
+  },
+  "work|фе́рмер": "keep",
+  "work|ціна́": {
+   "swap": "ціна"
+  },
+  "work|загі́н": {
+   "swap": "ручка"
+  },
+  "weather|со́нце": {
+   "swap": "сонце"
+  },
+  "weather|ві́тер": {
+   "swap": "вітер"
+  },
+  "weather|хма́ра": {
+   "swap": "хмара"
+  },
+  "weather|ліс": "keep",
+  "weather|ка́мінь": "keep",
+  "weather|пого́да": {
+   "swap": "погода"
+  },
+  "clothes|соро́чка": {
+   "swap": "сорочка"
+  },
+  "clothes|череви́к": "keep",
+  "clothes|капелю́х": {
+   "swap": "капелюх"
+  },
+  "clothes|пальто́": {
+   "swap": "пальто"
+  },
+  "clothes|носи́ти": {
+   "swap": "носити"
+  },
+  "clothes|деше́вий": {
+   "swap": "дешевий"
+  },
+  "clothes|дороги́й": {
+   "swap": "дорогий"
+  },
+  "clothes|ро́змір": {
+   "swap": "розмір"
+  },
+  "clothes|баво́вник": "drop",
+  "health|лі́ки": {
+   "swap": "ліки"
+  },
+  "health|сто́млений": {
+   "swap": "втомлений"
+  },
+  "health|щасли́вий": {
+   "swap": "щасливий"
+  },
+  "travel|аеропо́рт": {
+   "swap": "аеропорт"
+  },
+  "travel|руба́нок": {
+   "swap": "літак"
+  },
+  "society|ви́бори": "keep",
+  "society|зло́чин": {
+   "swap": "злочин"
+  },
+  "society|вла́да": "keep",
+  "society|свяще́ник": {
+   "swap": "міністр"
+  },
+  "economy|торгі́вля": {
+   "swap": "торгівля"
+  },
+  "economy|біднота́": {
+   "swap": "бідність"
+  },
+  "economy|стара́нність": "drop",
+  "economy|ріст": "drop",
+  "science|відкрива́ти": "keep",
+  "science|експериме́нт": {
+   "swap": "експеримент"
+  },
+  "science|інтерне́т": "keep",
+  "science|еле́ктрика": {
+   "swap": "електрика"
+  },
+  "science|хі́мія": {
+   "swap": "хімія"
+  },
+  "science|фі́зика": "keep",
+  "mind|сумніва́тися": "keep",
+  "mind|пра́вда": {
+   "swap": "правда"
+  },
+  "mind|поя́снювати": "keep",
+  "mind|можли́вий": {
+   "swap": "можливий"
+  },
+  "environment|по́вінь": {
+   "swap": "повінь"
+  },
+  "environment|температу́ра": {
+   "swap": "температура"
+  },
+  "environment|вугле́ць": "keep",
+  "relations|зра́джувати": "keep",
+  "relations|ревни́вий": {
+   "swap": "ревнивий"
+  },
+  "relations|компромі́с": "keep",
+  "relations|винува́тий": "keep",
+  "abstract|різни́ця": {
+   "swap": "різниця"
+  },
+  "abstract|відно́сини": {
+   "swap": "відносини"
+  },
+  "abstract|іденти́чність": "keep",
+  "formal|іти́ у відста́вку": "keep",
+  "formal|схва́лювати": "keep",
+  "formal|підтве́рджувати": "keep"
  },
  "be": {
   "greetings|як": "keep",
@@ -866,7 +1738,85 @@
   "town|значна": {
    "swap": "далёка"
   },
-  "work|вучыцца": "keep"
+  "work|вучыцца": "keep",
+  "numbers|пятна́ццаць": "keep",
+  "numbers|сямна́ццаць": "keep",
+  "numbers|ты́сяча": "keep",
+  "greetings|віта́ю": "keep",
+  "greetings|да пабачэ́ння": "keep",
+  "greetings|до́брай ра́ніцы": "keep",
+  "people|сястра́": "keep",
+  "people|дзед": "keep",
+  "people|ба́цька": "drop",
+  "body|ву́ха": "keep",
+  "body|стра́ўнік": "keep",
+  "body|ску́ра": "keep",
+  "body|косць": "keep",
+  "body|шы́я": "keep",
+  "food|я́йка": "keep",
+  "food|гаро́дніна": "keep",
+  "food|ка́ва": "keep",
+  "food|бу́льба": "keep",
+  "food|птушаня́": "drop",
+  "home|крэ́сла": "keep",
+  "home|ва́нная": "keep",
+  "time|за́ўтра": "keep",
+  "time|учо́ра": "keep",
+  "time|зіма́": "keep",
+  "verbs|чыта́ць": "keep",
+  "work|фе́рмер": "keep",
+  "weather|со́нца": "keep",
+  "weather|кве́тка": "keep",
+  "weather|каро́ва": "keep",
+  "clothes|та́нны": "keep",
+  "clothes|дарагі́": "keep",
+  "clothes|паме́р": "keep",
+  "clothes|баво́ўнік": "drop",
+  "health|які́ баі́цца": {
+   "swap": "спалоханы"
+  },
+  "health|смяя́цца": "keep",
+  "travel|мяжа́": "keep",
+  "travel|госць": "keep",
+  "society|свабо́да": "keep",
+  "society|грамадзя́нін": "keep",
+  "society|пада́так": "keep",
+  "society|злачы́нства": "keep",
+  "society|свяшчэ́ннiк": "drop",
+  "economy|пазы́ка": "keep",
+  "economy|доўг": "keep",
+  "economy|стара́ннасць": {
+   "swap": "прамысловасць"
+  },
+  "economy|рабо́тнік": "keep",
+  "economy|вырабля́ць": "keep",
+  "economy|рост": "keep",
+  "science|наву́ка": "keep",
+  "science|інтэрнэ́т": "keep",
+  "science|эне́ргія": "keep",
+  "science|рухаві́к": "keep",
+  "science|тэо́рыя": "keep",
+  "science|хі́мія": "keep",
+  "science|фі́зіка": "keep",
+  "culture|маста́к": "keep",
+  "culture|верш": "keep",
+  "culture|трады́цыя": "keep",
+  "culture|фестыва́ль": "keep",
+  "culture|пісьме́ннік": "keep",
+  "mind|не згадзіцца": "drop",
+  "environment|клі́мат": "keep",
+  "environment|палю́цыя": "drop",
+  "environment|тэмперату́ра": "keep",
+  "environment|вугляро́д": "keep",
+  "relations|спрача́цца": "keep",
+  "relations|раўні́вы": "keep",
+  "relations|кампрамі́с": "keep",
+  "relations|абража́ць": "keep",
+  "relations|вінава́ты": "keep",
+  "relations|няві́нны": "keep",
+  "abstract|справядлі́васць": "keep",
+  "abstract|ста́ўленне": "keep",
+  "abstract|тоеса́масць": "drop"
  },
  "pl": {
   "body|nos": "keep",
@@ -909,7 +1859,22 @@
   },
   "abstract|odróżnić": {
    "swap": "różnica"
-  }
+  },
+  "body|skóra": "keep",
+  "food|cukier": "keep",
+  "home|dach": "keep",
+  "colours|zieleń": "drop",
+  "town|ulica": "keep",
+  "work|student": "keep",
+  "weather|gwiazda": "keep",
+  "clothes|nosić": "keep",
+  "health|bać się": "keep",
+  "health|słaby": "keep",
+  "travel|łódź": "keep",
+  "science|Internet": "keep",
+  "mind|wątpić": "keep",
+  "mind|możliwy": "keep",
+  "mind|wydawać się": "keep"
  },
  "cs": {
   "people|zdroj": "drop",
@@ -940,7 +1905,39 @@
   "environment|horečka": {
    "swap": "teplota"
   },
-  "abstract|přístup": "keep"
+  "abstract|přístup": "keep",
+  "greetings|dobré ráno": "keep",
+  "greetings|dobrou noc": "keep",
+  "greetings|vítaný": "drop",
+  "people|děda": "keep",
+  "body|ucho": "keep",
+  "food|brambor": "keep",
+  "food|žíznivý": "keep",
+  "home|podlaha": "keep",
+  "home|střecha": "keep",
+  "colours|modrý": "keep",
+  "colours|žlutá": "drop",
+  "colours|černý": "keep",
+  "work|rolník": "keep",
+  "clothes|bota": "keep",
+  "travel|host": "keep",
+  "economy|dluh": "keep",
+  "economy|zisk": "keep",
+  "science|chemie": "keep",
+  "science|fyzika": "keep",
+  "culture|knihovna": "keep",
+  "mind|nesouhlasit": "keep",
+  "mind|pamatovat si": "keep",
+  "relations|odpouštět": "keep",
+  "relations|žárlivý": "keep",
+  "relations|kompromis": "keep",
+  "relations|urážet": "keep",
+  "relations|nevinný": "keep",
+  "abstract|vývoj": "keep",
+  "formal|odstoupit": "keep",
+  "formal|smlouva": "keep",
+  "formal|odložit": "keep",
+  "formal|schvalovat": "keep"
  },
  "sk": {
   "body|stopa": {
@@ -983,7 +1980,35 @@
   },
   "argument|pričom": {
    "swap": "zatiaľ čo"
-  }
+  },
+  "numbers|devätnásť": "keep",
+  "greetings|dobré ráno": "keep",
+  "greetings|dobrú noc": "keep",
+  "people|rodič": "keep",
+  "food|zemiak": "keep",
+  "work|roľník": "keep",
+  "work|lekcia": "keep",
+  "clothes|topánka": "keep",
+  "clothes|bavlník": "drop",
+  "health|robiť si starosti": "keep",
+  "travel|batožina": "keep",
+  "economy|pôžička": "keep",
+  "economy|dlh": "keep",
+  "economy|robotník": "keep",
+  "economy|rast": "keep",
+  "science|chémia": "keep",
+  "culture|tradícia": "keep",
+  "environment|znečistenie": "keep",
+  "environment|sucho": "keep",
+  "environment|povodeň": "keep",
+  "relations|zradiť": "keep",
+  "relations|rokovať": "keep",
+  "relations|odmietať": "keep",
+  "relations|urážať": "keep",
+  "abstract|rovnosť": "keep",
+  "abstract|vzťah": "keep",
+  "argument|domnienka": "drop",
+  "argument|priznávať": "keep"
  },
  "sl": {
   "greetings|prosim": {
@@ -1013,7 +2038,46 @@
    "swap": "namen"
   },
   "argument|vendar": "keep",
-  "argument|medtem ko": "keep"
+  "argument|medtem ko": "keep",
+  "numbers|pét": {
+   "swap": "pet"
+  },
+  "greetings|hvála": {
+   "swap": "hvala"
+  },
+  "greetings|dobro jutro": "keep",
+  "greetings|lahko noč": "keep",
+  "people|babica": "keep",
+  "time|dán": {
+   "swap": "dan"
+  },
+  "time|jútri": {
+   "swap": "jutri"
+  },
+  "time|polétje": {
+   "swap": "poletje"
+  },
+  "time|zíma": {
+   "swap": "zima"
+  },
+  "town|mésto": {
+   "swap": "mesto"
+  },
+  "town|réka": {
+   "swap": "reka"
+  },
+  "work|pero": "drop",
+  "work|črka": "keep",
+  "travel|pọ̑tni lȋst": {
+   "swap": "potni list"
+  },
+  "culture|tradicija": "keep",
+  "mind|zdeti se": "keep",
+  "environment|suša": "keep",
+  "environment|groziti": "keep",
+  "relations|prepirati se": "keep",
+  "argument|upravičevati": "keep",
+  "argument|hipoteza": "keep"
  },
  "bg": {
   "greetings|моля": {
@@ -1068,6 +2132,156 @@
   "mind|изглеждам": "keep",
   "abstract|култура": {
    "swap": "знание"
+  },
+  "numbers|четирина́десет": {
+   "swap": "четиринадесет"
+  },
+  "numbers|шестна́десет": {
+   "swap": "шестнадесет"
+  },
+  "greetings|дови́ждане": {
+   "swap": "довиждане"
+  },
+  "greetings|извине́те": "drop",
+  "greetings|добро́ у́тро": "keep",
+  "greetings|ле́ка нощ": "keep",
+  "people|сестра́": {
+   "swap": "сестра"
+  },
+  "people|роди́тел": "keep",
+  "body|стома́х": {
+   "swap": "стомах"
+  },
+  "body|ко́жа": {
+   "swap": "кожа"
+  },
+  "body|кост": "keep",
+  "body|ши́я": "keep",
+  "food|ри́ба": {
+   "swap": "риба"
+  },
+  "food|плод": "keep",
+  "food|зеленчу́к": "keep",
+  "food|би́ра": "keep",
+  "food|ви́но": {
+   "swap": "вино"
+  },
+  "food|су́па": "keep",
+  "food|я́бълка": "keep",
+  "food|карто́ф": {
+   "swap": "картоф"
+  },
+  "food|жа́ден": "keep",
+  "home|прозо́рец": {
+   "swap": "прозорец"
+  },
+  "home|ку́хня": {
+   "swap": "кухня"
+  },
+  "home|стена́": "keep",
+  "home|по́крив": {
+   "swap": "покрив"
+  },
+  "time|вче́ра": {
+   "swap": "вчера"
+  },
+  "time|зи́ма": {
+   "swap": "зима"
+  },
+  "colours|жълт": "keep",
+  "verbs|и́мам": "keep",
+  "town|биле́т": {
+   "swap": "билет"
+  },
+  "town|дале́чен": {
+   "swap": "далече"
+  },
+  "work|студе́нт": {
+   "swap": "студент"
+  },
+  "weather|слъ́нце": {
+   "swap": "слънце"
+  },
+  "weather|о́блак": "keep",
+  "weather|небе́": "keep",
+  "weather|звезда́": "keep",
+  "weather|ко́тка": {
+   "swap": "котка"
+  },
+  "weather|кра́ва": {
+   "swap": "крава"
+  },
+  "weather|вре́ме": "keep",
+  "clothes|ри́за": {
+   "swap": "риза"
+  },
+  "clothes|ша́пка": {
+   "swap": "шапка"
+  },
+  "clothes|е́втин": {
+   "swap": "евтин"
+  },
+  "clothes|паму́к": "keep",
+  "health|здрав": "keep",
+  "health|уморе́н": {
+   "swap": "уморен"
+  },
+  "health|мра́чен": {
+   "swap": "тъжен"
+  },
+  "health|ядо́сан": {
+   "swap": "ядосан"
+  },
+  "health|изпла́шен": "keep",
+  "health|пла́ча": "keep",
+  "travel|лети́ще": {
+   "swap": "летище"
+  },
+  "travel|паспо́рт": {
+   "swap": "паспорт"
+  },
+  "society|война́": "keep",
+  "economy|пече́ля": {
+   "swap": "печеля"
+  },
+  "economy|задълже́ние": "drop",
+  "science|нау́ка": "keep",
+  "science|компю́тър": "keep",
+  "science|електри́чество": {
+   "swap": "електричество"
+  },
+  "science|тео́рия": {
+   "swap": "теория"
+  },
+  "science|хи́мия": "keep",
+  "culture|му́зика": {
+   "swap": "музика"
+  },
+  "culture|пе́я": {
+   "swap": "пея"
+  },
+  "culture|ра́зказ": "keep",
+  "environment|окръже́ние": {
+   "swap": "среда"
+  },
+  "environment|полю́ция": {
+   "swap": "замърсяване"
+  },
+  "environment|унищожа́вам": "keep",
+  "relations|спо́ря": "keep",
+  "relations|проща́вам": "keep",
+  "relations|ревни́в": "keep",
+  "relations|компро́мис": "keep",
+  "relations|оскърбя́вам": "keep",
+  "relations|хваля́": "keep",
+  "relations|вино́вен": {
+   "swap": "виновен"
+  },
+  "relations|неви́нен": "keep",
+  "abstract|справедли́вост": "keep",
+  "abstract|па́мет": "keep",
+  "abstract|връ́зка": {
+   "swap": "връзка"
   }
  },
  "mk": {
@@ -1096,7 +2310,84 @@
    "swap": "преведе"
   },
   "environment|вид": "keep",
-  "abstract|цел": "keep"
+  "abstract|цел": "keep",
+  "numbers|петна́есет": {
+   "swap": "петнаесет"
+  },
+  "numbers|шесна́есет": {
+   "swap": "шеснаесет"
+  },
+  "numbers|деветна́есет": {
+   "swap": "деветнаесет"
+  },
+  "greetings|до́бро у́тро": "keep",
+  "greetings|лека ноќ": "keep",
+  "people|та́тко": {
+   "swap": "татко"
+  },
+  "people|се́стра": {
+   "swap": "сестра"
+  },
+  "people|родител": "keep",
+  "body|ко́ска": {
+   "swap": "коска"
+  },
+  "food|компир": "keep",
+  "home|покрив": "keep",
+  "time|у́тре": {
+   "swap": "утре"
+  },
+  "time|вче́ра": {
+   "swap": "вчера"
+  },
+  "colours|жолт": "keep",
+  "colours|сту́ден": {
+   "swap": "студен"
+  },
+  "town|автобу́с": {
+   "swap": "автобус"
+  },
+  "town|далечен": {
+   "swap": "далеку"
+  },
+  "work|земјо́делец": {
+   "swap": "земјоделец"
+  },
+  "work|буква": "keep",
+  "weather|со́нце": {
+   "swap": "сонце"
+  },
+  "clothes|но́си": {
+   "swap": "носи"
+  },
+  "health|та́жен": {
+   "swap": "тажен"
+  },
+  "health|уплашен": "keep",
+  "travel|пату́вање": "keep",
+  "travel|аеродро́м": {
+   "swap": "аеродром"
+  },
+  "travel|струг": {
+   "swap": "авион"
+  },
+  "travel|чамец": "keep",
+  "economy|сиромаштија": "keep",
+  "science|мо́тор": {
+   "swap": "мотор"
+  },
+  "science|пронаоѓа": "keep",
+  "science|хемија": "keep",
+  "science|физика": "keep",
+  "environment|загадување": "keep",
+  "environment|суша": "keep",
+  "environment|температу́ра": {
+   "swap": "температура"
+  },
+  "relations|преговара": "keep",
+  "relations|навредува": "keep",
+  "relations|обвинува": "keep",
+  "abstract|еднаквост": "keep"
  },
  "sr": {
   "greetings|molim": {
@@ -1135,7 +2426,103 @@
    "swap": "otkriti"
   },
   "science|pronaći": "drop",
-  "abstract|pravo": "drop"
+  "abstract|pravo": "drop",
+  "numbers|nula": "keep",
+  "greetings|dobro jutro": "keep",
+  "greetings|laku noć": "keep",
+  "people|roditelj": "keep",
+  "people|teta": {
+   "swap": "tetka"
+  },
+  "body|uvo": "keep",
+  "body|dlaka": {
+   "swap": "kosa"
+  },
+  "body|noga": "keep",
+  "body|želudac": "keep",
+  "body|koža": "keep",
+  "body|kost": "keep",
+  "food|riža": {
+   "swap": "pirinač"
+  },
+  "food|jajce": "keep",
+  "food|so": "keep",
+  "food|kokoš": "drop",
+  "food|jisti": {
+   "swap": "jesti"
+  },
+  "home|stol": {
+   "swap": "sto"
+  },
+  "home|stolac": {
+   "swap": "stolica"
+  },
+  "home|kupaonica": {
+   "swap": "kupatilo"
+  },
+  "home|krov": "keep",
+  "time|vura": "drop",
+  "colours|plav": "keep",
+  "colours|zelena": "drop",
+  "colours|crn": "keep",
+  "colours|beo": "keep",
+  "colours|mal": {
+   "swap": "mali"
+  },
+  "verbs|htjeti": {
+   "swap": "hteti"
+  },
+  "verbs|pisati": "keep",
+  "work|obor": {
+   "swap": "olovka"
+  },
+  "work|scuola": {
+   "swap": "čas"
+  },
+  "weather|oblak": "keep",
+  "weather|krava": "keep",
+  "clothes|nositi": "keep",
+  "clothes|šenkati": {
+   "swap": "poklon"
+  },
+  "clothes|pamuk": "keep",
+  "health|nenavideti": {
+   "swap": "mrziti"
+  },
+  "travel|počakati": {
+   "swap": "čekati"
+  },
+  "society|mir": "keep",
+  "society|državljanin": "keep",
+  "economy|zajam": "keep",
+  "economy|dug": "keep",
+  "science|hemija": "keep",
+  "science|fizika": "keep",
+  "culture|pesma": "keep",
+  "culture|pevati": "keep",
+  "culture|umetnik": "keep",
+  "culture|spev": "drop",
+  "mind|ležati": {
+   "swap": "laž"
+  },
+  "mind|objasniti": "keep",
+  "mind|rešavati": {
+   "swap": "rešiti"
+  },
+  "mind|moguć": "keep",
+  "environment|varkam": "drop",
+  "environment|razjebati": "drop",
+  "environment|povećavati": "keep",
+  "relations|sporiti": "drop",
+  "relations|opraštati": "keep",
+  "relations|ljubomoran": "keep",
+  "relations|kompromis": "keep",
+  "relations|odbiti": "keep",
+  "relations|vređati": "keep",
+  "relations|hvaliti": "keep",
+  "abstract|ishod": {
+   "swap": "efekat"
+  }
  },
  "hr": {
   "greetings|izvor": {
@@ -1178,7 +2565,126 @@
   },
   "abstract|cilj": {
    "swap": "svrha"
-  }
+  },
+  "numbers|šesnaest": "keep",
+  "numbers|sto": "keep",
+  "numbers|nula": "keep",
+  "greetings|dobro jutro": "keep",
+  "greetings|laku noć": "keep",
+  "greetings|ahbab": {
+   "swap": "prijatelj"
+  },
+  "people|baća": {
+   "swap": "brat"
+  },
+  "people|roditelj": "keep",
+  "body|uvo": {
+   "swap": "uho"
+  },
+  "body|usta": "keep",
+  "body|las": {
+   "swap": "kosa"
+  },
+  "body|koža": "keep",
+  "body|kost": "keep",
+  "body|vrat": "keep",
+  "food|jajce": {
+   "swap": "jaje"
+  },
+  "food|kafa": {
+   "swap": "kava"
+  },
+  "food|krompir": {
+   "swap": "krumpir"
+  },
+  "food|jisti": {
+   "swap": "jesti"
+  },
+  "home|hiža": {
+   "swap": "kuća"
+  },
+  "home|izba": {
+   "swap": "soba"
+  },
+  "home|dvar": {
+   "swap": "vrata"
+  },
+  "home|stolac": "keep",
+  "home|krov": "keep",
+  "time|denes": {
+   "swap": "danas"
+  },
+  "time|fčera": {
+   "swap": "jučer"
+  },
+  "time|vura": "drop",
+  "time|lito": {
+   "swap": "ljeto"
+  },
+  "colours|plav": "keep",
+  "colours|žuta": {
+   "swap": "žut"
+  },
+  "colours|beo": "drop",
+  "colours|mal": {
+   "swap": "mali"
+  },
+  "colours|kratak": "keep",
+  "verbs|pisujem": {
+   "swap": "pisati"
+  },
+  "town|ulaznica": "drop",
+  "work|kancelarija": {
+   "swap": "ured"
+  },
+  "work|obor": "drop",
+  "weather|oblak": "keep",
+  "weather|polje": "keep",
+  "weather|krava": "keep",
+  "clothes|pamuk": "keep",
+  "health|zdrav": "keep",
+  "travel|dospeti": {
+   "swap": "stići"
+  },
+  "travel|prtljag": {
+   "swap": "prtljaga"
+  },
+  "society|državljanin": "keep",
+  "economy|zajam": "keep",
+  "economy|dȗg": {
+   "swap": "dug"
+  },
+  "economy|siromaštvo": "keep",
+  "economy|radnik": "keep",
+  "economy|profit": "keep",
+  "science|hemija": "drop",
+  "science|fizika": "keep",
+  "science|ćelija": "drop",
+  "culture|tradicija": "keep",
+  "culture|jezički": {
+   "swap": "jezik"
+  },
+  "culture|televizija": "keep",
+  "culture|biblioteka": "drop",
+  "mind|sumnjati": "keep",
+  "mind|ležati": {
+   "swap": "lagati"
+  },
+  "environment|varkam": {
+   "swap": "štititi"
+  },
+  "environment|ugljenik": {
+   "swap": "ugljik"
+  },
+  "relations|sporiti": "drop",
+  "relations|opraštati": "keep",
+  "relations|ljubomoran": "keep",
+  "relations|kompromis": "keep",
+  "relations|odbiti": "keep",
+  "relations|hvaliti": "keep",
+  "relations|kriviti": "keep",
+  "relations|kriv": "keep",
+  "relations|nevin": "keep"
  },
  "el": {
   "greetings|γεια": {
@@ -1218,7 +2724,50 @@
   "abstract|στόχος": {
    "swap": "σκοπός"
   },
-  "abstract|στάση": "keep"
+  "abstract|στάση": "keep",
+  "people|γονέας": "keep",
+  "people|θείος": "keep",
+  "body|αυτί": "keep",
+  "body|λαιμός": "keep",
+  "food|αβγό": "keep",
+  "food|διψασμένος": "keep",
+  "colours|σύντομος": {
+   "swap": "κοντός"
+  },
+  "colours|κακός": "keep",
+  "verbs|γράφω": "keep",
+  "verbs|κλείνω": "keep",
+  "work|διδάκτορας": {
+   "swap": "γιατρός"
+  },
+  "weather|σύννεφο": "keep",
+  "clothes|πουλάω": "keep",
+  "clothes|βαμβάκι": "keep",
+  "travel|φτάνω": "keep",
+  "travel|σύνορο": "keep",
+  "travel|επισκέπτης": "keep",
+  "economy|κερδίζω": "keep",
+  "economy|ξοδεύω": "keep",
+  "economy|σώζω": "drop",
+  "economy|χρέος": "keep",
+  "economy|εργάτης": "keep",
+  "economy|παράγω": "keep",
+  "science|χημεία": "keep",
+  "mind|αποφασίζω": "keep",
+  "mind|ξεχνώ": "keep",
+  "mind|εξηγώ": "keep",
+  "mind|λύνω": "keep",
+  "mind|φαίνομαι": "keep",
+  "environment|προστατεύω": "keep",
+  "environment|καταστρέφω": "keep",
+  "environment|απόρριμμα": "keep",
+  "environment|άνθρακας": "keep",
+  "relations|συγχωρώ": "keep",
+  "relations|προδίδω": "keep",
+  "relations|συμβιβασμός": "keep",
+  "relations|σεβασμός": "keep",
+  "relations|προσβάλλω": "keep",
+  "relations|επαινώ": "keep"
  },
  "hy": {
   "numbers|մի": {
@@ -1251,7 +2800,54 @@
   "science|մեքենա": "keep",
   "relations|համոզել": "keep",
   "abstract|նպատակ": "keep",
-  "formal|հաստատել": "keep"
+  "formal|հաստատել": "keep",
+  "numbers|տասնհինգ": "keep",
+  "numbers|զրո": "keep",
+  "people|պապ": "keep",
+  "body|քիթ": "keep",
+  "body|բերան": "keep",
+  "body|մաշկ": "keep",
+  "body|ոսկոր": "keep",
+  "food|հավ": "keep",
+  "food|ծարավ": "keep",
+  "home|հատակ": "keep",
+  "work|ֆերմեր": "keep",
+  "work|ոչխարանոց": "drop",
+  "weather|դաշտ": "keep",
+  "weather|կով": "keep",
+  "clothes|բամբակենի": "drop",
+  "clothes|կաշի": "keep",
+  "travel|նավակ": "keep",
+  "society|քահանա": {
+   "swap": "նախարար"
+  },
+  "economy|տնտեսում": {
+   "swap": "տնտեսություն"
+  },
+  "economy|վարկ": "keep",
+  "economy|աղքատություն": "keep",
+  "economy|աճ": "keep",
+  "science|ֆիզիկա": "keep",
+  "culture|նկարիչ": "keep",
+  "culture|թերթ": "keep",
+  "environment|շրջապատ": {
+   "swap": "միջավայր"
+  },
+  "environment|կլիմա": "keep",
+  "environment|աղտոտում": "keep",
+  "environment|հեղեղ": "keep",
+  "environment|բնակչություն": "keep",
+  "relations|բանակցել": "keep",
+  "relations|փոխզիջում": "keep",
+  "abstract|արդարություն": "keep",
+  "abstract|դիրքորոշում": "drop",
+  "abstract|ինքնություն": "keep",
+  "formal|հրաժարական տալ": "keep",
+  "formal|վերջնաժամկետ": "keep",
+  "formal|հավաստիացնել": "drop",
+  "formal|հանձնարարել": {
+   "swap": "խորհուրդ տալ"
+  }
  },
  "fa": {
   "numbers|موافق": {
@@ -1298,7 +2894,35 @@
    "swap": "تئاتر"
   },
   "environment|کشتن": "drop",
-  "environment|پرت": "drop"
+  "environment|پرت": "drop",
+  "numbers|نُه": "keep",
+  "greetings|بامداد خوش": "drop",
+  "body|اُسْتُخْوَان": "keep",
+  "food|تُخْم": "drop",
+  "food|تشنه": "keep",
+  "time|زِمِسْتَان": "keep",
+  "town|نَامْزدْنامِه": {
+   "swap": "بلیت"
+  },
+  "clothes|کُلَاه": "keep",
+  "health|حس کردن": "keep",
+  "economy|نجات دادن": "drop",
+  "economy|تولید کردن": "keep",
+  "culture|هنرمند": "keep",
+  "mind|موافق بودن": "keep",
+  "mind|تصمیم گرفتن": "keep",
+  "mind|به یاد آوردن": "keep",
+  "mind|حل کردن": "keep",
+  "environment|پاییدن": "drop",
+  "environment|بازیافت کردن": "keep",
+  "environment|تهدید کردن": "keep",
+  "relations|دعوا کردن": "keep",
+  "relations|خیانت کردن": "keep",
+  "relations|رشکین": {
+   "swap": "حسود"
+  },
+  "relations|رد کردن": "keep",
+  "relations|سرزنش کردن": "keep"
  },
  "ur": {
   "greetings|چاہ": "drop",
@@ -1357,7 +2981,35 @@
    "swap": "مقصد"
   },
   "abstract|نتیجہ": "keep",
-  "abstract|نقصان": "keep"
+  "abstract|نقصان": "keep",
+  "numbers|انیس": "keep",
+  "greetings|صُبْح بَخَیر": "keep",
+  "greetings|شَب بَخَیر": "keep",
+  "body|دان٘ت": {
+   "swap": "دانت"
+  },
+  "food|سَبْزی": "keep",
+  "food|آلُو": "keep",
+  "time|کبھی نہیں": "keep",
+  "verbs|... کے پاس": "drop",
+  "verbs|لِکْھنا": "keep",
+  "work|کِسان": "keep",
+  "clothes|جُوتا": "keep",
+  "clothes|کَپاس": "keep",
+  "travel|مِہْمان": "keep",
+  "economy|کمانا": "keep",
+  "economy|مَزدُور": "keep",
+  "culture|ترجمہ کرنا": "keep",
+  "mind|فیصلہ کرنا": "keep",
+  "mind|یاد کرنا": "keep",
+  "mind|حل کرنا": "keep",
+  "environment|آب و ہَوا": "keep",
+  "relations|دھوکا دینا": "keep",
+  "relations|بے عزت کرنا": "keep",
+  "abstract|مُساوات": "keep",
+  "abstract|پَہْچان": {
+   "swap": "شناخت"
+  }
  },
  "bn": {
   "body|নজর": {
@@ -1383,6 +3035,22 @@
   },
   "abstract|ফলাফল": {
    "swap": "পরিণতি"
+  },
+  "numbers|চোদ্দ": "keep",
+  "greetings|শুভ রাত্রি": "keep",
+  "body|হাড়": "keep",
+  "work|টাকা দেওয়া": "keep",
+  "clothes|চেষ্টা করা": "drop",
+  "clothes|কার্পাস": "drop",
+  "science|রসায়ন": "keep",
+  "culture|অনুবাদ করা": "keep",
+  "mind|স্থির করা": {
+   "swap": "সিদ্ধান্ত নেওয়া"
+  },
+  "mind|মনে করা": "drop",
+  "environment|খরা": "keep",
+  "environment|বান": {
+   "swap": "বন্যা"
   }
  },
  "gu": {
@@ -1416,7 +3084,8 @@
    "swap": "ન્યાયાલય"
   },
   "abstract|પરિણામ": "keep",
-  "abstract|ફાયદો": "keep"
+  "abstract|ફાયદો": "keep",
+  "greetings|શુભ રાત્રી": "keep"
  },
  "mr": {
   "time|आधी": {
@@ -1430,7 +3099,10 @@
   "travel|येणे": {
    "swap": "पोहोचणे"
   },
-  "economy|उद्योग": "keep"
+  "economy|उद्योग": "keep",
+  "science|आंतरजाल": "keep",
+  "culture|भाषांतर करणे": "keep",
+  "mind|असहमत असणे": "keep"
  },
  "ne": {
   "greetings|सही": {
@@ -1462,7 +3134,14 @@
   },
   "abstract|चरित्र": {
    "swap": "व्यवहार"
-  }
+  },
+  "greetings|भीं सुथ": "drop",
+  "verbs|मन पराउनु": "keep",
+  "work|अक्षर": {
+   "swap": "चिठी"
+  },
+  "science|रसायन शास्त्र": "keep",
+  "science|भौतिक शास्त्र": "keep"
  },
  "ta": {
   "numbers|ஐ": {
@@ -1514,7 +3193,31 @@
   "abstract|குறிக்கோள்": {
    "swap": "நோக்கம்"
   },
-  "abstract|தொடர்பு": "keep"
+  "abstract|தொடர்பு": "keep",
+  "numbers|பதினொன்று": "keep",
+  "greetings|காலை வணக்கம்": "keep",
+  "greetings|இனிய இரவு": "keep",
+  "body|காது": "keep",
+  "body|எலும்பு": "keep",
+  "body|கழுத்து": "keep",
+  "food|உருளைக்கிழங்கு": "keep",
+  "time|கோடை காலம்": {
+   "swap": "கோடைக்காலம்"
+  },
+  "time|குளிர் காலம்": {
+   "swap": "குளிர்காலம்"
+  },
+  "clothes|கொட்டை": "drop",
+  "economy|தொழிற்றுறை": {
+   "swap": "தொழில்"
+  },
+  "environment|தட்பவெப்பம்": {
+   "swap": "காலநிலை"
+  },
+  "abstract|ஆக்கம்": {
+   "swap": "வளர்ச்சி"
+  },
+  "abstract|மனப்பான்மை": "keep"
  },
  "te": {
   "greetings|గట్టిగా": "drop",
@@ -1553,6 +3256,81 @@
   },
   "mind|ఫిర్యాదు": {
    "swap": "సమస్య"
+  },
+  "numbers|పండ్రెండు": {
+   "swap": "పన్నెండు"
+  },
+  "numbers|సున్న": "keep",
+  "greetings|నమసకారం": {
+   "swap": "నమస్కారం"
+  },
+  "food|జున్ను": {
+   "swap": "చీజ్"
+  },
+  "food|కాయ": "drop",
+  "home|స్నానాలగది": {
+   "swap": "బాత్రూమ్"
+  },
+  "time|నిమిషము": {
+   "swap": "నిమిషం"
+  },
+  "town|గ్రామం": "keep",
+  "town|అంగడి": {
+   "swap": "షాప్"
+  },
+  "town|ఫలహారశాల": "drop",
+  "work|ఉద్యోగము": {
+   "swap": "ఉద్యోగం"
+  },
+  "work|కర్షకుడు": {
+   "swap": "రైతు"
+  },
+  "work|పెన్ను": "keep",
+  "work|పాఠం": "keep",
+  "weather|పువ్వు": "keep",
+  "weather|చేను": "keep",
+  "weather|రాయి": "keep",
+  "weather|జంతువు": "keep",
+  "clothes|చెప్పు": "keep",
+  "clothes|చౌక": "keep",
+  "clothes|సంచి": "keep",
+  "clothes|పత్తి": "keep",
+  "travel|చిత్రిక పట్టు": {
+   "swap": "విమానం"
+  },
+  "travel|రవానా": "drop",
+  "travel|అతిథి": "keep",
+  "society|వోటు": {
+   "swap": "ఓటు"
+  },
+  "society|సేన": {
+   "swap": "సైన్యం"
+  },
+  "economy|వర్తకము": {
+   "swap": "వ్యాపారము"
+  },
+  "economy|పేదరికం": "keep",
+  "science|ఇంటర్నెట్": "keep",
+  "science|దూరవాణి": {
+   "swap": "టెలిఫోన్"
+  },
+  "science|యంత్రము": "keep",
+  "science|విద్యుత్తు": "keep",
+  "culture|కళాకారుడు": "keep",
+  "culture|పద్యము": {
+   "swap": "కవిత"
+  },
+  "culture|గ్రంథాలయము": "keep",
+  "mind|సందేహించు": "keep",
+  "mind|పరిష్కరించు": "keep",
+  "environment|పర్యావరణం": "keep",
+  "environment|సంరక్షించు": "keep",
+  "abstract|పెరుగుదల": {
+   "swap": "అభివృద్ధి"
+  },
+  "abstract|జ్ఞాపకము": "keep",
+  "abstract|సంబంధము": {
+   "swap": "సంబంధం"
   }
  },
  "kn": {
@@ -1576,7 +3354,8 @@
   },
   "abstract|ಅರ್ಥ": {
    "swap": "ಉದ್ದೇಶ"
-  }
+  },
+  "travel|ವಿಮಾನ ನಿಲ್ದಾಣ": "keep"
  },
  "ml": {
   "greetings|ശരി": {
@@ -1605,7 +3384,28 @@
   },
   "mind|നടക്കുന്ന": {
    "swap": "സാധ്യം"
-  }
+  },
+  "numbers|പതിനഞ്ച്": "keep",
+  "numbers|പതിനാറ്": "keep",
+  "numbers|പത്തൊമ്പത്": "keep",
+  "numbers|പൂജ്യം": "keep",
+  "greetings|ശുഭ രാത്രി": "keep",
+  "body|ചെവി": "keep",
+  "body|കാല്": {
+   "swap": "കാൽ"
+  },
+  "body|എല്ല്": "keep",
+  "body|കഴുത്ത്": "keep",
+  "food|ഉരുളക്കിഴങ്ങ്": "keep",
+  "work|കൃഷിക്കാരന്": "drop",
+  "weather|ആൻ": "drop",
+  "clothes|പരുത്തി": "keep",
+  "society|പൗരൻ": "keep",
+  "economy|ദാരിദ്ര്യം": "keep",
+  "science|ഇന്റർനെറ്റ്": "keep",
+  "environment|വരൾച്ച": "keep",
+  "relations|വാദിക്കുക": "keep",
+  "relations|ഒറ്റുക": "keep"
  },
  "he": {
   "greetings|הלו": {
@@ -1634,7 +3434,110 @@
   "relations|טען": "keep",
   "abstract|מתכוון": {
    "swap": "מטרה"
-  }
+  },
+  "numbers|אַחַת־עֶשְׂרֵה": "keep",
+  "numbers|שְׁתֵּים־עֶשְׂרֵה": "keep",
+  "numbers|שְׁלוֹשׁ עֶשְׂרֵה": "keep",
+  "numbers|אַרְבַּע־עֶשְׂרֵה": "keep",
+  "numbers|חֲמֵשׁ־עֶשְׂרֵה": "keep",
+  "numbers|שֵׁשׁ עֶשְׂרֵה": "keep",
+  "numbers|שְׁבַע־עֶשְׂרֵה": "keep",
+  "numbers|שְׁמוֹנֶה־עֶשְׂרֵה": "keep",
+  "numbers|תְּשַׁע־עֶשְׂרֵה": "keep",
+  "numbers|אֶלֶף": "keep",
+  "greetings|לְהִתְרָאוֹת": "keep",
+  "greetings|בֹּקֶר טוֹב": "keep",
+  "greetings|לַיְלָה טוֹב": "keep",
+  "greetings|ברוך הבא": "keep",
+  "people|אֵם": "keep",
+  "body|עַיִן": "keep",
+  "body|אוזן": "keep",
+  "body|אַף": "keep",
+  "body|שֵׁן": "keep",
+  "body|רֶגֶל": "keep",
+  "body|קיבה \\ קֵבָה": {
+   "swap": "בטן"
+  },
+  "body|צַוָּאר": "keep",
+  "food|לֶחֶם": "keep",
+  "food|בָּשָׂר": "keep",
+  "food|יֶרֶק": "drop",
+  "food|יין \\ יַיִן": {
+   "swap": "יין"
+  },
+  "food|תַּפּוּחַ אֲדָמָה": "keep",
+  "home|חַלּוֹן": "keep",
+  "time|קַיִץ": "keep",
+  "town|בֵּית חוֹלִים": "keep",
+  "town|נָהָר": "keep",
+  "town|כַּרְטִיס": "keep",
+  "town|מָלוֹן": "keep",
+  "work|אִכָּר": "drop",
+  "work|בּוֹס": "keep",
+  "weather|שֶׁלֶג": "keep",
+  "weather|אֶבֶן": "keep",
+  "weather|כּוֹכָב": "keep",
+  "weather|ציפור \\ צִפּוֹר": {
+   "swap": "ציפור"
+  },
+  "clothes|חולצה \\ חֻלְצָה": {
+   "swap": "חולצה"
+  },
+  "clothes|כּוֹבַע": "keep",
+  "clothes|מְעִיל": "keep",
+  "clothes|יָקָר": "keep",
+  "clothes|כֻּתְנָה": "keep",
+  "clothes|עוֹר": "keep",
+  "health|כְּאֵב": "keep",
+  "health|תְּרוּפָה": "keep",
+  "health|עָצוּב": "keep",
+  "health|מֵת": "keep",
+  "travel|נְמַל תְּעוּפָה": {
+   "swap": "שדה תעופה"
+  },
+  "travel|דַּרְכּוֹן": "keep",
+  "travel|גְּבוּל": "keep",
+  "society|נָשִׂיא": "keep",
+  "society|שָׁלוֹם": "keep",
+  "society|אֶזרָח": "keep",
+  "society|פֶּשַׁע": "keep",
+  "society|כֹּמֶר": {
+   "swap": "שר"
+  },
+  "economy|כַּלְכָּלָה": "keep",
+  "economy|חוֹב": "keep",
+  "economy|עוני \\ עֹנִי \\ עֳנִי": {
+   "swap": "עוני"
+  },
+  "economy|תַּעֲשִׂיָּה": "keep",
+  "science|מַדָּע": "keep",
+  "science|מִרְשֶׁתֶת": {
+   "swap": "אינטרנט"
+  },
+  "science|פִֿיזִיקָה": "keep",
+  "science|מַחֲלָה": "keep",
+  "culture|שִׁיר": "keep",
+  "culture|מסורת \\ מָסֹרֶת": {
+   "swap": "מסורת"
+  },
+  "culture|עִיתּוֹן": "keep",
+  "culture|כּוֹתֵב": {
+   "swap": "סופר"
+  },
+  "culture|ספרייה \\ סִפְרִיָּה": {
+   "swap": "ספרייה"
+  },
+  "mind|פִּקְפֵּק": "keep",
+  "mind|סיבה \\ סִבָּה": {
+   "swap": "סיבה"
+  },
+  "mind|הִסְבִּיר": "keep",
+  "environment|סְבִיבָה": "keep",
+  "environment|אַקְלִים": "keep",
+  "environment|מִין": "keep",
+  "environment|מַבּוּל": "drop",
+  "environment|הִקְטִין": "keep",
+  "relations|שִׁכְנֵעַ": "keep"
  },
  "ha": {
   "people|ya": {
@@ -1686,7 +3589,69 @@
   "abstract|nufi": {
    "swap": "manufa"
   },
-  "abstract|sakamako": "keep"
+  "abstract|sakamako": "keep",
+  "numbers|sifiri": "keep",
+  "greetings|ina kwana": "keep",
+  "people|tajina": {
+   "swap": "ɗan’uwa"
+  },
+  "people|'yáa": "drop",
+  "people|matar aure": "drop",
+  "food|rúwáa": {
+   "swap": "ruwa"
+  },
+  "food|sháa": {
+   "swap": "sha"
+  },
+  "home|daɓe": "drop",
+  "home|gidā": "drop",
+  "time|alkarfa": "drop",
+  "colours|ƙaida": {
+   "swap": "kyakkyawa"
+  },
+  "colours|zazzafa": "drop",
+  "verbs|jée": {
+   "swap": "tafi"
+  },
+  "verbs|sáyóó": {
+   "swap": "saya"
+  },
+  "town|makar̃antā": {
+   "swap": "makaranta"
+  },
+  "town|níisá": {
+   "swap": "nesa"
+  },
+  "work|mazani": {
+   "swap": "alƙalami"
+  },
+  "work|wàsīƙā̀": "drop",
+  "weather|zuffa": {
+   "swap": "yanayi"
+  },
+  "clothes|darishi": {
+   "swap": "riga"
+  },
+  "clothes|audùgā": {
+   "swap": "auduga"
+  },
+  "health|tagagata": {
+   "swap": "damu"
+  },
+  "travel|filin jirgin sama": "keep",
+  "travel|kwanke": {
+   "swap": "dawo"
+  },
+  "travel|tsahirta": {
+   "swap": "jira"
+  },
+  "society|'yanci": "keep",
+  "society|alƙali": "keep",
+  "society|minista": "keep",
+  "science|yanar gizo": "keep",
+  "mind|naƙalta": {
+   "swap": "bayyana"
+  }
  },
  "tr": {
   "numbers|birisi": {
@@ -1733,7 +3698,39 @@
    "swap": "gerçek"
   },
   "mind|çözmek": "keep",
-  "environment|azaltmak": "keep"
+  "environment|azaltmak": "keep",
+  "numbers|on bir": "keep",
+  "numbers|on iki": "keep",
+  "numbers|on üç": "keep",
+  "numbers|on dört": "keep",
+  "numbers|on beş": "keep",
+  "numbers|on altı": "keep",
+  "numbers|on yedi": "keep",
+  "numbers|on sekiz": "keep",
+  "greetings|efendim?": {
+   "swap": "affedersiniz"
+  },
+  "greetings|iyi geceler": "keep",
+  "people|ebeveyn": "keep",
+  "people|amca": "keep",
+  "body|ağız": "keep",
+  "verbs|sahip olmak": "keep",
+  "town|köy": "keep",
+  "clothes|pamuk": "keep",
+  "society|kral": "keep",
+  "economy|fakirlik": "keep",
+  "economy|kazanç": {
+   "swap": "kâr"
+  },
+  "science|keşfetmek": "keep",
+  "culture|şarkı söylemek": "keep",
+  "environment|kirlilik": "keep",
+  "environment|yok etmek": "keep",
+  "relations|ikna etmek": "keep",
+  "relations|reddetmek": "keep",
+  "abstract|hüviyyet": {
+   "swap": "kimlik"
+  }
  },
  "az": {
   "greetings|yox": "keep",
@@ -1762,7 +3759,39 @@
   "abstract|əlaqə": {
    "swap": "münasibət"
   },
-  "abstract|nəzər": "drop"
+  "abstract|nəzər": "drop",
+  "numbers|on bir": "keep",
+  "numbers|on iki": "keep",
+  "numbers|on üç": "keep",
+  "numbers|on dörd": "keep",
+  "numbers|on beş": "keep",
+  "numbers|on altı": "keep",
+  "numbers|on yeddi": "keep",
+  "numbers|on səkkiz": "keep",
+  "numbers|on doqquz": "keep",
+  "greetings|sabahın xeyir": "keep",
+  "greetings|gecən xeyrə qalsın": "keep",
+  "people|nənə": "keep",
+  "people|valideyn": "keep",
+  "people|xala": "keep",
+  "body|barmaq": "keep",
+  "work|hərf": "keep",
+  "weather|bulud": "keep",
+  "weather|ulduz": "keep",
+  "weather|inək": "keep",
+  "clothes|pambıq": "keep",
+  "society|nazir": "keep",
+  "science|mühərrik": "keep",
+  "science|kimya": "keep",
+  "science|fizika": "keep",
+  "culture|rəssamlıq": "keep",
+  "culture|rəssam": "keep",
+  "culture|şeir": "keep",
+  "mind|qərar vermək": "keep",
+  "environment|kirlənmə": "drop",
+  "environment|məhv etmək": "keep",
+  "environment|təkrar emal etmək": "keep",
+  "relations|kompromis": "keep"
  },
  "ky": {
   "greetings|келиңиз": {
@@ -1792,7 +3821,24 @@
   "mind|чыгаруу": {
    "swap": "чечүү"
   },
-  "abstract|мамиле": "keep"
+  "abstract|мамиле": "keep",
+  "numbers|он бир": "keep",
+  "numbers|он эки": "keep",
+  "numbers|он үч": "keep",
+  "numbers|он төрт": "keep",
+  "numbers|он беш": "keep",
+  "numbers|он алты": "keep",
+  "numbers|он жети": "keep",
+  "numbers|он сегиз": "keep",
+  "numbers|он тогуз": "keep",
+  "greetings|кош бол": "keep",
+  "greetings|кутмандуу таң": "keep",
+  "people|чоң ата": "keep",
+  "home|ванна бөлмөсү": "keep",
+  "time|эч качан": "keep",
+  "weather|талаа": "keep",
+  "health|жек көрүү": "keep",
+  "science|интернет": "keep"
  },
  "uz": {
   "food|may": {
@@ -1830,7 +3876,24 @@
   },
   "abstract|aloqa": {
    "swap": "munosabat"
-  }
+  },
+  "numbers|oʻn bir": "keep",
+  "numbers|oʻn ikki": "keep",
+  "numbers|oʻn uch": "keep",
+  "numbers|o‘n dört": "drop",
+  "numbers|oʻn besh": "keep",
+  "numbers|oʻn yetti": "keep",
+  "numbers|oʻn sakkiz": "keep",
+  "numbers|oʻn toʻqqiz": "keep",
+  "greetings|xayrli tong": "keep",
+  "greetings|xayrli tun": "keep",
+  "science|internet": "keep",
+  "culture|tarjima qilmoq": "keep",
+  "mind|qasd qilmoq": {
+   "swap": "qaror qilmoq"
+  },
+  "mind|hal etmoq": "keep",
+  "environment|resurs": "keep"
  },
  "fi": {
   "greetings|haluta": {
@@ -1918,7 +3981,26 @@
   "mind|päättää": "keep",
   "relations|kannattaa": {
    "swap": "tukea"
-  }
+  },
+  "greetings|hyvää yötä": "keep",
+  "people|täti": "keep",
+  "food|muna": "keep",
+  "food|hedelmä": "keep",
+  "home|puutarha": "keep",
+  "town|katu": "keep",
+  "town|kylä": "keep",
+  "work|karsina": "drop",
+  "weather|vuori": "keep",
+  "weather|tähti": "keep",
+  "health|vihata": "keep",
+  "travel|passi": "keep",
+  "travel|saapua": "keep",
+  "science|Internet": "keep",
+  "science|energia": "keep",
+  "culture|kirjasto": "keep",
+  "mind|epäillä": "keep",
+  "relations|antaa anteeksi": "keep",
+  "relations|viaton": "keep"
  },
  "hu": {
   "greetings|hogy": {
@@ -1995,7 +4077,47 @@
   "abstract|tudta": {
    "swap": "tudás"
   },
-  "abstract|gondolkodás": "drop"
+  "abstract|gondolkodás": "drop",
+  "greetings|jó reggelt": "keep",
+  "greetings|jó éjszakát": "keep",
+  "people|nagyanya": "keep",
+  "people|nagynéni": "keep",
+  "body|fül": "keep",
+  "body|hajszál": "drop",
+  "body|nyak": "keep",
+  "food|hús": "keep",
+  "food|burgonya": "keep",
+  "work|karám": "drop",
+  "weather|kő": "keep",
+  "clothes|gyapot": {
+   "swap": "pamut"
+  },
+  "travel|útlevél": "keep",
+  "society|lelkész": {
+   "swap": "miniszter"
+  },
+  "economy|költ": "keep",
+  "economy|tartozás": "keep",
+  "economy|gazdagság": "keep",
+  "economy|szorgalom": {
+   "swap": "iparág"
+  },
+  "science|kémia": "keep",
+  "science|fizika": "keep",
+  "culture|vers": "keep",
+  "culture|fordít": "keep",
+  "mind|felejt": "keep",
+  "mind|megold": "keep",
+  "environment|pollúció": {
+   "swap": "szennyezés"
+  },
+  "relations|érvel": "drop",
+  "relations|megbocsát": "keep",
+  "relations|rábeszél": "keep",
+  "relations|tisztelet": "keep",
+  "abstract|emlékezet": "keep",
+  "abstract|befolyás": "keep",
+  "abstract|előny": "keep"
  },
  "ka": {
   "people|ქალი": {
@@ -2018,7 +4140,64 @@
   "economy|მოგება": "keep",
   "science|მანქანა": "keep",
   "abstract|მიზანი": "keep",
-  "abstract|დამოკიდებულება": "keep"
+  "abstract|დამოკიდებულება": "keep",
+  "numbers|ცამეტი": "keep",
+  "numbers|ნული": "keep",
+  "greetings|დილა მშვიდობისა": "keep",
+  "greetings|ღამე ნებისა": "keep",
+  "greetings|კეთილი იყოს თქვენი მობრძანება": "keep",
+  "people|ბებია": "keep",
+  "people|პაპა": "keep",
+  "people|მშობელი": "keep",
+  "body|ყური": "keep",
+  "body|მკლავი": "keep",
+  "body|თითი": "keep",
+  "body|ძვალი": "keep",
+  "body|კისერი": "keep",
+  "food|კვერცხი": "keep",
+  "food|წვნიანი": "keep",
+  "food|მწყურვალი": "keep",
+  "home|კედელი": "keep",
+  "colours|ყვითელი": "keep",
+  "work|ფერმერი": "keep",
+  "work|გაკვეთილი": "keep",
+  "weather|ქვა": "keep",
+  "clothes|ბამბა": "keep",
+  "travel|ნავი": "keep",
+  "society|არჩევნები": "keep",
+  "society|თავისუფლება": "keep",
+  "society|სიმშვიდე": "drop",
+  "economy|სესხი": "keep",
+  "economy|ვალი": "keep",
+  "economy|სიღარიბე": "keep",
+  "economy|მრეწველობა": "keep",
+  "economy|მუშა": "keep",
+  "science|გაზომვა": "keep",
+  "science|ფიზიკა": "keep",
+  "culture|ლექსი": "keep",
+  "culture|ფესტივალი": "keep",
+  "culture|გაზეთი": "keep",
+  "culture|მწერალი": "keep",
+  "environment|კლიმატი": "keep",
+  "environment|ნახშირბადი": "keep",
+  "relations|კამათი": "keep",
+  "relations|პატიება": "keep",
+  "relations|ეჭვიანი": "keep",
+  "relations|კომპრომისი": "keep",
+  "relations|უარყოფს": "drop",
+  "relations|შეურაცხყოფა": "keep",
+  "abstract|მეხსიერება": "keep",
+  "abstract|განსხვავებულობა": {
+   "swap": "განსხვავება"
+  },
+  "abstract|იდენტურობა": {
+   "swap": "იდენტობა"
+  },
+  "formal|უარის თქმა": {
+   "swap": "გადადგომა"
+  },
+  "formal|ბოლო ვადა": "keep",
+  "formal|რეკომენდაციას აძლევს": "drop"
  },
  "cy": {
   "greetings|bore da": {
@@ -2045,7 +4224,33 @@
   "relations|trafod": "drop",
   "abstract|achos": "keep",
   "argument|profi": "keep",
-  "formal|gofyn": "keep"
+  "formal|gofyn": "keep",
+  "numbers|un ar ddeg": "keep",
+  "numbers|tri ar ddeg": "keep",
+  "numbers|deusaith": "drop",
+  "numbers|pymtheg": "keep",
+  "numbers|un ar bymtheg": "keep",
+  "numbers|dau ar bymtheg": "keep",
+  "numbers|pedwar ar bymtheg": "keep",
+  "greetings|nos da": "keep",
+  "people|modryb": "keep",
+  "food|wy": "keep",
+  "food|llysieuyn": "keep",
+  "food|taten": "keep",
+  "food|sychedig": "keep",
+  "weather|carreg": "keep",
+  "clothes|cotwm": "keep",
+  "travel|maes awyr": "keep",
+  "society|byddin": "keep",
+  "society|gweinidog": "keep",
+  "culture|arlunydd": "keep",
+  "culture|gŵyl": "keep",
+  "relations|perswadio": "keep",
+  "relations|diniwed": "keep",
+  "abstract|cydraddoldeb": "keep",
+  "abstract|mantais": "keep",
+  "argument|cyfiawnhau": "keep",
+  "formal|dyddiad cau": "keep"
  },
  "ga": {
   "numbers|ceann": {
@@ -2085,7 +4290,80 @@
   },
   "abstract|baint": {
    "swap": "caidreamh"
-  }
+  },
+  "numbers|aon déag": "keep",
+  "numbers|dó dhéag": "keep",
+  "numbers|trí déag": "keep",
+  "numbers|ceathair déag": "keep",
+  "numbers|cúig déag": "keep",
+  "numbers|sé déag": "keep",
+  "numbers|seacht déag": "keep",
+  "numbers|ocht déag": "keep",
+  "numbers|naoi déag": "keep",
+  "numbers|neamhní": {
+   "swap": "náid"
+  },
+  "greetings|ní hea.": {
+   "swap": "ní hea"
+  },
+  "greetings|tá brón orm": "keep",
+  "greetings|maidin mhaith": "keep",
+  "greetings|oíche mhaith": "keep",
+  "people|tuismitheoir": "keep",
+  "people|uncail": "keep",
+  "people|aintín": "keep",
+  "body|cnámh": "keep",
+  "food|ubh": "keep",
+  "food|anraith": "keep",
+  "food|eireog": {
+   "swap": "sicín"
+  },
+  "food|tartmhar": "drop",
+  "verbs|feic": "keep",
+  "work|feirmeoir": "keep",
+  "work|múin": "keep",
+  "work|ceacht": "keep",
+  "weather|cloch": "keep",
+  "clothes|cadás": "keep",
+  "clothes|leathar": "keep",
+  "society|uachtarán": "keep",
+  "society|rí": "keep",
+  "economy|tráchtáil": "keep",
+  "economy|sábháil": "keep",
+  "economy|fiacha": "keep",
+  "economy|oibrí": "keep",
+  "culture|ealaíontóir": "keep",
+  "culture|fleá": {
+   "swap": "féile"
+  },
+  "mind|aontaigh": "keep",
+  "mind|is cuimhin le": {
+   "swap": "cuimhnigh"
+  },
+  "mind|dearmad a dhéanamh de": "drop",
+  "mind|fuascail": {
+   "swap": "réitigh"
+  },
+  "mind|taibhsigh": "drop",
+  "environment|caomhnaigh": {
+   "swap": "cosain"
+  },
+  "environment|carbón": "keep",
+  "relations|áitigh": "drop",
+  "relations|maith do": "keep",
+  "relations|éadmhar": "keep",
+  "relations|cuir i bhfeidhm": {
+   "swap": "áitiú"
+  },
+  "relations|maslaigh": "keep",
+  "abstract|forás": {
+   "swap": "forbairt"
+  },
+  "abstract|cuimhne": "keep",
+  "abstract|mana": {
+   "swap": "dearcadh"
+  },
+  "abstract|ionannas": "drop"
  },
  "oc": {
   "work|caractèr": "drop",
@@ -2094,7 +4372,12 @@
   "society|poder": "keep",
   "environment|gardar": {
    "swap": "protegir"
-  }
+  },
+  "town|gleisa": {
+   "swap": "glèisa"
+  },
+  "mind|acordar": "drop",
+  "mind|resòlver": "keep"
  },
  "lt": {
   "people|pati": {
@@ -2118,7 +4401,39 @@
   "environment|gyventojai": "keep",
   "abstract|tikslas": "keep",
   "formal|patvirtinti": "keep",
-  "formal|atmesti": "keep"
+  "formal|atmesti": "keep",
+  "numbers|nulis": "keep",
+  "greetings|lãbas rýtas": "drop",
+  "body|kaulas": "keep",
+  "clothes|kurpė": "drop",
+  "clothes|vilnamedis": "drop",
+  "travel|bagažas": "keep",
+  "travel|svečias": "keep",
+  "society|kiemas": {
+   "swap": "teismas"
+  },
+  "economy|paskola": "keep",
+  "economy|skola": "keep",
+  "economy|skurdas": "keep",
+  "science|išgalvoti": "drop",
+  "science|chemija": "keep",
+  "science|fizika": "keep",
+  "mind|prieštarauti": "drop",
+  "environment|sausra": "keep",
+  "environment|potvynis": "keep",
+  "relations|derėtis": "keep",
+  "relations|kompromisas": "keep",
+  "relations|gi̇̀rti": {
+   "swap": "girti"
+  },
+  "abstract|lygybė": "keep",
+  "abstract|vystymasis": "keep",
+  "formal|atsistatydinti": "keep",
+  "formal|atidėlioti": {
+   "swap": "atidėti"
+  },
+  "formal|informuoti": "keep",
+  "formal|patarti": "drop"
  },
  "zh": {
   "greetings|是": {
@@ -2219,7 +4534,22 @@
   },
   "abstract|由": {
    "swap": "原因"
-  }
+  },
+  "numbers|十三": "keep",
+  "greetings|晚安": "keep",
+  "time|时钟": "keep",
+  "town|票": "keep",
+  "work|课业": {
+   "swap": "课"
+  },
+  "health|想吐": {
+   "swap": "生病"
+  },
+  "society|陆军": {
+   "swap": "军队"
+  },
+  "science|互联网": "keep",
+  "relations|有罪": "keep"
  },
  "yue": {
   "greetings|唔": {
@@ -2294,7 +4624,137 @@
   "abstract|所知": {
    "swap": "知識"
   },
-  "abstract|末": "drop"
+  "abstract|末": "drop",
+  "numbers|十一": "keep",
+  "greetings|多謝 /多谢": {
+   "swap": "多謝"
+  },
+  "people|母親 /母亲": {
+   "swap": "媽媽"
+  },
+  "people|爺爺 /爷爷": {
+   "swap": "爺爺"
+  },
+  "people|姑媽 /姑妈": "keep",
+  "food|鹽 /盐": "keep",
+  "food|葡萄酒": "keep",
+  "food|湯 /汤": {
+   "swap": "湯"
+  },
+  "food|蘋果 /苹果": {
+   "swap": "蘋果"
+  },
+  "food|雞 /鷄 /鸡": {
+   "swap": "雞"
+  },
+  "food|口渴": "keep",
+  "home|廚房 /厨房": {
+   "swap": "廚房"
+  },
+  "home|牆 /墙": {
+   "swap": "牆"
+  },
+  "home|鎖匙 /锁匙": {
+   "swap": "鎖匙"
+  },
+  "home|花園 /花园": {
+   "swap": "花園"
+  },
+  "time|明天": {
+   "swap": "聽日"
+  },
+  "colours|綠色 /绿色": {
+   "swap": "綠色"
+  },
+  "town|銀行 /银行": {
+   "swap": "銀行"
+  },
+  "town|橋 /桥": {
+   "swap": "橋"
+  },
+  "town|車 /车": {
+   "swap": "車"
+  },
+  "town|餐廳 /餐厅": {
+   "swap": "餐廳"
+  },
+  "work|學生 /学生": {
+   "swap": "學生"
+  },
+  "work|問題 /问题": {
+   "swap": "問題"
+  },
+  "weather|貓 /猫": {
+   "swap": "貓"
+  },
+  "weather|馬 /马": {
+   "swap": "馬"
+  },
+  "weather|天氣 /天气": {
+   "swap": "天氣"
+  },
+  "clothes|恤衫": "keep",
+  "clothes|棉絮": "drop",
+  "travel|飛機 /飞机": {
+   "swap": "飛機"
+  },
+  "travel|護照 /护照": {
+   "swap": "護照"
+  },
+  "society|選舉 /选举": {
+   "swap": "選舉"
+  },
+  "society|稅 /税": "keep",
+  "society|牧師 /牧师": {
+   "swap": "部長"
+  },
+  "economy|經濟 /经济": {
+   "swap": "經濟"
+  },
+  "economy|貧窮 /贫穷": "drop",
+  "economy|生長 /生长": {
+   "swap": "增長"
+  },
+  "science|互聯網 /互联网": "keep",
+  "science|機 /机": {
+   "swap": "機器"
+  },
+  "science|化學 /化学": {
+   "swap": "化學"
+  },
+  "science|電池 /电池": {
+   "swap": "細胞"
+  },
+  "culture|音樂 /音乐": {
+   "swap": "音樂"
+  },
+  "culture|語言 /语言": {
+   "swap": "語言"
+  },
+  "culture|報紙 /报纸": {
+   "swap": "報紙"
+  },
+  "culture|無線電 /無綫電 /无线电": {
+   "swap": "收音機"
+  },
+  "culture|圖書館 /图书馆": {
+   "swap": "圖書館"
+  },
+  "mind|問題 /问题": {
+   "swap": "問題"
+  },
+  "mind|解決 /解决": {
+   "swap": "解決"
+  },
+  "environment|環境 /环境": {
+   "swap": "環境"
+  },
+  "environment|碳": "keep",
+  "relations|呷醋": "keep",
+  "relations|妥協 /妥协": "keep",
+  "abstract|發展 /发展": {
+   "swap": "發展"
+  }
  },
  "my": {
   "greetings|မဟုတ်ပါဘူး": "keep",
@@ -2339,7 +4799,22 @@
   },
   "relations|ခါ": {
    "swap": "ငြင်း"
-  }
+  },
+  "numbers|ဆယ့်လေး": "keep",
+  "numbers|ဆယ့်ခြောက်": "keep",
+  "numbers|ဆယ့်ခုနစ်": "keep",
+  "numbers|ဆယ့်ကိုး": "keep",
+  "numbers|သုည": "keep",
+  "town|လက်မှတ်": "keep",
+  "travel|ဝန်စည်စလယ်": "keep",
+  "economy|ဆင်းရဲခြင်း": "keep",
+  "economy|ဓန": "drop",
+  "science|အင်တာနက်": "keep",
+  "science|ဓာတုဗေဒ": "keep",
+  "science|ရူပဗေဒ": "keep",
+  "environment|ညစ်ညမ်းမှု": "keep",
+  "environment|မိုးခေါင်ခြင်း": "keep",
+  "abstract|ညီမျှခြင်း": "drop"
  },
  "ja": {
   "numbers|この": {
@@ -2409,6 +4884,31 @@
   "relations|賛成": "drop",
   "abstract|裁判官": {
    "swap": "正義"
+  },
+  "numbers|七": "keep",
+  "numbers|十二": "keep",
+  "numbers|十三": "keep",
+  "numbers|十五": "keep",
+  "numbers|十八": "keep",
+  "numbers|二十": "keep",
+  "greetings|おやすみなさい": "keep",
+  "food|林檎": {
+   "swap": "リンゴ"
+  },
+  "food|じゃがいも": "keep",
+  "food|喉が渇いた": "keep",
+  "verbs|欲しい": "keep",
+  "work|農夫": {
+   "swap": "農家"
+  },
+  "health|ヤバい": {
+   "swap": "病気"
+  },
+  "travel|船": "keep",
+  "culture|テレビジョン": "drop",
+  "relations|妬ましい": "drop",
+  "relations|有罪の": {
+   "swap": "有罪"
   }
  },
  "ko": {
@@ -2470,7 +4970,93 @@
   "mind|무슨": {
    "swap": "확실한"
   },
-  "relations|점": "drop"
+  "relations|점": "drop",
+  "numbers|열하나": "keep",
+  "numbers|열둘": "keep",
+  "numbers|열셋": "keep",
+  "numbers|열다섯": "keep",
+  "numbers|열일곱": "keep",
+  "numbers|스물": "keep",
+  "numbers|백": "keep",
+  "greetings|안녕히 주무십시오": "keep",
+  "people|아들": "keep",
+  "people|딸": "keep",
+  "people|아기": "keep",
+  "people|소년": "keep",
+  "body|귀": "keep",
+  "body|팔": "keep",
+  "body|뼈": "keep",
+  "food|치즈": "keep",
+  "food|감자": "keep",
+  "food|닭": "keep",
+  "food|목마르다": "keep",
+  "home|의자": "keep",
+  "home|욕실": "keep",
+  "home|벽": "keep",
+  "home|바닥": "keep",
+  "home|지붕": "keep",
+  "home|열쇠": "keep",
+  "time|시계": "keep",
+  "colours|초록": "keep",
+  "colours|황색": "drop",
+  "colours|희다": {
+   "swap": "하얗다"
+  },
+  "verbs|듣다": "keep",
+  "town|교회": "keep",
+  "work|농부": "keep",
+  "work|가르치다": "keep",
+  "work|펜": "keep",
+  "work|대답": "keep",
+  "weather|구름": "keep",
+  "weather|숲": "keep",
+  "weather|암소": "drop",
+  "clothes|팔다": "keep",
+  "clothes|크기": "keep",
+  "clothes|선물": "keep",
+  "clothes|면화": "drop",
+  "clothes|가죽": "keep",
+  "health|아픔": "keep",
+  "health|슬프다": "keep",
+  "health|무서워하다": "keep",
+  "health|싫어하다": "keep",
+  "health|약하다": "keep",
+  "health|죽다": "keep",
+  "travel|평면": {
+   "swap": "비행기"
+  },
+  "society|범죄": "keep",
+  "society|파티": "drop",
+  "economy|벌다": "keep",
+  "economy|대부": "drop",
+  "economy|빚": "keep",
+  "economy|풍부하다": "drop",
+  "economy|가난": "keep",
+  "science|실험": "keep",
+  "science|기관": "drop",
+  "science|이론": "keep",
+  "science|질병": "keep",
+  "culture|회화": "drop",
+  "culture|화가": "keep",
+  "culture|저자": "drop",
+  "mind|의심하다": "keep",
+  "mind|진실": "keep",
+  "mind|동의(同意)하다": "drop",
+  "mind|기억하다": "keep",
+  "mind|해결하다": "keep",
+  "relations|논하다": {
+   "swap": "싸우다"
+  },
+  "relations|용서하다": "keep",
+  "relations|질투(嫉妬)하다": "drop",
+  "relations|받아들이다": "keep",
+  "relations|모욕하다": "keep",
+  "relations|유죄의": {
+   "swap": "유죄"
+  },
+  "abstract|목적": "keep",
+  "abstract|이점": "keep",
+  "abstract|관계": "keep"
  },
  "vi": {
   "numbers|cái": {
@@ -2561,7 +5147,89 @@
   "environment|sốt": "drop",
   "environment|giảm": "keep",
   "abstract|lợi": "drop",
-  "abstract|liên hệ": "drop"
+  "abstract|liên hệ": "drop",
+  "numbers|mười một": "keep",
+  "numbers|mười hai": "keep",
+  "numbers|mười ba": "keep",
+  "numbers|mười bốn": "keep",
+  "numbers|mười lăm": "keep",
+  "numbers|mười sáu": "keep",
+  "numbers|mười bảy": "keep",
+  "numbers|mười tám": "keep",
+  "greetings|xin lỗi": "keep",
+  "greetings|chào buổi sáng": "keep",
+  "greetings|ngủ ngon": "keep",
+  "people|phụ nữ": "keep",
+  "food|rượu vàng": {
+   "swap": "rượu"
+  },
+  "time|chiều tối": {
+   "swap": "tối"
+  },
+  "time|không bao giờ": "keep",
+  "time|đồng hồ": "keep",
+  "town|bệnh viện": "keep",
+  "town|nhà thờ": "keep",
+  "town|khách sạn": "keep",
+  "work|học sinh": "keep",
+  "work|tiến sĩ": {
+   "swap": "bác sĩ"
+  },
+  "work|nông dân": "keep",
+  "weather|Mặt Trời": "keep",
+  "clothes|da thuộc": "keep",
+  "health|đáng sợ": {
+   "swap": "sợ"
+  },
+  "travel|du lịch": "keep",
+  "travel|cuộc hành trình": "keep",
+  "travel|đất nước": "keep",
+  "society|tổng thống": "keep",
+  "society|sự bầu cử": "drop",
+  "society|hoà bình": "keep",
+  "society|công dân": "keep",
+  "society|tội ác": "keep",
+  "society|mục sư": "drop",
+  "economy|sự tiết kiệm": "drop",
+  "economy|sự vay": "drop",
+  "economy|sự nghèo nàn": "drop",
+  "economy|tài phúc": "drop",
+  "economy|sản xuất": "keep",
+  "science|khoa học": "keep",
+  "science|thí nghiệm": "keep",
+  "science|máy vi tính": "keep",
+  "science|năng lượng": "keep",
+  "science|động cơ": "keep",
+  "science|nghiên cứu": "keep",
+  "science|hóa học": "keep",
+  "science|vật lý học": "keep",
+  "science|phòng giam": "drop",
+  "culture|họa sĩ": "keep",
+  "culture|lịch sử": "keep",
+  "culture|ra đi ô truyền thanh": {
+   "swap": "đài"
+  },
+  "culture|nhà văn": "keep",
+  "mind|ý định": "drop",
+  "mind|vấn đề": "keep",
+  "mind|quan trọng": "keep",
+  "mind|chắc chắn": "keep",
+  "environment|môi trường": "keep",
+  "environment|sự ô nhiễm": "keep",
+  "environment|bảo vệ": "keep",
+  "environment|dân cư": "drop",
+  "relations|thoả hiệp": "keep",
+  "relations|có tội": "keep",
+  "abstract|tư pháp": "drop",
+  "abstract|trách nhiệm": "keep",
+  "abstract|sự phát triển": "keep",
+  "abstract|kinh nghiệm": "keep",
+  "abstract|tri thức": "keep",
+  "abstract|trí nhớ": "keep",
+  "abstract|mục tiêu": "drop",
+  "abstract|hiệu ứng": "drop",
+  "abstract|ảnh hưởng": "keep",
+  "abstract|tính đồng nhất": "drop"
  },
  "th": {
   "numbers|หก": "keep",
@@ -2632,7 +5300,58 @@
   "formal|บอก": {
    "swap": "แจ้ง"
   },
-  "formal|ขอ": "keep"
+  "formal|ขอ": "keep",
+  "numbers|สิบเอ็ด": "keep",
+  "numbers|สิบสี่": "keep",
+  "numbers|สิบห้า": "keep",
+  "numbers|สิบหก": "keep",
+  "numbers|สิบเจ็ด": "keep",
+  "numbers|สิบเก้า": "keep",
+  "people|ลูกสาว": "keep",
+  "food|แอปเปิล": "keep",
+  "food|มันฝรั่ง": "keep",
+  "town|หมู่บ้าน": "keep",
+  "town|ร้านอาหาร": "keep",
+  "work|กสิกร": "drop",
+  "clothes|แต่งตัว": "drop",
+  "clothes|เสื้อนอก": {
+   "swap": "เสื้อกันหนาว"
+  },
+  "clothes|ต้นฝ้าย": "drop",
+  "health|แข็งแรง": "keep",
+  "health|ความเจ็บ": "drop",
+  "health|ขำ": "drop",
+  "travel|สัมภาระ": "keep",
+  "society|การเลือกตั้ง": "keep",
+  "society|อิสรภาพ": {
+   "swap": "เสรีภาพ"
+  },
+  "society|อาชญากรรม": "keep",
+  "economy|เงินกู้": "keep",
+  "economy|หนี้": "keep",
+  "economy|ความจน": "keep",
+  "economy|อุตสาหกรรม": "keep",
+  "economy|คนงาน": "keep",
+  "science|อินเทอร์เน็ต": "keep",
+  "science|ฟิสิกส์": "keep",
+  "culture|หนังสือพิมพ์": "keep",
+  "culture|นักเขียน": "keep",
+  "culture|ห้องสมุด": "keep",
+  "mind|เป็นไปได้": "keep",
+  "environment|สภาพแวดล้อม": "keep",
+  "environment|คาร์บอน": "keep",
+  "environment|ประชากร": "keep",
+  "relations|ทรยศ": "keep",
+  "relations|ดูถูก": "keep",
+  "relations|มีความผิด": "keep",
+  "relations|บริสุทธิ์": "keep",
+  "abstract|ความรับผิดชอบ": "keep",
+  "abstract|การพัฒนา": "keep",
+  "abstract|วัตถุประสงค์": "keep",
+  "abstract|ความต่าง": "keep",
+  "abstract|สัมพันธไมตรี": "drop",
+  "abstract|เอกลักษณ์": "keep",
+  "formal|เส้นตาย": "keep"
  },
  "id": {
   "greetings|bukan": {
@@ -2689,7 +5408,31 @@
   },
   "abstract|mengakibatkan": {
    "swap": "efek"
-  }
+  },
+  "numbers|dua belas": "keep",
+  "numbers|tiga belas": "keep",
+  "numbers|empat belas": "keep",
+  "numbers|lima belas": "keep",
+  "numbers|enam belas": "keep",
+  "numbers|tujuh belas": "keep",
+  "numbers|delapan belas": "keep",
+  "numbers|sembilan belas": "keep",
+  "numbers|dua puluh": "keep",
+  "greetings|selamat tinggal": "keep",
+  "greetings|selamat malam": "keep",
+  "greetings|selamat datang": "keep",
+  "food|sup": "keep",
+  "time|tidak pernah": "keep",
+  "time|musim panas": "keep",
+  "time|musim dingin": "keep",
+  "town|rumah sakit": "keep",
+  "work|bos": "keep",
+  "clothes|mantel": "keep",
+  "clothes|kapas": "drop",
+  "society|menteri": "keep",
+  "relations|membantahkan": "drop",
+  "relations|memaafkan": "keep",
+  "abstract|tanggung jawab": "keep"
  },
  "jv": {
   "greetings|kepareng": {
@@ -2720,7 +5463,41 @@
    "swap": "katentreman"
   },
   "society|nagara": "drop",
-  "society|menang": "drop"
+  "society|menang": "drop",
+  "numbers|ꦭꦶꦩ": "keep",
+  "numbers|ꦮꦺꦴꦭꦸ": "keep",
+  "greetings|sugeng dalu": "keep",
+  "greetings|sugeng rawuh": "keep",
+  "people|anak wadon": "keep",
+  "people|Eyang Putri": "keep",
+  "people|ꦮꦺꦴꦁ": "drop",
+  "food|ꦲꦸꦪꦃ": "keep",
+  "time|ꦢꦶꦤꦲꦶꦏꦶ": {
+   "swap": "dina iki"
+  },
+  "time|mangsa panas": "keep",
+  "time|mangsa adhem": "keep",
+  "town|ꦏꦸꦛ": {
+   "swap": "kutha"
+  },
+  "town|désa": {
+   "swap": "desa"
+  },
+  "town|ꦱꦼꦏꦺꦴꦭꦃ": "keep",
+  "town|omah sakit": "drop",
+  "town|ꦒꦿꦺꦗ": "keep",
+  "work|mulang muruk": "drop",
+  "weather|ꦱꦽꦔꦺꦔꦺ": {
+   "swap": "srengenge"
+  },
+  "weather|ꦊꦩ꧀ꦧꦸ": {
+   "swap": "sapi"
+  },
+  "travel|ꦥꦥꦤꦔ꧀ꦒꦼꦒꦤ": "drop",
+  "travel|ꦊꦧꦸꦥꦠꦿ": {
+   "swap": "paspor"
+  },
+  "culture|ꦧꦱ": "keep"
  },
  "tl": {
   "numbers|wala": {
@@ -2760,7 +5537,25 @@
    "swap": "kaalaman"
   },
   "abstract|relasyon": "keep",
-  "abstract|pag-uugali": "drop"
+  "abstract|pag-uugali": "drop",
+  "numbers|labintatlo": "keep",
+  "numbers|labingwalo": "keep",
+  "numbers|labinsiyam": "keep",
+  "greetings|magandang umaga": "keep",
+  "clothes|kamiseta": "keep",
+  "clothes|magbili": "keep",
+  "clothes|katad": "keep",
+  "society|kataluna": "drop",
+  "science|tuklas": "drop",
+  "science|Internet": "keep",
+  "science|saliksik": "drop",
+  "science|kimika": "keep",
+  "culture|dalubsining": "drop",
+  "environment|paliikot": "drop",
+  "environment|karbono": "keep",
+  "environment|maliwin": {
+   "swap": "bawasan"
+  }
  },
  "mn": {
   "people|эм": {
@@ -2804,7 +5599,35 @@
    "swap": "санагдах"
   },
   "abstract|нөлөө": "keep",
-  "abstract|тус": "drop"
+  "abstract|тус": "drop",
+  "numbers|арван нэг": "keep",
+  "numbers|арван хоёр": "keep",
+  "numbers|арван гурав": "keep",
+  "numbers|арван дөрөв": "keep",
+  "numbers|арван тав": "keep",
+  "numbers|арван зургаа": "keep",
+  "numbers|арван долоо": "keep",
+  "numbers|арван найм": "keep",
+  "numbers|арван ес": "keep",
+  "greetings|сайн уу?": "keep",
+  "greetings|өглөөний мэнд": "keep",
+  "greetings|тавтай морилогтун": "keep",
+  "people|авга ах": "keep",
+  "home|галын өрөө": {
+   "swap": "гал тогоо"
+  },
+  "home|угаалгын өрөө": "keep",
+  "time|хэзээ ч үгүй": "keep",
+  "clothes|хямд төсөр": {
+   "swap": "хямд"
+  },
+  "society|гэмт хэрэг": "keep",
+  "science|шинжлэх ухаан": "keep",
+  "science|интернэт": "keep",
+  "culture|уран зураг": "keep",
+  "culture|номын сан": "keep",
+  "environment|уур амьсгал": "keep",
+  "abstract|тэгш байдал": "keep"
  },
  "sw": {
   "numbers|pili": {
@@ -2830,7 +5653,26 @@
   },
   "abstract|ajili": {
    "swap": "sababu"
-  }
+  },
+  "numbers|kumi na nne": "keep",
+  "numbers|kumi na sita": "keep",
+  "numbers|kumi na saba": "keep",
+  "numbers|kumi na tisa": "keep",
+  "body|mfupa": "keep",
+  "work|Ayubu": "drop",
+  "clothes|gali": {
+   "swap": "ghali"
+  },
+  "clothes|pamba": "keep",
+  "travel|uwanja wa ndege": "keep",
+  "society|-piga kura": {
+   "swap": "kura"
+  },
+  "environment|-haribu": {
+   "swap": "kuharibu"
+  },
+  "environment|endelevu": "keep",
+  "relations|kusaliti": "keep"
  },
  "zu": {
   "people|-khulu": {
@@ -2842,7 +5684,22 @@
   "science|isibalo": {
    "swap": "inombolo"
   },
-  "argument|kanti": "drop"
+  "argument|kanti": "drop",
+  "numbers|amashumi amabili": "keep",
+  "greetings|hamba kahle": "keep",
+  "greetings|lala kahle": "keep",
+  "people|umama class 1a/2a": {
+   "swap": "umama"
+  },
+  "people|ubaba class 1a/2a": {
+   "swap": "ubaba"
+  },
+  "home|indlu yokugezela": "keep",
+  "weather|ulwandle class 11/10": {
+   "swap": "ulwandle"
+  },
+  "travel|inkundla yezindiza": "drop",
+  "mind|-qonda": "keep"
  },
  "xh": {
   "people|-khulu": {
@@ -2858,7 +5715,10 @@
    "swap": "imarike"
   },
   "society|uxolo": "keep",
-  "environment|ubutyebi": "drop"
+  "environment|ubutyebi": "drop",
+  "greetings|hamba kahle": {
+   "swap": "sala kakuhle"
+  }
  },
  "lg": {
   "work|ssebo": "drop",
@@ -2872,6 +5732,94 @@
   },
   "abstract|ensonga": {
    "swap": "ekigendererwa"
-  }
+  },
+  "greetings|kusanyusa": {
+   "swap": "mwattu"
+  },
+  "greetings|wasuze otyanno?": "keep",
+  "people|jjajja omukazi": "keep",
+  "people|jjajja omusajja": "keep",
+  "people|muzadde": "keep",
+  "food|muceere": "keep",
+  "food|mmunyu": {
+   "swap": "omunnyo"
+  },
+  "home|ddirisa": "keep",
+  "home|mwaliiro": "keep",
+  "time|butadayo": "drop",
+  "time|kukeera": {
+   "swap": "nga bukyali"
+  },
+  "time|kukeerewa": {
+   "swap": "kikeerezi"
+  },
+  "verbs|kubikkula": {
+   "swap": "okuggulawo"
+  },
+  "town|duuka": "keep",
+  "town|kutendeka": "drop",
+  "town|musirikale": {
+   "swap": "poliisi"
+  },
+  "weather|eggulu": "keep",
+  "weather|muti": "keep",
+  "weather|mmunyeenye": "keep",
+  "clothes|kutunda": "keep",
+  "clothes|kugezaako": "keep",
+  "clothes|ddiba": "keep",
+  "health|kulwaala": {
+   "swap": "mulwadde"
+  },
+  "health|kukoowa": "keep",
+  "health|kwesiim": {
+   "swap": "musanyufu"
+  },
+  "health|munakuwavu": "keep",
+  "health|kwagalana": {
+   "swap": "kwagala"
+  },
+  "health|kukyaawa": {
+   "swap": "kukyawa"
+  },
+  "health|kuseka": "keep",
+  "health|kusuubira": "keep",
+  "health|bunafu": "drop",
+  "health|kuwummula": "keep",
+  "travel|kusiyagguka": {
+   "swap": "okutambula"
+  },
+  "travel|kulaaza": {
+   "swap": "okulinda"
+  },
+  "economy|kusuubula": "keep",
+  "economy|kulokola": {
+   "swap": "okutereka"
+  },
+  "economy|bbanja": "keep",
+  "economy|mwaavu": "drop",
+  "economy|bwaavu": "drop",
+  "science|kuyiiya": "keep",
+  "culture|bozzi": "drop",
+  "culture|olupapula lwa mawulire": "keep",
+  "mind|kubusabusa": "keep",
+  "mind|kugalamira": {
+   "swap": "okulimba"
+  },
+  "mind|kukkaanya": "keep",
+  "mind|kwelabira": "drop",
+  "environment|bikyafu": "drop",
+  "environment|kusanyaawo": {
+   "swap": "kwonoona"
+  },
+  "relations|kujojolikana": {
+   "swap": "okukaayana"
+  },
+  "relations|kusonyiwa": "keep",
+  "relations|kwesiga": "keep",
+  "relations|kuteesa": "keep",
+  "relations|kunenya": "keep",
+  "relations|buwagizi": "drop",
+  "abstract|mwenkano": "drop",
+  "abstract|kujukira": "drop"
  }
 }

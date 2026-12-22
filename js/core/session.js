@@ -38,7 +38,7 @@ export function currentUnit(state, course) {
 
 const poolCache = new WeakMap();
 /** A card whose sentence has left the course (replaced or held back for examinations) can no longer be asked: it is not due. Only a fully loaded course can tell. */
-function outOfCourse(course, id) {
+export function outOfCourse(course, id) {
   const [, kind, ...rest] = id.split('|'), ref = rest.join('|');
   if (kind === 'v') return !course.byVocabId[ref];
   if (kind !== 's') return false;

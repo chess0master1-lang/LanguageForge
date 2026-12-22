@@ -36,3 +36,8 @@ test('foreign names and abbreviations stay in Latin letters; meanings are whole 
   const sr = await P.ensureCourse('sr'), wrong = /Meaning: (girl|evening|month|finger|big|man|please|welcome)$/;
   for (let k = 0; k < 60; k++) for (const x of cyrillicSession(sr, k % 6)) { const s = x.sub || ''; assert.equal((s.match(/\(/g) || []).length, (s.match(/\)/g) || []).length, s); if (wrong.test(s)) assert.ok(!['treba', 'jesen', 'datum', 'opipati', 'bre', 'svideti', 'primiti'].includes(x.answer[0]), `${x.answer[0]} ${s}`); }
 });
+
+test('names before numerals and beside foreign names are converted; dj and missing marks go together', () => {
+  for (const [a, b] of [['kralj Luj XVI', 'краљ Луј XVI'], ['Apolo X', 'Аполо X'], ['U New Yorku je hladno.', 'У New Yorku је хладно.'], ['Gospodin Wilson je ovde.', 'Господин Wilson је овде.']]) assert.equal(cyrillicOf(a), b);
+  const g = (a, t) => smartGrade(t, { strict: 'letters', answer: [a], mode: 'target' }, { script: 'latin' }).verdict; assert.equal(g('rođače', 'rodjace'), 'accent'); assert.equal(g('Dođi u kuću.', 'dodji u kucu'), 'accent'); assert.equal(g('rođače', 'rodjaće'), 'wrong');
+});

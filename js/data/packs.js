@@ -297,7 +297,8 @@ export function patternIntro(course, p, n, facts, part = 'Patterns') {
   return { id: `${part.toLowerCase()}-intro-${p.id}-${n}`, u: n, level: p.level, intro: true, title: `${part === 'Everyday' ? 'Situation' : 'Pattern'}: ${p.name}`, summary: p.about.split('. ')[0] + '.', body, examples: rows.map(r => [r[1], r[2][0]]),
     drills: rows.slice(0, 2).map(r => ({ p: `Say it in ${course.name}: ${r[2][0]}`, a: [r[1], ...(r[5] || [])], x: r[1] })) };
 }
-export function topicIntro(course, t, n, facts) {
+export function topicIntro(course, topic, n, facts) {
+  const t = { ...topic, words: topic.words.filter(w => !w.x) };
   const nouns = t.words.filter(w => /noun/.test(w.pos || '')).length, verbs = t.words.filter(w => /verb/.test(w.pos || '')).length;
   const labels = verbs > nouns ? ['Person marking on the verb', 'Pronoun subjects', 'Tense/aspect affixes'] : ['Grammatical genders', 'Plural marking', 'Definite article', 'Indefinite article'];
   const ex = t.words.filter(w => w.ex).slice(0, 3);
@@ -357,11 +358,12 @@ export async function loadGenerated(kind, id) {
 export function topicUnits(data, base) {
   const units = [], vocab = []; let at = 0;   // `x`: a wrong word taken out, `r`: replaced (scripts/curriculum/fix_topics.mjs); the others keep their numbers
   (data?.units || []).forEach((t, i) => {
+    let place = 0;   // the lesson a word belongs to must not change when another word is taken out
     const n = base + i + 1;
     units.push({ n, level: t.level, section: t.level, part: 'Topics', k: i + 1, size: t.words.filter(w => !w.x).length, corpus: true, generated: true, topic: t.id,
       title: `Topics ${t.level} · ${t.title}`, goal: `Learn ${t.words.filter(w => !w.x).length} words for “${t.title.toLowerCase()}”. (Built from the course dictionary — Wiktionary translation tables and core-word meanings — with real example sentences where the sentence packs have one.)`,
       can: ['Recognise each word', 'Recall and write it', 'Use it in a sentence'] });
-    for (const w of t.words) if (w.x) at++; else vocab.push({ id: `tp${t.id}${at++}${w.r ? 'r' : ''}`, t: w.t, g: w.g, pos: w.pos || 'word', cat: `topics ${t.level}`, u: n, lvl: t.level, ex: w.ex || null, src: 'Wiktionary (CC BY-SA)', ...(w.tr ? { tr: w.tr } : {}) });
+    for (const w of t.words) if (w.x) { at++; place++; } else vocab.push({ at: place++, id: `tp${t.id}${at++}${w.r ? 'r' : ''}`, t: w.t, g: w.g, pos: w.pos || 'word', cat: `topics ${t.level}`, u: n, lvl: t.level, ex: w.ex || null, src: 'Wiktionary (CC BY-SA)', ...(w.tr ? { tr: w.tr } : {}) });
   });
   return { units, vocab };
 }

@@ -76,8 +76,8 @@ test('learners keep their place: sentences and passages stay in the lesson they 
   for (const [n, vs] of Object.entries(byUnit)) {
     const u = c.units.find(x => x.n === +n), ls = LE.unitLessons(c, u).filter(l => l.kind === 'learn'), st = defaultState(); ensureCourse(st, 'sw');
     assert.equal(u.size, c.vocab.filter(v => v.u === u.n).length, `unit ${n}: size`); assert.ok(!/\d+ (real )?sentences/.test(u.goal) || u.goal.includes(`${u.size} `), u.goal);
-    const got = ls.flatMap(l => LE.buildUnitLesson(st, c, l.id, {}).blocks.find(b => b.id === 'new').intro.items.map(v => [l.k, v])); assert.equal(got.length, vs.length, `unit ${n}: every sentence has a lesson`);
-    for (const [k, v] of got) assert.equal(k, Math.floor(v.at / 5) + 1, `unit ${n}: ${v.id}`);
+    const got = ls.flatMap(l => LE.buildUnitLesson(st, c, l.id, {}).blocks.find(b => b.id === 'new').intro.items.map(v => [l.k, v])); assert.equal(got.length, vs.length, `unit ${n}: every sentence and topic word has a lesson`);
+    for (const [k, v] of got) assert.equal(k, Math.floor(v.at / (v.sentence ? 5 : LE.LEARN_WORDS)) + 1, `unit ${n}: ${v.id}`);
   }
   const t = c.comprehension.find(t => t.nth === 2 && !c.comprehension.some(x => x.u === t.u && x.nth === 1)); assert.ok(t, 'a unit that lost its first passage');
   const l = LE.unitLessons(c, c.units.find(u => u.n === t.u)).filter(l => l.kind === 'read'); assert.equal(l[0].id, `${t.u}.read.2`); assert.match(JSON.stringify(LE.buildUnitLesson(defaultState(), c, l[0].id, {}).blocks[0].title), new RegExp(t.title.slice(0, 8)));

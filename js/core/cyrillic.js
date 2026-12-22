@@ -7,12 +7,12 @@ const PAIRS = new Map([['lj', 'љ'], ['nj', 'њ'], ['dž', 'џ'], ...[...'abvgd�
 // d + ž and n + j meet at a seam and stay two letters: nadživeti надживети, injekcija инјекција
 const SEAM = /^(?:(?:naj)?(?:nad|od|pod|pred)(?=ž)|in(?=j)|kon(?=ju[gnk])|van(?=j)|tan(?=jug))/i;
 // Names, abbreviations and quotations that Serbian texts in Cyrillic leave in Latin letters (seen so in the original texts of the course)
-const LATIN = /\b(?:Cirque du Soleil|Shark Tank|Homo [Ee]rectus|Homo sapiens|civis|civilis|civitas|rachis|cella|Panthera|lingua francas?|Cinque Terre|Geospiza \p{L}+|Hesperonychus|elizabethae|Medecines Sans Frontier|Onion|Modern Education|Gripen|WiFi|Google|El Sol|Republica Dominicana|Tratado de las Indias|Ronald Reagan UCLA|AstroNet Radio|HK Management Inc|TogiNet|CafeNet|Metro(?:Plus|Rail)|bien élevé|DVD|MRT|NMR|REM|APS|UTC|PTWC|QVC|PBS|WNED|CCTV|RSPCA|ABC|ACTA|ACMA|CFTA|AUD|FTIR|BDP|EVA|XDR-TB|TB|ADT|FAA|FBI|JAS|NSA|USAF|HJR|GMT|FATA|NHK|UBO|OHA|AOL|ISIS|COVID|NPWS|NSW|UCLA|ASUS|PNG|CEP|USOC|MINAE|FRF|GBP|GPS|VPN|IP|PSTN|NPK|LATAM|PALM|NextGen|pH|mph|km|cm|mm|Ghz|Mbit)(?!\p{L})/gu;
+const LATIN = /\b(?:Cirque du Soleil|Raju Xandelval|Shark Tank|Homo [Ee]rectus|Homo sapiens|civis|civilis|civitas|rachis|cella|Panthera|lingua francas?|Cinque Terre|Geospiza \p{L}+|Hesperonychus|elizabethae|Medecines Sans Frontier|Onion|Modern Education|Gripen|WiFi|Google|El Sol|Republica Dominicana|Tratado de las Indias|Ronald Reagan UCLA|AstroNet Radio|HK Management Inc|TogiNet|CafeNet|Metro(?:Plus|Rail)|bien élevé|DVD|MRT|NMR|REM|APS|UTC|PTWC|QVC|PBS|WNED|CCTV|RSPCA|ABC|ACTA|ACMA|CFTA|AUD|FTIR|BDP|EVA|XDR-TB|TB|ADT|FAA|FBI|JAS|NSA|USAF|HJR|GMT|FATA|NHK|UBO|OHA|AOL|ISIS|COVID|NPWS|NSW|UCLA|ASUS|PNG|CEP|USOC|MINAE|FRF|GBP|GPS|VPN|IP|PSTN|NPK|LATAM|PALM|NextGen|pH|mph|km|cm|mm|Ghz|Mbit)(?!\p{L})/gu;
 const SPELLED = { PECTOPAH: 'РЕСТОРАН', DODJITEOPETUNEDELJU: 'ДОЂИТЕОПЕТУНЕДЕЉУ' };   // words the texts are about: a sign in Cyrillic capitals, a line typed without đ
 /** Serbian in Latin letters → Cyrillic. Foreign names and abbreviations stay in Latin letters. */
 export function cyrillicOf(s) {
   const keep = [], text = String(s ?? '').normalize('NFC'), hold = w => { keep.push(w); return `\uE000${keep.length - 1}\uE001`; };
-  return text.replace(LATIN, hold).replace(/\p{Lu}[\p{L}]*(?: \p{Lu}\p{L}*)+/gu, w => (/[wxyq]/i.test(w) ? hold(w) : w)).replace(/\p{L}+/gu, w => {
+  return text.replace(LATIN, hold).replace(/\p{L}+/gu, w => {
     if (SPELLED[w]) return SPELLED[w];
     if (/[wxyq]/i.test(w) || /^(?=[IVXLCDM]{2,}$)/.test(w)) return w;   // foreign names, Roman numerals
     const seam = SEAM.exec(w)?.[0].length || 0; let out = '';
@@ -40,7 +40,7 @@ export function gradeLetters(input, answer) {
   const clean = s => s.toLowerCase().normalize('NFC').replace(/[^\p{L}\p{N}\s]/gu, '').replace(/\s+/g, ' ').trim(), dj = s => s.replace(/đ/g, 'dj'), want = clean(answer[0]), got = clean(String(input || ''));
   if (got === want) return { verdict: 'correct', expected: answer[0], note: '' };
   if (got === dj(want)) return { verdict: 'correct', expected: answer[0], note: 'Right. It is written with đ.' };
-  const plain = [...want].map(c => ({ č: 'c', ć: 'c', š: 's', ž: 'z', đ: 'd' })[c] || c), same = got.length === want.length && [...got].every((c, i) => c === [...want][i] || c === plain[i]);
+  const like = w => got.length === w.length && [...got].every((c, i) => c === w[i] || c === ({ č: 'c', ć: 'c', š: 's', ž: 'z', đ: 'd' })[w[i]]), same = like(want) || like(dj(want));
   return same ? { verdict: 'accent', expected: answer[0], note: 'The marks are missing.' } : { verdict: 'wrong', expected: answer[0], note: 'Look at each letter again.' };
 }
 

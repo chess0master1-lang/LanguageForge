@@ -250,7 +250,7 @@ export function createRunner(el, o) {
     if (inp && inp.tagName === 'INPUT') inp.onkeydown = e => { if (e.key === 'Enter' && !e.isComposing) { e.preventDefault(); e.stopPropagation(); answered ? advance() : check(); } };
     el.onkeydown = e => {
       if (e.key === 'Enter' && e.target.closest('[data-w]')) { e.preventDefault(); return openWord(e.target.closest('[data-w]')); }
-      if (answered && e.key === 'Enter' && !e.target.closest('textarea, button, a, audio, [data-w]')) { e.preventDefault(); advance(); }
+      if (answered && e.key === 'Enter' && !e.target.closest('textarea, button, a, audio, summary, [data-w]') && el.querySelector('#next')) { e.preventDefault(); advance(); }   // no Continue button yet: a text still has to be rated
       if (!answered && ex.input === 'choice' && /^[1-9]$/.test(e.key)) { const i = Number(e.key) - 1; if (i < ex.choices.length) pickChoice(i); }
     };
     if (!el.hasAttribute('tabindex')) el.setAttribute('tabindex', '-1');
@@ -350,9 +350,9 @@ export function createRunner(el, o) {
     el.querySelector('#acts').innerHTML = '';
     el.querySelectorAll('[data-self]').forEach(b => b.onclick = () => { if (b.disabled) return; el.querySelectorAll('#fb [data-self], #fb [data-act=redraft]').forEach(x => { x.disabled = true; }); answered = false; selfRate(Number(b.dataset.self), true); });   // one rating a text
     const box = el.querySelector('#wr'), quoted = ws => [...new Set(ws)].map((w, i) => html`${i ? ', ' : ''}“${tl(w, course)}”`), sources = await W.writingSources(course); if (!box.isConnected) return;
-    const { slips, unknown } = W.spelling(course, text, sources), now = new Set(text.match(/[\p{L}\p{M}'’-]+/gu)), fixed = (current.slips || []).filter(b => !now.has(b.word)); current.slips = slips;
+    const { slips, unknown } = W.spelling(course, text, sources), now = W.wordsOf(course, text), fixed = (current.slips || []).filter(b => !now.has(b.word)); current.slips = slips;
     box.innerHTML = html`${fixed.length ? html`<p style="margin-top:8px">Changed since the last check: ${quoted(fixed.map(f => f.word))}.</p>` : ''}
-      ${slips.length ? html`<div style="margin-top:8px"><strong>Look at the spelling again</strong><ul class="wr-list">${slips.map(s => html`<li>${tl(s.word, course)}: ${s.marks ? 'are the accents right? Compare' : 'did you mean'} <span class="w" data-w="${s.to}" tabindex="0" role="button">${tl(s.to, course)}</span>${s.marks ? '' : '?'}</li>`)}</ul><p class="tiny faint">These words are in none of the word lists here. Names and rare words can be right all the same.</p></div>` : ''}
+      ${slips.length ? html`<div style="margin-top:8px"><strong>Look at the spelling again</strong><ul class="wr-list">${slips.map(s => html`<li>${tl(s.word, course)}: ${s.known ? 'exists too, but far more common is' : s.marks ? 'are the accents right? Compare' : 'did you mean'} <span class="w" data-w="${s.to}" tabindex="0" role="button">${tl(s.to, course)}</span>${s.marks || s.known ? '' : '?'}</li>`)}</ul>${slips.some(s => !s.known) ? html`<p class="tiny faint">Words with “did you mean” are in none of the word lists here. Names and rare words can be right all the same.</p>` : ''}${slips.some(s => s.known) ? html`<p class="tiny faint">“Exists too”: both spellings are words or stand in texts, but the other one is far more common.</p>` : ''}</div>` : ''}
       ${small.length ? html`<p style="margin-top:8px">A sentence starts with a small letter: ${quoted(small)}.</p>` : ''}
       ${doubled.length ? html`<p style="margin-top:8px">Written twice in a row, on purpose? ${quoted(doubled)}</p>` : ''}
       ${unknown.length ? html`<p class="small" style="margin-top:8px">In none of the word lists here, so not checked: ${quoted(unknown.slice(0, 8))}${unknown.length > 8 ? ` and ${unknown.length - 8} more` : ''}. Look them up if you are not sure.</p>` : ''}

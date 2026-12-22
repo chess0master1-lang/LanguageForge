@@ -3,6 +3,7 @@
 ## State, 22 December 2026: read this first
 
 D = C:/Users/chess/LanguageForge-data, L = C:/Users/chess/LanguageForge-downloads.
+- **0.10.1239 (22 Dec):** second review fixed, all topic words judged, skills blocks lt, id, vi in; skills for fa, sw, af in work (workflow skills-blocks-fa-sw-af, files in D/skills/<id>). Next talks: hy be lb and the rest of the 67.
 - **0.10.1238 (22 Dec):** review fixes, topic meanings repaired (after rebuilding data/topics: `fix_topics.mjs --list D/topics`, judge, `--take D/topics`, then `build_holdback.mjs`), conversations for fa, sw, af. Next: skills blocks for lt, id, vi (briefs in D/skills/<id>/PROMPT.md). StudioForge freed the graphics card on 22 Dec; the StoryEngine app may load a large model every 15 minutes, so check `workforce.py status` first.
 - **0.10.1237 (22 Dec):** Serbian Cyrillic reading (js/core/cyrillic.js); conversations for lt, id, vi installed.
 - **0.10.1236 (22 Dec):** free writing checked without AI (data/words; `build_words.mjs <ids>` then `spelling.mjs --prune`).

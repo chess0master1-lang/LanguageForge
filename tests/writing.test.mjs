@@ -10,7 +10,7 @@ test('a misspelled word is questioned with the word meant; right words, names an
   const it = await P.ensureCourse('it'), s = await W.writingSources(it), q = t => W.spelling(it, t, s).slips.map(x => `${x.word}>${x.to}`);
   assert.deepEqual(q('Ieri ho mangatо'.replace('о', 'o') + ' una pizza con la mia famigla.'), ['mangato>mangiato', 'famigla>famiglia']);
   assert.deepEqual(q("L'uomo cercò il cerco della ruota e i tasti. Vado con Tizianella dall'amico."), []);
-  const es = await P.ensureCourse('es'), e = await W.writingSources(es), r = W.spelling(es, 'Mañana voy al jardin con mi familia.', e).slips; assert.deepEqual(r, [{ word: 'jardin', to: 'jardín', marks: true }]);
+  const es = await P.ensureCourse('es'), e = await W.writingSources(es), r = W.spelling(es, 'Mañana voy al jardin con mi familia.', e).slips; assert.deepEqual(r, [{ word: 'jardin', to: 'jardín', marks: true, known: false }]);
 });
 
 test('sentences, small letters and doubled words are counted, dates and abbreviations left alone', async () => {
@@ -48,4 +48,19 @@ test('Greek accents, capitals, nouns, the alphabet of the writer, and words nobo
   assert.deepEqual(await go('de', 'asdfgh lkjhg'), [[], ['asdfgh', 'lkjhg']]);
   assert.ok((await go('it', 'La mia citta è bella e il caffe è buono.'))[0].includes('citta>città'));
   assert.deepEqual(await go('it', 'Scrivimi a maria.rossi@esempio.it, grazie.'), [[], []]);
+});
+
+test('sentence ends: Urdu marks, short last words, numbers; clipped words need no capital', async () => {
+  const m = async (id, t) => { const x = W.mechanics(await P.ensureCourse(id), t); return [x.sentences, x.small]; };
+  for (const [id, t, n, small] of [['ur', 'میں پاکستان سے ہوں۔ میں طالب علم ہوں۔ آپ کیسے ہیں؟', 3, []], ['nl', "'s Avonds kijk ik tv. 's Morgens drink ik koffie. ’t Is koud!", 3, []], ['af', "'n Man loop in die straat. 'n Vrou sing.", 2, []],
+    ['de', 'Ich bin müde. ich gehe nach Haus. dann esse ich Brot. es ist gut.', 4, ['ich', 'dann', 'es']], ['it', 'Mi chiamo Anna. ho un cane. il cane è blu. mi piace.', 4, ['ho', 'il', 'mi']],
+    ['es', 'Me llamo Ana. Tengo 20. Vivo en Madrid.', 3, []], ['fr', "Je suis né en 1995. J'habite à Paris. Je me lève à 7 h. Je mange.", 4, []], ['de', 'Ich bin 20. Ich wohne in Berlin.', 2, []],
+    ['de', 'Wir essen am 5. August mit Dr. Weiß und A. Müller Brot, Käse usw. und gehen.', 1, []], ['cs', 'Přijedu 5. srpna v 8 hodin.', 1, []]]) assert.deepEqual(await m(id, t), [n, small], `${id}: ${t}`);
+});
+
+test('the commonest missing accents are found, and a word that exists is not called unknown', async () => {
+  const go = async (id, t) => { const c = await P.ensureCourse(id); return W.spelling(c, t, await W.writingSources(c)).slips.map(x => `${x.word}>${x.to}${x.known ? ' known' : ''}`); };
+  const es = await go('es', 'Aqui vivo yo. Yo tambien.'); assert.ok(es.some(x => x.startsWith('Aqui>Aquí')) && es.some(x => x.startsWith('tambien>también')), es.join());
+  assert.ok((await go('pt', 'Eu tambem vou.')).some(x => x.startsWith('tambem>também'))); assert.deepEqual(await go('it', 'La mia citta è bella.'), ['citta>città known']); assert.deepEqual(await go('ru', 'Смелые воины защищали город.'), []);
+  const it = await P.ensureCourse('it'); assert.ok(W.wordsOf(it, "la mia 'famigla' oggi").has('famigla')); assert.ok(W.wordsOf(await P.ensureCourse('ca'), 'una pel·licula').has('pel·licula'));
 });

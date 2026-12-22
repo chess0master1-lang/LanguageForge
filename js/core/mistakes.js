@@ -2,7 +2,8 @@
 // It keeps coming back — in every daily lesson, every unit review and the “Your mistakes” practice — until it has
 // been answered correctly MASTER_STREAK times in a row on at least MASTER_DAYS different days. A new miss resets it.
 import { dayKey } from '../lib/dom.js';
-import { exerciseForCard } from './session.js';
+import { exerciseForCard, outOfCourse } from './session.js';
+import { COURSES } from '../data/courses/registry.js';
 import * as X from './exercises.js';
 
 export const MASTER_STREAK = 3;
@@ -61,7 +62,8 @@ export function mistakeDue(m, now = Date.now()) {
 }
 
 export function mistakeList(state, courseId, now = Date.now()) {
-  const all = Object.values(state.courses[courseId]?.mistakes || {});
+  const course = COURSES[courseId]?.complete ? COURSES[courseId] : null;   // a word taken out of the course can no longer be asked
+  const all = Object.values(state.courses[courseId]?.mistakes || {}).filter(m => !(course && outOfCourse(course, m.id)));
   return all.sort((a, b) => (mistakeDue(b, now) - mistakeDue(a, now)) || a.streak - b.streak || b.misses - a.misses || a.last - b.last);
 }
 

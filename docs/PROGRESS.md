@@ -4,6 +4,13 @@ _Last updated: 2026-12-03_
 
 This document records what is built, what is verified, what is limited, and what comes next. It is deliberately candid: nothing listed as "done" is a placeholder.
 
+## 2026-12-22 — Second review, the remaining topic words, texts for Lithuanian, Indonesian and Vietnamese (0.10.1239)
+
+- A second independent review of 0.10.1238 found 13 faults that were reproduced, several caused by the first fixes; all are fixed with tests: Urdu sentence marks, Dutch 's and Afrikaans 'n taken for missing capitals, sentences ending in a short word or a number, missing accents passed over (aqui, tambien, tambem), a false statement about words that do exist, Enter leaving a text unrated, introductions still teaching removed topic words, removed words shifting others into finished lessons, old mistakes that could never be cleared, Serbian names left in Latin letters.
+- Topic words that no other entry of the course explains (2,138) were judged one by one by agents, not by native speakers: 1,559 kept, 405 replaced, 174 taken out. With 0.10.1238 every topic word is now either in agreement with the course's own meaning or judged (`fix_topics.mjs --check`).
+- Writing check measured again: mean 0.25 false alarms per 1,000 correct words, 83 % of single slips questioned, 188 of 325 real typing errors corrected.
+- Model dialogues, graded texts and writing models A1–C1 for lt, id, vi (data/skills), each corrected by a second editor (84, 70, 44 entries). Awaiting native-speaker review.
+
 ## 2026-12-22 — Review fixes, wrong topic meanings, conversations for Persian, Swahili and Afrikaans (0.10.1238)
 
 - An independent review of 0.10.1236 and 0.10.1237 found 20 faults that a second reader reproduced; all are fixed with tests. The gravest: a written answer in an examination could be rated twice, which could turn a fail into a pass. Each question now counts once, with its first rating.

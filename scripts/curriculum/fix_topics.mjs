@@ -1,10 +1,10 @@
 // The topic units (data/topics) were built by looking up English words in a dictionary and taking its first translation: „Numbers“ then taught German man as “one”.
-// Topic words that the course itself explains with another meaning are listed; somebody who knows the language decides each one, and the decisions are kept in
+// Topic words that the course itself explains with another meaning, or explains nowhere else, are listed; somebody who knows the language decides each one, and the decisions are kept in
 // data/topic-decisions.json: keep (both meanings are right), swap (the course's own word for that meaning) or drop. A dropped word keeps its place (`x: 1`), because
 // learners' cards are numbered by it; a swapped one gets a new card (`r: 1`).
 //   node scripts/curriculum/fix_topics.mjs --list <dir> [ids…]     writes <dir>/<id>.json, the undecided words
 //   node scripts/curriculum/fix_topics.mjs --take <dir> [ids…]     checks <dir>/<id>.done.json and applies it
-//   node scripts/curriculum/fix_topics.mjs --check [ids…]          fails while a conflict is undecided
+//   node scripts/curriculum/fix_topics.mjs --check [ids…]          fails while one is undecided
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 globalThis.localStorage ||= { getItem: () => null, setItem() {}, removeItem() {} };
 const root = new URL('../../', import.meta.url), at = p => new URL(p, root), J = p => JSON.parse(readFileSync(at(p), 'utf8'));
@@ -24,8 +24,8 @@ for (const id of all) {
   const d = J(file), own = new Map(), rank = v => ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'].indexOf(v.lvl) + (/^cw/.test(v.id) ? 0.5 : 0), mine = (dec[id] ||= {});
   for (const v of c.vocab) if (!v.sentence && !/^tp/.test(v.id) && v.g) { const k = v.t.toLowerCase(); own.set(k, [...(own.get(k) || []), v]); }
   const words = [...own.values()].flat().sort((a, b) => rank(a) - rank(b)), by = new Map(); for (const v of words) for (const s of senses(v.g)) by.set(s, [...(by.get(s) || []), v]);
-  const list = []; for (const u of d.units) for (const w of u.words) { if (w.x || w.r) continue; total++; const o = own.get(w.t.toLowerCase()); if (o && !agrees(w.g, o.map(v => v.g)) && mine[`${u.id}|${w.t}`] !== 'keep') list.push({ u, w, o, key: `${u.id}|${w.t}` }); }
-  if (mode === '--list' && list.length) writeFileSync(new URL(`file:///${dir}/${id}.json`), JSON.stringify(list.map(({ u, w, o, key }) => ({ key, topic: u.title, word: w.t, taughtAs: w.g, courseSays: o.map(v => v.g).join(' / ').slice(0, 160), candidates: [...new Set((by.get(senses(w.g)[0]) || []).map(v => v.t))].slice(0, 6) })), null, 1));
+  const list = []; for (const u of d.units) for (const w of u.words) { if (w.x || w.r) continue; total++; const o = own.get(w.t.toLowerCase()); if (!(o && agrees(w.g, o.map(v => v.g))) && mine[`${u.id}|${w.t}`] !== 'keep') list.push({ u, w, o, key: `${u.id}|${w.t}` }); }
+  if (mode === '--list' && list.length) writeFileSync(new URL(`file:///${dir}/${id}.json`), JSON.stringify(list.map(({ u, w, o, key }) => ({ key, topic: u.title, word: w.t, taughtAs: w.g, courseSays: (o || []).map(v => v.g).join(' / ').slice(0, 160), ...(w.ex ? { example: w.ex } : {}), candidates: [...new Set((by.get(senses(w.g)[0]) || []).map(v => v.t))].slice(0, 6) })), null, 1));
   if (mode === '--take' && existsSync(new URL(`file:///${dir}/${id}.done.json`))) {
     const done = JSON.parse(readFileSync(new URL(`file:///${dir}/${id}.done.json`), 'utf8'));
     for (const { u, w, key } of [...list]) {
