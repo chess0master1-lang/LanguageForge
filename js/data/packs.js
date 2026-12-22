@@ -467,6 +467,8 @@ async function addGenerated(courseId, catId) {
   }
   const pu = profileUnit(profile, course, base + 1);
   if (pu) { add.units.push(pu.unit); add.grammar.push(pu.grammar); add.sources.push({ title: 'How the language works — WALS and Grambank', use: `${profile.facts.length} typological facts (${profile.license}).` }); }
+  const pairs = course.framework === 'textual' ? null : await loadGenerated('pairs', catId);   // words that differ in one sound (scripts/curriculum/build_pairs.py)
+  if (pairs?.contrasts) add.sources.push({ title: 'Sound pairs — English Wiktionary IPA via kaikki.org', use: `${pairs.contrasts.reduce((a, c) => a + c.pairs.length, 0)} pairs of words that differ in one sound (${pairs.license}).` });
   const talk = await loadGenerated('talk', catId);   // conversation phrases, questions and branching talks (js/core/talk.js)
   if (talk?.levels) { const tu = talkUnits(talk, base + 1, course.name); add.units.push(...tu.units); add.grammar.push(...tu.grammar); add.vocab.push(...tu.vocab); add.sources.push({ title: 'Conversation phrases and talks', use: `${talk.review}. Every word is attested in the course's licensed sources.` }); }
   // words beyond the 5,000 core words (scripts/vocab/add_words.py): last, so every earlier unit keeps its number
@@ -482,9 +484,12 @@ async function addGenerated(courseId, catId) {
     const all = k => Object.entries(skills.levels).flatMap(([level, d]) => (d[k] || []).map((x, i) => ({ id: `sk-${k[0]}-${level}-${i + 1}`, level, source: 'Original (LanguageForge)', license: `Original work. ${skills.review}`, ...x })));
     (add.dialogues ||= []).push(...all('dialogues')); (add.texts ||= []).push(...all('texts')); (add.writing ||= []).push(...all('writing'));
   }
+  const soundPairs = pairs?.contrasts?.map(c => ({ id: `wp-${c.key.replace(/ /g, '-')}`, name: c.name, pairs: c.pairs, wiktionary: true }));
+  if (soundPairs) course.soundPairs = soundPairs;
   if (!add.units.length) return;
   COURSES[courseId] = extend(course, { ...add, meta: { generated: add.units.length } });
   COURSES[courseId].generated = add.units.length;
+  if (soundPairs) COURSES[courseId].soundPairs = soundPairs;
   if (talk?.levels) COURSES[courseId].talk = talk;
   if (comp.length) COURSES[courseId].comprehension = [...(course.comprehension || []), ...comp];
 }

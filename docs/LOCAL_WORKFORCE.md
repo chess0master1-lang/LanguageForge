@@ -34,10 +34,30 @@ Right accepted / wrong caught, in %.
 
 | Language | Ornith-1.5-9B-uncensored-GGUF:Q8_0 | qwen3.5:9b |
 |---|---|---|
-| Mandarin Chinese | 95 / 100 |  |
+| Arabic (Standard) |  | 90 / 100 |
+| Bengali |  | 80 / 85 |
+| Czech |  | 100 / 95 |
+| Mandarin Chinese | 95 / 100 | 95 / 100 |
+| Welsh |  | 90 / 100 |
+| Danish |  | 85 / 95 |
 | German | 80 / 100 | 95 / 100 |
+| Finnish |  | 95 / 100 |
+| French |  | 80 / 90 |
+| Hebrew |  | 95 / 90 |
+| Hungarian |  | 85 / 90 |
+| Icelandic |  | 90 / 95 |
+| Italian |  | 95 / 100 |
 | Japanese | 90 / 85 | 95 / 95 |
+| Dutch |  | 100 / 90 |
+| Norwegian Bokmål |  | 100 / 95 |
+| Polish |  | 90 / 90 |
+| Portuguese |  | 85 / 95 |
+| Romanian |  | 95 / 100 |
+| Russian |  | 90 / 95 |
 | Spanish | 85 / 100 | 85 / 100 |
+| Swedish |  | 90 / 95 |
+| Turkish |  | 75 / 100 |
+| Ukrainian |  | 90 / 75 |
 
 <!-- end -->
 

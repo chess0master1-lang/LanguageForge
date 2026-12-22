@@ -36,6 +36,8 @@ export const TYPES = {
   freewrite: { label: 'Free writing', skill: 'writing' },
   picture: { label: 'Picture description', skill: 'writing' },
   trace: { label: 'Handwriting', skill: 'script' },
+  letterhear: { label: 'Script: hear and find', skill: 'script' },
+  spell: { label: 'Spelling', skill: 'script' },
 };
 
 const lvl = l => typeof l === 'number' ? l : levelIndex(l);
@@ -422,9 +424,41 @@ export function letterExercise(course, idx, type = 'letter', { rnd = Math.random
   const base = { courseId: course.id, level: 0.5, skill: 'script', cardId: cardId(course.id, 'l', letterRef(course, idx)), cardKind: 'l', cardRef: letterRef(course, idx), explain: [L.n, L.t, L.ipa && `[${L.ipa}]`, L.note].filter(Boolean).join(' · ') };
   if (type === 'letterpick') {
     const others = shuffle(sc.letters.filter((x, i) => i !== idx && x.t !== L.t && x.n !== L.n), rnd).slice(0, 3).map(drillGlyph);
-    return { ...base, type, input: 'choice', instruction: `Which letter is “${L.n}” (${L.t})?`, prompt: null, choices: shuffle([glyph, ...others], rnd), choicesTl: true, answer: [glyph], mode: 'target' };
+    return { ...base, type, input: 'choice', instruction: String(L.n).toLowerCase() === glyph.toLowerCase() || [...L.g].includes(L.n) ? `Which letter is written “${L.t}” in Latin letters?` : `Which letter is “${L.n}” (${L.t})?`, prompt: null, choices: shuffle([glyph, ...others], rnd), choicesTl: true, answer: [glyph], mode: 'target' };
   }
   return { ...base, type: 'letter', input: 'text', prompt: glyph, promptTl: true, big: true, instruction: 'Name or transliterate this letter', answer: letterAnswers(L), mode: 'gloss' };
+}
+
+/** Letters at work: hear a word and find its first letter, build a word from its letters, write the letter by hand. */
+const LETTER_WORDS = new Set(['arabic', 'hebrew', 'cyrillic', 'greek', 'georgian', 'armenian', 'coptic', 'syriac']);   // one sign per sound, read in writing order
+const lettersOf = sc => {
+  // A sign belongs to its own entry; entries for combinations (μπ, שׂ, a vowel sign on a carrier) only add the signs that have none.
+  const own = L => { const cs = [...L.g.normalize('NFC')]; return cs.length === 1 || new Set(cs.map(c => c.toLowerCase().replace('ς', 'σ'))).size === 1; };
+  const at = new Map();
+  for (const first of [true, false]) sc.letters.forEach((L, i) => { if (own(L) === first) for (const c of L.g.normalize('NFC')) if (!at.has(c)) at.set(c, i); });
+  // Greek accents and the final ς are the letter already taught, with a mark or in another place
+  if (sc.id === 'greek') { for (const c of 'άέήίόύώϊϋΐΰΆΈΉΊΌΎΏ') { const i = at.get(c.normalize('NFD')[0]); if (i != null) at.set(c, i); } if (at.has('σ')) at.set('ς', at.get('σ')); }
+  return at;
+};
+export function wordsFrom(course, known, max = 7, fresh = null) {   // `fresh`: letters of which each word must have at least one
+  const sc = scriptOf(course); if (!sc || !LETTER_WORDS.has(sc.id)) return [];
+  const at = lettersOf(sc), seen = new Set();
+  return course.vocab.filter(v => { if (v.sentence || v.reserved || !v.g || seen.has(v.t) || /\b(form|plural|singular|spelling|participle) of\b/i.test(v.g)) return false; const cs = [...v.t]; seen.add(v.t); return cs.length >= 2 && cs.length <= max && cs.every(c => known.has(at.get(c))) && (!fresh || cs.some(c => fresh.has(at.get(c)))); });
+}
+export function firstLetterExercise(course, v, rnd = Math.random) {
+  const sc = scriptOf(course), i = lettersOf(sc).get([...v.t][0]); if (i == null) return null;
+  const L = sc.letters[i], mine = new Set(L.g), others = shuffle(sc.letters.filter((x, j) => j !== i && x.t !== L.t && ![...x.g].some(c => mine.has(c))), rnd).slice(0, 3).map(drillGlyph);
+  return { courseId: course.id, type: 'letterhear', skill: 'script', skill2: 'listening', level: 0.7, input: 'choice', audio: v.t, audioUrl: v.audio ? audioUrlOf(v) : undefined, autoplay: true, instruction: 'Listen. Which letter is this word written with first?',
+    choices: shuffle([drillGlyph(L), ...others], rnd), choicesTl: true, answer: [drillGlyph(L)], mode: 'target', cardId: null, explain: `${v.t} = ${String(v.g).split(';')[0]}${v.tr ? ` (${v.tr})` : ''}` };
+}
+export function spellExercise(course, v, rnd = Math.random) {
+  const cs = [...v.t]; let sh = shuffle(cs, rnd); if (sh.join('') === v.t) sh = [...cs.slice(1), cs[0]];
+  if (sh.join('') === v.t) return null;   // one letter repeated
+  return { courseId: course.id, type: 'spell', skill: 'script', skill2: 'writing', level: 0.8, input: 'order', prompt: String(v.g).split(';')[0], sub: v.tr || null, instruction: 'Build the word from its letters', tokens: sh, joiner: '', answer: [v.t], mode: 'target', audioAfter: v.t, cardId: null, facetOf: cardId(course.id, 'v', v.id) };
+}
+export function traceExercise(course, idx) {
+  const L = scriptOf(course)?.letters[idx]; if (!L) return null;
+  return { courseId: course.id, type: 'trace', skill: 'script', level: 0.6, input: 'trace', glyph: drillGlyph(L), sub: `${L.n} · ${L.t}`, instruction: 'Write this letter with your finger, pen or mouse', answer: [drillGlyph(L)], mode: 'target', cardId: null, explain: L.note || '' };
 }
 
 /** Multiple-choice comprehension in the language itself (Belebele passages): question and four options are in the language. */
@@ -450,10 +484,26 @@ export function comprehensionExercises(course, item, kind) {
   }));
 }
 
-export function minimalPairExercise(course, sound, pairIdx, rnd = Math.random) {
-  const [a, b, ga, gb] = sound.pairs[pairIdx];
-  const target = rnd() < 0.5 ? a : b;
-  return { courseId: course.id, type: 'minimal', skill: 'pronunciation', skill2: 'listening', level: 1, input: 'choice', audio: target, autoplay: true, instruction: `Which word do you hear? (${sound.name})`, choices: [a, b], choicesTl: true, choiceSubs: [ga, gb], answer: [target], mode: 'target', explain: `${a} = ${ga} · ${b} = ${gb}. ${sound.tip || ''}`, cardId: cardId(course.id, 'm', `${sound.id}#${pairIdx}`), cardKind: 'm', cardRef: `${sound.id}#${pairIdx}` };
+/** Everything with sound pairs: the course's own sounds, then the pairs found in Wiktionary transcriptions (data/pairs). */
+export const pairSounds = course => [...course.sounds.filter(s => s.pairs?.length), ...(course.soundPairs || [])];
+const spokenBy = new WeakMap();
+function recordingOf(course, word) {   // a native recording of the word, where the course has one
+  if (!spokenBy.has(course)) spokenBy.set(course, new Map(course.vocab.filter(v => v.audio && !v.sentence).map(v => [v.t, v])));
+  return spokenBy.get(course).get(word) || null;
+}
+/** Which of two words that differ in one sound? By ear; from its transcription (`tts: false`) where nothing can say it. */
+export function minimalPairExercise(course, sound, pairIdx, rnd = Math.random, tts = true) {
+  if (!sound?.pairs?.[pairIdx]) return null;
+  const [a, b, ga, gb, ia, ib, ra, rb] = sound.pairs[pairIdx];
+  const target = rnd() < 0.5 ? a : b, va = recordingOf(course, a), vb = recordingOf(course, b), rec = va && vb && (target === a ? va : vb);   // one recording alone would give the answer away
+  if (sound.wiktionary) {
+    const said = (w, i) => (i ? `${w} ${i}` : w), ear = tts || rec;
+    return { courseId: course.id, type: 'minimal', skill: 'pronunciation', skill2: ear ? 'listening' : null, level: 1, input: 'choice', ...(ear ? { audio: target, autoplay: true } : { prompt: target === a ? ia : ib }), ...(rec ? { audioUrl: audioUrlOf(rec), credit: `Recording: ${rec.audio[1]} · ${rec.audio[2]}` } : {}),
+      instruction: ear ? 'Which word do you hear?' : 'Which word is pronounced like this?', sub: sound.name, choices: [a, b], choicesTl: true, choiceSubs: [ra ? `${ra} · ${ga}` : ga, rb ? `${rb} · ${gb}` : gb], answer: [target], mode: 'target',
+      explain: `${said(a, ia)} = ${ga} · ${said(b, ib)} = ${gb}. Transcriptions: Wiktionary (CC BY-SA).`, cardId: cardId(course.id, 'm', `${sound.id}#${pairIdx}`), cardKind: 'm', cardRef: `${sound.id}#${pairIdx}` };
+  }
+  if (!tts && !rec) return null;   // no transcription to work from, and nothing can say it
+  return { courseId: course.id, type: 'minimal', skill: 'pronunciation', skill2: 'listening', level: 1, input: 'choice', audio: target, autoplay: true, ...(rec ? { audioUrl: audioUrlOf(rec), credit: `Recording: ${rec.audio[1]} · ${rec.audio[2]}` } : {}), instruction: `Which word do you hear? (${sound.name})`, choices: [a, b], choicesTl: true, choiceSubs: [ga, gb], answer: [target], mode: 'target', explain: `${a} = ${ga} · ${b} = ${gb}. ${sound.tip || ''}`, cardId: cardId(course.id, 'm', `${sound.id}#${pairIdx}`), cardKind: 'm', cardRef: `${sound.id}#${pairIdx}` };
 }
 
 export function dialectExercise(pair, row, aName, bName, rnd = Math.random) {

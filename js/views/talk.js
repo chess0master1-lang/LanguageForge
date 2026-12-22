@@ -6,6 +6,9 @@ import { store, S, activeCourse } from '../app.js';
 import { hasTTS, hasSR, speak, recognize, canRecord, startRecording } from '../core/speech.js';
 import { addStudyTime, ensureCourse } from '../core/learner.js';
 import { loadGenerated } from '../data/packs.js';
+import { COURSES } from '../data/courses/registry.js';
+import { talkOf, lessonAfter, markLessonDone } from '../core/lessons.js';
+import { goalsOf, goalFirst, fitsGoal } from '../core/goals.js';
 import { matchReply, TALK_LEVELS, USES, turnsOf, pathsOf } from '../core/talk.js';
 
 // listen without pausing, then retell aloud: the retelling is the exercise, so the transcript (where there is one) stays closed until after it
@@ -16,19 +19,21 @@ const listenCard = (v, course) => html`<div class="card stack" data-listen style
   ${v.script ? html`<details><summary>Check what you heard</summary><p class="tiny faint">Written by speech recognition, so a word here and there may be wrong. Tap a line to hear it again.</p><div class="stack" style="gap:2px;max-height:360px;overflow:auto">${v.script.map(([at, t]) => html`<button class="btn ghost sm" data-at="${at}" style="justify-content:flex-start;text-align:start;white-space:normal;height:auto"><span class="tiny faint">${clock(at)}</span> ${tl(t, course)}</button>`)}</div></details>` : ''}
   <div class="tiny faint"><a href="${v.page}" target="_blank" rel="noopener">${v.credit}, ${v.license}</a> · streamed from ${/archive\.org/.test(v.url) ? 'the Internet Archive' : 'Wikimedia Commons'}</div></div>`;
 
-export default async function talk(el) {
-  const course = activeCourse(), data = course?.talk, speech = course ? (await loadGenerated('speech', course.catalogId || course.id))?.items || [] : [];
+/** #/talk · #/talk/<course>/<unit lesson id> (a step of a unit) · #/talk/<course>/A2-3 (one conversation) */
+export default async function talk(el, [courseId, which] = []) {
+  const course = COURSES[courseId] || activeCourse(), data = course?.talk, speech = course ? (await loadGenerated('speech', course.catalogId || course.id))?.items || [] : [];
   const native = speech.length ? html`<h2 style="margin:26px 0 4px">Real people talking</h2><p class="muted small">Interviews, stories, talks and radio at full speed. Hard before B2, and worth hearing from the start.</p>${speech.map(v => listenCard(v, course))}` : '';
   el.addEventListener('click', e => { const b = e.target.closest('[data-at]'), v = b?.closest('[data-listen]').querySelector('video'); if (v) { v.currentTime = +b.dataset.at; v.play().catch(() => {}); } });
   if (!data) { el.innerHTML = html`<div class="page narrow"><h1>Reacting conversations</h1><div class="callout">${icon('info')}<div>${course ? `No reacting conversations have been written for ${course.name} yet.` : 'Add a language first.'} <a href="#/conversation">Open Conversation</a></div></div>${native}</div>`.toString(); return; }
   const weak = () => S().custom[`${course.id}:talkweak`] || [];
+  const step = course ? talkOf(course, which) : null, goals = goalsOf(S().courses[course.id]);   // the unit step being done; it is ticked off at the end
   const home = () => {
     const done = new Set((S().conversations || []).filter(c => c.courseId === course.id && c.mode === 'branching').map(c => c.scenario));
     el.innerHTML = html`<div class="page"><div class="page-head"><div><h1>Reacting conversations</h1><p>Your partner’s next line depends on what you say. Speak first, look later. ${data.review}.</p></div></div>
       ${weak().length ? html`<div class="card" style="margin-bottom:18px"><h3>Say these again</h3><p class="muted small">${weak().length} replies you needed help with.</p><button class="btn primary" data-a="redo">${icon('mic')} Practise them</button></div>` : ''}
       ${TALK_LEVELS.filter(L => data.levels[L]).map(L => html`<h2 style="margin:22px 0 10px">${L}</h2>
         <button class="btn sm" data-ph="${L}">${icon('mic', 16)} ${data.levels[L].phrases.length} phrases that keep you talking</button>
-        <div class="grid auto" style="margin-top:10px">${data.levels[L].talks.map((t, i) => html`<button class="lang-card" style="--hue:${course.hue};text-align:left;cursor:pointer;font:inherit" data-t="${L}:${i}"><h3>${t.title}${done.has(t.title) ? ' ✓' : ''}</h3><div class="meta">${t.setting}</div><div class="meta">Goal: ${t.goal} · ${turnsOf(t)}+ turns, ${pathsOf(t)} ways through</div></button>`)}</div>`)}${native}</div>`.toString();
+        <div class="grid auto" style="margin-top:10px">${goalFirst(goals, data.levels[L].talks.map((t, i) => [t, i]), x => x[0]).map(([t, i]) => html`<button class="lang-card" style="--hue:${course.hue};text-align:left;cursor:pointer;font:inherit" data-t="${L}:${i}"><h3>${t.title}${done.has(t.title) ? ' ✓' : ''}${fitsGoal(goals, t) ? html` <span class="tag">Your goal</span>` : ''}</h3><div class="meta">${t.setting}</div><div class="meta">Goal: ${t.goal} · ${turnsOf(t)}+ turns, ${pathsOf(t)} ways through</div></button>`)}</div>`)}${native}</div>`.toString();
     el.onclick = e => {
       const b = e.target.closest('button'); if (!b) return;
       if (b.dataset.t) { const [L, i] = b.dataset.t.split(':'); run(data.levels[L].talks[+i], L); }
@@ -87,16 +92,18 @@ export default async function talk(el) {
       id = r ? r.to : n.other; phase = 'speak'; note = ''; tries = 0; helped = false; url = null; draw(true);
     };
     const finish = () => {
+      const after = step?.talk === t ? lessonAfter(course, which) : null;
       const bad = log.filter(x => x.helped).map(x => ({ t: x.model.t, en: x.model.en, ...(x.model.tr ? { tr: x.model.tr } : {}) }));
       store.update(s => {
         ensureCourse(s, course.id); addStudyTime(s, course.id, (Date.now() - t0) / 60000);
         s.conversations.push({ t: Date.now(), courseId: course.id, scenario: t.title, mode: 'branching', turns: log.length, comm: log.length - bad.length });
+        if (step?.talk === t) markLessonDone(s, course.id, which, log.length ? (log.length - bad.length) / log.length : 1);
         const k = `${course.id}:talkweak`, all = [...(s.custom[k] || []), ...bad]; s.custom[k] = all.filter((x, i) => all.findIndex(y => y.t === x.t) === i).slice(-60);
       });
       el.innerHTML = html`<div class="page narrow"><div class="eyebrow">Conversation report</div><h1 style="margin:6px 0 14px">${log.length - bad.length} of ${log.length} turns on your own</h1>
         <p class="muted small">This shows whether you got your meaning across, not how good your grammar or accent was. Compare what you said with one natural way to say it.</p>
         <div class="card stack" style="margin-top:14px">${log.map(x => html`<div><div class="small faint">${x.task}</div>${x.heard ? html`<div dir="auto">You: ${x.heard}</div>` : ''}${x.url ? html`<audio controls src="${x.url}" style="max-width:100%"></audio>` : ''}<div>${x.helped ? '• ' : '✓ '}${line(x.model)} <span class="muted small">${x.model.en}</span> ${hasTTS(course) ? html`<button class="btn ghost icon sm" data-say="${x.model.t}" aria-label="Play">${icon('volume', 16)}</button>` : ''}</div></div>`)}</div>
-        <div class="row" style="margin-top:16px"><button class="btn" data-a="home">All conversations</button><span class="spacer"></span>${bad.length ? html`<button class="btn" data-a="redo">Say the ${bad.length} again</button>` : ''}<button class="btn primary" data-a="again">Answer differently</button></div></div>`.toString();
+        <div class="row" style="margin-top:16px"><button class="btn" data-a="home">All conversations</button><span class="spacer"></span>${after ? html`<a class="btn primary" href="#/lesson/${course.id}/U${after.id}">Next: ${after.title}</a>` : ''}${bad.length ? html`<button class="btn" data-a="redo">Say the ${bad.length} again</button>` : ''}<button class="btn primary" data-a="again">Answer differently</button></div></div>`.toString();
       el.onclick = e => { const b = e.target.closest('[data-a],[data-say]'); if (!b) return; if (b.dataset.say) speak(b.dataset.say, course); if (b.dataset.a === 'home') home(); if (b.dataset.a === 'again') run(t, L); if (b.dataset.a === 'redo') drill(bad, 'Say these again'); };
     };
     el.onclick = async e => {
@@ -123,5 +130,6 @@ export default async function talk(el) {
     };
     draw(true);
   };
-  home();
+  const one = /^([ABC][12])-(\d+)$/.exec(which || ''), direct = one && data.levels[one[1]]?.talks[one[2]];
+  if (step) run(step.talk, step.level); else if (direct) run(direct, one[1]); else home();
 }

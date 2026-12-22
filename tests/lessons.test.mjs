@@ -35,7 +35,7 @@ test('lessons: every lesson of a Spanish unit builds non-empty, null-free exerci
   const c = COURSES.es;
   const st = fresh();
   const unit = Ls.orderedUnits(c)[0];
-  for (const l of Ls.unitLessons(c, unit).filter(x => x.kind !== 'audio')) {
+  for (const l of Ls.unitLessons(c, unit).filter(x => x.kind !== 'audio' && x.kind !== 'talk')) {
     const b = Ls.buildUnitLesson(st, c, l.id, { tts: true });
     const items = b.blocks.flatMap(x => x.items);
     assert.ok(items.length > 0, l.id);
@@ -108,7 +108,7 @@ test('packs: big sentence packs become many units in band order, and unit lesson
   const kinds = Ls.unitLessons(c, u).map(l => l.kind);
   for (const k of ['learn', 'words', 'listen', 'speak', 'audio', 'write', 'read', 'review', 'test']) assert.ok(kinds.includes(k), k);
   const st = fresh();
-  for (const l of Ls.unitLessons(c, u).filter(x => x.kind !== 'audio')) {
+  for (const l of Ls.unitLessons(c, u).filter(x => x.kind !== 'audio' && x.kind !== 'talk')) {
     const items = Ls.buildUnitLesson(st, c, l.id, {}).blocks.flatMap(b => b.items);
     assert.ok(items.length && items.every(Boolean), l.id);
   }
@@ -247,7 +247,7 @@ test('lessons: every lesson of every written course builds real, null-free exerc
   let n = 0;
   // Written units only: other tests load big sentence packs into COURSES, whose units are checked separately.
   for (const c of Object.values(COURSES)) for (const u of c.units.filter(x => !x.corpus)) for (const l of Ls.unitLessons(c, u)) {
-    if (l.kind === 'audio') continue;
+    if (l.kind === 'audio' || l.kind === 'talk') continue;   // both open their own screen; talk steps are checked in goals.test.mjs
     const items = Ls.buildUnitLesson(st, c, l.id, { tts: true }).blocks.flatMap(b => b.items);
     assert.ok(items.length && items.every(Boolean), `${c.id} ${l.id} (${l.title})`);
     n++;

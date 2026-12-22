@@ -20,7 +20,7 @@ const ids = arg === 'all' ? CATALOG.filter(l => !l.via && !l.parent && (l.course
 const K = Number(process.argv[3] || 3);
 const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 const PRODUCTIVE = new Set(['recall', 'listen', 'cloze', 'order', 'sayit', 'freewrite', 'talk', 'grammar', 'dictation', 'translate', 'respond', 'produce', 'conjugate']);
-const SKILL = { speak: 'speaking', audio: 'listening', listen: 'listening', write: 'writing', read: 'reading', dialogue: 'speaking', roleplay: 'speaking', grammar: 'grammar', learn: 'vocabulary', words: 'vocabulary', review: 'review', test: 'test', letters: 'script' };
+const SKILL = { speak: 'speaking', audio: 'listening', listen: 'listening', write: 'writing', read: 'reading', dialogue: 'speaking', roleplay: 'speaking', talk: 'speaking', sounds: 'pronunciation', grammar: 'grammar', learn: 'vocabulary', words: 'vocabulary', review: 'review', test: 'test', letters: 'script' };
 const report = [];
 for (const id of ids) {
   let course;
@@ -45,7 +45,7 @@ for (const id of ids) {
       if (['learn', 'grammar', 'letters'].includes(ls[0].kind)) teachFirst++;
       for (const l of ls) {
         sk[SKILL[l.kind] || l.kind] = (sk[SKILL[l.kind] || l.kind] || 0) + 1;
-        if (l.kind === 'audio') continue;
+        if (l.kind === 'audio' || l.kind === 'talk') continue;
         const built = Ls.buildUnitLesson(state, course, l.id, { tts: true });
         const its = (built.blocks || []).flatMap(b => b.items || []).filter(Boolean);
         lessons++;

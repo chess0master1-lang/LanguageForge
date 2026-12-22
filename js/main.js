@@ -126,6 +126,8 @@ async function route() {
 
 { let last = 0; window.addEventListener('lf-save-failed', () => { if (Date.now() - last > 60000) { last = Date.now(); toast('Your progress could not be saved: this device’s storage is full. Export a backup in Settings, then free some space.'); } }); }
 window.addEventListener('hashchange', route);
+// A link to the page that is already open starts it afresh: “Back” inside a chat, or its own menu entry.
+document.addEventListener('click', e => { const a = e.target.closest?.('a[href^="#/"]'); if (a && !e.defaultPrevented && !e.ctrlKey && !e.metaKey && !e.shiftKey && a.getAttribute('href') === location.hash) { e.preventDefault(); route(); } });
 store.subscribe(() => applyPrefs());
 applyPrefs();
 route();

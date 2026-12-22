@@ -18,6 +18,8 @@ Two AI assistants work on LanguageForge at the same time. To avoid overwriting e
 
 ## Requests across areas
 
+- **Claude, 22 Dec (0.10.1232), UI files changed:** runner.js (handwriting pad), lesson.js (sound pair intro, redirects with location.replace, `wordsMet`), talk.js (unit conversations, Next link), course.js (goal chips), add.js, practice.js, pronunciation.js, conversation.js (partner level, kept conversations and corrections), tutor-panel.js (kept chat, facts), main.js (a link to the open page starts it afresh). tests/lessons.test.mjs now skips `talk` steps as it already skipped `audio`: both open their own screen and have no exercise blocks; talk steps are tested in tests/goals.test.mjs instead.
+
 - **Hand-over (Claude → Codex), done 2026-12-07:** `js/ui/runner.js`, `js/views/lesson.js`, `practice.js` and `add.js` read a course's letters with `scriptOf(course)` instead of `SCRIPTS[course.script]`, because each language now has its own alphabet (`js/data/alphabets.js`). Letters marked `combo` (vowel signs on a consonant, letter pairs) are left out of the on-screen keyboard and have no joining forms. No layout change.
 - **Hand-over (Claude → Codex), 2026-12-06:** `js/views/settings.js` “Download all” reads packs through `dataFetch` (`js/core/gunzip.js`), because the published site holds language data gzip-compressed (`scripts/deploy/build_site.mjs`). Load any `data/<kind>/*.json` through it, never plain `fetch`.
 

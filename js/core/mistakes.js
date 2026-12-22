@@ -8,7 +8,7 @@ import * as X from './exercises.js';
 export const MASTER_STREAK = 3;
 export const MASTER_DAYS = 2;
 const KEEP = 400;
-const LABEL = { inflection: 'word ending', article: 'article or gender', order: 'word order', missing: 'missing word', extra: 'extra word', word: 'wrong word', typo: 'spelling', accent: 'accent or diacritic', negation: 'negation', meaning: 'meaning', paraphrase: 'close paraphrase' };
+export const ERROR_LABEL = { inflection: 'word ending', article: 'article or gender', order: 'word order', missing: 'missing word', extra: 'extra word', word: 'wrong word', typo: 'spelling', accent: 'accent or diacritic', negation: 'negation', meaning: 'meaning', paraphrase: 'close paraphrase' };
 
 const short = (x, n = 120) => (x == null ? null : String(Array.isArray(x) ? x[0] : x).slice(0, n));
 
@@ -73,7 +73,7 @@ export function mistakeStats(state, courseId, now = Date.now()) {
   return {
     open: list.length, due: list.filter(m => mistakeDue(m, now)).length, fixing: list.filter(m => m.streak > 0).length,
     fixed: state.courses[courseId]?.mistakesFixed?.n || 0, recentFixed: state.courses[courseId]?.mistakesFixed?.recent || [],
-    byCategory: Object.entries(cats).sort((a, b) => b[1] - a[1]).map(([cat, n]) => ({ cat, label: LABEL[cat] || cat, n })),
+    byCategory: Object.entries(cats).sort((a, b) => b[1] - a[1]).map(([cat, n]) => ({ cat, label: ERROR_LABEL[cat] || cat, n })),
   };
 }
 
@@ -90,7 +90,7 @@ function typeFor(m, v, tts) {
 /** A note shown after answering, reminding the learner of the earlier mistake. */
 function reminder(m) {
   const left = Math.max(0, MASTER_STREAK - m.streak);
-  const parts = [`Mistake notebook: missed ${m.misses}×${m.cat ? ` (${LABEL[m.cat] || m.cat})` : ''}`];
+  const parts = [`Mistake notebook: missed ${m.misses}×${m.cat ? ` (${ERROR_LABEL[m.cat] || m.cat})` : ''}`];
   if (m.given) parts.push(`last time you answered “${m.given}”`);
   parts.push(m.streak ? `${m.streak} right so far, ${left} more on ${m.okDays.length >= MASTER_DAYS ? 'any day' : 'separate days'} to clear it` : `get it right ${MASTER_STREAK} times on separate days to clear it`);
   return parts.join(' · ');

@@ -6,10 +6,12 @@ import { COURSES } from '../data/courses/registry.js';
 import { ensureCourse } from '../core/learner.js';
 import { courseOutline, courseProgress, lessonsDone, skippedUnits, unitComplete, KIND_SKILL } from '../core/lessons.js';
 import { mistakeList, mistakeStats, mistakeDue, MASTER_STREAK } from '../core/mistakes.js';
+import { OBJECTIVES } from '../core/curriculum.js';
+import { goalsOf } from '../core/goals.js';
 import { weeklyReport, reportLines, recommendations } from '../core/report.js';
 
 const PAGE = 30;
-const KIND_ICON = { audio: 'volume', learn: 'book', words: 'vault', listen: 'volume', speak: 'mic', write: 'pen', read: 'book', review: 'practice', test: 'award', grammar: 'grammar', dialogue: 'chat', roleplay: 'chat', letters: 'pen' };
+const KIND_ICON = { audio: 'volume', sounds: 'volume', talk: 'chat', learn: 'book', words: 'vault', listen: 'volume', speak: 'mic', write: 'pen', read: 'book', review: 'practice', test: 'award', grammar: 'grammar', dialogue: 'chat', roleplay: 'chat', letters: 'pen' };
 
 export default function course(el, [courseId, focus]) {
   const c = COURSES[courseId] || activeCourse();
@@ -39,6 +41,8 @@ export default function course(el, [courseId, focus]) {
       ${(() => { const recs = recommendations(s, c); const rep = weeklyReport(s, c); return html`<div class="grid g2" style="margin-top:16px">
         <div class="card"><h3>Recommended for you</h3>${recs.length ? html`<div class="stack" style="margin-top:8px">${recs.map(r => html`<a class="card flat" style="text-decoration:none;color:inherit;padding:10px 12px" href="${r.href}"><strong>${r.label}</strong><div class="tiny faint">${r.why}</div></a>`)}</div>` : html`<p class="small muted">You have finished every lesson in this course.</p>`}</div>
         <div class="card"><h3>Your week</h3><ul class="small" style="margin:8px 0 0;padding-left:18px">${reportLines(rep).map(l => html`<li style="margin-bottom:4px">${l}</li>`)}</ul>${rep.level ? html`<p class="tiny faint" style="margin-top:6px">Current estimate: about ${rep.level.label} (an internal estimate from your answers, not a certificate).</p>` : ''}</div></div>`; })()}
+      <div class="card" style="margin-top:16px"><h3 id="goals-h">What do you want ${c.name} for?</h3><p class="small muted">Words, conversations and texts for these goals come first. Every goal still leads through all four skills.</p>
+        <div class="row" role="group" aria-labelledby="goals-h" style="flex-wrap:wrap;gap:8px;margin-top:10px">${Object.entries(OBJECTIVES).filter(([k]) => goalsOf(s.courses[c.id]).includes(k) || (c.framework === 'textual') === ['liturgical', 'historical'].includes(k) || (c.framework === 'textual' && ['literature', 'academic'].includes(k))).map(([k, x]) => html`<button class="chip ${goalsOf(s.courses[c.id]).includes(k) ? 'on' : ''}" data-goal="${k}" aria-pressed="${goalsOf(s.courses[c.id]).includes(k)}">${x.label}</button>`)}</div></div>
       ${ms.open ? notebook(s, c, ms, focus === 'mistakes') : ''}
       <div class="section-title"><h2>Sections</h2><span class="small muted">Lessons can be done in any order; the Continue button follows the path.</span></div>
       <div class="stack" id="sections">${outline.sections.map((sec, i) => { const ps = prog.sections[i]; return html`<details class="card" data-sec="${i}" ${i === openSec ? 'open' : ''}>
@@ -59,7 +63,7 @@ export default function course(el, [courseId, focus]) {
         return html`<div class="unit-node ${complete || sk ? 'done' : isNow ? 'now' : ''}" style="margin-bottom:10px"><div class="unit-dot">${complete ? icon('check', 20) : (unit.k || unit.n)}</div>
           <div style="min-width:0;flex:1"><div class="row between"><strong>${unit.title}</strong><span class="tiny faint">${sk ? 'Skipped (placed above) · ' : ''}${d}/${lessons.length}</span></div>
           <p class="small muted" style="margin:4px 0">${unit.goal}</p>
-          <div class="row" style="flex-wrap:wrap;gap:6px;margin-top:6px">${lessons.map(l => html`<a class="chip ${done[l.id] ? 'on' : ''}" href="${l.kind === 'audio' ? `#/audio/${c.id}/${l.id}` : `#/lesson/${c.id}/U${l.id}`}" title="${l.title} · ${KIND_SKILL[l.kind] || ''}">${done[l.id] ? icon('check', 14) : icon(KIND_ICON[l.kind] || 'book', 14)} ${l.title.length > 34 ? `${l.title.slice(0, 32)}…` : l.title}</a>`)}</div>
+          <div class="row" style="flex-wrap:wrap;gap:6px;margin-top:6px">${lessons.map(l => html`<a class="chip ${done[l.id] ? 'on' : ''}" href="${l.kind === 'audio' || l.kind === 'talk' ? `#/${l.kind}/${c.id}/${l.id}` : `#/lesson/${c.id}/U${l.id}`}" title="${l.title} · ${KIND_SKILL[l.kind] || ''}">${done[l.id] ? icon('check', 14) : icon(KIND_ICON[l.kind] || 'book', 14)} ${l.title.length > 34 ? `${l.title.slice(0, 32)}…` : l.title}</a>`)}</div>
           <div class="row" style="margin-top:8px"><a class="btn sm ${isNow ? 'primary' : ''}" href="#/lesson/${c.id}/U${nextL.id}">${d ? 'Continue' : 'Start'} ${icon('arrow', 14)}</a></div></div></div>`;
       });
       const more = from + PAGE < sec.units.length;
@@ -72,6 +76,12 @@ export default function course(el, [courseId, focus]) {
       det.addEventListener('toggle', () => { if (det.open && !det.dataset.filled) fill(det); });
     });
     el.onclick = e => {
+      const gb = e.target.closest('[data-goal]');
+      if (gb) {
+        const g = gb.dataset.goal;
+        store.update(st => { const cs = ensureCourse(st, c.id), now = goalsOf(cs); cs.goals = now.includes(g) ? now.filter(x => x !== g) : [...now, g]; if (!cs.goals.length && cs.path) cs.path.objectives = []; });
+        const on = goalsOf(S().courses[c.id]).includes(g); gb.classList.toggle('on', on); gb.setAttribute('aria-pressed', on); return;
+      }
       const m = e.target.closest('[data-more]');
       if (m) { const det = m.closest('details'); const from = Number(m.dataset.more); m.remove(); det.querySelector('[data-skipto]')?.parentElement.remove(); fill(det, from); return; }
       const sk = e.target.closest('[data-skipto]');

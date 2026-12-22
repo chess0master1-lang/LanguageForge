@@ -3,6 +3,7 @@
 ## State, 22 December 2026: read this first
 
 D = C:/Users/chess/LanguageForge-data, L = C:/Users/chess/LanguageForge-downloads.
+- **0.10.1232 (22 Dec):** sound pairs and conversations as unit steps, goals.js, memory.js, letters by hand (PROGRESS). Next: BACKLOG section 00, first open item. Publish in one push: a second push soon after cancels the first deployment. German sentence 1341137 ("Sie liebt ihn." = "She likes him.") is wrong and still in.
 - **0.10.1231 (22 Dec):** own texts page; before it, 0.10.1230: five strengths per word (facets.js), one next step and memory checks (next.js), local workforce (docs/LOCAL_WORKFORCE.md: read before using a local model; the graphics card is reserved for StudioForge while `status` or the hold says so). Queue: benchmarks of 9B models per language, then `check` jobs; review `flags.jsonl`.
 - **0.10.1228 (22 Dec):** lazy course registry, strict marking, three-tap start (PROGRESS). After changing js/data/courses/index.js or a course file run `node scripts/dev/course_parts.mjs` (attest --install does). Test server: scripts/dev/serve.py (Python's own http.server cuts files off under load). 0.10.1229: Explain panel, say-it stack, own-computer model (`ai.provider` pc). Next: BACKLOG section 00, first open item.
 - Resumed 22 Dec with the "Ultimate objective" directive (MISSION, first section). Still to restart: authors for skills is, talk lt, skills gl; `bash D/speech/cpu.sh it pt es` (6 of 30 Italian tapes done); `bash D/llm/batch.sh` with WebLLM 0.2.86 set locally.

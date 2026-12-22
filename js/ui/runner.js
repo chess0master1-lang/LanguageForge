@@ -57,6 +57,7 @@ export function createRunner(el, o) {
   const paused = kind => { const p = S().profile; return (kind === 'speak' ? p.noSpeakUntil : p.noAudioUntil) > Date.now(); };
   const needsAudio = e => !e.prompt && (e.audio || e.audioUrl) || e.type === 'listen' || e.type === 'dictation';
   const skippable = e => e && ((e.input === 'speak' && paused('speak')) || (needsAudio(e) && paused('audio')));
+  let trace = null, traceTries = 0;   // the handwriting pad of the open exercise
   let extra = null, parts = null;   // “Try a similar one”: asked between two items, outside the score
   const advance = () => { if (!ex?.follow) idx++; show(); };
   // The words of a sentence, each one opening its entry when tapped.
@@ -131,7 +132,9 @@ export function createRunner(el, o) {
           <div class="ex-actions" id="acts">${actionsHTML()}</div>
         </section>
       </div>`;
+    trace = null; traceTries = 0;
     wire();
+    if (ex.input === 'trace') { const host = el.querySelector('#trace'); import('./trace.js').then(m => { if (host.isConnected) trace = m.mountTrace(host, ex.glyph, course); }); }
     if (ex.autoplay && audioAvail) { const mine = ex; setTimeout(() => { if (ex === mine && !answered) play(1); }, 250); }
     const inp = el.querySelector('.answer-input');
     if (!matchMedia('(hover: none)').matches) (inp || el).focus({ preventScroll: true });   // number keys work at once
@@ -153,6 +156,7 @@ export function createRunner(el, o) {
     if (e.input === 'choice') {
       return html`<div class="choices" role="group">${e.choices.map((c, i) => html`<button class="choice" data-choice="${i}"><span class="k">${i + 1}</span><span>${e.choicesTl ? tl(c, course) : c}${e.choiceSubs ? html`<small>${e.choiceSubs[i]}</small>` : ''}</span></button>`)}</div>`;
     }
+    if (e.input === 'trace') return html`<div id="trace"></div><div class="row" style="justify-content:center;margin-top:10px"><button class="btn sm" data-act="trace-clear">Clear</button><button class="btn sm" data-act="trace-guide">Show or hide the shape</button></div><p id="trace-note" class="small" role="status" style="text-align:center;margin-top:8px"></p>`;
     if (e.input === 'order') {
       return html`<div class="tokens" id="line" aria-label="Your sentence" dir="${course.dir}"></div>
         <div class="tokens bank" id="bank" dir="${course.dir}">${e.tokens.map((t, i) => html`<button class="tok" data-tok="${i}">${tl(t, course)}</button>`)}</div>`;
@@ -193,6 +197,7 @@ export function createRunner(el, o) {
   function actionsHTML() {
     if (answered) return html`<span class="spacer"></span><button class="btn primary lg" data-act="next" id="next">${L('Continue', 2)} ${icon('arrow')}</button>`;
     if (ex.input === 'choice') return html`<button class="btn ghost" data-act="skip">I don’t know</button>`;
+    if (ex.input === 'trace') return html`<button class="btn ghost" data-act="skip">Skip</button><span class="spacer"></span><button class="btn primary lg" data-act="check" id="check">${L('Check', 2)}</button>`;
     if (ex.input === 'speak' && !hasSR(course)) return html`<button class="btn ghost sm" data-act="no-speak">Can’t speak now</button><span class="muted small">How did it go?</span>${selfButtons()}`;
     if (ex.input === 'long') return html`<button class="btn ghost" data-act="skip">Skip</button><span class="spacer"></span><button class="btn primary lg" data-act="check">${L('Check', 2)}</button>`;
     if (ex.input === 'speak') return html`<button class="btn ghost" data-act="skip">Skip</button><button class="btn ghost sm" data-act="no-speak">Can’t speak now</button>`;
@@ -219,7 +224,9 @@ export function createRunner(el, o) {
       if (act === 'play-ctx') { for (const [, line] of ex.context.lines) { if (!(await speak(line, course))) break; } }
       if (act === 'hint') { hinted = true; el.querySelector('#hint').textContent = ex.hint; }
       if (act === 'check') check();
-      if (act === 'skip') { if (ex.input === 'speak' || (ex.audio && !tts && !ex.audioUrl && !ex.prompt)) { advance(); } else submit({ verdict: 'wrong', given: '' }); }   // no voice or no microphone is not a mistake
+      if (act === 'trace-clear') trace?.clear();
+      if (act === 'trace-guide') trace?.toggleGuide();
+      if (act === 'skip') { if (ex.input === 'speak' || ex.input === 'trace' || (ex.audio && !tts && !ex.audioUrl && !ex.prompt)) { advance(); } else submit({ verdict: 'wrong', given: '' }); }   // no voice or no microphone is not a mistake
       if (act === 'next') { advance(); }
       if (act === 'accept') accept();
       if (act === 'ask') { if (!answered) hinted = true; openTutor({ course, context: answered ? { prompt: ex.prompt || ex.audio, expected: ex.answer?.[0], given: current.given, explain: ex.explain, type: typeLabel(ex) } : { prompt: ex.prompt, type: typeLabel(ex), open: true } }); }
@@ -283,7 +290,8 @@ export function createRunner(el, o) {
 
   function pickChoice(i) {
     const choice = ex.choices[i];
-    const ok = normalize(choice, course.script) === normalize(ex.answer[0], course.script) || choice === ex.answer[0];
+    // two choices may differ only in an accent or tone mark: then the exact one is asked for
+    const ok = choice === ex.answer[0] || (!ex.choices.includes(ex.answer[0]) && normalize(choice, course.script) === normalize(ex.answer[0], course.script));
     el.querySelectorAll('.choice').forEach((b, j) => {
       if (ex.choices[j] === ex.answer[0]) b.classList.add('right');
       else if (j === i) b.classList.add('wrong');
@@ -302,6 +310,14 @@ export function createRunner(el, o) {
     if (ex.input === 'order') {
       const given = [...el.querySelectorAll('#line .tok')].map(b => b.textContent.trim()).join(ex.joiner ?? ' ');
       return submit({ ...smartGrade(given, ex, course), given });
+    }
+    if (ex.input === 'trace') {
+      const r = trace?.score(); if (!r) return;
+      const note = el.querySelector('#trace-note'), ok = r.precision > 0.7 && r.recall > 0.45;
+      if (r.ink < 30) { note.textContent = 'Draw the letter first.'; return; }
+      if (!ok && ++traceTries < 2) { note.textContent = r.recall <= 0.45 ? 'Part of the letter is missing. Try once more.' : 'Your line leaves the shape. Try once more.'; trace.clear(); return; }
+      note.textContent = '';
+      return submit({ verdict: ok ? 'correct' : r.precision > 0.5 && r.recall > 0.3 ? 'close' : 'wrong', given: '', note: `${Math.round(r.recall * 100)}% of the shape covered, ${Math.round(r.precision * 100)}% of your line on it.` });
     }
     if (ex.input === 'long') return checkLong();
     const given = el.querySelector('#ans')?.value || '';

@@ -1,13 +1,15 @@
 // Tutor panel: reachable from any exercise without leaving it.
 import { html, raw, icon, tl } from '../lib/dom.js';
-import { sheet, S, md } from '../app.js';
+import { sheet, S, store, md } from '../app.js';
 import { referenceAnswer, askAI, aiReady, systemPrompt, learnerBrief } from '../core/tutor.js';
 import { overall } from '../core/learner.js';
 import { mistakeList } from '../core/mistakes.js';
+import { tutorChat, saveTutorChat, forModel, forget } from '../core/memory.js';
+import { learnerFacts } from '../core/next.js';
 import { levelLabel } from '../data/courses/registry.js';
 
+const rooms = new Map(); // per-course: the open chat, shared by every panel of the course while an answer is on its way
 const about = new Map(); // per-course: the exercise the AI was last told about
-const history = new Map(); // per-course AI chat, kept in memory for this session only
 
 export function openTutor({ course, context = null, initial = '' } = {}) {
   if (!course) return;
@@ -31,7 +33,8 @@ export function openTutor({ course, context = null, initial = '' } = {}) {
     <div id="tab-ai" hidden>
       ${aiOn ? html`<p class="tiny faint">${s.ai.provider === 'pc' ? `Answers come from ${s.ai.pcModel} on your own computer. Nothing is billed.` : s.ai.provider === 'local' ? `Answers come from the on-device model (${s.ai.localModel}); nothing leaves this device and nothing is billed.` : `Answers come from Claude (${s.ai.model}) using your own API key; usage is billed to your Anthropic account.`} They are labelled AI-generated and can be wrong — especially for low-resource languages.</p>
         <div class="chat" id="ai-chat" style="margin:10px 0"></div>
-        <form id="ai-form" class="row nowrap"><input class="input" id="ai-q" placeholder="Ask anything about ${course.name}…"><button class="btn primary">Ask</button></form>`
+        <form id="ai-form" class="row nowrap"><input class="input" id="ai-q" placeholder="Ask anything about ${course.name}…"><button class="btn primary">Ask</button></form>
+        <div class="row" style="margin-top:8px"><span class="tiny faint">This chat is kept on your device until you delete it.</span><span class="spacer"></span><button type="button" class="btn ghost sm" id="ai-forget" hidden>Delete this chat</button></div>`
       : html`<div class="callout">${icon('info')}<div>The AI tutor is optional and off. Turn it on in Settings → AI tutor, with the free on-device model or your own Anthropic API key. Without it, the reference tutor answers from verified course content only.</div></div>`}
     </div>`.toString(), { label: 'Tutor' });
 
@@ -51,14 +54,19 @@ export function openTutor({ course, context = null, initial = '' } = {}) {
     refOut.querySelectorAll('[data-close]').forEach(a => a.addEventListener('click', () => el.previousSibling?.click?.()));
   };
   el.querySelector('#ref-form').onsubmit = e => { e.preventDefault(); runRef(el.querySelector('#ref-q').value); };
-  if (context?.open && !initial) refOut.innerHTML = '<p class="muted small">Search for a word or a rule. The answer to this exercise appears here after you have tried it.</p>';
+  const facts = !context && !initial && cs ? learnerFacts(s, course) : [];
+  if (facts.length) refOut.innerHTML = html`<div class="card flat"><strong>About your learning</strong><ul class="small" style="margin:8px 0 0;padding-left:18px">${facts.map(f => html`<li style="margin-bottom:4px">${f.href ? html`<a href="${f.href}">${f.text}</a>` : f.text}</li>`)}</ul></div>`.toString();
+  else if (context?.open && !initial) refOut.innerHTML = '<p class="muted small">Search for a word or a rule. The answer to this exercise appears here after you have tried it.</p>';
   else runRef(initial);
 
   if (aiOn) {
     const chat = el.querySelector('#ai-chat');
-    const msgs = history.get(course.id) || [];
-    history.set(course.id, msgs);
-    const draw = () => { chat.innerHTML = msgs.map(m => html`<div class="msg ${m.role === 'user' ? 'me' : 'bot'}">${m.role === 'assistant' ? html`<span class="tag ai">AI-generated</span><br>` : ''}${m.role === 'assistant' ? raw(md(m.content)) : m.content}</div>`).join(''); chat.lastElementChild?.scrollIntoView({ block: 'nearest' }); };
+    const room = rooms.get(course.id)?.busy ? rooms.get(course.id) : { msgs: tutorChat(S(), course.id).slice(), busy: 0, gen: 0 };
+    rooms.set(course.id, room);
+    const keep = () => store.update(st => saveTutorChat(st, course.id, room.msgs));
+    el.querySelector('#ai-forget').onclick = () => { room.msgs = []; room.busy = 0; room.gen++; about.delete(course.id); store.update(st => forget(st, course.id, 'tutor')); draw(); };
+    const draw = () => { el.querySelector('#ai-forget').hidden = !room.msgs.length; chat.innerHTML = room.msgs.map(m => html`<div class="msg ${m.role === 'user' ? 'me' : 'bot'}">${m.role === 'assistant' ? html`<span class="tag ai">AI-generated</span><br>` : ''}${m.role === 'assistant' ? raw(md(m.content)) : m.shown || m.content}</div>`).join('') + (room.busy ? '<div class="msg bot">…</div>' : ''); chat.lastElementChild?.scrollIntoView({ block: 'nearest' }); };
+    room.draw = draw;   // the panel opened last shows the answer
     draw();
     el.querySelector('#ai-form').onsubmit = async e => {
       e.preventDefault();
@@ -68,14 +76,14 @@ export function openTutor({ course, context = null, initial = '' } = {}) {
       if (fresh) about.set(course.id, now);
       const content = !fresh ? q : context.open ? `Context — I have not answered this exercise yet (${context.type}): "${context.prompt || ''}". Help me think, but do not give the answer.\n\nQuestion: ${q}`
         : `Context — exercise (${context.type}): "${context.prompt}". Expected: "${context.expected || ''}". My answer: "${context.given || ''}". Course explanation: "${context.explain || ''}".\n\nQuestion: ${q}`;
-      msgs.push({ role: 'user', content }); draw();
-      chat.insertAdjacentHTML('beforeend', '<div class="msg bot" id="typing">…</div>');
+      room.msgs.push({ role: 'user', content, ...(content !== q ? { shown: q } : {}) }); room.busy++; keep(); draw();
+      const gen = room.gen, reply = m => { if (gen !== room.gen) return false; room.busy--; room.msgs.push({ role: 'assistant', ...m }); return true; };   // deleted meanwhile: the answer goes too
       try {
         const mistakes = mistakeList(S(), course.id).slice(0, 8).map(m => `“${m.given || '(no answer)'}” for “${m.want}”${m.cat ? ` (${m.cat})` : ''}`);
-        const res = await askAI(S().ai, { system: systemPrompt({ course, levelLabel: lvl, mode: S().profile.tutorMode, mistakes, extra: learnerBrief(S(), course) }), messages: msgs.filter(m => !m.failed).map(m => ({ role: m.role, content: m.content })) });
-        msgs.push({ role: 'assistant', content: res.text });
-      } catch (err) { msgs.push({ role: 'assistant', content: `⚠️ ${err.message}`, failed: true }); }
-      draw();
+        const res = await askAI(S().ai, { system: systemPrompt({ course, levelLabel: lvl, mode: S().profile.tutorMode, mistakes, extra: learnerBrief(S(), course) }), messages: forModel(room.msgs) });
+        if (reply({ content: res.text })) keep();
+      } catch (err) { reply({ content: `⚠️ ${err.message}`, failed: true }); }
+      room.draw();
     };
   }
 }

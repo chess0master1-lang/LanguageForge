@@ -50,9 +50,35 @@ function index(course) {
     }
     return out;
   };
-  ix = { byUnit, dialogues: share(course.dialogues, 'd'), scenarios: share(course.scenarios, 's'), texts: share(course.texts, 't'), writing: share(course.writing, 'w') };
+  // Sound pairs, one contrast a unit from the second unit on; reacting conversations over the units of their level.
+  const teach = course.units.filter(u => !u.corpus && byUnit.get(u.n)?.some(v => !v.sentence)), core = course.units.filter(u => u.part === 'Core words');
+  const host = teach.length ? teach.slice(1) : core, sounds = new Map();
+  if (course.framework !== 'textual') X.pairSounds(course).slice(0, host.length).forEach((s, i) => sounds.set(host[i].n, s));
+  const talks = new Map();
+  for (const [L, d] of Object.entries(course.talk?.levels || {})) {
+    const at = teach.filter(u => u.level === L), us = at.length ? at : course.units.filter(u => u.talk && u.level === L);
+    if (us.length) (d.talks || []).forEach((t, i) => { const n = us[Math.floor(i * us.length / d.talks.length)].n; if (!talks.has(n)) talks.set(n, []); talks.get(n).push(t); });
+  }
+  ix = { byUnit, sounds, talks, dialogues: share(course.dialogues, 'd'), scenarios: share(course.scenarios, 's'), texts: share(course.texts, 't'), writing: share(course.writing, 'w') };
   indexCache.set(course, ix);
   return ix;
+}
+/** The reacting conversation behind a unit lesson id like “3.talk.1”, or null. */
+export function talkOf(course, lessonId) {
+  const m = /^(\d+)\.talk\.(\d+)$/.exec(lessonId || ''), t = m && index(course).talks.get(Number(m[1]))?.[m[2] - 1];
+  if (!t) return null;
+  const at = Object.entries(course.talk.levels).find(([, d]) => d.talks?.includes(t));
+  return { talk: t, level: at[0] };
+}
+/** The words a finished block introduced. Letter, grammar and sound blocks introduce none. */
+export const wordsMet = b => (b.id === 'new' && b.intro?.kind === 'vocab' ? b.intro.items : []);
+/** The lesson after this one: in the same unit, else the first of the next unit. */
+export function lessonAfter(course, lessonId) {
+  const all = orderedUnits(course), i = all.findIndex(u => u.n === Number(String(lessonId).split('.')[0])); if (i < 0) return null;
+  const ls = unitLessons(course, all[i]), k = ls.findIndex(l => l.id === lessonId);
+  if (ls[k + 1]) return ls[k + 1];
+  for (const u of all.slice(i + 1)) { const x = unitLessons(course, u); if (x.length) return x[0]; }
+  return null;
 }
 /** Vocabulary (words or sentences) introduced in unit n. */
 export function unitItems(course, n) { return index(course).byUnit.get(n) || []; }
@@ -103,8 +129,8 @@ export function skippedUnits(state, course) {
 }
 
 // ---- lesson outlines ---------------------------------------------------------------------------------------------
-const KIND_TITLE = { learn: 'Learn', words: 'Words in context', listen: 'Listening', speak: 'Speaking', write: 'Writing', read: 'Reading', review: 'Review', test: 'Unit test', grammar: 'Grammar', dialogue: 'Dialogue', roleplay: 'Role-play', letters: 'Letters', audio: 'Audio lesson (hands-free)' };
-export const KIND_SKILL = { learn: 'vocabulary', words: 'vocabulary', listen: 'listening', speak: 'speaking', write: 'writing', read: 'reading', review: 'mixed', test: 'mixed', grammar: 'grammar', dialogue: 'listening', roleplay: 'speaking', letters: 'script', audio: 'listening' };
+const KIND_TITLE = { learn: 'Learn', words: 'Words in context', listen: 'Listening', speak: 'Speaking', write: 'Writing', read: 'Reading', sounds: 'Hear the difference', talk: 'Conversation', review: 'Review', test: 'Unit test', grammar: 'Grammar', dialogue: 'Dialogue', roleplay: 'Role-play', letters: 'Letters', audio: 'Audio lesson (hands-free)' };
+export const KIND_SKILL = { learn: 'vocabulary', words: 'vocabulary', listen: 'listening', speak: 'speaking', talk: 'speaking', sounds: 'pronunciation', write: 'writing', read: 'reading', review: 'mixed', test: 'mixed', grammar: 'grammar', dialogue: 'listening', roleplay: 'speaking', letters: 'script', audio: 'listening' };
 
 // A hands-free audio lesson needs native recordings or a language the device can be asked to speak.
 const hasAudio = (course, items) => !!(course.tts?.length || items.some(v => v.audio));
@@ -114,7 +140,7 @@ export function unitLessons(course, unit) {
   const ix = index(course);
   const items = unitItems(course, unit.n);
   const L = [];
-  const add = (kind, k, title) => L.push({ id: `${unit.n}.${kind}${k ? `.${k}` : ''}`, unit: unit.n, kind, k: k || 0, title: title || KIND_TITLE[kind] });
+  const add = (kind, k, title, extra = false) => L.push({ id: `${unit.n}.${kind}${k ? `.${k}` : ''}`, unit: unit.n, kind, k: k || 0, title: title || KIND_TITLE[kind], ...(extra ? { extra } : {}) });
   const sentences = items.filter(v => v.sentence), words = items.filter(v => !v.sentence);
   if (!items.length) {
     if (unit.part === 'Comprehension') { course.grammar.filter(g => g.u === unit.n && g.intro).forEach((g, i) => add('grammar', i + 1, g.title)); (course.comprehension || []).filter(t => t.u === unit.n).forEach((t, i) => add('read', i + 1, `${t.audio ? 'Listen' : 'Passage'}: ${t.title}`)); if (L.length) { add('test'); return L; } }
@@ -147,7 +173,10 @@ export function unitLessons(course, unit) {
   (ix.dialogues.get(unit.n) || []).forEach((d, i) => add('dialogue', i + 1, `Dialogue: ${d.title}`));
   (ix.scenarios.get(unit.n) || []).forEach((sc, i) => add('roleplay', i + 1, `Role-play: ${sc.title}`));
   (ix.texts.get(unit.n) || []).forEach((t, i) => add('read', i + 1, `Reading: ${t.title}`));
+  // `extra`: added after learners had finished units, so a finished unit stays finished without them
+  if (ix.sounds.has(unit.n)) add('sounds', 0, `Hear the difference: ${ix.sounds.get(unit.n).name}`, true);
   add('speak');
+  (ix.talks.get(unit.n) || []).forEach((t, i) => add('talk', i + 1, `Conversation: ${t.title}`, true));
   if (hasAudio(course, items)) add('audio');
   add('write', 0, (ix.writing.get(unit.n) || []).length ? `Writing: ${(ix.writing.get(unit.n))[0].prompt.slice(0, 60)}…` : 'Writing');
   add('review'); add('test');
@@ -188,7 +217,7 @@ export function unitComplete(state, course, unit) {
   const done = lessonsDone(state, course.id);
   const ls = unitLessons(course, unit);
   const test = ls.find(l => l.kind === 'test');
-  return !!ls.length && ((test && (done[test.id]?.best || 0) >= 0.8) || ls.every(l => done[l.id]));
+  return !!ls.length && ((test && (done[test.id]?.best || 0) >= 0.8) || ls.every(l => l.extra || done[l.id]));
 }
 /** Is this unit below the learner's placement, or skipped? */
 export function unitBelowLearner(state, course, u, skipped = skippedUnits(state, course)) {
@@ -269,10 +298,25 @@ export function buildUnitLesson(state, course, lessonId, opts = {}) {
 
   switch (lesson.kind) {
     case 'audio': break; // played by the audio view (js/views/audio.js), not as exercises
+    case 'talk': break;  // held in the conversation view (js/views/talk.js)
+    case 'sounds': {
+      const usable = x => x.pairs.some((_, i) => X.minimalPairExercise(course, x, i, rnd, !!opts.tts));
+      // Without a voice, a contrast that needs one gives way to a contrast with transcriptions.
+      const mine = ix.sounds.get(unit.n), s = usable(mine) ? mine : (course.soundPairs || [])[Math.max(0, [...ix.sounds.values()].indexOf(mine)) % (course.soundPairs?.length || 1)];
+      if (!s) break;
+      const pr = s.pairs.map((p, i) => i), hear = k => shuffled(pr, rnd).slice(0, 6).map(i => X.minimalPairExercise(course, s, i, rnd, !!opts.tts)).map(e => e && k ? { ...e, cardId: null } : e);
+      block('sounds', s === mine ? lesson.title : `Hear the difference: ${s.name}`, 'language', opts.tts ? 'The two words differ in one sound. First tell them apart by ear.' : 'The two words differ in one sound. No voice is available here, so you work from the transcription.', [...hear(0), ...hear(1)], { intro: { kind: 'pairs', s } });
+      if (opts.tts) block('say', 'Now say both', 'output', 'Say one word, then the other, and make the difference clear.', shuffled(pr, rnd).slice(0, 3).flatMap(i => { const [a, b, ga, gb, , , ra, rb] = s.pairs[i]; return [[a, ga, ra], [b, gb, rb]].map(([t, en, tr]) => { const e = X.speakingExercise(course, { t, en, tr: tr || null, lvl: 1 }, 'shadow', o); return e && { ...e, cardId: null, cardKind: null, cardRef: null }; }); }));
+      break;
+    }
     case 'letters': {
       const letters = scriptOf(course)?.letters || [];
       const idx = [...Array(letters.length).keys()].slice((lesson.k - 1) * LETTERS_PER_LESSON, lesson.k * LETTERS_PER_LESSON);
       block('new', lesson.title, 'language', 'Meet each letter, then recognise and write it.', idx.flatMap(i => [X.letterExercise(course, i, 'letter', o), X.letterExercise(course, i, 'letterpick', o)]), { intro: { kind: 'letters', idx } });
+      if (course.script !== 'han') block('trace', 'Write the letters', 'language', 'Trace each letter once. The app measures how well your line covers the shape; stroke order is not checked.', idx.map(i => X.traceExercise(course, i)));
+      const met = new Set([...Array(lesson.k * LETTERS_PER_LESSON).keys()]), now = new Set(idx), withNew = X.wordsFrom(course, met, 7, now), has = new Set(withNew);
+      const src = [...shuffled(withNew.slice(0, 18), rnd), ...(withNew.length < 6 ? shuffled(X.wordsFrom(course, met).filter(v => !has.has(v)).slice(0, 18), rnd) : [])].slice(0, 6);   // the course's own words come first, then the most frequent
+      block('letterwords', 'Real words from these letters', 'language', 'Every letter in these words is one you have met.', [...(opts.tts ? src.slice(0, 4).map(v => X.firstLetterExercise(course, v, rnd)) : []), ...src.map(v => X.spellExercise(course, v, rnd))]);
       break;
     }
     case 'learn': {

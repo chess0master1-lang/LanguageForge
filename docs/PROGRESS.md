@@ -4,6 +4,15 @@ _Last updated: 2026-12-03_
 
 This document records what is built, what is verified, what is limited, and what comes next. It is deliberately candid: nothing listed as "done" is a placeholder.
 
+## 2026-12-22 — Sound pairs and conversations in the units, goals that count, a tutor that remembers, letters by hand (0.10.1232)
+
+- **Fixed, in the app since 30 November:** every lesson of the Letters kind stopped after its last question ("Continue" did nothing, the lesson was never recorded). Found in the browser, not by the tests; `wordsMet` in lessons.js is now tested.
+- Sound pairs: 3,554 pairs of words that differ in one sound, 139 languages, from Wiktionary transcriptions (scripts/curriculum/build_pairs.py, CC BY-SA). An independent review of the first version found wrong accents, mixed readings and vulgar words; the rules now demand the accent the course teaches, one reading, and agreement with the romanization. Model-free, not checked by native speakers.
+- Conversations are steps of a unit. Sound and conversation steps are extra: a unit already finished stays finished.
+- Goals bring forward words, texts, role plays and sound work; at least one new item is always the current unit's, and texts above the level come last.
+- Tutor chat, corrections and the last ten AI conversations stay on the device, each with a delete button. AI conversations saved after every reply.
+- Checked in the browser at phone size; AI parts with a stand-in reply, not a real model. Not tried: a real microphone, an iPhone.
+
 ## 2026-12-22 — Your own texts; words in questions open on tap
 
 - `#/own/<course>`: paste or open text, .srt or .vtt, optionally with sound; subtitles play line by line; share of learned words per page. Kept in IndexedDB on the device, not in the backup.

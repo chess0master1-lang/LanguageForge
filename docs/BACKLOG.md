@@ -11,15 +11,17 @@ Full list with fixes: docs/COMPARISON.md, "Feature matrix, audit of 22 December 
 - [x] Explain my answer: examples, other accepted answers and a follow-up exercise, for every course; words in the feedback open on tap.
 - [x] Tap a word in the question itself (counts as a hint); dictionary fallback for words the course lacks.
 - [x] Say-it-from-memory stack at the end of vocabulary lessons.
-- [ ] Pronunciation pairs and conversations as steps of the unit.
+- [x] Pronunciation pairs (139 languages, data/pairs) and conversations as steps of the unit.
 - [x] Each word tracked apart for reading, recall, spelling, listening and saying; exercise chosen by the weakest (js/core/facets.js).
 - [x] One explained next step on Today; memory check of words not seen for 7, 30 or 90 days (js/core/next.js).
-- [ ] Goals that change words, scenarios and order; proven level beside the estimate.
+- [x] Goals that change words, scenarios, texts and sound work (js/core/goals.js).
+- [ ] Proven level beside the estimate; the goals question in the quick start.
 - [x] Own articles, books, subtitles and audio (`#/own/<course>`, js/core/own.js), tap to review.
 - [ ] Own material: EPUB and PDF, words of a text as a review set, inflected forms found through their base word.
 - [x] Connect a model on the learner's own PC (tried with qwen3.5:9b through Ollama: 3 to 4 s an answer).
-- [ ] A tutor that remembers past conversations; conversation levels and saved corrections.
-- [ ] Letters: writing and hearing them; feedback on free writing without AI.
+- [x] A tutor that remembers past conversations; conversation levels and saved corrections (js/core/memory.js).
+- [x] Letters: tracing them, hearing a word's first letter, building words from known letters.
+- [ ] Stroke order; feedback on free writing without AI. Sound pairs for Hebrew and Persian need better transcriptions (too few match the accent taught).
 
 ## 0. A0–C1 completion across all skills (owner's directive, 2 December night: top priority)
 

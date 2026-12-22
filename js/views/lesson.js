@@ -10,7 +10,7 @@ import { recorder, celebrate } from '../ui/record.js';
 import { scriptOf, joiningForms, drillGlyph } from '../data/scripts.js';
 import { fmtMorph, srcLine, audioUrlOf } from '../core/exercises.js';
 import { streakState, MILESTONES, earnFreezes } from '../core/streak.js';
-import { buildUnitLesson, markLessonDone, buildJumpTest, markJump, JUMP_PASS } from '../core/lessons.js';
+import { wordsMet, buildUnitLesson, markLessonDone, buildJumpTest, markJump, JUMP_PASS } from '../core/lessons.js';
 import { mistakeItems, mistakeStats } from '../core/mistakes.js';
 import { memoryCheck, saveMemoryCheck } from '../core/next.js';
 
@@ -30,7 +30,8 @@ export default function lesson(el, [courseId, mode]) {
   const jumpIndex = typeof mode === 'string' && /^J\d+$/.test(mode) ? Number(mode.slice(1)) : null;
   const exitHref = unitLessonId || jumpIndex != null || mode === 'mistakes' ? `#/course/${courseId}` : '#/today';
   let plan;
-  if (unitLessonId && /\.audio$/.test(unitLessonId)) { go(`#/audio/${courseId}/${unitLessonId}`); return; }
+  if (unitLessonId && /\.audio$/.test(unitLessonId)) { location.replace(`#/audio/${courseId}/${unitLessonId}`); return; }   // replace: the browser’s Back must not land on this redirect
+  if (unitLessonId && /\.talk(\.\d+)?$/.test(unitLessonId)) { location.replace(`#/talk/${courseId}/${unitLessonId}`); return; }
   if (jumpIndex != null) plan = buildJumpTest(s0, course, jumpIndex, opts);
   else if (unitLessonId) plan = buildUnitLesson(s0, course, unitLessonId, opts);
   else if (mode === 'mistakes') {
@@ -82,9 +83,10 @@ export default function lesson(el, [courseId, mode]) {
         ${v.note ? html`<div class="tiny muted">${v.note}</div>` : ''}
         ${v.dial ? html`<div class="tiny faint">${Object.entries(v.dial).map(([k, x]) => `${k}: ${x}`).join(' · ')}</div>` : ''}</div>`)}</div>`
       : b.intro.kind === 'grammar' ? grammarIntro(b.intro.g)
+      : b.intro.kind === 'pairs' ? html`${b.intro.s.desc ? html`<p>${b.intro.s.desc}</p>` : ''}<div class="stack">${b.intro.s.pairs.map(([x, y, gx, gy, ix, iy, rx, ry]) => html`<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">${[[x, gx, ix, rx], [y, gy, iy, ry]].map(([w, g, i, r]) => html`<div class="intro-card"><div class="row between nowrap"><span class="t">${tl(w, course)}</span>${opts.tts ? html`<button class="btn ghost icon sm" data-say="${w}" aria-label="Play ${w}">${icon('volume', 18)}</button>` : ''}</div>${r || i ? html`<div class="small muted">${[r, i].filter(Boolean).join(' · ')}</div>` : ''}<div class="small">${g}</div></div>`)}</div>`)}</div>${b.intro.s.wiktionary ? html`<p class="tiny faint">Words and transcriptions: Wiktionary (CC BY-SA). ${opts.tts ? 'The voice is this device’s synthetic voice.' : ''}</p>` : ''}`
       : html`<div class="letter-grid">${b.intro.idx.map(i => { const L = scriptOf(course).letters[i]; const g = drillGlyph(L); const f = scriptOf(course).cursive && !L.combo ? joiningForms(g, !L.nonJoin) : null; return html`<div class="letter" style="cursor:default"><span class="g ${`script-${course.script}`}" dir="${course.dir}">${L.g}</span><span class="n">${L.n} · ${L.t}${L.ipa ? ` [${L.ipa}]` : ''}</span>
         ${f ? html`<div class="${`script-${course.script}`}" dir="rtl" style="margin-top:4px;font-size:1.25rem;letter-spacing:.35em" title="isolated · initial · medial · final (read right to left)">${[f.isolated, f.initial, f.medial, f.final].filter(Boolean).join(' ')}</div><div class="tiny faint">${L.nonJoin ? 'does not join to the left' : 'alone · start · middle · end ←'}</div>` : ''}${L.note ? html`<div class="tiny faint">${L.note}</div>` : ''}</div>`; })}</div>`}
-      <p class="tiny faint" style="margin-top:14px">Look these over, then retrieve them from memory. Recognition comes first; typing from memory follows as they stabilise.</p>
+      <p class="tiny faint" style="margin-top:14px">${b.intro.kind === 'pairs' ? opts.tts ? 'Listen to each pair a few times. Next you hear one word and choose which it was.' : 'Compare the transcriptions of each pair. Next you see one transcription and choose its word.' : 'Look these over, then retrieve them from memory. Recognition comes first; typing from memory follows as they stabilise.'}</p>
       <div class="row" style="margin-top:16px"><a class="btn ghost" href="${exitHref}">Exit</a><span class="spacer"></span><button class="btn primary lg" id="go">Practise these ${icon('arrow')}</button></div></div>`;
     el.innerHTML = page;
     el.onclick = async e => {
@@ -121,7 +123,7 @@ export default function lesson(el, [courseId, mode]) {
       onFinish: sm => {
         pending = 0;
         all.total += sm.total; all.correct += sm.correct; all.ms += sm.ms; all.mistakes.push(...sm.mistakes);
-        if (b.id === 'new') all.newWords.push(...b.intro.items);
+        all.newWords.push(...wordsMet(b));
         store.update(s => { addStudyTime(s, courseId, sm.ms / 60000); if (b.context) s.courses[courseId].seen[b.context.d.id] = (s.courses[courseId].seen[b.context.d.id] || 0) + 1; const sk = b.items.find(x => x.seenKey)?.seenKey; if (sk) s.courses[courseId].seen[sk] = (s.courses[courseId].seen[sk] || 0) + 1; });
         bi++; nextBlock();
       },

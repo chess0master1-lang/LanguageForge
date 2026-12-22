@@ -97,6 +97,8 @@ export const OBJECTIVES = {
   academic: { label: 'Academic proficiency', strands: { input: 1.2, output: 1.1, language: 1.2, fluency: 0.7 } },
   professional: { label: 'Professional proficiency', strands: { input: 1.1, output: 1.2, language: 1, fluency: 0.9 } },
   literacy: { label: 'Reading & writing', strands: { input: 1.4, output: 1, language: 1.2, fluency: 0.6 } },
+  family: { label: 'Family & friends', strands: { input: 1, output: 1.4, language: 0.8, fluency: 1.1 } },
+  literature: { label: 'Books & literature', strands: { input: 1.5, output: 0.8, language: 1.1, fluency: 0.7 } },
   travel: { label: 'Travel', strands: { input: 1, output: 1.3, language: 0.7, fluency: 1.2 } },
   culture: { label: 'Cultural understanding', strands: { input: 1.4, output: 0.8, language: 0.8, fluency: 0.8 } },
   liturgical: { label: 'Religious & liturgical understanding', strands: { input: 1.5, output: 0.5, language: 1.4, fluency: 0.8 } },
@@ -114,7 +116,8 @@ export const DAILY = [10, 15, 30, 45, 60, 90, 120];
 export function strandMix(objectives = ['comprehensive'], weakSkills = [], level = 2) {
   const m = { input: 0, output: 0, language: 0, fluency: 0 };
   const objs = objectives?.length ? objectives : ['comprehensive'];
-  for (const o of objs) for (const k in m) m[k] += (OBJECTIVES[o] || OBJECTIVES.comprehensive).strands[k] / objs.length;
+  // Each goal pushes in its own direction, so goals that agree add up instead of being averaged back towards the middle.
+  for (const k in m) m[k] = Math.max(0.4, Math.min(1.8, objs.reduce((a, o) => a + (OBJECTIVES[o] || OBJECTIVES.comprehensive).strands[k] - 1, 1)));
   // Absolute beginners need more deliberate study (script, core words); fluency work needs known material.
   if (level < 1.5) { m.language *= 1.6; m.fluency *= 0.6; }
   for (const s of weakSkills) {

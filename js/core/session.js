@@ -3,6 +3,7 @@ import { shuffle } from '../lib/dom.js';
 import { masteryStage, currentR } from './fsrs.js';
 import { ensureCourse, cardId, weakest, overall } from './learner.js';
 import { strandMix } from './curriculum.js';
+import { goalsOf, goalNames, goalFirst, fitsGoal } from './goals.js';
 import { scriptOf, letterRef, letterIndex } from '../data/scripts.js';
 import { levelIndex } from '../data/courses/_make.js';
 import * as X from './exercises.js';
@@ -59,7 +60,7 @@ export function exerciseForCard(course, id, card, opts) {
     const type = st <= 1 ? 'choose' : card.p.ctx && opts.rnd?.() < 0.5 ? 'cloze' : (card.p.ctx ? 'cloze' : 'recall');
     return X.personalExercise(course, card.p, st >= 3 && opts.rnd?.() < 0.5 ? 'recall' : type, course.vocab.filter(v => !v.sentence), opts.rnd);
   }
-  if (kind === 'm') { const [sid, i] = ref.split('#'); const s = course.sounds.find(x => x.id === sid); return s && opts.tts ? X.minimalPairExercise(course, s, Number(i)) : null; }
+  if (kind === 'm') { const [sid, i] = ref.split('#'); const s = X.pairSounds(course).find(x => x.id === sid); return s ? X.minimalPairExercise(course, s, Number(i), opts.rnd || Math.random, !!opts.tts) : null; }
   return null;
 }
 
@@ -71,7 +72,8 @@ export function buildDailyLesson(state, course, minutes, { tts = false, sr = fal
   const cs = ensureCourse(state, course.id);
   const total = Math.max(6, Math.round(minutes * ITEMS_PER_MIN));
   const weak = [...new Set([...weakest(cs.skills), ...(cs.focus || [])])];
-  const mix = strandMix(cs.path?.objectives, weak, overall(cs.skills, course.framework).est);
+  const goals = goalsOf(cs), wants = x => fitsGoal(goals, x), forGoal = goals.length ? ` Chosen for your goal: ${goalNames(goals)}.` : '';
+  const mix = strandMix(goals, weak, overall(cs.skills, course.framework).est);
   const unit = currentUnit(state, course);
   const opts = { tts, sr, rnd };
   const textual = course.framework === 'textual';
@@ -126,7 +128,7 @@ export function buildDailyLesson(state, course, minutes, { tts = false, sr = fal
   if (due.length > newN * 4) newN = Math.max(2, Math.round(newN / 2));
   // Personal pace: fewer new items while recent accuracy is low, a few more while it is very high.
   newN = Math.max(2, Math.round(newN * paceFactor(state, course.id, now)));
-  let candidates = inUnit.length ? inUnit : unseen.filter(v => !saved.includes(v));
+  let candidates = goalFirst(goals, inUnit.length ? inUnit : unseen.filter(v => !saved.includes(v)));
   let newWords = {};
   if (candidates.some(v => v.sentence)) ({ list: candidates, newWords } = iPlusOne(state, course, candidates));
   // From zero to C1: while working through authored units, also bring in real graded sentences at or below
@@ -142,9 +144,13 @@ export function buildDailyLesson(state, course, minutes, { tts = false, sr = fal
       mixed = r.list.slice(0, k); Object.assign(newWords, r.newWords);
     }
   }
-  const authoredN = Math.max(0, newN - mixed.length);
-  const fresh = [...saved, ...candidates.slice(0, authoredN), ...mixed].slice(0, newN);
-  if (fresh.length) blocks.push({ id: 'new', title: `New: ${unit.title}`, strand: 'language', objective: unit.goal, intro: { kind: 'vocab', items: fresh, newWords },
+  // Words for the learner's goal come forward from later units of the same level or below (about a quarter of the new items);
+  // at least one new item is always the current unit's own.
+  const early = unit.n < 100 && !unit.corpus && inUnit.length && goals.length
+    ? unseen.filter(v => !v.sentence && !v.reserved && v.u !== unit.n && v.u < 100 && levelIndex(v.lvl || 'A1') <= levelIndex(unit.level) && fitsGoal(goals, { cat: v.cat }) && !saved.includes(v)).slice(0, Math.max(0, Math.min(Math.round(newN * 0.25), newN - mixed.length - 1))) : [];
+  const authoredN = Math.max(0, newN - mixed.length - early.length);
+  const fresh = [...saved, ...candidates.slice(0, authoredN), ...early, ...mixed].slice(0, newN);
+  if (fresh.length) blocks.push({ id: 'new', title: `New: ${unit.title}`, strand: 'language', objective: unit.goal + (fresh.some(v => wants({ cat: v.cat })) ? forGoal : ''), intro: { kind: 'vocab', items: fresh, newWords },
     items: fresh.map(v => X.vocabExercise(course, v, null, { ...opts, forceType: 'choose' })) });
 
   // 4. Grammar — the current unit's topic.
@@ -164,7 +170,7 @@ export function buildDailyLesson(state, course, minutes, { tts = false, sr = fal
   const allInput = [...course.dialogues.map(d => ({ d, k: 'dialogue' })), ...course.texts.map(d => ({ d, k: 'text' }))].filter(({ d }) => levelIndex(d.level) <= ul + 1);
   const nearInput = allInput.filter(({ d }) => levelIndex(d.level) >= ul - 1);
   const input = (nearInput.length ? nearInput : allInput)
-    .sort((a, b) => (cs.seen[a.d.id] || 0) - (cs.seen[b.d.id] || 0) || Math.abs(levelIndex(a.d.level) - ul) - Math.abs(levelIndex(b.d.level) - ul))[0];
+    .sort((a, b) => (cs.seen[a.d.id] || 0) - (cs.seen[b.d.id] || 0) || (levelIndex(a.d.level) > ul) - (levelIndex(b.d.level) > ul) || wants(b.d) - wants(a.d) || Math.abs(levelIndex(a.d.level) - ul) - Math.abs(levelIndex(b.d.level) - ul))[0];
   if (!input && mix.input > 0.1) {
     // Sentence courses: meaning-focused input from real sentences you have already met (native audio first).
     const met = course.vocab.filter(v => v.sentence && state.cards[cardId(course.id, 'v', v.id)] && state.cards[cardId(course.id, 'v', v.id)].state !== 'new');
@@ -172,7 +178,7 @@ export function buildDailyLesson(state, course, minutes, { tts = false, sr = fal
     const pickIn = shuffle(src.slice(0, 40), rnd).slice(0, Math.max(3, Math.round(total * mix.input * 0.4)));
     if (pickIn.length) blocks.push({ id: 'input', title: 'Listen & understand', strand: 'input', objective: 'Understand real sentences by ear and on the page.', items: pickIn.map(v => ({ ...X.vocabExercise(course, v, state.cards[cardId(course.id, 'v', v.id)], { ...opts, forceType: (v.audio || tts) ? 'listen' : 'choose' }), cardId: null })) });
   }
-  if (input && mix.input > 0.1) blocks.push({ id: 'input', title: input.k === 'dialogue' ? `Listen: ${input.d.title}` : `Read: ${input.d.title}`, strand: 'input', objective: 'Understand connected language in context, then answer questions.', context: input,
+  if (input && mix.input > 0.1) blocks.push({ id: 'input', title: input.k === 'dialogue' ? `Listen: ${input.d.title}` : `Read: ${input.d.title}`, strand: 'input', objective: `Understand connected language in context, then answer questions.${wants(input.d) ? forGoal : ''}`, context: input,
     items: X.comprehensionExercises(course, input.d, input.k) });
 
   // 6. Meaning-focused output — translate, order, speak, write. Sentences from two levels below the unit to one above,
@@ -215,7 +221,7 @@ export function buildDailyLesson(state, course, minutes, { tts = false, sr = fal
     const spLevel = Math.max(levelIndex(unit.level), Math.round(cs.skills.speaking?.est ?? 0));
     const near = x => levelIndex(x.level || 'A1') <= spLevel + 1;
     const rp = [...course.dialogues.filter(near).map(d => ({ d, k: 'd' })), ...course.scenarios.filter(near).map(d => ({ d, k: 's' }))]
-      .sort((a, b) => (cs.seen[`sp:${a.d.id}`] || 0) - (cs.seen[`sp:${b.d.id}`] || 0) || levelIndex(b.d.level || 'A1') - levelIndex(a.d.level || 'A1'))[0];
+      .sort((a, b) => (cs.seen[`sp:${a.d.id}`] || 0) - (cs.seen[`sp:${b.d.id}`] || 0) || wants(b.d) - wants(a.d) || levelIndex(b.d.level || 'A1') - levelIndex(a.d.level || 'A1'))[0];
     if (rp) sp.push(...(rp.k === 'd' ? X.dialogueResponses(course, rp.d) : X.scenarioResponses(course, rp.d)).slice(0, 3).map(x => ({ ...x, seenKey: `sp:${rp.d.id}` })));
     const ask = questionExercise(course, Math.max(1, lvl), opts); if (ask) sp.push(ask);
     if (minutes >= 15) sp.push(X.talkExercise(course, Math.max(1, lvl), { ...opts, done: cs.production || null }));
@@ -235,6 +241,14 @@ export function buildDailyLesson(state, course, minutes, { tts = false, sr = fal
       }
     }
     if (sp.length) blocks.push({ id: 'speaking', title: 'Speaking', strand: 'output', objective: 'Say things out loud from memory, reply in conversation and build fluency. Speaking is trained every day, not left for later.', items: sp });
+  }
+
+  // 6c. Sounds: a few new pairs of words that differ in one sound; more of them, and first in the queue, for a pronunciation goal.
+  if (!textual && minutes >= 10) {
+    const accent = goals.includes('pronunciation'), n = accent ? 8 : overall(cs.skills, course.framework).est < 3 ? 3 : 0;
+    const fresh2 = X.pairSounds(course).filter(s => tts || s.wiktionary).flatMap(s => s.pairs.map((_, i) => [s, i])).filter(([s, i]) => !state.cards[cardId(course.id, 'm', `${s.id}#${i}`)]).slice(0, n);
+    const items = fresh2.map(([s, i]) => X.minimalPairExercise(course, s, i, rnd, tts)).filter(Boolean);
+    if (items.length) blocks.push({ id: 'sounds', title: 'Hear the difference', strand: 'language', objective: `Words that differ in one sound. ${tts ? 'Training your ear comes before training your mouth.' : 'No voice is available here, so you read the transcription instead.'}${accent ? forGoal : ''}`, items });
   }
 
   // 7. Fluency — fast recognition of well-known items.
@@ -362,7 +376,7 @@ export function practiceGenerator(state, course, { type = 'mixed', cat = '', gra
     errorfix: () => { const all = grammars.flatMap(g => X.errorFixExercises(course, g)); return all.length ? pick(all) : null; },
     conj: () => { if (!verbs.length) return null; const v = pick(verbs); const t = pick(Object.keys(v.tenses)); return X.conjugationExercise(course, v, t, Math.floor(rnd() * v.tenses[t].length)); },
     letter: () => letters.length && course.script !== 'latin' ? X.letterExercise(course, Math.floor(rnd() * letters.length), rnd() < 0.5 ? 'letter' : 'letterpick', opts) : null,
-    minimal: () => { const s = course.sounds.filter(x => x.pairs?.length); if (!tts || !s.length) return null; const so = pick(s); return X.minimalPairExercise(course, so, Math.floor(rnd() * so.pairs.length), rnd); },
+    minimal: () => { const s = X.pairSounds(course).filter(x => tts || x.wiktionary); if (!s.length) return null; const so = pick(s); return X.minimalPairExercise(course, so, Math.floor(rnd() * so.pairs.length), rnd, tts); },
     comprehension: () => { if (!readings.length) return null; const [d, k] = pick(readings); return pick(X.comprehensionExercises(course, d, k)); },
     // Free writing and timed talks default to the learner's measured level and prefer path tasks not done yet.
     freewrite: () => X.freeWriteExercise(course, level ?? Math.max(1, Math.round(state.courses[course.id]?.skills?.writing?.est || 1)), rnd, state.courses[course.id]?.production || null),

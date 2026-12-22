@@ -3,7 +3,7 @@ import { S, activeCourse } from '../app.js';
 import { COURSES } from '../data/courses/registry.js';
 import { hasTTS, hasSR, speak, canRecord, startRecording, recognize, voiceFor } from '../core/speech.js';
 import { compareTranscript } from '../core/grading.js';
-import { minimalPairExercise, audioUrlOf } from '../core/exercises.js';
+import { minimalPairExercise, pairSounds, audioUrlOf } from '../core/exercises.js';
 import { createRunner } from '../ui/runner.js';
 import { recorder } from '../ui/record.js';
 
@@ -38,12 +38,15 @@ export default function pronunciation(el, [courseId]) {
       <div class="card flat"><strong>Your recordings</strong><p class="small muted">${rec ? 'Stay on this device; nothing is uploaded.' : 'Microphone recording isn’t available in this browser.'}</p></div>
     </div>
     ${tts || course.vocab.some(v => v.audio) ? html`<div class="card row" style="margin-bottom:18px"><label for="rate" class="label">Playback speed</label><input type="range" id="rate" min="0.5" max="1.2" step="0.05" value="1" style="flex:1;max-width:320px"><span id="rate-v" class="small">1.00×</span>
-      ${course.sounds.some(s => s.pairs?.length) ? html`<span class="spacer"></span><button class="btn primary" data-a="quiz">${icon('practice')} Minimal-pair test</button>` : ''}</div>` : ''}
+      ${pairSounds(course).length ? html`<span class="spacer"></span><button class="btn primary" data-a="quiz">${icon('practice')} Minimal-pair test</button>` : ''}</div>` : ''}
     <div id="quiz"></div>
     ${(() => { const nat = course.vocab.filter(v => v.audio && !v.reserved).slice(0, 12); return nat.length ? html`<div class="section-title"><h2>Native-speaker recordings</h2><span class="small muted">${course.vocab.filter(v => v.audio).length} recorded sentences; each shows its source</span></div>
       <div class="stack">${nat.map(v => html`<div class="card flat"><div class="row nowrap"><button class="btn sm" data-native="${v.id}" aria-label="Play recording">${icon('play', 14)}</button><span class="${`script-${course.script}`}" dir="${course.dir}" style="flex:1">${v.t}</span>${rec ? html`<button class="btn sm ghost" data-rec="${v.t}">${icon('mic', 14)} Shadow</button>` : ''}</div><div class="tiny faint" style="margin-top:4px">${v.en[0]} · ${v.audio[1]} (${v.audio[2]})</div><div class="rec-out"></div></div>`)}</div>
       <p class="tiny faint" style="margin-top:6px">Real human recordings with their licences. They follow the speed slider.</p>` : ''; })()}
     ${course.traditions ? html`<div class="section-title"><h2>Pronunciation traditions</h2></div><div class="grid g3">${course.traditions.map(t => html`<div class="card"><span class="tag ${t.status.startsWith('Living') ? 'verified' : 'starter'}">${t.status}</span><h3 style="margin-top:8px">${t.name}</h3><p class="small muted" style="margin-top:6px">${t.desc}</p></div>`)}</div>` : ''}
+    ${course.soundPairs?.length ? html`<div class="section-title"><h2>One sound apart</h2><span class="small muted">${course.soundPairs.reduce((a, s) => a + s.pairs.length, 0)} pairs of real words</span></div>
+      <div class="stack">${course.soundPairs.map(s => html`<details class="card"><summary><strong>${s.name}</strong> <span class="small muted">${s.pairs.length} pairs</span></summary><div class="stack" style="margin-top:10px">${s.pairs.map(([a, b, ga, gb, ia, ib]) => html`<div class="row" style="flex-wrap:wrap">${[[a, ga, ia], [b, gb, ib]].map(([w, g, i]) => html`<span class="row nowrap" style="flex:1 1 220px">${tts ? html`<button class="btn sm" data-say="${w}">${icon('volume', 14)} ${tl(w, course)}</button>` : html`<strong>${tl(w, course)}</strong>`}<span class="tiny muted">${i} ${g}</span></span>`)}</div>`)}</div></details>`)}</div>
+      <p class="tiny faint" style="margin-top:6px">Words, meanings and transcriptions: English Wiktionary (CC BY-SA). Accents differ: some speakers may not make every one of these distinctions.</p>` : ''}
     <div class="section-title"><h2>Sounds</h2><span class="small muted">${course.sounds.length} focus sound${course.sounds.length === 1 ? '' : 's'}</span></div>
     ${course.sounds.length ? html`<div class="stack-lg">${course.sounds.map(s => html`<div class="card"><div class="sound-grid">
       <div><div class="row"><span style="font-size:2rem" class="${`script-${course.script}`}">${s.sym}</span><span class="tag">${s.ipa}</span><span class="tiny faint">${s.place} · ${s.manner}</span></div>
@@ -74,7 +77,7 @@ export default function pronunciation(el, [courseId]) {
       return;
     }
     if (e.target.closest('[data-a=quiz]')) {
-      const items = course.sounds.flatMap(s => (s.pairs || []).flatMap((_, i) => [minimalPairExercise(course, s, i), minimalPairExercise(course, s, i)])).sort(() => Math.random() - 0.5);
+      const items = pairSounds(course).flatMap(s => s.pairs.map((_, i) => minimalPairExercise(course, s, i, Math.random, tts))).filter(Boolean).sort(() => Math.random() - 0.5).slice(0, 20);
       const host = el.querySelector('#quiz'); const rc = recorder();
       createRunner(host, { course, items, onAnswer: rc.onAnswer, onOverride: rc.onOverride, onFinish: sm => { host.innerHTML = html`<div class="card" style="margin-bottom:18px"><h3>Discrimination: ${sm.correct}/${sm.total}</h3><p class="small muted">Perception usually improves before production. Note: only one synthetic voice is available, so this is low-variability training.</p></div>`.toString(); } });
     }

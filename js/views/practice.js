@@ -8,7 +8,7 @@ import { createRunner } from '../ui/runner.js';
 import { recorder } from '../ui/record.js';
 import { PAIRS } from '../data/comparisons.js';
 import { scriptOf, drillGlyph } from '../data/scripts.js';
-import { comprehensionExercises, audioUrlOf } from '../core/exercises.js';
+import { comprehensionExercises, audioUrlOf, pairSounds } from '../core/exercises.js';
 import { mountTrace } from '../ui/trace.js';
 
 const GROUPS = [
@@ -30,14 +30,14 @@ export default function practice(el, [courseId, type]) {
   const regs = new Set(course.vocab.map(v => v.reg).filter(Boolean));
   const pairs = PAIRS.filter(p => (p.a === course.id || p.b === course.id) && p.b && p.vocab().length);
   const avail = k => ({
-    listen: tts || native, dictation: tts || native, minimal: tts && course.sounds.some(s => s.pairs?.length), shadow: tts || native, speak: course.vocab.length > 0,
+    listen: tts || native, dictation: tts || native, minimal: pairSounds(course).some(s => tts || s.wiktionary), shadow: tts || native, speak: course.vocab.length > 0,
     letter: course.script !== 'latin' && scriptOf(course)?.letters.length, trace: scriptOf(course)?.letters.length && course.script !== 'latin',
     conj: course.verbs.length, grammar: course.grammar.some(g => g.drills?.length), errorfix: course.grammar.some(g => g.mistakes?.length),
     comprehension: course.dialogues.length + course.texts.length, speed: course.texts.length, idiom: course.vocab.some(v => v.cat === 'idiom' || v.reg === 'idiom'),
     slang: course.vocab.some(v => v.cat === 'slang' || v.reg === 'slang'), formal: regs.has('formal'), informal: regs.has('informal'), dialect: pairs.length,
     freewrite: course.framework !== 'textual', picture: course.framework !== 'textual', timed: canRecord() && course.framework !== 'textual',
   })[k] ?? true;
-  const why = k => ({ listen: 'needs a device voice', dictation: 'needs a device voice', minimal: 'needs a device voice', shadow: 'needs a device voice', dialect: 'no comparison data', letter: 'Latin script' })[k] || 'no content yet';
+  const why = k => ({ listen: 'needs a device voice', dictation: 'needs a device voice', minimal: 'no sound pairs yet', shadow: 'needs a device voice', dialect: 'no comparison data', letter: 'Latin script' })[k] || 'no content yet';
   el.innerHTML = html`<div class="page">
     <div class="page-head"><div><h1>Practice</h1><p>Study anything, for as long as you like. Exercises are generated from verified course content, so every answer has a source.</p></div>
       <div class="row small muted">${course.name} · <a href="#/languages">change</a></div></div>

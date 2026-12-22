@@ -179,7 +179,7 @@ export function pathSetup(el, course) {
       if (b.dataset.tg) p.target = Number(b.dataset.tg);
       if (b.dataset.ob) { const i = p.objectives.indexOf(b.dataset.ob); i >= 0 ? p.objectives.splice(i, 1) : p.objectives.push(b.dataset.ob); }
       if (b.id === 'save') {
-        store.update(s => { const cs = ensureCourse(s, course.id); cs.path = { ...p, days, startLevel: start, createdAt: cs.path?.createdAt || Date.now(), updatedAt: Date.now() }; s.profile.active = course.id; });
+        store.update(s => { const cs = ensureCourse(s, course.id); cs.goals = null; cs.path = { ...p, days, startLevel: start, createdAt: cs.path?.createdAt || Date.now(), updatedAt: Date.now() }; s.profile.active = course.id; });
         go('#/today'); return;
       }
       if (b.dataset.tl || b.dataset.mi || b.dataset.tg || b.dataset.ob) draw();

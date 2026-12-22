@@ -3,6 +3,9 @@
 //  2. AI tutor (optional): calls Claude with the learner's OWN API key, stored only on this device.
 //     It is off by default, labelled “AI-generated” everywhere, and can incur charges on the learner's
 //     Anthropic account — the Settings page says so before it can be enabled.
+import { goalsOf, goalNames } from './goals.js';
+import { fixesOf, talksOf } from './memory.js';
+import { nextLesson } from './lessons.js';
 import { normalize, normalizeGloss } from './grading.js';
 import { PAIRS } from '../data/comparisons.js';
 
@@ -124,8 +127,10 @@ export async function askPC({ url, model, system, messages, maxTokens = 1500 }) 
 export function learnerBrief(state, course) {
   const cs = state.courses?.[course.id]; if (!cs) return '';
   const weak = Object.entries(cs.skills || {}).filter(([, s]) => s.n >= 8).sort((a, b) => a[1].est - b[1].est).slice(0, 2).map(([k]) => k);
-  const goals = cs.path?.objectives || [];
-  return [weak.length ? `Weakest measured skills: ${weak.join(', ')}.` : '', goals.length ? `Learning goals: ${goals.join(', ')}.` : ''].filter(Boolean).join(' ');
+  const goals = goalsOf(cs), nl = nextLesson(state, course), unit = nl && course.units.find(u => u.n === nl.unit), fixes = fixesOf(state, course.id).slice(-5), talks = talksOf(state, course.id).slice(-3);
+  return [weak.length ? `Weakest measured skills: ${weak.join(', ')}.` : '', goals.length ? `Learning goals: ${goalNames(goals)}.` : '', unit ? `Current course unit: ${unit.level} “${unit.title}”.` : '',
+    fixes.length ? `Corrections from earlier conversations (check whether these come up again): ${fixes.map(f => `“${f.said.slice(0, 80)}” → ${f.fix.slice(0, 120)}`).join('; ')}.` : '',
+    talks.length ? `Earlier conversations were about: ${talks.map(t => t.topic).join('; ')}.` : ''].filter(Boolean).join(' ');
 }
 
 /** One entry point for every AI feature: the learner's own Claude key, the on-device model, or a model on their own computer. */
