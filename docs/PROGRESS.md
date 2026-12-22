@@ -4,7 +4,9 @@ _Last updated: 2026-12-03_
 
 This document records what is built, what is verified, what is limited, and what comes next. It is deliberately candid: nothing listed as "done" is a placeholder.
 
-## 2026-12-22 — Texts for Persian, Swahili and Afrikaans (next release)
+## 2026-12-22 — Conversations for Belarusian, Armenian and Luxembourgish; texts for Persian, Swahili and Afrikaans (0.10.1240)
+
+- 25 branching conversations and 89 to 95 phrases each, A1–C1 (data/talk/be, hy, lb): 41 courses now have them. A second editor changed 63, 47 and 47 entries. Sentences such as "my chest hurts" and "I cannot breathe", typed at the start of the medical conversations, were run through the app’s matcher: each leads to emergency help or to a question about it. Awaiting native-speaker review.
 
 - Model dialogues, graded texts and writing models A1–C1 for fa, sw, af (data/skills), corrected by a second editor (38, 104, 24 entries). All three now meet the writing gate at all five levels; at A1 speaking they lack only questions asked by a native voice. Awaiting native-speaker review.
 - Swahili passes the word check with nothing to spare (97.0 %): correct verb forms such as aliyejibu are missing from the sources, so authors choose plainer wording than they would like.
