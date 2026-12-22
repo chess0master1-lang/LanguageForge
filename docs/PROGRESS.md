@@ -4,6 +4,11 @@ _Last updated: 2026-12-03_
 
 This document records what is built, what is verified, what is limited, and what comes next. It is deliberately candid: nothing listed as "done" is a placeholder.
 
+## 2026-12-22 — Texts for Persian, Swahili and Afrikaans (next release)
+
+- Model dialogues, graded texts and writing models A1–C1 for fa, sw, af (data/skills), corrected by a second editor (38, 104, 24 entries). All three now meet the writing gate at all five levels; at A1 speaking they lack only questions asked by a native voice. Awaiting native-speaker review.
+- Swahili passes the word check with nothing to spare (97.0 %): correct verb forms such as aliyejibu are missing from the sources, so authors choose plainer wording than they would like.
+
 ## 2026-12-22 — Second review, the remaining topic words, texts for Lithuanian, Indonesian and Vietnamese (0.10.1239)
 
 - A second independent review of 0.10.1238 found 13 faults that were reproduced, several caused by the first fixes; all are fixed with tests: Urdu sentence marks, Dutch 's and Afrikaans 'n taken for missing capitals, sentences ending in a short word or a number, missing accents passed over (aqui, tambien, tambem), a false statement about words that do exist, Enter leaving a text unrated, introductions still teaching removed topic words, removed words shifting others into finished lessons, old mistakes that could never be cleared, Serbian names left in Latin letters.
