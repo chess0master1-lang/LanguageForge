@@ -4,9 +4,11 @@ _Last updated: 2026-12-03_
 
 This document records what is built, what is verified, what is limited, and what comes next. It is deliberately candid: nothing listed as "done" is a placeholder.
 
-## 2026-12-23 — Texts for Belarusian and Armenian (next release)
+## 2026-12-23 — Conversations for Hebrew and Welsh; texts for Belarusian, Armenian, Luxembourgish and Russian (0.10.1241)
 
 - Model dialogues, graded texts and writing models (data/skills/be, hy). A second editor changed 48 and 25 entries; Belarusian clock times then brought to the form the course teaches (а шостай гадзіне). Awaiting native-speaker review.
+- Hebrew and Welsh: 25 branching conversations each, A1–C1 (43 courses now have them); the editors changed 55 and 104 lines. Luxembourgish: dialogues, texts and writing models (36 changes). Awaiting native-speaker review.
+- Found while testing: the matcher adds up keyword lengths, so “since yesterday, and it is hard to breathe” was answered as “since yesterday” in the Hebrew clinic. Fixed there. Most older medical conversations have no answer at all to a danger sign: a safeguard for all languages is next.
 - Russian: six B1 texts, 1,616 words (written, then edited: 25 changes); reading now passes at A1, A2 and B1. `skills.mjs add` appends a later block without moving finished lessons.
 - Wikimedia counts all requests from one address together: the Wikisource and Commons searches now run one language at a time, and long Cyrillic title lists are split (HTTP 414).
 
