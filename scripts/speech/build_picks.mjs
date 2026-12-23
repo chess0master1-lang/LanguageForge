@@ -3,7 +3,7 @@
 //   node scripts/speech/build_picks.mjs <work dir> <ids…>
 // A recording enters only when the recogniser heard the course's language (80%+, so music at the start doesn’t lose a recording) with clear speech. Its level is the higher
 // of two measures: how fast it is (letters a second while someone speaks) and how much of it the course has shown by then
-// (90% of the running words, names left out; 80% for the short dialogues on course tapes, where one shopping list is a fifth of the text). Nothing is hosted: Commons streams a small WebM, and a QuickTime copy for iPhones.
+// (90% of the running words, another form of a known word counting one level later, names left out; 80% for the short dialogues on course tapes, where one shopping list is a fifth of the text). Nothing is hosted: Commons streams a small WebM, and a QuickTime copy for iPhones.
 import { readFileSync, writeFileSync, existsSync, readdirSync } from 'node:fs';
 import { CATALOG } from '../../js/data/catalog.js';
 import * as P from '../../js/data/packs.js';
@@ -32,6 +32,7 @@ const sources = title => got[title.replace(/_/g, ' ')] || [];
 const ENGLISH = /\b(lesson|conversation\W+(listening|fluency|pronunciation)|listening in|fluency|closer look|practice|the end of|foreign service|metropolitan|familiari[sz]ation|short.term|days of the week|unit \d|selection \d|this is|listen|repeat)\b|^\W*(conversation|setting|pronunciation|numbers)\W*$/i;
 const TAPES = json('scripts/speech/tapes.json', {});   // tapes read and titled by hand; once a language is listed, its other tapes stay out (cut off, or only the setting)
 const HEARD = json('scripts/speech/heard.json', {});   // words the recogniser misheard, corrected by hand: language → [heard, said]
+const WORDS = json('scripts/speech/words.json', {}), TAUGHT = 12, needs = {};   // key words shown before listening: language → title → [word, meaning]
 const plain = s => s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim(), count = s => plain(s).split(' ').length;
 function tape(segs) {
   const best = []; let cur = [], said = new Set();
@@ -51,18 +52,31 @@ for (const id of ids) {
   for (const v of c.vocab) see(v.t, v.lvl || unit(v.u));
   for (const t of c.texts || []) for (const p of t.paras || []) see(Array.isArray(p) ? p[0] : p, t.level || unit(t.u));
   for (const d of c.dialogues || []) for (const x of d.lines || []) see(x.t || x[1], d.level || unit(d.u));
+  // Another form of a word the course has shown (its dictionary tables: data/forms) counts from the next level on: at A2 a reader of «рука» meets «руками».
+  const table = new Map(); for (const [base, , forms] of json(`data/forms/${id}.json`, { words: [] }).words) { const all = [base, ...forms.split(' ')].map(w => w.toLowerCase()), i = Math.min(...all.map(w => first.get(w) ?? 9)) + 1; if (i < 9) for (const w of all) if (!(table.get(w) <= i)) table.set(w, i); }
+  const kin = new Map(); for (const [base, , forms] of json(`data/forms/${id}.json`, { words: [] }).words) { const all = [base, ...forms.split(' ')].map(w => w.toLowerCase()); for (const w of all) kin.set(w, new Set([...(kin.get(w) || []), ...all])); }
+  const family = w => kin.get(w) || new Set([w]);
+  const met = w => Math.min(first.get(w) ?? 9, table.get(w) ?? 9);
   const old = json(`data/speech/${id}.json`, { id, items: [] }), have = new Map(old.items.filter(x => x.script).map(x => [x.page, x])), out = [], chars = ['zh', 'yue', 'ja'].includes(id);
   await ask(readdirSync(`${work}/${id}`).filter(f => f.endsWith('.json')).map(f => JSON.parse(readFileSync(`${work}/${id}/${f}`, 'utf8'))).filter(x => !/archive.org/.test(x.url)).map(x => x.title.replace(/_/g, ' ')).filter(t => !got[t]));
   for (const f of readdirSync(`${work}/${id}`).filter(f => f.endsWith('.json'))) {
     const x = JSON.parse(readFileSync(`${work}/${id}/${f}`, 'utf8')), heard = x.segs.filter(s => s[2]).map(([a, b, t, ...r]) => [a, b, (HEARD[id] || []).reduce((t, [w, c]) => t.replaceAll(w, c), t), ...r]), ia = /archive\.org/.test(x.url), segs = ia ? tape(heard.slice(heard.findIndex(s => /listening in/i.test(s[2])) + 1)) : heard, text = segs.map(s => s[2]).join(' '), no = ia && x.name.match(/\((\d+)\)/)?.[1], named = no && TAPES[id]?.[no]; if (ia && TAPES[id] && !named) { console.log(id, 'LEFT OUT', x.name); continue; }
     const words = toks(text, id), talk = segs.reduce((n, s) => n + s[1] - s[0], 0), clear = segs.reduce((n, s) => n + (s[1] - s[0]) * s[3], 0) / Math.max(talk, 1);
     if ((!ia && (x.lang !== x.want || x.p < 0.8)) || words.length < (ia ? 30 : 60) || clear < -0.6) { console.log(id, 'OUT', x.name, x.lang, x.p, words.length, clear.toFixed(2)); continue; }
-    const run = words.filter(w => /\p{L}/u.test(w) && !(/^\p{Lu}/u.test(w) && !first.has(w.toLowerCase()))).map(w => w.toLowerCase()), share = LEVELS.map((_, i) => run.filter(w => first.get(w) <= i).length / run.length);
+    // A taught word is known in every form: by the tables, or by three quarters of its letters (the tables lack some words).
+    const stems = (WORDS[id]?.[x.name] || []).slice(0, TAUGHT).map(([w]) => w.toLowerCase()).filter(w => !/\s/.test(w) && w.length > 4).map(w => w.slice(0, Math.ceil(w.length * 0.75)));
+    const run = words.filter(w => /\p{L}/u.test(w) && !(/^\p{Lu}/u.test(w) && met(w.toLowerCase()) > 4)).map(w => w.toLowerCase()), taught = (WORDS[id]?.[x.name] || []).slice(0, TAUGHT), shown = new Set(taught.flatMap(([w]) => [...toks(w.toLowerCase(), id)].flatMap(w => [w, ...family(w)]))),
+      share = LEVELS.map((_, i) => run.filter(w => met(w) <= i || shown.has(w) || stems.some(s => w.startsWith(s))).length / run.length);
+    if (process.env.NEED) {   // the fewest words that would open the recording at each level, most frequent families first
+      const need = LEVELS.map((_, i) => { let rest = run.filter(w => met(w) > i); const pick = []; while (rest.length / run.length > 0.1 && pick.length < 40) { const n = new Map(); for (const w of rest) n.set(w, rest.filter(v => family(w).has(v)).length); const [w] = [...n].sort((a, b) => b[1] - a[1])[0]; pick.push(w); rest = rest.filter(v => !family(w).has(v)); } return pick; });
+      const at = need.findIndex((n, i) => i > 0 && n.length <= TAUGHT); needs[x.name] = { level: at < 0 ? null : LEVELS[Math.max(at, SPEED.findIndex(s => words.join('').length / talk * (chars ? 2.6 : 1) <= s))], words: at < 0 ? need[4] : need[at], counts: need.map(n => n.length) };
+    }
     const rate = words.join('').length / (ia ? segs.at(-1)[1] - segs[0][0] : talk) * (chars ? 2.6 : 1), known = share.findIndex(s => s >= (ia ? 0.8 : 0.9)), level = LEVELS[Math.max(1, SPEED.findIndex(s => rate <= s), known < 0 ? 4 : known)];
     const page = ia ? `${x.page}#${encodeURIComponent(x.title.replace(/.mp3$/i, "").slice(-14))}` : `https://commons.wikimedia.org/wiki/${encodeURIComponent(x.title.replace(/ /g, '_'))}`, src = ia ? [] : have.get(page)?.src || sources(x.title);
     console.log(id, level, x.name, 'rate', rate.toFixed(1), 'known', share.map(s => Math.round(s * 100)).join('/'), 'clear', clear.toFixed(2), src.length);
-    out.push({ title: named || x.name, level, seconds: Math.round(talk), kind: x.kind, url: x.url.split('?')[0] + (ia ? `#t=${Math.max(0, Math.floor(segs[0][0]))},${Math.ceil(segs.at(-1)[1]) + 1}` : ''), src, audio: /^audio|ogg$/.test(x.mime) || undefined, page, credit: String(x.by || 'Wikimedia Commons').replace(/\s+/g, ' ').slice(0, 90), license: x.lic, script: segs.map(s => [Math.round(s[0]), s[2]]) });
+    out.push({ title: named || x.name, level, seconds: Math.round(talk), kind: x.kind, url: x.url.split('?')[0] + (ia ? `#t=${Math.max(0, Math.floor(segs[0][0]))},${Math.ceil(segs.at(-1)[1]) + 1}` : ''), src, audio: /^audio|ogg$/.test(x.mime) || undefined, page, credit: String(x.by || 'Wikimedia Commons').replace(/\s+/g, ' ').slice(0, 90), license: x.lic, script: segs.map(s => [Math.round(s[0]), s[2]]), ...(taught.length ? { words: taught } : {}) });
   }
+  if (process.env.NEED) { writeFileSync(`${work}/${id}-need.json`, JSON.stringify(needs, null, 1)); continue; }
   const items = [...out, ...old.items.filter(x => !x.script)].sort((a, b) => LEVELS.indexOf(a.level) - LEVELS.indexOf(b.level) || a.seconds - b.seconds);
   writeFileSync(new URL(`data/speech/${id}.json`, root), JSON.stringify({ id, items }));
   console.log(id, LEVELS.map(L => `${L} ${Math.round(items.filter(x => x.level === L).reduce((n, x) => n + x.seconds, 0) / 60)}m`).join(' '));

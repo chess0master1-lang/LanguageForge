@@ -69,3 +69,11 @@ test('every conversation course hears a danger phrase, and not its denials', asy
     for (const k of d.not) assert.ok(!saysDanger(d, k, course), `${f}: ${k}`);
   }
 });
+
+test('key words before a recording are few, explained and really said in it', () => {
+  const dir = new URL('../data/speech/', import.meta.url), bare = s => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase();
+  for (const f of readdirSync(dir)) for (const v of JSON.parse(readFileSync(new URL(f, dir), 'utf8')).items) if (v.words) {
+    assert.ok(v.words.length <= 12, `${f} ${v.title}`); const text = bare(v.script.map(s => s[1]).join(' '));
+    for (const [w, en] of v.words) { assert.ok(w && en && en.length <= 60, `${f} ${v.title}: ${w}`); assert.ok(bare(w).split(/\s+/).some(x => text.includes(x.slice(0, Math.max(3, Math.ceil(x.length * 0.45))))), `${f} ${v.title}: ${w} is not said`); }
+  }
+});

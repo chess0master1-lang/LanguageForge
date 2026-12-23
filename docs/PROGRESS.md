@@ -4,14 +4,21 @@ _Last updated: 2026-12-03_
 
 This document records what is built, what is verified, what is limited, and what comes next. It is deliberately candid: nothing listed as "done" is a placeholder.
 
-## 2026-12-23 — Conversations for Urdu, Marathi, Georgian, Azerbaijani; Russian C1 stories (next release)
+## 2026-12-23 — Real Russian speech, with key words first (next release)
+
+- 28 recordings from Wikimedia Commons (107 minutes: B1 7, B2 20, C1 80), transcribed on the processor, all transcripts read by two readers (116 mishearings corrected; 10 of 38 recordings dropped: politics, coarse language, broken transcripts, doubtful Russian). Nobody has listened to them. C1 listening now has its 45 minutes; A2 0/5, B1 7/20, B2 20/30 are still short.
+- Up to 12 key words with meanings stand above a recording (scripts/speech/words.json). They count as known when its level is set, because the learner has just met them.
+- Level of a recording: another form of a word the course has shown counts one level later (data/forms). Before, each new case ending counted as an unknown word. The 90 % line is unchanged. de, es, fr, pt rebuilt: 28 recordings one level lower. Italian waits: six new recordings there are unread.
+- `NEED=1 build_picks.mjs` lists the fewest words that would open each recording.
+
+## 2026-12-23 — Conversations for Urdu, Marathi, Georgian, Azerbaijani; Russian C1 stories (0.10.1243)
 
 - 25 conversations each for ur, mr, ka, az (47 courses now), with danger phrases, tried in the app with simulated speech; Urdu dialogues, graded texts and writing models. Written, then corrected by a second editor; awaiting native-speaker review. Georgian is only just above the word gate (97.0 %) and some lines use full forms where speech is shorter.
 - Russian: 9 public-domain stories (Pushkin, Turgenev, Saltykov-Shchedrin; 29,349 words, with recordings), 13 scanning misprints corrected (`fix` in literature.mjs). Russian reading now passes A1–C1; open: natural speech for listening A2–C1.
 - Two stories were left out for antisemitic wording.
 - A danger phrase that contains a denial (“the chest pain won’t stop”) is heard.
 
-## 2026-12-23 — Hebrew and Welsh dialogues, graded texts and writing models (next release)
+## 2026-12-23 — Hebrew and Welsh dialogues, graded texts and writing models (0.10.1243)
 
 - Hebrew: 9 dialogues, 35 texts, 10 writing models; Welsh: 13, 29 and 10. Written, then corrected by a second editor (22 and 23 entries changed); awaiting native-speaker review.
 - The Urdu and Devanagari full stops (۔ ।) no longer count as part of a word when answers are compared.

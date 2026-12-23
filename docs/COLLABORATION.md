@@ -146,3 +146,4 @@ js/views/own.js: panel `#own-words` (new words of a page, practice), EPUB input.
 
 ### Hand-over (Claude, 23 Dec): js/views/talk.js
 - A spoken answer goes through `answerTo` (js/core/talk.js) instead of `matchReply`; `node()` returns the partner’s help line when the id is `!`. No change of layout or controls.
+- The listening card shows up to 12 key words (`words` in data/speech/<id>.json) above the player.

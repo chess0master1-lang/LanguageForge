@@ -16,7 +16,7 @@ Generated 2026-12-23 by `scripts/report/readiness.mjs` for the 67 languages whos
 
 Levels that meet the material requirements (before partner and pronunciation):
 - speaking: A1 10 · A2 11 · B1 10 · B2 9 · C1 9
-- listening: A1 14 · A2 1 · B1 2 · B2 4 · C1 5
+- listening: A1 14 · A2 1 · B1 3 · B2 4 · C1 4
 - reading: A1 42 · A2 42 · B1 20 · B2 13 · C1 5
 - writing: A1 41 · A2 41 · B1 41 · B2 41 · C1 41
 
@@ -25,8 +25,8 @@ Levels that meet the material requirements (before partner and pronunciation):
 | Language | Speaking | Listening | Reading | Writing | First speaking gap | First listening gap | First reading gap |
 |---|---|---|---|---|---|---|---|
 | Modern Standard Arabic (`arb`) | 0/5 | 0/5 | 3/5 | 5/5 | A1: questions asked by a native voice 0/10 | A1: recorded sentences 26/100 | B2: running words to read 18595/20000 |
-| Spanish (`es`) | 5/5 | 4/5 | 3/5 | 5/5 | — | B1: minutes of natural speech 11/20 | B1: running words to read 7688/8000 |
-| French (`fr`) | 5/5 | 4/5 | 5/5 | 5/5 | — | A2: minutes of natural speech 4/5 | — |
+| Spanish (`es`) | 5/5 | 4/5 | 3/5 | 5/5 | — | C1: minutes of natural speech 41/45 | B1: running words to read 7688/8000 |
+| French (`fr`) | 5/5 | 3/5 | 5/5 | 5/5 | — | A2: minutes of natural speech 4/5 | — |
 | Italian (`it`) | 3/5 | 3/5 | 5/5 | 5/5 | B2: questions asked by a native voice 7/10 | A2: minutes of natural speech 0/5 | — |
 | Portuguese (`pt`) | 5/5 | 4/5 | 5/5 | 5/5 | — | A2: minutes of natural speech 1/5 | — |
 | Galician (`gl`) | 0/5 | 0/5 | 0/5 | 0/5 | A1: model conversations 4/8, questions asked by a native voice 0/10 | A1: recorded sentences 29/100 | A1: running words to read 70/500 |
@@ -40,7 +40,7 @@ Levels that meet the material requirements (before partner and pronunciation):
 | Icelandic (`is`) | 0/5 | 0/5 | 0/5 | 0/5 | A1: model conversations 4/8, questions asked by a native voice 0/10 | A1: recorded sentences 40/100 | A1: running words to read 61/500, longest text, words 37/40 |
 | Romanian (`ro`) | 0/5 | 0/5 | 4/5 | 5/5 | A1: questions asked by a native voice 0/10 | A1: recorded sentences 22/100 | C1: running words to read 20072/40000, longest text, words 227/900, words taught so far 6493/7500 |
 | Catalan (`ca`) | 0/5 | 0/5 | 2/5 | 5/5 | A1: questions asked by a native voice 1/10 | A1: recorded sentences 26/100 | B1: running words to read 6056/8000 |
-| Russian (`ru`) | 5/5 | 1/5 | 5/5 | 5/5 | — | A2: minutes of natural speech 0/5 | — |
+| Russian (`ru`) | 5/5 | 2/5 | 5/5 | 5/5 | — | A2: minutes of natural speech 0/5 | — |
 | Ukrainian (`uk`) | 0/5 | 0/5 | 3/5 | 5/5 | A1: questions asked by a native voice 0/10 | A1: recorded sentences 47/100 | B2: running words to read 17557/20000 |
 | Belarusian (`be`) | 0/5 | 0/5 | 2/5 | 5/5 | A1: questions asked by a native voice 0/10 | A1: recorded sentences 30/100 | B1: running words to read 4143/8000 |
 | Polish (`pl`) | 5/5 | 1/5 | 3/5 | 5/5 | — | A2: minutes of natural speech 0/5 | B2: running words to read 17191/20000 |
