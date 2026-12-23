@@ -4,17 +4,23 @@ _Last updated: 2026-12-03_
 
 This document records what is built, what is verified, what is limited, and what comes next. It is deliberately candid: nothing listed as "done" is a placeholder.
 
-## 2026-12-23 — French listening reaches C1 (next release)
+## 2026-12-23 — Conversations for Thai and Gujarati; texts for Bengali, Irish and Hausa (next release)
+
+- 25 conversations each with danger phrases for Thai and Gujarati (53 languages have conversations, 15 of the 67 do not: ne ta te kn ml ky uz oc yue my jv mn zu xh lg); dialogues, graded texts and writing models for Bengali, Irish and Hausa. Second editor for each; no native speaker has read any of it.
+- Thai เจ็บอก (chest pain or heartache) calls for help only at a doctor’s or chemist’s (`med`). Checked in the browser with simulated speech, never with a real voice.
+- 52 public-domain course tapes (FSI, US Department of State) chosen for French, German and Russian; the first three French ones hold whole everyday dialogues without English.
+
+## 2026-12-23 — French listening reaches C1 (0.10.1245)
 
 - Eight more French recordings after two readers (nine left out: mostly silence, broken transcripts, coarse words, an unfounded claim about autistic children, a doubtful speaker); 91 mishearings corrected. C1 has 64 of 45 minutes; A2 4 of 5 minutes is the only French listening gap left. Nobody has listened to the recordings.
 - scripts/speech/apply_review.py applies a transcript review (left-out recordings are moved, not deleted). A fifth column “unread” in picks.tsv keeps a recording out of the app until its transcript has been read: one had slipped in.
 
-## 2026-12-23 — Conversations for Bengali, Irish, Hausa; texts for Tagalog and Georgian (next release)
+## 2026-12-23 — Conversations for Bengali, Irish, Hausa; texts for Tagalog and Georgian (0.10.1245)
 
 - 25 conversations each with danger phrases (51 courses now); dialogues, graded texts and writing models for tl and ka (ka exactly at the 97 % word gate). Corrected by a second editor; awaiting native-speaker review.
 - Correction: the note below that the Devanagari full stop is ignored when answers are compared was wrong (it held only for danger phrases). Now true for the Indic, Burmese, Khmer, Ethiopic and Tibetan full stops, with a test.
 
-## 2026-12-23 — Conversations for Tagalog; texts for Marathi and Azerbaijani (next release)
+## 2026-12-23 — Conversations for Tagalog; texts for Marathi and Azerbaijani (0.10.1245)
 
 - Tagalog: 25 conversations with danger phrases (48 courses now). Marathi and Azerbaijani: dialogues, graded texts, writing models; both sit exactly at the 97 % word gate. All corrected by a second editor; awaiting native-speaker review.
 
