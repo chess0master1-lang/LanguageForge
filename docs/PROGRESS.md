@@ -4,6 +4,11 @@ _Last updated: 2026-12-03_
 
 This document records what is built, what is verified, what is limited, and what comes next. It is deliberately candid: nothing listed as "done" is a placeholder.
 
+## 2026-12-23 — Texts for Belarusian and Armenian (next release)
+
+- Model dialogues, graded texts and writing models (data/skills/be, hy). A second editor changed 48 and 25 entries; Belarusian clock times then brought to the form the course teaches (а шостай гадзіне). Awaiting native-speaker review.
+- Wikimedia counts all requests from one address together: the Wikisource and Commons searches now run one language at a time, and long Cyrillic title lists are split (HTTP 414).
+
 ## 2026-12-22 — The word check reads Swahili verbs
 
 - scripts/curriculum/affix.mjs takes a Swahili verb apart (closed rows of prefixes, a listed stem, regular endings; 3,173 stems in lexicon/sw.txt from Wiktionary, CC BY-SA 4.0, and the course’s own lists). Real forms seen once and hidden from it: 66% accepted (many of the rest are foreign names); the same forms with one letter changed: 7%. It judges single words, not agreement between them. The installed Swahili texts: 97.0% → 100% known; conversations 99.9%.

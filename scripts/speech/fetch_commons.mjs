@@ -26,8 +26,9 @@ for (const id of ids) {
       if (!d.continue) break; off = d.continue.sroffset;
     }
     const list = [...files], rows = [];
-    for (let i = 0; i < list.length; i += 50) {
-      const base = { titles: list.slice(i, i + 50).join('|'), prop: 'imageinfo|categories', iiprop: 'url|size|mime|extmetadata', iiextmetadatafilter: 'LicenseShortName|Artist|ImageDescription', cllimit: 'max', clshow: '!hidden' };
+    for (let i = 0, n; i < list.length; i += n) {   // up to 50 titles, fewer where Cyrillic letters would make the address too long (HTTP 414)
+      for (n = 1; n < 50 && i + n < list.length && encodeURIComponent(list.slice(i, i + n + 1).join('|')).length < 5000;) n++;
+      const base = { titles: list.slice(i, i + n).join('|'), prop: 'imageinfo|categories', iiprop: 'url|size|mime|extmetadata', iiextmetadatafilter: 'LicenseShortName|Artist|ImageDescription', cllimit: 'max', clshow: '!hidden' };
       const pages = {}; let cont = {};
       do { const d = await api({ ...base, ...cont }); for (const p of d.query.pages || []) { const q = (pages[p.title] ||= { cats: [] }); if (p.imageinfo) q.ii = p.imageinfo[0]; q.cats.push(...(p.categories || []).map(c => c.title.slice(9))); } cont = d.continue; } while (cont);
       for (const [t, p] of Object.entries(pages)) if (p.ii?.duration >= 45) rows.push({ title: t, sec: Math.round(p.ii.duration), url: p.ii.url, mime: p.ii.mime, lic: p.ii.extmetadata?.LicenseShortName?.value, by: p.ii.extmetadata?.Artist?.value?.replace(/<[^>]+>/g, '').trim().slice(0, 120), desc: p.ii.extmetadata?.ImageDescription?.value?.replace(/<[^>]+>/g, '').trim().slice(0, 300), cats: p.cats.slice(0, 12) });

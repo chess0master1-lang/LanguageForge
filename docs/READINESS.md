@@ -1,6 +1,6 @@
 # Readiness: could someone learn to speak from this alone?
 
-Generated 2026-12-22 by `scripts/report/readiness.mjs` for the 67 languages whose A0–C1 matrix is filled. Thresholds are the project's own teaching judgement (GATE in the script), not a CEFR measurement.
+Generated 2026-12-23 by `scripts/report/readiness.mjs` for the 67 languages whose A0–C1 matrix is filled. Thresholds are the project's own teaching judgement (GATE in the script), not a CEFR measurement.
 
 | Question | Languages |
 |---|---|
@@ -17,8 +17,8 @@ Generated 2026-12-22 by `scripts/report/readiness.mjs` for the 67 languages whos
 Levels that meet the material requirements (before partner and pronunciation):
 - speaking: A1 10 · A2 11 · B1 10 · B2 9 · C1 9
 - listening: A1 14 · A2 1 · B1 2 · B2 4 · C1 5
-- reading: A1 36 · A2 36 · B1 18 · B2 12 · C1 4
-- writing: A1 35 · A2 35 · B1 35 · B2 35 · C1 35
+- reading: A1 38 · A2 38 · B1 18 · B2 12 · C1 4
+- writing: A1 37 · A2 37 · B1 37 · B2 37 · C1 37
 
 ## Per language: levels met, then what is missing at the first level not met
 
@@ -42,7 +42,7 @@ Levels that meet the material requirements (before partner and pronunciation):
 | Catalan (`ca`) | 0/5 | 0/5 | 2/5 | 5/5 | A1: questions asked by a native voice 1/10 | A1: recorded sentences 26/100 | B1: running words to read 6056/8000 |
 | Russian (`ru`) | 5/5 | 1/5 | 2/5 | 5/5 | — | A2: minutes of natural speech 0/5 | B1: running words to read 6565/8000 |
 | Ukrainian (`uk`) | 0/5 | 0/5 | 3/5 | 5/5 | A1: questions asked by a native voice 0/10 | A1: recorded sentences 47/100 | B2: running words to read 17557/20000 |
-| Belarusian (`be`) | 0/5 | 0/5 | 0/5 | 0/5 | A1: model conversations 3/8, questions asked by a native voice 0/10 | A1: recorded sentences 30/100 | A1: running words to read 62/500 |
+| Belarusian (`be`) | 0/5 | 0/5 | 2/5 | 5/5 | A1: questions asked by a native voice 0/10 | A1: recorded sentences 30/100 | B1: running words to read 4143/8000 |
 | Polish (`pl`) | 5/5 | 1/5 | 3/5 | 5/5 | — | A2: minutes of natural speech 0/5 | B2: running words to read 17191/20000 |
 | Czech (`cs`) | 0/5 | 0/5 | 2/5 | 5/5 | A1: questions asked by a native voice 4/10 | A1: recorded sentences 28/100 | B1: running words to read 5173/8000 |
 | Slovak (`sk`) | 0/5 | 0/5 | 2/5 | 5/5 | A1: questions asked by a native voice 0/10 | A1: recorded sentences 22/100 | B1: running words to read 6124/8000 |
@@ -52,7 +52,7 @@ Levels that meet the material requirements (before partner and pronunciation):
 | Serbian (`sr`) | 0/5 | 0/5 | 2/5 | 5/5 | A1: questions asked by a native voice 0/10 | A1: recorded sentences 29/100 | B1: running words to read 5541/8000 |
 | Croatian (`hr`) | 0/5 | 0/5 | 2/5 | 5/5 | A1: open questions 39/40, questions asked by a native voice 0/10 | A1: recorded sentences 28/100 | B1: running words to read 5498/8000 |
 | Greek (Modern) (`el`) | 0/5 | 0/5 | 3/5 | 5/5 | A1: questions asked by a native voice 0/10 | A1: recorded sentences 20/100 | B1: running words to read 7921/8000 |
-| Armenian (`hy`) | 0/5 | 0/5 | 0/5 | 0/5 | A1: model conversations 3/8, questions asked by a native voice 0/10 | A1: recorded sentences 40/100 | A1: running words to read 73/500 |
+| Armenian (`hy`) | 0/5 | 0/5 | 2/5 | 5/5 | A1: questions asked by a native voice 0/10 | A1: recorded sentences 40/100 | B1: running words to read 4836/8000, longest text, words 243/250 |
 | Persian (Farsi) (`fa`) | 0/5 | 0/5 | 4/5 | 5/5 | A1: questions asked by a native voice 0/10 | A1: recorded sentences 24/100 | C1: running words to read 20531/40000, longest text, words 229/900, words taught so far 6291/7500 |
 | Urdu (`ur`) | 0/5 | 0/5 | 1/5 | 0/5 | A1: taught conversation phrases 0/12, reacting conversations 0/5, model conversations 3/8, open questions 16/40, questions asked by a native voice 0/10 | A1: recorded sentences 21/100 | A1: running words to read 335/500 |
 | Bengali (`bn`) | 0/5 | 0/5 | 0/5 | 0/5 | A1: taught conversation phrases 0/12, reacting conversations 0/5, model conversations 3/8, open questions 39/40, questions asked by a native voice 0/10 | A1: recorded sentences 40/100 | A1: running words to read 266/500 |
