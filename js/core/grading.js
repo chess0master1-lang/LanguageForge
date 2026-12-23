@@ -5,7 +5,7 @@ const COMBINING = /[̀-ͯ҃-҉᪰-᫿᷀-᷿⃐-⃿︠-︯]/g;
 const ARABIC_MARKS = /[ؐ-ًؚ-ٰٟۖ-ۭـ]/g; // harakat, shadda, tatweel
 const SYRIAC_MARKS = /[ܰ-݊]/g;
 const HEBREW_MARKS = /[֑-ׇ]/g;
-const PUNCT = /[.,!?;:¡¿"“”«»()\[\]{}…·،؛؟۔։՝。、！？\-–—'’‘`´⸗:]/g;
+const PUNCT = /[.,!?;:¡¿"“”«»()\[\]{}…·،؛؟۔।॥၊။។፣።།։՝。、！？\-–—'’‘`´⸗:]/g;
 
 export function baseNormalize(s) {
   return String(s ?? '')

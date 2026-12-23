@@ -29,6 +29,7 @@ test('a danger phrase comes before everything else, and a denied one does not', 
   assert.ok(!saysDanger(dangerFor(ru, { title: 'At the clinic', setting: '' }), 'Нет, не болит сердце', cy));
   const own = { replies: [{ t: 'Desde ayer.', en: '', kw: ['desde ayer'], to: 'b' }, { t: 'Me duele el pecho.', en: '', kw: ['pecho', 'duele el pecho'], to: 'x' }] };
   assert.equal(answerTo(own, 'Desde ayer, desde ayer por la noche, y me duele el pecho', es, d).reply.to, 'x', 'the story’s own emergency path');
+  for (const [said, k] of [['আমি চা চাই।', 'চাই'], ['میں ٹھیک ہوں۔', 'ہوں'], ['ես լավ եմ։', 'եմ'], ['እኔ ደህና ነኝ።', 'ነኝ']]) assert.ok(matchReply({ replies: [{ t: 'x', kw: [k], to: 'q' }] }, said, { script: '' }), `the full stop in ${said} is not part of the word`);
   assert.equal(helpNode(d).say, d.say); assert.ok(!helpNode(d).replies);
   assert.ok(saysDanger({ kw: ['胸が痛い'], not: ['胸が痛いわけではない'] }, '昨日から 胸が痛いです', { script: 'japanese' }));
 });

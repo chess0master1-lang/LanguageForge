@@ -33,7 +33,7 @@ export function saysDanger(danger, said, course) {
   let lists = CLEANED.get(danger);
   if (!lists) CLEANED.set(danger, lists = { not: danger.not.map(clean).filter(Boolean).sort((a, b) => b.length - a.length), kw: danger.kw.map(k => (k.endsWith('*') ? clean(k.slice(0, -1)) + '*' : clean(k))) });
   const { not, kw } = lists;
-  return String(said).split(/[.,!?;:،؛؟۔।։。、，！？；\n]+/).some(part => {
+  return String(said).split(/[.,!?;:،؛؟۔।॥၊။។፣።།։。、，！？；\n]+/).some(part => {
     const raw = pad(clean(part)), text = not.reduce((t, k) => t.split(pad(k)).join(pad('|')), raw).trim();
     const hears = (t, k) => (k.endsWith('*') ? ` ${t.trim()}`.includes(chars ? k.slice(0, -1) : ` ${k.slice(0, -1)}`) : pad(t.trim()).includes(pad(k)));
     return kw.some(k => hears(text, k) || (not.some(x => k.length > x.length && pad(k.replace('*', '')).includes(pad(x))) && hears(raw, k)));   // “the chest pain won't stop” contains a denial and is none
