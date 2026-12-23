@@ -33,7 +33,7 @@ export function saysDanger(danger, said, course) {
   let lists = CLEANED.get(danger);
   if (!lists) CLEANED.set(danger, lists = { not: danger.not.map(clean).filter(Boolean).sort((a, b) => b.length - a.length), kw: danger.kw.map(k => (k.endsWith('*') ? clean(k.slice(0, -1)) + '*' : clean(k))) });
   const { not, kw } = lists;
-  return String(said).split(/[.,!?;:،؛؟։。、，！？；\n]+/).some(part => {
+  return String(said).split(/[.,!?;:،؛؟۔।։。、，！？；\n]+/).some(part => {
     const text = not.reduce((t, k) => t.split(pad(k)).join(pad('|')), pad(clean(part))).trim();
     return kw.some(k => (k.endsWith('*') ? ` ${text}`.includes(chars ? k.slice(0, -1) : ` ${k.slice(0, -1)}`) : pad(text).includes(pad(k))));
   });

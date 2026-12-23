@@ -4,7 +4,12 @@ _Last updated: 2026-12-03_
 
 This document records what is built, what is verified, what is limited, and what comes next. It is deliberately candid: nothing listed as "done" is a placeholder.
 
-## 2026-12-23 — Every conversation hears a danger sign (next release)
+## 2026-12-23 — Hebrew and Welsh dialogues, graded texts and writing models (next release)
+
+- Hebrew: 9 dialogues, 35 texts, 10 writing models; Welsh: 13, 29 and 10. Written, then corrected by a second editor (22 and 23 entries changed); awaiting native-speaker review.
+- The Urdu and Devanagari full stops (۔ ।) no longer count as part of a word when answers are compared.
+
+## 2026-12-23 — Every conversation hears a danger sign (0.10.1242)
 
 - Chest pain, no breath, heavy bleeding or fainting, said at any step, now comes before the story: the partner calls for help, or the story’s own emergency path opens. Denials (“no chest pain”) do not trigger it; each part of a sentence is read by itself, since “No, me duele el pecho” is not a denial. In stories at a doctor’s or chemist’s “my heart hurts” counts too (14 languages). Phrases for all 43 conversation courses: `danger` in data/talk/<id>.json, made and checked with scripts/curriculum/danger.mjs, read by a second reader, awaiting native-speaker review.
 - Works where the browser transcribes speech; elsewhere the learner chooses the reply from a list as before. Tried in the app with simulated speech input, not with a real microphone.

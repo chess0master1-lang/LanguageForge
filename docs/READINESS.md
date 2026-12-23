@@ -17,8 +17,8 @@ Generated 2026-12-23 by `scripts/report/readiness.mjs` for the 67 languages whos
 Levels that meet the material requirements (before partner and pronunciation):
 - speaking: A1 10 · A2 11 · B1 10 · B2 9 · C1 9
 - listening: A1 14 · A2 1 · B1 2 · B2 4 · C1 5
-- reading: A1 39 · A2 39 · B1 19 · B2 12 · C1 4
-- writing: A1 38 · A2 38 · B1 38 · B2 38 · C1 38
+- reading: A1 41 · A2 41 · B1 19 · B2 12 · C1 4
+- writing: A1 40 · A2 40 · B1 40 · B2 40 · C1 40
 
 ## Per language: levels met, then what is missing at the first level not met
 
@@ -63,7 +63,7 @@ Levels that meet the material requirements (before partner and pronunciation):
 | Telugu (`te`) | 0/5 | 0/5 | 0/5 | 0/5 | A1: taught conversation phrases 0/12, reacting conversations 0/5, model conversations 3/8, open questions 11/40, questions asked by a native voice 0/10 | A1: recorded sentences 40/100 | A1: running words to read 51/500, longest text, words 34/40 |
 | Kannada (`kn`) | 0/5 | 0/5 | 0/5 | 0/5 | A1: taught conversation phrases 0/12, reacting conversations 0/5, model conversations 3/8, open questions 7/40, questions asked by a native voice 0/10 | A1: recorded sentences 40/100 | A1: running words to read 43/500, longest text, words 26/40 |
 | Malayalam (`ml`) | 0/5 | 0/5 | 0/5 | 0/5 | A1: taught conversation phrases 0/12, reacting conversations 0/5, model conversations 3/8, open questions 5/40, questions asked by a native voice 0/10 | A1: recorded sentences 40/100 | A1: running words to read 45/500, longest text, words 28/40 |
-| Hebrew (Modern) (`he`) | 0/5 | 0/5 | 0/5 | 0/5 | A1: model conversations 4/8, questions asked by a native voice 0/10 | A1: recorded sentences 23/100 | A1: running words to read 56/500, longest text, words 37/40 |
+| Hebrew (Modern) (`he`) | 0/5 | 0/5 | 2/5 | 5/5 | A1: questions asked by a native voice 0/10 | A1: recorded sentences 23/100 | B1: running words to read 5408/8000 |
 | Hausa (`ha`) | 0/5 | 0/5 | 0/5 | 0/5 | A1: taught conversation phrases 0/12, reacting conversations 0/5, model conversations 3/8, open questions 36/40, questions asked by a native voice 0/10 | A1: recorded sentences 23/100 | A1: running words to read 183/500 |
 | Turkish (`tr`) | 0/5 | 0/5 | 3/5 | 5/5 | A1: questions asked by a native voice 1/10 | A1: recorded sentences 22/100 | B2: running words to read 15734/20000 |
 | Azerbaijani (`az`) | 0/5 | 0/5 | 0/5 | 0/5 | A1: taught conversation phrases 0/12, reacting conversations 0/5, model conversations 3/8, open questions 15/40, questions asked by a native voice 0/10 | A1: recorded sentences 32/100 | A1: running words to read 41/500, longest text, words 22/40 |
@@ -72,7 +72,7 @@ Levels that meet the material requirements (before partner and pronunciation):
 | Finnish (`fi`) | 4/5 | 1/5 | 2/5 | 5/5 | A1: questions asked by a native voice 5/10 | A2: minutes of natural speech 0/5 | B1: running words to read 5303/8000 |
 | Hungarian (`hu`) | 5/5 | 1/5 | 3/5 | 5/5 | — | A2: minutes of natural speech 0/5 | B2: running words to read 17038/20000 |
 | Georgian (`ka`) | 0/5 | 0/5 | 0/5 | 0/5 | A1: taught conversation phrases 0/12, reacting conversations 0/5, model conversations 3/8, open questions 22/40, questions asked by a native voice 0/10 | A1: recorded sentences 32/100 | A1: running words to read 51/500, longest text, words 33/40 |
-| Welsh (`cy`) | 0/5 | 0/5 | 0/5 | 0/5 | A1: model conversations 4/8, questions asked by a native voice 0/10 | A1: recorded sentences 25/100 | A1: running words to read 93/500 |
+| Welsh (`cy`) | 0/5 | 0/5 | 2/5 | 5/5 | A1: questions asked by a native voice 0/10 | A1: recorded sentences 25/100 | B1: running words to read 4499/8000 |
 | Irish (`ga`) | 0/5 | 0/5 | 0/5 | 0/5 | A1: taught conversation phrases 0/12, reacting conversations 0/5, model conversations 4/8, open questions 31/40, questions asked by a native voice 0/10 | A1: recorded sentences 21/100 | A1: running words to read 198/500 |
 | Occitan (`oc`) | 0/5 | 0/5 | 0/5 | 0/5 | A1: taught conversation phrases 0/12, reacting conversations 0/5, model conversations 3/8, open questions 21/40, questions asked by a native voice 0/10 | A1: recorded sentences 29/100 | A1: running words to read 77/500 |
 | Lithuanian (`lt`) | 0/5 | 0/5 | 2/5 | 5/5 | A1: questions asked by a native voice 0/10 | A1: recorded sentences 22/100 | B1: running words to read 5273/8000 |
