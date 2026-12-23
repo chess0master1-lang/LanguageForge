@@ -4,7 +4,13 @@ _Last updated: 2026-12-03_
 
 This document records what is built, what is verified, what is limited, and what comes next. It is deliberately candid: nothing listed as "done" is a placeholder.
 
-## 2026-12-23 — Conversations for Thai and Gujarati; texts for Bengali, Irish and Hausa (next release)
+## 2026-12-23 — Conversations for Cantonese; texts for Thai and Gujarati (next release)
+
+- 25 conversations with danger phrases for Cantonese (54 languages have conversations, 14 of the 67 do not: ne ta te kn ml ky uz oc my jv mn zu xh lg); dialogues, graded texts and writing models for Thai and Gujarati. Second editor for each; no native speaker has read any of it. Checked in the browser with simulated speech.
+- Not installed: Nepali conversations (gate passes, no second editor yet) and Uzbek (draft, 94.9 % attested, 37 of 40 C1 questions, no danger phrases). Both agents were stopped by the weekly usage limit.
+- scripts/speech/unread.py writes out the transcripts nobody has read; French (32) and Russian (37 of 39) are waiting for two readers.
+
+## 2026-12-23 — Conversations for Thai and Gujarati; texts for Bengali, Irish and Hausa (0.10.1246)
 
 - 25 conversations each with danger phrases for Thai and Gujarati (53 languages have conversations, 15 of the 67 do not: ne ta te kn ml ky uz oc yue my jv mn zu xh lg); dialogues, graded texts and writing models for Bengali, Irish and Hausa. Second editor for each; no native speaker has read any of it.
 - Thai เจ็บอก (chest pain or heartache) calls for help only at a doctor’s or chemist’s (`med`). Checked in the browser with simulated speech, never with a real voice.
