@@ -33,6 +33,7 @@ const ENGLISH = /\b(lesson|conversation\W+(listening|fluency|pronunciation)|list
 const TAPES = json('scripts/speech/tapes.json', {});   // tapes read and titled by hand; once a language is listed, its other tapes stay out (cut off, or only the setting)
 const HEARD = json('scripts/speech/heard.json', {});   // words the recogniser misheard, corrected by hand: language → [heard, said]
 const WORDS = json('scripts/speech/words.json', {}), TAUGHT = 12, needs = {};   // key words shown before listening: language → title → [word, meaning]
+const speed = (segs, words, talk, ia, chars) => words.join('').length / (ia ? segs.at(-1)[1] - segs[0][0] : talk) * (chars ? 2.6 : 1);   // letters a second
 const plain = s => s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim(), count = s => plain(s).split(' ').length;
 function tape(segs) {
   const best = []; let cur = [], said = new Set();
@@ -68,10 +69,10 @@ for (const id of ids) {
     const run = words.filter(w => /\p{L}/u.test(w) && !(/^\p{Lu}/u.test(w) && met(w.toLowerCase()) > 4)).map(w => w.toLowerCase()), taught = (WORDS[id]?.[x.name] || []).slice(0, TAUGHT), shown = new Set(taught.flatMap(([w]) => [...toks(w.toLowerCase(), id)].flatMap(w => [w, ...family(w)]))),
       share = LEVELS.map((_, i) => run.filter(w => met(w) <= i || shown.has(w) || stems.some(s => w.startsWith(s))).length / run.length);
     if (process.env.NEED) {   // the fewest words that would open the recording at each level, most frequent families first
-      const need = LEVELS.map((_, i) => { let rest = run.filter(w => met(w) > i); const pick = []; while (rest.length / run.length > 0.1 && pick.length < 40) { const n = new Map(); for (const w of rest) n.set(w, rest.filter(v => family(w).has(v)).length); const [w] = [...n].sort((a, b) => b[1] - a[1])[0]; pick.push(w); rest = rest.filter(v => !family(w).has(v)); } return pick; });
-      const at = need.findIndex((n, i) => i > 0 && n.length <= TAUGHT); needs[x.name] = { level: at < 0 ? null : LEVELS[Math.max(at, SPEED.findIndex(s => words.join('').length / talk * (chars ? 2.6 : 1) <= s))], words: at < 0 ? need[4] : need[at], counts: need.map(n => n.length) };
+      const need = LEVELS.map((_, i) => { let rest = run.filter(w => met(w) > i); const pick = []; while (rest.length / run.length > (ia ? 0.2 : 0.1) && pick.length < 40) { const n = new Map(); for (const w of rest) n.set(w, rest.filter(v => family(w).has(v)).length); const [w] = [...n].sort((a, b) => b[1] - a[1])[0]; pick.push(w); rest = rest.filter(v => !family(w).has(v)); } return pick; });
+      const at = need.findIndex((n, i) => i > 0 && n.length <= TAUGHT); needs[x.name] = { level: at < 0 ? null : LEVELS[Math.max(at, SPEED.findIndex(s => speed(segs, words, talk, ia, chars) <= s))], words: at < 0 ? need[4] : need[at], counts: need.map(n => n.length) };
     }
-    const rate = words.join('').length / (ia ? segs.at(-1)[1] - segs[0][0] : talk) * (chars ? 2.6 : 1), known = share.findIndex(s => s >= (ia ? 0.8 : 0.9)), level = LEVELS[Math.max(1, SPEED.findIndex(s => rate <= s), known < 0 ? 4 : known)];
+    const rate = speed(segs, words, talk, ia, chars), known = share.findIndex(s => s >= (ia ? 0.8 : 0.9)), level = LEVELS[Math.max(1, SPEED.findIndex(s => rate <= s), known < 0 ? 4 : known)];
     const page = ia ? `${x.page}#${encodeURIComponent(x.title.replace(/.mp3$/i, "").slice(-14))}` : `https://commons.wikimedia.org/wiki/${encodeURIComponent(x.title.replace(/ /g, '_'))}`, src = ia ? [] : have.get(page)?.src || sources(x.title);
     console.log(id, level, x.name, 'rate', rate.toFixed(1), 'known', share.map(s => Math.round(s * 100)).join('/'), 'clear', clear.toFixed(2), src.length);
     out.push({ title: named || x.name, level, seconds: Math.round(talk), kind: x.kind, url: x.url.split('?')[0] + (ia ? `#t=${Math.max(0, Math.floor(segs[0][0]))},${Math.ceil(segs.at(-1)[1]) + 1}` : ''), src, audio: /^audio|ogg$/.test(x.mime) || undefined, page, credit: String(x.by || 'Wikimedia Commons').replace(/\s+/g, ' ').slice(0, 90), license: x.lic, script: segs.map(s => [Math.round(s[0]), s[2]]), ...(taught.length ? { words: taught } : {}) });

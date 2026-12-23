@@ -4,6 +4,11 @@ _Last updated: 2026-12-03_
 
 This document records what is built, what is verified, what is limited, and what comes next. It is deliberately candid: nothing listed as "done" is a placeholder.
 
+## 2026-12-23 — French listening reaches C1 (next release)
+
+- Five more French recordings after two readers (nine left out: mostly silence, broken transcripts, coarse words, an unfounded claim about autistic children, a doubtful speaker); 91 mishearings corrected. C1 has 68 of 45 minutes; A2 4 of 5 minutes is the only French listening gap left. Nobody has listened to the recordings.
+- scripts/speech/apply_review.py applies a transcript review (left-out recordings are moved, not deleted).
+
 ## 2026-12-23 — Conversations for Bengali, Irish, Hausa; texts for Tagalog and Georgian (next release)
 
 - 25 conversations each with danger phrases (51 courses now); dialogues, graded texts and writing models for tl and ka (ka exactly at the 97 % word gate). Corrected by a second editor; awaiting native-speaker review.

@@ -16,7 +16,7 @@ Generated 2026-12-23 by `scripts/report/readiness.mjs` for the 67 languages whos
 
 Levels that meet the material requirements (before partner and pronunciation):
 - speaking: A1 11 · A2 12 · B1 11 · B2 9 · C1 9
-- listening: A1 14 · A2 1 · B1 3 · B2 4 · C1 4
+- listening: A1 14 · A2 1 · B1 3 · B2 4 · C1 5
 - reading: A1 46 · A2 45 · B1 21 · B2 13 · C1 5
 - writing: A1 45 · A2 45 · B1 45 · B2 45 · C1 45
 
@@ -26,7 +26,7 @@ Levels that meet the material requirements (before partner and pronunciation):
 |---|---|---|---|---|---|---|---|
 | Modern Standard Arabic (`arb`) | 0/5 | 0/5 | 3/5 | 5/5 | A1: questions asked by a native voice 0/10 | A1: recorded sentences 26/100 | B2: running words to read 18595/20000 |
 | Spanish (`es`) | 5/5 | 4/5 | 3/5 | 5/5 | — | C1: minutes of natural speech 41/45 | B1: running words to read 7688/8000 |
-| French (`fr`) | 5/5 | 3/5 | 5/5 | 5/5 | — | A2: minutes of natural speech 4/5 | — |
+| French (`fr`) | 5/5 | 4/5 | 5/5 | 5/5 | — | A2: minutes of natural speech 4/5 | — |
 | Italian (`it`) | 3/5 | 3/5 | 5/5 | 5/5 | B2: questions asked by a native voice 7/10 | A2: minutes of natural speech 0/5 | — |
 | Portuguese (`pt`) | 5/5 | 4/5 | 5/5 | 5/5 | — | A2: minutes of natural speech 1/5 | — |
 | Galician (`gl`) | 0/5 | 0/5 | 0/5 | 0/5 | A1: model conversations 4/8, questions asked by a native voice 0/10 | A1: recorded sentences 29/100 | A1: running words to read 70/500 |
