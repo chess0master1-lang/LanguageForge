@@ -4,7 +4,11 @@ _Last updated: 2026-12-03_
 
 This document records what is built, what is verified, what is limited, and what comes next. It is deliberately candid: nothing listed as "done" is a placeholder.
 
-## 2026-12-23 — Real Russian speech, with key words first (next release)
+## 2026-12-23 — Conversations for Tagalog; texts for Marathi and Azerbaijani (next release)
+
+- Tagalog: 25 conversations with danger phrases (48 courses now). Marathi and Azerbaijani: dialogues, graded texts, writing models; both sit exactly at the 97 % word gate. All corrected by a second editor; awaiting native-speaker review.
+
+## 2026-12-23 — Real Russian speech, with key words first (0.10.1244)
 
 - 28 recordings from Wikimedia Commons (107 minutes: B1 7, B2 20, C1 80), transcribed on the processor, all transcripts read by two readers (116 mishearings corrected; 10 of 38 recordings dropped: politics, coarse language, broken transcripts, doubtful Russian). Nobody has listened to them. C1 listening now has its 45 minutes; A2 0/5, B1 7/20, B2 20/30 are still short.
 - Up to 12 key words with meanings stand above a recording (scripts/speech/words.json). They count as known when its level is set, because the learner has just met them.
