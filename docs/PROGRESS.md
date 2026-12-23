@@ -7,6 +7,7 @@ This document records what is built, what is verified, what is limited, and what
 ## 2026-12-23 — Texts for Belarusian and Armenian (next release)
 
 - Model dialogues, graded texts and writing models (data/skills/be, hy). A second editor changed 48 and 25 entries; Belarusian clock times then brought to the form the course teaches (а шостай гадзіне). Awaiting native-speaker review.
+- Russian: six B1 texts, 1,616 words (written, then edited: 25 changes); reading now passes at A1, A2 and B1. `skills.mjs add` appends a later block without moving finished lessons.
 - Wikimedia counts all requests from one address together: the Wikisource and Commons searches now run one language at a time, and long Cyrillic title lists are split (HTTP 414).
 
 ## 2026-12-22 — The word check reads Swahili verbs

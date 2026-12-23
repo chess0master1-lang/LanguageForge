@@ -1,6 +1,6 @@
 // Four-skills blocks (data/skills/<id>.json): the model dialogues, graded texts and full writing models that
 // scripts/report/readiness.mjs finds missing. Same steps and attestation as talk.mjs:
-//   node scripts/curriculum/skills.mjs brief <id> <dir> | check <id> <file> | install <id> <file>
+//   node scripts/curriculum/skills.mjs brief <id> <dir> | check <id> <file> | install <id> <file> | add <id> <file>
 // Model-assisted content, marked as awaiting native-speaker review.
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 globalThis.localStorage ||= { getItem: () => null, setItem() {}, removeItem() {} };
@@ -60,6 +60,11 @@ if (cmd && process.argv[1].replace(/\\/g, '/').endsWith('/skills.mjs')) {
     const need = JSON.parse(readFileSync(path.replace(/[^\\/]+$/, 'need.json'), 'utf8')), data = JSON.parse(readFileSync(path, 'utf8')), r = checkSkills(data, need, tokens, { translit, chars });
     console.log(r.ok ? 'PASS' : 'FAIL', `attested ${(r.share * 100).toFixed(1)}%`); r.errors.slice(0, 60).forEach(e => console.log(' -', e));
     if (r.unknown.length) console.log('unknown words:', r.unknown.slice(0, 120).map(([w, at]) => `${w} (${at})`).join('; '));
+    if (cmd === 'add') {   // a later block for the gaps that are left: appended, so that finished lessons keep their places
+      if (!r.ok) process.exit(1); const f = new URL(`data/skills/${id}.json`, root), old = JSON.parse(readFileSync(f, 'utf8')), has = new Set(LV.flatMap(L => ['dialogues', 'texts'].flatMap(k => (old.levels[L]?.[k] || []).map(x => x.title))));
+      for (const L of LV) for (const k of ['dialogues', 'texts', 'writing']) for (const x of data.levels[L]?.[k] || []) { if (x.title && has.has(x.title)) { console.log('title already there:', x.title); process.exit(1); } ((old.levels[L] ||= {})[k] ||= []).push(x); }
+      writeFileSync(f, JSON.stringify(old)); console.log('added');
+    }
     if (cmd === 'install') { if (!r.ok) process.exit(1); mkdirSync(new URL('data/skills/', root), { recursive: true }); writeFileSync(new URL(`data/skills/${id}.json`, root), JSON.stringify({ id, review: 'Model-assisted, awaiting native-speaker review', levels: data.levels })); console.log('installed'); }
   }
 }

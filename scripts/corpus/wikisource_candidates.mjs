@@ -1,7 +1,7 @@
 // LibriVox sections whose text is on the language's Wikisource (often in modern spelling, where Project Gutenberg has the old one).
 //   node scripts/corpus/wikisource_candidates.mjs <sections.json> <workdir> <ids…>   → <workdir>/<id>-ws.json, same shape as literature_candidates.mjs
 // A page counts when its title is the section's title (alone, or with the author's name in brackets), its length fits the
-// recording, and the author died in or before 1955. One request every three seconds, one language at a time (Wikimedia counts all requests from one address together); answers are kept in <workdir>/ws.
+// recording, and the author died in or before 1955. One request every seven seconds, one job at a time: Wikimedia allows an unidentified client 10 a minute over all its sites; answers are kept in <workdir>/ws.
 import { existsSync, readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 globalThis.localStorage ||= { getItem: () => null, setItem() {}, removeItem() {} };
@@ -13,7 +13,7 @@ const ISO = { pt: ['por'], ru: ['rus'], it: ['ita'], nl: ['nld', 'dut'], pl: ['p
 async function api(id, q) {
   const u = `https://${id}.wikisource.org/w/api.php?format=json&formatversion=2&${q}`, f = `${dir}/ws/${createHash('md5').update(u).digest('hex')}.json`;
   if (existsSync(f)) return JSON.parse(readFileSync(f, 'utf8'));
-  await new Promise(r => setTimeout(r, 3000));
+  await new Promise(r => setTimeout(r, 7000));
   const r = await fetch(u, { headers: { 'user-agent': 'LanguageForge-build/1.0 (educational; generic client)' } }); if (r.status === 429) { await new Promise(done => setTimeout(done, 1000 * Math.max(60, +r.headers.get('retry-after') || 0))); return api(id, q); } if (!r.ok) return null;
   const j = await r.json(); writeFileSync(f, JSON.stringify(j)); return j;
 }

@@ -1,6 +1,6 @@
 // List the videos and recordings that Wikimedia Commons files under "Videos in <language>" and "Audio files in <language>",
 // with duration, licence and categories.
-//   node scripts/speech/fetch_commons.mjs <outdir> <ids…>   → <outdir>/<id>.json (resumable; one request every 5 seconds)
+//   node scripts/speech/fetch_commons.mjs <outdir> <ids…>   → <outdir>/<id>.json (resumable; one request every 7 seconds: Wikimedia allows an unidentified client 10 a minute)
 // Candidates only: every item used is picked by hand (scripts/speech/picks.tsv). Searching by subtitle language was tried on
 // 7 December 2026 and dropped: most subtitled files are in another language, and some are not fit for learners.
 import { existsSync, writeFileSync } from 'node:fs';
@@ -9,7 +9,7 @@ const { CATALOG } = await import('../../js/data/catalog.js');
 const NAME = { arb: 'Arabic', arz: 'Egyptian Arabic', zh: 'Mandarin Chinese', yue: 'Cantonese', nb: 'Norwegian', fa: 'Persian', tl: 'Tagalog', lg: 'Luganda' };
 async function api(p) {
   for (let i = 0; ; i++) {
-    await sleep(5000);
+    await sleep(7000);
     const r = await fetch('https://commons.wikimedia.org/w/api.php?' + new URLSearchParams({ format: 'json', formatversion: 2, action: 'query', maxlag: 5, ...p }), { headers: { 'User-Agent': 'LanguageForge-build/1.0 (educational; generic client)' } });
     if (r.ok) { const d = await r.json(); if (!d.error) return d; }
     if (i > 6) throw new Error('refused: ' + r.status);
