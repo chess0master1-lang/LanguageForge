@@ -10,7 +10,9 @@ export function build(id, cand, picks) {
   const errors = [], texts = [], seen = new Set();
   for (const p of picks) {
     const c = cand[p.n], E = m => errors.push(`${p.n} ${p.title || ''}: ${m}`); if (!c) { E('no such candidate'); continue; } if (seen.has(p.n)) E('chosen twice'); seen.add(p.n);
-    const skip = new Set(p.skip || []), paras = c.paras.filter((_, i) => !skip.has(i)).map(x => x.replace(/ ?-{2,} ?/g, m => m.replace(/-+/, '—')).replace(/=([^=]+)=/g, '$1').replace(/\+([^+]+)\+/g, '$1')), all = paras.join(' '), kept = all.length / c.paras.join(' ').length;
+    const src = [...c.paras];   // fix: scanning misprints, [paragraph, wrong words, corrected words]; the wrong words must stand there exactly once
+    for (const [i, from, to] of p.fix || []) { if (!from || typeof to !== 'string' || src[i]?.split(from).length !== 2) E(`misprint “${from}” is not once in paragraph ${i}`); else src[i] = src[i].replace(from, () => to); }
+    const skip = new Set(p.skip || []), paras = src.filter((_, i) => !skip.has(i)).map(x => x.replace(/ ?-{2,} ?/g, m => m.replace(/-+/, '—')).replace(/=([^=]+)=/g, '$1').replace(/\+([^+]+)\+/g, '$1')), all = paras.join(' '), kept = all.length / c.paras.join(' ').length;
     if (kept < 0.95) E('more than 5% of the text skipped'); if (!p.title || !p.intro || p.intro.length > 400) E('title and an intro of up to 400 characters are needed');
     if (!['B2', 'C1'].includes(p.level)) E('level must be B2 or C1');
     if (!(p.words?.length >= 8)) E('at least 8 words'); for (const w of p.words || []) if (w.length !== 2 || !all.toLowerCase().includes(w[0].toLowerCase())) E(`“${w[0]}” is not in the text as written`);

@@ -22,6 +22,7 @@ test('a danger phrase comes before everything else, and a denied one does not', 
   assert.equal(answerTo(T.nodes.a, 'No, no me duele el pecho', es, d).reply.to, 'c');
   assert.equal(answerTo(T.nodes.a, 'No me duele el pecho, pero no puedo respirar', es, d).reply.to, '!');
   assert.equal(answerTo(T.nodes.a, 'No, me duele el pecho', es, { ...d, not: ['no me duele el pecho'] }).reply.to, '!', 'a no before the comma does not deny what follows');
+  assert.ok(saysDanger({ kw: ['duele el pecho', 'no me duele el pecho poco'], not: ['no me duele el pecho'] }, 'No me duele el pecho poco', es), 'a trigger that contains a denial');
   assert.equal(answerTo(T.nodes.a, 'claro que sí', es, undefined).reply.to, 'b');
   const ru = { kw: ['болит грудь'], not: [], med: { kw: ['болит сердце'], not: ['не болит сердце'] } }, cy = { script: 'cyrillic' };
   assert.ok(saysDanger(dangerFor(ru, { title: 'At the clinic', setting: '' }), 'У меня болит сердце', cy)); assert.ok(!saysDanger(dangerFor(ru, { title: 'Farewell', setting: '' }), 'У меня болит сердце', cy));

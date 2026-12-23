@@ -21,7 +21,7 @@ Full list with fixes: docs/COMPARISON.md, "Feature matrix, audit of 22 December 
 - [ ] Shown writing rests on single sentences and shown speaking on a person's rating: a longer writing task judged against criteria.
 - [x] Own articles, books, subtitles and audio (`#/own/<course>`, js/core/own.js), tap to review.
 - [x] Own material: EPUB, words of a page as a review set, inflected forms found through their base word (0.10.1235).
-- [ ] Published site: 897 MB of the 950 MB guard (GitHub allows 1 GB). Before the next large data set, find what can shrink (largest folders first, e.g. recordings at a lower bit rate).
+- [ ] Published site: 905 MB of the 950 MB guard on 23 Dec 2026 (GitHub allows 1 GB). Text data adds only a few MB a batch. Largest: data/audio/fleurs-pass, 336 MB at 24 kbit/s; at the 16 kbit/s that data/audio/fleurs already uses it would be about 224 MB (about 112 MB less, some loss of sound quality; encode from the originals, not from the mp3 files). Do this before the next large set of recordings, not earlier.
 - [ ] Own material: PDF (needs a reader library; none vendored yet).
 - [x] Serbian: reading Cyrillic in five steps, texts in both alphabets (0.10.1237). Writing Cyrillic is not taught.
 - [x] Connect a model on the learner's own PC (tried with qwen3.5:9b through Ollama: 3 to 4 s an answer).

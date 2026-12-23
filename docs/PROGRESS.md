@@ -4,6 +4,13 @@ _Last updated: 2026-12-03_
 
 This document records what is built, what is verified, what is limited, and what comes next. It is deliberately candid: nothing listed as "done" is a placeholder.
 
+## 2026-12-23 — Conversations for Urdu, Marathi, Georgian, Azerbaijani; Russian C1 stories (next release)
+
+- 25 conversations each for ur, mr, ka, az (47 courses now), with danger phrases, tried in the app with simulated speech; Urdu dialogues, graded texts and writing models. Written, then corrected by a second editor; awaiting native-speaker review. Georgian is only just above the word gate (97.0 %) and some lines use full forms where speech is shorter.
+- Russian: 9 public-domain stories (Pushkin, Turgenev, Saltykov-Shchedrin; 29,349 words, with recordings), 13 scanning misprints corrected (`fix` in literature.mjs). Russian reading now passes A1–C1; open: natural speech for listening A2–C1.
+- Two stories were left out for antisemitic wording.
+- A danger phrase that contains a denial (“the chest pain won’t stop”) is heard.
+
 ## 2026-12-23 — Hebrew and Welsh dialogues, graded texts and writing models (next release)
 
 - Hebrew: 9 dialogues, 35 texts, 10 writing models; Welsh: 13, 29 and 10. Written, then corrected by a second editor (22 and 23 entries changed); awaiting native-speaker review.
