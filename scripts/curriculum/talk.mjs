@@ -116,7 +116,8 @@ if (cmd && import.meta.url.endsWith(process.argv[1].replace(/\\/g, '/').split('/
     if (cmd === 'install') {
       if (!r.ok) process.exit(1);
       if (!existsSync(new URL('data/talk/', root))) mkdirSync(new URL('data/talk/', root));
-      writeFileSync(new URL(`data/talk/${id}.json`, root), JSON.stringify({ id, review: REVIEW, levels: data.levels })); console.log('installed');
+      const at = new URL(`data/talk/${id}.json`, root), old = existsSync(at) ? JSON.parse(readFileSync(at, 'utf8')) : null;   // its danger phrases stay (danger.mjs)
+      writeFileSync(at, JSON.stringify({ id, review: REVIEW, levels: data.levels, ...(old?.danger ? { danger: old.danger } : {}) })); console.log('installed');
     }
   }
 }

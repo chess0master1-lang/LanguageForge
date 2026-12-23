@@ -9,7 +9,7 @@ import { loadGenerated } from '../data/packs.js';
 import { COURSES } from '../data/courses/registry.js';
 import { talkOf, lessonAfter, markLessonDone } from '../core/lessons.js';
 import { goalsOf, goalFirst, fitsGoal } from '../core/goals.js';
-import { matchReply, TALK_LEVELS, USES, turnsOf, pathsOf } from '../core/talk.js';
+import { answerTo, dangerFor, helpNode, TALK_LEVELS, USES, turnsOf, pathsOf } from '../core/talk.js';
 
 // listen without pausing, then retell aloud: the retelling is the exercise, so the transcript (where there is one) stays closed until after it
 const clock = n => `${Math.floor(n / 60)}:${String(n % 60).padStart(2, '0')}`;
@@ -73,7 +73,7 @@ export default async function talk(el, [courseId, which] = []) {
   const run = (t, L) => {
     const log = [], t0 = Date.now(), easy = L === 'A1', sr = hasSR(course);
     let id = t.start, phase = 'speak', note = '', heard = '', tries = 0, helped = false, rec = null, url = null, busy = false;
-    const node = () => t.nodes[id];
+    const danger = dangerFor(data.danger, t), node = () => (id === '!' ? helpNode(data.danger) : t.nodes[id]);
     const draw = (say = false) => {
       const n = node(), end = !n.replies?.length;
       el.innerHTML = html`<div class="page narrow"><div class="row between"><button class="btn ghost sm" data-a="home">${icon('back', 16)} Conversations</button><span class="tiny faint">${L}</span></div>
@@ -120,7 +120,7 @@ export default async function talk(el, [courseId, which] = []) {
         busy = true; draw();
         let r = null; try { r = await recognize(course, { timeout: 12000 }); } catch (err) { note = err.message; }
         busy = false; if (!el.querySelector('#chat') || id !== at) return;
-        if (r) { heard = r.transcript; const m = matchReply(n, heard, course); if (m) return go(m.reply, heard); tries++; note = `I heard “${heard}”.`; if (tries > 1) phase = 'choose'; else note += ' Your partner didn’t follow. Say it another way.'; }
+        if (r) { heard = r.transcript; const m = answerTo(n, heard, course, danger); if (m) return go(m.reply, heard); tries++; note = `I heard “${heard}”.`; if (tries > 1) phase = 'choose'; else note += ' Your partner didn’t follow. Say it another way.'; }
         return draw();
       }
       if (rec) { const r = await rec.stop(); rec = null; url = r.url; heard = ''; phase = 'choose'; return draw(); }

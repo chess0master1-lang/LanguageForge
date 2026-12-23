@@ -24,6 +24,32 @@ export function matchReply(node, said, course) {
   }
   return best;
 }
+const CLEANED = new WeakMap();   // the phrase lists of one course, normalised once
+/** Chest pain, no breath, heavy bleeding, fainting: does the learner say so? Each part of the sentence is read by itself, because “No, me duele el pecho” is not a denial; within it the denied phrases (danger.not) are taken out first. */
+export function saysDanger(danger, said, course) {
+  if (!danger) return false;
+  const chars = !!course.charTokens || ['han', 'japanese', 'thai', 'khmer', 'myanmar', 'lao'].includes(course.script), glue = chars ? '' : ' ';
+  const clean = s => { const x = normalize(s, course.script).replace(/ё/g, 'е').trim(); return chars ? x.replace(/\s+/g, '') : x; }, pad = s => glue + s + glue;
+  let lists = CLEANED.get(danger);
+  if (!lists) CLEANED.set(danger, lists = { not: danger.not.map(clean).filter(Boolean).sort((a, b) => b.length - a.length), kw: danger.kw.map(k => (k.endsWith('*') ? clean(k.slice(0, -1)) + '*' : clean(k))) });
+  const { not, kw } = lists;
+  return String(said).split(/[.,!?;:،؛؟։。、，！？；\n]+/).some(part => {
+    const text = not.reduce((t, k) => t.split(pad(k)).join(pad('|')), pad(clean(part))).trim();
+    return kw.some(k => (k.endsWith('*') ? ` ${text}`.includes(chars ? k.slice(0, -1) : ` ${k.slice(0, -1)}`) : pad(text).includes(pad(k))));
+  });
+}
+/** In a story at a doctor's or a chemist's, “my heart hurts” is chest pain; elsewhere it may be heartache (danger.med). */
+export const dangerFor = (danger, talk) => danger?.med && /doctor|clinic|surgery|chemist|pharmac|dentist|hospital/i.test(`${talk.title} ${talk.setting}`) ? { ...danger, kw: [...danger.kw, ...danger.med.kw], not: [...danger.not, ...danger.med.not] } : danger;
+/** What the partner does with an answer. A danger phrase comes before everything else: the story's own emergency reply where it has one, or help at once. */
+export function answerTo(node, said, course, danger) {
+  if (saysDanger(danger, said, course)) {
+    const own = (node.replies || []).filter(r => [r.t, ...r.kw].some(k => saysDanger(danger, k, course)));
+    return { reply: own.length === 1 ? own[0] : (matchReply({ replies: own }, said, course)?.reply || { t: danger.t, en: danger.en, ...(danger.tr ? { tr: danger.tr } : {}), to: '!' }), danger: true };
+  }
+  return matchReply(node, said, course);
+}
+/** The partner's last line when a story has no emergency path of its own. */
+export const helpNode = d => ({ say: d.say, en: d.sayEn, ...(d.sayTr ? { tr: d.sayTr } : {}) });
 /** Problems in one talk, as strings: dead links, unreachable or looping nodes, replies that would not be understood. */
 export function talkErrors(talk, course) {
   const out = [], ids = Object.keys(talk.nodes || {}), seen = new Set(), bad = m => out.push(`${talk.title}: ${m}`);

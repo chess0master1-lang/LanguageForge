@@ -143,3 +143,6 @@ js/views/today.js: `nextStep` (js/core/next.js) replaces the next-lesson link. j
 New page js/views/own.js (route `own`); js/views/immersion.js links to it and its word sheet uses the dictionary; js/ui/runner.js: words of the question open on tap.
 js/views/vault.js: frequent-word examples leave out sentences held back for examinations (0.10.1234).
 js/views/own.js: panel `#own-words` (new words of a page, practice), EPUB input. js/views/immersion.js `wordSheet(course, word, onChange, { ctx, src })` explains a form through its base word (0.10.1235).
+
+### Hand-over (Claude, 23 Dec): js/views/talk.js
+- A spoken answer goes through `answerTo` (js/core/talk.js) instead of `matchReply`; `node()` returns the partner’s help line when the id is `!`. No change of layout or controls.
