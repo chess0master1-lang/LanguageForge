@@ -34,6 +34,7 @@ const TAPES = json('scripts/speech/tapes.json', {});   // tapes read and titled 
 const HEARD = json('scripts/speech/heard.json', {});   // words the recogniser misheard, corrected by hand: language → [heard, said]
 const WORDS = json('scripts/speech/words.json', {}), TAUGHT = 12, needs = {};   // key words shown before listening: language → title → [word, meaning]
 const speed = (segs, words, talk, ia, chars) => words.join('').length / (ia ? segs.at(-1)[1] - segs[0][0] : talk) * (chars ? 2.6 : 1);   // letters a second
+const UNREAD = new Set(readFileSync(new URL('scripts/speech/picks.tsv', root), 'utf8').split(/\r?\n/).map(l => l.split('\t')).filter(c => c[4] === 'unread').map(c => `${c[0]} ${c[3]}`));   // nobody has read the transcript yet
 const plain = s => s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim(), count = s => plain(s).split(' ').length;
 function tape(segs) {
   const best = []; let cur = [], said = new Set();
@@ -62,6 +63,7 @@ for (const id of ids) {
   await ask(readdirSync(`${work}/${id}`).filter(f => f.endsWith('.json')).map(f => JSON.parse(readFileSync(`${work}/${id}/${f}`, 'utf8'))).filter(x => !/archive.org/.test(x.url)).map(x => x.title.replace(/_/g, ' ')).filter(t => !got[t]));
   for (const f of readdirSync(`${work}/${id}`).filter(f => f.endsWith('.json'))) {
     const x = JSON.parse(readFileSync(`${work}/${id}/${f}`, 'utf8')), heard = x.segs.filter(s => s[2]).map(([a, b, t, ...r]) => [a, b, (HEARD[id] || []).reduce((t, [w, c]) => t.replaceAll(w, c), t), ...r]), ia = /archive\.org/.test(x.url), segs = ia ? tape(heard.slice(heard.findIndex(s => /listening in/i.test(s[2])) + 1)) : heard, text = segs.map(s => s[2]).join(' '), no = ia && x.name.match(/\((\d+)\)/)?.[1], named = no && TAPES[id]?.[no]; if (ia && TAPES[id] && !named) { console.log(id, 'LEFT OUT', x.name); continue; }
+    if (UNREAD.has(`${id} ${x.name}`) && !process.env.NEED) { console.log(id, 'UNREAD', x.name); continue; }
     const words = toks(text, id), talk = segs.reduce((n, s) => n + s[1] - s[0], 0), clear = segs.reduce((n, s) => n + (s[1] - s[0]) * s[3], 0) / Math.max(talk, 1);
     if ((!ia && (x.lang !== x.want || x.p < 0.8)) || words.length < (ia ? 30 : 60) || clear < -0.6) { console.log(id, 'OUT', x.name, x.lang, x.p, words.length, clear.toFixed(2)); continue; }
     // A taught word is known in every form: by the tables, or by three quarters of its letters (the tables lack some words).

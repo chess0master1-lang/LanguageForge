@@ -6,8 +6,8 @@ This document records what is built, what is verified, what is limited, and what
 
 ## 2026-12-23 — French listening reaches C1 (next release)
 
-- Five more French recordings after two readers (nine left out: mostly silence, broken transcripts, coarse words, an unfounded claim about autistic children, a doubtful speaker); 91 mishearings corrected. C1 has 68 of 45 minutes; A2 4 of 5 minutes is the only French listening gap left. Nobody has listened to the recordings.
-- scripts/speech/apply_review.py applies a transcript review (left-out recordings are moved, not deleted).
+- Eight more French recordings after two readers (nine left out: mostly silence, broken transcripts, coarse words, an unfounded claim about autistic children, a doubtful speaker); 91 mishearings corrected. C1 has 64 of 45 minutes; A2 4 of 5 minutes is the only French listening gap left. Nobody has listened to the recordings.
+- scripts/speech/apply_review.py applies a transcript review (left-out recordings are moved, not deleted). A fifth column “unread” in picks.tsv keeps a recording out of the app until its transcript has been read: one had slipped in.
 
 ## 2026-12-23 — Conversations for Bengali, Irish, Hausa; texts for Tagalog and Georgian (next release)
 

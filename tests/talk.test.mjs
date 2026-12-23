@@ -78,3 +78,7 @@ test('key words before a recording are few, explained and really said in it', ()
     for (const [w, en] of v.words) { assert.ok(w && en && en.length <= 60, `${f} ${v.title}: ${w}`); assert.ok(bare(w).split(/\s+/).some(x => text.includes(x.slice(0, Math.max(3, Math.ceil(x.length * 0.45))))), `${f} ${v.title}: ${w} is not said`); }
   }
 });
+test('no recording is shown whose transcript nobody has read', () => {
+  const unread = readFileSync(new URL('../scripts/speech/picks.tsv', import.meta.url), 'utf8').split(/\r?\n/).map(l => l.split('\t')).filter(c => c[4] === 'unread');
+  for (const [id, , , title] of unread) { const f = new URL(`../data/speech/${id}.json`, import.meta.url); if (existsSync(f)) assert.ok(!JSON.parse(readFileSync(f, 'utf8')).items.some(x => x.title === title), `${id}: ${title}`); }
+});
